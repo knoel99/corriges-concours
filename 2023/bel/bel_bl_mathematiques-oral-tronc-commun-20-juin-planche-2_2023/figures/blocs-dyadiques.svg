@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="130" viewBox="0 0 520 130" role="img" aria-labelledby="titre info">
+<title id="titre">Les blocs entre puissances de deux</title><desc id="info">Sur l’axe des entiers, les blocs consécutifs contiennent les indices 1, puis 2 à 3, puis 4 à 7, puis 8 à 15.</desc><rect width="520" height="130" fill="white"/>
+<g stroke="#365460" stroke-width="2"><rect x="36" y="46" width="28" height="28" fill="#c4e1e4"/><rect x="64" y="46" width="56" height="28" fill="#f3d9b2"/><rect x="120" y="46" width="112" height="28" fill="#c4e1e4"/><rect x="232" y="46" width="224" height="28" fill="#f3d9b2"/></g>
+<g fill="#183641" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-size="15"><text x="50" y="37">w₀</text><text x="92" y="37">w₁</text><text x="176" y="37">w₂</text><text x="344" y="37">w₃</text>
+<text x="50" y="65">1</text><text x="92" y="65">2 à 3</text><text x="176" y="65">4 à 7</text><text x="344" y="65">8 à 15</text><text x="250" y="106">Indices des termes de la série</text></g></svg>
