@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "bce_ecg_russe-lvb-elvi_2026",
   "epreuve": {
     "concours": "BCE",
@@ -37,5 +38,11 @@
       "modifications": true,
       "perimetre": "Résumé sur les approches linguistique, sociologique et psychologique du bonheur, essai russe argumenté, thème borné intégral, distinction entre pourcentages, points d’indice et rangs."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois exercices dans les deux éditions, pages 17–21 du fascicule. Résumé et essai de 238 et 324 unités. La nouvelle Les Groseilles à maquereau de Tchekhov et l’insécurité économique russe du début des années 1990 donnent deux lectures du bonheur. La figure 3 p. 20 indique 6 points en février 1992 et 75 en avril 2019. Les 2 % dans l’article et les rangs des dix pays du document 4 p. 21 relèvent d’autres mesures. Un paragraphe p. 21. La réponse conserve les 73 %, 29 %, 15 %, la moitié, 29 %, le quart et la moitié, en distinguant situation personnelle, conjoncture nationale et source de stress.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-humanites-decembre-2026/bce_ecg_russe-lvb-elvi_2026.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/a67be06dcb8844037249c468924930c9334a2f2e/2026/bce/bce_ecg_russe-lvb-elvi_2026/meta.json"
+  }
 }

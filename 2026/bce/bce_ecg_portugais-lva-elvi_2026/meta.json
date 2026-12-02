@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "bce_ecg_portugais-lva-elvi_2026",
   "epreuve": {
     "concours": "BCE",
@@ -37,5 +38,11 @@
       "modifications": true,
       "perimetre": "Rédaction des trois exercices de portugais LVA sur les Novas Cartas Portuguesas, comparaison du préfacier et du chroniqueur, essai sur les dominations et traduction des seuls paragraphes entre crochets, schéma."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois exercices dans les deux éditions, pages 13–17 du fascicule. Résumé et essai de 351 et 489 unités. La création littéraire et les poursuites contre les Trois Marias sont mises en relation avec Niketche de la Mozambicaine Paulina Chiziane et Quarto de despejo de la Brésilienne Carolina Maria de Jesus. Deux paragraphes p. 16. La traduction va de la parution de 1972 et des poursuites au soutien transnational et à la couverture médiatique. Les paragraphes après les crochets restent hors du thème.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-humanites-decembre-2026/bce_ecg_portugais-lva-elvi_2026.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/1a0e3bbb79515779086662446e40821adddd1675/2026/bce/bce_ecg_portugais-lva-elvi_2026/meta.json"
+  }
 }

@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "bel_al_histoire-contemporaine_2025",
   "epreuve": {
     "concours": "BEL",
@@ -103,5 +104,11 @@
       "agent": "astra_physique",
       "fournisseur": "codex"
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Composition commune unique de 6 h sans option ni annexe, « Les étrangers dans la vie politique ». Révision Astra Ultra des deux dissertations attestée par le journal et la PR #328. Sujet p. 1, rapport p. 2–6.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-humanites-decembre-2026/bel_al_histoire-contemporaine_2025.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/3b61e7997ffd73e316bda557b8a608969c11bcce/2025/bel/bel_al_histoire-contemporaine_2025/meta.json"
+  }
 }
