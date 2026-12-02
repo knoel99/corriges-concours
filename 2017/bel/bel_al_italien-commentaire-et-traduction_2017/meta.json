@@ -17,7 +17,8 @@
   "sources": {
     "sujet": "https://www.ens-lyon.fr/sites/default/files/2017-11/17-bel-commentaire-et-traduction-lve_1506586192589_0.pdf#page=14",
     "sujet_sha256": "be2dd53df269e5a7bc4f9f5f2a1836d36ab45404db77ca6cb4d21f19dee44d53",
-    "rapport_jury": "https://www.ens-lyon.fr/sites/default/files/2018-03/ITALIEN_2017.pdf#page=1"
+    "rapport_jury": "https://www.ens-lyon.fr/sites/default/files/2018-03/ITALIEN_2017.pdf#page=1",
+    "rapport_sha256": "2dde147ce9f00bf9023be782ea64b8a348deb9136cba82dae888e27f697ebca7"
   },
   "figures": [
     {
@@ -26,7 +27,7 @@
       "legende": "Les destins possibles du bourgeon"
     }
   ],
-  "date_revision": "2026-11-25",
+  "date_revision": "2026-12-02",
   "contributions": [
     {
       "phase": "redaction",
@@ -37,6 +38,25 @@
       "date": "2026-11-25",
       "modifications": true,
       "perimetre": "Gavino Ledda, *Padre padrone. L’educazione di un pastore* (1975). Le commentaire suit l’extrait entier, de la comparaison avec le lièvre à l’attente de l’hiver. La version correspond aux lignes 7 à 24 du sujet. Commentaire, version française, guide et schéma."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "session": "theme2017",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Relecture du commentaire italien sur les 55 lignes de Ledda et de la version française des lignes 7 à 24. Confrontation au rapport du jury. Révision du sens de « bandito civile », des deux conditions du banditisme, de l’émigration, du motif du souffle et de la version. Guide et figure ajustés."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Pages 14 et 15 du fascicule, 55 lignes. Commentaire en italien du passage entier de Padre padrone et version française des lignes 7 à 24, deux paragraphes.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/italien-lyon-2017-ledda-controle.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/5080512e24c56c1439fa5f258062af00545af03d/2017/bel/bel_al_italien-commentaire-et-traduction_2017/meta.json"
+  }
 }
