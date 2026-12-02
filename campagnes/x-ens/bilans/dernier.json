@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-02T08:50:21+01:00",
-  "revision": "9d2e98902562214c7161d4a62f70263f3e49689a",
+  "date": "2026-12-02T09:32:56+01:00",
+  "revision": "7e01e1c9902fbed422658b004524b97fea15c034",
   "fichier": "2026-12-02.tsv",
   "perimetres": [
     {
       "nom": "Toutes les épreuves",
-      "recenses": 2843,
+      "recenses": 2844,
       "paires": 2389,
-      "complets": 2016,
-      "production": 77,
+      "complets": 2037,
+      "production": 84,
       "partiels": 142,
       "partiels_production": 18,
-      "schemas": 4843,
-      "a_confirmer": 231,
-      "a_confirmer_production": 30
+      "schemas": 4897,
+      "a_confirmer": 210,
+      "a_confirmer_production": 23
     },
     {
       "nom": "Écrits, toutes sessions",
       "recenses": 2035,
       "paires": 1911,
-      "complets": 1673,
-      "production": 67,
+      "complets": 1684,
+      "production": 74,
       "partiels": 78,
       "partiels_production": 17,
-      "schemas": 4179,
-      "a_confirmer": 160,
-      "a_confirmer_production": 30
+      "schemas": 4213,
+      "a_confirmer": 149,
+      "a_confirmer_production": 23
     },
     {
       "nom": "Écrits 2026",
       "recenses": 222,
       "paires": 222,
-      "complets": 138,
-      "production": 15,
+      "complets": 144,
+      "production": 18,
       "partiels": 10,
       "partiels_production": 5,
-      "schemas": 475,
-      "a_confirmer": 74,
-      "a_confirmer_production": 18
+      "schemas": 498,
+      "a_confirmer": 68,
+      "a_confirmer_production": 15
     },
     {
       "nom": "Oraux et fascicules",
-      "recenses": 775,
+      "recenses": 776,
       "paires": 445,
-      "complets": 315,
+      "complets": 325,
       "production": 10,
       "partiels": 61,
       "partiels_production": 1,
-      "schemas": 543,
-      "a_confirmer": 69,
+      "schemas": 563,
+      "a_confirmer": 59,
       "a_confirmer_production": 0
     },
     {
@@ -93,13 +93,13 @@
       "nom": "Biologie et géologie",
       "recenses": 36,
       "paires": 36,
-      "complets": 30,
-      "production": 0,
+      "complets": 31,
+      "production": 1,
       "partiels": 4,
       "partiels_production": 2,
-      "schemas": 142,
-      "a_confirmer": 2,
-      "a_confirmer_production": 2
+      "schemas": 150,
+      "a_confirmer": 1,
+      "a_confirmer_production": 1
     },
     {
       "nom": "Chimie",
@@ -201,25 +201,25 @@
       "nom": "Histoire et géographie",
       "recenses": 47,
       "paires": 40,
-      "complets": 16,
-      "production": 2,
+      "complets": 19,
+      "production": 4,
       "partiels": 0,
       "partiels_production": 0,
-      "schemas": 19,
-      "a_confirmer": 24,
-      "a_confirmer_production": 7
+      "schemas": 30,
+      "a_confirmer": 21,
+      "a_confirmer_production": 5
     },
     {
       "nom": "Informatique",
       "recenses": 107,
       "paires": 107,
-      "complets": 105,
-      "production": 0,
+      "complets": 106,
+      "production": 1,
       "partiels": 0,
       "partiels_production": 0,
-      "schemas": 290,
-      "a_confirmer": 2,
-      "a_confirmer_production": 2
+      "schemas": 296,
+      "a_confirmer": 1,
+      "a_confirmer_production": 1
     },
     {
       "nom": "Informatique + Sciences de l'ingénieur",
@@ -237,13 +237,13 @@
       "nom": "Langues",
       "recenses": 624,
       "paires": 596,
-      "complets": 517,
-      "production": 2,
+      "complets": 522,
+      "production": 5,
       "partiels": 6,
       "partiels_production": 0,
-      "schemas": 738,
-      "a_confirmer": 73,
-      "a_confirmer_production": 18
+      "schemas": 744,
+      "a_confirmer": 68,
+      "a_confirmer_production": 15
     },
     {
       "nom": "Mathématiques",
@@ -369,12 +369,12 @@
       "nom": "Économie, droit et sciences sociales",
       "recenses": 168,
       "paires": 168,
-      "complets": 163,
+      "complets": 164,
       "production": 12,
       "partiels": 3,
       "partiels_production": 0,
-      "schemas": 270,
-      "a_confirmer": 2,
+      "schemas": 273,
+      "a_confirmer": 1,
       "a_confirmer_production": 0
     }
   ],
@@ -407,13 +407,13 @@
       "nom": "BEL",
       "recenses": 307,
       "paires": 275,
-      "complets": 187,
-      "production": 2,
+      "complets": 194,
+      "production": 7,
       "partiels": 2,
       "partiels_production": 0,
-      "schemas": 237,
-      "a_confirmer": 86,
-      "a_confirmer_production": 20
+      "schemas": 253,
+      "a_confirmer": 79,
+      "a_confirmer_production": 15
     },
     {
       "nom": "Banque PT",
@@ -431,13 +431,13 @@
       "nom": "CCINP",
       "recenses": 13,
       "paires": 13,
-      "complets": 12,
-      "production": 3,
+      "complets": 13,
+      "production": 4,
       "partiels": 0,
       "partiels_production": 0,
-      "schemas": 31,
-      "a_confirmer": 1,
-      "a_confirmer_production": 1
+      "schemas": 37,
+      "a_confirmer": 0,
+      "a_confirmer_production": 0
     },
     {
       "nom": "Centrale-Supélec",
@@ -455,13 +455,13 @@
       "nom": "ENS",
       "recenses": 267,
       "paires": 265,
-      "complets": 246,
-      "production": 12,
+      "complets": 247,
+      "production": 13,
       "partiels": 17,
       "partiels_production": 10,
-      "schemas": 652,
-      "a_confirmer": 2,
-      "a_confirmer_production": 1
+      "schemas": 660,
+      "a_confirmer": 1,
+      "a_confirmer_production": 0
     },
     {
       "nom": "ENS Paris-Saclay",
@@ -503,12 +503,12 @@
       "nom": "ENS-PSL",
       "recenses": 157,
       "paires": 150,
-      "complets": 93,
+      "complets": 95,
       "production": 4,
       "partiels": 6,
       "partiels_production": 1,
-      "schemas": 206,
-      "a_confirmer": 51,
+      "schemas": 210,
+      "a_confirmer": 49,
       "a_confirmer_production": 0
     },
     {
@@ -578,13 +578,13 @@
         "nom": "Biologie et géologie",
         "recenses": 36,
         "paires": 36,
-        "complets": 30,
-        "production": 0,
+        "complets": 31,
+        "production": 1,
         "partiels": 4,
         "partiels_production": 2,
-        "schemas": 142,
-        "a_confirmer": 2,
-        "a_confirmer_production": 2
+        "schemas": 150,
+        "a_confirmer": 1,
+        "a_confirmer_production": 1
       },
       {
         "nom": "Chimie",
@@ -720,27 +720,27 @@
       },
       {
         "nom": "Histoire et géographie",
-        "recenses": 98,
+        "recenses": 99,
         "paires": 80,
-        "complets": 25,
-        "production": 2,
+        "complets": 38,
+        "production": 4,
         "partiels": 0,
         "partiels_production": 0,
-        "schemas": 38,
-        "a_confirmer": 55,
-        "a_confirmer_production": 7
+        "schemas": 69,
+        "a_confirmer": 42,
+        "a_confirmer_production": 5
       },
       {
         "nom": "Informatique",
         "recenses": 108,
         "paires": 107,
-        "complets": 105,
-        "production": 0,
+        "complets": 106,
+        "production": 1,
         "partiels": 0,
         "partiels_production": 0,
-        "schemas": 290,
-        "a_confirmer": 2,
-        "a_confirmer_production": 2
+        "schemas": 296,
+        "a_confirmer": 1,
+        "a_confirmer_production": 1
       },
       {
         "nom": "Informatique + Sciences de l'ingénieur",
@@ -758,13 +758,13 @@
         "nom": "Langues",
         "recenses": 980,
         "paires": 691,
-        "complets": 553,
-        "production": 2,
+        "complets": 558,
+        "production": 5,
         "partiels": 49,
         "partiels_production": 0,
-        "schemas": 798,
-        "a_confirmer": 89,
-        "a_confirmer_production": 18
+        "schemas": 804,
+        "a_confirmer": 84,
+        "a_confirmer_production": 15
       },
       {
         "nom": "Latin",
@@ -938,12 +938,12 @@
         "nom": "Économie, droit et sciences sociales",
         "recenses": 246,
         "paires": 239,
-        "complets": 227,
+        "complets": 228,
         "production": 18,
         "partiels": 8,
         "partiels_production": 1,
-        "schemas": 382,
-        "a_confirmer": 4,
+        "schemas": 385,
+        "a_confirmer": 3,
         "a_confirmer_production": 0
       }
     ],
@@ -974,15 +974,15 @@
       },
       {
         "nom": "BEL",
-        "recenses": 557,
+        "recenses": 558,
         "paires": 480,
-        "complets": 343,
-        "production": 4,
+        "complets": 360,
+        "production": 9,
         "partiels": 13,
         "partiels_production": 1,
-        "schemas": 499,
-        "a_confirmer": 124,
-        "a_confirmer_production": 20
+        "schemas": 535,
+        "a_confirmer": 107,
+        "a_confirmer_production": 15
       },
       {
         "nom": "Banque PT",
@@ -1000,13 +1000,13 @@
         "nom": "CCINP",
         "recenses": 13,
         "paires": 13,
-        "complets": 12,
-        "production": 3,
+        "complets": 13,
+        "production": 4,
         "partiels": 0,
         "partiels_production": 0,
-        "schemas": 31,
-        "a_confirmer": 1,
-        "a_confirmer_production": 1
+        "schemas": 37,
+        "a_confirmer": 0,
+        "a_confirmer_production": 0
       },
       {
         "nom": "Centrale-Supélec",
@@ -1024,13 +1024,13 @@
         "nom": "ENS",
         "recenses": 267,
         "paires": 265,
-        "complets": 246,
-        "production": 12,
+        "complets": 247,
+        "production": 13,
         "partiels": 17,
         "partiels_production": 10,
-        "schemas": 652,
-        "a_confirmer": 2,
-        "a_confirmer_production": 1
+        "schemas": 660,
+        "a_confirmer": 1,
+        "a_confirmer_production": 0
       },
       {
         "nom": "ENS Paris-Saclay",
@@ -1072,12 +1072,12 @@
         "nom": "ENS-PSL",
         "recenses": 285,
         "paires": 272,
-        "complets": 186,
+        "complets": 188,
         "production": 4,
         "partiels": 10,
         "partiels_production": 1,
-        "schemas": 309,
-        "a_confirmer": 76,
+        "schemas": 313,
+        "a_confirmer": 74,
         "a_confirmer_production": 0
       },
       {
@@ -1119,6 +1119,6 @@
     ]
   },
   "fichiers_telechargeables": 236,
-  "blob_tableau": "a8d89375f263f86cedcc71f0797510eb67eb1c29",
-  "sha256_classeur": "58949b52a893c8e8f905934d6b2684cf4a9566b0e68d42bc5c7bf7300471bdf9"
+  "blob_tableau": "5ef70e3fc70298591d593d12c3af65cb82bf9a44",
+  "sha256_classeur": "5c32e3956846958a68d790a4518854a35d0aa5cb7641a51447c838eec33309fc"
 }
