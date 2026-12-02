@@ -1,0 +1,245 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "de797ad2663de24550f050ef9894156daa91c1d7",
+  "sources_attendues": {
+    "bce_ecg_chinois-lvb-elvi_2026": {
+      "brut.md": "259251b92e3ccd5e2292f855a8a4106e466b84967ade2bcf7d40f340700b0bb7",
+      "guide.md": "b24fb3390e62f08073eac2738e765482e058ee5857f190166aa2741f4abcb606",
+      "meta.json": "6f50552ec6faa647b85c902c12d0d3c4251b637c8a5d51fdf35897a361598932",
+      "figures/dossier.svg": "b5dafb2d4722028f21b5cdaa54c58905d1ba7bbc812afde39f0bffced4acdacb"
+    },
+    "bce_ecg_portugais-lva-elvi_2026": {
+      "brut.md": "b9feeaffa13321eea3862e3609bf82d7d3b48ae8f9162527ae09fcd4e888891c",
+      "guide.md": "57f093f7b964ca6d0527ebc4ef1df82d3f10828c5af581d4983221cd081c9ec9",
+      "meta.json": "0af2b8f106c5566a855f1d4554ea073bf0a0fe6b30348e66c4c02c0bca631f64",
+      "figures/dossier.svg": "35f5efaf98fb241155b8283d126985f1122c1d50048c11f9f3d1a7335336e4ec"
+    },
+    "bce_ecg_portugais-lvb-elvi_2026": {
+      "brut.md": "42c2422b6dc431ee791af68f9d239af5f5c9dfadf5e71ab0b80a7468d5fa5391",
+      "guide.md": "6fd7eebf6b053126a875b5d6ca45fb3694da1061267b3c03f8f971d2f25032a7",
+      "meta.json": "79305d369361cad133129654df99974e0085e72df12c4c716f30b53824112753",
+      "figures/dossier.svg": "6d46857ed82d01f6c1b6637246823824e24ad8e2453d80438c72da45fc2e61de"
+    },
+    "bce_ecg_russe-lvb-elvi_2026": {
+      "brut.md": "b619888a894be72115b0cd55fe37e947009e2753f83574d53c109d6e96b3d379",
+      "guide.md": "a3ee46a06a51f4012ace7cd85d2ea93aceb66baebd8bdb97cf2843640a6e8514",
+      "meta.json": "507d7b539d69f3968b52fbc8cd79f476a2fa8b8dc99aeaf7acdfdc4f674a8f86",
+      "figures/dossier.svg": "9aa2b4173ef97e858e17bc73bf579ab113508df81294e8c961385f66ab49e158"
+    },
+    "bel_al_anglais-theme-lyon_2022": {
+      "brut.md": "ae06ba337dbc32fbe155283e3c8829d08e78c535110afa815f92f438534790b9",
+      "guide.md": "b2b502137a6f99baef00c9527c08e1703e20e486247c69b00183ef4dc98d18b6",
+      "meta.json": "290f2d0b6554aff51a0b71221ae9845f97ad17a1bfd5939a1df2e9ed71b9f4d8",
+      "figures/lecture.svg": "62be72f3505c9d3fc00585983c459b72a3acca034d10acbcd5e029c04a4664cb"
+    },
+    "bel_al_arabe-theme-lyon_2022": {
+      "brut.md": "dfdb81924e1c7731f727dc76ce1f6a0f6c073fbd658bc510d90236133165b5ee",
+      "guide.md": "e6ac8edc39333505d6d3a538807b736ca53213d19d3688354b17d0d09e3c1c7e",
+      "meta.json": "6b39845f8326b2265d799d246dad51526d4b162e1c1f5565645b546bd05a700a",
+      "figures/lecture.svg": "c76f776f3c00591f3d375a04ae6df0d911fd6ef345c09cc511d55a2533c3c445"
+    },
+    "bel_al_espagnol-commentaire-et-traduction_2022": {
+      "brut.md": "7f700095a057852b373342d1a19dbc9a4e7b4a1c6f10ee1ef3dd5df1a0ca1d61",
+      "guide.md": "9e41ca22699535b95f00c2e9d60d35d351a0f4708c155602b4e739b24ac1624c",
+      "meta.json": "20ca5368a1648899b8c01f96d90ad17e05f6c25c5ae57615a703d0e2b0f74db7",
+      "figures/lecture.svg": "b2dc2decc9265063e1d6629f95c7f08857591ca1eb1fc47eaf6dd5bcbb4cf470"
+    },
+    "bel_al_francais-oral-option-16-juin_2026": {
+      "brut.md": "d88dfbd4771975daca1367d56f725c666dda7cfb411832ea509a66f0d2b5b551",
+      "guide.md": "7242e8c4bc9428e44afe7eff971d4c8dae2302ba8c39a76b2b0fd68ae7cbf1cb",
+      "meta.json": "da7c88de98a16ecfe32fc097692a800ee3c61009b098b345fc4613320b51008d",
+      "figures/entrer-dans-le-jeu.svg": "c9d4a34bf97520616f325de5ceb8616e1d655a8a2855b5510176989c426a187d",
+      "figures/regards-animaux.svg": "300a520feb975ad565e7626b36b9e65bf082a4f4aba483698e8522858b6bcbe1"
+    },
+    "bel_al_francais-oral-option-18-juin_2026": {
+      "brut.md": "a10827e59419c007a42a0d1014ec5c1adfbdd84183c7c808355f3ddccf1cec5e",
+      "guide.md": "a76dfacb32167a7457c6e6b3fcf843ea19f72bab6e0c2feace11e00255bc0bf3",
+      "meta.json": "1ac4f949664993bf06306980d30c94981f601d8ddb8e5c1459e3dc9e2be6d5aa",
+      "figures/deux-auditoires.svg": "cd55da54b6e007810537166bced430fd1ff75f38bf9f28c62e6954a25161753a",
+      "figures/deux-horloges.svg": "1e15063d2e56cb248a07515694bd2ed409b475bbe4b75192efe4f20f4a3bbef2"
+    },
+    "bel_al_francais-oral-option-19-juin_2026": {
+      "brut.md": "5e032ea9b1d77f7d308f43dfe2e628f64a5185c54052ed4416e724a655e8df22",
+      "guide.md": "c6406c67007f12a5b9b5995b1a424665063f40c9a39796425b1cfa2c87240443",
+      "meta.json": "721e8f476574e8b302f0a8d1b79fe60f6fcb4dde9357a95caffb0d5218aa483c",
+      "figures/la-reconnaissance.svg": "4cd17d91b99ff5e8e3ce7597640b84bea72ce33e5fc92bf9e1d37d8502066b2e",
+      "figures/le-ver-et-le-remords.svg": "9a91a477c39731b284e0179256d845fdcdf6c0cb01d561a711a4feea1406cebb"
+    },
+    "bel_al_francais-oral-option-20-juin_2026": {
+      "brut.md": "6306479e2d64e1c9717c465d4b366d7d58a7e48ef3c341d92ca602c859754bc4",
+      "guide.md": "e6b09eb7deece91232c9514caec4545c40e421db69a1dd3178c6cc60e855b2f4",
+      "meta.json": "9d3ef3c6c6cd498a2781c70a564d14dcb18d1cccde9afa9c95bfa1b993beff1e",
+      "figures/couleurs.svg": "b59b7864aa81f7d5ca85e0f49b3ddfb973cb893b5e8aa5a7e728664ad2892b54",
+      "figures/voir-le-corps.svg": "7a5df9aefa03546f95dfbeb3b64410b55ce8db4d7cbde055866c176bbe8520a1"
+    },
+    "bel_al_francais-oral-option-26-juin_2026": {
+      "brut.md": "73a58fa7849d94a5664cc6dd6f63cecffa80d0379aab845822e7aadd1b8045b7",
+      "guide.md": "4a0153901f4913a51a59b715ba290cd2ffda849b3c650c436d10074b1ff1bab6",
+      "meta.json": "58ef6f526dc971d0b704d6fa1b024b3d7224d0a2c50409a4f68f5cafd88ba219",
+      "figures/deux-objets.svg": "d4d158e88d9b9d8a6bdaff13f6a568c1d5aaaacdc14daa9cfda46e6b9150019a",
+      "figures/discerner.svg": "839e46f3c773ca03c722ac5ecdc08b29f5dbd4fed27514339fa925118544630a"
+    },
+    "bel_al_francais-oral-option-30-juin_2026": {
+      "brut.md": "b7048f5b309a952b79d1d4dca1798ef8bfd761717cafb49a40ad90d403ed5586",
+      "guide.md": "a2ed5753eb787fd8e06f43a9e70bbbf82f5417ed4eb8fbe58bf0c4b2273ca6e6",
+      "meta.json": "27c36344b53f86065c654807601b3488510aba2973ddd088bde749135b4737a0",
+      "figures/le-deplacement.svg": "b526fde3bc7d71df3d81d4e6d922dba3bea630cea76862396668a85282439fb1",
+      "figures/qui-interprete.svg": "a3bc72b0154a5c84d8f811cd090bdc4b2ef173a2bc9da9f21ab2aff5c0c7c36e"
+    },
+    "bel_al_histoire-contemporaine-oral-tronc-commun-16-juin_2026": {
+      "brut.md": "50a8037759e1831e66a7d8b25919208c1869f70d7b6c36603c5a58311cd27897",
+      "guide.md": "f573eeca72fb9550cbadda10786cf720c941fd969695ed8f87cf2c82e92a031b",
+      "meta.json": "93fd55a9cd2f388a438cadd6e4ace237ada0c6333d20ed4711e64b3dc6896813",
+      "figures/les-memoires.svg": "9fefb73be850bfe36891aa54fe6a1cea254e68719f78edac51664d3bdac85678",
+      "figures/souverainetes.svg": "8813fcd0496f221baf52bbb64bf06aaca2bb176d3f6da982a6471a359f856fbe"
+    },
+    "bel_al_histoire-contemporaine-oral-tronc-commun-17-juin_2026": {
+      "brut.md": "68403bdfa672866ed5d73874349f711afa3aff18699fbaa4c1716862da23f858",
+      "guide.md": "07e0825e2a1b48cb39b5545cac4f574d464cc733c04b401f55f1b209b842314c",
+      "meta.json": "46289525069c84ef3499a7cc3de86004e5708f070643f06355644d7607df4f30",
+      "figures/institutions-palestiniennes.svg": "7b7593e8d77350712cb7ed5d5560d75c86df277a9890057e1a4fc10702e3a008",
+      "figures/lindustrie-et-le-travail.svg": "4b45b0b92ccbe33354c223d18d6db698119d6ea8ae6aa103ee82fd892ce3049c"
+    },
+    "bel_al_histoire-contemporaine-oral-tronc-commun-19-juin-commission-1_2026": {
+      "brut.md": "2a8cf977fad92d6639180d4c3801b7f4e5ab568c3659e06c8bf6ab88dfe29224",
+      "guide.md": "56c92ec467442ad684b7b18b07ef00d89c8768e5d8ff057c74352fad834f760b",
+      "meta.json": "44d993eb14c398126bd6cf7eb2d9fdac4bd610f8cb6a2bd073b6b2a9d4ba8833",
+      "figures/approvisionnements.svg": "7a412928ae7b0467de422339898dbdc4879f3d1aec803e60c43094e83cbefaef",
+      "figures/citoyennete.svg": "e7e3e387f3888f94e0cc70065c9890162e21308f5fe10eba8cc19f0d32c5722a"
+    },
+    "bel_al_histoire-contemporaine-oral-tronc-commun-19-juin-commission-2_2026": {
+      "brut.md": "d19c9565238785336a8e96b0d993bb6263ad13801621c530d7cca42601aeebcd",
+      "guide.md": "7a54083aa4562a8bc23195c498d0700edc691901f9d17248b02560662c122216",
+      "meta.json": "4fb30c378599ac6e8f479cad126319525f1c15e231cb45e9efc27c76e83cc2fd",
+      "figures/lannee-1947.svg": "66fc28de335a881ff556e35073d49071da8cd38e007246380defee2cc916a416",
+      "figures/les-seuils-de-souverainete.svg": "b750cf2b1d556e066752f426a936501c9fb0ddcdd1c1b94ea1b3f37b655ab38a"
+    },
+    "bel_al_histoire-contemporaine-oral-tronc-commun-22-juin_2026": {
+      "brut.md": "f28d130125bae7143cb102de13c9e1aff026dfaab0eb952a7c6b0e75bebb8eeb",
+      "guide.md": "0be65a4c2d8ef9f0b98aeee2ad4df552b8854bf521d28e4b2e784b53dd784e71",
+      "meta.json": "d4a8fcb805950206ea0ab980634f6e702841c47ee164b7cf860a9f6bcad0aef5",
+      "figures/jordanie.svg": "cd5331204cde17044539c83fca74c1883d0683336a89dda700ef0d041a50812f",
+      "figures/referendums.svg": "d94b4b2efc10836c97edf95702e71af78c5e932617c0daa39074ff8bae083bff"
+    },
+    "bel_al_histoire-contemporaine-oral-tronc-commun-23-juin_2026": {
+      "brut.md": "b684ab6c87fbc3acd966ec4f29b9d231b60463dbbe128a2f744852f06ef4e552",
+      "guide.md": "50064cbefd3c94efcac621b7e6dd333243945d8a06d935afe4ce9a77537cfb35",
+      "meta.json": "f5daee816b99660a6f823524e3ebb8f1032a67921aeb26b567138cca1011b8e8",
+      "figures/1920.svg": "edeb8a691e05ca7d339b6724f378c4a840a5cc6055f84542486ada91bcce9d58",
+      "figures/protection-sociale.svg": "5ea0d91b4f75b748c6df253fbc8bda6674cff71147d61a88ac873a4b82442867"
+    },
+    "bel_al_histoire-contemporaine-oral-tronc-commun-24-juin_2026": {
+      "brut.md": "502c54321d605b86770a9e3ff1537bfbd93c596bf8ad1a485318412ad4f2c116",
+      "guide.md": "af515ec65b45d62e182ac7e961fea8ba27c131865a52746535b997c6c2615306",
+      "meta.json": "8fcc08381b2dee93d395a52d2df9912820e0741e5460fc786bb51ae133b7076b",
+      "figures/organisations-syndicales.svg": "af3cde43c3131a598ae3184aae5a33ad2d5696f597d29a076ef76b3cd59eee5c",
+      "figures/trois-capitales.svg": "06204e6c05d1f6d2ce51bc404e460aae57ea4b943bd00f60fb7ad66e57e9d4e8"
+    },
+    "bel_al_histoire-contemporaine-oral-tronc-commun-25-juin_2026": {
+      "brut.md": "100d95585d0a727ca10c45e8cfb23e9db2528f59b3864f28d5bf8f4943f7d47d",
+      "guide.md": "d3cf04ec81b1ac9d60d3e7a509af9b55735655c4428871b8eff6bb8e2b7fddf4",
+      "meta.json": "354e15910597e76a6e3ca4935a71804f38d476a79562302d2e03eeedac7d961a",
+      "figures/parlement.svg": "cdd917d4611fd74c0a6d75a5cf5a720657067d3af5ae31d98334ebada13e9522",
+      "figures/question-kurde.svg": "b3c617a7d4afc67a71f2627a9e8a8933bac8b2135522989b082573e3cc9a6327"
+    },
+    "bel_al_histoire-contemporaine-oral-tronc-commun-26-et-29-juin_2026": {
+      "brut.md": "8ccd8fcd0ccb39f932d40cf9e19e8666fd13c019b985b140ca1246dbb069c0de",
+      "guide.md": "45bb84593bd8586b4c05e1a6867ff0d84a7e9d702475d4cc2a4dfd603a3a2723",
+      "meta.json": "e74d0248c2c7418c6a99bdee4cc9107a22d3f9f8e48d5caa6bbdb7a0bd538fe4",
+      "figures/equipements.svg": "7cdee2db078215971cb4c1c717eccb1659ab4a3819bee10317b88080dddfd362",
+      "figures/projets-arabes.svg": "b2d4574e198c657495c52d3188490b561b50a49437c165ffc6f40aa3c13d93d3"
+    },
+    "bel_al_histoire-contemporaine-oral-tronc-commun-30-juin_2026": {
+      "brut.md": "d31f07f4931f6dfa94327e4899bfdc54167ea5a3efdd943daf508580eb64527f",
+      "guide.md": "5cbfc70bb42ec541990c8fa986c95b252ae6ef12c7af60b6e7d39d7081f937e9",
+      "meta.json": "b66658d0b59fb914d4b96b9b29165c78d995db6949f2ce50f6e9cbc428126c29",
+      "figures/monnaie.svg": "a448359cfedeff0981e447fa8d107ae85b3d6baf637e0fda516e9eab53844c84",
+      "figures/suez.svg": "9437e1f9b9fa4194eb82773786b3cd24ee5d8c2edaf65efb5b60e5974a5f8ac1"
+    },
+    "bel_al_histoire-contemporaine_2024": {
+      "brut.md": "376c70847a49ef959a9adecd51c22df05219fba0ec8d9be3ad34d6867acb9839",
+      "guide.md": "d781979c3e8e10532d6b880c01b526d2ff91ecc6a7c6b65c60385953f1c88cd4",
+      "meta.json": "2370f3e97bc94af40da0d63bfb0aea9cfda99065a0892ea10f6901e2401895a2",
+      "figures/engagement-inde-fidji.svg": "770affbee2c93cb825e3e86cf886404c49baf31e6ff6fc0d2ed912a5b7126cdc",
+      "figures/guerre-et-recrutement.svg": "9711d3724bab8fd8c916939869506dc0e85490c54f640dd3ebb2aa360b466799",
+      "figures/normes-et-frontieres.svg": "30937fa3916dc99a53c1d57919ecd935e3aa917187231005189ee3f9b035a7dd",
+      "figures/routes-du-travail.svg": "099d3ac99290b2008ebefc43f3416459e4074148be9e1ba928513b81490200da"
+    },
+    "bel_al_histoire-contemporaine_2025": {
+      "brut.md": "bc60422f3b763544953fc5ebc536da487cf7eab1e7ed201de0372fe300c16da5",
+      "guide.md": "4fe1cd633eddeed9fb465cf7e5ddd85f05b0621ad6ddeba8d56436e721778d7c",
+      "meta.json": "180034070ed36a35b366857fe4a7299c388abe7a3940f84a4dfaf9f7d3be7540",
+      "figures/deux-engagements-communards.svg": "9d3455a3f80c929eb7aba49d5f455e8d187f23d7a57541ae700bf0b26d1ce5d6",
+      "figures/luttes-et-droits-au-sejour.svg": "25a4432f5fa9f94ca288daa7eeea3afccce0f046bf984bbc2642e8bbcda26c53",
+      "figures/papiers-et-mobilisations-1972-1973.svg": "730653fa9641f1ab4275148f8816fc2e73b39b50693e600257dd17439fdb4d72",
+      "figures/statuts-guerre-resistance.svg": "fec8af414f27827c639a861af4b2fc486bcc0daf9a508b881aee7ffd44218978"
+    },
+    "bel_al_italien-theme-lyon_2022": {
+      "brut.md": "8ecdeb49411031469085d053e9681b26f5e8cdb40aa71e5353a12c8c356e35eb",
+      "guide.md": "756a13611d437dd378c08753b2703b182e752c9231578e293bcb4f2442c3c9f3",
+      "meta.json": "28e2c968aa670a41b17f7ba8027ff75db0c24686acc7f1ff0b6d8888de985d87",
+      "figures/lecture.svg": "ef2a7cfde0159d55dc60062b6bbb30551f8e3af5d9ef550ed931b05033cc1980"
+    },
+    "bel_al_polonais-theme-lyon_2026": {
+      "brut.md": "9276fa534196d78849e697e474964058c43fe6f3ed8a6fba5d63caed8e1ad587",
+      "guide.md": "23651e012fff1f154a9f64e1ee75c0dee819bc91d00dcd8fb3bcba6e2701035e",
+      "meta.json": "13ef04eaa31e0680072e14723321be145515d38936adce112862f6339025c47a",
+      "figures/terrain.svg": "f9c649fe30dc5cc9bbc3592d7b042a1050919b9b929c7241221769ae7eaa7ba4"
+    },
+    "bel_al_russe-theme-lyon_2022": {
+      "brut.md": "6670de6b1ef4f4f114abdf18a0ce717ff832abcc0725e27d983d8bf0c1c726be",
+      "guide.md": "d08de1453f62556c7827111cd39b995ac0e5a6545660ce7544bd38b8355e3e95",
+      "meta.json": "1a279fed70e45b69b4355a1bd8af3fe5f3536d611c7ed66be36c6801d050c12c",
+      "figures/lecture.svg": "a1d52f0806ab63e3ce39fefcd51c9efd5d25375740920515b46bf87dc4cf9ad1"
+    },
+    "bel_bl_histoire-contemporaine_2017": {
+      "brut.md": "2dec08a81f2006fda131502335682d22efe8183c702cd5caa2e775079d588747",
+      "guide.md": "865b761d4f392c75ec075a3f253543519df4994c51034fdc23b6171250e3f03d",
+      "meta.json": "08ddbcbda3e2bb56da97ed4e0dbe9221cc6d7ca7040e1ba3fadbd07cd3fe3c44",
+      "figures/elites.svg": "6a5df52f37fd088e6af296b39d6295ea7f397561d0725f4243f182eadc677d0b"
+    },
+    "ens-psl_cnel-lettres_etudes-theatrales_2026": {
+      "brut.md": "a3004ed8f2cb5e2534d15995b58a0c7394114ab508fb0f83581cbc9b0abdc314",
+      "guide.md": "ca9535652e36d18c79ee9c0f05e0625a9f793bc93723b18b3189409de2c04a6b",
+      "meta.json": "6bb335efd488a5eeca162220936e7e032177d1cfbff045447e091214d9d4c2ad",
+      "figures/lecture.svg": "760d01dfd6463968fbc2607c076615de185fa36af93eeb6f66bb108d46ff9a58"
+    },
+    "ens-psl_selection-internationale-lettres_etudes-cognitives-oral_2026": {
+      "brut.md": "2d56a70297c12c9a17f4bf59625795da4a213e4321eba87d8e0bd0af0a2d2baf",
+      "guide.md": "45946c27457abacc94f38431df9c558b9cca5985c0d2bcbb65ceaf7493734af4",
+      "meta.json": "bbe0cb7fbcd9300e7b3a7d39c2fd4d2e3312012c8af30bcea1ee67da2982974a",
+      "figures/comparaison-premiere-tierce-personne.svg": "d4907dce61e168264fc123a40571160de5198251d68086029d4a08476fea8652",
+      "figures/confiance-et-discrimination.svg": "4919f9e11e1f7b6065a80d9601ebbd9ea66ced84d964a484e32381befa037bcd"
+    },
+    "ens-psl_selection-internationale-lettres_linguistique_2023": {
+      "brut.md": "ccc8e671218c23605f6ef28fb2724e2793db57336193b69225f3c7f5d0710c07",
+      "guide.md": "d0294766571da6d2761672c26321171342de0c9ef5149c942db3ff72913a1acb",
+      "meta.json": "9cc994261b2f296301b3a8005a50533b8e2ed3be2c28ca7e409fa14eb6ff890a",
+      "figures/lecture.svg": "4794a88607c9d81c56dd6ed906e95a75e6b19517af5d1aa38eade8d1161442f4"
+    }
+  },
+  "sortie_UTC": "2026-12-02T14:36:52+00:00",
+  "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+  "routes": 375,
+  "conformes": 375,
+  "anomalies": [],
+  "journal": "production-932.jsonl",
+  "référence PDF indépendante": {
+    "id artefact": 15609842692,
+    "SHA-256 ZIP": "2cc546a331ea4088a128504b938c1d26767ccc6c69344d75cfa481cc61a82213",
+    "id run": 46893950140,
+    "moteur": "LuaTeX-1.22.0",
+    "preuve individuelle": "/workspace/scratch/lecteurs-post-mep/pdf-public-932/conformite-ci.json",
+    "SHA-256 preuve individuelle": "df478b67353180691ba47431e40b77548597abcc00899c7086fc06bbb20d6cbb",
+    "PDF": 64,
+    "pages": 460,
+    "signets": 990,
+    "objets texte dépassant les limites de page (tolérance 0,75 pt)": 0
+  },
+  "référence TeX": "source générée depuis les Markdown et métadonnées du commit fusionné, avec Pandoc 3.7.0.2, version du runner",
+  "comparaison distincte avec l’atelier LuaTeX-1.18.0": {
+    "diagnostic détaillé": "/workspace/scratch/lecteurs-post-mep/pdf-public-932/diagnostic.json",
+    "SHA-256 diagnostic": "8de08f1e9f0b8e0421b75ff5e891b98011d96301b079ac104fad02601e5f6563",
+    "texte": "Les métadonnées et le rendu local présentent des variations de compilation. Le texte paginé, les signets et le rendu de chaque page du site correspondent exactement aux PDF de la CI officielle de la PR."
+  }
+}
