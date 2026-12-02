@@ -4,7 +4,9 @@
 
 **Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
 
-**Couverture partielle.** Les questions 1, 3, 6, 8, 15, 17.1, 19 et 22 à 24 sont traitées, ainsi que les calculs de cours des questions 18, 25 et 26. Les questions 2, 4, 5, 7, 9 à 14, 16, 17.2, 20, 21 et 27 à 33 et les interprétations biologiques de 18, 25 et 26 sont hors du périmètre de cette édition.
+**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée · 2 décembre 2026
+
+**Couverture partielle.** Sur les 45 consignes des 33 questions numérotées, 18 reçoivent une réponse complète et 3 une réponse partielle. Les questions 1, 3, 6, 8, 15, 17.1, 19 et 22 à 24 sont traitées, ainsi que les calculs de cours des questions 18, 25 et 26. Les questions 2, 4, 5, 7, 9 à 14, 16, 17.2, 20, 21 et 27 à 33 et les interprétations biologiques de 18, 25 et 26 sont hors du périmètre de cette édition.
 
 Les tableaux et les courbes se lisent à instant fixé. Pour aborder les calculs, identifier d’abord l’objet manipulé, par exemple une constante de dimension physique, une matrice de passage ou une moyenne de variables indépendantes.
 
@@ -78,7 +80,7 @@ $$
 P^{-1}=\begin{pmatrix}1&0\\-1&1\end{pmatrix}.
 $$
 
-On contrôle le signe de la case inférieure gauche en calculant la seconde ligne de $P^{-1}P$, qui vaut $(0,1)$.
+On retrouve la matrice identité dans les deux sens. La seconde ligne de $P^{-1}P$ vaut $(-1+1,1)$. Celle de $PP^{-1}$ vaut $(1-1,1)$. Dans les deux produits, la première ligne vaut $(1,0)$.
 
 ### Question 8 · Deux équations scalaires
 

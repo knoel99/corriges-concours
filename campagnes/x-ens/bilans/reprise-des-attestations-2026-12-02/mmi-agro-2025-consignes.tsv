@@ -1,0 +1,46 @@
+question	page	ligne rédaction brute	ligne rédaction guidée	couverture
+1	2	13	15	présent
+2	2			absent
+3.1	2	17	23	présent
+3.2	2	21	31	présent
+3.3	3	25	39	présent
+4.1	3			absent
+4.2	3			absent
+4.3	3			absent
+5	3			absent
+6.1	3	31	49	présent
+6.2	3	35	57	présent
+6.3	3	45	71	présent
+7	3			absent
+8	3	55	85	présent
+9	3			absent
+10	3			absent
+11.1	4			absent
+11.2	4			absent
+12	4			absent
+13	5			absent
+14	5			absent
+15.1	5	66	100	présent
+15.2	5	70	108	présent
+15.3	5	76	118	présent
+16	5			absent
+17.1	6	97	143	présent
+17.2	6			absent
+18	6	105	155	calcul de cours seul
+19	6	109	163	présent
+20	6			absent
+21	6			absent
+22	7	121	179	présent
+23.1	8	127	189	présent
+23.2	8	131	197	présent
+23.3	8	135	205	présent
+24	8	139	213	présent
+25	9	150	228	calcul de cours seul
+26	9	154	236	calcul de cours seul
+27	9			absent
+28	9			absent
+29	9			absent
+30	9			absent
+31	9			absent
+32	9			absent
+33	9			absent

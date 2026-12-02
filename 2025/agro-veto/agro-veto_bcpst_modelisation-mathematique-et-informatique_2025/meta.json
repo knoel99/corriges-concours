@@ -10,7 +10,58 @@
   "questions": 33,
   "couverture": {
     "statut": "partiel",
-    "perimetre": "Les questions 1, 3, 6, 8, 15, 17.1, 19 et 22 à 24 sont traitées, ainsi que les calculs de cours des questions 18, 25 et 26. Les questions 2, 4, 5, 7, 9 à 14, 16, 17.2, 20, 21 et 27 à 33 et les interprétations biologiques de 18, 25 et 26 sont hors du périmètre de cette édition."
+    "perimetre": "Les questions 1, 3, 6, 8, 15, 17.1, 19 et 22 à 24 sont traitées, ainsi que les calculs de cours des questions 18, 25 et 26. Les questions 2, 4, 5, 7, 9 à 14, 16, 17.2, 20, 21 et 27 à 33 et les interprétations biologiques de 18, 25 et 26 sont hors du périmètre de cette édition.",
+    "questions_entierement_traitees": [
+      "1",
+      "3.1",
+      "3.2",
+      "3.3",
+      "6.1",
+      "6.2",
+      "6.3",
+      "8",
+      "15.1",
+      "15.2",
+      "15.3",
+      "17.1",
+      "19",
+      "22",
+      "23.1",
+      "23.2",
+      "23.3",
+      "24"
+    ],
+    "questions_partiellement_traitees": [
+      "18",
+      "25",
+      "26"
+    ],
+    "questions_non_traitees": [
+      "2",
+      "4.1",
+      "4.2",
+      "4.3",
+      "5",
+      "7",
+      "9",
+      "10",
+      "11.1",
+      "11.2",
+      "12",
+      "13",
+      "14",
+      "16",
+      "17.2",
+      "20",
+      "21",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33"
+    ]
   },
   "questions_traitees": [
     "1",
@@ -76,6 +127,23 @@
       "fournisseur": "codex",
       "modifications": true,
       "perimetre": "Rédaction partielle, vérifiée sur le sujet et le rapport originaux. Les questions 1, 3, 6, 8, 15, 17.1, 19 et 22 à 24 sont traitées, ainsi que les calculs de cours des questions 18, 25 et 26. Les questions 2, 4, 5, 7, 9 à 14, 16, 17.2, 20, 21 et 27 à 33 et les interprétations biologiques de 18, 25 et 26 sont hors du périmètre de cette édition. Quatre figures originales. Contrôle des bornes et de la fusion de grilles de signaux."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "session": "oral_maths_suite",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "editions": [
+        "brut",
+        "guide"
+      ],
+      "perimetre": "Collation des 45 consignes terminales du sujet officiel avec les titres du brut et du guidé. Vérification des deux produits de matrices en 6.3 et distinction des 18 réponses intégrales, des 3 calculs partiels et des 24 consignes sans réponse."
     }
-  ]
+  ],
+  "date_revision": "2026-12-02"
 }

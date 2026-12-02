@@ -1,0 +1,643 @@
+{
+  "brut": {
+    "pages": 6,
+    "signets": 24,
+    "questions": 21,
+    "signatures_de_garde": 2,
+    "figures": 4,
+    "sha256": "dd00a177f9238952f490f02443cdd6c042770bf0df32be0e401b934c78d8cb34",
+    "destinations": [
+      [
+        1,
+        "I. Unités, variations et algèbre linéaire",
+        1,
+        "section*.1",
+        62.36,
+        527.04,
+        ""
+      ],
+      [
+        2,
+        "Question 1 · Homogénéité d'un flux",
+        1,
+        "subsection*.2",
+        62.36,
+        492.54,
+        ""
+      ],
+      [
+        2,
+        "Question 3.1 · Asymptote d'une exponentielle",
+        1,
+        "subsection*.3",
+        62.36,
+        398.62,
+        ""
+      ],
+      [
+        2,
+        "Question 3.2 · Tangente initiale",
+        1,
+        "subsection*.4",
+        62.36,
+        324.52,
+        ""
+      ],
+      [
+        2,
+        "Question 3.3 · Les deux allures possibles",
+        1,
+        "subsection*.5",
+        62.36,
+        254.54,
+        ""
+      ],
+      [
+        2,
+        "Question 6.1 · Valeurs propres et directions propres",
+        2,
+        "subsection*.7",
+        62.36,
+        560.19,
+        ""
+      ],
+      [
+        2,
+        "Question 6.2 · Matrice de passage",
+        2,
+        "subsection*.8",
+        62.36,
+        460.49,
+        ""
+      ],
+      [
+        2,
+        "Question 6.3 · Inversion",
+        2,
+        "subsection*.9",
+        62.36,
+        319.36,
+        ""
+      ],
+      [
+        2,
+        "Question 8 · Deux équations scalaires",
+        2,
+        "subsection*.10",
+        62.36,
+        175.81,
+        ""
+      ],
+      [
+        1,
+        "II. Lois de probabilité",
+        3,
+        "section*.11",
+        62.36,
+        779.53,
+        ""
+      ],
+      [
+        2,
+        "Question 15.1 · Identifier la loi de mystere",
+        3,
+        "subsection*.12",
+        62.36,
+        755.62,
+        ""
+      ],
+      [
+        2,
+        "Question 15.2 · Repérer et corriger le décalage de l'équation (13)",
+        3,
+        "subsection*.13",
+        62.36,
+        672.63,
+        ""
+      ],
+      [
+        2,
+        "Question 15.3 · Simuler une loi discrète finie",
+        3,
+        "subsection*.15",
+        62.36,
+        383.59,
+        ""
+      ],
+      [
+        2,
+        "Question 17.1 · Absence de mémoire",
+        4,
+        "subsection*.16",
+        62.36,
+        779.53,
+        ""
+      ],
+      [
+        2,
+        "Question 18 · Espérance de la loi exponentielle",
+        4,
+        "subsection*.17",
+        62.36,
+        675.99,
+        ""
+      ],
+      [
+        2,
+        "Question 19 · Transformer une uniforme",
+        4,
+        "subsection*.18",
+        62.36,
+        609.75,
+        ""
+      ],
+      [
+        1,
+        "III. Grilles temporelles et moyennes",
+        4,
+        "section*.19",
+        62.36,
+        479.05,
+        ""
+      ],
+      [
+        2,
+        "Question 22 · Moyenner deux fonctions en escalier",
+        4,
+        "subsection*.20",
+        62.36,
+        445.66,
+        ""
+      ],
+      [
+        2,
+        "Question 23.1 · Date propre au premier signal",
+        4,
+        "subsection*.22",
+        62.36,
+        148.11,
+        ""
+      ],
+      [
+        2,
+        "Question 23.2 · Date commune",
+        5,
+        "subsection*.23",
+        62.36,
+        779.53,
+        ""
+      ],
+      [
+        2,
+        "Question 23.3 · Sortie et invariant de la fusion",
+        5,
+        "subsection*.24",
+        62.36,
+        690.86,
+        ""
+      ],
+      [
+        2,
+        "Question 24 · Mettre à jour une moyenne en ligne",
+        5,
+        "subsection*.25",
+        62.36,
+        566.17,
+        ""
+      ],
+      [
+        2,
+        "Question 25 · Interpréter deux moments à temps fixé",
+        5,
+        "subsection*.26",
+        62.36,
+        420.95,
+        ""
+      ],
+      [
+        2,
+        "Question 26 · Moyenne empirique, variance et convergence",
+        5,
+        "subsection*.27",
+        62.36,
+        335.42,
+        ""
+      ]
+    ]
+  },
+  "guide": {
+    "pages": 7,
+    "signets": 45,
+    "questions": 21,
+    "signatures_de_garde": 2,
+    "figures": 4,
+    "sha256": "440224a8654a6c9317681b9ba82742ef09ef73640eb08a56c9c58b770763900a",
+    "destinations": [
+      [
+        1,
+        "I. Unités, variations et algèbre linéaire",
+        1,
+        "section*.1",
+        62.36,
+        484.53,
+        ""
+      ],
+      [
+        2,
+        "Question 1 · Homogénéité d'un flux",
+        1,
+        "subsection*.2",
+        62.36,
+        450.2,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        1,
+        "subsubsection*.3",
+        62.36,
+        398.0,
+        ""
+      ],
+      [
+        2,
+        "Question 3.1 · Asymptote d'une exponentielle",
+        1,
+        "subsection*.4",
+        62.36,
+        306.74,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        1,
+        "subsubsection*.5",
+        62.36,
+        238.05,
+        ""
+      ],
+      [
+        2,
+        "Question 3.2 · Tangente initiale",
+        1,
+        "subsection*.6",
+        62.36,
+        169.67,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        1,
+        "subsubsection*.7",
+        62.36,
+        117.18,
+        ""
+      ],
+      [
+        2,
+        "Question 3.3 · Les deux allures possibles",
+        2,
+        "subsection*.8",
+        62.36,
+        779.53,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        2,
+        "subsubsection*.9",
+        62.36,
+        731.82,
+        ""
+      ],
+      [
+        2,
+        "Question 6.1 · Valeurs propres et directions propres",
+        2,
+        "subsection*.11",
+        62.36,
+        427.83,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        2,
+        "subsubsection*.12",
+        62.36,
+        371.23,
+        ""
+      ],
+      [
+        2,
+        "Question 6.2 · Matrice de passage",
+        2,
+        "subsection*.13",
+        62.36,
+        276.16,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        2,
+        "subsubsection*.14",
+        62.36,
+        222.27,
+        ""
+      ],
+      [
+        2,
+        "Question 6.3 · Inversion",
+        3,
+        "subsection*.15",
+        62.36,
+        779.53,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        3,
+        "subsubsection*.16",
+        62.36,
+        731.95,
+        ""
+      ],
+      [
+        2,
+        "Question 8 · Deux équations scalaires",
+        3,
+        "subsection*.17",
+        62.36,
+        590.8,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        3,
+        "subsubsection*.18",
+        62.36,
+        536.9,
+        ""
+      ],
+      [
+        1,
+        "II. Lois de probabilité",
+        3,
+        "section*.19",
+        62.36,
+        412.07,
+        ""
+      ],
+      [
+        2,
+        "Question 15.1 · Identifier la loi de mystere",
+        3,
+        "subsection*.20",
+        62.36,
+        379.72,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        3,
+        "subsubsection*.21",
+        62.36,
+        326.3,
+        ""
+      ],
+      [
+        2,
+        "Question 15.2 · Repérer et corriger le décalage de l'équation (13)",
+        3,
+        "subsection*.22",
+        62.36,
+        244.76,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        3,
+        "subsubsection*.23",
+        62.36,
+        177.47,
+        ""
+      ],
+      [
+        2,
+        "Question 15.3 · Simuler une loi discrète finie",
+        4,
+        "subsection*.25",
+        62.36,
+        620.07,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        4,
+        "subsubsection*.26",
+        62.36,
+        552.73,
+        ""
+      ],
+      [
+        2,
+        "Question 17.1 · Absence de mémoire",
+        4,
+        "subsection*.27",
+        62.36,
+        268.13,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        4,
+        "subsubsection*.28",
+        62.36,
+        212.91,
+        ""
+      ],
+      [
+        2,
+        "Question 18 · Espérance de la loi exponentielle",
+        4,
+        "subsection*.29",
+        62.36,
+        104.22,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        5,
+        "subsubsection*.30",
+        62.36,
+        779.53,
+        ""
+      ],
+      [
+        2,
+        "Question 19 · Transformer une uniforme",
+        5,
+        "subsection*.31",
+        62.36,
+        719.95,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        5,
+        "subsubsection*.32",
+        62.36,
+        651.91,
+        ""
+      ],
+      [
+        1,
+        "III. Grilles temporelles et moyennes",
+        5,
+        "section*.33",
+        62.36,
+        517.93,
+        ""
+      ],
+      [
+        2,
+        "Question 22 · Moyenner deux fonctions en escalier",
+        5,
+        "subsection*.34",
+        62.36,
+        483.9,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        5,
+        "subsubsection*.35",
+        62.36,
+        430.48,
+        ""
+      ],
+      [
+        2,
+        "Question 23.1 · Date propre au premier signal",
+        5,
+        "subsection*.37",
+        62.36,
+        130.51,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        6,
+        "subsubsection*.38",
+        62.36,
+        779.53,
+        ""
+      ],
+      [
+        2,
+        "Question 23.2 · Date commune",
+        6,
+        "subsection*.39",
+        62.36,
+        694.21,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        6,
+        "subsubsection*.40",
+        62.36,
+        641.85,
+        ""
+      ],
+      [
+        2,
+        "Question 23.3 · Sortie et invariant de la fusion",
+        6,
+        "subsection*.41",
+        62.36,
+        549.37,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        6,
+        "subsubsection*.42",
+        62.36,
+        496.89,
+        ""
+      ],
+      [
+        2,
+        "Question 24 · Mettre à jour une moyenne en ligne",
+        6,
+        "subsection*.43",
+        62.36,
+        376.71,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        6,
+        "subsubsection*.44",
+        62.36,
+        324.82,
+        ""
+      ],
+      [
+        2,
+        "Question 25 · Interpréter deux moments à temps fixé",
+        6,
+        "subsection*.45",
+        62.36,
+        184.01,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        6,
+        "subsubsection*.46",
+        62.36,
+        131.64,
+        ""
+      ],
+      [
+        2,
+        "Question 26 · Moyenne empirique, variance et convergence",
+        7,
+        "subsection*.47",
+        62.36,
+        779.53,
+        ""
+      ],
+      [
+        3,
+        "Solution",
+        7,
+        "subsubsection*.48",
+        62.36,
+        719.82,
+        ""
+      ]
+    ]
+  }
+}
