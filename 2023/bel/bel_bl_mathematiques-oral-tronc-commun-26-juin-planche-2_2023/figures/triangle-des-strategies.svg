@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="245" viewBox="0 0 510 245" role="img" aria-labelledby="titre info">
+<title id="titre">La stratégie d’Alice dans le triangle des probabilités</title><desc id="info">Chaque sommet correspond à un signe toujours choisi. Le point intérieur pondère pierre, feuille et ciseaux dans les proportions trois, deux et un.</desc>
+<rect width="510" height="245" fill="white"/><path d="M92 181 L390 181 L241 42 Z" fill="#e1edef" stroke="#285362" stroke-width="2.5"/>
+<circle cx="216.17" cy="157.83" r="5" fill="#994e22"/><path d="M219 154 L255 130" stroke="#994e22" stroke-width="1.5"/>
+<g fill="#193742" font-family="DejaVu Sans,sans-serif" font-size="16"><text x="60" y="207">Pierre</text><text x="365" y="207">Feuille</text><text x="211" y="31">Ciseaux</text><text x="255" y="125">(1/2, 1/3, 1/6)</text></g></svg>
