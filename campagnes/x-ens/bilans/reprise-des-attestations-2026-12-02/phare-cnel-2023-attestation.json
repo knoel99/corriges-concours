@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-02T15:30:59+00:00",
+  "base": "39b57bb3b7439aff19e7ceae5bbb5a4f3dffdb8f",
+  "slug": "ens-psl_cnel-lettres_le-phare-antique-de-boulogne-sur-mer_2023",
+  "état_public_antérieur": {
+    "date": "2026-12-02T15:28:31.905026+00:00",
+    "commit public": "727e9c3064f17c35cac51752f0366860575e4148",
+    "intitulé": "Commenter les dossiers d’Olympie et de Boulogne au CNEL 2023 (#441)",
+    "URL": "https://github.com/knoel99/corriges-concours/commit/727e9c3064f17c35cac51752f0366860575e4148",
+    "périmètre": [
+      {
+        "nom": "brut.md",
+        "GitHub et ancienne paire": "3620c14c7225fe240b9cf94ea15b70021a4d8f7c19d2c74a24fd269efbd11725",
+        "source": "https://raw.githubusercontent.com/knoel99/corriges-concours/727e9c3064f17c35cac51752f0366860575e4148/2023/ens-psl/ens-psl_cnel-lettres_le-phare-antique-de-boulogne-sur-mer_2023/brut.md",
+        "URL_site": "https://sujet-corriges.ai/api/catalog/documents/corriges/ens-psl_cnel-lettres_le-phare-antique-de-boulogne-sur-mer_2023/brut.md",
+        "SHA256_site": "e9cacb4ddbdefccbab4408635c40297eac4c5c054dcd9b0e18b3e7b0bc30804e"
+      },
+      {
+        "nom": "guide.md",
+        "GitHub et ancienne paire": "f15b1b35d2a0b0cf7f5dde95b6885fed4e179e3f82b5d6760404c59f83a3b9f0",
+        "source": "https://raw.githubusercontent.com/knoel99/corriges-concours/727e9c3064f17c35cac51752f0366860575e4148/2023/ens-psl/ens-psl_cnel-lettres_le-phare-antique-de-boulogne-sur-mer_2023/guide.md",
+        "URL_site": "https://sujet-corriges.ai/api/catalog/documents/corriges/ens-psl_cnel-lettres_le-phare-antique-de-boulogne-sur-mer_2023/guide.md",
+        "SHA256_site": "874bec7dd1342e66f9ba7635b3158e35d943b16cb307065a5b3274a7bdbb2aef"
+      },
+      {
+        "nom": "meta.json",
+        "GitHub et ancienne paire": "4f28091688bc3b3994b1b6cd3fbf03c1c77df904ed6bdc96f6506b4f74e21a55",
+        "source": "https://raw.githubusercontent.com/knoel99/corriges-concours/727e9c3064f17c35cac51752f0366860575e4148/2023/ens-psl/ens-psl_cnel-lettres_le-phare-antique-de-boulogne-sur-mer_2023/meta.json"
+      },
+      {
+        "nom": "figures/temoins-de-la-tour.svg",
+        "GitHub et ancienne paire": "3260c4b7d27a4070fbd422346e575e9ba1fe9e303e82e12cbfcd73c2448e2999",
+        "source": "https://raw.githubusercontent.com/knoel99/corriges-concours/727e9c3064f17c35cac51752f0366860575e4148/2023/ens-psl/ens-psl_cnel-lettres_le-phare-antique-de-boulogne-sur-mer_2023/figures/temoins-de-la-tour.svg"
+      }
+    ]
+  },
+  "dispositif": "Trois pages numérotées, dont deux extraits bilingues et deux gravures avec légendes. Aucun renvoi à une autre annexe.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "session": "astra_lettres",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-11-24",
+      "modifications": true,
+      "perimetre": "Commentaire croisé de Suétone, des annales de 811 et des deux gravures de Grimm et Châtillon, identification, datation et projet hypothétique."
+    },
+    {
+      "phase": "autocontrole",
+      "session": "astra_lettres",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-11-24",
+      "modifications": true,
+      "perimetre": "Vérification de la consigne et de ses limites contre le fac-similé officiel, des références et du schéma intégré aux deux éditions."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "session": "theme2017",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "editions": [
+        "brut",
+        "guide"
+      ],
+      "perimetre": "Relecture du sujet CNEL du 7 juin 2023, de ses deux extraits bilingues et des deux gravures originales en page 3. Analyse des formes latines de la finalité et de l’action datée. Lecture de l’enceinte au pied de la Tour d’Ordre, confrontation à IA62000334, développement du projet de recherche et de deux questions de guidage."
+    }
+  ],
+  "éditions": {
+    "brut": {
+      "pages": 3,
+      "signets": 4,
+      "signatures": [
+        "Rédaction · GPT-6.2 Astra Ultra · vitesse non renseignée",
+        "Autocontrôle · GPT-6.2 Astra Ultra · vitesse non renseignée",
+        "Révision (tour 1) · GPT-6.2 Astra Ultra · vitesse non renseignée"
+      ],
+      "figures": [
+        {
+          "page": 3,
+          "fichier": "figures/temoins-de-la-tour.svg",
+          "pixels du formulaire isolé": "177ee25841c3c5f553429fcd27caec476cc74ad26d1f4c3ad38a0bbfd379628c",
+          "empreinte du flux vectoriel": "4f3669673fb005a9293704baf42aecae4c6caa256b688dc844557744a7a0d218",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": true
+        }
+      ],
+      "SHA256 du PDF": "b68fb8285fd819d8b93d47991d641de3da9b99625a22167281d87b10be79cd64",
+      "SHA256 Markdown": "252798ee55439126966f83afc9afac80274abb2ec31a1ce12bce65aef68d1328",
+      "SHA256 TeX": "7d28acecc804163f8261126432069745ad32cd1edf7d68145096ea87559a5e99"
+    },
+    "guide": {
+      "pages": 4,
+      "signets": 5,
+      "signatures": [
+        "Rédaction · GPT-6.2 Astra Ultra · vitesse non renseignée",
+        "Autocontrôle · GPT-6.2 Astra Ultra · vitesse non renseignée",
+        "Révision (tour 1) · GPT-6.2 Astra Ultra · vitesse non renseignée"
+      ],
+      "figures": [
+        {
+          "page": 2,
+          "fichier": "figures/temoins-de-la-tour.svg",
+          "pixels du formulaire isolé": "177ee25841c3c5f553429fcd27caec476cc74ad26d1f4c3ad38a0bbfd379628c",
+          "empreinte du flux vectoriel": "4f3669673fb005a9293704baf42aecae4c6caa256b688dc844557744a7a0d218",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": true
+        }
+      ],
+      "SHA256 du PDF": "e8f25f21aff8a9752470f87aac7b8646b2e50d871e857bd8f5b839b9eddb020e",
+      "SHA256 Markdown": "7274cb03d0a9a716ec3432c9f4c95e6a4233664ffc7ebabaea9ba125e9f71240",
+      "SHA256 TeX": "0a1d1c6484e58fb205e0b4f98a43a214ee2b62c1f33a4c45e4f26285f6556357"
+    }
+  },
+  "sujet_SHA256": "e634128b9be9bac2902c7fe587e9a71e163eb2a683319acac4f7258b15150741",
+  "notice_Mérimée_SHA256": "5734f8d1979f2039db500a00000ab31d030e1ce1e89a5f1a91b3c8f0a620a286",
+  "index_ENS_SHA256": "991c8eaba044cfa45f3d9d3507d274836bff57c71e8dbcbb5f1ddda368e9d586",
+  "rapport": "L’index ENS lie le rapport saisonnier du département. Son texte complet indexé a été consulté et conservé. Aucun binaire du rapport récupéré. L’adresse de l’ENS renvoie 404.",
+  "site_inventaire_régional": "Réponse HTTP 200 avec page de vérification de connexion. Le dossier Mérimée du ministère contient la description effectivement utilisée.",
+  "lecteurs_locaux": {
+    "site": "http://127.0.0.1:39175",
+    "revision_declaree": "fc69e3f82a4243ae27c54a131fb2f54630322c5b",
+    "sources_attendues": {
+      "ens-psl_cnel-lettres_le-phare-antique-de-boulogne-sur-mer_2023": {
+        "brut.md": "252798ee55439126966f83afc9afac80274abb2ec31a1ce12bce65aef68d1328",
+        "guide.md": "7274cb03d0a9a716ec3432c9f4c95e6a4233664ffc7ebabaea9ba125e9f71240",
+        "meta.json": "36496e643d3d4d860ec3eb34dd2fedd57704c72fe44168f46278b109e8f61fda",
+        "figures/temoins-de-la-tour.svg": "3260c4b7d27a4070fbd422346e575e9ba1fe9e303e82e12cbfcd73c2448e2999"
+      }
+    },
+    "sortie_UTC": "2026-12-02T15:29:53+00:00",
+    "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+    "routes": 11,
+    "conformes": 11,
+    "anomalies": [],
+    "journal": "recu.jsonl"
+  },
+  "SHA256 du patch": "44caea9452291b3d248000cee859a7ab7ded2e3c2141503a9efa478ef3d36021",
+  "lecture seule, git apply --check sur W": "39b57bb3b7439aff19e7ceae5bbb5a4f3dffdb8f"
+}
