@@ -8,6 +8,8 @@
 
 **Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
 
+**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+
 **Problématique commune** : les deux articles (*Courrier picard*, 20 décembre 2025 ; *The Irish Times*, 10 janvier 2026) exposent les inquiétudes des agriculteurs européens face à l'accord UE-Mercosur. La partie I en restitue la nature, en anglais et avec ses propres mots ; la partie II demande une argumentation personnelle sur l'un des deux sujets au choix, que l'on traite ici tous les deux.
 
 Durée : 2 heures, sans document ni appareil. Barème : partie I sur 10, partie II sur 10. Longueur imposée pour chaque partie : 220 mots ± 10 %, soit 198 à 242 mots, nombre de mots indiqué à la fin. Le candidat ne traite qu'un des deux sujets d'expression et en indique le numéro. Nombre de mots : suites de caractères séparées par des espaces (mot à trait d'union = un mot, nombre = un mot, ponctuation seule non comptée).
@@ -24,9 +26,9 @@ Their first concern is price competition. As the Courrier picard notes, the deal
 
 Farmers also denounce unfair competition. John Curran questions the identification and traceability of imported cattle, compliance with European rules on hormones and antibiotics, and the effectiveness of inspections. They demand equivalent standards and fear that lower-quality, possibly unsafe meat will reach European consumers.
 
-Finally, both articles suggest that farmers feel sacrificed by their leaders. The deal mainly serves European industry, since Germany hopes to sell more cars and its chemical sector is impatient, while Mercosur countries mostly export farm produce. Despite tractor protests in France and in Brussels, the signing was postponed in December. The January report says the EU endorsed the agreement despite Ireland’s opposition. The Courrier picard therefore turns to consumers instead.
+Finally, both articles suggest that farmers feel sacrificed by their leaders. The deal mainly serves European industry, since Germany hopes to sell more cars and its chemical sector is impatient, while Mercosur countries mostly export farm produce. In December the Courrier picard credits the protests with delaying the signing and urges shoppers to buy locally. The January report recalls the protests in Brussels and says the EU backed the deal despite Ireland’s opposition.
 
-**(222 words)**
+**(224 words)**
 
 ## II — Expression écrite
 
