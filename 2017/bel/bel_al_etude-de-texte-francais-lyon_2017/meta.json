@@ -32,7 +32,7 @@
       "legende": "Qui occupe la place du spectateur ?"
     }
   ],
-  "date_revision": "2026-11-25",
+  "date_revision": "2026-12-02",
   "contributions": [
     {
       "phase": "lecture_rapport_jury",
@@ -82,6 +82,25 @@
       "date": "2026-11-25",
       "modifications": true,
       "perimetre": "Bouvier, séance de radiographie et réversibilité des places de patient et de spectateur."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 2,
+      "session": "theme2017",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Comparaison des deux éditions aux 51 lignes et aux trois notes du sujet, ainsi qu’aux pages 1 à 7 du rapport. Correction de la chronologie des soins et du référent de l’horoscope. Analyse de l’écart entre récit et expérience, des pronostics du patient et du médecin, et des images du rongement."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Commentaire littéraire et stylistique de l’extrait entier du Poisson-scorpion, pages 4 et 5 du fascicule, lignes 1 à 51 et trois notes.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/francais-lyon-2017-bouvier-controle.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/cbb6bd68a4c99c86afe97c2247e306f416d0f467/2017/bel/bel_al_etude-de-texte-francais-lyon_2017/meta.json"
+  }
 }
