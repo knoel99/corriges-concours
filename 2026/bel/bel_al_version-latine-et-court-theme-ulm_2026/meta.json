@@ -78,7 +78,30 @@
       "date": "2026-11-25",
       "modifications": true,
       "perimetre": "Court thème, chronologie du récit et temps relatifs dans les infinitives de Racine."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 2,
+      "session": "elvi_preuves",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Collation des cinq périodes de la version de Tite-Live et des deux phrases du court thème de Racine, en entier, dans les deux éditions, avec le sujet J. 26 1104 p. 2 et les trois pages du rapport d’option. Correction de l’objet repris par eam, de la portée finale de ne et du sujet animi. Contrôle de la négation, du discours indirect, des trois lieux et des deux plans temporels du thème. Précision de la figure sur intulisse et reperire."
     }
   ],
-  "date_revision": "2026-11-25"
+  "date_revision": "2026-12-02",
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "I. Version de Tite-Live, de Qui regno à praeficere.",
+      "II. Court thème de Racine, de Combien Euripide à parmi les Égyptiens."
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "Collation des cinq périodes de la version de Tite-Live et des deux phrases du court thème de Racine, en entier, dans les deux éditions, avec le sujet J. 26 1104 p. 2 et les trois pages du rapport d’option. Correction de l’objet repris par eam, de la portée finale de ne et du sujet animi. Contrôle de la négation, du discours indirect, des trois lieux et des deux plans temporels du thème. Précision de la figure sur intulisse et reperire.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/latin-specialites-ulm-segments.tsv"
+  }
 }

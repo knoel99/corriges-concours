@@ -10,15 +10,17 @@
 
 **Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
 
+**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+
 ## Le règne de Numa et l’Hélène d’Euripide
 
 ### I. Version · Tite-Live
 
-Ainsi entré en possession du pouvoir royal, Numa entreprend de donner à la ville nouvelle, fondée par la force des armes, une fondation toute neuve, celle du droit, des lois et des mœurs. Il voyait qu’en pleine guerre on ne pouvait s’y accoutumer. À ses yeux, le service des armes rendait les esprits farouches et il fallait adoucir ce peuple fier en lui faisant perdre l’habitude des armes. Il fit donc construire, au bas de l’Argilète, le temple de Janus pour signaler la paix et la guerre. Ouvert, il indiquerait que la cité était en armes. Fermé, que tous les peuples d’alentour étaient en paix.
+Ainsi devenu maître de la ville nouvelle fondée par la force des armes, Numa, désormais roi, entreprend de la fonder à nouveau par le droit, les lois et les mœurs. Il voyait qu’en temps de guerre le peuple ne pouvait s’accoutumer à ces lois et à ces mœurs. À ses yeux, le service des armes rendait les esprits farouches et il fallait adoucir ce peuple fier en lui faisant perdre l’habitude des armes. Il fit donc construire, au bas de l’Argilète, le temple de Janus pour signaler la paix et la guerre. Ouvert, il indiquerait que la cité était en armes. Fermé, que tous les peuples d’alentour étaient en paix.
 
 Depuis le règne de Numa, le temple a ensuite été fermé deux fois. La première, sous le consulat de Titus Manlius, après la fin de la première guerre punique. La seconde, ce que les dieux ont accordé à notre génération de voir, après la guerre d’Actium, quand l’empereur César Auguste eut établi la paix sur terre et sur mer.
 
-Une fois le temple fermé, Numa avait uni par des alliances et des traités les cœurs de tous ses voisins. Délivré de tout souci quant aux dangers extérieurs, il craignit que l’oisiveté ne donnât libre cours aux passions que contenaient auparavant la peur de l’ennemi et la discipline militaire. Avant toute chose, jugea-t-il, il fallait inspirer la crainte des dieux, moyen d’une efficacité extrême auprès d’une foule inexpérimentée et encore fruste en ces temps reculés.
+Le temple fermé, Numa s’était attaché, par des alliances et des traités, tous les peuples voisins. Délivré de tout souci quant aux dangers extérieurs, il jugea qu’il fallait, avant toute chose, inspirer la crainte des dieux. Il voulait ainsi éviter que les esprits, jusque-là contenus par la peur de l’ennemi et la discipline militaire, ne s’abandonnent aux excès dans l’oisiveté. C’était un moyen d’une efficacité extrême auprès d’une foule inexpérimentée et encore fruste en ces temps reculés.
 
 Comme cette crainte ne pouvait pénétrer dans les esprits sans quelque récit inventé de prodige, il feint d’avoir la nuit des entretiens avec la déesse Égérie. C’est sur ses avis, dit-il, qu’il établit les rites les plus agréables aux dieux et qu’il assigne à chacune des divinités ses propres prêtres.
 

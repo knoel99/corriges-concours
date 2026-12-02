@@ -1,0 +1,31 @@
+identifiant	édition	version	rang	niveau	titre	page	destination	x destination pt	y destination pt (coordonnée PDF pour un lien nommé)	titre à la destination	observation
+bel_al_version-latine-et-court-theme-ulm_2026	brut	production	1	1	Le règne de Numa et l'Hélène d'Euripide	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bel_al_version-latine-et-court-theme-ulm_2026	brut	production	2	2	I. Version · Tite-Live	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bel_al_version-latine-et-court-theme-ulm_2026	brut	production	3	2	II. Court thème · Racine	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bel_al_version-latine-et-court-theme-ulm_2026	brut	recompilation	1	1	Le règne de Numa et l'Hélène d'Euripide	1	section*.1	62.36	553.81	oui	
+bel_al_version-latine-et-court-theme-ulm_2026	brut	recompilation	2	2	I. Version · Tite-Live	1	subsection*.2	62.36	520.16	oui	
+bel_al_version-latine-et-court-theme-ulm_2026	brut	recompilation	3	2	II. Court thème · Racine	1	subsection*.3	62.36	214.73	oui	
+bel_al_version-latine-et-court-theme-ulm_2026	guide	production	1	1	Deux exercices en cinq heures	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bel_al_version-latine-et-court-theme-ulm_2026	guide	production	2	1	I. Construire la version	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bel_al_version-latine-et-court-theme-ulm_2026	guide	production	3	1	II. Construire le thème	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bel_al_version-latine-et-court-theme-ulm_2026	guide	production	4	1	Proposition complète	2	figure.caption.1	62.36	749.44	non	titre absent de la zone de destination
+bel_al_version-latine-et-court-theme-ulm_2026	guide	production	5	2	I. Version · Tite-Live	2	figure.caption.1	62.36	749.44	non	titre absent de la zone de destination
+bel_al_version-latine-et-court-theme-ulm_2026	guide	production	6	2	II. Court thème · Racine	2	figure.caption.1	62.36	749.44	non	titre absent de la zone de destination
+bel_al_version-latine-et-court-theme-ulm_2026	guide	recompilation	1	1	Deux exercices en cinq heures	1	section*.1	62.36	546.58	oui	
+bel_al_version-latine-et-court-theme-ulm_2026	guide	recompilation	2	1	I. Construire la version	1	section*.2	62.36	440.09	oui	
+bel_al_version-latine-et-court-theme-ulm_2026	guide	recompilation	3	1	II. Construire le thème	2	section*.3	62.36	725.27	oui	
+bel_al_version-latine-et-court-theme-ulm_2026	guide	recompilation	4	1	Proposition complète	3	section*.5	62.36	779.53	oui	
+bel_al_version-latine-et-court-theme-ulm_2026	guide	recompilation	5	2	I. Version · Tite-Live	3	subsection*.6	62.36	755.62	oui	
+bel_al_version-latine-et-court-theme-ulm_2026	guide	recompilation	6	2	II. Court thème · Racine	3	subsection*.7	62.36	447.52	oui	
+bel_al_version-latine-lyon_2026	brut	production	1	1	Les feux du ciel selon Manilius	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bel_al_version-latine-lyon_2026	brut	recompilation	1	1	Les feux du ciel selon Manilius	1	section*.1	62.36	546.58	oui	
+bel_al_version-latine-lyon_2026	guide	production	1	1	Lire le poème en prose	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bel_al_version-latine-lyon_2026	guide	production	2	1	Vers 1 à 8 · Des champs aux villes	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bel_al_version-latine-lyon_2026	guide	production	3	1	Vers 9 à 16 · Athènes portée en terre	2	figure.caption.1	62.36	786.3	non	titre absent de la zone de destination
+bel_al_version-latine-lyon_2026	guide	production	4	1	Vers 17 à 28 · Comprendre la comparaison historique	2	figure.caption.1	62.36	786.3	non	titre absent de la zone de destination
+bel_al_version-latine-lyon_2026	guide	production	5	1	Traduction suivie	2	figure.caption.1	62.36	786.3	non	titre absent de la zone de destination
+bel_al_version-latine-lyon_2026	guide	recompilation	1	1	Lire le poème en prose	1	section*.1	62.36	546.58	oui	
+bel_al_version-latine-lyon_2026	guide	recompilation	2	1	Vers 1 à 8 · Des champs aux villes	1	section*.2	62.36	440.1	oui	
+bel_al_version-latine-lyon_2026	guide	recompilation	3	1	Vers 9 à 16 · Athènes portée en terre	2	section*.4	62.36	432.96	oui	
+bel_al_version-latine-lyon_2026	guide	recompilation	4	1	Vers 17 à 28 · Comprendre la comparaison historique	2	section*.5	62.36	186.07	oui	
+bel_al_version-latine-lyon_2026	guide	recompilation	5	1	Traduction suivie	3	section*.6	62.36	684.76	oui	

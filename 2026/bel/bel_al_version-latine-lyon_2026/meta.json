@@ -78,7 +78,30 @@
       "date": "2026-11-25",
       "modifications": true,
       "perimetre": "Manilius, articulation des deux exemples historiques et du retour aux présages."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 2,
+      "session": "historiques",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Collation des 28 vers et des dix notes avec les deux éditions et le rapport écrit de Lyon, pages 2 à 4. Révision de la conduite des bœufs, de la chute des Athéniens et des devoirs envers autrui, des deux sujets de aegrotet et des derniers vers. Distinction entre la glose de pacis et le contexte historique de la peste. Correction du schéma pour rendre l’alternative introduite par aut et la rareté des héritiers."
     }
   ],
-  "date_revision": "2026-11-25"
+  "date_revision": "2026-12-02",
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Version. Les 28 vers de Manilius, de Numquam à finemque minata est, avec les dix notes de la page 4."
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "Collation des 28 vers et des dix notes avec les deux éditions et le rapport écrit de Lyon, pages 2 à 4. Révision de la conduite des bœufs, de la chute des Athéniens et des devoirs envers autrui, des deux sujets de aegrotet et des derniers vers. Distinction entre la glose de pacis et le contexte historique de la peste. Correction du schéma pour rendre l’alternative introduite par aut et la rareté des héritiers.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/latin-specialites-lyon-vers.tsv"
+  }
 }
