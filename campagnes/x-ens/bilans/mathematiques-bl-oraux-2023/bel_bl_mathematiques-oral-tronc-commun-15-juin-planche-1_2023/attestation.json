@@ -1,0 +1,101 @@
+{
+  "date_UTC": "2026-12-02T15:08:50+00:00",
+  "sujet": "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-1_2023",
+  "phase": "Rédaction originale des deux éditions",
+  "session": "theme2017",
+  "modèle": "gpt-6.2-astra",
+  "effort": "ultra",
+  "vitesse": null,
+  "couverture": 9,
+  "rapport_page_PDF": 5,
+  "source_APML": {
+    "slug": "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-1_2023",
+    "jour de juin": "15",
+    "planche": "1",
+    "titre physique": "Planche 1 du 15/6/23",
+    "URL officielle": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_15_juin_mathematiques_1.pdf",
+    "capture de l’original": "https://web.archive.org/web/20241106092444id_/https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_15_juin_mathematiques_1.pdf",
+    "empreinte CDX SHA-1 en base32": "CZAAPMJ2LUHCKSTYPAJIMKZSSPJLLJML",
+    "SHA-256 original": "14c09196846235d050d7c83abcac56233b1230a25c9930ec052abd4907f02507",
+    "page du recueil APML": "3",
+    "SHA-256 pixels du recueil à 72 ppp en gris": "a96708d8a67c2aed3a005c1709c19a38d860c9d45dd34ac8ccd615430084801f"
+  },
+  "énoncé_et_recueil_pixels_égaux": true,
+  "statut_fiche_avant_publication": {
+    "URL": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-1_2023",
+    "HTTP": 404,
+    "heure_UTC": "2026-12-02T15:07:47.062406+00:00",
+    "lien_sujet_officiel_dans_html": false,
+    "lien_rapport_officiel_dans_html": false
+  },
+  "catalogue": {
+    "slug": "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-1_2023",
+    "sujet": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_15_juin_mathematiques_1.pdf",
+    "rapport": "https://www.ens.psl.eu/sites/default/files/2023_bl_rapport_oral_mathematiques.pdf",
+    "base": "9522f7756e3d13725d30db62fd7d3f9debe4dbf8",
+    "occurrences": 1
+  },
+  "contrôle_des_lecteurs": {
+    "site": "http://127.0.0.1:39031",
+    "revision_declaree": "9522f7756e3d13725d30db62fd7d3f9debe4dbf8",
+    "sources_attendues": {
+      "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-1_2023": {
+        "brut.md": "c99dcb78480f0b06530fa0ac20ae733698063c79cd5aad7f4f5533b4744cf71e",
+        "guide.md": "3e2db7a72a78a612599b8d01972d1698500b6c2c8f556ab1ea75080642768ee9",
+        "meta.json": "9bf31da66c492ee9bd7e00b555d65bb8427385f56bfa32502aba09c5fcd80a26",
+        "figures/ecarts-des-coefficients.svg": "7ba13eb08b896c4cc3e6cb97ac4b58c0182866d6c59585fcd6fe4631a2829ec7"
+      }
+    },
+    "sortie_UTC": "2026-12-02T15:08:00+00:00",
+    "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+    "routes": 11,
+    "conformes": 11,
+    "anomalies": [],
+    "journal": "recu.jsonl"
+  },
+  "PDF": [
+    {
+      "édition": "brut",
+      "pages": "2",
+      "signets contrôlés au titre": "11",
+      "questions": "9",
+      "page de la figure": "2",
+      "SHA-256 PDF": "e502d3f4fc021de9dfab581e79e3904eff253c830c8b2cbb9b1d3a7ffa9b0a59",
+      "SHA-256 Markdown": "c99dcb78480f0b06530fa0ac20ae733698063c79cd5aad7f4f5533b4744cf71e",
+      "tracés_vectoriels_authentifiés_et_visibles": [
+        {
+          "page": 2,
+          "fichier": "figures/ecarts-des-coefficients.svg",
+          "pixels du formulaire isolé": "f1adbe8e04d1c88b916e366797bbeec084ce71cf14bdbc2eb95139e29697682c",
+          "empreinte du flux vectoriel": "862fce8dcbe1bc9bb29ee8f39269f11a4a612f77e2481eab8d2dc36debb40dff",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": true
+        }
+      ]
+    },
+    {
+      "édition": "guide",
+      "pages": "4",
+      "signets contrôlés au titre": "22",
+      "questions": "9",
+      "page de la figure": "4",
+      "SHA-256 PDF": "d28459f415d80a54654cadeee50bea663dca0ebe080670c179fb4b6475b730a6",
+      "SHA-256 Markdown": "3e2db7a72a78a612599b8d01972d1698500b6c2c8f556ab1ea75080642768ee9",
+      "tracés_vectoriels_authentifiés_et_visibles": [
+        {
+          "page": 4,
+          "fichier": "figures/ecarts-des-coefficients.svg",
+          "pixels du formulaire isolé": "f1adbe8e04d1c88b916e366797bbeec084ce71cf14bdbc2eb95139e29697682c",
+          "empreinte du flux vectoriel": "862fce8dcbe1bc9bb29ee8f39269f11a4a612f77e2481eab8d2dc36debb40dff",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": true
+        }
+      ]
+    }
+  ],
+  "limites_et_précisions": "Le rapport page 5 signale deux cas exceptionnels dans la question 2.3b. Les deux sont traités jusqu’aux puissances de la matrice et à leur comportement limite.",
+  "base_du_patch": "50f88e8eb4c452eecdeacf36d53373da8d707cea",
+  "git_apply_check_W": "f743df579d2d79416e2ad53f2bfdd5bfee147a6b",
+  "sha256_patch": "5c934805c477dc61e71d9f4c48fc432606ba530296fd2e7c7c265e68a7bff572",
+  "sha256_patch_catalogue": "75fc36f50a2f6d3a94ff109040d4376d1949c282701da0911707100ccd516309"
+}
