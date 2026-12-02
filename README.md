@@ -41,6 +41,12 @@ Le `.tex` et le `.pdf` sont écrits à côté du Markdown, et ignorés par git. 
 incrémentale : une épreuve inchangée n'est pas recompilée, et une modification de l'exporteur ne
 recompile en PDF que les documents dont le `.tex` produit change.
 
+Pour activer les signets corrigés dans les deux éditions d’une épreuve, inscrire
+`"version_gabarit_pdf": 2` à la racine de son `meta.json`. Ce profil adapte aussi les
+en-têtes longs et les passages balisés en russe. La valeur `1` et l’absence de ce champ
+sélectionnent le gabarit historique. La commande d’export par épreuve est la même pour
+les deux profils.
+
 Les **sujets** et les **rapports de jury** ne sont pas dans ce dépôt : ils appartiennent aux
 banques de concours. Chaque fiche du site renvoie vers le document officiel.
 
