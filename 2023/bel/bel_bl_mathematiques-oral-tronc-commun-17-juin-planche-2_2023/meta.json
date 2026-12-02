@@ -1,0 +1,77 @@
+{
+  "slug": "bel_bl_mathematiques-oral-tronc-commun-17-juin-planche-2_2023",
+  "epreuve": {
+    "concours": "BEL",
+    "filiere": "BL",
+    "matiere": "Mathématiques (oral tronc commun) — 17 juin, planche 2",
+    "annee": 2023
+  },
+  "type_epreuve": "oral",
+  "intitule_officiel": "Planche 2 du 17/6/23 — Épreuve orale de mathématiques, concours 2023 d’entrée à l’ENS Paris, voie B/L",
+  "questions": 9,
+  "redaction": "IA, corrigé non officiel",
+  "figures": [
+    {
+      "fichier": "figures/enveloppe-losange.svg",
+      "question": "2.2b",
+      "legende": "Le losange délimite les graphes admissibles. La courbe intérieure représente la fonction (1 − x²)/2."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujets_mathematiques_2_oral_17_juin.pdf",
+    "sha256_sujet": "1b3ba4aa7e777596114d263a13b34b0719b0804f57ca7485a35e9d9b3de643f8",
+    "rapport_jury": "https://www.ens.psl.eu/sites/default/files/2023_bl_rapport_oral_mathematiques.pdf",
+    "sha256_rapport_jury": "53b7dcf4a0ea125ffb285b7917262596b5718a6992fdddda4bcd356b0f4c1469",
+    "calendrier": "https://www.ens.psl.eu/sujet-des-epreuves-orales-du-concours-bl-session-2023",
+    "sha256_calendrier": "e322128d101d5f49bf34294d962c28ea6bd7825aca2c84afcfabfbfa718bfab1",
+    "index_session": "https://www.ens.psl.eu/rapports-et-sujets-du-concours-2023-section-des-lettres-groupe-bl",
+    "sha256_index_session": "7af2033f6b195b0e0e5bb799ab6e55924e2f97948140bb02970c379dd6c18803",
+    "capture_sujet": "https://web.archive.org/web/20241106092445id_/https://www.ens.psl.eu/sites/default/files/2023_bl_sujets_mathematiques_2_oral_17_juin.pdf",
+    "recueil_associatif": "https://apml-maths.com/wp-content/uploads/2023/07/Oraux-ULM-2023.pdf#page=7",
+    "sha256_recueil_associatif": "c9bf83177de3a7f3a1361c1fd72d6a99e5d73f8c8f7a73bb69824b162a8b123d"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "2.1a",
+      "2.1b",
+      "2.2a",
+      "2.2b",
+      "2.2c"
+    ],
+    "pages_pdf_des_questions": {
+      "1.1": 1,
+      "1.2": 1,
+      "1.3": 1,
+      "1.4": 1,
+      "2.1a": 1,
+      "2.1b": 1,
+      "2.2a": 1,
+      "2.2b": 1,
+      "2.2c": 1
+    },
+    "pages_du_sujet": 1,
+    "precision": "Les quatre questions sur le dé et les cinq questions sur les deux classes de fonctions sont traitées, avec le dessin demandé en 2.2b. Le rapport, page PDF 6, distingue les deux planches du 17 juin. Aucun feuillet annexe n’est annoncé."
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Rédaction de neuf réponses et neuf indications pour cette seconde planche. Calcul de la projection et de la probabilité conditionnelle, analyse de la suite d’intégrales et preuve des deux bornes de pente depuis les extrémités. Dessin original de l’enveloppe demandée en 2.2b.",
+      "editions": [
+        "brut",
+        "guide"
+      ],
+      "fournisseur": "codex",
+      "agent": "oral_maths_suite"
+    }
+  ]
+}
