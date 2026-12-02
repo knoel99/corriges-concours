@@ -122,11 +122,15 @@ def convertir_figures(dossiers: list[Path]) -> None:
 
 def generer_tex(markdown: str, meta: dict, nature: str, sortie: Path) -> Path:
     """Markdown → `.tex` (pandoc + filtre + gabarit)."""
+    version = meta.get("version_gabarit_pdf", 1)
+    if type(version) is not int or version not in (1, 2):
+        raise ValueError(f"version_gabarit_pdf inconnue : {version!r} (attendu : 1 ou 2)")
     titre, corps = preparer_markdown(markdown)
     commande = [
         "pandoc", "-f", FORMAT_ENTREE, "-t", "latex", "--standalone",
         "--template", str(GABARIT), "--lua-filter", str(FILTRE), "--listings",
         "--wrap=preserve", "-o", str(sortie),
+        "-M", f"gabaritpdfv2={'true' if version == 2 else 'false'}",
     ]
     # Babel choisit la police et la direction des passages arabes dans ces copies bilingues.
     if re.search(r"[ء-يٱ-ۓ]", corps):
@@ -209,6 +213,9 @@ def exporter_document(dossier: Path, nature: str, pdf: bool, forcer: bool = Fals
     ancien_tex = tex.read_bytes() if tex.exists() else None
     try:
         generer_tex(markdown, meta, nature, tex)
+    except ValueError as exc:
+        res.message = str(exc)
+        return res
     except subprocess.CalledProcessError as exc:
         res.message = f"pandoc : {exc.stderr.strip()[:200]}"
         return res
