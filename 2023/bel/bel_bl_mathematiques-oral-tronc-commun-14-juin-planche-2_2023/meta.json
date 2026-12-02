@@ -1,0 +1,77 @@
+{
+  "slug": "bel_bl_mathematiques-oral-tronc-commun-14-juin-planche-2_2023",
+  "epreuve": {
+    "concours": "BEL",
+    "filiere": "BL",
+    "matiere": "Mathématiques (oral tronc commun) — 14 juin, planche 2",
+    "annee": 2023
+  },
+  "type_epreuve": "oral",
+  "intitule_officiel": "Planche 2 du 14/6/23 — Épreuve orale de mathématiques, concours 2023 d’entrée à l’ENS Paris, voie B/L",
+  "questions": 9,
+  "redaction": "IA, corrigé non officiel",
+  "figures": [
+    {
+      "fichier": "figures/courbes-et-croisements.svg",
+      "question": "2.6",
+      "legende": "Les quatre premiers rangs sur axes linéaires puis logarithmiques en ordonnée. Les points repèrent les trois croisements consécutifs."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_14_juin_maths_2.pdf",
+    "sha256_sujet": "62ad6e484d232db57d3481382fcaab60d30bfdf784ce501baea77157174b63ac",
+    "rapport_jury": "https://www.ens.psl.eu/sites/default/files/2023_bl_rapport_oral_mathematiques.pdf",
+    "sha256_rapport_jury": "53b7dcf4a0ea125ffb285b7917262596b5718a6992fdddda4bcd356b0f4c1469",
+    "calendrier": "https://www.ens.psl.eu/sujet-des-epreuves-orales-du-concours-bl-session-2023",
+    "sha256_calendrier": "e322128d101d5f49bf34294d962c28ea6bd7825aca2c84afcfabfbfa718bfab1",
+    "index_session": "https://www.ens.psl.eu/rapports-et-sujets-du-concours-2023-section-des-lettres-groupe-bl",
+    "sha256_index_session": "7af2033f6b195b0e0e5bb799ab6e55924e2f97948140bb02970c379dd6c18803",
+    "capture_sujet": "https://web.archive.org/web/20241106092443id_/https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_14_juin_maths_2.pdf",
+    "recueil_associatif": "https://apml-maths.com/wp-content/uploads/2023/07/Oraux-ULM-2023.pdf#page=2",
+    "sha256_recueil_associatif": "c9bf83177de3a7f3a1361c1fd72d6a99e5d73f8c8f7a73bb69824b162a8b123d"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5",
+      "2.6"
+    ],
+    "pages_pdf_des_questions": {
+      "1.1": 1,
+      "1.2": 1,
+      "1.3": 1,
+      "2.1": 1,
+      "2.2": 1,
+      "2.3": 1,
+      "2.4": 1,
+      "2.5": 1,
+      "2.6": 1
+    },
+    "pages_du_sujet": 1,
+    "precision": "Le feuillet officiel et le rapport, page PDF 5, distinguent les deux planches du 14 juin. Les trois questions de probabilités et les six questions d’analyse sont traitées, dessin inclus. La copie archivée de ce feuillet correspond à la page 2 du recueil APML."
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Rédaction originale des deux corrigés et des neuf indications du guidé. Comparaison des deux exercices au feuillet et au rapport page 5. Calcul des intersections, dessin vectoriel des quatre premières fonctions et contrôle de la lecture du graphique.",
+      "editions": [
+        "brut",
+        "guide"
+      ],
+      "fournisseur": "codex",
+      "agent": "theme2017"
+    }
+  ]
+}
