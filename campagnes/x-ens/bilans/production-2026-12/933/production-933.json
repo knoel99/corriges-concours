@@ -1,0 +1,52 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "75c56608c3d9443d4e21a84af6f96e6ee8c04007",
+  "sources_attendues": {
+    "bel_bl_mathematiques-oral_2025": {
+      "brut.md": "3a968e5140fcc2c06f2a89681d55e62728d5a34c0738484f32405a76e485a1d2",
+      "guide.md": "d00b0fefbe50d0287e493b110cb5540628caa91c20d1beb05d35ae94a9f425da",
+      "meta.json": "1dd319aad78dd9ce24e1b30fd4c53ec99e44138ea264772b08f678b15a3035ff",
+      "figures/p01-ex2-blocs.svg": "faf13355de2811794db486a71875ac627ced0bbd15a35bdbc47c3e4383102c20",
+      "figures/p06-ex2-secretariat.svg": "603202d0d78c365e22989a763711a1ddd9c00989944889297dfa21e089093872",
+      "figures/p11-ex1-factorielle.svg": "41c4299ed1554d62dfc2a05feb424bf77b80fa4d8bc6ef86baf07db026a1aef9"
+    },
+    "bel_bl_mathematiques-oral_2026": {
+      "brut.md": "b55db08e28b238c38668f0eb6a2105d3bdd2f4c038d2e2c7b57b2174637e6f63",
+      "guide.md": "5cd23986b4d1e8ce189079a17e38a533f6a2a18c2d746f9e723801527023848e",
+      "meta.json": "37d33be63fcca9e218e1df8e293ae6edc9057c7cca2338729cf8f775575a463b",
+      "figures/p07-ex1-concentration.svg": "ddf2bff523abf763a479e1813dd480eb4fc6c3647823ba3cfebc16aff86f642e",
+      "figures/p09-ex1-parking.svg": "992171dd153d9f909379e2279291f78f5beb517f40bf122bf765873ba597bf57",
+      "figures/p14-ex2-covariance.svg": "14fba229d59d7353d87cb9608c08c45477d8bac1653b299ebe90f5fbb03ddd79"
+    }
+  },
+  "sortie_UTC": "2026-12-02T14:46:44+00:00",
+  "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+  "routes": 26,
+  "conformes": 26,
+  "anomalies": [],
+  "journal": "production-933.jsonl",
+  "référence de compilation": {
+    "run": 46895670095,
+    "artefact PDF": 15610569120,
+    "sha256 ZIP": "a8f5976c785d41b90a902de7dbd0dd375b55ff4704c2843d5272a10e208b2de4",
+    "tête de la PR": "e0cc5cab1f9d0b89066910dd9fab5f850b141740",
+    "révision fusionnée": "75c56608c3d9443d4e21a84af6f96e6ee8c04007",
+    "Pandoc des TeX": "3.7.0.2",
+    "vérification éditoriale et de navigation": {
+      "révision": "75c56608c3d9443d4e21a84af6f96e6ee8c04007",
+      "routes strictement conformes": 21,
+      "éditions": 4,
+      "pages": 178,
+      "pages de texte identique hors césures et espaces": 178,
+      "pages de pixels identiques": 86,
+      "signets atteignant le titre": 883,
+      "signets": 883,
+      "segments mathématiques identiques": 16531,
+      "pages avec écart de segments mathématiques": 0,
+      "figures": 12,
+      "figures de flux vectoriel identique": 12,
+      "figures physiquement peintes": 12,
+      "TeX exacts": 3
+    }
+  }
+}
