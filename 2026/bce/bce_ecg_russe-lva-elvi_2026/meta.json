@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "bce_ecg_russe-lva-elvi_2026",
   "epreuve": {
     "concours": "BCE",
@@ -16,7 +17,11 @@
   },
   "sources": {
     "sujet": "https://www.concours-bce.com/sites/default/files/2026-04/75%20AR%20-%20LANGUE_VIVANTE_A_ELVI_ARABE_ITALIEN_PORTUGAIS_RUSSE.pdf#page=18",
-    "sujet_sha256": "15c3ad1a28070ed3e4cc51677da9e62c38d2a07d29e3303ae0d1f790769e12e2"
+    "sujet_sha256": "15c3ad1a28070ed3e4cc51677da9e62c38d2a07d29e3303ae0d1f790769e12e2",
+    "rapport_jury": "https://www.concours-bce.com/sites/default/files/2026-09/75%20%20-%20Russe%20LVA%20Elvi%202026.pdf",
+    "rapport_sha256": "357b26e2d4f0be847816d50f69332d791133fc8946dd72c13a96b54f1b8ed73c",
+    "description_elvi": "https://www.concours-bce.com/sites/default/files/2026-04/Description_ELVI_2026.pdf#page=4",
+    "description_elvi_sha256": "7bd01c3712551f4c637e747c873e3b6cb2afd59a6c13a3ba36653a3713de68ca"
   },
   "figures": [
     {
@@ -25,7 +30,7 @@
       "legende": "Décider à plusieurs moments de la vie"
     }
   ],
-  "date_revision": "2026-11-24",
+  "date_revision": "2026-12-02",
   "contributions": [
     {
       "phase": "redaction",
@@ -36,6 +41,33 @@
       "date": "2026-11-24",
       "modifications": true,
       "perimetre": "Comparaison de deux enquêtes et prises de position sur l’orientation, argumentation russe et exemples du monde russophone, traduction du témoignage d’Aurélie Piron, exploitation des deux images."
+    },
+    {
+      "phase": "relecture_corrige",
+      "session": "elvi_preuves",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Relecture intégrale des trois exercices dans les deux éditions avec les cinq pièces du fascicule 75 AR, p. 18–23, le rapport russe LVA 2026 et le cadre ELVi, p. 4. Résumé de 337 mots, attribution des enquêtes et portée géographique. Essai de 482 mots, première symphonie de Rimski-Korsakov et travail médical et littéraire de Tchekhov à Melikhovo, interprétation des deux images. Quatre paragraphes du thème collationnés du premier rendez-vous à la question des motivations, avec vérification de la voix de la narratrice et de l’adresse au lecteur."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "I. Résumé analytique comparatif",
+      "II. Essai argumenté",
+      "III. Thème"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "origine_attestation": {
+      "phase": "relecture_corrige",
+      "date": "2026-12-02",
+      "sha256_sujet_controle": "15c3ad1a28070ed3e4cc51677da9e62c38d2a07d29e3303ae0d1f790769e12e2",
+      "perimetre": "Relecture intégrale des trois exercices dans les deux éditions avec les cinq pièces du fascicule 75 AR, p. 18–23, le rapport russe LVA 2026 et le cadre ELVi, p. 4. Résumé de 337 mots, attribution des enquêtes et portée géographique. Essai de 482 mots, première symphonie de Rimski-Korsakov et travail médical et littéraire de Tchekhov à Melikhovo, interprétation des deux images. Quatre paragraphes du thème collationnés du premier rendez-vous à la question des motivations, avec vérification de la voix de la narratrice et de l’adresse au lecteur."
+    },
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-humanites-revisions-decembre-2026/bce_ecg_russe-lva-elvi_2026.tsv"
+  }
 }
