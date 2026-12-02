@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "bel_al_polonais-theme-lyon_2026",
   "epreuve": {
     "concours": "BEL",
@@ -45,5 +46,11 @@
       "Timour Muhidine, *La fille de l’ethnographe* (2022)."
     ],
     "note": "Traductions pédagogiques originales. Les droits sur les œuvres sources appartiennent à leurs titulaires. La licence du corrigé ne vaut pas autorisation de leur part."
+  },
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Thème polonais de Muhidine, livret de spécialités BEL p. 17. Les quatre paragraphes et les deux coupures de l’extrait ont été suivis dans les deux traductions.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-humanites-decembre-2026/bel_al_polonais-theme-lyon_2026.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/f8b44a3dd331f96086bef34d05906d586b6ee7a4/2026/bel/bel_al_polonais-theme-lyon_2026/meta.json"
   }
 }
