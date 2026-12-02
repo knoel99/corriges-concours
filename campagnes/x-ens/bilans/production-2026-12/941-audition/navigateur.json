@@ -1,0 +1,246 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "chromium": "156.0.8078.79",
+  "editions": [
+    {
+      "mode": "brut",
+      "questions": 70,
+      "SHA256_par_question": {
+        "1": "46ff59ed49d35cc8db94491939f7ca0b5bb321c9f14631267243a1d25937b046",
+        "2": "755342daa637220a8c7b02c40d51c6c9b8c465ed28ea642cb46040a49bf8c67e",
+        "3": "f48f94a589dcd4cc967247c0a7307ff45bdec7b5e06af0efe8491bcfa65210f0",
+        "4": "2d942da8644e6be6de40c8bf1fd981e5242c3f73c12e04431ce09688279a4252",
+        "5": "b0e094c0fe7548a599309af5f60126d01b571b37cce0ca430bb09c4ca7dbbe61",
+        "6": "86ac51d9106f7625253a44da3cae259f7fc2ad572e4388200eb9e6a245fa0fee",
+        "7": "7b3e93bdd37963bc7e3ffb32378d549b686a562bc0a10a935d41b06efcdca854",
+        "8": "7579d26475ba8ecff145585ef0b26829e6879496d2f869079858ccb2a18a641f",
+        "9": "c971c5442ab3d174e318b83f66415e67780466308237683c38b05f8451987fbe",
+        "10": "878d36b91ebadd952451937dc80f53c528ff3b09d140c3d892e40e79468a5f4e",
+        "11": "4679f5d5e7cbf6dd8af07bb0d8fe18ff542ea08ee5935a0b03b41521e5a43409",
+        "12": "d022b733ea3497c56028655aa88a7fe711c2b3e0234f8dcc8312769ea931ef27",
+        "13": "f7920c3226d6338aae6ed5b6590516c9d45bac4e558334773d75109397023391",
+        "14": "6a5764e5290846bf9c0226eaef78c8c9f53416b28a476fb50502207cd270f52a",
+        "15": "4f6516fcd5676128af4255ffe95612fc16369d65a5278aed7dadad7544b4c569",
+        "16": "0f9976f68fd9bd5d8fe50e0c40b146537f47a8f91e46e9911f52534a012c3fe5",
+        "17": "4f3cb08f871ed71b6748acfc4cbc3f0136b659e29f634f8cc61afe5606a0ccad",
+        "18": "ba4502e56c1e4b97313dca268348366b2e15e9db47cbbb214e8b68ff2a05f1ce",
+        "19": "54cfd2652a22504f0f610974649b2794604db6c91e06cba287ca54c42cfd9484",
+        "20": "7ff4feee2a0e3c7bf442a0ce6d9f6bf37ae994e13480270e73051beaa98da181",
+        "21": "42e59f4738270a5daa4f52e27e789cf3f4f7a979bd84ef65335fe99c31d6b53d",
+        "22": "9608259588129edc0fae4741b10d9d31c4e1d429df7974f5943896f49cecc1d9",
+        "23": "626439e9450721d378f772daf63b35085198d5c7122926b9c60ee34cfb4a60ce",
+        "24": "d0e5338ea97dc7abed7f0df543596eae2659a42e40b5fac6726d54459ff57edd",
+        "25": "6d0af400f3033dffdc268bc06057edbac8994896492f49eac72ebcc25e9bc75f",
+        "26": "91bc22b5d8481420ed40ac7f2287fac35c8c71f3f8446a5c09138b60920ca186",
+        "27": "686caed7cf0adedd911ae5edce18cb13307862a7478ecebea95494b229840149",
+        "28": "df5e271124739f37776f26d332bf6f37f923cd1817775305a4f2073180e7533c",
+        "29": "6bb08a75051f684eee2c6a33cd8e5bd13beeea8a7bee43809017efeeba1cc6d6",
+        "30": "fa23a2f1da95ca0d3ee2b508e7f09a0e46197501c2410b24bf3616fde129e530",
+        "31": "d86786b59f76a810a603d835289b36bc0bc9b7ceb43c90ed853c5d92d2d21637",
+        "32": "40974089d4efa3db86dee017da448e82b152307b29a9b2766d482d3c906678dc",
+        "33": "4363c13e460dcabf6d4f497ff4be164bca647f8907fbde61d84aaa7c3a4b168b",
+        "34": "6b8e35d85bef57eb91c2104f13c64c95200200d4ef2055e51e345611d9c26287",
+        "35": "534ee4540732ec121b3000af45404c6f18747d6e01fd4c8711ec043330b5eab6",
+        "36": "549a55616b9cb899e21e69096ad6ec9d218d4e5c03b5cb70cb3bd1e49b86382c",
+        "37": "24224cdeb6375de5ec6a010d6ec119e2ffd59e1a5256e3a749c0689db883a350",
+        "38": "c90afbe623fc414733b6daed575a953bfe8c06433518a4ed7b6a7092dfdfe236",
+        "39": "c0b6592d6ec0d59784844d84ffa44f5ca4e399e7057843d228bcf40d469b250a",
+        "40": "34afae366b773c30f67a3d5007fa37bb40fef819386262a6d2d2f17df08be9e1",
+        "41": "93393244bdfd019af24b9994e7bc97aceb4e7f450742768ba429b3e36816e8c2",
+        "42": "177abb299c451ee9f2ec3955bafcdc8ba07778c168facda7e30df69d72c5f709",
+        "43": "fcc3a4f0cdb039297232d1224a7a394a59ddbb2251c526f7acf59a1d34633ca0",
+        "44": "3541afd0779a329e40c18da598517560d059c1eff701b7c19defed14a758e640",
+        "45": "a8ba8d78a5f28ebff3429978d0b37de330f3ac310b2209f675368682aa535242",
+        "46": "0b8936e21b95508a5825841ec730ab946f0aad2a6e9f0dd33385e1f2946e098b",
+        "47": "0a2b1db9258b3b7fef525f6c029cdf1c32eae19044eaff82f00455bff58b40a8",
+        "48": "f4c7c794107e71b1a77ffa458fba1c3628fd75676a0f77fd9f2f9d6525eab72f",
+        "49": "fefc61f87e0886defc25c6e4bb4db2529ee61ac58965f7dbfe60b53fb885b462",
+        "50": "31c3ca2af876045b3b0f0422ce9e5d6ea6c1d508d7bfb80f3eb4d0e0a813f461",
+        "51": "7de1b36d522646d52200beac23c3be26dc779fe329369532ae0485585f070f48",
+        "52": "2de45a9f471a74c15b785a4fa3058d689a2438da954456b2068a3b407e045396",
+        "53": "b250c875a9854b2c9048f818e5d6285cce130a4766bf3a9d9950a5a0340fce6c",
+        "54": "a639250919f3a96e7d9aa7c141cb40fadeabf6bb030f97c9775e2cc763fd45ad",
+        "55": "2d4e2e8fd5931b062a3087e2edd2e0ff23092a2d237e31c2713533afc1eac0da",
+        "56": "83bfd4d40cd7fe90d5aa107f4ff84002a4ea4608d95abe752ff560a9fa0be66d",
+        "57": "00edf3ea8907ef4fa0adcf9de629d0dbffb4fcb661ee5ee9030c7afb17e81151",
+        "58": "ec7532bb44c25e5e2e98ff53da745fe1a3ffa6e7f1e26b5d7b9ae4f129cc787d",
+        "59": "20a655ec7d957c12f77e8594907cc1fd13277496b94ad43fcaa382cce538c2c3",
+        "60": "4ef83b9b0fa576b6b32c29b6274491d4bca25f51141808447f6996ed9d897dd4",
+        "61": "47eb56edcacb8957775901dc07b37b38b6ad78c159f39341e12a727b4b837088",
+        "62": "f087023dffbea45ed396e65e8e355d34040249874443850b4082fbea7f789191",
+        "63": "da63598db998a1954015e03edbbd48ab887027cca7b68974492fdc9995ac5c98",
+        "64": "34e9e67332cd2b591643bb8309e5a35de870f8c9f711f67efb0f84daadf473b3",
+        "65": "24b56cdd4d5fe6071d521b36e7823e04b116f70ff8775a538d210ec141dd127c",
+        "66": "5cbc1b5a15b7bb53873d81a05520051c64ae6855288248ffc04c59bc31d27751",
+        "67": "d50a2e8ad0cf0417f6db35b90330e0a1d6583ab152ee4b7ed590dd8d9fdfbea5",
+        "68": "777acef72daef91425c8bf512667a9b792a57a3fbdad40485fbb08254fed3066",
+        "69": "c4b633ffc91f6b068272efad3b1de86cd018f53d2f35259658fe81b70315379f",
+        "70": "8ce91c4392cde81d55e55e1ac3a633ff22e2a4b086958e4fd5a68d192831f79d"
+      },
+      "figures": [
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q15-flux-thermique.svg",
+          513,
+          248
+        ],
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q27-attenuation.svg",
+          611,
+          323
+        ],
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q42-retard-azimut.svg",
+          738,
+          318
+        ],
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q54-effet-de-sol.svg",
+          779,
+          323
+        ],
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q57-resonance.svg",
+          765,
+          294
+        ],
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q69-produits-distortion.svg",
+          707,
+          237
+        ]
+      ],
+      "erreurs_KaTeX": 0,
+      "formules": 366
+    },
+    {
+      "mode": "guide",
+      "questions": 70,
+      "SHA256_par_question": {
+        "1": "fa356c700079aa76b69dd4acb12013673470d93500a2e7b02150e93d1e0df22f",
+        "2": "075db20dbdfbf45daed6415db30733bd3f7195c13b2028bc71333144f825531b",
+        "3": "adcc7e431698021424aed33d7d732edd8f4187bae6d1d70551e2df5db9889cc2",
+        "4": "108ec7b2014aef3b4ab6e68194ca7f775aee5712a30c9856a5af9d9455fb56ec",
+        "5": "3b35259d0f7997616e2743efc91a792260919833550dad820cf1a76dbf6094fe",
+        "6": "d9d991a0b8e078ffc57c4bb38a6d963154ba17f00e90a940fe207affd920fb42",
+        "7": "9fa15144300a0454160723d739c3d8729bd2a5ede13d771c163794e46aa291cc",
+        "8": "ae86db42bc390ada99e997161c314f6b88001f9ac03cedcb8f78346579435a35",
+        "9": "3af561d325ef0a1e5bb492b59e5cae26a6f2bd92e9e9eeb0d59ac060c7ff930f",
+        "10": "dec79f59df7f91c0eed6058d84193e24a6e65cbfba9e7c09d31ef6417cfa7464",
+        "11": "5bbba812e4fbb156c86a9a4b116929fa4e4f3393ac02af3e19e5218db0bd45ec",
+        "12": "ae7e6188c771ecdf0862268ccff9cca88683672467d3dc3a29527a4367fa0d6e",
+        "13": "187ab7ca4158247830b93455245150ceae9b186d38fc45cbab0d72228c8fe90a",
+        "14": "296e30fff4d41bd7ad457192927f7787f9aab9783a8416891784ad15efc81d25",
+        "15": "c463bcbd3ad70b9b3f98accabca3f9eaae6329759f8c22820bdca10ccb8f089e",
+        "16": "5b8fc286cb9352d1ed70b0abfead80a7f78c8c052f650c34600b61a9c79430b6",
+        "17": "f48496f0aeae592234c5a5e989b630bee87094379a0d982aa6bdf945cabb6f4f",
+        "18": "cd02445d8f10c64c4e0cd5932085bf57de2d64ac1eb7749a1d0e696ca7542adc",
+        "19": "ad75fd8f456d22079c1db87e1d61c08c753fcdfee1977319890328af34df7af8",
+        "20": "17095b85ad7def50146535280dbe335701b277d077e507a20ad8da7c61c140a1",
+        "21": "cac02dab7392c5cbce177b302de7a5f295ef12dbf132c11f505b30f67fac1cc3",
+        "22": "801993cc66a4c12bced60c3d9724081d37faebc7975e6345367fa29672380b60",
+        "23": "44b46c0a136feb49ceee5246234c3e5225ae5c5dbc4b4a8fc691f4037c056bfa",
+        "24": "26ddacd803cfa81d6b12941af5bea01d58c88f972bdf017ed12ea2dc8294ac8d",
+        "25": "0a7fb9c2f998f6e6650aa7ecbcf68803c80509535064cd4538bc1ddd976fe188",
+        "26": "f523810297e5fa9711b36795e52274df3ff454a5b6a23f9adbc6f4933c6b3459",
+        "27": "f60289ed03531451fd6aecd7467b22a5d0f27594fb03c0249e0f951cf78906d2",
+        "28": "67176ae6891f4fb6a8816e7d2e83ace1f817297ad7e61d6587537bfb8a0ed879",
+        "29": "2abef0d2f1bd012607a70cd5ee69f8fba06660c967614841a3cbe4b710af6f6c",
+        "30": "99b6c35270ac59760ad25de499c8892d1045b1063d55a959973706d9eecb31f7",
+        "31": "091c5e0326f273540d918b368e8dae96c8383dc787cb0d032075de02b255c198",
+        "32": "d34ac29178684ac991b10a7755159743dd227ee4b5724b02418e3b8065f1a809",
+        "33": "810c17ad64697d7e3bfb2455d36159dba0362ae30a5edd95172e79431db31afb",
+        "34": "1268992e2b7fb8309952925e9653d9d23d765a74e3586a1305d37668de02afad",
+        "35": "102c728c37fe39bccecff00790521db324d800fe05c1f288500968b6b7e1cf9e",
+        "36": "062a9b5e206f12cf830234f2c2b38a7c08a75f16cb3b058a3859417b4e585d78",
+        "37": "9ce0ffaf00b108f759fefc77484e0c08f95791ec29f459ab040284a4f94e4663",
+        "38": "5b507cb8b4c3313931885d0a53bc0e69cddea1e1076ca3cd0003f4bd78b10bbb",
+        "39": "f6cb33321ebd6963b623ff91ea0bb053c3e2a3044fc0282ab515f5d1aabcca05",
+        "40": "fbe81efe67687015692e38a8405897a76f1777e9aeb3b1623d77677646f10b3e",
+        "41": "560d5bdf90f52f0f4e7bfe840545d5d9199a7bc1a1a878c23d2ee2445672fa42",
+        "42": "dca693772e005563b32c65e2703c998257c929d4818fd4dd076858066a277a5a",
+        "43": "4707fc743ec25c24397c3854c82726b878b6ab4e265243de652db4b088578c51",
+        "44": "1b0b0ba7a50856adbd42052f3c87194b91fac2deaaeab49a661272edd0c2eeeb",
+        "45": "0410d0f1fd4b9c9eaee78c0ce8177e33fea0ae48479d669e5a366c2145e416e4",
+        "46": "c73bef0577db6176e167e78332dcb684d4f5aef0ef4ff84a1e876a5313e302ad",
+        "47": "f0ffc67c039a02e7c01c5566123a17a7fb79bbb977a7b89a33dbd80f85b3706c",
+        "48": "a40e87bc79c02c3edac5d727a0b4f40921bbc6b149446699d160ebe1c1752930",
+        "49": "9edfcde9228f7493e8f4e0a90b3740c5e0defb18415679de41e2a6c3f2be1113",
+        "50": "b926e1c36e8b05daa3aa86e788448b72c857f8e5ab8db2e58de1a1c0d8ae19a6",
+        "51": "dad6f0db261545ce13871519c90bc199bbabfa2d1c3527af576bc1db823618e3",
+        "52": "190adee34c6740eb41b8c40fcb59a523f43b45759974ab55f0e02f1188935d4f",
+        "53": "d54fcad552a864acea9add08bf93978a9fa7f1a8cfb91d68159916b699e1d1da",
+        "54": "db5cca68bfc92786a0040ae2ddd60bf4970e809e3356fb3bcf10f313e1abe190",
+        "55": "d8b60515f07ad1d9a04fd1d6b9674b30a49480c842c542beb0ff5514e1a5f216",
+        "56": "ea37620ab532fe809db1b00f6226f08d0478d548c05c53a4780efd12ac7e0a0c",
+        "57": "02fc4fcd1bf9f6cbbb1cd6ee1a8ae66e9b275feed82643b3841f27ee67158a8a",
+        "58": "42fcc31f493b66c22443d8df473acef3a87de90d528534db1878d6726e940556",
+        "59": "f080da4dc72e8757ae402974ff1187dba84d93df8ee52236eb3af584f4662c1f",
+        "60": "0d6738f8a448193ecb7cc0429a41c989605fce47ec693147e48b752a3638aa1f",
+        "61": "7abf204e3f5408bace2a2a0c7e636ca70f04cf5e8f74c1db49d14cbfcd548f26",
+        "62": "cc3004ada8a5eda79240fe386982930ddb43f2ecd3138750d261f02d177d51d0",
+        "63": "9f338266d4d5a2f0ed1bef119856198ec1d2d5bdf11c70cfc3576809c516f7d9",
+        "64": "b6d8f0748e326592cbc2c8c1f016427ee726378b389f674e89b30093b4e905af",
+        "65": "f8d7c36012b37dcda298e18b6d40e61d97cd898ded37067f481444f3b4fe7cdc",
+        "66": "c3975c999031b6e9ea91b9973dda6280429d90f5065581a44670f7ed4f6b2561",
+        "67": "c3f82e6cafea852317556ec3ed1217f77b86b720f1f99a1c666738d637f3ab9f",
+        "68": "f7092418850b8a2f4389f8e8c5a8204bc4e00e0579929edb03dad8f0592ac52d",
+        "69": "9cdc569509e8f0fecc8a32966c7045ee36e2b77c68ef8ae68d852190e1c0a2b7",
+        "70": "a12b9d94e5d698ddebc4676c072a2c3e7e626d6e66b0599410d64f0ebc893530"
+      },
+      "figures": [
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q03-fronts-ondes.svg",
+          487,
+          193
+        ],
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q15-flux-thermique.svg",
+          513,
+          248
+        ],
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q27-attenuation.svg",
+          611,
+          323
+        ],
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q39-sphere-pulsante.svg",
+          550,
+          267
+        ],
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q42-retard-azimut.svg",
+          738,
+          318
+        ],
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q54-effet-de-sol.svg",
+          779,
+          323
+        ],
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q57-resonance.svg",
+          765,
+          294
+        ],
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q58-tonotopie.svg",
+          645,
+          294
+        ],
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q65-seuil-oscillation.svg",
+          606,
+          299
+        ],
+        [
+          "/figures/corriges/x-ens_psi_physique-u_2026/q69-produits-distortion.svg",
+          707,
+          237
+        ]
+      ],
+      "erreurs_KaTeX": 0,
+      "formules": 382
+    }
+  ]
+}
