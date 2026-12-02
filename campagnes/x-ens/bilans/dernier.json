@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-02T11:52:26+01:00",
-  "revision": "2245900fb3fb2ab6bcd07ae249e9d0170fc1aa05",
+  "date": "2026-12-02T12:02:51+01:00",
+  "revision": "2c77d9c02039583e95372a3e6322d46408bdddbf",
   "fichier": "2026-12-02.tsv",
   "perimetres": [
     {
       "nom": "Toutes les épreuves",
       "recenses": 2844,
       "paires": 2390,
-      "complets": 2055,
+      "complets": 2056,
       "production": 88,
       "partiels": 141,
       "partiels_production": 18,
-      "schemas": 4938,
-      "a_confirmer": 194,
+      "schemas": 4941,
+      "a_confirmer": 193,
       "a_confirmer_production": 17
     },
     {
       "nom": "Écrits, toutes sessions",
       "recenses": 2035,
       "paires": 1911,
-      "complets": 1695,
+      "complets": 1696,
       "production": 78,
       "partiels": 78,
       "partiels_production": 17,
-      "schemas": 4224,
-      "a_confirmer": 138,
+      "schemas": 4227,
+      "a_confirmer": 137,
       "a_confirmer_production": 17
     },
     {
       "nom": "Écrits 2026",
       "recenses": 222,
       "paires": 222,
-      "complets": 152,
+      "complets": 153,
       "production": 22,
       "partiels": 11,
       "partiels_production": 5,
-      "schemas": 506,
-      "a_confirmer": 59,
+      "schemas": 509,
+      "a_confirmer": 58,
       "a_confirmer_production": 9
     },
     {
@@ -237,12 +237,12 @@
       "nom": "Langues",
       "recenses": 624,
       "paires": 596,
-      "complets": 531,
+      "complets": 532,
       "production": 9,
       "partiels": 6,
       "partiels_production": 0,
-      "schemas": 753,
-      "a_confirmer": 59,
+      "schemas": 756,
+      "a_confirmer": 58,
       "a_confirmer_production": 9
     },
     {
@@ -407,12 +407,12 @@
       "nom": "BEL",
       "recenses": 307,
       "paires": 275,
-      "complets": 195,
+      "complets": 196,
       "production": 7,
       "partiels": 1,
       "partiels_production": 0,
-      "schemas": 254,
-      "a_confirmer": 79,
+      "schemas": 257,
+      "a_confirmer": 78,
       "a_confirmer_production": 15
     },
     {
@@ -758,12 +758,12 @@
         "nom": "Langues",
         "recenses": 980,
         "paires": 691,
-        "complets": 567,
+        "complets": 568,
         "production": 9,
         "partiels": 49,
         "partiels_production": 0,
-        "schemas": 813,
-        "a_confirmer": 75,
+        "schemas": 816,
+        "a_confirmer": 74,
         "a_confirmer_production": 9
       },
       {
@@ -976,12 +976,12 @@
         "nom": "BEL",
         "recenses": 558,
         "paires": 481,
-        "complets": 365,
+        "complets": 366,
         "production": 9,
         "partiels": 12,
         "partiels_production": 1,
-        "schemas": 549,
-        "a_confirmer": 104,
+        "schemas": 552,
+        "a_confirmer": 103,
         "a_confirmer_production": 15
       },
       {
@@ -1118,7 +1118,7 @@
       }
     ]
   },
-  "fichiers_telechargeables": 233,
-  "blob_tableau": "e667b104c66593026f6403ba117ca68520f62d86",
-  "sha256_classeur": "2759b6a51efa3021ddb9cfed462916df8e9ee168e9507f9c7b7c7aecc8bdf877"
+  "fichiers_telechargeables": 232,
+  "blob_tableau": "22ebbeed17ad111a050822a6a800a859e8b30627",
+  "sha256_classeur": "12a5f6231d7b9547995a03c0a53924aa8a572eac25da251775fc980871e6f904"
 }
