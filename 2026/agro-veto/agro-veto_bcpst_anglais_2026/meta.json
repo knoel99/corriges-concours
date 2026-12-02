@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "agro-veto_bcpst_anglais_2026",
   "epreuve": {
     "concours": "Agro-Véto",
@@ -57,11 +58,30 @@
       "modifications": true,
       "perimetre": "Comparaison des deux versions avec les deux articles et le rapport. Attribution à Curran des observations sur les normes, portée du quota de bœuf, calendrier rapporté, et distinction entre origine et certification alimentaire.",
       "agent": "astra_langues"
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 2,
+      "session": "theme2017",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Confrontation des deux articles et des trois consignes au rapport. Correction dans les deux synthèses du rôle de la mobilisation dans le report de décembre et de l’ordre des deux articles. Attribution des réserves sanitaires à Curran dans le tableau du guide. Décompte des trois réponses."
     }
   ],
   "sources": {
     "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2026-05/bcpst_0926_sp_1.pdf",
-    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2026-09/rapport-lvo-anglais-cpge-bcpst-2026.pdf"
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2026-09/rapport-lvo-anglais-cpge-bcpst-2026.pdf",
+    "sujet_sha256": "d4921e115ea5718bd28e2bba93224bda92d37d10e3925253f816338bfce57194",
+    "rapport_jury_sha256": "99e77b6ff58bc50ddaf076714ae28aaee8473544baef88e49dd1e7aa5b75e225"
   },
-  "date_revision": "2026-11-24"
+  "date_revision": "2026-12-02",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Question de compréhension sur les deux articles et réponses séparées aux deux sujets d’expression. Les trois textes anglais sont identiques entre éditions et respectent les longueurs demandées.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-humanites-revisions-decembre-2026/agro-veto_bcpst_anglais_2026.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/298c9ed350d0c90bcabc3dcf03f180d79897fdc6/2026/agro-veto/agro-veto_bcpst_anglais_2026/meta.json"
+  }
 }

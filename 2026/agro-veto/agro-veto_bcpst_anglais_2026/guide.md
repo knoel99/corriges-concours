@@ -8,6 +8,8 @@
 
 **Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
 
+**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+
 ## Présentation du sujet
 
 **Format.** L'épreuve dure 2 heures, sans document ni appareil. Elle comprend deux parties rédigées en anglais :
@@ -24,7 +26,7 @@ Pour chaque partie, le nombre de mots est indiqué à la fin, et le numéro du s
 | Texte | Nature | Contenu utile |
 |---|---|---|
 | Mickaël Tassart, « Mercosur : à vous de voter contre ! », *Courrier picard*, 20 décembre 2025 (en français) | éditorial, texte d'opinion | la mobilisation des agriculteurs obtient le report de la signature à janvier ; les « ponts d'or » de Bruxelles pour la viande et le sucre sud-américains ; l'Allemagne veut exporter ses voitures, son industrie chimique s'impatiente ; Giorgia Meloni soutiendrait l'accord ; appel aux consommateurs à « voter contre » en n'achetant pas les produits importés |
-| Ronan McGreevy, « "We're going to get hammered": Irish beef farmers fear for margins as Mercosur deal goes through », *The Irish Times*, 10 janvier 2026 (en anglais) | reportage, témoignages d'éleveurs | accord adopté par l'UE malgré le vote contre de cinq pays dont l'Irlande ; une bonne année 2025 (prix du bœuf + 40 %) ; 99 000 tonnes de bœuf à droits réduits ; écart d'échelle (Brésil : 238 millions de têtes, Irlande : six millions) ; ni identification ni traçabilité, hormones et antibiotiques interdits en Europe ; « raised the white flag » sur le bien-être animal ; les morceaux haut de gamme visés ; échanges déséquilibrés (produits agricoles contre machines, chimie, pharmacie) |
+| Ronan McGreevy, « "We're going to get hammered": Irish beef farmers fear for margins as Mercosur deal goes through », *The Irish Times*, 10 janvier 2026 (en anglais) | reportage, témoignages d'éleveurs | accord adopté par l'UE malgré le vote contre de cinq pays dont l'Irlande ; une bonne année 2025 (prix du bœuf + 40 %) ; 99 000 tonnes de bœuf à droits réduits ; écart d'échelle (Brésil : 238 millions de têtes, Irlande : six millions) ; Curran dénonce des lacunes dans l’identification et la traçabilité et s’inquiète de l’emploi d’hormones et d’antibiotiques ; « raised the white flag » sur le bien-être animal ; les morceaux haut de gamme visés ; échanges déséquilibrés (produits agricoles contre machines, chimie, pharmacie) |
 
 Les deux articles ont trois semaines d'écart : le premier est écrit pendant le report de la signature, le second après l'adoption de l'accord. Ils se complètent : le texte français est un plaidoyer adressé au lecteur, le texte irlandais donne les chiffres et la parole aux éleveurs.
 
@@ -69,9 +71,9 @@ Their first concern is price competition. As the Courrier picard notes, the deal
 
 Farmers also denounce unfair competition. John Curran questions the identification and traceability of imported cattle, compliance with European rules on hormones and antibiotics, and the effectiveness of inspections. They demand equivalent standards and fear that lower-quality, possibly unsafe meat will reach European consumers.
 
-Finally, both articles suggest that farmers feel sacrificed by their leaders. The deal mainly serves European industry, since Germany hopes to sell more cars and its chemical sector is impatient, while Mercosur countries mostly export farm produce. Despite tractor protests in France and in Brussels, the signing was postponed in December. The January report says the EU endorsed the agreement despite Ireland’s opposition. The Courrier picard therefore turns to consumers instead.
+Finally, both articles suggest that farmers feel sacrificed by their leaders. The deal mainly serves European industry, since Germany hopes to sell more cars and its chemical sector is impatient, while Mercosur countries mostly export farm produce. In December the Courrier picard credits the protests with delaying the signing and urges shoppers to buy locally. The January report recalls the protests in Brussels and says the EU backed the deal despite Ireland’s opposition.
 
-**(222 words)**
+**(224 words)**
 
 > [!METHODE]
 > Une phrase d'ouverture suffit : elle nomme les deux sources (titre du journal et date) et annonce les trois familles de raisons. Chaque paragraphe commence par une phrase qui en donne l'idée (*Their first concern is price competition*), puis l'appuie sur un ou deux faits sourcés. Les connecteurs (*also*, *finally*, *therefore*) rendent visible la hiérarchie.
