@@ -40,6 +40,19 @@ def test_rapport_seul_sans_fiche_ni_enonce():
         verifier_page(page.replace("Rapport du jury", "Sujet"), [donnees], DATE)
 
 
+def test_oral_sur_enregistrement_sans_feuillet():
+    audio = "https://www.banquept.fr/exemple.mp3"
+    donnees = {**SUJET, "sujet": "", "rapport": "", "enregistrement": audio}
+    page = PAGE.replace("</td></tr>", f'<a href="{audio}">Enregistrement (MP3)</a></td></tr>')
+    verifier_page(page, [donnees], DATE)
+    with pytest.raises(ValueError, match="Enregistrement"):
+        verifier_page(PAGE, [donnees], DATE)
+    with pytest.raises(ValueError, match="Enregistrement"):
+        verifier_page(page.replace("exemple.mp3", "autre.mp3"), [donnees], DATE)
+    with pytest.raises(ValueError, match="Sujet"):
+        verifier_page(page.replace("Enregistrement (MP3)", "Sujet"), [donnees], DATE)
+
+
 def test_quatre_fichiers_du_bon_sujet_et_du_bon_releve():
     date = "2026-11-25T04:48:00Z"
     donnees = {**SUJET, "contrôle des fichiers UTC": date}

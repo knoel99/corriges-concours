@@ -38,7 +38,10 @@ def verifier_page(contenu, lignes, date):
         ):
             raise ValueError(f"{slug} : identité, lien ou état du corrigé différent.")
         if "rapport" in sujet:
-            for colonne, libelle in (("sujet", "Sujet"), ("rapport", "Rapport du jury")):
+            sources = [("sujet", "Sujet"), ("rapport", "Rapport du jury")]
+            if "enregistrement" in sujet:
+                sources.append(("enregistrement", "Enregistrement (MP3)"))
+            for colonne, libelle in sources:
                 liens_sources = cellules[3].xpath(
                     ".//a[normalize-space(.)=$libelle]/@href", libelle=libelle
                 )
