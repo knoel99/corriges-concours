@@ -23,7 +23,10 @@
     "references": [
       "https://inventaire.hautsdefrance.fr/dossier/IA62000334",
       "https://pop.culture.gouv.fr/notice/merimee/IA62000334"
-    ]
+    ],
+    "index_session": "https://www.ens.psl.eu/sujets-et-rapports-du-concours-normalien-etudiant-lettres-et-concours-medecine-humanites-2023",
+    "index_session_sha256": "991c8eaba044cfa45f3d9d3507d274836bff57c71e8dbcbb5f1ddda368e9d586",
+    "rapport_jury": "https://www.ens.psl.eu/sites/default/files/2023_cnel_dsa-rapport.pdf"
   },
   "figures": [
     {
@@ -32,7 +35,7 @@
       "legende": "Quatre témoins et les dates qu’ils documentent"
     }
   ],
-  "date_revision": "2026-11-24",
+  "date_revision": "2026-12-02",
   "contributions": [
     {
       "phase": "redaction",
@@ -57,6 +60,30 @@
       "date": "2026-11-24",
       "modifications": true,
       "perimetre": "Vérification de la consigne et de ses limites contre le fac-similé officiel, des références et du schéma intégré aux deux éditions."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "session": "theme2017",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "editions": [
+        "brut",
+        "guide"
+      ],
+      "perimetre": "Relecture du sujet CNEL du 7 juin 2023, de ses deux extraits bilingues et des deux gravures originales en page 3. Analyse des formes latines de la finalité et de l’action datée. Lecture de l’enceinte au pied de la Tour d’Ordre, confrontation à IA62000334, développement du projet de recherche et de deux questions de guidage."
     }
-  ]
+  ],
+  "type_epreuve": "écrit",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Sujet 3, écrit de trois heures. Page 1, commentaire du dossier et pistes en lien avec le projet de recherche. Page 2, Suétone et les Annales du royaume des Francs en latin et en français. Page 3, deux gravures avec légendes. Le projet de recherche proposé dans les éditions est un exemple adaptable.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/phare-boulogne-cnel-2023-controle.tsv"
+  },
+  "version_gabarit_pdf": 2
 }
