@@ -1,0 +1,3 @@
+identifiant	édition	fichier	SHA-256 du PDF	SHA-256 du Markdown	octets	pages	figures affichées	signets	signets hors titre	signatures en première page	relevé détaillé
+ccinp_tsi_modelisation_2026	brut	editions/2026/ccinp/ccinp_tsi_modelisation_2026/brut.pdf	b6be5da44942aab29bd617f9ac2e75a12c8cde88bd02684292991c360ab7ed4f	d702b77ae9e3ff6afe1a53e4422241456738cd7c30e28bf90d877a49ae4600d5	352209	20	6	13	0	5	ccinp-tsi-modelisation-q41-2026.tsv
+ccinp_tsi_modelisation_2026	guide	editions/2026/ccinp/ccinp_tsi_modelisation_2026/guide.pdf	0aad7538ca9e96f4dd0f50c3ab183db1020678d5761e43bb1118d009712be12c	e2ef69431f1ba41d2318aff7f365a1ceee6cbe2ae637b14f459f61423e910adc	412990	35	6	109	0	5	ccinp-tsi-modelisation-q41-2026.tsv
