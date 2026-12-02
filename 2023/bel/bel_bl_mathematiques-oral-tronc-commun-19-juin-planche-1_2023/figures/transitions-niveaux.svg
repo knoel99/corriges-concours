@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="236" viewBox="0 0 510 236" role="img" aria-labelledby="titre info">
+<title id="titre">Passages des trois niveaux du lundi vers le mardi</title><desc id="info">Chaque niveau un ou deux partage sa masse par moitié entre le même niveau et le suivant. Le niveau trois reste au niveau trois.</desc>
+<rect width="510" height="236" fill="white"/>
+<g fill="none" stroke="#526d79" stroke-width="2.2"><path d="M151 62 H357 M151 125 H357 M151 188 H357"/><path d="M151 62 L357 125 M151 125 L357 188" stroke="#a2512a"/></g>
+<g fill="#203f4b"><path d="M357 62 l-8 -4 v8z M357 125 l-8 -4 v8z M357 188 l-8 -4 v8z"/></g>
+<g font-family="DejaVu Sans,sans-serif" fill="#163540" font-size="16"><text x="64" y="30">Lundi</text><text x="367" y="30">Mardi</text>
+<text x="71" y="67">Niveau 1</text><text x="71" y="130">Niveau 2</text><text x="71" y="193">Niveau 3</text>
+<text x="368" y="67">Niveau 1</text><text x="368" y="130">Niveau 2</text><text x="368" y="193">Niveau 3</text>
+<text x="240" y="55">1/2</text><text x="240" y="119">1/2</text><text x="248" y="183">1</text>
+<text x="240" y="85" fill="#873d1e">1/2</text><text x="240" y="149" fill="#873d1e">1/2</text></g></svg>
