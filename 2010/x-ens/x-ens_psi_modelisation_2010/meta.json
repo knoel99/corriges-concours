@@ -55,5 +55,11 @@
       "modifications": true,
       "perimetre": "Rédaction des 48 questions depuis les deux cahiers CX0612. Calcul du couple et du saut de traction magnétique, projection des modes de couronne, conditions initiales des vibrations libres, dimensionnement des lames, distinction des deux identifications en fréquence, quartique et application du retour positif. Cinq figures originales. Aucun second relecteur déclaré."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q48 retrouvées dans le sujet (34 pages PDF) et dans les deux éditions signées. Rédaction des 48 questions depuis les deux cahiers CX0612. Calcul du couple et du saut de traction magnétique, projection des modes de couronne, conditions initiales des vibrations libres, dimensionnement des lames, distinction des deux identifications en fréquence, quartique et application du retour positif. Cinq figures originales. Aucun second relecteur déclaré.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/066e59dc262b9a1a093422cde59d4af1be03454a/2010/x-ens/x-ens_psi_modelisation_2010/meta.json"
+  }
 }

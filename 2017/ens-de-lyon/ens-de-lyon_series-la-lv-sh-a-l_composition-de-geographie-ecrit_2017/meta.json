@@ -50,5 +50,11 @@
       "fournisseur": "codex",
       "agent": "astra_maths_suite"
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Composition commune L 764 « Inégalités et migrations dans le monde », cinq heures. Planisphère fourni p. 2. Les deux éditions traitent les écarts, les frontières, les effets territoriaux et proposent un planisphère et un croquis régional.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/2fd878b3e92adb9d3c09e1b60d728844f16d73ec/2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-geographie-ecrit_2017/meta.json"
+  }
 }

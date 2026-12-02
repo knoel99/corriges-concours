@@ -79,5 +79,11 @@
       "modifications": true,
       "perimetre": "Relecture des 48 questions dans les deux éditions avec le sujet P087, son oscillogramme et le diagramme pression–enthalpie du document-réponse. Stabilité de la barrière, domaine d’emploi de la sonde, lecture de la période, calorimétrie de dissolution, phases et puissance de liquéfaction. Le dernier rapport TSI relié par la page officielle est celui de 2025 au 24 novembre 2026."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q48 retrouvées dans le sujet (13 pages PDF) et dans les deux éditions signées. Relecture des 48 questions dans les deux éditions avec le sujet P087, son oscillogramme et le diagramme pression–enthalpie du document-réponse. Stabilité de la barrière, domaine d’emploi de la sonde, lecture de la période, calorimétrie de dissolution, phases et puissance de liquéfaction. Le dernier rapport TSI relié par la page officielle est celui de 2025 au 24 novembre 2026.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/d99c79edb3f550aaefdfdc59db5a0b22354ba02d/2026/centrale-supelec/centrale-supelec_tsi_physique-chimie-2_2026/meta.json"
+  }
 }

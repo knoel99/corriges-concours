@@ -84,5 +84,11 @@
       "modifications": true,
       "perimetre": "Pacherie, exemple d’obstacle matériel et différence entre révision motrice, proximale et distale."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Six questions bilingues sur Pacherie. Les deux textes répondent sur le but, le cadre, les intentions P et M, un cas potentiel et deux niveaux de vérification expérimentale.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/1682830d7d6166204742ac249def03d419c30239/2026/ens-psl/ens-psl_selection-internationale-lettres_etudes-cognitives_2026/meta.json"
+  }
 }

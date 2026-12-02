@@ -136,5 +136,11 @@
     "date": "2026-11-24",
     "modele": "GPT-6.2 Astra (effort Ultra)",
     "verification": "Q1 à Q52 dans les deux éditions sur le sujet officiel, figures et annexe. Recalcul indépendant de la fin de montée et du travail de traînée, correction du graphique Q2. Bilans thermodynamiques et cinématiques, rang du modèle polynomial, impédance et unités électriques contrôlés."
+  },
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q52 retrouvées dans le sujet (28 pages PDF) et dans les deux éditions signées. Q1 à Q52 dans les deux éditions sur le sujet officiel, figures et annexe. Recalcul indépendant de la fin de montée et du travail de traînée, correction du graphique Q2. Bilans thermodynamiques et cinématiques, rang du modèle polynomial, impédance et unités électriques contrôlés.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/72f6b30b32a4c0b25fa7bb3e47ff7aca8d77898f/2026/x-ens/x-ens_psi_modelisation_2026/meta.json"
   }
 }

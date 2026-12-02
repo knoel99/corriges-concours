@@ -141,5 +141,11 @@
       "agent": "astra_physique",
       "fournisseur": "codex"
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q67 retrouvées dans le sujet (24 pages PDF) et dans les deux éditions signées. Relecture des 67 questions et des quatorze figures dans les éditions brute et guidée. Calcul indépendant du seuil dynamique, de la somme discrète des énergies d’anisotropie, de l’erreur sur l’énergie d’échange et des pertes par hystérésis sur la figure 9 officielle.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/15f6a89ccc14f2eba41388ef1e6453c5aafeeae4/2026/ens/ens_pc_physique-c_2026/meta.json"
+  }
 }

@@ -53,5 +53,11 @@
       "modifications": true,
       "perimetre": "Rédaction originale des 46 questions à partir du PDF de 23 pages, avec lecture visuelle des cartes et des graphiques. Contrôle des 15 états du registre, des trois approximations de Padé, des fonctions de transfert et de l’observabilité, de 1000 géométries de busette et de 64 intégrales de prédiction. Cinq figures originales et synthèse en douze lignes."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q46 retrouvées dans le sujet (23 pages PDF) et dans les deux éditions signées. Rédaction originale des 46 questions à partir du PDF de 23 pages, avec lecture visuelle des cartes et des graphiques. Contrôle des 15 états du registre, des trois approximations de Padé, des fonctions de transfert et de l’observabilité, de 1000 géométries de busette et de 64 intégrales de prédiction. Cinq figures originales et synthèse en douze lignes.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/a35c931ea7c4628e4be539e8df59260875188903/2014/x-ens/x-ens_psi_modelisation_2014/meta.json"
+  }
 }

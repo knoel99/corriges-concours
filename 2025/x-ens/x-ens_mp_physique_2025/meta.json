@@ -63,5 +63,11 @@
       "fournisseur": "codex"
     }
   ],
-  "date_revision": "2026-11-24"
+  "date_revision": "2026-11-24",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q34 retrouvées dans le sujet (10 pages PDF) et dans les deux éditions signées. Révision des éditions brute et guidée avec le sujet et le rapport du jury. Relecture des 34 questions et sous-questions sur la particule piégée. Contre-calcul de la pulsation lente dans l’équation de Mathieu, du temps thermique et de la phase mesurable, des couples et de la stabilité de la selle en rotation.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/572c924e19be2e3e85ab848c13df554a6b60102d/2025/x-ens/x-ens_mp_physique_2025/meta.json"
+  }
 }

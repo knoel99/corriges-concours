@@ -67,5 +67,11 @@
       "modifications": true,
       "perimetre": "Vérification des intitulés et des appariements contre le fascicule, lecture des passages des trois auteurs et confrontation aux remarques du rapport du jury."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "11 billets, 22 références aux œuvres, choix de lecture brève demandé, rapprochements dans brut.md et guide.md, 11 billets répertoriés dans le rapport p. 9–10.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/60b9d9c4243a51eb978eec6e6be2944a50c24b7e/2026/bel/bel_al_francais-oral-option-30-juin_2026/meta.json"
+  }
 }

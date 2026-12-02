@@ -53,5 +53,11 @@
       "modifications": true,
       "perimetre": "Résolution sur scan des cinquante questions du four industriel. Relecture des lectures graphiques, des coefficients couplés du thermocouple et du montage à quatre amplificateurs. Vérification de l’identification Broïda et Strejc, de la diffusion et des correcteurs. Précision sur les unités de la capacité thermique, les critères de troncature et cinq illustrations originales."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q50 retrouvées dans le sujet (24 pages PDF) et dans les deux éditions signées. Résolution sur scan des cinquante questions du four industriel. Relecture des lectures graphiques, des coefficients couplés du thermocouple et du montage à quatre amplificateurs. Vérification de l’identification Broïda et Strejc, de la diffusion et des correcteurs. Précision sur les unités de la capacité thermique, les critères de troncature et cinq illustrations originales.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/c01190300b76233cda20c3b398acda8ae9fe80ea/2009/x-ens/x-ens_psi_modelisation_2009/meta.json"
+  }
 }

@@ -105,5 +105,11 @@
       "agent": "astra_physique",
       "fournisseur": "codex"
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q47 retrouvées dans le sujet (15 pages PDF) et dans les deux éditions signées. Relecture des 47 questions, de la figure de chaque tracé et des deux éditions à partir du PDF officiel. Calculs du seuil de caténaire, du couple et de la puissance visqueuse, de la dilatation et de la caractéristique de la jonction. Corrections des hypothèses du rotor, du bilan des courants et de l’unité de la tension thermique.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/60193fcfc7b4ff6748344a58ca10ab13131a7d6b/2026/x-ens/x-ens_psi_physique-psi_2026/meta.json"
+  }
 }

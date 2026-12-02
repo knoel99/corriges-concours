@@ -93,5 +93,11 @@
   "sources": {
     "sujet": "https://www.concours-commun-inp.fr/_resource/annales%20%C3%A9crits/2026/TSI/2026_TSI7SI_SUJET.pdf",
     "document_reponse": "https://www.concours-commun-inp.fr/_resource/annales%20%C3%A9crits/2026/TSI/2026_TSI7SI_DR.pdf?download=true"
+  },
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q58 retrouvées dans le sujet (28 pages PDF) et dans les deux éditions signées. Relecture des 58 questions, des annexes et du document réponse officiels de l’épreuve TSI7SI. Vérification des minima sur plateaux, de l’intégration des vitesses et des critères de couple et de vitesse du choix du moteur. La rubrique officielle 2026 ne relie pas de rapport écrit de SI à la date de relecture.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/09c28ec162077d250c5509c37bee8af087886d44/2026/ccinp/ccinp_tsi_sciences-industrielles_2026/meta.json"
   }
 }
