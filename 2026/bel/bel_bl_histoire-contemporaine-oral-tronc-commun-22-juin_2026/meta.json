@@ -81,5 +81,11 @@
       "perimetre": "Arbitrage de mars 1983, appartenance au SME, réalignement et politique intérieure."
     }
   ],
-  "date_revision": "2026-11-25"
+  "date_revision": "2026-11-25",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "12 billets du 22 juin attestés par le feuillet et par les lignes 25 à 36 du tableau annuel. Chacune des deux éditions comprend les 12 sujets France et les 12 sujets monde. Le guide contient 24 relances suivies d’une réponse.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/3c7199abf7de891eff11ea9acfc4d643f8ccd297/2026/bel/bel_bl_histoire-contemporaine-oral-tronc-commun-22-juin_2026/meta.json"
+  }
 }

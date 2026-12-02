@@ -59,5 +59,11 @@
       "fournisseur": "codex",
       "agent": "astra_maths"
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Six planches A3 paysage numérotées dans chaque édition, trois sites et trois annexes, plan, coupe, variantes, parcours. Vérification des six dessins effectivement incorporés.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/74906aaf625aea3ed52fb5eb5609d987e7c1db6d/2026/ens-paris-saclay/ens-paris-saclay_design_design-d-espace_2026/meta.json"
+  }
 }
