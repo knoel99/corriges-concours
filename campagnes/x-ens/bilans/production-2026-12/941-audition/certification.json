@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-02T16:06:22.899708+00:00",
+  "fusion": "cf356ad09189f1a0a26d65f658831c22900ef017",
+  "site": "https://sujet-corriges.ai",
+  "routes": 20,
+  "figures_peintes_pdf": 16,
+  "pages_pdf": 39,
+  "signets_sur_titre": 230,
+  "signatures": 6,
+  "chromium": "156.0.8078.79",
+  "questions_verifiees": 140,
+  "formules_katex": 748,
+  "erreurs_katex": 0,
+  "artefact_CI": {
+    "pr": "941",
+    "run_id": "46917061425",
+    "artifact_id": "15624999853",
+    "archive": "/workspace/attachments/d374c7eb-f680-4ed5-83b4-46b72e546f6e/references-CI-941.zip",
+    "sha256": "6bad1709db85598a0c39a8909e8518f25fd5167a38c05d3aa33ec3d64dd71426",
+    "pdfs": {
+      "2023/ens-psl/ens-psl_cnel-lettres_le-phare-antique-de-boulogne-sur-mer_2023/brut.pdf": "64645aeb1ccc71f08676d9c339e98478cd04efc8b25a4c1721a5905dbe8cb2d1",
+      "2026/x-ens/x-ens_psi_physique-u_2026/brut.pdf": "138dae457b312744199d25f1f2510df36e7ac2a294a06d92a2ed4aa0da6926b4",
+      "2023/ens-psl/ens-psl_cnel-lettres_le-phare-antique-de-boulogne-sur-mer_2023/guide.pdf": "ca9f75d3b0cad35843d6e79ef07824c7155ffe419ae34e8fe481fd1cd6344854",
+      "2026/x-ens/x-ens_psi_physique-u_2026/guide.pdf": "e7fb081673d4c2e317ce312a6e40916e81fd20fc8c3a2f9ce5cb70a79566a962"
+    }
+  },
+  "preuves": [
+    {
+      "nom": "recu.json",
+      "sha256": "73d4011bb648d046b8b1223291a64b8c2790e980e25dcc62b323a78a3d660903"
+    },
+    {
+      "nom": "recu.jsonl",
+      "sha256": "b3913ab81ff9445cabfe10a67dbc82068112aa92bcdb570c2e5b0386eec858eb"
+    },
+    {
+      "nom": "navigateur.json",
+      "sha256": "1e43a33a92295253b608c110aebc9f13d6b4ae681b2b891f42366f6017941325"
+    },
+    {
+      "nom": "figures-publiques.tsv",
+      "sha256": "65f4ae643223b48e587f987a5f1a2d3351cba22fb178eafab940518aae2a5d62"
+    },
+    {
+      "nom": "signets-publics.tsv",
+      "sha256": "aca6f835d79c15f258ae78142f9d4159f2743c1cd586aa6514fb938647e9cff7"
+    },
+    {
+      "nom": "comparaison-production-ci-atelier.tsv",
+      "sha256": "427cd263af6664faa900ce4f3d4138101fb37b78b88464b2d939757e7d9b822a"
+    }
+  ]
+}
