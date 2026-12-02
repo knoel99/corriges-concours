@@ -44,5 +44,11 @@
       "Thomas Reverdy, *Climax* (2021)."
     ],
     "note": "Traductions pédagogiques originales. Les droits sur les œuvres sources appartiennent à leurs titulaires."
+  },
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Reverdy, Climax (2021). Cinq paragraphes de l’ascension au cimetière, avec le passage du passé au présent.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/df5af4579ac57b567cd898a23f3de30822ca3e99/2022/bel/bel_al_anglais-theme-lyon_2022/meta.json"
   }
 }

@@ -80,5 +80,11 @@
       "perimetre": "Quinte-Curce, accord des participes futurs et contrôles des sujets dans la requête."
     }
   ],
-  "date_revision": "2026-11-25"
+  "date_revision": "2026-11-25",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Version latine de Quinte-Curce, page 2 du fascicule.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/8d139c0be325be22c1c3148210f2e5865eebcead/2026/bel/bel_al_version-latine-ulm_2026/meta.json"
+  }
 }
