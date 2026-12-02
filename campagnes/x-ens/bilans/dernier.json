@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-27T01:58:19+01:00",
-  "revision": "8c1e18b31feb77d6ee2adc0ed43b05f30bb79934",
-  "fichier": "2026-11-27.tsv",
+  "date": "2026-12-02T06:31:47+01:00",
+  "revision": "e83b0c6e648bdff98c2e0a8133fb16aaccbedd24",
+  "fichier": "2026-12-02.tsv",
   "perimetres": [
     {
       "nom": "Toutes les épreuves",
-      "recenses": 2598,
+      "recenses": 2841,
       "paires": 2389,
       "complets": 1965,
       "production": 58,
@@ -41,7 +41,7 @@
     },
     {
       "nom": "Oraux et fascicules",
-      "recenses": 530,
+      "recenses": 773,
       "paires": 445,
       "complets": 298,
       "production": 8,
@@ -756,7 +756,7 @@
       },
       {
         "nom": "Langues",
-        "recenses": 744,
+        "recenses": 980,
         "paires": 691,
         "complets": 550,
         "production": 0,
@@ -780,7 +780,7 @@
       },
       {
         "nom": "Mathématiques",
-        "recenses": 378,
+        "recenses": 385,
         "paires": 362,
         "complets": 359,
         "production": 0,
@@ -986,7 +986,7 @@
       },
       {
         "nom": "Banque PT",
-        "recenses": 261,
+        "recenses": 504,
         "paires": 187,
         "complets": 184,
         "production": 0,
@@ -1119,6 +1119,6 @@
     ]
   },
   "fichiers_telechargeables": 236,
-  "blob_tableau": "14f51607afca452e878c79b62373605233cc09ba",
-  "sha256_classeur": "e25f4cf132175356d7ef9ec971a4d9123f1d3eca63233bb10f22516647c6605c"
+  "blob_tableau": "a26e147327fd01a5ee4183a83420ff2571543a67",
+  "sha256_classeur": "71ddda79485d79930dc8b2a6c255cc6d91569a98362165c76d730b01423d42a0"
 }
