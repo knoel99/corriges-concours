@@ -1,0 +1,87 @@
+{
+  "date_UTC": "2026-12-02T14:56:39+00:00",
+  "sujet": "bel_bl_mathematiques-oral-tronc-commun-14-juin-planche-1_2023",
+  "phase": "Rédaction originale des deux éditions",
+  "session": "theme2017",
+  "modèle": "gpt-6.2-astra",
+  "effort": "ultra",
+  "vitesse": null,
+  "couverture": 10,
+  "rapport_page_PDF": 5,
+  "source_APML": {
+    "slug": "bel_bl_mathematiques-oral-tronc-commun-14-juin-planche-1_2023",
+    "jour de juin": "14",
+    "planche": "1",
+    "titre physique": "Planche 1 du 14/6/23",
+    "URL officielle": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_14_juin_maths_1.pdf",
+    "capture de l’original": "",
+    "empreinte CDX SHA-1 en base32": "",
+    "SHA-256 original": "5c2bd29e6ed24016f2f3320c0a0898b66173a46e45c2e6ee2552b73b7c1bb4ae",
+    "page du recueil APML": "1",
+    "SHA-256 pixels du recueil à 72 ppp en gris": "ffc76eff2ddff44cf83acd85d385fb770c48ff825e9d4790fb580659a3040bf8"
+  },
+  "énoncé_et_recueil_pixels_égaux": true,
+  "statut_fiche_avant_publication": {
+    "URL": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-14-juin-planche-1_2023",
+    "HTTP": 404,
+    "heure_UTC": "2026-12-02T14:56:03.006103+00:00",
+    "lien_sujet_officiel_dans_html": false,
+    "lien_rapport_officiel_dans_html": false
+  },
+  "catalogue": {
+    "slug": "bel_bl_mathematiques-oral-tronc-commun-14-juin-planche-1_2023",
+    "sujet": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_14_juin_maths_1.pdf",
+    "rapport": "https://www.ens.psl.eu/sites/default/files/2023_bl_rapport_oral_mathematiques.pdf",
+    "base": "1c943529f37ecca375ef0e344f775a8aa71a0fa9",
+    "occurrences": 1
+  },
+  "contrôle_des_lecteurs": {
+    "site": "http://127.0.0.1:39029",
+    "revision_declaree": "1c943529f37ecca375ef0e344f775a8aa71a0fa9",
+    "sources_attendues": {
+      "bel_bl_mathematiques-oral-tronc-commun-14-juin-planche-1_2023": {
+        "brut.md": "843584be49b0aaea55f1c4025409a10ff3fa82e3feebe8379d22a3a131e7b4ad",
+        "guide.md": "ab61cfc7f17b79e54627b30686f894c7637ad4077abaacb119a98e70ec284eb1",
+        "meta.json": "c9eb86677f6f5b53c5e100082cb2de728ccd2e251fad62fcc9c969f5d31aa434",
+        "figures/tangente-et-hyperboles.svg": "5731389aefef641ee26cb0807a566f6fcf1ae9409975e65e889470fc0baa5e0d"
+      }
+    },
+    "sortie_UTC": "2026-12-02T14:56:17+00:00",
+    "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+    "routes": 11,
+    "conformes": 11,
+    "anomalies": [],
+    "journal": "recu.jsonl"
+  },
+  "PDF": [
+    {
+      "édition": "brut",
+      "pages": "3",
+      "signets contrôlés au titre": "12",
+      "questions": "10",
+      "page de la figure": "2",
+      "SHA-256 PDF": "a54d5a67b77d87026746a083282b93eccdc555862610406d16d6c3799347929d",
+      "SHA-256 Markdown": "843584be49b0aaea55f1c4025409a10ff3fa82e3feebe8379d22a3a131e7b4ad",
+      "dessins_vectoriels_sur_page_figure": 50,
+      "coordonnées_marqueurs_et_tracés_contrôlées": true,
+      "tracés_de_courbes_retrouvés_depuis_le_SVG": 9
+    },
+    {
+      "édition": "guide",
+      "pages": "5",
+      "signets contrôlés au titre": "24",
+      "questions": "10",
+      "page de la figure": "3",
+      "SHA-256 PDF": "64f7a30060f2dc7c5147d29f1db86983d51f7793e0a438fdeca8ee41bea0dedd",
+      "SHA-256 Markdown": "ab61cfc7f17b79e54627b30686f894c7637ad4077abaacb119a98e70ec284eb1",
+      "dessins_vectoriels_sur_page_figure": 54,
+      "coordonnées_marqueurs_et_tracés_contrôlées": true,
+      "tracés_de_courbes_retrouvés_depuis_le_SVG": 9
+    }
+  ],
+  "limites_et_précisions": "La question 2.6 ne fixe aucune branche. Le corrigé traite la branche principale, chaque branche positive supérieure et les choix de branche variable compatibles avec le développement limité. Pour 2.2 il explicite la relation entre les coefficients nécessaires à la fonction propre.",
+  "base_du_patch": "9343bb3911d28f1401ea20535b328b66b165b17b",
+  "git_apply_check_W": "314043c906b16bb72bcd4f282c43c065e8110241",
+  "sha256_patch": "41ef1a8bd773564f0ef0b123a1dee77dd7f70e578288be262aa64f627a898c9c",
+  "sha256_patch_catalogue": "8bc1eba2ccb7d57135ac1a9154b474f81052d208114057ab5c6578259f46825f"
+}

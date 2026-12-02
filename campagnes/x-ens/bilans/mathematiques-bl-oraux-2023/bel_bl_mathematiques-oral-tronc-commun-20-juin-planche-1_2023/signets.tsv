@@ -1,0 +1,37 @@
+édition	niveau	titre	page	destination	x	y (PDF)
+brut	1	Exercice 1 · Signe d'une différence exponentielle	1	section*.1	62.36	631.06
+brut	2	Question 1.1	1	subsection*.2	62.36	565.76
+brut	2	Question 1.2	1	subsection*.3	62.36	495.84
+brut	2	Question 1.3	1	subsection*.4	62.36	412.41
+brut	2	Question 1.4	1	subsection*.5	62.36	342.49
+brut	2	Question 1.5	2	subsection*.7	62.36	779.53
+brut	1	Exercice 2 · Rang d'une matrice aléatoire	2	section*.8	62.36	713.38
+brut	2	Question 2.1	2	subsection*.9	62.36	634.7
+brut	2	Question 2.2	2	subsection*.10	62.36	563.3
+brut	2	Question 2.3	2	subsection*.11	62.36	488.97
+brut	2	Question 2.4	2	subsection*.12	62.36	402.38
+brut	2	Question 2.5	2	subsection*.13	62.36	330.89
+guide	1	Préparation à l'oral	1	section*.1	62.36	631.06
+guide	1	Exercice 1 · Signe d'une différence exponentielle	1	section*.2	62.36	537.78
+guide	2	Question 1.1	1	subsection*.3	62.36	472.35
+guide	3	Solution	1	subsubsection*.4	62.36	385.59
+guide	2	Question 1.2	1	subsection*.5	62.36	319.42
+guide	3	Solution	1	subsubsection*.6	62.36	232.69
+guide	2	Question 1.3	2	subsection*.7	62.36	779.53
+guide	3	Solution	2	subsubsection*.8	62.36	700.51
+guide	2	Question 1.4	2	subsection*.9	62.36	609.85
+guide	3	Solution	2	subsubsection*.10	62.36	520.38
+guide	2	Question 1.5	2	subsection*.12	62.36	243.76
+guide	3	Solution	2	subsubsection*.13	62.36	154.17
+guide	1	Exercice 2 · Rang d'une matrice aléatoire	3	section*.14	62.36	779.53
+guide	2	Question 2.1	3	subsection*.15	62.36	710.97
+guide	3	Solution	3	subsubsection*.16	62.36	624.28
+guide	2	Question 2.2	3	subsection*.17	62.36	545.14
+guide	3	Solution	3	subsubsection*.18	62.36	455.8
+guide	2	Question 2.3	3	subsection*.19	62.36	374.4
+guide	3	Solution	3	subsubsection*.20	62.36	288.0
+guide	2	Question 2.4	3	subsection*.21	62.36	166.63
+guide	3	Solution	4	subsubsection*.22	62.36	779.53
+guide	2	Question 2.5	4	subsection*.23	62.36	706.28
+guide	3	Solution	4	subsubsection*.24	62.36	607.5
+guide	1	Bilan	4	section*.25	62.36	483.76

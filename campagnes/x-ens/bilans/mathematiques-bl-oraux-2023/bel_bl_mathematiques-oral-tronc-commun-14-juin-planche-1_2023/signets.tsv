@@ -1,0 +1,37 @@
+édition	niveau	titre	page	destination	x	y (PDF)
+brut	1	Exercice 1 · Retrouver une loi à partir de ses moments	1	section*.1	62.36	631.06
+brut	2	Question 1.1	1	subsection*.2	62.36	567.24
+brut	2	Question 1.2	1	subsection*.3	62.36	497.95
+brut	2	Question 1.3a	1	subsection*.4	62.36	441.02
+brut	2	Question 1.3b	1	subsection*.5	62.36	359.14
+brut	1	Exercice 2 · Un problème aux limites et les branches de la tangente	1	section*.6	62.36	272.32
+brut	2	Question 2.1	1	subsection*.7	62.36	193.98
+brut	2	Question 2.2	2	subsection*.8	62.36	779.53
+brut	2	Question 2.3	2	subsection*.9	62.36	643.6
+brut	2	Question 2.4	2	subsection*.11	62.36	305.02
+brut	2	Question 2.5	2	subsection*.12	62.36	192.36
+brut	2	Question 2.6	3	subsection*.13	62.36	779.53
+guide	1	Préparation à l'oral	1	section*.1	62.36	631.06
+guide	1	Exercice 1 · Retrouver une loi à partir de ses moments	1	section*.2	62.36	537.65
+guide	2	Question 1.1	1	subsection*.3	62.36	473.83
+guide	3	Solution	1	subsubsection*.4	62.36	386.98
+guide	2	Question 1.2	1	subsection*.5	62.36	321.42
+guide	3	Solution	1	subsubsection*.6	62.36	234.08
+guide	2	Question 1.3a	1	subsection*.7	62.36	152.95
+guide	3	Solution	2	subsubsection*.8	62.36	779.53
+guide	2	Question 1.3b	2	subsection*.9	62.36	692.24
+guide	3	Solution	2	subsubsection*.10	62.36	605.37
+guide	1	Exercice 2 · Un problème aux limites et les branches de la tangente	2	section*.11	62.36	508.12
+guide	2	Question 2.1	2	subsection*.12	62.36	430.39
+guide	3	Solution	2	subsubsection*.13	62.36	332.1
+guide	2	Question 2.2	2	subsection*.14	62.36	225.29
+guide	3	Solution	2	subsubsection*.15	62.36	124.87
+guide	2	Question 2.3	3	subsection*.16	62.36	695.17
+guide	3	Solution	3	subsubsection*.17	62.36	608.43
+guide	2	Question 2.4	3	subsection*.19	62.36	213.21
+guide	3	Solution	3	subsubsection*.20	62.36	115.54
+guide	2	Question 2.5	4	subsection*.21	62.36	695.64
+guide	3	Solution	4	subsubsection*.22	62.36	597.54
+guide	2	Question 2.6	4	subsection*.23	62.36	486.44
+guide	3	Solution	4	subsubsection*.24	62.36	389.59
+guide	1	Bilan	4	section*.25	62.36	124.52
