@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-02T15:46:38+01:00",
-  "revision": "9343bb3911d28f1401ea20535b328b66b165b17b",
+  "date": "2026-12-02T16:00:53+01:00",
+  "revision": "50f88e8eb4c452eecdeacf36d53373da8d707cea",
   "fichier": "2026-12-02.tsv",
   "perimetres": [
     {
       "nom": "Toutes les épreuves",
       "recenses": 2857,
-      "paires": 2395,
-      "complets": 2065,
-      "production": 114,
+      "paires": 2401,
+      "complets": 2071,
+      "production": 116,
       "partiels": 143,
       "partiels_production": 18,
-      "schemas": 4951,
+      "schemas": 4957,
       "a_confirmer": 187,
       "a_confirmer_production": 17
     },
@@ -42,12 +42,12 @@
     {
       "nom": "Oraux et fascicules",
       "recenses": 789,
-      "paires": 450,
-      "complets": 333,
-      "production": 27,
+      "paires": 456,
+      "complets": 339,
+      "production": 29,
       "partiels": 62,
       "partiels_production": 1,
-      "schemas": 580,
+      "schemas": 586,
       "a_confirmer": 55,
       "a_confirmer_production": 0
     },
@@ -781,12 +781,12 @@
       {
         "nom": "Mathématiques",
         "recenses": 398,
-        "paires": 365,
-        "complets": 364,
-        "production": 2,
+        "paires": 371,
+        "complets": 370,
+        "production": 4,
         "partiels": 1,
         "partiels_production": 0,
-        "schemas": 769,
+        "schemas": 775,
         "a_confirmer": 0,
         "a_confirmer_production": 0
       },
@@ -975,12 +975,12 @@
       {
         "nom": "BEL",
         "recenses": 571,
-        "paires": 486,
-        "complets": 375,
-        "production": 33,
+        "paires": 492,
+        "complets": 381,
+        "production": 35,
         "partiels": 14,
         "partiels_production": 1,
-        "schemas": 562,
+        "schemas": 568,
         "a_confirmer": 97,
         "a_confirmer_production": 15
       },
@@ -1118,7 +1118,7 @@
       }
     ]
   },
-  "fichiers_telechargeables": 256,
-  "blob_tableau": "48d93753111ff25f267feb336a37221d2fbe27d8",
-  "sha256_classeur": "dc8fbd6309fa21c5a89acaf7d74a2e4704fcde8e131a94a16366292f86ae4a42"
+  "fichiers_telechargeables": 258,
+  "blob_tableau": "4047ba22bfd8633a01a92e671ab049bcc53063d1",
+  "sha256_classeur": "e168aa609a0154786ab9370bc2368545b835ea65c60ba1fa1b13bc05740edc65"
 }

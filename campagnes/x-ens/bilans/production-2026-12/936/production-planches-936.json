@@ -1,0 +1,38 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "3ecb6ead321e7874c71c4bd3356bed6b247bcba2",
+  "sources_attendues": {
+    "bel_bl_mathematiques-oral-tronc-commun-17-juin-planche-1_2023": {
+      "brut.md": "d824cf19225f86180cb09d86994bc4401ed4d065f4bca0fad824adf307a522cc",
+      "guide.md": "6e04091eb02a9b6157840cfc23cb7377dea1989a2a4403ab17fe099132ab5157",
+      "meta.json": "12ed60360aa6482663f0bb19b6066a2786edd409a9c1787a965ae83053ec77a7",
+      "figures/trois-projections.svg": "3b03e5ff26fa3aef6695ef88fa86a3d194c1557ab7bee9bdca4232781a9937a7"
+    },
+    "bel_bl_mathematiques-oral-tronc-commun-17-juin-planche-2_2023": {
+      "brut.md": "3c7a13d0128af26dfea698e5006b4cb85847c12dea6ba5a148dc116561e8c6c9",
+      "guide.md": "85d9d4c58d3bcee571d45f8144a87c4d4d8a0f44e5f9c2e607c30fa3626fd429",
+      "meta.json": "29bf492e4202103d9abe671b47b8af577759ae0e8ba734e440e20f993e805ea6",
+      "figures/enveloppe-losange.svg": "791b5f32e81371e9e55898333e7a449ee2f63919adc52a4e020104489a40cfe2"
+    }
+  },
+  "sortie_UTC": "2026-12-02T14:56:27+00:00",
+  "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+  "routes": 22,
+  "conformes": 22,
+  "anomalies": [],
+  "journal": "production-planches-936.jsonl",
+  "artefact CI": {
+    "pr": "936",
+    "run_id": "46906680506",
+    "artifact_id": "15618173181",
+    "archive": "/workspace/attachments/8010abd4-d63c-44a9-8b5c-6d741894c90c/references-CI-936.zip",
+    "sha256": "39f88090ca68597eabc4b56c75fec7e3f193d524e2253de5c01815cc681a721d",
+    "pdfs": {
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-17-juin-planche-1_2023/brut.pdf": "54436020ed761be97da4272b28397f4bc6a26a408f38d226811a7530a213d7f5",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-17-juin-planche-1_2023/guide.pdf": "d9fa73a22627a62ea59779d47bc6189b2d54434759a0d3d661b7e5d08ff36555",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-17-juin-planche-2_2023/brut.pdf": "009ea1aa56481a6803082fcbf5ff5e8c65b6dd7a589a657fb93704c2aee343bc",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-17-juin-planche-2_2023/guide.pdf": "37bdc65dcf611a7b7ceb610e2e97772adda69fa067b83cb4116c0a7ac9c890c1"
+    }
+  },
+  "provenance TeX": "/workspace/scratch/lecteurs-post-mep/tex-ci-936/recu.json"
+}
