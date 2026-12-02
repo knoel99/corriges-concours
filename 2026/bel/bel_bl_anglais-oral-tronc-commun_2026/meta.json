@@ -21,7 +21,10 @@
     "sujet": "https://www.ens.psl.eu/sites/default/files/2026_bl_sujets_oral_anglais_tronc_commun.pdf",
     "sujet_sha256": "75e79ff14ff294efca884497b4dc85cb83eb24f531b5e1676d0024c9d580fcfb",
     "rapport_jury": "https://www.ens.psl.eu/sites/default/files/2026_bl_rapport_oral_tronc_commun_anglais.pdf",
-    "rapport_sha256": "474278f9fc0db7a69a49d0c529565af1b56ed9260ac7d9ed20e9213f0c1feeae"
+    "rapport_sha256": "474278f9fc0db7a69a49d0c529565af1b56ed9260ac7d9ed20e9213f0c1feeae",
+    "archive_annuelle": "https://www.ens.psl.eu/rapports-et-sujets-du-concours-2026-section-des-lettres-groupe-bl",
+    "archives_quotidiennes": "https://www.ens.psl.eu/sujets-des-epreuves-orales-du-concours-bl-session-2026",
+    "modalites": "https://www.ens.psl.eu/sites/default/files/modalites_epreuves_orales_bl_2026_vf.pdf"
   },
   "documents": [
     {
@@ -178,7 +181,25 @@
       "date": "2026-11-24",
       "modifications": true,
       "perimetre": "Lecture des dix-neuf extraits du fascicule officiel (26 pages) et du rapport 2026. Rédaction en anglais de dix-neuf commentaires historiques avec réponse d’entretien. La version guidée ajoute dix-neuf exercices d’analyse et dix-neuf développements individuels. Quatre figures comparent les procédés des documents successifs."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": null,
+      "session": "theme2017",
+      "date": "2026-12-02",
+      "fournisseur": "codex",
+      "modifications": true,
+      "perimetre": "Comparaison des dix-neuf commentaires au fascicule et au rapport. Rectification du référent de land chez Kennedy, analyse de ses noms de lieu et de la lecture du fédéralisme dans le Southern Manifesto. Précision des temps en anglais et de la provenance des relances. Examen des archives annuelle et quotidienne, distinction des dix-neuf supports publiés et des thèmes de session sans support identifié."
     }
   ],
-  "date_revision": "2026-11-24"
+  "date_revision": "2026-12-02",
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "Dix-neuf commentaires et dix-neuf réponses d’entretien sur les dix-neuf textes publiés, pages 1 à 26 du fascicule commun. Les fiches quotidiennes ne précisent pas les textes tirés.",
+    "motif": "Le jury signale la ruée vers l’or, la réforme sanitaire et les débats sur la mémoire nationale sans en identifier les sources. Aucun des dix-neuf textes n’a pour sujet principal la ruée vers l’or. Le nombre total de supports distribués et leurs dates individuelles demeurent inconnus.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/anglais-oral-bl-2026-controle.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/4404f81e1383adcb919d8813e65ab4d28450d227/2026/bel/bel_bl_anglais-oral-tronc-commun_2026/meta.json"
+  }
 }
