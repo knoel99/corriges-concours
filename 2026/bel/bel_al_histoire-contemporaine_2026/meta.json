@@ -124,5 +124,11 @@
       "modifications": true,
       "perimetre": "État et société au Moyen-Orient, comparaison des autorités signataires à Sèvres et Lausanne."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Composition commune unique de 6 h sans option ni annexe, « Construire l’État, transformer les sociétés au Moyen-Orient 1920-2011 ». Révision Astra Ultra des deux dissertations attestée par le journal et la PR #142. Sujet p. 1, rapport p. 2–6.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/86e0bba675666851db0afa81f4d02667c784ae33/2026/bel/bel_al_histoire-contemporaine_2026/meta.json"
+  }
 }

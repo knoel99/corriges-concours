@@ -43,5 +43,11 @@
       "Le thème de quatre heures provient du début de Madame Bovary. Il s’agit de Charles et de sa première épouse. La traduction maintient la coupure signalée dans l’énoncé."
     ],
     "note": "Traductions pédagogiques originales. Les droits sur les œuvres sources appartiennent à leurs titulaires."
+  },
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Thème arabe de Flaubert, livret de spécialités BEL p. 10. Les deux paragraphes de Madame Bovary, leur coupure et leurs six groupes de propositions figurent dans les deux éditions.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/3d629db19b0b3c3c83a123bfef783a985d13db69/2022/bel/bel_al_arabe-theme-lyon_2022/meta.json"
   }
 }

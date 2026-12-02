@@ -85,5 +85,11 @@
       "Pascal Quignard, Les Solidarités mystérieuses, 2011."
     ],
     "note": "Traductions pédagogiques originales. Les droits sur les œuvres sources appartiennent à leurs titulaires. La licence du corrigé ne vaut pas autorisation de leur part."
+  },
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Anglais, option Ulm A/L, livret p. 4 et 5. Quatre paragraphes de version et dix-sept unités du thème, jusqu’à l’ordre final de reprendre place dans la file.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/c1960077739afb9800f080537ca4135291d56907/2026/bel/bel_al_anglais-version-et-theme-ulm_2026/meta.json"
   }
 }

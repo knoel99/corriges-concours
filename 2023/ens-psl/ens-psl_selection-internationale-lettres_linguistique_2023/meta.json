@@ -37,5 +37,11 @@
       "perimetre": "Résolution des trois exercices (dix questions, bonus phonologique compris), avec dérivations ordonnées, traitement des clitiques et du morphème nul, indices de coréférence et parenthésages morphologiques, schéma et démarches guidées. Une analyse cyclique explicite compatible avec les données est présentée."
     }
   ],
-  "date_revision": "2026-11-24"
+  "date_revision": "2026-11-24",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Écrit SIL Linguistique du 9 février 2023. Les trois exercices comportent 4, 3 et 3 questions, avec la question bonus 1.4, traitées dans les deux éditions.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/3b4c1e2f5561dad5124e65b3ab50cadeec382d3f/2023/ens-psl/ens-psl_selection-internationale-lettres_linguistique_2023/meta.json"
+  }
 }
