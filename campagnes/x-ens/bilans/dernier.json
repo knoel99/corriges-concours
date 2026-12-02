@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-02T12:35:13+01:00",
-  "revision": "7df305cdd36782957e07c50a237e6ffb5b51375d",
+  "date": "2026-12-02T13:03:49+01:00",
+  "revision": "5c3a496deff99772782433208341fbfe9b36a178",
   "fichier": "2026-12-02.tsv",
   "perimetres": [
     {
       "nom": "Toutes les épreuves",
       "recenses": 2844,
-      "paires": 2390,
-      "complets": 2058,
+      "paires": 2392,
+      "complets": 2059,
       "production": 88,
-      "partiels": 142,
+      "partiels": 143,
       "partiels_production": 18,
-      "schemas": 4943,
+      "schemas": 4945,
       "a_confirmer": 190,
       "a_confirmer_production": 17
     },
     {
       "nom": "Écrits, toutes sessions",
       "recenses": 2035,
-      "paires": 1911,
-      "complets": 1698,
+      "paires": 1912,
+      "complets": 1699,
       "production": 78,
       "partiels": 78,
       "partiels_production": 17,
-      "schemas": 4229,
+      "schemas": 4231,
       "a_confirmer": 135,
       "a_confirmer_production": 17
     },
@@ -42,10 +42,10 @@
     {
       "nom": "Oraux et fascicules",
       "recenses": 776,
-      "paires": 446,
+      "paires": 447,
       "complets": 330,
       "production": 10,
-      "partiels": 61,
+      "partiels": 62,
       "partiels_production": 1,
       "schemas": 577,
       "a_confirmer": 55,
@@ -68,12 +68,12 @@
     {
       "nom": "Arts",
       "recenses": 30,
-      "paires": 28,
-      "complets": 13,
+      "paires": 29,
+      "complets": 14,
       "production": 0,
       "partiels": 1,
       "partiels_production": 1,
-      "schemas": 57,
+      "schemas": 59,
       "a_confirmer": 14,
       "a_confirmer_production": 1
     },
@@ -406,12 +406,12 @@
     {
       "nom": "BEL",
       "recenses": 307,
-      "paires": 275,
-      "complets": 198,
+      "paires": 276,
+      "complets": 199,
       "production": 7,
       "partiels": 1,
       "partiels_production": 0,
-      "schemas": 259,
+      "schemas": 261,
       "a_confirmer": 76,
       "a_confirmer_production": 15
     },
@@ -553,12 +553,12 @@
       {
         "nom": "Arts",
         "recenses": 77,
-        "paires": 72,
-        "complets": 45,
+        "paires": 73,
+        "complets": 46,
         "production": 0,
         "partiels": 12,
         "partiels_production": 1,
-        "schemas": 201,
+        "schemas": 203,
         "a_confirmer": 15,
         "a_confirmer_production": 1
       },
@@ -637,10 +637,10 @@
       {
         "nom": "Français et philosophie",
         "recenses": 281,
-        "paires": 270,
+        "paires": 271,
         "complets": 210,
         "production": 0,
-        "partiels": 2,
+        "partiels": 3,
         "partiels_production": 0,
         "schemas": 288,
         "a_confirmer": 58,
@@ -975,12 +975,12 @@
       {
         "nom": "BEL",
         "recenses": 558,
-        "paires": 481,
-        "complets": 368,
+        "paires": 483,
+        "complets": 369,
         "production": 9,
-        "partiels": 13,
+        "partiels": 14,
         "partiels_production": 1,
-        "schemas": 554,
+        "schemas": 556,
         "a_confirmer": 100,
         "a_confirmer_production": 15
       },
@@ -1119,6 +1119,6 @@
     ]
   },
   "fichiers_telechargeables": 232,
-  "blob_tableau": "e1bf1ab48f4c6d8d1f724c03fe62a1341376e78c",
-  "sha256_classeur": "48be4b55a6a4332c000b387512bbee1f273c85de3018add4d779ff04f175645e"
+  "blob_tableau": "49b6626e0ce10fa76393a9c7a5bda8ddadaf2512",
+  "sha256_classeur": "7e90aae2bbaecfa78b06ef9a6f8620df6c704c3f04d527b0c896bc4ade13549e"
 }
