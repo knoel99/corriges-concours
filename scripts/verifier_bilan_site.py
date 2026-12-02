@@ -38,14 +38,22 @@ def verifier_page(contenu, lignes, date):
         ):
             raise ValueError(f"{slug} : identité, lien ou état du corrigé différent.")
         if "rapport" in sujet:
-            sources = [("sujet", "Sujet"), ("rapport", "Rapport du jury")]
+            enonce = sujet["sujet"]
+            audio = sujet.get("enregistrement", "")
+            sujet_audio = bool(enonce) and (enonce == audio or urlsplit(enonce).path.lower().endswith(".mp3"))
+            sources = {
+                "Sujet": "" if sujet_audio else enonce,
+                "Sujet audio (MP3)": enonce if sujet_audio else "",
+                "Rapport du jury": sujet["rapport"],
+            }
             if "enregistrement" in sujet:
-                sources.append(("enregistrement", "Enregistrement (MP3)"))
-            for colonne, libelle in sources:
+                sources["Enregistrement (MP3)"] = audio if audio != enonce else ""
+            if "notice" in sujet:
+                sources["Notice d’admission"] = sujet["notice"]
+            for libelle, url in sources.items():
                 liens_sources = cellules[3].xpath(
                     ".//a[normalize-space(.)=$libelle]/@href", libelle=libelle
                 )
-                url = sujet[colonne]
                 if liens_sources != ([url] if url else []):
                     raise ValueError(f"{slug} : le lien « {libelle} » diffère du relevé.")
         liens = ligne.xpath(".//a/@href")
