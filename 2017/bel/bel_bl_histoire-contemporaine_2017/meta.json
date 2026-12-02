@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "bel_bl_histoire-contemporaine_2017",
   "epreuve": {
     "concours": "BEL",
@@ -68,5 +69,11 @@
       "modifications": true,
       "perimetre": "Vérification de la chronologie des nominations et des élections, des articulations entre groupes et de la portée de l’exemple impérial. Vérification du rendu des deux éditions."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Composition intégralement rédigée, progression guidée et illustration originale pour les deux éditions.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-humanites-decembre-2026/bel_bl_histoire-contemporaine_2017.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/14b4c57a718076905c61bef24f9f093837afcc7e/2017/bel/bel_bl_histoire-contemporaine_2017/meta.json"
+  }
 }
