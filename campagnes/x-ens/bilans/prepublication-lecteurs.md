@@ -1,5 +1,7 @@
 # Essai local de publication des corrigés
 
+Le 2 décembre, le service de lecture local a restitué les deux éditions et leur journal sur les 2 863 fiches de filière qui correspondent aux 2 389 paires signées. Les 5 890 fichiers SVG référencés ont été comparés aux sources. Les 46 PDF de physique A en PT et les 60 PDF de langues de la BEL ont également été recompilés. Chaque édition retrouve les nombres de pages, de signets et de figures du relevé historique, avec une nouvelle empreinte binaire. [Contrôle des lecteurs et révisions Git](lecteurs-locaux-2026-12-02.json) · [Contrôle individuel des 106 PDF](recompilation-physique-pt-et-langues-bel-2026-12-02.tsv)
+
 Le 27/11/2026 à 00 h 57 UTC, les 2389 paires signées de la révision `62c3402c` ont fourni les deux textes attendus et leurs signatures dans le service de lecture du site. Le journal de chaque fiche renvoie au bon dossier GitHub, reprend les interventions qualifiantes et indique le caractère partiel quand il est déclaré. [Résultats par épreuve](prepublication-lecteurs.tsv) · [Version des corrigés](https://github.com/knoel99/corriges-concours/tree/62c3402cbc67d70576879257bb6a27b234ad6895) · [Version du site](https://github.com/knoel99/prepa/tree/276dbf628b1b6e0ae0a94a2b57b5974493744a01)
 
 Le contrôle couvre 2863 fiches de filière pour 2389 épreuves signées. Les épreuves communes sont aussi vérifiées sous chaque filière de leur notice éditoriale. [Contrôles des 474 fiches supplémentaires](prepublication-lecteurs-autres-filieres.tsv)

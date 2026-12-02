@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-02T05:24:28+00:00",
+  "fiches_testées": 2863,
+  "fiches_conformes": 2863,
+  "paires_conformes_sur_au_moins_une_fiche": 2389,
+  "SVG_uniques_contrôlés": 5890,
+  "anomalies": [],
+  "révision des corrigés": "7ae29fbf4f891e899fccd96818a34bfae5724731",
+  "révision du catalogue": "276dbf628b1b6e0ae0a94a2b57b5974493744a01",
+  "base de la synchronisation": "54fe93cde40d52e3bebfc4a1bdcfa2db987dcdd1",
+  "méthode": "Base SQLite locale. Conversion des deux dépôts successifs au format de publication du site, lecture des deux éditions pour chaque fiche de filière et vérification du texte, des signatures, des interventions et des octets des SVG référencés."
+}
