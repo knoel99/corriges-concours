@@ -1,0 +1,27 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "cf356ad09189f1a0a26d65f658831c22900ef017",
+  "sources_attendues": {
+    "x-ens_psi_physique-u_2026": {
+      "brut.md": "e386886a93b6fc5266600acf47b2af2dd5d718404cb58d04ca39fd63ff5a46dd",
+      "guide.md": "78d1f4d809c6ae40af43f7ef867dcb8f58ab70184b1184374a4d8b0c40eabc76",
+      "meta.json": "284a0725137d61883b7662441699cb9c184f2615e79bbd00d9fa64a9bda984d6",
+      "figures/q03-fronts-ondes.svg": "842fa460c86929d106530e5ec2032aeb629eeffef9eb1e3721e5c56cbeeb624a",
+      "figures/q15-flux-thermique.svg": "38a7170a6cf3cc2fb899b01c0435b13d36cc9e2f63ca6963e1b58bf9d1979ef3",
+      "figures/q27-attenuation.svg": "7425f9978b5d434e51f06a45f2af6662c43f3bc84167c4ca8d0a97e183ff157e",
+      "figures/q39-sphere-pulsante.svg": "530bd72c8308d697ca8afa80608e0d4a4626c8c7dcc9628b5b9da0a5ffa7fda6",
+      "figures/q42-retard-azimut.svg": "4c03afe895689c3487e4413353c7ef8150d7d9e60372765691f04c3b893a04cf",
+      "figures/q54-effet-de-sol.svg": "e1a7a56923187d3f9f9e0a705214595e3e585b76ae69067110a889b45e21aff2",
+      "figures/q57-resonance.svg": "3ef18f92c65c0023c2abf093582aaf784ca9b14396bb2d541963a1ffea20306c",
+      "figures/q58-tonotopie.svg": "3c97f9519c9eb88a6b06a6a3aa2570a82059ec1c7a0f26bba655266d04413314",
+      "figures/q65-seuil-oscillation.svg": "73540c1a72c81041fe3c3ea06e722ff9a15358b119c1745973912dae3c6ab622",
+      "figures/q69-produits-distortion.svg": "a91675a8c04814bf42f25353fe6c79de3aaf216524f9e606f7885c8ef039667e"
+    }
+  },
+  "sortie_UTC": "2026-12-02T16:05:16+00:00",
+  "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+  "routes": 20,
+  "conformes": 20,
+  "anomalies": [],
+  "journal": "recu.jsonl"
+}

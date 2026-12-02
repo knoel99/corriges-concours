@@ -1,0 +1,48 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "7cf9ee6d04c367d96cd477b904b5ac9ee5b73714",
+  "sources_attendues": {
+    "bel_bl_mathematiques-oral-tronc-commun-14-juin-planche-2_2023": {
+      "brut.md": "fd2df3c47ec18e8cfaa32245ed43d718680746c98390f1ee93cdeb0fe1b63f46",
+      "guide.md": "638a965a05d3811d3eab54f02029652905fd66a84729041666a23f762f4adbfc",
+      "meta.json": "0d2e1b1a9d3257ffe3d235d7632d632acce09023b480d2ec5e4f0eb6d8f99eb8",
+      "figures/courbes-et-croisements.svg": "f6afdabae8d613d0987ea5198df03b089e121739f73c67ae258990e7b0482f7f"
+    },
+    "bel_bl_mathematiques-oral-tronc-commun-19-juin-planche-1_2023": {
+      "brut.md": "abdae4617205ce7832209822687995c98abc9acca6a55d8c1e0043a28c3c2a40",
+      "guide.md": "7105e58686f1aab16b53bb665f01812783c776c00369b0167b4c309920081771",
+      "meta.json": "9315672eafdf1c58f248221d0ca50f9e16443ea9765793c6e3eb64f10117fc18",
+      "figures/transitions-niveaux.svg": "8e6d1fdac7cb6590c9811b0a360a3b20a86977423df0f3071cf8e42dbc65a77c"
+    },
+    "bel_bl_mathematiques-oral-tronc-commun-19-juin-planche-2_2023": {
+      "brut.md": "fc6c03f30e30ea70071588d7ed1f54dcd39a6039fdbbcf7c5c50a39441116c93",
+      "guide.md": "5fc0e62666cef6209bb57180711d5034eb747171368e187aaa6c586055875ba9",
+      "meta.json": "de864128568e1ba391a16d7ea3cc0f738625a5ccb3aa600dc1dcd533a5949578",
+      "figures/familles-de-graphes.svg": "f7ebcf6c2735439dff51596caec4e73870992dc4c9bc7018fe0868e7ce260297"
+    }
+  },
+  "sortie_UTC": "2026-12-02T15:09:40+00:00",
+  "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+  "routes": 33,
+  "conformes": 33,
+  "anomalies": [],
+  "journal": "production-planches-938.jsonl",
+  "artefact CI": {
+    "pr": "938",
+    "run_id": "46908440429",
+    "artifact_id": "15617234325",
+    "archive": "/workspace/attachments/2e3c9697-701c-4b8d-bae1-fd420f0d36a0/references-CI-938.zip",
+    "sha256": "62526d5e99a1c231c889a102a2ed18dcabf776cfb7a030b2c23b0840f65ea12d",
+    "pdfs": {
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-14-juin-planche-2_2023/brut.pdf": "0723b66bf459d01908672ff7e6c3bf3d706d88ef7eedc092a7a0d15ef6549212",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-14-juin-planche-2_2023/guide.pdf": "e7546b6542c3d9abc8aab49b178212004f35b000662f6c94fa42e68665e8f7eb",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-19-juin-planche-1_2023/brut.pdf": "de84371e5eba526b8dc6892933574d85489fc478b464a8e56be00b0a60d6d8f7",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-19-juin-planche-1_2023/guide.pdf": "53e721a3b08baf55fc06c3f93b2455a829035891b2511158bf1b3df7e5e48b99",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-19-juin-planche-2_2023/brut.pdf": "7d388263baa309687ef6fca480c4abd948419e30f971dc64113f8493cff69a21",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-19-juin-planche-2_2023/guide.pdf": "ff948c4f99a4074520d22ad3f9c238c4d50098eaeacad0cbe49b05d4c91e32b2",
+      "2026/agro-veto/agro-veto_bcpst_physique_2026/brut.pdf": "e9065d9f0a8e8c71c85f42ada6cff2b3fcb2640a984275ac0a24e63d9d3f31d9",
+      "2026/agro-veto/agro-veto_bcpst_physique_2026/guide.pdf": "ccbee4ea16148c605064c2015bdb6a9f6c5a2ddac684241ff41149f6ec184dc4"
+    }
+  },
+  "provenance TeX": "/workspace/scratch/lecteurs-post-mep/tex-ci-938/recu.json"
+}

@@ -1,0 +1,43 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "159a010ee9071edcca25e5967e3466a09c797038",
+  "sources_attendues": {
+    "bel_bl_mathematiques-oral-tronc-commun-26-juin-planche-1_2023": {
+      "brut.md": "5875118498b5e316f3bd209f3680909d48bddd252de46085a284e881c3d1f754",
+      "guide.md": "5042c71cfff24f3b9f2312aebb8cda53bc2ab5e58886b67f22d557efc6ab7ae1",
+      "meta.json": "013c52993549bd0447760da374c1cae27b7e42798df1c223cc2caca13f93c882",
+      "figures/polynome-cubique.svg": "ab940cdcfd19c1452c66a561f0e4e6f79c5148cbe15a83a94745293b247b4694"
+    },
+    "bel_bl_mathematiques-oral-tronc-commun-26-juin-planche-2_2023": {
+      "brut.md": "22a26f477fa1a534d4ad312897b09d5f8e90444d6ab10f0787b0238fc0d55f2b",
+      "guide.md": "46fabfdd2374945219f47ec4e58c9e2829948f81abc1ccb22d4a7f1ca6e923d2",
+      "meta.json": "b7393442b15b6f0ecab8f6b66e505352e300c6a1d96e8c6d1fcde1c8ea997833",
+      "figures/triangle-des-strategies.svg": "22f04a60b479b2626b0b32de7dfb7a0254848ca8149a1f81eb317a71f81e6fe8"
+    }
+  },
+  "sortie_UTC": "2026-12-02T15:53:27+00:00",
+  "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+  "routes": 22,
+  "conformes": 22,
+  "anomalies": [],
+  "journal": "production-940-26.jsonl",
+  "artefact CI": {
+    "pr": "940",
+    "run_id": "46912234363",
+    "artifact_id": "15623436782",
+    "archive": "/workspace/attachments/b5d5cb03-d9a0-4d00-bbe1-8bccbd2dcc5b/references-CI-940.zip",
+    "sha256": "def306b40811c54b731ae1620a017fb8b47a36ce675e765061455a3550216474",
+    "pdfs": {
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-1_2023/guide.pdf": "898d6879188e8f333194daa6c2663657e750ff1e293ad2fed81adaa7d4bf5dbe",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023/brut.pdf": "3a20ea7c6f1b6bf9020758c9342d39d2114634e17b5a817ba4d6207041a376c8",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023/guide.pdf": "b81b4a469cf9b0b33d15a22f325885299022f3be62464212d5971be3d6c146b1",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-1_2023/brut.pdf": "b5adc30e1473274eaf6fe932824e547292da84da0bcac7e07f616d3d2463ae5c",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-26-juin-planche-1_2023/brut.pdf": "f8de47dda3562c1f219091c8e9c62d5e57748ae06e4968b64e71c343b1a34110",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-26-juin-planche-1_2023/guide.pdf": "0bafc2dae40736187ad26812314422ad8f04e0effa703a3421a0cee849b3b312",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-26-juin-planche-2_2023/brut.pdf": "b67ceb495a8d3d53d1cc604bcbb9d532fd02bd114912ac24bf76cf4fa8cccd49",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-26-juin-planche-2_2023/guide.pdf": "92d07573fc2b5695ee3d7890b8bff7664d46f65e4b9eb6b353ff39aed16c66fb"
+    }
+  },
+  "provenance TeX": "/workspace/scratch/lecteurs-post-mep/tex-ci-940-26/recu.json",
+  "contrôle des destinations des signets": "/workspace/scratch/public-maths-bel-26juin2023/signets-ci.json"
+}

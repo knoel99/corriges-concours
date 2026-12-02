@@ -1,0 +1,106 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "95abf61e61295542c16b6bd7308c8c9e6e02a749",
+  "sources_attendues": {
+    "agro-veto_bcpst_anglais_2026": {
+      "brut.md": "06d699dfe6335bdb6680460af4c56f02274821898ba5466005484aca6196c8e6",
+      "guide.md": "c72c6738db1efb556336f4e66fd32a52532e688b3130fe14f0862421d1a7e3ea",
+      "meta.json": "da38d6e135d40c549d46417784ca1fa36a8ed46691f79eca9596a70f239da18c",
+      "figures/lecture-du-dossier.svg": "ca1305781a9e56af12f3e55bc43eaaea3788a91e70f91c2b0dd2d3d489dd5c14"
+    },
+    "bce_ecg_russe-lva-elvi_2026": {
+      "brut.md": "2ff9d70871e6ba229da42308c2add0bbf00b16a5b4dc1bf0ddbfb9f9fe166f39",
+      "guide.md": "3e1dce18810588174a7733d109fc3c2a54501223bab3eea92a8a76bcf8498852",
+      "meta.json": "1af497022b22c90e65213fe4ada563b1d8f683660f9afab5b573aab3f3214f36",
+      "figures/dossier.svg": "70a0524eda5f9140708fca3a6a055cfb0d41e4ccbb4d7df0ad11855a7fcfa3b4"
+    },
+    "bel_al_anglais-theme-lyon_2017": {
+      "brut.md": "fe931b5c4f459fc21db3db194436158879f6e0af3aba3db29af688f009348234",
+      "guide.md": "c5380f29225704d7106a53ef548fecc928be7990965c698213a57e9b4aa0210f",
+      "meta.json": "ff76758b825a1848ff64e2671e96fe2db284d981c03910e5600eb1dd3ed9af14",
+      "figures/lecture.svg": "cdee227bec049334c4dd058ad4c87a2f873bd723789da1da9c53a9cdc144b41a"
+    },
+    "bel_al_histoire-contemporaine-oral-tronc-commun-billets-complementaires-du-rapport_2026": {
+      "brut.md": "d0659fed9bd39928f58f38719201f83c44d30ec1e65d8e915e3039c950220c73",
+      "guide.md": "9011f5781113aa13b5056dd3c5ed4036c68306fa30f7c8fed13eef4585abb910",
+      "meta.json": "79b9c36ba6e3f2f677557c752a4cf9b15e2fa890b36df00964742359fd61e903",
+      "figures/armistice-traite-transition.svg": "85631f4edb52880be19137db128cf468b8e027a22a52b2e8e7cf48a19b5f7b11",
+      "figures/chocs-petroliers.svg": "ad585bcb7bb610aad9722494abe54370d4cf8ec9dd57259f42c004013709027e",
+      "figures/industrie-et-etat.svg": "e243f6c7f10a4ca09933b9a778ae09adcf44a875f486c7489376052f665a7e98",
+      "figures/suffrage-et-citoyennete.svg": "aaecac33d06f39637d47dbb12eba6b2e05175d3060d7aabfb0523f755ce78af3"
+    },
+    "bel_bl_anglais_2026": {
+      "brut.md": "52fa239cda79aae215c9667335f0b6cef90dcc2d01ce851e3e702b0ffd60982e",
+      "guide.md": "1deeb961fbb52d27108d7c3cec5b1f34f17b4e7dbdec8c506f0a976966896515",
+      "meta.json": "eade4c14a5d938d50e994ff13607d0c4781951a78ecfe953df447ca5a464ae56",
+      "figures/carte-argument.svg": "29f08e91c8ea2325e841002953f10e969e2e000e810f6128dd99322b84567d76",
+      "figures/public-et-prive.svg": "934c4753c9796c0225dc209c36217ccbf5a25c13c852aa733c637043d5e4a67b",
+      "figures/recits-historiques.svg": "010dd4a93637bf3a2a2aaee6551f3c0e9e4ca66889be4faf007b509eaeb0b2bd"
+    },
+    "ens-psl_selection-internationale-lettres_litterature-rousseau-et-les-confessions-oral_2019": {
+      "brut.md": "7effe48d26054c9f0621ab9700bae0c7f5f5a45d9c8fb1ccb1882273420afcc6",
+      "guide.md": "cd4b5bb94816f90edfe8e252b91d99f7a16e0fbcb7fe48cfc04972fe57c5bae9",
+      "meta.json": "5baa2b6c38fe2abefd13c07d26d461dfe3999aa53450b10da051ddaf07ef237a",
+      "figures/experiences.svg": "b8d24aa204f5039b7d708b14a4da8922d85c421063a0e9d1c3ede9a94ec8e89e"
+    }
+  },
+  "sortie_UTC": "2026-12-02T15:54:20+00:00",
+  "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+  "routes": 71,
+  "conformes": 71,
+  "anomalies": [],
+  "journal": "routes-finales.jsonl",
+  "PR": 934,
+  "premier_GET_UTC": "2026-12-02T15:42:22+00:00",
+  "dernier_GET_UTC": "2026-12-02T15:54:19+00:00",
+  "fusion_UTC": "2026-12-02T15:07:56Z",
+  "artefact_CI": {
+    "pr": "934",
+    "run_id": "46910077967",
+    "artifact_id": "15621905473",
+    "archive": "/workspace/attachments/c708335d-5c5f-4418-9777-a27f4dc23b15/references-CI-934.zip",
+    "sha256": "6a29ae487b6acdf950cdb7e3384fb59725b848975012337fa6affd3c9c045109",
+    "pdfs": {
+      "2017/bel/bel_al_anglais-theme-lyon_2017/brut.pdf": "7607a0c12d1594221102386d7b36b46f6a8472668e8505c30abb70ff0aa65fd4",
+      "2019/ens-psl/ens-psl_selection-internationale-lettres_litterature-rousseau-et-les-confessions-oral_2019/brut.pdf": "5f24d4c1ede5edb7ad25226bc7cf80bdcee3cc0a5f0b14f0c2eead9d7d77e609",
+      "2017/bel/bel_al_anglais-theme-lyon_2017/guide.pdf": "ce24f211f6d2f67af6a63f12de4b6f05595b8f23a6a5d0536c9386de9439cb9e",
+      "2019/ens-psl/ens-psl_selection-internationale-lettres_litterature-rousseau-et-les-confessions-oral_2019/guide.pdf": "70023ca17f082a5223b8968d2ab5398b2ea4337d082ebc66fb3856eee8dbc1d8",
+      "2025/x-ens/x-ens_mp_physique_2025/brut.pdf": "e52e78713c5d840289e61774af291f090922b6e92d0e33b8317835677be7deb3",
+      "2025/x-ens/x-ens_mp_physique_2025/guide.pdf": "2fdbb2a17f55158d7669a01cbe10a6969c7a47c8a41ad329980c8a78034e6253",
+      "2026/agro-veto/agro-veto_bcpst_anglais_2026/brut.pdf": "f630a82fc99f6cfd010c6f428c12eb9ee585cc10a308e7dd199746dc58f34c06",
+      "2026/agro-veto/agro-veto_bcpst_anglais_2026/guide.pdf": "1bd78366e0da4ac0a2bda4aa95842378738f37f0c73d7607009b56d9e91ff375",
+      "2026/bce/bce_ecg_russe-lva-elvi_2026/brut.pdf": "e500607b0fa44861dc658275fda237e27862fbb39ef32309fcd1dd37825ac356",
+      "2026/bce/bce_ecg_russe-lva-elvi_2026/guide.pdf": "336785154de6e6198a1112e1cf7668a952b9a2ffb86358768818397c4c60c25f",
+      "2026/bel/bel_al_histoire-contemporaine-oral-tronc-commun-billets-complementaires-du-rapport_2026/brut.pdf": "32df57890908f1d4b1460cc1ee72a203680fb0ad210fc980d4ddb6b60786c211",
+      "2026/bel/bel_al_histoire-contemporaine-oral-tronc-commun-billets-complementaires-du-rapport_2026/guide.pdf": "ec2a3ad72224d09415aceaeeb5d53826edef798e16f5ae48020c96400cdc6381",
+      "2026/bel/bel_bl_anglais_2026/brut.pdf": "cbc8639ac24dda56ad58a41eb65dcd95b161999ce165d632941ee21576514568",
+      "2026/bel/bel_bl_anglais_2026/guide.pdf": "3441b7f63b1a3b9d9d64726543d82e8f666710a7b8d105e7ddbd95f1810ad5b4",
+      "2026/ccinp/ccinp_tsi_informatique_2026/brut.pdf": "fa606abc53f8bd69e3ab66fb01493c67a7c8ac11974e817bb713f362fcbcfad4",
+      "2026/ccinp/ccinp_tsi_informatique_2026/guide.pdf": "a86c3b0f313061737657e964c60fab5e32b599e6a5f1c86bd8dcac1333911a87",
+      "2026/ens/ens_bcpst_physique_2026/brut.pdf": "60383e04963f8d3f5499c269f0d600005f6b28af2da0dcb5c9c5335a36183a8f",
+      "2026/ens/ens_bcpst_physique_2026/guide.pdf": "4b42fd545251c9f345342b19574d668b007fd491b19b1cc4aa8ebcc432e79ebb",
+      "2026/ens/ens_bcpst_sciences-de-la-terre_2026/brut.pdf": "80be33a156988ac9b471d8bf8cc5c883df8ef84735a5bfe7572ae7846492604c",
+      "2026/ens/ens_bcpst_sciences-de-la-terre_2026/guide.pdf": "da504276593ef89be899a9f7b66f4aabd53c8fdb35b28b3de28c648f590c3d9f"
+    }
+  },
+  "fichiers aux octets identiques à leur référence": {
+    ".pdf": [
+      0,
+      12
+    ],
+    ".tex": [
+      12,
+      12
+    ],
+    ".md": [
+      0,
+      12
+    ],
+    ".svg": [
+      11,
+      11
+    ]
+  },
+  "référence_pour_pdf_tex": "/workspace/scratch/lecteurs-post-mep/exports-ci-934",
+  "note": "Les 47 fichiers ont été conservés de la seconde lecture complète, puis les 24 lecteurs ont été revérifiés après le renouvellement du rendu. Signatures, texte, titres, images et liens entre les deux lecteurs et la référence locale ont été comparés."
+}

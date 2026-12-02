@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-02T15:58:45+01:00",
-  "revision": "7cf9ee6d04c367d96cd477b904b5ac9ee5b73714",
+  "date": "2026-12-02T17:05:10+01:00",
+  "revision": "cf356ad09189f1a0a26d65f658831c22900ef017",
   "fichier": "2026-12-02.tsv",
   "perimetres": [
     {
       "nom": "Toutes les épreuves",
-      "recenses": 1557,
-      "paires": 1075,
-      "complets": 990,
-      "production": 798,
+      "recenses": 1569,
+      "paires": 1088,
+      "complets": 1003,
+      "production": 812,
       "partiels": 85,
       "partiels_production": 50,
-      "schemas": 2718
+      "schemas": 2734
     },
     {
       "nom": "Écrits, toutes sessions",
       "recenses": 1196,
       "paires": 866,
       "complets": 816,
-      "production": 662,
+      "production": 663,
       "partiels": 50,
       "partiels_production": 30,
       "schemas": 2262
@@ -28,20 +28,20 @@
       "recenses": 221,
       "paires": 221,
       "complets": 213,
-      "production": 198,
+      "production": 199,
       "partiels": 8,
       "partiels_production": 8,
       "schemas": 619
     },
     {
       "nom": "Oraux et fascicules",
-      "recenses": 332,
-      "paires": 180,
-      "complets": 148,
-      "production": 110,
+      "recenses": 344,
+      "paires": 193,
+      "complets": 161,
+      "production": 123,
       "partiels": 32,
       "partiels_production": 17,
-      "schemas": 327
+      "schemas": 343
     },
     {
       "nom": "Projets pratiques, sujets au choix",
@@ -180,7 +180,7 @@
       "recenses": 222,
       "paires": 176,
       "complets": 176,
-      "production": 138,
+      "production": 139,
       "partiels": 0,
       "partiels_production": 0,
       "schemas": 229
@@ -302,7 +302,7 @@
       "recenses": 169,
       "paires": 143,
       "complets": 143,
-      "production": 126,
+      "production": 127,
       "partiels": 0,
       "partiels_production": 0,
       "schemas": 241
@@ -473,12 +473,12 @@
       {
         "nom": "Français et philosophie",
         "recenses": 197,
-        "paires": 117,
-        "complets": 116,
-        "production": 103,
+        "paires": 118,
+        "complets": 117,
+        "production": 104,
         "partiels": 1,
         "partiels_production": 0,
-        "schemas": 201
+        "schemas": 202
       },
       {
         "nom": "Français et philosophie + Arts",
@@ -502,13 +502,13 @@
       },
       {
         "nom": "Histoire et géographie",
-        "recenses": 89,
-        "paires": 40,
-        "complets": 40,
-        "production": 39,
+        "recenses": 90,
+        "paires": 41,
+        "complets": 41,
+        "production": 40,
         "partiels": 0,
         "partiels_production": 0,
-        "schemas": 109
+        "schemas": 113
       },
       {
         "nom": "Informatique",
@@ -535,20 +535,20 @@
         "recenses": 309,
         "paires": 228,
         "complets": 206,
-        "production": 157,
+        "production": 158,
         "partiels": 22,
         "partiels_production": 16,
         "schemas": 268
       },
       {
         "nom": "Mathématiques",
-        "recenses": 219,
-        "paires": 208,
-        "complets": 208,
-        "production": 159,
+        "recenses": 230,
+        "paires": 219,
+        "complets": 219,
+        "production": 170,
         "partiels": 0,
         "partiels_production": 0,
-        "schemas": 464
+        "schemas": 475
       },
       {
         "nom": "Mathématiques + Informatique",
@@ -654,13 +654,13 @@
       },
       {
         "nom": "BEL",
-        "recenses": 287,
-        "paires": 237,
-        "complets": 227,
-        "production": 197,
+        "recenses": 299,
+        "paires": 249,
+        "complets": 239,
+        "production": 210,
         "partiels": 10,
         "partiels_production": 9,
-        "schemas": 421
+        "schemas": 436
       },
       {
         "nom": "Banque PT",
@@ -735,12 +735,12 @@
       {
         "nom": "ENS-PSL",
         "recenses": 217,
-        "paires": 75,
-        "complets": 74,
-        "production": 68,
+        "paires": 76,
+        "complets": 75,
+        "production": 69,
         "partiels": 1,
         "partiels_production": 1,
-        "schemas": 76
+        "schemas": 77
       },
       {
         "nom": "X",
@@ -764,7 +764,7 @@
       }
     ]
   },
-  "fichiers_telechargeables": 1075,
-  "blob_tableau": "888c7525a90d8f1381b61daa2066a5cfd503a4e5",
-  "sha256_classeur": "b0ff2751972e7d9c57aa4440e364511a0d258fb63a12d0a295cba02861ec108b"
+  "fichiers_telechargeables": 1088,
+  "blob_tableau": "4df119cdf5a24d5de306520a517b6ee780d8628e",
+  "sha256_classeur": "f6e3293dd45fd3a61ca5adf1968c1495357344bd834e400a6874ae2132b435d5"
 }

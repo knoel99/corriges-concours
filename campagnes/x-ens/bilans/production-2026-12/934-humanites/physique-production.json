@@ -1,0 +1,520 @@
+{
+  "date": "2026-12-02T15:54:29+00:00",
+  "révision": "95abf61e61295542c16b6bd7308c8c9e6e02a749",
+  "artefact": {
+    "pr": "934",
+    "run_id": "46910077967",
+    "artifact_id": "15621905473",
+    "archive": "/workspace/attachments/c708335d-5c5f-4418-9777-a27f4dc23b15/references-CI-934.zip",
+    "sha256": "6a29ae487b6acdf950cdb7e3384fb59725b848975012337fa6affd3c9c045109"
+  },
+  "éditions": [
+    {
+      "slug": "agro-veto_bcpst_anglais_2026",
+      "édition": "brut",
+      "moteur": "LuaTeX-1.22.0",
+      "sha256 PDF atelier": "79277b28a5f849f2419d0fdbc4b96825f079d7993e0a639aa35be4c28ed9792b",
+      "sha256 PDF CI": "f630a82fc99f6cfd010c6f428c12eb9ee585cc10a308e7dd199746dc58f34c06",
+      "sha256 PDF contrôlé": "2e6d30c93327f9d76a196e87569bb1a43ed1adbbcafba0e8803c5b7de89c5f80",
+      "pages": 3,
+      "signets pointant sur leur titre": 5,
+      "signatures de garde validées": 4,
+      "figures avec tracé authentifié et preuve de visibilité": [
+        {
+          "page": 3,
+          "fichier": "figures/lecture-du-dossier.svg",
+          "pixels du formulaire isolé": "e34ffd11c21f1b3addb48e2e8cf5dead90cfda6bc1bcafde04354657d19be119",
+          "empreinte du flux vectoriel": "f8f1b86b44a39c205a5a62e9d1ebaf249e1051c40674b268482981285b405fb9",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "raster différent de l’atelier, pages": [
+        1,
+        2,
+        3
+      ],
+      "variation du nombre de pages": 0,
+      "signets identiques à l’atelier, position et page": true
+    },
+    {
+      "slug": "agro-veto_bcpst_anglais_2026",
+      "édition": "guide",
+      "moteur": "LuaTeX-1.22.0",
+      "sha256 PDF atelier": "45308320d4b7c38cc829e3580a728021a7855400daa82ca2daecf388f0fba767",
+      "sha256 PDF CI": "1bd78366e0da4ac0a2bda4aa95842378738f37f0c73d7607009b56d9e91ff375",
+      "sha256 PDF contrôlé": "3fd4aa54599894587047e8f489660d096b17d899c198ea3f438bcdf625b9c0e0",
+      "pages": 9,
+      "signets pointant sur leur titre": 10,
+      "signatures de garde validées": 4,
+      "figures avec tracé authentifié et preuve de visibilité": [
+        {
+          "page": 9,
+          "fichier": "figures/lecture-du-dossier.svg",
+          "pixels du formulaire isolé": "e34ffd11c21f1b3addb48e2e8cf5dead90cfda6bc1bcafde04354657d19be119",
+          "empreinte du flux vectoriel": "f8f1b86b44a39c205a5a62e9d1ebaf249e1051c40674b268482981285b405fb9",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "raster différent de l’atelier, pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "variation du nombre de pages": 0,
+      "signets identiques à l’atelier, position et page": false
+    },
+    {
+      "slug": "bce_ecg_russe-lva-elvi_2026",
+      "édition": "brut",
+      "moteur": "LuaTeX-1.22.0",
+      "sha256 PDF atelier": "0b5fa4a8ad3a4620de804ebe25145315899a254e6ee3f64c43ca393cc1214d99",
+      "sha256 PDF CI": "e500607b0fa44861dc658275fda237e27862fbb39ef32309fcd1dd37825ac356",
+      "sha256 PDF contrôlé": "619f098c2a8cedd84bbb3225ee190b215cb01f0e2763976c3d4df127a33c4017",
+      "pages": 3,
+      "signets pointant sur leur titre": 3,
+      "signatures de garde validées": 2,
+      "figures avec tracé authentifié et preuve de visibilité": [
+        {
+          "page": 3,
+          "fichier": "figures/dossier.svg",
+          "pixels du formulaire isolé": "dd5e0b30fa88bf1556fc3a8fd0a351235ff5a5a6e6b81731711952d9956392a5",
+          "empreinte du flux vectoriel": "4fbe4aee4f1d3eb9759c05ed708082e3325beeb433d10b8f38dc8d92a124980a",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "raster différent de l’atelier, pages": [
+        1,
+        2,
+        3
+      ],
+      "variation du nombre de pages": 0,
+      "signets identiques à l’atelier, position et page": true
+    },
+    {
+      "slug": "bce_ecg_russe-lva-elvi_2026",
+      "édition": "guide",
+      "moteur": "LuaTeX-1.22.0",
+      "sha256 PDF atelier": "457ae433ac7589edbb6f1392b56d0aff8dcb843b3e1d99251424c289d990a4c6",
+      "sha256 PDF CI": "336785154de6e6198a1112e1cf7668a952b9a2ffb86358768818397c4c60c25f",
+      "sha256 PDF contrôlé": "b57162d1f73d7977bd6e8b3376bf2f3c0a9242a1b26fd4d0c58d9598fa7e885e",
+      "pages": 4,
+      "signets pointant sur leur titre": 4,
+      "signatures de garde validées": 2,
+      "figures avec tracé authentifié et preuve de visibilité": [
+        {
+          "page": 2,
+          "fichier": "figures/dossier.svg",
+          "pixels du formulaire isolé": "dd5e0b30fa88bf1556fc3a8fd0a351235ff5a5a6e6b81731711952d9956392a5",
+          "empreinte du flux vectoriel": "4fbe4aee4f1d3eb9759c05ed708082e3325beeb433d10b8f38dc8d92a124980a",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "raster différent de l’atelier, pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "variation du nombre de pages": 0,
+      "signets identiques à l’atelier, position et page": true
+    },
+    {
+      "slug": "bel_al_anglais-theme-lyon_2017",
+      "édition": "brut",
+      "moteur": "LuaTeX-1.22.0",
+      "sha256 PDF atelier": "f0e41ceb1c3ac9e7cd91725bcbaa7165b4950148734218e4a0df4ef6801c314e",
+      "sha256 PDF CI": "7607a0c12d1594221102386d7b36b46f6a8472668e8505c30abb70ff0aa65fd4",
+      "sha256 PDF contrôlé": "98a3ab06671c46390c56814b76596efe7a14ae8effb6028df593aebb003be8ba",
+      "pages": 2,
+      "signets pointant sur leur titre": 1,
+      "signatures de garde validées": 2,
+      "figures avec tracé authentifié et preuve de visibilité": [
+        {
+          "page": 2,
+          "fichier": "figures/lecture.svg",
+          "pixels du formulaire isolé": "ccc2e286caa443df9b1aec2ca25f0f473e3c91c818b08e8dfc92e795684bbc06",
+          "empreinte du flux vectoriel": "d71504c319a805d8bb06cd1addfb37a053a845212baed930a5ef6e03f2b4db39",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "raster différent de l’atelier, pages": [
+        1,
+        2
+      ],
+      "variation du nombre de pages": 0,
+      "signets identiques à l’atelier, position et page": true
+    },
+    {
+      "slug": "bel_al_anglais-theme-lyon_2017",
+      "édition": "guide",
+      "moteur": "LuaTeX-1.22.0",
+      "sha256 PDF atelier": "71da1f834b49d10239a635cfcf7a38e4fe54b7be3032daf3eab9f132a3d614ca",
+      "sha256 PDF CI": "ce24f211f6d2f67af6a63f12de4b6f05595b8f23a6a5d0536c9386de9439cb9e",
+      "sha256 PDF contrôlé": "d8e1eaffa19d6b51a5a0989fabab48f77ce75dad0fea1701796330c94f333e69",
+      "pages": 2,
+      "signets pointant sur leur titre": 2,
+      "signatures de garde validées": 2,
+      "figures avec tracé authentifié et preuve de visibilité": [
+        {
+          "page": 1,
+          "fichier": "figures/lecture.svg",
+          "pixels du formulaire isolé": "ccc2e286caa443df9b1aec2ca25f0f473e3c91c818b08e8dfc92e795684bbc06",
+          "empreinte du flux vectoriel": "d71504c319a805d8bb06cd1addfb37a053a845212baed930a5ef6e03f2b4db39",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "raster différent de l’atelier, pages": [
+        1,
+        2
+      ],
+      "variation du nombre de pages": 0,
+      "signets identiques à l’atelier, position et page": true
+    },
+    {
+      "slug": "bel_al_histoire-contemporaine-oral-tronc-commun-billets-complementaires-du-rapport_2026",
+      "édition": "brut",
+      "moteur": "LuaTeX-1.22.0",
+      "sha256 PDF atelier": "4869b2c7e068ad297762f4ad651f53ce7e8478478c454243a12b54f36bdc3a88",
+      "sha256 PDF CI": "32df57890908f1d4b1460cc1ee72a203680fb0ad210fc980d4ddb6b60786c211",
+      "sha256 PDF contrôlé": "537e9dff12a0dead5d7909aeab0a422c6ee175887682994ca78550d2c1d8ac85",
+      "pages": 47,
+      "signets pointant sur leur titre": 105,
+      "signatures de garde validées": 3,
+      "figures avec tracé authentifié et preuve de visibilité": [
+        {
+          "page": 3,
+          "fichier": "figures/industrie-et-etat.svg",
+          "pixels du formulaire isolé": "120227910242a0e99a9c9285843fc7f881807d8afea3aa09d8cc1c6d22720730",
+          "empreinte du flux vectoriel": "6fce16b953bba552275de1cb3fb8e6970b457d147fbb87a20a1fbc7598962e28",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        },
+        {
+          "page": 17,
+          "fichier": "figures/chocs-petroliers.svg",
+          "pixels du formulaire isolé": "300a8c2aa15193c116bbd84f9a3adec5ee6f4760ca704a655a6324d244827a09",
+          "empreinte du flux vectoriel": "4292391662490fb34fc69ced178b05652fbfd0cd7e2620946072256dc5523e12",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        },
+        {
+          "page": 41,
+          "fichier": "figures/suffrage-et-citoyennete.svg",
+          "pixels du formulaire isolé": "d3202c3ed2d3971b2afcde36fefc64d8a731d86ad869da3549dd8384fb6c0fdd",
+          "empreinte du flux vectoriel": "e71bf48b05be861d714d44a614274da4f00aef6c167dc9f19b132c04c682816d",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        },
+        {
+          "page": 45,
+          "fichier": "figures/armistice-traite-transition.svg",
+          "pixels du formulaire isolé": "50b5f17ed9dcb0d99e6461e5ccc0ff3a000d02aaea388d8213cc8427931a8401",
+          "empreinte du flux vectoriel": "cecedd22ba04a17cad8b489e7a0fc5d7ac5705c3a6828a21b1880230866e30fa",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "raster différent de l’atelier, pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "variation du nombre de pages": 0,
+      "signets identiques à l’atelier, position et page": false
+    },
+    {
+      "slug": "bel_al_histoire-contemporaine-oral-tronc-commun-billets-complementaires-du-rapport_2026",
+      "édition": "guide",
+      "moteur": "LuaTeX-1.22.0",
+      "sha256 PDF atelier": "bf22a68c3ecec45d8e54e7e90c5560494a045216dcc1f4cd21189739f962ae43",
+      "sha256 PDF CI": "ec2a3ad72224d09415aceaeeb5d53826edef798e16f5ae48020c96400cdc6381",
+      "sha256 PDF contrôlé": "dc92c4628908ff90add78dc317d970506a67c871ebd086baf1ffc3b90bba63d7",
+      "pages": 55,
+      "signets pointant sur leur titre": 105,
+      "signatures de garde validées": 3,
+      "figures avec tracé authentifié et preuve de visibilité": [
+        {
+          "page": 4,
+          "fichier": "figures/industrie-et-etat.svg",
+          "pixels du formulaire isolé": "120227910242a0e99a9c9285843fc7f881807d8afea3aa09d8cc1c6d22720730",
+          "empreinte du flux vectoriel": "6fce16b953bba552275de1cb3fb8e6970b457d147fbb87a20a1fbc7598962e28",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        },
+        {
+          "page": 20,
+          "fichier": "figures/chocs-petroliers.svg",
+          "pixels du formulaire isolé": "300a8c2aa15193c116bbd84f9a3adec5ee6f4760ca704a655a6324d244827a09",
+          "empreinte du flux vectoriel": "4292391662490fb34fc69ced178b05652fbfd0cd7e2620946072256dc5523e12",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        },
+        {
+          "page": 47,
+          "fichier": "figures/suffrage-et-citoyennete.svg",
+          "pixels du formulaire isolé": "d3202c3ed2d3971b2afcde36fefc64d8a731d86ad869da3549dd8384fb6c0fdd",
+          "empreinte du flux vectoriel": "e71bf48b05be861d714d44a614274da4f00aef6c167dc9f19b132c04c682816d",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        },
+        {
+          "page": 52,
+          "fichier": "figures/armistice-traite-transition.svg",
+          "pixels du formulaire isolé": "50b5f17ed9dcb0d99e6461e5ccc0ff3a000d02aaea388d8213cc8427931a8401",
+          "empreinte du flux vectoriel": "cecedd22ba04a17cad8b489e7a0fc5d7ac5705c3a6828a21b1880230866e30fa",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "raster différent de l’atelier, pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "variation du nombre de pages": 0,
+      "signets identiques à l’atelier, position et page": false
+    },
+    {
+      "slug": "bel_bl_anglais_2026",
+      "édition": "brut",
+      "moteur": "LuaTeX-1.22.0",
+      "sha256 PDF atelier": "71136c7a8af328686fa6eaf707678030c57eff74be59ac4d2366e5428be2ea7f",
+      "sha256 PDF CI": "cbc8639ac24dda56ad58a41eb65dcd95b161999ce165d632941ee21576514568",
+      "sha256 PDF contrôlé": "543e282082ec775d539fa24f95f4fd10ae58a0b0707db35445528b05ecfb29d5",
+      "pages": 4,
+      "signets pointant sur leur titre": 5,
+      "signatures de garde validées": 5,
+      "figures avec tracé authentifié et preuve de visibilité": [
+        {
+          "page": 1,
+          "fichier": "figures/public-et-prive.svg",
+          "pixels du formulaire isolé": "3d69c7a74878d3783c3bd0d1db0a547c62ae9a2bfbe4a2ec98ada57f7bfc6bc6",
+          "empreinte du flux vectoriel": "9e8c0fc13433c1ff98e7445acac4d5ef4df3cc5735706bbb42bb4ad349ee715c",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "raster différent de l’atelier, pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "variation du nombre de pages": 0,
+      "signets identiques à l’atelier, position et page": true
+    },
+    {
+      "slug": "bel_bl_anglais_2026",
+      "édition": "guide",
+      "moteur": "LuaTeX-1.22.0",
+      "sha256 PDF atelier": "1b873b252888bcd953b07fd5440e2348680a992305dfa8b3e61712b0903774f3",
+      "sha256 PDF CI": "3441b7f63b1a3b9d9d64726543d82e8f666710a7b8d105e7ddbd95f1810ad5b4",
+      "sha256 PDF contrôlé": "8c6a1105089d0fe1e2a336ad926959b49d201455d995b3ec7271aa67d8baa555",
+      "pages": 6,
+      "signets pointant sur leur titre": 10,
+      "signatures de garde validées": 5,
+      "figures avec tracé authentifié et preuve de visibilité": [
+        {
+          "page": 2,
+          "fichier": "figures/public-et-prive.svg",
+          "pixels du formulaire isolé": "3d69c7a74878d3783c3bd0d1db0a547c62ae9a2bfbe4a2ec98ada57f7bfc6bc6",
+          "empreinte du flux vectoriel": "9e8c0fc13433c1ff98e7445acac4d5ef4df3cc5735706bbb42bb4ad349ee715c",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        },
+        {
+          "page": 2,
+          "fichier": "figures/carte-argument.svg",
+          "pixels du formulaire isolé": "fd3b28df1b452a9d67048a9a1a0fbcd5780905e11a8fb63027b43e986d6775ae",
+          "empreinte du flux vectoriel": "7fdc88cafe2a45ce1e4eb53fa4a8d3afba096c3cf26c34e345d0f0adaeba3fd3",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        },
+        {
+          "page": 3,
+          "fichier": "figures/recits-historiques.svg",
+          "pixels du formulaire isolé": "574cf68c88f2388e59f024fbfeaca85d242622ca8d475865731730769885bfde",
+          "empreinte du flux vectoriel": "834e8a7f77abf56caf120fb7d9f68a2c116ebb1fc4b152e452ef375da10bbe30",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "raster différent de l’atelier, pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "variation du nombre de pages": 0,
+      "signets identiques à l’atelier, position et page": true
+    },
+    {
+      "slug": "ens-psl_selection-internationale-lettres_litterature-rousseau-et-les-confessions-oral_2019",
+      "édition": "brut",
+      "moteur": "LuaTeX-1.22.0",
+      "sha256 PDF atelier": "e7827f6a6297d4e8c914beb02f248ce23f12cedf2065c676d2610ac7c118df25",
+      "sha256 PDF CI": "5f24d4c1ede5edb7ad25226bc7cf80bdcee3cc0a5f0b14f0c2eead9d7d77e609",
+      "sha256 PDF contrôlé": "2aab881ee4b89f4976661f1c593bf2bcfeb388d8eb1b7fe9ed907487344d6ad7",
+      "pages": 4,
+      "signets pointant sur leur titre": 7,
+      "signatures de garde validées": 2,
+      "figures avec tracé authentifié et preuve de visibilité": [
+        {
+          "page": 4,
+          "fichier": "figures/experiences.svg",
+          "pixels du formulaire isolé": "46576dd60bd91919edd8aa5b089d94cb6061a0ff4192a3240be7bd1ba09e3fdc",
+          "empreinte du flux vectoriel": "819d71e99be907ca4e6ed319397ec05811362b7bf496c136ffd79f23c655eb13",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "raster différent de l’atelier, pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "variation du nombre de pages": 0,
+      "signets identiques à l’atelier, position et page": true
+    },
+    {
+      "slug": "ens-psl_selection-internationale-lettres_litterature-rousseau-et-les-confessions-oral_2019",
+      "édition": "guide",
+      "moteur": "LuaTeX-1.22.0",
+      "sha256 PDF atelier": "fed49667c7922d26c4f8e3493a82ff300df54d8136cb2f98bf893097f8c9e344",
+      "sha256 PDF CI": "70023ca17f082a5223b8968d2ab5398b2ea4337d082ebc66fb3856eee8dbc1d8",
+      "sha256 PDF contrôlé": "ab8fc94c68e77bf809e56eca6331091e8ce4ac0c6c3ba13298c8ca0cb6f738c4",
+      "pages": 4,
+      "signets pointant sur leur titre": 8,
+      "signatures de garde validées": 2,
+      "figures avec tracé authentifié et preuve de visibilité": [
+        {
+          "page": 4,
+          "fichier": "figures/experiences.svg",
+          "pixels du formulaire isolé": "46576dd60bd91919edd8aa5b089d94cb6061a0ff4192a3240be7bd1ba09e3fdc",
+          "empreinte du flux vectoriel": "819d71e99be907ca4e6ed319397ec05811362b7bf496c136ffd79f23c655eb13",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "raster différent de l’atelier, pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "variation du nombre de pages": 0,
+      "signets identiques à l’atelier, position et page": true
+    }
+  ]
+}

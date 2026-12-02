@@ -1,0 +1,22 @@
+{
+  "PR": 934,
+  "fusion": "95abf61e61295542c16b6bd7308c8c9e6e02a749",
+  "routes 200 et conformes": 71,
+  "PDF": 12,
+  "pages": 143,
+  "signets sur le titre": 265,
+  "figures visibles et authentifiées": 20,
+  "signatures sur gardes": 36,
+  "CI artefact": {
+    "pr": "934",
+    "run_id": "46910077967",
+    "artifact_id": "15621905473",
+    "archive": "/workspace/attachments/c708335d-5c5f-4418-9777-a27f4dc23b15/references-CI-934.zip",
+    "sha256": "6a29ae487b6acdf950cdb7e3384fb59725b848975012337fa6affd3c9c045109"
+  },
+  "SHA-256 reçu": "8ce46b941ed65753e50ffdceb3f6067d7cc5c0f8c0b89490912ccf6672016fed",
+  "SHA-256 physique": "8575dc360c365e1d617e3b9856d1b6fbd2cc915dbc3693c9ea7be1194491e145",
+  "SHA-256 journal": "99c930390b5ec013ff4213114c5e7882a24e82ae4a4176e37bcf491f689b1c83",
+  "début": "2026-12-02T15:42:22+00:00",
+  "fin": "2026-12-02T15:54:19+00:00"
+}
