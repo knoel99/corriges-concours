@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "bel_bl_anglais_2026",
   "epreuve": {
     "concours": "BEL",
@@ -35,7 +36,7 @@
       "legende": "Two speakers use the past to persuade"
     }
   ],
-  "date_revision": "2026-11-25",
+  "date_revision": "2026-12-02",
   "revision": {
     "date": "2026-11-24",
     "modele": "Codex (GPT-6)",
@@ -99,6 +100,23 @@
       "fournisseur": "codex",
       "modifications": true,
       "perimetre": "Relecture des deux éditions sur le fascicule officiel. Identifier celui qui entend. Au document 3, distinguez le rédacteur d’un journal cité aux lignes 10 à 18 et le gardien d’Halifax aux lignes 20 à 25. L’un imagine ce que ressentiraient les élus s’ils entendaient les cris. L’autre confesse que la répétition l’a conduit à les ignorer. Dix enchâsse ces voix dans sa pétition. Rapprochez son geste de celui d’Obama qui reprend devant le Congrès la lettre de Kennedy. Chaque texte fait entrer dans l’assemblée une voix venue d’ailleurs."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 3,
+      "session": "theme2017",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Relecture des cinq documents et du rapport. Rectification dans les deux commentaires du récit d’Halifax et distinction du cas du fermier. Correction dans le schéma du rapport entre le château et la nation chez Martineau. Mise en regard de la conclusion du discours d’Obama et de Joseph."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Analyse et commentaire en anglais des cinq documents, depuis le cadre historiographique de Novak jusqu’à la fin du discours d’Obama. Les quatre sources primaires entrent dans une argumentation comparée.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-humanites-revisions-decembre-2026/bel_bl_anglais_2026.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/70248a125bf47b417a9b6dffbf0d1b17dfb399f2/2026/bel/bel_bl_anglais_2026/meta.json"
+  }
 }
