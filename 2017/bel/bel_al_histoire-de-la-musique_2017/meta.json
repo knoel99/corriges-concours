@@ -1,0 +1,82 @@
+{
+  "slug": "bel_al_histoire-de-la-musique_2017",
+  "epreuve": {
+    "concours": "BEL",
+    "filiere": "AL",
+    "matiere": "Histoire de la musique",
+    "annee": 2017
+  },
+  "intitule": "Messiaen, les échelles à transposition limitée et Voiles de Debussy",
+  "gabarit": "dissertation",
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "effort": "ultra",
+    "vitesse": null
+  },
+  "sources": {
+    "sujet": "https://www.ens-lyon.fr/sites/default/files/2017-11/17-bel-epreuves-en-arts_1506586794135_0.pdf#page=5",
+    "sujet_sha256": "8fa2ab57573904dadbdc2026c736ff58ba60169e4660c96e6591c867542cfef7",
+    "precision_sujet": "Fascicule écrit de neuf pages, composition de six heures p. 5. Debussy, Voiles, 64 mesures de la première à la double barre finale, pp. 6–9.",
+    "rapport_jury": "https://www.ens-lyon.fr/sites/default/files/2018-03/Musique_2017.pdf#page=1",
+    "rapport_sha256": "a7f2797084236ed69cdb7c68df6993301a3687c861eaaea0e9d9715b4071b1fe",
+    "precision_rapport": "Rubrique Écrit de la première page, jusqu’au titre Oral.",
+    "references": [
+      "https://cdn.reseau-canope.fr/archivage/valid/NT-ariane-et-barbe-bleue-21856-15822.pdf#page=42",
+      "https://biblio.hemu-cl.ch/_multimedia/documents/synthese/stravinsky_contextualisation_cours_1_2.pdf#page=12",
+      "https://pressbooks.uiowa.edu/twentieth-and-twenty-first-century-music/chapter/symmetrical-scale/",
+      "https://dicteco.huma-num.fr/book/37940",
+      "https://schoenberg.at/en/schoenberg/kompositionen/suite-for-piano-op-25"
+    ]
+  },
+  "figures": [
+    {
+      "fichier": "figures/collections-chromatiques.svg",
+      "question": "Composition, I",
+      "legende": "Tons entiers, octatonisme et pentatonisme sur les douze demi-tons."
+    },
+    {
+      "fichier": "figures/voiles-parcours.svg",
+      "question": "Composition, II",
+      "legende": "Parcours des collections et gestes dans les 64 mesures de Voiles."
+    }
+  ],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "session": "elvi_preuves",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation, du guidage et des deux figures après lecture de la citation et des quatre pages de la partition. Calcul des transpositions et suivi des trois régions du prélude."
+    }
+  ],
+  "controles_documentaires": [
+    {
+      "session": "historiques",
+      "date": "2026-12-02",
+      "objet": "Vérification sur pièces de la pagination, des mesures, des exemples musicaux et des références."
+    },
+    {
+      "session": "rendus",
+      "date": "2026-12-02",
+      "objet": "Compilation et contrôle des pages, des liens, des signatures, des figures et des signets. Voir les reçus PDF."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Composition écrite. Commentaire de Messiaen sur Dukas, étude de Voiles de Debussy en entier et élargissement à d’autres échelles et compositeurs."
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "Sujet unique et partition jointe, fascicule pp. 5–9. Rapport, section écrite p. 1.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/musique-lyon-2017-parcours.tsv"
+  }
+}

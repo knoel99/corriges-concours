@@ -37,5 +37,11 @@
       "modifications": true,
       "perimetre": "Rédaction des trois exercices de portugais LVB sur l’alimentation, la mémoire et la mondialisation, traduction du passage sur Louise Bourrat, comparaison des auteurs et schéma."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois exercices dans les deux éditions, pages 12–16 du fascicule. Résumé et essai de 238 et 341 unités. Le bacalhau du repas de Noël portugais et les techniques autochtones du manioc au Brésil développent l’idée de transmission, d’échange et de reconnaissance. La discussion entre Louise Bourrat et sa grand-mère constitue un troisième appui. Deux paragraphes p. 15. La grand-mère et la transmission des goûts précèdent le féminisme, l’équipe féminine, le zéro déchet et le projet de cultiver des produits pour sa cuisine.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/1a0e3bbb79515779086662446e40821adddd1675/2026/bce/bce_ecg_portugais-lvb-elvi_2026/meta.json"
+  }
 }

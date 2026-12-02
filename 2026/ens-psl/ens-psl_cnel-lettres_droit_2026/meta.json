@@ -76,6 +76,26 @@
       "date": "2026-11-24",
       "modifications": true,
       "perimetre": "Contrôle des trois options sur le fascicule et le rapport. Vérification de la jurisprudence administrative, européenne et pénale, de la chronologie législative et de la portée de la cassation sans renvoi de 2012."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "session": "illustrations_double_edition",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-11-25",
+      "modifications": true,
+      "perimetre": "Lecture de la troisième question du sujet CNEL et du rapport du concours. Dans les deux éditions, application de l’article 67 à l’ancien titulaire, aux collaborateurs et à une mesure de recherche de preuves."
     }
-  ]
+  ],
+  "date_revision": "2026-11-25",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois compositions complètes, trois reprises guidées, trois schémas. Projet sur l’hébergement d’urgence explicitement hypothétique.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/e30c781b8b2ca03da0b11e4940a0abc9b4ea75ee/2026/ens-psl/ens-psl_cnel-lettres_droit_2026/meta.json"
+  }
 }

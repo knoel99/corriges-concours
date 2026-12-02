@@ -100,5 +100,11 @@
       "fournisseur": "codex"
     }
   ],
-  "date_revision": "2026-11-24"
+  "date_revision": "2026-11-24",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q35 retrouvées dans le sujet (6 pages PDF) et dans les deux éditions signées. Relecture du brut et du guidé avec les 35 questions, les deux graphiques du sujet officiel et le rapport du jury. Vérification des distances et des périodes orbitales, de la solution électrostatique à charge d’espace et des occultations. Correction du calcul de densité, de ses hypothèses et comparaison des périodes du sujet et des observations NASA.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/569cdf6c9b857cfff0e712da9ab7a4cfef936d1f/2026/x-ens/x-ens_mpi_physique-mpi_2026/meta.json"
+  }
 }

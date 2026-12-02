@@ -70,5 +70,11 @@
       "modifications": true,
       "perimetre": "Relecture des 28 réponses du brut et du guidé avec le sujet 053, ses figures et les trois premières pages du fichier du jury. Reprise de la couleur transmise, de la stabilité du rutile, des limites des données thermodynamiques et du bilan de Nernst. Recalcul des applications numériques et ajout du schéma de potentiel."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q28 retrouvées dans le sujet (8 pages PDF) et dans les deux éditions signées. Relecture des 28 réponses du brut et du guidé avec le sujet 053, ses figures et les trois premières pages du fichier du jury. Reprise de la couleur transmise, de la stabilité du rutile, des limites des données thermodynamiques et du bilan de Nernst. Recalcul des applications numériques et ajout du schéma de potentiel.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/9713c5d41ae6f24e214ad3ca358228e3212de2aa/2026/banque-pt/banque-pt_pt_physique-b---chimie_2026/meta.json"
+  }
 }

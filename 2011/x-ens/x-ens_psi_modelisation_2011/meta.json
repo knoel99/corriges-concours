@@ -53,5 +53,11 @@
       "modifications": true,
       "perimetre": "Résolution des 44 questions sur le cahier CX1612. Lecture des images natives des figures 9, 10, 16, 19, 24 et 25. Contrôle de la distinction discret-continu et de la normalisation des deux types de gains, des taux de décroissance, des bornes de Cramér–Rao et du bilan énergétique global. Cinq figures originales."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q44 retrouvées dans le sujet (28 pages PDF) et dans les deux éditions signées. Résolution des 44 questions sur le cahier CX1612. Lecture des images natives des figures 9, 10, 16, 19, 24 et 25. Contrôle de la distinction discret-continu et de la normalisation des deux types de gains, des taux de décroissance, des bornes de Cramér–Rao et du bilan énergétique global. Cinq figures originales.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/2e4034620656ee85af79693475e02a067425494e/2011/x-ens/x-ens_psi_modelisation_2011/meta.json"
+  }
 }

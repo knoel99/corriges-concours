@@ -44,5 +44,11 @@
       "fournisseur": "codex",
       "agent": "astra_maths"
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "13 planches, 26 exercices, 117 questions et sous-questions.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/9e53d3fc95c5b460387a3c2f25e44c1fe957d901/2025/bel/bel_bl_mathematiques-oral_2025/meta.json"
+  }
 }

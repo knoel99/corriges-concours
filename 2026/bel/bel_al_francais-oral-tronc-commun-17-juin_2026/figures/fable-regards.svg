@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="391" viewBox="0 0 800 391" role="img" aria-labelledby="titre desc">
+<title id="titre">La fable change de spectateur et de juge</title>
+<desc id="desc">Conteur et lecteur La vanité des autres devient « la nôtre ». Foule et rat Le cortège occupe les regards. Le rat prétend corriger leur jugement. Le rat prend la parole Il interpelle les hommes et parle pour les rats. Sa propre taille devient une question de rang. Le chat quitte la cage Le discours du rat s’interrompt. Le narrateur constate une différence de fait.</desc>
+<rect width="800" height="391" fill="#faf8f3"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#192c33">
+<text x="22" y="38" font-size="26" font-weight="700">La fable change de spectateur et de juge</text>
+<text x="22" y="82" font-size="18" font-weight="700">Voix ou geste</text>
+<text x="305" y="82" font-size="18" font-weight="700">Ce qui est regardé</text>
+<rect x="12" y="96" width="776" height="65" rx="3" fill="#e5eeeb"/>
+<text x="22" y="122" font-size="17" font-weight="700">Conteur et lecteur</text>
+<text x="305" y="122" font-size="17" font-weight="400">La vanité des autres devient « la nôtre ».</text>
+<text x="305" y="146" font-size="16" font-weight="400"></text>
+<rect x="12" y="168" width="776" height="65" rx="3" fill="#f2eade"/>
+<text x="22" y="194" font-size="17" font-weight="700">Foule et rat</text>
+<text x="305" y="194" font-size="17" font-weight="400">Le cortège occupe les regards.</text>
+<text x="305" y="218" font-size="16" font-weight="400">Le rat prétend corriger leur jugement.</text>
+<rect x="12" y="240" width="776" height="65" rx="3" fill="#e5eeeb"/>
+<text x="22" y="266" font-size="17" font-weight="700">Le rat prend la parole</text>
+<text x="305" y="266" font-size="17" font-weight="400">Il interpelle les hommes et parle pour les rats.</text>
+<text x="305" y="290" font-size="16" font-weight="400">Sa propre taille devient une question de rang.</text>
+<rect x="12" y="312" width="776" height="65" rx="3" fill="#f2eade"/>
+<text x="22" y="338" font-size="17" font-weight="700">Le chat quitte la cage</text>
+<text x="305" y="338" font-size="17" font-weight="400">Le discours du rat s’interrompt.</text>
+<text x="305" y="362" font-size="16" font-weight="400">Le narrateur constate une différence de fait.</text>
+</g>
+</svg>

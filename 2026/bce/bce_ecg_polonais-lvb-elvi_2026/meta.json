@@ -58,6 +58,26 @@
       "date": "2026-11-24",
       "modifications": true,
       "perimetre": "Contrôle des populations et des périodes statistiques et lecture des deux graphiques p. 24. Relecture de la traduction des paragraphes entre crochets et vérification des longueurs."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "session": "illustrations_double_edition",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-11-25",
+      "modifications": true,
+      "perimetre": "Articulation de la série d’accidents avec les bornes temporelles du thème polonais."
     }
-  ]
+  ],
+  "date_revision": "2026-11-25",
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "Trois exercices dans les deux éditions, pages 20–24 du fascicule. Résumé et essai de 242 et 340 unités. Le concert de Wojski dans le livre IV de Pan Tadeusz et le débat polonais sur les contrôles médicaux périodiques nourrissent l’argument sur tradition et sécurité. Le texte distingue l’adhésion au principe des contrôles et leur efficacité. Deux paragraphes p. 23, du rebond après le minimum historique aux dégâts des sangliers ou des cerfs. Onze décès en 2024–2025 et six dans chacune des deux saisons précédentes. Le graphique français p. 24 distingue décès et total.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/fd55247cf05df42cb1b8e4e98429307adfb34e11/2026/bce/bce_ecg_polonais-lvb-elvi_2026/meta.json"
+  }
 }

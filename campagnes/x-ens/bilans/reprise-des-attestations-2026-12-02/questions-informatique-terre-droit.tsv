@@ -1,0 +1,59 @@
+identifiant	repère	page du sujet	première ligne officielle	page document-réponse	ligne brut historique	ligne guide historique	ligne brut actuel	ligne guide actuel	page PDF brut	page PDF guide
+ccinp_tsi_informatique_2026	1	3	Q1.    Expliquer pourquoi la configuration perdante de la figure 4 ne résout pas le problème.	1	19	53	19	53	1	2
+ccinp_tsi_informatique_2026	2	3	Q2.    On décide de coder une configuration par une liste L telle que L[i] soit égale au numéro de	1	34	81	34	81	2	3
+ccinp_tsi_informatique_2026	3	4	Q3.    Écrire une fonction ligne prenant pour paramètre un entier naturel n et qui renvoie une liste	1	42	101	42	101	2	4
+ccinp_tsi_informatique_2026	4	4	Q4.    Écrire une fonction grille prenant pour paramètre un entier n et qui renvoie une liste de n	2	54	118	54	118	2	4
+ccinp_tsi_informatique_2026	5	4	Q5.    Compléter la fonction remplir prenant pour paramètre une liste L de taille n représentant	2	64	144	64	144	2	5
+ccinp_tsi_informatique_2026	6	4	Q6.    La représentation des grilles produite par l’interpréteur n’est pas visuellement satisfaisante	2	77	171	77	171	2	5
+ccinp_tsi_informatique_2026	7	4	Q7.    Expliquer ce que traduit d’une part le respect de (a) et d’autre part le respect de (b) et (c) pour	3	89	196	89	196	2	6
+ccinp_tsi_informatique_2026	8	5	Q8.    Écrire une fonction tous_distincts prenant en paramètre une liste L de positions et renvoyant	3	99	222	99	222	3	7
+ccinp_tsi_informatique_2026	9	5	Q9.    Écrire une version corrigée de la fonction tous_distincts2.	3	111	250	111	250	3	8
+ccinp_tsi_informatique_2026	10	5	Q10. Écrire une fonction est_possible prenant en paramètre une liste L de positions et qui renvoie	4	132	296	132	296	4	9
+ccinp_tsi_informatique_2026	11	5	Q11. Écrire une fonction est_solution prenant en paramètres une liste L de positions, un entier n	4	146	323	146	323	4	9
+ccinp_tsi_informatique_2026	12	6	Q12. La fonction sample du module random peut renvoyer une permutation aléatoire d’une liste L. Il	5	155	347	155	347	4	10
+ccinp_tsi_informatique_2026	13	6	Q13. Écrire une fonction recherche_aleatoire prenant en paramètres deux entiers naturels non	5	174	373	174	373	4	10
+ccinp_tsi_informatique_2026	14	6	Q14. Écrire une fonction insertion prenant pour paramètres un entier x, une liste L, un indice i et	6	192	412	192	412	5	11
+ccinp_tsi_informatique_2026	15	6	Q15. Quel est le contenu de P à l’issue du premier passage dans la première boucle ?	6	209	440	209	440	5	12
+ccinp_tsi_informatique_2026	16	7	Q16. Compléter le code de la fonction permutations prenant en paramètre un entier n supérieur	7	223	467	223	467	5	13
+ccinp_tsi_informatique_2026	17	7	Q17. En déduire une fonction configurations prenant en paramètre un entier n et renvoyant la	7	239	490	239	490	6	14
+ccinp_tsi_informatique_2026	18	7	Q18. On se place dans une grille de taille 5 × 5 et on considère la configuration initiale représentée	7	254	520	254	520	6	14
+ccinp_tsi_informatique_2026	19	7	Q19. Écrire une fonction symetrie prenant en paramètre une liste L représentant une configuration	8	276	557	276	557	7	15
+ccinp_tsi_informatique_2026	20	7	Q20. Écrire une fonction rotation prenant en paramètre une liste L représentant une configuration	8	289	581	289	581	7	16
+ccinp_tsi_informatique_2026	21	8	Q21. Que fait la ligne 1 de la fonction partition ?	8	302	608	302	608	7	16
+ccinp_tsi_informatique_2026	22	9	Q22. Une fonction resout_graphe prend en paramètre un entier n ⩾ 4 correspondant à la taille de	9	313	653	313	653	8	18
+ccinp_tsi_informatique_2026	23	9	Q23. L’exploration du graphe de la question Q22 s’arrête dès qu’une solution est trouvée. On peut	10	336	683	336	683	8	19
+ccinp_tsi_informatique_2026	24	10	Q24. Le gestionnaire veut souhaiter leur anniversaire à ses clients et leur proposer un bon d’achat	10	357	713	357	713	9	20
+ccinp_tsi_informatique_2026	25	10	Q25. Le gestionnaire souhaite faire le récapitulatif des achats d’un client particulier. Écrire une re­	11	367	731	367	731	9	20
+ccinp_tsi_informatique_2026	26	10	Q26. Le gestionnaire du site veut pouvoir identifier ses meilleurs clients. Écrire une requête SQL	11	380	752	380	752	9	21
+ccinp_tsi_informatique_2026	27	11	Q27. Le gestionnaire du site veut mettre à l’honneur les meilleurs scores pour chaque jeu, ceci sur	11	391	777	391	777	10	21
+ens_bcpst_sciences-de-la-terre_2026	1.1	2	1.1 Quelle est la profondeur moyenne de l'océan? Pourquoi la Terre comprend-elle des		11	13	11	13	1	1
+ens_bcpst_sciences-de-la-terre_2026	1.2	2	1.2 Quelles observations ont servi à établir la Figure 2? Expliquer succinctement le principe		19	26	19	26	1	2
+ens_bcpst_sciences-de-la-terre_2026	1.3	2	1.3 À quoi correspondent les grandes structures bathymétriques numérotées 2, 3, 4, et 5 sur la		23	35	23	35	2	2
+ens_bcpst_sciences-de-la-terre_2026	1.4	2	1.4 Ces structures sont associées à du volcanisme actif. Expliquez succinctement l'origine de		36	53	36	53	2	3
+ens_bcpst_sciences-de-la-terre_2026	1.5	2	1.5 Comment interpréter les oscillations à très courte longueur d'onde du fond marin visibles		40	62	40	62	2	3
+ens_bcpst_sciences-de-la-terre_2026	1.6	2	1.6 En analysant les Figures 1 et 2, quelles différences pouvez-vous identifier entre la		44	71	44	71	2	3
+ens_bcpst_sciences-de-la-terre_2026	2.1	2	2.1 Dessinez un profil typique de pression et de température dans l'océan, en justifiant leur		52	84	52	84	3	4
+ens_bcpst_sciences-de-la-terre_2026	2.2	2	2.2 Décrivez et expliquez la forme de ce profil.		58	95	58	95	3	5
+ens_bcpst_sciences-de-la-terre_2026	2.3	2	2.3 Expliquez la géométrie de ces rais.		62	104	62	104	4	5
+ens_bcpst_sciences-de-la-terre_2026	2.4	3	2.4 Pourquoi peut-il être avantageux de positionner des hydrophones à ~1000 m de		68	115	68	115	4	6
+ens_bcpst_sciences-de-la-terre_2026	2.5	3	2.5 Donner 2 exemples de signaux sonores pouvant être captés par des hydrophones placés au		72	124	72	124	4	6
+ens_bcpst_sciences-de-la-terre_2026	3.1	3	3.1 En utilisant les Figures 3 et 5, déterminer la distance approximative entre les		78	135	78	135	4	7
+ens_bcpst_sciences-de-la-terre_2026	3.2	3	3.2 Décrivez la tendance observée sur la Figure 5c pendant la première moitié de l'année		82	144	82	144	5	7
+ens_bcpst_sciences-de-la-terre_2026	3.3	3	3.3 En supposant que la salinité du fond de l'océan soit restée constante au cours du temps,		86	153	86	153	5	7
+ens_bcpst_sciences-de-la-terre_2026	3.4	3	3.4 Quelle(s) hypothèse(s) fait-on lorsque l'on utilise l'approximation V » 2 (1/VP2+ 1/VC5)-1?		90	162	90	162	5	8
+ens_bcpst_sciences-de-la-terre_2026	3.5	3	3.5 À quelle vitesse la distance entre les points P2 et C5 devrait-elle changer si la faille de		94	171	94	171	5	8
+ens_bcpst_sciences-de-la-terre_2026	3.6	3	3.6 Conclure quant à la vitesse de glissement sur la faille de Discovery.		106	188	106	188	6	9
+ens_bcpst_sciences-de-la-terre_2026	3.7	4	3.7 En quoi ces observations suggèrent-elles que des contraintes s'accumulaient sur la faille		110	197	110	197	6	9
+ens_bcpst_sciences-de-la-terre_2026	4.1	4	4.1 En vous aidant de la Figure 3, proposez un ordre de grandeur du déplacement associé à un		116	208	116	208	6	9
+ens_bcpst_sciences-de-la-terre_2026	4.2	4	4.2 Montrer que le changement de temps de trajet dt entre 1996 et 2006 vérifie:		120	217	120	217	6	10
+ens_bcpst_sciences-de-la-terre_2026	4.3	4	4.3 En supposant que le raccourcissement du temps de trajet dt soit exclusivement dû à un		130	232	130	232	7	10
+ens_bcpst_sciences-de-la-terre_2026	4.4	4	4.4 En supposant que l'hypothèse faite à la question précédente soit valide, attendez-vous des		142	249	142	249	7	10
+ens_bcpst_sciences-de-la-terre_2026	4.5	4	4.5 Rappelez le principe de la tomographie sismique. En quoi le dispositif illustré à la Figure		148	260	148	260	7	11
+ens_bcpst_sciences-de-la-terre_2026	5.1	5	5.1 Utilisez la Figure 7c pour déterminer à quel(s) type(s) de roche volcanique correspondent		154	271	154	271	8	11
+ens_bcpst_sciences-de-la-terre_2026	5.2	5	5.2 Utilisez le résultat précédent ainsi que l'analyse de la Figure 7a pour déterminer dans quel		165	287	165	287	8	12
+ens_bcpst_sciences-de-la-terre_2026	5.3	5	5.3 Décrivez succinctement les processus aboutissant à la genèse de magmas dans ce type de		169	296	169	296	8	12
+ens_bcpst_sciences-de-la-terre_2026	5.4	5	5.4 Quel processus peut expliquer les différences de composition entre les deux roches de la		175	307	175	307	9	13
+ens_bcpst_sciences-de-la-terre_2026	5.5	5	5.5 Proposer une hypothèse pour expliquer ce paradoxe.		179	316	179	316	9	13
+ens-psl_cnel-lettres_droit_2026	Sujet 1	1	Sujet n°1		11	11	13	13	1	1
+ens-psl_cnel-lettres_droit_2026	Sujet 2	3	Sujet n°2		35	46	37	48	2	3
+ens-psl_cnel-lettres_droit_2026	Sujet 3	4	Sujet n°3		59	83	61	85	4	5

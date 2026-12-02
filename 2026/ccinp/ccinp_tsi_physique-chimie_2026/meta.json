@@ -84,5 +84,11 @@
       "modifications": true,
       "perimetre": "Relecture des 69 questions des deux éditions avec le sujet écrit 2026, ses tableaux et ses figures. Reprise du synchronisme et du signe de la puissance, des bornes stœchiométriques de la batterie, des comparaisons climatiques et du rôle des hypothèses. Les annales officielles TSI ne proposent aucun lien vers un rapport de cet écrit au 24 novembre 2026."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q69 retrouvées dans le sujet (16 pages PDF) et dans les deux éditions signées. Relecture des 69 questions des deux éditions avec le sujet écrit 2026, ses tableaux et ses figures. Reprise du synchronisme et du signe de la puissance, des bornes stœchiométriques de la batterie, des comparaisons climatiques et du rôle des hypothèses. Les annales officielles TSI ne proposent aucun lien vers un rapport de cet écrit au 24 novembre 2026.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/35b6784b06e926f1a634f0152e8216304e640f93/2026/ccinp/ccinp_tsi_physique-chimie_2026/meta.json"
+  }
 }

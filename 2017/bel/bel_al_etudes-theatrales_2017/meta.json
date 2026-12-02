@@ -25,8 +25,15 @@
     "references": [
       "https://journals.openedition.org/imagesrevues/125",
       "https://cricoteka.pl/wp-content/uploads/2021/01/Kantor_Widma_katalog.pdf",
-      "https://pur-editions.fr/product/3100/l-objet-pauvre"
-    ]
+      "https://pur-editions.fr/product/3100/l-objet-pauvre",
+      "https://www.researchgate.net/publication/277226345_L%27objet_pauvre_dans_le_theatre_contemporain",
+      "https://emothe.uv.es/biblioteca/textosEMOTHE/EMOTHE0113_TartuffeOuLimposteur.php",
+      "https://catalogue.bnf.fr/ark:/12148/cb394635479",
+      "https://cricoteka.pl/en_us/objects/",
+      "https://culture.pl/en/work/the-dead-class-tadeusz-kantor"
+    ],
+    "precision_sujet": "Écrit de six heures, une citation à commenter sur la page 3. La photographie du tourne-disque est la figure 2 de l’article de référence.",
+    "precision_rapport": "Écrit p. 1 et début de la p. 2, jusqu’à la rubrique Oral."
   },
   "figures": [
     {
@@ -35,7 +42,7 @@
       "legende": "Une chaise et trois moments de l’attention au plateau"
     }
   ],
-  "date_revision": "2026-11-25",
+  "date_revision": "2026-12-02",
   "contributions": [
     {
       "phase": "lecture_rapport_jury",
@@ -72,6 +79,29 @@
       "date": "2026-11-25",
       "modifications": true,
       "perimetre": "Confrontation de la citation abrégée et de son contexte chez Mattéoli, des conditions du Retour d’Ulysse et de la distinction entre expérience de plateau inventée et production documentée. Vérification des deux éditions et du schéma."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "session": "elvi_preuves",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Relecture de l’unique citation et des deux pages du rapport écrit. Révision des deux éditions et du schéma. Distinction entre la création de 1944 et les œuvres autonomes de Kantor, entre âge des personnages et conduite de jeu en répétition, entre la photographie du tourne-disque et le son hypothétique. Comparaison avec les scènes 4 à 6 de l’acte IV du Tartuffe."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Composition d’études théâtrales. Commentaire de la citation de Jean-Luc Mattéoli sur l’action de l’objet vrai jusque dans son immobilité."
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "Sujet unique du fascicule p. 3, sujet et rapport authentifiés, exemples et figure pédagogique vérifiés dans chaque édition.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/theatre-lyon-2017-collation.tsv"
+  }
 }

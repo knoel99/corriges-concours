@@ -44,5 +44,11 @@
       "modifications": true,
       "perimetre": "Rédaction des 48 questions avec le sujet du concours reproduit en fac-similé et le rapport du jury de 2015. Contrôle des tracés, de la convention de volume non entièrement cotée, de la coquille de la loi d’Ampère signalée par le jury, des deux algorithmes et du calcul complexe des marges. Trois schémas originaux."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q48 retrouvées dans le sujet (20 pages PDF) et dans les deux éditions signées. Rédaction des 48 questions avec le sujet du concours reproduit en fac-similé et le rapport du jury de 2015. Contrôle des tracés, de la convention de volume non entièrement cotée, de la coquille de la loi d’Ampère signalée par le jury, des deux algorithmes et du calcul complexe des marges. Trois schémas originaux.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/01c704df57a8cf4dfe7976cf4b2931f7b3bc2a05/2015/x-ens/x-ens_psi_modelisation_2015/meta.json"
+  }
 }

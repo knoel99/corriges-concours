@@ -74,5 +74,11 @@
       "modifications": true,
       "perimetre": "Comparaison du croquis avec les deux feuilles du fascicule, des sept fusions avec les six limites maintenues et des statuts territoriaux à la date du concours. Vérification du rendu des deux éditions."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Composition sur les régions, régionalismes et pouvoirs en France en 2017. Sujet p. 1, un croquis demandé, fond métropolitain et DROM p. 2. Le croquis de la composition figure dans les deux éditions.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/14b4c57a718076905c61bef24f9f093837afcc7e/2017/bel/bel_bl_geographie_2017/meta.json"
+  }
 }

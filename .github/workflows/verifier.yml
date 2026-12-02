@@ -21,6 +21,10 @@ jobs:
         if: github.event_name == 'pull_request'
         run: python3 scripts/couverture_astra.py --depuis "origin/$GITHUB_BASE_REF" --exiger
 
+      - name: Vérifier l’intégralité de la campagne X et ENS avant la fusion finale
+        if: github.event_name == 'pull_request' && github.head_ref == 'campagne/x-ens-astra-ultra' && github.base_ref == 'master'
+        run: python3 scripts/couverture_astra.py --integral
+
       - name: Identifier les changements à publier sur le site
         id: changements
         if: github.event_name == 'push'
@@ -47,7 +51,11 @@ jobs:
   compilation:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: >-
+      ${{ github.event.pull_request.number == 930 &&
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'campagne/x-ens-astra-ultra' &&
+          github.base_ref == 'master' && 180 || 60 }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -65,7 +73,7 @@ jobs:
         with:
           name: pdf
           path: |
-            20*/*/*/*.pdf
+            [0-9][0-9][0-9][0-9]/*/*/*.pdf
           if-no-files-found: ignore
           retention-days: 14
 

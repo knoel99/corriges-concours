@@ -1,0 +1,17 @@
+identifiant	édition	pages compilées	erreurs TeX	glyphes absents	figures absentes	débordements supérieurs à 20 pt	débordement maximal pt	boîtes sous-remplies	SHA-256 du journal TeX
+bce_ecg_chinois-lvb-elvi_2026	brut	2	0	0	0	0	0	0	f183e4f61c7f54d06e8c4751b7b0393d46387b6e7dd1fbbb1e1022972ee223bd
+bce_ecg_chinois-lvb-elvi_2026	guide	2	0	0	0	0	0	0	9684508abf09c4b50997c6d2911e8b3f335a2b5ca836f945dcde332faf48d3bd
+bce_ecg_hebreu-lvb-elvi_2026	brut	2	0	0	0	0	0	0	cce34cadb74a30f91c61d54cfd69d6c8feaa0dfd8858a6e1597304bf459fd091
+bce_ecg_hebreu-lvb-elvi_2026	guide	3	0	0	0	0	0	0	2afb55c38ff43a14afdee6357ac846f4eb8da1473479b63e73f19019795fd60c
+bce_ecg_japonais-lvb-elvi_2026	brut	2	0	0	0	0	0	0	3478f3b3f00173dd2ae046a582f02541b0b28c6119040bd278348f7d447ab060
+bce_ecg_japonais-lvb-elvi_2026	guide	3	0	0	0	0	0	0	0e5e3acfc90b75ba1640f41db12bb943ca6ddb22b43206a53868238a15ab3c31
+bce_ecg_polonais-lvb-elvi_2026	brut	3	0	0	0	0	0	0	cbf09989943b1fa7a8210f314a7a621c5e792198d22002b09a90a2da26eeb483
+bce_ecg_polonais-lvb-elvi_2026	guide	3	0	0	0	0	0	0	d836e56e838e809cd899f3d76d2e1a041e085a21601d69b91dea850624f0bc38
+bce_ecg_portugais-lva-elvi_2026	brut	3	0	0	0	0	0	0	8e8bbc1ed0c6b28d1d4b7fce0d0701aab3694dfc02e1c2dbcb71b80e74b35711
+bce_ecg_portugais-lva-elvi_2026	guide	4	0	0	0	0	0	0	84f012a51c2087f7433fb89ca7cbf410604005cc7674cf92681bc84d3ac3b053
+bce_ecg_portugais-lvb-elvi_2026	brut	2	0	0	0	0	0	0	bfb8e2b41c1a56e9c01181bd0d02e81b63662d778eb72852919def205eb1734f
+bce_ecg_portugais-lvb-elvi_2026	guide	3	0	0	0	0	0	0	8540eb5e2c9d4809479dec327853f8bed24005be03590b6809cea6cd16654210
+bce_ecg_russe-lva-elvi_2026	brut	3	0	0	0	0	0	11	81d28d41405f9fb134ae0e06feffcf7f966897db8540af7cdcfa50a50b88e48c
+bce_ecg_russe-lva-elvi_2026	guide	4	0	0	0	0	0	11	eb0942c6cf141a932c0aaba7f70946649bde0506188a14a71c61dcddd9d8b6f5
+bce_ecg_russe-lvb-elvi_2026	brut	3	0	0	0	0	0	14	78ca9add5fb81e600b0d22ccde8cd21d99306b622f394bdc3eea3322f1a29cd8
+bce_ecg_russe-lvb-elvi_2026	guide	3	0	0	0	0	0	14	e8021e3caf01493529e08f8eff6beb3bc53e3fbb4a4bee5d015cb87eb9758d2e

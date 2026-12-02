@@ -66,6 +66,26 @@
       "date": "2026-11-24",
       "modifications": true,
       "perimetre": "Confrontation des paires à la feuille de la journée et au relevé du jury. Vérification des dates, de la portée des événements et des questions de relance."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "session": "illustrations_double_edition",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-11-25",
+      "modifications": true,
+      "perimetre": "Plan Marshall, application du mécanisme de contre-valeur à une importation."
     }
-  ]
+  ],
+  "date_revision": "2026-11-25",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "12 billets du 16 juin attestés par le feuillet et par les lignes 1 à 12 du tableau annuel. Chacune des deux éditions comprend les 12 sujets France et les 12 sujets monde. Le guide contient 24 relances suivies d’une réponse.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/3d7b9ac1de96d87ff03f44f7caaf5d4092e23a43/2026/bel/bel_bl_histoire-contemporaine-oral-tronc-commun-16-juin_2026/meta.json"
+  }
 }

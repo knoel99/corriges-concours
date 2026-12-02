@@ -92,5 +92,11 @@
   "date_revision": "2026-11-24",
   "sources": {
     "sujet": "https://www.concours-centrale-supelec.fr/sites/default/files/documents/S026.pdf"
+  },
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q37 retrouvées dans le sujet (15 pages PDF) et dans les deux éditions signées. Relecture des 37 questions, de la feuille de données et des documents réponse DR1 à DR5 du sujet officiel S026. Vérification du conditionnement des mesures, du filtre discret, des marges de stabilité, de la commande du moteur et du couple lors du remplacement du rotor et du réducteur. La rubrique officielle TSI ne propose pas encore le rapport de 2026.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/835b44d9bc7d92ae9d67e2bfe53ebbd35297e018/2026/centrale-supelec/centrale-supelec_tsi_sciences-industrielles_2026/meta.json"
   }
 }

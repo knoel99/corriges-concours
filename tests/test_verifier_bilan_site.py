@@ -29,6 +29,51 @@ def test_releve_identique():
     verifier_page(PAGE, [SUJET], DATE)
 
 
+def test_rapport_seul_sans_fiche_ni_enonce():
+    rapport = "https://www.banquept.fr/IMG/pdf/rapport_oral2_mathematiques_2003.pdf"
+    donnees = {**SUJET, "fiche du site": "", "sujet": "", "rapport": rapport}
+    page = PAGE.replace(
+        '<a href="/epreuves/exemple?doc=corrige">Mathématiques</a>', "<span>Mathématiques</span>"
+    ).replace("</td></tr>", f'<a href="{rapport}">Rapport du jury</a></td></tr>')
+    verifier_page(page, [donnees], DATE)
+    with pytest.raises(ValueError, match="lien"):
+        verifier_page(page.replace("Rapport du jury", "Sujet"), [donnees], DATE)
+
+
+def test_oral_sur_enregistrement_sans_feuillet():
+    audio = "https://www.banquept.fr/exemple.mp3"
+    donnees = {**SUJET, "sujet": "", "rapport": "", "enregistrement": audio}
+    page = PAGE.replace("</td></tr>", f'<a href="{audio}">Enregistrement (MP3)</a></td></tr>')
+    verifier_page(page, [donnees], DATE)
+    with pytest.raises(ValueError, match="Enregistrement"):
+        verifier_page(PAGE, [donnees], DATE)
+    with pytest.raises(ValueError, match="Enregistrement"):
+        verifier_page(page.replace("exemple.mp3", "autre.mp3"), [donnees], DATE)
+    with pytest.raises(ValueError, match="Sujet"):
+        verifier_page(page.replace("Enregistrement (MP3)", "Sujet"), [donnees], DATE)
+
+
+def test_notice_officielle_sans_sujet():
+    notice = "https://www.banquept.fr/livret.pdf#page=30"
+    donnees = {**SUJET, "sujet": "", "rapport": "", "notice": notice}
+    page = PAGE.replace("</td></tr>", f'<a href="{notice}">Notice d’admission</a></td></tr>')
+    verifier_page(page, [donnees], DATE)
+    with pytest.raises(ValueError, match="Notice"):
+        verifier_page(page.replace("#page=30", "#page=5"), [donnees], DATE)
+    with pytest.raises(ValueError, match="Sujet"):
+        verifier_page(page.replace("Notice d’admission", "Sujet"), [donnees], DATE)
+
+
+@pytest.mark.parametrize("enregistrement", ["", "https://www.banquept.fr/son.MP3?source=index"])
+def test_sujet_audio_avec_un_seul_lien(enregistrement):
+    sujet = "https://www.banquept.fr/son.MP3?source=index"
+    donnees = {**SUJET, "sujet": sujet, "rapport": "", "enregistrement": enregistrement}
+    page = PAGE.replace("</td></tr>", f'<a href="{sujet}">Sujet audio (MP3)</a></td></tr>')
+    verifier_page(page, [donnees], DATE)
+    with pytest.raises(ValueError, match="Enregistrement"):
+        verifier_page(page.replace("</td></tr>", f'<a href="{sujet}">Enregistrement (MP3)</a></td></tr>'), [donnees], DATE)
+
+
 def test_quatre_fichiers_du_bon_sujet_et_du_bon_releve():
     date = "2026-11-25T04:48:00Z"
     donnees = {**SUJET, "contrôle des fichiers UTC": date}
