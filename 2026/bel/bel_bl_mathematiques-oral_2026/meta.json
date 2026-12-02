@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "bel_bl_mathematiques-oral_2026",
   "epreuve": {
     "concours": "BEL",
@@ -44,5 +45,11 @@
       "fournisseur": "codex",
       "agent": "astra_maths"
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "14 planches, 28 exercices, 140 questions et sous-questions.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-mathematiques-bl-decembre-2026/bel_bl_mathematiques-oral_2026.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/57ea799840f2c1d904362789462682c3e5e6e1d4/2026/bel/bel_bl_mathematiques-oral_2026/meta.json"
+  }
 }
