@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "bel_al_russe-theme-lyon_2022",
   "epreuve": {
     "concours": "BEL",
@@ -44,5 +45,11 @@
       "Marguerite Duras, *Les Petits Chevaux de Tarquinia*. Thème russe de spécialité, quatre heures, sans dictionnaire. Le signe de coupure imprimé dans la première phrase est conservé."
     ],
     "note": "Traductions pédagogiques originales. Les droits sur les œuvres sources appartiennent à leurs titulaires."
+  },
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Thème russe du passage de Duras, livret de spécialités BEL p. 15. Récit initial, coupure, huit répliques et geste narré entre les répliques, jusqu’à la dernière négation.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-humanites-decembre-2026/bel_al_russe-theme-lyon_2022.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/7e629ac305d2ee843db1a36dfb22b9f85568bed2/2022/bel/bel_al_russe-theme-lyon_2022/meta.json"
   }
 }
