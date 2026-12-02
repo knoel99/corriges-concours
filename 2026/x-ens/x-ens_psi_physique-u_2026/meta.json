@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "x-ens_psi_physique-u_2026",
   "epreuve": {
     "concours": "X-ENS",
@@ -126,5 +127,11 @@
       "agent": "astra_physique",
       "fournisseur": "codex"
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Q1 à Q70 retrouvées dans le sujet (20 pages PDF) et dans les deux éditions signées. Relecture des réponses aux 70 questions et des dix figures des deux éditions, des bilans acoustiques au spectre des otoémissions. Correction de la direction des forces de pression, du calcul de dispersion, de la localisation à distance finie et de la lecture quantitative du test auditif.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-physique-audition-decembre-2026/x-ens_psi_physique-u_2026.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/65fa49f15bf4573d3294bfd0d4855b3658255477/2026/x-ens/x-ens_psi_physique-u_2026/meta.json"
+  }
 }
