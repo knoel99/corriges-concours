@@ -60,5 +60,11 @@
       "perimetre": "Enquête scolaire du dossier hébreu, dénominateurs, formation et usage déclaré."
     }
   ],
-  "date_revision": "2026-11-25"
+  "date_revision": "2026-11-25",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois exercices dans les deux éditions, pages 8–15 du fascicule. Résumé et essai de 242 et 340 unités. Le poème de Rachel El artsi et l’étude en binôme, la havrouta, servent à vérifier une réponse de l’IA et à travailler une interprétation. La planche p. 15 est explicitement générée par IA. Deux paragraphes p. 14, de la contradiction entre transition écologique et usages promus à la fabrication et à la diffusion de fausse monnaie dans la citation de Dennett.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/2ad3e25ee7d3d10eb32e590fedea176f2dbff5c7/2026/bce/bce_ecg_hebreu-lvb-elvi_2026/meta.json"
+  }
 }

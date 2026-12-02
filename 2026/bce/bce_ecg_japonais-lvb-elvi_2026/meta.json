@@ -75,5 +75,11 @@
       "perimetre": "Absentéisme, fréquence des écoles alternatives, complément à 100 et base de comparaison."
     }
   ],
-  "date_revision": "2026-11-25"
+  "date_revision": "2026-11-25",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois exercices dans les deux éditions, pages 16–19 du fascicule. Résumé et essai de 253 et 364 unités. Service collectif du repas à l’école japonaise et apprentissage en free schools. Dans le document 4 p. 19, 90,0 % des répondants disent ne pas fréquenter ces écoles pendant leur absence. Le document 5 suit les effectifs cumulés du primaire et du collège. Deux paragraphes p. 18 et 19. Les huit proportions figurent dans la réponse en japonais, de 31,0 et 45 % au sujet de l’inquiétude maternelle à 6,2 % pour l’insistance parentale finale.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/fd55247cf05df42cb1b8e4e98429307adfb34e11/2026/bce/bce_ecg_japonais-lvb-elvi_2026/meta.json"
+  }
 }

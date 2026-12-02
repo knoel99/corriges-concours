@@ -1,0 +1,129 @@
+identifiant	édition	version	rang	niveau	titre	page	destination	x destination pt	y destination pt (coordonnée PDF pour un lien nommé)	titre à la destination	observation
+bce_ecg_chinois-lvb-elvi_2026	brut	production	1	1	Résumé analytique comparatif · 251 caractères	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_chinois-lvb-elvi_2026	brut	production	2	1	Essai argumenté · 341 caractères	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_chinois-lvb-elvi_2026	brut	production	3	1	Thème	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_chinois-lvb-elvi_2026	brut	recompilation	1	1	Résumé analytique comparatif · 251 caractères	1	section*.1	62.36	548.41	oui	
+bce_ecg_chinois-lvb-elvi_2026	brut	recompilation	2	1	Essai argumenté · 341 caractères	1	section*.2	62.36	398.86	oui	
+bce_ecg_chinois-lvb-elvi_2026	brut	recompilation	3	1	Thème	1	section*.3	62.36	214.62	oui	
+bce_ecg_chinois-lvb-elvi_2026	guide	production	1	1	Préparer les trois exercices	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_chinois-lvb-elvi_2026	guide	production	2	1	Résumé analytique comparatif · 251 caractères	1	figure.caption.1	62.36	312.5	non	titre absent de la zone de destination
+bce_ecg_chinois-lvb-elvi_2026	guide	production	3	1	Essai argumenté · 341 caractères	1	figure.caption.1	62.36	312.5	non	titre absent de la zone de destination
+bce_ecg_chinois-lvb-elvi_2026	guide	production	4	1	Thème	1	figure.caption.1	62.36	312.5	non	titre absent de la zone de destination
+bce_ecg_chinois-lvb-elvi_2026	guide	recompilation	1	1	Préparer les trois exercices	1	section*.1	62.36	548.41	oui	
+bce_ecg_chinois-lvb-elvi_2026	guide	recompilation	2	1	Résumé analytique comparatif · 251 caractères	2	section*.3	62.36	779.53	oui	
+bce_ecg_chinois-lvb-elvi_2026	guide	recompilation	3	1	Essai argumenté · 341 caractères	2	section*.4	62.36	640.57	oui	
+bce_ecg_chinois-lvb-elvi_2026	guide	recompilation	4	1	Thème	2	section*.5	62.36	456.32	oui	
+bce_ecg_hebreu-lvb-elvi_2026	brut	production	1	1	Question 1 · Résumé analytique comparatif · 242 mots	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_hebreu-lvb-elvi_2026	brut	production	2	1	Question 2 · Essai argumenté · 340 mots	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_hebreu-lvb-elvi_2026	brut	production	3	1	Question 3 · Thème du français en hébreu	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_hebreu-lvb-elvi_2026	brut	production	4	1	Sources	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_hebreu-lvb-elvi_2026	brut	recompilation	1	1	Question 1 · Résumé analytique comparatif · 242 mots	1	subsection*.1	62.36	613.57	oui	
+bce_ecg_hebreu-lvb-elvi_2026	brut	recompilation	2	1	Question 2 · Essai argumenté · 340 mots	1	subsection*.2	62.36	338.02	oui	
+bce_ecg_hebreu-lvb-elvi_2026	brut	recompilation	3	1	Question 3 · Thème du français en hébreu	2	subsection*.3	62.36	680.79	oui	
+bce_ecg_hebreu-lvb-elvi_2026	brut	recompilation	4	1	Sources	2	section*.5	62.36	215.02	oui	
+bce_ecg_hebreu-lvb-elvi_2026	guide	production	1	1	Lire le dossier	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_hebreu-lvb-elvi_2026	guide	production	2	2	Question 1 · Résumé analytique comparatif · 242 mots	1	figure.caption.1	62.36	558.97	non	titre absent de la zone de destination
+bce_ecg_hebreu-lvb-elvi_2026	guide	production	3	3	Proposition de réponse	1	figure.caption.1	62.36	558.97	non	titre absent de la zone de destination
+bce_ecg_hebreu-lvb-elvi_2026	guide	production	4	2	Question 2 · Essai argumenté · 340 mots	1	figure.caption.1	62.36	558.97	non	titre absent de la zone de destination
+bce_ecg_hebreu-lvb-elvi_2026	guide	production	5	3	Proposition de réponse	1	figure.caption.1	62.36	558.97	non	titre absent de la zone de destination
+bce_ecg_hebreu-lvb-elvi_2026	guide	production	6	2	Question 3 · Thème du français en hébreu	1	figure.caption.1	62.36	558.97	non	titre absent de la zone de destination
+bce_ecg_hebreu-lvb-elvi_2026	guide	production	7	3	Proposition de réponse	1	figure.caption.1	62.36	558.97	non	titre absent de la zone de destination
+bce_ecg_hebreu-lvb-elvi_2026	guide	production	8	1	Comptage	1	figure.caption.1	62.36	558.97	non	titre absent de la zone de destination
+bce_ecg_hebreu-lvb-elvi_2026	guide	production	9	1	Sources	1	figure.caption.1	62.36	558.97	non	titre absent de la zone de destination
+bce_ecg_hebreu-lvb-elvi_2026	guide	recompilation	1	1	Lire le dossier	1	section*.1	62.36	614.46	oui	
+bce_ecg_hebreu-lvb-elvi_2026	guide	recompilation	2	2	Question 1 · Résumé analytique comparatif · 242 mots	1	subsection*.3	62.36	273.21	oui	
+bce_ecg_hebreu-lvb-elvi_2026	guide	recompilation	3	3	Proposition de réponse	1	subsubsection*.4	62.36	145.31	oui	
+bce_ecg_hebreu-lvb-elvi_2026	guide	recompilation	4	2	Question 2 · Essai argumenté · 340 mots	2	subsection*.5	62.36	599.5	oui	
+bce_ecg_hebreu-lvb-elvi_2026	guide	recompilation	5	3	Proposition de réponse	2	subsubsection*.6	62.36	470.44	oui	
+bce_ecg_hebreu-lvb-elvi_2026	guide	recompilation	6	2	Question 3 · Thème du français en hébreu	3	subsection*.7	62.36	779.53	oui	
+bce_ecg_hebreu-lvb-elvi_2026	guide	recompilation	7	3	Proposition de réponse	3	subsubsection*.8	62.36	658.3	oui	
+bce_ecg_hebreu-lvb-elvi_2026	guide	recompilation	8	1	Comptage	3	section*.9	62.36	482.97	oui	
+bce_ecg_hebreu-lvb-elvi_2026	guide	recompilation	9	1	Sources	3	section*.10	62.36	389.93	oui	
+bce_ecg_japonais-lvb-elvi_2026	brut	production	1	1	1. Résumé analytique comparatif	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_japonais-lvb-elvi_2026	brut	production	2	1	2. Essai argumenté	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_japonais-lvb-elvi_2026	brut	production	3	1	3. Traduction du français en japonais	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_japonais-lvb-elvi_2026	brut	recompilation	1	1	1. Résumé analytique comparatif	1	section*.1	62.36	588.59	oui	
+bce_ecg_japonais-lvb-elvi_2026	brut	recompilation	2	1	2. Essai argumenté	1	section*.2	62.36	378.78	oui	
+bce_ecg_japonais-lvb-elvi_2026	brut	recompilation	3	1	3. Traduction du français en japonais	2	section*.3	62.36	779.53	oui	
+bce_ecg_japonais-lvb-elvi_2026	guide	production	1	1	1. Résumé analytique comparatif	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_japonais-lvb-elvi_2026	guide	production	2	1	2. Essai argumenté	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_japonais-lvb-elvi_2026	guide	production	3	1	3. Traduction du français en japonais	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_japonais-lvb-elvi_2026	guide	production	4	1	Lire les deux textes avant de prendre position	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_japonais-lvb-elvi_2026	guide	production	5	1	Faire intervenir une donnée visuelle	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_japonais-lvb-elvi_2026	guide	recompilation	1	1	1. Résumé analytique comparatif	1	section*.1	62.36	588.59	oui	
+bce_ecg_japonais-lvb-elvi_2026	guide	recompilation	2	1	2. Essai argumenté	1	section*.2	62.36	378.78	oui	
+bce_ecg_japonais-lvb-elvi_2026	guide	recompilation	3	1	3. Traduction du français en japonais	2	section*.3	62.36	779.53	oui	
+bce_ecg_japonais-lvb-elvi_2026	guide	recompilation	4	1	Lire les deux textes avant de prendre position	2	section*.4	62.36	607.28	oui	
+bce_ecg_japonais-lvb-elvi_2026	guide	recompilation	5	1	Faire intervenir une donnée visuelle	2	section*.5	62.36	369.71	oui	
+bce_ecg_polonais-lvb-elvi_2026	brut	production	1	1	1. Résumé analytique comparatif	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_polonais-lvb-elvi_2026	brut	production	2	1	2. Essai argumenté	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_polonais-lvb-elvi_2026	brut	production	3	1	3. Traduction du français en polonais	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_polonais-lvb-elvi_2026	brut	recompilation	1	1	1. Résumé analytique comparatif	1	section*.1	62.36	588.59	oui	
+bce_ecg_polonais-lvb-elvi_2026	brut	recompilation	2	1	2. Essai argumenté	1	section*.2	62.36	223.25	oui	
+bce_ecg_polonais-lvb-elvi_2026	brut	recompilation	3	1	3. Traduction du français en polonais	2	section*.3	62.36	459.04	oui	
+bce_ecg_polonais-lvb-elvi_2026	guide	production	1	1	1. Résumé analytique comparatif	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_polonais-lvb-elvi_2026	guide	production	2	1	2. Essai argumenté	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_polonais-lvb-elvi_2026	guide	production	3	1	3. Traduction du français en polonais	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_polonais-lvb-elvi_2026	guide	production	4	1	Répondre malgré un écart entre la question et le corpus autorisé	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_polonais-lvb-elvi_2026	guide	production	5	1	Confronter les documents visuels	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_polonais-lvb-elvi_2026	guide	recompilation	1	1	1. Résumé analytique comparatif	1	section*.1	62.36	588.59	oui	
+bce_ecg_polonais-lvb-elvi_2026	guide	recompilation	2	1	2. Essai argumenté	1	section*.2	62.36	223.25	oui	
+bce_ecg_polonais-lvb-elvi_2026	guide	recompilation	3	1	3. Traduction du français en polonais	2	section*.3	62.36	459.04	oui	
+bce_ecg_polonais-lvb-elvi_2026	guide	recompilation	4	1	Répondre malgré un écart entre la question et le corpus autorisé	2	section*.4	62.36	249.72	oui	
+bce_ecg_polonais-lvb-elvi_2026	guide	recompilation	5	1	Confronter les documents visuels	3	section*.5	62.36	725.41	oui	
+bce_ecg_portugais-lva-elvi_2026	brut	production	1	1	Résumé analytique comparatif · 351 mots	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_portugais-lva-elvi_2026	brut	production	2	1	Essai argumenté · 489 mots	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_portugais-lva-elvi_2026	brut	production	3	1	Thème	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_portugais-lva-elvi_2026	brut	recompilation	1	1	Résumé analytique comparatif · 351 mots	1	section*.1	62.36	553.82	oui	
+bce_ecg_portugais-lva-elvi_2026	brut	recompilation	2	1	Essai argumenté · 489 mots	1	section*.2	62.36	125.71	oui	
+bce_ecg_portugais-lva-elvi_2026	brut	recompilation	3	1	Thème	2	section*.3	62.36	288.99	oui	
+bce_ecg_portugais-lva-elvi_2026	guide	production	1	1	Préparer les trois exercices	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_portugais-lva-elvi_2026	guide	production	2	1	Résumé analytique comparatif · 351 mots	2	figure.caption.1	62.36	786.3	non	titre absent de la zone de destination
+bce_ecg_portugais-lva-elvi_2026	guide	production	3	1	Essai argumenté · 489 mots	2	figure.caption.1	62.36	786.3	non	titre absent de la zone de destination
+bce_ecg_portugais-lva-elvi_2026	guide	production	4	1	Thème	2	figure.caption.1	62.36	786.3	non	titre absent de la zone de destination
+bce_ecg_portugais-lva-elvi_2026	guide	recompilation	1	1	Préparer les trois exercices	1	section*.1	62.36	550.53	oui	
+bce_ecg_portugais-lva-elvi_2026	guide	recompilation	2	1	Résumé analytique comparatif · 351 mots	2	section*.3	62.36	448.38	oui	
+bce_ecg_portugais-lva-elvi_2026	guide	recompilation	3	1	Essai argumenté · 489 mots	3	section*.4	62.36	738.89	oui	
+bce_ecg_portugais-lva-elvi_2026	guide	recompilation	4	1	Thème	3	section*.5	62.36	182.03	oui	
+bce_ecg_portugais-lvb-elvi_2026	brut	production	1	1	Résumé analytique comparatif · 238 mots	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_portugais-lvb-elvi_2026	brut	production	2	1	Essai argumenté · 341 mots	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_portugais-lvb-elvi_2026	brut	production	3	1	Thème	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_portugais-lvb-elvi_2026	brut	recompilation	1	1	Résumé analytique comparatif · 238 mots	1	section*.1	62.36	561.96	oui	
+bce_ecg_portugais-lvb-elvi_2026	brut	recompilation	2	1	Essai argumenté · 341 mots	1	section*.2	62.36	242.95	oui	
+bce_ecg_portugais-lvb-elvi_2026	brut	recompilation	3	1	Thème	2	section*.3	62.36	564.56	oui	
+bce_ecg_portugais-lvb-elvi_2026	guide	production	1	1	Préparer les trois exercices	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_portugais-lvb-elvi_2026	guide	production	2	1	Résumé analytique comparatif · 238 mots	1	figure.caption.1	62.36	374.03	non	titre absent de la zone de destination
+bce_ecg_portugais-lvb-elvi_2026	guide	production	3	1	Essai argumenté · 341 mots	1	figure.caption.1	62.36	374.03	non	titre absent de la zone de destination
+bce_ecg_portugais-lvb-elvi_2026	guide	production	4	1	Thème	1	figure.caption.1	62.36	374.03	non	titre absent de la zone de destination
+bce_ecg_portugais-lvb-elvi_2026	guide	recompilation	1	1	Préparer les trois exercices	1	section*.1	62.36	561.96	oui	
+bce_ecg_portugais-lvb-elvi_2026	guide	recompilation	2	1	Résumé analytique comparatif · 238 mots	2	section*.3	62.36	779.53	oui	
+bce_ecg_portugais-lvb-elvi_2026	guide	recompilation	3	1	Essai argumenté · 341 mots	2	section*.4	62.36	471.11	oui	
+bce_ecg_portugais-lvb-elvi_2026	guide	recompilation	4	1	Thème	3	section*.5	62.36	779.53	oui	
+bce_ecg_russe-lva-elvi_2026	brut	production	1	1	Résumé analytique comparatif · 315 mots	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_russe-lva-elvi_2026	brut	production	2	1	Essai argumenté · 459 mots	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_russe-lva-elvi_2026	brut	production	3	1	Thème	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_russe-lva-elvi_2026	brut	recompilation	1	1	Résumé analytique comparatif · 337 mots	1	section*.1	62.36	542.16	oui	
+bce_ecg_russe-lva-elvi_2026	brut	recompilation	2	1	Essai argumenté · 482 mots	2	section*.2	62.36	684.84	oui	
+bce_ecg_russe-lva-elvi_2026	brut	recompilation	3	1	Thème	3	section*.3	62.36	700.27	oui	
+bce_ecg_russe-lva-elvi_2026	guide	production	1	1	Préparer les trois exercices	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_russe-lva-elvi_2026	guide	production	2	1	Résumé analytique comparatif · 315 mots	1	figure.caption.1	62.36	325.92	non	titre absent de la zone de destination
+bce_ecg_russe-lva-elvi_2026	guide	production	3	1	Essai argumenté · 459 mots	1	figure.caption.1	62.36	325.92	non	titre absent de la zone de destination
+bce_ecg_russe-lva-elvi_2026	guide	production	4	1	Thème	1	figure.caption.1	62.36	325.92	non	titre absent de la zone de destination
+bce_ecg_russe-lva-elvi_2026	guide	recompilation	1	1	Préparer les trois exercices	1	section*.1	62.36	540.95	oui	
+bce_ecg_russe-lva-elvi_2026	guide	recompilation	2	1	Résumé analytique comparatif · 337 mots	2	section*.3	62.36	592.69	oui	
+bce_ecg_russe-lva-elvi_2026	guide	recompilation	3	1	Essai argumenté · 482 mots	3	section*.4	62.36	725.48	oui	
+bce_ecg_russe-lva-elvi_2026	guide	recompilation	4	1	Thème	4	section*.5	62.36	740.92	oui	
+bce_ecg_russe-lvb-elvi_2026	brut	production	1	1	Résumé analytique comparatif · 238 mots	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_russe-lvb-elvi_2026	brut	production	2	1	Essai argumenté · 324 mots	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_russe-lvb-elvi_2026	brut	production	3	1	Thème	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_russe-lvb-elvi_2026	brut	recompilation	1	1	Résumé analytique comparatif · 238 mots	1	section*.1	62.36	561.96	oui	
+bce_ecg_russe-lvb-elvi_2026	brut	recompilation	2	1	Essai argumenté · 324 mots	1	section*.2	62.36	128.28	oui	
+bce_ecg_russe-lvb-elvi_2026	brut	recompilation	3	1	Thème	2	section*.3	62.36	350.62	oui	
+bce_ecg_russe-lvb-elvi_2026	guide	production	1	1	Préparer les trois exercices	1	Doc-Start	62.36	779.53	non	titre absent de la zone de destination
+bce_ecg_russe-lvb-elvi_2026	guide	production	2	1	Résumé analytique comparatif · 238 mots	1	figure.caption.1	62.36	325.9	non	titre absent de la zone de destination
+bce_ecg_russe-lvb-elvi_2026	guide	production	3	1	Essai argumenté · 324 mots	1	figure.caption.1	62.36	325.9	non	titre absent de la zone de destination
+bce_ecg_russe-lvb-elvi_2026	guide	production	4	1	Thème	1	figure.caption.1	62.36	325.9	non	titre absent de la zone de destination
+bce_ecg_russe-lvb-elvi_2026	guide	recompilation	1	1	Préparer les trois exercices	1	section*.1	62.36	561.96	oui	
+bce_ecg_russe-lvb-elvi_2026	guide	recompilation	2	1	Résumé analytique comparatif · 238 mots	2	section*.3	62.36	779.53	oui	
+bce_ecg_russe-lvb-elvi_2026	guide	recompilation	3	1	Essai argumenté · 324 mots	2	section*.4	62.36	357.67	oui	
+bce_ecg_russe-lvb-elvi_2026	guide	recompilation	4	1	Thème	3	section*.5	62.36	582.31	oui	

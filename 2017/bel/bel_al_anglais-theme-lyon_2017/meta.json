@@ -17,7 +17,8 @@
   "sources": {
     "sujet": "https://www.ens-lyon.fr/sites/default/files/2017-11/17-bel-epreuves-de-specailite-lyon_1506586608686_0.pdf#page=9",
     "sujet_sha256": "1a30a10cec55934dcd4ad525695c8636e3a256cd27d5ad2162bade0120aca88f",
-    "rapport_jury": "https://www.ens-lyon.fr/sites/default/files/2018-03/ANGLAIS_2017%20.pdf#page=11"
+    "rapport_jury": "https://www.ens-lyon.fr/sites/default/files/2018-03/ANGLAIS_2017%20.pdf#page=11",
+    "rapport_jury_sha256": "0d5da36ca9d03752344a6069d4d990c72c33b322c685b9111b147d3e385d810c"
   },
   "figures": [
     {
@@ -26,7 +27,7 @@
       "legende": "Les regards dans le désert"
     }
   ],
-  "date_revision": "2026-11-24",
+  "date_revision": "2026-12-02",
   "contributions": [
     {
       "phase": "redaction",
@@ -37,6 +38,16 @@
       "date": "2026-11-24",
       "modifications": true,
       "perimetre": "Thème anglais intégral de l’extrait de Boussole de Mathias Énard, avec registres du dialogue, longue phrase de souvenir, renversement des points de vue et retour à l’histoire du paysage, schéma."
+    },
+    {
+      "phase": "relecture_corrige",
+      "session": "theme2017",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Relecture des trois paragraphes du thème d’Énard sur le feuillet p. 9 et le rapport pp. 12–18. Restitution de l’intensité de l’expédition, des registres et du lien causal aux oasis dans les deux éditions. Explication du dernier passage dans le guide et contrôle du schéma local."
     }
   ],
   "droits_sources": {
@@ -46,12 +57,9 @@
     "note": "Traductions pédagogiques originales. Les droits sur les œuvres sources appartiennent à leurs titulaires."
   },
   "couverture": {
-    "statut": "partiel",
-    "perimetre": "Énard, Boussole (2015). Page scannée lue visuellement, en-tête et fin jusqu’à la référence d’auteur.",
-    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
-    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/58ca87b7a58ac4e8d955f05d9b1c38a1b9ba2323/2017/bel/bel_al_anglais-theme-lyon_2017/meta.json",
-    "questions_partiellement_traitees": [
-      "Dernier paragraphe, valeur intensive de « en pleine expédition », isolée dans le rapport du jury p. 18."
-    ]
+    "statut": "complet",
+    "perimetre": "Traduction des trois paragraphes de Boussole, de la préférence pour le lit à la lumière du soir sur les ruines. Le passage sur l’expédition et les deux voyageuses est rendu intégralement.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/theme-anglais-lyon-2017-revision.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/58ca87b7a58ac4e8d955f05d9b1c38a1b9ba2323/2017/bel/bel_al_anglais-theme-lyon_2017/meta.json"
   }
 }
