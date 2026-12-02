@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "ens-psl_selection-internationale-lettres_etudes-cognitives-oral_2026",
   "epreuve": {
     "concours": "ENS-PSL",
@@ -38,5 +39,11 @@
       "fournisseur": "codex",
       "perimetre": "Lecture du sujet bilingue et de la prépublication intégrale de Cappelen et Dever, comparaison avec la notice éditoriale et son DOI. Rédaction des six réponses en français, du guide et de deux schémas originaux. Distinction des objections des auteurs, de leur thèse comparative et des propositions critiques personnelles."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Six questions du sujet oral, présentées en français p. 1 et en anglais p. 2.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-humanites-decembre-2026/ens-psl_selection-internationale-lettres_etudes-cognitives-oral_2026.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/2fc103ce8313ff88434c8464c65ab2f44a91e1a5/2026/ens-psl/ens-psl_selection-internationale-lettres_etudes-cognitives-oral_2026/meta.json"
+  }
 }
