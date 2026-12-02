@@ -1,0 +1,73 @@
+{
+  "slug": "bel_bl_mathematiques-oral-tronc-commun-16-juin_2023",
+  "epreuve": {
+    "concours": "BEL",
+    "filiere": "BL",
+    "matiere": "Mathématiques (oral tronc commun) — 16 juin",
+    "annee": 2023
+  },
+  "type_epreuve": "oral",
+  "intitule_officiel": "Planche 1 du 16/6/23 — Épreuve orale de mathématiques, concours 2023 d’entrée à l’ENS Paris, voie B/L",
+  "questions": 8,
+  "redaction": "IA, corrigé non officiel",
+  "figures": [
+    {
+      "fichier": "figures/patron-boite.svg",
+      "question": "2.1",
+      "legende": "Patron de la boîte ouverte. Un fond de côtés x et y porte quatre parois de hauteur h."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujets_mathematiques_oral_16_juin.pdf",
+    "sha256_sujet": "d884c0d502b1c86f7f591998516f7b8ce860d6857e718a24164b494b1923a799",
+    "rapport_jury": "https://www.ens.psl.eu/sites/default/files/2023_bl_rapport_oral_mathematiques.pdf",
+    "sha256_rapport_jury": "53b7dcf4a0ea125ffb285b7917262596b5718a6992fdddda4bcd356b0f4c1469",
+    "calendrier": "https://www.ens.psl.eu/sujet-des-epreuves-orales-du-concours-bl-session-2023",
+    "sha256_calendrier": "e322128d101d5f49bf34294d962c28ea6bd7825aca2c84afcfabfbfa718bfab1",
+    "index_session": "https://www.ens.psl.eu/rapports-et-sujets-du-concours-2023-section-des-lettres-groupe-bl",
+    "sha256_index_session": "7af2033f6b195b0e0e5bb799ab6e55924e2f97948140bb02970c379dd6c18803"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5"
+    ],
+    "pages_pdf_des_questions": {
+      "1.1": 1,
+      "1.2": 1,
+      "1.3": 1,
+      "2.1": 1,
+      "2.2": 1,
+      "2.3": 1,
+      "2.4": 1,
+      "2.5": 1
+    },
+    "pages_du_sujet": 1,
+    "precision": "Deux exercices, respectivement trois et cinq questions. Le rapport, page PDF 6, identifie cette planche comme la seule du 16 juin. Le feuillet ne renvoie à aucune annexe."
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Rédaction des huit solutions dans les deux éditions et des huit indications de l’édition guidée à partir du feuillet officiel et du commentaire du jury, page 6. Démonstration du biais de taille, preuve locale et preuve globale du minimum, conditions d’égalité et patron original de la boîte.",
+      "editions": [
+        "brut",
+        "guide"
+      ],
+      "fournisseur": "codex",
+      "agent": "oral_maths_suite"
+    }
+  ],
+  "version_gabarit_pdf": 2
+}

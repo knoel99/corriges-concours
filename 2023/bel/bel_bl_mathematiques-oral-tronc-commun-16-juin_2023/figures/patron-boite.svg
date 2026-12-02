@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="270" viewBox="0 0 510 270" role="img" aria-labelledby="titre description">
+  <title id="titre">Patron des cinq faces de la boîte sans couvercle</title>
+  <desc id="description">Le fond mesure x sur y. Deux parois ont pour dimensions x et h et deux autres y et h, où h est la hauteur de la boîte.</desc>
+  <rect x="1" y="1" width="508" height="268" rx="8" fill="#ffffff"/>
+  <g stroke="#203d4b" stroke-width="2">
+    <path d="M170 82 V36 H340 V82 H386 V182 H340 V228 H170 V182 H124 V82 Z" fill="#e1eff0"/>
+    <rect x="170" y="82" width="170" height="100" fill="#f3dfb2" stroke-dasharray="6 4"/>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" fill="#152e3b">
+    <text x="255" y="138">fond</text>
+    <text x="255" y="64">x × h</text>
+    <text x="255" y="211">x × h</text>
+    <text x="0" y="0" transform="translate(152 132) rotate(-90)">y × h</text>
+    <text x="0" y="0" transform="translate(369 132) rotate(-90)">y × h</text>
+    <text x="255" y="103">x</text>
+    <text x="185" y="138">y</text>
+  </g>
+</svg>
