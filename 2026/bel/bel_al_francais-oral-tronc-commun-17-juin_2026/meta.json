@@ -1,0 +1,94 @@
+{
+  "slug": "bel_al_francais-oral-tronc-commun-17-juin_2026",
+  "epreuve": {
+    "concours": "BEL",
+    "filiere": "AL",
+    "matiere": "Français (oral tronc commun 17 juin)",
+    "annee": 2026,
+    "modalite": "oral"
+  },
+  "intitule": "Français (oral tronc commun 17 juin)",
+  "questions": 12,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "effort": "ultra",
+    "vitesse": null
+  },
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/sites/default/files/sujet_francais_tc_1_17_juin.pdf",
+    "sujet_sha256": "2103d6b896aca0d2e5dfd255db4cda40a9f156ce57d8cf5aa635d8f5bbe159be",
+    "rapport": "https://www.ens.psl.eu/sites/default/files/2026_al_rapport_oral_francais_tc.pdf",
+    "rapport_sha256": "642de42061edc4e7e20e11ce7e6f0453cc81ce94ab9e584322ef3d86cf5014f2",
+    "temoins": [
+      "https://fr.wikisource.org/wiki/Les_Caract%C3%A8res/%C3%89dition_Flammarion_1880/Index",
+      "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/Le_Rat_et_l%E2%80%99%C3%89l%C3%A9phant",
+      "https://www.rousseauonline.ch/Text/Section0017.php",
+      "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Folio/Le-Livre-de-ma-mere",
+      "https://athena.unige.ch/athena/rousseau/confessions/rousseau-confessions-06.html",
+      "https://fr.wikisource.org/wiki/Oph%C3%A9lie/%C3%89dition_Vanier_1895",
+      "https://fr.wikisource.org/wiki/Page:Marot_-_Les_%C5%93uvres_de_Cl%C3%A9ment_Marot,_de_Cahors,_valet_de_chambre_du_roy,_1547.djvu/163",
+      "https://fr.wikisource.org/wiki/Page:Marot_-_Les_%C5%93uvres_de_Cl%C3%A9ment_Marot,_de_Cahors,_valet_de_chambre_du_roy,_1547.djvu/164",
+      "https://fr.wikisource.org/wiki/La_Vie_et_la_Mort_du_Capitaine_Renaud",
+      "https://catalogue.bnf.fr/ark:/12148/cb33216068d",
+      "https://fr.wikisource.org/wiki/Lettres_persanes/Lettre_26",
+      "https://athena.unige.ch/athena/montesquieu/montesquieu-lettres-persanes-notes.html",
+      "https://fr.wikisource.org/wiki/Lettres_persanes/Lettre_28",
+      "https://fr.wikisource.org/wiki/Lettres_persanes/Lettre_34",
+      "https://fr.wikisource.org/wiki/Tableau_chronologique_des_%C5%93uvres_de_Ronsard/02",
+      "https://fr.wikisource.org/wiki/Nouvelle_Continuation_des_Amours_(1556)",
+      "https://fr.wikisource.org/wiki/Candide,_ou_l%E2%80%99Optimisme/Garnier_1877/Chapitre_16",
+      "https://ccfr.bnf.fr/portailccfr/ark%3A/16871/00110537074"
+    ]
+  },
+  "figures": [
+    {
+      "fichier": "figures/fable-regards.svg",
+      "question": "2",
+      "legende": "La fable change de spectateur et de juge"
+    },
+    {
+      "fichier": "figures/lettre-xxvi.svg",
+      "question": "9",
+      "legende": "Comment identifier la lettre XXVI"
+    }
+  ],
+  "couverture": {
+    "statut": "partiel",
+    "questions_traitees": [
+      "2"
+    ],
+    "questions_partiellement_traitees": [
+      "3",
+      "6",
+      "9",
+      "11"
+    ],
+    "questions_non_traitees": [
+      "1",
+      "4",
+      "5",
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "motif": "Une fable entière. Quatre explications limitées par une borne ou une numérotation incertaine. Sept références dont les extraits restent à établir. Appariements et choix individuels inconnus.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/francais-al-17-juin-2026-controle.tsv"
+  },
+  "date_revision": "2026-12-02",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "session": "theme2017",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Première rédaction des deux éditions sur le feuillet du 17 juin et le rapport commun. Fable de La Fontaine, lectures délimitées de Rousseau, Rimbaud, Montesquieu et Voltaire, notices sur sept références à résoudre. Guidage, relances et deux figures de lecture."
+    }
+  ]
+}

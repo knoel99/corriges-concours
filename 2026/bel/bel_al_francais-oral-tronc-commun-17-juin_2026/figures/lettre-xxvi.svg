@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="319" viewBox="0 0 800 319" role="img" aria-labelledby="titre desc">
+<title id="titre">Comment identifier la lettre XXVI</title>
+<desc id="desc">Édition Lemerre, 1873 Usbek s’adresse à Roxane. Le mari célèbre le bonheur de sa femme au sérail. Première édition de 1721 Rica raconte sa visite au théâtre parisien. Le même texte porte le numéro XXVIII chez Lemerre. Seconde édition de 1721 Rica compare les femmes de Perse et de France. Le même texte porte le numéro XXXIV chez Lemerre.</desc>
+<rect width="800" height="319" fill="#faf8f3"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#192c33">
+<text x="22" y="38" font-size="26" font-weight="700">Comment identifier la lettre XXVI</text>
+<text x="22" y="82" font-size="18" font-weight="700">Numérotation</text>
+<text x="305" y="82" font-size="18" font-weight="700">Premier repère de lecture</text>
+<rect x="12" y="96" width="776" height="65" rx="3" fill="#e5eeeb"/>
+<text x="22" y="122" font-size="17" font-weight="700">Édition Lemerre, 1873</text>
+<text x="305" y="122" font-size="17" font-weight="400">Usbek s’adresse à Roxane.</text>
+<text x="305" y="146" font-size="16" font-weight="400">Le mari célèbre le bonheur de sa femme au sérail.</text>
+<rect x="12" y="168" width="776" height="65" rx="3" fill="#f2eade"/>
+<text x="22" y="194" font-size="17" font-weight="700">Première édition de 1721</text>
+<text x="305" y="194" font-size="17" font-weight="400">Rica raconte sa visite au théâtre parisien.</text>
+<text x="305" y="218" font-size="16" font-weight="400">Le même texte porte le numéro XXVIII chez Lemerre.</text>
+<rect x="12" y="240" width="776" height="65" rx="3" fill="#e5eeeb"/>
+<text x="22" y="266" font-size="17" font-weight="700">Seconde édition de 1721</text>
+<text x="305" y="266" font-size="17" font-weight="400">Rica compare les femmes de Perse et de France.</text>
+<text x="305" y="290" font-size="16" font-weight="400">Le même texte porte le numéro XXXIV chez Lemerre.</text>
+</g>
+</svg>
