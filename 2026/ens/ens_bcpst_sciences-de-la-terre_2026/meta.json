@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "ens_bcpst_sciences-de-la-terre_2026",
   "epreuve": {
     "concours": "ENS",
@@ -93,5 +94,11 @@
       "fournisseur": "codex",
       "agent": "astra_physique"
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Relecture des 28 questions des cinq parties, du brut et du guidé, des huit schémas et des sept figures du sujet. Vérification de la bathymétrie, des temps aller-retour à Discovery, de la projection du glissement et de la thermométrie à Kauai. Précisions sur les points de retournement des rais, le biais thermique à Discovery et la couverture tomographique.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-sciences-decembre-2026/ens_bcpst_sciences-de-la-terre_2026.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/ce57d6bbebbb00c759919e7e6a88d0551b1ff716/2026/ens/ens_bcpst_sciences-de-la-terre_2026/meta.json"
+  }
 }
