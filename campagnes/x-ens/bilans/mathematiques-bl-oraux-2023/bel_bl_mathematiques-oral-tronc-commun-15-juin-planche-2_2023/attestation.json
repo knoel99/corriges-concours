@@ -1,0 +1,101 @@
+{
+  "date_UTC": "2026-12-02T15:09:59+00:00",
+  "sujet": "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023",
+  "phase": "Rédaction originale des deux éditions",
+  "session": "theme2017",
+  "modèle": "gpt-6.2-astra",
+  "effort": "ultra",
+  "vitesse": null,
+  "couverture": 9,
+  "rapport_page_PDF": 5,
+  "source_APML": {
+    "slug": "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023",
+    "jour de juin": "15",
+    "planche": "2",
+    "titre physique": "Planche 2 du 15/6/23",
+    "URL officielle": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_15_juin_mathematiques_2.pdf",
+    "capture de l’original": "https://web.archive.org/web/20241106092438id_/https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_15_juin_mathematiques_2.pdf",
+    "empreinte CDX SHA-1 en base32": "737ZYNBTFLKZ5M2M54BUA2CAALJGUYLM",
+    "SHA-256 original": "19fe9eda1739f24747ae6a337e89f02931844aac2149420ed35b49a0d436ee2b",
+    "page du recueil APML": "4",
+    "SHA-256 pixels du recueil à 72 ppp en gris": "878a21531d56ae6a10c5b6724d0dbc7ce816837be8e86cdb0dc63e1fed46796d"
+  },
+  "énoncé_et_recueil_pixels_égaux": true,
+  "statut_fiche_avant_publication": {
+    "URL": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023",
+    "HTTP": 404,
+    "heure_UTC": "2026-12-02T15:08:53.407530+00:00",
+    "lien_sujet_officiel_dans_html": false,
+    "lien_rapport_officiel_dans_html": false
+  },
+  "catalogue": {
+    "slug": "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023",
+    "sujet": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_15_juin_mathematiques_2.pdf",
+    "rapport": "https://www.ens.psl.eu/sites/default/files/2023_bl_rapport_oral_mathematiques.pdf",
+    "base": "9522f7756e3d13725d30db62fd7d3f9debe4dbf8",
+    "occurrences": 1
+  },
+  "contrôle_des_lecteurs": {
+    "site": "http://127.0.0.1:39032",
+    "revision_declaree": "9522f7756e3d13725d30db62fd7d3f9debe4dbf8",
+    "sources_attendues": {
+      "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023": {
+        "brut.md": "440bdc1872060aa7cb7349ea4ebcdc42da7671ef5379de24370b3a4f9e3e4037",
+        "guide.md": "e34fb89257d680863b52b648004543cc4e0828def85ebe5aff0549d8d1d7e9fe",
+        "meta.json": "1648cc283afa7b4ac63efcb9cd1609def84ca45df77ca81ec7c2ff9ccbe0202d",
+        "figures/demi-plan-et-disque.svg": "7ea81ecb78f2846ad6a041f65184d7ccd1091516c0117e073e58729c88723fdd"
+      }
+    },
+    "sortie_UTC": "2026-12-02T15:09:08+00:00",
+    "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+    "routes": 11,
+    "conformes": 11,
+    "anomalies": [],
+    "journal": "recu.jsonl"
+  },
+  "PDF": [
+    {
+      "édition": "brut",
+      "pages": "2",
+      "signets contrôlés au titre": "11",
+      "questions": "9",
+      "page de la figure": "2",
+      "SHA-256 PDF": "24a3a11497c120cac81c67d902202cc05258806772fd37a45786a13afc97f7c5",
+      "SHA-256 Markdown": "440bdc1872060aa7cb7349ea4ebcdc42da7671ef5379de24370b3a4f9e3e4037",
+      "tracés_vectoriels_authentifiés_et_visibles": [
+        {
+          "page": 2,
+          "fichier": "figures/demi-plan-et-disque.svg",
+          "pixels du formulaire isolé": "a6f9a660ef3570125c03f297f6fe967d57e3ce47d15030c057a08ab68d061b17",
+          "empreinte du flux vectoriel": "a9f43920a2d401bb1aab35ea36b7fc7dccbdf98989e97249bf19bf5bb5db6125",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": true
+        }
+      ]
+    },
+    {
+      "édition": "guide",
+      "pages": "4",
+      "signets contrôlés au titre": "22",
+      "questions": "9",
+      "page de la figure": "3",
+      "SHA-256 PDF": "6cdb086f30615dee3f6b6bf3ddfdb5c4a1c31d33b3c18db414501660bfd069bd",
+      "SHA-256 Markdown": "e34fb89257d680863b52b648004543cc4e0828def85ebe5aff0549d8d1d7e9fe",
+      "tracés_vectoriels_authentifiés_et_visibles": [
+        {
+          "page": 3,
+          "fichier": "figures/demi-plan-et-disque.svg",
+          "pixels du formulaire isolé": "a6f9a660ef3570125c03f297f6fe967d57e3ce47d15030c057a08ab68d061b17",
+          "empreinte du flux vectoriel": "a9f43920a2d401bb1aab35ea36b7fc7dccbdf98989e97249bf19bf5bb5db6125",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": true
+        }
+      ]
+    }
+  ],
+  "limites_et_précisions": "La question 2.4 sur les ensembles fermés perd exactement le point i du cercle unité. La réciproque sur tous les autres points du disque fermé est établie. Les deux premiers exercices du rapport page 5 ont été rapprochés du feuillet.",
+  "base_du_patch": "50f88e8eb4c452eecdeacf36d53373da8d707cea",
+  "git_apply_check_W": "f743df579d2d79416e2ad53f2bfdd5bfee147a6b",
+  "sha256_patch": "fd3c8de85ec91877310c7e1023815f8f2c43cb6bc116e64eb87b1d23380392df",
+  "sha256_patch_catalogue": "e28165c08a2ddf3c698fb17f2508699e9450ee49232dc3cd9c75f3b779da1b6f"
+}
