@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "bce_ecg_chinois-lvb-elvi_2026",
   "epreuve": {
     "concours": "BCE",
@@ -37,5 +38,11 @@
       "modifications": true,
       "perimetre": "Résumé comparatif en chinois des deux services de compagnie, essai personnel en chinois, thème complet de l’extrait de 20 Minutes, illustration des deux niveaux d’analyse et décompte en caractères."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois exercices dans les deux éditions, pages 2–7 du fascicule. Résumé et essai de 251 et 341 unités. Lecture du poème de Li Bai La Pensée nocturne et recours aux jouets éducatifs chinois pour apprendre à parler aux camarades. La publicité p. 7 montre précisément un enfant qui demande à se joindre au jeu. Deux paragraphes p. 6. La chercheuse de Macao analyse les besoins relationnels de la génération née dans les années 1980. La citation du père de Zhang Yachun se termine sur les amis qui pourraient manquer aux jeunes urbains.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-humanites-decembre-2026/bce_ecg_chinois-lvb-elvi_2026.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/f33f40716891779ab113ace7e628e5ccb96d31ad/2026/bce/bce_ecg_chinois-lvb-elvi_2026/meta.json"
+  }
 }

@@ -1,4 +1,5 @@
 {
+  "version_gabarit_pdf": 2,
   "slug": "bel_al_histoire-contemporaine-oral-tronc-commun-19-juin-commission-1_2026",
   "epreuve": {
     "concours": "BEL",
@@ -62,5 +63,11 @@
       "modifications": true,
       "perimetre": "Vérification des intitulés, des paires et de l’ordre contre la totalité du fascicule officiel, puis des points de chronologie, des nuances et des figures."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "11 billets au choix entre deux sujets, 22 exposés distincts dans le brut et dans le guidé et 22 relances du guide. Toutes les rubriques sont rapprochées de l’intégralité des intitulés et de leur ordre dans le feuillet officiel (19 juin commission 1). Journal de rédaction et autocontrôle astra_lettres ; 11/11 couples retrouvés dans le rapport commun.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/livraison-humanites-decembre-2026/bel_al_histoire-contemporaine-oral-tronc-commun-19-juin-commission-1_2026.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/461cd1c4dd43b2736b802144f5ecd4f15cf23d44/2026/bel/bel_al_histoire-contemporaine-oral-tronc-commun-19-juin-commission-1_2026/meta.json"
+  }
 }
