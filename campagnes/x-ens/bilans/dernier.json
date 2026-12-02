@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-02T15:46:38+01:00",
-  "revision": "75c56608c3d9443d4e21a84af6f96e6ee8c04007",
+  "date": "2026-12-02T15:58:45+01:00",
+  "revision": "7cf9ee6d04c367d96cd477b904b5ac9ee5b73714",
   "fichier": "2026-12-02.tsv",
   "perimetres": [
     {
       "nom": "Toutes les épreuves",
-      "recenses": 1555,
-      "paires": 1073,
-      "complets": 988,
-      "production": 796,
+      "recenses": 1557,
+      "paires": 1075,
+      "complets": 990,
+      "production": 798,
       "partiels": 85,
       "partiels_production": 50,
-      "schemas": 2716
+      "schemas": 2718
     },
     {
       "nom": "Écrits, toutes sessions",
@@ -35,13 +35,13 @@
     },
     {
       "nom": "Oraux et fascicules",
-      "recenses": 330,
-      "paires": 178,
-      "complets": 146,
-      "production": 108,
+      "recenses": 332,
+      "paires": 180,
+      "complets": 148,
+      "production": 110,
       "partiels": 32,
       "partiels_production": 17,
-      "schemas": 325
+      "schemas": 327
     },
     {
       "nom": "Projets pratiques, sujets au choix",
@@ -542,13 +542,13 @@
       },
       {
         "nom": "Mathématiques",
-        "recenses": 217,
-        "paires": 206,
-        "complets": 206,
-        "production": 157,
+        "recenses": 219,
+        "paires": 208,
+        "complets": 208,
+        "production": 159,
         "partiels": 0,
         "partiels_production": 0,
-        "schemas": 462
+        "schemas": 464
       },
       {
         "nom": "Mathématiques + Informatique",
@@ -654,13 +654,13 @@
       },
       {
         "nom": "BEL",
-        "recenses": 285,
-        "paires": 235,
-        "complets": 225,
-        "production": 195,
+        "recenses": 287,
+        "paires": 237,
+        "complets": 227,
+        "production": 197,
         "partiels": 10,
         "partiels_production": 9,
-        "schemas": 419
+        "schemas": 421
       },
       {
         "nom": "Banque PT",
@@ -764,7 +764,7 @@
       }
     ]
   },
-  "fichiers_telechargeables": 1073,
-  "blob_tableau": "9804ba326fe1f0af3bdad82770eafed7d2efe75f",
-  "sha256_classeur": "e5de24d30a6deeba330c9b434bbb6f0848ac8a3fe4fb39da936c9156d8c0b4d6"
+  "fichiers_telechargeables": 1075,
+  "blob_tableau": "888c7525a90d8f1381b61daa2066a5cfd503a4e5",
+  "sha256_classeur": "b0ff2751972e7d9c57aa4440e364511a0d258fb63a12d0a295cba02861ec108b"
 }
