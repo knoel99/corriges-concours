@@ -1,0 +1,15 @@
+pièce ou consigne	page	contenu authentifié	traitement dans les deux éditions
+consigne	1	Commentaire du dossier et pistes adaptées au projet du candidat	Deux axes de recherche, test sur un plan du siège et généalogie des images.
+document 1	2	Suétone, Caligula XLVI. Latin et traduction française	Victoire impériale, modèle alexandrin, portée syntaxique de emicarent et de noctibus.
+document 2	2	Annales du royaume des Francs, année 811. Latin et français	Boulogne nommée, visite de la flotte, parfaits et portée de l’allumage.
+document 3	3	Grimm, gravure d’après une fresque du siège de 1544	Date de la scène et date du graveur, cadrage du fragment, silhouette, navires et soldats.
+document 4	3	Vue de la Tour d’Ordre, Châtillon, publiée en 1892	Fût et enceinte distingués, lettres sans clé, confrontation à la notice Mérimée sur le fort de 1544.
+rapport indexé	2–3	Rapport de sciences de l’Antiquité du CNEL 2023, analyse du dossier et lien au projet	Texte indexé effectivement lu ; liens de l’index ENS identifiés. PDF intégral du rapport non récupéré : HTTP 404 le 2 décembre 2026.
+Mérimée	notice IA62000334	Description patrimoniale et historique extérieurs au feuillet	Fort à quatre bastions en 1544, écroulement en 1644. Les quatre bastions ne sont pas dénombrés sur le fragment de gravure.
+index ENS	rapports du CNEL 2023	https://www.ens.psl.eu/sujets-et-rapports-du-concours-normalien-etudiant-lettres-et-concours-medecine-humanites-2023	Lien du groupe Sciences de l’Antiquité vers /sites/default/files/2023_cnel_dsa-rapport.pdf. Sujet 3 vers /sites/default/files/sc.antiquite-cnel-3.pdf. SHA-256 HTML 991c8eaba044cfa45f3d9d3507d274836bff57c71e8dbcbb5f1ddda368e9d586
+rapport	texte du PDF officiel indexé	https://www.ens.psl.eu/sites/default/files/2023_cnel_dsa-rapport.pdf	Rapport du jury de sciences de l’Antiquité du CNEL 2023, signé C. Rambourg, pages 2–3. Lecture de la transcription associée par l’index de recherche à cette URL exacte. Réponse directe HTTP 404. Aucun octet PDF du rapport attesté.
+sujet officiel	3 pages dont les deux gravures	https://www.ens.psl.eu/sites/default/files/sc.antiquite-cnel-3.pdf	PDF illustré et les deux légendes en page 3. SHA-256 e634128b9be9bac2902c7fe587e9a71e163eb2a683319acac4f7258b15150741
+Mérimée	IA62000334	https://pop.culture.gouv.fr/notice/merimee/IA62000334	Notice du ministère effectivement consultée. SHA-256 HTML 5734f8d1979f2039db500a00000ab31d030e1ce1e89a5f1a91b3c8f0a620a286
+livraison	profil 2	Opt-in pour le seul sujet ens-psl_cnel-lettres_le-phare-antique-de-boulogne-sur-mer_2023	Base #940 159a010ee9071edcca25e5967e3466a09c797038. Prepa master 5b203dd644b9cad2913612f72b3eb342819f2776 et onze routes locales positives.
+PDF brut	3	3 signatures en garde, 1 figure visible et 4 signets vérifiés au titre	SHA-256 PDF c2e036be5965a5ed0fbe7391d07a8dcc985a53a4e0d5eb1299c7821c9659ff73 ; Markdown 252798ee55439126966f83afc9afac80274abb2ec31a1ce12bce65aef68d1328
+PDF guide	4	3 signatures en garde, 1 figure visible et 5 signets vérifiés au titre	SHA-256 PDF bc04b99f91f87df203c6026e9a1f23d3cc745802bc3703fca658764799378019 ; Markdown 7274cb03d0a9a716ec3432c9f4c95e6a4233664ffc7ebabaea9ba125e9f71240
