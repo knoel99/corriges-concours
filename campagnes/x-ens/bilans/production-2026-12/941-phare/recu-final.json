@@ -1,0 +1,76 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "cf356ad09189f1a0a26d65f658831c22900ef017",
+  "sources_attendues": {
+    "ens-psl_cnel-lettres_le-phare-antique-de-boulogne-sur-mer_2023": {
+      "brut.md": "252798ee55439126966f83afc9afac80274abb2ec31a1ce12bce65aef68d1328",
+      "guide.md": "7274cb03d0a9a716ec3432c9f4c95e6a4233664ffc7ebabaea9ba125e9f71240",
+      "meta.json": "33ffcfd6239bb7b49980e4869e3828eb2594bf8b92d19a61e9d662171102f366",
+      "figures/temoins-de-la-tour.svg": "3260c4b7d27a4070fbd422346e575e9ba1fe9e303e82e12cbfcd73c2448e2999"
+    }
+  },
+  "sortie_UTC": "2026-12-02T16:04:24+00:00",
+  "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+  "routes": 11,
+  "conformes": 11,
+  "anomalies": [],
+  "journal": "routes-finales.jsonl",
+  "PR": 941,
+  "tête": "06d0fd457de5faa09a5058d9fc1c489f900ada8d",
+  "shas CI": {
+    "pr": "941",
+    "run_id": "46917061425",
+    "artifact_id": "15624999853",
+    "archive": "/workspace/attachments/d374c7eb-f680-4ed5-83b4-46b72e546f6e/references-CI-941.zip",
+    "sha256": "6bad1709db85598a0c39a8909e8518f25fd5167a38c05d3aa33ec3d64dd71426",
+    "pdfs": {
+      "2023/ens-psl/ens-psl_cnel-lettres_le-phare-antique-de-boulogne-sur-mer_2023/brut.pdf": "64645aeb1ccc71f08676d9c339e98478cd04efc8b25a4c1721a5905dbe8cb2d1",
+      "2026/x-ens/x-ens_psi_physique-u_2026/brut.pdf": "138dae457b312744199d25f1f2510df36e7ac2a294a06d92a2ed4aa0da6926b4",
+      "2023/ens-psl/ens-psl_cnel-lettres_le-phare-antique-de-boulogne-sur-mer_2023/guide.pdf": "ca9f75d3b0cad35843d6e79ef07824c7155ffe419ae34e8fe481fd1cd6344854",
+      "2026/x-ens/x-ens_psi_physique-u_2026/guide.pdf": "e7fb081673d4c2e317ce312a6e40916e81fd20fc8c3a2f9ce5cb70a79566a962"
+    }
+  },
+  "matériel": [
+    {
+      "édition": "brut",
+      "pages": 3,
+      "signets vérifiés au titre": 4,
+      "trois signatures sur la garde": true,
+      "figures": [
+        {
+          "page": 3,
+          "fichier": "figures/temoins-de-la-tour.svg",
+          "pixels du formulaire isolé": "0075e599f4f56eae4520f93747790f1ef2350af5685c9d63042f4fc3fec4185e",
+          "empreinte du flux vectoriel": "4f3669673fb005a9293704baf42aecae4c6caa256b688dc844557744a7a0d218",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "PDF CI": "64645aeb1ccc71f08676d9c339e98478cd04efc8b25a4c1721a5905dbe8cb2d1",
+      "PDF public": "07efd684bb7590810988a4a82e3e60847c7bccbe9f0b32c33b651676b09ef1fa",
+      "PDF atelier": "c2e036be5965a5ed0fbe7391d07a8dcc985a53a4e0d5eb1299c7821c9659ff73"
+    },
+    {
+      "édition": "guide",
+      "pages": 4,
+      "signets vérifiés au titre": 5,
+      "trois signatures sur la garde": true,
+      "figures": [
+        {
+          "page": 2,
+          "fichier": "figures/temoins-de-la-tour.svg",
+          "pixels du formulaire isolé": "0075e599f4f56eae4520f93747790f1ef2350af5685c9d63042f4fc3fec4185e",
+          "empreinte du flux vectoriel": "4f3669673fb005a9293704baf42aecae4c6caa256b688dc844557744a7a0d218",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "PDF CI": "ca9f75d3b0cad35843d6e79ef07824c7155ffe419ae34e8fe481fd1cd6344854",
+      "PDF public": "df857e1c7da37d03656ca42c39ca672f03f9daf06822fb1fc0697ae63b0a181f",
+      "PDF atelier": "bc04b99f91f87df203c6026e9a1f23d3cc745802bc3703fca658764799378019"
+    }
+  ],
+  "SHA-256 journal": "bfab93c45d0c431ac2e6afc007acae2683e01be3cdc1cdcf7f50c0e2aeee63b3",
+  "première route UTC": "2026-12-02T16:04:01+00:00",
+  "dernière route UTC": "2026-12-02T16:04:21+00:00"
+}

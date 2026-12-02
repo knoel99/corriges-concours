@@ -1,0 +1,445 @@
+identifiant	édition	rang	titre	page	destination	anomalie
+x-ens_mp_physique_2025	brut	1	Partie 1 — Le piège électrique	1	section*.1	
+x-ens_mp_physique_2025	brut	2	Question 1	1	subsection*.2	
+x-ens_mp_physique_2025	brut	3	Question 2	1	subsection*.3	
+x-ens_mp_physique_2025	brut	4	Question 3	1	subsection*.4	
+x-ens_mp_physique_2025	brut	5	Question 4	1	subsection*.5	
+x-ens_mp_physique_2025	brut	6	Question 5	2	subsection*.6	
+x-ens_mp_physique_2025	brut	7	Question 6	2	subsection*.7	
+x-ens_mp_physique_2025	brut	8	Question 7	2	subsection*.8	
+x-ens_mp_physique_2025	brut	9	Question 8	3	subsection*.10	
+x-ens_mp_physique_2025	brut	10	Question 9	3	subsection*.11	
+x-ens_mp_physique_2025	brut	11	Question 10	3	subsection*.12	
+x-ens_mp_physique_2025	brut	12	Question 11	4	subsection*.13	
+x-ens_mp_physique_2025	brut	13	Partie 2 — Quelques perturbations externes	4	section*.14	
+x-ens_mp_physique_2025	brut	14	Question 12	4	subsection*.15	
+x-ens_mp_physique_2025	brut	15	Question 13	4	subsection*.16	
+x-ens_mp_physique_2025	brut	16	Question 14	4	subsection*.17	
+x-ens_mp_physique_2025	brut	17	Question 15	4	subsection*.18	
+x-ens_mp_physique_2025	brut	18	Question 16	4	subsection*.19	
+x-ens_mp_physique_2025	brut	19	Question 17	5	subsection*.20	
+x-ens_mp_physique_2025	brut	20	Question 18	5	subsection*.21	
+x-ens_mp_physique_2025	brut	21	Question 19	5	subsection*.22	
+x-ens_mp_physique_2025	brut	22	Question 20	5	subsection*.23	
+x-ens_mp_physique_2025	brut	23	Question 21	6	subsection*.25	
+x-ens_mp_physique_2025	brut	24	Question 22	6	subsection*.26	
+x-ens_mp_physique_2025	brut	25	Partie 3 — Rotation de la particule	7	section*.27	
+x-ens_mp_physique_2025	brut	26	Question 23	7	subsection*.28	
+x-ens_mp_physique_2025	brut	27	Question 24	7	subsection*.29	
+x-ens_mp_physique_2025	brut	28	Question 25	7	subsection*.30	
+x-ens_mp_physique_2025	brut	29	Question 26	7	subsection*.31	
+x-ens_mp_physique_2025	brut	30	Question 27	7	subsection*.32	
+x-ens_mp_physique_2025	brut	31	Question 28	7	subsection*.33	
+x-ens_mp_physique_2025	brut	32	Question 29	8	subsection*.34	
+x-ens_mp_physique_2025	brut	33	Question 30	8	subsection*.35	
+x-ens_mp_physique_2025	brut	34	Question 31	8	subsection*.36	
+x-ens_mp_physique_2025	brut	35	Partie 4 — Une analogie mécanique	8	section*.37	
+x-ens_mp_physique_2025	brut	36	Question 32	8	subsection*.38	
+x-ens_mp_physique_2025	brut	37	Question 33	9	subsection*.39	
+x-ens_mp_physique_2025	brut	38	Question 34	9	subsection*.40	
+x-ens_mp_physique_2025	guide	1	Présentation du sujet	1	section*.1	
+x-ens_mp_physique_2025	guide	2	Partie 1 — Le piège électrique	1	section*.2	
+x-ens_mp_physique_2025	guide	3	Question 1	1	subsection*.3	
+x-ens_mp_physique_2025	guide	4	Solution	1	subsubsection*.4	
+x-ens_mp_physique_2025	guide	5	Question 2	1	subsection*.5	
+x-ens_mp_physique_2025	guide	6	Solution	2	subsubsection*.6	
+x-ens_mp_physique_2025	guide	7	Question 3	2	subsection*.7	
+x-ens_mp_physique_2025	guide	8	Solution	2	subsubsection*.8	
+x-ens_mp_physique_2025	guide	9	Question 4	2	subsection*.9	
+x-ens_mp_physique_2025	guide	10	Solution	2	subsubsection*.10	
+x-ens_mp_physique_2025	guide	11	Question 5	3	subsection*.11	
+x-ens_mp_physique_2025	guide	12	Solution	3	subsubsection*.12	
+x-ens_mp_physique_2025	guide	13	Question 6	3	subsection*.13	
+x-ens_mp_physique_2025	guide	14	Solution	3	subsubsection*.14	
+x-ens_mp_physique_2025	guide	15	Question 7	4	subsection*.15	
+x-ens_mp_physique_2025	guide	16	Solution	4	subsubsection*.16	
+x-ens_mp_physique_2025	guide	17	Question 8	5	subsection*.18	
+x-ens_mp_physique_2025	guide	18	Solution	5	subsubsection*.19	
+x-ens_mp_physique_2025	guide	19	Question 9	5	subsection*.20	
+x-ens_mp_physique_2025	guide	20	Solution	5	subsubsection*.21	
+x-ens_mp_physique_2025	guide	21	Question 10	5	subsection*.22	
+x-ens_mp_physique_2025	guide	22	Solution	5	subsubsection*.23	
+x-ens_mp_physique_2025	guide	23	Question 11	6	subsection*.24	
+x-ens_mp_physique_2025	guide	24	Solution	6	subsubsection*.25	
+x-ens_mp_physique_2025	guide	25	Partie 2 — Quelques perturbations externes	6	section*.26	
+x-ens_mp_physique_2025	guide	26	Question 12	6	subsection*.27	
+x-ens_mp_physique_2025	guide	27	Solution	6	subsubsection*.28	
+x-ens_mp_physique_2025	guide	28	Question 13	6	subsection*.29	
+x-ens_mp_physique_2025	guide	29	Solution	6	subsubsection*.30	
+x-ens_mp_physique_2025	guide	30	Question 14	7	subsection*.31	
+x-ens_mp_physique_2025	guide	31	Solution	7	subsubsection*.32	
+x-ens_mp_physique_2025	guide	32	Question 15	7	subsection*.33	
+x-ens_mp_physique_2025	guide	33	Solution	7	subsubsection*.34	
+x-ens_mp_physique_2025	guide	34	Question 16	7	subsection*.35	
+x-ens_mp_physique_2025	guide	35	Solution	7	subsubsection*.36	
+x-ens_mp_physique_2025	guide	36	Question 17	8	subsection*.37	
+x-ens_mp_physique_2025	guide	37	Solution	8	subsubsection*.38	
+x-ens_mp_physique_2025	guide	38	Question 18	8	subsection*.39	
+x-ens_mp_physique_2025	guide	39	Solution	8	subsubsection*.40	
+x-ens_mp_physique_2025	guide	40	Question 19	8	subsection*.41	
+x-ens_mp_physique_2025	guide	41	Solution	8	subsubsection*.42	
+x-ens_mp_physique_2025	guide	42	Question 20	9	subsection*.43	
+x-ens_mp_physique_2025	guide	43	Solution	9	subsubsection*.44	
+x-ens_mp_physique_2025	guide	44	Question 21	9	subsection*.46	
+x-ens_mp_physique_2025	guide	45	Solution	9	subsubsection*.47	
+x-ens_mp_physique_2025	guide	46	Question 22	10	subsection*.48	
+x-ens_mp_physique_2025	guide	47	Solution	10	subsubsection*.49	
+x-ens_mp_physique_2025	guide	48	Partie 3 — Rotation de la particule	10	section*.50	
+x-ens_mp_physique_2025	guide	49	Question 23	10	subsection*.51	
+x-ens_mp_physique_2025	guide	50	Solution	10	subsubsection*.52	
+x-ens_mp_physique_2025	guide	51	Question 24	10	subsection*.53	
+x-ens_mp_physique_2025	guide	52	Solution	10	subsubsection*.54	
+x-ens_mp_physique_2025	guide	53	Question 25	11	subsection*.55	
+x-ens_mp_physique_2025	guide	54	Solution	11	subsubsection*.56	
+x-ens_mp_physique_2025	guide	55	Question 26	11	subsection*.57	
+x-ens_mp_physique_2025	guide	56	Solution	11	subsubsection*.58	
+x-ens_mp_physique_2025	guide	57	Question 27	11	subsection*.59	
+x-ens_mp_physique_2025	guide	58	Solution	11	subsubsection*.60	
+x-ens_mp_physique_2025	guide	59	Question 28	12	subsection*.61	
+x-ens_mp_physique_2025	guide	60	Solution	12	subsubsection*.62	
+x-ens_mp_physique_2025	guide	61	Question 29	12	subsection*.63	
+x-ens_mp_physique_2025	guide	62	Solution	12	subsubsection*.64	
+x-ens_mp_physique_2025	guide	63	Question 30	12	subsection*.65	
+x-ens_mp_physique_2025	guide	64	Solution	12	subsubsection*.66	
+x-ens_mp_physique_2025	guide	65	Question 31	13	subsection*.67	
+x-ens_mp_physique_2025	guide	66	Solution	13	subsubsection*.68	
+x-ens_mp_physique_2025	guide	67	Partie 4 — Une analogie mécanique	13	section*.69	
+x-ens_mp_physique_2025	guide	68	Question 32	13	subsection*.70	
+x-ens_mp_physique_2025	guide	69	Solution	13	subsubsection*.71	
+x-ens_mp_physique_2025	guide	70	Question 33	13	subsection*.72	
+x-ens_mp_physique_2025	guide	71	Solution	13	subsubsection*.73	
+x-ens_mp_physique_2025	guide	72	Question 34	14	subsection*.74	
+x-ens_mp_physique_2025	guide	73	Solution	14	subsubsection*.75	
+x-ens_mp_physique_2025	guide	74	Bilan	15	section*.77	
+ccinp_tsi_informatique_2026	brut	1	Partie I — Des algorithmes pour résoudre le problème des n reines	1	section*.1	
+ccinp_tsi_informatique_2026	brut	2	I.1 — Introduction	1	subsection*.2	
+ccinp_tsi_informatique_2026	brut	3	I.2 — Mise en place d'un affichage	2	subsection*.4	
+ccinp_tsi_informatique_2026	brut	4	I.3 — Tester si une configuration est valide	2	subsection*.5	
+ccinp_tsi_informatique_2026	brut	5	I.4 — Une première approche par recherche aléatoire	4	subsection*.7	
+ccinp_tsi_informatique_2026	brut	6	I.5 — Déterminer toutes les permutations de L = [0, 1, …, n-1]	5	subsection*.8	
+ccinp_tsi_informatique_2026	brut	7	I.6 — Classer les configurations similaires	6	subsection*.10	
+ccinp_tsi_informatique_2026	brut	8	I.7 — Des graphes pour aller plus vite et plus loin	8	subsection*.12	
+ccinp_tsi_informatique_2026	brut	9	Partie II — Base de données d'un serveur de jeu en ligne	9	section*.14	
+ccinp_tsi_informatique_2026	guide	1	Présentation du sujet	1	section*.1	
+ccinp_tsi_informatique_2026	guide	2	Partie I — Des algorithmes pour résoudre le problème des n reines	2	section*.2	
+ccinp_tsi_informatique_2026	guide	3	Question 1	2	subsection*.3	
+ccinp_tsi_informatique_2026	guide	4	Solution	2	subsubsection*.4	
+ccinp_tsi_informatique_2026	guide	5	Question 2	3	subsection*.6	
+ccinp_tsi_informatique_2026	guide	6	Solution	3	subsubsection*.7	
+ccinp_tsi_informatique_2026	guide	7	I.2 — Mise en place d'un affichage	3	section*.8	
+ccinp_tsi_informatique_2026	guide	8	Question 3	4	subsection*.9	
+ccinp_tsi_informatique_2026	guide	9	Solution	4	subsubsection*.10	
+ccinp_tsi_informatique_2026	guide	10	Question 4	4	subsection*.11	
+ccinp_tsi_informatique_2026	guide	11	Solution	4	subsubsection*.12	
+ccinp_tsi_informatique_2026	guide	12	Question 5	5	subsection*.13	
+ccinp_tsi_informatique_2026	guide	13	Solution	5	subsubsection*.14	
+ccinp_tsi_informatique_2026	guide	14	Question 6	5	subsection*.15	
+ccinp_tsi_informatique_2026	guide	15	Solution	5	subsubsection*.16	
+ccinp_tsi_informatique_2026	guide	16	I.3 — Tester si une configuration est valide	6	section*.17	
+ccinp_tsi_informatique_2026	guide	17	Question 7	6	subsection*.18	
+ccinp_tsi_informatique_2026	guide	18	Solution	6	subsubsection*.19	
+ccinp_tsi_informatique_2026	guide	19	Question 8	7	subsection*.21	
+ccinp_tsi_informatique_2026	guide	20	Solution	7	subsubsection*.22	
+ccinp_tsi_informatique_2026	guide	21	Question 9	8	subsection*.23	
+ccinp_tsi_informatique_2026	guide	22	Solution	8	subsubsection*.24	
+ccinp_tsi_informatique_2026	guide	23	Question 10	9	subsection*.25	
+ccinp_tsi_informatique_2026	guide	24	Solution	9	subsubsection*.26	
+ccinp_tsi_informatique_2026	guide	25	Question 11	9	subsection*.27	
+ccinp_tsi_informatique_2026	guide	26	Solution	9	subsubsection*.28	
+ccinp_tsi_informatique_2026	guide	27	I.4 — Une première approche par recherche aléatoire	10	section*.29	
+ccinp_tsi_informatique_2026	guide	28	Question 12	10	subsection*.30	
+ccinp_tsi_informatique_2026	guide	29	Solution	10	subsubsection*.31	
+ccinp_tsi_informatique_2026	guide	30	Question 13	10	subsection*.32	
+ccinp_tsi_informatique_2026	guide	31	Solution	10	subsubsection*.33	
+ccinp_tsi_informatique_2026	guide	32	I.5 — Déterminer toutes les permutations de L = [0, 1, …, n-1]	11	section*.34	
+ccinp_tsi_informatique_2026	guide	33	Question 14	11	subsection*.35	
+ccinp_tsi_informatique_2026	guide	34	Solution	11	subsubsection*.36	
+ccinp_tsi_informatique_2026	guide	35	Question 15	12	subsection*.37	
+ccinp_tsi_informatique_2026	guide	36	Solution	12	subsubsection*.38	
+ccinp_tsi_informatique_2026	guide	37	Question 16	13	subsection*.40	
+ccinp_tsi_informatique_2026	guide	38	Solution	13	subsubsection*.41	
+ccinp_tsi_informatique_2026	guide	39	Question 17	14	subsection*.42	
+ccinp_tsi_informatique_2026	guide	40	Solution	14	subsubsection*.43	
+ccinp_tsi_informatique_2026	guide	41	I.6 — Classer les configurations similaires	14	section*.44	
+ccinp_tsi_informatique_2026	guide	42	Question 18	14	subsection*.45	
+ccinp_tsi_informatique_2026	guide	43	Solution	14	subsubsection*.46	
+ccinp_tsi_informatique_2026	guide	44	Question 19	15	subsection*.48	
+ccinp_tsi_informatique_2026	guide	45	Solution	15	subsubsection*.49	
+ccinp_tsi_informatique_2026	guide	46	Question 20	16	subsection*.50	
+ccinp_tsi_informatique_2026	guide	47	Solution	16	subsubsection*.51	
+ccinp_tsi_informatique_2026	guide	48	Question 21	16	subsection*.52	
+ccinp_tsi_informatique_2026	guide	49	Solution	17	subsubsection*.53	
+ccinp_tsi_informatique_2026	guide	50	I.7 — Des graphes pour aller plus vite et plus loin	18	section*.54	
+ccinp_tsi_informatique_2026	guide	51	Question 22	18	subsection*.55	
+ccinp_tsi_informatique_2026	guide	52	Solution	18	subsubsection*.56	
+ccinp_tsi_informatique_2026	guide	53	Question 23	19	subsection*.58	
+ccinp_tsi_informatique_2026	guide	54	Solution	19	subsubsection*.59	
+ccinp_tsi_informatique_2026	guide	55	Partie II — Base de données d'un serveur de jeu en ligne	19	section*.60	
+ccinp_tsi_informatique_2026	guide	56	Question 24	20	subsection*.61	
+ccinp_tsi_informatique_2026	guide	57	Solution	20	subsubsection*.62	
+ccinp_tsi_informatique_2026	guide	58	Question 25	20	subsection*.63	
+ccinp_tsi_informatique_2026	guide	59	Solution	20	subsubsection*.64	
+ccinp_tsi_informatique_2026	guide	60	Question 26	21	subsection*.66	
+ccinp_tsi_informatique_2026	guide	61	Solution	21	subsubsection*.67	
+ccinp_tsi_informatique_2026	guide	62	Question 27	21	subsection*.68	
+ccinp_tsi_informatique_2026	guide	63	Solution	21	subsubsection*.69	
+ccinp_tsi_informatique_2026	guide	64	Bilan	22	section*.70	
+ens_bcpst_physique_2026	brut	1	I.A — La tension de surface	1	section*.1	
+ens_bcpst_physique_2026	brut	2	Question 1	1	subsection*.2	
+ens_bcpst_physique_2026	brut	3	Question 2	1	subsection*.3	
+ens_bcpst_physique_2026	brut	4	Question 3	1	subsection*.5	
+ens_bcpst_physique_2026	brut	5	Question 4	2	subsection*.6	
+ens_bcpst_physique_2026	brut	6	I.B — L'ascension capillaire	2	section*.7	
+ens_bcpst_physique_2026	brut	7	Question 5	2	subsection*.8	
+ens_bcpst_physique_2026	brut	8	Question 6	2	subsection*.9	
+ens_bcpst_physique_2026	brut	9	Question 7	2	subsection*.10	
+ens_bcpst_physique_2026	brut	10	Question 8	2	subsection*.11	
+ens_bcpst_physique_2026	brut	11	Question 9	2	subsection*.12	
+ens_bcpst_physique_2026	brut	12	Question 10	2	subsection*.13	
+ens_bcpst_physique_2026	brut	13	Question 11	2	subsection*.14	
+ens_bcpst_physique_2026	brut	14	Question 12	3	subsection*.16	
+ens_bcpst_physique_2026	brut	15	I.C — La forme et la vitesse des gouttes de pluie	3	section*.17	
+ens_bcpst_physique_2026	brut	16	Question 13	3	subsection*.18	
+ens_bcpst_physique_2026	brut	17	Question 14	3	subsection*.19	
+ens_bcpst_physique_2026	brut	18	Question 15	3	subsection*.20	
+ens_bcpst_physique_2026	brut	19	Question 16	4	subsection*.21	
+ens_bcpst_physique_2026	brut	20	Question 17	4	subsection*.22	
+ens_bcpst_physique_2026	brut	21	Question 18	4	subsection*.23	
+ens_bcpst_physique_2026	brut	22	Question 19	4	subsection*.24	
+ens_bcpst_physique_2026	brut	23	Question 20	5	subsection*.26	
+ens_bcpst_physique_2026	brut	24	Question 21	5	subsection*.27	
+ens_bcpst_physique_2026	brut	25	II.A — La courbe de saturation	5	section*.28	
+ens_bcpst_physique_2026	brut	26	Question 22	5	subsection*.29	
+ens_bcpst_physique_2026	brut	27	Question 23	5	subsection*.31	
+ens_bcpst_physique_2026	brut	28	Question 24	6	subsection*.32	
+ens_bcpst_physique_2026	brut	29	Question 25	6	subsection*.33	
+ens_bcpst_physique_2026	brut	30	Question 26	6	subsection*.34	
+ens_bcpst_physique_2026	brut	31	Question 27	6	subsection*.35	
+ens_bcpst_physique_2026	brut	32	II.B — L'humidité et sa mesure	6	section*.36	
+ens_bcpst_physique_2026	brut	33	Question 28	6	subsection*.37	
+ens_bcpst_physique_2026	brut	34	Question 29	6	subsection*.38	
+ens_bcpst_physique_2026	brut	35	Question 30	6	subsection*.39	
+ens_bcpst_physique_2026	brut	36	Question 31	7	subsection*.41	
+ens_bcpst_physique_2026	brut	37	Question 32	7	subsection*.42	
+ens_bcpst_physique_2026	brut	38	Question 33	8	subsection*.44	
+ens_bcpst_physique_2026	brut	39	Question 34	8	subsection*.45	
+ens_bcpst_physique_2026	brut	40	Question 35	8	subsection*.46	
+ens_bcpst_physique_2026	brut	41	Question 36	8	subsection*.48	
+ens_bcpst_physique_2026	brut	42	Question 37	8	subsection*.49	
+ens_bcpst_physique_2026	brut	43	Question 38	9	subsection*.51	
+ens_bcpst_physique_2026	brut	44	Question 39	9	subsection*.52	
+ens_bcpst_physique_2026	brut	45	III.A — La chute libre d'un grêlon	10	section*.54	
+ens_bcpst_physique_2026	brut	46	Question 40	10	subsection*.55	
+ens_bcpst_physique_2026	brut	47	Question 41	10	subsection*.56	
+ens_bcpst_physique_2026	brut	48	III.B — La traînée et la vitesse limite	10	section*.57	
+ens_bcpst_physique_2026	brut	49	Question 42	10	subsection*.58	
+ens_bcpst_physique_2026	brut	50	Question 43	10	subsection*.59	
+ens_bcpst_physique_2026	brut	51	Question 44	10	subsection*.60	
+ens_bcpst_physique_2026	brut	52	Question 45	10	subsection*.61	
+ens_bcpst_physique_2026	brut	53	Question 46	11	subsection*.62	
+ens_bcpst_physique_2026	brut	54	III.B.a — Le départ au repos	11	section*.63	
+ens_bcpst_physique_2026	brut	55	Question 47	11	subsection*.64	
+ens_bcpst_physique_2026	brut	56	Question 48	11	subsection*.65	
+ens_bcpst_physique_2026	brut	57	Question 49	11	subsection*.67	
+ens_bcpst_physique_2026	brut	58	III.B.b — Une vitesse initiale oblique	11	section*.68	
+ens_bcpst_physique_2026	brut	59	Question 50	11	subsection*.69	
+ens_bcpst_physique_2026	brut	60	Question 51	12	subsection*.70	
+ens_bcpst_physique_2026	brut	61	Question 52	12	subsection*.72	
+ens_bcpst_physique_2026	brut	62	Question 53	12	subsection*.73	
+ens_bcpst_physique_2026	brut	63	Question 54	12	subsection*.74	
+ens_bcpst_physique_2026	brut	64	Question 55	13	subsection*.75	
+ens_bcpst_physique_2026	brut	65	Question 56	13	subsection*.76	
+ens_bcpst_physique_2026	brut	66	Question 57	13	subsection*.77	
+ens_bcpst_physique_2026	guide	1	Présentation du sujet	1	section*.1	
+ens_bcpst_physique_2026	guide	2	I.A — La tension de surface	1	section*.2	
+ens_bcpst_physique_2026	guide	3	Question 1	1	subsection*.3	
+ens_bcpst_physique_2026	guide	4	Solution	1	subsubsection*.4	
+ens_bcpst_physique_2026	guide	5	Question 2	1	subsection*.5	
+ens_bcpst_physique_2026	guide	6	Solution	1	subsubsection*.6	
+ens_bcpst_physique_2026	guide	7	Question 3	2	subsection*.8	
+ens_bcpst_physique_2026	guide	8	Solution	2	subsubsection*.9	
+ens_bcpst_physique_2026	guide	9	Question 4	2	subsection*.10	
+ens_bcpst_physique_2026	guide	10	Solution	2	subsubsection*.11	
+ens_bcpst_physique_2026	guide	11	I.B — L'ascension capillaire	2	section*.12	
+ens_bcpst_physique_2026	guide	12	Question 5	3	subsection*.13	
+ens_bcpst_physique_2026	guide	13	Solution	3	subsubsection*.14	
+ens_bcpst_physique_2026	guide	14	Question 6	3	subsection*.15	
+ens_bcpst_physique_2026	guide	15	Solution	3	subsubsection*.16	
+ens_bcpst_physique_2026	guide	16	Question 7	3	subsection*.17	
+ens_bcpst_physique_2026	guide	17	Solution	3	subsubsection*.18	
+ens_bcpst_physique_2026	guide	18	Question 8	3	subsection*.19	
+ens_bcpst_physique_2026	guide	19	Solution	3	subsubsection*.20	
+ens_bcpst_physique_2026	guide	20	Question 9	4	subsection*.21	
+ens_bcpst_physique_2026	guide	21	Solution	4	subsubsection*.22	
+ens_bcpst_physique_2026	guide	22	Question 10	4	subsection*.23	
+ens_bcpst_physique_2026	guide	23	Solution	4	subsubsection*.24	
+ens_bcpst_physique_2026	guide	24	Question 11	4	subsection*.25	
+ens_bcpst_physique_2026	guide	25	Solution	4	subsubsection*.26	
+ens_bcpst_physique_2026	guide	26	Question 12	5	subsection*.28	
+ens_bcpst_physique_2026	guide	27	Solution	5	subsubsection*.29	
+ens_bcpst_physique_2026	guide	28	I.C — La forme et la vitesse des gouttes de pluie	5	section*.30	
+ens_bcpst_physique_2026	guide	29	Question 13	5	subsection*.31	
+ens_bcpst_physique_2026	guide	30	Solution	5	subsubsection*.32	
+ens_bcpst_physique_2026	guide	31	Question 14	6	subsection*.33	
+ens_bcpst_physique_2026	guide	32	Solution	6	subsubsection*.34	
+ens_bcpst_physique_2026	guide	33	Question 15	6	subsection*.35	
+ens_bcpst_physique_2026	guide	34	Solution	6	subsubsection*.36	
+ens_bcpst_physique_2026	guide	35	Question 16	6	subsection*.37	
+ens_bcpst_physique_2026	guide	36	Solution	6	subsubsection*.38	
+ens_bcpst_physique_2026	guide	37	Question 17	6	subsection*.39	
+ens_bcpst_physique_2026	guide	38	Solution	6	subsubsection*.40	
+ens_bcpst_physique_2026	guide	39	Question 18	7	subsection*.41	
+ens_bcpst_physique_2026	guide	40	Solution	7	subsubsection*.42	
+ens_bcpst_physique_2026	guide	41	Question 19	7	subsection*.43	
+ens_bcpst_physique_2026	guide	42	Solution	7	subsubsection*.44	
+ens_bcpst_physique_2026	guide	43	Question 20	8	subsection*.46	
+ens_bcpst_physique_2026	guide	44	Solution	8	subsubsection*.47	
+ens_bcpst_physique_2026	guide	45	Question 21	8	subsection*.48	
+ens_bcpst_physique_2026	guide	46	Solution	8	subsubsection*.49	
+ens_bcpst_physique_2026	guide	47	II.A — La courbe de saturation	8	section*.50	
+ens_bcpst_physique_2026	guide	48	Question 22	8	subsection*.51	
+ens_bcpst_physique_2026	guide	49	Solution	8	subsubsection*.52	
+ens_bcpst_physique_2026	guide	50	Question 23	9	subsection*.54	
+ens_bcpst_physique_2026	guide	51	Solution	9	subsubsection*.55	
+ens_bcpst_physique_2026	guide	52	Question 24	9	subsection*.56	
+ens_bcpst_physique_2026	guide	53	Solution	9	subsubsection*.57	
+ens_bcpst_physique_2026	guide	54	Question 25	9	subsection*.58	
+ens_bcpst_physique_2026	guide	55	Solution	10	subsubsection*.59	
+ens_bcpst_physique_2026	guide	56	Question 26	10	subsection*.60	
+ens_bcpst_physique_2026	guide	57	Solution	10	subsubsection*.61	
+ens_bcpst_physique_2026	guide	58	Question 27	10	subsection*.62	
+ens_bcpst_physique_2026	guide	59	Solution	10	subsubsection*.63	
+ens_bcpst_physique_2026	guide	60	II.B — L'humidité et sa mesure	10	section*.64	
+ens_bcpst_physique_2026	guide	61	Question 28	11	subsection*.65	
+ens_bcpst_physique_2026	guide	62	Solution	11	subsubsection*.66	
+ens_bcpst_physique_2026	guide	63	Question 29	11	subsection*.67	
+ens_bcpst_physique_2026	guide	64	Solution	11	subsubsection*.68	
+ens_bcpst_physique_2026	guide	65	Question 30	11	subsection*.69	
+ens_bcpst_physique_2026	guide	66	Solution	11	subsubsection*.70	
+ens_bcpst_physique_2026	guide	67	Question 31	12	subsection*.72	
+ens_bcpst_physique_2026	guide	68	Solution	12	subsubsection*.73	
+ens_bcpst_physique_2026	guide	69	Question 32	12	subsection*.74	
+ens_bcpst_physique_2026	guide	70	Solution	12	subsubsection*.75	
+ens_bcpst_physique_2026	guide	71	Question 33	13	subsection*.77	
+ens_bcpst_physique_2026	guide	72	Solution	13	subsubsection*.78	
+ens_bcpst_physique_2026	guide	73	Question 34	13	subsection*.79	
+ens_bcpst_physique_2026	guide	74	Solution	13	subsubsection*.80	
+ens_bcpst_physique_2026	guide	75	Question 35	14	subsection*.81	
+ens_bcpst_physique_2026	guide	76	Solution	14	subsubsection*.82	
+ens_bcpst_physique_2026	guide	77	Question 36	14	subsection*.84	
+ens_bcpst_physique_2026	guide	78	Solution	14	subsubsection*.85	
+ens_bcpst_physique_2026	guide	79	Question 37	15	subsection*.86	
+ens_bcpst_physique_2026	guide	80	Solution	15	subsubsection*.87	
+ens_bcpst_physique_2026	guide	81	Question 38	15	subsection*.89	
+ens_bcpst_physique_2026	guide	82	Solution	15	subsubsection*.90	
+ens_bcpst_physique_2026	guide	83	Question 39	16	subsection*.91	
+ens_bcpst_physique_2026	guide	84	Solution	16	subsubsection*.92	
+ens_bcpst_physique_2026	guide	85	III.A — La chute libre d'un grêlon	16	section*.94	
+ens_bcpst_physique_2026	guide	86	Question 40	16	subsection*.95	
+ens_bcpst_physique_2026	guide	87	Solution	16	subsubsection*.96	
+ens_bcpst_physique_2026	guide	88	Question 41	17	subsection*.97	
+ens_bcpst_physique_2026	guide	89	Solution	17	subsubsection*.98	
+ens_bcpst_physique_2026	guide	90	III.B — La traînée et la vitesse limite	17	section*.99	
+ens_bcpst_physique_2026	guide	91	Question 42	17	subsection*.100	
+ens_bcpst_physique_2026	guide	92	Solution	17	subsubsection*.101	
+ens_bcpst_physique_2026	guide	93	Question 43	17	subsection*.102	
+ens_bcpst_physique_2026	guide	94	Solution	17	subsubsection*.103	
+ens_bcpst_physique_2026	guide	95	Question 44	18	subsection*.104	
+ens_bcpst_physique_2026	guide	96	Solution	18	subsubsection*.105	
+ens_bcpst_physique_2026	guide	97	Question 45	18	subsection*.106	
+ens_bcpst_physique_2026	guide	98	Solution	18	subsubsection*.107	
+ens_bcpst_physique_2026	guide	99	Question 46	18	subsection*.108	
+ens_bcpst_physique_2026	guide	100	Solution	18	subsubsection*.109	
+ens_bcpst_physique_2026	guide	101	III.B.a — Le départ au repos	18	section*.110	
+ens_bcpst_physique_2026	guide	102	Question 47	18	subsection*.111	
+ens_bcpst_physique_2026	guide	103	Solution	19	subsubsection*.112	
+ens_bcpst_physique_2026	guide	104	Question 48	19	subsection*.113	
+ens_bcpst_physique_2026	guide	105	Solution	19	subsubsection*.114	
+ens_bcpst_physique_2026	guide	106	Question 49	19	subsection*.116	
+ens_bcpst_physique_2026	guide	107	Solution	19	subsubsection*.117	
+ens_bcpst_physique_2026	guide	108	III.B.b — Une vitesse initiale oblique	20	section*.118	
+ens_bcpst_physique_2026	guide	109	Question 50	20	subsection*.119	
+ens_bcpst_physique_2026	guide	110	Solution	20	subsubsection*.120	
+ens_bcpst_physique_2026	guide	111	Question 51	20	subsection*.121	
+ens_bcpst_physique_2026	guide	112	Solution	20	subsubsection*.122	
+ens_bcpst_physique_2026	guide	113	Question 52	21	subsection*.124	
+ens_bcpst_physique_2026	guide	114	Solution	21	subsubsection*.125	
+ens_bcpst_physique_2026	guide	115	Question 53	21	subsection*.126	
+ens_bcpst_physique_2026	guide	116	Solution	21	subsubsection*.127	
+ens_bcpst_physique_2026	guide	117	Question 54	21	subsection*.128	
+ens_bcpst_physique_2026	guide	118	Solution	21	subsubsection*.129	
+ens_bcpst_physique_2026	guide	119	Question 55	22	subsection*.130	
+ens_bcpst_physique_2026	guide	120	Solution	22	subsubsection*.131	
+ens_bcpst_physique_2026	guide	121	Question 56	22	subsection*.132	
+ens_bcpst_physique_2026	guide	122	Solution	22	subsubsection*.133	
+ens_bcpst_physique_2026	guide	123	Question 57	23	subsection*.134	
+ens_bcpst_physique_2026	guide	124	Solution	23	subsubsection*.135	
+ens_bcpst_physique_2026	guide	125	Bilan	23	section*.136	
+ens_bcpst_sciences-de-la-terre_2026	brut	1	Partie 1 · Physiographie et géodynamique de l'océan global	1	section*.1	
+ens_bcpst_sciences-de-la-terre_2026	brut	2	1.1 · Deux domaines d'altitude	1	subsection*.2	
+ens_bcpst_sciences-de-la-terre_2026	brut	3	1.2 · Dater le plancher océanique	1	subsection*.4	
+ens_bcpst_sciences-de-la-terre_2026	brut	4	1.3 · Identifier les reliefs numérotés	2	subsection*.5	
+ens_bcpst_sciences-de-la-terre_2026	brut	5	1.4 · Former du magma sous une dorsale	2	subsection*.6	
+ens_bcpst_sciences-de-la-terre_2026	brut	6	1.5 · Lire les petites oscillations	2	subsection*.7	
+ens_bcpst_sciences-de-la-terre_2026	brut	7	1.6 · Comparer les dorsales 3 et 5	2	subsection*.8	
+ens_bcpst_sciences-de-la-terre_2026	brut	8	Partie 2 · Le son dans l'océan	3	section*.10	
+ens_bcpst_sciences-de-la-terre_2026	brut	9	2.1 · Profils verticaux de pression et de température	3	subsection*.11	
+ens_bcpst_sciences-de-la-terre_2026	brut	10	2.2 · Un minimum de célérité	3	subsection*.13	
+ens_bcpst_sciences-de-la-terre_2026	brut	11	2.3 · Courbure des rais	4	subsection*.14	
+ens_bcpst_sciences-de-la-terre_2026	brut	12	2.4 · Placer un hydrophone	4	subsection*.16	
+ens_bcpst_sciences-de-la-terre_2026	brut	13	2.5 · Deux sources distinctes	4	subsection*.17	
+ens_bcpst_sciences-de-la-terre_2026	brut	14	Partie 3 · Géodésie de la faille de Discovery	4	section*.18	
+ens_bcpst_sciences-de-la-terre_2026	brut	15	3.1 · Distance initiale entre les transpondeurs	4	subsection*.19	
+ens_bcpst_sciences-de-la-terre_2026	brut	16	3.2 · Temps brut et géométrie de la faille	5	subsection*.20	
+ens_bcpst_sciences-de-la-terre_2026	brut	17	3.3 · Effet de la température	5	subsection*.21	
+ens_bcpst_sciences-de-la-terre_2026	brut	18	3.4 · Moyenne sur le trajet	5	subsection*.22	
+ens_bcpst_sciences-de-la-terre_2026	brut	19	3.5 · Projection de la vitesse d'ouverture	5	subsection*.23	
+ens_bcpst_sciences-de-la-terre_2026	brut	20	3.6 · Glissement déduit de la distance corrigée	6	subsection*.25	
+ens_bcpst_sciences-de-la-terre_2026	brut	21	3.7 · Interpréter le déficit	6	subsection*.26	
+ens_bcpst_sciences-de-la-terre_2026	brut	22	Partie 4 · Thermométrie acoustique dans le Pacifique	6	section*.27	
+ens_bcpst_sciences-de-la-terre_2026	brut	23	4.1 · Déplacement nécessaire à célérité constante	6	subsection*.28	
+ens_bcpst_sciences-de-la-terre_2026	brut	24	4.2 · Relier temps et vitesse	6	subsection*.29	
+ens_bcpst_sciences-de-la-terre_2026	brut	25	4.3 · Amplitude de l'échauffement	7	subsection*.30	
+ens_bcpst_sciences-de-la-terre_2026	brut	26	4.4 · Comparer différents hydrophones	7	subsection*.31	
+ens_bcpst_sciences-de-la-terre_2026	brut	27	4.5 · Tomographier l'océan	7	subsection*.33	
+ens_bcpst_sciences-de-la-terre_2026	brut	28	Partie 5 · Le Hunga Tonga–Hunga Ha'apai	8	section*.34	
+ens_bcpst_sciences-de-la-terre_2026	brut	29	5.1 · Placer les échantillons sur le TAS	8	subsection*.35	
+ens_bcpst_sciences-de-la-terre_2026	brut	30	5.2 · Contexte tectonique	8	subsection*.37	
+ens_bcpst_sciences-de-la-terre_2026	brut	31	5.3 · Genèse des magmas d'arc	8	subsection*.38	
+ens_bcpst_sciences-de-la-terre_2026	brut	32	5.4 · Différenciation des liquides	9	subsection*.40	
+ens_bcpst_sciences-de-la-terre_2026	brut	33	5.5 · Pourquoi le signal hydroacoustique a-t-il pu être faible ?	9	subsection*.41	
+ens_bcpst_sciences-de-la-terre_2026	brut	34	Sources	9	section*.42	
+ens_bcpst_sciences-de-la-terre_2026	guide	1	Partie 1 · Physiographie et géodynamique de l'océan global	1	section*.1	
+ens_bcpst_sciences-de-la-terre_2026	guide	2	1.1 · Deux domaines d'altitude	1	subsection*.2	
+ens_bcpst_sciences-de-la-terre_2026	guide	3	1.2 · Dater le plancher océanique	2	subsection*.4	
+ens_bcpst_sciences-de-la-terre_2026	guide	4	1.3 · Identifier les reliefs numérotés	2	subsection*.5	
+ens_bcpst_sciences-de-la-terre_2026	guide	5	1.4 · Former du magma sous une dorsale	3	subsection*.6	
+ens_bcpst_sciences-de-la-terre_2026	guide	6	1.5 · Lire les petites oscillations	3	subsection*.7	
+ens_bcpst_sciences-de-la-terre_2026	guide	7	1.6 · Comparer les dorsales 3 et 5	3	subsection*.8	
+ens_bcpst_sciences-de-la-terre_2026	guide	8	Partie 2 · Le son dans l'océan	4	section*.10	
+ens_bcpst_sciences-de-la-terre_2026	guide	9	2.1 · Profils verticaux de pression et de température	4	subsection*.11	
+ens_bcpst_sciences-de-la-terre_2026	guide	10	2.2 · Un minimum de célérité	5	subsection*.13	
+ens_bcpst_sciences-de-la-terre_2026	guide	11	2.3 · Courbure des rais	5	subsection*.14	
+ens_bcpst_sciences-de-la-terre_2026	guide	12	2.4 · Placer un hydrophone	6	subsection*.16	
+ens_bcpst_sciences-de-la-terre_2026	guide	13	2.5 · Deux sources distinctes	6	subsection*.17	
+ens_bcpst_sciences-de-la-terre_2026	guide	14	Partie 3 · Géodésie de la faille de Discovery	7	section*.18	
+ens_bcpst_sciences-de-la-terre_2026	guide	15	3.1 · Distance initiale entre les transpondeurs	7	subsection*.19	
+ens_bcpst_sciences-de-la-terre_2026	guide	16	3.2 · Temps brut et géométrie de la faille	7	subsection*.20	
+ens_bcpst_sciences-de-la-terre_2026	guide	17	3.3 · Effet de la température	7	subsection*.21	
+ens_bcpst_sciences-de-la-terre_2026	guide	18	3.4 · Moyenne sur le trajet	8	subsection*.22	
+ens_bcpst_sciences-de-la-terre_2026	guide	19	3.5 · Projection de la vitesse d'ouverture	8	subsection*.23	
+ens_bcpst_sciences-de-la-terre_2026	guide	20	3.6 · Glissement déduit de la distance corrigée	9	subsection*.25	
+ens_bcpst_sciences-de-la-terre_2026	guide	21	3.7 · Interpréter le déficit	9	subsection*.26	
+ens_bcpst_sciences-de-la-terre_2026	guide	22	Partie 4 · Thermométrie acoustique dans le Pacifique	9	section*.27	
+ens_bcpst_sciences-de-la-terre_2026	guide	23	4.1 · Déplacement nécessaire à célérité constante	9	subsection*.28	
+ens_bcpst_sciences-de-la-terre_2026	guide	24	4.2 · Relier temps et vitesse	10	subsection*.29	
+ens_bcpst_sciences-de-la-terre_2026	guide	25	4.3 · Amplitude de l'échauffement	10	subsection*.30	
+ens_bcpst_sciences-de-la-terre_2026	guide	26	4.4 · Comparer différents hydrophones	10	subsection*.31	
+ens_bcpst_sciences-de-la-terre_2026	guide	27	4.5 · Tomographier l'océan	11	subsection*.33	
+ens_bcpst_sciences-de-la-terre_2026	guide	28	Partie 5 · Le Hunga Tonga–Hunga Ha'apai	11	section*.34	
+ens_bcpst_sciences-de-la-terre_2026	guide	29	5.1 · Placer les échantillons sur le TAS	11	subsection*.35	
+ens_bcpst_sciences-de-la-terre_2026	guide	30	5.2 · Contexte tectonique	12	subsection*.37	
+ens_bcpst_sciences-de-la-terre_2026	guide	31	5.3 · Genèse des magmas d'arc	12	subsection*.38	
+ens_bcpst_sciences-de-la-terre_2026	guide	32	5.4 · Différenciation des liquides	13	subsection*.40	
+ens_bcpst_sciences-de-la-terre_2026	guide	33	5.5 · Pourquoi le signal hydroacoustique a-t-il pu être faible ?	13	subsection*.41	
+ens_bcpst_sciences-de-la-terre_2026	guide	34	Sources	14	section*.42	

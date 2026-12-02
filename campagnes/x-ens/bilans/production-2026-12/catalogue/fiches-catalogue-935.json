@@ -1,0 +1,21 @@
+{
+  "révision des corrigés": "276140415eeabce71b16ce26544ba80d3cb7b188",
+  "liens attendus": 2,
+  "vérification": [
+    {
+      "url": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-16-juin_2023?doc=sujet",
+      "lien source attendu": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujets_mathematiques_oral_16_juin.pdf",
+      "captures": 1,
+      "SHA-256 page": "233e7574dea0cf66232162c56c01149fb9db086327ec7b8e5077a167d7cb892d",
+      "date": "2026-12-02T15:54:49+00:00"
+    },
+    {
+      "url": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-16-juin_2023?doc=rapport",
+      "lien source attendu": "https://www.ens.psl.eu/sites/default/files/2023_bl_rapport_oral_mathematiques.pdf",
+      "captures": 1,
+      "SHA-256 page": "5bde7eb8e8027c19474997f481f826f770c99059cf6ac6355fb7fb8cf0d0f87d",
+      "date": "2026-12-02T15:54:50+00:00"
+    }
+  ],
+  "conforme": true
+}

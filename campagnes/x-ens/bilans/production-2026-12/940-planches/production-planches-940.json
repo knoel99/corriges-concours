@@ -1,0 +1,52 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "159a010ee9071edcca25e5967e3466a09c797038",
+  "sources_attendues": {
+    "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-1_2023": {
+      "brut.md": "c99dcb78480f0b06530fa0ac20ae733698063c79cd5aad7f4f5533b4744cf71e",
+      "guide.md": "3e2db7a72a78a612599b8d01972d1698500b6c2c8f556ab1ea75080642768ee9",
+      "meta.json": "85df8136135fec514627cf8e5e756972437f2f88bb7b734f3c72c9c025bfe763",
+      "figures/ecarts-des-coefficients.svg": "7ba13eb08b896c4cc3e6cb97ac4b58c0182866d6c59585fcd6fe4631a2829ec7"
+    },
+    "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023": {
+      "brut.md": "440bdc1872060aa7cb7349ea4ebcdc42da7671ef5379de24370b3a4f9e3e4037",
+      "guide.md": "e34fb89257d680863b52b648004543cc4e0828def85ebe5aff0549d8d1d7e9fe",
+      "meta.json": "109f25dd40af412314f59cd47c7741817e4a2ac48d4cb65069dbea82555744bf",
+      "figures/demi-plan-et-disque.svg": "c75e4e8aabc6fc08eed58249f782d1813a7af0c2d33364142500a5ed42db93b5"
+    },
+    "bel_bl_mathematiques-oral-tronc-commun-26-juin-planche-1_2023": {
+      "brut.md": "5875118498b5e316f3bd209f3680909d48bddd252de46085a284e881c3d1f754",
+      "guide.md": "5042c71cfff24f3b9f2312aebb8cda53bc2ab5e58886b67f22d557efc6ab7ae1",
+      "meta.json": "013c52993549bd0447760da374c1cae27b7e42798df1c223cc2caca13f93c882",
+      "figures/polynome-cubique.svg": "ab940cdcfd19c1452c66a561f0e4e6f79c5148cbe15a83a94745293b247b4694"
+    },
+    "bel_bl_mathematiques-oral-tronc-commun-26-juin-planche-2_2023": {
+      "brut.md": "22a26f477fa1a534d4ad312897b09d5f8e90444d6ab10f0787b0238fc0d55f2b",
+      "guide.md": "46fabfdd2374945219f47ec4e58c9e2829948f81abc1ccb22d4a7f1ca6e923d2",
+      "meta.json": "b7393442b15b6f0ecab8f6b66e505352e300c6a1d96e8c6d1fcde1c8ea997833",
+      "figures/triangle-des-strategies.svg": "22f04a60b479b2626b0b32de7dfb7a0254848ca8149a1f81eb317a71f81e6fe8"
+    }
+  },
+  "sortie_UTC": "2026-12-02T16:01:17+00:00",
+  "premier_GET_UTC": "2026-12-02T15:53:05+00:00",
+  "dernier_GET_UTC": "2026-12-02T15:56:18+00:00",
+  "routes": 44,
+  "conformes": 44,
+  "anomalies": [],
+  "journal": "production-planches-940.jsonl",
+  "SHA-256 journal": "d4bf8222de9b65cb8f111463dddb0fadda7e171465492fa76cf7cd8bb7238236",
+  "reçus vérifiés": [
+    {
+      "reçu": "/workspace/scratch/lecteurs-post-mep/production-940-15.json",
+      "SHA-256 reçu": "6c6da3e25d47b2406eda54082776c2b322cb35308b0a542444ef9a45cb4357b2",
+      "journal": "/workspace/scratch/lecteurs-post-mep/production-940-15.jsonl",
+      "SHA-256 journal": "db08d426111d6e8285be698b7e02bfa0c7da742198076df57540312a0987a85f"
+    },
+    {
+      "reçu": "/workspace/scratch/lecteurs-post-mep/production-940-26.json",
+      "SHA-256 reçu": "06afa037542048405b4107f213ed2f70843e522b8153bf08f787f2bfe16d5bc4",
+      "journal": "/workspace/scratch/lecteurs-post-mep/production-940-26.jsonl",
+      "SHA-256 journal": "579523441b4cec3edbbd281999d244273dfef94e6d6c4260c9e88e43517c8f3a"
+    }
+  ]
+}

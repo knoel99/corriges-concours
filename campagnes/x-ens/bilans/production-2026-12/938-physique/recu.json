@@ -1,0 +1,19 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "7cf9ee6d04c367d96cd477b904b5ac9ee5b73714",
+  "sources_attendues": {
+    "agro-veto_bcpst_physique_2026": {
+      "brut.md": "10ad9c1bea58ad3e14b7460f3ab551e1a3d19192ca0077f117f3bf6c3b47f7ae",
+      "guide.md": "2f7c86e63942e512a095b48a42c0f9d8bdca49fa55d8df2d622812fc784363ae",
+      "meta.json": "9d713c299e5d0f6b27cc6af2b27e1d493a43a095c761aa7ea1bcf54d0d622e76",
+      "figures/q18-allure-temperature.svg": "08517f6ace64f0719a7301cf320fad7fe3716d7d5b4fc0934fc01b7ff053f44f",
+      "figures/q33-trajectoire-flanc.svg": "031b30d9c09b020ce4ba6242d773c7a1187a4d97a069466ca55de2d6b8c076a3"
+    }
+  },
+  "sortie_UTC": "2026-12-02T15:06:47+00:00",
+  "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+  "routes": 12,
+  "conformes": 12,
+  "anomalies": [],
+  "journal": "recu.jsonl"
+}

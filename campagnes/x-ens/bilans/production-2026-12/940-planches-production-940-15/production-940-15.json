@@ -1,0 +1,108 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "159a010ee9071edcca25e5967e3466a09c797038",
+  "sources_attendues": {
+    "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-1_2023": {
+      "brut.md": "c99dcb78480f0b06530fa0ac20ae733698063c79cd5aad7f4f5533b4744cf71e",
+      "guide.md": "3e2db7a72a78a612599b8d01972d1698500b6c2c8f556ab1ea75080642768ee9",
+      "meta.json": "85df8136135fec514627cf8e5e756972437f2f88bb7b734f3c72c9c025bfe763",
+      "figures/ecarts-des-coefficients.svg": "7ba13eb08b896c4cc3e6cb97ac4b58c0182866d6c59585fcd6fe4631a2829ec7"
+    },
+    "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023": {
+      "brut.md": "440bdc1872060aa7cb7349ea4ebcdc42da7671ef5379de24370b3a4f9e3e4037",
+      "guide.md": "e34fb89257d680863b52b648004543cc4e0828def85ebe5aff0549d8d1d7e9fe",
+      "meta.json": "109f25dd40af412314f59cd47c7741817e4a2ac48d4cb65069dbea82555744bf",
+      "figures/demi-plan-et-disque.svg": "c75e4e8aabc6fc08eed58249f782d1813a7af0c2d33364142500a5ed42db93b5"
+    }
+  },
+  "sortie_UTC": "2026-12-02T15:56:19+00:00",
+  "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+  "routes": 22,
+  "conformes": 22,
+  "anomalies": [],
+  "journal": "production-940-15.jsonl",
+  "profil PDF": 2,
+  "origine du champ meta version_gabarit_pdf": "opt-in de diffusion #940 ; tous les autres champs, Markdown et SVG identiques à l’atelier",
+  "revue": 940,
+  "revue CI": "6e83a5a2892d24cffccf8ff19913e221078b1042",
+  "artefact": "/workspace/scratch/lecteurs-post-mep/pdf-ci-940/artefact.json",
+  "PDF": [
+    {
+      "slug": "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-1_2023",
+      "édition": "brut",
+      "pages": 2,
+      "signets sur titre": 11,
+      "figures": [
+        {
+          "page": 2,
+          "fichier": "figures/ecarts-des-coefficients.svg",
+          "pixels du formulaire isolé": "e57e9e55e17271a4e5e51f44af2fcb6f4a55fc2ed6ddec15d99dd92cf3139b6a",
+          "empreinte du flux vectoriel": "862fce8dcbe1bc9bb29ee8f39269f11a4a612f77e2481eab8d2dc36debb40dff",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "PDF CI": "b5adc30e1473274eaf6fe932824e547292da84da0bcac7e07f616d3d2463ae5c",
+      "PDF public": "0fde4e4cc08eab93cea6390552f4be858629b97ae8f5cbf0edd4b8f6dd54a28a",
+      "PDF atelier": "e502d3f4fc021de9dfab581e79e3904eff253c830c8b2cbb9b1d3a7ffa9b0a59"
+    },
+    {
+      "slug": "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-1_2023",
+      "édition": "guide",
+      "pages": 4,
+      "signets sur titre": 22,
+      "figures": [
+        {
+          "page": 4,
+          "fichier": "figures/ecarts-des-coefficients.svg",
+          "pixels du formulaire isolé": "e57e9e55e17271a4e5e51f44af2fcb6f4a55fc2ed6ddec15d99dd92cf3139b6a",
+          "empreinte du flux vectoriel": "862fce8dcbe1bc9bb29ee8f39269f11a4a612f77e2481eab8d2dc36debb40dff",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "PDF CI": "898d6879188e8f333194daa6c2663657e750ff1e293ad2fed81adaa7d4bf5dbe",
+      "PDF public": "7a3539dbc4e08ad6b4ea09bf970110792df079220cb8cc5fd197c5504c8f4564",
+      "PDF atelier": "d28459f415d80a54654cadeee50bea663dca0ebe080670c179fb4b6475b730a6"
+    },
+    {
+      "slug": "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023",
+      "édition": "brut",
+      "pages": 2,
+      "signets sur titre": 11,
+      "figures": [
+        {
+          "page": 2,
+          "fichier": "figures/demi-plan-et-disque.svg",
+          "pixels du formulaire isolé": "a71c9d48a2138e34980cfc9e952d4c5a8501d0025478270e739b975dd8dab79f",
+          "empreinte du flux vectoriel": "8a46c7c66201dff57a5ac6849e8fe458a7c6836715cd69242598479233fa011b",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "PDF CI": "3a20ea7c6f1b6bf9020758c9342d39d2114634e17b5a817ba4d6207041a376c8",
+      "PDF public": "766553539adbce31d2e4709fddab6061c35993ae5abbe940609225d091b64cc0",
+      "PDF atelier": "2c74c34f7208d60bbe6f06178f22e75c6d0a6a63dd77feb94b8e2104ac54a6ad"
+    },
+    {
+      "slug": "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023",
+      "édition": "guide",
+      "pages": 4,
+      "signets sur titre": 22,
+      "figures": [
+        {
+          "page": 3,
+          "fichier": "figures/demi-plan-et-disque.svg",
+          "pixels du formulaire isolé": "a71c9d48a2138e34980cfc9e952d4c5a8501d0025478270e739b975dd8dab79f",
+          "empreinte du flux vectoriel": "8a46c7c66201dff57a5ac6849e8fe458a7c6836715cd69242598479233fa011b",
+          "identique au SVG converti, flux": true,
+          "identique au SVG converti, pixels": false
+        }
+      ],
+      "PDF CI": "b81b4a469cf9b0b33d15a22f325885299022f3be62464212d5971be3d6c146b1",
+      "PDF public": "9c9181c04d23d5078992ac8b14b893ee9c90087d3949c1a3db88bd7e93bb6416",
+      "PDF atelier": "640b798ea0c200f4f45745fe801031528f34b5190e8bd236cd3f6944feb1a98b"
+    }
+  ],
+  "passage": "/workspace/scratch/production-940-15/passage-2/recu.json"
+}
