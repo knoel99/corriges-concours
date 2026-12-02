@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="250" viewBox="0 0 460 250" role="img" aria-labelledby="titre explication">
+<title id="titre">Enveloppe des graphes de fonctions de pente bornée</title>
+<desc id="explication">Les quatre segments joignant les points de coordonnées moins un zéro, zéro un, un zéro et zéro moins un bornent le graphe de toute fonction admissible. La courbe intérieure donne un exemple régulier.</desc>
+<rect width="460" height="250" fill="white"/>
+<path d="M66 125 L224 31 L382 125 L224 219 Z" fill="#d9e9ee" stroke="#264955" stroke-width="2"/>
+<path d="M37 125 H414 M224 231 V12" fill="none" stroke="#41545a" stroke-width="1.25"/>
+<path d="M66 125 Q224 31 382 125" fill="none" stroke="#9d4f1d" stroke-width="3"/>
+<g fill="#183641" font-family="DejaVu Sans,sans-serif" font-size="15">
+<text x="51" y="146">−1</text><text x="381" y="146">1</text><text x="205" y="145">0</text>
+<text x="230" y="30">1</text><text x="230" y="219">−1</text><text x="420" y="131">x</text>
+<text x="297" y="60">1 − |x|</text><text x="292" y="198">−1 + |x|</text>
+</g></svg>
