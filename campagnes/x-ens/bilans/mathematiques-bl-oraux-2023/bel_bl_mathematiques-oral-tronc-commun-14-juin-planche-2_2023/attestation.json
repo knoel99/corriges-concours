@@ -1,0 +1,87 @@
+{
+  "date_UTC": "2026-12-02T14:53:09+00:00",
+  "sujet": "bel_bl_mathematiques-oral-tronc-commun-14-juin-planche-2_2023",
+  "phase": "Rédaction originale des deux éditions",
+  "session": "theme2017",
+  "modèle": "gpt-6.2-astra",
+  "effort": "ultra",
+  "vitesse": null,
+  "couverture": 9,
+  "rapport_page_PDF": 5,
+  "source_APML": {
+    "slug": "bel_bl_mathematiques-oral-tronc-commun-14-juin-planche-2_2023",
+    "jour de juin": "14",
+    "planche": "2",
+    "titre physique": "Planche 2 du 14/6/23",
+    "URL officielle": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_14_juin_maths_2.pdf",
+    "capture de l’original": "https://web.archive.org/web/20241106092443id_/https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_14_juin_maths_2.pdf",
+    "empreinte CDX SHA-1 en base32": "RDQXKGST5S7NWPMBXP5VZ2VPK57FSFBA",
+    "SHA-256 original": "62ad6e484d232db57d3481382fcaab60d30bfdf784ce501baea77157174b63ac",
+    "page du recueil APML": "2",
+    "SHA-256 pixels du recueil à 72 ppp en gris": "c7b34e2354c4fb1ff686abfb93477bd0a010964786dabb11b94e9700f743425c"
+  },
+  "énoncé_et_recueil_pixels_égaux": true,
+  "statut_fiche_avant_publication": {
+    "URL": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-14-juin-planche-2_2023",
+    "HTTP": 404,
+    "heure_UTC": "2026-12-02T14:52:12.481787+00:00",
+    "lien_sujet_officiel_dans_html": false,
+    "lien_rapport_officiel_dans_html": false
+  },
+  "catalogue": {
+    "slug": "bel_bl_mathematiques-oral-tronc-commun-14-juin-planche-2_2023",
+    "sujet": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_14_juin_maths_2.pdf",
+    "rapport": "https://www.ens.psl.eu/sites/default/files/2023_bl_rapport_oral_mathematiques.pdf",
+    "base": "1c943529f37ecca375ef0e344f775a8aa71a0fa9",
+    "occurrences": 1
+  },
+  "contrôle_des_lecteurs": {
+    "site": "http://127.0.0.1:39030",
+    "revision_declaree": "1c943529f37ecca375ef0e344f775a8aa71a0fa9",
+    "sources_attendues": {
+      "bel_bl_mathematiques-oral-tronc-commun-14-juin-planche-2_2023": {
+        "brut.md": "fd2df3c47ec18e8cfaa32245ed43d718680746c98390f1ee93cdeb0fe1b63f46",
+        "guide.md": "638a965a05d3811d3eab54f02029652905fd66a84729041666a23f762f4adbfc",
+        "meta.json": "dcb91918fdb147f8fcd3904039b7681c4ef8452bf6bb0e3de172baae9b867d0d",
+        "figures/courbes-et-croisements.svg": "f6afdabae8d613d0987ea5198df03b089e121739f73c67ae258990e7b0482f7f"
+      }
+    },
+    "sortie_UTC": "2026-12-02T14:52:29+00:00",
+    "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+    "routes": 11,
+    "conformes": 11,
+    "anomalies": [],
+    "journal": "recu.jsonl"
+  },
+  "PDF": [
+    {
+      "édition": "brut",
+      "pages": "2",
+      "signets contrôlés au titre": "11",
+      "questions": "9",
+      "page de la figure": "2",
+      "SHA-256 PDF": "b062661f0693f01ad1de8ed83052ac78371a2a955be64229ee65b55f9d503888",
+      "SHA-256 Markdown": "fd2df3c47ec18e8cfaa32245ed43d718680746c98390f1ee93cdeb0fe1b63f46",
+      "dessins_vectoriels_sur_page_figure": 52,
+      "coordonnées_marqueurs_et_tracés_contrôlées": true,
+      "tracés_de_courbes_retrouvés_depuis_le_SVG": 8
+    },
+    {
+      "édition": "guide",
+      "pages": "4",
+      "signets contrôlés au titre": "22",
+      "questions": "9",
+      "page de la figure": "4",
+      "SHA-256 PDF": "f6da4426df72a7b46c126bb9aa3e9bbb13ce6fa75c1ee8ae63ba81e237019b6b",
+      "SHA-256 Markdown": "638a965a05d3811d3eab54f02029652905fd66a84729041666a23f762f4adbfc",
+      "dessins_vectoriels_sur_page_figure": 42,
+      "coordonnées_marqueurs_et_tracés_contrôlées": true,
+      "tracés_de_courbes_retrouvés_depuis_le_SVG": 8
+    }
+  ],
+  "limites_et_précisions": "Le lien courant du sujet est documenté via sa capture de l’original ENS. La page 2 du recueil APML a les mêmes pixels que le feuillet. Les deux exercices et le tracé de la question 2.6 sont traités.",
+  "base_du_patch": "9343bb3911d28f1401ea20535b328b66b165b17b",
+  "git_apply_check_W": "23da91fa9546329139d212cbcb573c7c310745fc",
+  "sha256_patch": "89bea99b6c30089112f1e5f6996a5bce39faa393f500c097150c5b8be011d563",
+  "sha256_patch_catalogue": "88df8292b52b8540d3bccd70f0af443c2529eb347df3f3e785011499b133da41"
+}
