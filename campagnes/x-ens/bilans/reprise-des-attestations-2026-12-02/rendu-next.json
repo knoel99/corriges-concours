@@ -1,10 +1,10 @@
 {
   "révision ancienne": "1bde73c86c251ad5e22115744b1a40c34258a925",
-  "révision candidate": "1061b9c1576b225c20f97a453d3d20c2d2dea2c2",
+  "révision candidate": "61d85b5e07a81974c18b90ce62827008075fff22",
   "révision du site": "21256ec89b34b1b92e6fa2088a5cbabd10cb9bec",
-  "fiches": 13,
-  "lecteurs HTML conformes": 50,
+  "fiches": 16,
+  "lecteurs HTML conformes": 62,
   "anomalies": [],
-  "SHA-256 bandeaux-next.tsv": "e4ee234b31f3fd1ff2dfb5384ad8d0bae03475c3c9928cf92f6295a36013a230",
-  "UTC": "2026-12-02T11:02:42+00:00"
+  "SHA-256 bandeaux-next.tsv": "ec7f578275f29e97be780138d73eb198feabd1846febe1e58c4889a898c87411",
+  "UTC": "2026-12-02T11:29:51+00:00"
 }
