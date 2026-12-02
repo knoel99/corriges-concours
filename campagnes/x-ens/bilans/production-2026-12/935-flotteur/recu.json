@@ -1,0 +1,23 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "276140415eeabce71b16ce26544ba80d3cb7b188",
+  "sources_attendues": {
+    "ccinp_tsi_modelisation_2026": {
+      "brut.md": "d702b77ae9e3ff6afe1a53e4422241456738cd7c30e28bf90d877a49ae4600d5",
+      "guide.md": "e2ef69431f1ba41d2318aff7f365a1ceee6cbe2ae637b14f459f61423e910adc",
+      "meta.json": "87785d438e36b0a9fa031273e028035d65b54ac45a8ba030aa381dd1c5518b77",
+      "figures/q31-graphe-f-demi-periode.svg": "536711b2c9f10bfc30dc42ebc45d9054f8855e87ba7bcf6d8f693cdff145f048",
+      "figures/q32-graphe-f-periode-complete.svg": "9dc534b470e0bf1d8c5b30e044e22dbbc0c4024e1516a73e5827b2486d823c48",
+      "figures/q33-configurations-extremes.svg": "c05f353a60b091d04708cdf2edc0edd55335afd60637b562281e12178455b513",
+      "figures/q40-amplitude-bornee-resonance.svg": "a0521053d0d4638993f26e9a96c238e42fc96efeb9f6ef99b054892ddeae81ff",
+      "figures/q52-bande-instabilite.svg": "d0a55a4a8a832befea30c8a414ee72e51fe7584fa02150830c4419eb0b632304",
+      "figures/q8-flotteur-gite-bras-redressement.svg": "72db2fb6215e7cf3fa9f092bb5243e17d3c273717e67a11785a391637e1df33a"
+    }
+  },
+  "sortie_UTC": "2026-12-02T15:54:39+00:00",
+  "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+  "routes": 16,
+  "conformes": 16,
+  "anomalies": [],
+  "journal": "recu.jsonl"
+}

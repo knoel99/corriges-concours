@@ -1,0 +1,32 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "276140415eeabce71b16ce26544ba80d3cb7b188",
+  "sources_attendues": {
+    "bel_bl_mathematiques-oral-tronc-commun-16-juin_2023": {
+      "brut.md": "844f157efd4c219c9f8ba256e4e3c6a64ed7bd1a337391e1f633b5a17b3da66d",
+      "guide.md": "a9fe277ebdfb1fbc11d7a712f2f4102cdc8eede53d73fb1e9de144ecf2f8b108",
+      "meta.json": "5098809917ef418e96f800abbc4f2948f75383659046db22a83fc908d51cc3dc",
+      "figures/patron-boite.svg": "3ff692835d069b5f0e2bf92105c4444de2f45c5a75578fd376406ff06c1cd28b"
+    }
+  },
+  "sortie_UTC": "2026-12-02T15:54:49+00:00",
+  "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+  "routes": 11,
+  "conformes": 11,
+  "anomalies": [],
+  "journal": "production-planches-935.jsonl",
+  "artefact CI": {
+    "pr": "935",
+    "run_id": "46909965547",
+    "artifact_id": "15620127002",
+    "archive": "/workspace/attachments/c8ece370-6122-4d51-9bdb-432bc7f21ca4/references-CI-935.zip",
+    "sha256": "e966afafa126a3bf8a87ea52a507c4d8abf6ced8d57068dcc8768f5973d48876",
+    "pdfs": {
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-16-juin_2023/brut.pdf": "35c81a3863d0bd815061789b663f94d1afa9d3776b43f5c76039a432594985ce",
+      "2023/bel/bel_bl_mathematiques-oral-tronc-commun-16-juin_2023/guide.pdf": "ae0aac7203a3aa72bce028b5949d3eca75aa661a5ec5cd90a8fd378287a28d77",
+      "2026/ccinp/ccinp_tsi_modelisation_2026/brut.pdf": "c99f3cfe1cabec548797f9d007da4d316c568ea43170e76939aeeec9f1c9122d",
+      "2026/ccinp/ccinp_tsi_modelisation_2026/guide.pdf": "97f1c9578f503f17932d9c6969f1ab0350f689cb8ae4947b1469e7b992a32000"
+    }
+  },
+  "provenance TeX": "/workspace/scratch/lecteurs-post-mep/tex-ci-935/recu.json"
+}

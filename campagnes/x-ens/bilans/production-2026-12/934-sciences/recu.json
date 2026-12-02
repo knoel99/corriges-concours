@@ -1,0 +1,60 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "95abf61e61295542c16b6bd7308c8c9e6e02a749",
+  "sources_attendues": {
+    "ccinp_tsi_informatique_2026": {
+      "brut.md": "b758a9ebabec45c5553fb46460d49dc68badb8a742b201fa0623fb1f3ec6fe2f",
+      "guide.md": "56e05c934a53b62f910c948a712c0f64c00d209d93cb65669e5ac6929cdb276a",
+      "meta.json": "623c0dd5c2540e181a738759ca6e487ae5fb4a2a0f590b54a11aa1381db3d759",
+      "figures/partie2-schema-relationnel.svg": "bd7fcf44855c41f8e715b66c177a2c44e0484484588b3438ed00fc9053f6cd34",
+      "figures/q1-configuration-perdante.svg": "d8c08ddcfcabe059343e109967c8c5326b362b313ce26c5d2c2a8c76f002c220",
+      "figures/q15-insertion-permutations.svg": "5075f426ec303e897efd444bdff7bf6f9d163e987fdaee60b790b0020db003c7",
+      "figures/q18-symetrie-rotation.svg": "dfe934fd37315e4f8da6ba89e479ec9540c5922d4291ca04d27224d189b23178",
+      "figures/q22-retour-sur-trace.svg": "256822b80f1461f3f9a79f0db625eab668aef7c40cc79a1507c861e358b1bb7d",
+      "figures/q7-diagonales-invariants.svg": "28fc77b73d2f1d930c718c364fb6ca6920ba17dce5e8e3a6f02659d8e1d8fcbb"
+    },
+    "ens_bcpst_physique_2026": {
+      "brut.md": "3df804db0b6a1b0da32eab78c286caec77af158902ba518b388bf8e3817e01ba",
+      "guide.md": "da7d246a3f1b1ef979b60f4ef1768bc546e3a421f4fdbdababc72bae666ae7f3",
+      "meta.json": "7c044db80610578fb511fffa6c5882639266bfc3d8c7a1e2905b735f522ea69d",
+      "figures/q02-film-deux-faces.svg": "c14177d94d661e19c150f87d751ee204719e1297eccdd3d7772f9fe13c782890",
+      "figures/q11-colonne-jurin.svg": "1f0263bc38abe468e767065dc7fa42753b356357f7924de0ba7510ac1e47c375",
+      "figures/q19-morphologie-gouttes.svg": "f023ac9ed2f7d26243ef41e9d4eef571c3395657b290ad99bd14aa212f59225b",
+      "figures/q22-diagramme-eau.svg": "fe15aed94c9a7b03170d00f016dd08faa7ce26ee78c9ba0b88c48370913236b3",
+      "figures/q30-rosee.svg": "473969c25e1997d9c52d2216d377bd4aa01c5de14095fb3bee8e8fef17254cb0",
+      "figures/q32-elongation-cheveu.svg": "a740ffec4de1f1f525cc939d1c2eb83c2034d59002d2862805ae727287f0e3ea",
+      "figures/q35-circuit-rc.svg": "20d99459fc7cb8e2079a0dadee23d5087942be568d70fe8a4e70f70a2d7c078b",
+      "figures/q37-echantillonnage.svg": "9abaeed7eda20c98913c1d75af0553fb1f402e2d02bb05caa1b10caef3be7eae",
+      "figures/q39-charge-decharge.svg": "0111137cbf19216cbe43533651740e91ae6dcbcd7ad85b080bb98eb2aae24582",
+      "figures/q48-vitesse-grelon.svg": "b43d076eb09c8120dc46ceddcc7848a7d1c32f6084913921c0474f557af7f8c7",
+      "figures/q51-pas-euler.svg": "61d1f36f98d1c116fdeddcb1e1db14fe7e00084ee16fe8764a499627371807a9"
+    },
+    "ens_bcpst_sciences-de-la-terre_2026": {
+      "brut.md": "a6d3cf51483750e2448660ba0cab0e76e3e46b113bd792f0f135893e67c3e857",
+      "guide.md": "a1bab085d72b388089302b0b477ca7593c17b1e50a2658aaf62d1748f1b16cb2",
+      "meta.json": "ce32bfca5d65c636c5de77adfb3a3ced285150acd1486309828a11faa5bfe16c",
+      "figures/coupe-de-subduction.svg": "edfbdf037479cfe7ae7b955c89daa4117ed213d900f10a767c4ea2436f849563",
+      "figures/domaines-isostatiques.svg": "38c3e56f466e08acf63836d509bfc20fb4514fbda72ae9a0d8c1d653d6e3dbff",
+      "figures/echantillons-tas.svg": "acf537bde01895ed17bba6b2500e5f0d8563019880b14a59b674bb56ecb70917",
+      "figures/largeur-des-isochrones.svg": "c5decc09ea67c233d9f7eec66a2e4cca0d9ae0ca4f45c2c85de696d08a512116",
+      "figures/profils-pression-temperature-celerite.svg": "8aca3c3253f4a5f1e3026d4f2305388d4c875f8ae88aa213fbb786fe0f556ad2",
+      "figures/projection-discovery.svg": "fd05bcd7e0e77df6e13812beabfe98593c5154a14189e8cde318caebd79c630b",
+      "figures/rais-du-canal.svg": "842a4706ef36d9a6daa698ae64632f02f7a08f590ff3926a87e50d03b1fef0d3",
+      "figures/trajets-thermometrie.svg": "b134afdec768aecf132e4454b8452f8869dcbb5f0e233f39598d8834ddbd8bc3"
+    },
+    "x-ens_mp_physique_2025": {
+      "brut.md": "499b3a3037cbae7de3c258e1da27f65b90cabef9a4445a3fcb6696ca1f75284c",
+      "guide.md": "bbc570abf7a972d0bdfd131ec3b422faefc0999acf442065bd8888c141ea186b",
+      "meta.json": "8274834205c0a7cb28eb3e7b3bfeb30ea848cc501667de679f3211efa21b16b2",
+      "figures/q20-temperature.svg": "644f193ae8656a6439c4292793ee80fd62444af71c7bffd537ab0f8a4e73f753",
+      "figures/q34-stabilite.svg": "4a0409f73084e2ec706de9486de830d7dc56c10b24dbf54bb32993f710acd77b",
+      "figures/q7-rappel.svg": "32ed780fb2565ba7f19e31536a363fc3ff6f1137db8bc2301892d0ab710072ce"
+    }
+  },
+  "sortie_UTC": "2026-12-02T15:48:06+00:00",
+  "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+  "routes": 68,
+  "conformes": 68,
+  "anomalies": [],
+  "journal": "recu.jsonl"
+}
