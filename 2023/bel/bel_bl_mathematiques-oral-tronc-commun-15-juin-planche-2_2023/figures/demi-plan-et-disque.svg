@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="296" viewBox="0 0 740 296" role="img">
+<title>Demi-plan supérieur et disque unité ouverts</title><desc>La partie strictement au-dessus de l’axe réel est coloriée à gauche, l’intérieur du cercle unité à droite. Leurs frontières sont en pointillés et sont exclues. Le point i du demi-plan a pour image le centre du disque.</desc>
+<rect x="0" y="0" width="740" height="296" fill="white"/>
+<text x="184" y="23" font-family="DejaVu Sans,sans-serif" font-size="18" text-anchor="middle" fill="#17323b">Plan de z · demi-plan H</text>
+<text x="554" y="23" font-family="DejaVu Sans,sans-serif" font-size="18" text-anchor="middle" fill="#17323b">Plan de w · disque D</text>
+<rect x="40" y="48" width="285" height="117" fill="#d6e9ea"/>
+<circle cx="554" cy="154" r="86" stroke="#155c73" stroke-width="2" stroke-dasharray="6 4" fill="#d6e9ea"/>
+<line x1="41" y1="165" x2="326" y2="165" stroke="#155c73" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="184" y1="242" x2="184" y2="44" stroke="#66777c" stroke-width="1"/>
+<line x1="409" y1="154" x2="698" y2="154" stroke="#66777c" stroke-width="1"/>
+<line x1="554" y1="249" x2="554" y2="42" stroke="#66777c" stroke-width="1"/>
+<text x="176" y="181" font-family="DejaVu Sans,sans-serif" font-size="12" text-anchor="end" fill="#17323b">0</text>
+<text x="546" y="170" font-family="DejaVu Sans,sans-serif" font-size="12" text-anchor="end" fill="#17323b">0</text>
+<circle cx="184" cy="94" r="3" stroke="#9a442b" stroke-width="1.4" fill="#9a442b"/>
+<text x="197" y="94" font-family="DejaVu Sans,sans-serif" font-size="16" text-anchor="start" fill="#9a442b">i</text>
+<text x="250" y="126" font-family="DejaVu Sans,sans-serif" font-size="15" text-anchor="middle" fill="#17323b">Im(z) &gt; 0</text>
+<circle cx="554" cy="154" r="3" stroke="#9a442b" stroke-width="1.4" fill="#9a442b"/>
+<text x="609" y="191" font-family="DejaVu Sans,sans-serif" font-size="15" text-anchor="middle" fill="#17323b">|w| &lt; 1</text>
+<text x="645" y="150" font-family="DejaVu Sans,sans-serif" font-size="12" text-anchor="start" fill="#17323b">1</text>
+<text x="562" y="66" font-family="DejaVu Sans,sans-serif" font-size="14" text-anchor="start" fill="#17323b">i</text>
+<text x="461" y="150" font-family="DejaVu Sans,sans-serif" font-size="12" text-anchor="end" fill="#17323b">−1</text>
+<text x="563" y="244" font-family="DejaVu Sans,sans-serif" font-size="14" text-anchor="start" fill="#17323b">−i</text>
+<text x="327" y="184" font-family="DejaVu Sans,sans-serif" font-size="12" text-anchor="end" fill="#17323b">Re(z)</text>
+<text x="190" y="47" font-family="DejaVu Sans,sans-serif" font-size="12" text-anchor="start" fill="#17323b">Im(z)</text>
+<text x="699" y="171" font-family="DejaVu Sans,sans-serif" font-size="12" text-anchor="end" fill="#17323b">Re(w)</text>
+<text x="561" y="44" font-family="DejaVu Sans,sans-serif" font-size="12" text-anchor="start" fill="#17323b">Im(w)</text>
+<text x="183" y="277" font-family="DejaVu Sans,sans-serif" font-size="15" text-anchor="middle" fill="#17323b">Axe réel exclu</text>
+<text x="554" y="277" font-family="DejaVu Sans,sans-serif" font-size="15" text-anchor="middle" fill="#17323b">Cercle unité exclu</text>
+</svg>
