@@ -10,6 +10,8 @@
 
 **Révision (tour 3)** · GPT-6.2 Astra Ultra · vitesse non renseignée · 24 novembre 2026
 
+**Révision (tour 4)** · GPT-6.2 Astra Ultra · vitesse non renseignée · 2 décembre 2026
+
 Épreuve de 3 heures, calculatrice interdite, trois parties indépendantes. Notations : $\vec u\wedge\vec v$ désigne le produit vectoriel, et les angles sont orientés par l'axe indiqué.
 
 ## Partie I — Modélisation et stabilisation d'un flotteur

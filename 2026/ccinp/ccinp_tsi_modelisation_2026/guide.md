@@ -10,6 +10,8 @@
 
 **Révision (tour 3)** · GPT-6.2 Astra Ultra · vitesse non renseignée · 24 novembre 2026
 
+**Révision (tour 4)** · GPT-6.2 Astra Ultra · vitesse non renseignée · 2 décembre 2026
+
 ## Présentation du sujet
 
 **Thème.** Le sujet suit le robot serpentiforme aquatique NATRIX, qui comprend une tête, un cou, six modules ARIM à deux degrés de liberté et une queue passive. Chaque module porte un flotteur au profil « triangulaire », que l'on peut faire tourner autour de l'axe du module pour corriger le roulis. L'épreuve de « Modélisation » mêle mathématiques et sciences industrielles autour de cet objet unique.
@@ -1030,7 +1032,9 @@ On peut aussi majorer directement le reste par la formule d'addition :
 $$\begin{aligned}
 |\cos2\Omega t-\cos2\omega t|&\leqslant|1-\cos u|+|\sin u|\\
 &\leqslant\frac{u^2}2+|u| .
-\end{aligned}$$ **Donc $\cos(2\Omega t)=\cos(2\omega t)+O(\delta)$**, à $t$ fixé ou uniformément sur un intervalle borné, mais pas sur $\mathbb{R}$ tout entier.
+\end{aligned}$$
+
+**Donc $\cos(2\Omega t)=\cos(2\omega t)+O(\delta)$**, à $t$ fixé ou uniformément sur un intervalle borné, mais pas sur $\mathbb{R}$ tout entier.
 
 > [!METHODE]
 > Le reste contient un facteur $|t|$ : l'approximation se dégrade quand $t$ devient de l'ordre de $1/\delta$. C'est l'origine du terme séculaire et la raison d'être de la méthode de Poincaré-Lindstedt.
