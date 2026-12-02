@@ -94,7 +94,7 @@ La dissolution décidée par Mitterrand puis les élections de juin donnent aux 
 
 **Qu’apprend-on en comparant mai et juin ?** Au second tour de la présidentielle, l’électeur choisit une personne entre deux candidats. En juin, le scrutin législatif se joue circonscription par circonscription. La majorité socialiste donne au gouvernement des voix pour voter les réformes et permet à Mitterrand d’inclure des communistes sans dépendre d’eux pour chaque loi. Les deux résultats ne mesurent donc pas le même rapport de forces.
 
-[Constitution du 4 octobre 1958, Conseil constitutionnel](https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665887)
+[Conseil constitutionnel, proclamation des résultats de l’élection présidentielle de 1981](https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665887)
 
 ### B. Le temps de l’État libéral au Moyen-Orient (1920-1952)
 
@@ -138,7 +138,7 @@ Nadjaf et Karbala, en Irak, reçoivent quant à elles des pèlerins chiites irak
 
 **Qui peut garantir un lieu saint sans en avoir la souveraineté ?** Le traité de paix israélo-jordanien de 1994 reconnaît le rôle particulier du royaume hachémite dans les lieux saints musulmans de Jérusalem. Ce rôle s’articule avec des institutions religieuses locales, le contrôle israélien sur le terrain et les revendications palestiniennes. Inventorier ces responsabilités concrètes évite de confondre entretien d’un sanctuaire, police des accès et souveraineté territoriale.
 
-[Traité de paix israélo-jordanien de 1994, article 9](https://www.un.org/unispal/document/auto-insert-179122/)
+[Traité de paix israélo-jordanien de 1994, article 9](https://treaties.un.org/doc/Publication/UNTS/Volume%202042/v2042.pdf#page=422)
 
 ## Commission 1 · billet de rang 40
 
@@ -314,7 +314,7 @@ En Palestine, la guerre de 1948, les lignes d’armistice de 1949 et l’occupat
 
 **Pourquoi qualifier la ligne verte de ligne d’armistice ?** Elle est issue des accords conclus en 1949 entre Israël et ses voisins pour arrêter les combats. Son tracé enregistre des positions de fin de guerre sans régler l’ensemble des revendications territoriales. Elle fournit pourtant un repère diplomatique majeur lorsqu’on décrit les territoires occupés en 1967. Un même tracé peut donc avoir une efficacité pratique sans valoir règlement définitif.
 
-[Conseil de sécurité, résolution 660 du 2 août 1990](https://digitallibrary.un.org/record/94573?ln=en)
+[Conseil de sécurité, résolution 662 du 9 août 1990 sur l’annexion du Koweït](https://mandates.un.org/mandate/S/RES/662%281990%29)
 
 ## Commission 1 · billet de rang 46
 
@@ -754,7 +754,7 @@ Le chômage de longue durée, la précarisation d’une partie des emplois et la
 
 **Pourquoi comparer le minimum vieillesse et le RMI ?** Tous deux protègent des personnes dont les ressources restent insuffisantes. La reconnaissance sociale du risque diffère : le grand âge justifie une garantie de ressources, tandis que l’allocataire du RMI est aussi destiné à un parcours d’insertion. Il faut distinguer l’ouverture d’un droit, son montant et les obstacles concrets qui peuvent empêcher de le demander.
 
-[Loi du 1er décembre 1988 relative au revenu minimum d’insertion](https://www.legifrance.gouv.fr/loda/id/LEGISCTA000006127003)
+[Loi du 1er décembre 1988 relative au revenu minimum d’insertion](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000875188/)
 
 ### B. Les politiques culturelles des États au Moyen-Orient (durant la période au programme)
 
@@ -988,7 +988,7 @@ Les accords de Camp David de 1978 puis le traité égypto-israélien de 1979 ouv
 
 **Quelle est la différence entre la ligne d’armistice de 1949 et une frontière reconnue par traité ?** La première traduit un accord sur la cessation des hostilités et réserve la question du règlement futur. Un traité bilatéral peut délimiter et reconnaître la frontière, organiser le retrait et fonder des relations diplomatiques. Ni l’une ni l’autre de ces opérations ne décide automatiquement du sort de tous les réfugiés.
 
-[Nations unies, déclaration de principes de 1993 et documents du processus de paix](https://www.un.org/unispal/document/auto-insert-195501/)
+[Déclaration de principes sur l’autonomie intérimaire, 13 septembre 1993](https://content.ecf.org.il/files/M00243_Oslo-DeclarationofPrinciplesonInterimSelf-GovernmentArrangements-EnglishText_0.pdf)
 
 ### B. Les coups d'Etat militaires au Moyen-Orient (durant la période au programme)
 
