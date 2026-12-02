@@ -1,12 +1,19 @@
 {
-  "utc": "2026-12-02T07:03:52+00:00",
+  "utc": "2026-12-02T08:27:34+00:00",
   "fiches_testées": 2863,
   "fiches_conformes": 2863,
   "paires_conformes_sur_au_moins_une_fiche": 2389,
   "SVG_uniques_contrôlés": 5890,
   "anomalies": [],
-  "révision des corrigés": "b9b9b9105cc1a20b2ef50aeb181ed4596b92bcf8",
-  "révision du catalogue": "a18fc0f3e033f1114807c376688fab4792fb4b93",
+  "révision des corrigés": "806645401039ac9397ec0d947d4c33018d7a2b25",
+  "révision du catalogue": "21256ec89b34b1b92e6fa2088a5cbabd10cb9bec",
   "base de la synchronisation": "54fe93cde40d52e3bebfc4a1bdcfa2db987dcdd1",
-  "méthode": "Base SQLite locale. Conversion des deux dépôts successifs au format de publication du site, lecture des deux éditions pour chaque fiche de filière et vérification du texte, des signatures, des interventions et des octets des SVG référencés."
+  "méthode": "Base SQLite locale. Conversion des deux dépôts successifs au format de publication. Vérification du texte, des signatures, des interventions et des SVG pour les deux lecteurs de chaque fiche, puis lecture des trois routes Django de détail et de texte pour chaque filière.",
+  "début UTC": "2026-12-02T08:26:22+00:00",
+  "fin UTC": "2026-12-02T08:28:54+00:00",
+  "routes Django vérifiées": 8589,
+  "anomalies HTTP": [],
+  "SHA-256 lecteurs-par-fiche.tsv": "41e101be384d65ad9a965bf4c43c4806bb48049f6de6de632c58977a8141eb4c",
+  "SHA-256 sources-par-fiche.tsv": "7251607cea9a653d30aa017f9eef8a7745063642d084f6c0389f7a7b12aea8f6",
+  "SHA-256 vérificateur 53": "80f5fe79fc9ac52bd11b0022bfa0b3f3b019306d7b623f32a85c3fc3bcba5faf"
 }
