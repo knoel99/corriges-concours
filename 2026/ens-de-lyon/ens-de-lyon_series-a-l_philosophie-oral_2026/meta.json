@@ -90,5 +90,11 @@
       "modifications": true,
       "perimetre": "Comparaison ligne à ligne des 120 intitulés et positions dans les deux séries de textes et celle des exposés. Contrôle des passages de Comte et des repères de Platon par les témoins de lecture, et des réponses dans les deux éditions."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Fascicule officiel entier de la série Sciences humaines (p. 2–6) : 16 paires Comte et 14 paires Platon, soit 60 explications, puis 30 paires d’exposés, soit 60 réponses. Les 120 rubriques sont présentes en ordre dans les deux éditions de campagne avec les bornes paginées ou le libellé de chaque question. Trois figures dans chaque édition. Rédaction et autocontrôle signé astra_lettres, gpt-6.2-astra ultra, 25/11/2026, comparaison explicite des 120 intitulés dans les deux éditions. Une seule entrée orale de philosophie de Lyon 2026 dans le registre consulté.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/88cc5633ddc434ee6f28d3ccc5f994c064f5b465/2026/ens-de-lyon/ens-de-lyon_series-a-l_philosophie-oral_2026/meta.json"
+  }
 }

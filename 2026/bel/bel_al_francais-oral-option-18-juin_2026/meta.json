@@ -68,5 +68,11 @@
       "modifications": true,
       "perimetre": "Vérification des intitulés et des appariements contre le fascicule, lecture des passages des œuvres concernées et confrontation aux remarques du rapport du jury."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Rédaction des 11 comparaisons littéraires entre les deux passages imposés, choix de lectures brèves et accompagnement pour l’entretien.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/ccf31b29528721b8ce230cdb1205ca590d0ff885/2026/bel/bel_al_francais-oral-option-18-juin_2026/meta.json"
+  }
 }

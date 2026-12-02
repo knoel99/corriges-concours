@@ -121,5 +121,11 @@
       "modifications": true,
       "perimetre": "Affaire Dreyfus, portée et autorités de la grâce de 1899 et de l’annulation de 1906."
     }
-  ]
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Rédaction astra_lettres, gpt-6.2-astra ultra, 24/11/2026, 66 réponses et 66 relances accompagnées d’une réponse. Autocontrôle des 69 lignes. Lignes 37–69 du tableau officiel = 33 paires France/monde pp. 5–7. Deux branches traitées dans chaque édition, relances pédagogiques dans le guide. Lignes 1–36 = 12 paires sur chacune des feuilles des 16, 17 et 22 juin, inscrites sur trois autres fiches. Six figures dans le guidé de campagne, une (Dreyfus) dans le brut. Le 25/11, révision ciblée Dreyfus par illustrations_double_edition, même modèle et effort.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/9cd210eb0a1c9a19bd07202fadb6385d2579d980/2026/bel/bel_bl_histoire-contemporaine-oral-tronc-commun-autres-tirages-du-jury_2026/meta.json"
+  }
 }
