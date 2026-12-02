@@ -1,0 +1,67 @@
+{
+  "site": "https://sujet-corriges.ai",
+  "revision_declaree": "2e426a470a62ec810566c7f6da1f071c7d073f5b",
+  "sources_attendues": {
+    "bel_al_etude-de-texte-francais-lyon_2017": {
+      "brut.md": "594854fa7a8f6a77a71be07d120d51f529c73a53ea0bc3617d53a27b072ef7ec",
+      "guide.md": "504eaa5e460dc1fb4907b52249e9e044cceab8c57e4d8ed59f5cc3a7eb14d51c",
+      "meta.json": "25febca8d4db11991e61b235c25df2067c9b43afe72d7555b464a1bae97145ba",
+      "figures/spectateur-patient.svg": "d3b2358a53eef722fb9283dc48cfe97a3d1f4169a9452a34a578b6d856a08c13"
+    },
+    "bel_al_etudes-theatrales_2017": {
+      "brut.md": "ab0cae89f9cebb7d04d41e687cc278cc824abfc5544b4f6ca5143ea00372a08f",
+      "guide.md": "607f25c6322aba81ce299b738fa94cb31e96cef64ac5a4e56c2a641f007c8e77",
+      "meta.json": "eca5d5b90ceced2961b6ee38bbf571bbc2d8e66f7533b488dfe3624d317675e9",
+      "figures/chaise.svg": "2c426c988f9d39c889f89f14d65a09ba8639bb984b00069fe3f957be7dec9da7"
+    },
+    "bel_al_histoire-de-la-musique_2017": {
+      "brut.md": "7b79699cac9a66c89a165c75672f6ad0f130d101f6f68a7e1d5c41b21e0f472b",
+      "guide.md": "0eaf5b972ccaa39ffb60952cb8b42f449d25c27e19a960772abc93474ae84914",
+      "meta.json": "937041c20ff3c84b7c6d2f0f39b51236b4fb9efe1748612efe21f923f6925809",
+      "figures/collections-chromatiques.svg": "270fe9b9666d8aa5f7a4d01889e955e2a56311d61fdd678b0c730c7ad7d8a3df",
+      "figures/voiles-parcours.svg": "fd768ba67d378deea33c4898ad6fe56887efd0a0c14367112309c6745b21b668"
+    },
+    "bel_al_italien-commentaire-et-traduction_2017": {
+      "brut.md": "c2b0f8ed5184b5f856bf8c81422acbc6d9609eda6b4723335e7d15172cf391a3",
+      "guide.md": "3fbcc511b2547eb721441977d570c3bb330d0a6fb2fa4f1cb7cfe0b7269ad98d",
+      "meta.json": "588c6b2d056a16480f80ee718eced293d7b964ecd94f0d69ce7430e0cfedae9c",
+      "figures/lecture.svg": "494e9131c5cc1b166d01810b37d8fa0f6a539bfc71c9684a6234a9cd44daf469"
+    },
+    "bel_al_version-latine-et-court-theme-ulm_2026": {
+      "brut.md": "50e6a905cabea6cc7b22e52285837b962e5beb61ee9de5706c7b318f1ffb1503",
+      "guide.md": "dcd14cbbf26a62c0ec8a4e4bc21e2c24761449ed6ed415d3dab142dcb02eb974",
+      "meta.json": "37a5d0b98dd69da190698aa762ea07425efbb443c880a0c4da6b380c8c9035d1",
+      "figures/racine-infinitives.svg": "88181a667e8c2a63c17098dcf70635dff23d487b7dcb311a4c0939fd218d4d14"
+    },
+    "bel_al_version-latine-lyon_2026": {
+      "brut.md": "f3bc6070e1ed765dc22b0608bf36324aaccac27fbef59b8fabd02291ba33ae0a",
+      "guide.md": "eced091bbf7491b0ce768148d8815c1cbd27ff9a488d64b73dc91fa3b839f202",
+      "meta.json": "b6a63aca4e10f0e17d7ee9a4bc54a925420b550f1cb2db44a6cedf52ca283a4e",
+      "figures/presages-exemples.svg": "aace3c5050549f854ff45fe54502ca6a4aa336355220901aa4932aec61e03ec3"
+    }
+  },
+  "sortie_UTC": "2026-12-02T14:29:27+00:00",
+  "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
+  "routes": 67,
+  "conformes": 67,
+  "anomalies": [],
+  "journal": "production-931.jsonl",
+  "référence PDF indépendante": {
+    "id artefact": 15611735278,
+    "SHA-256 ZIP": "c1b9e4471de325e86c8b9615a14dfa1c1f9d6bbefc1b71d29e4423e40c232264",
+    "id run": 46890498505,
+    "moteur": "LuaTeX-1.22.0",
+    "preuve individuelle": "/workspace/scratch/lecteurs-post-mep/pdf-public-931/conformite-ci.json",
+    "SHA-256 preuve individuelle": "5b1059ec191c24a3a45c1c707282041140fde7c0111dbf9ebaf31c0bd02881bb",
+    "PDF": 12,
+    "pages": 41,
+    "signets": 59,
+    "objets texte dépassant les limites de page (tolérance 0,75 pt)": 0
+  },
+  "référence TeX": "source compatible Pandoc 3.1.11.1 et TeX vérifié à l’octet contre l’export approuvé",
+  "comparaison distincte avec l’atelier LuaTeX-1.18.0": {
+    "diagnostic détaillé": "/workspace/scratch/lecteurs-post-mep/pdf-public-931/diagnostic.json",
+    "SHA-256 diagnostic": "d763ddef490d272f7ed6c5958431fac447db5dcfb547b0413a8d8621c5b547ea",
+    "texte": "Les métadonnées et le rendu local présentent des variations de compilation. Le texte paginé, les signets et le rendu de chaque page du site correspondent exactement aux PDF de la CI officielle de la PR."
+  }
+}
