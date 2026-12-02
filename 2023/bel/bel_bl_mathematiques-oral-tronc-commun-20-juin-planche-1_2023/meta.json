@@ -1,0 +1,80 @@
+{
+  "slug": "bel_bl_mathematiques-oral-tronc-commun-20-juin-planche-1_2023",
+  "epreuve": {
+    "concours": "BEL",
+    "filiere": "BL",
+    "matiere": "Mathématiques (oral tronc commun) — 20 juin, planche 1",
+    "annee": 2023
+  },
+  "type_epreuve": "oral",
+  "intitule_officiel": "Planche 1 du 20/6/23 — Épreuve orale de mathématiques, concours 2023 d’entrée à l’ENS Paris, voie B/L",
+  "questions": 10,
+  "redaction": "IA, corrigé non officiel",
+  "figures": [
+    {
+      "fichier": "figures/variations-g.svg",
+      "question": "1.4",
+      "legende": "Variations de g sur la droite réelle. Le sommet de la branche positive a pour valeur 4e⁻²."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_20_juin_maths_1.pdf",
+    "sha256_sujet": "716f41be6d372fd27767559fba3f5326a13411ffd903c0bf8569f18ef1480499",
+    "rapport_jury": "https://www.ens.psl.eu/sites/default/files/2023_bl_rapport_oral_mathematiques.pdf",
+    "sha256_rapport_jury": "53b7dcf4a0ea125ffb285b7917262596b5718a6992fdddda4bcd356b0f4c1469",
+    "calendrier": "https://www.ens.psl.eu/sujet-des-epreuves-orales-du-concours-bl-session-2023",
+    "sha256_calendrier": "e322128d101d5f49bf34294d962c28ea6bd7825aca2c84afcfabfbfa718bfab1",
+    "index_session": "https://www.ens.psl.eu/rapports-et-sujets-du-concours-2023-section-des-lettres-groupe-bl",
+    "sha256_index_session": "7af2033f6b195b0e0e5bb799ab6e55924e2f97948140bb02970c379dd6c18803",
+    "capture_sujet": "https://web.archive.org/web/20241106092423id_/https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_20_juin_maths_1.pdf",
+    "recueil_associatif": "https://apml-maths.com/wp-content/uploads/2023/07/Oraux-ULM-2023.pdf#page=10",
+    "sha256_recueil_associatif": "c9bf83177de3a7f3a1361c1fd72d6a99e5d73f8c8f7a73bb69824b162a8b123d"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5"
+    ],
+    "pages_pdf_des_questions": {
+      "1.1": 1,
+      "1.2": 1,
+      "1.3": 1,
+      "1.4": 1,
+      "1.5": 1,
+      "2.1": 1,
+      "2.2": 1,
+      "2.3": 1,
+      "2.4": 1,
+      "2.5": 1
+    },
+    "pages_du_sujet": 1,
+    "precision": "Deux exercices de cinq questions sur le feuillet. Vérification du sens de l’exposant et des paramètres sur l’original. Le rapport, page PDF 7, insiste sur la question 2.5. Le tableau de variations demandé en 1.4 figure dans les deux éditions."
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Rédaction de dix solutions et dix indications. Contrôle du signe, des deux limites en zéro et de l’unicité du niveau un, des bases du noyau et de l’image et des quatre régimes de limite de la probabilité d’inversibilité. Tableau de variations original.",
+      "editions": [
+        "brut",
+        "guide"
+      ],
+      "fournisseur": "codex",
+      "agent": "oral_maths_suite"
+    }
+  ],
+  "version_gabarit_pdf": 2
+}
