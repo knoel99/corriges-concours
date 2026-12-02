@@ -15,11 +15,11 @@
 <text x="197" y="94" font-family="DejaVu Sans,sans-serif" font-size="16" text-anchor="start" fill="#9a442b">i</text>
 <text x="250" y="126" font-family="DejaVu Sans,sans-serif" font-size="15" text-anchor="middle" fill="#17323b">Im(z) &gt; 0</text>
 <circle cx="554" cy="154" r="3" stroke="#9a442b" stroke-width="1.4" fill="#9a442b"/>
-<text x="609" y="191" font-family="DejaVu Sans,sans-serif" font-size="15" text-anchor="middle" fill="#17323b">|w| &lt; 1</text>
+<text x="584" y="187" font-family="DejaVu Sans,sans-serif" font-size="15" text-anchor="middle" fill="#17323b">|w| &lt; 1</text>
 <text x="645" y="150" font-family="DejaVu Sans,sans-serif" font-size="12" text-anchor="start" fill="#17323b">1</text>
 <text x="562" y="66" font-family="DejaVu Sans,sans-serif" font-size="14" text-anchor="start" fill="#17323b">i</text>
 <text x="461" y="150" font-family="DejaVu Sans,sans-serif" font-size="12" text-anchor="end" fill="#17323b">−1</text>
-<text x="563" y="244" font-family="DejaVu Sans,sans-serif" font-size="14" text-anchor="start" fill="#17323b">−i</text>
+<text x="564" y="253" font-family="DejaVu Sans,sans-serif" font-size="14" text-anchor="start" fill="#17323b">−i</text>
 <text x="327" y="184" font-family="DejaVu Sans,sans-serif" font-size="12" text-anchor="end" fill="#17323b">Re(z)</text>
 <text x="190" y="47" font-family="DejaVu Sans,sans-serif" font-size="12" text-anchor="start" fill="#17323b">Im(z)</text>
 <text x="699" y="171" font-family="DejaVu Sans,sans-serif" font-size="12" text-anchor="end" fill="#17323b">Re(w)</text>

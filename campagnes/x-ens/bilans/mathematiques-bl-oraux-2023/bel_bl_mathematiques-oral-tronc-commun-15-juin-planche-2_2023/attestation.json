@@ -1,5 +1,5 @@
 {
-  "date_UTC": "2026-12-02T15:09:59+00:00",
+  "date_UTC": "2026-12-02T15:12:54+00:00",
   "sujet": "bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023",
   "phase": "Rédaction originale des deux éditions",
   "session": "theme2017",
@@ -24,7 +24,7 @@
   "statut_fiche_avant_publication": {
     "URL": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023",
     "HTTP": 404,
-    "heure_UTC": "2026-12-02T15:08:53.407530+00:00",
+    "heure_UTC": "2026-12-02T15:11:19.421418+00:00",
     "lien_sujet_officiel_dans_html": false,
     "lien_rapport_officiel_dans_html": false
   },
@@ -43,10 +43,10 @@
         "brut.md": "440bdc1872060aa7cb7349ea4ebcdc42da7671ef5379de24370b3a4f9e3e4037",
         "guide.md": "e34fb89257d680863b52b648004543cc4e0828def85ebe5aff0549d8d1d7e9fe",
         "meta.json": "1648cc283afa7b4ac63efcb9cd1609def84ca45df77ca81ec7c2ff9ccbe0202d",
-        "figures/demi-plan-et-disque.svg": "7ea81ecb78f2846ad6a041f65184d7ccd1091516c0117e073e58729c88723fdd"
+        "figures/demi-plan-et-disque.svg": "c75e4e8aabc6fc08eed58249f782d1813a7af0c2d33364142500a5ed42db93b5"
       }
     },
-    "sortie_UTC": "2026-12-02T15:09:08+00:00",
+    "sortie_UTC": "2026-12-02T15:11:23+00:00",
     "controle_des_exports": "comparaison au TeX approuvé et au texte paginé, aux signets et au rendu de chaque page des PDF",
     "routes": 11,
     "conformes": 11,
@@ -60,14 +60,14 @@
       "signets contrôlés au titre": "11",
       "questions": "9",
       "page de la figure": "2",
-      "SHA-256 PDF": "24a3a11497c120cac81c67d902202cc05258806772fd37a45786a13afc97f7c5",
+      "SHA-256 PDF": "2c74c34f7208d60bbe6f06178f22e75c6d0a6a63dd77feb94b8e2104ac54a6ad",
       "SHA-256 Markdown": "440bdc1872060aa7cb7349ea4ebcdc42da7671ef5379de24370b3a4f9e3e4037",
       "tracés_vectoriels_authentifiés_et_visibles": [
         {
           "page": 2,
           "fichier": "figures/demi-plan-et-disque.svg",
-          "pixels du formulaire isolé": "a6f9a660ef3570125c03f297f6fe967d57e3ce47d15030c057a08ab68d061b17",
-          "empreinte du flux vectoriel": "a9f43920a2d401bb1aab35ea36b7fc7dccbdf98989e97249bf19bf5bb5db6125",
+          "pixels du formulaire isolé": "2ad4acd0986d1edcafb1de403ed50d570632db9a53d72cc159a7e1cc6914d902",
+          "empreinte du flux vectoriel": "8a46c7c66201dff57a5ac6849e8fe458a7c6836715cd69242598479233fa011b",
           "identique au SVG converti, flux": true,
           "identique au SVG converti, pixels": true
         }
@@ -79,14 +79,14 @@
       "signets contrôlés au titre": "22",
       "questions": "9",
       "page de la figure": "3",
-      "SHA-256 PDF": "6cdb086f30615dee3f6b6bf3ddfdb5c4a1c31d33b3c18db414501660bfd069bd",
+      "SHA-256 PDF": "640b798ea0c200f4f45745fe801031528f34b5190e8bd236cd3f6944feb1a98b",
       "SHA-256 Markdown": "e34fb89257d680863b52b648004543cc4e0828def85ebe5aff0549d8d1d7e9fe",
       "tracés_vectoriels_authentifiés_et_visibles": [
         {
           "page": 3,
           "fichier": "figures/demi-plan-et-disque.svg",
-          "pixels du formulaire isolé": "a6f9a660ef3570125c03f297f6fe967d57e3ce47d15030c057a08ab68d061b17",
-          "empreinte du flux vectoriel": "a9f43920a2d401bb1aab35ea36b7fc7dccbdf98989e97249bf19bf5bb5db6125",
+          "pixels du formulaire isolé": "2ad4acd0986d1edcafb1de403ed50d570632db9a53d72cc159a7e1cc6914d902",
+          "empreinte du flux vectoriel": "8a46c7c66201dff57a5ac6849e8fe458a7c6836715cd69242598479233fa011b",
           "identique au SVG converti, flux": true,
           "identique au SVG converti, pixels": true
         }
@@ -95,7 +95,9 @@
   ],
   "limites_et_précisions": "La question 2.4 sur les ensembles fermés perd exactement le point i du cercle unité. La réciproque sur tous les autres points du disque fermé est établie. Les deux premiers exercices du rapport page 5 ont été rapprochés du feuillet.",
   "base_du_patch": "50f88e8eb4c452eecdeacf36d53373da8d707cea",
-  "git_apply_check_W": "f743df579d2d79416e2ad53f2bfdd5bfee147a6b",
-  "sha256_patch": "fd3c8de85ec91877310c7e1023815f8f2c43cb6bc116e64eb87b1d23380392df",
-  "sha256_patch_catalogue": "e28165c08a2ddf3c698fb17f2508699e9450ee49232dc3cd9c75f3b779da1b6f"
+  "git_apply_check_W": "Différentiel SVG appliquable sur b62d46171e2c5a743a3cb8dd2e1016beb59c6f08",
+  "sha256_patch": "4a01206eaf3ef824883f1153fa295e16a89533e612e22a0095ad4ff6939814d4",
+  "sha256_patch_catalogue": "e28165c08a2ddf3c698fb17f2508699e9450ee49232dc3cd9c75f3b779da1b6f",
+  "SHA-256 du différentiel SVG": "1495d824ba90db0db5ce14081ec102dbd932a0ac2004a644fc7ba0e28239cc82",
+  "contrôle du patch complet": "git apply --check sur la base 50f88e8eb4c452eecdeacf36d53373da8d707cea"
 }
