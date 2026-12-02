@@ -13,13 +13,14 @@
   "sources": {
     "sujet": "https://www.ens.psl.eu/sites/default/files/litterature-oral-sil2019-3.pdf",
     "sha256_sujet": "d2e6c4becba375fd362375d291cb2fd1e554c892a511b5f358c28b73a9d25f60",
-    "reperage": "Commenter le passage des Confessions."
+    "reperage": "Sujet 3 de littérature, spécialité à l’oral. Commenter en vingt minutes environ les deux pages du livre VII des Confessions, avant l’entretien.",
+    "index_annuel": "https://www.ens.psl.eu/sujets-et-rapports-du-concours-2019-lettres"
   },
   "figures": [
     {
       "fichier": "figures/experiences.svg",
       "question": "Commentaire",
-      "legende": "Que conserve chaque trace de l’air entendu ?"
+      "legende": "Écouter, imaginer, revoir"
     }
   ],
   "contributions": [
@@ -33,15 +34,24 @@
       "date": "2026-11-25",
       "modifications": true,
       "perimetre": "Lecture du sujet original. Commentaire intégral, analyse de la progression et de la forme, préparation guidée de l’entretien, réponses argumentées et schéma de lecture."
+    },
+    {
+      "phase": "relecture_corrige",
+      "session": "theme2017",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": null,
+      "date": "2026-12-02",
+      "modifications": true,
+      "perimetre": "Relecture des deux pages du sujet 3. Correction du repérage du livre VII et de la place de la partition. Commentaire des scuole, des vêpres, du goûter et du retour aux chants dans les deux éditions. Préparation orale, relances et schéma revus."
     }
   ],
   "couverture": {
-    "statut": "partiel",
-    "perimetre": "Page 1 couverte : préjugé, barcarolles, loge, sommeil et réveil, partition et mémoire. Page 2 : ouverture sur une autre musique, offices des scuole, grilles, rencontre avec les chanteuses et retournement final de la perception.",
-    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/attestations.tsv",
-    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/b1e3ade79ae115cac4781f158634ff855da060d7/2019/ens-psl/ens-psl_selection-internationale-lettres_litterature-rousseau-et-les-confessions-oral_2019/meta.json",
-    "questions_partiellement_traitees": [
-      "Omission établie dans brut.md et guide.md : toute la page 2 du passage littéraire sur les scuole vénitiennes, des concerts au changement final de regard après la rencontre avec les chanteuses. Les deux éditions finissent leur analyse sur la partition et le réveil, derniers éléments de la page 1."
-    ]
-  }
+    "statut": "complet",
+    "perimetre": "Commentaire des deux pages du livre VII, du préjugé rapporté de Paris au jugement final sur les voix et les visages, avec les deux scènes vénitiennes et leur articulation.",
+    "preuve_documentaire": "campagnes/x-ens/bilans/reprise-des-attestations-2026-12-02/rousseau-2019-revision.tsv",
+    "attestation_historique": "https://github.com/knoel99/corriges-concours/blob/b1e3ade79ae115cac4781f158634ff855da060d7/2019/ens-psl/ens-psl_selection-internationale-lettres_litterature-rousseau-et-les-confessions-oral_2019/meta.json"
+  },
+  "date_revision": "2026-12-02"
 }

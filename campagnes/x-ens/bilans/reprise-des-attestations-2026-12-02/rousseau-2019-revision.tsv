@@ -1,0 +1,18 @@
+contrôle	repère	constat	sha256_octets
+Sujet officiel	SIL 2019, oral de spécialité, sujet 3	https://www.ens.psl.eu/sites/default/files/litterature-oral-sil2019-3.pdf	d2e6c4becba375fd362375d291cb2fd1e554c892a511b5f358c28b73a9d25f60
+Index annuel ENS	Littérature, épreuves orales	https://www.ens.psl.eu/sujets-et-rapports-du-concours-2019-lettres — cinq sujets proposés. Aucun rapport disciplinaire annoncé dans cette rubrique.	0e65d116f412d54269f40e49a27951e058c140650eb47e2b55867a74a4b28f93
+Lecture du sujet	p. 1, notice et titre	Les deux mentions donnent le livre VII. Consigne : commentaire en vingt minutes environ, suivi d’un entretien.	—
+Commentaire des éditions	p. 1, du préjugé à la loge	Préjugé reçu de Paris et sensibilité revendiquée. Les barcarolles puis la loge opposent les sociabilités de l’Opéra à l’écoute solitaire.	—
+Commentaire des éditions	p. 1, réveil puis partition	Habitude, événement singulier et retour du souvenir. La partition conserve la note, l’expérience du réveil dépend de la mémoire. La page se poursuit sur un autre lieu d’écoute.	—
+Commentaire des éditions	p. 2, des institutions aux grilles	Formation des interprètes dans les quatre scuole, vêpres, maîtres et exécution par les jeunes musiciennes. Opposition entre la solitude de la loge et le public aux Mendicanti. Les grilles nourrissent une image de la beauté.	—
+Commentaire des éditions	p. 2, du goûter à la conversation	L’invitation de M. le Blond fait passer des voix aux visages. Les appels et les verdicts brefs mettent en scène les préjugés du visiteur. L’échange lui fait reconnaître des grâces et raisonner sur l’âme.	—
+Commentaire des éditions	p. 2, retour aux vêpres	Le fard, le verbe d’obstination et la restriction de durée font lire jusqu’aux derniers mots le désaccord entre la vue et l’ouïe.	—
+Journal	Rédaction le 2026-11-25	Entrée lettres_dissertations_suite, GPT-6.2 Astra Ultra, conservée à l’identique. Vitesse inconnue.	—
+Journal	Relecture le 2026-12-02	Session theme2017, GPT-6.2 Astra, effort ultra. Vitesse non renseignée.	—
+Figure	SVG local	Écouter, imaginer, revoir. Cinq moments de l’écoute, de la loge aux dernières vêpres. Dimensions 870 × 410.	b8d24aa204f5039b7d708b14a4da8922d85c421063a0e9d1c3ede9a94ec8e89e
+Édition Markdown	brut	Interventions de rédaction et de révision en tête. Commentaire et relances communs aux deux éditions.	7effe48d26054c9f0621ab9700bae0c7f5f5a45d9c8fb1ccb1882273420afcc6
+PDF recompilé	brut	4 pages et 65791 octets. Deux signatures en première page, 25 paragraphes et rubriques extraits, tracé du SVG retrouvé au rendu p. 4, 7 signets sur leurs titres.	e7827f6a6297d4e8c914beb02f248ce23f12cedf2065c676d2610ac7c118df25
+Édition Markdown	guide	Interventions de rédaction et de révision en tête. Commentaire et relances communs aux deux éditions.	cd4b5bb94816f90edfe8e252b91d99f7a16e0fbcb7fe48cfc04972fe57c5bae9
+PDF recompilé	guide	4 pages et 67234 octets. Deux signatures en première page, 29 paragraphes et rubriques extraits, tracé du SVG retrouvé au rendu p. 4, 8 signets sur leurs titres.	fed49667c7922d26c4f8e3493a82ff300df54d8136cb2f98bf893097f8c9e344
+Tronc commun	Commentaire et entretien	Empreinte du bloc Markdown identique à partir du premier paragraphe du commentaire, figure et relances comprises, jusqu’avant le lien final.	43441f929ac1afcb5a3d53f5f9f31f67caec364a0ab22108f82e5bbd0397fc4b
+Lecteurs locaux	Django et Next, 2026-12-02	Sept routes en HTTP 200. Les deux pages HTML affichent les deux signatures, les sections complétées et le schéma. Le détail Django indique une couverture complète. Empreinte du reçu lecteurs.json dans l’archive.	fd429c5084cf21a415cde6d9a50eaafe550d3daa93495cd443436526cfa5ad5f

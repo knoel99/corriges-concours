@@ -1,1 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 326" font-family="DejaVu Sans, sans-serif" fill="#173e40"><title>Que conserve chaque trace de l’air entendu ?</title><desc>Dans la loge Un chant doux réveille le jeune spectateur. L’émotion dépend d’un instant qui n’avait pas été préparé. Sur le papier La partition permet de reconnaître la note. Posséder le morceau ne suffit pas à revivre le réveil. Dans le récit L’écrivain reconstruit la succession des sensations. Le lecteur comprend la singularité de ce qu’il ne peut entendre.</desc><rect width="870" height="326" fill="#fbfaf4"/><text x="18" y="37" font-size="23" font-weight="700">Que conserve chaque trace de l’air entendu ?</text><rect x="15" y="60" width="840" height="75" rx="5" fill="#eaf1ec"/><path d="M27 72v50" stroke="#257265" stroke-width="4"/><text x="44" y="92" font-size="18" font-weight="700">Dans la loge</text><text x="252" y="89" font-size="18" font-weight="700">Un chant doux réveille le jeune spectateur.</text><text x="252" y="115" font-size="16" font-weight="400">L’émotion dépend d’un instant qui n’avait pas été préparé.</text><rect x="15" y="146" width="840" height="75" rx="5" fill="#eaf1ec"/><path d="M27 158v50" stroke="#257265" stroke-width="4"/><text x="44" y="178" font-size="18" font-weight="700">Sur le papier</text><text x="252" y="175" font-size="18" font-weight="700">La partition permet de reconnaître la note.</text><text x="252" y="201" font-size="16" font-weight="400">Posséder le morceau ne suffit pas à revivre le réveil.</text><rect x="15" y="232" width="840" height="75" rx="5" fill="#eaf1ec"/><path d="M27 244v50" stroke="#257265" stroke-width="4"/><text x="44" y="264" font-size="18" font-weight="700">Dans le récit</text><text x="252" y="261" font-size="18" font-weight="700">L’écrivain reconstruit la succession des sensations.</text><text x="252" y="287" font-size="16" font-weight="400">Le lecteur comprend la singularité de ce qu’il ne peut entendre.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 410" role="img" aria-labelledby="titre description" font-family="DejaVu Sans, sans-serif" fill="#173e40">
+<title id="titre">Écouter, imaginer, revoir</title>
+<desc id="description">Du réveil à la partition, puis des grilles des scuole au goûter et au retour aux vêpres, le chant modifie les attentes de Rousseau.</desc>
+<rect width="870" height="410" fill="#fbfaf4"/>
+<text x="18" y="37" font-size="23" font-weight="700">Écouter, imaginer, revoir</text>
+<rect x="15" y="51" width="840" height="63" rx="5" fill="#eaf1ec"/>
+<path d="M27 61v43" stroke="#257265" stroke-width="4"/>
+<text x="44" y="84" font-size="17" font-weight="700">Dans la loge</text>
+<text x="282" y="77" font-size="17" font-weight="700">Un air doux réveille le spectateur.</text>
+<text x="282" y="100" font-size="16">Le réveil donne une forme singulière à ce plaisir.</text>
+<rect x="15" y="122" width="840" height="63" rx="5" fill="#eaf1ec"/>
+<path d="M27 132v43" stroke="#257265" stroke-width="4"/>
+<text x="44" y="155" font-size="17" font-weight="700">Sur le papier</text>
+<text x="282" y="148" font-size="17" font-weight="700">La même note demeure lisible.</text>
+<text x="282" y="171" font-size="16">La partition ne rend pas la surprise du réveil.</text>
+<rect x="15" y="193" width="840" height="63" rx="5" fill="#eaf1ec"/>
+<path d="M27 203v43" stroke="#257265" stroke-width="4"/>
+<text x="44" y="226" font-size="17" font-weight="700">Aux premières vêpres</text>
+<text x="282" y="219" font-size="17" font-weight="700">Les voix parviennent à travers les grilles.</text>
+<text x="282" y="242" font-size="16">Le jeune homme imagine les visages des musiciennes.</text>
+<rect x="15" y="264" width="840" height="63" rx="5" fill="#eaf1ec"/>
+<path d="M27 274v43" stroke="#257265" stroke-width="4"/>
+<text x="44" y="297" font-size="17" font-weight="700">Au goûter</text>
+<text x="282" y="290" font-size="17" font-weight="700">Une rencontre déjoue son attente.</text>
+<text x="282" y="313" font-size="16">Les échanges infléchissent son premier jugement.</text>
+<rect x="15" y="335" width="840" height="63" rx="5" fill="#eaf1ec"/>
+<path d="M27 345v43" stroke="#257265" stroke-width="4"/>
+<text x="44" y="368" font-size="17" font-weight="700">De retour aux vêpres</text>
+<text x="282" y="361" font-size="17" font-weight="700">Il entend les interprètes qu’il a rencontrées.</text>
+<text x="282" y="384" font-size="16">Sa perception change pendant la durée du chant.</text>
+</svg>
