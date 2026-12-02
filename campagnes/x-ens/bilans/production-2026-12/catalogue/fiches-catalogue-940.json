@@ -1,0 +1,55 @@
+{
+  "révision des corrigés": "159a010ee9071edcca25e5967e3466a09c797038",
+  "liens attendus": 8,
+  "vérification": [
+    {
+      "url": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-1_2023?doc=sujet",
+      "lien source attendu": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_15_juin_mathematiques_1.pdf",
+      "SHA-256 page": "e6b54686c0ca83d2acfffa35ef0f462c17d8aea7d1f2d34fe403113d02c89af1",
+      "date": "2026-12-02T16:01:40+00:00"
+    },
+    {
+      "url": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-1_2023?doc=rapport",
+      "lien source attendu": "https://www.ens.psl.eu/sites/default/files/2023_bl_rapport_oral_mathematiques.pdf",
+      "SHA-256 page": "b57111afe1a0a49033ed401b32183a24bdd53f0282e7e1827da057fe624f1834",
+      "date": "2026-12-02T16:01:41+00:00"
+    },
+    {
+      "url": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023?doc=sujet",
+      "lien source attendu": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujet_oral_15_juin_mathematiques_2.pdf",
+      "SHA-256 page": "4b3937edeeb23bff75a4e38db6a7ffd4b35ab496def322272b7f7d9b6e5dc5c8",
+      "date": "2026-12-02T16:02:15+00:00"
+    },
+    {
+      "url": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-15-juin-planche-2_2023?doc=rapport",
+      "lien source attendu": "https://www.ens.psl.eu/sites/default/files/2023_bl_rapport_oral_mathematiques.pdf",
+      "SHA-256 page": "9f5966f170c9b63c67db0133a5307cbf5fa18d9b9c1dd92b476212055b2b03e7",
+      "date": "2026-12-02T16:02:16+00:00"
+    },
+    {
+      "url": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-26-juin-planche-1_2023?doc=sujet",
+      "lien source attendu": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujets_oral_26_juin_maths_1.pdf",
+      "SHA-256 page": "6dcc03d72010dc7cf23341f07293c00a3a028b15765904fd77d8fc81e209d7aa",
+      "date": "2026-12-02T15:53:28.839747+00:00"
+    },
+    {
+      "url": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-26-juin-planche-1_2023?doc=rapport",
+      "lien source attendu": "https://www.ens.psl.eu/sites/default/files/2023_bl_rapport_oral_mathematiques.pdf",
+      "SHA-256 page": "a4360950bf324cb4e2af30dfe689682eb8957d3604f32f49dda5fd1787e80a40",
+      "date": "2026-12-02T15:53:29.064195+00:00"
+    },
+    {
+      "url": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-26-juin-planche-2_2023?doc=sujet",
+      "lien source attendu": "https://www.ens.psl.eu/sites/default/files/2023_bl_sujets_oral_26_juin_maths_2.pdf",
+      "SHA-256 page": "7e12f3bc31d78b98b35eca209c3192b531540bb97953dd7309b1e2355cdb8da8",
+      "date": "2026-12-02T15:53:29.315210+00:00"
+    },
+    {
+      "url": "https://sujet-corriges.ai/epreuves/bel_bl_mathematiques-oral-tronc-commun-26-juin-planche-2_2023?doc=rapport",
+      "lien source attendu": "https://www.ens.psl.eu/sites/default/files/2023_bl_rapport_oral_mathematiques.pdf",
+      "SHA-256 page": "3272ad9ecd81aa6020d06dce82ff1d038bdb9b3ac2c2a55170c78d42cc94f0bf",
+      "date": "2026-12-02T15:53:29.571633+00:00"
+    }
+  ],
+  "conforme": true
+}
