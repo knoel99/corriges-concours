@@ -1,27 +1,27 @@
 {
-  "date": "2026-11-25T06:53:36+01:00",
-  "revision": "caa9fc951d9ca73ab7dcf1753b2d2a2215c9442f",
-  "fichier": "2026-11-25.tsv",
+  "date": "2026-12-02T15:46:38+01:00",
+  "revision": "75c56608c3d9443d4e21a84af6f96e6ee8c04007",
+  "fichier": "2026-12-02.tsv",
   "perimetres": [
     {
       "nom": "Toutes les épreuves",
       "recenses": 1555,
-      "paires": 1070,
-      "complets": 985,
-      "production": 792,
+      "paires": 1073,
+      "complets": 988,
+      "production": 796,
       "partiels": 85,
       "partiels_production": 50,
-      "schemas": 2712
+      "schemas": 2716
     },
     {
       "nom": "Écrits, toutes sessions",
       "recenses": 1196,
-      "paires": 863,
-      "complets": 813,
-      "production": 658,
+      "paires": 866,
+      "complets": 816,
+      "production": 662,
       "partiels": 50,
       "partiels_production": 30,
-      "schemas": 2258
+      "schemas": 2262
     },
     {
       "nom": "Écrits 2026",
@@ -58,12 +58,12 @@
     {
       "nom": "Arts",
       "recenses": 29,
-      "paires": 20,
-      "complets": 19,
-      "production": 11,
+      "paires": 21,
+      "complets": 20,
+      "production": 13,
       "partiels": 1,
       "partiels_production": 1,
-      "schemas": 50
+      "schemas": 52
     },
     {
       "nom": "Arts + Histoire et géographie",
@@ -148,12 +148,12 @@
     {
       "nom": "Histoire et géographie",
       "recenses": 39,
-      "paires": 19,
-      "complets": 19,
-      "production": 18,
+      "paires": 20,
+      "complets": 20,
+      "production": 19,
       "partiels": 0,
       "partiels_production": 0,
-      "schemas": 42
+      "schemas": 43
     },
     {
       "nom": "Informatique",
@@ -178,12 +178,12 @@
     {
       "nom": "Langues",
       "recenses": 222,
-      "paires": 175,
-      "complets": 175,
-      "production": 137,
+      "paires": 176,
+      "complets": 176,
+      "production": 138,
       "partiels": 0,
       "partiels_production": 0,
-      "schemas": 228
+      "schemas": 229
     },
     {
       "nom": "Mathématiques",
@@ -300,12 +300,12 @@
     {
       "nom": "BEL",
       "recenses": 169,
-      "paires": 140,
-      "complets": 140,
-      "production": 122,
+      "paires": 143,
+      "complets": 143,
+      "production": 126,
       "partiels": 0,
       "partiels_production": 0,
-      "schemas": 237
+      "schemas": 241
     },
     {
       "nom": "Banque PT",
@@ -413,12 +413,12 @@
       {
         "nom": "Arts",
         "recenses": 76,
-        "paires": 60,
-        "complets": 51,
-        "production": 42,
+        "paires": 61,
+        "complets": 52,
+        "production": 44,
         "partiels": 9,
         "partiels_production": 4,
-        "schemas": 195
+        "schemas": 197
       },
       {
         "nom": "Arts + Histoire et géographie",
@@ -503,12 +503,12 @@
       {
         "nom": "Histoire et géographie",
         "recenses": 89,
-        "paires": 39,
-        "complets": 39,
-        "production": 38,
+        "paires": 40,
+        "complets": 40,
+        "production": 39,
         "partiels": 0,
         "partiels_production": 0,
-        "schemas": 108
+        "schemas": 109
       },
       {
         "nom": "Informatique",
@@ -533,12 +533,12 @@
       {
         "nom": "Langues",
         "recenses": 309,
-        "paires": 227,
-        "complets": 205,
-        "production": 156,
+        "paires": 228,
+        "complets": 206,
+        "production": 157,
         "partiels": 22,
         "partiels_production": 16,
-        "schemas": 267
+        "schemas": 268
       },
       {
         "nom": "Mathématiques",
@@ -655,12 +655,12 @@
       {
         "nom": "BEL",
         "recenses": 285,
-        "paires": 232,
-        "complets": 222,
-        "production": 191,
+        "paires": 235,
+        "complets": 225,
+        "production": 195,
         "partiels": 10,
         "partiels_production": 9,
-        "schemas": 415
+        "schemas": 419
       },
       {
         "nom": "Banque PT",
@@ -764,7 +764,7 @@
       }
     ]
   },
-  "fichiers_telechargeables": 1070,
-  "blob_tableau": "568ca72b28628653e1d9c3481c228457c52be14e",
-  "sha256_classeur": "2457a09686b07ef998d74f275fec7d03190043c82dd5bbf977892be79a63d2a7"
+  "fichiers_telechargeables": 1073,
+  "blob_tableau": "9804ba326fe1f0af3bdad82770eafed7d2efe75f",
+  "sha256_classeur": "e5de24d30a6deeba330c9b434bbb6f0848ac8a3fe4fb39da936c9156d8c0b4d6"
 }
