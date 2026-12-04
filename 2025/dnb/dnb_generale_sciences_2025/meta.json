@@ -1,0 +1,26 @@
+{
+  "slug": "dnb_generale_sciences_2025",
+  "epreuve": {
+    "concours": "DNB",
+    "filiere": "Générale",
+    "matiere": "Sciences",
+    "annee": 2025
+  },
+  "intitule_officiel": "Diplôme national du brevet, série générale, Sciences (25GENSCMEAG1) — sciences de la vie et de la Terre et physique-chimie",
+  "source": {
+    "copie": null,
+    "sujet": [
+      "https://www.education.gouv.fr/sites/default/files/2025-06/dipl-me-national-du-brevet-2025-sciences-441402.pdf"
+    ],
+    "sujet_sha256": "58748a19fece07e85832fe8fda52abece22b541ee75e1aa0a5a30ccbdf13211a",
+    "rapport_reference": null,
+    "corrige_officiel": null
+  },
+  "modele": {
+    "provider": "claude-code",
+    "model": "Claude Opus 5.5",
+    "note": "rédaction et relecture par la même session ; aucun coût ni consommation consignés"
+  },
+  "questions": 7,
+  "redaction": "Corrigé IA relu lors du pilote DNB de novembre 2026."
+}
