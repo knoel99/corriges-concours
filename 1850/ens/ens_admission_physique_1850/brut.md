@@ -1,5 +1,7 @@
 # École normale — Physique 1850 · Corrigé brut
 
+**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+
 > Corrigé rédigé par IA. Proposition de solution non officielle.
 
 ## Décomposition et recomposition de la lumière

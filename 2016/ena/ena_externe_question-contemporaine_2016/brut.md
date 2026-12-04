@@ -1,5 +1,7 @@
 # ENA Externe — Question contemporaine 2016 · Corrigé brut
 
+**Révision (tour 1)** · GPT-6.2 Astra Ultra ultrafast
+
 *Corrigé rédigé par IA, non officiel.*
 
 **Rédaction** · GPT-6.2 Astra high ultrafast

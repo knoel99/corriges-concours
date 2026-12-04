@@ -1,5 +1,7 @@
 # ENA Premier et second concours — Culture générale 1947 · Corrigé guidé
 
+**Révision (tour 1)** · GPT-6.2 Astra Ultra ultrafast
+
 *Corrigé rédigé par IA, non officiel.*
 
 **Rédaction** · GPT-6.2 Astra high ultrafast

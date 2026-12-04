@@ -1,5 +1,7 @@
 # École polytechnique — Composition française, Paris 1856 · Corrigé brut
 
+**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+
 > Corrigé rédigé par IA. Proposition de solution non officielle.
 
 ## Jeanne d'Arc à Orléans

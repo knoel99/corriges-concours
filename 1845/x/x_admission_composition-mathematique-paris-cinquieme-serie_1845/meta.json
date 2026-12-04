@@ -1,0 +1,47 @@
+{
+  "slug": "x_admission_composition-mathematique-paris-cinquieme-serie_1845",
+  "epreuve": {
+    "concours": "X",
+    "filiere": "Admission",
+    "matiere": "Composition mathématique (Paris, cinquième série)",
+    "annee": 1845,
+    "modalite": "écrit"
+  },
+  "intitule": "Composition de mathématiques (Paris, 5e série)",
+  "questions": 2,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.numdam.org/item/NAM_1845_1_4__508_0.pdf#page=3",
+    "sujet_sha256": "9c259fc40cd3dc47d767753a6140908768bf2b2e9771b5da369f65bfe49badce",
+    "sujet_provenance": "Fac-similé des Nouvelles annales de mathématiques, collection Numdam. Page imprimée 509, page 3 du PDF, rubrique Composition de mathématiques (Paris, 5e série)."
+  },
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la solution et des indications à partir du sujet vérifié.",
+      "session": "suite_x_ens"
+    }
+  ],
+  "figures": [
+    {
+      "fichier": "figures/courbe-polaire.svg",
+      "question": "Construction de la courbe polaire",
+      "legende": "Courbe polaire et pointe à tangente verticale au pôle."
+    }
+  ]
+}

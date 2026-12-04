@@ -1280,3 +1280,14 @@
 | 1856 | X | Admission | Composition française (Paris) | [md](1856/x/x_admission_composition-francaise-paris_1856/brut.md) | [md](1856/x/x_admission_composition-francaise-paris_1856/guide.md) |
 | 1856 | X | Admission | Géométrie descriptive (Paris) | [md](1856/x/x_admission_geometrie-descriptive-paris_1856/brut.md) | [md](1856/x/x_admission_geometrie-descriptive-paris_1856/guide.md) |
 | 1982 | HEC | Option générale | Mathématiques I | [md](1982/hec/hec_option-generale_mathematiques-i_1982/brut.md) | [md](1982/hec/hec_option-generale_mathematiques-i_1982/guide.md) |
+| 1843 | ENS | Admission | Physique | [md](1843/ens/ens_admission_physique_1843/brut.md) | [md](1843/ens/ens_admission_physique_1843/guide.md) |
+| 1845 | X | Admission | Composition de mathématiques (La Flèche) | [md](1845/x/x_admission_composition-mathematique-la-fleche_1845/brut.md) | [md](1845/x/x_admission_composition-mathematique-la-fleche_1845/guide.md) |
+| 1845 | X | Admission | Composition de mathématiques (Lyon) | [md](1845/x/x_admission_composition-mathematique-lyon_1845/brut.md) | [md](1845/x/x_admission_composition-mathematique-lyon_1845/guide.md) |
+| 1845 | X | Admission | Composition de mathématiques (Paris, 4e série) | [md](1845/x/x_admission_composition-mathematique-paris-quatrieme-serie_1845/brut.md) | [md](1845/x/x_admission_composition-mathematique-paris-quatrieme-serie_1845/guide.md) |
+| 1845 | X | Admission | Composition de mathématiques (Paris, 5e série) | [md](1845/x/x_admission_composition-mathematique-paris-cinquieme-serie_1845/brut.md) | [md](1845/x/x_admission_composition-mathematique-paris-cinquieme-serie_1845/guide.md) |
+| 1845 | X | Admission | Composition de mathématiques (Paris, 8e série) | [md](1845/x/x_admission_composition-mathematique-paris-huitieme-serie_1845/brut.md) | [md](1845/x/x_admission_composition-mathematique-paris-huitieme-serie_1845/guide.md) |
+| 1845 | X | Admission | Composition de mathématiques (Paris, 3e série) | [md](1845/x/x_admission_composition-mathematique-paris-troisieme-serie_1845/brut.md) | [md](1845/x/x_admission_composition-mathematique-paris-troisieme-serie_1845/guide.md) |
+| 2023 | INSP | Interne | Question contemporaine | [md](2023/insp/insp_interne_question-contemporaine_2023/brut.md) | [md](2023/insp/insp_interne_question-contemporaine_2023/guide.md) |
+| 2023 | INSP | Troisième concours | Question contemporaine | [md](2023/insp/insp_troisieme-concours_question-contemporaine_2023/brut.md) | [md](2023/insp/insp_troisieme-concours_question-contemporaine_2023/guide.md) |
+| 2024 | INSP | Interne | Question contemporaine | [md](2024/insp/insp_interne_question-contemporaine_2024/brut.md) | [md](2024/insp/insp_interne_question-contemporaine_2024/guide.md) |
+| 2024 | INSP | Troisième concours | Question contemporaine | [md](2024/insp/insp_troisieme-concours_question-contemporaine_2024/brut.md) | [md](2024/insp/insp_troisieme-concours_question-contemporaine_2024/guide.md) |

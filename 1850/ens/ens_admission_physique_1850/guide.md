@@ -1,5 +1,7 @@
 # École normale — Physique 1850 · Corrigé guidé
 
+**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+
 > Corrigé rédigé par IA. Proposition de solution non officielle.
 
 ## Présentation du sujet

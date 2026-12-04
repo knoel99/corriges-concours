@@ -1,5 +1,7 @@
 # École polytechnique — Géométrie descriptive, Paris 1856 · Corrigé guidé
 
+**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+
 > Corrigé rédigé par IA. Proposition de solution non officielle.
 
 ## Présentation du sujet
