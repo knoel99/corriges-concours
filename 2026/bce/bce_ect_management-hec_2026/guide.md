@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
+
+**Relecture antérieure** · configuration non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **Cadre.** Épreuve de management et sciences de gestion de la voie technologique (code sujet 299, conception HEC Paris), jeudi 23 avril 2026, 4 heures. Aucun document ; calculatrices limitées à quelques modèles de collège (TI 30XB, TI 36X Pro, Casio FX 92). Le sujet compte 21 pages : un contexte, trois dossiers, **12 questions** et **18 annexes**. Selon le rapport 2026 : 1 130 copies, moyenne 10,47, médiane 10, écart type 3,87, notes de 0 à 20.
@@ -240,12 +246,12 @@ $$
 \text{Coût de revient unitaire} = \frac{18\,250}{1\,000} = \boxed{18{,}25\ \text{€}}
 $$
 
-**Résultat unitaire et taux de marge.** Le prix de vente est de 20,83 € HT :
+**Résultat unitaire et part du prix de vente.** Le prix de vente est de 20,83 € HT :
 
 $$
 \begin{aligned}
 \text{Résultat unitaire} &= 20{,}83 - 18{,}25 = 2{,}58\ \text{€} \\
-\text{Taux de marge sur prix de vente} &= \frac{2{,}58}{20{,}83} \approx 12{,}4\ \%
+\text{Résultat unitaire rapporté au prix HT} &= \frac{2{,}58}{20{,}83} \approx 12{,}4\ \%
 \end{aligned}
 $$
 
@@ -261,7 +267,7 @@ $$
 
 - Le coût de WEAVE est environ cinq fois celui de la *fast fashion* et 1,5 à 1,8 fois celui des marques *premium*. Il s'explique par les choix stratégiques : coton bio certifié, tissu épais, fabrication au Portugal avec une main-d'œuvre mieux payée, petites séries (1 000 pièces) qui chargent davantage de frais fixes par unité. Les matières et la main-d'œuvre directe pèsent à elles seules 15,45 € sur 18,25 €.
 - La marge est très faible, à l'inverse du secteur, et c'est voulu : WEAVE vend « au meilleur prix possible » (annexe 13), sans promotion ni publicité, et son prix n'intègre presque que des coûts réels (« des salaires, c'est tout », annexe 14). Le prix est cohérent avec la stratégie de différenciation accessible : deux fois celui de la *fast fashion*, deux fois moins que le *premium*.
-- Cette faible marge est un risque : une hausse du prix du coton ou des salaires, ou une baisse des volumes, rendrait le produit déficitaire. Elle ne laisse aucune place aux soldes, ce qui confirme que le refus des promotions est aussi une contrainte économique (annexe 13 : « Pour pouvoir proposer des promotions sans faire faillite, il faudrait qu'on augmente nos prix »).
+- Cette faible marge est un risque : à 20,83 € HT, une hausse du coût complet de 2,58 € par unité annulerait le résultat. À coût constant, une remise de 10 % laisserait environ 0,50 € par pièce, tandis qu’une remise de 15 % entraînerait une perte d’environ 0,54 €. La marge de manœuvre commerciale est donc étroite (annexe 13 : « Pour pouvoir proposer des promotions sans faire faillite, il faudrait qu'on augmente nos prix »).
 - Les charges indirectes (2 800 € au total) sont modestes ; le coût est dominé par les charges directes, ce qui oriente les leviers de réduction vers les achats de matière et la productivité de la confection.
 
 > [!METHODE]
