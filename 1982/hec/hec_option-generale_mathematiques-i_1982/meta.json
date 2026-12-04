@@ -1,0 +1,46 @@
+{
+  "slug": "hec_option-generale_mathematiques-i_1982",
+  "epreuve": {
+    "concours": "HEC",
+    "filiere": "Option générale",
+    "matiere": "Mathématiques I",
+    "annee": 1982
+  },
+  "questions": 21,
+  "redaction": "IA (GPT-6.2 Astra Ultra ultrafast)",
+  "figures": [
+    {
+      "fichier": "figures/repartition-angle.svg",
+      "legende": "Fonction de répartition de l’angle."
+    },
+    {
+      "fichier": "figures/secteurs-r0.svg",
+      "legende": "Probabilités par secteur pour r nul."
+    },
+    {
+      "fichier": "figures/secteurs-r3.svg",
+      "legende": "Probabilités par secteur après décalage."
+    }
+  ],
+  "sources": {
+    "sujet": "https://major-prepa.com/wp-content/uploads/2024/03/HEC_Maths_1_1982_G.pdf",
+    "sujet_sha256": "d1e75a79ddf08103b37de1ee12634829d9ad278a32bb8fda44744a010b286e6c",
+    "page_archive": "https://major-prepa.com/mathematiques/annales-historiques-maths-i-hec-s-1978-1999/",
+    "nature_sujet": "Transcription secondaire du sujet historique de 1982, publiée par Major-Prépa.",
+    "rapport_jury": null
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "session": "hec_generation",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction des deux éditions à partir des trois pages du sujet."
+    }
+  ]
+}
