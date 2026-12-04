@@ -119,11 +119,22 @@ def interventions_editoriales(meta: dict) -> list[dict]:
     ]
 
 
-def signatures_qualifiantes(meta: dict) -> set[str]:
+def est_astra_qualifiant(entree: dict, autoriser_xhigh: bool) -> bool:
+    if est_astra_ultra(entree):
+        return True
+    return (
+        autoriser_xhigh
+        and entree.get("effort") == "xhigh"
+        and entree.get("vitesse") == "ultrafast"
+        and str(entree.get("modele") or "").casefold() in {"gpt-6.2-astra", "gpt-6.2 astra"}
+    )
+
+
+def signatures_qualifiantes(meta: dict, autoriser_xhigh: bool = False) -> set[str]:
     signatures = set()
     for entree in meta.get("contributions", []):
         role = PHASES.get(entree.get("phase"))
-        if not role or not est_astra_ultra(entree):
+        if not role or not est_astra_qualifiant(entree, autoriser_xhigh):
             continue
         if entree.get("tour") is not None:
             role += f" (tour {entree['tour']})"
@@ -131,7 +142,8 @@ def signatures_qualifiantes(meta: dict) -> set[str]:
         if vitesse and vitesse.lower() in {"standard", "ultrafast", "fast"}:
             vitesse = vitesse.lower()
         fin = f" {vitesse}" if vitesse else " · vitesse non renseignée"
-        signatures.add(f"**{role}** · GPT-6.2 Astra Ultra{fin}")
+        effort = "xhigh" if entree.get("effort") == "xhigh" else "Ultra"
+        signatures.add(f"**{role}** · GPT-6.2 Astra {effort}{fin}")
     return signatures
 
 
@@ -148,7 +160,7 @@ def editions_retirees() -> dict[str, list[tuple[str, str]]]:
     return editions
 
 
-def verifier_paire(dossier: Path) -> tuple[str, set[str]]:
+def verifier_paire(dossier: Path, autoriser_xhigh: bool = False) -> tuple[str, set[str]]:
     fichiers = [dossier / f for f in ("meta.json", "brut.md", "guide.md")]
     if not all(f.is_file() for f in fichiers):
         return "paire absente ou incomplète", set()
@@ -159,13 +171,13 @@ def verifier_paire(dossier: Path) -> tuple[str, set[str]]:
         ):
             return "édition retirée du bilan après contrôle du sujet", set()
     meta = json.loads(fichiers[0].read_text(encoding="utf-8"))
-    signatures = signatures_qualifiantes(meta)
+    signatures = signatures_qualifiantes(meta, autoriser_xhigh)
     if not signatures:
         return "intervention Astra Ultra à effectuer ou documenter", set()
     for entree in reversed(interventions_editoriales(meta)):
-        if est_astra_ultra(entree) and entree.get("phase") in PHASES:
+        if est_astra_qualifiant(entree, autoriser_xhigh) and entree.get("phase") in PHASES:
             break
-        if not est_astra_ultra(entree) and entree.get("modifications") is not False:
+        if not est_astra_qualifiant(entree, autoriser_xhigh) and entree.get("modifications") is not False:
             return "édition modifiée depuis la dernière rédaction ou révision Astra Ultra", set()
     if SLUG.fullmatch(dossier.name):
         # La publication du site construit la clé des textes et PDF à partir de la matière.
@@ -336,7 +348,7 @@ def texte_hors_signatures(markdown: str) -> str:
     return lignes[0]
 
 
-def edition_attribuee_depuis(dossier: Path, base: str) -> bool:
+def edition_attribuee_depuis(dossier: Path, base: str, autoriser_xhigh: bool = False) -> bool:
     """Vérifie qu’une modification du contenu possède sa propre intervention signée."""
     chemin = dossier.relative_to(RACINE).as_posix()
     noms = subprocess.check_output(
@@ -368,7 +380,7 @@ def edition_attribuee_depuis(dossier: Path, base: str) -> bool:
         anterieures = sum(objet(e) == objet_courant for e in avant)
         if (
             occurrences > anterieures
-            and est_astra_ultra(derniere)
+            and est_astra_qualifiant(derniere, autoriser_xhigh)
             and (derniere.get("agent") or derniere.get("session"))
         ):
             return True
@@ -413,6 +425,9 @@ def main() -> int:
         "--exiger", action="store_true", help="échouer si une épreuve reste à couvrir"
     )
     args = parser.parse_args()
+    # La validation d'une modification accepte également Astra xhigh ultrafast.
+    # Le bilan global conserve le périmètre Astra Ultra.
+    autoriser_xhigh = bool(args.depuis)
     perimetre = registre()
     if args.depuis or args.slugs:
         perimetre.update(exemples_documentes(perimetre))
@@ -435,8 +450,8 @@ def main() -> int:
     def ligne(slug):
         banque = slug.split("_", 1)[0]
         dossier = RACINE / slug[-4:] / banque / slug
-        local, signatures = verifier_paire(dossier)
-        if args.depuis and signatures and not edition_attribuee_depuis(dossier, base):
+        local, signatures = verifier_paire(dossier, autoriser_xhigh)
+        if args.depuis and signatures and not edition_attribuee_depuis(dossier, base, autoriser_xhigh):
             local, signatures = "modification du corrigé sans nouvelle attribution Astra Ultra", set()
         fiche = fiche_site(slug)
         site = "non vérifié"
