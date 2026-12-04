@@ -1,0 +1,39 @@
+{
+  "slug": "hec_concours-dadmission_mathematiques-ii_1979",
+  "epreuve": {
+    "concours": "HEC",
+    "filiere": "Concours d’admission",
+    "matiere": "Mathématiques II",
+    "annee": 1979
+  },
+  "questions": 17,
+  "redaction": "IA (GPT-6.2 Astra Ultra ultrafast)",
+  "figures": [],
+  "sources": {
+    "sujet": "https://baptiste-gorin.fr/AnnalesEC/HEC2_1978-2023.pdf#page=3",
+    "recueil": "https://baptiste-gorin.fr/AnnalesEC/HEC2_1978-2023.pdf",
+    "recueil_sha256": "c8bca0df3f803a8d5564bad19e0f85724baf7175d67368aa01da30717cc0b7d2",
+    "pages_pdf": [
+      3,
+      4
+    ],
+    "date_epreuve": "1979-05-09",
+    "nature_sujet": "Fac-similé de l’épreuve dans le recueil de Baptiste Gorin. La garde indique le concours d’admission HEC sans préciser d’option.",
+    "rapport_jury": null,
+    "transcription_complementaire": "https://major-prepa.com/wp-content/uploads/2024/03/HEC_Maths_II_1979_G.pdf"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "session": "hec_generation",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction originale des deux éditions après lecture des deux pages du fac-similé."
+    }
+  ]
+}
