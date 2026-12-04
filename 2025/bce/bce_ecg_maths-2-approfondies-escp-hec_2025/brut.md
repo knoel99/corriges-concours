@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
+
+**Relecture antérieure** · configuration non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 Épreuve de mathématiques 2 approfondies, conception ESCP BS – HEC Paris, voie générale, 4 heures, calculatrice interdite. Trois parties, 41 questions (sous-questions comprises).
 
 ---
@@ -27,7 +33,7 @@ def simul(n):
 
 **(c)** `f(n, N)` calcule la moyenne de $N$ réalisations indépendantes de $S_n^2$, moins $n^2$. $S_n^2$ admet une variance : la loi normale a des moments de tout ordre (transfert), donc $S_n^4$, polynôme en les $X_i$ indépendantes, admet une espérance.
 
-D'après la loi faible des grands nombres, cette moyenne empirique approche $\mathbb{E}(S_n^2)$ pour $N=50000$. Comme $n^2=\mathbb{E}(S_n)^2$ (question (a)), `f(n, 50000)` est une valeur approchée de :
+D'après la loi faible des grands nombres, cette moyenne empirique approche $\mathbb{E}(S_n^2)$ pour $N=50000$. À $n$ fixé, si les simulations sont indépendantes, l’estimateur est sans biais. Sa variance est $\mathbb V(S_n^2)/N$. Le nombre $N=50\,000$ réduit la dispersion, sans transformer les points du graphique en valeurs exactes. Comme $n^2=\mathbb{E}(S_n)^2$ (question (a)), `f(n, 50000)` est une valeur approchée de :
 
 $$\mathbb{E}(S_n^2)-\mathbb{E}(S_n)^2=\mathbb{V}(S_n).$$
 
