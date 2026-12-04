@@ -1,0 +1,37 @@
+{
+  "slug": "ena_externe_question-contemporaine_2019",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Externe",
+    "matiere": "Question contemporaine",
+    "annee": 2019
+  },
+  "intitule": "Agir selon l’opinion",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/Archives%20ENA/Concours%20externe/Sujets%202019/ce_2019_question_contemporaine.pdf",
+    "sujet_sha256": "dadfecb7e7e93368493d8568200c44a238e6c7e4d49b9c1dda345b0f4f519a55",
+    "meilleure_copie": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/Archives%20ENA/Concours%20externe/Meilleures%20copies%202019/ce_2019_question_contemporaine.pdf",
+    "meilleure_copie_sha256": "61366be4b4dcf0f55000e4bb86c6e69016a196cdaa3c08ef8c863073a6160ca6",
+    "rapport": "https://svr225016.actimage.net/content/download/162263/2665134/version/2/file/Rapport%20de%20la%20Pr%C3%A9sidente%20des%20jurys%20des%20concours%20d%27entr%C3%A9e%20%C3%A0%20l%27Ecole%20Nationale%20dAdministration%202019.pdf",
+    "rapport_sha256": "dbc4fa30dd917d4693f7d271d018226a49f2758ced26a060776cd9827a0eb99f",
+    "rapport_pages": "27–28 (pagination imprimée)"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation complète et du plan commenté à partir du sujet de cette session.",
+      "session": "ena_suite"
+    }
+  ]
+}
