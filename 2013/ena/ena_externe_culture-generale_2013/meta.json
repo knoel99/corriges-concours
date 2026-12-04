@@ -1,0 +1,52 @@
+{
+  "slug": "ena_externe_culture-generale_2013",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Externe",
+    "matiere": "Culture générale",
+    "annee": 2013
+  },
+  "intitule": "Pensez-vous que cette phrase de Paul Valéry, énoncée en 1919 : « Nous autres, civilisations, nous savons maintenant que nous sommes mortelles » s’applique aujourd’hui à l’Europe ?",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://svr225016.actimage.net/content/download/162269/2665242/version/2/file/rapport%20concours%202013.pdf",
+    "sujet_sha256": "2eeb31b94315a54e2cdb8c50fef1e186118c0a13987cd338a68ead8512071e03",
+    "sujet_pages": "22",
+    "sujet_provenance": "Énoncé transcrit dans le rapport officiel de la session.",
+    "rapport": "https://svr225016.actimage.net/content/download/162269/2665242/version/2/file/rapport%20concours%202013.pdf",
+    "rapport_sha256": "2eeb31b94315a54e2cdb8c50fef1e186118c0a13987cd338a68ead8512071e03",
+    "rapport_pages": "22–23 (pagination PDF)",
+    "references": [
+      "https://www.coe.int/fr/web/human-rights-convention/amendments-to-the-convention"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "high",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction du corrigé brut et du corrigé guidé depuis le sujet et les observations du jury de l’épreuve."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Distinction entre civilisation et Union européenne, comparaison avec l’Égypte et la Chine, séparation de la Convention de 1950 et du recours direct à la Cour en 1998. Rattachement des références et du lien paginé vers le jury.",
+      "session": "ena_insp_generation"
+    }
+  ]
+}

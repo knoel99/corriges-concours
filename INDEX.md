@@ -1265,3 +1265,17 @@
 | 2020 | ENA | Externe | Question contemporaine | [md](2020/ena/ena_externe_question-contemporaine_2020/brut.md) | [md](2020/ena/ena_externe_question-contemporaine_2020/guide.md) |
 | 2021 | ENA | Interne | Question contemporaine | [md](2021/ena/ena_interne_question-contemporaine_2021/brut.md) | [md](2021/ena/ena_interne_question-contemporaine_2021/guide.md) |
 | 2015 | ENA | Externe | Question contemporaine | [md](2015/ena/ena_externe_question-contemporaine_2015/brut.md) | [md](2015/ena/ena_externe_question-contemporaine_2015/guide.md) |
+| 1979 | HEC | Option générale | Mathématiques I | [md](1979/hec/hec_option-generale_mathematiques-i_1979/brut.md) | [md](1979/hec/hec_option-generale_mathematiques-i_1979/guide.md) |
+| 1980 | HEC | Option générale | Mathématiques I | [md](1980/hec/hec_option-generale_mathematiques-i_1980/brut.md) | [md](1980/hec/hec_option-generale_mathematiques-i_1980/guide.md) |
+| 1981 | HEC | Option générale | Mathématiques I | [md](1981/hec/hec_option-generale_mathematiques-i_1981/brut.md) | [md](1981/hec/hec_option-generale_mathematiques-i_1981/guide.md) |
+| 1947 | ENA | Premier et second concours | Culture générale | [md](1947/ena/ena_premier-et-second-concours_culture-generale_1947/brut.md) | [md](1947/ena/ena_premier-et-second-concours_culture-generale_1947/guide.md) |
+| 1948 | ENA | Premier et second concours | Culture générale | [md](1948/ena/ena_premier-et-second-concours_culture-generale_1948/brut.md) | [md](1948/ena/ena_premier-et-second-concours_culture-generale_1948/guide.md) |
+| 2013 | ENA | Externe | Culture générale | [md](2013/ena/ena_externe_culture-generale_2013/brut.md) | [md](2013/ena/ena_externe_culture-generale_2013/guide.md) |
+| 2016 | ENA | Externe | Question contemporaine | [md](2016/ena/ena_externe_question-contemporaine_2016/brut.md) | [md](2016/ena/ena_externe_question-contemporaine_2016/guide.md) |
+| 2025 | INSP | Interne | Question contemporaine | [md](2025/insp/insp_interne_question-contemporaine_2025/brut.md) | [md](2025/insp/insp_interne_question-contemporaine_2025/guide.md) |
+| 2025 | INSP | Troisième concours | Question contemporaine | [md](2025/insp/insp_troisieme-concours_question-contemporaine_2025/brut.md) | [md](2025/insp/insp_troisieme-concours_question-contemporaine_2025/guide.md) |
+| 2026 | INSP | Interne | Question contemporaine | [md](2026/insp/insp_interne_question-contemporaine_2026/brut.md) | [md](2026/insp/insp_interne_question-contemporaine_2026/guide.md) |
+| 2026 | INSP | Troisième concours | Question contemporaine | [md](2026/insp/insp_troisieme-concours_question-contemporaine_2026/brut.md) | [md](2026/insp/insp_troisieme-concours_question-contemporaine_2026/guide.md) |
+| 1850 | ENS | Admission | Physique | [md](1850/ens/ens_admission_physique_1850/brut.md) | [md](1850/ens/ens_admission_physique_1850/guide.md) |
+| 1856 | X | Admission | Composition française (Paris) | [md](1856/x/x_admission_composition-francaise-paris_1856/brut.md) | [md](1856/x/x_admission_composition-francaise-paris_1856/guide.md) |
+| 1856 | X | Admission | Géométrie descriptive (Paris) | [md](1856/x/x_admission_geometrie-descriptive-paris_1856/brut.md) | [md](1856/x/x_admission_geometrie-descriptive-paris_1856/guide.md) |

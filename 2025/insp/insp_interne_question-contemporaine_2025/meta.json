@@ -1,0 +1,52 @@
+{
+  "slug": "insp_interne_question-contemporaine_2025",
+  "epreuve": {
+    "concours": "INSP",
+    "filiere": "Interne",
+    "matiere": "Question contemporaine",
+    "annee": 2025
+  },
+  "intitule": "Les mutations du travail au risque de la dérégulation.",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/Sujets%202025/Voie%20g%C3%A9n%C3%A9rale/1_2025_ci_question_contemporaine.pdf",
+    "sujet_sha256": "e3d8158b7a9c193435f8262c69d585dba4c2f03cfcf84046eb8f30e5d49e86e1",
+    "sujet_pages": "1",
+    "rapport": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_la_presidente_des_jurys_de_concours_insp_2025.pdf",
+    "rapport_sha256": "689e199bd2d70c11c1b20a14a2f3141284bf3b1044395bed47e7fac19dc46a99",
+    "rapport_pages": "16–17 (pagination PDF)",
+    "references": [
+      "https://www.courdecassation.fr/toutes-les-actualites/2020/03/04/uber-et-requalification-de-la-prestation-dun-chauffeur-en-contrat",
+      "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32024L2831"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "high",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction du corrigé brut et du corrigé guidé depuis le sujet et les observations du jury de l’épreuve."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Contrôle de la commande de note, de l’emploi public, de la jurisprudence sur le travail via une plateforme et de la portée de la directive de 2024 à la date du concours. Rattachement des références et du lien paginé vers le jury.",
+      "session": "ena_insp_generation"
+    }
+  ]
+}
