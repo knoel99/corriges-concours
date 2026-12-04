@@ -1,0 +1,41 @@
+{
+  "slug": "ens-psl_selection-internationale-lettres_sociologie-le-conseil-et-les-dispositifs-de-jugement-oral_2023",
+  "epreuve": {
+    "concours": "ENS-PSL",
+    "filiere": "Sélection internationale Lettres",
+    "matiere": "Sociologie — le conseil et les dispositifs de jugement (oral)",
+    "annee": 2023,
+    "modalite": "oral"
+  },
+  "intitule": "Sociologie — le conseil et les dispositifs de jugement (oral)",
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/sites/default/files/oral-3.pdf",
+    "sujet_sha256": "357eb39fc3fb1e86c351110a9b5fe9766b50bff2253a87d33f429ba194856b4a",
+    "sujet_provenance": "Consigne et extrait signés et publiés par l’ENS. Le sujet donne le thème du projet de recherche individuel. Le projet illustratif du corrigé est une proposition originale."
+  },
+  "figures": [],
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la solution et de l’accompagnement guidé à partir du sujet vérifié.",
+      "session": "ulm_saclay"
+    }
+  ]
+}
