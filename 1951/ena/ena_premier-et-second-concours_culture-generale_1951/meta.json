@@ -1,0 +1,41 @@
+{
+  "slug": "ena_premier-et-second-concours_culture-generale_1951",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Premier et second concours",
+    "matiere": "Culture générale",
+    "annee": 1951
+  },
+  "intitule": "Les socialismes empruntent-ils aux nationalismes, et les nationalismes aux socialismes ? Ces deux évolutions ont-elles des effets comparables ?",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.pressesdesciencespo.fr/resources/titles/27246100260440/extras/AnnexesenLigne_Oger.pdf",
+    "sujet_sha256": "46d4a2da9648e4db7e13d82e6518186e0812550c7eaae34397631675adbc2481",
+    "sujet_pages": "5",
+    "sujet_provenance": "Transcription dans l’annexe 2 de Claire Oger, Le Façonnage des élites de la République, Presses de Sciences Po, 2008. Ligne de la session sur la page 5 du PDF.",
+    "rapport": null,
+    "references": [
+      "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/jean-jaures-et-la-paix",
+      "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/coll-9-health1/health-01/",
+      "https://www.constitutionofindia.net/constitution/constitution-of-india-1950/",
+      "https://encyclopedia.ushmm.org/content/en/article/foundations-of-the-nazi-state"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "xhigh",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la composition et du guide à partir de la transcription de la session. Exemples historiquement accessibles avant la session."
+    }
+  ],
+  "intitule_reformule": true
+}
