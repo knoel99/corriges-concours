@@ -1279,3 +1279,4 @@
 | 1850 | ENS | Admission | Physique | [md](1850/ens/ens_admission_physique_1850/brut.md) | [md](1850/ens/ens_admission_physique_1850/guide.md) |
 | 1856 | X | Admission | Composition française (Paris) | [md](1856/x/x_admission_composition-francaise-paris_1856/brut.md) | [md](1856/x/x_admission_composition-francaise-paris_1856/guide.md) |
 | 1856 | X | Admission | Géométrie descriptive (Paris) | [md](1856/x/x_admission_geometrie-descriptive-paris_1856/brut.md) | [md](1856/x/x_admission_geometrie-descriptive-paris_1856/guide.md) |
+| 1982 | HEC | Option générale | Mathématiques I | [md](1982/hec/hec_option-generale_mathematiques-i_1982/brut.md) | [md](1982/hec/hec_option-generale_mathematiques-i_1982/guide.md) |

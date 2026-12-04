@@ -284,9 +284,7 @@ Pour chaque $z>-1$, on choisit $-1<a<z$. Le raisonnement vaut pour tout $h$ asse
 
 La courbe est positive, décroissante, d'asymptote verticale $z=-1$ et d'asymptote horizontale $y=0$ à droite. Elle passe par $(0,-\ln(1-x_0))$. Dans l'expression de $g'$, $t^z$ diminue quand $z$ augmente tandis que $\ln t<0$. Donc $g'$ est strictement croissante et la courbe est **strictement convexe**. Voici un tracé en repère orthonormé pour $x_0=1/2$.
 
-## [Graphe de g pour x₀ = 1/2, asymptote verticale en −1 et horizontale en 0](figures/graphe-integrale.svg)
-
-
+![Graphe de g pour x₀ = 1/2, asymptote verticale en −1 et horizontale en 0](figures/graphe-integrale.svg)
 
 ## Bilan
 
