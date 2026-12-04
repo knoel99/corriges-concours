@@ -1,0 +1,39 @@
+{
+  "slug": "insp_externe_question-contemporaine_2023",
+  "epreuve": {
+    "concours": "INSP",
+    "filiere": "Externe",
+    "matiere": "Question contemporaine",
+    "annee": 2023
+  },
+  "intitule": "Aménagement du territoire et mondialisation : enjeux et perspectives.",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/sujet-concours-externe-2023-question-contemporaine.pdf",
+    "sujet_sha256": "480f27b99b44e6d0ffadb41ac0965b6fdb74252a44e70a11388046dba363ec55",
+    "rapport_jury": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_mme_hayet_zeggar_presidente_des_jurys_de_concours_2023.pdf",
+    "rapport_sha256": "60f1366286583017eb2ec9cc5c12074ce04aed2fa600f8628ea5eaee96727a38",
+    "pages_rapport": "23–27",
+    "meilleure_copie": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/ce_2023_meilleure_copie_question_contemporaine.pdf",
+    "meilleure_copie_sha256": "cab1b845af63713c6f5c653858e22a8d8155acde82bd3cd1aad64adb8511d5b3",
+    "references": [
+      "https://anct.gouv.fr/actualites/avec-france-ruralites-nous-voulons-aller-encore-plus-loin"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction originale du corrigé brut et du corrigé guidé à partir du sujet et des observations du jury de l’externe. Contrôle du rattachement de la meilleure copie institutionnelle.",
+      "session": "insp_suite"
+    }
+  ]
+}
