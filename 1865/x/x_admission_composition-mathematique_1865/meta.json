@@ -1,0 +1,42 @@
+{
+  "slug": "x_admission_composition-mathematique_1865",
+  "epreuve": {
+    "concours": "X",
+    "filiere": "Admission",
+    "matiere": "Composition mathématique",
+    "annee": 1865
+  },
+  "questions": 2,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://www.numdam.org/item/NAM_1865_2_4__425_1.pdf",
+    "rapport_jury": "https://www.numdam.org/item/NAM_1866_2_5__31_1.pdf",
+    "sha256_sujet": "9635db3f9a5c14915644140300b9e739b1f50fc95084cbc82888b88f9214a2eb",
+    "sha256_rapport": "28ac5f96ff8f88927344d94ef1e47bebf183d0207208c6d6a3c60e1ccc187a65",
+    "page_source": "https://www.numdam.org/item/NAM_1865_2_4__425_1/",
+    "sujet_provenance": "Nouvelles annales de mathématiques, 2e série, tome 4 (1865), page 425. Le lieu des centres de cercles passant par le foyer est la composition de mathématiques, donnée avant l’épreuve distincte de géométrie descriptive et le calcul trigonométrique.",
+    "copie_candidate": "https://www.numdam.org/item/NAM_1866_2_5__21_0.pdf",
+    "sha256_copie_candidate": "4a83fd7ad83c5f8f2028d8bedcef1faea9dfd3b541e0b9ae08d83764201847ff",
+    "copie_candidate_provenance": "Composition de Paul Moëssard. La note éditoriale de la page 27 indique que sa copie a obtenu 19. Aucun classement individuel de cette épreuve n’est attesté."
+  },
+  "figures": [
+    {
+      "fichier": "figures/regions-des-centres.svg",
+      "question": "Régions du plan",
+      "legende": "Plan des centres des circonférences passant par le foyer. La boucle contient les centres sans intersection réelle ; la zone entre les branches infinies contient ceux à quatre intersections réelles."
+    }
+  ],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Composition de mathématiques 1865. Vérification du sujet, de la copie de Paul Moëssard notée 19 et des remarques sur la correction. Classement des régions et des centres frontières, boucle, branches infinies et nœud bitangent, figure originale.",
+      "fournisseur": "codex",
+      "session": "x_anciens"
+    }
+  ]
+}
