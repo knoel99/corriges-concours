@@ -1,0 +1,44 @@
+{
+  "slug": "insp_interne_question-contemporaine_2022",
+  "epreuve": {
+    "concours": "INSP",
+    "filiere": "Interne",
+    "matiere": "Question contemporaine",
+    "annee": 2022
+  },
+  "intitule": "L’usage de la violence",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/sujet-concours-interne-2022-question-contemporaine.pdf",
+    "sujet_sha256": "96873a6e9759bdc988f28f53a005126f26917823ca1821ab001a0a4a9819275b",
+    "sujet_pages": "1–12",
+    "rapport": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_m_alain_beretz_president_des_jurys_de_concours_de_2022_0.pdf",
+    "rapport_sha256": "b3665d7d22f9881bdad606dc9d0fdeb47f21c4a70c5f5e2a0712523ddfa005b6",
+    "rapport_pages": "34–36 (pagination PDF)",
+    "documents_du_dossier": [
+      "1. Wolfgang Sofsky, Traité de la violence, Gallimard, 2015, pages 29 à 31, extrait.",
+      "2. Steven Pinker, La Part d’ange en nous, histoire de la violence et de son déclin, Les Arènes, 2017, pages 367 et 368, extrait.",
+      "3. Éléments statistiques. Interstats, Insécurité et délinquance en 2021, n° 41, janvier 2022. Géographie de la délinquance à l’échelle communale, n° 44, mars 2022. Les violences conjugales enregistrées par les services de sécurité en 2020, n° 19, novembre 2021. Catherine Cavalin, Maïté Albagly, Claude Mugnier, Marc Nectoux avec Claude Bauduin, estimation des coûts pour 2012, Bulletin épidémiologique hebdomadaire 22-23, 19 juillet 2016.",
+      "4. Jean-Baptiste Juillard, La violence contre les élus : un nouveau mal démocratique ?, The Conversation, 18 avril 2022, extraits."
+    ],
+    "references": [
+      "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028285901/2022-03-02"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "xhigh",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction du brut et du guidé à partir du sujet officiel, de ses documents et des observations du jury pour cette voie."
+    }
+  ]
+}
