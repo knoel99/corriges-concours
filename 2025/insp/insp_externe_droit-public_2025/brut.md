@@ -2,6 +2,14 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction** · Claude Opus 4.8 High standard
+
+**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
+
+**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 **Problématique** : le projet de régime de responsabilité administrative du fait des systèmes d'intelligence artificielle (SIA), institué par décret et subordonnant l'indemnisation à une « erreur ou carence humaine d'une gravité particulière », est-il conforme au droit en vigueur, et quelles améliorations juridiques peut-on lui apporter ?
 
 * * *
@@ -28,7 +36,7 @@ Cette exigence s'analyse juridiquement comme la généralisation d'une **faute l
 
 **A. Un vecteur réglementaire inadéquat au regard de la répartition des compétences normatives**
 
-**La règle.** Le droit de toute victime d'obtenir réparation procède de l'article 4 de la Déclaration de 1789 : « Tout fait quelconque de l'homme, qui cause à autrui un dommage, oblige celui par la faute duquel il est arrivé à le réparer » ; « la faculté d'agir en responsabilité met en œuvre cette exigence constitutionnelle » (CC, 26 septembre 2014, n° 2014-415 QPC). Le Conseil constitutionnel réserve au **législateur** le soin d'« aménager, pour un motif d'intérêt général, les conditions dans lesquelles la responsabilité peut être engagée », d'y apporter des « exclusions ou limitations », à condition qu'il n'en résulte pas « une atteinte disproportionnée aux droits des victimes d'actes fautifs ainsi qu'au droit à un recours juridictionnel effectif » qui découle de l'article 16 de la Déclaration de 1789 (même décision ; voir aussi CC, 26 juillet 2023, n° 2023-853 DC). Cette réserve se double de l'article 34 de la Constitution, qui range dans le domaine de la loi les « garanties fondamentales accordées aux citoyens pour l'exercice des libertés publiques » et les principes fondamentaux « des obligations civiles », et de l'article 37, qui réserve au pouvoir réglementaire le domaine restant. Si la responsabilité administrative est, pour l'essentiel, d'origine prétorienne (TC, 8 février 1873, *Blanco*), la restriction d'un principe de valeur constitutionnelle ne saurait relever du pouvoir réglementaire autonome.
+**La règle.** Le droit de toute victime d'obtenir réparation procède de l'article 4 de la Déclaration de 1789 : l’article 1240 du code civil exprime en droit commun le principe de réparation du dommage causé par une faute. Sur le terrain constitutionnel, « la faculté d'agir en responsabilité met en œuvre cette exigence constitutionnelle » (CC, 26 septembre 2014, n° 2014-415 QPC). Le Conseil constitutionnel réserve au **législateur** le soin d'« aménager, pour un motif d'intérêt général, les conditions dans lesquelles la responsabilité peut être engagée », d'y apporter des « exclusions ou limitations », à condition qu'il n'en résulte pas « une atteinte disproportionnée aux droits des victimes d'actes fautifs ainsi qu'au droit à un recours juridictionnel effectif » qui découle de l'article 16 de la Déclaration de 1789 (même décision ; voir aussi CC, 26 juillet 2023, n° 2023-853 DC). Cette réserve se double de l'article 34 de la Constitution, qui range dans le domaine de la loi les « garanties fondamentales accordées aux citoyens pour l'exercice des libertés publiques » et les principes fondamentaux « des obligations civiles », et de l'article 37, qui réserve au pouvoir réglementaire le domaine restant. Si la responsabilité administrative est, pour l'essentiel, d'origine prétorienne (TC, 8 février 1873, *Blanco*), la restriction d'un principe de valeur constitutionnelle ne saurait relever du pouvoir réglementaire autonome.
 
 **Le projet.** En subordonnant — et donc en restreignant — l'engagement de la responsabilité publique à une faute d'une particulière gravité, le décret envisagé *aménage* et *limite* un principe constitutionnel.
 
@@ -55,6 +63,8 @@ Enfin, le principe de **neutralité technologique**, dégagé par l'étude du Co
 **Synthèse de la partie I.** Le dispositif envisagé est, en l'état, largement non conforme : **incompétent dans sa forme réglementaire, disproportionné au regard des articles 4 et 16 de la Déclaration de 1789, à articuler avec les exigences européennes selon leur champ et leur calendrier, et inconciliable avec des régimes jurisprudentiels de responsabilité sans faute déjà applicables aux SIA.**
 
 * * *
+
+**Décisions automatisées.** Lorsque des données personnelles sont en cause, l’article 22 du RGPD vise la décision exclusivement automatisée ayant un effet juridique ou un effet comparable d’importance. Une appréciation humaine réelle, comportant le pouvoir de modifier la proposition du système, se distingue d’une simple validation de façade. Si le droit de l’Union ou le droit national autorise une telle décision automatisée, ce droit doit prévoir des garanties appropriées. Dans les deux hypothèses, la procédure et la traçabilité permettent d’examiner l’erreur éventuelle et son lien avec le préjudice. Aucune de ces règles ne subordonne toute réparation à une faute humaine grave.
 
 **II. Un dispositif alternatif, conforme et opérationnel, articulé autour de la neutralité technologique**
 

@@ -2,6 +2,14 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction** · Claude Opus 4.8 High standard
+
+**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
+
+**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **Nature de l'épreuve.** Troisième épreuve d'admissibilité du concours externe de l'INSP (voie générale), session 2025 : une **note opérationnelle** de droit public rédigée à partir d'un dossier, en 5 heures, coefficient 4 si la matière est choisie comme majeure, 2 comme mineure. Le sujet demande, en qualité de conseiller(ère) technique auprès de la ministre déléguée chargée de l'Intelligence artificielle et du Numérique, d'apprécier la **conformité au droit en vigueur** d'un projet de réforme et de formuler des **propositions d'amélioration sur le fond**.
@@ -50,14 +58,11 @@ L'exigence d'une erreur ou carence humaine « d'une gravité particulière » es
 
 #### Solution
 
-**La règle.** L'article 4 de la Déclaration de 1789 fonde le droit à réparation : « Tout fait quelconque de l'homme, qui cause à autrui un dommage, oblige celui par la faute duquel il est arrivé à le réparer » ; « la faculté d'agir en responsabilité met en œuvre cette exigence constitutionnelle » (CC, n° 2014-415 QPC). Le Conseil constitutionnel réserve au législateur le soin d'« aménager, pour un motif d'intérêt général, les conditions dans lesquelles la responsabilité peut être engagée », d'y apporter des « exclusions ou limitations », sans « atteinte disproportionnée aux droits des victimes d'actes fautifs ainsi qu'au droit à un recours juridictionnel effectif » (article 16 de la Déclaration de 1789). L'article 34 de la Constitution range dans le domaine de la loi les « garanties fondamentales accordées aux citoyens pour l'exercice des libertés publiques » et les principes fondamentaux « des obligations civiles » ; l'article 37 réserve le reste au règlement.
+**La règle.** L'article 4 de la Déclaration de 1789 fonde le droit à réparation : l’article 1240 du code civil exprime en droit commun le principe de réparation du dommage causé par une faute. Sur le terrain constitutionnel, « la faculté d'agir en responsabilité met en œuvre cette exigence constitutionnelle » (CC, n° 2014-415 QPC). Le Conseil constitutionnel réserve au législateur le soin d'« aménager, pour un motif d'intérêt général, les conditions dans lesquelles la responsabilité peut être engagée », d'y apporter des « exclusions ou limitations », sans « atteinte disproportionnée aux droits des victimes d'actes fautifs ainsi qu'au droit à un recours juridictionnel effectif » (article 16 de la Déclaration de 1789). L'article 34 de la Constitution range dans le domaine de la loi les « garanties fondamentales accordées aux citoyens pour l'exercice des libertés publiques » et les principes fondamentaux « des obligations civiles » ; l'article 37 réserve le reste au règlement.
 
 **Le projet.** Le décret subordonne l'engagement de la responsabilité publique à une faute d'une particulière gravité : il aménage et limite un principe de valeur constitutionnelle.
 
 **Conclusion.** **Le pouvoir réglementaire est incompétent : le recours à la loi s'impose.** Un décret serait exposé à l'annulation pour excès de pouvoir. Saisir le Conseil d'État pour avis sécuriserait le texte législatif ; les modalités techniques peuvent être renvoyées au décret.
-
-> [!JURY]
-> « Peu de candidats ont su rappeler les règles de répartition des compétences entre le législateur et le pouvoir règlementaire ou les différents régimes de responsabilité administrative. » C'est le point le plus discriminant de l'épreuve : omettre la question de la compétence, ou la traiter d'une phrase, coûtait cher.
 
 ### Étape 3 — La conformité au fond : constitution, droit de l'Union, jurisprudence
 
@@ -82,11 +87,10 @@ Le règlement (UE) 2024/1689 distingue fournisseurs et déployeurs, y compris pu
 
 **3° Jurisprudentiel.** La faute simple est le droit commun ; la faute lourde ne subsiste que résiduellement (CE, 18 juillet 2018, M. O… et autres, services de renseignement). Des régimes sans faute existent déjà : « le service public hospitalier est responsable, même en l'absence de faute de sa part, des conséquences dommageables pour les usagers de la défaillance des produits et appareils de santé qu'il utilise » (CE, 9 juillet 2003, AP-HP) — ce qui couvre les SIA embarqués dans les équipements de santé — et les dommages accidentels subis par les usagers d’un ouvrage public relèvent d’une faute présumée (preuve de l'entretien normal, CE, 8 mars 1991, *Société Usinor*). Enfin, « le choix des moyens par l'administration ne doit pas rejaillir sur le droit à réparation des usagers du service public » (étude du Conseil d'État, mars 2022, principe de **neutralité technologique**) : le projet fait exactement l'inverse.
 
-> [!JURY]
-> « Le traitement du sujet a trop souvent souffert d'une absence d'effort de confrontation des différentes mesures juridiques envisagées aux principes applicables et/ou d'un défaut d'appréciation de leur conformité à ceux-ci. Les candidats ont trop souvent procédé par voie d'affirmations péremptoires ou ont apporté des réponses qui étaient insuffisamment justifiées en droit. »
-
 > [!PIEGE]
 > Ne concluez pas à la faisabilité du projet parce qu'un régime de faute lourde existe (décision M. O… et autres, 2018) : c'est l'erreur relevée par le jury. Opposez-lui la directive 2024/2853, l'arrêt AP-HP de 2003 et la neutralité technologique.
+
+**Décisions automatisées.** Lorsque des données personnelles sont en cause, l’article 22 du RGPD vise la décision exclusivement automatisée ayant un effet juridique ou un effet comparable d’importance. Une appréciation humaine réelle, comportant le pouvoir de modifier la proposition du système, se distingue d’une simple validation de façade. Si le droit de l’Union ou le droit national autorise une telle décision automatisée, ce droit doit prévoir des garanties appropriées. Dans les deux hypothèses, la procédure et la traçabilité permettent d’examiner l’erreur éventuelle et son lien avec le préjudice. Aucune de ces règles ne subordonne toute réparation à une faute humaine grave.
 
 ## Partie II — Proposer un dispositif conforme et opérationnel
 
@@ -127,12 +131,6 @@ Le règlement (UE) 2024/1689 distingue fournisseurs et déployeurs, y compris pu
 - **Proposition 4 — Action récursoire contre le fournisseur** : prévoir que l'administration, après avoir désintéressé la victime, exerce une action récursoire ou subrogatoire contre le fournisseur du SIA, lorsque les conditions du régime des produits défectueux sont réunies, en distinguant le droit applicable en 2025 de la future transposition de la directive (UE) 2024/2853. L'imputation se règle ainsi en aval, épargnant à la victime un procès contre un tiers opaque. Corollaire : des **clauses types** dans les marchés publics d'acquisition de SIA (garantie, conciliation, expert commun).
 - **Proposition 5 — Filet de solidarité** : pour les SIA à haut risque porteurs d'un aléa structurel, mobiliser la **responsabilité sans faute pour rupture d'égalité devant les charges publiques** (préjudice grave et spécial) et, subsidiairement, un **fonds d'indemnisation** inspiré de l'ONIAM (art. L. 1142-1 et L. 1142-1-1 du code de la santé publique ; CE, avis, 15 octobre 1993, *Consorts Y.*), avec déduction d'office des sommes déjà versées pour éviter les doubles indemnisations.
 
-> [!JURY]
-> Sur les propositions, le rapport met en garde contre « l'importance excessive accordée aux propositions et à leur déclinaison formelle, souvent artificielle », qui laisse « l'impression […] de l'absence de propositions utiles, déplaçant la focale vers des aspects éloignés du sujet ». Restez bref, juridique et opérationnel.
-
-> [!JURY]
-> Sur la prise de position, le rapport attend une « épreuve de réflexion personnelle » mais invite les candidats à « se garder de verser dans les affirmations péremptoires » : concluez à une non-conformité « largement » établie, nuancée (l'objectif d'intérêt général est recevable, la faute lourde demeure admise à titre résiduel), plutôt qu'à une impossibilité absolue.
-
 ## Bilan
 
 **Méthodes à retenir.**
@@ -150,3 +148,10 @@ Le règlement (UE) 2024/1689 distingue fournisseurs et déployeurs, y compris pu
 - Jurisprudence : TC, 1873, *Blanco* ; CE, 1973, *Sieur X…* (toute illégalité est fautive) ; CE, 1991, *Société Usinor* (faute présumée, entretien normal) ; CE, 2003, AP-HP (responsabilité sans faute, produits de santé) ; CE, 2007, *Arcelor* (primauté) ; CE, 2018, M. O… (faute lourde résiduelle) ; CE, avis, 1993, *Consorts Y.* (déduction des sommes versées) ; étude CE, mars 2022 (neutralité technologique).
 
 **Sujets voisins transposables.** Toute note portant sur l'aménagement d'un régime de responsabilité de la puissance publique (responsabilité hospitalière, du fait des ouvrages publics, des services publics industriels et commerciaux) se traite avec la même méthode : circonscrire le cadre, confronter le projet aux normes supérieures par syllogisme, proposer des solutions juridiquement opérationnelles.
+
+## Attentes du jury et documents de la session
+
+> [!JURY]
+> Examinez séparément la compétence de l’auteur du texte, les conditions d’engagement de la responsabilité et les obligations propres à l’usage du système. La ministre doit pouvoir identifier ce qu’elle peut faire immédiatement et ce qui exigerait un autre fondement juridique.
+
+[Sujet](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/Sujets%202025/Voie%20g%C3%A9n%C3%A9rale/3_2025_ce_ce_talents_droit_public.pdf) · [Rapport des jurys, p. 30–32](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_la_presidente_des_jurys_de_concours_insp_2025.pdf#page=30) · [Meilleure copie de l’INSP](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/concours-externe/concours-externe-2025/ce_2025_droit_public.pdf)

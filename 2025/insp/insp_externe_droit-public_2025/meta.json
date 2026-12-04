@@ -8,5 +8,67 @@
   },
   "questions": 0,
   "redaction": "IA (claude-opus-4-8), relue et révisée par IA",
-  "figures": []
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "claude-opus-4-8",
+      "fournisseur": "opus",
+      "effort": "high",
+      "vitesse": "standard",
+      "date": "2026-11-17",
+      "modifications": true,
+      "source_commit": "cad69ff00b8d9d445073018b5f0eef23adfaf22b",
+      "perimetre": "Rédaction de la copie source, d’après son jumeau de métadonnées archivé."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": "claude-opus-4-8",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-11-17",
+      "modifications": true,
+      "source_commit": "cad69ff00b8d9d445073018b5f0eef23adfaf22b",
+      "perimetre": "Production et révision des éditions brute et guidée, d’après les métadonnées du corrigé."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 2,
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "codex",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-11-17",
+      "modifications": true,
+      "source_commit": "cad69ff00b8d9d445073018b5f0eef23adfaf22b",
+      "perimetre": "Contre-lecture et corrections de fond et de forme attestées par le jumeau archivé sous le libellé générique gpt-6."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "fournisseur": "codex",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Contrôle du sujet, des deux éditions et des attentes du jury. Distinction entre le fondement constitutionnel et la formule du code civil. Qualification du traitement exclusivement automatisé et de l’aide à une décision humaine.",
+      "session": "insp_suite"
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/Sujets%202025/Voie%20g%C3%A9n%C3%A9rale/3_2025_ce_ce_talents_droit_public.pdf",
+    "sujet_sha256": "b89668953102641c7f2808565864b912da95aebccf81d3420f61a8f26d10bd8e",
+    "rapport_jury": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_la_presidente_des_jurys_de_concours_insp_2025.pdf",
+    "rapport_sha256": "689e199bd2d70c11c1b20a14a2f3141284bf3b1044395bed47e7fac19dc46a99",
+    "pages_rapport": "30–32",
+    "references": [
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj/fra"
+    ],
+    "meilleure_copie": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/concours-externe/concours-externe-2025/ce_2025_droit_public.pdf",
+    "meilleure_copie_sha256": "ff808903a16435ac3fd68d0a647197ee860395f09ffcfd66f49fcac541a36ace"
+  }
 }
