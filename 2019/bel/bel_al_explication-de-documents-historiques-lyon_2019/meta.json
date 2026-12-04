@@ -1,0 +1,42 @@
+{
+  "slug": "bel_al_explication-de-documents-historiques-lyon_2019",
+  "epreuve": {
+    "concours": "BEL",
+    "filiere": "AL",
+    "matiere": "Explication de documents historiques (Lyon)",
+    "annee": 2019,
+    "modalite": "écrit"
+  },
+  "intitule": "Installation d’hôtes sur la terre de Marnes",
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.ens-lyon.fr/sites/default/files/2019-10/2019%20Epreuves%20de%20sp%C3%A9cialit%C3%A9.pdf#page=6",
+    "sujet_sha256": "584c45c92277aefe34fd083279dd477990f7568de569a3f8d169bd44313931e2",
+    "rapport": "https://www.ens-lyon.fr/sites/default/files/2019-10/HISTOIRE_2019.pdf#page=5",
+    "rapport_sha256": "a99945d501a506bfc57061f26942bdcc452147247448517fb8b6e0ce09914949"
+  },
+  "figures": [],
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la solution et de l’accompagnement guidé à partir du sujet vérifié.",
+      "session": "ulm_saclay"
+    }
+  ]
+}
