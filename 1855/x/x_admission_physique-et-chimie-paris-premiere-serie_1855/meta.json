@@ -1,0 +1,43 @@
+{
+  "slug": "x_admission_physique-et-chimie-paris-premiere-serie_1855",
+  "epreuve": {
+    "concours": "X",
+    "filiere": "Admission",
+    "matiere": "Physique et chimie (Paris, première série)",
+    "annee": 1855,
+    "modalite": "écrit"
+  },
+  "intitule": "Physique et chimie (Paris, 1re série)",
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "xhigh",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.numdam.org/item/NAM_1855_1_14__419_1.pdf#page=3",
+    "sujet_sha256": "b9621ae3d2399251bd563978a5bda40b223708fb4688df84be8bfea10400b031",
+    "sujet_provenance": "Nouvelles annales de mathématiques, tome XIV (1855), concours d’admission à Paris. Page imprimée 420, PDF p. 3, rubrique Physique et Chimie, 1re série.",
+    "references": [
+      "https://www.numdam.org/item/NAM_1855_1_14__419_1/"
+    ]
+  },
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "xhigh",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction originale des deux versions après lecture du fac-similé et vérification de la rubrique.",
+      "session": "todo_x_ens_xhigh"
+    }
+  ]
+}
