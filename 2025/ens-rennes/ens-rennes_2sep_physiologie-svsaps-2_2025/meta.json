@@ -1,0 +1,37 @@
+{
+  "slug": "ens-rennes_2sep_physiologie-svsaps-2_2025",
+  "epreuve": {
+    "concours": "ENS Rennes",
+    "filiere": "2SEP",
+    "matiere": "Physiologie (SVSAPS 2)",
+    "annee": 2025
+  },
+  "questions": 4,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://www.ens-rennes.fr/medias/fichier/sujet-2sep-svsaps-2-physio-2025_1764946756151-pdf",
+    "sha256_sujet": "d4315407ef8b66cc0d090ae004ea42ff7ec395a638bcf185c91b9ece233f2948",
+    "page_archive": "https://www.ens-rennes.fr/admission/concours1a/2sep/concours-2sep-2025",
+    "rapport_jury": "https://www.ens-rennes.fr/medias/fichier/rapport-svsaps-2-physio-2025_1764947048778-pdf",
+    "sha256_rapport_jury": "5879406118f35c6ce6a2863c137205095a42aeeb56142ff7677e02780d0c575a",
+    "references_complementaires": [
+      "https://journals.physiology.org/doi/full/10.1152/physiol.00041.2018",
+      "https://doi.org/10.1136/BJSPORTS-2016-097331",
+      "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/IOC/Who-We-Are/Commissions/Medical-and-Scientific-Commission/Handbooks/2005_Stager.pdf"
+    ]
+  },
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "agent": "lyon_rennes",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Lecture intégrale des quatre questions et du rapport de physiologie 2025. Rédaction des mécanismes cardiovasculaires au repos, à l’effort, en immersion et après entraînement."
+    }
+  ]
+}
