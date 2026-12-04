@@ -8,5 +8,67 @@
   },
   "questions": 0,
   "redaction": "IA (claude-opus-4-8), relue et révisée par IA",
-  "figures": []
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "claude-opus-4-8",
+      "fournisseur": "opus",
+      "effort": "high",
+      "vitesse": "standard",
+      "date": "2026-11-17",
+      "modifications": true,
+      "source_commit": "cad69ff00b8d9d445073018b5f0eef23adfaf22b",
+      "perimetre": "Rédaction de la copie source, d’après son jumeau de métadonnées archivé."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": "claude-opus-4-8",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-11-17",
+      "modifications": true,
+      "source_commit": "cad69ff00b8d9d445073018b5f0eef23adfaf22b",
+      "perimetre": "Production et révision des éditions brute et guidée, d’après les métadonnées du corrigé."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 2,
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "codex",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-11-17",
+      "modifications": true,
+      "source_commit": "cad69ff00b8d9d445073018b5f0eef23adfaf22b",
+      "perimetre": "Contre-lecture et corrections de fond et de forme attestées par le jumeau archivé sous le libellé générique gpt-6."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "fournisseur": "codex",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Contrôle du sujet, des deux éditions et des attentes du jury. Procédure d’adoption et d’approbation nationale d’une décision sur les ressources propres, en distinguant consultation du Parlement européen et unanimité au Conseil.",
+      "session": "insp_suite"
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/Sujets%202025/Voie%20g%C3%A9n%C3%A9rale/2_2025_ce_ce_talents_question_economie.pdf",
+    "sujet_sha256": "9185c9ffeb0ddd37e259831d41d5f13aa5ae355298dad4e7e80ded93e82e0414",
+    "rapport_jury": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_la_presidente_des_jurys_de_concours_insp_2025.pdf",
+    "rapport_sha256": "689e199bd2d70c11c1b20a14a2f3141284bf3b1044395bed47e7fac19dc46a99",
+    "pages_rapport": "20–24",
+    "references": [
+      "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12012E311"
+    ],
+    "meilleure_copie": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/concours-externe/concours-externe-2025/ce_2025_economie.pdf",
+    "meilleure_copie_sha256": "88f8a284ea9a8dc3832773632856a365d74149963d307a5d77aa7c313c85eb6e"
+  }
 }
