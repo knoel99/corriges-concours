@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="510" viewBox="0 0 700 510" role="img" aria-labelledby="titre explication">
+  <title id="titre">Forces verticales appliquées à la perche</title>
+  <desc id="explication">La main arrière tire vers le bas en A. La main avant pousse vers le haut en B. Le poids agit vers le bas au milieu G de la perche inclinée de 60 degrés.</desc>
+  <rect width="700" height="510" fill="white"/>
+  <g font-family="sans-serif" font-size="18" fill="#13243b">
+    <line x1="185" y1="385" x2="368" y2="68" stroke="#394a54" stroke-width="8" stroke-linecap="round"/>
+    <line x1="185" y1="385" x2="302" y2="385" stroke="#7b8691" stroke-width="2" stroke-dasharray="6 4"/>
+    <path d="M239 385 A54 54 0 0 0 212 338" fill="none" stroke="#7b8691" stroke-width="2"/>
+    <text x="237" y="361">60°</text>
+    <g fill="#234078"><line x1="185" y1="390" x2="185" y2="451" stroke="#234078" stroke-width="4"/><path d="M177 445 L185 463 L193 445Z"/>
+      <line x1="203.3" y1="348" x2="203.3" y2="267" stroke="#234078" stroke-width="4"/><path d="M195.3 272 L203.3 254 L211.3 272Z"/></g>
+    <g fill="#a33a21"><line x1="276.5" y1="232" x2="276.5" y2="292" stroke="#a33a21" stroke-width="4"/><path d="M268.5 287 L276.5 305 L284.5 287Z"/></g>
+    <g fill="#15232e"><circle cx="185" cy="385" r="5"/><circle cx="203.3" cy="353.3" r="5"/><circle cx="276.5" cy="226.5" r="5"/></g>
+    <text x="162" y="386">A</text><text x="175" y="351">B</text><text x="290" y="229">G</text>
+    <text x="39" y="487">Force de la main arrière</text><text x="21" y="246">Force de la main avant</text><text x="290" y="296">Poids de la perche</text>
+    <text x="403" y="89">AB = 0,40 m</text><text x="403" y="123">AG = 2,0 m</text><text x="403" y="157">Perche entière = 4,0 m</text>
+  </g>
+</svg>
