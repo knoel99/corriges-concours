@@ -1,0 +1,38 @@
+{
+  "slug": "ena_externe_question-contemporaine_2015",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Externe",
+    "matiere": "Question contemporaine",
+    "annee": 2015
+  },
+  "intitule": "L’État doit-il être moral ?",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://svr225016.actimage.net/content/download/162267/2665206/version/1/file/Rapport%20concours%202015.pdf",
+    "meilleure_copie": null,
+    "rapport": "https://svr225016.actimage.net/content/download/162267/2665206/version/1/file/Rapport%20concours%202015.pdf",
+    "rapport_sha256": "dda0a8c6e4459aa5b7bed53e49171d2a2b6ee002344f7e3b0a348d436a239644",
+    "rapport_pages": "12 (pagination imprimée)",
+    "sujet_sha256": "dda0a8c6e4459aa5b7bed53e49171d2a2b6ee002344f7e3b0a348d436a239644",
+    "sujet_provenance": "Énoncé complet transcrit par les correcteurs dans le rapport de la session, p. 12. Dissertation sans dossier.",
+    "sujet_pages": "12"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation complète et du plan commenté à partir du sujet de cette session.",
+      "session": "ena_suite"
+    }
+  ]
+}
