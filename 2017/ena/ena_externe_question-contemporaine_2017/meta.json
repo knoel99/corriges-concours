@@ -1,0 +1,37 @@
+{
+  "slug": "ena_externe_question-contemporaine_2017",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Externe",
+    "matiere": "Question contemporaine",
+    "annee": 2017
+  },
+  "intitule": "L’État doit-il s’occuper du bonheur des citoyens ?",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/Archives%20ENA/Concours%20externe/Sujets%202017/concours_externe_2017_question_contemporaine.pdf",
+    "sujet_sha256": "30d99df21ddaba2b6af1f49415e0ef2445eb16360af6c1699ee6037b22e818a8",
+    "meilleure_copie": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/Archives%20ENA/Concours%20externe/Meilleures%20copies%202017/3_concours_externe_question_contemporaine.pdf",
+    "meilleure_copie_sha256": "53aca6c5f116ca995a33a0a551a096300e10b73862fa3c909caefd320e453e93",
+    "rapport": "https://svr225016.actimage.net/content/download/162265/2665170/version/1/file/Rapport%20du%20jury%20de%20la%20pr%C3%A9sidente%20des%20concours%202017.pdf",
+    "rapport_sha256": "7c03867bd2c459a50e634c91b712f6f777946c86935665ea3b8098a6b1c64b18",
+    "rapport_pages": "25–26 (pagination imprimée)"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation complète et du plan commenté à partir du sujet de cette session.",
+      "session": "ena_suite"
+    }
+  ]
+}
