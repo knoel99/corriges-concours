@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
+
+**Relecture antérieure** · configuration non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **Cadre.** Épreuve de management et sciences de gestion de la voie technologique (code sujet 299, conception HEC Paris), jeudi 24 avril 2025, 4 heures. Aucun document ; calculatrices limitées aux modèles TI 30XB, TI 36X Pro et Casio FX 92. Le sujet compte 20 pages : un contexte, trois dossiers, **13 questions** et **15 documents**. Selon le rapport 2025 : 1 076 copies, moyenne 9,97, écart type 3,30, notes de 0 à 20.
@@ -437,7 +443,7 @@ soit $r^2 \approx 0{,}95$ : l'ajustement linéaire explique environ 95 % de la v
 
 - les données de départ sont elles-mêmes des **prévisions** (volumes « anticipés » de 2025 à 2028) et non des ventes observées : on prolonge une hypothèse ;
 - la série ne compte que **quatre points** ;
-- la croissance n'est pas linéaire mais accélère (+ 120 %, + 59 %, + 80 % par an ; écart de + 4 700 en 2028 par rapport à la droite) : une tendance linéaire sous-estime peut-être 2029 et 2030, mais l'accélération repose sur des hypothèses optimistes ;
+- les accroissements anticipés sont de 12 000, 13 000 puis 28 000 tablettes. Les taux correspondants fluctuent entre 59 % et 120 %. Le dernier point dépasse la droite ajustée de 4 700 unités, sans permettre de savoir si les ventes de 2029 et 2030 seront sous-estimées ;
 - les facteurs qualitatifs ne sont pas intégrés : produit nouveau, concurrents déjà présents, réaction au prix, effet du référencement chez Sephora.
 
 Les prévisions de 75 500 et 92 700 tablettes sont donc des **ordres de grandeur** utiles pour planifier (passage aux grandes séries au-delà de 50 000 unités), à réviser avec les ventes réelles.
@@ -568,7 +574,7 @@ $$
 - *Charges fixes du produit* : la formule (40 000 € par an) pèse lourd à faible volume.
 - *Contraintes de production* : deux jours de séchage par série immobilisent les étuves partagées avec les autres produits.
 - *Concurrence et prix* : une baisse de prix du leader réduirait encore la marge ; la sensibilité au prix de la cible doit être vérifiée.
-- *Trésorerie et financement* : les pertes des trois premières années doivent être financées (la levée de fonds et la trésorerie de 619 034 € le permettent, question 3.4).
+- *Trésorerie et financement* : les pertes anticipées atteignent 82 670 € sur trois ans. Les 619 034 € de trésorerie nette à la clôture 2024 constituent une réserve, dont la disponibilité dépend aussi des stocks, des délais de règlement et des autres investissements. Un budget de trésorerie permettrait de vérifier le financement mois par mois.
 - *Attentes des investisseurs* : l'objectif de marge de 20 % est affiché pour eux ; les pertes initiales doivent être expliquées.
 - *Image* : un prix trop bas peut signaler une moindre qualité ; les préventes de la campagne Ulule (document 13) permettront de tester l'acceptation du prix.
 
