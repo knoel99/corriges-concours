@@ -1,0 +1,32 @@
+{
+  "slug": "x_mp_informatique-option_2000",
+  "epreuve": {
+    "concours": "X",
+    "filiere": "MP",
+    "matiere": "Informatique (option)",
+    "annee": 2000
+  },
+  "questions": 20,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://fichiers.wikiprepa.fr/data/x_option-info_mp_2000.pdf",
+    "rapport_jury": "",
+    "sha256_sujet": "1072b8834be0028b9cdbce0368aa57d743658ca61c8ca6b08706f74fceda428e",
+    "page_source": "https://www.wikiprepa.fr/concours/ecrit/x_option-info_mp_2000",
+    "sujet_provenance": "Fac-similé du cahier de la composition d’informatique de l’École polytechnique, session 2000, filière MP, hébergé par WikiPrépa. Durée de quatre heures. L’épreuve propose au choix Caml ou Pascal."
+  },
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Quatre pages du fac-similé WikiPrépa, 13 questions et leurs subdivisions. Solutions en Caml et démonstration de la borne optimale pour le test sous capacité.",
+      "fournisseur": "codex",
+      "session": "x_anciens"
+    }
+  ]
+}
