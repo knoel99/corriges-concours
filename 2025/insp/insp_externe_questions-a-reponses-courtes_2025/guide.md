@@ -2,6 +2,14 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction** · Claude Opus 4.8 High standard
+
+**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
+
+**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **Nature de l'épreuve.** Quatrième épreuve d'admissibilité du concours externe (voie générale), durée 5 heures, coefficient 3. Trois questions à réponses courtes (QRC) de poids comparable — 7, 6 et 7 points — portant respectivement sur les finances publiques (question 1), les questions sociales (question 2) et les questions européennes et internationales (question 3), accompagnées d'un dossier de huit documents (textes juridiques, extraits d'études statistiques, texte du Conseil de l'UE). L'épreuve vise un traitement concis mais structuré, interdisciplinaire, appuyé sur les documents : diagnostic clair et synthétique, et le cas échéant quelques orientations argumentées.
@@ -23,14 +31,11 @@ La question oppose deux horizons de la décision budgétaire, l'annuel et le plu
 > [!INDICATION]
 > Positionnez-vous clairement pour ou contre la suppression, en pesant avantages et inconvénients, évaluez les conséquences opérationnelles, et comparez avec d'autres systèmes budgétaires (États-Unis, Royaume-Uni, finances locales et européennes).
 
-> [!JURY]
-> Rapport 2025 (section « Questions à réponses courtes – Finances publiques », concours externe) : « les candidats devaient se positionner clairement pour ou contre la suppression de ce principe, en fournissant un argumentaire solide prenant en compte les avantages et inconvénients de chaque option ». Le jury a aussi relevé « l'absence de réponse directe à la question posée » et le « manque de définition claire du sujet ».
-
 #### Solution
 
 **Problématique** : faut-il abroger le principe d'annualité budgétaire au profit d'un cadre pluriannuel, ou le conserver en le subordonnant à une norme pluriannuelle contraignante ?
 
-L'annualité budgétaire est le principe selon lequel le budget de l'État est autorisé, voté et exécuté pour une seule année civile (article 47 de la Constitution ; loi organique relative aux lois de finances du 1er août 2001). Avec une dette publique supérieure à 3 000 milliards d'euros et un taux d'endettement supérieur à 110 % du PIB (document 1), la France n'a pas voté de budget à l'équilibre depuis 1974, ce qui nourrit le débat ouvert par la proposition de loi constitutionnelle du document 1 : donner « la primauté à la pluriannualité face à l'annualité ».
+L’article 1er de la loi organique du 1er août 2001 relative aux lois de finances définit l’exercice budgétaire comme une année civile. L’article 47 de la Constitution règle la procédure parlementaire des lois de finances. La distinction compte pour les investissements. Une autorisation d’engagement peut couvrir d’emblée un marché pluriannuel, tandis que les crédits de paiement votés pour chaque année plafonnent les paiements à effectuer pendant cet exercice (article 8 de la LOLF). Avec une dette publique supérieure à 3 000 milliards d'euros et un taux d'endettement supérieur à 110 % du PIB (document 1), la France n'a pas voté de budget à l'équilibre depuis 1974, ce qui nourrit le débat ouvert par la proposition de loi constitutionnelle du document 1 : donner « la primauté à la pluriannualité face à l'annualité ».
 
 **I. L'annualité est un principe démocratique fondateur, mais il engendre une myopie budgétaire.**
 
@@ -63,9 +68,6 @@ La question porte sur le sens du verbe « encourager » : autoriser une liberté
 > [!INDICATION]
 > Ne tranchez pas mécaniquement : pesez les avantages (consommation, recettes fiscales) et les inconvénients (coût de l'indemnisation chômage, effets d'éviction, inflation localisée, perte de compétences, coûts pour les collectivités, impact environnemental) avant de conclure.
 
-> [!JURY]
-> Rapport 2025 (section « Questions à réponses courtes – Questions sociales », concours externe) : « Le jury a autant valorisé les réponses par l’affirmative que par la négative, dès lors que la démonstration était cohérente et dûment argumentée. » Il attendait « un plan apparent, structuré et explicite (avec des titres signifiants) » et « un style neutre et factuel (des chiffres précis, plutôt que des appréciations personnelles du type "non négligeable/ élevé" etc.) ».
-
 #### Solution
 
 **Problématique** : le travail frontalier, liberté de circulation aux effets bénéfiques, mérite-t-il d'être érigé en objectif de politique publique, ou seulement d'être accompagné et régulé ?
@@ -85,9 +87,6 @@ En application du règlement (CE) n° 883/2004, le travailleur frontalier au ch�
 > [!PIEGE]
 > Ne pas confondre travail frontalier et travail détaché, ne pas tronquer la définition du dossier (« le travail frontalier qui se concentre dans les zones frontalières » a été relevé comme une définition tautologique), et ne pas cantonner la réponse au seul coût de l'Unédic : le rapport 2025 souligne que les très bonnes copies « ne se sont pas limitées aux enjeux liés à l’indemnisation chômage des travailleurs frontaliers » et « ont su interroger l’ensemble du financement de la protection sociale et des dépenses publiques via les recettes fiscales ». Éviter aussi les paragraphes de théorie économique automatiques (Mundell, mobilité des facteurs), qui font perdre de vue la question posée.
 
-> [!JURY]
-> Rapport 2025 : « "La France" n’a que trop rarement été définie par les candidats, or, pour ce sujet, la réponse pouvait être nuancée selon le point de vue adopté (l’Etat, les différentes collectivités territoriales, les agents économiques, les autorités organisatrices des transports en commun…) ».
-
 ## Question 3 — L'Union européenne, acteur stratégique autonome de défense ? (7 points, document 8)
 
 La question interroge la réalité d'une « autonomie stratégique » de l'UE, à partir de la Boussole stratégique de 2022 (document 8). Il faut définir les termes, exploiter le document sans le paraphraser, et mobiliser des connaissances au-delà du dossier.
@@ -100,9 +99,6 @@ La question interroge la réalité d'une « autonomie stratégique » de l'UE, �
 
 > [!INDICATION]
 > Mobilisez des connaissances au-delà du dossier : historique de la défense européenne (Communauté européenne de défense, Saint-Malo, Lancaster House), caractère intergouvernemental de la PSDC, et développements récents (plan « Réarmer l'Europe », rapport Letta, Conseil européen de mars 2025).
-
-> [!JURY]
-> Rapport 2025 (section « Questions à réponses courtes – Questions européennes et internationales », concours externe) : « beaucoup d’entre elles n’ont pas exploité le document qui était fourni ou l’ont simplement paraphrasé ». Et : « leurs réponses doivent satisfaire une double exigence de précision et d’exhaustivité ».
 
 #### Solution
 
@@ -123,9 +119,6 @@ L'Union n'a jusqu'à présent pas mené d'opérations militaires de haute intens
 > [!PIEGE]
 > Ne pas réduire le sujet aux seuls enjeux militaires : le rapport 2025 déplore les copies ayant omis « la diversité des défis (crise du multilatéralisme, effets du changement climatique, menace terroriste, impact du soft power, désinformation et ingérence étrangère…) et le besoin d’une approche globale (intégrant notamment l’espace et le cyberespace) ». Attention aussi aux approximations sur les dates (échec de la Communauté européenne de défense) et aux références de textes (traité de l'Atlantique Nord).
 
-> [!JURY]
-> Rapport 2025 : la complémentarité avec l'OTAN, « qui, selon la Boussole stratégique, reste le "fondement de la sécurité collective" », devait être « discutée au regard des développements les plus récents », avec des développements attendus sur le plan « Réarmer l’Europe » (800 milliards annoncés, dont 150 milliards de facilité de prêt).
-
 ## Bilan
 
 **Format de la QRC à retenir.** Une courte note structurée : définitions des termes du sujet (y compris « la France » quand elle est en jeu), réponse directe à la question posée, problématique et plan apparents en deux temps, développement pesant avantages et inconvénients avec les chiffres du dossier, recommandation opérationnelle, apports personnels. Style neutre, factuel et concis — celui d'un futur haut fonctionnaire — sans théorie économique ou juridique inutile.
@@ -133,3 +126,10 @@ L'Union n'a jusqu'à présent pas mené d'opérations militaires de haute intens
 **Ce que le rapport 2025 du concours externe sanctionne.** Les réponses sans plan, sans définition des termes, sans réponse directe à la question, trop étroites (Q2 : se limiter au coût de l'Unédic), paraphrasant les documents (Q3), ou proposant des mesures incompatibles avec l'état du droit. Moyenne de l'épreuve : 8,65 dans chaque section.
 
 **Transposable à d'autres sujets.** Pour toute QRC : lire d'abord l'ensemble du dossier pour repérer définitions et chiffres clés, définir les termes ambigus, se positionner clairement dès l'introduction, chiffrer chaque argument, et conclure par un diagnostic suivi d'orientations opérationnelles. Croiser systématiquement deux disciplines au moins (droit / finances / économie / géopolitique).
+
+## Attentes du jury et documents de la session
+
+> [!JURY]
+> L’annualité appelle une réponse explicite sur la proposition constitutionnelle du document 1. Le travail frontalier demande de comparer avantages et coûts de part et d’autre de la frontière. Pour la défense européenne, appréciez les moyens et les dépendances qui conditionnent une autonomie réelle.
+
+[Sujet](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/Sujets%202025/Voie%20g%C3%A9n%C3%A9rale/4_2025_ce_qrc.pdf) · [Rapport des jurys, p. 39–40, 46–48 et 54–57](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_la_presidente_des_jurys_de_concours_insp_2025.pdf#page=39) · [Meilleure copie de l’INSP](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/concours-externe/concours-externe-2025/ce_2025_questions_a_reponse_courte.pdf)

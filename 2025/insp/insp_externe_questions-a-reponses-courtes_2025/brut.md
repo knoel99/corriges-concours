@@ -2,13 +2,21 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction** · Claude Opus 4.8 High standard
+
+**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
+
+**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 Quatrième épreuve d'admissibilité du concours externe (voie générale) : trois questions à réponses courtes, à traiter de manière concise et interdisciplinaire à l'aide des documents joints, sur les finances publiques, les questions sociales et les questions européennes et internationales. Durée 5 heures, coefficient 3. Barème du sujet : question 1 — 7 points, question 2 — 6 points, question 3 — 7 points.
 
 ## Question 1 — Faut-il supprimer le principe d'annualité budgétaire ? (7 points, document 1)
 
 **Problématique** : faut-il abroger le principe d'annualité budgétaire au profit d'un cadre pluriannuel, ou le conserver en le subordonnant à une norme pluriannuelle contraignante ?
 
-L'annualité budgétaire est le principe selon lequel le budget de l'État est autorisé, voté et exécuté pour une seule année civile (article 47 de la Constitution ; loi organique relative aux lois de finances du 1er août 2001). Avec une dette publique supérieure à 3 000 milliards d'euros et un taux d'endettement supérieur à 110 % du PIB (document 1), la France n'a pas voté de budget à l'équilibre depuis 1974, ce qui nourrit le débat ouvert par la proposition de loi constitutionnelle du document 1 : donner « la primauté à la pluriannualité face à l'annualité ».
+L’article 1er de la loi organique du 1er août 2001 relative aux lois de finances définit l’exercice budgétaire comme une année civile. L’article 47 de la Constitution règle la procédure parlementaire des lois de finances. La distinction compte pour les investissements. Une autorisation d’engagement peut couvrir d’emblée un marché pluriannuel, tandis que les crédits de paiement votés pour chaque année plafonnent les paiements à effectuer pendant cet exercice (article 8 de la LOLF). Avec une dette publique supérieure à 3 000 milliards d'euros et un taux d'endettement supérieur à 110 % du PIB (document 1), la France n'a pas voté de budget à l'équilibre depuis 1974, ce qui nourrit le débat ouvert par la proposition de loi constitutionnelle du document 1 : donner « la primauté à la pluriannualité face à l'annualité ».
 
 **I. L'annualité est un principe démocratique fondateur, mais il engendre une myopie budgétaire.**
 
