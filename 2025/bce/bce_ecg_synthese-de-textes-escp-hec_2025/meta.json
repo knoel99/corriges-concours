@@ -8,5 +8,51 @@
   },
   "questions": 0,
   "redaction": "IA (claude-opus-5-5), relue et révisée par IA",
-  "figures": []
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "claude-opus-5-5",
+      "famille_modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": null,
+      "modifications": true,
+      "perimetre": "Rédaction historique des deux éditions."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": null,
+      "modifications": null,
+      "perimetre": "Relecture précédemment signalée, détails non renseignés."
+    },
+    {
+      "phase": "revision",
+      "session": "hec_suite",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Vérification du corpus et des consignes du sujet 304 commun aux deux voies. Rectification du rôle d’Ovide dans la lecture de Macé et du critère de négociation chez Morizot. Recompte de la synthèse et de chaque tranche de cinquante mots."
+    }
+  ],
+  "date_revision": "2026-12-04",
+  "sources": {
+    "sujet": "https://www.concours-bce.com/sites/default/files/2025-04/304.pdf",
+    "sujet_sha256": "632f1f615e65da9075229e76d8d3dc2ccf683dca4ad8044db5cd7e44b6d79591",
+    "rapport_jury": "https://www.concours-bce.com/sites/default/files/2025-09/304%20-%20Etude%20et%20synthe%CC%80se%20de%20textes%20ESCP%20BS.HEC%20Paris%202025.pdf",
+    "rapport_sha256": "ae55994a4cc1a6fff0428667794266856c467dbb66b993f05949642a84d32991"
+  },
+  "gabarit": "synthese",
+  "consignes": {
+    "mots": 300,
+    "tolerance": 0.1
+  },
+  "nombre_mots_synthese": 313
 }

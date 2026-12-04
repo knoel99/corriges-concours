@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
+
+**Relecture antérieure** · configuration non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **L'épreuve.** Étude et synthèse de textes, conception ESCP BS – HEC Paris, mardi 29 avril 2025, 4 heures, sans document ni calculatrice. Le même sujet (code 304) est donné aux voies générale (ECG) et technologique (ECT), ainsi qu'aux candidats des programmes ENS (A/L et Lyon). La consigne est la suivante :
@@ -137,7 +143,7 @@ Convergences : la forêt comme point de départ, le refus de la résignation, la
 #### Solution
 
 - **Sand** : la forêt est défendue au nom de l'art (écouter les artistes), du droit de chacun (contre le privilège du riche) et du lien entre les générations ; une terre enlaidie appauvrirait nos idées et nos sentiments. La nature est personnifiée (elle se lasse, elle donne avec largesse) mais reste un bien humain : la perspective est anthropocentrée, avec nuance.
-- **Macé** : la forêt n'est plus un objet à défendre mais un acteur qui lutte ; dans une forêt qui lutte pour le maintien de son existence, Macé voit « la levée d'un peuple ». Ovide fournit l'image d'un parlement élargi où humains et non-humains siègent ensemble.
+- **Macé** : la forêt n'est plus un objet à défendre mais un acteur qui lutte ; dans une forêt qui lutte pour le maintien de son existence, Macé voit « la levée d'un peuple ». Macé relit les métamorphoses racontées par Ovide pour penser un parlement ouvert aux non-humains. Le parlement est la notion de Macé et la forêt en lutte, son exemple.
 - **Morizot** : on défend un tissage d'interdépendances, une communauté d'importance où comptent les vivants de plusieurs espèces ; l'homme en est un membre parmi d'autres.
 - *Articulation* : opposition nette entre Sand d'un côté, Macé et Morizot de l'autre, puis nuance entre ces deux derniers (un parlement ouvert à tous chez Macé, une communauté définie par ses relations, qui a donc des ennemis, chez Morizot).
 
