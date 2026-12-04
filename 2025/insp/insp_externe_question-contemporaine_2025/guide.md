@@ -2,15 +2,23 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction** · Claude Opus 4.8 High standard
+
+**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
+
+**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
-**Nature de l'épreuve.** Note de réflexion sur une question contemporaine d'ordre général, portant sur le rôle des pouvoirs publics et leur rapport à la société : 1ʳᵉ épreuve d'admissibilité du concours externe de la voie générale, session 2025, durée 5 heures, coefficient 2. Sujet : « Qualité de vie, santé et mutations du travail : quelles politiques publiques ? » Aucun document n'accompagne l'énoncé : la « liste de références » mentionnée dans le descriptif de l'épreuve est celle du thème préparé en amont, pas un dossier de copie. Aucune limite de mots n'est fixée, mais la forme compte : le rapport du jury 2025 indique que « La qualité et la rigueur rédactionnelles ont été évaluées sur 5 points », pour une « Moyenne de l’épreuve : 9,36 ».
+**Nature de l’épreuve.** Première épreuve de l’externe 2025, la note de réflexion dure cinq heures et compte pour un coefficient 2. Le sujet porte sur les politiques publiques de santé et de qualité de vie face aux mutations du travail. Le jury a réservé cinq points à la qualité de rédaction.
 
 **Enjeu.** Le sujet articule trois notions mouvantes — la qualité de vie (à ramener à la qualité de vie au travail), la santé (de plus en plus mentale), les mutations du travail — et demande moins un catalogue de dispositifs qu'une appréciation de la capacité de l'action publique à accompagner, corriger ou orienter ces évolutions. Le rapport attend un état des lieux critique, puis des propositions d'action articulées au diagnostic.
 
 **Difficulté.** Le piège central est le hors-sujet « qualité de vie privée » : le sujet dit « qualité de vie », pas « qualité de vie au travail ». Autre écueil, signalé par le jury : se limiter à un seul aspect du sujet, par exemple le télétravail. À l'inverse, consacrer trop de temps à l'introduction, à la première partie ou au contexte historique au détriment des propositions, « pourtant capitale dans cet exercice ».
 
-**Gestion du temps.** Sur 5 heures : environ 45 minutes d'analyse du sujet et de plan au brouillon, 3 h 30 de rédaction, 30 à 45 minutes de relecture. Le rapport 2025 insiste sur la gestion du temps : de très nombreuses copies sont inachevées (conclusion absente ou réduite à quelques lignes, partie propositions absente) ; « une copie équilibrée, comportant une véritable conclusion, vaut mieux qu’un développement inachevé ou précipité », et « certaines des copies les plus réussies ne dépassaient pas 10 pages ». Mieux vaut une copie dense et terminée qu'une copie longue et coupée.
+**Gestion du temps.** Sur cinq heures, on peut consacrer 45 minutes à l’analyse, 3 h 45 à la rédaction et 30 minutes à la relecture. Réservez suffisamment de temps pour défendre les mesures proposées et rédiger une conclusion.
 
 ## Analyse du sujet
 
@@ -33,7 +41,7 @@ La qualité de vie visée est la qualité de vie au travail (QVT) : l'accord nat
 ## Problématique
 
 > [!INDICATION]
-> Le rapport met en avant une tension : les pouvoirs publics « sont-ils suiveurs » des mutations, ou « peuvent-ils être moteurs » ? Reformulez cette tension en une question unique.
+> À quel moment les pouvoirs publics peuvent-ils intervenir sur une transformation du travail ? Pensez à une pratique déjà installée, puis à une transformation en cours d’expérimentation.
 
 > [!INDICATION]
 > La question « quelles politiques publiques ? » suppose à la fois un constat (ce qui existe et ses limites) et une proposition (ce qui pourrait exister). Votre problématique doit tenir les deux, et articuler les trois notions du sujet.
@@ -44,7 +52,7 @@ Problématique retenue : dans quelle mesure les politiques publiques peuvent-ell
 
 ## Plan détaillé
 
-Le plan retenu est dialectique : un diagnostic du problème (partie I), un bilan critique de la réponse publique existante (partie II), des propositions d'action (partie III). Ce n'est ni un plan chronologique (les mutations du travail sont actuelles ; l'histoire n'y a qu'une fonction d'appui) ni un plan thématique à trois colonnes (QVT / santé / mutations) qui juxtaposerait sans articuler. La partie III est le cœur de la note : le rapport en fait « l’un des critères clés de l’évaluation ». Ce plan est une proposition, pas un corrigé type : d'autres plans peuvent réussir s'ils sont cohérents et problématisés.
+Le plan développe successivement le diagnostic, la portée des politiques existantes et les interventions à défendre. Chaque proposition de la dernière partie doit répondre à une difficulté établie dans les deux premières.
 
 ### Partie I — Les mutations du travail déplacent le centre de gravité des risques et disloquent les cadres de la protection
 
@@ -56,7 +64,7 @@ Le plan retenu est dialectique : un diagnostic du problème (partie I), un bilan
 
 #### Solution
 
-- **I.1 — Du risque corporel à l'usure psychique** : la loi du 9 avril 1898 a bâti la protection autour du corps ouvrier et du risque visible (les troubles musculo-squelettiques restent l'écrasante majorité des maladies professionnelles reconnues au régime général ; les canicules frappent les métiers exposés), mais le risque dominant est devenu psychique — intensification du travail, évaluation individualisée des performances, perte d'autonomie (Christophe Dejours, *Souffrance en France*, 1998 : des organisations pathogènes, non des individus fragiles ; données de Santé publique France sur la hausse des épisodes dépressifs et de l'anxiété ; *burn-out* sans statut juridique autonome). La numérisation prolonge le travail au-delà des horaires (Hartmut Rosa, *Accélération*, 2010 : la compression du temps transforme l'autonomie en disponibilité permanente), le microtravail fait émerger un prolétariat numérique sans protection (Antonio Casilli, *En attendant les robots*, 2019), et l'intelligence artificielle reconfigure les emplois qualifiés.
+- **I.1 — Du risque corporel à l'usure psychique** : la loi du 9 avril 1898 a bâti la protection autour du corps ouvrier et du risque visible (les troubles musculo-squelettiques restent l'écrasante majorité des maladies professionnelles reconnues au régime général ; les canicules frappent les métiers exposés), et l’usure psychique prend une place croissante — intensification du travail, évaluation individualisée des performances, perte d'autonomie (Christophe Dejours, *Souffrance en France*, 1998 : des organisations pathogènes, non des individus fragiles ; enquêtes sur la souffrance psychique considérée par les médecins participants comme liée au travail, avec une fréquence doublée entre 2007 et 2019 ; *burn-out* sans statut juridique autonome). La numérisation prolonge le travail au-delà des horaires (Hartmut Rosa, *Accélération*, 2010 : la compression du temps transforme l'autonomie en disponibilité permanente), le microtravail fait émerger un prolétariat numérique sans protection (Antonio Casilli, *En attendant les robots*, 2019), et l'intelligence artificielle reconfigure les emplois qualifiés.
 - **I.2 — La dislocation des cadres de lieu, de temps et de statut** : le télétravail, généralisé depuis la crise de 2020, brouille la frontière entre vie professionnelle et vie privée et complique le contrôle de l'inspection du travail ; l'allongement des carrières (report de l'âge légal à 64 ans, loi du 14 avril 2023) rend aiguë la soutenabilité des métiers pénibles sur une vie entière ; l'essor des plateformes érode la frontière du salariat (travailleurs économiquement dépendants, juridiquement indépendants, laissés hors de la protection indexée sur le contrat de travail). Ces mutations creusent des inégalités de secteur, de territoire et de genre : l'égalité professionnelle est consubstantielle à la QVT.
 - *Transition* : le problème a changé de nature — risques diffus, psychiques, cadres éclatés ; la réponse publique existe, mais elle reste celle d'un suiveur.
 
@@ -69,7 +77,7 @@ Le plan retenu est dialectique : un diagnostic du problème (partie I), un bilan
 > Quelles sont les limites structurelles de cette action ? Pensez au temps (le droit intervient après coup), à la coordination (fragmentation entre acteurs), à l'accès (inégalités selon la taille des entreprises et les territoires).
 
 > [!INDICATION]
-> Le rapport exige un « regard critique sur les limites et les freins de l'action publique », dont la « complexité de l'évaluation » : quels indicateurs manquent aujourd'hui à l'action publique ?
+> Comment savoir si un droit proclamé est effectivement accessible à un travailleur dans une petite entreprise ? Cherchez une mesure de résultat.
 
 #### Solution
 
@@ -84,14 +92,14 @@ Le plan retenu est dialectique : un diagnostic du problème (partie I), un bilan
 > Formulez d'abord le principe directeur (un objectif qui subordonne tous les leviers), puis trois axes. Chaque proposition doit être reliée à un constat précis des parties I et II.
 
 > [!INDICATION]
-> Le rapport attend une « approche double » : renforcer l'existant et anticiper les risques nouveaux. Rangez vos propositions dans ces deux temporalités.
+> Classez vos propositions selon qu’elles améliorent une intervention déjà engagée ou préparent une réponse à un risque émergent.
 
 > [!INDICATION]
 > Style administratif exigé : pour chaque mesure, dites qui la porte, à quel niveau d'action (loi, branche, entreprise, territoire, négociation collective), comment elle est financée et quel obstacle elle rencontre. Des énoncés rédigés, pas une liste à puces nue.
 
 #### Solution
 
-- **III.1 — Rendre la santé mentale au travail mesurable et opposable** (constat : un risque psychique dominant mais invisible aux indicateurs) : doter la puissance publique d'un indicateur national de QVCT et de santé psychique, construit avec la DARES et Santé publique France, décliné par secteur et par territoire, publié annuellement, et conditionner à cet indicateur le ciblage des contrôles et des aides ; clarifier le statut de l'épuisement professionnel en abaissant et harmonisant le seuil de reconnaissance par les comités régionaux de reconnaissance des maladies professionnelles (CRRMP), sans créer précipitamment un tableau de maladie professionnelle ; faire du droit à la déconnexion une obligation de moyens vérifiable par l'inspection du travail (plages de non-sollicitation, paramétrage des outils).
+- **III.1 — Rendre la santé mentale au travail mesurable et opposable** (constat : une souffrance psychique mal suivie dans certaines organisations) : doter la puissance publique d'un indicateur national de QVCT et de santé psychique, construit avec la DARES et Santé publique France, décliné par secteur et par territoire, publié annuellement, et conditionner à cet indicateur le ciblage des contrôles et des aides ; clarifier le statut de l'épuisement professionnel en abaissant et harmonisant le seuil de reconnaissance par les comités régionaux de reconnaissance des maladies professionnelles (CRRMP), sans créer précipitamment un tableau de maladie professionnelle ; faire du droit à la déconnexion une obligation de moyens vérifiable par l'inspection du travail (plages de non-sollicitation, paramétrage des outils).
 - **III.2 — Garantir la soutenabilité sur tout le parcours et à tous les statuts** (constat : carrières allongées, cadres statutaires éclatés, inégalités d'accès) : conditionner une part des aides publiques à des parcours de seconde partie de carrière (allègement des postes pénibles, reconversion interne) et réabonder le compte professionnel de prévention pour les métiers exposés, y compris à la chaleur ; étendre aux travailleurs des plateformes un socle de protection financé par les plateformes (médecine du travail, prévention, couverture accidents), ce qui contourne l'obstacle juridique de la subordination sans trancher prématurément la requalification ; cibler les TPE-PME et les territoires sous-dotés en mutualisant l'offre de prévention au niveau des branches et des services interentreprises.
 - **III.3 — Expérimenter et anticiper** (constat : une action qui régularise au lieu d'anticiper) : imposer une évaluation d'impact sur les conditions de travail avant le déploiement d'outils d'IA de surveillance ou d'affectation automatisée, avec un droit d'information des représentants du personnel ; soutenir et évaluer les expérimentations organisationnelles (semaine de quatre jours, essais islandais de 2015 à 2019) selon un protocole rigoureux avant toute généralisation ; faire de l'État employeur un démonstrateur en expérimentant le premier ces modèles.
 - *Transition vers la conclusion* : ces mesures ne lèvent pas la tension fondatrice (productivité contre santé, contrôle contre autonomie) mais la déplacent — la santé mesurable devient négociable dans l'arbitrage public, la protection universelle en fait un bien commun.
@@ -100,13 +108,13 @@ Le plan retenu est dialectique : un diagnostic du problème (partie I), un bilan
 
 | Référence ou exemple | Ce qu'il apporte | Où il sert dans le plan |
 |---|---|---|
-| Jugement France Télécom, tribunal correctionnel de Paris, 20 décembre 2019 (« harcèlement moral institutionnel ») | Accroche : le dommage professionnel est aussi organisationnel et psychique | Introduction |
+| Jugement France Télécom, tribunal correctionnel de Paris, 20 décembre 2019, puis chambre criminelle, 21 janvier 2025, n° 22-87.145 | Accroche : le dommage professionnel est aussi organisationnel et psychique | Introduction |
 | Constitution de l'OMS (1946) : définition de la santé | « un état de complet bien-être physique, mental et social, et pas seulement l'absence de maladie » | Introduction |
 | ANI du 19 juin 2013 ; ANI du 9 décembre 2020 (QVCT) | Définition de la QVT puis de la QVCT ; verrouillage du sujet contre la vie privée | Introduction, I.2 |
 | Loi du 9 avril 1898 sur les accidents du travail | Socle historique de la protection du corps ouvrier | I.1 |
 | TMS (écrasante majorité des maladies professionnelles reconnues) ; canicules dans le bâtiment | Le risque physique persiste | I.1 |
 | Christophe Dejours, *Souffrance en France* (1998) | La souffrance au travail produite par des organisations pathogènes | I.1 |
-| Données de Santé publique France (épisodes dépressifs, anxiété) | Le risque psychique, chiffré | I.1, III.1 |
+| Santé publique France, enquêtes MCP, 2007–2019 | Fréquence observée de la souffrance psychique jugée liée au travail parmi les salariés vus en visite | I.1, III.1 |
 | Hartmut Rosa, *Accélération* (2010) | Compression du temps ; autonomie devenue disponibilité permanente | I.1 |
 | Antonio Casilli, *En attendant les robots* (2019) | Le « travail du clic », prolétariat numérique sans protection | I.1 |
 | Loi du 14 avril 2023 (report de l'âge légal à 64 ans) | Allongement des carrières et soutenabilité des métiers pénibles | I.2, III.2 |
@@ -128,31 +136,31 @@ Le plan retenu est dialectique : un diagnostic du problème (partie I), un bilan
 ## Pièges à éviter
 
 > [!PIEGE]
-> Le hors-sujet « qualité de vie privée ». Le rapport 2025 en fait « une difficulté du sujet » : « il aurait cependant fallu que les candidats, au moment de définir dans l’introduction les termes, aient le recul nécessaire pour limiter le sujet à la qualité de vie au travail ». Verrouillez la QVT dès l'introduction.
+> Une analyse de la vie privée devient pertinente si l’on établit quel changement dans le travail modifie l’équilibre des temps.
 
 > [!PIEGE]
-> Se limiter à un seul aspect du sujet (par exemple le télétravail) ou, à l'inverse, accumuler les références sans les exploiter : « leur pertinence réside moins dans leur nombre que dans leur capacité à soutenir l’analyse et le raisonnement appelé à se déployer ». Le rapport ajoute : « passer trop de temps sur des exemples et références situés dans l’Antiquité et le Moyen Age était inutile. »
+> Le télétravail révèle certains risques. Il faut également examiner les métiers dont l’exercice exige une présence physique.
 
 > [!PIEGE]
-> L'introduction « juxtaposée » : « De nombreuses accroches très intéressantes sont ainsi livrées pour elles-mêmes sans réellement servir de point d’appui à la suite de la réflexion. » L'accroche doit déboucher sur l'analyse ; chaque étape de l'introduction (accroche, définitions, enjeux, problématique, annonce du plan) doit être reliée à la suivante, pas posée à côté.
+> Reliez l’exemple introductif à une décision publique. Une référence qui disparaît dès la phrase suivante occupe une place dont a besoin le raisonnement.
 
 > [!PIEGE]
-> Des propositions déconnectées du diagnostic ou sans faisabilité : les copies moyennes proposent des mesures « soit déconnectées du diagnostic du sujet, soit insuffisamment développées quant à leurs modalités et à leurs champs d’application ou encore à leur degré de faisabilité ». Pour chaque mesure, nommez le constat visé, le porteur, le niveau d'action, le financement et l'obstacle.
+> Donner une obligation à une institution qui n’a ni la compétence ni les moyens de l’exécuter fragilise la proposition. Précisez le responsable et les conditions de mise en œuvre.
 
 > [!PIEGE]
-> L'introduction et l'état des lieux trop longs au détriment des propositions : le rapport déplore les copies consacrant « beaucoup (trop) de temps et d’espace à l’introduction et à la première partie du développement […] au détriment de la suite, pourtant capitale dans cet exercice ».
+> Un diagnostic très long peut laisser seulement quelques lignes pour traiter la commande. Réservez du temps à la comparaison des actions possibles.
 
 > [!JURY]
-> Sur les propositions, critère décisif du rapport 2025 : « Enfin, l’un des critères clés de l’évaluation a reposé sur la pertinence des propositions d’action formulées », avec une « approche double » — « d’une part, renforcer l’efficacité des actions publiques pour mieux répondre aux enjeux du travail et de la santé au travail, et d’autre part, anticiper les risques associés à l’évolution rapide des modes de travail et des outils numériques. » Le jury a aussi porté « une attention particulière à l’adéquation entre les propositions d’action et le diagnostic établi durant le devoir ».
+> Le jury a valorisé les actions dont le candidat explique le lien avec un problème précis et la faisabilité. Il invite à articuler correction des difficultés observées et prévention des risques à venir.
 
 > [!JURY]
-> Sur la forme et la connaissance de l'administration : « La qualité et la rigueur rédactionnelles ont été évaluées sur 5 points » ; « Nombre de commentaires font état d’une méconnaissance importante du mode de fonctionnement de l’administration » ; « Il est d’abord attendu un style administratif maîtrisé, caractérisé par un souci de concision, de clarté, et un vocabulaire adapté à un lectorat d’acteurs publics. »
+> Les correcteurs demandent une rédaction précise et une bonne connaissance des interventions respectives de l’État, des employeurs et des partenaires sociaux.
 
 > [!JURY]
-> Sur les références, la longueur et l'équilibre de la copie : « Des affirmations générales, non justifiées, ou des références erronées ou obsolètes sont systématiquement sanctionnées » ; « certaines des copies les plus réussies ne dépassaient pas 10 pages » ; « une copie équilibrée, comportant une véritable conclusion, vaut mieux qu’un développement inachevé ou précipité » ; « Le jury a apprécié les approches complètes, qui ne se limitaient pas à un seul aspect du sujet (comme, par exemple, le télétravail), mais cherchaient à couvrir un spectre suffisamment large et actuel des défis contemporains. »
+> Les références prennent leur sens lorsqu’elles soutiennent une affirmation vérifiable. Mieux vaut achever un raisonnement resserré que multiplier les exemples au détriment de la conclusion.
 
 > [!JURY]
-> Sur la redéfinition attendue des leviers : « Il ne suffisait donc pas d’énumérer des dispositifs existants, mais de montrer en quoi la montée de ces nouveaux enjeux impose une redéfinition des leviers d’action publique et des indicateurs de performance (intégration du bien-être, justice organisationnelle, soutenabilité du travail). » Le rapport attend aussi un regard critique sur « fragmentation des dispositifs, manque de coordination entre acteurs, inégalités d’accès selon les territoires, complexité de l’évaluation ».
+> Dans l’externe 2025, le rapport invite à évaluer la prévention aussi par la qualité du travail et la capacité à l’exercer durablement. Pour tester une mesure, proposez un indicateur observable par les travailleurs.
 
 ## Bilan
 
@@ -160,3 +168,7 @@ Le plan retenu est dialectique : un diagnostic du problème (partie I), un bilan
 - **Notions à revoir** : QVT/QVCT (ANI 2013 et 2020), risques psychosociaux, obligation légale de sécurité et prévention, droit à la déconnexion, soutenabilité du travail, justice organisationnelle, indicateurs de performance publique, niveaux d'action de l'administration (loi, branche, entreprise, territoire, négociation collective, partenaires sociaux).
 - **Références sûres, avec dates** : jugement France Télécom (20 décembre 2019) ; constitution de l'OMS (1946) ; ANI du 19 juin 2013 et du 9 décembre 2020 ; loi du 9 avril 1898 ; arrêts « amiante » de la Cour de cassation (28 février 2002) ; décret du 5 novembre 2001 ; loi du 8 août 2016 ; loi du 2 août 2021 ; loi du 14 avril 2023 ; rapport Lachmann-Larose-Pénicaud (2010) ; Dejours (1998) ; Rosa (2010) ; Casilli (2019) ; essais islandais (2015-2019). Une référence erronée ou obsolète est sanctionnée : vérifiez chaque date.
 - **Sujets voisins transposables** : le rapport de la même session publie le sujet du concours interne, « Les mutations du travail au risque de la dérégulation », qui mobilise les mêmes outils (mutations, leviers et freins de l'action publique, propositions opérationnelles) sur une forme proche.
+
+## Documents de la session
+
+[Sujet](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/Sujets%202025/Voie%20g%C3%A9n%C3%A9rale/1_2025_ce_ce_talents_question_contemporaine.pdf) · [Rapport des jurys, p. 11–15](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_la_presidente_des_jurys_de_concours_insp_2025.pdf#page=11) · [Meilleure copie de l’INSP](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/concours-externe/concours-externe-2025/ce_2025_question_contemporaine.pdf)

@@ -8,5 +8,45 @@
   },
   "questions": 0,
   "redaction": "IA (claude-opus-5-5), relue et révisée par IA",
-  "figures": []
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "claude-opus-5-5",
+      "famille_modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": null,
+      "modifications": true,
+      "perimetre": "Rédaction historique des deux éditions."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": null,
+      "modifications": null,
+      "perimetre": "Relecture précédemment signalée, détails non renseignés."
+    },
+    {
+      "phase": "revision",
+      "session": "hec_suite",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Contrôle du libellé officiel et de la discussion des équilibres dans le rapport. Correction de la distinction entre épargne privée et nationale et de l’inférence causale sur le solde extérieur."
+    }
+  ],
+  "date_revision": "2026-12-04",
+  "sources": {
+    "sujet": "https://www.concours-bce.com/sites/default/files/2025-04/245.pdf",
+    "sujet_sha256": "eac1f122e317d3a1a52fe3ee2bfd02644c939686fe67594078638a52ffedec9b",
+    "rapport_jury": "https://www.concours-bce.com/sites/default/files/2025-09/245%20-%20ESH%20HEC-ESSEC%202025.pdf",
+    "rapport_sha256": "115f3654f8e56d048ee1d3d02fe30c7a3cd6596a604bb48238df4da7c4f791c6"
+  }
 }

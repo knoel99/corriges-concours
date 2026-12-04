@@ -2,6 +2,14 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction** · Claude Opus 4.8 High standard
+
+**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
+
+**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **Nature de l'épreuve.** Deuxième épreuve d'admissibilité du concours externe de l'INSP (voie générale), session 2026 : une **note opérationnelle** d'économie rédigée à partir d'un dossier, en **5 heures**, coefficient 4 si la matière est choisie comme majeure, 2 comme mineure. L'épreuve vise à vérifier la capacité à utiliser l'analyse, les concepts et les outils économiques pour formuler un diagnostic et proposer des orientations « argumentées et opérationnelles » de politiques publiques, en mobilisant microéconomie et macroéconomie. Le dossier (38 pages, 9 documents : note Deffains, d'Ormesson et Perroud, Fondation Robert Schuman, janvier 2020 ; article Dupré, Kalinowski et Péron, *L'Économie Politique*, 2025/1 ; extrait du rapport Draghi, septembre 2024 ; deux notes de l'OCDE, juillet 2024 et juin 2025 ; communiqués de la Commission européenne des 24 septembre 2024 et 11 décembre 2025, etc.) « ne doit pas donner lieu à une synthèse » : il nourrit un raisonnement personnel.
@@ -30,9 +38,6 @@
 
 La politique de concurrence vise l'**efficacité allocative** : à l'équilibre concurrentiel, le prix tend vers le coût marginal et la somme des surplus est maximale. Un monopole ou une entente restreint les quantités, élève les prix, capte une partie du surplus du consommateur et crée une **perte sèche** (*deadweight loss*). D'où les piliers des art. 101 (ententes), 102 (abus de position dominante) et 107-109 TFUE (aides d'État) et le règlement (CE) n° 139/2004 (contrôle *ex ante* des concentrations). L'objectif n'est pas la concurrence pure et parfaite mais une **concurrence effective** : la concurrence stimule aussi productivité, investissement et innovation, ce qui tempère l'objection schumpétérienne.
 
-> [!JURY]
-> « La notion de concurrence pure et parfaite a ainsi été souvent mobilisée, sans être bien comprise et sans que les candidats ne perçoivent certaines contradictions dans leurs propos (entre homogénéité des produits et incitation à la diversification, par exemple). » (rapport 2026, p. 29/163)
-
 ### Étape 2 — Situer les compétences et distinguer les trois politiques
 
 > [!INDICATION]
@@ -44,9 +49,6 @@ La politique de concurrence vise l'**efficacité allocative** : à l'équilibre 
 #### Solution
 
 La concurrence relève de la **compétence exclusive de l'Union** (art. 3 TFUE), mise en œuvre par la Commission (DG Concurrence) sous le contrôle de la CJUE ; l'art. 173 TFUE ne donne à la politique industrielle qu'un pouvoir de coordination, sans « distorsions de concurrence » ; le protocole n° 27 réaffirme la concurrence libre et non faussée. **Politique industrielle** = corriger des défaillances de marché (externalités de R-D, effets d'apprentissage) pour la compétitivité ; **politique de souveraineté** = réduire les dépendances critiques et protéger les actifs essentiels (sécurité d'approvisionnement, défense, énergie, données). Le **contrôle des IDE** (règlement (UE) 2019/452) est un outil de **souveraineté**, en tension avec la concurrence — à ne pas confondre avec le **FSR**, outil de **concurrence** qui étend le contrôle des aides d'État aux subventions de pays tiers.
-
-> [!JURY]
-> « La dimension "souveraineté" a souvent été oubliée dans les copies. Le contrôle des investissements étrangers, présenté dans le dossier, a été à tort considéré comme un outil de la politique de concurrence, alors que la politique de souveraineté est justement en tension avec la politique de concurrence. La différence entre le contrôle des investissements et le règlement européen sur les subventions étrangères n'a parfois pas été perçue. » (rapport 2026, p. 28/163)
 
 ## Partie II — Expliciter les tensions avec les politiques industrielle et de souveraineté
 
@@ -61,9 +63,6 @@ La concurrence relève de la **compétence exclusive de l'Union** (art. 3 TFUE),
 #### Solution
 
 L'interdiction de **Siemens/Alstom** (février 2019) a été dénoncée comme le sacrifice d'un champion européen face au chinois CRRC, nourrissant le *Manifeste franco-allemand* de 2019. Mais le **marché pertinent** est généralement le marché intérieur : un « champion national » dominant peut léser les consommateurs européens. Une concentration ne produit pas automatiquement des gains d'efficience — elle peut principalement renforcer le pouvoir de marché ; de même les **« killer acquisitions »** (rachat d'une entreprise innovante par un dominant pour éliminer une menace potentielle). Le grief vise surtout le **cadre procédural** : horizon trop rétrospectif, concurrence future et effets dynamiques insuffisamment pris en compte. D'où la proposition de lignes directrices introduisant une « défense fondée sur l'innovation » (cf. partie III). Sur les **aides d'État**, l'assouplissement d'urgence depuis 2022 (plusieurs centaines de milliards d'euros, très inégalement répartis entre États) illustre un **dilemme du prisonnier** : course aux subventions et fragmentation du marché intérieur.
-
-> [!JURY]
-> « Les bonnes copies se caractérisent également par leurs capacités à remettre en question le cadre procédural et les critères utilisés dans les politiques de concurrence européennes (horizon temporel, marché pertinent, prise en compte des effets dynamiques, défense sur la base des gains d’efficience, etc.) et qui offrent une vue nuancée quant aux accusations de règles trop rigides (e.g. les opérations de concentration ne se traduisent pas inéluctablement par des gains d’efficience mais peuvent avoir pour effet principal de renforcer le pouvoir de marché des entreprises concernées). » (rapport 2026, p. 29/163)
 
 > [!PIEGE]
 > « N’ont pas suffisamment analysé les difficultés propres à la notion de champion national dans le cadre de l’U.E. » et « des concepts mis en avant mais non précisés comme les acquisitions tueuses » pénalisent les copies : définir chaque concept mobilisé (killer acquisition, marché pertinent, efficiency defence, perte sèche).
@@ -80,9 +79,6 @@ L'interdiction de **Siemens/Alstom** (février 2019) a été dénoncée comme le
 
 La concurrence privilégie le **surplus du consommateur** à court terme ; la souveraineté privilégie la **résilience** à long terme, quitte à des coûts plus élevés — arbitrage net dans le **photovoltaïque** (importations chinoises bon marché, quasi-disparition des producteurs européens, dépendance critique). L'ouverture aux capitaux entre en tension avec le **filtrage des IDE** ; le cas **e&/PPF Telecom** (communiqué de la Commission, 24 septembre 2024, doc. 7) montre le **FSR** conciliant ouverture et équité concurrentielle (autorisation sous conditions d'une entité bénéficiant d'une garantie d'État illimitée, assimilée à une subvention étrangère distorsive). Le changement de paradigme (« nouvel interventionnisme économique européen », doc. 2) reflète les **polycrises** récentes et la concurrence stratégique sino-américaine.
 
-> [!JURY]
-> « Il fallait éviter – comme nous le rappellerons dans les observations sur les copies – de présenter des analyses qui auraient pu être développées lors de la dernière décennie. » (rapport 2026, p. 28/163)
-
 ## Partie III — Montrer comment réconcilier les trois politiques
 
 ### Étape 5 — Rappeler d'abord les instruments déjà en place
@@ -97,8 +93,7 @@ La concurrence privilégie le **surplus du consommateur** à court terme ; la so
 
 **Déjà en place** : prise en compte des gains d'efficience dans le contrôle des concentrations et des ententes (art. 101 § 3 TFUE ; considérant 29 du règlement 139/2004 ; art. L. 430-6 du code de commerce — note de la France à l'OCDE, 26 juin 2025, doc. 5) ; **PIIEC** et lignes directrices aides d'État révisées en 2022 ; **DMA** (marchés numériques « *winner-takes-all* ») et **FSR** (subventions étrangères) ; coopération horizontale (achats conjoints de matières premières critiques, R-D) ; filtrage des IDE renforcé (accord politique du 11 décembre 2025, doc. 9 : filtrage obligatoire dans tous les États membres, champ minimal commun, contrôle indirect couvert). La réconciliation passe d'abord par l'utilisation effective de ces leviers.
 
-> [!JURY]
-> « Le jury rappelle qu’aucune partie de la commande n’est facultative. De nombreuses copies ont proposé un traitement très superficiel de la première partie tandis que d’autres ont oublié de rappeler les outils existants de réconciliation avant de formuler leurs recommandations, en partie 3. » (rapport 2026, p. 28/163)
+L’article 101, paragraphe 3, du TFUE concerne les accords entre entreprises. Dans une concentration horizontale, l’analyse suit le règlement n° 139/2004 et les lignes directrices de la Commission. Les entreprises doivent étayer trois conditions cumulatives. Le gain annoncé doit profiter aux consommateurs, découler spécifiquement de l’opération et pouvoir être vérifié. Ainsi, une économie de coûts accessible par un accord moins restrictif, ou entièrement captée par le producteur, ne suffit pas à compenser une atteinte à la concurrence.
 
 ### Étape 6 — Formuler des recommandations de niveau européen, réalistes et développées
 
@@ -111,15 +106,6 @@ La concurrence privilégie le **surplus du consommateur** à court terme ; la so
 #### Solution
 
 Cinq orientations pour l'entretien avec la commissaire : (1) **moderniser le contrôle des concentrations par lignes directrices** (défense fondée sur l'innovation, marché pertinent à la bonne échelle, engagements d'investissement vérifiables *ex post*), sans réviser les traités — « les textes anciens sont rédigés de manière suffisamment large » (rapport Draghi citant Tirole, doc. 3) ; (2) **coordonner les aides d'État à l'échelle européenne** via des PIIEC réformés, plutôt que des aides nationales fragmentantes ; (3) **verser une évaluation de la résilience** par une autorité experte au dossier de la DG Concurrence, limitée aux secteurs critiques ; (4) **appliquer effectivement le DMA et le FSR**, en gardant le filtrage des IDE distinct et ciblé, avec redéploiement et formation plutôt que gonflement des effectifs ; (5) **approfondir le marché unique, notamment des services**, levier sans coût budgétaire. Remarque de prudence : un repli protectionniste ne se mobilise que de façon ciblée et temporaire, après mise en balance des coûts (prix, représailles) et des bénéfices.
-
-> [!JURY]
-> « Des copies présentant des recommandations superficielles, contradictoires ou irréalistes (au regard des contraintes budgétaires et du fonctionnement de l’U.E.) ont été pénalisées » — exemples cités : « réviser les traités pour y inscrire un principe de préférence européenne », « renforcer les effectifs de la DG COMP ». « Certaines copies plaident pour une politique protectionniste ; recommandation qui devrait pour le moins faire l’objet d’une analyse attentive. » (rapport 2026, p. 29/163)
-
-> [!JURY]
-> « Quelques copies ont présenté des recommandations portant sur les politiques des Etats-membres (des recommandations quant aux attributions de l’Autorité de la concurrence, par exemple) alors que le sujet invitait à préparer une rencontre du ministre avec la commissaire européenne. » Restez au niveau européen. (rapport 2026, p. 28/163)
-
-> [!JURY]
-> Sur la forme : « Une introduction ne peut se limiter à trois lignes ni s’étendre sur plus de deux pages. Elle doit impérativement rappeler la commande du sujet. A contrario, comme l’épreuve n’est pas une dissertation, l’introduction ne saurait comporter de problématique sous forme interrogative. Enfin, si le nombre de parties et l’organisation du plan sont laissés à la discrétion du candidat, le jury note que les copies faisant correspondre le nombre de parties aux points de la commande sont plus lisibles. » Et : « Si les recommandations constituent un élément essentiel de l’évaluation, elles ne peuvent constituer les trois quarts de la copie. » (rapport 2026, p. 30/163)
 
 ## Bilan
 
@@ -138,3 +124,10 @@ Cinq orientations pour l'entretien avec la commissaire : (1) **moderniser le con
 - Faits d'actualité mobilisables : décrochage Draghi (écart de revenu disponible réel par habitant États-Unis/UE : ~17 % en 2002, 30 % en 2023) ; *Inflation Reduction Act* ; surproduction chinoise ; Siemens/Alstom (2019) et *Manifeste franco-allemand* ; crise énergétique ; polycrises.
 
 **Sujets voisins transposables.** Toute note opérationnelle d'économie articulant plusieurs politiques publiques européennes (transition écologique et concurrence, politique commerciale et souveraineté, etc.) se traite avec la même méthode : distinguer objectifs et compétences, mobiliser les mécanismes économiques en les définissant, nuancer les tensions d'actualité, rappeler les instruments existants puis recommander au bon niveau institutionnel, de façon réaliste et développée.
+
+## Attentes du jury et documents de la session
+
+> [!JURY]
+> Le cabinet prépare un entretien avec la commissaire. Rattachez chaque recommandation à une tension démontrée entre concurrence et souveraineté, à un instrument mobilisable et à une limite. Le sujet demande une note d’analyse.
+
+[Sujet](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-2026/voie-generale/voie_generale_concours_externe_2026_economie.pdf) · [Rapport des jurys, p. 27–31](https://www.insp.gouv.fr/files/files/actualites/2026-10/Rapport%20du%20jury/rapport_president_des_jurys_de_concours_insp_2026.pdf#page=27)

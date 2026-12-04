@@ -1,0 +1,46 @@
+{
+  "slug": "ens-psl_selection-internationale-lettres_economie-redistribuer_2018",
+  "epreuve": {
+    "concours": "ENS-PSL",
+    "filiere": "Sélection internationale Lettres",
+    "matiere": "Économie — redistribuer",
+    "annee": 2018,
+    "modalite": "écrit"
+  },
+  "intitule": "Économie — redistribuer",
+  "questions": 0,
+  "gabarit": "dissertation",
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/sites/default/files/ECO-ecrit.pdf",
+    "sujet_sha256": "a84d2931c28708f1bfdc62355fbd486f37ae3489dae2d83814d8fd52cfada6dc",
+    "rapport": "https://www.ens.psl.eu/sites/default/files/rapport_sil_economie_2018.pdf",
+    "rapport_sha256": "56807e478b9d05a59f320801e5b4c23176c290641ea4f5a69d64a6a689b990ee",
+    "references": [
+      "https://wir2018.wid.world/part-2.html"
+    ]
+  },
+  "figures": [],
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la solution et de l’accompagnement guidé à partir du sujet vérifié.",
+      "session": "ulm_saclay"
+    }
+  ]
+}

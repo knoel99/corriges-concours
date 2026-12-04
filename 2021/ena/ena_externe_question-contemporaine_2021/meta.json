@@ -1,0 +1,41 @@
+{
+  "slug": "ena_externe_question-contemporaine_2021",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Externe",
+    "matiere": "Question contemporaine",
+    "annee": 2021
+  },
+  "intitule": "Gouverner avec fraternité.",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/Archives%20ENA/Concours%20externe/Sujets%202021/ce_2021_question_contemporaine.pdf",
+    "sujet_sha256": "5903933f3436c69c03301709c8832f78228984a6ec39b2b8ffcd096b7614df33",
+    "meilleure_copie": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/Archives%20ENA/Concours%20externe%20Talents/2021/ce_2021_question_contemporaine.pdf",
+    "meilleure_copie_sha256": "1869cda62b6b9ef379ecde814f770da1e5a134581c1c6af739aed8a218760bb8",
+    "rapport": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_la_presidente_des_concours_d_entree_ena_2021.pdf",
+    "rapport_sha256": "d9d9c50b34424d37edb422d7a5f6406f3f5de77e828e5035890e41a87e0fac0b",
+    "rapport_pages": "26–27 (pagination imprimée)"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation complète et du plan commenté à partir du sujet de cette session.",
+      "session": "ena_suite"
+    }
+  ],
+  "voies_communes": [
+    "Externe",
+    "Deuxième concours externe Talents"
+  ]
+}

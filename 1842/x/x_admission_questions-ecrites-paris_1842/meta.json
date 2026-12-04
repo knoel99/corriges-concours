@@ -1,0 +1,32 @@
+{
+  "slug": "x_admission_questions-ecrites-paris_1842",
+  "epreuve": {
+    "concours": "X",
+    "filiere": "Admission",
+    "matiere": "Questions écrites Paris",
+    "annee": 1842
+  },
+  "questions": 2,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://www.numdam.org/item/NAM_1842_1_1__385_0.pdf",
+    "rapport_jury": "",
+    "sha256_sujet": "0023563b1383e5b87c44551a4d72d1ccc523efb7238edf8456197107bf024a53",
+    "page_source": "https://www.numdam.org/item/NAM_1842_1_1__385_0/",
+    "sujet_provenance": "Nouvelles annales de mathématiques, 1re série, tome 1 (1842), page 385. Relevé contemporain numérisé par Numdam. L’observation sur le grand concours et les questions d’examen des pages suivantes sont des rubriques distinctes."
+  },
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Deux questions écrites parisiennes de la page 385 dans le fac-similé Numdam. Lecture visuelle des trois rapports de longueurs. Dérivation des deux lieux et vérification réciproque.",
+      "fournisseur": "codex",
+      "session": "x_anciens"
+    }
+  ]
+}

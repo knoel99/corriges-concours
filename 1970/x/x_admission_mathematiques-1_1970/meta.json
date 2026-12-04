@@ -1,0 +1,38 @@
+{
+  "slug": "x_admission_mathematiques-1_1970",
+  "epreuve": {
+    "concours": "X",
+    "filiere": "Admission",
+    "matiere": "Mathématiques 1",
+    "annee": 1970
+  },
+  "questions": 10,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://1970.polytechnique.org/x/Concours/Maths_1.pdf",
+    "rapport_jury": "",
+    "sha256_sujet": "f877360de35f5eeac6ecf25b11e8c0307d92626a7cc303b90433cae17356381c",
+    "page_source": "https://1970.polytechnique.org/x/Concours/",
+    "sujet_provenance": "Fac-similé conservé sur le site de la promotion X 1970. L’en-tête du sujet indique École polytechnique, concours 1970, première composition de mathématiques et durée de 4 heures. Aucun rapport spécifique ni copie individuelle identifié sur la page du concours."
+  },
+  "figures": [
+    {
+      "fichier": "figures/spline-quadratique.svg",
+      "question": "II.2",
+      "legende": "Graphe exact de la fonction pour m égal à trois, raccords en 0, 1, 2 et 3, maximum au point (3/2, 1/4)."
+    }
+  ],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Lecture des trois pages du fac-similé de l’épreuve. Résolution des dix questions ou sous-questions, tracé original exact par arcs paraboliques et vérifications algébriques indépendantes sur plusieurs ordres.",
+      "fournisseur": "codex",
+      "session": "x_anciens"
+    }
+  ]
+}

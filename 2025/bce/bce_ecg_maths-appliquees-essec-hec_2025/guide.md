@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
+
+**Relecture antérieure** · configuration non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **Cadre.** Épreuve de mathématiques appliquées conçue par l'ESSEC et HEC Paris (code sujet 288), 4 heures, calculatrice interdite. Un seul problème sur les **chaînes de Markov réversibles**, en trois parties, 45 questions. D'après le rapport 2025 : 2 678 copies, moyenne 9,4, écart type 5,2 ; barème de 38 % pour la partie 1, 38 % pour la partie 2, 24 % pour la partie 3, dont 11 % pour l'informatique.
@@ -705,6 +711,16 @@ def NonNul(M, I, J):
 #### Solution
 
 ```python
+def opCol(M, k, alph):
+    colonne = k - 1
+    for i in range(len(M)):
+        if i != colonne:
+            ancien = M[i, colonne]
+            M[i, colonne] = alph * ancien
+            M[i, i] += (1 - alph) * ancien
+    return M
+
+
 def estRev(M):
     r = np.shape(M)[0]
     I = [1]; J = [k for k in range(2, r+1)]
@@ -714,9 +730,9 @@ def estRev(M):
             return False
         else:
             if M[ell-1][k-1] <= M[k-1][ell-1]:
-                OpLigne(M, k, M[ell-1][k-1]/M[k-1][ell-1])
+                opLigne(M, k, M[ell-1][k-1]/M[k-1][ell-1])
             else:
-                OpCol(M, k, M[k-1][ell-1]/M[ell-1][k-1])
+                opCol(M, k, M[k-1][ell-1]/M[ell-1][k-1])
             I.append(k)
             J.remove(k)
     return (np.transpose(M) == M).all()
@@ -724,10 +740,10 @@ def estRev(M):
 
 Si $M$ vérifie $(K)$, aucune étape ne renvoie `False` et la matrice finale est symétrique (19). Si $M$ ne vérifie pas $(K)$, ou bien une étape renvoie `False`, ou bien la matrice finale n'est pas symétrique (20).
 
-Contrôle numérique sur 300 matrices ergodiques aléatoires d'ordre 3 à 5, réversibles ou non : `estRev` concorde toujours avec une vérification directe de $(K)$ sur tous les cycles, à condition de comparer la matrice finale à sa transposée **à une tolérance près**.
+Dans `opCol`, une fraction du coefficient de transition vers la colonne $k$ retourne sur la diagonale de sa propre ligne. C’est pourquoi il faut garder `ancien` avant l’affectation. La somme de cette ligne est conservée.
 
 > [!PIEGE]
-> Le test exact `(np.transpose(M) == M).all()` imposé par l'énoncé échoue souvent sur machine à cause des arrondis des divisions : sur les mêmes essais, il renvoie `False` pour beaucoup de matrices réversibles. Mathématiquement, l'algorithme est juste ; numériquement, on comparerait à $10^{-12}$ près.
+> Le test exact `(np.transpose(M) == M).all()` imposé par l'énoncé échoue souvent sur machine à cause des arrondis des divisions : des évaluations différentes de deux coefficients égaux peuvent conduire au résultat `False`. Mathématiquement, l'algorithme est juste ; numériquement, on comparerait à $10^{-12}$ près.
 
 ---
 

@@ -1,0 +1,37 @@
+{
+  "slug": "x-ens_pc_mathematiques_2013",
+  "epreuve": {
+    "concours": "X-ENS",
+    "filiere": "PC",
+    "matiere": "Mathématiques",
+    "annee": 2013
+  },
+  "questions": 28,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/IMG/file/concours/2013/PC/13_pc_math_xeulc.pdf",
+    "rapport_jury": "https://www.ens.psl.eu/IMG/file/concours/2013/PC/13_pc_rap_emath.pdf",
+    "sha256_sujet": "ca5424ae50dc3b5c032c99b74f9747daee549c1cc275e8f76c2d8f776fbe13fa",
+    "sha256_rapport": "fd0c96d91ebed321d47ea7e73e9fb80082a5c2edf60640081632b7bddafc4da5"
+  },
+  "figures": [
+    {
+      "fichier": "figures/somme-de-distances.svg",
+      "question": "5",
+      "legende": "Graphe affine par morceaux de la différence de sommes de distances."
+    }
+  ],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Quatre pages du sujet et rapport XEULC de 2013. Toutes les questions et sous-questions, dessin demandé en 5, calcul du pivot et traitement de l’égalité des termes diagonaux en 12(a).",
+      "fournisseur": "codex",
+      "session": "x_anciens"
+    }
+  ]
+}

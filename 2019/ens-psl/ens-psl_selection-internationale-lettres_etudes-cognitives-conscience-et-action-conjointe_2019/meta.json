@@ -1,0 +1,52 @@
+{
+  "slug": "ens-psl_selection-internationale-lettres_etudes-cognitives-conscience-et-action-conjointe_2019",
+  "epreuve": {
+    "concours": "ENS-PSL",
+    "filiere": "Sélection internationale Lettres",
+    "matiere": "Études cognitives — conscience et action conjointe",
+    "annee": 2019,
+    "modalite": "écrit"
+  },
+  "intitule": "Études cognitives — conscience et action conjointe",
+  "questions": 12,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/sites/default/files/cogsci_sujet_ecrit_sil_2019.pdf",
+    "sujet_sha256": "c6bb9096c8813efa7ce6b6eaa6f60f1e2beb4612c6e4bd8ea8f8a457188e2165",
+    "documents_complementaires": [
+      {
+        "url": "https://www.ens.psl.eu/sites/default/files/2017.dehaene.pdf",
+        "sha256": "b6f00b91275db9749b5d0a0d4d825087502c383d7f31656b0a7ea5edb71ed282",
+        "nature": "Article fourni par l’ENS avec le sujet."
+      },
+      {
+        "url": "https://www.ens.psl.eu/sites/default/files/bolt2017.pdf",
+        "sha256": "2da45fa27bd685d608a62743f6ed56f61e6ae2198286147e21d793a088320017",
+        "nature": "Article fourni par l’ENS avec le sujet."
+      }
+    ]
+  },
+  "figures": [],
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la solution et de l’accompagnement guidé à partir du sujet vérifié.",
+      "session": "ulm_saclay"
+    }
+  ]
+}
