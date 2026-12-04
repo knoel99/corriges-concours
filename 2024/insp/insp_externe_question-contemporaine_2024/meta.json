@@ -1,0 +1,39 @@
+{
+  "slug": "insp_externe_question-contemporaine_2024",
+  "epreuve": {
+    "concours": "INSP",
+    "filiere": "Externe",
+    "matiere": "Question contemporaine",
+    "annee": 2024
+  },
+  "intitule": "« Qui aurait pu prédire … ? ». Science, expertise et action publique.",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/sujet_ce_2024_question_contemporaine_light.pdf",
+    "sujet_sha256": "67714aef038bc67be0ae35a3ee32d15354df5fef015fcbb7b3e7f9839e16a99e",
+    "rapport_jury": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_du_president_des_jurys_2024.pdf",
+    "rapport_sha256": "ba256b7af4f28e450efdafe4bd4b07ab7c1e6e4ac052771578275d3708baa7f7",
+    "pages_rapport": "23–25",
+    "meilleure_copie": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/concours-externe/concours-externe-2024/ce_2024_meilleure_copie_question_contemporaine.pdf",
+    "meilleure_copie_sha256": "0366c17533a71f9d82fdd5983d40a06e7260e0cc9e2f74b32672953a60515764",
+    "references": [
+      "https://www.ipcc.ch/report/sixth-assessment-report-cycle/2023/"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction originale du corrigé brut et du corrigé guidé à partir du sujet et des observations du jury de l’externe. Contrôle du rattachement de la meilleure copie institutionnelle.",
+      "session": "insp_suite"
+    }
+  ]
+}
