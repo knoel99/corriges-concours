@@ -1,0 +1,35 @@
+{
+  "slug": "ens-de-lyon_second-concours_biologie-biochimie_2004",
+  "epreuve": {
+    "concours": "ENS de Lyon",
+    "filiere": "Second concours",
+    "matiere": "Biologie-biochimie",
+    "annee": 2004
+  },
+  "questions": 18,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://banques-ecoles.fr/cms/wp-content/data/filieres-universitaires/annales-du-second-concours/session-2004/sujet-ecrit-2004-second-concours_biologie_biochimie.pdf",
+    "sha256_sujet": "1bb609b850350eabee68bfc24591c9cd014d5dddc11dde6362c001b61a910442"
+  },
+  "figures": [
+    {
+      "fichier": "figures/activation-rcpg.svg",
+      "question": "II.10.A",
+      "legende": "Complémentation de chimères, association β₂–β₂ et complexe R1b–R2."
+    }
+  ],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "agent": "lyon_rennes",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Lecture des dix pages du fichier, vérification visuelle des figures 1 à 11 et des témoins des Western blots. Rédaction de la synthèse libre, des dix séries de questions et du schéma original final."
+    }
+  ]
+}
