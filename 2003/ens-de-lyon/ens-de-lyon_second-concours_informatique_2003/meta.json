@@ -1,0 +1,31 @@
+{
+  "slug": "ens-de-lyon_second-concours_informatique_2003",
+  "epreuve": {
+    "concours": "ENS de Lyon",
+    "filiere": "Second concours",
+    "matiere": "Informatique",
+    "annee": 2003
+  },
+  "questions": 20,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://banques-ecoles.fr/cms/wp-content/data/filieres-universitaires/annales-du-second-concours/session-2003/sujet-ecrit-2003-second-concours_informatique.pdf",
+    "sha256_sujet": "4ff0da89d02b8665b6d55d4e185fca60b2acc4896f2a066bf991a03847892f3b",
+    "rapport_jury": "https://banques-ecoles.fr/cms/wp-content/data/filieres-universitaires/rapports-des-jurys-du-second-concours/session-2003/rapport-2003-second-concours_ecrit_informatique.pdf",
+    "sha256_rapport_jury": "25da0270802bc34e2a2ef689839a5c33b0c335185ee57ca191c62485becb93d6"
+  },
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "agent": "lyon_rennes",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction des vingt sous-questions à partir des quatre pages du sujet L246 et de la page du rapport. Justification des successeurs, des déplacements dans un tableau de Young et de l’identité de Vandermonde."
+    }
+  ]
+}
