@@ -1,0 +1,53 @@
+{
+  "slug": "ens_section-des-sciences_mathematiques-racines-des-equations-et-asymptotes_1829",
+  "epreuve": {
+    "concours": "ENS",
+    "filiere": "Section des sciences",
+    "matiere": "Mathématiques — racines des équations et asymptotes",
+    "annee": 1829,
+    "modalite": "écrit"
+  },
+  "intitule": "Mathématiques — racines des équations et asymptotes",
+  "questions": 2,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.numdam.org/item/10.24033/rhm.146.pdf#page=32",
+    "sujet_sha256": "70d8a35574f209b4670e03d085775d3f8c8c9f39f989a67f5110e4b335be2b73",
+    "sujet_provenance": "Transcription scientifique de l’énoncé conservé aux Archives nationales, F/17/4176, par Caroline Ehrhardt (2008), p. 291–292 et 318.",
+    "references": [
+      "https://www.numdam.org/item/10.24033/rhm.146.pdf#page=35",
+      "https://www.numdam.org/item/10.24033/rhm.146.pdf#page=6"
+    ],
+    "copie": "Copie de Galois, classée première à l’écrit de mathématiques, transcription p. 318–325.",
+    "rapport_provenance": "Observations du correcteur Charles Félix Leroy étudiées dans l’article. Le PDF est une édition savante, pas un rapport officiel autonome."
+  },
+  "figures": [
+    {
+      "fichier": "figures/hyperbole.svg",
+      "question": "2",
+      "legende": "Centre, sommets, axes et asymptotes de l’hyperbole."
+    }
+  ],
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la solution et de l’accompagnement guidé à partir du sujet vérifié.",
+      "session": "ulm_saclay"
+    }
+  ]
+}
