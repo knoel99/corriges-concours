@@ -1,0 +1,45 @@
+{
+  "slug": "hec_toutes-options_mathematiques-ii_1983",
+  "epreuve": {
+    "concours": "HEC",
+    "filiere": "Toutes options",
+    "matiere": "Mathématiques II",
+    "annee": 1983
+  },
+  "questions": 11,
+  "redaction": "IA (GPT-6.2 Astra xhigh ultrafast)",
+  "figures": [
+    {
+      "fichier": "figures/variations-1983.svg",
+      "legende": "Les trois fonctions rationnelles dans un même repère orthonormal."
+    }
+  ],
+  "sources": {
+    "sujet": "https://baptiste-gorin.fr/AnnalesEC/HEC2_1978-2023.pdf#page=11",
+    "recueil": "https://baptiste-gorin.fr/AnnalesEC/HEC2_1978-2023.pdf",
+    "recueil_sha256": "c8bca0df3f803a8d5564bad19e0f85724baf7175d67368aa01da30717cc0b7d2",
+    "pages_pdf": [
+      11
+    ],
+    "nature_sujet": "Première page du sujet original, toutes options, dans le recueil de Baptiste Gorin. Le verso manque au recueil. Les parties III et IV ont été lues dans les transcriptions Major-Prépa, qui reprennent les mêmes questions et notations.",
+    "rapport_jury": null,
+    "transcriptions_complementaires": [
+      "https://major-prepa.com/wp-content/uploads/2024/03/HEC_Maths_II_1983_G.pdf",
+      "https://major-prepa.com/wp-content/uploads/2024/03/hec_maths_1983_E_2.pdf"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "session": "todo_hec_xhigh",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "xhigh",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Lecture du sujet original et rédaction des solutions et indications par question."
+    }
+  ]
+}
