@@ -2,6 +2,14 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction** · Claude Opus 4.8 High standard
+
+**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
+
+**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **Nature de l'épreuve.** Troisième épreuve d'admissibilité du concours externe de l'INSP (voie générale), session 2026 : une **note opérationnelle** de droit public rédigée à partir d'un dossier, en **5 heures**, coefficient 4 si la matière est choisie comme majeure, 2 comme mineure. L'épreuve porte sur le droit public général (droit constitutionnel, droit administratif, droit de l'Union européenne, droit de la CEDH) et vise l'analyse, le raisonnement juridiques et des orientations « argumentées et opérationnelles ». Le dossier (30 pages, 7 documents : extrait de Touzé sur la protection diplomatique, observations de la Cour des comptes sur les services consulaires, article de presse sur l'affaire Cassez, extraits de l'arrêt *H.F. et autres c. France*, extraits de l'arrêt CAA Paris n° 23PA05180 du 27 février 2025, conclusions du rapporteur public sur CE, Ass., 24 octobre 2024, n° 465144, *Mutuelle Centrale de Réassurance*, article de presse sur les otages français en Iran) « ne doit pas donner lieu à une synthèse » : il nourrit un raisonnement personnel.
@@ -31,9 +39,6 @@
 
 La **protection diplomatique** est l'endossement par l'État de la réclamation de son national contre un État étranger auteur d'un fait internationalement illicite : c'est un **droit propre de l'État**, discrétionnaire — « l'État doit être considéré comme seul maître de décider s'il accordera sa protection, dans quelle mesure il le fera et quand il y mettra fin » (CIJ, 5 février 1970, *Barcelona Traction*). Aucun particulier n'a de droit subjectif à son déclenchement ; en droit interne, le refus constitue un acte de gouvernement (CE, 25 mars 1988, n° 65022, *Société Sapvin*). La **protection consulaire** (Convention de Vienne, art. 5 et 36) est une assistance aux détenus, mais les droits qu'elle confère « ne sont opposables qu'à l'« État de résidence » » (*H.F.*, § 256) : or les intéressés sont sous contrôle d'un groupe armé non étatique, sans agent consulaire français sur place — une « zone de non-droit » (§ 265), à la différence du cas iranien (doc. 7). **Conclusion** : ni l'une ni l'autre ne fondent un droit au rapatriement ; ce sont des facultés de l'État.
 
-> [!JURY]
-> « Les candidats devaient rappeler que la protection diplomatique et consulaire des ressortissants français à l'étranger relève, en principe, d'un pouvoir d'appréciation de l'État, lié à la souveraineté et à la conduite des relations internationales. Cette protection ne pouvait donc être présentée comme créant, de manière générale et automatique, un droit subjectif au rapatriement. » (rapport 2026, p. 40/163)
-
 ### Étape 2 — Hiérarchiser les sources selon leur portée contentieuse
 
 > [!INDICATION]
@@ -45,9 +50,6 @@ La **protection diplomatique** est l'endossement par l'État de la réclamation 
 #### Solution
 
 **Contraignantes / effet direct** : art. 3 § 2 du Protocole n° 4 (droit d'entrer sur le territoire de l'État de nationalité ; effet direct, mais pas de droit au rapatriement) ; art. 3-1 CIDE (intérêt supérieur de l'enfant, effet direct). **Invocables à portée limitée** : art. 12 § 4 PIDCP ; art. 36 Convention de Vienne (opposable au seul État de résidence) ; art. 1 et 3 communs aux Conventions de Genève (obligation de comportement, « tout ce qui est raisonnablement en leur pouvoir »). **Non normatifs** : avis du Comité des droits de l'enfant, appels de l'ONU, du Conseil de l'Europe, de l'UE, résolutions du Parlement européen — aucune obligation juridique opposable (*H.F.*, §§ 257-258). C'est la distinction que le jury attend expressément.
-
-> [!JURY]
-> « Les candidats devaient distinguer les textes ou documents ayant une valeur juridique contraignante, les sources susceptibles d'être utilement invoquées devant le juge, et les instruments dépourvus de portée normative impérative. La référence à des conventions internationales, à des avis d'organes internationaux ou à des déclarations politiques ne suffisait pas : encore fallait-il déterminer leur opposabilité et, le cas échéant, leur effet direct. » (rapport 2026, p. 40/163)
 
 ### Étape 3 — Poser le traitement de droit interne : acte de gouvernement, contrôle restreint, responsabilité
 
@@ -93,23 +95,17 @@ Le refus de rapatrier « n'est pas détachable de la conduite des relations inte
 
 Lorsque « eu égard aux particularités d'un cas donné, le refus… conduirait le national concerné à se trouver dans une situation comparable, de facto, à celle d'un exilé », notamment quand « des éléments extraterritoriaux menacent directement l'intégrité physique et la vie d'un enfant placé dans une situation de grande vulnérabilité » (*H.F.*, §§ 260-261), naît une **obligation positive de nature procédurale** : décision des autorités exécutives après examen individuel, refus susceptible d'un contrôle approprié par un organe indépendant et détaché de l'exécutif (non nécessairement juridictionnel), communication même sommaire des motifs et prise en compte de l'intérêt supérieur de l'enfant (§§ 274-276). Le juge vérifie seulement l'absence d'arbitraire — **contrôle procédural, non droit substantiel**.
 
-> [!JURY]
-> « L'arrêt H.F. et autres c. France a parfois été lu comme consacrant une obligation positive de rapatriement, alors qu'il impose seulement, dans des circonstances exceptionnelles, des garanties procédurales contre l'arbitraire. » Et : « ces erreurs traduisent moins une difficulté de mémorisation qu'une difficulté à apprécier la portée exacte d'un document juridique ». (rapport 2026, p. 42/163)
-
 ### Étape 6 — Le traitement différencié : père, mère, enfants
 
 > [!INDICATION]
-> Quels faits du sujet distinguent la situation de chacun ? (prison vs camp ; âge des enfants ; mandat d'arrêt ; lien mère-enfants, art. 8 CEDH)
+> Quels faits du sujet distinguent la situation de chacun ? (prison vs camp ; âge des enfants ; implication incertaine ; lien mère-enfants, art. 8 CEDH)
 
 > [!INDICATION]
-> Pour le père, quel arrêt du dossier traite un cas quasi identique (détention à la prison de Derek, mandat d'arrêt terroriste) ?
+> Pour le père, quels faits de l’arrêt de la CAA de Paris ressemblent au cas présenté, et lesquels manquent dans l’énoncé ?
 
 #### Solution
 
-**Enfants** : retenus en camp dans des conditions « incompatibles avec les normes… du droit international humanitaire » (§ 266), en « situation de grande vulnérabilité » (§§ 264-265) ; la France a reconnu que « les mineurs français… ont droit à la protection de la République et peuvent être pris en charge et rapatriés » (§ 270) : **circonstances exceptionnelles caractérisées**, examen individuel dû, risque de condamnation en cas de refus non motivé. **Mère** : en camp, vulnérabilité réelle et indissociable de celle de ses enfants en bas âge (art. 8 CEDH, art. 3-1 CIDE) ; le mandat d'arrêt et les poursuites à son arrivée (§ 267) militent pour le retour : circonstances exceptionnelles **plausibles**. **Père** : en prison (Derek), contexte terrorisme et défense nationale ; la CAA Paris a jugé dans un cas analogue que ni les conditions de détention ni les appels des autorités locales ni les rapatriements déjà opérés ne caractérisaient des circonstances exceptionnelles (n° 23PA05180, pt 8) : **l'acte de gouvernement joue pleinement**, aucune obligation même procédurale a priori.
-
-> [!JURY]
-> « Il était attendu que les candidats distinguent la situation du père, celle de la mère et celle des enfants. La situation du père, détenu en prison dans un contexte lié à la lutte contre le terrorisme et à la défense nationale, appelait une analyse différente de celle de la mère et, surtout, des enfants, pour lesquels les circonstances humanitaires et la vulnérabilité pouvaient modifier l'intensité des exigences procédurales et le niveau de risque contentieux. » (rapport 2026, p. 40/163)
+**Enfants** : retenus en camp dans des conditions « incompatibles avec les normes… du droit international humanitaire » (§ 266), en « situation de grande vulnérabilité » (§§ 264-265) ; la France a reconnu que « les mineurs français… ont droit à la protection de la République et peuvent être pris en charge et rapatriés » (§ 270) : **circonstances exceptionnelles caractérisées**, examen individuel dû, risque de condamnation en cas de refus non motivé. **Mère** : en camp, vulnérabilité réelle et indissociable de celle de ses enfants en bas âge (art. 8 CEDH, art. 3-1 CIDE) ; le mandat évoqué dans le précédent *H.F.* (§ 267) concerne cette affaire ; aucune procédure visant la mère n’est établie dans l’énoncé : circonstances exceptionnelles **plausibles**. **Père** : en prison, lieu précis et implication personnelle inconnus ; la CAA Paris a jugé dans un cas analogue que ni les conditions de détention ni les appels des autorités locales ni les rapatriements déjà opérés ne caractérisaient des circonstances exceptionnelles (n° 23PA05180, pt 8) : au vu des faits indiqués, les circonstances exceptionnelles paraissent plus difficiles à établir ; il faut examiner les faits individuels et prévoir une réévaluation.
 
 ## Partie III — Identifier les options d'action et d'inaction, et les risques associés
 
@@ -125,9 +121,6 @@ Lorsque « eu égard aux particularités d'un cas donné, le refus… conduirait
 
 Quatre options : (1) **rapatriement de la famille entière** — neutralise le risque contentieux, permet la judiciarisation en France, mais forte sensibilité politique pour le père ; (2) **rapatriement des seuls enfants** — contraire à leur intérêt supérieur (séparation d'avec la mère) et difficilement praticable ; (3) **rapatriement de la mère et des enfants, maintien du père** — traite le noyau vulnérable, conforme à la pratique française et à la CAA Paris 2025, risque résiduel faible pour le père (acte de gouvernement) ; (4) **inaction / refus global** — juridiquement soutenable pour le père, mais exposée pour les enfants et la mère (défaut de garanties procédurales, risque de condamnation conventionnelle).
 
-> [!JURY]
-> « Les candidats devaient identifier des options juridiquement soutenables, y compris l'inaction, en en exposant les risques. L'option d'inaction ne devait pas être écartée par principe ; elle devait être appréciée au regard du risque de légalité, du risque indemnitaire, des contraintes diplomatiques, des précédents existants et de l'opportunité politique. » (rapport 2026, p. 40/163)
-
 ### Étape 8 — Apprécier les risques et formuler une recommandation hiérarchisée
 
 > [!INDICATION]
@@ -138,13 +131,10 @@ Quatre options : (1) **rapatriement de la famille entière** — neutralise le r
 
 #### Solution
 
-**Risques** : risque d'annulation faible pour le père (injusticiabilité), élevé pour les enfants en cas de refus non motivé ou implicite (l'affaire de la CAA Paris 2025 concernait une décision implicite) ; risque indemnitaire globalement faible (faute subordonnée à une illégalité constatée ; responsabilité sans faute à conditions restrictives, *Mutuelle Centrale de Réassurance*) ; risque conventionnel réel pour les enfants (condamnation possible sur le fondement de l'obligation procédurale) ; risque politique et réputationnel des deux côtés (appels des organisations internationales vs sensibilité de l'opinion sur le retour de personnes liées à l'État islamique ; l'affaire *Cassez*, doc. 3, rappelle le poids des relations bilatérales). **Recommandation** : (1) obligation minimale incompressible — décision exécutive expresse motivée après examen individuel pour chaque membre de la famille, avec accès à un contrôle indépendant du refus, en proscrivant la décision implicite ; (2) rapatriement de la mère et des enfants ; (3) refus motivé pour le père, avec réévaluation au regard de l'intérêt à son jugement en France ; (4) vecteurs : coordination interministérielle (Intérieur, Justice) et canaux de coopération existants (type protocole Cazeneuve) avec les autorités kurdes.
+**Risques** : risque d'annulation faible pour le père (injusticiabilité), élevé pour les enfants en cas de refus non motivé ou implicite (l'affaire de la CAA Paris 2025 concernait une décision implicite) ; risque indemnitaire globalement faible (faute subordonnée à une illégalité constatée ; responsabilité sans faute à conditions restrictives, *Mutuelle Centrale de Réassurance*) ; risque conventionnel réel pour les enfants (condamnation possible sur le fondement de l'obligation procédurale) ; risque politique et réputationnel des deux côtés (appels des organisations internationales vs sensibilité de l'opinion sur le retour de personnes liées à l'État islamique ; l'affaire *Cassez*, doc. 3, rappelle le poids des relations bilatérales). **Recommandation** : (1) obligation minimale incompressible — décision exécutive expresse motivée après examen individuel pour chaque membre de la famille, avec accès à un contrôle indépendant du refus, en privilégiant un écrit qui rende le contrôle effectif ; (2) rapatriement de la mère et des enfants ; (3) refus motivé pour le père, avec réévaluation au regard de l'intérêt à son jugement en France ; (4) vecteurs : coordination interministérielle (Intérieur, Justice) et canaux de coopération existants (type protocole Cazeneuve) avec les autorités kurdes.
 
 > [!METHODE]
 > La note opérationnelle se construit par **syllogisme juridique** à chaque point : la règle (texte ou jurisprudence citée avec précision), l'application aux faits (en distinguant les personnes), la conclusion (niveau d'obligation, risque). Ne jamais conclure sans avoir confronté le droit aux faits du sujet.
-
-> [!JURY]
-> « Les copies qui formulaient des recommandations sans vecteur juridique précis, ou qui proposaient des réformes générales sans répondre à la commande ministérielle, ont été moins bien évaluées. » Et sur la forme : « une possibilité d'action n'est pas une obligation, une recommandation politique n'est pas une norme impérative, et un contrôle procédural n'équivaut pas à un droit substantiel au rapatriement ». (rapport 2026, pp. 41-42/163)
 
 ## Bilan
 
@@ -162,3 +152,10 @@ Quatre options : (1) **rapatriement de la famille entière** — neutralise le r
 - CAA Paris, plén., 27 février 2025, n° 23PA05180 (acte de gouvernement, contrôle restreint, prison de Derek) ; CE, Ass., 24 octobre 2024, n° 465144, *Mutuelle Centrale de Réassurance* (responsabilité sans faute du fait d'un acte de gouvernement, principe admis, conditions restrictives).
 
 **Sujets voisins transposables.** Toute note opérationnelle articulant droit international et droit interne (protection à l'étranger, otages, sanctions) se traite avec la même méthode : circonscrire le cadre et hiérarchiser les sources, appliquer aux faits en distinguant les personnes, mesurer les risques (légalité / indemnitaire / conventionnel / politique), recommander des options à vecteur juridique précis.
+
+## Attentes du jury et documents de la session
+
+> [!JURY]
+> Le cabinet doit distinguer faculté d’agir, obligation procédurale et choix politique. Les faits de la jurisprudence du dossier fournissent des critères de comparaison. Seuls les faits donnés par la commande peuvent être tenus pour acquis pour cette famille.
+
+[Sujet](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-2026/voie-generale/voie_generale_concours_externe_2026_droit_public.pdf) · [Rapport des jurys, p. 39–43](https://www.insp.gouv.fr/files/files/actualites/2026-10/Rapport%20du%20jury/rapport_president_des_jurys_de_concours_insp_2026.pdf#page=39)
