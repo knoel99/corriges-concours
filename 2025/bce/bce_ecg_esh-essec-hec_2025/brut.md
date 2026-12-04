@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
+
+**Relecture antérieure** · configuration non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 **Problématique** : les fractures sociales, qui ne se réduisent pas aux inégalités, empêchent-elles les mécanismes de marché et les politiques publiques de conduire l'économie vers ses équilibres, ou ne pèsent-elles que sur la nature et la qualité des équilibres atteints ?
 
 * * *
@@ -30,11 +36,11 @@ Ce raisonnement porte toutefois sur des inégalités, non sur des fractures. L'e
 
 Le premier mécanisme touché est l'équilibre entre l'épargne et l'investissement, donc la demande globale. Keynes montre dans la *Théorie générale* (1936) que la propension à consommer diminue quand le revenu augmente : concentrer le revenu sur les ménages aisés accroît l'épargne désirée sans accroître l'investissement, et l'égalité ex post de l'épargne et de l'investissement s'obtient par une baisse de la production : l'équilibre est atteint, mais c'est un équilibre de sous-emploi. Marx avait déjà vu dans la contradiction entre la production de plus-value et la limitation du pouvoir d'achat des salariés l'origine des crises de surproduction. Avant 2007, aux États-Unis, la stagnation des revenus médians a été compensée par l'endettement : Raghuram Rajan (*Fault Lines*, 2010) soutient que la réponse politique aux inégalités a été de faciliter le crédit immobilier aux ménages modestes, et Michael Kumhof et Romain Rancière (FMI, 2010) modélisent le lien entre part des hauts revenus, endettement des autres ménages et crise financière. La fracture sociale n'a pas empêché l'équilibre de court terme ; elle l'a obtenu par un endettement insoutenable, dont la crise des *subprimes* a révélé la fragilité.
 
-Le même mécanisme joue à l'échelle internationale. Selon l'identité de la comptabilité nationale, l'excédent d'épargne intérieure sur l'investissement a pour contrepartie le solde public et le solde extérieur :
+Le même mécanisme joue à l'échelle internationale. Dans le modèle simplifié où le revenu est égal à la production, notons $S_{p}=Y-T-C$ l’épargne privée. Les emplois de la production donnent $Y=C+I+G+X-M$. En rapprochant les deux égalités, on obtient
 
-$$S - I = (G - T) + (X - M)$$
+$$S_{p} - I = (G - T) + (X - M).$$
 
-Une économie où la consommation des ménages est comprimée dégage un excédent courant, donc un déficit chez ses partenaires : Matthew Klein et Michael Pettis (*Trade Wars Are Class Wars*, 2020) lisent ainsi les excédents chinois et allemands des années 2010 comme la projection internationale de fractures internes.
+L’épargne nationale comprend aussi l’épargne publique $T-G$. Dans ce modèle, son excès sur l’investissement intérieur correspond aux exportations nettes. À revenu inchangé, la compression de la consommation peut accroître cet excédent si l’investissement et les dépenses publiques ne prennent pas le relais. Une baisse du revenu ou une hausse de l’investissement modifie au contraire le résultat. Cette identité précise les contreparties possibles. Le mécanisme exige une explication historique. Ainsi, Matthew Klein et Michael Pettis (*Trade Wars Are Class Wars*, 2020) lisent ainsi les excédents chinois et allemands des années 2010 comme la projection internationale de fractures internes.
 
 Le deuxième mécanisme touché est l'équilibre du marché du travail et des prix. Quand des groupes sociaux s'affrontent sur le partage de la valeur ajoutée, l'inflation devient un mode de règlement du conflit : chaque groupe cherche à préserver sa part par des hausses de salaires ou de prix, et la somme des revendications excède le revenu disponible. Bob Rowthorn a formalisé en 1977 cette inflation de conflit. En France, après mai 1968, les accords de Grenelle relèvent le SMIG de 35 %, et la hausse des coûts conduit à la dévaluation du franc d'août 1969 ; la spirale prix-salaires des années 1970 n'est rompue qu'avec le blocage de juin 1982 et la désindexation. Les fractures du marché du travail retardent aussi le retour au plein emploi. La théorie des *insiders* et des *outsiders* d'Assar Lindbeck et Dennis Snower montre que les salariés en place négocient des salaires qui ne tiennent pas compte des chômeurs ; Olivier Blanchard et Lawrence Summers (1986) en déduisent une hystérésis du chômage, qui rend le chômage d'équilibre dépendant du chômage passé. Robert Castel, dans *Les Métamorphoses de la question sociale* (1995), en décrit l'envers sociologique : la désaffiliation, cumul de la précarité de l'emploi et de l'affaiblissement des liens sociaux, fait sortir durablement une partie de la population des mécanismes d'intégration par le travail, si bien que la reprise de l'activité ne la réintègre pas. Les fractures territoriales bloquent enfin l'ajustement par la mobilité : David Autor, David Dorn et Gordon Hanson (2013) montrent que les zones américaines exposées à la concurrence chinoise ont subi des pertes d'emplois durables, faute de mobilité des travailleurs : le choc s'enkyste localement.
 

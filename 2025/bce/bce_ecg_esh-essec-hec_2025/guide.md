@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
+
+**Relecture antérieure** · configuration non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **Cadre.** Épreuve d'économie, sociologie et histoire du monde contemporain (ESH), conception ESSEC BS et HEC Paris, voie générale, jeudi 24 avril 2025, 4 heures. Aucun document, aucune calculatrice. Le sujet tient en une question : « Les fractures sociales affectent-elles la réalisation des équilibres économiques ? ». La consigne recommande de ne pas dépasser huit pages et prévient qu'il sera tenu compte du plan, de l'exposition et de la correction de la langue.
@@ -93,7 +99,7 @@ Le plan suit la logique « oui, mais » en trois temps : on prend d'abord au sé
 
 #### Solution
 
-- **II.1 — L'équilibre épargne-investissement et la demande.** Keynes (1936) : propension à consommer décroissante avec le revenu ; la concentration des revenus accroît l'épargne désirée, l'égalité ex post de l'épargne et de l'investissement s'obtient par le sous-emploi. Marx : contradiction entre plus-value et débouchés, crises de surproduction. Rajan (*Fault Lines*, 2010) et Kumhof et Rancière (FMI, 2010) : inégalités, endettement des ménages, crise de 2007-2008. À l'échelle mondiale, l'identité $S - I = (G - T) + (X - M)$ : la compression de la consommation produit un excédent courant ; Klein et Pettis (*Trade Wars Are Class Wars*, 2020).
+- **II.1 — L'équilibre épargne-investissement et la demande.** Keynes (1936) : propension à consommer décroissante avec le revenu ; la concentration des revenus accroît l'épargne désirée, l'égalité ex post de l'épargne et de l'investissement s'obtient par le sous-emploi. Marx : contradiction entre plus-value et débouchés, crises de surproduction. Rajan (*Fault Lines*, 2010) et Kumhof et Rancière (FMI, 2010) : inégalités, endettement des ménages, crise de 2007-2008. À l'échelle mondiale, en notant $S_p$ l’épargne privée, $S_p-I=(G-T)+(X-M)$. L’épargne nationale inclut en plus $T-G$. À revenu et investissement inchangés, une compression de la consommation peut accroître les exportations nettes, selon la réponse des dépenses publiques ; Klein et Pettis (*Trade Wars Are Class Wars*, 2020).
 - **II.2 — Le marché du travail et les prix.** Inflation de conflit (Rowthorn, 1977). Exemple : Grenelle (SMIG relevé de 35 %), dévaluation d'août 1969 ; spirale prix-salaires des années 1970, rompue en France par le blocage de juin 1982 et la désindexation. *Insiders* et *outsiders* (Lindbeck et Snower) ; hystérésis (Blanchard et Summers, 1986) ; désaffiliation (Castel, *Les Métamorphoses de la question sociale*, 1995). Fractures territoriales : Autor, Dorn et Hanson (2013), chocs localisés et durables faute de mobilité.
 - **II.3 — La croissance de long terme et les finances publiques.** Galor et Zeira (1993) : imperfection du crédit et sous-investissement en capital humain. Alesina et Perotti (1996) : instabilité sociopolitique et investissement. Rodrik (1999) : conflits latents et effondrement de la croissance après un choc. Algan et Cahuc (*La Société de défiance*, 2007). Fracture générationnelle : Chauvel (*Le Destin des générations*, 1998), retraites (réforme de 2023), dette publique, financement de la transition.
 - *Transition* : les fractures n'abolissent pas toujours l'équilibre, elles déterminent lequel est atteint et rendent les chocs durables. L'action publique peut-elle les réduire sans créer d'autres déséquilibres ?
@@ -186,6 +192,6 @@ Si les représentations de l'équilibre conduisent à penser que les écarts soc
 ## Bilan
 
 - **Méthode.** Définir les termes pour en tirer une tension, pas pour remplir l'introduction : ici, la distinction inégalité/fracture et état/processus d'équilibre structure toute la copie. Chaque sous-partie expose un mécanisme précis, illustré par un exemple daté.
-- **Notions à revoir.** Équilibre général et théorèmes du bien-être ; propension à consommer et multiplicateur ; identité $S - I = (G - T) + (X - M)$ ; inflation de conflit ; hystérésis et *insiders/outsiders* ; capital humain et imperfections du crédit ; contrainte extérieure (IS-LM-BP).
+- **Notions à revoir.** Équilibre général et théorèmes du bien-être ; propension à consommer et multiplicateur ; identité $S_p - I = (G - T) + (X - M)$ avec $S_p$ privé ; inflation de conflit ; hystérésis et *insiders/outsiders* ; capital humain et imperfections du crédit ; contrainte extérieure (IS-LM-BP).
 - **Références à maîtriser.** Okun (1975), Kuznets (1955), Keynes (1936), Rajan (2010), Galor et Zeira (1993), Rodrik (1999), Ostry et al. (2014), OCDE (2015).
 - **Sujets voisins.** « Les inégalités sont-elles un frein à la croissance ? » ; « La cohésion sociale est-elle une condition de l'efficacité économique ? » ; « Faut-il craindre les déséquilibres macroéconomiques ? » ; « L'État-providence est-il un obstacle à la compétitivité ? ».
