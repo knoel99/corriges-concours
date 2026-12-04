@@ -1,0 +1,54 @@
+{
+  "slug": "insp_interne_question-contemporaine_2023",
+  "epreuve": {
+    "concours": "INSP",
+    "filiere": "Interne",
+    "matiere": "Question contemporaine",
+    "annee": 2023
+  },
+  "intitule": "L’Etat doit-il s’occuper de culture ?",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/sujet-concours-interne-2023-question-contemporaine.pdf",
+    "sujet_sha256": "518446bbea4cfa557647c3ab5540cff22e5fb2ec4fdc883391a473439867d3b4",
+    "sujet_pages": "1–13",
+    "rapport": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_mme_hayet_zeggar_presidente_des_jurys_de_concours_2023.pdf",
+    "rapport_sha256": "60f1366286583017eb2ec9cc5c12074ce04aed2fa600f8628ea5eaee96727a38",
+    "rapport_pages": "28–31 (pagination PDF)",
+    "documents_du_dossier": [
+      "1. Le Ministère de la Culture — Discours prononcé par le Général de Gaulle, président de la République, à l’occasion de l’inauguration de la Maison de la Culture de Bourges (Cher), 15 mai 1965. Lettre de Jack Lang, ministre de la Culture, à François Mitterrand, président de la République, 22 juillet 1981, Une révolution culturelle, Dits et écrits, Jack Lang, La collection Bouquins, 2021 (extraits).",
+      "2. Remises en cause des politiques culturelles publiques — L’Etat culturel, Essai sur une religion moderne, Marc Fumaroli, Editions de Fallois Paris, 1991 (extraits). Et si on supprimait le ministère de la Culture ?, interview de Patrick Souillot, France Culture, 6 avril 2017 (extrait). « Fahrenheit 451 », le roman culte de Ray Bradbury, Ca peut pas faire de mal, podcast de Guillaume Gallienne, France Inter, 2 novembre 2019 (extrait).",
+      "3. Eléments budgétaires et réglementaires — Évolution du budget du ministère chargé de la Culture, en millions d’euros (1959-2022), document établi par le jury. Evolution des dépenses culturelles publiques en France de 2014 à 2019, www.observatoire-culture.net. Code du patrimoine, version au 16 mai 2023, www.legifrance.gouv.fr (extraits).",
+      "4. Les politiques culturelles aux États-Unis, De la culture en Amérique, Frédéric Martel, éditions Flammarion, Champs essais, 2011, (extraits)."
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "high",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction du brut et du guidé à partir de la garde, de toutes les pages du sujet officiel et du rapport de la voie."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Contrôle des quatre pièces et de leurs sous-documents, de la pagination et des périmètres budgétaires de 1981, 1982, 2010 et 2019, ainsi que des attentes du jury pour l’interne. Révision de la présentation du guidé pour la session concernée.",
+      "session": "ena_insp_generation"
+    }
+  ]
+}
