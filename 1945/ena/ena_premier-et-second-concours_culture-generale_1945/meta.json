@@ -1,0 +1,37 @@
+{
+  "slug": "ena_premier-et-second-concours_culture-generale_1945",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Premier et second concours",
+    "matiere": "Culture générale",
+    "annee": 1945
+  },
+  "intitule": "Au terme de cent ans de transformations des institutions, de l’économie et des conditions de vie, à quels progrès de l’humanité peut-on conclure ?",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.pressesdesciencespo.fr/resources/titles/27246100260440/extras/AnnexesenLigne_Oger.pdf",
+    "sujet_sha256": "46d4a2da9648e4db7e13d82e6518186e0812550c7eaae34397631675adbc2481",
+    "sujet_provenance": "Transcription savante par Claire Oger, Le Façonnage des élites de la République, Presses de Sciences Po, 2008, annexe 2, p. 5.",
+    "rapport": null,
+    "meilleure_copie": null
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation complète et du plan commenté à partir du sujet de cette session.",
+      "session": "ena_suite"
+    }
+  ],
+  "date_epreuve": "mars 1946",
+  "intitule_reformule": true
+}

@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
+
+**Relecture antérieure** · configuration non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 Épreuve de 4 heures (code sujet 288), calculatrice interdite. Un problème en trois parties, 45 questions. Notations de l'énoncé : $\mathcal{ST}_r$ est l'ensemble des matrices carrées d'ordre $r$ à coefficients positifs dont chaque ligne a pour somme $1$ ; $\mu=(\mu_1\ \dots\ \mu_r)$ est une matrice ligne à coefficients strictement positifs de somme $1$.
 
 ---
@@ -552,9 +558,19 @@ def NonNul(M, I, J):
 
 ### 21. b)
 
-`OpLigne` et `OpCol` désignent les fonctions `opLigne` et `opCol` de la question 16 (qui modifient `M` en place).
+Le canevas de la dernière question écrit les noms des opérations avec une majuscule. En Python, la casse doit correspondre aux définitions. Nous reprenons `opLigne` de la question 16 et explicitons `opCol` pour la même convention. Les deux opérations modifient la matrice en place.
 
 ```python
+def opCol(M, k, alph):
+    colonne = k - 1
+    for i in range(len(M)):
+        if i != colonne:
+            ancien = M[i, colonne]
+            M[i, colonne] = alph * ancien
+            M[i, i] += (1 - alph) * ancien
+    return M
+
+
 def estRev(M):
     r = np.shape(M)[0]
     I = [1]; J = [k for k in range(2, r+1)]
@@ -564,9 +580,9 @@ def estRev(M):
             return False
         else:
             if M[ell-1][k-1] <= M[k-1][ell-1]:
-                OpLigne(M, k, M[ell-1][k-1]/M[k-1][ell-1])
+                opLigne(M, k, M[ell-1][k-1]/M[k-1][ell-1])
             else:
-                OpCol(M, k, M[k-1][ell-1]/M[ell-1][k-1])
+                opCol(M, k, M[k-1][ell-1]/M[ell-1][k-1])
             I.append(k)
             J.remove(k)
     return (np.transpose(M) == M).all()
@@ -578,6 +594,6 @@ def estRev(M):
 
 Si $M$ ne vérifie pas $(K)$, la fonction renvoie `False` dans la boucle, ou bien l'algorithme aboutit à une matrice non symétrique (sinon $M$ vérifierait $(K)$ par la question 20) : elle renvoie `False`.
 
-Mathématiquement, l'algorithme est juste. Sur machine, le test exact de la dernière ligne échoue le plus souvent pour une matrice réversible, à cause des arrondis des divisions (dans notre essai, 118 des quelque 150 matrices réversibles testées sont rejetées).
+En arithmétique exacte, l’égalité finale décide la symétrie. En virgule flottante, des chemins de calcul différents peuvent donner deux coefficients voisins séparés par un arrondi.
 
-On utiliserait plutôt `return (np.abs(np.transpose(M) - M) < 1e-12).all()`. Les tests `== 0` du corps de la boucle sont, eux, fiables : un coefficient nul le reste après multiplication.
+On utiliserait plutôt `return (np.abs(np.transpose(M) - M) < 1e-12).all()`. Une tolérance absolue peut aussi accepter deux coefficients réellement distincts. Elle donne un critère numérique approché, distinct de la démonstration exacte.

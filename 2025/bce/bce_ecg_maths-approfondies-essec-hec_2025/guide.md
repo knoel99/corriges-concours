@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
+
+**Relecture antérieure** · configuration non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **Cadre.** Épreuve de mathématiques approfondies conçue par ESSEC BS et HEC Paris, voie générale ECG, 4 heures, sans calculatrice ni document. Le sujet compte 46 questions (sous-questions comprises) et un formulaire Python en annexe. Selon le rapport 2025, 2 447 copies ont été corrigées, avec une moyenne de 10,79 et un écart type de 5,68.
@@ -808,6 +814,9 @@ def CalcBeta(alpha, Y, epsilon):
             b = c
     return (a + b) / 2
 ```
+
+> [!METHODE]
+> Si $L$ désigne la longueur de l’intervalle initial, après $j$ divisions elle vaut $L/2^j$. Le milieu renvoyé est donc à distance au plus $\varepsilon/2$ de la racine lorsque la boucle s’arrête. Pour $L>0$, au plus $\max(0,\lceil\log_2(L/\varepsilon)\rceil)$ divisions suffisent en arithmétique exacte.
 
 > [!PIEGE]
 > Le test doit suivre le sens de variation : $F$ est *décroissante*, donc si $F(c)>0$ la racine est à droite de $c$ ($a$ prend la valeur $c$).

@@ -8,5 +8,45 @@
   },
   "questions": 0,
   "redaction": "IA (claude-opus-5-5), relue et révisée par IA",
-  "figures": []
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "claude-opus-5-5",
+      "famille_modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": null,
+      "modifications": true,
+      "perimetre": "Rédaction historique des deux éditions."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": null,
+      "modifications": null,
+      "perimetre": "Relecture précédemment signalée, détails non renseignés."
+    },
+    {
+      "phase": "revision",
+      "session": "hec_suite",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Contrôle du libellé et du rapport 2025. Révision du développement, de la transition, du tableau et de la conclusion sur Nicée II. Distinction entre ressemblance des formes et destination de la vénération."
+    }
+  ],
+  "date_revision": "2026-12-04",
+  "sources": {
+    "sujet": "https://www.concours-bce.com/sites/default/files/2025-04/254.pdf",
+    "sujet_sha256": "942c1cc946ef93f36fbcf837cbd69760bf9dc2e94d303ac865ab56832ee642f6",
+    "rapport_jury": "https://www.concours-bce.com/sites/default/files/2025-09/254%20-%20Diss%20Culture%20g%C3%A9n%C3%A9rale%20HEC%20Paris.%20EMLyon%202025.pdf",
+    "rapport_sha256": "34bd48c153bbf670d030a6bfc570256e6245a7d8244708a6b57cf736a04af1ce"
+  }
 }

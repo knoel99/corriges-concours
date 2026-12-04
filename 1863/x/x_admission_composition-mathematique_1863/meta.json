@@ -1,0 +1,42 @@
+{
+  "slug": "x_admission_composition-mathematique_1863",
+  "epreuve": {
+    "concours": "X",
+    "filiere": "Admission",
+    "matiere": "Composition mathématique",
+    "annee": 1863
+  },
+  "questions": 3,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://www.numdam.org/item/NAM_1863_2_2__413_1.pdf",
+    "rapport_jury": "https://www.numdam.org/item/NAM_1864_2_3__277_0.pdf",
+    "sha256_sujet": "6be06d79f164543aa9e9db71fd64f4a3f4945b7de211eaa01005053175ace40a",
+    "sha256_rapport": "9c7e23354827ee78eeb0ff190cc596b38d6fe0399ca855592247d6683d25a9b8",
+    "page_source": "https://www.numdam.org/item/NAM_1863_2_2__413_1/",
+    "sujet_provenance": "Nouvelles annales de mathématiques, 2e série, tome 2 (1863), page imprimée 413. Le problème des deux cercles correspond à la composition mathématique ordinaire. Le problème de remplacement publié page 551 est distinct.",
+    "copie_candidate": "https://www.numdam.org/item/NAM_1864_2_3__268_0.pdf",
+    "sha256_copie_candidate": "c1eb9cf52f5c50d74f7b86324f817b94b6258f7affae01c289c865388b4f636a",
+    "copie_candidate_provenance": "Composition d’Alfred-Isidore-François Salles reproduite par la revue en 1864. La note éditoriale de la page 268 indique une note de 18. Aucun classement de cette copie parmi les compositions de mathématiques n’est indiqué."
+  },
+  "figures": [
+    {
+      "fichier": "figures/trois-positions.svg",
+      "question": "Forme et décomposition",
+      "legende": "Courbes algébriques et asymptotes pour trois positions de l’axe radical, avec le point réel isolé dans le cas des cercles sans intersection."
+    }
+  ],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Composition mathématique de la session ordinaire de 1863. Contrôle du sujet, du compte rendu de correction et de la copie notée 18. Dérivation des branches réelles, classement des cas, décomposition, calcul des tangentes au point double et aux intersections des cercles, dessin des trois régimes.",
+      "fournisseur": "codex",
+      "session": "x_anciens"
+    }
+  ]
+}

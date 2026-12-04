@@ -8,5 +8,65 @@
   },
   "questions": 0,
   "redaction": "IA (claude-opus-4-8), relue et révisée par IA",
-  "figures": []
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "claude-opus-4-8",
+      "fournisseur": "opus",
+      "effort": "high",
+      "vitesse": "standard",
+      "date": "2026-11-17",
+      "modifications": true,
+      "source_commit": "cad69ff00b8d9d445073018b5f0eef23adfaf22b",
+      "perimetre": "Rédaction de la copie source, d’après son jumeau de métadonnées archivé."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": "claude-opus-4-8",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-11-17",
+      "modifications": true,
+      "source_commit": "cad69ff00b8d9d445073018b5f0eef23adfaf22b",
+      "perimetre": "Production et révision des éditions brute et guidée, d’après les métadonnées du corrigé."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 2,
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "codex",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-11-17",
+      "modifications": true,
+      "source_commit": "cad69ff00b8d9d445073018b5f0eef23adfaf22b",
+      "perimetre": "Contre-lecture et corrections de fond et de forme attestées par le jumeau archivé sous le libellé générique gpt-6."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "fournisseur": "codex",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Contrôle du sujet, des deux éditions et des attentes du jury. Séparation des financements envisageables et acquis, qualification du risque contentieux, comparaison des effets locaux de l’autorisation et du refus.",
+      "session": "insp_suite"
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/Sujets%202025/Voie%20g%C3%A9n%C3%A9rale/5_2025_ce_ce_talents_cas_pratique.pdf",
+    "sujet_sha256": "abf888b3df2f27920bc295819be30db48ffe227b27fc96653b1e9f09e3b79857",
+    "rapport_jury": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_la_presidente_des_jurys_de_concours_insp_2025.pdf",
+    "rapport_sha256": "689e199bd2d70c11c1b20a14a2f3141284bf3b1044395bed47e7fac19dc46a99",
+    "pages_rapport": "62–66",
+    "references": [],
+    "meilleure_copie": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/concours-externe/concours-externe-2025/ce_2025_cas_pratique.pdf",
+    "meilleure_copie_sha256": "94327a93a263f8bf1d793afe6fe5e939ff992181eec7fd270620ed0caa57eeec"
+  }
 }

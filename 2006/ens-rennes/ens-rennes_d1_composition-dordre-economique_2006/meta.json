@@ -1,0 +1,29 @@
+{
+  "slug": "ens-rennes_d1_composition-dordre-economique_2006",
+  "epreuve": {
+    "concours": "ENS Rennes",
+    "filiere": "D1",
+    "matiere": "Composition d’ordre économique",
+    "annee": 2006
+  },
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://www.ens-rennes.fr/medias/fichier/2006-annales-d1_1423060020336-pdf#page=13",
+    "sha256_sujet": "4b67e1f37e613e3ed5ac38bcebfbf0133e96e763f6d150b1663ac23df319af93"
+  },
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "agent": "lyon_rennes",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation complète à partir du sujet officiel de quatre heures. Indications progressives et vérification de la cohérence historique des exemples."
+    }
+  ]
+}

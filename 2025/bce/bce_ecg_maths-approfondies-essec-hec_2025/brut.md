@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
+
+**Relecture antérieure** · configuration non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 Épreuve de mathématiques approfondies, conception ESSEC BS – HEC Paris, voie générale, 4 heures, calculatrice interdite. Trois parties, 46 questions (sous-questions comprises).
 
 **Convention.** Dans les parties II et III, on applique la partie I avec $E=\mathcal{M}_{p,1}(\mathbb{R})$ et $F=\mathcal{M}_{n,1}(\mathbb{R})$ munis de leurs produits scalaires canoniques, pour lesquels les bases canoniques sont orthonormales, et avec $u:X\mapsto AX$.
@@ -611,7 +617,7 @@ def CalcBeta(alpha, Y, epsilon):
     return (a + b) / 2
 ```
 
-À la sortie, $\lambda_0\in[a,b]$ et $b-a\leqslant\varepsilon$, donc le milieu est à moins de $\varepsilon$ de $\lambda_0=\beta$.
+Si $L$ désigne la longueur de l’intervalle initial, après $j$ divisions elle vaut $L/2^j$. Le milieu renvoyé est donc à distance au plus $\varepsilon/2$ de la racine lorsque la boucle s’arrête. Pour $L>0$, au plus $\max(0,\lceil\log_2(L/\varepsilon)\rceil)$ divisions suffisent en arithmétique exacte.
 
 **iii.**
 

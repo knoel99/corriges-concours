@@ -14,5 +14,45 @@
       "question": "3. a)",
       "legende": "Graphe probabiliste de la matrice P de la question 3 : boucles en 1 et 3, transitions 1↔2 et 2↔3, aucune transition entre 1 et 3."
     }
-  ]
+  ],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "claude-opus-5-5",
+      "famille_modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": null,
+      "modifications": true,
+      "perimetre": "Rédaction historique des deux éditions."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": null,
+      "modifications": null,
+      "perimetre": "Relecture précédemment signalée, détails non renseignés."
+    },
+    {
+      "phase": "revision",
+      "session": "hec_suite",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Questions 16 et 21. Harmonisation de la casse des appels Python, ajout de l’opération sur les colonnes pour un programme exécutable et précision des limites de la comparaison numérique."
+    }
+  ],
+  "date_revision": "2026-12-04",
+  "sources": {
+    "sujet": "https://www.concours-bce.com/sites/default/files/2025-04/288.pdf",
+    "sujet_sha256": "353c47e0569aa20ecd56b2592f7081c5ea135db8514676813bd45c4dfe2c74c4",
+    "rapport_jury": "https://www.concours-bce.com/sites/default/files/2025-10/288%20-%20Maths%20appli%20ESSEC%20BS.%20HEC%20Paris%202025.pdf",
+    "rapport_sha256": "9d63734ec2ddfd8721c3b289756d7dbbbb4eec451bae6174bb3d82f07b755cd1"
+  }
 }

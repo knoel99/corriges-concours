@@ -1,0 +1,50 @@
+{
+  "slug": "bel_bl_histoire-contemporaine_2014",
+  "epreuve": {
+    "concours": "BEL",
+    "filiere": "BL",
+    "matiere": "Histoire contemporaine",
+    "annee": 2014,
+    "modalite": "écrit"
+  },
+  "intitule": "Incarner la République en France des années 1870 aux années 1990",
+  "questions": 0,
+  "gabarit": "dissertation",
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/IMG/file/concours/2014/BL/14_BLSES_histoire.pdf",
+    "sujet_sha256": "4c636c95efb883d496fdfba44b114fbf739dede73b750a9bd5a045a8d7b7a413",
+    "rapport": "https://www.ens.psl.eu/IMG/file/concours/2014/BL/histoire%20commun%20%C3%A9crit.pdf",
+    "rapport_sha256": "d3f45e2ac2df32f5b566a860eea9fd5caa3e4893a2fe70d86c492ba594c57280",
+    "copie": "https://www.ens.psl.eu/IMG/file/concours/2014/BL/copie_histoire_BL_2014_web.pdf",
+    "copie_sha256": "bd80eb23f63d8c18307b7e1572cd0e61ab868ef3644f42ac33cc7146ff0312c3",
+    "copie_provenance": "Exemple tiré au sort parmi les meilleures notes de l’écrit d’histoire selon la page de session de l’ENS. Aucun rang individuel indiqué.",
+    "references": [
+      "https://www.ens.psl.eu/rapports-du-concours-2014-section-des-lettres-groupe-bl",
+      "https://www.elysee.fr/front/pdf/elysee-module-8287-fr.pdf"
+    ]
+  },
+  "figures": [],
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la solution et de l’accompagnement guidé à partir du sujet vérifié.",
+      "session": "ulm_saclay"
+    }
+  ]
+}

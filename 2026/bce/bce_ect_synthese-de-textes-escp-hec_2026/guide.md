@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
+
+**Relecture antérieure** · configuration non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **L'épreuve.** Étude et synthèse de textes, conception ESCP BS – HEC Paris, mardi 28 avril 2026, de 8 h à 12 h, sans document ni calculatrice. Le même sujet (code 304) est donné aux voies générale (ECG) et technologique (ECT), ainsi qu'aux candidats des programmes ENS (A/L et Lyon) : le corrigé est identique pour les deux fiches ECG et ECT. La consigne :
@@ -168,7 +174,7 @@ Convergences : nul n'oppose les langues à leur circulation ; tous refusent une 
 #### Solution
 
 - **Benjamin** : la traduction authentique, toujours provisoire, s'explique avec l'étrangeté des langues sans la résorber, et fait pressentir dans leur complémentarité un langage pur, horizon presque sacré jamais atteint.
-- **Larsonneur** : aucune instance ne régit les langues en ligne ; quelques géants concentrent le marché et modèrent les contenus selon leurs propres règles, d'où un multilinguisme d'interface aux dépens de la diversité.
+- **Larsonneur** : la gouvernance des usages numériques reste fragmentée. Les plateformes privées règlent pourtant ce qui est publié, traduit ou rendu visible. Une interface disponible dans plusieurs langues peut diffuser partout les mêmes contenus.
 - **Yannic** mise sur un plurilinguisme d'intercompréhension, appuyé sur la parenté des langues romanes et sur la francophonie, sans croire que la seule coexistence des langues (le multilinguisme, « élément de solution » seulement) suffise à organiser celle des cultures.
 - *Mouvement* : de l'exigence la plus haute (Benjamin) au manque constaté (Larsonneur), puis à la proposition pratique et à sa limite (Yannic) : la partie se clôt sur un auteur du dossier, sans opinion personnelle.
 

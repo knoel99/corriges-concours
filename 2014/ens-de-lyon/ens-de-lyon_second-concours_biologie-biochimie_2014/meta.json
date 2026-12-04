@@ -1,0 +1,60 @@
+{
+  "slug": "ens-de-lyon_second-concours_biologie-biochimie_2014",
+  "epreuve": {
+    "concours": "ENS de Lyon",
+    "filiere": "Second concours",
+    "matiere": "Biologie-Biochimie",
+    "annee": 2014
+  },
+  "questions": 27,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://banques-ecoles.fr/cms/wp-content/uploads/2014/10/14_2clyon_suj_bio.pdf",
+    "sha256_sujet": "d56cea6d29c855cfc144144f974dc253d72ac7581f2d33dcaa2891df12f3f89c",
+    "rapport_jury": "https://banques-ecoles.fr/cms/wp-content/uploads/2014/10/14_2c_rap_ebiochi.pdf",
+    "sha256_rapport_jury": "cc55e27ad71e1e8f8768ca7d13dbcda9f792c00fd820aadc0220438aa2599ea4",
+    "references_complementaires": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2150717/"
+    ]
+  },
+  "figures": [
+    {
+      "fichier": "figures/replication.svg",
+      "question": "2",
+      "legende": "Polymérisation et retrait de la dernière amorce."
+    },
+    {
+      "fichier": "figures/capture.svg",
+      "question": "3",
+      "legende": "Capture sélective sur ADN natif et détection sur ADN dénaturé."
+    },
+    {
+      "fichier": "figures/boucle.svg",
+      "question": "7",
+      "legende": "Boucle télomérique et zone de déplacement de brin."
+    },
+    {
+      "fichier": "figures/telomerase.svg",
+      "question": "11",
+      "legende": "Deux positions successives de l’ARN matrice par rapport au brin G."
+    },
+    {
+      "fichier": "figures/controle.svg",
+      "question": "27",
+      "legende": "Maintien de la cohésion puis libération des chromatides sœurs."
+    }
+  ],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "agent": "lyon_rennes",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Lecture des douze pages, des treize figures, des trois tableaux et du rapport de la session. Rédaction des 27 solutions, des 27 indications et des cinq schémas originaux demandés."
+    }
+  ]
+}

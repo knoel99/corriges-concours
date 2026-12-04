@@ -1,0 +1,52 @@
+{
+  "slug": "ens-psl_selection-internationale-lettres_etudes-cognitives-coordination-et-presuppositions_2018",
+  "epreuve": {
+    "concours": "ENS-PSL",
+    "filiere": "Sélection internationale Lettres",
+    "matiere": "Études cognitives — coordination et présuppositions",
+    "annee": 2018,
+    "modalite": "écrit"
+  },
+  "intitule": "Études cognitives — coordination et présuppositions",
+  "questions": 12,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/sites/default/files/CogSci_sujet%20ecrit%20SIL%202018.pdf",
+    "sujet_sha256": "315b2680c97b3885610c26a43d7b3ec98aa7a6f637b3b81cf4112b582d3c73dc",
+    "documents_complementaires": [
+      {
+        "url": "https://www.ens.psl.eu/sites/default/files/Grueneisen_et_al-2015-Child_Development.pdf",
+        "sha256": "83173d11b4d581961d61fb15692e65e718d3b1f9f0e5e2911f46aa8d8b82df7a",
+        "nature": "Article fourni par l’ENS avec le sujet."
+      },
+      {
+        "url": "https://www.ens.psl.eu/sites/default/files/Chemla%26Bott_2012_Exp1_short.pdf",
+        "sha256": "8bd9d00e83f08c9d952745113484683705f1a049f4940e3d03cf79899988e6a8",
+        "nature": "Article fourni par l’ENS avec le sujet."
+      }
+    ]
+  },
+  "figures": [],
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la solution et de l’accompagnement guidé à partir du sujet vérifié.",
+      "session": "ulm_saclay"
+    }
+  ]
+}

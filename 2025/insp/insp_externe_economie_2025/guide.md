@@ -2,6 +2,14 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction** · Claude Opus 4.8 High standard
+
+**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
+
+**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **Nature de l'épreuve.** Deuxième épreuve d'admissibilité du concours externe de l'INSP (voie générale), session 2025 : une **note opérationnelle** d'économie rédigée à partir d'un dossier, en 5 heures, coefficient 4 si la matière est choisie comme majeure, 2 comme mineure. L'épreuve vérifie la capacité à utiliser l'analyse, les concepts et les outils économiques pour formuler un diagnostic et proposer des orientations argumentées et opérationnelles de politiques publiques.
@@ -61,9 +69,6 @@ Cette partie est théorique : elle mobilise à la fois le dossier (rapport Dragh
 - **Conséquence budgétaire** : l'UE n'ayant pas le pouvoir d'imposition, toute charge non couverte se répercute soit en contributions RNB accrues des États, soit en amputation des programmes du CFP (cohésion, PAC).
 - **Gouvernance** : mauvais ciblage (près de 50 programmes, délais de décaissement jusqu'à cinq ans), relâchement de la discipline budgétaire nationale (aléa moral), instabilité financière d'un actif commun mal conçu.
 
-> [!JURY]
-> « Les risques ne doivent pas être minimisés. À l'échelle de l'Union européenne (UE), c'est la question de la soutenabilité d'une telle dette qui s'impose, surtout si les ressources propres ne sont pas à la hauteur. » La trajectoire de taux « est incertaine et le coût peut s'avérer bien plus important que prévu, comme dans le cas (documenté dans le dossier) de NGEU ».
-
 ### Étape 3 — Identifier les risques pour la France
 
 > [!INDICATION]
@@ -80,9 +85,6 @@ Cette partie est théorique : elle mobilise à la fois le dossier (rapport Dragh
 - **Effet d'éviction** : l'encours d'obligations UE est passé d'à peine 50 à plus de 540 milliards d'euros en moins de quatre ans (un cinquième de la dette négociée de la France ; à horizon 2026, l'UE pourrait devenir le cinquième emprunteur de la zone euro) ; à épargne donnée, cette offre supplémentaire de titres bien notés peut faire monter les rendements — donc le taux souverain français et la charge de la dette, dans un contexte de finances publiques très contraintes.
 - **Nuances** : la source française du dossier relève que l'UE a trouvé sa place comme émetteur « sans effet d'éviction sur la dette des Etats membres » ; et la France s'endette depuis mi-2024 à des taux plus élevés que la Commission européenne (actualité relevée par le jury).
 - **Risque budgétaire** : hausse de la contribution RNB et amputation possible de la PAC, dont la France est la première bénéficiaire.
-
-> [!JURY]
-> « De nombreuses copies n'ont pas traité des risques de la dette commune pour la France, pourtant explicitement évoqués dans la commande. » Le principal risque attendu est « l'effet d'éviction augmentant le taux souverain français et in fine, la charge de la dette ».
 
 ## Partie II — Modalités de mise en œuvre et contraintes
 
@@ -101,16 +103,13 @@ Cette partie est plus opérationnelle : elle s'appuie sur le précédent NGEU et
 
 #### Solution
 
-- **Base juridique** : nouveau règlement du Conseil ou modification du règlement (UE) 2020/2094, et nouvelle décision « ressources propres » exigeant l'**unanimité au Conseil** et la ratification nationale ; la garantie actuelle repose sur le relèvement temporaire du plafond des ressources propres (1,4 % → 2 % du RNB, jusqu'en 2058).
+- **Base juridique** : nouveau règlement du Conseil ou modification du règlement (UE) 2020/2094, et nouvelle décision « ressources propres » exigeant la **consultation du Parlement européen**, une **décision unanime du Conseil**, puis l’approbation de chaque État membre selon ses règles constitutionnelles (article 311 TFUE) ; la garantie actuelle repose sur le relèvement temporaire du plafond des ressources propres (1,4 % → 2 % du RNB, jusqu'en 2058).
 - **Émission** : la Commission émet selon sa **stratégie de financement unifiée** (obligations standardisées depuis janvier 2023). Pour devenir un actif sûr : couvrir **l'ensemble de la courbe des taux** avec un gisement significatif à chaque maturité ; diversifier (une part d'obligations **indexées sur l'inflation**) ; préférer l'**adjudication** à la **syndication** (moitié des émissions UE en 2022, contre 2 % à 4 % pour la France et l'Allemagne), la syndication ayant pu conduire à vendre « à un prix trop bas » ; viser l'inclusion dans les indices souverains, une **facilité de pension livrée (repo)** et un traitement homogène des chambres de compensation. Une **agence européenne de la dette** crédibiliserait la pérennité.
 - **Usage des fonds** : modèle des **PNRR** (décaissements conditionnés à des jalons de réformes et d'investissements).
 - **Point de vigilance** : en aucun cas la BCE n'émet ni ne monétise la dette commune ; elle n'accepte les titres UE que comme collatéral (depuis le 29 juin 2023).
 
 > [!PIEGE]
 > Proposer que « la BCE émette la dette commune ou, pire, la monétise » est une erreur grave : le jury a sanctionné les copies « qui démontrent une mauvaise connaissance des institutions européennes (en envisageant par exemple que la BCE émette la dette commune ou, pire, la monétise) ».
-
-> [!JURY]
-> Sur les modalités, le jury attendait qu'on s'appuie sur NGEU et sur les documents du dossier : obligations « couvriraient l'ensemble de la courbe des taux », « pourraient prendre des formes variées (indexées sur l'inflation pour une partie, par exemple) », « la méthode de l'adjudication pourrait être préférée à la syndication », « la création d'une agence européenne de la dette pouvait être évoquée », et le « modèle des plans nationaux de relance et de résilience (PNRR) pouvait être repris ».
 
 ### Étape 5 — Anticiper les contraintes budgétaires, politiques et juridiques
 
@@ -151,9 +150,6 @@ C'est la partie la plus opérationnelle, et souvent la plus malmenée : la comma
 
 **Arbitrage retenu** : défendre une dette commune pérenne **ciblée** sur les biens publics européens à forte valeur ajoutée (défense, réseaux, technologies de rupture), **gagée par de véritables ressources propres** et assortie de **garde-fous** sur les dettes nationales. Les gains (investissement, stabilisation, euro) l'emportent sur les risques maîtrisables ; le statu quo expose la France à une amputation de la PAC ou à une hausse de contribution ; la capacité généraliste non gagée est politiquement bloquée et juridiquement fragile. L'arbitrage conditionne tout le plan d'action.
 
-> [!JURY]
-> « Proposer un arbitrage signifie prendre position, de manière étayée, dans un sens ou dans un autre : soumettre une alternative au ministre n'est pas suffisant. » Le jury attendait un arbitrage libre (pour ou contre), « à condition qu'il soit étayé et cohérent avec l'argumentation précédente ».
-
 ### Étape 7 — Construire un plan d'action d'influence
 
 > [!INDICATION]
@@ -176,9 +172,6 @@ C'est la partie la plus opérationnelle, et souvent la plus malmenée : la comma
 > [!PIEGE]
 > Un plan d'action centré sur les **techniques d'émission** de la Commission (obligations vertes, indexées, adjudication) est hors sujet : ce n'est pas le ministre français qui décide des émissions. Le plan d'action doit dérouler une **stratégie d'influence** dans la mécanique institutionnelle française et européenne.
 
-> [!JURY]
-> « Les très nombreux plans d'action centrés sur les techniques d'émission de la Commission étaient hors sujet » ; le plan d'action « devait donc permettre au ministre de dérouler une stratégie d'influence en vue de concrétiser l'arbitrage proposé » et mentionnait « les différentes étapes d'une négociation européenne : réunion interministérielle (RIM), note des autorités françaises (NAF), entretiens bilatéraux avec les homologues du ministre, réunions techniques, dialogue avec la Commission et avec la présidence tournante du Conseil ».
-
 ## Bilan
 
 **Méthodes à retenir.**
@@ -194,3 +187,10 @@ C'est la partie la plus opérationnelle, et souvent la plus malmenée : la comma
 **Prérequis à revoir.** Théorie des zones monétaires optimales (Mundell) ; actifs sûrs et prime de monnaie de réserve ; soutenabilité de la dette et effet « boule de neige » ; institutions de l'UE (ressources propres, article 311 TFUE, unanimité au Conseil) ; mécanismes des marchés obligataires (spread, bid-ask, syndication/adjudication, collatéral BCE, chambres de compensation).
 
 **Questions classiques transposables.** Financement européen de la défense (SAFE) ; débat NRP vs rollover ; actif sûr européen et rôle international de l'euro ; concurrence des émetteurs souverains sur le marché obligataire de la zone euro.
+
+## Attentes du jury et documents de la session
+
+> [!JURY]
+> La note doit hiérarchiser les motifs économiques de la dette commune et examiner la soutenabilité pour les États et pour l’Union. Le ministre doit pouvoir repérer la position française proposée, ses conditions et les étapes de négociation.
+
+[Sujet](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/Sujets%202025/Voie%20g%C3%A9n%C3%A9rale/2_2025_ce_ce_talents_question_economie.pdf) · [Rapport des jurys, p. 20–24](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_la_presidente_des_jurys_de_concours_insp_2025.pdf#page=20) · [Meilleure copie de l’INSP](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/concours-externe/concours-externe-2025/ce_2025_economie.pdf)

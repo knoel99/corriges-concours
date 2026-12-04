@@ -1,0 +1,47 @@
+{
+  "slug": "ens-paris-saclay_design_philosophie-de-lart_2023",
+  "epreuve": {
+    "concours": "ENS Paris-Saclay",
+    "filiere": "Design",
+    "matiere": "Philosophie de l’art",
+    "annee": 2023,
+    "modalite": "écrit"
+  },
+  "intitule": "L’objet du design et sa genèse",
+  "questions": 0,
+  "gabarit": "dissertation",
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://ens-paris-saclay.fr/sites/default/files/CONCOURS/ANNALES_1C/1C_Design/2023_Sujet_ecrit_Philo_Design.pdf",
+    "sujet_sha256": "6c39c61d9011ab25adc9892ca954147633bbbd1598310666b5bf638a8996f974",
+    "rapport": "https://ens-paris-saclay.fr/sites/default/files/CONCOURS/ANNALES_1C/1C_Design/2023_Design_rapport_ecrit_Dissertation_Philo.pdf",
+    "rapport_sha256": "c0ea3f33098837c838ed37a14c2f5ba430610b1b206305ed249ab6e5a2ea442a",
+    "references": [
+      "https://www.thonet.de/en/magazine/history-brand/detail/the-thonet-principle",
+      "https://designmuseum.org/exhibitions/enzo-mari/10-unmissable-highlights-from-enzomariexhibition"
+    ]
+  },
+  "figures": [],
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la solution et de l’accompagnement guidé à partir du sujet vérifié.",
+      "session": "ulm_saclay"
+    }
+  ]
+}

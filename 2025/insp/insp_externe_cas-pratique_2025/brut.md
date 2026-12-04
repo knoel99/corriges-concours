@@ -2,6 +2,14 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction** · Claude Opus 4.8 High standard
+
+**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
+
+**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 5ᵉ épreuve d'admissibilité du concours externe 2025 : cas pratique portant sur les enjeux de la transition écologique, durée 4 heures, coefficient 2. Livrable attendu : une note argumentée au préfet présentant — du point de vue local comme général — une analyse critique des intérêts en jeu et des questions soulevées par le projet d'extension, formulant et motivant explicitement la décision concrète proposée, accompagnée d'une annexe exposant les conséquences locales des deux scénarios. La proposition ci-dessous est une note complète.
 
 ## Note argumentée
@@ -71,8 +79,8 @@ Le refus n'est pas un rejet du projet de vie de l'exploitant : il est **assorti 
 
 #### Modalités de mise en œuvre et de sécurisation
 
-- **Proposer une alternative finançable immédiatement.** Orienter l'éleveur et la Cooperl vers l'appel à projets « porc sur paille » à taux d'aide majoré, les MAEC de transition et les PSE (doc. 14 et 17), qui permettent de moderniser les bâtiments et de sécuriser l'installation de la fille de l'exploitant sans augmentation — voire avec réduction — des places.
-- **Sécuriser juridiquement la décision** : motivation détaillée, visa des avis consultatifs, caractérisation précise des insuffisances de l'étude d'impact, anticipation du recours (acquis quel que soit le sens de la décision).
+- **Instruire immédiatement le financement d’une alternative.** Orienter l'éleveur et la Cooperl vers l'appel à projets « porc sur paille » à taux d'aide majoré, les MAEC de transition et les PSE (doc. 14 et 17), qui permettent de moderniser les bâtiments et de sécuriser l'installation de la fille de l'exploitant sans augmentation — voire avec réduction — des places. La DDTM vérifiera avec l’exploitant l’éligibilité, les délais de dépôt, le reste à charge et l’existence de crédits. La décision sur l’extension doit pouvoir se justifier même si ces aides ne sont finalement pas obtenues.
+- **Sécuriser juridiquement la décision** : motivation détaillée, visa des avis consultatifs, caractérisation précise des insuffisances de l'étude d'impact, anticipation d’un recours possible de l’exploitant ou des tiers selon le sens de la décision.
 - **Rendre les contrôles crédibles** : demander à la DDTM/DDPP un plan de contrôle ciblé sur le bassin du Gouëssant ; si la voie d'une autorisation sous conditions devait finalement être préférée, ne l'assortir que de prescriptions effectivement contrôlables, compte tenu du taux de contrôle actuel de 5 % des fermes (doc. 11 et 17).
 - **Articuler la décision avec l'échelon régional** : saisir pour avis la CLE du SAGE de la baie de Saint-Brieuc (recommandation de la Cour des comptes, doc. 11), inscrire la décision dans la trajectoire PAR 7 / ZSCE en cohérence avec la position d'appel de l'État (doc. 13), et envisager au niveau départemental l'opportunité d'un **moratoire encadré** sur les extensions d'élevages en baie « algues vertes » tant que les objectifs 2025 des ZSCE ne sont pas évalués.
 

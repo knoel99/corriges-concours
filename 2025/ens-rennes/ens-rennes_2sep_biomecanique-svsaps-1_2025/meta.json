@@ -1,0 +1,36 @@
+{
+  "slug": "ens-rennes_2sep_biomecanique-svsaps-1_2025",
+  "epreuve": {
+    "concours": "ENS Rennes",
+    "filiere": "2SEP",
+    "matiere": "Biomécanique (SVSAPS 1)",
+    "annee": 2025
+  },
+  "questions": 9,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://www.ens-rennes.fr/medias/fichier/sujet-2sep-svsaps-1-biome-canique-2025_1764946749396-pdf",
+    "sha256_sujet": "7e31c94fa53670501c4e5dfb971f4108b34051d7103fa1d5a06b56ea954de015",
+    "page_archive": "https://www.ens-rennes.fr/admission/concours1a/2sep/concours-2sep-2025"
+  },
+  "figures": [
+    {
+      "fichier": "figures/forces-perche.svg",
+      "question": "Exercice 2, 1",
+      "legende": "Forces des mains et poids de la perche, appliqués en A, B et G."
+    }
+  ],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "agent": "lyon_rennes",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Lecture intégrale du sujet R25-324, rédaction de chaque question et contrôle des unités, du calcul des moments et des coordonnées sur le quadrillage original."
+    }
+  ]
+}

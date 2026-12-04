@@ -1,0 +1,31 @@
+{
+  "slug": "ens-rennes_d1_composition-dordre-economique_2009",
+  "epreuve": {
+    "concours": "ENS Rennes",
+    "filiere": "D1",
+    "matiere": "Composition d’ordre économique",
+    "annee": 2009
+  },
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "rapport_jury": "https://www.ens-rennes.fr/medias/fichier/re1a-09d1-economie_1423059230928-pdf",
+    "sha256_rapport_jury": "94ac59c9e70f0f010891ec20f57b412a376091aca973643617524631b26dfde1",
+    "sujet": "https://www.ens-rennes.fr/medias/fichier/dissertation-d-ordre-econ-et-social-d1_1423059180494-pdf",
+    "sha256_sujet": "e1aa08aef4f2d3f2dcecc1f574d76320a991da274dcd78d351730f67f74e072d"
+  },
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "agent": "lyon_rennes",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation complète à partir du sujet officiel de quatre heures. Indications progressives et vérification de la cohérence historique des exemples. Prise en compte du rapport écrit de la même session."
+    }
+  ]
+}

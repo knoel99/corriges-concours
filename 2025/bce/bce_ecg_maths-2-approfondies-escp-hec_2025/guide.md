@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
+
+**Relecture antérieure** · configuration non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **Cadre.** Épreuve de mathématiques 2 approfondies conçue par ESCP BS et HEC Paris, voie générale ECG, 4 heures, sans calculatrice ni document, avec un aide-mémoire Python en annexe. Trois parties, 41 questions (sous-questions comprises). Selon le rapport 2025, 2 814 copies ont été notées, avec une moyenne de 10,63 et un écart type de 5,93.
@@ -65,7 +71,7 @@ def simul(n):
 
 $S_n^2$ admet une variance : la loi normale a des moments de tout ordre (transfert), donc $S_n^4$, polynôme en les $X_i$ indépendantes, admet une espérance.
 
-Par la loi faible des grands nombres, `t/N` approche $\mathbb{E}(S_n^2)$ ; comme $n^2=\mathbb{E}(S_n)^2$, `f(n, 50000)` est une valeur approchée de $\mathbb{V}(S_n)$.
+À $n$ fixé, si les simulations sont indépendantes, l’estimateur est sans biais. Sa variance est $\mathbb V(S_n^2)/N$. Le nombre $N=50\,000$ réduit la dispersion, sans transformer les points du graphique en valeurs exactes. Par la loi faible des grands nombres, `t/N` approche $\mathbb{E}(S_n^2)$ ; comme $n^2=\mathbb{E}(S_n)^2$, `f(n, 50000)` est une valeur approchée de $\mathbb{V}(S_n)$.
 
 Les points valent environ $2$, $4$, …, $18$ : on conjecture $\mathbb{V}(S_n)=2n$.
 

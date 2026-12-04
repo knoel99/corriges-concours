@@ -1,0 +1,37 @@
+{
+  "slug": "ena_interne_question-contemporaine_2021",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Interne",
+    "matiere": "Question contemporaine",
+    "annee": 2021
+  },
+  "intitule": "Quel rôle pour l’État dans la transition écologique ?",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/Archives%20ENA/Concours%20interne/Sujets%202021/ci_2021_question_contemporaine.pdf",
+    "sujet_sha256": "efc7dd246eb89d280db70f992794ebb3037ecfe875e1c193f27726852e645d7f",
+    "meilleure_copie": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/Archives%20ENA/Concours%20interne/Meilleures%20copies%202021/ci_2021_question_contemporaine.pdf",
+    "meilleure_copie_sha256": "abf4e1f77d6af5a69f3730cd914bb21a9556fdb9e4289e08469ae883b4bbb2dd",
+    "rapport": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_la_presidente_des_concours_d_entree_ena_2021.pdf",
+    "rapport_sha256": "d9d9c50b34424d37edb422d7a5f6406f3f5de77e828e5035890e41a87e0fac0b",
+    "rapport_pages": "27–28 (pagination imprimée)"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation complète et du plan commenté à partir du sujet de cette session.",
+      "session": "ena_suite"
+    }
+  ]
+}
