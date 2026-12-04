@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
+
+**Relecture antérieure** · configuration non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 **Problématique** : Sauver les images, est-ce seulement les défendre contre une tradition qui les condamne comme des copies trompeuses, ou les délivrer de ce modèle même pour reconnaître leur puissance propre ?
 
 En 787, le deuxième concile de Nicée met fin, pour un temps, à la querelle qui déchirait l'Empire byzantin depuis une soixantaine d'années : contre les iconoclastes, qui voyaient dans le culte des icônes une idolâtrie, il déclare légitime de vénérer les images du Christ, de la Vierge et des saints. Les images avaient été condamnées ; elles sont sauvées. Mais cet épisode montre aussi qu'il n'allait pas de soi de les sauver : il a fallu un concile pour en décider, et sous condition.
@@ -16,7 +22,7 @@ La condamnation des images traverse les traditions qui ont formé notre culture.
 
 Ce procès pourtant n'est pas sans appel, et ceux qui l'ont instruit ont eux-mêmes fourni les moyens de la défense. Platon ne condamne pas toutes les images : dans le *Sophiste*, il distingue l'art de la copie, qui respecte les proportions de son modèle, de l'art du simulacre, qui les déforme pour produire une apparence trompeuse. Surtout, il recourt lui-même aux images pour conduire vers le vrai : l'allégorie de la caverne, au livre VII de la *République*, est une image, et elle fait comprendre ce qu'aucun raisonnement abstrait ne ferait voir aussi bien. Aristote va plus loin dans la *Poétique* : imiter est naturel à l'homme, c'est par l'imitation qu'il acquiert ses premières connaissances, et nous prenons plaisir à regarder les images de choses dont la vue nous serait pénible, cadavres ou animaux répugnants, parce qu'en les regardant nous apprenons et nous reconnaissons. L'image n'éloigne pas nécessairement du savoir ; elle peut y conduire.
 
-Le christianisme a de même trouvé dans sa propre doctrine de quoi sauver les images de l'interdit. Jean Damascène, au VIIIe siècle, répond aux iconoclastes que le Dieu invisible s'est rendu visible en s'incarnant dans le Christ : ce qui a été vu peut être figuré. Le concile de Nicée reprend l'argument et précise que l'honneur rendu à l'image passe à son modèle : on ne vénère pas le bois et les couleurs, mais celui qu'ils représentent. Les images sont sauvées, mais elles le sont comme les accusés qu'on acquitte : elles restent définies par ce qu'elles ne sont pas. Chez Platon, Aristote ou Jean Damascène, l'image est justifiée par sa fidélité à un modèle, et elle reste suspecte dès qu'elle s'en écarte. Sauver vraiment les images supposerait de les délivrer de ce modèle de l'imitation, qui fondait aussi leur condamnation.
+Le christianisme a de même trouvé dans sa propre doctrine de quoi sauver les images de l'interdit. Jean Damascène, au VIIIe siècle, répond aux iconoclastes que le Dieu invisible s'est rendu visible en s'incarnant dans le Christ : ce qui a été vu peut être figuré. Le concile de Nicée reprend l'argument et précise que l'honneur rendu à l'image passe à son modèle : on ne vénère pas le bois et les couleurs, mais celui qu'ils représentent. Un portrait ressemblant pourrait encore être traité en idole. Inversement, des formes très stylisées peuvent porter la vénération vers la personne représentée. La ressemblance, la reconnaissance et la destination de l’hommage répondent ainsi à trois questions différentes. Ces défenses ont toutefois une limite commune. Elles accordent à l’image sa valeur en la rapportant à autre chose qu’elle-même. Sauver vraiment les images supposerait de les délivrer de ce modèle de l'imitation, qui fondait aussi leur condamnation.
 
 * * *
 
@@ -36,4 +42,4 @@ Le salut des images dépend donc de nous. Il ne passe ni par leur conservation m
 
 * * *
 
-Sauver les images, ce fut d'abord les défendre contre une longue tradition qui les accusait d'erreur, d'idolâtrie ou de vanité ; mais cette défense, de Platon au concile de Nicée, ne les acquittait qu'à condition qu'elles restent de fidèles copies. Les sauver vraiment, c'est les délivrer de ce modèle : l'image est un acte de la conscience libre, une manière de rendre visible, et même un pouvoir de salut qui arrache l'être à la mort. Ce pouvoir est aujourd'hui menacé moins par l'interdit que par la profusion, et il ne se conserve que par un regard attentif. L'injonction du sujet se retourne : il faut sauver les images parce qu'elles peuvent, en retour, nous sauver de l'oubli et de l'indifférence.
+Sauver les images, ce fut d'abord les défendre contre une longue tradition qui les accusait d'erreur, d'idolâtrie ou de vanité ; ces défenses faisaient dépendre leur valeur d’une relation au modèle, selon des critères différents. La justesse des proportions intervient chez Platon, tandis que le concile de Nicée se demande à qui s’adresse l’hommage rendu à l’icône. Les sauver vraiment, c'est les délivrer de ce modèle : l'image est un acte de la conscience libre, une manière de rendre visible, et même un pouvoir de salut qui arrache l'être à la mort. Ce pouvoir est aujourd'hui menacé moins par l'interdit que par la profusion, et il ne se conserve que par un regard attentif. L'injonction du sujet se retourne : il faut sauver les images parce qu'elles peuvent, en retour, nous sauver de l'oubli et de l'indifférence.

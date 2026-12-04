@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
+
+**Relecture antérieure** · configuration non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **L'épreuve.** Dissertation de culture générale, conception emlyon BS – HEC Paris, vendredi 25 avril 2025, de 8 h à 12 h. Aucun document, aucune calculatrice ni matériel électronique. Le sujet : **« Sauver les images. »** (avec son point final, qui en fait une phrase). Il sera tenu compte des qualités de plan et d'exposition et de la correction de la langue.
@@ -71,7 +77,7 @@ Un plan progressif en trois temps : l'acquittement des images dans le modèle de
 - **I.1 — Le procès.** Platon, *République* X : l'image au troisième rang à partir de la vérité, les poètes imitateurs tenus hors de la cité. Le Décalogue : l'interdit de l'image taillée, par crainte de l'idolâtrie. Pascal : « Quelle vanité que la peinture… ». Trois chefs d'accusation (erreur, idolâtrie, vanité), un principe : l'image vaut moins que ce qu'elle imite.
 - **I.2 — La défense philosophique.** Platon, *Sophiste* : l'art de la copie (qui respecte les proportions) distingué de l'art du simulacre. Platon use d'images pour conduire au vrai (la caverne, *République* VII). Aristote, *Poétique* : imiter est naturel, on apprend en imitant, on prend plaisir à regarder l'image de ce dont la vue serait pénible.
 - **I.3 — La défense théologique.** Jean Damascène : l'Incarnation rend le Dieu invisible figurable. Nicée II (787) : l'honneur rendu à l'image passe à son modèle.
-- *Transition* : ces défenses acquittent les images à condition qu'elles restent fidèles à un modèle ; les sauver vraiment, c'est les délivrer de ce modèle.
+- *Transition* : chez Platon, certaines copies respectent les proportions. Chez Aristote, l’imitation donne à reconnaître et à apprendre. À Nicée, c’est la destination de l’hommage qui décide de la légitimité de l’icône. Ces justifications différentes invitent à se demander ce que l’image peut accomplir par sa forme propre.
 
 ### Partie II — Délivrer les images du modèle de l'imitation : leur puissance propre
 
@@ -106,7 +112,7 @@ Un plan progressif en trois temps : l'acquittement des images dans le modèle de
 
 | Référence ou exemple | Ce qu'elle apporte | Où elle sert |
 |---|---|---|
-| Nicée II (787) ; Jean Damascène | le sauvetage théologique des images, sous condition de fidélité au modèle | introduction, I.3 |
+| Nicée II (787) ; Jean Damascène | la destination de la vénération à la personne représentée | introduction, I.3 |
 | Duhem, essai de 1908 sur « sauver les phénomènes » | le sens épistémologique de « sauver » : rendre compte des apparences | introduction, III.2 |
 | Platon, *République* VII et X ; *Sophiste* | la condamnation de l'imitation, et son usage des images pour conduire au vrai | I.1, I.2 |
 | Le Décalogue (interdit de l'image taillée) | la condamnation religieuse : l'idolâtrie | I.1 |
@@ -133,7 +139,7 @@ Sauver les images, est-ce seulement les défendre contre une tradition qui les c
 
 *Conclusion.*
 
-Sauver les images, ce fut d'abord les défendre contre une longue tradition qui les accusait d'erreur, d'idolâtrie ou de vanité ; mais cette défense, de Platon au concile de Nicée, ne les acquittait qu'à condition qu'elles restent de fidèles copies. Les sauver vraiment, c'est les délivrer de ce modèle : l'image est un acte de la conscience libre, une manière de rendre visible, et même un pouvoir de salut qui arrache l'être à la mort. Ce pouvoir est aujourd'hui menacé moins par l'interdit que par la profusion, et il ne se conserve que par un regard attentif. L'injonction du sujet se retourne : il faut sauver les images parce qu'elles peuvent, en retour, nous sauver de l'oubli et de l'indifférence.
+Sauver les images, ce fut d'abord les défendre contre une longue tradition qui les accusait d'erreur, d'idolâtrie ou de vanité ; ces défenses faisaient dépendre leur valeur d’une relation au modèle, selon des critères différents. La justesse des proportions intervient chez Platon, tandis que le concile de Nicée se demande à qui s’adresse l’hommage rendu à l’icône. Les sauver vraiment, c'est les délivrer de ce modèle : l'image est un acte de la conscience libre, une manière de rendre visible, et même un pouvoir de salut qui arrache l'être à la mort. Ce pouvoir est aujourd'hui menacé moins par l'interdit que par la profusion, et il ne se conserve que par un regard attentif. L'injonction du sujet se retourne : il faut sauver les images parce qu'elles peuvent, en retour, nous sauver de l'oubli et de l'indifférence.
 
 ## Pièges à éviter
 
@@ -172,3 +178,5 @@ Sauver les images, ce fut d'abord les défendre contre une longue tradition qui 
 **Notions et références à revoir.** La théorie de l'imitation chez Platon et Aristote ; la querelle des images (Jean Damascène, Nicée II) ; *L'Imaginaire* de Sartre, à lire de près ; Bazin et Barthes sur la photographie ; Benjamin et Debord sur la reproduction et le spectacle.
 
 **Sujets voisins.** « Faut-il se méfier des images ? » ; « Les images nous trompent-elles ? » ; « Que serait un monde sans images ? » ; « L'image et la mort ».
+
+Pour vérifier la distinction entre la vénération des icônes et l’adoration due à Dieu, consulter le rappel de la définition de 787. [Lettre pour le douzième centenaire du concile de Nicée II](https://www.vatican.va/content/john-paul-ii/fr/apost_letters/1987/documents/hf_jp-ii_apl_19871204_duodecim-saeculum.html).
