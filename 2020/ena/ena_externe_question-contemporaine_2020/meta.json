@@ -1,0 +1,37 @@
+{
+  "slug": "ena_externe_question-contemporaine_2020",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Externe",
+    "matiere": "Question contemporaine",
+    "annee": 2020
+  },
+  "intitule": "Les pouvoirs publics face à la crise de l’autorité.",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/Archives%20ENA/Concours%20externe/Sujets%202020/ce_question_contemporaine.pdf",
+    "sujet_sha256": "28c0653af6e7dcb06ef3ebf0ceb5a0f59f40ee6ba02ee5433175e6bc738295f6",
+    "meilleure_copie": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/Archives%20ENA/Concours%20externe/Meilleures%20copies%202020/ce_2020_question_contemporaine.pdf",
+    "meilleure_copie_sha256": "917d4bdd741fcdcc47356134e20157ae3f80b5946ba4c6b2ba971ad050cb2fd8",
+    "rapport": "https://svr225016.actimage.net/content/download/162262/2665116/version/1/file/Rapport%20du%20Pr%C3%A9sident%20des%20jurys%20de%20concours%20ENA%202020.pdf",
+    "rapport_sha256": "5173d38e03ca01f72c8f21cc59cd9ce8a21b7abe04ba1d13f6013a85d48e4c41",
+    "rapport_pages": "25–27 (pagination imprimée)"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation complète et du plan commenté à partir du sujet de cette session.",
+      "session": "ena_suite"
+    }
+  ]
+}
