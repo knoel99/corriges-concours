@@ -1,0 +1,26 @@
+{
+  "slug": "dnb_generale_histoire-geographie-emc_2025",
+  "epreuve": {
+    "concours": "DNB",
+    "filiere": "Générale",
+    "matiere": "Histoire-géographie-EMC",
+    "annee": 2025
+  },
+  "intitule_officiel": "Diplôme national du brevet, série générale, Histoire-géographie et enseignement moral et civique (25GENHGEMCME1)",
+  "source": {
+    "copie": null,
+    "sujet": [
+      "https://www.education.gouv.fr/sites/default/files/2025-06/dipl-me-national-du-brevet-2025-histoire-g-ographie---enseignement-moral-et-civique-441396.pdf"
+    ],
+    "sujet_sha256": "55f0b934dd17dccf8739dfe4821babbedd15b2258510601edbaf9b0c4c1be106",
+    "rapport_reference": null,
+    "corrige_officiel": null
+  },
+  "modele": {
+    "provider": "claude-code",
+    "model": "Claude Opus 5.5",
+    "note": "rédaction et relecture par la même session ; aucun coût ni consommation consignés"
+  },
+  "questions": 13,
+  "redaction": "Corrigé IA relu lors du pilote DNB de novembre 2026."
+}
