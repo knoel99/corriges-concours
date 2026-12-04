@@ -2,6 +2,8 @@
 
 **Rédaction** · GPT-6.2 Astra Ultra ultrafast
 
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 *Corrigé rédigé par IA, non officiel.*
 
 ## Tangentes parallèles à une droite donnée
@@ -13,7 +15,7 @@ Dans les coordonnées orthonormées $U=ux+vy$, $V=-vx+uy$, les coordonnées de c
 $$U=\pm H,\qquad V=\mp\frac{c^2uv}{H}.$$
 **Le lieu est donc la partie de l'hyperbole équilatère**
 $$\boxed{UV=-c^2uv,\qquad |U|>c|u|.}$$
-Pour la réciproque, tout $U$ satisfaisant l'inégalité détermine $b=\sqrt{U^2-c^2u^2}>0$, puis $a=\sqrt{b^2+c^2}$. Le point de coordonnées $(U,-c^2uv/U)$ est alors le contact de l'ellipse correspondante. Le lieu a pour asymptotes les axes tournés $U=0$ et $V=0$ lorsque $uv\ne0$. Les deux limites pour $b\to0$, dans ce cas, sont les foyers eux-mêmes et sont exclues.
+Pour la réciproque, tout $U$ satisfaisant l'inégalité détermine $b=\sqrt{U^2-c^2u^2}>0$, puis $a=\sqrt{b^2+c^2}$. Le point de coordonnées $(U,-c^2uv/U)$ est alors le contact de l'ellipse correspondante. Lorsque $uv\ne0$, les deux arcs du lieu ont pour seule asymptote $V=0$, atteinte en limite quand $|U|\to\infty$. L'autre asymptote $U=0$ appartient à l'hyperbole complète. Les arcs retenus s'arrêtent aux deux foyers, exclus, lorsque $b\to0$.
 
 Si la normale est horizontale, le contact se fait aux grands sommets $(\pm a,0)$ et le lieu est $y=0$, $|x|>c$. Si elle est verticale, il se fait aux petits sommets $(0,\pm b)$ et le lieu est l'axe vertical privé de l'origine. Si les deux foyers coïncident, la famille est celle des cercles de centre commun et le lieu est la droite de leur centre dirigée par la normale, privée du centre.
 

@@ -2,6 +2,8 @@
 
 **Rédaction** · GPT-6.2 Astra Ultra ultrafast
 
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 *Corrigé rédigé par IA, non officiel.*
 
 ## Construction de la courbe polaire
@@ -12,7 +14,7 @@ x=\frac{(t-1)^2(1-t^2)}{2(1+t^2)},\qquad
 y=\frac{t(t-1)^2}{1+t^2}.}$$
 Chaque direction admissible porte un seul point, et le rayon reste positif sauf pour $t=1$. Quand l'angle augmente de $-\pi$ à $\pi/2$, le rayon décroît de l'infini à zéro. De $\pi/2$ à $\pi$, il augmente de zéro à l'infini. La direction $\varphi=\pi$ n'a pas de point à distance finie. Le passage par $t=-1$ donne $(0,-2)$, par $t=0$ le point $(1/2,0)$, et par $t=1$ l'origine.
 
-Près de la pointe, $t=1+s$ donne $x=-s^3/2+O(s^4)$ et $y=s^2/2+O(s^3)$. Les deux arcs parviennent donc à l'origine du même côté de la tangente verticale, l'un par $x>0$, l'autre par $x<0$. Aux deux extrémités, $x\sim-t^2/2$ et $y\sim t$. **Les deux branches infinies s'ouvrent vers la gauche, l'une au-dessous et l'autre au-dessus de l'axe.** Elles ont une direction asymptotique horizontale, mais aucune asymptote horizontale, car $|y|$ augmente indéfiniment. Le sens de parcours dans la figure est celui de $t$ croissant.
+Près de la pointe, $t=1+s$ donne $x=-s^3/2+O(s^4)$ et $y=s^2/2+O(s^3)$. Les deux arcs parviennent donc à l'origine par $y>0$, avec la même demi-tangente verticale ascendante. Ils sont de part et d'autre de la droite $x=0$. Aux deux extrémités, $x\sim-t^2/2$ et $y\sim t$. **Les deux branches infinies s'ouvrent vers la gauche, l'une au-dessous et l'autre au-dessus de l'axe.** Elles ont une direction asymptotique horizontale, mais aucune asymptote horizontale, car $|y|$ augmente indéfiniment. Le sens de parcours dans la figure est celui de $t$ croissant.
 
 ![Courbe polaire à deux branches infinies et pointe à tangente verticale au pôle.](figures/courbe-polaire.svg)
 

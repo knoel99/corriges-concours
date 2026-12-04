@@ -35,6 +35,18 @@
       "modifications": true,
       "perimetre": "Rédaction de la solution et des indications à partir du sujet vérifié.",
       "session": "suite_x_ens"
+    },
+    {
+      "phase": "revision",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Contrôle des demi-tangentes et de la position des deux arcs à l’origine.",
+      "session": "x_ens_generation"
     }
   ],
   "figures": [
