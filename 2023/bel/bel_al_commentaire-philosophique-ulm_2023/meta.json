@@ -1,0 +1,44 @@
+{
+  "slug": "bel_al_commentaire-philosophique-ulm_2023",
+  "epreuve": {
+    "concours": "BEL",
+    "filiere": "AL",
+    "matiere": "Commentaire philosophique (Ulm)",
+    "annee": 2023,
+    "modalite": "écrit"
+  },
+  "intitule": "Commentaire philosophique (Ulm)",
+  "questions": 0,
+  "gabarit": "commentaire",
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "xhigh",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/sites/default/files/2023_al_sujet_option_philo.pdf",
+    "sujet_sha256": "0119655af0a9c0d954311682cdcd61d7eb381f1d3b9d61dbea98d1ceb10f2263",
+    "sujet_provenance": "Aristote, Éthique à Nicomaque, VII, 9, 1151a5–28, traduction J. Tricot. Page imprimée 3. Document officiel, PDF p. 1. Le relevé de session de l’ENS distingue les épreuves écrites communes et les options.",
+    "rapport": "https://www.ens.psl.eu/sites/default/files/2023_al_rapport_ecrit_philosophie_option.pdf",
+    "rapport_sha256": "e3e41e3a1773d67976279e225e71b6f20ad43ee1912b83e93548470c6eda82e4",
+    "rapport_annee": 2023
+  },
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "xhigh",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction originale des deux versions à partir du sujet et du rapport de la même option.",
+      "session": "todo_x_ens_xhigh"
+    }
+  ]
+}

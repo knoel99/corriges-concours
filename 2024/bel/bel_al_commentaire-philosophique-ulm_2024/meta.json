@@ -1,0 +1,44 @@
+{
+  "slug": "bel_al_commentaire-philosophique-ulm_2024",
+  "epreuve": {
+    "concours": "BEL",
+    "filiere": "AL",
+    "matiere": "Commentaire philosophique (Ulm)",
+    "annee": 2024,
+    "modalite": "écrit"
+  },
+  "intitule": "Commentaire philosophique (Ulm)",
+  "questions": 0,
+  "gabarit": "commentaire",
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "xhigh",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/sites/default/files/2024_al_sujet_commentaire_texte_philosophique.pdf",
+    "sujet_sha256": "4e342a67471517aaae62bece775fa3844bd3369e994208422460bc0e368e904c",
+    "sujet_provenance": "Hegel, Principes de la philosophie du droit, §§ 260–261, traduction de Jean-François Kervégan. Page imprimée 3. Document officiel, PDF p. 1. Le relevé de session de l’ENS distingue les épreuves écrites communes et les options.",
+    "rapport": "https://www.ens.psl.eu/sites/default/files/2024_al_rapport_ecrit_philosophie_option.pdf",
+    "rapport_sha256": "a242285094783f54571c97d35f1ffff659863350c582ede9f3349dd39c27fc28",
+    "rapport_annee": 2024
+  },
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "xhigh",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction originale des deux versions à partir du sujet et du rapport de la même option.",
+      "session": "todo_x_ens_xhigh"
+    }
+  ]
+}

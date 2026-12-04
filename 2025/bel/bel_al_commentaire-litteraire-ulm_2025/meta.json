@@ -1,0 +1,44 @@
+{
+  "slug": "bel_al_commentaire-litteraire-ulm_2025",
+  "epreuve": {
+    "concours": "BEL",
+    "filiere": "AL",
+    "matiere": "Commentaire littéraire (Ulm)",
+    "annee": 2025,
+    "modalite": "écrit"
+  },
+  "intitule": "Commentaire littéraire (Ulm)",
+  "questions": 0,
+  "gabarit": "commentaire",
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "xhigh",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/sites/default/files/2025_al_option_francais.pdf",
+    "sujet_sha256": "2c7ba909546466e5cf14d10306196c5237c02ebd03175cae7bd36ec3ff7b4158",
+    "sujet_provenance": "Sujet officiel ENS-PSL, session 2025. Garde PDF p. 1, texte au programme PDF p. 2–3. Victor Hugo, Le roi s’amuse, acte V, scènes 3–4, v. 1517–1555.",
+    "rapport": "https://www.ens.psl.eu/sites/default/files/2025_al_rapport_ecrit_francais_option.pdf",
+    "rapport_sha256": "a017f07dc7a7076c863f4978252da5415421bb58f9e39648fedc0502b4b51ded",
+    "rapport_annee": 2025
+  },
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "xhigh",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction originale du commentaire et du guidage à partir du sujet officiel.",
+      "session": "todo_x_ens_xhigh"
+    }
+  ]
+}
