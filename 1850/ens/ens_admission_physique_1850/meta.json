@@ -1,0 +1,43 @@
+{
+  "slug": "ens_admission_physique_1850",
+  "epreuve": {
+    "concours": "ENS",
+    "filiere": "Admission",
+    "matiere": "Physique",
+    "annee": 1850,
+    "modalite": "écrit"
+  },
+  "intitule": "Physique",
+  "questions": 2,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.numdam.org/item/NAM_1850_1_9__361_1.pdf#page=2",
+    "sujet_sha256": "cb4ee945145c273719b0ad24b082c0713e17a1fbd1687b80e13198da57f14190",
+    "sujet_provenance": "Publication contemporaine dans les Nouvelles annales de mathématiques, fac-similé Numdam. p. 361–362, PDF p. 2–3. Rubrique « Sujet de composition en Physique ».",
+    "references": [
+      "https://www.numdam.org/item/NAM_1850_1_9__361_1/"
+    ]
+  },
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions à partir du fac-similé identifié et contrôlé.",
+      "session": "suite_x_ens"
+    }
+  ]
+}

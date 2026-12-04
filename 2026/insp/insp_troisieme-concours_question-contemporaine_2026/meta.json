@@ -1,0 +1,51 @@
+{
+  "slug": "insp_troisieme-concours_question-contemporaine_2026",
+  "epreuve": {
+    "concours": "INSP",
+    "filiere": "Troisième concours",
+    "matiere": "Question contemporaine",
+    "annee": 2026
+  },
+  "intitule": "L’impératif écologique est-il révélateur de l’impuissance publique ?",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-2026/voie-generale/voie_generale_troisieme_concours_2026_question_contemporaine.pdf",
+    "sujet_sha256": "fe311a564e7bab3a8d84a12c3ab3374f779300b39f23fc9b370ea24263153e76",
+    "sujet_pages": "1",
+    "rapport": "https://www.insp.gouv.fr/files/files/actualites/2026-10/Rapport%20du%20jury/rapport_president_des_jurys_de_concours_insp_2026.pdf",
+    "rapport_sha256": "d58edfe7e79beadc0b7016843c523511a88317c12076d6f45be9767df75a87fc",
+    "rapport_pages": "24–26 (pagination PDF)",
+    "references": [
+      "https://ozone.unep.org/treaties/montreal-protocol/meetings/second-meeting-parties/decisions/decision-ii8-financial-mechanism"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "high",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction du corrigé brut et du corrigé guidé depuis le sujet et les observations du jury de l’épreuve."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Vérification des instruments concrets de l’action publique, des dimensions européenne et internationale, et de la chronologie du fonds du protocole de Montréal. Rattachement des références et du lien paginé vers le jury.",
+      "session": "ena_insp_generation"
+    }
+  ]
+}

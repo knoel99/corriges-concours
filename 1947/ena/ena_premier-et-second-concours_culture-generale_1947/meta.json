@@ -1,0 +1,51 @@
+{
+  "slug": "ena_premier-et-second-concours_culture-generale_1947",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Premier et second concours",
+    "matiere": "Culture générale",
+    "annee": 1947
+  },
+  "intitule": "Comment l’essor des groupements, depuis le début du XIXe siècle, a-t-il transformé le fonctionnement de l’État français ?",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.pressesdesciencespo.fr/resources/titles/27246100260440/extras/AnnexesenLigne_Oger.pdf",
+    "sujet_sha256": "46d4a2da9648e4db7e13d82e6518186e0812550c7eaae34397631675adbc2481",
+    "sujet_pages": "5",
+    "sujet_provenance": "Transcription dans l’annexe 2 de Claire Oger, Le Façonnage des élites de la République, Presses de Sciences Po, 2008. Ligne de la session sur la page 5 du PDF.",
+    "rapport": null,
+    "references": [
+      "https://www.elysee.fr/la-presidence/la-constitution-du-27-octobre-1946"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "high",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation complète et du corrigé guidé depuis l’énoncé transcrit dans l’annexe historique."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Contrôle de la chronologie du droit de coalition, des accords de Matignon et des attributions du Conseil économique prévues par la Constitution de 1946. Vérification de l’énoncé et de la session sur l’annexe 2, page 5.",
+      "session": "ena_insp_generation"
+    }
+  ],
+  "intitule_reformule": true
+}

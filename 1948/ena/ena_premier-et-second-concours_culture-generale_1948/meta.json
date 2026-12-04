@@ -1,0 +1,53 @@
+{
+  "slug": "ena_premier-et-second-concours_culture-generale_1948",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Premier et second concours",
+    "matiere": "Culture générale",
+    "annee": 1948
+  },
+  "intitule": "Après la guerre, quelle part l’Europe peut-elle encore prendre à la construction d’une civilisation mondiale ?",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.pressesdesciencespo.fr/resources/titles/27246100260440/extras/AnnexesenLigne_Oger.pdf",
+    "sujet_sha256": "46d4a2da9648e4db7e13d82e6518186e0812550c7eaae34397631675adbc2481",
+    "sujet_pages": "5",
+    "sujet_provenance": "Transcription dans l’annexe 2 de Claire Oger, Le Façonnage des élites de la République, Presses de Sciences Po, 2008. Ligne de la session sur la page 5 du PDF.",
+    "rapport": null,
+    "references": [
+      "https://international-review.icrc.org/sites/default/files/S1816968600012032a.pdf",
+      "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=1&mtdsg_no=I-1&src=IND",
+      "https://www.ilo.org/dyn/normlex/en/f?p=1000%3A12100%3A0%3A%3ANO%3A%3AP12100_ILO_CODE%3AC001"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "high",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation complète et du corrigé guidé depuis l’énoncé transcrit dans l’annexe historique."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Contrôle du contexte de San Francisco, de la qualité des signataires de 1864 et des dérogations coloniales prévues par la première convention de l’OIT. Vérification de l’énoncé et de la session sur l’annexe 2, page 5.",
+      "session": "ena_insp_generation"
+    }
+  ],
+  "intitule_reformule": true
+}

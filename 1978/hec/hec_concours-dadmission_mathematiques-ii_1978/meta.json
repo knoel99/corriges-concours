@@ -1,0 +1,43 @@
+{
+  "slug": "hec_concours-dadmission_mathematiques-ii_1978",
+  "epreuve": {
+    "concours": "HEC",
+    "filiere": "Concours d’admission",
+    "matiere": "Mathématiques II",
+    "annee": 1978
+  },
+  "questions": 16,
+  "redaction": "IA (GPT-6.2 Astra Ultra ultrafast)",
+  "figures": [
+    {
+      "fichier": "figures/configuration-barycentrique.svg",
+      "legende": "Dix points et leurs droites dans un exemple de configuration barycentrique."
+    }
+  ],
+  "sources": {
+    "sujet": "https://baptiste-gorin.fr/AnnalesEC/HEC2_1978-2023.pdf#page=1",
+    "recueil": "https://baptiste-gorin.fr/AnnalesEC/HEC2_1978-2023.pdf",
+    "recueil_sha256": "c8bca0df3f803a8d5564bad19e0f85724baf7175d67368aa01da30717cc0b7d2",
+    "pages_pdf": [
+      1,
+      2
+    ],
+    "date_epreuve": "1978-05-24",
+    "nature_sujet": "Fac-similé de l’épreuve dans le recueil de Baptiste Gorin. La garde indique le concours d’admission HEC sans préciser d’option.",
+    "rapport_jury": null
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "session": "hec_generation",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction originale des deux éditions après lecture des deux pages du fac-similé."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "insp_troisieme-concours_question-contemporaine_2024",
+  "epreuve": {
+    "concours": "INSP",
+    "filiere": "Troisième concours",
+    "matiere": "Question contemporaine",
+    "annee": 2024
+  },
+  "intitule": "Enjeux des technologies numériques : la question des discriminations dans l’accès à l’emploi",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/sujet_tc_2024_question_contemporaine_light.pdf",
+    "sujet_sha256": "fa586e2e0ac481f13e8b039c888d120c51c2514861ad92da74cad23325c99e66",
+    "sujet_pages": "1",
+    "rapport": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_du_president_des_jurys_2024.pdf",
+    "rapport_sha256": "ba256b7af4f28e450efdafe4bd4b07ab7c1e6e4ac052771578275d3708baa7f7",
+    "rapport_pages": "30–32 (pagination PDF)",
+    "references": [
+      "https://pubsonline.informs.org/doi/10.1287/mnsc.2018.3093",
+      "https://dares.travail-emploi.gouv.fr/publication/discrimination-lembauche-des-personnes-dorigine-supposee-maghrebine-quels-enseignements"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "high",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction du brut et du guidé à partir de la garde, de toutes les pages du sujet officiel et du rapport de la voie."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Vérification des deux échelles d’analyse demandées par le jury, du barème, de l’étude de diffusion publicitaire et du test de candidatures de la Dares. Révision de la présentation du guidé pour la session concernée.",
+      "session": "ena_insp_generation"
+    }
+  ]
+}

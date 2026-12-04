@@ -1,0 +1,53 @@
+{
+  "slug": "x_admission_composition-mathematique-paris-premiere-serie_1845",
+  "epreuve": {
+    "concours": "X",
+    "filiere": "Admission",
+    "matiere": "Composition mathématique (Paris, première série)",
+    "annee": 1845,
+    "modalite": "écrit"
+  },
+  "intitule": "Composition de mathématiques (Paris, 1re série)",
+  "questions": 2,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.numdam.org/item/NAM_1845_1_4__508_0.pdf#page=2",
+    "sujet_sha256": "9c259fc40cd3dc47d767753a6140908768bf2b2e9771b5da369f65bfe49badce",
+    "sujet_provenance": "Fac-similé des Nouvelles annales de mathématiques, collection Numdam. Page imprimée 508, page 2 du PDF, rubrique Composition de mathématiques (Paris, 1re série)."
+  },
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la solution et des indications à partir du sujet vérifié.",
+      "session": "suite_x_ens"
+    },
+    {
+      "phase": "validation",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "tour": 1,
+      "effort": "high",
+      "modifications": false,
+      "session": "relecture1845",
+      "perimetre": "Lecture indépendante des deux versions et vérification des deux demandes dans le fac-similé, p. 508–510. Aucun écart matériel relevé."
+    }
+  ]
+}

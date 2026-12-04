@@ -1,0 +1,53 @@
+{
+  "slug": "ena_externe_question-contemporaine_2016",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Externe",
+    "matiere": "Question contemporaine",
+    "annee": 2016
+  },
+  "intitule": "La France a-t-elle toujours vocation à porter des valeurs universelles ?",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://svr225016.actimage.net/content/download/162266/2665188/version/1/file/Rapport%20du%20pr%C3%A9sident%20des%20jurys%202016.pdf",
+    "sujet_sha256": "c3164d44f5afbd56b263b3648448351ca9e1f3b9142461b0f31534042ce5d6cd",
+    "sujet_pages": "32",
+    "sujet_provenance": "Énoncé transcrit dans le rapport officiel de la session.",
+    "rapport": "https://svr225016.actimage.net/content/download/162266/2665188/version/1/file/Rapport%20du%20pr%C3%A9sident%20des%20jurys%202016.pdf",
+    "rapport_sha256": "c3164d44f5afbd56b263b3648448351ca9e1f3b9142461b0f31534042ce5d6cd",
+    "rapport_pages": "32–34 (pagination PDF)",
+    "references": [
+      "https://hudoc.echr.coe.int/eng-press?i=003-68637-69105",
+      "https://www.un.org/en/about-us/udhr/history-of-the-declaration"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "high",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction du corrigé brut et du corrigé guidé depuis le sujet et les observations du jury de l’épreuve."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Confrontation au jury externe sur « toujours » et « des », et contrôle des exemples de Mazurek et de la rédaction collective de la Déclaration universelle. Rattachement des références et du lien paginé vers le jury.",
+      "session": "ena_insp_generation"
+    }
+  ]
+}
