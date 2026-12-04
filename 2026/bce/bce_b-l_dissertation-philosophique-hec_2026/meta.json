@@ -1,0 +1,33 @@
+{
+  "slug": "bce_b-l_dissertation-philosophique-hec_2026",
+  "epreuve": {
+    "concours": "BCE",
+    "filiere": "B/L",
+    "matiere": "Dissertation philosophique (HEC)",
+    "annee": 2026
+  },
+  "questions": 0,
+  "redaction": "IA (GPT-6.2 Astra Ultra ultrafast)",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.concours-bce.com/sites/default/files/2026-04/260%20-%20DISSERTATION_PHILOSOPHIQUE_BL_HEC_Paris.pdf",
+    "sujet_sha256": "b3228ddc71734a026ea8dbf1e5b852bda34704d85e33ef097b122445aa5d46a5",
+    "rapport_jury": "https://www.concours-bce.com/sites/default/files/2026-10/260%20-%20Diss%20philo%20HEC%20Paris%202026.pdf",
+    "rapport_sha256": "8708b4a6103a02561cd7ca6095968abf08d5ee887f20ffd8a22c9e35155c52b8"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "session": "hec_suite",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Lecture du sujet 260 et du rapport HEC 2026, rédaction des deux éditions sur La beauté du geste."
+    }
+  ],
+  "gabarit": "dissertation"
+}
