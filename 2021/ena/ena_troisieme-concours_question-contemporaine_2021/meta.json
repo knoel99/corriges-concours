@@ -1,0 +1,39 @@
+{
+  "slug": "ena_troisieme-concours_question-contemporaine_2021",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Troisième concours",
+    "matiere": "Question contemporaine",
+    "annee": 2021
+  },
+  "intitule": "Les territoires de la République.",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://acteurspublics.fr/media/e642daba775f46cbf00ba5b9e002fb11f6cd3941.pdf",
+    "sujet_sha256": "f90d76e132af5fb8cfd9f680cb6e1a497700746f92f47d8687b94c295d4be496",
+    "meilleure_copie": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/Archives%20ENA/Troisi%C3%A8me%20concours/Meilleures%20copies%202021/tc_2021_question_contemporaine.pdf",
+    "meilleure_copie_sha256": "38f42b1044f95ecdbc9a48c1b698e485930dfbcb5a296529fa6b7980568c3a6c",
+    "rapport": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_la_presidente_des_concours_d_entree_ena_2021.pdf",
+    "rapport_sha256": "d9d9c50b34424d37edb422d7a5f6406f3f5de77e828e5035890e41a87e0fac0b",
+    "rapport_pages": "28–29 (pagination imprimée)",
+    "sujet_provenance": "Fac-similé ENA dans le recueil inter-voies diffusé par Acteurs publics.",
+    "sujet_pages": "128–141 (pagination PDF du recueil)"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation complète et du plan commenté à partir du sujet de cette session.",
+      "session": "ena_suite"
+    }
+  ]
+}
