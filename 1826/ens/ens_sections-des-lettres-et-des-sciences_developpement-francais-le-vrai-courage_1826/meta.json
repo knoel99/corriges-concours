@@ -1,0 +1,46 @@
+{
+  "slug": "ens_sections-des-lettres-et-des-sciences_developpement-francais-le-vrai-courage_1826",
+  "epreuve": {
+    "concours": "ENS",
+    "filiere": "Sections des lettres et des sciences",
+    "matiere": "Développement français — le vrai courage",
+    "annee": 1826,
+    "modalite": "écrit"
+  },
+  "intitule": "Le vrai courage",
+  "questions": 0,
+  "gabarit": "dissertation",
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://ife.ens-lyon.fr/publications/edition-electronique/histoire-education/INRP_RH046_5.pdf#page=6",
+    "sujet_sha256": "0cf8b4934931cae55d65c5c51cab47a84679afa507d5ba4146a3a90467f48ebc",
+    "sujet_provenance": "Maxime nationale transcrite par Pierre Albertini, Histoire de l’éducation, n° 46, mai 1990, p. 140, d’après les Archives nationales, F/17/4172. L’étude signale une modification locale à Poitiers.",
+    "references": [
+      "https://ife.ens-lyon.fr/publications/edition-electronique/histoire-education/INRP_RH046_5.pdf#page=7"
+    ],
+    "rapport_provenance": "Appréciations du correcteur Mablin reproduites p. 141 dans l’étude, sans rapport officiel autonome."
+  },
+  "figures": [],
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la solution et de l’accompagnement guidé à partir du sujet vérifié.",
+      "session": "ulm_saclay"
+    }
+  ]
+}
