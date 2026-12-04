@@ -1,0 +1,37 @@
+{
+  "slug": "hec_toutes-options_mathematiques-ii_1984",
+  "epreuve": {
+    "concours": "HEC",
+    "filiere": "Toutes options",
+    "matiere": "Mathématiques II",
+    "annee": 1984
+  },
+  "questions": 12,
+  "redaction": "IA (GPT-6.2 Astra xhigh ultrafast)",
+  "figures": [],
+  "sources": {
+    "sujet": "https://baptiste-gorin.fr/AnnalesEC/HEC2_1978-2023.pdf#page=12",
+    "recueil": "https://baptiste-gorin.fr/AnnalesEC/HEC2_1978-2023.pdf",
+    "recueil_sha256": "c8bca0df3f803a8d5564bad19e0f85724baf7175d67368aa01da30717cc0b7d2",
+    "pages_pdf": [
+      12
+    ],
+    "nature_sujet": "Fac-similé du concours d’admission HEC dans le recueil de Baptiste Gorin. Le sujet indique toutes options.",
+    "rapport_jury": null,
+    "date_epreuve": "1984-05-12"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "session": "todo_hec_xhigh",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "xhigh",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Lecture du sujet original et rédaction des solutions et indications par question."
+    }
+  ]
+}
