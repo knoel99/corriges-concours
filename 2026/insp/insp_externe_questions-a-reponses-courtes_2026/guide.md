@@ -2,6 +2,14 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction** · Claude Opus 4.8 High standard
+
+**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
+
+**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 4ᵉ épreuve d'admissibilité, voie générale, durée 5 heures, coefficient 3. Trois questions à réponses courtes (7 + 6 + 7 points), interdisciplinaires (finances publiques, questions sociales, questions européennes et internationales), appuyées sur cinq documents. Les réponses ci-dessous sont celles d'une très bonne copie : diagnostic clair, raisonnement structuré, position explicite, documents exploités de manière critique.
 
 ## Présentation du sujet
@@ -49,12 +57,6 @@ L'article 72-2 de la Constitution, issu de la révision du 28 mars 2003, garanti
 > [!PIEGE]
 > Ne pas confondre autonomie financière (garantie constitutionnelle, mesurée par un ratio) et autonomie fiscale (pouvoir de taux, sans valeur constitutionnelle) : c'est la distinction cardinale du sujet.
 
-> [!JURY]
-> Rapport 2026 : « Ont été valorisées les copies qui prenaient des positions claires et cohérentes, répondant explicitement à la question (« faut-il redéfinir ? ») ».
-
-> [!JURY]
-> Rapport 2026 : « L’attention des candidats est attirée sur l’importance de revenir aux sources juridiques, aux textes, à la jurisprudence du Conseil constitutionnel ».
-
 > [!METHODE]
 > Ancrer la réponse dans les documents 1 et 2 (art. 72-2 C ; art. LO1114-2 à -4 CGCT), traiter l'autonomie en recettes comme en dépenses (dépenses obligatoires, règle d'équilibre réel, emprunt réservé à l'investissement), et chiffrer l'effet de la réforme depuis 2018 sur le pouvoir de taux.
 
@@ -76,7 +78,7 @@ L'article 72-2 de la Constitution, issu de la révision du 28 mars 2003, garanti
 
 **Problématique** : quels acteurs publics prennent en charge la perte d'autonomie des personnes âgées, et selon quelles modalités — de la prestation monétaire au maintien à domicile et à l'hébergement ?
 
-La prise en charge de la **dépendance** (besoin d'aide pour les actes de la vie quotidienne, apprécié par la grille AGGIR) repose sur une architecture à trois étages. L'**État et ses agences** fixent le cadre normatif et financent le volet soins : les agences régionales de santé (ARS) autorisent et financent les établissements et services médico-sociaux (forfait soins des EHPAD, SSIAD) dans l'enveloppe de l'objectif global de dépenses (OGD) — le document 4 montre que les ARS ont consommé 158 M€ de crédits en 2024 pour renforcer l'offre destinée aux personnes âgées, dont 46 M€ pour les centres de ressources territoriaux (CRT) et 42 M€ pour les SSIAD. La **sécurité sociale**, via la cinquième branche « autonomie » créée par la loi du 7 août 2020 et gérée par la **Caisse nationale de solidarité pour l'autonomie** (CNSA), fixe l'OGD et répartit les concours financiers aux départements. Les **conseils départementaux** sont les chefs de file de l'action sociale : ils versent l'**allocation personnalisée d'autonomie** (APA, créée en 2001) à domicile comme en établissement, et l'**aide sociale à l'hébergement** (ASH), et tarifient le volet dépendance des EHPAD. Les communes et leurs CCAS complètent par une action de proximité (portage de repas, prévention).
+La prise en charge de la **dépendance** (besoin d'aide pour les actes de la vie quotidienne, apprécié par la grille AGGIR) repose sur une architecture à trois étages. L'**État et ses agences** fixent le cadre normatif et financent le volet soins : les agences régionales de santé (ARS) autorisent et financent les établissements et services médico-sociaux (forfait soins des EHPAD, SSIAD) dans l'enveloppe de l'objectif global de dépenses (OGD) — le document 4 montre que les ARS ont consommé 158 M€ de crédits en 2024 pour renforcer l'offre destinée aux personnes âgées, dont 46 M€ pour les centres de ressources territoriaux (CRT) et 42 M€ pour les SSIAD. La **sécurité sociale**, via la cinquième branche « autonomie » créée par la loi du 7 août 2020 et gérée par la **Caisse nationale de solidarité pour l'autonomie** (CNSA), répartit les dotations régionales limitatives et verse des concours aux départements. L’objectif global de dépenses médico-sociales est fixé chaque année par arrêté des ministres compétents (article L. 314-3 du code de l’action sociale et des familles). Les **conseils départementaux** sont les chefs de file de l'action sociale : ils versent l'**allocation personnalisée d'autonomie** (APA, créée en 2001) à domicile comme en établissement, et l'**aide sociale à l'hébergement** (ASH), et tarifient le volet dépendance des EHPAD. Les communes et leurs CCAS complètent par une action de proximité (portage de repas, prévention).
 
 Les interventions se déploient sur un continuum : prestations monétaires (APA, ASH), aides humaines (services d'aide et d'accompagnement à domicile — SAAD — et SSIAD), offre d'hébergement (résidences autonomie, EHPAD, unités de soins de longue durée). Le document 3 (DREES, 2025) chiffre cette montée en charge : en 2023, la dépense brute d'aide sociale départementale aux personnes âgées atteint **8 869 M€**, en hausse de **5,4 %** en un an ; on compte 1 500 400 aides au total, dont **834 140 aides à domicile** (dépassant les 666 260 aides à l'accueil), et 1 364 740 bénéficiaires de l'APA pour 6 986 M€ de dépenses. Le document 4 montre que l'OGD « personnes âgées » est passé de 10 592 M€ en 2019 à **17 600 M€ en 2025 (prévisionnel), soit +66 %** (avec +9 % entre 2024 et 2025). La politique récente illustre le **tournant domiciliaire** (préférence des personnes, coût relatif moindre), porté par la loi du 8 avril 2024 « portant mesures pour bâtir la société du bien vieillir » et le renforcement des CRT.
 
@@ -84,17 +86,8 @@ Cet accompagnement se heurte à trois tensions : **démographique** (progression
 
 **L'accompagnement public de la dépendance repose sur une architecture à trois étages — État/ARS pour le soin, sécurité sociale/CNSA pour le financement national, départements (chefs de file) pour l'action sociale de proximité, complétés par les communes — qui déploie une palette allant des prestations monétaires (APA, ASH) à l'hébergement, aujourd'hui réorientée vers le domicile, avec des moyens en forte hausse (8 869 M€ en 2023, OGD +66 % entre 2019 et 2025) mais sous contrainte démographique, financière et de ressources humaines.**
 
-> [!JURY]
-> Rapport 2026 : « la réponse à la question devait essentiellement reposer sur des connaissances extérieures » — les documents guident, ils ne remplacent pas la connaissance des acteurs (APA, ASH, ARS, CNSA, conseils départementaux, loi « bien vieillir » de 2024).
-
 > [!PIEGE]
 > Question descriptive : la dimension prescriptive ne doit pas dominer.
-
-> [!JURY]
-> Rapport 2026 : « La dimension prescriptive ne devait donc pas dominer, et encore moins quand elle confine aux recommandations toutes faites, par exemple sur le pilotage à renforcer ou le guichet unique à créer, comme s’il s’agissait de solutions magiques dont la faisabilité est aisée. »
-
-> [!JURY]
-> Rapport 2026 : « Les développements trop longs, restituant des connaissances extérieures sans lien direct avec le sujet (réforme des retraites, vieillissement démographique par exemple) sont à proscrire. » et « Le jury regrette des introductions souvent trop longues, qui n’ont pas leur place dans une épreuve courte. »
 
 > [!METHODE]
 > Cartographier d'abord les acteurs publics par niveaux (État/ARS, sécurité sociale/CNSA, départements, communes), puis la palette des interventions (prestations, aides humaines, soins, hébergement), en appuyant chaque niveau sur les chiffres des documents 3 et 4.
@@ -128,15 +121,6 @@ Une guerre commerciale durable menacerait tous les grands ensembles : restrictio
 > [!PIEGE]
 > Ne pas paraphraser le document 5 ni le réduire à une accroche : en apprécier la typologie (document de communication) et en proposer une critique constructive (asymétrie de l'accord, caractère non contraignant).
 
-> [!JURY]
-> Rapport 2026 : « beaucoup d’entre elles n’ont pas exploité le document qui était fourni ou l’ont simplement paraphrasé sans procéder à une discussion critique ou à son appréciation au regard de sa typologie (document de communication) ».
-
-> [!JURY]
-> Rapport 2026 : « La dimension historique du multilatéralisme, sa portée et les causes de sa crise ont ainsi été trop souvent ignorées » et « la compétence exclusive de l’Union européenne et l’articulation des compétences entre les institutions ont été ignorées ou mal appréhendées ».
-
-> [!JURY]
-> Rapport 2026 : « en toute hypothèse, leurs réponses doivent satisfaire une double exigence de précision et d’exhaustivité ».
-
 > [!METHODE]
 > Structurer en état des lieux (typologie des grands ensembles, historique daté du GATT à la crise de l'ORD, contexte géostratégique) puis perspectives (menaces d'une guerre commerciale, bilatéralisme vs multilatéralisme rénové), en situant l'UE (compétence exclusive, art. 3 et 207 TFUE) et la France dans ce cadre.
 
@@ -157,3 +141,10 @@ Une guerre commerciale durable menacerait tous les grands ensembles : restrictio
 - Q3 : GATT (1947), OMC (Marrakech 1994, effective 1995) et Organe de règlement des différends, cycle de Doha, arsenalisation du commerce et friendshoring, compétence exclusive de l'UE en matière commerciale (art. 3 et 207 TFUE), instruments de défense commerciale (antidumping, antisubventions, instrument anti-coercition 2023, CBAM), rapports Letta et Draghi, accord UE–États-Unis du 27 juillet 2025 (plafond de 15 %, non contraignant), accord UE-Mercosur de décembre 2024.
 
 **Pièges transversaux signalés par le jury en 2026.** Confondre autonomie financière et autonomie fiscale (Q1) ; verser dans le prescriptif avec des recommandations toutes faites ou des hors-sujet (retraites, démographie générale) et une introduction trop longue (Q2) ; réduire le document à une accroche, oublier la perspective historique et la compétence exclusive de l'UE, situer la France hors du cadre européen (Q3).
+
+## Attentes du jury et documents de la session
+
+> [!JURY]
+> Le jury demande une cartographie précise des responsabilités en matière de perte d’autonomie. Pour les finances locales, distinguez liberté d’emploi des ressources et pouvoir fiscal. Sur le commerce, le document 5 exprime le point de vue institutionnel de la Commission et demande à être confronté à la situation des partenaires.
+
+[Sujet](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-2026/voie-generale/voie_generale_concours_externe_2026_questions_a_reponses_courtes.pdf) · [Rapport des jurys, p. 49–50, 56–57 et 62–65](https://www.insp.gouv.fr/files/files/actualites/2026-10/Rapport%20du%20jury/rapport_president_des_jurys_de_concours_insp_2026.pdf#page=49)
