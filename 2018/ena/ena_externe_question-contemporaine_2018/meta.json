@@ -1,0 +1,37 @@
+{
+  "slug": "ena_externe_question-contemporaine_2018",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Externe",
+    "matiere": "Question contemporaine",
+    "annee": 2018
+  },
+  "intitule": "L’État doit-il commémorer le passé ?",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/Archives%20ENA/Concours%20externe/Sujets%202018/concours_externe_2018_question_contemporaine.pdf",
+    "sujet_sha256": "0fbc59862bf7b7c1c4f97f1d561a303ddd52621c931d740b9cf3bc62a04d6a37",
+    "meilleure_copie": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/Archives%20ENA/Concours%20externe/Meilleures%20copies%202018/ce_2018_question_contemporaine.pdf",
+    "meilleure_copie_sha256": "7585655fb3fd8227ee1b5f6e90ea2ea0025afa96665bdc190ba76b058f89bfef",
+    "rapport": "https://svr225016.actimage.net/content/download/162264/2665152/version/2/file/Rapport%20de%20M.%20Jean-Francois%20Monteils%2C%20pr%C3%A9sident%20des%20jurys%20de%20concours%202018.pdf",
+    "rapport_sha256": "f24432d66fb1666a453b07d1aeec58231e8d4b3a9ebab1047b0309a00dfa431e",
+    "rapport_pages": "32–33 (pagination imprimée)"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation complète et du plan commenté à partir du sujet de cette session.",
+      "session": "ena_suite"
+    }
+  ]
+}
