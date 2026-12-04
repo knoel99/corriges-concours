@@ -2,15 +2,23 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Rédaction** · Claude Opus 4.8 High standard
+
+**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
+
+**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
+
+**Révision** · GPT-6.2 Astra Ultra ultrafast
+
 ## Présentation du sujet
 
 **Nature de l'épreuve.** Note de réflexion sur une question contemporaine d'ordre général, portant sur le rôle des pouvoirs publics et leur rapport à la société : 1ʳᵉ épreuve d'admissibilité du concours externe de la voie générale, session 2026, durée 5 heures, coefficient 2. Sujet : « La nature démocratique de l'État le rend-elle impuissant ? » Le sujet s'inscrit dans le thème « Puissance et impuissances publiques » (avec un second thème au programme, « l'apport de la science et des technologies aux politiques publiques ») et s'appuie sur une liste de références fournie par l'INSP, indicative et non limitative. Aucun document n'accompagne l'énoncé. Aucune limite de mots n'est fixée, mais la forme compte : le rapport du jury 2026 indique une « Moyenne de l’épreuve : 8,08 », épreuve donc sélective.
 
-**Enjeu.** Le sujet pose un lien de *causalité* (« le rend-elle ») entre deux termes qu'il faut définir sans les réduire : la « nature démocratique » de l'État (qui n'est ni un invariant ni une donnée univoque) et l'« impuissance » (qui n'est pas le simple contraire de la puissance). Le rapport 2026 en fait le critère numéro un : « Le premier critère de notation, et fortement discriminant dans la notation du jury, a été celui de la réponse au sujet. Dans de trop nombreuses copies, y compris pouvant obtenir des notes autour (et au-dessus) de la moyenne, le sujet est mal compris, ou traité seulement partiellement. »
+**Enjeu.** La question demande si les institutions démocratiques causent l’impuissance de l’État. Il faut distinguer une décision bloquée, un objectif hors de portée et une restriction volontaire du pouvoir.
 
 **Difficulté.** Le piège central est de confondre impuissance et auto-limitation, ou de lire l'« impuissance » comme une conséquence directe de la conjoncture française récente (dissolution et élections législatives de 2024). Autre écueil : rester enfermé dans le cas français et dans des références juridiques, alors que le rapport attend explicitement un décentrage international et des références pluridisciplinaires.
 
-**Gestion du temps.** Sur 5 heures : environ 45 minutes d'analyse du sujet et de plan au brouillon, 3 h 30 de rédaction, 30 à 45 minutes de relecture. Sur la longueur, le rapport 2026 rappelle que « les copies moyennes et bonnes font en général entre 2 et 3 copies doubles (8-12 pages), sans que cela ne soit un prérequis. Une copie d’environ dix pages est le plus souvent équilibrée, suffisamment détaillée, et demeure efficace dans le propos » : mieux vaut une copie dense et terminée, avec une vraie conclusion, qu'une copie longue et coupée.
+**Gestion du temps.** Sur cinq heures, réservez 45 minutes au brouillon, 3 h 45 à la rédaction et 30 minutes à la relecture. Le rapport donne des observations sur la longueur des copies, sans en faire une règle. Prévoyez une démonstration que vous pourrez achever.
 
 ## Analyse du sujet
 
@@ -28,7 +36,7 @@
 
 #### Solution
 
-L'**État** se définit classiquement, chez Max Weber (1919), comme la communauté humaine qui revendique « le monopole de la violence physique légitime » sur un territoire ; on peut aussi le lire par ses trois pouvoirs (exécutif, législatif, judiciaire) ou par ce qu'il prend en charge. Il ne faut pas l'assimiler à l'État-nation, ni voir dans l'État démocratique le terme d'une histoire finaliste : l'État providence n'est pas l'apanage des démocraties. La **nature démocratique** superpose une dimension *formelle* (souveraineté du peuple, suffrage, règle majoritaire) et une dimension *principielle*, dite libérale (État de droit, séparation des pouvoirs, libertés fondamentales, contre-pouvoirs) ; elle connaît différents degrés selon les pays et les époques. L'**impuissance** ne se réduit pas au contraire de la puissance entendue comme le triptyque « faire, faire faire, ne pas faire » : elle désigne un écart *subi* entre la volonté affichée et les effets produits, qu'il faut distinguer de l'**auto-limitation**, par laquelle le pouvoir se fixe volontairement des bornes. Le sujet interroge donc la causalité : les principes démocratiques *produisent-ils* cet écart, ou le révèlent-ils ? Le rapport 2026 précise les attendus : « ne pas assimiler État-nation et État démocratique », ne pas adopter de vision finaliste, et constaté que « un décentrage du seul cas français était un des attendus du sujet, les candidats se concentrant trop souvent uniquement sur la France ».
+L'**État** se définit classiquement, chez Max Weber (1919), comme la communauté humaine qui revendique « le monopole de la violence physique légitime » sur un territoire ; on peut aussi le lire par ses trois pouvoirs (exécutif, législatif, judiciaire) ou par ce qu'il prend en charge. Il ne faut pas l'assimiler à l'État-nation, ni voir dans l'État démocratique le terme d'une histoire finaliste : l'État providence n'est pas l'apanage des démocraties. La **nature démocratique** superpose une dimension *formelle* (souveraineté du peuple, suffrage, règle majoritaire) et une dimension *principielle*, dite libérale (État de droit, séparation des pouvoirs, libertés fondamentales, contre-pouvoirs) ; elle connaît différents degrés selon les pays et les époques. L'**impuissance** ne se réduit pas au contraire de la puissance entendue à travers quatre capacités distinguées par Serge Sur, agir soi-même, obtenir l’action d’autrui, l’empêcher ou refuser d’agir : elle désigne un écart *subi* entre la volonté affichée et les effets produits, qu'il faut distinguer de l'**auto-limitation**, par laquelle le pouvoir se fixe volontairement des bornes. Le sujet interroge donc la causalité : les principes démocratiques *produisent-ils* cet écart, ou le révèlent-ils ? Le rapport 2026 précise les attendus : « ne pas assimiler État-nation et État démocratique », ne pas adopter de vision finaliste, et constaté que « un décentrage du seul cas français était un des attendus du sujet, les candidats se concentrant trop souvent uniquement sur la France ».
 
 ## Problématique
 
@@ -44,7 +52,7 @@ L'**État** se définit classiquement, chez Max Weber (1919), comme la communaut
 
 ## Plan détaillé
 
-Le plan retenu est **ternaire et évolutif** : apparence (la démocratie briderait l'État), retournement (contrainte confondue avec faiblesse ; la puissance démocratique est d'autre nature), déplacement (le vrai problème est la capacité, pas la nature). Ce plan montre une pensée qui se construit, ce que le rapport valorise : « valoriser lorsque les titres étaient problématisés, les plans seulement descriptifs ne permettant pas de retranscrire l’évolution de la réflexion du candidat ». Il évite le plan binaire « noir puis blanc sans nuance » sanctionné par le jury (« les plans où la première partie dit noir et la suivante blanc sans nuance aucune ont conduit à retirer des points ») et la chronologie historique, peu pertinente ici.
+Le plan développe trois mouvements. Il examine d’abord les contraintes liées aux institutions démocratiques, puis les capacités d’action qu’elles rendent possibles. La dernière partie distingue les effets de ces institutions des difficultés propres à l’administration ou à l’environnement international.
 
 ### Partie I — En apparence, la nature démocratique condamne l'État à l'impuissance : la contrainte comme rançon de la liberté
 
@@ -67,14 +75,14 @@ Le plan retenu est **ternaire et évolutif** : apparence (la démocratie bridera
 
 #### Solution
 
-- **II.1 — Le mythe de l'efficacité autoritaire** : la gestion chinoise du « zéro-Covid » (maintien au-delà du raisonnable jusqu'au revirement de fin 2022) contre Taïwan et la Corée du Sud ; la thèse de Sen confirmée — la reddition de comptes est un instrument de capacité ; Arendt, pouvoir et violence (essai « De la violence », 1972).
+- **II.1 — Le mythe de l'efficacité autoritaire** : la gestion chinoise du « zéro-Covid » (maintien au-delà du raisonnable jusqu'au revirement de fin 2022) contre Taïwan et la Corée du Sud ; rapprochement avec Sen : rendre compte publiquement d’une alerte peut accélérer une réponse ; Arendt, pouvoir et violence (essai « De la violence », 1972).
 - **II.2 — Une puissance d'autre nature, et des causes extérieures** : légitimité « légale-rationnelle » (Weber) et *soft power* (Nye, *Bound to Lead*, 1990) ; l'auto-limitation comme modalité de la puissance ; le trilemme de Rodrik (*The Globalization Paradox*, 2011) et l'interdépendance mondiale comme vraies causes ; l'Union européenne comme mutualisation restauratrice de capacité.
 - *Transition* : le sentiment d'impuissance est pourtant réel — il faut déplacer la question du principe vers la capacité.
 
 ### Partie III — L'enjeu est la capacité démocratique : restaurer le pouvoir d'agir sans trahir la promesse démocratique
 
 > [!INDICATION]
-> Quel diagnostic explique le *sentiment* d'impuissance aujourd'hui (écart entre attentes démocratiques et capacités réelles) ? Le rapport valorise les copies qui abordent « la dichotomie entre volonté/attentes démocratiques et capacité réelle à faire du régime politique, crise de la démocratie et démocratie en temps de crise ».
+> Prenez une politique à laquelle les citoyens sont favorables. Quels obstacles matériels, budgétaires ou internationaux pourraient empêcher sa réussite, même en présence d’un accord politique ?
 
 > [!INDICATION]
 > Proposez deux ou trois leviers argumentés, ancrés dans ce diagnostic, réalistes et opérationnels — et non le catalogue standardisé de réformes que le jury dénonce.
@@ -89,9 +97,9 @@ Le plan retenu est **ternaire et évolutif** : apparence (la démocratie bridera
 
 | Référence ou exemple | Ce qu'il apporte | Où il sert |
 |---|---|---|
-| Amartya Sen, *Un nouveau modèle économique* (2000), trad. de *Development as Freedom* (1999) | aucune famine dans une démocratie avec élections libres et presse libre : la reddition de comptes est une capacité | amorce (introduction), II.1 |
+| Amartya Sen, *Un nouveau modèle économique* (2000), trad. de *Development as Freedom* (1999) | prévention des grandes famines dans les démocraties effectives étudiées par Sen : la reddition de comptes est une capacité | amorce (introduction), II.1 |
 | Max Weber, conférence de 1919 | « monopole de la violence physique légitime » ; légitimité « légale-rationnelle » | définition de l'État (intro), II.2 |
-| Serge Sur | triptyque « faire, faire faire, ne pas faire » à dépasser | définition de l'impuissance (intro) |
+| Serge Sur | quatre capacités, agir, faire agir, empêcher autrui d’agir et refuser soi-même d’agir | définition de l'impuissance (intro) |
 | Tocqueville, *De la démocratie en Amérique*, tome II (1840) | « les ambitieux des démocraties se préoccupent moins que tous les autres des intérêts et des jugements de l'avenir : le moment actuel les occupe seul et les absorbe » | I.1 (myopie électorale) |
 | Montesquieu, *De l'esprit des lois* (1748) | « il faut que le pouvoir arrête le pouvoir » | I.2 (État de droit comme frein) |
 | Pierre Rosanvallon, *La Contre-démocratie* (2006) ; *Le Bon Gouvernement* (2015) | surveillance et défiance ; crise de la lisibilité et de l'efficacité du gouvernement | I.1, III.1 |
@@ -109,38 +117,42 @@ Le plan retenu est **ternaire et évolutif** : apparence (la démocratie bridera
 
 #### Solution
 
-*Introduction.* Dans *Un nouveau modèle économique* (2000), traduction française de *Development as Freedom* (1999), l'économiste Amartya Sen établit un fait que l'histoire n'a jamais démenti : aucune famine de grande ampleur ne s'est jamais produite dans une démocratie dotée d'élections libres et d'une presse indépendante. L'observation dérange le lieu commun selon lequel la démocratie se condamnerait à l'inaction. Encore faut-il circonscrire les termes : l'État, chez Weber (1919), revendique « le monopole de la violence physique légitime » ; sa nature démocratique superpose une dimension formelle (souveraineté du peuple, suffrage, majorité) et une dimension principielle ou libérale (État de droit, libertés fondamentales, contre-pouvoirs), sans se confondre avec l'État-nation. L'impuissance, enfin, n'est pas le contraire de la puissance au sens du triptyque « faire, faire faire, ne pas faire » : c'est un écart subi entre volonté et effets, distinct de l'auto-limitation volontaire. D'où la question : dans quelle mesure la nature démocratique de l'État est-elle la cause de son impuissance, ou n'en est-elle pas plutôt le révélateur d'une puissance distincte, dont la crise actuelle tient moins à ses principes qu'à l'affaiblissement de ses capacités ? On montrera que la nature démocratique paraît d'abord vouer l'État à une impuissance congénitale (première partie), avant d'établir que cette apparence confond l'auto-limitation avec la faiblesse (deuxième partie) ; l'enjeu véritable est alors de restaurer la capacité de l'État démocratique à tenir ses promesses, sans trahir la promesse démocratique (troisième partie).
+*Introduction.* Dans *Un nouveau modèle économique* (2000), traduction française de *Development as Freedom* (1999), l'économiste Amartya Sen soutient, à partir de cas historiques, qu’une démocratie effective, dotée d’élections libres et d’une presse indépendante, dispose de fortes incitations à prévenir les famines de grande ampleur. L'observation dérange le lieu commun selon lequel la démocratie se condamnerait à l'inaction. Encore faut-il circonscrire les termes : l'État, chez Weber (1919), revendique « le monopole de la violence physique légitime » ; sa nature démocratique superpose une dimension formelle (souveraineté du peuple, suffrage, majorité) et une dimension principielle ou libérale (État de droit, libertés fondamentales, contre-pouvoirs), sans se confondre avec l'État-nation. L'impuissance, enfin, n'est pas le contraire de la puissance au sens des quatre dimensions distinguées par Serge Sur : c'est un écart subi entre volonté et effets, distinct de l'auto-limitation volontaire. D'où la question : dans quelle mesure la nature démocratique de l'État est-elle la cause de son impuissance, ou n'en est-elle pas plutôt le révélateur d'une puissance distincte, dont la crise actuelle tient moins à ses principes qu'à l'affaiblissement de ses capacités ? On montrera que la nature démocratique paraît d'abord vouer l'État à une impuissance congénitale (première partie), avant d'établir que cette apparence confond l'auto-limitation avec la faiblesse (deuxième partie) ; l'enjeu véritable est alors de restaurer la capacité de l'État démocratique à tenir ses promesses, sans trahir la promesse démocratique (troisième partie).
 
 *Conclusion.* La nature démocratique de l'État ne le rend pas impuissant. Les contraintes qu'elle lui impose relèvent d'une auto-limitation volontaire qu'il serait erroné de confondre avec la faiblesse : la légitimité qui en résulte rend l'action plus durable, là où la célérité autoritaire n'offre qu'une puissance fragile et coûteuse. L'impuissance que l'on impute à la démocratie procède le plus souvent de causes qui lui sont extérieures — interdépendance mondiale, affaiblissement des capacités administratives, complexité des défis globaux. Le véritable enjeu n'est donc pas de choisir entre démocratie et puissance, mais de restaurer la capacité d'action de l'État démocratique par ses propres moyens : la compétence, l'évaluation, la souveraineté partagée. Reste une interrogation : si la puissance démocratique repose sur le consentement, elle dépend de la confiance que les citoyens accordent à leurs institutions — sans laquelle la plus légitime des puissances demeure lettre morte.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> Traiter le sujet partiellement : oublier le lien causal (« rend-elle »), définir l'impuissance comme le « contraire de la puissance », ou assimiler État démocratique et État-nation. Le rapport 2026 en fait son premier critère, « fortement discriminant », et constate que « Dans de trop nombreuses copies, y compris pouvant obtenir des notes autour (et au-dessus) de la moyenne, le sujet est mal compris, ou traité seulement partiellement. »
+> Le verbe « rend » exige un lien de causalité. Définir séparément la démocratie et l’impuissance laisse ce lien à démontrer.
 
 > [!PIEGE]
-> Le plan binaire « noir puis blanc » ou la chronologie historique : « les plans où la première partie dit noir et la suivante blanc sans nuance aucune ont conduit à retirer des points ». Le plan doit refléter l'évolution de la pensée : « la structuration du propos doit avant tout refléter l’évolution de la pensée du candidat, de manière cohérente, en donnant à voir une évolution de sa réflexion. »
+> Un plan opposant mécaniquement une démocratie toujours lente à un autoritarisme toujours efficace résiste mal aux contre-exemples.
 
 > [!PIEGE]
-> La lecture conjoncturelle : « l’impuissance – réelle ou présentée comme telle – de l’Etat démocratique a souvent été présenté comme une conséquence directe de l’absence de majorité évidente à l’Assemblée nationale française suite à la dissolution suivie par les élections législatives de 2024 » — les candidats ayant soutenu cette thèse semblaient méconnaître l'histoire de la démocratie et la politique comparée.
+> La dissolution française de 2024 est un épisode situé. Testez votre explication sur un autre système électoral, puis dans une période où le gouvernement français disposait d’une majorité.
 
 > [!PIEGE]
-> Le catalogue de propositions standardisées et les arguments d'autorité : les copies doivent « éviter de proposer des réformes ou politiques publiques existant déjà, ou se cacher derrière des arguments d’autorité afin de ne pas avoir à argumenter telle ou telle proposition ».
+> Une mesure institutionnelle doit être reliée à l’obstacle qu’elle lèverait. Par exemple, simplifier une procédure ne corrige guère une pénurie de personnel qualifié.
 
 > [!JURY]
-> Sur la réponse au sujet et l'introduction : « Les meilleures copies se caractérisent par leur réponse au sujet, leur capacité à argumenter de manière claire, structurée et précise, et par l’exhaustivité de la réflexion. L’introduction analyse les termes du sujet, s’appuie sur cette analyse pour amorcer la réflexion, et présente de manière problématisée les enjeux posés. » Le jury valorise aussi « les copies dont l’accroche répondait ou faisait écho au sujet ».
+> Le jury de l’externe 2026 accorde une grande importance à une introduction qui délimite les termes, puis fait apparaître la relation à expliquer.
 
 > [!JURY]
-> Sur le décentrage et la pluridisciplinarité : « un décentrage du seul cas français était un des attendus du sujet, les candidats se concentrant trop souvent uniquement sur la France » ; les copies étaient « très juridiques et […] plutôt dépourvues de références issues des autres champs des sciences sociales », et « un nombre extrêmement rare de copies était capable de mobiliser des références économiques ». Les références du second thème ne suffisent pas : « des références liées à l’autre thème (l’apport de la science et des technologies aux politiques publiques) émaillent un certain nombre de copies, et ne peuvent constituer le seul réservoir de références alternatives pour les candidats. »
+> Les correcteurs valorisent la comparaison entre régimes et la confrontation de références historiques, politiques et administratives.
 
 > [!JURY]
-> Sur les propositions : « Les propositions argumentées, reposant sur un état des lieux clair et amené en amont de la copie, réalistes et opérationnelles ont été mises en valeur », mais elles sont « trop standardisées, avec un quatuor visant à mettre en place des conventions citoyennes ou assemblée du temps long/ développer des cahiers tricolores/instaurer lois de finances pluriannuelles contraignantes et renforcer le recours au référendum ».
+> Les propositions ont davantage de portée lorsqu’elles découlent du diagnostic et évaluent leurs propres limites.
 
 > [!JURY]
-> Sur la forme : « Les meilleures copies se caractérisent par un style clair, neutre et une rédaction précise » ; il faut « éviter d’adopter un style parfois trop littéraire, nourri d’adjectifs fleuris et souvent normatifs ». La copie doit « prendre strictement la forme d’un document présenté par un cadre supérieur de la fonction publique à un supérieur dans le cadre d’une commande ». Erreurs factuelles sanctionnées : « Francis Fukuyama n’étant pas un chercheur japonais mais américain » ; et « savoir orthographier Hannah Arendt, Alfred Dreyfus ou encore Xi Jinping pour un candidat à l’INSP est une connaissance de base ».
+> Le rapport recommande une langue claire et des exemples correctement identifiés. En relisant, vérifiez que le rôle attribué à chaque auteur et à chaque institution est exact.
 
 ## Bilan
 
 - **Méthode à retenir** : verrouiller le lien causal du sujet et définir *tous* les termes dès l'introduction (État, nature démocratique formelle/principielle, impuissance distincte de l'auto-limitation) ; plan ternaire évolutif (apparence → retournement → déplacement) avec des titres problématisés ; décentrage international obligatoire ; références pluridisciplinaires (économie, sociologie politique, pas seulement droit), exactes sur les noms, titres et dates ; deux ou trois propositions ancrées dans le diagnostic, réalistes, hors du quatuor standardisé ; style administratif neutre, copie équilibrée d'environ dix pages avec une vraie conclusion.
 - **Notions à revoir** : puissance et impuissance (Serge Sur, Weber) ; auto-limitation vs contrainte subie ; démocratie formelle et démocratie libérale ; légitimité et *soft power* (Nye) ; *vetocracy* et *state capacity* (Fukuyama) ; trilemme de la mondialisation (Rodrik) ; contre-démocratie et crise de l'efficacité du gouvernement (Rosanvallon) ; liste des références du thème « Puissance et impuissances publiques » publiée par l'INSP.
 - **Sujets voisins** : toute question contemporaine de l'INSP sur le rôle des pouvoirs publics (ex. « L'État peut-il toujours être l'acteur central de la puissance publique ? », concours interne 2026) se traite par la même méthode : analyse causale des termes, plan évolutif, comparatisme, propositions opérationnelles.
+
+## Documents de la session
+
+[Sujet](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-2026/voie-generale/voie_generale_concours_externe_2026_question_contemporaine.pdf) · [Rapport des jurys, p. 15–20](https://www.insp.gouv.fr/files/files/actualites/2026-10/Rapport%20du%20jury/rapport_president_des_jurys_de_concours_insp_2026.pdf#page=15)
