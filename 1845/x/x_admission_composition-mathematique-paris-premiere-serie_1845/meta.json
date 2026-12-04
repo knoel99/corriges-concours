@@ -37,7 +37,7 @@
       "session": "suite_x_ens"
     },
     {
-      "phase": "relecture_corrige",
+      "phase": "validation",
       "fournisseur": "codex",
       "modele": "gpt-6.2-astra",
       "famille_modele": "GPT-6",
