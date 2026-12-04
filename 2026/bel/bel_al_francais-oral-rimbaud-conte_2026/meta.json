@@ -1,0 +1,48 @@
+{
+  "slug": "bel_al_francais-oral-rimbaud-conte_2026",
+  "epreuve": {
+    "concours": "BEL",
+    "filiere": "AL",
+    "matiere": "Français — oral, Rimbaud, Conte",
+    "annee": 2026,
+    "modalite": "oral"
+  },
+  "intitule": "Arthur Rimbaud, « Conte » (Illuminations)",
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/sites/default/files/sujet_francais_tronc_commun_oraux_al.pdf",
+    "sujet_sha256": "5476c96f9da89baf6e4ac9dde12d5acb9ccec26c712a5141443765db1e3330f4",
+    "rapport": "https://www.ens.psl.eu/sites/default/files/2026_al_rapport_oral_francais_tc.pdf",
+    "rapport_sha256": "642de42061edc4e7e20e11ce7e6f0453cc81ce94ab9e584322ef3d86cf5014f2",
+    "sujet_provenance": "Premier des onze choix de texte cités par le relevé A/L, 18 juin 2026. Poème entier dans l’édition Poésie/Gallimard, p. 211–212. La paire traite intégralement ce choix individuel.",
+    "releve_collectif": "bel_al_francais-oral-tronc-commun-18-juin_2026",
+    "references": [
+      "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Illuminations/Conte",
+      "https://catalogue.bnf.fr/ark:/12148/cb119371980.public"
+    ]
+  },
+  "figures": [],
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la solution et de l’accompagnement guidé à partir du sujet vérifié.",
+      "session": "ulm_saclay"
+    }
+  ]
+}
