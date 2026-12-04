@@ -2,7 +2,7 @@
 
 **Rédaction** · GPT-6.2 Astra Ultra ultrafast
 
-**Révision** · GPT-6.2 Astra Ultra ultrafast
+**Révision (tour 1)** · GPT-6.2 Astra Ultra ultrafast
 
 *Corrigé rédigé par IA, non officiel.*
 

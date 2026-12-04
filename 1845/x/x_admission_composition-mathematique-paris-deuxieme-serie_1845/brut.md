@@ -2,6 +2,8 @@
 
 **Rédaction** · GPT-6.2 Astra Ultra ultrafast
 
+**Révision (tour 1)** · GPT-6.2 Astra Ultra ultrafast
+
 *Corrigé rédigé par IA, non officiel.*
 
 ## Lieu du point $M$
@@ -17,7 +19,7 @@ L'extrémité commune en limite $t=t_0$ est $A$, exclu car l'angle y serait ind�
 
 On peut aussi tracer le lieu par les cubiques
 $$2|y|(x-a)(y-b)=x\big((x-a)^2-y^2\big),\qquad x>a,\quad y\ne0.$$
-À chaque choix de signe de $y$ correspond un arc. Si une donnée est prise au sommet $O$, la définition par les demi-droites reste applicable en conservant $M\ne A,B$ et en reprenant les cas verticaux séparément.
+À chaque choix de signe de $y$ correspond un arc. Si $b=0$ et $a>0$, les mêmes deux arcs subsistent avec $t_0=1$. Si $a=0$ et $b>0$, la formule donne seulement l'arc supérieur, pour $t>1/\sqrt3$. S'y ajoutent les points $x=0$, $y<b$, $y\ne0$. L'angle en $A=O$ vaut alors $\pi/2$ et la demi-droite $BM$ est opposée à $BY$. Enfin, si $A=B=O$, une demi-droite de direction $\varphi$ doit vérifier $\angle MOY=2\angle MOX$. Dans l'intervalle $[-\pi/2,\pi/2]$, cette égalité donne $\varphi=\pi/6$ ou $\varphi=-\pi/2$. L'origine est exclue dans les deux cas.
 
 ## Construction des tables et théorie des logarithmes
 

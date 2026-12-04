@@ -2,6 +2,8 @@
 
 **Rédaction** · GPT-6.2 Astra Ultra ultrafast
 
+**Révision (tour 1)** · GPT-6.2 Astra Ultra ultrafast
+
 *Corrigé rédigé par IA, non officiel.*
 
 ## Présentation du sujet
@@ -41,7 +43,7 @@ Pour une droite quelconque et des distances toutes positives, l'assertion imprim
 
 On appelle homogène une relation dont les termes que l'on additionne ont même dimension et dont les deux membres ont même dimension. Si l'unité de longueur est changée, les nombres qui mesurent deux longueurs sont multipliés par un même facteur, ceux qui mesurent les aires par son carré et ceux qui mesurent les volumes par son cube. Une loi géométrique doit rester vraie sous ce changement. Ainsi, dans la relation $c^2=a^2+b^2$ pour un triangle rectangle, les trois termes sont des aires au sens dimensionnel. Dans l'égalité $S=\tfrac12 ab\sin\gamma$, le sinus et le coefficient sont sans dimension. Pour des figures semblables dilatées dans le rapport $\lambda$, les longueurs, aires et volumes sont dans les rapports $\lambda,\lambda^2,\lambda^3$.
 
-En physique, on choisit des grandeurs fondamentales indépendantes. En mécanique, longueur $L$, masse $M$ et temps $T$ suffisent aux dimensions usuelles. Une vitesse a pour dimension $LT^{-1}$, une accélération $LT^{-2}$, une force $MLT^{-2}$ et un travail $ML^2T^{-2}$. La relation $x=x_0+v_0t+\tfrac12at^2$ additionne trois longueurs. La relation $W=Fd$ pour force constante colinéaire au déplacement donne bien un travail. Dans une expression telle que $\sin(\omega t)$, $\omega t$ est sans dimension. Pour prendre le logarithme d'une longueur, on doit d'abord former un rapport à une longueur de référence.
+En physique, on choisit des grandeurs fondamentales indépendantes. En mécanique, longueur $L$, masse $M$ et temps $T$ suffisent aux dimensions usuelles. Une vitesse a pour dimension $LT^{-1}$, une accélération $LT^{-2}$, une force $MLT^{-2}$ et un travail $ML^2T^{-2}$. La relation $x=x_0+v_0t+\tfrac12at^2$ additionne trois longueurs. Le travail $W=\mathbf F\cdot\mathbf d=Fd\cos\theta$ d’une force constante pendant un déplacement $\mathbf d$ a bien ces dimensions. Son signe dépend de l’angle $\theta$ entre les deux vecteurs. Dans une expression telle que $\sin(\omega t)$, $\omega t$ est sans dimension. Pour prendre le logarithme d'une longueur, on doit d'abord former un rapport à une longueur de référence.
 
 L'homogénéité peut déterminer des exposants. Si, pour de petites oscillations et une amplitude fixée, la période d'un pendule simple dépend seulement de sa longueur $\ell$ et de l'accélération $g$ sous la forme $C\ell^\alpha g^\beta$, l'égalité des dimensions impose $\alpha+\beta=0$ et $-2\beta=1$. Il vient $T=C\sqrt{\ell/g}$. Elle ne détermine ni la constante sans dimension $C$ ni l'influence d'une autre grandeur sans dimension telle que l'amplitude. **L'homogénéité est un contrôle nécessaire, et non une démonstration de la loi physique.**
 

@@ -2,6 +2,8 @@
 
 **Rédaction** · GPT-6.2 Astra Ultra ultrafast
 
+**Révision (tour 1)** · GPT-6.2 Astra Ultra ultrafast
+
 *Corrigé rédigé par IA, non officiel.*
 
 ## Présentation du sujet
@@ -23,7 +25,7 @@ $$\frac{\lambda a}{x}+\frac{\mu b}{y}=1,\qquad
 \boxed{(x-\lambda a)(y-\mu b)=\lambda\mu ab.}$$
 Si $ab\ne0$, c'est une hyperbole de centre $(\lambda a,\mu b)$ dont les asymptotes $x=\lambda a$ et $y=\mu b$ sont parallèles aux côtés de l'angle. La réciproque se vérifie pour tout point de cette hyperbole d'abscisse et d'ordonnée non nulles. Il suffit de poser $p=x/\lambda$ et $q=y/\mu$. Si les côtés sont les demi-droites et non leurs supports entiers, on retient exclusivement les points $x>0$, $y>0$. Le point $O$, introduit par l'écriture polynomiale, correspondrait à des intercepts confondus et ne fournit pas de sécante admissible.
 
-Si $a=0$ et $b\ne0$, toute sécante non confondue avec un axe coupe $OY$ en $A$. Le lieu se réduit à $y=\mu b$ avec $x\ne0$, sous les mêmes restrictions de demi-droites. Si $b=0$ et $a\ne0$, il se réduit à $x=\lambda a$, $y\ne0$. Si $A=O$, aucune sécante non confondue avec un côté ne donne deux intercepts distincts. Pour un partage extérieur avec longueurs dirigées, la même équation s'obtient avec $\lambda+\mu=1$ et des coefficients de signes contraires, sous réserve que le partage soit défini.
+Si $a=0$ et $b\ne0$, toute sécante non confondue avec un axe coupe $OY$ en $A$. Le lieu se réduit à $y=\mu b$ avec $x\ne0$, sous les mêmes restrictions de demi-droites. Si $b=0$ et $a\ne0$, il se réduit à $x=\lambda a$, $y\ne0$. Si $A=O$, aucune sécante non confondue avec un côté ne donne deux intercepts distincts. Si l'on autorise $M$ sur toute la sécante avec le rapport de longueurs ordinaires $BM/MC=m/n$, il existe aussi un partage extérieur lorsque $m\ne n$. Il donne une seconde équation de même forme, avec $\lambda=n/(n-m)$ et $\mu=-m/(n-m)$. Pour des côtés pris comme demi-droites, conserver alors $x/\lambda>0$ et $y/\mu>0$, qui sont les conditions sur les intercepts. Pour $m=n$, seul le milieu donne un partage fini.
 
 > [!PIEGE]
 > En axes obliques, les deux asymptotes ne sont généralement pas perpendiculaires. La forme produit égal à une constante ne suffit donc pas à qualifier l'hyperbole d'équilatère.
