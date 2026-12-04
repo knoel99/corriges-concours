@@ -1,0 +1,38 @@
+{
+  "slug": "x_admission_composition-mathematique_1858",
+  "epreuve": {
+    "concours": "X",
+    "filiere": "Admission",
+    "matiere": "Composition mathématique",
+    "annee": 1858
+  },
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://www.numdam.org/item/NAM_1858_1_17__349_1.pdf",
+    "rapport_jury": "",
+    "sha256_sujet": "b17fe5d156d163fbb1ced5be238cbbad3c0ebca98aac6a49365c6f9d2411a8ec",
+    "page_source": "https://www.numdam.org/item/NAM_1858_1_17__349_1/",
+    "sujet_provenance": "Relevé contemporain dans les Nouvelles annales de mathématiques, 1re série, tome 17 (1858), p. 349. Numérisation Numdam. La composition mathématique est distincte du calcul trigonométrique et de l’épure."
+  },
+  "figures": [
+    {
+      "fichier": "figures/coupes-des-quadriques.svg",
+      "question": "Composition mathématique",
+      "legende": "Coupes méridiennes des trois quadriques dans les coordonnées normalisées."
+    }
+  ],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Lecture visuelle de l’équation originale à la page 349. Réduction de la forme quadratique, classification de tous les paramètres et dessin original des trois coupes méridiennes normalisées.",
+      "fournisseur": "codex",
+      "session": "x_anciens"
+    }
+  ]
+}
