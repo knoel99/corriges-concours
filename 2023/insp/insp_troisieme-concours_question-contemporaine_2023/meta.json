@@ -1,0 +1,54 @@
+{
+  "slug": "insp_troisieme-concours_question-contemporaine_2023",
+  "epreuve": {
+    "concours": "INSP",
+    "filiere": "Troisième concours",
+    "matiere": "Question contemporaine",
+    "annee": 2023
+  },
+  "intitule": "L’action publique et l’acceptabilité sociale.",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/sujet-troisieme-concours-2023-question-contemporaine.pdf",
+    "sujet_sha256": "5d54598d87aece1072415d4e009c402c362cb6c5fdd0e0887718af7b798cbfae",
+    "sujet_pages": "1–11",
+    "rapport": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_mme_hayet_zeggar_presidente_des_jurys_de_concours_2023.pdf",
+    "rapport_sha256": "60f1366286583017eb2ec9cc5c12074ce04aed2fa600f8628ea5eaee96727a38",
+    "rapport_pages": "32–33 (pagination PDF)",
+    "documents_du_dossier": [
+      "Benoit Grimonprez, « Méga-bassines : les projets sont-ils juridiquement légitimes ? », 1er avril 2023.",
+      "Charlène Kermagoret et Katia Frangoudes, « La croissance bleue à l’épreuve des contestations citoyennes : analyse des processus de démocratie participative à partir de quatre cas d’étude bretons (France) », 2021.",
+      "Hélène Balazard, « Des préoccupations quotidiennes à l’intérêt général », 2018.",
+      "Chantal Jouanno, propos recueillis par Rémi Barroux, « Chantal Jouanno: “La défiance est le problème principal de toutes les politiques publiques” », 20 mars 2023."
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "high",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction du brut et du guidé à partir de la garde, de toutes les pages du sujet officiel et du rapport de la voie."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Contrôle des quatre pièces, de leurs auteurs, de la distinction entre acceptabilité et légitimité et du rattachement à la voie dans le rapport 2023. Révision de la présentation du guidé pour la session concernée.",
+      "session": "ena_insp_generation"
+    }
+  ]
+}
