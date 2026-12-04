@@ -1,0 +1,35 @@
+{
+  "slug": "ens-rennes_d1_composition-dordre-economique_2010",
+  "epreuve": {
+    "concours": "ENS Rennes",
+    "filiere": "D1",
+    "matiere": "Composition d’ordre économique",
+    "annee": 2010
+  },
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://www.ens-rennes.fr/medias/fichier/se1a-10d1-dissertation_1421752506344-pdf",
+    "sha256_sujet": "97611356ffcf84aeb8c659fdf4f4501bcf9fd495a9f64ea127edaf053854329f",
+    "rapport_jury": "https://www.ens-rennes.fr/medias/fichier/ro_10d1economie_1283500378806.pdf#page=1",
+    "lecture_rapport": "Document institutionnel consulté via index web. L’ancienne adresse répond HTTP 410 au téléchargement direct du 4 décembre 2026.",
+    "rapport_empreinte_archivee": {
+      "sha256": "2f3c75c6890a5ee92d26a17049c9b2574313fbfee594a73b11d0202e64f3ec90",
+      "provenance": "Métadonnée conservée dans la branche origin/campagne/x-ens-astra-ultra du dépôt canonique. Les octets de ce PDF n’ont pas pu être téléchargés pour une nouvelle mesure."
+    }
+  },
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "agent": "lyon_rennes",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la dissertation complète à partir du sujet officiel de quatre heures. Indications progressives et vérification de la cohérence historique des exemples. Prise en compte du rapport écrit de la même session."
+    }
+  ]
+}
