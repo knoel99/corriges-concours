@@ -1,0 +1,44 @@
+{
+  "slug": "x_admission_composition-francaise-paris_1856",
+  "epreuve": {
+    "concours": "X",
+    "filiere": "Admission",
+    "matiere": "Composition française (Paris)",
+    "annee": 1856,
+    "modalite": "écrit"
+  },
+  "intitule": "Composition française (Paris)",
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.numdam.org/item/NAM_1857_1_16__112_0.pdf#page=3",
+    "sujet_sha256": "e6690617724f4c42dd70be9a967a8983f05872c44341cbbbb1a7adf462d1f978",
+    "sujet_provenance": "Publication contemporaine dans les Nouvelles annales de mathématiques, fac-similé Numdam. p. 113, PDF p. 3. Rubrique « Composition française ».",
+    "references": [
+      "https://www.numdam.org/item/NAM_1857_1_16__112_0/",
+      "https://www.orleans-metropole.fr/fileadmin/orleans/MEDIA/document/culture/musees/offre_pedagogique/2022/mja/dossier/vdh_jeannedarc.pdf"
+    ]
+  },
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions à partir du fac-similé identifié et contrôlé.",
+      "session": "suite_x_ens"
+    }
+  ]
+}
