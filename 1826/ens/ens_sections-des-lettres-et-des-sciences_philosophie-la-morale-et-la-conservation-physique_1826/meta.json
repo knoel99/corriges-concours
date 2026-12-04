@@ -1,0 +1,45 @@
+{
+  "slug": "ens_sections-des-lettres-et-des-sciences_philosophie-la-morale-et-la-conservation-physique_1826",
+  "epreuve": {
+    "concours": "ENS",
+    "filiere": "Sections des lettres et des sciences",
+    "matiere": "Philosophie — la morale et la conservation physique",
+    "annee": 1826,
+    "modalite": "écrit"
+  },
+  "intitule": "La morale et la conservation physique",
+  "questions": 0,
+  "gabarit": "dissertation",
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "ultra",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://ife.ens-lyon.fr/publications/edition-electronique/histoire-education/INRP_RH046_5.pdf#page=5",
+    "sujet_sha256": "0cf8b4934931cae55d65c5c51cab47a84679afa507d5ba4146a3a90467f48ebc",
+    "sujet_provenance": "Intitulé relevé p. 139 dans l’étude de Pierre Albertini, Histoire de l’éducation, n° 46, mai 1990. Changement local signalé à Nancy, p. 140.",
+    "references": [
+      "https://spinozaetnous.org/ethiq/ethiq4.htm"
+    ]
+  },
+  "figures": [],
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la solution et de l’accompagnement guidé à partir du sujet vérifié.",
+      "session": "ulm_saclay"
+    }
+  ]
+}
