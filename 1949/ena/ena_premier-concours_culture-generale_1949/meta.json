@@ -1,0 +1,39 @@
+{
+  "slug": "ena_premier-concours_culture-generale_1949",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Premier concours",
+    "matiere": "Culture générale",
+    "annee": 1949
+  },
+  "intitule": "Que révèle la comparaison des lendemains des deux guerres mondiales ?",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.pressesdesciencespo.fr/resources/titles/27246100260440/extras/AnnexesenLigne_Oger.pdf",
+    "sujet_sha256": "46d4a2da9648e4db7e13d82e6518186e0812550c7eaae34397631675adbc2481",
+    "sujet_pages": "5",
+    "sujet_provenance": "Transcription dans l’annexe 2 de Claire Oger, Le Façonnage des élites de la République, Presses de Sciences Po, 2008. Ligne de la session sur la page 5 du PDF.",
+    "rapport": null,
+    "references": [
+      "https://www.un.org/fr/about-us/un-charter/full-text",
+      "https://www.oecd.org/en/about/history/the-organisation-for-european-economic-co-operation-oeec.html"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "xhigh",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de la composition et du guide à partir de la transcription de la session. Choix d’exemples antérieurs au 1er janvier 1949."
+    }
+  ],
+  "intitule_reformule": true
+}
