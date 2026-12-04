@@ -1,0 +1,46 @@
+{
+  "slug": "insp_troisieme-concours_question-contemporaine_2022",
+  "epreuve": {
+    "concours": "INSP",
+    "filiere": "Troisième concours",
+    "matiere": "Question contemporaine",
+    "annee": 2022
+  },
+  "intitule": "Le rôle des pouvoirs publics dans la défense de l’égalité et de la liberté, de l’avènement du numérique aux mondes virtuels.",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/sujet-troisieme-concours-2022-question-contemporaine.pdf",
+    "sujet_sha256": "12ab92069584c2abbd2b890079c6369b274724f1b12e305eab6be92cd6767faa",
+    "sujet_pages": "1–11",
+    "rapport": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_m_alain_beretz_president_des_jurys_de_concours_de_2022_0.pdf",
+    "rapport_sha256": "b3665d7d22f9881bdad606dc9d0fdeb47f21c4a70c5f5e2a0712523ddfa005b6",
+    "rapport_pages": "36–37 (pagination PDF)",
+    "documents_du_dossier": [
+      "1. Rémi Durand-Gasselin, Liberté, égalité, connectivité !, Les Échos, 20 juillet 2021, extraits.",
+      "2. La dématérialisation des services. Quentin Halbout, Démarches administratives dématérialisées : comment combattre l’illectronisme ?, Challenges, 21 décembre 2021. Dominique Desaunay, L’illectronisme, un phénomène qui touche aussi la jeunesse française, RFI, 3 février 2022.",
+      "3. Défenseur des droits, Dématérialisation des services publics : trois ans après, où en est-on ?, février 2022, extraits.",
+      "4. Les mondes virtuels. Sabrina Eleb, 5 exemples d’utilisation des univers virtuels par les marques, 20 janvier 2021. Arnaud Devillard, Métavers : le fantasme d’un monde virtuel parallèle, Sciences et Avenir, 28 novembre 2021. Que devrait-on considérer comme un crime dans le métavers ?, realite-virtuelle.com, 3 février 2022."
+    ],
+    "references": [
+      "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2022-06-03/452798",
+      "https://www.defenseurdesdroits.fr/rapport-dematerialisation-des-services-publics-trois-ans-apres-ou-en-est-265",
+      "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32016R0679"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "xhigh",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction du brut et du guidé à partir du sujet officiel, de ses documents et des observations du jury pour cette voie."
+    }
+  ]
+}
