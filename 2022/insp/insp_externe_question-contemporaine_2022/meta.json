@@ -1,0 +1,40 @@
+{
+  "slug": "insp_externe_question-contemporaine_2022",
+  "epreuve": {
+    "concours": "INSP",
+    "filiere": "Externe",
+    "matiere": "Question contemporaine",
+    "annee": 2022
+  },
+  "intitule": "La place de la vieillesse dans les sociétés contemporaines",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/sujet-concours-externe-2022-question-contemporaine.pdf",
+    "sujet_sha256": "d684bc49902416140465ffc9702f9b48baf7e31289a53caea0ac86c0acc58b13",
+    "rapport_jury": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_m_alain_beretz_president_des_jurys_de_concours_de_2022_0.pdf",
+    "rapport_sha256": "b3665d7d22f9881bdad606dc9d0fdeb47f21c4a70c5f5e2a0712523ddfa005b6",
+    "pages_rapport": "33–34 (avant la section concours interne)",
+    "meilleure_copie": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/ce_meilleure_copie_question_contemporaine_2022.pdf",
+    "meilleure_copie_sha256": "3151febd37938f760c2a45c94efee8d534034e90239a4b10c6f25c9f27b272c5",
+    "references": [
+      "https://www.insee.fr/fr/statistiques/3319895",
+      "https://www.vie-publique.fr/files/rapport/pdf/194000366.pdf"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction originale du corrigé brut et du corrigé guidé à partir du sujet et des observations du jury de l’externe. Contrôle du rattachement de la meilleure copie institutionnelle.",
+      "session": "insp_suite"
+    }
+  ]
+}
