@@ -1,0 +1,53 @@
+{
+  "slug": "insp_interne_question-contemporaine_2024",
+  "epreuve": {
+    "concours": "INSP",
+    "filiere": "Interne",
+    "matiere": "Question contemporaine",
+    "annee": 2024
+  },
+  "intitule": "Usage des données et mutations du travail : quelles politiques publiques ?",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/sujet_ci_2024_question_contemporaine_light.pdf",
+    "sujet_sha256": "2d632f135885608ede5a8d36f43b3c982ff83e83baa219e0786d3dd5ebc45442",
+    "sujet_pages": "1",
+    "rapport": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_du_president_des_jurys_2024.pdf",
+    "rapport_sha256": "ba256b7af4f28e450efdafe4bd4b07ab7c1e6e4ac052771578275d3708baa7f7",
+    "rapport_pages": "26–29 (pagination PDF)",
+    "references": [
+      "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000048989272",
+      "https://www.courdecassation.fr/decision/5fca7f276b18d06e76c3374f",
+      "https://www.arpe.gouv.fr/actualites/la-premiere-election-pour-designer-les-representants-des-travailleurs-des-plateformes-de-livraison-et-des-vtc-se-tiendra-du-9-au-16-mai-2022/"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "high",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction du brut et du guidé à partir de la garde, de toutes les pages du sujet officiel et du rapport de la voie."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Vérification de la garde, du barème de l’épreuve, de l’arrêt Take Eat Easy, des élections des plateformes et de la délibération SAN-2023-021 à la date du concours. Révision de la présentation du guidé pour la session concernée.",
+      "session": "ena_insp_generation"
+    }
+  ]
+}
