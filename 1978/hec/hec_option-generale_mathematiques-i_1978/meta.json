@@ -1,0 +1,33 @@
+{
+  "slug": "hec_option-generale_mathematiques-i_1978",
+  "epreuve": {
+    "concours": "HEC",
+    "filiere": "Option générale",
+    "matiere": "Mathématiques I",
+    "annee": 1978
+  },
+  "questions": 15,
+  "redaction": "IA (GPT-6.2 Astra Ultra ultrafast)",
+  "figures": [],
+  "sources": {
+    "sujet": "https://major-prepa.com/wp-content/uploads/2024/03/HEC_Maths_1_1978_G.pdf",
+    "sujet_sha256": "e70ceb49aff49cc2353e776d8d6100c6d89016f004d4b2ca9a9048448c675564",
+    "page_archive": "https://major-prepa.com/mathematiques/annales-historiques-maths-i-hec-s-1978-1999/",
+    "nature_sujet": "Transcription secondaire du sujet historique de 1978, reproduite par Major-Prépa.",
+    "rapport_jury": null
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "session": "hec_suite",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction originale des deux éditions à partir de la transcription Major-Prépa, contrôle visuel des deux pages et rectification motivée des coquilles de II.5."
+    }
+  ]
+}
