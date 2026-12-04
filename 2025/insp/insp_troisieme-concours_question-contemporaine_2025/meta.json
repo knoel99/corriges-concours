@@ -1,0 +1,51 @@
+{
+  "slug": "insp_troisieme-concours_question-contemporaine_2025",
+  "epreuve": {
+    "concours": "INSP",
+    "filiere": "Troisième concours",
+    "matiere": "Question contemporaine",
+    "annee": 2025
+  },
+  "intitule": "Travailler au service de l’État aujourd’hui.",
+  "gabarit": "dissertation",
+  "questions": 0,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/Sujets%202025/Voie%20g%C3%A9n%C3%A9rale/1_question_contemporaine_tc.pdf",
+    "sujet_sha256": "c996204bee1aaf0cdc15496e191879549881f16675430b60089131d56843647f",
+    "sujet_pages": "1",
+    "rapport": "https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_la_presidente_des_jurys_de_concours_insp_2025.pdf",
+    "rapport_sha256": "689e199bd2d70c11c1b20a14a2f3141284bf3b1044395bed47e7fac19dc46a99",
+    "rapport_pages": "18–19 (pagination PDF)",
+    "references": [
+      "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044427895/2022-03-14"
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "high",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction du corrigé brut et du corrigé guidé depuis le sujet et les observations du jury de l’épreuve."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Confrontation aux attentes propres au troisième concours, utilité et sens du travail, diversité des métiers, corps, attractivité, et limite juridique au devoir d’obéissance. Rattachement des références et du lien paginé vers le jury.",
+      "session": "ena_insp_generation"
+    }
+  ]
+}
