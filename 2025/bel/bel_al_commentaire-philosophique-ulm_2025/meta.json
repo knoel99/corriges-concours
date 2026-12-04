@@ -1,0 +1,44 @@
+{
+  "slug": "bel_al_commentaire-philosophique-ulm_2025",
+  "epreuve": {
+    "concours": "BEL",
+    "filiere": "AL",
+    "matiere": "Commentaire philosophique (Ulm)",
+    "annee": 2025,
+    "modalite": "écrit"
+  },
+  "intitule": "Commentaire philosophique (Ulm)",
+  "questions": 0,
+  "gabarit": "commentaire",
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "famille_modele": "GPT-6",
+    "effort": "xhigh",
+    "vitesse": "ultrafast"
+  },
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/sites/default/files/2025_al_option_philosophie.pdf",
+    "sujet_sha256": "958097a88e01a08f92b067b11e54154b0aacd6fe9881ec623bf98671b0a414bc",
+    "sujet_provenance": "Sujet officiel ENS-PSL, session 2025. Garde PDF p. 1, texte au programme PDF p. 2 (p. imprimée 4). Lucrèce, De la nature, III, v. 323–369, traduction de José Kany-Turpin.",
+    "rapport": "https://www.ens.psl.eu/sites/default/files/2025_al_rappport_ecrit_philosophie_option.pdf",
+    "rapport_sha256": "76add6ffb0a1f5147282a69b1359b1bae26fda965187a477ba8b41203d3721d9",
+    "rapport_annee": 2025
+  },
+  "date_revision": "2026-12-04",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "xhigh",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction originale du commentaire et du guidage à partir du sujet officiel.",
+      "session": "todo_x_ens_xhigh"
+    }
+  ]
+}
