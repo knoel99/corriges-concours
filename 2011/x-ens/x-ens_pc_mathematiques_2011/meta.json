@@ -1,0 +1,31 @@
+{
+  "slug": "x-ens_pc_mathematiques_2011",
+  "epreuve": {
+    "concours": "X-ENS",
+    "filiere": "PC",
+    "matiere": "Mathématiques",
+    "annee": 2011
+  },
+  "questions": 30,
+  "redaction": "Proposition non officielle rédigée par IA (OpenAI Codex).",
+  "sources": {
+    "sujet": "https://www.ens.psl.eu/IMG/file/concours/2011/PC/pc2011_sujet_maths.pdf",
+    "rapport_jury": "https://banques-ecoles.fr/cms/wp-content/data/filiere-pc/rapports-des-jurys-de-la-banque-pc/session-2011/rap_ecrit_math_xeulc_pc2011.pdf",
+    "sha256_sujet": "588fe4838d274fd458066a00a84af316a19037bf50e5ff40ae6fe42410ae996c",
+    "sha256_rapport": "cab6c431f453aa726725d06df9850c6a780d2d92effe5b3264162e77e2e91864"
+  },
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction de tous les repères des quatre parties à partir des quatre pages du sujet et des cinq pages du rapport de la même épreuve. Indications et solutions, contrôle des intégrales et des critères de positivité.",
+      "fournisseur": "codex",
+      "session": "x_anciens"
+    }
+  ]
+}
