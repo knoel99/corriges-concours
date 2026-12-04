@@ -1,0 +1,26 @@
+{
+  "slug": "dnb_generale_mathematiques-metropole-antilles-guyane-1-er-juillet_2024",
+  "epreuve": {
+    "concours": "DNB",
+    "filiere": "Générale",
+    "matiere": "Mathématiques — Métropole — Antilles-Guyane 1 er juillet",
+    "annee": 2024
+  },
+  "intitule_officiel": "Diplôme national du brevet, série générale, Mathématiques (24GENMATMEAG1)",
+  "source": {
+    "copie": null,
+    "sujet": [
+      "https://www.education.gouv.fr/sites/default/files/document/Dipl%C3%B4me%20national%20du%20brevet%202024%20-%20Math%C3%A9matiques-402522.pdf"
+    ],
+    "sujet_sha256": "2413f7cad4e2e0b6f6456dff0548208c749de0c8172db44b40275a8470aa55cc",
+    "rapport_reference": null,
+    "corrige_officiel": null
+  },
+  "modele": {
+    "provider": "claude-code",
+    "model": "Claude Opus 5.5",
+    "note": "rédaction et relecture par la même session ; aucun coût ni consommation consignés"
+  },
+  "questions": 27,
+  "redaction": "Corrigé IA relu lors du pilote DNB de novembre 2026."
+}
