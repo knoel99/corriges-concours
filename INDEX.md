@@ -1291,3 +1291,5 @@
 | 2023 | INSP | Troisième concours | Question contemporaine | [md](2023/insp/insp_troisieme-concours_question-contemporaine_2023/brut.md) | [md](2023/insp/insp_troisieme-concours_question-contemporaine_2023/guide.md) |
 | 2024 | INSP | Interne | Question contemporaine | [md](2024/insp/insp_interne_question-contemporaine_2024/brut.md) | [md](2024/insp/insp_interne_question-contemporaine_2024/guide.md) |
 | 2024 | INSP | Troisième concours | Question contemporaine | [md](2024/insp/insp_troisieme-concours_question-contemporaine_2024/brut.md) | [md](2024/insp/insp_troisieme-concours_question-contemporaine_2024/guide.md) |
+| 1978 | HEC | Concours d’admission | Mathématiques II | [md](1978/hec/hec_concours-dadmission_mathematiques-ii_1978/brut.md) | [md](1978/hec/hec_concours-dadmission_mathematiques-ii_1978/guide.md) |
+| 1979 | HEC | Concours d’admission | Mathématiques II | [md](1979/hec/hec_concours-dadmission_mathematiques-ii_1979/brut.md) | [md](1979/hec/hec_concours-dadmission_mathematiques-ii_1979/guide.md) |
