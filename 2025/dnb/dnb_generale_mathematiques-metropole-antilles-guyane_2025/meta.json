@@ -1,0 +1,26 @@
+{
+  "slug": "dnb_generale_mathematiques-metropole-antilles-guyane_2025",
+  "epreuve": {
+    "concours": "DNB",
+    "filiere": "Générale",
+    "matiere": "Mathématiques — Métropole — Antilles-Guyane",
+    "annee": 2025
+  },
+  "intitule_officiel": "Diplôme national du brevet, série générale, Mathématiques (25GENMATMEAG1)",
+  "source": {
+    "copie": null,
+    "sujet": [
+      "https://www.education.gouv.fr/sites/default/files/2025-06/dipl-me-national-du-brevet-2025-math-matiques-441366.pdf"
+    ],
+    "sujet_sha256": "6777506e3e3e3e4bc4498878e3338279daf81fcc7abd523b08d390ca15ae206f",
+    "rapport_reference": null,
+    "corrige_officiel": null
+  },
+  "modele": {
+    "provider": "claude-code",
+    "model": "Claude Opus 5.5",
+    "note": "rédaction et relecture par la même session ; aucun coût ni consommation consignés"
+  },
+  "questions": 29,
+  "redaction": "Corrigé IA relu lors du pilote DNB de novembre 2026."
+}

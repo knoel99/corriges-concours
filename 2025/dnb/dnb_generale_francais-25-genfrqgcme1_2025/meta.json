@@ -1,0 +1,32 @@
+{
+  "slug": "dnb_generale_francais-25-genfrqgcme1_2025",
+  "epreuve": {
+    "concours": "DNB",
+    "filiere": "Générale",
+    "matiere": "Français — 25-GENFRQGCME1",
+    "annee": 2025
+  },
+  "intitule_officiel": "Diplôme national du brevet, série générale, Français : compréhension et grammaire (25GENFRQGCME1), dictée (25GENFRDME1), rédaction (25GENFRRME1)",
+  "source": {
+    "copie": null,
+    "sujet": [
+      "https://www.education.gouv.fr/sites/default/files/2025-06/dipl-me-national-du-brevet-2025-fran-ais---grammaire-et-comp-tences-linguistiques---compr-hension-et-comp-tences-d-interpr-tation---s-rie-g-n-rale-441315.pdf",
+      "https://www.education.gouv.fr/sites/default/files/2025-06/dipl-me-national-du-brevet-2025-fran-ais---dict-e---s-rie-g-n-rale-441312.pdf",
+      "https://www.education.gouv.fr/sites/default/files/2025-06/dipl-me-national-du-brevet-2025-fran-ais---r-daction-441318.pdf"
+    ],
+    "sujet_sha256": [
+      "10837416a9c07b13799dab22a8ec107de08463edc2df27e2480c572e0aa3464c",
+      "97d469bb824ff310bb035e9055968b8b6cb960e21bd27fd79d579f9e8a3a3751",
+      "effdc67b050a19ba095958e9422302a0ae6d8cb8d1304e5607a9ee81ba8aef39"
+    ],
+    "rapport_reference": null,
+    "corrige_officiel": null
+  },
+  "modele": {
+    "provider": "claude-code",
+    "model": "Claude Opus 5.5",
+    "note": "rédaction et relecture par la même session ; aucun coût ni consommation consignés"
+  },
+  "questions": 13,
+  "redaction": "Corrigé IA relu lors du pilote DNB de novembre 2026."
+}
