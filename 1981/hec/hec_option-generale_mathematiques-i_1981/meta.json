@@ -1,0 +1,38 @@
+{
+  "slug": "hec_option-generale_mathematiques-i_1981",
+  "epreuve": {
+    "concours": "HEC",
+    "filiere": "Option générale",
+    "matiere": "Mathématiques I",
+    "annee": 1981
+  },
+  "questions": 21,
+  "redaction": "IA (GPT-6.2 Astra Ultra ultrafast)",
+  "figures": [
+    {
+      "fichier": "figures/graphe-integrale.svg",
+      "legende": "Graphe de l’intégrale en fonction de son exposant."
+    }
+  ],
+  "sources": {
+    "sujet": "https://major-prepa.com/wp-content/uploads/2024/03/HEC_Maths_1_1981_G.pdf",
+    "sujet_sha256": "c5cb41cc1922b6c04330af251c722acd706a823bc465803bccbc8a1b45fd93c1",
+    "page_archive": "https://major-prepa.com/mathematiques/annales-historiques-maths-i-hec-s-1978-1999/",
+    "nature_sujet": "Transcription secondaire du sujet historique de 1981, publiée par Major-Prépa.",
+    "rapport_jury": null
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "session": "hec_generation",
+      "fournisseur": "codex",
+      "modele": "gpt-6.2-astra",
+      "famille_modele": "GPT-6",
+      "effort": "ultra",
+      "vitesse": "ultrafast",
+      "date": "2026-12-04",
+      "modifications": true,
+      "perimetre": "Rédaction des deux éditions à partir des trois pages du sujet."
+    }
+  ]
+}
