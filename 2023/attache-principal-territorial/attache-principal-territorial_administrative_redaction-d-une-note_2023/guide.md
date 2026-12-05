@@ -6,11 +6,13 @@
 
 **Relecture** · grok-4.7 · effort non renseigné · vitesse non renseignée
 
+**Révision (tour 2)** · grok-4.7 · effort non renseigné · vitesse non renseignée
+
 ## Présentation du sujet
 
 Examen professionnel d'avancement au grade d'attaché principal, session 2023. Note avec solutions opérationnelles, 4 heures, coefficient 1. Le candidat est conseiller technique auprès du directeur général des services d'Admiagglo. La présidente lui demande une note, à son attention, pour bâtir une stratégie de budget vert. L'agglomération a 90 000 habitants, une ville-centre de 55 000 habitants et 1 600 équivalents temps plein. Le plan pluriannuel d'investissement du mandat est adopté. Le plan climat-air-énergie territorial l'a été l'année précédente. Le délai est court et le budget est contraint. Le dossier compte quatorze documents. Aucun rapport de jury n'est versé avec le sujet.
 
-Les pages 6 à 9, qui portent le document 2, « Budget vert : 2ème édition » du département de la Mayenne, n'ont pas de texte extractible. Le corrigé ne reconstruit pas ce document. Il n'utilise la Mayenne que là où le document 1 en parle.
+Les pages 6 à 9, dossier de presse de la Mayenne, sont des images sans calque de texte. Elles ont été lues par reconnaissance optique. Les montants et les parts cités viennent de ces pages.
 
 Gestion du temps. Une heure pour séparer budget vert et budget carbone, et pour relever une méthode, un périmètre et un coût. Vingt minutes pour la problématique. Deux heures pour la note. Vingt minutes pour vérifier que les chiffres nationaux d'I4CE ne sont pas devenus des crédits d'Admiagglo.
 
@@ -25,14 +27,14 @@ Gestion du temps. Une heure pour séparer budget vert et budget carbone, et pour
 
 Les contours restent flous et la nomenclature n'est pas stabilisée. Michael Quernez lie le budget vert à la capacité d'emprunt, tout en situant l'accord sur la nomenclature à plusieurs années. Sébastien Soleille rappelle l'objectif bancaire de 2050 et la limite de la taxonomie, y compris après l'acte sur le gaz et le nucléaire. Claire Roumet veut un outil d'évaluation et de renoncement, pas un critère qui discrimine les territoires incapables de compenser. Tristan Riom décrit la masse des dépenses ni vertes ni brunes. La Mayenne, à sa deuxième édition, a créé des dépenses non cotées. Le Collaboratif de Paris date de fin 2017. Le premier jaune national figure en annexe du projet de loi de finances pour 2021.
 
-### Document 2 — Département de la Mayenne, « Budget vert : 2ème édition », 9-10 décembre 2021
+### Document 2 — Département de la Mayenne, dossier de presse « Budget vert, 2ème édition », 9 et 10 décembre 2021
 
 > [!INDICATION]
-> Que peut-on affirmer sur ce document à partir du fichier, et que ne peut-on pas en tirer ?
+> Sur quels axes et dans quelles catégories la Mayenne range-t-elle ses dépenses, et que ne dit pas le camembert final de 70 % ?
 
 #### Solution
 
-Le fichier officiel annonce quatre pages. Leur calque de texte est vide. Aucun chiffre, aucun graphique et aucune méthode de ce document ne sont repris. Les seules informations utilisables sur la Mayenne sont celles du document 1.
+Le budget vert est une photographie et un outil d'aide à la décision, pas une sanction. Six axes sont retenus. Atténuation, adaptation et risques naturels, eau, économie circulaire et déchets, pollutions, biodiversité et espaces naturels, agricoles et sylvicoles. La Mayenne se présente comme le premier département à avoir voté un budget vert en 2020, pour l'exercice 2021, la même année que l'État. La deuxième édition associe les directions dès le premier semestre 2021. Nicole Bouillon, première vice-présidente, est l'élue référente, avec des relais dans chaque commission. Le budget primitif 2022 est voté les 9 et 10 décembre 2021, et l'évaluation environnementale en est le fil. Investissement et fonctionnement sont séparés. Le fonctionnement est contraint par des dépenses neutres, aides sociales et masse salariale. Une même nature de dépense est cotée de la même façon, que le département maîtrise l'ouvrage ou le finance. Quatre catégories, alignées sur l'État. Favorables, près de 43 millions d'euros. Défavorables, près de 18 millions. Neutres, près de 230 millions. Non cotées, près de 90 millions, dont le numérique en attente d'études de l'État. Ces non cotées sont décrites comme le vivier des futures dépenses favorables. En fonctionnement, le graphique donne environ 73 % de neutre, 19 % de non coté, 6 % de favorable et 2 % de défavorable. En investissement, environ 46 % de non coté, 28 % de favorable, 14 % de défavorable et 12 % de neutre. Le camembert de conclusion, près de 70 % et 43 millions contre près de 30 % et 18 millions, ne compare que le favorable et le défavorable. Il ne mesure pas la part verte du budget total.
 
 ### Document 3 — Anne Lenormand, « Adaptation au changement climatique », Localtis, 27 juin 2022
 
@@ -175,7 +177,7 @@ Trois parties. Ce que le budget vert est, et n'est pas. Les quatre choix de mét
 #### Solution
 
 - **II.1 — Périmètre.** Compétences obligatoires à effet climat, flux neutralisés, concessions et régies signalées plutôt qu'oubliées. Les compétences facultatives ne sont pas inventées.
-- **II.2 — Grille.** Taxonomie d'I4CE, colonne d'adaptation séparée, part non cotée publiée. Les pourcentages de Lille ne se lisent pas comme une performance.
+- **II.2 — Grille.** Six axes et quatre catégories de la Mayenne. La taxonomie d'I4CE ne couvre que l'axe climatique. Les quatre parts sont publiées. Le 70 % final de la Mayenne n'est pas la part verte du budget.
 - **II.3 — Moment et champ social.** Primitif et compte administratif, avec le décalage N vers N+2. Climat d'abord. Le social est marqué, pas noté sur 169 cibles dès cette année.
 
 ### Partie III — Quel calendrier sous contrainte ?
@@ -195,7 +197,7 @@ Trois parties. Ce que le budget vert est, et n'est pas. Les quatre choix de mét
 > Inscrire 2,3 milliards, 250 millions ou 90,7 millions dans la stratégie d'Admiagglo. Ces masses sont nationales ou intercommunales agrégées.
 
 > [!PIEGE]
-> Reconstituer le budget vert de la Mayenne. Ses pages n'ont pas de texte. Seule la catégorie des dépenses non cotées, citée par Fortin, est utilisable.
+> Lire le camembert final de la Mayenne, près de 70 % favorables, comme si 70 % du budget était vert. Ce graphique ne compare que les près de 43 millions favorables et les près de 18 millions défavorables. Le fonctionnement, lui, est neutre à environ 73 %.
 
 > [!PIEGE]
 > Présenter le budget vert comme obligatoire, ou le plan climat comme déjà une cotation des crédits.
@@ -211,7 +213,7 @@ Trois parties. Ce que le budget vert est, et n'est pas. Les quatre choix de mét
 
 ## Bilan
 
-La copie modèle compte 1 969 mots dans le corps, question de problématique comprise, hors titre, avertissement, signature, séparateurs et annonce finale. L'apostrophe coupe. Le trait d'union ne coupe pas. Une espace de milliers ne coupe pas un nombre. Le sujet ne fixe pas de longueur.
+La copie modèle compte 2 193 mots dans le corps, question de problématique comprise, hors titre, avertissement, signature, séparateurs et annonce finale. L'apostrophe coupe. Le trait d'union ne coupe pas. Une espace de milliers ne coupe pas un nombre. Le sujet ne fixe pas de longueur.
 
 Méthode à retenir. Nommer l'outil qui répond à la commande. Écrire le périmètre avant les couleurs. Chiffrer le coût avec un exemple du dossier, pas avec un budget inventé. Dire ce que le premier exercice ne sait pas encore mesurer.
 

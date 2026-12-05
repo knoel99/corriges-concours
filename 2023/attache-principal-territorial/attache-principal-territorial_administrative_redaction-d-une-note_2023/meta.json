@@ -8,7 +8,7 @@
   },
   "questions": 0,
   "gabarit": "synthese",
-  "nombre_mots_synthese": 1969,
+  "nombre_mots_synthese": 2193,
   "redaction": "IA (grok-4.7), relue et révisée par IA",
   "figures": [],
   "date_revision": "2026-12-05",
@@ -33,6 +33,17 @@
       "date": "2026-12-05",
       "modifications": true,
       "perimetre": "Vérification des effectifs, du décalage budget primitif N+2, des masses I4CE et de l'attribution des pourcentages de la note anonymisée. Décompte des mots."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 2,
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Lecture optique des pages 6 à 9, dossier de presse de la Mayenne. Intégration des six axes, des quatre catégories, des montants et du sens du camembert de 70 %. Nouveau décompte."
     }
   ],
   "sources": {
