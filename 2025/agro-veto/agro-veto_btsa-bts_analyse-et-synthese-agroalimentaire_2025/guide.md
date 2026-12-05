@@ -2,58 +2,75 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6 (Codex) · déclinaison et effort non renseignés · vitesse non renseignée
+**Rédaction** · grok-4.7 · effort non renseigné · vitesse non renseignée
+
+**Relecture** · grok-4.7 · effort non renseigné · vitesse non renseignée
 
 ## Présentation du sujet
 
-Le texte est le reportage de Guillaume Pitron paru dans GEO en juillet 2022. Producteurs de plants, transformateurs, riverains et chercheurs y témoignent des performances et des limites du modèle agricole néerlandais. Les 2 h 30 se partagent entre deux travaux de même poids. Identifier le thème agroalimentaire en tête de copie, puis donner un intitulé visible à chacune des deux parties.
+Épreuve d'analyse et de synthèse de documents techniques et scientifiques, thématique agroalimentaire, session 2025. Code APP/BTSA/BUT 0125 AA. Le même sujet est donné aux voies apprentissage, BTSA-BTS et BUT. Durée 2 h 30. Calculatrice et tout accès à des données extérieures sont interdits. Le dossier est un article. Guillaume Pitron, « Pays-Bas : un modèle d'agriculture productiviste à suivre ? », GEO, 26 juillet 2022, cinq pages.
 
-> [!JURY]
-> Dans le bilan 2025 commun aux trois voies et aux différents thèmes, les correcteurs demandent de présenter l’article et d’en regrouper les idées en les analysant. Ils réservent les connaissances extérieures à la deuxième partie. Ils y attendent une idée choisie dans le texte, introduite puis expliquée par quelques arguments techniques précis. La grille de lecture ci-dessous applique ces conseils au cahier choisi.
+Deux parties, dix points chacune. La première demande l'analyse et la synthèse des idées fortes. La seconde demande de développer une idée importante, illustrée par des connaissances techniques et scientifiques.
 
-## Première partie — Analyse et synthèse (10 points)
+Le bilan des correcteurs de la session 2025, commun aux trois voies, précise la méthode. En première partie, présenter l'auteur, l'année et le type de document. Une citation entre guillemets est possible, sans les multiplier et sans numéroter les lignes. Organiser par thèmes plutôt que suivre le plan de l'article. Analyser les idées du texte sans en ajouter, et sans poser une problématique pour y répondre. Ce n'est pas un résumé. En seconde partie, choisir une idée liée au thème, la présenter en quelques lignes, puis apporter des connaissances personnelles. Mieux vaut quelques points développés qu'une liste. Reprendre seulement l'article est pénalisé. Les deux parties doivent être séparées et identifiées. Le thème figure en tête de copie.
+
+Gestion du temps. Le jury signale que les mauvaises copies n'ont souvent pas traité les deux parties. Environ 35 minutes pour relever les chiffres et les noms. 45 minutes pour la synthèse. 55 minutes pour le développement. 15 minutes pour relire les nombres et les noms propres.
+
+## 1ère partie
 
 > [!INDICATION]
-> Distinguer trois réalités que le reportage associe. La surface agricole mesure l’emprise des cultures, la production des serres mesure ce qui pousse sur place, les exportations intègrent aussi la transformation d’importations. Qu’explique alors l’exemple de Rotterdam ?
+> Le titre est une question. L'article n'y répond pas par un oui ou un non. Cherchez les deux plateaux qu'il construit, puis les deux issues qu'il laisse côte à côte.
 
 > [!INDICATION]
-> Rassembler les acteurs par la question à laquelle ils répondent. Le pépiniériste augmente la production par unité de surface. Une riveraine et des associations décrivent les coûts locaux. La coopérative et l’université imaginent deux réponses différentes.
+> Le rang de deuxième exportateur ne mesure pas seulement les serres. Rotterdam et Vezet disent autre chose. Quelle part des produits transformés vient d'ailleurs ?
+
+> [!INDICATION]
+> Les chiffres de Land van Ons et ceux de Gitzels ne jouent pas le même rôle. Lesquels sont des résultats, lesquels sont une projection ou une affirmation d'un interlocuteur ?
+
+#### Solution
+
+La synthèse identifie d'abord le document. Article de presse, Pitron, GEO, 26 juillet 2022. Elle organise ensuite cinq mouvements, qui ne suivent pas l'ordre des intertitres.
+
+La performance est un écart entre un petit territoire et un grand volume. Taille du Centre-Val de Loire, 520 habitants au kilomètre carré contre 120 en France, 1 % de la surface agricole utile européenne et 8 % de la production, deuxième exportateur mondial derrière des États-Unis 270 fois plus vastes. Semences, dont Enza Zaden, pour une moitié des légumes consommés dans le monde selon l'article. Élevage et viande. PlantLab, 2019, néons mauves, huit millions de plants sur 10 000 mètres carrés.
+
+Cette performance est aussi commerciale. Premier importateur mondial, port de Rotterdam, 35 % des produits de Vezet venus d'ailleurs, livraison d'un millier de supermarchés du Benelux. Le rang d'exportateur mêle donc production domestique et transformation de denrées importées.
+
+L'histoire explique l'organisation. Polders du XIIIe au XIXe siècle, hiver de la faim de 1944-1945 et 22 000 morts, mot d'ordre « plus jamais ça », puis engrais, pesticides, mécanisation, aliments importés pour le bétail et serres. Gitzels, à Zwaag. 155 millions de plantules, 130 clients, semoir à 188 000 graines à l'heure, prévision à 72 heures, moitié moins d'engrais en cinq ans, 5 000 hectares de plein air pour le même volume. Rendements de tomates, poivrons et concombres donnés comme les plus élevés au monde.
+
+Le conflit occupe la seconde moitié. Plus de la moitié du territoire en agriculture. Westland, 90 kilomètres carrés, la cité de verre. Bio en retard, parti animaliste au Parlement. 100 millions d'animaux, 3,8 têtes à l'hectare contre 0,8. Olga Meulenbroek et les 17 000 porcs de De Heyde Hoeve. Laura Bromet sur la biodiversité. Pesticides à diviser par deux d'ici à 2030, gaz à effet de serre à réduire de 55 %. Wösten, 400 permis, 60 % des oxydes d'azote attribués au bétail, gaz décrit comme 300 fois plus réchauffant que le CO2. Conseil d'État en 2019, baisse d'un tiers du cheptel fin 2021.
+
+Deux issues restent ouvertes. Land van Ons. Cotisation d'au moins 20 euros, 400 en moyenne, 160 hectares, rendements trois fois plus faibles, prix de 50 % plus élevés, adhérents de 700 à 18 000, projection de 50 000 membres et 1 000 hectares. Food Valley depuis 2004. Phénotypage robotisé, dix fois plus de plants, jumeaux numériques, trois variétés de tomates en production, et le pari de vendre des procédés plutôt que des légumes, illustré par la visite de Jack Ma en octobre 2021 et par le risque de voir le savoir partir.
 
 > [!PIEGE]
-> Le fondateur de Land van Ons énonce son objectif pour 2025 dans un reportage de 2022. Distinguer le nombre d’adhérents observé en 2021 de la projection. Garder la même prudence pour les prévisions des chercheurs.
+> Faire de la projection de Bas Van Goor un résultat de 2025. L'article la donne comme une conjecture, au conditionnel du personnage.
 
-### Proposition de synthèse
+> [!PIEGE]
+> Corriger dès la première partie le facteur 300 ou le mot « oxydes d'azote ». Ces précisions sont une connaissance extérieure. Elles appartiennent à la seconde partie. La première rapporte la phrase de l'article.
 
-Dans un reportage publié dans *GEO* le 26 juillet 2022, Guillaume Pitron enquête sur le succès agricole des Pays-Bas. Les témoignages de producteurs, de chercheurs, de riverains et de militants montrent que le même système peut être exemplaire par ses rendements et contesté pour ses effets sur le territoire.
+> [!PIEGE]
+> Répondre au titre par un avis. Le jury demande une analyse des idées du texte, pas une problématique personnelle.
 
-La rareté de la terre et le souvenir de la famine de 1944-1945 expliquent en partie la priorité donnée à la production. Après avoir gagné des terres sur la mer, les Pays-Bas ont investi dans la mécanisation, les intrants et les serres. L’éclairage ou le chauffage permettent de produire selon un calendrier maîtrisé. La culture hors sol, le choix des variétés et la conduite informatisée de l’arrosage réduisent certaines consommations par plant. Ainsi, l’entreprise Gitzels produit environ 155 millions de plantules par an et indique avoir diminué ses apports d’engrais. À l’échelle nationale, l’article attribue aux Pays-Bas 8 % de la production agricole de l’Union européenne pour 1 % de sa surface agricole utile.
-
-Cette puissance se construit aussi hors des exploitations. Les semenciers fournissent des variétés à des producteurs du monde entier. Le port de Rotterdam donne accès à des fruits tropicaux comme aux aliments destinés au bétail. Des transformateurs comme Vezet associent matières premières locales et importées pour livrer des légumes en morceaux ou des fruits prêts à consommer. La grande distribution leur donne accès à une clientèle qui recherche le gain de temps. La valeur des exportations traduit ainsi la maîtrise d’une chaîne commerciale autant que la productivité des champs.
-
-Or ce système concentre ses effets dans un pays densément peuplé. Les serres éclairent le paysage jusque dans la nuit. Des riverains vivent au rythme des odeurs et de la ventilation des élevages. Les pesticides, la perte de biodiversité et les rejets azotés font l’objet de controverses qui atteignent les tribunaux. Les décisions restreignant l’expansion de l’élevage se heurtent à la mobilisation des producteurs. À l’enjeu écologique s’ajoute un choix de société, perceptible dans l’intérêt pour le bien-être animal, le bio et la cuisine locale.
-
-Deux réponses prennent forme. La coopérative citoyenne Land van Ons achète des terres, les loue à des producteurs bio et cherche des débouchés de proximité. Ses membres se multiplient, mais ses rendements plus faibles et ses prix plus élevés limitent sa clientèle. À Wageningen, la recherche mise sur l’imagerie des cultures, la sélection et la conduite automatisée pour produire en économisant des ressources. Exporter ce savoir-faire pourrait compenser la fragilité des échanges de denrées, au risque de renforcer de futurs concurrents. Le modèle néerlandais met ainsi en évidence plusieurs critères de réussite dont les exigences divergent, de la valeur commerciale à la qualité du cadre de vie.
-
-## Deuxième partie — Développement scientifique et technique (10 points)
+## 2e partie
 
 > [!INDICATION]
-> Prendre un ingrédient évoqué dans le passage consacré à Vezet. Qu’arrive-t-il à une feuille dès que la lame la découpe ? Quelles conséquences peut-on observer en rayon ou à l’ouverture du sachet ?
+> Une idée chiffrée et contestée vaut mieux qu'un panorama des serres. Ici, le 60 % et le facteur 300 portent une décision de justice et une baisse de cheptel. Demandez-vous si les deux nombres décrivent la même molécule.
+
+#### Solution
+
+Le développement annonce l'idée en quelques lignes. L'article fait du bétail la source de 60 % des oxydes d'azote nationaux et prête à ce gaz un pouvoir réchauffant de 300. Cette phrase justifie, dans le récit, l'arrêt du Conseil d'État et la réduction d'un tiers du cheptel.
+
+La suite sépare les molécules. NO et NO2, les NOx, sont des gaz réactifs, liés à l'ozone et à l'acidification, à courte durée de vie. Le facteur d'environ 300 sur cent ans est celui du protoxyde d'azote, N2O. L'article enchaîne les deux propriétés sur « ce gaz ». Les rapporter telles quelles en seconde partie, sans les distinguer, rate la consigne de connaissance.
+
+Le chemin de l'azote part de la ration. L'azote non retenu dans les produits animaux sort par les fèces et l'urine. L'uréase libère l'ammonium. L'aération, dont les ventilateurs de l'élevage de 17 000 porcs, favorise le passage à l'ammoniac. L'ammoniac n'est pas un oxyde. Redéposé, il entre dans la nitrification. L'oxydation de l'ammonium en nitrate peut laisser fuir du N2O. En milieu peu oxygéné, la dénitrification vise le diazote et laisse aussi du N2O si la dernière étape est bloquée. La densité de 3,8 têtes à l'hectare dit que l'azote excrété dépasse ce que les cultures de cette surface prélèvent. Baisser le cheptel d'un tiers baisse la masse d'azote entrée. Couvrir le lisier, ajuster la protéine et choisir le moment d'épandage agissent sur la part perdue par animal. Le 60 % reste la citation de l'avocat, pas un inventaire refait dans la copie.
 
 > [!METHODE]
-> Suivre une feuille jusqu’au repas. Expliquer le changement biologique, associer une décision technique à ce changement, puis se demander ce qui permettrait de comparer le produit entier et le produit préparé en conditions d’usage.
+> Le jury demande de présenter l'idée retenue sur quelques lignes, puis d'apporter des connaissances. Une expérience de stage ne vaut que si elle est rattachée à un mécanisme, ici la volatilisation ou la dénitrification.
 
-### Proposition de développement
-
-### Des légumes découpés aux légumes consommés
-
-Chez Vezet, passer d’un fruit ou d’un légume entier à une préparation prête à consommer crée un débouché et rend service à l’acheteur. Pourtant, une feuille de salade découpée se conserve différemment d’une plante intacte. L’intérêt de cette transformation dépend de la capacité à livrer un produit sain, encore agréable au moment où il sera mangé, en limitant les pertes.
-
-Une feuille récoltée reste vivante et continue de respirer. La découpe rompt des cellules, accroît les surfaces d’échange et met en contact certains composés avec l’oxygène et des enzymes. Les bords peuvent brunir, de l’eau se perdre et les tissus devenir moins croquants. Les jus libérés favorisent également l’altération. Ces mécanismes expliquent pourquoi la qualité initiale des feuilles, la régularité des coupes et le délai jusqu’au conditionnement importent autant que la présentation du sachet. Le lavage retire des souillures. La maîtrise de la qualité de l’eau et l’hygiène du matériel évitent qu’une contamination locale se transmette au reste du lot.
-
-Le conditionnement et la chaîne du froid répondent à des fonctions complémentaires. Le froid ralentit la respiration et l’évolution microbienne sans stériliser la salade. La perméabilité du film permet des échanges avec l’air extérieur alors que les feuilles consomment de l’oxygène et dégagent du dioxyde de carbone. Un matériau choisi pour une certaine masse de produit et des conditions réfrigérées peut donner un résultat différent si le sachet reste au chaud. La respiration s’accélère, l’oxygène disponible peut devenir insuffisant et la qualité se dégrader avant la date attendue. Le suivi des températures, l’examen des sachets et les contrôles microbiologiques prévus pour ce produit répondent à des questions distinctes. Un bel aspect ne suffit pas à valider la sécurité.
-
-Il reste à établir le bilan de la commodité apportée. Comparons, pour une cantine, un achat de salades entières et un achat de feuilles prêtes à servir. Peser les portions effectivement consommées permet de tenir compte des feuilles écartées au parage, des sachets arrivant en fin de vie et des restes de service. Il faut aussi compter l’eau de lavage, l’énergie de réfrigération et l’emballage dans le périmètre où ils sont consommés, en usine ou en cuisine. Une commande bien dimensionnée et un conditionnement adapté aux effectifs peuvent réduire le gaspillage et le temps de préparation. Une livraison trop importante pourrait au contraire annuler cet avantage. L’exemple précise ce que mesure réellement la performance d’une filière de légumes frais préparés, depuis le rendement de l’atelier jusqu’à l’usage du produit.
+> [!PIEGE]
+> Traiter 60 % et 300 comme des constantes universelles mesurées sur la ferme De Heyde Hoeve. Le premier nombre est une citation. Le second est l'ordre de grandeur du pouvoir réchauffant du N2O, pas celui des NOx, et pas un flux annuel de l'élevage voisin.
 
 ## Bilan
 
-Vérifiez que la première partie explique la place de Rotterdam aussi bien que celle des serres. Dans la deuxième, la décision de réfrigérer et de conditionner la salade doit être reliée à la physiologie d’une feuille récoltée. Une comparaison jusqu’au repas permet ensuite de discuter le service rendu au consommateur.
+Notions à revoir. Différence entre NOx, NH3 et N2O. Uréase et volatilisation de l'ammoniac. Nitrification et dénitrification, et la place du N2O comme intermédiaire. Écart entre une baisse du cheptel et une baisse du facteur d'émission.
+
+Le même corrigé vaut pour les fiches apprentissage et BUT. Le sujet et le bilan des correcteurs sont communs. Le bilan écrit « DUT » dans son décompte de candidats. Les voies de la session sont le BUT. Ce décompte n'est pas repris dans le corrigé, les effectifs annoncés n'étant pas cohérents entre eux.
