@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_espagnol_2023",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Espagnol",
+    "annee": 2023
+  },
+  "questions": 3,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/abcpst_sp_0523_espagnol.pdf",
+    "sujet_sha256": "5493e8df676b01503c4703062b526a3c106066d6e872c3518a2b5b7a046e7e09",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_espagnol_agroveto_2023_lvf_espagnol.pdf",
+    "rapport_jury_sha256": "d79029008e8203cead129222e9c77c1fd3978ec4fef95331d4284c80a330a634"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Thème intégral, compréhension et essai dans la langue de l’épreuve, avec contrôle du nombre de mots. Sujet et rapport de jury vérifiés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Thème intégral, compréhension et essai dans la langue de l’épreuve, avec contrôle du nombre de mots."
+  }
+}

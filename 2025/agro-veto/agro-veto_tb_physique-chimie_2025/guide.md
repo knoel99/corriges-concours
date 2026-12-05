@@ -17,7 +17,7 @@ Avant de remplacer les symboles par des nombres, contrôler l’unité de chaque
 
 #### Solution
 
-À 298 K, $\Delta_\mathrm rH^\circ=2\Delta_\mathrm fH^\circ(\mathrm{C_2H_5OH})+2\Delta_\mathrm fH^\circ(\mathrm{CO_2})-\Delta_\mathrm fH^\circ(\mathrm{C_6H_{12}O_6})=2(-277)+2(-394)-(-1274)=-68\ \mathrm{kJ\,mol^{-1}}$. La réaction est exothermique.
+À 298 K, $\Delta_{\mathrm{r}}H^\circ=2\Delta_{\mathrm{f}}H^\circ(\mathrm{C_2H_5OH})+2\Delta_{\mathrm{f}}H^\circ(\mathrm{CO_2})-\Delta_{\mathrm{f}}H^\circ(\mathrm{C_6H_{12}O_6})=2(-277)+2(-394)-(-1274)=-68\ \mathrm{kJ\,mol^{-1}}$. La réaction est exothermique.
 
 ### A2. Entropie de réaction
 
@@ -26,7 +26,7 @@ Avant de remplacer les symboles par des nombres, contrôler l’unité de chaque
 
 #### Solution
 
-$\Delta_\mathrm rS^\circ=2(161)+2(214)-212=538\ \mathrm{J\,mol^{-1}\,K^{-1}}$. La formation de deux moles de gaz par mole d’avancement contribue au signe positif.
+$\Delta_{\mathrm{r}}S^\circ=2(161)+2(214)-212=538\ \mathrm{J\,mol^{-1}\,K^{-1}}$. La formation de deux moles de gaz par mole d’avancement contribue au signe positif.
 
 ### A3. Enthalpie libre standard
 
@@ -35,7 +35,7 @@ $\Delta_\mathrm rS^\circ=2(161)+2(214)-212=538\ \mathrm{J\,mol^{-1}\,K^{-1}}$. L
 
 #### Solution
 
-En l’absence de changement d’état, on néglige la variation de $\Delta_\mathrm rH^\circ$ et de $\Delta_\mathrm rS^\circ$ avec la température. À $T=303\ \mathrm K$, $\Delta_\mathrm rG^\circ\simeq -68-303\times0{,}538=-231\ \mathrm{kJ\,mol^{-1}}$.
+En l’absence de changement d’état, on néglige la variation de $\Delta_{\mathrm{r}}H^\circ$ et de $\Delta_{\mathrm{r}}S^\circ$ avec la température. À $T=303\ \mathrm K$, $\Delta_{\mathrm{r}}G^\circ\simeq -68-303\times0{,}538=-231\ \mathrm{kJ\,mol^{-1}}$.
 
 ### A4. Constante d’équilibre
 
@@ -44,7 +44,7 @@ En l’absence de changement d’état, on néglige la variation de $\Delta_\mat
 
 #### Solution
 
-$\ln K^\circ=-\Delta_\mathrm rG^\circ/(RT)\simeq231\,000/(8{,}31\times303)=91{,}7$. Ainsi $K^\circ\simeq7\times10^{39}$, sans dimension. L’équilibre est fortement déplacé vers les produits. La constante ne renseigne pas sur le temps nécessaire pour l’atteindre.
+$\ln K^\circ=-\Delta_{\mathrm{r}}G^\circ/(RT)\simeq231\,000/(8{,}31\times303)=91{,}7$. Ainsi $K^\circ\simeq7\times10^{39}$, sans dimension. L’équilibre est fortement déplacé vers les produits. La constante ne renseigne pas sur le temps nécessaire pour l’atteindre.
 
 ### A5. Contrôle du bilan de matière
 

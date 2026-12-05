@@ -1,0 +1,31 @@
+{
+  "slug": "agro-veto_tb_physique-chimie_2023",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Physique-chimie",
+    "annee": 2023
+  },
+  "questions": 51,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction des deux éditions sur le sujet TB 2023 ; contrôle de la numérotation et lecture du rapport de jury correspondant."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/atb_sp_0423_phichi.pdf",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_pc_a-tb_2023_pub.pdf",
+    "sujet_sha256": "c34ca040c1762df8b3e5be04d175c4f56f609b86b877462b80d2ccfa7786a209",
+    "rapport_sha256": "3cf7e7ceb607b2a018ad3515488d3915cf38f96733fb80d2b7c95fd8bef47c2c"
+  }
+}

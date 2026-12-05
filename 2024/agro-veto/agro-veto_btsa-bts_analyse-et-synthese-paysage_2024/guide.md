@@ -2,44 +2,67 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+**Rédaction** · grok-4.7 · effort non renseigné · vitesse non renseignée
 
-L’épreuve dure 2 h 30. L’analyse et la synthèse, puis le développement illustré, valent chacun 10 points.
+**Relecture** · grok-4.7 · effort non renseigné · vitesse non renseignée
 
-## Première partie — Relier formes, transformations et fonctions (10 points)
+## Présentation du sujet
 
-La garde attribue la fiche à M. Cohen et au programme de recherche de l’IRSTEA. Elle ne donne pas sa date de publication. Le rapport 2024 demande de présenter la source et d’organiser les idées autour de relations intelligibles. On peut commencer au brouillon par trois rapprochements.
+Épreuve d'analyse et de synthèse, thématique paysages, session 2024. Code APP/BTS/BUT 0124 PY. Durée 2 h 30. Le dossier est une fiche technique. M. Cohen, « Structures végétales et paysage », programme Paysage et développement durable, IRSTEA. La fiche ne porte pas de date. La thématique environnement, eau, sol de la même session, code 0124 EN, reprend le même texte.
 
-| Pages | Deux éléments à associer | Idée à faire ressortir |
-| --- | --- | --- |
-| 1–2 | Prairie et haie | La structure peut être une surface ou une ligne. Son rôle dépend aussi de sa composition et des pratiques humaines. |
-| 2–3 | Intensification et déprise | L’enlèvement des haies et l’extension continue des boisements peuvent chacun faire disparaître des contrastes entre milieux. |
-| 3–5 | Reboisements de montagne et trame verte et bleue | Pour évaluer un aménagement, on doit préciser la fonction visée et les effets qu’une carte de la végétation laisse invisibles. |
+Deux parties, dix points chacune. La première demande l'analyse et la synthèse des idées fortes. La seconde demande de développer une idée importante avec des connaissances techniques et scientifiques.
 
-Choisissez un exemple dans chaque ligne du tableau puis expliquez le lien. Ainsi, « deux bois sont reliés sur la photographie aérienne » décrit une forme. « Le sous-bois est interrompu par une chaussée très fréquentée » apporte une information qui peut changer le diagnostic de déplacement d’une espèce. Réservez les connaissances personnelles de cet ordre à la deuxième partie si l’exemple dépasse le dossier.
+Le bilan 2024, commun aux voies, demande de présenter le document, de ne pas suivre son plan, et de ne pas ajouter d'idées en première partie. Le sujet environnement est un seul document. La seconde partie doit annoncer l'idée, puis l'expliquer. Les deux parties sont séparées.
 
-### Proposition rédigée
+Gestion du temps. 40 minutes pour les définitions et les deux politiques. 45 minutes pour la synthèse. 50 minutes pour le développement. 15 minutes pour les noms propres.
 
-Dans la fiche *Structures végétales & paysage*, dirigée par M. Cohen dans le cadre d’un programme de l’IRSTEA, la végétation apparaît à la fois comme l’armature visible d’un territoire et comme le support de processus vivants. Ces deux rôles se combinent avec des usages sociaux, sans toujours se recouvrir.
+## 1ère partie
 
-La structure comprend aussi bien une surface de prairie qu’une ligne d’arbres ou un ensemble de bosquets dispersés. À l’échelle du paysage, la hauteur, la densité et la disposition de ces éléments créent des repères dont l’apparence change au fil des saisons. Une prairie évoque ainsi le pastoralisme. Une oliveraie peut garder sa valeur culturelle jusque dans une ville. La présence d’un végétal renseigne aussi sur les choix qui ont modelé le lieu, depuis les plantations et la sélection d’essences jusqu’à la fauche. Selon leur composition et les modes de reproduction des espèces, ces structures offrent toutefois des ressources très différentes à la faune.
+> [!INDICATION]
+> Le mot structure est plus large qu'une haie. Cherchez ce qui, dans le texte, n'est ni un arbre ni une ligne.
 
-Des trajectoires opposées peuvent aboutir à une même homogénéisation. La mécanisation et la spécialisation des cultures suppriment certains obstacles au travail à grande échelle. À l’inverse, la déprise permet aux ligneux de s’étendre et d’effacer les limites entre milieux autrefois ouverts et boisements. La progression d’une végétation spontanée peut ainsi faire disparaître les habitats de certaines espèces. L’urbanisation produit des effets plus variables. Des trames bocagères de quartiers périphériques ont par exemple été maintenues dans l’ouest de la France. Ces situations invitent à définir ce que l’on cherche à préserver, avant de juger un changement à la seule superficie couverte d’arbres.
+> [!INDICATION]
+> Deux politiques utilisent le végétal autrement. L'une plante des masses. L'autre veut faire circuler. Laquelle laisse la matrice de côté ?
 
-Les politiques publiques rencontrent la même difficulté. En montagne méditerranéenne, des plantations ont réduit les sorties de sédiments des bassins versants concernés, mais des peuplements résineux homogènes et vieillissants soulèvent des questions de diversité, de paysage et d’incendie. La trame verte et bleue privilégie quant à elle les déplacements entre habitats, y compris à travers les paysages ordinaires. Or une bande boisée visible sur une carte peut convenir à une espèce et faire obstacle à une autre. Le milieu traversé, les distances, les routes et la qualité des habitats doivent entrer dans le diagnostic. La trame bleue associe cours d’eau et zones humides et permet aussi le passage de l’eau et des sédiments. Prendre soin du paysage suppose donc de confronter ce que montrent les formes végétales aux usages des habitants et aux fonctions effectivement assurées.
+> [!INDICATION]
+> La formule « la biodiversité n'est pas la nature » vient après la déprise, pas après la trame. À quel constat est-elle attachée ?
 
-## Deuxième partie — Choisir un objectif de gestion du vallon (10 points)
+#### Solution
 
-Partez des pages 2 et 3. La déprise réduit la lisibilité de l’ancien parcellaire tout en permettant la progression spontanée des arbustes. Un développement peut porter sur le devenir d’une prairie visible depuis un village. Choisissez un exemple construit ou une situation réellement observée.
+La synthèse présente la fiche, sans lui inventer une année, puis trois mouvements.
 
-Pour chaque action, donnez à la fois une raison et une limite. Garder une terrasse ouverte préserve une vue et un habitat herbacé, mais il faut pouvoir y intervenir durablement. Conserver une friche voisine permet de maintenir un autre stade de végétation. Un calendrier de fauche différencié n’a d’intérêt que si l’on précise pour quelles plantes ou pour quels animaux on souhaite garder des refuges. Concluez avec deux observations distinctes, l’une sur la vue et l’autre sur le fonctionnement du milieu. Photographier le panorama ne renseigne pas, à lui seul, sur la diversité des plantes du pré.
+Une structure végétale est une organisation, pas un décor d'arbres. Ligneux et herbacées, prairies comprises. Fonctionnement autotrophe, mais origines diverses. Flore gardée, introduite, créée, spontanée. Entretien ou non. Reproduction par la faune, l'eau, le vent ou la gravité. Motifs en lignes, en taches et en semis, à l'échelle du kilomètre, fragmentés ou connexes. Rythmes saisonniers. Lecture culturelle, sociale et économique. Esthétique au sens du bien-être. Les professionnels prennent inégalement en compte le social et l'écologique.
 
-### Proposition rédigée
+Ces formes bougent. Intensification et mécanisation. Spécialisation, dont les céréales méditerranéennes face à l'oléiculture espagnole. Urbanisation en doigts de gant, en front ou dispersée. Bocages gardés à Angers et à Rennes. Olivier maintenu dans le Midi. Déprise. Perte du parcellaire, des murettes et des terrasses. Ligneux partout, y compris près des villages. Homogénéisation, pionnières, pin sylvestre et incendie, régression des milieux ouverts. Depuis les années 1990, la biodiversité n'est pas la nature.
 
-La fiche montre que l’arrêt de la fauche ou du pâturage peut faire disparaître la distinction entre prés, haies et bois. Sur un versant aménagé en terrasses, la fermeture progressive efface aussi des vues et des traces d’usages collectifs. Intervenir suppose de choisir les espaces que l’on souhaite garder ouverts, en tenant compte des habitats que les ligneux en croissance apportent également.
+Deux politiques. La restauration des terrains en montagne, crise torrentielle nommée par Surrell, résineux domaniaux, Espagne des Montes Publicos, Italie des beni inculti. Moins de sédiments à l'exutoire, peuplements âgés, biodiversité modérée, masses sombres, feu à l'interface urbaine. La trame verte et bleue. Corridors, fleuves, zones humides. Linéaire plutôt que matrice. Écologie du paysage depuis la fin des années 1980. Une carte ne prouve pas la fonction. Qualité, morphologie, distance. Choix des espèces, et risque de favoriser pathogènes et invasives. Paysage ordinaire et ville. Corridors contre l'isolement génétique. Barrières routières, matrices hostiles, taches d'habitat. Trame bleue, flux et sédiments, souvent avec la ripisylve.
 
-Prenons un vallon fictif doté d’une prairie, d’une friche arbustive et d’une lisière ancienne. Une photographie prise depuis le village donne une lecture de la succession des plans. La comparer à une photographie ancienne révèle les fenêtres qui se referment. Sur le terrain, la présence de jeunes arbres signale les endroits où la succession végétale a déjà progressé. Cartographier en même temps les prés encore utilisés et interroger les éleveurs permet de voir où une intervention pourrait être durable. Une prairie intacte sur une ancienne carte ne redeviendra pas un pré accessible si son chemin est coupé.
+> [!PIEGE]
+> Réduire la structure à la haie ou à la forêt. Le texte consacre les herbacées, les taches et les semis.
 
-La gestion peut alors conserver la lisière ancienne, rouvrir une terrasse choisie et laisser une friche évoluer ailleurs. Dans le pré, une fauche trop précoce ou partout simultanée réduit les possibilités de floraison et supprime des refuges pour les insectes. Une fauche décalée dans le temps, avec des zones refuges tournantes si le terrain le permet, entretient le milieu ouvert tout en maintenant des ressources pendant la saison. Sur les terrasses déjà envahies par les arbustes, la fauche ordinaire peut être insuffisante. Il faut apprécier l’accès, la pente, les coûts d’entretien et le débouché du fourrage avant de s’engager.
+> [!PIEGE]
+> Présenter le reboisement de la restauration des terrains en montagne comme un retour à la forêt méditerranéenne d'origine. Le texte dit que les plantations de résineux en différaient.
 
-Des photographies reprises du même point montreront si la vue sur le vallon est conservée. Un suivi des plantes de prairie et de la progression des ligneux renseignera sur l’évolution du milieu. Ces mesures, discutées avec les usagers, permettent d’adapter le calendrier ou de laisser une terrasse évoluer si son entretien ne peut plus être assuré. L’objectif paysager prend ainsi la forme d’un entretien négocié et vérifiable dans le temps.
+> [!PIEGE]
+> Donner une date à la fiche, ou corriger en première partie l'orthographe Surrell et le mot tâche. La fiche ne date pas le document. Elle écrit Surrell et « tâches ».
+
+## 2e partie
+
+> [!INDICATION]
+> Une idée suffit. Ici, la haie dessinée n'est pas encore un corridor. Dites ce qu'il faut en plus, et pourquoi plus d'arbres peut appauvrir.
+
+#### Solution
+
+Le développement annonce la dissociation entre structure et fonction. Puis il la précise. Un passage exige un milieu, une largeur et une continuité adaptés à l'espèce. La même haie peut border un champ et ne rien relier. Le choix de l'espèce cible change le diagnostic. Le retour des ligneux après la déprise, pin sylvestre compris, ferme les milieux ouverts et peut augmenter le feu. Les résineux de la restauration retiennent les sédiments sans être crédités d'une forte biodiversité. La matrice hostile, route comprise, compte autant que le trait vert. La trame bleue ajoute l'eau et les sédiments. La fiche ne donne ni largeur type ni liste d'espèces.
+
+> [!METHODE]
+> La connaissance sert l'idée du texte. Elle ne remplace pas la fiche par un cours d'écologie du paysage.
+
+> [!PIEGE]
+> Traiter toute haie comme un corridor, ou toute plantation comme un gain de biodiversité. Le texte sépare les deux.
+
+## Bilan
+
+Notions à revoir. Motifs paysagers et connectivité. Différence entre une structure visible et une fonction écologique. Déprise et espèces de milieux ouverts. Corridor, matrice, trame bleue.
+
+Le même texte vaut pour la thématique environnement et pour les fiches apprentissage et BUT. Le bilan 2024 est commun.

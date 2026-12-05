@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="840" height="270" viewBox="0 0 840 270"><title>Formule topologique du produit de cétolisation D</title><rect width="840" height="270" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<polyline points="27,151 82,119 137,151 192,119 247,151 302,119 357,151 412,119 467,151 516,123" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="539" y="124" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<polyline points="78,120 78,82" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="85,120 85,82" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="82" y="73" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">O</text>
+<polyline points="137,151 137,204 176,228" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="201" y="239" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OEt</text>
+<polyline points="134,204 100,227" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="138,209 104,232" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="89" y="243" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">O</text>
+<polyline points="192,119 192,80" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="192" y="74" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<polyline points="247,151 247,187" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="247" y="208" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<polyline points="302,119 302,80" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="302" y="74" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<polyline points="357,151 357,187" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="357" y="208" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<polyline points="412,119 412,80" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="412" y="74" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<text x="635" y="133" text-anchor="middle" font-family="sans-serif" font-size="29" fill="#182a3a">D</text>
+</svg>

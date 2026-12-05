@@ -4,7 +4,9 @@
 
 **Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
 
-Les questions 1 à 27 sur les carbonates, les analyses de la chaux et la mesure optique du dioxygène sont traitées. La seconde partie, questions 28 à 45, consacrée à une synthèse de toxine, est hors de la couverture de ces deux éditions.
+**Révision (tour 2)** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+
+Les questions 1 à 27 sur la chaux sodée et le capteur à dioxygène ainsi que les questions 28 et 29 sur la stéréochimie sont traitées. Les questions 30 à 45 consacrées à la voie de synthèse de la toxine sont hors couverture.
 
 ## Carbonatation et thermodynamique
 
@@ -270,3 +272,23 @@ Le maximum principal d’absorbance se situe légèrement au-dessus de 400 nm, v
 #### Solution
 
 Dans le domaine étalonné et à la température de calibration, la loi est affine de pente positive. Avec la référence $\tau_0$ et la pente connues, la mesure de $\tau$ donne $p(\mathrm O_2)=(\tau_0/\tau-1)/K_{SV}$. Chaque temps de vie du domaine correspond donc à une pression partielle unique. C’est cette calibration univoque qui fait du dispositif un capteur quantitatif.
+
+## Dénombrement et reconnaissance stéréochimique
+
+### Question 28 — Nombre de stéréoisomères
+
+> [!INDICATION]
+> Vérifier si la double liaison terminale porte deux substituants distincts sur ses deux carbones.
+
+#### Solution
+
+La molécule de la figure 7 possède cinq carbones tétraédriques stéréogènes indépendants. L’alcène terminal possède un carbone portant deux H, ce qui exclut l’isomérie E/Z sur cette liaison. En l’absence de symétrie interne, il y a donc $2^5=32$ configurations possibles.
+
+### Question 29 — Stéréochimie et reconnaissance biologique
+
+> [!INDICATION]
+> Comparer deux stéréoisomères qui interagissent avec le même site biologique chiral.
+
+#### Solution
+
+Un récepteur biologique présente un environnement tridimensionnel chiral. Deux stéréoisomères peuvent donc former avec lui des interactions distinctes, avec des affinités et des effets différents. Une mesure sur un mélange ne caractérise pas séparément l’activité du stéréoisomère étudié.

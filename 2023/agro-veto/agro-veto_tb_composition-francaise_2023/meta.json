@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_tb_composition-francaise_2023",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Composition française",
+    "annee": 2023
+  },
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Trois exercices traités selon le sujet et le rapport. Résumé original de 153 mots selon le décompte typographique, deux emplois de l’expression expliqués, développement croisant les œuvres au programme."
+    }
+  ],
+  "questions": 3,
+  "sources": {
+    "references": [],
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/atb_sp_0223_francais.pdf",
+    "sujet_sha256": "56e50ab6e6c36ab14121047d0a6a06ea5ef5e5a84fc0a55cf55a8cfabc75422c",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_francais_a-tb_2023_pub.pdf",
+    "rapport_sha256": "088d4f9face673e0624a1a027e3766c0f0df56f523d9b80850c46381a93cb502"
+  }
+}

@@ -1,59 +1,74 @@
-# Agro-Véto Apprentissage — Analyse et synthèse, biologie, biotechnologie, santé 2024 · Corrigé guidé
+# Agro-Véto Apprentissage — Analyse et synthèse, biologie biotechnologie santé 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6 (Codex) · déclinaison et effort non renseignés · vitesse non renseignée
+**Rédaction** · grok-4.7 · effort non renseigné · vitesse non renseignée
+
+**Relecture** · grok-4.7 · effort non renseigné · vitesse non renseignée
 
 ## Présentation du sujet
 
-Le dossier réunit un article de Mehdi Harmi sur les moisissures des fromages et un article de Nathalie Blanc sur la diversité microbienne des levains. Les deux articles doivent entrer dans la première partie. Le développement peut porter sur une idée scientifique ou technique de l’un d’eux. Les 2 h 30 se partagent entre deux travaux de même poids. Identifier le thème biologie, biotechnologie, santé en tête de copie, puis donner un intitulé visible à chacune des deux parties.
+Épreuve d'analyse et de synthèse, thématique biologie, biotechnologie, santé, session 2024. Code APP/BTS/BUT 0124 BS. Le même sujet est donné aux voies apprentissage, BTSA-BTS et BUT. Durée 2 h 30. Le dossier contient deux articles. Mehdi Harmi, « Le roquefort et le camembert en voie d'extinction ? », CNRS Le Journal, janvier 2024. Nathalie Blanc, « Le monde des pains au levain », Sciences Ouest, février 2017.
 
-> [!JURY]
-> Le bilan 2024 des concours BUT et BTSA-BTS, associé à ce sujet dans le registre, demande de relier les deux articles dans une synthèse. Le jury apprécie deux parties bien identifiées et attend ensuite un développement personnel qui approfondit une idée importante avec des connaissances scientifiques et techniques.
+Deux parties, dix points chacune. La première demande l'analyse et la synthèse des idées fortes des documents. La seconde demande de développer une idée importante de l'un des deux documents, avec des connaissances techniques et scientifiques.
 
-## Première partie — Analyse et synthèse (10 points)
+Le bilan 2024 dit que les sujets à deux articles ont poussé des candidats à résumer chaque texte à part. La consigne est une synthèse. Le bilan reprend les mêmes règles qu'en 2025. Présenter les auteurs, les années et le type de document. Peu de citations, entre guillemets. Ne pas suivre le plan des articles. Ne pas ajouter d'idées en première partie. En seconde partie, une idée liée au thème, quelques lignes d'annonce, puis des connaissances. Les deux parties sont séparées.
+
+Gestion du temps. 40 minutes pour relever les noms, les dates et les quatre populations. 45 minutes pour la synthèse commune. 50 minutes pour le développement. 15 minutes pour relire.
+
+## 1ère partie
 
 > [!INDICATION]
-> Sur le brouillon, relier un résultat de chaque article à un même enjeu. Que rapprochent la population découverte dans le bleu de Termignon et les nouvelles levures trouvées chez les boulangers ?
+> Les deux articles ne se suivent pas. Cherchez ce qui est commun. Une fabrication qui copie toujours la même souche, une diversité encore trouvée chez des artisans, et deux façons de conserver.
 
 > [!INDICATION]
-> Relever ensuite une différence de statut. Dans le fromage, des difficultés de production de spores sont observées. Dans le levain, l’effet du terroir est encore à l’étude.
+> Les deux AOP ne jouent pas le même rôle. Laquelle garde plusieurs souches, laquelle interdit les autres ?
+
+> [!INDICATION]
+> Le projet Bakery n'a pas encore démontré un terroir du pain. Qu'est-ce qui est un résultat, qu'est-ce qui est un essai en cours ?
+
+#### Solution
+
+La synthèse présente les deux articles, puis suit quatre mouvements communs.
+
+La domestication a rétréci les ferments. Critères industriels pour les moisissures. Vitesse, goût, absence de mycotoxines, couleurs attendues. Multiplication asexuée et lignées clonales. Mutations défavorables non compensées, quasi-infertilité. Pour le pain, trente ans d'équipements et l'hypothèse d'un appauvrissement des levains. Saccharomyces cerevisiae est peu présente chez les artisans.
+
+L'ampleur dépend de la règle. Quatre populations de P. roqueforti. Deux sauvages, deux fromagères. L'AOP Roquefort garde plusieurs souches. Les autres bleus n'ont qu'une lignée, et les petits producteurs achètent leurs spores. P. camemberti, mutant blanc de 1898, bries puis camemberts en 1902, une seule souche dans le monde. Croûtes encore colorées jusque dans les années 1950, puis souche albinos duveteuse, perte des spores asexuées. L'AOP camembert impose cette espèce. Geotrichum candidum compense, lui aussi choisi blanc.
+
+Des populations locales existent encore. Bleu de Termignon, génome séquencé par Ropars et Giraud. P. biforme dans le lait cru. Projet Bakery, environ quarante levains, 32 en bio. Lactobacillus sanfranciscensis majoritaire. Kazachstania diverse, deux espèces nouvelles. Essai breton sur quatre terroirs, mêmes blés, trois variétés anciennes et trois modernes. Le terroir du pain reste une attente.
+
+Conserver n'est pas figer. 556 collections dans 68 pays, accès facile, starters, recherche, gel évolutif, données pauvres. Conservation in situ, populations qui continuent de s'adapter aux pratiques et aux lieux. L'édition d'un gène, demandée par des industriels pour faire sporuler le camembert, est pour Giraud une sélection de plus. Le mangeur est dans le tri. Couleurs et textures variables, acidité du levain, pain de mie, sans gluten, lien avec le boulanger. La consommation de pain baisse et pourrait reprendre.
 
 > [!PIEGE]
-> Le *Penicillium* des fromages est une moisissure, les levures sont d’autres champignons et les bactéries lactiques appartiennent à un autre groupe. Une espèce peut réunir plusieurs souches. Ces distinctions permettent d’expliquer quelle diversité est menacée.
+> Faire deux résumés successifs. Le bilan 2024 le signale comme l'erreur des sujets à deux articles.
 
-### Proposition de synthèse
+> [!PIEGE]
+> Donner le terroir du pain ou le sauvetage des bleus pour acquis. Termignon est une piste si l'on accepte le sexe et la variabilité. L'essai breton est devant.
 
-La croûte blanche d’un camembert ou l’acidité d’un pain au levain paraissent relever d’une tradition immuable. Deux articles de vulgarisation montrent pourtant combien ces qualités dépendent d’organismes vivants et des choix des producteurs. En janvier 2024, Mehdi Harmi décrit pour *CNRS Le Journal* la fragilité de certains ferments fromagers. Dans *Sciences Ouest* en février 2017, Nathalie Blanc présente une enquête sur la diversité microbienne des levains français. Les deux textes interrogent la capacité d’une filière à maintenir cette diversité quand elle recherche des produits réguliers.
+> [!PIEGE]
+> Corriger en première partie le mot « extinction » ou expliquer le ratchet de Muller. Ces précisions sont pour la seconde partie.
 
-Une apparence constante, une croissance rapide ou une conduite plus prévisible représentent des avantages commerciaux. Mais leur recherche peut restreindre le nombre de souches employées. Chez les fromagers, l’achat auprès des mêmes fournisseurs a diffusé une lignée de *Penicillium roqueforti* particulièrement pauvre en diversité, alors que le roquefort d’appellation conserve plusieurs souches. Le cas du camembert est encore plus marqué. Pour obtenir une croûte blanche et duveteuse, les fabricants ont privilégié une lignée de *Penicillium camemberti*. Multipliée à l’identique, elle fournit désormais difficilement les spores nécessaires à la fabrication. L’équipement et les pratiques des boulangeries ont eux aussi évolué vers une certaine uniformité. Leurs effets sur la diversité des levains constituent, dans le second article, une question de recherche.
-
-Les pratiques locales révèlent cependant des ressources que cette uniformisation masque. Une population de *P. roqueforti* jusqu’alors inconnue a été identifiée dans le bleu de Termignon. Chez une quarantaine de boulangers, le projet Bakery a trouvé une bactérie lactique commune à de nombreux levains mais aussi une diversité de levures, dont deux espèces de *Kazachstania* jusqu’alors non décrites. La levure boulangère commerciale, pourtant familière, était peu représentée dans ces levains. Les chercheurs étudient les rôles respectifs des blés, du lieu et des pratiques. Le lien avec un terroir du pain reste à établir.
-
-Les deux enquêtes conduisent à distinguer conservation et uniformité. Une collection rend une souche disponible pour la recherche ou la fabrication, mais elle fixe un échantillon à un instant donné. La diversité continue d’évoluer lorsqu’elle est entretenue dans les ateliers, avec leurs matières premières, leurs savoir-faire et leurs clientèles. L’exemple de Termignon ouvre des perspectives pour les fromages bleus et celui d’une espèce proche du ferment du camembert invite à reconsidérer les normes de couleur et de goût. Dans les deux filières, producteurs et consommateurs ont ainsi un rôle à jouer. Accepter des différences entre lots peut contribuer à préserver les ressources biologiques qui donnent leur identité aux produits.
-
-## Deuxième partie — Développement scientifique et technique (10 points)
+## 2e partie
 
 > [!INDICATION]
-> Imaginer deux levains contenant les trois mêmes espèces, mais dans des proportions différentes. Quel résultat donnerait un simple comptage des espèces ? Pourrait-on en déduire qu’ils représentent la même diversité ?
+> Choisissez une idée d'un seul document. Ici, la copie clonale et le sexe. Distinguez l'infertilité sexuelle et la perte des spores asexuées. Ce ne sont pas le même défaut.
+
+#### Solution
+
+Le développement annonce la phrase de Giraud. La lignée unique accumule des mutations délétères. Elle devient quasi infertile. Pour le camembert, elle ne sporule même plus assez. Un gène retouché ne reconstitue pas une population.
+
+La suite explique le mécanisme. Chaque génération clonale recopie le génome. Les mutations qui abîment une protéine s'ajoutent tant que le clone est le seul propagé. Dans une population finie, le hasard peut éliminer les individus les moins chargés. Le fardeau minimal ne redescend plus. Le sexe recombine deux génomes. Un descendant peut porter moins de mutations que chacun de ses parents. Le bleu de Termignon ne sert que s'il peut se croiser, et le croisement rend le fromage variable.
+
+Deux pertes du camembert. Plus de sexe, donc plus de brassage. Plus assez de spores asexuées, donc plus assez d'inoculum. Réparer la sporulation multiplie la même souche. P. biforme, dans le lait cru, apporte d'autres génomes et d'autres couleurs. La collection décrite dans le second article fige des individus. Elle ne fait pas ce brassage.
 
 > [!METHODE]
-> Remonter de l’observation à ce qu’elle permet de conclure. Distinguer une liste d’espèces, leurs abondances, la diversité des souches et les limites de l’échantillon. Relier ensuite une de ces distinctions à la conservation en collection ou chez l’artisan.
+> La seconde partie prend une idée d'un seul des deux documents. Une connaissance explique cette idée. Elle ne recommence pas l'autre article.
 
-### Proposition de développement
-
-### Que conserve-t-on de la diversité d’une communauté microbienne ?
-
-Le projet Bakery retrouve fréquemment une même bactérie dans les levains français tout en y découvrant des levures encore inconnues. Ces résultats illustrent deux sens du mot « diversité ». Pour savoir ce qu’une collection permet de conserver, il faut distinguer les espèces identifiées, leurs proportions dans chaque levain et les différences qui existent au sein d’une espèce.
-
-Supposons que deux artisans possèdent chacun trois espèces de levures. Chez le premier, elles sont représentées de façon comparable. Chez le second, une seule espèce domine presque tout l’ensemble. La richesse spécifique, qui compte les espèces différentes, vaut trois dans les deux cas. Un indicateur qui prend en compte leurs abondances les distingue. La différence importe pour la conservation. Un échantillon limité du levain très déséquilibré risque de manquer son espèce la plus rare. L’absence de détection dans un échantillon devient alors une information à interpréter avec prudence.
-
-L’appartenance à une même espèce laisse aussi place à des différences héréditaires entre souches. Le cas des fromages bleus l’illustre. Conserver un unique représentant de *Penicillium roqueforti* laisse de côté la diversité qui distingue la population du roquefort de celle découverte à Termignon. À l’inverse, archiver plusieurs fois un même clone augmente le nombre de pièces dans la collection sans augmenter dans la même mesure la variété génétique représentée. Il faut donc documenter l’origine de chaque entrée et le contexte dans lequel elle a été observée.
-
-Pour comparer les levains d’artisans, il serait utile d’associer à chaque observation la provenance de la farine, le lieu et les pratiques boulangères. Si tous les artisans d’un terroir emploient une variété ancienne et tous ceux d’un autre une variété moderne, une différence entre levains peut tenir à l’un ou à l’autre facteur. Retrouver la même variété dans plusieurs lieux, et plusieurs variétés dans un même lieu, aide à séparer les effets possibles. Des observations répétées à des dates distinctes permettent aussi de distinguer une différence durable d’une variation ponctuelle.
-
-Une collection bien documentée offre ainsi des points de comparaison datés. L’observation des communautés encore employées dans les ateliers montre ce qui change avec les matières premières et les usages. Associer les deux démarches permet de conserver et d’interpréter une diversité que le seul décompte des espèces décrirait imparfaitement.
+> [!PIEGE]
+> Présenter l'édition génomique comme interdite, ou le bleu de Termignon comme déjà croisé aux souches industrielles. L'article dit que le croisement est une condition, et que modifier un gène ne répond pas au manque de diversité.
 
 ## Bilan
 
-Vérifiez que la première partie relie les cultures microbiennes à leurs usages et à leur conservation. Dans la seconde, précisez chaque fois si vous comparez des espèces, des souches ou des communautés.
+Notions à revoir. Différence entre multiplication végétative, spores asexuées et reproduction sexuée. Accumulation de mutations délétères dans un clone. Recombinaison. Conservation ex situ et in situ.
+
+Le même corrigé vaut pour les fiches BTSA-BTS et BUT. Le sujet et le bilan sont communs. Le bilan 2024 compte 790 candidats pour le concours BUT, BTSA et BTS. Il ne détaille pas l'apprentissage.

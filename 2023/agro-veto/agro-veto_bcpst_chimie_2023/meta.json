@@ -43,12 +43,12 @@
       "24",
       "25",
       "26",
-      "27"
+      "27",
+      "28",
+      "29"
     ],
     "questions_partiellement_traitees": [],
     "questions_non_traitees": [
-      "28",
-      "29",
       "30",
       "31",
       "32",
@@ -66,9 +66,9 @@
       "44",
       "45"
     ],
-    "precision": "Les questions 1 à 27 sur les carbonates, les analyses de la chaux et la mesure optique du dioxygène sont traitées. La seconde partie, questions 28 à 45, consacrée à une synthèse de toxine, est hors de la couverture de ces deux éditions."
+    "precision": "Les questions 1 à 27 sur la chaux sodée et le capteur à dioxygène ainsi que les questions 28 et 29 sur la stéréochimie sont traitées. Les questions 30 à 45 consacrées à la voie de synthèse de la toxine sont hors couverture."
   },
-  "date_revision": "2026-11-25",
+  "date_revision": "2026-12-05",
   "figures": [
     {
       "question": "11",
@@ -108,6 +108,18 @@
       "date": "2026-11-25",
       "modifications": true,
       "perimetre": "Rédaction originale des questions 1–27 dans les deux éditions à partir du sujet officiel et du rapport. Lecture des courbes pH-métriques, thermogravimétriques, spectrales et de calibration à 5 °C. Cinq figures originales, bilans, analyse dimensionnelle et vérification des ordres de grandeur. Questions 28–45 délimitées hors couverture."
+    },
+    {
+      "phase": "revision",
+      "tour": 2,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Extension aux Q28 et Q29 après lecture de la figure 7 du sujet et des commentaires du jury. Les Q1–27 et les cinq figures proviennent de la rédaction initiale."
     }
   ]
 }

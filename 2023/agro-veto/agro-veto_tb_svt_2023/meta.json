@@ -1,0 +1,59 @@
+{
+  "slug": "agro-veto_tb_svt_2023",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "SVT",
+    "annee": 2023
+  },
+  "questions": 26,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/q2-protocadherines.svg",
+      "question": "2.1",
+      "legende": "Expansions des protocadhérines sur l’arbre de l’annexe 1"
+    },
+    {
+      "fichier": "figures/q4-commande-motrice.svg",
+      "question": "4.7",
+      "legende": "Commande centrale, programme périphérique et retour visuel"
+    },
+    {
+      "fichier": "figures/q8-substitutions.svg",
+      "question": "8.1",
+      "legende": "Marquage des colonnes du site de liaison et de la boucle"
+    },
+    {
+      "fichier": "figures/q9-topologie.svg",
+      "question": "9",
+      "legende": "Orientation de la sous-unité mature dans la membrane"
+    },
+    {
+      "fichier": "figures/q11-complexe.svg",
+      "question": "11.2",
+      "legende": "Lien entre le marqueur de capture et le marqueur de détection"
+    }
+  ],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction des deux éditions sur le sujet TB 2023 ; contrôle de la numérotation et lecture du rapport de jury correspondant."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/atb_sp_0123_svt.pdf",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_svt_a-tb_2023_pub.pdf",
+    "sujet_sha256": "93c61b4fa72bb9b3a68a86dfa9070fcf8bbfc03513d5329e7c8964f6beb81d38",
+    "rapport_sha256": "3a6199ac4d7c9eb43e55ee5d5ac1e46df49845c743228d762cb2c9931dda9249",
+    "annexe": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/atb_sp_0123_svtannexe-1.pdf",
+    "annexe_sha256": "27d00c7c7110aa727b32ba194481c82cfb5dd5d41f37ec128a35e5f7dd1334ad"
+  }
+}

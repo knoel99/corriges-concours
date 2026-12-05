@@ -1,0 +1,51 @@
+{
+  "slug": "agro-veto_apprentissage_anglais_2023",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Anglais",
+    "annee": 2023
+  },
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Expression écrite traitée en 172 mots. Le sujet d’errata et le rapport sont vérifiés. Les huit choix de l’oral restent en attente de l’enregistrement ou d’une transcription complète."
+    }
+  ],
+  "questions": 9,
+  "sources": {
+    "references": [
+      "https://www.concours-agro-veto.fr/archives-sujets-rapports/sujets-rapports-concours-apprentissage"
+    ],
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/app_anglais_sp_2023_errata.pdf",
+    "sujet_sha256": "113bd7d966771b96f4b78f60dcc823a6cd8f44117b6af9301ad1aeb3cce1c17a",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_apprentissage_2023_anglais.pdf",
+    "rapport_sha256": "3bce46f34f69db6f436653b0a2a248696861b7071dd1d00c9b4e79da384e98e4"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "II — Expression écrite"
+    ],
+    "questions_non_traitees": [
+      "I — Q1",
+      "I — Q2",
+      "I — Q3",
+      "I — Q4",
+      "I — Q5",
+      "I — Q6",
+      "I — Q7",
+      "I — Q8"
+    ],
+    "motif": "Expression écrite traitée en 172 mots. Le sujet d’errata et le rapport sont vérifiés. Les huit choix de l’oral restent en attente de l’enregistrement ou d’une transcription complète."
+  }
+}

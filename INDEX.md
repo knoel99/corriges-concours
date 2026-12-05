@@ -22,27 +22,34 @@
 | 2026 | Agrégation | Physique | Composition de physique | [md](2026/agregation/agregation_physique_composition-de-physique_2026/brut.md) | [md](2026/agregation/agregation_physique_composition-de-physique_2026/guide.md) |
 | 2025 | Agrégation | Physique | Problème de physique | [md](2025/agregation/agregation_physique_probleme-de-physique_2025/brut.md) | [md](2025/agregation/agregation_physique_probleme-de-physique_2025/guide.md) |
 | 2026 | Agrégation | Physique | Problème de physique | [md](2026/agregation/agregation_physique_probleme-de-physique_2026/brut.md) | [md](2026/agregation/agregation_physique_probleme-de-physique_2026/guide.md) |
+| 2023 | Agro-Véto | Apprentissage | Analyse et synthèse, agroalimentaire | [md](2023/agro-veto/agro-veto_apprentissage_analyse-et-synthese-agroalimentaire_2023/brut.md) | [md](2023/agro-veto/agro-veto_apprentissage_analyse-et-synthese-agroalimentaire_2023/guide.md) |
 | 2024 | Agro-Véto | Apprentissage | Analyse et synthèse, agroalimentaire | [md](2024/agro-veto/agro-veto_apprentissage_analyse-et-synthese-agroalimentaire_2024/brut.md) | [md](2024/agro-veto/agro-veto_apprentissage_analyse-et-synthese-agroalimentaire_2024/guide.md) |
 | 2025 | Agro-Véto | Apprentissage | Analyse et synthèse, agroalimentaire | [md](2025/agro-veto/agro-veto_apprentissage_analyse-et-synthese-agroalimentaire_2025/brut.md) | [md](2025/agro-veto/agro-veto_apprentissage_analyse-et-synthese-agroalimentaire_2025/guide.md) |
 | 2026 | Agro-Véto | Apprentissage | Analyse et synthèse, agroalimentaire | [md](2026/agro-veto/agro-veto_apprentissage_analyse-et-synthese-agroalimentaire_2026/brut.md) | [md](2026/agro-veto/agro-veto_apprentissage_analyse-et-synthese-agroalimentaire_2026/guide.md) |
 | 2024 | Agro-Véto | Apprentissage | Analyse et synthèse, biologie biotechnologie santé | [md](2024/agro-veto/agro-veto_apprentissage_analyse-et-synthese-biologie-biotechnologie-sante_2024/brut.md) | [md](2024/agro-veto/agro-veto_apprentissage_analyse-et-synthese-biologie-biotechnologie-sante_2024/guide.md) |
 | 2025 | Agro-Véto | Apprentissage | Analyse et synthèse, biologie biotechnologie santé | [md](2025/agro-veto/agro-veto_apprentissage_analyse-et-synthese-biologie-biotechnologie-sante_2025/brut.md) | [md](2025/agro-veto/agro-veto_apprentissage_analyse-et-synthese-biologie-biotechnologie-sante_2025/guide.md) |
 | 2026 | Agro-Véto | Apprentissage | Analyse et synthèse, biologie biotechnologie santé | [md](2026/agro-veto/agro-veto_apprentissage_analyse-et-synthese-biologie-biotechnologie-sante_2026/brut.md) | [md](2026/agro-veto/agro-veto_apprentissage_analyse-et-synthese-biologie-biotechnologie-sante_2026/guide.md) |
+| 2023 | Agro-Véto | Apprentissage | Analyse et synthèse, environnement | [md](2023/agro-veto/agro-veto_apprentissage_analyse-et-synthese-environnement_2023/brut.md) | [md](2023/agro-veto/agro-veto_apprentissage_analyse-et-synthese-environnement_2023/guide.md) |
 | 2024 | Agro-Véto | Apprentissage | Analyse et synthèse, environnement | [md](2024/agro-veto/agro-veto_apprentissage_analyse-et-synthese-environnement_2024/brut.md) | [md](2024/agro-veto/agro-veto_apprentissage_analyse-et-synthese-environnement_2024/guide.md) |
 | 2025 | Agro-Véto | Apprentissage | Analyse et synthèse, environnement | [md](2025/agro-veto/agro-veto_apprentissage_analyse-et-synthese-environnement_2025/brut.md) | [md](2025/agro-veto/agro-veto_apprentissage_analyse-et-synthese-environnement_2025/guide.md) |
 | 2026 | Agro-Véto | Apprentissage | Analyse et synthèse, environnement | [md](2026/agro-veto/agro-veto_apprentissage_analyse-et-synthese-environnement_2026/brut.md) | [md](2026/agro-veto/agro-veto_apprentissage_analyse-et-synthese-environnement_2026/guide.md) |
+| 2023 | Agro-Véto | Apprentissage | Analyse et synthèse, paysage | [md](2023/agro-veto/agro-veto_apprentissage_analyse-et-synthese-paysage_2023/brut.md) | [md](2023/agro-veto/agro-veto_apprentissage_analyse-et-synthese-paysage_2023/guide.md) |
 | 2024 | Agro-Véto | Apprentissage | Analyse et synthèse, paysage | [md](2024/agro-veto/agro-veto_apprentissage_analyse-et-synthese-paysage_2024/brut.md) | [md](2024/agro-veto/agro-veto_apprentissage_analyse-et-synthese-paysage_2024/guide.md) |
 | 2025 | Agro-Véto | Apprentissage | Analyse et synthèse, paysage | [md](2025/agro-veto/agro-veto_apprentissage_analyse-et-synthese-paysage_2025/brut.md) | [md](2025/agro-veto/agro-veto_apprentissage_analyse-et-synthese-paysage_2025/guide.md) |
 | 2026 | Agro-Véto | Apprentissage | Analyse et synthèse, paysage | [md](2026/agro-veto/agro-veto_apprentissage_analyse-et-synthese-paysage_2026/brut.md) | [md](2026/agro-veto/agro-veto_apprentissage_analyse-et-synthese-paysage_2026/guide.md) |
+| 2023 | Agro-Véto | Apprentissage | Analyse et synthèse, productions animales | [md](2023/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-animales_2023/brut.md) | [md](2023/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-animales_2023/guide.md) |
 | 2024 | Agro-Véto | Apprentissage | Analyse et synthèse, productions animales | [md](2024/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-animales_2024/brut.md) | [md](2024/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-animales_2024/guide.md) |
 | 2025 | Agro-Véto | Apprentissage | Analyse et synthèse, productions animales | [md](2025/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-animales_2025/brut.md) | [md](2025/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-animales_2025/guide.md) |
 | 2026 | Agro-Véto | Apprentissage | Analyse et synthèse, productions animales | [md](2026/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-animales_2026/brut.md) | [md](2026/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-animales_2026/guide.md) |
+| 2023 | Agro-Véto | Apprentissage | Analyse et synthèse, productions végétales | [md](2023/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-vegetales_2023/brut.md) | [md](2023/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-vegetales_2023/guide.md) |
 | 2024 | Agro-Véto | Apprentissage | Analyse et synthèse, productions végétales | [md](2024/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-vegetales_2024/brut.md) | [md](2024/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-vegetales_2024/guide.md) |
 | 2025 | Agro-Véto | Apprentissage | Analyse et synthèse, productions végétales | [md](2025/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-vegetales_2025/brut.md) | [md](2025/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-vegetales_2025/guide.md) |
 | 2026 | Agro-Véto | Apprentissage | Analyse et synthèse, productions végétales | [md](2026/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-vegetales_2026/brut.md) | [md](2026/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-vegetales_2026/guide.md) |
+| 2023 | Agro-Véto | Apprentissage | Anglais | [md](2023/agro-veto/agro-veto_apprentissage_anglais_2023/brut.md) | [md](2023/agro-veto/agro-veto_apprentissage_anglais_2023/guide.md) |
 | 2024 | Agro-Véto | Apprentissage | Anglais | [md](2024/agro-veto/agro-veto_apprentissage_anglais_2024/brut.md) | [md](2024/agro-veto/agro-veto_apprentissage_anglais_2024/guide.md) |
 | 2025 | Agro-Véto | Apprentissage | Anglais | [md](2025/agro-veto/agro-veto_apprentissage_anglais_2025/brut.md) | [md](2025/agro-veto/agro-veto_apprentissage_anglais_2025/guide.md) |
 | 2026 | Agro-Véto | Apprentissage | Anglais | [md](2026/agro-veto/agro-veto_apprentissage_anglais_2026/brut.md) | [md](2026/agro-veto/agro-veto_apprentissage_anglais_2026/guide.md) |
+| 2023 | Agro-Véto | BCPST | Allemand | [md](2023/agro-veto/agro-veto_bcpst_allemand_2023/brut.md) | [md](2023/agro-veto/agro-veto_bcpst_allemand_2023/guide.md) |
 | 2024 | Agro-Véto | BCPST | Allemand | [md](2024/agro-veto/agro-veto_bcpst_allemand_2024/brut.md) | [md](2024/agro-veto/agro-veto_bcpst_allemand_2024/guide.md) |
 | 2025 | Agro-Véto | BCPST | Allemand | [md](2025/agro-veto/agro-veto_bcpst_allemand_2025/brut.md) | [md](2025/agro-veto/agro-veto_bcpst_allemand_2025/guide.md) |
 | 2026 | Agro-Véto | BCPST | Allemand | [md](2026/agro-veto/agro-veto_bcpst_allemand_2026/brut.md) | [md](2026/agro-veto/agro-veto_bcpst_allemand_2026/guide.md) |
@@ -61,6 +68,7 @@
 | 2025 | Agro-Véto | BCPST | Chimie | [md](2025/agro-veto/agro-veto_bcpst_chimie_2025/brut.md) | [md](2025/agro-veto/agro-veto_bcpst_chimie_2025/guide.md) |
 | 2026 | Agro-Véto | BCPST | Chimie | [md](2026/agro-veto/agro-veto_bcpst_chimie_2026/brut.md) | [md](2026/agro-veto/agro-veto_bcpst_chimie_2026/guide.md) |
 | 2022 | Agro-Véto | BCPST | Composition de français | [md](2022/agro-veto/agro-veto_bcpst_composition-de-francais_2022/brut.md) | [md](2022/agro-veto/agro-veto_bcpst_composition-de-francais_2022/guide.md) |
+| 2023 | Agro-Véto | BCPST | Espagnol | [md](2023/agro-veto/agro-veto_bcpst_espagnol_2023/brut.md) | [md](2023/agro-veto/agro-veto_bcpst_espagnol_2023/guide.md) |
 | 2024 | Agro-Véto | BCPST | Espagnol | [md](2024/agro-veto/agro-veto_bcpst_espagnol_2024/brut.md) | [md](2024/agro-veto/agro-veto_bcpst_espagnol_2024/guide.md) |
 | 2025 | Agro-Véto | BCPST | Espagnol | [md](2025/agro-veto/agro-veto_bcpst_espagnol_2025/brut.md) | [md](2025/agro-veto/agro-veto_bcpst_espagnol_2025/guide.md) |
 | 2026 | Agro-Véto | BCPST | Espagnol | [md](2026/agro-veto/agro-veto_bcpst_espagnol_2026/brut.md) | [md](2026/agro-veto/agro-veto_bcpst_espagnol_2026/guide.md) |
@@ -68,6 +76,7 @@
 | 2024 | Agro-Véto | BCPST | Humanités | [md](2024/agro-veto/agro-veto_bcpst_humanites_2024/brut.md) | [md](2024/agro-veto/agro-veto_bcpst_humanites_2024/guide.md) |
 | 2025 | Agro-Véto | BCPST | Humanités | [md](2025/agro-veto/agro-veto_bcpst_humanites_2025/brut.md) | [md](2025/agro-veto/agro-veto_bcpst_humanites_2025/guide.md) |
 | 2026 | Agro-Véto | BCPST | Humanités | [md](2026/agro-veto/agro-veto_bcpst_humanites_2026/brut.md) | [md](2026/agro-veto/agro-veto_bcpst_humanites_2026/guide.md) |
+| 2023 | Agro-Véto | BCPST | Italien | [md](2023/agro-veto/agro-veto_bcpst_italien_2023/brut.md) | [md](2023/agro-veto/agro-veto_bcpst_italien_2023/guide.md) |
 | 2024 | Agro-Véto | BCPST | Italien | [md](2024/agro-veto/agro-veto_bcpst_italien_2024/brut.md) | [md](2024/agro-veto/agro-veto_bcpst_italien_2024/guide.md) |
 | 2025 | Agro-Véto | BCPST | Italien | [md](2025/agro-veto/agro-veto_bcpst_italien_2025/brut.md) | [md](2025/agro-veto/agro-veto_bcpst_italien_2025/guide.md) |
 | 2026 | Agro-Véto | BCPST | Italien | [md](2026/agro-veto/agro-veto_bcpst_italien_2026/brut.md) | [md](2026/agro-veto/agro-veto_bcpst_italien_2026/guide.md) |
@@ -131,28 +140,37 @@
 | 2025 | Agro-Véto | BUT | Anglais | [md](2025/agro-veto/agro-veto_but_anglais_2025/brut.md) | [md](2025/agro-veto/agro-veto_but_anglais_2025/guide.md) |
 | 2026 | Agro-Véto | BUT | Anglais | [md](2026/agro-veto/agro-veto_but_anglais_2026/brut.md) | [md](2026/agro-veto/agro-veto_but_anglais_2026/guide.md) |
 | 2026 | Agro-Véto | BUT | QCM | [md](2026/agro-veto/agro-veto_but_qcm_2026/brut.md) | [md](2026/agro-veto/agro-veto_but_qcm_2026/guide.md) |
+| 2023 | Agro-Véto | Licence | Biologie | [md](2023/agro-veto/agro-veto_licence_biologie_2023/brut.md) | [md](2023/agro-veto/agro-veto_licence_biologie_2023/guide.md) |
 | 2024 | Agro-Véto | Licence | Biologie | [md](2024/agro-veto/agro-veto_licence_biologie_2024/brut.md) | [md](2024/agro-veto/agro-veto_licence_biologie_2024/guide.md) |
+| 2023 | Agro-Véto | Licence | Chimie | [md](2023/agro-veto/agro-veto_licence_chimie_2023/brut.md) | [md](2023/agro-veto/agro-veto_licence_chimie_2023/guide.md) |
 | 2024 | Agro-Véto | Licence | Chimie | [md](2024/agro-veto/agro-veto_licence_chimie_2024/brut.md) | [md](2024/agro-veto/agro-veto_licence_chimie_2024/guide.md) |
 | 2025 | Agro-Véto | Licence | Chimie | [md](2025/agro-veto/agro-veto_licence_chimie_2025/brut.md) | [md](2025/agro-veto/agro-veto_licence_chimie_2025/guide.md) |
 | 2026 | Agro-Véto | Licence | Chimie | [md](2026/agro-veto/agro-veto_licence_chimie_2026/brut.md) | [md](2026/agro-veto/agro-veto_licence_chimie_2026/guide.md) |
+| 2023 | Agro-Véto | TB | Algorithmique et informatique | [md](2023/agro-veto/agro-veto_tb_algorithmique-et-informatique_2023/brut.md) | [md](2023/agro-veto/agro-veto_tb_algorithmique-et-informatique_2023/guide.md) |
 | 2024 | Agro-Véto | TB | Algorithmique et informatique | [md](2024/agro-veto/agro-veto_tb_algorithmique-et-informatique_2024/brut.md) | [md](2024/agro-veto/agro-veto_tb_algorithmique-et-informatique_2024/guide.md) |
 | 2025 | Agro-Véto | TB | Algorithmique et informatique | [md](2025/agro-veto/agro-veto_tb_algorithmique-et-informatique_2025/brut.md) | [md](2025/agro-veto/agro-veto_tb_algorithmique-et-informatique_2025/guide.md) |
 | 2026 | Agro-Véto | TB | Algorithmique et informatique | [md](2026/agro-veto/agro-veto_tb_algorithmique-et-informatique_2026/brut.md) | [md](2026/agro-veto/agro-veto_tb_algorithmique-et-informatique_2026/guide.md) |
+| 2023 | Agro-Véto | TB | Anglais | [md](2023/agro-veto/agro-veto_tb_anglais_2023/brut.md) | [md](2023/agro-veto/agro-veto_tb_anglais_2023/guide.md) |
 | 2024 | Agro-Véto | TB | Anglais | [md](2024/agro-veto/agro-veto_tb_anglais_2024/brut.md) | [md](2024/agro-veto/agro-veto_tb_anglais_2024/guide.md) |
 | 2025 | Agro-Véto | TB | Anglais | [md](2025/agro-veto/agro-veto_tb_anglais_2025/brut.md) | [md](2025/agro-veto/agro-veto_tb_anglais_2025/guide.md) |
 | 2026 | Agro-Véto | TB | Anglais | [md](2026/agro-veto/agro-veto_tb_anglais_2026/brut.md) | [md](2026/agro-veto/agro-veto_tb_anglais_2026/guide.md) |
+| 2023 | Agro-Véto | TB | Biotechnologies | [md](2023/agro-veto/agro-veto_tb_biotechnologies_2023/brut.md) | [md](2023/agro-veto/agro-veto_tb_biotechnologies_2023/guide.md) |
 | 2024 | Agro-Véto | TB | Biotechnologies | [md](2024/agro-veto/agro-veto_tb_biotechnologies_2024/brut.md) | [md](2024/agro-veto/agro-veto_tb_biotechnologies_2024/guide.md) |
 | 2025 | Agro-Véto | TB | Biotechnologies | [md](2025/agro-veto/agro-veto_tb_biotechnologies_2025/brut.md) | [md](2025/agro-veto/agro-veto_tb_biotechnologies_2025/guide.md) |
 | 2026 | Agro-Véto | TB | Biotechnologies | [md](2026/agro-veto/agro-veto_tb_biotechnologies_2026/brut.md) | [md](2026/agro-veto/agro-veto_tb_biotechnologies_2026/guide.md) |
+| 2023 | Agro-Véto | TB | Composition française | [md](2023/agro-veto/agro-veto_tb_composition-francaise_2023/brut.md) | [md](2023/agro-veto/agro-veto_tb_composition-francaise_2023/guide.md) |
 | 2024 | Agro-Véto | TB | Composition française | [md](2024/agro-veto/agro-veto_tb_composition-francaise_2024/brut.md) | [md](2024/agro-veto/agro-veto_tb_composition-francaise_2024/guide.md) |
 | 2025 | Agro-Véto | TB | Composition française | [md](2025/agro-veto/agro-veto_tb_composition-francaise_2025/brut.md) | [md](2025/agro-veto/agro-veto_tb_composition-francaise_2025/guide.md) |
 | 2026 | Agro-Véto | TB | Composition française | [md](2026/agro-veto/agro-veto_tb_composition-francaise_2026/brut.md) | [md](2026/agro-veto/agro-veto_tb_composition-francaise_2026/guide.md) |
+| 2023 | Agro-Véto | TB | Méthodes de calcul et raisonnement | [md](2023/agro-veto/agro-veto_tb_methodes-de-calcul-et-raisonnement_2023/brut.md) | [md](2023/agro-veto/agro-veto_tb_methodes-de-calcul-et-raisonnement_2023/guide.md) |
 | 2024 | Agro-Véto | TB | Méthodes de calcul et raisonnement | [md](2024/agro-veto/agro-veto_tb_methodes-de-calcul-et-raisonnement_2024/brut.md) | [md](2024/agro-veto/agro-veto_tb_methodes-de-calcul-et-raisonnement_2024/guide.md) |
 | 2025 | Agro-Véto | TB | Méthodes de calcul et raisonnement | [md](2025/agro-veto/agro-veto_tb_methodes-de-calcul-et-raisonnement_2025/brut.md) | [md](2025/agro-veto/agro-veto_tb_methodes-de-calcul-et-raisonnement_2025/guide.md) |
 | 2026 | Agro-Véto | TB | Méthodes de calcul et raisonnement | [md](2026/agro-veto/agro-veto_tb_methodes-de-calcul-et-raisonnement_2026/brut.md) | [md](2026/agro-veto/agro-veto_tb_methodes-de-calcul-et-raisonnement_2026/guide.md) |
+| 2023 | Agro-Véto | TB | Physique-chimie | [md](2023/agro-veto/agro-veto_tb_physique-chimie_2023/brut.md) | [md](2023/agro-veto/agro-veto_tb_physique-chimie_2023/guide.md) |
 | 2024 | Agro-Véto | TB | Physique-chimie | [md](2024/agro-veto/agro-veto_tb_physique-chimie_2024/brut.md) | [md](2024/agro-veto/agro-veto_tb_physique-chimie_2024/guide.md) |
 | 2025 | Agro-Véto | TB | Physique-chimie | [md](2025/agro-veto/agro-veto_tb_physique-chimie_2025/brut.md) | [md](2025/agro-veto/agro-veto_tb_physique-chimie_2025/guide.md) |
 | 2026 | Agro-Véto | TB | Physique-chimie | [md](2026/agro-veto/agro-veto_tb_physique-chimie_2026/brut.md) | [md](2026/agro-veto/agro-veto_tb_physique-chimie_2026/guide.md) |
+| 2023 | Agro-Véto | TB | SVT | [md](2023/agro-veto/agro-veto_tb_svt_2023/brut.md) | [md](2023/agro-veto/agro-veto_tb_svt_2023/guide.md) |
 | 2024 | Agro-Véto | TB | SVT | [md](2024/agro-veto/agro-veto_tb_svt_2024/brut.md) | [md](2024/agro-veto/agro-veto_tb_svt_2024/guide.md) |
 | 2025 | Agro-Véto | TB | SVT | [md](2025/agro-veto/agro-veto_tb_svt_2025/brut.md) | [md](2025/agro-veto/agro-veto_tb_svt_2025/guide.md) |
 | 2026 | Agro-Véto | TB | SVT | [md](2026/agro-veto/agro-veto_tb_svt_2026/brut.md) | [md](2026/agro-veto/agro-veto_tb_svt_2026/guide.md) |

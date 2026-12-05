@@ -2,44 +2,67 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+**Rédaction** · grok-4.7 · effort non renseigné · vitesse non renseignée
 
-L’épreuve dure 2 h 30. L’analyse et la synthèse, puis le développement illustré, valent chacun 10 points.
+**Relecture** · grok-4.7 · effort non renseigné · vitesse non renseignée
 
-## Première partie — Relier formes, transformations et fonctions (10 points)
+## Présentation du sujet
 
-La garde attribue la fiche à M. Cohen et au programme de recherche de l’IRSTEA. Elle ne donne pas sa date de publication. Le rapport 2024 demande de présenter la source et d’organiser les idées autour de relations intelligibles. On peut commencer au brouillon par trois rapprochements.
+Épreuve d'analyse et de synthèse, thématique environnement, eau, sol, session 2024. Code APP/BTS/BUT 0124 EN. Durée 2 h 30. Le dossier est une fiche technique. M. Cohen, « Structures végétales et paysage », programme Paysage et développement durable, IRSTEA. La fiche ne porte pas de date. La thématique paysages de la même session, code 0124 PY, reprend le même texte.
 
-| Pages | Deux éléments à associer | Idée à faire ressortir |
-| --- | --- | --- |
-| 1–2 | Prairie et haie | La structure peut être une surface ou une ligne. Son rôle dépend aussi de sa composition et des pratiques humaines. |
-| 2–3 | Intensification et déprise | L’enlèvement des haies et l’extension continue des boisements peuvent chacun faire disparaître des contrastes entre milieux. |
-| 3–5 | Reboisements de montagne et trame verte et bleue | Pour évaluer un aménagement, on doit préciser la fonction visée et les effets qu’une carte de la végétation laisse invisibles. |
+Deux parties, dix points chacune. La première demande l'analyse et la synthèse des idées fortes. La seconde demande de développer une idée importante avec des connaissances techniques et scientifiques.
 
-Choisissez un exemple dans chaque ligne du tableau puis expliquez le lien. Ainsi, « deux bois sont reliés sur la photographie aérienne » décrit une forme. « Le sous-bois est interrompu par une chaussée très fréquentée » apporte une information qui peut changer le diagnostic de déplacement d’une espèce. Réservez les connaissances personnelles de cet ordre à la deuxième partie si l’exemple dépasse le dossier.
+Le bilan 2024, commun aux voies, demande de présenter le document, de ne pas suivre son plan, et de ne pas ajouter d'idées en première partie. Le sujet environnement est un seul document. La seconde partie doit annoncer l'idée, puis l'expliquer. Les deux parties sont séparées.
 
-### Proposition rédigée
+Gestion du temps. 40 minutes pour les définitions et les deux politiques. 45 minutes pour la synthèse. 50 minutes pour le développement. 15 minutes pour les noms propres.
 
-Dans la fiche *Structures végétales & paysage*, dirigée par M. Cohen dans le cadre d’un programme de l’IRSTEA, la végétation apparaît à la fois comme l’armature visible d’un territoire et comme le support de processus vivants. Ces deux rôles se combinent avec des usages sociaux, sans toujours se recouvrir.
+## 1ère partie
 
-La structure comprend aussi bien une surface de prairie qu’une ligne d’arbres ou un ensemble de bosquets dispersés. À l’échelle du paysage, la hauteur, la densité et la disposition de ces éléments créent des repères dont l’apparence change au fil des saisons. Une prairie évoque ainsi le pastoralisme. Une oliveraie peut garder sa valeur culturelle jusque dans une ville. La présence d’un végétal renseigne aussi sur les choix qui ont modelé le lieu, depuis les plantations et la sélection d’essences jusqu’à la fauche. Selon leur composition et les modes de reproduction des espèces, ces structures offrent toutefois des ressources très différentes à la faune.
+> [!INDICATION]
+> Le mot structure est plus large qu'une haie. Cherchez ce qui, dans le texte, n'est ni un arbre ni une ligne.
 
-Des trajectoires opposées peuvent aboutir à une même homogénéisation. La mécanisation et la spécialisation des cultures suppriment certains obstacles au travail à grande échelle. À l’inverse, la déprise permet aux ligneux de s’étendre et d’effacer les limites entre milieux autrefois ouverts et boisements. La progression d’une végétation spontanée peut ainsi faire disparaître les habitats de certaines espèces. L’urbanisation produit des effets plus variables. Des trames bocagères de quartiers périphériques ont par exemple été maintenues dans l’ouest de la France. Ces situations invitent à définir ce que l’on cherche à préserver, avant de juger un changement à la seule superficie couverte d’arbres.
+> [!INDICATION]
+> Deux politiques utilisent le végétal autrement. L'une plante des masses. L'autre veut faire circuler. Laquelle laisse la matrice de côté ?
 
-Les politiques publiques rencontrent la même difficulté. En montagne méditerranéenne, des plantations ont réduit les sorties de sédiments des bassins versants concernés, mais des peuplements résineux homogènes et vieillissants soulèvent des questions de diversité, de paysage et d’incendie. La trame verte et bleue privilégie quant à elle les déplacements entre habitats, y compris à travers les paysages ordinaires. Or une bande boisée visible sur une carte peut convenir à une espèce et faire obstacle à une autre. Le milieu traversé, les distances, les routes et la qualité des habitats doivent entrer dans le diagnostic. La trame bleue associe cours d’eau et zones humides et permet aussi le passage de l’eau et des sédiments. Prendre soin du paysage suppose donc de confronter ce que montrent les formes végétales aux usages des habitants et aux fonctions effectivement assurées.
+> [!INDICATION]
+> La formule « la biodiversité n'est pas la nature » vient après la déprise, pas après la trame. À quel constat est-elle attachée ?
 
-## Deuxième partie — Du versant à l’exutoire (10 points)
+#### Solution
 
-Partez du résultat rapporté page 3 sur les sédiments. Au brouillon, reliez quatre étapes par des flèches, « impact des gouttes », « détachement », « transport », « arrivée à l’exutoire ». Situez la litière et les racines au bon endroit sur ce schéma. Vous pouvez alors expliquer par quel mécanisme un couvert agit et pourquoi un débit mesuré à la sortie du bassin ne suffit pas à lui seul à quantifier l’érosion.
+La synthèse présente la fiche, sans lui inventer une année, puis trois mouvements.
 
-Imaginez maintenant que la rivière soit en crue plus souvent dans l’un des deux bassins que vous comparez. Une masse annuelle de sédiments supérieure pourrait résulter de cette différence. Indiquez quels facteurs il faut mesurer, notamment les précipitations et la superficie drainée, avant d’attribuer l’écart au traitement forestier. Revenez en conclusion à l’appréciation nuancée de la fiche en choisissant une limite précise, telle que le devenir du couvert après incendie.
+Une structure végétale est une organisation, pas un décor d'arbres. Ligneux et herbacées, prairies comprises. Fonctionnement autotrophe, mais origines diverses. Flore gardée, introduite, créée, spontanée. Entretien ou non. Reproduction par la faune, l'eau, le vent ou la gravité. Motifs en lignes, en taches et en semis, à l'échelle du kilomètre, fragmentés ou connexes. Rythmes saisonniers. Lecture culturelle, sociale et économique. Esthétique au sens du bien-être. Les professionnels prennent inégalement en compte le social et l'écologique.
 
-### Proposition rédigée
+Ces formes bougent. Intensification et mécanisation. Spécialisation, dont les céréales méditerranéennes face à l'oléiculture espagnole. Urbanisation en doigts de gant, en front ou dispersée. Bocages gardés à Angers et à Rennes. Olivier maintenu dans le Midi. Déprise. Perte du parcellaire, des murettes et des terrasses. Ligneux partout, y compris près des villages. Homogénéisation, pionnières, pin sylvestre et incendie, régression des milieux ouverts. Depuis les années 1990, la biodiversité n'est pas la nature.
 
-La restauration des terrains en montagne fournit un exemple où un résultat favorable sur l’érosion coexiste avec d’autres effets à examiner. La fiche signale qu’il sort moins de sédiments de certains bassins reboisés. Pour interpréter un tel constat, il faut relier ce qui se passe sous la végétation d’un versant à ce qui est transporté dans le torrent.
+Deux politiques. La restauration des terrains en montagne, crise torrentielle nommée par Surrell, résineux domaniaux, Espagne des Montes Publicos, Italie des beni inculti. Moins de sédiments à l'exutoire, peuplements âgés, biodiversité modérée, masses sombres, feu à l'interface urbaine. La trame verte et bleue. Corridors, fleuves, zones humides. Linéaire plutôt que matrice. Écologie du paysage depuis la fin des années 1980. Une carte ne prouve pas la fonction. Qualité, morphologie, distance. Choix des espèces, et risque de favoriser pathogènes et invasives. Paysage ordinaire et ville. Corridors contre l'isolement génétique. Barrières routières, matrices hostiles, taches d'habitat. Trame bleue, flux et sédiments, souvent avec la ripisylve.
 
-Sur un sol dénudé, l’impact des gouttes détache des particules superficielles. Si l’intensité de la pluie dépasse la capacité d’infiltration, une partie de l’eau ruisselle et peut transporter ces particules vers un ravin. Une couverture de litière amortit les impacts et augmente la rugosité de la surface. Les racines contribuent à la cohésion des horizons qu’elles traversent. Une couverture végétale entretenue peut ainsi réduire la quantité de sédiments qui rejoint le réseau hydrographique. Son efficacité dépend de la pente, du sol, de la continuité du couvert et de la violence des épisodes pluvieux.
+> [!PIEGE]
+> Réduire la structure à la haie ou à la forêt. Le texte consacre les herbacées, les taches et les semis.
 
-Pour évaluer le résultat, imaginons deux petits bassins proches, l’un ayant fait l’objet de travaux. Des mesures répétées de débit et de concentration en matières en suspension à leur exutoire permettent d’estimer le transport en suspension pendant les crues. Un dépôt de matériaux grossiers dans un piège à sédiments fournit une indication complémentaire, car le seul prélèvement d’eau ne mesure pas toute la charge transportée. Il faut comparer des périodes de pluie voisines, tenir compte des superficies et considérer aussi les ouvrages de correction torrentielle. Une baisse observée après la plantation ne permettrait pas, à elle seule, de distinguer l’effet des arbres de celui des aménagements du lit.
+> [!PIEGE]
+> Présenter le reboisement de la restauration des terrains en montagne comme un retour à la forêt méditerranéenne d'origine. Le texte dit que les plantations de résineux en différaient.
 
-Le suivi doit aussi considérer la composition et l’âge du peuplement. Une plantation homogène qui vieillit ensemble peut devenir fragile et son sous-bois peut être pauvre en espèces. Un incendie éliminerait temporairement une part de la couverture protectrice, particulièrement près du bâti. Conserver des secteurs de végétation diversifiée et suivre les sédiments après les événements marquants aide à arbitrer entre protection des sols, diversité du vivant et sécurité des habitants.
+> [!PIEGE]
+> Donner une date à la fiche, ou corriger en première partie l'orthographe Surrell et le mot tâche. La fiche ne date pas le document. Elle écrit Surrell et « tâches ».
+
+## 2e partie
+
+> [!INDICATION]
+> Une idée suffit. Ici, la haie dessinée n'est pas encore un corridor. Dites ce qu'il faut en plus, et pourquoi plus d'arbres peut appauvrir.
+
+#### Solution
+
+Le développement annonce la dissociation entre structure et fonction. Puis il la précise. Un passage exige un milieu, une largeur et une continuité adaptés à l'espèce. La même haie peut border un champ et ne rien relier. Le choix de l'espèce cible change le diagnostic. Le retour des ligneux après la déprise, pin sylvestre compris, ferme les milieux ouverts et peut augmenter le feu. Les résineux de la restauration retiennent les sédiments sans être crédités d'une forte biodiversité. La matrice hostile, route comprise, compte autant que le trait vert. La trame bleue ajoute l'eau et les sédiments. La fiche ne donne ni largeur type ni liste d'espèces.
+
+> [!METHODE]
+> La connaissance sert l'idée du texte. Elle ne remplace pas la fiche par un cours d'écologie du paysage.
+
+> [!PIEGE]
+> Traiter toute haie comme un corridor, ou toute plantation comme un gain de biodiversité. Le texte sépare les deux.
+
+## Bilan
+
+Notions à revoir. Motifs paysagers et connectivité. Différence entre une structure visible et une fonction écologique. Déprise et espèces de milieux ouverts. Corridor, matrice, trame bleue.
+
+Le même texte vaut pour la thématique paysages et pour les fiches BTSA-BTS et BUT. Le bilan 2024 est commun.
