@@ -192,6 +192,7 @@
 | 2024 | Agro-Véto | TB | Physique-chimie | [md](2024/agro-veto/agro-veto_tb_physique-chimie_2024/brut.md) | [md](2024/agro-veto/agro-veto_tb_physique-chimie_2024/guide.md) |
 | 2025 | Agro-Véto | TB | Physique-chimie | [md](2025/agro-veto/agro-veto_tb_physique-chimie_2025/brut.md) | [md](2025/agro-veto/agro-veto_tb_physique-chimie_2025/guide.md) |
 | 2026 | Agro-Véto | TB | Physique-chimie | [md](2026/agro-veto/agro-veto_tb_physique-chimie_2026/brut.md) | [md](2026/agro-veto/agro-veto_tb_physique-chimie_2026/guide.md) |
+| 2022 | Agro-Véto | TB | SVT | [md](2022/agro-veto/agro-veto_tb_svt_2022/brut.md) | [md](2022/agro-veto/agro-veto_tb_svt_2022/guide.md) |
 | 2023 | Agro-Véto | TB | SVT | [md](2023/agro-veto/agro-veto_tb_svt_2023/brut.md) | [md](2023/agro-veto/agro-veto_tb_svt_2023/guide.md) |
 | 2024 | Agro-Véto | TB | SVT | [md](2024/agro-veto/agro-veto_tb_svt_2024/brut.md) | [md](2024/agro-veto/agro-veto_tb_svt_2024/guide.md) |
 | 2025 | Agro-Véto | TB | SVT | [md](2025/agro-veto/agro-veto_tb_svt_2025/brut.md) | [md](2025/agro-veto/agro-veto_tb_svt_2025/guide.md) |

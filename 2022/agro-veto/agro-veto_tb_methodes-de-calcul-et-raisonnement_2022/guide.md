@@ -17,7 +17,7 @@ En analyse, le changement de rang dans l’encadrement est décisif. En algèbre
 
 #### Solution
 
-Sur $[0,1]$, $t+1>0$. Pour $f(t)=\ln(t+1)$, $f\prime(t)=1/(t+1)$.
+Sur $[0,1]$, $t+1>0$. Pour $f(t)=\ln(t+1)$, $f^{\prime}(t)=1/(t+1)$.
 
 ### 1.b. Première intégrale
 
