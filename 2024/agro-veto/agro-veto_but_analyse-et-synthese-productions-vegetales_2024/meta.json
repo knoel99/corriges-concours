@@ -7,27 +7,36 @@
     "annee": 2024
   },
   "questions": 2,
-  "redaction": "IA (famille GPT-6)",
+  "redaction": "IA (grok-4.7), relue et révisée par IA",
   "figures": [],
   "date_revision": "2026-12-05",
   "contributions": [
     {
       "phase": "redaction",
-      "famille_modele": "GPT-6",
-      "modele": null,
-      "fournisseur": "OpenAI",
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
       "effort": null,
       "vitesse": null,
       "date": "2026-12-05",
       "modifications": true,
-      "perimetre": "Rédaction des deux parties sur les cinq pages de documents et consultation du bilan écrit BUT et BTSA-BTS 2024. Développement spécifique à la thématique productions végétales."
+      "perimetre": "Synthèse de l'article de Lecomte, 2011, et développement sur la pollinisation. Le bilan 2024 a été lu."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "9 milliards et le pic de phosphore en 2033 restent des scénarios ou des prévisions du texte. 35 % du volume n'est pas converti en calories. Le syndrome de 2007 n'est pas expliqué par une cause absente de l'article."
     }
   ],
   "sources": {
-    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_productions_vegetales_2024-3-2.pdf",
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_productions_vegetales_2024-3-2.pdf",
     "sujet_sha256": "07db2cf0e7f03cc847d40283297b7eccaeb11709bd050858635ab7ef225561a0",
-    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_analyse_et_synthese-btsa_but_app.pdf",
-    "rapport_sha256": "28f9996ae4160eb4a7977f6ebf2ac2fbdee94dc804ab020c7b9427290a00546c",
-    "references": []
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_analyse_et_synthese-btsa_but_app.pdf",
+    "rapport_sha256": "28f9996ae4160eb4a7977f6ebf2ac2fbdee94dc804ab020c7b9427290a00546c"
   }
 }

@@ -2,42 +2,64 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Famille GPT-6 (déclinaison, effort et vitesse non renseignés).
+**Rédaction** · grok-4.7 · effort non renseigné · vitesse non renseignée
 
-Le bilan de correction BUT et BTSA-BTS de 2024 porte sur les mêmes sujets. Il recommande de faire apparaître l’analyse dans la première partie et de développer une idée précise avec des connaissances personnelles dans la seconde. Chaque partie vaut dix points.
+**Relecture** · grok-4.7 · effort non renseigné · vitesse non renseignée
 
-## Première partie — Analyse et synthèse des idées fortes (10 points)
+## Présentation du sujet
 
-> [!INDICATION]
-> Le jury signale la densité de l’article. Regroupez ses exemples en deux familles, les conséquences agricoles sur le vivant et les fonctions du vivant dont profite l’agriculture. Cherchez ensuite à quelle échelle agir.
+Épreuve d'analyse et de synthèse, thématique productions végétales, session 2024. Code APP/BTS/BUT 0124 PV. Le même sujet est donné aux voies apprentissage, BTSA-BTS et BUT. Durée 2 h 30. Un seul article. Jane Lecomte, « Les productions végétales et la biodiversité : vers un système gagnant-gagnant », Oilseeds and fats, Crops and Lipids, mai-juin 2011.
 
-**Choisir les exemples.** Le recul des oiseaux des milieux agricoles illustre une pression. La pollinisation, l’entretien des sols ou la régulation des ravageurs illustrent un service. L’hétérogénéité du paysage et les rotations donnent des moyens d’agir. Relier une idée de chaque famille est plus efficace que de recopier la liste des espèces et des techniques.
+Deux parties, dix points chacune. Le bilan 2024 demande une synthèse, pas un résumé calqué sur le plan, et une seconde partie qui développe une idée du texte avec des connaissances. Le sujet végétal est dense. Le bilan le signale et dit qu'une idée importante s'en dégage assez directement.
 
-### Proposition de synthèse
+Gestion du temps. 40 minutes pour les chiffres et la liste des pratiques. 45 minutes pour la synthèse. 50 minutes pour le développement. 15 minutes pour les pourcentages.
 
-Dans un article paru en 2011 dans *Oilseeds and fats, Crops and Lipids*, Jane Lecomte examine la possibilité de produire en préservant la biodiversité dont les cultures dépendent. L’ampleur de la demande alimentaire future dépendra des choix de consommation, de l’évolution démographique et de la réduction des pertes. Étendre les surfaces cultivées n’est donc pas la seule réponse envisageable. L’autrice interroge surtout les conditions permettant de maintenir la production et de restaurer le fonctionnement écologique des milieux agricoles.
-
-Les variétés à fort potentiel, les engrais de synthèse et les produits phytosanitaires ont permis des gains de rendement. Cette efficacité a relégué au second plan la prévention agronomique et les régulations naturelles. Le coût s’observe à plusieurs échelles. À l’échelle mondiale, la conversion des habitats, notamment forestiers, constitue un facteur majeur d’érosion de la biodiversité. Dans des paysages européens cultivés de longue date, la disparition des haies et des bords de parcelles s’ajoute à l’action des traitements. Le déclin des oiseaux spécialistes des milieux agricoles illustre cette évolution. La pollution des eaux et la dépendance à des ressources minérales limitées renforcent la nécessité de trouver d’autres modes de conduite.
-
-La biodiversité désigne la variété des gènes, des espèces et des écosystèmes. Les organismes du sol contribuent au recyclage des nutriments et à la structure du sol. Les insectes pollinisent de nombreuses cultures, tandis que prédateurs et parasitoïdes peuvent limiter les ravageurs. L’appui exclusif sur l’abeille domestique fragilise le service si ses colonies déclinent. La diversité au sein des plantes cultivées peut, elle aussi, contribuer à la stabilité de la production. La reconnaissance de tels bénéfices ne résume pas la valeur du vivant. Des espèces sans utilité immédiatement reconnue participent à des interactions complexes et ont une valeur propre.
-
-L’intérêt de ces mécanismes dépend de l’organisation du territoire. Des rotations diversifiées modifient les relations entre plantes et organismes du sol, tandis qu’un réseau de bandes herbeuses, de haies et de bois fournit des habitats complémentaires au-delà d’un seul champ. Le changement demande donc de coordonner pratiques de parcelle et gestion du paysage. L’autrice propose d’évaluer à la fois les effets sur la biodiversité, la production et la viabilité économique des exploitations, avec l’appui de la recherche et des organismes techniques. Ces conditions déterminent la possibilité d’un bénéfice durable pour l’agriculteur et pour les milieux.
-
-## Deuxième partie — Développement scientifique et technique (10 points)
+## 1ère partie
 
 > [!INDICATION]
-> Dans le verger, une visite d’insecte, un dépôt de pollen compatible et une jeune pomme sont trois observations différentes. Reconstituez les étapes qui peuvent les relier.
+> « Produire plus » n'est pas une consigne. Quels autres leviers le texte place à côté de l'offre ?
 
-**Construire le raisonnement.** Choisissez un exemple de culture, précisez le rôle de la variété pollinisatrice et distinguez-la de l’insecte pollinisateur. Expliquez pourquoi plusieurs groupes d’insectes peuvent se compléter. Pour conclure, associez une mesure des visites à un indicateur de nouaison et signalez un facteur comme le gel qui complique l’interprétation du rendement.
+> [!INDICATION]
+> Le déclin des oiseaux est corrélé à l'intensification. Le texte dit-il que les pratiques en sont la cause unique ?
 
-### Proposition rédigée
+> [!INDICATION]
+> Les services sont utilitaires. Où le texte refuse-t-il de s'en tenir là ?
 
-### Pourquoi diversifier les pollinisateurs autour d’un verger de pommiers ?
+#### Solution
 
-Jane Lecomte explique que la pollinisation d’une culture peut dépendre de plusieurs espèces d’insectes. Dans un verger, la présence de ruches est facile à constater. Elle renseigne peu, à elle seule, sur la quantité de pollen compatible déposée au bon moment sur les fleurs. Pour raisonner ce service, il faut associer la biologie de la plante, le comportement des insectes et les ressources offertes par le paysage.
+La synthèse présente l'article, puis quatre mouvements.
 
-De nombreuses variétés de pommier ont besoin de pollen compatible provenant d’une autre variété dont la floraison coïncide avec la leur. En visitant des fleurs pour le nectar ou le pollen, un insecte peut transporter des grains depuis les anthères jusqu’au stigmate d’une autre fleur. Après germination du pollen et fécondation, la formation des pépins accompagne le développement du fruit. La présence d’insectes ne résout donc pas une absence de variété pollinisatrice compatible. Un gel qui abîme les fleurs peut également faire chuter la nouaison, même si les insectes sont nombreux.
+Produire plus est une extrapolation vers 9 milliards d'humains en 2050, parmi d'autres scénarios, et sous un climat qui dépend de choix encore débattus. Trois leviers accompagnent l'offre. Démographie, comportements alimentaires, réduction des pertes. Plus de production n'exige pas plus de surface si cultures et biodiversité sont repensées.
 
-Des abeilles domestiques, des bourdons et des abeilles solitaires peuvent contribuer aux visites. Leurs périodes d’activité, leurs exigences en matière de nidification et leurs réactions à la météo diffèrent. Si l’activité d’un groupe baisse, une partie du service peut être maintenue par les autres. Une haie fleurie, une bande herbacée diversifiée ou des lieux de nidification à proximité du verger peuvent soutenir ces populations. Offrir des ressources avant et après la courte floraison des pommiers contribue à leur maintien sur la saison. Il faut aussi tenir compte des pressions exercées par les pratiques sur les parcelles voisines.
+Produire mieux réduit les intrants et restaure la biodiversité, aux trois niveaux, gènes, espèces, processus. La crise est d'abord un changement d'usage des terres, surtout la forêt devenue champ. Plus de surface convertie de 1950 à 1980 que de 1700 à 1850. Phosphore, eutrophisation, pic prévu en 2033. Liste européenne de mars 2009, retrait de plus des deux tiers des pesticides. L'analyse du cycle de vie affiche des impacts. Son aptitude pour la biodiversité reste une question.
 
-Pour apprécier l’effet d’un aménagement, on relèverait les visites par groupe d’insectes sur un même nombre de fleurs et pendant des durées comparables. Sur des arbres de même variété disposant de pollen compatible, on comparerait ensuite la proportion de fleurs donnant de jeunes fruits. Des bouquets accessibles aux visiteurs, d’autres protégés des insectes et d’autres recevant du pollen compatible à la main permettent de distinguer grossièrement la contribution des visiteurs et une éventuelle limitation par le pollen. La répétition sur plusieurs arbres et années est nécessaire, car le gel, la météo de floraison et l’état initial des arbres influencent eux aussi le résultat. Cette démarche relie une action sur le paysage à un service observable et à la production, sans confondre simple présence d’une espèce et fonction effectivement assurée.
+L'intensification européenne d'après 1945 fait reposer la gestion sur la chimie. Sols, eaux, chaînes trophiques. Oiseaux spécialistes des milieux agricoles en fort déclin à l'ouest de l'Europe. Corrélations, donc une part de responsabilité des pratiques, pas une cause exclusive. Sept traits. Pesticides, labours profonds, peu de variétés, habitats homogènes, grandes parcelles, fragmentation, suppression des bords et des haies. Étude Cetiom, Inra, Muséum, indices STOC. Agroécosystèmes autour de 40 % du territoire européen. Ce sont les habitats agricoles traditionnels qui disparaissent.
+
+Les services, selon le Millennium Ecosystem Assessment de 2005, sont d'approvisionnement, de régulation, de soutien et culturels. La valeur intrinsèque devrait aussi compter dans les champs. Couvert discontinu, faune du sol, fixation d'azote. 68 % des 87 espèces les plus cultivées, 35 % du volume, pollinisation par les insectes. Abeille domestique, ordre de grandeur américain d'une dizaine de milliards de dollars. Syndrome de 2007. Pollinisateurs sauvages. Carabes. Diversité génétique ex situ utile en bas intrants. Échelle de l'agroécosystème, rotations, légumineuses et rhizosphère du blé, biomasse moins variable. Le gagnant-gagnant exige encore assez de production et des exploitations viables, avec les parties prenantes, les organismes techniques et la recherche.
+
+> [!PIEGE]
+> Faire de 9 milliards et du pic de phosphore en 2033 des certitudes hors scénario. Le texte marque l'extrapolation et la prévision.
+
+> [!PIEGE]
+> Réduire la biodiversité utile à l'abeille domestique. Le syndrome de 2007 sert justement à dire qu'elle ne suffit pas.
+
+## 2e partie
+
+> [!INDICATION]
+> Tenez-vous aux 68 %, aux 35 % et à 2007. Expliquez ce qu'un pollinisateur sauvage demande en plus d'une ruche, sans inventer la cause du syndrome.
+
+#### Solution
+
+Le développement annonce les deux pourcentages et la limite de l'abeille domestique. Il précise que 35 % du volume n'est pas 35 % des calories. Il situe le chiffre américain. Il rappelle que beaucoup de pollinisateurs sauvages nichent et butinent sur de courtes distances, donc que bords, haies et bandes comptent hors floraison. Les carabes étendent l'idée à la régulation. Le retrait des pesticides de 2009 laisse un vide si cette faune a disparu. Les variétés homogènes et les banques ex situ ferment le raisonnement. Ajouter des ruches au système intensif ne réalise pas le gagnant-gagnant du texte.
+
+> [!METHODE]
+> Une idée, quelques mécanismes, les chiffres du texte gardés dans leur portée.
+
+> [!PIEGE]
+> Expliquer le syndrome d'effondrement par une cause que l'article ne donne pas. Il l'utilise comme illustration.
+
+## Bilan
+
+Notions à revoir. Trois niveaux de biodiversité. Pollinisation et diversité de pollinisateurs. Régulation par les ennemis naturels. Échelle parcelle et paysage. Diversité génétique ex situ.
+
+Le même corrigé vaut pour les fiches apprentissage et BUT.
