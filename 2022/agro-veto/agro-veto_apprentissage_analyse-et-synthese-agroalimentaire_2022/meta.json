@@ -1,5 +1,4 @@
 {
-  "version_gabarit_pdf": 2,
   "slug": "agro-veto_apprentissage_analyse-et-synthese-agroalimentaire_2022",
   "epreuve": {
     "concours": "Agro-Véto",
@@ -8,29 +7,36 @@
     "annee": 2022
   },
   "questions": 2,
-  "redaction": "IA (OpenAI Codex)",
+  "redaction": "IA (grok-4.7), relue et révisée par IA",
   "figures": [],
   "date_revision": "2026-12-05",
-  "sources": {
-    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/app_sp_aa_2022.pdf",
-    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/cr_de_correction_synthese.pdf",
-    "sujet_sha256": "e48b59aa7ec442a0f586b4eaaeea1016997ecc1311deac223b22dffcbda7fe23",
-    "rapport_jury_sha256": "1c1222e28f26ab08094064abd927027d8647b192fe8ec661ec242fd86cc0fb1a"
-  },
   "contributions": [
     {
       "phase": "redaction",
-      "famille_modele": "GPT-6",
-      "modele": null,
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
       "effort": null,
       "vitesse": null,
       "date": "2026-12-05",
       "modifications": true,
-      "perimetre": "Synthèse de l’article et développement technique rédigés intégralement dans les deux éditions. Lecture du sujet et du rapport de jury 2022."
+      "perimetre": "Synthèse de l'article de Lortal, Faille et Bénezech, et développement sur les biofilms. Le compte rendu 2022 a été lu. L'article n'affiche pas d'année."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Pas d'année inventée. Dix-neuf licences et 10 % du volume mondial restent distincts. 45 °C, 50 °C et 60 °C restent attachés à leur comparaison. Les géométries complexes restent au conditionnel du texte."
     }
   ],
-  "couverture": {
-    "statut": "complet",
-    "perimetre": "Synthèse de l’article et développement technique rédigés intégralement dans les deux éditions."
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/app_sp_aa_2022.pdf",
+    "sujet_sha256": "e48b59aa7ec442a0f586b4eaaeea1016997ecc1311deac223b22dffcbda7fe23",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/cr_de_correction_synthese.pdf",
+    "rapport_sha256": "1c1222e28f26ab08094064abd927027d8647b192fe8ec661ec242fd86cc0fb1a"
   }
 }

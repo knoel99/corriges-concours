@@ -1,50 +1,63 @@
 # Agro-Véto Apprentissage — Analyse et synthèse, agroalimentaire 2022 · Corrigé guidé
 
-*Corrigé rédigé par IA, non officiel.*
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
+**Rédaction** · grok-4.7 · effort non renseigné · vitesse non renseignée
 
-Le candidat dispose de 2 h 30 pour présenter une synthèse argumentée de l’article puis développer une de ses idées à partir de connaissances techniques ou scientifiques. Les deux parties ont le même poids.
+**Relecture** · grok-4.7 · effort non renseigné · vitesse non renseignée
 
-## Première partie — Analyse et synthèse (10 points)
+## Présentation du sujet
 
-> [!INDICATION]
-> Suivez deux circuits distincts, l’eau du lait et celle des opérations de nettoyage. Quelles économies visent le produit, les équipements et les rejets ?
+Épreuve d'analyse et de synthèse, thématique agroalimentaire, concours apprentissage, session 2022. Code APP 0122 AA. Durée 2 h 30. Un article. Sylvie Lortal, Christine Faille et Thierry Bénezech, « Économiser l'eau dans l'agroalimentaire », h2o.net. L'année de parution n'est pas sur la garde.
 
-> [!METHODE]
-> Pour chaque solution, rapprochez le mécanisme de son intérêt industriel puis d’une limite mesurable. La microfiltration retire des matières en suspension mais laisse subsister une charge dissoute.
+Deux parties, dix points chacune. Le compte rendu 2022 porte sur 589 candidats. Le thème commun des articles de la session est l'eau. Il demande de présenter le document, de ne pas citer pour citer, de ne pas suivre le plan, et de lier la seconde partie à l'eau. Mieux vaut deux ou trois points argumentés qu'une liste de techniques.
 
-### Proposition de réponse
+Gestion du temps. 35 minutes pour les chiffres. 45 minutes pour la synthèse. 55 minutes pour le développement. 15 minutes pour les températures et les pourcentages.
 
-Dans leur article publié sur le site H2O, Sylvie Lortal, Christine Faille et Thierry Bénezech étudient les économies d’eau dans les industries agroalimentaires. L’eau entre dans les produits, transporte de la chaleur et nettoie les ateliers. Le problème est donc de choisir, pour chaque usage, le procédé qui consomme le moins de ressources tout en assurant la qualité du produit et la sécurité sanitaire.
-
-La fabrication de poudre de lait montre l’importance d’un bilan précis. Retirer de l’eau allonge la conservation et évite de la transporter, mais cette opération demande beaucoup d’énergie. Le lait concentré est pulvérisé dans un courant d’air chaud. Une conduite mal adaptée risque d’altérer la poudre. Des chercheurs ont modélisé l’élimination de l’eau selon la composition des concentrés. La prévision des paramètres de séchage limite les essais empiriques et permet d’augmenter le débit de poudre produit, avec des gains de productivité annoncés de 5 à 25 %.
-
-Dans les opérations de nettoyage, une grande partie de la difficulté tient à l’adhérence des souillures. Les microorganismes des biofilms sont pris dans une matrice qui adhère aux surfaces. Des enzymes agissant sur les constituants de cette matrice facilitent son détachement. Une autre voie exploite les variations de débit dans les circuits. L’action mécanique de l’écoulement peut alors améliorer le nettoyage et réduire le temps de fonctionnement ou l’énergie de pompage. Des essais sur équipements pilotes permettent d’apprécier la portée des résultats obtenus d’abord sur des surfaces simples.
-
-Enfin, renouveler systématiquement une solution de nettoyage peut gaspiller un fluide encore utile. Au cours de son emploi, une solution alcaline transforme certaines graisses en savons. Débarrassée des particules en suspension par microfiltration tangentielle, elle peut conserver des propriétés nettoyantes intéressantes. La charge organique dissoute, elle, persiste en partie. Il reste donc à déterminer sur chaque installation le nombre de réemplois compatible avec l’hygiène et le traitement des rejets. L’économie d’eau se juge ainsi avec l’énergie, les détergents, les pertes de produit et la qualité finale.
-
-> [!JURY]
-> Le rapport commun des écrits Apprentissage 2022 recommande de présenter l’article et d’organiser les idées par problèmes ou thèmes. Dans la deuxième partie, le jury a valorisé un lien explicite entre l’exemple technique et l’eau, fil conducteur de la session.
-
-## Deuxième partie — Sécher le lait, un bilan de matière et de qualité (10 points)
+## 1ère partie
 
 > [!INDICATION]
-> Dressez un bilan de matière sèche avant de parler de transport. Que devient l’eau retirée ?
+> L'article ouvre quatre pistes et n'en développe pas quatre. Lesquelles sont vraiment traitées ?
+
+> [!INDICATION]
+> Dix-neuf licences et 10 % du lait en poudre mondial ne sont pas la même mesure. Où le texte les place-t-il ?
+
+> [!INDICATION]
+> Trois températures reviennent pour le nettoyage. 45 °C, 50 °C, 60 °C. À quelle comparaison chacune appartient-elle ?
+
+#### Solution
+
+La synthèse présente les auteurs et le support, sans inventer une année, puis trois mouvements.
+
+L'eau de l'usine est à la fois un ingrédient de procédé et un déchet. Près de 20 % de la consommation mondiale pour l'industrie toutes filières. 1,5 litre par litre de lait traité. 20 litres par kilogramme de salade en sachet. Quatre pistes annoncées. Mesure, récupération, régénération, nettoyage plus court.
+
+Retirer l'eau du lait coûte 25 % de l'énergie des usines de poudre. Évaporation sous vide, puis atomisation. Le SD2P, mis au point avec la laiterie de Montaigu, prévoit les températures d'entrée et de sortie à mieux que 95 %, soit un à deux degrés. Méthode de 2005, vente en 2008, productivité annoncée de 5 à 25 %. Dix-neuf licences. Plus de 10 % du volume mondial de poudre. Essais sur maltodextrine, gélatine, œuf, alimentation animale, sang, hydrolysats de poissons.
+
+Nettoyer dépense l'autre part. Les biofilms, 40 % des toxi-infections alimentaires en France, résistent à la soude. Neuf souches, cinq activités enzymatiques. Polysaccharidases et Pseudomonas fluorescens. Protéases et Bacillus. Tensioactifs à pH 10. À 45 °C, l'enzymatique bat une soude à 0,5 % et égale, pour Bacillus cereus, une soude à 2 % à 60 °C. BioREM 10 préconisé à 50 °C. Les débits pulsés réduisent pompage, durée et concentration sur des géométries simples. L'extension aux coudes et aux échangeurs est présentée comme déjà suggérée, pas comme close. La soude de nettoyage en place, environ 120 tonnes par an pour un million de litres de lait par jour, peut être régénérée. La demande chimique en oxygène monte, la tension superficielle baisse, parce que les graisses deviennent des savons et les protéines des peptides. La microfiltration tangentielle retire les suspensions, avec un retour sur investissement inférieur à deux ans, et laisse une charge soluble dont l'impact n'est pas chiffré.
+
+> [!PIEGE]
+> Dater l'article, ou fusionner les 19 licences et les 10 % du volume mondial.
+
+> [!PIEGE]
+> Dire que les enzymes suppriment le rinçage, ou que les flux pulsés sont prouvés sur les échangeurs. Le texte est plus étroit.
+
+## 2e partie
+
+> [!INDICATION]
+> Le jury de 2022 valorise le lien avec l'eau. Ici, le biofilm explique la dépense d'eau. Tenez les trois températures à leur place.
+
+#### Solution
+
+Le développement décrit la gangue et la raison pour laquelle un rinçage court échoue. La soude hydrolyse des protéines et saponifie des graisses. Elle ouvre mal les polysaccharides. L'enzyme coupe une famille de liaisons et rend les morceaux solubles. Le couple enzyme et souche vient du texte. Le gain de température est un gain d'énergie sur l'eau du bain, pas la disparition de l'eau. Le débit pulsé vise les zones mortes. La régénération évite de jeter le bain, à condition de compter la demande chimique en oxygène soluble.
 
 > [!METHODE]
-> Définissez le rendement utile à la décision. Le nombre de kilogrammes d’eau évaporée, le débit de poudre conforme et l’énergie consommée n’expriment pas la même chose.
+> Deux ou trois mécanismes, pas le catalogue des enzymes. Chaque chiffre reste celui de l'article.
 
-### Proposition de réponse
+> [!PIEGE]
+> Attribuer au BioREM 10 la comparaison à 45 °C, ou à l'essai la préconisation à 50 °C. Le texte sépare les deux.
 
-Les auteurs montrent que sécher le lait change à la fois la durée de conservation et le coût du transport. Pour comprendre pourquoi le réglage de la tour de séchage compte autant, suivons d’abord l’eau et la matière sèche d’un lot.
+## Bilan
 
-Prenons un exemple de calcul. Cent kilogrammes de lait contenant 12,5 % de matière sèche apportent 12,5 kg de matière sèche et 87,5 kg d’eau. Si la poudre doit contenir 96 % de matière sèche et que l’on néglige les pertes de solides, sa masse finale est de $12{,}5/0{,}96$, soit environ 13 kg. Elle renferme encore environ 0,5 kg d’eau. Il a donc fallu retirer près de 87 kg d’eau. C’est autant de masse qui ne voyagera pas avec la poudre. Ce bilan décrit l’eau extraite du lait. Il ne chiffre pas à lui seul l’eau potable prélevée par la laiterie pour produire ou nettoyer.
+Notions à revoir. Atomisation et concentré. Biofilm et matrice extracellulaire. Enzyme, tensioactif, pH. Demande chimique en oxygène et tension superficielle. Microfiltration tangentielle.
 
-L’usine concentre d’abord le lait par évaporation puis pulvérise le concentré dans l’air de la tour. À volume identique, la division en gouttelettes augmente la surface d’échange. L’eau passe vers l’air tant que les conditions de température et d’humidité le permettent. L’évaporation demande de l’énergie et contribue à refroidir les gouttelettes encore humides. À la fin du séchage, l’échauffement du produit et le temps de séjour deviennent déterminants pour préserver les propriétés de la poudre. Un séchage insuffisant peut compromettre sa stabilité. Pousser l’élimination de l’eau au-delà du besoin mobilise de l’énergie supplémentaire et peut altérer la qualité.
-
-Avant de comparer deux réglages, on peut rapporter la consommation d’énergie à la masse d’eau effectivement évaporée et mesurer l’humidité résiduelle des poudres. Il faut aussi vérifier le débit de poudre conforme et sa capacité à se disperser de nouveau dans l’eau. Deux réglages donnant la même masse de produit n’ont pas la même valeur si l’un produit davantage de lots déclassés. Le modèle évoqué dans le sujet fournit donc une aide à la décision. Les mesures sur le produit réel permettent de vérifier que le gain de débit ou d’énergie s’accompagne de la qualité attendue.
-
-## Références
-
-[Sujet officiel](https://concours-agro-veto.fr/sites/default/files/media/2025-10/app_sp_aa_2022.pdf) · [Rapport du jury 2022](https://concours-agro-veto.fr/sites/default/files/media/2025-10/cr_de_correction_synthese.pdf)
+La session 2022 de cette épreuve, dans le registre, est celle de la voie apprentissage.
