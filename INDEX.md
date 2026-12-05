@@ -43,6 +43,7 @@
 | 2026 | ATS | ATS | Maths | [md](2026/ats/ats_ats_maths_2026/brut.md) | [md](2026/ats/ats_ats_maths_2026/guide.md) |
 | 2026 | ATS | ATS | Physique | [md](2026/ats/ats_ats_physique_2026/brut.md) | [md](2026/ats/ats_ats_physique_2026/guide.md) |
 | 2026 | ATS | ATS | Sciences industrielles | [md](2026/ats/ats_ats_sciences-industrielles_2026/brut.md) | [md](2026/ats/ats_ats_sciences-industrielles_2026/guide.md) |
+| 2025 | Attaché principal territorial | Administrative | Rédaction d'une note | [md](2025/attache-principal-territorial/attache-principal-territorial_administrative_redaction-d-une-note_2025/brut.md) | [md](2025/attache-principal-territorial/attache-principal-territorial_administrative_redaction-d-une-note_2025/guide.md) |
 | 2026 | Bac général | Terminale | Humanités, littérature et philosophie | [md](2026/bac-general/bac-general_terminale_humanites-litterature-et-philosophie_2026/brut.md) | [md](2026/bac-general/bac-general_terminale_humanites-litterature-et-philosophie_2026/guide.md) |
 | 2025 | Bac professionnel | Toutes spécialités | Français | [md](2025/bac-professionnel/bac-professionnel_toutes-specialites_francais_2025/brut.md) | [md](2025/bac-professionnel/bac-professionnel_toutes-specialites_francais_2025/guide.md) |
 | 2026 | Bac technologique | Toutes séries | Philosophie | [md](2026/bac-technologique/bac-technologique_toutes-series_philosophie_2026/brut.md) | [md](2026/bac-technologique/bac-technologique_toutes-series_philosophie_2026/guide.md) |
