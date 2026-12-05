@@ -28,11 +28,6 @@
       "fichier": "figures/q9b-goldschmidt.svg",
       "question": "Géologie 9.b",
       "legende": "Diagramme de Goldschmidt. La charge croît vers la droite et le rayon vers le haut. Les deux droites séparent les trois domaines de comportement dans l’eau."
-    },
-    {
-      "fichier": "figures/b10c-repartition-theorique.svg",
-      "question": "Biologie 10.c",
-      "legende": "Distribution théorique de l’espèce 3 dans le groupe de fourmis qui descend de l’ancêtre commun à Apterostigma et Pheidole."
     }
   ],
   "sources": {
@@ -89,25 +84,21 @@
       "G11e",
       "B1a",
       "B1b",
+      "B3a"
+    ],
+    "questions_partiellement_traitees": [
+      "B8a"
+    ],
+    "questions_non_traitees": [
       "B1c",
       "B2a",
       "B2b",
-      "B3a",
       "B3b",
       "B3c",
       "B4a",
       "B4b",
+      "B5",
       "B6a",
-      "B8a",
-      "B10a",
-      "B10b",
-      "B10c",
-      "B12a"
-    ],
-    "questions_partiellement_traitees": [
-      "B5"
-    ],
-    "questions_non_traitees": [
       "B6b",
       "B7a",
       "B7b",
@@ -117,14 +108,18 @@
       "B8d",
       "B9a",
       "B9b",
+      "B10a",
+      "B10b",
+      "B10c",
       "B11a",
       "B11b",
+      "B12a",
       "B12b",
       "B13"
     ],
-    "precision": "G désigne la géologie et B la biologie. Les 41 sous-questions de géologie et 16 sous-questions de biologie sont traitées dans les deux éditions. B5 traite seulement le coût pour l’hôte."
+    "precision": "G désigne la géologie et B la biologie. Toute la géologie (41 sous-questions). En biologie, B1a et B1b portent sur la microscopie et la morphologie, B3a sur les catégories de molécules détectées. B8a est limitée au principe général de localisation par immunomarquage. Les 26 autres questions biologiques restent hors de cette édition."
   },
-  "date_revision": "2026-12-05",
+  "date_revision": "2026-11-24",
   "contributions": [
     {
       "phase": "redaction",
@@ -180,18 +175,6 @@
       "date": "2026-11-24",
       "modifications": true,
       "perimetre": "Relecture des deux éditions sur le sujet de 17 pages, les deux planches A3 et le rapport 2026. Contrôle des 41 sous-questions de géologie. Rectification des axes de Goldschmidt, du diagnostic pétrographique, de la portée des profils sismiques et du suivi du Mg. En biologie, trois questions entièrement relues et une partiellement revue selon la couverture publiée."
-    },
-    {
-      "phase": "relecture_corrige",
-      "tour": 5,
-      "fournisseur": "codex",
-      "modele": null,
-      "famille_modele": "GPT-6",
-      "effort": null,
-      "vitesse": null,
-      "date": "2026-12-05",
-      "modifications": true,
-      "perimetre": "Douze réponses complètes ajoutées en biologie, B8a complétée et premier volet de B5 rédigé dans les deux éditions, sur le sujet, les annexes et le rapport officiels. Lecture des graphiques 2 à 4, des comparaisons entre individus sauvages et de la phylogénie du document 10. Schéma de réponse pour B10c."
     }
   ]
 }
