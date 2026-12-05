@@ -1,0 +1,43 @@
+{
+  "slug": "attache-principal-territorial_administrative_redaction-d-une-note_2023",
+  "epreuve": {
+    "concours": "Attaché principal territorial",
+    "filiere": "Administrative",
+    "matiere": "Rédaction d'une note",
+    "annee": 2023
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 1969,
+  "redaction": "IA (grok-4.7), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction de la note et du guidé à partir du sujet officiel 2023. Le document 2 n'a pas de texte extractible et n'est pas reconstitué."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Vérification des effectifs, du décalage budget primitif N+2, des masses I4CE et de l'attribution des pourcentages de la note anonymisée. Décompte des mots."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/file/11355/download?token=H8HJac3_",
+    "sujet_sha256": "10ea9d0a5f97a27bb623793040ba66a831f3a00e2c838f1419b0660ea747d01e",
+    "references": []
+  }
+}
