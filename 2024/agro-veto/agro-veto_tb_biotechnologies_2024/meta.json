@@ -1,0 +1,47 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_biotechnologies_2024",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Biotechnologies",
+    "annee": 2024
+  },
+  "questions": 28,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [
+    {
+      "fichier": "figures/cycles-carbone-azote.svg",
+      "question": "Q14",
+      "legende": "Principaux transferts de carbone et d’azote entre réservoirs"
+    },
+    {
+      "fichier": "figures/enveloppe-gram-positif.svg",
+      "question": "Q15",
+      "legende": "Organisation des enveloppes d’un bacille à Gram positif"
+    }
+  ],
+  "date_revision": "2026-12-05",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/tb_0324_sp.pdf",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_jury_epreuve_ecrit_de_biotechnologies-session_2024_10-juin_24_cd_mp_relu_le-2.pdf",
+    "sujet_sha256": "7cda3a709fdeb9d1a0c14d0c4b3a276352fd58ef494b0387d2a3602f78d4f789",
+    "rapport_jury_sha256": "4c920b6cf08687346e1bad279ff67762f5ee7d79aabf17b30d9db057ed1f95f9"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "25 réponses intégrales (Q1 à Q10, Q12 à Q15 et Q18 à Q28). Q16 et Q17 traitées partiellement, avec le principe de la coloration et du comptage sur préparations fixées. Q11 hors périmètre. Lecture des figures et du rapport de jury 2024."
+    }
+  ],
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "25 réponses intégrales (Q1 à Q10, Q12 à Q15 et Q18 à Q28). Q16 et Q17 traitées partiellement, avec le principe de la coloration et du comptage sur préparations fixées. Q11 hors périmètre."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_espagnol_2024",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Espagnol",
+    "annee": 2024
+  },
+  "questions": 3,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Compte rendu et deux essais originaux, indications et solutions sur le sujet et le rapport 2024. Comptages contrôlés."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/bcpst_0524_sp_espagnol.pdf",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_bcpst_espagnol_2024.pdf",
+    "sujet_sha256": "44833ae321b6a9f2d1b655bec96dcb0e1b1bfa747f36bdbd29829e993bc71cbc",
+    "rapport_jury_sha256": "bd604f7aeb9c8fe5f16fe83073a9c3a1fcdee724fd6342ec0843c80f61387288"
+  },
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Compte rendu en français et deux sujets d’expression au choix. Le candidat rédige le compte rendu et un seul essai."
+  }
+}

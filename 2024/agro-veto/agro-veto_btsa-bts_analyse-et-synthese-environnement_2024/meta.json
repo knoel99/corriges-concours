@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_btsa-bts_analyse-et-synthese-environnement_2024",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BTSA-BTS",
+    "matiere": "Analyse et synthèse, environnement",
+    "annee": 2024
+  },
+  "questions": 2,
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_environnement_eau_sol_2024-3-2.pdf",
+    "sujet_sha256": "9f414a87948759566ddbccfa304102b2c158e3a2668c2a13484af89ff439a312",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_analyse_et_synthese-btsa_but_app.pdf",
+    "rapport_sha256": "28f9996ae4160eb4a7977f6ebf2ac2fbdee94dc804ab020c7b9427290a00546c",
+    "references": []
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Deux parties traitées sur la fiche de l’IRSTEA, avec lecture du rapport du jury. Développement sur l’évaluation de la lutte contre l’érosion."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="830" height="470" viewBox="0 0 830 470"><title>Modèle proposé de baisse des défenses après une brûlure chez la souris</title><rect width="830" height="470" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<rect x="331" y="12" width="168" height="41" rx="9" stroke="#48687a" stroke-width="1.5" fill="#f3ece0"/>
+<text x="415.0" y="38.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">Brûlure sévère</text>
+<path d="M415 53 V66 H202 V79" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M415 53 V66 H624 V79" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="17" y="82" width="370" height="77" rx="9" stroke="#48687a" stroke-width="1.5" fill="#e6f4f1"/>
+<text x="202.0" y="104.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">Inflammation</text>
+<text x="202.0" y="126.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">FasL et TNFα dans le thymus,</text>
+<text x="202.0" y="148.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">FasL dans la rate</text>
+<rect x="443" y="82" width="370" height="77" rx="9" stroke="#48687a" stroke-width="1.5" fill="#e8eefb"/>
+<text x="628.0" y="104.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">Stress hormonal</text>
+<text x="628.0" y="126.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">Augmentation de la corticostérone</text>
+<text x="628.0" y="148.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">plasmatique à 3 h</text>
+<path d="M202 159 V178" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M624 159 V178" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="17" y="181" width="370" height="65" rx="9" stroke="#48687a" stroke-width="1.5" fill="#e6f4f1"/>
+<text x="202.0" y="208.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">Récepteurs et protéines adaptatrices</text>
+<text x="202.0" y="230.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">Caspases initiatrices</text>
+<rect x="443" y="181" width="370" height="65" rx="9" stroke="#48687a" stroke-width="1.5" fill="#e8eefb"/>
+<text x="628.0" y="208.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">Signalisation par les récepteurs GR</text>
+<text x="628.0" y="230.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">Atténuation sous antagoniste</text>
+<path d="M202 246 V263 H369 V280" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M624 246 V263 H461 V280" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="215" y="283" width="400" height="61" rx="9" stroke="#48687a" stroke-width="1.5" fill="#f0eef7"/>
+<text x="415.0" y="308.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">Activité accrue de la caspase-3</text>
+<text x="415.0" y="330.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">Apoptose dans le thymus et la rate</text>
+<path d="M415 344 V366" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="149" y="369" width="532" height="53" rx="9" stroke="#48687a" stroke-width="1.5" fill="#f1f3eb"/>
+<text x="415.0" y="390.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">Moins de lymphocytes disponibles</text>
+<text x="415.0" y="412.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#142633">Affaiblissement des défenses adaptatives</text>
+<text x="415" y="451" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374c60">Les flèches indiquent une contribution proposée dans le modèle expérimental.</text></svg>

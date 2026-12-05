@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_tb_algorithmique-et-informatique_2024",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Algorithmique et informatique",
+    "annee": 2024
+  },
+  "questions": 17,
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/tb_0724_sp_2__0.pdf",
+    "sujet_sha256": "3aeedcfb377bde01ad85c9f908e40901e8fd901a5b28297d8fe99b23d54a01a5",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_sur_l_epreuve_d_algorithmique_et_informatique_relu_le_0.pdf",
+    "rapport_sha256": "2d2298eff1d0dbd9ecceb63ae1105f69bfb617a7dffc8d90a5cff0850d06f484",
+    "references": []
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Dix-sept questions sur les images, le tri, la recherche et les dictionnaires. Vérification des programmes Python, des exemples et des corrections nécessaires aux squelettes du sujet. Rapport du jury consulté."
+    }
+  ]
+}

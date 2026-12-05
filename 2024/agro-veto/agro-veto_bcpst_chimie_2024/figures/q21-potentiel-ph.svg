@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="751" height="403" viewBox="0 0 751 403" role="img" aria-labelledby="titre"><title id="titre">Diagramme du zinc et droites de stabilité de l’eau</title><rect width="751" height="403" fill="white"/><g fill="#203044" font-size="16" font-family="sans-serif">
+<path d="M66 50 V309" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="66" y="330" text-anchor="middle">0</text>
+<path d="M144 50 V309" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="144" y="330" text-anchor="middle">2</text>
+<path d="M222 50 V309" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="222" y="330" text-anchor="middle">4</text>
+<path d="M300 50 V309" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="300" y="330" text-anchor="middle">6</text>
+<path d="M378 50 V309" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="378" y="330" text-anchor="middle">8</text>
+<path d="M456 50 V309" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="456" y="330" text-anchor="middle">10</text>
+<path d="M534 50 V309" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="534" y="330" text-anchor="middle">12</text>
+<path d="M612 50 V309" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="612" y="330" text-anchor="middle">14</text>
+<path d="M66 50.0 H612" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="55" y="55.0" text-anchor="end">1,5</text>
+<path d="M66 87.0 H612" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="55" y="92.0" text-anchor="end">1</text>
+<path d="M66 124.0 H612" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="55" y="129.0" text-anchor="end">0,5</text>
+<path d="M66 161.0 H612" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="55" y="166.0" text-anchor="end">0</text>
+<path d="M66 198.0 H612" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="55" y="203.0" text-anchor="end">-0,5</text>
+<path d="M66 235.0 H612" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="55" y="240.0" text-anchor="end">-1</text>
+<path d="M66 272.0 H612" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="55" y="277.0" text-anchor="end">-1,5</text>
+<path d="M66 309.0 H612" fill="none" stroke="#d7dde3" stroke-width="1" />
+<text x="55" y="314.0" text-anchor="end">-2</text>
+<path d="M66 50 V309 H612" fill="none" stroke="#25374a" stroke-width="2" />
+<text x="20" y="28" >E (V)</text>
+<text x="614" y="330" >pH</text>
+<path d="M66 221.67999999999998 L319.5 221.67999999999998 L602.25 253.87 L612 256.09000000000003" fill="none" stroke="#25374a" stroke-width="2" />
+<path d="M319.5 50 V221.67999999999998" fill="none" stroke="#25374a" stroke-width="2" />
+<path d="M602.25 50 V253.87" fill="none" stroke="#25374a" stroke-width="2" />
+<text x="136" y="194" >A · Zn²⁺</text>
+<text x="383" y="226" >B · Zn(OH)₂</text>
+<text x="345" y="290" >D · Zn</text>
+<text x="632" y="115" >C</text>
+<text x="632" y="137" >[Zn(OH)₄]²⁻</text>
+<path d="M608.1 124.0 L628 112" fill="none" stroke="#536272" stroke-width="1" />
+<path d="M66 69.98 L612 132.14" fill="none" stroke="#9b402c" stroke-width="3" />
+<path d="M70 354 H116" fill="none" stroke="#9b402c" stroke-width="3" />
+<text x="127" y="359" >O₂ / H₂O</text>
+<path d="M66 161.0 L612 223.16" fill="none" stroke="#14608a" stroke-width="3" />
+<path d="M70 378 H116" fill="none" stroke="#14608a" stroke-width="3" />
+<text x="127" y="383" >H₂O / H₂</text>
+<text x="283" y="359" >Concentration de tracé du zinc : 10⁻² mol/L</text>
+<text x="283" y="383" >Pression partielle de chaque gaz : 1 bar</text></g></svg>
