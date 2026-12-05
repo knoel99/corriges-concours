@@ -34,5 +34,26 @@
       "question": "Q40",
       "legende": "Mécanisme SN2 de la transformation 10 → 11 : attaque de CN⁻ par le carbone, du côté opposé au groupe partant OTs"
     }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2026-04/bcpst_0326_sp.pdf",
+    "sujet_sha256": "901f24e08272a1728a440786796b66dd2184cfeb8e0d3a3775df2efd26e49549",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2026-09/rapport-chimie-cpge-bcpst-2026.pdf",
+    "rapport_sha256": "4cf2cdfafd8534bd0bcd0815c83e567799a5f056cf0be65dc53f9b1133569dda"
+  },
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Révision ciblée des questions 4 à 6, 11 et 14 de la copie archivée en 1b107d9e. Vérification du segment A/C sur la figure 2, recalcul des quatre résidus du tableau 1 et distinction entre la faible activité observée et l’hypothèse de dénaturation."
+    }
   ]
 }

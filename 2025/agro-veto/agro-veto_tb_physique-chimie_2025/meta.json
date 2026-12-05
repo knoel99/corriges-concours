@@ -1,0 +1,49 @@
+{
+  "slug": "agro-veto_tb_physique-chimie_2025",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Physique-chimie",
+    "annee": 2025
+  },
+  "questions": 41,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/b2-glucose.svg",
+      "question": "B2",
+      "legende": "Stéréochimie du glucose cyclique de configuration R en C1"
+    },
+    {
+      "fichier": "figures/b5-fleches-annexe.svg",
+      "question": "B5",
+      "legende": "Origine et destination des flèches courbes pour les cinq actes de l’annexe"
+    },
+    {
+      "fichier": "figures/d1-flotteur.svg",
+      "question": "D1",
+      "legende": "Poids et poussée d’Archimède, de même intensité à l’équilibre"
+    }
+  ],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction des deux éditions sur le sujet TB 2025 ; contrôle de la numérotation et lecture du rapport de jury correspondant."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/tb_0425_sp.pdf",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/cr_e_crit_2025_v4_physique_chimie_mis_en_page.pdf",
+    "sujet_sha256": "ad2f9dce5ccceec0169477eabba07ece717ae0023c41add07a37b16da71b1969",
+    "rapport_sha256": "9b64077a985bc6f8ac25cd373a222f17eb90e00e92abcb77a72a2173df49b601",
+    "annexe": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/tb_0425_sp_annexe_a3.pdf",
+    "annexe_sha256": "2c334fca6f18611d3ff04c9fdf46bcbbc9ef8193490231d0c037f4f808df1649"
+  }
+}

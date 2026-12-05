@@ -1,0 +1,31 @@
+{
+  "slug": "agro-veto_tb_algorithmique-et-informatique_2025",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Algorithmique et informatique",
+    "annee": 2025
+  },
+  "questions": 13,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction des deux éditions sur le sujet TB 2025 ; contrôle de la numérotation et lecture du rapport de jury correspondant."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/tb_0725_sp_0.pdf",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_sur_l_e_preuve_d_algorithmique_et_informatique_2025_mis_en_page_0.pdf",
+    "sujet_sha256": "f6c1d54a31ece2a1ba85eefa13a4dd46fdee9baf1549ab3cdb57e1f50e23c757",
+    "rapport_sha256": "ef68d55045636489df43829b6815cfcdb99463905c1ee4d29ddc1fc2ec39e1bc"
+  }
+}

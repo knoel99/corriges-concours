@@ -2,6 +2,8 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Révision (tour 1)** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+
 Épreuve de 3 heures, calculatrice autorisée. Sujet : **« La chimie des fruits & légumes »**, trois parties largement indépendantes, 44 questions. Les données sont regroupées en fin d'énoncé. Notation : $c^\circ = 1\ \mathrm{mol\cdot L^{-1}}$ et $\dfrac{RT}{\mathcal F}\ln 10 = 0{,}06$ V à 298 K.
 
 ---
@@ -63,14 +65,14 @@ La pente vaut −0,06 V par unité de pH (le pH est sans dimension, la pente s'e
 Comparaison avec la figure 2 :
 
 - **ordonnée à l'origine** : à pH = 0, le trait plein part de 0,53 V, légèrement au-dessus de 0,5 V ;
-- **pente** : à pH = 13, on lit $E \approx -0{,}25$ V, d'où une pente $(-0{,}25 - 0{,}53)/13 \approx -0{,}060$ V par unité de pH ;
+- Sur la frontière A/C, on lit environ 0,53 V à pH 0 et 0,05 V à pH 8. La pente graphique vaut donc $(0{,}05-0{,}53)/8=-0{,}060$ V par unité de pH.
 - **point particulier** : la droite coupe $E = 0$ vers pH = 8,8 et vaut −0,02 V à pH = 9,23, à la rencontre de la verticale.
 
 La droite est parallèle aux frontières de l'eau, de même pente. **L'expression est en accord avec la figure.**
 
 #### Q5
 
-Dans les cellules de la pomme, pH = 4,5 < p$K_{a1}$ = 9,23 : la forme réduite qui prédomine est $\mathrm{H_2A}$ (domaine A). Le domaine de $\mathrm{O_2}$, au-dessus de $E = 1{,}23 - 0{,}06\,\mathrm{pH}$, est disjoint du domaine A (à pH 4,5 comme à tout pH) : $\mathrm{O_2}$ et $\mathrm{H_2A}$ réagissent.
+Dans les cellules de la pomme, pH = 4,5 < p$K_{a1}$ = 9,23 : la forme réduite qui prédomine est $\mathrm{H_2A}$ (domaine A). Le domaine de $\mathrm{O_2}$, au-dessus de $E = 1{,}23 - 0{,}06\,\mathrm{pH}$, est disjoint du domaine A à pH 4,5 : $\mathrm{O_2}$ et $\mathrm{H_2A}$ réagissent.
 
 $$\begin{aligned}
 \mathrm{O_{2(g)}} + 4\,\mathrm H^+_{(aq)} + 4\,\mathrm e^- &= 2\,\mathrm{H_2O_{(\ell)}} \\
@@ -89,7 +91,7 @@ $$\begin{aligned}
 
 $$\boxed{K^\circ = 10^{46{,}7} \approx 5\times10^{46}}$$
 
-$K^\circ \gg 10^4$ : la réaction est **thermodynamiquement totale**. Au contact de l'air, le 4-méthylcatéchol de la pomme doit être entièrement oxydé en quinone brune. Seule la vitesse peut limiter le brunissement.
+$K^\circ \gg 10^4$ : la réaction est **thermodynamiquement totale**. En présence de dioxygène en excès, l’équilibre favorise très fortement la formation de quinone brune. Cette constante ne renseigne pas sur le temps nécessaire.
 
 #### Q6
 
@@ -100,7 +102,7 @@ E_{\mathrm{O_2/H_2O}} &= 1{,}23 - 0{,}06\,\mathrm{pH} \\
 E_{\mathrm{Q/H_2A}} &= 0{,}53 - 0{,}06\,\mathrm{pH}
 \end{aligned}$$
 
-Leur écart vaut 0,70 V **quel que soit le pH**. À pH 2,5 (citron) comme à pH 4,5, on est sous p$K_{a1}$ = 9,23 : l'espèce réduite prédominante reste $\mathrm{H_2A}$.
+Leur écart vaut 0,70 V sur le segment A/C, où la forme réduite prédominante est le diacide. À pH 2,5 (citron) comme à pH 4,5, on est sous p$K_{a1}$ = 9,23 : l'espèce réduite prédominante reste $\mathrm{H_2A}$.
 
 En superposant les deux diagrammes, on lit 1,08 V et 0,38 V à pH 2,5, contre 0,96 V et 0,26 V à pH 4,5. Les domaines de $\mathrm{O_2}$ et de $\mathrm{H_2A}$ restent disjoints exactement de la même façon. $K^\circ$ ne dépend pas du pH et la réaction reste thermodynamiquement possible et totale.
 
@@ -197,7 +199,7 @@ On trace $1/v_0$ en fonction de $1/[\mathrm{H_2A}]_0$ avec les quatre points du 
 - ordonnée à l'origine $b = 3{,}52\times10^3$ L·s·mmol⁻¹ ;
 - coefficient de corrélation $r = 0{,}9999$.
 
-Validation : les résidus valent −35, +20, +42 et −27 L·s·mmol⁻¹, soit moins de 1 % des valeurs de $1/v_0$. Ils changent de signe sans tendance ni courbure. Le modèle affine est validé, avec la réserve que quatre points seulement sont disponibles.
+Validation : les résidus valent −35, +20, +42 et −27 L·s·mmol⁻¹, soit moins de 1 % des valeurs de $1/v_0$. Les résidus sont négatifs aux extrémités et positifs au centre. Leur faible amplitude rend l’ajustement affine utilisable sur cet intervalle. Quatre points sans incertitudes de mesure ne permettent pas d’écarter une légère courbure.
 
 ![Figure 1 — Linéarisation de Lineweaver-Burk des quatre points du tableau 1 : ordonnée à l'origine b = 1/Vm, pente a](figures/q11-lineweaver-burk.svg)
 
@@ -239,7 +241,7 @@ Dans une protéine, les fonctions α-COOH et α-NH₃⁺ sont engagées dans les
 
 L'activité est maximale vers pH 5, entre 4,25 et 6,00, c'est-à-dire lorsque coexistent $-\mathrm{COO^-}$ (Glu) et ImH⁺ (His). Elle chute de part et d'autre, d'où l'allure en cloche de la figure 3. **L'effet du pH vient de la serrure** : la protonation des résidus modifie la conformation de l'enzyme (seconde hypothèse).
 
-Retour à Q6 : à pH 2,5, Glu est sous forme COOH et la serrure n'a plus sa forme active. La figure 3 donne TON ≈ 0. **Le jus de citron inactive (dénature) la polyphénol oxydase**. L'oxydation reste thermodynamiquement totale, mais elle n'est plus catalysée et devient très lente : le citron bloque le brunissement **cinétiquement**.
+À pH 2,5, la chaîne latérale de Glu est majoritairement protonée et l’activité de l’enzyme est très faible sur la figure 3. La modification des charges du site actif peut diminuer sa complémentarité avec le substrat. Le brunissement est ainsi ralenti pour une raison cinétique. La seule courbe d’activité ne permet pas de décider si l’enzyme s’est dénaturée ni si la perte d’activité est irréversible.
 
 ---
 

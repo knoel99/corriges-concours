@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_but_anglais_2025",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BUT",
+    "matiere": "Anglais",
+    "annee": 2025
+  },
+  "questions": 11,
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/app_anglais_sp_2025_1-2.pdf",
+    "sujet_sha256": "f9408c065dffc7306701eece34a59fb23788e1efa5d2286e7c07d160296d4c9b",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_anglais-but_et_app_2025%281%29.pdf",
+    "rapport_sha256": "983fe6728304cb3d328fb708a7a641ed029b5c9257cddf968cde25167fd72a5d",
+    "references": []
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Dix questions du cahier APP/BUT-0225, contrôle du sens grammatical à la Q10 et essai de 191 mots, avec lecture du rapport du jury."
+    }
+  ]
+}
