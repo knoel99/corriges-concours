@@ -42,7 +42,7 @@ $k_{\mathrm{cat}}=V_{\max}/[E]_{\mathrm{active}}$ est le nombre maximal de molé
 
 ## Q9 — Choix du couple isoforme et substrat
 
-À faible concentration de substrat, la vitesse initiale par site actif est proportionnelle à $k_{\mathrm{cat}}/K_m$. Dans le tableau du peuplier, GSTF3 avec BITC donne $0{,}81/85{,}3\simeq 0{,}0095\ \mathrm{µM}^{-1}\,\mathrm{s}^{-1}$, soit environ $9{,}5\times10^3\ \mathrm{M}^{-1}\,\mathrm{s}^{-1}$. Même GSTF3 avec CuOOH, dont le nombre de cycles est plus élevé, donne seulement $1{,}88/359{,}7\simeq 0{,}0052\ \mathrm{µM}^{-1}\,\mathrm{s}^{-1}$. Le couple GSTF3–BITC présente le meilleur rapport parmi les valeurs disponibles. Il faut refaire la comparaison chez le melon pour établir le choix dans cette espèce.
+À faible concentration de substrat, la vitesse initiale par site actif est proportionnelle à $k_{\mathrm{cat}}/K_m$. Dans le tableau du peuplier, GSTF3 avec BITC donne $0{,}81/85{,}3\simeq 0{,}0095\ \mu\mathrm{M}^{-1}\,\mathrm{s}^{-1}$, soit environ $9{,}5\times10^3\ \mathrm{M}^{-1}\,\mathrm{s}^{-1}$. Même GSTF3 avec CuOOH, dont le nombre de cycles est plus élevé, donne seulement $1{,}88/359{,}7\simeq 0{,}0052\ \mu\mathrm{M}^{-1}\,\mathrm{s}^{-1}$. Le couple GSTF3–BITC présente le meilleur rapport parmi les valeurs disponibles. Il faut refaire la comparaison chez le melon pour établir le choix dans cette espèce.
 
 ## Q10 — Précurseurs et dérivés du glutathion
 

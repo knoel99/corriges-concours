@@ -4,22 +4,29 @@
 
 **Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
 
-**Édition partielle.** Expression écrite traitée en 172 mots. Le sujet d’errata et le rapport sont vérifiés. Les huit choix de l’oral restent en attente de l’enregistrement ou d’une transcription complète.
-
 ## I — Compréhension de l’oral (8 points)
 
-Le PDF d’errata contient les huit questions et les propositions. Le rapport du jury présente l’extrait de BBC Radio 4 sur la comparaison entre aliments biologiques et conventionnels. La rubrique officielle 2023 fournit le cahier et le rapport. L’enregistrement et une transcription intégrale du passage n’ont pas pu être vérifiés. La grille de lettres reste à confirmer pour les huit questions.
+| Question | Choix | Justification dans le document sonore |
+| --- | :---: | --- |
+| 1 | D | La position officielle britannique s’appuie sur l’absence de différence importante de valeur nutritionnelle ou de bénéfice supplémentaire établi. |
+| 2 | B | Alison Tedstone donne « five a day » comme exemple d’objectif de santé publique. |
+| 3 | C | La journaliste introduit des travaux qui contestent l’idée selon laquelle le bio serait dépourvu de bénéfice particulier pour la santé. |
+| 4 | A | Elle rapporte jusqu’à 60 % de plus pour certains antioxydants dans des cultures biologiques et davantage d’oméga-3 dans le lait biologique. |
+| 5 | C | Chris Seal juge les différences de composition documentées. Le bénéfice pour la santé des consommateurs reste à éprouver. |
+| 6 | C | Il propose de comparer des personnes consommant exclusivement des aliments biologiques à un groupe consommant exclusivement des aliments conventionnels. |
+| 7 | A | Tom Sanders compare certaines convictions à une ferveur religieuse et estime que les différences mesurées entre aliments sont très faibles. |
+| 8 | B | Sanders mentionne le type de sol, la durée de conservation et le mode de cuisson. La variété de l’alimentation est l’élément absent de son propos. |
 
-Pour exploiter le questionnaire, distinguer la composition d’un aliment et l’existence d’un bénéfice démontré pour la santé. Une différence de concentration en un nutriment ne suffit pas à établir un tel bénéfice. À la Q7, l’erratum officiel remplace Chris Seal par **Tom Sanders**. Le rapport précise que le point a aussi été attribué aux candidats qui avaient signalé l’erreur tout en donnant une réponse incorrecte.
+L’erratum officiel attribue la Q7 à **Tom Sanders**. Le rapport du jury précise que le point a également été accordé aux candidats ayant signalé la confusion d’intervenant tout en cochant une mauvaise réponse.
+
+L’extrait provient de la capsule de Samantha Fenwick et Jess Quayle, diffusée dans *You and Yours* le 17 avril 2017. Le passage de Chris Seal débute vers 1 min 15 s dans la capsule intégrale, celui de Tom Sanders vers 2 min 30 s. [BBC Radio 4, *Are there any benefits to eating organic?*](https://www.bbc.co.uk/programmes/p05001j7)
 
 ## II — La censure gagne-t-elle du terrain ? (12 points)
 
-A book can remain perfectly legal and still disappear from a child's world. Oliver Milman's article describes how coordinated campaigns have persuaded American school districts to remove books. For a pupil who relies on the school library, that decision changes what can be read in practice.
+A book can remain perfectly legal and still disappear from a child's world. Oliver Milman describes coordinated campaigns to remove books from American schools. For a pupil who relies on the school library, the decision changes what can be read in practice. I think censorship is growing in some places, partly because authorities can now restrict access to many sources at once.
 
-I think some forms of censorship are growing because pressure can now be organised so quickly. A complaint circulated online may reach hundreds of schools before a librarian has time to explain why a particular novel was chosen. The chilling effect extends beyond the books removed: teachers may avoid other difficult works because they fear another dispute.
+In Russia, for instance, independent news websites were blocked after the invasion of Ukraine in 2022. A reader trying to compare accounts of the war could suddenly lose access to several publications in a single day. The prospect of prosecution could also silence journalists before their reports appeared.
 
-Yet a single national survey cannot establish a worldwide trend. Readers also use the internet to publish independent reviews, find translations and support writers whose voices are under pressure. Access can widen even while particular institutions restrict it.
+Yet the word “growing” depends on the period we choose. In 1933 an American court lifted the ban on James Joyce's *Ulysses*. Readers today can buy a novel that earlier generations struggled to obtain. The school campaigns and the Russian restrictions suggest real setbacks, but neither proves that censorship is steadily increasing everywhere.
 
-What worries me most is a removal process that nobody can challenge. Publishing the reasons for a decision and allowing students and librarians to respond would make that power more accountable.
-
-*172 words*
+*163 words*

@@ -18,34 +18,22 @@
       "vitesse": null,
       "date": "2026-12-05",
       "modifications": true,
-      "perimetre": "Expression écrite traitée en 172 mots. Le sujet d’errata et le rapport sont vérifiés. Les huit choix de l’oral restent en attente de l’enregistrement ou d’une transcription complète."
+      "perimetre": "Huit choix rapprochés de l’enregistrement original de BBC Radio 4 et du sujet avec erratum. Expression écrite de 163 mots appuyée sur l’article et deux exemples historiques."
     }
   ],
   "questions": 9,
   "sources": {
     "references": [
-      "https://www.concours-agro-veto.fr/archives-sujets-rapports/sujets-rapports-concours-apprentissage"
+      "https://www.concours-agro-veto.fr/archives-sujets-rapports/sujets-rapports-concours-apprentissage",
+      "https://www.bbc.co.uk/programmes/b08m8ysm",
+      "https://www.ohchr.org/en/press-releases/2022/03/russia-un-experts-alarmed-choking-information-clampdown",
+      "https://www.themorgan.org/exhibitions/online/ulysses/judge-woolseys-book-review"
     ],
     "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/app_anglais_sp_2023_errata.pdf",
     "sujet_sha256": "113bd7d966771b96f4b78f60dcc823a6cd8f44117b6af9301ad1aeb3cce1c17a",
     "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_apprentissage_2023_anglais.pdf",
-    "rapport_sha256": "3bce46f34f69db6f436653b0a2a248696861b7071dd1d00c9b4e79da384e98e4"
-  },
-  "couverture": {
-    "statut": "partiel",
-    "questions_entierement_traitees": [
-      "II — Expression écrite"
-    ],
-    "questions_non_traitees": [
-      "I — Q1",
-      "I — Q2",
-      "I — Q3",
-      "I — Q4",
-      "I — Q5",
-      "I — Q6",
-      "I — Q7",
-      "I — Q8"
-    ],
-    "motif": "Expression écrite traitée en 172 mots. Le sujet d’errata et le rapport sont vérifiés. Les huit choix de l’oral restent en attente de l’enregistrement ou d’une transcription complète."
+    "rapport_sha256": "3bce46f34f69db6f436653b0a2a248696861b7071dd1d00c9b4e79da384e98e4",
+    "enregistrement": "https://www.bbc.co.uk/programmes/p05001j7",
+    "version_bbc": "p05001jc"
   }
 }

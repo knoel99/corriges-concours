@@ -33,7 +33,7 @@
 <text x="55" y="314.0" text-anchor="end">-2</text>
 <path d="M66 50 V309 H612" fill="none" stroke="#25374a" stroke-width="2" />
 <text x="20" y="28" >E (V)</text>
-<text x="614" y="330" >pH</text>
+<text x="648" y="330" >pH</text>
 <path d="M66 221.67999999999998 L319.5 221.67999999999998 L602.25 253.87 L612 256.09000000000003" fill="none" stroke="#25374a" stroke-width="2" />
 <path d="M319.5 50 V221.67999999999998" fill="none" stroke="#25374a" stroke-width="2" />
 <path d="M602.25 50 V253.87" fill="none" stroke="#25374a" stroke-width="2" />

@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, analyse de documents scientifiques",
+    "annee": 2022
+  },
+  "questions": 40,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "40 questions et sous-questions, parties 1 à 3. Bilans énergétiques et exploitation des huit documents du sujet."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/bcpst_ads_physique_2022.pdf",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_a-bcpst_physique-chimie_analyse_de_documents_scientifiques_2022.pdf",
+    "sujet_sha256": "d4022fe9e60a3c84376b6701282118ae7e192dd4324ee743ac65e5199eae5560",
+    "rapport_jury_sha256": "9ba9c4591af28321bef7b8692e796a8c7b5dec401b10d53449be2f98c3d28d73"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "modifications": true,
+      "date": "2026-12-05",
+      "perimetre": "40 questions et sous-questions, parties 1 à 3. Bilans énergétiques et exploitation des huit documents du sujet."
+    }
+  ]
+}

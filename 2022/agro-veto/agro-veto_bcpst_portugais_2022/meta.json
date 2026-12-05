@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_portugais_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Portugais",
+    "annee": 2022
+  },
+  "questions": 3,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Traduction intégrale, compréhension et essai dans la langue de l’épreuve, indications et comptages. Rédaction fondée sur le sujet et le rapport du jury de portugais 2022."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a-bcpst_lvf-portugais_sp.pdf",
+    "sujet_sha256": "429e6f7d92cfde97c54b60c4ed92d4d5c635eb9ceca8b87ee8ef5b054e86abf7",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_a-bcpst_langue_vivante_facultative_portugais_2022.pdf",
+    "rapport_jury_sha256": "4921ebd13f3339baea894e56d3675177dd71f327290eab64c729ee37bde61e77"
+  },
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois. Rédaction fondée sur le sujet et le rapport du jury de portugais 2022."
+  }
+}

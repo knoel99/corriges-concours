@@ -1,0 +1,51 @@
+{
+  "slug": "agro-veto_tb_physique-chimie_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Physique-chimie",
+    "annee": 2022
+  },
+  "questions": 53,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/a2-lewis-phosphate.svg",
+      "question": "A2",
+      "legende": "Doublets et charges d’une forme mésomère de HPO₄²⁻"
+    },
+    {
+      "fichier": "figures/a4-predominance.svg",
+      "question": "A4",
+      "legende": "Répartition des formes prédominantes en fonction du pH"
+    },
+    {
+      "fichier": "figures/b8-enantiomeres.svg",
+      "question": "B8",
+      "legende": "Les deux configurations du carbone portant le groupe OH"
+    }
+  ],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Édition partielle. 50 questions traitées sur 53 : A1 à A21, B1 à B3, B7, B8, C1 à C11 et D1 à D13."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/physique_tb_2022_v8.pdf",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_concours_tb_physique-chmie_ecrit_2022.pdf",
+    "sujet_sha256": "518b760608bb150f2ca10d15f3559fb383861a06b02fb66800aed5320bb58ec0",
+    "rapport_sha256": "51a24b2ddb84ca968e6482a6f13fba421c71906b5d32f7b3943ca5596329dda3"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "Édition partielle. 50 questions traitées sur 53 : A1 à A21, B1 à B3, B7, B8, C1 à C11 et D1 à D13."
+  }
+}

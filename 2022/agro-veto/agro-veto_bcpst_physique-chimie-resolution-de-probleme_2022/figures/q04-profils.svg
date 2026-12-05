@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="664" height="360" viewBox="0 0 664 360" role="img" aria-labelledby="titre"><title id="titre">Les deux voies de protonation au cours de l’hydratation</title><rect width="664" height="360" fill="white"/><g fill="#203044" font-size="16" font-family="sans-serif">
+<path d="M62 36 V270 H600" fill="none" stroke="#25374a" stroke-width="2" />
+<text x="9" y="24" >Énergie potentielle</text>
+<text x="330" y="306" >Coordonnée réactionnelle</text>
+<path d="M82 229 C125 228 154 229 183 213 C228 186 268 53 337 54 C372 54 407 94 447 94 H466" fill="none" stroke="#9a4c26" stroke-width="3" />
+<path d="M82 229 C125 228 154 229 183 216 C236 195 280 124 337 124 C375 124 411 159 447 159 H466" fill="none" stroke="#176486" stroke-width="3" />
+<text x="74" y="255" >Réactifs communs</text>
+<text x="335" y="39" >ET primaire</text>
+<text x="335" y="115" >ET tertiaire</text>
+<text x="472" y="98" >Carbocation primaire</text>
+<text x="472" y="163" >Carbocation tertiaire</text>
+<text x="83" y="337" >ET = état de transition. Les hauteurs relatives sont qualitatives.</text></g></svg>

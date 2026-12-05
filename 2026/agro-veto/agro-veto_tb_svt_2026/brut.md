@@ -2,35 +2,28 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Le bois face aux changements environnementaux.** Durée 3 h, calculatrice et documents interdits. L'annexe A3 (annexe A1, reproduction du document 1) n'est pas jointe au sujet disponible : la question 1 est traitée sous forme de liste de légendes.
+**Relecture du corrigé** · Famille GPT-6 (déclinaison, effort et vitesse non renseignés).
+
+**Le bois face aux changements environnementaux.** Durée de 3 h, sans calculatrice ni documents. Le feuillet A1 à légender pour la première question figure à la page 2 de l’annexe A3. [Annexe officielle](https://concours-agro-veto.fr/sites/default/files/media/2026-04/tb_0126_sp_a3.pdf)
 
 ## Partie A — La croissance du bois en contexte de sécheresse
 
 ### Question 1
 
-Légendes à porter sur l'annexe A1 (coupe transversale de tronc de chêne pubescent).
+Sur le feuillet A1, orienter la feuille avec le cliché A en haut. Les deux cadres noirs annoncent les agrandissements successifs. Les **dix traits de légende** se lisent ainsi.
 
-**Image A (échelle centimétrique, organe entier) :**
-- au centre, la **moelle** (point sombre) ;
-- le **bois = xylème secondaire (xylème II)**, qui occupe presque toute la section ; on y distingue le **duramen** (bois de cœur, plus foncé, central, non conducteur) et l'**aubier** (bois périphérique plus clair, conducteur) ;
-- les **cernes annuels** (cercles concentriques) ;
-- les **rayons ligneux** (fines lignes radiales claires, larges chez le chêne) ;
-- une **fente radiale** de dessiccation ;
-- en périphérie, l'**écorce** : **suber** (liège, rhytidome) à l'extérieur, **liber = phloème II** mince à l'intérieur ;
-- le **cambium** (zone génératrice libéro-ligneuse), à la limite bois/écorce : on le repère à la **zone de décollement** de l'écorce, visible sur le bord de la section.
-
-**Image B (zoom du cadre de A) :**
-- **cernes** annuels successifs ; dans chaque cerne, le **bois de printemps (bois initial)** marqué par une couronne de **gros vaisseaux** (pores visibles à l'œil nu : bois à **zone poreuse**), puis le **bois d'été (bois final)** dense, à petits vaisseaux groupés en plages ;
-- **limite de cerne** entre le bois final d'une année et le bois initial de la suivante ;
-- **rayons ligneux** larges, rectilignes, perpendiculaires aux cernes.
-
-**Image C (microscope optique, carmin vert d'iode, zoom du cadre de B) :**
-- **éléments de vaisseaux de xylème II du bois de printemps** (lumière vide de ≈ 0,4 à 0,6 mm à l'échelle indiquée, paroi lignifiée colorée en vert) ;
-- **éléments de vaisseaux de xylème II du bois d'été**, plus petits, et **fibres** à paroi épaisse lignifiée (vert) ;
-- **parenchyme ligneux** et **rayon ligneux** (cellules vivantes alignées radialement) ;
-- **limite entre l'année *n* et l'année *n + 1*** (trait net) : à gauche le bois de printemps de l'année *n + 1*, à droite le bois d'été de l'année *n*.
-
-**Le bois est le xylème secondaire (xylème II)** : tissu conducteur de sève brute et de soutien, à parois lignifiées (colorées en vert par le vert d'iode), produit vers l'intérieur par le cambium.
+| Cliché | Repère imprimé | Légende à inscrire |
+|---|---|---|
+| A | À gauche, grande accolade | **Bois (xylème secondaire, ou xylème II)**, produit par le cambium vers le centre du tronc. |
+| A | À droite, trait supérieur | **Suber** (liège), couche externe protectrice. |
+| A | À droite, trait médian | **Phloème secondaire (liber)**, vers l’extérieur du cambium. |
+| A | À droite, trait inférieur | **Cambium**, à la limite du bois et du liber, dans la zone où l’écorce se détache. |
+| B | Trait supérieur, bande claire oblique | **Rayon ligneux**, orienté radialement à travers plusieurs cernes. |
+| B | Trait inférieur, petite accolade | **Cerne de croissance annuel**, qui réunit le bois de printemps et le bois d’été d’une même année. |
+| C | Premier trait, dans une grande ouverture claire | **Élément de vaisseau du xylème II**, vu en coupe transversale. Le blanc correspond à sa lumière. |
+| C | Deuxième trait, accolade à gauche | **Bois de printemps** de l’année *n + 1*, à gros vaisseaux. |
+| C | Troisième trait, sur le changement de tissu | **Limite de cerne**, entre la fin de l’année *n* à droite et le début de l’année *n + 1* à gauche. |
+| C | Quatrième trait, accolade à droite | **Bois d’été** de l’année *n*, contenant des éléments de vaisseaux de xylème II à plus petite lumière. |
 
 ### Question 2
 

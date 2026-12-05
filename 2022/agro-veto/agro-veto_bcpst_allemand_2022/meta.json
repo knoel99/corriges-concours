@@ -1,0 +1,37 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_allemand_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Allemand",
+    "annee": 2022
+  },
+  "questions": 3,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a-bcpst_lvf-allemand_sp.pdf",
+    "sujet_sha256": "2bfd6bd6fccd8ae4b10b56372955a5bc6f25d52ce6de3fc9267e650e97cef649",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_a-bcpst_langue_vivante_facultative_allemand_2022.pdf",
+    "rapport_jury_sha256": "7d145e46d03709d7e89c0d4a2325b2965ab9c305b3cf20adb1707143cfb9db21",
+    "note": "Cahier A BCPST 0522 et rapport de session 2022. L’article allemand y porte une date de janvier 2023, postérieure à la session."
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Thème intégral, compréhension et essai dans la langue de l’épreuve, avec contrôle du nombre de mots. Sujet et rapport de jury vérifiés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Thème intégral, compréhension et essai dans la langue de l’épreuve, avec contrôle du nombre de mots."
+  }
+}
