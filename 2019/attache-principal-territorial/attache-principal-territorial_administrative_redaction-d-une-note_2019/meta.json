@@ -1,0 +1,43 @@
+{
+  "slug": "attache-principal-territorial_administrative_redaction-d-une-note_2019",
+  "epreuve": {
+    "concours": "Attaché principal territorial",
+    "filiere": "Administrative",
+    "matiere": "Rédaction d'une note",
+    "annee": 2019
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 1488,
+  "redaction": "IA (grok-4.7), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction de la note et du guidé à partir du sujet officiel 2019 sur la revitalisation du centre d'Admiville. Pas de rapport de jury."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Vérification des données locales du sujet, des montants d'Action cœur de ville et de la Caisse des dépôts, et du refus de présenter Admiville comme déjà lauréate. Décompte des mots."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/file/6356/download?token=MXifFdsS",
+    "sujet_sha256": "4718ae28eb10f6c40e770eeb638fc0887fcbd5dd00366559bf8fcda8d73d8fd5",
+    "references": []
+  }
+}
