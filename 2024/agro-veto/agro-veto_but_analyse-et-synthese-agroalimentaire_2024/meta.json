@@ -7,26 +7,36 @@
     "annee": 2024
   },
   "questions": 2,
-  "redaction": "IA (Codex, famille GPT-6)",
+  "redaction": "IA (grok-4.7), relue et révisée par IA",
   "figures": [],
   "date_revision": "2026-12-05",
-  "sources": {
-    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_agroalimentaire_2024-4-2.pdf",
-    "sujet_sha256": "43c53d41aa1e73b71b62c7b4836774d14e17d712152304b4a3de73cffc24104d",
-    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_analyse_et_synthese-btsa_but_app.pdf",
-    "rapport_sha256": "28f9996ae4160eb4a7977f6ebf2ac2fbdee94dc804ab020c7b9427290a00546c"
-  },
   "contributions": [
     {
       "phase": "redaction",
-      "fournisseur": "codex",
-      "modele": null,
-      "famille_modele": "GPT-6",
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
       "effort": null,
       "vitesse": null,
       "date": "2026-12-05",
       "modifications": true,
-      "perimetre": "Deux éditions des deux parties du cahier AA après lecture du sujet et du bilan BUT et BTSA-BTS 2024 associé au registre. Synthèse croisée des deux articles."
+      "perimetre": "Synthèse commune des deux articles, fromages et levain, et développement sur la dégénérescence clonale. Le bilan 2024 a été lu."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Une seule synthèse, pas deux résumés. L'AOP Roquefort et l'AOP camembert restent opposées. Le terroir du pain reste un essai. La perte des spores asexuées est séparée de l'absence de sexe."
     }
-  ]
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_agroalimentaire_2024-4-2.pdf",
+    "sujet_sha256": "43c53d41aa1e73b71b62c7b4836774d14e17d712152304b4a3de73cffc24104d",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_analyse_et_synthese-btsa_but_app.pdf",
+    "rapport_sha256": "28f9996ae4160eb4a7977f6ebf2ac2fbdee94dc804ab020c7b9427290a00546c"
+  }
 }
