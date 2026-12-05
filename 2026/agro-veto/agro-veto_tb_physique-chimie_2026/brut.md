@@ -2,6 +2,8 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+
 Épreuve « Physique-chimie — résolution de problèmes », 3 h, calculatrice autorisée. 42 questions, en deux parties indépendantes (A : océans sous-glaciaires d'Europe et de Ganymède ; B : moteurs-fusées de la sonde *Juice*).
 
 ---
@@ -25,13 +27,13 @@ Les points $A$ et $B$ sont les intersections de l'isobare $p = 1$ bar avec les c
 
 ### A1.2
 
-À la surface d'Europe, $T \simeq -180$ °C $\simeq 93$ K et la pression est très faible (pas d'atmosphère notable). À cette température, la courbe de sublimation correspond à une pression extrêmement basse, bien en dessous de 1 Pa (limite inférieure du diagramme). Le point représentatif est donc dans le domaine I pour toute pression du diagramme, très loin du domaine liquide, qui n'existe qu'au-dessus de 250 K environ. **La glace est la phase stable à la surface d'Europe.**
+La température moyenne de surface, $-180\,^\circ\mathrm C$, vaut environ $93\,\mathrm K$. À cette température, toute la verticale visible sur la figure 2 appartient au domaine I, celui de la glace. L’échelle de pression s’arrête à $1\,\mathrm{Pa}$. Sous cette borne, le diagramme ne permet plus de placer directement la surface d’Europe. Le maintien de la glace s’explique par la très faible pression de vapeur saturante de l’eau à $93\,\mathrm K$, qui limite la sublimation dans le vide.
 
 Dans l'océan, la pression n'est pas celle de la surface terrestre (1 bar) : elle croît avec la profondeur. Le domaine liquide est limité à gauche par la courbe de fusion. Celle-ci est quasi verticale près de 273 K, puis sa pente devient négative : la température de fusion diminue quand la pression augmente (anomalie de l'eau, la glace ordinaire étant moins dense que le liquide). Le point le plus à gauche du domaine II se lit vers $2\times10^8$ Pa :
 
 $$\boxed{T_{min} \simeq 250\ \mathrm{K}\ (\approx -20\ ^\circ\mathrm{C}),\ \text{sous une pression d'environ } 2\times10^{8}\ \mathrm{Pa}}$$
 
-En dessous, l'eau pure ne peut être liquide à aucune pression. La valeur $T_0 = 270$ K retenue ensuite pour l'interface eau/glace est compatible avec cette lecture.
+En dessous, le diagramme ne présente aucun domaine de liquide stable. La valeur $T_0 = 270$ K retenue ensuite pour l'interface eau/glace est compatible avec cette lecture.
 
 ### A1.3
 

@@ -12,7 +12,9 @@
 
 **Révision (tour 4)** · GPT-6.2 Astra Ultra · vitesse non renseignée
 
-**Couverture.** Les 41 sous-questions de géologie et les questions de biologie 1a, 1b et 3a reçoivent une réponse complète. La question de biologie 8a est limitée au principe de l’immunomarquage. Les 26 autres questions de biologie, consacrées aux expériences sur les interactions hôte–symbiote, aux toxines ou à la transmission, sont hors de cette édition.
+**Révision (tour 5)** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+
+**Couverture.** Les 41 sous-questions de géologie et 16 de biologie reçoivent une réponse complète. En biologie, les réponses complètes portent sur 1a à 4b, 6a, 8a, 10a à 10c et 12a. La question 5 traite le coût pour l’hôte. Les 13 autres sous-questions sont hors de cette édition.
 
 Le sujet dure 3 h 30. Les documents de géologie et la planche A3 ont été lus avec le rapport 2026. En 5.a, le profil sismique de Mars figure au document 5, malgré le renvoi imprimé au document 6.
 
@@ -303,10 +305,62 @@ Les barres de 0,6 µm et de 500 nm donnent l’ordre de grandeur des objets. Les
 
 Sur le document 1A, les structures repérées *w* mesurent de l’ordre du micromètre. Leur contenu est entouré d’une enveloppe et ne montre pas de noyau délimité, alors que l’enveloppe du noyau *n* est repérable sur la même coupe. Taille et organisation interne constituent deux arguments complémentaires en faveur d’une cellule bactérienne.
 
+### Question 1c — Situer la bactérie
+
+*Wolbachia* est intracellulaire. Une bactérie est visible dans une vésicule du cytoplasme de la cellule hôte.
+
+### Question 2a — Relier la vitamine B7 à la métamorphose
+
+Dans le document 2A, environ 90 % des larves atteignent le stade adulte avec toutes les vitamines B, contre 65 % lorsqu’on retire uniquement la B7. Dans le document 2B, les punaises contiennent environ 2,2 ng de B7 par mg sans antibiotique, contre 1,5 après élimination de *Wolbachia*. Les deux écarts sont significatifs. Ces observations soutiennent l’hypothèse d’une contribution du symbiote à l’approvisionnement en B7, qui favorise la métamorphose.
+
+### Question 2b — Tester le rôle de la vitamine
+
+Comparer la proportion de larves atteignant le stade adulte dans quatre lots. Croiser les deux conditions du document 2B (avec ou sans traitement antibiotique) avec les deux régimes du document 2A (avec ou sans B7), à conditions identiques par ailleurs. Si l’apport bactérien de B7 explique le bénéfice, l’écart de métamorphose entre lots traités et témoins devrait se réduire lorsque la B7 est fournie dans l’alimentation.
+
 ### Question 3a — Distinguer ARN et protéine
 
 La RT-PCR détecte un ARN choisi après sa conversion en ADN complémentaire et l’amplification de celui-ci. Sa variante quantitative estime l’abondance initiale de l’ARN. Le Western blot révèle une protéine donnée par reconnaissance immunologique après séparation selon la taille. La quantité de transcrit et l’abondance de la protéine peuvent évoluer différemment.
 
-### Question 8a — Localiser un antigène — réponse partielle
+### Question 3b — Vérifier la comparabilité des dépôts
 
-Un anticorps reconnaît un antigène. Le signal associé à cet anticorps indique où se trouve l’antigène dans la préparation. Sur une coupe de muscle, par exemple, un marquage de la myosine permet de situer les zones riches en cette protéine. Seul le principe général est traité ici.
+Ajouter un témoin de charge au Western blot du document 3B. Une coloration des protéines totales permettrait de vérifier que les pistes comparées contiennent des quantités comparables de protéines.
+
+### Question 3c — Évaluer la protection du moustique
+
+Après exposition au virus, le document 3A donne environ 3 400 copies d’ARN viral sans *Wolbachia*, contre une valeur proche de zéro en sa présence. La protéine virale est détectée dans le premier cas et sous le seuil de détection dans le second (3B). En l’absence de virus, les marqueurs de l’immunité étudiés en 3C sont davantage exprimés chez les moustiques porteurs de la bactérie. L’ensemble est compatible avec une protection liée à l’activation des défenses. Une meilleure résistance pourrait accroître la valeur sélective du moustique, dont la descendance n’est pas mesurée ici.
+
+### Question 4a — Comparer les deux régions dans le temps
+
+Dans la région test 10, la proportion de moustiques porteurs de *Wolbachia* dépasse 80 % autour du début de 2018 et reste généralement proche de 90 à 100 % jusqu’à la fin du suivi. Elle est d’environ 80 % au dernier relevé. Dans la région témoin 13, cette proportion reste le plus souvent inférieure à 10 % en 2018, puis augmente de façon irrégulière et vaut environ 13 % au dernier relevé. L’augmentation est plus précoce et plus marquée en région test. Les courbes décrivent la proportion de moustiques porteurs, sans donner l’effectif total de moustiques.
+
+### Question 4b — Discuter le résultat de santé publique
+
+Sur trois ans, les moyennes régionales sont d’environ 0,03 % de participants atteints de dengue dans le groupe test et 0,10 % dans le groupe témoin. Cet écart est encourageant. Le graphique ne donne toutefois ni test de significativité ni information sur d’éventuelles différences d’exposition aux piqûres.
+
+### Question 5 — Reconnaître le coût pour l’hôte — réponse partielle
+
+Dans l’une des quatre cases du document 5, les embryons meurent, tandis que des descendants viables sont représentés dans les trois autres. La présence de la bactérie peut donc réduire le succès reproducteur de la drosophile. Ce coût pour l’hôte justifie le terme **parasite** dans ce cas.
+
+### Question 6a — Confronter les deux documents sur les parents sauvages
+
+Dans le document 6, la première ligne donne environ 5 % d’éclosion, la dernière environ 95 %. La première correspond à la case du document 5 qui indique la mort des embryons, la dernière à une case figurant des descendants adultes. Le document 6 confirme donc le contraste entre les deux situations sauvages et montre que le schéma du document 5 simplifie des proportions proches des extrêmes.
+
+### Question 8a — Localiser des protéines dans les cellules
+
+CidA, CidB et l’histone acétylée H4ac sont des protéines. Des anticorps spécifiques révélés par fluorescence permettent de distinguer leur présence et leur localisation sur les préparations du document 8. La superposition avec le marquage de l’ADN situe les signaux par rapport aux noyaux.
+
+### Question 10a — Reconnaître un groupe polyphylétique
+
+Dans la colonne 3, *Apterostigma* et *Pheidole* portent tous deux un point. Leur dernier ancêtre commun a aussi pour descendants des genres dépourvus de point dans cette colonne, dont *Atta*. La même dispersion s’observe pour les autres couleurs. Si la présence de chaque espèce bactérienne est interprétée comme une innovation acquise indépendamment dans plusieurs lignées, les groupes de fourmis réunis par couleur sont **polyphylétiques**.
+
+### Question 10b — Interpréter la répartition sur l’arbre
+
+Une acquisition **horizontale**, entre lignées de fourmis, est compatible avec la répartition observée. Le seul arbre de parenté des hôtes ne suffit pas à en faire une preuve, car des pertes secondaires du caractère pourraient aussi créer des discontinuités.
+
+### Question 10c — Compléter la colonne 3 de l’annexe
+
+![Figure 5 — Colonne 3 de l’annexe dans l’hypothèse d’une transmission verticale sans perte.](figures/b10c-repartition-theorique.svg)
+
+### Question 12a — Interpréter la détection par PCR
+
+La PCR permet de détecter spécifiquement l’ADN de *Wolbachia* dans un extrait de guêpe, même s’il est peu abondant. Une bande à la taille attendue indique que cet ADN est présent au moment du prélèvement. À elle seule, elle ne démontre pas la viabilité de la bactérie.

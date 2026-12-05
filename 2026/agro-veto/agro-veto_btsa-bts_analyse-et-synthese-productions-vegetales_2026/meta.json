@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_btsa-bts_analyse-et-synthese-productions-vegetales_2026",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BTSA-BTS",
+    "matiere": "Analyse et synthèse, productions végétales",
+    "annee": 2026
+  },
+  "questions": 2,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Analyse des sept pages de l’essai de Bertrand Valiorgue et rédaction des deux parties, avec un développement propre à la thématique productions végétales. Aucun rapport de jury 2026 au registre."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2026-03/app_0126_pv_sp.pdf",
+    "sujet_sha256": "05fc4d9bbba4dab985eea63562d494933bcd241b036f3168851220be234f3c8b",
+    "rapport": null,
+    "references": []
+  }
+}
