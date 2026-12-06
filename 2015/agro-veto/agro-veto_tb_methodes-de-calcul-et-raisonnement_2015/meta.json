@@ -1,0 +1,31 @@
+{
+  "slug": "agro-veto_tb_methodes-de-calcul-et-raisonnement_2015",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Méthodes de calcul et raisonnement",
+    "annee": 2015
+  },
+  "questions": 30,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les trois exercices et toutes leurs sous-questions sont traités, avec les preuves d’indépendance, les bornes de la suite et les produits matriciels."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_math_a_tb_0.pdf",
+    "sujet_sha256": "b82d59e5ee7151cdfc41806884bbcb2c0c7bc86ebb2fbf8051cb1b5aec9cb871",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_rapport_epreuve_ecrite_methodes_de_calcul_et_raisonnement-a_tb2015_0.pdf",
+    "rapport_sha256": "26a8954931b16ae02084513dfa223f5c69900d3f6e9588b2e23c7e3db5e5c79a"
+  }
+}
