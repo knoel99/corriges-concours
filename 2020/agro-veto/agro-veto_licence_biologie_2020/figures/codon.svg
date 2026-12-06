@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="790" height="180" viewBox="0 0 790 180"><title>Polymorphisme du nucléotide K et traduction</title><rect width="790" height="180" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<rect x="15" y="54" width="170" height="62" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="100.0" y="80.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">ADN, site K</text>
+<text x="100.0" y="102.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">G ou T</text>
+<path d="M187 85 L235 44" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M187 85 L235 129" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="240" y="15" width="222" height="58" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="351.0" y="50.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">ADN GAA → ARNm GAA</text>
+<rect x="240" y="102" width="222" height="58" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="351.0" y="137.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">ADN TAA → ARNm UAA</text>
+<path d="M465 43 H488" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M465 132 H488" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="492" y="15" width="275" height="58" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="629.5" y="50.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Glutamate incorporé</text>
+<rect x="492" y="102" width="275" height="58" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="629.5" y="137.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Arrêt prématuré de traduction</text>
+</svg>

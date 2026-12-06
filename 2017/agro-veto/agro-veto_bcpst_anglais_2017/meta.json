@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_anglais_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Anglais",
+    "annee": 2017
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Traduction intégrale du passage sur Kumbuka, compréhension de la position de Rosie Millard et comparaison argumentée des enseignements."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_anglais_bcpst_2017.pdf",
+    "sujet_sha256": "be972b76096a1be6490e3bbf1f8e1cd74a38b8320873598fddcfb9ed834a1045",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_anglais_2017.pdf",
+    "rapport_jury_sha256": "f04120e0c55f642efac1435b00eb5e586d8e8ed5bd43e9afc07aa673a218f593"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale du passage sur Kumbuka, compréhension de la position de Rosie Millard et comparaison argumentée des enseignements."
+    }
+  ]
+}
