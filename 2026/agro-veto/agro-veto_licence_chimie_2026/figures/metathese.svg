@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="665" height="320" viewBox="0 0 665 320" role="img"><title>Composé 19, fermeture des deux alcènes terminaux de 18</title>
+<rect width="665" height="320" fill="white"/>
+<polyline points="174,123 214,80 270,80 310,120 310,178 271,215 218,215 174,175 174,123" stroke="#1c2633" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="182,126 216,90" stroke="#1c2633" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="174,175 120,196 123,249 175,268 218,215" stroke="#1c2633" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="310,120 363,90 413,120 413,178 364,210 310,178" stroke="#1c2633" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="413,120 467,102 500,148 469,193 413,178" stroke="#1c2633" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polygon fill="#1c2633" points="120,196 88.34,173.58 83.66,182.42"/>
+<polygon fill="#1c2633" points="270,80 288.69,43.73 279.31,40.27"/>
+<polygon fill="#1c2633" points="413,120 424.94,77.80 415.06,76.20"/>
+<polygon fill="#1c2633" points="271,215 281.37,253.88 290.63,250.12"/>
+<polygon fill="#1c2633" points="469,193 484.33,246.79 493.67,243.21"/>
+<polyline points="489,245 462,272" stroke="#1c2633" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="489,245 530,258" stroke="#1c2633" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M312.61 181.43 L311.39 182.07" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M315.21 184.85 L312.79 186.15" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M317.82 188.28 L314.18 190.22" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M320.43 191.71 L315.57 194.29" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M323.03 195.13 L316.97 198.37" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M325.64 198.56 L318.36 202.44" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M328.25 201.99 L319.75 206.51" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M330.85 205.41 L321.15 210.59" stroke="#1c2633" stroke-width="1.7"/>
+<text x="335" y="231" text-anchor="middle" fill="#172433" font-family="sans-serif" font-size="18">OH</text>
+<path d="M505.50 147.31 L505.50 148.69" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M511.00 146.62 L511.00 149.38" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M516.50 145.94 L516.50 150.06" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M522.00 145.25 L522.00 150.75" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M527.50 144.56 L527.50 151.44" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M533.00 143.88 L533.00 152.12" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M538.50 143.19 L538.50 152.81" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M544.00 142.50 L544.00 153.50" stroke="#1c2633" stroke-width="1.7"/>
+<text x="578" y="154" text-anchor="middle" fill="#172433" font-family="sans-serif" font-size="18">OSEM</text>
+<path d="M221.18 218.09 L220.07 218.91" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M224.35 221.18 L222.15 222.82" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M227.53 224.26 L224.22 226.74" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M230.70 227.35 L226.30 230.65" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M233.88 230.44 L228.38 234.56" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M237.05 233.53 L230.45 238.47" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M240.22 236.61 L232.53 242.39" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M243.40 239.70 L234.60 246.30" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M268.79 218.92 L267.71 218.08" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M266.58 222.85 L264.42 221.15" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M264.37 226.77 L261.13 224.23" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M262.16 230.70 L257.84 227.30" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M259.95 234.62 L254.55 230.38" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M257.74 238.55 L251.26 233.45" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M255.53 242.47 L247.97 236.53" stroke="#1c2633" stroke-width="1.7"/>
+<path d="M253.32 246.40 L244.68 239.60" stroke="#1c2633" stroke-width="1.7"/>
+<text x="244" y="260" text-anchor="middle" fill="#172433" font-family="sans-serif" font-size="18">O</text>
+<text x="335" y="301" text-anchor="middle" fill="#172433" font-family="sans-serif" font-size="18">19 · Métathèse cyclisante du diène</text>
+</svg>

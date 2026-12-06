@@ -1,0 +1,43 @@
+{
+  "slug": "agro-veto_licence_chimie_2026",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Chimie",
+    "annee": 2026
+  },
+  "questions": 55,
+  "gabarit": "questions",
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/dione-et-aldol.svg",
+      "question": "C.1 et C.2",
+      "legende": "Formules topologiques de la dione 1 et de la β-hydroxycétone 3."
+    },
+    {
+      "fichier": "figures/metathese.svg",
+      "question": "C.16",
+      "legende": "Structure du composé 19 après métathèse intramoléculaire des deux alcènes terminaux de 18."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2026-04/lic_c26_sp.pdf",
+    "sujet_sha256": "b861e32e949c1118938b70503e8fe18743a7ef37b877e7c347f6bfc141432f8a",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2026-09/rapport-chimie-lic-2026_0.pdf",
+    "rapport_sha256": "a16ae5c1f89dfa5e1e9a717f4ec9f43b5e64971755c621876a6381f3fd85c2e0"
+  },
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction des 55 réponses, des indications et des structures à partir du sujet LIC–C26 et du rapport de la voie Licence. Vérification des graphiques et des calculs."
+    }
+  ]
+}
