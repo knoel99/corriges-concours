@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_russe_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Russe",
+    "annee": 2019
+  },
+  "questions": 3,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale, réponse de compréhension, essai original et indications. Sujet et rapport du jury consultés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois. Sujet et rapport du jury consultés."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/bcpst2019_russe_principal_bat.pdf",
+    "sujet_sha256": "776091dfc46386184daf5799cdf1160375a450787b989a16f3c764ba19252c2a",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/langue_vivante_facultative-russe_pub_2.pdf",
+    "rapport_jury_sha256": "e7df1f6f72e961a5fcaf1c0a7fd4b27b079075c9a13558ea272316da0f5f664a"
+  }
+}
