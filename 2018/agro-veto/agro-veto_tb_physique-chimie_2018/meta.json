@@ -1,0 +1,42 @@
+{
+  "slug": "agro-veto_tb_physique-chimie_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Physique-chimie",
+    "annee": 2018
+  },
+  "questions": 50,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/c4-ligands.svg",
+      "question": "C4",
+      "legende": "Géométries idéales des complexes."
+    },
+    {
+      "fichier": "figures/d8-carnot.svg",
+      "question": "D8",
+      "legende": "Cycle moteur de Carnot."
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les 50 questions sont traitées, avec les deux modèles de moteur, les figures de géométrie et du cycle, ainsi que l’incertitude de la lecture du premier pas."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sauvage_v18.pdf",
+    "sujet_sha256": "d9d89aff8dd3b924ae918922307785c0b28915f1bc92e7d7d05c6b739c81a423",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_phys-chimie.pdf",
+    "rapport_sha256": "cd65ab3813f997592d54fdbb80ce193847527c08976a8d75fb82422059299fea"
+  }
+}
