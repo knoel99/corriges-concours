@@ -1,0 +1,61 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_apprentissage_analyse-et-synthese-de-documents-techniques-et-scientifiques_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Analyse et synthèse de documents techniques et scientifiques",
+    "annee": 2016
+  },
+  "questions": 10,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_0-analyse_et_synthese_de_documents_techniques_et_scientifiques.pdf",
+    "sujet_sha256": "ea8d0fd548cb86286a5e00753d17c33f1f9a98cdf9c5778c0878c7cdc3394255",
+    "documents_complementaires": [
+      {
+        "titre": "Analyse et synthèse, agroalimentaire",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_1-theme_agroalimentaire.pdf",
+        "sha256": "c8c2986280ab9e9b5bda7f2a56841b65aaf9dd5c259737fc52986991222ab9dd"
+      },
+      {
+        "titre": "Analyse et synthèse, environnement",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_3-theme_environnement.pdf",
+        "sha256": "26fdf8857443bc5e94e4aba3a3a9a79f66277802b0509859729df28504b145d6"
+      },
+      {
+        "titre": "Analyse et synthèse, paysage",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_2-theme_paysage.pdf",
+        "sha256": "4251a5479f80911c46835dc97d1ecc57126d49c1636e7e8cf3a6c2524699d38f"
+      },
+      {
+        "titre": "Analyse et synthèse, productions animales",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_5-theme_productions_animales.pdf",
+        "sha256": "bf6430dfc1eae9880fbc1a0aa3afd6db10f00fb1c1fdfcff7de00230e8cb67dc"
+      },
+      {
+        "titre": "Analyse et synthèse, productions végétales",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_4-theme_productions_vegetales.pdf",
+        "sha256": "9c27cb5434b3ac1b8c471aa85f55fe623bfbe44f534587bf381eb0e167f4e8b7"
+      }
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Cinq options disponibles dans les deux éditions, chacune avec sa synthèse et son développement. La page de garde donne les consignes communes. Les cinq articles associés ont été consultés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Cinq options disponibles dans les deux éditions, chacune avec sa synthèse et son développement. La page de garde donne les consignes communes. Les cinq articles associés ont été consultés."
+  }
+}
