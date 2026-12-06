@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---action-sanitaire-et-sociale_2019",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Action sanitaire et sociale",
+    "annee": 2019
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2288,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (brut) et du corrigé guidé à partir du sujet officiel 2019 et de son dossier de 11 documents (sujet de 26 pages), l’infographie OCIRP du document 5 étant lue sur le rendu image des pages 10 et 11, avec la note de cadrage et le rapport du jury cdg69 2019 ; aucune pièce n’est restée illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture de la note et du guidé contre le sujet de 26 pages (infographie des pages 10 et 11 et page 15 relues en image), le cadrage et le rapport du jury cdg69 2019 : chiffres, dates, institutions, intitulés et citations du jury vérifiés. Corrigés : chiffres de 2016 et 2017 présentés comme actuels, comparaison non étayée sur le grand âge, classement des formules d’habitat, intitulé du document 11 et tableau documents × parties ; le guidé signale désormais les incohérences du dossier (aide ou allocation, conseils généraux, « part » ou population, date de la loi)."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/noteass.pdf",
+    "sujet_sha256": "a8ce6e5ad11726e333f93a7fef3a9d3d1b4a0ca72820d05e4bbb68bfcff50e2b",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/cdg69-red-cc-2019-rpj.pdf",
+    "references": []
+  }
+}
