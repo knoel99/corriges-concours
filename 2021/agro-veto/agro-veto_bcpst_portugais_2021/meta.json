@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_portugais_2021",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Portugais",
+    "annee": 2021
+  },
+  "questions": 3,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale, réponse de compréhension, essai original et indications. Sujet et rapport du jury consultés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois. Sujet et rapport du jury consultés."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a-0521-sujet-principal-portugais_pub.pdf",
+    "sujet_sha256": "b138f976be94755224b648c7283b6cfcafac5c9a7b4b1ac7ea6a266c676a7b4c",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/2021_portugais_rapport_epreuve_2021.pdf",
+    "rapport_jury_sha256": "3c43f37d34cb50cb8d795ce890b5d445ca4c6f57a7075c6c45b083c624af065f"
+  }
+}
