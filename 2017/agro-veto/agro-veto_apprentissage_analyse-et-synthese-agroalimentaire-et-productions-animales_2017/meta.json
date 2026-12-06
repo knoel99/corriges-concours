@@ -1,0 +1,56 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_apprentissage_analyse-et-synthese-agroalimentaire-et-productions-animales_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Analyse et synthèse, agroalimentaire et productions animales",
+    "annee": 2017
+  },
+  "questions": 2,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_iaa_pa_page1.pdf",
+    "sujet_sha256": "87dde52ebae9bc90b93537656619186a4dcaf7dfe6258716b819534bdf31ffe4",
+    "documents_complementaires": [
+      {
+        "titre": "Consignes communes",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/page-de-garde-analyse-synthese.pdf",
+        "sha256": "1026ca63b81277ec36dbfeca0dc37fa5f7dac9acd2cc1770e328c48a870f9baf"
+      },
+      {
+        "titre": "Document, page 2",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_iaa_pa_page_2.pdf",
+        "sha256": "f895d99a3526e9d79634c3ca4d09d4aaea081fa17fd6fed7de65cdb09e3e2a4a"
+      },
+      {
+        "titre": "Document, page 3",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_iaa_pa_page_3.pdf",
+        "sha256": "a5500644fc7c7ea529a9cbfca144222d99003192ec2b741d5d2d469b6c60bdcc"
+      },
+      {
+        "titre": "Document, page 4",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_iaa_pa_page_4.pdf",
+        "sha256": "3c712ad9d6addfe143a6bd5f9c13b1ee13f16d603c3d627a5e6aae3a0df5991b"
+      }
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Synthèse du document et développement illustré, rédigés dans les deux éditions."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Synthèse du document et développement illustré, rédigés dans les deux éditions."
+  }
+}
