@@ -1,0 +1,44 @@
+{
+  "slug": "agro-veto_tb_svt_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "SVT",
+    "annee": 2020
+  },
+  "questions": 24,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/q12-frontiere.svg",
+      "question": "12",
+      "legende": "Frontière air–sang."
+    },
+    {
+      "fichier": "figures/q21-heterozygotes.svg",
+      "question": "21",
+      "legende": "Fréquences hétérozygotes des trois populations."
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les 24 questions sur le transport du dioxygène sont traitées, avec les lectures, calculs et dessins demandés dans l’annexe."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-svt-cpge-tb-2020.pdf",
+    "sujet_sha256": "384afc728a9d60fbc75a70621719d84da799c3d1983c3a133b6574be9c4898a1",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-svt-cpge-tb-2020.pdf",
+    "rapport_sha256": "8101a9707c8200150ea4862132efccd46092a045046cb914d84de6208a0b9b56",
+    "annexe": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/annexe-sujet-svt-cpge-tb-2020.pdf",
+    "annexe_sha256": "9da5ccb56709b37d9dc041a4b10ae34a9eb9baf7eda8b08f406aaaec56ad4ef8"
+  }
+}
