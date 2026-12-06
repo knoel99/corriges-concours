@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_anglais_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Anglais",
+    "annee": 2017
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Traduction du titre et du thème, compréhension des enjeux écologiques et éthiques exposés dans l’article et essai sur le progrès scientifique."
+  },
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_anglais_tb_2017.pdf",
+    "sujet_sha256": "3099e80beb0c921523ab7d316e788f6a345ff528494ae68de360039dbebee71b",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_rapport_a_tb_anglais_ecrit_2017.pdf",
+    "rapport_jury_sha256": "271009ad31a90bd5be00176145058f81fa2c61c542573821ccd9af34215f45b7"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction du titre et du thème, compréhension des enjeux écologiques et éthiques exposés dans l’article et essai sur le progrès scientifique."
+    }
+  ]
+}
