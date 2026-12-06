@@ -1,0 +1,94 @@
+{
+  "slug": "agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, analyse de documents scientifiques",
+    "annee": 2020
+  },
+  "intitule": "Une sonde fluorescente pour les ions magnésium",
+  "questions": 44,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/abcpst-0820-sujet_principal_phys_chimie_ads-scav.pdf",
+    "sujet_sha256": "f4aeaedb6e99eafbafb94247cc1fc8258a8673b9bac00678f48dd55b80dcf4aa",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/physique-chimie_analyse_de_documents_scientifiques-session_2020.pdf",
+    "rapport_sha256": "bffdaf07ce107845720b5d73a5ddf1b75437e69ca6f1e0803994149bb16d19d3"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A7",
+      "A8",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "A15",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B9",
+      "B11",
+      "B12",
+      "B13",
+      "B14",
+      "B15",
+      "B16",
+      "B17",
+      "B18",
+      "B19",
+      "B20",
+      "B21",
+      "B23",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "questions_non_traitees": [
+      "A6",
+      "B8"
+    ],
+    "precision": "Sur les 44 questions, 38 sont entièrement traitées et quatre sont partielles (A9, B7, B10, B22). A6 et B8 sont hors couverture. La contradiction de légende de la figure 2 est explicitée en B21.",
+    "questions_partiellement_traitees": [
+      "A9",
+      "B7",
+      "B10",
+      "B22"
+    ]
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions sur le sujet et le rapport du jury, lectures des documents et vérification des calculs."
+    }
+  ],
+  "figures": [
+    {
+      "fichier": "figures/lectures.svg",
+      "question": "B15, B21",
+      "legende": "Étalonnage de la sonde et maximum de la courbe de Job."
+    }
+  ]
+}
