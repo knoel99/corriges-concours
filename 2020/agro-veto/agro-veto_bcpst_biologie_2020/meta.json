@@ -1,0 +1,47 @@
+{
+  "slug": "agro-veto_bcpst_biologie_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Biologie",
+    "annee": 2020
+  },
+  "intitule": "L’importance biologique des micro-organismes, à toutes les échelles du monde vivant",
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a_bcpst-0120-sujet-principal-bio_synthese-scav.pdf",
+    "sujet_sha256": "ab12b3ab314a9701069dd3f4227ee8a942b3d47e882813395172eb4ecb1bbcd5",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport2020-a-bcpst-biologie-synthe_se.pdf",
+    "rapport_sha256": "463ee874ec09a8d9b149a9ddd063d5d5f9f2c9944cad37bc8d8de836b84df022"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Synthèse"
+    ],
+    "precision": "Sujet unique de synthèse traité par une composition comprenant problématique, arguments, schéma et conclusion."
+  },
+  "figures": [
+    {
+      "fichier": "figures/bilan.svg",
+      "question": "Synthèse",
+      "legende": "Rôle de communautés microbiennes dans les transferts de carbone"
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions à partir du sujet et des attendus du rapport de jury, avec schéma original."
+    }
+  ]
+}
