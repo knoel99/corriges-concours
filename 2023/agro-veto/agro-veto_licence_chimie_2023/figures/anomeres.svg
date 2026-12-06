@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="750" height="220" viewBox="0 0 750 220"><title>Anomères alpha et bêta du D-glucopyranose</title><rect width="750" height="220" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<polyline points="84,91 135,66 176,66" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="190" y="72" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">O</text>
+<polyline points="202,71 251,99 214,132 141,132 84,91" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="135,66 135,38" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="135" y="30" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">CH₂OH</text>
+<polyline points="84,91 84,132" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="84" y="153" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<polyline points="141,132 141,97" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="141" y="91" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<polyline points="214,132 214,162" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="214" y="181" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<polyline points="251,99 251,138" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="251" y="159" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<text x="169" y="208" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">α-D-glucopyranose</text>
+<polyline points="449,91 500,66 541,66" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="555" y="72" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">O</text>
+<polyline points="567,71 616,99 579,132 506,132 449,91" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="500,66 500,38" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="500" y="30" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">CH₂OH</text>
+<polyline points="449,91 449,132" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="449" y="153" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<polyline points="506,132 506,97" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="506" y="91" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<polyline points="579,132 579,162" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="579" y="181" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<polyline points="616,99 616,64" fill="none" stroke="#233d4d" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="616" y="56" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<text x="534" y="208" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">β-D-glucopyranose</text>
+</svg>

@@ -1,0 +1,42 @@
+{
+  "slug": "agro-veto_licence_chimie_2023",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Chimie",
+    "annee": 2023
+  },
+  "questions": 40,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/anomeres.svg",
+      "question": "E1",
+      "legende": "Orientations des hydroxyles des anomères α et β du D-glucopyranose."
+    },
+    {
+      "fichier": "figures/produit-d.svg",
+      "question": "E4",
+      "legende": "Squelette du produit de cétolisation D."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/b_sp_c23_chimie.pdf",
+    "sujet_sha256": "9ea8be1fc2e1708206dd17982b7a1e17653009637d3d5383f6fd7bf92759ffeb",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_chimie_2023_pub.pdf",
+    "rapport_sha256": "a53a744746acf3d7c8c8c1a77488ae0b1abb8ca3fa07d819a218005089b41fee"
+  },
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction de tous les éléments du sujet officiel de chimie Licence 2023."
+    }
+  ]
+}
