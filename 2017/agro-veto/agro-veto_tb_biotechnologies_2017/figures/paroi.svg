@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="720" height="215" viewBox="0 0 720 215"><title>Enveloppe d’une bactérie à Gram positif</title><rect width="720" height="215" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<rect x="70" y="61" width="425" height="65" fill="#d2e8de" stroke="#24665f"/><path d="M75 143 H505 M75 151 H505" stroke="#a56535" stroke-width="4"/><path d="M134 144 V58 m55 65 V40 m103 84 V48" stroke="#59769a" stroke-width="4"/>
+<text x="275" y="106" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Peptidoglycane épais et réticulé</text>
+<text x="273" y="183" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">Cytoplasme</text>
+<text x="601" y="147" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#182a3a">Membrane plasmique</text>
+<text x="282" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#182a3a">Acides teichoïques</text>
+</svg>
