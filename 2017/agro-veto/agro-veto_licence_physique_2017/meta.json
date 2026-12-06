@@ -1,0 +1,54 @@
+{
+  "slug": "agro-veto_licence_physique_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Physique",
+    "annee": 2017
+  },
+  "questions": 15,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_physique_b_2017.pdf",
+    "sujet_sha256": "a5822ca47a237274163a440facf3a1c820875e8391142aa131401ae7583e76ad",
+    "rapport": null,
+    "precision": "Aucun rapport pédagogique associé dans les archives officielles consultées."
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "15 éléments entièrement traités sur 15."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "B1",
+      "B2",
+      "B3",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "15 éléments entièrement traités sur 15."
+  }
+}
