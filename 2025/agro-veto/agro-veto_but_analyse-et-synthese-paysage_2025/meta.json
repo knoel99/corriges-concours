@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_but_analyse-et-synthese-paysage_2025",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BUT",
+    "matiere": "Analyse et synthèse, paysage",
+    "annee": 2025
+  },
+  "questions": 2,
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/app_0125_py_sp_1_.pdf",
+    "sujet_sha256": "fd44e556a97ef1e8f3fedaba36901e090cfec46ba99f0973146b4e2fe4c85e14",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_analyse_et_synthese-btsa_but_app_0.pdf",
+    "rapport_sha256": "cee64da10203143a287afa8220dacb22742cf023183daba8a6c4570e6868b9a2",
+    "references": []
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Deux parties traitées sur le dossier de Roberta Pistoni et le rapport de jury commun. Développement sur l’implantation d’un parc éolien et les vues."
+    }
+  ]
+}
