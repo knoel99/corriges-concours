@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="625" height="260" viewBox="0 0 625 260"><title>Courbe de Michaelis-Menten</title><rect width="625" height="260" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<path d="M70 208 H570" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M70 208 V24" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<text x="551" y="235" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">[S]</text>
+<text x="46" y="27" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">v₀</text>
+<path d="M70 208 C113 139 185 80 255 68 S460 41 540 38" fill="none" stroke="#226b79" stroke-width="3"/><path d="M70 34 H544 M70 121 H145 V208" stroke="#8c583d" fill="none" stroke-dasharray="6 5"/>
+<text x="35" y="39" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#182a3a">Vmax</text>
+<text x="35" y="124" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#182a3a">Vmax/2</text>
+<text x="146" y="229" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">Km</text>
+</svg>
