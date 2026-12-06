@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_tb_anglais_2023",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Anglais",
+    "annee": 2023
+  },
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Thème complet et deux productions originales de 101 et 203 mots. Sujet et recommandations du rapport vérifiés ; attribution du thème selon le cahier."
+    }
+  ],
+  "questions": 3,
+  "sources": {
+    "references": [],
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/atb_sp_0623_anglais.pdf",
+    "sujet_sha256": "f20e7030a9e48f5a8f5327f0df417be1e3b1c5585820b149a84b94092b540e35",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_anglais_a-tb_2023_pub.pdf",
+    "rapport_sha256": "629d8c2293a9ae3e18c61a8d885367ea4b816f76c5ba431aa191b662743bb1a3"
+  }
+}
