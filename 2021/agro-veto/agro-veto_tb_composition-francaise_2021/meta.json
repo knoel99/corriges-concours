@@ -30,6 +30,16 @@
       "date": "2026-12-06",
       "modifications": true,
       "perimetre": "Analyse selon le décompte typographique du sujet, deux définitions en contexte et développement rédigé sur les trois œuvres du programme."
+    },
+    {
+      "phase": "retouches",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Nom complet de Pierre-Henri Tavoillot restitué dans l’analyse selon la demande du jury. Les 144 mots et les barres tous les 25 mots ont été vérifiés."
     }
   ]
 }

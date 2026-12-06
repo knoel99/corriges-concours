@@ -27,10 +27,20 @@
       "date": "2026-12-06",
       "modifications": true,
       "perimetre": "Analyse de 154 mots au décompte typographique, deux définitions et développement appuyé sur les trois œuvres du programme. Sujet et rapport consultés."
+    },
+    {
+      "phase": "retouches",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Décompte de l’analyse corrigé à 152 mots en comptant le nom complet de l’auteur pour un seul mot, conformément au rapport du jury."
     }
   ],
   "couverture": {
     "statut": "complet",
-    "perimetre": "Analyse de 154 mots au décompte typographique, deux définitions et développement appuyé sur les trois œuvres du programme. Sujet et rapport consultés."
+    "perimetre": "Analyse de 152 mots au décompte typographique, deux définitions et développement appuyé sur les trois œuvres du programme. Sujet et rapport consultés."
   }
 }

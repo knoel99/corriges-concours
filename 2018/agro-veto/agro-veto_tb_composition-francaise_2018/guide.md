@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
 
+**Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+
 ## 1 — Analyse (8 points)
 
 > [!INDICATION]
@@ -18,7 +20,7 @@ Ce bouleversement extérieur répond à une transformation intérieure. L’homm
 
 Églises, princes et investisseurs secondent ces départs pour servir leurs intérêts. Le voyageur, lui, se confie au hasard et espère échapper aux lois de son milieu. En s’inventant une autre vie, des personnes de toutes conditions éprouvent une liberté nouvelle dans un monde qui paraît désormais ouvert.
 
-**155 mots.**
+**153 mots.**
 
 > [!JURY]
 > Le rapport relie l’émergence de l’aventure à la naissance de l’individu et demande de prendre les deux expressions de vocabulaire dans leur contexte.

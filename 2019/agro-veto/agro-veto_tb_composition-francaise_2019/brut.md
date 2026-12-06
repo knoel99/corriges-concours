@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
 
+**Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+
 ## 1 — Analyse (8 points)
 
 Edgar Morin rapproche l’amour d’un pari. Aucune démonstration ne le rend nécessaire. S’y engager suppose de vivre sa poésie tout en gardant la liberté de l’interroger. L’incertitude affecte aussi les autres personnes que notre choix engage, parfois à notre insu.
@@ -12,7 +14,7 @@ Cette aventure mérite pourtant son risque. La conviction d’aimer peut nourrir
 
 Comment sortir alors du tête à tête avec notre propre désir ? Fascinés par celui que nous croyons aimer, nous pouvons en faire un emblème de nos attentes et méconnaître sa réalité. L’amour authentique laisse au contraire la vérité de l’autre transformer notre rapport à nous-mêmes, et réciproquement. Nous accueillons ainsi une force qui nous dépasse et pouvons en retour nous l’approprier. Cette relation à double sens éclaire plus largement la condition humaine.
 
-**159 mots.**
+**158 mots.**
 
 ## 2 — Vocabulaire en contexte (2 points)
 

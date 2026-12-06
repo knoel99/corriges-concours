@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
 
+**Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+
 ## 1 — Analyse (8 points)
 
 > [!INDICATION]
@@ -18,7 +20,7 @@ Chez les couples qui durent, la disparition de cette fascination peut marquer un
 
 Il serait pourtant vain de condamner une expérience que la volonté ne commande pas. On peut en accueillir la beauté sans renoncer à l’amitié, et parfois la laisser se transformer en elle. La fidélité porte alors sur les actes par lesquels on entretient une relation. Elle ne saurait garantir la persistance d’un état affectif que personne ne peut produire à volonté.
 
-**154 mots.**
+**152 mots.**
 
 > [!JURY]
 > Le jury demande de donner sa portée à la question sur la facilité et de prendre en considération le monde des passions dans son ensemble.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
 
+**Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+
 ## 1 — Analyse (8 points)
 
 > [!INDICATION]
@@ -18,7 +20,7 @@ Il convient pourtant de distinguer la dépendance qui prive de toute initiative 
 
 Reprenant Weber, Zimra montre enfin que la domination durable requiert une disposition à obéir. Pour la soutenir, elle cherche à paraître légitime. L’obéissance peut alors se réclamer de la validité des règles, de la continuité d’une tradition ou des qualités exceptionnelles attribuées à un chef.
 
-**160 mots.**
+**159 mots.**
 
 > [!JURY]
 > Le jury demande de discuter l’existence et le sens d’une volonté d’obéir et de distinguer volonté réelle, crainte et contrainte intériorisée.

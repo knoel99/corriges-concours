@@ -4,9 +4,11 @@
 
 **Rédaction** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
 
+**Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+
 ## 1. Analyse
 
-Tavoillot rappelle une ancienne controverse. Là où le poète Mimnerme redoutait une survie interminable après la jeunesse, Solon espérait poursuivre son apprentissage jusque dans le | grand âge. Pour les adversaires de la vieillesse, les forces et les possibilités diminuent. Les qualités admirées chez certains anciens sont précisément celles que le | temps a épargnées. Les défenseurs de la vieillesse répondent que la disparition des passions donne aux personnes qui ont vécu avec droiture une liberté de | jugement inconnue auparavant. Mais Nietzsche soupçonne les philosophes de rebaptiser sagesse leur propre épuisement pour mieux se le dissimuler. Tavoillot se demande alors pourquoi une | consolation serait incompatible avec la lucidité. Même quand la transformation radicale de soi paraît impossible, il reste possible de faire la paix avec le monde | et de progresser moralement, comme le souhaitait Rousseau. Le débat reste ouvert puisque les deux camps revendiquent la lucidité.
+Pierre-Henri Tavoillot rappelle une ancienne controverse. Là où le poète Mimnerme redoutait une survie interminable après la jeunesse, Solon espérait poursuivre son apprentissage jusque dans le | grand âge. Pour les adversaires de la vieillesse, les forces et les possibilités diminuent. Les qualités admirées chez certains anciens sont précisément celles que le | temps a épargnées. Les défenseurs de la vieillesse répondent que la disparition des passions donne aux personnes qui ont vécu avec droiture une liberté de | jugement inconnue auparavant. Mais Nietzsche soupçonne les philosophes de rebaptiser sagesse leur propre épuisement pour mieux se le dissimuler. Tavoillot se demande alors pourquoi une | consolation serait incompatible avec la lucidité. Même quand la transformation radicale de soi paraît impossible, il reste possible de faire la paix avec le monde | et de progresser moralement, comme le souhaitait Rousseau. Le débat reste ouvert puisque les deux camps revendiquent la lucidité.
 
 **144 mots.**
 

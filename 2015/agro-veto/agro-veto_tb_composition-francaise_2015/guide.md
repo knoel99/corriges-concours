@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
 
+**Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+
 ## 1 — Analyse (8 points)
 
 > [!INDICATION]
@@ -18,7 +20,7 @@ La guerre procède pourtant de volontés humaines et sa violence mérite des lim
 
 Faut-il y renoncer ? Précisément parce que la paix parfaite reste hors de notre portée, elle peut guider nos décisions sans passer pour une prévision. Nous pouvons assumer librement la tâche éthique et juridique de l’édifier toujours, comme si elle devait un jour durer.
 
-**153 mots.**
+**151 mots.**
 
 > [!JURY]
 > Le rapport relie l’image de Sisyphe à la tâche toujours recommencée de construire la paix et invite à conserver les nuances de la réflexion morale.

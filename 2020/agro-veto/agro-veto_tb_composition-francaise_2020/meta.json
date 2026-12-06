@@ -30,6 +30,16 @@
       "date": "2026-12-06",
       "modifications": true,
       "perimetre": "Analyse du texte de Philippe Braud, deux définitions en contexte et développement confrontant Aristophane, Tocqueville et Philip Roth."
+    },
+    {
+      "phase": "retouches",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Décompte de l’analyse corrigé à 145 mots en comptant le nom complet de l’auteur pour un seul mot, conformément au rapport du jury."
     }
   ]
 }

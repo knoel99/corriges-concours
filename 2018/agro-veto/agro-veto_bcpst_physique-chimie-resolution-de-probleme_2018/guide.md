@@ -36,6 +36,8 @@ Un azote amine du cyclène porte un doublet qui attaque le carbone primaire lié
 
 ### B2. Attribution RMN
 
+> Partir du couple triplet–quadruplet qui partage la même constante de couplage. Comparer ensuite les intégrations 9 et 18 aux positions équivalentes par symétrie sur la figure 4.
+
 | Signal en ppm | Protons de la figure 4 | Attribution |
 |---|---|---|
 | 4,17, quadruplet, 2 H | 22 | $\mathrm{OCH_2}$ de l’éthyle, couplé aux trois H de 23 |
@@ -60,6 +62,8 @@ L’étape III est un transfert de proton entre l’acide carboxylique D et l’
 
 ### B6. Bilans des espèces
 
+> Pour chaque transformation élémentaire, écrire un seul flux de réaction puis le reporter avec son signe dans le bilan de chaque espèce. Le flux de retour compte une seule fois.
+
 Posons $j_1=k_1c_Ac_B-k_{-1}c_C$, $j_2=k_2c_C$ après l’approximation sur le retour, et $j_3=k_3c_Dc_E$. La stœchiométrie du schéma donne
 $$
 \dot c_A=\dot c_B=-j_1,\qquad \dot c_C=j_1-j_2,\qquad
@@ -76,6 +80,8 @@ $$
 La réaction est d’ordre un par rapport à chaque réactif et d’ordre global deux. Ce résultat découle du mécanisme et des approximations.
 
 ### B8. Conductivité
+
+> Sur l’axe horizontal figure l’avancement. La conductivité peut être affine en avancement sans être affine en temps. Une conductivité nulle à la fin serait incompatible avec les ions restant en solution.
 
 Chaque mole d’avancement consomme une mole de B, ion hydroxyde, et forme une mole de F, ion carboxylate. Les contre-ions spectateurs gardent la même concentration. À volume constant,
 $$
@@ -120,6 +126,8 @@ Pour l’ion cuivre-64 divalent, on compte 29 protons, $64-29=35$ neutrons et $2
 
 ### C2. Émission de positrons
 
+> Vérifier séparément la conservation du nombre de masse et de la charge dans l’équation nucléaire. Le positron émis et les photons enregistrés par le détecteur interviennent à deux moments distincts.
+
 Dans la branche $\beta^+$, un proton se transforme en neutron. Le nombre de masse reste 64 et le numéro atomique passe de 29 à 28. L’équation nucléaire est $\,^{64}_{29}\mathrm{Cu}\to{}^{64}_{28}\mathrm{Ni}+{}^0_{+1}e+\nu_e$. Le positron s’annihile avec un électron du milieu, produisant les deux photons détectés en coïncidence en TEP. L’écriture de cette branche n’implique pas que toute désintégration de cuivre-64 émette un positron.
 
 ### C3. Quantité de noyaux déduite de l’activité
@@ -155,6 +163,8 @@ $$
 
 ### C8. Effet chélate
 
+> Former deux couples de comparaison qui conservent le nombre d’atomes d’azote autour du métal. Comparer ensuite les variations de chaque terme énergétique, avec la même unité.
+
 Il faut comparer les complexes ayant le même environnement de coordination. De (a) à (b), $\Delta_rH^\circ$ gagne seulement $0,2\ \mathrm{kJ\,mol^{-1}}$ tandis que $-T\Delta_rS^\circ$ diminue de $4,7\ \mathrm{kJ\,mol^{-1}}$. De (c) à (d), les gains sont respectivement $2,5$ et $13,1\ \mathrm{kJ\,mol^{-1}}$. La contribution entropique domine donc l’avantage du ligand chélatant à 298 K.
 
 ### C9. Interprétation moléculaire
@@ -162,6 +172,8 @@ Il faut comparer les complexes ayant le même environnement de coordination. De 
 À environnement identique, les nombres de liaisons cuivre–azote formées et cuivre–eau rompues sont identiques. Les bilans enthalpiques sont proches. En revanche, pour occuper deux sites avec un bidentate, une seule molécule de ligand libre perd sa liberté de translation, contre deux pour les monodentates. Le coût entropique d’association est plus faible. Les réarrangements du solvant peuvent également contribuer.
 
 ### C10. Régression du tableau 5
+
+> Tracer le logarithme décimal en ordonnée et l’inverse de la température absolue en abscisse. Conserver le facteur ln(10) dans le passage de la pente à l’enthalpie.
 
 En supposant les grandeurs standard pratiquement constantes sur l’intervalle de température, l’ajustement des cinq points donne $\log_{10}\beta\simeq4945/T+7,94$ avec $T$ en kelvins. On lit la pente et l’ordonnée à l’origine en C7, d’où $\Delta_rH^\circ\simeq-94,7\ \mathrm{kJ\,mol^{-1}}$ et $\Delta_rS^\circ\simeq+152\ \mathrm{J\,mol^{-1}\,K^{-1}}$. À 298 K, cela donne $-T\Delta_rS^\circ\simeq-45,3\ \mathrm{kJ\,mol^{-1}}$.
 
@@ -199,6 +211,8 @@ Le zinc est le réducteur, car $\mathrm{Zn}\to\mathrm{Zn^{2+}}+2e^-$. Le dériv�
 
 ### D6. Signature infrarouge
 
+> Chercher une bande qui disparaît et une autre qui apparaît. Une bande commune aux deux spectres aide à identifier la famille des composés et est moins utile pour suivre leur interconversion.
+
 La bande à $554\ \mathrm{cm^{-1}}$, compatible avec C–Br dans 7, disparaît. Une bande à $1651\ \mathrm{cm^{-1}}$ compatible avec C=C apparaît dans 8. Le signal carbonyle proche de $1747\ \mathrm{cm^{-1}}$ demeure dans les deux molécules et ne permet pas, à lui seul, de les distinguer.
 
 ### D7. Addition sur l’alcène — réponse partielle
@@ -214,6 +228,8 @@ La première interaction de la liaison $\pi$ avec l’électrophile, suivie de l
 La figure 10 classe les intermédiaires par énergie croissante dans l’ordre int3, int1, int2. Int2 a une conformation de type bateau croisé, plus haute en énergie que celle de type chaise de int1. Entre les deux formes les plus basses, la disposition des substituants du cycle change. La comparaison doit porter sur l’ensemble des groupes axiaux et équatoriaux, donc sur les interactions stériques qui en résultent. Int3 est le minimum intermédiaire le plus bas du diagramme.
 
 ### D10. Voie majoritaire
+
+> Repartir du même niveau d’énergie pour comparer les hauteurs des deux premiers cols. Comparer les deux produits au bas du graphique répondrait à une question portant sur l’équilibre.
 
 Les deux chemins partent du même niveau et la première barrière menant vers int2 est plus basse que celle qui mène à int1. Le passage par int2, puis int3, est donc cinétiquement favorisé dans le diagramme proposé et conduit au produit 9. L’écart d’énergie entre les produits finaux ne fixe pas le rapport d’un mélange sous contrôle cinétique.
 

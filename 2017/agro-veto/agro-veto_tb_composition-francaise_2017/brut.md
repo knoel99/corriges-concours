@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
 
+**Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+
 ## 1 — Analyse (8 points)
 
 Georges Zimra explique comment la discipline devient le principe de nos conduites. Dans la prison imaginée par Bentham, ignorer quand on est regardé suffit à se surveiller continuellement. Ce mécanisme, transposable à l’école ou au travail, fait de chacun le gardien de ses propres gestes. La possibilité constante d’une sanction immobilise ainsi les corps dans des tâches prescrites.
@@ -12,7 +14,7 @@ Il convient pourtant de distinguer la dépendance qui prive de toute initiative 
 
 Reprenant Weber, Zimra montre enfin que la domination durable requiert une disposition à obéir. Pour la soutenir, elle cherche à paraître légitime. L’obéissance peut alors se réclamer de la validité des règles, de la continuité d’une tradition ou des qualités exceptionnelles attribuées à un chef.
 
-**160 mots.**
+**159 mots.**
 
 ## 2 — Vocabulaire en contexte (2 points)
 

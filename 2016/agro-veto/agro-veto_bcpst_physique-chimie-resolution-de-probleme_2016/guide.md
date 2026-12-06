@@ -28,6 +28,8 @@ L’adhérence impose $v(R)=0$, la symétrie impose $v'(0)=0$. Le profil $v(r)=(
 
 ### A.1.5. Intégration du débit
 
+> Penser en couronnes concentriques. La largeur de la couronne est dr et son périmètre augmente avec son rayon. Une moyenne arithmétique des valeurs de vitesse sur un rayon donnerait donc un autre résultat.
+
 Un anneau de rayon $r$ et d’épaisseur $dr$ a pour aire $2\pi r\,dr$. Par conséquent,
 $$
 Q_v=\frac{\Delta P}{4\eta L}\int_0^R(R^2-r^2)\,2\pi r\,dr
@@ -53,6 +55,8 @@ Les lignes de courant convergent à l’entrée du passage étroit puis divergen
 La masse volumique est uniforme, l’écoulement permanent et la paroi imperméable. Ainsi $Q_1=Q_2=Q_3=Q_v$. Comme $v_m=Q_v/S$, on a $v_{m,2}/v_{m,1}=(R/R_s)^2$. La vitesse augmente dans la zone sténosée.
 
 ### A.2.3. Résistance des trois tronçons
+
+> Écrire la relation de perte de pression pour chaque tronçon, avec le même débit, avant de sommer les différences de pression. Le raisonnement change si le circuit se divise en plusieurs branches.
 
 $\Delta P=P_e-P_s=R_{h,\mathrm{tot}}Q_v$. Les trois chutes de pression s’ajoutent et le même débit traverse les tronçons. On obtient $R_{h,\mathrm{tot}}=R_{h1}+R_{h2}+R_{h3}$.
 
@@ -87,9 +91,13 @@ Par définition $\Delta f=f_2-f_0$. Un décalage positif signifie que les maxima
 
 ### B.1.3. Première réception
 
+> Se placer sur une crête et comparer sa vitesse de propagation à la vitesse de l’hématie. Une distance entre crêtes et une vitesse relative suffisent pour déterminer la période reçue.
+
 La distance entre deux crêtes incidentes est $\lambda_0=c/f_0$. Elles rattrapent l’hématie à la vitesse relative $c-v$. L’intervalle entre deux réceptions et la fréquence apparente sont donc $\Delta t_1=\lambda_0/(c-v)$ et $f_1=f_0(1-v/c)$.
 
 ### B.1.4. Retour vers la sonde
+
+> Distinguer le temps entre deux émissions de l’écho et la durée de propagation de chaque écho. Le second trajet est plus long dans la convention de mouvement choisie.
 
 Deux maxima sont réémis à un intervalle $1/f_1$. Entre ces émissions l’hématie s’est éloignée de $v/f_1$, ce qui allonge de $v/(cf_1)$ le trajet temporel du second maximum. D’où $\Delta t_2=(1+v/c)/f_1$ et
 $$
@@ -115,6 +123,8 @@ Une augmentation localisée de la vitesse par rapport aux points situés en amon
 
 ### B.1.8. Spectre du signal
 
+> Interroger séparément la position et la largeur d’une raie. Sa position renseigne sur une vitesse projetée, sa largeur sur la dispersion des vitesses qui contribuent au signal.
+
 Un spectre étroit correspond à une faible dispersion des composantes de vitesse mesurées. Un spectre large traduit la coexistence de vitesses projetées variées, par exemple dans une zone de jet ou de perturbation. L’absence de signal Doppler est compatible avec une absence de flux, mais aussi avec un faisceau perpendiculaire au flux ou une sensibilité insuffisante.
 
 ## B.2. Filtre du récepteur
@@ -128,6 +138,8 @@ En régime sinusoïdal forcé, la dérivation temporelle correspond à la multip
 À basse fréquence le condensateur équivaut à un circuit ouvert. La sortie étant à vide, $H\to1$. À haute fréquence le condensateur se comporte comme un court-circuit vers la masse, donc $H\to0$. Ce passe-bas conserve la composante de différence $|f_2-f_0|$ utile pour la vitesse et atténue la composante de somme.
 
 ### B.2.3. Fonction de transfert
+
+> Vérifier après calcul que la fonction de transfert tend vers un à fréquence nulle et vers zéro à fréquence très élevée. Ces deux vérifications détectent une inversion de la tension de sortie.
 
 La sortie est prise aux bornes du condensateur. Avec $Z_C=1/(j\omega C)$, le diviseur de tension donne $H=Z_C/(R+Z_C)=1/(1+j\omega RC)$. Les constantes demandées sont $a=1$ et $\omega_0=1/(RC)$.
 
@@ -152,6 +164,8 @@ $c_t=1/\sqrt{\rho\chi}\simeq1,49\times10^3\ \mathrm{m\,s^{-1}}$, puis $Z_t=\rho 
 Les deux milieux restent en contact, donc leurs vitesses normales sont égales. Une interface sans masse n’entretient pas de saut de pression. Par superposition, au contact $u_i+u_r=u_t$ et $p_i+p_r=p_t$, avec $p_i=Z_1u_i$, $p_r=-Z_1u_r$ et $p_t=Z_2u_t$.
 
 ### B.3.3. Énergie réfléchie et transmise
+
+> Le signe de l’impédance reliant pression et vitesse change pour l’onde réfléchie. Une fois les amplitudes obtenues, passer à un rapport d’énergie avant de calculer la transmission.
 
 La résolution du système donne $u_r/u_i=(Z_1-Z_2)/(Z_1+Z_2)$. Les deux ondes étant dans le même milieu côté incident, le rapport des énergies est le carré de ce rapport. Ainsi
 $$

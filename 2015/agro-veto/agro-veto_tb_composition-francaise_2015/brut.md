@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
 
+**Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+
 ## 1 — Analyse (8 points)
 
 Simone Goyard-Fabre refuse de définir la paix comme le simple contraire de la guerre. L’histoire les mêle et les transforme, de sorte que leur attribuer une valeur morale uniforme méconnaît la diversité des situations. Toute relation humaine comporte des antagonismes. Leur équilibre demande des corrections incessantes qui rendent illusoire un programme de pacification définitive.
@@ -12,7 +14,7 @@ La guerre procède pourtant de volontés humaines et sa violence mérite des lim
 
 Faut-il y renoncer ? Précisément parce que la paix parfaite reste hors de notre portée, elle peut guider nos décisions sans passer pour une prévision. Nous pouvons assumer librement la tâche éthique et juridique de l’édifier toujours, comme si elle devait un jour durer.
 
-**153 mots.**
+**151 mots.**
 
 ## 2 — Vocabulaire en contexte (2 points)
 

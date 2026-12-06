@@ -4,11 +4,13 @@
 
 **Rédaction** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
 
+**Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+
 ## 1. Analyse du texte
 
 Philippe Braud demande si la démocratie peut durer sans adhésion profonde de tous à ses valeurs. Il rapproche les élections des cérémonies religieuses. Par sa répétition, le vote rend visibles la liberté et la souveraineté de citoyens égaux et réunit des individus en un peuple. La participation manifeste un accord sur les procédures qui peut dispenser de croire aux mêmes principes. Une foi collective imposée menacerait même le pluralisme. Il reste à définir le régime par son traitement des conflits. La possibilité de se faire entendre et de négocier permet à des intérêts opposés de coexister sans violence. Les dirigeants doivent pourtant composer avec des capacités de pression inégales. Leurs arbitrages dépendent davantage des forces en présence que de conceptions contestées de la justice. Dans une société désenchantée, la souplesse de ce mode de décision repose donc aussi sur la légitimité que renouvelle la cérémonie électorale.
 
-**146 mots.**
+**145 mots.**
 
 ## 2. Vocabulaire
 

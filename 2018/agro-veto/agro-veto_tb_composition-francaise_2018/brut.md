@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
 
+**Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+
 ## 1 — Analyse (8 points)
 
 David Le Breton situe à la Renaissance l’apparition d’une valeur nouvelle accordée à l’aventure. L’élargissement des horizons entraîne des Européens hors de leur milieu. La recherche de richesses, la conquête et la conversion des peuples soutiennent leur départ sans épuiser la force du désir qui leur fait appréhender et nommer des terres comme neuves.
@@ -12,7 +14,7 @@ Ce bouleversement extérieur répond à une transformation intérieure. L’homm
 
 Églises, princes et investisseurs secondent ces départs pour servir leurs intérêts. Le voyageur, lui, se confie au hasard et espère échapper aux lois de son milieu. En s’inventant une autre vie, des personnes de toutes conditions éprouvent une liberté nouvelle dans un monde qui paraît désormais ouvert.
 
-**155 mots.**
+**153 mots.**
 
 ## 2 — Vocabulaire en contexte (2 points)
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
 
+**Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+
 ## 1 — Analyse (8 points)
 
 > [!INDICATION]
@@ -18,7 +20,7 @@ Cette aventure mérite pourtant son risque. La conviction d’aimer peut nourrir
 
 Comment sortir alors du tête à tête avec notre propre désir ? Fascinés par celui que nous croyons aimer, nous pouvons en faire un emblème de nos attentes et méconnaître sa réalité. L’amour authentique laisse au contraire la vérité de l’autre transformer notre rapport à nous-mêmes, et réciproquement. Nous accueillons ainsi une force qui nous dépasse et pouvons en retour nous l’approprier. Cette relation à double sens éclaire plus largement la condition humaine.
 
-**159 mots.**
+**158 mots.**
 
 > [!JURY]
 > Le jury attend une restitution de la pensée de Morin et demande d’expliquer l’intégralité de l’expression sur l’image et le totem.
