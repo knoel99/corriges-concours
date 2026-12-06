@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---droit-public_2021",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Droit public",
+    "annee": 2021
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2292,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (corrigé brut) et du corrigé guidé à partir du sujet officiel (dossier de 10 documents, 26 pages, dont les pages surtout graphiques 7, 10, 16 et 17 et les diapositives des pages 5, 6, 8 et 9 lues en image) et du rapport du jury cdg69 2021, complété par le rapport du jury cdg63 2021 ; tout le dossier a pu être lu."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture du brut et du guidé contre le sujet (10 documents ; pages 5 à 7, 10, 16 et 17 lues en image) et les rapports du jury cdg69 et cdg63 2021 ; seuil de la formation spécialisée (200 agents dans la loi, 300 dans le projet) et lecture du schéma des CAP confirmés. Corrections de fidélité au dossier dans le brut (comité commun, avis d'un élu, grève, domaines de l'ordonnance, bilan des lignes directrices) et dans le guidé (procédure des lignes directrices de promotion interne, présentation du rapport social unique, intitulé du document 7, tableau documents × parties, piège sur le seuil, attribution d'une citation du jury)."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/cdg69-r-int_3c-2021-sujet-note-droitpublic.pdf",
+    "sujet_sha256": "7159d4a853d5d8653c4cdaa08094bdf8778d8b6c9a9640ff8f60c341898b821b",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/c_red_2021_rapport_jury.pdf",
+    "references": []
+  }
+}
