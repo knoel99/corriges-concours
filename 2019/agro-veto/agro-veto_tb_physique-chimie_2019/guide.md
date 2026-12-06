@@ -53,7 +53,11 @@ Acide $(9Z)$-octadéc-9-énoïque, $\mathrm{HOOC(CH_2)_7CH{=}CH(CH_2)_7CH_3}$. L
 
 #### Solution
 
-Le linoléique est l’acide $(9Z,12Z)$-octadéca-9,12-diénoïque, $\mathrm{HOOC(CH_2)_7CH{=}CHCH_2CH{=}CH(CH_2)_4CH_3}$. Le stéarique est $\mathrm{HOOC(CH_2)_{16}CH_3}$. Les structures correspondantes figurent sous A4.
+Le linoléique est l’acide $(9Z,12Z)$-octadéca-9,12-diénoïque. Sa formule condensée est
+
+$$\mathrm{HOOC(CH_2)_7CH{=}CHCH_2CH{=}CH(CH_2)_4CH_3}.$$
+
+Le stéarique est $\mathrm{HOOC(CH_2)_{16}CH_3}$. Les structures correspondantes figurent sous A4.
 
 ### A6. Fusion
 

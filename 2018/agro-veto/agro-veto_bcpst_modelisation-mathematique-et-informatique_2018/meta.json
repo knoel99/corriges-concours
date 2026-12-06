@@ -1,0 +1,53 @@
+{
+  "slug": "agro-veto_bcpst_modelisation-mathematique-et-informatique_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Modélisation mathématique et informatique",
+    "annee": 2018
+  },
+  "figures": [
+    {
+      "fichier": "figures/saturation.svg",
+      "question": "I.8",
+      "legende": "Vitesse en unités réduites."
+    },
+    {
+      "fichier": "figures/inverses.svg",
+      "question": "I.11",
+      "legende": "Points expérimentaux et droite ajustée."
+    },
+    {
+      "fichier": "figures/reciproque.svg",
+      "question": "III.2c",
+      "legende": "Symétrie entre fonction directe et réciproque."
+    },
+    {
+      "fichier": "figures/chi-deux.svg",
+      "question": "IV.6",
+      "legende": "Queue supérieure de la loi du chi-deux à neuf degrés."
+    }
+  ],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Toutes les questions du sujet sont traitées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a1807_sujet_principal_version_finale.pdf",
+    "sujet_sha256": "43d1e081aecba13cacefe91b699d99fda372baf2f95f442cd397e244223177ab",
+    "references": [],
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_modelisation_maths_info-18.pdf",
+    "rapport_sha256": "2ffef90a6a20c50ef2c2731c3973da59a3399a1de3c6cdafb66d0f61287b01ed"
+  },
+  "questions": 38
+}
