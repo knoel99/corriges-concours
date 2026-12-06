@@ -1,0 +1,34 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_apprentissage_analyse-et-synthese-productions-animales_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Analyse et synthèse, productions animales",
+    "annee": 2019
+  },
+  "questions": 2,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_productions_animales.pdf",
+    "sujet_sha256": "9d2dd2b82b9184f50523e2ebd7bd3fd5c98fc6b44cd7c0520da6e642ba3d24e2"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Synthèse du document et développement illustré, rédigés dans les deux éditions."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Synthèse du document et développement illustré, rédigés dans les deux éditions."
+  }
+}
