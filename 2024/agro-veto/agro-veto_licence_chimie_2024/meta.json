@@ -1,0 +1,91 @@
+{
+  "slug": "agro-veto_licence_chimie_2024",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Chimie",
+    "annee": 2024
+  },
+  "questions": 44,
+  "gabarit": "questions",
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/motif-chitosane.svg",
+      "question": "C.1",
+      "legende": "Représentation de Cram du motif du chitosane avec indication des faces relatives."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_chimie_licence_2024.pdf",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_chimie_b_2024_relu_le.pdf",
+    "sujet_sha256": "c8d2741dcabd72de29c8bb29069864e037add22fe7947391ce8bc7145dcc5e87",
+    "rapport_sha256": "2a53e1a75e28db12bce4452689f69862fb4e3ab606f3d201b59dfda138eaa7b5"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "A.1",
+      "A.2",
+      "A.3",
+      "A.4",
+      "A.5",
+      "A.6",
+      "A.7",
+      "A.8",
+      "A.9",
+      "A.10",
+      "A.11",
+      "A.12",
+      "A.13",
+      "A.14",
+      "A.15",
+      "A.16",
+      "B.1",
+      "B.2",
+      "B.3",
+      "B.4",
+      "B.5",
+      "B.6",
+      "B.7",
+      "B.8",
+      "B.9",
+      "B.10",
+      "B.11",
+      "B.12",
+      "B.13",
+      "B.14",
+      "B.15",
+      "C.1",
+      "C.2",
+      "C.3",
+      "C.4",
+      "C.5",
+      "C.6",
+      "C.7",
+      "C.8"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [
+      "D.1",
+      "D.2",
+      "D.3",
+      "D.4",
+      "D.5"
+    ],
+    "precision": "39 questions traitées sur 44. Cette édition couvre les parties A, B et C."
+  },
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction de A.1 à C.8 à partir du sujet et du rapport de chimie Licence 2024. Contrôle du titrage, des données spectrales et du motif de glucosamine."
+    }
+  ]
+}
