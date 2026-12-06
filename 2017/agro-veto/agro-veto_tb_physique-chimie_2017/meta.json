@@ -1,0 +1,35 @@
+{
+  "slug": "agro-veto_tb_physique-chimie_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Physique-chimie",
+    "annee": 2017
+  },
+  "questions": 41,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Édition partielle couvrant 28 questions sur 41 : A1 à A3 et A6, B5, C1, C2, C4, C9, C11 et C12, puis la totalité des parties D et E sur le groupe frigorifique et la patinoire."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_physique_chimie_resolution_probleme_tb_2017.pdf",
+    "sujet_sha256": "043a8c0b0b78ae3b914d6c53b03e4ee980a8b0fff1277220902b65a1bc06c554",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_rapport_a_tb_p-c_ecrit-2017.pdf",
+    "rapport_sha256": "a2946e12074f9327098f72264cc67c9fc4b26321960bb08018fb4b56e179feda"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "Édition partielle couvrant 28 questions sur 41 : A1 à A3 et A6, B5, C1, C2, C4, C9, C11 et C12, puis la totalité des parties D et E sur le groupe frigorifique et la patinoire."
+  }
+}
