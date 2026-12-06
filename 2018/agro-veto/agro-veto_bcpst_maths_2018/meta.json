@@ -1,0 +1,38 @@
+{
+  "slug": "agro-veto_bcpst_maths_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Maths",
+    "annee": 2018
+  },
+  "figures": [
+    {
+      "fichier": "figures/densite.svg",
+      "question": "Exercice 1",
+      "legende": "Densité en unités réduites."
+    }
+  ],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Toutes les questions du sujet sont traitées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/maths_principal_2018_definitif_bat.pdf",
+    "sujet_sha256": "61c8c9ba864f473b342cc556a745c36b6a7af5e888dab56ffbe1103170143a48",
+    "references": [],
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/maths2018.pdf",
+    "rapport_sha256": "e1a5f1c13fe55e1bfc949322bd17a1d0d90059ebdab70ac1072040be4da54343"
+  },
+  "questions": 23
+}
