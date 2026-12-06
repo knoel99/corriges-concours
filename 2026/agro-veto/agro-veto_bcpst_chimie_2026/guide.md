@@ -2,6 +2,8 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Révision (tour 1)** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+
 ## Présentation du sujet
 
 **Thème.** « La chimie des fruits & légumes » : cinq végétaux (pomme, guarana, carotte, céleri, mûre) servent de fil conducteur à un sujet de chimie générale et organique. Épreuve de 3 heures, calculatrice autorisée, 44 questions. Toutes les données sont regroupées en fin d'énoncé : potentiels standard, enthalpies de formation, p$K_a$ dont trois acides aminés, pictogrammes, pouvoir rotatoire, tables RMN et IR, formules de propagation des incertitudes et code Python Monte-Carlo en annexe.
@@ -130,7 +132,7 @@ La pente vaut −0,06 V par unité de pH. Elle est négative car $\mathrm H^+$ e
 Vérification sur la figure 2 :
 
 - ordonnée à l'origine : le trait plein part de 0,53 V à pH 0, juste au-dessus de 0,5 V ;
-- pente : on lit environ −0,25 V à pH 13, d'où $(-0{,}25 - 0{,}53)/13 \approx -0{,}060$ V par unité de pH ;
+- Sur la frontière A/C, on lit environ 0,53 V à pH 0 et 0,05 V à pH 8. La pente graphique vaut donc $(0{,}05-0{,}53)/8=-0{,}060$ V par unité de pH.
 - point particulier : environ −0,02 V à pH 9,23, à la rencontre de la verticale.
 
 La droite est parallèle aux frontières de l'eau. **Accord avec la figure.**
@@ -169,7 +171,7 @@ $$\begin{aligned}
 
 $$\boxed{K^\circ = 10^{46{,}7} \approx 5\times10^{46}}$$
 
-La réaction est **totale** : le brunissement est thermodynamiquement inévitable, et seule sa vitesse peut être limitée.
+L’oxydation est quasi totale à l’équilibre si le dioxygène est en excès. La constante ne donne aucune information sur sa vitesse.
 
 > [!PIEGE]
 > Une équation sans états physico-chimiques est incomplète : (aq), (g), (ℓ) font partie de la réponse.
@@ -197,7 +199,7 @@ E_{\mathrm{O_2/H_2O}} &= 1{,}23 - 0{,}06\,\mathrm{pH} \\
 E_{\mathrm{Q/H_2A}} &= 0{,}53 - 0{,}06\,\mathrm{pH}
 \end{aligned}$$
 
-Les deux frontières ont la même pente et leur écart vaut 0,70 V **à tout pH**. À pH 2,5 comme à pH 4,5, on reste sous p$K_{a1}$ : l'espèce réduite prédominante est toujours $\mathrm{H_2A}$.
+Les deux frontières ont la même pente et leur écart vaut 0,70 V sur le segment A/C. À pH 2,5 comme à pH 4,5, on reste sous p$K_{a1}$ : l'espèce réduite prédominante est toujours $\mathrm{H_2A}$.
 
 À pH 2,5, on lit 1,08 V et 0,38 V, contre 0,96 V et 0,26 V à pH 4,5. Les domaines restent disjoints exactement de la même façon. $K^\circ$ ne dépend que des $E^\circ$ et ne change pas : la transformation reste thermodynamiquement possible.
 
@@ -347,7 +349,7 @@ La régression de $1/v_0$ en fonction de $1/[\mathrm{H_2A}]_0$ donne :
 - ordonnée à l'origine $b = 3{,}52\times10^3$ L·s·mmol⁻¹ ;
 - $r = 0{,}9999$.
 
-Les résidus (−35, +20, +42 et −27 L·s·mmol⁻¹) restent inférieurs à 1 % des valeurs de $1/v_0$ et changent de signe sans tendance : le modèle affine est validé, sur quatre points seulement.
+Les résidus (−35, +20, +42 et −27 L·s·mmol⁻¹) restent inférieurs à 1 % des valeurs de $1/v_0$. Leur signe est négatif aux extrémités et positif au centre. L’ajustement affine rend bien compte des valeurs sur l’intervalle mesuré, mais une légère courbure reste possible avec seulement quatre points.
 
 ![Figure 1 — Linéarisation de Lineweaver-Burk des quatre points du tableau 1 : ordonnée à l'origine b = 1/Vm, pente a](figures/q11-lineweaver-burk.svg)
 
@@ -434,7 +436,7 @@ La figure 3 donne environ $2{,}2\times10^3$ s⁻¹ à pH 4,5. L'écart, de quelq
 
 L'activité est maximale vers pH 5, entre 4,25 et 6,00, lorsque coexistent Glu sous forme COO⁻ et His sous forme ImH⁺. Elle s'effondre de part et d'autre : c'est la cloche de la figure 3. **L'origine de l'effet du pH est la serrure, dont l'état de protonation, donc la structure, est modifié (seconde hypothèse).**
 
-Jus de citron (pH 2,5) : Glu est sous forme COOH et TON ≈ 0 sur la figure 3. **L'enzyme est inactivée** et le brunissement, toujours thermodynamiquement favorable (Q5, Q6), n'est plus catalysé : le blocage est **cinétique**.
+À pH 2,5, la chaîne latérale de Glu est majoritairement protonée et l’activité de l’enzyme est très faible sur la figure 3. La modification des charges du site actif peut diminuer sa complémentarité avec le substrat. Le brunissement est ainsi ralenti pour une raison cinétique. La seule courbe d’activité ne permet pas de décider si l’enzyme s’est dénaturée ni si la perte d’activité est irréversible.
 
 > [!METHODE]
 > Pour interpréter une activité enzymatique en cloche, on cherche deux groupes ionisables dont les p$K_a$ encadrent l'optimum. L'un doit être déprotoné, l'autre protoné.
