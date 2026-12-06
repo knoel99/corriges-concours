@@ -4,6 +4,8 @@
 
 **Rédaction** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
 
+**Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+
 ## A. Écoulement dans l’artère
 
 ### A.1.1. Lignes de courant et régimes

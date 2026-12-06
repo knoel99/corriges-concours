@@ -4,6 +4,8 @@
 
 **Rédaction** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
 
+**Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+
 **Couverture.** B12 identifie la liaison et les fonctions qui réagissent. C5 explique le critère de complexation sans application au mélange radioactif. D7 donne la relation anti sans représenter le produit 10 en perspective.
 
 ## A. Stéréochimie du pentapeptide
@@ -116,7 +118,7 @@ Le carboxyle libre du bras de 4 fournit le carbonyle de l’amide. L’amine $\v
 
 ### B13. Deux substitutions successives
 
-La première étape vise un macrocycle portant trois bras identiques et conservant une amine secondaire. Une fois les trois bras encombrants installés, l’accès à l’azote restant est moins favorable. Introduire séparément le quatrième bras permet de lui donner une terminaison différente, destinée à l’hydrolyse sélective. Le groupe partant iodure de la seconde substitution, meilleur que bromure, et l’apport thermique sont cohérents avec cette dernière alkylation moins facile.
+La première étape vise un macrocycle portant trois bras identiques et conservant une amine secondaire. Une fois les trois bras encombrants installés, l’accès à l’azote restant est moins favorable. Introduire séparément le quatrième bras permet de lui donner une terminaison différente, destinée à l’hydrolyse sélective. Le groupe partant est le bromure dans les deux cas. Le second réactif porte un ester éthylique, moins volumineux et plus facile à hydrolyser que les trois esters tert-butyliques. L’apport thermique dans la seconde étape est cohérent avec l’accès plus difficile à la dernière amine.
 
 ## C. Décroissance radioactive et thermodynamique en solution
 

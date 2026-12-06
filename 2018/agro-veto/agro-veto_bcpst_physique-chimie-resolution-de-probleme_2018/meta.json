@@ -91,6 +91,16 @@
       "date": "2026-12-06",
       "modifications": true,
       "perimetre": "Sur 40 questions, 37 sont entièrement traitées et trois sont partielles (B12, C5 et D7). Calculs de cinétique, de décroissance et de thermodynamique refaits à partir des données du sujet."
+    },
+    {
+      "phase": "retouches",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture des orientations du sucre, de la figure 3 et du décompte des réponses. Le groupe partant est le bromure lors des deux substitutions. Précisions pédagogiques sur les calculs et les spectres."
     }
   ]
 }

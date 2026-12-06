@@ -41,6 +41,16 @@
       "date": "2026-12-06",
       "modifications": true,
       "perimetre": "Les 30 questions du sujet sur l’écoulement sanguin et l’échographie Doppler sont traitées, avec les applications numériques, les schémas de vitesse et les conventions de signe."
+    },
+    {
+      "phase": "retouches",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Ajout de repères de méthode à sept étapes de l’édition guidée, dont les deux temps du décalage Doppler et le raccord acoustique."
     }
   ]
 }

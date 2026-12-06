@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="790" height="220" viewBox="0 0 790 220"><title>Organisation de Synechococcus</title><rect width="790" height="220" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<rect x="64" y="46" width="374" height="130" rx="60" fill="#e1efe6" stroke="#22625a" stroke-width="4"/><rect x="72" y="54" width="358" height="114" rx="53" fill="none" stroke="#a36d42" stroke-width="3"/><g stroke="#397990" stroke-width="3" fill="none"><path d="M92 101 Q206 28 408 91 M93 109 Q206 36 408 100 M103 130 Q207 173 390 136 M109 137 Q207 181 390 144"/></g>
+<text x="260" y="117" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">ADN cytoplasmique</text>
+<text x="599" y="74" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#182a3a">Double enveloppe</text>
+<text x="599" y="112" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#182a3a">Lamelles thylacoïdales</text>
+<text x="599" y="150" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#182a3a">Cytoplasme</text>
+</svg>
