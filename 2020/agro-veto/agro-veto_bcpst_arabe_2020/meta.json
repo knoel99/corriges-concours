@@ -1,0 +1,34 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_arabe_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Arabe",
+    "annee": 2020
+  },
+  "questions": 3,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale, réponse de compréhension, essai original et indications. Édition fondée sur le sujet. Le registre ne recense pas de rapport de jury pour cette épreuve."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois. Édition fondée sur le sujet. Le registre ne recense pas de rapport de jury pour cette épreuve."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a_bcpst-0520-sujet_principal-arabe-scav.pdf",
+    "sujet_sha256": "b2af3fc6981a3169a12d5c40ab1fc9444102b5e9229067d67b4db294dad99d6c"
+  }
+}
