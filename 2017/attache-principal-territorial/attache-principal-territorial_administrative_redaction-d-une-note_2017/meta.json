@@ -1,0 +1,45 @@
+{
+  "slug": "attache-principal-territorial_administrative_redaction-d-une-note_2017",
+  "epreuve": {
+    "concours": "Attaché principal territorial",
+    "filiere": "Administrative",
+    "matiere": "Rédaction d'une note",
+    "annee": 2017
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 1906,
+  "redaction": "IA (grok-4.7), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction de la note et du guidé à partir du sujet officiel 2017. La note de la direction générale des collectivités locales, pages 12 à 15, a été lue par reconnaissance optique."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Vérification du seuil de 20 000 habitants pour le cabinet, des peines des articles 432-12 et 432-13, et de l'interdiction de publier les déclarations des agents. Décompte des mots."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg76.fr/wp-content/uploads/2020/10/sujet-examen-professionnel-attache-principal-admissibilite.pdf",
+    "sujet_sha256": "0599d34ea759c237eef3972f717ec856aa262c77553ed5298d8650e3c21ed3ac",
+    "references": [
+      "https://www.cdg31.fr/sites/default/files/file/file/ep_attache_ppal_annales_note_2017.pdf"
+    ]
+  }
+}
