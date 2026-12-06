@@ -1,0 +1,33 @@
+{
+  "slug": "agro-veto_btsa-bts_analyse-et-synthese-productions-animales_2024",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BTSA-BTS",
+    "matiere": "Analyse et synthèse, productions animales",
+    "annee": 2024
+  },
+  "questions": 2,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction des deux parties sur les cinq pages de documents et consultation du bilan écrit BUT et BTSA-BTS 2024. Développement spécifique à la thématique productions animales."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/app_0125_pa_sp_1_.pdf",
+    "sujet_sha256": "2f987d223490e4d4a6da071f1fd1998dea1645f357b632ef252236d5e9c559c1",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_analyse_et_synthese-btsa_but_app.pdf",
+    "rapport_sha256": "28f9996ae4160eb4a7977f6ebf2ac2fbdee94dc804ab020c7b9427290a00546c",
+    "references": []
+  }
+}
