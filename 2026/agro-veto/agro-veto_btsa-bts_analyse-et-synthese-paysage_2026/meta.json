@@ -1,0 +1,33 @@
+{
+  "slug": "agro-veto_btsa-bts_analyse-et-synthese-paysage_2026",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BTSA-BTS",
+    "matiere": "Analyse et synthèse, paysage",
+    "annee": 2026
+  },
+  "questions": 2,
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2026-03/app_0126_py_sp.pdf",
+    "sujet_sha256": "2c5cfc64453a6ba142d7310071c1ed22c3780dc48c7d69347199a68ef9ff5a8b",
+    "references": [
+      "https://www.concours-agro-veto.fr/archives-sujets-rapports/sujets-rapports-concours-but/epreuves-ecrites-concours-but"
+    ],
+    "precision": "La garde porte 0125-PY. La page officielle du SCAV classe le PDF à la session 2026 sous « Sujet Paysage 2026 »."
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Deux parties traitées à partir des six pages numérotées de Philippe Pointereau. Développement sur la restauration d’un bocage."
+    }
+  ]
+}
