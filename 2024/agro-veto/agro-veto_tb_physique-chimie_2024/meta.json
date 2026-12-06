@@ -1,0 +1,102 @@
+{
+  "slug": "agro-veto_tb_physique-chimie_2024",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Physique-chimie",
+    "annee": 2024
+  },
+  "questions": 54,
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [
+    {
+      "fichier": "figures/silicate.svg",
+      "question": "B3",
+      "legende": "Représentation de Cram de l’ion silicate."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/tb_0424_sp.pdf",
+    "sujet_sha256": "3b2801e3dd514c3c7e7867c8a99d39d4730e78b6f6ce2bb6f0d422f372b9b7c1",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/cr_ecrit_2024_physique-chimie_relu_le.pdf",
+    "rapport_sha256": "076a501c047e0769d947efc0430d4f488bd21552256dce7017b947dccfca7211",
+    "references": []
+  },
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8",
+      "A9",
+      "A10",
+      "A11",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B9",
+      "B10",
+      "C5",
+      "C6",
+      "C8",
+      "C9",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C19",
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6",
+      "D7",
+      "D8",
+      "D9",
+      "D10",
+      "D11",
+      "D12",
+      "D13"
+    ],
+    "questions_partiellement_traitees": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C7",
+      "C10",
+      "C18"
+    ],
+    "questions_non_traitees": [
+      "C16",
+      "C17",
+      "C20"
+    ],
+    "motif": "Édition partielle. Les parties A, B et D sont traitées en entier. La partie C couvre C5, C6, C8, C9, C11 à C15 et C19. Elle donne des éléments de compréhension pour C1 à C4, C7, C10 et C18. Les calculs de production du gaz demandés en C16, C17 et C20 restent ouverts."
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Édition partielle. Les parties A, B et D sont traitées en entier. La partie C couvre C5, C6, C8, C9, C11 à C15 et C19. Elle donne des éléments de compréhension pour C1 à C4, C7, C10 et C18. Les calculs de production du gaz demandés en C16, C17 et C20 restent ouverts."
+    }
+  ]
+}
