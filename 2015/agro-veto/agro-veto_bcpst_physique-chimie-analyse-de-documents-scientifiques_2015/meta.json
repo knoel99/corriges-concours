@@ -1,0 +1,41 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2015",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, analyse de documents scientifiques",
+    "annee": 2015
+  },
+  "questions": 29,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [
+    {
+      "fichier": "figures/energie-courbure.svg",
+      "legende": "Énergies potentielles et évolution de la courbure"
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_projetbl2.pdf",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_2015_physique_chimie_def.pdf",
+    "sujet_sha256": "42faee77f12985bd2002e802ac0d7b5abc11596417717e857da0d16a5fb45062",
+    "rapport_jury_sha256": "627c74534ad24522fe14a5717a3088ba9baf119a1a6989a591dccd9e385a7e85"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "29 questions ou rubriques repérées, dont 29 traitées intégralement. Lecture du sujet et du rapport."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "29 questions ou rubriques repérées, dont 29 traitées intégralement."
+  }
+}
