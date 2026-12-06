@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_italien_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Italien",
+    "annee": 2019
+  },
+  "questions": 3,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale, réponse de compréhension, essai original et indications. Sujet et rapport du jury consultés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois. Sujet et rapport du jury consultés."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/bcpst_italien_principal_2019_bat.pdf",
+    "sujet_sha256": "ca305749065313d2290de7fa01fe5243ca7942970bff39cbe3f9265704805ac3",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/langue_vivante_facultative-italien_pub.pdf",
+    "rapport_jury_sha256": "db0acaa2d75b4c0198d00e752d0fa62fa4999d6f14d6f6788d2c65cb27ef5066"
+  }
+}
