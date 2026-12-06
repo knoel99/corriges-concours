@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="230" viewBox="0 0 540 230" role="img"><title>Deux énantiomères du MSA, représentation de Fischer</title>
+<rect width="540" height="230" fill="white"/>
+<polyline points="145,61 145,134" fill="none" stroke="#162433" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="103,97 187,97" fill="none" stroke="#162433" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="145" y="49" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">COOH</text>
+<text x="145" y="157" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">CH₂COOH</text>
+<text x="83" y="103" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">H₃C</text>
+<text x="206" y="103" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">H</text>
+<text x="145" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#182a3a">Acide (S)-2-méthylbutanedioïque</text>
+<polyline points="395,61 395,134" fill="none" stroke="#162433" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="353,97 437,97" fill="none" stroke="#162433" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="395" y="49" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">COOH</text>
+<text x="395" y="157" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">CH₂COOH</text>
+<text x="333" y="103" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">H</text>
+<text x="456" y="103" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">CH₃</text>
+<text x="395" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#182a3a">Acide (R)-2-méthylbutanedioïque</text>
+</svg>

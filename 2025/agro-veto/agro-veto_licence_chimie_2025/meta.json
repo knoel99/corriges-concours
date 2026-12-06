@@ -1,0 +1,53 @@
+{
+  "slug": "agro-veto_licence_chimie_2025",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Chimie",
+    "annee": 2025
+  },
+  "questions": 55,
+  "gabarit": "questions",
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/enantiomeres-msa.svg",
+      "question": "D3",
+      "legende": "Projections de Fischer des deux énantiomères du MSA."
+    },
+    {
+      "fichier": "figures/reflux.svg",
+      "question": "D5",
+      "legende": "Schéma de principe du chauffage à reflux."
+    },
+    {
+      "fichier": "figures/anhydrides-mixtes.svg",
+      "question": "D8",
+      "legende": "Formules topologiques des deux anhydrides mixtes 0 et 0bis."
+    },
+    {
+      "fichier": "figures/diol.svg",
+      "question": "D14",
+      "legende": "Structure du diol intermédiaire avant déshydratation."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_b_2025_finale.pdf",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_concours_licence_2025_ecrit_de_chimie.pdf",
+    "sujet_sha256": "d4b9bf2793e85d0793438d093cc400f6026231c1441eb1c3a74cf6f4450bcc64",
+    "rapport_sha256": "fd22494396f32997099fb454232b29cfd0e573dd810df3009286582ec498c9fb"
+  },
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction de A1 à D18 et des quatre figures, sur le sujet B–C25 et le rapport de la voie Licence. Vérification des calculs et des structures."
+    }
+  ]
+}
