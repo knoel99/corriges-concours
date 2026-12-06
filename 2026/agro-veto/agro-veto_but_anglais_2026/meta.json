@@ -1,0 +1,34 @@
+{
+  "slug": "agro-veto_but_anglais_2026",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BUT",
+    "matiere": "Anglais",
+    "annee": 2026
+  },
+  "questions": 22,
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2026-03/app-but-0226_sp.pdf",
+    "sujet_sha256": "1aa7a5b4e6b5149137a0a1174231066c15e530df0f73c2dba8d50d1a387f9d2a",
+    "references": [
+      "https://www.concours-agro-veto.fr/archives-sujets-rapports/sujets-rapports-concours-but/epreuves-ecrites-concours-but"
+    ],
+    "sujet_secours": "https://concours-agro-veto.fr/sites/default/files/media/2026-03/sujet_secours_anglais_2026_.pdf",
+    "sujet_secours_sha256": "d33f1900aae97e875b5622d4c87ffc039caf05a7f740831e70d3b51af48a3953"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Cahier principal. Vérification des dix choix dans le texte et les propositions, et rédaction d’un essai de 196 mots. Cahier de secours BUT VETO du 17 mars. Vérification des dix choix, réserve sur la Q1 et rédaction d’un essai de 199 mots."
+    }
+  ]
+}
