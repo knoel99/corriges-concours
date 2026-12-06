@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_composition-de-francais_2021",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Composition de français",
+    "annee": 2021
+  },
+  "questions": 1,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Dissertation entièrement rédigée, confrontation des trois œuvres au programme, analyse de la gradation et du superlatif du sujet."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-a-bcpst-composition-de-francais-session-2021.pdf",
+    "sujet_sha256": "4452b6e102cf14a43c7e8348bd66e48489635eda27345c3d37885e31074b572d",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-epreuve-composition-de-francais-session-2021.pdf",
+    "rapport_jury_sha256": "8d690ab2010731134a50f5be3b620636c3d376c3cfca02fdabe09118ae7db4e6"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Dissertation entièrement rédigée, confrontation des trois œuvres au programme, analyse de la gradation et du superlatif du sujet."
+    }
+  ]
+}
