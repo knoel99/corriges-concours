@@ -1,0 +1,47 @@
+{
+  "slug": "agro-veto_tb_svt_2015",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "SVT",
+    "annee": 2015
+  },
+  "questions": 22,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/q1.svg",
+      "question": "1",
+      "legende": "Appareil aérien du plant D et zones de croissance."
+    },
+    {
+      "fichier": "figures/q2.svg",
+      "question": "2",
+      "legende": "Secteur radial de la tige au stade D."
+    },
+    {
+      "fichier": "figures/q3.svg",
+      "question": "3",
+      "legende": "Production opposée de bois et de liber par le cambium."
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Couverture intégrale · 22 entrées. Le thème 1 répond aux six questions numérotées. Les thèmes 2 et 3 traitent chaque document et chacun des deux bilans de synthèse, avec les annexes de l’énoncé."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-svt-cpge-tb-2015.pdf",
+    "sujet_sha256": "2372f68c2795475c154d6eaa07e3dff7a5a7046b8bbf6caf07ebc6e39fc5944f",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-svt-cpge-tb-2015.pdf",
+    "rapport_sha256": "cfa5e6516385ccc4580ef92c25fc0ea74c58d06acfc4bce677f00f186db89c82"
+  }
+}
