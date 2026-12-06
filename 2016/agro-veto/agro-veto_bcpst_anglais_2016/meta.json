@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_anglais_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Anglais",
+    "annee": 2016
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois de l’anglais obligatoire, sujet et rapport de la voie BCPST consultés."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_anglais-4.pdf",
+    "sujet_sha256": "39a07374b15f55b09bcca4f6d6e94ea08458ca7b554f8c42dac3754d307d3791",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_2016_anglais_def.pdf",
+    "rapport_jury_sha256": "a896630257b2f9829cf07670862cade58da3e2f0ca5b83bfbb828e398e3f63d3"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Trois parties sur trois de l’anglais obligatoire, sujet et rapport de la voie BCPST consultés."
+    }
+  ]
+}
