@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_espagnol_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Espagnol",
+    "annee": 2020
+  },
+  "questions": 3,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale, réponse de compréhension, essai original et indications. Sujet et rapport du jury consultés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois. Sujet et rapport du jury consultés."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a_bcpst-0520-sujet_principal-espagnol-scav_.pdf",
+    "sujet_sha256": "1bcd3d70c9098ec338e743262b7b1c40b4a8d80044615572a4332c6a88b71b79",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/lvf_espagnol_mise_en_page_rapport_epreuve_2020_concours_agro_veto.pdf",
+    "rapport_jury_sha256": "96ff01d9dd92a3a231ba6bad2ec92600c38a3cae6091e6e2888da90321f5d7ff"
+  }
+}
