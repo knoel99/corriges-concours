@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_lvf-espagnol-italien-portugais-russe_2015",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "LVF espagnol, italien, portugais, russe",
+    "annee": 2015
+  },
+  "questions": 12,
+  "figures": [],
+  "redaction": "IA (famille GPT-6)",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les trois parties de chacune des 4 options du recueil, soit 12 réponses proposées. Le rapport commun des langues vivantes commente les épreuves écrites de cette session. Il comporte une rubrique pour chacune des quatre options."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Les trois parties de chacune des 4 options du recueil, soit 12 réponses proposées. Le rapport commun des langues vivantes commente les épreuves écrites de cette session. Il comporte une rubrique pour chacune des quatre options."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_lvf_esp-it-po-ru.pdf",
+    "sujet_sha256": "2c3a0a942ed9cbb76c0a3873f40e088a46dce0489377d3e8daa4163dc669655b",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_2015_lve.pdf",
+    "rapport_jury_sha256": "2f7218f6e972474419890fe212a90c3d6366bda405838155b1b43c7ace1bf7db"
+  }
+}
