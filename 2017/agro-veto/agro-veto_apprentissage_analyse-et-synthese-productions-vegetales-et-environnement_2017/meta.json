@@ -1,0 +1,61 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_apprentissage_analyse-et-synthese-productions-vegetales-et-environnement_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Analyse et synthèse, productions végétales et environnement",
+    "annee": 2017
+  },
+  "questions": 2,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_pv_envt_page_5.pdf",
+    "sujet_sha256": "cbd019cab6439d7cf31bd5ff189c5edaf77b71dea2c88249fc4642abc70906bb",
+    "documents_complementaires": [
+      {
+        "titre": "Consignes communes",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/page-de-garde-analyse-synthese.pdf",
+        "sha256": "1026ca63b81277ec36dbfeca0dc37fa5f7dac9acd2cc1770e328c48a870f9baf"
+      },
+      {
+        "titre": "Document, page 1",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_pv_envt_page_1.pdf",
+        "sha256": "49cd7ce9be8b1c49b8c9fa1c77ad717549ed24f009822098faad7b3a59c2931b"
+      },
+      {
+        "titre": "Document, page 2",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_pv_envt_page_2.pdf",
+        "sha256": "6952b708e87c2c7e26f90e256e39a95dde4c327b678a141300fb96cd1e1915ac"
+      },
+      {
+        "titre": "Document, page 3",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_pv_envt_page_3.pdf",
+        "sha256": "5c1fe59c2f980f65414f6d741c2afb4d66dbe746581865369663b9407bbba040"
+      },
+      {
+        "titre": "Document, page 4",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_pv_envt_page_4.pdf",
+        "sha256": "509d8d96d1f51857b65e239fd109a6b486fc97c121055a91e99ca41864e30857"
+      }
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Synthèse du document et développement illustré, rédigés dans les deux éditions."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Synthèse du document et développement illustré, rédigés dans les deux éditions."
+  }
+}
