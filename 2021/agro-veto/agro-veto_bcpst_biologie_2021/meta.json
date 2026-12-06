@@ -1,0 +1,47 @@
+{
+  "slug": "agro-veto_bcpst_biologie_2021",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Biologie",
+    "annee": 2021
+  },
+  "intitule": "Le dioxyde de carbone et les êtres vivants",
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a-0121-sujet-principal-biologie-synthese-pub.pdf",
+    "sujet_sha256": "80b39a5d46408a98cc222bcc1c1a7f05f61b48a7d706e5b46fa95a4e731b4f59",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/2021_rapport-biologie-bcpst.pdf",
+    "rapport_sha256": "94b7e6a0527c3da057706f21ecdf9138a0a22b7c2851f589619866be04e91c3d"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Synthèse"
+    ],
+    "precision": "Sujet unique de synthèse traité par une composition comprenant problématique, arguments, schéma et conclusion."
+  },
+  "figures": [
+    {
+      "fichier": "figures/bilan.svg",
+      "question": "Synthèse",
+      "legende": "Du glucose musculaire au dioxyde de carbone expiré"
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions à partir du sujet et des attendus du rapport de jury, avec schéma original."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="515" viewBox="0 0 800 515" role="img" aria-labelledby="titre"><title id="titre">Du glucose musculaire au dioxyde de carbone expiré</title><rect width="800" height="515" fill="white"/><g fill="#203044" font-size="16" font-family="sans-serif">
+<text x="400" y="29" text-anchor="middle" font-weight="bold">Du glucose musculaire au dioxyde de carbone expiré</text>
+<rect x="14" y="62" width="213" height="46" rx="5" fill="#e1eff4"/><rect x="573" y="62" width="213" height="46" rx="5" fill="#e7efe4"/>
+<text x="121" y="91" text-anchor="middle">Cellule musculaire</text><text x="680" y="91" text-anchor="middle">CO₂ du tissu</text>
+<path d="M233 92 H564 m-8 -5 l8 5 l-8 5" fill="none" stroke="#28617a" stroke-width="2"/><text x="400" y="82" text-anchor="middle">décarboxylations mitochondriales</text>
+<rect x="14" y="151" width="213" height="46" rx="5" fill="#e1eff4"/><rect x="573" y="151" width="213" height="46" rx="5" fill="#e7efe4"/>
+<text x="121" y="180" text-anchor="middle">CO₂ tissulaire</text><text x="680" y="180" text-anchor="middle">CO₂ de l’hématie</text>
+<path d="M233 181 H564 m-8 -5 l8 5 l-8 5" fill="none" stroke="#28617a" stroke-width="2"/><text x="400" y="171" text-anchor="middle">diffusion vers le sang</text>
+<rect x="14" y="240" width="213" height="46" rx="5" fill="#e1eff4"/><rect x="573" y="240" width="213" height="46" rx="5" fill="#e7efe4"/>
+<text x="121" y="269" text-anchor="middle">CO₂ dans l’hématie</text><text x="680" y="269" text-anchor="middle">HCO₃⁻ du sang</text>
+<path d="M233 270 H564 m-8 -5 l8 5 l-8 5" fill="none" stroke="#28617a" stroke-width="2"/><text x="400" y="260" text-anchor="middle">hydratation puis dissociation</text>
+<rect x="14" y="329" width="213" height="46" rx="5" fill="#e1eff4"/><rect x="573" y="329" width="213" height="46" rx="5" fill="#e7efe4"/>
+<text x="121" y="358" text-anchor="middle">HCO₃⁻ sanguin</text><text x="680" y="358" text-anchor="middle">CO₂ alvéolaire</text>
+<path d="M233 359 H564 m-8 -5 l8 5 l-8 5" fill="none" stroke="#28617a" stroke-width="2"/><text x="400" y="349" text-anchor="middle">réactions inverses puis diffusion</text>
+<rect x="14" y="418" width="213" height="46" rx="5" fill="#e1eff4"/><rect x="573" y="418" width="213" height="46" rx="5" fill="#e7efe4"/>
+<text x="121" y="447" text-anchor="middle">Air alvéolaire</text><text x="680" y="447" text-anchor="middle">Atmosphère</text>
+<path d="M233 448 H564 m-8 -5 l8 5 l-8 5" fill="none" stroke="#28617a" stroke-width="2"/><text x="400" y="438" text-anchor="middle">ventilation pulmonaire</text></g></svg>
