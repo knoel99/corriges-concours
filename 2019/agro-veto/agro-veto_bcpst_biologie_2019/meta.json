@@ -1,0 +1,47 @@
+{
+  "slug": "agro-veto_bcpst_biologie_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Biologie",
+    "annee": 2019
+  },
+  "intitule": "La diversité des protéomes : origines et conséquences",
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_principal_bio_synthese_bcpst2019.pdf",
+    "sujet_sha256": "ca61e10f30b03c2fac1aabd7cd3e6ae6c8a8018b7b57e4b2501234c648eacba4",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/biologie_epreuve_de_synthese_pub.pdf",
+    "rapport_sha256": "1b3d937f3cd078ac55b25c5872323d06c8c7130d7d12d3d1f542d81773d0b304"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Synthèse"
+    ],
+    "precision": "Sujet unique de synthèse traité par une composition comprenant problématique, arguments, schéma et conclusion."
+  },
+  "figures": [
+    {
+      "fichier": "figures/bilan.svg",
+      "question": "Synthèse",
+      "legende": "Du répertoire génétique aux protéomes observés"
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions à partir du sujet et des attendus du rapport de jury, avec schéma original."
+    }
+  ]
+}
