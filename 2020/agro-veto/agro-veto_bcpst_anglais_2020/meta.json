@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_anglais_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Anglais",
+    "annee": 2020
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Thème de la page 1, compréhension de l’article d’Anne Karpf et essai sur les inégalités entre générations."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a_bcpst_0920_sujet_principal_anglais-scav.pdf",
+    "sujet_sha256": "c980f309f1370b3ea9a54ca11d337d6d81d7a9c8e4109a39a585ed5f5d2e66c7",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/anglais_rapport_epreuve_2020.pdf",
+    "rapport_jury_sha256": "7e6c972fa3ea2d52127c3acf44c7638da979a7b4d7921915b13bc555e6373e68"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Thème de la page 1, compréhension de l’article d’Anne Karpf et essai sur les inégalités entre générations."
+    }
+  ]
+}
