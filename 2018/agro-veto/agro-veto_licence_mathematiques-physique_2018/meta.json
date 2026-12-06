@@ -1,0 +1,78 @@
+{
+  "slug": "agro-veto_licence_mathematiques-physique_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Mathématiques-Physique",
+    "annee": 2018
+  },
+  "questions": 31,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/pente.svg",
+      "question": "A1",
+      "legende": "Poids vertical et axe dirigé vers le haut de la pente."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/maths_physique.pdf",
+    "sujet_sha256": "00e3aab72c970daf0755177f01d111972a9e42b24f829898976d1e02f0d2483f",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_epreuve_de_maths.pdf",
+    "rapport_sha256": "517fece9fa60296a14435c997733d7f45ce50822d9f5b83ee02e79d2e09b53b8",
+    "rapport_physique": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_physique_du_concours_b_bio_2018.pdf",
+    "rapport_physique_sha256": "02b074a93366923a9e896ff2fbf63f3d7ee9c2f127eb1cfdcab408ad06a07d08"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "31 éléments entièrement traités sur 31."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "M1.1",
+      "M1.2",
+      "M1.3",
+      "M1.4",
+      "M1.5",
+      "M1.6",
+      "M1.7",
+      "M2.1",
+      "M2.2",
+      "M2.3",
+      "M3.1",
+      "M3.2",
+      "M3.3",
+      "M3.4",
+      "M3.5",
+      "M3.6",
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "31 éléments entièrement traités sur 31."
+  }
+}
