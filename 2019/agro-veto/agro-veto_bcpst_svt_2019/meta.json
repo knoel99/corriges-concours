@@ -1,0 +1,112 @@
+{
+  "slug": "agro-veto_bcpst_svt_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Sciences de la vie et de la Terre",
+    "annee": 2019
+  },
+  "intitule": "Biodiversité, fonctionnement des écosystèmes et croûte continentale des massifs français",
+  "questions": 48,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-de-l%27epreuve-ecrite-de-svt%2C-support-de-documents-biologie%29_0.pdf",
+    "sujet_sha256": "4a8cbebd4a1db76c0396c3df80e2735982c81b0249335de84879b9cd8ead5b28",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-epreuve-svt-v2-epreuve-sur-supports-de-documents-session-2019_0.pdf",
+    "rapport_sha256": "908770c1738f528596f20c703c7a3755b13d3c90cb5e31374c3afff17588bed6",
+    "annexe1": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-de-l%27epreuve-ecrite-de-svt%2C-support-de-documents-geologie%29_0.pdf",
+    "annexe1_sha256": "284c2d0d08b852c3479587fb3e90616bab39cc7d1c66fb9600851c4679be73ed"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "B1a",
+      "B1b",
+      "B1c",
+      "B2a",
+      "B2b",
+      "B2c",
+      "B3",
+      "B4",
+      "B5a",
+      "B5b",
+      "B6",
+      "B7a",
+      "B7b",
+      "B7c",
+      "B8",
+      "B9",
+      "B10",
+      "B11a",
+      "B11b",
+      "B12",
+      "G1.1a",
+      "G1.1b",
+      "G1.1c",
+      "G1.1d",
+      "G1.2a",
+      "G1.2b",
+      "G1.2c",
+      "G1.2d",
+      "G1.2e",
+      "G1.3a",
+      "G1.3b",
+      "G1.3c1",
+      "G1.3c2",
+      "G1.3c3",
+      "G1.3c4",
+      "G1.4a",
+      "G1.4b",
+      "G2.1a",
+      "G2.1b",
+      "G2.1c",
+      "G2.1d",
+      "G2.2a",
+      "G2.2b",
+      "G2.2c",
+      "G2.2d",
+      "G2.3a",
+      "G2.3b",
+      "G3"
+    ],
+    "questions_non_traitees": [],
+    "precision": "Les 48 questions et sous-questions sont traitées. Les schémas interprétatifs sont redessinés à partir des documents et des planches du rapport."
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions sur le sujet et le rapport du jury, lectures des documents et vérification des calculs."
+    }
+  ],
+  "figures": [
+    {
+      "fichier": "figures/prairie.svg",
+      "question": "B4",
+      "legende": "Relations entre six groupes de la prairie."
+    },
+    {
+      "fichier": "figures/ecors.svg",
+      "question": "G1.3b",
+      "legende": "Profil ECORS et principales structures."
+    },
+    {
+      "fichier": "figures/airy.svg",
+      "question": "G1.3c1",
+      "legende": "Colonnes isostatiques."
+    },
+    {
+      "fichier": "figures/metamorphisme.svg",
+      "question": "G2.1b, G2.2b",
+      "legende": "Domaine et trajets P–T."
+    }
+  ]
+}
