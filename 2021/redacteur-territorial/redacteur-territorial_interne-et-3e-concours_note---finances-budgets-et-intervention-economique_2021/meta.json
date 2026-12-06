@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---finances-budgets-et-intervention-economique_2021",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Finances, budgets et intervention économique",
+    "annee": 2021
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2300,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (corrigé brut) et du corrigé guidé à partir du sujet officiel de la session 2021 (dossier de 9 documents, 25 pages, dont la plaquette et les fiches de projets des pages 17 à 21, lues sur image), du rapport du jury cdg69 2021, complété par celui du cdg63, et de la note de cadrage nationale ; toutes les pages ont pu être lues."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Vérification de chaque chiffre, date, sigle et règle du brut et du guidé contre les neuf documents du dossier (plaquette, fiches de projets et schémas des pages 17 à 21, 24 et 25 relus sur image) et contre les rapports du jury cdg69 et cdg63 2021 (citations exactes) ; dénomination du FEDER, gestion du FEAMP et partage du FSE+ tranchés d'après le dossier. Corrections : règles du FEDER, du FSE, d'Interreg et du Fonds de cohésion datées de 2014-2020, enveloppe FEDER des régions limitée aux programmes « investissement pour la compétitivité et l'emploi », exclusion du FEDER par Project'Eur précisée (hors Interreg), proposition du chercheur rendue aux collectivités."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/cdg69-r-int_3c-2021-sujet-note-finances.pdf",
+    "sujet_sha256": "cee4df8d6f9b94cc80227a9ca892011d3c41484e4677d7c457efb1abe79be4ea",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/c_red_2021_rapport_jury.pdf",
+    "references": []
+  }
+}
