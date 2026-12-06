@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="626" height="424" viewBox="0 0 626 424" role="img" aria-labelledby="titre"><title id="titre">Dispositif de dissolution du solide dans l’eau à chaud</title><rect width="626" height="424" fill="white"/><g fill="#203044" font-size="16" font-family="sans-serif">
+<path d="M184 262 V234 H203 V262 Q250 300 225 335 Q195 365 159 337 Q134 305 184 262 Z" fill="none" stroke="#25374a" stroke-width="2" />
+<path d="M181 234 V78 H206 V234" fill="none" stroke="#25374a" stroke-width="2" />
+<path d="M174 87 H214 V101 L230 96 L234 103 L214 113 V199 L229 192 L233 200 L214 210 V226 H174 Z" fill="none" stroke="#25374a" stroke-width="2" />
+<path d="M161 274 L135 248 V185 H148 V241 L173 263" fill="none" stroke="#25374a" stroke-width="2" />
+<path d="M128 183 L155 183 L168 124 H116 Z" fill="none" stroke="#25374a" stroke-width="2" />
+<path d="M122 124 V103 H159 V124" fill="none" stroke="#25374a" stroke-width="2" />
+<path d="M129 205 H155" fill="none" stroke="#25374a" stroke-width="2" />
+<path d="M163 315 Q181 319 204 315" fill="none" stroke="#25374a" stroke-width="2" />
+<path d="M147 340 H239 V364 H147 Z M145 370 H241 M150 372 L229 397 M229 372 L150 397 M145 400 H241" fill="none" stroke="#25374a" stroke-width="2" />
+<path d="M36 363 V65 H43 V363 M19 366 H78" fill="none" stroke="#25374a" stroke-width="2" />
+<path d="M42 146 H111 M105 139 L117 146 L105 153 M42 211 H164 M159 205 L175 211 L159 218" fill="none" stroke="#25374a" stroke-width="2" />
+<text x="311" y="51" >Réfrigérant vertical ouvert en haut</text>
+<text x="311" y="92" >Sortie d’eau du réfrigérant</text>
+<text x="311" y="129" >Ampoule d’addition d’eau</text>
+<text x="311" y="167" >Pinces reliées au support</text>
+<text x="311" y="203" >Entrée d’eau du réfrigérant</text>
+<text x="311" y="242" >Robinet de l’ampoule</text>
+<text x="311" y="281" >Ballon de dissolution</text>
+<text x="311" y="317" >Barreau aimanté</text>
+<text x="311" y="352" >Chauffage et agitation</text>
+<text x="311" y="394" >Support élévateur</text>
+<path d="M203 80 L300 47" fill="none" stroke="#798696" stroke-width="1" />
+<path d="M232 98 L300 88" fill="none" stroke="#798696" stroke-width="1" />
+<path d="M157 123 L300 126" fill="none" stroke="#798696" stroke-width="1" />
+<path d="M94 146 L300 164" fill="none" stroke="#798696" stroke-width="1" />
+<path d="M232 197 L300 200" fill="none" stroke="#798696" stroke-width="1" />
+<path d="M152 204 L300 238" fill="none" stroke="#798696" stroke-width="1" />
+<path d="M226 280 L300 278" fill="none" stroke="#798696" stroke-width="1" />
+<path d="M193 316 L300 314" fill="none" stroke="#798696" stroke-width="1" />
+<path d="M239 350 L300 348" fill="none" stroke="#798696" stroke-width="1" />
+<path d="M236 397 L300 389" fill="none" stroke="#798696" stroke-width="1" /></g></svg>

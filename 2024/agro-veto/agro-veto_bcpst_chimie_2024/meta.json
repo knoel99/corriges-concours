@@ -1,0 +1,112 @@
+{
+  "slug": "agro-veto_bcpst_chimie_2024",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Chimie",
+    "annee": 2024
+  },
+  "questions": 46,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/bcpst_0324_sp_1.pdf",
+    "sujet_sha256": "aae424b613ffce70a5412f6b20800b72776ab3b55243fc2a5638f61f874122b0",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_chimie_bcpst_cpge_2024_1.pdf",
+    "rapport_sha256": "097afcac9e9e7e6fec4c5b528a8babf20dafaf4345a85142ab909cc8b414df61",
+    "annexe": "https://annales.notyloops.com/cpge-chimie-2024-bcpst-agro-veto-sujet-annexe.pdf",
+    "annexe_sha256": "ec28409d84b81f893c65584082ecba72b612659993ee5c87c12d4007239f467f",
+    "provenance_annexe": "Reproduction de l’annexe A3 sur le miroir NotyLoops. Diagramme E-pH et circuit de la pile, première page."
+  },
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q22",
+      "Q23",
+      "Q24",
+      "Q25",
+      "Q26",
+      "Q27",
+      "Q30",
+      "Q31",
+      "Q32",
+      "Q33",
+      "Q34",
+      "Q35",
+      "Q36",
+      "Q37",
+      "Q38",
+      "Q39",
+      "Q40",
+      "Q41",
+      "Q42",
+      "Q43",
+      "Q44",
+      "Q45",
+      "Q46"
+    ],
+    "questions_partiellement_traitees": [
+      "Q28"
+    ],
+    "questions_non_traitees": [
+      "Q29"
+    ],
+    "precision": "Q28 se limite à la comparaison documentaire, Q29 au signalement de la lacune."
+  },
+  "figures": [
+    {
+      "fichier": "figures/q19-pile.svg",
+      "question": "Q19",
+      "legende": "Circuit extérieur et sens de circulation."
+    },
+    {
+      "fichier": "figures/q21-potentiel-ph.svg",
+      "question": "Q21",
+      "legende": "Superposition des droites de l’eau et du diagramme du zinc."
+    },
+    {
+      "fichier": "figures/q31-enantiomere.svg",
+      "question": "Q31",
+      "legende": "Projection de Fischer de l’énantiomère du composé 2."
+    },
+    {
+      "fichier": "figures/q44-recristallisation.svg",
+      "question": "Q44",
+      "legende": "Montage de dissolution à chaud."
+    }
+  ],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction de la paire, lecture des figures et du rapport de jury, calculs de cinétique et de thermodynamique, attribution des domaines sur l’annexe et quatre schémas originaux."
+    }
+  ]
+}
