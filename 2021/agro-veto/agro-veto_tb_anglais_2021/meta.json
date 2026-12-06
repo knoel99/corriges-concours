@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_anglais_2021",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Anglais",
+    "annee": 2021
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Thème intégral avec titre et sous-titre, compréhension et expression écrite dans les limites de longueur du sujet."
+  },
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/anglaissp_2021_v2_bat.pdf",
+    "sujet_sha256": "2a8ef45fa177c806dbad1f3ae770784b1424b939d9b15c60e7bca6792e6de152",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_ecrit_tb_2021_anglais_pub_def.pdf",
+    "rapport_jury_sha256": "3d06c07903b52a5871f58e6a65039f9d702970551aaf608a663b76c319ed826d"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Thème intégral avec titre et sous-titre, compréhension et expression écrite dans les limites de longueur du sujet."
+    }
+  ]
+}
