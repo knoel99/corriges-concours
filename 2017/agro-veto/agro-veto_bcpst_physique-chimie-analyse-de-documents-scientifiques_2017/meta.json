@@ -1,0 +1,51 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, analyse de documents scientifiques",
+    "annee": 2017
+  },
+  "questions": 58,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [
+    {
+      "fichier": "figures/hexamine.svg",
+      "legende": "Projection de la cage de l’hexamine"
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_physique-chimie_analyse_documents_scientifiques_bcpst_2017.pdf",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_pc_ads-2.pdf",
+    "sujet_sha256": "c75d860627da6f676217c4035352bbfbd538755d8ab9e8aea5f973828c585adc",
+    "rapport_jury_sha256": "2ec68f51a9b0b5e47d083734eb3e720327778f4ee7032593f23db2bd0dc89b15"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "58 questions ou rubriques repérées, dont 52 traitées intégralement. Réponses partielles : 1.22, 1.23, 1.26, 3.3. Questions sans développement : 1.11, 1.19. Lecture du sujet et du rapport."
+    }
+  ],
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "58 questions ou rubriques repérées, dont 52 traitées intégralement. Réponses partielles : 1.22, 1.23, 1.26, 3.3. Questions sans développement : 1.11, 1.19.",
+    "questions_non_traitees": [
+      "1.11",
+      "1.19"
+    ],
+    "questions_partielles": [
+      "1.22",
+      "1.23",
+      "1.26",
+      "3.3"
+    ]
+  }
+}
