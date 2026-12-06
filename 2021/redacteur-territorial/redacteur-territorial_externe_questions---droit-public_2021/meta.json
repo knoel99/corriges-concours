@@ -1,0 +1,44 @@
+{
+  "slug": "redacteur-territorial_externe_questions---droit-public_2021",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Externe",
+    "matiere": "Questions - Droit public",
+    "annee": 2021
+  },
+  "questions": 8,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Corrigés brut et guidé des huit questions, rédigés à partir du sujet officiel (2 pages) et des rapports du jury cdg69 et cdg63 2021, en appliquant le droit en vigueur au 14 octobre 2021, date de l’épreuve."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture des huit réponses (brut et guidé) au droit du 14 octobre 2021, énoncés et barème contrôlés contre le sujet, citations des rapports du jury cdg69 2021 vérifiées mot pour mot, ordonnance du 7 octobre 2021, comité social territorial et projet de loi 3DS bien présentés comme non encore applicables. Corrections : obligation d’exécution du maire et mandatement d’office ajoutés et demande de retrait préfectorale rendue facultative (question 1), droit de pétition rattaché à la demande de consultation et champ de la commission consultative des services publics locaux précisé (question 3), limite des documents préparatoires (question 6), seuil de 40 000 habitants pour les emplois de direction (question 8)."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/cdg69-r-ext-2021-sujet-questions-droitpublic.pdf",
+    "sujet_sha256": "084b44ceef2474acfac390de3045826e28b21d014e1311a3890af5cc4c4c4e72",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/c_red_2021_rapport_jury.pdf",
+    "references": []
+  }
+}
