@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="426" viewBox="0 0 800 426" role="img" aria-labelledby="titre"><title id="titre">Suivre un même locus de l’ADN à la population</title><rect width="800" height="426" fill="white"/><g fill="#203044" font-size="16" font-family="sans-serif">
+<text x="400" y="29" text-anchor="middle" font-weight="bold">Suivre un même locus de l’ADN à la population</text>
+<rect x="14" y="62" width="213" height="46" rx="5" fill="#e1eff4"/><rect x="573" y="62" width="213" height="46" rx="5" fill="#e7efe4"/>
+<text x="121" y="91" text-anchor="middle">Modification de l’ADN</text><text x="680" y="91" text-anchor="middle">Nouvel allèle</text>
+<path d="M233 92 H564 m-8 -5 l8 5 l-8 5" fill="none" stroke="#28617a" stroke-width="2"/><text x="400" y="82" text-anchor="middle">transmission si lignée germinale</text>
+<rect x="14" y="151" width="213" height="46" rx="5" fill="#e1eff4"/><rect x="573" y="151" width="213" height="46" rx="5" fill="#e7efe4"/>
+<text x="121" y="180" text-anchor="middle">Diploïde hétérozygote</text><text x="680" y="180" text-anchor="middle">Deux types de gamètes</text>
+<path d="M233 181 H564 m-8 -5 l8 5 l-8 5" fill="none" stroke="#28617a" stroke-width="2"/><text x="400" y="171" text-anchor="middle">ségrégation des homologues</text>
+<rect x="14" y="240" width="213" height="46" rx="5" fill="#e1eff4"/><rect x="573" y="240" width="213" height="46" rx="5" fill="#e7efe4"/>
+<text x="121" y="269" text-anchor="middle">Population de faible taille</text><text x="680" y="269" text-anchor="middle">Dérive accentuée</text>
+<path d="M233 270 H564 m-8 -5 l8 5 l-8 5" fill="none" stroke="#28617a" stroke-width="2"/><text x="400" y="260" text-anchor="middle">échantillonnage aléatoire</text>
+<rect x="14" y="329" width="213" height="46" rx="5" fill="#e1eff4"/><rect x="573" y="329" width="213" height="46" rx="5" fill="#e7efe4"/>
+<text x="121" y="358" text-anchor="middle">Valeurs sélectives distinctes</text><text x="680" y="358" text-anchor="middle">Fréquences modifiées</text>
+<path d="M233 359 H564 m-8 -5 l8 5 l-8 5" fill="none" stroke="#28617a" stroke-width="2"/><text x="400" y="349" text-anchor="middle">succès reproducteur inégal</text></g></svg>

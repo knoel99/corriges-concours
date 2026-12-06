@@ -1,0 +1,95 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_physique-chimie-resolution-de-probleme_2015",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, résolution de problème",
+    "annee": 2015
+  },
+  "intitule": "Le dioxyde de carbone",
+  "questions": 42,
+  "redaction": "IA (famille GPT-6)",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_sujet_15_0.pdf",
+    "sujet_sha256": "21dae2752ac4766e7c6212154d243f23f8f4c2fc5dee48e07cc33c2a088bceaa",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_2015_physique_chimie_def_1.pdf",
+    "rapport_sha256": "627c74534ad24522fe14a5717a3088ba9baf119a1a6989a591dccd9e385a7e85"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B9",
+      "B10",
+      "B11",
+      "B12",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "D2",
+      "D4",
+      "D5",
+      "D6",
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "questions_partiellement_traitees": [
+      "D1",
+      "D3"
+    ],
+    "questions_non_traitees": [],
+    "perimetre": "42 questions repérées. Les 40 réponses intégrales comprennent les lectures spectroscopiques, les calculs et les schémas. D1 est limitée à l’analyse du danger et D3 aux étapes fonctionnelles de la réaction."
+  },
+  "figures": [
+    {
+      "fichier": "figures/pile.svg",
+      "question": "C6",
+      "legende": "Pile à combustible à acide méthanoïque."
+    },
+    {
+      "fichier": "figures/fuseau.svg",
+      "question": "F3",
+      "legende": "Équilibre liquide–vapeur du binaire DMC–DPC."
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "42 questions repérées. Les 40 réponses intégrales comprennent les lectures spectroscopiques, les calculs et les schémas. D1 est limitée à l’analyse du danger et D3 aux étapes fonctionnelles de la réaction."
+    }
+  ]
+}

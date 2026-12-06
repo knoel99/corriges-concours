@@ -1,0 +1,92 @@
+{
+  "slug": "agro-veto_bcpst_physique-chimie-resolution-de-probleme_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, résolution de problème",
+    "annee": 2017
+  },
+  "intitule": "Bioénergétique de la Chouette Harfang",
+  "questions": 45,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_physique_resolution_probleme_bcpst_2017_1.pdf",
+    "sujet_sha256": "f13cbe5003569f25e7c59ed8f4f91b429c477a2354f47058fba1387204dcf1fc",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_pc_resolution_pb_2017-suj_0.pdf",
+    "rapport_sha256": "c0183335f663ede96eaeb41c0281205ad5d066acc7b585d8785e76dc70de7b46"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "1.6",
+      "1.7",
+      "1.8",
+      "1.9",
+      "1.10",
+      "1.11",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5",
+      "2.6",
+      "2.7",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "3.6",
+      "3.7",
+      "3.8",
+      "3.9",
+      "3.10",
+      "3.11",
+      "3.12",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.6",
+      "4.7",
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.6",
+      "5.7",
+      "5.8"
+    ],
+    "questions_non_traitees": [],
+    "precision": "Les cinq parties sont traitées avec les unités et les hypothèses du sujet."
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions sur le sujet et le rapport du jury, lectures des documents et vérification des calculs."
+    }
+  ],
+  "figures": [
+    {
+      "fichier": "figures/coque.svg",
+      "question": "1.10",
+      "legende": "Conduction à travers le plumage sphérique"
+    }
+  ]
+}
