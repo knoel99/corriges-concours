@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_tb_algorithmique-et-informatique_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Algorithmique et informatique",
+    "annee": 2018
+  },
+  "figures": [],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Toutes les questions du sujet sont traitées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_tb_2018_definitif_0.pdf",
+    "sujet_sha256": "5eb957a34b9f0c9e648b0e1128b7f288f0bca55211fce5239d7265316a348ff0",
+    "references": [],
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_d_algorithmique_et_informatique-1_0.pdf",
+    "rapport_sha256": "c052030189526073961e87ebe2925a327acc09da3deb7f12add5acb07cc3d7b3"
+  },
+  "questions": 10
+}
