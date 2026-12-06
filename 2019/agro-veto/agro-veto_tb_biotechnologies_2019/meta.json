@@ -1,0 +1,83 @@
+{
+  "slug": "agro-veto_tb_biotechnologies_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Biotechnologies",
+    "annee": 2019
+  },
+  "questions": 27,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/croissance.svg",
+      "question": "Q10",
+      "legende": "Courbes qualitatives de production et de biomasse."
+    },
+    {
+      "fichier": "figures/cuve.svg",
+      "question": "Q11",
+      "legende": "Exemple de régulation thermique par rétroaction."
+    },
+    {
+      "fichier": "figures/pics.svg",
+      "question": "Q17",
+      "legende": "Axe horizontal : durée de migration. La hauteur illustre la variation des aires."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/atb2019-biotechnologies_pour_site_scav.pdf",
+    "sujet_sha256": "ea00f6d4579ca4f3a018b873faeb4a30792ed8bcff13c7c5e7425b8a56b176de",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_a_tb_biotechnologie_pub_2.pdf",
+    "rapport_sha256": "5fe6746fb511a2f5f296a59edc53a3ad2b9b6ee2e7d04b9bd547e15b269cf42e"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "22 éléments entièrement traités sur 27. Questions non traitées : Q1, Q2, Q3, Q7, Q8."
+    }
+  ],
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q9",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q22",
+      "Q23",
+      "Q24",
+      "Q25",
+      "Q26",
+      "Q27"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q7",
+      "Q8"
+    ],
+    "perimetre": "22 éléments entièrement traités sur 27. Questions non traitées : Q1, Q2, Q3, Q7, Q8."
+  }
+}

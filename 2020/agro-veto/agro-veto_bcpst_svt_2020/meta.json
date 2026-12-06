@@ -1,0 +1,113 @@
+{
+  "slug": "agro-veto_bcpst_svt_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Sciences de la vie et de la Terre",
+    "annee": 2020
+  },
+  "intitule": "Électrophysiologie et structures géologiques à différentes échelles",
+  "questions": 47,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-de-l%27epreuve-ecrite-de-svt-partie-biologie-session-2020_0.pdf",
+    "sujet_sha256": "5877a2f8bbc0597358de1175cba059fe872e7842f2d5b679419e3e713571b817",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-epreuve-ecrite-svt-support-de-documents-session-2020_0.pdf",
+    "rapport_sha256": "93e34e1ec7daeba4b3cfc8f9cc90e0c2387e71c0399a3c10faa27669a0346ce4",
+    "annexe1": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-de-l%27epreuve-ecrite-de-svt-partie-geologie-session-2020_0.pdf",
+    "annexe1_sha256": "fdd5ecebe1dc1d94d8977551358ae5a312b90924f5a49e5beb53874d168be834",
+    "annexe2": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-de-svt-partie-biologie-annexe-session-2020_0.pdf",
+    "annexe2_sha256": "3cf36b4043b451503a88e60cb054811b70b1e1360a2a8f745c7342e21c652e79",
+    "annexe3": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-de-svt-partie-geologie-annexe-1-session-2020_0.pdf",
+    "annexe3_sha256": "94b3876b1dc2c4ba2397fd12a112ed6e72335b998e7c4a0f0a671bbb797650af",
+    "annexe4": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-de-svt-partie-geologie-annexe-2-session-2020_0.pdf",
+    "annexe4_sha256": "26465a1dd705084eb175d013ee08d9e6ad37ae31c006532dfc16253fd20888cd"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "B8a",
+      "B8b",
+      "G1a",
+      "G1b",
+      "G1c",
+      "G1d",
+      "G1e",
+      "G2a",
+      "G2b",
+      "G2c",
+      "G2d",
+      "G3a",
+      "G3b",
+      "G3c",
+      "G4a",
+      "G4b",
+      "G4c",
+      "G4d",
+      "G5a",
+      "G5b",
+      "G6a",
+      "G6b",
+      "G7",
+      "G8a",
+      "G8b",
+      "G8c",
+      "G8d"
+    ],
+    "questions_non_traitees": [
+      "B1",
+      "B2a",
+      "B2b",
+      "B2c",
+      "B3",
+      "B4",
+      "B5",
+      "B6a",
+      "B6b",
+      "B7a",
+      "B7b",
+      "B9a",
+      "B9b",
+      "B10a",
+      "B10b",
+      "B10c",
+      "B11a",
+      "B11b",
+      "B11c",
+      "B12"
+    ],
+    "precision": "Les 25 questions ou sous-questions de géologie et les deux questions de biologie B8a et B8b sur l’électrophysiologie sont traitées. Les 20 autres questions de biologie, consacrées à la tétrodotoxine, restent hors couverture."
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions sur le sujet et le rapport du jury, lectures des documents et vérification des calculs."
+    }
+  ],
+  "figures": [
+    {
+      "fichier": "figures/faille.svg",
+      "question": "G1c, G1e",
+      "legende": "Faille normale, déformation finie et contraintes principales."
+    },
+    {
+      "fichier": "figures/coupe.svg",
+      "question": "G4a",
+      "legende": "Synclinal de Saint-Rémy."
+    },
+    {
+      "fichier": "figures/plagioclase.svg",
+      "question": "G8c",
+      "legende": "Lecture du diagramme de cristallisation à l’équilibre."
+    }
+  ]
+}
