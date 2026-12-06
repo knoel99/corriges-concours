@@ -1,0 +1,88 @@
+{
+  "slug": "agro-veto_licence_chimie_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Chimie",
+    "annee": 2017
+  },
+  "questions": 42,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/carbonates.svg",
+      "question": "A1",
+      "legende": "Formes majoritaires et frontières de prédominance."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_chimie_b_2017.pdf",
+    "sujet_sha256": "d6cbd34b83ea84b91ce1ff0d36da5f5a56af73c1b58a564c99d3057eae7ad3e3",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_rapport_b_chimie_ecrit_2017.pdf",
+    "rapport_sha256": "d7ad8e435963fde237f34eeb783ef6d96f81e170a0b396ae732c630a41dd0920"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "28 éléments entièrement traités sur 42. Questions non traitées : B4, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14."
+    }
+  ],
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8",
+      "A9",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "B1",
+      "B2",
+      "B3",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B9",
+      "B10",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "D1"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [
+      "B4",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6",
+      "D7",
+      "D8",
+      "D9",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14"
+    ],
+    "perimetre": "28 éléments entièrement traités sur 42. Questions non traitées : B4, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14."
+  }
+}
