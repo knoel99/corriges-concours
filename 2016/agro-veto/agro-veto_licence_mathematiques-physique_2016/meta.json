@@ -1,0 +1,72 @@
+{
+  "slug": "agro-veto_licence_mathematiques-physique_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Mathématiques-Physique",
+    "annee": 2016
+  },
+  "questions": 26,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/fonction.svg",
+      "question": "M1.5",
+      "legende": "Aire coloriée de 0 à 1 et tangente en zéro."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_maths_physique_b_2016.pdf",
+    "sujet_sha256": "01b35ca5fa44f5c4e7a2a00c45d43fba6e0bf31018888db8972e089e94b2390d",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_epreuve_de_physique-mathematiques_.pdf",
+    "rapport_sha256": "3ebe869aa7ecc1c6478916debeea3491a4aeadbbffc346f7bc9a91d11d5d8a9f"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "25 éléments entièrement traités sur 26. Questions non traitées : M2.3c."
+    }
+  ],
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9",
+      "P10",
+      "M1.1",
+      "M1.2",
+      "M1.3",
+      "M1.4",
+      "M1.5",
+      "M2.1a",
+      "M2.1b",
+      "M2.2a",
+      "M2.2b",
+      "M2.3a",
+      "M2.3b",
+      "M3.1",
+      "M3.2",
+      "M3.3",
+      "M3.4"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [
+      "M2.3c"
+    ],
+    "perimetre": "25 éléments entièrement traités sur 26. Questions non traitées : M2.3c."
+  }
+}
