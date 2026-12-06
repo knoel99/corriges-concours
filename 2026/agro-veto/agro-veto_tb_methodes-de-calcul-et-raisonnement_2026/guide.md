@@ -2,6 +2,8 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+
 ## Présentation du sujet
 
 **Format.** L'épreuve dure 2 heures, sans calculatrice ni document. Le sujet tient en 3 pages et compte 33 questions élémentaires réparties en trois exercices **totalement indépendants** : on peut les traiter dans l'ordre de son choix.
@@ -578,7 +580,7 @@ $$\boxed{I_n\underset{n\to+\infty}{\sim}\frac en.}$$
 
 ## Exercice de Probabilités
 
-Une urne contient $N-1$ boules vertes et une rouge, donc $V_i=\overline{R_i}$ pour tout $i$. La partie 1 utilise les probabilités conditionnelles (tirages sans remise), la partie 2 l'indépendance (tirages avec remise).
+Sur l’arbre de la partie 1, suivez la branche où la rouge sort au premier tirage. Elle s’arrête là. Au rang 2, les issues « verte » et « rouge » se partagent donc seulement la branche $V_1$. Dans la partie 2, les tirages avec remise se poursuivent à tout rang et $V_i$ est alors le complémentaire de $R_i$. La partie 1 utilise les probabilités conditionnelles (tirages sans remise), la partie 2 l'indépendance (tirages avec remise).
 
 ### Partie 1 — Question 1
 
