@@ -1,0 +1,38 @@
+{
+  "slug": "agro-veto_bcpst_maths_2015",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Maths",
+    "annee": 2015
+  },
+  "figures": [
+    {
+      "fichier": "figures/arcsinus.svg",
+      "question": "I.3",
+      "legende": "Fonction arcsinus sur le segment de −1 à 1."
+    }
+  ],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Toutes les questions du sujet sont traitées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_math_meth_calc_et_raisonnement.pdf",
+    "sujet_sha256": "d42a0259ee7461224bcfb4ee260cbcd9d4fb9d2a4998a7d0b06443c15ed1e7fa",
+    "references": [],
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_2015_methodes_calcul_raisonnement_def.pdf",
+    "rapport_sha256": "b8a8af3bf687e510a4e659822e09ade5175b5bc46b45fded579ae90325e06688"
+  },
+  "questions": 21
+}
