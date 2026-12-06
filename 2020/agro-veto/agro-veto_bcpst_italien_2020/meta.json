@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_italien_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Italien",
+    "annee": 2020
+  },
+  "questions": 3,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale, réponse de compréhension, essai original et indications. Sujet et rapport du jury consultés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois. Sujet et rapport du jury consultés."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a_bcpst-0520-sujet_principal-italien-scav_.pdf",
+    "sujet_sha256": "24b6735173f12a0382b992ce5b32407fcfa6ac0daba759b241f458ba97f3edbf",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/lvf_italien_rapport_epreuve_2020_concours_agro_veto.pdf",
+    "rapport_jury_sha256": "2a89ac51f705b2d06e01588653ee8298bd82d17eb484b33ecb2609390a55d6f1"
+  }
+}
