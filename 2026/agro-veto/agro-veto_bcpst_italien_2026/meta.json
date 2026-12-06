@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_italien_2026",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Italien",
+    "annee": 2026
+  },
+  "questions": 3,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Compte rendu et deux essais originaux, indications et solutions, contrôle des longueurs sur le sujet et lecture du rapport de jury 2026."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2026-04/bcpst_italien_sp_2026.pdf",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2026-09/rapport-lvf-italien-cpge-bcpst-2026.pdf",
+    "sujet_sha256": "4121cb08be2ce4a76ac8b14660c39c5f006e268c971aa6889861415c8562c0ce",
+    "rapport_jury_sha256": "d77781c8eeae8ecf644234fec7261cb8512d0bfede5de4b90315ad5e902c7a49"
+  },
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Compte rendu en français et deux sujets d’expression au choix. Le candidat rédige le compte rendu et un seul essai."
+  }
+}
