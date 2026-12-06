@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_apprentissage_analyse-et-synthese-environnement_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Analyse et synthèse, environnement",
+    "annee": 2022
+  },
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Analyse du chapitre de Décamps et développement illustré, vérifiés sur le sujet et le rapport de session."
+    }
+  ],
+  "questions": 2,
+  "sources": {
+    "references": [],
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/app_sp_en_2022-2.pdf",
+    "sujet_sha256": "fd7172619c108f1a334acd3d9dda56e5db3dcbb5d5b8a58a28330934d6baa563",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/cr_de_correction_synthese.pdf",
+    "rapport_sha256": "1c1222e28f26ab08094064abd927027d8647b192fe8ec661ec242fd86cc0fb1a"
+  }
+}
