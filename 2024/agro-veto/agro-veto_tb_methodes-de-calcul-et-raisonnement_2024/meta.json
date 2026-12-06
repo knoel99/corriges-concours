@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_methodes-de-calcul-et-raisonnement_2024",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Méthodes de calcul et raisonnement",
+    "annee": 2024
+  },
+  "questions": 33,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois exercices complets, 33 questions et sous-questions. Calcul matriciel, suite implicite et loi continue."
+  },
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/tb_0524_sp.pdf",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_methodes_de_calcul-tb_2024_relu_le.pdf",
+    "sujet_sha256": "83ccbc968c93f53020e95777c4baea6e41eba5320e52c065795790c411d2264f",
+    "rapport_jury_sha256": "1e80a7c3342ac09521dd6ce8af467b072e8bd1547b9887605f8e8ad6400ecd34"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "modifications": true,
+      "date": "2026-12-05",
+      "perimetre": "Trois exercices complets, 33 questions et sous-questions. Calcul matriciel, suite implicite et loi continue."
+    }
+  ]
+}
