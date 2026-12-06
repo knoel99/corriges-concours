@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_allemand_2025",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Allemand",
+    "annee": 2025
+  },
+  "questions": 3,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Compte rendu et deux essais originaux, indications et solutions, contrôle des longueurs sur le sujet et lecture du rapport de jury 2025."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/bcpst_0525_allemand_sp.pdf",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_bcpst_allemand_2025_vdef.pdf",
+    "sujet_sha256": "cb488d555ba0e88c53e2b8a6c07ea0885e181c81775a0b34ea2556daedf5f3e5",
+    "rapport_jury_sha256": "7575c8086ba1697ccb9f25c39d562c500456e5540ceb93b6d18599f6082eebd1"
+  },
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Compte rendu en français et deux sujets d’expression au choix. Le candidat rédige le compte rendu et un seul essai."
+  }
+}
