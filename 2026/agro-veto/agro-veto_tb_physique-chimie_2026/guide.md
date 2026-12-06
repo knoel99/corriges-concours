@@ -2,6 +2,8 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+
 ## Présentation du sujet
 
 **Thème.** L'épreuve « Physique-chimie — résolution de problèmes » (3 heures, calculatrice autorisée, 12 pages) suit la mission européenne *Juice*, lancée en 2023 vers Jupiter et ses lunes glacées. Elle compte **42 questions** en deux parties indépendantes, chacune découpée en trois sous-parties elles aussi indépendantes. Les données numériques sont regroupées à la fin de chaque sous-partie.
@@ -74,20 +76,20 @@ $A$ et $B$ sont les intersections de l'isobare $p = 1$ bar avec les courbes d'é
 ### Question A1.2
 
 > [!INDICATION]
-> Placer le point (température de surface d'Europe convertie en kelvins, pression très faible) sur le diagramme.
+> Convertir la température de surface en kelvins. Quelle est la plus basse pression représentée sur la figure 2 ?
 
 > [!INDICATION]
 > Pour la seconde partie, chercher le point le plus à gauche du domaine II : suivre la courbe de fusion quand la pression augmente.
 
 #### Solution
 
-À la surface d'Europe, $T \simeq -180$ °C $\simeq 93$ K et la pression est très faible. À cette température, la pression de sublimation est extrêmement basse, bien en dessous de 1 Pa (limite basse du diagramme) : le point représentatif est dans le domaine I, très loin du domaine liquide. **La glace est la phase stable à la surface d'Europe.**
+La température moyenne de surface, $-180\,^\circ\mathrm C$, vaut environ $93\,\mathrm K$. À cette température, toute la verticale visible sur la figure 2 appartient au domaine I, celui de la glace. L’échelle de pression s’arrête à $1\,\mathrm{Pa}$. Sous cette borne, le diagramme ne permet plus de placer directement la surface d’Europe. Le maintien de la glace s’explique par la très faible pression de vapeur saturante de l’eau à $93\,\mathrm K$, qui limite la sublimation dans le vide.
 
 Dans l'océan, la pression n'est pas celle de la surface terrestre : elle croît avec la profondeur. Le domaine liquide est limité à gauche par la courbe de fusion, quasi verticale près de 273 K puis de pente négative : la température de fusion diminue quand la pression augmente. Le point le plus à gauche du domaine II se lit vers $2\times10^8$ Pa :
 
 $$\boxed{T_{min} \simeq 250\ \mathrm{K}\ (\approx -20\ ^\circ\mathrm{C}),\ \text{sous environ } 2\times10^{8}\ \mathrm{Pa}}$$
 
-En dessous de cette température, l'eau pure n'est liquide sous aucune pression. La valeur $T_0 = 270$ K utilisée ensuite pour l'interface eau/glace est compatible.
+En dessous de cette température, le diagramme ne présente aucun domaine de liquide stable. La valeur $T_0 = 270$ K utilisée ensuite pour l'interface eau/glace est compatible.
 
 > [!METHODE]
 > Une compression favorise la phase la plus dense. La glace ordinaire étant moins dense que l'eau liquide, comprimer de la glace près de 0 °C peut la faire fondre : c'est ce qu'exprime la pente négative de la courbe de fusion de l'eau, exception parmi les corps purs usuels.
