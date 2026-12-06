@@ -1,0 +1,97 @@
+{
+  "slug": "agro-veto_bcpst_physique-chimie-resolution-de-probleme_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, résolution de problème",
+    "annee": 2019
+  },
+  "intitule": "Quelques aspects de la chimie des nutriments dans les sols",
+  "questions": 47,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rdp-chimie2019rev_def_1.pdf",
+    "sujet_sha256": "500c23e04124bebbc9f90c339fe9463a8f12ee245c411ff033c52401e8bd79bb",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/physique-chimie-resolution_de_probleme_rap-19_0.pdf",
+    "rapport_sha256": "29f6b0b0227c22a30fcbc9cfdaf7c128bce42644b75efd0e494dbd4d84249317"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8",
+      "A9",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B7",
+      "B10",
+      "B11",
+      "B12",
+      "C1",
+      "C2",
+      "C4",
+      "C5",
+      "C6",
+      "C8",
+      "C11",
+      "C12",
+      "C13",
+      "D1",
+      "D2",
+      "D4",
+      "D5",
+      "D6",
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7"
+    ],
+    "questions_non_traitees": [
+      "B6",
+      "B8",
+      "B9",
+      "C9",
+      "C10"
+    ],
+    "precision": "Sur les 47 questions, 39 sont entièrement traitées et C3, C7, D3 sont partielles (structure ou raisonnement textuel). B6, B8, B9, C9 et C10 sont laissées ouvertes.",
+    "questions_partiellement_traitees": [
+      "C3",
+      "C7",
+      "D3"
+    ]
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions sur le sujet et le rapport du jury, lectures des documents et vérification des calculs."
+    }
+  ],
+  "figures": [
+    {
+      "fichier": "figures/cinetique.svg",
+      "question": "A8",
+      "legende": "Décroissance logarithmique de l’ammonium"
+    }
+  ]
+}
