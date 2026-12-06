@@ -1,0 +1,47 @@
+{
+  "slug": "agro-veto_tb_svt_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "SVT",
+    "annee": 2022
+  },
+  "questions": 28,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/q8-auxine.svg",
+      "question": "8",
+      "legende": "Rôle proposé du pépin et de l’auxine dans l’auxèse locale"
+    },
+    {
+      "fichier": "figures/q11-selection.svg",
+      "question": "11",
+      "legende": "Consommation des fruits et succès reproducteur différentiel"
+    },
+    {
+      "fichier": "figures/q17-pollinisation.svg",
+      "question": "17",
+      "legende": "Transfert du pollen de l’anthère au stigmate d’une autre variété"
+    }
+  ],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction des deux éditions sur le sujet TB 2022 ; contrôle de la numérotation et lecture du rapport de jury correspondant."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/svt-a_tb.pdf",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_epreuve_ecrite_svt-session_2022.pdf",
+    "sujet_sha256": "4298c26532a1dc601cf3818000e225a807f55249e70e5889b8e99c0d03850911",
+    "rapport_sha256": "8b95ebeb9f46d5098ddf2102053c40817710277a01e56eb1b6dd099665f33081"
+  }
+}
