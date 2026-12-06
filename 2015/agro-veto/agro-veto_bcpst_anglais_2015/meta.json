@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_anglais_2015",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Anglais",
+    "annee": 2015
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois de l’option anglaise obligatoire, pages 3 et 4 du recueil. Sujet et rubrique « Anglais obligatoire » du rapport commun des langues consultés."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_lvo_a_bcpst_2015.pdf",
+    "sujet_sha256": "9590519d00b38b9259ba61f2513f96f34f97bc9687268f6362e062a1070c7cbc",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_2015_lve.pdf",
+    "rapport_jury_sha256": "2f7218f6e972474419890fe212a90c3d6366bda405838155b1b43c7ace1bf7db"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Trois parties sur trois de l’option anglaise obligatoire, pages 3 et 4 du recueil. Sujet et rubrique « Anglais obligatoire » du rapport commun des langues consultés."
+    }
+  ]
+}
