@@ -1,0 +1,91 @@
+{
+  "slug": "agro-veto_bcpst_svt_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "SVT sur documents",
+    "annee": 2017
+  },
+  "intitule": "Géologie de la Provence et relations entre l’hôte et son microbiote intestinal",
+  "questions": 29,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-ecrit-svt-sur-support-de-documents-biologie%29-2017_0.pdf",
+    "sujet_sha256": "9aa6aa6243f9fa7e4a50514283bf1b0c28619ebb31b4c4044aa6000b6f07c68e",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-epreuve-ecrite-de-svt-support-de-docs-2017_0.pdf",
+    "rapport_sha256": "a7f5a9e756d60097793c68ba14f83b15196b45ff73c32047fd41820b15ebcaf9",
+    "annexe1": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-ecrit-svt-sur-support-de-documents-geologie%29-2017_0.pdf",
+    "annexe1_sha256": "fcb01da4688324f6125e5df904715d1d30ed28ed3b08da054cabbb40b255bf0c"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G6",
+      "G7",
+      "G9",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G15",
+      "G16",
+      "G17",
+      "G18",
+      "B2.1",
+      "B2.2",
+      "B2.3",
+      "B2.4",
+      "B2bilan"
+    ],
+    "questions_non_traitees": [
+      "B1.1",
+      "B1.2",
+      "B1.3",
+      "B1.4",
+      "B1.5",
+      "B1bilan"
+    ],
+    "precision": "Décompte par question de géologie (18), groupe documentaire de biologie (9) et bilan de thème (2). Vingt réponses complètes, G5, G8 et G14 partielles pour les reports graphiques, six éléments du thème biologique 1 ouverts.",
+    "questions_partiellement_traitees": [
+      "G5",
+      "G8",
+      "G14"
+    ]
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions sur le sujet et le rapport du jury, lectures des documents et vérification des calculs."
+    }
+  ],
+  "figures": [
+    {
+      "fichier": "figures/coupe.svg",
+      "question": "G8",
+      "legende": "Organisation de la coupe de Brignoles"
+    },
+    {
+      "fichier": "figures/ellipsoide.svg",
+      "question": "G17",
+      "legende": "Plan de coupe XZ et axes de la déformation"
+    },
+    {
+      "fichier": "figures/satiete.svg",
+      "question": "B2bilan",
+      "legende": "Observations et liens hypothétiques de la régulation de la satiété"
+    }
+  ]
+}
