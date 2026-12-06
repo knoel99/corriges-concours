@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_externe_note_2025",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Externe",
+    "matiere": "Note",
+    "annee": 2025
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2287,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Note et corrigé guidé rédigés à partir du sujet officiel (dossier de 10 documents, 26 pages, lu en entier, pages graphiques contrôlées sur le PDF), de la note de cadrage nationale et des rapports du jury 2025 des centres de gestion du Rhône (cdg69) et du Puy-de-Dôme (cdg63)."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture intégrale contre le dossier de 10 documents (chiffres, dates, noms, intitulés), la note de cadrage et les rapports du jury cdg69 et cdg63 2025 (citations contrôlées mot pour mot). Corrigés : date de collecte des données sur « Ma cantine » (juillet 2022, non février 2021), apport du gaspillage présenté à tort comme source d’économies, approximations sur le foncier agricole, Agrilocal, Dijon, Briançon et les restaurants privés, intitulés tronqués des documents 3 et 4 dans le guidé ; note resserrée à 2 300 mots."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/2025_r_ext_sujet_note.pdf",
+    "sujet_sha256": "bd30ae24a7291bc637d739d864aa25f8021deca89786e09f9e804727cf1034d8",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/2025_rapport_jury_redacteur_0.pdf",
+    "references": []
+  }
+}
