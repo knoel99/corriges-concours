@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_btsa-bts_qcm_2026",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BTSA-BTS",
+    "matiere": "QCM",
+    "annee": 2026
+  },
+  "questions": 26,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Résolution des 26 questions sur les huit pages du sujet commun. Relecture des graphiques et des unités, avec réserves sur les questions 9, 12, 23 et 25. Aucun rapport de jury 2026 au registre."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2026-03/qcm_0026.pdf",
+    "sujet_sha256": "6d4dbb2a4fce7dab66dfd9c3a0af5e99d03a81e83b2db310d13944c1ed530f5a",
+    "rapport": null,
+    "references": []
+  }
+}
