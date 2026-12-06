@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_allemand_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Allemand",
+    "annee": 2019
+  },
+  "questions": 3,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale, réponse de compréhension, essai original et indications. Sujet et rapport du jury consultés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois. Sujet et rapport du jury consultés."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/bcpst2019_allemand_principal_bat.pdf",
+    "sujet_sha256": "d6ce66331c63d11fb7e7219d3e2871afcd9b1bdf114ab5a53c117402db7c5f41",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/langue_vivante_facultative-allemand-pub.pdf",
+    "rapport_jury_sha256": "7bdbe2ef43873a268afb57017d58f447a26b56bce1d79e361711bf5fc79832c9"
+  }
+}
