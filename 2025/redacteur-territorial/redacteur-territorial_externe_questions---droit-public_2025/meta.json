@@ -1,0 +1,44 @@
+{
+  "slug": "redacteur-territorial_externe_questions---droit-public_2025",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Externe",
+    "matiere": "Questions - Droit public",
+    "annee": 2025
+  },
+  "questions": 8,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Corrigés brut et guidé des huit questions, rédigés à partir du sujet officiel (2 pages) et des rapports du jury cdg69 et cdg63 2025, en appliquant le droit en vigueur au 16 octobre 2025, date de l’épreuve, la réforme du scrutin municipal du 21 mai 2025 étant présentée comme applicable à partir de mars 2026."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture des huit questions (énoncés, barème, droit au 16 octobre 2025, loi n° 2025-444 du 21 mai 2025 et expérimentation de la rupture conventionnelle jusqu’au 31 décembre 2025 vérifiées, citations des rapports cdg69 et cdg63 contrôlées mot pour mot). Corrections : pouvoir de police présenté comme pouvoir propre exercé au nom de la commune, contrôle de proportionnalité daté, retraite pour invalidité et licenciement pour inaptitude précisés, piège sur la rupture conventionnelle reformulé."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/2025_r_ext_sujet_questions_dp.pdf",
+    "sujet_sha256": "5605de9a3cdba5897fc1e290bb6abc73081620befee692c08425319d4c43249f",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/2025_rapport_jury_redacteur_0.pdf",
+    "references": []
+  }
+}
