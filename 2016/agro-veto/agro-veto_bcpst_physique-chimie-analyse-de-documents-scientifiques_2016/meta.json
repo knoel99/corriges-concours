@@ -1,0 +1,52 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, analyse de documents scientifiques",
+    "annee": 2016
+  },
+  "questions": 49,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [
+    {
+      "fichier": "figures/titrage.svg",
+      "legende": "Titrage du monomère"
+    },
+    {
+      "fichier": "figures/binaire.svg",
+      "legende": "Équilibre liquide-vapeur"
+    },
+    {
+      "fichier": "figures/chaise.svg",
+      "legende": "Chaise du cétal"
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_ads-chimie.pdf",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_2016_pc_analyse_doc_sci_v_def.pdf",
+    "sujet_sha256": "03770dddebf0009f56bd8bfadbde6c40c2389ecd3f519bcea91c7c14d3129fdf",
+    "rapport_jury_sha256": "024c1d1238c9d5993d4249c1a5b099161dad0b2c30b1c038cb197750f9f06605"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "49 questions ou rubriques repérées, dont 48 traitées intégralement. Réponses partielles : 2.15. Lecture du sujet et du rapport."
+    }
+  ],
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "49 questions ou rubriques repérées, dont 48 traitées intégralement. Réponses partielles : 2.15.",
+    "questions_partielles": [
+      "2.15"
+    ]
+  }
+}

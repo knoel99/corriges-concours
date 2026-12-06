@@ -1,0 +1,41 @@
+{
+  "slug": "agro-veto_tb_physique-chimie_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Physique-chimie",
+    "annee": 2016
+  },
+  "questions": 42,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/q42-erythroses.svg",
+      "question": "42",
+      "legende": "Les deux érythroses en projection de Fischer."
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Édition partielle couvrant 18 questions sur 42 : questions 20 à 28, 32, 34 à 36 et 38 à 42. Elle traite la chute de Philae, les structures électroniques et les molécules cométaires étudiées dans ces questions."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_physique_chimie_resolution_probleme_tb_2016.pdf",
+    "sujet_sha256": "d121495e53ca06acaaadb6a4c319b6b6702ea24404e088c631fb3e68b9423073",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_rapport_atb_2016_epreuve_ecrite_physique.pdf",
+    "rapport_sha256": "0ef27c1d500c062a2542a7c9f38776f474a779d7efef934dfb88ebfc1a43e980"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "Édition partielle couvrant 18 questions sur 42 : questions 20 à 28, 32, 34 à 36 et 38 à 42. Elle traite la chute de Philae, les structures électroniques et les molécules cométaires étudiées dans ces questions."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "agro-veto_tb_methodes-de-calcul-et-raisonnement_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Méthodes de calcul et raisonnement",
+    "annee": 2017
+  },
+  "questions": 43,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/p2-repartition.svg",
+      "question": "Probabilités 2.4",
+      "legende": "Graphe de la fonction de répartition."
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les exercices d’algèbre, de probabilités et d’analyse sont traités intégralement, avec le graphe demandé et les sous-questions."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_methodes_calcul_raisonnement_tb_2017.pdf",
+    "sujet_sha256": "9a82d874aabb1c9d20e0161c71a17c9ef200a6010f8371678285b7426f08a272",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_rapport_a_tb-maths_ecrit_2017.pdf",
+    "rapport_sha256": "49407588d3583083708a2ff98c146a9ff03e13261ad46d1c70ec16b4bc5cf8ed"
+  }
+}

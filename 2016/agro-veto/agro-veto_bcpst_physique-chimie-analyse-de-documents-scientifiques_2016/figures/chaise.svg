@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="348.505374pt" height="147.456pt" viewBox="0 0 348.505374 147.456" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-06T01:20:42.424227</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 147.456 
+L 348.505374 147.456 
+L 348.505374 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 130.291454 25.956793 
+L 165.460441 61.12578 
+L 224.075419 61.12578 
+L 262.175154 83.399471 
+L 227.006167 44.127436 
+L 168.391189 44.127436 
+L 130.291454 25.956793 
+" clip-path="url(#p25c569008e)" style="fill: none; stroke: #22526e; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 130.291454 25.956793 
+L 92.191718 41.196687 
+" clip-path="url(#p25c569008e)" style="fill: none; stroke: #22526e; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 262.175154 83.399471 
+L 303.205639 66.987278 
+" clip-path="url(#p25c569008e)" style="fill: none; stroke: #22526e; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 262.175154 83.399471 
+L 262.175154 119.740758 
+" clip-path="url(#p25c569008e)" style="fill: none; stroke: #a34a24; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="88.674819" y="45.328362" transform="rotate(-0 88.674819 45.328362)">Vinylphényle</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="306.136388" y="68.574353" transform="rotate(-0 306.136388 68.574353)">Ph</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="262.175154" y="130.269944" transform="rotate(-0 262.175154 130.269944)">CH₃</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_2">
+     <path d="M 220.139481 65.964842 
+L 228.011356 65.964842 
+L 228.011356 56.286717 
+L 220.139481 56.286717 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #22526e" x="224.075419" y="63.885155" transform="rotate(-0 224.075419 63.885155)">O</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_3">
+     <path d="M 223.07023 48.966499 
+L 230.942105 48.966499 
+L 230.942105 39.288374 
+L 223.07023 39.288374 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #22526e" x="227.006167" y="46.886811" transform="rotate(-0 227.006167 46.886811)">O</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p25c569008e">
+   <rect x="7.2" y="7.2" width="334.105374" height="133.056"/>
+  </clipPath>
+ </defs>
+</svg>
