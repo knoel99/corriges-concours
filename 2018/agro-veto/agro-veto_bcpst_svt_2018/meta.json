@@ -1,0 +1,96 @@
+{
+  "slug": "agro-veto_bcpst_svt_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "SVT sur documents",
+    "annee": 2018
+  },
+  "intitule": "Sélection post-accouplement chez les drosophiles et géologie de l’océan Atlantique",
+  "questions": 30,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-ecrit-svt-sur-support-de-documents-biologie%29-2018_0.pdf",
+    "sujet_sha256": "f862b07269415845c30ed227882533ca62add64cfa0d97e68758bde051c3ea20",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-epreuve-ecrite-de-svt-support-de-docs-2018_0.pdf",
+    "rapport_sha256": "9e633e90e0363738be2a11a1d3f82832600d2b0e609803ecbcb015ff4cfb2061",
+    "annexe1": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-ecrit-svt-sur-support-de-documents-geologie%29-2018_0.pdf",
+    "annexe1_sha256": "5a7fd36443af42450eca24df85d876d5025834bddcfd756ec3d46747a872d3b0",
+    "annexe2": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-ecrit-svt-sur-supports-de-documents-geologie-annexe%29-2018_0.pdf",
+    "annexe2_sha256": "ba0db3bd8200420930962a692d9157ebb05f2af300e9aab0fdedc8d488039918"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B9",
+      "B10",
+      "B11",
+      "B12",
+      "B13",
+      "B14",
+      "B15",
+      "G1.1",
+      "G1.2",
+      "G1.3",
+      "G1.4",
+      "G2.1",
+      "G2.2",
+      "G2.3",
+      "G2.4",
+      "G2.5",
+      "G2.6",
+      "G3.1",
+      "G3.2",
+      "G4.1",
+      "G4.2",
+      "G4.3"
+    ],
+    "questions_non_traitees": [],
+    "precision": "Les 15 questions de biologie et les 15 questions numérotées de géologie sont abordées. Les légendes de B4 et le schéma de G4.3 sont fournis sur des supports distincts du fac-similé."
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions sur le sujet et le rapport du jury, lectures des documents et vérification des calculs."
+    }
+  ],
+  "figures": [
+    {
+      "fichier": "figures/arbre.svg",
+      "question": "B5",
+      "legende": "Une reconstruction à trois gains"
+    },
+    {
+      "fichier": "figures/log.svg",
+      "question": "G1.4",
+      "legende": "Log local sous les sédiments"
+    },
+    {
+      "fichier": "figures/profil.svg",
+      "question": "G2.4",
+      "legende": "Profil sud–nord et décalage des axes"
+    },
+    {
+      "fichier": "figures/courants.svg",
+      "question": "G4.3",
+      "legende": "Circulation de retournement atlantique"
+    }
+  ]
+}
