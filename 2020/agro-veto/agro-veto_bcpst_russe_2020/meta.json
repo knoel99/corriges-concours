@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_russe_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Russe",
+    "annee": 2020
+  },
+  "questions": 3,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale, réponse de compréhension, essai original et indications. Sujet et rapport du jury consultés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois. Sujet et rapport du jury consultés."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a_bcpst-0520-sujet_principal-russe-scav.pdf",
+    "sujet_sha256": "14c45ec4c20d61c3c255f983c769c1b4d9b23a1b099e4e1bccfeb09ffbe6169a",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/lvf_russe_rapport_epreuve_2020_concours_agro_veto.pdf",
+    "rapport_jury_sha256": "76980246cda4d59e7663345abcde140e5737d3f3d44790c2667c5bd0dba03f50"
+  }
+}
