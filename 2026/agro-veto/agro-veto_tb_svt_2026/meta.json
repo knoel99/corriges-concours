@@ -29,5 +29,25 @@
       "question": "Q40",
       "legende": "Schéma bilan des effets des sécheresses plus fréquentes sur les forêts de France métropolitaine et conséquences pour la gestion"
     }
-  ]
+  ],
+  "contributions": [
+    {
+      "phase": "relecture_corrige",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Question 1 et présentation des deux versions. Vérification des dix repères imprimés sur l’annexe A1, croisement avec le sujet et le rapport 2026."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2026-04/tb_0126_sp.pdf",
+    "sujet_sha256": "481665e3b10c4abd159ad774bb15e77d4d29beb59e141a9b367d8fa3dd6f3cde",
+    "annexe": "https://concours-agro-veto.fr/sites/default/files/media/2026-04/tb_0126_sp_a3.pdf",
+    "annexe_sha256": "bd399db0b125dcc65c453dfcde8d7f868d5b5824e0f81a745708d9ffc0e29e35",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2026-09/rapport-de-jury_ecrit_svt_relu_le.pdf",
+    "rapport_sha256": "f5123d55d17d8e75c12735d194189f07364f4ad2486ebbf3489c08c1bc9aee4a"
+  }
 }

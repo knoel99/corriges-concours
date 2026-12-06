@@ -2,9 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Relecture du corrigé** · Famille GPT-6 (déclinaison, effort et vitesse non renseignés).
+
 ## Présentation du sujet
 
-**Thème.** « Le bois face aux changements environnementaux » : un sujet de biologie végétale intégrée qui suit le bois de la cellule au territoire. Épreuve de **3 heures**, sans calculatrice ni document, sur 15 pages, avec une annexe A3 à rendre (annexe A1, reproduction du document 1 à légender, non jointe au PDF disponible). Le sujet compte **40 questions numérotées** (dont la 27 en deux sous-questions, soit 41 questions élémentaires), presque toutes adossées à un document.
+**Thème.** « Le bois face aux changements environnementaux » : un sujet de biologie végétale intégrée qui suit le bois de la cellule au territoire. Épreuve de **3 heures**, sans calculatrice ni document, sur 15 pages, avec une annexe A3 à rendre. Le feuillet A1, où se trouvent les traits de légende, figure à la page 2 de cette annexe. Le sujet compte **40 questions numérotées** (dont la 27 en deux sous-questions, soit 41 questions élémentaires), presque toutes adossées à un document. [Annexe officielle](https://concours-agro-veto.fr/sites/default/files/media/2026-04/tb_0126_sp_a3.pdf)
 
 **Découpage.**
 - **Partie A — La croissance du bois en contexte de sécheresse** (Q1 à Q15). On légende des coupes de chêne et de pin (Q1–Q3), on relie structure et vitesse de la sève (Q4), on réalise un schéma conventionnel de tige (Q5–Q6), puis on exploite un suivi séculaire de plantations irriguées ou non en Valais (documents 4 à 6 : cernes, nombre de cellules) pour proposer puis tester un mécanisme cellulaire (Q8–Q11). La fin de la partie descend au niveau hormonal sur de jeunes racines de pin (PEG, acide jasmonique, cytokinines, expression de gènes de réponse : Q12–Q15).
@@ -39,23 +41,20 @@ On commence par identifier le bois et ses deux grands types (hétéroxylé, homo
 
 #### Solution
 
-Légendes à porter sur l'annexe A1.
+Sur le feuillet A1, orienter la feuille avec le cliché A en haut. Les deux cadres noirs annoncent les agrandissements successifs. Les **dix traits de légende** se lisent ainsi.
 
-**Image A (organe entier, échelle 1 cm) :**
-- moelle (centre) ;
-- **bois = xylème II**, avec duramen (cœur plus foncé, non conducteur) et aubier (périphérie claire, conductrice) ;
-- cernes annuels concentriques ; rayons ligneux (lignes radiales claires, larges chez le chêne) ; fente radiale de dessiccation ;
-- écorce : **suber** (liège, rhytidome) à l'extérieur, **liber = phloème II** mince à l'intérieur ;
-- **cambium** à la limite bois/écorce, repérable à la **zone de décollement** de l'écorce.
-
-**Image B (zoom du cadre de A) :** cernes annuels successifs ; dans chaque cerne, **bois de printemps** marqué par une couronne de gros vaisseaux visibles comme des pores (bois à **zone poreuse**), puis **bois d'été** dense ; limite de cerne ; rayons ligneux larges perpendiculaires aux cernes.
-
-**Image C (microscope optique, carmin vert d'iode) :**
-- éléments de vaisseaux de xylème II du **bois de printemps** (lumière vide de ≈ 0,4 à 0,6 mm à l'échelle indiquée, paroi lignifiée verte) ;
-- éléments de vaisseaux plus petits du **bois d'été** et fibres à paroi épaisse ; parenchyme et rayon ligneux ;
-- **limite entre l'année *n* et l'année *n + 1*** (à gauche, le bois de printemps de l'année *n + 1* ; à droite, le bois d'été de l'année *n*).
-
-**Le bois est le xylème secondaire**, tissu lignifié conducteur de sève brute et de soutien, produit vers l'intérieur par le cambium.
+| Cliché | Repère imprimé | Légende à inscrire |
+|---|---|---|
+| A | À gauche, grande accolade | **Bois (xylème secondaire, ou xylème II)**, produit par le cambium vers le centre du tronc. |
+| A | À droite, trait supérieur | **Suber** (liège), couche externe protectrice. |
+| A | À droite, trait médian | **Phloème secondaire (liber)**, vers l’extérieur du cambium. |
+| A | À droite, trait inférieur | **Cambium**, à la limite du bois et du liber, dans la zone où l’écorce se détache. |
+| B | Trait supérieur, bande claire oblique | **Rayon ligneux**, orienté radialement à travers plusieurs cernes. |
+| B | Trait inférieur, petite accolade | **Cerne de croissance annuel**, qui réunit le bois de printemps et le bois d’été d’une même année. |
+| C | Premier trait, dans une grande ouverture claire | **Élément de vaisseau du xylème II**, vu en coupe transversale. Le blanc correspond à sa lumière. |
+| C | Deuxième trait, accolade à gauche | **Bois de printemps** de l’année *n + 1*, à gros vaisseaux. |
+| C | Troisième trait, sur le changement de tissu | **Limite de cerne**, entre la fin de l’année *n* à droite et le début de l’année *n + 1* à gauche. |
+| C | Quatrième trait, accolade à droite | **Bois d’été** de l’année *n*, contenant des éléments de vaisseaux de xylème II à plus petite lumière. |
 
 > [!PIEGE]
 > « Écorce » ne désigne pas un tissu unique : elle comprend le suber et le liber (phloème II), séparés du bois par le cambium. Ne pas oublier d'écrire le mot « bois » sur l'annexe : c'est demandé explicitement.
