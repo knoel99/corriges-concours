@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_italien_2023",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Italien",
+    "annee": 2023
+  },
+  "questions": 3,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/abcpst_sp_0523_italien.pdf",
+    "sujet_sha256": "5bf26483c3edec7813bfc41a328d969ff086ad4f0789f8f0ddca79426efd66fa",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapportitalien2023.pdf",
+    "rapport_jury_sha256": "bfae18051ffb28900a616844a0754760a075051d2f8dc8160a66b2545a0ca237"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Thème intégral, compréhension et essai dans la langue de l’épreuve, avec contrôle du nombre de mots. Sujet et rapport de jury vérifiés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Thème intégral, compréhension et essai dans la langue de l’épreuve, avec contrôle du nombre de mots."
+  }
+}
