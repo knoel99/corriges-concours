@@ -1,0 +1,49 @@
+{
+  "slug": "agro-veto_apprentissage_anglais_2021",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Anglais",
+    "annee": 2021
+  },
+  "figures": [],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "La réaction de Van Jones (Q4) a été vérifiée sur la transcription originale. Le montage de décembre 2020 manque pour les sept autres questions d’écoute. L’essai compte 169 mots."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/app-0221-sujet-principal-anglais.pdf",
+    "sujet_sha256": "f10e165e619c285333a0ce5492daec0357840509860d17c5054719dc211269af",
+    "references": [
+      "https://transcripts.cnn.com/show/se/date/2020-11-07/segment/12"
+    ]
+  },
+  "questions": 9,
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "I — Q4",
+      "II — Expression écrite"
+    ],
+    "questions_non_traitees": [
+      "I — Q1",
+      "I — Q2",
+      "I — Q3",
+      "I — Q5",
+      "I — Q6",
+      "I — Q7",
+      "I — Q8"
+    ],
+    "motif": "La réaction de Van Jones (Q4) a été vérifiée sur la transcription originale. Le montage de décembre 2020 manque pour les sept autres questions d’écoute. L’essai compte 169 mots."
+  }
+}
