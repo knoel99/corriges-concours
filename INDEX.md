@@ -164,6 +164,8 @@
 | 2026 | Agro-Véto | BCPST | Italien | [md](2026/agro-veto/agro-veto_bcpst_italien_2026/brut.md) | [md](2026/agro-veto/agro-veto_bcpst_italien_2026/guide.md) |
 | 2015 | Agro-Véto | BCPST | LVF allemand, anglais, arabe | [md](2015/agro-veto/agro-veto_bcpst_lvf-allemand-anglais-arabe_2015/brut.md) | [md](2015/agro-veto/agro-veto_bcpst_lvf-allemand-anglais-arabe_2015/guide.md) |
 | 2015 | Agro-Véto | BCPST | LVF espagnol, italien, portugais, russe | [md](2015/agro-veto/agro-veto_bcpst_lvf-espagnol-italien-portugais-russe_2015/brut.md) | [md](2015/agro-veto/agro-veto_bcpst_lvf-espagnol-italien-portugais-russe_2015/guide.md) |
+| 2015 | Agro-Véto | BCPST | Maths | [md](2015/agro-veto/agro-veto_bcpst_maths_2015/brut.md) | [md](2015/agro-veto/agro-veto_bcpst_maths_2015/guide.md) |
+| 2016 | Agro-Véto | BCPST | Maths | [md](2016/agro-veto/agro-veto_bcpst_maths_2016/brut.md) | [md](2016/agro-veto/agro-veto_bcpst_maths_2016/guide.md) |
 | 2017 | Agro-Véto | BCPST | Maths | [md](2017/agro-veto/agro-veto_bcpst_maths_2017/brut.md) | [md](2017/agro-veto/agro-veto_bcpst_maths_2017/guide.md) |
 | 2018 | Agro-Véto | BCPST | Maths | [md](2018/agro-veto/agro-veto_bcpst_maths_2018/brut.md) | [md](2018/agro-veto/agro-veto_bcpst_maths_2018/guide.md) |
 | 2019 | Agro-Véto | BCPST | Maths | [md](2019/agro-veto/agro-veto_bcpst_maths_2019/brut.md) | [md](2019/agro-veto/agro-veto_bcpst_maths_2019/guide.md) |
@@ -174,6 +176,8 @@
 | 2024 | Agro-Véto | BCPST | Maths | [md](2024/agro-veto/agro-veto_bcpst_maths_2024/brut.md) | [md](2024/agro-veto/agro-veto_bcpst_maths_2024/guide.md) |
 | 2025 | Agro-Véto | BCPST | Maths | [md](2025/agro-veto/agro-veto_bcpst_maths_2025/brut.md) | [md](2025/agro-veto/agro-veto_bcpst_maths_2025/guide.md) |
 | 2026 | Agro-Véto | BCPST | Maths | [md](2026/agro-veto/agro-veto_bcpst_maths_2026/brut.md) | [md](2026/agro-veto/agro-veto_bcpst_maths_2026/guide.md) |
+| 2015 | Agro-Véto | BCPST | Modélisation mathématique et informatique | [md](2015/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2015/brut.md) | [md](2015/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2015/guide.md) |
+| 2016 | Agro-Véto | BCPST | Modélisation mathématique et informatique | [md](2016/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2016/brut.md) | [md](2016/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2016/guide.md) |
 | 2017 | Agro-Véto | BCPST | Modélisation mathématique et informatique | [md](2017/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2017/brut.md) | [md](2017/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2017/guide.md) |
 | 2018 | Agro-Véto | BCPST | Modélisation mathématique et informatique | [md](2018/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2018/brut.md) | [md](2018/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2018/guide.md) |
 | 2019 | Agro-Véto | BCPST | Modélisation mathématique et informatique | [md](2019/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2019/brut.md) | [md](2019/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2019/guide.md) |
@@ -188,11 +192,13 @@
 | 2024 | Agro-Véto | BCPST | Physique | [md](2024/agro-veto/agro-veto_bcpst_physique_2024/brut.md) | [md](2024/agro-veto/agro-veto_bcpst_physique_2024/guide.md) |
 | 2025 | Agro-Véto | BCPST | Physique | [md](2025/agro-veto/agro-veto_bcpst_physique_2025/brut.md) | [md](2025/agro-veto/agro-veto_bcpst_physique_2025/guide.md) |
 | 2026 | Agro-Véto | BCPST | Physique | [md](2026/agro-veto/agro-veto_bcpst_physique_2026/brut.md) | [md](2026/agro-veto/agro-veto_bcpst_physique_2026/guide.md) |
+| 2017 | Agro-Véto | BCPST | Physique-chimie, analyse de documents scientifiques | [md](2017/agro-veto/agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2017/brut.md) | [md](2017/agro-veto/agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2017/guide.md) |
 | 2018 | Agro-Véto | BCPST | Physique-chimie, analyse de documents scientifiques | [md](2018/agro-veto/agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2018/brut.md) | [md](2018/agro-veto/agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2018/guide.md) |
 | 2019 | Agro-Véto | BCPST | Physique-chimie, analyse de documents scientifiques | [md](2019/agro-veto/agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2019/brut.md) | [md](2019/agro-veto/agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2019/guide.md) |
 | 2020 | Agro-Véto | BCPST | Physique-chimie, analyse de documents scientifiques | [md](2020/agro-veto/agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2020/brut.md) | [md](2020/agro-veto/agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2020/guide.md) |
 | 2021 | Agro-Véto | BCPST | Physique-chimie, analyse de documents scientifiques | [md](2021/agro-veto/agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2021/brut.md) | [md](2021/agro-veto/agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2021/guide.md) |
 | 2022 | Agro-Véto | BCPST | Physique-chimie, analyse de documents scientifiques | [md](2022/agro-veto/agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2022/brut.md) | [md](2022/agro-veto/agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2022/guide.md) |
+| 2016 | Agro-Véto | BCPST | Physique-chimie, résolution de problème | [md](2016/agro-veto/agro-veto_bcpst_physique-chimie-resolution-de-probleme_2016/brut.md) | [md](2016/agro-veto/agro-veto_bcpst_physique-chimie-resolution-de-probleme_2016/guide.md) |
 | 2020 | Agro-Véto | BCPST | Physique-chimie, résolution de problème | [md](2020/agro-veto/agro-veto_bcpst_physique-chimie-resolution-de-probleme_2020/brut.md) | [md](2020/agro-veto/agro-veto_bcpst_physique-chimie-resolution-de-probleme_2020/guide.md) |
 | 2021 | Agro-Véto | BCPST | Physique-chimie, résolution de problème | [md](2021/agro-veto/agro-veto_bcpst_physique-chimie-resolution-de-probleme_2021/brut.md) | [md](2021/agro-veto/agro-veto_bcpst_physique-chimie-resolution-de-probleme_2021/guide.md) |
 | 2022 | Agro-Véto | BCPST | Physique-chimie, résolution de problème | [md](2022/agro-veto/agro-veto_bcpst_physique-chimie-resolution-de-probleme_2022/brut.md) | [md](2022/agro-veto/agro-veto_bcpst_physique-chimie-resolution-de-probleme_2022/guide.md) |
@@ -210,6 +216,7 @@
 | 2020 | Agro-Véto | BCPST | Russe | [md](2020/agro-veto/agro-veto_bcpst_russe_2020/brut.md) | [md](2020/agro-veto/agro-veto_bcpst_russe_2020/guide.md) |
 | 2021 | Agro-Véto | BCPST | Russe | [md](2021/agro-veto/agro-veto_bcpst_russe_2021/brut.md) | [md](2021/agro-veto/agro-veto_bcpst_russe_2021/guide.md) |
 | 2022 | Agro-Véto | BCPST | Russe | [md](2022/agro-veto/agro-veto_bcpst_russe_2022/brut.md) | [md](2022/agro-veto/agro-veto_bcpst_russe_2022/guide.md) |
+| 2019 | Agro-Véto | BCPST | SVT | [md](2019/agro-veto/agro-veto_bcpst_svt_2019/brut.md) | [md](2019/agro-veto/agro-veto_bcpst_svt_2019/guide.md) |
 | 2020 | Agro-Véto | BCPST | SVT | [md](2020/agro-veto/agro-veto_bcpst_svt_2020/brut.md) | [md](2020/agro-veto/agro-veto_bcpst_svt_2020/guide.md) |
 | 2021 | Agro-Véto | BCPST | SVT | [md](2021/agro-veto/agro-veto_bcpst_svt_2021/brut.md) | [md](2021/agro-veto/agro-veto_bcpst_svt_2021/guide.md) |
 | 2022 | Agro-Véto | BCPST | SVT | [md](2022/agro-veto/agro-veto_bcpst_svt_2022/brut.md) | [md](2022/agro-veto/agro-veto_bcpst_svt_2022/guide.md) |
@@ -265,6 +272,7 @@
 | 2022 | Agro-Véto | Licence | Biologie | [md](2022/agro-veto/agro-veto_licence_biologie_2022/brut.md) | [md](2022/agro-veto/agro-veto_licence_biologie_2022/guide.md) |
 | 2023 | Agro-Véto | Licence | Biologie | [md](2023/agro-veto/agro-veto_licence_biologie_2023/brut.md) | [md](2023/agro-veto/agro-veto_licence_biologie_2023/guide.md) |
 | 2024 | Agro-Véto | Licence | Biologie | [md](2024/agro-veto/agro-veto_licence_biologie_2024/brut.md) | [md](2024/agro-veto/agro-veto_licence_biologie_2024/guide.md) |
+| 2018 | Agro-Véto | Licence | Chimie | [md](2018/agro-veto/agro-veto_licence_chimie_2018/brut.md) | [md](2018/agro-veto/agro-veto_licence_chimie_2018/guide.md) |
 | 2019 | Agro-Véto | Licence | Chimie | [md](2019/agro-veto/agro-veto_licence_chimie_2019/brut.md) | [md](2019/agro-veto/agro-veto_licence_chimie_2019/guide.md) |
 | 2020 | Agro-Véto | Licence | Chimie | [md](2020/agro-veto/agro-veto_licence_chimie_2020/brut.md) | [md](2020/agro-veto/agro-veto_licence_chimie_2020/guide.md) |
 | 2021 | Agro-Véto | Licence | Chimie | [md](2021/agro-veto/agro-veto_licence_chimie_2021/brut.md) | [md](2021/agro-veto/agro-veto_licence_chimie_2021/guide.md) |

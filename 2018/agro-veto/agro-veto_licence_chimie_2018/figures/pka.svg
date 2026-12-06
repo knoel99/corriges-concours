@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="720" height="135" viewBox="0 0 720 135"><title>Domaines acido-basiques de l’ascorbate</title><rect width="720" height="135" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<path d="M22 65 H675" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M227 54 v23 M565 54 v23" stroke="#325555" stroke-width="2"/>
+<text x="119" y="50" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">H₂A</text>
+<text x="392" y="50" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">HA⁻</text>
+<text x="623" y="50" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">A²⁻</text>
+<text x="227" y="95" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">4,2</text>
+<text x="565" y="95" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">11,8</text>
+<text x="691" y="61" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">pH</text>
+</svg>

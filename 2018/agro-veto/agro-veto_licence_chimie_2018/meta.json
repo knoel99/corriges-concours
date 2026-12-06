@@ -1,0 +1,110 @@
+{
+  "slug": "agro-veto_licence_chimie_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Chimie",
+    "annee": 2018
+  },
+  "questions": 59,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/etalonnage.svg",
+      "question": "36",
+      "legende": "Droite ajustée visuellement aux six mesures du sujet."
+    },
+    {
+      "fichier": "figures/pka.svg",
+      "question": "43",
+      "legende": "Frontières des domaines de prédominance."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet2018_pour_publication_0.pdf",
+    "sujet_sha256": "778ca6667c5e51b7c3599af3b2de5834e7b58829cafc55e44192fb59e6e33d90",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_concours_b-chimie_0.pdf",
+    "rapport_sha256": "8d5c83457bb084cdd27740ee01c0938f298b4daa88e1183b08faf008f6ce10b1"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "57 éléments entièrement traités sur 59. Questions non traitées : 6, 8."
+    }
+  ],
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "7",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [
+      "6",
+      "8"
+    ],
+    "perimetre": "57 éléments entièrement traités sur 59. Questions non traitées : 6, 8."
+  }
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="660" height="320" viewBox="0 0 660 320"><title>Absorbance selon la concentration de DPPH</title><rect width="660" height="320" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<path d="M65 260 H620" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M65 260 V24" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<text x="100" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#182a3a">Absorbance</text>
+<text x="400" y="304" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">Concentration (µmol/mL)</text>
+<path d="M65 260 L563 51" stroke="#316c65" stroke-width="2" fill="none"/>
+<circle cx="106.5" cy="236.0" r="5" fill="#ae5e38"/>
+<circle cx="148.0" cy="227.0" r="5" fill="#ae5e38"/>
+<circle cx="189.5" cy="212.0" r="5" fill="#ae5e38"/>
+<circle cx="272.5" cy="170.0" r="5" fill="#ae5e38"/>
+<circle cx="480.0" cy="92.0" r="5" fill="#ae5e38"/>
+<circle cx="563.0" cy="53.0" r="5" fill="#ae5e38"/>
+<text x="65.0" y="280" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#182a3a">0</text>
+<text x="231.0" y="280" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#182a3a">20</text>
+<text x="397.0" y="280" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#182a3a">40</text>
+<text x="563.0" y="280" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#182a3a">60</text>
+<text x="40" y="205.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#182a3a">0,2</text>
+<text x="40" y="145.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#182a3a">0,4</text>
+<text x="40" y="85.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#182a3a">0,6</text>
+</svg>
