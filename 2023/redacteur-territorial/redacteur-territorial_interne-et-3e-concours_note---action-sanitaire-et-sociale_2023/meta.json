@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---action-sanitaire-et-sociale_2023",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Action sanitaire et sociale",
+    "annee": 2023
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2239,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (brut) et du corrigé guidé à partir du sujet officiel et de son dossier de 9 documents (24 pages ; la 25e page du PDF est blanche), schémas des documents 3 et 8 lus sur rendu image, avec la note de cadrage et les rapports du jury cdg69 et cdg63 de la session 2023 ; aucune pièce n'est restée illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Vérification de chaque chiffre, date, nom et règle du brut et du guidé contre les neuf documents du dossier (schémas d'Annecy et de Chambéry, pages 7 à 9 et 20 à 22, relus sur image ; page 25 blanche) et contre les rapports du jury cdg69 et cdg63 2023 (citations exactes). Corrections : calendrier de l'analyse des besoins sociaux ramené au texte reproduit, sans présumer que la démarche d'Admiville relève des analyses complémentaires ; résultats de Nanterre (aide alimentaire, médiation numérique), coûts d'un chargé de mission et d'un cabinet, échelles de comparaison de Chambéry, réorganisation du CCAS d'Annecy et dates du recueil annécien rendus fidèles au dossier ; tableau du plan et temps de préparation mis en cohérence."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/2023_c_red_int_note_ass_bat.pdf",
+    "sujet_sha256": "9aa890c81bbe58be960eea8d49a3312826d56e3dfc779d98819ba0a018326d24",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/rapport_jury_redacteur_2023.pdf",
+    "references": []
+  }
+}
