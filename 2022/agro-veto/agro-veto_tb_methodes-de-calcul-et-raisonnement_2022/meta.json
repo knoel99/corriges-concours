@@ -1,0 +1,31 @@
+{
+  "slug": "agro-veto_tb_methodes-de-calcul-et-raisonnement_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Méthodes de calcul et raisonnement",
+    "annee": 2022
+  },
+  "questions": 53,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction des deux éditions sur le sujet TB 2022 ; contrôle de la numérotation et lecture du rapport de jury correspondant."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/tb-mcr_sp_2022_03.pdf",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_concours_tb_methodes_de_calcul_ecrit_2022.pdf",
+    "sujet_sha256": "256fc7e2a0e7ecee56ddee30ae9ae1f9c9947017c178c76accfb6ded36b1f03d",
+    "rapport_sha256": "e3099cc54e7dac3e7a96dd8f87c0cb7e85a8eca40ae6ce81b2686a3d67ac0360"
+  }
+}
