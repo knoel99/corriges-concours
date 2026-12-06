@@ -1,0 +1,51 @@
+{
+  "slug": "agro-veto_tb_svt_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "SVT",
+    "annee": 2019
+  },
+  "questions": 24,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/q13-poil.svg",
+      "question": "13",
+      "legende": "Absorption par le poil racinaire."
+    },
+    {
+      "fichier": "figures/q17-delta.svg",
+      "question": "17",
+      "legende": "Productivité projetée dans le delta."
+    },
+    {
+      "fichier": "figures/q20-racines.svg",
+      "question": "20",
+      "legende": "État hydrique avec et sans mycorhize."
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Édition partielle couvrant les questions 1 à 22 sur 24, avec la légende minéralogique, le croquis de productivité en 2100 et les schémas de physiologie racinaire. Les questions 23 et 24 ne sont pas traitées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-svt-cpge-tb-2019.pdf",
+    "sujet_sha256": "af8ffca02fbf4750455655855d65e97f4c994f21e9554f6bb202de91cb706f20",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-svt-cpge-tb-2019.pdf",
+    "rapport_sha256": "d3f7443ef02fa8f45fae963fd6e4de0b3e424d835c2c9339af4c86351f37783b"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "Édition partielle couvrant les questions 1 à 22 sur 24, avec la légende minéralogique, le croquis de productivité en 2100 et les schémas de physiologie racinaire. Les questions 23 et 24 ne sont pas traitées."
+  }
+}
