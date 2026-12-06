@@ -1,0 +1,31 @@
+{
+  "slug": "agro-veto_tb_methodes-de-calcul-et-raisonnement_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Méthodes de calcul et raisonnement",
+    "annee": 2016
+  },
+  "questions": 52,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les trois exercices et toutes leurs sous-questions sont traités, avec les racines matricielles réelles, les deux études d’extrema et les lois avec ou sans remise."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_methodes_de_calcul_et_raisonnement_tb_2016.pdf",
+    "sujet_sha256": "dcf255d4cf31688bab5c252ee99b7d9de9b27739d896735f9ec6caed9c1ac97c",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_rapport_atb_2016_epreuve_ecrite_math.pdf",
+    "rapport_sha256": "0b0b8e201fe2f4ff6dba917b584d68142e3f6bcc7019e8d8f0556e5b7c55db53"
+  }
+}
