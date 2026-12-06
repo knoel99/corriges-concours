@@ -1,0 +1,110 @@
+{
+  "slug": "agro-veto_bcpst_svt_2021",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Sciences de la vie et de la Terre",
+    "annee": 2021
+  },
+  "intitule": "Flux d’azote et dynamique de la lithosphère océanique",
+  "questions": 39,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-a-bcpst-svt-docs-biologie-session-2021_0.pdf",
+    "sujet_sha256": "5379f268b72ad6ab253c58caa41987ad127ce3faf2a6b1e8e79a9b992bfa9b4d",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-epreuve-ecrite-svt-support-de-documents-session-2021_0.pdf",
+    "rapport_sha256": "a60751d17a0c08158fca787daf6c6298346c792eba3cb1c85e41ec43ba259ffe",
+    "annexe1": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-a-bcpst-svt-docs-geologie-session-2021_0.pdf",
+    "annexe1_sha256": "e86a66d00db9ca48b2a654e9e94df1654d081a8bb97465aab86707ded82755ff",
+    "annexe2": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-a-bcpst-svt-docs-biologie-annexe-session-2021_0.pdf",
+    "annexe2_sha256": "2403a54ce32c516d29cadd3e0d139a32c4a5da20c9781f56b45a965b19d419a6",
+    "annexe3": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-a-bcpst-svt-docs-geologie-annexe-session-2021_0.pdf",
+    "annexe3_sha256": "912df19375e68e828a1d593d232d33d3a03f8f0dc863929e2275f542b322262b"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "B1",
+      "B2.1",
+      "B2.2",
+      "B4",
+      "B5.1",
+      "B5.2",
+      "B6",
+      "B7.1",
+      "B7.2",
+      "B7.3",
+      "B8",
+      "B11",
+      "B12.1",
+      "B12.2",
+      "B12.3",
+      "B13.1",
+      "B13.2",
+      "B14.1",
+      "B14.2",
+      "B15",
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "G7",
+      "G8",
+      "G9",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16"
+    ],
+    "questions_non_traitees": [
+      "B3",
+      "B9"
+    ],
+    "precision": "Sur les 39 questions et sous-questions, 36 sont traitées, B10 est partielle et B3 et B9 sont hors couverture. Les figures reconstituent les résultats sur des tracés originaux.",
+    "questions_partiellement_traitees": [
+      "B10"
+    ]
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions sur le sujet et le rapport du jury, lectures des documents et vérification des calculs."
+    }
+  ],
+  "figures": [
+    {
+      "fichier": "figures/azote.svg",
+      "question": "B15",
+      "legende": "Trois sources d’azote pour les végétaux."
+    },
+    {
+      "fichier": "figures/ternaire.svg",
+      "question": "G3",
+      "legende": "Évolution des compositions lors de la fusion."
+    },
+    {
+      "fichier": "figures/trajets.svg",
+      "question": "G8",
+      "legende": "Trajets pression–température simplifiés."
+    },
+    {
+      "fichier": "figures/coupe.svg",
+      "question": "G16",
+      "legende": "Coupe Réunion–Sonde."
+    }
+  ]
+}
