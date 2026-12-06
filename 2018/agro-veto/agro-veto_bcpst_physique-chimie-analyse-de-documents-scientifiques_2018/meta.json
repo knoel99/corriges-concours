@@ -1,0 +1,46 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, analyse de documents scientifiques",
+    "annee": 2018
+  },
+  "questions": 31,
+  "figures": [
+    {
+      "fichier": "figures/forces-palet.svg",
+      "question": "1.2 a",
+      "legende": "Forces appliquées au palet en translation."
+    },
+    {
+      "fichier": "figures/vitesses-palet.svg",
+      "question": "1.2 b et d",
+      "legende": "Évolution de la vitesse dans les deux modèles de frottement."
+    }
+  ],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Les 31 questions et sous-questions des parties 1 à 3 sont traitées, avec les schémas de mécanique, les lectures graphiques et la comparaison des deux mécanismes de fusion."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/physiqueads2018_pour_publication_def.pdf",
+    "sujet_sha256": "ad5139a4c426b0c41b7b28ba57858ace377ca6f8c8dc5bed56f462c95c58a50e",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pc_ads_2018.pdf",
+    "rapport_jury_sha256": "9a6e0f308716180d6ddeaecb20abff892b2eef53dca7b8701794f6ac285500fb"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les 31 questions et sous-questions des parties 1 à 3 sont traitées, avec les schémas de mécanique, les lectures graphiques et la comparaison des deux mécanismes de fusion."
+    }
+  ]
+}
