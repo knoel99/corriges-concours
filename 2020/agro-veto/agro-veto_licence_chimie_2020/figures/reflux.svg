@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="745" height="365" viewBox="0 0 745 365"><title>Montage à reflux : réfrigérant à eau vertical et ballon chauffé</title><rect width="745" height="365" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<path d="M288 27 V230 Q240 253 250 286 Q257 321 299 321 Q341 321 348 286 Q358 253 310 230 V27" stroke="#315164" fill="none" stroke-width="3"/>
+<path d="M283 50 H275 V56 L240 45 V57 L275 68 V189 Q275 202 286 202 H312 Q323 202 323 189 V181 L354 192 V180 L323 168 V62 Q323 50 315 50" fill="#dbeef6" stroke="#417387" stroke-width="2"/>
+<polyline points="288,48 288,228" fill="none" stroke="#1c374a" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="310,48 310,228" fill="none" stroke="#1c374a" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M252 279 Q299 267 346 279 Q344 313 300 317 Q260 317 252 279" fill="#bfdcd8"/>
+<path d="M230 287 Q240 340 297 340 Q355 340 368 287" fill="none" stroke="#6b5753" stroke-width="14"/>
+<text x="477" y="33" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Ouvert à l’atmosphère</text>
+<path d="M390 32 H317" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<text x="113" y="44" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#182a3a">Sortie d’eau</text>
+<path d="M247 49 L177 26" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<text x="504" y="177" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#182a3a">Entrée d’eau froide</text>
+<path d="M410 175 L358 184" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<text x="504" y="92" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Réfrigérant vertical</text>
+<path d="M418 91 H329" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<text x="543" y="266" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Ballon, mélange et barreau</text>
+<path d="M424 265 H354" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<text x="131" y="315" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Chauffe-ballon</text>
+<path d="M189 311 H238" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<polyline points="286,303 314,303" fill="none" stroke="#1c374a" stroke-width="5" stroke-linejoin="round"/>
+</svg>

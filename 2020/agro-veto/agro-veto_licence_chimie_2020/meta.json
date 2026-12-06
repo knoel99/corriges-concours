@@ -1,0 +1,91 @@
+{
+  "slug": "agro-veto_licence_chimie_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Chimie",
+    "annee": 2020
+  },
+  "questions": 42,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/reflux.svg",
+      "question": "B20",
+      "legende": "Montage à reflux."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/b-c20-sujet_principal-chimie-scav_0.pdf",
+    "sujet_sha256": "689d4f877dbfd14b80fc517c123e5ef74fc75020af2853652790a4cadc898c86",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_conc_b_2020_chimie_0.pdf",
+    "rapport_sha256": "6d2d841ff7740cf48a02fdf70982dd7a75634e78453a4a57362556696e39f22b",
+    "annexe": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/b-c20-annexe-scav_0.pdf",
+    "annexe_sha256": "42e62c093ab40173e3771a76ad0339cb16d9c592fed1b2ec917c610371ac818d"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "30 éléments entièrement traités sur 42. Réponses partielles : B19. Questions non traitées : B5, B6, B7, B8, B10, B11, B13, B14, B15, B16, B17."
+    }
+  ],
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8",
+      "A9",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "A15",
+      "A16",
+      "A17",
+      "A18",
+      "A19",
+      "A20",
+      "A21",
+      "A22",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B9",
+      "B12",
+      "B18",
+      "B20"
+    ],
+    "questions_partiellement_traitees": [
+      "B19"
+    ],
+    "questions_non_traitees": [
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B10",
+      "B11",
+      "B13",
+      "B14",
+      "B15",
+      "B16",
+      "B17"
+    ],
+    "perimetre": "30 éléments entièrement traités sur 42. Réponses partielles : B19. Questions non traitées : B5, B6, B7, B8, B10, B11, B13, B14, B15, B16, B17."
+  }
+}
