@@ -1,0 +1,50 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_svt_2024",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "SVT",
+    "annee": 2024
+  },
+  "questions": 24,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/q11-redistribution-eau.svg",
+      "question": "Q11",
+      "legende": "Redistribution nocturne de l’eau par le nger et prélèvement diurne par le mil."
+    },
+    {
+      "fichier": "figures/q20-chaos-granitique.svg",
+      "question": "Q20",
+      "legende": "Position du granite sain (1), des diaclases (4) et de l’arène (3) au cours de la formation du chaos."
+    }
+  ],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction des 24 réponses et des indications, lecture du sujet et des cinq annexes, confrontation au rapport et réalisation des schémas des questions 11 et 20."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/tb_0124_sp.pdf",
+    "sujet_sha256": "c54cdb1892640088358ea32f520a56e47d576047b93bcb1c3b70e9e05a443d12",
+    "annexe": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/tb_0124_sp_a3.pdf",
+    "annexe_sha256": "37e659652e320e3c8eb991fad90befc86a3b7a58e28498b94121217324d43a4e",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_jury_ecritsvt_tb2024_relu_le_1_.pdf",
+    "rapport_sha256": "8215a62ac90ca493f5bf29baadc58e9595ce6f1bf9be97bcedafa964e7cb7a08"
+  },
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "24 questions numérotées, sous-questions, cinq annexes et deux schémas demandés."
+  }
+}
