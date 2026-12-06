@@ -1,0 +1,66 @@
+{
+  "slug": "agro-veto_tb_physique-chimie_2015",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Physique-chimie",
+    "annee": 2015
+  },
+  "questions": 50,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/q1.svg",
+      "question": "1",
+      "legende": "Six isomères de position."
+    },
+    {
+      "fichier": "figures/q8.svg",
+      "question": "8",
+      "legende": "Chaises et positions axiales ou équatoriales."
+    },
+    {
+      "fichier": "figures/q15.svg",
+      "question": "15",
+      "legende": "Carbone asymétrique en configuration S."
+    },
+    {
+      "fichier": "figures/q32.svg",
+      "question": "32",
+      "legende": "Barres et droites de pentes extrêmes."
+    },
+    {
+      "fichier": "figures/q33.svg",
+      "question": "33",
+      "legende": "Isothermes schématiques du modèle."
+    },
+    {
+      "fichier": "figures/q35.svg",
+      "question": "35",
+      "legende": "Domaines de stabilité du dioxyde de carbone."
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Couverture partielle · 45 questions sur 50, soit les questions 1 à 17, 20, 22, 23, 25 à 40 et 42 à 50. Les questions 18, 19, 21, 24 et 41 sont hors de cette édition."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_sujet_ecrit_physique_chimie_2015_a_tb.pdf",
+    "sujet_sha256": "4cec1a732a1cc74d2d6ef7cf6288e9bece56e6a7c7f325fc88d8e9532a19bba9",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_rapport_epreuve_ecrite_physique-chime_a_tb_2015.pdf",
+    "rapport_sha256": "97485ba8b7f1612a47f637a481871119f10112d313c8ff136bdbf5abbe4ac7b6"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "Couverture partielle · 45 questions sur 50, soit les questions 1 à 17, 20, 22, 23, 25 à 40 et 42 à 50. Les questions 18, 19, 21, 24 et 41 sont hors de cette édition."
+  }
+}
