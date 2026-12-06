@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_bcpst_maths_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Maths",
+    "annee": 2019
+  },
+  "figures": [],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Toutes les questions du sujet sont traitées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/agrop2019-v2_bat.pdf",
+    "sujet_sha256": "e9f6dc1fcc1cb0377290f9000f13eda4f205ef3a95616323997323f9e3d6e2dc",
+    "references": [],
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/methodes_de_calcul_et_raisonnement_pub.pdf",
+    "rapport_sha256": "c885321b1ea2c31142b9ff648d2c8d556a03105c2db9e500e5f306b1add04c95"
+  },
+  "questions": 27
+}
