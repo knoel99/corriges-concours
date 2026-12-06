@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_portugais_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Portugais",
+    "annee": 2019
+  },
+  "questions": 3,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale, réponse de compréhension, essai original et indications. Sujet et rapport du jury consultés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois. Sujet et rapport du jury consultés."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/bcpst2019_portugais_principal_bat.pdf",
+    "sujet_sha256": "dbc74b8ea53b6c8742a0983136e51c1d1396d80e9453413698af2e10ea9fe201",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/langue_vivante_facultative-portugais_pub.pdf",
+    "rapport_jury_sha256": "4043913852a34f4b8ceac4f96b2295d6058e452051d2455ccb640a15a9130fa2"
+  }
+}
