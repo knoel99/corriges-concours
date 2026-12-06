@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_composition-de-francais_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Composition de français",
+    "annee": 2020
+  },
+  "questions": 1,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Dissertation rédigée sur la citation de Simone Goyard-Fabre, avec des exemples précis tirés des quatre ouvrages et un accompagnement méthodologique."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-epreuve-ecrite-de-composition-de-francais-session-2020.pdf",
+    "sujet_sha256": "8dc1e5106a414445f013793987ddbd1cdbeba01166891a9fcb185f6c01a23825",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-epreuve-composition-de-francais-session-2020.pdf",
+    "rapport_jury_sha256": "c5c3fcd73acdb1696edeac122f02db778de7e39115f8397d1c13ee1adb74d609"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Dissertation rédigée sur la citation de Simone Goyard-Fabre, avec des exemples précis tirés des quatre ouvrages et un accompagnement méthodologique."
+    }
+  ]
+}
