@@ -1,0 +1,38 @@
+{
+  "slug": "agro-veto_bcpst_maths_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Maths",
+    "annee": 2020
+  },
+  "figures": [
+    {
+      "fichier": "figures/cotangente.svg",
+      "question": "16b",
+      "legende": "Graphe de la cotangente sur quatre intervalles consécutifs."
+    }
+  ],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Toutes les questions du sujet sont traitées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a_bcpst-0420-sujet_principal-methode_de_calcul_et_raisonnement-scav.pdf",
+    "sujet_sha256": "8da4a4db7e31a63dd42d8342720bb1b8641cece5b0eaffeffac0a1d3ee502c22",
+    "references": [],
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/methodes_de_calcul_et_raisonnement-session_2020.pdf",
+    "rapport_sha256": "2a958f63e9e62c08e725c89e19ff9cd16e87583d6eb46b656cce5b96be5123a5"
+  },
+  "questions": 26
+}
