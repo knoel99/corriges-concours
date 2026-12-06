@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="245" viewBox="0 0 590 245"><title>Chaise du pentaacétate de bêta-D-glucose</title><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#25587b"/></marker></defs>
+<line x1="414.346" y1="124.315" x2="380.443" y2="119.054" stroke="#284655" stroke-width="3"/>
+<line x1="380.443" y1="119.054" x2="261.097" y2="168.087" stroke="#284655" stroke-width="3"/>
+<line x1="261.097" y1="168.087" x2="175.654" y2="101.685" stroke="#284655" stroke-width="3"/>
+<line x1="175.654" y1="101.685" x2="209.557" y2="106.946" stroke="#284655" stroke-width="2"/>
+<line x1="209.557" y1="106.946" x2="328.903" y2="57.9133" stroke="#284655" stroke-width="2"/>
+<line x1="328.903" y1="57.9133" x2="414.346" y2="124.315" stroke="#284655" stroke-width="2"/>
+<line x1="414.346" y1="124.315" x2="454.924" y2="105.23" stroke="#25587b" stroke-width="2"/>
+<text x="478.92414160480973" y="116.22970112703267" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="15">OAc</text>
+<text x="405.3463743319476" y="117.31488143808409" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="10">1</text>
+<line x1="380.443" y1="119.054" x2="409.494" y2="144.044" stroke="#25587b" stroke-width="2"/>
+<text x="433.4935926190519" y="155.04403979466898" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="15">OAc</text>
+<text x="371.44297956645664" y="132.05358193632014" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="10">2</text>
+<line x1="261.097" y1="168.087" x2="249.569" y2="163.884" stroke="#25587b" stroke-width="2"/>
+<text x="225.56945101424222" y="174.8839386676363" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="15">OAc</text>
+<text x="270.0966052345091" y="161.08670049823604" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="10">3</text>
+<line x1="175.654" y1="101.685" x2="135.076" y2="120.77" stroke="#25587b" stroke-width="2"/>
+<text x="111.07585839519027" y="131.77029887296732" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="15">OAc</text>
+<text x="184.65362566805243" y="114.68511856191591" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="10">4</text>
+<line x1="209.557" y1="106.946" x2="180.506" y2="81.956" stroke="#25587b" stroke-width="2"/>
+<text x="141.50640738094808" y="76.95596020533102" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="15">CH₂OAc</text>
+<text x="218.55702043354336" y="99.94641806367987" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="10">5</text>
+<circle cx="328.90339476549093" cy="57.913299501763966" r="10" fill="white"/>
+<text x="328.90339476549093" y="62.913299501763966" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="18">O</text>
+<text x="295" y="204" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="14">C1, C3 et C5 : substituant vers le haut</text>
+<text x="295" y="225" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="14">C2 et C4 : substituant vers le bas</text>
+</svg>

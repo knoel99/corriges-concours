@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="236" viewBox="0 0 720 236"><title>Conductivité en fonction de l’avancement et activité en fonction du temps</title><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#25587b"/></marker></defs>
+<text x="169" y="25" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="16">Conductivité</text>
+<text x="525" y="25" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="16">Activité du cuivre-64</text>
+<line x1="57" y1="174" x2="301" y2="174" stroke="#25587b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="57" y1="174" x2="57" y2="45" stroke="#25587b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="408" y1="174" x2="652" y2="174" stroke="#25587b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="408" y1="174" x2="408" y2="45" stroke="#25587b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="57" y1="65" x2="278" y2="132" stroke="#934b3f" stroke-width="3"/>
+<text x="40" y="67" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="15">σ₀</text>
+<text x="273" y="197" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="14">ξ final</text>
+<text x="164" y="221" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="14">Avancement ξ</text>
+<path d="M 408.00 60.00 L 413.70 66.40 L 419.40 72.44 L 425.10 78.14 L 430.80 83.52 L 436.50 88.60 L 442.20 93.39 L 447.90 97.91 L 453.60 102.18 L 459.30 106.22 L 465.00 110.02 L 470.70 113.61 L 476.40 117.00 L 482.10 120.20 L 487.80 123.22 L 493.50 126.07 L 499.20 128.76 L 504.90 131.30 L 510.60 133.69 L 516.30 135.96 L 522.00 138.09 L 527.70 140.11 L 533.40 142.01 L 539.10 143.81 L 544.80 145.50 L 550.50 147.10 L 556.20 148.61 L 561.90 150.03 L 567.60 151.38 L 573.30 152.65 L 579.00 153.85 L 584.70 154.98 L 590.40 156.05 L 596.10 157.05 L 601.80 158.00 L 607.50 158.90 L 613.20 159.75 L 618.90 160.55 L 624.60 161.30 L 630.30 162.02 L 636.00 162.69" stroke="#934b3f" stroke-width="2.5" fill="none"/>
+<circle cx="408.0" cy="60.0" r="3" fill="#934b3f"/>
+<text x="408.0" y="192" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="13">0</text>
+<circle cx="476.4" cy="117.0" r="3" fill="#934b3f"/>
+<text x="476.4" y="192" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="13">12</text>
+<circle cx="544.8" cy="145.5" r="3" fill="#934b3f"/>
+<text x="544.8" y="192" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="13">24</text>
+<circle cx="613.2" cy="159.75" r="3" fill="#934b3f"/>
+<text x="613.2" y="192" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="13">36</text>
+<text x="386" y="59" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="13">37</text>
+<text x="384" y="175" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="13">0</text>
+<text x="446" y="43" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="13">A (GBq)</text>
+<text x="525" y="221" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="14">Temps (h)</text>
+</svg>

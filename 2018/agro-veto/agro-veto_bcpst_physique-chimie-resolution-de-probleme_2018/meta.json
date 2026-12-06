@@ -1,0 +1,121 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_physique-chimie-resolution-de-probleme_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, résolution de problème",
+    "annee": 2018
+  },
+  "questions": 40,
+  "figures": [
+    {
+      "fichier": "figures/centre-cip.svg",
+      "question": "A1",
+      "legende": "Ordre des trois substituants, H en arrière."
+    },
+    {
+      "fichier": "figures/lectures-graphiques.svg",
+      "question": "B8 et C4",
+      "legende": "Conductivité et activité radioactive dans les modèles du sujet."
+    },
+    {
+      "fichier": "figures/chaise.svg",
+      "question": "D3",
+      "legende": "Chaise et orientations des substituants du pentaacétate."
+    },
+    {
+      "fichier": "figures/bromhydrines.svg",
+      "question": "D7",
+      "legende": "Régiochimie et configurations des deux produits anti directs issus des deux faces du glucal protégé."
+    }
+  ],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "Sur 40 questions, 38 sont entièrement traitées et deux sont partielles (B12 et C5). Calculs de cinétique, de décroissance et de thermodynamique refaits à partir des données du sujet.",
+    "questions_entierement_traitees": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B9",
+      "B10",
+      "B11",
+      "B13",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6",
+      "D7",
+      "D8",
+      "D9",
+      "D10",
+      "D11"
+    ],
+    "questions_partiellement_traitees": [
+      "B12",
+      "C5"
+    ],
+    "questions_non_traitees": []
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rdp2018-physchim-sansinfo_0.pdf",
+    "sujet_sha256": "073ce8e348a10c618a3faf49194ee5e37d09231fc14edfd501768647f8f8e324",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pc_rdp_2018_0.pdf",
+    "rapport_jury_sha256": "736c0504f66cb19ef20f93c3c30a2eac1d864cc20a0cc4ad161327e357ea2ce4"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Sur 40 questions, 37 sont entièrement traitées et trois sont partielles (B12, C5 et D7). Calculs de cinétique, de décroissance et de thermodynamique refaits à partir des données du sujet."
+    },
+    {
+      "phase": "retouches",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture des orientations du sucre, de la figure 3 et du décompte des réponses. Le groupe partant est le bromure lors des deux substitutions. Précisions pédagogiques sur les calculs et les spectres."
+    },
+    {
+      "phase": "retouches",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Contrôle indépendant des questions A1–A4, B2, B10, B13, C10, D3, D9 et D11. Complément de D7 par les structures non radioactives, le bilan des charges et les attributions relatives et absolues."
+    }
+  ]
+}
