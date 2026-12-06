@@ -1,0 +1,37 @@
+{
+  "slug": "agro-veto_licence_biologie_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Biologie",
+    "annee": 2022
+  },
+  "questions": 15,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/bilan.svg",
+      "question": "14",
+      "legende": "Comparaison des voies menant à la prolifération anormale et à son blocage expérimental."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/b_biologie_2022-2.pdf",
+    "sujet_sha256": "686b8dbe029e40afeb3cef7db43af4dea4042ba83ae5dda5f225a3918f370a1c",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_concours_benv_biologie_2022_relu_le.pdf",
+    "rapport_sha256": "35ac151705d4480fc1950c9200d0c72e4b38db03ed8a678bedec78efbda1c24f"
+  },
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction de tous les éléments du sujet officiel de biologie Licence 2022."
+    }
+  ]
+}
