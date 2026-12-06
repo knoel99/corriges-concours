@@ -1,0 +1,34 @@
+{
+  "slug": "agro-veto_apprentissage_anglais_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Anglais",
+    "annee": 2022
+  },
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Huit réponses documentées par l’entretien original de Science Weekly (The Guardian, 2 novembre 2021), puis expression écrite de 162 mots. Repères de l’épisode intégral distingués de ceux de l’extrait du concours."
+    }
+  ],
+  "questions": 9,
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/app_anglais_sp_2022.pdf",
+    "sujet_sha256": "0232f0e1d99edeb039d5bcbbfc09b9d0825fd688f4af86ec48036ee7c7975504",
+    "enregistrement": "https://audio.guim.co.uk/2021/11/02-41179-gnl.sci.20211102.ms.cop_world_leaders.mp3",
+    "enregistrement_sha256": "abc1570ad577596969373c98d5841441770f6110b24d3701d7497a0e025a1b0b",
+    "references": [
+      "https://www.theguardian.com/science/audio/2021/nov/02/cop26-the-world-leaders-arrive-podcast"
+    ]
+  }
+}
