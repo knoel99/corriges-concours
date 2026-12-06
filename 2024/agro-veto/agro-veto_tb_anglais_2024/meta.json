@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_anglais_2024",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Anglais",
+    "annee": 2024
+  },
+  "questions": 3,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/tb_anglais_s2_2024-2.pdf",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_anglais_tb-2024_relu_le.pdf",
+    "sujet_sha256": "a3cf8566231d1a6588ed46c20e5b5f88636f90d1f222b27aa9f4106d57891a0e",
+    "rapport_jury_sha256": "7df0eadd7a65ee235f92b34087e69d6b7934b960e723a3ba022a0bdd1bcff50e"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Compte rendu comparatif en anglais et deux sujets d’expression au choix. Lecture du sujet et du rapport de jury 2024."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Compte rendu comparatif en anglais et deux sujets d’expression au choix."
+  }
+}
