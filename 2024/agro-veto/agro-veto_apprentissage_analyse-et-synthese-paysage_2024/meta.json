@@ -1,0 +1,42 @@
+{
+  "slug": "agro-veto_apprentissage_analyse-et-synthese-paysage_2024",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Analyse et synthèse, paysage",
+    "annee": 2024
+  },
+  "questions": 2,
+  "redaction": "IA (grok-4.7), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Même fiche Cohen que le code 0124 EN, sous le code 0124 PY. Synthèse et développement sur l'écart entre structure visible et corridor."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Pas de date inventée pour la fiche. Surrell, Montes Publicos et beni inculti restent les graphies du texte. Le pin sylvestre et le bilan sédimentaire des reboisements ne sont pas généralisés au-delà de la fiche."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_paysages_2024-3-2.pdf",
+    "sujet_sha256": "52798158605056a1664fd6fabfbdf0fd8b8ee0d616de4fa66dc416bc2a8f9719",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_analyse_et_synthese-btsa_but_app.pdf",
+    "rapport_sha256": "28f9996ae4160eb4a7977f6ebf2ac2fbdee94dc804ab020c7b9427290a00546c"
+  }
+}
