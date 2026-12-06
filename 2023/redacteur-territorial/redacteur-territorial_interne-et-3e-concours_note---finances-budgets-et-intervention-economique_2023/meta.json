@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---finances-budgets-et-intervention-economique_2023",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Finances, budgets et intervention économique",
+    "annee": 2023
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2294,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (brut) et du corrigé guidé à partir du sujet officiel et de son dossier de 9 documents (25 pages), la page 9, reproduite en image, et les graphiques du rapport sénatorial lus sur rendu image, avec la note de cadrage et les rapports du jury cdg69 et cdg63 de la session 2023 ; aucune pièce n'est restée illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture du brut et du guidé contre le dossier, dont les pages lues sur rendu image, et contre les rapports du jury cdg69 et cdg63 de 2023. Corrections : éligibilité d'Admiville à l'amortisseur, que le dossier ne permet pas d'établir, retirée ; hausse évitée de 35 % rattachée aux deux mesures qui la produisent ; ARENH présenté comme un plafond plutôt qu'un « volume minimum » ; chiffres datés (60 % de l'inflation, DGF, 388 euros le mégawattheure) et propositions attribuées au rapport sénatorial ; citation du « panier des maires », intitulé du document 3 et marchés de performance énergétique rétablis."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/2023_c_red_note_fi_int-3c.pdf",
+    "sujet_sha256": "cfda46e3fc3a60f300c76d7e8f45da75e73966e9deae4588d0462e6c8e971dc0",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/rapport_jury_redacteur_2023.pdf",
+    "references": []
+  }
+}
