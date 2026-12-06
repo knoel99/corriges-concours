@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="170" viewBox="0 0 650 170"><title>Échographie axiale</title><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#25587b"/></marker></defs>
+<rect x="44" y="52" width="38" height="74" rx="5" fill="#dde7ef" stroke="#43546b" stroke-width="2"/><ellipse cx="451" cy="90" rx="22" ry="13" fill="#ebc1c1" stroke="#8f4844" stroke-width="2"/>
+<text x="65" y="147" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="15">Sonde</text>
+<text x="450" y="147" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="15">Hématie</text>
+<line x1="91" y1="67" x2="415" y2="67" stroke="#25587b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="248" y="53" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="15">Onde incidente</text>
+<line x1="415" y1="108" x2="92" y2="108" stroke="#25587b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="249" y="129" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="15">Écho</text>
+<line x1="480" y1="87" x2="578" y2="87" stroke="#25587b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="530" y="70" text-anchor="middle" fill="#192d3c" font-family="DejaVu Sans, sans-serif" font-size="15">v &gt; 0</text>
+</svg>
