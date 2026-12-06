@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="820" height="470" viewBox="0 0 820 470"><title>Oxydation d’un alcool secondaire par le DMP : origine et destination des doublets</title><rect width="820" height="470" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<text x="412" y="25" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#182a3a">1. Substitution d’un ligand acétate sur l’iode</text>
+<text x="97" y="95" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#182a3a">R₂CH–O–H</text>
+<text x="254" y="95" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#182a3a">I–OAc</text>
+<text x="432" y="95" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#182a3a">⟶</text>
+<text x="618" y="95" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#182a3a">R₂CH–O⁺(H)–I   +   AcO⁻</text>
+<path d="M112 77 Q162 34 235 77" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M247 99 Q256 128 278 101" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<text x="403" y="132" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#182a3a">Un doublet de O attaque I. Le doublet I–OAc revient au ligand sortant.</text>
+<text x="412" y="180" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#182a3a">2. Transfert de proton à l’acétate libre</text>
+<text x="80" y="244" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#182a3a">AcO⁻</text>
+<text x="243" y="244" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#182a3a">H–O⁺(CHR₂)–I</text>
+<text x="432" y="244" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#182a3a">⟶</text>
+<text x="628" y="244" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#182a3a">AcOH   +   R₂CH–O–I</text>
+<path d="M101 227 Q133 190 175 226" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M190 249 Q200 274 212 249" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<text x="405" y="288" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#182a3a">L’oxygène de l’alcool retrouve ses deux doublets et sa neutralité.</text>
+<text x="412" y="329" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#182a3a">3. Élimination et réduction de I(V) en I(III)</text>
+<text x="124" y="381" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#182a3a">AcO–I–O–C(H)R₂</text>
+<text x="310" y="381" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#182a3a">⟶</text>
+<text x="559" y="381" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#182a3a">AcOH   +   iode(III)   +   O=CR₂</text>
+<text x="409" y="419" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#182a3a">Le ligand acétate recueille le proton de C–H. Les électrons de C–H forment C=O.</text>
+<text x="409" y="447" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#182a3a">La liaison O–I de l’alcool se rompt vers l’iode. Les autres ligands sont omis.</text>
+</svg>

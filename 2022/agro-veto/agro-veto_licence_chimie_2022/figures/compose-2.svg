@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="300" height="215" viewBox="0 0 300 215"><title>Composé 2, alcool secondaire</title><rect width="300" height="215" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<polyline points="103,85 132,123 102,165 55,149 55,102 103,85" fill="none" stroke="#1c374a" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="103,85 125,56 132,62" fill="#1c374a"/>
+<polyline points="128,59 121,35 146,12" fill="none" stroke="#1c374a" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="126,35 150,14" fill="none" stroke="#1c374a" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="99.2,82.39999999999999 100.39999999999999,81.2" fill="none" stroke="#1c374a" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="95.39999999999999,79.8 97.8,77.39999999999999" fill="none" stroke="#1c374a" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="91.60000000000001,77.2 95.2,73.60000000000001" fill="none" stroke="#1c374a" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="87.8,74.60000000000001 92.60000000000001,69.8" fill="none" stroke="#1c374a" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="84.0,72.0 90.0,66.0" fill="none" stroke="#1c374a" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="80.2,69.39999999999999 87.39999999999999,62.199999999999996" fill="none" stroke="#1c374a" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="132,123 167,123" fill="none" stroke="#1c374a" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="184" y="129" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">OH</text>
+<text x="225" y="183" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#182a3a">2</text>
+</svg>

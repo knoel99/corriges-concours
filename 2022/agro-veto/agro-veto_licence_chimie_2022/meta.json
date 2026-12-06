@@ -1,0 +1,60 @@
+{
+  "slug": "agro-veto_licence_chimie_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Chimie",
+    "annee": 2022
+  },
+  "questions": 45,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/compose-2.svg",
+      "question": "D2",
+      "legende": "Squelette de 2 et maintien de l’alcool."
+    },
+    {
+      "fichier": "figures/oxydation-dmp.svg",
+      "question": "D3",
+      "legende": "Mouvements électroniques du mécanisme de l’annexe."
+    },
+    {
+      "fichier": "figures/composes-6-7.svg",
+      "question": "D8",
+      "legende": "Structures des produits 6 et 7."
+    },
+    {
+      "fichier": "figures/compose-10.svg",
+      "question": "D10",
+      "legende": "Structure de 10 et position de la nouvelle insaturation."
+    },
+    {
+      "fichier": "figures/reflux.svg",
+      "question": "D13",
+      "legende": "Montage à reflux et circulation de l’eau."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/b_chimie_2022.pdf",
+    "sujet_sha256": "ad97dbf82069d333f9edbf59e67af7060136e82adb2ed23ef3532161dfc93466",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_concours_benv_chimie.pdf",
+    "rapport_sha256": "560912299344f13a8d3c8b1af8c62fb5d255229391b8f6ec4a5f59c7ca38c650",
+    "annexe": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/b2_chimie_annexe_2022.pdf",
+    "annexe_sha256": "d9ebac523dc807ed24e3c3839552227ad628bee62b4c9fe004ee8ff73355fb53",
+    "precision": "Session confirmée par le classement des archives et le rapport de jury 2022 décrivant la cellulose et l’hamigera B. La couverture du sujet porte le code B – C21."
+  },
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction de tous les éléments du sujet officiel de chimie Licence 2022."
+    }
+  ]
+}
