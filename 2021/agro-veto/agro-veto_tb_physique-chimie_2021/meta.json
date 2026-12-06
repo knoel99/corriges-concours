@@ -1,0 +1,35 @@
+{
+  "slug": "agro-veto_tb_physique-chimie_2021",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Physique-chimie",
+    "annee": 2021
+  },
+  "questions": 68,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Édition partielle. 61 questions traitées sur 68 : parties A, B, D et E, et questions C1 à C3 et C9 en chimie structurale."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/atb-0421-sujet-principal-pc-rdp_bat-1%29.pdf",
+    "sujet_sha256": "1f58d6d906b10f9d2b1fad07c407c87acb428fc2e698e51ac74873588c03436d",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/cr_ecrit_physique_chimie_pub_def-1%29.pdf",
+    "rapport_sha256": "540b559e84bcc8a518b0d56192c7e288a0ebc7dc95cffcf37b0d643b3cbede10"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "Édition partielle. 61 questions traitées sur 68 : parties A, B, D et E, et questions C1 à C3 et C9 en chimie structurale."
+  }
+}
