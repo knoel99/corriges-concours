@@ -1,0 +1,47 @@
+{
+  "slug": "agro-veto_bcpst_biologie_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Biologie",
+    "annee": 2017
+  },
+  "intitule": "La communication intercellulaire chez les animaux",
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_biologie_synthese_bcpst_2017.pdf",
+    "sujet_sha256": "c10d93c0bd93918c825553c88ef8cf47279656ed56700253d22e4485b7f5987f",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_bio_synthese_2017-2.pdf",
+    "rapport_sha256": "7d7826e84b661d864dd87302ab7c97b1ab102fa983946e43cb4a5d4e213f8ef3"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Synthèse"
+    ],
+    "precision": "Sujet unique de synthèse traité par une composition comprenant problématique, arguments, schéma et conclusion."
+  },
+  "figures": [
+    {
+      "fichier": "figures/bilan.svg",
+      "question": "Synthèse",
+      "legende": "Du message émis à la réponse d’une cellule cible"
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions à partir du sujet et des attendus du rapport de jury, avec schéma original."
+    }
+  ]
+}
