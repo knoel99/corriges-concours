@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_apprentissage_anglais_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Anglais",
+    "annee": 2017
+  },
+  "figures": [],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Toutes les questions du sujet sont traitées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_sujet_anglais_apprentissage_session_2017.pdf",
+    "sujet_sha256": "0325a58bce763dcd044227e767dafaa38c22f8dd0ef29f9948ac4002af6e882d",
+    "references": [
+      "https://www.wuwm.com/health-science/2016-12-19/privacy-advocates-claim-interactive-doll-spies-on-children"
+    ]
+  },
+  "questions": 9
+}
