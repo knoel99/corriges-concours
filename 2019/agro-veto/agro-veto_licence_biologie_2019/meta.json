@@ -1,0 +1,63 @@
+{
+  "slug": "agro-veto_licence_biologie_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Biologie",
+    "annee": 2019
+  },
+  "questions": 13,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/comparaison.svg",
+      "question": "6",
+      "legende": "Test de l’effet de l’éthylène sur GA1."
+    },
+    {
+      "fichier": "figures/crue.svg",
+      "question": "12",
+      "legende": "Réponse adaptative du riz de mousson."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/concours_b_2019-biologie_pour_mise_en_ligne_scav_0.pdf",
+    "sujet_sha256": "eddc60575dcc90c0b0f7767afd3fd0a42ee639d0e838f3d1548db4e2fcac0b2b",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/b_rapport_biologie_pub_0.pdf",
+    "rapport_sha256": "e171490e1a28f30f9b091244c9b1dca80c30123e36e21c3af55b03d8a6570909"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "13 éléments entièrement traités sur 13."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Synthèse",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "13 éléments entièrement traités sur 13."
+  }
+}
