@@ -1,0 +1,31 @@
+{
+  "slug": "agro-veto_tb_methodes-de-calcul-et-raisonnement_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Méthodes de calcul et raisonnement",
+    "annee": 2018
+  },
+  "questions": 43,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les trois exercices sont traités intégralement, avec leurs sous-questions, le tableau de variations et les probabilités conditionnelles."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/calcul_raisonnement_tb0618_final_bat.pdf",
+    "sujet_sha256": "1c414d48f3152b23680294ea588b7ece56235faf00460dcbe8f1abf1fc3581cd",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_maths-version_definitive_2018.pdf",
+    "rapport_sha256": "2704b0527d09cf040d05a7655c76de78bd0c03b6e7a176a838574e4d8aaab97e"
+  }
+}
