@@ -1,0 +1,34 @@
+{
+  "slug": "agro-veto_apprentissage_anglais_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Anglais",
+    "annee": 2018
+  },
+  "figures": [],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Toutes les questions du sujet sont traitées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_principal-apprentissage_2018.pdf",
+    "sujet_sha256": "1fb6ef952f1645622d84ceee92f4e1d53903b02a01d079e2b476cf5ecfe19fc0",
+    "references": [
+      "https://www.npr.org/transcripts/561041342"
+    ],
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_epreuve_ecrite_anglais_2018.pdf",
+    "rapport_sha256": "b6faff31c3d8dcfc99bd623db0af17cd3c7eef58a5dd94f094b7549010320183"
+  },
+  "questions": 9
+}
