@@ -803,7 +803,7 @@
 | 2024 | CCINP | PC | Informatique | [md](2024/ccinp/ccinp_pc_informatique_2024/brut.md) | [md](2024/ccinp/ccinp_pc_informatique_2024/guide.md) |
 | 2025 | CCINP | PC | Informatique | [md](2025/ccinp/ccinp_pc_informatique_2025/brut.md) | [md](2025/ccinp/ccinp_pc_informatique_2025/guide.md) |
 | 2026 | CCINP | PC | Informatique | [md](2026/ccinp/ccinp_pc_informatique_2026/brut.md) | [md](2026/ccinp/ccinp_pc_informatique_2026/guide.md) |
-| 2024 | CCINP | PC | Mathématiques | [md](2024/ccinp/ccinp_pc_maths_2024/brut.md) | [md](2024/ccinp/ccinp_pc_maths_2024/guide.md) |
+| 2024 | CCINP | PC | Maths | [md](2024/ccinp/ccinp_pc_maths_2024/brut.md) | [md](2024/ccinp/ccinp_pc_maths_2024/guide.md) |
 | 2025 | CCINP | PC | Maths | [md](2025/ccinp/ccinp_pc_maths_2025/brut.md) | [md](2025/ccinp/ccinp_pc_maths_2025/guide.md) |
 | 2026 | CCINP | PC | Maths | [md](2026/ccinp/ccinp_pc_maths_2026/brut.md) | [md](2026/ccinp/ccinp_pc_maths_2026/guide.md) |
 | 2026 | CCINP | PC | Modélisation de systèmes physiques ou chimiques | [md](2026/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2026/brut.md) | [md](2026/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2026/guide.md) |
@@ -820,8 +820,8 @@
 | 2024 | CCINP | PSI | Physique-chimie | [md](2024/ccinp/ccinp_psi_physique-chimie_2024/brut.md) | [md](2024/ccinp/ccinp_psi_physique-chimie_2024/guide.md) |
 | 2025 | CCINP | PSI | Physique-chimie | [md](2025/ccinp/ccinp_psi_physique-chimie_2025/brut.md) | [md](2025/ccinp/ccinp_psi_physique-chimie_2025/guide.md) |
 | 2026 | CCINP | PSI | Physique-chimie | [md](2026/ccinp/ccinp_psi_physique-chimie_2026/brut.md) | [md](2026/ccinp/ccinp_psi_physique-chimie_2026/guide.md) |
-| 2024 | CCINP | PSI | Sciences industrielles de l’ingénieur | [md](2024/ccinp/ccinp_psi_sciences-industrielles_2024/brut.md) | [md](2024/ccinp/ccinp_psi_sciences-industrielles_2024/guide.md) |
-| 2025 | CCINP | PSI | Sciences industrielles de l’ingénieur | [md](2025/ccinp/ccinp_psi_sciences-industrielles_2025/brut.md) | [md](2025/ccinp/ccinp_psi_sciences-industrielles_2025/guide.md) |
+| 2024 | CCINP | PSI | Sciences industrielles | [md](2024/ccinp/ccinp_psi_sciences-industrielles_2024/brut.md) | [md](2024/ccinp/ccinp_psi_sciences-industrielles_2024/guide.md) |
+| 2025 | CCINP | PSI | Sciences industrielles | [md](2025/ccinp/ccinp_psi_sciences-industrielles_2025/brut.md) | [md](2025/ccinp/ccinp_psi_sciences-industrielles_2025/guide.md) |
 | 2026 | CCINP | PSI | Sciences industrielles | [md](2026/ccinp/ccinp_psi_sciences-industrielles_2026/brut.md) | [md](2026/ccinp/ccinp_psi_sciences-industrielles_2026/guide.md) |
 | 2026 | CCINP | TPC | Chimie | [md](2026/ccinp/ccinp_tpc_chimie_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_chimie_2026/guide.md) |
 | 2026 | CCINP | TPC | Informatique | [md](2026/ccinp/ccinp_tpc_informatique_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_informatique_2026/guide.md) |
@@ -855,22 +855,22 @@
 | 2024 | Centrale-Supélec | MPI | Physique-chimie 1 | [md](2024/centrale-supelec/centrale-supelec_mpi_physique-chimie-1_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_mpi_physique-chimie-1_2024/guide.md) |
 | 2025 | Centrale-Supélec | MPI | Physique-chimie 1 | [md](2025/centrale-supelec/centrale-supelec_mpi_physique-chimie-1_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_mpi_physique-chimie-1_2025/guide.md) |
 | 2026 | Centrale-Supélec | MPI | Physique-chimie 1 | [md](2026/centrale-supelec/centrale-supelec_mpi_physique-chimie-1_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_mpi_physique-chimie-1_2026/guide.md) |
-| 2024 | CentraleSupélec | MPI | Physique-Chimie 2 | [md](2024/centrale-supelec/centrale-supelec_mpi_physique-chimie-2_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_mpi_physique-chimie-2_2024/guide.md) |
-| 2025 | CentraleSupélec | MPI | Physique-Chimie 2 | [md](2025/centrale-supelec/centrale-supelec_mpi_physique-chimie-2_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_mpi_physique-chimie-2_2025/guide.md) |
+| 2024 | Centrale-Supélec | MPI | Physique-chimie 2 | [md](2024/centrale-supelec/centrale-supelec_mpi_physique-chimie-2_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_mpi_physique-chimie-2_2024/guide.md) |
+| 2025 | Centrale-Supélec | MPI | Physique-chimie 2 | [md](2025/centrale-supelec/centrale-supelec_mpi_physique-chimie-2_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_mpi_physique-chimie-2_2025/guide.md) |
 | 2026 | Centrale-Supélec | MPI | Physique-chimie 2 | [md](2026/centrale-supelec/centrale-supelec_mpi_physique-chimie-2_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_mpi_physique-chimie-2_2026/guide.md) |
 | 2024 | Centrale-Supélec | PC | Chimie | [md](2024/centrale-supelec/centrale-supelec_pc_chimie_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_pc_chimie_2024/guide.md) |
 | 2025 | Centrale-Supélec | PC | Chimie | [md](2025/centrale-supelec/centrale-supelec_pc_chimie_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_pc_chimie_2025/guide.md) |
 | 2026 | Centrale-Supélec | PC | Chimie | [md](2026/centrale-supelec/centrale-supelec_pc_chimie_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_pc_chimie_2026/guide.md) |
-| 2024 | Centrale-Supélec | PC | Mathématiques 1 | [md](2024/centrale-supelec/centrale-supelec_pc_maths-1_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_pc_maths-1_2024/guide.md) |
-| 2025 | Centrale-Supélec | PC | Mathématiques 1 | [md](2025/centrale-supelec/centrale-supelec_pc_maths-1_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_pc_maths-1_2025/guide.md) |
+| 2024 | Centrale-Supélec | PC | Maths 1 | [md](2024/centrale-supelec/centrale-supelec_pc_maths-1_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_pc_maths-1_2024/guide.md) |
+| 2025 | Centrale-Supélec | PC | Maths 1 | [md](2025/centrale-supelec/centrale-supelec_pc_maths-1_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_pc_maths-1_2025/guide.md) |
 | 2026 | Centrale-Supélec | PC | Maths 1 | [md](2026/centrale-supelec/centrale-supelec_pc_maths-1_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_pc_maths-1_2026/guide.md) |
-| 2024 | Centrale-Supélec | PC | Mathématiques 2 | [md](2024/centrale-supelec/centrale-supelec_pc_maths-2_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_pc_maths-2_2024/guide.md) |
-| 2025 | Centrale-Supélec | PC | Mathématiques 2 | [md](2025/centrale-supelec/centrale-supelec_pc_maths-2_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_pc_maths-2_2025/guide.md) |
+| 2024 | Centrale-Supélec | PC | Maths 2 | [md](2024/centrale-supelec/centrale-supelec_pc_maths-2_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_pc_maths-2_2024/guide.md) |
+| 2025 | Centrale-Supélec | PC | Maths 2 | [md](2025/centrale-supelec/centrale-supelec_pc_maths-2_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_pc_maths-2_2025/guide.md) |
 | 2026 | Centrale-Supélec | PC | Maths 2 | [md](2026/centrale-supelec/centrale-supelec_pc_maths-2_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_pc_maths-2_2026/guide.md) |
 | 2025 | Centrale-Supélec | PC | Physique 1 | [md](2025/centrale-supelec/centrale-supelec_pc_physique-1_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_pc_physique-1_2025/guide.md) |
 | 2026 | Centrale-Supélec | PC | Physique 1 | [md](2026/centrale-supelec/centrale-supelec_pc_physique-1_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_pc_physique-1_2026/guide.md) |
-| 2024 | CentraleSupélec | PC | Physique 2 | [md](2024/centrale-supelec/centrale-supelec_pc_physique-2_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_pc_physique-2_2024/guide.md) |
-| 2025 | CentraleSupélec | PC | Physique 2 | [md](2025/centrale-supelec/centrale-supelec_pc_physique-2_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_pc_physique-2_2025/guide.md) |
+| 2024 | Centrale-Supélec | PC | Physique 2 | [md](2024/centrale-supelec/centrale-supelec_pc_physique-2_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_pc_physique-2_2024/guide.md) |
+| 2025 | Centrale-Supélec | PC | Physique 2 | [md](2025/centrale-supelec/centrale-supelec_pc_physique-2_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_pc_physique-2_2025/guide.md) |
 | 2026 | Centrale-Supélec | PC | Physique 2 | [md](2026/centrale-supelec/centrale-supelec_pc_physique-2_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_pc_physique-2_2026/guide.md) |
 | 2024 | Centrale-Supélec | PSI | Maths 1 | [md](2024/centrale-supelec/centrale-supelec_psi_maths-1_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_psi_maths-1_2024/guide.md) |
 | 2025 | Centrale-Supélec | PSI | Maths 1 | [md](2025/centrale-supelec/centrale-supelec_psi_maths-1_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_psi_maths-1_2025/guide.md) |
