@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_composition-francaise_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Composition française",
+    "annee": 2022
+  },
+  "questions": 3,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/a-tb_francais_s2_2022_v2.pdf",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_concours_tb_francais_ecrit_2022.pdf",
+    "sujet_sha256": "9d082ad8d485d57196cb4966415d3f190d5291bb85b76ded354cd432bdc29df7",
+    "rapport_jury_sha256": "7840cfdc851735b53a2f3d29e8f07e7da91a2f9c1b0ab1d643674969e72954c2"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Analyse avec décompte typographique et marques par 25 mots, deux définitions en contexte et développement croisant les trois œuvres du programme. Lecture du sujet et du rapport de jury 2022."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Analyse avec décompte typographique et marques par 25 mots, deux définitions en contexte et développement croisant les trois œuvres du programme."
+  }
+}
