@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---droit-civil_2025",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Droit civil",
+    "annee": 2025
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2299,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (corrigé brut) et du corrigé guidé à partir du sujet officiel (commande et dossier de 12 documents, 25 pages, lus en entier), de la note de cadrage nationale, du rapport du jury cdg69 2025 et du rapport du CDG du Puy-de-Dôme 2025 ; aucune pièce illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Vérification de chaque chiffre, date, règle et citation contre les 12 documents du dossier, des statistiques et des citations des rapports du jury cdg69 et cdg63 2025. Corrigés : le chiffre de 85 % (enfants recevant le nom du père, non « le seul nom »), la non-comparabilité des séries de l'Insee et des demandes au ministère, la datation implicite de la réforme du prénom, le rattachement du répertoire national et du retrait de l'autorité parentale, quelques généralisations ; guidé complété des divergences entre pièces (consentement de l'enfant, adjonction à titre d'usage, procédure présentée comme une substitution)."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/2025_r_int_3c_sujet_note_dc.pdf",
+    "sujet_sha256": "f555311cb47dfdac43b17ab64539f5292019547801e2adabecb40e5c99b239f5",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/2025_rapport_jury_redacteur_0.pdf",
+    "references": []
+  }
+}
