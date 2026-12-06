@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_anglais_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Anglais",
+    "annee": 2018
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Traduction intégrale, compréhension de la décision relative à deux monuments nationaux américains et essai sur les arguments avancés."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/anglais_principal_2018.pdf",
+    "sujet_sha256": "2a70c89ef58c0f07a50233e65526e384ff93ed6ae8bdf1e07354d610161c66cc",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/anglais_2018-2.pdf",
+    "rapport_jury_sha256": "cc70d1278edee0f36feff127f50b51b0c8945107e0dad4236ff747f108733626"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale, compréhension de la décision relative à deux monuments nationaux américains et essai sur les arguments avancés."
+    }
+  ]
+}
