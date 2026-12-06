@@ -1,0 +1,34 @@
+{
+  "slug": "agro-veto_apprentissage_anglais_2024",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Anglais",
+    "annee": 2024
+  },
+  "questions": 22,
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/app_anglais_sp_2024-2.pdf",
+    "sujet_sha256": "4a48cab5a9d7b701aa1723994736f45607e65bb9ee1131b5f09325968622d430",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_anglais-concours_apprentissage_but_2024_relu_le-2.pdf",
+    "rapport_sha256": "9fbf613ccea7116309fead07f173c924bff19dab5d5ed0d94b5b9c28038affb0",
+    "sujet_zero": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_zero_anglais.pdf",
+    "sujet_zero_sha256": "9c687775b3d38c29a34a0cd0166eae21d1860bf5f76fa6d4728be863e5f63ce1",
+    "references": []
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Épreuve passée et sujet zéro d’entraînement distingués. Vingt choix expliqués, dont dix vérifiés sur la grille officielle jointe au sujet zéro. Deux essais, 192 et 193 mots. Rapport 2024 consulté."
+    }
+  ]
+}
