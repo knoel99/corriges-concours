@@ -1,0 +1,44 @@
+{
+  "slug": "agro-veto_tb_svt_2021",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "SVT",
+    "annee": 2021
+  },
+  "questions": 23,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/q8-chenal.svg",
+      "question": "8",
+      "legende": "Bilan sédimentaire le long du chenal."
+    },
+    {
+      "fichier": "figures/q23-reseau.svg",
+      "question": "23",
+      "legende": "Réponses hydrologiques et trophiques de l’estuaire."
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les 23 questions sur les conséquences du barrage des Trois Gorges sont traitées, avec les deux schémas à reporter sur l’annexe officielle."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-svt-cpge-tb-2021.pdf",
+    "sujet_sha256": "cffb0f2e9fe8b8516c618ca30d2a5dec63aa406b241241aafbcc5fd403e94372",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-svt-cpge-tb-2021.pdf",
+    "rapport_sha256": "20e62b04de161c5fdfe6d7e897a1b6fc88a7000e2fb79aaeb75a899fa31fef3d",
+    "annexe": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/annexe-sujet-svt-cpge-tb-2021.pdf",
+    "annexe_sha256": "a42516270daabdc19df87221b609c53930e77e49ed398dc284e20dc829d50072"
+  }
+}
