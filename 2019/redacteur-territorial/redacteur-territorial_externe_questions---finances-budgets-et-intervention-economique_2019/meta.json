@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_externe_questions---finances-budgets-et-intervention-economique_2019",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Externe",
+    "matiere": "Questions - Finances, budgets et intervention économique",
+    "annee": 2019
+  },
+  "questions": 8,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Corrigé brut et corrigé guidé des huit questions du sujet officiel (2 pages, sans dossier documentaire), rédigés à partir de ce sujet, du rapport du jury cdg69 2019 et de la note de cadrage de l’épreuve, en appliquant le droit en vigueur au 3 octobre 2019 ; aucune pièce n’est restée illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture des huit réponses (brut et guidé) au regard du droit en vigueur au 3 octobre 2019 (articles du CGCT et du code de la commande publique, seuils, dates, réforme de la taxe d’habitation et projet de loi de finances pour 2020) et des citations du rapport du jury cdg69 2019 ; corrections : les garanties d’emprunt accordées au logement social sont exclues des règles prudentielles (question 4), l’absence de caractère exécutoire des actes est ajoutée aux cas où le comptable peut refuser la réquisition (question 7), la présentation des contrats de maîtrise des dépenses est précisée (question 1)."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/questionsfinances.pdf",
+    "sujet_sha256": "c30cb3ec395d22faaf83e494a4d83eb63a1c01c48670d53f622c12600915d234",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/cdg69-red-cc-2019-rpj.pdf",
+    "references": [
+      "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006164506/2019-10-03/"
+    ]
+  }
+}
