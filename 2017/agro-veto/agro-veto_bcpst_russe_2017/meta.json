@@ -1,0 +1,34 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_russe_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Russe",
+    "annee": 2017
+  },
+  "questions": 3,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale, réponse de compréhension, essai original et indications. Édition fondée sur le sujet. Le registre ne recense pas de rapport de jury pour cette épreuve."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois. Édition fondée sur le sujet. Le registre ne recense pas de rapport de jury pour cette épreuve."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_russe_bcpst_2017.pdf",
+    "sujet_sha256": "0e39c91331710cb9295c3aaa8653bee7686b2a663bbc6cb5ecd7a0c66e16f964"
+  }
+}
