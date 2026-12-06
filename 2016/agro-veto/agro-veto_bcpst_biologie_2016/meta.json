@@ -1,0 +1,47 @@
+{
+  "slug": "agro-veto_bcpst_biologie_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Biologie",
+    "annee": 2016
+  },
+  "intitule": "La diversité allélique",
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_a_bcpst_biologie_epreuve_synthese_2016.pdf",
+    "sujet_sha256": "8b8d3679b1e110bf8681a19d5ea5ae60a5078aacaf1e8f06aa33c8393f796cd9",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_2016_bio_synthesev2.pdf",
+    "rapport_sha256": "19432720dcbd5e0e1ff5cdc987629c2bbba6c8a96ab22bfe6a8c4de3ff391c23"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Synthèse"
+    ],
+    "precision": "Sujet unique de synthèse traité par une composition comprenant problématique, arguments, schéma et conclusion."
+  },
+  "figures": [
+    {
+      "fichier": "figures/bilan.svg",
+      "question": "Synthèse",
+      "legende": "Suivre un même locus de l’ADN à la population"
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions à partir du sujet et des attendus du rapport de jury, avec schéma original."
+    }
+  ]
+}
