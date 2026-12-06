@@ -1,0 +1,31 @@
+{
+  "slug": "agro-veto_tb_methodes-de-calcul-et-raisonnement_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Méthodes de calcul et raisonnement",
+    "annee": 2020
+  },
+  "questions": 38,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les trois exercices de l’épreuve A TB–0520 sont traités intégralement, avec les notations de chaque partie."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/a_tb-0520-sujet_principal-calcul_et_raisonnement-scav_0.pdf",
+    "sujet_sha256": "192fde4a480f4758658785dea289fb6250d69f68e7bf8c22a2d51b0ee2118c20",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_conc_a_tb_2020_methodes_de_calcul_et_raisonnement.pdf",
+    "rapport_sha256": "f87a28a82c170627cc3243b64389a8d2bb02b975765d464872e33e2698bae2ba"
+  }
+}
