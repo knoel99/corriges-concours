@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_composition-francaise_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Composition française",
+    "annee": 2019
+  },
+  "questions": 3,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/atb2019-francais_pour_site_scav.pdf",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_atb-francais_pub_2.pdf",
+    "sujet_sha256": "af1ef4ace3259f9f80239f105bfa6150e8b745fd76ab02247758af2ec42e19e9",
+    "rapport_jury_sha256": "a3b24d44b6ebda163610010129fc30e94ffccedfd8d076e77e3669daddc5283c"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Analyse de 159 mots au décompte typographique, deux définitions et développement appuyé sur les trois œuvres du programme. Sujet et rapport consultés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Analyse de 159 mots au décompte typographique, deux définitions et développement appuyé sur les trois œuvres du programme. Sujet et rapport consultés."
+  }
+}

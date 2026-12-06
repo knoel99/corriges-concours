@@ -1,0 +1,42 @@
+{
+  "slug": "agro-veto_tb_physique-chimie_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Physique-chimie",
+    "annee": 2019
+  },
+  "questions": 56,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/a4-acides-gras.svg",
+      "question": "A4–A5",
+      "legende": "Formules topologiques et géométrie des doubles liaisons."
+    },
+    {
+      "fichier": "figures/c8-saturation.svg",
+      "question": "C8–C9",
+      "legende": "Allure des courbes du modèle."
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les 56 questions des parties A à E sont traitées. Le bilan de matière utilise la masse molaire déduite de la formule brute, conformément à la remarque du jury."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/atb2019-phys_chimie_resolution_pb_pour_site_scav.pdf",
+    "sujet_sha256": "e5acccaa0995f4ef195e303f4d63e3bf4c0cccfc4b56e79e136d7c59adc56aa6",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_a_tb_phys-chimie_pub.pdf",
+    "rapport_sha256": "d0ed7d5ce15960ccbbdcd8d3adf06ed7d2b7082822e1d23986f232211ff3f919"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "agro-veto_tb_physique-chimie_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Physique-chimie",
+    "annee": 2020
+  },
+  "questions": 61,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/b4-chaises.svg",
+      "question": "B4",
+      "legende": "Chaises du motif cellobiose."
+    },
+    {
+      "fichier": "figures/e1-phases.svg",
+      "question": "E1",
+      "legende": "Domaines de phase de l’eau."
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les 61 questions des parties A à F sont traitées, avec les lectures graphiques du sujet et les conventions de signe précisées dans les bilans."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/a_tb-0420-sujet_principal-pc_rdp-scav_2020.pdf",
+    "sujet_sha256": "c397ce4409bf27d39b1bbaa0c7a7c83ee47e96d11bafec5a23c3c795e124233e",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_conc_a_tb_2020_physique_chimie_resolution_de_probleme.pdf",
+    "rapport_sha256": "8b4abe9d0402e9871104f0ef1d2137a221d0a41ba3aab87b988d8d739befb614"
+  }
+}

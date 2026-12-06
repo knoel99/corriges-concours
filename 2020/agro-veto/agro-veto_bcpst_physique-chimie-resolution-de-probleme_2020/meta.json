@@ -1,0 +1,85 @@
+{
+  "slug": "agro-veto_bcpst_physique-chimie-resolution-de-probleme_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, résolution de problème",
+    "annee": 2020
+  },
+  "intitule": "Chant de basse fréquence du rorqual commun",
+  "questions": 28,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a_bcpst-0320-sujet_principal-physique_chimie_rdp-scav_1.pdf",
+    "sujet_sha256": "3ab5e9f12312880b98e49cd2bb8a3fdc47d6246a28094f74523589e98530b0e7",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/physique-chimie_resolution_de_probleme_2020_1.pdf",
+    "rapport_sha256": "255404cc23d31041957ea969551c0d85a78ff42bb8943670fe1b03e88361bf0c"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "1.6",
+      "1.7",
+      "1.8",
+      "1.9",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5",
+      "2.6",
+      "2.7",
+      "2.8",
+      "2.9",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5"
+    ],
+    "questions_non_traitees": [],
+    "precision": "Les 28 questions numérotées sont traitées. Les distances de la dernière partie sont données en kilomètres ou mégamètres selon la figure officielle."
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions sur le sujet et le rapport du jury, lectures des documents et vérification des calculs."
+    }
+  ],
+  "figures": [
+    {
+      "fichier": "figures/dioptres.svg",
+      "question": "1.1, 1.7",
+      "legende": "Réfraction et réflexion à une interface."
+    },
+    {
+      "fichier": "figures/chenaux.svg",
+      "question": "1.4 à 1.8",
+      "legende": "Trajets piégés dans les chenaux acoustiques."
+    },
+    {
+      "fichier": "figures/relaxation.svg",
+      "question": "2.5",
+      "legende": "Relaxation de la concentration après un échelon."
+    }
+  ]
+}
