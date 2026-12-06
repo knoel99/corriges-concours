@@ -1,0 +1,84 @@
+{
+  "slug": "agro-veto_licence_mathematiques-physique_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Mathématiques-Physique",
+    "annee": 2019
+  },
+  "questions": 37,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/cable.svg",
+      "question": "D2",
+      "legende": "Diagramme des forces."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/concours_b_2019-maths_physique_pour_mise_en_ligne_site_scav.pdf",
+    "sujet_sha256": "5e9ab8970696b836fdf50ecbfef93346d229aa0b49e701ffed02257500a2d3d4",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/b_rapport-maths_pub.pdf",
+    "rapport_sha256": "c5f424d015448baebacff10060db81e17c557ebd59ac59b96a8f7183042eb6f1",
+    "rapport_physique": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_physique_pub_2.pdf",
+    "rapport_physique_sha256": "e3338fedc8861b9b9f32b355b9860f5d279c2f435bd0518687e82886bada4f53"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "37 éléments entièrement traités sur 37."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "1.1a",
+      "1.1b",
+      "1.2",
+      "1.3",
+      "1.4",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5",
+      "2.6",
+      "2.7",
+      "2.8",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "3.6",
+      "3.7",
+      "3.8",
+      "3.9",
+      "3.10",
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "B",
+      "C1",
+      "C2",
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "37 éléments entièrement traités sur 37."
+  }
+}
