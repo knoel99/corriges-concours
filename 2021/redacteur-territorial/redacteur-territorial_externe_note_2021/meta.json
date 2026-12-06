@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_externe_note_2021",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Externe",
+    "matiere": "Note",
+    "annee": 2021
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2297,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (corrigé brut) et du corrigé guidé à partir du sujet officiel de la session 2021 (dossier de 10 documents, 25 pages, dont l'article scanné des pages 16 à 18, lu sur image), du rapport du jury cdg69 2021, complété par celui du cdg63, et de la note de cadrage nationale ; toutes les pages ont pu être lues."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Vérification de chaque chiffre, date, nom et règle du brut et du guidé contre les dix documents du dossier (pages scannées 16 à 18 et infographies des pages 23 et 24 relues sur image) et contre les rapports du jury cdg69 et cdg63 2021 (citations exactes). Corrections : données de 2017 et de 2020 datées, libellé d'un déterminant, nuance « prescrit / réel », risques du télétravail rattachés aux recommandations du confinement, formulation sur le document unique (37 % des décideurs déclarants), lecture des taux de télétravail par catégorie expliquée dans le guidé."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/cdg69-r-ext-2021-sujet-note.pdf",
+    "sujet_sha256": "bc9204799d9db45375558c74a2be2a62c1a1ccd09c6df0dc85fca36c55f10958",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/c_red_2021_rapport_jury.pdf",
+    "references": []
+  }
+}
