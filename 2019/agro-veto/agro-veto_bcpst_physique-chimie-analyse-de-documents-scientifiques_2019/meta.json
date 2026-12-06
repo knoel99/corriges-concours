@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_physique-chimie-analyse-de-documents-scientifiques_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, analyse de documents scientifiques",
+    "annee": 2019
+  },
+  "questions": 27,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Les 27 questions et sous-questions des trois parties. Énergie et hydraulique d’un chenal, diagramme binaire, inversion des mesures et critique de deux modèles thermiques."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/physiqueads_principal_bcpst_2019.pdf",
+    "sujet_sha256": "69e3d5c424051dbdf76c65cfc83a5498f8dea54e279716a2da32ace5f9dfd5a5",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/physique-chimie-analyse_de_documents_scientifiques_pub_2.pdf",
+    "rapport_jury_sha256": "150c4a24717e82cd527aafe30666d1cb8533335abac37cf25e72fabb44dd502c"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les 27 questions et sous-questions des trois parties. Énergie et hydraulique d’un chenal, diagramme binaire, inversion des mesures et critique de deux modèles thermiques."
+    }
+  ]
+}
