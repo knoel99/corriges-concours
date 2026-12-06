@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="680" height="250" viewBox="0 0 680 250"><title>Potentiel transmembranaire au cours d’un potentiel d’action</title><rect width="680" height="250" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<path d="M55 203 H641" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M55 204 V22" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M56 157 H170 C190 157 201 138 211 125 S228 63 241 33 Q247 16 258 41 C269 78 287 168 311 179 Q337 194 365 165 Q381 157 404 157 H624" fill="none" stroke="#28665b" stroke-width="4"/>
+<text x="154" y="93" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#182a3a">Dépolarisation</text>
+<text x="342" y="65" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#182a3a">Repolarisation</text>
+<text x="455" y="194" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#182a3a">Hyperpolarisation</text>
+<text x="601" y="227" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#182a3a">Temps</text>
+<text x="124" y="29" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#182a3a">Potentiel</text>
+</svg>
