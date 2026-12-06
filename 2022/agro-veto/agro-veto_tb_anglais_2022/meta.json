@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_anglais_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Anglais",
+    "annee": 2022
+  },
+  "questions": 3,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/a-tb_anglais_sp.pdf",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_concours_tb_anglais_ecrit_2022.pdf",
+    "sujet_sha256": "aa00cc0fc59295cfb617f017adb4bdc3197b1093472b43411c2385d2e74c434d",
+    "rapport_jury_sha256": "7b6eceb434a8a27216c6468b7d5ce48f22fa3d547cf8e4061c8de56d6dc7243f"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Thème intégral, compréhension en 102 mots et expression écrite en 206 mots, dans les deux éditions. Lecture du sujet et du rapport de jury 2022."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Thème intégral, compréhension en 102 mots et expression écrite en 206 mots, dans les deux éditions."
+  }
+}
