@@ -76,6 +76,10 @@
 | 2026 | Agro-Véto | Apprentissage | Analyse et synthèse, productions végétales | [md](2026/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-vegetales_2026/brut.md) | [md](2026/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-vegetales_2026/guide.md) |
 | 2018 | Agro-Véto | Apprentissage | Analyse et synthèse, productions végétales, environnement et paysage | [md](2018/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-vegetales-environnement-et-paysage_2018/brut.md) | [md](2018/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-vegetales-environnement-et-paysage_2018/guide.md) |
 | 2017 | Agro-Véto | Apprentissage | Analyse et synthèse, productions végétales et environnement | [md](2017/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-vegetales-et-environnement_2017/brut.md) | [md](2017/agro-veto/agro-veto_apprentissage_analyse-et-synthese-productions-vegetales-et-environnement_2017/guide.md) |
+| 2017 | Agro-Véto | Apprentissage | Anglais | [md](2017/agro-veto/agro-veto_apprentissage_anglais_2017/brut.md) | [md](2017/agro-veto/agro-veto_apprentissage_anglais_2017/guide.md) |
+| 2018 | Agro-Véto | Apprentissage | Anglais | [md](2018/agro-veto/agro-veto_apprentissage_anglais_2018/brut.md) | [md](2018/agro-veto/agro-veto_apprentissage_anglais_2018/guide.md) |
+| 2019 | Agro-Véto | Apprentissage | Anglais | [md](2019/agro-veto/agro-veto_apprentissage_anglais_2019/brut.md) | [md](2019/agro-veto/agro-veto_apprentissage_anglais_2019/guide.md) |
+| 2020 | Agro-Véto | Apprentissage | Anglais | [md](2020/agro-veto/agro-veto_apprentissage_anglais_2020/brut.md) | [md](2020/agro-veto/agro-veto_apprentissage_anglais_2020/guide.md) |
 | 2021 | Agro-Véto | Apprentissage | Anglais | [md](2021/agro-veto/agro-veto_apprentissage_anglais_2021/brut.md) | [md](2021/agro-veto/agro-veto_apprentissage_anglais_2021/guide.md) |
 | 2022 | Agro-Véto | Apprentissage | Anglais | [md](2022/agro-veto/agro-veto_apprentissage_anglais_2022/brut.md) | [md](2022/agro-veto/agro-veto_apprentissage_anglais_2022/guide.md) |
 | 2023 | Agro-Véto | Apprentissage | Anglais | [md](2023/agro-veto/agro-veto_apprentissage_anglais_2023/brut.md) | [md](2023/agro-veto/agro-veto_apprentissage_anglais_2023/guide.md) |
@@ -140,12 +144,14 @@
 | 2024 | Agro-Véto | BCPST | Italien | [md](2024/agro-veto/agro-veto_bcpst_italien_2024/brut.md) | [md](2024/agro-veto/agro-veto_bcpst_italien_2024/guide.md) |
 | 2025 | Agro-Véto | BCPST | Italien | [md](2025/agro-veto/agro-veto_bcpst_italien_2025/brut.md) | [md](2025/agro-veto/agro-veto_bcpst_italien_2025/guide.md) |
 | 2026 | Agro-Véto | BCPST | Italien | [md](2026/agro-veto/agro-veto_bcpst_italien_2026/brut.md) | [md](2026/agro-veto/agro-veto_bcpst_italien_2026/guide.md) |
+| 2020 | Agro-Véto | BCPST | Maths | [md](2020/agro-veto/agro-veto_bcpst_maths_2020/brut.md) | [md](2020/agro-veto/agro-veto_bcpst_maths_2020/guide.md) |
 | 2021 | Agro-Véto | BCPST | Maths | [md](2021/agro-veto/agro-veto_bcpst_maths_2021/brut.md) | [md](2021/agro-veto/agro-veto_bcpst_maths_2021/guide.md) |
 | 2022 | Agro-Véto | BCPST | Maths | [md](2022/agro-veto/agro-veto_bcpst_maths_2022/brut.md) | [md](2022/agro-veto/agro-veto_bcpst_maths_2022/guide.md) |
 | 2023 | Agro-Véto | BCPST | Maths | [md](2023/agro-veto/agro-veto_bcpst_maths_2023/brut.md) | [md](2023/agro-veto/agro-veto_bcpst_maths_2023/guide.md) |
 | 2024 | Agro-Véto | BCPST | Maths | [md](2024/agro-veto/agro-veto_bcpst_maths_2024/brut.md) | [md](2024/agro-veto/agro-veto_bcpst_maths_2024/guide.md) |
 | 2025 | Agro-Véto | BCPST | Maths | [md](2025/agro-veto/agro-veto_bcpst_maths_2025/brut.md) | [md](2025/agro-veto/agro-veto_bcpst_maths_2025/guide.md) |
 | 2026 | Agro-Véto | BCPST | Maths | [md](2026/agro-veto/agro-veto_bcpst_maths_2026/brut.md) | [md](2026/agro-veto/agro-veto_bcpst_maths_2026/guide.md) |
+| 2020 | Agro-Véto | BCPST | Modélisation mathématique et informatique | [md](2020/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2020/brut.md) | [md](2020/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2020/guide.md) |
 | 2021 | Agro-Véto | BCPST | Modélisation mathématique et informatique | [md](2021/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2021/brut.md) | [md](2021/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2021/guide.md) |
 | 2022 | Agro-Véto | BCPST | Modélisation mathématique et informatique | [md](2022/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2022/brut.md) | [md](2022/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2022/guide.md) |
 | 2023 | Agro-Véto | BCPST | Modélisation mathématique et informatique | [md](2023/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2023/brut.md) | [md](2023/agro-veto/agro-veto_bcpst_modelisation-mathematique-et-informatique_2023/guide.md) |
@@ -230,6 +236,9 @@
 | 2025 | Agro-Véto | Licence | Chimie | [md](2025/agro-veto/agro-veto_licence_chimie_2025/brut.md) | [md](2025/agro-veto/agro-veto_licence_chimie_2025/guide.md) |
 | 2026 | Agro-Véto | Licence | Chimie | [md](2026/agro-veto/agro-veto_licence_chimie_2026/brut.md) | [md](2026/agro-veto/agro-veto_licence_chimie_2026/guide.md) |
 | 2020 | Agro-Véto | Licence | Mathématiques-Physique | [md](2020/agro-veto/agro-veto_licence_mathematiques-physique_2020/brut.md) | [md](2020/agro-veto/agro-veto_licence_mathematiques-physique_2020/guide.md) |
+| 2018 | Agro-Véto | TB | Algorithmique et informatique | [md](2018/agro-veto/agro-veto_tb_algorithmique-et-informatique_2018/brut.md) | [md](2018/agro-veto/agro-veto_tb_algorithmique-et-informatique_2018/guide.md) |
+| 2019 | Agro-Véto | TB | Algorithmique et informatique | [md](2019/agro-veto/agro-veto_tb_algorithmique-et-informatique_2019/brut.md) | [md](2019/agro-veto/agro-veto_tb_algorithmique-et-informatique_2019/guide.md) |
+| 2020 | Agro-Véto | TB | Algorithmique et informatique | [md](2020/agro-veto/agro-veto_tb_algorithmique-et-informatique_2020/brut.md) | [md](2020/agro-veto/agro-veto_tb_algorithmique-et-informatique_2020/guide.md) |
 | 2021 | Agro-Véto | TB | Algorithmique et informatique | [md](2021/agro-veto/agro-veto_tb_algorithmique-et-informatique_2021/brut.md) | [md](2021/agro-veto/agro-veto_tb_algorithmique-et-informatique_2021/guide.md) |
 | 2022 | Agro-Véto | TB | Algorithmique et informatique | [md](2022/agro-veto/agro-veto_tb_algorithmique-et-informatique_2022/brut.md) | [md](2022/agro-veto/agro-veto_tb_algorithmique-et-informatique_2022/guide.md) |
 | 2023 | Agro-Véto | TB | Algorithmique et informatique | [md](2023/agro-veto/agro-veto_tb_algorithmique-et-informatique_2023/brut.md) | [md](2023/agro-veto/agro-veto_tb_algorithmique-et-informatique_2023/guide.md) |

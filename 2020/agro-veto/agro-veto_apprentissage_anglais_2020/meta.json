@@ -1,0 +1,54 @@
+{
+  "slug": "agro-veto_apprentissage_anglais_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Anglais",
+    "annee": 2020
+  },
+  "figures": [],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Six choix sont documentés et l’essai compte 170 mots. L’émission a été identifiée ; les propos exacts de l’extrait restent à vérifier aux Q5 et Q7."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/app-0220-sujet-principal-anglais-def_2020.pdf",
+    "sujet_sha256": "70de5843df34affede740f4ee18c25ef5fbcbd00360ad95c0b87d749808b7fe5",
+    "references": [
+      "https://www.cbc.ca/radio/thecurrent/the-current-for-february-11-2019-1.5013849/flat-or-round-what-one-author-learned-about-believers-of-the-flat-earth-theory-1.5013872",
+      "https://www.newyorker.com/science/elements/looking-for-life-on-a-flat-earth",
+      "https://yougov.com/en-us/articles/20510-most-flat-earthers-consider-themselves-religious",
+      "https://ottawa.citynews.ca/2019/02/05/controversial-gatineau-city-councillor-questions-whether-the-earth-is-round/"
+    ],
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_anglais_apprentissage_2020.pdf",
+    "rapport_sha256": "b6a537e5aaeaf99c54aaf3c66059b5f222b357c1632fddf910b32dea2d58aecf"
+  },
+  "questions": 9,
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "I — Q1",
+      "I — Q2",
+      "I — Q3",
+      "I — Q4",
+      "I — Q6",
+      "I — Q8",
+      "II — Expression écrite"
+    ],
+    "questions_non_traitees": [
+      "I — Q5",
+      "I — Q7"
+    ],
+    "motif": "Six choix sont documentés et l’essai compte 170 mots. L’émission a été identifiée ; les propos exacts de l’extrait restent à vérifier aux Q5 et Q7."
+  }
+}
