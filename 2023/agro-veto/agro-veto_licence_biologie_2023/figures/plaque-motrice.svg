@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="790" height="300" viewBox="0 0 790 300"><title>Plaque motrice : réduction du signal postsynaptique</title><rect width="790" height="300" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<path d="M72 12 H127 V44 Q197 47 202 86 Q162 104 90 104 Q38 104 24 83 Q32 51 72 44 Z" fill="#dcefeb" stroke="#347467" stroke-width="2"/>
+<text x="114" y="77" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#182a3a">Bouton moteur</text>
+<text x="371" y="79" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Libération d’acétylcholine</text>
+<path d="M140 107 V150" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M26 170 H78 L78 163 L88 163 L88 177 H99 L99 163 H109 V170 H165 L165 163 H175 V177 H187 V163 H197 V170 H240" stroke="#3b6481" stroke-width="3" fill="none"/>
+<path d="M151 127 L169 149 L184 126 M169 149 L169 162" stroke="#a75424" stroke-width="4" fill="none"/>
+<text x="406" y="146" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Autoanticorps anti-AChR sur la plaque motrice</text>
+<text x="409" y="178" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Récepteurs fonctionnels moins disponibles</text>
+<path d="M415 185 V210" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="198" y="216" width="435" height="62" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="415.5" y="242.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Dépolarisation sous le seuil pour certaines fibres</text>
+<text x="415.5" y="264.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Réponse musculaire totale plus faible</text>
+</svg>

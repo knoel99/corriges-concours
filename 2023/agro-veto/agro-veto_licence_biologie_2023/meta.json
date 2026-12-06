@@ -1,0 +1,47 @@
+{
+  "slug": "agro-veto_licence_biologie_2023",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Biologie",
+    "annee": 2023
+  },
+  "questions": 18,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/serologie.svg",
+      "question": "7",
+      "legende": "Principe du test sérologique indirect et témoins."
+    },
+    {
+      "fichier": "figures/plaque-motrice.svg",
+      "question": "10",
+      "legende": "Du défaut de la membrane musculaire au décrément de la réponse."
+    },
+    {
+      "fichier": "figures/expression-dmd.svg",
+      "question": "11",
+      "legende": "Étapes de l’expression de DMD et localisation de la dystrophine."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/b_sp_b23_biologie-1.pdf",
+    "sujet_sha256": "75c5f87e66409276a765bf408485430dd8580c444bb88db968e602f0ee86f28b",
+    "rapport": null,
+    "precision": "Aucun rapport publié pour cette épreuve sur la page des écrits Licence consultée pour le registre."
+  },
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction de tous les éléments du sujet officiel de biologie Licence 2023."
+    }
+  ]
+}
