@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_but_analyse-et-synthese-productions-animales_2026",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BUT",
+    "matiere": "Analyse et synthèse, productions animales",
+    "annee": 2026
+  },
+  "questions": 2,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Analyse des sept pages de l’essai de Bertrand Valiorgue et rédaction des deux parties, avec un développement propre à la thématique productions animales. Aucun rapport de jury 2026 au registre."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2026-03/app_0126_pa_sp.pdf",
+    "sujet_sha256": "c31db423e46e16b5bbbb573d81bdb86ff2a6217b3fa29ba104929a54cd5acd1c",
+    "rapport": null,
+    "references": []
+  }
+}
