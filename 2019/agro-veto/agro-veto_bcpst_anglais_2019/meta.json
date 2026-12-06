@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_anglais_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Anglais",
+    "annee": 2019
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Thème sur Knickers intégralement traduit, compréhension du texte de Haider Warraich et essai sur la responsabilité dans la circulation des fausses nouvelles."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/agroveto_anglais_2019_principal.pdf",
+    "sujet_sha256": "fa0f809f3a23678b07e0bc1e02206063061d621a79f86e1422dc3b354a19b142",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/anglais-ecrit_pub.pdf",
+    "rapport_jury_sha256": "d0de6c37632022dd1452a40bcf743946196b63ef6a5dfc82e363f16b17bfecff"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Thème sur Knickers intégralement traduit, compréhension du texte de Haider Warraich et essai sur la responsabilité dans la circulation des fausses nouvelles."
+    }
+  ]
+}
