@@ -1,0 +1,61 @@
+{
+  "slug": "agro-veto_licence_biologie_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Biologie",
+    "annee": 2016
+  },
+  "questions": 11,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/neurone.svg",
+      "question": "Synthèse",
+      "legende": "Principaux compartiments fonctionnels du neurone."
+    },
+    {
+      "fichier": "figures/potentiel.svg",
+      "question": "Synthèse",
+      "legende": "Allure qualitative du potentiel d’action."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_sujet_ecrit_biologie_concours_b_2016_0.pdf",
+    "sujet_sha256": "6c31f93532367f8b71cb0922b8a3d22703d68568b9d115020a855160d9b0ddba",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_compte-rendu_biologie_concours_b_0.pdf",
+    "rapport_sha256": "4e4f88406e56fa8d822286c8fe4679b6284b2fa9b033556193c4a75cb0f5308c"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "11 éléments entièrement traités sur 11."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Synthèse",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "11 éléments entièrement traités sur 11."
+  }
+}

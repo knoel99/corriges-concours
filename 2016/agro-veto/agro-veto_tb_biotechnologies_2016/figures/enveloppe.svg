@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="775" height="216" viewBox="0 0 775 216"><title>De l’extérieur au cytoplasme</title><rect width="775" height="216" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<path d="M75 62 H455 M75 71 H455 M75 148 H455 M75 157 H455" stroke="#24665f" stroke-width="4"/><path d="M75 112 H455" stroke="#af7344" stroke-width="8"/><path d="M100 62 V40 m45 22 V39 m45 23 V40 m45 22 V39" stroke="#6569a3" stroke-width="3"/>
+<text x="269" y="29" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">Milieu extérieur et LPS</text>
+<text x="580" y="67" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">Membrane externe, porines</text>
+<text x="590" y="116" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">Périplasme et peptidoglycane fin</text>
+<text x="572" y="157" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">Membrane plasmique</text>
+<text x="260" y="188" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">Cytoplasme</text>
+</svg>

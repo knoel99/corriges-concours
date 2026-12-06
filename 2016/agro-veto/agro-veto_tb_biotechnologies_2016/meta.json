@@ -1,0 +1,78 @@
+{
+  "slug": "agro-veto_tb_biotechnologies_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Biotechnologies",
+    "annee": 2016
+  },
+  "questions": 32,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/enveloppe.svg",
+      "question": "Q16",
+      "legende": "Double membrane, périplasme et peptidoglycane."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_biotechnologies_tb_2016.pdf",
+    "sujet_sha256": "edeeb7a31830fc523681fa15284062e8395d85f012d2c89d0b2e475685b917b1",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_rapport-a_tb-2016_epreuve_de_biotechnologie.pdf",
+    "rapport_sha256": "a2c31a79315c80911b9e468b2a4f60e078517cbc48c5ffd903c1306f96a2b9b4"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "26 éléments entièrement traités sur 32. Questions non traitées : Q25, Q26, Q27, Q28, Q29, Q30."
+    }
+  ],
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q22",
+      "Q23",
+      "Q24",
+      "Q31",
+      "Q32"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [
+      "Q25",
+      "Q26",
+      "Q27",
+      "Q28",
+      "Q29",
+      "Q30"
+    ],
+    "perimetre": "26 éléments entièrement traités sur 32. Questions non traitées : Q25, Q26, Q27, Q28, Q29, Q30."
+  }
+}
