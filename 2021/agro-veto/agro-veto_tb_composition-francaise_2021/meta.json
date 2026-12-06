@@ -1,0 +1,45 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_composition-francaise_2021",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Composition française",
+    "annee": 2021
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Analyse selon le décompte typographique du sujet, deux définitions en contexte et développement rédigé sur les trois œuvres du programme."
+  },
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/atb-0221-sujet-principal-francais.pdf",
+    "sujet_sha256": "d5feb3a7dcc37eeb2462a2af2edae839c6951981d48155b54bc52faf8ebe9cde",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-franc_ais_a_tb_2021_pub_def.pdf",
+    "rapport_jury_sha256": "49a36551474d2dc2ca76b9f4f7eb295daf15769f5cefaf50ab68c77a3aee3f67"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Analyse selon le décompte typographique du sujet, deux définitions en contexte et développement rédigé sur les trois œuvres du programme."
+    },
+    {
+      "phase": "retouches",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Nom complet de Pierre-Henri Tavoillot restitué dans l’analyse selon la demande du jury. Les 144 mots et les barres tous les 25 mots ont été vérifiés."
+    }
+  ]
+}
