@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="361" viewBox="0 0 670 361" role="img" aria-labelledby="titre"><title id="titre">Diagramme isobare qualitatif du système ETBE éthanol</title><rect width="670" height="361" fill="white"/><g fill="#203044" font-size="16" font-family="sans-serif">
+<path d="M89 37 V259 H589" fill="none" stroke="#25374a" stroke-width="2" />
+<text x="15" y="27" >T (°C)</text>
+<text x="19" y="100" >79</text>
+<text x="19" y="161" >73</text>
+<text x="35" y="222" >Taz</text>
+<text x="603" y="287" >wE</text>
+<text x="79" y="281" >0</text>
+<text x="163" y="281" >0,20</text>
+<text x="568" y="281" >1</text>
+<path d="M90 154 C114 157 136 208 185 217 C228 217 287 168 370 143 C460 116 518 103 574 95" fill="none" stroke="#176486" stroke-width="3" />
+<path d="M90 154 C118 181 145 213 185 217 C218 217 267 190 350 167 C445 145 532 111 574 95" fill="none" stroke="#9a4c26" stroke-width="3" />
+<path d="M89 217 H185 V258" fill="none" stroke="#84909b" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="249" y="84" >Vapeur</text>
+<text x="293" y="239" >Liquide</text>
+<text x="400" y="148" >L + V</text>
+<text x="88" y="306" >ETBE pur</text>
+<text x="480" y="306" >Éthanol pur</text>
+<text x="80" y="335" >Bleu : courbe de rosée. Brun : courbe d’ébullition. Taz : minimum.</text></g></svg>

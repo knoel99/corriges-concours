@@ -1,0 +1,100 @@
+{
+  "slug": "agro-veto_bcpst_physique-chimie-resolution-de-probleme_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, résolution de problème",
+    "annee": 2022
+  },
+  "questions": 49,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/bcpst_rdp_chimie_2022-2_1.pdf",
+    "sujet_sha256": "076e66f837b68a56ae7517e82854b520d58c35e9c85bfc594854f1c469a91d78",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_a-bcpst_physique-chimie_resolution_de_probleme_2022_1.pdf",
+    "rapport_sha256": "7f539f002887ddbf8984bc921936508a445144f6ff6ef0e99a7c6253543a23a2"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q22",
+      "Q23",
+      "Q24",
+      "Q25",
+      "Q26",
+      "Q27",
+      "Q28",
+      "Q29",
+      "Q30",
+      "Q31",
+      "Q32",
+      "Q33",
+      "Q39"
+    ],
+    "questions_non_traitees": [
+      "Q34",
+      "Q35",
+      "Q36",
+      "Q37",
+      "Q38",
+      "Q40",
+      "Q41",
+      "Q42",
+      "Q43",
+      "Q44",
+      "Q45",
+      "Q46",
+      "Q47",
+      "Q48",
+      "Q49"
+    ],
+    "precision": "L’édition traite les questions 1 à 33 et l’exemple indépendant de la propanone en question 39, soit 34 questions sur 49. Les étapes de synthèse du molluscicide aux questions 34 à 38 et 40 à 49 restent hors couverture."
+  },
+  "date_revision": "2026-12-05",
+  "figures": [
+    {
+      "fichier": "figures/q04-profils.svg",
+      "question": "Q4",
+      "legende": "États de transition et carbocations des deux protonations."
+    },
+    {
+      "fichier": "figures/q32-azeotrope.svg",
+      "question": "Q32",
+      "legende": "Diagramme isobare qualitatif et azéotrope à minimum de température."
+    }
+  ],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction et lecture du sujet et du rapport pour les Q1–33 et Q39. Vérification des états de référence et du taux limite, restitution du profil énergétique et du diagramme binaire."
+    }
+  ]
+}
