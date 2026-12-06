@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="800" height="245" viewBox="0 0 800 245"><title>Organisation des fonctions du testicule</title><rect width="800" height="245" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<rect x="15" y="35" width="150" height="55" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="90.0" y="68.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">LH</text>
+<path d="M166 63 H202" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="205" y="35" width="201" height="55" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="305.5" y="68.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Cellules de Leydig</text>
+<path d="M407 64 H438" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="442" y="35" width="320" height="55" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="602.0" y="68.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Testostérone sérique ↓</text>
+<rect x="15" y="142" width="150" height="55" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="90.0" y="175.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">FSH</text>
+<path d="M166 170 H202" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="205" y="142" width="201" height="55" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="305.5" y="175.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Cellules de Sertoli</text>
+<path d="M407 170 H438" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="442" y="142" width="320" height="55" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="602.0" y="175.5" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Production de spermatozoïdes ↓</text>
+<path d="M601 91 V108 H307 V139" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<text x="398" y="229" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">Les flèches horizontales indiquent les commandes. ↓ indique le résultat du document 4.</text>
+</svg>

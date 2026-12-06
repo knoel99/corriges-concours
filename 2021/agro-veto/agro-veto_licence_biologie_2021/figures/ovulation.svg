@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="800" height="248" viewBox="0 0 800 248"><title>Alternance des rétrocontrôles sur l’axe gonadotrope</title><rect width="800" height="248" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<rect x="15" y="47" width="213" height="50" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="121.5" y="78.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">GnRH → FSH et LH</text>
+<path d="M229 72 H270" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="272" y="47" width="216" height="50" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="380.0" y="78.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Follicule en croissance</text>
+<rect x="516" y="47" width="270" height="50" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="651.0" y="78.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Œstradiol modéré</text>
+<rect x="15" y="160" width="213" height="50" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="121.5" y="191.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">GnRH → pic de LH</text>
+<path d="M229 185 H270" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="272" y="160" width="216" height="50" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="380.0" y="191.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Ovulation</text>
+<rect x="516" y="160" width="270" height="50" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="651.0" y="191.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Œstradiol élevé et durable</text>
+<text x="402" y="26" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#182a3a">Phase folliculaire : rétrocontrôle négatif</text>
+<path d="M488 73 H513" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M646 98 V116 H118 V101" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<text x="398" y="142" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#182a3a">Fin de phase folliculaire : rétrocontrôle positif</text>
+<path d="M647 212 V232 H118 V214" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+</svg>

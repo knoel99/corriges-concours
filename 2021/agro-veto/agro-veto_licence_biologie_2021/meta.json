@@ -1,0 +1,71 @@
+{
+  "slug": "agro-veto_licence_biologie_2021",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Biologie",
+    "annee": 2021
+  },
+  "questions": 16,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/ovulation.svg",
+      "question": "1",
+      "legende": "Deux modes de rétrocontrôle."
+    },
+    {
+      "fichier": "figures/testicule.svg",
+      "question": "9",
+      "legende": "Axe gonadotrope et fonctions testiculaires."
+    },
+    {
+      "fichier": "figures/bilan.svg",
+      "question": "15",
+      "legende": "Résumé des observations dans les différents modèles."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/b-b21-sujet-principal-biologie_pub_0.pdf",
+    "sujet_sha256": "863bf028026d892c92f795af4db17d9445ef9ce8db258ed3910929844bcf645f",
+    "rapport": null,
+    "precision": "Aucun rapport pédagogique associé dans les archives officielles consultées."
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "16 éléments entièrement traités sur 16."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Synthèse",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "16 éléments entièrement traités sur 16."
+  }
+}
