@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_anglais_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Anglais",
+    "annee": 2020
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Traduction intégrale du texte sur les microplastiques, compréhension de l’éditorial et essai argumenté en anglais."
+  },
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/a_tb-0620-sujet-principal-anglais-scav.pdf",
+    "sujet_sha256": "81a00200e7b7e09c9cb435a118722f4c6eaca966d3d35dfde70f57bed91ef862",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_conc_a_tb_2020_anglais.pdf",
+    "rapport_jury_sha256": "2000a7058f8d497a3f5f8cf0a8e0769a53ffc4546176bf7758a434f45495f70b"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale du texte sur les microplastiques, compréhension de l’éditorial et essai argumenté en anglais."
+    }
+  ]
+}

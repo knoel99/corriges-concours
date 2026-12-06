@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_composition-francaise_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Composition française",
+    "annee": 2020
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Analyse du texte de Philippe Braud, deux définitions en contexte et développement confrontant Aristophane, Tocqueville et Philip Roth."
+  },
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/a_tb-0220-sujet_principal-comp_francais_scav.pdf",
+    "sujet_sha256": "e9d43e7de5c8586ee5b69018f8c5a6d5281569609efe7789c096c5e0908d4dca",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_conc_a_tb_2020_composition_de_francais.pdf",
+    "rapport_jury_sha256": "b0b9b28c324ff5b850d211afaec613aa29695ae17274eb912097ca84fc3db28d"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Analyse du texte de Philippe Braud, deux définitions en contexte et développement confrontant Aristophane, Tocqueville et Philip Roth."
+    }
+  ]
+}
