@@ -1,0 +1,84 @@
+{
+  "slug": "agro-veto_tb_biotechnologies_2021",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Biotechnologies",
+    "annee": 2021
+  },
+  "questions": 24,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/capteur.svg",
+      "question": "Q2",
+      "legende": "Organisation du capteur."
+    },
+    {
+      "fichier": "figures/exclusion.svg",
+      "question": "Q3",
+      "legende": "Courbe qualitative de calibration."
+    },
+    {
+      "fichier": "figures/dialyse.svg",
+      "question": "Q6",
+      "legende": "Principe de la dialyse."
+    },
+    {
+      "fichier": "figures/boucle.svg",
+      "question": "Q20",
+      "legende": "Boucle de régulation."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_biotech_atb_2021-pub.pdf",
+    "sujet_sha256": "23b0b5124ecf304e3198aacf3e19eea0355920109fc0a475bd9f727725ab8315",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_ecrits_de_biotechnologies_atb_session_2021-pub_def.pdf",
+    "rapport_sha256": "97be5d37a2ef44cf9f99ba25222d8f3daf3ecb5c905cea1868d838a7d8171c22"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "24 éléments entièrement traités sur 24."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q22",
+      "Q23",
+      "Q24"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "24 éléments entièrement traités sur 24."
+  }
+}
