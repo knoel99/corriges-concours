@@ -1,0 +1,147 @@
+{
+  "slug": "agro-veto_licence_chimie_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Chimie",
+    "annee": 2016
+  },
+  "questions": 56,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/energie.svg",
+      "question": "23",
+      "legende": "Diagramme énergétique comparé."
+    },
+    {
+      "fichier": "figures/glucose.svg",
+      "question": "30",
+      "legende": "Chaîne et anomères du D-glucose."
+    },
+    {
+      "fichier": "figures/cram.svg",
+      "question": "38",
+      "legende": "Configuration des sites 1 à 3."
+    },
+    {
+      "fichier": "figures/e.svg",
+      "question": "40",
+      "legende": "Structure de E."
+    },
+    {
+      "fichier": "figures/enolate.svg",
+      "question": "42",
+      "legende": "Énolate de G."
+    },
+    {
+      "fichier": "figures/enone.svg",
+      "question": "43",
+      "legende": "Cétone conjuguée."
+    },
+    {
+      "fichier": "figures/autre-m.svg",
+      "question": "47",
+      "legende": "Régioisomère de M."
+    },
+    {
+      "fichier": "figures/n.svg",
+      "question": "48",
+      "legende": "Composé N."
+    },
+    {
+      "fichier": "figures/p.svg",
+      "question": "51",
+      "legende": "Composé P."
+    },
+    {
+      "fichier": "figures/r.svg",
+      "question": "54",
+      "legende": "Composé R."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_b_chimie_definitif_principal_2016.pdf",
+    "sujet_sha256": "1e6bd035b296497377f65b9ec8a04762661c6f93efc745e8acec35c91726b734",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_rapport_chimie-2016.pdf",
+    "rapport_sha256": "970b79195bb4f2ea0d9d811ff0fa79f7422d20b20e4f107726233ba69c85181b"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "56 éléments entièrement traités sur 56."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "56 éléments entièrement traités sur 56."
+  },
+  "version_gabarit_pdf": 2
+}
