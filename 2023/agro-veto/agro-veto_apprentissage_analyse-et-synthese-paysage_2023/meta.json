@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_apprentissage_analyse-et-synthese-paysage_2023",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Analyse et synthèse, paysage",
+    "annee": 2023
+  },
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Deux parties rédigées en s’appuyant sur le dossier et le rapport du jury. Vérification des exemples quantitatifs et des limites de leur interprétation."
+    }
+  ],
+  "questions": 2,
+  "sources": {
+    "references": [],
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_paysage_2023.pdf",
+    "sujet_sha256": "ce8fb67cdaa9eca35d2e72835561cf8153f3db1115454d9de8447ba609820f1d",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_analyse_et_synthese.pdf",
+    "rapport_sha256": "77f0fb10aae6fe9389e88ce148740a7ac60a2be14e70062ed27ce6244bb01b3e"
+  }
+}
