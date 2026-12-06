@@ -24,13 +24,16 @@
       "G2",
       "G3",
       "G4",
+      "G5",
       "G6",
       "G7",
+      "G8",
       "G9",
       "G10",
       "G11",
       "G12",
       "G13",
+      "G14",
       "G15",
       "G16",
       "G17",
@@ -49,12 +52,7 @@
       "B1.5",
       "B1bilan"
     ],
-    "precision": "Décompte par question de géologie (18), groupe documentaire de biologie (9) et bilan de thème (2). Vingt réponses complètes, G5, G8 et G14 partielles pour les reports graphiques, six éléments du thème biologique 1 ouverts.",
-    "questions_partiellement_traitees": [
-      "G5",
-      "G8",
-      "G14"
-    ]
+    "precision": "Les 18 questions de géologie et les quatre groupes documentaires et le bilan de biologie sur la satiété sont traités. Les cinq groupes et le bilan du premier thème biologique restent ouverts (23 éléments sur 29)."
   },
   "date_revision": "2026-12-06",
   "contributions": [
@@ -69,13 +67,35 @@
       "date": "2026-12-06",
       "modifications": true,
       "perimetre": "Rédaction des deux versions sur le sujet et le rapport du jury, lectures des documents et vérification des calculs."
+    },
+    {
+      "phase": "revision",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Reports graphiques des questions G5, G8 et G14 sur la base des figures 3, 4 et 6 et du rapport : géométries sédimentaires, coupe de Brignoles et domaines P–T."
     }
   ],
   "figures": [
     {
+      "fichier": "figures/profil-sismique.svg",
+      "question": "G5",
+      "legende": "Organisation des corps sédimentaires le long du profil NW–SE"
+    },
+    {
       "fichier": "figures/coupe.svg",
       "question": "G8",
-      "legende": "Organisation de la coupe de Brignoles"
+      "legende": "Coupe géologique interprétative A–B du secteur de Brignoles"
+    },
+    {
+      "fichier": "figures/isogrades.svg",
+      "question": "G14",
+      "legende": "Domaines des zones 2 à 5 dans le diagramme P–T"
     },
     {
       "fichier": "figures/ellipsoide.svg",

@@ -4,7 +4,7 @@
 
 **Rédaction** · famille GPT-6 · effort non renseigné · vitesse non renseignée
 
-*Géologie de la Provence et relations entre l’hôte et son microbiote intestinal* · A–0117. Décompte par question de géologie (18), groupe documentaire de biologie (9) et bilan de thème (2). Vingt réponses complètes, G5, G8 et G14 partielles pour les reports graphiques, six éléments du thème biologique 1 ouverts.
+*Géologie de la Provence et relations entre l’hôte et son microbiote intestinal* · A–0117. Les 18 questions de géologie et les quatre groupes documentaires et le bilan de biologie sur la satiété sont traités. Les cinq groupes et le bilan du premier thème biologique restent ouverts (23 éléments sur 29).
 
 ## Géologie · Sédimentation quaternaire dans le golfe du Lion
 
@@ -51,7 +51,9 @@ Un réflecteur est une surface de contraste d’impédance acoustique, produit d
 
 #### Solution
 
-Au-dessus de 200 ms, trois ensembles progradants comportent des réflecteurs obliques se terminant à leur toit (toplap) et venant tangenter leur base vers le large (downlap). Deux ensembles rétrogradants s’intercalent entre eux. Leurs réflecteurs peu inclinés viennent en onlap contre les ensembles plus anciens. À la base de la première rétrogradation, de petites failles normales décalent les horizons. Le déplacement des dépôts vers le large indique une régression relative, leur recul vers le continent une transgression. La localisation fine des contacts est à reporter sur le profil d’origine.
+Au-dessus de 200 ms, trois ensembles progradants comportent des réflecteurs obliques se terminant à leur toit (toplap) et venant tangenter leur base vers le large (downlap). Deux ensembles rétrogradants s’intercalent entre eux. Leurs réflecteurs peu inclinés viennent en onlap contre les ensembles plus anciens. À la base de la première rétrogradation, de petites failles normales décalent les horizons. Le déplacement des dépôts vers le large indique une régression relative, leur recul vers le continent une transgression. Le corps supérieur prograde vers le SE entre le fond marin et un réflecteur qui passe d’environ 158 à 172 ms. Les coins progradants sous-jacents s’amincissent vers le large. La ligne pointillée situe la limite de lecture demandée à 200 ms.
+
+![Figure 1 — Organisation des corps sédimentaires le long du profil NW–SE](figures/profil-sismique.svg)
 
 ### G6 — Variations du rivage
 
@@ -80,9 +82,9 @@ Un stratotype est une coupe de référence définissant une unité stratigraphiq
 
 #### Solution
 
-Du sud au nord, la série dessine un anticlinal presque symétrique à cœur triasique t7–9, puis un synclinal à cœur jurassique j5. Plus au nord, deux failles inverses à pendage sud encadrent une écaille. La coupe structurale ci-dessous indique les positions relatives. Le tracé détaillé des contacts sur le profil topographique appartient au document 4.
+Du sud au nord, la série dessine un anticlinal presque symétrique à cœur triasique t7–9, puis un synclinal à cœur jurassique j5. Plus au nord, deux failles inverses à pendage sud encadrent une écaille. La coupe conserve les proportions horizontales du tracé A–B et son relief : une dépression au sud, un sommet vers 800 m près de la partie centrale et un palier vers 400 m à l’arrivée au nord. Les limites en profondeur sont extrapolées à partir des affleurements et des pendages.
 
-![Figure 1 — Organisation structurale du profil, schéma sans échelle](figures/coupe.svg)
+![Figure 2 — Coupe géologique A–B, profil topographique et principales subdivisions](figures/coupe.svg)
 
 ### G9 — Déformation régionale
 
@@ -138,7 +140,9 @@ Une roche mère riche en aluminosilicates, par exemple un granite, subit une alt
 
 #### Solution
 
-Zone 2, biotite + staurotide, grenat possible : environ 500–700 °C et jusqu’à 1,6 GPa. Zone 3, apparition du disthène au-delà de la déstabilisation de la staurotide : plus de 650 °C, entre environ 0,8 et 2,5 GPa. Zone 4, sillimanite et muscovite stables : environ 500–830 °C pour P inférieur à environ 1,1 GPa. Zone 5, disparition de la muscovite et apparition du feldspath K : du côté de haute température de cette réaction, jusqu’à environ 1,2 GPa sur la grille. Les bornes rectangulaires ne remplacent pas les limites obliques des réactions. Le coloriage de la grille n’est pas reproduit.
+Zone 2, biotite + staurotide, grenat possible : environ 500–700 °C et jusqu’à 1,6 GPa. Zone 3, apparition du disthène au-delà de la déstabilisation de la staurotide : plus de 650 °C, entre environ 0,8 et 2,5 GPa. Zone 4, sillimanite et muscovite stables : environ 500–830 °C pour P inférieur à environ 1,1 GPa. Zone 5, disparition de la muscovite et apparition du feldspath K : du côté de haute température de cette réaction, jusqu’à environ 1,2 GPa sur la grille. Sur la figure, les champs sont limités par les réactions de la grille, notamment la transition disthène–sillimanite. Ces domaines représentent des ensembles de conditions admissibles et non des trajets individuels.
+
+![Figure 3 — Domaines des zones 2 à 5 dans le diagramme P–T](figures/isogrades.svg)
 
 ### G15 — Gradient métamorphique
 
@@ -167,7 +171,7 @@ Les étoiles signalent des reliques éclogitiques, témoins d’un épisode ant�
 
 La schistosité S se recourbe en sigmoïde au contact des plans C. Les grenats présentent des inclusions légèrement hélicitiques. L’asymétrie indique un cisaillement simple de jeu apparent normal dans le plan de la coupe. La déformation ductile pénètre la roche, donc s’est réalisée à chaud. X, axe de grand étirement, est dans le plan de coupe parallèlement à l’allongement ; Z, axe court, est perpendiculaire à la schistosité et Y sort du plan.
 
-![Figure 2 — Plan de coupe XZ et axes de la déformation](figures/ellipsoide.svg)
+![Figure 4 — Plan de coupe XZ et axes de la déformation](figures/ellipsoide.svg)
 
 ### G18 — Peut-on retrouver la contrainte ?
 
@@ -225,4 +229,4 @@ La fluorescence repère un neurone exprimant POMC, précurseur de l’α-MSH et 
 
 Après le repas, le microbiote intestinal change d’activité. Les comparaisons de groupes associent son profil protéique à la taille du repas et à l’activité de neurones hypothalamiques. ClpB est un candidat parmi les signaux du microbiote. Son passage effectif de la lumière intestinale jusqu’au cerveau, son récepteur, sa contribution propre dans l’organisme et l’origine du signal basal restent à établir.
 
-![Figure 3 — Observations et liens hypothétiques de la régulation de la satiété](figures/satiete.svg)
+![Figure 5 — Observations et liens hypothétiques de la régulation de la satiété](figures/satiete.svg)
