@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_apprentissage_analyse-et-synthese-productions-vegetales_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Analyse et synthèse, productions végétales",
+    "annee": 2022
+  },
+  "questions": 2,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/app_sp_pv_2022.pdf",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/cr_de_correction_synthese.pdf",
+    "sujet_sha256": "c403a00c4b0e96185f15e89c925d77210cc3d721b707fa1b411ad53caa10a4a5",
+    "rapport_jury_sha256": "1c1222e28f26ab08094064abd927027d8647b192fe8ec661ec242fd86cc0fb1a"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Synthèse de l’article et développement technique rédigés intégralement dans les deux éditions. Lecture du sujet et du rapport de jury 2022."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Synthèse de l’article et développement technique rédigés intégralement dans les deux éditions."
+  }
+}
