@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_bcpst_modelisation-mathematique-et-informatique_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Modélisation mathématique et informatique",
+    "annee": 2019
+  },
+  "figures": [],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Toutes les questions du sujet sont traitées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_2019_version_finale.pdf",
+    "sujet_sha256": "49c077bd10dc0e83d39040c7059a30b67c64b4b14fe4b3a379f13a2216324ba0",
+    "references": [],
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/modelisation_mathematique_et_informatique_pub.pdf",
+    "rapport_sha256": "18232790206503da8b31fd9307a42723a665915f94f6e8a83e55d22056ab0ceb"
+  },
+  "questions": 23
+}
