@@ -6,7 +6,7 @@
 
 **Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
 
-**Couverture.** B12 identifie la liaison et les fonctions qui réagissent. C5 explique le critère de complexation sans application au mélange radioactif. D7 donne la relation anti sans représenter le produit 10 en perspective.
+**Couverture.** B12 identifie la liaison et les fonctions qui réagissent. C5 explique le critère de complexation sans application au mélange radioactif.
 
 ## A. Stéréochimie du pentapeptide
 
@@ -26,7 +26,7 @@ On reconnaît la guanidine de l’arginine, l’amine terminale de la lysine, le
 
 ### A4. Séquence
 
-En partant de l’arginine et en suivant les liaisons $\mathrm{C(O)-N}$ dans le sens de lecture du squelette, on trouve $\mathrm{cyclo(RGDyK)}$. Le $y$ minuscule représente la D-tyrosine. La chaîne latérale de la lysine reste extérieure au squelette cyclique.
+En partant de l’arginine et en suivant les liaisons $\mathrm{C(O)-N}$ dans le sens de lecture du squelette, on trouve **cyclo-RGDyK**. Le $y$ minuscule représente la D-tyrosine. La chaîne latérale de la lysine reste extérieure au squelette cyclique.
 
 ## B. Analyse du macrocycle
 
@@ -199,9 +199,17 @@ Le zinc est le réducteur, car $\mathrm{Zn}\to\mathrm{Zn^{2+}}+2e^-$. Le dériv�
 
 La bande à $554\ \mathrm{cm^{-1}}$, compatible avec C–Br dans 7, disparaît. Une bande à $1651\ \mathrm{cm^{-1}}$ compatible avec C=C apparaît dans 8. Le signal carbonyle proche de $1747\ \mathrm{cm^{-1}}$ demeure dans les deux molécules et ne permet pas, à lui seul, de les distinguer.
 
-### D7. Addition sur l’alcène — réponse partielle
+### D7. Addition sur l’alcène
 
-Le produit attendu est une bromhydrine. La liaison $\pi$ réagit avec le brome électrophile et forme un ion bromonium ponté positivement chargé. L’eau ouvre ce pont par attaque de la face opposée, puis l’oxonium est déprotoné. Br et OH sont ainsi en relation **anti** sur les deux anciens carbones de la double liaison. Cette réponse ne représente pas le produit 10 en perspective et n’attribue pas la configuration de chacun des centres.
+Les carbones de la double liaison sont C1, voisin de l’oxygène cyclique, et C2, voisin de C3–OAc. Le produit 10 est une **2-bromo-2-désoxyaldose** encore acétylée en O3, O4 et O6. Le nouveau OH est à C1 et Br à C2.
+
+1. Le doublet $\pi$ de C1=C2 attaque le brome électrophile du NBS. Les électrons de la liaison N–Br reviennent sur N. Un doublet de Br ferme le pont à trois centres C1–Br$^+$–C2, accompagné de l’anion succinimidate.
+2. Un doublet de l’eau attaque C1 par la face opposée au pont. La liaison C1–Br se rompt vers Br et la liaison C2–Br reste en place. L’oxygène du cycle stabilise le caractère oxocarbénium en C1 et favorise cette ouverture régiosélective. Le groupe introduit est d’abord $\mathrm{-OH_2^+}$.
+3. Un transfert de proton vers le succinimidate donne le OH anomérique et le succinimide neutres. Les charges se compensent à chaque étape et **l’addition de Br et OH est anti**.
+
+Dans la projection de la figure 7, le groupe $\mathrm{CH_2OAc}$ de C5 est en arrière du plan de la page. Si Br arrive de ce côté, Br en C2 se retrouve du même côté que ce groupe et OH en C1 du côté opposé : c’est la forme $\alpha$ de série D-manno, $(1S,2S)$. L’autre attaque faciale donne la forme $\beta$ de série D-gluco, $(1R,2R)$. Ce sont les produits directs d’ouverture. Les données sur le NBS fixent la relation trans, sans préciser la proportion entre les deux approches faciales.
+
+![Figure 4 — Deux ouvertures anti possibles. Coin plein vers le lecteur, coin hachuré à l’arrière. Au-dessus et au-dessous se rapportent aux faces du sucre en convention de Haworth.](figures/bromhydrines.svg)
 
 ### D8. Classe mécanistique
 
@@ -209,7 +217,7 @@ La première interaction de la liaison $\pi$ avec l’électrophile, suivie de l
 
 ### D9. Énergies des intermédiaires
 
-La figure 10 classe les intermédiaires par énergie croissante dans l’ordre int3, int1, int2. Int2 a une conformation de type bateau croisé, plus haute en énergie que celle de type chaise de int1. Entre les deux formes les plus basses, la disposition des substituants du cycle change. La comparaison doit porter sur l’ensemble des groupes axiaux et équatoriaux, donc sur les interactions stériques qui en résultent. Int3 est le minimum intermédiaire le plus bas du diagramme.
+La figure 10 classe les intermédiaires par énergie croissante dans l’ordre int3, int1, int2. Int2 a une conformation de type bateau croisé, plus haute en énergie que celle de type chaise de int1. Int1 et int3 présentent tous deux une géométrie de type chaise et conservent les mêmes orientations pour les groupes acétoxy et acétoxyméthyle. Le fluor porté par C2 est axial dans int1 et équatorial dans int3. La disposition équatoriale réduit les contacts 1,3-diaxiaux et concorde avec le niveau énergétique plus bas de int3.
 
 ### D10. Voie majoritaire
 
