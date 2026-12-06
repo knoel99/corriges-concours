@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="275" viewBox="0 0 740 275" role="img" aria-labelledby="titre">
+<title id="titre">Enveloppe d’un bacille à Gram positif en coupe</title>
+<rect width="740" height="275" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="16" fill="#1d3443">
+<text x="20" y="28">Milieu extérieur</text>
+<rect x="25" y="77" width="255" height="81" rx="4" fill="#f3d9b6" stroke="#8f5822"/>
+<path d="M26 95H278 M26 115H278 M26 136H278 M62 78V154 M120 78V154 M180 78V154 M239 78V154" stroke="#aa7037" stroke-width="2"/>
+<rect x="25" y="175" width="255" height="17" rx="2" fill="#c6d9e8" stroke="#385e78"/>
+<path d="M25 181H280" stroke="#567891" stroke-width="2"/>
+<path d="M80 114L70 99L79 82L68 68L76 49" stroke="#814c6f" fill="none" stroke-width="5"/>
+<path d="M208 181L198 159L208 140L198 122L208 103L198 82L207 59" stroke="#316750" fill="none" stroke-width="5"/>
+<circle cx="208" cy="181" r="5" fill="#316750"/>
+<path d="M77 50H310 M208 61H311 M280 131H310 M280 184H310" fill="none" stroke="#596b76"/>
+<text x="325" y="46">Acide téichoïque lié au peptidoglycane</text>
+<text x="325" y="75">Acide lipotéichoïque ancré dans la membrane</text>
+<text x="325" y="137">Paroi épaisse de peptidoglycane</text>
+<text x="325" y="190">Membrane cytoplasmique (bicouche)</text>
+<text x="20" y="237">Cytoplasme</text>
+</g></svg>
