@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---droit-public_2023",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Droit public",
+    "annee": 2023
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2298,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (brut) et du corrigé guidé à partir du sujet officiel et de son dossier de 11 documents (26 pages), les pages graphiques (fiches Handi-Pactes, annexe en chronogramme, extraits du Panorama de l'emploi territorial) lues sur rendu image, avec la note de cadrage et les rapports du jury cdg69 et cdg63 de la session 2023 ; aucune pièce n'est restée illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture du brut et du guidé contre le dossier, dont les pages lues sur rendu image, et contre les rapports du jury cdg69 et cdg63 de 2023. Corrections : références ramenées aux articles L. 826-1 à L. 826-5 du code général de la fonction publique et aux décrets cités par le dossier ; condition d'affection contractée pendant l'acquisition des droits limitée à l'invalidité étrangère au service ; développés de la GPEEC et des services d'appui au maintien dans l'emploi des travailleurs handicapés rectifiés ; formulations plus affirmatives que le dossier (aménagements « rares », financements du FIPHFP) ramenées à ses termes ; attribution de l'arrêt de 2007 précisée dans le guidé."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/2023_c_red_int_note_dp.pdf",
+    "sujet_sha256": "681dcc27b471f21d9ea32a852b6916d5fef7d969f8573c28bfeaf7ac61f211d1",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/rapport_jury_redacteur_2023.pdf",
+    "references": []
+  }
+}
