@@ -1,9 +1,9 @@
 {
   "slug": "centrale-supelec_mpi_physique-chimie-2_2024",
   "epreuve": {
-    "concours": "CentraleSupélec",
+    "concours": "Centrale-Supélec",
     "filiere": "MPI",
-    "matiere": "Physique-Chimie 2",
+    "matiere": "Physique-chimie 2",
     "annee": 2024
   },
   "questions": 48,
