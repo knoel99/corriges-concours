@@ -1,0 +1,85 @@
+{
+  "slug": "agro-veto_tb_biotechnologies_2015",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Biotechnologies",
+    "annee": 2015
+  },
+  "questions": 24,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/cellule.svg",
+      "question": "I1.2",
+      "legende": "Organisation cellulaire de la cyanobactérie."
+    },
+    {
+      "fichier": "figures/photosynthese.svg",
+      "question": "I1.4",
+      "legende": "Chaîne linéaire et production d’ATP."
+    },
+    {
+      "fichier": "figures/thrombine.svg",
+      "question": "II1.1",
+      "legende": "Schéma covalent de la thrombine mature."
+    },
+    {
+      "fichier": "figures/peptide.svg",
+      "question": "II1.3",
+      "legende": "Liaison peptidique entre deux résidus."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_sujet_ecrit_biotechnologies_2015_a_tb_.pdf",
+    "sujet_sha256": "13190551aeca8fcf6f049a8358bca90d39418d24d9d140848963c59390c7b0ff",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_rapport_biotechnologie_ecrit_a_tb2015.pdf",
+    "rapport_sha256": "febbf4075315640d3ae3a2a1f94140997e9511b4c9a320ce83ca753788d512e3"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "20 éléments entièrement traités sur 24. Questions non traitées : I2.1, I3.1, I3.2, I3.3."
+    }
+  ],
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "I1.1",
+      "I1.2",
+      "I1.3",
+      "I1.4",
+      "I2.2",
+      "I2.3",
+      "I2.4",
+      "II1.1",
+      "II1.2",
+      "II1.3",
+      "II1.4",
+      "II1.5",
+      "II1.6",
+      "II2.1",
+      "II2.2",
+      "II2.3.1",
+      "II2.3.2",
+      "II2.3.3",
+      "II2.4",
+      "II3"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [
+      "I2.1",
+      "I3.1",
+      "I3.2",
+      "I3.3"
+    ],
+    "perimetre": "20 éléments entièrement traités sur 24. Questions non traitées : I2.1, I3.1, I3.2, I3.3."
+  }
+}
