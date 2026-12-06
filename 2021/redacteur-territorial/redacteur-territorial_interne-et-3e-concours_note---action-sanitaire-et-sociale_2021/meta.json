@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---action-sanitaire-et-sociale_2021",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Action sanitaire et sociale",
+    "annee": 2021
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2299,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (corrigé brut) et du corrigé guidé à partir du sujet officiel (dossier de 7 documents, 25 pages, dont le guide de l'UNCCAS des pages 4 à 11 et les graphiques de la page 25 lus en image) et du rapport du jury cdg69 2021, complété par le rapport du jury cdg63 2021 ; tout le dossier a pu être lu, les valeurs des graphiques de la page 25 ne l'étant qu'approximativement."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture du brut et du guidé contre le sujet (7 documents ; pages 4 à 11 du guide de l'UNCCAS, 22, 23 et 25 lues en image) et les rapports du jury cdg69 et cdg63 2021 ; en-tête sans service et formule « petite commune » (5 000 ou 6 000 habitants selon le document) confirmés. Corrections de fidélité au dossier dans le brut (« invisibles », fichiers d'incidents, avis de la Cour, budget du microcrédit, communication, citation exacte) et dans le guidé (piège erroné sur les chiffres du surendettement, leçon du document 7, encadrés du guide de l'UNCCAS, consigne sur les noms, tableau documents × parties, attribution d'une citation du jury)."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/cdg69-r-int_3c-2021-sujet-note-ass.pdf",
+    "sujet_sha256": "aef34a0dd12a09bc95696d0cfccb5c3746ecf85d1da09877ace4054dd75f0ee4",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/c_red_2021_rapport_jury.pdf",
+    "references": []
+  }
+}
