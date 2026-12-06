@@ -1,0 +1,67 @@
+{
+  "slug": "agro-veto_tb_biotechnologies_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Biotechnologies",
+    "annee": 2018
+  },
+  "questions": 20,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/sandwich.svg",
+      "question": "Q3",
+      "legende": "Organisation du réactif révélateur et du marqueur."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/biotechnologies-atb_2018_bat_def.pdf",
+    "sujet_sha256": "ed1cd0ba8df39ad14df12bb82401ddaa724bae7c1138256b3fdc0655e623aac4",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_btk_tb_2018-1.pdf",
+    "rapport_sha256": "afca99ad446cf60e175af9296392481301f7420ae84368ea974b172d7f855bbe"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "10 éléments entièrement traités sur 20. Réponses partielles : Q11, Q17. Questions non traitées : Q1, Q12, Q13, Q14, Q15, Q18, Q19, Q20."
+    }
+  ],
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9",
+      "Q10",
+      "Q16"
+    ],
+    "questions_partiellement_traitees": [
+      "Q11",
+      "Q17"
+    ],
+    "questions_non_traitees": [
+      "Q1",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q18",
+      "Q19",
+      "Q20"
+    ],
+    "perimetre": "10 éléments entièrement traités sur 20. Réponses partielles : Q11, Q17. Questions non traitées : Q1, Q12, Q13, Q14, Q15, Q18, Q19, Q20."
+  }
+}
