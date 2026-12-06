@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---finances-budgets-et-intervention-economique_2019",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Finances, budgets et intervention économique",
+    "annee": 2019
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2286,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (brut) et du corrigé guidé à partir du sujet officiel, du dossier de 8 documents (28 pages) et du rapport du jury cdg69 2019 ; les pages en colonnes de La Gazette des communes ont été lues sur rendu image, et l’encadré de renvois masqué par le recadrage des pages 12 et 15 du PDF n’a pas été exploité."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture du brut et du guidé contre le dossier (pages en colonnes relues en image) et le rapport du jury : chiffres de la contractualisation attribués et datés (228 signataires au 30 juin 2018, 92 collectivités sous arrêté selon la Cour en septembre 2018), hausse de 2 % des dépenses de personnel attribuée à La Banque postale, analyse des charges de Lille et formulations des leviers alignées sur les sources. Citation du jury sur la gestion du temps, dont la portée générale n’est pas établie, remplacée par une observation générale vérifiée ; note resserrée pour rester sous 2 300 mots."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/notefinances.pdf",
+    "sujet_sha256": "8d6ff6cf23a7f3823cce37610a4c0688edc94497012df72b67dcee6df786edeb",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/cdg69-red-cc-2019-rpj.pdf",
+    "references": []
+  }
+}

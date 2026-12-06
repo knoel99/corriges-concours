@@ -1,0 +1,48 @@
+{
+  "slug": "redacteur-territorial_externe_questions---droit-civil_2021",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Externe",
+    "matiere": "Questions - Droit civil",
+    "annee": 2021
+  },
+  "questions": 8,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des réponses aux huit questions (corrigé brut et corrigé guidé), selon le droit en vigueur au 14 octobre 2021, à partir du sujet officiel de 2 pages, de la note de cadrage indicatif de l'épreuve et des rapports du jury cdg69 et cdg63 2021 ; aucune pièce n'est restée illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture des huit réponses (brut et guidé) contre le sujet officiel, les rapports du jury cdg69 et cdg63 2021 et le droit en vigueur au 14 octobre 2021 : énoncés, barème, articles, délais et citations du jury vérifiés. Corrections : condition de l'habilitation familiale mise à jour selon la loi du 23 mars 2019, compléments sur l'article 6-1, la proposition de loi sur l'adoption et la reconnaissance conjointe transitoire, compétence de l'article 89 et enregistrement notarial du PACS précisés ; la page service-public, qui décrit le droit actuel, est remplacée par les textes officiels de 2016, 2019 et 2021."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/cdg69-r-ext-2021-sujet-questions-droitcivil.pdf",
+    "sujet_sha256": "0563b35f2902ad64f9bfa0f53856236965577ab2ad86dbfec606d90099217782",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/c_red_2021_rapport_jury.pdf",
+    "references": [
+      "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043884384",
+      "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038261631",
+      "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033418805"
+    ]
+  }
+}

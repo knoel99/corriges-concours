@@ -1,0 +1,48 @@
+{
+  "slug": "redacteur-territorial_externe_questions---action-sanitaire-et-sociale_2021",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Externe",
+    "matiere": "Questions - Action sanitaire et sociale",
+    "annee": 2021
+  },
+  "questions": 8,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des réponses aux huit questions (corrigé brut et corrigé guidé), selon le droit en vigueur au 14 octobre 2021, date de l’épreuve, à partir du sujet officiel de 2 pages, de la note de cadrage de l’épreuve et des rapports du jury cdg69 et cdg63 2021 ; aucune pièce n’est restée illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture des huit réponses (brut et guidé) au droit du 14 octobre 2021, énoncés et barème contrôlés contre le sujet, citations et chiffres des rapports du jury cdg69 et cdg63 2021 vérifiés mot pour mot, régime du conseil de la vie sociale antérieur à la réforme de 2022, article L. 2143-3 du code général des collectivités territoriales et loi du 5 juillet 2000 contrôlés sur Légifrance dans leur version au 14 octobre 2021. Corrections : prestation de compensation du handicap limitée aux handicaps apparus avant soixante ans, conditions des examens osseux et orientation nationale des mineurs non accompagnés précisées (décision du magistrat, critères démographiques et d’éloignement), accompagnement de fin d’année scolaire des jeunes majeurs ajouté, introduction sur le conseil de la vie sociale rectifiée, intitulé inexact de l’ordonnance de 2014 supprimé et mission relative aux points d’arrêt prioritaires ajoutée, obligation d’une commune de moins de 5 000 habitants inscrite au schéma précisée ; encadré du jury de la question 6 reformulé sans guillemets étrangers au rapport ; références Légifrance ajoutées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/cdg69-r-ext-2021-sujet-questions-ass.pdf",
+    "sujet_sha256": "1cd4e3515bd03f0b9aa723572dab4d8aa3c3f9095e1bd005489363e495c012ac",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/c_red_2021_rapport_jury.pdf",
+    "references": [
+      "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074069/LEGISCTA000006190099/2021-10-14/",
+      "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039784305/2021-10-14/",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000583573/2021-10-14/"
+    ]
+  }
+}

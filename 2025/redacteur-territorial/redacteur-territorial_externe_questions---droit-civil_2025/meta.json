@@ -1,0 +1,47 @@
+{
+  "slug": "redacteur-territorial_externe_questions---droit-civil_2025",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Externe",
+    "matiere": "Questions - Droit civil",
+    "annee": 2025
+  },
+  "questions": 8,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des réponses aux huit questions (corrigé brut et corrigé guidé), selon le droit en vigueur au 16 octobre 2025, à partir du sujet officiel (2 pages), de la note de cadrage indicatif de l'épreuve, des rapports du jury cdg69 et cdg63 2025, de la circulaire du 3 juin 2022 relative au changement de nom et de la documentation de l'Insee sur les bulletins de PACS ; aucune pièce n'est restée illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Vérifiés : énoncés et barème, exactitude des huit réponses au 16 octobre 2025 (articles du code civil, du CGCT et du CG3P, circulaire du 3 juin 2022, décision du Conseil d'État n° 460100) et citations du jury. Corrigés : portée de la décision Commune de Biarritz, limitée à l'inapplicabilité de la directive « services » aux baux du domaine privé, et compétence de l'assemblée délibérante (Q5) ; commune d'enregistrement du PACS en cas d'empêchement grave (Q2) ; exclusion du divorce par consentement mutuel pour un époux protégé (Q3) ; résidence choisie du majeur en tutelle (Q8) ; temps de relecture du guidé."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/2025_r_ext_sujet_questions_dc.pdf",
+    "sujet_sha256": "35fba6ecf28e723dfd5cfec3fe1f569dc13006e9b7d9fba7805c6927b49a32dc",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/2025_rapport_jury_redacteur_0.pdf",
+    "references": [
+      "https://www.justice.gouv.fr/sites/default/files/migrations/portail/bo/2022/20220630/JUSC2215808C.pdf",
+      "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2022-12-02/460100"
+    ]
+  }
+}

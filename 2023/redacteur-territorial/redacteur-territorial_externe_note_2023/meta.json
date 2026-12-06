@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_externe_note_2023",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Externe",
+    "matiere": "Note",
+    "annee": 2023
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2300,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (corrigé brut) et du corrigé guidé à partir du sujet officiel (commande et dossier de 11 documents, 29 pages, lus en entier, pages graphiques comprises), de la note de cadrage nationale et du rapport du jury cdg69 2023 ; le rapport du CDG du Puy-de-Dôme 2023 a été lu mais n'a pas été utilisé, car il attribue à cette note un autre thème (la qualité de vie au travail, sujet de 2021)."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Vérification de chaque chiffre, date, règle et citation contre les 11 documents du dossier (pages graphiques 7, 20, 21, 26 et 27 relues en image), des statistiques et des citations du rapport du jury cdg69 2023 ; le rapport cdg63 2023, qui attribue à cette note le thème de 2021, reste écarté. Corrigés : les 86 villes au-delà de 10 % de vacance, présentées comme une part des 190 centres étudiés alors que la répartition n'en couvre que 155, les dates contradictoires de la déprise et du lancement de Petites villes de demain, la délégation du droit de préemption, la nature de la plateforme de Fontenay-sous-Bois et l'attribution du taux de vacance cité par Albi ; guidé corrigé sur les schémas du document 7 et aligné sur ces choix."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/2023_c_red_ext_note_metropole.pdf",
+    "sujet_sha256": "a056bfed79783df5671f9503a45bb91550a9c75f5821eaa393858e95831ab3a3",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/rapport_jury_redacteur_2023.pdf",
+    "references": []
+  }
+}

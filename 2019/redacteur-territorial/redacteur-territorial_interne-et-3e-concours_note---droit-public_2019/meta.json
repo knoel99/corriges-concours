@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---droit-public_2019",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Droit public",
+    "annee": 2019
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2277,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (brut) et du corrigé guidé à partir du sujet officiel, du dossier de 9 documents (22 pages) et du rapport du jury cdg69 2019 ; l’article de La Gazette des communes, mal restitué par l’extraction texte, a été lu sur rendu image."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture du brut et du guidé contre le dossier (articles en colonnes relus en image) et le rapport du jury : qualification du complément indemnitaire annuel rétablie d’après l’article 88 reproduit (plafond et critères à fixer par l’assemblée, montant individuel pouvant être nul) face au « facultatif » de la presse, divergences sur les recours de Suresnes explicitées, attributions corrigées (responsable d’un centre des finances publiques syndiquée à la CFDT, promesse du candidat Macron, propos du secrétaire d’État). Développements techniques sur l’IFSE et la NBI resserrés pour rester sous 2 300 mots ; plan et pièges du guidé alignés."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/notedp.pdf",
+    "sujet_sha256": "bb57ac0f247ff90335f4ba64c0a78648a06d0e6588299c7f6fadae8390fafb00",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/cdg69-red-cc-2019-rpj.pdf",
+    "references": []
+  }
+}

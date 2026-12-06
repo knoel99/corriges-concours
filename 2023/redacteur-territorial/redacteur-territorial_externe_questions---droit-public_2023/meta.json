@@ -1,0 +1,44 @@
+{
+  "slug": "redacteur-territorial_externe_questions---droit-public_2023",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Externe",
+    "matiere": "Questions - Droit public",
+    "annee": 2023
+  },
+  "questions": 6,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Corrigés brut et guidé des six questions, rédigés à partir du sujet officiel (2 pages, la troisième page du PDF étant blanche) et des rapports du jury cdg69 et cdg63 2023, en appliquant le droit en vigueur au 19 octobre 2023, date de l’épreuve."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture des six questions (énoncés, barème, droit au 19 octobre 2023, citations du jury cdg69 vérifiées mot pour mot), mesures de la loi 3DS contrôlées une à une. Corrections : retour de la compétence tourisme, transfert de compétences par certaines communes, CCAS, Cerema, saisine des chambres régionales des comptes et Collectivité européenne d’Alsace formulés plus exactement ; piège ajouté sur l’origine de l’expérimentation du RSA (loi de finances pour 2022)."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/2023_c_red_ext_q_dp.pdf",
+    "sujet_sha256": "fc48e88294c9055445e79d349e756050bf5a2f6dce70ad8e1133ac521dcacfea",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/rapport_jury_redacteur_2023.pdf",
+    "references": []
+  }
+}

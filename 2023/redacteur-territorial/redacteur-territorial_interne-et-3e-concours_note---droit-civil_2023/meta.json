@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---droit-civil_2023",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Droit civil",
+    "annee": 2023
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2281,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (brut) et du corrigé guidé à partir du sujet officiel et de son dossier de 12 documents (29 pages), dont les deux infographies du document 12 lues sur rendu image (les autres illustrations sont des photographies sans information), avec la note de cadrage et les rapports du jury cdg69 et cdg63 de la session 2023 ; aucune pièce n'est restée illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Vérification de chaque chiffre, date, nom et règle du brut et du guidé contre les douze documents du dossier (infographies des pages 27 et 28 relues sur image), la note de cadrage et les rapports du jury cdg69 et cdg63 2023 (citations exactes). Corrections : échéance du 1er janvier 2024, déduite de l'article L. 2335-16 et absente du dossier, remplacée par la règle d'inscription des stations au 1er janvier de chaque année ; aide par dispositif (8 000 à 20 000 euros, 21 000 euros au plus selon une autre pièce) présentée comme une seule mesure aux plafonds discordants ; contrat urgence titres mis au passé ; écarts entre pièces (dispositifs, titres produits, aides, délais, raccordement à la plateforme) explicités sans être tranchés ; Livarot, Lodève, Paris, pré-demande, moteur de recherche, enveloppe de 2022 et ordre des infographies rendus fidèles au dossier ; nombre de pages du dossier corrigé ; brut ramené à 2 294 mots."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/2023_c_red_int_note_dc.pdf",
+    "sujet_sha256": "b853d612136ea3650717bf485ed52a343809d34f099d8ba6af5272bcd14423db",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/rapport_jury_redacteur_2023.pdf",
+    "references": []
+  }
+}
