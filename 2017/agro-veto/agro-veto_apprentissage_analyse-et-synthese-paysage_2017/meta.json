@@ -1,0 +1,66 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_apprentissage_analyse-et-synthese-paysage_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Analyse et synthèse, paysage",
+    "annee": 2017
+  },
+  "questions": 2,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_paysage_page_1.pdf",
+    "sujet_sha256": "ffcc632bc48532666c1983b4698e28d163fad4ed846381a364a2bdf5ea108fd6",
+    "documents_complementaires": [
+      {
+        "titre": "Consignes communes",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/page-de-garde-analyse-synthese.pdf",
+        "sha256": "1026ca63b81277ec36dbfeca0dc37fa5f7dac9acd2cc1770e328c48a870f9baf"
+      },
+      {
+        "titre": "Document, page 2",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_paysage_page_2.pdf",
+        "sha256": "e16903ce1a80c4b2cfc3c2ef9131cc18250a8759c7c2b5a4361e62b1feb5845c"
+      },
+      {
+        "titre": "Document, page 3",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_paysage_page_3.pdf",
+        "sha256": "12dcbae251d9b9818d14b24407e5789a917b7eb9d8574a8c883832ac4977eebe"
+      },
+      {
+        "titre": "Document, page 4",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_paysage_page_4.pdf",
+        "sha256": "a4475d7ba16e3b3ba19f4c7e417f94845a9ced1ed49694671a2444c99e5cd249"
+      },
+      {
+        "titre": "Document, page 5",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_paysage_page_5.pdf",
+        "sha256": "0251b0f2e7b8ecba445fc29491fdd35ba83bc6bccda5a1f2d5202b0347dd1ea9"
+      },
+      {
+        "titre": "Document, page 6",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_paysage_page_6.pdf",
+        "sha256": "199be4e43a055e670db21027aaf45e82870634132e50cdf937f98e502e3c516d"
+      }
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Synthèse du document et développement illustré, rédigés dans les deux éditions."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Synthèse du document et développement illustré, rédigés dans les deux éditions."
+  }
+}
