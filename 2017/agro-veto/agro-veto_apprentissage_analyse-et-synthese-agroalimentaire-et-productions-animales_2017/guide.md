@@ -38,7 +38,7 @@ Une laiterie qui valorise le pâturage doit définir la qualité qu’elle souha
 
 Supposons deux laits contenant chacun 40 g de matière grasse par litre. Si une famille d’acides gras représente respectivement 3 % et 4 % de cette matière, la concentration correspondante est de 1,2 et 1,6 g par litre dans cet exemple simplifié. Une prime fondée uniquement sur les 40 g ne rémunérerait pas cette différence. Un cahier des charges peut donc combiner un critère de pratique, établi par les calendriers de pâturage et les rations, avec des analyses de composition sur des prélèvements représentatifs.
 
-Le projet doit toutefois intégrer les coûts du parcellaire, la météo et la disponibilité hivernale du fourrage. Il faut préciser les règles en cas d’aléa et valoriser séparément le lait collecté sous contrat si la promesse le demande. Le consommateur saura alors quelle propriété est contrôlée, l’éleveur quelle pratique est payée et le transformateur quelle matière il dispose réellement à la vente.
+Le projet doit toutefois intégrer les coûts du parcellaire, la météo et la disponibilité hivernale du fourrage. Il faut préciser les règles en cas d’aléa et valoriser séparément le lait collecté sous contrat si la promesse le demande. Le consommateur saura alors quelle propriété est contrôlée, l’éleveur quelle pratique est payée et le transformateur quelle matière il peut effectivement proposer à la vente.
 
 ## Références
 

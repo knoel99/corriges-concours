@@ -8,7 +8,7 @@ La page de garde commune énumère cinq options. Le candidat rédige en deux heu
 
 ## Agroalimentaire
 
-### Première partie— Analyse et synthèse
+### Première partie — Analyse et synthèse
 
 La fiche de la FAO sur la contribution des insectes à la sécurité alimentaire rappelle que leur consommation appartient déjà aux pratiques de nombreuses régions du monde. Les insectes peuvent compléter les régimes humains ou entrer dans les aliments pour animaux. Le dossier associe trois questions : leur intérêt nutritionnel, leur usage des ressources et les revenus que l’activité peut procurer.
 
@@ -28,7 +28,7 @@ Avant de choisir une filière, il faut encore vérifier l’origine de la ration
 
 ## Environnement
 
-### Première partie— Analyse et synthèse
+### Première partie — Analyse et synthèse
 
 Dans « Vers une gestion adaptative des forêts », les auteurs traitent d’un écosystème dont les temps de renouvellement sont longs face à l’évolution rapide du climat. Les forêts portent aussi l’empreinte des usages anciens, des reboisements et des événements extrêmes. Une modification observée aujourd’hui peut donc avoir plusieurs causes. Le dépérissement d’un arbre ne s’explique pas toujours par un seul été sec.
 
@@ -48,7 +48,7 @@ Le gestionnaire fixe à l’avance des moments de réexamen et conserve de la di
 
 ## Paysage
 
-### Première partie— Analyse et synthèse
+### Première partie — Analyse et synthèse
 
 Pour Pierre Donadieu, faire place à la nature en ville oblige à interroger ce que les citadins nomment nature et ceux qui décident de sa forme. Elle inclut jardins, arbres, cultures, eau et organismes spontanés. Une tradition d’ornement et d’hygiène a longtemps privilégié les espaces plantés, composés et entretenus. Une végétation spontanée peut au contraire être perçue comme un signe d’abandon, même lorsqu’elle présente un intérêt écologique.
 
@@ -68,7 +68,7 @@ Sur 2 hectares, réserver 0,8 hectare à la fauche tardive place 40 % du parc so
 
 ## Productions animales
 
-### Première partie— Analyse et synthèse
+### Première partie — Analyse et synthèse
 
 « Accompagner l’adaptation de l’élevage » part d’une double relation. Les élevages participent aux émissions de gaz à effet de serre, et ils sont eux-mêmes affectés par la chaleur et le changement de régime des précipitations. Supprimer toute production animale effacerait aussi la capacité des herbivores à utiliser des fourrages peu valorisables directement par les humains et les fonctions économiques de l’activité.
 
@@ -88,7 +88,7 @@ L’autonomie ainsi gagnée réduit l’exposition à une hausse du prix des ach
 
 ## Productions végétales
 
-### Première partie— Analyse et synthèse
+### Première partie — Analyse et synthèse
 
 Dans « Les défis de l’agriculture », le changement climatique apparaît à la fois comme une contrainte pour les cultures et comme une raison de réduire les émissions agricoles. Les dates de certains stades se décalent déjà. Une concentration accrue en dioxyde de carbone peut favoriser la production dans certaines conditions, mais chaleur, déficit en eau et épisodes extrêmes peuvent limiter fortement cet effet. Les rendements ne réagissent pas de manière uniforme selon les régions ou les espèces.
 

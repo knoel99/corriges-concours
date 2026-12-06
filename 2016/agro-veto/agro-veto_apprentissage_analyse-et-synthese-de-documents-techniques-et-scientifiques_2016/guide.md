@@ -8,7 +8,7 @@ La page de garde commune énumère cinq options. Le candidat rédige en deux heu
 
 ## Agroalimentaire
 
-### Première partie— Analyse et synthèse
+### Première partie — Analyse et synthèse
 
 > [!INDICATION]
 > Pourquoi un rendement ou une teneur en protéines ne suffit-il pas à qualifier toute une filière ?
@@ -44,7 +44,7 @@ Avant de choisir une filière, il faut encore vérifier l’origine de la ration
 
 ## Environnement
 
-### Première partie— Analyse et synthèse
+### Première partie — Analyse et synthèse
 
 > [!INDICATION]
 > Quels facteurs, en dehors du climat récent, peuvent expliquer l’état d’un peuplement ?
@@ -80,7 +80,7 @@ Le gestionnaire fixe à l’avance des moments de réexamen et conserve de la di
 
 ## Paysage
 
-### Première partie— Analyse et synthèse
+### Première partie — Analyse et synthèse
 
 > [!INDICATION]
 > Pourquoi un espace jugé mal entretenu par un promeneur peut-il intéresser un écologue ?
@@ -116,7 +116,7 @@ Sur 2 hectares, réserver 0,8 hectare à la fauche tardive place 40 % du parc so
 
 ## Productions animales
 
-### Première partie— Analyse et synthèse
+### Première partie — Analyse et synthèse
 
 > [!INDICATION]
 > Pourquoi l’élevage est-il à la fois source d’émissions et activité exposée au climat ?
@@ -152,7 +152,7 @@ L’autonomie ainsi gagnée réduit l’exposition à une hausse du prix des ach
 
 ## Productions végétales
 
-### Première partie— Analyse et synthèse
+### Première partie — Analyse et synthèse
 
 > [!INDICATION]
 > Comment distinguer un changement du calendrier de la culture d’une amélioration de sa tolérance propre ?
