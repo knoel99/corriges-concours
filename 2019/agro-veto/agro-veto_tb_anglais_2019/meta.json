@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_anglais_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Anglais",
+    "annee": 2019
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Traduction intégrale du titre et du thème, compréhension du problème éthique présenté dans l’article et essai sur les limites de la recherche."
+  },
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/atb2019-anglais_pour_site_scav.pdf",
+    "sujet_sha256": "941bdc051058ba1b06c2bcc4aa18934c91ec6cc05029775a67c8d85037982d47",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_a_tb_anglais_pub.pdf",
+    "rapport_jury_sha256": "7acd19e41b1a15460d4a5cafed7ce093e7afa1c8076ac53fa6379ce5e37ef647"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale du titre et du thème, compréhension du problème éthique présenté dans l’article et essai sur les limites de la recherche."
+    }
+  ]
+}
