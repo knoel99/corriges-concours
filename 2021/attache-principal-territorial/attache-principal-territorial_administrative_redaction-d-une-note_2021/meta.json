@@ -1,0 +1,45 @@
+{
+  "slug": "attache-principal-territorial_administrative_redaction-d-une-note_2021",
+  "epreuve": {
+    "concours": "Attaché principal territorial",
+    "filiere": "Administrative",
+    "matiere": "Rédaction d'une note",
+    "annee": 2021
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 1728,
+  "redaction": "IA (grok-4.7), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction de la note et du guidé à partir du sujet officiel 2021, miroir CDG Auvergne-Rhône-Alpes. Pas de rapport de jury."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": "grok-4.7",
+      "fournisseur": "spacexsi",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Vérification des effectifs d'Admiville, des pourcentages du baromètre DJEPVA et de la distinction entre hausse des sorties après 40 ans et fréquentation déjà élevée des jeunes. Décompte des mots."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/file/9357/download?token=5cemK1Pn",
+    "sujet_sha256": "4459569badecfac9390be6e0cedf2532b7ad73ed8ffb44fb8549d6f955531067",
+    "references": [
+      "https://www.cdg31.fr/sites/default/files/file/file/ep_attache_ppal_annales_note_2021.pdf"
+    ]
+  }
+}
