@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="780" height="185" viewBox="0 0 780 185"><title>Régulation en boucle fermée</title><rect width="780" height="185" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<rect x="8" y="36" width="140" height="62" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="78.0" y="73.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Consigne</text>
+<path d="M149 66 H177" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="179" y="36" width="173" height="62" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="265.5" y="62.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Comparateur</text>
+<text x="265.5" y="84.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">et régulateur</text>
+<path d="M354 66 H383" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="386" y="36" width="166" height="62" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="469.0" y="62.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Actionneur</text>
+<text x="469.0" y="84.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">transfert d’O₂</text>
+<path d="M553 66 H581" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="584" y="36" width="181" height="62" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="674.5" y="62.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Milieu</text>
+<text x="674.5" y="84.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">sonde à O₂</text>
+<path d="M671 100 V143 H270 V102" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<text x="477" y="166" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">Retour de la mesure</text>
+</svg>
