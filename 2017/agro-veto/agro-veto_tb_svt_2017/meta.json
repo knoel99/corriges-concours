@@ -1,0 +1,37 @@
+{
+  "slug": "agro-veto_tb_svt_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "SVT",
+    "annee": 2017
+  },
+  "questions": 19,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/bilan-anhydrobiose.svg",
+      "question": "Schéma-bilan des thèmes 2.1 et 2.2",
+      "legende": "Réponses à la déshydratation et à la réhydratation."
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les cinq questions de géologie, les analyses des documents 2.1 à 2.5, le schéma-bilan et les trois questions de phylogénie sont traités. Le découpage distingue 19 réponses et analyses documentaires."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-svt-cpge-tb-2017.pdf",
+    "sujet_sha256": "65a9aaec91e7b44a706991c9eeb81b0c598f17a5ccb56828f45b23f1b221748c",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-svt-cpge-tb-2017.pdf",
+    "rapport_sha256": "a7f2e0805237941c8b2a9cf593ac348952d32ec66c19899964555ae4d5d5a78b"
+  }
+}
