@@ -1,0 +1,66 @@
+{
+  "slug": "agro-veto_licence_biologie_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Biologie",
+    "annee": 2020
+  },
+  "questions": 16,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/temperature.svg",
+      "question": "3",
+      "legende": "Comparaison contrôlée des vitesses initiales."
+    },
+    {
+      "fichier": "figures/codon.svg",
+      "question": "9",
+      "legende": "Conséquence de l’allèle portant un codon stop."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/b-b20-sujet_principal-biologie-scav_0.pdf",
+    "sujet_sha256": "d0c6e28cc58931031c978d403716c9cb9007c1ba95714732b5f5828c7b7819dc",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_conc_b_2020_biologie_0.pdf",
+    "rapport_sha256": "32901af6a3c3021ade8c65913b2b006076477e936286856c936c59b2c568bf49"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "16 éléments entièrement traités sur 16."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Synthèse",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "16 éléments entièrement traités sur 16."
+  }
+}
