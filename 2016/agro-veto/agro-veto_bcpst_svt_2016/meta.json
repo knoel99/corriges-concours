@@ -1,0 +1,102 @@
+{
+  "slug": "agro-veto_bcpst_svt_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "SVT sur documents",
+    "annee": 2016
+  },
+  "intitule": "Himalaya-Tibet et couleur des fleurs, de la synthèse des pigments à la reproduction",
+  "questions": 28,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-ecrit-svt-sur-support-de-documents-biologie%29-2016_0.pdf",
+    "sujet_sha256": "22dc4becc52d9ef2fb4f12f96c67014282b6082403eaff9a166f8e58050fa256",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-epreuve-ecrite-de-svt-support-de-docs-2016_0.pdf",
+    "rapport_sha256": "5e9011bc2bc41bd599d9d32aeaa64b7356340216890de4df8686191cc34839b9",
+    "annexe1": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-ecrit-svt-sur-support-de-documents-geologie%29-2016_0.pdf",
+    "annexe1_sha256": "532f2c6096a0e3b4678f919882b69acde0a8802da3794e02f72d11d74d7a82a5"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "G7",
+      "G8",
+      "G9",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16",
+      "G17",
+      "G18",
+      "G19",
+      "B1.1",
+      "B1.2",
+      "B1.3",
+      "B1bilan",
+      "B2.1",
+      "B2.2",
+      "B2.3",
+      "B2.4",
+      "B2bilan"
+    ],
+    "questions_non_traitees": [],
+    "precision": "Les 19 questions de géologie, les sept groupes documentaires et les deux bilans de biologie sont traités. Les schémas sont des reconstructions originales."
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions sur le sujet et le rapport du jury, lectures des documents et vérification des calculs."
+    }
+  ],
+  "figures": [
+    {
+      "fichier": "figures/plaques.svg",
+      "question": "G1",
+      "legende": "Plaques autour de l’Inde"
+    },
+    {
+      "fichier": "figures/mousson.svg",
+      "question": "G10",
+      "legende": "Vents de surface sur l’Inde, sens dominants"
+    },
+    {
+      "fichier": "figures/gradient.svg",
+      "question": "G15",
+      "legende": "Gradient régional, reconstruction approximative des pics"
+    },
+    {
+      "fichier": "figures/frise.svg",
+      "question": "G19",
+      "legende": "Chronologie et marqueurs de la construction himalayenne"
+    },
+    {
+      "fichier": "figures/regulation.svg",
+      "question": "B2.4",
+      "legende": "Prédictions pour les voies de régulation directe et indirecte"
+    },
+    {
+      "fichier": "figures/couleur.svg",
+      "question": "B2bilan",
+      "legende": "Quantité de pigments et acidité de la vacuole"
+    }
+  ]
+}
