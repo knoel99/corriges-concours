@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_anglais_2015",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Anglais",
+    "annee": 2015
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois de l’écrit TB, à partir du sujet et du rapport propres à la session."
+  },
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_lv_a_tb_2015-2_0.pdf",
+    "sujet_sha256": "4cce246314f0e5436d1a4dd13929127eb455c4a224ea1f323aa6e241e658d62a",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_rapport_anglais_tb_ecrit_2015_0.pdf",
+    "rapport_jury_sha256": "032047da4470f912cf157552ddc5f6206a38d97d8a7f18083fc95cadfde08a49"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Trois parties sur trois de l’écrit TB, à partir du sujet et du rapport propres à la session."
+    }
+  ]
+}
