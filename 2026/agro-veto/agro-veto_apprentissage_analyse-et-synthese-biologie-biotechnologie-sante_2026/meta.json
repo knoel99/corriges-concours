@@ -1,0 +1,30 @@
+{
+  "slug": "agro-veto_apprentissage_analyse-et-synthese-biologie-biotechnologie-sante_2026",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Analyse et synthèse, biologie biotechnologie santé",
+    "annee": 2026
+  },
+  "questions": 2,
+  "redaction": "IA (Codex, famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2026-03/app_0126_bs_sp.pdf",
+    "sujet_sha256": "73d7400e645932edf7c3be3e14a28dea667ddfc6ce4da0c07d8e8a1c8dae5be3"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Deux éditions des deux parties du cahier BS, commun aux voies Apprentissage, BTSA-BTS et BUT. Synthèse de l’essai de Valiorgue et développement thématique. Sujet officiel vérifié."
+    }
+  ]
+}
