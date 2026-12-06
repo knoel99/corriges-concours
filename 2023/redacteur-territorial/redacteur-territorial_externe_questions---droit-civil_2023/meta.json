@@ -1,0 +1,50 @@
+{
+  "slug": "redacteur-territorial_externe_questions---droit-civil_2023",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Externe",
+    "matiere": "Questions - Droit civil",
+    "annee": 2023
+  },
+  "questions": 6,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des réponses aux six questions (corrigé brut et corrigé guidé), selon le droit en vigueur au 19 octobre 2023, à partir du sujet officiel (annoncé sur 2 pages ; le PDF compte une troisième page, blanche), de la note de cadrage indicatif de l'épreuve, des rapports du jury cdg69 et cdg63 2023, du texte de la loi n° 2022-219 et de la documentation de l'Insee sur les bulletins statistiques de l'état civil ; aucune pièce n'est restée illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Vérifiés : énoncés et barème, exactitude des six réponses au 19 octobre 2023 (loi n° 2022-219, articles du code civil sur la tutelle, article 109 de la loi n° 2019-222, documentation de l'Insee) et citations du jury. Corrigés : trois titres de la loi de 2022 et organisme chargé d'accompagner l'adoption internationale (Q1) ; régime transitoire du contrôle des comptes de tutelle, encore assuré par le greffe en octobre 2023, compte de fin de mission et acceptation pure et simple d'une succession (Q3) ; présentation des citations générales du jury et gestion du temps dans le guidé."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/2023_c_red_ext_q_dc.pdf",
+    "sujet_sha256": "757bd20c47f4cf863ae676451a4a01935f5f62d50dc7b737ed9aede99ffc406f",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/rapport_jury_redacteur_2023.pdf",
+    "references": [
+      "https://www.legifrance.gouv.fr/eli/loi/2022/2/21/2022-219/jo/texte",
+      "https://www.insee.fr/fr/information/1303477",
+      "https://www.insee.fr/fr/information/6526525",
+      "https://www.insee.fr/fr/statistiques/fichier/1303477/ModalitesEchangesCommunesInsee_2023.pdf",
+      "https://www.legifrance.gouv.fr/eli/loi/2019/3/23/JUST1806695L/jo/article_109"
+    ]
+  }
+}

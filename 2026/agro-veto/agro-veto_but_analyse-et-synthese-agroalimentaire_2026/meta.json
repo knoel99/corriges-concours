@@ -1,0 +1,30 @@
+{
+  "slug": "agro-veto_but_analyse-et-synthese-agroalimentaire_2026",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BUT",
+    "matiere": "Analyse et synthèse, agroalimentaire",
+    "annee": 2026
+  },
+  "questions": 2,
+  "redaction": "IA (Codex, famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2026-03/app_0126_aa_sp.pdf",
+    "sujet_sha256": "5ef96908f4bf1c2a1af42f1ab65f361792257f63bef91385333b36c31dc93a3d"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Deux éditions des deux parties du cahier AA, commun aux voies Apprentissage, BTSA-BTS et BUT. Synthèse de l’essai de Valiorgue et développement thématique. Sujet officiel vérifié."
+    }
+  ]
+}

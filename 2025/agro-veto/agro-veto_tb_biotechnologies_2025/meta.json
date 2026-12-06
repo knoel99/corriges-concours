@@ -1,0 +1,46 @@
+{
+  "slug": "agro-veto_tb_biotechnologies_2025",
+  "version_gabarit_pdf": 2,
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Biotechnologies",
+    "annee": 2025
+  },
+  "questions": 29,
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "Cette édition partielle traite 10 des 29 questions du cahier. Elle couvre les questions 3, 4, 18, 21 et 24 à 29."
+  },
+  "figures": [
+    {
+      "fichier": "figures/denaturation-sds.svg",
+      "question": "Q24",
+      "legende": "Dénaturation par le SDS"
+    },
+    {
+      "fichier": "figures/lecture-elisa.svg",
+      "question": "Q27",
+      "legende": "Révélation avant et après ajout de SDS"
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/tb_0325_sp.pdf",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_concours_cpge_tb_2025_ecrit_de_biotechnologies.pdf",
+    "sujet_sha256": "4e2af4fd9f7cc5dad429f356cd4c377a8c630f821766072121cbdb9dbab65ca2",
+    "rapport_jury_sha256": "9b0826b87fd1f49c67466408ee5d4625d63a3c2edf883a364514371315ab482a"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Cette édition partielle traite 10 des 29 questions du cahier. Elle couvre les questions 3, 4, 18, 21 et 24 à 29."
+    }
+  ]
+}

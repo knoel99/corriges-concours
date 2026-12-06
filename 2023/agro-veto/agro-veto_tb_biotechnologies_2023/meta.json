@@ -1,0 +1,41 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_biotechnologies_2023",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Biotechnologies",
+    "annee": 2023
+  },
+  "questions": 27,
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "Édition partielle. Douze questions traitées sur vingt-sept, Q1, Q13, Q14 et Q16 à Q24."
+  },
+  "figures": [
+    {
+      "fichier": "figures/elisa-indirect.svg",
+      "question": "Q16",
+      "legende": "Reconnaissance des anticorps et révélation du signal."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/atb_sp_0323_biotech.pdf",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_btk_a-tb_2023_pub.pdf",
+    "sujet_sha256": "319d9f9ee82da992acacd37c38d3a4a485c2f5594f58d9cf05a4888d4ddae0b6",
+    "rapport_jury_sha256": "3bca93525dad0e44dbbaad2b22ece2b15c7aff59c3a9a7a9a4c1ad36496ce710"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "modifications": true,
+      "date": "2026-12-05",
+      "perimetre": "Édition partielle. Douze questions traitées sur vingt-sept, Q1, Q13, Q14 et Q16 à Q24."
+    }
+  ]
+}

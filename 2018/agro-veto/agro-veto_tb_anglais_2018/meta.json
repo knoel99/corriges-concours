@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_anglais_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Anglais",
+    "annee": 2018
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Traduction du titre et du passage sur les sodas, compréhension et essai sur les conditions d’un échange d’idées."
+  },
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/anglais_principal_2018_tb.pdf",
+    "sujet_sha256": "7ee240f05a98d9cfd7e964ffcd1dc52741cbf4154e8a89ee412de29c66c5a759",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_ecrit_anglais_tb_2018.pdf",
+    "rapport_jury_sha256": "cfa610a2ee288df8596fcd027c7467c25b2a2eb9995a7c287dd2b68dac7c0a2b"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction du titre et du passage sur les sodas, compréhension et essai sur les conditions d’un échange d’idées."
+    }
+  ]
+}

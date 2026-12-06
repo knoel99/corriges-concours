@@ -1,0 +1,46 @@
+{
+  "slug": "agro-veto_tb_svt_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "SVT",
+    "annee": 2018
+  },
+  "questions": 19,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/q1-digestion.svg",
+      "question": "1",
+      "legende": "Tube digestif de la vache."
+    },
+    {
+      "fichier": "figures/q10-interactions.svg",
+      "question": "10",
+      "legende": "Échanges entre organismes du rumen."
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Édition partielle couvrant le thème 1 en entier (questions 1 à 10), ainsi que les questions 11 et 18 sur l’histologie et la prévention. Les questions 12 à 17 et 19 ne sont pas traitées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-svt-cpge-tb-2018.pdf",
+    "sujet_sha256": "530c6da15dfd02fe7ce46e815ee868c46a14d5b9558a9ee2460060dfc6bf77d4",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-svt-cpge-tb-2018.pdf",
+    "rapport_sha256": "78b8bf865e52541d7515f93851c581ecde5dc49fedd59c528a1caf4975cfd81c"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "Édition partielle couvrant le thème 1 en entier (questions 1 à 10), ainsi que les questions 11 et 18 sur l’histologie et la prévention. Les questions 12 à 17 et 19 ne sont pas traitées."
+  }
+}

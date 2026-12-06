@@ -2,6 +2,8 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+
 Épreuve de 2 heures, sans calculatrice ni document. Trois exercices totalement indépendants.
 
 ## Exercice d'Algèbre
@@ -303,7 +305,7 @@ $$\boxed{I_n\underset{n\to+\infty}{\sim}\frac en.}$$
 
 ## Exercice de Probabilités
 
-Pour tout $i\ge1$, l'urne ne contenant que des boules vertes et une rouge, $V_i=\overline{R_i}$.
+Dans la première partie, on arrête les tirages dès que la rouge sort. Si elle sort au premier tirage, ni $V_2$ ni $R_2$ ne se réalise. Ces deux événements forment une partition de $V_1$, l’événement qui permet d’atteindre le deuxième tirage.
 
 ### Partie 1
 

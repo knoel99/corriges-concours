@@ -1,0 +1,30 @@
+{
+  "slug": "agro-veto_btsa-bts_analyse-et-synthese-environnement_2026",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BTSA-BTS",
+    "matiere": "Analyse et synthèse, environnement",
+    "annee": 2026
+  },
+  "questions": 2,
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2026-03/app_0126_en_sp.pdf",
+    "sujet_sha256": "6657c0c703188a3dfdd5913bc4ac7c16cea4a82d58700f3d010067bfaf321418",
+    "references": []
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Deux parties traitées à partir des six pages numérotées de Philippe Pointereau. Développement sur les transferts de particules et de nitrates dans un bassin versant."
+    }
+  ]
+}

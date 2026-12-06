@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_but_analyse-et-synthese-biologie-biotechnologie-sante_2025",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BUT",
+    "matiere": "Analyse et synthèse, biologie biotechnologie santé",
+    "annee": 2025
+  },
+  "questions": 2,
+  "redaction": "IA (Codex, famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/app_0125_bs_sp.pdf",
+    "sujet_sha256": "f4295d65c256837da58ca82269b889c9daf4bce21ea27a1e14f9d7915f7a1557",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_analyse_et_synthese-btsa_but_app_0.pdf",
+    "rapport_sha256": "cee64da10203143a287afa8220dacb22742cf023183daba8a6c4570e6868b9a2"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Deux éditions des deux parties du cahier BS après lecture du sujet et du bilan 2025 commun aux voies BTSA-BTS, BUT et Apprentissage."
+    }
+  ]
+}

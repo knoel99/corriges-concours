@@ -1,0 +1,85 @@
+{
+  "slug": "agro-veto_licence_chimie_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Chimie",
+    "annee": 2019
+  },
+  "questions": 38,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/acide.svg",
+      "question": "C2",
+      "legende": "Domaines de prédominance entre pH 0 et 14."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_v5_0.pdf",
+    "sujet_sha256": "ba3b12660cf49fa27f90c0f6681593f7c52db32b17c210fd09d07eba55bcc83b",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/19.pdf",
+    "rapport_sha256": "770d77a218799ca6f26c3aed8a4c4c2dd5c3fae8efe7612984e02e3ebf3a9f53"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "30 éléments entièrement traités sur 38. Réponses partielles : C15. Questions non traitées : B1, B3, B5, B7, B8, B9, C7."
+    }
+  ],
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8",
+      "B2",
+      "B4",
+      "B6",
+      "B10",
+      "B11",
+      "B12",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C16",
+      "C17",
+      "C18"
+    ],
+    "questions_partiellement_traitees": [
+      "C15"
+    ],
+    "questions_non_traitees": [
+      "B1",
+      "B3",
+      "B5",
+      "B7",
+      "B8",
+      "B9",
+      "C7"
+    ],
+    "perimetre": "30 éléments entièrement traités sur 38. Réponses partielles : C15. Questions non traitées : B1, B3, B5, B7, B8, B9, C7."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---droit-civil_2019",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Droit civil",
+    "annee": 2019
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2294,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (brut) et du corrigé guidé à partir du sujet officiel 2019 et de son dossier de 12 documents (sujet de 25 pages, entièrement textuel), avec la note de cadrage et le rapport du jury cdg69 2019 ; aucune pièce n’est restée illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture de la note et du guidé contre le sujet de 25 pages, le cadrage et le rapport du jury cdg69 2019 : chaque erreur ou contradiction des pièces (juridiction, saisine facultative, durée du sursis, auteur de l’opposition, code et peines de l’article L. 623-1, chiffres) vérifiée contre les textes du dossier. Corrigés : règle de la circulaire de 2010 présentée comme en vigueur, trame d’audition omise, affirmations sans appui, citation du jury tirée du concours externe reformulée, tableau documents × parties ; le guidé signale désormais les erreurs de la presse et les incohérences de la circulaire."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/notedc.pdf",
+    "sujet_sha256": "0f63b934eb2736f2746ef861e3463dc7ab9360f00c0ef14cb1e2d04fba56e155",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/cdg69-red-cc-2019-rpj.pdf",
+    "references": []
+  }
+}

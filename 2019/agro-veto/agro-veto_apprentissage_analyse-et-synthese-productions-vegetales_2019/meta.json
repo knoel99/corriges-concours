@@ -1,0 +1,34 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_apprentissage_analyse-et-synthese-productions-vegetales_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Analyse et synthèse, productions végétales",
+    "annee": 2019
+  },
+  "questions": 2,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_productions_vegetales.pdf",
+    "sujet_sha256": "6a2035bef2380dc5e5a691b0e3c9e5867137bc2318e983a170ac01f4ccef96ed"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Synthèse du document et développement illustré, rédigés dans les deux éditions."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Synthèse du document et développement illustré, rédigés dans les deux éditions."
+  }
+}

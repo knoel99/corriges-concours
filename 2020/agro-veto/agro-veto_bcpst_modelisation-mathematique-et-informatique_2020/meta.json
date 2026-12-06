@@ -1,0 +1,38 @@
+{
+  "slug": "agro-veto_bcpst_modelisation-mathematique-et-informatique_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Modélisation mathématique et informatique",
+    "annee": 2020
+  },
+  "figures": [
+    {
+      "fichier": "figures/temperature.svg",
+      "question": "1.5a–c",
+      "legende": "Écart de température de l’eau, minimum et franchissement définitif du seuil."
+    }
+  ],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Toutes les questions du sujet sont traitées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a_bcpst-0220-sujet_principal-mmi-scav.pdf",
+    "sujet_sha256": "e3e0da3e9e759aff8d3f942ae0964c2878bbb1c92cde2aea935d769c6ef84131",
+    "references": [],
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/mmi-session_2020.pdf",
+    "rapport_sha256": "ff0b42c79a128bde4642a55b4ddd97b53f8566a50f16c3dc4f297d7fb978547c"
+  },
+  "questions": 38
+}

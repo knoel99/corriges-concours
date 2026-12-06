@@ -1,0 +1,33 @@
+{
+  "slug": "agro-veto_btsa-bts_analyse-et-synthese-productions-animales_2025",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BTSA-BTS",
+    "matiere": "Analyse et synthèse, productions animales",
+    "annee": 2025
+  },
+  "questions": 2,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction des deux parties à partir des cinq pages du reportage et lecture du rapport commun 2025. Développement spécifique à la thématique productions animales."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/app_0125_pa_sp_1__0.pdf",
+    "sujet_sha256": "d09b60a8f69d03425f802de2bb84eab3cc964661ff070165271c47b7dbd91c4e",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_analyse_et_synthese-btsa_but_app_0.pdf",
+    "rapport_sha256": "cee64da10203143a287afa8220dacb22742cf023183daba8a6c4570e6868b9a2",
+    "references": []
+  }
+}

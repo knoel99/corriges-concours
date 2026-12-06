@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---droit-civil_2021",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Droit civil",
+    "annee": 2021
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2287,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (brut) et du corrigé guidé à partir du sujet officiel, du dossier de 10 documents (21 pages) et des rapports du jury cdg69 et cdg63 2021 ; le document 8, illisible dans l’extraction texte, a été lu sur le rendu image des pages 14 à 18."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Brut et guidé vérifiés contre le sujet, les 10 documents (document 8 relu sur image, pages 14 à 18) et les rapports cdg69 et cdg63 2021 (citations exactes). Corrigés : transcription des actes de GPA attribuée à tort au service, discordance juge/notaire sur l’acte de notoriété signalée sans être tranchée, projet de loi relatif à la bioéthique daté de juillet 2021 (statut réel précisé dans le guidé), issue du débat sur le mode d’établissement ajoutée, doublon et formulations."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/cdg69-r-int_3c-2021-sujet-note-droitcivil.pdf",
+    "sujet_sha256": "12cda57e2e8b6dd2357d4d141dd9ee2144ae6d5c22b61a3df9411e0a316e98d6",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/c_red_2021_rapport_jury.pdf",
+    "references": []
+  }
+}

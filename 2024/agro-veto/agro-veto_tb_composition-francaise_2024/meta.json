@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_tb_composition-francaise_2024",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Composition française",
+    "annee": 2024
+  },
+  "questions": 3,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/tb_0224_sp.pdf",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_cpge_tb_composition_de_francais_2024_version_finale_relu_le.pdf",
+    "sujet_sha256": "50b66a6ac55de005916d8c002133f03bc7abab20a36d48920f9e3b0aabf420a2",
+    "rapport_jury_sha256": "28c2988b0d014773c513b6d528e1d61da68384d10048f19b02d3f936747e6c0e"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Résumé compté et balisé, explication en contexte et essai mobilisant Laclos, Musset et les deux textes d’Arendt. Lecture du sujet et du rapport de jury 2024."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Résumé compté et balisé, explication en contexte et essai mobilisant Laclos, Musset et les deux textes d’Arendt."
+  }
+}

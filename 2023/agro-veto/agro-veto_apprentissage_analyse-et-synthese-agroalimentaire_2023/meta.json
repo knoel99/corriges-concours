@@ -1,0 +1,35 @@
+{
+  "slug": "agro-veto_apprentissage_analyse-et-synthese-agroalimentaire_2023",
+  "version_gabarit_pdf": 2,
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Analyse et synthèse, agroalimentaire",
+    "annee": 2023
+  },
+  "questions": 2,
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Deux parties complètes, analyse de l’article et développement argumenté dans la thématique choisie."
+  },
+  "figures": [],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_agroalimentaire_2023.pdf",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_analyse_et_synthese.pdf",
+    "sujet_sha256": "b8d665b7fb8f58b4d7e5210e061241c6b82e8ae41ddecc6a71157ec8535e0fb5",
+    "rapport_jury_sha256": "77f0fb10aae6fe9389e88ce148740a7ac60a2be14e70062ed27ce6244bb01b3e"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Deux parties complètes, analyse de l’article et développement argumenté dans la thématique choisie."
+    }
+  ]
+}

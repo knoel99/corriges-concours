@@ -1,0 +1,77 @@
+{
+  "slug": "agro-veto_licence_biologie_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Biologie",
+    "annee": 2018
+  },
+  "questions": 17,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/macrophage.svg",
+      "question": "Synthèse",
+      "legende": "Du phagosome au phagolysosome"
+    },
+    {
+      "fichier": "figures/fraction.svg",
+      "question": "1",
+      "legende": "Centrifugations successives des surnageants"
+    },
+    {
+      "fichier": "figures/organites.svg",
+      "question": "6",
+      "legende": "Structures interprétées à partir des micrographies."
+    },
+    {
+      "fichier": "figures/glycogene.svg",
+      "question": "16",
+      "legende": "De la déficience en enzyme au phénotype."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet_principal_biologie_concours_b_2018_0.pdf",
+    "sujet_sha256": "d14f122df52e956a8f1d0c6d2b525cd3ab8d1056ec959ab0cc582cf163816b02",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_epreuve_de_biologie_concours_b_0.pdf",
+    "rapport_sha256": "226041735bb7be801199b01af2449e1581ee57967813ccefa2cc20b1996036e5"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "17 éléments entièrement traités sur 17."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Synthèse",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "17 éléments entièrement traités sur 17."
+  }
+}

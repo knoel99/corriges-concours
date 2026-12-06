@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---finances-budgets-et-intervention-economique_2025",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Finances, budgets et intervention économique",
+    "annee": 2025
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2287,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Note et corrigé guidé rédigés à partir du sujet officiel (dossier de 9 documents, 27 pages, lu en entier ; pages 11 à 15 et 20, en images, et document 5, dont l’extraction texte est illisible, lus sur les images des pages), de la note de cadrage nationale et des rapports du jury 2025 des centres de gestion du Rhône (cdg69) et du Puy-de-Dôme (cdg63)."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture intégrale contre le dossier de 9 documents, pages en images comprises (chiffres, dates, noms, intitulés), la note de cadrage et les rapports du jury cdg69 et cdg63 2025 (citations contrôlées mot pour mot). Corrigés : circulaire du Premier ministre de septembre 2015 ajoutée à la note (le dossier la date du 19 ou du 29), écart entre le texte (45 %) et le graphique (44 %) du guide ministériel explicité, procès-verbal d’assemblée générale indûment daté du 30 avril, formule de l’article L1611-4, intitulés des documents 3, 4 et 5 et tableau documents × parties dans le guidé ; note resserrée pour rester à 2 300 mots."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/2025_r_int_3c_sujet_note_finances.pdf",
+    "sujet_sha256": "1981e7840f9d8ba40295db039374f076f0177bd5e16ba25e4a5fb4b254236863",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/2025_rapport_jury_redacteur_0.pdf",
+    "references": []
+  }
+}

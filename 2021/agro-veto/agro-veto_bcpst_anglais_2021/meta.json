@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_anglais_2021",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Anglais",
+    "annee": 2021
+  },
+  "questions": 3,
+  "figures": [],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Thème intégral, compréhension de l’éditorial et essai dans les limites de longueur du sujet."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a-0921-sujet-principal-anglais.pdf",
+    "sujet_sha256": "fa776ffe303aab867c7a123e2c2c802cfc52d24733dea0e9a9811d93f0826bc8",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/2021_rapport_ecrit_anglais_a_bcpst.pdf",
+    "rapport_jury_sha256": "01c5b318830e17c6a6e4d36f44b988a377cca4e880da7d3fa4176c7d3f6b0811"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Thème intégral, compréhension de l’éditorial et essai dans les limites de longueur du sujet."
+    }
+  ]
+}

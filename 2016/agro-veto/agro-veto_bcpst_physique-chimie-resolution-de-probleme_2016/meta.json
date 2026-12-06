@@ -1,0 +1,56 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_physique-chimie-resolution-de-probleme_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, résolution de problème",
+    "annee": 2016
+  },
+  "questions": 30,
+  "figures": [
+    {
+      "fichier": "figures/ecoulement.svg",
+      "question": "A.1.4 et A.2.1",
+      "legende": "Profil des vitesses et lignes de courant."
+    },
+    {
+      "fichier": "figures/doppler.svg",
+      "question": "B.1.1",
+      "legende": "Géométrie de l’émission et de la réflexion."
+    }
+  ],
+  "redaction": "IA (OpenAI Codex)",
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Les 30 questions du sujet sur l’écoulement sanguin et l’échographie Doppler sont traitées, avec les applications numériques, les schémas de vitesse et les conventions de signe."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_a_bcpst_physique_chimie_resolution_probleme_2016_1.pdf",
+    "sujet_sha256": "fbce0b8947dd39b0efb68a8d9b7ef2640ffedd32814931db5cb331f585770711",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_2016_physique_resolution_probleme_v_def_1.pdf",
+    "rapport_jury_sha256": "61e3b8787d1ab17acfea17878a6e0fe31d157d6903a490e57e8914dd2891667a"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les 30 questions du sujet sur l’écoulement sanguin et l’échographie Doppler sont traitées, avec les applications numériques, les schémas de vitesse et les conventions de signe."
+    },
+    {
+      "phase": "retouches",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Ajout de repères de méthode à sept étapes de l’édition guidée, dont les deux temps du décalage Doppler et le raccord acoustique."
+    }
+  ]
+}

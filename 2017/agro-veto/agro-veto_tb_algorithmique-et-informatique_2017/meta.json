@@ -1,0 +1,48 @@
+{
+  "slug": "agro-veto_tb_algorithmique-et-informatique_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Algorithmique et informatique",
+    "annee": 2017
+  },
+  "figures": [],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les parties 1 à 3 et les questions 4a et 4c sont traitées. Les questions 4b, 4d et 4e sur la reconstitution automatique de la clé et du texte ne sont pas couvertes."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_algorithmique_informatique_tb_2017_0.pdf",
+    "sujet_sha256": "8c55c83121f32ce47fa13de9e62514f2ecee096c2ecc7ca6cc634bbd1359c177",
+    "references": [],
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_rapport_a_tb_informatique_ecrit_2017_0.pdf",
+    "rapport_sha256": "2de1cdbcccb68b168c8566f16b1b5c7e73c626b878a01c329edcbe6e39d71b07"
+  },
+  "questions": 14,
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "1a–b",
+      "2a–e",
+      "3.1–2",
+      "4a",
+      "4c"
+    ],
+    "questions_non_traitees": [
+      "4b",
+      "4d",
+      "4e"
+    ],
+    "motif": "Les parties 1 à 3 et les questions 4a et 4c sont traitées. Les questions 4b, 4d et 4e sur la reconstitution automatique de la clé et du texte ne sont pas couvertes."
+  }
+}

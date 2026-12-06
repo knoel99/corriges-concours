@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_apprentissage_anglais_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Anglais",
+    "annee": 2016
+  },
+  "figures": [],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Toutes les questions du sujet sont traitées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_anglais-3.pdf",
+    "sujet_sha256": "4f912e80905e97db0439a3749aec28a47272768ed830373ca1e787820b5d6d0b",
+    "references": [
+      "https://www.nprillinois.org/arts-life/2014-04-23/new-yorkers-protest-long-shadows-cast-by-new-skyscrapers"
+    ]
+  },
+  "questions": 12
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "agro-veto_tb_svt_2025",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "SVT",
+    "annee": 2025
+  },
+  "questions": 38,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/q6-feuille-et-stomates.svg",
+      "question": "6.3",
+      "legende": "Coupe de feuille, cellules de garde et perte d’eau au cours de la déshydratation"
+    },
+    {
+      "fichier": "figures/q12-succession-dunaire.svg",
+      "question": "12",
+      "legende": "Succession végétale et rétroactions du sol le long du profil dunaire"
+    },
+    {
+      "fichier": "figures/q13-coupe-perou.svg",
+      "question": "13.2",
+      "legende": "Courant froid, relief andin et désert côtier péruvien"
+    },
+    {
+      "fichier": "figures/q15-dynamique-et-fragilite.svg",
+      "question": "15",
+      "legende": "Bilan des flux de sable, de la végétation et des interventions humaines"
+    }
+  ],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction des deux éditions sur le sujet TB 2025 ; contrôle de la numérotation et lecture du rapport de jury correspondant."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/concours_cpge_tb_sujet_epreuve_de_svt_2025.pdf",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_jury_e_critsvt_tb2025v2_mis_en_page.pdf",
+    "sujet_sha256": "77d1568d7e3e2e91cf5de07b0892515f57fd7b9f7785af78210334671a0330d5",
+    "rapport_sha256": "d105aa1f6bd1b6a850de4e0cc8d6062686695d1f9daa80281b78e13d2e8a76d9",
+    "annexe": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/concours_cpge_tb_annexe_du_sujet_de_svt_2025.pdf",
+    "annexe_sha256": "ccdf3399a97b9d3a429c62dab5fec961fb886387606f7cb753bcc61bcc5fc9e0"
+  }
+}

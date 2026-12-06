@@ -1,0 +1,31 @@
+{
+  "slug": "agro-veto_tb_anglais_2025",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Anglais",
+    "annee": 2025
+  },
+  "questions": 3,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction des deux éditions sur le sujet TB 2025 ; contrôle de la numérotation et lecture du rapport de jury correspondant."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/tb_0625_sp.pdf",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_concours_cpge_tb_2025_ecrit_d_anglais.pdf",
+    "sujet_sha256": "373faca11a8513455c5392c089f517813ccc6facc7fe4423bb94a1371d78e63d",
+    "rapport_sha256": "a9f44f009592030b0db0cf32c5537b37621dea4a5eb3b6d06ca71cac64cf1b1f"
+  }
+}

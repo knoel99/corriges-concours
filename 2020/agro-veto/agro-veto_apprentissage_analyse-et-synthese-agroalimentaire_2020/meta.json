@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_apprentissage_analyse-et-synthese-agroalimentaire_2020",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Analyse et synthèse, agroalimentaire",
+    "annee": 2020
+  },
+  "questions": 2,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/app_thematique_agroalimentaire_2020.pdf",
+    "sujet_sha256": "05a547761b70da7788ff79d7d20bb5671a8d5658f73bb19ffe102b1387eae669",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/recommandations_des_correcteurs_analyse_et_synthese_de_documents_techniques_et_scientifiques_2020-2.pdf",
+    "rapport_jury_sha256": "8dc7882340d92cd4ebb97d81f97c966d4779fa7ad7f6b9dfc187462c18c716a9"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Synthèse du document et développement illustré, rédigés dans les deux éditions."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Synthèse du document et développement illustré, rédigés dans les deux éditions."
+  }
+}

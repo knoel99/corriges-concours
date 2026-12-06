@@ -1,0 +1,46 @@
+{
+  "slug": "agro-veto_tb_svt_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "SVT",
+    "annee": 2016
+  },
+  "questions": 23,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [
+    {
+      "fichier": "figures/i-castes.svg",
+      "question": "Bilan du thème 1",
+      "legende": "Facteurs et phénotypes des castes."
+    },
+    {
+      "fichier": "figures/ii-phylogenie.svg",
+      "question": "Document 2.5",
+      "legende": "Pertes de DNMT1 et DNMT3."
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Édition partielle présentant 19 analyses et bilans sur 23, dont les questions 1 et 2, le schéma des castes et la phylogénie. Les documents 1.6.A, 2.3.A, 2.3.B et 2.4 ne sont pas traités."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-svt-cpge-tb-2016.pdf",
+    "sujet_sha256": "61299fac12cdc73a15f5a0fb2501334d05548b0d025dc3ba9555b40fb5bc7bb7",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-svt-cpge-tb-2016.pdf",
+    "rapport_sha256": "d96a902b5174a5e537e169a570e7992a70392b7cc89883cd63283c9f1dacc835"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "perimetre": "Édition partielle présentant 19 analyses et bilans sur 23, dont les questions 1 et 2, le schéma des castes et la phylogénie. Les documents 1.6.A, 2.3.A, 2.3.B et 2.4 ne sont pas traités."
+  }
+}

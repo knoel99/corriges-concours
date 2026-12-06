@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="320" viewBox="0 0 780 320" role="img" aria-labelledby="titre">
+<title id="titre">Deux cycles microbiens de la matière</title>
+<rect width="780" height="320" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="16" fill="#192d3b">
+<text x="20" y="30" font-size="21" font-weight="bold">Carbone</text>
+<text x="20" y="65">CO₂ → fixation photosynthétique → biomasse → décomposition → composés organiques</text>
+<text x="45" y="97">En milieu oxygéné : respiration → CO₂</text>
+<text x="45" y="127">En milieu anoxique : fermentation → substrats des archées → CH₄</text>
+<text x="45" y="157">À l’interface oxygénée : CH₄ → méthanotrophie → CO₂</text>
+<path d="M20 180H750" stroke="#647884"/>
+<text x="20" y="211" font-size="21" font-weight="bold">Azote</text>
+<text x="20" y="240">N₂ → fixation → azote réduit → matière organique → minéralisation → NH₄⁺</text>
+<text x="45" y="269">En milieu oxygéné : NH₄⁺ / NH₃ → nitrite → nitrate (nitrification)</text>
+<text x="45" y="298">En milieu pauvre en dioxygène : nitrate → intermédiaires → N₂ (dénitrification)</text>
+</g></svg>

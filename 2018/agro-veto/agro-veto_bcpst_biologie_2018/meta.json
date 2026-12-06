@@ -1,0 +1,47 @@
+{
+  "slug": "agro-veto_bcpst_biologie_2018",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Biologie",
+    "annee": 2018
+  },
+  "intitule": "Les adaptations au milieu aérien chez les organismes pluricellulaires",
+  "questions": 1,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/bioa_bcpst_2018_principal_def.pdf",
+    "sujet_sha256": "8b208ecc3d59f40119849cb732d239bcd0898bf7282578ec61d016a8f8ff493f",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/synthese_biologie_2018.pdf",
+    "rapport_sha256": "05a730d30df9b8ef9d05bec5eee2e5cd08d7ea95850538e555c05070355af92c"
+  },
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "Synthèse"
+    ],
+    "precision": "Sujet unique de synthèse traité par une composition comprenant problématique, arguments, schéma et conclusion."
+  },
+  "figures": [
+    {
+      "fichier": "figures/bilan.svg",
+      "question": "Synthèse",
+      "legende": "Des échanges contrôlés entre l’organisme et l’air"
+    }
+  ],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions à partir du sujet et des attendus du rapport de jury, avec schéma original."
+    }
+  ]
+}

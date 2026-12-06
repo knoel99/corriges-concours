@@ -1,0 +1,55 @@
+{
+  "slug": "agro-veto_licence_maths_2017",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Licence",
+    "matiere": "Maths",
+    "annee": 2017
+  },
+  "questions": 16,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_maths_b_2017.pdf",
+    "sujet_sha256": "3a503bdf0385b4e51fcbf26442ef08d2bd9767102045d1ed884fc8eef84910ea",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_rapport_b_maths_ecrit_2017.pdf",
+    "rapport_sha256": "19f0081329b0d442c1088f39a5a3b5372d64f7a82288ef04ab99e19f72fa50c9"
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "16 éléments entièrement traités sur 16."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "questions_entierement_traitees": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "2A.1",
+      "2A.2",
+      "2A.3",
+      "2A.4",
+      "2B.1",
+      "2B.2",
+      "2B.3",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4"
+    ],
+    "questions_partiellement_traitees": [],
+    "questions_non_traitees": [],
+    "perimetre": "16 éléments entièrement traités sur 16."
+  }
+}

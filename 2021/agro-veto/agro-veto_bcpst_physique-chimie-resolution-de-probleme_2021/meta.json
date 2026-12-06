@@ -1,0 +1,101 @@
+{
+  "slug": "agro-veto_bcpst_physique-chimie-resolution-de-probleme_2021",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Physique-chimie, résolution de problème",
+    "annee": 2021
+  },
+  "intitule": "Quelques apports de la chimie pour analyser et traiter l’eau",
+  "questions": 47,
+  "redaction": "Proposition non officielle rédigée par IA.",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/a-0321-sujet-principal-rdp_pub_1.pdf",
+    "sujet_sha256": "e4720171f03e2bdd666470cca0e460619dd6ccf3e817f02960536cdaf220a66e",
+    "rapport": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_bcpst2021_resolution_de_probleme_en_physique-chimie_1.pdf",
+    "rapport_sha256": "c8874676c82603df02bd4ffba1c2d08c0b45990cf50add9a37f234be48edec02"
+  },
+  "couverture": {
+    "statut": "partiel",
+    "questions_entierement_traitees": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47"
+    ],
+    "questions_non_traitees": [],
+    "precision": "Les 47 questions sont numérotées. Les 46 réponses intégrales sont accompagnées d’une réponse partielle sur les caractéristiques de la préparation en Q31.",
+    "questions_partiellement_traitees": [
+      "31"
+    ]
+  },
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "tour": 1,
+      "fournisseur": "codex",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction des deux versions sur le sujet et le rapport du jury, lectures des documents et vérification des calculs."
+    }
+  ],
+  "figures": [
+    {
+      "fichier": "figures/reflux.svg",
+      "question": "20",
+      "legende": "Montage à reflux avec compensation de pression."
+    },
+    {
+      "fichier": "figures/bisepoxyde.svg",
+      "question": "42",
+      "legende": "Configurations relatives des deux oxiranes et forme méso."
+    }
+  ]
+}

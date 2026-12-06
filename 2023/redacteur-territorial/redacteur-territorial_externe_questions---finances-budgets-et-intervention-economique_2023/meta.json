@@ -1,0 +1,50 @@
+{
+  "slug": "redacteur-territorial_externe_questions---finances-budgets-et-intervention-economique_2023",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Externe",
+    "matiere": "Questions - Finances, budgets et intervention économique",
+    "annee": 2023
+  },
+  "questions": 6,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Corrigé brut et corrigé guidé des six questions du sujet officiel (PDF de 3 pages dont la dernière est blanche, sans dossier documentaire), rédigés à partir de ce sujet, des rapports du jury cdg69 et cdg63 2023 et de la note de cadrage de l’épreuve, en appliquant le droit en vigueur au 19 octobre 2023 ; aucune pièce n’est restée illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture des six réponses (brut et guidé) au regard du droit en vigueur au 19 octobre 2023 (article 72-2 et loi organique de 2004, CVAE et projet de loi de finances pour 2024, régies et responsabilité des gestionnaires publics, taxe de séjour), des citations des rapports du jury cdg69 et cdg63 2023 et des références ; corrections mineures : l’objectif de dépenses du projet de loi de programmation, non adopté à la date de l’épreuve, est présenté comme une prévision et non comme une règle (question 1), rôle des régions dans la gestion du FEADER précisé (question 2), adresse d’une référence normalisée."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/2023_c_red_q_fi.pdf",
+    "sujet_sha256": "95a7e199a349a952869ff17fcdaa212708cc0cb87ec45c0dbdb1c0bab551f351",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/rapport_jury_redacteur_2023.pdf",
+    "references": [
+      "https://www.collectivites-locales.gouv.fr/gerer-les-finances-publiques-locales/execution-des-recettes-et-des-depenses-locales/recettes-locales/autonomie-financiere-des-collectivites-locales",
+      "https://www.collectivites-locales.gouv.fr/cvae-cotisation-sur-la-valeur-ajoutee-des-entreprises",
+      "https://www.collectivites-locales.gouv.fr/gerer-les-finances-publiques-locales/execution-des-recettes-et-des-depenses-locales/regies-davances-et-de-recettes",
+      "https://www.collectivites-locales.gouv.fr/FAQ/regies-davances-et-de-recettes-foire-aux-questions",
+      "https://www.collectivites-locales.gouv.fr/gerer-les-finances-publiques-locales/fiscalite-locale/fiscalite-indirecte-locale/taxe-de-sejour"
+    ]
+  }
+}

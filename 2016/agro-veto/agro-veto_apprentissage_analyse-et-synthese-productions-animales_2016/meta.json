@@ -1,0 +1,41 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_apprentissage_analyse-et-synthese-productions-animales_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "Apprentissage",
+    "matiere": "Analyse et synthèse, productions animales",
+    "annee": 2016
+  },
+  "questions": 2,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_5-theme_productions_animales.pdf",
+    "sujet_sha256": "bf6430dfc1eae9880fbc1a0aa3afd6db10f00fb1c1fdfcff7de00230e8cb67dc",
+    "documents_complementaires": [
+      {
+        "titre": "Consignes communes",
+        "url": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_0-analyse_et_synthese_de_documents_techniques_et_scientifiques.pdf",
+        "sha256": "ea8d0fd548cb86286a5e00753d17c33f1f9a98cdf9c5778c0878c7cdc3394255"
+      }
+    ]
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Synthèse du document et développement illustré, rédigés dans les deux éditions."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Synthèse du document et développement illustré, rédigés dans les deux éditions."
+  }
+}

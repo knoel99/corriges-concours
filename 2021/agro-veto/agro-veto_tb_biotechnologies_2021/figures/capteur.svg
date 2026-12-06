@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="790" height="167" viewBox="0 0 790 167"><title>Couches constitutives du capteur à urée</title><rect width="790" height="167" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<text x="395" y="27" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#182a3a">Film de reconnaissance déposé sur la surface sensible</text>
+<rect x="8" y="53" width="154" height="58" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="85.0" y="77.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">ChemFEC</text>
+<text x="85.0" y="99.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">sensible au pH</text>
+<path d="M164 82 H190" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="195" y="53" width="205" height="58" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="297.5" y="77.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Polypyrrole greffé</text>
+<text x="297.5" y="99.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">porteur de biotine</text>
+<path d="M402 83 H425" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="429" y="53" width="105" height="58" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="481.5" y="88.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Avidine</text>
+<path d="M535 83 H563" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="566" y="53" width="215" height="58" rx="9" stroke="#48687a" stroke-width="1.5" fill="#ecf3f5"/>
+<text x="673.5" y="77.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Biotine fixée</text>
+<text x="673.5" y="99.0" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">à l’uréase</text>
+<text x="390" y="146" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">L’avidine relie les sites biotinylés. L’urée atteint l’enzyme depuis le milieu.</text>
+</svg>

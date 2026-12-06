@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_externe_questions---finances-budgets-et-intervention-economique_2021",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Externe",
+    "matiere": "Questions - Finances, budgets et intervention économique",
+    "annee": 2021
+  },
+  "questions": 8,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Corrigé brut et corrigé guidé des huit questions du sujet officiel (2 pages, sans dossier documentaire), rédigés à partir de ce sujet, des rapports du jury cdg69 et cdg63 2021 et de la note de cadrage de l’épreuve, en appliquant le droit en vigueur au 14 octobre 2021 ; aucune pièce n’est restée illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture des huit réponses (brut et guidé) au regard du droit en vigueur au 14 octobre 2021 (sections budgétaires, compétences économiques de la région, plan de relance et ses montants, fiscalité intercommunale, nomenclature, équilibre réel) et des citations des rapports du jury cdg69 et cdg63 2021 ; corrections mineures : dotations aux provisions distinguées des écritures d’ordre (question 1), seuil du vote par fonction rectifié (question 7), deuxième indication de la question 1 reformulée pour ne plus livrer la réponse."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/cdg69-r-ext-2021-sujet-questions-finances.pdf",
+    "sujet_sha256": "32e1ccdc88af2e72251427ebf75d08793cc2711919507b7f4f5e14dd07b00094",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/c_red_2021_rapport_jury.pdf",
+    "references": [
+      "https://www.collectivites-locales.gouv.fr/gerer-les-finances-publiques-locales/execution-des-recettes-et-des-depenses-locales/recettes-locales/dotations/plan-de-relance-2020-2021"
+    ]
+  }
+}

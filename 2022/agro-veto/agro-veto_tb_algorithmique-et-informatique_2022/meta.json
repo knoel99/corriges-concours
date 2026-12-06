@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_tb_algorithmique-et-informatique_2022",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Algorithmique et informatique",
+    "annee": 2022
+  },
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Neuf réponses en trois parties, des recherches exhaustives à la reprise de comparaison de KMP. Codes testés sur des chaînes courtes, motifs absents et occurrences chevauchantes compris."
+    }
+  ],
+  "questions": 9,
+  "sources": {
+    "references": [],
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/alg_tb_2022_scav_0.pdf",
+    "sujet_sha256": "d1ea406241e8c5cf18ab562d8315b806b6c159b7dd7fa5c369f2acb9b9b3aa8a",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_concours_tb_algo_ecrit_2022_0.pdf",
+    "rapport_sha256": "57f2d0c86a42c2573dc85bf92cfab1685505a225887b971dd9cc8b980b0a6829"
+  }
+}

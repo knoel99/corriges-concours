@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="295" viewBox="0 0 630 295" role="img" aria-labelledby="titre"><title id="titre">Circulation dans le circuit extérieur de la pile alcaline</title><rect width="630" height="295" fill="white"/><g fill="#203044" font-size="16" font-family="sans-serif">
+<path d="M98 171 V100 H238 M383 100 H524 V171" fill="none" stroke="#25374a" stroke-width="2" />
+<path d="M238 88 H383 V112 H238 Z" fill="none" stroke="#25374a" stroke-width="2" />
+<text x="310" y="105" text-anchor="middle">Résistance</text>
+<text x="76" y="171" >−</text>
+<text x="537" y="171" >+</text>
+<text x="23" y="200" >Zn / Zn(OH)₂</text>
+<text x="23" y="225" >Anode négative</text>
+<text x="414" y="200" >MnO₂ / MnO(OH)</text>
+<text x="414" y="225" >Cathode positive</text>
+<path d="M100 178 V245 M520 178 V245 M77 243 H541" fill="none" stroke="#25374a" stroke-width="2" />
+<text x="310" y="270" text-anchor="middle">Électrolyte alcalin</text>
+<path d="M167 43H451m-7 -4 l7 4 l-7 4" fill="none" stroke="#145e88" stroke-width="2" />
+<text x="309.0" y="35" text-anchor="middle" fill="#145e88">Électrons e⁻</text>
+<path d="M451 76H167m7 -4 l-7 4 l7 4" fill="none" stroke="#884614" stroke-width="2" />
+<text x="309.0" y="68" text-anchor="middle" fill="#884614">Courant I</text></g></svg>

@@ -1,0 +1,43 @@
+{
+  "slug": "agro-veto_bcpst_modelisation-mathematique-et-informatique_2016",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Modélisation mathématique et informatique",
+    "annee": 2016
+  },
+  "figures": [
+    {
+      "fichier": "figures/transport.svg",
+      "question": "I.3",
+      "legende": "Profils de la solution à trois instants."
+    },
+    {
+      "fichier": "figures/tranche.svg",
+      "question": "I.4",
+      "legende": "Déplacement des extrémités de la tranche matérielle."
+    }
+  ],
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Toutes les questions du sujet sont traitées."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_modelisation.pdf",
+    "sujet_sha256": "ca3db56b51f3b3a38dc93de23d575a480b85fbf9aadaf77c45cbe0edf1a21d15",
+    "references": [],
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_2016_modelisation_math_info.pdf",
+    "rapport_sha256": "e3813441abd3897fd085a1768a0df25706b061c856509502f181ebb293d9a287"
+  },
+  "questions": 22
+}

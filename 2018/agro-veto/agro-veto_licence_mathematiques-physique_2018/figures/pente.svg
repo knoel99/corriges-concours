@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="570" height="220" viewBox="0 0 570 220"><title>Cycliste sur une pente ascendante</title><rect width="570" height="220" fill="white"/><defs><marker id="fleche" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#253f54"/></marker></defs>
+<path d="M55 175 L510 62" fill="none" stroke="#455452" stroke-width="4"/><circle cx="250" cy="111" r="8" fill="#287166"/>
+<path d="M250 111 V190" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M255 104 L380 73" stroke="#253f54" fill="none" stroke-width="2" marker-end="url(#fleche)"/>
+<text x="315" y="181" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#182a3a">Poids mg</text>
+<text x="397" y="58" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#182a3a">Ox</text>
+<text x="165" y="96" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#182a3a">Centre de masse</text>
+</svg>

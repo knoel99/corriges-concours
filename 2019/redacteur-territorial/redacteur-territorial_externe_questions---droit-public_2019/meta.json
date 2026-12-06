@@ -1,0 +1,44 @@
+{
+  "slug": "redacteur-territorial_externe_questions---droit-public_2019",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Externe",
+    "matiere": "Questions - Droit public",
+    "annee": 2019
+  },
+  "questions": 8,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Corrigés brut et guidé des huit questions, rédigés à partir du sujet officiel (2 pages) et du rapport du jury cdg69 2019, en appliquant le droit en vigueur au 3 octobre 2019, date de l’épreuve."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture des huit réponses (brut et guidé) au droit du 3 octobre 2019, énoncés et barème contrôlés contre le sujet, citations du rapport du jury cdg69 2019 vérifiées mot pour mot. Corrections : avis sur les lignes directrices de gestion ramené au texte de la loi du 6 août 2019 (comité social territorial, décret attendu), transmission au préfet présentée comme condition du caractère exécutoire et conclusion de la question 3 rectifiée (contrats de droit privé hors du juge administratif), suppléant communautaire limité aux communautés de communes et d’agglomération, proches protégés au titre de la protection fonctionnelle complétés, plans annoncés aux questions 3 et 4, précisions dans le guidé (entrée en vigueur échelonnée de la loi, critères du contrat administratif)."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/questiondp.pdf",
+    "sujet_sha256": "2d0a0f2548c1ed9595460e2c025c6c1e942fd9f8957c62e5368326033004b3fb",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/cdg69-red-cc-2019-rpj.pdf",
+    "references": []
+  }
+}

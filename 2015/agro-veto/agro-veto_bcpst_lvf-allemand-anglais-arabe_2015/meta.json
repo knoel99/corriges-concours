@@ -1,0 +1,35 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_lvf-allemand-anglais-arabe_2015",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "LVF allemand, anglais, arabe",
+    "annee": 2015
+  },
+  "questions": 9,
+  "figures": [],
+  "redaction": "IA (famille GPT-6)",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Les trois parties de chacune des 3 options du recueil, soit 9 réponses proposées. Le rapport commun des langues vivantes commente les épreuves écrites de cette session. Ses rubriques couvrent l’allemand et l’anglais. Pour l’arabe, les réponses reposent sur le seul sujet."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Les trois parties de chacune des 3 options du recueil, soit 9 réponses proposées. Le rapport commun des langues vivantes commente les épreuves écrites de cette session. Ses rubriques couvrent l’allemand et l’anglais. Pour l’arabe, les réponses reposent sur le seul sujet."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_lvf_all-ang-ara.pdf",
+    "sujet_sha256": "0a4eef3c8b4c33bd2c9304cc56fbf975407de9648fc4890f4e442353ce5b5bcc",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/pdf_2015_lve.pdf",
+    "rapport_jury_sha256": "2f7218f6e972474419890fe212a90c3d6366bda405838155b1b43c7ace1bf7db"
+  }
+}

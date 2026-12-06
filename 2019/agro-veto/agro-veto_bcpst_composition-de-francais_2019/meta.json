@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_composition-de-francais_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Composition de français",
+    "annee": 2019
+  },
+  "questions": 1,
+  "redaction": "IA (OpenAI Codex)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/sujet-epreuve-ecrite-de-composition-francaise-2019.pdf",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/rapport-epreuve-ecrite-composition-francaise-session-2019.pdf",
+    "sujet_sha256": "97ebea03193ebc251516cc49a027f3840e47356ea9daa7c3bda00a570d3ddccb",
+    "rapport_jury_sha256": "ae91adc8c4024a74a9a0fe8c5944b5d954fd9a894d46872d4934a2689bbfbca0"
+  },
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Dissertation intégralement rédigée, confrontant la citation aux trois œuvres. Sujet et rapport consultés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Dissertation intégralement rédigée, confrontant la citation aux trois œuvres. Sujet et rapport consultés."
+  }
+}

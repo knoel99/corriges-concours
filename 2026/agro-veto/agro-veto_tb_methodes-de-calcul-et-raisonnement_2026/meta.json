@@ -24,5 +24,24 @@
       "question": "Probabilités P2 Q2.b",
       "legende": "Les deux scénarios incompatibles qui réalisent (Y = k) : k − 1 tirages d'une même couleur, puis l'autre couleur au k-ième tirage ; P(Y = k) est la somme de leurs probabilités"
     }
-  ]
+  ],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "relecture_corrige",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Probabilités, partie 1 : distinction entre branche arrêtée et tirage atteint ; vérification des 33 réponses contre le sujet et lecture du rapport."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2026-04/tb_0526_sp.pdf",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2026-09/rapport-mcr-tb-2026_godey_relu_le.pdf",
+    "sujet_sha256": "dc672a80f30a50704e83c6cf2c64b1373d0839aaffeaffd30a8dd63eee898605",
+    "rapport_sha256": "4c8adf6039f8368707a68c7212fdf66ad4de51c1cf6d2a4151bd6d28a2f35594"
+  }
 }

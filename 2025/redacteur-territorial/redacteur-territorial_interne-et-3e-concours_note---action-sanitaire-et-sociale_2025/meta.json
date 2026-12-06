@@ -1,0 +1,46 @@
+{
+  "slug": "redacteur-territorial_interne-et-3e-concours_note---action-sanitaire-et-sociale_2025",
+  "epreuve": {
+    "concours": "Rédacteur territorial",
+    "filiere": "Interne et 3e concours",
+    "matiere": "Note - Action sanitaire et sociale",
+    "annee": 2025
+  },
+  "questions": 0,
+  "gabarit": "synthese",
+  "nombre_mots_synthese": 2286,
+  "redaction": "IA (famille Claude), relue et révisée par IA",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Rédaction de la note (brut) et du corrigé guidé à partir du sujet officiel de la session 2025 (dossier de 13 documents, 24 pages, dont les documents 1 et 13, pages de revue numérisées, lus aussi sur leur rendu en image) et des rapports du jury 2025 du cdg69 et du cdg63 ; aucun passage illisible."
+    },
+    {
+      "phase": "relecture_corrige",
+      "tour": 1,
+      "modele": null,
+      "famille_modele": "Claude",
+      "fournisseur": "claude-code",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Relecture du brut et du guidé contre les 13 documents du sujet (documents 1 et 13 lus aussi en image), la note de cadrage et les rapports cdg69 et cdg63 de 2025 : chiffres, dates, citations, en-tête, intitulés. Corrections : timbre réduit au seul CCAS d'Admiville donné par le sujet, projets de Grenoble et de Fontaine présentés comme prévus, préconisation du Cese sur les départements ajoutée, chiffres rendus fidèles (connaissance des prestations, non-recours au RSA, France services, Flers), intitulé du document 9 et collaboration de la CAF de la Gironde avec Pôle emploi rectifiés, tableau des documents et pièges complétés."
+    }
+  ],
+  "sources": {
+    "sujet": "https://www.cdg-aura.fr/sites/default/files/Annales/2025_r_int_3c_sujet_note_ass.pdf",
+    "sujet_sha256": "77d428e96b07a513d022a37654c0841506b34039bd5fbbef3d35fe0f2a09237f",
+    "rapport": "https://www.cdg-aura.fr/sites/default/files/Rapport%20de%20jurys/2025_rapport_jury_redacteur_0.pdf",
+    "references": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "agro-veto_tb_algorithmique-et-informatique_2023",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Algorithmique et informatique",
+    "annee": 2023
+  },
+  "redaction": "Proposition non officielle rédigée par IA (famille GPT-6).",
+  "figures": [],
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "fournisseur": "OpenAI",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Douze questions traitées à partir des règles d’évolution et du rapport du jury. Contrôles de l’indentation de la Q11, des deux lignes demandées et des fonctions Python."
+    }
+  ],
+  "questions": 12,
+  "sources": {
+    "references": [],
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/atb_sp_0723_info_0.pdf",
+    "sujet_sha256": "9ddff046a282b0d509268129fc355051477811a3c685d3d7ebea132cc1975d8e",
+    "rapport_jury": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/rapport_algo_a-tb_2023_pub_0.pdf",
+    "rapport_sha256": "e336dc5527e1066070bf30758d70abd466061d969d83436b2818cdfff69a1002"
+  }
+}

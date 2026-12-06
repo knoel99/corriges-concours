@@ -1,0 +1,31 @@
+{
+  "slug": "agro-veto_tb_composition-francaise_2025",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "TB",
+    "matiere": "Composition française",
+    "annee": 2025
+  },
+  "questions": 3,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-05",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": null,
+      "famille_modele": "GPT-6",
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-05",
+      "modifications": true,
+      "perimetre": "Rédaction des deux éditions sur le sujet TB 2025 ; contrôle de la numérotation et lecture du rapport de jury correspondant."
+    }
+  ],
+  "sources": {
+    "sujet": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/francais-2025-sp.pdf",
+    "rapport": "https://concours-agro-veto.fr/sites/default/files/media/2025-10/francais_bis_mis_en_page-2025-rp.pdf",
+    "sujet_sha256": "d2a21d7af7a90e4960bd04bca04b8cd03a732b5889b3585e14cee3cd956f60ec",
+    "rapport_sha256": "0fb9a58dec01f6af617cdc5f761db188cde2d91c48f1704013575671ed896f00"
+  }
+}

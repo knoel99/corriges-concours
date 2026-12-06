@@ -1,0 +1,36 @@
+{
+  "version_gabarit_pdf": 2,
+  "slug": "agro-veto_bcpst_espagnol_2019",
+  "epreuve": {
+    "concours": "Agro-Véto",
+    "filiere": "BCPST",
+    "matiere": "Espagnol",
+    "annee": 2019
+  },
+  "questions": 3,
+  "redaction": "IA (famille GPT-6)",
+  "figures": [],
+  "date_revision": "2026-12-06",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "famille_modele": "GPT-6",
+      "modele": null,
+      "effort": null,
+      "vitesse": null,
+      "date": "2026-12-06",
+      "modifications": true,
+      "perimetre": "Traduction intégrale, réponse de compréhension, essai original et indications. Sujet et rapport du jury consultés."
+    }
+  ],
+  "couverture": {
+    "statut": "complet",
+    "perimetre": "Trois parties sur trois. Sujet et rapport du jury consultés."
+  },
+  "sources": {
+    "sujet": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/bcpst2019_espagnol_principal_bat_2.pdf",
+    "sujet_sha256": "bb5144de6c4794452d700310f70657a4900ecc4d538fafdd1f24b53a5b2afb0b",
+    "rapport_jury": "https://www.concours-agro-veto.fr/sites/default/files/media/2025-10/langue_vivante_facultative-espagnol_pub.pdf",
+    "rapport_jury_sha256": "92591cdb9566aa4fd088ac91fd3f683e1fc169efa78f9af84be50be069a4ee20"
+  }
+}
