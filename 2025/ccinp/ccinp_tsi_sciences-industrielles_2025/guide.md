@@ -30,7 +30,7 @@ Le **trajet n°1** (ferroviaire majoritaire) est retenu : il respecte l'exigence
 ### Q2
 
 > [!INDICATION]
-> Coupe en G(x) : sur [ℓ,L] rien à droite ; sur [0,ℓ] la force F en B.
+> Coupe en G(x) : sur [$\ell$,L] rien à droite ; sur [0,$\ell$] la force F en B.
 
 
 #### Solution
@@ -56,7 +56,7 @@ $$\boxed{y(L) = \frac{F\ell^2}{EI_{yz}}\left(\frac{\ell}{6} - \frac{L}{2}\right)
 ### Q4
 
 > [!INDICATION]
-> Convertir h et w en mètres avant d'appliquer w h³/12.
+> Convertir h et w en mètres avant d'appliquer w h${3}$/12.
 
 
 #### Solution
@@ -115,7 +115,7 @@ La racine trouvée est $\ell = 1{,}07494\ \text{mm}$, qui donne $y(L) = 10\ \tex
 ### Q8
 
 > [!INDICATION]
-> Impédances en série : sommer R, jLω, 1/(jCω).
+> Impédances en série : sommer R, jL$\omega$, 1/(jC$\omega$).
 
 
 #### Solution
@@ -125,7 +125,7 @@ $$\boxed{Z_m = R_m + j\left(L_m\omega - \frac{1}{C_m\omega}\right).}$$
 ### Q9
 
 > [!INDICATION]
-> Association parallèle de Z_m et 1/(jC_p ω) : Z = Z_m/(1+jC_p ω Z_m).
+> Association parallèle de Z_m et 1/(jC_p $\omega$) : Z = Z_m/(1+jC_p $\omega$ Z_m).
 
 
 #### Solution
@@ -184,7 +184,7 @@ Commande pleine onde : $u_{ond}(t)$ est un créneau périodique prenant les vale
 ### Q14
 
 > [!INDICATION]
-> Fondamentale du créneau : 4U0/(π√2) en efficace ; inverser.
+> Fondamentale du créneau : 4U0/($\pi\sqrt{2}$) en efficace ; inverser.
 
 
 #### Solution
@@ -205,7 +205,7 @@ $U_{3,\text{eff}} = \frac{U_{1,\text{eff}}}{3} = 25\ \text{V}$, soit $\frac{1}{3
 ### Q16
 
 > [!INDICATION]
-> Diviseur de tension avec Z_p = 1/(jC_eq ω) et jL_a ω ; atténuation 40 dB = facteur 100.
+> Diviseur de tension avec Z_p = 1/(jC_eq $\omega$) et jL_a $\omega$ ; atténuation 40 dB = facteur 100.
 
 
 #### Solution
@@ -241,7 +241,7 @@ Par symétrie de la porteuse triangulaire : $\alpha_{c1} = \frac{t_1}{T_p/2} = \
 ### Q19
 
 > [!INDICATION]
-> α_c2 = 1 − α_c1 ; <u_ond> = U0(α_c1 − α_c2).
+> $\alpha$_c2 = 1 − $\alpha$_c1 ; <u_ond> = U0($\alpha$_c1 − $\alpha$_c2).
 
 
 #### Solution
@@ -252,7 +252,7 @@ $$\langle u_{ond}\rangle = U_0(2\alpha_{c1} - 1) = \boxed{\frac{U_0}{A_M} v_{mod
 ### Q20
 
 > [!INDICATION]
-> <u_ond> sinusoïdale de fréquence f_O ; U0 = 75√2 avec V_M = 1.
+> <u_ond> sinusoïdale de fréquence f_O ; U0 = 75$\sqrt{2}$ avec V_M = 1.
 
 
 #### Solution
@@ -277,7 +277,7 @@ En MLI, les harmoniques sont rejetées autour de la porteuse (40 kHz) et de ses 
 
 #### Solution
 
-$f_O = 1350$ Hz. Fondamentale ≈ 75 V efficaces (lue sur le spectre). Harmoniques autour de 40 kHz : atténuées de 40 dB, soit divisées par 100.
+$f_O = 1350$ Hz. Fondamentale $\approx$ 75 V efficaces (lue sur le spectre). Harmoniques autour de 40 kHz : atténuées de 40 dB, soit divisées par 100.
 
 ### Q23
 
@@ -303,7 +303,7 @@ $u_2(t) = |u_e(t)|$ (redressement double alternance). Sur $[0, T_e/2]$ : diodes 
 ### Q25
 
 > [!INDICATION]
-> <u2> = 2E√2/π = 120 V ; m = E/V_r.
+> <u2> = 2E$\sqrt{2}$/$\pi$ = 120 V ; m = E/V_r.
 
 
 #### Solution
@@ -329,7 +329,7 @@ En BF : L se comporte comme un fil, C comme un circuit ouvert → la tension con
 ### Q27
 
 > [!INDICATION]
-> En BF, Y = jCω : K_ac est la capacité équivalente.
+> En BF, Y = jC$\omega$ : K_ac est la capacité équivalente.
 
 
 #### Solution
@@ -350,7 +350,7 @@ $$\boxed{H_{fac}(p) = \frac{U_{ac}(p)}{U_{ond}(p)} = \frac{1}{1 + L_f K_{ac} p^2
 ### Q29
 
 > [!INDICATION]
-> Comparer à la forme canonique : 2z/ω_n = 0 → z = 0.
+> Comparer à la forme canonique : 2z/$\omega$_n = 0 → z = 0.
 
 
 #### Solution
@@ -360,7 +360,7 @@ Forme canonique avec $\frac{2z}{\omega_n} = 0$ : $z = 0$, réponse **pseudo-osci
 ### Q30
 
 > [!INDICATION]
-> |H| = 1/|1 − L_f K_ac ω_O²| avec L_f ω_O² = 10^6.
+> |H| = 1/|1 − L_f K_ac $\omega$_O${2}$| avec L_f $\omega$_O${2}$ = 10^6.
 
 
 #### Solution
@@ -395,7 +395,7 @@ $H_{BF} = \frac{K_p H_{fac}}{1 + K_p H_{fac}}$ : erreur statique non nulle en r�
 ### Q33
 
 > [!INDICATION]
-> Tracer la phase asymptotique pour les deux β ; conclure sur la stabilité.
+> Tracer la phase asymptotique pour les deux $\beta$ ; conclure sur la stabilité.
 
 
 #### Solution
@@ -426,7 +426,7 @@ Figure 24 : à t = 0,15 s (échelon de consigne), la tension efficace monte vers
 ### Q36
 
 > [!INDICATION]
-> Dériver deux fois y_M = y0 sin(ωt) ; relation y'' = −ω² y.
+> Dériver deux fois y_M = y0 sin($\omega$t) ; relation y'' = −$\omega{2}$ y.
 
 
 #### Solution
@@ -455,7 +455,7 @@ def moyenne_glissante(L):
 ### Q38
 
 > [!INDICATION]
-> Somme des carrés des résidus L2[i] − e0 sin(ω t_i).
+> Somme des carrés des résidus L2[i] − e0 sin($\omega$ t_i).
 
 
 #### Solution
@@ -486,7 +486,7 @@ def moindre_carre(L, Ltemps, e0, omega):
 ### Q40
 
 > [!INDICATION]
-> Formule de Willis avec le planétaire fixe (ω_2 = 0).
+> Formule de Willis avec le planétaire fixe ($\omega$_2 = 0).
 
 
 #### Solution
@@ -507,7 +507,7 @@ $$\begin{aligned}
 ### Q41
 
 > [!INDICATION]
-> v = (p/2π) ω_4 ; composer avec le rapport du train.
+> v = (p/2$\pi$) $\omega$_4 ; composer avec le rapport du train.
 
 
 #### Solution
@@ -518,7 +518,7 @@ $$\frac{v_{F,5/2}}{\omega_{1/2}} = \frac{p_{écrou}}{2\pi}\times\left(-\frac{7}{
 ### Q42
 
 > [!INDICATION]
-> Convertir tr/min en rad/s et mm/tr en m/rad ; comparer à 500 µm/s.
+> Convertir tr/min en rad/s et mm/tr en m/rad ; comparer à 500 $\mu$m/s.
 
 
 #### Solution
@@ -550,7 +550,7 @@ Théorème de l'énergie cinétique : $\frac{\mathrm d}{\mathrm dt}E_c(\Sigma/2)
 ### Q45
 
 > [!INDICATION]
-> E_c = ½C_1 ω² + ½ m_5 v².
+> E_c = $\frac{1}{2}$C_1 $\omega{2}$ + $\frac{1}{2}$ m_5 v${2}$.
 
 
 #### Solution
@@ -592,7 +592,7 @@ Profil trapèze (figure 29) : $a^{max}_{F,5/2} = \dfrac{v_{max}}{t_{montée}}$ (
 ### Q49
 
 > [!INDICATION]
-> 2 mm/tr = 2e-3/(2π) m/rad ; g·cm² = 1e-7 kg·m².
+> 2 mm/tr = 2e-3/(2$\pi$) m/rad ; g·cm${2}$ = 1e-7 kg·m${2}$.
 
 
 #### Solution
@@ -645,7 +645,7 @@ H_3(p) &= \frac{1}{f+Jp}, \quad K_4 \\
 ### Q53
 
 > [!INDICATION]
-> Théorème de la valeur finale sur l'expression de Ω_m.
+> Théorème de la valeur finale sur l'expression de $\Omega$_m.
 
 
 #### Solution
@@ -717,7 +717,7 @@ Sur le diagramme de Bode (figure 32) : marge de gain = lecture à la pulsation d
 ### Q60
 
 > [!INDICATION]
-> Identifier K(1+Tp)/p à K_P(1+τ_I p)/(τ_I p).
+> Identifier K(1+Tp)/p à K_P(1+$\tau$_I p)/($\tau$_I p).
 
 
 #### Solution
@@ -741,7 +741,7 @@ $K = K_P/\tau_I$ est réglé pour que la FTBO corrigée présente la marge de ph
 ### Q62
 
 > [!INDICATION]
-> 1/T = ω_c/10 → T = 10/ω_c.
+> 1/T = $\omega$_c/10 → T = 10/$\omega$_c.
 
 
 #### Solution
@@ -790,8 +790,8 @@ Conclusion générale : trajet ferroviaire retenu (empreinte carbone minimale) ;
 ## Bilan
 
 - **RDM** : torseurs par coupure, flèche par double intégration, dichotomie pour les racines.
-- **Électronique** : redresseur double alternance (<u2> = 2E√2/π), onduleur pleine onde (fondamentale 4U0/π√2) vs MLI (spectre rejeté vers la porteuse), filtre LC passe-bas.
+- **Électronique** : redresseur double alternance (<u2> = 2E$\sqrt{2}$/$\pi$), onduleur pleine onde (fondamentale 4U0/$\pi\sqrt{2}$) vs MLI (spectre rejeté vers la porteuse), filtre LC passe-bas.
 - **Moteur CC** : équations en Laplace, H1=1/(R+Lp), K2=K_t, H3=1/(f+Jp), K4=K_e ; boucle ouverte insuffisante → asservissement PI.
-- **Asservissement** : K_capt = 3/1800, K_adapt = 1/(K_capt K_red), erreur statique nulle avec PI, T = 10/ω_c.
+- **Asservissement** : K_capt = 3/1800, K_adapt = 1/(K_capt K_red), erreur statique nulle avec PI, T = 10/$\omega$_c.
 - **Signal/IA** : moyenne glissante, moindres carrés, matrice de confusion (S, P).
 

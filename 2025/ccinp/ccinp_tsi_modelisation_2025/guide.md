@@ -10,14 +10,14 @@
 
 **Notions mobilisées.** Projection orthogonale dans R^n, équations normales ; théorème spectral, ACP, matrice de passage ; torseur cinétique/énergétique, liaison hélicoïdale, inertie équivalente, TEC ; moteur à courant continu en Laplace, pôle dominant, correcteur proportionnel, critères de stabilité/rapidité/précision ; loi géométrique, loi binomiale conditionnelle, probabilités totales.
 
-**Cahier des charges (partie II).** Pour un échelon de 100 rad/s : erreur statique ≤ 10 rad/s, temps de réponse à 5 % < 0,5 s, aucun dépassement.
+**Cahier des charges (partie II).** Pour un échelon de 100 rad/s : erreur statique $\le$ 10 rad/s, temps de réponse à 5 % < 0,5 s, aucun dépassement.
 
 ---
 
 ### Q1
 
 > [!INDICATION]
-> δ est une norme au carré dans R^n ; reconnaître Z_F = aX+bY+cE ∈ F.
+> $\delta$ est une norme au carré dans R^n ; reconnaître Z_F = aX+bY+cE $\in$ F.
 
 > [!INDICATION]
 > Théorème de projection sur un sev de dimension finie.
@@ -62,7 +62,7 @@ Soit $\Pi : x - y - z = 0$.
 ### Q3
 
 > [!INDICATION]
-> Vecteur normal à Π : coefficients de l'équation, normalisé.
+> Vecteur normal à $\Pi$ : coefficients de l'équation, normalisé.
 
 > [!INDICATION]
 > Distance d'un vecteur à un plan vectoriel = |produit scalaire avec le normal normé|.
@@ -90,7 +90,7 @@ c) Le défaut de planéité se modélise par l'**étendue des distances signées
 > Écrire A = 30 I − 10 U avec U la matrice de 1 ; spectre de U.
 
 > [!INDICATION]
-> e3 = (1,1,1)/√3 ; compléter par une base orthonormée directe du plan x+y+z=0.
+> e3 = (1,1,1)/$\sqrt{3}$ ; compléter par une base orthonormée directe du plan x+y+z=0.
 
 
 #### Solution
@@ -117,10 +117,10 @@ avec $\vec e_3$ associé à $\lambda = 0$ et $(\vec e_1, \vec e_2, \vec e_3)$ di
 > P = matrice des coordonnées des e_i dans la base canonique ; X' = P^T X.
 
 > [!INDICATION]
-> Changement d'origine : X'' = P^T(X − ω).
+> Changement d'origine : X'' = P^T(X − $\omega$).
 
 > [!INDICATION]
-> Distance à l'axe (Ω, e3) = norme des deux premières coordonnées dans R2.
+> Distance à l'axe ($\Omega$, e3) = norme des deux premières coordonnées dans R2.
 
 
 #### Solution
@@ -136,7 +136,7 @@ $$\boxed{d_i = \sqrt{(x_i'')^2 + (y_i'')^2}.}$$
 ### Q6
 
 > [!INDICATION]
-> Dériver f(R) = Σ(d_i − R)² ; signe de f'.
+> Dériver f(R) = $\Sigma$(d_i − R)${2}$ ; signe de f'.
 
 > [!INDICATION]
 > Minimum en la moyenne des d_i.
@@ -157,7 +157,7 @@ $$\boxed{R = \frac1n \sum_{i=1}^n d_i.}$$
 > Repérer chaque bloc sur le schéma : consigne → adaptateur H1, carte H2, moteur H3, retour H4.
 
 > [!INDICATION]
-> Convertir 1000 tr/min en rad/s avec π ≈ 3.
+> Convertir 1000 tr/min en rad/s avec $\pi$ $\approx$ 3.
 
 > [!INDICATION]
 > Adaptateur et génératrice ont la même constante de conversion.
@@ -167,27 +167,27 @@ $$\boxed{R = \frac1n \sum_{i=1}^n d_i.}$$
 
 a) $H_1$ = adaptateur (consigne), $H_2$ = carte de puissance, $H_3$ = moteur, $H_4$ = génératrice tachymétrique.
 
-b) Gain = $3\ \text{V} / 1000\ \text{tr/min}$. Avec $1000\ \text{tr/min} = 1000\cdot\frac{2\pi}{60} \approx 100\ \text{rad/s}$ (π ≈ 3) :
+b) Gain = $3\ \text{V} / 1000\ \text{tr/min}$. Avec $1000\ \text{tr/min} = 1000\cdot\frac{2\pi}{60} \approx 100\ \text{rad/s}$ ($\pi$ $\approx$ 3) :
 $$\boxed{H_4 = 0{,}03\ \text{V}/(\text{rad/s}).}$$
 
-c) L'adaptateur et la génératrice tachymétrique réalisent la même conversion consigne↔tension : **$H_1(p) = H_4(p)$** (même constante de conversion).
+c) L'adaptateur et la génératrice tachymétrique réalisent la même conversion consigne$\leftrightarrow$tension : **$H_1(p) = H_4(p)$** (même constante de conversion).
 
 ### Q8
 
 > [!INDICATION]
-> Convertir g·cm² en kg·m² (10^-3 × 10^-4).
+> Convertir g·cm${2}$ en kg·m${2}$ (10^-3 × 10^-4).
 
 > [!INDICATION]
-> Moment axial d'un cylindre : m d²/8.
+> Moment axial d'un cylindre : m d${2}$/8.
 
 > [!INDICATION]
-> Énergie cinétique de rotation ½Jω².
+> Énergie cinétique de rotation $\frac{1}{2}$J$\omega{2}$.
 
 > [!INDICATION]
-> Énergie cinétique de translation ½mv².
+> Énergie cinétique de translation $\frac{1}{2}$mv${2}$.
 
 > [!INDICATION]
-> Liaison hélicoïdale : v_2 = (p_12/2π)ω_m ; ramener à l'arbre.
+> Liaison hélicoïdale : v_2 = (p_12/2$\pi$)$\omega$_m ; ramener à l'arbre.
 
 
 #### Solution
@@ -207,7 +207,7 @@ $$\boxed{J_{eq} = J_1 + m_2\left(\frac{p_{12}}{2\pi}\right)^2.}$$
 ### Q9
 
 > [!INDICATION]
-> Puissance d'un couple : c_m ω_m.
+> Puissance d'un couple : c_m $\omega$_m.
 
 > [!INDICATION]
 > Pesanteur : puissance nulle (déplacements perpendiculaires / point d'application sur l'axe).
@@ -238,7 +238,7 @@ $$\boxed{J_{eq}\frac{\mathrm d\omega_m}{\mathrm dt} = c_m(t).}$$
 > Passer les 4 équations en Laplace.
 
 > [!INDICATION]
-> Éliminer I_m, C_m, E pour obtenir H_mot = (1/k_e)/(1 + ...p + ...p²).
+> Éliminer I_m, C_m, E pour obtenir H_mot = (1/k_e)/(1 + ...p + ...p${2}$).
 
 > [!INDICATION]
 > Pôle dominant = plus grande constante de temps ; négliger l'autre facteur.
@@ -267,10 +267,10 @@ $$\boxed{H_{mot}(p) \approx \frac{15}{1 + 0{,}24p}.}$$
 > Pôle réel négatif → stable.
 
 > [!INDICATION]
-> t_r5% ≈ 3/|pôle| < 0,5 s.
+> t_r5% $\approx$ 3/|pôle| < 0,5 s.
 
 > [!INDICATION]
-> Écart statique = ω_0/(1+gain boucle ouverte) ≤ 10.
+> Écart statique = $\omega$_0/(1+gain boucle ouverte) $\le$ 10.
 
 > [!INDICATION]
 > Premier ordre → pas de dépassement.
@@ -282,7 +282,7 @@ $$\boxed{H_{mot}(p) \approx \frac{15}{1 + 0{,}24p}.}$$
 #### Solution
 
 a) Fonction de transfert en boucle fermée (retour unitaire après adaptateur/génératrice de même gain) :
-$$H(p) = \frac{K_0 H_2 H_{mot} H_1}{1 + K_0 H_1 H_2 H_{mot} H_4},$$ soit, avec $H_{mot} \approx \frac{15}{1+0{,}24p}$ et $H_1 = H_4$, une forme canonique du premier ordre $H(p) = \frac{K}{1+\tau p}$.
+$$H(p) = \frac{K_0 H_2 H_{mot} H_1}{1 + K_0 H_1 H_2 H_{mot} H_4}, soit, avec $H_{mot} \approx \frac{15}{1+0{,}24p}$ et $H_1 = H_4$, une forme canonique du premier ordre $H(p) = \frac{K}{1+\tau p}$.$$
 
 b) Le pôle est $p = -1/\tau$ avec $\tau = 0{,}24\ \text{s} > 0$ : **la boucle est stable** (pôle réel négatif).
 
@@ -302,7 +302,7 @@ f) $K_0$ doit être choisi supérieur au maximum des deux bornes inférieures (t
 > Saturateur à ±18 V en sortie de carte de puissance.
 
 > [!INDICATION]
-> Lire figure 9 : dépassement nul, t_r < 0,5 s, écart ≤ 10 rad/s.
+> Lire figure 9 : dépassement nul, t_r < 0,5 s, écart $\le$ 10 rad/s.
 
 
 #### Solution
@@ -319,13 +319,13 @@ b) Sur la figure 9 : la vitesse atteint la consigne sans dépassement, le temps 
 > Loi géométrique : P(X=k) = p q^{k-1}, E(X) = 1/p.
 
 > [!INDICATION]
-> 1/p ≈ 4 → p ≈ 0,25.
+> 1/p $\approx$ 4 → p $\approx$ 0,25.
 
 > [!INDICATION]
-> Somme géométrique des P(X=k) pour k ≥ n.
+> Somme géométrique des P(X=k) pour k $\ge$ n.
 
 > [!INDICATION]
-> 0,75^{n-1} ≤ 0,1 avec ln(0,1)/ln(0,75) ≈ 8.
+> 0,75^{n-1} $\le$ 0,1 avec ln(0,1)/ln(0,75) $\approx$ 8.
 
 
 #### Solution
@@ -351,7 +351,7 @@ $$\boxed{n = 9 \text{ passages}.}$$
 > P(Y=1) = 1 − P(Y=0), avec 1 − q q_1 = p + q p_1.
 
 > [!INDICATION]
-> p_1 = 0,001 → ≈ 0,4 %.
+> p_1 = 0,001 → $\approx$ 0,4 %.
 
 
 #### Solution
@@ -381,7 +381,7 @@ soit environ $\boxed{0{,}4\ \%}$ de pièces rayées.
 
 - **Moindres carrés** : minimiser ||Z − Z_F|| par projection orthogonale ; équations normales (Z_0|X)=(Z|X), etc.
 - **ACP** : la matrice de covariance symétrique réelle se diagonalise dans une base orthonormée ; l'axe du cylindre est dirigé par le vecteur propre de la plus petite valeur propre.
-- **Chaîne de puissance** : J_eq = J_1 + m_2(p_12/2π)², TEC → J_eq dω/dt = c_m ; moteur du 2nd ordre approché au 1er ordre par son pôle dominant.
-- **Asservissement** : stabilité (pôle négatif), t_r5% ≈ 3/|p|, écart statique = échelon/(1+gain de boucle), premier ordre = pas de dépassement.
-- **Probabilités** : loi géométrique (E = 1/p, P(X≥n) = q^{n-1}) ; loi binomiale conditionnelle et somme géométrique pour P(Y=0).
+- **Chaîne de puissance** : J_eq = J_1 + m_2(p_12/2$\pi$)${2}$, TEC → J_eq d$\omega$/dt = c_m ; moteur du 2nd ordre approché au 1er ordre par son pôle dominant.
+- **Asservissement** : stabilité (pôle négatif), t_r5% $\approx$ 3/|p|, écart statique = échelon/(1+gain de boucle), premier ordre = pas de dépassement.
+- **Probabilités** : loi géométrique (E = 1/p, P(X$\ge$n) = q^{n-1}) ; loi binomiale conditionnelle et somme géométrique pour P(Y=0).
 

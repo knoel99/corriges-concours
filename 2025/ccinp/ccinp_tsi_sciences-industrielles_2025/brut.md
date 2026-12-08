@@ -143,7 +143,7 @@ En MLI, les harmoniques sont rejetées autour de la porteuse (40 kHz) et de ses 
 
 ### Q22
 
-$f_O = 1350$ Hz. Fondamentale ≈ 75 V efficaces (lue sur le spectre). Harmoniques autour de 40 kHz : atténuées de 40 dB, soit divisées par 100.
+$f_O = 1350$ Hz. Fondamentale $\approx$ 75 V efficaces (lue sur le spectre). Harmoniques autour de 40 kHz : atténuées de 40 dB, soit divisées par 100.
 
 ### Q23
 

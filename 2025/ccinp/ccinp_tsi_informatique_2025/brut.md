@@ -63,7 +63,7 @@ def moy(L: list) -> float:
 
 Un pixel = 3 composantes sur 8 bits = 24 bits = 3 octets.
 
-Image 8 000 × 6 000 = 48·10⁶ pixels, soit $48\cdot10^6 \times 3 = 144\cdot10^6$ octets :
+Image 8 000 × 6 000 = 48·10${6}$ pixels, soit $48\cdot10^6 \times 3 = 144\cdot10^6$ octets :
 
 $$\boxed{144\ \text{Mo}}$$
 

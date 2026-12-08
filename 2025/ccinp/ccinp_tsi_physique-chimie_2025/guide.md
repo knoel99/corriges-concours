@@ -68,7 +68,7 @@ $$\boxed{v_{B\_\text{sans\_frottement}} = \sqrt{2g(H-h)}}.$$
 
 
 > [!JURY]
-> « La vitesse sans frottements doit logiquement être supérieure à celle avec frottements (10 m·s⁻¹), tout en restant du même ordre de grandeur » : $20 > 10$, cohérent.
+> « La vitesse sans frottements doit logiquement être supérieure à celle avec frottements (10 m·s${-1}$), tout en restant du même ordre de grandeur » : $20 > 10$, cohérent.
 
 ### Q4
 
@@ -184,7 +184,7 @@ m\dfrac{\mathrm dv_x}{\mathrm dt} &= -k v_x \\
 
 **Rédaction.** La solution est une décroissance exponentielle :
 $$\boxed{v_x(t) = v_B\,e^{-t/\tau}}.$$
-La courbe de la figure 2 (décroissance monotone depuis 10 m·s⁻¹) est bien compatible avec ce modèle.
+La courbe de la figure 2 (décroissance monotone depuis 10 m·s${-1}$) est bien compatible avec ce modèle.
 
 ### Q12
 
@@ -331,7 +331,7 @@ $$\boxed{P_u = D_V\!\left[\tfrac12\rho v_G^2 + \rho g (L_2 - p) + \Delta P_\text
 
 
 > [!JURY]
-> « Il convient de vérifier l'homogénéité » : chaque crochet est en Pa, multiplié par m³·s⁻¹ donne des watts.
+> « Il convient de vérifier l'homogénéité » : chaque crochet est en Pa, multiplié par m${3}$·s${-1}$ donne des watts.
 
 ### Q21
 
@@ -378,7 +378,7 @@ HMT &= \dfrac{P_u}{\rho D_V g} \\
 ### Q24
 
 > [!INDICATION]
-> On place le point de fonctionnement ($D_V = 36$ m³·h⁻¹ ; $HMT = 44$ mCE) sur l'abaque et on retient la courbe de diamètre qui passe au voisinage (légèrement au-dessus) de ce point.
+> On place le point de fonctionnement ($D_V = 36$ m${3}$·h${-1}$ ; $HMT = 44$ mCE) sur l'abaque et on retient la courbe de diamètre qui passe au voisinage (légèrement au-dessus) de ce point.
 
 
 #### Solution
@@ -454,7 +454,7 @@ $$\boxed{\mathrm{C_4H_{10(g)}} + \tfrac{13}{2}\,\mathrm{O_{2(g)}} \longrightarro
 
 
 > [!JURY]
-> « Certains candidats ne connaissent pas les produits de la combustion complète » : ce sont CO₂ et H₂O.
+> « Certains candidats ne connaissent pas les produits de la combustion complète » : ce sont CO$_{2}$ et H$_{2}$O.
 
 ### Q28
 
@@ -462,7 +462,7 @@ $$\boxed{\mathrm{C_4H_{10(g)}} + \tfrac{13}{2}\,\mathrm{O_{2(g)}} \longrightarro
 #### Solution
 
 **Rédaction.** $P = PC\times D_m$ donc $D_m = \dfrac{P}{PC} = \dfrac{10^{5}}{50\times10^{3}} = 2{,}0\ \text{g·s}^{-1}$.
-En g·min⁻¹ : $D_m = 2{,}0\times60 = \boxed{1{,}2\times10^{2}\ \text{g·min}^{-1}}$.
+En g·min${-1}$ : $D_m = 2{,}0\times60 = \boxed{1{,}2\times10^{2}\ \text{g·min}^{-1}}$.
 
 ### Q29
 
@@ -474,7 +474,7 @@ En g·min⁻¹ : $D_m = 2{,}0\times60 = \boxed{1{,}2\times10^{2}\ \text{g·min}^
 
 **Rédaction.** $M(\mathrm{C_4H_{10}}) = 4\times12 + 10\times1 = 58\ \text{g·mol}^{-1}$.
 Par minute : $n_\text{but} = \dfrac{120}{58} = 2{,}07\ \text{mol}$.
-Stœchiométrie : $1\ \text{mol}$ de butane $\to 4\ \text{mol}$ de CO₂, donc $n_{\mathrm{CO_2}} = 4\times2{,}07 = 8{,}3\ \text{mol}$.
+Stœchiométrie : $1\ \text{mol}$ de butane $\to 4\ \text{mol}$ de CO$_{2}$, donc $n_{\mathrm{CO_2}} = 4\times2{,}07 = 8{,}3\ \text{mol}$.
 Avec $M(\mathrm{CO_2}) = 44\ \text{g·mol}^{-1}$ :
 $$m_{\mathrm{CO_2}} = 8{,}3\times44 \approx \boxed{3{,}6\times10^{2}\ \text{g·min}^{-1}}\;(\approx 0{,}36\ \text{kg·min}^{-1}).$$
 
@@ -528,7 +528,7 @@ Le cycle A→B→C→D→A se parcourt dans le **sens horaire** sur le diagramme
 
 
 > [!JURY]
-> « De nombreux candidats recalculent $x_g$ […] alors qu'il suffisait de lire le titre sur l'iso-titre » : on lit directement.
+> « De nombreux candidats recalculent $x_g$ [$\ldots$] alors qu'il suffisait de lire le titre sur l'iso-titre » : on lit directement.
 
 ### Q34
 
@@ -783,7 +783,7 @@ $$\text{H}-\overset{\displaystyle ..}{\underset{\displaystyle ..}{\text{O}}}-\ov
 
 
 > [!JURY]
-> Le jury relève que « de nombreux candidats évoquent à tort la liaison O–O de la molécule de O₂ au lieu de celle de H₂O₂ » : la question porte bien sur la liaison O–O de $\mathrm{H_2O_2}$.
+> Le jury relève que « de nombreux candidats évoquent à tort la liaison O–O de la molécule de O$_{2}$ au lieu de celle de H$_{2}$O$_{2}$ » : la question porte bien sur la liaison O–O de $\mathrm{H_2O_2}$.
 
 ### Q53
 
@@ -810,7 +810,7 @@ $$\mathrm{O_2}/\mathrm{H_2O_2}:\quad \mathrm{O_2} + 2\,\mathrm{H^+} + 2\,e^- = \
 
 
 > [!JURY]
-> « Confusion fréquente entre H₂O₂ et H₂O dans l'identification du second couple » : attention à bien distinguer les deux couples.
+> « Confusion fréquente entre H$_{2}$O$_{2}$ et H$_{2}$O dans l'identification du second couple » : attention à bien distinguer les deux couples.
 
 ### Q55
 
@@ -825,7 +825,7 @@ $$\boxed{2\,\mathrm{H_2O_{2(aq)}} \longrightarrow 2\,\mathrm{H_2O_{(l)}} + \math
 
 
 > [!JURY]
-> « Le terme "disjoint" est essentiel : de nombreux candidats comparent les domaines de H₂O₂ et H₂O sans identifier que H₂O₂ présente deux domaines disjoints. »
+> « Le terme "disjoint" est essentiel : de nombreux candidats comparent les domaines de H$_{2}$O$_{2}$ et H$_{2}$O sans identifier que H$_{2}$O$_{2}$ présente deux domaines disjoints. »
 
 ### Q56
 
@@ -1013,6 +1013,6 @@ Le rapport $k = v/[\mathrm{ClO^-}]^2 = 0{,}076\ \text{L·mol}^{-1}\text{·semain
 ## Bilan
 
 - **Mécanique** : TEC avec bilan de toutes les forces ; chute parabolique en deux projections ; travail d'une force de frottement par intégration le long du trajet.
-- **Fluides** : Bernoulli avec ses quatre hypothèses ; conservation du débit volumique ; pertes de charge proportionnelles à la longueur ; bilan de puissance homogène (Pa × m³·s⁻¹ = W).
+- **Fluides** : Bernoulli avec ses quatre hypothèses ; conservation du débit volumique ; pertes de charge proportionnelles à la longueur ; bilan de puissance homogène (Pa × m${3}$·s${-1}$ = W).
 - **Thermochimie** : premier principe en système ouvert ($\Delta h = w+q$) ; lecture d'un diagramme $(\ln P, h)$ ; ALI idéal en montage inverseur ; filtre passe-bas (équivalents BF/HF, fréquence de coupure à −3 dB).
 - **Oxydo-réduction et cinétique** : n.o. par neutralité électrique ; domaines disjoints → dismutation ; titrage avec verrerie jaugée ; test d'ordre par quotient constant $v/[A]^2$.

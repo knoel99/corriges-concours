@@ -92,7 +92,7 @@ m\dfrac{\mathrm dv_x}{\mathrm dt} &= -k v_x \\
 
 **Rédaction.** La solution est une décroissance exponentielle :
 $$\boxed{v_x(t) = v_B\,e^{-t/\tau}}.$$
-La courbe de la figure 2 (décroissance monotone depuis 10 m·s⁻¹) est bien compatible avec ce modèle.
+La courbe de la figure 2 (décroissance monotone depuis 10 m·s${-1}$) est bien compatible avec ce modèle.
 
 ### Q12
 
@@ -236,13 +236,13 @@ $$\boxed{\mathrm{C_4H_{10(g)}} + \tfrac{13}{2}\,\mathrm{O_{2(g)}} \longrightarro
 ### Q28
 
 **Rédaction.** $P = PC\times D_m$ donc $D_m = \dfrac{P}{PC} = \dfrac{10^{5}}{50\times10^{3}} = 2{,}0\ \text{g·s}^{-1}$.
-En g·min⁻¹ : $D_m = 2{,}0\times60 = \boxed{1{,}2\times10^{2}\ \text{g·min}^{-1}}$.
+En g·min${-1}$ : $D_m = 2{,}0\times60 = \boxed{1{,}2\times10^{2}\ \text{g·min}^{-1}}$.
 
 ### Q29
 
 **Rédaction.** $M(\mathrm{C_4H_{10}}) = 4\times12 + 10\times1 = 58\ \text{g·mol}^{-1}$.
 Par minute : $n_\text{but} = \dfrac{120}{58} = 2{,}07\ \text{mol}$.
-Stœchiométrie : $1\ \text{mol}$ de butane $\to 4\ \text{mol}$ de CO₂, donc $n_{\mathrm{CO_2}} = 4\times2{,}07 = 8{,}3\ \text{mol}$.
+Stœchiométrie : $1\ \text{mol}$ de butane $\to 4\ \text{mol}$ de CO$_{2}$, donc $n_{\mathrm{CO_2}} = 4\times2{,}07 = 8{,}3\ \text{mol}$.
 Avec $M(\mathrm{CO_2}) = 44\ \text{g·mol}^{-1}$ :
 $$m_{\mathrm{CO_2}} = 8{,}3\times44 \approx \boxed{3{,}6\times10^{2}\ \text{g·min}^{-1}}\;(\approx 0{,}36\ \text{kg·min}^{-1}).$$
 

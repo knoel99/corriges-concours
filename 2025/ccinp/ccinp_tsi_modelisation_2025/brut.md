@@ -84,10 +84,10 @@ $$\boxed{R = \frac1n \sum_{i=1}^n d_i.}$$
 
 a) $H_1$ = adaptateur (consigne), $H_2$ = carte de puissance, $H_3$ = moteur, $H_4$ = génératrice tachymétrique.
 
-b) Gain = $3\ \text{V} / 1000\ \text{tr/min}$. Avec $1000\ \text{tr/min} = 1000\cdot\frac{2\pi}{60} \approx 100\ \text{rad/s}$ (π ≈ 3) :
+b) Gain = $3\ \text{V} / 1000\ \text{tr/min}$. Avec $1000\ \text{tr/min} = 1000\cdot\frac{2\pi}{60} \approx 100\ \text{rad/s}$ ($\pi$ $\approx$ 3) :
 $$\boxed{H_4 = 0{,}03\ \text{V}/(\text{rad/s}).}$$
 
-c) L'adaptateur et la génératrice tachymétrique réalisent la même conversion consigne↔tension : **$H_1(p) = H_4(p)$** (même constante de conversion).
+c) L'adaptateur et la génératrice tachymétrique réalisent la même conversion consigne$\leftrightarrow$tension : **$H_1(p) = H_4(p)$** (même constante de conversion).
 
 ### Q8
 
@@ -133,7 +133,7 @@ $$\boxed{H_{mot}(p) \approx \frac{15}{1 + 0{,}24p}.}$$
 ### Q11
 
 a) Fonction de transfert en boucle fermée (retour unitaire après adaptateur/génératrice de même gain) :
-$$H(p) = \frac{K_0 H_2 H_{mot} H_1}{1 + K_0 H_1 H_2 H_{mot} H_4},$$ soit, avec $H_{mot} \approx \frac{15}{1+0{,}24p}$ et $H_1 = H_4$, une forme canonique du premier ordre $H(p) = \frac{K}{1+\tau p}$.
+$$H(p) = \frac{K_0 H_2 H_{mot} H_1}{1 + K_0 H_1 H_2 H_{mot} H_4}, soit, avec $H_{mot} \approx \frac{15}{1+0{,}24p}$ et $H_1 = H_4$, une forme canonique du premier ordre $H(p) = \frac{K}{1+\tau p}$.$$
 
 b) Le pôle est $p = -1/\tau$ avec $\tau = 0{,}24\ \text{s} > 0$ : **la boucle est stable** (pôle réel négatif).
 
