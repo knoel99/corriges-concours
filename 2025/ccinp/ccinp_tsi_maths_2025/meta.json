@@ -1,0 +1,57 @@
+{
+  "slug": "ccinp_tsi_maths_2025",
+  "epreuve": {
+    "concours": "CCINP",
+    "filiere": "TSI",
+    "matiere": "Maths",
+    "annee": 2025
+  },
+  "questions": 17,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "mistral-large-4",
+      "provider": "vibe",
+      "effort": "high",
+      "vitesse": null,
+      "perimetre": "Corrigé brut et guidé produits par cette session (agent Mistral Vibe) à partir du sujet et du rapport 2025."
+    },
+    {
+      "phase": "copie_source",
+      "modele": "claude-opus-4-8",
+      "provider": "anthropic",
+      "effort": "high",
+      "vitesse": "standard",
+      "perimetre": "Copie IA source générée par bellecopie CLI (niveau jury), conservée comme source documentaire uniquement."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": "mistral-large-4",
+      "vitesse": null,
+      "effort": null,
+      "date": null,
+      "modifications": null,
+      "perimetre": null
+    }
+  ],
+  "figures": [],
+  "provenance": {
+    "redaction": {
+      "provider": null,
+      "model": null,
+      "effort": null,
+      "service_tier": null
+    },
+    "revision": {
+      "provider": "vibe",
+      "model": "mistral-large-4",
+      "effort": null,
+      "service_tier": null
+    }
+  },
+  "modele": {
+    "provider": "vibe",
+    "model": "mistral-large-4"
+  }
+}
