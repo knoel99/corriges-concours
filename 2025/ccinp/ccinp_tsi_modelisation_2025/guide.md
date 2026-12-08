@@ -250,9 +250,9 @@ a) En Laplace (CI nulles) : $U_m = (R_m + L_m p)I_m + E$ ; $J_{eq} p\,\Omega_m =
 
 b) En éliminant $I_m$, $C_m$, $E$ :
 $$\begin{aligned}
-\boxed{H_{mot}(p) &= \frac{\Omega_m(p)}{U_m(p)} \\
+H_{mot}(p) &= \frac{\Omega_m(p)}{U_m(p)} \\
 \frac{\Omega_m(p)}{U_m(p)} &= \frac{1/k_e}{1 + \frac{R_m J_{eq}}{k_e k_c}p + \frac{L_m J_{eq}}{k_e k_c}p^2} \\
-\frac{1/k_e}{1 + \frac{R_m J_{eq}}{k_e k_c}p + \frac{L_m J_{eq}}{k_e k_c}p^2} &= \frac{1/k_e}{(1+\tau_1 p)(1+\tau_2 p)}.}
+\frac{1/k_e}{1 + \frac{R_m J_{eq}}{k_e k_c}p + \frac{L_m J_{eq}}{k_e k_c}p^2} &= \boxed{\frac{1/k_e}{(1+\tau_1 p)(1+\tau_2 p)}}.
 \end{aligned}$$
 
 c) Pôle dominant = celui de plus grande constante de temps : $p = -1/\tau_1 = -1/0{,}24 \approx -4{,}17$ (le pôle $-1/0{,}004 = -250$ est négligeable devant). Approximation du premier ordre :

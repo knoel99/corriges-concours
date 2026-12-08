@@ -256,10 +256,10 @@ $$\begin{aligned}
 \end{aligned}$$
 d'où
 $$\begin{aligned}
-\boxed{\frac{\omega_{4/2}}{\omega_{1/2}} &= 1 - \frac{Z_2 Z_{3b}}{Z_1 Z_{3a}} \\
+\frac{\omega_{4/2}}{\omega_{1/2}} &= 1 - \frac{Z_2 Z_{3b}}{Z_1 Z_{3a}} \\
 1 - \frac{Z_2 Z_{3b}}{Z_1 Z_{3a}} &= 1 - \frac{600\times50}{60\times150} \\
 1 - \frac{600\times50}{60\times150} &= 1 - \frac{10}{3} \\
-1 - \frac{10}{3} &= -\frac{7}{3}.}
+1 - \frac{10}{3} &= \boxed{-\frac{7}{3}}.
 \end{aligned}$$
 
 ### Q41

@@ -80,8 +80,7 @@ $$m\dfrac{\mathrm d\vec v}{\mathrm dt} = \vec P + \vec\Pi - k\vec v.$$
 Projection sur $(Ox)$ horizontal ($\vec P$ et $\vec\Pi$ verticales, projection nulle) :
 $$\begin{aligned}
 m\dfrac{\mathrm dv_x}{\mathrm dt} &= -k v_x \\
--k v_x &\;\Longrightarrow\; \boxed{\dfrac{\mathrm dv_x}{\mathrm dt} + \dfrac{k}{m}v_x \\
-\boxed{\dfrac{\mathrm dv_x}{\mathrm dt} + \dfrac{k}{m}v_x &= 0},\quad v_x(0)=v_B.
+-k v_x &\;\Longrightarrow\; \boxed{\dfrac{\mathrm dv_x}{\mathrm dt} + \dfrac{k}{m}v_x = 0},\quad v_x(0)=v_B.
 \end{aligned}$$
 
 ### Q10
@@ -168,8 +167,7 @@ $$\boxed{P_u = D_V\!\left[\tfrac12\rho v_G^2 + \rho g (L_2 - p) + \Delta P_\text
 $$P_u = 10^{-2}\!\left[\tfrac12\times10^3\times2^2 + 10^3\times10\times24 + 2\times10^5\right] = 10^{-2}\,[2000+240000+200000].$$
 $$\begin{aligned}
 P_u &= 10^{-2}\times4{,}42\times10^{5} \\
-10^{-2}\times4{,}42\times10^{5} &= \boxed{4{,}4\times10^{3}\ \text{W} \\
-\boxed{4{,}4\times10^{3}\ \text{W} &= 4{,}4\ \text{kW}}.
+10^{-2}\times4{,}42\times10^{5} &= \boxed{4{,}4\times10^{3}\ \text{W} = 4{,}4\ \text{kW}}.
 \end{aligned}$$
 
 ### Q22
@@ -178,8 +176,7 @@ P_u &= 10^{-2}\times4{,}42\times10^{5} \\
 $$\begin{aligned}
 P_\text{elec} &= \dfrac{P_u}{\eta} \\
 \dfrac{P_u}{\eta} &= \dfrac{4{,}4\times10^{3}}{0{,}60} \\
-\dfrac{4{,}4\times10^{3}}{0{,}60} &= \boxed{7{,}4\times10^{3}\ \text{W} \\
-\boxed{7{,}4\times10^{3}\ \text{W} &= 7{,}4\ \text{kW}}.
+\dfrac{4{,}4\times10^{3}}{0{,}60} &= \boxed{7{,}4\times10^{3}\ \text{W} = 7{,}4\ \text{kW}}.
 \end{aligned}$$
 
 ### Q23
