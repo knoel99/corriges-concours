@@ -857,13 +857,22 @@
 | 2026 | CCINP | TPC | Modélisation de systèmes physiques ou chimiques | [md](2026/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2026/guide.md) |
 | 2025 | CCINP | TPC | Physique | [md](2025/ccinp/ccinp_tpc_physique_2025/brut.md) | [md](2025/ccinp/ccinp_tpc_physique_2025/guide.md) |
 | 2026 | CCINP | TPC | Physique | [md](2026/ccinp/ccinp_tpc_physique_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_physique_2026/guide.md) |
+| 2019 | CCINP | TSI | Informatique | [md](2019/ccinp/ccinp_tsi_informatique_2019/brut.md) | [md](2019/ccinp/ccinp_tsi_informatique_2019/guide.md) |
+| 2021 | CCINP | TSI | Informatique | [md](2021/ccinp/ccinp_tsi_informatique_2021/brut.md) | [md](2021/ccinp/ccinp_tsi_informatique_2021/guide.md) |
+| 2022 | CCINP | TSI | Informatique | [md](2022/ccinp/ccinp_tsi_informatique_2022/brut.md) | [md](2022/ccinp/ccinp_tsi_informatique_2022/guide.md) |
+| 2023 | CCINP | TSI | Informatique | [md](2023/ccinp/ccinp_tsi_informatique_2023/brut.md) | [md](2023/ccinp/ccinp_tsi_informatique_2023/guide.md) |
+| 2024 | CCINP | TSI | Informatique | [md](2024/ccinp/ccinp_tsi_informatique_2024/brut.md) | [md](2024/ccinp/ccinp_tsi_informatique_2024/guide.md) |
 | 2025 | CCINP | TSI | Informatique | [md](2025/ccinp/ccinp_tsi_informatique_2025/brut.md) | [md](2025/ccinp/ccinp_tsi_informatique_2025/guide.md) |
 | 2026 | CCINP | TSI | Informatique | [md](2026/ccinp/ccinp_tsi_informatique_2026/brut.md) | [md](2026/ccinp/ccinp_tsi_informatique_2026/guide.md) |
+| 2020 | CCINP | TSI | Maths | [md](2020/ccinp/ccinp_tsi_maths_2020/brut.md) | [md](2020/ccinp/ccinp_tsi_maths_2020/guide.md) |
+| 2023 | CCINP | TSI | Maths | [md](2023/ccinp/ccinp_tsi_maths_2023/brut.md) | [md](2023/ccinp/ccinp_tsi_maths_2023/guide.md) |
+| 2024 | CCINP | TSI | Maths | [md](2024/ccinp/ccinp_tsi_maths_2024/brut.md) | [md](2024/ccinp/ccinp_tsi_maths_2024/guide.md) |
 | 2025 | CCINP | TSI | Maths | [md](2025/ccinp/ccinp_tsi_maths_2025/brut.md) | [md](2025/ccinp/ccinp_tsi_maths_2025/guide.md) |
 | 2026 | CCINP | TSI | Maths | [md](2026/ccinp/ccinp_tsi_maths_2026/brut.md) | [md](2026/ccinp/ccinp_tsi_maths_2026/guide.md) |
 | 2021 | CCINP | TSI | Modélisation | [md](2021/ccinp/ccinp_tsi_modelisation_2021/brut.md) | [md](2021/ccinp/ccinp_tsi_modelisation_2021/guide.md) |
 | 2022 | CCINP | TSI | Modélisation | [md](2022/ccinp/ccinp_tsi_modelisation_2022/brut.md) | [md](2022/ccinp/ccinp_tsi_modelisation_2022/guide.md) |
 | 2023 | CCINP | TSI | Modélisation | [md](2023/ccinp/ccinp_tsi_modelisation_2023/brut.md) | [md](2023/ccinp/ccinp_tsi_modelisation_2023/guide.md) |
+| 2024 | CCINP | TSI | Modélisation | [md](2024/ccinp/ccinp_tsi_modelisation_2024/brut.md) | [md](2024/ccinp/ccinp_tsi_modelisation_2024/guide.md) |
 | 2025 | CCINP | TSI | Modélisation | [md](2025/ccinp/ccinp_tsi_modelisation_2025/brut.md) | [md](2025/ccinp/ccinp_tsi_modelisation_2025/guide.md) |
 | 2026 | CCINP | TSI | Modélisation | [md](2026/ccinp/ccinp_tsi_modelisation_2026/brut.md) | [md](2026/ccinp/ccinp_tsi_modelisation_2026/guide.md) |
 | 2015 | CCINP | TSI | Physique-Chimie | [md](2015/ccinp/ccinp_tsi_physique-chimie_2015/brut.md) | [md](2015/ccinp/ccinp_tsi_physique-chimie_2015/guide.md) |
@@ -895,7 +904,9 @@
 | 2026 | Centrale-Supélec | MP-MPI-PC-PSI-TSI | Italien | [md](2026/centrale-supelec/centrale-supelec_mp-mpi-pc-psi-tsi_italien_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_mp-mpi-pc-psi-tsi_italien_2026/guide.md) |
 | 2026 | Centrale-Supélec | MP-MPI-PC-PSI-TSI | Portugais | [md](2026/centrale-supelec/centrale-supelec_mp-mpi-pc-psi-tsi_portugais_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_mp-mpi-pc-psi-tsi_portugais_2026/guide.md) |
 | 2026 | Centrale-Supélec | MP-MPI-PC-PSI-TSI | Russe | [md](2026/centrale-supelec/centrale-supelec_mp-mpi-pc-psi-tsi_russe_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_mp-mpi-pc-psi-tsi_russe_2026/guide.md) |
+| 2025 | Centrale-Supélec | MP-MPI-PC-PSI | Anglais | [md](2025/centrale-supelec/centrale-supelec_mp-mpi-pc-psi_anglais_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_mp-mpi-pc-psi_anglais_2025/guide.md) |
 | 2026 | Centrale-Supélec | MP-MPI-PC-PSI | Anglais | [md](2026/centrale-supelec/centrale-supelec_mp-mpi-pc-psi_anglais_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_mp-mpi-pc-psi_anglais_2026/guide.md) |
+| 2025 | Centrale-Supélec | MP-MPI-PC-PSI | Rédaction | [md](2025/centrale-supelec/centrale-supelec_mp-mpi-pc-psi_redaction_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_mp-mpi-pc-psi_redaction_2025/guide.md) |
 | 2026 | Centrale-Supélec | MP-MPI-PC-PSI | Rédaction | [md](2026/centrale-supelec/centrale-supelec_mp-mpi-pc-psi_redaction_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_mp-mpi-pc-psi_redaction_2026/guide.md) |
 | 2024 | Centrale-Supélec | MP-MPI | Maths 1 | [md](2024/centrale-supelec/centrale-supelec_mp-mpi_maths-1_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_mp-mpi_maths-1_2024/guide.md) |
 | 2025 | Centrale-Supélec | MP-MPI | Maths 1 | [md](2025/centrale-supelec/centrale-supelec_mp-mpi_maths-1_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_mp-mpi_maths-1_2025/guide.md) |
@@ -903,6 +914,7 @@
 | 2024 | Centrale-Supélec | MP-MPI | Maths 2 | [md](2024/centrale-supelec/centrale-supelec_mp-mpi_maths-2_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_mp-mpi_maths-2_2024/guide.md) |
 | 2025 | Centrale-Supélec | MP-MPI | Maths 2 | [md](2025/centrale-supelec/centrale-supelec_mp-mpi_maths-2_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_mp-mpi_maths-2_2025/guide.md) |
 | 2026 | Centrale-Supélec | MP-MPI | Maths 2 | [md](2026/centrale-supelec/centrale-supelec_mp-mpi_maths-2_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_mp-mpi_maths-2_2026/guide.md) |
+| 2025 | Centrale-Supélec | MP | Informatique | [md](2025/centrale-supelec/centrale-supelec_mp_informatique_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_mp_informatique_2025/guide.md) |
 | 2026 | Centrale-Supélec | MP | Informatique | [md](2026/centrale-supelec/centrale-supelec_mp_informatique_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_mp_informatique_2026/guide.md) |
 | 2024 | Centrale-Supélec | MP | Physique-chimie 1 | [md](2024/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2024/guide.md) |
 | 2025 | Centrale-Supélec | MP | Physique-chimie 1 | [md](2025/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2025/guide.md) |
@@ -1007,7 +1019,15 @@
 | 2026 | ECRICOME | ECT | Management | [md](2026/ecricome/ecricome_ect_management_2026/brut.md) | [md](2026/ecricome/ecricome_ect_management_2026/guide.md) |
 | 2025 | ECRICOME | ECT | Maths technologiques | [md](2025/ecricome/ecricome_ect_maths-technologiques_2025/brut.md) | [md](2025/ecricome/ecricome_ect_maths-technologiques_2025/guide.md) |
 | 2026 | ECRICOME | ECT | Maths technologiques | [md](2026/ecricome/ecricome_ect_maths-technologiques_2026/brut.md) | [md](2026/ecricome/ecricome_ect_maths-technologiques_2026/guide.md) |
+| 2020 | ENA | Docteurs | Note d’analyse et de propositions | [md](2020/ena/ena_docteurs_note-danalyse-et-de-propositions_2020/brut.md) | [md](2020/ena/ena_docteurs_note-danalyse-et-de-propositions_2020/guide.md) |
+| 2021 | ENA | Docteurs | Note d’analyse et de propositions | [md](2021/ena/ena_docteurs_note-danalyse-et-de-propositions_2021/brut.md) | [md](2021/ena/ena_docteurs_note-danalyse-et-de-propositions_2021/guide.md) |
 | 2013 | ENA | Externe | Culture générale | [md](2013/ena/ena_externe_culture-generale_2013/brut.md) | [md](2013/ena/ena_externe_culture-generale_2013/guide.md) |
+| 2020 | ENA | Externe | Droit public | [md](2020/ena/ena_externe_droit-public_2020/brut.md) | [md](2020/ena/ena_externe_droit-public_2020/guide.md) |
+| 2021 | ENA | Externe | Droit public | [md](2021/ena/ena_externe_droit-public_2021/brut.md) | [md](2021/ena/ena_externe_droit-public_2021/guide.md) |
+| 2020 | ENA | Externe | Économie | [md](2020/ena/ena_externe_economie_2020/brut.md) | [md](2020/ena/ena_externe_economie_2020/guide.md) |
+| 2021 | ENA | Externe | Économie | [md](2021/ena/ena_externe_economie_2021/brut.md) | [md](2021/ena/ena_externe_economie_2021/guide.md) |
+| 2020 | ENA | Externe | Finances publiques | [md](2020/ena/ena_externe_finances-publiques_2020/brut.md) | [md](2020/ena/ena_externe_finances-publiques_2020/guide.md) |
+| 2021 | ENA | Externe | Finances publiques | [md](2021/ena/ena_externe_finances-publiques_2021/brut.md) | [md](2021/ena/ena_externe_finances-publiques_2021/guide.md) |
 | 2015 | ENA | Externe | Question contemporaine | [md](2015/ena/ena_externe_question-contemporaine_2015/brut.md) | [md](2015/ena/ena_externe_question-contemporaine_2015/guide.md) |
 | 2016 | ENA | Externe | Question contemporaine | [md](2016/ena/ena_externe_question-contemporaine_2016/brut.md) | [md](2016/ena/ena_externe_question-contemporaine_2016/guide.md) |
 | 2017 | ENA | Externe | Question contemporaine | [md](2017/ena/ena_externe_question-contemporaine_2017/brut.md) | [md](2017/ena/ena_externe_question-contemporaine_2017/guide.md) |
@@ -1015,7 +1035,14 @@
 | 2019 | ENA | Externe | Question contemporaine | [md](2019/ena/ena_externe_question-contemporaine_2019/brut.md) | [md](2019/ena/ena_externe_question-contemporaine_2019/guide.md) |
 | 2020 | ENA | Externe | Question contemporaine | [md](2020/ena/ena_externe_question-contemporaine_2020/brut.md) | [md](2020/ena/ena_externe_question-contemporaine_2020/guide.md) |
 | 2021 | ENA | Externe | Question contemporaine | [md](2021/ena/ena_externe_question-contemporaine_2021/brut.md) | [md](2021/ena/ena_externe_question-contemporaine_2021/guide.md) |
+| 2020 | ENA | Externe | Questions sociales | [md](2020/ena/ena_externe_questions-sociales_2020/brut.md) | [md](2020/ena/ena_externe_questions-sociales_2020/guide.md) |
+| 2021 | ENA | Externe | Questions sociales | [md](2021/ena/ena_externe_questions-sociales_2021/brut.md) | [md](2021/ena/ena_externe_questions-sociales_2021/guide.md) |
+| 2020 | ENA | Interne | Droit public | [md](2020/ena/ena_interne_droit-public_2020/brut.md) | [md](2020/ena/ena_interne_droit-public_2020/guide.md) |
+| 2021 | ENA | Interne | Droit public | [md](2021/ena/ena_interne_droit-public_2021/brut.md) | [md](2021/ena/ena_interne_droit-public_2021/guide.md) |
+| 2021 | ENA | Interne | Économie | [md](2021/ena/ena_interne_economie_2021/brut.md) | [md](2021/ena/ena_interne_economie_2021/guide.md) |
+| 2021 | ENA | Interne | Finances publiques | [md](2021/ena/ena_interne_finances-publiques_2021/brut.md) | [md](2021/ena/ena_interne_finances-publiques_2021/guide.md) |
 | 2021 | ENA | Interne | Question contemporaine | [md](2021/ena/ena_interne_question-contemporaine_2021/brut.md) | [md](2021/ena/ena_interne_question-contemporaine_2021/guide.md) |
+| 2021 | ENA | Interne | Questions sociales | [md](2021/ena/ena_interne_questions-sociales_2021/brut.md) | [md](2021/ena/ena_interne_questions-sociales_2021/guide.md) |
 | 1949 | ENA | Premier concours | Culture générale | [md](1949/ena/ena_premier-concours_culture-generale_1949/brut.md) | [md](1949/ena/ena_premier-concours_culture-generale_1949/guide.md) |
 | 1945 | ENA | Premier et second concours | Culture générale | [md](1945/ena/ena_premier-et-second-concours_culture-generale_1945/brut.md) | [md](1945/ena/ena_premier-et-second-concours_culture-generale_1945/guide.md) |
 | 1946 | ENA | Premier et second concours | Culture générale | [md](1946/ena/ena_premier-et-second-concours_culture-generale_1946/brut.md) | [md](1946/ena/ena_premier-et-second-concours_culture-generale_1946/guide.md) |
@@ -1024,6 +1051,7 @@
 | 1950 | ENA | Premier et second concours | Culture générale | [md](1950/ena/ena_premier-et-second-concours_culture-generale_1950/brut.md) | [md](1950/ena/ena_premier-et-second-concours_culture-generale_1950/guide.md) |
 | 1951 | ENA | Premier et second concours | Culture générale | [md](1951/ena/ena_premier-et-second-concours_culture-generale_1951/brut.md) | [md](1951/ena/ena_premier-et-second-concours_culture-generale_1951/guide.md) |
 | 1949 | ENA | Second concours | Culture générale | [md](1949/ena/ena_second-concours_culture-generale_1949/brut.md) | [md](1949/ena/ena_second-concours_culture-generale_1949/guide.md) |
+| 2021 | ENA | Troisième concours | Droit public | [md](2021/ena/ena_troisieme-concours_droit-public_2021/brut.md) | [md](2021/ena/ena_troisieme-concours_droit-public_2021/guide.md) |
 | 2021 | ENA | Troisième concours | Question contemporaine | [md](2021/ena/ena_troisieme-concours_question-contemporaine_2021/brut.md) | [md](2021/ena/ena_troisieme-concours_question-contemporaine_2021/guide.md) |
 | 2025 | ENM | Auditeurs | Cas pratique de droit civil (2e-3e concours) | [md](2025/enm/enm_auditeurs_cas-pratique-de-droit-civil-2e-3e-concours_2025/brut.md) | [md](2025/enm/enm_auditeurs_cas-pratique-de-droit-civil-2e-3e-concours_2025/guide.md) |
 | 2025 | ENM | Auditeurs | Cas pratique de droit pénal (1er concours) | [md](2025/enm/enm_auditeurs_cas-pratique-de-droit-penal-1er-concours_2025/brut.md) | [md](2025/enm/enm_auditeurs_cas-pratique-de-droit-penal-1er-concours_2025/guide.md) |
