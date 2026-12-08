@@ -862,6 +862,7 @@
 | 2026 | CCINP | TSI | Maths | [md](2026/ccinp/ccinp_tsi_maths_2026/brut.md) | [md](2026/ccinp/ccinp_tsi_maths_2026/guide.md) |
 | 2025 | CCINP | TSI | Modélisation | [md](2025/ccinp/ccinp_tsi_modelisation_2025/brut.md) | [md](2025/ccinp/ccinp_tsi_modelisation_2025/guide.md) |
 | 2026 | CCINP | TSI | Modélisation | [md](2026/ccinp/ccinp_tsi_modelisation_2026/brut.md) | [md](2026/ccinp/ccinp_tsi_modelisation_2026/guide.md) |
+| 2024 | CCINP | TSI | Physique-Chimie | [md](2024/ccinp/ccinp_tsi_physique-chimie_2024/brut.md) | [md](2024/ccinp/ccinp_tsi_physique-chimie_2024/guide.md) |
 | 2025 | CCINP | TSI | Physique-chimie | [md](2025/ccinp/ccinp_tsi_physique-chimie_2025/brut.md) | [md](2025/ccinp/ccinp_tsi_physique-chimie_2025/guide.md) |
 | 2026 | CCINP | TSI | Physique-chimie | [md](2026/ccinp/ccinp_tsi_physique-chimie_2026/brut.md) | [md](2026/ccinp/ccinp_tsi_physique-chimie_2026/guide.md) |
 | 2025 | CCINP | TSI | Sciences industrielles | [md](2025/ccinp/ccinp_tsi_sciences-industrielles_2025/brut.md) | [md](2025/ccinp/ccinp_tsi_sciences-industrielles_2025/guide.md) |
