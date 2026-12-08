@@ -822,6 +822,7 @@
 | 2024 | CCINP | PC | Informatique | [md](2024/ccinp/ccinp_pc_informatique_2024/brut.md) | [md](2024/ccinp/ccinp_pc_informatique_2024/guide.md) |
 | 2025 | CCINP | PC | Informatique | [md](2025/ccinp/ccinp_pc_informatique_2025/brut.md) | [md](2025/ccinp/ccinp_pc_informatique_2025/guide.md) |
 | 2026 | CCINP | PC | Informatique | [md](2026/ccinp/ccinp_pc_informatique_2026/brut.md) | [md](2026/ccinp/ccinp_pc_informatique_2026/guide.md) |
+| 2023 | CCINP | PC | Maths | [md](2023/ccinp/ccinp_pc_maths_2023/brut.md) | [md](2023/ccinp/ccinp_pc_maths_2023/guide.md) |
 | 2024 | CCINP | PC | Maths | [md](2024/ccinp/ccinp_pc_maths_2024/brut.md) | [md](2024/ccinp/ccinp_pc_maths_2024/guide.md) |
 | 2025 | CCINP | PC | Maths | [md](2025/ccinp/ccinp_pc_maths_2025/brut.md) | [md](2025/ccinp/ccinp_pc_maths_2025/guide.md) |
 | 2026 | CCINP | PC | Maths | [md](2026/ccinp/ccinp_pc_maths_2026/brut.md) | [md](2026/ccinp/ccinp_pc_maths_2026/guide.md) |
