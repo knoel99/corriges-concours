@@ -836,6 +836,7 @@
 | 2025 | CCINP | TPC | Maths | [md](2025/ccinp/ccinp_tpc_maths_2025/brut.md) | [md](2025/ccinp/ccinp_tpc_maths_2025/guide.md) |
 | 2026 | CCINP | TPC | Maths | [md](2026/ccinp/ccinp_tpc_maths_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_maths_2026/guide.md) |
 | 2026 | CCINP | TPC | Modélisation de systèmes physiques ou chimiques | [md](2026/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2026/guide.md) |
+| 2025 | CCINP | TPC | Physique | [md](2025/ccinp/ccinp_tpc_physique_2025/brut.md) | [md](2025/ccinp/ccinp_tpc_physique_2025/guide.md) |
 | 2026 | CCINP | TPC | Physique | [md](2026/ccinp/ccinp_tpc_physique_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_physique_2026/guide.md) |
 | 2025 | CCINP | TSI | Informatique | [md](2025/ccinp/ccinp_tsi_informatique_2025/brut.md) | [md](2025/ccinp/ccinp_tsi_informatique_2025/guide.md) |
 | 2026 | CCINP | TSI | Informatique | [md](2026/ccinp/ccinp_tsi_informatique_2026/brut.md) | [md](2026/ccinp/ccinp_tsi_informatique_2026/guide.md) |
