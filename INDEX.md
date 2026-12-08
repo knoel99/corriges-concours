@@ -832,6 +832,7 @@
 | 2025 | CCINP | PSI | Sciences industrielles | [md](2025/ccinp/ccinp_psi_sciences-industrielles_2025/brut.md) | [md](2025/ccinp/ccinp_psi_sciences-industrielles_2025/guide.md) |
 | 2026 | CCINP | PSI | Sciences industrielles | [md](2026/ccinp/ccinp_psi_sciences-industrielles_2026/brut.md) | [md](2026/ccinp/ccinp_psi_sciences-industrielles_2026/guide.md) |
 | 2026 | CCINP | TPC | Chimie | [md](2026/ccinp/ccinp_tpc_chimie_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_chimie_2026/guide.md) |
+| 2025 | CCINP | TPC | Informatique | [md](2025/ccinp/ccinp_tpc_informatique_2025/brut.md) | [md](2025/ccinp/ccinp_tpc_informatique_2025/guide.md) |
 | 2026 | CCINP | TPC | Informatique | [md](2026/ccinp/ccinp_tpc_informatique_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_informatique_2026/guide.md) |
 | 2025 | CCINP | TPC | Maths | [md](2025/ccinp/ccinp_tpc_maths_2025/brut.md) | [md](2025/ccinp/ccinp_tpc_maths_2025/guide.md) |
 | 2026 | CCINP | TPC | Maths | [md](2026/ccinp/ccinp_tpc_maths_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_maths_2026/guide.md) |
