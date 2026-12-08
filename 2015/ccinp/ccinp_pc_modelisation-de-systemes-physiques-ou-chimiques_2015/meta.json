@@ -1,0 +1,26 @@
+{
+  "slug": "ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2015",
+  "epreuve": {
+    "concours": "CCINP",
+    "filiere": "PC",
+    "matiere": "Modélisation de systèmes physiques ou chimiques",
+    "annee": 2015
+  },
+  "questions": 40,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "mistral-large-4",
+      "provider": "vibe",
+      "effort": "high",
+      "vitesse": null,
+      "perimetre": "Corrigé brut et guidé rédigés par cette session (agent Mistral Vibe) à partir du sujet extrait en texte (pdftotext -layout, sans OCR ; police à mappage privé redressée)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "vibe",
+    "model": "mistral-large-4"
+  }
+}
