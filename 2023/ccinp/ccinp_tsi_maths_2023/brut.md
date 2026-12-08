@@ -462,7 +462,7 @@ $$\boxed{\mathbb{P}(N = k) = \sum_{n=k}^{+\infty} \frac{p(1-p)^{n-1}}{n}.}$$
 
 Avec $q = 1-p$ :
 
-$$\mathbb{P}(N = 1) = \sum_{n=1}^{+\infty} \frac{p q^{n-1}}{n} = rac{p}{q} \sum_{n=1}^{+\infty} \frac{q^n}{n} = \frac{p}{q}\big(-\ln(1-q)\big) \quad \text{(Q33)}.$$
+$$\mathbb{P}(N = 1) = \sum_{n=1}^{+\infty} \frac{p q^{n-1}}{n} = \frac{p}{q} \sum_{n=1}^{+\infty} \frac{q^n}{n} = \frac{p}{q}\big(-\ln(1-q)\big) \quad \text{(Q33)}.$$
 
 Comme $1 - q = p$ :
 

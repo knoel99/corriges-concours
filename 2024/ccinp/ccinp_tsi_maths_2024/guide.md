@@ -76,7 +76,7 @@ $$e^{H_n} = \prod_{k=1}^{n} e^{1/k} \geq \prod_{k=1}^{n} \left(1 + \frac{1}{k}\r
 
 Or $1 + \frac{1}{k} = \frac{k+1}{k}$, donc le produit télescope :
 
-$$\prod_{k=1}^{n} \frac{k+1}{k} = rac{2}{1} \cdot \frac{3}{2} \cdots \frac{n+1}{n} = n+1.$$
+$$\prod_{k=1}^{n} \frac{k+1}{k} = \frac{2}{1} \cdot \frac{3}{2} \cdots \frac{n+1}{n} = n+1.$$
 
 D'où
 
@@ -922,7 +922,7 @@ $$a^* = \frac{I_0 I_3 - I_1 I_2}{D} = \frac{\frac{1}{2} - \frac{2}{3}\ln 2}{\fra
 
 Numériquement ($\ln 2 \approx 0.693$) :
 
-$$\boxed{(a^*, b^*) = \left(\frac{\frac{1}{2} - rac{2}{3}\ln 2}{\frac{3}{2}\ln 2 - 1},\ \frac{\frac{5}{6}\ln 2 - \frac{7}{12}}{\frac{3}{2}\ln 2 - 1}\right) \approx (0.954,\ -0.144).}$$
+$$\boxed{(a^*, b^*) = \left(\frac{\frac{1}{2} - \frac{2}{3}\ln 2}{\frac{3}{2}\ln 2 - 1},\ \frac{\frac{5}{6}\ln 2 - \frac{7}{12}}{\frac{3}{2}\ln 2 - 1}\right) \approx (0.954,\ -0.144).}$$
 
 Le couple cherché est ce couple unique, et la borne inférieure est atteinte en ce couple :
 

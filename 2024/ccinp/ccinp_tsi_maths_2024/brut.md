@@ -653,7 +653,7 @@ $$a^* = \frac{I_0 I_3 - I_1 I_2}{D} = \frac{\frac{1}{2} - \frac{2}{3}\ln 2}{\fra
 
 Numériquement ($\ln 2 \approx 0.693$) :
 
-$$\boxed{(a^*, b^*) = \left(\frac{\frac{1}{2} - rac{2}{3}\ln 2}{\frac{3}{2}\ln 2 - 1},\ \frac{\frac{5}{6}\ln 2 - \frac{7}{12}}{\frac{3}{2}\ln 2 - 1}\right) \approx (0.954,\ -0.144).}$$
+$$\boxed{(a^*, b^*) = \left(\frac{\frac{1}{2} - \frac{2}{3}\ln 2}{\frac{3}{2}\ln 2 - 1},\ \frac{\frac{5}{6}\ln 2 - \frac{7}{12}}{\frac{3}{2}\ln 2 - 1}\right) \approx (0.954,\ -0.144).}$$
 
 Le couple cherché est ce couple unique, et la borne inférieure est atteinte en ce couple :
 

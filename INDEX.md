@@ -864,6 +864,8 @@
 | 2024 | CCINP | TSI | Informatique | [md](2024/ccinp/ccinp_tsi_informatique_2024/brut.md) | [md](2024/ccinp/ccinp_tsi_informatique_2024/guide.md) |
 | 2025 | CCINP | TSI | Informatique | [md](2025/ccinp/ccinp_tsi_informatique_2025/brut.md) | [md](2025/ccinp/ccinp_tsi_informatique_2025/guide.md) |
 | 2026 | CCINP | TSI | Informatique | [md](2026/ccinp/ccinp_tsi_informatique_2026/brut.md) | [md](2026/ccinp/ccinp_tsi_informatique_2026/guide.md) |
+| 2017 | CCINP | TSI | Maths | [md](2017/ccinp/ccinp_tsi_maths_2017/brut.md) | [md](2017/ccinp/ccinp_tsi_maths_2017/guide.md) |
+| 2019 | CCINP | TSI | Maths | [md](2019/ccinp/ccinp_tsi_maths_2019/brut.md) | [md](2019/ccinp/ccinp_tsi_maths_2019/guide.md) |
 | 2020 | CCINP | TSI | Maths | [md](2020/ccinp/ccinp_tsi_maths_2020/brut.md) | [md](2020/ccinp/ccinp_tsi_maths_2020/guide.md) |
 | 2023 | CCINP | TSI | Maths | [md](2023/ccinp/ccinp_tsi_maths_2023/brut.md) | [md](2023/ccinp/ccinp_tsi_maths_2023/guide.md) |
 | 2024 | CCINP | TSI | Maths | [md](2024/ccinp/ccinp_tsi_maths_2024/brut.md) | [md](2024/ccinp/ccinp_tsi_maths_2024/guide.md) |
@@ -878,6 +880,7 @@
 | 2015 | CCINP | TSI | Physique-Chimie | [md](2015/ccinp/ccinp_tsi_physique-chimie_2015/brut.md) | [md](2015/ccinp/ccinp_tsi_physique-chimie_2015/guide.md) |
 | 2016 | CCINP | TSI | Physique-Chimie | [md](2016/ccinp/ccinp_tsi_physique-chimie_2016/brut.md) | [md](2016/ccinp/ccinp_tsi_physique-chimie_2016/guide.md) |
 | 2017 | CCINP | TSI | Physique-Chimie | [md](2017/ccinp/ccinp_tsi_physique-chimie_2017/brut.md) | [md](2017/ccinp/ccinp_tsi_physique-chimie_2017/guide.md) |
+| 2018 | CCINP | TSI | Physique-chimie | [md](2018/ccinp/ccinp_tsi_physique-chimie_2018/brut.md) | [md](2018/ccinp/ccinp_tsi_physique-chimie_2018/guide.md) |
 | 2020 | CCINP | TSI | Physique-Chimie | [md](2020/ccinp/ccinp_tsi_physique-chimie_2020/brut.md) | [md](2020/ccinp/ccinp_tsi_physique-chimie_2020/guide.md) |
 | 2021 | CCINP | TSI | Physique-Chimie | [md](2021/ccinp/ccinp_tsi_physique-chimie_2021/brut.md) | [md](2021/ccinp/ccinp_tsi_physique-chimie_2021/guide.md) |
 | 2022 | CCINP | TSI | Physique-Chimie | [md](2022/ccinp/ccinp_tsi_physique-chimie_2022/brut.md) | [md](2022/ccinp/ccinp_tsi_physique-chimie_2022/guide.md) |

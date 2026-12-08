@@ -703,7 +703,7 @@ $$\boxed{S'(x) + \frac{x}{2}S(x) = \frac{1}{2}.}$$
 
 #### Solution
 
-Multiplions l'équation $S'(x) + rac{x}{2}S(x) = rac{1}{2}$ par le facteur intégrant $\mu(x) = e^{x^2/4}$ :
+Multiplions l'équation $S'(x) + \frac{x}{2}S(x) = \frac{1}{2}$ par le facteur intégrant $\mu(x) = e^{x^2/4}$ :
 
 $$\left(e^{x^2/4}S(x)\right)' = e^{x^2/4}S'(x) + \frac{x}{2}e^{x^2/4}S(x) = \frac{1}{2}e^{x^2/4}.$$
 
