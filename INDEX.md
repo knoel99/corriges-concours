@@ -783,6 +783,7 @@
 | 2025 | CCINP | MP | Informatique | [md](2025/ccinp/ccinp_mp_informatique_2025/brut.md) | [md](2025/ccinp/ccinp_mp_informatique_2025/guide.md) |
 | 2026 | CCINP | MP | Informatique | [md](2026/ccinp/ccinp_mp_informatique_2026/brut.md) | [md](2026/ccinp/ccinp_mp_informatique_2026/guide.md) |
 | 2017 | CCINP | MP | Maths 1 | [md](2017/ccinp/ccinp_mp_maths-1_2017/brut.md) | [md](2017/ccinp/ccinp_mp_maths-1_2017/guide.md) |
+| 2018 | CCINP | MP | Maths 1 | [md](2018/ccinp/ccinp_mp_maths-1_2018/brut.md) | [md](2018/ccinp/ccinp_mp_maths-1_2018/guide.md) |
 | 2019 | CCINP | MP | Maths 1 | [md](2019/ccinp/ccinp_mp_maths-1_2019/brut.md) | [md](2019/ccinp/ccinp_mp_maths-1_2019/guide.md) |
 | 2023 | CCINP | MP | Maths 1 | [md](2023/ccinp/ccinp_mp_maths-1_2023/brut.md) | [md](2023/ccinp/ccinp_mp_maths-1_2023/guide.md) |
 | 2024 | CCINP | MP | Maths 1 | [md](2024/ccinp/ccinp_mp_maths-1_2024/brut.md) | [md](2024/ccinp/ccinp_mp_maths-1_2024/guide.md) |
