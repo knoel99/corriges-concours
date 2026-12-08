@@ -806,6 +806,7 @@
 | 2024 | CCINP | MPI | Maths 1 | [md](2024/ccinp/ccinp_mpi_maths-1_2024/brut.md) | [md](2024/ccinp/ccinp_mpi_maths-1_2024/guide.md) |
 | 2025 | CCINP | MPI | Maths 1 | [md](2025/ccinp/ccinp_mpi_maths-1_2025/brut.md) | [md](2025/ccinp/ccinp_mpi_maths-1_2025/guide.md) |
 | 2026 | CCINP | MPI | Maths 1 | [md](2026/ccinp/ccinp_mpi_maths-1_2026/brut.md) | [md](2026/ccinp/ccinp_mpi_maths-1_2026/guide.md) |
+| 2023 | CCINP | MPI | Maths 2 | [md](2023/ccinp/ccinp_mpi_maths-2_2023/brut.md) | [md](2023/ccinp/ccinp_mpi_maths-2_2023/guide.md) |
 | 2024 | CCINP | MPI | Maths 2 | [md](2024/ccinp/ccinp_mpi_maths-2_2024/brut.md) | [md](2024/ccinp/ccinp_mpi_maths-2_2024/guide.md) |
 | 2025 | CCINP | MPI | Maths 2 | [md](2025/ccinp/ccinp_mpi_maths-2_2025/brut.md) | [md](2025/ccinp/ccinp_mpi_maths-2_2025/guide.md) |
 | 2026 | CCINP | MPI | Maths 2 | [md](2026/ccinp/ccinp_mpi_maths-2_2026/brut.md) | [md](2026/ccinp/ccinp_mpi_maths-2_2026/guide.md) |
