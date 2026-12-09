@@ -1,0 +1,26 @@
+{
+  "slug": "ccinp_mp-mpi-pc-psi-tpc-tsi_anglais_2025",
+  "epreuve": {
+    "concours": "CCINP",
+    "filiere": "MP-MPI-PC-PSI-TPC-TSI",
+    "matiere": "Anglais",
+    "annee": 2025
+  },
+  "questions": 0,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "mistral-large-4",
+      "provider": "vibe",
+      "effort": "high",
+      "vitesse": null,
+      "perimetre": "Corrigé brut et guidé rédigés par une session Mistral Vibe à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "vibe",
+    "model": "mistral-large-4"
+  }
+}

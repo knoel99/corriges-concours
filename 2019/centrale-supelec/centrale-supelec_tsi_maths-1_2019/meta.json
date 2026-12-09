@@ -1,0 +1,26 @@
+{
+  "slug": "centrale-supelec_tsi_maths-1_2019",
+  "epreuve": {
+    "concours": "Centrale-Supélec",
+    "filiere": "TSI",
+    "matiere": "Maths 1",
+    "annee": 2019
+  },
+  "questions": 40,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "provider": "openai",
+      "effort": "max",
+      "vitesse": null,
+      "perimetre": "Corrigé brut et guidé rédigés par l'API OpenAI (Responses) à partir du sujet fourni en texte extrait ou en PDF."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "openai",
+    "model": "gpt-6.2-astra"
+  }
+}
