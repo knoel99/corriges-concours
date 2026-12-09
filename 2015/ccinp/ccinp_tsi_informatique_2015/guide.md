@@ -231,11 +231,11 @@ def indice(ch, c):
 #### Solution
 1. Conditions nécessaires et suffisantes : la chaîne contient au moins un `$` et au moins un `*`, et la première occurrence de `*` est strictement postérieure à celle de `$` :
 
-$$i_\$ = \mathrm{indice}(ch, '\$') \neq -1$$
+$$i_\text{\textdollar} = \mathrm{indice}(ch, '\text{\textdollar}') \neq -1$$
 
 $$i_* = \mathrm{indice}(ch, '*') \neq -1$$
 
-$$i_* > i_\$$
+$$i_* > i_\text{\textdollar}$$
 
 2. Implémentation :
 
@@ -548,7 +548,7 @@ La problématique est résolue en quatre étapes :
 - **Liaison série RS-232C** : 1 octet = 10 bits ; durée d'une trame = (nb caractères × 10)/débit ; temps réel si cette durée ≪ période d'émission (Q1–Q2 : 760 bits, ≈ 13,2 ms à 57 600 bauds, bus occupé à ≈ 1,3 % à 1 Hz).
 - **Trames NMEA GPRMC** : `$GPRMC, ... *XX<CR><LF>` ; caractère de fin `<LF>` = code 10 ; conversions `chr`/`ord` (annexe 3) (Q3–Q5).
 - **Fichiers texte** : `open(nom, "w")` vide le fichier existant, `readline()`/`write()`/`close()`, boucle infinie `while True` pour un programme sans fin (Q6, Q11).
-- **Chaînes Python/Scilab** : indexation 0-based vs 1-based, tranche `t[a:b]` (Python, fin exclue) vs `part(t, a:b)` (Scilab) ; recherche de première occurrence avec retour −1 (Python) si absent ; extraction entre `$` et `*` si $i_\$ \neq -1$, $i_* \neq -1$, $i_* > i_{\$}$ (Q7–Q10).
+- **Chaînes Python/Scilab** : indexation 0-based vs 1-based, tranche `t[a:b]` (Python, fin exclue) vs `part(t, a:b)` (Scilab) ; recherche de première occurrence avec retour −1 (Python) si absent ; extraction entre `$` et `*` si $i_\text{\textdollar} \neq -1$, $i_* \neq -1$, $i_* > i_{\text{\textdollar}}$ (Q7–Q10).
 - **Tas binaire (tas-max)** : racine index absolu 1, fils $2i$, $2i+1$, père $i/2$ ; comparaison sur la clé (vitesse, position 2 Python / 3 Scilab) ; insertion = `append` + remontée en $O(\log n)$ ; maximum à la racine en $O(1)$ (Q12–Q14).
 - **Moyenne glissante sur 4 points** : fenêtre $i-2..i+1$ centrée en $i$ ; $i \in [3, n-1]$, soit $n-3$ moyennes (Q15–Q16).
 - **Code couleur** : min et max de la liste lissée, puis application linéaire $c(v) = 255(v-v_{min})/(v_{max}-v_{min})$ (Q17–Q18).

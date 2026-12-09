@@ -193,7 +193,7 @@ Au liquidus ($v = 1$), la chaleur latente de cristallisation de Si ralentit le r
 
 $$f_{Si} = \frac{x_L - x_0}{x_L} = \frac{0{,}32 - 0{,}25}{0{,}32} \approx 0{,}21$$
 
-$$\boxed{\text{À 1000 °C : ≈ 79 % de liquide } (x_{Au} \approx 0{,}32)\text{ et ≈ 21 % de Si(s)}}$$
+$$\boxed{\text{À 1000 °C : ≈ 79\,\% de liquide } (x_{Au} \approx 0{,}32)\text{ et ≈ 21\,\% de Si(s)}}$$
 
 > [!PIEGE]
 > La règle des moments s'applique aux **fractions de matière** (ou de masse si x est une fraction massique) ; ici x est une fraction molaire, on obtient des fractions molaires.
@@ -214,7 +214,7 @@ Comme $x_0 = 0{,}5 < x_B = 0{,}8$, à la fin du palier tout l'or est fondu dans 
 
 $$f_L = \frac{x_0}{x_B} = \frac{0{,}5}{0{,}8} = 0{,}625$$
 
-$$\boxed{\text{Fin du palier : 62,5 % de liquide } (x_{Au} = 0{,}8)\text{ et 37,5 % de Si(s)}}$$
+$$\boxed{\text{Fin du palier : 62,5 \% de liquide } (x_{Au} = 0{,}8)\text{ et 37,5 \% de Si(s)}}$$
 
 #### Compléments de cours — Partie B
 

@@ -224,19 +224,19 @@ Le graphe comporte 11 sommets : la source $S$, le puits $P$, et les 9 pixels de 
 Partie supérieure de la matrice des capacités, lignes et colonnes ordonnées S, 1, …, 9, P (0 = pas d'arête ; la diagonale et la partie inférieure sont nulles) :
 
 $$
-\\begin{pmatrix}
-0 & 0 & 210 & 190 & 20 & 100 & 200 & 10 & 5 & 255 & 0\\\\
-0 & 0 & 5 & 0 & 5 & 0 & 0 & 0 & 0 & 0 & 255\\\\
-0 & 0 & 0 & 5 & 0 & 5 & 0 & 0 & 0 & 0 & 45\\\\
-0 & 0 & 0 & 0 & 0 & 0 & 5 & 0 & 0 & 0 & 65\\\\
-0 & 0 & 0 & 0 & 0 & 5 & 0 & 5 & 0 & 0 & 235\\\\
-0 & 0 & 0 & 0 & 0 & 0 & 5 & 0 & 5 & 0 & 155\\\\
-0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 5 & 55\\\\
-0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 5 & 0 & 245\\\\
-0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 5 & 250\\\\
-0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\\\
+\begin{pmatrix}
+0 & 0 & 210 & 190 & 20 & 100 & 200 & 10 & 5 & 255 & 0\\
+0 & 0 & 5 & 0 & 5 & 0 & 0 & 0 & 0 & 0 & 255\\
+0 & 0 & 0 & 5 & 0 & 5 & 0 & 0 & 0 & 0 & 45\\
+0 & 0 & 0 & 0 & 0 & 0 & 5 & 0 & 0 & 0 & 65\\
+0 & 0 & 0 & 0 & 0 & 5 & 0 & 5 & 0 & 0 & 235\\
+0 & 0 & 0 & 0 & 0 & 0 & 5 & 0 & 5 & 0 & 155\\
+0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 5 & 55\\
+0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 5 & 0 & 245\\
+0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 5 & 250\\
+0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0
-\\end{pmatrix}
+\end{pmatrix}
 $$
 
 La ligne S contient les valeurs des pixels (capacités des arcs S→i), la colonne P contient les compléments à 255 (capacités des arcs i→P), et les arêtes de voisinage entre pixels 4-adjacents valent 5 (symétriques : 5 aussi en partie inférieure).

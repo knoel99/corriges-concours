@@ -420,7 +420,7 @@ $$
 \begin{aligned}
 PV^{\gamma} &= \text{constante} \\
 T\,V^{\gamma-1} &= \text{constante} \\
-\boxed{T\,P^{\frac{1-\gamma}{\gamma}} &= \text{constante}}
+T\,P^{\frac{1-\gamma}{\gamma}} &= \boxed{\text{constante}}
 \end{aligned}
 $$
 

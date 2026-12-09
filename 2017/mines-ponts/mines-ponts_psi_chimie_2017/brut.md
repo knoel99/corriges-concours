@@ -140,7 +140,7 @@ Règle des moments (les compositions s'entendent en fraction de Au) :
 
 $$f_{Si} = \frac{x_L - x_0}{x_L - 0} = \frac{0{,}32 - 0{,}25}{0{,}32} \approx 0{,}21$$
 
-$$\boxed{\text{À 1000 °C : environ 79 % de liquide } (x_{Au} \approx 0{,}32)\text{ et 21 % de Si(s) pur}}$$
+$$\boxed{\text{À 1000 °C : environ 79\,\% de liquide } (x_{Au} \approx 0{,}32)\text{ et 21\,\% de Si(s) pur}}$$
 
 ### Q10
 #### Solution
@@ -152,7 +152,7 @@ $$\boxed{\theta_{\text{palier}} = 363{,}5\ ^\circ\text{C}}$$
 
 $$f_L = \frac{x_0}{x_B} = \frac{0{,}5}{0{,}8} = 0{,}625$$
 
-$$\boxed{\text{Fin du palier : 62,5 % de liquide } (x_{Au} = 0{,}8)\text{ et 37,5 % de Si(s)}}$$
+$$\boxed{\text{Fin du palier : 62,5 \% de liquide } (x_{Au} = 0{,}8)\text{ et 37,5 \% de Si(s)}}$$
 
 ## C — Diagramme potentiel-pH du silicium
 

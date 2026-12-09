@@ -160,11 +160,11 @@ def indice(ch, c):
 #### Solution
 1. Conditions nécessaires et suffisantes pour que le contenu d'une trame soit extractible : la chaîne contient au moins un `$` et au moins un `*`, et la première occurrence de `*` est strictement postérieure à celle de `$` :
 
-$$i_\$ = \mathrm{indice}(ch, '\$') \neq -1$$
+$$i_\text{\textdollar} = \mathrm{indice}(ch, '\text{\textdollar}') \neq -1$$
 
 $$i_* = \mathrm{indice}(ch, '*') \neq -1$$
 
-$$i_* > i_\$$
+$$i_* > i_\text{\textdollar}$$
 
 2. Implémentation de la fonction d'extraction (entrée `trame`, sortie `contenu`, chaîne vide si extraction impossible) :
 
@@ -394,7 +394,7 @@ La problématique initiale — afficher sur une carte le parcours d'un véhicule
 
 - **Liaison série RS-232C** : 1 octet = 10 bits (start + 8 données + stop) ; durée d'une trame de 76 caractères à 57 600 bauds : $760/57\,600 \approx 13{,}2$ ms, ce qui rend le traitement en temps réel possible à 1 trame/s (Q1–Q2).
 - **Lecture/écriture de trames** : caractère de fin `<LF>` (code 10), `chr`/`ord` (annexe 3), boucle `while lu != 10`, fichier ouvert en mode `"w"` (vidé s'il existait) puis écrit en boucle infinie (Q3–Q6).
-- **Chaînes de caractères** : recherche de première occurrence (indice, −1 si absent), extraction entre `$` et `*` (conditions $i_\$ \neq -1$, $i_* \neq -1$, $i_* > i_{\$}$), indexation 0-based Python / 1-based Scilab, extraction par tranches `t[a:b]` (Q7–Q11).
+- **Chaînes de caractères** : recherche de première occurrence (indice, −1 si absent), extraction entre `$` et `*` (conditions $i_\text{\textdollar} \neq -1$, $i_* \neq -1$, $i_* > i_{\text{\textdollar}}$), indexation 0-based Python / 1-based Scilab, extraction par tranches `t[a:b]` (Q7–Q11).
 - **Tas binaire (tas-max)** : tableau avec racine à l'index absolu 1, fils $2i$ et $2i+1$, père $i/2$ (division entière) ; remontée par échanges tant que la clé (ici la vitesse, position 2 en Python / 3 en Scilab) dépasse celle du père ; insertion = ajout en dernière position + remontée, en $O(\log n)$ ; maximum à la racine, lu en $O(1)$ (Q12–Q14).
 - **Lissage et code couleur** : moyenne glissante sur 4 points centrée en $i$ (fenêtre $i-2$ à $i+1$) : $n-3$ moyennes pour $n$ vitesses ; code couleur linéaire $c(v) = 255(v-v_{min})/(v_{max}-v_{min})$ après recherche du min et du max (Q15–Q18).
 - **Interface graphique** : initialisation de la carte (fichier image, échelle, origine), premier point en rouge puis segments colorés selon le code du second point, géré par un paramètre par défaut (Q19–Q20).
