@@ -584,7 +584,7 @@ $$\boxed{\text{configuration } E}$$
 #### Solution
 Formation de l'aziridine 16 à partir de 15 : **cyclisation intramoléculaire par SN2** — l'atome d'azote (nucléophile, sous forme d'amine/amidure après déprotonation) attaque en face arrière le carbone portant le nucléofuge, avec départ de ce groupe et inversion de configuration au carbone attaqué ; il se forme le cycle à 3 sommets C–C–N de l'aziridine 16.
 
-$$\boxed{\mathrm{15 \xrightarrow{SN2\ intramoléculaire} aziridine\ 16 + \text{groupe partant}^{-}}$$
+$$\boxed{\mathrm{15 \xrightarrow{SN2\ intramoléculaire} aziridine\ 16 + \text{groupe partant}^{-}}}$$
 
 (La structure exacte de 15 se lit sur le schéma 7, image non OCRisée — limite signalée dans la revue.)
 

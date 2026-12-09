@@ -216,8 +216,7 @@ $$\boxed{M = \frac{\omega_0^2}{\sqrt{(\omega_0^2-\omega^2)^2 + (2\zeta\omega_0\o
 
 ### Q19
 #### Solution
-$M$ est maximale quand $(1-r^2)^2 + 4\zeta^2 r^2$ est minimal. En posant $u = r^2$, $\frac{d}{du}\left[(1-u)^2 + 4\zeta^2 u
-ight] = -2(1-u) + 4\zeta^2 = 0$, soit $u = 1 - 2\zeta^2$. La résonance n'existe que si $1 - 2\zeta^2 > 0$ :
+$M$ est maximale quand $(1-r^2)^2 + 4\zeta^2 r^2$ est minimal. En posant $u = r^2$, $\frac{d}{du}\left[(1-u)^2 + 4\zeta^2 u\right] = -2(1-u) + 4\zeta^2 = 0$, soit $u = 1 - 2\zeta^2$. La résonance n'existe que si $1 - 2\zeta^2 > 0$ :
 
 $$\boxed{\zeta < \frac{1}{\sqrt{2}} \approx 0{,}707 \quad\Rightarrow\quad r_{res} = \sqrt{1-2\zeta^2}, \quad \omega_{res} = \omega_0\sqrt{1-2\zeta^2}}$$
 

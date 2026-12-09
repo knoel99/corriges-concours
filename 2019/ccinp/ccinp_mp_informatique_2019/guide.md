@@ -528,7 +528,7 @@ $$\boxed{\mathrm{pref} = [12,\ 2,\ 1,\ 0,\ 8,\ 2,\ 1,\ 0,\ 4,\ 2,\ 1,\ 0]}$$
 > Un suffixe commun de $u[0,i]$ et de $u$ devient un préfixe commun après renversement des deux mots : appliquer l'algorithme 2 au mot renversé, puis retourner le tableau.
 
 #### Solution
-$$\mathrm{suff}_u[i] = \mathrm{pref}_{\mathrm{rev}(u)}[\,|u|-1-i\,]}$$
+$$\mathrm{suff}_u[i] = \mathrm{pref}_{\mathrm{rev}(u)}[\,|u|-1-i\,]$$
 
 ```ocaml
 let suff u =

@@ -144,7 +144,7 @@ Ce n'est **pas** une réaction d'oxydoréduction : le chrome reste au NO +VI et 
 
 Constante d'équilibre standard (a(H₂O) = 1, solvant ; en solution diluée, les activités sont assimilées aux concentrations rapportées à l'état standard) :
 
-$$K^\circ = \frac{a(\mathrm{CrO_5})\,a(\mathrm{H_2O})^4}{a(\mathrm{HCrO_4^-})\,a(\mathrm{H_2O_2})^2\,a(\mathrm{H_3O^+})$$
+$$K^\circ = \frac{a(\mathrm{CrO_5})\,a(\mathrm{H_2O})^4}{a(\mathrm{HCrO_4^-})\,a(\mathrm{H_2O_2})^2\,a(\mathrm{H_3O^+})}$$
 
 $$\boxed{K^\circ \approx \frac{[\mathrm{CrO_5}]}{[\mathrm{HCrO_4^-}]\,[\mathrm{H_2O_2}]^2\,[\mathrm{H_3O^+}]}}\quad (\text{concentrations en mol·L}^{-1})$$
 
@@ -259,7 +259,7 @@ $$r = -\frac{d[\mathrm{CrO_5}]_{\mathrm{tot}}}{dt} = k_3[\mathrm{CrO_5}][\mathrm
 
 D'où, en substituant les répartitions :
 
-$$\boxed{k_{\mathrm{app}} = [\mathrm{H_3O^+}]\,\frac{k_3 K_a + k_4[\mathrm{H_3O^+}]}{K_a + [\mathrm{H_3O^+}]}$$
+$$\boxed{k_{\mathrm{app}} = [\mathrm{H_3O^+}]\,\frac{k_3 K_a + k_4[\mathrm{H_3O^+}]}{K_a + [\mathrm{H_3O^+}]}}$$
 
 ### Q21
 #### Solution

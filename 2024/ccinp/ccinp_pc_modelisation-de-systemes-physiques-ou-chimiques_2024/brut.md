@@ -102,7 +102,7 @@ $$\rho_0\frac{\partial^2 v}{\partial x\,\partial t}=-\frac{\partial^2 p_1}{\part
 
 En éliminant $\frac{\partial^2 v}{\partial x\partial t}$ :
 
-$$\frac{\partial^2 p_1}{\partial t^2}=c^2\frac{\partial^2 p_1}{\partial x^2},\qquad \boxed{c=\frac{1}{\sqrt{\rho_0(\chi_s+D)}}$$
+$$\frac{\partial^2 p_1}{\partial t^2}=c^2\frac{\partial^2 p_1}{\partial x^2},\qquad \boxed{c=\frac{1}{\sqrt{\rho_0(\chi_s+D)}}}$$
 
 C'est l'équation de d'Alembert. Unités : $[\rho_0\chi_s]=\mathrm{kg\,m^{-3}}\cdot\mathrm{m\,s^2\,kg^{-1}}=\mathrm{s^2\,m^{-2}}$, donc $[c]=\mathrm{m\,s^{-1}}$.
 

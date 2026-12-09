@@ -386,8 +386,7 @@ for i in range(N-1):
 > Écrire $v_{n+1/2} = v_{n-1/2} + a_n\Delta t$ avec $a_n = (F_n - kx_n - \gamma v_n)/m$ et l'approximation centrée $v_n \approx (v_{n-1/2}+v_{n+1/2})/2$ ; regrouper les termes en $v_{n+1/2}$ à gauche. Utiliser $\gamma/(2m) = \zeta\omega_0$ et $k/m = \omega_0^2$.
 
 #### Solution
-$$v_{n+1/2}\left(1 + \zeta\omega_0\Delta t\right) = v_{n-1/2}\left(1 - \zeta\omega_0\Delta t
-ight) - \omega_0^2\Delta t\,x_n + \frac{F_n}{m}\Delta t$$
+$$v_{n+1/2}\left(1 + \zeta\omega_0\Delta t\right) = v_{n-1/2}\left(1 - \zeta\omega_0\Delta t\right) - \omega_0^2\Delta t\,x_n + \frac{F_n}{m}\Delta t$$
 
 $$\boxed{x_{n+1} = x_n + v_{n+1/2}\,\Delta t}$$
 

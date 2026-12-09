@@ -246,7 +246,7 @@ $$\boxed{u_n^{(p)}(x)=a_n\sum_{k=0}^{\min(p,n)}\frac{p!}{k!(p-k)!}\,\frac{n!}{(n
 #### Solution
 $(x^n)^{(k)}(0)=0$ si $k\ne n$, et $=n!$ si $k=n$. Pour $p\le n-1$, tous les $k\le p$ sont $<n$ :
 
-$$\boxed{u_n^{(p)}(0)=0\qquad(p\in[\![0,n-1]\!])}}$$
+$$\boxed{u_n^{(p)}(0)=0\qquad(p\in[\![0,n-1]\!])}$$
 
 Pour $p=n$, seul $k=n$ subsiste, avec $\phi_{\alpha_n}(0)=1$ :
 

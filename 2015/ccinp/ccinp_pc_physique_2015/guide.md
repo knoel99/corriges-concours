@@ -245,7 +245,7 @@ Puissance hydraulique : $(D_m/\bar\rho)\Delta P_t \approx 15100/832 \approx 18{,
 > Les canaux d'un assemblage sont en parallèle : même différence de pression pour chacun ; le débit du cœur est la somme des débits ; la pompe fournit $W = (D_m/\rho)\Delta P$.
 
 #### Solution
-$$\boxed{\Delta P_{coeur} = \Delta P_t \ \text{(à pertes singulières près)}}}$$
+$$\boxed{\Delta P_{coeur} = \Delta P_t \ \text{(à pertes singulières près)}}$$
 
 $$W_{pompe} = \frac{D_m^{coeur}}{\bar\rho}\,\Delta P_{coeur}$$
 

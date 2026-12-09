@@ -196,7 +196,7 @@ pKa₁ = −0,8 (H₂CrO₄/HCrO₄⁻), pKa₂ = 5,9 (HCrO₄⁻/CrO₄²⁻) :
 
 À pH = 1,50 (pKa₁ < pH < pKa₂) :
 
-$$\boxed{\mathrm{HCrO_4^-}\ \text.prédomine}}$$
+$$\boxed{\mathrm{HCrO_4^-}\ \text{prédomine}}$$
 
 ### Q12
 > [!INDICATION]
@@ -371,7 +371,7 @@ $$[\mathrm{CrO_5H^+}] = [\mathrm{CrO_5}]_{\mathrm{tot}}\,\frac{[\mathrm{H_3O^+}]
 
 La vitesse globale $r = -\dfrac{d[\mathrm{CrO_5}]_{\mathrm{tot}}}{dt} = k_3[\mathrm{CrO_5}][\mathrm{H_3O^+}] + k_4[\mathrm{CrO_5H^+}][\mathrm{H_3O^+}] = k_{\mathrm{app}}[\mathrm{CrO_5}]_{\mathrm{tot}}$ conduit à :
 
-$$\boxed{k_{\mathrm{app}} = [\mathrm{H_3O^+}]\,\frac{k_3K_a + k_4[\mathrm{H_3O^+}]}{K_a + [\mathrm{H_3O^+}]}$$
+$$\boxed{k_{\mathrm{app}} = [\mathrm{H_3O^+}]\,\frac{k_3K_a + k_4[\mathrm{H_3O^+}]}{K_a + [\mathrm{H_3O^+}]}}$$
 
 ### Q21
 > [!INDICATION]

@@ -420,7 +420,7 @@ $$\boxed{\mathrm{pref} = [12,\ 2,\ 1,\ 0,\ 8,\ 2,\ 1,\ 0,\ 4,\ 2,\ 1,\ 0]}$$
 #### Solution
 On a $\mathrm{suff}_u[i] = \mathrm{lcs}(u[0,i], u)$. En renversant les mots, un suffixe commun devient un préfixe commun :
 
-$$\mathrm{suff}_u[i] = \mathrm{pref}_{\mathrm{rev}(u)}[\,|u| - 1 - i\,]}$$
+$$\mathrm{suff}_u[i] = \mathrm{pref}_{\mathrm{rev}(u)}[\,|u| - 1 - i\,]$$
 
 Il suffit donc d'appliquer l'algorithme 2 au mot renversé $\mathrm{rev}(u)$, puis de retourner le tableau obtenu :
 

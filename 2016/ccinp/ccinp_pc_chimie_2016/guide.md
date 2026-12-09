@@ -663,7 +663,7 @@ Un seul stéréoisomère : inversion de configuration au carbone attaqué, une s
 #### Solution
 $$\mathrm{^{-}N=N^{+}=N^{-} \qquad N\equiv N^{+}-N^{2-} \qquad N^{2-}-N^{+}\equiv N}$$
 
-$$\boxed{\text{la plus contributive est } \mathrm{^{-}N=N^{+}=N^{-}}\ \text{(symétrique, charges } \pm 1)}\text{.}}$$
+$$\boxed{\text{la plus contributive est } \mathrm{^{-}N=N^{+}=N^{-}}\ \text{(symétrique, charges } \pm 1)}\text{.}$$
 
 > [!METHODE]
 > Pour choisir la forme de résonance dominante : octet respecté partout, charges formelles les plus faibles possibles, charge négative sur l'atome le plus électronégatif — ici la forme symétrique à charges ±1 l'emporte sur les formes à charge −2.

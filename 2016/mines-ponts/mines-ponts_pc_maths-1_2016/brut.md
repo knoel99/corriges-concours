@@ -193,9 +193,7 @@ $$\sum_{n=0}^{+\infty}x^n=\sum_{n=0}^{+\infty}\sum_{k=0}^n P(S_k=0)P(E_{n-k})x^n
 
 Le membre de droite est le produit de Cauchy des séries $\sum_n P(S_n=0)x^n$ et $\sum_n P(E_n)x^n$ (convergence absolue car $0\le P\le1$ et $x<1$). D'où
 
-$$\boxed{\frac{1}{1-x}=\left(\sum_{n=0}^{+\infty}P(S_n=0)x^n
-ight)\left(\sum_{n=0}^{+\infty}P(E_n)x^n
-ight).}$$
+$$\boxed{\frac{1}{1-x}=\left(\sum_{n=0}^{+\infty}P(S_n=0)x^n\right)\left(\sum_{n=0}^{+\infty}P(E_n)x^n\right).}$$
 
 ### Q17
 #### Solution

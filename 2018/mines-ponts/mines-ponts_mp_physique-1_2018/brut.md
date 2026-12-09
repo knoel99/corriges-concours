@@ -144,7 +144,7 @@ Au seuil de suppression de la barrière, le sommet atteint le niveau $-W_0$ de l
 
 $$-2\sqrt{AeE_{f,i}}=-W_0$$
 
-$$\boxed{E_{f,i}=\frac{W_0^2}{4Ae}=\frac{E_c}{16}\simeq3{,}5\times10^{10}\ \mathrm{V\cdot m^{-1}}}}$$
+$$\boxed{E_{f,i}=\frac{W_0^2}{4Ae}=\frac{E_c}{16}\simeq3{,}5\times10^{10}\ \mathrm{V\cdot m^{-1}}}$$
 
 (au seuil, $\lvert\tilde x_0\rvert=4a_0\simeq0{,}2\ \mathrm{nm}$). Avec $E_f\simeq9\times10^{10}\ \mathrm{V\cdot m^{-1}}$ (Q3) $>E_{f,i}$ : **oui, l'ionisation est possible** dans les conditions expérimentales (cible « gaz »), sans même invoquer l'effet tunnel.
 

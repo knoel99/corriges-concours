@@ -175,7 +175,7 @@ Cette partie passe de la cinématique (Q17–Q23) à la dynamique (Q24–Q31). *
 > Toutes les liaisons pivot ont des axes parallèles à y2 : écrire la composition des angles (z2,z3), (z3,z4), (z4,z2).
 
 #### Solution
-$$\boxed{\theta_{32} + \theta_{43} + \theta_{54} = 0 \quad (2\pi\ \text.près})}$$
+$$\boxed{\theta_{32} + \theta_{43} + \theta_{54} = 0 \quad (2\pi\ \text{près})}$$
 
 ### Q18
 > [!INDICATION]

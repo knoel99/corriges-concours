@@ -184,7 +184,7 @@ $$\boxed{u_n^{(p)}(x)=a_n\sum_{k=0}^{\min(p,n)}\frac{p!}{k!(p-k)!}\,\frac{n!}{(n
 #### Solution
 En $x=0$, $(x^n)^{(k)}(0)=0$ sauf si $k=n$, auquel cas $(x^n)^{(n)}(0)=n!$. Pour $p\in[\![0,n-1]\!]$, tous les $k\le p$ vérifient $k<n$, donc tous les termes de la somme de Q14 sont nuls :
 
-$$\boxed{u_n^{(p)}(0)=0\qquad(p\in[\![0,n-1]\!])$$$
+$$\boxed{u_n^{(p)}(0)=0\qquad(p\in[\![0,n-1]\!])}$$$
 
 Pour $p=n$, il ne reste que le terme $k=n$, et $\phi_{\alpha_n}(0)=1$ :
 

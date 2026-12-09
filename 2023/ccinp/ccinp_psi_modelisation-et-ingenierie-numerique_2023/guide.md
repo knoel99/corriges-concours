@@ -359,7 +359,7 @@ $|F_{mag}|_{max}\approx 60$ N $>F_0\approx 31$ N et $>F_{0m}=50$ N : **oui**, la
 #### Solution
 $E(-x)=-E(x)$ donc $F_{mag}$ est paire, plate en $x=0$ : sur $[-1;+1]$ mm, $F_{mag}(x,i)\approx F_{mag}(0,i)=K_f i$, avec (lecture figure 20, $i=3$ A, $|F_{mag}|\approx 60$ N) :
 
-$$\boxed{K_f\approx-20\ \mathrm{N\cdot A^{-1}}$$
+$$\boxed{K_f\approx-20\ \mathrm{N\cdot A^{-1}}}$$
 
 (ordre de grandeur 20 à 30 N·A$^{-1}$).
 

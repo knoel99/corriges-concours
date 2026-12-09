@@ -410,7 +410,7 @@ $$\boxed{\frac{de}{dt} = -\frac{M\,j_{cor}}{2F\rho}}$$
 #### Solution
 $$\frac{de}{dt} = -\frac{0{,}055\times 1{,}0\cdot 10^{-5}}{2\times 96\,500\times 8000} = -3{,}6\cdot 10^{-16}\ \mathrm{m\cdot s^{-1}}$$
 
-$$\boxed{\frac{de}{dt} \approx -1{,}1\cdot 10^{-8}\ \mathrm{m\cdot an^{-1}} \approx -11\ \mathrm{nm\cdot an^{-1}} \approx -0{,}011\ \mathrm{\mu m\cdot an^{-1}}}}$$
+$$\boxed{\frac{de}{dt} \approx -1{,}1\cdot 10^{-8}\ \mathrm{m\cdot an^{-1}} \approx -11\ \mathrm{nm\cdot an^{-1}} \approx -0{,}011\ \mathrm{\mu m\cdot an^{-1}}}$$
 
 > [!PIEGE]
 > Ne pas oublier le nombre d'électrons (2) dans la loi de Faraday, ni la conversion des unités (g/mol → kg/mol, m/s → m/an).

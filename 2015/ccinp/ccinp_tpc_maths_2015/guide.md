@@ -622,7 +622,7 @@ $$\boxed{\sum_{n=1}^{+\infty} \frac{(-1)^n}{n^2} = -\frac{\pi^2}{12}}$$
 
 $$\phi'(x) = \frac{1}{x}\ln\frac{1+x}{1-x} + \frac{2\ln x}{1-x^2} - \frac{2\ln x}{1-x^2} - \frac{1}{x}\ln\frac{1+x}{1-x} = 0$$
 
-$$\boxed{\phi \text{ est constante sur } \mathopen{]0,1[}$$
+$$\boxed{\phi \text{ est constante sur } \mathopen{]0,1[}}$$
 
 **d)** Quand $x \to 0^+$ : $L(x) \to 0$, $L(-x) \to 0$, $\frac{1-x}{1+x} \to 1^-$ donc $L\big(\frac{1-x}{1+x}\big) \to L(1) = \frac{\pi^2}{6}$ (continuité en 1), $\frac{x-1}{x+1} \to -1$ donc $L\big(\frac{x-1}{x+1}\big) \to L(-1) = -\frac{\pi^2}{12}$, et $\ln\frac{1+x}{1-x}\ln x \sim 2x\ln x \to 0$. Ainsi :
 

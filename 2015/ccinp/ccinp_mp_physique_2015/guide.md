@@ -329,7 +329,7 @@ $$\boxed{E = \frac{1}{2} L I^{2}}$$
 > Appliquer à l'instant initial ($L_{\text{eq}0}$, $I_0$) et à l'instant final ($L_{\text{eq}f}$, $I_{\max}$).
 
 #### Solution
-$$\boxed{E_0 = \frac{1}{2} L_{\text{eq}0}\,I_0^{2}} \qquad E_f = \frac{1}{2} L_{\text{eq}f}\,I_{\max}^{2}}$$
+$$\boxed{E_0 = \frac{1}{2} L_{\text{eq}0}\,I_0^{2}} \qquad E_f = \frac{1}{2} L_{\text{eq}f}\,I_{\max}^{2}$$
 
 ### I.9.c
 > [!INDICATION]

@@ -328,7 +328,7 @@ $$\boxed{A U = U A}$$
 
 Pour tous $i, j$, $I_n + E_{ij} \in G_n$ (déterminant $1$), donc par Q11 : $A E_{ij} = E_{ij} A$. Or $(A E_{ij})_{kl} = A_{ki} \delta_{lj}$ et $(E_{ij} A)_{kl} = \delta_{ki} A_{jl}$. L'égalité au coefficient $(i, j)$ donne $A_{ii} = A_{jj}$ ; au coefficient $(k, j)$ avec $k \neq i$, elle donne $A_{ki} = 0$ (pour $n = 1$, il n'y a pas de coefficient hors diagonale). Donc $A = \lambda I_n$. La relation ${}^t A A = I_n$ donne $\lambda^2 = 1$, soit $\lambda = \pm 1$. Ainsi $M = \pm I_{2n}$, et avec Q9 :
 
-$$\boxed{Z = \{-I_{2n}, I_{2n}\}$$
+$$\boxed{Z = \{-I_{2n}, I_{2n}\}}$$
 
 > [!PIEGE]
 > « $A$ commute avec tout $G_n$ » ne saute pas aux yeux : c'est le passage par les $I_n + E_{ij}$ (inversibles, donc dans $G_n$) qui le rend calculable. Ne pas confondre « commute avec $I_n + E_{ij}$ » et « commute avec $E_{ij}$ » : c'est la première qui est donnée, la seconde s'en déduit.

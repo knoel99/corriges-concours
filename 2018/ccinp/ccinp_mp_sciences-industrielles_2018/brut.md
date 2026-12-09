@@ -133,7 +133,7 @@ Rappel de ce que contient le texte : le non-recouvrement des pièces est testé 
 #### Solution
 Toutes les liaisons pivot ont des axes parallèles à $\vec{y_2}$. Les angles étant définis par $\theta_{32} = (\vec{z_2},\vec{z_3})$, $\theta_{43} = (\vec{z_3},\vec{z_4})$ et $\theta_{54} = (\vec{z_4},\vec{z_2})$, la composition des rotations autour d'axes parallèles donne :
 
-$$\boxed{\theta_{32}(t) + \theta_{43}(t) + \theta_{54}(t) = 0 \quad (2\pi\ \text.près})}$$
+$$\boxed{\theta_{32}(t) + \theta_{43}(t) + \theta_{54}(t) = 0 \quad (2\pi\ \text{près})}$$
 
 ### Q18
 #### Solution
@@ -308,7 +308,7 @@ $$\boxed{\vec{R}_d(\text{masses}) = -m e\,\omega_{32}^2\left[(\sin\theta_d + \si
 #### Solution
 Pour ne pas générer de vibration suivant $\vec{x_2}$ : $\sin\theta_d + \sin\theta_g = 0$, soit :
 
-$$\boxed{\theta_g = -\theta_d \quad (2\pi\ \text.près})}$$
+$$\boxed{\theta_g = -\theta_d \quad (2\pi\ \text{près})}$$
 
 (les deux masses sont en positions symétriques par rapport à $\vec{z_2}$ — configurations du DR5, image).
 

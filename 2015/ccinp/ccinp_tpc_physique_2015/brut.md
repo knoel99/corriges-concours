@@ -270,8 +270,7 @@ $$\boxed{\frac{dT}{dt} + \frac{T-T_e}{\tau'} = \frac{\Phi_{th}}{C} \qquad,\qquad
 #### Solution
 Solution de l'équation linéaire du premier ordre, avec T(0) = T₀ :
 
-$$\boxed{T(t) = T_e + \frac{\Phi_{th}}{K_{pe}} + \left(T_0 - T_e - \frac{\Phi_{th}}{K_{pe}}
-ight)e^{-t/\tau'}}$$
+$$\boxed{T(t) = T_e + \frac{\Phi_{th}}{K_{pe}} + \left(T_0 - T_e - \frac{\Phi_{th}}{K_{pe}}\right)e^{-t/\tau'}}$$
 
 Application numérique (Kₚₑ = 16{,}8 W·K⁻¹, C = 3{,}0×10⁵ J·K⁻¹, Φ_th = 100 W, Tₑ = 20 °C) :
 

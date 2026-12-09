@@ -243,7 +243,7 @@ $$\frac{de}{dt} = -\frac{0{,}055\times 1{,}0\cdot 10^{-5}}{2\times 96\,500\times
 
 Par an (1 an ≈ 3,15·10⁷ s) :
 
-$$\boxed{\frac{de}{dt} \approx -1{,}1\cdot 10^{-8}\ \mathrm{m\cdot an^{-1}} \approx -11\ \mathrm{nm\cdot an^{-1}} \approx -0{,}011\ \mathrm{\mu m\cdot an^{-1}}}}$$
+$$\boxed{\frac{de}{dt} \approx -1{,}1\cdot 10^{-8}\ \mathrm{m\cdot an^{-1}} \approx -11\ \mathrm{nm\cdot an^{-1}} \approx -0{,}011\ \mathrm{\mu m\cdot an^{-1}}}$$
 
 ## Bilan
 

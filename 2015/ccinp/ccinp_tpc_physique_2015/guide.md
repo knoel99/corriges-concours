@@ -362,8 +362,7 @@ $$\boxed{\frac{dT}{dt} + \frac{T-T_e}{\tau'} = \frac{\Phi_{th}}{C} \qquad,\qquad
 > Avec K_{pe} = 16,8 W/K, C = 3,0×10⁵ J/K, Φ_th = 100 W, Tₑ = 20 °C : calculer τ′ puis la température finale T(∞) = Tₑ + Φ_th/K_{pe}.
 
 #### Solution
-$$\boxed{T(t) = T_e + \frac{\Phi_{th}}{K_{pe}} + \left(T_0 - T_e - \frac{\Phi_{th}}{K_{pe}}
-ight)e^{-t/\tau'}}$$
+$$\boxed{T(t) = T_e + \frac{\Phi_{th}}{K_{pe}} + \left(T_0 - T_e - \frac{\Phi_{th}}{K_{pe}}\right)e^{-t/\tau'}}$$
 
 $$\boxed{\tau' = \frac{3{,}0\times10^5}{16{,}8} \approx 1{,}79\times10^4\ \mathrm{s} \approx 4{,}96\ \mathrm{h}}$$
 
