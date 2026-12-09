@@ -1,0 +1,75 @@
+# INSP Orient externe — Questions à réponses courtes (Persan) 2026 · Corrigé guidé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+
+## Présentation du sujet
+
+Trois réponses courtes en persan sont demandées en trois heures, coefficient 3. Le point d’entrée le plus accessible est le titre interrogatif du premier article, «گشایش هسته‌ای در پاریس؟» (p. 4 à 6) : le déplacement du ministre est un fait ; ce qu’il change reste à établir. Le deuxième article (p. 7 à 9) présente les travaux de l’organe de recherche du Parlement iranien. Il faut y distinguer les risques observés des mesures proposées. Pour Q3, l’énoncé est lisible, mais la page 10 ne livre pas le contenu du document 3 : on peut raisonner sur l’influence des diasporas, sans l’attribuer à une communauté particulière.
+
+Une répartition possible est de réserver 30 minutes à la lecture, 45 minutes à chaque réponse et 15 minutes à la relecture. Le dictionnaire papier non annoté est autorisé dans les conditions du sujet. Il est surtout utile pour les expressions dont le sens change la portée d’un fait, comme «به قید وثیقه» : *sous caution*.
+
+### Q1
+
+> [!INDICATION]
+> Dans l’expression «احیای گفت‌وگو», qu’est-ce qui est censé reprendre ? Chercher dans le récit des voyages antérieurs d’Araghchi un point de comparaison pour la visite du 26 novembre.
+
+> [!INDICATION]
+> Relire séparément les passages sur les détenus et sur l’AIEA. Qui a pris une décision ? Qui formule une demande ? Quel résultat n’apparaît encore que comme une possibilité ?
+
+#### Solution
+
+اهمیت سفر ۲۶ نوامبر عراقچی به پاریس در زمان‌بندی آن است. مقام‌های ایرانی گفته بودند که فرانسه، آلمان و بریتانیا با فعال کردن سازوکار بازگشت تحریم‌ها خود را از روند مذاکره کنار گذاشته‌اند. با این همه، عراقچی که پیش‌تر در مقام معاون وزیر دربارهٔ برجام و اینستکس در پاریس مذاکره کرده بود، این بار در مقام وزیر خارجه به همان پایتخت بازگشت. وزیر خارجهٔ فرانسه نیز این دیدار را فرصتی برای ترغیب ایران به رعایت تعهدات هسته‌ای و همکاری با آژانس بین‌المللی انرژی اتمی دانست.
+
+در موضوع زندانیان، دو تبعهٔ فرانسوی در ایران به قید وثیقه آزاد شده‌اند و قاضی فرانسوی نیز حکم آزادی تحت نظارت مهدیه اسفندیاری را صادر کرده است. این گام‌ها می‌تواند زمینهٔ اعتمادسازی را فراهم کند، ولی گزارش از مبادلهٔ نهایی زندانیان خبر نمی‌دهد. در موضوع هسته‌ای نیز قطعنامهٔ شورای حکام آژانس و پایان اجرای تفاهم موقت قاهره از سوی تهران نشان می‌دهد که اختلاف پابرجاست. **آنچه جان گرفته تماس سیاسی است: دو طرف می‌توانند مواضعشان را مستقیماً بیان کنند، بی‌آنکه هنوز بر سر راه‌حل به توافق رسیده باشند.**
+
+> [!METHODE]
+> Choisir le verbe persan en fonction de la preuve. «به پاریس رفت» constate un déplacement ; «خواستار همکاری است» attribue une demande à un acteur ; «می‌تواند به اعتمادسازی کمک کند» envisage un effet. Aucun de ces trois verbes ne permet, à lui seul, d’écrire «به توافق رسیدند».
+
+> [!PIEGE]
+> La résolution citée a été adoptée par le **Conseil des gouverneurs de l’AIEA**. Un nouveau renvoi du dossier au **Conseil de sécurité de l’ONU**, où la France dispose d’un siège permanent, est évoqué dans l’article, non annoncé comme acquis.
+
+### Q2
+
+> [!INDICATION]
+> Revenir au complément «بر دیپلماسی ایران» : pour chaque phénomène physique relevé, demander pourquoi une décision prise à Téhéran ne suffirait pas à en maîtriser les conséquences.
+
+> [!INDICATION]
+> Choisir un problème de voisinage et identifier l’objet précis d’une négociation. Chercher ensuite, dans les passages sur l’énergie et le financement, ce que l’Iran pourrait obtenir d’un partenaire et ce qui pourrait empêcher la réalisation du projet.
+
+#### Solution
+
+هشدار مسعود پزشکیان دربارهٔ احتمال جیره‌بندی آب تهران در صورت تداوم کم‌بارشی، وجه داخلی بحران را نشان می‌دهد. اما خشکسالی با تهدید تولید غذا، تشدید مهاجرت و افزایش رقابت بر سر آب، بر روابط ایران با همسایگانش نیز اثر می‌گذارد. توافق دربارهٔ مدیریت منابع آب مشترک می‌تواند از تنش پیشگیری کند. طوفان‌های گردوغبار نیز در مرز متوقف نمی‌شوند؛ از همین رو تبادل داده‌های اقلیمی و همکاری برای مهار کانون‌های گردوغبار اهمیت می‌یابد. حفاظت از محیط دریایی خلیج فارس و خزر عرصهٔ دیگری برای اقدام مشترک کشورهای ساحلی است.
+
+این همکاری به سازگاری با کم‌آبی محدود نیست. ایران می‌تواند برای توسعهٔ انرژی خورشیدی با چین همکاری کند و در چارچوب بریکس برای طرح‌های کم‌کربن به دنبال سرمایه باشد. همچنین می‌تواند در مذاکرات اقلیمی، با استناد به مسئولیت بیشتر کشورهای صنعتی در انتشار تاریخی گازهای گلخانه‌ای، خواهان کمک مالی و انتقال فناوری شود. با این همه، تحریم‌ها دسترسی به سرمایه را محدود می‌کند و وابستگی به نفت و گاز و ناهماهنگی نهادهای داخلی مانع اجرای طرح‌هاست. **اگر همکاری خارجی با اصلاح سیاست آب و انرژی در داخل همراه شود، ایران می‌تواند هم از تنش بر سر منابع بکاهد و هم در مذاکرات اقلیمی منطقه نقش فعال‌تری داشته باشد.**
+
+> [!METHODE]
+> Deux notions permettent de choisir des exemples complémentaires. L’**adaptation** (سازگاری) réduit la vulnérabilité aux effets du changement climatique : négocier la gestion d’une ressource en eau partagée en est un exemple. L’**atténuation** vise la réduction des émissions (کاهش انتشار) : une coopération technologique permettant de substituer l’énergie solaire à un combustible fossile relève de cette seconde logique.
+
+> [!PIEGE]
+> Le discours présidentiel contient «اگر» (*si*) : le rationnement de l’eau à Téhéran est envisagé si la pluie manque. De même, une piste de financement au sein des BRICS n’est pas un prêt déjà accordé.
+
+### Q3
+
+> [!INDICATION]
+> La formulation est elliptique. On peut la reformuler ainsi : «جوامع دور از وطن تا چه اندازه می‌توانند اثرگذار باشند؟» Que faut-il préciser sur le destinataire de l’action pour répondre à «تا چه اندازه» ?
+
+> [!INDICATION]
+> Comparer deux effets de nature différente. Si une association obtient une audience, quel indice supplémentaire faudrait-il pour lui attribuer un changement de politique ?
+
+#### Solution
+
+ممکن است یک جامعهٔ مهاجر بر زندگی مردم اثر اقتصادی روشنی بگذارد، اما در تصمیم‌گیری سیاسی نقش محدودی داشته باشد. برای مثال، اگر کمک مالی مهاجری هزینهٔ تحصیل یکی از اعضای خانواده‌اش را تأمین کند، اثر آن در کشور مبدأ مستقیم است. در کشور میزبان نیز یک انجمن می‌تواند با آموزش زبان، پیوند نسل بعد را با فرهنگ مبدأ حفظ کند. اگر همین انجمن خواسته‌ای را از راه رسانه‌ها به گوش نمایندگان مجلس برساند، آن خواسته از حلقهٔ اعضای انجمن فراتر رفته است؛ اما این امر به‌تنهایی نشان نمی‌دهد که تصمیمی سیاسی تغییر کرده است.
+
+دامنهٔ این نفوذ به آزادی فعالیت در کشور میزبان، اعتبار انجمن نزد مخاطبانش و پیوند آن با مردم کشور مبدأ بستگی دارد. اختلاف نظر میان مهاجران نیز مانع از آن است که موضع یک گروه را لزوماً موضع همگان بدانیم. **بنابراین نه شمار مهاجران و نه حضور رسانه‌ای آنان به‌تنهایی معیار نفوذ نیست؛ باید دید فعالیت مشخص آنان برای چه کسانی و در چه زمینه‌ای نتیجه داشته است.**
+
+> [!METHODE]
+> Avec une page 10 lisible, relever le groupe concerné, le lieu, l’action et l’indice de son effet. Si le support donne un chiffre, en vérifier la date, l’unité et surtout l’objet : un effectif mesure une présence, pas nécessairement une influence. En l’absence du support, les exemples restent hypothétiques.
+
+> [!PIEGE]
+> Les dossiers consulaires de Q1 concernent des ressortissants et des décisions judiciaires. Ils ne prouvent pas qu’une organisation de la diaspora ait pesé sur ces décisions.
+
+## Bilan
+
+Pour vérifier la dernière phrase de chaque réponse, se demander quel fait autoriserait une conclusion plus forte : un engagement réciproque pour passer du dialogue à l’accord ; un projet financé et mis en œuvre pour passer de la coopération proposée à la coopération effective ; un changement attribuable à l’action d’un groupe pour établir son influence. Quand ce fait manque, conserver le modal persan ou resserrer la conclusion sur l’effet réellement établi.
