@@ -1,0 +1,26 @@
+{
+  "slug": "mines-ponts_mp-pc-psi_informatique-commune_2015",
+  "epreuve": {
+    "concours": "Mines-Ponts",
+    "filiere": "MP-PC-PSI",
+    "matiere": "Informatique commune",
+    "annee": 2015
+  },
+  "questions": 23,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "provider": "openai",
+      "effort": "max",
+      "vitesse": null,
+      "perimetre": "Corrigé brut et guidé rédigés par l'API OpenAI (Responses) à partir du sujet fourni en texte extrait ou en PDF."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "openai",
+    "model": "gpt-6.2-astra"
+  }
+}
