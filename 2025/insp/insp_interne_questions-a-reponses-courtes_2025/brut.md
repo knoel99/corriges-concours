@@ -1,0 +1,50 @@
+# INSP Interne — Questions à réponses courtes 2025 · Corrigé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+
+## Présentation du sujet
+
+Troisième épreuve d’admissibilité du concours interne, voie générale : 5 heures, coefficient 3. Les trois questions portent sur la responsabilité financière des gestionnaires publics (7 points, documents 1 et 2), la scolarisation des élèves en situation de handicap (7 points, documents 3 à 6) et la place de l’OTAN dans la sécurité européenne (6 points, documents 7 à 9). Les données des documents 4 et 5 ne sont pas lisibles dans l’extraction fournie.
+
+### Q1
+#### Solution
+
+**La réforme unifie le jugement des gestionnaires, non leurs fonctions.** Depuis le 1er janvier 2023, l’ordonnance du 23 mars 2022 substitue un régime commun à la responsabilité personnelle et pécuniaire des comptables publics et à l’ancien contentieux de la Cour de discipline budgétaire et financière. La chambre du contentieux de la Cour des comptes statue en première instance ; l’appel relève de la Cour d’appel financière et la cassation du Conseil d’État. La sanction est une amende personnelle, non le remboursement du préjudice. L’ordonnateur continue de décider de la dépense ; le comptable conserve ses contrôles propres avant paiement.
+
+La responsabilité suit les attributions réellement exercées. Le code des juridictions financières (CJF) vise notamment les agents publics, les membres des cabinets concernés et les dirigeants ou agents des organismes contrôlés, y compris ceux qui exercent ces fonctions en fait. Les membres du Gouvernement et les exécutifs locaux visés à l’article L. 131-2 sont en principe exclus pour leurs actes de fonction, sous réserve notamment de la gestion de fait et, pour les exécutifs locaux, de certains actes accomplis sur réquisition du comptable. L’instruction préalable donnée dans les conditions de l’article L. 131-5 substitue la responsabilité de son auteur à celle de l’exécutant, sauf si elle est manifestement illégale **et** de nature à compromettre gravement un intérêt public.
+
+Toute irrégularité n’est pas sanctionnable au titre de l’article L. 131-9 : la violation des règles d’exécution des recettes, des dépenses ou de gestion des biens doit constituer une faute grave ayant causé un préjudice financier significatif. D’autres infractions ont leurs conditions propres. Les décisions de 2024 (document 2) en montrent les conséquences pratiques :
+
+- À **Richwiller**, malgré l’alerte de la comptable sur l’absence de délibération justificative, le maire a réquisitionné deux années de suite le paiement d’une prime. Les agents ont reçu un avantage pécuniaire injustifié ; la Cour identifie chez le maire un intérêt personnel moral à éviter des tensions avec eux. Une réquisition ne régularise donc pas la dépense.
+- À **l’office du tourisme de Strasbourg et de sa région**, association contrôlée, le renvoi vise notamment la signature par le directeur d’un contrat de 169 311,63 € HT au-delà du plafond de sa délégation. La Cour prononce une amende de 1 500 € pour des faits répétés. Le pouvoir de signer doit être vérifié dès l’engagement, sans attendre le paiement (art. L. 131-13, 3°).
+- À **Sainte-Eulalie-en-Born**, les déclarations tardives à l’assureur ont privé la commune de 44 770,31 € de prestations. Les fonctions exercées par la secrétaire de mairie et sa fiche de poste permettent de lui imputer les négligences ; l’amende est de 1 000 €. Le risque financier se situe ici dans le service chargé du personnel.
+
+**L’accompagnement doit sécuriser la décision sans multiplier les visas.** La direction peut tenir à jour les délégations et leurs plafonds, organiser les suppléances, suivre les échéances de recettes et conserver la trace des instructions et des suites données aux alertes. La formation commune des élus, cadres, agents et services financiers, à partir de cas concrets, favorise le dialogue avec le comptable sans confondre leurs responsabilités. Un contrôle interne ciblé sur les opérations à enjeu préserve davantage l’initiative qu’une remontée systématique de toute décision au sommet.
+
+### Q2
+#### Solution
+
+**La loi du 11 février 2005 a fait de l’école ordinaire la référence ; son principal acquis est l’élargissement de l’accès à cette école.** Selon l’article L. 112-1 du code de l’éducation (document 3), tout enfant ou adolescent présentant un handicap ou un trouble invalidant de la santé est inscrit dans l’école ou l’établissement le plus proche de son domicile, qui constitue son établissement de référence. Dans ses domaines de compétence, l’État doit fournir les moyens humains et financiers nécessaires à la scolarisation en milieu ordinaire. Cette inscription n’impose pas un lieu unique d’enseignement : un parcours adapté peut associer école et établissement ou service médico-social.
+
+L’accessibilité de l’école se conjugue avec un droit individuel à compensation. L’équipe pluridisciplinaire de la maison départementale des personnes handicapées (MDPH) évalue les besoins avec la famille ; la commission des droits et de l’autonomie des personnes handicapées (CDAPH) statue notamment sur l’orientation et l’aide humaine. Le projet personnalisé de scolarisation (PPS) organise le parcours. Accompagnement par un AESH, regroupements en unité localisée pour l’inclusion scolaire (ULIS) et interventions médico-sociales permettent à des élèves aux besoins différents de poursuivre leur scolarité. Le changement d’échelle est réel : la Cour des comptes, dans *L’inclusion scolaire des élèves en situation de handicap* (2024), relève environ 155 000 élèves scolarisés en milieu ordinaire en 2006, contre environ 436 000 en 2022.
+
+Cette progression des effectifs ne mesure ni le temps de classe ni les apprentissages. La statistique scolaire de la DEPP (document 4) et le bilan d’activité des MDPH publié par la CNSA (document 5) répondent à des questions distinctes : un élève inscrit, une demande déposée, un droit notifié et une aide effectivement assurée ne sont pas des unités interchangeables. Une affectation tardive, un support inaccessible ou une interruption d’accompagnement au passage au collège peuvent se traduire par un temps scolaire réduit ou une orientation subie. Les familles sont inégalement en mesure de pallier ces difficultés, qui dépendent aussi de l’offre locale.
+
+**Le bilan est donc positif pour l’accès, plus inégal pour la continuité et la réussite.** La priorité est de rendre les enseignements accessibles, de former ensemble enseignants et AESH et de préparer les transitions avec les familles. Les équipes mobiles d’appui médico-social à la scolarisation (EMAS, document 6) mettent l’expertise du médico-social à disposition des professionnels de l’école pour prévenir les ruptures ; elles ne remplacent pas l’accompagnement individuel. Pour apprécier les progrès, il faut suivre, au-delà des inscriptions, les délais de mise en œuvre des décisions, le temps d’enseignement effectivement reçu, les acquis et l’accès aux qualifications.
+
+### Q3
+#### Solution
+
+**À court terme, les Européens ne disposent pas d’un substitut de même crédibilité à l’OTAN pour leur défense collective. Mais la sécurité du continent ne se réduit pas à cette garantie.** L’article 5 du traité de l’Atlantique Nord fait d’une attaque armée contre un Allié, dans le champ du traité, une attaque contre tous ; chacun prend l’action qu’il juge nécessaire. La planification et le commandement intégrés, l’interopérabilité des forces et l’engagement des États-Unis, notamment nucléaire, donnent du poids à cette promesse. L’annexion illégale de la Crimée en 2014, puis l’invasion à grande échelle de l’Ukraine en 2022, ont ravivé le besoin de dissuasion (document 7). L’Alliance inclut en outre des Européens extérieurs à l’UE, dont le Royaume-Uni.
+
+L’Union dispose bien d’une obligation d’aide et d’assistance envers un État membre victime d’une agression armée sur son territoire. Mais l’article 42, paragraphe 7, du TUE respecte la spécificité des politiques nationales et reconnaît à l’OTAN, pour les États qui en sont membres, la qualité de fondement de leur défense collective et d’instance de sa mise en œuvre. La politique de sécurité et de défense commune (PSDC) permet des missions civiles et militaires hors de l’Union, décidées à l’unanimité du Conseil, avec des moyens fournis par les États. Le passage à une défense commune supposerait une décision unanime du **Conseil européen**, puis son adoption par les États selon leurs règles constitutionnelles (document 9).
+
+L’Union agit déjà sur la sécurité par les sanctions, la diplomatie et le soutien économique : l’accord européen sur un financement pluriannuel pouvant atteindre 50 milliards d’euros pour l’Ukraine n’est pas une garantie de l’OTAN. Les Balkans illustrent aussi la complémentarité : la KFOR au Kosovo est dirigée par l’OTAN, tandis qu’en Bosnie-Herzégovine l’UE dirige EUFOR Althea avec l’appui de l’OTAN au titre des arrangements « Berlin plus ».
+
+**L’orientation réaliste est de pouvoir agir davantage par soi-même sans renoncer à la solidarité atlantique.** Le pilier européen défendu à Washington en juillet 2024 (document 8) suppose de coordonner les investissements, de standardiser les équipements et de renforcer la base industrielle européenne tout en maintenant l’interopérabilité entre Alliés. L’Agence européenne de défense et la coopération structurée permanente y contribuent. Remplacer l’Alliance exigerait, au-delà des crédits, un accord politique durable sur les risques à partager et les décisions à prendre. Accroître la capacité européenne d’agir, y compris si les États-Unis ne souhaitent pas s’engager dans une crise, est un objectif distinct et plus accessible.
+
+## Bilan
+
+Un juge commun ne supprime pas la séparation des fonctions financières ; une inscription ne garantit pas une scolarité effective ; une clause d’assistance ne suffit pas à assurer la défense collective. Dans les trois cas, la portée de la règle dépend de l’identification de ceux qui doivent agir et des moyens dont ils disposent réellement.

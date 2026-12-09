@@ -1,0 +1,559 @@
+# CCINP TSI — Maths 2023 · Corrigé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · mistral-large-4 High · vitesse non renseignée
+
+## Présentation du sujet
+
+Épreuve spécifique de mathématiques de la filière TSI, durée 4 heures, calculatrices interdites. Le sujet comporte **trois problèmes indépendants**, pour **46 questions** au total.
+
+- **Problème 1 (Q1 à Q15)** — Suites et calcul matriciel : récurrence vectorielle $X_{n+1} = A X_n$ ; valeurs propres, trigonalisabilité, inversibilité et diagonalisabilité de $A$ ; base $B$ et matrice trigonale $T$ ; calcul de $T^n$ par décomposition $T = D + N$ avec $N$ nilpotente ; formules explicites de $u_n$, $v_n$, $w_n$.
+- **Problème 2 (Q16 à Q30)** — Une fonction définie à partir d'une intégrale : $f(x) = \int_0^1 \frac{t^{x-1}}{1+t}\,\mathrm{d}t$ sur $]0;+\infty[$ ; convergence, calcul de $f(n)$ pour $n \in \mathbb{N}^*$ (et fonction Python), décroissance, encadrement, limites, allure de la courbe, équivalent en $+\infty$.
+- **Problème 3 (Q31 à Q46)** — Étude d'un couple de variables aléatoires : séries entières usuelles (géométrique, sa dérivée, $\ln(1-x)$) ; loi géométrique de $X$ (rang du premier Pile) et espérance ; loi de $N$ (numéro de la boule piochée), indépendance de $X$ et $N$, espérance de $N$.
+
+Notions mobilisées : réduction des matrices (polynôme caractéristique, trigonalisabilité, diagonalisabilité, changement de base, nilpotence, formule du binôme) ; convergence et comparaisons d'intégrales, équivalents ; séries entières ; probabilités (loi géométrique, probabilités conditionnelles, formule des probabilités totales, indépendance, espérance).
+
+## Problème 1 — Suites et calcul matriciel
+
+### Partie I — Éléments propres d'une matrice
+
+### Q1
+
+#### Solution
+
+$$\chi_A(x) = \det(x I_3 - A) = \det\begin{pmatrix} x-2 & 1 & -1 \\ 0 & x-1 & -1 \\ 1 & -1 & x-1 \end{pmatrix}.$$
+
+En développant selon la première colonne :
+
+$$\begin{aligned}
+\chi_A(x) &= (x-2)\big[(x-1)^2 - 1\big] + \big[(-1) + (x-1)\big] \\
+&= (x-2)\,x(x-2) + (x-2) \\
+&= (x-2)\big[x(x-2) + 1\big] \\
+&= (x-2)(x-1)^2.
+\end{aligned}$$
+
+$$\boxed{\chi_A(x) = (x-2)(x-1)^2.}$$
+
+Les valeurs propres de $A$ sont $2$ (simple) et $1$ (double).
+
+### Q2
+
+#### Solution
+
+Le polynôme caractéristique $\chi_A = (x-2)(x-1)^2$ est scindé sur $\mathbb{R}$. Une matrice réelle est trigonalisable sur $\mathbb{R}$ si et seulement si son polynôme caractéristique est scindé sur $\mathbb{R}$ : **oui**, $A$ est trigonalisable sur $\mathbb{R}$.
+
+### Q3
+
+#### Solution
+
+Les valeurs propres de $A$ sont $1$ et $2$, donc $0$ n'est pas valeur propre de $A$ : **oui**, $A$ est inversible, et $\det A = 2 \times 1 \times 1 = 2$.
+
+### Q4
+
+#### Solution
+
+$A$ est diagonalisable si et seulement si $\dim\ker(A - I_3) = 2$ (multiplicité de la valeur propre $1$).
+
+$$A - I_3 = \begin{pmatrix} 1 & -1 & 1 \\ 0 & 0 & 1 \\ -1 & 1 & 0 \end{pmatrix}.$$
+
+Ses lignes vérifient $L_3 = -L_1 + L_2$, et $(L_1, L_2)$ est libre, donc $\operatorname{rg}(A - I_3) = 2$ et
+
+$$\dim\ker(A - I_3) = 3 - 2 = 1 \neq 2.$$
+
+**Non**, $A$ n'est pas diagonalisable.
+
+### Partie II — Trigonalisation de A
+
+### Q5
+
+#### Solution
+
+$$\det(b_1, b_2, b_3) = \det\begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 0 \\ 1 & 0 & 1 \end{pmatrix} = 1 \times \det\begin{pmatrix} 0 & 1 \\ 1 & 1 \end{pmatrix} = -1 \neq 0.$$
+
+La famille $B = (b_1, b_2, b_3)$ est une famille de 3 vecteurs libres de $\mathbb{R}^3$ : c'est une base de $\mathbb{R}^3$.
+
+### Q6
+
+#### Solution
+
+On calcule les images par $f$ (c'est-à-dire par $A$) des vecteurs de $B$ :
+
+$$A b_1 = \begin{pmatrix} 0 \\ 2 \\ 2 \end{pmatrix} = 2 b_1,$$
+
+$$A b_2 = \begin{pmatrix} 1 \\ 1 \\ 0 \end{pmatrix} = b_2,$$
+
+$$A b_3 = \begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix} = b_2 + b_3.$$
+
+La matrice de $f$ dans la base $B$ est donc
+
+$$T = \begin{pmatrix} 2 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 0 & 1 \end{pmatrix}.$$
+
+### Q7
+
+#### Solution
+
+La matrice de passage de la base canonique à $B$ a pour colonnes les coordonnées des vecteurs de $B$ dans la base canonique :
+
+$$P = \begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 0 \\ 1 & 0 & 1 \end{pmatrix}.$$
+
+Vérifions que $P^{-1} = \begin{pmatrix} -1 & 1 & 0 \\ 1 & 0 & 0 \\ 1 & -1 & 1 \end{pmatrix}$ en calculant le produit :
+
+$$P P^{-1} = \begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 0 \\ 1 & 0 & 1 \end{pmatrix} \begin{pmatrix} -1 & 1 & 0 \\ 1 & 0 & 0 \\ 1 & -1 & 1 \end{pmatrix} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix} = I_3.$$
+
+### Q8
+
+#### Solution
+
+Par la formule de changement de base (la matrice dans la base canonique s'obtient à partir de la matrice dans $B$ par conjugaison par $P$) :
+
+$$\boxed{A = P T P^{-1}.}$$
+
+### Partie III — Calcul des puissances de T et expression de un, vn, wn
+
+### Q9
+
+#### Solution
+
+$$D = \begin{pmatrix} 2 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
+
+$D$ étant diagonale, de coefficients $d_1 = 2$, $d_2 = 1$, $d_3 = 1$ :
+
+$$(ND)_{ij} = N_{ij} d_j \quad\text{et}\quad (DN)_{ij} = d_i N_{ij}.$$
+
+La seule entrée non nulle de $N$ est $N_{23} = 1$, et $d_2 = d_3 = 1$, donc $ND = DN = N$ : $N$ et $D$ commutent.
+
+### Q10
+
+#### Solution
+
+$$(N^2)_{ij} = \sum_{k=1}^{3} N_{ik} N_{kj}.$$
+
+$N_{ik} \neq 0$ seulement pour $i = 2$ et $k = 3$, mais $N_{3j} = 0$ pour tout $j$ : tous les coefficients de $N^2$ sont nuls.
+
+$$\boxed{N^n = 0 \text{ pour tout entier } n \geq 2.}$$
+
+### Q11
+
+#### Solution
+
+$D$ et $N$ commutent, donc la formule du binôme s'applique ; comme $N^k = 0$ pour $k \geq 2$ :
+
+$$T^n = (D + N)^n = D^n + n D^{n-1} N.$$
+
+Or $D^n = \operatorname{diag}(2^n, 1, 1)$ et $D^{n-1} N = N$ (l'entrée $(2,3)$ de $N$ est multipliée par $d_2^{\,n-1} = 1$), d'où
+
+$$\boxed{T^n = \begin{pmatrix} 2^n & 0 & 0 \\ 0 & 1 & n \\ 0 & 0 & 1 \end{pmatrix}.}$$
+
+### Q12
+
+#### Solution
+
+En écrivant la récurrence qui définit les suites :
+
+$$X_{n+1} = \begin{pmatrix} u_{n+1} \\ v_{n+1} \\ w_{n+1} \end{pmatrix} = \begin{pmatrix} 2u_n - v_n + w_n \\ v_n + w_n \\ -u_n + v_n + w_n \end{pmatrix} = A X_n.$$
+
+$$\boxed{X_{n+1} = A X_n.}$$
+
+### Q13
+
+#### Solution
+
+Par récurrence immédiate à partir de Q12 : pour tout $n \in \mathbb{N}$,
+
+$$\boxed{X_n = A^n X_0} \quad \text{avec} \quad X_0 = \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix}.$$
+
+### Q14
+
+#### Solution
+
+Montrons par récurrence que $A^n = P T^n P^{-1}$ pour tout $n \in \mathbb{N}$.
+
+- **Initialisation** : $A^0 = I_3 = P I_3 P^{-1}$.
+- **Hérédité** : si $A^n = P T^n P^{-1}$, alors, d'après Q8,
+
+$$A^{n+1} = A A^n = (P T P^{-1})(P T^n P^{-1}) = P T^{n+1} P^{-1}.$$
+
+$$\boxed{A^n = P T^n P^{-1} \text{ pour tout } n \in \mathbb{N}.}$$
+
+### Q15
+
+#### Solution
+
+D'après Q13 et Q14 :
+
+$$X_n = A^n X_0 = P T^n P^{-1} X_0.$$
+
+On calcule successivement :
+
+$$P^{-1} X_0 = \begin{pmatrix} -1 & 1 & 0 \\ 1 & 0 & 0 \\ 1 & -1 & 1 \end{pmatrix} \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix} = \begin{pmatrix} -1 \\ 1 \\ 1 \end{pmatrix},$$
+
+$$T^n \begin{pmatrix} -1 \\ 1 \\ 1 \end{pmatrix} = \begin{pmatrix} 2^n & 0 & 0 \\ 0 & 1 & n \\ 0 & 0 & 1 \end{pmatrix} \begin{pmatrix} -1 \\ 1 \\ 1 \end{pmatrix} = \begin{pmatrix} -2^n \\ 1 + n \\ 1 \end{pmatrix},$$
+
+$$X_n = P \begin{pmatrix} -2^n \\ 1+n \\ 1 \end{pmatrix} = -2^n b_1 + (1+n) b_2 + b_3 = \begin{pmatrix} 1+n \\ n+1-2^n \\ 1-2^n \end{pmatrix}.$$
+
+$$\boxed{u_n = n+1, \qquad v_n = n+1-2^n, \qquad w_n = 1-2^n.}$$
+
+(Vérification : $n = 0$ redonne $(u_0, v_0, w_0) = (1, 0, 0)$ ; $n = 1$ redonne $(2, 0, -1)$, conforme à la récurrence.)
+
+## Problème 2 — Une fonction définie à partir d'une intégrale
+
+### Partie I — Définition de la fonction
+
+### Q16
+
+#### Solution
+
+Si $\alpha \neq -1$, une primitive de $t \mapsto t^{\alpha}$ est $t \mapsto \frac{t^{\alpha+1}}{\alpha+1}$, qui admet une limite finie en $0$ si et seulement si $\alpha + 1 > 0$. Si $\alpha = -1$, $\int t^{-1}\,\mathrm{d}t = \ln t$ diverge en $0$.
+
+$$\boxed{\int_0^1 t^{\alpha}\,\mathrm{d}t \text{ converge si et seulement si } \alpha > -1, \text{ et vaut alors } \frac{1}{\alpha+1}.}$$
+
+### Q17
+
+#### Solution
+
+Quand $t \to 0^+$, $\frac{1}{1+t} \to 1$, donc
+
+$$\boxed{\frac{t^{x-1}}{1+t} \sim t^{x-1} \quad (t \to 0^+).}$$
+
+### Q18
+
+#### Solution
+
+La fonction $t \mapsto \frac{t^{x-1}}{1+t}$ est continue sur $]0,1]$ (pas de problème en $1$) et positive. D'après Q17, elle est équivalente en $0^+$ à $t^{x-1}$ ; d'après le critère de Riemann (Q16), $\int_0^1 t^{x-1}\,\mathrm{d}t$ converge si et seulement si $x - 1 > -1$. Par comparaison de fonctions positives :
+
+$$\boxed{\int_0^1 \frac{t^{x-1}}{1+t}\,\mathrm{d}t \text{ converge si et seulement si } x > 0.}$$
+
+### Partie II — Calcul de f(n) pour n ∈ N*
+
+### Q19
+
+#### Solution
+
+$$f(1) = \int_0^1 \frac{1}{1+t}\,\mathrm{d}t = \Big[\ln(1+t)\Big]_0^1 = \ln 2.$$
+
+Pour $f(2)$, on remarque que $\frac{t}{1+t} = 1 - \frac{1}{1+t}$ :
+
+$$f(2) = \int_0^1 \left(1 - \frac{1}{1+t}\right)\mathrm{d}t = \Big[t - \ln(1+t)\Big]_0^1 = 1 - \ln 2.$$
+
+$$\boxed{f(1) = \ln 2, \qquad f(2) = 1 - \ln 2.}$$
+
+### Q20
+
+#### Solution
+
+$$\boxed{a^n - b^n = (a-b)\sum_{k=0}^{n-1} a^{n-1-k} b^k.}$$
+
+Avec $a = 1$ et $b = -t$ :
+
+$$1 - (-t)^n = (1+t)\sum_{k=0}^{n-1} (-1)^k t^k.$$
+
+### Q21
+
+#### Solution
+
+Pour $n \geq 2$ et $t \in [0,1]$ : $t^{n-1} = (-1)^{n-1}(-t)^{n-1}$. En appliquant l'identité de Q20 à l'exposant $n-1$ :
+
+$$1 - (-t)^{n-1} = (1+t)\sum_{k=0}^{n-2} (-1)^k t^k,$$
+
+d'où $(-t)^{n-1} = 1 - (1+t)\sum_{k=0}^{n-2}(-1)^k t^k$, puis
+
+$$\frac{t^{n-1}}{1+t} = \frac{(-1)^{n-1}}{1+t} - (-1)^{n-1}\sum_{k=0}^{n-2} (-1)^k t^k.$$
+
+En intégrant entre $0$ et $1$ (Q19 pour le premier terme) :
+
+$$\boxed{f(n) = (-1)^{n-1}\ln 2 + (-1)^n \sum_{k=0}^{n-2} \frac{(-1)^k}{k+1} \quad (n \geq 2).}$$
+
+### Q22
+
+#### Solution
+
+```python
+from numpy import log
+
+def fEntier(n):
+    somme = 0
+    for k in range(n - 1):          # k = 0, ..., n-2
+        somme = somme + (-1)**k / (k + 1)
+    return (-1)**(n - 1) * log(2) + (-1)**n * somme
+```
+
+### Partie III — Variations de f
+
+### Q23
+
+#### Solution
+
+$g$ est décroissante sur $I$ si :
+
+$$\forall (x,y) \in I^2, \quad x \leq y \implies g(y) \leq g(x).$$
+
+### Q24
+
+#### Solution
+
+Soit $-1 < \alpha \leq \beta$. Pour $t \in ]0,1]$, $t \leq 1$ donc $t^{\beta-\alpha} \leq 1$, c'est-à-dire $t^{\beta} \leq t^{\alpha}$.
+
+Soit $0 < x \leq y$ : en appliquant ce qui précède à $\alpha = x-1$ et $\beta = y-1$ (qui vérifient $-1 < \alpha \leq \beta$), pour $t \in ]0,1]$ :
+
+$$\frac{t^{y-1}}{1+t} \leq \frac{t^{x-1}}{1+t}.$$
+
+Par positivité et croissance de l'intégrale, $f(y) \leq f(x)$ : **f est décroissante sur $]0;+\infty[$.**
+
+### Q25
+
+#### Solution
+
+Pour $t \in ]0,1]$ : $1 \leq 1+t \leq 2$, donc $\frac{1}{2} \leq \frac{1}{1+t} \leq 1$, d'où
+
+$$\frac{t^{x-1}}{2} \leq \frac{t^{x-1}}{1+t} \leq t^{x-1}.$$
+
+En intégrant entre $0$ et $1$ (avec $\int_0^1 t^{x-1}\,\mathrm{d}t = \frac{1}{x}$ pour $x > 0$) :
+
+$$\boxed{\frac{1}{2x} \leq f(x) \leq \frac{1}{x} \quad (x > 0).}$$
+
+### Q26
+
+#### Solution
+
+D'après Q25, $\frac{1}{2x} \leq f(x) \leq \frac{1}{x}$ et les deux bornes tendent vers $0$ quand $x \to +\infty$ : par le théorème des gendarmes,
+
+$$\boxed{\lim_{x \to +\infty} f(x) = 0.}$$
+
+En $0^+$, la minoration $\frac{1}{2x} \leq f(x)$ avec $\frac{1}{2x} \to +\infty$ donne
+
+$$\boxed{\lim_{x \to 0^+} f(x) = +\infty.}$$
+
+### Q27
+
+#### Solution
+
+D'après Q24-Q26, $f$ est décroissante sur $]0;+\infty[$, tend vers $+\infty$ en $0^+$ et vers $0$ en $+\infty$ (asymptote horizontale d'équation $y = 0$). De plus $f$ est convexe : en dérivant deux fois sous le signe somme (licite sur tout $[a,b] \subset \,]0;+\infty[$ par domination),
+
+$$f''(x) = \int_0^1 \frac{t^{x-1}(\ln t)^2}{1+t}\,\mathrm{d}t > 0.$$
+
+On place les points d'abscisses $1$ et $2$ : $f(1) = \ln 2 \simeq 0{,}7$ et $f(2) = 1 - \ln 2 \simeq 0{,}3$ (Q19). Allure de la courbe (représentation graphique non reproduite en texte dans ce format ; on en donne l'allure et les éléments caractéristiques) :
+
+```text
+f(x)
+ +∞ |*
+    |  *
+    |    *  (1 ; 0,7)
+    |       *  (2 ; 0,3)
+   0 +-------------------------> x
+    0      1     2
+```
+
+### Partie IV — Équivalent de f en +∞
+
+### Q28
+
+#### Solution
+
+$$f(x) + f(x+1) = \int_0^1 \frac{t^{x-1} + t^x}{1+t}\,\mathrm{d}t = \int_0^1 \frac{t^{x-1}(1+t)}{1+t}\,\mathrm{d}t = \int_0^1 t^{x-1}\,\mathrm{d}t.$$
+
+$$\boxed{f(x) + f(x+1) = \frac{1}{x}.}$$
+
+### Q29
+
+#### Solution
+
+Pour $x > 1$, on a $x - 1 < x < x + 1$ ; comme $f$ est décroissante (Q24), $f(x+1) \leq f(x) \leq f(x-1)$, donc
+
+$$\boxed{f(x+1) + f(x) \leq 2f(x) \leq f(x) + f(x-1).}$$
+
+### Q30
+
+#### Solution
+
+D'après Q28 appliqué en $x$ et en $x-1$ : $f(x) + f(x+1) = \frac{1}{x}$ et $f(x-1) + f(x) = \frac{1}{x-1}$. L'encadrement de Q29 donne alors
+
+$$\frac{1}{x} \leq 2f(x) \leq \frac{1}{x-1}, \quad \text{soit} \quad \frac{1}{2x} \leq f(x) \leq \frac{1}{2(x-1)}.$$
+
+Or $2(x-1) \sim 2x$ quand $x \to +\infty$, donc par encadrement :
+
+$$\boxed{f(x) \sim \frac{1}{2x} \quad (x \to +\infty).}$$
+
+## Problème 3 — Étude d'un couple de variables aléatoires
+
+### Partie I — Quelques résultats préliminaires sur les séries entières
+
+### Q31
+
+#### Solution
+
+La série géométrique $\sum_{n \geq 0} x^n$ a pour rayon de convergence $R = 1$ (règle de d'Alembert : $\left|\frac{x^{n+1}}{x^n}\right| = |x|$), et pour $|x| < 1$ :
+
+$$\boxed{\sum_{n=0}^{+\infty} x^n = \frac{1}{1-x}.}$$
+
+### Q32
+
+#### Solution
+
+La série dérivée $\sum_{n \geq 1} n x^{n-1}$ a le même rayon de convergence $R = 1$, et pour $|x| < 1$ c'est la dérivée de la somme précédente :
+
+$$\boxed{\sum_{n=1}^{+\infty} n x^{n-1} = \frac{1}{(1-x)^2}.}$$
+
+### Q33
+
+#### Solution
+
+Pour $|x| < 1$, $\frac{1}{1-t} = \sum_{n \geq 0} t^n$ ; en intégrant terme à terme entre $0$ et $x$ :
+
+$$-\ln(1-x) = \int_0^x \frac{\mathrm{d}t}{1-t} = \sum_{n=0}^{+\infty} \frac{x^{n+1}}{n+1} = \sum_{n=1}^{+\infty} \frac{x^n}{n}.$$
+
+$$\boxed{\ln(1-x) = -\sum_{n=1}^{+\infty} \frac{x^n}{n}, \quad \text{rayon de convergence } R = 1.}$$
+
+### Partie II — Loi et espérance de X
+
+### Q34
+
+#### Solution
+
+L'événement $[X = n]$ signifie « $n-1$ Faces suivis d'un Pile », donc, par indépendance des lancers :
+
+$$X(\Omega) = \mathbb{N}^* \quad \text{et} \quad \boxed{\mathbb{P}(X = n) = (1-p)^{n-1} p \quad (n \geq 1).}$$
+
+$X$ suit la loi géométrique de paramètre $p$. (Vérification : $\sum_{n \geq 1} (1-p)^{n-1} p = \frac{p}{1-(1-p)} = 1$.)
+
+### Q35
+
+#### Solution
+
+Posons $q = 1-p \in \,]0,1[$. La série $\sum_{n \geq 1} n\, p q^{n-1}$ converge (série dérivée de la série géométrique, Q32, ou règle de d'Alembert de rapport $q < 1$), donc $X$ admet une espérance et
+
+$$\mathbb{E}(X) = \sum_{n=1}^{+\infty} n\, p q^{n-1} = p \sum_{n=1}^{+\infty} n q^{n-1} = \frac{p}{(1-q)^2} = \frac{p}{p^2}.$$
+
+$$\boxed{\mathbb{E}(X) = \frac{1}{p}.}$$
+
+### Partie III — Loi de N
+
+### Q36
+
+#### Solution
+
+Si le premier Pile est au rang $n$, l'urne contient les boules $1, \dots, n$ et $N$ vaut l'une d'elles : $N$ prend ses valeurs dans $\mathbb{N}^*$. Réciproquement tout $k \geq 1$ est atteint (si $X = k$, on peut piocher la boule $k$).
+
+$$\boxed{N(\Omega) = \mathbb{N}^*.}$$
+
+### Q37
+
+#### Solution
+
+Sachant $[X = n]$, le tirage dans l'urne est uniforme parmi les $n$ boules :
+
+$$\boxed{\mathbb{P}_{[X=n]}(N = k) = \frac{1}{n} \text{ si } 1 \leq k \leq n, \qquad \mathbb{P}_{[X=n]}(N = k) = 0 \text{ si } k > n.}$$
+
+### Q38
+
+#### Solution
+
+La famille $([X=n])_{n \in \mathbb{N}^*}$ forme un système complet d'événements. Par la formule des probabilités totales, pour $k \in \mathbb{N}^*$ :
+
+$$\mathbb{P}(N = k) = \sum_{n=1}^{+\infty} \mathbb{P}(X = n)\, \mathbb{P}_{[X=n]}(N = k).$$
+
+Les termes d'indices $n < k$ sont nuls (Q37), donc
+
+$$\boxed{\mathbb{P}(N = k) = \sum_{n=k}^{+\infty} \frac{p(1-p)^{n-1}}{n}.}$$
+
+### Q39
+
+#### Solution
+
+Avec $q = 1-p$ :
+
+$$\mathbb{P}(N = 1) = \sum_{n=1}^{+\infty} \frac{p q^{n-1}}{n} = \frac{p}{q} \sum_{n=1}^{+\infty} \frac{q^n}{n} = \frac{p}{q}\big(-\ln(1-q)\big) \quad \text{(Q33)}.$$
+
+Comme $1 - q = p$ :
+
+$$\boxed{\mathbb{P}(N = 1) = -\frac{p\ln p}{1-p} = \frac{p\ln(1/p)}{1-p}.}$$
+
+### Partie IV — Étude de l'indépendance de X et N
+
+### Q40
+
+#### Solution
+
+$Y_1$ et $Y_2$ sont indépendantes si et seulement si :
+
+$$\forall (a,b) \in E_1 \times E_2, \quad \mathbb{P}\big([Y_1 = a] \cap [Y_2 = b]\big) = \mathbb{P}(Y_1 = a)\, \mathbb{P}(Y_2 = b).$$
+
+### Q41
+
+#### Solution
+
+D'après Q38, tous les termes de la série sont strictement positifs, donc
+
+$$\mathbb{P}(N = 2) = \sum_{n=2}^{+\infty} \frac{p(1-p)^{n-1}}{n} \geq \frac{p(1-p)}{2} > 0.$$
+
+### Q42
+
+#### Solution
+
+Si $X = 1$, l'urne ne contient que la boule numéro $1$, donc $N = 1$ : l'événement $[X=1] \cap [N=2]$ est impossible.
+
+$$\mathbb{P}\big([X=1] \cap [N=2]\big) = 0.$$
+
+Mais $\mathbb{P}(X=1)\,\mathbb{P}(N=2) = p\,\mathbb{P}(N=2) > 0$ (Q41). Les deux probabilités étant différentes, **X et N ne sont pas indépendantes**.
+
+### Partie V — Espérance de N
+
+### Q43
+
+#### Solution
+
+Pour $k \geq 1$ et $n \geq k$, $\frac{1}{n} \leq 1$, donc $\frac{p(1-p)^{n-1}}{n} \leq p(1-p)^{n-1}$. En sommant sur $n \geq k$ (Q38) :
+
+$$\mathbb{P}(N = k) \leq \sum_{n=k}^{+\infty} p(1-p)^{n-1} = p(1-p)^{k-1} \sum_{j=0}^{+\infty} (1-p)^j = p(1-p)^{k-1} \times \frac{1}{p}.$$
+
+$$\boxed{\mathbb{P}(N = k) \leq (1-p)^{k-1}.}$$
+
+### Q44
+
+#### Solution
+
+$N$ est à valeurs dans $\mathbb{N}^*$, donc $\mathbb{E}(N) = \sum_{k \geq 1} k\,\mathbb{P}(N=k)$ existe dans $\mathbb{R}_+ \cup \{+\infty\}$. D'après Q43 :
+
+$$\sum_{k=1}^{+\infty} k\,\mathbb{P}(N=k) \leq \sum_{k=1}^{+\infty} k(1-p)^{k-1} < +\infty$$
+
+(car $0 < 1-p < 1$, série dérivée géométrique convergente, Q32). Donc $N$ admet une espérance finie, et par la formule des probabilités totales (Q38) :
+
+$$\mathbb{E}(N) = \sum_{k=1}^{+\infty} k \sum_{n=k}^{+\infty} \frac{p(1-p)^{n-1}}{n} = \sum_{k=1}^{+\infty} \sum_{n=k}^{+\infty} \frac{k}{n}\, p(1-p)^{n-1}.$$
+
+(Tous les termes sont positifs : la double somme est licite.)
+
+$$\boxed{\mathbb{E}(N) = \sum_{k=1}^{+\infty} \sum_{n=k}^{+\infty} \frac{k}{n}\, p(1-p)^{n-1}.}$$
+
+### Q45
+
+#### Solution
+
+En intervertissant l'ordre de sommation (termes positifs) :
+
+$$\mathbb{E}(N) = \sum_{n=1}^{+\infty} \sum_{k=1}^{n} \frac{k}{n}\, p(1-p)^{n-1} = \sum_{n=1}^{+\infty} \frac{p(1-p)^{n-1}}{n} \times \frac{n(n+1)}{2}.$$
+
+Donc
+
+$$\mathbb{E}(N) = \frac{1}{2}\sum_{n=1}^{+\infty} (n+1)\, p(1-p)^{n-1} = \frac{1}{2}\left[\sum_{n=1}^{+\infty} n\, p q^{n-1} + \sum_{n=1}^{+\infty} p q^{n-1}\right]$$
+
+avec $q = 1-p$. D'après Q32 et Q31 : $\sum n q^{n-1} = \frac{1}{(1-q)^2} = \frac{1}{p^2}$ et $\sum_{n \geq 1} p q^{n-1} = 1$. Ainsi
+
+$$\boxed{\mathbb{E}(N) = \frac{1}{2}\left(\frac{1}{p} + 1\right).}$$
+
+### Q46
+
+#### Solution
+
+$$\mathbb{E}(N) \leq \mathbb{E}(X) \iff \frac{1}{2}\left(1 + \frac{1}{p}\right) \leq \frac{1}{p} \iff 1 + \frac{1}{p} \leq \frac{2}{p} \iff p \leq 1,$$
+
+ce qui est vrai puisque $p \in \,]0,1[$. Donc $\mathbb{E}(N) \leq \mathbb{E}(X)$.
+
+C'était prévisible : si $X = n$, la boule piochée porte un numéro $k \in \{1, \dots, n\}$, donc $N \leq X$ presque sûrement, et l'espérance est croissante : $\mathbb{E}(N) \leq \mathbb{E}(X)$.
+
+## Bilan
+
+- **Problème 1** : $\chi_A(x) = (x-2)(x-1)^2$ ; $A$ trigonalisable (polynôme caractéristique scindé), inversible ($\det A = 2$), non diagonalisable ($\dim\ker(A-I_3) = 1 < 2$) ; dans la base $B$, $A = P T P^{-1}$ avec $T = D + N$, $N^2 = 0$, donc $T^n = \begin{pmatrix} 2^n & 0 & 0 \\ 0 & 1 & n \\ 0 & 0 & 1 \end{pmatrix}$ et $A^n = P T^n P^{-1}$ ; finalement $u_n = n+1$, $v_n = n+1-2^n$, $w_n = 1-2^n$.
+- **Problème 2** : $f(x) = \int_0^1 \frac{t^{x-1}}{1+t}\,\mathrm{d}t$ est définie sur $]0;+\infty[$, décroissante, encadrée par $\frac{1}{2x} \leq f(x) \leq \frac{1}{x}$, avec $f(1) = \ln 2$, $f(2) = 1-\ln 2$, $f(n) = (-1)^{n-1}\ln 2 + (-1)^n \sum_{k=0}^{n-2} \frac{(-1)^k}{k+1}$ pour $n \geq 2$, $\lim_{0^+} f = +\infty$, $\lim_{+\infty} f = 0$ et $f(x) \sim \frac{1}{2x}$ en $+\infty$ (via $f(x)+f(x+1) = \frac{1}{x}$ et la monotonie).
+- **Problème 3** : $X$ suit la loi géométrique de paramètre $p$ et $\mathbb{E}(X) = \frac{1}{p}$ ; $\mathbb{P}(N=k) = \sum_{n \geq k} \frac{p(1-p)^{n-1}}{n} \leq (1-p)^{k-1}$ ; $\mathbb{P}(N=1) = -\frac{p\ln p}{1-p}$ ; $X$ et $N$ ne sont pas indépendantes ($[X=1] \cap [N=2] = \varnothing$) ; $\mathbb{E}(N) = \frac{1}{2}\left(1 + \frac{1}{p}\right) \leq \mathbb{E}(X)$, prévisible car $N \leq X$.
+
+Méthodes à retenir : développer un déterminant selon une ligne/colonne judicieusement choisie (Q1) ; critère de diagonalisabilité via la dimension des sous-espaces propres (Q4) ; changement de base $A = P T P^{-1}$ et récurrence pour les puissances (Q7-Q8, Q14) ; décomposition $D + N$ avec $N$ nilpotente et binôme (Q9-Q11) ; critère de Riemann et équivalents pour les intégrales (Q16-Q18) ; factorisation de $a^n - b^n$ pour sommer (Q20-Q21) ; comparaison de fonctions positives sous l'intégrale pour la monotonie et les encadrements (Q24-Q25, Q29-Q30) ; séries géométrique et dérivée, $\ln(1-x) = -\sum x^n/n$ (Q31-Q33, Q39) ; formule des probabilités totales et positivité pour intervertir des sommes (Q38, Q44-Q45).

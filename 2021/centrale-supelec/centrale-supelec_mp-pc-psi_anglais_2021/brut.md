@@ -1,0 +1,41 @@
+# Centrale-Supélec MP-PC-PSI — Anglais 2021 · Corrigé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+
+**Problématique** : Comment une ville peut-elle conserver la trace de ceux qu’elle a honorés sans imposer cet hommage à ses habitants d’aujourd’hui ?
+
+## Présentation du sujet
+
+Synthèse en anglais, en quatre heures, de quatre documents de presse : un dessin de Signe Wilkinson, un éditorial de *The Economist* et deux contributions au *Washington Post*, signées Mitch Landrieu et Melody Barnes. La longueur demandée est de 500 mots, à 10 % près, titre inclus.
+
+**What Does a Pedestal Preserve?**
+
+In 1895, Bristol honoured Edward Colston for giving to the poor; in 2020, protesters toppled his statue because the slave trade had financed that generosity. The title of a cartoon by Wilkinson in *The Philadelphia Inquirer*, “Statues in context”, raises a question that goes beyond Bristol: how can communities preserve evidence of their past without renewing the honours they once bestowed?
+
+* * *
+
+As an editorial in *The Economist* observes, a statue records the values of those who commissioned it, not simply the deeds of its subject. Writing in *The Washington Post*, Barnes dates the Confederate statues lining Monument Avenue in Richmond to the decades when Jim Crow segregation was undoing the gains Black Americans had made during Reconstruction. A story of military honour displaced the history of slavery. In his 2017 contribution to the same newspaper, Landrieu, then mayor of New Orleans, points to the Liberty Place monument: it commemorated not the fallen officers of an integrated force but the white supremacists who killed them.
+
+* * *
+
+The editorial nevertheless rejects the idea that only the blameless may be honoured. It would keep statues of Washington and Jefferson despite their slaveholding because their chief contribution lay elsewhere, but finds no comparable case for Colston. For Landrieu, the test is what a monument asks a diverse city, once the largest slave market in the United States, to celebrate. Barnes responds to fears over property values by recalling that the cause the monuments honour treated human beings as property.
+
+Agreement on removal need not extend to the means. The editorial wants neither Colston reinstated nor the Bristol protesters prosecuted, yet denies that years of official delay over a plaque entitled them to act without public consent. In New Orleans, a council vote and court victories cleared the way for four removals after two years of review. Contractors still faced threats. In Richmond, elections helped change a Virginia law protecting Confederate monuments, while demonstrations lent urgency to reform. Yet when Barnes wrote in July 2020, the fate of the Lee statue was still before the courts.
+
+* * *
+
+Changing the setting can change what is remembered. Both the editorial and Landrieu see a place for disputed monuments in museums. Landrieu describes a slave auction block whose plaque commemorated speeches by two statesmen rather than the families sold on that spot. At the Smithsonian, the same stone tells a different story. Even in Richmond, where Lee still stood, the presence of memorials to victims of racial and police violence had already altered what the site commemorated.
+
+Neither Barnes nor Landrieu measures change solely by what comes down. In New Orleans, residents have designed a mural and an oral history project on former plantation land. Barnes, who chose a home on an avenue where racial covenants once barred families like hers, sees in public mobilisation a chance to tackle inequalities of wealth.
+
+* * *
+
+A city can withdraw an honour without erasing history. Who gets to shape its future is not a question an empty pedestal settles.
+
+## Bilan
+
+Titre : 5 mots. Corps de la synthèse : 495 mots.
+
+*(500 mots)*

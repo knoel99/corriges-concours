@@ -1,0 +1,26 @@
+{
+  "slug": "centrale-supelec_pc_maths-2_2020",
+  "epreuve": {
+    "concours": "Centrale-Supélec",
+    "filiere": "PC",
+    "matiere": "Maths 2",
+    "annee": 2020
+  },
+  "questions": 40,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "provider": "openai",
+      "effort": "max",
+      "vitesse": null,
+      "perimetre": "Corrigé brut et guidé rédigés par l'API OpenAI (Responses) à partir du sujet fourni en texte extrait ou en PDF."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "openai",
+    "model": "gpt-6.2-astra"
+  }
+}
