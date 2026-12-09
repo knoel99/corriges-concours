@@ -1,0 +1,26 @@
+{
+  "slug": "ccinp_tpc_physique_2017",
+  "epreuve": {
+    "concours": "CCINP",
+    "filiere": "TPC",
+    "matiere": "Physique",
+    "annee": 2017
+  },
+  "questions": 38,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "mistral-large-4",
+      "provider": "vibe",
+      "effort": "high",
+      "vitesse": null,
+      "perimetre": "Corrigé brut et guidé rédigés par une session Mistral Vibe à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "vibe",
+    "model": "mistral-large-4"
+  }
+}
