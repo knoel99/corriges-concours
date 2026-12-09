@@ -294,6 +294,7 @@
 | 2025 | Agro-Véto | Licence | Chimie | [md](2025/agro-veto/agro-veto_licence_chimie_2025/brut.md) | [md](2025/agro-veto/agro-veto_licence_chimie_2025/guide.md) |
 | 2026 | Agro-Véto | Licence | Chimie | [md](2026/agro-veto/agro-veto_licence_chimie_2026/brut.md) | [md](2026/agro-veto/agro-veto_licence_chimie_2026/guide.md) |
 | 2016 | Agro-Véto | Licence | Mathématiques-Physique | [md](2016/agro-veto/agro-veto_licence_mathematiques-physique_2016/brut.md) | [md](2016/agro-veto/agro-veto_licence_mathematiques-physique_2016/guide.md) |
+| 2017 | Agro-Véto | Licence | Mathématiques-Physique | [md](2017/agro-veto/agro-veto_licence_mathematiques-physique_2017/brut.md) | [md](2017/agro-veto/agro-veto_licence_mathematiques-physique_2017/guide.md) |
 | 2018 | Agro-Véto | Licence | Mathématiques-Physique | [md](2018/agro-veto/agro-veto_licence_mathematiques-physique_2018/brut.md) | [md](2018/agro-veto/agro-veto_licence_mathematiques-physique_2018/guide.md) |
 | 2019 | Agro-Véto | Licence | Mathématiques-Physique | [md](2019/agro-veto/agro-veto_licence_mathematiques-physique_2019/brut.md) | [md](2019/agro-veto/agro-veto_licence_mathematiques-physique_2019/guide.md) |
 | 2020 | Agro-Véto | Licence | Mathématiques-Physique | [md](2020/agro-veto/agro-veto_licence_mathematiques-physique_2020/brut.md) | [md](2020/agro-veto/agro-veto_licence_mathematiques-physique_2020/guide.md) |
@@ -413,13 +414,51 @@
 | 2026 | Banque PT | PT | Sciences industrielles C | [md](2026/banque-pt/banque-pt_pt_sciences-industrielles-c_2026/brut.md) | [md](2026/banque-pt/banque-pt_pt_sciences-industrielles-c_2026/guide.md) |
 | 2018 | BCE | B/L | Dissertation philosophique (HEC) | [md](2018/bce/bce_b-l_dissertation-philosophique-hec_2018/brut.md) | [md](2018/bce/bce_b-l_dissertation-philosophique-hec_2018/guide.md) |
 | 2019 | BCE | B/L | Dissertation philosophique (HEC) | [md](2019/bce/bce_b-l_dissertation-philosophique-hec_2019/brut.md) | [md](2019/bce/bce_b-l_dissertation-philosophique-hec_2019/guide.md) |
+| 2020 | BCE | B/L | Dissertation philosophique (HEC) | [md](2020/bce/bce_b-l_dissertation-philosophique-hec_2020/brut.md) | [md](2020/bce/bce_b-l_dissertation-philosophique-hec_2020/guide.md) |
+| 2022 | BCE | B/L | Dissertation philosophique (HEC) | [md](2022/bce/bce_b-l_dissertation-philosophique-hec_2022/brut.md) | [md](2022/bce/bce_b-l_dissertation-philosophique-hec_2022/guide.md) |
+| 2023 | BCE | B/L | Dissertation philosophique (HEC) | [md](2023/bce/bce_b-l_dissertation-philosophique-hec_2023/brut.md) | [md](2023/bce/bce_b-l_dissertation-philosophique-hec_2023/guide.md) |
+| 2025 | BCE | B/L | Dissertation philosophique (HEC) | [md](2025/bce/bce_b-l_dissertation-philosophique-hec_2025/brut.md) | [md](2025/bce/bce_b-l_dissertation-philosophique-hec_2025/guide.md) |
 | 2026 | BCE | B/L | Dissertation philosophique (HEC) | [md](2026/bce/bce_b-l_dissertation-philosophique-hec_2026/brut.md) | [md](2026/bce/bce_b-l_dissertation-philosophique-hec_2026/guide.md) |
+| 2020 | BCE | B/L | Mathématiques B/L (ESSEC-HEC) | [md](2020/bce/bce_b-l_mathematiques-b-l-essec-hec_2020/brut.md) | [md](2020/bce/bce_b-l_mathematiques-b-l-essec-hec_2020/guide.md) |
+| 2021 | BCE | B/L | Mathématiques B/L (ESSEC-HEC) | [md](2021/bce/bce_b-l_mathematiques-b-l-essec-hec_2021/brut.md) | [md](2021/bce/bce_b-l_mathematiques-b-l-essec-hec_2021/guide.md) |
+| 2022 | BCE | B/L | Mathématiques B/L (ESSEC-HEC) | [md](2022/bce/bce_b-l_mathematiques-b-l-essec-hec_2022/brut.md) | [md](2022/bce/bce_b-l_mathematiques-b-l-essec-hec_2022/guide.md) |
+| 2023 | BCE | B/L | Mathématiques B/L (ESSEC-HEC) | [md](2023/bce/bce_b-l_mathematiques-b-l-essec-hec_2023/brut.md) | [md](2023/bce/bce_b-l_mathematiques-b-l-essec-hec_2023/guide.md) |
+| 2024 | BCE | B/L | Mathématiques B/L (ESSEC-HEC) | [md](2024/bce/bce_b-l_mathematiques-b-l-essec-hec_2024/brut.md) | [md](2024/bce/bce_b-l_mathematiques-b-l-essec-hec_2024/guide.md) |
+| 2025 | BCE | B/L | Mathématiques B/L (ESSEC-HEC) | [md](2025/bce/bce_b-l_mathematiques-b-l-essec-hec_2025/brut.md) | [md](2025/bce/bce_b-l_mathematiques-b-l-essec-hec_2025/guide.md) |
+| 2026 | BCE | B/L | Mathématiques B/L (ESSEC-HEC) | [md](2026/bce/bce_b-l_mathematiques-b-l-essec-hec_2026/brut.md) | [md](2026/bce/bce_b-l_mathematiques-b-l-essec-hec_2026/guide.md) |
+| 2020 | BCE | B/L | Sciences sociales B/L (Audencia-ESSEC-HEC) | [md](2020/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2020/brut.md) | [md](2020/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2020/guide.md) |
+| 2021 | BCE | B/L | Sciences sociales B/L (Audencia-ESSEC-HEC) | [md](2021/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2021/brut.md) | [md](2021/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2021/guide.md) |
+| 2022 | BCE | B/L | Sciences sociales B/L (Audencia-ESSEC-HEC) | [md](2022/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2022/brut.md) | [md](2022/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2022/guide.md) |
+| 2023 | BCE | B/L | Sciences sociales B/L (Audencia-ESSEC-HEC) | [md](2023/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2023/brut.md) | [md](2023/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2023/guide.md) |
+| 2024 | BCE | B/L | Sciences sociales B/L (Audencia-ESSEC-HEC) | [md](2024/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2024/brut.md) | [md](2024/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2024/guide.md) |
+| 2025 | BCE | B/L | Sciences sociales B/L (Audencia-ESSEC-HEC) | [md](2025/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2025/brut.md) | [md](2025/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2025/guide.md) |
+| 2026 | BCE | B/L | Sciences sociales B/L (Audencia-ESSEC-HEC) | [md](2026/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2026/brut.md) | [md](2026/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2026/guide.md) |
+| 2023 | BCE | BEL | Dissertation littéraire ou philosophique (ESSEC-HEC) | [md](2023/bce/bce_bel_dissertation-litteraire-ou-philosophique-essec-hec_2023/brut.md) | [md](2023/bce/bce_bel_dissertation-litteraire-ou-philosophique-essec-hec_2023/guide.md) |
+| 2024 | BCE | BEL | Dissertation littéraire ou philosophique (ESSEC-HEC) | [md](2024/bce/bce_bel_dissertation-litteraire-ou-philosophique-essec-hec_2024/brut.md) | [md](2024/bce/bce_bel_dissertation-litteraire-ou-philosophique-essec-hec_2024/guide.md) |
+| 2025 | BCE | BEL | Dissertation littéraire ou philosophique (ESSEC-HEC) | [md](2025/bce/bce_bel_dissertation-litteraire-ou-philosophique-essec-hec_2025/brut.md) | [md](2025/bce/bce_bel_dissertation-litteraire-ou-philosophique-essec-hec_2025/guide.md) |
+| 2026 | BCE | BEL | Dissertation littéraire ou philosophique (ESSEC-HEC) | [md](2026/bce/bce_bel_dissertation-litteraire-ou-philosophique-essec-hec_2026/brut.md) | [md](2026/bce/bce_bel_dissertation-litteraire-ou-philosophique-essec-hec_2026/guide.md) |
 | 2018 | BCE | BEL | Dissertation philosophique (HEC) | [md](2018/bce/bce_bel_dissertation-philosophique-hec_2018/brut.md) | [md](2018/bce/bce_bel_dissertation-philosophique-hec_2018/guide.md) |
 | 2019 | BCE | BEL | Dissertation philosophique (HEC) | [md](2019/bce/bce_bel_dissertation-philosophique-hec_2019/brut.md) | [md](2019/bce/bce_bel_dissertation-philosophique-hec_2019/guide.md) |
+| 2020 | BCE | BEL | Dissertation philosophique (HEC) | [md](2020/bce/bce_bel_dissertation-philosophique-hec_2020/brut.md) | [md](2020/bce/bce_bel_dissertation-philosophique-hec_2020/guide.md) |
+| 2021 | BCE | BEL | Dissertation philosophique (HEC) | [md](2021/bce/bce_bel_dissertation-philosophique-hec_2021/brut.md) | [md](2021/bce/bce_bel_dissertation-philosophique-hec_2021/guide.md) |
+| 2022 | BCE | BEL | Dissertation philosophique (HEC) | [md](2022/bce/bce_bel_dissertation-philosophique-hec_2022/brut.md) | [md](2022/bce/bce_bel_dissertation-philosophique-hec_2022/guide.md) |
+| 2025 | BCE | BEL | Synthèse de textes (ESCP-HEC) | [md](2025/bce/bce_bel_synthese-de-textes-escp-hec_2025/brut.md) | [md](2025/bce/bce_bel_synthese-de-textes-escp-hec_2025/guide.md) |
+| 2026 | BCE | BEL | Synthèse de textes (ESCP-HEC) | [md](2026/bce/bce_bel_synthese-de-textes-escp-hec_2026/brut.md) | [md](2026/bce/bce_bel_synthese-de-textes-escp-hec_2026/guide.md) |
+| 2020 | BCE | ECE | Contraction de texte (HEC) | [md](2020/bce/bce_ece_contraction-de-texte-hec_2020/brut.md) | [md](2020/bce/bce_ece_contraction-de-texte-hec_2020/guide.md) |
+| 2021 | BCE | ECE | Contraction de texte (HEC) | [md](2021/bce/bce_ece_contraction-de-texte-hec_2021/brut.md) | [md](2021/bce/bce_ece_contraction-de-texte-hec_2021/guide.md) |
+| 2022 | BCE | ECE | Contraction de texte (HEC) | [md](2022/bce/bce_ece_contraction-de-texte-hec_2022/brut.md) | [md](2022/bce/bce_ece_contraction-de-texte-hec_2022/guide.md) |
+| 2020 | BCE | ECE | Culture générale (emlyon-HEC) | [md](2020/bce/bce_ece_culture-generale-emlyon-hec_2020/brut.md) | [md](2020/bce/bce_ece_culture-generale-emlyon-hec_2020/guide.md) |
+| 2021 | BCE | ECE | Culture générale (emlyon-HEC) | [md](2021/bce/bce_ece_culture-generale-emlyon-hec_2021/brut.md) | [md](2021/bce/bce_ece_culture-generale-emlyon-hec_2021/guide.md) |
+| 2022 | BCE | ECE | Culture générale (emlyon-HEC) | [md](2022/bce/bce_ece_culture-generale-emlyon-hec_2022/brut.md) | [md](2022/bce/bce_ece_culture-generale-emlyon-hec_2022/guide.md) |
+| 2022 | BCE | ECE | ESH (ESSEC-HEC) | [md](2022/bce/bce_ece_esh-essec-hec_2022/brut.md) | [md](2022/bce/bce_ece_esh-essec-hec_2022/guide.md) |
 | 2017 | BCE | ECE | ESH (HEC) | [md](2017/bce/bce_ece_esh-hec_2017/brut.md) | [md](2017/bce/bce_ece_esh-hec_2017/guide.md) |
 | 2018 | BCE | ECE | ESH (HEC) | [md](2018/bce/bce_ece_esh-hec_2018/brut.md) | [md](2018/bce/bce_ece_esh-hec_2018/guide.md) |
 | 2019 | BCE | ECE | ESH (HEC) | [md](2019/bce/bce_ece_esh-hec_2019/brut.md) | [md](2019/bce/bce_ece_esh-hec_2019/guide.md) |
+| 2020 | BCE | ECE | ESH (HEC) | [md](2020/bce/bce_ece_esh-hec_2020/brut.md) | [md](2020/bce/bce_ece_esh-hec_2020/guide.md) |
+| 2021 | BCE | ECE | ESH (HEC) | [md](2021/bce/bce_ece_esh-hec_2021/brut.md) | [md](2021/bce/bce_ece_esh-hec_2021/guide.md) |
 | 2019 | BCE | ECE | Mathématiques E (ESSEC-HEC) | [md](2019/bce/bce_ece_mathematiques-e-essec-hec_2019/brut.md) | [md](2019/bce/bce_ece_mathematiques-e-essec-hec_2019/guide.md) |
+| 2020 | BCE | ECE | Mathématiques E (ESSEC-HEC) | [md](2020/bce/bce_ece_mathematiques-e-essec-hec_2020/brut.md) | [md](2020/bce/bce_ece_mathematiques-e-essec-hec_2020/guide.md) |
+| 2021 | BCE | ECE | Mathématiques E (ESSEC-HEC) | [md](2021/bce/bce_ece_mathematiques-e-essec-hec_2021/brut.md) | [md](2021/bce/bce_ece_mathematiques-e-essec-hec_2021/guide.md) |
 | 2018 | BCE | ECE | Mathématiques E (HEC) | [md](2018/bce/bce_ece_mathematiques-e-hec_2018/brut.md) | [md](2018/bce/bce_ece_mathematiques-e-hec_2018/guide.md) |
 | 2026 | BCE | ECG | Allemand LVA (ELVi) | [md](2026/bce/bce_ecg_allemand-lva-elvi_2026/brut.md) | [md](2026/bce/bce_ecg_allemand-lva-elvi_2026/guide.md) |
 | 2026 | BCE | ECG | Allemand LVB (ELVi) | [md](2026/bce/bce_ecg_allemand-lvb-elvi_2026/brut.md) | [md](2026/bce/bce_ecg_allemand-lvb-elvi_2026/guide.md) |
@@ -430,10 +469,14 @@
 | 2026 | BCE | ECG | Chinois LVB (ELVi) | [md](2026/bce/bce_ecg_chinois-lvb-elvi_2026/brut.md) | [md](2026/bce/bce_ecg_chinois-lvb-elvi_2026/guide.md) |
 | 2025 | BCE | ECG | Culture générale (EDHEC-ESSEC) | [md](2025/bce/bce_ecg_culture-generale-edhec-essec_2025/brut.md) | [md](2025/bce/bce_ecg_culture-generale-edhec-essec_2025/guide.md) |
 | 2026 | BCE | ECG | Culture générale (EDHEC-ESSEC) | [md](2026/bce/bce_ecg_culture-generale-edhec-essec_2026/brut.md) | [md](2026/bce/bce_ecg_culture-generale-edhec-essec_2026/guide.md) |
+| 2023 | BCE | ECG | Culture générale (emlyon-HEC) | [md](2023/bce/bce_ecg_culture-generale-emlyon-hec_2023/brut.md) | [md](2023/bce/bce_ecg_culture-generale-emlyon-hec_2023/guide.md) |
+| 2024 | BCE | ECG | Culture générale (emlyon-HEC) | [md](2024/bce/bce_ecg_culture-generale-emlyon-hec_2024/brut.md) | [md](2024/bce/bce_ecg_culture-generale-emlyon-hec_2024/guide.md) |
 | 2025 | BCE | ECG | Culture générale (emlyon-HEC) | [md](2025/bce/bce_ecg_culture-generale-emlyon-hec_2025/brut.md) | [md](2025/bce/bce_ecg_culture-generale-emlyon-hec_2025/guide.md) |
 | 2026 | BCE | ECG | Culture générale (emlyon-HEC) | [md](2026/bce/bce_ecg_culture-generale-emlyon-hec_2026/brut.md) | [md](2026/bce/bce_ecg_culture-generale-emlyon-hec_2026/guide.md) |
 | 2025 | BCE | ECG | ESH (ESCP-SKEMA) | [md](2025/bce/bce_ecg_esh-escp-skema_2025/brut.md) | [md](2025/bce/bce_ecg_esh-escp-skema_2025/guide.md) |
 | 2026 | BCE | ECG | ESH (ESCP-SKEMA) | [md](2026/bce/bce_ecg_esh-escp-skema_2026/brut.md) | [md](2026/bce/bce_ecg_esh-escp-skema_2026/guide.md) |
+| 2023 | BCE | ECG | ESH (ESSEC-HEC) | [md](2023/bce/bce_ecg_esh-essec-hec_2023/brut.md) | [md](2023/bce/bce_ecg_esh-essec-hec_2023/guide.md) |
+| 2024 | BCE | ECG | ESH (ESSEC-HEC) | [md](2024/bce/bce_ecg_esh-essec-hec_2024/brut.md) | [md](2024/bce/bce_ecg_esh-essec-hec_2024/guide.md) |
 | 2025 | BCE | ECG | ESH (ESSEC-HEC) | [md](2025/bce/bce_ecg_esh-essec-hec_2025/brut.md) | [md](2025/bce/bce_ecg_esh-essec-hec_2025/guide.md) |
 | 2026 | BCE | ECG | ESH (ESSEC-HEC) | [md](2026/bce/bce_ecg_esh-essec-hec_2026/brut.md) | [md](2026/bce/bce_ecg_esh-essec-hec_2026/guide.md) |
 | 2026 | BCE | ECG | Espagnol LVA (ELVi) | [md](2026/bce/bce_ecg_espagnol-lva-elvi_2026/brut.md) | [md](2026/bce/bce_ecg_espagnol-lva-elvi_2026/guide.md) |
@@ -448,18 +491,24 @@
 | 2026 | BCE | ECG | Japonais LVB (ELVi) | [md](2026/bce/bce_ecg_japonais-lvb-elvi_2026/brut.md) | [md](2026/bce/bce_ecg_japonais-lvb-elvi_2026/guide.md) |
 | 2025 | BCE | ECG | Maths 2 appliquées (ESSEC) | [md](2025/bce/bce_ecg_maths-2-appliquees-essec_2025/brut.md) | [md](2025/bce/bce_ecg_maths-2-appliquees-essec_2025/guide.md) |
 | 2026 | BCE | ECG | Maths 2 appliquées (ESSEC) | [md](2026/bce/bce_ecg_maths-2-appliquees-essec_2026/brut.md) | [md](2026/bce/bce_ecg_maths-2-appliquees-essec_2026/guide.md) |
+| 2023 | BCE | ECG | Maths 2 approfondies (ESCP-HEC) | [md](2023/bce/bce_ecg_maths-2-approfondies-escp-hec_2023/brut.md) | [md](2023/bce/bce_ecg_maths-2-approfondies-escp-hec_2023/guide.md) |
+| 2024 | BCE | ECG | Maths 2 approfondies (ESCP-HEC) | [md](2024/bce/bce_ecg_maths-2-approfondies-escp-hec_2024/brut.md) | [md](2024/bce/bce_ecg_maths-2-approfondies-escp-hec_2024/guide.md) |
 | 2025 | BCE | ECG | Maths 2 approfondies (ESCP-HEC) | [md](2025/bce/bce_ecg_maths-2-approfondies-escp-hec_2025/brut.md) | [md](2025/bce/bce_ecg_maths-2-approfondies-escp-hec_2025/guide.md) |
 | 2026 | BCE | ECG | Maths 2 approfondies (ESCP-HEC) | [md](2026/bce/bce_ecg_maths-2-approfondies-escp-hec_2026/brut.md) | [md](2026/bce/bce_ecg_maths-2-approfondies-escp-hec_2026/guide.md) |
 | 2025 | BCE | ECG | Maths appliquées (EDHEC) | [md](2025/bce/bce_ecg_maths-appliquees-edhec_2025/brut.md) | [md](2025/bce/bce_ecg_maths-appliquees-edhec_2025/guide.md) |
 | 2026 | BCE | ECG | Maths appliquées (EDHEC) | [md](2026/bce/bce_ecg_maths-appliquees-edhec_2026/brut.md) | [md](2026/bce/bce_ecg_maths-appliquees-edhec_2026/guide.md) |
 | 2025 | BCE | ECG | Maths appliquées (emlyon) | [md](2025/bce/bce_ecg_maths-appliquees-emlyon_2025/brut.md) | [md](2025/bce/bce_ecg_maths-appliquees-emlyon_2025/guide.md) |
 | 2026 | BCE | ECG | Maths appliquées (emlyon) | [md](2026/bce/bce_ecg_maths-appliquees-emlyon_2026/brut.md) | [md](2026/bce/bce_ecg_maths-appliquees-emlyon_2026/guide.md) |
+| 2023 | BCE | ECG | Maths appliquées (ESSEC-HEC) | [md](2023/bce/bce_ecg_maths-appliquees-essec-hec_2023/brut.md) | [md](2023/bce/bce_ecg_maths-appliquees-essec-hec_2023/guide.md) |
+| 2024 | BCE | ECG | Maths appliquées (ESSEC-HEC) | [md](2024/bce/bce_ecg_maths-appliquees-essec-hec_2024/brut.md) | [md](2024/bce/bce_ecg_maths-appliquees-essec-hec_2024/guide.md) |
 | 2025 | BCE | ECG | Maths appliquées (ESSEC-HEC) | [md](2025/bce/bce_ecg_maths-appliquees-essec-hec_2025/brut.md) | [md](2025/bce/bce_ecg_maths-appliquees-essec-hec_2025/guide.md) |
 | 2026 | BCE | ECG | Maths appliquées (ESSEC-HEC) | [md](2026/bce/bce_ecg_maths-appliquees-essec-hec_2026/brut.md) | [md](2026/bce/bce_ecg_maths-appliquees-essec-hec_2026/guide.md) |
 | 2025 | BCE | ECG | Maths approfondies (EDHEC) | [md](2025/bce/bce_ecg_maths-approfondies-edhec_2025/brut.md) | [md](2025/bce/bce_ecg_maths-approfondies-edhec_2025/guide.md) |
 | 2026 | BCE | ECG | Maths approfondies (EDHEC) | [md](2026/bce/bce_ecg_maths-approfondies-edhec_2026/brut.md) | [md](2026/bce/bce_ecg_maths-approfondies-edhec_2026/guide.md) |
 | 2025 | BCE | ECG | Maths approfondies (emlyon) | [md](2025/bce/bce_ecg_maths-approfondies-emlyon_2025/brut.md) | [md](2025/bce/bce_ecg_maths-approfondies-emlyon_2025/guide.md) |
 | 2026 | BCE | ECG | Maths approfondies (emlyon) | [md](2026/bce/bce_ecg_maths-approfondies-emlyon_2026/brut.md) | [md](2026/bce/bce_ecg_maths-approfondies-emlyon_2026/guide.md) |
+| 2023 | BCE | ECG | Maths approfondies (ESSEC-HEC) | [md](2023/bce/bce_ecg_maths-approfondies-essec-hec_2023/brut.md) | [md](2023/bce/bce_ecg_maths-approfondies-essec-hec_2023/guide.md) |
+| 2024 | BCE | ECG | Maths approfondies (ESSEC-HEC) | [md](2024/bce/bce_ecg_maths-approfondies-essec-hec_2024/brut.md) | [md](2024/bce/bce_ecg_maths-approfondies-essec-hec_2024/guide.md) |
 | 2025 | BCE | ECG | Maths approfondies (ESSEC-HEC) | [md](2025/bce/bce_ecg_maths-approfondies-essec-hec_2025/brut.md) | [md](2025/bce/bce_ecg_maths-approfondies-essec-hec_2025/guide.md) |
 | 2026 | BCE | ECG | Maths approfondies (ESSEC-HEC) | [md](2026/bce/bce_ecg_maths-approfondies-essec-hec_2026/brut.md) | [md](2026/bce/bce_ecg_maths-approfondies-essec-hec_2026/guide.md) |
 | 2026 | BCE | ECG | Polonais LVB (ELVi) | [md](2026/bce/bce_ecg_polonais-lvb-elvi_2026/brut.md) | [md](2026/bce/bce_ecg_polonais-lvb-elvi_2026/guide.md) |
@@ -467,11 +516,20 @@
 | 2026 | BCE | ECG | Portugais LVB (ELVi) | [md](2026/bce/bce_ecg_portugais-lvb-elvi_2026/brut.md) | [md](2026/bce/bce_ecg_portugais-lvb-elvi_2026/guide.md) |
 | 2026 | BCE | ECG | Russe LVA (ELVi) | [md](2026/bce/bce_ecg_russe-lva-elvi_2026/brut.md) | [md](2026/bce/bce_ecg_russe-lva-elvi_2026/guide.md) |
 | 2026 | BCE | ECG | Russe LVB (ELVi) | [md](2026/bce/bce_ecg_russe-lvb-elvi_2026/brut.md) | [md](2026/bce/bce_ecg_russe-lvb-elvi_2026/guide.md) |
+| 2023 | BCE | ECG | Synthèse de textes (ESCP-HEC) | [md](2023/bce/bce_ecg_synthese-de-textes-escp-hec_2023/brut.md) | [md](2023/bce/bce_ecg_synthese-de-textes-escp-hec_2023/guide.md) |
+| 2024 | BCE | ECG | Synthèse de textes (ESCP-HEC) | [md](2024/bce/bce_ecg_synthese-de-textes-escp-hec_2024/brut.md) | [md](2024/bce/bce_ecg_synthese-de-textes-escp-hec_2024/guide.md) |
 | 2025 | BCE | ECG | Synthèse de textes (ESCP-HEC) | [md](2025/bce/bce_ecg_synthese-de-textes-escp-hec_2025/brut.md) | [md](2025/bce/bce_ecg_synthese-de-textes-escp-hec_2025/guide.md) |
 | 2026 | BCE | ECG | Synthèse de textes (ESCP-HEC) | [md](2026/bce/bce_ecg_synthese-de-textes-escp-hec_2026/brut.md) | [md](2026/bce/bce_ecg_synthese-de-textes-escp-hec_2026/guide.md) |
 | 2019 | BCE | ECS | Contraction de texte (HEC) | [md](2019/bce/bce_ecs_contraction-de-texte-hec_2019/brut.md) | [md](2019/bce/bce_ecs_contraction-de-texte-hec_2019/guide.md) |
 | 2019 | BCE | ECS | Culture générale (emlyon-HEC) | [md](2019/bce/bce_ecs_culture-generale-emlyon-hec_2019/brut.md) | [md](2019/bce/bce_ecs_culture-generale-emlyon-hec_2019/guide.md) |
 | 2019 | BCE | ECS | Mathématiques 2 S (ESCP-HEC) | [md](2019/bce/bce_ecs_mathematiques-2-s-escp-hec_2019/brut.md) | [md](2019/bce/bce_ecs_mathematiques-2-s-escp-hec_2019/guide.md) |
+| 2020 | BCE | ECS | Mathématiques 2 S (ESCP-HEC) | [md](2020/bce/bce_ecs_mathematiques-2-s-escp-hec_2020/brut.md) | [md](2020/bce/bce_ecs_mathematiques-2-s-escp-hec_2020/guide.md) |
+| 2021 | BCE | ECS | Mathématiques 2 S (ESCP-HEC) | [md](2021/bce/bce_ecs_mathematiques-2-s-escp-hec_2021/brut.md) | [md](2021/bce/bce_ecs_mathematiques-2-s-escp-hec_2021/guide.md) |
+| 2022 | BCE | ECS | Mathématiques 2 S (ESCP-HEC) | [md](2022/bce/bce_ecs_mathematiques-2-s-escp-hec_2022/brut.md) | [md](2022/bce/bce_ecs_mathematiques-2-s-escp-hec_2022/guide.md) |
+| 2019 | BCE | ECS | Mathématiques S (ESSEC-HEC) | [md](2019/bce/bce_ecs_mathematiques-s-essec-hec_2019/brut.md) | [md](2019/bce/bce_ecs_mathematiques-s-essec-hec_2019/guide.md) |
+| 2020 | BCE | ECS | Mathématiques S (ESSEC-HEC) | [md](2020/bce/bce_ecs_mathematiques-s-essec-hec_2020/brut.md) | [md](2020/bce/bce_ecs_mathematiques-s-essec-hec_2020/guide.md) |
+| 2021 | BCE | ECS | Mathématiques S (ESSEC-HEC) | [md](2021/bce/bce_ecs_mathematiques-s-essec-hec_2021/brut.md) | [md](2021/bce/bce_ecs_mathematiques-s-essec-hec_2021/guide.md) |
+| 2022 | BCE | ECS | Mathématiques S (ESSEC-HEC) | [md](2022/bce/bce_ecs_mathematiques-s-essec-hec_2022/brut.md) | [md](2022/bce/bce_ecs_mathematiques-s-essec-hec_2022/guide.md) |
 | 2017 | BCE | ECS | Mathématiques S (HEC) | [md](2017/bce/bce_ecs_mathematiques-s-hec_2017/brut.md) | [md](2017/bce/bce_ecs_mathematiques-s-hec_2017/guide.md) |
 | 2018 | BCE | ECS | Mathématiques S (HEC) | [md](2018/bce/bce_ecs_mathematiques-s-hec_2018/brut.md) | [md](2018/bce/bce_ecs_mathematiques-s-hec_2018/guide.md) |
 | 2025 | BCE | ECT | Culture générale (Audencia) | [md](2025/bce/bce_ect_culture-generale-audencia_2025/brut.md) | [md](2025/bce/bce_ect_culture-generale-audencia_2025/guide.md) |
@@ -485,6 +543,11 @@
 | 2017 | BCE | ECT | Management (HEC) | [md](2017/bce/bce_ect_management-hec_2017/brut.md) | [md](2017/bce/bce_ect_management-hec_2017/guide.md) |
 | 2018 | BCE | ECT | Management (HEC) | [md](2018/bce/bce_ect_management-hec_2018/brut.md) | [md](2018/bce/bce_ect_management-hec_2018/guide.md) |
 | 2019 | BCE | ECT | Management (HEC) | [md](2019/bce/bce_ect_management-hec_2019/brut.md) | [md](2019/bce/bce_ect_management-hec_2019/guide.md) |
+| 2020 | BCE | ECT | Management (HEC) | [md](2020/bce/bce_ect_management-hec_2020/brut.md) | [md](2020/bce/bce_ect_management-hec_2020/guide.md) |
+| 2021 | BCE | ECT | Management (HEC) | [md](2021/bce/bce_ect_management-hec_2021/brut.md) | [md](2021/bce/bce_ect_management-hec_2021/guide.md) |
+| 2022 | BCE | ECT | Management (HEC) | [md](2022/bce/bce_ect_management-hec_2022/brut.md) | [md](2022/bce/bce_ect_management-hec_2022/guide.md) |
+| 2023 | BCE | ECT | Management (HEC) | [md](2023/bce/bce_ect_management-hec_2023/brut.md) | [md](2023/bce/bce_ect_management-hec_2023/guide.md) |
+| 2024 | BCE | ECT | Management (HEC) | [md](2024/bce/bce_ect_management-hec_2024/brut.md) | [md](2024/bce/bce_ect_management-hec_2024/guide.md) |
 | 2025 | BCE | ECT | Management (HEC) | [md](2025/bce/bce_ect_management-hec_2025/brut.md) | [md](2025/bce/bce_ect_management-hec_2025/guide.md) |
 | 2026 | BCE | ECT | Management (HEC) | [md](2026/bce/bce_ect_management-hec_2026/brut.md) | [md](2026/bce/bce_ect_management-hec_2026/guide.md) |
 | 2025 | BCE | ECT | Management (INSEEC) | [md](2025/bce/bce_ect_management-inseec_2025/brut.md) | [md](2025/bce/bce_ect_management-inseec_2025/guide.md) |
@@ -789,30 +852,57 @@
 | 2012 | Castor informatique | Défi individuel | La chute | [md](2012/castor-informatique/castor-informatique_defi-individuel_la-chute_2012/brut.md) | [md](2012/castor-informatique/castor-informatique_defi-individuel_la-chute_2012/guide.md) |
 | 2012 | Castor informatique | Défi individuel | Ranger ses photos | [md](2012/castor-informatique/castor-informatique_defi-individuel_ranger-ses-photos_2012/brut.md) | [md](2012/castor-informatique/castor-informatique_defi-individuel_ranger-ses-photos_2012/guide.md) |
 | 2026 | CCINP | MP-MPI-PC-PSI-TPC-TSI | Allemand | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_allemand_2026/brut.md) | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_allemand_2026/guide.md) |
+| 2023 | CCINP | MP-MPI-PC-PSI-TPC-TSI | Anglais | [md](2023/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_anglais_2023/brut.md) | [md](2023/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_anglais_2023/guide.md) |
+| 2024 | CCINP | MP-MPI-PC-PSI-TPC-TSI | Anglais | [md](2024/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_anglais_2024/brut.md) | [md](2024/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_anglais_2024/guide.md) |
 | 2025 | CCINP | MP-MPI-PC-PSI-TPC-TSI | Anglais | [md](2025/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_anglais_2025/brut.md) | [md](2025/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_anglais_2025/guide.md) |
 | 2026 | CCINP | MP-MPI-PC-PSI-TPC-TSI | Anglais | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_anglais_2026/brut.md) | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_anglais_2026/guide.md) |
 | 2026 | CCINP | MP-MPI-PC-PSI-TPC-TSI | Arabe | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_arabe_2026/brut.md) | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_arabe_2026/guide.md) |
 | 2026 | CCINP | MP-MPI-PC-PSI-TPC-TSI | Espagnol | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_espagnol_2026/brut.md) | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_espagnol_2026/guide.md) |
+| 2023 | CCINP | MP-MPI-PC-PSI-TPC-TSI | Français-philosophie | [md](2023/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_francais-philosophie_2023/brut.md) | [md](2023/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_francais-philosophie_2023/guide.md) |
+| 2024 | CCINP | MP-MPI-PC-PSI-TPC-TSI | Français-philosophie | [md](2024/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_francais-philosophie_2024/brut.md) | [md](2024/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_francais-philosophie_2024/guide.md) |
 | 2025 | CCINP | MP-MPI-PC-PSI-TPC-TSI | Français-philosophie | [md](2025/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_francais-philosophie_2025/brut.md) | [md](2025/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_francais-philosophie_2025/guide.md) |
 | 2026 | CCINP | MP-MPI-PC-PSI-TPC-TSI | Français-philosophie | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_francais-philosophie_2026/brut.md) | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_francais-philosophie_2026/guide.md) |
 | 2026 | CCINP | MP-MPI-PC-PSI-TPC-TSI | Italien | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_italien_2026/brut.md) | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_italien_2026/guide.md) |
 | 2026 | CCINP | MP-MPI-PC-PSI-TPC-TSI | Portugais | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_portugais_2026/brut.md) | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_portugais_2026/guide.md) |
 | 2026 | CCINP | MP-MPI-PC-PSI-TPC-TSI | Russe | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_russe_2026/brut.md) | [md](2026/ccinp/ccinp_mp-mpi-pc-psi-tpc-tsi_russe_2026/guide.md) |
+| 2015 | CCINP | MP-PC-PSI-TPC-TSI | Anglais | [md](2015/ccinp/ccinp_mp-pc-psi-tpc-tsi_anglais_2015/brut.md) | [md](2015/ccinp/ccinp_mp-pc-psi-tpc-tsi_anglais_2015/guide.md) |
+| 2016 | CCINP | MP-PC-PSI-TPC-TSI | Anglais | [md](2016/ccinp/ccinp_mp-pc-psi-tpc-tsi_anglais_2016/brut.md) | [md](2016/ccinp/ccinp_mp-pc-psi-tpc-tsi_anglais_2016/guide.md) |
+| 2018 | CCINP | MP-PC-PSI-TPC-TSI | Anglais | [md](2018/ccinp/ccinp_mp-pc-psi-tpc-tsi_anglais_2018/brut.md) | [md](2018/ccinp/ccinp_mp-pc-psi-tpc-tsi_anglais_2018/guide.md) |
+| 2019 | CCINP | MP-PC-PSI-TPC-TSI | Anglais | [md](2019/ccinp/ccinp_mp-pc-psi-tpc-tsi_anglais_2019/brut.md) | [md](2019/ccinp/ccinp_mp-pc-psi-tpc-tsi_anglais_2019/guide.md) |
+| 2020 | CCINP | MP-PC-PSI-TPC-TSI | Anglais | [md](2020/ccinp/ccinp_mp-pc-psi-tpc-tsi_anglais_2020/brut.md) | [md](2020/ccinp/ccinp_mp-pc-psi-tpc-tsi_anglais_2020/guide.md) |
 | 2021 | CCINP | MP-PC-PSI-TPC-TSI | Anglais | [md](2021/ccinp/ccinp_mp-pc-psi-tpc-tsi_anglais_2021/brut.md) | [md](2021/ccinp/ccinp_mp-pc-psi-tpc-tsi_anglais_2021/guide.md) |
+| 2022 | CCINP | MP-PC-PSI-TPC-TSI | Anglais | [md](2022/ccinp/ccinp_mp-pc-psi-tpc-tsi_anglais_2022/brut.md) | [md](2022/ccinp/ccinp_mp-pc-psi-tpc-tsi_anglais_2022/guide.md) |
+| 2015 | CCINP | MP-PC-PSI-TPC-TSI | Français-philosophie | [md](2015/ccinp/ccinp_mp-pc-psi-tpc-tsi_francais-philosophie_2015/brut.md) | [md](2015/ccinp/ccinp_mp-pc-psi-tpc-tsi_francais-philosophie_2015/guide.md) |
+| 2016 | CCINP | MP-PC-PSI-TPC-TSI | Français-philosophie | [md](2016/ccinp/ccinp_mp-pc-psi-tpc-tsi_francais-philosophie_2016/brut.md) | [md](2016/ccinp/ccinp_mp-pc-psi-tpc-tsi_francais-philosophie_2016/guide.md) |
+| 2018 | CCINP | MP-PC-PSI-TPC-TSI | Français-philosophie | [md](2018/ccinp/ccinp_mp-pc-psi-tpc-tsi_francais-philosophie_2018/brut.md) | [md](2018/ccinp/ccinp_mp-pc-psi-tpc-tsi_francais-philosophie_2018/guide.md) |
+| 2019 | CCINP | MP-PC-PSI-TPC-TSI | Français-philosophie | [md](2019/ccinp/ccinp_mp-pc-psi-tpc-tsi_francais-philosophie_2019/brut.md) | [md](2019/ccinp/ccinp_mp-pc-psi-tpc-tsi_francais-philosophie_2019/guide.md) |
+| 2020 | CCINP | MP-PC-PSI-TPC-TSI | Français-philosophie | [md](2020/ccinp/ccinp_mp-pc-psi-tpc-tsi_francais-philosophie_2020/brut.md) | [md](2020/ccinp/ccinp_mp-pc-psi-tpc-tsi_francais-philosophie_2020/guide.md) |
 | 2021 | CCINP | MP-PC-PSI-TPC-TSI | Français-philosophie | [md](2021/ccinp/ccinp_mp-pc-psi-tpc-tsi_francais-philosophie_2021/brut.md) | [md](2021/ccinp/ccinp_mp-pc-psi-tpc-tsi_francais-philosophie_2021/guide.md) |
+| 2016 | CCINP | MP | Informatique | [md](2016/ccinp/ccinp_mp_informatique_2016/brut.md) | [md](2016/ccinp/ccinp_mp_informatique_2016/guide.md) |
+| 2017 | CCINP | MP | Informatique | [md](2017/ccinp/ccinp_mp_informatique_2017/brut.md) | [md](2017/ccinp/ccinp_mp_informatique_2017/guide.md) |
+| 2018 | CCINP | MP | Informatique | [md](2018/ccinp/ccinp_mp_informatique_2018/brut.md) | [md](2018/ccinp/ccinp_mp_informatique_2018/guide.md) |
+| 2019 | CCINP | MP | Informatique | [md](2019/ccinp/ccinp_mp_informatique_2019/brut.md) | [md](2019/ccinp/ccinp_mp_informatique_2019/guide.md) |
 | 2021 | CCINP | MP | Informatique | [md](2021/ccinp/ccinp_mp_informatique_2021/brut.md) | [md](2021/ccinp/ccinp_mp_informatique_2021/guide.md) |
+| 2022 | CCINP | MP | Informatique | [md](2022/ccinp/ccinp_mp_informatique_2022/brut.md) | [md](2022/ccinp/ccinp_mp_informatique_2022/guide.md) |
+| 2023 | CCINP | MP | Informatique | [md](2023/ccinp/ccinp_mp_informatique_2023/brut.md) | [md](2023/ccinp/ccinp_mp_informatique_2023/guide.md) |
 | 2024 | CCINP | MP | Informatique | [md](2024/ccinp/ccinp_mp_informatique_2024/brut.md) | [md](2024/ccinp/ccinp_mp_informatique_2024/guide.md) |
 | 2025 | CCINP | MP | Informatique | [md](2025/ccinp/ccinp_mp_informatique_2025/brut.md) | [md](2025/ccinp/ccinp_mp_informatique_2025/guide.md) |
 | 2026 | CCINP | MP | Informatique | [md](2026/ccinp/ccinp_mp_informatique_2026/brut.md) | [md](2026/ccinp/ccinp_mp_informatique_2026/guide.md) |
+| 2015 | CCINP | MP | Maths 1 | [md](2015/ccinp/ccinp_mp_maths-1_2015/brut.md) | [md](2015/ccinp/ccinp_mp_maths-1_2015/guide.md) |
 | 2016 | CCINP | MP | Maths 1 | [md](2016/ccinp/ccinp_mp_maths-1_2016/brut.md) | [md](2016/ccinp/ccinp_mp_maths-1_2016/guide.md) |
 | 2017 | CCINP | MP | Maths 1 | [md](2017/ccinp/ccinp_mp_maths-1_2017/brut.md) | [md](2017/ccinp/ccinp_mp_maths-1_2017/guide.md) |
 | 2018 | CCINP | MP | Maths 1 | [md](2018/ccinp/ccinp_mp_maths-1_2018/brut.md) | [md](2018/ccinp/ccinp_mp_maths-1_2018/guide.md) |
 | 2019 | CCINP | MP | Maths 1 | [md](2019/ccinp/ccinp_mp_maths-1_2019/brut.md) | [md](2019/ccinp/ccinp_mp_maths-1_2019/guide.md) |
 | 2021 | CCINP | MP | Maths 1 | [md](2021/ccinp/ccinp_mp_maths-1_2021/brut.md) | [md](2021/ccinp/ccinp_mp_maths-1_2021/guide.md) |
+| 2022 | CCINP | MP | Maths 1 | [md](2022/ccinp/ccinp_mp_maths-1_2022/brut.md) | [md](2022/ccinp/ccinp_mp_maths-1_2022/guide.md) |
 | 2023 | CCINP | MP | Maths 1 | [md](2023/ccinp/ccinp_mp_maths-1_2023/brut.md) | [md](2023/ccinp/ccinp_mp_maths-1_2023/guide.md) |
 | 2024 | CCINP | MP | Maths 1 | [md](2024/ccinp/ccinp_mp_maths-1_2024/brut.md) | [md](2024/ccinp/ccinp_mp_maths-1_2024/guide.md) |
 | 2025 | CCINP | MP | Maths 1 | [md](2025/ccinp/ccinp_mp_maths-1_2025/brut.md) | [md](2025/ccinp/ccinp_mp_maths-1_2025/guide.md) |
 | 2026 | CCINP | MP | Maths 1 | [md](2026/ccinp/ccinp_mp_maths-1_2026/brut.md) | [md](2026/ccinp/ccinp_mp_maths-1_2026/guide.md) |
+| 2015 | CCINP | MP | Maths 2 | [md](2015/ccinp/ccinp_mp_maths-2_2015/brut.md) | [md](2015/ccinp/ccinp_mp_maths-2_2015/guide.md) |
+| 2016 | CCINP | MP | Maths 2 | [md](2016/ccinp/ccinp_mp_maths-2_2016/brut.md) | [md](2016/ccinp/ccinp_mp_maths-2_2016/guide.md) |
+| 2017 | CCINP | MP | Maths 2 | [md](2017/ccinp/ccinp_mp_maths-2_2017/brut.md) | [md](2017/ccinp/ccinp_mp_maths-2_2017/guide.md) |
+| 2018 | CCINP | MP | Maths 2 | [md](2018/ccinp/ccinp_mp_maths-2_2018/brut.md) | [md](2018/ccinp/ccinp_mp_maths-2_2018/guide.md) |
 | 2019 | CCINP | MP | Maths 2 | [md](2019/ccinp/ccinp_mp_maths-2_2019/brut.md) | [md](2019/ccinp/ccinp_mp_maths-2_2019/guide.md) |
 | 2021 | CCINP | MP | Maths 2 | [md](2021/ccinp/ccinp_mp_maths-2_2021/brut.md) | [md](2021/ccinp/ccinp_mp_maths-2_2021/guide.md) |
 | 2022 | CCINP | MP | Maths 2 | [md](2022/ccinp/ccinp_mp_maths-2_2022/brut.md) | [md](2022/ccinp/ccinp_mp_maths-2_2022/guide.md) |
@@ -820,16 +910,40 @@
 | 2024 | CCINP | MP | Maths 2 | [md](2024/ccinp/ccinp_mp_maths-2_2024/brut.md) | [md](2024/ccinp/ccinp_mp_maths-2_2024/guide.md) |
 | 2025 | CCINP | MP | Maths 2 | [md](2025/ccinp/ccinp_mp_maths-2_2025/brut.md) | [md](2025/ccinp/ccinp_mp_maths-2_2025/guide.md) |
 | 2026 | CCINP | MP | Maths 2 | [md](2026/ccinp/ccinp_mp_maths-2_2026/brut.md) | [md](2026/ccinp/ccinp_mp_maths-2_2026/guide.md) |
+| 2015 | CCINP | MP | Physique-chimie | [md](2015/ccinp/ccinp_mp_physique-chimie_2015/brut.md) | [md](2015/ccinp/ccinp_mp_physique-chimie_2015/guide.md) |
+| 2016 | CCINP | MP | Physique-chimie | [md](2016/ccinp/ccinp_mp_physique-chimie_2016/brut.md) | [md](2016/ccinp/ccinp_mp_physique-chimie_2016/guide.md) |
+| 2017 | CCINP | MP | Physique-chimie | [md](2017/ccinp/ccinp_mp_physique-chimie_2017/brut.md) | [md](2017/ccinp/ccinp_mp_physique-chimie_2017/guide.md) |
+| 2018 | CCINP | MP | Physique-chimie | [md](2018/ccinp/ccinp_mp_physique-chimie_2018/brut.md) | [md](2018/ccinp/ccinp_mp_physique-chimie_2018/guide.md) |
+| 2019 | CCINP | MP | Physique-chimie | [md](2019/ccinp/ccinp_mp_physique-chimie_2019/brut.md) | [md](2019/ccinp/ccinp_mp_physique-chimie_2019/guide.md) |
+| 2021 | CCINP | MP | Physique-chimie | [md](2021/ccinp/ccinp_mp_physique-chimie_2021/brut.md) | [md](2021/ccinp/ccinp_mp_physique-chimie_2021/guide.md) |
+| 2022 | CCINP | MP | Physique-chimie | [md](2022/ccinp/ccinp_mp_physique-chimie_2022/brut.md) | [md](2022/ccinp/ccinp_mp_physique-chimie_2022/guide.md) |
+| 2023 | CCINP | MP | Physique-chimie | [md](2023/ccinp/ccinp_mp_physique-chimie_2023/brut.md) | [md](2023/ccinp/ccinp_mp_physique-chimie_2023/guide.md) |
 | 2024 | CCINP | MP | Physique-Chimie | [md](2024/ccinp/ccinp_mp_physique-chimie_2024/brut.md) | [md](2024/ccinp/ccinp_mp_physique-chimie_2024/guide.md) |
 | 2025 | CCINP | MP | Physique-Chimie | [md](2025/ccinp/ccinp_mp_physique-chimie_2025/brut.md) | [md](2025/ccinp/ccinp_mp_physique-chimie_2025/guide.md) |
 | 2026 | CCINP | MP | Physique-chimie | [md](2026/ccinp/ccinp_mp_physique-chimie_2026/brut.md) | [md](2026/ccinp/ccinp_mp_physique-chimie_2026/guide.md) |
+| 2015 | CCINP | MP | Physique | [md](2015/ccinp/ccinp_mp_physique_2015/brut.md) | [md](2015/ccinp/ccinp_mp_physique_2015/guide.md) |
+| 2016 | CCINP | MP | Physique | [md](2016/ccinp/ccinp_mp_physique_2016/brut.md) | [md](2016/ccinp/ccinp_mp_physique_2016/guide.md) |
+| 2017 | CCINP | MP | Physique | [md](2017/ccinp/ccinp_mp_physique_2017/brut.md) | [md](2017/ccinp/ccinp_mp_physique_2017/guide.md) |
+| 2018 | CCINP | MP | Physique | [md](2018/ccinp/ccinp_mp_physique_2018/brut.md) | [md](2018/ccinp/ccinp_mp_physique_2018/guide.md) |
+| 2019 | CCINP | MP | Physique | [md](2019/ccinp/ccinp_mp_physique_2019/brut.md) | [md](2019/ccinp/ccinp_mp_physique_2019/guide.md) |
 | 2021 | CCINP | MP | Physique | [md](2021/ccinp/ccinp_mp_physique_2021/brut.md) | [md](2021/ccinp/ccinp_mp_physique_2021/guide.md) |
+| 2022 | CCINP | MP | Physique | [md](2022/ccinp/ccinp_mp_physique_2022/brut.md) | [md](2022/ccinp/ccinp_mp_physique_2022/guide.md) |
+| 2023 | CCINP | MP | Physique | [md](2023/ccinp/ccinp_mp_physique_2023/brut.md) | [md](2023/ccinp/ccinp_mp_physique_2023/guide.md) |
 | 2024 | CCINP | MP | Physique | [md](2024/ccinp/ccinp_mp_physique_2024/brut.md) | [md](2024/ccinp/ccinp_mp_physique_2024/guide.md) |
 | 2025 | CCINP | MP | Physique | [md](2025/ccinp/ccinp_mp_physique_2025/brut.md) | [md](2025/ccinp/ccinp_mp_physique_2025/guide.md) |
 | 2026 | CCINP | MP | Physique | [md](2026/ccinp/ccinp_mp_physique_2026/brut.md) | [md](2026/ccinp/ccinp_mp_physique_2026/guide.md) |
+| 2015 | CCINP | MP | Sciences industrielles | [md](2015/ccinp/ccinp_mp_sciences-industrielles_2015/brut.md) | [md](2015/ccinp/ccinp_mp_sciences-industrielles_2015/guide.md) |
+| 2016 | CCINP | MP | Sciences industrielles | [md](2016/ccinp/ccinp_mp_sciences-industrielles_2016/brut.md) | [md](2016/ccinp/ccinp_mp_sciences-industrielles_2016/guide.md) |
+| 2017 | CCINP | MP | Sciences industrielles | [md](2017/ccinp/ccinp_mp_sciences-industrielles_2017/brut.md) | [md](2017/ccinp/ccinp_mp_sciences-industrielles_2017/guide.md) |
+| 2018 | CCINP | MP | Sciences industrielles | [md](2018/ccinp/ccinp_mp_sciences-industrielles_2018/brut.md) | [md](2018/ccinp/ccinp_mp_sciences-industrielles_2018/guide.md) |
+| 2019 | CCINP | MP | Sciences industrielles | [md](2019/ccinp/ccinp_mp_sciences-industrielles_2019/brut.md) | [md](2019/ccinp/ccinp_mp_sciences-industrielles_2019/guide.md) |
 | 2021 | CCINP | MP | Sciences industrielles | [md](2021/ccinp/ccinp_mp_sciences-industrielles_2021/brut.md) | [md](2021/ccinp/ccinp_mp_sciences-industrielles_2021/guide.md) |
+| 2022 | CCINP | MP | Sciences industrielles | [md](2022/ccinp/ccinp_mp_sciences-industrielles_2022/brut.md) | [md](2022/ccinp/ccinp_mp_sciences-industrielles_2022/guide.md) |
+| 2023 | CCINP | MP | Sciences industrielles | [md](2023/ccinp/ccinp_mp_sciences-industrielles_2023/brut.md) | [md](2023/ccinp/ccinp_mp_sciences-industrielles_2023/guide.md) |
+| 2024 | CCINP | MP | Sciences industrielles | [md](2024/ccinp/ccinp_mp_sciences-industrielles_2024/brut.md) | [md](2024/ccinp/ccinp_mp_sciences-industrielles_2024/guide.md) |
 | 2025 | CCINP | MP | Sciences industrielles | [md](2025/ccinp/ccinp_mp_sciences-industrielles_2025/brut.md) | [md](2025/ccinp/ccinp_mp_sciences-industrielles_2025/guide.md) |
 | 2026 | CCINP | MP | Sciences industrielles | [md](2026/ccinp/ccinp_mp_sciences-industrielles_2026/brut.md) | [md](2026/ccinp/ccinp_mp_sciences-industrielles_2026/guide.md) |
+| 2023 | CCINP | MPI | Informatique | [md](2023/ccinp/ccinp_mpi_informatique_2023/brut.md) | [md](2023/ccinp/ccinp_mpi_informatique_2023/guide.md) |
 | 2024 | CCINP | MPI | Informatique | [md](2024/ccinp/ccinp_mpi_informatique_2024/brut.md) | [md](2024/ccinp/ccinp_mpi_informatique_2024/guide.md) |
 | 2025 | CCINP | MPI | Informatique | [md](2025/ccinp/ccinp_mpi_informatique_2025/brut.md) | [md](2025/ccinp/ccinp_mpi_informatique_2025/guide.md) |
 | 2026 | CCINP | MPI | Informatique | [md](2026/ccinp/ccinp_mpi_informatique_2026/brut.md) | [md](2026/ccinp/ccinp_mpi_informatique_2026/guide.md) |
@@ -841,15 +955,27 @@
 | 2024 | CCINP | MPI | Maths 2 | [md](2024/ccinp/ccinp_mpi_maths-2_2024/brut.md) | [md](2024/ccinp/ccinp_mpi_maths-2_2024/guide.md) |
 | 2025 | CCINP | MPI | Maths 2 | [md](2025/ccinp/ccinp_mpi_maths-2_2025/brut.md) | [md](2025/ccinp/ccinp_mpi_maths-2_2025/guide.md) |
 | 2026 | CCINP | MPI | Maths 2 | [md](2026/ccinp/ccinp_mpi_maths-2_2026/brut.md) | [md](2026/ccinp/ccinp_mpi_maths-2_2026/guide.md) |
+| 2023 | CCINP | MPI | Physique-chimie | [md](2023/ccinp/ccinp_mpi_physique-chimie_2023/brut.md) | [md](2023/ccinp/ccinp_mpi_physique-chimie_2023/guide.md) |
 | 2024 | CCINP | MPI | Physique-chimie | [md](2024/ccinp/ccinp_mpi_physique-chimie_2024/brut.md) | [md](2024/ccinp/ccinp_mpi_physique-chimie_2024/guide.md) |
 | 2025 | CCINP | MPI | Physique-Chimie | [md](2025/ccinp/ccinp_mpi_physique-chimie_2025/brut.md) | [md](2025/ccinp/ccinp_mpi_physique-chimie_2025/guide.md) |
 | 2026 | CCINP | MPI | Physique-chimie | [md](2026/ccinp/ccinp_mpi_physique-chimie_2026/brut.md) | [md](2026/ccinp/ccinp_mpi_physique-chimie_2026/guide.md) |
+| 2015 | CCINP | PC | Chimie | [md](2015/ccinp/ccinp_pc_chimie_2015/brut.md) | [md](2015/ccinp/ccinp_pc_chimie_2015/guide.md) |
+| 2016 | CCINP | PC | Chimie | [md](2016/ccinp/ccinp_pc_chimie_2016/brut.md) | [md](2016/ccinp/ccinp_pc_chimie_2016/guide.md) |
+| 2017 | CCINP | PC | Chimie | [md](2017/ccinp/ccinp_pc_chimie_2017/brut.md) | [md](2017/ccinp/ccinp_pc_chimie_2017/guide.md) |
+| 2018 | CCINP | PC | Chimie | [md](2018/ccinp/ccinp_pc_chimie_2018/brut.md) | [md](2018/ccinp/ccinp_pc_chimie_2018/guide.md) |
+| 2019 | CCINP | PC | Chimie | [md](2019/ccinp/ccinp_pc_chimie_2019/brut.md) | [md](2019/ccinp/ccinp_pc_chimie_2019/guide.md) |
 | 2021 | CCINP | PC | Chimie | [md](2021/ccinp/ccinp_pc_chimie_2021/brut.md) | [md](2021/ccinp/ccinp_pc_chimie_2021/guide.md) |
+| 2022 | CCINP | PC | Chimie | [md](2022/ccinp/ccinp_pc_chimie_2022/brut.md) | [md](2022/ccinp/ccinp_pc_chimie_2022/guide.md) |
+| 2023 | CCINP | PC | Chimie | [md](2023/ccinp/ccinp_pc_chimie_2023/brut.md) | [md](2023/ccinp/ccinp_pc_chimie_2023/guide.md) |
+| 2024 | CCINP | PC | Chimie | [md](2024/ccinp/ccinp_pc_chimie_2024/brut.md) | [md](2024/ccinp/ccinp_pc_chimie_2024/guide.md) |
 | 2025 | CCINP | PC | Chimie | [md](2025/ccinp/ccinp_pc_chimie_2025/brut.md) | [md](2025/ccinp/ccinp_pc_chimie_2025/guide.md) |
 | 2026 | CCINP | PC | Chimie | [md](2026/ccinp/ccinp_pc_chimie_2026/brut.md) | [md](2026/ccinp/ccinp_pc_chimie_2026/guide.md) |
+| 2023 | CCINP | PC | Informatique | [md](2023/ccinp/ccinp_pc_informatique_2023/brut.md) | [md](2023/ccinp/ccinp_pc_informatique_2023/guide.md) |
 | 2024 | CCINP | PC | Informatique | [md](2024/ccinp/ccinp_pc_informatique_2024/brut.md) | [md](2024/ccinp/ccinp_pc_informatique_2024/guide.md) |
 | 2025 | CCINP | PC | Informatique | [md](2025/ccinp/ccinp_pc_informatique_2025/brut.md) | [md](2025/ccinp/ccinp_pc_informatique_2025/guide.md) |
 | 2026 | CCINP | PC | Informatique | [md](2026/ccinp/ccinp_pc_informatique_2026/brut.md) | [md](2026/ccinp/ccinp_pc_informatique_2026/guide.md) |
+| 2015 | CCINP | PC | Maths | [md](2015/ccinp/ccinp_pc_maths_2015/brut.md) | [md](2015/ccinp/ccinp_pc_maths_2015/guide.md) |
+| 2016 | CCINP | PC | Maths | [md](2016/ccinp/ccinp_pc_maths_2016/brut.md) | [md](2016/ccinp/ccinp_pc_maths_2016/guide.md) |
 | 2017 | CCINP | PC | Maths | [md](2017/ccinp/ccinp_pc_maths_2017/brut.md) | [md](2017/ccinp/ccinp_pc_maths_2017/guide.md) |
 | 2018 | CCINP | PC | Maths | [md](2018/ccinp/ccinp_pc_maths_2018/brut.md) | [md](2018/ccinp/ccinp_pc_maths_2018/guide.md) |
 | 2019 | CCINP | PC | Maths | [md](2019/ccinp/ccinp_pc_maths_2019/brut.md) | [md](2019/ccinp/ccinp_pc_maths_2019/guide.md) |
@@ -860,46 +986,127 @@
 | 2025 | CCINP | PC | Maths | [md](2025/ccinp/ccinp_pc_maths_2025/brut.md) | [md](2025/ccinp/ccinp_pc_maths_2025/guide.md) |
 | 2026 | CCINP | PC | Maths | [md](2026/ccinp/ccinp_pc_maths_2026/brut.md) | [md](2026/ccinp/ccinp_pc_maths_2026/guide.md) |
 | 2015 | CCINP | PC | Modélisation de systèmes physiques ou chimiques | [md](2015/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2015/brut.md) | [md](2015/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2015/guide.md) |
+| 2016 | CCINP | PC | Modélisation de systèmes physiques ou chimiques | [md](2016/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2016/brut.md) | [md](2016/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2016/guide.md) |
+| 2017 | CCINP | PC | Modélisation de systèmes physiques ou chimiques | [md](2017/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2017/brut.md) | [md](2017/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2017/guide.md) |
+| 2018 | CCINP | PC | Modélisation de systèmes physiques ou chimiques | [md](2018/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2018/brut.md) | [md](2018/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2018/guide.md) |
+| 2019 | CCINP | PC | Modélisation de systèmes physiques ou chimiques | [md](2019/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2019/brut.md) | [md](2019/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2019/guide.md) |
 | 2021 | CCINP | PC | Modélisation de systèmes physiques ou chimiques | [md](2021/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2021/brut.md) | [md](2021/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2021/guide.md) |
+| 2022 | CCINP | PC | Modélisation de systèmes physiques ou chimiques | [md](2022/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2022/brut.md) | [md](2022/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2022/guide.md) |
+| 2023 | CCINP | PC | Modélisation de systèmes physiques ou chimiques | [md](2023/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2023/brut.md) | [md](2023/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2023/guide.md) |
+| 2024 | CCINP | PC | Modélisation de systèmes physiques ou chimiques | [md](2024/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2024/brut.md) | [md](2024/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2024/guide.md) |
 | 2025 | CCINP | PC | Modélisation de systèmes physiques ou chimiques | [md](2025/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2025/brut.md) | [md](2025/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2025/guide.md) |
 | 2026 | CCINP | PC | Modélisation de systèmes physiques ou chimiques | [md](2026/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2026/brut.md) | [md](2026/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2026/guide.md) |
+| 2015 | CCINP | PC | Physique | [md](2015/ccinp/ccinp_pc_physique_2015/brut.md) | [md](2015/ccinp/ccinp_pc_physique_2015/guide.md) |
+| 2016 | CCINP | PC | Physique | [md](2016/ccinp/ccinp_pc_physique_2016/brut.md) | [md](2016/ccinp/ccinp_pc_physique_2016/guide.md) |
+| 2017 | CCINP | PC | Physique | [md](2017/ccinp/ccinp_pc_physique_2017/brut.md) | [md](2017/ccinp/ccinp_pc_physique_2017/guide.md) |
+| 2018 | CCINP | PC | Physique | [md](2018/ccinp/ccinp_pc_physique_2018/brut.md) | [md](2018/ccinp/ccinp_pc_physique_2018/guide.md) |
+| 2019 | CCINP | PC | Physique | [md](2019/ccinp/ccinp_pc_physique_2019/brut.md) | [md](2019/ccinp/ccinp_pc_physique_2019/guide.md) |
 | 2021 | CCINP | PC | Physique | [md](2021/ccinp/ccinp_pc_physique_2021/brut.md) | [md](2021/ccinp/ccinp_pc_physique_2021/guide.md) |
+| 2022 | CCINP | PC | Physique | [md](2022/ccinp/ccinp_pc_physique_2022/brut.md) | [md](2022/ccinp/ccinp_pc_physique_2022/guide.md) |
+| 2023 | CCINP | PC | Physique | [md](2023/ccinp/ccinp_pc_physique_2023/brut.md) | [md](2023/ccinp/ccinp_pc_physique_2023/guide.md) |
 | 2024 | CCINP | PC | Physique | [md](2024/ccinp/ccinp_pc_physique_2024/brut.md) | [md](2024/ccinp/ccinp_pc_physique_2024/guide.md) |
 | 2025 | CCINP | PC | Physique | [md](2025/ccinp/ccinp_pc_physique_2025/brut.md) | [md](2025/ccinp/ccinp_pc_physique_2025/guide.md) |
 | 2026 | CCINP | PC | Physique | [md](2026/ccinp/ccinp_pc_physique_2026/brut.md) | [md](2026/ccinp/ccinp_pc_physique_2026/guide.md) |
+| 2015 | CCINP | PSI | Informatique | [md](2015/ccinp/ccinp_psi_informatique_2015/brut.md) | [md](2015/ccinp/ccinp_psi_informatique_2015/guide.md) |
+| 2016 | CCINP | PSI | Informatique | [md](2016/ccinp/ccinp_psi_informatique_2016/brut.md) | [md](2016/ccinp/ccinp_psi_informatique_2016/guide.md) |
+| 2017 | CCINP | PSI | Informatique | [md](2017/ccinp/ccinp_psi_informatique_2017/brut.md) | [md](2017/ccinp/ccinp_psi_informatique_2017/guide.md) |
+| 2019 | CCINP | PSI | Informatique | [md](2019/ccinp/ccinp_psi_informatique_2019/brut.md) | [md](2019/ccinp/ccinp_psi_informatique_2019/guide.md) |
 | 2021 | CCINP | PSI | Informatique | [md](2021/ccinp/ccinp_psi_informatique_2021/brut.md) | [md](2021/ccinp/ccinp_psi_informatique_2021/guide.md) |
+| 2022 | CCINP | PSI | Informatique | [md](2022/ccinp/ccinp_psi_informatique_2022/brut.md) | [md](2022/ccinp/ccinp_psi_informatique_2022/guide.md) |
+| 2023 | CCINP | PSI | Informatique | [md](2023/ccinp/ccinp_psi_informatique_2023/brut.md) | [md](2023/ccinp/ccinp_psi_informatique_2023/guide.md) |
 | 2024 | CCINP | PSI | Informatique | [md](2024/ccinp/ccinp_psi_informatique_2024/brut.md) | [md](2024/ccinp/ccinp_psi_informatique_2024/guide.md) |
 | 2025 | CCINP | PSI | Informatique | [md](2025/ccinp/ccinp_psi_informatique_2025/brut.md) | [md](2025/ccinp/ccinp_psi_informatique_2025/guide.md) |
 | 2026 | CCINP | PSI | Informatique | [md](2026/ccinp/ccinp_psi_informatique_2026/brut.md) | [md](2026/ccinp/ccinp_psi_informatique_2026/guide.md) |
+| 2015 | CCINP | PSI | Maths | [md](2015/ccinp/ccinp_psi_maths_2015/brut.md) | [md](2015/ccinp/ccinp_psi_maths_2015/guide.md) |
+| 2016 | CCINP | PSI | Maths | [md](2016/ccinp/ccinp_psi_maths_2016/brut.md) | [md](2016/ccinp/ccinp_psi_maths_2016/guide.md) |
+| 2017 | CCINP | PSI | Maths | [md](2017/ccinp/ccinp_psi_maths_2017/brut.md) | [md](2017/ccinp/ccinp_psi_maths_2017/guide.md) |
+| 2018 | CCINP | PSI | Maths | [md](2018/ccinp/ccinp_psi_maths_2018/brut.md) | [md](2018/ccinp/ccinp_psi_maths_2018/guide.md) |
+| 2019 | CCINP | PSI | Maths | [md](2019/ccinp/ccinp_psi_maths_2019/brut.md) | [md](2019/ccinp/ccinp_psi_maths_2019/guide.md) |
 | 2021 | CCINP | PSI | Maths | [md](2021/ccinp/ccinp_psi_maths_2021/brut.md) | [md](2021/ccinp/ccinp_psi_maths_2021/guide.md) |
+| 2022 | CCINP | PSI | Maths | [md](2022/ccinp/ccinp_psi_maths_2022/brut.md) | [md](2022/ccinp/ccinp_psi_maths_2022/guide.md) |
+| 2023 | CCINP | PSI | Maths | [md](2023/ccinp/ccinp_psi_maths_2023/brut.md) | [md](2023/ccinp/ccinp_psi_maths_2023/guide.md) |
 | 2024 | CCINP | PSI | Maths | [md](2024/ccinp/ccinp_psi_maths_2024/brut.md) | [md](2024/ccinp/ccinp_psi_maths_2024/guide.md) |
 | 2025 | CCINP | PSI | Maths | [md](2025/ccinp/ccinp_psi_maths_2025/brut.md) | [md](2025/ccinp/ccinp_psi_maths_2025/guide.md) |
 | 2026 | CCINP | PSI | Maths | [md](2026/ccinp/ccinp_psi_maths_2026/brut.md) | [md](2026/ccinp/ccinp_psi_maths_2026/guide.md) |
+| 2015 | CCINP | PSI | Modélisation et ingénierie numérique | [md](2015/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2015/brut.md) | [md](2015/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2015/guide.md) |
+| 2016 | CCINP | PSI | Modélisation et ingénierie numérique | [md](2016/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2016/brut.md) | [md](2016/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2016/guide.md) |
+| 2017 | CCINP | PSI | Modélisation et ingénierie numérique | [md](2017/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2017/brut.md) | [md](2017/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2017/guide.md) |
 | 2021 | CCINP | PSI | Modélisation et ingénierie numérique | [md](2021/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2021/brut.md) | [md](2021/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2021/guide.md) |
+| 2022 | CCINP | PSI | Modélisation et ingénierie numérique | [md](2022/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2022/brut.md) | [md](2022/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2022/guide.md) |
+| 2023 | CCINP | PSI | Modélisation et ingénierie numérique | [md](2023/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2023/brut.md) | [md](2023/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2023/guide.md) |
+| 2024 | CCINP | PSI | Modélisation et ingénierie numérique | [md](2024/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2024/brut.md) | [md](2024/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2024/guide.md) |
 | 2025 | CCINP | PSI | Modélisation et ingénierie numérique | [md](2025/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2025/brut.md) | [md](2025/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2025/guide.md) |
 | 2026 | CCINP | PSI | Modélisation et ingénierie numérique | [md](2026/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2026/brut.md) | [md](2026/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2026/guide.md) |
+| 2015 | CCINP | PSI | Physique-chimie | [md](2015/ccinp/ccinp_psi_physique-chimie_2015/brut.md) | [md](2015/ccinp/ccinp_psi_physique-chimie_2015/guide.md) |
+| 2016 | CCINP | PSI | Physique-chimie | [md](2016/ccinp/ccinp_psi_physique-chimie_2016/brut.md) | [md](2016/ccinp/ccinp_psi_physique-chimie_2016/guide.md) |
+| 2017 | CCINP | PSI | Physique-chimie | [md](2017/ccinp/ccinp_psi_physique-chimie_2017/brut.md) | [md](2017/ccinp/ccinp_psi_physique-chimie_2017/guide.md) |
+| 2018 | CCINP | PSI | Physique-chimie | [md](2018/ccinp/ccinp_psi_physique-chimie_2018/brut.md) | [md](2018/ccinp/ccinp_psi_physique-chimie_2018/guide.md) |
+| 2019 | CCINP | PSI | Physique-chimie | [md](2019/ccinp/ccinp_psi_physique-chimie_2019/brut.md) | [md](2019/ccinp/ccinp_psi_physique-chimie_2019/guide.md) |
 | 2021 | CCINP | PSI | Physique-chimie | [md](2021/ccinp/ccinp_psi_physique-chimie_2021/brut.md) | [md](2021/ccinp/ccinp_psi_physique-chimie_2021/guide.md) |
+| 2022 | CCINP | PSI | Physique-chimie | [md](2022/ccinp/ccinp_psi_physique-chimie_2022/brut.md) | [md](2022/ccinp/ccinp_psi_physique-chimie_2022/guide.md) |
+| 2023 | CCINP | PSI | Physique-chimie | [md](2023/ccinp/ccinp_psi_physique-chimie_2023/brut.md) | [md](2023/ccinp/ccinp_psi_physique-chimie_2023/guide.md) |
 | 2024 | CCINP | PSI | Physique-chimie | [md](2024/ccinp/ccinp_psi_physique-chimie_2024/brut.md) | [md](2024/ccinp/ccinp_psi_physique-chimie_2024/guide.md) |
 | 2025 | CCINP | PSI | Physique-chimie | [md](2025/ccinp/ccinp_psi_physique-chimie_2025/brut.md) | [md](2025/ccinp/ccinp_psi_physique-chimie_2025/guide.md) |
 | 2026 | CCINP | PSI | Physique-chimie | [md](2026/ccinp/ccinp_psi_physique-chimie_2026/brut.md) | [md](2026/ccinp/ccinp_psi_physique-chimie_2026/guide.md) |
+| 2015 | CCINP | PSI | Sciences industrielles | [md](2015/ccinp/ccinp_psi_sciences-industrielles_2015/brut.md) | [md](2015/ccinp/ccinp_psi_sciences-industrielles_2015/guide.md) |
+| 2016 | CCINP | PSI | Sciences industrielles | [md](2016/ccinp/ccinp_psi_sciences-industrielles_2016/brut.md) | [md](2016/ccinp/ccinp_psi_sciences-industrielles_2016/guide.md) |
+| 2017 | CCINP | PSI | Sciences industrielles | [md](2017/ccinp/ccinp_psi_sciences-industrielles_2017/brut.md) | [md](2017/ccinp/ccinp_psi_sciences-industrielles_2017/guide.md) |
+| 2019 | CCINP | PSI | Sciences industrielles | [md](2019/ccinp/ccinp_psi_sciences-industrielles_2019/brut.md) | [md](2019/ccinp/ccinp_psi_sciences-industrielles_2019/guide.md) |
 | 2021 | CCINP | PSI | Sciences industrielles | [md](2021/ccinp/ccinp_psi_sciences-industrielles_2021/brut.md) | [md](2021/ccinp/ccinp_psi_sciences-industrielles_2021/guide.md) |
+| 2022 | CCINP | PSI | Sciences industrielles | [md](2022/ccinp/ccinp_psi_sciences-industrielles_2022/brut.md) | [md](2022/ccinp/ccinp_psi_sciences-industrielles_2022/guide.md) |
+| 2023 | CCINP | PSI | Sciences industrielles | [md](2023/ccinp/ccinp_psi_sciences-industrielles_2023/brut.md) | [md](2023/ccinp/ccinp_psi_sciences-industrielles_2023/guide.md) |
 | 2024 | CCINP | PSI | Sciences industrielles | [md](2024/ccinp/ccinp_psi_sciences-industrielles_2024/brut.md) | [md](2024/ccinp/ccinp_psi_sciences-industrielles_2024/guide.md) |
 | 2025 | CCINP | PSI | Sciences industrielles | [md](2025/ccinp/ccinp_psi_sciences-industrielles_2025/brut.md) | [md](2025/ccinp/ccinp_psi_sciences-industrielles_2025/guide.md) |
 | 2026 | CCINP | PSI | Sciences industrielles | [md](2026/ccinp/ccinp_psi_sciences-industrielles_2026/brut.md) | [md](2026/ccinp/ccinp_psi_sciences-industrielles_2026/guide.md) |
+| 2015 | CCINP | TPC | Chimie | [md](2015/ccinp/ccinp_tpc_chimie_2015/brut.md) | [md](2015/ccinp/ccinp_tpc_chimie_2015/guide.md) |
+| 2016 | CCINP | TPC | Chimie | [md](2016/ccinp/ccinp_tpc_chimie_2016/brut.md) | [md](2016/ccinp/ccinp_tpc_chimie_2016/guide.md) |
+| 2017 | CCINP | TPC | Chimie | [md](2017/ccinp/ccinp_tpc_chimie_2017/brut.md) | [md](2017/ccinp/ccinp_tpc_chimie_2017/guide.md) |
+| 2019 | CCINP | TPC | Chimie | [md](2019/ccinp/ccinp_tpc_chimie_2019/brut.md) | [md](2019/ccinp/ccinp_tpc_chimie_2019/guide.md) |
+| 2020 | CCINP | TPC | Chimie | [md](2020/ccinp/ccinp_tpc_chimie_2020/brut.md) | [md](2020/ccinp/ccinp_tpc_chimie_2020/guide.md) |
 | 2021 | CCINP | TPC | Chimie | [md](2021/ccinp/ccinp_tpc_chimie_2021/brut.md) | [md](2021/ccinp/ccinp_tpc_chimie_2021/guide.md) |
+| 2022 | CCINP | TPC | Chimie | [md](2022/ccinp/ccinp_tpc_chimie_2022/brut.md) | [md](2022/ccinp/ccinp_tpc_chimie_2022/guide.md) |
+| 2023 | CCINP | TPC | Chimie | [md](2023/ccinp/ccinp_tpc_chimie_2023/brut.md) | [md](2023/ccinp/ccinp_tpc_chimie_2023/guide.md) |
+| 2024 | CCINP | TPC | Chimie | [md](2024/ccinp/ccinp_tpc_chimie_2024/brut.md) | [md](2024/ccinp/ccinp_tpc_chimie_2024/guide.md) |
 | 2025 | CCINP | TPC | Chimie | [md](2025/ccinp/ccinp_tpc_chimie_2025/brut.md) | [md](2025/ccinp/ccinp_tpc_chimie_2025/guide.md) |
 | 2026 | CCINP | TPC | Chimie | [md](2026/ccinp/ccinp_tpc_chimie_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_chimie_2026/guide.md) |
+| 2023 | CCINP | TPC | Informatique | [md](2023/ccinp/ccinp_tpc_informatique_2023/brut.md) | [md](2023/ccinp/ccinp_tpc_informatique_2023/guide.md) |
+| 2024 | CCINP | TPC | Informatique | [md](2024/ccinp/ccinp_tpc_informatique_2024/brut.md) | [md](2024/ccinp/ccinp_tpc_informatique_2024/guide.md) |
 | 2025 | CCINP | TPC | Informatique | [md](2025/ccinp/ccinp_tpc_informatique_2025/brut.md) | [md](2025/ccinp/ccinp_tpc_informatique_2025/guide.md) |
 | 2026 | CCINP | TPC | Informatique | [md](2026/ccinp/ccinp_tpc_informatique_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_informatique_2026/guide.md) |
+| 2015 | CCINP | TPC | Maths | [md](2015/ccinp/ccinp_tpc_maths_2015/brut.md) | [md](2015/ccinp/ccinp_tpc_maths_2015/guide.md) |
+| 2016 | CCINP | TPC | Maths | [md](2016/ccinp/ccinp_tpc_maths_2016/brut.md) | [md](2016/ccinp/ccinp_tpc_maths_2016/guide.md) |
+| 2018 | CCINP | TPC | Maths | [md](2018/ccinp/ccinp_tpc_maths_2018/brut.md) | [md](2018/ccinp/ccinp_tpc_maths_2018/guide.md) |
+| 2019 | CCINP | TPC | Maths | [md](2019/ccinp/ccinp_tpc_maths_2019/brut.md) | [md](2019/ccinp/ccinp_tpc_maths_2019/guide.md) |
+| 2020 | CCINP | TPC | Maths | [md](2020/ccinp/ccinp_tpc_maths_2020/brut.md) | [md](2020/ccinp/ccinp_tpc_maths_2020/guide.md) |
 | 2021 | CCINP | TPC | Maths | [md](2021/ccinp/ccinp_tpc_maths_2021/brut.md) | [md](2021/ccinp/ccinp_tpc_maths_2021/guide.md) |
+| 2022 | CCINP | TPC | Maths | [md](2022/ccinp/ccinp_tpc_maths_2022/brut.md) | [md](2022/ccinp/ccinp_tpc_maths_2022/guide.md) |
+| 2023 | CCINP | TPC | Maths | [md](2023/ccinp/ccinp_tpc_maths_2023/brut.md) | [md](2023/ccinp/ccinp_tpc_maths_2023/guide.md) |
+| 2024 | CCINP | TPC | Maths | [md](2024/ccinp/ccinp_tpc_maths_2024/brut.md) | [md](2024/ccinp/ccinp_tpc_maths_2024/guide.md) |
 | 2025 | CCINP | TPC | Maths | [md](2025/ccinp/ccinp_tpc_maths_2025/brut.md) | [md](2025/ccinp/ccinp_tpc_maths_2025/guide.md) |
 | 2026 | CCINP | TPC | Maths | [md](2026/ccinp/ccinp_tpc_maths_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_maths_2026/guide.md) |
+| 2015 | CCINP | TPC | Modélisation de systèmes physiques ou chimiques | [md](2015/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2015/brut.md) | [md](2015/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2015/guide.md) |
+| 2016 | CCINP | TPC | Modélisation de systèmes physiques ou chimiques | [md](2016/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2016/brut.md) | [md](2016/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2016/guide.md) |
+| 2017 | CCINP | TPC | Modélisation de systèmes physiques ou chimiques | [md](2017/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2017/brut.md) | [md](2017/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2017/guide.md) |
+| 2019 | CCINP | TPC | Modélisation de systèmes physiques ou chimiques | [md](2019/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2019/brut.md) | [md](2019/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2019/guide.md) |
+| 2020 | CCINP | TPC | Modélisation de systèmes physiques ou chimiques | [md](2020/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2020/brut.md) | [md](2020/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2020/guide.md) |
 | 2021 | CCINP | TPC | Modélisation de systèmes physiques ou chimiques | [md](2021/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2021/brut.md) | [md](2021/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2021/guide.md) |
+| 2022 | CCINP | TPC | Modélisation de systèmes physiques ou chimiques | [md](2022/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2022/brut.md) | [md](2022/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2022/guide.md) |
+| 2023 | CCINP | TPC | Modélisation de systèmes physiques ou chimiques | [md](2023/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2023/brut.md) | [md](2023/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2023/guide.md) |
+| 2024 | CCINP | TPC | Modélisation de systèmes physiques ou chimiques | [md](2024/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2024/brut.md) | [md](2024/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2024/guide.md) |
 | 2025 | CCINP | TPC | Modélisation de systèmes physiques ou chimiques | [md](2025/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2025/brut.md) | [md](2025/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2025/guide.md) |
 | 2026 | CCINP | TPC | Modélisation de systèmes physiques ou chimiques | [md](2026/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2026/guide.md) |
+| 2015 | CCINP | TPC | Physique | [md](2015/ccinp/ccinp_tpc_physique_2015/brut.md) | [md](2015/ccinp/ccinp_tpc_physique_2015/guide.md) |
+| 2016 | CCINP | TPC | Physique | [md](2016/ccinp/ccinp_tpc_physique_2016/brut.md) | [md](2016/ccinp/ccinp_tpc_physique_2016/guide.md) |
+| 2017 | CCINP | TPC | Physique | [md](2017/ccinp/ccinp_tpc_physique_2017/brut.md) | [md](2017/ccinp/ccinp_tpc_physique_2017/guide.md) |
+| 2019 | CCINP | TPC | Physique | [md](2019/ccinp/ccinp_tpc_physique_2019/brut.md) | [md](2019/ccinp/ccinp_tpc_physique_2019/guide.md) |
+| 2020 | CCINP | TPC | Physique | [md](2020/ccinp/ccinp_tpc_physique_2020/brut.md) | [md](2020/ccinp/ccinp_tpc_physique_2020/guide.md) |
 | 2021 | CCINP | TPC | Physique | [md](2021/ccinp/ccinp_tpc_physique_2021/brut.md) | [md](2021/ccinp/ccinp_tpc_physique_2021/guide.md) |
+| 2022 | CCINP | TPC | Physique | [md](2022/ccinp/ccinp_tpc_physique_2022/brut.md) | [md](2022/ccinp/ccinp_tpc_physique_2022/guide.md) |
+| 2023 | CCINP | TPC | Physique | [md](2023/ccinp/ccinp_tpc_physique_2023/brut.md) | [md](2023/ccinp/ccinp_tpc_physique_2023/guide.md) |
+| 2024 | CCINP | TPC | Physique | [md](2024/ccinp/ccinp_tpc_physique_2024/brut.md) | [md](2024/ccinp/ccinp_tpc_physique_2024/guide.md) |
 | 2025 | CCINP | TPC | Physique | [md](2025/ccinp/ccinp_tpc_physique_2025/brut.md) | [md](2025/ccinp/ccinp_tpc_physique_2025/guide.md) |
 | 2026 | CCINP | TPC | Physique | [md](2026/ccinp/ccinp_tpc_physique_2026/brut.md) | [md](2026/ccinp/ccinp_tpc_physique_2026/guide.md) |
+| 2015 | CCINP | TSI | Informatique | [md](2015/ccinp/ccinp_tsi_informatique_2015/brut.md) | [md](2015/ccinp/ccinp_tsi_informatique_2015/guide.md) |
 | 2016 | CCINP | TSI | Informatique | [md](2016/ccinp/ccinp_tsi_informatique_2016/brut.md) | [md](2016/ccinp/ccinp_tsi_informatique_2016/guide.md) |
 | 2017 | CCINP | TSI | Informatique | [md](2017/ccinp/ccinp_tsi_informatique_2017/brut.md) | [md](2017/ccinp/ccinp_tsi_informatique_2017/guide.md) |
 | 2018 | CCINP | TSI | Informatique | [md](2018/ccinp/ccinp_tsi_informatique_2018/brut.md) | [md](2018/ccinp/ccinp_tsi_informatique_2018/guide.md) |
@@ -915,6 +1122,7 @@
 | 2018 | CCINP | TSI | Maths | [md](2018/ccinp/ccinp_tsi_maths_2018/brut.md) | [md](2018/ccinp/ccinp_tsi_maths_2018/guide.md) |
 | 2019 | CCINP | TSI | Maths | [md](2019/ccinp/ccinp_tsi_maths_2019/brut.md) | [md](2019/ccinp/ccinp_tsi_maths_2019/guide.md) |
 | 2020 | CCINP | TSI | Maths | [md](2020/ccinp/ccinp_tsi_maths_2020/brut.md) | [md](2020/ccinp/ccinp_tsi_maths_2020/guide.md) |
+| 2021 | CCINP | TSI | Maths | [md](2021/ccinp/ccinp_tsi_maths_2021/brut.md) | [md](2021/ccinp/ccinp_tsi_maths_2021/guide.md) |
 | 2022 | CCINP | TSI | Maths | [md](2022/ccinp/ccinp_tsi_maths_2022/brut.md) | [md](2022/ccinp/ccinp_tsi_maths_2022/guide.md) |
 | 2023 | CCINP | TSI | Maths | [md](2023/ccinp/ccinp_tsi_maths_2023/brut.md) | [md](2023/ccinp/ccinp_tsi_maths_2023/guide.md) |
 | 2024 | CCINP | TSI | Maths | [md](2024/ccinp/ccinp_tsi_maths_2024/brut.md) | [md](2024/ccinp/ccinp_tsi_maths_2024/guide.md) |
@@ -980,19 +1188,23 @@
 | 2025 | Centrale-Supélec | MP-MPI | Maths 2 | [md](2025/centrale-supelec/centrale-supelec_mp-mpi_maths-2_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_mp-mpi_maths-2_2025/guide.md) |
 | 2026 | Centrale-Supélec | MP-MPI | Maths 2 | [md](2026/centrale-supelec/centrale-supelec_mp-mpi_maths-2_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_mp-mpi_maths-2_2026/guide.md) |
 | 2017 | Centrale-Supélec | MP-PC-PSI-TSI | Informatique commune | [md](2017/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2017/brut.md) | [md](2017/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2017/guide.md) |
+| 2018 | Centrale-Supélec | MP-PC-PSI-TSI | Informatique commune | [md](2018/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2018/brut.md) | [md](2018/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2018/guide.md) |
 | 2019 | Centrale-Supélec | MP-PC-PSI-TSI | Informatique commune | [md](2019/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2019/brut.md) | [md](2019/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2019/guide.md) |
 | 2021 | Centrale-Supélec | MP-PC-PSI-TSI | Informatique commune | [md](2021/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2021/brut.md) | [md](2021/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2021/guide.md) |
 | 2022 | Centrale-Supélec | MP-PC-PSI-TSI | Informatique commune | [md](2022/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2022/brut.md) | [md](2022/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2022/guide.md) |
 | 2017 | Centrale-Supélec | MP-PC-PSI | Anglais | [md](2017/centrale-supelec/centrale-supelec_mp-pc-psi_anglais_2017/brut.md) | [md](2017/centrale-supelec/centrale-supelec_mp-pc-psi_anglais_2017/guide.md) |
+| 2018 | Centrale-Supélec | MP-PC-PSI | Anglais | [md](2018/centrale-supelec/centrale-supelec_mp-pc-psi_anglais_2018/brut.md) | [md](2018/centrale-supelec/centrale-supelec_mp-pc-psi_anglais_2018/guide.md) |
 | 2019 | Centrale-Supélec | MP-PC-PSI | Anglais | [md](2019/centrale-supelec/centrale-supelec_mp-pc-psi_anglais_2019/brut.md) | [md](2019/centrale-supelec/centrale-supelec_mp-pc-psi_anglais_2019/guide.md) |
 | 2021 | Centrale-Supélec | MP-PC-PSI | Anglais | [md](2021/centrale-supelec/centrale-supelec_mp-pc-psi_anglais_2021/brut.md) | [md](2021/centrale-supelec/centrale-supelec_mp-pc-psi_anglais_2021/guide.md) |
 | 2022 | Centrale-Supélec | MP-PC-PSI | Anglais | [md](2022/centrale-supelec/centrale-supelec_mp-pc-psi_anglais_2022/brut.md) | [md](2022/centrale-supelec/centrale-supelec_mp-pc-psi_anglais_2022/guide.md) |
 | 2017 | Centrale-Supélec | MP-PC-PSI | Rédaction | [md](2017/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2017/brut.md) | [md](2017/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2017/guide.md) |
+| 2018 | Centrale-Supélec | MP-PC-PSI | Rédaction | [md](2018/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2018/brut.md) | [md](2018/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2018/guide.md) |
 | 2019 | Centrale-Supélec | MP-PC-PSI | Rédaction | [md](2019/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2019/brut.md) | [md](2019/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2019/guide.md) |
 | 2020 | Centrale-Supélec | MP-PC-PSI | Rédaction | [md](2020/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2020/guide.md) |
 | 2021 | Centrale-Supélec | MP-PC-PSI | Rédaction | [md](2021/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2021/brut.md) | [md](2021/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2021/guide.md) |
 | 2022 | Centrale-Supélec | MP-PC-PSI | Rédaction | [md](2022/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2022/brut.md) | [md](2022/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2022/guide.md) |
 | 2017 | Centrale-Supélec | MP | Informatique | [md](2017/centrale-supelec/centrale-supelec_mp_informatique_2017/brut.md) | [md](2017/centrale-supelec/centrale-supelec_mp_informatique_2017/guide.md) |
+| 2018 | Centrale-Supélec | MP | Informatique | [md](2018/centrale-supelec/centrale-supelec_mp_informatique_2018/brut.md) | [md](2018/centrale-supelec/centrale-supelec_mp_informatique_2018/guide.md) |
 | 2019 | Centrale-Supélec | MP | Informatique | [md](2019/centrale-supelec/centrale-supelec_mp_informatique_2019/brut.md) | [md](2019/centrale-supelec/centrale-supelec_mp_informatique_2019/guide.md) |
 | 2020 | Centrale-Supélec | MP | Informatique | [md](2020/centrale-supelec/centrale-supelec_mp_informatique_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_mp_informatique_2020/guide.md) |
 | 2021 | Centrale-Supélec | MP | Informatique | [md](2021/centrale-supelec/centrale-supelec_mp_informatique_2021/brut.md) | [md](2021/centrale-supelec/centrale-supelec_mp_informatique_2021/guide.md) |
@@ -1002,16 +1214,19 @@
 | 2025 | Centrale-Supélec | MP | Informatique | [md](2025/centrale-supelec/centrale-supelec_mp_informatique_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_mp_informatique_2025/guide.md) |
 | 2026 | Centrale-Supélec | MP | Informatique | [md](2026/centrale-supelec/centrale-supelec_mp_informatique_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_mp_informatique_2026/guide.md) |
 | 2017 | Centrale-Supélec | MP | Maths 1 | [md](2017/centrale-supelec/centrale-supelec_mp_maths-1_2017/brut.md) | [md](2017/centrale-supelec/centrale-supelec_mp_maths-1_2017/guide.md) |
+| 2018 | Centrale-Supélec | MP | Maths 1 | [md](2018/centrale-supelec/centrale-supelec_mp_maths-1_2018/brut.md) | [md](2018/centrale-supelec/centrale-supelec_mp_maths-1_2018/guide.md) |
 | 2019 | Centrale-Supélec | MP | Maths 1 | [md](2019/centrale-supelec/centrale-supelec_mp_maths-1_2019/brut.md) | [md](2019/centrale-supelec/centrale-supelec_mp_maths-1_2019/guide.md) |
 | 2020 | Centrale-Supélec | MP | Maths 1 | [md](2020/centrale-supelec/centrale-supelec_mp_maths-1_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_mp_maths-1_2020/guide.md) |
 | 2021 | Centrale-Supélec | MP | Maths 1 | [md](2021/centrale-supelec/centrale-supelec_mp_maths-1_2021/brut.md) | [md](2021/centrale-supelec/centrale-supelec_mp_maths-1_2021/guide.md) |
 | 2022 | Centrale-Supélec | MP | Maths 1 | [md](2022/centrale-supelec/centrale-supelec_mp_maths-1_2022/brut.md) | [md](2022/centrale-supelec/centrale-supelec_mp_maths-1_2022/guide.md) |
 | 2017 | Centrale-Supélec | MP | Maths 2 | [md](2017/centrale-supelec/centrale-supelec_mp_maths-2_2017/brut.md) | [md](2017/centrale-supelec/centrale-supelec_mp_maths-2_2017/guide.md) |
+| 2018 | Centrale-Supélec | MP | Maths 2 | [md](2018/centrale-supelec/centrale-supelec_mp_maths-2_2018/brut.md) | [md](2018/centrale-supelec/centrale-supelec_mp_maths-2_2018/guide.md) |
 | 2019 | Centrale-Supélec | MP | Maths 2 | [md](2019/centrale-supelec/centrale-supelec_mp_maths-2_2019/brut.md) | [md](2019/centrale-supelec/centrale-supelec_mp_maths-2_2019/guide.md) |
 | 2020 | Centrale-Supélec | MP | Maths 2 | [md](2020/centrale-supelec/centrale-supelec_mp_maths-2_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_mp_maths-2_2020/guide.md) |
 | 2021 | Centrale-Supélec | MP | Maths 2 | [md](2021/centrale-supelec/centrale-supelec_mp_maths-2_2021/brut.md) | [md](2021/centrale-supelec/centrale-supelec_mp_maths-2_2021/guide.md) |
 | 2022 | Centrale-Supélec | MP | Maths 2 | [md](2022/centrale-supelec/centrale-supelec_mp_maths-2_2022/brut.md) | [md](2022/centrale-supelec/centrale-supelec_mp_maths-2_2022/guide.md) |
 | 2017 | Centrale-Supélec | MP | Physique-chimie 1 | [md](2017/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2017/brut.md) | [md](2017/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2017/guide.md) |
+| 2018 | Centrale-Supélec | MP | Physique-chimie 1 | [md](2018/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2018/brut.md) | [md](2018/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2018/guide.md) |
 | 2019 | Centrale-Supélec | MP | Physique-chimie 1 | [md](2019/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2019/brut.md) | [md](2019/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2019/guide.md) |
 | 2020 | Centrale-Supélec | MP | Physique-chimie 1 | [md](2020/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2020/guide.md) |
 | 2021 | Centrale-Supélec | MP | Physique-chimie 1 | [md](2021/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2021/brut.md) | [md](2021/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2021/guide.md) |
@@ -1021,6 +1236,7 @@
 | 2025 | Centrale-Supélec | MP | Physique-chimie 1 | [md](2025/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2025/guide.md) |
 | 2026 | Centrale-Supélec | MP | Physique-chimie 1 | [md](2026/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2026/guide.md) |
 | 2017 | Centrale-Supélec | MP | Physique-chimie 2 | [md](2017/centrale-supelec/centrale-supelec_mp_physique-chimie-2_2017/brut.md) | [md](2017/centrale-supelec/centrale-supelec_mp_physique-chimie-2_2017/guide.md) |
+| 2018 | Centrale-Supélec | MP | Physique-chimie 2 | [md](2018/centrale-supelec/centrale-supelec_mp_physique-chimie-2_2018/brut.md) | [md](2018/centrale-supelec/centrale-supelec_mp_physique-chimie-2_2018/guide.md) |
 | 2019 | Centrale-Supélec | MP | Physique-chimie 2 | [md](2019/centrale-supelec/centrale-supelec_mp_physique-chimie-2_2019/brut.md) | [md](2019/centrale-supelec/centrale-supelec_mp_physique-chimie-2_2019/guide.md) |
 | 2021 | Centrale-Supélec | MP | Physique-chimie 2 | [md](2021/centrale-supelec/centrale-supelec_mp_physique-chimie-2_2021/brut.md) | [md](2021/centrale-supelec/centrale-supelec_mp_physique-chimie-2_2021/guide.md) |
 | 2022 | Centrale-Supélec | MP | Physique-chimie 2 | [md](2022/centrale-supelec/centrale-supelec_mp_physique-chimie-2_2022/brut.md) | [md](2022/centrale-supelec/centrale-supelec_mp_physique-chimie-2_2022/guide.md) |
@@ -1142,6 +1358,7 @@
 | 2018 | Centrale-Supélec | TSI | Anglais | [md](2018/centrale-supelec/centrale-supelec_tsi_anglais_2018/brut.md) | [md](2018/centrale-supelec/centrale-supelec_tsi_anglais_2018/guide.md) |
 | 2019 | Centrale-Supélec | TSI | Anglais | [md](2019/centrale-supelec/centrale-supelec_tsi_anglais_2019/brut.md) | [md](2019/centrale-supelec/centrale-supelec_tsi_anglais_2019/guide.md) |
 | 2020 | Centrale-Supélec | TSI | Anglais | [md](2020/centrale-supelec/centrale-supelec_tsi_anglais_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_tsi_anglais_2020/guide.md) |
+| 2021 | Centrale-Supélec | TSI | Anglais | [md](2021/centrale-supelec/centrale-supelec_tsi_anglais_2021/brut.md) | [md](2021/centrale-supelec/centrale-supelec_tsi_anglais_2021/guide.md) |
 | 2022 | Centrale-Supélec | TSI | Anglais | [md](2022/centrale-supelec/centrale-supelec_tsi_anglais_2022/brut.md) | [md](2022/centrale-supelec/centrale-supelec_tsi_anglais_2022/guide.md) |
 | 2023 | Centrale-Supélec | TSI | Anglais | [md](2023/centrale-supelec/centrale-supelec_tsi_anglais_2023/brut.md) | [md](2023/centrale-supelec/centrale-supelec_tsi_anglais_2023/guide.md) |
 | 2024 | Centrale-Supélec | TSI | Anglais | [md](2024/centrale-supelec/centrale-supelec_tsi_anglais_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_tsi_anglais_2024/guide.md) |
@@ -1253,6 +1470,7 @@
 | 2025 | ECRICOME | ECT | Maths technologiques | [md](2025/ecricome/ecricome_ect_maths-technologiques_2025/brut.md) | [md](2025/ecricome/ecricome_ect_maths-technologiques_2025/guide.md) |
 | 2026 | ECRICOME | ECT | Maths technologiques | [md](2026/ecricome/ecricome_ect_maths-technologiques_2026/brut.md) | [md](2026/ecricome/ecricome_ect_maths-technologiques_2026/guide.md) |
 | 1949 | ENA | Archives des concours | Culture générale | [md](1949/ena/ena_archives-des-concours_culture-generale_1949/brut.md) | [md](1949/ena/ena_archives-des-concours_culture-generale_1949/guide.md) |
+| 1954 | ENA | Archives des concours | Culture générale | [md](1954/ena/ena_archives-des-concours_culture-generale_1954/brut.md) | [md](1954/ena/ena_archives-des-concours_culture-generale_1954/guide.md) |
 | 1965 | ENA | Archives des concours | Culture générale | [md](1965/ena/ena_archives-des-concours_culture-generale_1965/brut.md) | [md](1965/ena/ena_archives-des-concours_culture-generale_1965/guide.md) |
 | 1973 | ENA | Archives des concours | Culture générale | [md](1973/ena/ena_archives-des-concours_culture-generale_1973/brut.md) | [md](1973/ena/ena_archives-des-concours_culture-generale_1973/guide.md) |
 | 1979 | ENA | Archives des concours | Culture générale | [md](1979/ena/ena_archives-des-concours_culture-generale_1979/brut.md) | [md](1979/ena/ena_archives-des-concours_culture-generale_1979/guide.md) |
@@ -1988,6 +2206,10 @@
 | 1980 | HEC | Option générale | Mathématiques I | [md](1980/hec/hec_option-generale_mathematiques-i_1980/brut.md) | [md](1980/hec/hec_option-generale_mathematiques-i_1980/guide.md) |
 | 1981 | HEC | Option générale | Mathématiques I | [md](1981/hec/hec_option-generale_mathematiques-i_1981/brut.md) | [md](1981/hec/hec_option-generale_mathematiques-i_1981/guide.md) |
 | 1982 | HEC | Option générale | Mathématiques I | [md](1982/hec/hec_option-generale_mathematiques-i_1982/brut.md) | [md](1982/hec/hec_option-generale_mathematiques-i_1982/guide.md) |
+| 1983 | HEC | Option générale | Mathématiques I | [md](1983/hec/hec_option-generale_mathematiques-i_1983/brut.md) | [md](1983/hec/hec_option-generale_mathematiques-i_1983/guide.md) |
+| 1984 | HEC | Option générale | Mathématiques I | [md](1984/hec/hec_option-generale_mathematiques-i_1984/brut.md) | [md](1984/hec/hec_option-generale_mathematiques-i_1984/guide.md) |
+| 1985 | HEC | Option générale | Mathématiques I | [md](1985/hec/hec_option-generale_mathematiques-i_1985/brut.md) | [md](1985/hec/hec_option-generale_mathematiques-i_1985/guide.md) |
+| 1986 | HEC | Option générale | Mathématiques I | [md](1986/hec/hec_option-generale_mathematiques-i_1986/brut.md) | [md](1986/hec/hec_option-generale_mathematiques-i_1986/guide.md) |
 | 1987 | HEC | Option générale | Mathématiques I | [md](1987/hec/hec_option-generale_mathematiques-i_1987/brut.md) | [md](1987/hec/hec_option-generale_mathematiques-i_1987/guide.md) |
 | 1988 | HEC | Option générale | Mathématiques I | [md](1988/hec/hec_option-generale_mathematiques-i_1988/brut.md) | [md](1988/hec/hec_option-generale_mathematiques-i_1988/guide.md) |
 | 1989 | HEC | Option générale | Mathématiques I | [md](1989/hec/hec_option-generale_mathematiques-i_1989/brut.md) | [md](1989/hec/hec_option-generale_mathematiques-i_1989/guide.md) |
@@ -2004,8 +2226,10 @@
 | 1994 | HEC | Option générale | Mathématiques II | [md](1994/hec/hec_option-generale_mathematiques-ii_1994/brut.md) | [md](1994/hec/hec_option-generale_mathematiques-ii_1994/guide.md) |
 | 1996 | HEC | Option scientifique | Mathématiques II | [md](1996/hec/hec_option-scientifique_mathematiques-ii_1996/brut.md) | [md](1996/hec/hec_option-scientifique_mathematiques-ii_1996/guide.md) |
 | 1998 | HEC | Option scientifique | Mathématiques II | [md](1998/hec/hec_option-scientifique_mathematiques-ii_1998/brut.md) | [md](1998/hec/hec_option-scientifique_mathematiques-ii_1998/guide.md) |
+| 1999 | HEC | Option scientifique | Mathématiques II | [md](1999/hec/hec_option-scientifique_mathematiques-ii_1999/brut.md) | [md](1999/hec/hec_option-scientifique_mathematiques-ii_1999/guide.md) |
 | 2000 | HEC | Option scientifique | Mathématiques II | [md](2000/hec/hec_option-scientifique_mathematiques-ii_2000/brut.md) | [md](2000/hec/hec_option-scientifique_mathematiques-ii_2000/guide.md) |
 | 2002 | HEC | Option scientifique | Mathématiques II | [md](2002/hec/hec_option-scientifique_mathematiques-ii_2002/brut.md) | [md](2002/hec/hec_option-scientifique_mathematiques-ii_2002/guide.md) |
+| 2003 | HEC | Option scientifique | Mathématiques II | [md](2003/hec/hec_option-scientifique_mathematiques-ii_2003/brut.md) | [md](2003/hec/hec_option-scientifique_mathematiques-ii_2003/guide.md) |
 | 1982 | HEC | Toutes options | Mathématiques II | [md](1982/hec/hec_toutes-options_mathematiques-ii_1982/brut.md) | [md](1982/hec/hec_toutes-options_mathematiques-ii_1982/guide.md) |
 | 1983 | HEC | Toutes options | Mathématiques II | [md](1983/hec/hec_toutes-options_mathematiques-ii_1983/brut.md) | [md](1983/hec/hec_toutes-options_mathematiques-ii_1983/guide.md) |
 | 1984 | HEC | Toutes options | Mathématiques II | [md](1984/hec/hec_toutes-options_mathematiques-ii_1984/brut.md) | [md](1984/hec/hec_toutes-options_mathematiques-ii_1984/guide.md) |
@@ -2174,13 +2398,18 @@
 | 2024 | Mines-Ponts | MP-MPI-PC-PSI | Français | [md](2024/mines-ponts/mines-ponts_mp-mpi-pc-psi_francais_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mp-mpi-pc-psi_francais_2024/guide.md) |
 | 2025 | Mines-Ponts | MP-MPI-PC-PSI | Français | [md](2025/mines-ponts/mines-ponts_mp-mpi-pc-psi_francais_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mp-mpi-pc-psi_francais_2025/guide.md) |
 | 2026 | Mines-Ponts | MP-MPI-PC-PSI | Français | [md](2026/mines-ponts/mines-ponts_mp-mpi-pc-psi_francais_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mp-mpi-pc-psi_francais_2026/guide.md) |
+| 2023 | Mines-Ponts | MP-MPI-PC-PSI | Langue vivante | [md](2023/mines-ponts/mines-ponts_mp-mpi-pc-psi_langue-vivante_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_mp-mpi-pc-psi_langue-vivante_2023/guide.md) |
 | 2024 | Mines-Ponts | MP-MPI-PC-PSI | Langue vivante | [md](2024/mines-ponts/mines-ponts_mp-mpi-pc-psi_langue-vivante_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mp-mpi-pc-psi_langue-vivante_2024/guide.md) |
 | 2025 | Mines-Ponts | MP-MPI-PC-PSI | Langue vivante | [md](2025/mines-ponts/mines-ponts_mp-mpi-pc-psi_langue-vivante_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mp-mpi-pc-psi_langue-vivante_2025/guide.md) |
 | 2026 | Mines-Ponts | MP-MPI-PC-PSI | Langue vivante | [md](2026/mines-ponts/mines-ponts_mp-mpi-pc-psi_langue-vivante_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mp-mpi-pc-psi_langue-vivante_2026/guide.md) |
 | 2015 | Mines-Ponts | MP-PC-PSI | Français | [md](2015/mines-ponts/mines-ponts_mp-pc-psi_francais_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_mp-pc-psi_francais_2015/guide.md) |
+| 2016 | Mines-Ponts | MP-PC-PSI | Français | [md](2016/mines-ponts/mines-ponts_mp-pc-psi_francais_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_mp-pc-psi_francais_2016/guide.md) |
+| 2017 | Mines-Ponts | MP-PC-PSI | Français | [md](2017/mines-ponts/mines-ponts_mp-pc-psi_francais_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_mp-pc-psi_francais_2017/guide.md) |
 | 2018 | Mines-Ponts | MP-PC-PSI | Français | [md](2018/mines-ponts/mines-ponts_mp-pc-psi_francais_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_mp-pc-psi_francais_2018/guide.md) |
 | 2019 | Mines-Ponts | MP-PC-PSI | Français | [md](2019/mines-ponts/mines-ponts_mp-pc-psi_francais_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_mp-pc-psi_francais_2019/guide.md) |
+| 2020 | Mines-Ponts | MP-PC-PSI | Français | [md](2020/mines-ponts/mines-ponts_mp-pc-psi_francais_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_mp-pc-psi_francais_2020/guide.md) |
 | 2021 | Mines-Ponts | MP-PC-PSI | Français | [md](2021/mines-ponts/mines-ponts_mp-pc-psi_francais_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_mp-pc-psi_francais_2021/guide.md) |
+| 2022 | Mines-Ponts | MP-PC-PSI | Français | [md](2022/mines-ponts/mines-ponts_mp-pc-psi_francais_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_mp-pc-psi_francais_2022/guide.md) |
 | 2015 | Mines-Ponts | MP-PC-PSI | Informatique commune | [md](2015/mines-ponts/mines-ponts_mp-pc-psi_informatique-commune_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_mp-pc-psi_informatique-commune_2015/guide.md) |
 | 2016 | Mines-Ponts | MP-PC-PSI | Informatique commune | [md](2016/mines-ponts/mines-ponts_mp-pc-psi_informatique-commune_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_mp-pc-psi_informatique-commune_2016/guide.md) |
 | 2017 | Mines-Ponts | MP-PC-PSI | Informatique commune | [md](2017/mines-ponts/mines-ponts_mp-pc-psi_informatique-commune_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_mp-pc-psi_informatique-commune_2017/guide.md) |
@@ -2197,59 +2426,86 @@
 | 2018 | Mines-Ponts | MP-PC-PSI | Langue vivante | [md](2018/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2018/guide.md) |
 | 2019 | Mines-Ponts | MP-PC-PSI | Langue vivante | [md](2019/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2019/guide.md) |
 | 2021 | Mines-Ponts | MP-PC-PSI | Langue vivante | [md](2021/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2021/guide.md) |
+| 2022 | Mines-Ponts | MP-PC-PSI | Langue vivante | [md](2022/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2022/guide.md) |
 | 2015 | Mines-Ponts | MP | Chimie | [md](2015/mines-ponts/mines-ponts_mp_chimie_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_mp_chimie_2015/guide.md) |
 | 2016 | Mines-Ponts | MP | Chimie | [md](2016/mines-ponts/mines-ponts_mp_chimie_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_mp_chimie_2016/guide.md) |
 | 2017 | Mines-Ponts | MP | Chimie | [md](2017/mines-ponts/mines-ponts_mp_chimie_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_mp_chimie_2017/guide.md) |
 | 2018 | Mines-Ponts | MP | Chimie | [md](2018/mines-ponts/mines-ponts_mp_chimie_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_mp_chimie_2018/guide.md) |
 | 2019 | Mines-Ponts | MP | Chimie | [md](2019/mines-ponts/mines-ponts_mp_chimie_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_mp_chimie_2019/guide.md) |
+| 2020 | Mines-Ponts | MP | Chimie | [md](2020/mines-ponts/mines-ponts_mp_chimie_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_mp_chimie_2020/guide.md) |
 | 2021 | Mines-Ponts | MP | Chimie | [md](2021/mines-ponts/mines-ponts_mp_chimie_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_mp_chimie_2021/guide.md) |
 | 2022 | Mines-Ponts | MP | Chimie | [md](2022/mines-ponts/mines-ponts_mp_chimie_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_mp_chimie_2022/guide.md) |
+| 2023 | Mines-Ponts | MP | Chimie | [md](2023/mines-ponts/mines-ponts_mp_chimie_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_mp_chimie_2023/guide.md) |
 | 2024 | Mines-Ponts | MP | Chimie | [md](2024/mines-ponts/mines-ponts_mp_chimie_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mp_chimie_2024/guide.md) |
 | 2025 | Mines-Ponts | MP | Chimie | [md](2025/mines-ponts/mines-ponts_mp_chimie_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mp_chimie_2025/guide.md) |
 | 2026 | Mines-Ponts | MP | Chimie | [md](2026/mines-ponts/mines-ponts_mp_chimie_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mp_chimie_2026/guide.md) |
 | 2015 | Mines-Ponts | MP | Informatique | [md](2015/mines-ponts/mines-ponts_mp_informatique_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_mp_informatique_2015/guide.md) |
+| 2016 | Mines-Ponts | MP | Informatique | [md](2016/mines-ponts/mines-ponts_mp_informatique_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_mp_informatique_2016/guide.md) |
+| 2017 | Mines-Ponts | MP | Informatique | [md](2017/mines-ponts/mines-ponts_mp_informatique_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_mp_informatique_2017/guide.md) |
 | 2018 | Mines-Ponts | MP | Informatique | [md](2018/mines-ponts/mines-ponts_mp_informatique_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_mp_informatique_2018/guide.md) |
 | 2019 | Mines-Ponts | MP | Informatique | [md](2019/mines-ponts/mines-ponts_mp_informatique_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_mp_informatique_2019/guide.md) |
 | 2020 | Mines-Ponts | MP | Informatique | [md](2020/mines-ponts/mines-ponts_mp_informatique_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_mp_informatique_2020/guide.md) |
 | 2021 | Mines-Ponts | MP | Informatique | [md](2021/mines-ponts/mines-ponts_mp_informatique_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_mp_informatique_2021/guide.md) |
+| 2022 | Mines-Ponts | MP | Informatique | [md](2022/mines-ponts/mines-ponts_mp_informatique_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_mp_informatique_2022/guide.md) |
 | 2023 | Mines-Ponts | MP | Informatique | [md](2023/mines-ponts/mines-ponts_mp_informatique_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_mp_informatique_2023/guide.md) |
 | 2024 | Mines-Ponts | MP | Informatique | [md](2024/mines-ponts/mines-ponts_mp_informatique_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mp_informatique_2024/guide.md) |
 | 2025 | Mines-Ponts | MP | Informatique | [md](2025/mines-ponts/mines-ponts_mp_informatique_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mp_informatique_2025/guide.md) |
 | 2026 | Mines-Ponts | MP | Informatique | [md](2026/mines-ponts/mines-ponts_mp_informatique_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mp_informatique_2026/guide.md) |
+| 2015 | Mines-Ponts | MP | Maths 1 | [md](2015/mines-ponts/mines-ponts_mp_maths-1_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_mp_maths-1_2015/guide.md) |
 | 2016 | Mines-Ponts | MP | Maths 1 | [md](2016/mines-ponts/mines-ponts_mp_maths-1_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_mp_maths-1_2016/guide.md) |
 | 2017 | Mines-Ponts | MP | Maths 1 | [md](2017/mines-ponts/mines-ponts_mp_maths-1_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_mp_maths-1_2017/guide.md) |
 | 2018 | Mines-Ponts | MP | Maths 1 | [md](2018/mines-ponts/mines-ponts_mp_maths-1_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_mp_maths-1_2018/guide.md) |
 | 2019 | Mines-Ponts | MP | Maths 1 | [md](2019/mines-ponts/mines-ponts_mp_maths-1_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_mp_maths-1_2019/guide.md) |
+| 2020 | Mines-Ponts | MP | Maths 1 | [md](2020/mines-ponts/mines-ponts_mp_maths-1_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_mp_maths-1_2020/guide.md) |
 | 2021 | Mines-Ponts | MP | Maths 1 | [md](2021/mines-ponts/mines-ponts_mp_maths-1_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_mp_maths-1_2021/guide.md) |
 | 2022 | Mines-Ponts | MP | Maths 1 | [md](2022/mines-ponts/mines-ponts_mp_maths-1_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_mp_maths-1_2022/guide.md) |
+| 2023 | Mines-Ponts | MP | Maths 1 | [md](2023/mines-ponts/mines-ponts_mp_maths-1_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_mp_maths-1_2023/guide.md) |
 | 2024 | Mines-Ponts | MP | Maths 1 | [md](2024/mines-ponts/mines-ponts_mp_maths-1_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mp_maths-1_2024/guide.md) |
 | 2025 | Mines-Ponts | MP | Maths 1 | [md](2025/mines-ponts/mines-ponts_mp_maths-1_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mp_maths-1_2025/guide.md) |
 | 2026 | Mines-Ponts | MP | Maths 1 | [md](2026/mines-ponts/mines-ponts_mp_maths-1_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mp_maths-1_2026/guide.md) |
+| 2015 | Mines-Ponts | MP | Maths 2 | [md](2015/mines-ponts/mines-ponts_mp_maths-2_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_mp_maths-2_2015/guide.md) |
+| 2016 | Mines-Ponts | MP | Maths 2 | [md](2016/mines-ponts/mines-ponts_mp_maths-2_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_mp_maths-2_2016/guide.md) |
+| 2017 | Mines-Ponts | MP | Maths 2 | [md](2017/mines-ponts/mines-ponts_mp_maths-2_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_mp_maths-2_2017/guide.md) |
 | 2018 | Mines-Ponts | MP | Maths 2 | [md](2018/mines-ponts/mines-ponts_mp_maths-2_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_mp_maths-2_2018/guide.md) |
 | 2019 | Mines-Ponts | MP | Maths 2 | [md](2019/mines-ponts/mines-ponts_mp_maths-2_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_mp_maths-2_2019/guide.md) |
 | 2020 | Mines-Ponts | MP | Maths 2 | [md](2020/mines-ponts/mines-ponts_mp_maths-2_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_mp_maths-2_2020/guide.md) |
 | 2021 | Mines-Ponts | MP | Maths 2 | [md](2021/mines-ponts/mines-ponts_mp_maths-2_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_mp_maths-2_2021/guide.md) |
+| 2022 | Mines-Ponts | MP | Maths 2 | [md](2022/mines-ponts/mines-ponts_mp_maths-2_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_mp_maths-2_2022/guide.md) |
 | 2023 | Mines-Ponts | MP | Maths 2 | [md](2023/mines-ponts/mines-ponts_mp_maths-2_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_mp_maths-2_2023/guide.md) |
 | 2024 | Mines-Ponts | MP | Maths 2 | [md](2024/mines-ponts/mines-ponts_mp_maths-2_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mp_maths-2_2024/guide.md) |
 | 2025 | Mines-Ponts | MP | Maths 2 | [md](2025/mines-ponts/mines-ponts_mp_maths-2_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mp_maths-2_2025/guide.md) |
 | 2026 | Mines-Ponts | MP | Maths 2 | [md](2026/mines-ponts/mines-ponts_mp_maths-2_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mp_maths-2_2026/guide.md) |
+| 2015 | Mines-Ponts | MP | Physique 1 | [md](2015/mines-ponts/mines-ponts_mp_physique-1_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_mp_physique-1_2015/guide.md) |
+| 2016 | Mines-Ponts | MP | Physique 1 | [md](2016/mines-ponts/mines-ponts_mp_physique-1_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_mp_physique-1_2016/guide.md) |
 | 2017 | Mines-Ponts | MP | Physique 1 | [md](2017/mines-ponts/mines-ponts_mp_physique-1_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_mp_physique-1_2017/guide.md) |
+| 2018 | Mines-Ponts | MP | Physique 1 | [md](2018/mines-ponts/mines-ponts_mp_physique-1_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_mp_physique-1_2018/guide.md) |
+| 2020 | Mines-Ponts | MP | Physique 1 | [md](2020/mines-ponts/mines-ponts_mp_physique-1_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_mp_physique-1_2020/guide.md) |
 | 2021 | Mines-Ponts | MP | Physique 1 | [md](2021/mines-ponts/mines-ponts_mp_physique-1_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_mp_physique-1_2021/guide.md) |
 | 2022 | Mines-Ponts | MP | Physique 1 | [md](2022/mines-ponts/mines-ponts_mp_physique-1_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_mp_physique-1_2022/guide.md) |
+| 2023 | Mines-Ponts | MP | Physique 1 | [md](2023/mines-ponts/mines-ponts_mp_physique-1_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_mp_physique-1_2023/guide.md) |
 | 2024 | Mines-Ponts | MP | Physique 1 | [md](2024/mines-ponts/mines-ponts_mp_physique-1_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mp_physique-1_2024/guide.md) |
 | 2025 | Mines-Ponts | MP | Physique 1 | [md](2025/mines-ponts/mines-ponts_mp_physique-1_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mp_physique-1_2025/guide.md) |
 | 2026 | Mines-Ponts | MP | Physique 1 | [md](2026/mines-ponts/mines-ponts_mp_physique-1_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mp_physique-1_2026/guide.md) |
+| 2015 | Mines-Ponts | MP | Physique 2 | [md](2015/mines-ponts/mines-ponts_mp_physique-2_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_mp_physique-2_2015/guide.md) |
+| 2016 | Mines-Ponts | MP | Physique 2 | [md](2016/mines-ponts/mines-ponts_mp_physique-2_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_mp_physique-2_2016/guide.md) |
 | 2017 | Mines-Ponts | MP | Physique 2 | [md](2017/mines-ponts/mines-ponts_mp_physique-2_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_mp_physique-2_2017/guide.md) |
+| 2018 | Mines-Ponts | MP | Physique 2 | [md](2018/mines-ponts/mines-ponts_mp_physique-2_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_mp_physique-2_2018/guide.md) |
 | 2019 | Mines-Ponts | MP | Physique 2 | [md](2019/mines-ponts/mines-ponts_mp_physique-2_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_mp_physique-2_2019/guide.md) |
 | 2020 | Mines-Ponts | MP | Physique 2 | [md](2020/mines-ponts/mines-ponts_mp_physique-2_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_mp_physique-2_2020/guide.md) |
 | 2021 | Mines-Ponts | MP | Physique 2 | [md](2021/mines-ponts/mines-ponts_mp_physique-2_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_mp_physique-2_2021/guide.md) |
+| 2022 | Mines-Ponts | MP | Physique 2 | [md](2022/mines-ponts/mines-ponts_mp_physique-2_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_mp_physique-2_2022/guide.md) |
 | 2023 | Mines-Ponts | MP | Physique 2 | [md](2023/mines-ponts/mines-ponts_mp_physique-2_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_mp_physique-2_2023/guide.md) |
 | 2024 | Mines-Ponts | MP | Physique 2 | [md](2024/mines-ponts/mines-ponts_mp_physique-2_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mp_physique-2_2024/guide.md) |
 | 2025 | Mines-Ponts | MP | Physique 2 | [md](2025/mines-ponts/mines-ponts_mp_physique-2_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mp_physique-2_2025/guide.md) |
 | 2026 | Mines-Ponts | MP | Physique 2 | [md](2026/mines-ponts/mines-ponts_mp_physique-2_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mp_physique-2_2026/guide.md) |
+| 2015 | Mines-Ponts | MP | Sciences industrielles | [md](2015/mines-ponts/mines-ponts_mp_sciences-industrielles_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_mp_sciences-industrielles_2015/guide.md) |
+| 2016 | Mines-Ponts | MP | Sciences industrielles | [md](2016/mines-ponts/mines-ponts_mp_sciences-industrielles_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_mp_sciences-industrielles_2016/guide.md) |
 | 2017 | Mines-Ponts | MP | Sciences industrielles | [md](2017/mines-ponts/mines-ponts_mp_sciences-industrielles_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_mp_sciences-industrielles_2017/guide.md) |
+| 2018 | Mines-Ponts | MP | Sciences industrielles | [md](2018/mines-ponts/mines-ponts_mp_sciences-industrielles_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_mp_sciences-industrielles_2018/guide.md) |
+| 2019 | Mines-Ponts | MP | Sciences industrielles | [md](2019/mines-ponts/mines-ponts_mp_sciences-industrielles_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_mp_sciences-industrielles_2019/guide.md) |
 | 2021 | Mines-Ponts | MP | Sciences industrielles | [md](2021/mines-ponts/mines-ponts_mp_sciences-industrielles_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_mp_sciences-industrielles_2021/guide.md) |
 | 2022 | Mines-Ponts | MP | Sciences industrielles | [md](2022/mines-ponts/mines-ponts_mp_sciences-industrielles_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_mp_sciences-industrielles_2022/guide.md) |
+| 2023 | Mines-Ponts | MP | Sciences industrielles | [md](2023/mines-ponts/mines-ponts_mp_sciences-industrielles_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_mp_sciences-industrielles_2023/guide.md) |
 | 2024 | Mines-Ponts | MP | Sciences industrielles | [md](2024/mines-ponts/mines-ponts_mp_sciences-industrielles_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mp_sciences-industrielles_2024/guide.md) |
 | 2025 | Mines-Ponts | MP | Sciences industrielles | [md](2025/mines-ponts/mines-ponts_mp_sciences-industrielles_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mp_sciences-industrielles_2025/guide.md) |
 | 2026 | Mines-Ponts | MP | Sciences industrielles | [md](2026/mines-ponts/mines-ponts_mp_sciences-industrielles_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mp_sciences-industrielles_2026/guide.md) |
@@ -2257,6 +2513,7 @@
 | 2024 | Mines-Ponts | MPI | Informatique 1 | [md](2024/mines-ponts/mines-ponts_mpi_informatique-1_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mpi_informatique-1_2024/guide.md) |
 | 2025 | Mines-Ponts | MPI | Informatique 1 | [md](2025/mines-ponts/mines-ponts_mpi_informatique-1_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mpi_informatique-1_2025/guide.md) |
 | 2026 | Mines-Ponts | MPI | Informatique 1 | [md](2026/mines-ponts/mines-ponts_mpi_informatique-1_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mpi_informatique-1_2026/guide.md) |
+| 2023 | Mines-Ponts | MPI | Informatique 2 | [md](2023/mines-ponts/mines-ponts_mpi_informatique-2_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_mpi_informatique-2_2023/guide.md) |
 | 2024 | Mines-Ponts | MPI | Informatique 2 | [md](2024/mines-ponts/mines-ponts_mpi_informatique-2_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mpi_informatique-2_2024/guide.md) |
 | 2025 | Mines-Ponts | MPI | Informatique 2 | [md](2025/mines-ponts/mines-ponts_mpi_informatique-2_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mpi_informatique-2_2025/guide.md) |
 | 2026 | Mines-Ponts | MPI | Informatique 2 | [md](2026/mines-ponts/mines-ponts_mpi_informatique-2_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mpi_informatique-2_2026/guide.md) |
@@ -2264,6 +2521,7 @@
 | 2024 | Mines-Ponts | MPI | Maths 1 | [md](2024/mines-ponts/mines-ponts_mpi_maths-1_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mpi_maths-1_2024/guide.md) |
 | 2025 | Mines-Ponts | MPI | Maths 1 | [md](2025/mines-ponts/mines-ponts_mpi_maths-1_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mpi_maths-1_2025/guide.md) |
 | 2026 | Mines-Ponts | MPI | Maths 1 | [md](2026/mines-ponts/mines-ponts_mpi_maths-1_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mpi_maths-1_2026/guide.md) |
+| 2023 | Mines-Ponts | MPI | Maths 2 | [md](2023/mines-ponts/mines-ponts_mpi_maths-2_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_mpi_maths-2_2023/guide.md) |
 | 2024 | Mines-Ponts | MPI | Maths 2 | [md](2024/mines-ponts/mines-ponts_mpi_maths-2_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mpi_maths-2_2024/guide.md) |
 | 2025 | Mines-Ponts | MPI | Maths 2 | [md](2025/mines-ponts/mines-ponts_mpi_maths-2_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mpi_maths-2_2025/guide.md) |
 | 2026 | Mines-Ponts | MPI | Maths 2 | [md](2026/mines-ponts/mines-ponts_mpi_maths-2_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mpi_maths-2_2026/guide.md) |
@@ -2271,39 +2529,57 @@
 | 2024 | Mines-Ponts | MPI | Physique 1 | [md](2024/mines-ponts/mines-ponts_mpi_physique-1_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mpi_physique-1_2024/guide.md) |
 | 2025 | Mines-Ponts | MPI | Physique 1 | [md](2025/mines-ponts/mines-ponts_mpi_physique-1_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mpi_physique-1_2025/guide.md) |
 | 2026 | Mines-Ponts | MPI | Physique 1 | [md](2026/mines-ponts/mines-ponts_mpi_physique-1_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mpi_physique-1_2026/guide.md) |
+| 2023 | Mines-Ponts | MPI | Physique 2 | [md](2023/mines-ponts/mines-ponts_mpi_physique-2_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_mpi_physique-2_2023/guide.md) |
 | 2024 | Mines-Ponts | MPI | Physique 2 | [md](2024/mines-ponts/mines-ponts_mpi_physique-2_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mpi_physique-2_2024/guide.md) |
 | 2025 | Mines-Ponts | MPI | Physique 2 | [md](2025/mines-ponts/mines-ponts_mpi_physique-2_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mpi_physique-2_2025/guide.md) |
 | 2026 | Mines-Ponts | MPI | Physique 2 | [md](2026/mines-ponts/mines-ponts_mpi_physique-2_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mpi_physique-2_2026/guide.md) |
+| 2015 | Mines-Ponts | PC | Chimie | [md](2015/mines-ponts/mines-ponts_pc_chimie_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_pc_chimie_2015/guide.md) |
+| 2016 | Mines-Ponts | PC | Chimie | [md](2016/mines-ponts/mines-ponts_pc_chimie_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_pc_chimie_2016/guide.md) |
 | 2017 | Mines-Ponts | PC | Chimie | [md](2017/mines-ponts/mines-ponts_pc_chimie_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_pc_chimie_2017/guide.md) |
+| 2018 | Mines-Ponts | PC | Chimie | [md](2018/mines-ponts/mines-ponts_pc_chimie_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_pc_chimie_2018/guide.md) |
 | 2019 | Mines-Ponts | PC | Chimie | [md](2019/mines-ponts/mines-ponts_pc_chimie_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_pc_chimie_2019/guide.md) |
 | 2020 | Mines-Ponts | PC | Chimie | [md](2020/mines-ponts/mines-ponts_pc_chimie_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_pc_chimie_2020/guide.md) |
 | 2021 | Mines-Ponts | PC | Chimie | [md](2021/mines-ponts/mines-ponts_pc_chimie_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_pc_chimie_2021/guide.md) |
+| 2022 | Mines-Ponts | PC | Chimie | [md](2022/mines-ponts/mines-ponts_pc_chimie_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_pc_chimie_2022/guide.md) |
 | 2023 | Mines-Ponts | PC | Chimie | [md](2023/mines-ponts/mines-ponts_pc_chimie_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_pc_chimie_2023/guide.md) |
 | 2024 | Mines-Ponts | PC | Chimie | [md](2024/mines-ponts/mines-ponts_pc_chimie_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_pc_chimie_2024/guide.md) |
 | 2025 | Mines-Ponts | PC | Chimie | [md](2025/mines-ponts/mines-ponts_pc_chimie_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_pc_chimie_2025/guide.md) |
 | 2026 | Mines-Ponts | PC | Chimie | [md](2026/mines-ponts/mines-ponts_pc_chimie_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_pc_chimie_2026/guide.md) |
+| 2015 | Mines-Ponts | PC | Maths 1 | [md](2015/mines-ponts/mines-ponts_pc_maths-1_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_pc_maths-1_2015/guide.md) |
+| 2016 | Mines-Ponts | PC | Maths 1 | [md](2016/mines-ponts/mines-ponts_pc_maths-1_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_pc_maths-1_2016/guide.md) |
 | 2017 | Mines-Ponts | PC | Maths 1 | [md](2017/mines-ponts/mines-ponts_pc_maths-1_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_pc_maths-1_2017/guide.md) |
+| 2018 | Mines-Ponts | PC | Maths 1 | [md](2018/mines-ponts/mines-ponts_pc_maths-1_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_pc_maths-1_2018/guide.md) |
 | 2020 | Mines-Ponts | PC | Maths 1 | [md](2020/mines-ponts/mines-ponts_pc_maths-1_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_pc_maths-1_2020/guide.md) |
 | 2022 | Mines-Ponts | PC | Maths 1 | [md](2022/mines-ponts/mines-ponts_pc_maths-1_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_pc_maths-1_2022/guide.md) |
+| 2023 | Mines-Ponts | PC | Maths 1 | [md](2023/mines-ponts/mines-ponts_pc_maths-1_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_pc_maths-1_2023/guide.md) |
 | 2024 | Mines-Ponts | PC | Maths 1 | [md](2024/mines-ponts/mines-ponts_pc_maths-1_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_pc_maths-1_2024/guide.md) |
 | 2025 | Mines-Ponts | PC | Maths 1 | [md](2025/mines-ponts/mines-ponts_pc_maths-1_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_pc_maths-1_2025/guide.md) |
 | 2026 | Mines-Ponts | PC | Maths 1 | [md](2026/mines-ponts/mines-ponts_pc_maths-1_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_pc_maths-1_2026/guide.md) |
+| 2015 | Mines-Ponts | PC | Maths 2 | [md](2015/mines-ponts/mines-ponts_pc_maths-2_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_pc_maths-2_2015/guide.md) |
 | 2016 | Mines-Ponts | PC | Maths 2 | [md](2016/mines-ponts/mines-ponts_pc_maths-2_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_pc_maths-2_2016/guide.md) |
 | 2017 | Mines-Ponts | PC | Maths 2 | [md](2017/mines-ponts/mines-ponts_pc_maths-2_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_pc_maths-2_2017/guide.md) |
 | 2018 | Mines-Ponts | PC | Maths 2 | [md](2018/mines-ponts/mines-ponts_pc_maths-2_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_pc_maths-2_2018/guide.md) |
 | 2019 | Mines-Ponts | PC | Maths 2 | [md](2019/mines-ponts/mines-ponts_pc_maths-2_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_pc_maths-2_2019/guide.md) |
 | 2020 | Mines-Ponts | PC | Maths 2 | [md](2020/mines-ponts/mines-ponts_pc_maths-2_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_pc_maths-2_2020/guide.md) |
+| 2021 | Mines-Ponts | PC | Maths 2 | [md](2021/mines-ponts/mines-ponts_pc_maths-2_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_pc_maths-2_2021/guide.md) |
+| 2022 | Mines-Ponts | PC | Maths 2 | [md](2022/mines-ponts/mines-ponts_pc_maths-2_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_pc_maths-2_2022/guide.md) |
 | 2023 | Mines-Ponts | PC | Maths 2 | [md](2023/mines-ponts/mines-ponts_pc_maths-2_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_pc_maths-2_2023/guide.md) |
 | 2024 | Mines-Ponts | PC | Maths 2 | [md](2024/mines-ponts/mines-ponts_pc_maths-2_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_pc_maths-2_2024/guide.md) |
 | 2025 | Mines-Ponts | PC | Maths 2 | [md](2025/mines-ponts/mines-ponts_pc_maths-2_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_pc_maths-2_2025/guide.md) |
 | 2026 | Mines-Ponts | PC | Maths 2 | [md](2026/mines-ponts/mines-ponts_pc_maths-2_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_pc_maths-2_2026/guide.md) |
+| 2015 | Mines-Ponts | PC | Physique 1 | [md](2015/mines-ponts/mines-ponts_pc_physique-1_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_pc_physique-1_2015/guide.md) |
+| 2016 | Mines-Ponts | PC | Physique 1 | [md](2016/mines-ponts/mines-ponts_pc_physique-1_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_pc_physique-1_2016/guide.md) |
 | 2017 | Mines-Ponts | PC | Physique 1 | [md](2017/mines-ponts/mines-ponts_pc_physique-1_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_pc_physique-1_2017/guide.md) |
+| 2018 | Mines-Ponts | PC | Physique 1 | [md](2018/mines-ponts/mines-ponts_pc_physique-1_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_pc_physique-1_2018/guide.md) |
 | 2019 | Mines-Ponts | PC | Physique 1 | [md](2019/mines-ponts/mines-ponts_pc_physique-1_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_pc_physique-1_2019/guide.md) |
 | 2020 | Mines-Ponts | PC | Physique 1 | [md](2020/mines-ponts/mines-ponts_pc_physique-1_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_pc_physique-1_2020/guide.md) |
+| 2021 | Mines-Ponts | PC | Physique 1 | [md](2021/mines-ponts/mines-ponts_pc_physique-1_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_pc_physique-1_2021/guide.md) |
 | 2022 | Mines-Ponts | PC | Physique 1 | [md](2022/mines-ponts/mines-ponts_pc_physique-1_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_pc_physique-1_2022/guide.md) |
+| 2023 | Mines-Ponts | PC | Physique 1 | [md](2023/mines-ponts/mines-ponts_pc_physique-1_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_pc_physique-1_2023/guide.md) |
 | 2024 | Mines-Ponts | PC | Physique 1 | [md](2024/mines-ponts/mines-ponts_pc_physique-1_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_pc_physique-1_2024/guide.md) |
 | 2025 | Mines-Ponts | PC | Physique 1 | [md](2025/mines-ponts/mines-ponts_pc_physique-1_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_pc_physique-1_2025/guide.md) |
 | 2026 | Mines-Ponts | PC | Physique 1 | [md](2026/mines-ponts/mines-ponts_pc_physique-1_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_pc_physique-1_2026/guide.md) |
+| 2015 | Mines-Ponts | PC | Physique 2 | [md](2015/mines-ponts/mines-ponts_pc_physique-2_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_pc_physique-2_2015/guide.md) |
 | 2016 | Mines-Ponts | PC | Physique 2 | [md](2016/mines-ponts/mines-ponts_pc_physique-2_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_pc_physique-2_2016/guide.md) |
 | 2017 | Mines-Ponts | PC | Physique 2 | [md](2017/mines-ponts/mines-ponts_pc_physique-2_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_pc_physique-2_2017/guide.md) |
 | 2018 | Mines-Ponts | PC | Physique 2 | [md](2018/mines-ponts/mines-ponts_pc_physique-2_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_pc_physique-2_2018/guide.md) |
@@ -2315,12 +2591,19 @@
 | 2024 | Mines-Ponts | PC | Physique 2 | [md](2024/mines-ponts/mines-ponts_pc_physique-2_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_pc_physique-2_2024/guide.md) |
 | 2025 | Mines-Ponts | PC | Physique 2 | [md](2025/mines-ponts/mines-ponts_pc_physique-2_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_pc_physique-2_2025/guide.md) |
 | 2026 | Mines-Ponts | PC | Physique 2 | [md](2026/mines-ponts/mines-ponts_pc_physique-2_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_pc_physique-2_2026/guide.md) |
+| 2015 | Mines-Ponts | PSI | Chimie | [md](2015/mines-ponts/mines-ponts_psi_chimie_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_psi_chimie_2015/guide.md) |
+| 2016 | Mines-Ponts | PSI | Chimie | [md](2016/mines-ponts/mines-ponts_psi_chimie_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_psi_chimie_2016/guide.md) |
+| 2017 | Mines-Ponts | PSI | Chimie | [md](2017/mines-ponts/mines-ponts_psi_chimie_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_psi_chimie_2017/guide.md) |
+| 2018 | Mines-Ponts | PSI | Chimie | [md](2018/mines-ponts/mines-ponts_psi_chimie_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_psi_chimie_2018/guide.md) |
 | 2019 | Mines-Ponts | PSI | Chimie | [md](2019/mines-ponts/mines-ponts_psi_chimie_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_psi_chimie_2019/guide.md) |
 | 2020 | Mines-Ponts | PSI | Chimie | [md](2020/mines-ponts/mines-ponts_psi_chimie_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_psi_chimie_2020/guide.md) |
+| 2021 | Mines-Ponts | PSI | Chimie | [md](2021/mines-ponts/mines-ponts_psi_chimie_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_psi_chimie_2021/guide.md) |
 | 2022 | Mines-Ponts | PSI | Chimie | [md](2022/mines-ponts/mines-ponts_psi_chimie_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_psi_chimie_2022/guide.md) |
+| 2023 | Mines-Ponts | PSI | Chimie | [md](2023/mines-ponts/mines-ponts_psi_chimie_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_psi_chimie_2023/guide.md) |
 | 2024 | Mines-Ponts | PSI | Chimie | [md](2024/mines-ponts/mines-ponts_psi_chimie_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_psi_chimie_2024/guide.md) |
 | 2025 | Mines-Ponts | PSI | Chimie | [md](2025/mines-ponts/mines-ponts_psi_chimie_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_psi_chimie_2025/guide.md) |
 | 2026 | Mines-Ponts | PSI | Chimie | [md](2026/mines-ponts/mines-ponts_psi_chimie_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_psi_chimie_2026/guide.md) |
+| 2015 | Mines-Ponts | PSI | Maths 1 | [md](2015/mines-ponts/mines-ponts_psi_maths-1_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_psi_maths-1_2015/guide.md) |
 | 2016 | Mines-Ponts | PSI | Maths 1 | [md](2016/mines-ponts/mines-ponts_psi_maths-1_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_psi_maths-1_2016/guide.md) |
 | 2017 | Mines-Ponts | PSI | Maths 1 | [md](2017/mines-ponts/mines-ponts_psi_maths-1_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_psi_maths-1_2017/guide.md) |
 | 2018 | Mines-Ponts | PSI | Maths 1 | [md](2018/mines-ponts/mines-ponts_psi_maths-1_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_psi_maths-1_2018/guide.md) |
@@ -2332,12 +2615,19 @@
 | 2024 | Mines-Ponts | PSI | Maths 1 | [md](2024/mines-ponts/mines-ponts_psi_maths-1_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_psi_maths-1_2024/guide.md) |
 | 2025 | Mines-Ponts | PSI | Maths 1 | [md](2025/mines-ponts/mines-ponts_psi_maths-1_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_psi_maths-1_2025/guide.md) |
 | 2026 | Mines-Ponts | PSI | Maths 1 | [md](2026/mines-ponts/mines-ponts_psi_maths-1_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_psi_maths-1_2026/guide.md) |
+| 2015 | Mines-Ponts | PSI | Maths 2 | [md](2015/mines-ponts/mines-ponts_psi_maths-2_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_psi_maths-2_2015/guide.md) |
 | 2016 | Mines-Ponts | PSI | Maths 2 | [md](2016/mines-ponts/mines-ponts_psi_maths-2_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_psi_maths-2_2016/guide.md) |
+| 2017 | Mines-Ponts | PSI | Maths 2 | [md](2017/mines-ponts/mines-ponts_psi_maths-2_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_psi_maths-2_2017/guide.md) |
+| 2018 | Mines-Ponts | PSI | Maths 2 | [md](2018/mines-ponts/mines-ponts_psi_maths-2_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_psi_maths-2_2018/guide.md) |
+| 2019 | Mines-Ponts | PSI | Maths 2 | [md](2019/mines-ponts/mines-ponts_psi_maths-2_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_psi_maths-2_2019/guide.md) |
 | 2020 | Mines-Ponts | PSI | Maths 2 | [md](2020/mines-ponts/mines-ponts_psi_maths-2_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_psi_maths-2_2020/guide.md) |
+| 2021 | Mines-Ponts | PSI | Maths 2 | [md](2021/mines-ponts/mines-ponts_psi_maths-2_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_psi_maths-2_2021/guide.md) |
 | 2022 | Mines-Ponts | PSI | Maths 2 | [md](2022/mines-ponts/mines-ponts_psi_maths-2_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_psi_maths-2_2022/guide.md) |
+| 2023 | Mines-Ponts | PSI | Maths 2 | [md](2023/mines-ponts/mines-ponts_psi_maths-2_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_psi_maths-2_2023/guide.md) |
 | 2024 | Mines-Ponts | PSI | Maths 2 | [md](2024/mines-ponts/mines-ponts_psi_maths-2_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_psi_maths-2_2024/guide.md) |
 | 2025 | Mines-Ponts | PSI | Maths 2 | [md](2025/mines-ponts/mines-ponts_psi_maths-2_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_psi_maths-2_2025/guide.md) |
 | 2026 | Mines-Ponts | PSI | Maths 2 | [md](2026/mines-ponts/mines-ponts_psi_maths-2_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_psi_maths-2_2026/guide.md) |
+| 2015 | Mines-Ponts | PSI | Physique 1 | [md](2015/mines-ponts/mines-ponts_psi_physique-1_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_psi_physique-1_2015/guide.md) |
 | 2016 | Mines-Ponts | PSI | Physique 1 | [md](2016/mines-ponts/mines-ponts_psi_physique-1_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_psi_physique-1_2016/guide.md) |
 | 2017 | Mines-Ponts | PSI | Physique 1 | [md](2017/mines-ponts/mines-ponts_psi_physique-1_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_psi_physique-1_2017/guide.md) |
 | 2018 | Mines-Ponts | PSI | Physique 1 | [md](2018/mines-ponts/mines-ponts_psi_physique-1_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_psi_physique-1_2018/guide.md) |
@@ -2349,10 +2639,15 @@
 | 2024 | Mines-Ponts | PSI | Physique 1 | [md](2024/mines-ponts/mines-ponts_psi_physique-1_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_psi_physique-1_2024/guide.md) |
 | 2025 | Mines-Ponts | PSI | Physique 1 | [md](2025/mines-ponts/mines-ponts_psi_physique-1_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_psi_physique-1_2025/guide.md) |
 | 2026 | Mines-Ponts | PSI | Physique 1 | [md](2026/mines-ponts/mines-ponts_psi_physique-1_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_psi_physique-1_2026/guide.md) |
+| 2015 | Mines-Ponts | PSI | Physique 2 | [md](2015/mines-ponts/mines-ponts_psi_physique-2_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_psi_physique-2_2015/guide.md) |
 | 2016 | Mines-Ponts | PSI | Physique 2 | [md](2016/mines-ponts/mines-ponts_psi_physique-2_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_psi_physique-2_2016/guide.md) |
+| 2017 | Mines-Ponts | PSI | Physique 2 | [md](2017/mines-ponts/mines-ponts_psi_physique-2_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_psi_physique-2_2017/guide.md) |
+| 2018 | Mines-Ponts | PSI | Physique 2 | [md](2018/mines-ponts/mines-ponts_psi_physique-2_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_psi_physique-2_2018/guide.md) |
 | 2019 | Mines-Ponts | PSI | Physique 2 | [md](2019/mines-ponts/mines-ponts_psi_physique-2_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_psi_physique-2_2019/guide.md) |
 | 2020 | Mines-Ponts | PSI | Physique 2 | [md](2020/mines-ponts/mines-ponts_psi_physique-2_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_psi_physique-2_2020/guide.md) |
+| 2021 | Mines-Ponts | PSI | Physique 2 | [md](2021/mines-ponts/mines-ponts_psi_physique-2_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_psi_physique-2_2021/guide.md) |
 | 2022 | Mines-Ponts | PSI | Physique 2 | [md](2022/mines-ponts/mines-ponts_psi_physique-2_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_psi_physique-2_2022/guide.md) |
+| 2023 | Mines-Ponts | PSI | Physique 2 | [md](2023/mines-ponts/mines-ponts_psi_physique-2_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_psi_physique-2_2023/guide.md) |
 | 2024 | Mines-Ponts | PSI | Physique 2 | [md](2024/mines-ponts/mines-ponts_psi_physique-2_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_psi_physique-2_2024/guide.md) |
 | 2025 | Mines-Ponts | PSI | Physique 2 | [md](2025/mines-ponts/mines-ponts_psi_physique-2_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_psi_physique-2_2025/guide.md) |
 | 2026 | Mines-Ponts | PSI | Physique 2 | [md](2026/mines-ponts/mines-ponts_psi_physique-2_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_psi_physique-2_2026/guide.md) |
@@ -2364,6 +2659,7 @@
 | 2021 | Mines-Ponts | PSI | Sciences industrielles | [md](2021/mines-ponts/mines-ponts_psi_sciences-industrielles_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_psi_sciences-industrielles_2021/guide.md) |
 | 2022 | Mines-Ponts | PSI | Sciences industrielles | [md](2022/mines-ponts/mines-ponts_psi_sciences-industrielles_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_psi_sciences-industrielles_2022/guide.md) |
 | 2023 | Mines-Ponts | PSI | Sciences industrielles | [md](2023/mines-ponts/mines-ponts_psi_sciences-industrielles_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_psi_sciences-industrielles_2023/guide.md) |
+| 2024 | Mines-Ponts | PSI | Sciences industrielles | [md](2024/mines-ponts/mines-ponts_psi_sciences-industrielles_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_psi_sciences-industrielles_2024/guide.md) |
 | 2025 | Mines-Ponts | PSI | Sciences industrielles | [md](2025/mines-ponts/mines-ponts_psi_sciences-industrielles_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_psi_sciences-industrielles_2025/guide.md) |
 | 2026 | Mines-Ponts | PSI | Sciences industrielles | [md](2026/mines-ponts/mines-ponts_psi_sciences-industrielles_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_psi_sciences-industrielles_2026/guide.md) |
 | 1968 | Olympiades internationales de chimie | Lycée | Chimie théorique | [md](1968/olympiades-internationales-de-chimie/olympiades-internationales-de-chimie_lycee_chimie-theorique_1968/brut.md) | [md](1968/olympiades-internationales-de-chimie/olympiades-internationales-de-chimie_lycee_chimie-theorique_1968/guide.md) |

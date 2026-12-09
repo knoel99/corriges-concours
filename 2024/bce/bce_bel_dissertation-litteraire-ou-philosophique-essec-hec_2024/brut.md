@@ -1,0 +1,41 @@
+# BCE BEL — Dissertation littéraire ou philosophique (ESSEC-HEC) 2024 · Corrigé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · mistral-large-4 High · vitesse non renseignée
+
+## Présentation du sujet
+
+Épreuve écrite de la Banque commune d'épreuves (BCE), filière littéraire (BEL), session 2024 : **dissertation littéraire ou dissertation philosophique**, conception ESSEC BS – HEC Paris (code sujet 261, lundi 22 avril 2024 de 14 h à 18 h). Durée 4 heures ; aucun document, aucune calculatrice ni matériel électronique autorisés. Le candidat traite **l'un des deux sujets au choix** et indique en en-tête de sa copie le numéro du sujet choisi : sujet n° 1 (dissertation littéraire, citation à discuter) ou sujet n° 2 (dissertation philosophique, notion à interroger). La réflexion s'appuie sur les œuvres au programme (programmes ENS ULM A/L et ENS Lyon) et sur d'autres œuvres au choix. Il est tenu compte des qualités de plan et d'exposition ainsi que de la correction de la langue.
+
+Ce corrigé développe le **sujet n° 2 — dissertation philosophique : « La mémoire »**.
+
+**Limite de la source** : l'extraction texte locale du sujet ne contient que l'en-tête administratif (code 261, Imprimerie nationale 24 1168) ; les libellés imprimés sur la page du sujet sont en image et n'ont pas été relus dans cette session. Le libellé retenu pour le sujet n° 2 est signalé dans la revue et doit être contrôlé contre le PDF original avant publication.
+
+**Problématique** : Se souvenir, est-ce retrouver le passé tel qu'il a été, ou le recomposer à chaque fois ? Autrement dit, que signifie « avoir » un passé ?
+
+Lorsqu'une madeleine trempée dans une infusion de tilleul ramène au narrateur de *Du côté de chez Swann* (1913) tout Combray, son enfance et ses proches disparus, la mémoire involontaire semble ressusciter le passé tout entier, tel qu'il a été : c'est du moins ce que raconte Proust dans *À la recherche du temps perdu* (1913-1927). Pourtant, chacun fait aussi l'expérience contraire : des noms s'effacent, des visages s'estompent, des promesses s'oublient. La mémoire se présente ainsi comme une faculté double, à la fois conservation et perte, fidélité et déformation. Faut-il y voir une trahison du passé, ou sa condition même ? Se souvenir, est-ce retrouver le passé tel qu'il a été, ou le recomposer à chaque fois ? Et que signifie, au juste, « avoir » un passé ? Nous verrons d'abord que la mémoire se donne comme une restitution fidèle du passé (I) ; nous montrerons ensuite qu'elle est en réalité une reconstruction sélective, faite d'oubli (II) ; il faudra alors demander quelle valeur accorder à cette mémoire imparfaite, et si elle ne constitue pas avant tout un devoir envers ce qui a eu lieu (III).
+
+* * *
+
+Longtemps, la pensée a conçu la mémoire comme une conservation. Platon en donne le modèle dans le *Ménon* (IVe siècle av. J.-C.) : se souvenir, l'anamnèse, c'est ressaisir une connaissance que l'âme possédait avant de s'incarner ; le passé y est intact, disponible, remémoré. Bergson radicalise cette thèse dans *Matière et mémoire* (1896) : le passé ne périt pas, il survit objectivement dans la matière, et la mémoire proprement dite, distincte de la simple habitude, le fait reparaître tel quel. Proust en offre la figure littéraire achevée : la mémoire involontaire de la madeleine ne livre pas une image de Combray, elle le fait exister à nouveau. Se souvenir semblerait donc consister à posséder le passé lui-même, comme un bien que rien n'altère.
+
+* * *
+
+Pourtant, l'expérience ordinaire dément cette fidélité. Locke fonde au contraire l'identité personnelle sur la mémoire dans l'*Essai philosophique concernant l'entendement* (1690) : je suis le même aujourd'hui qu'hier parce que je me souviens d'hier. Mais cette mémoire est partielle et sélective : oublier, c'est perdre une part de soi, et le moi se reconstruit sans cesse à partir de ce qui reste — chacun a fait l'expérience d'un récit familial qui change à chaque repas de famille. Freud montre dans « Deuil et mélancolie » (1917) que le travail du deuil consiste précisément à défaire les liens avec l'objet perdu : la mémoire y est travaillée, défaite, parfois refoulée. Halbwachs déplace enfin la mémoire hors du seul sujet : dans *Les Cadres sociaux de la mémoire* (1925) puis *La Mémoire collective* (1950), il montre que nous ne nous souvenons jamais seuls, mais à travers les cadres sociaux — famille, école, nation — qui trient et réorganisent nos souvenirs. Nietzsche, dans la *Généalogie de la morale* (1887), en fait la condition de la promesse et donc de la responsabilité : c'est parce que l'homme se souvient qu'il peut s'engager. Mais la même mémoire nourrit aussi le ressentiment, quand elle rumine indéfiniment les torts subis. La mémoire n'est donc pas un dépôt où le passé reposerait intact : elle sélectionne, transforme, oublie.
+
+* * *
+
+Car la mémoire a aussi une dimension éthique et politique. Quand la mémoire vivante s'efface, elle se dépose dans des « lieux » — archives, monuments, commémorations — que Pierre Nora a rassemblés dans *Les Lieux de mémoire* (1984-1992). Le témoignage en est la forme la plus vive : aux procès de Nuremberg (1945-1946) puis au procès d'Adolf Eichmann à Jérusalem (1961), ce sont les survivants qui, en se souvenant, rendent les faits réels au monde, comme le rapporte Hannah Arendt dans *Eichmann à Jérusalem. Rapport sur la banalité du mal* (1963). La mémoire devient alors obligation : en France, la loi n° 2001-434 du 21 mai 2001 reconnaît la traite négrière et l'esclavage comme des crimes contre l'humanité et institue une mémoire officielle de ces crimes. Ricoeur en mesure les dérives dans *La Mémoire, l'Histoire, l'Oubli* (2000) : l'oubli peut être complice, mais l'excès de mémoire est lui aussi une maladie, quand le passé est exhumé sans fin pour être brandi. Entre les deux, la « juste mémoire » consiste à rendre au passé sa juste place, sans l'enterrer ni en vivre. Se souvenir, au fond, ce n'est ni posséder le passé ni l'inventer : c'est en répondre.
+
+* * *
+
+Se souvenir n'est donc ni retrouver le passé à l'identique ni le recomposer librement : c'est d'abord le restituer (I), tout en sachant que toute restitution passe par une reconstruction, faite d'oubli et de sélection (II) ; et c'est pourquoi la mémoire vaut moins comme possession que comme responsabilité — un devoir envers ce qui a eu lieu (III). « Avoir » un passé, ce n'est pas le contenir dans un coffre : c'est en répondre. À l'heure où les images et les voix se fabriquent artificiellement et où les archives numériques s'accumulent sans tri, la question se repose avec une acuité nouvelle : ce que nous appelons mémoire pourrait n'être bientôt plus qu'un stockage de données, et c'est précisément parce qu'elle est faillible, sélective et engagée que la mémoire humaine reste irremplaçable.
+
+## Bilan
+
+- **Sujet traité** : sujet n° 2 (dissertation philosophique), notion « La mémoire ». L'épreuve proposait aussi un sujet n° 1 (dissertation littéraire, citation à discuter), non développé dans ce corrigé.
+- **Méthode suivie** : définition de la notion, problématisation (fidélité contre reconstruction), plan dialectique en trois parties, références exactes (auteur, titre, date) et exemples datés exploités, introduction et conclusion construites, aucune numérotation apparente du plan dans le corps de la copie.
+- **Références mobilisées** : Platon (*Ménon*, IVe siècle av. J.-C.), Locke (*Essai philosophique concernant l'entendement*, 1690), Bergson (*Matière et mémoire*, 1896), Proust (*À la recherche du temps perdu*, 1913-1927), Freud (« Deuil et mélancolie », 1917), Halbwachs (*Les Cadres sociaux de la mémoire*, 1925 ; *La Mémoire collective*, 1950), Nietzsche (*Généalogie de la morale*, 1887), Nora (dir., *Les Lieux de mémoire*, 1984-1992), Arendt (*Eichmann à Jérusalem*, 1963), Ricoeur (*La Mémoire, l'Histoire, l'Oubli*, 2000).
+- **Exemples datés** : l'épisode de la madeleine à Combray (1913), les procès de Nuremberg (1945-1946) et d'Eichmann (1961), la loi n° 2001-434 du 21 mai 2001.
+- **Limite** : les libellés exacts des deux sujets de la session 2024 n'ont pas été relisibles dans l'extraction texte locale (en-tête seul) ; le libellé du sujet n° 2 retenu ici doit être vérifié contre le PDF original — voir la revue.

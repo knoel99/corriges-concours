@@ -1,0 +1,339 @@
+# BCE ECG — Maths appliquées (ESSEC-HEC) 2024 · Corrigé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · mistral-large-4 High · vitesse non renseignée
+
+## Présentation du sujet
+
+Épreuve de Maths appliquées de la BCE, filière ECG (voie ESSEC-HEC), session 2024 (code sujet 288, 7 pages, 20 questions). Dans tout le sujet, $(\Omega,\mathcal A,P)$ est un espace probabilisé fixé, $n\geq 3$ est un entier et $p\in\,]0,1[$.
+
+Le sujet s'appuie sur le **graphe aléatoire de Erdős–Rényi** $G(n,p)$ : les sommets sont $\llbracket 0,n-1\rrbracket$ et, pour chaque paire $\{u,v\}$ avec $u<v$, l'arête est présente si et seulement si $T_{u,v}=1$, les $T_{u,v}$ étant des variables de Bernoulli$(p)$ indépendantes.
+
+Le sujet comporte **quatre parties et 20 questions** :
+
+- **Partie I — Nombre aléatoire de triangles (Q1 à Q5)** : si $Z_n$ est le nombre de triangles de $G(n,p)$, on établit $E(Z_n)=\binom{n}{3}p^3$ puis la variance exacte de $Z_n$, en ne retenant dans la somme des covariances que les paires de triangles partageant exactement une arête ;
+- **Partie 2 — Étude informatique (Q6 à Q8)** : fonctions Python sur les listes d'adjacence (suppression du dernier sommet, comptage des triangles) et simulation de Monte-Carlo de $P(Z_n=0)$ pour $p=1/n$ ;
+- **Partie 3 — Inégalité de Harris (Q9 à Q10)** : preuve, par récurrence sur la dimension, que $E(Y_kZ_k)\geq E(Y_k)E(Z_k)$ pour deux fonctions $k$-croissantes de variables indépendantes ;
+- **Partie 4 — Inégalité de Janson et application (Q11 à Q20)** : encadrement de $P(Z_n=0)$, limite $e^{-c^3/6}$ lorsque $p=c/n$, cohérence avec la simulation de la Q8, et démonstration de la corrélation conditionnelle admise en Q16 (Q20).
+
+**Limite de la source** : le sujet a été extrait en texte brut ; par endroits, les coefficients binomiaux et certains exposants ont été aplatis (par exemple « n3 » pour $\binom{n}{3}$, « c » perdu en Q16–Q20). Les formules retenues sont celles déductibles du texte et des résultats annoncés (Q17b, Q17c, Q18) ; la seule figure (exemple $n=5$) est purement illustrative, la valeur $Z_5=3$ étant donnée dans le texte.
+
+## Partie I — Nombre aléatoire de triangles
+
+### Q1
+#### Solution
+$\mathcal T$ est l'ensemble des parties à trois éléments de $\llbracket 0,n-1\rrbracket$, qui en compte $n$, donc :
+
+$$\boxed{r=\binom{n}{3}}$$
+
+c'est-à-dire $r=\frac{n(n-1)(n-2)}{6}$.
+
+### Q2
+#### Solution
+a) Soit $t_k=\{u,v,w\}$ avec $u<v<w$. D'après la définition des arêtes de $G$ (avec la convention $T_{v,u}=T_{u,v}$), $t_k$ est un triangle si et seulement si $T_{u,v}=T_{v,w}=T_{u,w}=1$. Les variables étant à valeurs dans $\{0,1\}$ :
+
+$$Y_k=T_{u,v}\,T_{v,w}\,T_{u,w}$$
+
+b) Les trois variables $T_{u,v},T_{v,w},T_{u,w}$ sont indépendantes et suivent la loi de Bernoulli$(p)$, donc :
+
+Par indépendance des trois variables :
+
+$$P(Y_k=1)=P(T_{u,v}=1,T_{v,w}=1,T_{u,w}=1)$$
+
+$$P(Y_k=1)=p^3$$
+
+Comme $Y_k\in\{0,1\}$, $Y_k$ suit la loi de Bernoulli de paramètre $p^3$ ; en particulier $E(Y_k)=p^3$ et $V(Y_k)=p^3(1-p^3)$.
+
+c) Le nombre de triangles de $G$ est la somme des indicatrices des « $t_k$ est un triangle », donc :
+
+$$Z_n=\sum_{k=1}^{r}Y_k$$
+
+Par linéarité de l'espérance, avec $r=\binom{n}{3}$ :
+
+$$\boxed{E(Z_n)=\binom{n}{3}p^3}$$
+
+### Q3
+#### Solution
+a) Par bilinéarité de la covariance :
+
+$$V(Z_n)=\operatorname{cov}\!\left(\sum_{i=1}^{r}Y_i,\ \sum_{j=1}^{r}Y_j\right)$$
+
+$$
+V(Z_n)=\sum_{(i,j)\in\llbracket 1,r\rrbracket^2}\operatorname{cov}(Y_i,Y_j)$$
+
+b) Si $(i,j)\in F$, $t_i$ et $t_j$ ont au plus un sommet commun, donc les variables $T$ qui définissent $Y_i$ et celles qui définissent $Y_j$ sont deux à deux distinctes. Les $T_{u,v}$ étant globalement indépendantes, $Y_i$ et $Y_j$ sont indépendantes, d'où $\operatorname{cov}(Y_i,Y_j)=0$. Il reste :
+
+$$V(Z_n)=\sum_{i=1}^{r}V(Y_i)+\sum_{(i,j)\in E}\operatorname{cov}(Y_i,Y_j)$$
+
+c) Pour $(i,j)\in E$, $\operatorname{cov}(Y_i,Y_j)=E(Y_iY_j)-E(Y_i)E(Y_j)=E(Y_iY_j)-p^6$, et $V(Y_i)=p^3(1-p^3)$. Avec $a_n=\mathrm{Card}(E)$ et $\Delta_n=\sum_{(i,j)\in E}E(Y_iY_j)$ :
+
+$$\boxed{V(Z_n)=r\,p^3(1-p^3)+\Delta_n-a_n p^6}$$
+
+### Q4
+#### Solution
+Si $i\equiv j$, $t_i$ et $t_j$ ont exactement deux sommets communs : on écrit $t_i=\{u,v,w\}$ et $t_j=\{u,v,x\}$ avec $u,v,w,x$ distincts. Alors :
+
+$$Y_iY_j=T_{u,v}^{2}\,T_{v,w}\,T_{u,w}\,T_{v,x}\,T_{u,x}$$
+
+et, puisque $T_{u,v}^2=T_{u,v}$ :
+
+$$Y_iY_j=T_{u,v}\,T_{v,w}\,T_{u,w}\,T_{v,x}\,T_{u,x}$$
+
+C'est le produit de cinq variables de Bernoulli indépendantes, donc :
+
+$$E(Y_iY_j)=p^5$$
+
+Ainsi $\Delta_n=a_n p^5$, et d'après Q3c :
+
+$$\boxed{V(Z_n)=\binom{n}{3}\left(p^3-p^6\right)+a_n\left(p^5-p^6\right)}$$
+
+### Q5
+#### Solution
+a) Choisir la paire $\{u,v\}$ : $\binom{n}{2}$ possibilités ; puis choisir $w$ puis $y$, ordonnés, parmi les $n-2$ sommets restants : $(n-2)(n-3)$ possibilités. D'où le nombre de quadruplets $(\{u,v\},w,y)$ :
+
+$$\binom{n}{2}(n-2)(n-3)=\frac{n(n-1)(n-2)(n-3)}{2}$$
+
+b) L'application qui à $(i,j)\in E$ associe $(\{u,v\},w,y)$, où $t_i\cap t_j=\{u,v\}$, $t_i=\{u,v,w\}$ et $t_j=\{u,v,y\}$, est une bijection de $E$ sur l'ensemble des quadruplets de a). Donc :
+
+$$\boxed{a_n=\frac{n(n-1)(n-2)(n-3)}{2}}$$
+
+## Partie 2 — Étude informatique
+
+### Q6
+#### Solution
+Les triangles contenant le sommet $s$ correspondent aux paires de voisins de $s$ qui sont reliées entre elles :
+
+```python
+def triangle2s(s, L):
+    cpt = 0
+    adj = L[s]
+    for i in range(len(adj)):
+        for j in range(i+1, len(adj)):
+            if adj[j] in L[adj[i]]:
+                cpt += 1
+    return cpt
+```
+
+### Q7
+#### Solution
+On compte les triangles contenant le dernier sommet, puis on le supprime avec `supprimeDer` ; chaque triangle $\{u,v,w\}$ (avec $u<v<w$) est compté exactement une fois, au moment où $w$ est le dernier sommet restant :
+
+```python
+def nbTriangles(L):
+    cpt = 0
+    while len(L) > 0:
+        cpt += triangle2s(len(L)-1, L)
+        supprimeDer(L)
+    return cpt
+```
+
+### Q8
+#### Solution
+`fonctionMystere(n)` effectue 1000 tirages indépendants de $G(n,1/n)$ et renvoie `cpt/1000`, la fréquence empirique de l'événement « le graphe n'a aucun triangle ». C'est donc une **estimation de Monte-Carlo de $P(Z_n=0)$ pour $p=\dfrac{1}{n}$**.
+
+## Partie 3 — Inégalité de Harris
+
+### Q9
+#### Solution
+a) Si $x\geq y$, la croissance de $f$ et de $g$ donne $f(x)\geq f(y)$ et $g(x)\geq g(y)$ ; si $x\leq y$, $f(x)\leq f(y)$ et $g(x)\leq g(y)$. Dans les deux cas :
+
+$$(f(x)-f(y))(g(x)-g(y))\geq 0$$
+
+b) En développant : $f(x)g(x)+f(y)g(y)\geq g(y)f(x)+f(y)g(x)$. En prenant l'espérance lorsque $X=x$ ($y$ étant fixé) :
+
+$$E(f(X)g(X))+f(y)g(y)\geq g(y)E(f(X))+f(y)E(g(X))$$
+
+c) On multiplie cette inégalité par $P(X=y)$ et on somme sur $y\in X(\Omega)$. À gauche : $2E(f(X)g(X))$. À droite : $E(g(X))E(f(X))+E(f(X))E(g(X))=2E(f(X))E(g(X))$. D'où :
+
+$$\boxed{E(f(X)g(X))\geq E(f(X))\,E(g(X))}$$
+
+La propriété $(H_1)$ est vraie.
+
+### Q10
+#### Solution
+a) Par le théorème de transfert d'ordre $k+1$ appliqué à $fg$, puis en regroupant les termes selon la valeur $x$ de $X_{k+1}$ et en utilisant l'indépendance entre $X_{k+1}$ et $(X_1,\dots,X_k)$ (transfert d'ordre $k$) :
+
+$$E(Y_{k+1}Z_{k+1})=\sum_{x\in X_{k+1}(\Omega)}E\!\left(f(X_1,\dots,X_k,x)\,g(X_1,\dots,X_k,x)\right)P(X_{k+1}=x)$$
+
+b) Pour $x$ fixé, les fonctions $(x_1,\dots,x_k)\mapsto f(x_1,\dots,x_k,x)$ et $(x_1,\dots,x_k)\mapsto g(x_1,\dots,x_k,x)$ sont $k$-croissantes. Comme $X_1,\dots,X_k$ sont indépendantes, $(H_k)$ donne :
+
+$$E\!\left(f(X_1,\dots,X_k,x)g(X_1,\dots,X_k,x)\right)\geq E\!\left(f(X_1,\dots,X_k,x)\right)E\!\left(g(X_1,\dots,X_k,x)\right)$$
+
+c) Posons $u(x)=E(f(X_1,\dots,X_k,x))$ et $v(x)=E(g(X_1,\dots,X_k,x))$. Si $x\leq x'$, la $(k+1)$-croissance de $f$ dans la dernière coordonnée donne $f(x_1,\dots,x_k,x)\leq f(x_1,\dots,x_k,x')$ pour tout $(x_1,\dots,x_k)$, donc $u(x)\leq u(x')$ : $u$ est croissante sur $X_{k+1}(\Omega)$ ; de même $v$. En combinant a) et b) :
+
+$$E(Y_{k+1}Z_{k+1})\geq E\!\left(u(X_{k+1})v(X_{k+1})\right)$$
+
+d) Les fonctions $u$ et $v$ sont croissantes sur $X_{k+1}(\Omega)$, donc $(H_1)$ (Q9) appliquée à $X_{k+1}$ donne :
+
+$$E(u(X_{k+1})v(X_{k+1}))\geq E(u(X_{k+1}))\,E(v(X_{k+1}))$$
+
+Or, en regroupant comme en a), $E(u(X_{k+1}))=E(Y_{k+1})$ et $E(v(X_{k+1}))=E(Z_{k+1})$. Donc $E(Y_{k+1}Z_{k+1})\geq E(Y_{k+1})E(Z_{k+1})$ : $(H_{k+1})$ est vraie. Par récurrence depuis $(H_1)$, $(H_k)$ est vraie pour tout $k\geq 1$.
+
+e) Si $f$ et $g$ sont $k$-décroissantes, $-f$ et $-g$ sont $k$-croissantes, donc $E(fg)=E((-f)(-g))\geq E(-f)E(-g)=E(f)E(g)$ : **$(H_k)$ reste vraie**. Si $f$ est $k$-croissante et $g$ $k$-décroissante, on applique Harris à $f$ et $-g$ : $E(-fg)\geq E(f)E(-g)$, soit :
+
+$$E(fg)\leq E(f)\,E(g)$$
+
+l'inégalité est **renversée**.
+
+## Partie 4 — Inégalité de Janson et application
+
+### Q11
+#### Solution
+Si tous les $T_{u,v}$ valent 0, le graphe n'a aucune arête, donc a fortiori aucun triangle :
+
+$$\bigcap_{0\leq u<v\leq n-1}[T_{u,v}=0]\ \subset\ [Z_n=0]$$
+
+Par croissance de $P$, puis indépendance des $\binom{n}{2}$ variables $T_{u,v}$ :
+
+$$\boxed{P(Z_n=0)\geq(1-p)^{\binom{n}{2}}>0}$$
+
+### Q12
+#### Solution
+Comme $Y_k\in\{0,1\}$, on a $1-Y_k=\mathbf 1_{[Y_k=0]}$, donc :
+
+$$P(Y_i=0)=E(1-Y_i)$$
+
+De même, $Z_{n,i}=0$ si et seulement si $Y_k=0$ pour tout $k\in\llbracket 1,i\rrbracket$, c'est-à-dire si $\prod_{k=1}^{i}(1-Y_k)=1$, d'où :
+
+$$P(Z_{n,i}=0)=E\!\left(\prod_{k=1}^{i}(1-Y_k)\right)$$
+
+### Q13
+#### Solution
+a) Il y a $m=\binom{n}{2}$ paires $\{u,v\}$ avec $u<v$. Chaque $Y_k=T_{u,v}T_{v,w}T_{u,w}$ s'exprime comme fonction des $m$ variables $(T_{u,v})_{u<v}$ à valeurs dans $\{0,1\}^m$. Sur $\{0,1\}^m$, chaque application coordonnée $t\mapsto T_{u,v}T_{v,w}t$ (les autres facteurs fixés dans $\{0,1\}$) est croissante, donc $Y_k$ est $m$-croissante. Par conséquent $1-Y_k$ est $m$-décroissante, et $\prod_{k=1}^{i-1}(1-Y_k)$ est $m$-décroissante comme produit de fonctions $m$-décroissantes à valeurs dans $[0,1]$.
+
+b) Les $m$ variables $T_{u,v}$ ($u<v$) sont indépendantes. D'après Q10e, l'inégalité de Harris s'applique à deux fonctions $m$-décroissantes. Avec $f=1-Y_i$ et $g=\prod_{k=1}^{i-1}(1-Y_k)$, et en utilisant Q12 :
+
+$$P(Z_{n,i}=0)=E\!\left[(1-Y_i)\prod_{k=1}^{i-1}(1-Y_k)\right]\geq E(1-Y_i)\,E\!\left(\prod_{k=1}^{i-1}(1-Y_k)\right)$$
+
+$$
+P(Z_{n,i}=0)\geq P(Y_i=0)\,P(Z_{n,i-1}=0)$$
+
+Par récurrence sur $i$ (avec $P(Y_k=0)=1-p^3$) :
+
+$$\boxed{P(Z_n=0)\geq\prod_{k=1}^{r}P(Y_k=0)=(1-p^3)^{\binom{n}{3}}}$$
+
+### Q14
+#### Solution
+Initialisation ($k=2$) : $P(B_1\cup B_2)=P(B_1)+P(B_2)-P(B_1\cap B_2)\leq P(B_1)+P(B_2)$.
+
+Hérédité : si l'inégalité de Boole vaut au rang $k\geq 2$, alors :
+
+$$P\!\left(\bigcup_{i=1}^{k+1}B_i\right)\leq P\!\left(\bigcup_{i=1}^{k}B_i\right)+P(B_{k+1})$$
+
+$$
+P\!\left(\bigcup_{i=1}^{k+1}B_i\right)\leq\sum_{i=1}^{k+1}P(B_i)$$
+
+ce qui conclut la récurrence.
+
+### Q15
+#### Solution
+Par définition des probabilités conditionnelles :
+
+$$P_{B\cap C}(A)=\frac{P(A\cap B\cap C)}{P(B\cap C)}$$
+
+et le produit se simplifie (les $P(A\cap C)$ se compensent) :
+
+$$P_C(A)\,P_{A\cap C}(B)=\frac{P(A\cap B\cap C)}{P(C)}$$
+
+Comme $B\cap C\subset C$, on a $P(B\cap C)\leq P(C)$, donc (les deux membres sont nuls si $P(A\cap B\cap C)=0$) :
+
+$$\boxed{P_{B\cap C}(A)\geq P_C(A)\,P_{A\cap C}(B)}$$
+
+### Q16
+#### Solution
+On rappelle $A_i=[Y_i=0]$, $I_i=\{j\in\llbracket 1,i-1\rrbracket : j\equiv i\}$, $J_i=\{j\in\llbracket 1,i-1\rrbracket : j\not\equiv i\}$, $B_i=\bigcap_{j\in I_i}A_j$, $C_i=\bigcap_{j\in J_i}A_j$, d'où $B_i\cap C_i=\bigcap_{j=1}^{i-1}A_j$.
+
+a) $A_i=[Y_i=0]$ ne dépend que des trois variables $T$ des arêtes de $t_i$. Pour $j\in J_i$, $t_j$ partage au plus un sommet avec $t_i$, donc aucune arête commune : $C_i$ ne dépend que de variables $T$ disjointes de celles de $t_i$. Par indépendance globale des $T_{u,v}$, **$A_i$ et $C_i$ sont indépendants**. En appliquant Q15 à $(A_i^c,B_i,C_i)$ et en utilisant $P_{C_i}(A_i^c)=P(A_i^c)$ :
+
+$$P_{B_i\cap C_i}(A_i^c)\geq P(A_i^c)\,P_{A_i^c\cap C_i}(B_i)$$
+
+b) Sous $P_{A_i^c\cap C_i}$, l'inégalité de Boole (Q14) appliquée à $B_i^c=\bigcup_{j\in I_i}A_j^c$ donne :
+
+$$P_{A_i^c\cap C_i}(B_i)\geq 1-\sum_{j\in I_i}P_{A_i^c\cap C_i}(A_j^c)$$
+
+c) En admettant provisoirement (1) : $P_{A_i^c\cap C_i}(A_j^c)\leq P_{A_i^c}(A_j^c)$ pour $j\in\llbracket 1,i-1\rrbracket$, on déduit de a) et b) :
+
+$$P_{B_i\cap C_i}(A_i)=1-P_{B_i\cap C_i}(A_i^c)\leq 1-P(A_i^c)\left(1-\sum_{j\in I_i}P_{A_i^c}(A_j^c)\right)$$
+
+c'est-à-dire, puisque $P(A_i^c)P_{A_i^c}(A_j^c)=P(A_i^c\cap A_j^c)$ :
+
+$$P_{B_i\cap C_i}(A_i)\leq P(A_i)+\sum_{j\in I_i}P(A_i^c\cap A_j^c)$$
+
+d) Pour tout $x\in\mathbb R$, la convexité de l'exponentielle (tangente en 0) donne $1-x\leq e^{-x}$. Appliquée à $x=P(A_i^c)-\sum_{j\in I_i}P(A_i^c\cap A_j^c)$ :
+
+$$\boxed{P_{B_i\cap C_i}(A_i)\leq\exp\!\left(-P(A_i^c)+\sum_{j\in I_i}P(A_i^c\cap A_j^c)\right)}$$
+
+### Q17
+#### Solution
+a) Par la formule des probabilités composées, sachant que $B_i\cap C_i=\bigcap_{j=1}^{i-1}A_j$ :
+
+$$P(Z_n=0)=P(A_1)\prod_{i=2}^{r}P_{B_i\cap C_i}(A_i)$$
+
+b) D'après Q16d, et avec $P(A_1)=1-P(A_1^c)\leq e^{-P(A_1^c)}$ :
+
+$$P(Z_n=0)\leq\exp\!\left(-\sum_{i=1}^{r}P(A_i^c)+\sum_{i=2}^{r}\sum_{j\in I_i}P(A_i^c\cap A_j^c)\right)$$
+
+Or $\sum_{i=1}^{r}P(A_i^c)=\sum_{i=1}^{r}P(Y_i=1)=E(Z_n)$, et la double somme parcourt chaque paire non ordonnée $\{i,j\}$ avec $i\neq j$ et $i\equiv j$ exactement une fois, soit la moitié de $\Delta_n=\sum_{(i,j)\in E}E(Y_iY_j)$ (car $E$ compte les couples ordonnés). Donc :
+
+$$\boxed{P(Z_n=0)\leq\exp\!\left(-E(Z_n)+\frac{\Delta_n}{2}\right)}$$
+
+(inégalité de Janson).
+
+c) Avec $E(Z_n)=\binom{n}{3}p^3$ et $\Delta_n=a_np^5$, et la minoration de Q13b :
+
+$$\boxed{(1-p^3)^{\binom{n}{3}}\leq P(Z_n=0)\leq\exp\!\left(-\binom{n}{3}p^3+\frac{a_n p^5}{2}\right)}$$
+
+### Q18
+#### Solution
+a) On a $\binom{n}{3}/n^3\to 1/6$ et $a_n/n^5\to 0$ (car $a_n\sim n^4/2$). Avec $p=c/n$, l'exposant de la majoration de Q17c vaut $-\binom{n}{3}\frac{c^3}{n^3}+\frac{a_n}{2}\frac{c^5}{n^5}$, donc :
+
+$$\lim_{n\to+\infty}\left[-\binom{n}{3}\frac{c^3}{n^3}+\frac{a_n c^5}{2n^5}\right]=-\frac{c^3}{6}$$
+
+b) Comme $\ln(1-x)\sim -x$ au voisinage de 0 :
+
+$$\binom{n}{3}\ln\!\left(1-\frac{c^3}{n^3}\right)\underset{+\infty}{\sim}-\frac{c^3}{6}$$
+
+d'où :
+
+$$\lim_{n\to+\infty}\binom{n}{3}\ln\!\left(1-\frac{c^3}{n^3}\right)=-\frac{c^3}{6}$$
+
+c) Pour $p=\dfrac{c}{n}$ avec $n>c$ : la minoration de Q17c s'écrit $(1-(c/n)^3)^{\binom{n}{3}}=\exp\!\left(\binom{n}{3}\ln(1-(c/n)^3)\right)$, qui tend vers $e^{-c^3/6}$ d'après b) ; la majoration tend vers $e^{-c^3/6}$ d'après a). Par le théorème des gendarmes :
+
+$$\boxed{\lim_{n\to+\infty}P(Z_n=0)=e^{-c^3/6}}$$
+
+### Q19
+#### Solution
+`fonctionMystere(100)` estime $P(Z_{100}=0)$ pour $p=1/100$, c'est-à-dire $c=1$. La limite théorique de Q18c est $e^{-1/6}\approx 0{,}8465$ ; avec $e^{-x}\approx 1-x+\frac{x^2}{2}$ en $x=\frac16$ : $1-\frac16+\frac{1}{72}\approx 0{,}8472$. L'estimation porte sur 1000 tirages indépendants, avec un écart-type d'environ $\sqrt{\frac{0{,}85\times 0{,}15}{1000}}\approx 0{,}011$ : la valeur affichée $0{,}849$ est à moins d'un écart-type de $e^{-1/6}$. **C'est cohérent.**
+
+### Q20
+#### Solution
+a) Posons $E=\bigcap_{i=1}^{m}[X_i=x_i]$. Si $x_i=0$ pour un $i\in I$, alors $E\cap A=\varnothing$, donc $P_A(E)=0$. Sinon, $E\cap A=\bigcap_{i\in J}[X_i=x_i]\cap A$, et par indépendance $P(E\cap A)=P(A)\prod_{i\in J}P(X_i=x_i)$. D'où, lorsque $x_i=1$ pour tout $i\in I$ :
+
+$$P_A(E)=\prod_{i\in J}P(X_i=x_i)$$
+
+et $P_A(E)=0$ sinon.
+
+b) Pour tout $(x_1,\dots,x_m)$, le point a) donne $P_A(\bigcap_{i=1}^m[X_i=x_i])=\prod_{i=1}^{m}P_A(X_i=x_i)$, car $P_A(X_i=1)=1$ pour $i\in I$ et $P_A(X_i=x_i)=P(X_i=x_i)$ pour $i\in J$ : **les $X_i$ sont indépendantes sous $P_A$**.
+
+c) Appliquons a) et b) aux $m=\binom{n}{2}$ variables $T_{u,v}$ ($u<v$) et à $A=A_i^c=[Y_i=1]=\bigcap_{e\in t_i}[T_e=1]$ : sous $P_{A_i^c}$, les $T_{u,v}$ restent indépendantes (celles de $t_i$ valent 1 p.s.). Alors, pour $j\in\llbracket 1,i-1\rrbracket$ :
+
+$$P_{A_i^c\cap C_i}(A_j^c)=\frac{E_{A_i^c}\!\left[Y_j\prod_{k\in J_i}(1-Y_k)\right]}{P_{A_i^c}(C_i)}$$
+
+d) Sous $P_{A_i^c}$, les $T_{u,v}$ sont indépendantes ; $Y_j$ est $m$-croissante et $\prod_{k\in J_i}(1-Y_k)$ est $m$-décroissante (Q13a). Par l'inégalité de Harris dans le cas croissant × décroissant (Q10e) :
+
+$$E_{A_i^c}\!\left[Y_j\prod_{k\in J_i}(1-Y_k)\right]\leq E_{A_i^c}(Y_j)\,E_{A_i^c}\!\left(\prod_{k\in J_i}(1-Y_k)\right)$$
+
+$$
+E_{A_i^c}\!\left[Y_j\prod_{k\in J_i}(1-Y_k)\right]\leq P_{A_i^c}(A_j^c)\,P_{A_i^c}(C_i)$$
+
+En reportant dans c) : $P_{A_i^c\cap C_i}(A_j^c)\leq P_{A_i^c}(A_j^c)$, ce qui est exactement l'inégalité (1) admise en Q16c.
+
+## Bilan
+
+- **Partie I (Q1–Q5)** : pour $Z_n=\sum_{k=1}^r Y_k$ avec $r=\binom{n}{3}$, $E(Z_n)=\binom{n}{3}p^3$ et $V(Z_n)=\binom{n}{3}(p^3-p^6)+\frac{n(n-1)(n-2)(n-3)}{2}(p^5-p^6)$. Méthode : bilinéarité de la covariance ; seules comptent les paires de triangles partageant une arête ($E(Y_iY_j)=p^5$ sur 5 arêtes distinctes) ; $a_n$ se dénombre par bijection avec les quadruplets $(\{u,v\},w,y)$.
+- **Partie 2 (Q6–Q8)** : `triangle2s` compte les paires de voisins reliées ; `nbTriangles` supprime successivement le dernier sommet (`supprimeDer`), chaque triangle étant compté une fois ; `fonctionMystere(n)` estime $P(Z_n=0)$ pour $p=1/n$ par Monte-Carlo (1000 tirages).
+- **Partie 3 (Q9–Q10)** : inégalité de Harris $E(fg)\geq E(f)E(g)$ pour $f,g$ croissantes de variables indépendantes (preuve en $k=1$ par double prise d'espérance, récurrence par conditionnement sur la dernière variable). Deux fonctions décroissantes : même sens ; croissante × décroissante : sens renversé.
+- **Partie 4 (Q11–Q20)** : $(1-p^3)^{\binom{n}{3}}\leq P(Z_n=0)\leq\exp\!\left(-\binom{n}{3}p^3+\frac{a_np^5}{2}\right)$ (Janson), obtenu via Boole, l'inégalité conditionnelle de Q15 et la corrélation (1) prouvée en Q20 (indépendance conservée sous $P_{A_i^c}$ + Harris). Pour $p=c/n$ : $P(Z_n=0)\to e^{-c^3/6}$, cohérent avec `fonctionMystere(100)` $=0{,}849\approx e^{-1/6}$.
+- **Prérequis mobilisés** : variables de Bernoulli, indépendance, espérance/variance/covariance, probabilité conditionnelle, inégalité de Boole, récurrence, logarithme et équivalents, listes Python.
+- **Limite de la source** : extraction texte où coefficients binomiaux et exposants « c » ont disparu par endroits (Q3a, Q16–Q18) ; les résultats encadrés sont ceux déductibles de l'énoncé ; la figure de l'exemple $n=5$ est illustrative ($Z_5=3$ donné dans le texte).
