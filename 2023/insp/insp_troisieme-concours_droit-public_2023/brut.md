@@ -1,0 +1,49 @@
+# INSP Troisième concours — Droit public 2023 · Corrigé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+
+**Problématique** : Comment permettre aux agents et aux administrations de participer au débat en ligne sans compromettre la liberté de critique, l’impartialité du service ni la sécurité de ses informations ?
+
+## Présentation du sujet
+
+*La commande liminaire n’apparaît pas dans l’extrait. L’objet de la note est déduit des pièces reproduites.*
+
+**Objet : encadrement de l’usage des réseaux sociaux par les agents et les services publics.**
+
+Dans le Gard, un capitaine de sapeurs-pompiers échange avec des collègues éloignés ; à Rennes, des ateliers aident les agents à préparer leur mobilité. Ces usages ne supposent pas que les intéressés parlent au nom de leur administration. Pourtant, sur des plateformes privées financées par la publicité ciblée, un message peut être recommandé pour sa capacité à retenir l’attention, détaché de son contexte et durablement associé à un service. Il convient de distinguer les responsabilités selon l’auteur et l’usage du compte, avant de décider comment prévenir les atteintes aux personnes, au service et aux données.
+
+* * *
+
+La liberté est le point de départ. L’article 11 de la Déclaration de 1789 protège la communication des pensées et des opinions ; l’article 10 de la Convention européenne des droits de l’homme protège aussi bien la réception que la diffusion des idées. Une restriction doit être prévue par la loi, poursuivre un but légitime et être nécessaire dans une société démocratique. La loi du 21 juin 2004 rappelle la liberté de communication au public par voie électronique. Un agent conserve sa liberté d’opinion ; un profil mentionnant son métier n’est ni une habilitation à engager le service ni une renonciation à cette liberté.
+
+Dans l’exercice des fonctions, le code général de la fonction publique impose dignité, impartialité, intégrité et probité. La neutralité et la laïcité interdisent à l’agent d’utiliser un compte de service pour manifester ses convictions politiques ou religieuses ; elles garantissent à chaque usager un traitement égal et le respect de sa liberté de conscience. L’activité professionnelle doit être consacrée aux tâches confiées. L’agent doit prévenir ou faire cesser toute interférence d’intérêts susceptible d’influencer, ou de paraître influencer, l’exercice indépendant de ses fonctions : il ne saurait, par exemple, promouvoir à titre officiel un prestataire dont il tire un avantage personnel (articles L. 121-1 à L. 121-5).
+
+La révélation d’une information couverte par le secret professionnel peut engager la responsabilité pénale de l’agent, sauf révélation autorisée ou imposée par la loi (articles 226-13 et 226-14 du code pénal). La discrétion professionnelle couvre plus largement les faits, informations et documents connus dans le service ou à son occasion. Hors des cas prévus par les textes, notamment en matière d’accès aux documents administratifs, seule une décision expresse de l’autorité dont dépend l’agent peut le délier de cette obligation. Le devoir d’informer le public s’exerce dans ces limites (articles L. 121-6 à L. 121-8 du code général de la fonction publique).
+
+À Belfort, un adjoint technique contractuel avait diffusé sur son blog et sur trois réseaux, avec l’écusson de la police municipale, des précisions sur la vidéosurveillance et la vidéoverbalisation. Le Conseil d’État, le 20 mars 2017, censure l’arrêt qui écartait le manquement à la discrétion ; il ne pose pas de règle de licenciement automatique.
+
+Même hors du service, l’obligation jurisprudentielle de réserve impose de la mesure dans l’expression des opinions, non l’adhésion aux choix de la hiérarchie. Le rang, les missions, l’exercice éventuel d’un mandat syndical, les termes employés, l’identification de l’agent, l’audience et le retentissement prévisible sur le service comptent davantage que l’étiquette de compte privé. Une critique argumentée peut contribuer au bon fonctionnement du service ; un représentant syndical bénéficie, dans son mandat, d’une plus grande latitude de ton. Des exigences particulières tiennent aux missions : l’article R. 434-12 du code de la sécurité intérieure protège le crédit de la police nationale et de la gendarmerie même en dehors du service. La charte de la juridiction administrative recommande une retenue renforcée, y compris dans les partages et marques d’approbation ; le secret du délibéré s’impose quel que soit le paramétrage.
+
+Dans l’arrêt *Melike c. Turquie* du 15 juin 2021, la Cour européenne des droits de l’homme distingue la mention « J’aime », forme d’expression, du partage qui tend activement à diffuser un contenu. La requérante était une salariée de droit privé du ministère turc de l’éducation ; ses fonctions lui conféraient peu de visibilité. Les messages relevaient de débats d’intérêt général ; ni leur large audience ni un trouble au travail n’étaient établis. Faute de motifs pertinents et suffisants, le licenciement immédiat sans indemnité était disproportionné. Cette appréciation ne confère pas d’immunité à toute réaction en ligne.
+
+L’administration qui choisit de publier et de débattre sur un réseau est elle-même tenue par la liberté d’expression et d’accès à l’information ainsi que par l’égalité devant le service public. L’Office français de l’immigration et de l’intégration avait bloqué un utilisateur qui discutait le temps d’attente pour obtenir un rendez-vous. La critique était polémique, mais ni injurieuse ni diffamatoire. Pouvoir lire les messages autrement ou recréer un compte ne permettait pas à l’intéressé de participer au débat sous son nom dans les mêmes conditions. La cour administrative d’appel de Paris a jugé le blocage disproportionné, le 27 mars 2023. Protéger les agents contre des menaces ou du harcèlement reste en revanche un motif légitime de modération.
+
+* * *
+
+**Il est proposé de distinguer une charte interne des usages et des règles publiques de modération.** La loi du 20 avril 2016 permet au chef de service de préciser les principes déontologiques en les adaptant aux missions, après avis des représentants du personnel. La charte distinguera les obligations des conseils de prudence, sans créer de sanction ni instituer de contrôle préalable de la parole personnelle. Le service de communication tiendra la liste des personnes habilitées à publier au nom de l’administration. Avant de relayer un document, elles en vérifieront la source, le caractère diffusable et l’absence de données personnelles inutiles. Une demande concernant un dossier individuel sera orientée vers un canal approprié. Sur les profils personnels, il sera conseillé de ne pas reprendre les signes officiels et de vérifier les accès. Ni le pseudonyme ni la mention d’un propos tenu à titre personnel ne couvrent une divulgation.
+
+Une contestation peut recevoir une réponse factuelle ; elle ne justifie pas, par elle-même, une exclusion. En cas d’abus, le gestionnaire conservera les éléments nécessaires, saisira le service compétent pour protéger l’agent visé et privilégiera une intervention sur le contenu en cause. Un blocage devra être nécessaire, adapté et proportionné ; son motif, son périmètre et sa durée seront consignés pour permettre son réexamen. Les informations utiles resteront disponibles sur un canal institutionnel accessible sans compte sur le réseau. En cas de manquement imputé à un agent, il faudra distinguer le retrait rapide d’une information sensible de la décision disciplinaire : celle-ci suppose des faits établis, le respect des droits de la défense et une sanction proportionnée.
+
+La sécurité des équipements appelle une décision distincte. La proposition de résolution sénatoriale sur TikTok vise à enquêter sur les données et les pratiques d’influence ; elle ne constate pas de violation du règlement général sur la protection des données et n’édicte aucune interdiction. L’instruction annoncée le 24 mars 2023, adressée aux ministres et aux secrétaires généraux des ministères, interdit sans délai le téléchargement et l’installation d’applications récréatives sur les téléphones professionnels fournis aux agents concernés. Elle ne se limite pas à TikTok et ne s’étend pas aux téléphones privés. Le motif en est le niveau insuffisant de protection des systèmes et des données, non le contenu des opinions exprimées. Le service informatique appliquera cette règle dans son champ et préparera les demandes de dérogation exceptionnelle motivées par un besoin professionnel, notamment de communication institutionnelle. La direction interministérielle du numérique (DINUM) en assure le suivi en lien avec l’Agence nationale de la sécurité des systèmes d’information (ANSSI).
+
+Enfin, la formation sera adaptée aux métiers. Dans l’enquête territoriale présentée en mars 2021, environ un tiers des répondants sont autonomes dans leurs usages numériques ; les agents de catégorie A et les personnels administratifs sont surreprésentés. Il est proposé de confier aux ressources humaines un diagnostic individuel de type Pix, puis des ateliers associant agents d’accueil, techniciens, communicants et encadrants autour de situations de publication et de modération. Les résultats individuels serviront à orienter la formation, non à classer les agents. Un interlocuteur déontologique pourra être consulté avant une publication incertaine.
+
+* * *
+
+## Bilan
+
+**Décision proposée : appliquer immédiatement la consigne de sécurité dans les services visés et ouvrir la concertation sur la charte.** Un premier bilan à six mois rapprochera la couverture des formations, les incidents de divulgation et les suites données aux contestations de modération. Le critère de réussite ne sera pas l’absence de critique, mais la capacité à informer, à débattre et à protéger les personnes sans atteinte excessive aux libertés.
+
+*(1495 mots)*
