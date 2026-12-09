@@ -1,0 +1,25 @@
+{
+  "slug": "ccinp_tsi_maths_2020",
+  "epreuve": {
+    "concours": "CCINP",
+    "filiere": "TSI",
+    "matiere": "Maths",
+    "annee": 2020
+  },
+  "questions": 42,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "mistral-large-4",
+      "effort": "high",
+      "vitesse": null,
+      "perimetre": "Rédaction du corrigé complet (brut et guidé) des 42 questions de l'épreuve."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "vibe",
+    "model": "mistral-large-4"
+  }
+}
