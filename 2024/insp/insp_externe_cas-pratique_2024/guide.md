@@ -1,0 +1,220 @@
+# INSP Externe — Cas pratique 2024 · Corrigé guidé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+
+## Présentation du sujet
+
+La cinquième épreuve d’admissibilité du concours externe de l’INSP, voie générale, est un cas pratique de quatre heures, coefficient 2. Les quarante pages comprennent la commande, des précisions terminologiques et neuf documents. Il n’y a ni questions numérotées ni longueur imposée en mots. Deux écrits sont attendus : **une note interne**, utilisable pour la prise de parole et les échanges avec les élus, puis **une annonce publique d’une page maximum**, diffusée la veille de la rencontre.
+
+La difficulté est de passer d’un dossier sur la pollution atmosphérique à une décision de conduite de réunion. Une chronologie exacte ne suffit pas : le ministre doit savoir ce qu’il peut proposer à l’élu qui lui explique qu’un habitant n’a ni l’argent pour changer de voiture ni un bus pour se rendre au travail. À l’inverse, une réponse sociale qui ferait disparaître les obligations de santé publique serait inutilisable.
+
+**Organisation possible des quatre heures :** 15 minutes pour identifier les destinataires et les livrables ; 55 minutes pour extraire les faits des neuf pièces ; 25 minutes pour confronter les sources et classer les propositions ; 105 minutes pour la note ; 25 minutes pour le communiqué ; 15 minutes pour vérifier les dates, les chiffres et les engagements prêtés au ministre. Le plan qui suit est un plan possible, non un plan officiel.
+
+## Analyse du dossier
+
+### Document 1 — Ministère, *Zones à faibles émissions*, version du 18 mars 2024
+
+> [!INDICATION]
+> Relever séparément ce que compte le ministère, ce qui déclenche un calendrier obligatoire et ce qui reste à la main de la collectivité.
+
+#### Solution
+
+C’est la pièce de référence pour la **situation française à la date du dossier**. Douze ZFE existent en métropole ; Paris et Lyon sont les deux agglomérations encore soumises au calendrier minimal pour dépassement régulier. Le critère porte sur au moins trois des cinq dernières années civiles, pour les valeurs relatives au NO₂ ou aux particules visées. Dans les territoires de vigilance, l’obligation de réduire les émissions demeure mais n’emporte pas le même calendrier Crit’Air.
+
+Le ministère décrit également l’étude préalable, la consultation sur le projet d’arrêté et le périmètre minimal. Les 50 % se rapportent à des **habitants** de l’intercommunalité de référence résidant dans l’agglomération, non à une surface ou à une proportion des communes. Enfin, la réponse à une demande d’aide doit partir de l’existant : comités de dialogue, Fonds vert, certificats d’économies d’énergie, fonds mobilités actives et aides à l’acquisition ou à la location.
+
+### Document 2 — Commission européenne, mise en demeure complémentaire du 7 février 2024
+
+> [!INDICATION]
+> Repérer le destinataire de la lettre, le texte déjà applicable et l’étape qui ne serait franchie qu’en cas de réponse insuffisante.
+
+#### Solution
+
+La Commission demande **à la France** d’exécuter l’arrêt du 24 octobre 2019, affaire C-636/18, relatif à la directive 2008/50/CE. Pour les valeurs annuelles de NO₂, douze zones étaient en cause dans l’arrêt ; quatre restent visées par la mise en demeure : Paris, Lyon, Strasbourg et Marseille-Aix. Dans le cadre de l’article 260 du traité sur le fonctionnement de l’Union européenne, la France dispose de deux mois pour répondre et remédier aux manquements. Une nouvelle saisine avec demande de sanctions financières est possible, non acquise. Le ministre ne peut donc ni présenter une amende européenne comme déjà infligée à ces quatre agglomérations ni suggérer qu’il suffit d’attendre la prochaine directive.
+
+### Document 3 — Commission européenne, accord provisoire sur l’air ambiant, février 2024
+
+> [!INDICATION]
+> Dans la chronologie du texte, distinguer la proposition, l’accord politique et la condition d’entrée en vigueur. Chercher ensuite ce qui changerait pour une personne exposée, pas seulement pour une administration.
+
+#### Solution
+
+La proposition du 26 octobre 2022 a fait l’objet d’un accord politique provisoire entre Parlement et Conseil. L’adoption formelle reste nécessaire. Le texte rapprocherait les normes de 2030 des lignes directrices de l’OMS, avec une réduction de plus de moitié de la limite annuelle des PM2,5, et prévoirait leur réexamen périodique. L’ambition de long terme est celle d’un air sans pollution nocive, à l’horizon 2050.
+
+La révision intéresse directement les élus : il faudrait mieux mesurer et modéliser les concentrations, améliorer les plans et informer le public. En cas d’atteinte à la santé consécutive à une violation des règles, le texte prévoit un droit à réparation ; la commande évoque aussi la représentation collective par une organisation non gouvernementale. Il ne s’agit pas d’une indemnisation automatique de toute personne résidant en ZFE. De même, des délais européens supplémentaires auraient à être solidement justifiés : ils ne constituent pas un report général du droit français.
+
+### Document 4 — Caroline Reinhart, *Zones à faibles émissions. Les élus inquiets*, 30 novembre 2023
+
+> [!INDICATION]
+> Pour chaque témoignage, associer une demande adressée à l’État à une mesure que la collectivité a déjà su prendre elle-même.
+
+#### Solution
+
+L’article de *Maires de France* montre des élus placés en première ligne. À Lyon, le compte mobilité propose pendant un an transports en commun et vélos en libre-service ; des permanences permettent de rencontrer les ménages modestes. La métropole signale néanmoins les difficultés du contrôle. À Rouen, la caisse d’avance avec tiers payant s’attaque à un problème précis : même éligible à une aide, un ménage peut ne pas disposer de la trésorerie nécessaire pour acheter. À Montpellier, le passage en vigilance n’entraîne pas l’abandon du périmètre concerté ; les accès aux parcs-relais et aux zones d’activité importent dans le choix des voies.
+
+Ces témoignages ne décrivent ni une opposition unanime des élus ni un État totalement absent. Ils montrent **où son appui est jugé insuffisant** : financement, alternatives à la voiture et moyens de faire respecter une règle commune. Une pratique lyonnaise ou rouennaise constitue un exemple à discuter, pas un droit ouvert partout.
+
+### Document 5 — Comité de concertation, vingt-cinq propositions remises le 10 juillet 2023
+
+> [!INDICATION]
+> Avant de retenir une proposition, rechercher son bénéficiaire, son pilote et l’arbitrage qu’elle réclamerait. Ne pas essayer de restituer les vingt-cinq mesures.
+
+#### Solution
+
+Ce texte donne accès aux demandes portées avec France urbaine. Il propose notamment d’élargir les aides aux usagers des territoires voisins, de doubler le bonus et la prime à la conversion, de soutenir l’occasion et le rétrofit, et d’ouvrir un guichet de proximité piloté par l’intercommunalité. D’autres propositions concernent les services express, le covoiturage, le vélo, les dérogations pour petits rouleurs et la publication des progrès.
+
+Le point commun est le **bassin de vie** : la limite administrative de la zone n’est pas celle des déplacements. Pour l’entretien, on peut retenir l’accueil des navetteurs au guichet sans promettre à chacun une aide nouvelle. Accueillir, vérifier l’éligibilité actuelle et proposer une extension après chiffrage sont trois actes différents.
+
+### Document 6 — Sénat, rapport d’information *Zones à faibles émissions mobilité : sortir de l’impasse*, juin 2023
+
+> [!INDICATION]
+> Repérer ce que le rapport juge pertinent dans la ZFE avant de relever ses critiques. Soutenir l’objectif et contester le rythme ne sont pas incompatibles.
+
+#### Solution
+
+La mission rapportée par Philippe Tabarot met en évidence l’intérêt d’agir sur la route, responsable de 54 % des émissions nationales d’oxydes d’azote, et les limites d’une politique portant sur le seul échappement. Les résultats européens rapportés sont contrastés : progrès à Bruxelles et Stuttgart, situation plus mitigée à Milan. On ne peut en déduire un pourcentage de réduction applicable à toutes les villes françaises.
+
+Les neuf recommandations portent notamment sur le renouvellement et la conversion du parc, une offre de transport alternative et l’assouplissement du calendrier. L’ordre de grandeur de treize millions de voitures cité par la mission concerne les catégories potentiellement touchées dans le parc national : ce n’est pas un décompte de voitures déjà interdites dans les ZFE. Le rapport propose un guichet **régional**, là où le comité de concertation privilégie l’intercommunalité. Une réponse cohérente serait un accueil de proximité et une information coordonnée à l’échelle régionale. Le report de certaines échéances à 2030 reste une proposition sénatoriale.
+
+### Document 7 — Sénat, consultation en ligne *Usagers et acceptabilité des zones à faibles émissions mobilité*, mai 2023
+
+> [!INDICATION]
+> Lire la réserve méthodologique de la page 22 avant les pourcentages. Pour chaque résultat retenu, compléter mentalement la phrase : « parmi qui ? ».
+
+#### Solution
+
+Du 17 avril au 14 mai 2023, la consultation a reçu 51 346 réponses, dont 93 % de particuliers et 7 % de professionnels. L’opposition atteint respectivement 86 % et 79 % **dans ces deux groupes de répondants**. La participation volontaire ne permet pas d’estimer la part de l’ensemble des Français opposés aux ZFE.
+
+L’intérêt pour l’action tient aux écarts observés. Parmi les particuliers répondants, 8 % de ceux qui habitent une commune rurale se disent favorables, contre 23 % de ceux du centre-ville de la métropole. Seuls 16 % des particuliers déclarent disposer d’alternatives satisfaisantes. Du côté des professionnels, 74 % des répondants doivent circuler dans une métropole concernée plusieurs fois par semaine. Leur demander simplement d’utiliser un autre mode de déplacement ne répond pas au cas des tournées ou du transport de matériel. Les réponses minoritaires favorables rappellent que la restriction protège aussi ceux qui n’ont pas de voiture.
+
+> [!METHODE]
+> Passer du chiffre au choix public sans inventer de causalité : l’association entre lieu de résidence, offre de transport et opinion justifie d’examiner les dessertes depuis la périphérie. Elle ne prouve pas que l’ouverture d’une ligne ferait progresser l’adhésion d’un nombre déterminé de points.
+
+### Document 8 — ADEME, guide de déploiement d’une ZFE-m, février 2023
+
+> [!INDICATION]
+> Suivre le parcours qui va du diagnostic jusqu’à l’évaluation. À quels moments peut-on modifier le projet ? À quel moment l’usager doit-il connaître la règle ?
+
+#### Solution
+
+Le guide distingue l’association précoce des territoires voisins, la mesure de la qualité de l’air, la comparaison des scénarios, l’étude réglementaire, puis la consultation sur le projet d’arrêté. Viennent la signature, la signalisation, les contrôles et l’évaluation au moins triennale. La création s’accompagne d’une campagne locale d’au moins trois mois. Toulouse illustre l’intérêt de débattre d’abord de l’exposition et des objectifs de santé, puis des scénarios et des dérogations : la consultation ne porte pas seulement sur une interdiction déjà décidée.
+
+Le guide précise aussi les possibilités de dispense prévues par le décret du 23 décembre 2022 : par exemple, des moyennes annuelles de NO₂ inférieures à 10 µg/m³ pendant au moins trois des cinq dernières années, sur toutes les stations fixes ou pour au moins 95 % de la population de chaque commune. Une autre voie repose sur des actions permettant d’atteindre ces concentrations aussi vite qu’avec une ZFE, avec démonstration modélisée remise au préfet au plus tard dix-huit mois avant l’échéance. **Le simple classement en vigilance ne vaut pas cette démonstration.**
+
+Enfin, l’ADEME distingue l’action sur le véhicule de l’action sur l’offre de mobilité. Pour préparer les aides, il faut interroger séparément un ménage modeste, une personne ayant des besoins de soins, un travailleur en horaires décalés et une entreprise dont le véhicule est l’outil de travail.
+
+### Document 9 — Autorité environnementale, rapport d’activité 2022, *La qualité de l’air progresse-t-elle en France ?*
+
+> [!INDICATION]
+> Dans le tableau de la page 37, identifier l’auteur des seuils et la durée de mesure. Puis chercher ce qui, même sans ZFE, aurait pu améliorer la qualité de l’air.
+
+#### Solution
+
+Les repères annuels de l’OMS en 2021 sont de 5 µg/m³ pour les PM2,5 et de 10 µg/m³ pour le NO₂. Ce sont des recommandations sanitaires, non les valeurs limites européennes annoncées pour 2030. Une ville peut donc respecter la norme en vigueur sans avoir fait disparaître le risque sanitaire.
+
+L’Autorité environnementale examine les plans de protection de l’atmosphère (PPA) et les plans climat-air-énergie territoriaux (PCAET) au regard, notamment, du plan national de réduction des émissions de polluants atmosphériques. Elle relève la difficulté d’isoler l’effet propre des mesures du renouvellement du parc. Les sources diffèrent selon le territoire : foyers ouverts pour le chauffage au bois, installations industrielles, navires à quai ou rejets agricoles d’ammoniac précurseurs de particules. Pour apprécier une ZFE, il faut regarder l’exposition le long des axes et en bordure de zone, pas seulement une moyenne urbaine.
+
+> [!METHODE]
+> **Rappel : émission, concentration, exposition.** L’émission est la quantité de polluant rejetée par une source ; la concentration est la quantité présente dans un volume d’air ; l’exposition dépend aussi du lieu où se trouvent les personnes. Une part de 54 % dans les émissions nationales d’oxydes d’azote n’est donc ni une part de 54 % du NO₂ respiré par chaque habitant ni le gain à attendre de la ZFE.
+
+## Problématique
+
+> [!INDICATION]
+> Partir de deux personnes susceptibles de bénéficier de l’action publique : le riverain d’un axe pollué et le salarié qui l’emprunte faute d’autre trajet. Elles peuvent être une seule et même personne.
+
+#### Solution
+
+**Comment l’État et les collectivités peuvent-ils tenir leurs obligations de qualité de l’air tout en garantissant une possibilité effective de déplacement aux ménages et aux professionnels les plus dépendants de la route ?** Cette question permet de répondre aux deux commissions. La première s’intéresse au bénéfice sanitaire vérifiable ; la seconde, aux déplacements et aux instruments qui permettent de l’obtenir. Une variante acceptable consiste à demander quel soutien de l’État apporter **avant chaque palier**, plutôt que de poser une alternative abstraite entre maintenir ou supprimer les ZFE.
+
+## Plan détaillé
+
+Le plan de note peut tenir en deux parties : établir ce qui oblige à agir et ce qui bloque l’application ; en déduire trois sujets d’arbitrage. Le tableau de confrontation évite de transformer la note en neuf résumés successifs.
+
+| Question pour le ministre | Pièces à rapprocher | Conséquence pour la note |
+|---|---|---|
+| Pourquoi agir alors que l’air s’améliore ? | Le ministère constate les progrès ; la Commission relève des manquements ; l’Autorité environnementale distingue norme et risque sanitaire (doc. 1 à 3 et 9). | Expliquer à la fois l’obligation actuelle et l’intérêt d’anticiper, sans appliquer un texte provisoire. |
+| Qui supporte la contrainte ? | Les témoignages d’élus et d’usagers précisent les limites du renouvellement rapide du parc décrit par le Sénat (doc. 4, 6 et 7). | Distinguer le coût d’achat, l’avance de trésorerie et l’absence d’alternative au trajet. |
+| Que peut apporter l’État ? | Les demandes du comité et du Sénat vont au-delà des dispositifs existants ; l’ADEME décrit comment les utiliser localement (doc. 1, 5, 6 et 8). | Séparer l’aide déjà mobilisable de la modification à chiffrer ou à arbitrer. |
+| Comment rendre des comptes ? | La surveillance européenne, les étapes de l’ADEME et les critiques de l’Autorité environnementale se répondent (doc. 3, 8 et 9). | Associer un indicateur d’exposition à un indicateur d’accès à la mobilité. |
+
+### Partie I — Pourquoi le déploiement reste-t-il nécessaire et difficile ?
+
+> [!INDICATION]
+> Donner d’abord au ministre une réponse à l’élu qui demanderait si Bruxelles impose de bannir les mêmes véhicules dans toutes les villes.
+
+> [!INDICATION]
+> Pour expliquer la contestation, rapprocher un chiffre de la consultation d’un cas de déplacement concret. Vérifier si le problème relève du prix, du trajet ou de la lisibilité de la règle.
+
+#### Solution
+
+- **I.1 — Le résultat sanitaire est impératif ; tous les moyens ne le sont pas.** Partir de l’exposition près des grands axes, puis distinguer les normes actuelles de la directive 2008/50/CE, les recommandations de l’OMS et le projet pour 2030. La France doit exécuter l’arrêt de 2019 indépendamment de la révision. Les autorités nationales et locales choisissent les mesures permettant d’atteindre les résultats ; la ZFE est particulièrement pertinente pour les émissions routières, sans suffire à traiter toutes les particules.
+- **I.2 — Déterminer le régime français avant de parler de sanctions.** L’échéance de création est la fin de 2024 pour les agglomérations métropolitaines de plus de 150 000 habitants concernées. Dans les territoires en dépassement régulier, le calendrier minimal des véhicules légers passe des Crit’Air 5 et non classés en 2023 aux Crit’Air 4 en 2024, puis aux Crit’Air 3 en 2025. Ailleurs, ne pas imposer oralement un palier national qui n’existe pas. Laisser à la collectivité ses décisions de périmètre, d’horaires et de dérogations dans les limites légales.
+- **I.3 — Rendre intelligible le désaccord.** Les élus peuvent défendre la santé des riverains et juger les outils de contrôle ou les financements insuffisants. Les ménages sans véhicule peuvent bénéficier d’un air moins pollué ; les propriétaires modestes d’un véhicule ancien ne peuvent pas nécessairement le remplacer. En périphérie, une restriction peut faire perdre l’accès à l’emploi ; pour le professionnel qui intervient dans plusieurs ZFE, les différences d’horaires et d’autorisations s’ajoutent au coût du véhicule. Le ministre doit répondre à ces cas, pas opposer aux élus une moyenne nationale.
+- *Transition* : les collectivités savent déjà adapter une règle ; leur demande porte sur ce qu’elles ne peuvent résoudre seules, notamment les déplacements qui commencent hors de leur territoire et le financement des solutions.
+
+### Partie II — Quels trois arbitrages proposer aux élus ?
+
+> [!INDICATION]
+> Classer les interventions d’après l’urgence pour l’usager, le délai de mise en service et la possibilité de vérifier le bénéfice obtenu. Une liste de dispositifs financiers n’est pas un classement.
+
+> [!INDICATION]
+> Pour chaque piste, préparer une suite à la réunion : qui instruirait le dossier, avec quel partenaire, et quelle information manquerait pour décider ?
+
+#### Solution
+
+- **II.1 — D’abord, sécuriser le déplacement menacé à brève échéance.** L’intercommunalité organiserait un guichet de proximité avec les communes voisines, les centres communaux d’action sociale et les chambres consulaires. L’*aller-vers* consiste à rencontrer l’usager sans attendre qu’il formule une demande. Le conseiller vérifierait le trajet, la classe du véhicule, les solutions de remplacement, le cumul possible des aides et le montant réellement payable. Si l’obstacle est la trésorerie, examiner une avance ou un tiers payant ; si c’est le prix net, étudier l’occasion, la location ou un renforcement ciblé ; si le véhicule est un outil spécialisé, examiner le rétrofit, c’est-à-dire la conversion de sa motorisation thermique en motorisation électrique. **Résultat à demander aux élus :** des cas restant sans solution, avec leur reste à charge. C’est sur cette base qu’une éventuelle extension aux usagers extérieurs pourrait être chiffrée.
+- **II.2 — Ensuite, rendre une autre mobilité possible.** Les autorités organisatrices et la région peuvent travailler avec les employeurs sur un trajet complet, du domicile à la prise de poste. Un parc-relais inaccessible aux véhicules concernés ou un car qui arrive après l’ouverture de l’atelier ne constitue pas une alternative. Chercher d’abord des correspondances, horaires et rabattements réalisables rapidement ; programmer à plus long terme les services express routiers ou ferroviaires. Pour les trajets courts et les livraisons compatibles, étudier le vélo ou la cyclologistique. **Résultat à demander :** pour une liaison prioritaire, les horaires, le tarif, les bénéficiaires, la date possible d’ouverture et l’autorité qui supportera l’exploitation. Le compte mobilité peut solvabiliser l’usage d’une offre ; il ne crée pas cette offre.
+- **II.3 — Enfin, convenir de règles lisibles et d’une preuve de résultat.** C’est la troisième priorité de discussion, non une raison de différer l’étude ou la concertation obligatoires. Les services de l’État pourraient proposer un format commun pour les cartes, les critères de dérogation et les dates, sans imposer des périmètres identiques. Une dérogation pour usage occasionnel doit rester ciblée et révisable. Pour les contrôles, distinguer l’existence du cadre juridique, notamment le décret du 5 juillet 2023, de la disponibilité effective des équipements homologués ; préserver l’égalité de traitement et la vie privée. **Résultat à demander :** un état initial et un suivi public des concentrations, des habitants exposés, des reports de trafic et de l’accès aux aides. Lors du bilan au moins triennal, comparer la situation observée à un scénario sans ZFE intégrant le renouvellement tendanciel du parc.
+- **Sortie de réunion — Obtenir un mandat limité.** Proposer aux deux commissions d’identifier des bassins volontaires et de revenir avant fin 2024 avec des besoins chiffrés et des solutions discutées avec les territoires voisins. Le ministre ouvrirait un travail commun ; il ne promettrait ni des financements non arbitrés ni une modification de la loi.
+
+## Préparer la séance de questions et réponses
+
+> [!INDICATION]
+> S’entraîner à répondre en deux temps : donner à l’élu une réponse directe sur ce qui est possible, puis lui demander le fait local qui permettrait d’avancer.
+
+#### Solution
+
+| Objection plausible | Réponse utilisable en séance |
+|---|---|
+| Notre agglomération n’est ni Paris ni Lyon. Devons-nous interdire les Crit’Air 3 en janvier 2025 ? | Pas au titre de ce calendrier minimal si vous êtes en territoire de vigilance. Il faut distinguer ce palier de l’obligation de mettre en œuvre une restriction qui réduise les émissions, sauf dispense justifiée. Qu’indiquent vos mesures et quel périmètre protège le mieux les habitants exposés ? |
+| Mon artisan ne peut ni prendre le bus avec son matériel ni avancer le prix d’un utilitaire. | Examinons avec la chambre consulaire le calendrier applicable à sa tournée, puis le coût d’une occasion compatible, d’une location ou d’une conversion. Si les aides sont suffisantes mais versées trop tard pour lui, une avance peut être plus utile qu’une nouvelle prime. |
+| Pourquoi ne pas attendre 2030 pour tout le monde ? | Il s’agit de l’horizon des normes européennes envisagées et de certaines propositions sénatoriales, non d’une suspension de nos obligations actuelles. Identifions les trajets pour lesquels il faut accélérer une desserte ou instruire une dérogation temporaire. |
+| L’air s’est déjà amélioré. Qu’apporte notre zone ? | Une comparaison avant-après ne sépare pas son effet du renouvellement ordinaire des véhicules. Examinons les concentrations et la population exposée avec et sans la mesure, y compris près des itinéraires de contournement. |
+
+## Rédiger le projet de communiqué de presse
+
+> [!INDICATION]
+> Imaginer que le lecteur ne connaît ni France urbaine ni le sigle ZFE. La première phrase doit lui apprendre qui rencontrera qui, à quel moment et à l’initiative de qui.
+
+> [!INDICATION]
+> À la relecture, distinguer le futur de la réunion, qui peut être annoncé, du résultat des négociations, qui ne peut pas l’être.
+
+#### Solution
+
+**Communiqué de presse — Qualité de l’air : le ministre recevra demain les élus de France urbaine**
+
+Le ministre de la Transition écologique et de la Cohésion des territoires présidera demain, à la demande de leurs membres, une réunion des commissions « Transition écologique » et « Transports et mobilités » de France urbaine. Elle sera consacrée aux zones à faibles émissions, qui limitent la circulation des véhicules les plus polluants pour améliorer l’air respiré par les habitants.
+
+Alors que l’Union européenne envisage des normes de qualité de l’air plus protectrices pour 2030, le ministre souhaite entendre les élus sur les difficultés rencontrées dans leurs agglomérations et dans les communes voisines.
+
+Comment permettre à un salarié de rejoindre son lieu de travail ou à un artisan d’assurer sa tournée lorsque son véhicule est concerné par une restriction ? Les échanges porteront sur l’accès aux aides, les solutions de transport et l’information des usagers. Ils permettront de préciser l’appui attendu de l’État et les moyens de rendre publics les progrès de la qualité de l’air.
+
+> [!METHODE]
+> Le communiqué doit pouvoir être diffusé séparément de la note. Garder l’organisateur, les participants, le motif et les objectifs. Enlever les références d’articles, les arbitrages internes et toute date, adresse ou enveloppe financière que le dossier ne fournit pas.
+
+## Pièges à éviter
+
+> [!PIEGE]
+> **Juxtaposer quatre nombres sans dire ce qu’ils comptent.** Les douze zones de l’arrêt de 2019, les quatre zones de la mise en demeure de février 2024, les douze ZFE en service en mars et les deux agglomérations alors soumises au calendrier minimal ne sont pas les étapes d’une même série statistique.
+
+> [!PIEGE]
+> **Confondre justice sociale et aide à l’achat.** Une prime supplémentaire peut laisser entier le problème de l’avance de fonds ; un prêt ne supprime pas le reste à charge ; un abonnement ne sert à rien sans transport à l’heure voulue. Partir du déplacement plutôt que du dispositif.
+
+> [!PIEGE]
+> **Présenter la révision européenne, le doublement des aides ou la dérogation « petit rouleur » comme des règles générales acquises.** Un accord provisoire, une proposition du comité et une pratique locale ont trois portées différentes. L’exemple lyonnais de 52 jours par an n’est pas un droit national.
+
+## Bilan
+
+Pour réussir ce cas, qualifier chaque pièce avant de l’utiliser : **obligation**, **mesure observée**, **témoignage** ou **proposition**. Pour chacune des trois priorités, pouvoir nommer un bénéficiaire, un décideur, une échéance utile et un résultat observable. La dernière vérification tient en deux lectures : la note permet-elle au ministre de répondre à une objection précise ? Le communiqué annonce-t-il la discussion sans en annoncer l’issue ?
