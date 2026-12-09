@@ -1,0 +1,26 @@
+{
+  "slug": "insp_orient-externe_composition-afrique_2025",
+  "epreuve": {
+    "concours": "INSP",
+    "filiere": "Orient externe",
+    "matiere": "Composition (Afrique)",
+    "annee": 2025
+  },
+  "questions": 0,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-astra",
+      "provider": "openai",
+      "effort": "max",
+      "vitesse": null,
+      "perimetre": "Corrigé brut et guidé rédigés par l'API OpenAI (Responses) à partir du sujet fourni en texte extrait ou en PDF."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "openai",
+    "model": "gpt-6.2-astra"
+  }
+}
