@@ -1,0 +1,295 @@
+# CCINP PSI — Informatique 2019 · Corrigé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · mistral-large-4 High · vitesse non renseignée
+
+## Présentation du sujet
+
+Épreuve d'informatique du concours CCINP, filière PSI, session 2019 (épreuve PSIIN07, vendredi 3 mai, 8 h–11 h, calculatrices interdites). Le sujet comporte **trois parties indépendantes** et porte sur une application d'intelligence artificielle en médecine : à partir d'une base de données décrivant des patients par six attributs biomécaniques du bassin et du rachis lombaire, il s'agit de prédire l'état du patient (« normal », « hernie discale », « spondylolisthésis »).
+
+- **Partie I — Présentation** : mise en situation (base PATIENT/MEDICAL, labels 0/1/2), aucune question ;
+- **Partie II — Analyse des données (Q1 à Q8)** : requêtes SQL (SELECT, JOIN, GROUP BY), intérêt et occupation mémoire de Numpy, séparation des données par groupe et matrice de visualisation (scatter/histogrammes) avec matplotlib ;
+- **Partie III — Apprentissage et prédiction** : méthode KNN (Q9 à Q16 : normalisation min-max, distance euclidienne, tri fusion, K plus proches voisins, matrice de confusion) puis classifieur naïf bayésien gaussien (Q17 à Q23 : moyenne/variance, synthèse par groupe, probabilité de groupe, prédiction, passage au logarithme).
+
+Langages imposés : **Python** (modules numpy et matplotlib.pyplot supposés importés) et **SQL** pour les questions de bases de données. Annexe page 12 : rappels de syntaxe Python/numpy.
+
+**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures 1 à 4 sont des images sans texte. Pour les questions qui s'y appuient (Q16), la méthode et le commentaire attendu sont donnés, la limite de lecture étant signalée.
+
+## Partie I — Présentation
+
+Aucun questionnement dans cette partie : elle définit le modèle de données (tables PATIENT et MEDICAL, attributs biomécaniques, labels `etat` ∈ {0, 1, 2}) et les deux méthodes de classification étudiées ensuite.
+
+## Partie II — Analyse des données
+
+### Q1
+#### Solution
+C'est la table MEDICAL qui porte l'attribut `etat` et la clé étrangère `idpatient` :
+
+```sql
+SELECT idpatient
+FROM MEDICAL
+WHERE etat = 'hernie discale';
+```
+
+### Q2
+#### Solution
+Jointure entre PATIENT et MEDICAL sur la clé primaire `id` = clé étrangère `idpatient` :
+
+```sql
+SELECT PATIENT.nom, PATIENT.prenom
+FROM PATIENT
+JOIN MEDICAL ON PATIENT.id = MEDICAL.idpatient
+WHERE MEDICAL.etat = 'spondylolisthésis';
+```
+
+Équivalent avec sous-requête : `SELECT nom, prenom FROM PATIENT WHERE id IN (SELECT idpatient FROM MEDICAL WHERE etat = 'spondylolisthésis');`
+
+### Q3
+#### Solution
+Regroupement par état. Comme un même patient peut posséder plusieurs relevés médicaux (plusieurs lignes dans MEDICAL), on compte les **patients distincts** :
+
+```sql
+SELECT etat, COUNT(DISTINCT idpatient) AS nb_patients
+FROM MEDICAL
+GROUP BY etat;
+```
+
+(`COUNT(*)` compterait les relevés médicaux et non les patients.)
+
+### Q4
+#### Solution
+Pour des tableaux de grande taille, Numpy stocke les données dans un **bloc mémoire contigu de type homogène** (par exemple float32 : 4 octets par élément, contre un objet Python par élément dans une liste) et exécute les opérations **en boucle compilée (C)**, sans interpréteur Python par élément : le calcul est vectorisé, donc beaucoup plus rapide et la mémoire plus compacte. S'y ajoutent le broadcasting et les routines d'algèbre linéaire.
+
+### Q5
+#### Solution
+`data` : N lignes × 6 colonnes de flottants codés sur 32 bits (norme IEEE 754), soit 4 octets par élément ; `etat` : N entiers codés sur 8 bits, soit 1 octet par élément. Avec N = 100 000 :
+
+$$M_{data} = 100\,000 \times 6 \times 4 = 2\,400\,000\ \text{octets}$$
+
+$$M_{etat} = 100\,000 \times 1 = 100\,000\ \text{octets}$$
+
+$$\boxed{M_{totale} = 2\,500\,000\ \text{octets} = 2{,}5\ \text{Mo}}$$
+
+### Q6
+#### Solution
+```python
+def separationParGroupe(data, etat):
+    groupes = [[], [], []]
+    for i in range(len(data)):
+        groupes[etat[i]].append(data[i])
+    return groupes
+```
+
+La fonction renvoie une liste de 3 sous-tableaux (listes de lignes), chaque patient étant rangé dans le groupe correspondant à `etat[i]` ∈ {0, 1, 2}.
+
+### Q7
+#### Solution
+Avec `n = len(data[0]) = 6` (nombre d'attributs) :
+
+- **ARGS1** = `(n, n, i*n + j + 1)` : sous-figure (i, j) d'une matrice n×n, numérotée de 1 à n² en partant du haut gauche, de gauche à droite puis de haut en bas ;
+- **TEST** = `(i != j)` : hors diagonale → nuage de points (scatter), diagonale → histogramme ;
+- **ARGS2** = `(groupes[k][:, i], groupes[k][:, j], marker=mark[k])` : attribut i en abscisse, attribut j en ordonnée, un symbole par groupe k ;
+- **ARGS3** = `(data[:, i],)` : histogramme de l'attribut i sur l'ensemble des patients.
+
+### Q8
+#### Solution
+- **Diagonale** : histogramme des fréquences de chaque attribut pris isolément → distribution de chaque attribut (centre, dispersion, forme), et donc pertinence éventuelle d'une normalisation avant classification ;
+- **Hors diagonale** : nuage de points de l'attribut i en fonction de l'attribut j, avec un symbole par état → lisibilité de la **séparation des classes** dans chaque projection 2D et mise en évidence d'attributs redondants (corrélés).
+
+## Partie III.1 — Méthode KNN
+
+### Q9
+#### Solution
+On ramène min(X) à 0 et max(X) à 1 par la transformation affine (min-max) :
+
+$$\boxed{x_{norm,j} = \frac{x_j - \min(X)}{\max(X) - \min(X)}}$$
+
+### Q10
+#### Solution
+```python
+def min_max(X):
+    mini = X[0]
+    maxi = X[0]
+    for x in X:
+        if x < mini:
+            mini = x
+        if x > maxi:
+            maxi = x
+    return mini, maxi
+```
+
+Un seul parcours du vecteur : complexité **linéaire** O(len(X)).
+
+### Q11
+#### Solution
+```python
+def distance(z, data):
+    dist = []
+    for x in data:                       # x = ligne (n-uplet) de data
+        s = 0
+        for i in range(len(z)):
+            s += (x[i] - z[i]) ** 2
+        dist.append(s ** 0.5)            # norme euclidienne
+    return dist
+```
+
+La fonction renvoie une liste de N distances euclidiennes entre z et chaque ligne de `data`. Variante vectorisée avec numpy : `return list(np.sqrt(((data - z) ** 2).sum(axis=1)))`.
+
+### Q12
+#### Solution
+C'est le **tri fusion** (*merge sort*). Par rapport au tri par insertion (O(N²) au pire et en moyenne sur un ordre aléatoire), il garantit une complexité **O(N log N) dans tous les cas**. Inconvénient du programme proposé : il n'est **pas en place** — chaque appel construit de nouvelles listes (`tmp1`, `tmp2`, tranches `T1[1:]`, concaténations `[T1[0]] + fct(...)`), d'où une consommation mémoire importante et des copies coûteuses (en Python, la fusion par concaténation de listes dégrade de fait la complexité effective).
+
+### Q13
+#### Solution
+```python
+def fct(T1, T2):
+    if T1 == []:
+        return T2                          # ligne 1
+    if T2 == []:
+        return T1                          # ligne 2
+    if T1[0][0] < T2[0][0]:
+        return [T1[0]] + fct(T1[1:], T2)
+    else:
+        return [T2[0]] + fct(T1, T2[1:])   # ligne 3
+```
+
+### Q14
+#### Solution
+- **Partie 1 (lignes 3–7)** : `dist = distance(z, data)` calcule les N distances euclidiennes entre z et chaque échantillon connu ; on construit la liste T des couples `[distance, indice i]` et on la trie par distance croissante. **Remarque** : `tri` renvoie une nouvelle liste, il faut donc écrire `T = tri(T)` — l'appel `tri(T)` seul (ligne 7) ne modifie pas T.
+- **Partie 2 (lignes 10–12)** : `select` est un compteur par classe, initialisé à 0 ; pour chacun des K plus proches voisins (les K premières lignes de T trié), on incrémente `select[etat[T[i][1]]]`.
+- **Partie 3 (lignes 15–21)** : on détermine l'indice `ind` du maximum de `select`, c'est-à-dire la **classe majoritaire** parmi les K voisins, et on le renvoie.
+- Variables locales : `T` = couples [distance, indice de l'échantillon] triés par distance croissante ; `dist` = liste des distances de z à chaque échantillon connu ; `select` = histogramme des classes parmi les K plus proches voisins ; `ind` = indice de la classe majoritaire (classe prédite).
+
+### Q15
+#### Solution
+Matrice de confusion pour K = 8 (ligne = état réel `etattest`, colonne = état prédit, d'après `mat[etattest[i], etatpredit[i]] += 1`) :
+
+$$\begin{pmatrix} 23 & 4 & 7 \\ 7 & 11 & 1 \\ 5 & 2 & 40 \end{pmatrix}$$
+
+- **Diagonale** : nombre de patients **bien classés** pour chaque état (vrais positifs) ; la trace donne le total de succès : 23 + 11 + 40 = 74, soit **74 % de réussite**.
+- **Première ligne** (état réel 0 « normal ») : 34 patients réellement normaux, dont 23 bien classés (≈ 67,6 %), 4 prédits « hernie discale » et 7 prédits « spondylolisthésis ».
+- **Première colonne** (prédit 0) : 35 patients prédits « normal », dont 23 le sont réellement (précision ≈ 23/35 ≈ 65,7 %) ; 7 étaient des hernies discales et 5 des spondylolisthésis (erreurs de la classe 0).
+
+**Rôle** : la matrice de confusion évalue finement le classifieur — taux de succès global, erreurs par classe, précision et rappel de chaque classe.
+
+### Q16
+#### Solution
+La figure 4 (image non OCRisée ; seuls les axes sont lisibles dans le texte extrait : taux de réussite entre 60 % et 80 % pour K entre 0 et 20) présente le comportement classique de KNN : pour K petit, la décision est très locale, sensible au bruit et aux points atypiques (variance élevée) ; pour K grand, la classe majoritaire d'un voisinage large l'emporte systématiquement (sous-apprentissage, biais élevé) ; le taux de réussite passe donc par un **maximum pour une valeur intermédiaire de K**. Critique : même au mieux, environ un quart des 100 patients test sont mal classés (taux < 80 %) ; le choix de K ne doit pas se faire sur les données d'apprentissage mais par **validation croisée** sur le jeu test ; un K pair peut en outre créer des égalités dans le vote majoritaire.
+
+## Partie III.2 — Classifieur naïf bayésien
+
+### Q17
+#### Solution
+```python
+def moyenne(x):
+    n = len(x)
+    s = 0
+    for xi in x:
+        s += xi
+    return s / n
+
+def variance(x):
+    n = len(x)
+    m = moyenne(x)
+    s = 0
+    for xi in x:
+        s += (xi - m) ** 2
+    return s / n
+```
+
+Complexité linéaire moyenne O(n) : un parcours pour la somme, un second pour la variance (variance « population », divisée par n, comme rappelé dans l'énoncé).
+
+### Q18
+#### Solution
+```python
+def synthese(data, etat):
+    groupes = separationParGroupe(data, etat)
+    res = []
+    for g in groupes:
+        g = array(g)                       # conversion en array (colonnes faciles à extraire)
+        ligne = []
+        for j in range(len(g[0])):         # parcours des 6 attributs (colonnes)
+            colonne = g[:, j]
+            ligne.append([moyenne(colonne), variance(colonne)])
+        res.append(ligne)
+    return res
+```
+
+Renvoie une liste de 3 listes de 6 doublets `[moyenne, variance]`, regroupés par valeur de `etat` (0, 1, 2).
+
+### Q19
+#### Solution
+```python
+from numpy import pi, exp, sqrt
+
+def gaussienne(a, moy, v):
+    return (1 / sqrt(2 * pi * v)) * exp(-(a - moy) ** 2 / (2 * v))
+```
+
+### Q20
+#### Solution
+```python
+def probabiliteGroupe(z, data, etat):
+    stats = synthese(data, etat)
+    N = len(data)
+    n = len(z)
+    nb = len(stats)                        # 3 groupes
+    probas = []
+    for j in range(nb):
+        p = etat.count(j) / N              # a priori P(Y = yj) = fréquence de la classe
+        for i in range(n):
+            moy, var = stats[j][i]
+            p = p * gaussienne(z[i], moy, var)
+        probas.append(p)
+    return probas
+```
+
+Si `etat` est un array numpy, remplacer `etat.count(j)` par `(etat == j).sum()`. La fonction renvoie la liste des 3 probabilités d'appartenance (numérateur de Bayes sous hypothèse d'indépendance : a priori × produit des gaussiennes).
+
+### Q21
+#### Solution
+```python
+def prediction(z, data, etat):
+    probas = probabiliteGroupe(z, data, etat)
+    ind = 0
+    for k in range(1, len(probas)):
+        if probas[k] > probas[ind]:
+            ind = k
+    return ind
+```
+
+`prediction(z, data, etat)` renvoie le **numéro du groupe** auquel appartient le plus probablement z (argmax des probabilités de groupe). Pour le patient test de l'énoncé (48,26 ; 16,42 ; 36,33 ; 31,84 ; 94,88 ; 28,34), les probabilités données (1,1·10⁻¹⁵ ; 7,4·10⁻¹⁶ ; 5,4·10⁻¹³) conduisent au groupe **2** (spondylolisthésis), ce qui est cohérent avec la valeur élevée de glissement (28,34 mm) et la table de synthèse.
+
+### Q22
+#### Solution
+Le produit de nombreuses probabilités strictement inférieures à 1 devient très vite inférieur à la plus petite valeur positive représentable en virgule flottante (sous-flot, *underflow*) : avec 6 attributs, les probabilités de l'exemple sont déjà de l'ordre de 10⁻¹³ à 10⁻¹⁵, et un produit plus long peut descendre sous 10⁻³⁰⁸, valeur ramenée à 0. En passant au logarithme, les produits deviennent des **sommes** :
+
+$$\log\!\Bigl(P(Y=y_j)\prod_i P(X_i=z_i \mid Y=y_j)\Bigr) = \log P(Y=y_j) + \sum_i \log P(X_i=z_i \mid Y=y_j)$$
+
+Le logarithme étant une fonction croissante, l'argmax est conservé : on retient le groupe qui maximise cette somme, avec des calculs numériquement stables (et comparables en ordre de grandeur).
+
+### Q23
+#### Solution
+KNN (K = 8), matrice de la page 8 :
+
+$$\begin{pmatrix} 23 & 4 & 7 \\ 7 & 11 & 1 \\ 5 & 2 & 40 \end{pmatrix} \qquad \text{trace} = 23 + 11 + 40 = 74$$
+
+$$\boxed{\text{taux de réussite KNN} = \frac{74}{100} = 74\ \%}$$
+
+Classifieur naïf bayésien, matrice de l'énoncé :
+
+$$\begin{pmatrix} 23 & 9 & 8 \\ 9 & 10 & 1 \\ 10 & 1 & 49 \end{pmatrix} \qquad \text{trace} = 23 + 10 + 49 = 82$$
+
+$$\boxed{\text{taux de réussite naïf bayésien} = \frac{82}{100} = 82\ \%}$$
+
+**Discussion** : sur ce jeu de 100 patients test, le classifieur naïf bayésien (82 %) devance KNN à K = 8 (74 %). Pourtant, l'hypothèse d'indépendance des attributs est discutable ici (les six grandeurs biomécaniques sont manifestement corrélées), tandis que KNN ne fait aucune hypothèse de distribution mais dépend du choix de K et de la normalisation min-max. Les deux méthodes restent simples et atteignent les trois quarts à quatre cinquièmes de réussite ; l'écart observé sur 100 échantillons devrait être confirmé par validation croisée avant de conclure.
+
+## Bilan
+
+- **SQL** : `SELECT ... WHERE` (Q1), jointure ou sous-requête `IN` (Q2), `GROUP BY` avec `COUNT(DISTINCT ...)` pour compter des patients et non des relevés (Q3).
+- **Numpy** : tableaux homogènes en mémoire contiguë, calculs vectorisés en C (Q4) ; tailles : float32 = 4 o, uint8 = 1 o → 2,5 Mo pour N = 100 000 patients × 6 attributs (Q5).
+- **Visualisation** : séparation par groupe (Q6) ; matrice n×n de sous-figures `subplot(n, n, i*n+j+1)`, scatter hors diagonale avec un marqueur par classe, histogramme sur la diagonale (Q7–Q8).
+- **KNN** : normalisation min-max (Q9), min/max en O(n) (Q10), distance euclidienne (Q11), tri fusion O(N log N) mais non en place ici (Q12–Q13), vote majoritaire sur les K voisins (Q14), matrice de confusion — ligne = réel, colonne = prédit, trace = succès (Q15), choix de K par validation (Q16).
+- **Naïf bayésien gaussien** : moyenne et variance en O(n) (Q17), synthèse [moyenne, variance] par attribut et par classe (Q18), densité gaussienne (Q19), probabilité de groupe = a priori × produit des conditionnelles (Q20), prédiction par argmax (Q21), passage au logarithme contre le sous-flot (Q22), comparaison des taux de réussite (Q23).
+- **Limites** : la figure 4 (taux de réussite en fonction de K) est une image non lisible dans l'extraction texte ; le commentaire de Q16 est donné par la méthode et les axes lus (60–80 %, K ∈ [0, 20]), la lecture fine de la courbe restant à faire sur le sujet original.
