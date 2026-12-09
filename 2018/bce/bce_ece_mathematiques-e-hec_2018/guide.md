@@ -477,7 +477,7 @@ Les variables ne prenant que les valeurs 0 et 1, ce calcul détermine leur loi :
 
 **b)** Pour $S_2=1$, il faut additionner les deux cases hors diagonale. Pour $S_2=0$ ou 2, il n’y a qu’une case à prendre. Autrement dit, pour chaque $k$ il y a $\binom 2k$ couples ordonnés de somme $k$, de même probabilité. Il vient
 
-$$\boxed{\mathbb P(S_2=k)=\binom 2k\frac{(a)^{[k]}(b)^{[2-k]}}{(a+b)^{[2]}}\qquad(k\in\{0,1,2\}).$$
+$$\boxed{\mathbb P(S_2=k)=\binom 2k\frac{(a)^{[k]}(b)^{[2-k]}}{(a+b)^{[2]}}\qquad(k\in\{0,1,2\}).}$$
 
 Les trois valeurs sont effectivement prises avec probabilité positive puisque $a,b>0$. On reconnaît **$\mathbf B(2;a,b)$**.
 

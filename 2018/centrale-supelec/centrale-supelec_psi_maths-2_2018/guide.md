@@ -191,7 +191,7 @@ On retrouve ainsi les deux valeurs de Q8 à la limite.
 Les valeurs de $Y_n$ sont $1/n,2/n,\ldots,1$. Sa génératrice, définie sur $\mathbb R$ puisque le support est fini, vaut
 $$M_{Y_n}(t)=\frac1n\sum_{k=1}^n e^{tk/n}.$$
 Lorsque $t=0$, tous les termes valent $1$, donc **$M_{Y_n}(0)=1$**. Sinon, posons $v=e^{t/n}$. La somme de $v^k$ pour $k=1,\ldots,n$ vaut $v(v^n-1)/(v-1)$. Comme $v^n=e^t$, cela donne
-$$\boxed{M_{Y_n}(t)=\frac{e^t-1}{n(1-e^{-t/n})}\qquad(t\ne0).$$
+$$\boxed{M_{Y_n}(t)=\frac{e^t-1}{n(1-e^{-t/n})}\qquad(t\ne0).}$$
 
 ### Q13
 > [!INDICATION]
