@@ -1,0 +1,100 @@
+# ENA Troisième concours — Finances publiques 2020 · Corrigé guidé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+
+## Présentation du sujet
+
+Il s’agit de trois réponses synthétiques, non d’une dissertation unique. En Q1 (7 points), la difficulté est de passer d’un **constat de niveau** à un **jugement sur l’excès**. En Q2 (7 points), il faut expliquer pourquoi le législateur choisit de minorer un impôt pour atteindre un objectif qui n’est pas fiscal. En Q3 (6 points), proposer plus de dépenses européennes oblige à désigner les missions à financer, mais aussi ceux qui décideront et qui paieront.
+
+Sur les trois heures, une répartition possible est de consacrer 15 minutes à la lecture et aux trois plans, 55 minutes à chacune des deux premières réponses, 45 minutes à la troisième et 10 minutes à la relecture. Le calcul des écarts en Q1 et la définition du droit commun en Q2 sont deux points d’entrée accessibles. Ne pas perdre de temps à tenter de reconstituer les pages manquantes : dans l’extraction fournie, le document 1 est lisible, mais les documents 2 et 3 ne livrent pas leur détail chiffré.
+
+## Réponses aux questions
+
+### Q1
+> [!INDICATION]
+> Relever l’unité, le champ et la note au bas du tableau. Comparer ensuite la France à l’agrégat européen à la dernière date, puis refaire la comparaison à la première date.
+
+> [!INDICATION]
+> Imaginer deux ménages qui ont le même besoin de couverture maladie, mais ne la financent pas de la même façon. Quelles informations faudrait-il ajouter au tableau pour comparer leur situation réelle ?
+
+#### Solution
+
+**Établir le constat sur un périmètre précis.** Le taux de prélèvements obligatoires rapporte les impôts et cotisations sociales obligatoires au PIB. Il ne mesure ni les seules recettes de l’État, ni un taux d’imposition individuel. Le document 1, de source Eurostat, couvre les administrations publiques et les institutions de l’Union. Il inclut les cotisations sociales *imputées* : lorsqu’un employeur sert directement certaines prestations sociales, la comptabilité peut retracer l’équivalent d’une cotisation, même sans versement à une caisse distincte. Il ne faut donc pas remplacer la valeur du tableau par celle d’une série nationale de définition différente.
+
+| Série du document 1 | 2009 | 2018 | Variation de 2009 à 2018 |
+|---|---:|---:|---:|
+| France | 44,1 % du PIB | 48,4 % du PIB (provisoire) | +4,3 points |
+| Union européenne à 28 | 38,4 % du PIB | 40,3 % du PIB | +1,9 point |
+| Zone euro à 19 | 39,4 % du PIB | 41,7 % du PIB | +2,3 points |
+
+En 2018, l’écart France–UE est la différence entre les deux ratios : 48,4 moins 40,3, soit **8,1 points de PIB**, contre 5,7 points en 2009. Il s’est donc creusé de 2,4 points. Le rang confirme le constat : en fin de période, la France devance notamment la Belgique (47,2 %) et le Danemark (45,3 %). L’agrégat de l’UE constitue un point de comparaison, pas une norme de bonne gestion.
+
+**Comparer ce que les ménages paient et ce qu’ils obtiennent.** L’absence de contrepartie directe et immédiate ne signifie pas que les prélèvements sont sans utilité pour ceux qui les acquittent. Les cotisations ouvrent des droits sociaux ; l’impôt finance notamment l’enseignement, les infrastructures et la redistribution. Si une couverture publique est réduite et qu’un ménage achète une assurance privée volontaire pour la remplacer, les prélèvements obligatoires baissent mais le besoin d’assurance demeure. Pour juger du gain réel, il faut connaître la prime, la couverture obtenue et la situation de ceux qui ne peuvent pas s’assurer.
+
+**Rechercher où se situe l’excès éventuel.** Du côté des recettes, le bon indicateur pour une embauche est l’écart entre le coût supplémentaire pour l’employeur et le revenu supplémentaire pour le salarié, non le ratio national de prélèvements. Du côté des dépenses, il faut rechercher si le même service pourrait être rendu à moindre coût. Il y a enfin une question de justice et de consentement : les articles 13 et 14 de la Déclaration de 1789 relient la contribution commune aux facultés contributives et au droit des citoyens d’en suivre l’emploi. Un même rendement peut être obtenu par deux systèmes très différents au regard de ces exigences.
+
+**Le taux français invite donc à examiner en priorité les prélèvements pénalisants et les dépenses inefficaces, non à viser mécaniquement 40,3 %.** Une réforme à rendement constant peut améliorer la répartition de l’effort. Une baisse nette des recettes pose une autre question : quels gains d’efficience ou quelles prestations moindres permettront de ne pas reporter la charge sur la dette ?
+
+> [!METHODE]
+> Séparer trois opérations : mesurer l’écart, proposer un mécanisme explicatif, choisir un critère de jugement. Le tableau suffit pour la première ; il ne chiffre ni la part de l’écart imputable aux retraites ni l’efficacité de la dépense de santé.
+
+> [!PIEGE]
+> Les 8,1 points sont un **écart entre deux ratios en 2018**, non la hausse française depuis 2009, et encore moins le pourcentage de revenu que chaque ménage récupérerait en cas d’alignement.
+
+### Q2
+> [!INDICATION]
+> Pour un même contribuable, comparer l’impôt avec la mesure à celui qu’il paierait selon la règle de référence. Poser ensuite une question différente : que ferait ce contribuable en l’absence de la mesure ?
+
+> [!INDICATION]
+> Suivre un avantage depuis l’année où le droit est acquis jusqu’à celle où il est imputé ou remboursé. Que faut-il vérifier avant d’interpréter une série lorsqu’une politique change d’instrument ?
+
+#### Solution
+
+**Rappel de cours : c’est la dérogation à une norme qui définit la dépense fiscale.** Un abattement réduit l’assiette avant calcul de l’impôt ; une réduction s’impute sur l’impôt dû ; un crédit d’impôt restituable peut bénéficier même à une personne qui ne doit pas d’impôt. Ces distinctions changent la portée de la politique. Si l’objectif est d’aider un ménage non imposable à acheter un service, une simple réduction de son impôt sur le revenu n’y suffit pas. Inversement, tout élément favorable au contribuable n’est pas une dépense fiscale : le barème normal est une référence pour le calcul, et non lui-même une somme de dérogations.
+
+**L’avantage fiscal peut modifier un comportement ou soutenir un revenu.** En recherche, une entreprise ne peut pas s’approprier tous les gains des connaissances qu’elle produit. Le crédit d’impôt recherche abaisse le coût qu’elle supporte pour l’inciter à engager des travaux utiles qui, sans aide, ne seraient pas rentables pour elle. Le crédit d’impôt pour l’emploi d’un salarié à domicile, lui, diminue le prix du service déclaré et peut favoriser la déclaration du travail. L’exonération d’impôt sur le revenu des prestations familiales obéit à une logique différente : il s’agit de préserver un transfert pour les familles concernées, non de leur faire adopter un comportement nouveau.
+
+Le choix de l’impôt présente un avantage administratif lorsque les données nécessaires figurent déjà dans la déclaration : le droit peut être ouvert selon des critères uniformes sans procédure d’attribution d’une subvention. Mais le contribuable doit connaître l’avantage et, souvent, pouvoir avancer la dépense. Une aide versée au moment de l’achat peut mieux atteindre un public contraint par sa trésorerie.
+
+**Lire l’évolution à instrument et à périmètre comparables.** Le document 2 annonce des dépenses fiscales « au format du PLF 2020 ». Il faut donc distinguer l’inventaire des dispositifs, les changements de classement et le coût de chacun. Un repère budgétaire distinct de la série illisible est donné par le tome II des *Voies et moyens* : environ 90 milliards d’euros prévus pour 2020, et non une exécution déjà constatée en octobre 2019. Le CICE montre pourquoi le périmètre importe. Calculé sur les rémunérations n’excédant pas 2,5 SMIC, il visait à soutenir la compétitivité et l’emploi par un crédit d’impôt. Pour les rémunérations versées depuis 2019, des allègements de cotisations patronales lui ont en règle générale succédé. Les anciennes créances fiscales et les nouveaux allègements sociaux peuvent ainsi peser simultanément sur les comptes publics. Pour apprécier l’effort en faveur de l’emploi, suivre la seule ligne fiscale serait trompeur.
+
+**Évaluer le résultat propre de la mesure.** Pour l’emploi à domicile, l’indicateur pertinent n’est pas seulement le nombre d’heures déclarées par les bénéficiaires, mais le nombre d’heures *supplémentaires* créées ou déclarées grâce au crédit. L’aide versée pour des heures qui auraient de toute façon été déclarées constitue, au regard de cet objectif incitatif, un effet d’aubaine. Le Parlement doit pouvoir rapprocher l’effet obtenu du coût, de la distribution de l’avantage et des résultats accessibles par une subvention. **Une dépense fiscale se justifie si elle atteint mieux l’objectif qu’un autre instrument de coût comparable ; à défaut, il faut la recentrer, la remplacer ou l’éteindre.**
+
+> [!METHODE]
+> Distinguer les deux situations de référence. Pour chiffrer la dépense fiscale, on compare des **règles d’impôt**. Pour évaluer son efficacité, on compare des **comportements ou des revenus avec et sans aide**. Le premier calcul ne dispense jamais du second.
+
+> [!PIEGE]
+> Un coût fiscal estimé n’est pas une recette certaine en cas de suppression : les contribuables peuvent changer de comportement et plusieurs dispositifs interagir. L’inscription d’un chiffrage en annexe au PLF n’en fait pas non plus un crédit limitatif.
+
+### Q3
+> [!INDICATION]
+> Choisir un investissement dont les bénéfices dépassent une frontière et se demander qui aurait intérêt à le payer. Refaire le raisonnement pour un service dont les bénéfices restent locaux.
+
+> [!INDICATION]
+> Distinguer une nouvelle priorité dans l’enveloppe existante, une mission permanente supplémentaire et une intervention de crise. Pour chacune, poser la question de la recette ou du remboursement.
+
+#### Solution
+
+**Identifier le budget dont il est question.** Le document 3 vise l’exercice 2019, sous le cadre financier pluriannuel 2014-2020. Le budget général initial adopté pour 2019 donne un ordre de grandeur d’environ 148 milliards d’euros en crédits de paiement, proche de 1 % du RNB de l’Union. Les crédits d’engagement autorisent la souscription d’obligations, parfois pluriannuelles ; les crédits de paiement autorisent leur règlement au cours de l’exercice, y compris pour des engagements antérieurs. Ni les uns ni les autres ne sont, par eux-mêmes, une mesure de l’exécution définitive.
+
+Les dépenses de l’Union ne se résument pas au fonctionnement de ses institutions. L’agriculture et la cohésion économique, sociale et territoriale constituent deux grandes destinations des crédits. À l’inverse, la majeure partie de la protection sociale relève des États. Il serait donc aussi erroné de juger le budget européen dérisoire par simple comparaison avec un budget national que de juger ses frais de fonctionnement excessifs à partir de son montant total.
+
+**Déterminer quelles dépenses gagneraient à être européennes.** Une interconnexion électrique profite aux usagers des deux côtés de la frontière : si chacun attend que le voisin en supporte le coût, l’investissement sera insuffisant. Le cofinancement commun peut corriger ce défaut. Les fonds de cohésion répondent, eux, à un objectif de convergence : le bénéfice d’une infrastructure financée dans une région moins prospère ne s’arrête pas nécessairement à cette région. C’est pourquoi le solde comptable entre ce qu’un pays verse et ce qu’il reçoit est un mauvais critère pour juger seul de l’utilité du budget.
+
+Une troisième justification est la stabilisation. Lors d’une crise commune, un État durement touché et déjà endetté peut être contraint de réduire ses investissements au pire moment. Un effort européen temporaire permet de mieux partager le risque. L’accord politique du Conseil européen de juillet 2020 sur la relance par emprunt commun en fournit une illustration. Il ne s’agit ni d’une dépense engagée au titre de 2019, ni d’un argument pour financer indéfiniment par la dette des dépenses ordinaires.
+
+**Arbitrer et financer.** Il faut commencer par rechercher les redéploiements possibles : une dépense dont l’utilité est strictement locale ne devient pas plus efficace parce qu’elle transite par l’Union. Si des crédits supplémentaires restent nécessaires, le Parlement européen et le Conseil arrêtent le budget annuel dans le respect de l’équilibre et des plafonds pluriannuels. Le cadre financier pluriannuel est adopté par le Conseil à l’unanimité après approbation du Parlement européen (article 312 du TFUE). Le budget dispose notamment des droits de douane, d’une ressource calculée sur une assiette de TVA harmonisée et de la ressource RNB, qui assure l’équilibre. Dans les plafonds existants, mobiliser davantage cette dernière accroît l’effort national. Si l’on choisit de créer une ressource propre, la procédure est différente : décision unanime du Conseil après consultation du Parlement européen, puis approbation par les États selon leurs règles constitutionnelles.
+
+**La réponse est favorable à une hausse ciblée : un projet transfrontalier doit avoir un bénéfice commun identifiable ; une mission permanente, une recette durable ; une intervention exceptionnelle par emprunt, une échéance et des modalités de remboursement.** Dans chaque cas, l’utilisation des crédits doit pouvoir être contrôlée et leurs résultats évalués.
+
+> [!METHODE]
+> Pour commenter une ventilation budgétaire, rapporter les crédits d’une rubrique au total **de même nature et du même exercice**. Pour recommander leur hausse, indiquer ensuite ce que les États feraient séparément : la valeur ajoutée européenne se démontre par cette comparaison, non par la taille du poste.
+
+> [!PIEGE]
+> L’équilibre du budget annuel prévu à l’article 310 du TFUE n’équivaut pas à une interdiction de tout emprunt de l’Union. À l’inverse, un emprunt autorisé pour une opération exceptionnelle n’est pas une ressource définitive : son service pèsera sur des budgets futurs.
+
+## Bilan
+
+Trois vérifications sont transposables à d’autres sujets. **Quel périmètre compare-t-on ?** Les cotisations imputées, les allègements sociaux ou les engagements pluriannuels changent le sens d’un chiffre. **Que se passerait-il sans la mesure ?** C’est ainsi que l’on distingue gain réel, simple transfert de charge et effet d’aubaine. **Qui décide et qui finance ?** Une recommandation devient défendable lorsqu’elle précise le service attendu, le niveau de décision, la ressource mobilisée et le moyen d’en contrôler l’emploi.
