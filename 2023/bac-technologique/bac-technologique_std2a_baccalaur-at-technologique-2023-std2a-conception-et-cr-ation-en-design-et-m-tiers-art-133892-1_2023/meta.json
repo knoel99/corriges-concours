@@ -1,0 +1,26 @@
+{
+  "slug": "bac-technologique_std2a_baccalaur-at-technologique-2023-std2a-conception-et-cr-ation-en-design-et-m-tiers-art-133892-1_2023",
+  "epreuve": {
+    "concours": "Bac technologique",
+    "filiere": "STD2A",
+    "matiere": "baccalaur at technologique 2023 std2a conception et cr ation en design et m tiers art 133892 1",
+    "annee": 2023
+  },
+  "questions": 0,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "DeepSeek V4.1 Flash via Fireworks Nexus",
+      "provider": "fireworks (Claude Code)",
+      "effort": "high",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Claude Code à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "fireworks",
+    "model": "DeepSeek V4.1 Flash via Fireworks Nexus"
+  }
+}
