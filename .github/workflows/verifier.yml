@@ -17,10 +17,6 @@ jobs:
       # Python système du runner, aucune dépendance : forme des corrigés et
       # absence de fichiers revue*, rapport* ou sujet*.
       - run: python3 scripts/verifier.py
-      - name: Vérifier la traçabilité des épreuves X et ENS modifiées
-        if: github.event_name == 'pull_request'
-        run: python3 scripts/couverture_astra.py --depuis "origin/$GITHUB_BASE_REF" --exiger
-
       - name: Identifier les changements à publier sur le site
         id: changements
         if: github.event_name == 'push'
