@@ -1,0 +1,26 @@
+{
+  "slug": "bac-technologique_st2s_epreuves-ecrites-de-specialite-hors-mathematiques-26-2sst2sme1_2026",
+  "epreuve": {
+    "concours": "Bac technologique",
+    "filiere": "ST2S",
+    "matiere": "Épreuves écrites de spécialité hors mathématiques — 26-2sst2sme1",
+    "annee": 2026
+  },
+  "questions": 3,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-sol",
+      "provider": "codex",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-sol"
+  }
+}
