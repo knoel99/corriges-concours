@@ -1,0 +1,131 @@
+# Bac général Terminale — HLP (spécialité) — jour 1 2021 · Corrigé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.2 Sol Max standard
+
+## Présentation du sujet
+
+L’épreuve du lundi 7 juin 2021 (21-HLPJ1ME2) dure quatre heures. La calculatrice et le dictionnaire sont interdits. Le candidat choisit le sujet 1 ou le sujet 2 et traite les deux parties du sujet choisi sur des copies séparées. Chaque partie vaut 10 points.
+
+Le sujet 1 associe une interprétation philosophique d’un texte de Michel Foucault sur le rêve et un essai littéraire sur le chaos des rêves. Le sujet 2 associe une interprétation littéraire d’un extrait de *L’Espèce humaine* de Robert Antelme et un essai philosophique sur l’expérience de la violence et l’unité de l’espèce humaine.
+
+## Sujet 1 — Michel Foucault, introduction au *Rêve et l’Existence* de Ludwig Binswanger
+
+### Q1
+
+**Première partie — Interprétation philosophique**
+
+En quoi l’expérience du rêve est-elle une expérience de soi ?
+
+#### Solution
+
+**Problématique** — Comment le rêve peut-il nous faire éprouver ce que nous sommes alors même que notre moi semble se perdre dans la diversité de ses images ?
+
+Dans un rêve, on peut assister à des scènes qui paraissent étrangères à sa propre vie. Il arrive même que le paysage ou les objets y occupent toute la place. Pourtant, dans son introduction à l’ouvrage *Le Rêve et l’Existence* de Ludwig Binswanger (1954), Michel Foucault affirme que cette étrangeté peut être une manière de s’éprouver soi-même. Il faut pour le comprendre chercher le sujet dans l’ensemble du rêve, puis examiner ce que le monde rêvé manifeste de notre existence et ce qui change au réveil.
+
+* * *
+
+La première phrase identifie la « première personne onirique » au « rêve tout entier ». On chercherait spontanément le sujet parmi les personnages, du côté de celui qui voit ou qui agit. Foucault étend pourtant le « je » aux objets, aux bêtes et jusqu’à « l’espace vide ». La répétition de « même » marque à quel point cette extension surprend. Dire qu’un espace vide dit « je », c’est lui reconnaître la capacité d’exprimer celui qui rêve. Un lieu peut ainsi faire éprouver la solitude avant même qu’un personnage l’éprouve sous nos yeux. Ce que le rêve révèle de soi se lit dans la manière dont toute la scène est vécue.
+
+* * *
+
+Foucault donne corps à cette idée dans la série de participes « se creusant », « se brisant », « éclatant », « se prenant ». Le même sujet grammatical, « l’existence », se déploie tantôt comme espace déserté, tantôt comme bruit ou comme bête prise dans un filet. L’image animale donne une consistance sensible à la menace de la mort. Le désert et le vacarme, aussi différents soient-ils, prennent part à une même expérience de dislocation. Le passage invite à saisir cette dynamique d’ensemble. La disposition des lieux, des sons et des choses laisse éprouver ce que signifie exister dans un monde qui se défait et menace de nous emporter.
+
+* * *
+
+C’est ainsi que le rêve donne accès à « son monde ». L’adjectif « radicale » souligne que cette expérience touche à la manière même dont un monde apparaît pour le sujet. L’« univers de l’objectivité » apparaît, lui, lorsqu’on peut regarder les choses comme des objets qui subsistent indépendamment de la manière dont on les éprouve. Foucault situe le rêve à la limite entre ces deux rapports au monde. Il peut dire à la fois que « l’existence est encore son monde » et que « l’existence ne s’y annonce pas comme étant le monde ». La première formule décrit une coïncidence vécue. La seconde indique que cette coïncidence reste implicite dans l’expérience du rêveur. Affirmer expressément que l’on est son monde supposerait déjà qu’on puisse se distinguer de lui. L’image de « l’aurore de l’éveil » marque le seuil où cette séparation redevient possible. L’analyse du rêve permet alors de reconnaître dans ses images des significations de l’existence que le rêveur a d’abord vécues.
+
+* * *
+
+**Le rêve est une expérience de soi parce que le sujet y éprouve sa façon d’exister dans la forme même que prend son monde.** Une scène rêvée fait ainsi sentir la solitude, la dispersion ou la vulnérabilité à travers l’espace et les êtres qui la composent. C’est à ce rapport intime au monde que l’analyse du rêve donne accès.
+
+### Q2
+
+**Deuxième partie — Essai littéraire**
+
+Qu’est-ce que la littérature partage avec le chaos des rêves ?
+
+#### Solution
+
+**Problématique** — Comment le dérèglement propre aux rêves peut-il devenir, dans une œuvre littéraire, une manière de faire sentir autrement le monde et le moi ?
+
+Dans un rêve, une chute peut durer le temps d’une conversation et un objet familier surgir à un endroit impossible. Le chaos désigne ici le bouleversement des règles qui rendent le monde prévisible, jusque dans l’identité de celui qui le perçoit. La littérature peut produire chez son lecteur un trouble comparable. En empruntant aux rêves la liberté d’associer et de métamorphoser, elle rend sensibles des expériences difficiles à saisir à l’état de veille. L’écriture donne à ces bouleversements une forme que le lecteur peut suivre.
+
+* * *
+
+Comme le rêve, la fiction peut faire coexister des détails ordinaires et des événements incompatibles avec les lois familières. Au début des *Aventures d’Alice au pays des merveilles* de Lewis Carroll (1865), Alice suit le Lapin Blanc dans son terrier et se met à tomber dans un puits. La chute lui laisse le loisir de regarder les étagères sur les parois et de saisir un pot de marmelade, qu’elle trouve vide. La précision de ces détails domestiques donne à l’impossible durée de la chute une apparence de banalité. Le récit mène ensuite Alice devant une petite porte qu’elle voudrait franchir. Ses changements de taille déplacent sans cesse l’obstacle. À peine son corps paraît-il s’ajuster au passage qu’il faut encore atteindre la clé. Le lecteur partage ainsi l’expérience d’un monde changeant dans lequel les solutions deviennent à leur tour des difficultés. La succession des surprises entretient le désir de suivre Alice jusqu’à son réveil sur la rive auprès de sa sœur.
+
+* * *
+
+Le désordre du rêve peut aussi atteindre la frontière entre le moi et ce qu’il perçoit. C’est ce que suggère le passage de Foucault avec son « rêve tout entier » à la première personne. À l’ouverture de *Du côté de chez Swann* (1913), Marcel Proust montre un narrateur qui poursuit dans son sommeil ses réflexions sur ce qu’il vient de lire et se croit un instant devenu le sujet de son livre, une église, un quatuor ou encore la rivalité entre François Ier et Charles Quint. L’énumération rapproche un édifice, une œuvre musicale et un conflit historique. Tous peuvent pourtant occuper la même place, celle du sujet qui dit « je ». La croyance se prolonge quelques secondes après le réveil. En racontant le temps qu’il faut pour qu’elle se dissipe, la phrase proustienne rend perceptible le passage d’une identité mouvante au sentiment habituel d’être soi. L’étrangeté de l’association révèle une expérience dont le réveil efface vite la trace.
+
+* * *
+
+L’écriture peut enfin régler minutieusement l’apparition et la disparition de ce monde instable. Dans « Rêve parisien », publié dans la deuxième édition des *Fleurs du mal* (1861), Charles Baudelaire invente un paysage de métal, de marbre et d’eau. Un océan passe sous un tunnel de pierreries et les surfaces brillent sans soleil. Les quatrains réguliers donnent une ordonnance au spectacle en même temps que l’abondance des matières et des reflets le rend difficile à imaginer. La seconde partie ramène brusquement le poète à sa chambre et au bruit de la pendule qui sonne midi. Le poème construit la secousse de l’éveil en faisant succéder à un monde de lumière silencieuse un monde sombre et sonore. Le lecteur peut retrouver ce passage à volonté grâce à la forme du poème.
+
+* * *
+
+**La littérature partage avec le chaos des rêves le pouvoir de déranger les rapports habituels entre les lieux, les choses et le moi.** Par le rythme d’un récit, le choix d’une énumération ou la coupure entre deux parties d’un poème, elle compose cette expérience d’étrangeté et permet au lecteur d’en éprouver puis d’en examiner les effets.
+
+## Sujet 2 — Robert Antelme, *L’Espèce humaine*
+
+### Q1
+
+**Première partie — Interprétation littéraire**
+
+Qu’apporte à la réflexion de Robert Antelme sa méditation poétique sur la nature ?
+
+#### Solution
+
+**Problématique** — Comment la contemplation d’une nature nocturne conduit-elle Antelme à affirmer l’unité de l’espèce humaine ?
+
+Dans *L’Espèce humaine* (1947), après une marche forcée, les prisonniers entassés pour la nuit dans une maison isolée ont tout près d’eux une vallée silencieuse. Robert Antelme s’attarde sur le sommeil des chiens, sur les feuilles et sur la rosée. Cette évocation donne à sentir la vitalité du dehors depuis l’épuisement des déportés. Elle fait naître une comparaison avec les autres vivants, que le récit pousse jusqu’au point où peut s’affirmer l’irréductible humanité des prisonniers.
+
+* * *
+
+L’adverbe « Dehors » ouvre le passage et isole la vallée du lieu où les prisonniers sont entassés. Les phrases courtes suivent une à une les manifestations du vivant. Les chiens dorment « d'un sommeil sain et repu », les arbres « respirent calmement », les feuilles « transpirent ». Le vocabulaire du corps prête à la vallée la tranquillité d’un vivant qui peut se nourrir, s’endormir et reprendre son activité. Le futur de « brilleront tout à l'heure au soleil » donne au paysage un lendemain. Avec la métaphore de l’« immense pelage », les prés deviennent presque un corps à portée de la main. Les questions sur la caresse, qui se reprennent et se précisent, font entendre l’effort pour retrouver un geste de douceur. La contemplation rend sensible tout ce dont les déportés sont privés, jusqu’au plaisir de toucher.
+
+* * *
+
+La reprise de « Jamais on n'aura été » donne à cette attention à la vitalité du dehors un caractère exceptionnel. La réflexion en montre aussitôt la part de projection. « La mort a été chassée par nous des choses de la nature » attribue aux détenus eux-mêmes l’image d’une nature toute-puissante. Ils ont oublié le temps d’un regard que des êtres y meurent aussi. La métaphore « ayant pompé tout pourrissement possible » dit avec quelle intensité ils sentent la mort concentrée dans la salle. La comparaison inverse alors l’échelle des valeurs. Une bête devient « somptueuse » et le destin d’une plante paraît « luxueux ». Le destin de la plante est rapproché de celui qui s’achève dans un lit. Ces termes mesurent la valeur que prend, pour un détenu, le simple fait de pouvoir vivre et mourir selon un cours ordinaire. La lutte pour manger rapproche les prisonniers des bêtes au moment même où la persécution les prive de cette vie ordinaire. Le contraste est d’autant plus violent qu’il a pour cause des décisions humaines. La loi des hommes peut les « conduire ici ».
+
+* * *
+
+Cette ressemblance extrême prépare la déclaration « nous restons des hommes ». L’expression « une autre espèce, qui ne sera jamais nôtre et vers laquelle on tend » tenait ensemble un rapprochement des conditions de vie et une distance que la persécution ne saurait abolir. Antelme appelle « rêve SS » la prétention de faire changer les détenus d’espèce. Les deux conséquences qu’il énonce portent sur la permanence de leur appartenance et sur le pouvoir des distinctions historiques, comme les coutumes et les classes, de masquer une humanité commune. Le dernier « comme eux » étend cette unité aux persécuteurs eux-mêmes. La reprise de « C'est parce que » appuie le retournement final. Le pouvoir de tuer laisse intacte l’appartenance que les SS cherchent à détruire. Les verbes au futur donnent la force d’une certitude à l’annonce de leur défaite. La violence des SS et le sort qu’Antelme leur prédit prennent place dans l’histoire des hommes.
+
+* * *
+
+**La méditation poétique fait sentir la proximité des déportés avec les autres vivants et donne ainsi toute sa force à l’affirmation de leur humanité.** Des sensations du dehors à la pensée d’une espèce commune aux victimes et aux bourreaux, les images et les comparaisons portent le mouvement de la réflexion.
+
+### Q2
+
+**Deuxième partie — Essai philosophique**
+
+L’espèce humaine a-t-elle besoin de faire l’expérience de la violence pour éprouver son unité ?
+
+#### Solution
+
+**Problématique** — La violence est-elle une condition de la reconnaissance de notre humanité commune, ou l’une des circonstances dans lesquelles cette reconnaissance devient urgente ?
+
+En tentant de retrancher certains êtres de la communauté des hommes, une violence extrême semble rendre visible l’unité qu’elle attaque. Cette unité désigne d’abord l’appartenance de tous à une même espèce, quelles que soient leurs conditions de vie. Elle prend un sens moral quand chacun reconnaît à tout autre une égale dignité. Éprouver cette unité peut signifier en vérifier la solidité sous la menace ou en prendre concrètement conscience. La question du besoin engage donc celle d’une condition nécessaire. Il faut examiner ce que la violence révèle, puis ce qui fait que cette vérité peut aussi être reconnue et vécue dans des relations ordinaires.
+
+* * *
+
+Certaines violences rendent manifeste ce que les habitudes et les hiérarchies sociales dissimulent. Privés de la possibilité de vivre selon leurs choix, les prisonniers d’Antelme sont ramenés à des besoins élémentaires. La faim menace des êtres dont les conditions, les origines et les histoires diffèrent. Cette situation met à l’épreuve la permanence de leur appartenance humaine. Lorsque Antelme affirme qu’ils sont des hommes « comme eux », il étend en outre cette unité à ceux qui les persécutent. Les responsabilités restent différentes et la persécution appartient elle-même à l’histoire humaine. À l’échelle politique, la Déclaration universelle des droits de l’homme de 1948, dont le préambule rappelle les conséquences du mépris des droits, montre comment une expérience historique de la violence peut rendre urgente l’affirmation publique de l’égalité en dignité et en droits.
+
+* * *
+
+Cette prise de conscience suppose cependant un jugement sur l’événement. La violence peut aussi isoler, réduire au silence et renforcer les divisions que ses auteurs imposent. Une même épreuve peut donc susciter des réactions très différentes. Et même lorsque la vulnérabilité partagée apparaît avec force, elle laisse ouverte la question de ce que les humains se doivent les uns aux autres. Dans les *Fondements de la métaphysique des mœurs* (1785), Kant fonde une exigence morale sur la capacité des personnes à se donner des fins. Il demande de traiter l’humanité en chaque personne toujours aussi comme une fin. Ce principe vaut en toute circonstance. On peut en faire l’expérience en s’adressant à quelqu’un dont on doit prendre en compte les choix, avant même qu’un danger ou un conflit l’impose.
+
+* * *
+
+La reconnaissance de cette humanité s’apprend dans des actes qui font place à autrui. Dans *Si c’est un homme*, publié en italien en 1947, Primo Levi raconte dans le chapitre sur le chant d’Ulysse comment, à Auschwitz, il cherche à retrouver des vers de Dante et à les traduire pour Jean, qui l’accompagne chercher la soupe. Les deux hommes disposent du temps d’un trajet pour cet échange. Ce qu’ils éprouvent ensemble tient à l’effort de se comprendre et à l’attention prêtée à une parole. La transmission du récit donne ensuite au lecteur accès à la portée de ce geste sans qu’il ait à subir l’épreuve de la déportation. Dans une situation ordinaire aussi, aider un camarade à prendre la parole dans une langue qu’il apprend, puis entendre ce qu’il a à dire, fait éprouver une égalité jusque dans la différence des expériences et des capacités.
+
+* * *
+
+**La violence peut mettre l’unité humaine à l’épreuve et rendre sa reconnaissance urgente. Cette reconnaissance se fonde sur le jugement et se vit aussi dans la parole, le respect des droits et la coopération.** Le témoignage permet de tirer une leçon des violences passées sans faire de leur répétition une condition de notre conscience commune.
+
+## Bilan
+
+Chez Foucault, le rêve fait éprouver le rapport du sujet à son monde. La littérature peut donner une forme partageable à l’étrangeté de ce rapport. Chez Antelme, la méditation sur les autres vivants conduit à l’affirmation d’une humanité commune. L’essai distingue l’épreuve historique de la violence et les conditions dans lesquelles cette unité peut être reconnue.

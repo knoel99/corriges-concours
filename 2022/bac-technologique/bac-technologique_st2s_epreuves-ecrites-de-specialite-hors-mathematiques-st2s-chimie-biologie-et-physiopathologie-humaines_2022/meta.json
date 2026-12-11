@@ -1,0 +1,26 @@
+{
+  "slug": "bac-technologique_st2s_epreuves-ecrites-de-specialite-hors-mathematiques-st2s-chimie-biologie-et-physiopathologie-humaines_2022",
+  "epreuve": {
+    "concours": "Bac technologique",
+    "filiere": "ST2S",
+    "matiere": "Épreuves écrites de spécialité hors mathématiques — st2s chimie biologie et physiopathologie humaines",
+    "annee": 2022
+  },
+  "questions": 52,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-sol",
+      "provider": "codex",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-sol"
+  }
+}

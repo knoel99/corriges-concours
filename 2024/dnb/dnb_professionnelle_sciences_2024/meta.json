@@ -1,0 +1,26 @@
+{
+  "slug": "dnb_professionnelle_sciences_2024",
+  "epreuve": {
+    "concours": "DNB",
+    "filiere": "Professionnelle",
+    "matiere": "Sciences",
+    "annee": 2024
+  },
+  "questions": 9,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "mistral-large-4",
+      "provider": "vibe",
+      "effort": "high",
+      "vitesse": null,
+      "perimetre": "Corrigé brut et guidé rédigés par une session Mistral Vibe à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "vibe",
+    "model": "mistral-large-4"
+  }
+}

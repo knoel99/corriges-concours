@@ -1,0 +1,26 @@
+{
+  "slug": "cpe_troisieme-concours_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-et-du-troisieme-concours-de-cpe-de-2024-476483_2024",
+  "epreuve": {
+    "concours": "CPE",
+    "filiere": "Troisième concours",
+    "matiere": "Sujet de la première épreuve écrite du concours externe et du troisième concours de CPE de 2024-476483",
+    "annee": 2024
+  },
+  "questions": 0,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "mistral-large-4",
+      "provider": "vibe",
+      "effort": "high",
+      "vitesse": null,
+      "perimetre": "Corrigé brut et guidé rédigés par une session Mistral Vibe à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "vibe",
+    "model": "mistral-large-4"
+  }
+}
