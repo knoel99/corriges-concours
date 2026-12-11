@@ -1,0 +1,77 @@
+# Bac technologique S2TMD — Épreuves écrites de spécialité hors mathématiques — s2tmd culture et sciences th trales 2022 · Corrigé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.2 Sol Max standard
+
+## Présentation du sujet
+
+L’épreuve de Culture et Sciences Théâtrales du mercredi 11 mai 2022 dure quatre heures. Elle comprend une analyse dramaturgique comparée (8 points, 2 h), une réflexion d’histoire du théâtre et d’esthétique (4 points, 30 min), puis une note d’intention pour un spectacle (8 points, 1 h 30). Les deux sujets de la deuxième partie sont corrigés pour l’entraînement. À l’examen, le candidat en traite un seul.
+
+## Première partie — Analyse dramaturgique (8 points)
+
+### Q1
+
+#### Solution
+
+**Problématique** — Comment le jeu de Scapin et de Géronte fait-il d’une course contre la montre un affrontement comique, chez Jean-Pierre Vincent et chez Denis Podalydès ?
+
+À l’acte II, scène 7 des *Fourberies de Scapin*, le valet fait croire à Géronte que son fils est retenu sur une galère et qu’il faut verser une rançon pour le libérer. Commencée dans l’indignation du père, la scène s’achève, dans l’extrait, sur l’exaspération du valet. Daniel Auteuil et Mario Gonzalez jouent ce duo dans le spectacle de Jean-Pierre Vincent, créé au Festival d’Avignon en 1990. Benjamin Lavernhe et Didier Sandre le reprennent dans celui de Denis Podalydès, créé à la Comédie-Française en 2017. L’entretien de 2018 éclaire le travail du second duo et transmet deux indices sur le premier, le souvenir du jeu masqué et celui des jeux de bourse de Gonzalez.
+
+Scapin règle les conditions du marché qu’il prétend rapporter. Il connaît la somme, le délai et la situation du ravisseur supposé. Géronte, qui tient les cordons de la bourse, garde pourtant le pouvoir de décider. Lorsqu’il commande d’envoyer la justice, Auteuil comme Lavernhe ont dans « La justice en pleine mer ! » de quoi retourner l’autorité du maître contre lui. Une question pratique suffit à montrer que son ordre est inexécutable. Géronte invoque ensuite le devoir du « serviteur fidèle » et propose que Scapin prenne la place du fils. Le valet feint alors de se déprécier en parlant d’« un misérable comme moi ». Il se protège en affectant d’accepter le jugement social dont le maître tire son pouvoir. Le public, qui connaît la ruse, peut entendre dans les marques de déférence les moyens d’une prise d’autorité.
+
+Le refrain « Que diable allait-il faire dans cette galère ? » revient cinq fois, avec de légères variations. Il change de fonction avec la situation. Il traduit d’abord la stupeur. Il revient après l’échec du recours à la justice, puis après la proposition d’échanger les otages, chaque fois au moment où Géronte devrait avancer vers une décision. L’acteur peut le faire passer de la question incrédule au reproche, puis à une façon de gagner du temps. De son côté, Scapin transforme le malheur raconté en délai à respecter. Après le troisième retour du refrain, il précise que le prétendu ravisseur lui a donné deux heures. Le dialogue s’arrête pourtant sur le prix. Géronte répète les cinq cents écus et interroge la conscience du ravisseur, tandis que Scapin ramène la somme à son équivalent de mille cinq cents livres. L’urgence de l’un fournit à l’autre de nouvelles raisons de discuter.
+
+Podalydès dit avoir travaillé l’impatience de Scapin et la roublardise de Géronte. Ce principe donne au partenaire de Lavernhe une part active dans le rythme du duo. À chaque relance, Sandre peut déplacer l’enjeu de la conversation et imposer sa propre durée. Ainsi, à l’annonce de la clef, « Bon », « Fort bien » et « Oui » scandent un espoir de paiement. Les consignes de Géronte prolongent cet espoir d’un objet à l’autre, de la clef d’armoire à celle du grenier, puis de la manne de hardes aux fripiers. La didascalie « en lui rendant la clef » donne une issue visible à la déception. Le valet rend le premier objet avant d’expliquer que les vêtements rapporteraient trop peu et que la vente prendrait trop de temps. Le dernier retour du refrain, qui se termine par « à cette galère », débouche sur « Oh ! que de paroles perdues ! ». L’affrontement des rythmes aboutit à un constat de temps gaspillé.
+
+Chez Vincent, les souvenirs rapportés dans l’entretien invitent à examiner les ressorts physiques de la farce. Le masque, associé par Sandre à la commedia dell’arte, rend particulièrement importantes l’orientation du corps et la netteté des gestes. Les jeux de scène de Gonzalez autour de la bourse, dont se souvient Podalydès, font de l’argent un enjeu que les acteurs peuvent rendre visible. Ce qui compte dans le duo avec Auteuil est alors le rapport entre l’action sur l’accessoire et la réponse du partenaire. Le mot qui presse peut rencontrer un geste qui retient. Dans l’extrait écrit, l’aller-retour de la clef fournit un point précis où observer un tel rapport. Lorsque tombe la somme de cinq cents écus, un jeu sur un objet peut donner une durée et une forme visibles à la réticence de Géronte.
+
+La mise en scène de 2017 emprunte à la farce d’autres moyens de transformer le corps. Podalydès raconte avoir écarté le masque et proposé à Sandre un « faux corps ». À l’arrivée du costume, le travail a pu se préciser dans les déplacements et Sandre a trouvé la plupart des réponses aux problèmes de jeu évoqués dans l’entretien. Le contraste des silhouettes ou des appuis peut dès lors prolonger l’opposition des rythmes. La préparation décrite par Podalydès montre aussi que l’efficacité d’une réplique célèbre dépend de ce qu’un acteur fait de l’élan de l’autre. Chez Vincent, le souvenir du masque et de la bourse attire l’attention sur la lisibilité physique du duel. Chez Podalydès, l’entretien fait ressortir la construction d’un duo où le valet presse et le père diffère. Les deux approches éclairent le même renversement comique. Scapin gouverne la fiction et Géronte, en résistant au paiement, gouverne le temps qu’elle prend.
+
+## Deuxième partie — Histoire du théâtre et questionnements esthétiques (4 points)
+
+### Q2
+
+#### Solution
+
+**Sujet n°1 — La formation du comédien et l’évolution du jeu**
+
+**Problématique** — Comment la formation rend-elle le comédien capable de renouveler son jeu au contact d’esthétiques différentes ?
+
+Dans sa lettre à Alexandre Borodouline du 11 mars 1901, Constantin Stanislavski invite un aspirant comédien à étudier avant de rejoindre sa troupe. À ses yeux, le théâtre a la force d’une tribune et l’acteur a la responsabilité de comprendre ce qu’il transmet. Le répertoire qu’il appelle de ses vœux, à la suite d’Ibsen, aura une portée philosophique et sociale qui exige de la culture. Le talent donne une disposition. La lecture, la discipline et le travail avec la troupe permettent de saisir les situations et les idées que la pièce fait entrer en conflit. La sévérité de la lettre s’explique par cette ambition et par son contexte de recrutement.
+
+En 1984, Ariane Mnouchkine décrit dans « Le théâtre ou la vie » une autre dimension de l’apprentissage. Le comédien descend, tel un mineur, explorer les êtres et la société. Il s’avance souvent désarmé, selon Mnouchkine. La capacité d’essayer et de reprendre fait dès lors partie de son apprentissage. Il taille ensuite ce qu’il rapporte pour lui donner une forme que les spectateurs puissent recevoir. Le travail de l’imagination engage donc le corps et la voix. L’acteur apprend à se représenter une situation assez clairement pour qu’une posture, un rythme ou un regard en communiquent quelque chose. Le jeu de l’enfant, qui croit à sa transformation en roi ou en reine, offre un modèle d’engagement dans l’action. La joie de cette expérience tient aussi à sa mise en commun avec les partenaires et le public.
+
+Ces conceptions éclairent deux exigences que les esthétiques théâtrales peuvent combiner différemment. Un acteur formé à la lecture d’un conflit social peut aussi apprendre à en rendre les forces sensibles par une stylisation du corps. Dans *Les Fourberies de Scapin* en 2017, le costume de Géronte aide Didier Sandre à construire ses déplacements. Le travail avec Benjamin Lavernhe donne une forme rythmique au conflit entre celui qui peut payer et celui qui le presse. Le témoignage de Podalydès montre ainsi comment l’acteur réinvestit la farce en inventant des gestes à partir de l’action et de son partenaire. La formation rend l’interprète disponible à ces passages entre analyse, imagination et travail du plateau. Elle lui permet de donner à un texte ancien une forme de jeu qui répond aux choix d’un spectacle présent.
+
+**Sujet n°2 — L’acteur dans l’instant et dans son époque**
+
+**Problématique** — Comment la présence de l’acteur à chaque instant de la représentation lui permet-elle de faire réfléchir à son époque et à son avenir ?
+
+Dans « Le théâtre ou la vie » en 1984, Ariane Mnouchkine demande à l’acteur de jouer le présent du personnage à chaque instant. Il connaît la suite de la pièce, mais il a besoin de recevoir la parole de son partenaire comme un événement qui arrive. Ainsi, dans la scène de la galère, l’annonce de la clef peut susciter chez Scapin un véritable élan vers le paiement espéré. Lorsque Géronte l’oriente vers le grenier et les fripiers, cet élan se défait sous les yeux du public. La précision de l’action rend perceptible, dans l’instant, le pouvoir que donne la maîtrise de l’argent.
+
+C’est par cette attention au détail qu’un spectacle peut s’adresser à son époque. Dans sa lettre de 1901 à Alexandre Borodouline, Constantin Stanislavski fait de l’acteur un « propagateur de la beauté et de la vérité ». L’interprète doit se cultiver pour comprendre la portée sociale et philosophique des œuvres. Une troupe qui joue aujourd’hui *Un ennemi du peuple*, publié par Henrik Ibsen en 1882, peut ainsi rendre sensible un conflit entre l’alerte d’un médecin sur la qualité des eaux d’une station thermale et la crainte des conséquences économiques. Si les interprètes font entendre l’intérêt de chaque personnage dans l’échange, les spectateurs peuvent éprouver les difficultés d’une décision collective. L’enjeu public passe par une action et par des relations concrètes.
+
+La rencontre entre une troupe et une salle engage aussi l’avenir. Mnouchkine insiste sur le besoin réciproque qui pousse les uns à préparer une représentation et les autres à venir entendre une histoire. Même lorsqu’une pièce met en scène une catastrophe, quelque chose est déjà possible du fait qu’elle est jouée et reçue ensemble. Des spectateurs peuvent se découvrir capables d’écouter, de comparer des points de vue et de prolonger la discussion après la représentation. La pensée du monde se forme dans la qualité de cette rencontre. Plus l’acteur rend une situation présente et partageable, plus le public dispose de prises pour imaginer ce qui pourrait changer.
+
+## Troisième partie — Création artistique (8 points)
+
+### Q3
+
+#### Solution
+
+**Problématique** — Comment faire éprouver au public qu’une place peut être physiquement libre et socialement interdite ?
+
+J’intitulerais le spectacle *La Chaise libre*. Un père et sa fille devenue adulte reprennent devant nous deux souvenirs tirés de *La Place* d’Annie Ernaux. Dans un train, le père s’est installé en première avec un billet de seconde. Chez un notaire, il a écrit « à prouver » à la place d’« approuvé ». Le spectacle partirait de ces deux actions ordinaires, s’asseoir et signer. Je voudrais montrer le moment où un geste cesse d’aller de soi parce qu’on se sait regardé. La fille raconte, tend un objet ou déplace une chaise. En passant du récit à la scène, elle découvre combien les règles auxquelles son père se conformait déterminent aussi sa manière d’occuper l’espace.
+
+Deux rangées de spectateurs se font face. Entre elles, un trait au sol partage le plateau et quatre chaises identiques forment deux compartiments. Une lumière basse garde visibles les visages de la rangée opposée. Au début, le père choisit la chaise libre du premier compartiment. Il a déjà posé sa veste et allongé les jambes quand une troisième interprète, qui joue la contrôleuse, vient vérifier le billet. Je prends pour point de départ l’image du *Corniaud* de Gérard Oury (1965). Bourvil, coiffé d’un chapeau clair, tient un volant. Louis de Funès, en costume sombre, avance une main vers lui. Je transpose l’écart des silhouettes et le resserrement de l’échange autour d’un objet. Le père tend son billet en continuant de l’aplatir du pouce. L’autre garde la main ouverte, le dos droit, le temps qu’il en lâche le bord. Ce contretemps peut faire rire. Puis la demande de supplément, formulée d’une voix courtoise, change la qualité de l’attente. L’acteur prend le temps de replier sa veste, lève les yeux vers le trait et change de place. Depuis les deux côtés du plateau, les spectateurs voient le déménagement d’un corps sur quelques pas.
+
+À vue, la fille tire une petite table vers le centre et approche une chaise. La même interprète joue maintenant le notaire. Elle ouvre le dossier et montre du doigt l’endroit où signer. Un resserrement de la lumière rend les mains visibles. Le père tient le stylo en suspens, reprend très bas les syllabes entendues, puis écrit en accélérant dès qu’il sent qu’il fait attendre. La fille lit « lu et approuvé », puis épelle les derniers mots tels qu’il les a écrits, en marquant l’espace dans « à prouver ». Elle rend audible l’écart d’orthographe derrière le même son. Le dossier refermé, l’acteur essaie encore le mouvement de la main sur sa cuisse, comme si la scène se poursuivait sur le chemin du retour. La fille prononce ensuite « en costume de ville », expression qui avait intrigué la famille dans le récit d’Ernaux. Elle commence avec l’aisance de celle qui connaît désormais ce code, puis laisse le silence dans lequel elle et ses parents avaient essayé d’en deviner le sens. La honte apparaît aussi comme le travail qu’ils font ensemble pour prévoir le jugement des autres.
+
+Pour la dernière séquence, je pars de la photographie de *Buffo*, le spectacle de Howard Buten au Théâtre du Ranelagh en 1987. Le visage du clown au nez rouge est très proche du petit cuivre qu’il porte aux lèvres. Cette concentration me donne l’idée de confier au père une action dont il fixe lui-même la durée. Il reprend une chaise et l’installe sur le trait. L’acteur approche l’instrument, inspire une première fois, repose le cuivre sur ses genoux, puis réessaie. Il prépare une seule note qu’il joue en direct. Le public entend d’abord le souffle et peut voir les épaules monter. La fille amène une deuxième chaise, regarde son père et attend qu’il lui fasse signe pour s’asseoir. La lumière s’élargit jusqu’aux deux rangées de visages.
+
+Du billet à la signature, puis au souffle, le spectacle donne trois qualités différentes au silence. Le premier vient de l’attente d’une réponse, le deuxième du souci de cacher un embarras, le dernier du temps que l’acteur prend pour jouer. Le signe du père à sa fille demeure une invitation minuscule. Il permet d’éprouver, le temps d’une note, ce que c’est que de faire une place à quelqu’un.
+
+## Bilan
+
+Dans la scène de la galère, les choix de corps, d’objet et de rythme rendent sensible le partage du pouvoir entre le valet et le maître. Les deux réflexions esthétiques éclairent la formation de l’acteur et sa capacité à adresser une situation présente à un public. Dans *La Chaise libre*, le passage d’une chaise à l’autre, la main qui signe et le souffle au cuivre donnent à voir et à entendre une même question de place.
