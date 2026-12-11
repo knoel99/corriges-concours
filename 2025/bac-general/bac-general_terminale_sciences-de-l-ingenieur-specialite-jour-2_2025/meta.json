@@ -1,0 +1,26 @@
+{
+  "slug": "bac-general_terminale_sciences-de-l-ingenieur-specialite-jour-2_2025",
+  "epreuve": {
+    "concours": "Bac général",
+    "filiere": "Terminale",
+    "matiere": "Sciences de l'ingénieur (spécialité) — jour 2",
+    "annee": 2025
+  },
+  "questions": 31,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-sol",
+      "provider": "codex",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-sol"
+  }
+}

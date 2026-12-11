@@ -1,0 +1,26 @@
+{
+  "slug": "bac-general_terminale_mathematiques-specialite-centres-etrangers-jour-1-jour-1_2024",
+  "epreuve": {
+    "concours": "Bac général",
+    "filiere": "Terminale",
+    "matiere": "Mathématiques (spécialité) — Centres étrangers jour 1, jour 1",
+    "annee": 2024
+  },
+  "questions": 32,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "claude-opus-5-5",
+      "provider": "claude-code",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Claude Code à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "claude-code",
+    "model": "claude-opus-5-5"
+  }
+}

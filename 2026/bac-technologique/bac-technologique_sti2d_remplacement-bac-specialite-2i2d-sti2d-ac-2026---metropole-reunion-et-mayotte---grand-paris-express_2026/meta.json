@@ -1,0 +1,26 @@
+{
+  "slug": "bac-technologique_sti2d_remplacement-bac-specialite-2i2d-sti2d-ac-2026---metropole-reunion-et-mayotte---grand-paris-express_2026",
+  "epreuve": {
+    "concours": "Bac technologique",
+    "filiere": "STI2D",
+    "matiere": "remplacement Bac Spécialité 2I2D/STI2D AC 2026 - Métropole, Réunion et Mayotte - Grand Paris Express",
+    "annee": 2026
+  },
+  "questions": 26,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-sol",
+      "provider": "codex",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-sol"
+  }
+}
