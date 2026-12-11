@@ -1,0 +1,26 @@
+{
+  "slug": "cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2023-476498_2023",
+  "epreuve": {
+    "concours": "CPE",
+    "filiere": "Externe",
+    "matiere": "Sujet de la deuxième épreuve écrite du concours externe de CPE de 2023-476498",
+    "annee": 2023
+  },
+  "questions": 0,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "DeepSeek V4.1 Flash via Fireworks Nexus",
+      "provider": "fireworks (Claude Code)",
+      "effort": "high",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Claude Code à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "fireworks",
+    "model": "DeepSeek V4.1 Flash via Fireworks Nexus"
+  }
+}
