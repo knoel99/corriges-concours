@@ -1,0 +1,508 @@
+# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord jour 1, jour 1 2025 · Corrigé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.2 Sol Max standard
+
+## Présentation du sujet
+
+L'épreuve 25-MATJ1AN1 dure quatre heures. La calculatrice est autorisée avec le mode examen actif ou sans mémoire de type collège.
+
+- **Exercice 1 (6 points)** — Probabilités conditionnelles, loi binomiale et inégalité de Bienaymé-Tchebychev. Les deux parties sont indépendantes.
+- **Exercice 2 (5 points)** — Étude d'une suite définie par récurrence, changement de suite et algorithme de seuil.
+- **Exercice 3 (4 points)** — Quatre affirmations à justifier en géométrie dans l'espace.
+- **Exercice 4 (5 points)** — Lecture graphique, équation différentielle, convexité et calcul d'aire. La partie C est indépendante des parties A et B.
+
+## Exercice 1 (6 points)
+
+## Partie A
+
+### Q1
+
+#### Solution
+
+Les événements $A$, $B$ et $C$ forment une partition. La probabilité de la branche $C$ est donc
+
+$$P(C)=1-0{,}25-0{,}15$$
+
+À chaque serveur, les probabilités conditionnelles de stabilité et d'instabilité sont complémentaires. L'arbre pondéré est le suivant.
+
+```text
+Départ
+├── A (0,25)
+│   ├── Stable (0,90)
+│   └── Instable (0,10)
+├── B (0,15)
+│   ├── Stable (0,80)
+│   └── Instable (0,20)
+└── C (0,60)
+    ├── Stable (0,85)
+    └── Instable (0,15)
+```
+
+### Q2
+
+#### Solution
+
+On multiplie les probabilités des branches du chemin qui mène à $B\cap S$.
+
+$$P(B\cap S)=P(B)P_B(S)$$
+
+$$P(B\cap S)=0{,}15\times0{,}80$$
+
+$$\boxed{P(B\cap S)=0{,}12}$$
+
+### Q3
+
+#### Solution
+
+$$P(C\cap\overline S)=P(C)P_C(\overline S)$$
+
+$$P(C\cap\overline S)=0{,}60\times0{,}15$$
+
+$$\boxed{P(C\cap\overline S)=0{,}09}$$
+
+**Une connexion prise au hasard a 9 % de chances de transiter par le serveur C et d'être instable.**
+
+### Q4
+
+#### Solution
+
+Les événements $A$, $B$ et $C$ formant une partition, la formule des probabilités totales donne
+
+$$P(S)=P(A)P_A(S)+P(B)P_B(S)+P(C)P_C(S)$$
+
+$$P(S)=0{,}25\times0{,}90+0{,}15\times0{,}80+0{,}60\times0{,}85$$
+
+$$\boxed{P(S)=0{,}855}$$
+
+### Q5
+
+#### Solution
+
+On conditionne par l'événement $S$, de probabilité non nulle.
+
+$$P_S(B)=\frac{P(B\cap S)}{P(S)}$$
+
+$$P_S(B)=\frac{0{,}12}{0{,}855}$$
+
+$$\boxed{P_S(B)\approx 0{,}140}$$
+
+## Partie B
+
+### Q1a
+
+#### Solution
+
+Chaque essai correspond à une connexion, avec pour succès l'événement « la connexion est instable », de probabilité $0{,}145$. Les 50 essais sont supposés indépendants par assimilation à des tirages avec remise.
+
+$$\boxed{X\sim\mathcal B(50\,;\,0{,}145)}$$
+
+### Q1b
+
+#### Solution
+
+Les valeurs possibles de $X$ correspondant à « au plus huit » sont les entiers de 0 à 8 inclus.
+
+$$P\bigl(X\in\{0,\ldots,8\}\bigr)=\sum_{k=0}^{8}\binom{50}{k}(0{,}145)^k(0{,}855)^{50-k}$$
+
+Au millième, on obtient
+
+$$\boxed{P(X\le 8)\approx 0{,}704}$$
+
+### Q2a
+
+#### Solution
+
+L'événement contraire d'« au moins une connexion instable » est $\{X_n=0\}$. Par la formule binomiale, $P(X_n=0)=(0{,}855)^n$.
+
+$$\boxed{p_n=1-(0{,}855)^n}$$
+
+### Q2b
+
+#### Solution
+
+La condition $p_n\ge 0{,}99$ équivaut à
+
+$$(0{,}855)^n\le 0{,}01$$
+
+Par croissance du logarithme, elle devient
+
+$$n\ln(0{,}855)\le \ln(0{,}01)$$
+
+Comme $\ln(0{,}855)<0$, on obtient
+
+$$n\ge \frac{\ln(0{,}01)}{\ln(0{,}855)}$$
+
+Le quotient vaut environ $29{,}397$. Le plus petit entier convenable est donc **$n=30$**.
+
+### Q3a
+
+#### Solution
+
+L'espérance de $X_n$ vaut $n\times 0{,}145$. Par linéarité de l'espérance,
+
+$$E(F_n)=\frac{E(X_n)}{n}$$
+
+$$\boxed{E(F_n)=0{,}145}$$
+
+### Q3b
+
+#### Solution
+
+L'inégalité de Bienaymé-Tchebychev appliquée à $F_n$ avec le seuil $0{,}1$ donne
+
+$$P\bigl(\lvert F_n-0{,}145\rvert\ge 0{,}1\bigr)\le \frac{V(F_n)}{(0{,}1)^2}$$
+
+$$\frac{V(F_n)}{(0{,}1)^2}=\frac{12{,}3975}{n}$$
+
+Comme $12{,}3975\le 12{,}5$ et $n>0$, on a bien
+
+$$\boxed{P\bigl(\lvert F_n-0{,}145\rvert\ge 0{,}1\bigr)\le\frac{12{,}5}{n}}$$
+
+### Q3c
+
+#### Solution
+
+La fréquence observée s'écarte de la valeur attendue de
+
+$$\lvert 0{,}3-0{,}145\rvert=0{,}155$$
+
+Cet écart dépasse $0{,}1$. En fonctionnement habituel, la probabilité d'observer un écart d'au moins $0{,}1$ sur 1 000 connexions est au plus $12{,}5/1\,000$, soit $1{,}25\,\%$. **Le soupçon est donc raisonnable au vu de la rareté de cette observation sous le modèle habituel.**
+
+## Exercice 2 (5 points)
+
+### Q1
+
+#### Solution
+
+On substitue $u_0=2$ dans la relation de récurrence.
+
+$$u_1=\frac{2\times 2+1}{2+2}$$
+
+$$\boxed{u_1=\frac54}$$
+
+### Q2a
+
+#### Solution
+
+On applique la définition de $a_n$ aux deux premiers termes de $(u_n)$.
+
+$$a_0=\frac{2}{2-1}$$
+
+$$\boxed{a_0=2}$$
+
+$$a_1=\frac{5/4}{5/4-1}$$
+
+$$\boxed{a_1=5}$$
+
+### Q2b
+
+#### Solution
+
+Pour tout entier naturel $n$, on remplace $u_{n+1}$ par son expression.
+
+$$a_{n+1}=\frac{(2u_n+1)/(u_n+2)}{(2u_n+1)/(u_n+2)-1}$$
+
+En multipliant le numérateur et le dénominateur de la grande fraction par $u_n+2$, on obtient
+
+$$a_{n+1}=\frac{2u_n+1}{u_n-1}$$
+
+Le numérateur vaut $3u_n-(u_n-1)$. Ainsi,
+
+$$a_{n+1}=3\frac{u_n}{u_n-1}-1$$
+
+$$\boxed{a_{n+1}=3a_n-1}$$
+
+### Q2c
+
+#### Solution
+
+**Initialisation.** Au rang 1, $a_1=5$ et $3\times1-1=2$. L'inégalité est vérifiée.
+
+**Hérédité.** Supposons $a_n\ge 3n-1$ pour un entier $n\ge 1$. La relation de récurrence donne
+
+$$a_{n+1}\ge 3(3n-1)-1$$
+
+La différence entre ce minorant et la borne voulue au rang suivant vaut
+
+$$3(3n-1)-1-\bigl(3(n+1)-1\bigr)=6(n-1)$$
+
+Elle est positive ou nulle pour $n\ge 1$. On en déduit $a_{n+1}\ge 3(n+1)-1$.
+
+**Conclusion.** Par récurrence, **$a_n\ge 3n-1$ pour tout entier $n\ge 1$**.
+
+### Q2d
+
+#### Solution
+
+Comme $3n-1$ tend vers $+\infty$ et minore $a_n$ pour $n\ge 1$, on obtient par comparaison
+
+$$\boxed{\lim_{n\to+\infty}a_n=+\infty}$$
+
+### Q3a
+
+#### Solution
+
+En multipliant la définition de $a_n$ par $u_n-1$ puis en regroupant les termes en $u_n$, on trouve
+
+$$(a_n-1)u_n=a_n$$
+
+Le coefficient $a_n-1$ est non nul, car $a_0=2$ et $a_n\ge 2$ aux rangs suivants d'après la Q2c. Pour tout $n\in\mathbb N$,
+
+$$\boxed{u_n=\frac{a_n}{a_n-1}}$$
+
+### Q3b
+
+#### Solution
+
+La relation précédente se récrit
+
+$$u_n=1+\frac{1}{a_n-1}$$
+
+Comme $a_n-1$ tend vers $+\infty$, son inverse tend vers $0$. Ainsi,
+
+$$\boxed{\lim_{n\to+\infty}u_n=1}$$
+
+### Q4a
+
+#### Solution
+
+Après $n$ tours de boucle, la variable « u » contient $u_n$. La convergence de la suite vers 1 assure l'arrêt pour une tolérance $p>0$.
+
+**La fonction renvoie le plus petit rang $n$ tel que $u_n-1\le p$, puis le terme $u_n$ correspondant.**
+
+En arithmétique exacte, pour $p\le 0$, la boucle se poursuit indéfiniment, car $a_n>1$ et $u_n-1=1/(a_n-1)$ à tout rang.
+
+### Q4b
+
+#### Solution
+
+$$\boxed{n=6}$$
+
+## Exercice 3 (4 points)
+
+### Q1
+
+#### Solution
+
+Les vecteurs directeurs $(-2\,;\,0\,;\,-6)$ et $(0\,;\,1\,;\,0)$ des deux droites sont non colinéaires.
+
+Pour qu'un point de $(d)$ appartienne à l'axe des ordonnées, il faut $x=0$ et $z=0$. La première condition impose $t=3/2$. Pour ce paramètre,
+
+$$z=2-6\times\frac32$$
+
+On trouve $z=-7$. Les droites sont donc disjointes et non parallèles. Deux droites coplanaires non parallèles étant sécantes, **l'affirmation 1 est vraie**.
+
+### Q2
+
+#### Solution
+
+Le vecteur $(1\,;\,0\,;\,3)$ est colinéaire à un vecteur directeur de $(d)$. Il est donc normal au plan cherché, dont une équation a la forme $x+3z+k=0$. Le passage par $A$ impose
+
+$$3+3(-2)+k=0$$
+
+On obtient $k=3$. L'équation est bien $x+3z+3=0$. **L'affirmation 2 est vraie.**
+
+### Q3
+
+#### Solution
+
+Sur $(d)$, l'abscisse 2 correspond à $t=1/2$. D'où $C(2\,;\,-1\,;\,-1)$.
+
+$$\overrightarrow{AB}=(2\,;\,-1\,;\,1)$$
+
+$$\overrightarrow{AC}=(-1\,;\,2\,;\,1)$$
+
+Le produit scalaire vaut $-3$ et les deux normes valent $\sqrt6$. On a donc
+
+$$\cos\bigl(\widehat{BAC}\bigr)=\frac{-3}{\sqrt6\,\sqrt6}$$
+
+Ainsi, le cosinus vaut $-1/2$. L'angle géométrique appartient à $[0\,;\,\pi]$, donc
+
+$$\boxed{\widehat{BAC}=\frac{2\pi}{3}}$$
+
+**L'affirmation 3 est fausse.**
+
+### Q4
+
+#### Solution
+
+Un vecteur normal à $\mathcal P$ est $(1\,;\,0\,;\,3)$. Le segment $[BH]$ suit cette direction. Pour un certain réel $t$, les coordonnées du projeté sont $(5+t\,;\,-4\,;\,-1+3t)$.
+
+En les substituant dans l'équation du plan, on trouve
+
+$$(5+t)+3(-1+3t)-7=0$$
+
+Cette équation donne $t=1/2$. La distance vaut donc
+
+$$BH=\lvert t\rvert\sqrt{1^2+0^2+3^2}$$
+
+$$\boxed{BH=\frac{\sqrt{10}}{2}}$$
+
+**L'affirmation 4 est vraie.**
+
+## Exercice 4 (5 points)
+
+## Partie A
+
+### Q1
+
+#### Solution
+
+Au voisinage de l'abscisse 0, la courbe $\mathcal C_2$ est décroissante. Si elle représentait $g$, on lirait sur $\mathcal C_1$ la valeur $g'(0)=1$. Une pente positive est incompatible avec cette décroissance.
+
+**La courbe de $g$ est $\mathcal C_1$. Celle de $g'$ est $\mathcal C_2$.**
+
+### Q2
+
+#### Solution
+
+Les ordonnées à l'origine donnent $g(0)=1$ et $g'(0)=2$. La tangente en 0 a pour équation
+
+$$y=g'(0)(x-0)+g(0)$$
+
+$$\boxed{y=2x+1}$$
+
+## Partie B
+
+### Q1
+
+#### Solution
+
+La dérivée de $f_0$ s'obtient par la règle du produit.
+
+$$f_0'(x)=(2x+3)\mathrm{e}^{-x}-(x^2+3x)\mathrm{e}^{-x}$$
+
+En ajoutant $f_0(x)$, on obtient
+
+$$f_0(x)+f_0'(x)=(2x+3)\mathrm{e}^{-x}$$
+
+**La fonction $f_0$ est une solution particulière de $(E)$.**
+
+### Q2
+
+#### Solution
+
+L'équation $(E_0)$ s'écrit $y'=-y$. Les solutions sont donc les fonctions suivantes, où $\lambda$ parcourt $\mathbb R$.
+
+$$\boxed{y(x)=\lambda\mathrm{e}^{-x}}$$
+
+### Q3
+
+#### Solution
+
+Pour une fonction dérivable $y$, posons $h=y-f_0$. On a
+
+$$h+h'=(y+y')-(f_0+f_0')$$
+
+Ainsi, résoudre $(E)$ pour $y$ revient à résoudre l'équation homogène pour $h$.
+
+On obtient donc les fonctions suivantes, où le paramètre $\lambda$ parcourt $\mathbb R$.
+
+$$\boxed{y_\lambda(x)=(x^2+3x+\lambda)\mathrm{e}^{-x}}$$
+
+### Q4
+
+#### Solution
+
+L'expression générale donne $y_\lambda(0)=\lambda$. La courbe de $g$ passe par $(0\,;\,1)$, donc $\lambda=1$.
+
+$$\boxed{g(x)=(x^2+3x+1)\mathrm{e}^{-x}}$$
+
+### Q5
+
+#### Solution
+
+Pour la solution $y_\lambda$, les dérivées successives sont
+
+$$y_\lambda'(x)=(-x^2-x+3-\lambda)\mathrm{e}^{-x}$$
+
+$$y_\lambda''(x)=(x^2-x+\lambda-4)\mathrm{e}^{-x}$$
+
+L'exponentielle étant strictement positive, les changements de signe de $y_\lambda''$ sont ceux du trinôme $x^2-x+\lambda-4$. Son discriminant est
+
+$$\Delta=17-4\lambda$$
+
+Si $\Delta>0$, le trinôme change de signe en chacune de ses deux racines simples, ce qui donne deux points d'inflexion. Si $\Delta=0$, il conserve son signe de part et d'autre de sa racine double. Si $\Delta<0$, il est strictement positif partout. La condition cherchée est donc
+
+$$\boxed{\lambda<\frac{17}{4}}$$
+
+**Ce sont exactement les solutions $y_\lambda$ dont le paramètre vérifie cette inégalité.**
+
+## Partie C
+
+### Q1
+
+#### Solution
+
+Pour $x>0$, on peut écrire
+
+$$f(x)=\frac{x^2}{\mathrm{e}^x}\left(1+\frac{3}{x}+\frac{2}{x^2}\right)$$
+
+Le facteur entre parenthèses tend vers 1. Par croissance comparée, $t/\mathrm{e}^t$ tend vers 0 quand $t$ tend vers $+\infty$. On l'applique avec $t=x/2$ dans l'expression suivante.
+
+$$\frac{x^2}{\mathrm{e}^x}=4\left(\frac{x/2}{\mathrm{e}^{x/2}}\right)^2$$
+
+Le premier facteur tend donc vers 0 et l'on conclut par produit.
+
+$$\boxed{\lim_{x\to+\infty}f(x)=0}$$
+
+### Q2a
+
+#### Solution
+
+La règle du produit donne
+
+$$f'(x)=(2x+3)\mathrm{e}^{-x}-(x^2+3x+2)\mathrm{e}^{-x}$$
+
+$$\boxed{f'(x)=(-x^2-x+1)\mathrm{e}^{-x}}$$
+
+### Q2b
+
+#### Solution
+
+Comme $\mathrm{e}^{-x}>0$, le signe de $f'(x)$ est celui de $-x^2-x+1$. Son discriminant vaut 5 et ses racines sont
+
+$$r_-=\frac{-1-\sqrt5}{2}$$
+
+$$r_+=\frac{-1+\sqrt5}{2}$$
+
+Le coefficient dominant est négatif. La dérivée $f'$ s'annule donc aux deux racines, est strictement positive entre elles et strictement négative à l'extérieur. Ainsi, la fonction $f$ est
+
+- **strictement décroissante** sur $]-\infty\,;\,r_-]$, de $+\infty$ à $f(r_-)$,
+- **strictement croissante** sur $[r_-\,;\,r_+]$, de $f(r_-)$ à $f(r_+)$,
+- **strictement décroissante** sur $[r_+\,;\,+\infty[$, de $f(r_+)$ vers $0$.
+
+### Q3
+
+#### Solution
+
+On factorise le polynôme.
+
+$$f(x)=(x+1)(x+2)\mathrm{e}^{-x}$$
+
+Pour $x\ge 0$, les trois facteurs sont strictement positifs. **Ainsi, $f$ est strictement positive sur $[0\,;\,+\infty[$.**
+
+### Q4
+
+#### Solution
+
+La fonction $f$ est positive sur $[0\,;\,\alpha]$. L'aire en unités d'aire est donc
+
+$$\mathcal A(\alpha)=\int_0^\alpha f(x)\,\mathrm{d}x$$
+
+La primitive donnée permet d'écrire
+
+$$\mathcal A(\alpha)=F(\alpha)-F(0)$$
+
+Comme $F(0)=-7$, on obtient
+
+$$\boxed{\mathcal A(\alpha)=7-(\alpha^2+5\alpha+7)\mathrm{e}^{-\alpha}}$$
+
+## Bilan
+
+- **Probabilités** — La probabilité de stabilité vaut $0{,}855$. Le seuil de $0{,}99$ pour la présence d'une connexion instable est atteint à partir de 30 connexions.
+- **Suites** — Le changement de suite donne $a_{n+1}=3a_n-1$ et conduit à $u_n\to 1$. La tolérance de $0{,}001$ est atteinte au rang 6.
+- **Géométrie** — Les affirmations sont, dans l'ordre, vraie, vraie, fausse et vraie.
+- **Analyse** — La courbe de la solution $y_\lambda$ admet deux points d'inflexion si $\lambda<17/4$. Dans la partie C, l'aire se calcule par la différence des valeurs de la primitive.
