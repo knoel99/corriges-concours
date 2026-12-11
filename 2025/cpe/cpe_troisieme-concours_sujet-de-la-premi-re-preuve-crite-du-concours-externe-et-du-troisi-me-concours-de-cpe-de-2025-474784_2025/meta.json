@@ -1,0 +1,26 @@
+{
+  "slug": "cpe_troisieme-concours_sujet-de-la-premi-re-preuve-crite-du-concours-externe-et-du-troisi-me-concours-de-cpe-de-2025-474784_2025",
+  "epreuve": {
+    "concours": "CPE",
+    "filiere": "Troisième concours",
+    "matiere": "sujet de la premi re preuve crite du concours externe et du troisi me concours de cpe de 2025 474784",
+    "annee": 2025
+  },
+  "questions": 0,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "mistral-large-4",
+      "provider": "vibe",
+      "effort": "high",
+      "vitesse": null,
+      "perimetre": "Corrigé brut et guidé rédigés par une session Mistral Vibe à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "vibe",
+    "model": "mistral-large-4"
+  }
+}

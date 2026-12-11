@@ -1,0 +1,26 @@
+{
+  "slug": "dnb_professionnelle_francais-18-profrrme1_2018",
+  "epreuve": {
+    "concours": "DNB",
+    "filiere": "Professionnelle",
+    "matiere": "Français — 18-PROFRRME1",
+    "annee": 2018
+  },
+  "questions": 2,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.3-astra",
+      "provider": "codex",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.3-astra"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "dnb_generale_francais-19-genfrdame1_2019",
+  "epreuve": {
+    "concours": "DNB",
+    "filiere": "Générale",
+    "matiere": "Français — 19-GENFRDAME1",
+    "annee": 2019
+  },
+  "questions": 10,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-sol",
+      "provider": "codex",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-sol"
+  }
+}
