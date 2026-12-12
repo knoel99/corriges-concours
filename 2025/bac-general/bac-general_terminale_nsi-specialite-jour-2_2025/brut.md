@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 18 juin 2025 dure 3 h 30, sans calculatrice. Elle comporte trois exercices indépendants, tous obligatoires. L’exercice 1 traite des arbres binaires et du codage de Shannon-Fano (6 points). L’exercice 2 porte sur les bases de données relationnelles, SQL et le traitement de données en Python (6 points). L’exercice 3 associe chiffrement, sécurisation des communications et adressage IPv4 (8 points).
@@ -442,7 +444,7 @@ La clé publique de Bob est accessible à une tierce personne. Celle-ci peut don
 
 #### Solution
 
-**HTTPS transporte HTTP dans une connexion TLS.** Le navigateur vérifie le certificat du serveur et sa correspondance avec le nom du site. L’établissement de la connexion produit des clés de session symétriques, qui servent ensuite à protéger la confidentialité et l’intégrité des échanges HTTP.
+**HTTPS transporte HTTP dans une connexion TLS.** Le navigateur vérifie le certificat du serveur et sa correspondance avec le nom du site. Lors d’une première connexion, le navigateur et le serveur établissent généralement un secret commun par un échange de clés asymétrique. Ils en déduisent des clés de session symétriques, qui servent ensuite à protéger la confidentialité et l’intégrité des échanges HTTP.
 
 ### Q13
 
