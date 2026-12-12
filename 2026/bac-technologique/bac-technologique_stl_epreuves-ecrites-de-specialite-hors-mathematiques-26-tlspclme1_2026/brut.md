@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de sciences physiques et chimiques en laboratoire du 17 juin 2026 dure trois heures. Intitulée « Le lait de vache : de la traite au stockage », elle comporte 25 questions en quatre parties. Le barème indicatif attribue 4 points au dosage des chlorures, 5 au pré-refroidissement, 6 au contrôle de la fraîcheur et 5 à l’échographie. Les pages 9 et 10 portent les documents-réponses à rendre.
@@ -16,12 +18,10 @@ L’épreuve de sciences physiques et chimiques en laboratoire du 17 juin 2026 d
 
 Sur le document-réponse, compléter les quatre cases vides.
 
-| Case | Légende à inscrire |
-|---|---|
-| À gauche, flèche vers le tube gradué | Burette graduée |
-| À gauche, flèche vers l’appareil qui affiche la conductivité | Conductimètre |
-| À droite, flèche vers l’élément plongé dans le bécher | Cellule conductimétrique ou sonde de conductivité |
-| À droite, flèche vers le socle sous le bécher | Agitateur magnétique |
+- À gauche, flèche vers le tube gradué — **burette graduée**.
+- À gauche, flèche vers l’appareil qui affiche la conductivité — **conductimètre**.
+- À droite, flèche vers l’élément plongé dans le bécher — **cellule conductimétrique** ou **sonde de conductivité**.
+- À droite, flèche vers le socle sous le bécher — **agitateur magnétique**.
 
 ### Q2
 
@@ -96,7 +96,7 @@ Dans le document 2, le lait entre par le haut du serpentin et sort par le bas. L
 L’énergie reçue par le lait s’exprime par
 
 $$
-Q_{\mathrm{lait}}=\rho_{\mathrm{lait}} V_{\mathrm{lait}} c_{\mathrm{lait}}(\theta_{\mathrm{sortie}}-\theta_{\mathrm{entrée}})
+Q_{\mathrm{lait}}=\rho_{\mathrm{lait}} V_{\mathrm{lait}} c_{\mathrm{lait}}(\theta_{\text{sortie}}-\theta_{\text{entrée}})
 $$
 
 On a $\rho_{\mathrm{lait}}V_{\mathrm{lait}}=422{,}3\ \mathrm{kg}$, $c_{\mathrm{lait}}=3{,}97\times10^3\ \mathrm{J\,kg^{-1}\,K^{-1}}$ et une variation de température de $-18\ \mathrm K$. Le lait cède de l’énergie et $Q_{\mathrm{lait}}$ est négatif. On obtient
@@ -209,10 +209,15 @@ $$
 \mathrm{H_3O}^{+}(\mathrm{aq})+\mathrm{HO}^{-}(\mathrm{aq})\rightleftharpoons 2\,\mathrm{H_2O}(\ell)
 $$
 
-L’addition des deux équations donne la réaction de titrage. La constante de la réaction somme est le produit des constantes.
+L’addition des deux équations donne la réaction de titrage. On retrouve le produit des constantes en écrivant le quotient de réaction à l’équilibre, avec les concentrations exprimées en $\mathrm{mol\,L^{-1}}$.
 
 $$
-K=\frac{K_a}{K_e}
+\begin{aligned}
+K&=\frac{[\mathrm{A}^-]}{[\mathrm{HA}][\mathrm{HO}^-]}\\
+&=\frac{[\mathrm{A}^-][\mathrm{H_3O}^+]}{[\mathrm{HA}]}
+\times\frac{1}{[\mathrm{H_3O}^+][\mathrm{HO}^-]}\\
+&=\frac{K_a}{K_e}
+\end{aligned}
 $$
 
 $$

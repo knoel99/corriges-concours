@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 « Le lait de vache : de la traite au stockage » est l’épreuve de sciences physiques et chimiques en laboratoire du 17 juin 2026. Elle dure trois heures. Les calculatrices en mode examen actif ou sans mémoire sont autorisées. Le sujet numérote 25 questions et les documents-réponses des pages 9 et 10 sont à rendre avec la copie.
@@ -26,12 +28,10 @@ Le repérage du matériel, des groupes fonctionnels et de l’indicateur se fait
 
 #### Solution
 
-| Case à compléter | Légende | Rôle |
-|---|---|---|
-| À gauche, flèche vers le tube gradué | **Burette graduée** | Contient la solution de nitrate d’argent et permet de relever le volume versé. |
-| À gauche, flèche vers le boîtier qui porte $\sigma$ | **Conductimètre** | Affiche la conductivité mesurée. |
-| À droite, flèche vers le capteur immergé | **Cellule conductimétrique** ou **sonde de conductivité** | Mesure la conductivité dans le bécher. |
-| À droite, flèche vers le socle | **Agitateur magnétique** | Fait tourner le barreau aimanté pour homogénéiser la solution. |
+- À gauche, flèche vers le tube gradué — **burette graduée**. Elle contient la solution de nitrate d’argent et permet de relever le volume versé.
+- À gauche, flèche vers le boîtier qui porte $\sigma$ — **conductimètre**. Il affiche la conductivité mesurée.
+- À droite, flèche vers le capteur immergé — **cellule conductimétrique** ou **sonde de conductivité**. Elle mesure la conductivité dans le bécher.
+- À droite, flèche vers le socle — **agitateur magnétique**. Il fait tourner le barreau aimanté pour homogénéiser la solution.
 
 ### Q2
 
@@ -102,7 +102,7 @@ Le calcul donne environ $1{,}01\ \mathrm{g\,L^{-1}}$, soit **$1{,}0\ \mathrm{g\,
 > Utiliser le document 1 pour évaluer l’incertitude-type de la moyenne des mesures.
 
 > [!INDICATION]
-Ajouter cette incertitude à la moyenne pour obtenir une borne haute à comparer au seuil.
+> Ajouter cette incertitude à la moyenne pour obtenir une borne haute à comparer au seuil.
 
 #### Solution
 
@@ -291,7 +291,7 @@ Entourer ensuite le motif **$\text{–}\mathrm{OH}$** lié au carbone central pa
 
 Le carbone central est lié à $\mathrm H$, à $\text{–}\mathrm{CH_3}$, à $\text{–}\mathrm{OH}$ et à $\text{–}\mathrm{COOH}$. Il est donc asymétrique. Les dessins de Cram sont images l’un de l’autre par réflexion dans le miroir représenté par le trait pointillé. Ces images sont non superposables. **La relation est une énantiomérie.**
 
-**Titrage de l’acide lactique**
+### Titrage de l’acide lactique
 
 ### Q14
 
@@ -324,10 +324,15 @@ $$
 \mathrm{H_3O}^{+}(\mathrm{aq})+\mathrm{HO}^{-}(\mathrm{aq})\rightleftharpoons 2\,\mathrm{H_2O}(\ell)
 $$
 
-En additionnant les deux équations, on simplifie l’ion oxonium et une molécule d’eau. On retrouve l’équation du titrage. Les constantes des deux équations écrites se multiplient.
+En additionnant les deux équations, on simplifie l’ion oxonium et une molécule d’eau. On retrouve l’équation du titrage. Pour voir pourquoi les constantes se multiplient, on écrit le quotient de réaction à l’équilibre avec les concentrations exprimées en $\mathrm{mol\,L^{-1}}$. On multiplie le numérateur et le dénominateur par $[\mathrm{H_3O}^+]$ pour faire apparaître $K_a$ et $K_e$.
 
 $$
-K=\frac{K_a}{K_e}
+\begin{aligned}
+K&=\frac{[\mathrm{A}^-]}{[\mathrm{HA}][\mathrm{HO}^-]}\\
+&=\frac{[\mathrm{A}^-][\mathrm{H_3O}^+]}{[\mathrm{HA}]}
+\times\frac{1}{[\mathrm{H_3O}^+][\mathrm{HO}^-]}\\
+&=\frac{K_a}{K_e}
+\end{aligned}
 $$
 
 $$
