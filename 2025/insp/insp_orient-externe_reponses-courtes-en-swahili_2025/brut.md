@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Makala nne zinachunguza biashara huria kwa kuzingatia mkataba kati ya Kenya na Umoja wa Ulaya, masoko ya kilimo barani Afrika, tofauti za kipato na haki za wanawake kumiliki ardhi.
@@ -13,7 +15,7 @@ Makala nne zinachunguza biashara huria kwa kuzingatia mkataba kati ya Kenya na U
 ### Q1
 #### Solution
 
-Kwa kupunguza ushuru wa forodha, biashara huria inaweza kuwafungulia wazalishaji masoko mapya na kuwawezesha walaji kununua bidhaa kwa bei nafuu. Mkataba wa Ushirikiano wa Kiuchumi kati ya Kenya na Umoja wa Ulaya ulipoanza kutekelezwa Julai 2024, soko la Umoja huo tayari lilichangia asilimia 21.1 ya mauzo yote ya nje ya Kenya. Masharti ya kuuza katika soko hilo yanapotabirika, wakulima wa mboga na matunda wanaweza kupanga uzalishaji na kuwekeza katika uhifadhi wa mazao ili wauze sehemu kubwa zaidi ya mavuno yao.
+Kwa kupunguza ushuru wa forodha, biashara huria inaweza kuwafungulia wazalishaji masoko mapya na kuwawezesha walaji kununua bidhaa kwa bei nafuu. Mkataba wa Ushirikiano wa Kiuchumi kati ya Kenya na Umoja wa Ulaya ulianza kutekelezwa Julai 2024. Kwa mujibu wa makala ya kwanza, soko la Umoja huo lilichangia asilimia 21.1 ya mauzo yote ya nje ya Kenya. Masharti ya kuuza katika soko hilo yanapotabirika, wakulima wa mboga na matunda wanaweza kupanga uzalishaji na kuwekeza katika uhifadhi wa mazao ili wauze sehemu kubwa zaidi ya mavuno yao.
 
 Hata hivyo, bei inayomfaa mlaji inaweza kumwondolea wateja mzalishaji wa ndani. Viwanda visivyoweza kushindana na bidhaa za bei nafuu kutoka nje vinaweza kulazimika kupunguza ajira. Hata kwa wanaouza nje, si kila mkulima anayeweza kumudu gharama za kukidhi viwango vya ubora. **Soko pana ni fursa ya kuongeza kipato, si dhamana ya mapato thabiti: nchi inayoendelea kutegemea chai na kahawa bado itaathiriwa bei za mazao hayo zikishuka duniani.**
 

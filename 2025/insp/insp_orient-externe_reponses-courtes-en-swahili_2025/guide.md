@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette cinquième épreuve d’admissibilité, section Afrique, dure **3 heures**, coefficient 3. Elle demande trois réponses courtes en swahili, sans nombre de mots imposé. Le dictionnaire non électronique et non annoté est autorisé. La consigne invite à mobiliser le dossier et ses connaissances : il ne s’agit ni de traduire les articles ni de les résumer l’un après l’autre.
@@ -22,7 +24,7 @@ La difficulté tient au changement de perspective. En Q1, l’accord Kenya–Uni
 
 #### Solution
 
-Kupungua kwa ushuru wa forodha kunaweza kushusha bei za bidhaa kwa walaji na kupunguza gharama za viwanda vinavyoagiza pembejeo. Kwa wauzaji wa nje, faida ni kupata wateja wengi zaidi kwa masharti yanayotabirika. Kenya ilipoanza kutekeleza Mkataba wa Ushirikiano wa Kiuchumi na Umoja wa Ulaya mnamo Julai 2024, soko la Umoja huo tayari lilichangia asilimia 21.1 ya mauzo yote ya nje ya Kenya. Uhakika zaidi kuhusu masharti ya kuuza matunda unaweza kuwahimiza wakulima kuwekeza katika maghala ya baridi ili matunda yasiharibike kabla ya kuuzwa.
+Kupungua kwa ushuru wa forodha kunaweza kushusha bei za bidhaa kwa walaji na kupunguza gharama za viwanda vinavyoagiza pembejeo. Kwa wauzaji wa nje, faida ni kupata wateja wengi zaidi kwa masharti yanayotabirika. Kenya ilianza kutekeleza Mkataba wa Ushirikiano wa Kiuchumi na Umoja wa Ulaya mnamo Julai 2024. Kwa mujibu wa makala ya kwanza, soko la Umoja huo lilichangia asilimia 21.1 ya mauzo yote ya nje ya Kenya. Uhakika zaidi kuhusu masharti ya kuuza matunda unaweza kuwahimiza wakulima kuwekeza katika maghala ya baridi ili matunda yasiharibike kabla ya kuuzwa.
 
 Kwa upande mwingine, wateja wakihamia kwenye bidhaa za bei nafuu kutoka nje, viwanda vya ndani vinaweza kupunguza uzalishaji na ajira. Serikali pia inaweza kupoteza sehemu ya mapato yake ya forodha. Isitoshe, mkulima mdogo asiyemudu gharama za kukidhi viwango vya soko la nje hatanufaika sawa na kampuni kubwa. **Hata nchi ikifanikiwa kuuza zaidi, ikiendelea kutegemea mazao machache kama chai na kahawa, kushuka kwa bei za mazao hayo duniani kutahatarisha mapato yake.**
 
@@ -70,7 +72,7 @@ Kwa vijana wasio na mali ya kuweka rehani, serikali zinaweza kudhamini mikopo ya
 > Associer une mesure à son bénéficiaire à l’aide d’une proposition de but : *serikali zirahisishe taratibu ili wafanyabiashara wadogo waweze kuuza bidhaa zao*. Le premier verbe nomme l’action des gouvernements ; le second dit ce que les petits commerçants pourront faire grâce à elle.
 
 > [!PIEGE]
-> Au Nigéria, selon le document 4, 4 % des femmes possèdent des terres agricoles, contre 23 % des hommes. Ce sont des proportions de **personnes** dans chaque groupe. Les 30 % de la recommandation de 2015 portent, eux, sur les **terres enregistrées** ; ce n’est pas un résultat atteint.
+> Au Nigéria, selon le document 4, 4 % des femmes possèdent des terres agricoles, contre 23 % des hommes. Ce sont des proportions de **personnes** dans chaque groupe. Les 30 % de la recommandation de 2015 portent, eux, sur les **terres enregistrées**. Le document ne précise pas si cet objectif a été atteint.
 
 ## Bilan
 
