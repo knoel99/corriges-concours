@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’étude de cas d’économie et gestion hôtelière du 17 juin 2025 dure quatre heures et a un coefficient de 16. Sébastien Velay reprend le Val d’Allier, un hôtel-restaurant de Prades en Haute-Loire qui compte 25 chambres et 30 places au restaurant. Il souhaite relancer l’activité en proposant une offre plus locale et durable.
@@ -48,7 +50,7 @@ Ces activités associent **découverte du territoire, retombées pour les parten
 
 Si les offres de l’établissement sont retenues sur Partir-ici, la visibilité ainsi obtenue peut attirer une clientèle régionale pour des séjours courts. Une formule associant une nuit, un dîner et une activité locale peut faire vendre des chambres sur les dates peu demandées et procurer des ventes supplémentaires au restaurant. Une expérience appréciée favorise également les recommandations et les retours de clients.
 
-La maîtrise des consommations d’énergie et la réduction du gaspillage peuvent diminuer certaines charges d’exploitation. L’hôtel doit en parallèle chiffrer les dépenses d’équipement et le coût des prestations proposées, notamment la rémunération des partenaires. **La performance économique s’améliore si les recettes supplémentaires et les économies excèdent les charges liées au projet.**
+La maîtrise des consommations d’énergie et la réduction du gaspillage peuvent diminuer certaines charges d’exploitation. L’hôtel doit en parallèle chiffrer les dépenses d’équipement et le coût des prestations proposées, notamment la rémunération des partenaires. **Le résultat annuel s’améliore si le supplément de chiffre d’affaires et les économies excèdent les charges nouvelles de l’exercice, dont la dotation aux amortissements des équipements immobilisés.**
 
 ## Dossier 2 — Analyse de la performance actuelle
 
@@ -121,7 +123,7 @@ Les **leviers non financiers** comprennent des plannings prévisibles, la réduc
 
 Le Val d’Allier doit établir les horaires de la réception, du petit-déjeuner, de l’entretien des chambres, de la cuisine et de la salle. Les jours de repos peuvent être répartis par roulement pour maintenir les prestations et couvrir les pics du week-end. Une éventuelle fermeture supplémentaire du restaurant obligerait à adapter les réservations et à informer les clients, comme l’illustre l’annexe 8.
 
-À durée hebdomadaire identique, quatre jours impliquent des journées plus longues. Sébastien doit vérifier que les durées du travail, les repos, les pauses et le régime des heures supplémentaires sont respectés, puis évaluer si les effectifs sont suffisants pour absorber la charge et les absences. Une réduction du nombre d’heures hebdomadaires supposerait également de revoir la couverture des services.
+À durée hebdomadaire identique, réduire le nombre de jours travaillés allonge en moyenne les journées de travail. Sébastien doit vérifier que les durées du travail, les repos, les pauses et le régime des heures supplémentaires sont respectés, puis évaluer si les effectifs sont suffisants pour absorber la charge et les absences. Une réduction du nombre d’heures hebdomadaires supposerait également de revoir la couverture des services.
 
 **La faisabilité dépend d’un planning compatible avec les besoins des clients et les contraintes des salariés.** Il faut discuter en amont des nouveaux horaires et des samedis travaillés, puis tester le roulement avant de le généraliser.
 
@@ -190,7 +192,7 @@ Si la chaudière avait déjà été acquise et inscrite à l’actif fin 2024, l
 
 Au **compte de résultat**, la dotation de 2 083 € en 2025 constitue une charge d’exploitation calculée. Elle réduit le résultat d’exploitation et le résultat avant impôt de l’exercice, toutes choses égales par ailleurs.
 
-Au **bilan**, la chaudière est une immobilisation corporelle inscrite à l’actif pour sa valeur brute de 25 000 €. Le cumul des amortissements, de 2 083 € à la fin de 2025, est déduit de cette valeur brute. La chaudière figure ainsi pour une **valeur nette comptable de 22 917 €** à cette date.
+Au **bilan**, la chaudière est une immobilisation corporelle inscrite à l’actif pour sa valeur brute de 25 000 €. Le cumul des amortissements, de 2 083 € à la fin de 2025, est déduit de cette valeur brute. La chaudière figure ainsi pour une **valeur nette comptable de 22 917 €** à cette date. Au passif, la baisse du résultat net de l’exercice se répercute sur les capitaux propres.
 
 ## Bilan
 
