@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 16 juin 2026 dure quatre heures, sans calculatrice ni dictionnaire. Le candidat indique s’il choisit la dissertation ou l’épreuve composée. La première porte sur l’action publique pour l’environnement. La seconde réunit une question de connaissances sur la zone euro (4 points), l’étude d’un tableau sur le vote (6 points) et un raisonnement sur les exportations (10 points).
@@ -19,7 +21,7 @@ Le sujet demande comment les questions environnementales peuvent devenir un prob
 ### Analyse du sujet
 
 > [!INDICATION]
-> Interrogez les mots « deviennent » et « public ». Quel changement doit se produire autour d’une même atteinte à l’environnement ?
+> Interrogez la formulation « peuvent-elles devenir » et l’adjectif « public ». Quel changement doit se produire autour d’une même atteinte à l’environnement ?
 
 > [!INDICATION]
 > Repérez dans le dossier ce que font les scientifiques, les entreprises et les militants. À quel moment et par qui la question pourrait-elle faire l’objet d’une décision collective ?
@@ -183,12 +185,14 @@ L’**engagement politique** désigne les activités qui permettent de prendre p
 
 **L’âge est associé à la participation électorale.** En 2022, 17,3 % des inscrits de 18 à 29 ans en France métropolitaine ont voté à tous les tours, contre 47,7 % des 65 ans ou plus. L’écart atteint 30,4 points. À mesure que les personnes acquièrent une plus grande stabilité professionnelle ou résidentielle, elles peuvent établir des habitudes électorales durables. Cette évolution au cours de la vie relève d’un effet d’âge. Les conditions dans lesquelles une génération découvre la vie politique peuvent également marquer ses pratiques. Pour distinguer âge et génération, il faudrait notamment pouvoir observer plusieurs générations au même âge. La participation à une manifestation ou à une mobilisation ponctuelle illustre une autre manière pour des jeunes de s’engager.
 
-**Le diplôme est associé à des ressources qui facilitent l’engagement.** En 2022, le vote systématique concerne 43,7 % des diplômés du supérieur inscrits et 28,8 % des inscrits sans diplôme, soit 14,9 points d’écart. Les études peuvent apporter des ressources pour comprendre les débats publics et renforcer le sentiment de compétence politique. La hiérarchie d’ensemble s’accompagne d’une inversion entre les catégories intermédiaires. Ainsi, 33,3 % des titulaires du baccalauréat votent systématiquement, contre 38,1 % des inscrits qui ont un diplôme inférieur au baccalauréat. Ces comparaisons portent sur des groupes dont la composition par âge peut varier. Une comparaison à âge donné permettrait de préciser le lien avec le diplôme.
+**Le diplôme est associé à des ressources qui facilitent l’engagement.** Parmi les inscrits retenus pour la comparaison par diplôme en 2022, le vote systématique concerne 43,7 % des diplômés du supérieur et 28,8 % des personnes sans diplôme, soit 14,9 points d’écart. Les études peuvent apporter des ressources pour comprendre les débats publics et renforcer le sentiment de compétence politique. La hiérarchie d’ensemble s’accompagne d’une inversion entre les catégories intermédiaires. Ainsi, 33,3 % des titulaires du baccalauréat votent systématiquement, contre 38,1 % des inscrits qui ont un diplôme inférieur au baccalauréat. Ces comparaisons portent sur des groupes dont la composition par âge peut varier. Une comparaison à âge donné permettrait de préciser le lien avec le diplôme.
 
 D’autres variables modulent les ressources disponibles et les formes d’engagement. La catégorie socioprofessionnelle influence l’accès à des réseaux et les conditions d’exercice d’une activité militante. La socialisation de genre et le partage du travail domestique peuvent influer sur le temps disponible et sur l’accès aux responsabilités. **L’engagement varie donc selon la situation des individus et selon les ressources, les habitudes et les occasions d’agir qui y sont associées.**
 
 > [!PIEGE]
 > Le tableau distingue les personnes qui votent à tous les tours de l’ensemble des inscrits. Les autres inscrits comprennent notamment des électeurs qui participent à certains tours. Une conclusion sur l’engagement en général demande d’ajouter des mécanismes et des exemples du cours.
+>
+> La figure 6a de l’étude de l’Insee précise que la comparaison par diplôme exclut les étudiants. Le sujet ne reprend pas cette précision.
 
 ### Troisième partie — Raisonnement s’appuyant sur un dossier documentaire (10 points)
 
@@ -209,7 +213,7 @@ Le raisonnement attendu comporte une introduction, un développement et une conc
 
 **Introduction.** La compétitivité d’un pays désigne ici son aptitude à exporter. Elle dépend de la capacité des firmes qui produisent sur son territoire à obtenir des débouchés sur les marchés étrangers. Leur productivité mesure leur efficacité dans l’usage du travail et du capital. Comment cette efficacité permet-elle de gagner des clients à l’étranger et de renforcer les exportations du pays ?
 
-**Des gains de productivité améliorent la compétitivité-prix.** Si $Q$ désigne la production et $L$ le nombre d’heures de travail, la productivité horaire du travail est le volume produit par heure.
+**Des gains de productivité peuvent améliorer la compétitivité-prix.** Si $Q$ désigne la production et $L$ le nombre d’heures de travail, la productivité horaire du travail est le volume produit par heure.
 
 $$P_L = \frac{Q}{L}$$
 
@@ -217,13 +221,13 @@ Si $w$ désigne le coût horaire du travail, le coût du travail par unité prod
 
 $$C_{UT} = \frac{w}{P_L}$$
 
-À coût horaire donné, une productivité plus élevée réduit la composante salariale du coût unitaire. À autres coûts inchangés, la firme peut proposer un prix plus attractif à qualité comparable ou conserver son prix et augmenter sa marge. Avec des prix plus compétitifs, elle a davantage de chances d’accroître ses ventes à l’étranger.
+À coût horaire donné, une productivité plus élevée réduit la composante salariale du coût unitaire. Si les autres coûts par unité restent inchangés, la firme peut proposer un prix plus attractif à qualité comparable ou conserver son prix et augmenter sa marge. Avec des prix plus compétitifs, elle a davantage de chances d’accroître ses ventes à l’étranger.
 
-Le document 3 invite à tenir compte des rémunérations et de la productivité. Entre 2000 et 2022, le salaire moyen par tête augmente de 21 % en France et de 15 % en Allemagne. Sur la même période, l’indice de productivité globale des facteurs, ou PGF, augmente de 1 % en France et de 12 % en Allemagne. **Rappel de cours.** La PGF mesure l’efficacité de la combinaison du travail et du capital. La productivité du travail rapporte la production à la seule quantité de travail utilisée. Les indices base 100 renseignent sur l’évolution de chaque grandeur depuis 2000 dans chaque pays. Pour comparer les coûts salariaux unitaires, il faudrait disposer d’indices de productivité du travail et du coût du travail sur des bases cohérentes.
+Le document 3 invite à tenir compte des rémunérations et de la productivité. Entre 2000 et 2022, le salaire moyen par tête augmente de 21 % en France et de 15 % en Allemagne. Sur la même période, l’indice de productivité globale des facteurs, ou PGF, augmente de 1 % en France et de 12 % en Allemagne. **Rappel de cours.** La PGF mesure l’efficacité de la combinaison du travail et du capital. La productivité du travail rapporte la production à la seule quantité de travail utilisée. Les indices base 100 renseignent sur l’évolution de chaque grandeur depuis 2000 dans chaque pays. Pour comparer l’évolution des coûts salariaux unitaires, il faudrait par exemple disposer, pour chaque pays, des indices du coût horaire du travail et de la productivité horaire du travail en base 100 en 2000.
 
 **L’efficacité productive contribue aussi à la compétitivité hors prix.** Une innovation de procédé peut augmenter le volume produit par heure et améliorer la précision ou la régularité des pièces. Les marges rendues possibles par des coûts unitaires plus bas peuvent financer des innovations de produit qui différencient l’offre. Le document 2 illustre le rôle de l’investissement productif. À Cholet, Aequs Aerospace France engage deux millions d’euros pour acquérir une machine d’usinage à cinq axes à très haute vitesse. Le nouvel équipement doit usiner en continu des pièces de trains d’atterrissage pour Safran Landing Systems. Il répond à une exigence de productivité du client. Le gain de productivité du travail dépendra du volume de pièces conformes rapporté aux heures mobilisées. La capacité d’usiner des pièces complexes et de respecter les exigences du donneur d’ordre est aussi un atout hors prix.
 
-**Les performances des firmes se répercutent sur les exportations du pays.** Accéder à un marché étranger exige de couvrir des coûts fixes de prospection, de certification ou d’organisation de la distribution. Une firme plus productive peut disposer d’une marge suffisante pour supporter ces coûts et vendre à l’étranger. Elle peut aussi renforcer la capacité d’exportation de sa filière en fournissant des intrants à un exportateur. L’établissement d’Aequs à Cholet, filiale d’un groupe indien, produit en France des pièces qui entrent dans des chaînes de production aéronautiques. Son contrat avec Safran Landing Systems illustre ce canal indirect.
+**Les performances des firmes se répercutent sur les exportations du pays.** Accéder à un marché étranger exige de couvrir des coûts fixes de prospection, de certification ou d’organisation de la distribution. Une firme plus productive peut disposer d’une marge suffisante pour supporter ces coûts et vendre à l’étranger. Elle peut aussi renforcer la capacité d’exportation de sa filière en fournissant des intrants à un exportateur. Aequs Aerospace France, filiale d’un groupe indien, produit à Cholet des pièces qui entrent dans des chaînes de production aéronautiques. Son contrat avec Safran Landing Systems illustre ce canal indirect.
 
 Dans le document 1, repérez les barres d’exportations et d’importations, en milliards d’euros. Le solde commercial sectoriel $S$ est la différence entre les exportations $X$ et les importations $M$.
 
