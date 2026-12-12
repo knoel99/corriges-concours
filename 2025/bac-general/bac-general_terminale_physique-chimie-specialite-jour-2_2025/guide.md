@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 18 juin 2025 dure 3 h 30. La calculatrice est autorisée selon les conditions indiquées en première page. Les trois exercices sont indépendants et totalisent 20 points.
@@ -294,7 +296,7 @@ Le demi-tour correspondant au terme $1/2$ vient du déphasage relatif lors des r
 ### Q13
 
 > [!INDICATION]
-> Considérer une longueur d’onde à la fois et appliquer la condition de superposition constructive aux deux trajets de cette composante.
+> Comparer les spectres des figures 6a et 6b. Quelle relation de phase entre les deux ondes réfléchies expliquerait les maxima entourés ?
 
 #### Solution
 
@@ -412,12 +414,10 @@ $$
 
 Dans la simulation, le volume total est supposé constant. Les courbes de la figure 2 s’attribuent ainsi.
 
-| Courbe | Espèce | Justification |
-| --- | --- | --- |
-| A (étoiles) | **$\mathrm{Cl^-}$** | Présents au départ, les ions chlorure sont consommés jusqu’à l’équivalence. |
-| B (disques) | **$\mathrm{Ag^+}$** | Les ions argent sont consommés par précipitation avant l’équivalence et s’accumulent en solution après. |
-| C (carrés) | **$\mathrm{NO_3^-}$** | Les ions nitrate sont apportés dès le premier ajout de titrant et restent en solution. |
-| D (croix) | **$\mathrm{Na^+}$** | Les ions sodium sont présents au départ et leur quantité reste constante. |
+- **A (étoiles) — $\mathrm{Cl^-}$**. Présents au départ, les ions chlorure sont consommés jusqu’à l’équivalence.
+- **B (disques) — $\mathrm{Ag^+}$**. Les ions argent sont consommés par précipitation avant l’équivalence et s’accumulent en solution après.
+- **C (carrés) — $\mathrm{NO_3^-}$**. Les ions nitrate sont apportés dès le premier ajout de titrant et restent en solution.
+- **D (croix) — $\mathrm{Na^+}$**. Les ions sodium sont présents au départ et leur quantité reste constante.
 
 Dans l’approximation retenue, le volume total $V_{\mathrm{tot}}$ est constant. La quantité d’ions nitrate versée vaut $C_2V_2$ à chaque instant. Cela donne une droite passant par l’origine pour leur concentration.
 
@@ -447,7 +447,7 @@ V_E = C_1 * V_1 / C_2
 ```
 
 > [!PIEGE]
-> Saisir le volume prélevé en litres, conformément aux conventions du programme. Avec des concentrations en moles par litre, la ligne calcule alors le volume équivalent en litres.
+> Associer à `C_1` le volume `V_1` de la même solution. Pour la concentration de l’eau commerciale, prendre $0{,}0100\ \mathrm L$. Pour celle du mélange après ajout d’eau distillée, prendre $0{,}210\ \mathrm L$. Le produit `C_1 * V_1` reste le même. Avec des concentrations en moles par litre, la ligne calcule alors le volume équivalent en litres.
 
 ### Q6
 
@@ -590,20 +590,17 @@ La consommation puis la régénération du proton se compensent dans le bilan. L
 > Faire partir chaque flèche d’un doublet, libre sur un atome ou engagé dans une liaison. Repérer l’atome qui reçoit ce doublet.
 
 > [!INDICATION]
-> À l’étape 2, suivre à la fois la liaison qui se crée avec le carbone et la diminution de l’ordre de la liaison carbonyle.
+> À l’étape 2, suivre à la fois la liaison qui se crée avec le carbone et la double liaison qui devient simple.
 
 #### Solution
 
 Sur la figure A2, on place les flèches courbes suivantes sur les réactifs de chaque étape.
 
-| Étape | Origine de la flèche | Pointe de la flèche |
-| --- | --- | --- |
-| 1 | Un doublet non liant de l’oxygène du carbonyle de l’acide éthanoïque | Le proton $\mathrm{H^+}$ |
-| 2 | Un doublet non liant de l’oxygène du géraniol | Le carbone du carbonyle protoné |
-| 2 | La liaison $\pi$ du carbonyle protoné | L’oxygène de ce carbonyle |
-| 5 | La liaison $\mathrm{O{-}H}$ du carbonyle de l’ester protoné | L’oxygène qui portait ce proton |
+- **Étape 1** — D’un doublet non liant de l’oxygène du carbonyle de l’acide éthanoïque vers le proton $\mathrm{H^+}$.
+- **Étape 2** — D’un doublet non liant de l’oxygène du géraniol vers le carbone du carbonyle protoné. Une seconde flèche part de l’un des deux traits de la double liaison $\mathrm{C{=}O}$ et pointe vers l’oxygène chargé positivement.
+- **Étape 5** — De la liaison $\mathrm{O{-}H}$ de l’ester protoné vers l’oxygène qui porte ce proton.
 
-À l’étape 2, le déplacement du doublet $\pi$ vers l’oxygène permet au carbone de satisfaire sa valence lorsque la nouvelle liaison C–O se forme. À l’étape 5, le proton part sans le doublet de la liaison rompue, que l’oxygène récupère.
+À l’étape 2, le déplacement d’un des deux doublets liants de $\mathrm{C{=}O}$ vers l’oxygène permet au carbone de satisfaire sa valence lorsque la nouvelle liaison C–O se forme. À l’étape 5, le proton part sans le doublet de la liaison rompue, que l’oxygène récupère.
 
 ### Q5
 
@@ -618,12 +615,12 @@ $$
 \boxed{\mathrm{CH_3COOH}+\mathrm{R{-}OH}\rightleftharpoons\mathrm{CH_3COO{-}R}+\mathrm{H_2O}}
 $$
 
-L’autre oxygène porté par ce carbone reforme le carbonyle. Les produits de l’étape 4 sont donc l’eau et l’ester encore protoné.
+C’est l’oxygène du groupe $\mathrm{{-}OH}$ dessiné au-dessus du carbone qui reforme la double liaison $\mathrm{C{=}O}$. Les produits de l’étape 4 sont donc l’eau et l’ester encore protoné.
 
 ### Q6
 
 > [!INDICATION]
-> Relier l’augmentation de la température à l’énergie disponible pour franchir la barrière de réaction.
+> Relier l’augmentation de la température à l’efficacité des chocs entre réactifs.
 
 #### Solution
 
@@ -636,7 +633,7 @@ L’autre oxygène porté par ce carbone reforme le carbonyle. Les produits de l
 
 #### Solution
 
-Le géraniol et l’éthanoate de géranyle ont des densités de $0{,}89$ et $0{,}92$, inférieures à celle de la phase aqueuse, voisine de $1{,}0$. La **phase organique supérieure** contient l’éthanoate de géranyle formé et le géraniol restant. La **phase aqueuse inférieure** contient l’eau et l’acide éthanoïque restant.
+Le géraniol et l’éthanoate de géranyle ont des densités de $0{,}89$ et $0{,}92$, inférieures à celle de la phase aqueuse, voisine de $1{,}0$. La **phase organique supérieure** contient l’éthanoate de géranyle formé et le géraniol restant. La **phase aqueuse inférieure** contient l’eau, l’acide éthanoïque restant et les ions issus de l’acide sulfurique ajouté.
 
 ### Q8
 
@@ -685,7 +682,7 @@ $$
 \boxed{\mathrm{CH_3COOH_{(aq)}}+\mathrm{HO^-_{(aq)}}\longrightarrow\mathrm{CH_3COO^-_{(aq)}}+\mathrm{H_2O_{(l)}}}
 $$
 
-Sur la figure 2, l’équivalence se situe au point d’inflexion du saut de pH, où la pente est maximale. Son abscisse est $V_{B,E}\simeq33\ \mathrm{mL}$. Les coefficients stœchiométriques de l’acide et des ions hydroxyde étant égaux, il vient
+Sur la figure 2, l’équivalence se situe au point d’inflexion du saut de pH, où la pente est maximale. Son abscisse est $V_{B,E}\simeq33\ \mathrm{mL}$. On néglige la contribution des deux gouttes d’acide sulfurique au titrage, comme le permet l’énoncé. Les coefficients stœchiométriques de l’acide éthanoïque et des ions hydroxyde étant égaux, il vient
 
 $$
 n_{A,\mathrm{restant}}=C_BV_{B,E}
@@ -710,17 +707,17 @@ $$
 La quantité d’ester formé est égale à la quantité d’acide éthanoïque consommée.
 
 $$
-n_{\mathrm{EG,formé}}=n_{A,0}-n_{A,\mathrm{restant}}
+n_{\mathrm{EG},\text{formé}}=n_{A,0}-n_{A,\mathrm{restant}}
 $$
 
 $$
-n_{\mathrm{EG,formé}}\simeq1{,}7\times10^{-2}\ \mathrm{mol}
+n_{\mathrm{EG},\text{formé}}\simeq1{,}7\times10^{-2}\ \mathrm{mol}
 $$
 
 La quantité maximale d’ester est d’environ $5{,}0\times10^{-2}\ \mathrm{mol}$ d’après le mélange stœchiométrique et la réaction écrite à Q5. Le rendement vaut
 
 $$
-\eta=\frac{n_{\mathrm{EG,formé}}}{n_{\mathrm{EG,max}}}
+\eta=\frac{n_{\mathrm{EG},\text{formé}}}{n_{\mathrm{EG,max}}}
 $$
 
 $$

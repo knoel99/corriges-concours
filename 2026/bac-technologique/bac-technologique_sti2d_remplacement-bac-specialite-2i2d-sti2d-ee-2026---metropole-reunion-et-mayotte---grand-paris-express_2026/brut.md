@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-L’épreuve 26-2D2IDEEME3 porte sur la ligne 15 Sud du Grand Paris Express et la gare Arcueil-Cachan. La partie commune (2 h 30, 14 points) étudie les déplacements, le béton des parois moulées, l’éclairage des trains et les escaliers mécaniques. La partie spécifique Énergies et environnement (1 h, 6 points) étudie l’alimentation des voies et la chaîne de traction des rames MR6V. Les deux parties se traitent sur des copies séparées.
+L’épreuve 26-2D2IDEEME3 porte sur la ligne 15 Sud du Grand Paris Express et la gare Arcueil-Cachan. La partie commune (durée indicative de 2 h 30, 14 points) étudie les déplacements, le béton des parois moulées, l’éclairage des trains et les escaliers mécaniques. La partie spécifique Énergies et environnement (durée indicative de 1 h, 6 points) étudie l’alimentation des voies et la chaîne de traction des rames MR6V. Les deux parties se traitent sur des copies séparées.
 
 ## Partie 1 — Quel est l’intérêt de la ligne 15 Sud du Grand Paris Express pour les usagers et les riverains ?
 
@@ -86,7 +88,7 @@ $$
 n = \frac{240}{2}
 $$
 
-On compte 120 passages dans chaque sens. À chaque passage, la part des voyageurs qui entrent ou sortent est $p=20\,\%$ de la capacité $C$ de 1 000 voyageurs par train.
+On compte 120 passages dans chaque sens. Chaque train a une capacité $C$ de 1 000 voyageurs. Par paire de passages, le nombre moyen de voyageurs entrant ou sortant de la gare représente $p=20\,\%$ de la capacité cumulée $2C$, soit 400 voyageurs.
 
 $$
 N_{\mathrm{pointe}} = 2n p C
@@ -199,7 +201,7 @@ $$
 
 #### Solution
 
-La substitution réduit de 46,8 % les émissions dues au ciment. Si les autres constituants gardent la même empreinte et que le ciment représente 98 % de l’empreinte du béton de référence (DT6), la réduction estimée pour le béton des parois est de $0{,}98 \times 46{,}8\,\%$, soit environ **45,8 %**. **L’exigence de réduction d’au moins 40 % est satisfaite pour les parois moulées dans ce modèle.**
+La substitution réduit d’environ 46,8 % les émissions dues au ciment. Si les autres constituants gardent la même empreinte et que le ciment représente 98 % de l’empreinte du béton de référence (DT6), la réduction estimée pour le béton des parois est de $0{,}98 \times \frac{866-461}{866}$, soit environ **45,8 %**. **L’exigence de réduction d’au moins 40 % est satisfaite pour les parois moulées dans ce modèle.**
 
 ## Partie 3 — Comment réduire l’énergie consommée par l’éclairage d’un train ?
 
@@ -225,7 +227,7 @@ Pour chaque type d’éclairage retenu, la puissance du train vaut six fois cell
 |---|---:|---:|
 | Latéraux | $6 \times 288$ | **1 728 W** |
 | Centraux | $6 \times 75$ | **450 W** |
-| Seuils de porte | Puissance négligée | **0 W dans le bilan** |
+| Seuils de porte | Puissance négligée | Case grisée du DR2 à laisser vide |
 
 La puissance calculée est de **2 178 W**. Pour les calculs suivants, l’énoncé fixe la puissance de référence à 2 150 W.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série professionnelle, session 2025 — sujet de décembre 2025 (code 25PROMATNC1, durée 2 h 00, 100 points, 12 pages). Les candidats répondent directement sur le sujet. L'usage de la calculatrice avec mode examen activé est autorisé (calculatrice « type collège » également autorisée) ; l'utilisation du dictionnaire est interdite. Le sujet comporte **sept exercices indépendants**, que le candidat peut traiter dans l'ordre de son choix, tous réunis autour du thème de l'apiculture (David, producteur de miel, installe six nouvelles ruches) :
@@ -14,17 +16,17 @@
 - **Exercice 4 — Géométrie (15 points)** : rectangle ABDE, triangle BCD isocèle en C, F milieu de [BD] ; longueur BF, théorème de Pythagore, cosinus de l'angle $\widehat{CDF}$ ;
 - **Exercice 5 — Masse et volume de miel (20 points)** : tableau de 5 ruches (volume en L, masse en kg), test de proportionnalité, fonction linéaire $f(x) = 1{,}4x$, formule de tableur à recopier, moyenne sur 5 puis 6 ruches ;
 - **Exercice 6 — Statistiques (16 points)** : effectifs et fréquences en % d'un tableau de montants de commandes, phrases à compléter, histogramme des effectifs ;
-- **Exercice 7 — Logo en alvéole (10 points)** : trois scripts de type Scratch traçant un hexagone régulier, probabilité de choisir le mauvais programme, correction des deux commandes fausses du script de David.
+- **Exercice 7 — Logo en alvéole (10 points)**. Choix du programme qui trace un hexagone régulier parmi trois scripts Scratch, probabilité de se tromper et correction du script de David.
 
 **Notions du programme mobilisées** : puissances et écriture scientifique ; calcul littéral et substitution ; pourcentage ; somme des angles d'un triangle ; lecture de tableau et facture (prix = quantité × prix unitaire, remise, net à payer) ; pavé droit et aires (aire latérale) ; proportionnalité (quotient constant) ; fonction linéaire et image ; tableur (référence relative) ; moyenne ; statistiques (effectif, fréquence, classe modale, histogramme) ; rectangle, triangle isocèle, milieu, théorème de Pythagore, cosinus dans le triangle rectangle ; polygone régulier et angle extérieur ; boucle « répéter » de type Scratch ; probabilité (cas favorables / cas possibles).
 
 **Difficulté et gestion du temps** : 2 h pour 100 points répartis sur 7 exercices, soit environ 15 à 20 minutes par exercice en moyenne. L'exercice 1 (QCM) se traite sans rédaction : on enchaîne. Les exercices 2, 5 et 6 rapportent des points sûrs et rapides (calculs courts, formules directes). L'exercice 4 demande du soin pour justifier (rectangle, isocèle, Pythagore, cosinus). **Questions abordables à ne pas laisser passer** : tout le QCM, les trois questions de l'exercice 2, les questions a) et c) de l'exercice 3, la Q4a et la Q4b de l'exercice 4, tout l'exercice 5, les Q6a à Q6c de l'exercice 6, la Q7b de l'exercice 7.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (triangle de la question e) de l'exercice 1, schéma coté de l'exercice 3, schéma de l'exercice 4, grille de l'histogramme de l'exercice 6, programmes A/B/C et script numéroté de l'exercice 7). Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue).
-
 ## Exercice 1 — Questionnaire à choix multiples (15 points)
 
-**Rappel de cours** : pour tout nombre $a$ et tout entier $n \geq 1$, $a^n$ est le produit de $n$ facteurs égaux à $a$ (exemple : $a^3 = a \times a \times a$). L'écriture scientifique d'un nombre est $a \times 10^n$ avec $1 \leq a < 10$ et $n$ entier. Pour calculer une expression littérale, on remplace chaque lettre par sa valeur. Un pourcentage se traduit par une multiplication par $\frac{t}{100}$ : « 20 % de 520 » vaut $\frac{20}{100} \times 520$. La somme des trois angles d'un triangle vaut 180°.
+**Rappel de cours** : pour tout nombre $a$ et tout entier $n \geq 1$, $a^n$ est le produit de $n$ facteurs égaux à $a$ (exemple : $a^3 = a \times a \times a$).
+
+L'écriture scientifique d'un nombre strictement positif est $a \times 10^n$ avec $1 \leq a < 10$ et $n$ entier. Pour calculer une expression littérale, on remplace chaque lettre par sa valeur. Un pourcentage se traduit par une multiplication par $\frac{t}{100}$ : « 20 % de 520 » vaut $\frac{20}{100} \times 520$. La somme des trois angles d'un triangle vaut 180°.
 
 ### Q1a
 > [!INDICATION]
@@ -50,7 +52,7 @@ $$650\,000 = 6{,}5 \times 100\,000 = 6{,}5 \times 10^5$$
 **Réponse : $6{,}5 \times 10^5$.**
 
 > [!PIEGE]
-> $65 \times 10^5 = 6{,}5 \times 10^6 = 6\,500\,000 \neq 650\,000$ ; de plus, dans une écriture scientifique, le nombre $a$ de $a \times 10^n$ doit vérifier $1 \leq a < 10$.
+> $65 \times 10^5 = 6{,}5 \times 10^6 = 6\,500\,000 \neq 650\,000$ ; de plus, dans l'écriture scientifique d'un nombre strictement positif, le nombre $a$ de $a \times 10^n$ doit vérifier $1 \leq a < 10$.
 
 ### Q1c
 > [!INDICATION]
@@ -60,7 +62,13 @@ $$650\,000 = 6{,}5 \times 100\,000 = 6{,}5 \times 10^5$$
 
 Pour $a = 6$ et $b = 2$ :
 
-$$5a - 3b = 5 \times 6 - 3 \times 2 = 30 - 6 = 24$$
+$$
+\begin{aligned}
+5a - 3b &= 5 \times 6 - 3 \times 2 \\
+        &= 30 - 6 \\
+        &= 24
+\end{aligned}
+$$
 
 **Réponse : 24.**
 
@@ -96,7 +104,7 @@ $$\widehat{ABC} = 180° - 90° - 36° = 54°$$
 
 ## Exercice 2 — Devis et facture (13 points)
 
-**Rappel de cours** : dans un devis ou une facture, le prix d'une ligne vaut quantité × prix unitaire. Une remise de $t$ % s'applique au total : elle vaut $\frac{t}{100} \times \text{total}$, et le net à payer vaut total − remise. Pour des objets vendus par lots (cartons de 60 feuilles), le nombre de lots nécessaires s'obtient en divisant la quantité voulue par la contenance d'un lot, en arrondissant à l'entier supérieur si un lot ne suffit pas.
+**Rappel de cours** : dans un devis ou une facture, le prix d'une ligne vaut quantité × prix unitaire. Une remise de $t$ % s'applique au total : elle vaut $\frac{t}{100} \times \text{total}$, et le net à payer vaut total − remise. Pour des objets vendus par lots (cartons de 60 feuilles), le nombre de lots nécessaires s'obtient en divisant la quantité voulue par la contenance d'un lot, en arrondissant à l'entier supérieur si le quotient n'est pas entier.
 
 ### Q2a
 > [!INDICATION]
@@ -122,7 +130,7 @@ $$\frac{180}{60} = 3$$
 
 ### Q2c
 > [!INDICATION]
-> Prix d'une ligne = quantité × prix unitaire. Quelles sont les quantités manquantes (cadres filés pour 40 unités ; cartons de cire) ?
+> Prix d'une ligne = quantité × prix unitaire. Où trouver le nombre de cadres filés commandés et le nombre de cartons de cire nécessaires ?
 
 > [!INDICATION]
 > La remise de 5 % s'applique au total de la facture ; le net à payer vaut total − remise. Le total 105 740 F est donné : le vérifier en faisant la somme des prix des quatre lignes.
@@ -131,15 +139,20 @@ $$\frac{180}{60} = 3$$
 
 Facture complétée :
 
-| Désignation | Quantité | Prix unitaire (en francs) | Prix (en francs) |
-|---|---|---|---|
-| Kit ruche | 6 | 12 500 | 75 000 |
-| Plancher plastique | 6 | 1 190 | 7 140 |
-| Cadres filés | 40 | 290 | 11 600 |
-| Carton de cire | 3 | 4 000 | 12 000 |
-| **Total** | | | **105 740** |
-| Remise (5 %) | | | **5 287** |
-| **Net à payer** | | | **100 453** |
+$$
+\begin{array}{lrrr}
+\text{Désignation} & \text{Quantité} & \text{Prix unitaire (F)} & \text{Prix (F)} \\
+\hline
+\text{Kit ruche} & 6 & 12\,500 & 75\,000 \\
+\text{Plancher plastique} & 6 & 1\,190 & 7\,140 \\
+\text{Cadres filés} & 40 & 290 & 11\,600 \\
+\text{Carton de cire} & 3 & 4\,000 & 12\,000 \\
+\hline
+\text{Total} & & & \mathbf{105\,740} \\
+\text{Remise (5 \%)} & & & \mathbf{5\,287} \\
+\text{Net à payer} & & & \mathbf{100\,453}
+\end{array}
+$$
 
 Calculs intermédiaires :
 
@@ -162,7 +175,7 @@ $$105\,740 - 5\,287 = 100\,453$$
 
 ## Exercice 3 — Peinture des ruches (11 points)
 
-**Rappel de cours** : un pavé droit a 6 faces, toutes des rectangles. L'aire latérale (les 4 faces « verticales ») vaut périmètre de la base × hauteur : $A = 2(L + \ell) \times h$. Conversions : $1\ \text{m}^2 = 10\,000\ \text{cm}^2$. Pour couvrir une surface avec des pots de contenance donnée, on divise la surface par la contenance d'un pot, puis on arrondit à l'entier supérieur (on ne peut pas acheter une fraction de pot).
+**Rappel de cours** : un pavé droit a 6 faces, toutes des rectangles. L'aire latérale (les 4 faces « verticales ») vaut périmètre de la base × hauteur : $A = 2(L + \ell) \times h$. Conversions : $1\ \text{m}^2 = 10\,000\ \text{cm}^2$. Pour connaître le nombre de pots, on divise la surface à peindre par la surface que couvre un pot, puis on arrondit à l'entier supérieur (on ne peut pas acheter une fraction de pot).
 
 ### Q3a
 > [!INDICATION]
@@ -181,15 +194,23 @@ Une ruche étant un pavé droit, chaque face latérale est un **rectangle**.
 
 #### Solution
 
-Seules les faces en bois sont à peindre : le plancher est en plastique et le toit en métal, donc seules les **4 faces latérales** sont concernées. L'aire cherchée est l'aire latérale du pavé droit, où $L$ et $\ell$ sont les dimensions de la base et $h$ la hauteur (dimensions portées sur le schéma du sujet, dont 24 cm est lisible) :
+Seules les faces en bois sont à peindre : le plancher est en plastique et le toit en métal, donc seules les **4 faces latérales** sont concernées. On lit sur le schéma les dimensions de la base, $L = 46\ \text{cm}$ et $\ell = 37\ \text{cm}$, ainsi que la hauteur $h = 24\ \text{cm}$.
 
-$$A = 2(L + \ell) \times h$$
+L'aire latérale est le produit du périmètre de la base par la hauteur.
 
-L'application numérique avec les dimensions du schéma donne :
+$$
+\begin{aligned}
+A &= 2(L + \ell) \times h \\
+  &= 2 \times (46 + 37) \times 24 \\
+  &= 2 \times 83 \times 24 \\
+  &= 166 \times 24 \\
+  &= 3\,984\ \text{cm}^2
+\end{aligned}
+$$
 
-$$\boxed{A = 0{,}4\ \text{m}^2}$$
+Comme $1\ \text{m}^2 = 10\,000\ \text{cm}^2$, on divise $3\,984$ par $10\,000$ pour convertir l'aire en mètres carrés.
 
-C'est la valeur que l'énoncé de la question Q3c retient pour la suite (« on considère que la surface à peindre sur une ruche est 0,4 m² »).
+**Pour une ruche, l'aire de bois à peindre est de $3\,984\ \text{cm}^2$, soit $0{,}3984\ \text{m}^2$.** La question Q3c retient la valeur arrondie de 0,4 m².
 
 > [!PIEGE]
 > Ne pas repeindre le plancher ni le toit (ils ne sont pas en bois), et ne pas confondre aire latérale (4 faces) et aire totale des 6 faces du pavé.
@@ -216,7 +237,7 @@ On ne peut pas acheter une fraction de pot, et un seul pot ne suffit pas (8 m² 
 **Il faut $\boxed{2\ \text{pots de peinture}}$.**
 
 > [!METHODE]
-> « Combien de pots pour couvrir une surface » : diviser la surface par la contenance d'un pot, puis arrondir à l'entier supérieur.
+> Pour calculer le nombre de pots, diviser la surface totale à peindre par la surface couverte par un pot, puis arrondir à l'entier supérieur.
 
 ## Exercice 4 — Géométrie (15 points)
 
@@ -234,13 +255,19 @@ $$BD = AE = 37\ \text{cm}$$
 
 F étant le milieu de [BD] :
 
-$$BF = \frac{BD}{2} = \frac{37}{2} = 18{,}5\ \text{cm}$$
+$$
+\begin{aligned}
+BF &= \frac{BD}{2} \\
+   &= \frac{37}{2} \\
+   &= 18{,}5\ \text{cm}
+\end{aligned}
+$$
 
 $$\boxed{BF = 18{,}5\ \text{cm}}$$
 
 ### Q4b
 > [!INDICATION]
-> Dans le triangle BCF rectangle en F, quel est le plus grand côté (l'hypoténuse) ? Écrire le théorème de Pythagore avec ce côté au premier membre.
+> Dans le triangle BCF rectangle en F, quel est le plus grand côté (l'hypoténuse) ? Dans quelle proposition le carré de ce côté est-il seul d'un côté de l'égalité ?
 
 #### Solution
 
@@ -252,24 +279,31 @@ $$\boxed{BF^2 + CF^2 = BC^2}$$
 
 ### Q4c
 > [!INDICATION]
-> Exprimer CF à l'aide de Pythagore dans le triangle BCF (ou de la tangente dans le triangle CDF). L'angle $\widehat{CDF}$ vaut 37° (question Q4e) et DF = 18,5 cm : quelle relation lie CF, DF et cet angle ?
+> Reprendre l'égalité de la Q4b. Comment isoler $CF^2$ à partir de la longueur $BC$ indiquée sur la figure et de la longueur $BF$ obtenue en Q4a ?
 
 #### Solution
 
-Le triangle BCD est isocèle en C, donc $BC = CD$. Dans le triangle CDF rectangle en F, la question Q4e indique que l'angle $\widehat{CDF}$ vaut 37° arrondi à l'unité. On a :
+On lit $BC = 23{,}2\ \text{cm}$ sur le schéma et on a trouvé $BF = 18{,}5\ \text{cm}$ en Q4a. D'après la relation de Pythagore de la Q4b, avec les longueurs en centimètres,
 
-$$\tan(\widehat{CDF}) = \frac{CF}{DF}$$
+$$
+\begin{aligned}
+CF^2 &= BC^2 - BF^2 \\
+     &= 23{,}2^2 - 18{,}5^2 \\
+     &= 538{,}24 - 342{,}25 \\
+     &= 195{,}99
+\end{aligned}
+$$
 
-$$CF = DF \times \tan(37°) = 18{,}5 \times 0{,}754 \approx 13{,}9\ \text{cm}$$
+Comme $CF$ est une longueur, $CF = \sqrt{195{,}99}\ \text{cm} \approx 13{,}9996\ \text{cm}$.
 
 $$\boxed{CF \approx 14\ \text{cm}}$$
 
 > [!METHODE]
-> « Arrondir au nombre entier » = arrondir à l'unité (13,9 → 14).
+> Garder la valeur affichée par la calculatrice jusqu'au dernier calcul, puis arrondir la longueur au centimètre près.
 
 ### Q4d
 > [!INDICATION]
-> cosinus = côté adjacent / hypoténuse. Dans le triangle CDF rectangle en F, quel côté est adjacent à l'angle $\widehat{CDF}$ ? Quelle est l'hypoténuse ?
+> Dans le triangle CDF rectangle en F, quel côté est adjacent à l'angle $\widehat{CDF}$ ? Quelle est l'hypoténuse ? Quel rapport donne le cosinus ?
 
 #### Solution
 
@@ -288,21 +322,25 @@ $$\cos(\widehat{CDF}) = \frac{\text{côté adjacent à } \widehat{CDF}}{\text{hy
 
 #### Solution
 
-$$\cos(\widehat{CDF}) = \frac{DF}{CD}$$
+Le schéma donne $DF = 18{,}5\ \text{cm}$ et $CD = 23{,}2\ \text{cm}$. D'après la Q4d,
 
-Avec $CD = BC = \frac{DF}{\cos(37°)} \approx \frac{18{,}5}{0{,}799} \approx 23{,}2$ cm (le triangle BCD étant isocèle en C) :
+$$
+\begin{aligned}
+\cos(\widehat{CDF}) &= \frac{DF}{CD} \\
+                    &= \frac{18{,}5}{23{,}2} \\
+                    &\approx 0{,}7974
+\end{aligned}
+$$
 
-$$\cos(\widehat{CDF}) = \frac{18{,}5}{23{,}2} \approx 0{,}80$$
+Avec la calculatrice en mode degrés, on utilise le quotient sans l'arrondir.
 
-Or $\cos(37°) \approx 0{,}80$, donc :
+$$\widehat{CDF} = \cos^{-1}\left(\frac{18{,}5}{23{,}2}\right) \approx 37{,}1^\circ$$
 
-$$\widehat{CDF} = \cos^{-1}(0{,}80) \approx 37°$$
-
-**La mesure de l'angle $\widehat{CDF}$, arrondie à l'unité, est bien $\boxed{37°}$.**
+**La mesure de l'angle $\widehat{CDF}$, arrondie à l'unité, est bien $\boxed{37^\circ}$.**
 
 ## Exercice 5 — Masse et volume de miel (20 points)
 
-**Rappel de cours** : deux grandeurs sont proportionnelles si le quotient de l'une par l'autre est constant ; ce quotient est le coefficient de proportionnalité. Une fonction linéaire est de la forme $f(x) = ax$ ; $f(12)$ est l'image de 12 (on remplace $x$ par 12). Dans un tableur, une formule recopiée vers la droite doit utiliser une référence relative (B1, pas $B$1 ni une valeur écrite en dur). La moyenne d'une série vaut $\frac{\text{somme des valeurs}}{\text{effectif total}}$.
+**Rappel de cours** : deux grandeurs sont proportionnelles si le quotient de l'une par l'autre est constant ; ce quotient est le coefficient de proportionnalité. Une fonction linéaire est de la forme $f(x) = ax$ ; $f(12)$ est l'image de 12 (on remplace $x$ par 12). Dans ce tableur, la référence relative `B1` devient `C1` lors de la recopie vers la droite. La référence absolue `$B$1` resterait fixe. La moyenne d'une série vaut $\frac{\text{somme des valeurs}}{\text{effectif total}}$.
 
 ### Q5a
 > [!INDICATION]
@@ -325,7 +363,7 @@ $$\frac{28}{20} = 1{,}4$$
 Tous les quotients sont égaux à 1,4 : **la masse de miel est proportionnelle au volume**, avec un coefficient de proportionnalité de 1,4 kg/L. **David a raison.**
 
 > [!METHODE]
-> Pour vérifier une proportionnalité sur un tableau : calculer tous les quotients (ou tous les produits en croix) et constater qu'ils sont égaux.
+> Pour vérifier la proportionnalité, calculer le quotient masse/volume dans chaque colonne et comparer les résultats. Si l'on utilise les produits en croix, on vérifie leur égalité pour chaque paire de colonnes comparées.
 
 ### Q5b
 > [!INDICATION]
@@ -333,9 +371,9 @@ Tous les quotients sont égaux à 1,4 : **la masse de miel est proportionnelle a
 
 #### Solution
 
-La masse d'un litre de miel est le coefficient de proportionnalité :
+Pour 1 L de miel, on multiplie le volume par le coefficient de proportionnalité de 1,4 kg/L trouvé en Q5a.
 
-$$\boxed{1{,}4\ \text{kg}}$$
+$$1\ \text{L} \times 1{,}4\ \text{kg/L} = \boxed{1{,}4\ \text{kg}}$$
 
 ### Q5c
 > [!INDICATION]
@@ -357,13 +395,13 @@ $f(12) = 16{,}8$ kg est **la masse de miel correspondant à un volume de 12 L** 
 
 ### Q5e
 > [!INDICATION]
-> La formule sera recopiée vers la droite : elle doit faire référence à la cellule de la ligne 1 de la même colonne (référence relative B1), et multiplier son contenu par 1,4.
+> Où se trouve le volume à utiliser en B2 ? Quelle formule utilisera automatiquement le volume de la colonne suivante lors de la recopie vers la droite ?
 
 #### Solution
 
 La cellule B2 doit calculer la masse à partir du volume de la cellule B1, et la formule doit pouvoir être recopiée vers la droite (référence relative) :
 
-$$\boxed{=1{,}4*B1}$$
+**`=1,4*B1`**
 
 **Réponse : la troisième proposition.**
 
@@ -394,7 +432,7 @@ $$21 < 21{,}56$$
 
 ### Q5h
 > [!INDICATION]
-> Masse totale des 6 ruches = 6 × la moyenne des 6 ruches. La masse de la 6ème ruche s'obtient en soustrayant la masse des 5 premières.
+> Multiplier la masse moyenne de miel par 6 pour obtenir la récolte totale. Quelle masse de miel faut-il ensuite soustraire pour retrouver la récolte de la sixième ruche ?
 
 #### Solution
 
@@ -417,7 +455,7 @@ $$126 - 107{,}8 = 18{,}2$$
 
 ## Exercice 6 — Statistiques (16 points)
 
-**Rappel de cours** : l'effectif d'une classe est le nombre de valeurs dans cette classe ; la fréquence (en %) vaut $\frac{\text{effectif de la classe}}{\text{effectif total}} \times 100$. La classe modale est celle de plus grand effectif. Dans un histogramme d'effectifs, chaque classe est un rectangle dont la hauteur est proportionnelle à (ici égale à) son effectif, en abscisses figurant les classes.
+**Rappel de cours** : l'effectif d'une classe est le nombre de valeurs dans cette classe ; la fréquence (en %) vaut $\frac{\text{effectif de la classe}}{\text{effectif total}} \times 100$. La classe modale est celle de plus grand effectif. Dans un histogramme, l'aire de chaque rectangle est proportionnelle à l'effectif de la classe. Ici, les rectangles ont tous la même largeur et on lit directement les effectifs sur l'axe vertical.
 
 ### Q6a
 > [!INDICATION]
@@ -433,24 +471,24 @@ $$60 - 14 - 21 - 9 = 16$$
 
 ### Q6b
 > [!INDICATION]
-> Fréquence (%) = $\frac{\text{effectif}}{60} \times 100$, arrondie au nombre entier pour chaque classe, et 100 % pour le total.
+> Calculer $\frac{\text{effectif}}{60} \times 100$ pour chaque classe et arrondir à l'unité. Quel pourcentage représente l'ensemble des commandes ?
 
 #### Solution
 
-La fréquence en pourcentage vaut $\frac{\text{effectif}}{60} \times 100$, arrondie au nombre entier :
+On calcule le nombre à inscrire dans la colonne « Fréquences (en %) » en multipliant chaque fréquence par 100, puis on arrondit à l'unité.
 
-$$\frac{14}{60} \times 100 \approx 23\ \%$$
+$$\frac{14}{60} \times 100 \approx 23$$
 
-$$\frac{21}{60} \times 100 = 35\ \%$$
+$$\frac{21}{60} \times 100 = 35$$
 
-$$\frac{16}{60} \times 100 \approx 27\ \%$$
+$$\frac{16}{60} \times 100 \approx 27$$
 
-$$\frac{9}{60} \times 100 = 15\ \%$$
+$$\frac{9}{60} \times 100 = 15$$
 
 **Colonne « Fréquences » complétée : 23 % ; 35 % ; 27 % ; 15 % ; total 100 %** ($23 + 35 + 27 + 15 = 100$).
 
 > [!PIEGE]
-> Arrondir chaque fréquence à l'entier (23 ; 35 ; 27 ; 15) : leur somme fait bien 100 %, ce qui sert de vérification.
+> Ici, les fréquences arrondies ont pour somme 100 %. Pour d'autres séries, les arrondis peuvent donner une somme légèrement différente de 100 %.
 
 ### Q6c
 > [!INDICATION]
@@ -462,39 +500,57 @@ $$\frac{9}{60} \times 100 = 15\ \%$$
 - les commandes les plus fréquentes (effectif 21, le plus grand) sont comprises entre **2 001 francs et 4 000 francs** ;
 - le pourcentage des commandes dont le montant est inférieur ou égal à 4 000 francs est :
 
-$$\frac{14 + 21}{60} \times 100 = \frac{35}{60} \times 100 \approx 58{,}3\ \% \approx \boxed{58\ \%}$$
+$$
+\begin{aligned}
+\frac{14 + 21}{60} &= \frac{35}{60} \\
+                   &\approx 58{,}3\ \% \\
+                   &\approx \boxed{58\ \%}
+\end{aligned}
+$$
 
 ### Q6d
 > [!INDICATION]
-> Histogramme des effectifs : en abscisses les quatre classes de montants, en ordonnées les effectifs ; un rectangle par classe, de hauteur égale à l'effectif (14, 21, 16, 9).
+> Observer la largeur du rectangle déjà tracé et la valeur d'une graduation verticale. Où placer le sommet d'un rectangle quand l'effectif est impair ?
 
 #### Solution
 
-Histogramme des effectifs : en abscisses les classes de montants des commandes, en ordonnées les effectifs ; chaque classe est représentée par un rectangle dont la hauteur est proportionnelle à l'effectif (14, 21, 16, 9) :
+Sur la grille du sujet, le dernier rectangle est déjà tracé. On complète l'histogramme avec trois rectangles accolés de même largeur, chacun sur deux graduations de 1 000 F.
 
 ```text
 Effectif
- 22 |
- 20 |     #
- 18 |     #
- 16 |     #  #
- 14 |  #  #  #
- 12 |  #  #  #
- 10 |  #  #  #
-  8 |  #  #  #  #
-  6 |  #  #  #  #
-  4 |  #  #  #  #
-  2 |  #  #  #  #
-  0 +--+--+--+--+----> Montant des commandes (F)
-     0-   2001-  4001-  6001-
-    2000  4000   6000   8000
+24 │
+   │
+22 │
+21 │       ┌───────┐
+20 │       │       │
+   │       │       │
+18 │       │       │
+   │       │       │
+16 │       │       ├───────┐
+   │       │       │       │
+14 ├───────┤       │       │
+   │       │       │       │
+12 │       │       │       │
+   │       │       │       │
+10 │       │       │       │
+ 9 │       │       │       ├───────┐
+ 8 │       │       │       │       │
+   │       │       │       │       │
+ 6 │       │       │       │       │
+   │       │       │       │       │
+ 4 │       │       │       │       │
+   │       │       │       │       │
+ 2 │       │       │       │       │
+   │       │       │       │       │
+ 0 └───────┴───────┴───────┴───────┴─→ Montant (F)
+   0     2 000   4 000   6 000   8 000
 ```
 
-Hauteurs des quatre rectangles : **14, 21, 16, 9** (échelle verticale : 1 ligne = 2 unités d'effectif).
+Les quatre hauteurs sont **14, 21, 16 et 9**. Sur la grille du sujet, chaque graduation verticale vaut 2 commandes. Le deuxième rectangle s'arrête donc à mi-chemin entre 20 et 22.
 
 ## Exercice 7 — Logo en alvéole (10 points)
 
-**Rappel de cours** : un polygone régulier à $n$ côtés a des côtés de même longueur et des angles tous égaux ; à chaque sommet, la direction change de l'angle extérieur $\frac{360°}{n}$. Un hexagone régulier a donc 6 côtés et un virage de $\frac{360°}{6} = 60°$ à chaque sommet. Dans un script de type Scratch, la boucle « répéter $n$ fois » exécute $n$ fois les commandes qu'elle contient. Probabilité d'un événement = $\frac{\text{nombre de cas favorables}}{\text{nombre de cas possibles}}$.
+**Rappel de cours** : un polygone régulier à $n$ côtés a des côtés de même longueur et des angles tous égaux ; à chaque sommet, la direction change de l'angle extérieur $\frac{360°}{n}$. Un hexagone régulier a donc 6 côtés et un virage de $\frac{360°}{6} = 60°$ à chaque sommet. Dans un script de type Scratch, la boucle « répéter $n$ fois » exécute $n$ fois les commandes qu'elle contient. Lorsque toutes les issues ont la même chance de se produire, la probabilité d'un événement vaut $\frac{\text{nombre de cas favorables}}{\text{nombre de cas possibles}}$.
 
 ### Q7a
 > [!INDICATION]
@@ -502,11 +558,11 @@ Hauteurs des quatre rectangles : **14, 21, 16, 9** (échelle verticale : 1 ligne
 
 #### Solution
 
-Un alvéole est un hexagone régulier : 6 côtés de même longueur. À chaque sommet, le script doit tourner de l'angle extérieur du polygone régulier :
+Le logo est un hexagone régulier. Ses six côtés ont la même longueur et les six virages identiques forment un tour complet.
 
-$$\frac{360°}{6} = 60°$$
+$$\frac{360^\circ}{6} = 60^\circ$$
 
-**Le bon programme est celui qui répète 6 fois la suite « avancer de la longueur d'un côté ; tourner de 60° »** (la lettre A, B ou C se lit sur les trois programmes du sujet ; les programmes étant des images non lisibles dans l'extraction texte, le critère est donné et aucune lettre n'est inventée — limite signalée dans la revue).
+**Le programme B** s'oriente vers la droite, puis répète six fois « avancer de 100 » et « tourner à droite de 60° ». Il trace donc le logo demandé.
 
 ### Q7b
 > [!INDICATION]
@@ -514,7 +570,7 @@ $$\frac{360°}{6} = 60°$$
 
 #### Solution
 
-Il y a 3 programmes au total, dont un seul correct. La probabilité de ne pas choisir le bon programme est :
+Les trois programmes ont la même chance d'être choisis. Deux d'entre eux, A et C, ne tracent pas le logo. La probabilité de choisir l'un de ces deux programmes vaut
 
 $$P = \frac{2}{3} \approx 0{,}667$$
 
@@ -522,19 +578,17 @@ $$\boxed{P = \frac{2}{3}}$$
 
 ### Q7c
 > [!INDICATION]
-> Repérer dans le script numéroté de David les deux commandes dont les valeurs sont fausses pour tracer un hexagone régulier : le nombre de répétitions de la boucle et l'angle de rotation.
+> À partir de la commande n° 2, comparer les instructions deux par deux avec celles de la boucle du programme choisi en Q7a.
 
 > [!INDICATION]
-> Quelles doivent être ces deux valeurs pour un hexagone régulier (6 côtés, virage de $\frac{360°}{6}$) ?
+> Vérifier la longueur de chaque déplacement ainsi que le sens et l'angle de chaque virage.
 
 #### Solution
 
-Pour tracer un hexagone régulier, le script de David doit comporter :
+Après la commande n° 1, le script doit alterner six fois une avancée de 100 pas et un virage à droite de 60°.
 
-- une boucle « répéter **6** fois » (6 côtés) ;
-- un virage de **60°** à chaque sommet, car $\frac{360°}{6} = 60°$.
-
-**Les deux commandes fausses sont donc la commande de répétition dont le nombre n'est pas 6 et la commande de rotation dont l'angle n'est pas 60°** (leurs numéros se lisent sur le script numéroté du sujet). **Commandes correctes : « répéter 6 fois » et « tourner de 60° ».**
+- **N° 7** — Remplacer « tourner à gauche de 90° » par **« tourner à droite de 60° »**.
+- **N° 12** — Remplacer « ajouter 10 à x » par **« avancer de 100 »** pour tracer le dernier côté.
 
 > [!METHODE]
 > Pour tracer un polygone régulier à $n$ côtés avec une boucle : répéter $n$ fois { avancer de la longueur d'un côté ; tourner de $\frac{360°}{n}$ }.
@@ -543,16 +597,14 @@ Pour tracer un hexagone régulier, le script de David doit comporter :
 
 **Méthodes à retenir** :
 
-- **QCM (exercice 1)** : définition de la puissance ($a^n$ = $n$ facteurs égaux à $a$) ; écriture scientifique $a \times 10^n$ avec $1 \leq a < 10$ ; substitution dans une expression littérale ; pourcentage = $\frac{t}{100} \times$ valeur (attention : réduction ≠ prix soldé) ; somme des angles d'un triangle = 180°.
+- **QCM (exercice 1)** : définition de la puissance ($a^n$ = $n$ facteurs égaux à $a$) ; écriture scientifique d'un nombre strictement positif sous la forme $a \times 10^n$ avec $1 \leq a < 10$ ; substitution dans une expression littérale ; pourcentage = $\frac{t}{100} \times$ valeur (attention : réduction ≠ prix soldé) ; somme des angles d'un triangle = 180°.
 - **Facture (exercice 2)** : prix d'une ligne = quantité × prix unitaire ; nombre de lots = division avec arrondi à l'entier supérieur ; remise = $t$ % du total ; net à payer = total − remise.
-- **Aires (exercice 3)** : pavé droit → faces rectangulaires ; seules les faces en bois sont peintes (4 faces latérales) ; aire latérale $= 2(L + \ell)h$ ; nombre de pots = surface / contenance d'un pot, arrondi à l'entier supérieur.
-- **Géométrie (exercice 4)** : rectangle → côtés opposés égaux ; milieu → moitié ; triangle isocèle → médiane-hauteur ; Pythagore : $BF^2 + CF^2 = BC^2$ (hypoténuse au premier membre) ; cosinus = adjacent/hypoténuse, ici $\cos(\widehat{CDF}) = \frac{DF}{CD}$, et $\cos^{-1}$ pour retrouver l'angle.
+- **Aires (exercice 3)** : pavé droit → faces rectangulaires ; seules les faces en bois sont peintes (4 faces latérales) ; aire latérale $= 2(L + \ell)h$ ; nombre de pots = surface totale à peindre / surface couverte par un pot, arrondi à l'entier supérieur.
+- **Géométrie (exercice 4)** : rectangle → côtés opposés égaux ; milieu → moitié ; triangle isocèle → médiane-hauteur ; Pythagore : $BF^2 + CF^2 = BC^2$ (carré de l'hypoténuse au second membre) ; cosinus = adjacent/hypoténuse, ici $\cos(\widehat{CDF}) = \frac{DF}{CD}$, et $\cos^{-1}$ pour retrouver l'angle.
 - **Proportionnalité et fonction (exercice 5)** : quotient masse/volume constant = 1,4 kg/L ; fonction linéaire $f(x) = 1{,}4x$, image $f(12) = 16{,}8$ ; formule de tableur relative `=1,4*B1` ; moyenne = somme/effectif ; une 6ème valeur fait baisser la moyenne si elle est inférieure à l'ancienne moyenne, et sa valeur se retrouve par différence des sommes.
-- **Statistiques (exercice 6)** : fréquence (%) = $\frac{\text{effectif}}{\text{total}} \times 100$ arrondie à l'entier ; classe modale = plus grand effectif ; histogramme = rectangles de hauteur = effectif.
-- **Scratch et probabilité (exercice 7)** : hexagone régulier = répéter 6 fois { avancer ; tourner de $\frac{360°}{6} = 60°$ } ; probabilité = cas favorables / cas possibles ($\frac{2}{3}$ ici).
+- **Statistiques (exercice 6)** : fréquence (%) = $\frac{\text{effectif}}{\text{total}} \times 100$ arrondie à l'entier ; classe modale = plus grand effectif ; sur la grille du sujet, les rectangles de même largeur ont pour hauteurs les effectifs.
+- **Scratch et probabilité (exercice 7)** : hexagone régulier = répéter 6 fois { avancer ; tourner de $\frac{360°}{6} = 60°$ } ; en cas d'équiprobabilité, probabilité = cas favorables / cas possibles ($\frac{2}{3}$ ici).
 
 **Pré-requis à revoir** : puissances et écriture scientifique, calcul littéral, pourcentages, géométrie du triangle et du rectangle, Pythagore et cosinus, pavé droit et aires, proportionnalité et fonction linéaire, tableur, statistiques de base, lecture de boucle Scratch.
 
-**Questions classiques transposables à d'autres sujets** : Q1a–Q1e (QCM de calcul rapide) ; Q2c (compléter une facture avec remise) ; Q3c (nombre de pots, arrondi supérieur) ; Q4a–Q4e (Pythagore + cosinus dans une configuration rectangle/triangle isocèle) ; Q5a, Q5f–Q5h (proportionnalité, moyenne, valeur ajoutée) ; Q6a–Q6d (effectifs, fréquences, histogramme) ; Q7a, Q7c (polygone régulier en boucle Scratch).
-
-**Limites** : les questions appuyées sur des images non lisibles (schémas des exercices 3 et 4, grille de l'histogramme de l'exercice 6, programmes A/B/C et script de l'exercice 7) ont été traitées par la méthode, avec les réponses déductibles du texte (0,4 m² ; 18,5 cm ; 37° ; CF ≈ 14 cm ; hauteurs 14, 21, 16, 9) ; rien n'a été inventé — la revue détaille ces limites.
+**Questions classiques transposables à d'autres sujets** : Q1a–Q1e (QCM de calcul rapide) ; Q2c (compléter une facture avec remise) ; Q3c (nombre de pots, arrondi supérieur) ; Q4a–Q4e (Pythagore + cosinus dans une configuration rectangle/triangle isocèle) ; Q5a, Q5f–Q5h (proportionnalité, moyenne, valeur ajoutée) ; Q6a–Q6d (effectifs, fréquences, histogramme) ; Q7a, Q7c (lecture et correction de scripts Scratch).

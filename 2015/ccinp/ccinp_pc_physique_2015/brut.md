@@ -4,15 +4,15 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve spécifique de Physique du concours CCINP, filière PC, session 2015 (durée 4 h, calculatrice autorisée). Le sujet comporte **trois problèmes indépendants** et **37 questions** :
+Épreuve spécifique de physique des Concours communs polytechniques (CCP, aujourd'hui CCINP), filière PC, session 2015 (durée 4 h, calculatrice autorisée). Le sujet comporte **trois problèmes indépendants** et **37 questions**.
 
 - **Problème A (Q1–Q16)** : thermohydraulique du combustible nucléaire d'un REP — conduction dans une plaque de combustible (équation de la chaleur, profils de température), solide composite à deux matériaux, puis pertes de charge dans le canal de refroidissement (conservation locale de la masse, bilan d'enthalpie, bilan de quantité de mouvement, nombre de Reynolds et frottement) ;
 - **Problème B (Q17–Q21)** : lunette astronomique — réglage afocal, grossissement, pupille de sortie, champ de pleine lumière, aberration chromatique ;
 - **Problème C (Q22–Q37)** : récupération d'énergie vibratoire ambiante — oscillateur masse-ressort résonant (fonction de transfert, facteur de qualité), transduction électrostatique (théorème de Gauss, condensateur plan, cycle de récupération) puis électromagnétique (loi de Faraday).
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les schémas (figures 1 à 16) sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée, la limite étant signalée dans la revue.
 
 ## Problème A — Thermohydraulique du combustible nucléaire d'un REP
 
@@ -36,29 +36,51 @@ Deux intégrations, avec $T(-e) = T_1$ et $T(e) = T_2$, donnent :
 
 $$T(x) = -\frac{\phi_v}{2\lambda}x^2 + \frac{T_2-T_1}{2e}x + \frac{T_1+T_2}{2} + \frac{\phi_v e^2}{2\lambda}$$
 
-Le maximum est atteint pour $dT/dx = 0$ :
+La parabole est concave puisque $T''=-\phi_v/\lambda<0$. Si son sommet appartient à $[-e,e]$, l'annulation de $T'$ donne
 
 $$x_{max} = \frac{\lambda(T_2-T_1)}{2e\phi_v}$$
 
 $$T_{max} = T(x_{max}) = \frac{T_1+T_2}{2} + \frac{\phi_v e^2}{2\lambda} + \frac{\lambda(T_2-T_1)^2}{8e^2\phi_v}$$
 
-En inversant l'expression de $x_{max}$ :
-
-$$\boxed{\lambda = \frac{2e\phi_v\,x_{max}}{T_2-T_1}}$$
+Ces expressions valent pour $|T_2-T_1|\leq 2\phi_v e^2/\lambda$. Sinon, la température est monotone dans la plaque et le maximum vaut $\max(T_1,T_2)$, en $-e$ si $T_1>T_2$ et en $e$ si $T_2>T_1$.
 
 ### Q3 (A.1.3)
 #### Solution
 $T_1 = T_2 = 540$ K : par symétrie, $x_{max} = 0$. Avec $\phi_v = 500\ \text{W·cm}^{-3} = 5{,}0\times10^{8}\ \text{W·m}^{-3}$ et $e = 2{,}0\times10^{-3}$ m :
 
-$$\Delta T = \frac{\phi_v e^2}{2\lambda} = \frac{5{,}0\times10^{8}\times(2{,}0\times10^{-3})^2}{2\times3{,}65} = \frac{2000}{7{,}30} \approx 274\ \text{K}$$
+$$
+\begin{aligned}
+\Delta T &= \frac{\phi_v e^2}{2\lambda}\\
+&= \frac{5{,}0\times10^{8}\times(2{,}0\times10^{-3})^2}{2\times3{,}65}\ \text{K}\\
+&\approx 274\ \text{K}.
+\end{aligned}
+$$
 
-$$T(x) = 540 + \frac{\phi_v}{2\lambda}(e^2 - x^2)$$
+$$T(x) = 540\ \text{K} + \frac{\phi_v}{2\lambda}(e^2 - x^2)$$
 
 $$\boxed{x_{max} = 0}$$
 
-$$\boxed{T_{max} = 540 + 274 \approx 814\ \text{K}}$$
+$$\boxed{T_{max} = 540\ \text{K} + \Delta T \approx 814\ \text{K}}$$
 
 **Profil** : parabole symétrique, $T(\pm e) = 540$ K, sommet $T_{max} \approx 814$ K en $x = 0$.
+
+```text
+T (K)
+ 814 |                       .....*.....
+ 790 |                  .....           .....
+ 765 |               ...                     ...
+ 740 |             ..                           ..
+ 715 |           ..                               ..
+ 690 |         ..                                   ..
+ 665 |       ..                                       ..
+ 640 |     ..                                           ..
+ 615 |    .                                               .
+ 590 |  ..                                                 ..
+ 565 | .                                                     .
+ 540 |*                                                       *
+     ++-------------+-------------+-------------+-------------+--> x (mm)
+     -2            -1             0             1             2
+```
 
 ### Q4 (A.1.4)
 #### Solution
@@ -66,13 +88,34 @@ $T_1 = 580$ K, $T_2 = 540$ K :
 
 $$x_{max} = \frac{3{,}65\times(540-580)}{2\times2{,}0\times10^{-3}\times5{,}0\times10^{8}} = -7{,}3\times10^{-5}\ \text{m}$$
 
-$$T_{max} = \frac{580+540}{2} + 274 + \frac{3{,}65\times(540-580)^2}{8\times(2{,}0\times10^{-3})^2\times5{,}0\times10^{8}}$$
+$$T_{max} \approx \left(\frac{580+540}{2} + 274 + \frac{3{,}65\times(540-580)^2}{8\times(2{,}0\times10^{-3})^2\times5{,}0\times10^{8}}\right)\ \text{K}$$
 
 $$\boxed{x_{max} \approx -73\ \mu\text{m}}$$
 
 $$\boxed{T_{max} \approx 834\ \text{K}}$$
 
-**Profil** : parabole inclinée, $T(-e) = 580$ K, $T(+e) = 540$ K, maximum $\approx 834$ K situé à 73 µm du côté du fluide le plus chaud ($x < 0$).
+**Profil** de température dans la plaque, avec $T(-e)=580$ K et $T(e)=540$ K. Le sommet est décalé de 73 µm vers la paroi la plus chaude ($x<0$).
+
+```text
+T (K)
+ 834 |                      .....*.....
+ 810 |                 .....           .....
+ 785 |              ...                     ...
+ 760 |            ..                           ..
+ 735 |          ..                               ..
+ 710 |        ..                                   ..
+ 685 |      ..                                       ..
+ 660 |    ..                                           ..
+ 635 |   .                                               .
+ 610 | ..                                                 ..
+ 580 |*                                                     .
+ 560 |                                                       .
+ 540 |                                                        *
+     ++-------------+-------------+-------------+-------------+--> x (mm)
+     -2            -1             0             1             2
+```
+
+À fluide et géométrie identiques, un débit plus élevé limite l'échauffement de l'eau pour une même puissance reçue et favorise l'échange thermique avec la paroi. Le côté 2 reste le plus froid alors qu'il évacue le plus de chaleur, car le gradient de température y est plus fort en valeur absolue. On en déduit **$v_2>v_1$**.
 
 ### Q5 (A.2.1)
 #### Solution
@@ -80,11 +123,12 @@ En régime permanent et sans source dans les deux solides, la conservation de l'
 
 $$\frac{(dT/dx)_B}{(dT/dx)_A} = \frac{\lambda_A}{\lambda_B}$$
 
-- profil rectiligne (pente unique) : possible **seulement si** $\lambda_A = \lambda_B$ ;
-- profils brisés continus en $e_1$ : **possibles**, la pente étant la plus forte dans le solide le moins conducteur (plus raide dans A si $\lambda_A < \lambda_B$, dans B si $\lambda_B < \lambda_A$) ;
-- profil présentant un **saut de température** en $e_1$ : **impossible** (il faudrait une résistance de contact ou une source surfacique).
+- **Profil 1 possible** si $\lambda_A<\lambda_B$, puisque la pente positive est plus forte dans A.
+- **Profil 2 impossible** car les pentes de signes opposés imposeraient des flux de sens contraires à l'interface, sans source pour les alimenter.
+- **Profil 3 impossible** car la portion courbe dans B contredit $T''=0$.
+- **Profil 4 impossible** car le saut de température contredit le contact parfait.
 
-Sens du vecteur densité de flux : du côté chaud vers le côté froid ($+x$ si $T_0 > T_2$, $-x$ sinon), avec :
+Pour le profil 1, $T_2>T_0$. Le vecteur densité de flux $\vec q=q\,\vec e_x$ est dirigé vers les $x$ décroissants. En additionnant les écarts de température dans les deux solides, on obtient
 
 $$q = \frac{T_0-T_2}{\dfrac{e_1}{\lambda_A}+\dfrac{e_2}{\lambda_B}}$$
 
@@ -92,19 +136,31 @@ Température à l'interface (continuité du flux) :
 
 $$\boxed{T(e_1) = T_0 - q\,\frac{e_1}{\lambda_A} = \frac{T_0\,\dfrac{e_2}{\lambda_B} + T_2\,\dfrac{e_1}{\lambda_A}}{\dfrac{e_1}{\lambda_A}+\dfrac{e_2}{\lambda_B}}}$$
 
-(La figure 3 étant une image, les quatre profils y sont classés par ce critère de pente ; limite signalée dans la revue.)
-
 ### Q6 (A.2.2)
 #### Solution
-À cote $z$ fixée, le profil radial est : **parabolique dans l'UO2** (source $\phi_v$, maximum sur le plan médian), **linéaire dans la gaine** (pas de source), continu à l'interface combustible-gaine, la température de paroi étant celle du fluide à la cote $z$. Comme l'eau s'échauffe en montant dans le canal, tout le profil est **translaté vers le haut quand $z$ augmente**, l'amplitude $(T_{max} - T_{paroi})$ restant constante (source uniforme).
+À cote $z$ fixée, les conditions de refroidissement identiques de part et d'autre imposent un profil $T(x)$ **symétrique**. Dans le combustible, $T''=-\phi_v/\lambda$ donne une parabole de maximum en $x=0$. Dans chaque gaine, $T''=0$ donne un segment de droite. La température et le flux sont continus à chaque interface, donc $\lambda T'$ se conserve au passage d'un matériau à l'autre.
 
-Schéma (texte) : courbes $T(r)$ en $z=0$ et $z=H$ identiques à une translation verticale près ; parabole dans le combustible, segments de droite dans les deux gaines.
+```text
+T
+^       gaine |        combustible        | gaine
+|             |          ...*...          |
+|             |      ...         ...      |
+|             |    ..               ..    |
+|             |  ..                   ..  |
+|             | .                       . |
+|         ..../                           \....
+|     ....    |                           |    ....
++-------------+-------------+-------------+---------> x
+             -e             0             e
+```
+
+Le tracé illustre le cas d'une gaine plus conductrice que le combustible. La température de la paroi externe n'est pas nécessairement égale à la température moyenne de l'eau.
 
 ### Q7 (A.3.1)
 #### Solution
 Conservation locale de la masse :
 
-$$\frac{\partial\rho}{\partial t} + \overrightarrow{\mathrm{div}}(\rho\vec{v}) = 0$$
+$$\frac{\partial\rho}{\partial t} + \mathrm{div}(\rho\vec{v}) = 0$$
 
 En écoulement unidirectionnel selon $z$ :
 
@@ -118,17 +174,41 @@ $$\boxed{D_m = \rho(z)\,S\,v(z) \ \text{indépendant de } z}$$
 
 ### Q8 (A.3.2)
 #### Solution
-Premier principe pour un système ouvert en régime permanent, appliqué au volume fixe $dV = S\,dz$ (pas de pièce mobile ; variations d'énergie cinétique et de potentiel négligées) :
+En régime permanent, $\partial u/\partial t=0$. Dans le bilan fourni, les variations d'énergie cinétique et potentielle sont négligées. Pour le volume fixe $dV=S\,dz$, il reste
 
 $$D_m\bigl[h(z+dz) - h(z)\bigr] = \phi_L\,dz$$
 
 $$\boxed{D_m\,\frac{dh}{dz} = \phi_L}$$
 
+Puisque $\phi_L$ et $D_m$ sont constants, l'intégration depuis l'entrée donne
+
+$$h(z)=h_e+\frac{\phi_L z}{D_m}.$$
+
+Avec $D_m=0{,}10\ \text{kg·s}^{-1}$ et $\phi_L=150\ \text{kW·m}^{-1}$, on obtient
+
+$$
+\begin{aligned}
+h_s&=h_e+\frac{\phi_L H}{D_m}\\
+&=\left(872+\frac{150\times1{,}0}{0{,}10}\right)\text{kJ·kg}^{-1}\\
+&=\boxed{2372\ \text{kJ·kg}^{-1}}.
+\end{aligned}
+$$
+
+À 6,89 MPa, $h'=1260\ \text{kJ·kg}^{-1}$ et $h''=2770\ \text{kJ·kg}^{-1}$. Comme $h'<h_s<h''$, l'eau sort **sous forme de mélange liquide-vapeur**. L'ébullition débute lorsque $h(z_{eb})=h'$, soit
+
+$$\boxed{z_{eb}=\frac{D_m(h'-h_e)}{\phi_L}\approx 0{,}259\ \text{m}}.$$
+
 ### Q9 (A.3.3)
 #### Solution
 Bilan enthalpique sur toute la conduite ($H = 1{,}0$ m, $\phi_L = 150$ kW·m$^{-1}$, $D_m = 1$ kg·s$^{-1}$) :
 
-$$h_s = h_e + \frac{\phi_L H}{D_m} = 872 + \frac{150\times1{,}0}{1{,}0} = 1022\ \text{kJ·kg}^{-1}$$
+$$
+\begin{aligned}
+h_s &= h_e + \frac{\phi_L H}{D_m}\\
+&= (872 + 150)\ \text{kJ·kg}^{-1}\\
+&= 1022\ \text{kJ·kg}^{-1}.
+\end{aligned}
+$$
 
 À 6,89 MPa, l'enthalpie du liquide saturé vaut $h' = 1260$ kJ·kg$^{-1}$ ($T_{sat} = 558$ K). Comme $h_s < h'$ :
 
@@ -136,33 +216,40 @@ $$\boxed{h_s \approx 1{,}02\ \text{MJ·kg}^{-1} < h' = 1{,}26\ \text{MJ·kg}^{-1
 
 $$\boxed{T_s < T_{sat} = 558\ \text{K}}$$
 
-**L'écoulement reste monophasé liquide.** On retient $\rho_s = 806$ kg·m$^{-3}$ en sortie.
+Comme $h(z)$ croît jusqu'à $h_s$, **l'écoulement reste monophasé liquide** dans toute la conduite. On retient $\rho_s = 806$ kg·m$^{-3}$ en sortie.
 
 ### Q10 (A.3.4)
 #### Solution
-Bilan de quantité de mouvement sur le volume fixe $dV$, projeté sur $z$, en régime permanent (la masse volumique est constante au cours du temps) :
+C'est la **loi de la quantité de mouvement** (principe fondamental de la dynamique, ou deuxième loi de Newton). Pour un système matériel de masse constante, elle s'écrit $m\vec a_G=\sum\vec F_{\mathrm{ext}}$, où $G$ désigne ici le centre de masse.
 
-$$\frac{dP}{dz} = -\frac{d(\rho v^2)}{dz} - \rho g - \frac{f\,G^2}{2D_H\,\rho}$$
+Dans le bilan sur la tranche fixe, le membre de gauche mesure la variation temporelle de la quantité de mouvement contenue dans la tranche. À droite figurent successivement le flux entrant puis le flux sortant de quantité de mouvement, compté négativement, les forces de pression sur les deux faces et le poids. Le fluide est supposé non visqueux.
 
-- 1er terme : perte de charge par **accélération** (variation convective de la quantité de mouvement) ;
-- 2e terme : perte par **gravité** (poids de la tranche de fluide) ;
-- 3e terme : perte par **frottement** visqueux.
+En régime permanent, le membre de gauche s'annule. En divisant par $S\,dz$, on obtient
 
-En intégrant de $0$ à $H$ :
+$$
+0=-\frac{(\rho v^2)(z+dz)-(\rho v^2)(z)}{dz}
+-\frac{P(z+dz)-P(z)}{dz}-\rho(z)g.
+$$
 
-$$\Delta P_{acc} = \int_0^H \frac{d(\rho v^2)}{dz}\,dz = \rho_s v_s^2 - \rho_e v_e^2$$
+À la limite, il vient
 
-$$\Delta P_{grav} = \int_0^H \rho g\,dz = \bar{\rho}\,g\,H$$
+$$\boxed{\frac{dP}{dz}=-\frac{d(\rho v^2)}{dz}-\rho g}.$$
+
+Comme $\rho v$ est constant, $d(\rho v^2)/dz=\rho v\,dv/dz$. On retrouve ainsi l'équation d'Euler projetée sur $z$. Si la masse volumique est constante, $v$ l'est aussi dans cette conduite et $P+\rho gz$ est constant, cas particulier de la relation de Bernoulli.
 
 ### Q11 (A.3.5.a)
 #### Solution
-En intégrant le bilan de Q10 entre l'entrée ($z_e = 0$, pression $P_e$) et la sortie ($z_s = H$, pression $P_s$) :
+En intégrant le bilan de Q10 de $0$ à $H$ et en ajoutant le frottement, on obtient, avec les **variations signées** définies par l'énoncé,
 
-$$\boxed{\Delta P = P_s - P_e = -(\Delta P_{acc} + \Delta P_{grav} + \Delta P_{frott})}$$
+$$\boxed{\Delta P = P_s-P_e = \Delta P_{acc}+\Delta P_{grav}+\Delta P_{frott}}.$$
 
-avec
-
-$$\Delta P_{frott} = \int_0^H \frac{f\,G^2}{2D_H\,\rho(z)}\,dz$$
+$$
+\begin{aligned}
+\Delta P_{acc}&=-(\rho_s v_s^2-\rho_e v_e^2),\\
+\Delta P_{grav}&=-\int_0^H \rho(z)g\,dz,\\
+\Delta P_{frott}&=-\int_0^H \frac{f\,G^2}{2D_H\,\rho(z)}\,dz.
+\end{aligned}
+$$
 
 ### Q12 (A.3.5.b)
 #### Solution
@@ -170,25 +257,37 @@ $S = l\cdot d = 7{,}5\times10^{-2}\times5{,}0\times10^{-3} = 3{,}75\times10^{-4}
 
 $$G = \frac{D_m}{S} = \frac{1}{3{,}75\times10^{-4}} \approx 2{,}67\times10^{3}\ \text{kg·m}^{-2}\text{·s}^{-1}$$
 
-$$\Delta P_{acc} = G^2\left(\frac{1}{\rho_s}-\frac{1}{\rho_e}\right) = (2{,}67\times10^{3})^2\left(\frac{1}{806}-\frac{1}{858}\right)$$
+Comme $\rho v^2=G^2/\rho$, on obtient
 
-$$\boxed{\Delta P_{acc} \approx 5{,}3\times10^{2}\ \text{Pa} \approx 0{,}53\ \text{kPa}}$$
+$$\Delta P_{acc}=G^2\left(\frac{1}{\rho_e}-\frac{1}{\rho_s}\right).$$
+
+$$\boxed{\Delta P_{acc}\approx -5{,}35\times10^2\ \text{Pa}\approx -0{,}53\ \text{kPa}}$$
 
 ### Q13 (A.3.5.c)
 #### Solution
-$$\bar{\rho} = \frac{\rho_e+\rho_s}{2} = \frac{858+806}{2} = 832\ \text{kg·m}^{-3}$$
+$$\bar{\rho} = \frac{\rho_e+\rho_s}{2} = 832\ \text{kg·m}^{-3}$$
 
-$$\Delta P_{grav} = \bar{\rho}\,g\,H = 832\times9{,}81\times1{,}0$$
+$$\Delta P_{grav}\simeq -\bar{\rho}\,g\,H = -832\times9{,}81\times1{,}0\ \text{Pa}$$
 
-$$\boxed{\Delta P_{grav} \approx 8{,}16\times10^{3}\ \text{Pa} \approx 8{,}2\ \text{kPa}}$$
+$$\boxed{\Delta P_{grav} \approx -8{,}16\times10^{3}\ \text{Pa} \approx -8{,}2\ \text{kPa}}$$
 
 ### Q14 (A.3.5.d)
 #### Solution
+Le nombre de Reynolds compare les effets d'inertie aux effets visqueux. À l'échelle $D_H$, le rapport de leurs ordres de grandeur par unité de volume vaut $(\rho v^2/D_H)/(\mu v/D_H^2)=\rho v D_H/\mu$.
+
 Périmètre mouillé $P_M = 2l$, donc le diamètre hydraulique vaut :
 
-$$D_H = \frac{4S}{P_M} = \frac{4ld}{2l} = 2d = 1{,}0\times10^{-2}\ \text{m}$$
+$$D_H = \frac{4S}{P_M} = 2d$$
 
-$$Re = \frac{\rho v D_H}{\mu} = \frac{G\,D_H}{\mu} = \frac{2{,}67\times10^{3}\times1{,}0\times10^{-2}}{1{,}35\times10^{-4}} \approx 1{,}98\times10^{5}$$
+On a donc $D_H=1{,}0\times10^{-2}\ \text{m}$. À l'entrée,
+
+$$
+\begin{aligned}
+Re_e &= \frac{G\,D_H}{\mu_e}\\
+&\approx \frac{2{,}67\times10^{3}\times1{,}0\times10^{-2}}{1{,}35\times10^{-4}}\\
+&\approx 1{,}98\times10^{5}.
+\end{aligned}
+$$
 
 $Re > 2500$ : régime turbulent, relation de Blasius :
 
@@ -198,187 +297,306 @@ $$\boxed{Re \approx 2{,}0\times10^{5}}$$
 
 $$\boxed{f \approx 1{,}5\times10^{-2}}$$
 
+Avec $f=0{,}015$ constant et la masse volumique moyenne de Q13, l'intégrale de frottement donne
+
+$$\Delta P_{frott}\simeq -\frac{fG^2 H}{2D_H\bar\rho}.$$
+
+$$\boxed{\Delta P_{frott}\approx -6{,}41\times10^3\ \text{Pa}}$$
+
 ### Q15 (A.3.5.e)
 #### Solution
-Vitesse moyenne $\bar{v} = G/\bar{\rho} \approx 3{,}2$ m·s$^{-1}$, puis :
+En gardant la convention de Q11, la variation de pression totale vaut
 
-$$\Delta P_{frott} = f\,\frac{H}{D_H}\,\frac{\bar{\rho}\bar{v}^2}{2} = \frac{f\,G^2 H}{2D_H\bar{\rho}} \approx \frac{1{,}5\times10^{-2}\times(2{,}67\times10^{3})^2\times1{,}0}{2\times1{,}0\times10^{-2}\times832} \approx 6{,}4\times10^{3}\ \text{Pa}$$
+$$\boxed{\Delta P_t=P_s-P_e\approx -15{,}1\ \text{kPa}}.$$
 
-Bilan : $\Delta P_{acc} \approx 0{,}53$ kPa, $\Delta P_{grav} \approx 8{,}2$ kPa, $\Delta P_{frott} \approx 6{,}4$ kPa, donc :
+La pompe doit compenser cette chute de pression au débit imposé. Le rapport $|\Delta P_t|/P_s\approx 0{,}22\,\%$ justifie l'approximation de pression constante pour le bilan thermique à ce débit.
 
-$$\boxed{\Delta P_t = P_e - P_s \approx 15{,}1\ \text{kPa}}$$
+Posons $W_{pompe}=K|\Delta P_t|^a D_m^b\rho_e^c$ avec $K$ sans dimension. L'équation aux dimensions donne
 
-Puissance hydraulique associée : $(D_m/\bar{\rho})\Delta P_t \approx 15100/832 \approx 18{,}2$ W, cohérente avec $W_{pompe} = 18$ W : **la pompe compense exactement les pertes de charge du canal**. Surtout, $\Delta P_t \approx 15$ kPa $\ll 6{,}89$ MPa (environ 0,2 %) : l'hypothèse de pression constante faite en A.3.1–A.3.3 est justifiée.
+$$M L^2 T^{-3}=(M L^{-1}T^{-2})^a(M T^{-1})^b(M L^{-3})^c.$$
+
+On identifie $a+b+c=1$, $-a-3c=2$ et $2a+b=3$. On en déduit $a=b=1$ et $c=-1$.
+
+Pour la puissance hydraulique idéale, $K=1$ car la pompe fournit le travail $|\Delta P_t|\,dV$ pour un volume $dV$.
+
+$$\boxed{W_{pompe}=|\Delta P_t|\frac{D_m}{\rho_e}\approx 17{,}6\ \text{W}\simeq 18\ \text{W}}$$
+
+Cette faible valeur concerne **un seul canal**. La puissance à fournir à une pompe réelle doit aussi tenir compte du reste du circuit et du rendement.
 
 ### Q16 (A.3.5.f)
 #### Solution
-Les canaux d'un assemblage sont montés **en parallèle** : ils sont soumis à la même différence de pression, donc
+Les $N=2\,000$ canaux du cœur sont en parallèle. Ils ont les mêmes pressions d'entrée et de sortie, et leurs débits s'ajoutent.
 
-$$\boxed{\Delta P_{coeur} = \Delta P_t \ \text{(à pertes singulières d'entrée/sortie près)}}$$
+$$\boxed{\Delta P_{coeur}=\Delta P_t}$$
 
-Le débit massique total du cœur est la somme des débits des $N$ canaux, $D_m^{coeur} = N\,D_m$, et la pompe fournit la puissance hydraulique :
+$$\boxed{D_{m,coeur}=N D_m=2\,000\ \text{kg·s}^{-1}}$$
 
-$$W_{pompe} = \frac{D_m^{coeur}}{\bar{\rho}}\,\Delta P_{coeur}$$
+La puissance hydraulique nécessaire pour le cœur est donc
+
+$$\boxed{W_{pompe,coeur}=\frac{N D_m}{\rho_e}|\Delta P_t|\approx 35{,}2\ \text{kW}}.$$
+
+Avec la valeur arrondie de 18 W par canal donnée dans l'énoncé, on trouve **36 kW**.
 
 ## Problème B — Lunette astronomique
 
 ### Q17 (B.1.1)
 #### Solution
-Sans accommodation, l'œil au repos voit net un objet à l'infini : l'image intermédiaire doit donc être rejetée à l'infini, c'est-à-dire placée dans le plan focal objet de l'oculaire. La condition est :
+Un œil sans défaut n'accommode pas si l'image **finale** est à l'infini. L'image intermédiaire de l'astre, formée dans le plan focal image de l'objectif, doit donc se trouver dans le plan focal objet de l'oculaire.
 
 $$\boxed{F_1' = F_2}$$
 
-Le système est alors **afocal** (réglage normal) : c'est la **lunette astronomique**.
+Les lentilles sont donc séparées de $O_1O_2=f_1'+f_2'$. La lunette est **afocale**. Un faisceau parallèle ressort parallèle, le système complet n'a donc pas de foyers à distance finie.
 
 ### Q18 (B.1.2)
 #### Solution
-**Conditions de Gauss** : milieux transparents, homogènes et isotropes ; système centré ; lentilles minces ; rayons paraxiaux (petits angles autour de l'axe optique).
+**Conditions de Gauss** — Les rayons sont paraxiaux, proches de l'axe optique et peu inclinés sur lui. On assimile les tangentes des petits angles aux angles en radians.
 
-**Schéma (décrit en texte, figure 7 étant une image)** : les rayons issus de B (objet ponctuel à l'infini, direction $\theta$) remplissent l'objectif O1 et convergent au point B1 du plan focal image de O1, avec $F_1'B_1 = -f_1'\tan\theta$ ; comme $F_1' = F_2$, B1 appartient aussi au plan focal objet de O2, et les rayons émergent de O2 **parallèles entre eux**, sous l'angle $\theta'$ tel que :
+Le rayon passant par $O_1$ n'est pas dévié par l'objectif. Il coupe le plan focal commun en $B_1$ puis atteint l'oculaire en $I$. Il en ressort parallèlement à $B_1O_2$, direction donnée par le rayon auxiliaire passant sans déviation par $O_2$ (pointillés).
 
-$$\tan\theta' = -\frac{f_1'}{f_2'}\tan\theta$$
+```text
+         objectif                oculaire
+\           |                       |
+   \        |                       |
+      ↘     |                       |         ↗
+    θ    \  |             F'1 = F2  |        /  θ'
+------------O1----------------+-----O2------/--------> axe
+            |  \              :    .|      /
+            |     \           :   . |     /
+            |        \        :  .  |    /
+            |           \     : .   |   /
+            |              \  :.    |  /
+            |                 B1    | /
+            |                    \  |/
+            |                       I
+            |                       |
+            |                       |
+```
 
-L'image d'un objet à l'infini est à l'infini : le système est **afocal**. Le grossissement vaut $G = f_1'/f_2' = 1000/20 = 50$.
+En orientant les angles depuis l'axe vers les rayons, l'ordonnée de $B_1$ vérifie
 
-Lorsque $\theta$ (donc $\theta'$) devient trop important, l'approximation paraxiale cesse d'être valable : les rayons traversent les lentilles loin de leurs centres, les rayons émergents ne sont plus rigoureusement parallèles (aberrations géométriques) et l'image se dégrade.
+$$y_{B_1}=f_1'\tan\theta=-f_2'\tan\theta'.$$
+
+On en déduit dans les conditions de Gauss
+
+$$\boxed{G=\frac{\theta'}{\theta}\simeq -\frac{f_1'}{f_2'}=-50}.$$
+
+Le signe traduit le renversement de l'image. Si l'on prend les angles de la figure 7 en valeur absolue, le grossissement vaut **50**.
 
 ### Q19 (B.2)
 #### Solution
-Le faisceau issu d'un point objet à l'infini **sur l'axe** a pour diamètre $D_1 = 10$ cm à l'objectif ; après O1 il converge vers le foyer commun $F = F_1' = F_2$, puis diverge vers O2. Par les triangles semblables en F, le faisceau émergent, parallèle, a pour diamètre :
+Les deux rayons limites parallèles à l'axe entrent par les bords de l'objectif, se croisent au foyer commun $F=F_1'=F_2$ puis ressortent parallèles à l'axe.
 
-$$D = D_1\,\frac{f_2'}{f_1'} = \frac{D_1}{G}$$
+```text
+         objectif                oculaire
+            |                       |
+------>-----|                       |
+            |  \                    |
+            |     \                 |
+   D1       |        \              |
+            |           \           |------>---------
+            |              \     /  |         D
+------------O1----------------F-----O2---------------> axe
+            |              /     \  |
+            |           /           |------>---------
+            |        /              |
+            |     /                 |
+            |  /                    |
+------>-----|                       |
+            |                       |
+```
+
+Les triangles de sommet $F$ ont pour hauteurs $D_1/2$ et $D/2$ et pour bases $f_1'$ et $f_2'$. D'où
+
+$$D = D_1\,\frac{f_2'}{f_1'} = \frac{D_1}{|G|}$$
 
 $$D = 10\ \text{cm}\times\frac{20\ \text{mm}}{1000\ \text{mm}} = 2{,}0\ \text{mm}$$
 
 $$\boxed{D = 2{,}0\ \text{mm}}$$
 
-C'est le diamètre de la pupille de sortie de la lunette ; il doit être adapté à celui de l'œil de l'observateur.
+Comme $D<D_2=6\ \text{mm}$, l'oculaire laisse passer tout ce faisceau centré. **La monture de l'objectif est donc le diaphragme d'ouverture.**
+
+Le diamètre de la pupille de sortie vaut ainsi 2,0 mm. On le compare à celui de la pupille de l'œil pour savoir si toute la lumière émergente peut y entrer.
 
 ### Q20 (B.3)
 #### Solution
-Quand $\theta$ augmente, l'image intermédiaire B1 s'éloigne de l'axe dans le plan focal de O1 ($F_1'B_1 = -f_1'\tan\theta$) : le cône de rayons qui doit traverser l'oculaire est de plus en plus désaxé. Au-delà d'un angle de champ limité par le diamètre de l'oculaire,
+Quand $|\theta|$ augmente, l'image intermédiaire s'éloigne de l'axe. Le rayon passant par $O_1$ arrive au centre du faisceau sur l'oculaire, à la distance $b=(f_1'+f_2')|\tan\theta|$ de l'axe. Le rayon du faisceau reste $D/2$.
 
-$$\tan\theta_{max} \approx \frac{D_2/2}{f_2'} = \frac{3\ \text{mm}}{20\ \text{mm}} \approx 0{,}15 \quad (\theta_{max} \approx 8{,}6°)$$
+- Tant que $b+D/2\leq D_2/2$, tous les rayons passent.
+- Ensuite, la monture de l'oculaire intercepte une partie du faisceau. L'image s'assombrit par **vignettage**.
+- Dès que $b\geq (D_2+D)/2$, la surface du faisceau transmise est nulle et le point disparaît.
 
-les rayons sont **vignettés** (ils frappent la monture de O2 au lieu de la traverser) : l'image s'assombrit puis disparaît ; hors de l'axe, les aberrations dégradent en outre la netteté de l'image.
+La monture de l'oculaire limite donc les directions observables. C'est le **diaphragme de champ** de la lunette.
 
 ### Q21 (B.4)
 #### Solution
-L'aberration chromatique vient de la **dispersion** du verre : l'indice $n$ dépend de la longueur d'onde (loi de Cauchy, $n$ décroît quand $\lambda$ augmente), donc la distance focale image du maker :
-
-$$\frac{1}{f'(\lambda)} = (n(\lambda)-1)\left(\frac{1}{R_1}-\frac{1}{R_2}\right)$$
-
-dépend de la couleur : le bleu focalise plus près de la lentille que le rouge, et l'image d'un point blanc est une tache irisée. En physique, c'est une **aberration géométrique** (aberration de chromaticité), que l'on corrige par un **doublet achromatique** (verres crown et flint d'indices et dispersions choisis).
+Le verre est un **milieu dispersif**. Son indice $n$ dépend de la longueur d'onde dans le vide. D'après la loi de Snell-Descartes, deux rayons de couleurs différentes arrivant sous la même incidence oblique sont donc réfractés différemment. La distance focale dépend de la couleur. En dispersion normale, le bleu est plus dévié que le rouge et focalise plus près de la lentille convergente. Les images d'un point blanc ne se superposent pas, d'où l'aberration chromatique.
 
 ## Problème C — Récupération d'énergie vibratoire
 
 ### Q22 (C.1.1)
 #### Solution
-Limites d'un récupérateur d'énergie vibratoire ambiante : puissance disponible très faible (µW à mW) ; vibrations ambiantes souvent faibles, irrégulières et de spectre large (difficulté d'accorder la résonance) ; masse et encombrement ajoutés à la structure hôte ; fatigue mécanique ; rendement limité de la transduction et du stockage.
+Limites d'un récupérateur d'énergie vibratoire ambiante : puissance disponible souvent très faible pour un petit dispositif (µW à mW) ; vibrations ambiantes souvent faibles, irrégulières et de spectre large (difficulté d'accorder la résonance) ; masse et encombrement ajoutés à la structure hôte ; fatigue mécanique ; rendement limité de la transduction et du stockage. Plus le facteur de qualité est élevé, plus la bande de fréquences efficacement exploitée est étroite.
 
 ### Q23 (C.1.2)
 #### Solution
-Avantage : l'amplitude du déplacement croît avec l'accélération, $Z_{vib} = a_{max}/\omega^2$, et l'énergie cinétique $\frac{1}{2}mv^2 = \frac{1}{2}m\,a_{max}^2/\omega^2$ croît comme $a^2$ : plus l'accélération est forte, plus l'énergie récupérable est grande. Risque : le déplacement croît lui aussi ($Z \propto a$) — chocs contre les butées, comportement non linéaire, fatigue voire rupture de la structure.
+À fréquence fixée, $Z_{vib} = a_{max}/\omega^2$. Dans le régime linéaire, le déplacement relatif $Z=|H|Z_{vib}$ croît aussi proportionnellement à $a_{max}$. L'énergie cinétique relative maximale $\frac{1}{2}m\omega^2 Z^2$ croît donc comme le carré de l'accélération, ce qui augmente l'énergie récupérable. La course plus grande risque toutefois de provoquer des chocs contre les butées, des non-linéarités, de la fatigue voire une rupture.
 
 ### Q24 (C.1.3)
 #### Solution
-Le modèle (figure 11) est un **oscillateur masse-ressort amorti** : boîtier vibrant $z_{vib}(t) = Z_{vib}\sin(\omega t)$, masse $m$, raideur $k$, frottement visqueux $\vec{F} = -\lambda\vec{v}$. En notations complexes ($Z_{vib}(j\omega)$, $Z(j\omega)$), la fonction de transfert donnée est :
+**Une recharge complète en quelques heures n'est pas réaliste avec un petit récupérateur de vibrations ambiantes.** Par exemple, pour une batterie de 10 Wh et une puissance électrique moyenne récupérée de 1 mW, la durée minimale, hors pertes et téléphone éteint, serait
 
-$$H(j\omega) = \frac{Z(j\omega)}{Z_{vib}(j\omega)} = \frac{\omega_0^2}{\omega_0^2 - \omega^2 + j\,\dfrac{\omega\,\omega_0}{Q}}$$
+$$
+\begin{aligned}
+t&=\frac{E}{P}\\
+&=\frac{10\ \text{Wh}}{10^{-3}\ \text{W}}\\
+&=10^4\ \text{h}.
+\end{aligned}
+$$
 
-La résonance ($\omega = \omega_0$) amplifie la réponse d'un facteur $Q$ : c'est elle qui permet d'estimer une énergie récupérable significative malgré les 3 µm de déplacement du boîtier.
+Une faible contribution à la charge reste possible, mais elle ne suffit généralement pas à compenser la consommation du téléphone.
 
 ### Q25 (C.1.4)
 #### Solution
 $a_{max} = \omega^2 Z_{vib}$, donc :
 
-$$Z_{vib} = \frac{a_{max}}{\omega^2} = \frac{5}{(2\pi\times200)^2} = \frac{5}{1{,}58\times10^{6}} \approx 3{,}2\times10^{-6}\ \text{m}$$
+$$
+\begin{aligned}
+Z_{vib} &= \frac{a_{max}}{\omega^2}\\
+&= \frac{5}{(2\pi\times200)^2}\ \text{m}\\
+&\approx 3{,}2\times10^{-6}\ \text{m}.
+\end{aligned}
+$$
 
 $$\boxed{Z_{vib} \approx 3\ \mu\text{m}}$$
 
 Énergie cinétique maximale d'une masse $m = 1$ g, avec $v_{max} = \omega Z_{vib} = a_{max}/\omega$ :
 
-$$E = \frac{1}{2}m v_{max}^2 = \frac{1}{2}m\,\frac{a_{max}^2}{\omega^2} = \frac{1}{2}\times10^{-3}\times\frac{25}{1{,}58\times10^{6}} \approx 7{,}9\times10^{-9}\ \text{J}$$
+$$
+\begin{aligned}
+E &= \frac12 m v_{max}^2\\
+&=\frac{m a_{max}^2}{2\omega^2}\\
+&\approx\frac{10^{-3}\times25}{2\times1{,}58\times10^{6}}\ \text{J}\\
+&\approx 7{,}9\times10^{-9}\ \text{J}.
+\end{aligned}
+$$
 
 $$\boxed{E \approx 8\times10^{-9}\ \text{J} \ \text{(ordre de grandeur } 10^{-8}\ \text{J, soit quelques nJ)}}$$
 
+Cette estimation concerne la masse qui suit le **boîtier**. Pour la masse **résonante** du sujet, à $\omega=\omega_0$ avec $Q=100$, le déplacement relatif est $Z=Q Z_{vib}$. L'énergie mécanique maximale stockée dans l'oscillation relative est alors
+
+$$E_{\mathrm{osc}}=\frac12 m\omega^2 Z^2=Q^2 E\approx 8\times10^{-5}\ \text{J}.$$
+
+Cette énergie stockée se distingue de l'énergie fournie **par période**. À l'accord, $H(j\omega_0)=-jQ$ (Q28), donc la vitesse relative est en phase avec la force d'inertie d'amplitude $m a_{max}$. Si tout l'amortissement est utile, le travail récupérable sur une période vaut alors
+
+$$W_T=\frac{T}{2}m a_{max}\omega Z=\pi m a_{max} Z\approx 5\times10^{-6}\ \text{J}.$$
+
 ### Q26 (C.2.1)
 #### Solution
-Sans vibration, équilibre de la masse suspendue au ressort (longueur $l$ à l'équilibre) :
+Sans vibration, la force du ressort compense le poids de la masse suspendue.
 
-$$k(l - l_0) = mg$$
+$$k(l_{eq}-l_0)=mg$$
 
-$$\boxed{l_0 = l - \frac{mg}{k}}$$
+$$\boxed{l_{eq}=l_0+\frac{mg}{k}}$$
 
 ### Q27 (C.2.2)
 #### Solution
-PFD sur la masse $m$ : ressort accroché au boîtier vibrant, frottement visqueux $\vec{F} = -\lambda\vec{v}$ (les termes de pesanteur se compensent avec la longueur à vide) :
+L'axe $z$ est orienté vers le haut. Quand la masse monte de $z$ par rapport à sa position d'équilibre dans le boîtier, le ressort se raccourcit et sa longueur devient $l_{eq}-z$. La résultante du poids et de la force du ressort a pour projection
 
-$$m\ddot{z} = -k(z - z_{vib}) - \lambda\dot{z}$$
+$$k(l_{eq}-z-l_0)-mg=-kz$$
 
-$$\boxed{m\ddot{z} + \lambda\dot{z} + k\,z = k\,z_{vib}(t)}$$
+d'après la Q26. Dans le référentiel du boîtier, en translation d'accélération $\ddot z_{vib}\,\vec e_z$, il faut ajouter au frottement $-\lambda\dot z$ la force d'inertie d'entraînement $-m\ddot z_{vib}\,\vec e_z$. On obtient
+
+$$\boxed{m\ddot z+\lambda\dot z+kz=-m\ddot z_{vib}}.$$
+
+Pour l'excitation sinusoïdale du sujet, le second membre vaut $m\omega^2 Z_{vib}\sin(\omega t)$.
 
 ### Q28 (C.2.3)
 #### Solution
-En régime sinusoïdal forcé, $z_{vib} = Z_{vib}\,e^{j\omega t}$ et $z = Z\,e^{j\omega t}$ :
+En régime sinusoïdal forcé, on remplace $d/dt$ par $j\omega$ dans l'équation de Q27. Les amplitudes complexes vérifient
 
-$$(-m\omega^2 + j\lambda\omega + k)Z = k\,Z_{vib}$$
+$$(k-m\omega^2+j\lambda\omega)\,\underline Z=m\omega^2\,\underline Z_{vib}.$$
 
-$$\boxed{H(j\omega) = \frac{Z(j\omega)}{Z_{vib}(j\omega)} = \frac{\omega_0^2}{\omega_0^2 - \omega^2 + j\,\dfrac{\omega\omega_0}{Q}} = \frac{1}{1 - r^2 + j\,\dfrac{r}{Q}}}$$
+En divisant par $k$ et en posant $r=\omega/\omega_0$ avec les paramètres identifiés en Q29, on obtient
 
-avec $r = \omega/\omega_0$. C'est un **filtre passe-bas du second ordre** : gain statique $H(0) = 1$ ; si $Q > 1/\sqrt{2}$, il présente une résonance au voisinage de $r = 1$, où $|H| \approx Q$.
+$$\boxed{H(j\omega)=\frac{\underline Z}{\underline Z_{vib}}=\frac{r^2}{1-r^2+jr/Q}}.$$
+
+Pour $r\ll 1$, $H\sim r^2$ (pente de $+40$ dB par décade). Pour $r\gg 1$, $H\to -1$. C'est un **filtre passe-haut du second ordre**, de gain asymptotique unité, avec inversion de phase à haute fréquence.
+
+Pour $r>0$, le carré de l'inverse du gain s'écrit
+
+$$\frac{1}{|H|^2}=\left(\frac{1}{r^2}-1\right)^2+\frac{1}{Q^2 r^2}.$$
+
+Ce trinôme en $1/r^2$ a son minimum en $1/r^2=1-1/(2Q^2)$. Il y a donc un **pic de résonance** à fréquence finie si $Q>1/\sqrt{2}$, comme ici.
 
 ### Q29 (C.2.4)
 #### Solution
-$$\boxed{\omega_0 = \sqrt{\frac{k}{m}}}$$
+En divisant $k-m\omega^2+j\lambda\omega$ par $m$ et en comparant à $\omega_0^2-\omega^2+j\omega\omega_0/Q$, on identifie $\omega_0^2=k/m$ et $\omega_0/Q=\lambda/m$. Ainsi,
 
-Le terme d'amortissement s'écrit $\lambda/m = \omega_0/Q$, donc :
+$$\boxed{\omega_0 = \sqrt{\frac{k}{m}}}$$
 
 $$\boxed{Q = \frac{m\omega_0}{\lambda} = \frac{\sqrt{km}}{\lambda}}$$
 
+Le sujet appelle $\omega_0$ « pulsation de résonance ». C'est la pulsation propre. D'après la Q28, pour $Q>1/\sqrt{2}$ et à amplitude du boîtier fixée, le maximum de $|H|$ se situe exactement à $\omega_r=\omega_0/\sqrt{1-1/(2Q^2)}$. Pour $Q=100$, l'écart relatif est d'environ $2{,}5\times10^{-5}$.
+
 ### Q30 (C.2.5)
 #### Solution
-À la résonance $\omega = \omega_0$, on a $|H(j\omega_0)| = Q$ : l'amplitude du déplacement de la masse est amplifiée d'un facteur $Q$ par rapport au déplacement du boîtier. C'est au voisinage de $\omega_0$ que l'énergie cinétique de la masse — donc la puissance récupérable — est maximale. **Il faut accorder la fréquence propre du résonateur sur la fréquence des vibrations ambiantes** (ici 200 Hz).
+Pour une vibration imposée, on peut régler la raideur $k$ à masse et amortissement fixés. L'amplitude relative est
+
+$$Z=\frac{m\omega^2 Z_{vib}}{\sqrt{(k-m\omega^2)^2+(\lambda\omega)^2}}.$$
+
+Elle est maximale pour $k=m\omega^2$, soit **$\omega_0=\omega$**. Alors $|H(j\omega_0)|=Q$ et les 3 µm de déplacement du boîtier donnent environ 300 µm de déplacement relatif pour $Q=100$. La vitesse relative d'amplitude $\omega Z$ est également maximale. Un transducteur assimilé à un amortissement visqueux fixé reçoit donc une puissance moyenne maximale, proportionnelle à $\langle\dot z^2\rangle=\omega^2 Z^2/2$.
 
 ### Q31 (C.3.1.a)
 #### Solution
-Par le bilan de Q10–Q11 :
+**Théorème de Gauss** — Le flux du champ électrique à travers une surface fermée $\Sigma$ orientée vers l'extérieur vaut la charge intérieure divisée par $\varepsilon_0$.
 
-$$\boxed{\Delta P = P_s - P_e = -(\Delta P_{acc} + \Delta P_{grav} + \Delta P_{frott})}$$
+$$\iint_{\Sigma}\vec E\cdot d\vec S=\frac{Q_{int}}{\varepsilon_0}$$
 
-Avec les valeurs de A.3.5 ($D_m = 1$ kg·s$^{-1}$) : $\Delta P \approx -(0{,}53 + 8{,}2 + 6{,}4)$ kPa, soit $\Delta P \approx -15$ kPa.
+Les symétries du plan infini et l'invariance par translation dans le plan imposent $\vec E=E_z(z)\vec e_z$, avec $E_z(-z)=-E_z(z)$.
+
+Pour un cylindre droit de section $S$, d'axe $Oz$ et de bases en $z$ et $-z$ avec $z>0$, le flux latéral est nul et les flux des deux bases s'ajoutent.
+
+$$2S E_z(z)=\frac{\sigma S}{\varepsilon_0}$$
+
+Le champ est donc uniforme dans chaque demi-espace et dirigé vers l'extérieur du plan chargé positivement.
+
+$$\boxed{\vec E_+=\frac{\sigma}{2\varepsilon_0}\vec e_z\quad (z>0)}$$
+
+$$\boxed{\vec E_-=-\frac{\sigma}{2\varepsilon_0}\vec e_z\quad (z<0)}$$
 
 ### Q32 (C.3.1.b)
 #### Solution
-**Théorème de Gauss** : le flux de $\vec{E}$ à travers toute surface fermée $S$ vaut la charge intérieure divisée par $\varepsilon_0$ :
+Sur la figure 13, $P_1$ porte $+\sigma$ en $z=e$ et $P_2$ porte $-\sigma$ en $z=0$.
 
-$$\oiint_S \vec{E}\cdot d\vec{S} = \frac{Q_{int}}{\varepsilon_0}$$
+Entre les plans, les deux champs de norme $\sigma/(2\varepsilon_0)$ sont dirigés vers les $z$ décroissants, de $P_1$ vers $P_2$. À l'extérieur, ils sont opposés. Par superposition,
 
-Plan infini uniformément chargé ($+\sigma$) : par symétrie, $\vec{E}$ est normal au plan et a même norme des deux côtés ; le flux à travers un cylindre de section $S$ donne :
+$$\boxed{\vec E=-\frac{\sigma}{\varepsilon_0}\vec e_z\quad (0<z<e)}$$
 
-$$\vec{E}_{+} = \frac{\sigma}{2\varepsilon_0}\vec{e_z}\quad(z>0)$$
-
-$$\vec{E}_{-} = -\frac{\sigma}{2\varepsilon_0}\vec{e_z}\quad(z<0)$$
-
-Deux plans infinis parallèles P1 ($+\sigma$, $z=0$) et P2 ($-\sigma$, $z=e$) : par superposition, **entre les plans** :
-
-$$\boxed{\vec{E} = \frac{\sigma}{\varepsilon_0}\vec{e_z}}$$
-
-(dirigé de la plaque positive vers la plaque négative), et **à l'extérieur** $\vec{E} = \vec{0}$.
+$$\boxed{\vec E_{z>e}=\vec E_{z<0}=\vec 0}$$
 
 ### Q33 (C.3.1.c)
 #### Solution
-Pour un condensateur plan réel, loin des bords (effets de bord négligés), le champ est **uniforme entre les armatures**, dirigé de l'armature positive vers la négative : $\vec{E} = (U/e)\vec{e_z}$. Capacité :
+En négligeant les effets de bord, le champ est uniforme entre les armatures. Pour $e=d$, la tension positive est
 
-$$\boxed{C = \frac{\varepsilon_0 S}{e}}$$
+$$
+\begin{aligned}
+U&=V_1-V_2\\
+&=-\int_0^d E_z\,dz\\
+&=\frac{\sigma d}{\varepsilon_0}.
+\end{aligned}
+$$
 
-Énergie électrostatique emmagasinée :
+Ainsi $\vec E=-(U/d)\vec e_z$. Avec $q=\sigma S$, on en déduit
 
-$$\boxed{W = \frac{1}{2}C U^2 = \frac{1}{2}\varepsilon_0 E^2\,S e}$$
+$$\boxed{C=\frac{q}{U}=\frac{\varepsilon_0 S}{d}}.$$
+
+L'énergie électrostatique emmagasinée vaut
+
+$$\boxed{W_e = \frac{1}{2}C U^2 = \frac{1}{2}\varepsilon_0 E^2\,S d}.$$
 
 ### Q34 (C.3.2)
 #### Solution
-$e(t) = d + z(t)$ avec $z(t) = Z\sin(\omega t + \phi)$, donc $C(z) = \varepsilon_0 S/(d+z)$, comprise entre $C_{min}$ et $C_{max}$ atteintes pour $z = +Z$ et $z = -Z$ :
+Avec $e(t)=d+z(t)$ et $d>Z$ pour éviter le contact des armatures, la capacité $C(z)=\varepsilon_0 S/(d+z)$ décroît avec $z$. Elle est donc maximale en $z=-Z$ et minimale en $z=+Z$.
 
 $$\boxed{C_{max} = \frac{\varepsilon_0 S}{d - Z}}$$
 
@@ -386,31 +604,47 @@ $$\boxed{C_{min} = \frac{\varepsilon_0 S}{d + Z}}$$
 
 ### Q35 (C.3.3.a)
 #### Solution
-Densité volumique d'énergie d'un condensateur plan dans le diélectrique (air, permittivité $\varepsilon_0$) :
+En rapportant l'énergie de Q33 au volume $Se$ entre les armatures, on retrouve la densité volumique d'énergie dans l'air,
 
-$$\boxed{\omega = \frac{1}{2}\varepsilon_0 E^2}$$
-
-L'énergie emmagasinée vaut $W = \omega\cdot(Se) = \frac{1}{2}CU^2$. Sur un cycle, le condensateur chargé sous la tension continue $U$ passe de $C_{max}$ à $C_{min}$ : l'énergie échangée avec le circuit récupérateur vaut, par période :
-
-$$W = \frac{1}{2}(C_{max} - C_{min})U^2$$
+$$\boxed{w=\frac{W_e}{Se}=\frac12\varepsilon_0 E^2}.$$
 
 ### Q36 (C.3.3.b)
 #### Solution
-Aux deux positions extrêmes, à tension $U$, les énergies stockées sont $\frac{1}{2}C_{max}U^2$ et $\frac{1}{2}C_{min}U^2$ ; la différence, transférée au circuit CGE à chaque aller-retour, vaut par période $T$ :
+Au départ, en $z=-Z$, la charge est $q=C_{max}U$. Pendant l'écartement, les deux interrupteurs sont ouverts. La **charge reste constante** et la tension augmente jusqu'à $q/C_{min}$. L'énergie stockée vaut $W_e=q^2/(2C)$. Elle passe donc de $q^2/(2C_{max})$ à $q^2/(2C_{min})$.
 
-$$\boxed{W = \frac{1}{2}(C_{max}-C_{min})U^2 = \frac{\varepsilon_0 S U^2}{2}\left(\frac{1}{d-Z}-\frac{1}{d+Z}\right) = \frac{\varepsilon_0 S U^2 Z}{d^2 - Z^2}}$$
+À $z=+Z$, on ferme $K_2$ pour transférer l'énergie au circuit CRE. Après déduction de l'énergie initiale de charge, le gain fourni par le mouvement est
+
+$$
+\begin{aligned}
+W&=\frac{q^2}{2}\left(\frac{1}{C_{min}}-\frac{1}{C_{max}}\right)\\
+&=\frac{C_{max}^2 U^2}{2}\frac{C_{max}-C_{min}}{C_{max}C_{min}}.
+\end{aligned}
+$$
+
+Ainsi, pour un cycle de durée $T$,
+
+$$\boxed{W=\frac12(C_{max}-C_{min})\,\frac{C_{max}}{C_{min}}\,U^2}.$$
+
+Les capacités de Q34 donnent aussi $W=\varepsilon_0 S Z U^2/(d-Z)^2$.
 
 ### Q37 (C.4)
 #### Solution
-Principe (figure 16) : l'**aimant permanent**, solidaire de l'armature mobile qui vibre à $z_{vib}(t)$, se déplace devant la **bobine fixe** solidaire du boîtier. Le flux magnétique $\Phi(t)$ à travers la bobine varie, ce qui y crée une f.é.m. d'induction (**loi de Faraday**) :
+Sur la figure 16, l'**aimant permanent est fixé au boîtier** et la **bobine est fixée à la poutre vibrante**. Le déplacement relatif de la bobine dans le champ non uniforme de l'aimant fait varier le flux magnétique total $\Phi$ à travers ses spires. La **loi de Faraday** donne la force électromotrice induite
 
-$$e = -\frac{d\Phi}{dt}$$
+$$e=-\frac{d\Phi}{dt}=-\frac{d\Phi}{dz}\,\dot z.$$
 
-Si la bobine est fermée sur une charge, un courant $i$ circule et dissipe de l'énergie électrique : l'énergie cinétique de la masse est convertie en énergie électrique. Réciproquement, d'après la **loi de Lenz**, le courant induit s'oppose au mouvement (force de freinage de la forme $-\lambda v$), ce qui justifie le modèle de frottement visqueux utilisé en C.2.
+Si l'on ferme le circuit sur une charge résistive, le courant induit lui fournit de la puissance électrique. D'après la loi de Lenz, la force électromagnétique exercée sur la bobine freine en moyenne le mouvement relatif. L'énergie électrique provient du travail mécanique fourni par les vibrations.
 
 ## Bilan
 
-- **Problème A** : conduction 1D avec source, $T(x)$ parabolique, $T_{max} = \frac{T_1+T_2}{2} + \frac{\phi_v e^2}{2\lambda} + \frac{\lambda(T_2-T_1)^2}{8e^2\phi_v}$ (814 K pour $T_1=T_2=540$ K ; 834 K pour 580/540 K, max décalé à $-73$ µm) ; $P_{th} = 150$ kW. Pertes de charge : $\Delta P = P_s - P_e = -(\Delta P_{acc}+\Delta P_{grav}+\Delta P_{frott})$ avec $\Delta P_{acc} \approx 0{,}53$ kPa, $\Delta P_{grav} \approx 8{,}2$ kPa, $\Delta P_{frott} \approx 6{,}4$ kPa ($Re \approx 2\times10^5$, Blasius $f\approx0{,}015$, $D_H = 2d$), soit $\Delta P_t \approx 15$ kPa $\ll 6{,}89$ MPa — d'où la validité de l'hypothèse de pression constante ; $h_s \approx 1022$ kJ/kg $< h' = 1260$ kJ/kg : écoulement monophasé liquide ; cohérence pompe : $(D_m/\bar\rho)\Delta P_t \approx 18$ W $= W_{pompe}$.
-- **Problème B** : lunette afocale ($F_1' = F_2$), $G = f_1'/f_2' = 50$, pupille de sortie $D = D_1/G = 2{,}0$ mm, champ limité par l'oculaire ($\theta_{max} \approx 8{,}6°$), aberration chromatique = aberration géométrique due à la dispersion $n(\lambda)$.
-- **Problème C** : $Z_{vib} = a_{max}/\omega^2 \approx 3$ µm à 200 Hz pour $5$ m·s$^{-2}$ ; énergie $\sim 10^{-8}$ J pour 1 g. Oscillateur : $m\ddot{z}+\lambda\dot{z}+kz = k z_{vib}$, $H(j\omega) = \omega_0^2/(\omega_0^2-\omega^2+j\omega\omega_0/Q)$ (passe-bas d'ordre 2), $\omega_0 = \sqrt{k/m}$, $Q = \sqrt{km}/\lambda$, résonance à accorder sur la source. Transduction électrostatique : $E = \sigma/\varepsilon_0$ entre plans, $C = \varepsilon_0 S/e$, $C_{max/min} = \varepsilon_0 S/(d\mp Z)$, $W = \frac{1}{2}(C_{max}-C_{min})U^2$ par période, $\omega = \frac{1}{2}\varepsilon_0 E^2$. Transduction électromagnétique : loi de Faraday $e = -d\Phi/dt$.
-- **Limites** : figures du sujet non OCRisées (profils figure 3, schémas optiques, figures 11, 15, 16) → méthodes données, réponses déductibles du texte, limites détaillées dans la revue.
+- **Problème A** — La plaque fournit 150 kW. Pour un sommet dans la plaque, $T_{max} = \frac{T_1+T_2}{2} + \frac{\phi_v e^2}{2\lambda} + \frac{\lambda(T_2-T_1)^2}{8e^2\phi_v}$. On trouve 814 K pour deux parois à 540 K et 834 K pour 580/540 K, avec un maximum décalé à $-73$ µm dans le second cas.
+
+  À 0,10 kg/s, l'ébullition commence à 0,259 m. À 1 kg/s, l'eau reste liquide car $h_s=1022\ \text{kJ·kg}^{-1}<h'$. À ce débit, $Re\approx 2\times10^5$ et $f\approx0{,}015$. Les variations de pression par accélération, gravité et frottement valent respectivement $-0{,}53$, $-8{,}16$ et $-6{,}41$ kPa.
+
+  Leur somme $\Delta P_t=P_s-P_e\approx-15{,}1$ kPa est faible en valeur absolue devant 6,89 MPa. La puissance hydraulique $|\Delta P_t|D_m/\rho_e$ vaut environ 18 W par canal, soit environ 36 kW pour 2 000 canaux.
+- **Problème B** — La lunette est afocale pour $F_1'=F_2$. Le grossissement algébrique est $G=-f_1'/f_2'=-50$ et le diamètre de la pupille de sortie est $D=D_1/|G|=2{,}0$ mm. La monture de l'oculaire limite le champ. L'aberration chromatique provient de la dispersion du verre.
+- **Problème C** — À 200 Hz pour 5 m·s$^{-2}$, $Z_{vib}\approx 3$ µm et l'énergie cinétique maximale d'une masse de 1 g suivant le boîtier est de l'ordre de $10^{-8}$ J. Le déplacement relatif vérifie $m\ddot z+\lambda\dot z+kz=-m\ddot z_{vib}$.
+
+  La fonction $H(j\omega)=\omega^2/(\omega_0^2-\omega^2+j\omega\omega_0/Q)$ est celle d'un passe-haut d'ordre 2, avec $\omega_0=\sqrt{k/m}$ et $Q=\sqrt{km}/\lambda$. On accorde le résonateur sur la source.
+
+  Pour le condensateur plan, $C_{max/min}=\varepsilon_0 S/(d\mp Z)$ et $w=\frac12\varepsilon_0 E^2$. L'écartement à charge constante permet de récupérer $W=\frac12(C_{max}-C_{min})(C_{max}/C_{min})U^2$ par période. Pour la bobine mobile, la loi de Faraday donne $e=-d\Phi/dt$.

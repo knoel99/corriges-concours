@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve 25-PYCJ2ME4 dure 3 h 30. La calculatrice en mode examen actif ou sans mémoire est autorisée. Les trois exercices portent sur la synthèse d’un parfum et l’effet de la dureté de l’eau sur un savon (9 points), l’estimation de la pesanteur avec un circuit à billes (5 points) et l’utilisation du technétium en scintigraphie (6 points).
@@ -19,16 +21,17 @@ L’épreuve 25-PYCJ2ME4 dure 3 h 30. La calculatrice en mode examen actif ou sa
 Formule topologique de l’éthanoate de linalyle, en tracé à angles droits.
 
 ```text
-      O           │
-      ║           │
+    ┌┄┄┄┄┄┄┄┄┐
+    ┊ O      ┊    │
+    ┊ ║      ┊    │
 ──────╨────O──────┼────┐
-                  │    │
+    └┄┄┄┄┄┄┄┄┘    │    │
                   │    └─────╖
                   │          ║
                   ╘════  ────╨────
 ```
 
-Entourer le carbone doublement lié à l’oxygène du haut, ainsi que ses deux oxygènes. Le motif $\mathrm{-C(=O)-O-}$ appartient à la **famille des esters**.
+Le cadre en pointillés entoure le groupe $\mathrm{-C(=O)-O-}$, caractéristique de la **famille des esters**.
 
 ### Q2
 
@@ -37,7 +40,7 @@ Entourer le carbone doublement lié à l’oxygène du haut, ainsi que ses deux 
 L’ion hydroxyde capte un proton de l’acide éthanoïque. On obtient l’ion éthanoate et de l’eau.
 
 $$
-\boxed{\mathrm{C_2H_4O_2(aq)}+\mathrm{OH^-(aq)}\longrightarrow\mathrm{C_2H_3O_2^-(aq)}+\mathrm{H_2O(\ell)}}
+\boxed{\mathrm{C_2H_4O_2(aq)}+\mathrm{OH^-(aq)}\longrightarrow\mathrm{C_2H_3O_2^-(aq)}+\mathrm{H_2O}(\ell)}
 $$
 
 ### Q3
@@ -161,17 +164,17 @@ $$
 On assimile la phase recueillie à l’ester, seule espèce détectée sur la piste C de la figure 3.
 
 $$
-n_{\mathrm{ester},\mathrm{isolé}}=\frac{\rho_\mathrm{ester}V_\mathrm{org}}{M_\mathrm{ester}}
+n_{\mathrm{ester},\text{isolé}}=\frac{\rho_\mathrm{ester}V_\mathrm{org}}{M_\mathrm{ester}}
 $$
 
 $$
-n_{\mathrm{ester},\mathrm{isolé}}\simeq 4{,}27\times10^{-2}\ \mathrm{mol}
+n_{\mathrm{ester},\text{isolé}}\simeq 4{,}27\times10^{-2}\ \mathrm{mol}
 $$
 
 Le rendement de la synthèse avec ajout d’APTS est
 
 $$
-\eta=\frac{n_{\mathrm{ester},\mathrm{isolé}}}{n_{\mathrm{ester},\max}}
+\eta=\frac{n_{\mathrm{ester},\text{isolé}}}{n_{\mathrm{ester},\max}}
 $$
 
 $$
@@ -192,16 +195,24 @@ L’oxygène est plus électronégatif que le carbone ($3{,}4$ contre $2{,}6$). 
 
 #### Solution
 
-La première étape s’écrit en formule semi-développée
+Dans la première étape, chaque paire de points représente un doublet non liant.
 
 ```text
-R₁–C(=O)–O–R₂ + HO⁻  ⇌  R₁–C(O⁻)(OH)–O–R₂
+       ··                         ··
+  ╭──→ O:                        :O:⁻
+  ╰────║  ╭─────────╮             │
+       ║  │         ··            │  ··
+  R₁───C ←╯    +  ⁻:O─H    ⇌ R₁───C──O──R₂
+       │            ··            │  ··
+      :O:                        :O:
+       │                          │
+       R₂                         H
 ```
 
-Tracer deux flèches courbes sur les réactifs.
+Les deux flèches courbes représentent les déplacements de doublets suivants.
 
-- **Du doublet non liant de l’oxygène de $\mathrm{OH^-}$ vers le carbone du carbonyle.**
-- **De la liaison $\pi$ du carbonyle vers l’oxygène de ce même carbonyle.**
+- **D’un doublet non liant de l’oxygène de $\mathrm{OH^-}$ vers le carbone du carbonyle.**
+- **D’un des deux doublets liants de $\mathrm{C=O}$ vers l’oxygène de cette liaison.**
 
 La première flèche crée la liaison avec le groupe $\mathrm{OH}$. La seconde conduit à la charge négative de l’ancien oxygène du carbonyle.
 
@@ -219,7 +230,7 @@ La première flèche crée la liaison avec le groupe $\mathrm{OH}$. La seconde c
 
 #### Solution
 
-L’EDTA et les ions $\mathrm{X^{2+}}$ réagissent dans les proportions stœchiométriques 1 pour 1. À l’équivalence, la quantité d’ions présente dans le prélèvement est égale à la quantité d’EDTA versée.
+L’EDTA et les ions $\mathrm{X^{2+}}$ réagissent dans les proportions stœchiométriques 1 pour 1. À l’équivalence, la quantité d’EDTA versée est égale à la quantité initiale d’ions $\mathrm{X^{2+}}$ dans le prélèvement.
 
 $$
 [\mathrm{X^{2+}}]V_\mathrm{eau}=cV_E
@@ -263,7 +274,7 @@ $$
 
 #### Solution
 
-L’eau titrée est moyennement dure et contient moins d’ions calcium et magnésium que l’eau à $30\ {}^\circ\mathrm{f}$. Une moindre quantité d’ions carboxylate du savon précipite. **À quantité de savon égale, le savon mousse davantage dans l’eau titrée.**
+L’eau titrée est moyennement dure. À volume égal, elle contient au total moins d’ions calcium et magnésium que l’eau à $30\ {}^\circ\mathrm{f}$. Une moindre quantité d’ions carboxylate du savon précipite. **À quantité de savon égale, le savon mousse davantage dans l’eau titrée.**
 
 ## Exercice 2 — Jeu de billes et gravité (5 points)
 
@@ -299,7 +310,9 @@ La courbe 3 reste pratiquement horizontale autour de $1{,}4\times10^{-2}\ \mathr
 
 #### Solution
 
-Dans la figure 4, le calcul de la vitesse à l’indice $i$ utilise les positions aux indices $i-1$ et $i+1$. À l’indice $0$ (A), il manque le point précédent. À l’indice $N-1$ (B), il manque le point suivant. La boucle des vitesses couvre les indices de $1$ à $N-3$ et celle des énergies s’arrête aussi à $N-3$. **Le calcul par différence centrée ne fournit donc pas l’énergie cinétique aux extrémités.**
+Dans la figure 4, le calcul de la vitesse à l’indice $i$ utilise les positions aux indices $i-1$ et $i+1$. À l’indice $0$ (A), il manque le point précédent. À l’indice $N-1$ (B), il manque le point suivant.
+
+La boucle des vitesses couvre les indices de $1$ à $N-3$. Celle des énergies commence à l’indice $0$, où la vitesse n’a pas été calculée, et s’arrête aussi à $N-3$. **Le calcul par différence centrée ne fournit donc pas l’énergie cinétique aux extrémités.**
 
 ### Q5
 

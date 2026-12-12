@@ -4,9 +4,11 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2025 — sujet de décembre 2025 (code 25GENMATNC1, durée 2 h 00, 100 points, 8 pages, annexes des pages 7 et 8 à rendre avec la copie). L'usage de la calculatrice avec mode examen activé est autorisé (calculatrice « type collège » également autorisée) ; l'utilisation du dictionnaire est interdite. Le sujet comporte **six exercices indépendants** :
+Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2025 — sujet de décembre 2025 (code 25GENMATNC1, durée 2 h 00, 100 points, 8 pages, annexes des pages 7 et 8 à rendre avec la copie). L'usage de la calculatrice avec mode examen activé est autorisé (calculatrice sans mémoire « type collège » également autorisée) ; l'utilisation du dictionnaire est interdite. Le sujet comporte **six exercices indépendants** :
 
 - **Exercice 1 — QCM (15 points)** : cinq questions à choix multiples, sans justification demandée : nombre premier, aire d'une figure, fonction affine, vitesse moyenne arrondie à la centaine, pourcentage d'un effectif ;
 - **Exercice 2 — Cerf-volant (20 points)** : trigonométrie dans un triangle rectangle (angle de 30°), altitude et théorème de Pythagore, conversion de vitesse (nœuds → m/s → km/h) et comparaison à un seuil ;
@@ -14,8 +16,6 @@
 - **Exercice 4 — Jeu de hasard (13 points)** : probabilité de tirage d'une bille, comparaison de deux probabilités, dénombrement des issues d'une expérience à deux épreuves ;
 - **Exercice 5 — Géométrie (20 points)** : triangles semblables et parallélisme, proportionnalité des côtés, agrandissement et aires, construction en vraie grandeur ;
 - **Exercice 6 — Scratch (16 points)** : association de scripts à des figures, complétion d'un script de construction.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (figure de la question 2 du QCM, schémas de l'exercice 2, figure de l'exercice 5, scripts et figures de l'exercice 6). Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue).
 
 ## Exercice 1 — QCM (15 points)
 
@@ -31,10 +31,26 @@ $$687 = 3 \times 229$$
 687 n'est pas premier.
 - 935 se termine par 5, donc 935 est divisible par 5 :
 
-$$935 = 5 \times 187 = 5 \times 11 \times 17$$
+$$
+\begin{aligned}
+935 &= 5 \times 187 \\
+&= 5 \times 11 \times 17
+\end{aligned}
+$$
 
 935 n'est pas premier.
-- 719 : on a $\sqrt{719} \approx 26{,}8$, donc il suffit de tester les nombres premiers inférieurs ou égaux à 26 : 2, 3, 5, 7, 11, 13, 17, 19, 23. 719 est impair (non divisible par 2), la somme de ses chiffres vaut 17 (non divisible par 3), il ne se termine ni par 0 ni par 5, et aucun des autres ne le divise ($7 \times 102 = 714$, $11 \times 65 = 715$, $13 \times 55 = 715$, $17 \times 42 = 714$, $19 \times 37 = 703$, $23 \times 31 = 713$).
+- 719 : on a $\sqrt{719} \approx 26{,}8$, donc il suffit de tester les nombres premiers inférieurs ou égaux à 26 : 2, 3, 5, 7, 11, 13, 17, 19, 23. 719 est impair (non divisible par 2), la somme de ses chiffres vaut 17 (non divisible par 3), il ne se termine ni par 0 ni par 5. Les divisions par les autres nombres premiers de la liste donnent toutes un reste non nul.
+
+$$
+\begin{aligned}
+719 &= 7 \times 102 + 5 \\
+719 &= 11 \times 65 + 4 \\
+719 &= 13 \times 55 + 4 \\
+719 &= 17 \times 42 + 5 \\
+719 &= 19 \times 37 + 16 \\
+719 &= 23 \times 31 + 6
+\end{aligned}
+$$
 
 $$\boxed{719 \text{ est premier}}$$
 
@@ -43,7 +59,16 @@ $$\boxed{719 \text{ est premier}}$$
 ### Q2
 #### Solution
 
-**Limite de la source** : la figure est une image non lisible dans l'extraction textuelle. **Méthode** : découper la figure en formes usuelles (rectangle, triangle rectangle, carré) ou compter des carreaux d'un quadrillage, calculer l'aire de chaque morceau à l'aide des longueurs indiquées sur la figure, puis faire la somme. La réponse exacte est l'une des trois valeurs proposées (24 cm², 140 cm², 25 cm²) ; elle se lit sur la figure du sujet original et n'est pas déductible du texte seul : aucune valeur n'est inventée ici (limite signalée dans la revue).
+Le grand rectangle mesure 7 cm sur 5 cm. Les deux segments marqués du même double trait ont la même longueur. Le rectangle manquant en bas à gauche a donc pour hauteur 2 cm et pour largeur $7-2=5$ cm.
+
+$$
+\begin{aligned}
+\mathcal{A} &= 7 \times 5 - 5 \times 2 \\
+&= \boxed{25\ \text{cm}^2}
+\end{aligned}
+$$
+
+**Réponse C.**
 
 ### Q3
 #### Solution
@@ -52,7 +77,7 @@ Une fonction affine est une fonction de la forme $x \mapsto ax + b$.
 
 - $f(x) = 3(x+1) = 3x + 3$ : de la forme $ax + b$ avec $a = 3$ et $b = 3$, donc $f$ est affine ;
 - $g(x) = \frac{5}{x} + 1$ : fait intervenir $\frac{1}{x}$, donc $g$ n'est pas affine ;
-- $h(x) = x^2 + 1$ : fait intervenir $x^2$, donc $h$ n'est pas affine (c'est une fonction polynôme du second degré).
+- $h(x) = x^2 + 1$ : fait intervenir $x^2$, donc $h$ n'est pas affine.
 
 **Réponse A** ($f$).
 
@@ -61,7 +86,12 @@ Une fonction affine est une fonction de la forme $x \mapsto ax + b$.
 
 La vitesse moyenne est le quotient de la distance parcourue par la durée du trajet :
 
-$$v = \frac{6\,980}{9} \approx 775{,}6\ \text{km/h}$$
+$$
+\begin{aligned}
+v &= \frac{6\,980}{9} \\
+&\approx 775{,}6\ \text{km/h}
+\end{aligned}
+$$
 
 Arrondie à la centaine de km/h la plus proche (775,6 est plus proche de 800 que de 700) :
 
@@ -74,7 +104,13 @@ $$\boxed{v \approx 800\ \text{km/h}}$$
 
 60 % des 730 élèves sont des filles :
 
-$$N = \frac{60}{100} \times 730 = 0{,}6 \times 730 = \boxed{438}$$
+$$
+\begin{aligned}
+N &= \frac{60}{100} \times 730 \\
+&= 0{,}6 \times 730 \\
+&= \boxed{438}
+\end{aligned}
+$$
 
 **Réponse A.**
 
@@ -87,13 +123,26 @@ D'après la figure, le point E appartient au segment [CD] ; comme ED = EC, E est
 
 Comme CD = 40 cm et ED = EC :
 
-$$ED = \frac{CD}{2} = \frac{40}{2} = 20\ \text{cm}$$
+$$
+\begin{aligned}
+ED &= \frac{CD}{2} \\
+&= \frac{40}{2}\ \text{cm} \\
+&= 20\ \text{cm}
+\end{aligned}
+$$
 
 Dans le triangle BED rectangle en E, par rapport à l'angle $\widehat{EBD} = 30°$, le côté [ED] est le côté opposé et le côté [BE] le côté adjacent, donc :
 
 $$\tan(30°) = \frac{ED}{BE}$$
 
-$$BE = \frac{ED}{\tan(30°)} = \frac{20}{\frac{\sqrt{3}}{3}} = 20\sqrt{3} \approx 34{,}64\ \text{cm}$$
+$$
+\begin{aligned}
+BE &= \frac{ED}{\tan(30^\circ)} \\
+&= \frac{20}{\tan(30^\circ)}\ \text{cm} \\
+&= 20\sqrt{3}\ \text{cm} \\
+&\approx 34{,}64\ \text{cm}
+\end{aligned}
+$$
 
 $$\boxed{BE \approx 346\ \text{mm}}$$
 
@@ -102,28 +151,50 @@ $$\boxed{BE \approx 346\ \text{mm}}$$
 ### Q2
 #### Solution
 
-**Limite de la source** : le schéma de la situation (corde SH, distance ST au sol) est une image non lisible dans l'extraction textuelle ; les longueurs mesurées par Thomas y figurent mais pas dans le texte. **Méthode** : le point T est à la verticale sous le cerf-volant H et le piquet S est planté dans le sol, donc le triangle SHT est rectangle en T. D'après le théorème de Pythagore :
+Le schéma indique que le triangle SHT est rectangle en T, avec $SH = 20{,}50$ m et $ST = 7{,}60$ m. D'après le théorème de Pythagore,
 
-$$HT = \sqrt{SH^2 - ST^2}$$
+$$SH^2 = ST^2 + HT^2$$
 
-La valeur, arrondie au mètre, s'obtient en remplaçant SH et ST par les longueurs mesurées lues sur le schéma du sujet original ; elle n'est pas déductible du texte seul et n'est pas inventée ici (limite signalée dans la revue).
+On en déduit, en mètres,
+
+$$
+\begin{aligned}
+HT &= \sqrt{SH^2 - ST^2} \\
+&= \sqrt{20{,}50^2 - 7{,}60^2} \\
+&= \sqrt{362{,}49} \\
+&\approx 19{,}04.
+\end{aligned}
+$$
+
+L'altitude arrondie au mètre est donc $\boxed{HT \approx 19\ \text{m}}$.
 
 ### Q3
 #### Solution
 
-Convertissons la vitesse du vent annoncée, 15 nœuds, en m/s :
+Convertissons la vitesse maximale annoncée, 15 nœuds, en m/s.
 
-$$v = 15 \times 0{,}514 = 7{,}71\ \text{m/s}$$
+$$
+\begin{aligned}
+v_{\max} &= 15 \times 0{,}514 \\
+&= 7{,}71\ \text{m/s}
+\end{aligned}
+$$
 
-puis en km/h ($1\ \text{m/s} = 3{,}6\ \text{km/h}$) :
+En km/h, on utilise $1\ \text{m/s} = 3{,}6\ \text{km/h}$.
 
-$$v = 7{,}71 \times 3{,}6 = 27{,}756 \approx 27{,}8\ \text{km/h}$$
+$$
+\begin{aligned}
+v_{\max} &= 7{,}71 \times 3{,}6\ \text{km/h} \\
+&= 27{,}756\ \text{km/h} \\
+&\approx 27{,}8\ \text{km/h}
+\end{aligned}
+$$
 
 Or il est conseillé de ne pas utiliser le cerf-volant lorsque le vent dépasse 20 km/h :
 
 $$27{,}8 > 20$$
 
-$$\boxed{\text{Non, Thomas ne peut pas faire voler son cerf-volant sans risque dans ces conditions.}}$$
+**Non, la prévision ne garantit pas un vol sans risque.** Le vent peut dépasser le seuil conseillé tout en restant inférieur à 15 nœuds.
 
 ## Exercice 3 — Programmes de calcul (16 points)
 
@@ -135,7 +206,12 @@ Programme B : choisir un nombre ; multiplier par 5 ; soustraire 3 ; soustraire l
 
 Avec le nombre 2, le programme A calcule successivement 2 + 4 = 6, puis 6 × 3 :
 
-$$(2 + 4) \times 3 = 6 \times 3 = \boxed{18}$$
+$$
+\begin{aligned}
+(2 + 4) \times 3 &= 6 \times 3 \\
+&= \boxed{18}
+\end{aligned}
+$$
 
 On obtient bien 18 avec le programme A.
 
@@ -157,7 +233,12 @@ On obtient bien 5 avec le programme B.
 
 Soit $x$ le nombre choisi. Le programme A calcule $3(x + 4)$ :
 
-$$f(x) = 3(x + 4) = 3x + 12$$
+$$
+\begin{aligned}
+f(x) &= 3(x + 4) \\
+&= 3x + 12
+\end{aligned}
+$$
 
 $$\boxed{f(x) = 3x + 12}$$
 
@@ -179,7 +260,12 @@ Vérification : $f(5) = 3 \times 5 + 12 = 27$. **L'antécédent de 27 par $f$ es
 
 Soit $x$ le nombre choisi. Le programme B calcule $5x - 3 - x$ :
 
-$$g(x) = 5x - 3 - x = \boxed{4x - 3}$$
+$$
+\begin{aligned}
+g(x) &= 5x - 3 - x \\
+&= \boxed{4x - 3}
+\end{aligned}
+$$
 
 ### Q3b
 #### Solution
@@ -190,7 +276,12 @@ $$4x - 3 = 2$$
 
 $$4x = 5$$
 
-$$x = \frac{5}{4} = \boxed{1{,}25}$$
+$$
+\begin{aligned}
+x &= \frac{5}{4} \\
+&= \boxed{1{,}25}
+\end{aligned}
+$$
 
 **Il faut choisir 1,25 avec le programme B pour obtenir 2.**
 
@@ -214,12 +305,19 @@ La boîte contient 15 billes rouges, 10 vertes et 5 bleues, soit 30 billes au to
 ### Q1
 #### Solution
 
-Le tirage d'une bille est équiprobable. La probabilité de tirer une bille bleue est :
+Chaque bille a la même probabilité d'être tirée. La probabilité de tirer une bille bleue est donc donnée par le quotient suivant.
 
-$$P(\text{« bille bleue »}) = \frac{5}{30} = \boxed{\frac{1}{6}}$$
+$$
+\begin{aligned}
+P(\text{bille bleue}) &= \frac{5}{30} \\
+&= \boxed{\frac{1}{6}}
+\end{aligned}
+$$
 
 ### Q2
 #### Solution
+
+On suppose les dés équilibrés. Chacun possède une seule face numérotée 1.
 
 - Amandine a tiré une bille verte : elle lance le dé vert à 6 faces, donc la probabilité qu'il affiche 1 est :
 
@@ -229,7 +327,7 @@ $$P(\text{Amandine gagne}) = \frac{1}{6}$$
 
 $$P(\text{Alexis gagne}) = \frac{1}{10}$$
 
-- Comparaison (deux fractions de même numérateur : plus le dénominateur est grand, plus la fraction est petite) :
+Les deux fractions ont pour numérateur 1 et leurs dénominateurs sont positifs. La plus grande est celle dont le dénominateur est le plus petit.
 
 $$\frac{1}{6} > \frac{1}{10}$$
 
@@ -246,16 +344,27 @@ Une issue est un couple (couleur de la bille ; résultat du dé de cette couleur
 
 soit 20 issues au total :
 
-$$\boxed{\mathcal{U} = \{(R;0), (R;1), (R;2), (R;3), (R;4), (R;5), (R;6), (R;7), (R;8), (R;9), (V;1), (V;2), (V;3), (V;4), (V;5), (V;6), (B;1), (B;2), (B;3), (B;4)\}}$$
+$$
+\boxed{
+\mathcal{U} = \left\{
+\begin{aligned}
+&(R;0), (R;1), (R;2), (R;3), (R;4),\\
+&(R;5), (R;6), (R;7), (R;8), (R;9),\\
+&(V;1), (V;2), (V;3), (V;4), (V;5), (V;6),\\
+&(B;1), (B;2), (B;3), (B;4)
+\end{aligned}
+\right\}
+}
+$$
 
 ## Exercice 5 — Géométrie (20 points)
 
-Données de l'énoncé : AE = 6 cm, AD = 15 cm, BE = 4 cm, $\widehat{CDA} = \widehat{BEA} = 110°$ ; les points A, B et C sont alignés ; les points A, E et D sont alignés. La figure du sujet est une image non à l'échelle, mais toutes les données utiles figurent dans le texte.
+Données de l'énoncé : AE = 6 cm, AD = 15 cm, BE = 4 cm, $\widehat{CDA} = \widehat{BEA} = 110°$ ; les points A, B et C sont alignés ; les points A, E et D sont alignés. La figure précise l'ordre des points sur les deux droites.
 
 ### Q1
 #### Solution
 
-Les points A, B, C sont alignés et les points A, E, D sont alignés : les angles $\widehat{BAE}$ et $\widehat{CAD}$ sont le même angle. De plus $\widehat{BEA} = \widehat{CDA} = 110°$. Les triangles ABE et ACD ont donc deux angles deux à deux égaux : ils sont semblables. En particulier, leurs troisièmes angles sont égaux :
+D'après la figure, B est sur [AC] et E sur [AD]. Les angles $\widehat{BAE}$ et $\widehat{CAD}$ sont le même angle. De plus $\widehat{BEA} = \widehat{CDA} = 110°$. Les triangles ABE et ACD ont donc deux angles deux à deux égaux : ils sont semblables. En particulier, leurs troisièmes angles sont égaux :
 
 $$\widehat{ABE} = \widehat{ACD}$$
 
@@ -270,22 +379,51 @@ Les triangles ABE et ACD sont semblables (Q1), donc les longueurs de leurs côt�
 
 $$\frac{BE}{CD} = \frac{AE}{AD}$$
 
-$$CD = BE \times \frac{AD}{AE} = 4 \times \frac{15}{6} = 4 \times 2{,}5 = \boxed{10\ \text{cm}}$$
+$$
+\begin{aligned}
+CD &= BE \times \frac{AD}{AE} \\
+&= 4 \times \frac{15}{6}\ \text{cm} \\
+&= 4 \times 2{,}5\ \text{cm} \\
+&= \boxed{10\ \text{cm}}
+\end{aligned}
+$$
 
 ### Q3
 #### Solution
 
 Le triangle ACD est un agrandissement du triangle ABE, de coefficient :
 
-$$k = \frac{AD}{AE} = \frac{15}{6} = 2{,}5$$
+$$
+\begin{aligned}
+k &= \frac{AD}{AE} \\
+&= \frac{15}{6} \\
+&= 2{,}5
+\end{aligned}
+$$
 
 Lors d'un agrandissement de coefficient $k$, les aires sont multipliées par $k^2$ :
 
-$$\mathcal{A}_{ACD} = k^2 \times \mathcal{A}_{ABE} = 2{,}5^2 \times 11{,}3 = 6{,}25 \times 11{,}3 = 70{,}625$$
+$$\mathcal{A}_{ACD} = 6{,}25 \times \mathcal{A}_{ABE}$$
 
-$$\boxed{\mathcal{A}_{ACD} \approx 70{,}6\ \text{cm}^2}$$
+Avec l'aire de 11,3 cm² **déjà arrondie** dans l'énoncé, le calcul donne
 
-(arrondi au dixième.)
+$$6{,}25 \times 11{,}3 = 70{,}625.$$
+
+On en déduit une **estimation de 70,6 cm²** au dixième.
+
+L'arrondi intermédiaire change ici le chiffre des dixièmes. Pour calculer l'aire sans cet arrondi, on appelle H le pied de la hauteur issue de C sur (AD). Comme $\widehat{CDA} = 110^\circ$, H est au-delà de D sur la demi-droite [AD) et $\widehat{CDH} = 180^\circ - 110^\circ = 70^\circ$.
+
+Dans le triangle CDH rectangle en H, $CH = CD \times \sin(70^\circ)$. Avec $CD = 10$ cm (Q2) et $AD = 15$ cm, on obtient
+
+$$
+\begin{aligned}
+\mathcal{A}_{ACD} &= \frac{AD \times CH}{2} \\
+&= \frac{15 \times 10 \times \sin(70^\circ)}{2}\ \text{cm}^2 \\
+&\approx 70{,}477\ \text{cm}^2.
+\end{aligned}
+$$
+
+L'aire de la figure, arrondie seulement à la fin, vaut donc **70,5 cm²**.
 
 ### Q4
 #### Solution
@@ -297,28 +435,43 @@ Programme de construction en vraie grandeur sur l'annexe 1 :
 3. Tracer la droite (AB).
 4. Tracer la droite passant par D et parallèle à (BE) ; elle coupe la droite (AB) en C.
 
-On obtient la figure en vraie grandeur : A, B, C alignés, A, E, D alignés, AE = 6 cm, AD = 15 cm, BE = 4 cm, $\widehat{BEA} = 110°$ ; le parallélisme (BE) ∥ (CD) entraîne $\widehat{CDA} = \widehat{BEA} = 110°$ (angles alternes-internes égaux).
+On obtient la figure en vraie grandeur : A, B, C alignés, A, E, D alignés, AE = 6 cm, AD = 15 cm, BE = 4 cm, $\widehat{BEA} = 110°$ ; le parallélisme (BE) ∥ (CD) entraîne $\widehat{CDA} = \widehat{BEA} = 110°$ (angles correspondants égaux pour la sécante (AD)).
 
 ## Exercice 6 — Scratch (16 points)
-
-Les scripts 1 à 3, les figures A à C, la figure D, le script commandant la figure D et la figure E sont des images non lisibles dans l'extraction textuelle.
 
 ### Q1
 #### Solution
 
-**Limite de la source** : les scripts et les figures sont des images. **Méthode** : exécuter chaque script pas à pas en notant la position de départ du lutin, le nombre de côtés tracés, la longueur des pas, les angles de rotation et le nombre de répétitions de la boucle, puis comparer la figure obtenue aux figures A, B et C. L'association script ↔ figure se lit sur le sujet original ; elle n'est pas déductible du texte seul et n'est pas inventée ici (limite signalée dans la revue).
+Chaque script trace trois segments de 100 pas et fait tourner le lutin vers la droite après chaque segment.
+
+- **Script 1 → figure C.** Le lutin tourne de 60° à chaque fois. Les deux angles du tracé ouvert mesurent chacun $180^\circ - 60^\circ = 120^\circ$.
+- **Script 2 → figure A.** Les rotations de 90° font tracer trois côtés d'un carré.
+- **Script 3 → figure B.** Les rotations de 120° donnent des angles intérieurs de 60°. Les trois segments forment un triangle équilatéral.
 
 ### Q2
 #### Solution
 
-**Limite de la source** : le script à compléter (annexe 2) et les figures D et E sont des images. **Méthode** : la figure E se construit au départ de la même façon que la figure D ; comparer le script de la figure D à la figure E pour repérer la différence (par exemple le nombre de répétitions d'une boucle, la valeur d'un angle ou la longueur d'un pas), puis reporter cette valeur dans les blocs manquants du script de l'annexe 2. Les valeurs exactes se lisent sur le sujet original ; elles ne sont pas déductibles du texte seul et ne sont pas inventées ici (limite signalée dans la revue).
+Le script de la figure D fait avancer le lutin de 20, 40, 60 puis 80 pas. Pour la figure E, on commence donc à 20 pas et on ajoute 20 pas après chaque segment.
+
+Du centre jusqu'au lutin, on compte trois groupes de quatre segments, puis un dernier segment horizontal vers la droite. Il faut donc $3 \times 4 + 1 = 13$ répétitions.
+
+Sur l'annexe 2, les cinq cases à remplir de haut en bas sont **20**, **13**, **longueur**, **20** et **longueur**.
+
+```text
+quand le drapeau vert est cliqué
+mettre longueur à 20
+stylo en position d'écriture
+répéter 13 fois
+    avancer de longueur pas
+    tourner à droite de 90 degrés
+    ajouter 20 à longueur
+```
 
 ## Bilan
 
-- **Exercice 1 (QCM)** : 719 est premier (aucun diviseur premier ≤ √719 ≈ 26,8 ; 687 = 3 × 229 et 935 = 5 × 11 × 17 ne le sont pas) — réponse A. Aire d'une figure composée : découper et sommer (figure illisible dans le texte : méthode donnée). Seule $f(x) = 3(x+1) = 3x+3$ est affine — réponse A. Vitesse moyenne $v = \frac{6\,980}{9} \approx 775{,}6$ km/h, arrondie à la centaine : 800 km/h — réponse B. 60 % de 730 = 438 — réponse A.
-- **Exercice 2 (cerf-volant)** : E milieu de [CD] donne ED = 20 cm ; dans le triangle BED rectangle en E, $\tan 30° = \frac{ED}{BE}$ donne BE = 20√3 ≈ 346 mm. Altitude HT : Pythagore dans le triangle rectangle SHT, $HT = \sqrt{SH^2 - ST^2}$ (SH et ST lus sur le schéma image). 15 nœuds = 7,71 m/s = 27,8 km/h > 20 km/h : voler sans risque est impossible.
-- **Exercice 3 (programmes de calcul)** : programme A → $f(x) = 3x + 12$ ; programme B → $g(x) = 4x - 3$ ; vérifications A(2) = 18 et B(2) = 5 ; antécédent de 27 par $f$ : 5 ; $g(x) = 2$ pour $x = 1{,}25$ ; même résultat des deux programmes pour $x = 15$ ($f(15) = g(15) = 57$).
+- **Exercice 1 (QCM)** : 719 est premier (aucun diviseur premier ≤ √719 ≈ 26,8 ; 687 = 3 × 229 et 935 = 5 × 11 × 17 ne le sont pas) — réponse A. L'aire de la figure vaut $7 \times 5 - 5 \times 2 = 25$ cm² — réponse C. Seule $f(x) = 3(x+1) = 3x+3$ est affine — réponse A. Vitesse moyenne $v = \frac{6\,980}{9} \approx 775{,}6$ km/h, arrondie à la centaine : 800 km/h — réponse B. 60 % de 730 = 438 — réponse A.
+- **Exercice 2 (cerf-volant)** : E milieu de [CD] donne ED = 20 cm ; dans le triangle BED rectangle en E, $\tan 30° = \frac{ED}{BE}$ donne $BE = 20\sqrt{3}\ \text{cm} \approx 346\ \text{mm}$. Le théorème de Pythagore donne $HT \approx 19$ m. La vitesse maximale annoncée de 15 nœuds, soit 27,756 km/h, dépasse le seuil de 20 km/h. Un vol sans risque n'est donc pas garanti.
+- **Exercice 3 (programmes de calcul)** : programme A → $f(x) = 3x + 12$ ; programme B → $g(x) = 4x - 3$ ; vérifications f(2) = 18 et g(2) = 5 ; antécédent de 27 par $f$ : 5 ; $g(x) = 2$ pour $x = 1{,}25$. Les deux programmes donnent 57 pour $x = 15$.
 - **Exercice 4 (jeu de hasard)** : $P(\text{bleue}) = \frac{5}{30} = \frac{1}{6}$ ; $\frac{1}{6} > \frac{1}{10}$ donc Amandine (bille verte, dé à 6 faces) est plus susceptible de gagner qu'Alexis (bille rouge, dé à 10 faces) ; l'univers compte 20 issues : 10 rouges (0 à 9), 6 vertes (1 à 6), 4 bleues (1 à 4).
-- **Exercice 5 (géométrie)** : alignements + angles de 110° → triangles ABE et ACD semblables → angles correspondants égaux → (BE) ∥ (CD) ; proportionnalité : $CD = BE \times \frac{AD}{AE} = 10$ cm ; aire de ACD = $2{,}5^2 \times 11{,}3 \approx 70{,}6$ cm² ; construction en vraie grandeur décrite étape par étape (annexe 1).
-- **Exercice 6 (Scratch)** : exécution pas à pas des scripts et comparaison aux figures (scripts et figures en images non lisibles : méthode donnée, associations non inventées).
-- **Limites** : les questions appuyées sur des images non lisibles (question 2 du QCM, schéma de la Q2 de l'exercice 2, figure de l'exercice 5, scripts et figures de l'exercice 6) ont été traitées par la méthode, avec les réponses déductibles du texte ; aucune valeur non lisible dans le texte n'a été inventée (voir la revue).
+- **Exercice 5 (géométrie)** : ordre des points sur les deux droites + angles de 110° → triangles ABE et ACD semblables → angles correspondants égaux → (BE) ∥ (CD) ; proportionnalité : $CD = BE \times \frac{AD}{AE} = 10$ cm ; aire de ACD estimée à 70,6 cm² avec la donnée arrondie, ou 70,5 cm² en arrondissant seulement à la fin ; construction en vraie grandeur décrite étape par étape (annexe 1).
+- **Exercice 6 (Scratch)** — Les scripts 1, 2 et 3 tracent respectivement les figures C, A et B. Pour la figure E, initialiser la longueur à 20 pas, répéter 13 fois et augmenter la longueur de 20 pas après chaque tracé.

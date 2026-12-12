@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Mathématiques — Métropole La Réunion 2026 · Corrigé guidé
+# Bac technologique STI2D — Physique-chimie et mathématiques — Métropole La Réunion 2026 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -128,7 +130,7 @@ $$
 > Reprendre l’unité de l’axe des temps et calculer l’image correspondant à trois heures.
 
 > [!INDICATION]
-> À long terme, vers quelle température une boisson en échange thermique avec une pièce se rapproche-t-elle une fois le glaçon réchauffé ?
+> À long terme, de quelle température une boisson en échange thermique avec une pièce se rapproche-t-elle une fois le glaçon réchauffé ?
 
 #### Solution
 
@@ -159,7 +161,7 @@ Physiquement, la boisson et le glaçon réutilisable se rapprochent de la tempé
 Sans changement d’état, l’énergie reçue par une masse $m$ est le produit de $m$, de la capacité thermique massique et de la variation de température $T_{\mathrm{finale}}-T_{\mathrm{initiale}}$. Ici la glace passe de $-18{,}0$ à $0{,}0\,{}^\circ\mathrm{C}$.
 
 $$
-Q_1=m_{\mathrm{glaçon}}c_{\mathrm{glace}}(T_s-T_i)
+Q_1=m_{\text{glaçon}}c_{\mathrm{glace}}(T_s-T_i)
 $$
 
 La masse de $34{,}0\,\mathrm g$ vaut $0{,}0340\,\mathrm{kg}$. La différence de température est positive.
@@ -182,7 +184,7 @@ $$
 L’énergie massique de fusion représente l’énergie nécessaire pour faire fondre un kilogramme de glace à sa température de fusion. La masse du glaçon détermine donc l’énergie reçue à cette étape.
 
 $$
-Q_2=m_{\mathrm{glaçon}}L_f(\mathrm{glace})
+Q_2=m_{\text{glaçon}}L_f(\mathrm{glace})
 $$
 
 $$
@@ -206,7 +208,7 @@ $$
 Le glaçon a fondu entièrement. On utilise la même masse et la capacité thermique massique de l’eau liquide. La température passe de $T_s$ à $T_f$.
 
 $$
-Q_3=m_{\mathrm{glaçon}}c_{\mathrm{eau}}(T_f-T_s)
+Q_3=m_{\text{glaçon}}c_{\mathrm{eau}}(T_f-T_s)
 $$
 
 $$
@@ -639,7 +641,7 @@ On retrouve quatre atomes d’hydrogène et deux atomes d’oxygène de chaque c
 
 #### Solution
 
-La colonne C est intitulée « P pile (W) ». Elle contient les puissances instantanées mesurées pour la pile. La fonction MOYENNE calcule la moyenne arithmétique des valeurs numériques dans la plage de C1 à C1884. La cellule C1 contient le titre et la première mesure est en C2. **La cellule C1886 donne la puissance moyenne mesurée pour la pile, $24{,}04\,\mathrm{W}$.**
+La colonne C est intitulée « P pile (W) ». Elle contient les puissances instantanées mesurées pour la pile. La formule `=MOYENNE(C2:C1884)` calcule la moyenne arithmétique des mesures de C2 à C1884. La cellule C1 contient le titre et la première mesure est en C2. **La cellule C1886 donne la puissance moyenne mesurée pour la pile, $24{,}04\,\mathrm{W}$.**
 
 ### Q6
 
@@ -767,15 +769,15 @@ $$
 La masse de dihydrogène consommée est
 
 $$
-m_{\mathrm{consommée}}=n(\mathrm{H_2})M(\mathrm{H_2})
+m_{\text{consommée}}=n(\mathrm{H_2})M(\mathrm{H_2})
 $$
 
 $$
-m_{\mathrm{consommée}}\approx 2{,}5\times10^{-4}\times 2{,}0\,\mathrm{g}
+m_{\text{consommée}}\approx 2{,}5\times10^{-4}\times 2{,}0\,\mathrm{g}
 $$
 
 $$
-\boxed{m_{\mathrm{consommée}}\approx 0{,}00050\,\mathrm{g}}
+\boxed{m_{\text{consommée}}\approx 0{,}00050\,\mathrm{g}}
 $$
 
 La dernière décimale sur l’écran représente $0{,}01\,\mathrm{g}$, soit $10\,\mathrm{mg}$. La disparition d’environ $0{,}50\,\mathrm{mg}$ de gaz représente un vingtième de ce pas d’affichage. **Une variation aussi petite peut laisser le même affichage, ici $93{,}20\,\mathrm{g}$ avant et après le test.**

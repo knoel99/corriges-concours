@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 h 30 et comporte trois exercices. Le premier (9 points) étudie la synthèse du bleu de bromophénol, son identification et son utilisation comme indicateur de fraîcheur du poisson. Le deuxième (6 points) date une roche par la décroissance du rubidium 87 et la formation du strontium 87. Le troisième (5 points) utilise la chute d’une bille dans l’huile pour déterminer la viscosité du liquide.
@@ -90,7 +92,9 @@ $$
 
 #### Solution
 
-Soient $n_0$ la quantité d’acide introduite et $c_b$ la concentration en ions hydroxyde de la solution titrante. Comme les coefficients stœchiométriques valent tous deux 1, $n_0=c_bV_E$. Avant l’équivalence, le bilan de la réaction de titrage donne
+Soient $n_0$ la quantité d’acide introduite et $c_b$ la concentration en ions hydroxyde de la solution titrante. Comme les coefficients stœchiométriques valent tous deux 1, $n_0=c_bV_E$.
+
+Au voisinage de la demi-équivalence, on néglige dans le bilan la quantité de $\mathrm{BH^-}$ due à la réaction de $\mathrm{BH_2}$ avec l’eau. Les ions hydroxyde versés sont entièrement consommés. Le bilan de la réaction de titrage donne
 
 $$
 n(\mathrm{BH^-}) = c_bV
@@ -176,7 +180,7 @@ La plus petite pipette jaugée a un volume de $1{,}0\ \mathrm{mL}$. **Une diluti
 
 #### Solution
 
-La méthanamine porte déjà un groupe méthyle lié à l’azote. Les deux préfixes $N$ indiquent que deux autres groupes méthyle sont liés à ce même azote. La formule est $(\mathrm{CH_3})_3\mathrm{N}$. C’est la **molécule B**.
+La méthanamine porte déjà un groupe méthyle lié à l’azote. « Diméthyl » désigne deux groupes méthyle supplémentaires et « N,N » précise qu’ils sont tous deux liés à l’azote. La formule est $(\mathrm{CH_3})_3\mathrm{N}$. C’est la **molécule B**.
 
 ### Q15
 
@@ -239,6 +243,8 @@ La flèche va du rubidium 87 au strontium 87. Le nombre de masse se conserve et 
 $$
 \boxed{{}^{87}_{37}\mathrm{Rb} \longrightarrow {}^{87}_{38}\mathrm{Sr} + {}^{0}_{-1}\mathrm{e}}
 $$
+
+Cette écriture simplifiée omet l’antineutrino électronique également émis, qui ne porte aucune charge électrique et ne contient aucun nucléon.
 
 ### Q3
 
@@ -502,7 +508,9 @@ $$
 \boxed{\tau \simeq 2{,}4\times10^{-3}\ \mathrm{s}}
 $$
 
-À $5\tau$, la vitesse vaut une fraction $1-\mathrm{e}^{-5}$ de sa valeur limite, soit environ $99{,}3\ \%$. Pendant ces $1{,}2\times10^{-2}\ \mathrm{s}$, la distance parcourue est au plus $5\tau v_{\mathrm{lim}}$, soit environ $6{,}5\times10^{-5}\ \mathrm{m}$. Cette distance est négligeable devant les $15\ \mathrm{cm}$ du tube. **La vitesse est pratiquement égale à sa valeur limite sur la quasi-totalité de la chute.**
+À $5\tau$, la vitesse vaut une fraction $1-\mathrm{e}^{-5}$ de sa valeur limite, soit environ $99{,}3\ \%$.
+
+Pendant ces $1{,}2\times10^{-2}\ \mathrm{s}$, la distance parcourue est au plus $5\tau v_{\mathrm{lim}}$, soit environ $6{,}5\times10^{-5}\ \mathrm{m}$. Cette distance est négligeable devant les $15\ \mathrm{cm}$ du tube. **La vitesse est pratiquement égale à sa valeur limite sur la quasi-totalité de la chute.**
 
 ## Bilan
 

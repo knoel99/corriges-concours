@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette épreuve de biochimie, biologie et biotechnologies dure 3 heures. Elle examine trois aspects du cancer du col de l’utérus. Les questions Q1 à Q3 décrivent la perte de contrôles du cycle cellulaire après une infection par un HPV. Les questions Q4 à Q8 relient le métabolisme énergétique à l’imagerie TEP. Les questions Q9 à Q15 mobilisent un dosage enzymatique et un modèle d’immunité cellulaire pour étudier deux stratégies thérapeutiques. Enfin, Q16 demande un argumentaire sur la vaccination.
@@ -160,7 +162,7 @@ Le cliché montre aussi un foyer sombre marqué « Ganglions ». **C’est le ti
 
 #### Solution
 
-La LDH catalyse la réduction du pyruvate en lactate. Au cours de cette réaction, le $\mathrm{NADH,H}^{+}$ est consommé et converti en $\mathrm{NAD}^{+}$. La grandeur suivie est l’absorbance à 340 nm, où la forme réduite du coenzyme présente un pic d’absorption. **Puisque la concentration en $\mathrm{NADH,H}^{+}$ baisse au cours du temps, l’absorbance baisse si la LDH est active.**
+La LDH catalyse la réduction du pyruvate en lactate. Au cours de cette réaction, le $\mathrm{NADH,H}^{+}$ est consommé et converti en $\mathrm{NAD}^{+}$. À 340 nm, la forme réduite du coenzyme présente un pic d’absorption spécifique. L’absorption de la forme oxydée est négligeable à cette longueur d’onde. **Puisque la concentration en $\mathrm{NADH,H}^{+}$ baisse au cours du temps, l’absorbance baisse si la LDH est active.**
 
 ### Q10
 
@@ -253,7 +255,7 @@ Le document 6 indique une activité supérieure à $1\,000\,\mathrm{UI\cdot L^{-
 
 #### Solution
 
-Le document 3 montre que les cellules cancéreuses utérines étudiées consomment plus de glucose et produisent 42 unités arbitraires de lactate, contre 0 pour les cellules non cancéreuses. La production de lactate traduit le recours à la fermentation lactique. Le document 2 attribue à la LDH l’étape qui transforme le pyruvate en lactate et rend du $\mathrm{NAD}^{+}$ disponible pour la glycolyse. Ce recyclage du coenzyme permet de maintenir la synthèse d’ATP par la voie fermentaire.
+Le document 3 montre que les cellules cancéreuses utérines étudiées consomment plus de glucose et produisent 42 unités arbitraires de lactate, contre 0 pour les cellules non cancéreuses. La production de lactate traduit le recours à la fermentation lactique. À surface de culture égale, leur consommation de dioxygène est plus faible mais non nulle (Q5). La voie oxydative est donc moins sollicitée, mais elle pourrait encore fournir de l’ATP si la fermentation était freinée. Le document 2 attribue à la LDH l’étape qui transforme le pyruvate en lactate et rend du $\mathrm{NAD}^{+}$ disponible pour la glycolyse. Ce recyclage du coenzyme permet de maintenir la synthèse d’ATP par la voie fermentaire.
 
 Si un médicament inhibe la LDH dans les cellules tumorales, la régénération du $\mathrm{NAD}^{+}$ par cette voie diminue. La glycolyse peut ralentir, la contribution fermentaire à la production d’ATP peut baisser et les cellules tumorales peuvent disposer de moins d’énergie pour proliférer. **La LDH constitue donc une cible thérapeutique plausible pour limiter ce métabolisme tumoral.**
 
@@ -277,7 +279,7 @@ Une cellule cancéreuse libère des antigènes dans le milieu extracellulaire. U
 
 Les LT8 activés prolifèrent et se différencient en LTc. Un LTc reconnaît à son tour, par le TCR, l’antigène tumoral présenté par le CMH de la cellule cancéreuse. Il sécrète des perforines et provoque la mort de la cellule cible.
 
-**Dans ce modèle, la CPA rend l’antigène reconnaissable pour activer les lymphocytes T, le LT4 participe à l’activation du LT8 et les LTc issus de cette activation détruisent les cellules cancéreuses.** Ces actions successives expliquent la nécessité de leur coopération.
+**Dans ce modèle, la CPA rend l’antigène reconnaissable pour activer les lymphocytes T, le LT4 participe à l’activation du LT8 et les LTc issus de cette activation détruisent les cellules cancéreuses.** Sans l’aide du LT4, par exemple, le LT8 reconnaîtrait encore l’antigène présenté par la CPA, mais il lui manquerait le second signal d’activation représenté. La formation des LTc nécessaires à la lyse dépend donc de cette coopération.
 
 ### Q15
 
@@ -289,24 +291,24 @@ Les LT8 activés prolifèrent et se différencient en LTc. Un LTc reconnaît à 
 
 #### Solution
 
-Les traits représentent les liaisons spécifiques. Le complexe formé par l’antigène tumoral et le CMH est porté par la cellule tumorale.
+Les traits verticaux représentent les membranes des deux cellules et les traits horizontaux les liaisons spécifiques. Le complexe formé par l’antigène tumoral et le CMH est porté par la cellule tumorale.
 
 **En l’absence d’anticorps thérapeutiques**
 
 ```text
-LTc                                   Cellule tumorale
-TCR ───────────────────────────────── antigène tumoral–CMH
-PD-1 ──────────────────────────────── PD-L1
+LTc │                                              │ Cellule tumorale
+    │ TCR ─────────────────── antigène tumoral–CMH │
+    │ PD-1 ───────────────────────────────── PD-L1 │
 ```
 
-La première liaison correspond à la reconnaissance de la cellule tumorale. La seconde liaison transmet un signal inhibiteur au LTc. **Le LTc reconnaît la cellule, mais son action cytotoxique est freinée.**
+La première liaison correspond à la reconnaissance de la cellule tumorale. La seconde liaison transmet un signal inhibiteur au LTc. **Le LTc est alors inactivé et ne détruit pas la cellule reconnue.** Le blocage partiel décrit dans l’énoncé concerne la réponse immunitaire dans son ensemble.
 
 **En présence d’anticorps thérapeutiques**
 
 ```text
-LTc                                   Cellule tumorale
-TCR ───────────────────────────────── antigène tumoral–CMH
-PD-1 libre     anticorps anti-PD-L1 ─ PD-L1
+LTc │                                              │ Cellule tumorale
+    │ TCR ─────────────────── antigène tumoral–CMH │
+    │ PD-1 libre     anticorps anti-PD-L1 ── PD-L1 │
 ```
 
 L’anticorps occupe PD-L1 à la surface de la cellule tumorale et empêche la liaison avec PD-1. Le TCR reste lié au complexe antigène–CMH. **Le signal d’inhibition est levé et le LTc peut retrouver son activité cytotoxique et libérer des perforines.**

@@ -4,25 +4,27 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2025 — centres étrangers groupe 1 (code 25GENMATG11, durée 2 h 00, 100 points, 7 pages). Calculatrice avec mode examen actif (ou « type collège ») autorisée, dictionnaire interdit. Le sujet comporte **cinq exercices indépendants**, à traiter dans l'ordre de son choix : exercice 1 (20 points), exercice 2 (19 points), exercice 3 (21 points), exercice 4 (21 points), exercice 5 (19 points).
 
 **Découpage et notions mobilisées** :
 
-- **Exercice 1** (QCM, 5 questions) : décomposition en produit de facteurs premiers, lecture d'une formule de tableur après étirement, rapport d'une homothétie, identité remarquable $a^2 - b^2$, longueur dans un triangle (Pythagore ou trigonométrie) ;
+- **Exercice 1** (QCM, 5 questions) : décomposition en produit de facteurs premiers, lecture d'une formule de tableur après étirement, rapport d'une homothétie, identité remarquable $a^2 - b^2$, cosinus dans un triangle rectangle ;
 - **Exercice 2** (statistiques et grandeurs composées) : moyenne et médiane d'une série, probabilité sur un tirage équiprobable, volume d'un pavé droit, masse volumique $\rho = \frac{m}{V}$ et comparaison ;
-- **Exercice 3** (programme de calcul et fonction affine) : exécution pas à pas, expression littérale en fonction du nombre de départ $x$, résolution d'équation du premier degré, représentation graphique d'une droite ;
-- **Exercice 4** (géométrie puis proportionnalité) : théorème de Pythagore, réciproque du théorème de Thalès et théorème de Thalès, aire d'un triangle rectangle, comparaison de ratios, proportionnalité d'une répartition surfacique, calcul d'un coût total ;
+- **Exercice 3** (programme de calcul et fonction affine) : exécution pas à pas, expression littérale en fonction du nombre de départ $x$, résolution d'équation du premier degré, représentation graphique d'une fonction affine ;
+- **Exercice 4** (géométrie puis proportionnalité) : théorème de Pythagore, parallélisme, théorème de Thalès, aire d'un triangle rectangle, comparaison de ratios, proportionnalité d'une répartition surfacique, calcul d'un coût total ;
 - **Exercice 5** (probabilités, dénombrement et algorithmique) : univers équiprobable d'un digicode lettre-chiffre, probabilités d'un événement, nombres premiers parmi les chiffres, dénombrement et durée, sécurité d'un code, lecture d'un programme par blocs.
 
-**Difficulté et gestion du temps** : 2 h pour 100 points répartis en cinq exercices inégaux (20/19/21/21/19), soit environ 20 à 25 minutes par exercice. L'exercice 1 est un QCM rapide (environ 2 minutes par question) : on enchaîne sans justification. L'exercice 2 enchaîne des calculs directs. L'exercice 3 est très court si l'on pose directement $x$. L'exercice 4 concentre la difficulté géométrique en partie A (Pythagore → Thalès → aire, chaîne classique où chaque résultat sert au suivant) et du calcul proportionnel en partie B. L'exercice 5 est rapide hormis la lecture du programme de la Q6. **Questions abordables à ne pas laisser passer** : tout l'exercice 1 (QCM), les Q1 à Q4a de l'exercice 2, les Q1 à Q4b de l'exercice 3, la partie B de l'exercice 4, les Q1 à Q5b de l'exercice 5.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (capture du tableur et figures de l'exercice 1, triangle TER, les trois graphiques de la Q5 de l'exercice 3, la figure de l'exercice 4, le programme de la Q6 de l'exercice 5). Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; rien n'est inventé (limite détaillée dans la revue).
+**Difficulté et gestion du temps** : 2 h pour 100 points répartis en cinq exercices inégaux (20/19/21/21/19), soit environ 20 à 25 minutes par exercice. L'exercice 1 est un QCM rapide (environ 2 minutes par question) : on enchaîne sans justification. L'exercice 2 enchaîne des calculs directs. L'exercice 3 est très court si l'on pose directement $x$. L'exercice 4 concentre la difficulté géométrique en partie A (Pythagore, puis preuve du parallélisme pour appliquer Thalès et calculer l'aire) et du calcul proportionnel en partie B. L'exercice 5 est rapide hormis la lecture du programme de la Q6. **Questions abordables à ne pas laisser passer** : tout l'exercice 1 (QCM), les Q1 à Q4a de l'exercice 2, les Q1 à Q4b de l'exercice 3, la partie B de l'exercice 4, les Q1 à Q5b de l'exercice 5.
 
 ## Exercice 1 (20 points) — questionnaire à choix multiple
 
-Pour chaque question, une seule réponse est exacte ; aucune justification n'est demandée sur la copie. **Rappel de cours** : un nombre premier n'a que deux diviseurs (1 et lui-même) ; dans un tableur, étirer une formule décale les références relatives d'autant de colonnes (ou de lignes) que l'étirement ; le rapport d'une homothétie de centre O est $k = \frac{\text{longueur image}}{\text{longueur antécédent}}$, négatif si l'image et l'antécédent sont de part et d'autre de O ; l'identité $a^2 - b^2 = (a-b)(a+b)$ sert à factoriser.
+Pour chaque question, une seule réponse est exacte ; aucune justification n'est demandée sur la copie. **Rappel de cours** : un nombre premier n'a que deux diviseurs (1 et lui-même) ; dans un tableur, étirer une formule décale les références relatives d'autant de colonnes (ou de lignes) que l'étirement ; l'identité $a^2 - b^2 = (a-b)(a+b)$ sert à factoriser.
+
+Dans une homothétie de centre O, on obtient le rapport au signe près en divisant une longueur de l'image par la longueur correspondante de la figure de départ. Le rapport est positif si un sommet et son image sont sur la même demi-droite d'origine O, négatif s'ils sont de part et d'autre de O.
 
 ### Q1
 > [!INDICATION]
@@ -53,40 +55,42 @@ $$
 > Que devient la référence `A1` lorsqu'on étire la formule de A2 d'une colonne vers la droite ?
 
 > [!INDICATION]
-> La cellule B2 calcule alors $-4 \times B_1 - 12$ : quelle valeur de $B_1$ est affichée sur la capture du tableur ?
+> Quelle valeur faut-il lire dans la cellule `B1` pour effectuer le calcul ?
 
 #### Solution
 
-**Méthode** : l'étirement décale la référence relative d'une colonne : B2 contient `=−4∗B1−12` et affiche
+L'étirement décale la référence relative d'une colonne vers la droite. La formule `=-4*A1-12` devient `=-4*B1-12`.
+
+On lit 5 dans la cellule `B1`. La valeur affichée en `B2` est donc
 
 $$
--4 \times B_1 - 12.
+-4 \times 5 - 12 = \boxed{-32}.
 $$
 
-La valeur de $B_1$ se lit sur la capture d'écran du tableur (image non lisible dans l'extraction textuelle) : la bonne réponse est celle qui vaut $-4 \times B_1 - 12$. Cette valeur n'étant pas déductible du texte seul, elle n'est pas inventée ici (limite signalée dans la revue).
+**Réponse A.**
 
 > [!METHODE]
-> Dans un tableur, une référence relative (A1) suit la cellule recopiée ; une référence absolue ($A$1) ne bouge pas. Ici, pas de $, donc la référence devient B1 en B2.
+> Dans un tableur, une référence relative comme `A1` se décale quand on recopie la formule. Une référence absolue comme `$A$1` reste fixe.
 
 ### Q3
 > [!INDICATION]
 > Comment calcule-t-on le rapport d'une homothétie de centre O ? Quel est le rôle de la position de O par rapport aux deux carrés ?
 
 > [!INDICATION]
-> Mesurer le côté du carré B et celui du carré A sur la figure, faire le quotient, et donner le signe négatif si O est entre les deux carrés.
+> Comparer les diagonales horizontales en comptant les grands carreaux. Repérer ensuite les sommets gauches des deux carrés par rapport à O.
 
 #### Solution
 
-**Méthode** : le rapport $k$ vaut
+Le sommet gauche du carré A et son image, le sommet gauche du carré B, sont sur la même demi-droite d'origine O. Le rapport est donc positif. Sur le quadrillage, la diagonale horizontale mesure 2 grands carreaux pour A et 4 pour B.
 
 $$
-k = \frac{\text{côté de B}}{\text{côté de A}},
+k = \frac{4}{2} = \boxed{2}.
 $$
 
-négatif si A et B sont de part et d'autre de O, positif sinon. La mesure des côtés se fait sur la figure (image non lisible dans l'extraction textuelle) : la bonne réponse est $\pm\frac{\text{côté de B}}{\text{côté de A}}$ avec le signe lu sur la figure. Valeur non inventée ici (limite signalée dans la revue).
+**Réponse D.**
 
 > [!PIEGE]
-> Le signe compte autant que la valeur absolue : une homothétie de rapport $-2$ agrandit (×2) et retourne par rapport à O ; ne pas confondre $-2$ et $-\frac{1}{2}$, qui inverse le rôle des carrés.
+> Diviser la longueur sur l'image B par celle sur le carré de départ A. En inversant le quotient, on obtient le rapport qui transforme B en A.
 
 ### Q4
 > [!INDICATION]
@@ -106,21 +110,45 @@ Vérification des autres réponses : B vaut $16x^2 - 1$ ; C vaut $4x^2 - 4$ ; D 
 
 ### Q5
 > [!INDICATION]
-> Le triangle TER est-il rectangle ? Si oui, quel théorème relie ses trois côtés ?
+> Où est l'angle droit du triangle TER ? Quel côté est l'hypoténuse ?
 
 > [!INDICATION]
-> Sinon, avec un angle et un côté connus, quelle formule de trigonométrie (cosinus, sinus, tangente) fait intervenir RE ?
+> Par rapport à l'angle en E, quel rôle joue [RE] ? Quel rapport trigonométrique relie RE à TE ?
 
 #### Solution
 
-**Méthode** : on repère d'abord l'angle droit sur la figure (image non lisible dans l'extraction textuelle). Si le triangle TER est rectangle, le théorème de Pythagore relie les trois côtés ; sinon, le cosinus, le sinus ou la tangente de l'angle connu relie RE aux deux autres côtés. On calcule RE et on arrondit au centième de cm. Les données numériques du triangle n'étant pas dans le texte, la valeur n'est pas inventée ici (limite signalée dans la revue).
+Le triangle TER est rectangle en R. Pour l'angle $\widehat{TER} = 39^\circ$, le côté adjacent est [RE] et l'hypoténuse est [TE], de longueur 7,4 cm.
+
+$$
+\begin{aligned}
+\cos(39^\circ) &= \frac{RE}{TE}\\
+RE &= 7{,}4 \times \cos(39^\circ)\\
+&\approx \boxed{5{,}75\ \text{cm}}.
+\end{aligned}
+$$
+
+**Réponse B.**
 
 > [!PIEGE]
-> Avant d'appliquer Pythagore, vérifier que RE est bien l'hypoténuse (ou un côté de l'angle droit) : l'angle droit peut être en T, en E ou en R, et la formule change.
+> Le sinus de l'angle en E ferait intervenir le côté opposé [TR]. Régler la calculatrice en degrés avant de faire le calcul.
 
 ## Exercice 2 (19 points) — masses et masses volumiques de colis
 
-Données de l'énoncé : masses (kg) — A : 4 ; B : 9 ; C : 2 ; D : 7 ; E : 11. Dimensions (m) — A : $0{,}4 \times 0{,}3 \times 0{,}5$ ; B : $0{,}5 \times 0{,}4 \times 0{,}8$ ; C : $0{,}3 \times 0{,}1 \times 0{,}5$ ; D : $0{,}4 \times 0{,}3 \times 0{,}7$ ; E : $0{,}5 \times 0{,}4 \times 0{,}6$. **Rappel de cours** : la moyenne d'une série est $\frac{\text{somme des valeurs}}{\text{effectif total}}$ ; la médiane d'une série triée de $n$ valeurs est la valeur de rang $\frac{n+1}{2}$ si $n$ est impair (moyenne des deux valeurs centrales si $n$ est pair) ; dans une situation d'équiprobabilité, $P(\text{événement}) = \frac{\text{effectif favorable}}{\text{effectif total}}$ ; le volume d'un pavé droit est $V = L \times l \times h$ ; la masse volumique est $\rho = \frac{m}{V}$.
+Données de l'énoncé : masses (kg) — A : 4 ; B : 9 ; C : 2 ; D : 7 ; E : 11.
+
+Dimensions (m)
+
+- A : $0{,}4 \times 0{,}3 \times 0{,}5$ ;
+- B : $0{,}5 \times 0{,}4 \times 0{,}8$ ;
+- C : $0{,}3 \times 0{,}1 \times 0{,}5$ ;
+- D : $0{,}4 \times 0{,}3 \times 0{,}7$ ;
+- E : $0{,}5 \times 0{,}4 \times 0{,}6$.
+
+**Rappel de cours** : la moyenne d'une série est $\frac{\text{somme des valeurs}}{\text{effectif total}}$ ; la médiane d'une série triée de $n$ valeurs est la valeur de rang $\frac{n+1}{2}$ si $n$ est impair (moyenne des deux valeurs centrales si $n$ est pair).
+
+Dans une situation d'équiprobabilité, $P(\text{événement}) = \frac{\text{effectif favorable}}{\text{effectif total}}$.
+
+Le volume d'un pavé droit est $V = L \times l \times h$ ; la masse volumique est $\rho = \frac{m}{V}$.
 
 ### Q1
 > [!INDICATION]
@@ -154,7 +182,7 @@ $$
 **Interprétation** : au moins la moitié des colis ont une masse inférieure ou égale à 7 kg, et au moins la moitié une masse supérieure ou égale à 7 kg.
 
 > [!METHODE]
-> Médiane = valeur qui partage la série ordonnée en deux effectifs égaux (au moins la moitié des valeurs en dessous, au moins la moitié au-dessus) ; ne pas confondre avec la moyenne.
+> Pour vérifier une médiane, compter les valeurs inférieures ou égales à cette médiane, puis les valeurs supérieures ou égales. Chaque groupe doit contenir au moins la moitié de l'effectif. Ici, la masse de 7 kg compte dans les deux groupes.
 
 ### Q3
 > [!INDICATION]
@@ -169,7 +197,7 @@ Les colis A (4 kg), C (2 kg) et D (7 kg) ont une masse inférieure à 8 kg : 3 c
 
 $$
 \begin{aligned}
-P(\text{« masse < 8 kg »}) &= \frac{3}{5}\\
+P(\text{masse} < 8\ \text{kg}) &= \frac{3}{5}\\
 &= \boxed{0{,}6}.
 \end{aligned}
 $$
@@ -247,7 +275,9 @@ $$
 
 ## Exercice 3 (21 points) — programme de calcul
 
-Programme : choisir un nombre ; multiplier par $-2$ ; ajouter 4 ; multiplier par 4. **Rappel de cours** : pour exécuter un programme de calcul avec une lettre $x$, on remplace le nombre par $x$ à chaque étape et on simplifie ; une fonction de la forme $f(x) = ax + b$ est affine, sa représentation graphique est une droite de coefficient directeur $a$ et d'ordonnée à l'origine $b$ ; l'abscisse à l'origine se lit où $f(x) = 0$.
+Programme : choisir un nombre ; multiplier par $-2$ ; ajouter 4 ; multiplier par 4. **Rappel de cours** : pour exécuter un programme de calcul avec une lettre $x$, on remplace le nombre par $x$ à chaque étape et on simplifie.
+
+Une fonction de la forme $f(x) = ax + b$ est affine, sa représentation graphique est une droite de coefficient directeur $a$ et d'ordonnée à l'origine $b$. L'équation $f(x) = 0$ donne les abscisses des points où la droite rencontre l'axe des abscisses.
 
 ### Q1
 > [!INDICATION]
@@ -328,6 +358,8 @@ $$
 
 #### Solution
 
+D'après la question 3, obtenir 4 revient à résoudre l'équation de la question 4a.
+
 $$
 \boxed{\text{Le nombre de départ à choisir est } \frac{3}{2} = 1{,}5.}
 $$
@@ -357,14 +389,20 @@ x &= 2.
 \end{aligned}
 $$
 
-**Parmi les trois représentations proposées, la bonne est la droite décroissante passant par $(0 ; 16)$ et $(2 ; 0)$.** (Les trois graphiques étant des images non lisibles dans l'extraction textuelle, le numéro de la représentation n'est pas déduit du texte — limite signalée dans la revue.)
+**Seule la représentation graphique 3** passe par les deux points $(0\,;16)$ et $(2\,;0)$. La droite 1 monte de gauche à droite et la droite 2 coupe l'axe des ordonnées en 8.
 
 > [!METHODE]
-> Pour reconnaître la courbe d'une fonction affine : c'est toujours une droite ; le signe de $a$ donne le sens de variation, $b = f(0)$ donne le point d'ordonnée à l'origine, et $f(x)=0$ donne le point d'abscisse à l'origine.
+> Pour reconnaître la droite représentant $f(x)=ax+b$, on peut repérer deux de ses points. Le premier est $(0\,;b)$. Si $a$ est non nul, on trouve le point d'intersection avec l'axe des abscisses en résolvant $f(x)=0$.
 
 ## Exercice 4 (21 points) — champ triangulaire et mélange de graines
 
-Partie A : étude géométrique du terrain (questions QA1 à QA3). Partie B : étude du prix du mélange de graines (questions QB1 à QB3). Les parties sont indépendantes. Données : triangle ABC rectangle en B ; C, E, A alignés ; C, D, B alignés ; AB = 600 m ; BC = 450 m ; CD = 270 m ; la figure porte CE = 450 m. **Rappel de cours** : théorème de Pythagore ($AC^2 = AB^2 + BC^2$ dans un triangle rectangle en B) ; théorème de Thalès (si (ED) ∥ (AB), alors $\frac{DE}{AB} = \frac{CD}{CB} = \frac{CE}{CA}$) et sa réciproque (si $\frac{CD}{CB} = \frac{CE}{CA}$, alors (ED) ∥ (AB)) ; aire d'un triangle rectangle $= \frac{1}{2} \times \text{côté} \times \text{côté}$ ; dans un agrandissement/réduction de rapport $k$, les aires sont multipliées par $k^2$ ; un ratio $a:b:c$ se simplifie en divisant par le PGCD ; deux répartitions sont proportionnelles si les fractions correspondantes sont égales.
+Partie A : étude géométrique du terrain (questions QA1 à QA3). Partie B : étude du prix du mélange de graines (questions QB1 à QB3). Les parties sont indépendantes. Données : triangle ABC rectangle en B ; C, E, A alignés ; C, D, B alignés ; AB = 600 m ; BC = 450 m ; CD = 270 m. La figure marque un angle droit en D entre [DC] et [DE].
+
+**Rappel de cours** : théorème de Pythagore ($AC^2 = AB^2 + BC^2$ dans un triangle rectangle en B).
+
+Deux droites perpendiculaires à une même droite sont parallèles. Dans le triangle CAB, si D appartient à [CB], E à [CA] et (ED) est parallèle à (AB), le théorème de Thalès donne $\frac{DE}{AB} = \frac{CD}{CB} = \frac{CE}{CA}$.
+
+L'aire d'un triangle rectangle est la moitié du produit des longueurs des deux côtés de l'angle droit. Dans un agrandissement ou une réduction de rapport $k$, les aires sont multipliées par $k^2$ ; un ratio $a:b:c$ se simplifie en divisant par le PGCD ; deux répartitions sont proportionnelles si les fractions correspondantes sont égales.
 
 ### QA1
 > [!INDICATION]
@@ -389,22 +427,16 @@ $$
 
 ### QA2a
 > [!INDICATION]
-> Dans le triangle CAB, D est sur [CB] et E sur [CA] : calculer $\frac{CD}{CB}$ et $\frac{CE}{CA}$.
+> Repérer les angles droits en B et en D. À quelle droite (AB) et (ED) sont-elles toutes deux perpendiculaires ?
 
 > [!INDICATION]
-> Si les deux rapports sont égaux, quelle réciproque conclut au parallélisme de (ED) et (AB) ?
+> Quelle propriété relie deux droites perpendiculaires à une même droite ?
 
 #### Solution
 
-$$
-\frac{CD}{CB} = \frac{270}{450} = \frac{3}{5}
-$$
+Comme ABC est rectangle en B, $(AB) \perp (BC)$. Le codage en D donne $(ED) \perp (CD)$. Or C, D et B sont alignés, donc (CD) et (BC) désignent la même droite.
 
-$$
-\frac{CE}{CA} = \frac{450}{750} = \frac{3}{5}.
-$$
-
-Les deux rapports sont égaux : d'après la **réciproque du théorème de Thalès**, les droites (ED) et (AB) sont parallèles.
+Les droites (ED) et (AB) sont perpendiculaires à une même droite. Elles sont donc parallèles.
 
 $$
 \boxed{(ED) \parallel (AB).}
@@ -416,8 +448,14 @@ $$
 
 #### Solution
 
+Dans le triangle CAB, D appartient à [CB] et E à [CA]. D'après la question A2a, les droites (ED) et (AB) sont parallèles. Le théorème de Thalès donne donc
+
 $$
-\frac{DE}{AB} = \frac{CD}{CB} = \frac{3}{5}
+\begin{aligned}
+\frac{DE}{AB} &= \frac{CD}{CB}\\
+&= \frac{270}{450}\\
+&= \frac{3}{5}.
+\end{aligned}
 $$
 
 $$
@@ -504,12 +542,12 @@ $$
 \begin{aligned}
 \text{Coût} &= 388{,}80 \times 1{,}40 + 291{,}6 \times 1{,}30 + 243 \times 2{,}10\\
 &= 544{,}32 + 379{,}08 + 510{,}30\\
-&= \boxed{1\,433{,}70\ \text{€}}.
+&= \boxed{1\,433{,}70\ \text{euros}}.
 \end{aligned}
 $$
 
 $$
-1\,433{,}70\ \text{€} \leq 1\,500\ \text{€}
+1\,433{,}70\ \text{euros} \leq 1\,500\ \text{euros}
 $$
 
 **Oui, le budget est suffisant** (il reste $66{,}30$ €).
@@ -519,7 +557,9 @@ $$
 
 ## Exercice 5 (19 points) — digicode
 
-Le code est une lettre (A, B ou C) suivie d'un chiffre (0 à 9). **Rappel de cours** : dans une expérience équiprobable, chaque issue a pour probabilité $\frac{1}{\text{nombre d'issues}}$ ; le nombre de codes possibles se compte par le principe multiplicatif (nombre de lettres × nombre de chiffres) ; un nombre premier est un entier naturel supérieur ou égal à 2 qui n'a que deux diviseurs (1 et lui-même) : parmi les chiffres 0-9, seuls 2, 3, 5 et 7 sont premiers.
+Le code est une lettre (A, B ou C) suivie d'un chiffre (0 à 9). Pour les questions 2 à 4, on suppose que tous les codes possibles sont équiprobables.
+
+**Rappel de cours** : dans une expérience équiprobable, chaque issue a pour probabilité $\frac{1}{\text{nombre d'issues}}$ ; le nombre de codes possibles se compte par le principe multiplicatif (nombre de lettres × nombre de chiffres) ; un nombre premier est un entier naturel supérieur ou égal à 2 qui n'a que deux diviseurs (1 et lui-même) : parmi les chiffres 0-9, seuls 2, 3, 5 et 7 sont premiers.
 
 ### Q1
 > [!INDICATION]
@@ -530,7 +570,7 @@ Le code est une lettre (A, B ou C) suivie d'un chiffre (0 à 9). **Rappel de cou
 Deux codes différents possibles, par exemple :
 
 $$
-\boxed{\text{« A0 » et « B7 »}}
+\boxed{\text{A0 et B7}}
 $$
 
 (tout couple de codes distincts convient).
@@ -544,7 +584,7 @@ $$
 3 lettres équiprobables, une seule est C :
 
 $$
-P(\text{« lettre C »}) = \boxed{\frac{1}{3}}.
+P(\text{lettre C}) = \boxed{\frac{1}{3}}.
 $$
 
 ### Q3
@@ -556,7 +596,7 @@ $$
 10 chiffres équiprobables, un seul est 7 :
 
 $$
-P(\text{« chiffre 7 »}) = \boxed{\frac{1}{10}}.
+P(\text{chiffre 7}) = \boxed{\frac{1}{10}}.
 $$
 
 ### Q4
@@ -565,11 +605,11 @@ $$
 
 #### Solution
 
-Les chiffres premiers sont 2, 3, 5 et 7 : 4 cas favorables sur 10. La lettre n'intervient pas.
+On garde l'hypothèse d'équiprobabilité, car l'énoncé ne précise pas comment la grand-mère tient compte de sa préférence. Les chiffres premiers sont 2, 3, 5 et 7 : 4 cas favorables sur 10. La lettre n'intervient pas.
 
 $$
 \begin{aligned}
-P(\text{« chiffre premier »}) &= \frac{4}{10}\\
+P(\text{chiffre premier}) &= \frac{4}{10}\\
 &= \boxed{\frac{2}{5}}.
 \end{aligned}
 $$
@@ -600,7 +640,7 @@ $$
 150\ \text{s} < 180\ \text{s} = 3\ \text{min}
 $$
 
-**Oui** : en testant tous les codes sans répéter, Léna ouvre la porte en 2 min 30 s, donc en moins de 3 minutes.
+**Oui** : en testant tous les codes sans répéter, Léna ouvre la porte en 2 min 30 s au maximum, donc en moins de 3 minutes.
 
 ### Q5b
 > [!INDICATION]
@@ -619,7 +659,7 @@ $$
 
 #### Solution
 
-**Méthode** : le programme compare la lettre et le chiffre saisis aux valeurs enregistrées, puis affiche le message de la branche correspondante (« code correct » ou « code faux »). Pour B5, c'est la branche « faux » qui s'exécute si (B ; 5) n'est pas le couple attendu. Le programme étant une image non lisible dans l'extraction textuelle, le message exact n'est pas déductible du texte seul et n'est pas inventé ici (limite signalée dans la revue).
+Pour B5, la lettre est bien B, mais le chiffre 5 est différent de 7. Les deux conditions reliées par « et » ne sont donc pas toutes les deux vérifiées. Le programme exécute la branche « sinon » et affiche **« Code faux » pendant 2 secondes**.
 
 ### Q6b
 > [!INDICATION]
@@ -627,21 +667,19 @@ $$
 
 #### Solution
 
-**Méthode** : le code qui permet d'entrer est le couple (lettre ; chiffre) inscrit dans les blocs de comparaison du programme, lisible sur le sujet original. Ce programme étant une image non lisible dans l'extraction textuelle, le code n'est pas déductible du texte seul et n'est pas inventé ici (limite signalée dans la revue).
+Le programme affiche « Code correct » lorsque la lettre saisie est B **et** que le chiffre saisi est 7. Le code est donc **B7**.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- **QCM (exercice 1)** : décomposition en facteurs premiers (facteurs tous premiers, produit vérifié) ; tableur (étirement → références relatives décalées) ; homothétie (rapport = quotient des longueurs, signe selon la position de O) ; factorisation par $a^2 - b^2$ ; longueur dans un triangle (Pythagore si rectangle, sinon trigo).
+- **QCM (exercice 1)** : décomposition en facteurs premiers (facteurs tous premiers, produit vérifié) ; tableur (étirement → références relatives décalées) ; homothétie (quotient des longueurs, puis signe selon la position du sommet et de son image par rapport à O) ; factorisation par $a^2 - b^2$ ; cosinus dans un triangle rectangle (côté adjacent divisé par l'hypoténuse).
 - **Statistiques et grandeurs (exercice 2)** : moyenne = somme/effectif ; médiane = valeur centrale de la série triée ; probabilité = favorable/total en équiprobabilité ; volume du pavé $L \times l \times h$ ; masse volumique $\rho = m/V$, et comparaison de deux masses volumiques (et non de deux masses).
-- **Programme de calcul et affine (exercice 3)** : exécution pas à pas avec un nombre puis avec $x$ ; expression littérale ; équation du premier degré (isoler $x$) ; courbe d'une affine = droite, sens donné par le signe de $a$, points remarquables $f(0)$ et $f(x)=0$.
-- **Géométrie (exercice 4, partie A)** : Pythagore dans le triangle rectangle ; réciproque de Thalès pour prouver un parallélisme ; Thalès pour calculer une longueur ; aire = $\frac{1}{2} \times$ base $\times$ hauteur (ou aires × $k^2$).
-- **Proportionnalité et ratios (exercice 4, partie B)** : comparer des ratios par les fractions ou après simplification ; répartition prescrite pour une surface de référence → coefficient $\frac{S}{S_{\text{réf}}}$ ; coût = $\sum \text{masse} \times \text{prix au kg}$.
+- **Programme de calcul et affine (exercice 3)** : exécution pas à pas avec un nombre puis avec $x$ ; expression littérale ; équation du premier degré (isoler $x$) ; courbe d'une affine = droite, sens donné par le signe de $a$, intersection avec l'axe des ordonnées en $(0\,;16)$ et avec l'axe des abscisses en $(2\,;0)$ pour la fonction de l'exercice.
+- **Géométrie (exercice 4, partie A)** : Pythagore dans le triangle rectangle ; parallélisme de deux droites perpendiculaires à une même droite ; Thalès pour calculer une longueur ; aire = $\frac{1}{2} \times$ base $\times$ hauteur (ou aires × $k^2$).
+- **Proportionnalité et ratios (exercice 4, partie B)** : comparer des ratios par les fractions ou après simplification ; répartition prescrite pour une surface de référence → coefficient $\frac{S}{S_{\text{réf}}}$ ; coût total obtenu en additionnant les produits des masses par les prix au kg.
 - **Probabilités et digicode (exercice 5)** : univers équiprobable de 30 codes ; principe multiplicatif ($3 \times 10$) ; probabilité d'un chiffre premier ($\frac{4}{10} = \frac{2}{5}$) ; temps de test systématique ($30 \times 5 = 150$ s) ; sécurité d'un code = taille de l'espace des clés et essais autorisés ; lecture d'un programme par blocs de comparaison.
 
-**Pré-requis à revoir** : calcul fractionnaire et décimal (arrondis), décomposition en facteurs premiers, tableur (références relatives), identités remarquables, statistiques (moyenne, médiane), probabilités sur univers fini, volumes, Pythagore, Thalès et réciproque, fonctions affines et leur représentation graphique, proportionnalité, lecture de programmes par blocs.
+**Pré-requis à revoir** : calcul fractionnaire et décimal (arrondis), décomposition en facteurs premiers, tableur (références relatives), identités remarquables, statistiques (moyenne, médiane), probabilités sur univers fini, volumes, cosinus, Pythagore, parallélisme, Thalès, fonctions affines et leur représentation graphique, proportionnalité, lecture de programmes par blocs.
 
-**Questions classiques transposables à d'autres sujets** : QCM de l'exercice 1 (notamment $a^2-b^2$ et le tableur) ; moyenne/médiane/probabilité de l'exercice 2 ; programme de calcul avec $x$ et équation de l'exercice 3 ; chaîne Pythagore → Thalès → aire de l'exercice 4 partie A ; répartition proportionnelle et budget de la partie B ; digicode et nombres premiers de l'exercice 5.
-
-**Limites** : les questions appuyées sur des images non lisibles dans le texte (capture du tableur et figures de l'exercice 1 Q2, Q3, Q5 ; graphiques de la Q5 de l'exercice 3 ; cote CE sur la figure de l'exercice 4 ; programme de la Q6 de l'exercice 5) ont été traitées par la méthode, avec les réponses déductibles du texte ; aucune valeur non lisible n'a été inventée. La revue détaille ces limites.
+**Questions classiques transposables à d'autres sujets** : QCM de l'exercice 1 (notamment $a^2-b^2$ et le tableur) ; moyenne/médiane/probabilité de l'exercice 2 ; programme de calcul avec $x$ et équation de l'exercice 3 ; calcul d'une aire à l'aide du théorème de Thalès (exercice 4, partie A) ; répartition proportionnelle et budget de la partie B ; digicode et nombres premiers de l'exercice 5.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de 3 h 30 demande de traiter les deux parties sur des copies séparées. Le sujet prévoit 2 h 30 pour les sciences de l’ingénieur et 1 h pour les sciences physiques. La calculatrice en mode examen ou sans mémoire est autorisée. Les documents réponses DR1 à DR3, où figurent notamment deux programmes et un chronogramme, sont à rendre.
@@ -18,7 +20,7 @@ Les deux exercices de physique sont indépendants. Le premier fait passer d’un
 
 ## Sous-partie 1 — Capacité de vol du catamaran et stabilité
 
-En mouvement rectiligne à vitesse constante, la résultante des forces est nulle. On peut projeter le bilan sur l’axe vertical pour étudier le sustentement. À vitesse relative donnée, la portance de chaque foil est proportionnelle à sa surface et à son coefficient de portance. Pour le réglage du vol, on compare sur une courbe la cote finale à la consigne et on examine la réponse pendant la montée. L’altitude du foil et l’assiette du bateau peuvent varier de manière distincte.
+En mouvement rectiligne à vitesse constante, la résultante des forces est nulle. On peut projeter le bilan sur l’axe vertical pour étudier la sustentation du catamaran. À vitesse relative donnée, la portance de chaque foil est proportionnelle à sa surface et à son coefficient de portance. Pour le réglage du vol, on compare sur une courbe la cote finale à la consigne et on examine la réponse pendant la montée. L’altitude du foil et l’assiette du bateau peuvent varier de manière distincte.
 
 ### Q1.1
 
@@ -45,16 +47,19 @@ La masse du bateau est de 100 kg et celle du pilote de 90 kg, soit une **masse t
 
 #### Solution
 
-Sur le DR1, l’axe $\vec x$ pointe vers l’avant, à gauche, et $\vec z$ vers le haut. On trace les actions suivantes.
+Sur le DR1, l’axe $\vec x$ pointe vers l’avant, à gauche, et $\vec z$ vers le haut. On trace les actions suivantes sur l’ensemble formé par le bateau et son pilote.
 
-| Point d’application | Action | Direction et sens |
-| --- | --- | --- |
-| $G$ | Poids de l’ensemble bateau et pilote, $\vec P$ | Verticale, vers le bas selon $-\vec z$ |
-| $A$ | Portance des deux foils avant, $2\vec F_{z,\mathrm{avant}}$ | Verticale, vers le haut selon $\vec z$ |
-| $A$ | Traînée des deux foils avant, $2\vec F_{x,\mathrm{avant}}$ | Horizontale, vers l’arrière selon $-\vec x$ |
-| $B$ | Portance du foil arrière, $\vec F_{z,\text{arrière}}$ | Verticale, vers le haut selon $\vec z$ |
-| $B$ | Traînée du foil arrière, $\vec F_{x,\text{arrière}}$ | Horizontale, vers l’arrière selon $-\vec x$ |
-| $C$ | Poussée de l’eau sur l’hélice, $\vec F_{\mathrm{eau}\to\mathrm{bateau}}$, de norme $1\,200\ \mathrm N$ | Horizontale, vers l’avant selon $\vec x$ |
+$$
+\begin{array}{c|l|c}
+\text{Point} & \text{Action sur l’ensemble} & \text{Sens sur le DR1} \\ \hline
+G & \text{Poids } \vec P & \downarrow\ (-\vec z) \\
+A & \text{Portance des deux foils avant } 2\vec F_{z,\mathrm{avant}} & \uparrow\ (+\vec z) \\
+A & \text{Traînée des deux foils avant } 2\vec F_{x,\mathrm{avant}} & \rightarrow\ (-\vec x) \\
+B & \text{Portance du foil arrière } \vec F_{z,\text{arrière}} & \uparrow\ (+\vec z) \\
+B & \text{Traînée du foil arrière } \vec F_{x,\text{arrière}} & \rightarrow\ (-\vec x) \\
+C & \text{Poussée de l’eau sur l’hélice } \vec F_{\mathrm{eau}\to\mathrm{bateau}}\ (1\,200\ \mathrm N) & \leftarrow\ (+\vec x)
+\end{array}
+$$
 
 Dans le modèle de vol coque hors de l’eau, les portances équilibrent le poids à vitesse constante. La projection du théorème de la résultante dynamique sur $\vec z$ donne
 
@@ -114,12 +119,15 @@ $$
 
 Le signe d’immersion du DR1 suit la cote verticale. Lorsque les deux portances diminuent, le bateau descend, conformément au signe « − » déjà inscrit. Quand elles augmentent, le bateau monte et la variation de cote est positive. Une augmentation à l’avant combinée à une diminution à l’arrière fait monter le nez du bateau, placé à gauche. Cette rotation est horaire, donc négative selon le DR1. La combinaison inverse donne une rotation antihoraire, donc positive.
 
-| Variation de portance arrière | Variation de portance avant | Variation d’immersion | Sens de basculement |
-| --- | --- | --- | --- |
-| − | − | − | Case masquée |
-| − | + | Case masquée | **−** |
-| + | − | Case masquée | **+** |
-| + | + | **+** | Case masquée |
+$$
+\begin{array}{c|c|c|c}
+\Delta\text{ portance arrière} & \Delta\text{ portance avant} & \Delta\text{ cote} & \text{Basculement}\\ \hline
+- & - & - & \blacksquare \\
+- & + & \blacksquare & \boldsymbol{-} \\
++ & - & \blacksquare & \boldsymbol{+} \\
++ & + & \boldsymbol{+} & \blacksquare
+\end{array}
+$$
 
 > [!METHODE]
 > On demande uniquement les signes dans les cellules ouvertes. Pour vérifier le basculement, placer une flèche verticale au niveau de chacun des foils et dessiner la rotation autour du centre de gravité.
@@ -241,7 +249,7 @@ $$
 
 #### Solution
 
-En associant les extrémités de la plage 0–5 V aux codes 0 et 1023, conformément au repère fourni sur le DR2, on obtient
+Sur 10 bits, le CAN fournit 1 024 codes. Un découpage en 1 024 intervalles égaux donne un quantum de $5/2^{10}\ \mathrm V\simeq4{,}88\ \mathrm{mV}$. Pour le tableau du DR2, on adopte l’étalonnage qui associe 0 V au code 0 et 5 V au code 1023. Le pas entre deux codes vaut alors
 
 $$
 q=\frac{5\ \mathrm V}{2^{10}-1}
@@ -251,13 +259,18 @@ $$
 \boxed{q\simeq4{,}89\times10^{-3}\ \mathrm V}
 $$
 
+Avec les $4{,}66\ \mathrm V$ inscrits sur le DR2 à pleine charge, le quotient $U_\mathrm{CAN}/q$ vaut $953{,}436$, soit 953 après arrondi. En gardant la tension exacte de $56/12\ \mathrm V$ jusqu’au calcul du code, on obtiendrait $954{,}8$, soit 955. On conserve la ligne fournie.
+
 La figure 10 donne environ 50 V à 50 % et 49 V à 30 %. On utilise le rapport $1/12$ du pont diviseur, puis on arrondit $U_\mathrm{CAN}/q$ à l’entier le plus proche, avec la demi-unité arrondie à l’entier supérieur. Les codes issus de la lecture graphique sont des estimations.
 
-| Charge de la batterie | $U_\mathrm{BAT}$ | $U_\mathrm{CAN}$ | Code en sortie du CAN |
-| --- | --- | --- | --- |
-| 100 % (ligne fournie) | 56 V | 4,66 V | 953 |
-| 50 % | ≈ 50 V | ≈ 4,17 V | ≈ 853 |
-| 30 % | ≈ 49 V | ≈ 4,08 V | ≈ 835 |
+$$
+\begin{array}{c|c|c|c}
+\text{Charge} & U_\mathrm{BAT} & U_\mathrm{CAN} & N_\mathrm{CAN} \\ \hline
+100\ \%\ \text{(ligne fournie)} & 56\ \mathrm V & 4{,}66\ \mathrm V & 953 \\
+50\ \% & \simeq 50\ \mathrm V & \simeq 4{,}17\ \mathrm V & \simeq 853 \\
+30\ \% & \simeq 49\ \mathrm V & \simeq 4{,}08\ \mathrm V & \simeq 835
+\end{array}
+$$
 
 > [!METHODE]
 > Arrondir les codes à la fin du calcul en gardant le rapport exact du pont diviseur et la valeur non arrondie du pas. Une petite variation de la tension lue sur la courbe peut alors déplacer le seuil de plusieurs codes.
@@ -272,7 +285,7 @@ La figure 10 donne environ 50 V à 50 % et 49 V à 30 %. On utilise le rapport $
 
 #### Solution
 
-Le code décroît avec la charge. On teste d’abord le seuil le plus bas, puis le seuil de 50 %.
+Quand la batterie se décharge, sa tension diminue et le code du CAN baisse. On teste d’abord le seuil le plus bas, puis le seuil de 50 %.
 
 ```python
 def testBatterie():
@@ -280,12 +293,12 @@ def testBatterie():
     if Ncan <= N30:
         afficherMessage("Charge inférieure à 30 %")
     elif Ncan <= N50:
-        afficherMessage("Charge inférieure à 50 %")
+        afficherMessage("Charge inférieure ou égale à 50 %")
     else:
         afficherMessage("Batterie suffisamment chargée")
 ```
 
-**À chaque mesure, le programme distingue les deux niveaux d’alerte et l’état de charge suffisant.** Les tests incluent le code de chaque seuil.
+**À chaque mesure, le programme distingue les deux niveaux d’alerte et l’état de charge suffisant.** Les tests incluent le code de chaque seuil. Le message « Charge inférieure à 30 % », imposé par le DR2, s’affiche donc aussi lorsque `Ncan == N30`.
 
 > [!METHODE]
 > Pour vérifier les conditions, essayer un code inférieur aux deux seuils, un code compris entre eux, puis un code supérieur aux deux. Vérifier aussi les deux cas d’égalité.
@@ -378,11 +391,14 @@ def comptage_decomptage(N: int) -> int:
 
 Sur chaque intervalle du DR3, quatre périodes correspondent à la fréquence haute et deux à la fréquence basse. On lit la donnée dans l’ordre de transmission suivant.
 
-| Rang transmis | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Poids du bit | $2^0$ | $2^1$ | $2^2$ | $2^3$ | $2^4$ | $2^5$ | $2^6$ | $2^7$ |
-| Nombre de périodes | 4 | 2 | 4 | 4 | 2 | 4 | 2 | 4 |
-| Niveau logique | 1 | 0 | 1 | 1 | 0 | 1 | 0 | 1 |
+$$
+\begin{array}{l|cccccccc}
+\text{Rang transmis} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\ \hline
+\text{Poids du bit} & 2^0 & 2^1 & 2^2 & 2^3 & 2^4 & 2^5 & 2^6 & 2^7 \\
+\text{Nombre de périodes} & 4 & 2 & 4 & 4 & 2 & 4 & 2 & 4 \\
+\text{Niveau logique} & 1 & 0 & 1 & 1 & 0 & 1 & 0 & 1
+\end{array}
+$$
 
 En écrivant le bit de poids fort à gauche, la donnée est **$1010\,1101_2$**, soit **$\mathrm{AD}_{16}$**. Elle contient cinq bits à 1. **Le bit de parité est 1**, ce qui donne six bits à 1 au total.
 
@@ -454,7 +470,21 @@ Dans le repère de l’expérience, un axe est tangent au plan incliné et l’a
 
 #### Solution
 
-Sur le schéma reproduit, placer au point $M$ le **poids $\vec P$**, vertical et orienté vers le bas. La **réaction normale $\vec R$** est perpendiculaire à la pente et dirigée du plan vers le mobile, dans le sens positif de l’axe $Oy$.
+$$
+\begin{array}{l}
+\quad\nearrow\,y\\[-2pt]
+O\\[-2pt]
+\quad\diagdown\\[-2pt]
+\qquad\diagdown\quad\nearrow\,\vec R\\[-2pt]
+\qquad\quad M\\
+\qquad\quad\;\downarrow\;\diagdown\\
+\qquad\quad\,\vec P\quad\diagdown\\[-1pt]
+\qquad\qquad\quad {\scriptstyle\theta}\ \searrow\,x\\
+\hline
+\end{array}
+$$
+
+Le plan fait un angle $\theta=30^\circ$ avec l’horizontale. Au point $M$, on trace le **poids $\vec P$**, vertical et orienté vers le bas. La **réaction normale $\vec R$** est perpendiculaire à la pente et dirigée du plan vers le mobile, dans le sens positif de l’axe $Oy$.
 
 ### Q2
 
@@ -690,7 +720,7 @@ $$
 
 #### Solution
 
-Après la panne, les passagers continuent de chauffer l’air et la conduction reste supposée constante. Pour l’air seul, le bilan sur une heure s’écrit
+Après la panne, les passagers continuent de chauffer l’air et la conduction reste supposée constante. D’après la Q4, l’air représente environ 96 % de la capacité thermique de l’habitacle. On néglige donc en première approximation l’énergie stockée par les autres éléments. Pour l’air seul, le bilan sur une heure s’écrit
 
 $$
 C_\mathrm{air}(T_\text{déf}-T_\mathrm{int})=(P_\mathrm{pass}-\Phi_\mathrm{cond})\,\Delta t
@@ -700,7 +730,7 @@ $$
 T_\text{déf}=T_\mathrm{int}+\frac{(P_\mathrm{pass}-\Phi_\mathrm{cond})\,\Delta t}{C_\mathrm{air}}
 $$
 
-La puissance nette reçue est d’environ $6{,}3\times10^3\ \mathrm W$ pendant $3\,600\ \mathrm s$. Avec la capacité thermique de l’air, l’élévation de température vaut environ $12\ \mathrm K$. On obtient
+La puissance nette reçue est d’environ $6{,}3\times10^3\ \mathrm W$ pendant $3\,600\ \mathrm s$. En conservant le flux non arrondi de la Q3 et la valeur $C_\mathrm{air}=1{,}82\times10^6\ \mathrm{J\,K^{-1}}$ de la Q4, on trouve une élévation de température d’environ $12{,}45\ \mathrm K$. On obtient
 
 $$
 \boxed{T_\text{déf}\simeq32\,^\circ\mathrm C}
@@ -716,4 +746,4 @@ Pour une validation d’exigence, relever la valeur cible et son unité, calcule
 
 Dans une chaîne d’acquisition, distinguer la grandeur physique, la tension conditionnée et le code numérique. Pour une transmission, vérifier la convention de poids des bits, puis compter les temps d’émission et de pause sur une période complète. Dans le cas du catamaran, une période couvre les quatre informations.
 
-Sur un graphique de mécanique, une ordonnée donne une valeur à un instant et une pente donne une variation par unité de temps. Pour un bilan thermique, partir du système isolé, écrire les puissances avec leurs signes, puis choisir l’écriture adaptée à la situation. En régime permanent, la somme des puissances est nulle. Pendant la panne, la puissance nette produit une variation d’énergie interne dont l’effet dépend de la capacité thermique.
+Sur un graphique de mécanique, une ordonnée donne une valeur à un instant et une pente donne une variation par unité de temps. Pour un bilan thermique, délimiter le système étudié, écrire les puissances échangées avec leurs signes, puis choisir l’écriture adaptée à la situation. En régime permanent, la somme des puissances est nulle. Pendant la panne, la puissance nette produit une variation d’énergie interne dont l’effet dépend de la capacité thermique.

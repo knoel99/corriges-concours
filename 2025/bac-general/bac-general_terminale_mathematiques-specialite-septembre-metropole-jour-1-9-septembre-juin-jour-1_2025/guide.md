@@ -1,19 +1,19 @@
-# Bac général Terminale — Mathématiques (spécialité) (septembre) — Métropole jour 1 9 septembre juin, jour 1 2025 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Métropole, 9 septembre 2025, jour 1 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Les quatre exercices sont obligatoires et indépendants. L’épreuve dure quatre heures. Le sujet autorise la calculatrice avec mode examen actif ou une calculatrice sans mémoire de type collège.
 
-| Exercice | Points | Notions mobilisées |
-| --- | ---: | --- |
-| 1 | 5 | Équation différentielle du premier ordre, variations, théorème des valeurs intermédiaires, intégration par parties et valeur moyenne |
-| 2 | 5 | Droites et plans de l’espace, coordonnées, produit scalaire, projeté orthogonal et volumes |
-| 3 | 6 | Récurrence, convergence, point fixe, suite géométrique et boucle Python |
-| 4 | 4 | Dénombrement, probabilités conditionnelles, loi binomiale et espérance |
+- **Exercice 1 (5 points)** — Équation différentielle du premier ordre, variations, théorème des valeurs intermédiaires, intégration par parties et valeur moyenne.
+- **Exercice 2 (5 points)** — Droites et plans de l’espace, coordonnées, produit scalaire, projeté orthogonal et volumes.
+- **Exercice 3 (6 points)** — Récurrence, convergence, point fixe, suite géométrique et boucle Python.
+- **Exercice 4 (4 points)** — Dénombrement, probabilités conditionnelles, loi binomiale et espérance.
 
 Les calculs de dérivée, de coordonnées et d’espérance constituent des points d’entrée directs. Les justifications qui demandent le plus de soin sont l’unicité du seuil de glycémie, l’identification des deux hauteurs et la preuve de minimalité des rangs. Une répartition possible est de consacrer respectivement 55, 55, 65 et 40 minutes aux exercices, puis de garder 25 minutes pour la relecture.
 
@@ -159,10 +159,15 @@ $$
 
 La racine vaut $1{,}5$. Comme le coefficient de $t$ est négatif, la dérivée est positive à gauche et négative à droite. La fonction est donc strictement croissante jusqu’à $1{,}5$ heure, puis strictement décroissante.
 
-| $t$ | $0$ | | $1{,}5$ | | $6$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f'(t)$ | | $+$ | $0$ | $-$ | |
-| $f(t)$ | $1$ | $\nearrow$ | $2{,}5\mathrm e^{-0{,}6}$ | $\searrow$ | $7\mathrm e^{-2{,}4}$ |
+$$
+\begin{array}{c|ccccc}
+t & 0 & & 1{,}5 & & 6 \\ \hline
+f'(t) & & + & 0 & - & \\ \hline
+ & & & 2{,}5\mathrm e^{-0{,}6} & & \\
+f(t) & & \nearrow & & \searrow & \\
+ & 1 & & & & 7\mathrm e^{-2{,}4}
+\end{array}
+$$
 
 **Le maximum est atteint après $1{,}5$ heure et vaut $2{,}5\mathrm e^{-0{,}6}\ \mathrm{g}\cdot\mathrm{L}^{-1}$.**
 
@@ -199,10 +204,13 @@ Sur l’intervalle décroissant, $f(t)<0{,}7$ lorsque $t>\alpha$. La branche cro
 
 À la calculatrice, les deux essais suivants suffisent à déterminer l’arrondi demandé.
 
-| Temps en heures | Glycémie en $\mathrm{g}\cdot\mathrm{L}^{-1}$ | Position par rapport au seuil |
-| --- | --- | --- |
-| $5{,}615$ | $\approx 0{,}700010$ | Au-dessus |
-| $5{,}616$ | $\approx 0{,}699836$ | En dessous |
+$$
+\begin{array}{c|c|c}
+t\ (\mathrm{h}) & f(t)\ (\mathrm{g}\cdot\mathrm{L}^{-1}) & \text{Position} \\ \hline
+5{,}615 & \approx 0{,}700010 & \text{Au-dessus du seuil} \\
+5{,}616 & \approx 0{,}699836 & \text{En dessous du seuil}
+\end{array}
+$$
 
 La décroissance donne $5{,}615<\alpha<5{,}616$. En multipliant les bornes par $60$, on situe le franchissement entre $336{,}9$ et $336{,}96$ minutes. L’arrondi est $337$ minutes. **La personne est en hypoglycémie dès que le temps dépasse ce seuil, situé à environ 5 h 37 min après la fin du repas.**
 
@@ -633,6 +641,8 @@ Si $a\leq2$, la minoration par $2$ montre que $u_n\geq a$ à chaque rang. Le rai
 
 **Dans le modèle de calcul exact, `rang(a)` renvoie un résultat exactement pour $a\in]2\,;\,+\infty[$.**
 
+Pour observer l’effet des arrondis de Python, on peut partir de `u = 6` et répéter $122$ fois le calcul `u = sqrt(3*u - 2)`. Avec les flottants usuels, `u` décroît jusqu’à `2.0000000000000004` au rang $121$. Le calcul suivant redonne la même valeur, qui se répète donc indéfiniment. Avec ces arrondis, la boucle s’arrête exactement pour `a > 2.0000000000000004`.
+
 > [!PIEGE]
 > La condition `u >= a` maintient la boucle à l’égalité. Ainsi `rang(6)` effectue une itération et `rang(a)` renvoie immédiatement $0$ si $a>6$.
 
@@ -778,9 +788,12 @@ On a $u_n\geq2$ par la partie A et $v_n>2$ par la partie B. La condition d’êt
 
 L’appel `rang(2.01)` renvoie $17$. On peut vérifier le franchissement en itérant $u_{n+1}=\sqrt{3u_n-2}$ à partir de $u_0=6$.
 
-| $n$ | $15$ | $16$ | $17$ |
-| --- | --- | --- | --- |
-| $u_n$ arrondi à $10^{-5}$ | $2{,}01553$ | $2{,}01161$ | $2{,}00869$ |
+$$
+\begin{array}{c|ccc}
+n & 15 & 16 & 17 \\ \hline
+u_n\ \text{arrondi à }10^{-5} & 2{,}01553 & 2{,}01161 & 2{,}00869
+\end{array}
+$$
 
 Le terme $u_{16}$ dépasse $2{,}01$ et $u_{17}$ est strictement inférieur à cette borne. Grâce à la décroissance, les termes de $(u_n)$ appartiennent à l’intervalle demandé exactement à partir du rang $17$.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de 3 h 30 porte sur l’hélistation aménagée lors de l’extension du centre hospitalier de Sens. La partie commune comporte 25 questions (14 points, 2 h 30 indicatives) et l’enseignement spécifique Énergie et environnement en comporte 13 (6 points, 1 h indicative). Les deux parties sont indépendantes.
@@ -274,7 +276,7 @@ $$\boxed{\eta\approx 0{,}30}$$
 
 #### Solution
 
-Le rendement donné pour la suite conduit à prendre les 60 Wh par cycle comme énergie utile au système. Pour vingt cycles,
+L’énoncé ne précise pas où sont comptés les 60 Wh par cycle. Pour utiliser le rendement de 0,30 donné pour la suite, on suppose que ces 60 Wh représentent l’énergie utile en sortie du mécanisme. Pour vingt cycles,
 
 $$E_{20\,\text{cycles}}=20E_{\text{cycle}}$$
 
@@ -290,11 +292,15 @@ $$\boxed{E_{\text{batteries}}=4\,000\ \mathrm{Wh}}$$
 
 #### Solution
 
-Une batterie contient 960 Wh d’énergie nominale. Le nombre de batteries doit être entier et fournir au moins l’énergie calculée.
+Une batterie contient 960 Wh d’énergie nominale. On cherche le plus petit nombre entier de batteries dont l’énergie cumulée couvre le besoin.
 
 $$n_{\min}=\left\lceil\frac{E_{\text{batteries}}}{E_{\text{une batterie}}}\right\rceil$$
 
-Le quotient de 4 000 Wh par 960 Wh vaut environ 4,17. **Il faut au moins cinq batteries. Les six batteries installées sont suffisantes pour vingt cycles** dans le modèle du sujet.
+Le quotient de 4 000 Wh par 960 Wh vaut environ 4,17. **Il faut au moins cinq batteries** sous l’hypothèse de la Q4.8.
+
+Si les 60 Wh par cycle désignent déjà l’énergie électrique prélevée sur les batteries, les pertes sont incluses. Il faut alors fournir 1 200 Wh pour vingt cycles. Le quotient de 1 200 Wh par 960 Wh vaut 1,25, soit **deux batteries au minimum**.
+
+**Les six batteries installées suffisent pour vingt cycles dans les deux cas.**
 
 ## Partie enseignement spécifique — Énergie et environnement
 
@@ -329,7 +335,7 @@ Pondérations à reporter au DRS1, avec +1 pour un critère favorable et 0 pour 
 | Éolienne (C1) | 0 | +1 | 0 | +1 | +1 | +1 | 0 | +1 | 0 | **5** |
 | Solaire (C2) | +1 | +1 | 0 | +1 | +1 | +1 | +1 | +1 | +1 | **8** |
 
-On coche **« Solution solaire »** dans le DRS2. Elle obtient le total le plus élevé grâce notamment à l’absence d’obstacle aérien, au fonctionnement silencieux et à la maintenance réduite. Les reflets restent le critère défavorable relevé.
+On coche **« Solution solaire »** dans le DRS2. L’absence d’obstacle aérien favorise le solaire en sécurité aérienne (2 points contre 1). L’entretien réduit et la durée de vie prévisible lui donnent aussi l’avantage en maintenance et fiabilité (3 contre 1). Les deux solutions obtiennent 3 points pour l’environnement hospitalier. Les reflets restent le critère défavorable relevé.
 
 ## Partie B — Quels sont les besoins énergétiques nécessaires au fonctionnement de l’ascenseur et du balisage de l’hélistation ?
 

@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord jour 1, jour 1 2026 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord, jour 1, session 2026 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -68,7 +70,7 @@ Départ
 ```
 
 > [!PIEGE]
-> Les $12\,\%$ portent sur l’ensemble des abonnés qui vérifient simultanément $F$ et $H$. Après le nœud $F$, la référence est l’ensemble des seuls abonnés « Famille », qui constitue $15\,\%$ de l’effectif total.
+> Parmi tous les abonnés, $12\,\%$ vérifient simultanément $F$ et $H$. Après le nœud $F$, la référence est l’ensemble des seuls abonnés « Famille », qui constitue $15\,\%$ de l’effectif total.
 
 ### Q2
 
@@ -252,9 +254,13 @@ $$
 
 On obtient ainsi **la loi de $Y$**.
 
-| Montant $y$ en euros | 5 | 7 | 10 | 12 | 16 | 18 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| $P(Y=y)$ | 0,1375 | 0,1125 | 0,42 | 0,18 | 0,03 | 0,12 |
+$$
+\begin{array}{c|cccccc}
+y\ \text{(en euros)} & 5 & 7 & 10 & 12 & 16 & 18\\
+\hline
+P(Y=y) & 0{,}1375 & 0{,}1125 & 0{,}42 & 0{,}18 & 0{,}03 & 0{,}12
+\end{array}
+$$
 
 > [!METHODE]
 > Les six chemins décrivent des cas disjoints et couvrent tous les abonnés. La somme des six probabilités doit donc être $1$.
@@ -294,7 +300,7 @@ $$
 \begin{aligned}
 \operatorname{Var}(Y) &= \mathbb{E}(Y^2)-\bigl(\mathbb{E}(Y)\bigr)^2\\
                       &= 123{,}43-10{,}475^2\\
-                      &\approx \boxed{13{,}70\ \text{€}^2}.
+                      &\approx \boxed{13{,}70\ \mathrm{EUR}^2}.
 \end{aligned}
 $$
 
@@ -314,7 +320,7 @@ $$
 \begin{aligned}
 \operatorname{Var}(Z) &= \sigma(Z)^2\\
                       &= 2^2\\
-                      &= \boxed{4\ \text{€}^2}.
+                      &= \boxed{4\ \mathrm{EUR}^2}.
 \end{aligned}
 $$
 
@@ -492,7 +498,7 @@ def population(s):
     return n
 ```
 
-À chaque test, `u` contient $u_n$. La boucle avance tant que $u_n\ge s$. Elle s’arrête par convergence de la suite vers $2$, strictement inférieur à $s$. Le rang renvoyé est **le premier pour lequel $u_n<s$**.
+En calcul exact, `u` vaut $u_n$ à chaque test. La boucle avance tant que $u_n\ge s$. Elle s’arrête par convergence de la suite vers $2$, strictement inférieur à $s$. Le rang renvoyé est **le premier pour lequel $u_n<s$**.
 
 > [!METHODE]
 > Pour une boucle de recherche de seuil, vérifier l’initialisation, la correspondance entre chaque rang et la valeur stockée, puis la condition d’arrêt. Avec une inégalité stricte à la sortie, un terme égal au seuil oblige à avancer.
@@ -516,7 +522,7 @@ u_{10}&=\frac{24}{11}.
 \end{aligned}
 $$
 
-Le terme $u_9$ vaut exactement $2{,}2$. Comme la suite est décroissante et que $u_{10}<2{,}2$, **`population(2.2)` renvoie $10$**. Le seuil est franchi pour la première fois **au 1er janvier 2035**, avec strictement moins de $2\,200$ perches-soleil.
+Le terme $u_9$ vaut exactement $2{,}2$. En Python aussi, le test `u >= s` reste vrai à ce rang et devient faux au suivant. Comme la suite est décroissante et que $u_{10}<2{,}2$, **`population(2.2)` renvoie $10$**. Le seuil est franchi pour la première fois **au 1er janvier 2035**, avec strictement moins de $2\,200$ perches-soleil.
 
 Pour vérifier exactement ces termes, on déduit de la récurrence que
 
@@ -538,6 +544,8 @@ La suite d’inverses est arithmétique, de premier terme $1/2$ et de raison $1/
 $$
 u_n=2+\frac{2}{n+1}.
 $$
+
+Les arrondis de Python peuvent modifier le résultat pour d’autres seuils. Par exemple, $u_{199}=2{,}01$ exactement, mais la boucle calcule `2.009999999999999` à ce rang. L’appel `population(2.01)` renvoie $199$ alors que $u_{200}$ est le premier terme strictement inférieur au seuil.
 
 ## Partie B — Étude d’un modèle continu
 
@@ -591,7 +599,7 @@ $$
 
 Le repère orthonormé relie les propriétés de la pyramide aux coordonnées. Les parties A et B peuvent être traitées indépendamment. La partie C retrouve la distance obtenue en B en changeant de base dans le calcul du volume.
 
-## Partie A
+## Partie A (exercice 3)
 
 **Rappel de cours.** Dans un repère orthonormé, le produit scalaire de deux vecteurs s’obtient en additionnant les produits de leurs coordonnées de même rang. Il s’exprime aussi comme le produit de leurs normes par le cosinus de l’angle qu’ils forment.
 
@@ -654,7 +662,7 @@ Au dixième de degré, **$\widehat{BSC}\approx 48{,}2^\circ$**.
 > [!PIEGE]
 > La précision est demandée en degrés. Régler la calculatrice en conséquence et conserver le cosinus exact jusqu’au calcul de l’angle.
 
-## Partie B
+## Partie B (exercice 3)
 
 **Rappel de cours.** Un vecteur normal au plan est orthogonal à toutes ses directions. Pour le vérifier, deux vecteurs non colinéaires du plan suffisent. La distance d’un point au plan se mesure le long de la perpendiculaire à ce plan.
 
@@ -693,7 +701,7 @@ $$
 $$
 
 > [!METHODE]
-> Pour contrôler l’équation trouvée, y substituer les coordonnées des deux autres points de la face. Toutes les coordonnées doivent annuler le membre de gauche.
+> Pour contrôler l’équation trouvée, y substituer les coordonnées des deux autres points de la face. Le membre de gauche doit valoir zéro pour chacun des deux points.
 
 ### Q2a
 
@@ -748,7 +756,7 @@ OH&=\sqrt{\left(\frac45\right)^2+\left(\frac25\right)^2}\\
 \end{aligned}
 $$
 
-## Partie C
+## Partie C (exercice 3)
 
 **Rappel de cours.** Le volume d’une pyramide est le tiers du produit de l’aire de la base par la hauteur associée. Pour un tétraèdre, toute face peut servir de base. Il faut alors prendre comme sommet le point qui reste.
 
@@ -858,6 +866,8 @@ La formule de $f$ combine un logarithme et un terme affine. La dérivée premiè
 
 Sur la courbe du sujet, les pentes semblent augmenter jusqu’à l’abscisse $1$, puis diminuer. On conjecture que **$f$ est convexe sur $[-1\,;\,1]$ et concave sur $[1\,;\,+\infty[$**. Le tracé sort du cadre à gauche au voisinage de $-1$, ce qui limite la lecture de ce côté.
 
+L’ajout de $3x$ augmente toutes les pentes de $3$ sans changer leur sens de variation. La fonction $x\mapsto f(x)+3x$ étant paire, on conjecture par symétrie que **$f$ est aussi concave sur $]-\infty\,;\,-1]$**.
+
 ### Q2
 
 > [!INDICATION]
@@ -951,10 +961,15 @@ $$
 
 Le signe du produit et les limites déjà calculées donnent le tableau suivant.
 
-| $x$ | $-\infty$ | | $\frac13$ | | $3$ | | $+\infty$ |
-| --- | ---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| $f'(x)$ | | $-$ | $0$ | $+$ | $0$ | $-$ | |
-| $f(x)$ | +∞ | ↘ | $5\ln(10/9)-1$ | ↗ | $5\ln(10)-9$ | ↘ | −∞ |
+$$
+\begin{array}{c|ccccccc}
+x & -\infty & & \frac13 & & 3 & & +\infty\\
+\hline
+f'(x) & & - & 0 & + & 0 & - & \\
+\hline
+f(x) & +\infty & \searrow & 5\ln(10/9)-1 & \nearrow & 5\ln(10)-9 & \searrow & -\infty
+\end{array}
+$$
 
 Ainsi, **la fonction décroît sur $]-\infty\,;\,\frac13]$, croît sur $[\frac13\,;\,3]$ et décroît sur $[3\,;\,+\infty[$**.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de Physique I du concours commun Mines-Ponts, filière MP, session 2016 (durée 3 h, calculatrice autorisée, énoncé de 7 pages). Le sujet modélise le comportement dynamique de la passerelle du **Millennium Bridge** (Londres), qui s'est mise à osciller fortement le jour de son inauguration. Il comporte **trois parties et 19 questions** :
@@ -11,8 +13,6 @@
 - **Partie I — Oscillateur simple (Q1–Q9)** : oscillateur masse-ressort-amortisseur (équation canonique, régimes libre et forcé), fonction de transfert et résonance, lecture d'un diagramme de Bode, acquisition et analyse spectrale du signal de marche d'un piéton (résolution, fréquence de Nyquist), explication du problème du Millennium Bridge et justification des amortisseurs harmoniques ;
 - **Partie II — Système élastique continu (Q10–Q13)** : barre élastique en traction (loi de Hooke, équation des ondes longitudinales), puis modèle de la corde vibrante (tension uniforme, équation de d'Alembert) ;
 - **Partie III — Modèle de la poutre élancée (Q14–Q19)** : équation d'Euler-Bernoulli (terme en $\partial^4 y/\partial x^4$), ondes stationnaires, modes propres d'une poutre en appui simple, application numérique aux trois travées du Millennium Bridge (modes verticaux et latéraux, risque de résonance avec les piétons).
-
-**Limite de la source** : l'énoncé a été extrait en texte sans OCR ; les figures 2, 3, 4 et 6 sont des images partiellement illisibles. Pour les questions qui s'y appuient (Q5, Q8, Q18), la méthode est donnée et la réponse déductible du texte est indiquée, avec la limite signalée (voir la revue).
 
 ## Partie I — Oscillateur simple
 
@@ -54,9 +54,15 @@ période $T_0=2\pi/\omega_0$, amplitude constante $\sqrt{X_0^2+V_0^2/\omega_0^2}
 
 $$\omega_p=\omega_0\sqrt{1-\xi^2}$$
 
+Les racines de l'équation caractéristique sont $-\xi\omega_0\pm i\omega_p$. La condition sur la position fixe à $X_0$ le coefficient du cosinus. Pour le coefficient $B_p$ du sinus, la condition sur la vitesse donne $V_0=-\xi\omega_0 X_0+\omega_p B_p$.
+
 $$\boxed{X(t)=e^{-\xi\omega_0 t}\left[X_0\cos\omega_p t+\frac{V_0+\xi\omega_0 X_0}{\omega_p}\sin\omega_p t\right]}$$
 
-pseudo-période $T_p=2\pi/\omega_p>T_0$, enveloppes exponentielles $\pm e^{-\xi\omega_0 t}$, décrément logarithmique :
+La pseudo-période vaut $T_p=2\pi/\omega_p>T_0$. Les enveloppes sont $\pm R\,e^{-\xi\omega_0 t}$ avec
+
+$$R=\sqrt{X_0^2+\left(\frac{V_0+\xi\omega_0 X_0}{\omega_p}\right)^2}$$
+
+Le décrément logarithmique vaut
 
 $$\delta=\xi\omega_0 T_p$$
 
@@ -66,7 +72,9 @@ soit $\delta=\frac{2\pi\xi}{\sqrt{1-\xi^2}}$.
 
 $$\ddot{X}+\left(2\xi\omega_0-\frac{\beta}{m}\right)\dot{X}+\omega_0^2 X=0$$
 
-Si $\beta>\alpha=2\xi\omega_0 m$, l'amortissement effectif devient négatif : les oscillations sont auto-entretenues et leur amplitude croît exponentiellement (instabilité aéroélastique) jusqu'à ce que les non-linéarités limitent le mouvement. **Conséquence possible : des oscillations de grande amplitude entretenues par le vent**, du même type que celles observées sur le Millennium Bridge.
+Si $\beta<\alpha$, le mouvement reste amorti. Pour $\beta=\alpha$, le vent compense exactement les pertes.
+
+Si $\beta>\alpha$, l'amortissement effectif devient négatif et **l'équilibre est instable**. Pour $0<\beta-\alpha<2m\omega_0$, les racines sont complexes de partie réelle $(\beta-\alpha)/(2m)>0$. L'amplitude des oscillations croît alors exponentiellement dans le modèle linéaire. Au-delà de ce régime, les racines sont réelles positives et la divergence se fait sans oscillations.
 
 ### Q3
 #### Solution
@@ -79,7 +87,11 @@ La composante statique $F_0$ ne fait que translater la position d'équilibre : e
 
 $$\boxed{\ddot{Y}+2\xi\omega_0\dot{Y}+\omega_0^2 Y=-\frac{F_1}{m}\cos\omega t}$$
 
-En représentation complexe, $\underline{Y}=Y_m e^{i\omega t}$ et $\underline{E}=\frac{1}{m}\underline{F_1}$ (au signe près, sans effet sur le module) :
+On prend pour excitation la projection sur l'axe ascendant, avec $F_1=0{,}4F_0>0$ et $\omega=2\pi f$.
+
+$$\underline E=\frac{\underline{F_1}}{m}=-\frac{F_1}{m}e^{i\omega t}$$
+
+Avec $\underline{Y}=Y_m e^{i\omega t}$, l'équation devient
 
 $$(\omega_0^2-\omega^2+2i\xi\omega_0\omega)\underline{Y}=\underline{E}$$
 
@@ -91,16 +103,22 @@ Avec $\Omega=\omega/\omega_0$ :
 
 $$\boxed{H=\frac{1/\omega_0^2}{1-\Omega^2+2i\xi\Omega}}$$
 
+Avec la convention opposée $\underline E_+=(F_1/m)e^{i\omega t}$, le rapport $\underline Y/\underline E_+$ vaudrait $-H$. Le module est le même, la phase diffère de $\pi$.
+
 ### Q4
 #### Solution
 
 $$|H|^2=\frac{1/\omega_0^4}{(1-\Omega^2)^2+4\xi^2\Omega^2}$$
 
-Le dénominateur admet un minimum en $\Omega_r>0$ si et seulement si :
+Le dénominateur $D(\Omega)=(1-\Omega^2)^2+4\xi^2\Omega^2$ vérifie
+
+$$D'(\Omega)=4\Omega(\Omega^2+2\xi^2-1)$$
+
+Pour $\Omega>0$, cette dérivée passe du signe négatif au signe positif si et seulement si
 
 $$\boxed{\xi<\frac{1}{\sqrt{2}}}$$
 
-La résonance d'amplitude a alors lieu pour
+Sinon, le minimum est en $\Omega=0$. Dans le cas résonant, la racine positive de $D'$ donne
 
 $$\boxed{\omega_r=\omega_0\sqrt{1-2\xi^2}}$$
 
@@ -115,15 +133,17 @@ $$\boxed{|H|(\omega_r)\approx\frac{1}{2\xi\omega_0^2}}$$
 ### Q5
 #### Solution
 
-Méthode de lecture sur la courbe 1 (sans amortisseur) de la figure 3 : l'abscisse du pic de résonance donne $\omega_0$ ; la hauteur du pic au-dessus du plateau basse fréquence (où $|H|\approx1/\omega_0^2$) vaut $20\log_{10}\frac{1}{2\xi}$.
+La figure 3 donne le gain normalisé $20\log_{10}(\omega_0^2|H|)$ en décibels. Le maximum de la courbe 1 se lit à $\omega_r\simeq12{,}2\ \mathrm{rad\,s^{-1}}$, pour un gain de $9\ \mathrm{dB}$.
 
-Lecture graphique : pic vers $\omega\approx6$ rad/s et hauteur $\approx20$ dB au-dessus du plateau, d'où $20\log_{10}\frac{1}{2\xi}\approx20$, soit $\frac{1}{2\xi}\approx10$ :
+D'après la Q4, si $\xi^2\ll1$, la pulsation du pic est proche de $\omega_0$ et
 
-$$\boxed{\omega_0\approx6\ \text{rad}\cdot\text{s}^{-1}}$$
+$$\frac{1}{2\xi}\simeq10^{9/20}\simeq2{,}8$$
 
-$$\boxed{\xi\approx5\times10^{-2}}$$
+$$\boxed{\xi\simeq0{,}18\ \text{(ordre de grandeur }10^{-1}\text{)}}$$
 
-(ordres de grandeur ; $f_0=\omega_0/2\pi\approx1$ Hz est cohérent avec l'introduction : oscillations « de l'ordre du hertz »).
+$$\boxed{\omega_0\simeq\omega_r\simeq12\ \mathrm{rad\,s^{-1}}}$$
+
+En conservant le décalage du pic, $\omega_0=\omega_r/\sqrt{1-2\xi^2}\simeq12{,}6\ \mathrm{rad\,s^{-1}}$, soit $f_0\simeq2\ \mathrm{Hz}$.
 
 ### Q6
 #### Solution
@@ -133,69 +153,84 @@ Si la fréquence de l'action périodique coïncide avec une fréquence propre de
 ### Q7
 #### Solution
 
-Tout capteur transformant la charge du pied (ou ses effets) en signal électrique convient : **plateforme de force à jauges de déformation** montées en pont de Wheatstone, **capteur piézoélectrique**, **capteur de pression** (par exemple capacitif) intégré au revêtement, ou **accéléromètre** fixé sur le tablier (mesure indirecte de la sollicitation).
+Tout capteur transformant la charge du pied (ou ses effets) en signal électrique convient : **plateforme de force à jauges de déformation** montées en pont de Wheatstone, **capteur piézoélectrique**, **capteur de pression** (par exemple capacitif) intégré au revêtement, ou **accéléromètre** fixé sur le tablier (mesure indirecte qui nécessite de connaître la réponse du tablier pour retrouver la force).
 
 ### Q8
 #### Solution
 
-$N=300$ points équirépartis sur $[t_{min},t_{max}]$, de durée $T=t_{max}-t_{min}$ : pas d'échantillonnage $\Delta t=T/(N-1)$, fréquence d'échantillonnage $f_e=(N-1)/T$, résolution spectrale $\Delta f=1/T$, fréquence de Nyquist $f_N=f_e/2$.
+Les $N=300$ points couvrent une durée $T=t_{\max}-t_{\min}$. En comptant les deux bornes, le pas est $\Delta t=T/(N-1)$.
 
-| Spectre | $T$ (s) | $\Delta f$ (Hz) | $f_e$ (Hz) | $f_N$ (Hz) | Exploitable ? |
-|---|---|---|---|---|---|
-| 1 | 179 | $5{,}6\times10^{-3}$ | 1,67 | 0,84 | non : bande insuffisante |
-| 2 | 26 | $3{,}8\times10^{-2}$ | 11,5 | 5,8 | oui, le plus pertinent |
-| 3 | 89 | $1{,}1\times10^{-2}$ | 3,36 | 1,7 | limite : bande à peine suffisante |
-| 4 | 9 | 0,111 | 33,2 | 16,6 | oui, mais résolution grossière |
+La fréquence d'échantillonnage vaut $f_e=(N-1)/T$ et la fréquence de Nyquist $f_N=f_e/2$. Le pas en fréquence est $\Delta f=f_e/N\simeq1/T$.
 
-Les signaux, similaires mais non strictement périodiques, donnent des spectres avec fuite spectrale : une fenêtre trop longue (spectre 1) tronque le spectre utile au-delà de 0,84 Hz et mélange des régimes non stationnaires ; une fenêtre trop courte (spectre 4) élargit les pics ($\Delta f=0{,}11$ Hz). Le **spectre 2** (27 s) réalise le meilleur compromis résolution ($0{,}04$ Hz) / bande ($5{,}8$ Hz) et est le plus pertinent.
+$$
+\begin{array}{c|rrrr}
+\text{Spectre} & T\ (\mathrm{s}) & \Delta f\ (\mathrm{Hz}) & f_e\ (\mathrm{Hz}) & f_N\ (\mathrm{Hz})\\
+\hline
+1 & 179 & 0{,}0056 & 1{,}67 & 0{,}84\\
+2 & 26 & 0{,}038 & 11{,}5 & 5{,}75\\
+3 & 89 & 0{,}011 & 3{,}36 & 1{,}68\\
+4 & 9 & 0{,}111 & 33{,}2 & 16{,}6
+\end{array}
+$$
 
-Les spectres font apparaître un pic fondamental et son harmonique :
+Le **spectre 4** montre une composante continue due au poids, un pic dominant vers $2\ \mathrm{Hz}$ et des harmoniques vers 4, 6, 8, 10 et 12 Hz. La résolution de $0{,}11\ \mathrm{Hz}$ suffit à séparer ces pics espacés de 2 Hz. Seule cette acquisition couvre toute cette série sans repliement de ces harmoniques.
+
+Au-delà de $f_N$, une fréquence se replie dans la bande observée. Aux instants $t_j=t_{\min}+j/f_e$, ajouter $f_e$ à une fréquence ajoute à la phase $2\pi f_e t_{\min}+2\pi j$, soit un décalage constant modulo $2\pi$. Pour un cosinus, on peut aussi changer le signe de la fréquence en changeant celui de la phase initiale.
+
+- Sur les **spectres 1 et 3**, même le fondamental dépasse $f_N$. Pour une cadence de 2 Hz, son repli à $|2\ \mathrm{Hz}-f_e|$ est prévu vers 0,33 et 1,36 Hz respectivement. On lit environ 0,32 et 1,4 Hz sur les tracés. La composante à 4 Hz se replie également, vers $4\ \mathrm{Hz}-2f_e\simeq0{,}66\ \mathrm{Hz}$ pour le spectre 1 et $4\ \mathrm{Hz}-f_e\simeq0{,}64\ \mathrm{Hz}$ pour le spectre 3.
+- Le **spectre 2** permet de préciser les pics à 2 et 4 Hz. Les harmoniques à partir de 6 Hz dépassent sa limite de 5,75 Hz. À la cadence nominale, 6 et 8 Hz se replieraient à 5,5 et 3,5 Hz. Les pics supplémentaires lus vers 5,3 et 3,3 Hz s'en approchent sans coïncider exactement. Les acquisitions diffèrent légèrement.
+
+La figure 2 permettait de prévoir ce résultat. Un même pied reprend appui toutes les secondes environ, mais les deux pieds alternent à un demi-cycle d'intervalle. La charge verticale combinée se répète donc toutes les $0{,}5\ \mathrm{s}$ environ. Sa forme non sinusoïdale explique les harmoniques.
 
 $$\boxed{f_{\text{cycle}}\approx1\ \text{Hz}}$$
 
 $$\boxed{f_{\text{pas}}\approx2\ \text{Hz}}$$
 
-**Qualitativement prévisible : oui**, par la lecture des périodes sur la figure 2 (charge combinée de période $\approx1$ s ; charge par pied de période $\approx0{,}5$ s).
+C'est la fréquence des pas qui constitue le fondamental de la charge combinée.
 
 ### Q9
 #### Solution
 
-D'après la Q5, la fréquence propre du modèle du Millennium Bridge avant travaux est $f_0\approx1$ Hz, avec un amortissement très faible ($\xi\approx5\,\%$). Or la marche des piétons exerce une composante latérale périodique de fréquence $\approx1$ Hz (un balancement latéral par cycle de marche, Q8) : la coïncidence entre excitation et résonance, amplifiée par le gain $1/(2\xi)\approx10$ (soit $\approx20$ dB, courbe 1 de la figure 3), a produit les oscillations latérales observées (amplitude $\approx75$ mm à $\approx1$ Hz). Les **amortisseurs harmoniques** (amortisseurs visqueux) installés ensuite ont augmenté l'amortissement effectif : la courbe 2 de la figure 3 ne présente plus de pic de résonance, et la réponse à $\omega_0$ est ramenée au niveau quasi statique. **L'installation d'amortisseurs harmoniques a donc supprimé la résonance et résolu le problème.**
+La marche impose une force verticale de pulsation $2\pi f_{\text{pas}}\simeq12{,}6\ \mathrm{rad\,s^{-1}}$ (Q8), très proche du pic de la courbe 1, à $12{,}2\ \mathrm{rad\,s^{-1}}$ (Q5). **La marche peut donc exciter la résonance verticale du pont**, surtout si de nombreux piétons marchent en phase.
+
+Vers $12\ \mathrm{rad\,s^{-1}}$, le gain passe d'environ 9 dB à 1 dB avec l'amortisseur harmonique. À excitation égale, l'amplitude est divisée par environ $10^{(9-1)/20}\simeq2{,}5$. La courbe 2 présente deux maxima plus faibles, vers 8 et 15 $\mathrm{rad\,s^{-1}}$, de part et d'autre de la zone sollicitée. **L'amortisseur réduit ainsi la réponse à la cadence de marche.**
+
+La partie I néglige la force horizontale. Elle ne permet donc pas d'expliquer quantitativement les oscillations latérales de 75 mm.
 
 ## Partie II — Système élastique continu
 
 ### Q10
 #### Solution
 
-Loi de Hooke : $F=ES\,\Delta L/L$, donc $E=FL/(S\,\Delta L)$. Par analyse dimensionnelle :
-
-$$[E]=\frac{\mathrm{N}\cdot\mathrm{m}}{\mathrm{m}^2\cdot\mathrm{m}}$$
-
-soit $\mathrm{N}\cdot\mathrm{m}^{-2}$.
-
-L'unité SI du module d'Young est donc le pascal :
+Le rapport $\Delta L/L$ est sans dimension. D'après la loi de Hooke, $E=(F/S)/(\Delta L/L)$ a donc la dimension d'une pression. Son unité SI est le pascal.
 
 $$\boxed{[E]=\mathrm{Pa}}$$
-
-soit $\mathrm{kg}\cdot\mathrm{m}^{-1}\cdot\mathrm{s}^{-2}$ en unités de base. Un module d'Young est une contrainte (force par unité de surface) divisée par une déformation relative sans dimension : c'est bien une pression.
 
 ### Q11
 #### Solution
 
-La tranche $[x,x+dx]$ au repos a pour longueur déformée $d\ell=dx+\frac{\partial X}{\partial x}dx$ (à l'ordre 1 en $\partial X/\partial x$), d'où la variation relative de longueur :
+Les extrémités de la tranche $[x,x+dx]$ se déplacent de $X(x,t)$ et $X(x+dx,t)$. Au premier ordre en $dx$,
+
+$$
+\begin{aligned}
+d\ell&=dx+X(x+dx,t)-X(x,t)\\
+&\simeq dx+\frac{\partial X}{\partial x}\,dx
+\end{aligned}
+$$
+
+La variation relative de longueur est donc
 
 $$\frac{d\ell-dx}{dx}=\frac{\partial X}{\partial x}$$
 
 La loi de Hooke donne la force de traction exercée par la partie droite (côté des $x$ croissants) sur la partie gauche :
 
-$$
-\vec{F}(x,t)=ES\frac{\partial X}{\partial x}\vec{u_x}$$
+$$\vec{F}(x,t)=ES\frac{\partial X}{\partial x}\vec{u_x}$$
 
-La PFD appliquée à la tranche, de masse $\rho S\,dx$, projetée sur $\vec{u_x}$ :
+Le principe fondamental de la dynamique (PFD) appliqué à la tranche de masse $\rho S\,dx$ donne en projection sur $\vec{u_x}$
 
 $$\rho S\,dx\,\frac{\partial^2 X}{\partial t^2}=F(x+dx,t)-F(x,t)$$
 
-soit, par développement de Taylor à l'ordre 1 en $x+dx$ :
+Au premier ordre en $dx$, le développement de $F(x+dx,t)$ autour de $x$ donne
 
 $$\rho S\,dx\,\frac{\partial^2 X}{\partial t^2}=\frac{\partial F}{\partial x}\,dx$$
 
@@ -208,7 +243,7 @@ C'est l'équation de d'Alembert, de célérité $c=\sqrt{E/\rho}$ (ondes longitu
 ### Q12
 #### Solution
 
-Appliquons la PFD au tronçon de corde, de masse $\mu\,d\ell$ avec $d\ell=\sqrt{dx^2+dy^2}$, en projection horizontale : les déplacements étant purement verticaux, l'accélération horizontale est nulle, donc
+Appliquons le PFD au tronçon de corde, de masse $\mu\,d\ell$ avec $d\ell=\sqrt{dx^2+dy^2}$, en projection horizontale : les déplacements étant purement verticaux, l'accélération horizontale est nulle, donc
 
 $$T(x+dx)\cos\alpha(x+dx)-T(x)\cos\alpha(x)=0$$
 
@@ -219,7 +254,7 @@ $$\boxed{T(x,t)=T_0\quad\text{indépendant de }x}$$
 ### Q13
 #### Solution
 
-Projection verticale de la PFD sur le même tronçon :
+Projection verticale du PFD sur le même tronçon :
 
 $$\mu\,d\ell\,\frac{\partial^2 y}{\partial t^2}=T(x+dx)\sin\alpha(x+dx)-T(x)\sin\alpha(x)$$
 
@@ -238,7 +273,11 @@ $$\boxed{c_\ell=\sqrt{\frac{T_0}{\mu}}}$$
 ### Q14
 #### Solution
 
-Des solutions de la forme $y(x,t)=f(x)g(t)$ sont des **ondes stationnaires** (modes propres de la structure). De telles ondes apparaissent dans les poutres élancées ($h\ll L$) en **petits déplacements** ($y\ll h$ et $y\ll b$), pour un matériau homogène à comportement **élastique linéaire** (hypothèse d'Euler-Bernoulli : les sections droites restent planes et perpendiculaires à la ligne moyenne), en l'absence d'amortissement et de pesanteur (négligée ici). L'équation de la poutre est dispersive ($\omega\propto k^2$) : les ondes progressives monochromatiques existent, mais les solutions à variables séparées sont des ondes stationnaires.
+Des solutions de la forme $y(x,t)=f(x)g(t)$ sont des **ondes stationnaires** (modes propres de la structure). Le modèle s'applique aux poutres élancées ($h\ll L$) en **petits déplacements** ($y\ll h$ et $y\ll b$), pour un matériau homogène à comportement **élastique linéaire** (hypothèse d'Euler-Bernoulli : les sections droites restent planes et perpendiculaires à la ligne moyenne), en l'absence d'amortissement et de pesanteur (négligée ici).
+
+Dans une poutre de longueur finie, les réflexions aux extrémités permettent la superposition de deux ondes de même pulsation et de même amplitude se propageant en sens opposés. Les conditions aux limites sélectionnent les modes propres. On observe un mode isolé si les conditions initiales lui correspondent.
+
+En substituant une onde progressive $e^{i(kx-\omega t)}$ dans l'équation de la poutre, on trouve $\omega^2=IEk^4/(\rho S)$. La dispersion qui en résulte n'empêche pas la formation d'une onde stationnaire par réflexion.
 
 ### Q15
 #### Solution
@@ -247,20 +286,30 @@ En substituant $y=f(x)g(t)$ dans $\rho S\,\partial_t^2 y+IE\,\partial_x^4 y=0$ :
 
 $$\frac{\ddot{g}}{g}=-\frac{IE}{\rho S}\frac{f''''}{f}$$
 
-Les deux membres, fonctions respectivement de $t$ et de $x$, sont égaux à une même constante, notée $-\omega^2$ (constante de séparation). L'équation temporelle est
+Les deux membres dépendent respectivement de $t$ et de $x$. Ils sont donc égaux à une constante $\lambda$ là où les quotients sont définis. Les équations $\ddot g=\lambda g$ et $IE f''''=-\rho S\lambda f$ restent valables aux zéros des facteurs, en fixant dans l'équation de départ une valeur où l'autre facteur est non nul.
+
+Pour justifier le signe de $\lambda$, utilisons les appuis simples indiqués avant la Q17. On multiplie l'équation spatiale par $f$ et on intègre deux fois par parties. Les termes de bord $[ff'''-f'f'']_0^L$ sont nuls puisque $f=f''=0$ aux appuis. Ainsi,
+
+$$\lambda\int_0^L f^2\,dx=-\frac{IE}{\rho S}\int_0^L (f'')^2\,dx$$
+
+Pour un mode non nul, le membre de droite est strictement négatif, car une fonction affine nulle aux deux extrémités serait identiquement nulle. On pose donc $\lambda=-\omega^2$ avec $\omega>0$. L'équation temporelle devient
 
 $$\ddot{g}+\omega^2 g=0$$
 
-de solution $g(t)=A\cos\omega t+B\sin\omega t$ : **$g$ est périodique de pulsation $\omega$**. L'équation spatiale est $f''''=\beta^4 f$ avec $\beta^4=\rho S\omega^2/(IE)$. Il faut 4 constantes pour $f$ (équation d'ordre 4) et 2 pour $g$ (ordre 2), soit au total :
+Sa solution $g(t)=G_1\cos\omega t+G_2\sin\omega t$ est **périodique de pulsation $\omega$**.
+
+L'équation spatiale est $f''''=\beta^4 f$ avec $\beta^4=\rho S\omega^2/(IE)$. Les équations d'ordres 4 et 2 donnent respectivement quatre et deux constantes, soit formellement
 
 $$\boxed{6\ \text{constantes d'intégration}}$$
 
-fixées par les 4 conditions aux limites et les 2 conditions initiales.
+Une normalisation est arbitraire puisque multiplier $f$ par un facteur non nul et diviser $g$ par le même facteur laisse $y$ inchangé. À pulsation fixée, cela laisse cinq paramètres indépendants avant les conditions aux limites. Les quatre conditions d'appui sélectionnent les pulsations et fixent le profil à un facteur près (Q17). Une fois le profil normalisé, les deux conditions initiales du mode déterminent $G_1$ et $G_2$.
 
 ### Q16
 #### Solution
 
-L'équation $f''''-\beta^4 f=0$ admet l'équation caractéristique $r^4=\beta^4$, de racines $r=\pm\beta$ et $r=\pm i\beta$, d'où :
+L'équation $f''''-\beta^4 f=0$ admet l'équation caractéristique $r^4=\beta^4$, de racines $r=\pm\beta$ et $r=\pm i\beta$.
+
+Pour justifier que l'on obtient toutes les solutions, posons $f_\pm=(f\pm f''/\beta^2)/2$. On vérifie que $f_\pm''=\pm\beta^2 f_\pm$. Ainsi $f_+$ est combinaison de cosinus et sinus hyperboliques et $f_-$ de cosinus et sinus ordinaires. Comme $f=f_++f_-$, on obtient
 
 $$\boxed{f(x)=A\cos(\beta x)+B\sin(\beta x)+C\cosh(\beta x)+D\sinh(\beta x)}$$
 
@@ -271,7 +320,20 @@ $$\boxed{\beta=\left(\frac{\rho S\,\omega^2}{IE}\right)^{1/4}}$$
 ### Q17
 #### Solution
 
-Conditions aux limites de l'appui simple : $f(0)=f(L)=0$ et $f''(0)=f''(L)=0$. Elles donnent $A+C=0$ et $-A+C=0$, donc $A=C=0$ ; puis $B\sin(\beta L)+D\sinh(\beta L)=0$ et $-B\sin(\beta L)+D\sinh(\beta L)=0$, d'où $D=0$ et $\sin(\beta L)=0$, soit $\beta_n L=n\pi$ avec $n$ entier positif. Comme $\omega^2=\frac{IE}{\rho S}\beta^4$ :
+À l'origine, les conditions $f(0)=f''(0)=0$ donnent $A+C=0$ et $-A+C=0$, donc $A=C=0$.
+
+À l'autre extrémité, $f(L)=f''(L)=0$ donne, après division de la seconde équation par $\beta^2$,
+
+$$
+\begin{cases}
+B\sin(\beta L)+D\sinh(\beta L)=0\\
+-B\sin(\beta L)+D\sinh(\beta L)=0
+\end{cases}
+$$
+
+La somme impose $D=0$ puisque $\sinh(\beta L)>0$. Pour un mode non nul, $B\ne0$, donc $\sin(\beta L)=0$ et $\beta_n L=n\pi$.
+
+La relation $\omega^2=\frac{IE}{\rho S}\beta^4$ donne alors
 
 $$\boxed{\omega_n=\frac{n^2\pi^2}{L^2}\sqrt{\frac{IE}{\rho S}}}$$
 
@@ -280,10 +342,19 @@ pour $n=1,2,3,\ldots$ La déformée modale est $f_n(x)=B\sin(n\pi x/L)$ : le mod
 ### Q18
 #### Solution
 
-Parmi les modes a–h représentés sur la figure 6, ceux qui correspondent à l'étude en appui simple sont ceux dont **les deux extrémités sont des nœuds** ($y=0$ en $x=0$ et en $x=L$). Pour chacun de ces modes, l'entier $n$ est le **nombre de ventres** de la déformée : un ventre central donne $n=1$, deux ventres séparés par un nœud médian donnent $n=2$, trois ventres donnent $n=3$, etc.
+Dans le modèle étudié, le déplacement vertical $y(x,t)$ est le même sur toute la largeur à abscisse fixée. Sur la figure 6, les lignes transversales restent parallèles à celles des appuis pour les modes **a, c, e et f**. Les modes b, d, g et h présentent des déplacements différents sur les deux bords.
+
+D'après la Q17, le profil en $\sin(n\pi x/L)$ comporte $n$ ventres et $n-1$ nœuds intérieurs. En suivant un bord longitudinal, on compte donc
+
+- **a** — un seul ventre central, $n=1$.
+- **c** — deux ventres séparés par un nœud médian, $n=2$.
+- **e** — trois ventres et deux nœuds intérieurs, $n=3$.
+- **f** — quatre ventres et trois nœuds intérieurs, $n=4$.
 
 ### Q19
 #### Solution
+
+Pour appliquer la Q17, on assimile chaque travée à une poutre sur deux appuis simples. Les travées réelles étant solidaires, ce calcul donne des estimations.
 
 Données : $S=bh=4\times1{,}07=4{,}28\ \mathrm{m^2}$ ; flexion verticale, $I=\frac{bh^3}{12}\approx0{,}408\ \mathrm{m^4}$ ; $\rho S\approx1{,}16\times10^4\ \mathrm{kg}\cdot\mathrm{m}^{-1}$, d'où $\sqrt{\frac{IE}{\rho S}}\approx1{,}56\times10^3\ \mathrm{m^2}\cdot\mathrm{s}^{-1}$. Pour une travée $L$ en appui simple :
 
@@ -293,26 +364,40 @@ soit $f_n=\frac{n^2\pi}{2L^2}\sqrt{\frac{IE}{\rho S}}$.
 
 **Modes verticaux** :
 
-| Travée | $f_1$ | $f_2$ | $f_3$ | $f_4$ |
-|---|---|---|---|---|
-| $L_1=70$ m | 0,50 Hz | 2,0 Hz | 4,5 Hz | 8,0 Hz |
-| $L_2=144$ m | 0,12 Hz | 0,47 Hz | 1,06 Hz | 1,89 Hz |
-| $L_3=108$ m | 0,21 Hz | 0,84 Hz | 1,89 Hz | 3,4 Hz |
+$$
+\begin{array}{c|rrrr}
+\text{Travée} & f_1\ (\mathrm{Hz}) & f_2\ (\mathrm{Hz}) & f_3\ (\mathrm{Hz}) & f_4\ (\mathrm{Hz})\\
+\hline
+L_1=70\ \mathrm{m} & 0{,}50 & 2{,}0 & 4{,}5 & 8{,}0\\
+L_2=144\ \mathrm{m} & 0{,}12 & 0{,}47 & 1{,}06 & 1{,}89\\
+L_3=108\ \mathrm{m} & 0{,}21 & 0{,}84 & 1{,}89 & 3{,}4
+\end{array}
+$$
 
-**Modes latéraux** (flexion dans le sens de la largeur $b$, inertie $I_{\mathrm{lat}}=\frac{hb^3}{12}\approx5{,}71\ \mathrm{m^4}$, d'où $\sqrt{\frac{IE_{\mathrm{lat}}}{\rho S}}\approx5{,}84\times10^3\ \mathrm{m^2}\cdot\mathrm{s}^{-1}$) :
+**Modes latéraux** (flexion dans le sens de la largeur $b$, inertie $I_{\mathrm{lat}}=\frac{hb^3}{12}\approx5{,}71\ \mathrm{m^4}$, d'où $\sqrt{\frac{E I_{\mathrm{lat}}}{\rho S}}\approx5{,}84\times10^3\ \mathrm{m^2}\cdot\mathrm{s}^{-1}$) :
 
-| Travée | $f_1$ | $f_2$ |
-|---|---|---|
-| $L_1=70$ m | 1,87 Hz | 7,5 Hz |
-| $L_2=144$ m | 0,44 Hz | 1,77 Hz |
-| $L_3=108$ m | 0,79 Hz | 3,1 Hz |
+$$
+\begin{array}{c|rr}
+\text{Travée} & f_1\ (\mathrm{Hz}) & f_2\ (\mathrm{Hz})\\
+\hline
+L_1=70\ \mathrm{m} & 1{,}87 & 7{,}5\\
+L_2=144\ \mathrm{m} & 0{,}44 & 1{,}77\\
+L_3=108\ \mathrm{m} & 0{,}79 & 3{,}1
+\end{array}
+$$
 
-Le forçage piéton se situe vers 1–2 Hz (Q8). **Oui : des modes de vibration transversale du Millennium Bridge sont susceptibles d'entrer en résonance avec des piétons.** En vertical, le mode $n=3$ de la travée centrale ($L_2=144$ m, $f\approx1{,}06$ Hz), les modes $n=4$ de $L_2$ et $n=3$ de $L_3$ ($f\approx1{,}9$ Hz) et le mode $n=2$ de $L_1$ ($f\approx2{,}0$ Hz) tombent dans la bande du forçage. En latéral, le mode $n=1$ de $L_1$ ($1{,}87$ Hz), le mode $n=2$ de $L_2$ ($1{,}77$ Hz) et le mode $n=1$ de $L_3$ ($0{,}79$ Hz) encadrent la fréquence de balancement latéral des piétons ($\approx1$ Hz). Avec l'amortissement faible lu en Q5 ($\xi\approx5\,\%$), ces résonances sont fortement amplifiées : c'est précisément le mécanisme des oscillations latérales observées (amplitude $\approx75$ mm à $\approx1$ Hz).
+**En vertical**, la fréquence des pas, proche de 2 Hz (Q8), coïncide presque avec celle du mode $n=2$ de la travée $L_1$. Les modes $n=4$ de $L_2$ et $n=3$ de $L_3$, à 1,89 Hz, peuvent aussi être excités pour une cadence légèrement plus lente.
+
+L'harmonique à 8 Hz peut exciter le quatrième mode de $L_1$. Le spectre vertical ne montre en revanche pas de pic marqué à 1,06 Hz.
+
+**En latéral**, supposons que les pieds droit et gauche exercent des efforts symétriques. L'effort change alors de signe à chaque pas et se répète tous les deux pas. Sa fréquence fondamentale est donc voisine de 1 Hz pour la marche étudiée. Aucun mode latéral calculé ne coïncide exactement avec cette fréquence. Le plus proche est le premier mode de $L_3$ à 0,79 Hz. Une cadence d'environ $2\times0{,}79\simeq1{,}6$ pas par seconde pourrait l'exciter. Les modes à 1,77 et 1,87 Hz exigeraient une composante latérale à ces fréquences, que le spectre vertical ne permet pas d'établir.
+
+**Une résonance est donc possible.** Son amplitude dépend de l'amortissement propre à chaque mode et de la répartition des efforts sur les ventres. Le coefficient de la Q5 caractérise le modèle vertical de la partie I et ne suffit pas à prévoir les 75 mm observés latéralement.
 
 ## Bilan
 
-- **Oscillateur amorti forcé** : équation canonique $\ddot X+2\xi\omega_0\dot X+\omega_0^2X=0$ avec $\omega_0=\sqrt{k/m}$ et $\xi=\alpha/(2\sqrt{km})$ ; régimes harmonique ($\xi=0$) et pseudo-périodique ($0<\xi<1$, $\omega_p=\omega_0\sqrt{1-\xi^2}$) ; un « amortissement négatif » (vent, $\beta>\alpha$) provoque des oscillations auto-entretenues. Fonction de transfert $H=1/(\omega_0^2-\omega^2+2i\xi\omega_0\omega)$, résonance d'amplitude si $\xi<1/\sqrt2$ à $\omega_r=\omega_0\sqrt{1-2\xi^2}$, gain $\approx1/(2\xi\omega_0^2)$.
-- **Signaux** : $N$ points sur une durée $T$ donnent résolution $\Delta f=1/T$ et fréquence de Nyquist $f_N=(N-1)/(2T)$ ; il faut un compromis résolution/bande. La marche d'un piéton a un spectre vers 1 Hz (cycle de marche) et 2 Hz (appuis de pied).
+- **Oscillateur en régime libre**. L'équation canonique est $\ddot X+2\xi\omega_0\dot X+\omega_0^2X=0$ avec $\omega_0=\sqrt{k/m}$ et $\xi=\alpha/(2\sqrt{km})$. Le régime est harmonique pour $\xi=0$ et pseudo-périodique pour $0<\xi<1$. Le vent déstabilise l'équilibre si $\beta>\alpha$.
+- **Oscillateur forcé**. Pour l'excitation algébrique de la Q3, $H=1/(\omega_0^2-\omega^2+2i\xi\omega_0\omega)$. La résonance d'amplitude existe si $\xi<1/\sqrt2$, à $\omega_r=\omega_0\sqrt{1-2\xi^2}$. Le gain vaut environ $1/(2\xi\omega_0^2)$ pour un faible amortissement.
+- **Signaux**. Pour $N$ points sur une durée $T$, la résolution est de l'ordre de $1/T$ et la fréquence de Nyquist vaut $(N-1)/(2T)$. La charge verticale combinée se répète à 2 Hz et le cycle d'un même pied à 1 Hz.
 - **Ondes dans les milieux continus** : barre élastique $\partial_t^2X=\frac{E}{\rho}\partial_x^2X$ ; corde $\partial_t^2y=\frac{T_0}{\mu}\partial_x^2y$ (tension uniforme aux petits angles).
-- **Poutre d'Euler-Bernoulli** : $\rho S\,\partial_t^2y+IE\,\partial_x^4y=0$, équation dispersive, ondes stationnaires $y=f(x)g(t)$ ; appui simple : $\omega_n=\frac{n^2\pi^2}{L^2}\sqrt{\frac{IE}{\rho S}}$, déformée en $\sin(n\pi x/L)$. Application au Millennium Bridge : plusieurs modes verticaux et latéraux des travées de 70, 144 et 108 m tombent dans la bande 1–2 Hz du forçage piéton → résonance possible, conforme au désordre observé.
-- **Limites** : figures 2, 3, 4 et 6 partiellement illisibles en extraction texte ; lectures graphiques (Q5, Q8) données par la méthode avec les valeurs déduites du texte, et Q18 traité par le critère (nœuds aux extrémités, nombre de ventres) ; voir la revue.
+- **Poutre d'Euler-Bernoulli** : $\rho S\,\partial_t^2y+IE\,\partial_x^4y=0$, équation dispersive, ondes stationnaires $y=f(x)g(t)$ ; appui simple : $\omega_n=\frac{n^2\pi^2}{L^2}\sqrt{\frac{IE}{\rho S}}$, déformée en $\sin(n\pi x/L)$. Plusieurs modes verticaux sont proches de la cadence des pas. La flexion latérale nécessite une comparaison avec la fréquence du balancement.

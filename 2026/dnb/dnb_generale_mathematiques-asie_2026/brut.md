@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2026, centre Asie (code 26GENMATAA1) : durée 2 h 00, coefficient 2, sujet de 9 pages. L’épreuve comporte deux parties :
@@ -13,13 +15,11 @@
 
 Au total, **26 questions** sont traitées ci-dessous (Q1 à Q26), dans l’ordre du sujet.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (la roue de la Q6, l’angle BÂC de la Q8, le diagramme en barres de la Q9, les figures de l’exercice 2, les blocs, le programme et les figures de l’exercice 4). Pour ces questions, la méthode est donnée, la réponse déductible du texte est indiquée quand elle existe, et l’absence de valeur numérique est signalée (voir la revue).
-
 ## Partie 1 — Automatismes (6 points, 20 minutes, calculatrice interdite)
 
 ### Q1
 #### Solution
-L’écriture scientifique d’un nombre s’écrit $a \times 10^{n}$ avec $1 \leq a < 10$. En déplaçant la virgule de 45 310 de 4 rangs vers la gauche :
+L’écriture scientifique d’un nombre strictement positif est de la forme $a \times 10^{n}$ avec $1 \leq a < 10$ et $n$ entier relatif. On déplace ici la virgule de 45 310 de 4 rangs vers la gauche.
 
 $$\boxed{45\,310 = 4{,}531 \times 10^{4}}$$
 
@@ -71,13 +71,11 @@ $$v = 12\ \text{km/h}$$
 
 ### Q6
 #### Solution
-Les 10 secteurs de la roue ont des tailles égales, donc ils sont équiprobables. La probabilité de gagner un casque audio est :
+Les 10 secteurs de la roue ont des tailles égales, donc ils sont équiprobables. Deux secteurs portent un casque audio.
 
-$$P = \frac{n}{10}$$
+$$P = \frac{2}{10}$$
 
-où $n$ est le nombre de secteurs de la roue portant le gain « casque audio ».
-
-**Limite** : la répartition des gains sur la roue est une image non lisible dans l’extraction textuelle du sujet ; le nombre $n$ n’y figure pas, donc aucune valeur numérique n’est donnée ici (limite signalée dans la revue).
+**La probabilité de gagner un casque audio est $\boxed{\dfrac{1}{5}}$, soit $20\,\%$.**
 
 ### Q7
 #### Solution
@@ -85,25 +83,35 @@ Une baisse de 10 % revient à multiplier le prix par le coefficient multiplicate
 
 $$\text{Nouveau prix} = 60 \times 0{,}90$$
 
-$$\text{Nouveau prix} = 54\ \text{€}$$
+$$\text{Nouveau prix} = 54\ \text{euros}$$
 
-**Le nouveau prix est $\boxed{54\ \text{€}}$.**
+**Le nouveau prix est $\boxed{54\ \text{euros}}$.**
 
 ### Q8
 #### Solution
-**Limite** : la mesure de l’angle $\widehat{BAC}$ ne dépend que de la figure de l’énoncé, qui est une image non lisible dans l’extraction textuelle. Méthode : on lit la mesure au rapporteur sur la figure, ou on la calcule à partir des données de la figure (somme des angles d’un triangle égale à $180^\circ$, angles alternes-internes, propriétés du carré ou du parallélogramme). Aucune donnée numérique n’accompagne la question dans le texte extrait : aucune valeur n’est donc proposée ici (limite signalée dans la revue).
+Le triangle ABC est rectangle en C et $\widehat{ABC} = 40^\circ$. La somme des angles d’un triangle vaut $180^\circ$.
+
+$$\widehat{BAC} = 180^\circ - 90^\circ - 40^\circ$$
+
+$$\boxed{\widehat{BAC} = 50^\circ}$$
 
 ### Q9
 #### Solution
 a. Le nombre d’élèves ayant participé au contrôle est la **somme des effectifs** de toutes les barres du diagramme.
 
-b. La note médiane s’obtient en classant les notes dans l’ordre croissant : si l’effectif total $N$ est impair, c’est la note du rang $\dfrac{N+1}{2}$ ; si $N$ est pair, c’est la moyenne des notes des rangs $\dfrac{N}{2}$ et $\dfrac{N}{2}+1$.
+$$3 + 4 + 4 + 5 + 5 + 3 + 2 + 1 = 27$$
 
-**Limite** : les hauteurs des barres du diagramme sont une image non lisible dans l’extraction textuelle ; les effectifs par note n’y figurent pas, donc aucune valeur numérique n’est donnée ici (limite signalée dans la revue).
+**27 élèves** ont participé au contrôle.
+
+b. Dans la série ordonnée, la médiane est la note de rang $\dfrac{27+1}{2} = 14$. Il y a 11 notes strictement inférieures à 11. Les cinq notes égales à 11 occupent donc les rangs 12 à 16.
+
+**La note médiane est $\boxed{11}$.**
 
 ## Partie 2 — Raisonnement et résolution de problèmes (14 points, 1 h 40, calculatrice autorisée)
 
-**Exercice 1 (2,5 points) — Lola achète un smartphone : offre A (175 € à l’achat puis 16 € par mois) ou offre B (rien à l’achat puis 23 € par mois), engagement de 24 mois minimum dans les deux cas.**
+**Exercice 1 (2,5 points)** · Questions 1 et 2 (Q10 et Q11)
+
+Lola achète un smartphone : offre A (175 € à l’achat puis 16 € par mois) ou offre B (rien à l’achat puis 23 € par mois), engagement de 24 mois minimum dans les deux cas.
 
 ### Q10
 #### Solution
@@ -113,13 +121,13 @@ $$\text{Prix A} = 175 + 16 \times 24$$
 
 $$\text{Prix A} = 175 + 384$$
 
-$$\text{Prix A} = 559\ \text{€}$$
+$$\text{Prix A} = 559\ \text{euros}$$
 
 Pour l’offre B :
 
 $$\text{Prix B} = 23 \times 24$$
 
-$$\text{Prix B} = 552\ \text{€}$$
+$$\text{Prix B} = 552\ \text{euros}$$
 
 Comme $552 < 559$, **l’offre B est la plus intéressante au bout de 24 mois** (552 € contre 559 €).
 
@@ -139,9 +147,11 @@ $$x = 25$$
 
 **On paie le même prix avec les deux offres au bout de $\boxed{25\ \text{mois}}$.**
 
-c. L’engagement est de 24 mois minimum dans les deux offres. Comme $25 > 24$, **non, on n’est plus dans la période d’engagement** à 25 mois : le contrat de 24 mois est terminé.
+c. **Non, la durée minimale d’engagement est dépassée** dans les deux offres puisque $25 > 24$.
 
-**Exercice 2 (3 points) — O, A et B sont alignés ; O, D et C sont alignés ; OD = 8,2 cm, AD = 1,8 cm, BC = 4,5 cm. D’après la figure, les segments [AD] et [BC] sont perpendiculaires à la droite (AB).**
+**Exercice 2 (3 points)** · Questions 1 à 4 (Q12 à Q15)
+
+O, A et B sont alignés ; O, D et C sont alignés ; OD = 8,2 cm, AD = 1,8 cm, BC = 4,5 cm. D’après la figure, les segments [AD] et [BC] sont perpendiculaires à la droite (AB).
 
 ### Q12
 #### Solution
@@ -215,7 +225,9 @@ $$\mathcal{V}_{\text{gobelet}} \approx 397\ \text{cm}^{3}$$
 
 **Volume du gobelet, arrondi à l’unité : $\boxed{397\ \text{cm}^{3}}$.**
 
-**Exercice 3 (4 points) — Programmes de calcul A et B, tableur et équations.**
+**Exercice 3 (4 points)** · Questions 1 à 8 (Q16 à Q23)
+
+Programmes de calcul A et B, tableur et équations.
 
 ### Q16
 #### Solution
@@ -235,33 +247,13 @@ $$75 + 35 - 6 = 104$$
 #### Solution
 La cellule A2 contient le nombre de départ. Le programme A calcule $3 \times (\text{carré de } A2) + 7 \times A2 - 6$. La formule saisie dans B2, puis étirée vers le bas, est donc :
 
-`=3*A2^2+7*A2-6`
+`=3*A2*A2+7*A2-6`
 
-(la proposition avec des nombres fixes à la place de A2 ne se recopie pas correctement vers le bas ; celle avec $-7*A2+6$ a les mauvais signes).
+Le produit `A2*A2` donne le carré du nombre de départ. Le produit `A2*2` en donne le double.
 
 ### Q18
 #### Solution
-On cherche les valeurs de $x$ telles que $3x^{2} + 7x - 6 = 0$. Le discriminant est :
-
-$$\Delta = 7^{2} - 4 \times 3 \times (-6)$$
-
-$$\Delta = 49 + 72$$
-
-$$\Delta = 121 = 11^{2}$$
-
-Les racines sont :
-
-$$x = \frac{-7 + 11}{6}$$
-
-$$x = \frac{2}{3}$$
-
-et
-
-$$x = \frac{-7 - 11}{6}$$
-
-$$x = -3$$
-
-**Une valeur pour laquelle le programme A donne 0 est $\boxed{x = -3}$** (on trouve aussi $x = \dfrac{2}{3}$ ; vérification : $3 \times (-3)^{2} + 7 \times (-3) - 6 = 27 - 21 - 6 = 0$).
+La cellule `B3` affiche 0 et la cellule `A3` contient $-3$. **Le programme A donne donc 0 pour $\boxed{x = -3}$.**
 
 ### Q19
 #### Solution
@@ -311,7 +303,9 @@ $$x = -3$$
 
 Comme $A(x) = B(x) = (3x-2)(x+3)$ (Q19 et Q22), **les programmes A et B donnent 0 exactement pour $x = \dfrac{2}{3}$ et $x = -3$**.
 
-**Exercice 4 (2,5 points) — ABCD est un carré, ABF est un triangle équilatéral, AF = 4 cm, les points F, A et E sont alignés. Échelle du programme : 10 pas représentent 1 cm dans la réalité.**
+**Exercice 4 (2,5 points)** · Questions 1 à 3 (Q24 à Q26)
+
+ABCD est un carré, ABF est un triangle équilatéral, AF = 4 cm, les points F, A et E sont alignés. Échelle du programme : 10 pas représentent 1 cm dans la réalité.
 
 ### Q24
 #### Solution
@@ -323,11 +317,11 @@ ABF est un triangle équilatéral, donc :
 
 $$\widehat{BAF} = 60^\circ$$
 
-Les points F, A et E sont alignés, donc l’angle $\widehat{EAF}$ est plat :
+D’après la figure, A est entre F et E. Les demi-droites $[AE)$ et $[AF)$ sont donc opposées et l’angle $\widehat{EAF}$ est plat.
 
 $$\widehat{EAF} = 180^\circ$$
 
-L’angle $\widehat{EAD}$ est donc le supplémentaire de la somme des deux autres angles autour de A :
+Les angles $\widehat{EAD}$, $\widehat{DAB}$ et $\widehat{BAF}$ se succèdent dans cet ordre et forment ensemble cet angle plat.
 
 $$\widehat{EAD} = 180^\circ - (\widehat{DAB} + \widehat{BAF})$$
 
@@ -345,7 +339,9 @@ L’échelle est 10 pas pour 1 cm : un côté de 4 cm mesure :
 
 $$4 \times 10 = 40\ \text{pas}$$
 
-Le bloc « triangle » trace un triangle équilatéral en avançant de $J$ pas et en tournant de $K$ degrés à chaque sommet (3 fois) : il faut $J = 40$ pas et tourner de l’angle extérieur $180^\circ - 60^\circ = 120^\circ$, soit $K = 120^\circ$. Le bloc « carré » trace un carré en avançant de $M$ pas et en tournant de $N$ degrés à chaque sommet (4 fois) : il faut $M = 40$ pas et $N = 90^\circ$.
+Le bloc « triangle » trace un triangle équilatéral en avançant de $J$ pas et en tournant de $K$ degrés à chaque sommet (3 fois). Il faut $J = 40$ pas et tourner de l’angle extérieur $180^\circ - 60^\circ = 120^\circ$, soit $K = 120^\circ$.
+
+Le bloc « carré » trace un carré en avançant de $M$ pas et en tournant de $N$ degrés à chaque sommet (4 fois). Il faut $M = 40$ pas et $N = 90^\circ$.
 
 $$
 J = 40\ \text{pas}
@@ -367,10 +363,13 @@ $$
 
 ### Q26
 #### Solution
-**Limite** : le programme principal et les figures 1 à 4 sont des images non lisibles dans l’extraction textuelle. Méthode : on exécute le programme pas à pas — « s’orienter à 90° » signifie que le lutin s’oriente vers la droite, le bloc Triangle trace un triangle équilatéral de côté 40 pas, le bloc Carré trace un carré de côté 40 pas — puis on compare le dessin obtenu aux quatre figures proposées et on relève son numéro. Aucun numéro de figure n’est donné ici (limite signalée dans la revue).
+Après chaque bloc de dessin, le lutin retrouve son point de départ et son orientation initiale. En avançant de 50 pas, il repasse sur le premier côté de 40 pas puis le prolonge de 10 pas.
+
+À chaque répétition, les deux rotations de $30^\circ$ vers la gauche changent la direction du lutin de $60^\circ$. Il effectue donc un tour complet en six répétitions. Les triangles et les carrés alternent sur le contour et sont reliés par les segments de 10 pas.
+
+**Le programme trace la figure 3.**
 
 ## Bilan
 
-- **Partie 1 (automatismes)** : écriture scientifique $a \times 10^{n}$ avec $1 \leq a < 10$ ; identité $(a-b)(a+b) = a^{2} - b^{2}$ ; volume du pavé droit $V = L \times l \times h$ ; critère de divisibilité par 9 (somme des chiffres) ; vitesse moyenne $v = d/t$ après conversion de la durée en heures ; probabilité = effectif favorable / effectif total quand les cas sont équiprobables ; coefficient multiplicateur d’une baisse de 10 % : $0{,}90$.
-- **Partie 2** : comparaison de tarifs = fonctions affines, point d’intersection $f(x) = g(x)$ (Q10–Q11) ; Pythagore dans le triangle rectangle puis Thalès dans la configuration de deux droites sécantes (Q12–Q14) ; volume du cône $V = \dfrac{\pi R^{2} H}{3}$ et tronc de cône = différence de deux cônes (Q15) ; programme de calcul = expression littérale, équation du second degré, équation produit nul (Q16–Q23) ; angles du carré et du triangle équilatéral, alignement = angle plat (Q24) ; construction par blocs : convertir les longueurs avec l’échelle et tourner des angles extérieurs (Q25).
-- **Questions appuyées sur des figures illisibles** (Q6, Q8, Q9, Q26, et les marques d’angles droits de l’exercice 2) : méthode donnée, réponse déductible du texte indiquée quand elle existe ; les limites sont détaillées dans la revue.
+- **Partie 1 (automatismes)** : écriture scientifique d’un nombre strictement positif $a \times 10^{n}$ avec $1 \leq a < 10$ ; identité $(a-b)(a+b) = a^{2} - b^{2}$ ; volume du pavé droit $V = L \times l \times h$ ; critère de divisibilité par 9 (somme des chiffres) ; vitesse moyenne $v = d/t$ après conversion de la durée en heures ; probabilité = effectif favorable / effectif total quand les cas sont équiprobables ; coefficient multiplicateur d’une baisse de 10 % : $0{,}90$.
+- **Partie 2** : comparaison de tarifs = fonctions affines, égalité des prix lorsque $f(x) = g(x)$ (Q10–Q11) ; Pythagore dans le triangle rectangle puis Thalès dans la configuration de deux droites sécantes (Q12–Q14) ; volume du cône $V = \dfrac{\pi R^{2} H}{3}$ et tronc de cône = différence de deux cônes (Q15) ; programme de calcul = expression littérale, lecture du tableur, équation produit nul (Q16–Q23) ; angles du carré et du triangle équilatéral, angle plat formé par deux demi-droites opposées (Q24) ; construction par blocs : convertir les longueurs avec l’échelle et tourner des angles extérieurs (Q25–Q26).

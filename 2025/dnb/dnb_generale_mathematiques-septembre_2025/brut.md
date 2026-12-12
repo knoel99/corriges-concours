@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session de septembre 2025 (code 25GENMATMEAG3, durée 2 h 00, 100 points, 8 pages). L'utilisation de la calculatrice avec mode examen actif est autorisée (calculatrice « type collège » également) ; l'utilisation du dictionnaire est interdite. Le sujet comporte **cinq exercices indépendants**, que le candidat peut traiter dans l'ordre de son choix :
@@ -13,8 +15,6 @@
 - **Exercice 3 (22 points)** — géométrie dans le plan : théorème de Thalès, réciproque du théorème de Pythagore, trigonométrie dans le triangle rectangle, triangles semblables ;
 - **Exercice 4 (20 points)** — temps de filtration d'une piscine : fonction affine, proportionnalité, image, équation, consommation électrique et coût ;
 - **Exercice 5 (20 points)** — dessus de table carré : aires et pourcentage, transformation géométrique, programmation par blocs (type Scratch).
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; la figure de l'exercice 3, la courbe de l'exercice 4 (Q3), la vue du dessus de la table, le bloc Scratch et les trois programmes de l'exercice 5 sont des images non lisibles. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue).
 
 ## Exercice 1 (20 points) — La playlist d'Aurélie
 
@@ -51,7 +51,10 @@ Comme $0{,}5$ min $= 30$ s :
 Chaque chanson a la même probabilité d'être choisie. Il y a 6 comptines parmi 22 chansons, donc :
 
 $$
-P(\text{« comptine »}) = \frac{6}{22} = \boxed{\frac{3}{11}}.
+\begin{aligned}
+P(\text{comptine}) &= \frac{6}{22} \\
+&= \boxed{\frac{3}{11}}.
+\end{aligned}
 $$
 
 ### Q3b
@@ -60,7 +63,7 @@ L'événement « ne pas écouter une berceuse » est l'événement contraire de 
 
 $$
 \begin{aligned}
-P(\text{« non berceuse »}) &= 1 - \frac{7}{22} \\
+P(\text{non berceuse}) &= 1 - \frac{7}{22} \\
 &= \frac{22 - 7}{22} \\
 &= \boxed{\frac{15}{22}}.
 \end{aligned}
@@ -71,7 +74,10 @@ $$
 Les nombres premiers compris entre 1 et 22 sont 2, 3, 5, 7, 11, 13, 17 et 19 : il y en a 8. Donc :
 
 $$
-P(\text{« numéro premier »}) = \frac{8}{22} = \frac{4}{11}.
+\begin{aligned}
+P(\text{numéro premier}) &= \frac{8}{22} \\
+&= \frac{4}{11}.
+\end{aligned}
 $$
 
 Comparons $\frac{4}{11}$ et $\frac{1}{3}$ en réduisant au même dénominateur :
@@ -114,7 +120,7 @@ $$
 8{,}6 \times 10^{-4} = \boxed{0{,}000\,86}.
 $$
 
-**Réponse D.**
+**Réponse B.**
 
 ### Q4
 #### Solution
@@ -156,7 +162,7 @@ Données : ABC est un triangle rectangle en B ; les points B, E et C sont align�
 
 ### Q1a
 #### Solution
-Les points B, E et C sont alignés et BE = 3 cm < BC = 7,5 cm, donc E est situé entre B et C. Ainsi :
+Sur la figure, E appartient au segment $[BC]$. On peut donc soustraire BE de BC pour obtenir CE.
 
 $$
 \begin{aligned}
@@ -210,7 +216,12 @@ On constate que $CF^2 + EF^2 = CE^2$ : d'après la **réciproque du théorème d
 Le triangle ABC est rectangle en B, donc :
 
 $$
-\tan(\widehat{BCA}) = \frac{\text{côté opposé}}{\text{côté adjacent}} = \frac{AB}{BC} = \frac{10}{7{,}5} = \frac{4}{3}.
+\begin{aligned}
+\tan(\widehat{BCA}) &= \frac{\text{côté opposé}}{\text{côté adjacent}} \\
+&= \frac{AB}{BC} \\
+&= \frac{10}{7{,}5} \\
+&= \frac{4}{3}.
+\end{aligned}
 $$
 
 À la calculatrice :
@@ -223,15 +234,20 @@ $$
 
 ### Q3b
 #### Solution
-**Oui, les triangles ABC et CEF sont semblables.** En effet, les points B, E, C d'une part et A, F, C d'autre part sont alignés, donc l'angle $\widehat{BCA}$ et l'angle $\widehat{ECF}$ sont le même angle ; de plus le triangle ABC est rectangle en B et le triangle CEF est rectangle en F (Q2). Deux angles égaux suffisent à conclure (correspondance C ↔ C, B ↔ F, A ↔ E).
+**Oui, les triangles ABC et CEF sont semblables.** Comme $E \in [CB]$ et $F \in [CA]$, les deux triangles ont le même angle en C, soit $\widehat{BCA} = \widehat{ECF}$. De plus, le triangle ABC est rectangle en B et le triangle CEF est rectangle en F (Q2). Deux angles égaux suffisent à conclure (correspondance C ↔ C, B ↔ F, A ↔ E).
 
 Vérification par les côtés : d'après le théorème de Pythagore dans ABC,
 
 $$
-CA = \sqrt{AB^2 + BC^2} = \sqrt{10^2 + 7{,}5^2} = \sqrt{156{,}25} = 12{,}5 \text{ cm},
+\begin{aligned}
+CA &= \sqrt{AB^2 + BC^2} \\
+&= \sqrt{10^2 + 7{,}5^2} \\
+&= \sqrt{156{,}25} \\
+&= 12{,}5 \text{ cm}.
+\end{aligned}
 $$
 
-et l'on a bien :
+On a bien les rapports suivants entre les côtés correspondants.
 
 $$
 \begin{aligned}
@@ -309,7 +325,7 @@ D'après le document 2 (prix d'un kWh : 0,23 €), la dépense est :
 
 $$
 \begin{aligned}
-793{,}6 \times 0{,}23 &= \boxed{182{,}528 \text{ €}}.
+793{,}6 \times 0{,}23 &= \boxed{182{,}528\,\text{euros}}.
 \end{aligned}
 $$
 
@@ -362,21 +378,27 @@ $$
 #### Solution
 Les quatre plaques en bois sont identiques et disposées symétriquement autour de la plaque centrale carrée : pour passer du rectangle n°1 au rectangle n°2, deux plaques voisines, on tourne d'un quart de tour autour du centre de la table.
 
-**La transformation est une rotation d'un quart de tour (90°) autour du centre du dessus de la table.**
+**La transformation est une rotation d'un quart de tour (90°) autour du centre de la table, dans le sens inverse des aiguilles d'une montre.**
 
 ### Q4a
 #### Solution
-Le bloc dessine le rectangle n°1, de dimensions 60 cm × 20 cm, et 1 pas correspond à 1 cm. Les lignes 3, 5 et 6 à compléter sont donc les valeurs déduites de ces dimensions et de la forme du rectangle : **60** (avancer de 60 pas), **20** (avancer de 20 pas) et **90** (tourner de 90° à chaque coin, le rectangle se fermant après deux rotations de 90°). On recopie le bloc en plaçant 60, 20 et 90 aux lignes vides. L'affectation exacte de chaque valeur à l'une des trois lignes du bloc, image non lisible dans l'extraction texte, n'est pas précisée ici (limite signalée dans la revue).
+- Ligne 3 — répéter **2 fois**.
+- Ligne 5 — tourner **de 90° vers la gauche**.
+- Ligne 6 — avancer **de 20 pas**.
+
+Chaque passage dans la boucle trace deux côtés consécutifs, de 60 puis de 20 pas. Après deux passages et quatre quarts de tour, le lutin retrouve son point de départ et son orientation initiale.
 
 ### Q4b
 #### Solution
-La vue du dessus de la table comporte les quatre rectangles en bois et la plaque carrée centrale. Le programme cherché est donc celui qui **trace le rectangle n°1 quatre fois en tournant de 90° entre deux tracés** (quatre quarts de tour autour du centre), **puis trace le carré central de côté 40 pas** (car $80 - 2 \times 20 = 40$ cm). Parmi les programmes A, B et C, c'est celui qui réalise cette séquence ; les trois programmes étant des images non lisibles dans l'extraction texte, la lettre exacte n'est pas indiquée ici (limite signalée dans la revue).
+**Le programme C** trace la vue du dessus de la table. À la fin du bloc « Rectangle », le lutin revient à son point de départ et relève le stylo. Il avance alors de **80 pas**, soit la longueur d'un côté de la table, puis tourne de **90° vers la gauche**.
+
+Les quatre répétitions placent ainsi un rectangle à chaque coin. Leurs bords intérieurs délimitent le carré central de $80 - 2 \times 20 = 40$ pas de côté.
 
 ## Bilan
 
-- **Exercice 1** : effectifs (22 = 9 + 6 + 7) ; moyenne $\frac{55}{22} = 2{,}5$ min = 2 min 30 s ; probabilités équiprobables $\frac{6}{22} = \frac{3}{11}$, $\frac{15}{22}$ (contraire), $\frac{8}{22} = \frac{4}{11}$ pour les numéros premiers (2, 3, 5, 7, 11, 13, 17, 19), et $\frac{4}{11} > \frac{1}{3}$ car $\frac{4}{11} - \frac{1}{3} = \frac{1}{33} > 0$.
-- **Exercice 2 (QCM)** : étendue 12 (C) ; 1 L = 1 dm³ (C) ; $8{,}6 \times 10^{-4} = 0{,}000\,86$ (D) ; largeur 60 cm (D) ; réduction 20 % (D) ; $4x^2 - 25 = (2x-5)(2x+5)$ (B).
+- **Exercice 1** : effectifs (22 = 9 + 6 + 7) ; moyenne $\frac{55}{22} = 2{,}5$ min = 2 min 30 s ; en situation d'équiprobabilité, on obtient $\frac{6}{22} = \frac{3}{11}$, $\frac{15}{22}$ (contraire), $\frac{8}{22} = \frac{4}{11}$ pour les numéros premiers (2, 3, 5, 7, 11, 13, 17, 19), et $\frac{4}{11} > \frac{1}{3}$ car $\frac{4}{11} - \frac{1}{3} = \frac{1}{33} > 0$.
+- **Exercice 2 (QCM)** : étendue 12 (C) ; 1 L = 1 dm³ (C) ; $8{,}6 \times 10^{-4} = 0{,}000\,86$ (B) ; largeur 60 cm (D) ; réduction 20 % (D) ; $4x^2 - 25 = (2x-5)(2x+5)$ (B).
 - **Exercice 3** : CE = 7,5 − 3 = 4,5 cm ; Thalès dans le triangle CBD avec (EF) ∥ (BD) : $EF = 6 \times \frac{4{,}5}{7{,}5} = 3{,}6$ cm ; réciproque de Pythagore ($2{,}7^2 + 3{,}6^2 = 4{,}5^2$) : CEF rectangle en F ; $\tan(\widehat{BCA}) = \frac{10}{7{,}5} = \frac{4}{3}$ donc $\widehat{BCA} \approx 53°$ ; ABC et CEF semblables (angle C commun, angles droits en B et F, rapport $\frac{25}{9}$).
-- **Exercice 4** : $f(x) = (x+4) \times 0{,}5 = 0{,}5x + 2$ ; $f(26) = 15$ h ; $f$ affine non proportionnelle ($f(0) = 2 \neq 0$) ; $f(10) = 7$ ; $0{,}5x + 2 = 17 \Rightarrow x = 30$ °C ; consommation $0{,}8 \times 16 \times 62 = 793{,}6$ kWh, coût $793{,}6 \times 0{,}23 \approx 182{,}53$ €.
-- **Exercice 5** : aire du carré $80^2 = 6\,400$ cm² ; aire du verre $6\,400 - 4 \times 1\,200 = 1\,600$ cm², soit 25 % ; rotation d'un quart de tour autour du centre ; Scratch : côtés de 60 pas et 20 pas, rotations de 90°, carré central de 40 pas.
-- **Limites** : la figure de l'exercice 3, la courbe de l'exercice 4, la vue de la table, le bloc Scratch et les programmes A/B/C de l'exercice 5 sont des images non OCRisées → méthodes données, réponses déductibles du texte, aucune valeur inventée (voir revue).
+- **Exercice 4** : $f(x) = (x+4) \times 0{,}5 = 0{,}5x + 2$ ; $f(26) = 15$ h ; $f$ affine non proportionnelle ($f(0) = 2 \neq 0$) ; $f(10) = 7$ ; $0{,}5x + 2 = 17 \Rightarrow x = 30$ °C.
+  - En 62 jours, la pompe consomme $0{,}8 \times 16 \times 62 = 793{,}6$ kWh, pour un coût de $793{,}6 \times 0{,}23 \approx 182{,}53$ €.
+- **Exercice 5** : aire du carré $80^2 = 6\,400$ cm² ; aire du verre $6\,400 - 4 \times 1\,200 = 1\,600$ cm², soit 25 % ; rotation d'un quart de tour autour du centre. Dans Scratch, les lignes 3, 5 et 6 reçoivent respectivement 2, 90 et 20. Le programme C déplace le lutin de 80 pas entre deux rectangles et laisse un carré central de 40 pas de côté.

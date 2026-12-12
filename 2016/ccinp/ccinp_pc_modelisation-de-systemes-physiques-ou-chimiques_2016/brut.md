@@ -4,16 +4,18 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
-## Présentation du sujet
+**Révision** · GPT-6.3 Astra Max standard
+
+## Partie I — Présentation du problème
 
 Épreuve spécifique de la filière PC (code PCMS006), session 2016, jeudi 5 mai 2016, 8 h – 12 h, calculatrices autorisées. Le sujet (16 pages, deux annexes : commandes usuelles de Scilab et fonctions Python numpy / matplotlib.pyplot) porte sur la **détermination du coefficient de transfert $k_L$ d'un polluant gazeux A dans un solvant liquide**, paramètre nécessaire au dimensionnement des colonnes d'absorption industrielles.
 
 Découpage et notions mobilisées :
 
-- **Partie II — Modélisation des phénomènes** (Q1.1 à Q2.7) : loi de Henry à l'interface gaz–liquide ; bilans de matière sur la phase gazeuse modélisée en réacteur ouvert parfaitement agité en régime permanent, et sur la phase liquide modélisée en réacteur semi-fermé (puis fermé) parfaitement agité en régime transitoire ; résolution d'une équation différentielle du premier ordre pour l'absorption physique seule (Q1.1–Q1.10), puis établissement d'un système de deux équations différentielles couplées en présence du réactif B (réaction A + B → produits, Q2.1–Q2.7) ;
+- **Partie II — Modélisation des phénomènes** (Q1.1 à Q2.7) : loi de Henry à l'interface gaz–liquide ; bilans de matière sur la phase gazeuse modélisée en réacteur ouvert parfaitement agité en régime permanent, et sur la phase liquide modélisée en réacteur parfaitement agité, semi-fermé pour A et fermé pour B, en régime transitoire ; résolution d'une équation différentielle du premier ordre pour l'absorption physique seule (Q1.1–Q1.10), puis établissement d'un système de deux équations différentielles couplées en présence du réactif B (réaction A + B → produits, Q2.1–Q2.7) ;
 - **Partie III — Traitement numérique des données expérimentales** (Q3.1.a à Q3.15) : chargement et tracé des données du fichier `data.txt` ; méthode des moindres carrés ; optimisation par la méthode de Nelder–Mead en dimension 1 (réindexation, réflexion, étirement, contraction, réduction) puis généralisation par tri par sélection ; résolution du système d'EDO par la méthode d'Euler à pas fixe ; détermination du produit $k_L a$, puis de l'aire interfaciale $a$ et du coefficient $k_L$ ; simulations et intégration par la méthode des trapèzes. Langage au choix (Python ou Scilab, le même pour tout le sujet) : Python retenu ici.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures 1 à 7 et tous les glyphes mathématiques sont illisibles dans l'extraction. Les notations ont été reconstruites à partir du texte et des unités (coefficient de transfert $k_L$ en m·s⁻¹, aire interfaciale $a$ en m²·m⁻³, concentrations $C_A$, $C_B$, pressions $p_A$, débits molaires $F_A$, volume liquide $V_{\mathrm{liq}}$, constante de Henry $H$, diffusivité $D_A$, constante cinétique $k$, vitesse apparente $r_{\mathrm{app}}$). Le volume $V_{\mathrm{liq}}$, lisible seulement sur la figure 2, est déduit des données numériques : $V_{\mathrm{liq}} = 1{,}0\times10^{-3}\ \mathrm{m^{3}}$ (1,0 L). Aucun résultat appuyé sur une figure illisible n'est inventé ; les limites sont détaillées dans la revue.
+Les figures 2 et 5 donnent le même volume liquide pour les deux expériences, $V_{\mathrm{liq}} = 1{,}0\ \mathrm{L} = 1{,}0\times10^{-3}\ \mathrm{m^3}$.
 
 ## Partie II — Modélisation des phénomènes
 
@@ -27,9 +29,13 @@ $$p_A^* = H\,C_A^*$$
 
 À l'interface, $p_A^* = p_A = 1{,}0$ bar (A est seul dans la phase gazeuse). D'où :
 
-$$C_A^* = \frac{p_A^*}{H} = \frac{1{,}0}{26{,}0}\ \mathrm{mol\cdot L^{-1}} = 3{,}85\times10^{-2}\ \mathrm{mol\cdot L^{-1}}$$
-
-$$C_A^* = 3{,}85\times10^{-2}\times 10^{3}\ \mathrm{mol\cdot m^{-3}}$$
+$$
+\begin{aligned}
+C_A^* &= \frac{p_A^*}{H}\\
+      &= \frac{1{,}0}{26{,}0}\ \mathrm{mol\cdot L^{-1}}\\
+      &= \frac{1000}{26}\ \mathrm{mol\cdot m^{-3}}
+\end{aligned}
+$$
 
 $$\boxed{C_A^* \approx 38{,}5\ \mathrm{mol\cdot m^{-3}}}$$
 
@@ -47,7 +53,7 @@ L'expression est bien homogène à un **débit molaire**.
 
 ### Q1.3
 #### Solution
-À l'instant initial, $C_A(0) = 0 < C_A^*$ : le terme $k_L\,a\,(C_A^* - C_A)\,V_{\mathrm{liq}}$ est **positif** (c'est un débit entrant dans la phase liquide). La concentration $C_A$ **augmente donc au cours du temps**, de 0 vers la valeur asymptotique $C_A^*$ : le solvant se charge en polluant jusqu'à l'équilibre de Henry.
+À l'instant initial, $C_A(0) = 0 < C_A^*$ : le terme $k_L\,a\,(C_A^* - C_A)\,V_{\mathrm{liq}}$ est **positif** (c'est un débit entrant dans la phase liquide). La concentration $C_A$ **augmente donc au cours du temps**, de 0 vers la valeur asymptotique $C_A^*$ : le solvant se charge en polluant jusqu'à l'équilibre de Henry. Le terme de transfert reste positif tant que $C_A < C_A^*$ et tend vers zéro.
 
 ### Q1.4
 #### Solution
@@ -100,7 +106,7 @@ D'après Q1.4, $F_A = F_A^* = k_L\,a\,(C_A^* - C_A)\,V_{\mathrm{liq}}$ ; en inje
 
 $$\boxed{F_A(t) = k_L\,a\,V_{\mathrm{liq}}\,C_A^*\,e^{-k_L a t}}$$
 
-Homogénéité : $[k_L a] = \mathrm{s^{-1}}$ et $[V_{\mathrm{liq}} C_A^*] = \mathrm{m^{3}\cdot mol\cdot m^{-3}} = \mathrm{mol}$ :
+L'exposant $-k_L a t$ est sans dimension puisque $[k_L a] = \mathrm{s^{-1}}$. De plus, $[V_{\mathrm{liq}} C_A^*] = \mathrm{m^{3}\cdot mol\cdot m^{-3}} = \mathrm{mol}$ :
 
 $$[F_A] = \mathrm{s^{-1}\times mol} = \mathrm{mol\cdot s^{-1}}$$
 
@@ -118,11 +124,9 @@ Le débit molaire en entrée s'annule : à l'équilibre, le solvant est saturé 
 
 ### Q2.1
 #### Solution
-**Non**, le bilan sur la phase gazeuse n'est pas modifié. La réaction chimique a lieu uniquement dans la phase liquide (B ne passe pas en phase gazeuse) ; en phase gazeuse, A ne fait toujours que transiter (pas d'accumulation en régime permanent, pas de réaction), donc :
+**Non**, le bilan sur la phase gazeuse n'est pas modifié. La réaction chimique a lieu uniquement dans la phase liquide (B ne passe pas en phase gazeuse) ; en phase gazeuse, A ne fait toujours que transiter (pas d'accumulation en régime permanent, pas de réaction). La relation suivante reste donc valable.
 
 $$F_A = F_A^* = k_L\,a\,(C_A^* - C_A)\,V_{\mathrm{liq}}$$
-
-reste valable.
 
 ### Q2.2
 #### Solution
@@ -138,7 +142,7 @@ $$\left[\sqrt{D_A\,k\,C_B}\right] = \mathrm{m\cdot s^{-1}}$$
 
 $$\boxed{[r_{\mathrm{app}}] = \mathrm{m^{-1}}\times\mathrm{mol\cdot m^{-3}}\times\mathrm{m\cdot s^{-1}} = \mathrm{mol\cdot m^{-3}\cdot s^{-1}}}$$
 
-Unité SI : **mol·m⁻³·s⁻¹**, celle d'une vitesse volumique de réaction.
+La dimension est celle d'une quantité de matière par unité de volume et de temps, $\mathsf{N}\,\mathsf{L}^{-3}\,\mathsf{T}^{-1}$. L'unité SI de cette vitesse volumique est **mol·m⁻³·s⁻¹**.
 
 ### Q2.3
 #### Solution
@@ -168,10 +172,12 @@ $$\boxed{\frac{dC_B}{dt} = -r_{\mathrm{app}}}$$
 #### Solution
 Système de deux équations différentielles ordinaires couplées, avec $r_{\mathrm{app}} = a\,C_A^*\sqrt{D_A k C_B}$ :
 
-$$\begin{cases}
+$$
+\begin{cases}
 \dfrac{dC_A}{dt} = k_L\,a\,(C_A^* - C_A) - a\,C_A^*\sqrt{D_A\,k\,C_B}\\[8pt]
 \dfrac{dC_B}{dt} = -a\,C_A^*\sqrt{D_A\,k\,C_B}
-\end{cases}$$
+\end{cases}
+$$
 
 Conditions initiales : $C_A(0) = 0$ et $C_B(0) = C_{B0} = 1000{,}0\ \mathrm{mol\cdot m^{-3}}$.
 
@@ -181,7 +187,7 @@ On rappelle le modèle de Q1.9, noté formellement $F_A = f(t, k_L a)$ :
 
 $$F_A^{th}(t) = k_L\,a\,V_{\mathrm{liq}}\,C_A^*\,e^{-k_L a t}$$
 
-Constantes utiles pour le code : $C_A^* \approx 38{,}5\ \mathrm{mol\cdot m^{-3}}$ (Q1.1) et $V_{\mathrm{liq}} = 1{,}0\times10^{-3}\ \mathrm{m^{3}}$ (volume déduit des données, voir revue).
+Constantes utiles pour le code : $C_A^* \approx 38{,}5\ \mathrm{mol\cdot m^{-3}}$ (Q1.1) et $V_{\mathrm{liq}} = 1{,}0\times10^{-3}\ \mathrm{m^{3}}$ (figures 2 et 5).
 
 **III.1 — Détermination de la valeur du produit $k_L a$**
 
@@ -190,10 +196,11 @@ Constantes utiles pour le code : $C_A^* \approx 38{,}5\ \mathrm{mol\cdot m^{-3}}
 ```python
 import numpy as np
 
-t_exp    = np.loadtxt('data.txt', delimiter=' ', usecols=[0])  # temps (s)
-F_A_exp1 = np.loadtxt('data.txt', delimiter=' ', usecols=[1])  # débit expérience 1 (mol/s)
-F_A_exp2 = np.loadtxt('data.txt', delimiter=' ', usecols=[2])  # débit expérience 2 (mol/s)
-N = len(t_exp)                                                 # nombre de points expérimentaux
+# Par défaut, un ou plusieurs espaces séparent les colonnes.
+t_exp = np.loadtxt('data.txt', usecols=[0])    # temps (s)
+Fa_exp1 = np.loadtxt('data.txt', usecols=[1])  # débit sans réaction (mol/s)
+Fa_exp2 = np.loadtxt('data.txt', usecols=[2])  # débit avec réaction (mol/s)
+n = len(t_exp)                                # nombre de mesures
 ```
 
 ### Q3.1.b
@@ -201,7 +208,7 @@ N = len(t_exp)                                                 # nombre de point
 ```python
 import matplotlib.pyplot as plt
 
-plt.plot(t_exp, F_A_exp1, 'o')   # évolution du débit (absorption physique seule)
+plt.plot(t_exp, Fa_exp1, 'o')   # évolution du débit (absorption physique seule)
 plt.xlabel('t (s)')
 plt.ylabel('F_A (mol/s)')
 plt.title('Expérience 1 : absorption physique seule')
@@ -210,62 +217,75 @@ plt.show()
 
 ### Q3.2
 #### Solution
-Somme des carrés des écarts : $\chi(k_L a) = \sum_{i=1}^{N}\left(F_{A,i}^{exp} - F_{A,i}^{th}(k_L a)\right)^2$, avec $F_{A,i}^{th} = k_L\,a\,V_{\mathrm{liq}}\,C_A^*\,e^{-k_L a t_i}$ (modèle de Q1.9) :
+Pour les $n$ mesures de la première expérience, on utilise le modèle de Q1.9 et on calcule
+
+$$S(k_L a) = \sum_{i=1}^{n}\left(F_{A,i}^{\mathrm{exp1}} - F_{A,i}^{\mathrm{th1}}(k_L a)\right)^2.$$
 
 ```python
 V_liq = 1.0e-3        # m3 : volume de la phase liquide
-C_A_etoile = 38.5     # mol/m3 : concentration de A à l'interface (Q1.1)
+C_A_etoile = 1000.0 / 26.0   # mol/m3, sans arrondi intermédiaire (Q1.1)
 
-def smc(kla, t_exp, F_A_exp1):
+def smc(kla, t_exp, Fa_exp1):
     F_A_th = kla * V_liq * C_A_etoile * np.exp(-kla * t_exp)
-    return np.sum((F_A_exp1 - F_A_th)**2)
+    return np.sum((Fa_exp1 - F_A_th)**2)
 ```
 
 ### Q3.3.a
 #### Solution
+Pour une fonction `f` et deux abscisses `xM` et `xN` données, on impose $f(x_M)\leq f(x_N)$.
+
 ```python
-def reindexe(f, xP, xM):
-    # on réindexe pour avoir f(xP) <= f(xM)
-    if f(xP) > f(xM):
-        xP, xM = xM, xP
-    return xP, xM
+if f(xM) > f(xN):
+    xM, xN = xN, xM
 ```
 
 ### Q3.3.b
 #### Solution
+L'énoncé ne précise pas le cas $f(x_R)=f(x_M)$. On choisit alors de contracter le segment.
+
 ```python
-def iteration_NM(f, xP, xM):
-    xP, xM = reindexe(f, xP, xM)        # f(xP) <= f(xM)
-    xC = xP + (xP - xM)                 # réflexion de M par rapport à P
-    if f(xC) < f(xP):
-        xE = xP + 2*(xP - xM)           # étirement dans la direction de la réflexion
-        if f(xC) < f(xE):
-            xM = xC                     # la réflexion est meilleure : on garde C
-        else:
-            xM = xE                     # l'étirement est meilleur : on garde E
+xR = xM + (xM - xN)                  # réflexion de N par rapport à M
+if f(xR) < f(xM):                    # la réflexion améliore le minimum
+    xE = xM + 2*(xM - xN)            # étirement dans la même direction
+    if f(xR) < f(xE):
+        xN = xR                      # on conserve la réflexion
     else:
-        xQ = xM + 0.5*(xP - xM)         # contraction
-        if f(xQ) < f(xP):
-            xM = xQ
-        else:
-            xM = xP + 0.5*(xP - xM)     # réduction (homothétie de centre P, rapport -1/2)
-    return xP, xM
+        xN = xE                      # on retient E, y compris à égalité
+else:
+    xC1 = xN + 0.5*(xM - xN)         # contraction au milieu du segment
+    if f(xC1) < f(xM):
+        xN = xC1                     # le milieu améliore le minimum
+    else:
+        xN = xM + 0.5*(xM - xN)      # C2, symétrique de C1 par rapport à M
 ```
 
 ### Q3.3.c
 #### Solution
-```python
-def nelder_mead(f, xP=1.0, xM=1e-5, tol=1e-4, n_max=1000):
-    n = 0
-    while abs(xM - xP)/abs(xP) > tol and n < n_max:   # écart relatif > 1e-4
-        xP, xM = iteration_NM(f, xP, xM)
-        n += 1
-    return xP, xM, n
+Pour $x_M\ne 0$, l'arrêt sur l'écart relatif équivaut à $|x_M-x_N|<10^{-4}|x_M|$. Si $x_M=0$, on poursuit tant que les deux sommets sont distincts et que la limite d'itérations n'est pas atteinte.
 
-# application à la fonction smc (t_exp et F_A_exp1 fixés) :
-f = lambda kla: smc(kla, t_exp, F_A_exp1)
-kla_opt, _, n_iter = nelder_mead(f, 1.0, 1e-5)
+```python
+xM, xN = 1.0, 1e-5
+Itmax = 1000
+iteration = 0
+if f(xM) > f(xN):
+    xM, xN = xN, xM
+
+while iteration < Itmax:
+    if xM == xN or abs(xM - xN) < 1e-4 * abs(xM):
+        break
+    xR = xM + (xM - xN)              # réflexion
+    if f(xR) < f(xM):
+        xE = xM + 2*(xM - xN)        # étirement
+        xN = xR if f(xR) < f(xE) else xE
+    else:
+        xC1 = xN + 0.5*(xM - xN)     # contraction
+        xN = xC1 if f(xC1) < f(xM) else xM + 0.5*(xM - xN)
+    if f(xM) > f(xN):                # réindexer avant le prochain test
+        xM, xN = xN, xM
+    iteration += 1
 ```
+
+Pour ajuster $k_L a$, chaque évaluation `f(x)` correspond à `smc(x, t_exp, Fa_exp1)`. À la sortie, `xM` est la meilleure des deux abscisses.
 
 ### Q3.4
 #### Solution
@@ -278,7 +298,7 @@ F_A_th = kla_opt * V_liq * C_A_etoile * np.exp(-kla_opt * t_exp)
 ### Q3.5
 #### Solution
 ```python
-plt.plot(t_exp, F_A_exp1, 'o', label='expérience 1')
+plt.plot(t_exp, Fa_exp1, 'o', label='expérience 1')
 plt.plot(t_exp, F_A_th, '-', label='modèle (k_L a optimisé)')
 plt.xlabel('t (s)')
 plt.ylabel('F_A (mol/s)')
@@ -286,23 +306,20 @@ plt.legend()
 plt.show()
 ```
 
-**Intérêt** : superposer courbe théorique et points expérimentaux permet de valider le modèle de Q1.9 (décroissance exponentielle en $e^{-k_L a t}$) et la valeur optimisée de $k_L a$ ; un écart systématique révèlerait un modèle inadapté ou une mauvaise minimisation.
+**Intérêt** — La superposition permet de vérifier si l'exponentielle ajustée suit les points expérimentaux. Un écart systématique peut signaler un biais de mesure, un modèle inadapté ou une mauvaise minimisation. Le graphique seul ne garantit pas l'optimalité de $k_L a$.
 
 ### Q3.6
 #### Solution
-Tri par sélection : à l'itération $i$, on échange le sommet $i$ avec le sommet d'indice $j \geq i$ qui minimise $f$ :
+Tri par sélection : à l'itération $i$, on échange le sommet $i$ avec le sommet d'indice $j \geq i$ qui minimise $z$ sur cette partie de la liste :
 
 ```python
-def tri_selection(f, X):
-    # X : liste des sommets x_i du simplexe ; f déjà définie
-    n = len(X)
-    for i in range(n - 1):
-        j_min = i
-        for j in range(i + 1, n):
-            if f(X[j]) < f(X[j_min]):
-                j_min = j
-        X[i], X[j_min] = X[j_min], X[i]   # échange du premier élément avec le plus petit
-    return X
+# X est la liste des p + 1 sommets. La fonction z est déjà définie.
+for i in range(len(X) - 1):
+    j_min = i
+    for j in range(i + 1, len(X)):
+        if z(X[j]) < z(X[j_min]):
+            j_min = j
+    X[i], X[j_min] = X[j_min], X[i]   # placer le minimum restant en i
 ```
 
 **III.2 — Détermination des valeurs de $a$ et $k_L$**
@@ -322,12 +339,16 @@ def H(t, CA, CB, A):
 
 ### Q3.8.a
 #### Solution
+Le tableau 1 commence à $t_0=0$. Avec la numérotation de $1$ à $n$, on a donc $t_i^{\mathrm{exp}}=t_0+(i-1)\Delta t^{\mathrm{exp}}$. La formule de l'énoncé avec $i$ au lieu de $i-1$ décalerait les mesures d'un intervalle.
+
+On compte $m=100(n-1)$ pas d'Euler.
+
 ```python
 t0 = t_exp[0]                      # premier élément du vecteur temps
 tf = t_exp[-1]                     # dernier élément du vecteur temps
 Dt_exp = t_exp[1] - t_exp[0]       # intervalle entre deux mesures (10 s)
-Dt = Dt_exp/100                    # pas d'intégration, 100 fois plus petit
-K = int((tf - t0)/Dt)              # nombre d'intervalles (entier)
+Dt = Dt_exp/100                    # pas d'intégration (0,1 s)
+m = int(round((tf - t0)/Dt))       # nombre d'intervalles
 ```
 
 ### Q3.8.b
@@ -338,101 +359,116 @@ $$C_A(t + \Delta t) = C_A(t) + \Delta t\,\frac{dC_A}{dt}(t) + o(\Delta t)$$
 
 ### Q3.8.c
 #### Solution
-À l'ordre 0, la dérivée est approchée par le taux d'accroissement :
+On soustrait $C_A(t)$ dans le développement de Q3.8.b puis on divise par $\Delta t$. Le reste devient $o(\Delta t)/\Delta t=o(1)$. Le même calcul pour B donne les deux approximations à l'ordre 0.
 
-$$\left.\frac{dC_A}{dt}\right|_{t} \approx \frac{C_A(t + \Delta t) - C_A(t)}{\Delta t}$$
+$$\left.\frac{dC_A}{dt}\right|_{t} = \frac{C_A(t + \Delta t) - C_A(t)}{\Delta t} + o(1)$$
 
-$$\left.\frac{dC_B}{dt}\right|_{t} \approx \frac{C_B(t + \Delta t) - C_B(t)}{\Delta t}$$
+$$\left.\frac{dC_B}{dt}\right|_{t} = \frac{C_B(t + \Delta t) - C_B(t)}{\Delta t} + o(1)$$
 
 ### Q3.8.d
 #### Solution
-Aux instants discrets $t_i$ :
+Aux instants discrets $t_j$ :
 
-$$\left.\frac{dC_A}{dt}\right|_{t_i} \approx \frac{C_{A,i+1} - C_{A,i}}{\Delta t}$$
+$$\left.\frac{dC_A}{dt}\right|_{t_j} \approx \frac{C_{A,j+1} - C_{A,j}}{\Delta t}$$
 
-$$\left.\frac{dC_B}{dt}\right|_{t_i} \approx \frac{C_{B,i+1} - C_{B,i}}{\Delta t}$$
+$$\left.\frac{dC_B}{dt}\right|_{t_j} \approx \frac{C_{B,j+1} - C_{B,j}}{\Delta t}$$
 
 ### Q3.8.e
 #### Solution
 Schéma d'Euler explicite :
 
-$$C_{A,i+1} = C_{A,i} + \Delta t\,G(t_i,\,C_{A,i},\,C_{B,i},\,a,\,k_L a)$$
+$$C_{A,j+1} = C_{A,j} + \Delta t\,G(t_j,\,C_{A,j},\,C_{B,j},\,a,\,k_L a)$$
 
-$$C_{B,i+1} = C_{B,i} + \Delta t\,H(t_i,\,C_{A,i},\,C_{B,i},\,a)$$
+$$C_{B,j+1} = C_{B,j} + \Delta t\,H(t_j,\,C_{A,j},\,C_{B,j},\,a)$$
 
 ### Q3.8.f
 #### Solution
 ```python
 def Euler(G, H, t0, tf, CA0, CB0, Dt, m, a, kla):
-    K = int(round((tf - t0)/Dt))   # nombre d'intervalles (vaut 100*(m-1) sur la fenêtre expérimentale)
-    t = t0 + Dt*np.arange(K + 1)   # vecteur temps
-    CA = np.zeros(K + 1)
-    CB = np.zeros(K + 1)
-    CA[0] = CA0                    # C_A(0) = 0
-    CB[0] = CB0                    # C_B(0) = C_B0
-    for i in range(K):
-        CA[i+1] = CA[i] + Dt*G(t[i], CA[i], CB[i], a, kla)
-        CB[i+1] = CB[i] + Dt*H(t[i], CA[i], CB[i], a)
+    t = np.linspace(t0, tf, m + 1)   # m intervalles de longueur Dt
+    CA = np.zeros(m + 1)
+    CB = np.zeros(m + 1)
+    CA[0] = CA0
+    CB[0] = CB0
+    for j in range(m):
+        CA[j+1] = CA[j] + Dt*G(t[j], CA[j], CB[j], a, kla)
+        CB[j+1] = CB[j] + Dt*H(t[j], CA[j], CB[j], a)
+        # En cas d'épuisement de B, limiter la consommation des deux réactifs.
+        if CB[j+1] < 0:
+            CA[j+1] -= CB[j+1]
+            CB[j+1] = 0.0
     return t, CA
 ```
 
+Si le pas d'Euler consomme plus de B qu'il n'en reste, on réduit d'autant la consommation de A (stœchiométrie 1:1) et on fixe $C_B$ à zéro. La réaction cesse alors et la racine carrée reste définie.
+
 ### Q3.9
 #### Solution
-```python
-C_B0 = 1000.0     # mol/m3 : concentration initiale de B
+Avec la convention de Q3.8.a, la mesure $i$ correspond à l'indice $100(i-1)$ du tableau d'Euler. On retient donc `CA[::100]`, y compris la valeur initiale. D'après Q2.1, $F_A=k_L a V_{\mathrm{liq}}(C_A^*-C_A)$.
 
-t, CA = Euler(G, H, t_exp[0], t_exp[-1], 0.0, C_B0, Dt, N, a, kla_opt)
-CA_th = CA[::100]                                           # C_A aux instants t_i = t0 + i*Dt_exp
-F_A_th = kla_opt*V_liq*(C_A_etoile - CA_th)                 # débit théorique (Q1.2 et Q2.1)
+```python
+C_B0_exp = 1000.0  # mol/m3, concentration initiale de B dans l'expérience 2
+a = 10.0           # exemple en m2/m3, valeur fournie en Q3.11
+
+t, CA = Euler(G, H, t0, tf, 0.0, C_B0_exp, Dt, m, a, kla_opt)
+CA_th = CA[::100]
+F_A_th2 = kla_opt*V_liq*(C_A_etoile - CA_th)
 ```
 
 ### Q3.10
 #### Solution
 ```python
-def smc2(a, t_exp, F_A_exp2):
-    t, CA = Euler(G, H, t_exp[0], t_exp[-1], 0.0, C_B0, Dt, len(t_exp), a, kla_opt)
+def smc2(a, t_exp, Fa_exp2):
+    Dt = (t_exp[1] - t_exp[0])/100
+    m = 100*(len(t_exp) - 1)
+    t, CA = Euler(G, H, t_exp[0], t_exp[-1], 0.0, C_B0_exp, Dt, m, a, kla_opt)
     CA_th = CA[::100]
-    F_A_th = kla_opt*V_liq*(C_A_etoile - CA_th)
-    return np.sum((F_A_exp2 - F_A_th)**2)
+    F_A_th2 = kla_opt*V_liq*(C_A_etoile - CA_th)
+    return np.sum((Fa_exp2 - F_A_th2)**2)
 ```
 
 ### Q3.11
 #### Solution
 ```python
-a_opt = 10.0                 # m2/m3 : aire interfaciale optimisée (Nelder-Mead sur smc2)
+a_opt = 10.0                 # m2/m3, valeur fournie en Q3.11
 k_L = kla_opt/a_opt          # m/s : coefficient de transfert
 print("a_opt =", a_opt, "m2.m-3")
 print("k_L =", k_L, "m.s-1")
 ```
 
-$$\boxed{k_L = \frac{k_L a}{a} = \frac{5{,}0\times10^{-3}}{10{,}0} = 5{,}0\times10^{-4}\ \mathrm{m\cdot s^{-1}}}$$
+$$
+\begin{aligned}
+k_L &= \frac{(k_L a)_{\mathrm{opt}}}{a_{\mathrm{opt}}}\\
+    &= \frac{5{,}0\times10^{-3}}{10{,}0}\ \mathrm{m\cdot s^{-1}}
+\end{aligned}
+$$
+
+$$\boxed{k_L = 5{,}0\times10^{-4}\ \mathrm{m\cdot s^{-1}}}$$
 
 **III.3 — Utilisation du modèle pour réaliser des simulations**
 
 ### Q3.12
 #### Solution
-$r_{\mathrm{app}} \propto \sqrt{C_B}$ : plus $C_{B0}$ est grande, plus A est consommé rapidement en phase liquide, plus $C_A$ reste faible, plus la force motrice du transfert $(C_A^* - C_A)$ — et donc le débit d'entrée $F_A = k_L\,a\,V_{\mathrm{liq}}(C_A^* - C_A)$ — reste élevé longtemps. **Le débit molaire en entrée du réacteur augmente avec la concentration initiale $C_{B0}$ de B.**
+À $t=0$, le solvant ne contient pas encore de A. Le débit initial $F_A(0)=k_L a V_{\mathrm{liq}}C_A^*$ est donc indépendant de $C_{B0}$.
+
+Comme $r_{\mathrm{app}}\propto\sqrt{C_B}$, une concentration initiale de B plus grande favorise la consommation de A et maintient $C_A$ plus faible. **À un instant $t>0$ fixé, le débit d'entrée augmente donc avec $C_{B0}$**, dans le domaine de validité du modèle.
 
 ### Q3.13
 #### Solution
-La réaction chimique consomme le A dissous : elle abaisse $C_A$ dans le solvant, ce qui maintient un fort gradient de concentration à l'interface, $(C_A^* - C_A)$, et augmente le flux de A transféré par rapport à l'absorption physique seule (la vitesse apparente fait intervenir $\sqrt{D_A k C_B}$, typiquement supérieur à la conductance physique seule). C'est l'**accélération du transfert par la réaction chimique**. On le constate sur les données : en présence de B, $F_A$ reste proche de sa valeur initiale (3ᵉ colonne ≈ 1,9×10⁻⁴ mol/s), tandis qu'en absorption physique seule il décroît nettement (2ᵉ colonne : de 1,92×10⁻⁴ à 1,50×10⁻⁴ mol/s sur les 50 premières secondes).
+La réaction consomme le polluant A dissous et entretient ainsi un écart de concentration $C_A^*-C_A$ plus grand qu'en absorption physique seule. À $k_L$ et $a$ inchangés, le débit transféré $k_L a V_{\mathrm{liq}}(C_A^*-C_A)$ est donc plus élevé. C'est l'**accélération du transfert par la réaction chimique**.
+
+À 50 s, le tableau 1 donne $1{,}8667\times10^{-4}\ \mathrm{mol\cdot s^{-1}}$ avec B contre $1{,}4977\times10^{-4}\ \mathrm{mol\cdot s^{-1}}$ sans B.
 
 ### Q3.14
 #### Solution
 ```python
 C_B0 = float(input("Concentration initiale de B (mol/m3) : "))
-t0, tf = 0.0, 1000.0              # durée d'intégration : 1000 s
-Dt = 0.1                          # même pas qu'en Q3.8 (Dt_exp = 10 s)
-
-K = int((tf - t0)/Dt)
-t = t0 + Dt*np.arange(K + 1)
-CA = np.zeros(K + 1)
-CB = np.zeros(K + 1)
-CA[0] = 0.0
-CB[0] = C_B0
-for i in range(K):
-    CA[i+1] = CA[i] + Dt*G(t[i], CA[i], CB[i], a_opt, kla_opt)
-    CB[i+1] = CB[i] + Dt*H(t[i], CA[i], CB[i], a_opt)
+if C_B0 < 0:
+    raise ValueError("La concentration doit être positive ou nulle.")
+t0, tf = 0.0, 1000.0
+Dt = 0.1                          # même pas qu'en Q3.8
+m = int(round((tf - t0)/Dt))
+t, CA = Euler(G, H, t0, tf, 0.0, C_B0, Dt, m, a_opt, kla_opt)
 
 F_A_th = kla_opt*V_liq*(C_A_etoile - CA)   # prédiction du débit molaire
 
@@ -443,18 +479,27 @@ plt.title('Prédiction pour C_B0 = %g mol/m3' % C_B0)
 plt.show()
 ```
 
+Pour interpréter la prédiction, on vérifie le signe de $C_A'(0)=a C_A^*(k_L-\sqrt{D_A k C_{B0}})$. Si $C_{B0}>k_L^2/(D_A k)\approx 1{,}37\times 10^3\ \mathrm{mol\cdot m^{-3}}$, le modèle prévoit une concentration de A négative dès le départ et perd son sens physique.
+
 ### Q3.15
 #### Solution
-Quantité de matière de A transférée sur $[0; 1000\ \mathrm{s}]$, par la méthode des trapèzes :
+La quantité totale de A entrée dans le réacteur comprend la quantité consommée par la réaction. On additionne les aires des trapèzes sur les $m$ intervalles.
+
+$$
+n_A = \int_0^{1000\,\mathrm{s}} F_A(t)\,dt
+\approx \frac{\Delta t}{2}\sum_{j=0}^{m-1}\bigl(F_A(t_j)+F_A(t_{j+1})\bigr).
+$$
 
 ```python
-n_A = np.trapz(F_A_th, t)     # intégration du débit molaire (mol)
+n_A = 0.5 * Dt * np.sum(F_A_th[:-1] + F_A_th[1:])   # mol
 print("n_A =", n_A, "mol")
 ```
 
 ## Bilan
 
-- **Modélisation (Partie II)** : loi de Henry avec analyse dimensionnelle ($C_A^* = p_A/H$, conversion L → m³) : $C_A^* \approx 38{,}5\ \mathrm{mol\cdot m^{-3}}$ ; bilan sur la phase gazeuse (réacteur ouvert parfaitement agité, régime permanent) : $F_A = F_A^* = k_L a (C_A^* - C_A) V_{\mathrm{liq}}$ ; bilan sur la phase liquide (réacteur semi-fermé) : $\frac{d(C_A V_{\mathrm{liq}})}{dt} = F_A^*$, soit à volume constant $\frac{dC_A}{dt} = k_L a (C_A^* - C_A)$ ; résolution par le changement de variable $u = C_A^* - C_A$ : $C_A(t) = C_A^*(1 - e^{-k_L a t})$ et $F_A(t) = k_L a V_{\mathrm{liq}} C_A^* e^{-k_L a t}$, qui tend vers 0 quand $C_A$ tend vers $C_A^*$. Avec réaction A + B → produits : système couplé $\frac{dC_A}{dt} = k_L a (C_A^* - C_A) - r_{\mathrm{app}}$ et $\frac{dC_B}{dt} = -r_{\mathrm{app}}$, avec $r_{\mathrm{app}} = a C_A^* \sqrt{D_A k C_B}$ (unité SI : mol·m⁻³·s⁻¹).
-- **Traitement numérique (Partie III)** : `np.loadtxt(..., usecols=[...])` pour charger les trois colonnes de `data.txt` ; moindres carrés $\chi = \sum (F_A^{exp} - F_A^{th})^2$ ; Nelder–Mead en dimension 1 (réindexation, réflexion, étirement, contraction, réduction ; boucle stoppée sur l'écart relatif < 10⁻⁴ ou 1000 itérations) → $k_L a = 5{,}0\times10^{-3}\ \mathrm{s^{-1}}$ ; tri par sélection pour classer les sommets d'un simplexe en dimension quelconque ; méthode d'Euler explicite à pas fixe ($\Delta t = \Delta t_{exp}/100 = 0{,}1$ s) sur le système couplé, valeurs retenues aux instants de mesure par `CA[::100]` ; deuxième moindres carrés sur $a$ → $a = 10{,}0\ \mathrm{m^{2}\cdot m^{-3}}$, d'où $k_L = 5{,}0\times10^{-4}\ \mathrm{m\cdot s^{-1}}$ ; prédictions pour $C_{B0}$ quelconque et intégration par trapèzes (`np.trapz`).
+- **Modélisation (Partie II)** : loi de Henry avec analyse dimensionnelle ($C_A^* = p_A/H$, conversion L → m³) : $C_A^* \approx 38{,}5\ \mathrm{mol\cdot m^{-3}}$ ; bilan sur la phase gazeuse (réacteur ouvert parfaitement agité, régime permanent) : $F_A = F_A^* = k_L a (C_A^* - C_A) V_{\mathrm{liq}}$ ; bilan sur la phase liquide (réacteur semi-fermé) : $\frac{d(C_A V_{\mathrm{liq}})}{dt} = F_A^*$, soit à volume constant $\frac{dC_A}{dt} = k_L a (C_A^* - C_A)$.
+- Résolution par le changement de variable $u = C_A^* - C_A$ : $C_A(t) = C_A^*(1 - e^{-k_L a t})$ et $F_A(t) = k_L a V_{\mathrm{liq}} C_A^* e^{-k_L a t}$, qui tend vers 0 quand $C_A$ tend vers $C_A^*$.
+- Avec réaction A + B → produits : système couplé $\frac{dC_A}{dt} = k_L a (C_A^* - C_A) - r_{\mathrm{app}}$ et $\frac{dC_B}{dt} = -r_{\mathrm{app}}$, avec $r_{\mathrm{app}} = a C_A^* \sqrt{D_A k C_B}$ (unité SI : mol·m⁻³·s⁻¹).
+- **Traitement numérique (Partie III)** : `np.loadtxt(..., usecols=[...])` pour charger les trois colonnes de `data.txt` ; moindres carrés $S = \sum (F_A^{exp} - F_A^{th})^2$ ; Nelder–Mead en dimension 1 (réindexation, réflexion, étirement, contraction, réduction ; boucle stoppée sur l'écart relatif < 10⁻⁴ ou 1000 itérations) → $k_L a = 5{,}0\times10^{-3}\ \mathrm{s^{-1}}$ ; tri par sélection pour classer les sommets d'un simplexe en dimension quelconque.
+- Méthode d'Euler explicite à pas fixe ($\Delta t = \Delta t_{exp}/100 = 0{,}1$ s) sur le système couplé, valeurs retenues aux instants de mesure par `CA[::100]` ; deuxième ajustement par moindres carrés sur $a$ → $a = 10{,}0\ \mathrm{m^{2}\cdot m^{-3}}$, d'où $k_L = 5{,}0\times10^{-4}\ \mathrm{m\cdot s^{-1}}$ ; prédiction pour la concentration initiale choisie et intégration par la méthode des trapèzes.
 - **Résultats chiffrés à retenir** : $C_A^* \approx 38{,}5\ \mathrm{mol\cdot m^{-3}}$ ; $k_L a = 5{,}0\times10^{-3}\ \mathrm{s^{-1}}$ ; $a = 10{,}0\ \mathrm{m^{2}\cdot m^{-3}}$ ; $k_L = 5{,}0\times10^{-4}\ \mathrm{m\cdot s^{-1}}$.
-- **Limites** : extraction sans OCR (figures 1–7 et glyphes illisibles) ; notations reconstruites, $V_{\mathrm{liq}} = 1{,}0$ L déduit des données, formule de $r_{\mathrm{app}}$ reconstruite par cohérence dimensionnelle — voir la revue.

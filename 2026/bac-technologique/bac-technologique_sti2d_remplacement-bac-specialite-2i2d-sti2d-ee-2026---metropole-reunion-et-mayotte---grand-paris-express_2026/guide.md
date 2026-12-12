@@ -4,12 +4,14 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve 26-2D2IDEEME3 dure **3 h 30** et porte sur la ligne 15 Sud du Grand Paris Express. La calculatrice est autorisée dans les conditions indiquées en première page. Les deux volets, indépendants, sont à traiter sur des copies séparées.
 
-- La **partie commune** dure 2 h 30 et représente 14 points. Ses 26 questions portent sur l’intérêt de la ligne pour les voyageurs et les riverains, l’empreinte carbone du béton, la commande et la consommation des éclairages, puis la chaîne de puissance des escaliers mécaniques.
-- La **partie spécifique Énergies et environnement** dure 1 h et représente 6 points. Ses 12 questions suivent la distribution d’énergie du poste de redressement jusqu’aux caténaires, puis la conversion de la puissance électrique en puissance mécanique à bord du train.
+- La **partie commune** représente 14 points pour une durée indicative de 2 h 30. Ses 26 questions portent sur l’intérêt de la ligne pour les voyageurs et les riverains, l’empreinte carbone du béton, la commande et la consommation des éclairages, puis la chaîne de puissance des escaliers mécaniques.
+- La **partie spécifique Énergies et environnement** représente 6 points pour une durée indicative de 1 h. Ses 12 questions suivent la distribution d’énergie du poste de redressement jusqu’aux caténaires, puis la conversion de la puissance électrique en puissance mécanique à bord du train.
 
 Les calculs d’émissions par trajet, de volume et de durée de parcours sont accessibles dès que les unités sont posées. Pour les questions sur les schémas, suivez d’abord un chemin ou une branche entière au brouillon avant de remplir les cases. Gardez un temps de relecture pour vérifier les documents réponses et le périmètre de chaque résultat, par exemple une voiture ou une rame entière.
 
@@ -126,7 +128,7 @@ $$
 n = \frac{240}{2}
 $$
 
-On compte 120 passages dans chaque sens. À chaque passage, la part des voyageurs qui entrent ou sortent est $p=20\,\%$ de la capacité $C$ de 1 000 voyageurs par train.
+On compte 120 passages dans chaque sens. Chaque train a une capacité $C$ de 1 000 voyageurs. Par paire de passages, le nombre moyen de voyageurs entrant ou sortant de la gare représente $p=20\,\%$ de la capacité cumulée $2C$, soit 400 voyageurs.
 
 $$
 N_{\mathrm{pointe}} = 2n p C
@@ -285,9 +287,9 @@ Un taux de réduction positif exprime la quantité évitée. Dans la ligne du DR
 
 #### Solution
 
-La substitution réduit de 46,8 % les émissions dues au ciment. Si les autres constituants gardent la même empreinte et que le ciment représente 98 % de l’empreinte du béton de référence (DT6), la réduction estimée pour le béton des parois est de $0{,}98 \times 46{,}8\,\%$, soit environ **45,8 %**. **L’exigence de réduction d’au moins 40 % est satisfaite pour les parois moulées dans ce modèle.**
+La substitution réduit d’environ 46,8 % les émissions dues au ciment. Si les autres constituants gardent la même empreinte et que le ciment représente 98 % de l’empreinte du béton de référence (DT6), la réduction estimée pour le béton des parois est de $0{,}98 \times \frac{866-461}{866}$, soit environ **45,8 %**. **L’exigence de réduction d’au moins 40 % est satisfaite pour les parois moulées dans ce modèle.**
 
-La réduction de 46,8 % s’applique à la contribution du ciment au bilan. La part attribuée aux autres composants est supposée constante. La réduction de l’empreinte totale du béton est donc le produit de la part du ciment par le taux de réduction de cette part. Cette estimation concerne les parois étudiées.
+La réduction de 46,8 % s’applique à la contribution du ciment au bilan. Les émissions des autres composants sont supposées constantes en valeur absolue. La réduction de l’empreinte totale du béton est donc le produit de la part du ciment par le taux de réduction de cette part. Cette estimation concerne les parois étudiées.
 
 ## Partie 3 — Comment réduire l’énergie consommée par l’éclairage d’un train ?
 
@@ -323,7 +325,7 @@ Pour chaque type d’éclairage retenu, la puissance du train vaut six fois cell
 |---|---:|---:|
 | Latéraux | $6 \times 288$ | **1 728 W** |
 | Centraux | $6 \times 75$ | **450 W** |
-| Seuils de porte | Puissance négligée | **0 W dans le bilan** |
+| Seuils de porte | Puissance négligée | Case grisée du DR2 à laisser vide |
 
 La puissance calculée est de **2 178 W**. Pour les calculs suivants, l’énoncé fixe la puissance de référence à 2 150 W.
 

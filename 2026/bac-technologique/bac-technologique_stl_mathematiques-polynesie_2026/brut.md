@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Physique-Chimie et Mathématiques dure trois heures. Les quatre exercices portent sur la décomposition de l’eau oxygénée (4 points), les panneaux photovoltaïques (7 points), l’étude d’une fonction comportant une exponentielle (4 points) et la pile au citron (5 points). Les documents réponse DR1 à DR3 sont à rendre avec la copie.
@@ -32,7 +34,9 @@ Elle s’exprime ici en $\mathrm{mol}\cdot\mathrm{L}^{-1}\cdot\mathrm{j}^{-1}$.
 
 #### Solution
 
-On pose $k=2{,}77\times 10^{-3}$, avec $t$ exprimé en jours. Les solutions de $y'=-ky$ sont de la forme $y(t)=A\mathrm{e}^{-kt}$, où $A$ est une constante. La condition initiale donne $A=0{,}20$ puisque $\mathrm e^0=1$. Pour tout $t\ge 0$,
+On pose $k=2{,}77\times 10^{-3}$, avec $t$ exprimé en jours. Les solutions de $y'=-ky$ sont de la forme $y(t)=A\mathrm{e}^{-kt}$, où $A$ est une constante.
+
+La condition initiale donne $A=0{,}20$ puisque $\mathrm e^0=1$. Pour tout $t\ge 0$,
 
 $$
 \boxed{y(t)=0{,}20\,\mathrm{e}^{-2{,}77\times 10^{-3}t}}
@@ -280,7 +284,9 @@ $$
 
 #### Solution
 
-Le **programme n° 1** augmente $i$ tant que $f(i)<25$ et affiche la valeur de $i$ à l’arrêt. Pour tout entier $i\le 1$, le facteur $2i-3$ est négatif et donc $f(i)<0$. Puis $f(2)=\mathrm e^2$ est inférieur à 25, tandis que $f(3)=3\mathrm e^3$ dépasse 25. Le programme s’arrête et affiche **3**.
+Le **programme n° 1** augmente $i$ tant que $f(i)<25$ et affiche la valeur de $i$ à l’arrêt.
+
+Pour tout entier $i\le 1$, le facteur $2i-3$ est négatif et donc $f(i)<0$. Puis $f(2)=\mathrm e^2$ est inférieur à 25, tandis que $f(3)=3\mathrm e^3$ dépasse 25. Le programme s’arrête et affiche **3**.
 
 ### Q5a
 

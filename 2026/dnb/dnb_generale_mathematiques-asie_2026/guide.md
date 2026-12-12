@@ -4,22 +4,26 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2026, centre Asie (code 26GENMATAA1) : durée 2 h 00, coefficient 2, sujet de 9 pages, en deux parties que l’on traite séparément (les copies sont ramassées à l’issue de la partie 1).
 
-- **Partie 1 — Automatismes** (6 points, 20 minutes, **calculatrice interdite**) : neuf questions (Q1 à Q9), aucune justification demandée, pour la plupart des QCM. C’est du calcul rapide et du cours : écriture scientifique, identité remarquable, volume d’un pavé droit, critère de divisibilité par 9, vitesse moyenne, probabilité, pourcentage, mesure d’angle, lecture d’un diagramme en barres. **Questions à ne pas manquer** : Q1 à Q5 et Q7 sont immédiates et rapportent des points sûrs en quelques secondes chacune.
-- **Partie 2 — Raisonnement et résolution de problèmes** (14 points, 1 h 40, calculatrice autorisée) : quatre exercices indépendants — comparaison de deux offres tarifaires avec des fonctions affines (exercice 1, 2,5 points), théorèmes de Pythagore et de Thalès puis volumes d’un cône et d’un tronc de cône (exercice 2, 3 points), programmes de calcul, calcul littéral et équations (exercice 3, 4 points), angles d’un carré et d’un triangle équilatéral et construction par blocs (exercice 4, 2,5 points). La rédaction et la clarté des raisonnements sont évaluées sur 2 points : chaque réponse doit être justifiée.
+- **Partie 1 — Automatismes** (6 points, 20 minutes, **calculatrice interdite**) : neuf questions (Q1 à Q9), dont quatre QCM (Q1 à Q4). Aucune justification n’est demandée. C’est du calcul rapide et du cours : écriture scientifique, identité remarquable, volume d’un pavé droit, critère de divisibilité par 9, vitesse moyenne, probabilité, pourcentage, mesure d’angle, lecture d’un diagramme en barres. **Questions à ne pas manquer** : Q1 à Q5 et Q7 sont immédiates.
+- **Partie 2 — Raisonnement et résolution de problèmes** (14 points, 1 h 40, calculatrice autorisée) : quatre exercices indépendants — comparaison de deux offres tarifaires avec des fonctions affines (exercice 1, 2,5 points), théorèmes de Pythagore et de Thalès puis volumes d’un cône et d’un tronc de cône (exercice 2, 3 points), programmes de calcul, calcul littéral et équations (exercice 3, 4 points), angles d’un carré et d’un triangle équilatéral et construction par blocs (exercice 4, 2,5 points). La rédaction et la clarté des raisonnements sont évaluées sur 2 points : chaque réponse doit être justifiée, sauf indication contraire.
 
-**Notions mobilisées** : écriture scientifique et puissances de 10 ; identités remarquables ; volume du pavé droit ; critères de divisibilité ; vitesse moyenne ; probabilité ; coefficient multiplicateur d’une évolution en pourcentage ; fonctions affines et résolution d’équation linéaire ; théorème de Pythagore ; théorème de Thalès ; volume du cône de révolution et du tronc de cône ; calcul littéral, double distributivité, équation produit nul, discriminant ; angles remarquables (carré, triangle équilatéral, angle plat) ; programmation par blocs (échelle, pas, degrés).
+**Notions mobilisées** : écriture scientifique et puissances de 10 ; identités remarquables ; volume du pavé droit ; critères de divisibilité ; vitesse moyenne ; probabilité ; coefficient multiplicateur d’une évolution en pourcentage ; fonctions affines et résolution d’équation linéaire ; théorème de Pythagore ; théorème de Thalès ; volume du cône de révolution et du tronc de cône ; calcul littéral, double distributivité, équation produit nul, lecture d’un tableur ; angles remarquables (carré, triangle équilatéral, angle plat) ; programmation par blocs (échelle, pas, degrés).
 
 **Gestion du temps** : 20 minutes pour 9 questions d’automatismes (un peu plus de 2 minutes par question : avancer sans s’arrêter), puis 1 h 40 pour 17 questions réparties en 4 exercices (environ 5–6 minutes par question en moyenne ; les exercices 1 et 3 vont plus vite, l’exercice 2 demande des calculs posés).
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (roue de la Q6, angle BÂC de la Q8, diagramme en barres de la Q9, figures de l’exercice 2, blocs, programme et figures de l’exercice 4). Pour ces questions, la méthode est donnée, la réponse déductible du texte est indiquée quand elle existe, et la limite est signalée.
-
 ## Partie 1 — Automatismes (6 points, 20 minutes, calculatrice interdite)
 
-**Rappels de cours.** Écriture scientifique : $a \times 10^{n}$ avec $1 \leq a < 10$, $n$ entier relatif égal au nombre de rangs de déplacement de la virgule (positif vers la gauche). Identité remarquable : $(a-b)(a+b) = a^{2} - b^{2}$. Volume d’un pavé droit : $V = L \times l \times h$. Critère de divisibilité par 9 : la somme des chiffres est divisible par 9. Vitesse moyenne : $v = d/t$ (attention aux unités). Probabilité (cas équiprobables) : $P = \dfrac{\text{effectif favorable}}{\text{effectif total}}$. Baisse de $t\%$ : coefficient multiplicateur $1 - \dfrac{t}{100}$.
+**Rappels de cours.** Un nombre strictement positif s’écrit en notation scientifique $a \times 10^{n}$ avec $1 \leq a < 10$ et $n$ entier relatif.
+
+Identité remarquable : $(a-b)(a+b) = a^{2} - b^{2}$. Volume d’un pavé droit : $V = L \times l \times h$. Critère de divisibilité par 9 : la somme des chiffres est divisible par 9.
+
+Vitesse moyenne : $v = d/t$ (attention aux unités). Probabilité (cas équiprobables) : $P = \dfrac{\text{effectif favorable}}{\text{effectif total}}$. Baisse de $t\%$ : coefficient multiplicateur $1 - \dfrac{t}{100}$.
 
 ### Q1
 > [!INDICATION]
@@ -29,14 +33,14 @@
 > De combien de rangs faut-il déplacer la virgule de 45 310 pour obtenir un nombre entre 1 et 10 ? Ce déplacement donne l’exposant de la puissance de 10.
 
 #### Solution
-L’écriture scientifique d’un nombre s’écrit $a \times 10^{n}$ avec $1 \leq a < 10$. En déplaçant la virgule de 45 310 de 4 rangs vers la gauche :
+L’écriture scientifique d’un nombre strictement positif est de la forme $a \times 10^{n}$ avec $1 \leq a < 10$ et $n$ entier relatif. On déplace ici la virgule de 45 310 de 4 rangs vers la gauche.
 
 $$\boxed{45\,310 = 4{,}531 \times 10^{4}}$$
 
 **Réponse B** : $4{,}531 \times 10^{4}$.
 
 > [!METHODE]
-> Écriture scientifique : déplacer la virgule pour n’avoir qu’un seul chiffre non nul avant la virgule ; l’exposant $n$ est le nombre de rangs parcourus (positif si la virgule va vers la gauche). Les réponses avec une virgule mal placée (45,31) ou un exposant négatif sont fausses.
+> Pour obtenir un seul chiffre avant la virgule, différent de zéro, on déplace ici la virgule vers la gauche. L’exposant est alors positif. Un déplacement vers la droite donne un exposant négatif.
 
 ### Q2
 > [!INDICATION]
@@ -126,13 +130,11 @@ $$v = 12\ \text{km/h}$$
 > Probabilité d’un événement = nombre de cas favorables / nombre de cas possibles. Quels secteurs font gagner un casque audio ?
 
 #### Solution
-Les 10 secteurs de la roue ont des tailles égales, donc ils sont équiprobables. La probabilité de gagner un casque audio est :
+Les 10 secteurs de la roue ont des tailles égales, donc ils sont équiprobables. Deux secteurs portent un casque audio.
 
-$$P = \frac{n}{10}$$
+$$P = \frac{2}{10}$$
 
-où $n$ est le nombre de secteurs de la roue portant le gain « casque audio ».
-
-**Limite** : la répartition des gains sur la roue est une image non lisible dans l’extraction textuelle du sujet ; le nombre $n$ n’y figure pas, donc aucune valeur numérique n’est donnée ici (limite signalée dans la revue).
+**La probabilité de gagner un casque audio est $\boxed{\dfrac{1}{5}}$, soit $20\,\%$.**
 
 > [!METHODE]
 > En probabilité, quand tous les cas sont équiprobables : $P = \dfrac{\text{effectif favorable}}{\text{effectif total}}$.
@@ -152,22 +154,26 @@ Une baisse de 10 % revient à multiplier le prix par le coefficient multiplicate
 
 $$\text{Nouveau prix} = 60 \times 0{,}90$$
 
-$$\text{Nouveau prix} = 54\ \text{€}$$
+$$\text{Nouveau prix} = 54\ \text{euros}$$
 
-**Le nouveau prix est $\boxed{54\ \text{€}}$.**
+**Le nouveau prix est $\boxed{54\ \text{euros}}$.**
 
 > [!METHODE]
 > Évolution en pourcentage : baisse de $t\%$ → coefficient $1 - \dfrac{t}{100}$ ; hausse de $t\%$ → coefficient $1 + \dfrac{t}{100}$. Nouveau prix = ancien prix × coefficient multiplicateur. On peut aussi calculer la remise ($60 \times 10\% = 6$ €) puis la soustraire.
 
 ### Q8
 > [!INDICATION]
-> La mesure de l’angle $\widehat{BAC}$ se lit sur la figure, ou se calcule à partir des données de la figure. Quelles propriétés sur les angles connais-tu (somme des angles d’un triangle, angles alternes-internes, angles d’un carré…) ?
+> Repérer l’angle droit et l’angle dont la mesure est indiquée. Quelle est la somme des trois angles d’un triangle ?
 
 #### Solution
-**Limite** : la mesure de l’angle $\widehat{BAC}$ ne dépend que de la figure de l’énoncé, qui est une image non lisible dans l’extraction textuelle. Méthode : on lit la mesure au rapporteur sur la figure, ou on la calcule à partir des données de la figure (somme des angles d’un triangle égale à $180^\circ$, angles alternes-internes, propriétés du carré ou du parallélogramme). Aucune donnée numérique n’accompagne la question dans le texte extrait : aucune valeur n’est donc proposée ici (limite signalée dans la revue).
+Le triangle ABC est rectangle en C et $\widehat{ABC} = 40^\circ$. La somme des angles d’un triangle vaut $180^\circ$.
+
+$$\widehat{BAC} = 180^\circ - 90^\circ - 40^\circ$$
+
+$$\boxed{\widehat{BAC} = 50^\circ}$$
 
 > [!PIEGE]
-> Sans la figure, ne pas inventer de valeur : au brevet, une mesure d’angle se justifie par la lecture ou par un calcul à partir d’éléments de la figure.
+> Dans $\widehat{BAC}$, la lettre du milieu désigne le sommet A. Les $40^\circ$ indiqués sur la figure correspondent à l’angle en B.
 
 ### Q9
 > [!INDICATION]
@@ -179,18 +185,28 @@ $$\text{Nouveau prix} = 54\ \text{€}$$
 #### Solution
 a. Le nombre d’élèves ayant participé au contrôle est la **somme des effectifs** de toutes les barres du diagramme.
 
-b. La note médiane s’obtient en classant les notes dans l’ordre croissant : si l’effectif total $N$ est impair, c’est la note du rang $\dfrac{N+1}{2}$ ; si $N$ est pair, c’est la moyenne des notes des rangs $\dfrac{N}{2}$ et $\dfrac{N}{2}+1$.
+$$3 + 4 + 4 + 5 + 5 + 3 + 2 + 1 = 27$$
 
-**Limite** : les hauteurs des barres du diagramme sont une image non lisible dans l’extraction textuelle ; les effectifs par note n’y figurent pas, donc aucune valeur numérique n’est donnée ici (limite signalée dans la revue).
+**27 élèves** ont participé au contrôle.
+
+b. Dans la série ordonnée, la médiane est la note de rang $\dfrac{27+1}{2} = 14$. Il y a 11 notes strictement inférieures à 11. Les cinq notes égales à 11 occupent donc les rangs 12 à 16.
+
+**La note médiane est $\boxed{11}$.**
 
 > [!METHODE]
-> Lecture d’un diagramme en barres : chaque barre a pour hauteur l’effectif de la note correspondante. Médiane d’une série statistique : valeur qui partage la série ordonnée en deux effectifs égaux.
+> Pour repérer la médiane dans un diagramme, cumuler les effectifs en partant de la plus petite note. Si l’effectif total $N$ est impair, on cherche la note de rang $\dfrac{N+1}{2}$. Si $N$ est pair, on prend la moyenne des deux notes centrales.
 
 ## Partie 2 — Raisonnement et résolution de problèmes (14 points, 1 h 40, calculatrice autorisée)
 
-**Rappels de cours.** Fonction affine : $f(x) = ax + b$ ; $a$ = coefficient directeur (mensualité ici), $b$ = ordonnée à l’origine (prix fixe). Deux tarifs coûtent le même prix quand $f(x) = g(x)$. Théorème de Pythagore : dans un triangle rectangle d’hypoténuse $[OD]$, $OD^{2} = OA^{2} + AD^{2}$. Théorème de Thalès : si O, A, B et O, D, C sont alignés et (AD) ∥ (BC), alors $\dfrac{OA}{OB} = \dfrac{OD}{OC} = \dfrac{AD}{BC}$. Volume d’un cône de révolution : $V = \dfrac{\pi R^{2} H}{3}$ ; un tronc de cône s’obtient en retranchant le petit cône au grand. Équation produit nul : $AB = 0 \Leftrightarrow A = 0$ ou $B = 0$. Équation du second degré $ax^{2}+bx+c = 0$ : discriminant $\Delta = b^{2}-4ac$, racines $x = \dfrac{-b \pm \sqrt{\Delta}}{2a}$.
+**Rappels de cours.** Fonction affine : $f(x) = ax + b$ ; $a$ = coefficient directeur (mensualité ici), $b$ = ordonnée à l’origine (prix fixe). Deux tarifs coûtent le même prix quand $f(x) = g(x)$.
 
-**Exercice 1 (2,5 points) — Lola achète un smartphone : offre A (175 € à l’achat puis 16 € par mois) ou offre B (rien à l’achat puis 23 € par mois), engagement de 24 mois minimum dans les deux cas.**
+Dans le triangle OAD rectangle en A, le théorème de Pythagore donne $OD^{2} = OA^{2} + AD^{2}$. Dans le triangle OBC, les points A et D appartiennent respectivement aux segments $[OB]$ et $[OC]$. Si $(AD) \parallel (BC)$, le théorème de Thalès donne $\dfrac{OA}{OB} = \dfrac{OD}{OC} = \dfrac{AD}{BC}$.
+
+Volume d’un cône de révolution : $V = \dfrac{\pi R^{2} H}{3}$ ; un tronc de cône s’obtient en retranchant le petit cône au grand. Équation produit nul : $AB = 0 \Leftrightarrow A = 0$ ou $B = 0$.
+
+**Exercice 1 (2,5 points)** · Questions 1 et 2 (Q10 et Q11)
+
+Lola achète un smartphone : offre A (175 € à l’achat puis 16 € par mois) ou offre B (rien à l’achat puis 23 € par mois), engagement de 24 mois minimum dans les deux cas.
 
 ### Q10
 > [!INDICATION]
@@ -206,13 +222,13 @@ $$\text{Prix A} = 175 + 16 \times 24$$
 
 $$\text{Prix A} = 175 + 384$$
 
-$$\text{Prix A} = 559\ \text{€}$$
+$$\text{Prix A} = 559\ \text{euros}$$
 
 Pour l’offre B :
 
 $$\text{Prix B} = 23 \times 24$$
 
-$$\text{Prix B} = 552\ \text{€}$$
+$$\text{Prix B} = 552\ \text{euros}$$
 
 Comme $552 < 559$, **l’offre B est la plus intéressante au bout de 24 mois** (552 € contre 559 €).
 
@@ -241,12 +257,14 @@ $$x = 25$$
 
 **On paie le même prix avec les deux offres au bout de $\boxed{25\ \text{mois}}$.**
 
-c. L’engagement est de 24 mois minimum dans les deux offres. Comme $25 > 24$, **non, on n’est plus dans la période d’engagement** à 25 mois : le contrat de 24 mois est terminé.
+c. **Non, la durée minimale d’engagement est dépassée** dans les deux offres puisque $25 > 24$.
 
 > [!PIEGE]
-> Ne pas confondre « les deux offres coûtent le même prix » (égalité des fonctions, ici en un seul point) et « une offre est toujours moins chère » : avant 25 mois, B est moins chère ; après 25 mois, A devient moins chère.
+> La fin de la période d’engagement ne met pas automatiquement fin à l’abonnement. Les deux offres coûtent le même prix au bout de 25 mois. Avant cette date, l’offre B coûte moins cher. Après cette date, l’offre A coûte moins cher.
 
-**Exercice 2 (3 points) — O, A et B sont alignés ; O, D et C sont alignés ; OD = 8,2 cm, AD = 1,8 cm, BC = 4,5 cm. D’après la figure, les segments [AD] et [BC] sont perpendiculaires à la droite (AB).**
+**Exercice 2 (3 points)** · Questions 1 à 4 (Q12 à Q15)
+
+O, A et B sont alignés ; O, D et C sont alignés ; OD = 8,2 cm, AD = 1,8 cm, BC = 4,5 cm. D’après la figure, les segments [AD] et [BC] sont perpendiculaires à la droite (AB).
 
 ### Q12
 > [!INDICATION]
@@ -276,7 +294,7 @@ $$OA = 8\ \text{cm}$$
 > Pythagore : dans un triangle rectangle, (hypoténuse)² = (côté)² + (côté)². Pour trouver un côté, on isole son carré et on prend la racine carrée (longueur positive).
 
 > [!PIEGE]
-> L’hypoténuse est le côté le plus long, situé en face de l’angle droit : ici c’est [OD] = 8,2 cm, pas [AD].
+> L’hypoténuse est le côté le plus long, situé en face de l’angle droit. Ici, c’est le segment $[OD]$ de longueur $OD = 8{,}2\ \text{cm}$.
 
 ### Q13
 > [!INDICATION]
@@ -289,11 +307,11 @@ $$OA = 8\ \text{cm}$$
 D’après la figure, la droite (AD) est perpendiculaire à (AB), et la droite (BC) est perpendiculaire à (AB). Deux droites perpendiculaires à une même droite sont parallèles : **les droites (AD) et (BC) sont parallèles**.
 
 > [!METHODE]
-> Deux droites perpendiculaires à une même droite sont parallèles (et réciproquement). C’est souvent comme cela qu’on justifie le parallélisme dans une figure de Thalès.
+> Deux droites perpendiculaires à une même droite sont parallèles. C’est souvent comme cela qu’on justifie le parallélisme dans une figure de Thalès.
 
 ### Q14
 > [!INDICATION]
-> Les points sont alignés deux à deux (O, A, B d’une part, O, D, C d’autre part) et (AD) ∥ (BC) : quel théorème s’applique ?
+> Les points O, A et B sont alignés, de même que les points O, D et C. Les droites (AD) et (BC) sont parallèles. Quel théorème s’applique ?
 
 > [!INDICATION]
 > Écrire le rapport des longueurs connues $\dfrac{OA}{OB} = \dfrac{AD}{BC}$ et isoler $OB$.
@@ -314,14 +332,14 @@ $$OB = 20\ \text{cm}$$
 **$\boxed{OB = 20\ \text{cm}}$**
 
 > [!METHODE]
-> Théorème de Thalès (configuration « papillon » ici, les deux droites sécantes en O) : $\dfrac{OA}{OB} = \dfrac{OD}{OC} = \dfrac{AD}{BC}$. On écrit le rapport qui contient la longueur cherchée et les longueurs connues.
+> Les triangles OAD et OBC sont emboîtés. A est sur $[OB]$ et D sur $[OC]$. Le théorème de Thalès donne $\dfrac{OA}{OB} = \dfrac{OD}{OC} = \dfrac{AD}{BC}$. On choisit les deux rapports qui font intervenir la longueur cherchée et les longueurs connues.
 
 ### Q15
 > [!INDICATION]
 > Rappel : volume d’un cône $V = \dfrac{\pi R^{2} H}{3}$. Pour le grand cône de hauteur [OB], quels sont le rayon $R$ et la hauteur $H$ ?
 
 > [!INDICATION]
-> Le gobelet est un tronc de cône : son volume = volume du grand cône − volume du petit cône (sommet O, hauteur [OA], rayon [AD]). Ne garder qu’un chiffre après la virgule dans les étapes, et arrondir à l’unité à la fin.
+> Le gobelet est un tronc de cône : son volume = volume du grand cône − volume du petit cône (sommet O, hauteur [OA], rayon [AD]). Conserver les valeurs exactes avec $\pi$ pour la soustraction et arrondir le résultat à l’unité.
 
 #### Solution
 a. Le grand cône a pour hauteur $H = OB = 20$ cm et pour rayon de base $R = BC = 4{,}5$ cm. Son volume est $V = \dfrac{\pi \times R^{2} \times H}{3}$ :
@@ -359,7 +377,9 @@ $$\mathcal{V}_{\text{gobelet}} \approx 397\ \text{cm}^{3}$$
 > [!PIEGE]
 > Ne pas oublier le $\div 3$ dans la formule du volume du cône ; ne pas confondre rayon et diamètre ; n’arrondir qu’à la fin, pas à chaque étape. Le gobelet est une **différence** de volumes, pas une somme.
 
-**Exercice 3 (4 points) — Programmes de calcul A et B, tableur et équations.**
+**Exercice 3 (4 points)** · Questions 1 à 8 (Q16 à Q23)
+
+Programmes de calcul A et B, tableur et équations.
 
 ### Q16
 > [!INDICATION]
@@ -391,49 +411,29 @@ $$75 + 35 - 6 = 104$$
 #### Solution
 La cellule A2 contient le nombre de départ. Le programme A calcule $3 \times (\text{carré de } A2) + 7 \times A2 - 6$. La formule saisie dans B2, puis étirée vers le bas, est donc :
 
-`=3*A2^2+7*A2-6`
+`=3*A2*A2+7*A2-6`
 
-(la proposition avec des nombres fixes à la place de A2 ne se recopie pas correctement vers le bas ; celle avec $-7*A2+6$ a les mauvais signes).
+Le produit `A2*A2` donne le carré du nombre de départ. Le produit `A2*2` en donne le double.
 
 > [!PIEGE]
 > Dans un tableur, la référence `A2` se recopie relativement vers le bas (`A3`, `A4`…) quand on étire la formule ; un nombre fixe, lui, reste identique sur chaque ligne et ne suit pas le nombre de départ.
 
 ### Q18
 > [!INDICATION]
-> On cherche une valeur de $x$ telle que le résultat du programme A soit 0. On peut résoudre $3x^{2} + 7x - 6 = 0$, ou chercher dans le tableur.
+> Dans quelle colonne le tableur affiche-t-il les résultats du programme A ?
 
 > [!INDICATION]
-> Discriminant $\Delta = b^{2} - 4ac$ ; s’il est un carré parfait, les racines sont « simples ». Donner une seule valeur suffit.
+> Repérer un zéro dans cette colonne, puis lire le nombre de départ sur la même ligne.
 
 #### Solution
-On cherche les valeurs de $x$ telles que $3x^{2} + 7x - 6 = 0$. Le discriminant est :
-
-$$\Delta = 7^{2} - 4 \times 3 \times (-6)$$
-
-$$\Delta = 49 + 72$$
-
-$$\Delta = 121 = 11^{2}$$
-
-Les racines sont :
-
-$$x = \frac{-7 + 11}{6}$$
-
-$$x = \frac{2}{3}$$
-
-et
-
-$$x = \frac{-7 - 11}{6}$$
-
-$$x = -3$$
-
-**Une valeur pour laquelle le programme A donne 0 est $\boxed{x = -3}$** (on trouve aussi $x = \dfrac{2}{3}$ ; vérification : $3 \times (-3)^{2} + 7 \times (-3) - 6 = 27 - 21 - 6 = 0$).
+La cellule `B3` affiche 0 et la cellule `A3` contient $-3$. **Le programme A donne donc 0 pour $\boxed{x = -3}$.**
 
 > [!METHODE]
-> Équation du second degré $ax^{2}+bx+c=0$ : $\Delta = b^{2}-4ac$ ; si $\Delta \geq 0$, les racines sont $x = \dfrac{-b-\sqrt{\Delta}}{2a}$ et $x = \dfrac{-b+\sqrt{\Delta}}{2a}$.
+> Le tableur permet de trouver une valeur parmi celles qui ont été testées. D’autres valeurs peuvent aussi donner 0.
 
 ### Q19
 > [!INDICATION]
-> Écrire le programme A avec la lettre $x$ : carré de $x$ multiplié par 3, plus 7 fois $x$, moins 6.
+> Partir de $x$ dans chacune des deux branches. Quelle opération réunit leurs résultats ? Quelle est la dernière instruction ?
 
 #### Solution
 Si $x$ est le nombre de départ, le programme A calcule son carré, multiplié par 3, auquel on ajoute 7 fois le nombre, puis on soustrait 6 :
@@ -479,14 +479,14 @@ $$(3x-2)(x+3) = 3x^{2} + 7x - 6$$
 Or $A(x) = 3x^{2} + 7x - 6$ (Q19). **Mathis a raison** : pour tout nombre $x$, $A(x) = B(x)$.
 
 > [!METHODE]
-> Pour montrer que deux programmes de calcul donnent toujours le même résultat, exprimer chacun en fonction de $x$ et comparer les expressions développées : si elles sont égales pour tout $x$, les programmes sont identiques.
+> Pour montrer que deux programmes de calcul donnent toujours le même résultat, exprimer chacun en fonction de $x$ et comparer les expressions développées : si elles sont égales pour tout $x$, les deux programmes sont équivalents.
 
 ### Q23
 > [!INDICATION]
 > Un produit de facteurs est nul si et seulement si… ? Appliquer à $(3x-2)(x+3) = 0$.
 
 > [!INDICATION]
-> Résoudre chaque facteur nul. Conclure pour les programmes A et B : d’après la Q22, ils donnent le même résultat, donc les mêmes valeurs annulent les deux.
+> Écrire une équation pour chacun des deux facteurs en le posant égal à zéro. Quel résultat de la question précédente permet de conclure pour les deux programmes ?
 
 #### Solution
 L’équation $(3x-2)(x+3) = 0$ est une équation produit nul : un produit de facteurs est nul si et seulement si au moins l’un de ses facteurs est nul.
@@ -506,14 +506,16 @@ Comme $A(x) = B(x) = (3x-2)(x+3)$ (Q19 et Q22), **les programmes A et B donnent 
 > [!METHODE]
 > Équation produit nul : $A \times B = 0 \Leftrightarrow A = 0$ ou $B = 0$. C’est plus rapide que de développer, quand l’équation est déjà factorisée.
 
-**Exercice 4 (2,5 points) — ABCD est un carré, ABF est un triangle équilatéral, AF = 4 cm, les points F, A et E sont alignés. Échelle du programme : 10 pas représentent 1 cm dans la réalité.**
+**Exercice 4 (2,5 points)** · Questions 1 à 3 (Q24 à Q26)
+
+ABCD est un carré, ABF est un triangle équilatéral, AF = 4 cm, les points F, A et E sont alignés. Échelle du programme : 10 pas représentent 1 cm dans la réalité.
 
 ### Q24
 > [!INDICATION]
-> Quels angles connais-tu autour du point A ? Un carré a des angles droits (90°) ; un triangle équilatéral a des angles de 60° ; des points alignés forment un angle plat (180°).
+> Que sait-on des angles du carré et du triangle équilatéral au sommet A ? Où se trouve A sur le segment $[FE]$ ?
 
 > [!INDICATION]
-> L’angle $\widehat{EAD}$ est le supplémentaire de la somme des deux autres angles autour de A : $\widehat{EAD} = 180° - (90° + 60°)$.
+> Décomposer l’angle plat $\widehat{EAF}$ en trois angles adjacents. Quels sont les deux angles dont on connaît déjà la mesure ?
 
 #### Solution
 ABCD est un carré, donc l’angle $\widehat{DAB}$ est droit :
@@ -524,11 +526,11 @@ ABF est un triangle équilatéral, donc :
 
 $$\widehat{BAF} = 60^\circ$$
 
-Les points F, A et E sont alignés, donc l’angle $\widehat{EAF}$ est plat :
+D’après la figure, A est entre F et E. Les demi-droites $[AE)$ et $[AF)$ sont donc opposées et l’angle $\widehat{EAF}$ est plat.
 
 $$\widehat{EAF} = 180^\circ$$
 
-L’angle $\widehat{EAD}$ est donc le supplémentaire de la somme des deux autres angles autour de A :
+Les angles $\widehat{EAD}$, $\widehat{DAB}$ et $\widehat{BAF}$ se succèdent dans cet ordre et forment ensemble cet angle plat.
 
 $$\widehat{EAD} = 180^\circ - (\widehat{DAB} + \widehat{BAF})$$
 
@@ -541,21 +543,23 @@ $$\widehat{EAD} = 30^\circ$$
 **$\boxed{\widehat{EAD} = 30^\circ}$**
 
 > [!METHODE]
-> Pour les angles autour d’un point : faire un schéma des demi-droites issues de ce point, repérer les angles connus (carré : 90°, triangle équilatéral : 60°, alignement : angle plat 180°) et compléter par supplémentarité.
+> Pour reconnaître un angle plat, vérifier que les deux demi-droites sont opposées. Le sommet doit se trouver entre les deux autres points alignés.
 
 ### Q25
 > [!INDICATION]
 > L’échelle « 10 pas = 1 cm » sert à convertir le côté de 4 cm en pas du programme.
 
 > [!INDICATION]
-> Dans un bloc de construction, on avance de la longueur du côté et on tourne de l’angle **extérieur** : $180° - 60°$ pour un triangle équilatéral, $90°$ pour un carré.
+> À chaque sommet, le lutin tourne de l’angle **extérieur**. Combien de rotations identiques lui faut-il pour faire un tour complet dans chaque bloc ?
 
 #### Solution
 L’échelle est 10 pas pour 1 cm : un côté de 4 cm mesure :
 
 $$4 \times 10 = 40\ \text{pas}$$
 
-Le bloc « triangle » trace un triangle équilatéral en avançant de $J$ pas et en tournant de $K$ degrés à chaque sommet (3 fois) : il faut $J = 40$ pas et tourner de l’angle extérieur $180^\circ - 60^\circ = 120^\circ$, soit $K = 120^\circ$. Le bloc « carré » trace un carré en avançant de $M$ pas et en tournant de $N$ degrés à chaque sommet (4 fois) : il faut $M = 40$ pas et $N = 90^\circ$.
+Le bloc « triangle » trace un triangle équilatéral en avançant de $J$ pas et en tournant de $K$ degrés à chaque sommet (3 fois). Il faut $J = 40$ pas et tourner de l’angle extérieur $180^\circ - 60^\circ = 120^\circ$, soit $K = 120^\circ$.
+
+Le bloc « carré » trace un carré en avançant de $M$ pas et en tournant de $N$ degrés à chaque sommet (4 fois). Il faut $M = 40$ pas et $N = 90^\circ$.
 
 $$
 J = 40\ \text{pas}
@@ -583,10 +587,14 @@ $$
 > Exécuter le programme pas à pas : « s’orienter à 90° » signifie que le lutin s’oriente vers la droite ; noter sa position et son orientation après le bloc Triangle, puis après le bloc Carré.
 
 > [!INDICATION]
-> Comparer le dessin obtenu aux figures 1 à 4 proposées et retenir le numéro de celle qui correspond.
+> Comparer la longueur d’un côté à l’avance de 50 pas. De combien le lutin tourne-t-il au total dans une répétition, en dehors des deux blocs de dessin ?
 
 #### Solution
-**Limite** : le programme principal et les figures 1 à 4 sont des images non lisibles dans l’extraction textuelle. Méthode : on exécute le programme pas à pas — « s’orienter à 90° » signifie que le lutin s’oriente vers la droite, le bloc Triangle trace un triangle équilatéral de côté 40 pas, le bloc Carré trace un carré de côté 40 pas — puis on compare le dessin obtenu aux quatre figures proposées et on relève son numéro. Aucun numéro de figure n’est donné ici (limite signalée dans la revue).
+Après chaque bloc de dessin, le lutin retrouve son point de départ et son orientation initiale. En avançant de 50 pas, il repasse sur le premier côté de 40 pas puis le prolonge de 10 pas.
+
+À chaque répétition, les deux rotations de $30^\circ$ vers la gauche changent la direction du lutin de $60^\circ$. Il effectue donc un tour complet en six répétitions. Les triangles et les carrés alternent sur le contour et sont reliés par les segments de 10 pas.
+
+**Le programme trace la figure 3.**
 
 > [!METHODE]
 > Pour prévoir la figure d’un programme de dessin : dérouler les instructions dans l’ordre, en notant à chaque étape la position et l’orientation du lutin, puis comparer avec les figures proposées.
@@ -595,14 +603,12 @@ $$
 
 **Méthodes à retenir** :
 
-- **Automatismes** : écriture scientifique (déplacement de virgule = exposant) ; identité $(a-b)(a+b)=a^{2}-b^{2}$ ; volume du pavé $L \times l \times h$ ; critère de divisibilité par 9 ; vitesse $v=d/t$ avec la durée en heures ; probabilité = favorable/total ; coefficient multiplicateur d’une baisse de 10 % : 0,90 (Q1–Q9).
+- **Automatismes** : écriture scientifique (signe de l’exposant selon le sens de déplacement de la virgule) ; identité $(a-b)(a+b)=a^{2}-b^{2}$ ; volume du pavé $L \times l \times h$ ; critère de divisibilité par 9 ; vitesse $v=d/t$ avec la durée en heures ; probabilité en cas d’équiprobabilité = nombre de cas favorables / nombre de cas possibles ; coefficient multiplicateur d’une baisse de 10 % : 0,90 (Q1–Q9).
 - **Tarifs et fonctions affines** : coût total = partie fixe + mensualité × durée ; même prix quand $f(x)=g(x)$ ; comparer la solution à la durée d’engagement (Q10–Q11).
 - **Géométrie** : Pythagore dans le triangle rectangle (hypoténuse = plus grand côté) ; parallélisme par perpendicularité à une même droite ; Thalès $\dfrac{OA}{OB}=\dfrac{AD}{BC}$ ; volume du cône $\dfrac{\pi R^{2}H}{3}$, tronc de cône = différence de deux cônes (Q12–Q15).
-- **Calcul littéral et équations** : programme de calcul → expression littérale ; double distributivité pour comparer deux programmes ; discriminant pour le second degré ; équation produit nul (Q16–Q23).
-- **Angles et programmation** : angles du carré (90°) et du triangle équilatéral (60°), angle plat (180°) ; blocs de construction : convertir les longueurs avec l’échelle (10 pas = 1 cm) et tourner des angles extérieurs (120°, 90°) (Q24–Q25).
+- **Calcul littéral et équations** : programme de calcul → expression littérale ; double distributivité pour comparer deux programmes ; lecture du tableur ; équation produit nul (Q16–Q23).
+- **Angles et programmation** : angles du carré (90°) et du triangle équilatéral (60°), angle plat (180°) ; blocs de construction : convertir les longueurs avec l’échelle (10 pas = 1 cm) et tourner des angles extérieurs (120°, 90°) (Q24–Q26).
 
-**Pré-requis à revoir** : écriture scientifique et puissances de 10 ; identités remarquables ; critères de divisibilité ; vitesse moyenne et conversions d’unités ; probabilités ; fonctions affines ; Pythagore et Thalès ; volumes (pavé, cône, tronc de cône) ; équations (linéaire, produit nul, second degré) ; angles remarquables ; base de la programmation par blocs.
+**Prérequis à revoir** : écriture scientifique et puissances de 10 ; identités remarquables ; critères de divisibilité ; vitesse moyenne et conversions d’unités ; probabilités ; fonctions affines ; Pythagore et Thalès ; volumes (pavé, cône, tronc de cône) ; équations (premier degré, produit nul) ; angles remarquables ; base de la programmation par blocs.
 
-**Questions classiques transposables à d’autres sujets** : Q1 (écriture scientifique), Q2 (identité remarquable), Q4 (critère de divisibilité par 9), Q5 (vitesse en km/h), Q7 (baisse en pourcentage), Q10–Q11 (comparaison de tarifs, lecture de $f(x)=g(x)$), Q12 (Pythagore « à l’envers »), Q14 (Thalès), Q15 (volume de tronc de cône), Q17 (formule de tableur avec référence relative), Q18 (équation du second degré), Q22 (comparer deux programmes de calcul), Q23 (équation produit nul), Q24 (somme d’angles autour d’un point), Q25 (échelle et angle extérieur en programmation).
-
-**Limites** : les questions appuyées sur des figures non lisibles dans l’extraction textuelle (Q6, Q8, Q9, les marques d’angles droits de l’exercice 2, Q25–Q26) ont été traitées par la méthode, avec les réponses déductibles du texte quand elles existaient ; le détail est dans la revue.
+**Questions classiques transposables à d’autres sujets** : Q1 (écriture scientifique), Q2 (identité remarquable), Q4 (critère de divisibilité par 9), Q5 (vitesse en km/h), Q7 (baisse en pourcentage), Q10–Q11 (comparaison de tarifs, lecture de $f(x)=g(x)$), Q12 (calcul d’un côté de l’angle droit par le théorème de Pythagore), Q14 (Thalès), Q15 (volume de tronc de cône), Q17 (formule de tableur avec référence relative), Q18 (lecture d’un antécédent dans un tableur), Q22 (comparer deux programmes de calcul), Q23 (équation produit nul), Q24 (somme d’angles autour d’un point), Q25 (échelle et angle extérieur en programmation).

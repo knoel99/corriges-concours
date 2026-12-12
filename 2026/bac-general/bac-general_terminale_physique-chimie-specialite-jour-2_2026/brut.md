@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2026 dure 3 h 30. Elle comprend trois exercices indépendants et une annexe de titrage à rendre avec la copie. Le kéfir de fruit mobilise la conductimétrie, la cinétique chimique et l’identification d’espèces. La yaourtière fait l’objet de bilans énergétiques et d’une étude de refroidissement. L’exercice sur TESS confronte la période prévue par la troisième loi de Kepler à celle estimée à partir d’un transit.
@@ -70,7 +72,7 @@ nproduit = [0, C * VE * 0.001, C * VE * 0.001]
 
 #### Solution
 
-Chaque mole de nitrate d’argent versée apporte une mole d’ions nitrate. Ces ions sont spectateurs.
+Dans la simulation, on suppose que le bécher ne contient initialement aucun ion nitrate. Chaque mole de nitrate d’argent versée apporte une mole d’ions nitrate. Ces ions sont spectateurs.
 
 $$
 \boxed{n(\mathrm{NO_3^-}) = C V}

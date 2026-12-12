@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Mathématiques — Polynésie 2026 · Corrigé guidé
+# Bac technologique STI2D — Physique-chimie et mathématiques — Polynésie 2026 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -279,7 +281,7 @@ $$
 $$
 
 > [!METHODE]
-> La période se lit entre deux points de même phase sur une voie. Le retard de propagation se mesure en comparant le même repère de la salve sur deux voies.
+> La période se lit entre deux passages consécutifs par une même phase sur une voie. Le retard de propagation se mesure en comparant le même repère de la salve sur deux voies.
 
 ### Q5
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2025 — centre Asie (code 25GENMATAA1, durée 2 h 00, 100 points, 7 pages). L'usage de la calculatrice avec le mode examen activé est autorisé (la calculatrice sans mémoire « type collège » l'est aussi) ; l'utilisation du dictionnaire est interdite. Le sujet est constitué de **cinq exercices indépendants**, que le candidat peut traiter dans l'ordre de son choix :
@@ -16,8 +18,6 @@
 
 **23 questions** sont traitées ci-dessous, dans la numérotation de chaque exercice.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (la courbe $C_f$ de la question 4 de l'exercice 1 ; la figure de l'exercice 2 — mais toutes les données utiles de cet exercice figurent en texte ; les scripts, blocs, instructions, programmes et dessins de l'exercice 4). Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue).
-
 ## Exercice 1 (16 points) — questionnaire à choix multiple
 
 Pour chaque question, une seule des propositions A, B, C, D est exacte.
@@ -27,11 +27,11 @@ Pour chaque question, une seule des propositions A, B, C, D est exacte.
 
 L'urne contient $4 + 6 + 7 + 3 = 20$ boules, toutes indiscernables au toucher : le tirage d'une boule est équiprobable. La probabilité d'obtenir une boule violette est le quotient de l'effectif des boules violettes par l'effectif total :
 
-$$P(\text{« violette »}) = \frac{\text{effectif des boules violettes}}{\text{effectif total}}$$
+$$P(\text{violette}) = \frac{\text{effectif des boules violettes}}{\text{effectif total}}$$
 
-$$P(\text{« violette »}) = \frac{6}{20}$$
+$$P(\text{violette}) = \frac{6}{20}$$
 
-$$P(\text{« violette »}) = \boxed{\frac{3}{10}}$$
+$$P(\text{violette}) = \boxed{\frac{3}{10}}$$
 
 **Réponse C.**
 
@@ -62,17 +62,17 @@ La proposition C (moyenne 53) est fausse. **La réponse D est exacte** : la moye
 ### Q4
 #### Solution
 
-**Limite de la source** : la courbe $C_f$ est une image non lisible dans l'extraction textuelle ; la lettre exacte ne se déduit pas du texte seul et n'est pas inventée ici.
+La droite $C_f$ coupe l'axe des ordonnées en $A(0\,;4)$ et l'axe des abscisses en $B(2\,;0)$. Dans $f(x)=ax+b$, on a donc $b=4$. Le coefficient directeur vaut
 
-**Méthode** : $f$ étant affine, $f(x) = ax + b$ et sa courbe représentative est une droite. On lit sur le graphique $b$, ordonnée à l'origine (intersection de la droite avec l'axe des ordonnées), puis on lit un deuxième point $B(x_B ; y_B)$ de la droite pour calculer le coefficient directeur :
+$$a=\frac{0-4}{2-0}$$
 
-$$a = \frac{y_B - y_A}{x_B - x_A}$$
+$$a=-2$$
 
-On confronte ensuite chaque proposition aux valeurs lues (par exemple $f(0) = b$ et $f(1) = a + b$) : seule la proposition dont la droite est $C_f$ convient. La réponse se lit sur le graphique du sujet original (limite signalée dans la revue).
+**Réponse C.** La fonction est donnée par $\boxed{f(x)=-2x+4}$.
 
 ## Exercice 2 (24 points) — géométrie
 
-Données de l'énoncé (la figure est une image non lisible, mais toutes les données figurent en texte) : les points G, C et E sont alignés ; les points F, C et D sont alignés ; les droites (GF) et (DE) sont parallèles ; le triangle CDE est rectangle en D ; $CD = 21{,}6$ cm, $CE = 29{,}1$ cm et $FC = 17{,}2$ cm.
+Sur la figure, les points G, C et E sont alignés dans cet ordre, de même que F, C et D. Les droites (GF) et (DE) sont parallèles. Le triangle CDE est rectangle en D. On a $CD = 21{,}6$ cm, $CE = 29{,}1$ cm et $FC = 17{,}2$ cm.
 
 ### Q1
 #### Solution
@@ -142,7 +142,7 @@ $$k^2 = \frac{1}{9}$$
 
 $$k = \frac{1}{3}$$
 
-La droite (d) est perpendiculaire à (FC) et coupe [FC] en B : le triangle ABC est rectangle en B. Le triangle EDC est rectangle en D. L'angle en C est commun (A appartient à [GC], aligné avec C et E ; B appartient à [FC], aligné avec F, C et D) : dans la similitude, B correspond à D et A correspond à E, donc le côté [AB] correspond au côté [ED]. Ainsi :
+La droite (d) est perpendiculaire à (FC) et coupe [FC] en B. Le triangle ABC est rectangle en B. Le triangle EDC est rectangle en D. Les angles $\widehat{ACB}$ et $\widehat{ECD}$ sont opposés par le sommet, donc égaux. C correspond donc à C, B à D et A à E. Ainsi, le côté [AB] correspond au côté [ED].
 
 $$AB = k \times ED$$
 
@@ -185,7 +185,7 @@ $$AB = \boxed{13\ \text{cm}}$$
 ### Q3
 #### Solution
 
-Construction en vraie grandeur du rectangle ABCD : AB = 13 cm et AD = 1,5 cm. On trace un segment [AB] de 13 cm ; en A et en B, on trace les perpendiculaires à (AB) et on y porte respectivement AD = 1,5 cm et BC = 1,5 cm ; on joint C et D. Le patron obtenu est un rectangle de longueur 13 cm et de largeur 1,5 cm.
+On trace le segment [AB] de 13 cm, puis les perpendiculaires à (AB) en A et en B. Du même côté de (AB), on place D sur la première à 1,5 cm de A et C sur la seconde à 1,5 cm de B. On trace [CD] pour achever le rectangle ABCD en vraie grandeur.
 
 ### Q4
 #### Solution
@@ -204,12 +204,13 @@ D'après la Q1, le périmètre du carré EFGH vaut 12 cm. Comme $29 \neq 12$ :
 
 $$\boxed{\text{Non, les périmètres de ABCD et de EFGH ne sont pas égaux (29 cm contre 12 cm).}}$$
 
-**Partie B — on cherche pour quelle(s) valeur(s) de $x$ le périmètre du rectangle est égal au périmètre du carré.**
+### Q1 — Partie B (feuille de calcul)
 
-### Q5 — Partie B, question 1 (feuille de calcul)
+On cherche pour quelles valeurs de $x$ le périmètre du rectangle est égal au périmètre du carré.
+
 #### Solution
 
-**a.** En B2, on a $x = 1$ (cellule B1) et le périmètre du carré vaut 8 = 8 × 1 : la formule saisie dans la cellule B2 est :
+**a.** Le périmètre du carré vaut $8x$ d'après la question 1 de la partie A. Comme B1 contient la valeur de $x$, on peut saisir en B2 la formule suivante.
 
 ```text
 =8*B1
@@ -219,16 +220,20 @@ $$\boxed{\text{Non, les périmètres de ABCD et de EFGH ne sont pas égaux (29 c
 
 **b.** Relevons les deux périmètres du tableau :
 
-| $x$ | 1 | 2 | 3 | 4 | 5 | 6 |
-|---|---|---|---|---|---|---|
-| Périmètre du carré | 8 | 16 | 24 | 32 | 40 | 48 |
-| Périmètre du rectangle | 30 | 28 | 26 | 24 | 22 | 20 |
+$$
+\begin{array}{l|rrrrrr}
+x & 1 & 2 & 3 & 4 & 5 & 6 \\
+\hline
+\text{Périmètre du carré} & 8 & 16 & 24 & 32 & 40 & 48 \\
+\text{Périmètre du rectangle} & 30 & 28 & 26 & 24 & 22 & 20
+\end{array}
+$$
 
 Pour chaque valeur proposée, les deux périmètres sont différents. À $x = 3$, le périmètre du carré (24) est inférieur à celui du rectangle (26) ; à $x = 4$, c'est l'inverse (32 > 24) :
 
 $$\boxed{\text{Non : le tableau ne donne aucune valeur exacte ; il permet seulement de situer la solution entre 3 et 4.}}$$
 
-### Q6 — Partie B, question 2 (équation)
+### Q2 — Partie B (équation)
 #### Solution
 
 **a.** Le périmètre du rectangle ABCD vaut :
@@ -257,9 +262,7 @@ Vérification : périmètre du carré = $8 \times 3{,}2 = 25{,}6$ cm ; périmèt
 
 ## Exercice 4 (17 points) — programmation par blocs (lutin)
 
-Aucune justification n'est attendue. Rappel de l'énoncé : le bloc d'orientation (image) fait se diriger le lutin vers la droite.
-
-**Limite de la source** : les scripts, blocs, instructions, programmes et dessins de cet exercice sont des images non lisibles dans l'extraction textuelle. Le contenu géométrique (côtés et angles) est déduit de l'énoncé ; la disposition exacte des blocs ne l'est pas (limite signalée dans la revue).
+Aucune justification n'est attendue. Le bloc « s'orienter à 90 » dirige le lutin vers la droite.
 
 **Partie A — hexagone formé de 6 triangles équilatéraux.**
 
@@ -271,20 +274,17 @@ Pour dessiner un triangle équilatéral de côté 50 pas, le lutin doit avancer 
 ```text
 répéter 3 fois
     avancer de 50 pas
-    tourner de 120 degrés
-fin
+    tourner à gauche de 120 degrés
 ```
 
 ### Q2 — Partie A, question 2 (choix du programme)
 #### Solution
 
-**Méthode** : exécuter chaque programme pas à pas et comparer le dessin obtenu à la figure visée. La figure visée est formée de 6 triangles équilatéraux assemblés autour d'un centre : il faut donc répéter **6 fois** le motif « triangle équilatéral » de la Q1, en tournant de **60°** entre deux motifs (car $360° \div 6 = 60°$). Un programme qui se contenterait de répéter « avancer de 50 pas ; tourner de 60° » ne tracerait que le contour de l'hexagone, sans les 6 triangles intérieurs.
-
-**Limite** : les blocs des programmes A et B et les deux dessins obtenus sont des images non lisibles dans l'extraction textuelle ; la lettre (A ou B) du programme qui convient se lit sur le sujet original et n'est pas inventée ici (limite signalée dans la revue).
+**Le programme A** trace l'hexagone souhaité. Il répète six fois le motif « triangle équilatéral » en tournant à gauche de $60^\circ$ entre deux motifs.
 
 **Partie B — hexagone régulier de 50 pas de côté.**
 
-### Q3 — Partie B (bloc « répéter » à compléter)
+### Q1 — Partie B (bloc « répéter » à compléter)
 #### Solution
 
 Pour tracer un hexagone régulier de côté 50 pas, le lutin avance de 50 pas et tourne de l'angle extérieur de l'hexagone régulier, soit $\frac{360°}{6} = 60°$, puis recommence ; il faut 6 côtés. Le bloc « répéter » complété s'écrit donc :
@@ -292,12 +292,10 @@ Pour tracer un hexagone régulier de côté 50 pas, le lutin avance de 50 pas et
 ```text
 répéter 6 fois
     avancer de 50 pas
-    tourner de 60 degrés
-fin
+    tourner à gauche de 60 degrés
 ```
 
-- **A = 6** ;
-- les deux instructions choisies parmi les six proposées sont **« avancer de 50 pas »** et **« tourner de 60 degrés »** (toujours dans le même sens).
+**A = 6.** Les deux instructions sont « avancer de 50 pas » puis « tourner à gauche de 60 degrés ».
 
 ## Exercice 5 (23 points) — lots de poissons et aquariums
 
@@ -353,9 +351,7 @@ $$\frac{300}{50} = 6\ \text{poissons de type B}$$
 
 **Chaque lot contient $\boxed{7}$ poissons de type A et $\boxed{6}$ poissons de type B.**
 
-**Partie B — poissons combattants.**
-
-### Q5 — Partie B, question 1 (choix de l'aquarium)
+### Q1 — Partie B (choix de l'aquarium pour un poisson combattant)
 #### Solution
 
 Il faut au moins 15 L d'eau ; l'aquarium est rempli aux $\frac{4}{5}$ de sa hauteur. Rappel : 1 dm³ = 1 L.
@@ -394,22 +390,21 @@ Comme $18{,}8 \geq 15$ : **c'est l'aquarium 2 qu'il faut choisir**.
 
 $$\boxed{\text{Aquarium 2 (environ 18,8 L d'eau ; l'aquarium 1 ne donne que } 4\,500\pi\ \text{cm}^3 \approx 14{,}1\ \text{L} < 15\ \text{L)}}$$
 
-### Q6 — Partie B, question 2 (prix payé)
+### Q2 — Partie B (prix payé)
 #### Solution
 
 Le prix total avant réduction vaut $15 + 40 = 55$ €. Une réduction de 15 % signifie que l'on paie 85 % du prix total, c'est-à-dire que l'on multiplie par le coefficient $1 - \frac{15}{100} = 0{,}85$ :
 
 $$\text{Prix payé} = 55 \times 0{,}85$$
 
-$$\text{Prix payé} = \boxed{46{,}75\ \text{€}}$$
+$$\text{Prix payé} = \boxed{46{,}75\ \text{euros}}$$
 
 **La famille va payer 46,75 €.**
 
 ## Bilan
 
-- **Exercice 1 (QCM)** : probabilité = effectif favorable / effectif total (ici $\frac{6}{20} = \frac{3}{10}$, réponse C) ; 70 % = × 0,70 (réponse B) ; série 7 ; 18 ; 12 ; 13 ; 15 : étendue 11, médiane 13, moyenne 13 (réponse D) ; fonction affine : $b$ se lit à l'origine, $a$ entre deux points de la droite (courbe en image non lisible — méthode donnée, lettre non inventée).
+- **Exercice 1 (QCM)** : probabilité = effectif favorable / effectif total (ici $\frac{6}{20} = \frac{3}{10}$, réponse C) ; 70 % = × 0,70 (réponse B) ; série 7 ; 18 ; 12 ; 13 ; 15 : étendue 11, médiane 13, moyenne 13 (réponse D) ; fonction affine $f(x)=-2x+4$ (réponse C).
 - **Exercice 2** : Pythagore dans CDE rectangle en D : $DE = 19{,}5$ cm ; aire de CDE : $210{,}6$ cm² ; triangles CGF et CED semblables ((GF) ∥ (DE), angle en C opposé par le sommet), d'où $GF \approx 15{,}5$ cm au mm près ; $\mathcal{A}_{ABC} = 23{,}4$ cm², soit le neuvième de l'aire de CDE ; similitude ABC ~ EDC de rapport $k = \frac{1}{3}$, d'où $AB = 6{,}5$ cm.
 - **Exercice 3** : périmètre du carré = $8x$ ; périmètre du rectangle = $-2x + 32$ ; pour $x = 1{,}5$ : 12 cm, AB = 13 cm, périmètres 12 cm et 29 cm (non égaux) ; formule de cellule `=8*B1` ; le tableau ne fournit pas de valeur exacte (solution entre 3 et 4) ; équation $8x = -2x + 32$, solution **$x = 3{,}2$ cm**.
-- **Exercice 4** : triangle équilatéral de côté 50 pas = répéter 3 fois { avancer de 50 pas ; tourner de 120° } ; hexagone de 6 triangles = motif répété 6 fois avec 60° entre deux motifs (lettre A/B du programme en image non lisible — critère structural donné) ; hexagone régulier de côté 50 pas = répéter 6 fois { avancer de 50 pas ; tourner de 60° } (A = 6).
+- **Exercice 4** — Pour le triangle équilatéral, répéter 3 fois « avancer de 50 pas puis tourner à gauche de 120° ». Le **programme A** trace les 6 triangles avec une rotation de 60° entre les motifs. Pour le contour seul, répéter 6 fois « avancer de 50 pas puis tourner à gauche de 60° ».
 - **Exercice 5** : 300 = $2^2 \times 3 \times 5^2$ (proposition 3) ; 350 = $2 \times 5^2 \times 7$ ; PGCD(350, 300) = 50 lots de 7 poissons de type A et 6 de type B ; aquarium 2 (pavé 28 × 28 × 30 cm rempli aux 4/5 : 18,816 L ≥ 15 L) contre aquarium 1 (cylindre de rayon 15 cm et hauteur 25 cm rempli aux 4/5 : $4\,500\pi$ cm³ ≈ 14,1 L < 15 L) ; prix après 15 % de réduction sur 55 € : **46,75 €**.
-- **Limites** : les questions appuyées sur des images non lisibles (courbe $C_f$ de l'exercice 1 Q4 ; scripts, programmes et dessins de l'exercice 4, y compris la lettre A/B de la partie A question 2) ont été traitées par la méthode, avec les réponses déductibles du texte (exercice 4 partie B : A = 6, « avancer de 50 pas », « tourner de 60 degrés ») ; aucune valeur non lisible dans le texte n'a été inventée (voir la revue).

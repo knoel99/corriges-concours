@@ -4,14 +4,14 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Chimie du concours CCINP, filière TPC, session 2025 (code TPC3C, durée 4 h, calculatrices autorisées). Le sujet comporte **deux problèmes indépendants** et **51 questions** ; les données sont rassemblées en fin de sujet.
 
 - **Problème 1 — L'eau, de son traitement à son utilisation comme source d'énergie (Q1 à Q26)** : cristallographie et densité de la chaux vive CaO (structure type NaCl), décomposition thermique de la calcite (thermochimie, variance, pression de CO₂ à l'équilibre), extinction de la chaux (bilan thermique, solubilité de Ca(OH)₂), diagramme E–pH du zinc et précipitation de Zn(OH)₂ en réacteur ouvert parfaitement agité (bilan de matière, temps de passage), adsorption des métaux sur plantes broyées (modèle de Langmuir), puis osmose à pression retardée (potentiels chimiques, pression osmotique, limite des 29 bars) et pile à électrodialyse inverse (couple AgCl/Ag, réactions d'électrodes).
-- **Problème 2 — Synthèse du (−)-spirangien A (Q27 à Q51)** : stéréochimie (pouvoir rotatoire, centres stéréogènes, descripteurs CIP), estérification de Fischer de l'acide malique, réduction sélective d'un ester par le borane (mécanisme, chimiosélectivité, contrôle orbitalaire puis contrôle de charge), protection/déprotection (TBS, méthylation), oxydation de Swern, formation du iodure vinylique (Z) et attribution RMN, puis réactifs organométalliques (magnésien), ligands (TMEDA, AsPh₃), couplage croisé catalysé au fer (cycle catalytique) et proposition de synthèse multi-étapes.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures (diagramme E–pH, schémas d'installation, isothermes d'adsorption, structures topologiques, schémas réactionnels, spectre RMN, cycle catalytique) sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée, avec la limite signalée (voir la revue).
+- **Problème 2 — Synthèse du (−)-spirangien A (Q27 à Q51)** : stéréochimie (pouvoir rotatoire, centres stéréogènes, descripteurs CIP), estérification de Fischer de l'acide malique, réduction sélective d'un ester par le borane (mécanisme, régiosélectivité, contrôle orbitalaire puis contrôle de charge), protection/déprotection (TBS, méthylation), oxydation de Swern, formation de l'iodure vinylique (Z) et attribution RMN, puis réactifs organométalliques (magnésien), ligands (TMEDA, AsPh₃), couplage croisé catalysé au fer (cycle catalytique) et proposition de synthèse multi-étapes.
 
 ## Problème 1 — L'eau, de son traitement à son utilisation comme source d'énergie
 
@@ -26,19 +26,13 @@
 La chaux vive adopte la structure **type NaCl (roche sel)** : les anions O²⁻ forment le réseau cubique faces centrées et les cations Ca²⁺ occupent tous les sites octaédriques.
 
 ```text
-        O²⁻ aux sommets et aux centres des faces (cubique F)
-        Ca²⁺ aux milieux des 12 arêtes et au centre du cube (sites octaédriques)
+      z = 0          z = a/2         z = a
+      O  Ca  O       Ca  O  Ca       O  Ca  O
+      Ca  O  Ca      O  Ca  O        Ca  O  Ca
+      O  Ca  O       Ca  O  Ca       O  Ca  O
 
-              O²⁻ ─────────── O²⁻
-             /│              /│
-            / │             / │
-         O²⁻ ─────────── O²⁻ │
-         │   │           │   │
-         │   Ca²⁺        │   O²⁻   (Ca²⁺ au centre ; O²⁻ au centre des faces)
-         │  /            │  /
-         │ /             │ /
-         O²⁻ ─────────── O²⁻
-        (Ca²⁺ aux milieux des arêtes, non dessinés ici)
+O = O²⁻, Ca = Ca²⁺. Les trois coupes sont vues dans le même sens.
+Les lignes et les colonnes sont espacées de a/2.
 ```
 
 ### Q2
@@ -51,9 +45,14 @@ $$\boxed{Z = 4\ \text{unités CaO par maille}}$$
 
 ### Q3
 #### Solution
-Dans cette structure, les ions se touchent suivant une arête de la maille : $a = 2\,(r_{\mathrm{Ca^{2+}}} + r_{\mathrm{O^{2-}}})$.
+Dans cette structure, les ions se touchent suivant une arête de la maille.
 
-$$a = 2\times(100 + 140)\ \mathrm{pm} = 480\ \mathrm{pm} = 4{,}80\times10^{-10}\ \mathrm{m}$$
+$$\begin{aligned}
+a &= 2\,(r_{\mathrm{Ca^{2+}}}+r_{\mathrm{O^{2-}}})\\
+  &= 2\times(100+140)\ \mathrm{pm}\\
+  &= 480\ \mathrm{pm}\\
+  &= 4{,}80\times10^{-10}\ \mathrm{m}.
+\end{aligned}$$
 
 La masse volumique vaut $\rho = \dfrac{ZM}{N_A a^3}$ :
 
@@ -61,7 +60,7 @@ $$\rho = \frac{4\times56{,}1\times10^{-3}}{6{,}02\times10^{23}\times(4{,}80\time
 
 $$\boxed{d = \frac{\rho}{\rho_{\mathrm{eau}}} \approx 3{,}37 \approx 3{,}4}$$
 
-cohérent avec la valeur annoncée.
+Cette densité est cohérente avec la valeur annoncée.
 
 ### Q4
 #### Solution
@@ -87,7 +86,7 @@ $$v = C + 2 - \varphi - r = 3 + 2 - 3 - 1$$
 
 $$\boxed{v = 1}$$
 
-Le système est **monovariant** : à température fixée, la pression de CO₂ à l'équilibre est imposée (et réciproquement).
+Le système est **monovariant**. Le CO₂ est le seul gaz et les deux solides sont purs. Les deux paramètres intensifs $T$ et $P$ sont donc liés par l'unique relation $P/p^\circ=K^\circ(T)$ à l'équilibre. Une fois la pression fixée à 1 bar, il ne reste aucun degré de liberté pour la coexistence des trois phases.
 
 ### Q7
 #### Solution
@@ -99,45 +98,53 @@ $$\Delta_r G^\circ(T) \approx \Delta_r H^\circ - T\,\Delta_r S^\circ$$
 
 À $T = 900\ ^\circ\mathrm{C} = 1173\ \mathrm{K}$ :
 
-$$\Delta_r G^\circ(1173\ \mathrm{K}) = 180\,000 - 1173\times160{,}4 = -8{,}1\times10^{3}\ \mathrm{J\cdot mol^{-1}}$$
+$$\Delta_r G^\circ(1173\ \mathrm K)\simeq (180\,000-1173\times160{,}4)\ \mathrm{J\cdot mol^{-1}}\simeq -8\,149\ \mathrm{J\cdot mol^{-1}}$$
 
 $$K^\circ(1173\ \mathrm{K}) = \exp\!\left(-\frac{\Delta_r G^\circ}{RT}\right) = \exp\!\left(\frac{8\,149}{8{,}31\times1173}\right) \approx 2{,}3$$
 
-$$\boxed{p_{\mathrm{CO_2},\acute{eq}} = K^\circ\,p^\circ \approx 2{,}3\ \mathrm{bar}}$$
+$$\boxed{p_{\mathrm{CO_2},\text{éq}} = K^\circ\,p^\circ \approx 2{,}3\ \mathrm{bar}}$$
 
-À 900 °C, $p_{\acute{eq}}(\mathrm{CO_2}) \approx 2{,}3$ bar $> 1$ bar : à la pression opératoire $P = 1$ bar, $Q_r = p_{\mathrm{CO_2}}/p^\circ \le 1 < K^\circ$, donc $\Delta_r G < 0$ : la réaction est spontanée dans le sens direct. **L'état final n'est pas un état d'équilibre** : le réacteur étant balayé (CO₂ évacué), la calcite se décompose entièrement. C'est le choix des industriels : porter le four à environ 900 °C garantit qu'à 1 bar la pression d'équilibre de CO₂ est dépassée, donc une décomposition complète et rapide (le CO₂ formé étant entraîné, l'équilibre est déplacé — principe de Le Chatelier).
+À 900 °C, la pression d'équilibre de 2,3 bar est supérieure à la pression imposée. Dans le réacteur initialement vide, le CO₂ est le seul gaz. Tant que les deux solides coexistent à 1 bar, $Q_r=p_{\mathrm{CO_2}}/p^\circ=1<K^\circ$, donc $\Delta_r G<0$.
+
+La décomposition se poursuit jusqu'à épuisement de la calcite. Il y a **rupture de l'équilibre** par disparition d'une phase solide. Le choix de 900 °C permet ainsi une conversion complète à 1 bar. Ce calcul thermodynamique ne renseigne pas sur la vitesse.
 
 **I.1.2 — Obtention de la chaux éteinte**
 
 ### Q8
 #### Solution
-Quantités : $n_{\mathrm{CaO}} = \dfrac{100\times10^{3}}{56{,}1} = 1782$ mol ; $n_{\mathrm{H_2O}} = \dfrac{600\times10^{3}}{18{,}0} = 3{,}33\times10^{4}$ mol : l'eau est en grand excès, CaO est le réactif limitant.
+Avec $\rho_{\mathrm{eau}}\simeq 1\ \mathrm{kg\cdot L^{-1}}$, on obtient $n_{\mathrm{H_2O}}=600\,000/18{,}0\simeq 33\,333\ \mathrm{mol}$ et $n_{\mathrm{CaO}}=100\,000/56{,}1\simeq 1\,783\ \mathrm{mol}$. La réaction étant équimolaire, CaO est limitant.
 
 $$\Delta_r H^\circ = \Delta_f H^\circ(\mathrm{Ca(OH)_2}) - \Delta_f H^\circ(\mathrm{CaO}) - \Delta_f H^\circ(\mathrm{H_2O(l)}) = -986 + 635 + 285$$
 
 $$\Delta_r H^\circ = -66\ \mathrm{kJ\cdot mol^{-1}}$$
 
-Bilan enthalpique : transformation monobare et adiabatique (malaxeur calorifugé), donc $\Delta H = 0$. La réaction a lieu à 298 K, puis le milieu formé [1782 mol de Ca(OH)₂ + $(33333-1782)$ mol d'eau restante] est porté de 298 K à $T_f$ :
+La transformation est monobare et adiabatique, donc $\Delta H=0$ en négligeant tout travail autre que celui des forces de pression. On choisit un chemin fictif où la réaction se déroule à 298 K, puis le milieu final, constitué de Ca(OH)₂ et de l'eau en excès, s'échauffe à capacités thermiques constantes, sans vaporisation.
 
-$$n_{\mathrm{CaO}}\,\Delta_r H^\circ + \Big[n_{\mathrm{Ca(OH)_2}}C_p^\circ(\mathrm{Ca(OH)_2}) + n_{\mathrm{H_2O,rest}}C_p^\circ(\mathrm{H_2O})\Big](T_f - 298) = 0$$
+$$n_{\mathrm{CaO}}\,\Delta_r H^\circ + \Big[n_{\mathrm{Ca(OH)_2}}C_p^\circ(\mathrm{Ca(OH)_2}) + n_{\mathrm{H_2O,rest}}C_p^\circ(\mathrm{H_2O})\Big](T_f - 298\ \mathrm K) = 0$$
 
-$$T_f = 298 + \frac{1782\times66\times10^{3}}{1782\times87{,}5 + 31551\times33{,}6}$$
+$$T_f \simeq 298 + \frac{1\,783\times66\times10^{3}}{1\,783\times87{,}5 + 31\,551\times33{,}6}\quad\text{(en K)}$$
 
-$$T_f = 298 + \frac{1{,}176\times10^{8}}{1{,}216\times10^{6}} \approx 298 + 96{,}7$$
+$$T_f-298\ \mathrm K\simeq 96{,}7\ \mathrm K$$
 
 $$\boxed{T_f \approx 395\ \mathrm{K} \approx 122\ ^\circ\mathrm{C}}$$
 
-**Régulation de température** : refroidir le malaxeur (serpentin ou échangeur parcouru par de l'eau froide), ou introduire la chaux progressivement dans l'eau, ou opérer avec un excès d'eau froide.
+Ce résultat utilise la valeur imprimée $C_p^\circ(\mathrm{H_2O}(\ell))=33{,}6\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}}$. Il suppose une pression suffisante pour maintenir l'eau liquide. À 1 bar, avec cette donnée, le mélange atteindrait l'ébullition vers 373 K et une partie de l'eau se vaporiserait. Avec la valeur usuelle de l'eau liquide, environ $75{,}3\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}}$, le même bilan donnerait environ 344 K.
+
+**Régulation** — Faire circuler de l'eau froide dans un serpentin et ajuster son débit à la température mesurée. L'ajout progressif de chaux limite la puissance à évacuer mais ne modifie pas à lui seul le bilan adiabatique.
 
 ### Q9
 #### Solution
 Équilibre de dissolution : $\mathrm{Ca(OH)_2(s) \rightleftharpoons Ca^{2+} + 2\,OH^-}$, $K_s = 10^{-5{,}3} = 5{,}0\times10^{-6}$.
 
-Avec $s = [\mathrm{Ca^{2+}}]$ et $[\mathrm{OH^-}] = 2s$ : $K_s = 4s^3$, donc :
+En négligeant l'autoprotolyse de l'eau, on a $s=[\mathrm{Ca^{2+}}]$ et $[\mathrm{OH^-}]=2s$. Pour des concentrations en mol/L, il vient $K_s=4s^3$.
 
-$$s = \left(\frac{K_s}{4}\right)^{1/3} = \left(\frac{5{,}0\times10^{-6}}{4}\right)^{1/3} = 1{,}08\times10^{-2}\ \mathrm{mol\cdot L^{-1}}$$
+$$\begin{aligned}
+s &= \left(\frac{K_s}{4}\right)^{1/3}\\
+  &\simeq \left(\frac{5{,}0\times10^{-6}}{4}\right)^{1/3}\ \mathrm{mol\cdot L^{-1}}\\
+  &\simeq 1{,}08\times10^{-2}\ \mathrm{mol\cdot L^{-1}}.
+\end{aligned}$$
 
-$$\boxed{s \approx 1{,}1\times10^{-2}\ \mathrm{mol\cdot L^{-1}} \ \approx 0{,}80\ \mathrm{g\cdot L^{-1}}}$$
+$$\boxed{s_m=s\,M(\mathrm{Ca(OH)_2})\simeq 0{,}80\ \mathrm{g\cdot L^{-1}}}$$
 
 pH de la solution saturée : $[\mathrm{OH^-}] = 2s = 2{,}16\times10^{-2}$ mol/L, $\mathrm{pOH} = 1{,}67$ :
 
@@ -151,16 +158,20 @@ Lecture du diagramme E–pH (espèces : Zn(s), Zn²⁺(aq), Zn(OH)₄²⁻(aq), 
 
 - ① = $\mathrm{Zn^{2+}(aq)}$ (domaine acide, haut potentiel) ;
 - ② = $\mathrm{Zn(OH)_2(s)}$ (hydroxyde solide) ;
-- ③ = $\mathrm{Zn(OH)_4^{2-}(aq)}$ (complexe amphotère, pH élevé) ;
+- ③ = $\mathrm{Zn(OH)_4^{2-}(aq)}$ (complexe soluble formé en excès d'ions hydroxyde) ;
 - ④ = $\mathrm{Zn(s)}$ (métal, bas potentiel).
 
-**Conclusion** : ① = Zn²⁺(aq), ② = Zn(OH)₂(s), ③ = Zn(OH)₄²⁻(aq), ④ = Zn(s).
+Le zinc est au degré 0 dans le métal et au degré +II dans les trois autres espèces. Quand le pH augmente, l'hydroxyde de zinc précipite puis se redissout en milieu très basique en raison de son caractère amphotère.
 
 ### Q11
 #### Solution
 La frontière horizontale Zn²⁺/Zn(s) est tracée pour $c = 1{,}0\times10^{-3}$ mol/L à $-0{,}85$ V. Pour le couple $\mathrm{Zn^{2+}/Zn}$ (2 électrons) :
 
-$$E = E^\circ + \frac{0{,}06}{2}\log[\mathrm{Zn^{2+}}] = E^\circ + 0{,}03\times(-3) = -0{,}85\ \mathrm{V}$$
+$$\begin{aligned}
+E &= E^\circ + \frac{0{,}06}{2}\log\!\left(\frac{[\mathrm{Zn^{2+}}]}{c^\circ}\right)\\
+  &= E^\circ - 0{,}09\ \mathrm V\\
+  &= -0{,}85\ \mathrm V.
+\end{aligned}$$
 
 $$\boxed{E^\circ(\mathrm{Zn^{2+}/Zn}) = -0{,}76\ \mathrm{V}}$$
 
@@ -172,15 +183,19 @@ Frontière ②/④ : $\mathrm{Zn(OH)_2(s) + 2H^+ + 2e^- \rightleftharpoons Zn(s)
 
 $$\boxed{b = -0{,}06\ \mathrm{V}\ \text{par unité de pH}}$$
 
-Frontière ③/④ : $\mathrm{Zn(OH)_4^{2-} + 2e^- \rightleftharpoons Zn(s) + 4OH^-}$ ; avec $[\mathrm{OH^-}] = 10^{\mathrm{pH}-14}$, $E = c + d\,\mathrm{pH}$ avec :
+Frontière ③/④ — Pour $\mathrm{Zn(OH)_4^{2-} + 2e^- \rightleftharpoons Zn(s) + 4OH^-}$, l'activité du complexe est fixée. Le terme variable vaut $-(0{,}06/2)\times 4\log a(\mathrm{OH^-})$ avec $\log a(\mathrm{OH^-})=\mathrm{pH}-14$.
 
 $$\boxed{d = -0{,}12\ \mathrm{V}\ \text{par unité de pH}}$$
 
-(Cohérence : $a = -0{,}43$ V à pH 0 correspond à $pK_s(\mathrm{Zn(OH)_2}) \approx 17$ ; $c = +0{,}40$ V correspond à $E^\circ(\mathrm{Zn(OH)_4^{2-}/Zn}) \approx -1{,}2$ V.)
+Les données de la figure 1 et les coefficients fournis sont légèrement discordants. À pH 6,50, la droite ②/④ donne $-0{,}82\ \mathrm V$ au lieu des $-0{,}85\ \mathrm V$ de la frontière ①/④. Cet écart ne change pas les pentes déduites des demi-équations.
 
 ### Q13
 #### Solution
-Le chaulage rend l'eau usée basique (pH ≈ 12) : dans ces conditions, l'ion Zn²⁺ précipite. L'espèce contenant le zinc une fois le chaulage effectué est :
+À la jonction des deux frontières obliques, $a+b\,\mathrm{pH}=c+d\,\mathrm{pH}$. Avec les coefficients fournis, la limite entre ② et ③ vaut donc
+
+$$\mathrm{pH}_{2/3}=\frac{c-a}{b-d}\simeq 13{,}8.$$
+
+Le pH de l'effluent dépend de la dose de chaux. Le chaulage vise à dépasser 6,50 pour entrer dans le domaine ②. Même la solution saturée de Q9, de pH 12,3, reste en dessous du seuil de redissolution. L'espèce formée est donc
 
 $$\boxed{\mathrm{Zn(OH)_2(s)}\ \text{(hydroxyde de zinc précipité)}}$$
 
@@ -210,13 +225,15 @@ $$\boxed{V \approx 12\ \mathrm{m^3}\ (12{,}4\ \mathrm{m^3})}$$
 
 ### Q16
 #### Solution
-À l'équilibre, $v_{ads} = v_{des}$ : $k_a\,C_e\,[S_{libre}] = k_d\,C_{occ}$, soit $\dfrac{C_{occ}}{[S_{libre}]} = K\,C_e$ avec $K = \dfrac{k_a}{k_d}$ (constante de l'équilibre d'adsorption). Alors :
+À l'équilibre, $v_{\mathrm{ads}}=v_{\mathrm{des}}$, donc
 
-$$q_e = \frac{C_{occ}}{[S_{libre}] + C_{occ}} = \frac{K\,C_e}{1 + K\,C_e}$$
+$$k_{\mathrm{ads}}\,C_e[S_{\mathrm{libre}}]=k_{\mathrm{des}}\,C_{\mathrm{ads}}.$$
+
+Le rapport $C_{\mathrm{ads}}/[S_{\mathrm{libre}}]$ vaut donc $K C_e$, où $K=k_{\mathrm{ads}}/k_{\mathrm{des}}$. On divise les deux termes de la fraction $q_e=C_{\mathrm{ads}}/([S_{\mathrm{libre}}]+C_{\mathrm{ads}})$ par la densité de sites libres.
 
 $$\boxed{q_e = \frac{K\,C_e}{1 + K\,C_e}}$$
 
-avec $K = \dfrac{k_a}{k_d}$ (constante de l'équilibre d'adsorption).
+Si $C_e$ est exprimée en mg/L, $K$ s'exprime en L/mg.
 
 ### Q17
 #### Solution
@@ -226,13 +243,9 @@ $$\boxed{\frac{1}{q_e} = a' + \frac{b'}{C_e}}$$
 
 avec $a' = 1$ et $b' = \dfrac{1}{K}$.
 
-(sur la figure 4, $q_e$ est exprimée par gramme de plantes broyées : $a' = 1/q_m$ et $b' = 1/(q_m K)$, la méthode de lecture étant la même.)
-
 ### Q18
 #### Solution
-Sur la représentation linéaire $1/q_e = f(1/C_e)$, le cation le plus efficacement adsorbé est celui dont la droite est **la plus basse** : à $C_e$ donnée, $q_e$ est le plus grand, et la pente $b' = 1/(q_m K)$ est la plus faible donc $K$ le plus grand. La lecture graphique de la figure 4 (1 g/L de plantes broyées, pH = 6, 24 °C, [M²⁺] = 1 à 7 mg/L) donne ainsi le cation dont la droite est située au-dessous des deux autres.
-
-(Figure 4 en image non OCRisée dans la source texte : le critère de lecture est donné ci-dessus ; l'identification exacte du cation se fait sur le graphique — limite signalée dans la revue.)
+À même concentration résiduelle $C_e$, l'adsorption est maximale pour la plus petite valeur de $1/q_e$. À $1/C_e=1\ \mathrm{L\cdot mg^{-1}}$, la droite des disques noirs (Zn) passe au-dessous de celle des carrés vides (Cd), elle-même sous celle des carrés pleins (Cu). Le cation le plus efficacement adsorbé dans ces essais est donc **Zn²⁺**.
 
 **Partie II — L'eau comme source d'énergie**
 
@@ -268,29 +281,34 @@ $$\boxed{\pi = -\frac{RT}{V^*(\mathrm{H_2O(l)})}\,\ln x(\mathrm{H_2O(l)})}$$
 
 ### Q22
 #### Solution
-En solution diluée, $x(\mathrm{H_2O}) \approx 1 - \dfrac{n_{solutés}}{n_{\mathrm{H_2O}}}$ donc $\ln x(\mathrm{H_2O}) \approx -\dfrac{n_{solutés}}{n_{\mathrm{H_2O}}}$, et $V^*\,n_{\mathrm{H_2O}} \approx V_{solution}$ :
+Notons $n_e$ la quantité d'eau et $n_i$ la quantité totale d'ions. Dans la limite diluée, $n_i\ll n_e$, donc
 
-$$\pi = \frac{RT}{V^*}\cdot\frac{n_{solutés}}{n_{\mathrm{H_2O}}} = RT\,C_{ions}$$
+$$\begin{aligned}
+\ln x(\mathrm{H_2O})&=-\ln(1+n_i/n_e)\\
+&\simeq -n_i/n_e.
+\end{aligned}$$
 
-Pour NaCl dissocié, $C_{ions} = [\mathrm{Na^+}] + [\mathrm{Cl^-}] = 2C$ avec $C = [\mathrm{Cl^-}]$ :
+Avec $V\simeq V^* n_e$, la Q21 donne $\pi\simeq RT\,n_i/V$. Le chlorure de sodium est totalement dissocié. Chaque ion chlorure s'accompagne d'un ion sodium, donc $n_i/V=2C$, où $C=[\mathrm{Cl^-}]$ est exprimée en mol·m⁻³. Dans cette approximation,
 
-$$\boxed{\pi = 2RT\,C}\qquad(C = [\mathrm{Cl^-}]\ \text{en mol·m}^{-3})$$
+$$\boxed{\pi = 2RT\,C}$$
 
 ### Q23
 #### Solution
 Eau de mer à 34 g/L de NaCl : $C = \dfrac{34}{58{,}4} = 0{,}582$ mol/L $= 582$ mol·m⁻³. À $T = 20\ ^\circ\mathrm{C} = 293$ K :
 
-$$\pi = 2\times8{,}31\times293\times582 = 2{,}83\times10^{6}\ \mathrm{Pa}$$
+$$\pi \simeq 2\times8{,}31\times293\times\frac{34\,000}{58{,}4}\ \mathrm{Pa}$$
 
-$$\boxed{\pi \approx 28\ \text{bars} \approx 29\ \text{bars}}$$
+$$\boxed{\pi \simeq 2{,}84\times10^{6}\ \mathrm{Pa}\simeq 28{,}4\ \mathrm{bar}}$$
 
-Si la différence de pression dépassait $\pi$, le flux d'eau s'inverserait (osmose inverse : l'eau passerait de la mer vers l'eau douce) et la turbine ne serait plus entraînée : la différence de pression utile maximale est précisément la pression osmotique, soit ≈ 29 bars à 20 °C (c'est aussi la limite mécanique pratique de la membrane).
+Cette estimation est proche des 29 bar annoncés pour une salinité approximative. Pour que l'eau migre vers l'eau de mer, il faut $P_1-P_2<\pi$. À l'égalité, le débit net s'annule. Au-delà, le flux s'inverse (osmose inverse). La limite est donc d'origine osmotique.
 
 **II.2 — L'électrodialyse inverse**
 
 ### Q24
 #### Solution
-$\mathrm{AgCl(s) \rightleftharpoons Ag^+ + Cl^-}$, $K_s = 10^{-9{,}7}$. Pour le couple $\mathrm{AgCl/Ag}$ : $\mathrm{AgCl(s) + e^- \rightleftharpoons Ag(s) + Cl^-}$, avec $[\mathrm{Ag^+}] = K_s/[\mathrm{Cl^-}]$ et $E = E^\circ(\mathrm{Ag^+/Ag}) + 0{,}06\log[\mathrm{Ag^+}]$ ; à l'état standard du couple AgCl/Ag ($[\mathrm{Cl^-}] = 1$ mol/L) :
+$\mathrm{AgCl(s) \rightleftharpoons Ag^+ + Cl^-}$, $K_s = 10^{-9{,}7}$.
+
+Pour le couple $\mathrm{AgCl/Ag}$ : $\mathrm{AgCl(s) + e^- \rightleftharpoons Ag(s) + Cl^-}$, avec $[\mathrm{Ag^+}] = K_s/[\mathrm{Cl^-}]$ et $E = E^\circ(\mathrm{Ag^+/Ag}) + 0{,}06\log[\mathrm{Ag^+}]$ ; à l'état standard du couple AgCl/Ag ($[\mathrm{Cl^-}] = 1$ mol/L) :
 
 $$E^\circ(\mathrm{AgCl/Ag}) = E^\circ(\mathrm{Ag^+/Ag}) + 0{,}06\log K_s$$
 
@@ -300,100 +318,137 @@ $$\boxed{E^\circ(\mathrm{AgCl/Ag}) = 0{,}22\ \mathrm{V}}$$
 
 ### Q25
 #### Solution
-- **Anode** (électrode d'argent, en contact avec la solution concentrée) : $\mathrm{Ag(s) + Cl^-(aq) \rightarrow AgCl(s) + e^-}$ (oxydation) ;
-- **cathode** (électrode de chlorure d'argent) : $\mathrm{AgCl(s) + e^- \rightarrow Ag(s) + Cl^-(aq)}$ (réduction).
+Notons A le compartiment de droite (anode), C celui de gauche (cathode) et D la solution diluée centrale de la figure 6.
 
-Bilan : Ag et AgCl se régénèrent aux électrodes ; la réaction globale de la pile est le **transfert des ions de la solution concentrée (eau de mer) vers la solution diluée (eau douce)** à travers les membranes AEM/CEM :
+- **Anode (−)** — L'argent s'oxyde au contact des ions chlorure.
 
-$$\boxed{\mathrm{NaCl(conc) \rightarrow NaCl(dil)}}$$
+$$\mathrm{Ag_{A}(s)+Cl^-_{A}(aq)\longrightarrow AgCl_{A}(s)+e^-}$$
 
-**Sens des électrons** : dans le circuit extérieur, les électrons circulent de l'anode (électrode d'argent, où a lieu l'oxydation) vers la cathode (électrode AgCl). Justification : $E(\mathrm{AgCl/Ag}) = E^\circ - 0{,}06\log[\mathrm{Cl^-}]$ diminue quand $[\mathrm{Cl^-}]$ augmente ; c'est du côté le plus concentré que le potentiel du couple est le plus bas, donc l'oxydation de Ag en AgCl s'y produit.
+- **Cathode (+)** — Le chlorure d'argent se réduit.
+
+$$\mathrm{AgCl_{C}(s)+e^-\longrightarrow Ag_{C}(s)+Cl^-_{C}(aq)}$$
+
+L'oxydation libère les électrons à droite et la réduction les consomme à gauche. Les électrons circulent donc **de l'anode Ag vers la cathode AgCl** dans le circuit extérieur.
+
+La somme des demi-équations donne
+
+$$\mathrm{Ag_A+Cl^-_A+AgCl_C\longrightarrow AgCl_A+Ag_C+Cl^-_C}.$$
+
+Pour chaque électron échangé, un ion Cl⁻ va de C vers D par l'AEM et un ion Na⁺ de A vers D par la CEM. Le chlorure libéré à la cathode compense donc celui qui quitte C. Les quantités totales de Ag et de AgCl sont conservées, mais le dépôt de AgCl croît à l'anode et diminue à la cathode. Le bilan global en solution est
+
+$$\boxed{\mathrm{Na^+_A+Cl^-_A\longrightarrow Na^+_D+Cl^-_D}}.$$
+
+Les deux compartiments extérieurs contiennent initialement la même solution concentrée. Ce sont les passages sélectifs d'anions à gauche et de cations à droite vers l'eau douce qui tendent à rendre la gauche positive et la droite négative.
 
 ### Q26
 #### Solution
-La f.é.m. mesurée est inférieure à la valeur théorique à cause des **irréversibilités** : chute ohmique $RI$ (résistance des solutions et des membranes), surtensions d'activation aux électrodes (cinétique des réactions Ag/AgCl), polarisation de concentration aux membranes (couches de déplétion en ions), permselectivité imparfaite des membranes (passage de co-ions) et potentiels de jonction. Ainsi $E_{\text{réelle}} = E_{\text{réversible}} - RI - \sum|\eta|$.
+Lorsque la pile débite, la résistance interne $R$ des solutions et des membranes provoque une **chute ohmique** $RI$. Les surpotentiels d'activation et de concentration diminuent aussi la tension aux bornes. Pour une tension à vide $E_{\mathrm{vide}}$, on peut écrire en décharge
+
+$$U\simeq E_{\mathrm{vide}}-RI-|\eta_{\mathrm{anode}}|-|\eta_{\mathrm{cathode}}|.$$
+
+Même à courant nul, une sélectivité imparfaite des membranes peut réduire la tension à vide par rapport au modèle idéal.
 
 ## Problème 2 — Synthèse du (−)-spirangien A
 
 ### Q27
 #### Solution
-Le symbole (−) désigne le **signe du pouvoir rotatoire** : la molécule est chirale et **lévogyre**, elle fait tourner le plan de polarisation d'une lumière polarisée rectilignement vers la gauche (angle de rotation $\alpha < 0$), mesuré à la raie D du sodium (589 nm), à température et concentration données. C'est une propriété physique de l'échantillon, qui ne préjuge pas de la configuration absolue (R/S) des centres stéréogènes.
+Le symbole (−) indique un **pouvoir rotatoire négatif**. Le composé est **lévogyre**. Pour un observateur qui regarde vers la source, le plan de polarisation d'une lumière polarisée rectilignement tourne vers la gauche ($\alpha<0$), dans les conditions de mesure (solvant, température, concentration et longueur d'onde donnés). Ce signe ne préjuge pas de la configuration absolue des centres stéréogènes.
 
 ### Q28
 #### Solution
-Un **centre stéréogène** est un atome de carbone portant quatre substituants différents (carbone asymétrique) : on les compte sur la figure 7 en excluant les carbones sp² (C=O, C=C) et les groupes CH₂/CH₃. En notant $n$ ce nombre, et la molécule étant dépourvue de plan de symétrie (pas de forme méso) :
+La figure 7 comporte **14 carbones tétraédriques à quatre substituants différents**. On en compte 3 sur la chaîne en haut à gauche, 3 dans chacun des deux cycles en dehors du carbone spiro, 1 au centre spiro (les deux chemins par les oxygènes sont différents) et 4 sur la chaîne de droite, dont 3 avant le polyène et 1 portant OMe après celui-ci.
 
-$$\boxed{\text{nombre de stéréoisomères} = 2^{n}}$$
+Les **6 doubles liaisons C=C** (une isolée et cinq conjuguées) admettent chacune deux configurations $E/Z$. C'est aussi le cas de la double liaison isolée, dont un carbone porte H et un méthyle, et l'autre un méthyle et le reste de la chaîne.
 
-($n$ se lit directement sur la représentation topologique de la figure 7 — image non OCRisée dans la source texte, limite signalée dans la revue.)
+On a donc **20 sites stéréogènes**. Sans symétrie identifiant deux configurations, le nombre théorique de stéréoisomères de configuration est
+
+$$\boxed{2^{14}\times 2^6=2^{20}=1\,048\,576}.$$
+
+À géométrie des six doubles liaisons fixée, il ne resterait que $2^{14}=16\,384$ configurations.
 
 ### Q29
 #### Solution
-Les groupes fonctionnels présents sur la figure 7 (et encadrés sur le sujet) sont :
+Les trois encadrés de la figure 7 montrent, de gauche à droite,
 
-- la fonction **ester** $\mathrm{-C(=O)-O-}$ (groupe méthoxycarbonyle) ;
-- les fonctions **alcool** $\mathrm{-OH}$ ;
-- les fonctions **éther** $\mathrm{-O-}$ (dont les oxygènes du motif spiroacétal).
+- un **alcool secondaire** $\mathrm{{-}CH(OH){-}}$,
+- un **acétal cyclique** (spirocétal), dont le carbone commun aux deux cycles est lié à deux oxygènes d'éther et à deux carbones,
+- un **acide carboxylique** $\mathrm{{-}C(=O)OH}$.
 
 ### Q30
 #### Solution
-Au carbone stéréogène du malate de diméthyle $\mathrm{MeO_2C{-}CH_2{-}CH(OH){-}CO_2Me}$, les priorités CIP sont : 1 = $\mathrm{-OH}$ ; 2 = $\mathrm{-CO_2Me}$ (C lié à O, O, O) ; 3 = $\mathrm{-CH_2CO_2Me}$ (C lié à C, H, H) ; 4 = $\mathrm{-H}$. La lecture de la configuration représentée (énantiomère naturel, acide L-malique) donne, H placé derrière :
+Au carbone stéréogène du malate de diméthyle $\mathrm{MeO_2C{-}CH_2{-}CH(OH){-}CO_2Me}$, les priorités CIP sont : 1 = $\mathrm{-OH}$ ; 2 = $\mathrm{-CO_2Me}$ (C lié à O, O, O) ; 3 = $\mathrm{-CH_2CO_2Me}$ (C lié à C, H, H) ; 4 = $\mathrm{-H}$. Sur la figure 8, OH pointe vers l'avant et H vers l'arrière. Le parcours 1 → 2 → 3 est antihoraire, ce qui donne :
 
 $$\boxed{\text{descripteur stéréochimique} = (S)}$$
 
 ### Q31
 #### Solution
-Estérification de **Fischer** poussée vers les produits : méthanol en **large excès** (réactif et solvant), **catalyse acide** (H₂SO₄ concentré catalytique, ou APTS), chauffage au **reflux**, et **élimination de l'eau formée** (montage Dean-Stark, ou tamis moléculaire) pour déplacer l'équilibre : on obtient le malate de diméthyle avec un rendement quasi quantitatif.
+On chauffe l'acide malique à reflux dans un **large excès de méthanol** anhydre, en présence d'une quantité catalytique d'acide sulfurique. La catalyse acide et le chauffage accélèrent l'estérification de Fischer. L'excès de méthanol déplace les deux équilibres vers le diester.
+
+On peut aussi piéger l'eau formée à l'aide d'un tamis moléculaire adapté. L'eau et le méthanol étant miscibles, on ne peut pas les séparer par simple décantation du condensat.
 
 ### Q32
 #### Solution
-Mécanisme de l'estérification de Fischer (un seul groupe acide traité) :
+On traite le groupe $\mathrm{R{-}CO_2H}$ avec $\mathrm{R=HOOC{-}CH_2{-}CH(OH){-}}$. Chaque étape de l'estérification de Fischer est réversible.
 
-1. **Protonation** de l'oxygène du carbonyle par H⁺ (catalyseur acide) → oxonium, le carbone carbonyle devient plus électrophile ;
-2. **Attaque nucléophile** du méthanol sur ce carbone → intermédiaire tétraédrique ;
-3. **Transfert de proton** (du groupe $\mathrm{-OH^+Me}$ vers le $\mathrm{-OH}$) ;
-4. **Départ de H₂O** (le $\mathrm{-OH}$ protoné est un bon groupe partant) → ester protoné ;
-5. **Déprotonation** → ester + régénération de H⁺ (catalyseur).
+1. **Protonation** du carbonyle. Un doublet libre de son oxygène capte un proton du catalyseur acide. Le carbone de l'ion $\mathrm{R{-}C(=OH^+){-}OH}$ est alors plus électrophile.
+2. **Addition** du méthanol. Un doublet de son oxygène attaque le carbone du carbonyle et le doublet $\pi$ se déplace vers l'oxygène. On obtient $\mathrm{R{-}C(OH)_2{-}O^+(H)Me}$.
+3. **Transferts de protons** par l'intermédiaire du solvant. Le groupe méthoxy protoné perd un proton et un groupe OH est protoné, donnant $\mathrm{R{-}C(OH)(OH_2^+){-}OMe}$.
+4. **Élimination** d'eau. Un doublet de l'oxygène de OH reforme la liaison $\pi$ et le doublet de la liaison C–OH₂⁺ part avec l'eau. Il reste $\mathrm{R{-}C(=OH^+){-}OMe}$.
+5. **Déprotonation** par le solvant. On obtient l'ester $\mathrm{R{-}CO_2Me}$ et le catalyseur acide est régénéré.
 
 ### Q33
 #### Solution
-Mécanisme de la réduction d'un ester en alcool primaire, le nucléophile étant assimilé à un ion hydrure H⁻ :
+On note $\mathrm{R=MeO_2C{-}CH_2{-}CH(OH){-}}$. Dans le modèle demandé, on représente les transferts d'hydrure par l'action formelle de H⁻, sans attribuer les deux hydrures au NaBH₄ présent en quantité catalytique.
 
-1. **Coordination** de BH₃ (libéré par le complexe BH₃·SMe₂) sur l'oxygène du carbonyle de l'ester (acide de Lewis) : activation du C=O ;
-2. **Transfert d'un hydrure** (de l'ion BH₄⁻, apporté en quantité catalytique par NaBH₄) sur le carbone carbonyle → intermédiaire tétraédrique ;
-3. **Effondrement** de l'intermédiaire avec départ de MeO⁻ → formation d'un **aldéhyde** (lié au bore) ;
-4. **Second transfert d'hydrure** sur cet aldéhyde → alcoolate ;
-5. **Hydrolyse** (H₂O, 20 °C) → **alcool primaire** B et dérivés du bore.
+1. **Addition** d'un hydrure sur le carbone de l'ester voisin du groupe OH. Le doublet $\pi$ de C=O se déplace sur l'oxygène.
+2. **Élimination** du méthanolate. Un doublet de O⁻ reforme C=O, tandis que le doublet de la liaison C–OMe part avec MeO⁻.
 
-B = $\mathrm{HOCH_2{-}CH(OH){-}CH_2{-}CO_2Me}$ : un seul des deux esters est réduit.
+$$\begin{aligned}
+\mathrm{R{-}C(=O)OMe+H^-}&\longrightarrow\mathrm{R{-}CH(O^-)(OMe)}\\
+\mathrm{R{-}CH(O^-)(OMe)}&\longrightarrow\mathrm{R{-}CHO+MeO^-}.
+\end{aligned}$$
+
+3. **Seconde addition** d'hydrure sur le carbonyle de l'aldéhyde, selon le même déplacement des doublets.
+4. **Protonation** de l'alcoolate lors du traitement aqueux.
+
+$$\begin{aligned}
+\mathrm{R{-}CHO+H^-}&\longrightarrow\mathrm{R{-}CH_2O^-}\\
+\mathrm{R{-}CH_2O^-+H_2O}&\longrightarrow\mathrm{R{-}CH_2OH+OH^-}.
+\end{aligned}$$
+
+On retrouve **B**, $\mathrm{HOCH_2{-}CH(OH){-}CH_2{-}CO_2Me}$, avec conservation de la configuration au carbone porteur de OH.
 
 ### Q34
 #### Solution
-Il s'agit d'une **chimiosélectivité** : parmi les deux groupes ester de A, seul celui situé en α de l'alcool libre est réduit — le bore se chélate sur l'hydroxyle voisin et délivre l'hydrure de manière intramoléculaire.
+La réduction est **régiosélective**. Les deux fonctions ester sont de même nature, mais seule celle dont le carbonyle est directement lié au carbone porteur de OH est réduite. L'autre ester reste intact.
 
 ### Q35
 #### Solution
-Sous contrôle orbitalaire, l'interaction dominante est **HO du nucléophile – BV de l'électrophile** : la HO de l'ion BH₄⁻ ($-4{,}0$ eV) interagit avec la BV π*(C=O) de l'aldéhyde (éthanal : 0,82 eV) ou de la cétone (propanone : 0,84 eV). L'écart énergétique est faible (≈ 4,8 eV), l'interaction est forte : la réduction est rapide.
+Sous contrôle orbitalaire, l'interaction dominante est **HO du nucléophile – BV de l'électrophile** : la HO de l'ion BH₄⁻ ($-4{,}0$ eV) interagit avec la BV π*(C=O) de l'aldéhyde (éthanal : 0,82 eV) ou de la cétone (propanone : 0,84 eV). Les écarts valent respectivement 4,82 et 4,84 eV, contre 22,2 et 22,1 eV pour l'interaction inverse. À recouvrements comparables, la première interaction est donc favorisée.
 
 ### Q36
 #### Solution
-La BV de l'ester (éthanoate de méthyle : 1,1 eV) est **plus haute** que celle des aldéhydes/cétones (0,82–0,84 eV) : l'écart HO(BH₄⁻)–BV(ester) vaut 5,1 eV > 4,8 eV, l'interaction est plus faible, la réaction est lente. De plus, la mésomérie du groupe alcoxy ($n_{\mathrm{O}} \rightarrow \pi^*_{\mathrm{C=O}}$) relève la BV et diminue la charge δ+ du carbone carbonyle, moins électrophile. NaBH₄, hydrure doux, ne réduit donc **pas** les esters.
+La BV de l'ester (éthanoate de méthyle : 1,1 eV) est **plus haute** que celle des aldéhydes/cétones (0,82–0,84 eV) : l'écart HO(BH₄⁻)–BV(ester) vaut 5,1 eV > 4,8 eV, le modèle prévoit une interaction plus faible à recouvrement comparable. De plus, la mésomérie du groupe alcoxy ($n_{\mathrm{O}} \rightarrow \pi^*_{\mathrm{C=O}}$) relève la BV et diminue la charge δ+ du carbone carbonyle, moins électrophile. Ainsi, dans les conditions usuelles de réduction des aldéhydes et des cétones, NaBH₄ seul réduit très difficilement les esters.
 
 ### Q37
 #### Solution
-Si la réduction était purement sous contrôle orbitalaire, AlH₄⁻ (HO = −5,4 eV) présenterait avec l'ester un écart de 6,5 eV, supérieur à celui de BH₄⁻ (5,1 eV) : LiAlH₄ devrait être moins réactif que NaBH₄, ce qui est contraire à l'expérience. La réduction par LiAlH₄ relève donc d'un **contrôle de charge** : Al (d'électronégativité 1,61, inférieure à celle de B : 2,04), la liaison Al–H est plus polarisée, l'hydrure est plus chargé négativement et interagit électrostatiquement avec le carbone δ+ du carbonyle ; de plus AlH₃ (BV = 8,1 eV < 11,5 eV) est un meilleur acide de Lewis, qui coordonne et active le carbonyle.
+L'écart entre la HO de AlH₄⁻ et la BV de l'ester vaut $1{,}1-(-5{,}4)=6{,}5\ \mathrm{eV}$, contre 5,1 eV pour BH₄⁻. À recouvrements comparables, le seul critère énergétique prévoirait une interaction moins favorable pour AlH₄⁻, alors que LiAlH₄ réduit efficacement les esters.
+
+On peut proposer un **contrôle de charge**. L'aluminium étant moins électronégatif que le bore, la liaison Al–H est davantage polarisée vers H. L'attraction électrostatique entre cet hydrogène de caractère hydrure et le carbone $\delta^+$ du carbonyle favorise le transfert.
 
 ### Q38
 #### Solution
-Silylation de l'alcool primaire de B par le chlorure de tert-butyldiméthylsilyle :
+On note $\mathrm{R'{-}OH}$ l'alcool primaire de B, avec $\mathrm{R'=MeO_2C{-}CH_2{-}CH(OH){-}CH_2{-}}$. L'équation de la silylation s'écrit
 
-$$\mathrm{ROH + (CH_3)_3C(CH_3)_2SiCl \xrightarrow{imidazole} RO{-}Si(CH_3)_2C(CH_3)_3 + HCl}$$
+$$\boxed{\mathrm{R'{-}OH+TBSCl+RN\longrightarrow R'{-}O{-}TBS+RNH^++Cl^-}}.$$
 
-**Rôle de l'imidazole** : base (pKa du couple $\mathrm{RNH^+/RN} \approx 7$) qui piège le HCl formé (chlorure d'imidazolium), déplace l'équilibre et catalyse la réaction.
+Le composé C conserve l'alcool secondaire. L'imidazole RN agit comme **base** en captant l'équivalent de HCl libéré. Il se retrouve sous forme d'ion imidazolium RNH⁺.
 
 ### Q39
 #### Solution
-Ces étapes réalisent une **protection orthogonale** des deux alcools de B : l'alcool primaire est protégé en éther de silyle (TBS, stable en milieu basique, clivable sélectivement par TBAF), puis l'alcool secondaire est méthylé (Me₃OBF₄) en éther méthylique (stable). Après déprotection (TBAF/AcOH), le composé E possède un **alcool primaire libre** et un **alcool secondaire protégé** : on peut alors transformer sélectivement l'alcool primaire (oxydation en aldéhyde à l'étape suivante) sans toucher l'autre.
+L'étape B → C **protège sélectivement l'alcool primaire** sous forme d'éther silylé. Ainsi, seul l'alcool secondaire peut être méthylé par Me₃OBF₄ lors de C → D. Le groupe OMe ainsi installé figure dans la cible.
+
+L'étape D → E **libère l'alcool primaire** par action de TBAF/AcOH sans cliver l'éther méthylique. L'alcool primaire peut alors être oxydé en aldéhyde.
 
 ### Q40
 #### Solution
@@ -401,7 +456,7 @@ E → F est une **oxydation** (conversion de groupe fonctionnel) : oxydation mé
 
 ### Q41
 #### Solution
-L'aldéhyde F (obtenu à partir de E par oxydation de Swern de son alcool primaire) est oxydé par l'eau oxygénée en **acide carboxylique** F' :
+Le traitement de **E** par l'eau oxygénée conduit, d'après la bande IR, à l'oxydation de l'alcool primaire jusqu'au groupe carboxyle. L'ester méthylique est conservé, de même que la configuration du carbone portant OMe.
 
 $$\boxed{\mathrm{F' = HO_2C{-}CH(OMe){-}CH_2{-}CO_2Me}}$$
 
@@ -416,34 +471,36 @@ Le composé G est $\mathrm{MeO_2C{-}CH_2{-}CH(OMe){-}CH{=}CH{-}I}$ (double liais
 - $\delta = 4{,}16$ ppm (td, $J = 7{,}0$ et 6,0 Hz, 1H) → **Hc** (CH–OMe) : triplet (2H de Hd, 7,0 Hz) de doublets (Hb, 6,0 Hz) ;
 - $\delta = 2{,}42$ ppm (d, $J = 7{,}0$ Hz, 2H) → **Hd** ($\mathrm{CH_2}$ entre l'ester et Hc), couplé à Hc (7,0 Hz).
 
-Justifications : déplacements chimiques conformes aux tables (H vinyliques ~6,4–6,8 ppm ici, déplacés par I ; $\mathrm{CH_2{-}CO}$ à 2,0–3,0 ppm ; CH–O à ~4,2 ppm) ; multiplicités et couplages conformes aux constantes données ($^{3}J_{cis} = 8{,}0$ Hz, $^{3}J$ vicinal $\mathrm{CH_2{-}CH} = 7{,}0$ Hz, $\mathrm{CH{=}CH{-}CH} = 6{,}0$ Hz).
+Les deux signaux vinyliques dépassent la plage indicative de 4,5 à 6,0 ppm de la table. Ce sont les couplages communs qui lèvent l'ambiguïté. Le signal à 2,42 ppm est dans la plage du CH₂ voisin d'un carbonyle. Les deux Hd sont traités comme un seul groupe de 2 H dans le tableau 2.
 
 **Stéréochimie de la double liaison** : $^{3}J(\mathrm{Ha{-}Hb}) = 8{,}0$ Hz correspond au couplage **cis** (trans = 15 Hz) : la double liaison est de configuration $\boxed{(Z)}$.
 
 ### Q43
 #### Solution
-L'ion $\mathrm{R_2N^-}$ (pKa de $\mathrm{R_2NH}$ ≈ 26) arrache le proton α de l'aldéhyde F porté par le carbone stéréogène voisin de OMe (pKa ≈ 17) : il se forme l'**énolate**
+La base forte $\mathrm{R_2N^-}$ peut arracher le proton du carbone stéréogène en position $\alpha$ de l'aldéhyde de F. On obtient $\mathrm{R_2NH}$ et l'**énolate** représenté par les deux formes mésomères suivantes.
 
 $$\mathrm{OHC{-}C^{-}(OMe){-}CH_2{-}CO_2Me \ \leftrightarrow\ \ ^{-}O{-}CH{=}C(OMe){-}CH_2{-}CO_2Me}$$
 
-**Stabilité relative** : la charge négative est délocalisée par mésomérie sur l'oxygène du carbonyle (forme énolate), ce qui stabilise fortement l'anion, renforcé par les effets inductifs attracteurs de OMe et de CO₂Me. C'est précisément cette facilité de déprotonation qui peut provoquer l'épimérisation du centre stéréogène de F (énolate plan) — d'où les conditions opératoires maîtrisées (−100 °C, HMPA).
+La délocalisation de la charge négative entre le carbone et l'oxygène électronégatif du carbonyle stabilise l'anion. Le carbone déprotoné devient trigonal plan. Sa reprotonation peut se faire sur les deux faces et redonner les deux énantiomères de F. Il y a donc un risque de **racémisation**.
 
 ### Q44
 #### Solution
 Regard critique sur cette synthèse multi-étapes :
 
-- **Longueur et rendement** : la séquence A → G compte plusieurs étapes pour un rendement global d'environ $0{,}91\times0{,}96\times0{,}53 \approx 46\ \%$ ; l'économie d'atomes est perfectible (protections/déprotections, ester méthylique) ;
-- **Chimiosélectivités remarquables** : réduction sélective d'un seul des deux esters (BH₃/NaBH₄ cat.), protection orthogonale des deux alcools (TBS vs méthyle), formation stéréocontrôlée du iodure vinylique (Z) ;
-- **Coût et dangers des réactifs** (FDS) : chlorure d'oxalyle toxique (dégage des gaz toxiques au contact de l'eau), NaHMDS inflammable et cancérigène suspecté, HMPA, complexe borane–diméthylsulfure reprotoxique ; le couplage de Stille (étape suivante) utilise du palladium et de l'étain, coûteux et à impact environnemental marqué — d'où la recherche de catalyseurs au fer (Q48–Q50) ;
-- **Stéréocontrôle délicat** : risque d'épimérisation via l'énolate (Q43), d'où les basses températures (−100 °C).
+- **Longueur et rendement** — Sur les six étapes de A à G, le rendement global vaut $0{,}91\times0{,}96\times0{,}53\simeq 46\,\%$. La séquence E → G, à 53 %, occasionne la perte principale. La pose et le retrait du groupe TBS consomment des réactifs sans ajouter d'atomes au produit final.
+- **Sélectivité** — La réduction distingue deux esters et la silylation distingue les deux alcools de B. On obtient l'iodure vinylique de configuration (Z).
+- **Dangers** — D'après les fiches de la page 15, le chlorure d'oxalyle dégage des gaz toxiques au contact de l'eau, la solution de NaHMDS est très inflammable et suspectée d'être cancérogène, et le complexe borane–diméthylsulfure est reprotoxique.
+- **Stéréochimie et coût énergétique** — L'énolisation de F menace sa pureté énantiomérique (Q43). Le maintien des deux dernières étapes à −78 °C puis −100 °C impose un refroidissement coûteux.
 
 ### Q45
 #### Solution
 **Synthèse magnésienne** : on fait réagir un dérivé halogéné R–X avec le magnésium métal Mg° (copeaux) dans un **éther anhydre** (THF ou diéthyléther), sous **atmosphère inerte** (N₂ ou Ar), éventuellement après activation du magnésium (I₂ ou 1,2-dibromoéthane) :
 
-$$\mathrm{R{-}X + Mg^\circ \xrightarrow{THF\ anhydre} R{-}MgX}$$
+Pour obtenir $\mathrm{CH_2{=}C(CH_3){-}MgBr}$, on emploie du **2-bromoprop-1-ène** et des **copeaux de magnésium**.
 
-Pour l'organomagnésien figuré (bromure vinylique/aryle portant MgBr) : réactifs = le **bromure (ou iodure) organique correspondant** et les **copeaux de magnésium**, dans le THF anhydre.
+$$\mathrm{CH_2{=}C(CH_3){-}Br + Mg \xrightarrow{THF\ anhydre} CH_2{=}C(CH_3){-}MgBr}$$
+
+On ajoute progressivement le bromure au magnésium sous agitation, dans de la verrerie sèche munie d'un réfrigérant, sous atmosphère inerte. Le THF anhydre coordonne le magnésium. Toute trace d'eau risquerait de protoner l'organomagnésien.
 
 ### Q46
 #### Solution
@@ -457,7 +514,7 @@ L'arsenic (Z = 33) possède 5 électrons de valence. Dans AsPh₃, il forme **3 
         Ph
 ```
 
-VSEPR (type AX₃E₁) : géométrie **pyramidale trigonale** autour de l'atome d'arsenic (angles < 109,5°, ≈ 100° à cause du doublet).
+Selon le modèle VSEPR, les trois liaisons et le doublet non liant donnent le type AX₃E et une géométrie **pyramidale trigonale** autour de l'arsenic.
 
 ### Q47
 #### Solution
@@ -468,41 +525,49 @@ Toutes choses égales par ailleurs, les complexes formés avec le **TMEDA sont p
 
 ### Q48
 #### Solution
-Le couplage croisé catalysé par le fer (type Kumada) a pour équation :
+La figure 11 met en jeu $\mathrm{Br{-}CH_2{-}CH_2{-}Ph}$ et le magnésien de la Q45. Le fer est régénéré. Le bilan du couplage est
 
-$$\boxed{\mathrm{R{-}MgBr + Ph{-}Br \xrightarrow{FeL_2\ cat.} R{-}Ph + MgBr_2}}$$
+$$\boxed{\begin{aligned}
+&\mathrm{CH_2{=}C(CH_3){-}MgBr+Br{-}CH_2{-}CH_2{-}Ph}\\
+&\quad\xrightarrow{\mathrm{FeL_2\ (cat.)}}\mathrm{CH_2{=}C(CH_3){-}CH_2{-}CH_2{-}Ph+MgBr_2}.
+\end{aligned}}$$
 
 ### Q49
 #### Solution
-T est le complexe de fer(II) porteur des deux groupes organiques, formé par transmétallation après l'addition oxydante :
+T est formé à l'étape (a), avant l'arrivée du magnésien. Le fer s'insère dans la liaison C–Br. Il porte donc un ligand bromure et le groupe 2-phényléthyle en plus des deux ligands L.
 
-$$\boxed{\mathrm{T = (Ph)(R)FeL_2}}$$
+$$\boxed{\mathrm{T=[Fe^{II}L_2(Br)(CH_2CH_2Ph)]}}$$
 
-(Fe au degré +II, lié à Ph, à R et à deux ligands L.)
+Les deux ligands L sont neutres. Le bromure et le groupe alkyle comptent chacun pour une charge formelle −1, d'où le degré d'oxydation +II du fer.
 
 ### Q50
 #### Solution
-- étape **(a)** : **addition oxydante** de la liaison C–Br du bromure sur Fe(0)L₂ → Ph–Fe(II)L₂–Br ;
-- étape **(c)** : **élimination réductrice** → formation de la liaison C–C Ph–R et retour à Fe(0)L₂.
-
-(L'étape (b) est la **transmétallation** avec R–MgBr.)
+- **(a) Addition oxydante** de la liaison C–Br sur le fer(0). Le fer passe au degré +II dans T.
+- À l'étape (b), la transmétallation remplace le bromure de T par le groupe $\mathrm{{-}C(CH_3){=}CH_2}$ et libère $\mathrm{MgBr_2}$.
+- **(c) Élimination réductrice**. Les deux groupes carbonés portés par le fer se lient, ce qui libère le produit de Q48 et régénère le complexe de fer(0) $\mathrm{FeL_2}$.
 
 ### Q51
 #### Solution
-Proposition de synthèse multi-étapes pour coupler J (diène-ester issu du couplage de Stille G + H) et K (alcool porteur d'un acétal et d'un ester) et obtenir le squelette du (−)-spirangien A :
+J porte encore une liaison carbone–étain. En écrivant $\mathrm{J=Bu_3Sn{-}R'}$, on a
 
-1. **Activation de K** : K–OH → K–Br (PBr₃, ou CBr₄/PPh₃ — réaction d'Appel) ;
-2. **Magnésiation** : K–Br + Mg° dans le THF anhydre → K–MgBr (cf. Q45) ;
-3. **Fonctionnalisation de J** : la double liaison terminale de J est convertie en halogénure (ex. hydrozirconation puis I₂ → J–CH₂CH₂–I) ;
-4. **Couplage C–C** : K–MgBr + J–I en présence du catalyseur FeL₂ (cycle de Q48–Q50 : addition oxydante, transmétallation, élimination réductrice) → squelette carboné J–K (alternative « chimie plus durable » : couplage de Stille entre un stannane dérivé de K et J–I, au palladium) ;
-5. **Déprotections finales** : hydrolyse acide de l'acétal de K (H₃O⁺) → diol ; saponification des esters → acide carboxylique ; on obtient le (−)-spirangien A.
+$$\mathrm{R'={-}(CH{=}CH)_4{-}CH(OMe){-}CH_2{-}CO_2Me}.$$
 
-(Autre voie possible, en s'inspirant de F → G : réduire l'ester de J en aldéhyde (DIBAL) et réaliser un réaction de Wittig avec un ylide dérivé de K pour créer la liaison C=C.)
+Depuis l'extrémité portant l'étain, les quatre doubles liaisons de J sont de configurations (E), (Z), (E), (Z). Il faut former la cinquième, de configuration (Z), à partir de l'alcool primaire de K.
+
+1. **Différencier les alcools de K.** On peut protéger temporairement l'alcool primaire par TBSCl et imidazole comme pour B → C, puis acétyler les trois alcools secondaires avec l'anhydride éthanoïque en présence de pyridine. Le traitement par TBAF/AcOH comme pour D → E libère l'alcool primaire. On note cet intermédiaire $\mathrm{R{-}CH_2OH}$.
+2. **Former l'aldéhyde** $\mathrm{R{-}CHO}$ par l'oxydation de Swern de E → F, avec chlorure d'oxalyle, DMSO et triéthylamine à −78 °C.
+3. **Former l'iodure vinylique** $\mathrm{(Z){-}R{-}CH{=}CH{-}I}$ par analogie avec F → G. Le sel $\mathrm{[Ph_3PCH_2I]^+I^-}$ et NaHMDS dans le mélange THF/HMPA à −100 °C permettent d'ajouter le carbone manquant. Comme en Q43, il faut limiter l'énolisation de l'aldéhyde pour préserver le centre voisin. On retient l'isomère (Z).
+4. **Coupler avec J** dans les conditions de Stille du schéma 2, avec $\mathrm{Pd_2(dba)_3}$ et $\mathrm{AsPh_3}$ dans DMF/THF à 20 °C. Les deux carbones vinyliques qui portaient I et SnBu₃ se lient avec conservation de la géométrie des doubles liaisons. En partant du fragment issu de K, on retrouve ainsi la séquence (Z), (E), (Z), (E), (Z) de la figure 7.
+
+$$\mathrm{R{-}CH{=}CH{-}I+Bu_3Sn{-}R'\longrightarrow R{-}CH{=}CH{-}R'+Bu_3SnI}$$
+
+5. **Libérer les alcools et l'acide.** Une hydrolyse basique des trois acétates et de l'ester méthylique, suivie d'une acidification douce du carboxylate, donne le **(−)-spirangien A**. On conserve le spirocétal et les deux éthers méthyliques de la figure 7.
 
 ## Bilan
 
-- **Problème 1, I.1 (chaulage)** : CaO = structure type NaCl (coordinence 6, Z = 4, $a = 2(r_+ + r_-) = 480$ pm, $d \approx 3{,}4$) ; calcination $\mathrm{CaCO_3 \rightarrow CaO + CO_2}$, $\Delta_r H^\circ = +180$ kJ/mol, $v = 1$, $p_{\mathrm{CO_2},eq}(1173\ \mathrm{K}) \approx 2{,}3$ bar (approximation d'Ellingham) → décomposition complète à 1 bar ; extinction : $\Delta_r H^\circ = -66$ kJ/mol, $T_f \approx 395$ K (Q8) ; solubilité de Ca(OH)₂ : $s = (K_s/4)^{1/3} = 1{,}1\times10^{-2}$ mol/L = 0,80 g/L, pH ≈ 12,3.
-- **Problème 1, I.1.3–I.2 (zinc et adsorption)** : diagramme E–pH du zinc (① Zn²⁺, ② Zn(OH)₂(s), ③ Zn(OH)₄²⁻, ④ Zn ; $E^\circ = -0{,}76$ V ; pentes $-0{,}06$ et $-0{,}12$ V/pH) ; chaulage → précipité de Zn(OH)₂(s) ; réacteur ouvert agité : $\alpha = k\tau/(1+k\tau)$, $V \approx 12$ m³ pour 99 % ; Langmuir : $q_e = KC_e/(1+KC_e)$, $K = k_a/k_d$, linéarisation $1/q_e = 1 + (1/K)(1/C_e)$.
-- **Problème 1, II (énergie osmotique)** : $\mu_{\text{mer}} = \mu^\circ + V^*(P_1 - p^\circ) + RT\ln x_{\mathrm{H_2O}}$ ; migration de l'eau douce vers l'eau de mer ; $\pi = -(RT/V^*)\ln x \approx 2RT[\mathrm{Cl^-}]$ ; $\pi(34\ \mathrm{g/L}, 293\ \mathrm{K}) \approx 28$ bars ≈ 29 bars (limite de fonctionnement) ; pile RED : $E^\circ(\mathrm{AgCl/Ag}) = 0{,}22$ V, anode Ag + Cl⁻ → AgCl + e⁻, cathode AgCl + e⁻ → Ag + Cl⁻, bilan = dilution de l'eau de mer ; écart à la théorie = chutes ohmiques et surtensions.
-- **Problème 2 (synthèse organique)** : (−) = lévogyre ; $2^n$ stéréoisomères ; malate de diméthyle (S) ; estérification de Fischer (MeOH excès + H⁺ + élimination d'eau) ; réduction sélective d'un ester par BH₃/NaBH₄ cat. (chimiosélectivité, mécanisme via aldéhyde) ; contrôle orbitalaire (HO(BH₄⁻)–BV(C=O), écart 4,8 eV) vs contrôle de charge pour LiAlH₄ ; protection TBS/imidazole, méthylation, déprotection TBAF ; oxydation de Swern ; H₂O₂ : aldéhyde → acide (ν(O–H) large ~3000 cm⁻¹) ; RMN de G : Ha 6,37 (d, 8,0), Hb 6,77 (dd, 8,0/6,0), Hc 4,16 (td, 7,0/6,0), Hd 2,42 (d, 7,0), $J_{cis} = 8$ Hz → double liaison (Z) ; énolate de F (stabilisé par mésomérie, risque d'épimérisation) ; magnésien (R–X + Mg, THF anhydre, inerte) ; AsPh₃ pyramidal (AX₃E), TMEDA bidentate (effet chélate) ; couplage de Kumada au fer : R–MgBr + Ph–Br → R–Ph + MgBr₂, cycle = addition oxydante / transmétallation (T = (Ph)(R)FeL₂) / élimination réductrice.
-- **Limites** : questions appuyées sur des figures en images non OCRisées (figures 1–11, schémas 1–2) → méthode donnée et réponse déductible du texte ; lectures graphiques (Q18) et comptages stéréochimiques (Q28) à faire sur les figures ; ces limites sont détaillées dans la revue.
+- **Problème 1, I.1 (chaulage)** : CaO = structure type NaCl (coordinence 6, Z = 4, $a = 2(r_+ + r_-) = 480$ pm, $d \approx 3{,}4$) ; calcination $\mathrm{CaCO_3 \rightarrow CaO + CO_2}$, $\Delta_r H^\circ = +180$ kJ/mol, $v = 1$, $p_{\mathrm{CO_2},eq}(1173\ \mathrm{K}) \approx 2{,}3$ bar (approximation d'Ellingham) → décomposition complète à 1 bar.
+- **Extinction et solubilité** — $\Delta_r H^\circ = -66$ kJ/mol, $T_f \approx 395$ K (Q8, donnée imprimée, sans vaporisation) ; solubilité de Ca(OH)₂ : $s = (K_s/4)^{1/3} = 1{,}1\times10^{-2}$ mol/L, soit 0,80 g/L, pH ≈ 12,3.
+- **Problème 1, I.1.3–I.2 (zinc et adsorption)** : diagramme E–pH du zinc (① Zn²⁺, ② Zn(OH)₂(s), ③ Zn(OH)₄²⁻, ④ Zn ; $E^\circ = -0{,}76$ V ; pentes $-0{,}06$ et $-0{,}12$ V/pH) ; chaulage → précipité de Zn(OH)₂(s) ; réacteur ouvert agité : $\alpha = k\tau/(1+k\tau)$, $V \approx 12$ m³ pour 99 %.
+- **Adsorption** — $q_e = KC_e/(1+KC_e)$, $K = k_{\mathrm{ads}}/k_{\mathrm{des}}$, linéarisation $1/q_e = 1 + (1/K)(1/C_e)$. L'ion le plus adsorbé est Zn²⁺.
+- **Problème 1, II (énergie osmotique)** : $\mu_{\text{mer}} = \mu^\circ + V^*(P_1 - p^\circ) + RT\ln x_{\mathrm{H_2O}}$ ; migration de l'eau douce vers l'eau de mer ; $\pi = -(RT/V^*)\ln x \approx 2RT[\mathrm{Cl^-}]$ ; $\pi(34\ \mathrm{g/L}, 293\ \mathrm{K}) \approx 28{,}4$ bar (débit net nul) ; pile RED : $E^\circ(\mathrm{AgCl/Ag}) = 0{,}22$ V, anode Ag + Cl⁻ → AgCl + e⁻, cathode AgCl + e⁻ → Ag + Cl⁻, transfert d'ions de l'eau de mer vers l'eau douce, pertes en décharge par chute ohmique et surpotentiels.
+- **Problème 2 (synthèse organique)** : (−) = lévogyre ; 14 centres tétraédriques et 6 doubles liaisons stéréogènes, soit $2^{20}$ stéréoisomères ; malate de diméthyle (S) ; estérification de Fischer (MeOH excès + H⁺ + élimination d'eau) ; réduction sélective d'un ester par BH₃/NaBH₄ cat. (régiosélectivité, mécanisme via aldéhyde) ; contrôle orbitalaire (HO(BH₄⁻)–BV(C=O), écart 4,8 eV) vs contrôle de charge pour LiAlH₄ ; protection TBS/imidazole, méthylation, déprotection TBAF ; oxydation de Swern ; H₂O₂ sur E, alcool primaire → acide (ν(O–H) large ~3000 cm⁻¹) ; RMN de G : Ha 6,37 (d, 8,0), Hb 6,77 (dd, 8,0/6,0), Hc 4,16 (td, 7,0/6,0), Hd 2,42 (d, 7,0), $J_{cis} = 8$ Hz → double liaison (Z) ; énolate de F (stabilisé par mésomérie, risque de racémisation) ; magnésien (R–X + Mg, THF anhydre, inerte) ; AsPh₃ pyramidal (AX₃E), TMEDA bidentate (effet chélate) ; couplage de Kumada au fer entre CH₂=C(CH₃)MgBr et BrCH₂CH₂Ph par addition oxydante (T = [FeL₂(Br)(CH₂CH₂Ph)]), transmétallation puis élimination réductrice. En Q51, l'iodure vinylique dérivé de K est couplé à J par réaction de Stille.

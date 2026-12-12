@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord jour 1, jour 1 2026 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord, jour 1, session 2026 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -178,9 +180,13 @@ $$
 
 On obtient ainsi **la loi de $Y$**.
 
-| Montant $y$ en euros | 5 | 7 | 10 | 12 | 16 | 18 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| $P(Y=y)$ | 0,1375 | 0,1125 | 0,42 | 0,18 | 0,03 | 0,12 |
+$$
+\begin{array}{c|cccccc}
+y\ \text{(en euros)} & 5 & 7 & 10 & 12 & 16 & 18\\
+\hline
+P(Y=y) & 0{,}1375 & 0{,}1125 & 0{,}42 & 0{,}18 & 0{,}03 & 0{,}12
+\end{array}
+$$
 
 ### Q3
 
@@ -208,7 +214,7 @@ $$
 \begin{aligned}
 \operatorname{Var}(Y) &= \mathbb{E}(Y^2)-\bigl(\mathbb{E}(Y)\bigr)^2\\
                       &= 123{,}43-10{,}475^2\\
-                      &\approx \boxed{13{,}70\ \text{€}^2}.
+                      &\approx \boxed{13{,}70\ \mathrm{EUR}^2}.
 \end{aligned}
 $$
 
@@ -222,7 +228,7 @@ $$
 \begin{aligned}
 \operatorname{Var}(Z) &= \sigma(Z)^2\\
                       &= 2^2\\
-                      &= \boxed{4\ \text{€}^2}.
+                      &= \boxed{4\ \mathrm{EUR}^2}.
 \end{aligned}
 $$
 
@@ -354,7 +360,7 @@ def population(s):
     return n
 ```
 
-À chaque test, `u` contient $u_n$. La boucle avance tant que $u_n\ge s$. Elle s’arrête par convergence de la suite vers $2$, strictement inférieur à $s$. Le rang renvoyé est **le premier pour lequel $u_n<s$**.
+En calcul exact, `u` vaut $u_n$ à chaque test. La boucle avance tant que $u_n\ge s$. Elle s’arrête par convergence de la suite vers $2$, strictement inférieur à $s$. Le rang renvoyé est **le premier pour lequel $u_n<s$**.
 
 ### Q3b
 
@@ -369,7 +375,7 @@ u_{10}&=\frac{24}{11}.
 \end{aligned}
 $$
 
-Le terme $u_9$ vaut exactement $2{,}2$. Comme la suite est décroissante et que $u_{10}<2{,}2$, **`population(2.2)` renvoie $10$**. Le seuil est franchi pour la première fois **au 1er janvier 2035**, avec strictement moins de $2\,200$ perches-soleil.
+Le terme $u_9$ vaut exactement $2{,}2$. En Python aussi, le test `u >= s` reste vrai à ce rang et devient faux au suivant. Comme la suite est décroissante et que $u_{10}<2{,}2$, **`population(2.2)` renvoie $10$**. Le seuil est franchi pour la première fois **au 1er janvier 2035**, avec strictement moins de $2\,200$ perches-soleil.
 
 ## Partie B — Étude d’un modèle continu
 
@@ -407,7 +413,7 @@ $$
 
 ## Exercice 3 (5 points)
 
-## Partie A
+## Partie A (exercice 3)
 
 ### Q1
 
@@ -456,7 +462,7 @@ $$
 
 Au dixième de degré, **$\widehat{BSC}\approx 48{,}2^\circ$**.
 
-## Partie B
+## Partie B (exercice 3)
 
 ### Q1a
 
@@ -527,7 +533,7 @@ OH&=\sqrt{\left(\frac45\right)^2+\left(\frac25\right)^2}\\
 \end{aligned}
 $$
 
-## Partie C
+## Partie C (exercice 3)
 
 ### Q1a
 
@@ -610,6 +616,8 @@ $$
 
 Sur la courbe du sujet, les pentes semblent augmenter jusqu’à l’abscisse $1$, puis diminuer. On conjecture que **$f$ est convexe sur $[-1\,;\,1]$ et concave sur $[1\,;\,+\infty[$**. Le tracé sort du cadre à gauche au voisinage de $-1$, ce qui limite la lecture de ce côté.
 
+L’ajout de $3x$ augmente toutes les pentes de $3$ sans changer leur sens de variation. La fonction $x\mapsto f(x)+3x$ étant paire, on conjecture par symétrie que **$f$ est aussi concave sur $]-\infty\,;\,-1]$**.
+
 ### Q2
 
 #### Solution
@@ -682,10 +690,15 @@ $$
 
 Le signe du produit et les limites déjà calculées donnent le tableau suivant.
 
-| $x$ | $-\infty$ | | $\frac13$ | | $3$ | | $+\infty$ |
-| --- | ---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| $f'(x)$ | | $-$ | $0$ | $+$ | $0$ | $-$ | |
-| $f(x)$ | +∞ | ↘ | $5\ln(10/9)-1$ | ↗ | $5\ln(10)-9$ | ↘ | −∞ |
+$$
+\begin{array}{c|ccccccc}
+x & -\infty & & \frac13 & & 3 & & +\infty\\
+\hline
+f'(x) & & - & 0 & + & 0 & - & \\
+\hline
+f(x) & +\infty & \searrow & 5\ln(10/9)-1 & \nearrow & 5\ln(10)-9 & \searrow & -\infty
+\end{array}
+$$
 
 Ainsi, **la fonction décroît sur $]-\infty\,;\,\frac13]$, croît sur $[\frac13\,;\,3]$ et décroît sur $[3\,;\,+\infty[$**.
 
