@@ -4,6 +4,8 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet, série générale, session 2022, sujet d'Asie (référence 22GENMATAA1). Durée 2 h, 100 points. Calculatrice autorisée (mode examen activé, ou calculatrice sans mémoire « type collège ») ; dictionnaire interdit. Consigne valable pour tout le sujet : toutes les réponses doivent être justifiées sauf indication contraire, et une trace de recherche est prise en compte pour une question non aboutie.
@@ -16,15 +18,15 @@
 - **Exercice 4** (25 points) — tarifs par tranches, lecture et complétion d'un programme Scratch (instruction conditionnelle `si … sinon`), pourcentage de réduction.
 - **Exercice 5** (15 points) — coordonnées géographiques sur un planisphère, périmètre d'un cercle, vitesse moyenne et conversion de durées.
 
-**Difficulté et gestion du temps.** Le sujet est un sujet de brevet classique, sans question piège : il récompense la régularité et la justification. Les exercices 4 (25 points) et 5 (15 points) sont les plus rentables — ils se traitent en une vingtaine de minutes et rapportent 40 points. L'exercice 3 exige de la méthode (lire une cellule, trier pour la médiane) plus que du calcul. Les questions rédigées « montrer que » ou « démontrer que » (Q5, Q6, Q22, Q23) demandent une rédaction structurée : c'est là que se gagnent les points de justification.
+**Difficulté et gestion du temps.** Le sujet est un sujet de brevet classique, sans question piège : il récompense la régularité et la justification. Les exercices 4 (25 points) et 5 (15 points) sont les plus rentables — ils se traitent en une vingtaine de minutes et rapportent 40 points. L'exercice 3 exige de la méthode (lire une cellule, trier pour la médiane) plus que du calcul. Les questions rédigées « montrer que » ou « démontrer que » (Q1, Q6, Q22, Q23) demandent une rédaction structurée : c'est là que se gagnent les points de justification.
 
 **Questions abordables à ne pas manquer** : Q1–Q4 (mécanismes directs), Q10–Q12 (lecture de tableau), Q15–Q17 (tarifs), Q19 (réduction), Q22–Q24 (périmètre, vitesse). **Questions à rédiger avec soin** : Q5 (volume + conversion), Q6–Q7 (Thalès et Pythagore), Q9 (aires et homothétie), Q13 (médiane).
 
 ## Exercice 1 — Trois situations indépendantes
 
-**Rappel de cours.** Un programme de calcul se traduit par une expression littérale en respectant l'ordre des opérations et les parenthèses. Une fonction linéaire est une fonction de la forme $f(x) = ax$ : sa représentation graphique est une droite passant par l'origine du repère, et le coefficient $a$ se détermine avec les coordonnées d'un point de la droite. Le volume d'une pyramide vaut $V = \frac{1}{3} \times \mathcal{A}_{\text{base}} \times h$, où $h$ est la hauteur ; on convertit ensuite les cm³ en litres avec $1\ \text{L} = 1\,000\ \text{cm}^3$.
+**Rappel de cours.** Un programme de calcul se traduit par une expression littérale en respectant l'ordre des opérations et les parenthèses. Une fonction linéaire est une fonction de la forme $f(x) = ax$ : sa représentation graphique est une droite passant par l'origine du repère, et le coefficient $a$ se détermine avec les coordonnées d'un point de la droite d'abscisse non nulle. Le volume d'une pyramide vaut $V = \frac{1}{3} \times \mathcal{A}_{\text{base}} \times h$, où $h$ est la hauteur ; on convertit ensuite les cm³ en litres avec $1\ \text{L} = 1\,000\ \text{cm}^3$.
 
-### Q1
+### Q1 — Situation 1, question 1
 > [!INDICATION]
 > Appliquer les trois étapes du programme dans l'ordre, en partant de 10, et ne pas oublier que le « double du nombre de départ » vaut ici $2 \times 10$.
 
@@ -43,7 +45,7 @@ Le résultat obtenu est bien $-5$.
 > [!METHODE]
 > Écrire chaque étape sur une ligne séparée, avec l'opération effectuée : c'est la rédaction attendue pour un programme de calcul, et elle permet de retrouver facilement une erreur de calcul.
 
-### Q2
+### Q2 — Situation 1, question 2
 > [!INDICATION]
 > Traduire les trois étapes en une seule expression : le résultat de la soustraction doit être multiplié par 5 en entier, donc mis entre parenthèses, et le « double » de $x$ s'écrit $2x$.
 
@@ -57,32 +59,30 @@ L'expression qui correspond au programme est l'**expression B** : $5(x-7)-2x$. D
 > [!PIEGE]
 > L'expression A, $x - 7 \times 5 - 2x$, est fausse à cause de la priorité de la multiplication : elle calcule $x - 35 - 2x$. C'est l'erreur classique de cette question, que la calculatrice ne rattrape pas.
 
-### Q3
+### Q3 — Situation 2, question 1
 > [!INDICATION]
 > Sur le graphique, repérer le point de la droite dont l'abscisse est $-2$ et lire son ordonnée. On peut aussi vérifier par le calcul, puisque la fonction est linéaire et passe par $A(3\,;\,6)$.
 
 #### Solution
 
-La droite $(d)$ représente une fonction linéaire, donc son équation est de la forme $f(x)=ax$ et elle passe par l'origine du repère. Le point $A(3\,;\,6)$ appartient à $(d)$, donc $f(3)=6$, d'où $a=2$. Ainsi $f(x)=2x$, et :
+Sur le graphique, le point de $(d)$ d'abscisse $-2$ a pour ordonnée $-4$. On lit donc
 
 $$f(-2) = -4$$
 
-Sur le graphique, le point de $(d)$ d'abscisse $-2$ a bien pour ordonnée $-4$.
-
-### Q4
+### Q4 — Situation 2, question 2
 > [!INDICATION]
 > Une fonction linéaire s'écrit $f(x) = ax$. Trouver $a$ grâce au point $A$, dont on connaît les deux coordonnées.
 
 #### Solution
 
-La fonction $f$ est linéaire et vérifie $f(3)=6$, donc son coefficient est $2$ :
+La fonction $f$ est linéaire, donc $f(x)=ax$. Le point $A(3\,;\,6)$ appartient à la droite $(d)$, d'où $3a=6$. Le coefficient est donc $2$ et l'on obtient
 
 $$f(x) = 2x$$
 
 > [!METHODE]
 > Pour une fonction linéaire, un seul point suffit : $a = \frac{y_A}{x_A}$ (avec $x_A \neq 0$). Ici $a = \frac{6}{3} = 2$.
 
-### Q5
+### Q5 — Situation 3
 > [!INDICATION]
 > Identifier la base et la hauteur de la pyramide : la base est le rectangle $CDEF$, dont deux côtés consécutifs sont donnés, et la hauteur est $GH$.
 
@@ -109,15 +109,19 @@ Comme $1\ \text{L} = 1\,000\ \text{cm}^3$, on a $V = 22$ L. Or $22 > 20$ : **le 
 
 ## Exercice 2 — Triangles, transformations et aires
 
-**Rappel de cours.** Dans une configuration de Thalès (deux droites sécantes en un point, deux droites parallèles qui coupent ces sécantes), les triangles formés ont des longueurs proportionnelles. La réciproque du théorème de Pythagore permet de prouver qu'un triangle est rectangle : si le carré du plus grand côté est égal à la somme des carrés des deux autres, le triangle est rectangle. Une homothétie de centre $O$ et de rapport $k$ transforme un point $M$ en $M'$ tel que $\overrightarrow{OM'} = k\,\overrightarrow{OM}$ ; elle multiplie les longueurs par $|k|$ et les aires par $k^2$.
+**Rappel de cours.** Dans une configuration de Thalès (deux droites sécantes en un point, deux droites parallèles qui coupent ces sécantes), les triangles formés ont des longueurs proportionnelles. La réciproque du théorème de Pythagore permet de prouver qu'un triangle est rectangle : si le carré du plus grand côté est égal à la somme des carrés des deux autres, le triangle est rectangle.
 
-### Q6
+Une homothétie de rapport négatif place chaque point distinct du centre et son image de part et d'autre du centre, sur une même droite. Si les longueurs sont multipliées par un nombre positif $c$, les aires sont multipliées par $c^2$.
+
+### Q6 — Exercice 2, question 1
 > [!INDICATION]
 > Reconnaître la configuration de Thalès : les droites $(AD)$ et $(BC)$ se coupent en $E$, et $(AB)$ est parallèle à $(CD)$. Écrire les rapports de longueurs qui en découlent, puis isoler $EC$.
 
 #### Solution
 
-Les droites $(AD)$ et $(BC)$ sont sécantes en $E$, les points $E$, $A$, $D$ sont alignés, les points $E$, $B$, $C$ sont alignés, et les droites $(AB)$ et $(CD)$ sont parallèles. Les triangles $EAB$ et $EDC$ sont donc en configuration de Thalès :
+Les droites $(AD)$ et $(BC)$ sont sécantes en $E$. Les droites $(AB)$ et $(CD)$ sont parallèles.
+
+On applique le théorème de Thalès aux triangles $EAB$ et $EDC$.
 
 $$\frac{EA}{ED} = \frac{EB}{EC}$$
 
@@ -130,9 +134,9 @@ $$\begin{aligned} EC &= \frac{EB \times CD}{AB} \\ &= \frac{7{,}2 \times 6}{9} \
 Le segment $[EC]$ mesure bien **4,8 cm**. (On a de même $EA = \frac{3{,}6 \times 9}{6} = 5{,}4$ cm.)
 
 > [!METHODE]
-> Avant d'écrire les rapports, vérifier la correspondance des sommets : $E$ correspond à $E$, $A$ à $D$ (car $A$ et $D$ sont sur la même sécante), $B$ à $C$. Écrire les rapports dans le bon ordre évite l'erreur la plus coûteuse de cette question.
+> Avant d'écrire les rapports, repérer les sommets correspondants sur chaque sécante. Sur $(AD)$, $A$ correspond à $D$. Sur $(BC)$, $B$ correspond à $C$.
 
-### Q7
+### Q7 — Exercice 2, question 2
 > [!INDICATION]
 > On connaît les trois côtés du triangle $ECD$ : $EC = 4{,}8$ cm (question précédente), $ED = 3{,}6$ cm et $CD = 6$ cm. Calculer séparément le carré du plus grand côté et la somme des carrés des deux autres.
 
@@ -149,15 +153,19 @@ Comme $EC^2 + ED^2 = CD^2$, la réciproque du théorème de Pythagore permet de 
 > [!PIEGE]
 > Il s'agit de la **réciproque** de Pythagore, pas du théorème direct : on part des trois longueurs pour prouver l'angle droit. Et le plus grand côté est $CD$, donc l'angle droit est en $E$, le sommet opposé à $CD$ — le préciser est attendu.
 
-### Q8
+### Q8 — Exercice 2, question 3
 > [!INDICATION]
-> Comparer les longueurs deux à deux : les rapports $\frac{EA}{ED}$ et $\frac{EB}{EC}$ sont-ils égaux ? Les points images sont-ils du même côté de $E$ ou de part et d'autre ? Le signe du rapport dépend de la réponse.
+> Comparer les rapports $\frac{EA}{ED}$ et $\frac{EB}{EC}$. De quel côté de $E$ se trouve chaque point par rapport à son image ? Le signe du rapport dépend de la réponse.
 
 #### Solution
 
-La transformation qui permet d'obtenir le triangle $ABE$ à partir du triangle $ECD$ est une **homothétie**. Elle a pour centre $E$ et pour rapport $-1{,}5$ : les points $A$ et $D$ sont de part et d'autre de $E$ avec $\frac{EA}{ED} = \frac{5{,}4}{3{,}6} = 1{,}5$, et de même $\frac{EB}{EC} = \frac{7{,}2}{4{,}8} = 1{,}5$.
+La transformation qui permet d'obtenir le triangle $ABE$ à partir du triangle $ECD$ est une **homothétie** de centre $E$.
 
-### Q9
+Les points $D$ et $A$ sont de part et d'autre de $E$. Il en est de même pour $C$ et $B$.
+
+Les longueurs sont multipliées par $\frac{AB}{CD} = \frac{9}{6} = 1{,}5$. Le rapport de l'homothétie est donc $-1{,}5$.
+
+### Q9 — Exercice 2, question 4
 > [!INDICATION]
 > Utiliser le rapport de l'homothétie trouvée à la question précédente. Attention : pour les aires, le facteur n'est pas le rapport lui-même.
 
@@ -175,16 +183,16 @@ Vérification numérique : $\mathcal{A}_{ECD} = \frac{1}{2} \times 3{,}6 \times 
 **L'affirmation est fausse** : l'aire du triangle $ABE$ est 2,25 fois plus grande que celle du triangle $ECD$, et non 1,5 fois.
 
 > [!PIEGE]
-> C'est le piège central de l'exercice : une homothétie de rapport 1,5 multiplie les **longueurs** par 1,5, mais les **aires** par $1{,}5^2 = 2{,}25$. Répondre « vraie » parce que $BE = 1{,}5 \times EC$ est l'erreur attendue.
+> C'est le piège central de l'exercice : l'homothétie de rapport $-1{,}5$ multiplie les **longueurs** par 1,5, mais les **aires** par $1{,}5^2 = 2{,}25$. Répondre « vraie » parce que $BE = 1{,}5 \times EC$ est l'erreur attendue.
 
 > [!METHODE]
-> Retenir la règle générale : agrandissement ou réduction de rapport $k$ → longueurs $\times |k|$, aires $\times k^2$, volumes $\times |k|^3$.
+> Quand les longueurs sont multipliées par un facteur positif $c$, les aires sont multipliées par $c^2$ et les volumes par $c^3$.
 
 ## Exercice 3 — Tableau des médailles paralympiques
 
 **Rappel de cours.** Dans un tableur, une formule commence par `=` et les plages se notent `C2:E2` (de la cellule C2 à la cellule E2). Un pourcentage d'une partie se calcule par $\frac{\text{partie}}{\text{total}} \times 100$. La médiane d'une série statistique est la valeur qui partage la série triée en deux groupes de même effectif : pour un nombre impair $n$ de valeurs, c'est la valeur de rang $\frac{n+1}{2}$.
 
-### Q10
+### Q10 — Exercice 3, question 1
 > [!INDICATION]
 > Repérer la ligne correspondant à l'Australie, puis lire la cellule de la colonne « Argent ».
 
@@ -192,7 +200,7 @@ Vérification numérique : $\mathcal{A}_{ECD} = \frac{1}{2} \times 3{,}6 \times 
 
 Dans le tableau, à la ligne « Australie », la colonne « Argent » indique **29**. L'Australie a obtenu **29 médailles d'argent**.
 
-### Q11
+### Q11 — Exercice 3, question 2
 > [!INDICATION]
 > La cellule « Bronze » de l'Italie est vide, mais sa cellule « Total » est remplie. Le total est la somme des médailles d'or, d'argent et de bronze : en déduire le bronze par différence.
 
@@ -207,22 +215,20 @@ L'Italie a obtenu **26 médailles de bronze**.
 > [!METHODE]
 > Quand une donnée manque dans un tableau mais que le total est connu, c'est presque toujours par différence qu'on la retrouve. Vérifier ensuite en recalculant la somme : $14 + 29 + 26 = 69$.
 
-### Q12
+### Q12 — Exercice 3, question 3
 > [!INDICATION]
 > La colonne F s'appelle « Total » : elle doit contenir la somme des trois colonnes de médailles de la même ligne. Repérer les lettres de ces trois colonnes et écrire une formule qui utilise la plage correspondante.
 
 #### Solution
 
-La colonne F contient le total des médailles de chaque pays, c'est-à-dire la somme des colonnes C (Or), D (Argent) et E (Bronze). La formule saisie en F2 puis étirée vers le bas est :
+La colonne F contient le total des médailles de chaque pays, c'est-à-dire la somme des colonnes C (Or), D (Argent) et E (Bronze). On peut saisir `=SOMME(C2:E2)` ou `=C2+D2+E2` en F2, puis étirer la formule vers le bas.
 
-$$=SOMME(C2:E2)$$
-
-(on peut aussi écrire `=C2+D2+E2`). Vérification pour la Chine : $96 + 60 + 51 = 207$.
+Pour la Chine, on vérifie que $96 + 60 + 51 = 207$.
 
 > [!PIEGE]
-> Deux erreurs classiques : écrire la somme des cellules de la ligne 1 (les en-têtes) au lieu de la ligne 2, et oublier que l'étirement vers le bas décale les références. Ici, les références doivent être **relatives** (C2:E2, et non \$C\$2:\$E\$2).
+> Deux erreurs classiques : écrire la somme des cellules de la ligne 1 (les en-têtes) au lieu de la ligne 2, et oublier que l'étirement vers le bas décale les références. Ici, seuls les numéros de ligne doivent rester **relatifs** pour que `C2:E2` devienne `C3:E3` à la ligne suivante.
 
-### Q13
+### Q13 — Exercice 3, question 4
 > [!INDICATION]
 > **Affirmation 1** : repérer la ligne de la France, lire ses médailles d'or et son total, puis calculer la proportion d'or. **Affirmation 2** : commencer par extraire les quinze valeurs de la colonne « Argent », les trier, puis repérer la valeur médiane.
 
@@ -233,13 +239,13 @@ $$=SOMME(C2:E2)$$
 
 **Affirmation 1.** La France a obtenu 11 médailles d'or sur un total de 54 médailles :
 
-$$\begin{aligned} \frac{11}{54} &\approx 0{,}204 \\ &\approx 20{,}4\ \% \end{aligned}$$
+$$\frac{11}{54} \approx 20{,}37\ \%$$
 
-soit environ 20 % : l'affirmation est **vraie** (au pourcentage près).
+Or $20\ \%$ de 54 représentent $0{,}20 \times 54 = 10{,}8$ médailles. Comme $11 > 10{,}8$, la proportion dépasse 20 %. L'affirmation est **fausse**. L'énoncé ne demande aucun arrondi.
 
 **Affirmation 2.** Les quinze nombres de médailles d'argent, rangés dans l'ordre croissant, sont :
 
-$$1\,;\,12\,;\,12\,;\,15\,;\,15\,;\,15\,;\,17\,;\,20\,;\,29\,;\,29\,;\,33\,;\,36\,;\,38\,;\,47\,;\,60$$
+$$1\,;\,11\,;\,12\,;\,15\,;\,15\,;\,15\,;\,17\,;\,20\,;\,29\,;\,29\,;\,33\,;\,36\,;\,38\,;\,47\,;\,60$$
 
 La série compte 15 valeurs : la médiane est la 8ᵉ valeur, soit 20. L'affirmation est **fausse** (la médiane est 20, et non 29).
 
@@ -249,7 +255,7 @@ La série compte 15 valeurs : la médiane est la 8ᵉ valeur, soit 20. L'affirma
 > [!PIEGE]
 > L'affirmation 2 est construite pour piéger : 29 apparaît deux fois dans la série (Australie et Italie) et pourrait sembler « au milieu ». C'est faux : la médiane se lit après tri, et vaut 20.
 
-### Q14
+### Q14 — Exercice 3, question 5
 > [!INDICATION]
 > Calculer la différence entre les deux primes, puis la rapporter à la prime de départ (celle de 2016), et exprimer le résultat en pourcentage.
 
@@ -268,7 +274,7 @@ La prime a augmenté de **30 %** entre 2016 et 2021.
 
 **Rappel de cours.** Pour un tarif par tranches, on identifie d'abord la tranche du nombre demandé, puis on applique le prix de cette tranche (forfait éventuel + prix unitaire des unités supplémentaires). En Scratch, `si … alors … sinon …` exécute l'un ou l'autre des deux blocs selon la condition ; `mettre … à …` affecte une valeur à une variable. Réduire de $t\,\%$ revient à multiplier par $1 - \frac{t}{100}$.
 
-### Q15
+### Q15 — Exercice 4, question 1 a
 > [!INDICATION]
 > 35 photos : dans quelle tranche se trouve-t-on ? Appliquer alors le prix unitaire de cette tranche.
 
@@ -280,7 +286,7 @@ $$35 \times 0{,}17 = 5{,}95$$
 
 Le prix à payer est **5,95 €**.
 
-### Q16
+### Q16 — Exercice 4, question 1 b
 > [!INDICATION]
 > 150 photos : on dépasse 100. Décomposer le prix en un forfait pour les 100 premières photos et un prix unitaire pour les 50 photos restantes.
 
@@ -292,13 +298,13 @@ $$\begin{aligned} 17 + 50 \times 0{,}13 &= 17 + 6{,}50 \\ &= 23{,}50 \end{aligne
 
 Le prix à payer pour 150 photos est bien **23,50 €**.
 
-### Q17
+### Q17 — Exercice 4, question 1 c
 > [!INDICATION]
 > Avec 10 €, la commande reste-t-elle dans la première tranche ? Diviser le budget par le prix d'une photo, puis prendre le plus grand nombre entier de photos dont le prix ne dépasse pas 10 €.
 
 #### Solution
 
-Avec un budget de 10 €, on reste dans la première tranche (moins de 100 photos), à 0,17 € par photo :
+Comme 100 photos coûtent 17 €, un budget de 10 € impose de rester dans la première tranche, à 0,17 € par photo.
 
 $$\frac{10}{0{,}17} \approx 58{,}8$$
 
@@ -307,22 +313,24 @@ On vérifie : $58 \times 0{,}17 = 9{,}86 \le 10$, tandis que $59 \times 0{,}17 =
 > [!PIEGE]
 > Arrondir 58,8 à 59 est l'erreur classique : 59 photos coûtent 10,03 €, soit plus que le budget. Il faut arrondir **à l'entier inférieur** et vérifier le prix obtenu.
 
-### Q18
+### Q18 — Exercice 4, question 2
 > [!INDICATION]
-> Lire le programme : la ligne 3 teste si le nombre de photos est inférieur à la limite de la première tranche ; la ligne 4 calcule le prix dans cette première tranche ; la ligne 7 calcule le prix dans la seconde tranche, à partir du forfait des 100 premières photos.
+> À la ligne 3, le test « inférieur à » est strict. Suivre les deux branches pour 100 photos, puis identifier le prix unitaire de la ligne 4 et le forfait de la ligne 7.
 
 #### Solution
 
 - ligne 3 : **100** (condition « Nb photos < 100 ») ;
-- ligne 4 : **0,17** (prix d'une photo dans la première tranche) ;
+- ligne 4 : `0.17` (0,17 € par photo dans la première tranche) ;
 - ligne 7 : **17** (forfait des 100 premières photos).
+
+Pour 100 photos, le test strict est faux. La branche `sinon` donne bien $17 + 0 \times 0{,}13 = 17$ euros. Le seuil **101** convient aussi à la ligne 3, car 100 photos coûtent également 17 € avec le premier tarif.
 
 > [!METHODE]
 > Pour compléter un programme, suivre le trajet des variables : ici `Nb photos` vient de la réponse, `Nb photos supplémentaires` vaut `Nb photos − 100`, et `Prix` est calculé dans l'une ou l'autre branche du `si … sinon`.
 
-### Q19
+### Q19 — Exercice 4, question 3 a
 > [!INDICATION]
-> Vérifier d'abord que la commande dépasse 20 € (la réduction ne s'applique qu'à cette condition), puis appliquer la réduction de 30 % au prix de la question 2.b.
+> Vérifier d'abord que la commande dépasse 20 € (la réduction ne s'applique qu'à cette condition), puis appliquer la réduction de 30 % au prix calculé pour 150 photos à la question 1 b de l'exercice 4 (Q16).
 
 #### Solution
 
@@ -332,7 +340,7 @@ $$23{,}50 \times 0{,}70 = 16{,}45$$
 
 Le prix à payer en période de soldes est **16,45 €**.
 
-### Q20
+### Q20 — Exercice 4, question 3 b
 > [!INDICATION]
 > Le bloc inséré teste si le prix dépasse 20 €, puis remplace le prix par une expression. Chercher, parmi les propositions, celle qui traduit une baisse de 30 % (et non un calcul de 30 % du prix).
 
@@ -350,9 +358,9 @@ La proposition qui convient est la **proposition 4** : `prix × 0,7`. La proposi
 
 **Rappel de cours.** Sur un planisphère, la latitude se lit sur les parallèles (0° à l'équateur, positive vers le nord, négative vers le sud) et la longitude sur les méridiens (0° au méridien de Greenwich, est ou ouest). Le périmètre d'un cercle de rayon $R$ vaut $P = 2\pi R$. La vitesse moyenne est $v = \frac{d}{t}$, donc $t = \frac{d}{v}$ ; pour convertir une durée décimale, on sépare la partie entière (heures) et multiplie la partie décimale par 60 (minutes).
 
-### Q21
+### Q21 — Exercice 5, question 1
 > [!INDICATION]
-> Pour chaque ville, lire la position entre deux parallèles (axe vertical) et entre deux méridiens (axe horizontal). Préciser l'hémisphère : nord ou sud pour la latitude, est ou ouest pour la longitude.
+> Pour chaque ville, suivre les parallèles jusqu'aux graduations à gauche du planisphère et les méridiens jusqu'à l'équateur. Préciser l'hémisphère pour chaque coordonnée, nord ou sud pour la latitude, est ou ouest pour la longitude.
 
 #### Solution
 
@@ -364,7 +372,7 @@ Avec la précision permise par le graphique (parallèles et méridiens tous les 
 > [!METHODE]
 > Donner les coordonnées dans l'ordre (latitude, longitude), chacune avec son hémisphère. La précision du graphique (grille de 10°) autorise une tolérance de quelques degrés.
 
-### Q22
+### Q22 — Exercice 5, question 2
 > [!INDICATION]
 > L'orbite est un cercle centré sur la Terre : son rayon est la distance du centre de la Terre à l'ISS, donc rayon terrestre + altitude. Calculer ensuite le périmètre de ce cercle.
 
@@ -383,7 +391,7 @@ L'ISS parcourt donc environ **42 400 km** pour un tour complet de la Terre.
 > [!PIEGE]
 > Utiliser le rayon de la Terre seul (6 371 km) au lieu du rayon de l'orbite (6 751 km) donne environ 40 000 km : c'est l'erreur attendue. L'ISS est à 380 km d'altitude, il faut l'ajouter.
 
-### Q23
+### Q23 — Exercice 5, question 3 a
 > [!INDICATION]
 > Utiliser la relation $t = \frac{d}{v}$ avec la distance d'un tour trouvée à la question précédente et la vitesse moyenne donnée. Convertir ensuite la durée en heures et minutes.
 
@@ -391,7 +399,7 @@ L'ISS parcourt donc environ **42 400 km** pour un tour complet de la Terre.
 
 À la vitesse moyenne de 27 600 km/h, la durée d'un tour est :
 
-$$\begin{aligned} t &= \frac{42\,400}{27\,600} \\ &\approx 1{,}536\ \text{h} \end{aligned}$$
+$$\begin{aligned} t &\approx \frac{42\,400}{27\,600} \\ &\approx 1{,}536\ \text{h} \end{aligned}$$
 
 Or $0{,}536\ \text{h} \approx 32$ min, donc :
 
@@ -400,7 +408,7 @@ $$t \approx 1\ \text{h}\ 32\ \text{min}$$
 > [!METHODE]
 > Conversion d'une durée décimale : $1{,}536$ h $= 1$ h $+ 0{,}536 \times 60$ min $\approx 1$ h $32$ min. Vérifier la cohérence : $1{,}536 \times 27\,600 \approx 42\,400$ km.
 
-### Q24
+### Q24 — Exercice 5, question 3 b
 > [!INDICATION]
 > Calculer la durée totale de la sortie en heures et minutes, la convertir en heures décimales, puis diviser par la durée d'un tour. La question porte sur les tours **complets** : distinguer le nombre de tours entamés du nombre de tours achevés.
 
@@ -414,7 +422,7 @@ Le nombre de tours effectués est le quotient de cette durée par la durée d'un
 
 $$\frac{7{,}25}{1{,}536} \approx 4{,}7$$
 
-Thomas Pesquet a donc effectué environ 4,7 tours de la Terre, c'est-à-dire **4 tours complets** (et un peu moins d'un tour entamé).
+Thomas Pesquet a donc effectué environ 4,7 tours de la Terre, c'est-à-dire **4 tours complets** et une partie du cinquième.
 
 > [!PIEGE]
 > Répondre « 4,7 fois » sans préciser la distinction, ou arrondir à 5 : la question demande le nombre de tours **complets**, donc la réponse est 4 (le cinquième tour n'est pas terminé).
@@ -424,9 +432,9 @@ Thomas Pesquet a donc effectué environ 4,7 tours de la Terre, c'est-à-dire **4
 **Méthodes à retenir.**
 
 - **Calcul littéral** : traduire un programme de calcul en expression en respectant les parenthèses et l'ordre des opérations ; tester une expression avec une valeur numérique pour la contrôler (Q1–Q2).
-- **Fonctions linéaires** : $f(x) = ax$, droite passant par l'origine, $a = \frac{y_A}{x_A}$ ; image lue sur le graphique ou calculée (Q3–Q4).
+- **Fonctions linéaires** : $f(x) = ax$, droite passant par l'origine, $a = \frac{y_A}{x_A}$ si $x_A \neq 0$ ; image lue sur le graphique ou calculée (Q3–Q4).
 - **Géométrie** : Thalès pour calculer une longueur dans une configuration de droites parallèles ; réciproque de Pythagore pour prouver un angle droit ; homothétie (centre, rapport, signe) et effet sur les aires (facteur $k^2$) (Q6–Q9).
-- **Statistiques et tableur** : lecture de cellules, différence pour retrouver une donnée manquante, `=SOMME(C2:E2)` avec références relatives ; pourcentage d'une partie ; médiane = valeur de rang $\frac{n+1}{2}$ après tri (Q10–Q14).
+- **Statistiques et tableur** : lecture de cellules, différence pour retrouver une donnée manquante, `=SOMME(C2:E2)` avec références relatives ; pourcentage d'une partie ; médiane = valeur de rang $\frac{n+1}{2}$ après tri si $n$ est impair (Q10–Q14).
 - **Tarifs et proportionnalité** : identification de la tranche, forfait + prix unitaire, coefficient multiplicateur d'une réduction, arrondi à l'entier inférieur sous contrainte de budget (Q15–Q20).
 - **Grandeurs et mesures** : conversion cm³ → L, périmètre $2\pi R$, relation $v = d/t$, conversion heures décimales → heures et minutes (Q5, Q22–Q24).
 
