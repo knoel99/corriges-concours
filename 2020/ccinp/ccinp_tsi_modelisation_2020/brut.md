@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de modélisation de la filière TSI (TSI3MO), session 2020, durée 3 heures, calculatrice interdite. Le sujet, inspiré d'une thèse sur la récupération d'énergie mécanique pour vêtements autonomes connectés, porte sur un **générateur inertiel toroïdal** : une bille magnétique qui roule dans un tore et alimente des bobines par induction. **Trois parties indépendantes**, **47 questions** au total.
@@ -26,7 +28,7 @@ Sur le spectre FFT de chaque membre (bras, poitrine, hanche) de la figure 4, l'a
 
 D'après l'énoncé, les pics d'accélération temporels correspondent aux impacts des pas (1 g = 9,81 m·s⁻²) : la raie dominante de chaque spectre est donc à la fréquence des impacts de pas, soit $f_{pas} \approx 2{,}5$ Hz (valeur cohérente avec la fréquence d'excitation $f = 2{,}5$ Hz retenue en Q19). L'amplitude maximale des raies est de l'ordre de quelques g (impacts au sol, échelle 1 g = 9,81 m·s⁻²).
 
-Les valeurs chiffrées exactes membre par membre se lisent directement sur la figure 4 du sujet.
+Lecture de la figure 4 (valeurs approchées, à la précision du tracé) : raie la plus haute d'environ **7,5 g** pour le bras, **5 g** pour la poitrine et **6,5 à 7 g** pour la hanche, dans les trois cas à la même fréquence, comprise entre 2,5 et 3 Hz.
 
 ### Q2
 
@@ -89,7 +91,7 @@ $$\boxed{e_{ind}(z) = -\frac{3N\mu_0 m R_b^2 v\,z}{2(z^2+R_b^2)^{5/2}}}$$
 
 Par la loi d'Ohm, le courant induit dans le circuit fermé est
 
-$$I = \frac{e_{ind}}{R_c},$$
+$$I = \frac{e_{ind}}{R_c} = -\frac{3N\mu_0 m R_b^2 v\,z}{2R_c(z^2+R_b^2)^{5/2}},$$
 
 et la **puissance électrique extraite** (dissipée par effet Joule dans $R_c$) est
 
@@ -109,9 +111,11 @@ $$c_e = \frac{P_e}{v^2} = \frac{N^2}{R_c}\,\Phi'(z)^2 = \frac{9N^2\mu_0^2 m^2 R_
 
 $$\boxed{c_e(z) = \frac{N^2}{R_c}\left(\frac{d\Phi}{dz}\right)^{2} = \frac{9N^2\mu_0^2 m^2 R_b^4 z^2}{4R_c(z^2+R_b^2)^5}}$$
 
-**Pourquoi et comment maximiser $c_e$** : le freinage de la bille provient de la force de Laplace due au champ créé par le courant induit ; ce courant est d'autant plus intense que la variation de flux $d\Phi/dt$ est grande et que la résistance $R_c$ est faible. On maximise donc $c_e$ en prenant un moment magnétique $m$ grand, un nombre de spires N grand, une résistance $R_c$ faible, et en plaçant la bobine là où $|d\Phi/dz|$ est maximal, c'est-à-dire en $z = \pm R_b/2$ (même maximisation qu'en Q8) :
+**Pourquoi et comment maximiser $c_e$** : le freinage de la bille provient de la force de Laplace due au champ créé par le courant induit ; ce courant est d'autant plus intense que la variation de flux $d\Phi/dt$ est grande et que la résistance $R_c$ est faible. On maximise donc $c_e$ en prenant un moment magnétique $m$ grand, un nombre de spires N grand, une résistance $R_c$ faible, et un rayon de bobine $R_b$ petit ; à vitesse donnée, la puissance récupérée $P_e = c_ev^2$ est alors plus grande. À paramètres fixés, $c_e$ est maximal quand la bille est à la distance $R_b/2$ du plan de la bobine (même maximisation qu'en Q8) :
 
 $$c_{e,\max} = \frac{576}{3125}\,\frac{N^2\mu_0^2 m^2}{R_c R_b^4}\quad\text{atteint en}\quad z = \pm\frac{R_b}{2}.$$
+
+**II.3 — Étude de l'énergie électrique produite.** Pour une bille à vitesse constante $v > 0$, la puissance électrique produite est $P_e(z) = A\frac{z^2}{(z^2+R_b^2)^5}$, avec $A = 6{,}52\times10^{-14}\ \mathrm{N\cdot m^9\cdot s^{-1}}$.
 
 ### Q7
 
@@ -192,11 +196,11 @@ $P_e$ est continue sur $\mathbb{R}$ (son dénominateur ne s'annule jamais). D'ap
 
 $$P_e(z) \sim \frac{A}{z^8},$$
 
-et l'intégrale de Riemann $\int^{\phantom{0}}_{\pm\infty}\frac{dz}{|z|^8}$ converge (exposant $8 > 1$). Par comparaison (intégrande positif), l'intégrale impropre définissant $E_e^T$ converge :
+et les intégrales de Riemann $\int_1^{+\infty}\frac{dz}{z^8}$ et $\int_{-\infty}^{-1}\frac{dz}{z^8}$ convergent (exposant $8 > 1$). Par comparaison (intégrande positif), l'intégrale impropre définissant $E_e^T$ converge :
 
 $$\boxed{\int_{-\infty}^{+\infty}P_e(z)\,dz\ \text{est convergente}}$$
 
-**II.3 — Étude de l'énergie électrique produite.** On rappelle $P_e(z) = A\frac{z^2}{(z^2+R_b^2)^5}$ et on pose $I_n = \int_0^{+\infty}\frac{dz}{(z^2+R_b^2)^n}$ pour $n\in\mathbb{N}^*$.
+On rappelle $P_e(z) = A\frac{z^2}{(z^2+R_b^2)^5}$ et on pose $I_n = \int_0^{+\infty}\frac{dz}{(z^2+R_b^2)^n}$ pour $n\in\mathbb{N}^*$.
 
 ### Q12
 
@@ -216,7 +220,7 @@ $$\boxed{I_n = \frac{1}{R_b^{2n-1}}\int_0^{\pi/2}(\cos u)^{2(n-1)}\,du}$$
 
 #### Solution
 
-On écrit $W_{n+1} = \int_0^{\pi/2}\cos^{2n+1}u\cdot\cos u\,du$ et on intègre par parties avec $v' = \cos u$, $v = \sin u$, $w = \cos^{2n+1}u$, $w' = -(2n+1)\cos^{2n}u\sin u$ :
+On écrit $W_{n+1} = \int_0^{\pi/2}\cos^{2n+1}u\cdot\cos u\,du$ et on intègre par parties sur le segment $[0,\pi/2]$, où les deux fonctions utilisées sont de classe $C^1$, avec $v' = \cos u$, $v = \sin u$, $w = \cos^{2n+1}u$, $w' = -(2n+1)\cos^{2n}u\sin u$ :
 
 $$W_{n+1} = \Big[\cos^{2n+1}u\sin u\Big]_0^{\pi/2} + (2n+1)\int_0^{\pi/2}\cos^{2n}u\sin^2u\,du.$$
 
@@ -234,11 +238,11 @@ $$\boxed{W_{n+1} = \frac{2n+1}{2n+2}\,W_n}$$
 
 $W_0 = \int_0^{\pi/2}du = \frac{\pi}{2}$. Par récurrence avec Q13 :
 
-$$W_n = \frac{2n-1}{2n}\cdot\frac{2n-3}{2n-2}\cdots\frac{1}{2}\,W_0 = \frac{(2n-1)!!}{(2n)!!}\cdot\frac{\pi}{2}.$$
+$$W_n = \frac{2n-1}{2n}\cdot\frac{2n-3}{2n-2}\cdots\frac{1}{2}\,W_0 = \frac{(2n-1)(2n-3)\cdots1}{(2n)(2n-2)\cdots2}\cdot\frac{\pi}{2}.$$
 
-Or $(2n)!! = 2^n n!$ et $(2n-1)!! = \frac{(2n)!}{(2n)!!} = \frac{(2n)!}{2^n n!}$, donc
+Le dénominateur, produit des $n$ premiers entiers pairs, vaut $2^n n!$ ; en multipliant numérateur et dénominateur par ce même produit, le numérateur devient $(2n)!$, donc
 
-$$\frac{(2n-1)!!}{(2n)!!} = \frac{(2n)!}{2^{2n}(n!)^2},$$
+$$\frac{(2n-1)(2n-3)\cdots1}{(2n)(2n-2)\cdots2} = \frac{(2n)!}{(2^n n!)^2} = \frac{(2n)!}{2^{2n}(n!)^2},$$
 
 et finalement
 
@@ -321,13 +325,15 @@ $$\|\vec C_{ind}\| = mB_{ind}|\sin\beta| = \frac{\mu_0 I m R_b^2}{2(R_b^2+z^2)^{
 
 dirigé perpendiculairement au plan $(\vec e_z,\vec m)$, dans le sens qui ramène $\vec m$ vers $\vec B_{ind}$ (couple de rappel vers l'alignement) :
 
-$$\boxed{C_{ind} = \frac{\mu_0 I m R_b^2}{2(R_b^2+z^2)^{3/2}}\,\sin\beta}\quad(\text{en norme et signe})$$
+$$\boxed{\vec C_{ind}(G) = -mB_{ind}\sin\beta\,\vec e_y = -\frac{\mu_0 I m R_b^2}{2(R_b^2+z^2)^{3/2}}\,\sin\beta\,\vec e_y}$$
 
-Dans la position d'équilibre stable ($\sin\beta = 0$), le couple d'induction est **nul** : rien ne s'oppose alors à ce que la bille roule à vitesse constante sur l'induit. **Oui**, la bille peut rester dans sa position d'équilibre stable et rouler à vitesse constante ; dans cette configuration, le prélèvement d'énergie s'effectue par la force de Laplace sur la translation (freinage), le couple résistant étant nul.
+(axes de la figure 6 : $\vec m = m(\cos\beta\,\vec e_z+\sin\beta\,\vec e_x)$ et $\vec e_x\wedge\vec e_z = -\vec e_y$ ; $\beta$ étant compté positivement autour de $\vec e_y$, on retrouve le couple de rappel $-\frac{dE_p}{d\beta}$ ; dans la norme ci-dessus, $I$ est à prendre en valeur absolue).
+
+Dans une position d'équilibre ($\sin\beta = 0$), le couple d'induction est nul. Mais la bille ne peut **pas** à la fois y rester et rouler : rester à l'équilibre impose $\beta$ constant, alors que rouler sur l'induit fait tourner la bille sur elle-même, donc son axe polaire ($\beta$ varie sans cesse). Dès que $\beta$ quitte $0$ ou $\pi$, le couple $-mB_{ind}\sin\beta$ réapparaît et, selon le signe de $\sin\beta$, freine ou accélère la rotation ; de plus, la position stable bascule de $\pi$ à $0$ quand $I$ change de signe au passage de la bobine (Q4). **Non** : la vitesse de roulement ne peut pas rester constante, le couple d'induction perturbe le roulement (jusqu'au glissement, cf. III.5).
 
 ## Partie III — Comportement mécanique du générateur
 
-**III.1 — Mouvement d'excitation.** Le bâti $S_1$ est en liaison pivot d'axe $(O_0,\vec z_1)$ par rapport au référentiel galiléen $\mathcal R_0 = (O_0,\vec x_0,\vec y_0,\vec z_0)$ du coureur (translation rectiligne à vitesse constante selon $\vec x_0$) ; $\vec{O_0O} = -d\,\vec y_1$ avec $d > 0$ ; $\phi = (\vec x_0,\vec x_1) = (\vec y_0,\vec y_1)$ ; $\vec g = -g\vec y_0$.
+**III.1 — Mouvement d'excitation.** Le bâti $S_1$ est en liaison pivot d'axe $(O_0,\vec z_1)$ par rapport au référentiel galiléen $\mathcal R_0 = (O_0,\vec x_0,\vec y_0,\vec z_0)$ du coureur (translation rectiligne à vitesse constante selon $\vec x_0$) ; $\vec{O_0O} = -\ell\,\vec y_1$ avec $\ell > 0$ ; $\phi = (\vec x_0,\vec x_1) = (\vec y_0,\vec y_1)$ ; $\vec g = -g\vec y_0$.
 
 ### Q19
 
@@ -349,13 +355,13 @@ $S_1$ étant en liaison pivot d'axe $(O_0,\vec z_1)$ avec $\mathcal R_0$ :
 
 $$\vec\Omega(1/0) = \dot\phi\,\vec z_1.$$
 
-La vitesse du point O (point de $S_1$) s'obtient en dérivant $\vec{O_0O} = -d\vec y_1$ dans $\mathcal R_0$ (formule de dérivation d'un vecteur tournant) :
+La vitesse du point O (point de $S_1$) s'obtient en dérivant $\vec{O_0O} = -\ell\vec y_1$ dans $\mathcal R_0$ (formule de dérivation d'un vecteur tournant) :
 
-$$\vec V(O\in 1/0) = -d\,\vec\Omega(1/0)\wedge\vec y_1 = -d\dot\phi\,\vec z_1\wedge\vec y_1 = d\dot\phi\,\vec x_1.$$
+$$\vec V(O\in 1/0) = -\ell\,\vec\Omega(1/0)\wedge\vec y_1 = -\ell\dot\phi\,\vec z_1\wedge\vec y_1 = \ell\dot\phi\,\vec x_1.$$
 
 Les éléments de réduction au point O du torseur cinématique sont donc
 
-$$\boxed{\{V_{1/0}\}_{O} = \begin{pmatrix}\dot\phi\,\vec z_1\\ d\dot\phi\,\vec x_1\end{pmatrix}}$$
+$$\boxed{\{V_{1/0}\}_{O} = \begin{pmatrix}\dot\phi\,\vec z_1\\ \ell\dot\phi\,\vec x_1\end{pmatrix}}$$
 
 **III.2 — Comportement cinématique de la bille dans le tore.** La bille $S_2$ (centre G, rayon $R_b$, masse $m_b$) roule sans glisser dans le tore de centre O engendré par un cercle de rayon $R_b$ tournant autour de l'axe $(O,\vec z_1)$ à la distance $R > R_b$. Position : $\theta = (\vec x_1,\vec x_b)$, $\vec{OG} = R\vec x_b$, $\vec{GI} = R_b\vec x_b$ au contact.
 
@@ -391,7 +397,7 @@ La conversion est maximale si l'axe polaire $\vec m$ de la bille est aligné ave
 
 #### Solution
 
-P est le projeté orthogonal de M sur le plan $(G,\vec x_1,\vec y_1)$. Dans le triangle rectangle en P, l'angle en G entre $\vec{GM}$ et sa projection... le complément de $\beta$ : on a $GP = \rho\sin\beta$ et $z = \rho\cos\beta$. Puis, dans le plan, $\alpha = (\vec x_1,\vec{GP})$ donne $x = GP\cos\alpha$ et $y = GP\sin\alpha$. Finalement :
+P est le projeté orthogonal de M sur le plan $(G,\vec x_1,\vec y_1)$. Par définition de $\beta = (\vec z_1,\vec{GM})\in[0,\pi]$ : $z = \vec{GM}\cdot\vec z_1 = \rho\cos\beta$ et, dans le triangle GPM rectangle en P, $GP = \rho\sin\beta \geqslant 0$. Puis, dans le plan, $\alpha = (\vec x_1,\vec{GP})$ donne $x = GP\cos\alpha$ et $y = GP\sin\alpha$. Finalement :
 
 $$\boxed{x = \rho\cos\alpha\sin\beta,\quad y = \rho\sin\alpha\sin\beta,\quad z = \rho\cos\beta}$$
 
@@ -475,11 +481,11 @@ Par composition des mouvements :
 
 $$\vec\Omega(2/0) = \vec\Omega(2/1)+\vec\Omega(1/0) = \left(\dot\phi-\frac{R}{R_b}\dot\theta\right)\vec z_1,$$
 
-et, avec $\vec V(G\in 1/0) = \vec V(O\in 1/0) + \vec\Omega(1/0)\wedge\vec{OG} = d\dot\phi\,\vec x_1 + R\dot\phi\,\vec y_b$ (Q20) :
+et, avec $\vec V(G\in 1/0) = \vec V(O\in 1/0) + \vec\Omega(1/0)\wedge\vec{OG} = \ell\dot\phi\,\vec x_1 + R\dot\phi\,\vec y_b$ (Q20) :
 
-$$\vec V(G\in 2/0) = \vec V(G\in 2/1)+\vec V(G\in 1/0) = d\dot\phi\,\vec x_1 + R(\dot\theta+\dot\phi)\vec y_b.$$
+$$\vec V(G\in 2/0) = \vec V(G\in 2/1)+\vec V(G\in 1/0) = \ell\dot\phi\,\vec x_1 + R(\dot\theta+\dot\phi)\vec y_b.$$
 
-$$\boxed{\{V_{2/0}\}_{G} = \begin{pmatrix}\left(\dot\phi-\frac{R}{R_b}\dot\theta\right)\vec z_1\\ d\dot\phi\,\vec x_1+R(\dot\theta+\dot\phi)\vec y_b\end{pmatrix}}$$
+$$\boxed{\{V_{2/0}\}_{G} = \begin{pmatrix}\left(\dot\phi-\frac{R}{R_b}\dot\theta\right)\vec z_1\\ \ell\dot\phi\,\vec x_1+R(\dot\theta+\dot\phi)\vec y_b\end{pmatrix}}$$
 
 ### Q29
 
@@ -491,7 +497,7 @@ $$\vec\sigma(G,2/0) = \mathcal I_2(G)\cdot\vec\Omega(2/0) = \frac{2}{5}m_bR_b^2\
 
 Le torseur cinétique au point G a pour éléments la quantité de mouvement $\vec p = m_b\vec V(G,2/0)$ et le moment cinétique :
 
-$$\boxed{\{\mathcal C_{2/0}\}_{G} = \begin{pmatrix}\frac{2}{5}m_bR_b^2\left(\dot\phi-\frac{R}{R_b}\dot\theta\right)\vec z_1\\ m_b\left(d\dot\phi\,\vec x_1+R(\dot\theta+\dot\phi)\vec y_b\right)\end{pmatrix}}$$
+$$\boxed{\{\mathcal C_{2/0}\}_{G} = \begin{pmatrix}m_b\left(\ell\dot\phi\,\vec x_1+R(\dot\theta+\dot\phi)\vec y_b\right)\\ \frac{2}{5}m_bR_b^2\left(\dot\phi-\frac{R}{R_b}\dot\theta\right)\vec z_1\end{pmatrix}}$$
 
 ### Q30
 
@@ -582,7 +588,7 @@ On en déduit $\det H = 4n^2(m_x-\bar x^2) > 0$.
 
 D'après Q33, $\lambda\mu = \det H > 0$ (Q35) et $\lambda+\mu = \mathrm{tr}\,H = 2n(m_x+1) > 0$. Les deux valeurs propres sont donc de même signe (produit positif) et leur somme est positive : $\lambda > 0$ et $\mu > 0$.
 
-La hessienne de $D$ est constante et définie positive : $D$ est une fonction quadratique **strictement convexe**, et $D(a,b)\to+\infty$ quand $\|(a,b)\|\to+\infty$. Son unique point critique $(\hat a,\hat b)$ est donc l'unique **minimum global** de $D$ :
+D'après le résultat admis par l'énoncé (deux valeurs propres strictement positives), le point critique $(\hat a,\hat b)$ correspond à un **minimum** de $D$. Vérification directe : en notant $r_i = y_i-\hat ax_i-\hat b$, les équations du point critique s'écrivent $\sum r_ix_i = 0$ et $\sum r_i = 0$, d'où, pour tous réels $h$ et $k$, $D(\hat a+h,\hat b+k) = D(\hat a,\hat b)+\sum_{i=1}^n(hx_i+k)^2 \geqslant D(\hat a,\hat b)$ ; le minimum est global :
 
 $$\boxed{D\ \text{atteint son minimum en }(\hat a,\hat b)}$$
 
@@ -628,11 +634,11 @@ $$r = \frac{\mathrm{cov}(X,Y)}{\sqrt{V(X)\,V(Y)}} = \frac{c}{\sqrt{v_x v_y}}.$$
 
 Application numérique : $v_x = m_x-\bar x^2 = 0{,}37-0{,}36 = 0{,}010$ ; $c = e-\bar x\bar y = 0{,}0021$ ; $v_y = 4{,}9\times10^{-4}$. Donc
 
-$$r = \frac{0{,}0021}{\sqrt{0{,}010\times4{,}9\times10^{-4}}} = \frac{0{,}0021}{\sqrt{4{,}9\times10^{-6}}} \approx \frac{0{,}0021}{2{,}21\times10^{-3}} \approx 0{,}95.$$
+$$r = \frac{0{,}0021}{\sqrt{0{,}010\times4{,}9\times10^{-4}}} = \frac{21\times10^{-4}}{\sqrt{49\times10^{-7}}} = \frac{21\times10^{-4}}{7\sqrt{10}\times10^{-4}} = \frac{3}{\sqrt{10}} \approx 0{,}95\quad(\text{valeur donnée par l'énoncé}).$$
 
 $$\boxed{r \approx 0{,}95}$$
 
-$|r|$ est très proche de 1 : la dépendance affine entre X et Y est forte. (On peut compléter par un test de significativité : comparer $|r|$ à la valeur critique de la table du coefficient de corrélation de Student à $n-2$ degrés de liberté ; pour un grand nombre d'essais, le seuil est faible et $r\approx0{,}95$ est hautement significatif.) **L'hypothèse d'une relation de dépendance affine est donc raisonnable**, d'autant qu'elle est cohérente avec le modèle de Coulomb (effort tangentiel proportionnel à l'effort normal, pente $\approx f \approx 0{,}2$).
+$|r|$ est très proche de 1 : la dépendance affine entre X et Y est forte. (On a toujours $|r| \leqslant 1$, avec égalité si et seulement si $Y$ est presque sûrement une fonction affine de $X$.) **L'hypothèse d'une relation de dépendance affine est donc raisonnable**, d'autant qu'elle est cohérente avec le modèle de Coulomb (effort tangentiel proportionnel à l'effort normal, pente $\approx f \approx 0{,}2$).
 
 **III.5.2 — Conditions de roulement sans glissement.** On note N et T les efforts de contact normal et tangentiel exercés par le bâti $S_1$ sur la bille $S_2$ au point de contact I ; $\vec F_{fer}$ l'effort d'attraction du rail ferromagnétique ; $f = 0{,}2$ le coefficient de frottement de glissement.
 
@@ -669,7 +675,7 @@ $$fN \geqslant |T| = \frac{1}{R_b}\left|C_{ind} + \frac{2}{5}m_bR_b^2\left(\ddot
 
 3. L'effort normal minimal est atteint à la limite du glissement ; dans le cas dimensionnant (quasi-statique, terme d'inertie négligeable devant le couple induit) :
 
-$$\boxed{N_{\min} = \frac{C_{ind}}{fR_b}}$$
+$$\boxed{N_{\min} = \frac{1}{fR_b}\left|C_{ind} + \frac{2}{5}m_bR_b^2\left(\ddot\phi-\frac{R}{R_b}\ddot\theta\right)\right| \approx \frac{|C_{ind}|}{fR_b}}$$
 
 C'est précisément le rôle du rail ferromagnétique que de fournir cet effort normal (à l'équilibre radial, $N \approx F_{fer}$ augmenté des termes d'inertie centrifuge).
 
@@ -681,12 +687,12 @@ La figure 10 donne la valeur simulée de la force attractive $F_{fer}$ en foncti
 
 La force d'attraction exercée par le rail ferromagnétique (matériau doux) sur la bille ne dépend pas du **sens** de $\vec m$ : le rail attire indifféremment les deux pôles de l'aimant.
 
-- Inverser $\vec m$ ($\beta \to -\beta$) ne change pas la force : $g(-\beta) = g(\beta)$, $g$ est **paire**.
-- Tourner la bille d'un demi-tour ($\beta \to \beta+\pi$) revient à inverser $\vec m$ : $g(\beta+\pi) = g(\beta)$, $g$ est **π-périodique**.
+- Tourner la bille d'un demi-tour ($\beta \to \beta+\pi$) revient à inverser $\vec m$ (échange des pôles), ce qui ne change pas la force : $g(\beta+\pi) = g(\beta)$, $g$ est **π-périodique**.
+- Le plan passant par G et perpendiculaire au rail est un plan de symétrie du rail (figure 6). La symétrie par rapport à ce plan transforme l'axe polaire d'angle $\beta$ en celui d'angle $-\beta$ (à l'échange des pôles près, sans effet) et conserve la force d'attraction : $g(-\beta) = g(\beta)$, $g$ est **paire**.
 
 $$\boxed{g\text{ est paire et }\pi\text{-périodique}}$$
 
-(Cohérent avec la figure 10 : période π et symétrie par rapport à $\pi/2$.)
+(Cohérent avec la figure 10, tracée sur $[0,\pi/2]$ : tangentes horizontales en $0$ et en $\pi/2$.)
 
 ### Q43
 
@@ -696,11 +702,11 @@ Périodicité π et forme $a+b\cos(c\beta)$ : la période de $\beta\mapsto\cos(c
 
 $$\boxed{c = 2}$$
 
-Lecture sur la figure 10 : $g(0) = 0$ et le maximum $g(\pi/2) \approx 0{,}4$ N. Les deux équations $a+b = 0$ et $a-b \approx 0{,}4$ donnent
+Lecture sur la figure 10 : minimum $g(0) \approx 0{,}16$ N et maximum $g(\pi/2) \approx 0{,}36$ N. Les deux équations $a+b \approx 0{,}16$ et $a-b \approx 0{,}36$ donnent
 
-$$\boxed{a \approx 0{,}2\ \mathrm{N},\qquad b \approx -0{,}2\ \mathrm{N}}$$
+$$\boxed{a \approx 0{,}26\ \mathrm{N},\qquad b \approx -0{,}10\ \mathrm{N}}$$
 
-$$\boxed{g(\beta) \approx 0{,}2-0{,}2\cos(2\beta) = 0{,}4\sin^2\beta\ \mathrm{(N)}}$$
+$$\boxed{g(\beta) \approx 0{,}26-0{,}10\cos(2\beta)\ \mathrm{(N)}}$$
 
 **III.6 — Puissance mécanique extraite.** La puissance dissipée (prélèvement d'énergie) est modélisée par un frottement visqueux : $P_e = -c_e\|\vec V(G,2/1)\|^2$.
 
@@ -714,11 +720,11 @@ $$E_c = \frac12 m_b\|\vec V(G,2/0)\|^2 + \frac12\vec\Omega(2/0)\cdot\mathcal I_2
 
 D'après Q28, avec $\vec x_1\cdot\vec y_b = -\sin\theta$ :
 
-$$\|\vec V(G,2/0)\|^2 = d^2\dot\phi^2 + R^2(\dot\theta+\dot\phi)^2 - 2dR\dot\phi(\dot\theta+\dot\phi)\sin\theta,$$
+$$\|\vec V(G,2/0)\|^2 = \ell^2\dot\phi^2 + R^2(\dot\theta+\dot\phi)^2 - 2\ell R\dot\phi(\dot\theta+\dot\phi)\sin\theta,$$
 
 et $\vec\Omega(2/0)\cdot\mathcal I_2(G)\cdot\vec\Omega(2/0) = \frac25 m_bR_b^2\left(\dot\phi-\frac{R}{R_b}\dot\theta\right)^2$. Finalement :
 
-$$\boxed{E_c = \frac12 m_b\Big[d^2\dot\phi^2+R^2(\dot\theta+\dot\phi)^2-2dR\dot\phi(\dot\theta+\dot\phi)\sin\theta\Big]+\frac15 m_bR_b^2\left(\dot\phi-\frac{R}{R_b}\dot\theta\right)^2}$$
+$$\boxed{E_c = \frac12 m_b\Big[\ell^2\dot\phi^2+R^2(\dot\theta+\dot\phi)^2-2\ell R\dot\phi(\dot\theta+\dot\phi)\sin\theta\Big]+\frac15 m_bR_b^2\left(\dot\phi-\frac{R}{R_b}\dot\theta\right)^2}$$
 
 ### Q45
 
@@ -726,25 +732,29 @@ $$\boxed{E_c = \frac12 m_b\Big[d^2\dot\phi^2+R^2(\dot\theta+\dot\phi)^2-2dR\dot\
 
 Exprimons la position de G dans $\mathcal R_0$ : $\vec y_1 = -\sin\phi\,\vec x_0+\cos\phi\,\vec y_0$ et $\vec x_b = \cos(\theta+\phi)\vec x_0+\sin(\theta+\phi)\vec y_0$, donc
 
-$$\vec{O_0G} = -d\vec y_1+R\vec x_b = (d\sin\phi+R\cos(\theta+\phi))\vec x_0 + (-d\cos\phi+R\sin(\theta+\phi))\vec y_0.$$
+$$\vec{O_0G} = -\ell\vec y_1+R\vec x_b = (\ell\sin\phi+R\cos(\theta+\phi))\vec x_0 + (-\ell\cos\phi+R\sin(\theta+\phi))\vec y_0.$$
 
-L'altitude (composante selon $\vec y_0$, verticale ascendante, $\vec g = -g\vec y_0$) de G est $h_G = -d\cos\phi+R\sin(\theta+\phi)$. Le point B est défini par $\vec{O_0B} = -(R+d)\vec y_0$, donc $h_B = -(R+d)$. L'énergie potentielle de pesanteur, nulle pour $G=B$, est
+L'altitude (composante selon $\vec y_0$, verticale ascendante, $\vec g = -g\vec y_0$) de G est $h_G = -\ell\cos\phi+R\sin(\theta+\phi)$. Le point B est défini par $\vec{O_0B} = -(R+\ell)\vec y_0$, donc $h_B = -(R+\ell)$. L'énergie potentielle de pesanteur, nulle pour $G=B$, est
 
-$$E_p = m_bg(h_G-h_B) = m_bg\big[R(1+\sin(\theta+\phi))+d(1-\cos\phi)\big].$$
+$$E_p = m_bg(h_G-h_B) = m_bg\big[R(1+\sin(\theta+\phi))+\ell(1-\cos\phi)\big].$$
 
-$$\boxed{E_p = m_bg\Big[R\big(1+\sin(\theta+\phi)\big)+d(1-\cos\phi)\Big]}$$
+$$\boxed{E_p = m_bg\Big[R\big(1+\sin(\theta+\phi)\big)+\ell(1-\cos\phi)\Big]}$$
 
 ### Q46
 
 #### Solution
 
-D'après le modèle de III.6, la puissance dissipée au niveau du contact (frottement visqueux $c_e$) est
+La puissance dissipée au contact ponctuel est la puissance des inter-efforts entre $S_1$ et $S_2$ : comoment du torseur de l'action de contact (Q40, composante tangentielle $T$) et du torseur cinématique $\{V_{2/1}\}$. Le moment de l'action de contact étant nul en I :
 
-$$P_d = -c_e\|\vec V(G,2/1)\|^2.$$
+$$P_{contact} = (-N\vec x_b+T\vec y_b)\cdot\vec V(I\in 2/1) = T\,(R\dot\theta+R_b\,\omega_{2/1}).$$
 
-Or d'après Q21, $\|\vec V(G,2/1)\| = R|\dot\theta|$, donc
+Avec le roulement sans glissement (Q21), $\vec V(I\in 2/1) = \vec 0$ :
 
-$$\boxed{P_d = -c_eR^2\dot\theta^2}$$
+$$\boxed{P_{contact} = T\,(R\dot\theta+R_b\,\omega_{2/1}) = 0\quad\text{(roulement sans glissement)}}$$
+
+Le contact ne dissipe donc rien tant que la bille ne glisse pas (en cas de glissement, $P_{contact} = -fN\,|R\dot\theta+R_b\omega_{2/1}| < 0$). La seule puissance prélevée est celle du modèle visqueux de III.6, qui s'écrit avec Q21 :
+
+$$P_e = -c_e\|\vec V(G,2/1)\|^2 = -c_eR^2\dot\theta^2.$$
 
 ### Q47
 
@@ -752,11 +762,13 @@ $$\boxed{P_d = -c_eR^2\dot\theta^2}$$
 
 **Démarche** : appliquer le **théorème de l'énergie cinétique** à $S_2$ dans le référentiel galiléen $\mathcal R_0$ :
 
-$$\frac{dE_c}{dt} = \mathcal P(\text{poids}) + \mathcal P(\vec F_{fer}) + \mathcal P(\text{contact}) + \mathcal P(\text{induction}),$$
+$$\frac{dE_c}{dt} = -\frac{dE_p}{dt} + \mathcal P(S_1\to S_2/\mathcal R_0),$$
 
-avec $E_c$ calculée en Q44, $\mathcal P(\text{poids}) = -\frac{dE_p}{dt}$ ($E_p$ de Q45), $\mathcal P(\text{contact}) = -c_eR^2\dot\theta^2$ (Q46), $\mathcal P(\text{induction}) = -C_{ind}\,\omega_{2/1} = \frac{R}{R_b}C_{ind}\dot\theta$ (couple $-C_{ind}\vec z_1$ et rotation $\omega_{2/1}\vec z_1$), et $\mathcal P(\vec F_{fer}) = \vec F_{fer}\cdot\vec V(G,2/0)$. L'excitation $\phi(t) = \phi_m\sin(\omega t)$ (Q19) étant connue, dériver $E_c$ par rapport au temps fournit une **équation différentielle d'ordre 2 en $\theta$**.
+avec $E_c$ calculée en Q44 et $E_p$ en Q45, l'excitation $\phi(t) = \phi_m\sin(\omega t)$ (Q19) étant connue. Attention au dernier terme : le contact ne dissipe rien et le prélèvement vaut $-c_eR^2\dot\theta^2$ (Q46), mais le bâti est mobile dans $\mathcal R_0$ et ses actions sur la bille y développent en plus une puissance d'entraînement (c'est par elle que le bras fournit de l'énergie à la bille), qui contient les inconnues N et T. On les élimine avec le principe fondamental ; le plus direct est le **théorème du moment dynamique appliqué à $S_2$ au point de contact I**, en projection sur $\vec z_1$, où N, T et $F_{fer}$ ont un moment nul. Dans le modèle de III.6 (roulement sans glissement, prélèvement représenté par la force visqueuse $-c_eR\dot\theta\,\vec y_b$ appliquée en G), on obtient une **équation différentielle d'ordre 2 en $\theta$** :
 
-Cette équation est **non linéaire** : elle comporte des termes en $\sin\theta$, $\sin(\theta+\phi)$, $\dot\theta^2$, et le couple d'induction $C_{ind}$ dépend de $\theta$ (via le flux $\Phi$).
+$$\frac75 m_bR\,\ddot\theta + c_eR\,\dot\theta + m_bg\cos(\theta+\phi) = m_b\left(\frac25R_b - R + \ell\sin\theta\right)\ddot\phi - m_b\ell\,\dot\phi^2\cos\theta.$$
+
+Cette équation est **non linéaire** : $\theta$ y figure dans $\cos(\theta+\phi)$, $\sin\theta$ et $\cos\theta$ (et le couple d'induction, si on l'ajoute, dépend aussi de l'orientation de la bille).
 
 **Solution approchée** : on **linéarise** l'équation au voisinage d'une position d'équilibre (petites oscillations de $\theta$, faible amplitude $\phi_m$) : on obtient une équation différentielle **linéaire du second ordre à coefficients constants**, avec un second membre sinusoïdal de pulsation $\omega = 5\pi$ ; on la résout alors en **régime sinusoïdal forcé** (notation complexe). Pour des amplitudes quelconques, on intègre numériquement l'équation non linéaire complète (schéma d'Euler ou de Runge-Kutta).
 
@@ -764,9 +776,9 @@ Cette équation est **non linéaire** : elle comporte des termes en $\sin\theta$
 
 - **Partie I** : sur un spectre FFT, l'amplitude d'une raie se lit en ordonnée (ici en g) et sa fréquence en abscisse ; les pics d'accélération correspondent aux impacts des pas. La longueur de foulée vaut $L = v/f_{pas} \approx 0{,}71$ m pour $v = 6{,}4$ km·h⁻¹ et $f_{pas} = 2{,}5$ Hz — ordre de grandeur cohérent. Le balancier des bras a une amplitude angulaire d'environ 30° à basse fréquence, bien adaptée à un récupérateur inertiel toroïdal.
 - **Partie II** : le flux du dipôle aligné est $\Phi(z) = \frac{\mu_0mR_b^2}{2(z^2+R_b^2)^{3/2}}$ ; la f.e.m. induite vaut $e = -N\frac{d\Phi}{dt}$ (Faraday) et le courant $I = e/R_c$ s'oppose à la variation de flux (Lenz). La puissance extraite $P_e = A\frac{z^2}{(z^2+R_b^2)^5}$ est paire, maximale en $z = R_b/2$ avec $\max P_e = \frac{256A}{3125R_b^8}$, et tend vers 0 à l'infini (asymptote horizontale) ; l'énergie totale d'un passage vaut $E_e^T = \frac{5A\pi}{128R_b^7}$ (intégrales de Wallis). Le coefficient d'amortissement vaut $c_e = \frac{N^2}{R_c}\left(\frac{d\Phi}{dz}\right)^2$, maximal pour $m$ et N grands, $R_c$ faible et $z = \pm R_b/2$. La bille a deux positions d'équilibre ($\beta = 0$ et $\pi$), dont une stable selon le signe de I ; le couple d'induction y est nul.
-- **Partie III** : roulement sans glisser dans le tore : $\omega_{2/1} = -\frac{R}{R_b}\dot\theta$ et $\vec V(G\in2/1) = R\dot\theta\vec y_b$ ; moment d'inertie de la bille $I = \frac25 m_bR_b^2$ (coordonnées sphériques, $\det J = -\rho^2\sin\beta$) ; torseurs cinématique/cinétique et moment dynamique obtenus par composition des mouvements. Régression linéaire : $\hat a = \frac{e-\bar x\bar y}{m_x-\bar x^2} = 0{,}21$, $\hat b \approx 0$ (proportionnalité), coefficient de corrélation $r = \frac{c}{\sqrt{v_xv_y}} \approx 0{,}95$. Roulement sans glissement (Coulomb) : il faut $N \geqslant N_{min} = \frac{C_{ind}}{fR_b}$, assuré par le rail ferromagnétique, dont la force vaut $g(\beta) \approx 0{,}4\sin^2\beta$ N. Enfin $E_c$ et $E_p$ conduisent, par le théorème de l'énergie cinétique, à une équation différentielle d'ordre 2 non linéaire en $\theta$, linéarisable au voisinage d'un équilibre.
+- **Partie III** : roulement sans glisser dans le tore : $\omega_{2/1} = -\frac{R}{R_b}\dot\theta$ et $\vec V(G\in2/1) = R\dot\theta\vec y_b$ ; moment d'inertie de la bille $I = \frac25 m_bR_b^2$ (coordonnées sphériques, $\det J = -\rho^2\sin\beta$) ; torseurs cinématique/cinétique et moment dynamique obtenus par composition des mouvements. Régression linéaire : $\hat a = \frac{e-\bar x\bar y}{m_x-\bar x^2} = 0{,}21$, $\hat b \approx 0$ (proportionnalité), coefficient de corrélation $r = \frac{c}{\sqrt{v_xv_y}} \approx 0{,}95$. Roulement sans glissement (Coulomb) : il faut $N \geqslant N_{min} = \frac{C_{ind}}{fR_b}$, assuré par le rail ferromagnétique, dont la force vaut $g(\beta) \approx 0{,}26-0{,}10\cos(2\beta)$ N. Enfin $E_c$ et $E_p$ conduisent, par le théorème de l'énergie cinétique, à une équation différentielle d'ordre 2 non linéaire en $\theta$, linéarisable au voisinage d'un équilibre.
 
-**Méthodes à retenir** : loi de Faraday et loi de Lenz (signe du courant induit) ; étude complète d'une fonction (parité, dérivée, équivalent, asymptote, maximum) ; changement de variable $z = R_b\tan u$ et intégrales de Wallis ($W_{n+1} = \frac{2n+1}{2n+2}W_n$, $W_n = \frac{(2n)!}{2^{2n+1}(n!)^2}\pi$) ; calcul d'un moment d'inertie en coordonnées sphériques (jacobien) ; cinématique du roulement sans glisser ($\vec V(I) = \vec 0$) et composition des torseurs ; moindres carrés (point critique, hessienne, convexité via Cauchy-Schwarz) et coefficient de corrélation ; modèle de Coulomb à la limite du glissement ; théorème de l'énergie cinétique et linéarisation d'une équation non linéaire.
+**Méthodes à retenir** : loi de Faraday et loi de Lenz (signe du courant induit) ; étude complète d'une fonction (parité, dérivée, équivalent, asymptote, maximum) ; changement de variable $z = R_b\tan u$ et intégrales de Wallis ($W_{n+1} = \frac{2n+1}{2n+2}W_n$, $W_n = \frac{(2n)!}{2^{2n+1}(n!)^2}\pi$) ; calcul d'un moment d'inertie en coordonnées sphériques (jacobien) ; cinématique du roulement sans glisser ($\vec V(I) = \vec 0$) et composition des torseurs ; moindres carrés (point critique, hessienne, signe des valeurs propres via Cauchy-Schwarz) et coefficient de corrélation ; modèle de Coulomb à la limite du glissement ; théorème de l'énergie cinétique et linéarisation d'une équation non linéaire.
 
 
 
