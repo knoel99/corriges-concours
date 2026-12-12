@@ -1,0 +1,26 @@
+{
+  "slug": "bac-technologique_sti2d_corrige-bac-sti2d-2024-sin---nouvelle-caledonie---radiateur-q-rad_2024",
+  "epreuve": {
+    "concours": "Bac technologique",
+    "filiere": "STI2D",
+    "matiere": "Corrigé — Bac STI2D 2024 SIN - Nouvelle-Calédonie - Radiateur Q-RAD",
+    "annee": 2024
+  },
+  "questions": 16,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.3-astra",
+      "provider": "codex",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.3-astra"
+  }
+}
