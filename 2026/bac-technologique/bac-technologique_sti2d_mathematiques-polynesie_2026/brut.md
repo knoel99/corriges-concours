@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Mathématiques — Polynésie 2026 · Corrigé
+# Bac technologique STI2D — Physique-chimie et mathématiques — Polynésie 2026 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
