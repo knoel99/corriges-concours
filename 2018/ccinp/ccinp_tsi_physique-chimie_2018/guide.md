@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de physique-chimie de la filière TSI (session 2018, mercredi 2 mai, 8 h – 12 h, durée 4 h), **calculatrices interdites** : des aides au calcul sont données en tête de chaque problème, et une attention particulière est portée aux applications numériques. Le sujet comporte **trois problèmes indépendants**, pour **68 questions** au total :
@@ -560,8 +562,8 @@ Rappel de cours : diagramme E–pH tracé à concentration $C_t$ et pression $P^
 
 Le diagramme E–pH (figure 2) comporte trois domaines séparés par une frontière verticale à $\mathrm{pH} = \mathrm{p}K_a$ (équilibre acide-base $\mathrm{HCOOH / HCOO^-}$) et, à pH acide, par une frontière redox de pente $-0{,}06\ \mathrm{V/pH}$ (couple $\mathrm{CO_2 / HCOOH}$) :
 
-- **domaine A** (pH acide, potentiel bas) : $\mathrm{CO_{2(aq)}}$ (dioxyde de carbone dissous) ;
-- **domaine B** (pH acide, potentiel au-dessus de la frontière redox) : $\mathrm{HCOOH_{(aq)}}$ (acide formique) ;
+- **domaine A** (potentiels élevés, au-dessus de la frontière oblique) : $\mathrm{CO_{2(g)}}$, l'oxydant (carbone au nombre d'oxydation $+\mathrm{IV}$) ;
+- **domaine B** (potentiels bas, pH $< \mathrm{p}K_a$) : $\mathrm{HCOOH_{(aq)}}$, réducteur (carbone $+\mathrm{II}$) sous sa forme acide ;
 - **domaine C** (pH $> \mathrm{p}K_a$) : $\mathrm{HCOO^-_{(aq)}}$ (ion méthanoate).
 
 À pH $< \mathrm{p}K_a$, c'est la forme acide $\mathrm{HCOOH}$ qui prédomine ; à pH $> \mathrm{p}K_a$, c'est la forme basique $\mathrm{HCOO^-}$.
@@ -604,15 +606,15 @@ $$\boxed{\text{la pente de la frontière A/B vaut } -0{,}06\ \mathrm{V \ par\ un
 ### Q41
 
 > [!INDICATION]
-> À pH = 2,9, où se situe-t-on par rapport à pKa (Q39) ? Quelle espèce prédomine ? Quelle réaction acide-base a lieu dans l'eau à cet équilibre ?
+> À pH = 2,9, où se situe-t-on par rapport à pKa (Q39) ? Quelle espèce prédomine ? Son domaine recoupe-t-il celui de l'eau (droites en pointillés) ? Quelle réaction d'oxydoréduction en découle ?
 
 #### Solution
 
-À $\mathrm{pH} = 2{,}9 < \mathrm{p}K_a \approx 3{,}75$, l'espèce prédominante est l'acide formique $\mathrm{HCOOH}$. La réaction attendue pour une solution aqueuse d'acide formique est donc sa **dissociation acide partielle dans l'eau** :
+À $\mathrm{pH} = 2{,}9 < \mathrm{p}K_a \approx 3{,}75$, l'espèce prédominante est l'acide formique $\mathrm{HCOOH}$. Or son domaine (B) est situé sous la droite en pointillés du couple $\mathrm{H^+ / H_2}$ : il est **disjoint du domaine de stabilité de l'eau**. Le réducteur $\mathrm{HCOOH}$ réagit donc avec l'oxydant $\mathrm{H^+}$ (demi-équations $\mathrm{HCOOH = CO_2 + 2\,H^+ + 2\,e^-}$ et $\mathrm{2\,H^+ + 2\,e^- = H_2}$) :
 
-$$\boxed{\mathrm{HCOOH_{(aq)} + H_2O_{(l)} \;\rightleftharpoons\; HCOO^-_{(aq)} + H_3O^+_{(aq)}}}$$
+$$\boxed{\mathrm{HCOOH_{(aq)} \;\longrightarrow\; CO_{2(g)} + H_{2(g)}}}$$
 
-C'est précisément cet équilibre (partiel) qui fixe le pH mesuré de 2,9.
+C'est la réaction de Q35 : favorisée thermodynamiquement, elle est lente sans catalyseur (document 4). L'équilibre acide-base $\mathrm{HCOOH + H_2O \rightleftharpoons HCOO^- + H_3O^+}$, qui fixe le pH à 2,9, est quant à lui déjà établi.
 
 ### Partie IV — Pile à combustible
 
@@ -653,8 +655,8 @@ Schéma de la pile (figure 3) complété :
    O2 (air) ↓                      ↑ H2
       │                            │
       ├──── Pt ────┤ électrolyte ├──── Pt ────┤
-      │            │  (H+ →)     │            │
-      └──── R ←────── I ──────────┴────────────┘
+      │            │  (← H+)     │            │
+      └──── R →────── I ──────────┴────────────┘
 ```
 
 - à la **cathode** (borne **+**) : arrivée de O2 (air), production d'eau, réaction $\mathrm{O_2 + 4H^+ + 4e^- \to 2H_2O}$ ;
@@ -720,6 +722,8 @@ $$t = \frac{E}{P} = \frac{6{,}8 \cdot 10^{7}}{2{,}0 \cdot 10^{4}} \approx 3{,}4 
 
 $$\boxed{t \approx 3{,}4 \cdot 10^{3}\ \mathrm{s} \approx 0{,}94\ \mathrm{h}}$$
 
+**Remarque.** Les aides au calcul ($20/18 \approx 1{,}1$ ; $9{,}65/1{,}1 \approx 9$) orientent vers le calcul direct $t = Q/I \approx 9 \cdot 10^{5}\ \mathrm{s}$ (environ 10 jours). Il suppose que toute la charge $Q$ traverse la résistance sous 179 V, ce qui est faux pour des cellules en série (chacune est traversée par le même courant, seule $Q/256$ traverse le circuit extérieur) : l'énergie fournie serait $QU \approx 1{,}7 \cdot 10^{10}\ \mathrm{J} \approx 4\,800\ \mathrm{kW \cdot h}$, alors que la partie I associe $20\ \mathrm{kW \cdot h}$ à $0{,}600\ \mathrm{kg}$ de H2. Si l'on suit cette voie sur une copie, il faut signaler cette incohérence.
+
 > [!METHODE]
 > Pour un stack de $N$ cellules en série, l'énergie totale vaut $N \times U_{\text{cellule}} \times Q_{\text{par cellule}}$ ; avec la quantité totale de H2 fixée, cela revient à $n_e \mathcal{F} \times U_{\text{cellule}}$.
 
@@ -734,7 +738,7 @@ Vitesse du véhicule : $v = \dfrac{d}{t} = \dfrac{100\ \mathrm{km}}{0{,}94\ \mat
 
 $$\boxed{v \approx 1{,}1 \cdot 10^{2}\ \mathrm{km/h}}$$
 
-**Conclusion** : la vitesse obtenue est tout à fait convenable (de l'ordre des vitesses autoroutières). Pour que les voitures roulent à l'acide formique, les améliorations à apporter portent surtout sur le **rendement de la pile** (0,7 V réalisés pour 1,23 V théoriques, soit environ 57 %), la **masse et l'encombrement** du stack, le **coût et la durabilité des catalyseurs** (platine), et le **stockage embarqué** du carburant liquide.
+**Conclusion** : la vitesse obtenue est tout à fait convenable (de l'ordre des vitesses autoroutières) ; le calcul direct $t = Q/I$ évoqué en Q48 donnerait $v \approx 0{,}4\ \mathrm{km/h}$, valeur absurde. Le prototype du document 4 ne fournit toutefois que 2 kW pour 20 kW nécessaires, et il faut embarquer 500 mol d'acide formique (23 kg, soit 19 L) aux 100 km. Pour que les voitures roulent à l'acide formique, les améliorations à apporter portent surtout sur le **rendement de la pile** (0,7 V réalisés pour 1,23 V théoriques, soit environ 57 %), la **masse et l'encombrement** du stack, le **coût et la durabilité des catalyseurs** (platine), et le **stockage embarqué** du carburant liquide.
 
 ## Problème 3 — Oscillateurs en électronique
 
@@ -899,7 +903,7 @@ L'énergie nécessaire à l'oscillation provient de **l'alimentation continue de
 
 #### Solution
 
-Le signal fourni n'est **pas strictement sinusoïdal** : la saturation de l'ALI écrête légèrement le signal, ce qui crée des harmoniques (visibles sur le spectre de la figure 7 autour de la raie fondamentale $f_0$). Mais la raie à $f_0$ concentre l'essentiel de la puissance : on peut considérer le signal comme **quasi sinusoïdal**, de fréquence $f_0 = \dfrac{1}{2\pi RC}$.
+Le signal fourni n'est **pas strictement sinusoïdal** : un signal sinusoïdal n'a qu'une raie dans son spectre, alors que la figure 7 en montre deux, la raie principale à $f_0$ et une raie plus faible à $f_1$ (effet des non-linéarités de l'ALI, qui limitent l'amplitude). La raie à $f_0$ étant nettement dominante, on peut considérer le signal comme **quasi sinusoïdal**, de fréquence $f_0 = \dfrac{1}{2\pi RC}$.
 
 ### Q62
 
@@ -918,20 +922,20 @@ Pour améliorer la qualité de $v_e$ (réduire les harmoniques), deux approches 
 
 ### Partie II — Oscillateur à relaxation
 
-Rappel de cours : ALI en comparateur (sortie à $\pm V_{\mathrm{sat}}$ selon le signe de $v_+ - v_-$) ; montage intégrateur inverseur : $\mathrm{d}u/\mathrm{d}t = -v/(R_3 C)$ ; pour une rampe de pente constante, le temps pour parcourir une amplitude $\Delta u$ est $\Delta u / |\mathrm{d}u/\mathrm{d}t|$.
+Rappel de cours : ALI en comparateur (sortie à $\pm V_{\mathrm{sat}}$ selon le signe de $v_+ - v_-$) ; montage intégrateur inverseur : $\mathrm{d}u/\mathrm{d}t = -v/(RC)$ ; pour une rampe de pente constante, le temps pour parcourir une amplitude $\Delta u$ est $\Delta u / |\mathrm{d}u/\mathrm{d}t|$.
 
 ### Q63
 
 > [!INDICATION]
-> Quel régime de fonctionnement pour l'ALI de circuit 1 (linéaire ou saturé) ? Quelles valeurs peut prendre $v$ ? Le pont $R_1$, $R_2$ entre $v$ et $u$ fixe un seuil sur l'entrée de comparaison : écrire la condition de basculement $u = u_{s1}$.
+> Quel régime de fonctionnement pour l'ALI de circuit 1 (linéaire ou saturé) ? Quelles valeurs peut prendre $v$ ? Exprimer $v_+$ en fonction de $u$ et $v$ ($R_1$ vers $u$, $R_2$ vers $v$) : la sortie bascule quand $v_+$ s'annule.
 
 #### Solution
 
-L'ALI idéal de circuit 1 fonctionne en **comparateur** (régime non linéaire, saturé) : sa sortie ne peut prendre que deux valeurs, $v = +V_{\mathrm{sat}}$ ou $v = -V_{\mathrm{sat}}$. Le pont diviseur $R_1$, $R_2$ (entre la sortie $v$ et la tension $u$) fixe le seuil sur l'autre entrée : la sortie bascule de $+V_{\mathrm{sat}}$ à $-V_{\mathrm{sat}}$ lorsque $u$ atteint
+L'ALI idéal de circuit 1 fonctionne en **comparateur** (régime non linéaire, saturé) : sa sortie ne peut prendre que deux valeurs, $v = +V_{\mathrm{sat}}$ ou $v = -V_{\mathrm{sat}}$. En effet, la sortie n'est rebouclée (par $R_2$) que sur l'entrée non inverseuse : rétroaction positive seule. L'entrée $-$ est à la masse et la loi des nœuds à l'entrée $+$ (reliée à $u$ par $R_1$, à $v$ par $R_2$) donne $v_+ = \dfrac{R_2 u + R_1 v}{R_1 + R_2}$. La sortie reste à $+V_{\mathrm{sat}}$ tant que $v_+ > 0$, soit $u > -\dfrac{R_1}{R_2}V_{\mathrm{sat}}$ : elle bascule de $+V_{\mathrm{sat}}$ à $-V_{\mathrm{sat}}$ lorsque $u$ atteint
 
-$$\boxed{u_{s1} = -\frac{R_2}{R_1}\,V_{\mathrm{sat}}}$$
+$$\boxed{u_{s1} = -\frac{R_1}{R_2}\,V_{\mathrm{sat}}}$$
 
-et, symétriquement (admis), de $-V_{\mathrm{sat}}$ à $+V_{\mathrm{sat}}$ pour $u_{s2} = -u_{s1} = +\dfrac{R_2}{R_1}V_{\mathrm{sat}}$.
+et, symétriquement (admis), de $-V_{\mathrm{sat}}$ à $+V_{\mathrm{sat}}$ pour $u_{s2} = -u_{s1} = +\dfrac{R_1}{R_2}V_{\mathrm{sat}}$.
 
 ### Q64
 
@@ -940,13 +944,13 @@ et, symétriquement (admis), de $-V_{\mathrm{sat}}$ à $+V_{\mathrm{sat}}$ pour 
 
 #### Solution
 
-Caractéristique $v(u)$ : cycle d'hystérésis centré en 0, de seuils $u_{s1} = -\dfrac{R_2}{R_1}V_{\mathrm{sat}}$ et $u_{s2} = +\dfrac{R_2}{R_1}V_{\mathrm{sat}}$ :
+Caractéristique $v(u)$ : cycle d'hystérésis centré en 0, de seuils $u_{s1} = -\dfrac{R_1}{R_2}V_{\mathrm{sat}}$ et $u_{s2} = +\dfrac{R_1}{R_2}V_{\mathrm{sat}}$ :
 
 ```text
   v
- +Vsat ━━━━━━━━━━━┓        ┏━━━━━━━━━━━
+ +Vsat            ┏━━━━◄━━━┳━━━━━━━━━━━
                   ┃        ┃
- −Vsat ━━━━━━━━━━━┛        ┗━━━━━━━━━━━
+ −Vsat ━━━━━━━━━━━┻━━━━►━━━┛
                u_s1     u_s2        → u
 ```
 
@@ -961,48 +965,48 @@ Caractéristique $v(u)$ : cycle d'hystérésis centré en 0, de seuils $u_{s1} =
 
 D'après (9), si $v = +V_{\mathrm{sat}}$ est constante :
 
-$$\frac{\mathrm{d}u}{\mathrm{d}t} = -\frac{v}{R_3 C} = -\frac{V_{\mathrm{sat}}}{R_3 C} < 0.$$
+$$\frac{\mathrm{d}u}{\mathrm{d}t} = -\frac{v}{RC} = -\frac{V_{\mathrm{sat}}}{RC} < 0.$$
 
-**$u$ est une rampe linéaire décroissante**, de pente $-\dfrac{V_{\mathrm{sat}}}{R_3 C}$.
+**$u$ est une rampe linéaire décroissante**, de pente $-\dfrac{V_{\mathrm{sat}}}{RC}$.
 
 ### Q66
 
 > [!INDICATION]
-> Pendant une demi-période, $v$ est constante : $u$ est une rampe entre les deux seuils $\pm(R_2/R_1)V_{\mathrm{sat}}$. Calculer la demi-période avec la pente $V_{\mathrm{sat}}/(R_3 C)$, puis la fréquence $f = 1/T$. 
+> Pendant une demi-période, $v$ est constante : $u$ est une rampe entre les deux seuils $\pm(R_1/R_2)V_{\mathrm{sat}}$. Calculer la demi-période avec la pente $V_{\mathrm{sat}}/(RC)$, puis la fréquence $f = 1/T$. 
 
 #### Solution
 
-Pendant une demi-période, $v$ est constante et $u$ varie linéairement de $-\dfrac{R_2}{R_1}V_{\mathrm{sat}}$ à $+\dfrac{R_2}{R_1}V_{\mathrm{sat}}$ (amplitude crête $V_{\max} = \dfrac{R_2}{R_1}V_{\mathrm{sat}}$) à la vitesse $\dfrac{V_{\mathrm{sat}}}{R_3 C}$. La demi-période vaut donc
+Pendant une demi-période, $v$ est constante et $u$ varie linéairement d'un seuil à l'autre, entre $-\dfrac{R_1}{R_2}V_{\mathrm{sat}}$ et $+\dfrac{R_1}{R_2}V_{\mathrm{sat}}$ (amplitude crête $V_{\max} = \dfrac{R_1}{R_2}V_{\mathrm{sat}}$), à la vitesse $\dfrac{V_{\mathrm{sat}}}{RC}$. La demi-période vaut donc
 
-$$\frac{T}{2} = \frac{2 V_{\max}}{V_{\mathrm{sat}}/(R_3 C)} = 2\,\frac{R_2}{R_1}\,R_3 C.$$
+$$\frac{T}{2} = \frac{2 V_{\max}}{V_{\mathrm{sat}}/(RC)} = 2\,\frac{R_1}{R_2}\,RC.$$
 
-D'où la période $T = 4\,\dfrac{R_2}{R_1}\,R_3 C$ et la fréquence :
+D'où la période $T = 4\,\dfrac{R_1}{R_2}\,RC$ et la fréquence :
 
-$$\boxed{f = \frac{1}{T} = \frac{R_1}{4\,R_2\,R_3\,C}}$$
+$$\boxed{f = \frac{1}{T} = \frac{R_2}{4\,R_1\,R\,C}}$$
 
 ### Q67
 
 > [!INDICATION]
-> Deux contraintes : l'amplitude du triangle $V_{\max} = (R_2/R_1)V_{\mathrm{sat}}$ doit valoir 2 V (avec $V_{\mathrm{sat}} = 15$ V) → en déduire $R_1$ connaissant $R_2$ ; la fréquence $f = R_1/(4R_2R_3C)$ doit valoir 1 kHz → en déduire $C$ connaissant $R_3$.
+> Deux contraintes : l'amplitude du triangle $V_{\max} = (R_1/R_2)V_{\mathrm{sat}}$ doit valoir 2 V (avec $V_{\mathrm{sat}} = 15$ V) → en déduire $R_1$ connaissant $R_2$ ; la fréquence $f = R_2/(4R_1RC)$ doit valoir 1 kHz → en déduire $C$ connaissant $R$.
 
 > [!INDICATION]
-> Données : $R_2 = 2R_3 = 1{,}0 \cdot 10^{3}\ \Omega$ (soit $R_2 = 1{,}0\ \mathrm{k\Omega}$, $R_3 = 500\ \Omega$), $V_{\mathrm{sat}} = 15$ V. Vérifier le résultat en réinjectant dans l'expression de $f$.
+> Données : $R = R_2 = 1\,000\ \Omega$, $V_{\mathrm{sat}} = 15$ V. Vérifier le résultat en réinjectant dans l'expression de $f$.
 
 #### Solution
 
-Cahier des charges : signal triangulaire d'amplitude $V_{\max} = 2\ \mathrm{V}$, fréquence $f = 1\ \mathrm{kHz}$, $V_{\mathrm{sat}} = 15\ \mathrm{V}$, avec $R_2 = 2\,R_3 = 1{,}0 \cdot 10^{3}\ \Omega$ (soit $R_2 = 1{,}0\ \mathrm{k\Omega}$ et $R_3 = 500\ \Omega$).
+Cahier des charges : signal triangulaire d'amplitude $V_{\max} = 2\ \mathrm{V}$, fréquence $f = 1\ \mathrm{kHz}$, $V_{\mathrm{sat}} = 15\ \mathrm{V}$, avec $R = R_2 = 1\,000\ \Omega$.
 
-- Amplitude : $V_{\max} = \dfrac{R_2}{R_1}V_{\mathrm{sat}}$, donc $2 = \dfrac{1000}{R_1} \times 15$, soit
+- Amplitude : $V_{\max} = \dfrac{R_1}{R_2}V_{\mathrm{sat}}$, donc $2 = \dfrac{R_1}{1000} \times 15$, soit
 
-$$\boxed{R_1 = \frac{1000 \times 15}{2} = 7{,}5 \cdot 10^{3}\ \Omega = 7{,}5\ \mathrm{k\Omega}}$$
+$$\boxed{R_1 = \frac{1000 \times 2}{15} \approx 133\ \Omega}$$
 
-- Fréquence : $f = \dfrac{R_1}{4 R_2 R_3 C}$, donc
+- Fréquence : $f = \dfrac{R_2}{4 R_1 R C} = \dfrac{V_{\mathrm{sat}}}{4 V_{\max} R C}$, donc
 
-$$C = \frac{R_1}{4\,R_2\,R_3\,f} = \frac{7500}{4 \times 1000 \times 500 \times 1000} = 3{,}75 \cdot 10^{-6}\ \mathrm{F}.$$
+$$C = \frac{V_{\mathrm{sat}}}{4\,V_{\max}\,R\,f} = \frac{15}{4 \times 2 \times 1000 \times 1000} \approx 1{,}9 \cdot 10^{-6}\ \mathrm{F}.$$
 
-$$\boxed{C = 3{,}75\ \mathrm{\mu F}\ \approx 3{,}7\ \mathrm{\mu F}}$$
+$$\boxed{C \approx 1{,}9\ \mathrm{\mu F}}$$
 
-Vérification : $f = \dfrac{7500}{4 \times 1000 \times 500 \times 3{,}75 \cdot 10^{-6}} = 1{,}0 \cdot 10^{3}\ \mathrm{Hz}$ (résultat vérifié).
+Vérification : $f = \dfrac{15}{4 \times 2 \times 1000 \times 1{,}875 \cdot 10^{-6}} = 1{,}0 \cdot 10^{3}\ \mathrm{Hz}$ (résultat vérifié).
 
 ### Q68
 
@@ -1017,7 +1021,7 @@ C'est le **slew rate** (vitesse de balayage, en V/µs) de l'ALI qui peut limiter
 
 - **Problème 1** : transport en haute tension, $I = P/U$, $S = I/J$, $R = \rho\ell/S$, pertes Joule $P_J = RI^2$ ; pour $P = 100$ MW sur 100 km : $I_1 = 250$ A, $R_1 \approx 7{,}3\ \Omega$, $P_{J1} \approx 0{,}46$ MW, $\eta_1 \approx 99{,}5\ \%$ (400 kV) contre $I_2 = 1$ kA, $R_2 \approx 1{,}8\ \Omega$, $P_{J2} \approx 1{,}8$ MW, $\eta_2 \approx 98{,}2\ \%$ (100 kV). Transformateur torique : $\vec{B} = \dfrac{\mu_0 N i}{2\pi r}\vec{e_\theta}$, $L = N^2\dfrac{\mu_0 a}{2\pi}\ln\!\left(\dfrac{R+a}{R}\right)$, $M = N_1 N_2\dfrac{\mu_0 a}{2\pi}\ln\!\left(\dfrac{R+a}{R}\right)$, couplage parfait $M^2 = L_1 L_2$, rapport de transformation $u_2/u_1 = N_2/N_1$ ; rendement 100 % dans le modèle parfait, pas de transmission en continu, isolation galvanique si $N_1 = N_2$, feuilletage contre les courants de Foucault.
 - **Problème 2** : $E = 20\ \mathrm{kW \cdot h} = 7{,}2 \cdot 10^{7}\ \mathrm{J}$ ; $m_1 \approx 1{,}6\ \mathrm{kg}$ d'essence ; 0,600 kg de H2 occupe $V \approx 7{,}4\ \mathrm{m^{3}}$ à 1 bar, 298 K. Acide formique (acide faible, $\mathrm{p}K_a \approx 3{,}75$) : liquide peu inflammable, 1 L libère $\approx 53$ g de H2 par $\mathrm{HCOOH \to CO_2 + H_2}$. Pile H2/O2 : $2\mathrm{H_2 + O_2 \to 2H_2O}$, $n_e = 1000$ mol, $Q = 9{,}65 \cdot 10^{7}$ C, $U = 179$ V, $E \approx 6{,}8 \cdot 10^{7}$ J, $t \approx 3{,}4 \cdot 10^{3}$ s pour 100 km, $v \approx 107\ \mathrm{km/h}$.
-- **Problème 3** : oscillateur de Wien, $A = 1 + R_2/R_1$, équation $\tau^2 \ddot{v_s} + \tau(3-A)\dot{v_s} + v_s = 0$ avec $\tau = RC$ ; oscillation harmonique pour $A = 3$ (soit $R_2 = 2R_1$), fréquence $f_0 = \dfrac{1}{2\pi RC}$ ; énergie fournie par l'alimentation de l'ALI. Oscillateur à relaxation : seuils $\pm\dfrac{R_2}{R_1}V_{\mathrm{sat}}$, $f = \dfrac{R_1}{4R_2R_3C}$ ; dimensionnement $R_1 = 7{,}5\ \mathrm{k\Omega}$, $C = 3{,}75\ \mathrm{\mu F}$ pour $V_{\max} = 2$ V et $f = 1$ kHz ; limite haute fréquence = slew rate de l'ALI.
+- **Problème 3** : oscillateur de Wien, $A = 1 + R_2/R_1$, équation $\tau^2 \ddot{v_s} + \tau(3-A)\dot{v_s} + v_s = 0$ avec $\tau = RC$ ; oscillation harmonique pour $A = 3$ (soit $R_2 = 2R_1$), fréquence $f_0 = \dfrac{1}{2\pi RC}$ ; énergie fournie par l'alimentation de l'ALI. Oscillateur à relaxation : seuils $\pm\dfrac{R_1}{R_2}V_{\mathrm{sat}}$, $f = \dfrac{R_2}{4R_1RC}$ ; dimensionnement $R_1 \approx 133\ \Omega$, $C \approx 1{,}9\ \mathrm{\mu F}$ pour $V_{\max} = 2$ V et $f = 1$ kHz ; limite haute fréquence = slew rate de l'ALI.
 
 Méthodes à retenir : à puissance transportée fixée, les pertes Joule varient en $1/U^2$ (Q5–Q9) ; théorème d'Ampère sur un contour circulaire pour le tore, puis flux et inductances (Q10–Q22) ; loi de Faraday pour les tensions du transformateur ; $E = P\Delta t$ et $PV = nRT$ pour le cahier des charges ; Nernst pour les pentes des diagrammes E–pH (Q40) ; $Q = n\mathcal{F}$ pour les piles (Q46–Q48) ; lois des nœuds/mailles et dérivation pour le filtre de Wien (Q52–Q55) ; oscillateur harmonique = terme d'amortissement nul (Q58) ; rampe linéaire de l'intégrateur pour la période de l'oscillateur à relaxation (Q65–Q66).
 
