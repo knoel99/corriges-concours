@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette épreuve de 3 h 30 porte sur la production d’électricité d’une île des Canaries et sur la salle des turbines de sa centrale hydraulique. La partie commune (14 points) traite des réservoirs, du turbinage, du bilan de production, du stockage par les véhicules électriques et de la supervision du parc. La partie Architecture et Construction (6 points) étudie l’isolation des murs et la résistance des poutres.
@@ -38,7 +40,7 @@ $$\boxed{V_{\mathrm{Sup}}\approx 360\,714\ \mathrm{m^3}}$$
 
 **L’exigence est satisfaite** avec ce modèle. Le volume estimé dépasse le besoin de 350 000 m³ d’environ 10 700 m³.
 
-## Partie 2 — La centrale hydroélectrique de la station répond-t-elle aux appels de puissance électrique de l’île ?
+## Partie 2 — La centrale hydroélectrique de la station répond-elle aux appels de puissance électrique de l’île ?
 
 ### Q2.1
 
@@ -68,7 +70,7 @@ Le réservoir bas limite le volume turbinable à 150 000 m³. Avec $m=\rho V_{\m
 
 $$W_{\mathrm{p,max}}=\rho V_{\mathrm{bas}}gh$$
 
-Le produit de $1\,000$, $150\,000$, $9{,}81$ et $660$ donne $9{,}7119\times10^{11}\ \mathrm J$. On divise par $3{,}6\times10^9$ pour convertir les joules en mégawattheures.
+Avec $\rho=1\,000\ \mathrm{kg\cdot m^{-3}}$ et $g=9{,}81\ \mathrm{m\cdot s^{-2}}$, on obtient $9{,}7119\times10^{11}\ \mathrm J$. On divise par $3{,}6\times10^9$ pour convertir les joules en mégawattheures.
 
 $$\boxed{W_{\mathrm{p,max}}\approx 269{,}8\ \mathrm{MW\cdot h}}$$
 
@@ -270,7 +272,7 @@ Les 12 bits hôte donnent $2^{12}$ adresses. On réserve l’adresse réseau et 
 
 $$\boxed{N_{\text{hôtes}}=2^{12}-2}$$
 
-**Le réseau peut adresser 4 094 machines.** Sa capacité couvre les 2 500 connexions prévues par l’exigence 1.5.1.
+**Le réseau peut adresser 4 094 machines.** Cette capacité suffit pour le maximum de 2 500 machines par réseau fixé par l’exigence 1.5.1. Pour vérifier le respect de ce plafond en exploitation, il faudrait connaître le nombre de machines effectivement connectées.
 
 ### Q5.4
 
@@ -366,6 +368,10 @@ Pour cette charge permanente, le coefficient à l’ELU est 1,35.
 $$q_{\mathrm{tot,ELU}}=1{,}35\,q_{\mathrm{poutre}}$$
 
 $$\boxed{q_{\mathrm{tot,ELU}}=12\,150\ \mathrm{N\cdot m^{-1}}}$$
+
+Ce calcul néglige le poids propre de la poutre. Si on l’inclut dans les charges permanentes, la masse linéique de 12,9 kg·m⁻¹ de l’IPE 140 (DTS7) conduit à
+
+$$1{,}35\,(9\,000+12{,}9\times9{,}81)\approx 12\,321\ \mathrm{N\cdot m^{-1}}$$
 
 ### QB.2
 
