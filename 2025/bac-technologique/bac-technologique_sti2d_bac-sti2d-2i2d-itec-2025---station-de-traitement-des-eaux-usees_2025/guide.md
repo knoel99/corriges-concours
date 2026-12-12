@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette épreuve d’ingénierie, innovation et développement durable du 10 septembre 2025 (25-2D2IDITECME3) dure 4 h. Elle étudie la station de traitement des eaux usées de la Feyssine, du dégrillage à l’entrée jusqu’à la valorisation des boues par méthanisation.
@@ -152,6 +154,8 @@ f_{\mathrm{gain}}=\frac{I_1-I_2}{I_1}
 $$
 
 La réduction est de **391 338 kg éq. CO₂ par an**, soit **environ 30,6 %** du bilan du type 1. Le traitement avec digestion et séchage donne des boues d’une siccité de 89 %, contre 21,6 % dans le type 1. Leur valorisation comme combustible et la diminution du nombre d’allers-retours, de 2 665 à 91 dans le DR2, améliorent le bilan. Avec le crédit lié au biogaz réinjecté, ces gains compensent les émissions supplémentaires dues aux consommations d’énergie. La digestion réduit aussi les nuisances olfactives liées aux boues, comme le précise l’énoncé.
+
+La station peut également tirer une recette de la vente du biogaz filtré. Le DR2 chiffre les émissions et ne permet donc pas de déterminer le bénéfice financier net.
 
 ## Partie 3 — Comment la maîtrise de l’information permet de garantir la sécurité des personnes ?
 
@@ -364,7 +368,7 @@ $$
 \mathrm{CH_4}+2\,\mathrm{O_2}\longrightarrow\mathrm{CO_2}+2\,\mathrm{H_2O}
 $$
 
-Le rejet des produits de la combustion a un impact climatique plus faible que le rejet de la même quantité initiale de méthane sans combustion. **La torchère est donc pertinente pour traiter le surplus et la portance du sol est suffisante pour l’implantation étudiée.**
+La combustion complète produit une molécule de CO₂ par molécule de méthane consommée. Sur cent ans, une molécule de méthane contribue bien plus au réchauffement qu’une molécule de CO₂. La combustion limite donc l’impact climatique du rejet. **La torchère est pertinente pour traiter le surplus et la portance du sol est suffisante pour l’implantation étudiée.**
 
 ## Partie enseignement spécifique — Innovation technologique et éco-conception
 
@@ -669,7 +673,7 @@ Le passage de 2 à 3 isole l’effet du pivotement de la poche. L’accroche du 
 ### QC.4
 
 > [!INDICATION]
-> Dans le DTS10, identifiez le rayon du triangle isocèle et la corde entre les deux positions de l’accroche. Une fois le cosinus calculé, vérifiez que la calculatrice donne l’angle en degrés.
+> Dans le DTS10, identifiez le rayon du cercle décrit par le point d’accroche et la corde reliant ses deux positions. Une fois le cosinus calculé, vérifiez que la calculatrice donne l’angle en degrés.
 
 #### Solution
 
@@ -686,7 +690,7 @@ $$
 **Le cosinus vaut environ 0,4565.** On isole l’angle avec l’arccosinus.
 
 $$
-\alpha=\arccos(0{,}4565)
+\alpha\simeq\arccos(0{,}4565)
 $$
 
 **Le basculement est d’environ 62,8°**. Il respecte l’intervalle de 60° à 75° fixé par le DTS8.
@@ -701,7 +705,7 @@ $$
 
 #### Solution
 
-Le contrepoids de masse $m$ agit en $G$ et son poids est vertical.
+Le poids du contrepoids de masse $m$ s’applique en $G$ et est dirigé verticalement vers le bas.
 
 $$
 P=mg
@@ -744,6 +748,6 @@ Avec la surface en mm² et la force en N, le quotient vaut environ 0,506 N/mm².
 
 - **Vérifier une exigence avec un document.** Associez un élément du plan à chaque exigence en Q1.2. Pour QB.4, QC.2, QC.4 et QC.6, indiquez la valeur obtenue, le seuil du DTS8 et la conclusion.
 - **Conserver les unités et les références.** Dans le bilan carbone, les émissions et crédits se cumulent avec leur signe. Dans l’ACV, appliquez le gain de masse aux postes qui en dépendent. Dans la chaîne de puissance, passez en watts avant de calculer une vitesse angulaire ou un effort.
-- **Passer du schéma au modèle.** Une trajectoire de pivot se construit avec son centre et son rayon. Le moment d’une force utilise la distance perpendiculaire à sa ligne d’action. La pression moyenne s’obtient en répartissant la force sur l’aire totale de contact.
+- **Passer du schéma au modèle.** En QC.1, le pivot en $C$ est fixe et le point $B$ du palonnier décrit un arc de cercle de rayon $CB$. Le moment d’une force utilise la distance perpendiculaire à sa ligne d’action. La pression moyenne s’obtient en répartissant la force sur l’aire totale de contact.
 
 La station de type 2 présente un bilan carbone annuel inférieur à celui du type 1. Pour le dégrilleur, la poche en acier inoxydable de 9 mm permet d’économiser de la matière dans la limite des contraintes étudiées. Les résultats de levage, de durée du cycle, de basculement et de pression respectent les exigences testées, avec la même vitesse de tige dans les deux sens pour conclure sur les deux temps de manœuvre.
