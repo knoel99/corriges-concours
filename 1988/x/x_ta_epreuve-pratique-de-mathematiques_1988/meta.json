@@ -1,0 +1,26 @@
+{
+  "slug": "x_ta_epreuve-pratique-de-mathematiques_1988",
+  "epreuve": {
+    "concours": "X",
+    "filiere": "TA",
+    "matiere": "Épreuve pratique de mathématiques",
+    "annee": 1988
+  },
+  "questions": 28,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-sol",
+      "provider": "codex",
+      "effort": "ultra",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-sol"
+  }
+}
