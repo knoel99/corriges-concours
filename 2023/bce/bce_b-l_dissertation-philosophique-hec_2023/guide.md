@@ -4,162 +4,173 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve écrite de la Banque commune d'épreuves (BCE), filière B/L, session 2023 : **dissertation philosophique**, conception HEC Paris (code sujet 260). **Consignes** (format attesté par les sessions de la même épreuve dont le corrigé est publié dans ce dépôt, codes 260 de 2018 et 2019) : un **sujet unique**, présenté sous la forme d'une notion entre guillemets ; durée **4 heures** (session 2023 : lundi 24 avril 2023, de 8 h à 12 h — date déduite du calendrier des écrits BCE 2023, à confirmer sur le PDF) ; **aucun document** autorisé, calculatrice et matériel électronique interdits, erreur d'énoncé éventuelle signalée sur la copie ; il est tenu compte des **qualités de plan et d'exposition** et de la **correction de la langue** ; aucune limite de mots. La réflexion s'appuie sur le **programme ENS B/L** et sur d'autres œuvres au choix.
+L’épreuve écrite de la Banque commune d’épreuves (BCE), filière littéraire, programme ENS B/L, est une **dissertation philosophique** conçue par HEC Paris (code sujet 260). Le mercredi 3 mai 2023, de 14 h à 18 h, les candidats avaient un seul sujet à traiter en **quatre heures**.
 
-**Limite de la source** : le fichier texte du sujet, lu en entier, ne contient que l'en-tête administratif (`Code sujet : 260` ; « IMPRIMERIE NATIONALE – 23 1089 – D'après documents fournis ») ; le corps du sujet (titre, date, consignes, libellé) est en image dans `sujet.pdf`, illisible en lecture de texte dans cette session (aucun OCR exécuté). **Le libellé exact du sujet 2023 n'a pas pu être relu** : à vérifier impérativement contre 260.pdf (concours-bce.com) avant publication. Ce corrigé guidé développe la notion de travail **« La technique »**, retenue à titre d'exemple de traitement complet : **libellé non confirmé par la source lisible**. Le plan proposé est **un plan possible**, pas un corrigé type : plusieurs problématiques et plusieurs plans mènent à une très bonne note si la démonstration est cohérente et effectivement menée.
+**Le bien-être**
 
-**Difficulté et gestion du temps** : le risque principal est le catalogue (la machine à vapeur, le nucléaire, Internet sans problématisation) ou la paraphrase d'auteurs sans tension. Sur 4 heures : compter 30 à 40 minutes d'analyse au brouillon (définitions, présupposés, deux lectures de l'énoncé, problématique, plan, transitions), 2 h 15 à 2 h 30 de rédaction, 10 à 15 minutes de relecture (orthographe, titres d'œuvres en italique, dates des références, plan annoncé respecté, pas de numérotation apparente). Au brouillon, mieux vaut disposer de deux transitions convaincantes que d'une longue liste d'auteurs.
+Le sujet ne fixe aucune limite de mots. Les candidats devaient composer sans document, sans calculatrice et sans autre matériel électronique. La qualité du plan, celle de l’exposition et la correction de la langue entrent dans l’appréciation de la copie.
+
+On peut mobiliser les notions de bonheur, de liberté, de justice et de travail. La difficulté est de garder en vue le sens de l’expression courante jusque dans la discussion des auteurs. Le parcours proposé ici est **un plan possible**. Une autre démarche pourrait partir du bien-être animal et examiner ce qui autorise à juger de ce qu’éprouve un autre être vivant.
+
+Pour répartir les quatre heures, on peut réserver 45 minutes à l’analyse et au plan, 3 heures à la rédaction et 15 minutes à la relecture. Au brouillon, mieux vaut disposer de deux transitions convaincantes que d’une longue liste d’auteurs.
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> Le sujet est une notion entre guillemets, au singulier. Quelles distinctions le mot recouvre-t-il (savoir-faire, ensemble des moyens matériels, « technologie » au sens moderne) ? Quel présupposé contient le libellé — la technique comme simple « moyen » à notre disposition ?
+> Dans quelles circonstances dirait-on spontanément « Qu’on est bien ici ! » ? Que fait entendre le mot « ici » ?
 
 > [!INDICATION]
-> Faire varier la phrase : « la technique sert à… », « la technique décide de… », « la technique menace… ». Quelles fins, quels acteurs, quels effets apparaissent selon les cas ?
+> Comparez le bien-être ressenti en rentrant chez soi et le bien-être des habitants d’une ville. Qui peut en juger dans chaque cas ? Sur quels indices ?
 
 > [!INDICATION]
-> Quelles bornes donner au sujet : toutes les époques (de la tekhnè grecque à l'intelligence artificielle), toutes les sociétés, la philosophie seule ou aussi les sciences humaines et l'histoire ?
+> Essayez de substituer tour à tour *plaisir*, *bonheur* et *confort* à *bien-être* dans l’expression *veiller au bien-être d’un animal*. Que faudrait-il savoir de plus, ou de moins, pour justifier chaque emploi ?
 
 #### Solution
 
-- **La technique comme savoir-faire ordonné à une fin.** Le grec tekhnè désigne d'abord une disposition à produire selon une règle vraie (la médecine vise la santé, la navigation le transport) : la technique est instrumentale, elle tire sa valeur de la fin extérieure qu'elle sert.
-- **La technique comme ensemble des moyens matériels.** À partir de la révolution industrielle, le mot désigne l'appareil de production lui-même (machines, réseaux, algorithmes) : la technique devient un système qui produit ses effets propres, indépendamment des intentions de chacun.
-- **Le présupposé du libellé.** Dire « la technique » suppose souvent qu'il existe une entité autonome, alors que la technique n'existe que dans des actes, des objets et des institutions humaines. Interroger ce présupposé est déjà une manière de problématiser.
-- **Bornes.** Le sujet vaut pour toute l'expérience humaine, à toutes les époques et dans toutes les sociétés ; la réflexion mobilise la philosophie, l'histoire et les sciences humaines. **Hors sujet** : un exposé technique sur le fonctionnement des machines, un manifeste pour ou contre le progrès sans problématisation, un discours sur l'« homme augmenté » sans définition des termes.
+Le sujet se présente sous la forme d’un groupe nominal. L’article défini invite à chercher ce qu’il y a de commun à plusieurs emplois du même mot. Le trait d’union compte. Demander ce que l’être a de bon conduirait à une enquête métaphysique dont il resterait à établir le rapport avec une salle de repos, un logement ou le soin apporté à un animal.
+
+- **Une expérience.** Dire que je suis bien ici, c’est rapporter une aisance à une situation. Dans une chambre tranquille, je peux enfin lire sans avoir à tendre l’oreille à chaque bruit. Mon bien-être se manifeste à la fois dans le relâchement de mon corps et dans l’attention que je retrouve.
+- **Des conditions de vie.** Quand on parle du bien-être des habitants, on peut examiner l’isolation des logements, les horaires des transports ou le temps de repos. Ces données sont accessibles à des tiers. Elles renseignent sur ce qui facilite la vie des personnes sans suffire à établir comment chacune se sent.
+- **Des notions voisines.** Une saveur agréable procure un plaisir particulier au milieu d’une journée pénible. Une joie peut bouleverser celui qui l’éprouve. Le bien-être peut, lui, passer presque inaperçu. Le confort qualifie les commodités offertes par le milieu, dont on peut disposer tout en étant mal à son aise. Quant au bonheur, il peut engager une appréciation de l’existence entière. Une bonne nuit au milieu d’un deuil permet de dissocier les deux jugements.
+- **La valeur de ce qu’on recherche.** L’intérêt de pouvoir dormir semble si évident qu’on risque de passer directement à des conseils pour mieux dormir. Il reste pourtant à savoir ce que justifie le souci du bien-être, jusqu’où on peut agir en son nom et ce qu’on serait fondé à lui préférer.
 
 ## Problématique
 
 > [!INDICATION]
-> Mettre à l'épreuve deux thèses extrêmes : la technique n'est qu'un moyen neutre (sa valeur vient seulement de la fin choisie) ; la technique est une puissance autonome qui nous domine. Que manque-t-il à chacune de ces deux thèses pour rendre compte de l'expérience commune (un outil nous sert, mais la bombe ou le smartphone nous dépassent) ?
+> Prenez le cas d’une personne que le bruit prive de sommeil. Que manquerait-il à une enquête qui se contenterait de mesurer le bruit ? Et à une enquête qui demanderait seulement aux habitants s’ils s’en plaignent encore ?
 
 > [!INDICATION]
-> La question retenue doit engager à la fois une définition de la technique (moyen ou puissance ?) et une réflexion sur ce que l'homme peut en faire (maîtrise, régulation, orientation démocratique).
+> Faites varier le verbe. Qu’est-ce qui change quand on passe d’*éprouver* du bien-être à *veiller* au bien-être d’un autre ou à *garantir* le bien-être de tous ?
 
 #### Solution
 
-**Problématique retenue** : « La technique se présente comme un simple moyen, neutre, que l'homme mettrait au service de fins qu'il se donne librement : la technique n'est-elle qu'un instrument que nous maîtrisons, ou bien une puissance qui produit ses propres effets et finit par nous dominer ? »
+**Problématique retenue** — Comment faire du bien-être de chacun une fin commune sans décider à sa place de ce qui lui convient ?
 
-Elle met en tension la thèse de l'instrumentalité (la technique vaut par sa fin) et la thèse de l'autonomie du phénomène technique (elle produit des effets qui nous échappent), et elle ouvre sur la question d'une maîtrise humaine et démocratique. **Variante acceptable** : « Faut-il concevoir la technique comme un simple outil au service de l'homme, ou comme un destin que l'homme subit ? » — à condition que le développement montre que la question de la régulation et de l'institution démocratique de la technique en découle.
+Le problème tient à deux exigences également défendables. Le témoignage de l’intéressé est irremplaçable pour savoir s’il se sent bien. Pourtant, qu’il s’habitue à une privation ou n’ose plus s’en plaindre ne dégage personne de la responsabilité d’y remédier. Une réponse doit expliquer à la fois ce qui légitime une intervention et ce qui la limite.
+
+**Variante possible** — À quoi reconnaît-on que le bien-être d’une population s’est amélioré ? Cette formulation appelle une discussion des critères employés. Il faudrait expliquer pourquoi on retient tel indice et dans quel cas il pourrait donner une image trompeuse de la situation.
 
 ## Plan détaillé
 
-Le plan retenu est **dialectique** (thèse, antithèse, dépassement) : la technique se présente d'abord comme un moyen neutre au service de fins choisies, puis comme une puissance qui produit ses propres effets et nous domine, enfin comme une médiation que l'homme peut reprendre et orienter démocratiquement. Un plan purement thématique (les arts, l'industrie, le numérique) ou un plan chronologique (des Grecs à nos jours) serait moins efficace ici, parce qu'il ne ferait pas apparaître la tension propre au sujet.
+On remonte d’abord de l’aisance ressentie aux conditions qui la rendent possible. La deuxième examine ce que l’on mesure lorsqu’on veut améliorer la situation de tous. La troisième distingue ce qu’on peut garantir en commun et l’usage que chacun fait de sa liberté. Le cas de l’ouvrier en congé sert à vérifier, à la fin du parcours, la réponse donnée au problème initial.
 
-### Partie I — La technique comme moyen neutre au service de fins humaines choisies
-
-> [!INDICATION]
-> Quels auteurs définissent la technique comme un savoir-faire ordonné à une fin extérieure, et non comme une fin en soi ?
+### Partie I — De l’aisance éprouvée aux conditions qui la rendent possible
 
 > [!INDICATION]
-> Pensez à Aristote (la tekhnè dans l'Éthique à Nicomaque) et à Bacon (le Novum Organum : la connaissance des causes donne le pouvoir). Illustrez par un exemple technique daté, mis au service d'une fin débattue démocratiquement.
+> Après une longue marche, pourquoi accepter avec plaisir un premier verre d’eau et décliner l’offre d’un second ? Décrivez ce qui se passe une fois le verre posé.
+
+> [!INDICATION]
+> Quelle objection un lecteur d’Épicure pourrait-il adresser à celui qui affirme qu’une fois la soif apaisée, tout plaisir disparaît ?
 
 #### Solution
 
-- **I.1 — Aristote : la tekhnè, disposition ordonnée à une production.** Dans l'*Éthique à Nicomaque* (vers 350 av. J.-C.), toute technique est une disposition accompagnée de raison, visant une fin qui lui est extérieure : le constructeur de navires vise la navigation, le médecin la santé. La technique n'a pas de fin en elle-même ; elle est ce qu'elle vaut par la fin qu'elle sert.
-- **I.2 — Bacon : le savoir comme pouvoir ordonné aux fins humaines.** Dans le *Novum Organum* (1620), Bacon systématise l'idée que connaître les causes, c'est pouvoir sur la nature ; cette puissance reste ordonnée aux fins que les hommes se fixent collectivement.
-- **I.3 — Exemples datés de la technique comme instrument.** La machine à vapeur atmosphérique de Newcomen (1712), perfectionnée par Watt (brevet de 1769), est mise au service de l'industrie choisie par des entrepreneurs ; les vaccins à ARNm contre le Covid-19 (mis au point en 2020, déployés en France à partir de janvier 2021) illustrent une technique au service d'une fin de santé publique, débattue et décidée démocratiquement.
-- *Transition* : dans cette optique, la technique est neutre comme un couteau — mais l'expérience commune (la bombe, le smartphone) contredit cette neutralité : d'où vient cette puissance propre ?
+- **I.1 — Une aisance qui laisse l’attention libre.** La fraîcheur de l’eau attire un instant toute mon attention. Une fois désaltéré, je peux reprendre le fil d’une conversation. Le second moment vaut pour lui-même. Si tout le bien-être tenait à l’intensité de la sensation agréable, la disparition de celle-ci constituerait une perte. Or je refuse volontiers le second verre. Le signe le plus sûr de mon aisance peut être que je cesse de m’en préoccuper.
+- **I.2 — La portée de l’objection d’Épicure.** Dans la *Lettre à Ménécée*, §§ 127 à 132, Épicure examine nos désirs pour éclairer nos choix. Le plaisir que procurent des aliments simples après la privation aide à comprendre la valeur de la satisfaction des besoins. Mais le plaisir a chez lui un sens assez large pour comprendre l’absence de douleur du corps et de trouble de l’âme. Il faut donc restreindre la première distinction. Elle vaut pour le plaisir ponctuel du verre d’eau. Elle ne permet pas d’exclure toute parenté entre le bien-être et ce qu’Épicure appelle plaisir.
+- **I.3 — Une condition modeste du bonheur.** La conduite du chien qui recherche une surface fraîche autorise à se soucier de son bien-être sans lui attribuer un jugement sur la réussite de sa vie. Chez l’homme, le repos est compatible avec le chagrin. Mais la fatigue accumulée peut empêcher de prendre soin de ceux qu’on aime. On établit ainsi pourquoi le bien-être compte pour le bonheur sans suffire à le procurer.
+- *Transition.* Dans la chambre située au-dessus de l’atelier, le silence dont j’ai besoin dépend de l’heure à laquelle d’autres travaillent. La première personne ne suffit plus pour poser le problème.
 
-### Partie II — Pourtant la technique produit des effets propres qui échappent à la maîtrise
+> [!METHODE]
+> Donnez à l’auteur le moyen de contester votre première formulation. Après la lecture d’Épicure, quel adjectif faut-il ajouter à *plaisir* pour que la distinction de départ reste défendable ?
+
+### Partie II — Que signifie une amélioration du bien-être collectif ?
 
 > [!INDICATION]
-> Quels auteurs montrent que la machine, une fois produite, rétroagit sur l'homme et le domine (aliénation, arraisonnement, autonomie du phénomène technique) ?
+> Supposez que l’atelier cesse de fonctionner la nuit. Quelles conséquences faudra-t-il envisager avant de conclure que le quartier y a gagné ?
 
 > [!INDICATION]
-> Pensez à Marx (Manuscrits de 1844 ; Le Capital, Livre I), à Heidegger (« La Question de la technique », 1953) et à Ellul (La Technique ou l'Enjeu du siècle, 1954). Quels exemples datés montrent une technique qui dépasse les fins affichées ?
+> Distinguez deux difficultés. Que faut-il savoir pour comparer des satisfactions ? Une fois la comparaison admise, que peut encore contester celui qui pâtit de la décision ?
+
+> [!INDICATION]
+> Chez Tocqueville, que fait le propriétaire de la maison qu’il destinait à ses vieux jours ? Demandez-vous ce que la possession de cette maison permet de savoir de sa tranquillité.
 
 #### Solution
 
-- **II.1 — Marx : la machine comme puissance étrangère.** Dans les *Manuscrits économico-philosophiques de 1844*, le travailleur est aliéné devant l'objet qu'il a produit ; dans *Le Capital* (Livre I, 1867), la machinerie, devenue « capital mort », asservit le travail vivant : l'ouvrier n'est plus qu'un appendice de la machine.
-- **II.2 — Heidegger : l'arraisonnement (Gestell).** Dans « La Question de la technique » (1953), la technique moderne n'est plus un simple moyen : elle « somme » la nature de livrer de l'énergie, et le monde tend à n'être plus qu'un « fonds disponible » (Bestand) — fleuves, sols et hommes compris. Ellul, dans *La Technique ou l'Enjeu du siècle* (1954), décrit un « phénomène technique » autonome dont le seul critère, l'efficacité, s'impose à tous les domaines de l'existence.
-- **II.3 — Exemples datés du dépassement des fins.** Le projet Manhattan (1942-1945) et la bombe d'Hiroshima (6 août 1945) : un pouvoir de destruction que nul décideur ne maîtrise plus. Le smartphone et ses notifications (iPhone, 2007) : notre attention est organisée sans que nous en ayons décidé. Le rapport Meadows pour le Club de Rome (1972) : l'appareil industriel mondial épuise les ressources planétaires.
-- *Transition* : si la technique produit de tels effets, faut-il se résigner à la subir, ou peut-on encore la reprendre et l'orienter ?
+- **II.1 — Prendre en compte toutes les personnes touchées.** Les riverains pourraient mieux dormir, les salariés perdre une part de leurs ressources. Au chapitre IV de l’*Introduction aux principes de morale et de législation*, Bentham propose d’apprécier les conséquences d’un acte en considérant les plaisirs et les peines de chaque personne affectée. Il faudrait tenir compte, entre autres, de leur intensité, de leur durée, de leur probabilité et, à l’échelle collective, du nombre de personnes concernées. Une faible gêne répétée mérite alors examen. Le gain de cette méthode est d’obliger à considérer des effets que la seule intention d’améliorer le sort des riverains ferait négliger.
+- **II.2 — Discuter le passage à un bilan unique.** Rien n’indique d’emblée comment comparer l’inquiétude liée à une perte de salaire et la fatigue liée au bruit. Admettons pourtant que cette comparaison soit possible. Le travail de nuit permettrait, par exemple, de livrer un peu plus vite un très grand nombre de clients. Le total de leurs gains pourrait l’emporter sur la perte de sommeil de quelques riverains sans qu’aucun de ces derniers y trouve une compensation. L’objection concerne désormais la répartition des avantages. La personne qui ne dort plus a une raison de réclamer qu’on s’interroge aussi sur le minimum assuré à chacun.
+- **II.3 — Comprendre l’inquiétude au milieu du confort.** S’en tenir aux biens matériels dénombrables éviterait de comparer des sensations. On laisserait alors échapper une difficulté que Tocqueville met en évidence. Dans la société démocratique qu’il décrit, l’aisance paraît accessible et fragile. Le désir de l’acquérir se double de la crainte de la perdre ou de manquer une meilleure occasion. L’Américain qui revend sa maison en pleine construction fait voir comment le souci d’améliorer son sort peut priver de la jouissance de ce qu’on possède déjà. On peut prolonger l’analyse par l’exemple imaginaire du séjour de détente vendu à un vacancier qu’on a d’abord inquiété sur sa façon de se reposer.
+- *Transition.* Le calcul des satisfactions peut cacher le sort de certains, et l’inventaire des commodités peut manquer ce que chacun en retire. Pour autant, suffirait-il de laisser chacun se débrouiller avec ses conditions de vie ?
 
-### Partie III — Penser une maîtrise humaine et démocratique de la technique
+> [!METHODE]
+> Testez séparément les deux objections adressées au calcul. La phrase « Accordons même qu’on sache les comparer » neutralise provisoirement la première. Le lecteur peut alors vérifier que la seconde tient par elle-même.
+
+### Partie III — Garantir à chacun une possibilité réelle de se sentir bien
 
 > [!INDICATION]
-> Quels auteurs proposent de ne pas renoncer à la technique, mais de l'encadrer éthiquement et politiquement (impératif de responsabilité, distinction travail/œuvre/action, culture technique) ?
+> Une personne qui a cessé de réclamer davantage de repos a-t-elle obtenu ce dont elle avait besoin ? Imaginez deux raisons opposées qui expliqueraient son silence.
 
 > [!INDICATION]
-> Pensez à Jonas (Le Principe responsabilité, 1979), Arendt (Condition de l'homme moderne, 1958), Simondon (Du mode d'existence des objets techniques, 1958). Quels exemples concrets de régulation de la technique peut-on mobiliser ?
+> Revenez à la première matinée de congé. Que perdrait l’ouvrier si son absence était autorisée mais entraînait une perte de salaire ? Que perdrait-il si l’on fixait à sa place le programme de ses loisirs ?
 
 #### Solution
 
-- **III.1 — Jonas : un impératif catégorique pour l'âge technologique.** Dans *Le Principe responsabilité* (1979), Jonas formule : agir de telle sorte que les effets de l'action soient compatibles avec la permanence d'une vie authentiquement humaine sur Terre. La puissance technique exige une éthique de la responsabilité envers les générations futures.
-- **III.2 — Arendt : distinguer travail, œuvre et action.** Dans *Condition de l'homme moderne* (1958), Arendt distingue le travail (soumis au cycle vital), l'œuvre (qui donne au monde une durabilité) et l'action (qui se déploie dans l'espace public) : la technique doit servir l'œuvre et l'action, non réduire l'homme au seul travail. Simondon (*Du mode d'existence des objets techniques*, 1958) ajoute que connaître la machine, c'est déjà la maîtriser : d'où l'importance d'une culture technique largement partagée.
-- **III.3 — Des institutions de régulation.** Le GIEC (créé en 1988) évalue les effets climatiques ; le sommet de la Terre de Rio (1992) engage les États ; le RGPD (règlement européen 2016/679, applicable depuis le 25 mai 2018) encadre les données personnelles. La technique peut donc être instituée, débattue et régulée démocratiquement.
-- *Transition* : il reste à répondre nettement à la problématique.
+- **III.1 — Distinguer l’état présent et la liberté de le modifier.** À force de subir le bruit, on peut finir par ne plus se plaindre. Si l’on s’en tenait aux plaintes, une longue privation finirait alors par passer pour une amélioration. Pour mieux juger de la situation, Sen invite à demander quelles autres possibilités la personne possède réellement. Dans son exemple, deux personnes souffrent autant de la faim. Celle qui jeûne peut s’alimenter si elle le décide, celle qui est démunie ne le peut pas. Cette différence subsiste à souffrance supposée égale. Elle éclaire aussi la distance entre la simplicité volontaire du repas évoqué avec Épicure et une frugalité imposée.
+- **III.2 — Donner prise sur ses conditions de vie.** La loi française du 20 juin 1936 accorde aux salariés concernés, après un an de services continus, quatorze jours de congé payé. Isolez le rôle du salaire. Si une famille dépend du revenu quotidien du travail, l’autorisation de s’absenter peut rester inutilisable. La rémunération donne à cette famille une possibilité nouvelle. La valeur du congé résiste donc à la diversité des usages qu’on en fait.
+- **III.3 — Juger des effets et limiter la prétention à diriger autrui.** À l’atelier, demander qui est exposé au bruit peut faire découvrir que des ouvriers sont aussi riverains. L’aménagement des horaires ou la réduction du bruit deviennent des pistes à examiner avec eux. Il faudra encore vérifier si les personnes peuvent effectivement dormir et conserver de quoi vivre. Justifiez la priorité donnée à ces besoins. En dessous d’un certain seuil, l’épuisement empêche d’user des libertés mêmes qu’on voudrait garantir. Enfin, le salarié qui sacrifie sa matinée pour défendre ses camarades rappelle qu’une exigence de justice peut valoir à ses yeux la peine qu’elle lui coûte. On comprend à la fois ce qui justifie le droit au repos et ce qui rendrait abusif un devoir de se reposer.
+- *Retour au problème.* Deux questions permettent de contrôler la réponse. Qu’est-ce qui est devenu possible pour chacun ? Que reste-t-il libre d’en faire ? L’ouvrier à la pêche permet de répondre aux deux sans identifier son bien-être à la durée de son sommeil.
 
 ## Références et exemples
 
-| Référence ou exemple | Ce qu'il apporte | Où il sert |
+| Référence ou exemple | Ce qu’il apporte | Où il sert |
 |---|---|---|
-| Aristote, *Éthique à Nicomaque*, vers 350 av. J.-C. | La tekhnè comme disposition ordonnée à une fin extérieure | I.1 |
-| Francis Bacon, *Novum Organum*, 1620 | Connaître les causes, c'est avoir pouvoir sur la nature | I.2 |
-| Machine à vapeur de Newcomen (1712), brevet de Watt (1769) | La technique mise au service de l'industrie choisie | I.3 |
-| Vaccins à ARNm contre le Covid-19 (2020 ; déploiement en France janvier 2021) | Technique au service d'une fin de santé publique débattue | I.3 |
-| Karl Marx, *Manuscrits économico-philosophiques de 1844* ; *Le Capital*, Livre I, 1867 | Aliénation devant la machine ; la machinerie domine le travail vivant | II.1 |
-| Martin Heidegger, « La Question de la technique », 1953 | L'arraisonnement (Gestell), le fonds disponible (Bestand) | II.2 |
-| Jacques Ellul, *La Technique ou l'Enjeu du siècle*, 1954 | Le phénomène technique autonome, critère d'efficacité | II.2 |
-| Projet Manhattan (1942-1945) ; Hiroshima (6 août 1945) | Pouvoir de destruction échappant aux décideurs | II.3 |
-| iPhone (2007) et notifications | L'attention organisée par la technique | II.3 |
-| Rapport Meadows, Club de Rome, 1972 | Épuisement des ressources par l'appareil industriel | II.3 |
-| Hans Jonas, *Le Principe responsabilité*, 1979 | Impératif catégorique adapté au pouvoir technologique | III.1 |
-| Hannah Arendt, *Condition de l'homme moderne*, 1958 | Travail / œuvre / action | III.2 |
-| Gilbert Simondon, *Du mode d'existence des objets techniques*, 1958 | Connaître la machine pour la maîtriser | III.2 |
-| GIEC (1988) ; sommet de Rio (1992) ; RGPD (2016/679, applicable 25 mai 2018) | Régulation institutionnelle de la technique | III.3 |
-| ChatGPT (novembre 2022) | Ouverture contemporaine sur l'IA générative | Conclusion |
-
-**Note.** La liste officielle des œuvres au programme ENS B/L 2023 n'accompagne pas le texte lisible du sujet : rapporter ces références canoniques au programme officiel de la session.
+| Le premier matin de congé, scène imaginée | Un réveil plus matinal est compatible avec un bien-être accru. | Introduction et conclusion |
+| Épicure (341-270 av. J.-C.), *Lettre à Ménécée*, §§ 127-132 | Une fois le besoin satisfait, le plaisir peut encore consister dans la tranquillité. | I.1 et I.2 |
+| Le chien à l’ombre et la nuit de repos pendant un deuil | On peut apprécier une aisance sans juger qu’une vie est heureuse. | I.3 |
+| L’atelier et ses riverains, cas fictif | Une même décision a des effets différents sur le repos et les ressources des intéressés. | Transition de I à II, II.1, II.2, III.1 et III.3 |
+| Jeremy Bentham, *Introduction aux principes de morale et de législation* (1789), chap. IV, §§ II-VI | L’examen des conséquences oblige à compter avec chacun. L’addition soulève un problème de répartition. | II.1 et II.2 |
+| Alexis de Tocqueville, *De la démocratie en Amérique*, second volet (1840), deuxième partie, chap. X et XIII | L’espoir d’acquérir l’aisance et la crainte de la perdre rendent compte de l’intensité de sa recherche. | II.3 |
+| Amartya Sen, *Well-Being, Agency and Freedom* (1985), section VII, p. 201-202 | La faim éprouvée ne renseigne pas à elle seule sur la liberté de manger. | III.1 |
+| France, loi du 20 juin 1936 sur les congés payés | Le maintien d’un revenu rend possible l’exercice du droit au repos. | III.2 |
 
 ## Introduction et conclusion rédigées
 
 > [!INDICATION]
-> L'amorce part d'une expérience commune (l'objet technique tenu dans la main) ; les termes sont définis en montrant le présupposé du sujet (la technique comme simple moyen) ; la problématique est posée en une phrase ; le plan est annoncé — sans titre ni numérotation apparente dans le corps de la copie.
+> Essayez deux descriptions de la même matinée. La première s’en tient à ce que l’on peut chronométrer. La seconde suppose que l’on s’adresse à l’ouvrier. Quel problème leur écart fait-il apparaître ?
 
 > [!INDICATION]
-> Pour la conclusion, rappelez d'abord la réponse à la problématique, puis ouvrez sur un exemple contemporain daté.
+> Pour conclure, reprenez le geste initial. Que savez-vous désormais de l’ouvrier en congé qu’un observateur de son seul emploi du temps ne pourrait pas deviner ?
 
 #### Solution
 
-**Introduction** : « Nous tenons chaque jour un objet technique dans la main : le smartphone, présenté par Apple en janvier 2007, concentre dans la paume des siècles de savoir-faire accumulés. Chacun croit pouvoir s'en servir comme d'un simple outil, au même titre qu'un marteau. Pourtant la technique ne cesse de nous surprendre par ses effets propres : elle transforme le travail, bouleverse les paysages, menace jusqu'au climat. Faut-il dès lors concevoir la technique comme un moyen neutre, que l'homme disposerait librement au service de ses fins, ou comme une puissance autonome qui rétroagit sur nous et nous domine ? Le mot désigne d'abord un savoir-faire ordonné à une fin : le grec tekhnè nomme cette disposition à produire selon une règle vraie, par exemple la médecine, qui vise la santé. Mais la technique moderne semble échapper à cette définition purement instrumentale. Nous verrons d'abord en quel sens la technique reste un moyen neutre au service de fins humaines choisies ; nous montrerons ensuite qu'elle produit des effets propres qui échappent à notre maîtrise ; nous nous demanderons enfin comment une maîtrise humaine et démocratique de la technique reste possible. »
+**Introduction**
 
-**Conclusion** : « La technique n'est donc ni un simple moyen neutre, ni une puissance purement étrangère qui nous dominerait malgré nous : c'est une médiation que l'homme produit, qui rétroagit sur lui, et que l'homme peut à son tour reprendre et orienter. Le débat ne porte pas sur une essence bonne ou mauvaise de la technique, mais sur la question suivante : quelle technique voulons-nous, dans quelles institutions et pour quelles fins ? L'apparition des intelligences artificielles génératives, avec le lancement de ChatGPT en novembre 2022, relance aujourd'hui cette question avec une acuité nouvelle : jusqu'où confier à la technique des décisions qui nous concernent en propre ? »
+Le premier matin de ses congés, un ouvrier se lève une heure plus tôt que les jours où il va à l’usine. Il a décidé d’aller à la pêche. Il a donc attendu de pouvoir dormir aussi longtemps qu’il le souhaitait pour écourter sa nuit. Pourtant, assis au bord de l’eau, il se dit qu’il y a longtemps qu’il ne s’est senti aussi bien. Serait-ce donc une erreur de compter le droit au repos parmi les conquêtes qui ont amélioré le bien-être des travailleurs ?
+
+On parle du bien-être aussi naturellement pour désigner l’aisance que l’on éprouve que pour apprécier les conditions dans lesquelles on vit. Or il semble que, pour juger de la première, il faille s’en remettre à celui qui l’éprouve, tandis que les secondes peuvent faire l’objet de décisions qui engagent tout le monde. Comment faire du bien-être de chacun une fin commune sans décider à sa place de ce qui lui convient ? Il faut d’abord comprendre ce que nous éprouvons quand nous nous sentons bien. Nous chercherons alors ce qui nous autorise à parler d’une amélioration du bien-être collectif et ce qui peut rendre cette ambition trompeuse. Nous pourrons enfin déterminer ce que nous pouvons nous garantir les uns aux autres.
+
+**Conclusion**
+
+Le bien-être est cette aisance que nous éprouvons lorsque nos conditions de vie nous conviennent assez pour que nous puissions vaquer à ce qui nous importe. Nous pouvons en faire une fin commune parce que nous dépendons les uns des autres jusque dans la satisfaction de besoins aussi intimes que celui de dormir. Il nous revient de rendre le repos réellement possible pour chacun et d’écouter les premiers intéressés pour savoir si nous y parvenons. Cette responsabilité trouve sa limite dans la liberté de chacun de préférer parfois une fatigue à un confort. Le premier matin de ses congés, l’ouvrier a gagné quelque chose de précis. Il aurait pu rester au lit. C’est aussi pour cela qu’il fait si bon se lever.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> **Le catalogue technique.** Un développement sur le fonctionnement des machines, le nucléaire ou Internet, sans questionnement philosophique, est hors sujet. Chaque exemple doit servir un argument (moyen, effet propre, régulation), pas illustrer un chapitre de cours.
+> **Changer de sujet dès la définition.** Remplacez provisoirement *bien-être* par *bonheur* dans un paragraphe. Si rien ne change à l’argument, revenez à une situation où l’on peut se sentir bien sans se dire heureux.
 
 > [!PIEGE]
-> **Oublier le présupposé du sujet.** Tenir pour évident que la technique est « un moyen » ou au contraire « un danger », sans interroger cette évidence, reste descriptif. Toujours poser la question : la technique aurait-elle des effets propres, même quand personne ne vise ces effets ?
+> **Réduire le problème à une disposition d’esprit.** Un habitant qui ne se plaint plus du bruit dort-il mieux ? Décrivez aussi ce qui a changé ou ce qui demeure dans sa chambre, ses horaires ou son quartier.
 
 > [!PIEGE]
-> **Le manifeste pour ou contre le progrès.** Une copie qui conclut « la technique est bonne/mauvaise » sans problématisation ni régulation possible est un pamphlet, pas une dissertation. La troisième partie doit montrer que l'orientation démocratique de la technique est pensable et déjà engagée.
+> **Confondre l’auteur et l’objection qu’on lui adresse.** Bentham donne une méthode d’évaluation. C’est la copie qui lui demande si un gain total suffit à justifier la situation de ceux qui y perdent. De même, le séjour de détente est un prolongement contemporain de la réflexion de Tocqueville.
 
 > [!PIEGE]
-> **La numérotation apparente du plan** (I., 1), 2)) dans le corps de la copie est proscrite et sanctionnée par les jurys des épreuves de dissertation BCE : le plan se lit dans l'annonce de l'introduction et dans les transitions.
+> **Transformer un bien en obligation.** Que le repos soit précieux ne signifie pas qu’il faille toujours le préférer à l’effort. Si l’on appelle bien-être tout ce pour quoi quelqu’un se décide, comment pourra-t-on encore comprendre qu’il y renonce par devoir ?
 
 > [!JURY]
-> Aucun rapport de jury de cette épreuve BCE B/L 2023 n'a été consulté ici. De façon générale, les rapports BCE des dissertations (rapports 2025, cf. `docs/BAREME-DISSERTATION.md`) attendent : des définitions qui servent la réflexion, une problématique distincte de l'intitulé et effectivement traitée (« Problématiser le sujet est le défi majeur de l'épreuve de dissertation pour les candidats », rapport ESH 2025), un plan cohérent justifié par la problématique — le jury ne corrige pas d'après un « corrigé type » — des références exactes (auteur, titre, date) et des exemples précis, datés, exploités. Le rapport 2025 de culture générale rapporte à ce titre que « les précédents rapports de jury, qui font loi, stipulent que cette pratique est proscrite et qu'elle entraînera des sanctions » au sujet de la numérotation apparente.
+> Le rapport HEC Paris de la session 2023 (B/L, p. 2-5) recommande de partir de l’usage ordinaire du mot composé. Il relève les confusions avec le bonheur et le plaisir ainsi que l’oubli du corps et des conditions matérielles. Il valorise notamment les copies qui discutent la mesure du bien-être, sa place dans les sociétés contemporaines ou les raisons de limiter sa recherche. Ces pistes laissent le choix du plan et des auteurs.
 
 ## Rappels de cours
 
-- **La tekhnè chez Aristote.** *Éthique à Nicomaque* (vers 350 av. J.-C.) : la tekhnè est une disposition vraie accompagnée de raison, ordonnée à une production qui lui est extérieure (médecine, navigation, stratégie). La technique se distingue ainsi de la simple habitude et de la science théorique : elle vise un faire.
-- **La science comme pouvoir.** Francis Bacon, *Novum Organum* (1620) : le nouvel organe des sciences vise à « commander à la nature », la connaissance des causes fondant le pouvoir technique — pouvoir qui reste ordonné aux fins que les hommes se fixent.
-- **La révolution industrielle.** Machine à vapeur de Newcomen (1712), perfectionnée par Watt (brevet de 1769) : la machine entre dans l'usine et transforme le travail humain.
-- **Marx : l'aliénation et la machinerie.** *Manuscrits économico-philosophiques de 1844* : le travail aliéné devant le produit qui devient puissance étrangère ; *Le Capital* (Livre I, 1867) : la grande industrie fait de la machine un « capital mort » qui domine le travail vivant.
-- **Heidegger : le Gestell.** « La Question de la technique » (1953) : la technique moderne est un « arraisonnement » (Gestell) qui somme la nature de livrer de l'énergie ; le monde devient « fonds disponible » (Bestand). Ellul, *La Technique ou l'Enjeu du siècle* (1954) : le phénomène technique autonome, régi par le seul critère d'efficacité.
-- **Jonas, Arendt, Simondon.** *Le Principe responsabilité* (1979) : impératif catégorique pour l'âge technologique (préserver une vie authentiquement humaine). *Condition de l'homme moderne* (1958) : travail, œuvre, action — la technique doit servir l'œuvre et l'action. *Du mode d'existence des objets techniques* (1958) : la technicité n'est pas l'aliénation ; la connaissance de la machine fonde sa maîtrise.
-- **La régulation contemporaine.** GIEC (1988), sommet de la Terre de Rio (1992), RGPD (règlement 2016/679, applicable 25 mai 2018) : des institutions qui encadrent les effets de la technique ; lancement de ChatGPT (novembre 2022) comme fait contemporain relançant le débat.
+- **Désir et plaisir.** Chez Épicure, la distinction entre le naturel et le vain porte sur les désirs. Parmi les désirs naturels, certains sont nécessaires, d’autres non. Appliquer ce classement aux plaisirs fausserait la lecture du texte.
+- **Utilité et répartition.** Dans le calcul proposé par Bentham, l’étendue désigne le nombre de personnes affectées. Elle ne dit rien, à elle seule, de la gravité des effets pour chacune. Bentham précise que la démarche sert de guide, sans exiger qu’on mène un calcul exact avant chaque décision.
+- **Égalité des conditions.** Chez Tocqueville, le recul des barrières héréditaires rend imaginable un changement de situation. Des écarts de fortune subsistent et nourrissent les comparaisons. C’est ce rapport entre les possibilités espérées et l’aisance acquise qui explique l’inquiétude.
+- **Liberté réelle.** La *capabilité*, au sens de Sen, désigne l’ensemble des possibilités de vie effectivement ouvertes à une personne. Pour l’appliquer au congé, distinguez la ressource dont dispose le salarié, les usages qu’il peut réellement en faire et celui qu’il choisit. Disposer de temps libre ne garantit encore à personne une matinée heureuse.
 
 ## Bilan
 
-- **Méthode à retenir** : pour une notion entre guillemets, définir chaque sens du terme en exhibant le présupposé du sujet, borner (époques, disciplines), construire une problématique qui met ce présupposé en tension, choisir un plan dialectique quand la notion est conflictuelle, illustrer chaque argument par une référence exacte (auteur, titre, date) et un exemple précis et daté, conclure en répondant à la problématique puis en ouvrant.
-- **Forme** : introduction (amorce, définitions, problématique, annonce du plan), développement sans numérotation apparente, transitions entre les parties, conclusion (réponse puis ouverture) ; titres d'œuvres en italique, dates exactes, correction de la langue soignée.
-- **Notions et références à revoir** : la tekhnè (Aristote), le savoir comme pouvoir (Bacon), l'aliénation et la machinerie (Marx), le Gestell et le Bestands (Heidegger), le phénomène technique (Ellul), l'impératif de responsabilité (Jonas), travail/œuvre/action (Arendt), la culture technique (Simondon), la régulation (GIEC, Rio, RGPD).
-- **Sujets voisins** : « La répétition » (BCE B/L, dissertation philosophique HEC, session 2018, corrigé publié dans ce dépôt) ; « La reconnaissance » (même épreuve, session 2019, corrigé publié dans ce dépôt) ; « La résistance du réel » (sujet n° 2, BCE BEL, dissertation philosophique, session 2026).
-- **Limite** : le libellé exact du sujet 2023 n'est pas relisable dans l'extraction texte locale (en-tête seul, code 260) — la notion « La technique » est un libellé de travail non confirmé ; voir la revue avant toute publication.
+- **Méthode à retenir.** Partez d’un emploi courant, faites varier une circonstance, puis formulez l’objection que la variation fait surgir. À la même heure, on peut se lever pour obéir à un horaire ou pour profiter d’une matinée libre.
+- **Forme.** Faites apparaître le plan dans l’annonce et les transitions. À la relecture, vérifiez que la conclusion répond à la question posée et que chaque exemple a fait avancer la discussion.
+- **Pour s’entraîner.** Reprenez le cas de l’atelier en supposant que tous les riverains sont salariés de l’entreprise. La difficulté de comparer le revenu et le repos subsiste-t-elle ? Quels éléments faudra-t-il encore connaître pour juger de leur bien-être ?
