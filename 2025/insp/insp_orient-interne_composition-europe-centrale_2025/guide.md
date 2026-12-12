@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 « Frontières politiques et frontières linguistiques en Europe centrale. » Il s’agit de la première épreuve d’admissibilité du concours interne de la voie Orient, section Europe centrale : **une composition en cinq heures, coefficient 3**. La page de sujet ne comporte ni dossier documentaire, ni carte à commenter, ni longueur imposée. Le plan présenté ici est un plan possible, non un plan officiel.
@@ -26,7 +28,7 @@ Une répartition possible des cinq heures : **30 minutes** pour définir et dél
 
 **Frontières linguistiques.** Au sens dialectologique, une *isoglosse* délimite l’extension d’un trait particulier, par exemple une prononciation. Les isoglosses ne se recouvrent pas toujours : entre deux langues standard peuvent s’intercaler des parlers de transition. Dans une géographie sociale des langues, on cherchera plutôt où une langue est majoritaire, dans quels milieux elle s’emploie et à quelles conditions elle se transmet. Dans une géographie institutionnelle, on cherchera où elle ouvre des droits. Il peut y avoir transition entre parlers apparentés, mais aussi coexistence locale de langues fort différentes : le slovaque est une langue slave, le hongrois une langue ouralienne, ce qui n’empêche pas un habitant du sud de la Slovaquie de pratiquer les deux.
 
-**Europe centrale.** Le sujet ne prescrit pas de liste de pays. Un noyau associant Pologne, pays tchèques et slovaques et Hongrie fournit des cas comparables. Il faut aussi se placer sur les deux versants des frontières étudiées : les règlements concernant la Pologne engagent l’Allemagne ; l’histoire des usages du hongrois engage la Roumanie. L’Autriche des Habsbourg et la Pologne-Lituanie donnent de la profondeur à l’analyse sans qu’il soit nécessaire de raconter toute l’histoire de ces États. Le parcours va des héritages dynastiques aux situations observables à l’horizon de la session 2025.
+**Europe centrale.** L’INSP fixe la liste des pays de la section. Le candidat peut choisir ses exemples dans cette aire sans traiter tous les pays. Un noyau associant Pologne, pays tchèques et slovaques et Hongrie fournit des cas comparables. Il faut aussi se placer sur les deux versants des frontières étudiées : les règlements concernant la Pologne engagent l’Allemagne ; l’histoire des usages du hongrois engage la Roumanie. L’Autriche des Habsbourg et la Pologne-Lituanie donnent de la profondeur à l’analyse sans qu’il soit nécessaire de raconter toute l’histoire de ces États. Le parcours va des héritages dynastiques aux situations observables à l’horizon de la session 2025.
 
 **Le pluriel et la conjonction.** Le sujet ne demande ni un inventaire des langues ni une chronologie des traités. Il faut expliquer une relation dans les deux sens. Une mobilisation au nom d’une langue peut peser sur un tracé ; l’État dont dépend ensuite une commune décide quelle langue ses écoles enseignent et dans quelle langue ses tribunaux rendent leurs décisions. Une même frontière peut donc être, à deux moments différents, la conséquence puis la cause d’une différenciation.
 
@@ -133,7 +135,7 @@ Le plan suit trois opérations, et pas seulement trois périodes : **constituer 
 ## Pièges à éviter
 
 > [!PIEGE]
-> **Employer les États actuels à contretemps.** En 1920, des magyarophones deviennent minoritaires en *Tchécoslovaquie*, dans le sud de l’*actuelle Slovaquie*. En 1993, ce n’est pas une nouvelle norme slovaque qui apparaît, mais un État slovaque indépendant. Dater le sujet du verbe évite ces deux erreurs.
+> **Employer les États actuels à contretemps.** En 1919, des magyarophones du sud de l’*actuelle Slovaquie* vivent déjà sous l’autorité de la *Tchécoslovaquie*. Le traité de Trianon, signé en 1920 et entré en vigueur en 1921, entérine ce rattachement. En 1993, ce n’est pas une nouvelle norme slovaque qui apparaît, mais un État slovaque indépendant. Dater le sujet du verbe évite ces deux erreurs.
 
 > [!PIEGE]
 > **Prêter aux locuteurs la politique conduite en leur nom.** À Munich, écrire que *le régime nazi invoque* les Allemands des Sudètes. Dire que la langue allemande « exigeait » leur rattachement efface l’acteur politique et prête à des populations diverses une volonté unique.
