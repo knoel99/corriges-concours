@@ -141,7 +141,7 @@ $$(M_t p^2 + f_2 p)\,X = T_c$$
 
 En éliminant $T_c$ et $X_c$, avec $V_x = pX$ :
 
-$$\boxed{H(p) = \frac{V_x(p)}{C_m(p)} = \frac{R_P\,K_{eq}}{a_0 + a_1 p + a_2 p^2 + a_3 p^3}}$
+$$\boxed{H(p) = \frac{V_x(p)}{C_m(p)} = \frac{R_P\,K_{eq}}{a_0 + a_1 p + a_2 p^2 + a_3 p^3}}$$
 
 avec :
 
