@@ -4,102 +4,135 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de **contraction de texte** de la filière **ECE** du concours **BCE**, session **2020**, **code sujet 303**, conçue par **HEC Paris** : le dossier comporte **un seul texte** à contracter (7 pages selon les marqueurs « 1/7 » à « 7/7 »).
 
-**Consignes** (code 303, rappelées du corrigé de la même épreuve déposé dans ce dépôt, session 2019 ; à re-vérifier sur la page 1 du PDF original) : contraction en **400 mots avec une tolérance de 5 %**, soit entre $380$ et $420$ mots ; copie **impersonnelle**, entièrement rédigée, **jalonnée tous les 50 mots** (`(50)`, `(100)`…), terminée par la ligne `*(N mots)*` ; **durée 3 heures**.
+La page 1 fixe la durée à **3 heures** et demande de résumer le texte en **400 mots avec une tolérance de 5 %**, soit entre $380$ et $420$ mots. La copie doit être **impersonnelle**, entièrement rédigée et **jalonnée tous les 50 mots** (`(50)`, `(100)`…). Indiquer le nombre total de mots en fin de copie.
 
 **Gestion du temps** (pour 3 h) : environ 45 min de lecture analytique, 30 min de plan et de répartition des mots, 75 min de rédaction, 30 min de relecture du sens et du décompte.
 
 **Difficulté** : la contraction pénalise la paraphrase et la juxtaposition d’exemples ; elle récompense la reformulation de la thèse et des articulations logiques, et un décompte exact.
 
-**Limite de la source** : `sujet.txt` (239 octets) ne contient que la page de garde (code 303, marqueurs « Tournez la page S.V.P. » des pages 1/7 à 7/7, cartouche « IMPRIMERIE NATIONALE – 20 1083 – D’après documents fournis ») ; le PDF (6 372 562 octets) est un binaire non extractible avec les outils de lecture seule de cette session (pas d’exécution, pas d’OCR). Le texte à contracter n’est **pas lisible** : ce guide donne donc la **méthode complète** et les éléments déductibles, sans rien inventer (la limite est signalée dans la revue). Le plan proposé ci-dessous est un plan de travail possible, non imposé.
+Le plan proposé ci-dessous est un plan de travail possible, non imposé. Il faut distinguer les étapes de la leçon et les différents pouvoirs qu’Antoine Compagnon attribue à la littérature au cours de son exposé.
 
 ## Analyse du dossier
 
-### Document 1 — Auteur, titre et date non lisibles ici (texte source non extractible)
+### Document 1 — Antoine Compagnon, *La littérature, pour quoi faire ?* (2006)
 
 > [!INDICATION]
-> Un dossier de contraction ne comporte qu’un seul document ; la référence imprimée en tête de sujet (auteur, titre, source, nombre de mots du texte) se vérifie d’abord sur le PDF original.
+> Comparer la citation de Zola qui ouvre l’extrait et les vers de Dante qui le ferment. Quel mot de la traduction en note 13 fait écho au premier paragraphe ?
 
 > [!INDICATION]
-> Ici, `sujet.txt` se réduit à la page de garde et le PDF est un binaire non extractible en lecture seule : aucune lecture du texte n’est possible sans exécution ni OCR.
+> Page 6, repérer le moment où Compagnon récapitule sa démonstration. Pourquoi la réflexion se poursuit-elle après cette récapitulation ?
 
 #### Solution
 
-Le dossier se réduit à un seul texte, dont la référence (auteur, titre, date) figure normalement en première page du sujet imprimé ; elle n’est pas extractible dans cette session. Restent vérifiables : le code 303, la session 2020, la filière ECE, l’épreuve conçue par HEC, le cartouche « IMPRIMERIE NATIONALE – 20 1083 », les consignes de longueur et de forme. La thèse, le mouvement de l’argumentation, les notions-clés, le ton et le genre du texte ne sont pas déductibles d’une page illisible : rien n’est inventé ici.
+La référence figure à la fin de la page 7. Il s’agit de la leçon inaugurale d’Antoine Compagnon au Collège de France en 2006, reproduite dans l’édition Pluriel de 2018, p. 32 à 55. Les questions adressées à l’auditoire et les objections rapportées donnent à l’exposé le ton d’une enquête.
+
+La **connaissance** relie les deux extrémités du texte. Au début, les lettres rivalisent avec les sciences pour expliquer la vie. À la fin, les vers que Primo Levi récite à un compagnon de captivité associent la recherche du savoir à celle de la vertu. Entre les deux, Compagnon examine ce que la littérature peut enseigner, réparer ou révéler. Il montre que même les écrivains qui lui refusent toute mission lui conservent un statut singulier.
 
 ## Problématique
 
 > [!INDICATION]
 > Dans une contraction, la problématique est celle du texte lui-même : la repérer aux premières et aux dernières lignes, et la formuler comme la question à laquelle le texte répond.
 
+> [!INDICATION]
+> Comparer les deux objections. Qui conteste d’abord l’autorité des lettres ? Qui refuse ensuite de leur assigner une tâche ?
+
 #### Solution
 
-Non déductible ici, le texte étant illisible. Méthode : au brouillon, noter la question à laquelle le texte répond (hors décompte des mots, sous la forme « … ? ») ; la contraction épouse ensuite cette question sans la citer dans la copie.
+**Quels pouvoirs reconnaître à la littérature quand les sciences lui disputent la connaissance de l’homme et que certains écrivains contestent son utilité ?**
+
+Cette question relie la concurrence entre les disciplines à la contestation de toute utilité de l’art. Elle sert à préparer la contraction et reste hors décompte. Dans le résumé, la question plus brève à la fin du premier mouvement reprend le tournant de la page 2.
 
 ## Plan détaillé
 
 La contraction suit **l’ordre et le mouvement du texte**, découpé en deux ou trois parties ; la répartition des 400 mots est proportionnée à l’importance de chaque mouvement.
 
-| Mouvement | Contenu attendu | Mots visés (exemple de répartition) |
-|---|---|---:|
-| I | thèse et amorce du texte | 150 |
-| II | développement et exemples | 150 |
-| III | bilan et dernière idée du texte | 100 |
+| Mouvement | Pages du sujet | Idée directrice | Mots | Cumul |
+|---|---|---|---:|---:|
+| I | 1 et 2 | Pourquoi défendre le savoir littéraire ? | 90 | 90 |
+| II | 2 à 6 | Instruire, réunifier l’expérience, dépasser les limites de la langue | 210 | 300 |
+| III | 6 et 7 | Le refus de toute utilité et le témoignage de Levi | 100 | 400 |
 
-Le découpage exact dépend du texte lu ; le tableau ci-dessus illustre la méthode (400 mots au total).
+Les trois passages rédigés ci-dessous forment la contraction du corrigé brut. Les repères se suivent d’un passage à l’autre.
 
-### Partie I — Premier mouvement du texte (thèse et amorce)
+### Partie I — Faut-il opposer les lettres aux sciences ?
 
 > [!INDICATION]
-> Repérer la thèse dès les premières lignes et la reformuler en une seule phrase, sans citation.
+> Relever les marques de doute qui accompagnent l’idée d’une victoire des sciences. Quel rôle joue l’histoire de l’enseignement en France ?
 
 > [!INDICATION]
 > Pour chaque exemple de ce mouvement, noter sa fonction : illustre-t-il, nuance-t-il, s’oppose-t-il ?
 
 #### Solution
 
-- **I.1 — Thèse** : une phrase reformulée, à la troisième personne, qui rend la question du texte et sa réponse.
-- **I.2 — Exemples** : conservés s’ils portent l’argument, réduits à leur idée sinon.
-- *Transition* : reprendre le connecteur logique du texte (or, mais, ainsi, en sorte que…).
+- **I.1 — Une rivalité historique.** Zola place les œuvres au-dessus des traités savants. Bonald annonce la domination des sciences. Aux deux cultures opposées par Snow, Lepenies ajoute celle des sociologues. Le conditionnel employé page 2 invite à examiner la perte supposée de l’autorité des lettres.
+- **I.2 — Un partage discutable.** En France, les réformes de 1852 et de 1902 ont accentué la séparation. L’inversion des rôles la relativise. Des littéraires cherchent à retrouver leur autorité en imitant les sciences, tandis que des scientifiques défendent les humanités.
+- **Transition.** La menace qui pèse désormais sur l’enseignement du français conduit à réexaminer les raisons de lire.
 
-### Partie II — Deuxième mouvement (développement)
+**Proposition rédigée (90 mots)**
+
+La conviction que les grandes œuvres éclairent mieux la vie que les traités savants a longtemps justifié la lecture et l’étude des lettres. Les sciences de la nature, puis les sciences humaines, semblent leur avoir ravi cette autorité. Or la séparation des deux cultures ne va pas de soi. (50) En France, l’école a creusé le fossé. Des écrivains ont même emprunté aux sciences leurs méthodes, tandis que des savants défendaient les humanités. Alors que les réformes scolaires touchent désormais le français, quels pouvoirs invoquer pour défendre la littérature ?
+
+### Partie II — Quels pouvoirs a-t-on reconnus à la littérature ?
 
 > [!INDICATION]
-> Suivre la progression logique du texte plutôt que le découpage en paragraphes si le texte en change.
+> Repérer ce qui change entre Aristote, les Lumières et les modernes. Quel problème la littérature est-elle censée résoudre à chaque étape ?
 
 > [!INDICATION]
 > Quand les exemples se multiplient, n’en garder que ceux qui servent la thèse et fondre les autres dans une formule générale.
 
 #### Solution
 
-- **II.1 — Idées directrices** : une phrase par articulation logique, dans l’ordre du texte.
-- **II.2 — Exemples** : leur fonction argumentative, pas leur récit.
-- *Transition* : marquer le tournant du raisonnement.
+- **II.1 — Instruire par le plaisir (p. 2 et 3, 60 mots).** À la suite d’Aristote, distinguer l’apprentissage par la représentation et la purification des passions. Le raisonnement de Prévost explique le rôle moral du roman. Les règles abstraites s’appliquent difficilement et le hasard limite l’expérience de chacun. Les aventures racontées fournissent des exemples que le lecteur peut adapter à son cas. Chez Ricœur, la mise en récit du temps vécu conditionne la connaissance de soi.
+- **II.2 — Libérer et réunir (p. 3 et 4, 87 mots).** Les Lumières font de la lecture un exercice d’autonomie. L’oppression donne à la littérature une occasion de résister, d’où l’hypothèse paradoxale de son affaiblissement en démocratie. Pour les romantiques, la gratuité de l’art restaure une unité perdue avec la division du travail. Ce remède peut aussi créer une dépendance. Enfin, quand l’école mobilise les lettres au service de la nation, le refus de cette mission confirme le désintéressement qui fondait la confiance dans leur vertu.
+- **II.3 — Remédier aux limites de la langue (p. 4 à 6, 63 mots).** Pour Bergson, les catégories du langage découpent artificiellement la continuité du vécu. Proust fait éprouver au lecteur le retour du passé à la faveur d’une sensation. Pour Foucault, la littérature échappe au régime des autres discours. Pour Barthes, elle déjoue ce que la langue oblige à dire.
+- **Transition.** Page 6, la récapitulation des trois pouvoirs introduit la question de leurs abus.
 
-### Partie III — Dernier mouvement (bilan du texte)
+**Proposition rédigée (210 mots)**
+
+Lire enrichit la vie et passe pour rendre chacun meilleur. (100) Selon Aristote, la fiction instruit par le plaisir de la représentation et purifie les passions. Les principes moraux restent trop généraux et l’expérience trop aléatoire pour guider la conduite. Le roman y supplée par des exemples concrets. En organisant le temps vécu, le récit permet même de se connaître. (150)
+
+Pour les Lumières, la littérature affranchit le lecteur des tutelles, notamment religieuses. La persécution révèle sa force de contestation, que la démocratie pourrait paradoxalement affaiblir. Pour les romantiques, la gratuité de l’art rétablit les liens que la division du travail a rompus et réconcilie la conscience avec le monde. (200) Mais ce remède peut intoxiquer et remplacer la religion. L’école républicaine fait des lettres une morale commune. En récusant cette mission, la doctrine de l’art pour l’art confirme le désintéressement qui fonde leur crédit.
+
+Les modernes attendent de la littérature qu’elle remédie aux insuffisances du langage. (250) En bousculant les usages, les écrivains restituent le mouvement que les concepts figent et révèlent des émotions longtemps ignorées faute de mots. Chez Proust, le romancier fait comprendre la mémoire involontaire qui déroute le philosophe. Même Foucault et Barthes reconnaissent aux lettres le privilège de déjouer les contraintes du discours. (300)
+
+### Partie III — Que reste-t-il quand les écrivains récusent ces pouvoirs ?
 
 > [!INDICATION]
-> La conclusion du texte se retrouve souvent dans ses dernières lignes ; la reformuler sans la recopier.
+> Examiner le conditionnel dans le passage sur Blanchot. Quel lien le quatrième pouvoir entretient-il avec le précédent ?
+
+> [!INDICATION]
+> Comparer les deux dernières évocations d’Auschwitz. À quel moment la réflexion passe-t-elle de ce qu’on peut écrire après le camp à ce qu’on pouvait y réciter ?
 
 #### Solution
 
-- **III.1 — Bilan** : la réponse du texte à sa question, reformulée.
-- **III.2 — Ouverture** : la dernière idée du texte, s’il en a une.
+- **III.1 — Le refus de servir.** Les usages injustes de la littérature expliquent le repli sur l’œuvre seule. Chez Blanchot, la neutralité absolue soustrait encore les lettres aux contraintes communes. Ce quatrième pouvoir pourrait donc prolonger le troisième. Pour Barthes, la littérature permet encore de respirer. Même la lecture qui fait passer le temps peut se révéler dangereuse.
+- **III.2 — La portée de la scène finale.** Adorno et Blanchot mettent en cause la possibilité même d’écrire après Auschwitz. Les œuvres de Celan et de Beckett témoignent d’une écriture qui continue sans promettre de rédemption. À cette objection répond le geste de Primo Levi dans *Si c’est un homme*. En récitant à son compagnon le chant d’Ulysse de Dante, il rappelle leur commune vocation à la vertu et au savoir.
+
+**Proposition rédigée (100 mots)**
+
+Ces trois pouvoirs ayant parfois servi l’injustice, certains écrivains dénient aux lettres toute utilité. La neutralité selon Blanchot préserve cependant l’exception littéraire. Ce quatrième pouvoir pourrait donc porter le troisième à sa limite. Sans guider, la littérature laisse respirer. Même comme divertissement, la lecture reste un jeu dangereux. (350)
+
+Pour Adorno et Blanchot, la littérature paraît vaine, voire coupable, après Auschwitz puisqu’elle n’a pas empêché la barbarie. Elle survit sans prétendre consoler ni racheter l’horreur. Pourtant, au camp, Levi récite Dante à son compagnon et lui rappelle la vocation humaine à la vertu et au savoir. (400)
+
+*(400 mots)*
 
 #### Rappels de cours — méthode de la contraction et décompte des mots
 
 **Principe.** La contraction reformule le texte à la place de l’auteur : pas de « l’auteur dit », pas de citation entre guillemets, pas d’avis personnel, aucune connaissance extérieure au texte. Elle conserve l’ordre des idées, les articulations logiques et la thèse.
 
-**Lecture.** Repérer la thèse, les connecteurs logiques, le rôle de chaque exemple ; le nombre de mots du texte source, imprimé en tête de sujet, calibre le taux de réduction (400 mots demandés ici).
+**Lecture.** Repérer la thèse, les connecteurs logiques et le rôle de chaque exemple. À la jonction des pages 6 et 7, le « Mais » qui précède la scène du camp porte le dernier retournement.
 
-**Plan.** Deux ou trois mouvements suivant le texte ; répartir les 400 mots au prorata de l’importance de chaque mouvement (exemple : 150 / 150 / 100).
+**Plan.** Répartir les 400 mots selon l’importance des mouvements. Dans la proposition ci-dessus, les trois paragraphes du deuxième mouvement comptent respectivement 60, 87 et 63 mots.
 
 **Rédaction.** Phrases courtes, connecteurs conservés, exemples réduits à leur idée ; jalons `(50)`, `(100)`… tous les 50 mots.
 
-**Décompte (convention des jurys BCE).** Un mot est une suite de lettres ou de chiffres ; **l’apostrophe coupe** (« l’homme » = 2 mots, « aujourd’hui » = 2), **le trait d’union ne coupe pas** (« peut-être » = 1) ; un nombre ou une date compte pour un mot ; chaque nom d’auteur du dossier compte pour un mot, prénom compris. Hors décompte : le titre, l’avertissement, la signature, les séparateurs `* * *`, les repères de décompte (`//`, `(50)`…) et la ligne `*(N mots)*`. Pour un résumé de texte, la ligne `**Problématique**` est hors décompte.
+**Convention de décompte retenue ici.** Un mot est une suite de lettres ou de chiffres ; **l’apostrophe coupe** (« l’homme » = 2 mots, « aujourd’hui » = 2), **le trait d’union ne coupe pas** (« peut-être » = 1) ; un nombre ou une date compte pour un mot ; chaque nom d’auteur du dossier compte pour un mot, prénom compris. Hors décompte : le titre, l’avertissement, la signature, les séparateurs `* * *`, les repères de décompte (`//`, `(50)`…) et la ligne `*(N mots)*`. Pour un résumé de texte, la ligne `**Problématique**` est hors décompte.
 
 **Tolérance.** 5 % autour de 400 mots, soit l’intervalle $[380\,;\,420]$ ; la copie s’achève par `*(N mots)*`.
 
@@ -115,12 +148,11 @@ Le découpage exact dépend du texte lu ; le tableau ci-dessus illustre la méth
 > Décompte : l’apostrophe coupe (« l’homme » = 2), le trait d’union ne coupe pas (« peut-être » = 1) ; un nombre ou une date vaut 1 mot. Ne pas oublier la ligne `*(N mots)*` en dernière ligne.
 
 > [!PIEGE]
-> Ici, le texte source étant illisible (page de garde seule dans `sujet.txt`, PDF binaire non extractible), ne fabriquer aucune contraction, aucun auteur, aucun exemple : la méthode ci-dessus s’applique dès que le texte est lisible.
+> Présenter le recul des lettres en démocratie comme une hypothèse. De même, l’exemple de Primo Levi ne permet pas d’affirmer que la littérature efface l’horreur des camps.
 
 ## Bilan
 
 - **Méthode à retenir** : lire pour la thèse et les articulations, planifier deux ou trois mouvements dans l’ordre du texte, reformuler à la troisième personne sans citer, jalonner tous les 50 mots, annoncer `*(N mots)*`, respecter 400 mots ± 5 %.
 - **Gestion du nombre de mots** : répartir les 400 mots avant de rédiger, vérifier les jalons en relisant, recompter les tranches indépendamment.
-- **Prérequis à revoir** : repérage des connecteurs logiques, reformulation, décompte des mots selon la convention des jurys BCE.
-- **Sujets voisins** : toutes les contractions de texte BCE (ECS/ECE, code 303) et les résumés de texte ECRICOME suivent la même méthode.
-- **Limite de cette session** : texte à contracter illisible (`sujet.txt` = page de garde de 239 octets ; PDF de 6 372 562 octets, binaire non extractible en lecture seule) — voir la revue ; aucune contraction n’a été inventée.
+- **Prérequis à revoir** — repérage des connecteurs logiques, reformulation et décompte des mots.
+- **Vérification du résumé** — huit tranches de 50 mots. Le premier repère suit « soi », le sixième suit « discours » et le dernier suit « savoir ».
