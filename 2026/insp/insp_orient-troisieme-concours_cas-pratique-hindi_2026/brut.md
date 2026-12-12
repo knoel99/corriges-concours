@@ -4,9 +4,7 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
-## Présentation du sujet
-
-Cette épreuve de trois heures comporte deux commandes en hindi au nom du ministre français chargé des affaires étrangères. Il faut annoncer le sommet à la presse indienne dans un communiqué d’environ 200 mots, puis préparer environ 300 mots d’éléments de langage à l’intention du ministre. Le dossier relie le sommet de Paris de 2025, la préparation du sommet de New Delhi et le lancement de l’Année de l’innovation Inde–France 2026.
+**Révision** · GPT-6.3 Astra Max standard
 
 Comment présenter la participation française au sommet de New Delhi et montrer ce que la coopération avec l’Inde peut apporter aux usages de l’IA ?
 
@@ -36,6 +34,8 @@ Comment présenter la participation française au sommet de New Delhi et montrer
 
 #### Solution
 
+**इंडिया एआई इम्पैक्ट शिखर सम्मेलन — भारत मंडपम, नई दिल्ली, 19 और 20 फरवरी 2026**
+
 **भारतीय प्रेस के सवालों के लिए मुख्य बिंदु**
 
 - **भारत की भूमिका।** भारत और फ्रांस ने फरवरी 2025 में पेरिस के एआई शिखर सम्मेलन की सह-अध्यक्षता की थी। इस शृंखला में पहली बार वैश्विक दक्षिण का एक देश मेजबानी करेगा। नई दिल्ली की बैठक विकासशील देशों को एआई पर अंतरराष्ट्रीय चर्चा में अपने अनुभव साझा करने और प्राथमिकताएँ सामने रखने का अवसर देगी।
@@ -43,7 +43,3 @@ Comment présenter la participation française au sommet de New Delhi et montrer
 - **रोजगार पर असर।** एआई से काम के तौर-तरीके बदलेंगे। कुछ नौकरियों पर दबाव पड़ सकता है और नई भूमिकाएँ भी उभर सकती हैं। कर्मचारियों को अपने पेशे में एआई का इस्तेमाल सीखने और जरूरत पड़ने पर नए कौशल हासिल करने का अवसर मिलना चाहिए। भारत ने डेटा और एआई की प्रयोगशालाएँ शुरू की हैं। इनसे छोटे शहरों में भी बुनियादी प्रशिक्षण की पहुँच बढ़ सकती है। कई पेशों में मानवीय निर्णय और रचनात्मकता की जरूरत बनी रहेगी।
 - **फ्रांस का योगदान।** फ्रांस 2030 कार्यक्रम के तहत एआई के लिए 2.5 अरब यूरो जुटाए गए हैं। हम अनुसंधान, प्रशिक्षण और सार्वजनिक सुपरकंप्यूटिंग के क्षेत्र में अपना अनुभव साझा करना चाहते हैं। भरोसेमंद एआई के लिए सुरक्षा परीक्षण, व्यक्तिगत डेटा की रक्षा और मानवीय निगरानी पर सहयोग जरूरी है।
 - **साझेदारी के अगले कदम।** नवाचार वर्ष दोनों देशों के शोधकर्ताओं और उद्यमियों के बीच संपर्क बढ़ाने का अवसर है। फ्रांस की विशेष दूत आन बूवरो के नवंबर के दौरे का कार्यक्रम इसकी मिसाल है। इसमें नई दिल्ली के एम्स में वाधवानी एआई के स्वास्थ्य संबंधी अनुप्रयोगों की प्रस्तुति और बेंगलुरु में भारतीय विज्ञान संस्थान के साथ एआई नीति पर गोलमेज चर्चा शामिल थीं। हम स्वास्थ्य, पर्यावरण और परिवहन में सहयोग आगे बढ़ाना चाहते हैं।
-
-## Bilan
-
-**La participation française à New Delhi prolonge la coopération engagée à Paris et s’appuie sur le lancement de l’Année de l’innovation.** L’accès à l’IA dans plusieurs langues, l’accompagnement des transformations du travail et les usages en santé illustrent les enjeux communs.
