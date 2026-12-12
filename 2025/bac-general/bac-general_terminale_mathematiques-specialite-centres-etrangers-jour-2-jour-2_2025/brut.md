@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers jour 2, jour 2 2025 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers, jour 2 (2025) · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -158,12 +160,15 @@ while v <= u:
 print(2025 + n)
 ```
 
-**b.** Les dernières comparaisons avant et après la sortie de boucle donnent les valeurs suivantes, en milliers d’individus.
+**b.** Les dernières comparaisons avant et après la sortie de boucle donnent les valeurs suivantes, en milliers d’individus, arrondies au millième.
 
-| Rang $n$ | $u_n$ (arrondi) | $v_n$ (arrondi) |
-| --- | ---: | ---: |
-| 12 | $2{,}512$ | $2{,}406$ |
-| 13 | $2{,}336$ | $2{,}358$ |
+$$
+\begin{array}{c|cc}
+n & u_n & v_n\\ \hline
+12 & 2{,}512 & 2{,}406\\
+13 & 2{,}336 & 2{,}358
+\end{array}
+$$
 
 Le programme s’arrête au rang $13$ et **affiche 2038**.
 
@@ -175,14 +180,10 @@ Dès le rang $6$, on a $v_n<3$, donc la récurrence donne $v_{n+1}>0{,}95v_n$. S
 
 #### Solution
 
-On repère le point de $\mathcal C_f$ situé à la verticale de l’abscisse $10$, puis on reporte son ordonnée sur l’axe vertical. La courbe est absente de l’extraction texte. La formule établie dans la suite donne la valeur approchée recherchée.
+À l’abscisse $10$, la courbe $\mathcal C_f$ passe légèrement sous la ligne d’ordonnée $0{,}9$. On lit donc
 
 $$
-f(10)=\frac{1}{1+\mathrm e^{-2}}
-$$
-
-$$
-\boxed{f(10)\approx 0{,}881}
+\boxed{f(10)\approx 0{,}88}
 $$
 
 ### Q2
@@ -576,6 +577,6 @@ Chaque point de $(d)$ vérifie donc l’équation de $(ABC)$. Les trois vecteurs
 ## Bilan
 
 - Dans le milieu A, la population tend vers zéro. Dans le milieu B, elle tend vers 2 000 individus. Le milieu B franchit le seuil de 3 000 individus en 2031, le milieu A en 2035. Le premier dépassement de A par B survient en 2038.
-- La tangente permet d’identifier les paramètres de $f$. La stricte croissance assure l’unicité du seuil $0{,}97$ et la primitive donne une valeur moyenne d’environ $0{,}913$ sur $[0;40]$.
+- La tangente permet d’identifier les paramètres de $f$. La stricte croissance assure l’unicité de l’antécédent de $0{,}97$ et la primitive donne une valeur moyenne d’environ $0{,}913$ sur $[0;40]$.
 - Le complémentaire simplifie le dénombrement des séquences contenant au moins un A et le calcul binomial de la probabilité de plus de seize erreurs. La somme des quatre nombres d’erreurs a pour espérance $10$ et pour variance $9{,}9$.
 - Les produits scalaires et la représentation paramétrique établissent l’existence d’une même droite d’intersection pour les trois plans.
