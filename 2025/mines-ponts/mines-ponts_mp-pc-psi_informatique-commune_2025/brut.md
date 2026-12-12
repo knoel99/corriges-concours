@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures et comporte 24 questions. Après deux requêtes SQL sur le fret maritime, elle étudie en Python le sac à dos 0/1 : chaque objet peut être pris une fois ou laissé. Il faut maximiser le profit sans dépasser la capacité $b$. Le sujet compare la force brute, un algorithme glouton, la programmation dynamique, la séparation et évaluation (PSE) et une méthode par colonie de fourmis (ACO).
@@ -30,14 +32,14 @@ Le facteur `1.0` évite une division entière. La date limite est exclue.
 #### Solution
 
 ```sql
-SELECT n.idN, COUNT(c.idC) AS nb_conteneurs
-FROM NAVIRES AS n
-LEFT JOIN CONTENEURS AS c
-  ON c.idN = n.idN AND c.idN <> 0
-GROUP BY n.idN;
+SELECT n.idN,
+       (SELECT COUNT(*)
+        FROM CONTENEURS AS c
+        WHERE c.idN = n.idN AND c.idN <> 0) AS nb_conteneurs
+FROM NAVIRES AS n;
 ```
 
-La jointure conserve les navires sans attribution ; `COUNT(c.idC)` vaut alors **0**. La valeur sentinelle `0` côté conteneurs ne constitue pas une attribution.
+Pour chaque navire, la sous-requête compte ses conteneurs et donne **0** en l’absence d’attribution. La valeur sentinelle `0` côté conteneurs ne constitue pas une attribution.
 
 ## Partie 2 — Structure de données pour l’espace des objets
 
@@ -94,6 +96,8 @@ Li[j] = i                          # ligne 15
 ```
 
 Les indices sont décalés avec les rapports. Avant l’insertion du rapport en position `i`, seuls les indices de positions strictement inférieures à `i` ont été réordonnés : l’objet à insérer porte donc l’indice d’origine `i`.
+
+Après le tri, `Lqi[j]` contient le rapport de l’objet `Li[j]`. La condition de l’étape 2 s’écrit donc `Lqi[j] >= Lqi[j + 1]`. L’expression `Lqi[Li[j]]` de l’énoncé appliquerait la permutation une seconde fois.
 
 ### Q9
 #### Solution
@@ -176,7 +180,7 @@ Sur l’ensemble des deux boucles `while`, `k` ne fait que décroître : il y a 
 
 ```python
 def estFeuille(a):
-    return bool(a) and a['g'] == {} and a['d'] == {}
+    return a != {} and a['g'] == {} and a['d'] == {}
 ```
 
 Une feuille est un nœud dont les deux fils sont absents ; le dictionnaire vide représente l’absence de nœud.
@@ -209,6 +213,8 @@ Le prolongement par des zéros donne le poids minimal de la branche. Le prolonge
 
 Avant l’appel initial, `Sol` doit contenir la solution gloutonne et `Pmin` son profit : si aucune amélioration stricte n’est trouvée, cette solution est optimale et reste disponible.
 
+On passe à `KPpse` la capacité initiale du sac. Si l’on utilise le code de Q10, il faut donc conserver cette valeur avant que le glouton ne diminue `b`.
+
 ## Partie 7 — Résolution approchée par colonie de fourmis (ACO)
 
 ### Q18
@@ -216,7 +222,7 @@ Avant l’appel initial, `Sol` doit contenir la solution gloutonne et `Pmin` son
 
 ```python
 for i in range(len(T)):
-    T[i] *= rho
+    T[i] = rho * T[i]
 ```
 
 **Coquille à corriger en ligne 2 de la fonction :** la déclaration doit être `global SbestOfAll, PbestOfAll`, et non `global SbestOfAll, PbestOffAll`, pour que les lignes 10 et 11 lisent et modifient le même record global.
@@ -244,7 +250,10 @@ depot = 1 / (1 + PbestOfAll - Pmax)
 for i in range(len(T)):
     if S[kmax][i] == 1:
         T[i] += depot
-    T[i] = min(Tmax, max(Tmin, T[i]))
+    if T[i] < Tmin:
+        T[i] = Tmin
+    elif T[i] > Tmax:
+        T[i] = Tmax
 ```
 
 Le dépôt porte sur les objets de la meilleure fourmi **du cycle**. L’encadrement s’applique à **toutes** les traces après évaporation et dépôt.
@@ -273,11 +282,11 @@ def construitProb(obj, candidats, b, T):
     s = sum(prob.values())
     for i in range(m):
         oi = candidats[i]                                         # 9
-        prob[oi] /= s                                             # 10
+        prob[oi] = prob[oi] / s                                   # 10
     return prob
 ```
 
-Le paramètre `b` est ici la capacité restante. Pour une liste non vide de candidats, la loi donnée suppose que la somme `s` des poids de tirage est strictement positive.
+Le paramètre `b` est ici la capacité restante. Pour une liste non vide de candidats, la loi donnée suppose des poids de tirage définis et non négatifs, de somme `s` strictement positive.
 
 ### Q23
 #### Solution
@@ -293,10 +302,10 @@ candidats.remove(oi)
 miseAjourCandidats(obj, candidats, b2)
 ```
 
+## Partie 8 — Analyse des résultats
+
 ### Q24
 #### Solution
-
-## Partie 8 — Analyse des résultats
 
 Pour $n=20$ et $b=200$, les mesures, ramenées à la milliseconde, donnent :
 

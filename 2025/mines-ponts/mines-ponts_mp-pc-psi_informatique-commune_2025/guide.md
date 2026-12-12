@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Comment distinguer **une bonne sélection d’objets** de **la meilleure sélection possible** ? Les méthodes étudiées résolvent toutes le même sac à dos 0/1. Deux d’entre elles s’appuient même sur la même information, le rapport profit/poids : le glouton l’utilise pour classer les objets, tandis qu’une fourmi l’utilise pour pondérer un tirage au sort. Ni le classement ni le tirage ne constituent une preuve d’optimalité.
@@ -50,22 +52,22 @@ Tous les attributs nécessaires figurent dans `CONTENEURS`. « Avant » exclut l
 > Tester la requête envisagée sur un navire qui n’a encore reçu aucun conteneur : doit-il disparaître ou être associé à un nombre ?
 
 > [!INDICATION]
-> Après une jointure externe, distinguer le nombre de lignes du résultat et le nombre d’identifiants de conteneur effectivement présents.
+> Pour un identifiant de navire fixé, comment compter les lignes de `CONTENEURS` qui lui correspondent ? Imbriquer ce calcul dans une requête qui parcourt les navires.
 
 #### Solution
 
 ```sql
-SELECT n.idN, COUNT(c.idC) AS nb_conteneurs
-FROM NAVIRES AS n
-LEFT JOIN CONTENEURS AS c
-  ON c.idN = n.idN AND c.idN <> 0
-GROUP BY n.idN;
+SELECT n.idN,
+       (SELECT COUNT(*)
+        FROM CONTENEURS AS c
+        WHERE c.idN = n.idN AND c.idN <> 0) AS nb_conteneurs
+FROM NAVIRES AS n;
 ```
 
-On part de `NAVIRES` pour que chaque navire ait un groupe. La condition de jointure ne retient que les attributions effectives. Sans correspondance, la ligne du navire est conservée avec `NULL` dans les colonnes de `c` : le compte des `c.idC` non nuls vaut donc **0**.
+La requête extérieure fournit une ligne par navire. Pour chacun, la sous-requête compte les conteneurs dont l’identifiant de navire est égal à `n.idN`. Elle exclut la valeur `0`, réservée aux conteneurs en attente. Si aucune ligne ne satisfait ces conditions, `COUNT(*)` vaut **0**.
 
 > [!PIEGE]
-> `COUNT(*)` compterait aussi cette ligne sans conteneur et donnerait 1. Un groupement sur la seule table `CONTENEURS` ne permettrait pas de faire apparaître les navires sans attribution.
+> Un groupement sur la seule table `CONTENEURS` ne permettrait pas de faire apparaître les navires sans attribution.
 
 ## Partie 2 — Structure de données pour l’espace des objets
 
@@ -144,7 +146,7 @@ Dans cette mise en œuvre, le temps est **$\Theta(2^n)$**. Le caractère exponen
 
 ## Partie 4 — Résolution approchée par un algorithme glouton
 
-Le critère local est la **densité de profit** $q_i=p_i/r_i$. La liste `obj` n’est pas réordonnée : après le tri, `Li[j]` doit permettre d’y retrouver l’objet de rang `j`.
+Le critère local est la **densité de profit** $q_i=p_i/r_i$, avec $r_i>0$. La liste `obj` n’est pas réordonnée : après le tri, `Li[j]` doit permettre d’y retrouver l’objet de rang `j`.
 
 ### Q7
 > [!INDICATION]
@@ -180,6 +182,8 @@ Li[j] = i                          # ligne 15
 À la ligne 5, le numérateur est le profit, pas le poids. À la ligne 12, le décalage de `Lqi[j-1]` vers `Lqi[j]` est accompagné du même décalage dans la liste des indices.
 
 Pour la ligne 15, les tours précédents ont trié le seul préfixe des positions 0 à `i-1`. Ainsi, au moment où `x = Lqi[i]` est mémorisé, son objet porte encore l’indice **`i`**. C’est cet indice que l’on insère à la position finale `j`. À la sortie du tri, `Lqi[j]` est le rapport de l’objet `Li[j]`.
+
+La condition de l’étape 2 doit donc se lire `Lqi[j] >= Lqi[j + 1]` après le tri. En Q7, on obtient `Lqi = [4.0, 1.5, 1.0]` et `Li = [1, 0, 2]`. Avec l’écriture `Lqi[Li[j]]` de l’énoncé, on lirait à tort 1,5 avant 4.
 
 > [!PIEGE]
 > Écrire `Li[j] = Li[i]` après la boucle intérieure est incorrect en général : le premier décalage a pu écraser `Li[i]`. L’entier `i`, lui, n’a pas changé.
@@ -309,10 +313,10 @@ Au lieu de visiter toutes les feuilles, on essaie de démontrer qu’un préfixe
 
 ```python
 def estFeuille(a):
-    return bool(a) and a['g'] == {} and a['d'] == {}
+    return a != {} and a['g'] == {} and a['d'] == {}
 ```
 
-Une feuille a bien les clés `'S'`, `'g'` et `'d'`, mais aucune des deux branches ne contient de nœud. Le test `bool(a)` permet en outre de répondre `False` pour un dictionnaire vide, sans tenter d’y lire une clé inexistante.
+Une feuille a bien les clés `'S'`, `'g'` et `'d'`, mais aucune des deux branches ne contient de nœud. Le test `a != {}` permet en outre de répondre `False` pour un dictionnaire vide, sans tenter d’y lire une clé inexistante.
 
 ### Q16
 > [!INDICATION]
@@ -355,9 +359,11 @@ Seule la suite à partir de la ligne 9 est à écrire :
                 KPpse(fils, obj, b)
 ```
 
-Le parcours teste le fils gauche, l’explore s’il y a lieu, puis teste le fils droit avec la valeur **courante** de `Pmin`. Les branches écartées par Q16 ne peuvent jamais fournir un profit strictement supérieur au record au moment du test.
+Le parcours teste le fils gauche, l’explore s’il y a lieu, puis teste le fils droit avec la valeur **courante** de `Pmin`. Les branches écartées par Q16 ne contiennent aucune **solution réalisable** de profit strictement supérieur au record au moment du test.
 
 Il faut initialiser **les deux** variables globales avant le parcours : `Sol` avec la solution gloutonne, `Pmin` avec son profit. Si le glouton est déjà optimal, les lignes de mise à jour ne seront jamais exécutées ; c’est alors le vecteur initial qu’il faudra restituer.
+
+Il faut aussi conserver la capacité initiale avant d’exécuter Q10. Sur l’exemple de Q7, le glouton laisse `b = 2`. Passer cette valeur à `KPpse` éliminerait la solution optimale de poids 5.
 
 ## Partie 7 — Résolution approchée par colonie de fourmis (ACO)
 
@@ -371,7 +377,7 @@ Il y a trois niveaux à distinguer : `S[k]` est la solution d’une fourmi, `S[k
 
 ```python
 for i in range(len(T)):
-    T[i] *= rho
+    T[i] = rho * T[i]
 ```
 
 `rho` est un coefficient de **persistance**, non la proportion perdue. Toutes les cases sont modifiées, même celles qui ne recevront aucun dépôt.
@@ -410,12 +416,15 @@ depot = 1 / (1 + PbestOfAll - Pmax)
 for i in range(len(T)):
     if S[kmax][i] == 1:
         T[i] += depot
-    T[i] = min(Tmax, max(Tmin, T[i]))
+    if T[i] < Tmin:
+        T[i] = Tmin
+    elif T[i] > Tmax:
+        T[i] = Tmax
 ```
 
 Le bloc 2)c)iii a déjà mis le record global à jour, donc `PbestOfAll >= Pmax`. Le dépôt vaut 1 si le meilleur profit du cycle atteint ce record, et il est compris strictement entre 0 et 1 si le cycle fait moins bien. On l’ajoute sur les objets retenus par `S[kmax]`, pas sur ceux d’un ancien record.
 
-L’encadrement est **en dehors du `if`** : une trace non récompensée peut être tombée sous `Tmin` par simple évaporation.
+Les tests des bornes s’appliquent **même si l’objet ne reçoit aucun dépôt**. Sa trace peut être tombée sous `Tmin` par simple évaporation.
 
 ### Q21
 > [!INDICATION]
@@ -450,11 +459,13 @@ def construitProb(obj, candidats, b, T):
     s = sum(prob.values())
     for i in range(m):
         oi = candidats[i]
-        prob[oi] /= s
+        prob[oi] = prob[oi] / s
     return prob
 ```
 
-Le premier parcours stocke, pour chaque **indice d’objet** `oi`, le produit du facteur phéromonal à la puissance `alpha` et du facteur heuristique à la puissance `beta`. Le paramètre `b` reçu par la fonction est la capacité **restante**. Le second parcours divise chaque poids par la même somme `s`. Si celle-ci est positive, les valeurs finales sont bien des probabilités de somme 1, aux arrondis près.
+Le premier parcours stocke, pour chaque **indice d’objet** `oi`, le produit du facteur phéromonal à la puissance `alpha` et du facteur heuristique à la puissance `beta`. Le paramètre `b` reçu par la fonction est la capacité **restante**. Le second parcours divise chaque poids par la même somme `s`.
+
+Pour obtenir des probabilités, les poids de tirage doivent être définis et **non négatifs**, avec au moins un poids strictement positif. Alors `s > 0` et les probabilités ont pour somme 1, aux arrondis près. Si tous les poids sont nuls, la formule du sujet ne définit aucune loi de tirage.
 
 > [!METHODE]
 > À un tirage donné, le facteur $b^\beta$ est commun à tous les candidats et se simplifie dans le quotient. Cela ne rend pas la capacité inutile : elle détermine **quels objets** appartiennent encore à la liste des candidats.
