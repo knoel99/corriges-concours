@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette épreuve de 3 h 30 porte sur l’extension du centre hospitalier de Sens, site Michel Russin. La **partie commune** (14 points, 2 h 30 indicatives) étudie les nuisances sonores, le balisage, l’identification des hélicoptères et l’autonomie du système Hélilock. La **partie spécifique SIN** (6 points, 1 h indicative) porte sur le choix d’un badge RFID, le décodage de sa trame et le contrôle de l’accès à l’hélistation. Les deux parties, indépendantes, sont à traiter sur des copies séparées.
@@ -161,7 +163,7 @@ $$
 $$
 
 $$
-\boxed{\Delta C \simeq 280{,}50\ \text{€ par an}}
+\boxed{\Delta C \simeq 280{,}50\ \text{euros par an}}
 $$
 
 ### Q2.7
@@ -204,7 +206,7 @@ Dans les quatre cases hexadécimales du DR4, reporter **4, 8, 4, 1** dans cet or
 
 #### Solution
 
-Le préfixe « F- » indique une immatriculation française. Le préfixe complet **F-H** classe l’appareil parmi les **aéronefs civils certifiés** selon le DT5. L’hélicoptère appartient donc à une catégorie admise par le sujet. L’autorisation individuelle relève de l’authentification et de la restriction aux services habilités figurant dans le DT5.
+Le préfixe « F- » indique une immatriculation française. Le préfixe complet **F-H** classe l’appareil parmi les **aéronefs civils certifiés** selon le DT5. L’hélicoptère appartient donc à une catégorie admise par le sujet. Le DT5 réserve toutefois l’héliport aux hélicoptères de la sécurité civile et de la gendarmerie. Le préfixe ne précise pas à quel service appartient F-HAGE. **L’autorisation d’atterrir reste donc à confirmer** lors de l’authentification de l’appareil.
 
 ## Partie 4 — La batterie du système Hélilock est-elle suffisamment dimensionnée ?
 
@@ -336,7 +338,9 @@ $$
 N \ge \frac{E_{20\,\mathrm{cycles}}}{E_{\mathrm{batt}}}
 $$
 
-Le quotient vaut environ 4,17. Il faut donc **au moins 5 batteries**. Les 6 batteries installées fournissent une capacité nominale totale de **5 760 Wh**, suffisante pour les 20 cycles selon le bilan du sujet.
+Pour 4 000 Wh, le quotient vaut environ 4,17. Il faut donc **au moins 5 batteries**. Les 6 batteries installées fournissent une capacité nominale totale de **5 760 Wh**, suffisante pour les 20 cycles selon le bilan du sujet.
+
+Si les 60 Wh « consommés » par cycle sont déjà mesurés à la sortie des batteries, les pertes sont incluses. Les 20 cycles nécessitent alors directement **1 200 Wh**. Le quotient $1\,200/960 = 1{,}25$ donne dans ce cas un minimum de **2 batteries**.
 
 ## Partie A — Comment valider le choix des badges RFID ?
 
@@ -418,7 +422,7 @@ La vitesse normalisée la plus proche est **9 600 bauds**, à raison d’un bit 
 
 #### Solution
 
-Le **badge passif LF est adapté** au contrôle d’accès de proximité, au grand nombre de badges et au montage sur des montants en inox. Le DTS2 indique aussi que l’eau et le corps humain n’atténuent pas le signal pour cette technologie. Le transfert série mesuré respecte les 20 ms du DTS5. La limite de détection de **10 cm** doit être vérifiée sur le couple badge–lecteur installé, car la plage du DTS2 caractérise la famille de badges.
+Le **badge passif LF est adapté** au contrôle d’accès de proximité, au grand nombre de badges et au montage sur des montants en inox. Le DTS2 indique aussi que l’eau et le corps humain n’atténuent pas le signal pour cette technologie. Le transfert série mesuré respecte les 20 ms du DTS5. Le DTS2 annonce une portée de **0 à 50 cm** pour cette famille. La limite de **10 cm** du DTS5 se situe dans cette plage. Le choix est donc validé sous réserve de vérifier que le lecteur installé ne détecte pas le badge au-delà de 10 cm.
 
 ## Partie B — Comment réaliser le contrôle d’accès à la plateforme de l’hélistation ?
 
@@ -462,9 +466,9 @@ Les sept liaisons à renseigner sont les suivantes.
 | Microcontrôleur → voyants de lecture du badge | Info logique |
 | Microcontrôleur → haut-parleur | Info analogique |
 | Carte de commande des portes → système d’adaptation de la puissance | Info logique |
-| Système d’adaptation de la puissance → porte | Info analogique pour une grandeur de commande continue. Info logique pour un ordre binaire d’ouverture ou de fermeture. |
+| Système d’adaptation de la puissance → porte | Info logique |
 
-Le DRS2 identifie la dernière liaison par l’action « Ouverture fermeture de la porte ». Le choix du libellé dépend de la grandeur représentée par le port.
+Pour la dernière liaison, on représente les deux ordres « ouvrir » et « fermer » par les deux états d’une commande logique. Le DRS2 ne précise pas la forme du signal de puissance. Le libellé « Info analogique » conviendrait si le port représentait une tension variant de façon continue.
 
 ### QB.3
 
@@ -472,11 +476,11 @@ Le DRS2 identifie la dernière liaison par l’action « Ouverture fermeture de 
 
 Sur le chronogramme du DRS3, chaque groupe comprend un bit de départ à 0 puis les bits utiles b0 à b7 et deux bits d’arrêt à 1. On lit les huit bits utiles, puis on les écrit en commençant par b7 pour remplir le tableau.
 
-| Donnée | Bits utiles dans l’ordre reçu | Octet à reporter |
+| Donnée | Chronogramme (départ, b0 à b7, arrêts) | Octet à reporter (b7 à b0) |
 | --- | --- | --- |
-| 8 | `11101100` | **`00110111`** |
-| 9 | `00100010` | **`01000100`** |
-| 10 | `00011100` | **`00111000`** |
+| 8 | `0 11101100 11` | **`00110111`** |
+| 9 | `0 00100010 11` | **`01000100`** |
+| 10 | `0 00011100 11` | **`00111000`** |
 
 ### QB.4
 

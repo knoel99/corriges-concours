@@ -4,15 +4,15 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve d'histoire-géographie et d'enseignement moral et civique (EMC) du diplôme national du brevet, **série professionnelle**, session 2026 (code 26PROHGEMCME1 ; durée 2 h 00, coefficient 2 ; dictionnaire et calculatrice interdits ; **annexe page 9/9 à rendre avec la copie** ; sujet de 9 pages). L'épreuve est notée sur 60 points, répartis en une **sous-épreuve d'histoire-géographie** (40 points, coefficient 1,5, ramenée sur 20 points) et une **sous-épreuve d'EMC** (20 points, coefficient 0,5).
+Épreuve d'histoire-géographie et d'enseignement moral et civique (EMC) du diplôme national du brevet, **série professionnelle**, session 2026 (code 26PROHGEMCME1 ; durée 2 h 00, coefficient 2 ; dictionnaire et calculatrice interdits ; **annexe page 9/9 à rendre avec la copie** ; sujet de 9 pages). L'épreuve comporte deux sous-épreuves notées séparément. La note d'**histoire-géographie** (40 points) est ramenée sur 20 et affectée du coefficient 1,5. La note d'**EMC** (20 points) a un coefficient de 0,5.
 
-- **Exercice 1 — Géographie (15 points)** : thème n° 1, « Dynamiques territoriales de la France contemporaine ». Deux documents sur la Lozère : un reportage de TF1 (18 juin 2025) sur le village de **Bourgs-sur-Colagne** (2 000 habitants) et une affiche de communication de **Lozère Tourisme** (page Facebook, consultée le 16 mai 2024). Cinq questions (Q1 à Q5) : des réponses courtes (citations du texte) et une réponse rédigée de 3 lignes (Q5).
-- **Exercice 2 — Histoire (25 points)** : thème n° 1, « L'Europe, théâtre majeur des guerres totales (1914-1945) ». Un **développement construit** d'au moins 20 lignes (18 points) décrivant quelques aspects de la guerre d'anéantissement pendant la Seconde Guerre mondiale, avec des mots-clés proposés (Shoah, génocide, victimes civiles, bombe atomique, bataille de la guerre du Pacifique, bataille de Stalingrad) ; puis un exercice de **maîtrise des repères historiques** réalisé sur l'annexe page 9/9 (7 points) : trois timbres commémoratifs à identifier et dater, à reporter sur une frise, et un événement créant une institution de maintien de la paix à nommer.
+- **Exercice 1 — Géographie (15 points)** : thème n° 1, « Dynamiques territoriales de la France contemporaine ». Deux documents sur la Lozère : un reportage de TF1 (18 juin 2025) sur le village de **Bourgs-sur-Colagne** (2 000 habitants) et une affiche de communication de **Lozère Tourisme** (page Facebook, consultée le 16 mai 2024). Cinq questions (Q1 à Q5) : des réponses courtes sur le texte et l'affiche, puis une réponse rédigée de 3 lignes (Q5).
+- **Exercice 2 — Histoire (25 points)** : thème n° 1, « L'Europe, théâtre majeur des guerres totales (1914-1945) ». Un **développement construit** d'au moins 20 lignes (18 points) décrivant quelques aspects de la guerre d'anéantissement pendant la Seconde Guerre mondiale, avec des mots-clés proposés (Shoah, génocide, victimes civiles, bombe atomique, bataille de la guerre du Pacifique, bataille de Stalingrad) ; puis un exercice de **maîtrise des repères historiques** réalisé sur l'annexe page 9/9 (7 points) : trois événements représentés sur des timbres à identifier, à dater et à situer sur une frise, et un événement créant une institution de maintien de la paix à nommer.
 - **Sous-épreuve d'EMC (20 points)** : situation pratique « La laïcité au quotidien ». Deux documents : une infographie du gouvernement.fr, « D'où vient la laïcité ? », et une campagne d'affichage de la ville de Chambéry (2024). Six questions (Q1 à Q6), dont une rédaction d'une dizaine de lignes (Q6) à rédiger sans signature ni nom pour respecter l'anonymat de la copie.
-
-**Limite de la source** : l'affiche de Lozère Tourisme (exercice 1, document 2), les trois timbres commémoratifs et la frise de l'annexe page 9/9 (exercice 2.2), ainsi que l'infographie et l'affiche de l'EMC (documents 1 et 2) sont des **images non lisibles dans l'extraction textuelle** du sujet. Pour les questions qui s'y appuient, la méthode est donnée et seules les réponses déductibles du texte ou du cours sont indiquées ; les limites sont signalées dans la revue.
 
 ## Exercice 1 — Analyser et comprendre des documents en géographie (15 points) : dynamiques territoriales de la France contemporaine
 
@@ -23,11 +23,10 @@
 
 ### Q2
 #### Solution
-Deux passages du document 1 qui prouvent que Bourgs-sur-Colagne est un espace de faible densité :
-- « Bourgs-sur-Colagne fait face aux défis de **l'isolement géographique** » ;
-- « la **faible densité démographique** traditionnelle des espaces lozériens ».
+Deux passages du document 1 sont à rapprocher.
 
-On peut compléter par « une commune qui rassemble **2 000 habitants** », taille caractéristique d'un petit territoire rural.
+- « cette commune qui rassemble **2000 habitants** ».
+- « Bourgs-sur-Colagne fait face aux défis de **l'isolement géographique** et de la **faible densité démographique** traditionnelle des espaces lozériens ».
 
 ### Q3
 #### Solution
@@ -35,13 +34,13 @@ On peut compléter par « une commune qui rassemble **2 000 habitants** », tail
 
 ### Q4
 #### Solution
-**Méthode** : sur l'affiche de Lozère Tourisme (document 2), repérer les pictogrammes, photos ou mentions d'**activités sportives** proposées dans le département de la Lozère, et en citer **deux** telles qu'elles figurent sur l'affiche.
-
-**Limite** : l'affiche étant une image non lisible dans l'extraction textuelle du sujet, les activités qui y sont représentées ne peuvent pas être transcrites ici et aucune n'est inventée ; la réponse se lit directement sur le document. Seule est déductible du texte la légende : l'affiche est publiée par l'office de tourisme du département (« Lozère Tourisme »), qui en fait la promotion. La limite est signalée dans la revue.
+L'affiche montre **l'escalade** et **la randonnée pédestre**.
 
 ### Q5
 #### Solution
-En trois lignes : la Lozère, espace de faible densité, dispose d'abord d'un **atout services** rare en milieu rural — médecin, psychologue, gynécologue, infirmiers, kinés, commerces et écoles, avec des rendez-vous « également plus rapides » (document 1). Elle bénéficie ensuite d'un **atout dynamisme et attractivité** : une politique municipale volontariste a permis l'installation de 64 familles en quatre ans (document 1), et le département est promu comme destination par Lozère Tourisme (document 2). Services, qualité de vie et promotion touristique rendent ainsi attractifs les espaces de faible densité comme la Lozère.
+En Lozère, les **services** attirent les familles.  
+Bourgs-sur-Colagne compte trois écoles et un médecin.  
+Les **falaises et les sentiers** attirent grimpeurs et randonneurs.
 
 ## Exercice 2 — Histoire : l'Europe, théâtre majeur des guerres totales (1914-1945) (25 points)
 
@@ -49,15 +48,15 @@ En trois lignes : la Lozère, espace de faible densité, dispose d'abord d'un **
 
 **Problématique** : en quoi la Seconde Guerre mondiale a-t-elle été une guerre d'anéantissement, dirigée aussi bien contre les armées que contre les populations civiles ?
 
-Le 1er septembre 1939, l'Allemagne nazie envahit la Pologne : la Seconde Guerre mondiale commence. Dès 1941, avec l'invasion de l'URSS (opération Barbarossa, 22 juin 1941) et l'attaque japonaise de Pearl Harbor (7 décembre 1941), le conflit devient mondial. Ce n'est plus seulement une guerre entre armées : c'est une **guerre d'anéantissement**, où l'ennemi militaire doit être détruit et où des populations civiles entières sont visées, au nom d'idéologies racistes et totalitaires. Nous verrons d'abord l'anéantissement des armées et des économies (front de l'Est, guerre du Pacifique, bombe atomique), puis celui des populations civiles, jusqu'au génocide (Shoah).
+Le 1er septembre 1939, l'Allemagne nazie envahit la Pologne : la Seconde Guerre mondiale commence. Dès 1941, avec l'invasion de l'URSS (opération Barbarossa, 22 juin 1941) et l'attaque japonaise de Pearl Harbor (7 décembre 1941), le conflit devient mondial. Ce n'est plus seulement une guerre entre armées : c'est une **guerre d'anéantissement**, où l'ennemi militaire doit être détruit et où des populations civiles entières sont visées, notamment au nom de l'idéologie raciste nazie. Nous verrons d'abord l'anéantissement des armées et des économies (front de l'Est, guerre du Pacifique, bombe atomique), puis celui des populations civiles, jusqu'au génocide (Shoah).
 
 * * *
 
-Sur le **front de l'Est**, la bataille de **Stalingrad** (août 1942 - 2 février 1943) illustre cette violence extrême : siège de la ville, combats de rue, faim et froid ; l'armée allemande capitule le 2 février 1943, et la bataille fait environ deux millions de morts au total. Dans la **guerre du Pacifique**, après Pearl Harbor, les batailles aéronavales (Midway, juin 1942) et la reconquête île par île des territoires japonais mènent à l'emploi de la **bombe atomique** : Hiroshima (6 août 1945) et Nagasaki (9 août 1945) font environ 200 000 morts, et le Japon capitule le 2 septembre 1945. Les économies et les sociétés entières sont mobilisées puis frappées : bombardements massifs de villes (Dresde, Tokyo), rationnements, destructions.
+Sur le **front de l'Est**, la bataille de **Stalingrad** (1942-1943) illustre cette violence extrême. Les bombardements dévastent la ville, où Allemands et Soviétiques se battent rue par rue. Les Soviétiques encerclent la 6e armée allemande. Épuisés par la faim et le froid, ses derniers combattants se rendent entre le 31 janvier et le 2 février 1943. La bataille fait des centaines de milliers de morts. Dans la **guerre du Pacifique**, après leur victoire à Midway en juin 1942, les Américains reprennent une à une des îles occupées par les Japonais. Les États-Unis larguent une **bombe atomique** sur Hiroshima le 6 août 1945 et une autre sur Nagasaki le 9 août. Le Japon signe sa capitulation le 2 septembre 1945. À la fin de 1945, le bilan de ces deux bombardements atteint environ 200 000 morts, en majorité des civils. Les bombardements massifs de villes comme Dresde et Tokyo détruisent aussi des usines et des quartiers d'habitation.
 
 * * *
 
-Mais la guerre d'anéantissement vise aussi les civils désignés comme « ennemis ». Dès 1941, les Einsatzgruppen fusillent massivement les populations juives d'URSS (Babi Yar, septembre 1941). À partir de 1942, la « Solution finale » décidée à la conférence de Wannsee (20 janvier 1942) organise le **génocide** des Juifs d'Europe : la **Shoah** fait environ **six millions de victimes**, déportées vers les camps d'extermination (Auschwitz-Birkenau) où elles sont gazées. Des millions d'autres **victimes civiles** meurent dans les bombardements, les famines, les déportations et les travaux forcés : sur environ 60 millions de morts de la guerre, la majorité sont des civils.
+Mais la guerre d'anéantissement vise aussi les civils désignés comme « ennemis ». Dès 1941, les Einsatzgruppen, des unités mobiles nazies, fusillent en masse les Juifs des territoires soviétiques occupés, comme à Babi Yar, près de Kiev, en septembre 1941. À la conférence de Wannsee, le 20 janvier 1942, des responsables nazis coordonnent la mise en œuvre de la « Solution finale » déjà engagée. Les nazis déportent de nombreux Juifs vers des centres de mise à mort comme Auschwitz-Birkenau, où ils les assassinent dans des chambres à gaz. D'autres meurent de faim ou de maladie dans les ghettos et les camps. Au total, la **Shoah**, le **génocide** des Juifs d'Europe, fait environ **six millions de victimes**. Des millions d'autres **victimes civiles** meurent dans les bombardements, les famines, les déportations et les travaux forcés : sur environ 60 millions de morts de la guerre, la majorité sont des civils.
 
 * * *
 
@@ -66,11 +65,15 @@ Ainsi, la Seconde Guerre mondiale apparaît bien comme une guerre d'anéantissem
 ### Q2 — Maîtrise des repères historiques (7 points, annexe page 9/9 à rendre avec la copie)
 
 #### Solution
-**Méthode** : pour chacun des trois timbres (1, 2, 3) de l'annexe, lire l'image (inscriptions, symboles, date imprimée), écrire sous le timbre **l'événement célébré** puis sa **date**, et reporter le **numéro du timbre sur la frise** à la place correspondant à cette date, en respectant l'ordre chronologique (la frise couvre la période 1914-1945).
+| Timbre | Événement commémoré | Date |
+|---|---|---|
+| **1** | Appel du général de Gaulle à la radio de Londres | **18 juin 1940** |
+| **2** | Création de l'Organisation des Nations unies (ONU) | **1945** |
+| **3** | Armistice de la Première Guerre mondiale signé à Rethondes | **11 novembre 1918** |
 
-**Limite** : les trois timbres et la frise de l'annexe (page 9/9) sont des images non lisibles dans l'extraction textuelle du sujet ; les événements figurés sur chaque timbre ne peuvent donc pas être transcrits ici, et le placement précis se fait à la règle sur la copie. Seule la méthode et la réponse déductible ci-dessous sont données ; la limite est signalée dans la revue.
+Sur la **frise de 1910 à 1950**, placer de gauche à droite le **3 en 1918**, le **1 en 1940** et le **2 en 1945**.
 
-**Événement créant une institution de maintien de la paix** : dans la période 1914-1945, l'événement qui crée une institution de maintien de la paix est la **création de l'ONU en 1945** — conférence de San Francisco et Charte des Nations unies signée le **26 juin 1945** (entrée en vigueur le 24 octobre 1945). Si l'un des timbres commémore l'entre-deux-guerres, il peut s'agir de la **SDN** (Société des Nations), créée par le traité de Versailles en **1920**, première institution permanente de maintien de la paix.
+L'événement qui crée une institution de maintien de la paix est la **création de l'ONU en 1945** (timbre **2**).
 
 ## Sous-épreuve d'enseignement moral et civique (EMC) — Situation pratique : la laïcité au quotidien (20 points)
 
@@ -94,17 +97,16 @@ La municipalité de Chambéry a lancé une **campagne de communication dans l'es
 
 ### Q5
 #### Solution
-Sur l'affiche, la valeur encouragée par la laïcité est la **Liberté** — la campagne s'appuie sur la devise républicaine « **Liberté, Égalité, Fraternité** » affichée dans l'espace public, et la liberté de conscience (croire ou ne pas croire) est au cœur de la laïcité. Toute valeur de la devise citée depuis l'affiche (« Liberté », « Égalité » ou « Fraternité ») est acceptée. **Limite** : l'affiche étant une image non lisible dans l'extraction textuelle, seule la devise, citée dans le texte du sujet, est déductible ici ; la limite est signalée dans la revue.
+La valeur encouragée est la **fraternité**. On lit sur l'affiche « La laïcité n'exclut pas, elle permet de vivre ensemble la fraternité. »
 
 ### Q6
 #### Solution
 Proposition de texte (une dizaine de lignes, rédigé sans signature ni nom pour respecter l'anonymat de la copie) :
 
-« La laïcité est un principe fondamental de notre République, inscrit dans la loi du 9 décembre 1905. Elle garantit à chacun la **liberté de conscience** : chacun est libre de croire ou de ne pas croire, de pratiquer une religion ou de n'en pratiquer aucune. L'État est neutre : il ne reconnaît, ne salarie ni ne subventionne aucun culte, ce qui garantit l'**égalité** entre tous les citoyens, quelles que soient leurs croyances. La laïcité permet aussi de vivre ensemble dans le respect de l'autre et dans la **fraternité**. Pour défendre ce principe, je propose deux actions. D'abord, **s'informer et informer** : expliquer autour de soi le sens de la laïcité et de la loi de 1905, par exemple en organisant un débat ou en diffusant des documents officiels. Ensuite, **lutter contre les discriminations** : dénoncer les propos ou les actes qui excluent quelqu'un à cause de sa religion, et participer à des actions de sensibilisation à la laïcité, comme le prix de la laïcité de mon collège. Ainsi, chaque citoyen contribue à faire vivre la laïcité au quotidien. »
+« La laïcité est un principe fondamental de notre République. La loi du 9 décembre 1905 sépare les Églises et l'État. Elle garantit la **liberté de conscience**. Chacun est libre de croire ou de ne pas croire. L'État est neutre et traite tous les citoyens à **égalité**, quelles que soient leurs convictions. Comme le rappelle l'affiche, la laïcité favorise la **fraternité** en permettant de vivre ensemble sans exclure personne. Pour défendre la laïcité au collège, je propose d'**organiser un débat** sur la liberté de conscience et de **créer des affiches** contre les discriminations religieuses. »
 
 ## Bilan
 
-- **Exercice 1 (géographie, documents)** : pour lire des documents, identifier d'abord l'espace présenté, les acteurs et le message. Une « réponse courte » vaut un mot, une expression ou une **citation exacte** du texte (Q1, Q2). Pour « choisissez, recopiez et complétez » (Q3), recopier la proposition exacte et la compléter par une information prélevée dans le document. Pour une question sur une image non lisible (Q4), ne lire que le document : la méthode (repérer les activités sportives figurées) suffit, sans inventer. Pour une réponse rédigée courte (Q5, 3 lignes), développer **au moins deux atouts** expliqués, en croisant les deux documents et le cours (faible densité = atout services, qualité de vie, dynamisme démographique, promotion touristique).
-- **Exercice 2 (histoire)** : le développement construit se rédige en trois temps — introduction (amorce, définitions des termes du sujet, problématique, annonce du plan), deux parties avec une transition, conclusion qui répond à la problématique — avec des exemples **datés et précis** à chaque argument (1er septembre 1939, 22 juin 1941, 7 décembre 1941, août 1942-février 1943 Stalingrad, 20 janvier 1942 Wannsee, 6 et 9 août 1945, 2 septembre 1945), et au moins 20 lignes. Les mots-clés proposés (Shoah, génocide, victimes civiles, bombe atomique, guerre du Pacifique, Stalingrad) organisent les idées. Pour les repères (Q2), lire chaque timbre, dater l'événement, placer le numéro sur la frise dans l'ordre chronologique ; l'institution de maintien de la paix de la période 1914-1945 est l'ONU (1945), ou la SDN (1920).
-- **Sous-épreuve d'EMC** : une réponse courte est une citation exacte (loi du 9 décembre 1905, article 2 : « La République ne reconnaît, ne salarie ni ne subventionne aucun culte »). Relier les documents au cours : la laïcité garantit la liberté de conscience et l'égalité de traitement, et s'appuie sur la devise « Liberté, Égalité, Fraternité ». La rédaction (Q6, une dizaine de lignes) présente la laïcité comme expression des trois valeurs de la République et propose deux actions concrètes, **sans signature ni nom** (anonymat de la copie).
-- **Limites** : l'affiche de Lozère Tourisme (exercice 1, document 2), les trois timbres et la frise de l'annexe page 9/9 (exercice 2.2), l'infographie et l'affiche de l'EMC sont des images non lisibles dans l'extraction textuelle ; pour ces questions, la méthode et les réponses déductibles du texte ou du cours sont données, sans rien inventer — les limites sont détaillées dans la revue.
+- **Exercice 1 (géographie, documents)** : pour lire des documents, identifier d'abord l'espace présenté, les acteurs et le message. Pour « relevez » (Q2), donner deux **citations exactes** du texte. Pour « choisissez, recopiez et complétez » (Q3), recopier la proposition exacte et la compléter par une information prélevée dans le document. Pour l'affiche (Q4), nommer deux sports visibles sur les photos. En trois lignes (Q5), présenter **au moins deux atouts** en croisant les deux documents, ici les services et les possibilités de loisirs en pleine nature.
+- **Exercice 2 (histoire)** : le développement construit proposé s'organise en trois temps — introduction (amorce, définitions des termes du sujet, problématique, annonce du plan), deux parties avec une transition, conclusion qui répond à la problématique — avec des exemples **datés et précis** à chaque argument (1er septembre 1939, 22 juin 1941, 7 décembre 1941, 1942-1943 Stalingrad, 20 janvier 1942 Wannsee, 6 et 9 août 1945, 2 septembre 1945), et au moins 20 lignes. Les mots-clés proposés (Shoah, génocide, victimes civiles, bombe atomique, guerre du Pacifique, Stalingrad) organisent les idées. Pour les repères (Q2), lire chaque timbre, dater l'événement, placer le numéro sur la frise dans l'ordre chronologique ; le timbre 2 commémore la création de l'ONU (1945).
+- **Sous-épreuve d'EMC** : pour « relevez » (Q3), recopier la phrase exacte (loi du 9 décembre 1905, article 2 : « La République ne reconnaît, ne salarie ni ne subventionne aucun culte »). Relier les documents au cours : la laïcité garantit la liberté de conscience et l'égalité de traitement, et s'appuie sur la devise « Liberté, Égalité, Fraternité ». La rédaction (Q6, une dizaine de lignes) présente la laïcité comme expression des trois valeurs de la République et propose deux actions concrètes, **sans signature ni nom** (anonymat de la copie).

@@ -4,17 +4,19 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Le sujet publié pour l'oral de latin du tronc commun du lundi 22 juin 2026 se réduit à une annonce — « Sujets oraux Latin » — et à deux listes. La partie **Textes Antiques** donne six billets par **paires d'auteurs** : Sénèque/Ovide, Ovide/Cicéron, Macrobe/Augustin, Spartien/Ovide, Suétone/Ovide, Cicéron/Sénèque. La partie **Traduction et commentaire** donne cinq auteurs : Plaute, Ovide, Priapées, Tibulle, Pline le Jeune. Il n'y a **aucun texte de billet publié** : on ne peut donc pas proposer ici la traduction ou le commentaire d'un passage précis, et ce corrigé ne le fait pas.
+Le sujet publié pour l'oral de latin du tronc commun du lundi 22 juin 2026 donne deux listes. La rubrique **Textes Antiques** associe les auteurs par paires (Sénèque/Ovide, Ovide/Cicéron, Macrobe/Augustin, Spartien/Ovide, Suétone/Ovide, Cicéron/Sénèque). La rubrique **Traduction et commentaire** comporte cinq entrées (Plaute, Ovide, Priapées, Tibulle, Pline le Jeune), dont un recueil anonyme, les *Priapées*.
 
-Ce que le sujet permet de travailler, en revanche, c'est **l'ensemble de l'épreuve** : ses deux formats et leur déroulement (Q1), la nature des textes que chaque auteur fournit (Q2), la méthode de la traduction et de la reprise (Q3-Q4), la méthode du commentaire et de l'entretien (Q5-Q6), la spécificité des billets par paires (Q7), et une orientation de lecture par billet (Q8-Q13) puis par auteur (Q14-Q18).
+Le PDF ne reproduit aucun passage et ne comporte aucune question numérotée. Il permet de préparer ces oraux sans reconstituer les extraits. Les dix-huit questions de préparation ci-dessous portent sur le déroulement des deux formats (Q1), les genres et les œuvres (Q2), la traduction et sa reprise (Q3-Q4), le commentaire et l'entretien (Q5-Q6), la lecture des paires (Q7), les six paires de la première rubrique (Q8-Q13) et les cinq entrées de la seconde (Q14-Q18).
 
-**Difficulté** : l'oral évalue à la fois la compétence linguistique (version) et la compétence littéraire (commentaire), deux compétences complémentaires — on ne réussit pas le commentaire d'un texte latin avec de lourdes lacunes en langue. La liste mêle des registres très différents : le latin parlé de Plaute, le distique élégiaque de Tibulle et d'Ovide, la prose philosophique de Sénèque, Cicéron, Macrobe et Augustin, la biographie anecdotique de Suétone et de Spartien, l'invective des Priapées. Chacun ne se prépare pas de la même manière.
+**Difficulté** : l'oral évalue à la fois la compétence linguistique (version) et la compétence littéraire (commentaire), deux compétences complémentaires — on ne réussit pas le commentaire d'un texte latin avec de lourdes lacunes en langue. La liste mêle des registres très différents : la langue familière stylisée de Plaute, le distique élégiaque de Tibulle et d'Ovide, la prose philosophique de Sénèque, Cicéron, Macrobe et Augustin, la biographie anecdotique de Suétone et de Spartien, l'invective des Priapées. Chacun ne se prépare pas de la même manière.
 
-**Questions abordables en priorité** : Q1-Q7 (déroulement et méthode) sont communes à tous les billets et doivent être maîtrisées ; parmi Q8-Q18, chaque candidat approfondira les auteurs et les billets qu'il a travaillés dans l'année.
+**Questions abordables en priorité** — Q1 à Q6 permettent de préparer les deux formats. Les Q7 à Q13 concernent « Textes Antiques », les Q14 à Q18 « Traduction et commentaire ». Le thème commun de 2026 est **« Amour et amitié »**.
 
-**Gestion du temps** : en préparation (épreuve commune Textes antiques : 1 h 30), apprendre à être efficace sur la traduction pour ne pas empiéter sur le commentaire — mais ne pas non plus laisser la traduction inachevée, car le barème pèse davantage sur le commentaire sans que la traduction soit négligeable. À l'oral (30 min), respecter la répartition : environ 10 minutes de traduction avec reprise, 20 minutes de commentaire avec entretien.
+**Gestion du temps** — Les deux formats prévoient 1 h 30 de préparation et 30 minutes de passage. En préparation, garder du temps pour vérifier la syntaxe et choisir les citations du commentaire. À l'oral, les durées indicatives, reprises comprises, s'inversent d'un format à l'autre (Q1).
 
 ### Q1 — Quels formats l'oral de latin du 22 juin 2026 propose-t-il, et comment chacun se déroule-t-il ?
 
@@ -22,55 +24,57 @@ Ce que le sujet permet de travailler, en revanche, c'est **l'ensemble de l'épre
 > Relire l'annonce du sujet : quels sont les deux intitulés qui nomment les formats de l'épreuve ?
 
 > [!INDICATION]
-> Sous « Textes Antiques », compter les billets et remarquer qu'ils associent les auteurs deux à deux : que suggère cette présentation par paires ?
+> Quels noms apparaissent après la barre oblique dans les six paires ? Comparer cette liste à celle du corpus de commentaire.
 
 > [!INDICATION]
 > Pour le format traditionnel, se demander si le texte à traduire et le texte à commenter sont le même texte.
 
 #### Solution
 
-Deux formats étaient proposés le 22 juin 2026.
+Deux formats étaient proposés le 22 juin 2026 sur le thème **« Amour et amitié »**. Dans les deux cas, le candidat tire au sort un sujet sur deux, dispose de **1 h 30 de préparation** et passe **30 minutes** devant le jury. Le Gaffiot, un dictionnaire de mythologie et un atlas sont autorisés. Les durées indiquées ci-dessous incluent les reprises et peuvent être adaptées par le jury.
 
-**Le format « Textes Antiques »** (épreuve commune) : double tirage, à l'aveugle entre trois billets pour chaque partie — un billet de traduction (texte d'environ 7 à 8 lignes, pris **hors du corpus**) et un billet de commentaire (texte bilingue latin-français d'environ une page, pris **dans le corpus**) ; les deux textes sont sans lien l'un avec l'autre. La préparation dure **1 h 30**, le passage devant le jury **30 minutes** : environ **10 minutes pour la traduction** (notée sur **6 points**) et **20 minutes pour le commentaire** (noté sur **14 points**) (cadre de l'épreuve commune Textes antiques, rapport 2026). Le dictionnaire latin-français (Gaffiot) et les ouvrages généraux sont fournis par le jury et disponibles en salle de préparation. Le 22 juin, les billets de la partie Textes Antiques sont des **paires d'auteurs** : chaque billet met en regard deux auteurs (Sénèque/Ovide, Ovide/Cicéron, Macrobe/Augustin, Spartien/Ovide, Suétone/Ovide, Cicéron/Sénèque), dont les textes sont à confronter dans le commentaire.
+**« Textes Antiques »** comporte deux exercices distincts. Le candidat lit directement le premier extrait, pris hors du corpus, puis le traduit et revient avec le jury sur sa traduction (environ **10 minutes** au total, en général 5 pour la traduction et 5 pour la reprise). Le commentaire porte uniquement sur le second extrait, tiré du corpus et fourni en édition bilingue avec l'œuvre dont il provient (environ **20 minutes**, dont 15 d'exposé et 5 d'entretien).
 
-**Le format traditionnel « traduction et commentaire »** : le candidat tire un texte d'un des cinq auteurs de la liste du 22 juin (Plaute, Ovide, Priapées, Tibulle, Pline le Jeune) ; après une préparation avec dictionnaire, il présente très brièvement le texte, le lit à haute voix, le traduit, le jury reprend avec lui certains points de la traduction, puis il présente et commente le **même texte**, avant un entretien avec le jury.
+Le rapport de latin 2026 décrit une version d'environ 60 à 70 mots de prose ou d'une dizaine de vers. Le premier texte ne donne lieu à aucun commentaire.
 
-Dans les deux formats, ce sont les auteurs de la liste du 22 juin qui alimentent les billets.
+**« Traduction et commentaire »** porte sur **un même texte** d'environ 18 à 20 lignes ou vers. Le candidat le présente brièvement, le lit à haute voix et le traduit. Il peut accepter la reprise de la traduction avant le commentaire ou la reporter à la fin de celui-ci. Le jury revient aussi sur le commentaire. Compter environ **20 minutes** pour la partie traduction et **10 minutes** pour la partie commentaire.
+
+Le **corpus de commentaire** de « Textes Antiques » comprend les livres I à IV des *Confessions* d'Augustin, *L'Amitié* (*Laelius de amicitia*) de Cicéron, les *Amours* d'Ovide et *Médée* de Sénèque.
 
 > [!METHODE]
-> À l'oral, ne jamais improviser le déroulement : annoncer d'emblée la partie que l'on traite (traduction, puis commentaire) et s'y tenir dans le temps imparti.
+> Dès le tirage, identifier l'extrait à commenter. Dans « Textes Antiques », utiliser le volume fourni pour situer cet extrait dans l'œuvre.
 
-### Q2 — Quels genres et quelles œuvres chaque auteur de la liste du 22 juin fournit-il au billet ?
-
-> [!INDICATION]
-> Classer les onze auteurs par genre littéraire (théâtre, poésie, oratoire, philosophie, biographie, correspondance, satire).
+### Q2 — Quels genres et quelles œuvres permettent de situer les entrées du 22 juin ?
 
 > [!INDICATION]
-> Pour chaque auteur, nommer l'œuvre ou le recueil principal que le jury peut tirer.
+> Classer les onze entrées distinctes par genre littéraire (théâtre, poésie, oratoire, philosophie, biographie, correspondance, satire).
+
+> [!INDICATION]
+> Parmi les œuvres connues de chaque auteur, lesquelles appartiennent au corpus de commentaire ?
 
 > [!INDICATION]
 > Repérer quel auteur apparaît dans les deux parties du sujet.
 
 #### Solution
 
-| Auteur (ordre du sujet) | Partie du 22 juin | Genre | Œuvres principales proposées au billet |
+| Auteur ou recueil (ordre du sujet) | Rubrique du 22 juin | Genre | Repères de lecture (en gras, les œuvres du corpus de commentaire) |
 |---|---|---|---|
-| Sénèque | Textes Antiques (Sénèque/Ovide ; Cicéron/Sénèque) | philosophie stoïcienne, théâtre tragique, correspondance philosophique | Lettres à Lucilius (Epistulae morales), tragédies (Thyeste, Médée, Phèdre, Œdipe), traités (De ira, De clementia, De tranquillitate animi) |
-| Ovide | les deux parties | poésie élégiaque et épique | Héroïdes, Amours, Art d'aimer, Métamorphoses, Fastes, Tristes |
-| Cicéron | Textes Antiques (Ovide/Cicéron ; Cicéron/Sénèque) | oratoire, philosophie, correspondance | discours (Philippiques, Catilinaires), Tusculanes, De officiis, De amicitia, De oratore, Lettres à Atticus |
-| Macrobe | Textes Antiques (Macrobe/Augustin) | dialogue philosophique, commentaire | Saturnales, Commentaire au « Songe de Scipion » de Cicéron |
-| Augustin | Textes Antiques (Macrobe/Augustin) | littérature chrétienne et philosophique | Confessions, La Cité de Dieu, De doctrina christiana, Soliloques |
-| Spartien | Textes Antiques (Spartien/Ovide) | biographie impériale | Histoire Auguste (vies des empereurs d'Hadrien à Carus) |
+| Sénèque | Textes Antiques (Sénèque/Ovide ; Cicéron/Sénèque) | philosophie stoïcienne, théâtre tragique, correspondance philosophique | Lettres à Lucilius (Epistulae morales), tragédies (Thyeste, **Médée**, Phèdre, Œdipe), traités (De ira, De clementia, De tranquillitate animi) |
+| Ovide | les deux parties | poésie élégiaque et épique | Héroïdes, **Amours**, Art d'aimer, Métamorphoses, Fastes, Tristes |
+| Cicéron | Textes Antiques (Ovide/Cicéron ; Cicéron/Sénèque) | oratoire, philosophie, correspondance | discours (Philippiques, Catilinaires), Tusculanes, De officiis, **De amicitia**, De oratore, Lettres à Atticus |
+| Macrobe | Textes Antiques (Macrobe/Augustin) | dialogue érudit, commentaire | Saturnales, Commentaire au « Songe de Scipion » de Cicéron |
+| Augustin | Textes Antiques (Macrobe/Augustin) | littérature chrétienne et philosophique | **Confessions, livres I à IV**, La Cité de Dieu, De doctrina christiana, Soliloques |
+| Spartien | Textes Antiques (Spartien/Ovide) | biographie impériale | Plusieurs vies de l’*Histoire Auguste* portent ce nom, dont la *Vie d’Hadrien*. |
 | Suétone | Textes Antiques (Suétone/Ovide) | biographie impériale | La Vie des douze Césars (De vita Caesarum) |
 | Plaute | Traduction et commentaire | comédie latine (palliata) | Aulularia, Miles gloriosus, Amphitryon, Mostellaria, Pseudolus, Captivi |
-| Priapées | Traduction et commentaire | poésie satirique et iambique | Priapeia (recueil de poèmes latins attribués à Priape) |
+| Priapées | Traduction et commentaire | épigramme | *Priapea*, recueil anonyme consacré à Priape |
 | Tibulle | Traduction et commentaire | élégie | Élégies (livres I et II : Délie et Némésis) |
 | Pline le Jeune | Traduction et commentaire | correspondance, panégyrique | Lettres (livres I à X, dont le livre X à Trajan), Panégyrique de Trajan |
 
-Ovide est le seul auteur présent dans les deux parties du 22 juin. Chaque auteur fournit aussi bien des textes courts (7 à 8 lignes) pour la version que des pages pour le commentaire. La difficulté linguistique varie : latin familier et parlé chez Plaute, distique élégiaque chez Tibulle et Ovide, hexamètre chez Ovide (Métamorphoses), prose classique chez Cicéron et Pline, latin tardif plus simple chez Suétone, Spartien, Macrobe et Augustin, prose philosophique dense chez Sénèque.
+Ovide est le seul auteur présent dans les deux rubriques. Le tableau donne des exemples d'œuvres pour situer les auteurs. En « Textes Antiques », seules les quatre œuvres signalées en gras sont au programme du commentaire. Hormis les *Priapées*, le PDF ne donne aucun titre d'œuvre. Il ne précise aucun extrait. La langue varie selon le genre et l'époque, de la langue familière stylisée de Plaute au latin tardif de Macrobe et d'Augustin, en passant par la prose de Cicéron, les distiques élégiaques de Tibulle et les hexamètres des *Métamorphoses* d'Ovide. Suétone et Pline le Jeune écrivent sous le Haut-Empire.
 
 > [!PIEGE]
-> Ne pas préparer les onze auteurs de la même manière : une scène de Plaute (dialogue parlé, quiproquos) ne se traduit pas comme une lettre de Sénèque (prose notionnelle, paradoxes stoïciens).
+> Ne pas préparer les onze entrées de la même manière : une scène de Plaute (dialogue parlé, quiproquos) ne se traduit pas comme une lettre de Sénèque (prose notionnelle, paradoxes stoïciens).
 
 ### Q3 — Comment préparer et passer la traduction (version) d'un texte tiré de ces auteurs ?
 
@@ -78,26 +82,26 @@ Ovide est le seul auteur présent dans les deux parties du 22 juin. Chaque auteu
 > Avant toute traduction, que faut-il repérer dans chaque proposition pour ne pas se tromper de catégorie grammaticale ?
 
 > [!INDICATION]
-> Quelles sont les constructions latines qui structurent toute la phrase et qu'il faut reconnaître avant de traduire (infinitive, ablatif absolu, subordonnées) ?
+> Comment reconnaître le sujet d'un infinitif et les mots qui forment un groupe autonome à l'ablatif ?
 
 > [!INDICATION]
-> Le Gaffiot est fourni : à quoi doit-il servir, et à quoi ne doit-il pas servir ?
+> Quand consulter le Gaffiot et que vérifier dans une entrée ?
 
 #### Solution
 
-**Rappel de cours — l'analyse grammaticale préalable.** Dans une proposition latine, repérer d'abord le **verbe conjugué** (sa personne, sa voix, son mode, son temps), puis les **infinitifs** et la **proposition infinitive** (accusatif + infinitif), les **participes** et l'**ablatif absolu** (ablatif + participe, sans lien grammatical avec le reste de la phrase), puis les subordonnées introduites par une conjonction (cum, ut, ne, quod, si, dum, postquam). Accorder ensuite les **cas** des noms : sujet au nominatif, COD à l'accusatif, COI souvent au datif, complément du nom au génitif, complément circonstanciel à l'ablatif ; accorder les adjectifs et les participes avec leur nom.
+**Rappel de cours — l'analyse grammaticale préalable.** Repérer les **verbes conjugués** (personne, voix, mode, temps), puis les **infinitifs**, les **participes** et les subordonnées introduites par une conjonction (*cum*, *ut*, *ne*, *quod*, *si*, *dum*, *postquam*). Le sujet d'un verbe personnel est normalement au nominatif. Dans la **proposition infinitive**, le sujet exprimé est à l'accusatif. L'**ablatif absolu** forme un groupe autonome, souvent constitué d'un nom et d'un participe à l'ablatif. Vérifier l'accord des adjectifs et des participes avec leur nom, puis les constructions des verbes et des prépositions. Comparer *in urbem venit*, « il vient en ville » (accusatif de destination), et *in urbe manet*, « il reste en ville » (ablatif de localisation).
 
-1. **Présenter brièvement le texte** (auteur, œuvre, situation du passage) avant de traduire.
-2. **Lire le latin à haute voix**, de façon claire, fluide et exacte.
-3. **Analyser la grammaire avant de traduire**, en faisant attention aux homonymies latines : les emplois de *que* (conjonction « que », pronom relatif, pronom interrogatif), le subjonctif (défense avec *ne*, but avec *ut ne*, conséquence avec *ut*, interrogative indirecte), l'infinitif traduit comme une forme conjuguée, le discours indirect, l'ablatif absolu.
-4. **Traduire par groupes de mots**, dans l'ordre du latin, sans omettre aucun passage : l'interprétation proposée doit être claire et unique ; il est inacceptable d'omettre délibérément un passage ou de demander une aide au jury pendant la traduction elle-même.
-5. **Utiliser le Gaffiot de façon méthodique**, après avoir mobilisé son propre vocabulaire : le dictionnaire est là pour aider, en aucun cas pour remplacer les connaissances linguistiques et grammaticales. Un minimum de vocabulaire évite un recours systématique et fastidieux au dictionnaire.
+1. **Distinguer les deux formats**. En « Textes Antiques », commencer directement par la lecture du texte à traduire. En « Traduction et commentaire », présenter brièvement l'extrait avant de le lire.
+2. **Lire le latin à haute voix**, de façon claire, fluide et exacte. Respecter les groupes de sens et les élisions en poésie. Développer les abréviations des prénoms au bon cas et lire les nombres en latin.
+3. **Analyser la grammaire avant de traduire**. L'enclitique *-que* coordonne (*pater materque*, « le père et la mère »). Distinguer le relatif *qui, quae, quod* et l'interrogatif *quis, quid*. Avec le subjonctif, repérer le but (*ut*, négation *ne*), la conséquence (*ut*, négation *ut non*) et l'interrogation indirecte (*quaerit quis veniat*, « il demande qui vient »). Dans *dicit se venire*, *se* est le sujet de *venire*. On traduit cette proposition infinitive par une complétive en français, « il dit qu'il vient ».
+4. **Traduire par groupes de mots**. Reprendre chaque groupe latin à voix haute et en donner aussitôt une traduction française claire et unique. Couvrir tout le texte et adapter l'ordre des mots à la syntaxe française.
+5. **Utiliser le Gaffiot de façon méthodique**, après avoir lu les notes du sujet et mobilisé son propre vocabulaire : le dictionnaire est là pour aider, en aucun cas pour remplacer les connaissances linguistiques et grammaticales. Un minimum de vocabulaire évite un recours systématique et fastidieux au dictionnaire.
 
 > [!METHODE]
-> La traduction se joue avant le premier mot français : dix secondes d'analyse grammaticale (verbe, cas, construction) évitent un contresens en chaîne.
+> Avant de chercher un mot dans le Gaffiot, préciser sa forme et sa fonction. Pour un verbe, vérifier quelle construction correspond au sens envisagé.
 
 > [!JURY]
-> Ce que le jury attend en rédaction : une traduction qui progresse sans trou, même imparfaite, plutôt qu'une suite de mots sans analyse ; l'aide du jury n'intervient qu'à la reprise.
+> Le rapport de latin 2026 sur « Traduction et commentaire » recommande un débit régulier. Des groupes trop longs masquent la construction et une traduction trop lente réduit le temps disponible pour la reprise.
 
 ### Q4 — Comment mener la reprise de la traduction avec le jury ?
 
@@ -111,10 +115,10 @@ Ovide est le seul auteur présent dans les deux parties du 22 juin. Chaque auteu
 
 La reprise fait partie intégrante de la traduction. Le candidat **saisit les indices donnés par le jury, corrige à voix haute et explicitement**, et montre qu'il maîtrise les notions grammaticales de base : morphologie verbale (personne, voix, mode, temps — confondre un participe avec un infinitif, ou se tromper de voix, de mode ou de temps, induit des contresens à grande échelle), cas des noms, conjonctions de subordination, pronoms et autres « petits mots », emplois de l'infinitif.
 
-Même une version très fautive au départ peut conduire à une note honorable pour peu que le candidat ait une maîtrise minimale des notions grammaticales de base et fasse preuve de réactivité pour se saisir des indices donnés. À l'inverse, un manque de réactivité rend la reprise souvent inutile.
+En « Traduction et commentaire », accepter la reprise avant le commentaire permet d'ajuster ensuite l'interprétation du passage. Si elle est différée, elle a lieu après le commentaire. En « Textes Antiques », elle précède le passage au second texte.
 
 > [!PIEGE]
-> Ne pas attendre la reprise pour découvrir le sens du texte : une traduction partie perdante et sans réactivité produit une reprise laborieuse, souvent interrompue faute de temps.
+> Après avoir rectifié une forme, reprendre tout le groupe en français. Si le sujet d'un verbe change, vérifier à qui le texte attribue désormais l'action.
 
 ### Q5 — Comment construire le commentaire (présentation, mouvements, problématique, plan) ?
 
@@ -122,17 +126,17 @@ Même une version très fautive au départ peut conduire à une note honorable p
 > Quelles sont les trois familles d'éléments de contextualisation à donner en présentation ?
 
 > [!INDICATION]
-> Avant la problématique, quelle étape du commentaire structure le texte et rassure le jury ?
+> Avant la problématique, comment faire apparaître la progression du passage ?
 
 > [!INDICATION]
 > Dans quelle langue cite-t-on le texte quand on le cite ?
 
 #### Solution
 
-1. **Présenter l'extrait** avec les éléments nécessaires de contextualisation : **historique** (date, période, circonstances), **générique** (quel genre, quelles conventions — comédie, élégie, lettre, traité philosophique, biographie impériale), **intratextuelle** (place dans l'œuvre, intrigue, ce qui précède et ce qui suit). Le paratexte du billet (titre, chapeau, phrase de contextualisation, notes) est fourni pour clarifier ces points : en faire bon usage.
+1. **Présenter l'extrait** avec les éléments nécessaires de contextualisation : **historique** (date, période, circonstances), **générique** (quel genre, quelles conventions — comédie, élégie, lettre, traité philosophique, biographie impériale), **intratextuelle** (place dans l'œuvre, intrigue, ce qui précède et ce qui suit). Quand il est présent, le paratexte du billet (titre, chapeau, phrase de contextualisation, notes) est fourni pour clarifier ces points : en faire bon usage.
 2. **Découper le texte en mouvements majeurs** et analyser ses articulations : un découpage absent de l'introduction entrave la compréhension de l'ensemble.
-3. **Dégager les enjeux fondamentaux** du passage, puis énoncer une **problématique** et le **plan** qui en découle. Le commentaire composé est tout à fait encouragé ; certains plans linéaires, plus rares, peuvent aussi réussir s'ils sont clairs.
-4. **Citer en latin** quand on cite le texte.
+3. **Dégager les enjeux fondamentaux** du passage, puis énoncer une **problématique** et le **plan** qui en découle. On choisit librement un commentaire composé ou une explication linéaire. Dans les deux cas, la problématique guide l'analyse.
+4. **Citer en latin** les expressions analysées et expliquer leurs effets. En « Textes Antiques », il est inutile de lire d'abord tout le passage bilingue. Conclure en répondant à la problématique avant l'entretien.
 
 > [!METHODE]
 > Structure d'une introduction de commentaire : présentation contextualisée → découpage en mouvements → problématique → annonce du plan. Ne jamais commencer par une analyse sans avoir situé le texte.
@@ -143,176 +147,189 @@ Même une version très fautive au départ peut conduire à une note honorable p
 > À quelles échelles faut-il lire le texte pour que l'analyse soit « fine et pertinente » ?
 
 > [!INDICATION]
-> Quels sont les deux dérives opposées que le jury distingue dans l'analyse (l'une remplace le texte, l'autre l'ignore) ?
+> Quelles sont les deux dérives à éviter quand on passe du texte aux connaissances sur l'œuvre ?
 
 > [!INDICATION]
 > Dans le temps de passage, que faut-il réserver à la fin ?
 
 #### Solution
 
-L'analyse doit être **fine et pertinente à plusieurs échelles** (le mot, la phrase, le mouvement, l'ensemble de l'œuvre), avec des **références précises au texte latin**, et s'appuyer sur la connaissance du **corpus** acquise pendant l'année : échos intratextuels, reprise de motifs, résonances entre œuvres du programme. Lire correctement et attentivement le texte proposé est le premier atout d'un commentaire.
+L'analyse doit être **fine et pertinente à plusieurs échelles** (le mot, la phrase, le mouvement, l'ensemble de l'œuvre), avec des **références précises au texte latin**, et mobiliser les connaissances qui éclairent le passage. Pour « Textes Antiques », situer l'extrait dans l'œuvre du **corpus** et justifier les rapprochements par des échos précis. En « Traduction et commentaire », on peut montrer comment un effet de ton ou de rythme éclaire un choix de traduction. Lire correctement et attentivement le texte proposé est le premier atout d'un commentaire.
 
 Deux écueils, opposés, sont à éviter : la **paraphrase** (se borner à résumer ou reformuler le contenu du texte) et le **hors-sujet** (intégrer à l'oral tout ce que l'on sait de l'œuvre, au détriment d'une approche spécifique du passage, avec des références vagues). L'érudition est bienvenue quand elle est convoquée à propos.
 
-L'**entretien** avec le jury fait partie du temps de passage : il faut réserver du temps à la fin de l'exposé pour expliciter, développer, nuancer, voire rectifier son propos. La bonne gestion du temps est un critère formel d'évaluation ; il est peu stratégique de remplir toute la durée en parlant et de réduire l'entretien à portion congrue.
+L'**entretien** avec le jury fait partie du temps de passage : il faut réserver du temps à la fin de l'exposé pour expliciter, développer, nuancer, voire rectifier son propos. Une traduction trop lente peut réduire le temps de reprise.
 
 > [!PIEGE]
 > Ne pas « délayer » le propos pour remplir le temps imparti : mieux vaut un exposé plus court et un vrai temps d'échange avec le jury.
 
-### Q7 — Dans la partie Textes Antiques, comment articuler la mise en regard des deux auteurs d'un billet par paires ?
+### Q7 — Dans « Textes Antiques », comment lire les paires d'auteurs du 22 juin ?
 
 > [!INDICATION]
-> Un billet par paires (Sénèque/Ovide, Macrobe/Augustin…) : quel est le risque méthodologique à éviter d'emblée ?
+> Quel travail est demandé sur le texte hors corpus ? Quel travail est demandé sur l'extrait bilingue ?
 
 > [!INDICATION]
-> Comment trouver le fil conducteur du commentaire : sur quoi porte la confrontation — un thème, une figure, une question morale ?
+> Où se placent Macrobe, Spartien et Suétone dans les paires ? Vérifier s'ils figurent au corpus de commentaire.
 
 > [!INDICATION]
-> Où la problématique transversale doit-elle être annoncée ?
+> Un auteur du corpus peut-il aussi avoir écrit des œuvres hors corpus ?
 
 #### Solution
 
-Le billet par paires invite à un **commentaire de confrontation**, et non à deux commentaires juxtaposés. La méthode est la suivante :
+Le PDF ne légende pas la barre oblique. Pour en déterminer le sens, rapprocher le déroulement de l'oral de la liste des œuvres au programme.
 
-- **Dégager le sujet commun** que les deux auteurs éclairent (la passion, le pouvoir, l'exil, la mort, la conversion…) : c'est lui qui fournit la problématique transversale.
-- **Lire chaque texte à la lumière de l'autre** : points de convergence et de divergence sur le genre, le ton, le registre, la vision du monde (par exemple le moraliste stoïcien contre le poète élégiaque).
-- **Construire le plan autour de la confrontation** : annoncer dès l'introduction la problématique transversale, à laquelle répondent les parties du développement ; chaque partie fait dialoguer les deux textes.
-- **Citer en latin les deux textes** et les faire se répondre dans l'analyse.
+- **À gauche**, Macrobe, Spartien et Suétone sont absents du corpus. Sénèque, Ovide et Cicéron peuvent eux aussi fournir des versions prises en dehors des œuvres retenues.
+- **À droite**, on retrouve exactement les quatre auteurs du corpus. Ovide revient trois fois, Cicéron, Augustin et Sénèque une fois chacun.
+- L'ordre **traduction / commentaire** rend donc compte des six paires. Dans « Sénèque/Ovide », la version porte sur Sénèque et le commentaire sur les *Amours*. Dans « Cicéron/Sénèque », c'est *Médée* qui est à commenter.
+
+Les passages des Q8 à Q13 servent d'exemples d'entraînement. Aucun de ces passages précis n'est identifiable sur la feuille du 22 juin.
 
 > [!PIEGE]
-> L'écueil principal est la juxtaposition : deux monographies l'une après l'autre, sans que les textes se répondent jamais. Le jury lit un commentaire croisé, pas deux commentaires.
+> Le thème « Amour et amitié » est commun aux deux exercices. Construire un commentaire comparé ferait perdre de vue l'extrait bilingue, seul objet du commentaire.
 
 > [!METHODE]
-> Réflexe réutilisable : dès la lecture du billet, noter en une ligne ce que chaque auteur apporte sur le sujet commun — cette ligne devient la problématique.
+> Séparer les notes de version et de commentaire. Pour la version, noter les groupes latins et leur traduction. Pour le commentaire, relever les mots qui marquent les étapes du passage et leur effet.
 
-### Q8 — Billet Sénèque/Ovide : quels enjeux de mise en regard ?
-
-> [!INDICATION]
-> Quels sont les deux grands domaines de l'œuvre de Sénèque (philosophie, théâtre) et quelles passions y sont représentées ?
+### Q8 — Sénèque/Ovide — que traduire et que commenter ?
 
 > [!INDICATION]
-> Chez Ovide, quelles œuvres chantent la douleur amoureuse et la passion ?
+> Comment distinguer, chez Sénèque, la parole d'un personnage et l'adresse d'un auteur à son lecteur ?
 
 > [!INDICATION]
-> Sur quoi peut porter la confrontation : qui parle, et quelle victime de la passion est représentée ?
+> Quel recueil d'Ovide est au programme du commentaire ? Quel mètre y rencontre-t-on ?
+
+> [!INDICATION]
+> Si le poète emploie un vocabulaire inattendu pour parler d'amour, quel effet produit ce décalage ?
 
 #### Solution
 
-Sénèque (v. 4 av. J.-C. - 65 apr. J.-C.) est le philosophe stoïcien des **Lettres à Lucilius** — la maîtrise de soi, la colère (*De ira*), la brièveté de la vie — et le tragique dont les héros sont dévorés par la passion (*furor* dans Thyeste, Médée, Phèdre). Ovide (43 av. J.-C. - 17/18 apr. J.-C.) est le poète des **Héroïdes** — la plainte amoureuse de femmes abandonnées (Pénélope, Didon, Phèdre) — et des **Métamorphoses**, où les passions déchaînées se changent en mythe. La mise en regard porte sur **la représentation de la passion** : le philosophe moraliste qui veut la dompter, le poète élégiaque qui la chante, le dramaturge qui la montre comme destruction ; le locuteur (le sage, l'amante, le héros) et la victime de la passion ; la consolation possible — philosophie chez Sénèque, poésie et mémoire chez Ovide. On peut aussi confronter le **théâtre** de Sénèque (la scène, le masque tragique) et le **récit mythologique** d'Ovide (la métamorphose comme dénouement).
+**Traduction — Sénèque.** L'extrait est pris hors de *Médée*. Sénèque (v. 4 av. J.-C. - 65 apr. J.-C.) est à la fois le philosophe stoïcien des *Lettres à Lucilius* et l'auteur de tragédies comme *Thyeste* et *Phèdre*. Identifier le locuteur et le destinataire avant de traduire les apostrophes et les impératifs. Dans une lettre de conseil, la deuxième personne peut viser Lucilius. Au théâtre, les indications de changement de réplique permettent de rétablir le sujet des verbes.
 
-### Q9 — Billet Ovide/Cicéron : quels enjeux de mise en regard ?
+**Commentaire — Ovide, *Amours*.** Examiner la voix de l'amant et le rythme des distiques élégiaques. En I, 9, par exemple, *militat omnis amans* (« tout amant est soldat ») devient une formule insistante par sa reprise à la fin du premier distique. Le poète invite son destinataire à reconnaître dans les épreuves de l'amour celles du soldat. Le nom d'Atticus au vocatif et l'impératif *crede* (« crois ») font entendre, au milieu de cette maxime générale, la voix du poète qui cherche à convaincre.
 
-> [!INDICATION]
-> Ovide écrit en vers, Cicéron en prose : quels « métiers » de l'écrit cela donne-t-il (poète, orateur, philosophe, homme d'État) ?
-
-> [!INDICATION]
-> Quels genres de Cicéron peuvent dialoguer avec les Héroïdes ou les Métamorphoses d'Ovide ?
+### Q9 — Ovide/Cicéron — que traduire et que commenter ?
 
 > [!INDICATION]
-> Les deux auteurs ont connu l'exil : quelles œuvres le disent chez chacun ?
+> En poésie, où chercher le nom auquel se rapporte un adjectif placé devant la coupe ou la fin du vers ?
+
+> [!INDICATION]
+> Dans quel genre Cicéron fait-il entendre plusieurs voix ? À qui attribuer chaque argument ?
+
+> [!INDICATION]
+> Comment reconnaître dans le dialogue une hypothèse discutée puis écartée ?
 
 #### Solution
 
-Ovide et Cicéron (106-43 av. J.-C.) incarnent deux écritures de la romanité : la **poésie** (Héroïdes, Amours, Art d'aimer, Métamorphoses) et la **prose** (discours judiciaire et politique — Philippiques, Catilinaires —, traités philosophiques — Tusculanes, De officiis, De amicitia —, correspondance avec Atticus). La mise en regard peut porter sur l'**art et la cité** : l'orateur qui parle devant le peuple et le poète qui s'adresse à un public de lecteurs ; la morale civique romaine (De officiis) et la morale érotique d'Ovide (Art d'aimer) ; l'**exil** — les Tristes d'Ovide, les lettres de Cicéron après sa condamnation de 58 av. J.-C. : deux voix pour dire la douleur d'être séparé de Rome ; enfin la **métamorphose comme poétique** chez Ovide contre la **période oratoire** chez Cicéron, deux esthétiques du vers et de la prose.
+**Traduction — Ovide.** Le passage est pris hors des *Amours*. Reconstituer les groupes que l'ordre des vers peut disjoindre en s'appuyant sur les accords. Dans une lettre des *Héroïdes*, par exemple, identifier qui écrit et à qui avant de traduire les pronoms.
 
-### Q10 — Billet Macrobe/Augustin : quels enjeux de mise en regard ?
+**Commentaire — Cicéron, *L'Amitié*.** Situer la réplique dans le dialogue et suivre le raisonnement de Lélius. Aux paragraphes 26 à 32, par exemple, il examine si l'amitié naît du besoin ou d'une inclination naturelle. Les services rendus découlent de l'amitié, sans que l'espoir d'en tirer avantage explique sa naissance. Au paragraphe 30, Lélius prend à témoin son amitié avec Scipion. Les questions brèves et les réponses catégoriques donnent à son expérience personnelle la valeur d'un argument.
+
+### Q10 — Macrobe/Augustin — que traduire et que commenter ?
 
 > [!INDICATION]
-> À quelle époque vivent Macrobe et Augustin, et quelle part de leur œuvre relève de la philosophie, quelle part de la religion ?
+> Dans un récit de conversation, comment distinguer la voix du narrateur de celle des interlocuteurs ?
 
 > [!INDICATION]
-> Quels thèmes communs aux Saturnales et aux Confessions peut-on confronter (la mémoire, le bonheur, la conversion) ?
+> Chez Augustin, le narrateur et le personnage qu'il était au moment des faits portent-ils le même jugement ?
 
 #### Solution
 
-Macrobe (IVe-Ve siècle apr. J.-C.) et Augustin (354-430) sont deux prosateurs de la Latinité tardive, l'un païen, l'autre chrétien. Macrobe écrit les **Saturnales** — un dialogue philosophique tenu pendant les fêtes de Saturne, qui fait le bilan du savoir antique (rhétorique, droit, médecine, religion) — et un **Commentaire au Songe de Scipion** de Cicéron, où le néoplatonisme trace la voie du bien et de la vie bienheureuse après la mort. Augustin écrit les **Confessions** — le récit d'une conversion et d'une mémoire — et **La Cité de Dieu**, qui oppose la cité terrestre à la cité de Dieu. La mise en regard porte sur **deux réponses à la crise de l'Empire romain** : la philosophie païenne et la foi chrétienne comme voies de salut ; le bonheur (le Songe de Scipion et les Confessions) ; la mémoire et l'identité (les Saturnales comme encyclopédie du savoir antique, les Confessions comme introspection) ; le **dialogue philosophique**, forme commune aux deux auteurs.
+**Traduction — Macrobe.** Ce prosateur de l'Antiquité tardive a écrit les *Saturnales*, dialogue érudit situé pendant les fêtes de Saturne, et un *Commentaire au Songe de Scipion* de Cicéron. Si le texte rapporte une conversation, repérer les verbes de parole et les changements de locuteur pour attribuer les propos.
+
+**Commentaire — Augustin, *Confessions*, livres I à IV.** Distinguer le point de vue de l'enfant ou du jeune homme et celui du narrateur adulte qui s'adresse à Dieu. Au livre IV (4, 7-9), par exemple, la mort de l'ami rend douloureux les lieux autrefois partagés. Le narrateur interroge rétrospectivement ce qui fait la vérité d'une amitié. Au paragraphe 7, Augustin dit à Dieu que lui seul unit les hommes dans l'amitié véritable. Puis le retour de *quidquid* (« tout ce que ») au paragraphe 9 fait sentir combien le deuil envahit le monde familier.
 
 > [!PIEGE]
-> Ne pas réduire Augustin à « l'auteur chrétien » et Macrobe à « l'auteur païen » : les deux écrivent de la philosophie en latin, dans des formes proches (dialogue, commentaire), et c'est précisément leur confrontation qui fait le commentaire.
+> La conversion racontée au livre VIII se situe au-delà des livres inscrits au programme. Dans les premiers livres, expliquer comment le narrateur relit son passé à la lumière de sa foi.
 
-### Q11 — Billet Spartien/Ovide : quels enjeux de mise en regard ?
-
-> [!INDICATION]
-> Quel genre pratique Spartien dans l'Histoire Auguste, et quel ton adopte-t-il ?
+### Q11 — Spartien/Ovide — que traduire et que commenter ?
 
 > [!INDICATION]
-> Où Ovide raconte-t-il les princes dans les Métamorphoses (quel livre pour Auguste) ?
+> Que désigne le nom de Spartien dans la tradition manuscrite de l’*Histoire Auguste* ?
 
 > [!INDICATION]
-> Histoire ou mythe : que devient le même personnage (Auguste, les empereurs) chez l'un et chez l'autre ?
+> Si plusieurs personnages sont nommés dans une biographie, comment retrouver le sujet de chaque verbe ?
+
+> [!INDICATION]
+> Dans le premier poème des *Amours*, comment l'action de Cupidon se fait-elle entendre dans le rythme des vers ?
 
 #### Solution
 
-Spartien (IVe siècle apr. J.-C.) est l'auteur de l'**Histoire Auguste**, recueil de vies d'empereurs (d'Hadrien à Carus) écrit dans un latin simple, par **anecdotes et portraits** : chaque vie accumule les faits, les mots célèbres et les vices du prince. Ovide raconte les mêmes figures dans les **Métamorphoses** — notamment l'apothéose d'Auguste au livre XV — où les princes deviennent des personnages de mythe, dévorés ou transfigurés par les passions. La mise en regard porte sur **le prince raconté** : le biographe sénatorial qui note, parfois crûment, les cruautés et les prodiges des Césars, contre le poète qui transfigure les mêmes figures en fable ; l'**histoire et le mythe** comme deux façons de dire le pouvoir ; la mémoire politique d'Auguste chez l'un et chez l'autre.
+**Traduction — Spartien.** Plusieurs biographies impériales de l’*Histoire Auguste*, dont la *Vie d’Hadrien*, sont transmises sous le nom d'Aelius Spartianus. L'identité de l'auteur reste discutée. Dans une anecdote, distinguer les actes du prince des propos rapportés à son sujet. Un verbe déclaratif peut introduire une infinitive dont le sujet, à l'accusatif, diffère de celui de la principale.
 
-### Q12 — Billet Suétone/Ovide : quels enjeux de mise en regard ?
+**Commentaire — Ovide, *Amours*.** Le premier poème du recueil offre un exemple de jeu sur les genres. Le poète se prépare à chanter les armes et la guerre, mais Cupidon dérobe un pied au second vers (I, 1, v. 1-4). L'alternance de l'hexamètre et du pentamètre fait entendre le passage du projet épique à l'élégie. Le mot initial *arma* suscite une attente épique. Le rire de Cupidon et le double sens de *pedem* (« pied ») transforment la contrainte métrique en plaisanterie.
 
-> [!INDICATION]
-> Quelle est la structure des vies de Suétone dans La Vie des douze Césars (faits, mœurs, derniers mots) ?
-
-> [!INDICATION]
-> Quels empereurs de Suétone (Caligula, Néron, Domitien) peuvent être lus à la lumière des Métamorphoses ?
+### Q12 — Suétone/Ovide — que traduire et que commenter ?
 
 > [!INDICATION]
-> Le biographe et le poète partagent-ils le même regard moral sur le pouvoir ?
+> Comment repérer, dans une anecdote de Suétone, une information que le biographe attribue à un tiers ?
+
+> [!INDICATION]
+> Quel est le recueil d'Ovide à commenter et qui prend la parole dans le poème ?
+
+> [!INDICATION]
+> Quels indices permettent de distinguer, dans une adresse à la maîtresse, le reproche de la plainte ?
 
 #### Solution
 
-Suétone (v. 69 - v. 122 apr. J.-C.) a laissé **La Vie des douze Césars** : douze biographies où le **portrait moral**, la vie privée et les derniers mots des empereurs (Caligula, Néron, Domitien) tiennent autant de place que les faits politiques. Ovide, dans les **Métamorphoses**, fait des mêmes figures des personnages de mythe, dévorés par les passions (la colère, l'amour, l'ambition). La mise en regard porte sur **le pouvoir et ses dérives** : la folie des Césars racontée sobrement, presque sèchement, par le biographe, et la passion déchaînée chantée par le poète ; le **rire et la satire** (les anecdotes scabreuses de Suétone, la fable d'Ovide) ; deux regards sur la cour impériale — celui du secrétaire d'Hadrien (Suétone) et celui du poète de la cour d'Auguste (Ovide).
+**Traduction — Suétone.** Secrétaire d'Hadrien, Suétone est l'auteur de la *Vie des douze Césars*, où le portrait moral, la vie privée et les mots attribués aux princes ont une place importante. Respecter les marques de discours rapporté, notamment lorsqu'elles signalent une rumeur. Ainsi, traduire un éventuel *fertur* par « on rapporte que » permet de conserver la distance entre le biographe et sa source.
 
-### Q13 — Billet Cicéron/Sénèque : quels enjeux de mise en regard ?
+**Commentaire — Ovide, *Amours*.** Identifier le ton de la voix élégiaque. En I, 14, par exemple, le poète rappelle à sa maîtresse qu'il lui avait déconseillé de teindre ses cheveux. La reprise de cet avertissement, suivie du constat qu'il ne lui reste plus rien à teindre, donne à l'ouverture la pointe d'un reproche moqueur. Dans le premier distique, l'imparfait *dicebam* (« je disais ») s'oppose au présent *est*, souligné par *iam* (« désormais »). Le changement de temps suffit à faire mesurer l'écart entre le conseil passé et le résultat présent.
 
-> [!INDICATION]
-> Quelle carrière politique Cicéron mène-t-il, et contre qui écrit-il les Philippiques ?
-
-> [!INDICATION]
-> Quels traités de Sénèque sous l'Empire dialoguent avec les Tusculanes ou le De officiis de Cicéron ?
+### Q13 — Cicéron/Sénèque — que traduire et que commenter ?
 
 > [!INDICATION]
-> Comment chacun des deux auteurs est-il mort : que raconte cette mort du rapport au pouvoir ?
+> Que peut apporter le repérage des corrélatifs à la traduction d'une période de Cicéron ?
+
+> [!INDICATION]
+> Dans la tragédie au programme, qui parle et à quel moment de l'action ?
+
+> [!INDICATION]
+> Quel effet produit, au début de la pièce, le passage des dieux du mariage aux divinités vengeresses ?
 
 #### Solution
 
-Cicéron et Sénèque sont les deux grandes voix de la prose latine classique face au pouvoir. Cicéron, orateur de la République finissante (les **Philippiques** contre Antoine) et philosophe des **Tusculanes** (la douleur morale et sa guérison) et du **De officiis** (le devoir), est assassiné en 43 av. J.-C. sur ordre d'Antoine. Sénèque, précepteur puis conseiller de Néron, écrit sous l'Empire les **Lettres à Lucilius** (la philosophie comme consolation et exercice spirituel), le De ira, le De clementia, et se donne la mort en 65 apr. J.-C. sur ordre de Néron. La mise en regard porte sur **la vertu et le tyran** : que peut le sage devant le pouvoir absolu ? ; la **consolation philosophique** (Tusculanes contre les Lettres à Lucilius et les consolations de Sénèque) ; la **mort volontaire** (Caton chez Cicéron, Sénèque lui-même) ; deux tempéraments, l'homme d'action et le contemplatif.
+**Traduction — Cicéron.** Le passage est pris hors du dialogue *L'Amitié*. Dans une période oratoire, isoler le verbe principal, délimiter les subordonnées et restituer les liens logiques. Ainsi, *non solum… sed etiam* unit deux éléments qu'on peut rendre par « non seulement… mais encore ».
+
+**Commentaire — Sénèque, *Médée*.** Situer la prise de parole dans l'action et examiner ce qu'elle révèle du personnage. Dans les dix-huit premiers vers, par exemple, Médée invoque d'abord les dieux du mariage, puis appelle les divinités vengeresses. Le rappel des serments de Jason fait basculer la prière dans la malédiction. La répétition de *nunc* (« maintenant ») et de l'impératif *adeste* (« venez ») presse les déesses d'agir. La reprise de *letum* (« la mort ») précise le sort réclamé pour la nouvelle épouse de Jason et sa famille.
 
 > [!METHODE]
-> Sur un billet Cicéron/Sénèque, chercher systématiquement : le rapport au pouvoir, la consolation, la mort — trois entrées sûres pour la confrontation.
+> Avant d'attribuer à Médée une passion ou une intention, préciser à qui elle parle et ce qu'elle cherche à obtenir. Justifier la réponse par les mots et le rythme de la réplique.
 
 ### Q14 — Plaute : quels textes, quels enjeux de lecture ?
 
 > [!INDICATION]
-> Quelles sont les grandes comédies de Plaute, et quels types de personnages y reviennent (l'esclave rusé, le vieillard, le soldat) ?
+> Quelles sont les grandes comédies de Plaute, et quels types de personnages y reviennent ?
 
 > [!INDICATION]
-> En version, quelles marques du latin parlé faut-il repérer (interjections, proverbes, mètres du dialogue) ?
+> Quelles marques d'oralité et quels changements de rythme permettent de faire entendre les répliques ?
 
 #### Solution
 
-Plaute (v. 254-184 av. J.-C.) est le grand auteur de la **comédie latine** (palliata) : Aulularia, Miles gloriosus, Amphitryon, Mostellaria, Pseudolus, Captivi. Caractéristiques : un latin **familier et parlé**, des quiproquos et des renversements de situation, des **types fixes** (l'esclave rusé *servus callidus*, le vieillard *senex*, le soldat *miles gloriosus*, la courtisane *meretrix*), le mètre du dialogue (sénario iambe), des jeux de mots et des calembours souvent intraduisibles. En version : repérer les interjections (hercle, edepol, euhoe), les proverbes, les passages en mètres variés, et rendre la vivacité du dialogue. En commentaire : le **rire et le masque**, le renversement des rôles sociaux, la critique des mœurs (l'avarice dans l'Aulularia, la vantardise dans le Miles gloriosus), la langue de la comédie comme reflet du latin parlé à Rome.
+Plaute (v. 254-184 av. J.-C.) est le grand auteur de la **comédie latine** (palliata) : Aulularia, Miles gloriosus, Amphitryon, Mostellaria, Pseudolus, Captivi. Caractéristiques : une langue de scène qui imite le **latin familier**, des quiproquos et des renversements de situation, des **types fixes** (l'esclave rusé *servus callidus*, le vieillard *senex*, le soldat *miles gloriosus*, la courtisane *meretrix*), le **sénaire iambique** des parties parlées, en alternance avec d'autres mètres, des jeux de mots et des calembours souvent intraduisibles. En version : repérer les interjections (*hercle*, *edepol*), les proverbes, les passages en mètres variés, et rendre la vivacité du dialogue. En commentaire : le **rire et le masque**, le renversement des rôles sociaux, la critique des mœurs (l'avarice dans l'Aulularia, la vantardise dans le Miles gloriosus), les effets d'oralité produits par le rythme des répliques. Dans une scène de confidence amoureuse, observer par exemple qui mène l'échange et qui reste maître de l'intrigue.
 
 ### Q15 — Ovide : quels textes, quels enjeux de lecture ?
 
 > [!INDICATION]
-> Quelles sont les deux grandes formes de l'œuvre d'Ovide (élégie, épée) et quelles œuvres en sont les chefs-d'œuvre ?
+> Comment le choix du mètre permet-il de distinguer les *Fastes* des *Métamorphoses* ?
 
 > [!INDICATION]
-> En version, comment le distique élégiaque et l'hexamètre se traduisent-ils ?
+> En version, les groupes de sens coïncident-ils toujours avec les limites du vers ?
 
 #### Solution
 
-Ovide (43 av. J.-C. - 17/18 apr. J.-C.) est le poète de l'**élégie** — Amours, **Héroïdes** (lettres d'héroïnes de la mythologie : Pénélope à Ulysse, Didon à Énée, Phèdre à Hippolyte, Médée à Jason) — et de l'**épopée** — **Métamorphoses** (quinze livres de mythes reliés par la métamorphose), Fastes. Le **distique élégiaque** (hexamètre suivi d'un pentamètre) et l'hexamètre dactylique structurent ses vers. En version : rendre les allusions mythologiques, les hyperboles, la plainte amoureuse (le paraclausithyron, devant la porte close), les apostrophes. En commentaire : la **mythologie comme langue poétique** (le mythe exemplaire), le thème de l'amour et de la douleur, la figure de l'amant élégiaque, l'exil (Tristes) comme expérience de la séparation de Rome.
+Ovide (43 av. J.-C. - 17/18 apr. J.-C.) est le poète de l'**élégie** — Amours, **Héroïdes** (notamment les lettres de Pénélope à Ulysse, Didon à Énée, Phèdre à Hippolyte, Médée à Jason) — et de l'**épopée** — **Métamorphoses** (quinze livres en hexamètres dactyliques). Les *Fastes*, poème consacré au calendrier romain, sont écrits en **distiques élégiaques** (un hexamètre suivi d'un pentamètre). Dans un texte en vers, relier les mots qui s'accordent, même quand la phrase se poursuit au vers suivant. En version : rendre les allusions mythologiques, les hyperboles, la plainte amoureuse (le paraclausithyron, devant la porte close), les apostrophes. En commentaire : la **mythologie comme langue poétique** (le mythe exemplaire), le thème de l'amour et de la douleur, la figure de l'amant élégiaque, l'exil (Tristes) comme expérience de la séparation de Rome.
 
 ### Q16 — Priapées : quels textes, quels enjeux de lecture ?
 
 > [!INDICATION]
-> À qui sont attribués les poèmes des Priapées, et dans quel contexte rituel les imagine-t-on prononcés ?
+> Qui parle dans le poème ? Le dieu est-il le locuteur, le destinataire ou l'objet du discours ?
 
 > [!INDICATION]
-> Quels tons et quels mètres dominent le recueil (invective, obscénité, iambe, choliambe) ?
+> Quels indices de ton permettent d'identifier un éloge, une menace ou une plaisanterie ?
 
 #### Solution
 
-Les **Priapées** (Priapeia) sont un recueil de poèmes latins de **métrique variée** (iambe, choliambe, hendécasyllabes) attribués à **Priape**, le dieu gardien des jardins et des vergers, représenté par un phallus. Le ton est **obscène et satirique** : invectives contre les voleurs de fruits, menaces sexuelles contre les intrus, recettes et conseils rituels. En version : le vocabulaire cru et technique, l'invective, les interjections ; la métrique changeante demande de repérer le mètre de chaque passage avant de traduire. En commentaire : la **poésie iambique** et sa tradition grecque (Archiloque, Hipponax), le rire rituel et la fonction apotropaïque du dieu, la frontière entre comique et obscène, la satire des vices de la campagne.
+Les **Priapées** (*Priapea*) forment un recueil anonyme d'épigrammes latines consacrées à Priape, dieu de la fécondité et gardien des jardins. Certaines pièces donnent la parole au dieu, d'autres s'adressent à lui. Le recueil emploie des distiques élégiaques, des hendécasyllabes et des choliambes. La scansion n'est pas exigée. En version, identifier le locuteur et le destinataire à partir des personnes verbales et des apostrophes. En commentaire, examiner selon le passage l'invective contre les voleurs, le rôle protecteur du dieu, le comique et le registre obscène. Dans un hymne, par exemple, les invocations peuvent célébrer la fécondité de Priape. On vérifiera à qui s'adressent les impératifs avant de conclure à une menace.
 
 > [!PIEGE]
 > Ne pas traduire les Priapées en les adoucissant ni en les chargeant : le ton cru fait partie du texte, qu'il faut rendre avec exactitude, sans le commenter comme un écart de langue.
@@ -320,37 +337,37 @@ Les **Priapées** (Priapeia) sont un recueil de poèmes latins de **métrique va
 ### Q17 — Tibulle : quels textes, quels enjeux de lecture ?
 
 > [!INDICATION]
-> Quelles sont les deux figures féminines des deux livres des Élégies (Délie, Némésis) ?
+> Comment les noms propres et les apostrophes permettent-ils de savoir à qui s'adresse le poète ?
 
 > [!INDICATION]
-> Quels thèmes s'opposent dans l'élégie de Tibulle (l'amour, la campagne, la guerre, la paix) ?
+> À quels choix de vie le locuteur oppose-t-il son idéal amoureux ?
 
 #### Solution
 
-Tibulle (v. 55-19 av. J.-C.) est l'auteur des **Élégies** (deux livres) : l'amour pour **Délie** (livre I) puis pour **Némésis** (livre II), entre scènes de séduction, de séparation, de maladie d'amour et de deuil. L'élégie tibullienne mêle la plainte amoureuse et le thème de la **campagne** (*otium* : la vie retirée à la campagne, contre la *militia*, la guerre, et pour la paix). En version : le **distique élégiaque**, le vocabulaire amoureux et pastoral, les apostrophes, les exclamations. En commentaire : la **topique élégiaque** (la porte close, le service de l'amour, la paraclausithyron), le **paysage comme miroir du sentiment**, la figure du poète élégiaque (amant et poète), la célébration de la paix augustéenne.
+Tibulle (v. 55-19 av. J.-C.) est l'auteur des **Élégies** (deux livres) : l'amour pour **Délie** (livre I) puis pour **Némésis** (livre II), entre scènes de séduction, de séparation, de maladie d'amour et de deuil. L'élégie tibullienne mêle la plainte amoureuse et l'idéal de paix à la **campagne**. En I, 1, le poète oppose la vie retirée qu'il désire aux campagnes militaires de Messalla. Il se dépeint pourtant captif des liens amoureux, ce qui complique l'image d'une existence paisible. En version : le **distique élégiaque**, le vocabulaire amoureux et pastoral, les apostrophes, les exclamations. En commentaire : la **topique élégiaque** (le *paraclausithyron*, plainte de l'amant devant la porte close, le service de l'amour, la maladie d'amour), le **paysage comme miroir du sentiment**, la figure du poète élégiaque (amant et poète), l'éloge de la paix (I, 10).
 
 ### Q18 — Pline le Jeune : quels textes, quels enjeux de lecture ?
 
 > [!INDICATION]
-> Quels sont les deux grands recueils de Pline le Jeune (les Lettres, le Panégyrique) et à qui écrit-il dans le livre X ?
+> À quel genre appartient chacune des deux grandes œuvres de Pline le Jeune ? À qui écrit-il dans le livre X des *Lettres* ?
 
 > [!INDICATION]
-> Quelles lettres célèbres des livres VI et X (Vésuve, chrétiens) montrent la variété du recueil épistolaire ?
+> Que change le statut du destinataire dans la manière de raconter un fait ou de formuler une demande ?
 
 #### Solution
 
-Pline le Jeune (v. 61/62 - v. 113 apr. J.-C.) est l'auteur des **Lettres** (dix livres, dont le **livre X**, correspondance officielle avec l'empereur Trajan, qui contient le célèbre passage sur le traitement des chrétiens) et du **Panégyrique de Trajan**. Ses lettres forment un tableau de la vie quotidienne de l'élite romaine sous Trajan : l'éruption du Vésuve et la mort de Pline l'Ancien (lettres VI, 16 et 20), les procès, les voyages, les lectures, l'amitié. En version : la **lettre familière**, la période cicéronienne avec ses subordonnées en cascade, le vocabulaire abstrait et administratif. En commentaire : l'**éloge du prince** et de ses vertus (le Panégyrique, modèle du genre), le **loisir lettré** (*otium*) et l'amitié, la vie politique et judiciaire de l'époque trajane, le style de la prose classique dite « attique ».
+Pline le Jeune (v. 61/62 - v. 113 apr. J.-C.) est l'auteur des **Lettres** (dix livres) et du **Panégyrique de Trajan**, discours d'éloge. Dans deux lettres à Tacite sur l'éruption du Vésuve en 79, Pline raconte la mort de son oncle Pline l'Ancien (VI, 16), puis ce qu'il a lui-même vécu à Misène (VI, 20). Le livre X réunit sa correspondance avec Trajan, dont leur échange sur les chrétiens (X, 96-97). En version, identifier l'auteur de la lettre et son destinataire. En X, 96, par exemple, le gouverneur consulte l'empereur, qui lui répond en X, 97. D'une lettre à l'autre, les pronoms de première et de deuxième personne changent donc de référent. En commentaire, relier le ton au but de la lettre et aux rapports entre les correspondants. En VI, 16, Pline répond à une demande de Tacite, auquel il confie le souvenir de son oncle pour qu'il le transmette à la postérité. L'amitié et le loisir lettré (*otium*) sont des thèmes fréquents des lettres privées.
 
 > [!METHODE]
-> Sur une lettre de Pline, chercher systématiquement : l Ethos de l'épistolier (qui écrit, à qui, dans quel but), la structure de la lettre (salut, narration, réflexion, formule de congé), et le style — trois entrées de commentaire sûres.
+> Pour saisir l'ethos de l'épistolier, c'est-à-dire l'image qu'il donne de lui-même, examiner comment il s'adresse à son correspondant, justifie sa démarche et termine sa lettre.
 
 ## Bilan
 
-- **Traduction** : présentation brève du texte, lecture claire, analyse grammaticale préalable (verbes, infinitifs, proposition infinitive, participes, ablatif absolu, subordonnées, cas), traduction par groupes de mots sans omission, Gaffiot utilisé méthodiquement ; la **reprise avec le jury est décisive** et peut faire regagner beaucoup de points.
-- **Commentaire** : présentation contextualisée (historique, générique, intratextuelle), **découpage en mouvements**, problématique et plan annoncés (commentaire composé), citations en latin, analyse précise à plusieurs échelles appuyée sur la connaissance du corpus ; réserver du temps à l'**entretien**. Éviter la paraphrase et le hors-sujet.
-- **Mise en regard (Textes Antiques)** : un billet par paires d'auteurs se traite par une problématique transversale qui fait dialoguer les deux textes (thème commun, convergences, divergences), jamais par deux commentaires juxtaposés.
-- **Gestion du temps** (épreuve commune Textes antiques, rapport 2026) : 1 h 30 de préparation, 30 min de passage, environ 10 min pour la traduction (6/20) et 20 min pour le commentaire (14/20) ; ne pas laisser la traduction empiéter sur le commentaire, ni l'inverse.
+- **Traduction** — En « Textes Antiques », commencer par la lecture. En « Traduction et commentaire », la faire précéder d'une brève présentation. Analyser la syntaxe, utiliser le Gaffiot avec méthode et traduire par groupes de mots sans omission. Pendant la reprise, justifier et reformuler les corrections.
+- **Commentaire** — Situer l'extrait, dégager ses mouvements, annoncer une problématique et un plan composé ou linéaire. Analyser des citations latines précises, conclure puis réserver du temps à l'entretien. Éviter la paraphrase et le hors-sujet.
+- **Textes Antiques** — Traduire l'extrait hors corpus du premier auteur. Commenter uniquement le second extrait, tiré des *Amours*, de *L'Amitié*, des livres I à IV des *Confessions* ou de *Médée*.
+- **Gestion du temps** — Après 1 h 30 de préparation, le passage dure 30 minutes. Pour « Textes Antiques », prévoir environ 10 minutes de traduction et 20 de commentaire, reprises comprises. Pour « Traduction et commentaire », prévoir environ 20 minutes de traduction et 10 de commentaire sur le même texte.
 - **Prérequis à travailler** : morphologie verbale (personne, voix, mode, temps), cas, subordonnées (ut, cum, ne, quod, si), proposition infinitive, ablatif absolu, pronoms et « petits mots », vocabulaire de base pour un usage méthodique du Gaffiot.
-- **Auteurs du 22 juin à relire** : pour les billets par paires — Sénèque/Ovide, Ovide/Cicéron, Macrobe/Augustin, Spartien/Ovide, Suétone/Ovide, Cicéron/Sénèque ; pour la traduction et le commentaire — Plaute, Ovide, Priapées, Tibulle, Pline le Jeune.
-- **Méthode générale de l'oral** : la traduction et le commentaire sont deux parties complémentaires — dans le format traditionnel, elles portent sur le même texte ; dans les Textes Antiques, sur deux textes indépendants à préparer toutes les deux dans le temps imparti.
-- Le sujet publié ne donnant que les listes d'auteurs, aucun billet ni passage précis n'est corrigé ici.
+- **Entrées du 22 juin** — Pour « Textes Antiques », Sénèque/Ovide, Ovide/Cicéron, Macrobe/Augustin, Spartien/Ovide, Suétone/Ovide, Cicéron/Sénèque. Pour « Traduction et commentaire », Plaute, Ovide, Priapées, Tibulle, Pline le Jeune.
+- **Reprise de la traduction** — Sur le texte unique, elle peut avoir lieu avant le commentaire ou à la fin de celui-ci. En « Textes Antiques », elle suit la traduction du premier extrait.
+- Le sujet publié ne donnant que les deux listes, aucun billet ni passage précis n'est corrigé ici.

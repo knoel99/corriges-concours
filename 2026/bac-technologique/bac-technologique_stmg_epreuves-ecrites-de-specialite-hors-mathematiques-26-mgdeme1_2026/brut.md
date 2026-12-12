@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de droit et économie dure quatre heures et a un coefficient de 16. Les deux parties, indépendantes et notées chacune sur 10 points, sont à traiter. La partie juridique étudie la rétractation après un achat en ligne. La partie économique analyse les effets des Jeux olympiques et paralympiques (JOP) de Paris 2024 sur l’emploi et la croissance, puis le rôle de l’investissement public dans une relance.
@@ -28,7 +30,9 @@ L’article L221-18 du Code de la consommation accorde au consommateur qui achè
 
 L’article L221-28, 3°, exclut les biens confectionnés selon les spécifications du consommateur ou nettement personnalisés. Dans l’arrêt du 17 janvier 2018 (annexe 3), la Cour de cassation a rejeté le pourvoi du vendeur. Une couleur de carrosserie et une option de sécurité n’avaient nécessité aucun travail spécifique et ne suffisaient pas à rendre le véhicule nettement personnalisé. Romain peut transposer ce raisonnement aux enceintes, micros et ustensiles si le rose est une option standard. L’inscription propre à son couple, demandée pour les ballons et les banderoles, justifie en revanche l’exception pour ces articles.
 
-**Pour les articles standards, si cette partie de la commande est dissociable, Romain peut demander le remboursement de la part de l’acompte qui leur correspond.** En application de l’article L221-24, le remboursement intervient en principe sous quatorze jours à compter du moment où le vendeur est informé de la rétractation. Si les biens ont été livrés et doivent être renvoyés, le vendeur peut, sauf s’il propose de les récupérer lui-même, différer le remboursement jusqu’à leur récupération ou jusqu’à la preuve de leur expédition, selon le premier de ces événements. Il faut le détail des prix pour chiffrer la restitution.
+Romain a ajouté les décorations après avoir choisi les appareils et les ustensiles, qui peuvent servir indépendamment d’elles. Il peut donc soutenir que les deux groupes de biens sont dissociables. L’article L221-24 impose au vendeur de rembourser toutes les sommes versées au titre de la vente concernée par la rétractation, acompte compris.
+
+**Pour les articles standards, si cette partie de la commande est dissociable, Romain peut demander le remboursement de la part de l’acompte qui leur correspond.** Le remboursement intervient en principe sous quatorze jours à compter du moment où le vendeur est informé de la rétractation. Si les biens ont été livrés et doivent être renvoyés, le vendeur peut, sauf s’il propose de les récupérer lui-même, différer le remboursement jusqu’à leur récupération ou jusqu’à la preuve de leur expédition, selon le premier de ces événements. Il faut le détail des prix pour chiffrer la restitution.
 
 ### Q3
 
@@ -38,7 +42,7 @@ Selon l’article 1103 du Code civil, le contrat légalement formé oblige les p
 
 La société peut se prévaloir de l’article L221-28, 3°, pour les ballons et les banderoles dont Romain a choisi le texte. Cette inscription est propre au couple et à l’événement. Pour étendre l’exception aux autres produits, elle devrait établir qu’ils ont été confectionnés selon une demande particulière, par exemple au moyen d’une finition réalisée spécialement. Un article rose proposé au catalogue reste un article standard.
 
-**FIESTAFUN peut réclamer le paiement restant dû pour les articles personnalisés.** Après livraison, si ce paiement est exigible et que Romain refuse de l’effectuer, elle peut poursuivre l’exécution de son obligation en vertu de l’article 1217 du Code civil. Sa demande de **4 000 € pour la totalité du solde** serait fondée si elle établissait que l’exception couvre tous les biens. Si la rétractation joue pour les articles standards dissociables, le montant dû se calcule d’après les prix des articles maintenus et les versements qui s’y imputent.
+**FIESTAFUN peut réclamer le paiement restant dû pour les articles personnalisés.** Si Romain ne paie pas le solde exigible à la livraison, elle peut le mettre en demeure de payer puis, si cette démarche reste sans effet, demander en justice l’exécution forcée de l’obligation de paiement (articles 1217 et 1221 du Code civil). Sa demande de **4 000 € pour la totalité du solde** serait fondée si elle établissait que l’exception couvre tous les biens. Si la rétractation joue pour les articles standards dissociables, le montant dû se calcule d’après les prix des articles maintenus et les versements qui s’y imputent.
 
 ### Q4
 
@@ -80,11 +84,11 @@ Les recrutements directs du comité d’organisation (COJOP, annexe 3) montent e
 
 #### Solution
 
-**À court terme, les JOP soutiennent la demande.** Avant l’événement, la construction et l’aménagement des sites apportent des commandes aux entreprises et à leurs fournisseurs. D’après l’annexe 4, le total des investissements publics et privés recensés atteint 4,43 milliards d’euros, dont environ 2,23 milliards d’investissements publics. Pendant les épreuves, les achats de billets et les dépenses des visiteurs soutiennent la production de services, notamment dans l’hébergement et la restauration. Cette impulsion temporaire peut être atténuée par le report des séjours de touristes habituels, en raison de la saturation ou de la hausse des prix (annexe 5).
+**À court terme, les JOP soutiennent la demande.** Avant l’événement, la construction et l’aménagement des sites apportent des commandes aux entreprises et à leurs fournisseurs. D’après l’annexe 4, le total des investissements publics et privés recensés atteint 4,43 milliards d’euros, dont environ 2,23 milliards d’investissements publics. Pendant les épreuves, les achats de billets et les dépenses des visiteurs soutiennent la production de services, notamment dans l’hébergement et la restauration. La valeur ajoutée supplémentaire créée en France par les travaux et les services contribue à la croissance du PIB en volume. Cette impulsion temporaire peut être atténuée par le report des séjours de touristes habituels, en raison de la saturation ou de la hausse des prix (annexe 5).
 
 Londres fournit un point de comparaison. Au troisième trimestre 2012, le PIB réel du Royaume-Uni a progressé de 1,0 %. La contribution des Jeux est estimée entre 0,2 et 0,4 point de croissance. L’ampleur de l’effet à court terme sur le PIB français reste indéterminée à partir de cet exemple.
 
-**À long terme, l’effet passe par l’usage des équipements et par l’attractivité.** La réutilisation des sites sportifs et la reconversion des villages peuvent répondre à des besoins durables et soutenir l’activité. La visibilité internationale peut susciter de nouvelles visites ou faciliter l’organisation d’autres événements. Le gain pour l’économie dépend de la fréquentation future des installations, de leur coût d’entretien et des retombées touristiques effectives. Selon l’annexe 5, l’ampleur du gain touristique dépend notamment de l’attractivité initiale de la destination.
+**À long terme, l’effet passe par l’usage des équipements et par l’attractivité.** La réutilisation des sites sportifs et la reconversion des villages peuvent répondre à des besoins durables et soutenir l’activité. La visibilité internationale peut susciter de nouvelles visites ou faciliter l’organisation d’autres événements. Le gain pour l’économie dépend de la fréquentation future des installations, de leur coût d’entretien et des retombées touristiques effectives. Selon l’annexe 5, l’ampleur du gain touristique dépend notamment de l’attractivité initiale de la destination. Même si ces activités maintiennent le PIB français à un niveau plus élevé, elles ne garantissent pas une hausse durable de son taux de croissance.
 
 ### Q4
 

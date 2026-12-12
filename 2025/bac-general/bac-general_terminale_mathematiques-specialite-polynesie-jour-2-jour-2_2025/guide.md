@@ -1,23 +1,25 @@
-# Bac général Terminale — Mathématiques (spécialité) — Polynésie jour 2, jour 2 2025 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Polynésie 2025, jour 2 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
 L’épreuve 25-MATJ2PO1 dure quatre heures. Elle comporte quatre exercices indépendants qui valent chacun cinq points. La calculatrice est autorisée en mode examen ou, pour un modèle de type collège, sans mémoire.
 
 - **Exercice 1.** Un arbre décrit la transmission d’un bit pendant deux étapes. La formule des probabilités totales permet ensuite de passer d’une machine à la suivante. L’exercice se termine par la lecture d’une simulation Python.
-- **Exercice 2.** Le graphique de $f(x)=x\ln(x-2)$ suggère ses variations et ses limites. L’essentiel de l’analyse consiste ensuite à étudier la dérivée $g$ pour conclure sur la croissance, la convexité et le nombre de tangentes d’une pente donnée.
-- **Exercice 3.** Dans l’espace, le produit scalaire fournit un vecteur normal au plan. Le projeté orthogonal permet de calculer la hauteur et le volume d’un tétraèdre.
+- **Exercice 2.** Le graphique de $f(x)=x\ln(x-2)$ suggère ses variations et ses limites. L’essentiel de l’analyse consiste ensuite à étudier la dérivée $g$ pour conclure sur la croissance, la convexité et le nombre d’abscisses où la tangente a une pente donnée.
+- **Exercice 3.** Dans l’espace, deux produits scalaires permettent de vérifier qu’un vecteur est normal au plan. Le projeté orthogonal permet de calculer la hauteur et le volume d’un tétraèdre.
 - **Exercice 4.** Les cinq affirmations testent des méthodes indépendantes de dénombrement, d’intégration, de vérification d’une équation différentielle et de calcul de limite.
 
 Un budget d’environ 55 minutes par exercice laisse 20 minutes de relecture. L’arbre de l’exercice 1, la résolution de $f(x)=0$ et l’équation différentielle sont des points d’entrée courts. Le tableau de variations de $g$ et la construction du projeté $H$ servent à plusieurs questions.
 
 ## Exercice 1 — Partie A
 
-**Rappel de cours.** Sur un arbre, la branche qui part d’un événement $A$ et conduit à un événement $B$ porte la probabilité conditionnelle $P_A(B)$. Pour obtenir la probabilité d’un chemin, on multiplie les probabilités de ses branches. Pour obtenir la probabilité d’un événement que réalisent plusieurs chemins incompatibles, on additionne les probabilités de ces chemins.
+**Rappel de cours.** Dans un arbre, supposons que le chemin jusqu’à un nœud représente un événement $A$ de probabilité non nulle. La branche qui part de ce nœud vers $B$ porte la probabilité conditionnelle $P_A(B)$. Pour obtenir la probabilité d’un chemin, on multiplie les probabilités de ses branches. Pour obtenir la probabilité d’un événement que réalisent plusieurs chemins incompatibles, on additionne les probabilités de ces chemins.
 
 ### Q1.a
 
@@ -26,16 +28,23 @@ Un budget d’environ 55 minutes par exercice laisse 20 minutes de relecture. L�
 
 #### Solution
 
-La racine est $V_1$ puisque la première machine détient toujours 1. Les six branches se complètent ainsi.
+La racine est $V_1$ puisque la première machine détient toujours 1. Une branche de poids $0{,}9$ correspond à une transmission fidèle et une branche de poids $0{,}1$ à une transmission contraire.
 
-| Départ | Arrivée | Type de transmission | Probabilité de la branche |
-| --- | --- | --- | --- |
-| $V_1$ | $V_2$ | Fidèle | $0{,}9$ |
-| $V_1$ | $\overline{V_2}$ | Contraire | $0{,}1$ |
-| $V_2$ | $V_3$ | Fidèle | $0{,}9$ |
-| $V_2$ | $\overline{V_3}$ | Contraire | $0{,}1$ |
-| $\overline{V_2}$ | $V_3$ | Contraire | $0{,}1$ |
-| $\overline{V_2}$ | $\overline{V_3}$ | Fidèle | $0{,}9$ |
+$$
+V_1
+\begin{cases}
+  \xrightarrow{0{,}9} V_2
+  \begin{cases}
+    \xrightarrow{0{,}9} V_3 \\[3pt]
+    \xrightarrow{0{,}1} \overline{V_3}
+  \end{cases} \\[6pt]
+  \xrightarrow{0{,}1} \overline{V_2}
+  \begin{cases}
+    \xrightarrow{0{,}1} V_3 \\[3pt]
+    \xrightarrow{0{,}9} \overline{V_3}
+  \end{cases}
+\end{cases}
+$$
 
 ### Q1.b
 
@@ -58,7 +67,7 @@ $$\boxed{P(V_3)=0{,}82}$$
 La troisième machine reçoit la valeur initiale 1 avec une probabilité de **82 %**.
 
 > [!METHODE]
-> Deux inversions successives rétablissent la valeur initiale. Sur une chaîne plus longue, retrouver le bit de départ revient à compter les chemins ayant un nombre pair d’inversions.
+> Deux inversions successives rétablissent la valeur initiale. Sur une chaîne plus longue, pour calculer la probabilité de retrouver le bit de départ, additionnez les probabilités des chemins ayant un nombre pair d’inversions.
 
 ### Q1.c
 
@@ -134,12 +143,12 @@ L’initialisation et l’hérédité établissent, pour tout entier $n\ge1$,
 $$\boxed{p_n=0{,}5\times0{,}8^{n-1}+0{,}5}$$
 
 > [!METHODE]
-> Pour une relation de la forme $p_{n+1}=a p_n+b$, cherchez une valeur $L$ qui vérifie $L=aL+b$. En soustrayant $L$ des deux côtés de la récurrence, on obtient une relation géométrique pour l’écart à $L$.
+> Pour une relation de la forme $p_{n+1}=a p_n+b$ avec $a\ne1$, résolvez $L=aL+b$. En soustrayant $L$ des deux côtés de la récurrence, on obtient une relation géométrique pour l’écart à $L$.
 
 ### Q2.c
 
 > [!INDICATION]
-> Isolez le terme qui dépend de $n$. Utilisez la limite d’une puissance de raison strictement comprise entre 0 et 1.
+> Isolez le terme qui dépend de $n$. Utilisez la limite d’une suite géométrique de raison strictement comprise entre 0 et 1.
 
 #### Solution
 
@@ -186,10 +195,17 @@ On obtient **$0{,}656$ au millième**.
 
 La deuxième liste, `[1, 0, 1, 0, 0, 1, 1]`, impose la succession suivante.
 
-| Transmission | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Valeurs successives | $1\to0$ | $0\to1$ | $1\to0$ | $0\to0$ | $0\to1$ | $1\to1$ |
-| Type | Contraire | Contraire | Contraire | Fidèle | Contraire | Fidèle |
+$$
+\begin{array}{c|c|l}
+\text{Transmission} & \text{Valeurs successives} & \text{Type} \\ \hline
+1 & 1\to0 & \text{Contraire} \\
+2 & 0\to1 & \text{Contraire} \\
+3 & 1\to0 & \text{Contraire} \\
+4 & 0\to0 & \text{Fidèle} \\
+5 & 0\to1 & \text{Contraire} \\
+6 & 1\to1 & \text{Fidèle}
+\end{array}
+$$
 
 Les quatre inversions apportent chacune un facteur $0{,}1$ et les deux passages fidèles un facteur $0{,}9$.
 
@@ -226,7 +242,11 @@ et que **la droite $x=2$ est une asymptote verticale**.
 
 $$\frac{f(x)}{x}=\ln(x-2)$$
 
-Puisque $x$ et ce quotient tendent vers $+\infty$, leur produit $f(x)$ tend vers $+\infty$. Une asymptote $y=ax+b$ imposerait une limite finie $a$ pour le quotient $f(x)/x$. Sa divergence exclut donc **toute asymptote horizontale ou oblique en $+\infty$**.
+Puisque $x$ et ce quotient tendent vers $+\infty$, leur produit $f(x)$ tend vers $+\infty$.
+
+Si la droite $y=ax+b$ était asymptote en $+\infty$, la différence $f(x)-ax-b$ tendrait vers zéro. En la divisant par $x$, on en déduirait que $f(x)/x$ tend vers $a$.
+
+La divergence de ce quotient vers $+\infty$ exclut donc **toute asymptote horizontale ou oblique en $+\infty$**.
 
 ### Q2
 
@@ -303,7 +323,9 @@ $$\boxed{g'(x)=\frac{x-4}{(x-2)^2}}$$
 
 #### Solution
 
-Le dénominateur $(x-2)^2$ est strictement positif. Le numérateur $x-4$ est négatif avant $4$, nul en $4$ et positif après $4$. La fonction $g$ est donc strictement décroissante sur $]2\,;4]$ puis strictement croissante sur $[4\,;+\infty[$. Son minimum global est atteint en $4$.
+Le dénominateur $(x-2)^2$ est strictement positif. Le numérateur $x-4$ est négatif avant $4$, nul en $4$ et positif après $4$.
+
+La fonction $g$ est donc strictement décroissante sur $]2\,;4]$ puis strictement croissante sur $[4\,;+\infty[$. Son minimum global est atteint en $4$.
 
 $$g(4)=\ln(4-2)+\frac{4}{4-2}$$
 
@@ -311,10 +333,13 @@ $$\boxed{g(4)=2+\ln 2}$$
 
 Les limites données par l’énoncé complètent le tableau.
 
-| $x$ | $2^+$ | $]2\,;4[$ | $4$ | $]4\,;+\infty[$ | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $g'(x)$ |  | $-$ | $0$ | $+$ |  |
-| Variations de $g$ | $+\infty$ | $\searrow$ | $2+\ln 2$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & 2^+ & & 4 & & +\infty \\ \hline
+g'(x) & & - & 0 & + & \\ \hline
+g(x) & +\infty & \searrow & 2+\ln 2 & \nearrow & +\infty
+\end{array}
+$$
 
 > [!PIEGE]
 > Les limites aux extrémités et l’ordonnée du minimum sont des valeurs de $g$. La ligne de signes est celle de sa dérivée $g'$.
@@ -330,7 +355,7 @@ Pour chaque $x>2$, on a
 
 $$g(x)\ge g(4)$$
 
-Le logarithme est croissant et $\ln 1=0$. Donc $\ln 2>0$ et le minimum $2+\ln 2$ est strictement positif. Par conséquent, pour tout $x>2$,
+Le logarithme est strictement croissant et $\ln 1=0$. Donc $\ln 2>0$ et le minimum $2+\ln 2$ est strictement positif. Par conséquent, pour tout $x>2$,
 
 $$\boxed{g(x)>0}$$
 
@@ -353,7 +378,9 @@ La dérivée $f'=g$ est strictement positive. Donc **$f$ est strictement croissa
 
 #### Solution
 
-Comme $g=f'$, on a $f''=g'$. Le signe trouvé en Q5.b donne une dérivée seconde négative sur $]2\,;4[$ et positive sur $]4\,;+\infty[$. La fonction $f$ est donc **concave sur $]2\,;4]$ et convexe sur $[4\,;+\infty[$**.
+Comme $g=f'$, on a $f''=g'$. Le signe trouvé en Q5.b donne une dérivée seconde négative sur $]2\,;4[$ et positive sur $]4\,;+\infty[$.
+
+La fonction $f$ est donc **concave sur $]2\,;4]$ et convexe sur $[4\,;+\infty[$**.
 
 Le changement de signe de $f''$ en $4$ donne l’abscisse du point d’inflexion. Comme
 
@@ -381,16 +408,20 @@ $$\ln 2=\int_1^2\frac{1}{t}\,\mathrm dt$$
 
 Sur $]1\,;2]$, l’intégrande est strictement inférieur à $1$, et l’intervalle d’intégration a pour longueur $1$. Donc $\ln 2<1$ et $g(4)<3$.
 
-Les limites de $g$ permettent de choisir une abscisse $a$ entre $2$ et $4$ et une abscisse $b$ supérieure à $4$ telles que $g(a)>3$ et $g(b)>3$. Le théorème des valeurs intermédiaires donne une solution dans $]a\,;4[$ et une dans $]4\,;b[$. La stricte décroissance de $g$ sur $]2\,;4]$ et sa stricte croissance sur $[4\,;+\infty[$ donnent l’unicité de chaque côté de $4$.
+La limite en $2$ permet de choisir $a\in]2\,;4[$ tel que $g(a)>3$. Celle en $+\infty$ permet de choisir $b>4$ tel que $g(b)>3$.
+
+D’après Q5.a, $g$ est dérivable sur $]2\,;+\infty[$, donc continue sur cet intervalle. Le théorème des valeurs intermédiaires donne une solution dans $]a\,;4[$ et une dans $]4\,;b[$.
+
+La stricte décroissance de $g$ sur $]2\,;4]$ et sa stricte croissance sur $[4\,;+\infty[$ donnent l’unicité de chaque côté de $4$.
 
 Il existe donc **exactement deux abscisses** où la tangente à la courbe de $f$ a pour coefficient directeur $3$. On peut repérer l’une d’elles directement puisque $g(3)=3$.
 
 > [!METHODE]
-> Compter les tangentes de pente $3$ à la courbe de $f$ revient à compter les intersections de la courbe de $g$ avec la droite d’équation $y=3$.
+> Compter les abscisses où la tangente a pour pente $3$ revient à compter les intersections de la courbe de $g$ avec la droite d’équation $y=3$.
 
 ## Exercice 3
 
-**Rappel de cours.** Deux vecteurs non colinéaires du plan en donnent deux directions indépendantes. Un vecteur orthogonal à chacun est normal au plan. Le projeté orthogonal d’un point sur le plan est l’intersection de ce plan avec la droite normale qui passe par le point.
+**Rappel de cours.** Deux vecteurs non colinéaires du plan en donnent deux directions indépendantes. Un vecteur non nul orthogonal à chacun est normal au plan. Le projeté orthogonal d’un point sur le plan est l’intersection de ce plan avec la droite normale qui passe par le point.
 
 ### Q1
 
@@ -501,7 +532,9 @@ $$-2+2\times\frac23=-\frac23$$
 
 $$2-\frac23=\frac43$$
 
-Les trois coordonnées sont celles de $H$. Le point appartient ainsi à $\Delta$ et au plan $(ABC)$. Puisque $\Delta$ passe par $D$ et est orthogonale au plan, **$H$ est le projeté orthogonal de $D$ sur $(ABC)$**.
+Les trois coordonnées sont celles de $H$. Le point appartient ainsi à $\Delta$ et au plan $(ABC)$.
+
+Puisque $\Delta$ passe par $D$ et est orthogonale au plan, **$H$ est le projeté orthogonal de $D$ sur $(ABC)$**.
 
 ### Q5.a
 
@@ -604,7 +637,9 @@ Les effectifs coïncident. **L’affirmation est fausse.**
 
 #### Solution
 
-Sur la figure de la page 6, la zone hachurée commence à l’origine et s’arrête à la verticale d’abscisse $3$, qui porte le côté $[BC]$. Pour chaque $x$ entre $0$ et $3$, une tranche hachurée part de l’axe des abscisses et monte jusqu’à l’ordonnée $x^2$. Les hachures se prolongent au-dessus du carré là où la parabole passe au-dessus de son côté $[CD]$.
+Sur la figure de la page 6, la zone hachurée commence à l’origine et s’arrête à la verticale d’abscisse $3$, qui porte le côté $[BC]$. Pour chaque $x$ entre $0$ et $3$, une tranche hachurée part de l’axe des abscisses et monte jusqu’à l’ordonnée $x^2$.
+
+Les hachures se prolongent au-dessus du carré là où la parabole passe au-dessus de son côté $[CD]$.
 
 En unités d’aire, on obtient
 
@@ -686,7 +721,9 @@ Puisque $x\in[0\,;1[$ est fixé, le coefficient $x-1$ est une constante strictem
 
 $$u_n\le(x-1)\mathrm e^n+1$$
 
-Le membre de droite tend vers $-\infty$ car $\mathrm e^n$ tend vers $+\infty$ et est multipliée par une constante négative. Pour tout réel $M$, le majorant passe donc sous $M$ à partir d’un certain rang, et $u_n$ est alors lui aussi inférieur à $M$. Ainsi,
+Le membre de droite tend vers $-\infty$ car $\mathrm e^n$ tend vers $+\infty$ et est multipliée par une constante négative.
+
+Pour tout réel $M$, le majorant passe donc sous $M$ à partir d’un certain rang, et $u_n$ est alors lui aussi inférieur à $M$. Ainsi,
 
 $$\boxed{\lim_{n\to+\infty}u_n=-\infty}$$
 
@@ -695,6 +732,6 @@ $$\boxed{\lim_{n\to+\infty}u_n=-\infty}$$
 ## Bilan
 
 - **Probabilités et suites.** Refaire les chemins de l’exercice 1 en identifiant d’abord l’événement de départ et l’événement d’arrivée. Les questions A.2.a et A.2.b relient un arbre de transition à une récurrence affine.
-- **Analyse.** Reprendre le tableau de $g$ de l’exercice 2. Le signe de $g$ contrôle les variations de $f$. Le signe de $g'$ contrôle la convexité de $f$. Les valeurs et les variations de $g$ permettent de compter les tangentes d’une pente donnée.
+- **Analyse.** Reprendre le tableau de $g$ de l’exercice 2. Le signe de $g$ contrôle les variations de $f$. Le signe de $g'$ contrôle la convexité de $f$. Les valeurs et les variations de $g$ permettent de compter les abscisses où la tangente a une pente donnée.
 - **Géométrie.** Revoir le produit scalaire, les équations de plan et les représentations paramétriques. Les questions 3 à 5 de l’exercice 3 enchaînent la construction d’une normale, le projeté puis le calcul de la hauteur.
 - **Intégration et limites.** Pour une aire, lire précisément les deux bords de la région sur la figure. Pour l’intégration par parties, choisir quel facteur dériver. Pour une divergence vers $-\infty$ en présence d’un terme borné, chercher un majorant dont la limite est $-\infty$.

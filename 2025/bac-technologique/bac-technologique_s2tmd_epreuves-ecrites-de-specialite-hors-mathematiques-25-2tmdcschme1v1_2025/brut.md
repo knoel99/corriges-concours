@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de culture et sciences chorégraphiques du 17 juin 2025 dure quatre heures et se déroule sans document ni calculatrice. L’analyse chorégraphique et l’histoire de l’art chorégraphique valent chacune 10 points et occupent chacune deux heures à titre indicatif. En histoire, le candidat traite un seul sujet au choix. Les deux propositions sont corrigées ici.
@@ -98,9 +100,9 @@ Diaghilev réunit, au sein des Ballets russes, des artistes qui renouvellent ens
 
 #### Solution
 
-L’œuvre se présente comme des tableaux de la Russie païenne en deux parties. *L’Adoration de la terre* rassemble les jeux et rites printaniers de la communauté. *Le Sacrifice* conduit à la désignation de l’Élue, puis à sa danse jusqu’à la mort. Les costumes à motifs et les formations collectives donnent une présence scénique à cette communauté rituelle. Les groupes, les files et les cercles règlent les rassemblements et font ressortir la place singulière de l’Élue.
+L’œuvre se présente comme des tableaux de la Russie païenne en deux parties. *L’Adoration de la terre* rassemble les jeux et rites printaniers de la communauté. *Le Sacrifice* conduit à la désignation de l’Élue par le sort, puis à sa danse jusqu’à la mort. Les costumes à motifs et les formations collectives donnent une présence scénique à cette communauté rituelle. Les groupes, les files et les cercles règlent les rassemblements et font ressortir la place singulière de l’Élue.
 
-La partition s’ouvre sur un basson dans un registre très aigu. Dans les *Augures printaniers*, la répétition des accords aux cordes rend particulièrement sensibles les déplacements d’accents. Les changements métriques et la violence des attaques dans la *Danse sacrale* renforcent la tension du dénouement. Du côté dansé, l’orientation des pieds vers l’intérieur, les genoux fléchis et les frappes du sol donnent aux corps un poids marqué. Des sauts accentués et des mouvements exécutés en masse font sentir l’effort et la pulsation du rite. **L’organisation du groupe, les appuis et la scansion orchestrale donnent au sacrifice sa force dramatique.**
+La partition s’ouvre sur un basson dans un registre très aigu. Au début des *Augures printaniers*, la répétition régulière d’un même accord dissonant aux cordes fait ressortir les accents irréguliers renforcés par les cors. Les changements métriques et la violence des attaques dans la *Danse sacrale* renforcent la tension du dénouement. Du côté dansé, l’orientation des pieds vers l’intérieur, les genoux fléchis et les frappes du sol donnent aux corps un poids marqué. Des sauts accentués et des mouvements exécutés en masse font sentir l’effort et la pulsation du rite. **L’organisation du groupe, les appuis et la scansion orchestrale donnent au sacrifice sa force dramatique.**
 
 ### Q3
 

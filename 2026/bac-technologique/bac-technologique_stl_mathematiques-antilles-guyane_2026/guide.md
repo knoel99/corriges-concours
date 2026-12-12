@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité physique-chimie et mathématiques du 16 juin 2026 dure trois heures. Elle comprend quatre exercices indépendants, pour un total de 20 points. La partie mathématique représente 6 points et se trouve dans les exercices 1 et 3. Le calcul exponentiel de l’exercice 1 se prolonge par une lecture de l’annexe, à rendre avec la copie.
@@ -167,7 +169,7 @@ $$\mathrm{e}^{-0{,}315t} = \frac{1{,}25}{5}$$
 
 $$\mathrm{e}^{-0{,}315t} = \frac{1}{4}$$
 
-Les deux membres étant positifs, on peut prendre leur logarithme. Le logarithme népérien est la fonction réciproque de l’exponentielle.
+Les deux membres étant strictement positifs, on peut prendre leur logarithme. Le logarithme népérien est la fonction réciproque de l’exponentielle.
 
 $$-0{,}315t = \ln\!\left(\frac{1}{4}\right)$$
 
@@ -180,7 +182,7 @@ La valeur obtenue est positive et appartient donc à l’intervalle demandé. Le
 $$\boxed{t \approx 4{,}4}$$
 
 > [!METHODE]
-> Pour résoudre une équation exponentielle, commencez par mettre l’exponentielle seule dans un membre. Vérifiez que l’autre membre est positif avant d’appliquer le logarithme.
+> Pour résoudre une équation exponentielle, commencez par mettre l’exponentielle seule dans un membre. Vérifiez que l’autre membre est strictement positif avant d’appliquer le logarithme.
 
 ### Q11
 
@@ -317,7 +319,7 @@ $$\boxed{\Delta H_{\mathrm c} \approx -4{,}44\times10^4\,\mathrm{J}}$$
 
 #### Solution
 
-La température de l’eau et de la boîte augmente parce qu’elles reçoivent l’énergie cédée par la combustion. **La réaction est exothermique. Comme elle perd de l’enthalpie, $\Delta H_{\mathrm c}$ est négative.**
+La température de l’eau et de la boîte augmente parce qu’elles reçoivent l’énergie cédée par la combustion. **La réaction est exothermique. À pression constante, l’enthalpie du système chimique diminue, donc $\Delta H_{\mathrm c}<0$.**
 
 ### Q8
 
@@ -352,9 +354,9 @@ L’expérience conduit à environ $2{,}2\times10^4\,\mathrm{J}\cdot\mathrm{g}^{
 
 #### Solution
 
-La fraction d’énergie utile au vol vaut $0{,}075$. En prenant $E$ comme l’énergie fournie par kilogramme de graisse, on obtient
+La fraction d’énergie utile au vol vaut $0{,}075$. L’énoncé donne l’énergie $E$ en joules pour $1\,\mathrm{kg}$ de graisse. Pour exprimer l’énergie utile par kilogramme, on la divise par cette masse.
 
-$$E_{\mathrm{vol}} = \frac{7{,}5}{100}\,E$$
+$$E_{\mathrm{vol}} = \frac{7{,}5}{100}\,\frac{E}{1\,\mathrm{kg}}$$
 
 $$E_{\mathrm{vol}} = 0{,}075\times40\times10^6\,\mathrm{J}\cdot\mathrm{kg}^{-1}$$
 
@@ -537,6 +539,8 @@ L’électron se trouve parmi les réactifs dans la demi-équation attribuée à
 $$\mathrm{Li}^{+}+\mathrm{e}^{-}\longrightarrow\mathrm{Li}$$
 
 L’ion lithium capte donc un électron. **La réaction écrite est une réduction.**
+
+Lors de la charge, la borne négative du chargeur fournit les électrons nécessaires à la réduction. À l’électrode positive, $\mathrm{LiCoO_2}$ cède un électron et s’oxyde. L’énoncé a donc interverti les polarités des deux électrodes.
 
 ### Q7
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de chimie, biologie et physiopathologie humaines dure quatre heures et donne lieu à deux copies séparées. La chimie est notée sur 20, avec une durée indicative d’une heure et un coefficient 3. La BPH est notée sur 20, avec une durée indicative de trois heures et un coefficient 13. La page 6 est à joindre à la copie de chimie et la page 16 à celle de BPH.
@@ -153,11 +155,11 @@ La conservation se vérifie pour chaque élément et pour la charge totale, null
 ### Q7
 
 > [!INDICATION]
-> Lire le rapport entre les deux coefficients de réactifs dans l’équation bilan. En déduire une quantité de matière d’ions puis une masse.
+> Lire le rapport entre les coefficients de la chlordécone et de l’ion hydroborate dans l’équation bilan. En déduire une quantité de matière d’ions puis une masse.
 
 #### Solution
 
-Les coefficients sont tous deux égaux à 1. Pour consommer toute la chlordécone d’une dose, il faut au minimum la quantité stœchiométrique d’ions hydroborate.
+La chlordécone et l’ion hydroborate ont chacun un coefficient stœchiométrique égal à 1. Pour consommer toute la chlordécone d’une dose, il faut au minimum la quantité stœchiométrique d’ions hydroborate.
 
 $$
 n(\mathrm{BH_4^-})=n(\text{chlordécone})
@@ -422,7 +424,7 @@ Dans **T**, deux anticorps reconnaissent des sites différents de l’hCG. La mo
 Le document 4B montre une concentration sanguine d’hCG très faible en début de grossesse, puis une montée rapide vers un pic aux alentours de la huitième semaine. L’hCG produite après le début de l’implantation passe dans le sang et peut être retrouvée dans les urines. Si le test est utilisé très tôt, **la concentration urinaire peut encore être sous son seuil de détection**. La bande T peut alors rester absente malgré la grossesse, ce qui correspond à un faux négatif. Après le délai de 10 à 12 jours donné dans le sujet, l’augmentation de l’hCG rend sa détection plus probable pour les tests les plus sensibles.
 
 > [!METHODE]
-> Une courbe de concentrations sanguines relatives justifie une évolution qualitative. Le délai en jours et la sensibilité du test urinaire sont des informations données par l’énoncé.
+> Une courbe de concentrations sanguines relatives justifie une évolution qualitative. L’énoncé donne le délai de 10 à 12 jours pour les tests les plus performants. Le seuil de détection urinaire n’est pas précisé.
 
 ### Q2.3
 
@@ -530,9 +532,9 @@ Le document montre, de profil, des structures en avant et en arrière les unes d
 #### Solution
 
 1. **Initiation.** Un facteur carcinogène agit sur une cellule prostatique et peut modifier durablement son ADN.
-2. **Prolifération clonale.** La cellule altérée se divise, et ses descendantes forment un foyer local de cellules anormales dans la prostate.
-3. **Progression tumorale.** De nouvelles altérations favorisent la croissance et la transformation maligne du foyer. Une tumeur cancéreuse se développe dans la prostate.
-4. **Invasion et dissémination.** La tumeur s’étend et des cellules cancéreuses quittent le foyer initial. Elles peuvent coloniser les tissus voisins et, en passant par le sang ou la lymphe, former des foyers tumoraux à distance appelés **métastases**.
+2. **Prolifération clonale.** La cellule altérée se divise, et ses descendantes forment un foyer bien délimité, d’aspect bénin. Cette augmentation locale du nombre de cellules est une **hyperplasie**.
+3. **Progression tumorale.** De nouvelles altérations favorisent la croissance et la transformation maligne du foyer. Les deux foyers cancéreux visibles restent limités à un seul lobe de la prostate.
+4. **Invasion et dissémination.** Les flèches montrent que les cellules cancéreuses gagnent l’autre lobe de la prostate et atteignent une vésicule séminale et la paroi de la vessie. Elles peuvent aussi passer dans le sang ou la lymphe et former des foyers tumoraux à distance appelés **métastases**.
 
 ### Q3.4
 
@@ -659,7 +661,7 @@ La radiothérapie utilise des **rayonnements ionisants dirigés vers la tumeur**
 
 **Devenir.** Franchissement de la barrière intestinale, passage dans le sang, puis arrivée au foie. Une partie du chlordécone atteint les autres tissus par la circulation générale. Une autre partie est transformée au foie. Les métabolites retournent à l’intestin avec la bile, puis sont réabsorbés ou éliminés dans les selles. Quand les prises se répètent, l’exposition interne se prolonge.
 
-**Effets possibles.** Troubles neurologiques, perturbation hormonale impliquée dans une hypothèse de prématurité et risque accru de cancer de la prostate. Le tableau sur les naissances et l’étude Karuprostate mettent en relation l’exposition et ces deux derniers effets.
+**Effets possibles.** L’exposition peut entraîner des troubles neurologiques. Le tableau des naissances associe l’exposition à une fréquence accrue de prématurité. Une perturbation de l’action de la progestérone pourrait expliquer cette association. L’étude Karuprostate met en évidence un lien entre l’exposition et un risque accru de cancer de la prostate.
 
 > [!METHODE]
 > Pour un bilan sur un contaminant, partir de la source, suivre la voie d’entrée puis le trajet dans le corps. Associer à chaque effet son type d’argument, par exemple une tendance statistique, une observation expérimentale ou un mécanisme proposé. Les mêmes étapes servent pour d’autres sujets sur une exposition alimentaire répétée.

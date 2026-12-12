@@ -4,11 +4,13 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve orale à option d'histoire de la BEL (banque d'épreuves littéraires, filière A/L), session 2026, mercredi 17 juin 2026 : commentaire de documents historiques. Le candidat reçoit un dossier de douze documents portant sur les communes urbaines d'Italie centro-septentrionale entre le milieu du XIIe siècle et le premier tiers du XIIIe siècle. Après un temps de préparation, il présente à l'oral un commentaire du dossier — présentation des documents, problématique, plan annoncé, développement argumenté faisant dialoguer les documents entre eux et avec les connaissances de cours — suivi d'un échange avec le jury.
+Épreuve orale à option d'histoire de la BEL (banque d'épreuves littéraires, filière A/L), session 2026, mercredi 17 juin 2026 : commentaire de documents historiques. Le programme porte sur l'Italie des communes, de 1150 environ à 1270 environ. Chaque candidat tire au sort un seul sujet, sans choix. Il dispose de 1 h 30 pour le préparer, puis de 20 minutes pour l'exposer. L'entretien avec le jury dure 10 minutes.
 
-Les douze documents du dossier, dans l'ordre du sujet :
+Les douze sujets du 17 juin figurent ici dans l'ordre de la liste publiée par l'ENS. Les repères Q1 à Q12 servent à la lecture du corrigé.
 
 - **Q1** — Lettre du Sénat romain à Conrad III (1149) ;
 - **Q2** — Statuts épigraphiques à Ferrare (1173), Orvieto (1209 et 1220) et Pérouse (1234) ;
@@ -23,138 +25,138 @@ Les douze documents du dossier, dans l'ordre du sujet :
 - **Q11** — Serment collectif, San Gimignano, le 30 décembre 1214 ;
 - **Q12** — La paix de Frédéric Ier lors de la diète de Roncaglia (novembre 1158).
 
-**Problématique retenue.** En quoi ce dossier permet-il de saisir la naissance et l'affirmation d'un pouvoir communal autonome dans les villes d'Italie centro-septentrionale entre le milieu du XIIe siècle et le premier tiers du XIIIe siècle, entre négociation avec l'Empire, autogouvernement et inscription dans l'espace urbain ?
+**Fil conducteur des révisions.** Comment les communes d'Italie centrale et septentrionale affirment-elles leur autorité face aux autres pouvoirs, dans leurs institutions et dans l'espace urbain ? Chaque sujet appelle sa propre problématique.
 
-**Plan possible annoncé à l'oral.** I. Un pouvoir communal qui se négocie face à l'Empire et aux seigneurs féodaux (Q1, Q12, Q9) ; II. Une communauté politique qui se donne ses règles, les publicise et se renouvelle par le serment et l'élection (Q2, Q11, Q7, Q8, Q3) ; III. Un pouvoir inscrit dans l'espace urbain, entre défense, expansion et contrôle des habitants (Q4, Q5, Q10, Q6).
+**Rapprochements possibles.** Les rapports avec l'Empire et les seigneurs éclairent les Q1, Q12 et Q9. Les Q2, Q11, Q7, Q8 et Q3 permettent d'étudier comment la commune édicte ses règles, prend des engagements et justifie ses décisions. Les Q4, Q5, Q10 et Q6 portent sur l'espace urbain et ses habitants.
 
 **Notions mobilisées** : la commune italienne (consulat, podestà, capitaine du peuple, parlamento et arringo) ; les relations entre l'Empire et les communes (droits régaliens, diète de Roncaglia, paix de Constance) ; la légitimité du pouvoir communal (loi, serment, élection, acclamation) ; le territoire communal (enceinte, fossé, contado, citoyenneté, forestieri) ; la société urbaine (milices, tours, migrations, bannissements) ; la culture civique (arringhe, parole publique) ; les rapports entre commune et université (Charta Studii).
 
-**Limite de la source** : le sujet extrait en texte ne contient que les intitulés des douze documents ; les textes et images du dossier (PDF) n'ont pas été lus en texte. Pour chaque document, la solution ci-dessous donne la méthode de commentaire (nature, auteur, date, contexte, contenu, portée, limites) et les éléments bien établis que le commentaire doit mobiliser ; aucune citation verbatim n'est inventée. La limite est signalée en détail dans la revue.
+**Limite de la source.** Le PDF d'une page donne les intitulés seuls. Le rapport du jury précise la composition de certains dossiers. Les analyses qui suivent proposent des pistes de commentaire à partir de ces indications et des sources historiques connues. Seules les pièces remises à l'oral permettraient de vérifier le découpage des extraits, de citer les passages et de décrire les images.
 
 ### Q1 — Lettre du Sénat romain à Conrad III (1149)
 
 #### Solution
 
-**Présentation du document.** Lettre politique adressée en 1149 par le Sénat de Rome — le *Senatus Populusque Romanus* restauré par la commune de Rome proclamée en 1143-1144 — au roi des Romains Conrad III, descendu en Italie pour y affirmer ses droits impériaux avant son couronnement de 1155. Correspondance diplomatique entre une autorité civique et un souverain.
+**Présentation du document.** Lettre politique adressée en 1149 par le Sénat de Rome au roi des Romains Conrad III, de retour de la deuxième croisade. La restauration du Sénat en 1143-1144 a ouvert un conflit avec la papauté sur le gouvernement de la ville. Comment cette autorité civique peut-elle défendre son autonomie en réclamant la présence du souverain ?
 
-**Analyse.** Le Sénat y affirme que c'est au peuple et au Sénat de Rome que revient le droit de conférer la dignité impériale : Conrad est invité à venir recevoir la couronne des mains des Romains, comme les empereurs de l'Antiquité la tenaient du Sénat et du peuple. La lettre revendique la continuité avec la Rome antique (SPQR) et pose la commune romaine en arbitre de la légitimité impériale, à l'époque dite de la « république » romaine des années 1144-1155. Elle montre aussi la commune traitant d'égal à égal avec le roi : demande de reconnaissance, rappel des prérogatives sénatoriales, ton à la fois flatteur et comminatoire.
+**Analyse.** Conrad est invité à venir recevoir la couronne des mains des Romains et à faire de Rome le siège de son gouvernement. L'évocation de Constantin et de Justinien associe la grandeur des empereurs au concours du Sénat et du peuple romain. Les sénateurs présentent ainsi leur lutte contre le pouvoir temporel du pape et ses alliés comme un service rendu au roi. Leur déclaration de fidélité doit convaincre Conrad qu'il a besoin d'eux pour restaurer sa propre autorité.
 
-**Portée pour le dossier.** Témoignage précoce d'une ville qui se constitue en sujet politique autonome et revendique une souveraineté d'où procèderait le pouvoir impérial lui-même : la commune n'est pas un fait purement local, elle se pose en acteur de la politique impériale. **Limite** : texte de propagande communale, qui surestime le rôle effectif du Sénat de Rome face au roi.
+**Portée et limites.** La commune se pose en acteur de la politique impériale. La lettre exprime les prétentions du Sénat, sans établir que le roi les accepte. **Conrad III meurt en 1152 sans avoir été couronné empereur. C'est son successeur Frédéric Ier Barberousse que le pape couronne en 1155.**
 
 ### Q2 — Statuts épigraphiques à Ferrare (1173), Orvieto (1209 et 1220) et Pérouse (1234)
 
 #### Solution
 
-**Présentation du document.** Statuts communaux gravés et exposés publiquement — sur les façades des palais communaux, des églises ou des portes de ville — à Ferrare en 1173, à Orvieto en 1209 puis en 1220, à Pérouse en 1234. L'adjectif « épigraphique » désigne la publicité monumentale de la loi écrite dans l'espace urbain.
+**Présentation du document.** Statuts communaux gravés et exposés publiquement à Ferrare en 1173, à Orvieto en 1209 puis en 1220, à Pérouse en 1234. L'adjectif « épigraphique » désigne ici la publicité monumentale de la loi écrite dans l'espace urbain. Pourquoi donner à certaines décisions une telle visibilité ?
 
-**Analyse.** Ces textes sont des recueils de lois que la commune se donne à elle-même : organisation des magistrats (consuls, puis podestà), justice, police, marchés, impôts, travaux publics, défense. Leur exposition publique affirme que la loi communale s'applique à tous les habitants de la cité et que nul n'est censé l'ignorer. La chronologie — Ferrare 1173, l'un des plus précoces exemples italiens, puis Orvieto, puis Pérouse en 1234, à l'époque du podestà et du capitaine du peuple — montre la consolidation du phénomène : les statuts gagnent en précision et intègrent davantage le gouvernement « populaire ».
+**Analyse.** À Ferrare, l'inscription court sur le flanc sud de la cathédrale. La commune rend ses règles visibles sur un édifice religieux. À Orvieto, les deux textes associés au palais communal montrent qu'à onze ans d'intervalle la ville recourt à nouveau à la pierre. À Pérouse, la « pierre de justice » annonce l'extinction de la dette communale et fixe les conditions des contributions directes, désormais proportionnelles au patrimoine. La commune engage ainsi publiquement ses magistrats sur la répartition des charges.
 
-**Portée pour le dossier.** La commune se pose en législateur souverain à l'intérieur de ses murs : le statut est à la fois norme juridique et acte politique, et son affichage matérialise le pouvoir communal dans la ville (voir Q5). **Limite** : les recueils conservés sont souvent des rédactions postérieures à la date annoncée, et la pratique pouvait différer de la norme écrite.
+**Portée et limites.** Le statut est à la fois norme juridique et acte politique, et son affichage matérialise le pouvoir communal dans la ville (voir Q5). **La visibilité de la règle ne garantit ni sa lecture par tous ni son application.** Ces inscriptions ne suffisent pas à reconstituer l'ensemble de la législation de chaque ville ni une évolution commune de leurs régimes.
 
 ### Q3 — Matteo dei Libri, Arringhe (XIIIe siècle)
 
 #### Solution
 
-**Présentation du document.** Recueil d'*arringhe* — harangues prononcées en public à Florence au XIIIe siècle — rassemblé par Matteo dei Libri, notaire florentin. Les arringhe sont les discours officiels prononcés sur la place, devant le peuple assemblé, par les magistrats ou par des orateurs comme Brunetto Latini, à l'occasion d'événements civiques : élections, déclarations de guerre, retours d'exilés, célébrations de victoires communales.
+**Présentation du document.** Les *Arringhe* du notaire bolonais Matteo dei Libri sont des modèles de discours en langue vulgaire. Elles relèvent de l'*ars dictandi*, l'art de composer des textes adaptés à un destinataire et à une situation. Comment un recueil écrit forme-t-il à la parole publique ?
 
-**Analyse.** Le recueil atteste l'existence d'une parole publique civique structurée : louange de la commune, appel à la concorde, justification des décisions des magistrats devant le peuple. La place devient une tribune, le peuple assemblé une caisse de résonance. C'est la naissance d'une culture civique et d'une opinion publique urbaine, où la rhétorique sert à légitimer le pouvoir communal et à fabriquer le lien social.
+**Analyse.** Chaque modèle attribue à l'orateur un rôle et lui propose des arguments adaptés à son auditoire. Dans le recueil, par exemple, une harangue adressée à un nouveau podestat lui recommande d'écouter les pauvres comme les riches. L'éloge de la justice sert ainsi à rappeler au magistrat les devoirs de sa charge. L'appel à la concorde ou la louange de la commune se comprennent en fonction de l'effet recherché.
 
-**Portée pour le dossier.** Le pouvoir communal ne s'exerce pas seulement par des actes écrits (Q2, Q11) : il se dit, se célèbre et se justifie dans l'espace public urbain. **Limite** : les discours ont été mis en forme par le notaire, qui a pu les réécrire ; le recueil est une source littéraire autant que documentaire.
+**Portée et limites.** Le pouvoir communal se dit et se justifie dans l'espace public urbain. **Le recueil renseigne sur les usages attendus de la parole civique.** Il ne prouve ni qu'un discours précis a été prononcé dans une ville donnée ni que les auditeurs en ont partagé les valeurs.
 
 ### Q4 — La militarisation de l'espace urbain
 
 #### Solution
 
-**Présentation du document.** Dossier documentaire (textes et représentations) consacré à la militarisation des villes communales italiennes : maisons-tours des grandes familles, enceintes et châteaux urbains, organisation de la milice civique par quartiers ou corporations, sonneries d'alarme, couvre-feu, razing des tours des familles ennemies.
+**Présentation du document.** Le dossier porte sur Rome au XIIIe siècle. Comment la répartition des édifices fortifiés dans la ville révèle-t-elle la concurrence entre les grandes familles et le pouvoir communal ?
 
-**Analyse.** La ville communale se hérisse : les milites dressent des case-torri au cœur de la cité (Bologne, Florence, San Gimignano), que la commune fait raser quand elle affirme son autorité sur la noblesse urbaine. La défense devient l'affaire de tous : milice civique levée par quartier, garde des portes et des murs, guet et alarmes. L'espace urbain devient un espace militaire, et la « paix de la commune » est imposée par la force communale, notamment dans les affrontements entre Guelfes et Gibelins.
+**Analyse.** Les maisons-tours et les résidences fortifiées des lignages romains rendent leur puissance visible à l'échelle du quartier. Regrouper les propriétés d'une même famille lui permet de contrôler une partie de l'espace urbain. La commune cherche à limiter cette emprise. Ainsi, un chroniqueur attribue au sénateur Brancaleone degli Andalò la démolition de tours aristocratiques en 1257. S'en prendre à ces édifices revient à frapper le prestige de leurs détenteurs autant que leurs moyens d'action.
 
-**Portée pour le dossier.** Le pouvoir communal revendique le monopole de la violence légitime dans la ville : la militarisation de l'espace urbain est le signe de sa souveraineté autant que de son insécurité (voir Q5 et Q12).
+**Portée et limites.** **Le paysage fortifié de Rome témoigne d'une autorité disputée.** Une destruction spectaculaire ne prouve ni une politique permanente de démolition ni la disparition du pouvoir des barons. Il faut distinguer les édifices d'un lignage de l'enceinte collective (voir Q5).
 
 ### Q5 — Dossier sur l'inscription du pouvoir communal dans l'espace urbain (murailles)
 
 #### Solution
 
-**Présentation du document.** Dossier consacré aux enceintes urbaines construites, réparées ou agrandies par les communes — murailles de Lucques, Bologne, Florence et d'autres villes — avec leurs portes, leurs tours et leurs fossés.
+**Présentation du document.** Dossier consacré aux enceintes urbaines construites, réparées ou agrandies par les communes, avec leurs portes, leurs tours et leurs fossés. Comment le chantier et le monument achevé rendent-ils le gouvernement communal visible ?
 
-**Analyse.** L'enceinte délimite le territoire de la commune : à l'intérieur s'appliquent la loi, la justice et la citoyenneté communales ; les portes sont gardées, les entrées taxées, les travaux financés par la commune. La muraille est donc à la fois ouvrage de défense — contre l'Empereur, les villes rivales, les seigneurs — et acte de souveraineté territoriale et fiscale. Son agrandissement accompagne la croissance démographique de la ville (voir Q10).
+**Analyse.** La construction mobilise des ressources et du travail. Les prescriptions relatives au financement et à l'entretien, lorsqu'elles sont conservées, permettent d'identifier ceux qui décident et ceux qui en supportent le coût. Les portes concentrent les passages, la garde et parfois la perception de taxes. Elles offrent aussi un lieu d'affichage. À titre de comparaison, les inscriptions de la Porta Soprana à Gênes associent la mémoire des travaux commencés en 1155 aux noms des consuls et aux victoires de la cité.
 
-**Portée pour le dossier.** Le pouvoir communal s'incarne dans la pierre : la muraille matérialise la juridiction de la commune et fonde la distinction entre citoyens et étrangers (voir Q6). C'est le territoire de la commune au sens juridique du terme.
+**Portée et limites.** **La muraille rend le pouvoir communal visible, mais sa juridiction peut dépasser l'enceinte.** La commune peut exercer sa justice dans les campagnes du *contado*. Des étrangers résident à l'intérieur des murs, et le franchissement d'une porte ne confère pas la citoyenneté (voir Q6). Le seul intitulé ne permet pas d'identifier les villes du dossier.
 
 ### Q6 — Mobilités, migrations, citoyenneté
 
 #### Solution
 
-**Présentation du document.** Dossier sur les mouvements de population vers et depuis les villes communales et sur la définition de la citoyenneté urbaine (*cittadinanza*) : statuts réglementant le séjour des étrangers (*forestieri*), conditions d'acquisition de la citoyenneté, retours d'exilés, confiscation des biens des bannis.
+**Présentation du document.** Le dossier rapproche une inscription statutaire de Rimini, les statuts de Verceil de 1241 et ceux de Parme de 1253 et 1286. Cette dernière date dépasse la borne indicative du programme, mais le texte figure bien dans le dossier décrit par le jury. Pourquoi une commune peut-elle attirer des habitants tout en limitant l'accès à la citoyenneté urbaine (*cittadinanza*) ?
 
-**Analyse.** La ville communale croît par l'immigration venue du contado et d'ailleurs (artisans, commerçants, main-d'œuvre), qu'elle attire tout en la contrôlant : le forestiero paie des taxes plus lourdes, n'accède pas aux magistratures, mais est protégé par la justice communale. La citoyenneté s'acquiert par une résidence prolongée, la possession d'un bien immeuble, le serment : elle se mérite et se réglemente. À l'inverse, le bannissement prive le citoyen de ses biens et de sa protection — la citoyenneté est aussi une appartenance sanctionnée.
+**Analyse.** À Rimini, vers 1220, un an et un jour de résidence sans réclamation et un engagement de demeurer dans la ville, juré devant le conseil, peuvent ouvrir l'accès à la citoyenneté. Pour un dépendant, la liberté personnelle est aussi en jeu. À Parme, la disposition de 1253 freine l'installation en ville des ruraux du diocèse en maintenant leurs obligations fiscales. Celle de 1286 règle l'admission des étrangers (*forestieri*) à la citoyenneté. À Verceil, la commune charge des agents d'attirer des habitants relevant d'autres juridictions.
 
-**Portée pour le dossier.** La commune est une communauté d'habitants choisis et admis : mobilité oui, mais citoyenneté contrôlée. Le dossier montre la tension entre l'ouverture économique nécessaire à la ville et la fermeture politique du corps civique.
+**Portée et limites.** Le départ d'un contribuable du *contado* peut menacer les recettes rurales, tandis que la venue d'un étranger peut accroître les ressources de la commune. **Résider, être libre et devenir citoyen sont trois situations distinctes.** Les statuts révèlent des politiques sélectives sans mesurer les flux réels de migrants.
 
 ### Q7 — Les procédures électorales à Bologne au milieu du XIIIe siècle
 
 #### Solution
 
-**Présentation du document.** Dossier décrivant les procédures électorales de la commune de Bologne au milieu du XIIIe siècle : convocation du parlement (consiglio) ou de l'assemblée du peuple, désignation des magistrats (podestà, capitaine du peuple, consuls ou anziani des arts), combinaison du vote et du tirage au sort (scrutinium), proclamation publique et serment des élus.
+**Présentation du document.** À Bologne, au milieu du XIIIe siècle, le *popolo* organisé en sociétés de métiers et en sociétés d'armes de quartier participe au gouvernement de la commune. Comment les règles de désignation répartissent-elles le pouvoir de choisir les titulaires des charges ?
 
-**Analyse.** Au milieu du XIIIe siècle, Bologne est une grande commune « populaire » : à côté du podestà étranger, le capitaine du peuple et les consuls représentent le popolo organisé en arts. Les magistrats sont désignés par des procédures mixtes — élection par le conseil puis tirage au sort parmi les élus, ou vote direct dans l'assemblée avec acclamation publique — qui visent à conjurer la faction et à fonder le choix sur une légitimité à la fois délibérative et aléatoire. L'élection s'achève par la proclamation sur la place et le serment (voir Q11).
+**Analyse.** Le conseil (*consiglio*) se distingue de l'assemblée générale. Le scrutin (*scrutinium*) consiste à recueillir et à examiner les suffrages. Le tirage au sort peut, quant à lui, désigner les électeurs. Ainsi, pour la formation des conseils à Bologne en 1250, chacun des quatre quartiers fournit par tirage au sort cinq électeurs. Ces vingt hommes choisissent les conseillers en tenant compte des quartiers et de leurs subdivisions. Le sort restreint donc la possibilité de choisir d'avance les membres de la commission, qui garde la décision finale.
 
-**Portée pour le dossier.** La légitimité du pouvoir communal repose sur le consentement des citoyens, exprimé par l'élection et l'acclamation : c'est la souveraineté du peuple urbain qui fonde les magistrats. Le dossier montre aussi les limites de cette souveraineté : corps électoral restreint au popolo des arts, poids des grandes familles, nécessité d'un magistrat étranger (podestà) pour garantir la neutralité.
+**Portée et limites.** **La procédure cherche à limiter les ententes entre factions et à ménager une place aux différentes parties de la ville.** Cet exemple ne vaut pas pour toutes les charges. Les douze Anciens (*anziani*) de 1250 se répartissent à parts égales entre sociétés de métiers et sociétés d'armes. La participation du *popolo* ne se confond pas avec celle de tous les habitants.
 
 ### Q8 — La Charta Studii de Verceil (1228)
 
 #### Solution
 
-**Présentation du document.** Charte accordée en 1228 par la commune de Verceil à son université (studium), qui accueille des étudiants venus de toute l'Italie du Nord. Acte législatif de la commune en faveur d'une corporation : l'universitas des maîtres et des étudiants.
+**Présentation du document.** La *Charta Studii* est une convention de huit ans conclue à Padoue le 4 avril 1228 entre les délégués de la commune de Verceil et les représentants de la corporation des étudiants de Padoue (*universitas scholarium*). Comment la mobilité des étudiants leur donne-t-elle un pouvoir de négociation face à la ville qui veut les accueillir ?
 
-**Analyse.** La charta protège les étudiants et les maîtres : juridiction du recteur sur les étudiants pour les causes civiles, exemption de péages et de taxes, garantie de logement, liberté de circulation, sanctions contre quiconque moleste un étudiant. La commune reconnaît ainsi le studium comme une institution publique de la cité, qu'elle protège, réglemente et met à son service.
+**Analyse.** La commune s'engage à procurer cinq cents chambres à loyer réglementé, à faciliter le crédit et le ravitaillement et à dispenser les étudiants de péages à leur arrivée. Elle garantit leur protection et conserve sa juridiction en matière pénale. En retour, les représentants étudiants promettent d'œuvrer au transfert du *studium* de Padoue à Verceil. L'inscription des engagements dans les statuts et le serment des podestats successifs doivent en assurer la continuité.
 
-**Portée pour le dossier.** Les rapports entre commune et université : la ville reconnaît, protège et instrumentalise le studium (prestige, économie, rayonnement). Cela montre que le pouvoir communal accorde aussi des privilèges à des communautés spécialisées, dans la logique des franchises et immunités urbaines (voir Q6).
+**Portée et limites.** **Le projet d'implantation d'un centre d'enseignement résulte d'une négociation.** Verceil en attend du prestige et des retombées économiques. La corporation étudiante obtient des garanties collectives (voir Q6). La convention permet d'apprécier l'ambition du projet, sans prouver le transfert de tous les étudiants.
 
 ### Q9 — Accord entre le marquis Corrado Malaspina et la commune de Plaisance (1229)
 
 #### Solution
 
-**Présentation du document.** Acte d'accord conclu en 1229 entre le marquis Corrado Malaspina, seigneur féodal de Lunigiana détenteur de nombreux châteaux dans l'Apennin, et la commune de Plaisance (Piacenza). Contrat de droit public entre un seigneur rural et une ville.
+**Présentation du document.** Accord entre le marquis Corrado Malaspina, seigneur de Lunigiana détenteur de nombreux châteaux dans l'Apennin, et la commune de Plaisance (*Piacenza*). Les deux étapes signalées par le jury se situent le 12 août 1229 à Rivergaro et le 13 août à Plaisance. Quels intérêts rapprochent ces deux puissances territoriales ?
 
-**Analyse.** Par cet accord, le marquis se soumet à la commune : il lui cède ou lui engage des châteaux, des droits de juridiction, de péage et de passage, et reçoit en échange protection, garanties et souvent une conduite (rente) ; il entre dans la mouvance communale, comme vassal de la ville, parfois comme citoyen, et peut accéder aux magistratures. C'est l'un des nombreux pactes par lesquels les communes du XIIIe siècle s'assurent la fidélité des milites ruraux et étendent leur emprise sur les campagnes.
+**Analyse.** Le pacte s'inscrit dans le conflit avec Pontremoli. Obizzo Malaspina a déjà conclu une alliance avec Plaisance. Corrado s'engage à son tour. Le secours réciproque lie les intérêts du marquis, qui cherche à défendre ses possessions, à ceux de la commune, soucieuse de peser sur les rapports de force dans l'Apennin. L'engagement de chaque partie importe donc autant que le lieu et l'ordre dans lesquels les promesses sont formulées.
 
-**Portée pour le dossier.** Le pouvoir communal dépasse les murs vers le contado : la commune agrège les seigneurs féodaux, rachète leurs droits, contrôle les routes et les passages (voir Q5 et Q12). Le document montre une commune puissance territoriale en expansion, capable d'attirer la noblesse dans son orbite.
+**Portée et limites.** **L'alliance étend le rayon d'action de Plaisance au-delà de ses murs.** Sa portée se mesure aux obligations souscrites. On ne peut déduire du seul engagement d'assistance une cession de châteaux, un hommage vassalique, une rente ou l'accès aux magistratures.
 
 ### Q10 — Un acte d'achat d'une parcelle au-delà du fossé de Lucques (fin XIIe siècle)
 
 #### Solution
 
-**Présentation du document.** Acte notarié de la fin du XIIe siècle par lequel un habitant achète une parcelle de terre située au-delà du fossé (*fossato*) de la ville de Lucques, c'est-à-dire hors de l'enceinte, dans les faubourgs (borghi).
+**Présentation du document.** Un acte d'achat de la fin du XIIe siècle situe une parcelle au-delà du fossé de Lucques. Que peut révéler sur l'extension de la ville une indication qui sert d'abord à identifier le bien vendu ?
 
-**Analyse.** L'acte témoigne d'un marché foncier périurbain actif et de la croissance de la ville au-delà de ses murs : jardins, vergers, terrains à bâtir se vendent dans la banlieue immédiate, où s'installent des habitants attirés par des terrains moins chers et par des facilités communales. Le fossé apparaît comme la limite matérielle — et juridique — entre la cité proprement dite et le territoire alentour, que la commune contrôle et englobera dans une enceinte élargie au siècle suivant.
+**Analyse.** La désignation des parties, le prix et les limites de la parcelle permettent, lorsqu'ils sont conservés, de préciser l'objet de la transaction. Les mentions des chemins et des propriétés voisines peuvent indiquer si le terrain jouxte des maisons ou des terres cultivées. À Lucques, un fossé et un talus au-delà de l'ancienne enceinte romaine servent déjà de repères dans des actes privés en 1188. Le chantier d'une nouvelle enceinte de pierre commence vers 1198. La distinction entre ces aménagements importe pour localiser la parcelle.
 
-**Portée pour le dossier.** La ville déborde de son enceinte : l'urbanisation progresse hors des murs, signe de la vitalité démographique et économique de la commune (voir Q5 et Q6). Le document illustre la périurbanisation médiévale et la frontière mouvante entre ville et campagne.
+**Portée et limites.** **L'achat atteste une transaction au-delà du fossé, qui sert de repère commun aux parties.** Il peut éclairer la croissance des faubourgs (voir Q5 et Q6). Établir une baisse des prix, une mise en lotissement ou l'intégration ultérieure de ce terrain dans l'enceinte exigerait d'autres actes ou un relevé topographique.
 
 ### Q11 — Serment collectif, San Gimignano, le 30 décembre 1214
 
 #### Solution
 
-**Présentation du document.** Acte du 30 décembre 1214 par lequel, à San Gimignano en Toscane, les magistrats et les citoyens prononcent un serment collectif : jurer ensemble d'observer les statuts et la paix de la commune et de se défendre mutuellement.
+**Présentation du document.** Le serment du 30 décembre 1214 à San Gimignano, en Toscane, est conservé dans le *Libro Bianco* de la commune. Ce bourg fortifié, dépourvu de siège épiscopal, offre l'exemple d'une *quasi-città*, un centre qui exerce des fonctions urbaines sans avoir le rang traditionnel de cité. À quoi sert ici l'engagement collectif ?
 
-**Analyse.** Le serment collectif (*giuramento*) fonde la commune comme association jurée (universitas) : chaque citoyen jure fidélité aux magistrats et aux lois communes, et les magistrats jurent de gouverner selon la loi. Toute la communauté se lie par un même acte, à une date fixe — la fin de décembre, période de renouvellement des magistrats. C'est le contrat social de la cité médiévale : le pouvoir communal repose sur le consentement mutuel, scellé par le serment.
+**Analyse.** Les jurants promettent sécurité et franchises à ceux qui voudront construire dans le bourg et sur son territoire. La promesse doit rendre l'installation attractive. Sa force tient au nombre et à l'identification des hommes qui s'obligent à la respecter. La liste conservée associe à l'engagement 587 hommes, parmi lesquels des cavaliers et des fantassins. L'écrit permet de garder la mémoire de cette obligation collective.
 
-**Portée pour le dossier.** Avec les statuts (Q2) et l'élection (Q7), le serment est l'un des trois piliers de la légitimité communale : la loi, le vote, le serment. Il montre la commune comme une communauté solidaire, où chacun est tenu envers tous. **Limite** : l'acte ne précise pas combien de citoyens ont effectivement juré ; le « collectif » reste une formule de chancellerie.
+**Portée et limites.** **La commune met le serment au service d'une politique de peuplement et de construction.** La liste des jurants ne recense pas toute la population. La date de décembre ne suffit pas à rattacher cet acte à un renouvellement des magistrats ou à la fondation de la commune.
 
 ### Q12 — La paix de Frédéric Ier lors de la diète de Roncaglia (novembre 1158)
 
 #### Solution
 
-**Présentation du document.** Actes de la diète tenue à Roncaglia, près de Plaisance, en novembre 1158, où Frédéric Barberousse reçoit les délégations des communes lombardes et conclut avec elles la « paix de Roncaglia ». Grand moment de la confrontation entre l'Empire et les communes nées depuis le milieu du XIIe siècle.
+**Présentation du document.** Lors de la diète tenue à Roncaglia, près de Plaisance, en novembre 1158, Frédéric Ier Barberousse promulgue une loi de paix (*Constitutio pacis*) à l'intention des sujets de l'Empire. Comment utilise-t-il le serment pour imposer son autorité tout en interdisant certaines formes d'association jurée ?
 
-**Analyse.** La diète affirme les droits régaliens (regalia) de l'empereur — justice, impôts, péages, fortifications, nomination des magistrats — comme des concessions souveraines. Les communes, révoltées dans les années 1150, se soumettent : en échange de la reconnaissance de la souveraineté impériale, elles conservent leurs magistrats (consuls, puis podestà), leur juridiction et leurs coutumes, et reçoivent l'investiture impériale. La « paix » reconnaît donc les communes comme des interlocuteurs obligés et leur reconnaît une autonomie de fait, tout en la plaçant juridiquement sous l'autorité de l'empereur.
+**Analyse.** L'empereur exige le maintien de la paix et le renouvellement du serment tous les cinq ans. Celui qui s'estime lésé doit s'adresser au juge. Des sanctions frappent les contrevenants, y compris les villes, et les magistrats qui négligent de rendre justice. L'interdiction des *coniurationes*, alliances jurées entre personnes ou entre villes, touche un moyen d'action essentiel des communes. Le même lien juré sert ainsi l'autorité impériale quand il oblige à maintenir la paix et la menace quand il unit des villes susceptibles de lui résister.
 
-**Portée pour le dossier.** Roncaglia fonde le statut juridique des communes : leur autonomie procède d'une concession impériale, ce qui en fait une autonomie négociée et révocable — d'où les conflits ultérieurs, comme la destruction de Milan en 1162, puis la paix de Constance en 1183 qui parachève le compromis. Le dossier montre ainsi le deuxième temps de la naissance des communes, après les révoltes des années 1150 (Q1) : la reconnaissance impériale.
+**Portée et limites.** **Roncaglia énonce un programme impérial de maintien de l'ordre.** L'énumération des droits régaliens (*regalia*) relève d'un autre acte de la même diète. La poursuite du conflit, marqué par la destruction de Milan en 1162, montre les limites de la pacification. C'est à Constance, en 1183, que Frédéric reconnaît aux villes de la Ligue lombarde des droits et coutumes exercés dans la cité et au-dehors, tout en maintenant l'autorité impériale.
 
 ## Bilan
 
-- **Méthode du commentaire de documents** : présenter chaque document (nature, auteur, date, contexte de production), en analyser le contenu et les enjeux, en évaluer la portée et les limites ; faire dialoguer les documents entre eux autour d'une problématique, annoncer un plan, conclure en répondant à la problématique.
-- **Problématique et plan retenus** : naissance et affirmation du pouvoir communal en Italie centro-septentrionale (milieu XIIe siècle – premier tiers du XIIIe siècle) ; I. négociation avec l'Empire et les seigneurs (Q1, Q12, Q9) ; II. communauté politique autonome : loi, serment, élection, parole civique (Q2, Q11, Q7, Q8, Q3) ; III. inscription dans l'espace urbain et contrôle des habitants (Q4, Q5, Q10, Q6).
+- **Méthode du commentaire de documents.** Présenter chaque document (nature, auteur, date, contexte de production), en analyser le contenu et les enjeux, en évaluer la portée et les limites. Dans un dossier, faire dialoguer les pièces entre elles. Annoncer un plan et conclure en répondant à la problématique du sujet tiré.
+- **Fil conducteur des révisions.** Les communes affirment leur autorité par des moyens divers. L'appel de Rome à Conrad III et l'alliance de Plaisance avec les Malaspina montrent ce qu'elles attendent d'autres pouvoirs. La publicité des règles, la désignation des gouvernants et les engagements collectifs donnent corps à cette autorité. Son exercice peut s'étendre au-delà de l'enceinte, sans donner les mêmes droits à tous les habitants.
 - **Notions à revoir** : la commune italienne (consulat, podestà, capitaine du peuple, parlamento et arringo) ; les regalia et la diète de Roncaglia, la paix de Constance ; les statuts et la publicité de la loi ; le serment et la conjuration ; l'élection et le tirage au sort ; l'enceinte, le fossé et le contado ; la citoyenneté et les forestieri ; la milice et les tours ; l'universitas et la Charta Studii.
-- **Ouvertures possibles** : la paix de Constance (1183) et la Ligue lombarde ; le Popolo et le capitaine du peuple au XIIIe siècle ; les ligues de villes (Lombardie, Toscane) ; la transformation des communes en seigneuries urbaines (Milan, Florence) au XIVe siècle.
-- **Limite de la source** : le sujet extrait en texte ne donne que les intitulés des documents ; les analyses s'appuient sur les éléments bien établis de ces documents connus, sans aucune citation verbatim inventée (voir la revue).
+- **Ouvertures possibles.** La Ligue lombarde et la paix de Constance (1183), le *popolo* et le capitaine du peuple au XIIIe siècle, les ligues de villes en Lombardie et en Toscane.
+- **Limite du commentaire.** Les comparaisons entre sujets servent à situer chaque source. L'interprétation d'un passage précis dépend de l'extrait proposé à l'oral.

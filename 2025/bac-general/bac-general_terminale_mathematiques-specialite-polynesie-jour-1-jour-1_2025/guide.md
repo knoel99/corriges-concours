@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Polynésie jour 1, jour 1 2025 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Polynésie 2025, jour 1 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -160,10 +162,16 @@ $$
 
 ## Exercice 1 — Partie C
 
-La moyenne des âges change d’un échantillon à l’autre. **Rappel de cours.** L’espérance est linéaire et la variance d’une somme de variables indépendantes est la somme des variances. Pour une variable $Y$ d’espérance $\mu$ et de variance finie, l’inégalité de concentration donne, pour tout $a>0$,
+La moyenne des âges change d’un échantillon à l’autre. **Rappel de cours.** L’espérance est linéaire et la variance d’une somme de variables indépendantes est la somme des variances. Pour une variable $Y$ d’espérance $\mu$ et de variance finie, l’inégalité de Bienaymé-Tchebychev donne, pour tout $a>0$,
 
 $$
 P\bigl(|Y-\mu|\geqslant a\bigr)\leqslant \frac{\operatorname{Var}(Y)}{a^2}
+$$
+
+En l’appliquant à la moyenne $M_n$ de $n$ variables indépendantes de même loi, d’espérance $\mu$ et de variance $\sigma^2$, on obtient l’inégalité de concentration.
+
+$$
+P\bigl(|M_n-\mu|\geqslant a\bigr)\leqslant \frac{\sigma^2}{na^2}
 $$
 
 ### Q1
@@ -178,7 +186,7 @@ $$
 ### Q2
 
 > [!INDICATION]
-> Calculer d’abord les caractéristiques de la somme des âges. Repérer pour laquelle des deux l’indépendance est nécessaire.
+> Calculer d’abord les caractéristiques de la somme des âges. Repérer dans quel calcul on utilise l’indépendance.
 
 > [!INDICATION]
 > Appliquer ensuite les règles de changement d’échelle lorsqu’on divise la somme par 20.
@@ -241,7 +249,7 @@ $$
 **La probabilité que l’âge moyen d’apparition des symptômes dans cet échantillon soit strictement compris entre 2 et 6 ans dépasse 97 %.**
 
 > [!METHODE]
-> L’inégalité de concentration fournit une borne. Comparer cette borne au seuil demandé et garder le sens de l’inégalité lors du passage au complément.
+> Le passage au complément inverse le sens de l’inégalité. Si $P(E)\leqslant b$, alors $P(\overline E)\geqslant 1-b$. Comparer ensuite ce minorant au seuil demandé.
 
 ## Exercice 2
 
@@ -314,22 +322,24 @@ s+t=6
 \end{cases}
 $$
 
-En substituant $s=6-t$ dans la première équation, on obtient $7t=16$. Il vient $t=16/7$ et $s=26/7$. Pour ces paramètres, les cotes valent respectivement
+En substituant $s=6-t$ dans la première équation, on obtient $7t=16$. Il vient $t=16/7$ et $s=26/7$.
+
+Notons $M$ et $N$ les points correspondants de $d_A$ et $d_B$ respectivement. Leurs cotes valent
 
 $$
-z_A=7-3\times\frac{26}{7}
-$$
-
-$$
-z_A=-\frac{29}{7}
-$$
-
-$$
-z_B=11-4\times\frac{16}{7}
+z_M=7-3\times\frac{26}{7}
 $$
 
 $$
-z_B=\frac{13}{7}
+z_M=-\frac{29}{7}
+$$
+
+$$
+z_N=11-4\times\frac{16}{7}
+$$
+
+$$
+z_N=\frac{13}{7}
 $$
 
 Les cotes diffèrent. **Les droites n’ont aucun point commun, donc les avions ne peuvent pas entrer en collision sur ces trajectoires.**
@@ -497,10 +507,15 @@ $$
 
 La fonction est strictement croissante sur $[0\,;n]$ puis strictement décroissante sur $[n\,;+\infty[$. Son maximum est atteint en $n$.
 
-| $x$ | $0$ | $]0\,;n[$ | $n$ | $]n\,;+\infty[$ | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| $f_n'(x)$ | | $+$ | $0$ | $-$ | |
-| $f_n(x)$ | $0$ | $\nearrow$ | $\left(\dfrac{n}{\mathrm{e}}\right)^n$ | $\searrow$ | $0$ |
+$$
+\begin{array}{c|ccccc}
+x & 0 & & n & & +\infty \\
+\hline
+f_n'(x) & & + & 0 & - & \\
+\hline
+f_n(x) & 0 & \nearrow & \left(\dfrac{n}{\mathrm{e}}\right)^n & \searrow & 0
+\end{array}
+$$
 
 Le tableau donne les signes sur les intervalles ouverts. À l’origine, la formule de la Q1.a donne $f_1'(0)=1$. Pour $n\geqslant 2$, elle donne $f_n'(0)=0$.
 
@@ -618,13 +633,13 @@ La suite $(I_n)$ est décroissante et minorée par $0$, y compris au rang $0$ pu
 
 #### Solution
 
-On utilise la formule d’intégration par parties pour deux fonctions de classe $\mathcal C^1$.
+On utilise la formule d’intégration par parties pour deux fonctions dérivables dont les dérivées sont continues.
 
 $$
 \int_0^1 u(x)v'(x)\,\mathrm{d}x=[uv]_0^1-\int_0^1 u'(x)v(x)\,\mathrm{d}x
 $$
 
-On l’applique sur $[0\,;1]$ avec $u(x)=x^{n+1}$ et $v(x)=-\mathrm{e}^{-x}$. Ces fonctions sont de classe $\mathcal C^1$ et $v'(x)=\mathrm{e}^{-x}$.
+On l’applique sur $[0\,;1]$ avec $u(x)=x^{n+1}$ et $v(x)=-\mathrm{e}^{-x}$. Leurs dérivées $u'(x)=(n+1)x^n$ et $v'(x)=\mathrm{e}^{-x}$ sont continues.
 
 $$
 I_{n+1}=\bigl[-x^{n+1}\mathrm{e}^{-x}\bigr]_0^1+(n+1)\int_0^1 x^n\mathrm{e}^{-x}\,\mathrm{d}x

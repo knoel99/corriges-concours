@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Asie jour 2, jour 2 2026 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Asie, jour 2, session 2026 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -32,10 +34,13 @@ $$
 
 Quand $x$ tend vers $-\infty$, le dénominateur du second terme tend vers $+\infty$. Quand $x$ tend vers $\frac32$ par valeurs inférieures, ce dénominateur tend vers $0$ par valeurs positives. On obtient le tableau suivant.
 
-| $x$ | $-\infty$ | $]-\infty\,;\tfrac32[$ | $\tfrac32$ |
-| :--- | :---: | :---: | :---: |
-| Signe de $f'(x)$ | | $+$ | |
-| Variations de $f$ | $\tfrac12$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|cccc}
+x & -\infty & & & \tfrac32 \\ \hline
+f'(x) & & + & & \Vert \\ \hline
+f(x) & \tfrac12 & \nearrow & +\infty & \Vert
+\end{array}
+$$
 
 La double barre du sujet en $x=\frac32$ marque l’annulation du dénominateur.
 
@@ -139,7 +144,7 @@ $$
 
 #### Solution
 
-Chaque lancer est une épreuve de Bernoulli dont le succès est la réussite du lancer, de probabilité $0{,}492$. Dans la modélisation binomiale visée par le sujet, les seize lancers sont mutuellement indépendants. La variable $X$ compte les succès de ces seize épreuves, donc
+Chaque lancer est une épreuve de Bernoulli dont le succès est la réussite du lancer, de probabilité $0{,}492$. L’indépendance deux à deux indiquée dans l’énoncé ne suffit pas à justifier une loi binomiale. Pour appliquer le schéma de Bernoulli dans les deux parties, on suppose les lancers mutuellement indépendants. La variable $X$ compte les succès de ces seize épreuves, donc
 
 $$
 \boxed{X\sim\mathcal B(16\,;0{,}492)}
@@ -159,7 +164,7 @@ $$
 \boxed{\mathbb E(X)=7{,}872}
 $$
 
-Sur un grand nombre de séries de seize lancers dans les mêmes conditions, **le joueur réussit en moyenne environ $7{,}9$ lancers par série**.
+Sur un grand nombre de séries de seize lancers dans les mêmes conditions, **le joueur réussit en moyenne environ $7{,}872$ lancers par série**.
 
 ### Q3
 
@@ -217,9 +222,12 @@ $$
 
 Dans le même modèle, la loi binomiale de paramètres $3$ et $p$ donne le tableau suivant.
 
-| $k$ | $0$ | $1$ | $2$ | $3$ |
-| :--- | :---: | :---: | :---: | :---: |
-| $P(Y=k)$ | $(1-p)^3$ | $3p(1-p)^2$ | $3p^2(1-p)$ | $p^3$ |
+$$
+\begin{array}{c|cccc}
+k & 0 & 1 & 2 & 3 \\ \hline
+P(Y=k) & (1-p)^3 & 3p(1-p)^2 & 3p^2(1-p) & p^3
+\end{array}
+$$
 
 ### Q4
 
@@ -247,10 +255,13 @@ $$
 
 La dérivée s’annule aux bornes et elle est strictement positive sur $]0\,;1[$. Donc **$f$ est strictement croissante sur $[0\,;1]$**. Les valeurs aux bornes sont $f(0)=0$ et $f(1)=1$.
 
-| $x$ | $0$ | $]0\,;1[$ | $1$ |
-| :--- | :---: | :---: | :---: |
-| Signe de $f'(x)$ | $0$ | $+$ | $0$ |
-| Variations de $f$ | $0$ | $\nearrow$ | $1$ |
+$$
+\begin{array}{c|ccc}
+x & 0 & & 1 \\ \hline
+f'(x) & 0 & + & 0 \\ \hline
+f(x) & 0 & \nearrow & 1
+\end{array}
+$$
 
 ### Q5.b
 

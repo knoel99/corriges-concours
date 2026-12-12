@@ -1,8 +1,10 @@
-# Bac technologique STL — Mathématiques — Métropole 2026 · Corrigé guidé
+# Bac technologique STL — Physique-chimie et mathématiques — Métropole 2026 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -52,7 +54,7 @@ $$
 V_{\text{prélevé}}=\frac{100\,\mathrm{mL}}{10}
 $$
 
-Prélever $10{,}0\,\mathrm{mL}$ de $S_0$ avec **une pipette jaugée de 10,0 mL**, munie d'une propipette, puis verser ce prélèvement dans **une fiole jaugée de 100 mL**. Compléter avec de la propanone jusqu'au trait de jauge et homogénéiser.
+Verser un peu de $S_0$ dans **un bécher** pour éviter de contaminer la réserve. Y prélever $10{,}0\,\mathrm{mL}$ avec **une pipette jaugée de 10,0 mL**, munie d'une propipette, puis verser ce prélèvement dans **une fiole jaugée de 100 mL**. Compléter avec de la propanone jusqu'au trait de jauge et homogénéiser.
 
 ### Q3
 
@@ -111,7 +113,7 @@ $$
 L'ordonnée logarithmique est sans unité et le temps est en secondes, ce qui donne $k$ en $\mathrm{s^{-1}}$.
 
 > [!METHODE]
-> Pour estimer une pente à partir d'un nuage de points, utiliser deux points éloignés de la droite d'ajustement. Cela réduit l'effet de l'imprécision de lecture des coordonnées.
+> Pour estimer une pente à partir d'un nuage de points, choisir sur la droite d'ajustement deux points dont les abscisses sont éloignées l'une de l'autre. Cela réduit l'effet de l'imprécision de lecture des coordonnées.
 
 ### Q7
 
@@ -163,7 +165,7 @@ $$
 \mathrm{e}^{-0{,}00702t}=0{,}1
 $$
 
-L'exponentielle est positive et $0{,}1$ aussi. Le logarithme est défini et injectif sur les réels strictement positifs. L'équation est donc équivalente à
+Les deux membres sont strictement positifs. Le logarithme est strictement croissant sur $]0\,;\,+\infty[$. L'équation est donc équivalente à
 
 $$
 -0{,}00702t=\ln(0{,}1)
@@ -193,7 +195,7 @@ $$
 Selon l'hypothèse de l'énoncé, le délai dans le verre est celui de la solution. **Le composé R est inadapté aux verres optiques selon le critère imposé**, car il leur faudrait environ 5 min 28 s pour redevenir pratiquement incolores.
 
 > [!METHODE]
-> Pour une concentration décroissante, on peut aussi évaluer la concentration au temps limite et comparer cette valeur au seuil d'incolore. Cela teste directement l'état de la solution à l'échéance.
+> Pour une concentration décroissante, on peut aussi évaluer la concentration au temps limite et comparer cette valeur au seuil de décoloration. Cela teste directement l'état de la solution à l'échéance.
 
 ## Exercice 2 — Capture du dioxyde de carbone (5 points)
 
@@ -202,7 +204,7 @@ La première partie porte sur la solubilité, exprimée en masse par litre. Dans
 ### Q1
 
 > [!INDICATION]
-> Partir de la graduation de température recherchée et atteindre le segment du graphique. Lire l'autre coordonnée et son unité.
+> Repérer 25 °C à mi-chemin entre les graduations de 24 °C et 26 °C, puis suivre la verticale jusqu'au segment du graphique. Lire l'autre coordonnée et son unité.
 
 #### Solution
 
@@ -267,7 +269,7 @@ Chaque membre contient un atome de carbone, quatre d'hydrogène et quatre d'oxyg
 ### Q5
 
 > [!INDICATION]
-> Dans le quotient à l'équilibre, placer au numérateur les espèces dissoutes formées. L'eau est le solvant et son activité est prise égale à 1.
+> Dans le quotient à l'équilibre, placer au numérateur les concentrations des espèces dissoutes formées. L'eau, qui est le solvant, ne figure pas dans ce quotient.
 
 #### Solution
 
@@ -477,7 +479,7 @@ On a donc justifié l'égalité **$\ln(9)+\ln(4)=2\ln(6)$**.
 
 #### Solution
 
-Les deux membres de $\mathrm{e}^{2x}=3$ sont positifs, donc on peut leur appliquer le logarithme. Comme $\ln(\mathrm{e}^{2x})=2x$, et comme le logarithme est injectif, on obtient une équation équivalente.
+Les deux membres de $\mathrm{e}^{2x}=3$ sont strictement positifs, donc on peut leur appliquer le logarithme. Comme $\ln(\mathrm{e}^{2x})=2x$ et que le logarithme est strictement croissant, on obtient une équation équivalente.
 
 $$
 2x=\ln(3)

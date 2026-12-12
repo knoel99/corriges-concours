@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 18 juin 2025 dure quatre heures. La calculatrice est autorisée dans les conditions de l’énoncé. Les quatre exercices sont obligatoires.
@@ -315,16 +317,16 @@ $$
 
 #### Solution
 
-**Affirmation 1 vraie.** Pour $n\geq 1$, on divise le numérateur et le dénominateur par $n$.
+**Affirmation 1 fausse.** On divise le numérateur et le dénominateur de $\frac{1+5^n}{2+3^n}$ par $3^n$.
 
 $$
-u_n=\frac{\frac1n+5}{\frac2n+3}
+u_n=\frac{\frac{1}{3^n}+\left(\frac53\right)^n}{\frac{2}{3^n}+1}
 $$
 
-Le numérateur tend vers $5$ et le dénominateur vers $3$, qui est non nul. Ainsi,
+Comme $\frac53>1$, la suite $\left(\frac53\right)^n$ tend vers $+\infty$. Le dénominateur tend vers $1$, donc
 
 $$
-\boxed{\lim_{n\to+\infty}u_n=\frac53}
+\boxed{\lim_{n\to+\infty}u_n=+\infty}
 $$
 
 ### Q2
@@ -471,10 +473,13 @@ $$
 
 Pour $t\geq 0$, l’exponentielle est strictement positive et $-6{,}2-0{,}6t$ est strictement négatif. Ainsi $v'(t)<0$ et **$v$ est strictement décroissante sur $[0\,;\,+\infty[$**.
 
-| $t$ | $0$ | | $+\infty$ |
-| --- | --- | --- | --- |
-| $v'(t)$ | | $-$ | |
-| $v(t)$ | $12$ | $\searrow$ | $0$ |
+$$
+\begin{array}{c|ccc}
+t & 0 & & +\infty \\ \hline
+v'(t) & & - & \\ \hline
+v(t) & 12 & \searrow & 0
+\end{array}
+$$
 
 ### Q2d
 

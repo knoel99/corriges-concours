@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 El Hierro dispose d’un réseau électrique isolé. Une station de transfert d’énergie par pompage (STEP) remonte l’eau lorsque les éoliennes produisent un surplus. La centrale hydroélectrique turbine ensuite cette eau lorsque la production éolienne est insuffisante.
@@ -463,11 +465,11 @@ Dans le DT8, l’autre interface appartient au réseau installateur. La suite he
 > Chercher le plus petit nombre de bits d’hôte dont les combinaisons permettent d’adresser le parc demandé, une fois les deux adresses réservées retirées.
 
 > [!INDICATION]
-> À partir du préfixe, identifier les bits variables de l’adresse de réseau. Pour la diffusion, mettre tous les bits d’hôte à 1.
+> Conserver les bits du préfixe réseau et repérer les bits d’hôte dans l’adresse IPv4. Pour la diffusion, mettre tous les bits d’hôte à 1.
 
 #### Solution
 
-Le réseau doit pouvoir accueillir 2 500 machines. Avec 11 bits d’hôte, seules 2 046 adresses sont utilisables. Avec 12 bits, il y en a 4 094. Il faut donc 20 bits de réseau sur les 32 bits d’une adresse IPv4. Le masque binaire est `11111111.11111111.11110000.00000000`. Les deux premiers octets valent 255, le troisième vaut 240 et le quatrième vaut 0. Le masque est **`255.255.240.0`**.
+Le réseau doit pouvoir accueillir 2 500 machines. Avec 11 bits d’hôte, seules 2 046 adresses sont utilisables. Avec 12 bits, il y en a 4 094. Le plus petit bloc suffisant réserve donc 12 bits aux hôtes. Sur les 32 bits de l’adresse IPv4, il en reste 20 pour le réseau, ce qui correspond au préfixe `/20` du DT8. Le masque binaire est `11111111.11111111.11110000.00000000`. Les deux premiers octets valent 255, le troisième vaut 240 et le quatrième vaut 0. Le masque est **`255.255.240.0`**.
 
 Le DT8 donne le réseau `172.16.32.0/20`. Les quatre bits d’hôte du troisième octet font varier cet octet de 32 à 47.
 
@@ -483,7 +485,7 @@ Le DT8 donne le réseau `172.16.32.0/20`. Les quatre bits d’hôte du troisièm
 ### Q5.3
 
 > [!INDICATION]
-> Compter les combinaisons possibles de la partie hôte du préfixe. Les valeurs extrêmes de cette partie ont déjà des fonctions particulières.
+> Compter les combinaisons possibles des bits d’hôte situés après le préfixe réseau. Les deux combinaisons extrêmes ont déjà des fonctions particulières.
 
 #### Solution
 
@@ -534,7 +536,7 @@ T(n)=0{,}5n
 $$
 
 > [!METHODE]
-> Sur une courbe passant par l’origine, le rapport ordonnée sur abscisse donne le coefficient de conversion. Un point de grille bien lisible suffit avec l’origine.
+> Lorsque la courbe d’étalonnage est une droite passant par l’origine, choisir un autre point de la droite sur la grille. Diviser son ordonnée par son abscisse pour obtenir le coefficient de conversion.
 
 ## Partie A — Comment dimensionner les vérins hydrauliques dédiés au réglage du pas des pales des éoliennes ?
 
@@ -547,13 +549,14 @@ Le réglage du pas transforme une translation du vérin en rotation de l’embas
 
 #### Solution
 
-La tige se translate par rapport au corps suivant l’axe du vérin. Dans le modèle plan du DRS1, on représente une **glissière** dans le cadre côté corps, alignée sur la tige rouge. Le modèle spatial usuel d’un guidage cylindrique libre en rotation axiale est le **pivot glissant** de même axe.
+La tige se translate par rapport au corps suivant l’axe du vérin. Le modèle spatial usuel d’un guidage cylindrique libre en rotation axiale est le **pivot glissant** de même axe. Le DTS2 identifie une **rotule** en bout de tige.
 
-Le DTS2 identifie une **rotule** en bout de tige. Dans le cadre côté embase, placer son centre à la jonction entre la tige rouge et le bras bleu. Dans le schéma plan, cette articulation se ramène à un pivot d’axe perpendiculaire au dessin.
+| Cadre du DRS1 | Tracé des deux liaisons |
+| --- | --- |
+| À gauche, corps–tige | Relier au corps vert le rectangle du **pivot glissant**. Aligner son grand axe sur les deux segments rouges de la tige. |
+| À droite, tige–embase | Centrer la **rotule** à la rencontre des prolongements de la tige rouge et du bras bleu. Relier le cercle au bras bleu et l’arc concentrique à l’œil de la tige rouge. |
 
-```text
-Corps du vérin ── [glissière] ── Tige ── (rotule) ── Embase des pales
-```
+Si l’on ne retient que les mouvements dans le plan du DRS1, le pivot glissant se réduit à une **glissière** suivant la tige et la rotule à un **pivot** d’axe perpendiculaire au dessin, comme en O et en B.
 
 > [!METHODE]
 > Pour choisir un symbole de liaison, nommer les deux pièces, identifier le mouvement relatif et orienter le symbole selon son axe ou son centre.

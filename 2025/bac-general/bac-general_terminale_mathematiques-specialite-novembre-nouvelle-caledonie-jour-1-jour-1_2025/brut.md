@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) (novembre) — Nouvelle Calédonie jour 1, jour 1 2025 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Nouvelle-Calédonie, novembre 2025, jour 1 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 

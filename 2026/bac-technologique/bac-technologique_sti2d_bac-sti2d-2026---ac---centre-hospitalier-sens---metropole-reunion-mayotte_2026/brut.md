@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve d’ingénierie, innovation et développement durable dure 3 h 30. Elle porte sur l’hélistation aménagée en toiture de l’extension du centre hospitalier de Sens. La partie commune (14 points, 2 h 30 indicatives) étudie le bruit, le balisage, l’identification de l’hélicoptère et le système de serrage Hélilock. La partie spécifique Architecture et construction (6 points, 1 h indicative) vérifie le dimensionnement d’une poutre de la plateforme et celui du circuit de dégivrage. Les lectures de figures se réfèrent au PDF de l’épreuve.
@@ -111,7 +113,7 @@ $$
 P_{\mathrm{tot}} = 26P_{\mathrm{balise}} + 6P_{\mathrm{projecteur}}
 $$
 
-Avec $10\,\mathrm{W}$ par balise et $45\,\mathrm{W}$ par projecteur, elle vaut $530\,\mathrm{W}$, soit $0{,}530\,\mathrm{kW}$.
+Chaque balise absorbe $10\,\mathrm{W}$ et chaque projecteur $45\,\mathrm{W}$. La puissance totale vaut donc $530\,\mathrm{W}$, soit $0{,}530\,\mathrm{kW}$.
 
 Sur 365 nuits de 8 h, soit $2\,920\,\mathrm{h}$, l’énergie est le produit de la puissance par la durée de fonctionnement.
 
@@ -194,7 +196,7 @@ En regroupant les bits par quatre, **0100 1000** donne **48** en hexadécimal et
 
 #### Solution
 
-**Oui au regard du critère de certification vérifiable par l’immatriculation.** Le préfixe F désigne la France et la série F-H du DT5 correspond aux aéronefs civils certifiés. Pour confirmer l’autorisation au sens de la restriction du DT5, il faut aussi vérifier que F-HAGE relève d’un service autorisé à utiliser cette hélistation.
+Le préfixe F désigne la France et la série F-H du DT5 correspond aux aéronefs civils certifiés. **F-HAGE satisfait au critère de certification.** Le DT5 réserve toutefois l’héliport aux hélicoptères de la Sécurité civile ou de la Gendarmerie. L’immatriculation seule ne permet pas de vérifier cette appartenance, donc **l’autorisation d’atterrir reste à confirmer**.
 
 ## Partie 4 — La batterie du système Hélilock est-elle suffisamment dimensionnée ?
 
@@ -330,7 +332,9 @@ $$
 N_{\min} = 5
 $$
 
-Quatre batteries ne fourniraient que $3\,840\,\mathrm{Wh}$. Les six batteries installées totalisent $5\,760\,\mathrm{Wh}$. **Cinq batteries suffisent dans le modèle du sujet, donc les six batteries permettent les 20 cycles demandés.**
+Quatre batteries ne fourniraient que $3\,840\,\mathrm{Wh}$. Les six batteries installées totalisent $5\,760\,\mathrm{Wh}$. **Avec les 60 Wh comptés en sortie, cinq batteries suffisent, donc les six batteries permettent les 20 cycles demandés.**
+
+Si les $60\,\mathrm{Wh}$ « consommés » par cycle désignent déjà l’énergie prélevée sur les batteries, les 20 cycles demandent $1\,200\,\mathrm{Wh}$ à la source. Dans cette lecture, $1\,200/960=1{,}25$ et le minimum est de deux batteries.
 
 ## Partie A — La structure métallique proposée est-elle correctement dimensionnée pour assurer la stabilité et la sécurité de l’hélistation ?
 
@@ -338,7 +342,7 @@ Quatre batteries ne fourniraient que $3\,840\,\mathrm{Wh}$. Les six batteries in
 
 #### Solution
 
-La charge permanente surfacique $g$ de $0{,}4\,\mathrm{kN}\,\mathrm{m}^{-2}$ s’applique à la surface d’influence $S$ de $57\,\mathrm{m}^2$.
+La charge permanente surfacique $g$ du platelage vaut $0{,}4\,\mathrm{kN}\,\mathrm{m}^{-2}$. Elle s’applique à la surface d’influence $S$ de $57\,\mathrm{m}^2$.
 
 $$
 G = gS
@@ -402,17 +406,17 @@ $$
 \boxed{f_{\max} = 1{,}76\times10^{-3}\,\mathrm{m}}
 $$
 
-La longueur de cette travée est la différence des abscisses des appuis, lues à $5{,}44\,\mathrm{m}$ et environ $12{,}6\,\mathrm{m}$ sur le diagramme de flèche.
+Sur le diagramme de flèche, l’écart entre les abscisses des appuis vaut $(12{,}6-5{,}44)\,\mathrm{m}$, soit $7{,}16\,\mathrm{m}$ avant arrondi. L’abscisse de l’appui 4 n’y est donnée qu’au dixième de mètre. On retient donc
 
 $$
-\boxed{L \approx 7{,}16\,\mathrm{m}}
+\boxed{L \approx 7{,}2\,\mathrm{m}}
 $$
 
 ### QA.6
 
 #### Solution
 
-L’exigence 6.3 du DTS4 limite la flèche de cette travée à
+Pour le calcul, les cotes du DTS2 donnent $L=(12{,}63-5{,}44)\,\mathrm{m}$, soit $7{,}19\,\mathrm{m}$. L’exigence 6.3 du DTS4 limite la flèche de cette travée à
 
 $$
 f_{\mathrm{lim}} = \frac{L}{350}

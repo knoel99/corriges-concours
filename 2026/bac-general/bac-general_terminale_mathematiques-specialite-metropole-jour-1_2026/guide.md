@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 16 juin 2026 dure quatre heures. Les quatre exercices sont obligatoires et indépendants. L’énoncé autorise une calculatrice avec mode examen actif ou une calculatrice sans mémoire de type collège.
@@ -139,7 +141,11 @@ $$E(X^2)=0^2\times0{,}19+70^2\times0{,}06+100^2\times0{,}51+170^2\times0{,}24$$
 
 $$E(X^2)=12\,330$$
 
-La formule de la variance s’écrit
+Posons $m=E(X)$. Par définition, $V(X)=E((X-m)^2)$. En développant le carré puis en utilisant la linéarité de l’espérance, on obtient
+
+$$V(X)=E(X^2)-2mE(X)+m^2$$
+
+Comme $m=E(X)$, il reste
 
 $$V(X)=E(X^2)-E(X)^2$$
 
@@ -583,7 +589,13 @@ $$\boxed{f'(0)=4}$$
 
 #### Solution
 
-Au voisinage de $x=1$, la courbe est concave. Elle monte en s’aplatissant, ce qui se traduit par des pentes de tangentes qui diminuent quand l’abscisse augmente. La dérivée seconde donne le taux de variation de ces pentes. La lecture graphique indique donc
+Au voisinage de $x=1$, la courbe est concave. Elle monte en s’aplatissant, ce qui se traduit par des pentes de tangentes qui diminuent quand l’abscisse augmente. La fonction $f'$ est donc décroissante sur ce voisinage, d’où $f''(1)\le 0$.
+
+Même une fonction strictement décroissante peut avoir une dérivée nulle en un point. Pour écarter cette possibilité ici, on peut vérifier le signe après la Q3. En dérivant l’expression de $f'$ obtenue en Q3.a avec la valeur de $b$ trouvée en Q3.b, on obtient
+
+$$f''(x)=\frac{4(2\ln(x+1)-3)}{(x+1)^3}$$
+
+En remplaçant $x$ par 1, on trouve $f''(1)=\ln 2-\frac32$. Comme $2<e$, on a $\ln 2<1$, donc
 
 $$\boxed{f''(1)<0}$$
 
@@ -668,10 +680,13 @@ Le facteur $4/(x+1)^2$ est strictement positif pour $x>-1$. Le signe de $f'(x)$ 
 
 La limite en $-1$ par la droite est admise et celle en $+\infty$ a été calculée en Q1. On obtient le tableau suivant.
 
-| $x$ | $-1$ | | $e-1$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
-| Variations de $f$ | $-\infty$ | ↗ | $1+\dfrac{4}{e}$ | ↘ | $1$ |
+$$
+\begin{array}{c|ccccc}
+x & -1 & & e-1 & & +\infty \\ \hline
+f'(x) & & + & 0 & - & \\ \hline
+f(x) & -\infty & \nearrow & 1+\dfrac{4}{e} & \searrow & 1
+\end{array}
+$$
 
 La dérivée passe du signe positif au signe négatif. Le maximum est ainsi atteint en $e-1$. À cette abscisse, le dénominateur vaut $e$ et le logarithme vaut 1.
 

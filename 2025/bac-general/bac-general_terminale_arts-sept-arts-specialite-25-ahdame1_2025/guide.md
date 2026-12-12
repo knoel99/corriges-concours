@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 La partie écrite d’histoire des arts du 17 juin 2025 dure 3 h 30. Le dossier compte huit pages. La calculatrice et le dictionnaire sont interdits. Le candidat indique sur sa copie le seul sujet qu’il a choisi. Les trois plans proposés ici sont des possibilités pour travailler chaque option.
@@ -33,7 +35,7 @@ Pour choisir, relever les exigences des trois énoncés et vérifier que l’on 
 La période va du début du siècle à l’après-guerre. Le dossier permet une étude serrée de l’entre-deux-guerres. Des connaissances situent la formation des réseaux avant 1914 et montrent leur réorganisation autour de la Seconde Guerre mondiale. Le parcours d’un artiste étranger ou un séjour comme celui de Milhaud au Brésil éclaire le sujet à partir du moment où l’on précise comment ces trajectoires rejoignent les lieux et les œuvres parisiens.
 
 > [!METHODE]
-> Pour une composition sur documents, tenir au brouillon une ligne par pièce avec le repère, un détail précis et l’argument auquel il sert. Séparer l’observation et l’interprétation. Les couples en train de danser dans une salle relèvent de la description. La circulation entre spectacle et sociabilité est l’interprétation à étayer par l’ensemble de la scène. Les reproductions des documents 1 à 4 se lisent aux pages 3 à 6 du PDF local. Le texte extrait fournit le poème et les notices.
+> Pour une composition sur documents, tenir au brouillon une ligne par pièce avec le repère, un détail précis et l’argument auquel il sert. Séparer l’observation et l’interprétation. Les couples en train de danser dans une salle relèvent de la description. La circulation entre spectacle et sociabilité est l’interprétation à étayer par l’ensemble de la scène. Confronter les notices de la page 2 aux reproductions des pages 3 à 6 du sujet.
 
 ### Problématique
 
@@ -56,7 +58,7 @@ Le plan suit les conditions de la rencontre, la fabrication d’œuvres en commu
 > Comparer les manières d’être ensemble dans les deux peintures du dossier. Quels indices donnent la composition, la distance entre les figures et leurs activités ?
 
 > [!INDICATION]
-> Chercher dans les notices un indice du rôle professionnel des personnes identifiées. Relier ces rôles à un lieu de sociabilité connu.
+> Relever les noms donnés dans la légende du document 4. À partir de ses connaissances, préciser le rôle de ces personnes dans la vie artistique parisienne et les relier à un lieu de sociabilité.
 
 ##### Solution
 
@@ -80,12 +82,12 @@ Le plan suit les conditions de la rencontre, la fabrication d’œuvres en commu
 - **II.1 — La poésie et le dessin se répondent**  
   Dans *Les Mains libres* (1937), la notice donne le dessin de Man Ray comme point de départ et le poème d’Éluard comme illustration. Au premier plan du dessin, la page tenue à la verticale cache une partie du visage. Le texte associe le ciel au bouquet et les maisons au vase. Dans ses derniers vers, le ciel et le soleil ferment ou cachent. L’espace parisien et le geste de lecture deviennent des occasions d’explorer la visibilité. C’est un exemple du rapprochement de réalités éloignées dans un livre lié au surréalisme.
 - **II.2 — Du répertoire populaire à la pantomime**  
-  Ancrer *Le Bœuf sur le toit*, opus 58, dans la création parisienne de 1920 à la Comédie des Champs-Élysées. Le séjour brésilien de Milhaud aide à expliquer la place de mélodies populaires brésiliennes dans la partition. Le travail avec Jean Cocteau met en relation musique orchestrale et jeu de scène. La notice identifie l’Ulster Orchestra et Yan Pascal Tortelier pour l’interprétation de 1992. Elle signale aussi le cabaret homonyme, que l’on peut rapprocher des pratiques de sociabilité représentées par Sicard dans un autre établissement.
+  Ancrer *Le Bœuf sur le toit*, opus 58, dans la création parisienne de 1920 à la Comédie des Champs-Élysées. Le séjour brésilien de Milhaud aide à expliquer la place de mélodies populaires brésiliennes dans la partition. Les retours du refrain relient ces emprunts. À la création, Jean Cocteau tire un effet comique du décalage entre les gestes au ralenti des clowns Fratellini et la vivacité de la musique. La notice identifie l’Ulster Orchestra et son chef, Yan Pascal Tortelier. La date de 1992 correspond à la parution du disque enregistré en 1991. La notice signale aussi le cabaret homonyme, que l’on peut rapprocher des pratiques de sociabilité représentées par Sicard dans un autre établissement.
 
 *Transition.* Les œuvres peuvent passer du cercle où elles ont été conçues à plusieurs publics dès lors qu’il existe des supports et des lieux pour les présenter.
 
 > [!METHODE]
-> À la première audition, repérer une organisation d’ensemble en notant quelques successions ou retours. À la deuxième, vérifier le rythme, les contrastes de dynamique et les timbres identifiables. À la troisième, choisir un détail sûr et le situer dans le déroulement du fragment. Une fois ce détail décrit, on peut examiner ce qu’il apporte à l’analyse d’une musique liée à la scène. La version locale du sujet donne la notice, tandis que l’audio manque. L’analyse rédigée s’appuie sur la notice et l’histoire de l’œuvre. Le commentaire du passage entendu reste à compléter à partir de l’enregistrement de l’épreuve.
+> À la première audition, repérer une organisation d’ensemble en notant quelques successions ou retours. À la deuxième, vérifier le rythme, les contrastes de dynamique et les timbres identifiables. À la troisième, choisir un détail sûr et le situer dans le déroulement du fragment. Une fois ce détail décrit, on peut examiner ce qu’il apporte à l’analyse d’une musique liée à la scène. Le PDF contient la notice du document 5, sans l’extrait sonore de 1 min 08 s. Les retours du refrain caractérisent la partition dans son ensemble. Seule l’écoute de l’extrait permet de dire si le refrain y est entendu plusieurs fois.
 
 #### Partie III — Exposer et diffuser les échanges à l’échelle internationale
 
@@ -106,10 +108,10 @@ Le plan suit les conditions de la rencontre, la fabrication d’œuvres en commu
 
 | Référence | Détail et fonction dans le plan |
 |---|---|
-| Marie Laurencin, *Apollinaire et ses amis*, deuxième version (doc. 4) | Le groupement des figures, dont Laurencin elle-même, matérialise des liens entre peintres, écrivains et collectionneurs en I. La notice du dossier porte la date de 1919. |
-| Pierre Sicard, *Le Pigall’s*, 1925 (doc. 3) | Danseurs, tables et orchestre réunis dans un format panoramique. Cet agencement donne un exemple d’espace partagé en I. |
+| Marie Laurencin, *Apollinaire et ses amis*, deuxième version (doc. 4) | Le groupement des figures, dont Laurencin elle-même, matérialise des liens entre peintres, écrivains et collectionneurs en I. La légende du sujet indique 1919. Le Centre Pompidou relève sur la toile la date de 1909, qui situe ce cercle avant la Première Guerre mondiale. |
+| Pierre Sicard, *Le Pigall’s*, vers 1925 (doc. 3, daté de 1925 dans le sujet) | Danseurs, tables et orchestre réunis dans un format panoramique. Cet agencement donne un exemple d’espace partagé en I. |
 | Paul Éluard et Man Ray, *La Lecture*, dans *Les Mains libres*, 1937 (doc. 1) | Le rapport entre la page, le visage et les images du poème permet d’analyser une collaboration en II. |
-| Darius Milhaud, *Le Bœuf sur le toit*, opus 58, création parisienne en 1920 (doc. 5) | L’emprunt musical et le projet scénique font comprendre deux formes de circulation en II. L’extrait est tiré d’une interprétation de 1992. |
+| Darius Milhaud, *Le Bœuf sur le toit*, opus 58, création parisienne en 1920 (doc. 5) | L’emprunt musical et le projet scénique font comprendre deux formes de circulation en II. Le disque dont est tiré l’extrait est paru en 1992. |
 | Robert Bonfils, affiche de l’Exposition internationale des arts décoratifs et industriels modernes, 1925 (doc. 2) | La composition graphique et la lithographie servent une commande officielle en III. |
 | Le Corbusier et Pierre Jeanneret, pavillon de l’Esprit nouveau, Paris, 1925 | Une proposition d’habitat permet de préciser les relations entre arts décoratifs et production industrielle en III. |
 | Pablo Picasso, *Guernica*, 1937 | Le cadre d’exposition fait de l’œuvre une réponse adressée à un public international en III. |
@@ -117,13 +119,13 @@ Le plan suit les conditions de la rencontre, la fabrication d’œuvres en commu
 ### Introduction et conclusion rédigées
 
 > [!INDICATION]
-> Pour ouvrir la copie, chercher deux documents qui ont une date en commun et des usages différents. Pour conclure, ramener les exemples à ce que les lieux permettent de faire ensemble.
+> Pour ouvrir la copie, chercher deux documents dont les notices indiquent la même année mais dont les usages diffèrent. Pour conclure, ramener les exemples à ce que les lieux permettent de faire ensemble.
 
 ##### Solution
 
 **Introduction**
 
-En 1925, Robert Bonfils annonce l’Exposition internationale des arts décoratifs et industriels modernes par une affiche où le nom de Paris domine la composition. La même année, le tableau *Le Pigall’s* de Pierre Sicard montre un autre lieu où la ville se donne en spectacle. De l’exposition officielle au cabaret, Paris offre des cadres divers à la rencontre des arts. Ces interactions se nouent entre personnes, entre techniques et entre traditions venues de différents pays. Pour comprendre comment elles renouvellent la création de 1900 à 1950, il faut étudier les lieux où se forment les réseaux, les œuvres qui résultent de leurs échanges, puis le rôle des manifestations publiques dans leur diffusion.
+En 1925, Robert Bonfils annonce l’Exposition internationale des arts décoratifs et industriels modernes par une affiche où le nom de Paris domine la composition. À la même époque, le tableau *Le Pigall’s* de Pierre Sicard montre un autre lieu où la ville se donne en spectacle. De l’exposition officielle au cabaret, Paris offre des cadres divers à la rencontre des arts. Ces interactions se nouent entre personnes, entre techniques et entre traditions venues de différents pays. Pour comprendre comment elles renouvellent la création de 1900 à 1950, il faut étudier les lieux où se forment les réseaux, les œuvres qui résultent de leurs échanges, puis le rôle des manifestations publiques dans leur diffusion.
 
 **Conclusion**
 
@@ -205,7 +207,7 @@ Le plan va de la connaissance de l’édifice aux choix du restaurateur, puis à
 - **II.1 — Donner une forme lisible à un système de fortifications**  
   À Carcassonne, l’élévation ouest de 1853 permet de confronter un état relevé et un état projeté. Les formes et les matériaux des toitures ajoutées comptent dans la lecture générale des tours. Elles permettent d’examiner ce qu’une restitution doit à la logique d’ensemble et ce que peuvent en dire les preuves locales. On peut situer là la discussion sur l’ardoise et les couvertures coniques de certaines tours.
 - **II.2 — Recomposer un château pour un usage nouveau**  
-  Le chantier de Pierrefonds, commencé en 1858 pour Napoléon III, rétablit des volumes extérieurs et aménage une résidence impériale. À l’intérieur, le salon de réception fait jouer la cheminée, les décors et l’organisation de la salle. L’exemple donne un sens concret au « complet », qui résulte ici de décisions sur les circulations, le décor et les usages autant que sur le profil de la forteresse.
+  À Pierrefonds, les travaux engagés en 1858 pour Napoléon III visent d’abord à aménager le donjon en résidence impériale. Dès 1862, la restauration s’étend à l’ensemble du château, ouvert au public en 1867. Le couple impérial n’a jamais habité les appartements aménagés pour lui. À l’intérieur, le salon de réception fait jouer la cheminée, les décors et l’organisation de la salle. L’exemple donne un sens concret au « complet », qui résulte ici de décisions sur les circulations, le décor et les usages autant que sur le profil de la forteresse.
 
 *Transition.* La restitution gagne en lisibilité et en continuité. Il reste à juger ce que cette opération fait aux traces et aux états successifs du monument.
 
@@ -234,7 +236,7 @@ Le plan va de la connaissance de l’édifice aux choix du restaurateur, puis à
 | Eugène Viollet-le-Duc, « Restauration », *Dictionnaire raisonné de l’architecture française du XIe au XVIe siècle*, t. VIII, 1866 | Les termes de l’énoncé permettent de passer du diagnostic à la cohérence de l’ensemble en I. |
 | Abbatiale de Vézelay, chantier engagé en 1840 | Les voûtes et les maçonneries expliquent la place du diagnostic et de la consolidation en I. |
 | Cité de Carcassonne, élévation ouest, 1853 | Le relevé et la proposition pour les fortifications font apparaître les décisions de l’architecte en II. |
-| Château de Pierrefonds, chantier commencé en 1858 | L’aménagement d’une résidence impériale inscrit un programme contemporain dans une forteresse médiévale en II. |
+| Château de Pierrefonds, chantier commencé en 1858 | Le passage du projet de résidence au lieu de visite éclaire le choix de restituer l’ensemble de la forteresse en II. |
 | John Ruskin, *Les Sept Lampes de l’architecture*, 1849 | L’entretien et la valeur des marques du temps permettent de poser la question de la conservation en III. |
 | Anatole France, *Pierre Nozière*, 1899 | Le passage sur Pierrefonds donne une critique précise de la disparition des vestiges en III. |
 | Charte de Venise, 1964, et flèche de Notre-Dame de Paris, XIXe siècle et 2019–2024 | La valeur reconnue aux strates historiques éclaire la réception de l’œuvre du restaurateur en III. |

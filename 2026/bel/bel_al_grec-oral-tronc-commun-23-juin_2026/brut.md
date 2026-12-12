@@ -4,22 +4,24 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Aux oraux AL du **23 juin 2026**, l'épreuve de grec du **tronc commun** est annoncée ainsi : « **Traduction-commentaire en grec** », avec une liste de **six auteurs** parmi lesquels le texte est tiré au sort le jour de l'oral :
+Aux oraux AL du **23 juin 2026**, le relevé de **tronc commun** porte l'intitulé « **Traduction-commentaire en grec** » et donne les noms de **six auteurs**.
 
 - **Sophocle** — poète tragique athénien (v. 497–406 av. J.-C.) ;
 - **Plutarque** — biographe et moraliste béotien (v. 46–119 apr. J.-C.) ;
-- **Philostrate l'Ancien** — sophiste de la Seconde Sophistique (v. 172–250 apr. J.-C.) ;
+- **Philostrate l'Ancien** — sophiste de la Seconde Sophistique (IIe–IIIe s. apr. J.-C.) ;
 - **Euripide** — poète tragique athénien (v. 480–406 av. J.-C.) ;
 - **Paul d'Égine** — médecin alexandrin (VIIe s. apr. J.-C.) ;
 - **Longus** — auteur du roman pastoral *Daphnis et Chloé* (IIe–IIIe s. apr. J.-C.).
 
-Le candidat prépare en salle avec le dictionnaire grec-français autorisé (le **Grand Bailly**), puis passe devant le jury en deux temps sur **le même texte** : d'abord la **traduction** (présentation brève, lecture à haute voix, version, puis reprise avec le jury), ensuite le **commentaire** (présentation et analyse du texte, citations en grec), conclus par un **entretien**. Les modalités chiffrées (durées de préparation et de passage, barème) ne figurent pas dans le sujet de banque : ce sont celles du règlement de l'oral.
+Le candidat prépare en salle avec le **Grand Bailly**, puis présente, lit à haute voix, traduit et commente **le même texte**. Le jury lui laisse le choix de reprendre sa traduction avant ou après le commentaire.
 
 L'épreuve mobilise la **morphologie et la syntaxe du grec** (version), l'**analyse littéraire** (commentaire d'un texte lu en grec) et la **culture antique** (auteurs, œuvres, contextes historiques et génériques).
 
-Aucun passage précis n'étant publié, ce corrigé traite l'épreuve en huit questions : l'épreuve annoncée et le panorama des six auteurs (Q1–Q2), la méthode de la traduction et de sa reprise (Q3–Q4), la méthode du commentaire et de l'entretien (Q5–Q7), puis une orientation de lecture pour chacun des six auteurs du 23 juin (Q8).
+Le relevé ne contient ni extrait grec ni question numérotée. Faute de pouvoir traduire les passages du jour, ce corrigé propose huit questions de préparation : l'épreuve annoncée et le panorama des six auteurs (Q1–Q2), la méthode de la traduction et de sa reprise (Q3–Q4), la méthode du commentaire et de l'entretien (Q5–Q7), puis une orientation de lecture pour chacun des six auteurs du 23 juin (Q8).
 
 ## L'épreuve annoncée et les six auteurs
 
@@ -27,22 +29,28 @@ Aucun passage précis n'étant publié, ce corrigé traite l'épreuve en huit qu
 
 #### Solution
 
-L'épreuve du tronc commun est une épreuve **unique** : un seul texte grec est tiré au sort parmi les passages proposés pour les **six auteurs** de la liste du 23 juin (Sophocle, Plutarque, Philostrate l'Ancien, Euripide, Paul d'Égine, Longus). Ce même texte sert pour les deux temps de l'oral. Le candidat dispose en salle de préparation du **Grand Bailly** (dictionnaire grec-français) ; il présente ensuite très brièvement le texte, le **lit à haute voix**, le **traduit**, le jury **revient sur des points de la traduction** (reprise), puis le candidat **présente et commente** le texte — en citant en grec — avant un **entretien** avec le jury. Les modalités chiffrées (durées, barème) ne figurent pas dans le sujet de banque : ce sont celles du règlement de l'oral, et il ne faut rien inventer à leur sujet. L'épreuve évalue deux compétences sur un texte découvert le jour même : la compétence linguistique (version) et la compétence littéraire (commentaire).
+Le candidat tire au sort **un billet parmi trois**. Le billet indique l'auteur, l'œuvre et la référence du passage. Il donne un titre, un chapeau et le texte grec, parfois annoté. La liste du 23 juin recense les auteurs de la journée sans préciser la composition de chaque tirage.
 
-### Q2 — Quels auteurs, quels genres et quels textes attendre selon l'auteur tiré ?
+Selon le rapport de jury 2026 de traduction et commentaire (p. 1–2), le passage, d'environ **18 à 20 lignes ou vers**, relève du thème **« Amour et amitié »** et se situe hors du corpus de l'épreuve « Textes antiques ». Le jury fournit en salle le **Grand Bailly**, le *Dictionnaire de la mythologie grecque et romaine* de Pierre Grimal et l'atlas historique Westermann.
+
+Après **1 h 30 de préparation**, le candidat dispose de **30 minutes** devant le jury (coefficient 3). Il présente brièvement le texte, le **lit à haute voix**, le **traduit**, puis le **commente** en citant le grec. Le jury l'interroge sur son commentaire. La **reprise de la traduction** se fait au choix du candidat avant ou après le commentaire.
+
+### Q2 — Quels genres et quelles œuvres permettent de situer les six auteurs ?
 
 #### Solution
 
-| Auteur (ordre du sujet) | Genre | Textes proposés au billet |
+| Auteur (ordre du sujet) | Genre | Repères de lecture |
 |---|---|---|
 | Sophocle | Tragédie attique (v. 497–406 av. J.-C.) | les sept tragédies conservées : *Ajax*, *Antigone*, *Œdipe roi*, *Électre*, *Philoctète*, les *Trachiniennes*, *Œdipe à Colone* |
-| Plutarque | *Vies parallèles*, *Moralia* (Ier–IIe s. apr. J.-C.) | vies (biographie comparée d'un Grec et d'un Romain, avec comparaison), traités de morale |
+| Plutarque | Biographie, dialogues et traités (Ier–IIe s. apr. J.-C.) | *Vies parallèles* et *Moralia*, dont le *Dialogue sur l'Amour* |
 | Philostrate l'Ancien | Seconde Sophistique, ekphrasis (IIe–IIIe s. apr. J.-C.) | les *Imagines* (descriptions de tableaux), l'*Héroïcos* |
-| Euripide | Tragédie attique (v. 480–406 av. J.-C.) | les dix-huit tragédies conservées (*Médée*, *Hippolyte*, *Hécube*, les *Troyennes*, les *Phéniciennes*, les *Bacchantes*, *Iphigénie à Aulis*, *Oreste*…) |
-| Paul d'Égine | Médecine grecque tardive (VIIe s. apr. J.-C.) | l'*Épitome des sept livres d'Oribase*, seul ouvrage conservé (dont le livre VI sur les maladies des femmes) |
+| Euripide | Tragédie attique (v. 480–406 av. J.-C.) | dix-sept tragédies sûres (*Médée*, *Hécube*, les *Troyennes*, les *Phéniciennes*, les *Bacchantes*, *Iphigénie à Aulis*, *Oreste*…), auxquelles s'ajoute le *Rhésos*, d'attribution discutée. Le *Cyclope* est un drame satyrique. |
+| Paul d'Égine | Médecine grecque tardive (VIIe s. apr. J.-C.) | *Épitomé* médical en sept livres, dont le livre VI consacré à la chirurgie |
 | Longus | Roman pastoral (IIe–IIIe s. apr. J.-C.) | *Daphnis et Chloé*, en quatre livres |
 
-Chaque auteur fournit aussi bien des textes courts pour la version que des passages plus amples pour le commentaire. La difficulté linguistique varie : vers tragique (iambes parlés, parties lyriques du chœur) chez Sophocle et Euripide ; prose attique soutenue de la Seconde Sophistique chez Plutarque et Philostrate l'Ancien ; grec médical clair et systématique chez Paul d'Égine ; attique simple et élégant chez Longus.
+Le relevé du 23 juin ne précise aucune œuvre. Un auteur peut figurer dans les deux formats de l'oral. Ainsi, on peut tirer un passage d'Euripide en traduction-commentaire, mais *Hippolyte* est exclu puisque cette pièce appartient au corpus 2026 de « Textes antiques ». La traduction et le commentaire portent sur **le même extrait**.
+
+La difficulté linguistique varie : vers tragique (iambes parlés, parties lyriques du chœur) chez Sophocle et Euripide ; prose soutenue d'époque impériale chez Plutarque et Philostrate l'Ancien ; grec médical clair et systématique chez Paul d'Égine ; attique simple et élégant chez Longus.
 
 ## La traduction et sa reprise
 
@@ -50,16 +58,22 @@ Chaque auteur fournit aussi bien des textes courts pour la version que des passa
 
 #### Solution
 
-1. **Lire** le texte plusieurs fois à haute voix, en respectant ponctuation et prosodie, pour en saisir le sens global et le genre.
+1. **Lire** le titre, le chapeau, le texte et les notes du billet. Relire le grec en repérant les articulations des phrases pour en saisir le sens global et préparer la lecture à haute voix.
 2. **Analyser la grammaire** phrase par phrase : repérer les verbes (personne, temps, mode, voix), distinguer **participe, infinitif et forme conjuguée**, identifier les cas des noms et pronoms, repérer les subordonnées (conjonctions et subordonnants). Les « petits mots » (conjonctions, pronoms, prépositions) structurent tout le raisonnement : les traduire correctement est décisif.
-3. **Noter le vocabulaire inconnu** et le chercher au **Grand Bailly** de façon méthodique : on cherche le **lemme** (pour un nom, le nominatif singulier ; pour un verbe, la première personne du singulier du présent de l'indicatif actif), on lit toutes les acceptions, et l'on choisit celle que commande le contexte. Pièges classiques : ἀνθρώποισι est le **datif pluriel** d'ἄνθρωπος (« l'homme »), ce n'est pas une forme verbale ; θᾶττον est le **comparatif** de ταχύ (« plus vite »), ce n'est pas un dérivé de θάνατος (« la mort ») ; σόν est l'**accusatif** de l'adjectif possessif de la 2e personne, qu'il ne faut pas traduire par « son » (rapport 2026).
+3. **Noter le vocabulaire inconnu** et chercher le **lemme** au **Grand Bailly**. Pour un nom, c'est généralement le nominatif singulier. Pour un verbe, chercher la première personne du singulier du présent de l'indicatif actif ou, si le verbe n'a pas d'actif, la forme moyenne (*βούλομαι*, « je veux »). La construction et le **contexte** guident le choix du sens.
 4. **Préparer une traduction par groupes de mots** (sujet, verbe, compléments), en français fluide, et **garder du temps pour le commentaire**.
+
+On peut s'entraîner sur quelques formes isolées. Ainsi, ἀνθρώποισι est un **datif pluriel** poétique d'ἄνθρωπος (« l'homme »). Employé comme adverbe, θᾶττον est le **comparatif** de ταχύ et signifie « plus vite », sans lien avec θάνατος (« la mort »). Le possessif σόν (de σός, σή, σόν, « ton, ta », « le tien, la tienne ») peut être un **accusatif masculin singulier** ou un **nominatif, accusatif ou vocatif neutre singulier**. L'accord et la fonction du groupe permettent de trancher.
+
+Le rapport de traduction et commentaire 2026 (p. 4) relève notamment la confusion de πόθος (« désir, regret ») avec πότος (« boisson »).
 
 ### Q4 — Comment se déroule la traduction devant le jury, et comment réussir la reprise ?
 
 #### Solution
 
-Le candidat commence par une **présentation brève** du texte (auteur, œuvre, situation dans l'œuvre, de quoi il parle) — étape fréquemment oubliée et pourtant attendue. Il **lit ensuite le grec à haute voix**, de façon claire, fluide et exacte (accents, ponctuation), puis **traduit en reprenant explicitement les groupes de mots** l'un après l'autre. L'interprétation proposée doit être **claire et unique** : omettre délibérément un passage ou solliciter une aide du jury pendant la traduction est inacceptable. Vient alors la **reprise** : le jury revient sur certains points et donne des aides ; le candidat doit **corriger sa traduction et justifier ses choix par la grammaire** (fonction d'un mot, cas, mode, temps, voix). C'est la reprise qui peut faire regagner un nombre considérable de points : même une version très fautive au départ peut conduire à une note honorable, pour peu que le candidat maîtrise les notions grammaticales de base, fasse preuve de réactivité et se saisisse des indices donnés par le jury.
+Le candidat commence par une **présentation brève** du texte (auteur, œuvre, genre et situation de l'extrait). Il **lit ensuite le grec à haute voix**, de façon claire, fluide et exacte, en rattachant les enclitiques au mot précédent. Il **traduit en reprenant explicitement les groupes de mots** l'un après l'autre et en rétablissant les lettres élidées. L'interprétation proposée doit être **claire et unique**. Il faut traduire le passage en entier sans solliciter l'aide du jury à ce stade.
+
+Le jury laisse le choix de la **reprise avant ou après le commentaire**. La faire d'abord permet d'intégrer les corrections à l'analyse littéraire. Le jury revient sur certains points et donne des indices. Le candidat doit **corriger sa traduction et justifier ses choix par la grammaire** (fonction d'un mot, cas, mode, temps, voix). Une reprise active peut faire regagner des points même si la première traduction comportait des erreurs.
 
 ## Le commentaire et l'entretien
 
@@ -67,7 +81,7 @@ Le candidat commence par une **présentation brève** du texte (auteur, œuvre, 
 
 #### Solution
 
-L'introduction comporte, dans l'ordre : (1) une **présentation de l'extrait** — auteur, œuvre, bornes du passage, et **contextualisation** (historique, générique, intratextuelle : où en est-on dans l'œuvre, que vient-il de se passer ?) ; (2) l'**analyse des articulations majeures** du texte, c'est-à-dire son **découpage en grands mouvements** — sans ce découpage, le jury ne peut pas suivre l'exposé ; (3) le dégagement des **enjeux** du passage ; (4) une **problématique**, question précise à laquelle le texte répond ; (5) l'**annonce du plan** — le plus souvent un **commentaire composé** en deux ou trois parties, parfois un plan plus linéaire s'il suit fidèlement le déroulement du texte.
+L'introduction **complète en quelques mots la présentation** faite avant la traduction. On dégage les enjeux du passage pour formuler une **problématique** précise, on repère les **grands mouvements** du texte, puis on annonce le **plan**. Le découpage suit la progression du passage. Le plan organise la réponse à la problématique. On peut regrouper les observations par thèmes ou suivre le fil du texte, à condition d'argumenter chaque partie.
 
 ### Q6 — Comment conduire le corps du commentaire ?
 
@@ -75,30 +89,32 @@ L'introduction comporte, dans l'ordre : (1) une **présentation de l'extrait** �
 
 En commentaire composé, chaque partie défend **une idée** et l'appuie sur une **analyse précise du texte à différentes échelles** : le lexique (champs lexicaux, connotations), la syntaxe et la phrase grecque, les procédés propres au genre — stichomythie, chœur et monodies chez les tragiques (Sophocle, Euripide), construction de la comparaison chez Plutarque, ekphrasis chez Philostrate l'Ancien, vocabulaire et observation cliniques chez Paul d'Égine, récit et descriptions de la nature chez Longus. **Quand on cite, on cite en grec**, brièvement, et l'on traduit. Il faut éviter deux écueils opposés : la **paraphrase** (se borner à résumer ou reformuler le texte sans l'analyser) et le **hors-sujet** (déverser des connaissances générales sur l'œuvre sans références précises au texte). L'érudition n'est utile que convoquée à propos. Le commentaire s'achève sur une **conclusion** qui répond à la problématique et peut ouvrir sur la portée du passage.
 
+Dans l'exemple de billet publié par le jury sans indication de date (Plutarque, *Dialogue sur l'Amour*, 10, rapport 2026, p. 6), on lit οἱ μὲν ἐγέλων, οἱ δʼ ἠγανάκτουν, « les uns riaient, les autres s'indignaient ». Les deux imparfaits présentent des réactions simultanées. En opposant les deux groupes par μέν… δέ, le narrateur fait entendre combien ces noces divisent les témoins.
+
 ### Q7 — Comment préparer et mener l'entretien avec le jury ?
 
 #### Solution
 
-Il faut **garder du temps pour l'entretien à la fin du passage** : c'est un moment indispensable de l'oral, où le jury formule questions et observations et où le candidat peut expliciter, développer, nuancer, voire rectifier son propos. Pendant l'entretien, on répond précisément aux questions, on **appuie ses réponses sur des citations du texte grec**, et l'on accepte de reconnaître une erreur pour la corriger. Mieux vaut un exposé un peu plus bref et un entretien nourri qu'un monologue qui « remplit » tout le temps imparti : la **gestion du temps est un critère formel d'évaluation** de l'oral.
+Il faut **garder du temps pour l'entretien** en adaptant le nombre d'arguments au temps restant annoncé par le jury. Pendant l'entretien, on répond précisément aux questions, on **appuie ses réponses sur des citations du texte grec**, et l'on accepte de reconnaître une erreur pour la corriger. Mieux vaut un exposé un peu plus bref et un entretien nourri qu'un monologue qui « remplit » tout le temps imparti.
 
 ## Préparation ciblée : les six auteurs du 23 juin
 
-### Q8 — Quels enjeux de lecture pour chacun des six auteurs tirés le 23 juin ?
+### Q8 — Quels enjeux de lecture pour chacun des six auteurs du 23 juin ?
 
 #### Solution
 
-- **Sophocle** : la **tragédie** — ironie tragique, conflit de devoirs (dans *Antigone*, la loi divine contre la loi humaine), hubris et chute (*Ajax*, *Œdipe roi*), le chœur comme commentateur de l'action. En version : iambes parlés, répliques courtes de la stichomythie, parties lyriques à traduire en prose. En commentaire : le rôle du destin (δαίμων, τύχη) et la responsabilité du héros, la place de la parole publique.
-- **Plutarque** : les **Vies parallèles** — biographies de grands hommes grecs et romains présentées par paires, avec une **comparaison** (synkrisis) — et les **Moralia**. Langue attique de la Seconde Sophistique. En version : attention aux noms propres, aux dates, aux citations d'auteurs. En commentaire : l'art de la comparaison, le portrait moral, la leçon politique ou éthique ; situer l'extrait dans la vie ou le traité concerné.
-- **Philostrate l'Ancien** : les ***Imagines*** — descriptions de tableaux (*ekphraseis*) de sujets mythologiques — et l'*Héroïcos*. Sophiste de la Seconde Sophistique (IIe–IIIe s. apr. J.-C.). En version : attique recherché, vocabulaire des arts et de la mythologie. En commentaire : la vivacité de la description (*enargeia*), la manière dont le texte « fait voir » le tableau. Ne pas confondre avec **Philostrate le Jeune**, auteur de la *Vie d'Apollonios de Tyane*.
+- **Sophocle** : la **tragédie** — ironie tragique, conflit de devoirs (dans *Antigone*, la loi divine contre la loi humaine), hubris et chute (*Ajax*, *Œdipe roi*), le chœur comme commentateur de l'action. En version : iambes parlés, répliques courtes de la stichomythie, parties lyriques à traduire en prose. En commentaire : le rôle du destin et la responsabilité du héros, la place de la parole publique. Dans *Antigone* (v. 781 et suivants), le chœur voit dans le conflit entre Hémon et son père une manifestation de la puissance d'Éros.
+- **Plutarque** : les **Vies parallèles** — biographies de grands hommes grecs et romains présentées par paires, souvent closes par une **comparaison** (*synkrisis*) — et les **Moralia**. Prose grecque d'époque impériale. En version : attention aux noms propres, aux dates, aux citations d'auteurs. En commentaire : l'art de la comparaison, le portrait moral, la leçon politique ou éthique ; situer l'extrait dans la vie ou le traité concerné. Dans le *Dialogue sur l'Amour*, on peut étudier comment le récit d'un mariage nourrit le débat sur l'amour.
+- **Philostrate l'Ancien** : les ***Imagines*** — descriptions de tableaux (*ekphraseis*) de sujets mythologiques — et l'*Héroïcos*. Sophiste de la Seconde Sophistique (IIe–IIIe s. apr. J.-C.). En version : attique recherché, vocabulaire des arts et de la mythologie. En commentaire : la vivacité de la description (*enargeia*), la manière dont le texte « fait voir » le tableau. Dans les *Imagines* (I, 6), un Amour embrasse une pomme avant de la lancer à un autre. Le narrateur prête au second l'intention de rendre ce baiser, faisant du jeu une image du désir réciproque. **Philostrate le Jeune** a écrit un autre recueil d'*Images*.
 - **Euripide** : la **tragédie** — prologues explicatifs, monodies célèbres, rôles de femmes, d'esclaves et de nourrices, *deus ex machina*, langue attique souple. En version : rendre les exclamations, traduire les parties lyriques en prose. En commentaire : les passions (la passion amoureuse), l'ironie tragique, le rôle du chœur, le dénouement.
-- **Paul d'Égine** : l'***Épitome des sept livres d'Oribase*** — manuel de médecine rédigé en grec au VIIe siècle, clair et systématique ; le livre VI, sur les maladies des femmes et l'obstétrique, est particulièrement célèbre. En version : vocabulaire médical composé, termes techniques — chercher au lemme au Bailly. En commentaire : la tradition hippocratique, l'observation clinique, la thérapeutique ; situer le passage dans l'économie de l'ouvrage, consacré aux maladies « de la tête aux pieds ».
+- **Paul d'Égine** a composé au VIIe siècle un ***Épitomé* médical en sept livres** en s'appuyant notamment sur Oribase. Le livre III présente les affections par région du corps, de la tête aux pieds. Le livre VI traite de chirurgie. Pour traduire les termes techniques, en repérer les éléments et chercher le lemme au Bailly. Pour le commentaire, on peut étudier comment la description clinique s'organise. Au livre III, chapitre 17, par exemple, le médecin cherche à reconnaître l'amour à ses manifestations physiques.
 - **Longus** : ***Daphnis et Chloé*** — roman pastoral en quatre livres : deux enfants exposés, élevés par des bergers sur Lesbos, qui découvrent l'amour. En version : attique simple et élégant, dialogues de bergers, descriptions. En commentaire : la nature idéalisée, l'éveil de l'éros comme éducation sentimentale, l'art du récit (péripéties, retardements, reconnaissances), les descriptions de la campagne.
 
 ## Bilan
 
-- **L'épreuve** : un seul texte tiré au sort parmi les six auteurs du 23 juin (Sophocle, Plutarque, Philostrate l'Ancien, Euripide, Paul d'Égine, Longus) ; traduction puis commentaire du même texte, avec reprise de la traduction et entretien ; Grand Bailly autorisé en préparation. Le sujet publié ne donne ni le texte ni les durées : ne rien inventer sur les modalités chiffrées.
-- **Traduction** : lecture à haute voix, analyse grammaticale rigoureuse (formes verbales, cas, voix, « petits mots »), consultation méthodique du Bailly (lemme, acceptions, choix contextuel), traduction par groupes de mots, puis reprise active et justifiée grammaticalement — c'est elle qui fait regagner des points.
-- **Commentaire** : présentation contextualisée, découpage en grands mouvements, problématique, plan annoncé (composé en deux ou trois parties le plus souvent) ; analyse précise du texte et citations courtes en grec ; ni paraphrase ni hors-sujet ; conclusion ; du temps gardé pour l'entretien avec le jury.
-- **Les six auteurs** : tragédie et destin (Sophocle, Euripide), vie comparée et morale (Plutarque), ekphrasis sophistique (Philostrate l'Ancien), médecine hippocratique tardive (Paul d'Égine), roman pastoral (Longus).
+- **L'épreuve** porte sur un billet tiré parmi trois, à traduire et à commenter. Le candidat peut reprendre la traduction avant ou après le commentaire. Le relevé du 23 juin donne les noms des six auteurs sans les extraits. Le rapport 2026 précise les durées de préparation (1 h 30) et de passage (30 min).
+- **Traduction** : lecture à haute voix, analyse grammaticale rigoureuse (formes verbales, cas, voix, « petits mots »), consultation méthodique du Bailly (lemme, acceptions, choix contextuel), traduction par groupes de mots, puis reprise active et justifiée grammaticalement.
+- **Commentaire** : présentation complétée brièvement, problématique, découpage en grands mouvements, plan thématique ou linéaire ; analyse précise du texte et citations courtes en grec ; ni paraphrase ni hors-sujet ; conclusion ; du temps gardé pour l'entretien avec le jury.
+- **Les six auteurs** offrent plusieurs approches du thème « Amour et amitié » dans la tragédie (Sophocle, Euripide), la biographie ou le dialogue (Plutarque), l'ekphrasis (Philostrate l'Ancien), la médecine grecque tardive (Paul d'Égine) et le roman pastoral (Longus).
 
-Méthodes à retenir : lire avant de traduire ; grammaire avant dictionnaire ; lemme avant traduction ; groupes de mots à l'oral ; reprise = correction justifiée ; introduction = contexte + découpage + problématique + plan ; commentaire = analyse précise + citations en grec ; toujours réserver du temps à l'entretien.
+Méthodes à retenir : lire avant de traduire ; grammaire avant dictionnaire ; lemme avant traduction ; groupes de mots à l'oral ; reprise = correction justifiée ; introduction = bref rappel + problématique + découpage + plan ; commentaire = analyse précise + citations en grec ; toujours réserver du temps à l'entretien.

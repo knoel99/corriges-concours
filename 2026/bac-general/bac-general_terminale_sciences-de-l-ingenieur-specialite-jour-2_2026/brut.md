@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2026 dure 3 h 30. Les deux parties sont à traiter sur des copies séparées. La durée indicative est de 2 h 30 pour les sciences de l’ingénieur et de 1 h pour les sciences physiques. Les documents réponses DR1 et DR2 sont à rendre avec la première copie.
@@ -116,15 +118,18 @@ Le couple demandé à chaque moteur est d’environ $0{,}30\,\mathrm{N\,m}$, inf
 
 #### Solution
 
-Les échanges de puissance du DR1 se complètent dans le sens de la chaîne.
+Les échanges de puissance du DR1 se complètent dans le sens de la chaîne. La première liaison est déjà renseignée.
 
-| Liaison | Effort $e$ | Flux $f$ |
-| --- | --- | --- |
-| Alimentation → modulateur (déjà renseignée) | Tension batterie (V) | Courant batterie (A) |
-| Modulateur → moteur | Tension moteur (V) | Courant moteur (A) |
-| Moteur → transmission | Couple moteur (N·m) | Vitesse angulaire moteur (rad·s⁻¹) |
-| Transmission → roue | Couple roue (N·m) | Vitesse angulaire roue (rad·s⁻¹) |
-| Roue → déplacement | Force motrice (N) | Vitesse du robot (m·s⁻¹) |
+```text
+Liaison                    Effort e              Flux f
+Alimentation → modulateur  Tension batterie (V)  Courant batterie (A)
+Modulateur → moteur        Tension moteur (V)    Courant moteur (A)
+Moteur → transmission      Couple moteur (N·m)   Vitesse angulaire moteur
+                                                 (rad·s⁻¹)
+Transmission → roue        Couple roue (N·m)     Vitesse angulaire roue
+                                                 (rad·s⁻¹)
+Roue → déplacement         Force motrice (N)     Vitesse du robot (m·s⁻¹)
+```
 
 ### Q1.8
 
@@ -133,7 +138,7 @@ Les échanges de puissance du DR1 se complètent dans le sens de la chaîne.
 Pour le moteur équivalent, en utilisant les grandeurs moyennes données sur le plat,
 
 $$
-I_{\mathrm{moteur}}=\frac{P_{\mathrm{élec}}}{U_{\mathrm{moteur}}}
+I_{\mathrm{moteur}}=\frac{P_{\text{élec}}}{U_{\mathrm{moteur}}}
 $$
 
 $$
@@ -154,14 +159,15 @@ Le point repéré à 2,664 s sur la courbe donne **un courant simulé d’enviro
 
 L’énergie consommée est l’aire sous la courbe de puissance. Chaque palier contribue par le produit de sa puissance et de sa durée.
 
-| Intervalle (min) | Durée (min) | Puissance (W) |
-| --- | ---: | ---: |
-| 0 à 10 | 10 | 40 |
-| 10 à 25 | 15 | 60 |
-| 25 à 30 | 5 | 120 |
-| 30 à 40 | 10 | 20 |
-| 40 à 50 | 10 | 60 |
-| 50 à 60 | 10 | 40 |
+```text
+Intervalle (min)   Durée (min)   Puissance (W)
+    0 à 10             10             40
+   10 à 25             15             60
+   25 à 30              5            120
+   30 à 40             10             20
+   40 à 50             10             60
+   50 à 60             10             40
+```
 
 $$
 E_{\mathrm{parcours}}=\sum_i P_i\Delta t_i
@@ -450,7 +456,9 @@ La voix reste à 52 dB environ au dernier rang. L’écart avec le bruit est d�
 
 #### Solution
 
-Sur la figure 2, $G$ est le foyer de gauche et $C$ désigne le centre de l’ellipse. Le **périastre** est $J_1$, à gauche, au plus près de $G$. L’**apoastre** est $J_2$, à droite. Le **demi-grand axe** est le segment horizontal de $C$ à $J_2$. Le **demi-petit axe** est le segment vertical de $C$ au sommet inférieur $S'$.
+Sur la figure 2, $G$ est le foyer de gauche et $C$ désigne le centre de l’ellipse. Le **périastre** est $J_1$, à gauche, au plus près de $G$. L’**apoastre** est $J_2$, à droite.
+
+Le **demi-grand axe** est le segment horizontal de $C$ à $J_2$. Le **demi-petit axe** est le segment vertical de $C$ au sommet inférieur $S'$.
 
 ```text
                         S
@@ -470,7 +478,7 @@ Sur la figure 2, $G$ est le foyer de gauche et $C$ désigne le centre de l’ell
 
 **Deuxième loi de Kepler.** Le rayon vecteur joignant Ganymède à la sonde balaie des aires égales pendant des durées égales.
 
-Sur l’ellipse, on marque les positions de la sonde un peu avant et un peu après chacun des passages en $J_1$ et en $J_2$, en choisissant deux intervalles de même durée. On relie les quatre points à $G$ et on hachure les secteurs limités par ces rayons et par les arcs correspondants. **Le secteur près de $J_1$ est plus ouvert et celui près de $J_2$ s’étend plus loin de $G$. Leurs aires sont égales.**
+Sur l’ellipse, on marque les positions de la sonde un peu avant et un peu après chacun des passages en $J_1$ et en $J_2$, en choisissant deux intervalles de même durée. On relie les quatre points à $G$ et on hachure les secteurs limités par ces rayons et par les arcs correspondants. **Le secteur près de $J_1$ est plus ouvert et celui près de $J_2$ s’étend plus loin de $G$. Leurs aires sont égales.** Le schéma complété figure à la fin de la Q3.
 
 ### Q3
 
@@ -479,6 +487,26 @@ Sur l’ellipse, on marque les positions de la sonde un peu avant et un peu apr�
 Près du périastre ou de l’apoastre, sur une courte durée, l’aire balayée est approximativement le demi-produit de la distance à $G$ par la longueur d’arc parcourue. L’aire étant la même pour les deux durées, la sonde parcourt un arc plus long près de $J_1$, où elle est plus proche de $G$. Sa vitesse y est donc plus grande.
 
 On trace **en $J_1$ une flèche verticale vers le bas, plus longue que la flèche verticale vers le haut tracée en $J_2$**. Les deux flèches sont tangentes à l’ellipse et orientées suivant le sens de parcours indiqué.
+
+Sur le schéma complété des Q2 et Q3, les quatre étoiles délimitent les deux arcs parcourus en une même durée. Les secteurs en pointillés ont la même aire.
+
+```text
+                       .-----S-----.
+                 .----'      |      '----.
+             .--'            |            '--.
+          *-'                |                '-.
+        .::\                 |                   '.
+       /::::\                |                    \
+      /::::::\            ...|........-------------*↑ v2
+   J1 o:::::::G··········::::C::::::::::::::::::::::o J2
+      |.:::::/            '''|''''''''-------------*
+      | \:::/                |                    /
+      | '::/                 |                   .'
+      |   *-.                |                .-'
+   v1 ↓      '--.            |            .--'
+                 '----.      |      .----'
+                       '-----S'----'
+```
 
 ### Q4
 

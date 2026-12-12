@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve 2I2D de remplacement dure 3 h 30. Les deux parties sont indépendantes, se traitent sur des copies séparées et utilisent des documents-réponses à rendre avec la copie. La calculatrice autorisée est celle indiquée sur la page de garde.
@@ -114,7 +116,9 @@ $$\boxed{\Delta t = 39\ \mathrm{min}\ 15\ \mathrm{s}}$$
 
 #### Solution
 
-Avec deux trains de capacité $C$, la part $p$ de voyageurs en échange donne $n = 2Cp$ par paire d’arrêts. Cela représente $2 \times 1\,000 \times 0{,}20$, soit 400 voyageurs. Les deux plages de pointe du DT4 cumulent 240 min. Le nombre $N$ de paires de passages s’obtient en rapportant cette durée $T$ à l’intervalle $\Delta t$ de 2 min.
+Avec deux trains de capacité $C$, la part $p$ de voyageurs en échange donne $n = 2Cp$ par paire d’arrêts. Cela représente $2 \times 1\,000 \times 0{,}20$, soit 400 voyageurs.
+
+Les deux plages de pointe du DT4 cumulent 240 min. Le nombre $N$ de paires de passages s’obtient en rapportant cette durée $T$ à l’intervalle $\Delta t$ de 2 min.
 
 $$N = \frac{T}{\Delta t}$$
 
@@ -245,7 +249,7 @@ La ligne en pourcentage du DR1 indique **une réduction de 46,8 %** avec le CEM 
 
 #### Solution
 
-La réduction de 46,8 % porte sur les émissions liées au ciment. Dans le modèle des DT6 et DT7, à dosage identique et à empreinte inchangée pour les autres constituants, la réduction de l’empreinte des constituants du béton vaut $r_{\mathrm{béton}} = 0{,}98\,r$, soit **environ 45,8 %**. **L’exigence d’au moins 40 % est donc satisfaite pour le béton des parois moulées dans ce modèle.**
+La réduction de 46,8 % porte sur les émissions liées au ciment. Dans le modèle des DT6 et DT7, à dosage identique et à empreinte inchangée pour les autres constituants, la réduction de l’empreinte des constituants du béton vaut $r_{\text{béton}} = 0{,}98\,r$, soit **environ 45,8 %**. **L’exigence d’au moins 40 % est donc satisfaite pour le béton des parois moulées dans ce modèle.**
 
 > [!METHODE]
 > Sur une base de 100 unités d’empreinte pour les constituants du béton de référence, 98 concernent le ciment. La baisse s’applique à ces 98 unités. L’hypothèse de formulation comparable borne la conclusion au béton des parois étudiées.
@@ -313,7 +317,7 @@ $\boxed{E_{\mathrm{constant}} \simeq 42{,}46\ \mathrm{kWh}\ \text{par jour}}$
 
 #### Solution
 
-Dans le DR3, on teste d’abord l’ouverture des portes. Les trois autres blocs sont atteints lorsque le premier test donne « Non ». Les niveaux à inscrire sont les suivants.
+Dans le DR3, on teste d’abord l’ouverture des portes. Si le premier test donne « Non », l’horaire détermine lequel des trois autres blocs est exécuté. Les niveaux à inscrire sont les suivants.
 
 | Branche « Oui » du DR3 | Éclairages latéraux | Éclairages centraux | Seuils de porte |
 | --- | ---: | ---: | ---: |
@@ -469,7 +473,7 @@ $\boxed{E_{\mathrm{pointe}} = 48\ \mathrm{kWh}\ \text{par escalier et par jour}}
 ### Q4.6
 
 > [!INDICATION]
-> Compare les deux énergies sur leurs plages cumulées. Pense au rôle que peuvent jouer une détection des voyageurs et une variation de vitesse hors pointe.
+> Compare les deux énergies sur leurs plages cumulées. Quel bloc du DR5 permet d’agir sur la vitesse des marches quand l’escalier est vide ?
 
 #### Solution
 
@@ -573,10 +577,10 @@ $$t = \frac{104}{5\,500}\ \mathrm{s}$$
 
 #### Solution
 
-**Le réseau propriétaire satisfait les deux critères dans le modèle du DTS2.** Les 16,1 km se situent dans sa plage de portée typique annoncée de 15 à 20 km et les 18,9 ms calculées sont inférieures à 20 ms. Les autres technologies proposées ont une portée annoncée d’au plus 10 km.
+**Seul le réseau propriétaire peut satisfaire les deux critères d’après le DTS2.** Les 16,1 km se situent dans sa plage de portée typique annoncée de 15 à 20 km et les 18,9 ms calculées sont inférieures à 20 ms. Il faut vérifier que la portée effective atteint au moins 16,1 km, car 15 km ne suffiraient pas. Les autres technologies proposées ont une portée annoncée d’au plus 10 km.
 
 > [!METHODE]
-> Le calcul de la question A.5 mesure le temps d’émission au débit nominal. À titre d’estimation, la propagation radio sur 16,1 km à environ 300 000 km/s ajouterait 0,054 ms. La somme théorique reste inférieure à 20 ms. Le DT2 indique des portées typiques et des débits théoriques.
+> Le calcul de la question A.5 mesure le temps d’émission au débit nominal. À titre d’estimation, la propagation radio sur 16,1 km à environ 300 000 km/s ajouterait 0,054 ms. La somme théorique reste inférieure à 20 ms. Le DTS2 indique des portées typiques et des débits théoriques.
 
 ## Partie B — Comment communiquer au sein du réseau informatique ?
 
@@ -609,7 +613,7 @@ La caméra 1 a l’adresse `10.10.20.129/25`. Son masque est donc **`255.255.255
 ### QB.3
 
 > [!INDICATION]
-> Compare les adresses obtenues après application des masques. Dans ce cas, le même préfixe fixe la taille de chacun des blocs.
+> Compare les adresses obtenues après application des masques. La longueur du préfixe détermine la taille de chaque bloc.
 
 #### Solution
 
@@ -668,11 +672,13 @@ L’élément image est déjà récupéré par le script du DRS3. Il suffit d’
 
 Le nombre de passagers est entier. L’orange comprend donc les valeurs de 50 à 100 incluses et le rouge commence à 101. La fonction utilise `imageElement`, déjà défini dans le DRS3.
 
+À la ligne 30 du DRS3, `else if ((` ouvre deux parenthèses. On inscrit `50)` dans la case qui suit `>=` pour fermer la première comparaison.
+
 ```javascript
 function changerCouleurVoiture(nombreDePersonnes) {
     if (nombreDePersonnes < 50) {
         imageElement.src = "voiture1.jpg";
-    } else if (nombreDePersonnes >= 50 && nombreDePersonnes < 101) {
+    } else if ((nombreDePersonnes >= 50) && nombreDePersonnes < 101) {
         imageElement.src = "voiture2.jpg";
     } else if (nombreDePersonnes >= 101) {
         imageElement.src = "voiture3.jpg";

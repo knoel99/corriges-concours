@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2026 dure **3 h 30**, sans calculatrice. Les **37 questions** se répartissent en trois exercices indépendants, tous obligatoires. Le premier porte sur l’adressage IPv4, le routage et la programmation objet. Le deuxième étudie la représentation et le mélange d’une grille de taquin. Le troisième associe requêtes SQL et parcours de graphe dans une application de covoiturage.
@@ -304,7 +306,7 @@ Le résultat est **3**, pour les passagers 4, 15 et 38.
 
 #### Solution
 
-Le champ `arrivee` donne la destination. La date est celle du départ, stockée dans `heure`.
+Le champ `arrivee` donne la destination. Comme `heure` indique seulement la date et l’heure de départ, on suppose que chaque trajet se termine le jour de son départ.
 
 ```sql
 SELECT *
@@ -340,7 +342,7 @@ WHERE id_trajet = 1294;
 
 #### Solution
 
-**L’inscription du passager 18 référence encore le trajet 1296.** La valeur 1296 de `inscription.trajet` est une clé étrangère vers `trajet.id_trajet`. Supprimer la ligne du trajet ferait disparaître la ligne référencée par cette inscription. Le gestionnaire refuse donc la suppression pour préserver l’intégrité référentielle.
+**L’inscription du passager 18 référence encore le trajet 1296.** La colonne `inscription.trajet` est une clé étrangère vers `trajet.id_trajet`. Supprimer la ligne du trajet ferait disparaître la ligne référencée par cette inscription. Le gestionnaire refuse donc la suppression pour préserver l’intégrité référentielle.
 
 ### Q8
 

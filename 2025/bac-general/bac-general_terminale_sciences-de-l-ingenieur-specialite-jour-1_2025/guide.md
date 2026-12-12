@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2025 dure 3 h 30. Les deux parties sont à traiter sur des copies séparées. La calculatrice en mode examen ou sans mémoire est autorisée.
@@ -41,7 +43,7 @@ $$
 On obtient **96,2 W·h**, soit environ 96 W·h.
 
 > [!METHODE]
-> Pour une batterie modélisée à tension constante, $P=UI$ et la capacité est le produit du courant par le temps. En multipliant les ampères-heures par les volts, on retrouve les wattheures.
+> Pour une batterie modélisée à tension constante, $P=UI$ et la capacité est le produit de l’intensité moyenne de décharge par la durée d’une décharge complète. En multipliant les ampères-heures par les volts, on retrouve les wattheures.
 
 ### Q1.2
 
@@ -175,7 +177,9 @@ $$
 P e_x\vec y-P e_y\vec x=\vec 0
 $$
 
-Les composantes selon $\vec y$ et $\vec x$ s’annulent, avec $P>0$. On en déduit $e_x=0$ et $e_y=0$. **Pour l’équilibre dans la position verticale, $G$ et $C$ doivent être sur la même verticale et les deux forces doivent se compenser.** Pour que cet équilibre soit stable en tangage et en roulis, $G$ doit se trouver sous $C$, avec $e_z>0$. Une petite inclinaison crée alors un couple de rappel.
+Les composantes selon $\vec y$ et $\vec x$ s’annulent, avec $P>0$. On en déduit $e_x=0$ et $e_y=0$.
+
+**Pour l’équilibre dans la position verticale, $G$ et $C$ doivent être sur la même verticale et les deux forces doivent se compenser.** Pour que cet équilibre soit stable en tangage et en roulis, $G$ doit se trouver sous $C$, avec $e_z>0$. Une petite inclinaison crée alors un couple de rappel.
 
 > [!METHODE]
 > Deux forces de même norme et de sens opposés peuvent faire tourner un solide si leurs droites d’action sont distinctes. L’équation des moments vérifie leur alignement. L’ordre des deux points sur la verticale détermine l’effet d’une petite perturbation.
@@ -276,7 +280,7 @@ On obtient 49 766 400 bits, **environ 50 millions de bits**.
 
 #### Solution
 
-Le codage répartit les 24 bits du pixel entre les trois composantes rouge, verte et bleue. Chaque composante a donc **8 bits**. Un mot de 8 bits possède $2^8$ configurations, soit **256 niveaux d’intensité par couleur**, de 0 à 255.
+Le codage RVB usuel répartit les 24 bits du pixel à parts égales entre les trois composantes rouge, verte et bleue. Chaque composante a donc **8 bits**. Un mot de 8 bits possède $2^8$ configurations, soit **256 niveaux d’intensité par couleur**, de 0 à 255.
 
 > [!METHODE]
 > Avec deux bits, on peut écrire 00, 01, 10 ou 11. Chaque bit supplémentaire double le nombre de configurations. Le même raisonnement s’applique à chaque composante du codage RVB.
@@ -328,7 +332,7 @@ $$
 ### Q1.16
 
 > [!INDICATION]
-> Calculer d’abord l’espace libre. En lisant les unités de débit, déterminer quel code de mode doit sélectionner la première branche et quelle opération renvoie des minutes.
+> Calculer d’abord l’espace libre. Comparer les tailles des vidéos de 30 minutes pour associer chaque débit à un mode, puis lire le code de ce mode sur la figure 12. Utiliser les unités pour choisir l’opération qui donne une durée en minutes.
 
 #### Solution
 
@@ -471,7 +475,9 @@ L’écart représente moins d’une incertitude-type. **Le diamètre mesuré du
 
 #### Solution
 
-Le point $P$ est sur un **cercle de centre $E$ et de rayon $r$**. Pour le sens de parcours choisi ci-dessous, $\vec u_t$ est tangent au cercle en $P$ et dirigé vers le haut. La flèche horizontale issue de $P$ représente $\vec u_n$, dirigé vers $E$.
+Le point $P$ est sur un **cercle de centre $E$ et de rayon $r$**.
+
+Pour le sens de parcours choisi ci-dessous, $\vec u_t$ est tangent au cercle en $P$ et dirigé vers le haut. La flèche horizontale issue de $P$ représente $\vec u_n$, dirigé vers $E$.
 
 ```text
                          ↑ u_t
@@ -651,7 +657,7 @@ Dans la relation de Q4, $r^3$ est proportionnel à $T^2$ avec un coefficient pos
 > Évaluer la diminution totale de la période entre 2023 et l’impact prévu. Exprimer cette différence et la diminution annuelle avec la même unité de période.
 
 > [!INDICATION]
-> Interpréter le taux donné comme la pente d’une évolution linéaire de la période au cours des années écoulées.
+> Exprimer la période comme une fonction affine du temps écoulé depuis 2023. S’aider du sens de variation de la période pour choisir le signe de la pente.
 
 #### Solution
 

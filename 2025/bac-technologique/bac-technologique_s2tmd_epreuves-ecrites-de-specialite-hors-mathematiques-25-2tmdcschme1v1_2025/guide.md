@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de culture et sciences chorégraphiques du 17 juin 2025 dure quatre heures, sans document ni calculatrice. Elle se compose d’une analyse d’extrait vidéo sur 10 points et d’une partie d’histoire de l’art chorégraphique sur 10 points. Deux heures sont indiquées pour chaque partie. Le candidat traite **un seul** des deux sujets d’histoire.
@@ -15,7 +17,7 @@ L’épreuve de culture et sciences chorégraphiques du 17 juin 2025 dure quatre
 
 ## Première partie — Analyse chorégraphique (sur 10 points)
 
-Les indices doivent être situés dans l’extrait. Une réponse peut partir d’un événement identifiable, lui donner un nom précis, puis expliquer ce qu’il produit pour le spectateur. Les exemples au conditionnel ci-dessous montrent comment relier ces trois opérations.
+Les indices doivent être situés dans l’extrait. Une réponse peut partir d’un événement identifiable, lui donner un nom précis, puis expliquer ce qu’il produit pour le spectateur. L’extrait vidéo manque au dossier. Les exemples qui suivent illustrent ces trois opérations à partir de situations hypothétiques.
 
 ### Q1
 
@@ -239,9 +241,9 @@ Pour traiter un autre sujet sur le passage d’une pratique à la scène, partez
 
 #### Solution
 
-Le sous-titre inscrit le ballet dans les *Tableaux de la Russie païenne*. La première partie, *L’Adoration de la terre*, organise des jeux et des rites printaniers où la communauté occupe le premier plan. Dans la seconde, *Le Sacrifice*, le groupe désigne une jeune femme. La *Danse sacrale* de l’Élue mène à sa mort. Les formations en groupes, files ou cercles dessinent une organisation collective dont la figure isolée de l’Élue devient la plus exposée. Les décors et les costumes de Roerich participent à la construction de cet univers rituel.
+Le sous-titre inscrit le ballet dans les *Tableaux de la Russie païenne*. La première partie, *L’Adoration de la terre*, organise des jeux et des rites printaniers où la communauté occupe le premier plan. Dans la seconde, *Le Sacrifice*, le sort désigne l’Élue au cours des rondes des adolescentes. Ses compagnes dansent autour d’elle tandis qu’elle reste immobile. La *Danse sacrale* de l’Élue mène à sa mort. Les formations en groupes, files ou cercles dessinent une organisation collective dont la figure isolée de l’Élue devient la plus exposée. Les décors et les costumes de Roerich participent à la construction de cet univers rituel.
 
-Le basson dans l’aigu donne à l’introduction une couleur singulière. Dans les *Augures printaniers*, les accords répétés aux cordes s’entendent avec des accents irrégulièrement répartis. Le retour de l’accord permet de percevoir l’écart de placement des accents. Dans la *Danse sacrale*, les changements de mesure et les attaques orchestrales entretiennent la tension. Le mot **métrique** désigne ici l’organisation de la musique en mesures et l’agencement de leurs temps.
+Le basson dans l’aigu donne à l’introduction une couleur singulière. Au début des *Augures printaniers*, les cordes répètent un même accord dissonant en croches régulières. Les cors renforcent certaines attaques à intervalles irréguliers. La régularité des croches fait ressortir les déplacements d’accents. Dans la *Danse sacrale*, les changements de mesure et les attaques orchestrales entretiennent la tension. Le mot **métrique** désigne ici l’organisation de la musique en mesures et l’agencement de leurs temps.
 
 La danse de Nijinski prend appui sur des genoux fléchis et tourne souvent les pieds vers l’intérieur. Frappes au sol, sauts accentués et inclinaisons font sentir le poids et la résistance du corps. La disposition des groupes et l’exécution collective des gestes donnent une force visuelle à la scansion. Le résultat est un ballet dans lequel la communauté et le corps voué au sacrifice sont perceptibles par l’organisation du plateau autant que par le récit.
 

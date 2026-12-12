@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve d’économie et gestion hôtelière du 16 juin 2026 dure quatre heures et a un coefficient de 16. L’étude de cas porte sur Le Swing, un restaurant installé dans le complexe du Golf du Lac, près de Troyes. Les trois dossiers indépendants examinent la performance après le réaménagement de la salle, le projet de simulateur de golf et le climat social. Les annexes A et B sont à rendre avec la copie.
@@ -65,9 +67,9 @@ Le CA du bar gagne 1 821 €, de 26 343 € à 28 164 €. Il progresse moins vi
 |---|---:|---:|---:|---:|---:|
 | Chiffre d’affaires HT | 646 935 € | 100 % | 804 673 € | 100 % | — |
 | Coût des matières consommées | 188 277 € | 29 % | **241 402 €** | **30 %** | 26 à 35 % |
-| Marge brute | 458 658 € | — | **563 271 €** | **70 %** | — |
+| Marge brute | 458 658 € | — | **563 271 €** | — | — |
 | Charges de personnel | 248 795 € | 38 % | **321 869 €** | **40 %** | 30 à 35 % |
-| Marge sur coût principal | 209 863 € | — | **241 402 €** | **30 %** | — |
+| Marge sur coût principal | 209 863 € | — | **241 402 €** | — | — |
 | Frais généraux | 80 690 € | 12 % | **88 514 €** | **11 %** | 10 à 15 % |
 | Résultat brut d’exploitation | 129 173 € | 20 % | **152 888 €** | **19 %** | — |
 
@@ -217,4 +219,4 @@ Les témoignages font état de fatigue, d’heures supplémentaires fréquentes,
 
 ## Bilan
 
-L’activité groupes explique l’essentiel de la croissance des ventes. Le poids du personnel freine la progression de la profitabilité d’exploitation. Le simulateur dégage un bénéfice dans le scénario prévu, avec un besoin de vente quotidien d’environ 1 h 52. La préparation des effectifs et des plannings doit accompagner son lancement pour absorber le surcroît d’activité.
+L’activité groupes explique l’essentiel de la croissance des ventes. Le poids accru des matières et du personnel fait reculer la part du RBE dans le chiffre d’affaires d’environ 20 % à 19 %. Le simulateur dégage un bénéfice dans le scénario prévu, avec un besoin de vente quotidien d’environ 1 h 52. La préparation des effectifs et des plannings doit accompagner son lancement pour absorber le surcroît d’activité.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 16 juin 2026 dure quatre heures. La calculatrice est autorisée dans les conditions de l’énoncé. Les quatre exercices sont obligatoires.
@@ -91,13 +93,13 @@ $$E(X)=0\times0{,}19+70\times0{,}06+100\times0{,}51+170\times0{,}24$$
 
 $$\boxed{E(X)=96}$$
 
-Le moment d’ordre deux est donné par
+L’espérance du carré de $X$ vaut
 
 $$E(X^2)=0^2\times0{,}19+70^2\times0{,}06+100^2\times0{,}51+170^2\times0{,}24$$
 
 $$E(X^2)=12\,330$$
 
-On utilise $V(X)=E(X^2)-E(X)^2$.
+En développant le carré dans $V(X)=E((X-E(X))^2)$ et en appliquant la linéarité de l’espérance, on obtient $V(X)=E(X^2)-E(X)^2$.
 
 $$V(X)=12\,330-96^2$$
 
@@ -379,7 +381,13 @@ $$\boxed{f'(0)=4}$$
 
 #### Solution
 
-Au voisinage de l’abscisse 1, la courbe est concave. Les pentes des tangentes diminuent quand on se déplace vers la droite dans ce voisinage. La lecture graphique donne donc **une dérivée seconde négative en 1**.
+Au voisinage de l’abscisse 1, la courbe est concave. Les pentes des tangentes diminuent quand on se déplace vers la droite dans ce voisinage. On en déduit $f''(1)\le 0$.
+
+Pour vérifier que l’inégalité est stricte, on peut dériver l’expression de $f'$ obtenue en Q3.a avec la valeur de $b$ trouvée en Q3.b.
+
+$$f''(x)=\frac{4(2\ln(x+1)-3)}{(x+1)^3}$$
+
+Ainsi $f''(1)=\ln 2-\frac32$. Comme $\ln 2<1$, on a bien
 
 $$\boxed{f''(1)<0}$$
 
@@ -425,10 +433,13 @@ Pour $x>-1$, l’inéquation $1-\ln(x+1)>0$ équivaut à $\ln(x+1)<1$. Par stric
 
 Le signe de $f'$ est celui de $1-\ln(x+1)$ puisque le facteur $\frac{4}{(x+1)^2}$ est strictement positif. La dérivée est strictement positive avant $e-1$, nulle en $e-1$ et strictement négative après. Avec la limite admise en $-1$ et celle de Q1, on obtient le tableau suivant.
 
-| $x$ | $-1$ | | $e-1$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
-| Variations de $f$ | $-\infty$ | ↗ | $1+\dfrac{4}{e}$ | ↘ | $1$ |
+$$
+\begin{array}{c|ccccc}
+x & -1 & & e-1 & & +\infty \\ \hline
+f'(x) & & + & 0 & - & \\ \hline
+f(x) & -\infty & \nearrow & 1+\dfrac{4}{e} & \searrow & 1
+\end{array}
+$$
 
 **Le maximum est atteint en $e-1$.** Comme $\ln e=1$, sa valeur exacte est
 

@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord jour 1, jour 1 2025 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord 2025, jour 1 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -268,11 +270,11 @@ $$\boxed{\lim_{n\to+\infty}u_n=1}$$
 
 #### Solution
 
-Après $n$ tours de boucle, la variable « u » contient $u_n$. La convergence de la suite vers 1 assure l'arrêt pour une tolérance $p>0$.
+En arithmétique exacte, après $n$ tours de boucle, la variable « u » contient $u_n$. La convergence de la suite vers 1 assure l'arrêt pour une tolérance $p>0$.
 
 **La fonction renvoie le plus petit rang $n$ tel que $u_n-1\le p$, puis le terme $u_n$ correspondant.**
 
-En arithmétique exacte, pour $p\le 0$, la boucle se poursuit indéfiniment, car $a_n>1$ et $u_n-1=1/(a_n-1)$ à tout rang.
+Pour $p\le 0$, la boucle se poursuit indéfiniment, car $a_n>1$ et $u_n-1=1/(a_n-1)$ à tout rang.
 
 ### Q4b
 

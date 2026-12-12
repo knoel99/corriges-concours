@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Le document de la session 2026 recense 54 entrées pour 48 auteurs, du XVe au XXe siècle. Il réunit poésie, théâtre, éloquence, récits, lettres et écritures de soi. Les deux pages donnent les auteurs et les œuvres. Les extraits, les éditions, les bornes et la durée de l’épreuve restent indéterminés à partir de cette liste.
+Le document de la session 2026 recense 54 entrées pour 48 auteurs, du XVe au XXe siècle. Il réunit poésie, théâtre, éloquence, récits, lettres et écritures de soi. Les deux pages donnent les auteurs et les œuvres. La liste ne précise ni les éditions ni les bornes des extraits. Selon le rapport du jury de 2026, le candidat choisit l’un des deux textes de genres différents proposés au tirage, l’un antérieur à 1800, l’autre postérieur. Après 1 h 30 de préparation, il dispose de 20 minutes pour l’explication, suivies de 10 minutes d’entretien.
 
 Les repères éditoriaux Q1 à Q54 suivent l’ordre de la liste, y compris les six titres imprimés en retrait. Chaque entrée propose un passage d’entraînement repérable dans l’œuvre, une question de lecture et une explication rédigée. Les passages relèvent du choix du corrigé.
 
@@ -18,7 +20,7 @@ Guillaume Apollinaire, *Alcools*
 
 *Entraînement — « Le Pont Mirabeau ».* Comment la reprise des mêmes vers fait-elle entendre la perte de l’amour ?
 
-L’ouverture juxtapose le cours de la Seine et le souvenir des amours. Dans la deuxième strophe, les mains jointes et les visages face à face composent un tableau immobile. La métaphore du pont formé par les bras fait pourtant passer une onde jusque dans leurs regards. Le paysage parisien donne ainsi une forme au désir de demeurer ensemble et à ce qui le fragilise.
+L’ouverture juxtapose le cours de la Seine et le souvenir des amours. Dans la deuxième strophe, les mains jointes et les visages face à face composent un tableau immobile. Sous le pont formé par les bras passe pourtant « Des éternels regards l’onde si lasse ». L’inversion retarde l’apparition du sujet, l’onde, et fait des regards eux-mêmes une eau qui s’écoule. Le paysage parisien donne ainsi une forme au désir de demeurer ensemble et à ce qui le fragilise.
 
 Dans la seconde moitié du poème, le cours de l’eau devient explicitement celui de l’amour et des jours. La dernière strophe reprend le premier vers après avoir dit que le passé et les amours échappent au retour. Le refrain confronte, à chacune de ses reprises, les jours qui passent et le sujet qui demeure. **La forme revient à son point de départ et fait entendre la permanence de la voix au milieu de la perte.**
 
@@ -42,7 +44,7 @@ Beaumarchais, *Le Mariage de Figaro*
 
 *Entraînement — le monologue de Figaro à l’acte V, scène 3, de l’adresse au comte au récit de ses métiers.* Comment une colère de valet se transforme-t-elle en critique du privilège ?
 
-Figaro s’adresse au comte absent comme à un adversaire présent. Les interrogations et l’inventaire des avantages dont jouit le grand se terminent sur le seul événement auquel se réduit son mérite, sa naissance. Puis l’orateur quitte le portrait du maître pour raconter sa propre carrière. La succession des métiers et des obstacles donne corps au grief initial. La liberté d’imprimer dont Figaro dit avoir joui est aussitôt réduite par l’énumération des sujets interdits. La contradiction donne un objet précis à sa critique du pouvoir.
+Figaro s’adresse au comte absent comme à un adversaire présent. Après l’inventaire des avantages dont jouit le grand, Figaro demande ce que le comte a fait pour les mériter. La réponse réduit son mérite à sa naissance. Puis l’orateur quitte le portrait du maître pour raconter sa propre carrière. La succession des métiers et des obstacles donne corps au grief initial. On promet à Figaro la liberté d’imprimer. La longue série des interdictions introduites par « ni » précède la formule « je puis tout imprimer librement » et vide le mot « tout » de son sens. La contradiction donne un objet précis à sa critique du pouvoir.
 
 Le rapprochement des deux parcours donne sa force politique à la scène. L’un hérite de sa position, l’autre déploie des ressources dont la société entrave l’usage. **L’inégalité se lit jusque sur le plateau. Le valet que l’ordre social place au-dessous du maître soutient seul une scène par la force de sa parole.**
 
@@ -54,7 +56,7 @@ Simone de Beauvoir, *Mémoires d’une jeune fille rangée*
 
 *Entraînement — l’ouverture du récit publié en 1958.* Comment l’autobiographe accède-t-elle à un commencement dont elle a si peu de souvenirs directs ?
 
-La première phrase assigne à la naissance une date, une heure et un lieu, une chambre donnant sur le boulevard Raspail. Ces précisions donnent au récit un cadre que viennent peupler les photographies familiales. Le regard de l’adulte parcourt les costumes et les visages avant de se désigner elle-même en bébé sur l’image. Le pronom « moi » qui désigne le bébé fait passer de la description de l’image à la reconnaissance de soi.
+La première phrase assigne à la naissance une date, une heure et un lieu, une chambre donnant sur le boulevard Raspail. Ces précisions donnent au récit un cadre que viennent peupler les photographies familiales. L’autobiographe parcourt du regard les costumes et les visages avant de se reconnaître dans le bébé de la photographie. Le pronom « moi » qui désigne le bébé fait passer de la description de l’image à la reconnaissance de soi.
 
 Aux images que la famille a conservées succèdent des impressions de couleur et de chaleur. Leur imprécision contraste avec la netteté des renseignements initiaux et fait sentir la différence entre une trace familiale et une sensation remémorée. **L’incipit construit le sujet autobiographique en faisant entendre ensemble les données d’une histoire familiale et la mémoire discontinue d’une personne.**
 
@@ -66,7 +68,7 @@ Samuel Beckett, *Oh les beaux jours*
 
 *Entraînement — le début de l’acte II.* Quel pouvoir reste-t-il à la parole quand le corps est immobilisé ?
 
-Dès l’ouverture, la didascalie rend visible une aggravation. Winnie, prise jusqu’à la taille à l’acte I, est à présent enfouie jusqu’au cou. L’activité scénique se reporte sur les yeux, la voix et les silences. La sonnerie qui règle le réveil oppose sa ponctualité aux efforts de Winnie pour donner une continuité à sa journée.
+Dès l’ouverture, la didascalie rend visible une aggravation. Winnie, enterrée jusqu’au-dessus de la taille à l’acte I, est à présent enfouie jusqu’au cou. L’activité scénique se reporte sur les yeux, la voix et les silences. La sonnerie du réveil retentit de nouveau dès que Winnie referme les yeux. Chaque fois qu’elle les ouvre, la sonnerie cesse. Ce rythme imposé contrarie ses efforts pour donner une continuité à sa journée.
 
 Les appels à Willie maintiennent une place pour l’interlocuteur, même lorsque la réponse se fait attendre. Pauses, reprises et adresses font alors de la recherche du contact une action que le public peut entendre. **La parole organise la survie quotidienne de Winnie. La raréfaction des gestes et des réponses rend sensible le coût de cet effort.**
 
@@ -78,7 +80,7 @@ Bossuet, *Oraisons funèbres*
 
 *Entraînement — l’annonce de la mort dans l’oraison pour Henriette d’Angleterre, prononcée en 1670.* Comment le récit d’un deuil de cour acquiert-il la force d’une méditation commune ?
 
-L’annonce fait entendre deux fois le titre de Madame. Dans « Madame se meurt, Madame est morte », la répétition du sujet rapproche les deux énoncés et le changement de verbe précipite l’événement. Le peu de temps nécessaire à leur prononciation reproduit pour l’auditoire la rapidité de la mort. Le titre conservé d’un énoncé à l’autre rappelle la dignité de la princesse dans le moment où le pouvoir associé à son rang devient sans effet.
+L’annonce fait entendre deux fois le titre de Madame. Dans « Madame se meurt, Madame est morte », la répétition du sujet rapproche les deux énoncés. Du présent de « se meurt » à la forme accomplie « est morte », l’agonie et son terme se succèdent sans transition. Le peu de temps nécessaire à leur prononciation reproduit pour l’auditoire la rapidité de la mort. Le titre conservé d’un énoncé à l’autre rappelle la dignité de la princesse dans le moment où le pouvoir associé à son rang devient sans effet.
 
 Le récit invite ensuite à mesurer cette mort singulière à la condition de chacun. L’émotion partagée donne prise à l’enseignement chrétien sur la fragilité des grandeurs terrestres. **La soudaineté est à la fois l’objet du récit et l’effet de la cadence. Elle conduit l’auditoire du souvenir d’Henriette à la pensée de sa propre mortalité.**
 
@@ -92,7 +94,7 @@ Aimé Césaire, *Cahiers d’un retour au pays natal*
 
 La formule qui ramène le petit matin ouvre des séries de visions de la ville et du pays martiniquais. L’heure pourrait annoncer un commencement. Les accumulations, les atteintes faites aux corps et la misère donnent au contraire à cette aube une durée stagnante. Le rythme oblige à regarder encore ce que chaque reprise ajoute au tableau.
 
-Cette insistance engage la place de celui qui revient. Sa voix décrit un monde dont elle éprouve en même temps la violence. Le passage du détail sensible au jugement porté sur la ville fait entendre les effets de l’histoire coloniale dans un espace quotidien. **L’anaphore organise une confrontation prolongée avec le pays natal et donne une forme collective à l’expérience du retour.**
+Cette insistance engage la place de celui qui revient. Sa voix décrit un monde dont elle éprouve en même temps la violence. La foule est à la fois « bavarde et muette ». Le paradoxe distingue le bruit des voix du cri de faim et de révolte que la foule ne parvient pas à faire entendre. L’inertie de la ville prend ainsi un sens politique dans la Martinique coloniale. **L’anaphore organise une confrontation prolongée avec le pays natal et donne une forme collective à l’expérience du retour.**
 
 ### Q8
 
@@ -114,9 +116,9 @@ Pierre Choderlos de Laclos, *Les Liaisons dangereuses*
 
 *Entraînement — la lettre 81, de Merteuil à Valmont.* Comment Merteuil transforme-t-elle le récit de sa formation en prise de pouvoir sur le destinataire ?
 
-La marquise part de la position réservée à une jeune femme, tenue au silence et exposée au regard des autres. Son récit met ensuite en série des exercices d’observation et de maîtrise de ses expressions. Elle apprend à dissocier l’émotion éprouvée des signes qu’elle laisse paraître. Les verbes d’apprentissage donnent à cette maîtrise une histoire et un coût.
+Avant de raconter sa jeunesse, Merteuil demande à Valmont quand il l’a vue manquer à ses principes. La question le défie de trouver un contre-exemple. Elle affirme alors qu’elle est son propre ouvrage. Le récit de sa formation vient à l’appui de cette affirmation. Vouée au silence, la jeune fille en profite pour écouter ce qu’on lui cache. Elle apprend à dissocier l’émotion éprouvée des signes qu’elle laisse paraître. Les verbes d’apprentissage donnent à cette maîtrise une histoire et un coût.
 
-L’assurance de la première personne culmine lorsqu’elle affirme qu’elle est son propre ouvrage. La lettre est elle-même l’un de ses actes stratégiques. À Valmont, qu’elle traite en interlocuteur capable de comprendre, elle impose le récit de son indépendance. **Le lecteur assiste à la fois à l’apprentissage de la dissimulation et à la maîtrise de ce qu’une lettre choisit de dévoiler.**
+La lettre est elle-même l’un de ses actes stratégiques. À Valmont, qui l’a mise en garde contre Prévan, elle oppose le récit de son indépendance. **Le lecteur assiste à la fois à l’apprentissage de la dissimulation et à la maîtrise de ce qu’une lettre choisit de dévoiler.**
 
 ### Q10
 
@@ -140,7 +142,7 @@ Pierre Corneille, *Le Cid*
 
 Après l’affront subi par son père, Rodrigue envisage les suites de la vengeance. Sauver son honneur exige de s’en prendre au père de Chimène. Renoncer au combat lui ferait perdre l’estime au nom de laquelle il pourrait se dire digne d’elle. Les symétries du raisonnement distribuent les pertes possibles entre l’amour et le devoir filial. Les variations des finales de strophe font entendre le déplacement de sa pensée.
 
-Dans les dernières stances, le personnage rapporte son choix au nom et à la mémoire de son père. L’accélération de la décision transforme l’espace de délibération en préparation de l’action. **La résolution arrête une conduite. L’enchaînement des stances a rendu perceptible ce que cette conduite coûtera.**
+Dans l’avant-dernière stance, Rodrigue imagine le blâme que l’Espagne attacherait à sa propre mémoire s’il mourait sans avoir défendu l’honneur familial. À l’avant-dernier vers des quatrième et cinquième stances, Rodrigue interpelle successivement son âme puis son bras. Le devoir envers son père l’emporte. L’accélération de la décision transforme l’espace de délibération en préparation de l’action. **La résolution arrête une conduite. L’enchaînement des stances a rendu perceptible ce que cette conduite coûtera.**
 
 ### Q12
 
@@ -150,7 +152,7 @@ Pierre Corneille, *Cinna*
 
 *Entraînement — le pardon d’Auguste au dénouement, acte V, scène 3.* Comment la clémence prend-elle la valeur d’un acte souverain ?
 
-Auguste vient d’apprendre l’étendue de la conjuration. Le châtiment attendu donne d’abord aux répliques des conjurés l’allure de défis. Quand l’empereur revendique la victoire sur lui-même, la grandeur change de mesure. Le premier effet de la décision est d’interrompre le jeu des défis dans lequel chacun parlait en prévision du châtiment.
+Auguste accueille Maxime comme son seul ami fidèle. Maxime lui révèle qu’il a dénoncé le complot par jalousie et demande à mourir. À cet aveu, l’empereur répond en prenant le ciel à témoin. Dans le vers « Je suis maître de moi comme de l’univers », la comparaison fait de la maîtrise de sa colère une victoire à la mesure de son empire.
 
 L’offre d’amitié à Cinna donne publiquement une autre issue à l’affrontement. Les réactions des conjurés, dont le ralliement d’Émilie, donnent au geste sa portée politique. **Auguste exerce son autorité en renonçant à la représaille. Le dénouement représente l’obéissance nouvelle que la clémence lui permet d’obtenir.**
 
@@ -164,7 +166,7 @@ Agrippa d’Aubigné, *Les Tragiques*
 
 La France maternelle nourrit deux enfants. Le lait, qui devrait assurer leur subsistance commune, devient l’enjeu de la rivalité. L’appropriation violente par l’un, puis la riposte de l’autre, changent les bras protecteurs en lieu de combat. À travers les parties du corps et les verbes de coups, le récit rend matériel le dommage fait à l’unité du pays.
 
-L’allusion à Ésaü et Jacob distribue les rôles selon le point de vue protestant du poète. L’image accuse un agresseur tout en montrant que la mère reçoit les coups du combat commun. **Le tableau expose une guerre intestine par la blessure de la mère. La référence biblique donne à la répartition des torts sa force polémique.**
+Ésaü, le frère le plus fort, figure le parti catholique. Le poète protestant qualifie de « juste » la colère de Jacob, qui représente les réformés. La mère, elle, s’adresse aux deux frères au pluriel et leur reproche d’avoir ensanglanté le sein qui les nourrissait. **Le tableau expose une guerre intestine par la blessure de la mère. La référence biblique donne à la répartition des torts sa force polémique.**
 
 ### Q14
 
@@ -186,7 +188,7 @@ Claire de Duras, *Ourika*
 
 *Entraînement — la conversation surprise chez Mme de B.* Comment une scène entendue à la dérobée transforme-t-elle la connaissance que la narratrice a d’elle-même ?
 
-Ourika a reçu dans la maison de Mme de B. l’éducation d’une jeune fille de la haute société. La conversation qu’elle surprend envisage son avenir, notamment son mariage, selon les préjugés raciaux du milieu dans lequel elle a grandi. L’accès involontaire à cette parole révèle l’écart entre la familiarité du présent et la place que cette société lui réserve.
+Ourika a reçu dans la maison de Mme de B. l’éducation d’une jeune fille de la haute société. La visiteuse de Mme de B. croit les deux femmes seules. Or le paravent qui cache Ourika lui permet de les entendre parler d’elle à la troisième personne. La conversation envisage son avenir, notamment son mariage, selon les préjugés raciaux du milieu dans lequel elle a grandi. L’accès involontaire à cette parole révèle l’écart entre la familiarité du présent et la place que cette société lui réserve.
 
 Dans le récit rétrospectif confié au médecin, Ourika restitue la découverte depuis le point de vue de celle qui en a subi les effets. Le changement tient aux conséquences qu’elle tire aussitôt du dialogue surpris. Elle relit l’attachement qu’on lui témoigne et découvre qu’il peut coexister avec la fermeture de son avenir social. **L’exclusion devient intelligible par la scène d’écoute. On en voit le fonctionnement et la manière dont elle atteint la perception de soi.**
 
@@ -198,9 +200,9 @@ Marguerite Duras, *Moderato cantabile*
 
 *Entraînement — la leçon de piano à l’incipit du roman.* Comment un exercice d’interprétation musicale devient-il une scène d’écoute inquiète ?
 
-La répétition de la question sur l’indication de tempo installe un exercice scolaire. La maîtresse exige un sens et une manière de jouer. L’enfant retarde ses réponses et s’en tient à son ignorance déclarée. La scène dispose ainsi plusieurs façons de réagir au même mot, entre la correction attendue, le refus et l’attention d’Anne Desbaresdes.
+La question répétée sur le sens des deux mots *moderato cantabile*, l’un indiquant le tempo et l’autre le caractère du jeu, installe un exercice scolaire. La maîtresse exige un sens et une manière de jouer. L’enfant déclare d’abord qu’il ne sait pas et laisse les questions se répéter. Dans ses silences, on entend le bruit de la mer.
 
-Le cri qui vient de l’extérieur traverse l’espace ordonné de la leçon. Il déplace l’attention vers un événement dont la perception précède l’explication. L’alternance entre répétitions, pauses et irruption sonore donne au lecteur accès à ce déplacement. **L’incipit passe d’un signe dont l’adulte réclame la définition à un son dont les personnages auront à chercher le sens.**
+Le cri qui vient de l’extérieur traverse l’espace ordonné de la leçon. L’enfant qui refusait de répondre est le premier à poser une question. Lorsqu’il répète enfin « modéré et chantant », son attention est déjà ailleurs. L’alternance entre répétitions, pauses et irruption sonore donne au lecteur accès à ce déplacement. **L’incipit passe d’un signe dont l’adulte réclame la définition à un son dont les personnages auront à chercher le sens.**
 
 ### Q17
 
@@ -210,7 +212,7 @@ Annie Ernaux, *La Place*
 
 *Entraînement — l’ouverture, du CAPES à l’annonce de la mort du père.* Comment la juxtaposition des faits fait-elle apparaître une distance sociale à l’intérieur d’une histoire familiale ?
 
-La première scène détaille la validation institutionnelle d’une réussite professionnelle. Le nom du concours, le lycée et les gestes du jury donnent à l’événement une précision presque administrative. Le texte situe la mort du père deux mois après, jour pour jour. Cette datation relative fait tenir dans la même chronologie l’accès de la fille à une position nouvelle et la perte du père, dont le métier est aussitôt nommé.
+La première scène détaille la validation institutionnelle d’une réussite professionnelle. Le nom du concours, le lycée et les gestes du jury donnent à l’événement une précision presque administrative. Le texte situe la mort du père deux mois après, jour pour jour. Cette datation relative fait tenir dans la même chronologie l’accès de la fille à une position nouvelle et la perte du père. Au nom du concours qui ouvre à la fille le métier de professeure répond, juste après l’annonce du décès, la mention du café-alimentation que tenaient ses parents.
 
 Le projet d’écriture qui se dégage de ce début privilégie les faits, les paroles et les habitudes. Sa retenue laisse aux détails sociaux le soin de produire le sens. **Le déplacement de la narratrice entre deux positions sociales devient lisible par la composition même du récit et par la sobriété de son énonciation.**
 
@@ -280,11 +282,11 @@ Madame de La Fayette, *La Comtesse de Tende*
 
 #### Solution
 
-*Entraînement — le passage où la comtesse découvre sa grossesse au cours de sa liaison avec le chevalier de Navarre.* Comment la nouvelle transforme-t-elle un secret amoureux en problème de conduite ?
+*Entraînement — le passage où la comtesse, retirée à la campagne, découvre qu’elle est enceinte du prince de Navarre.* Comment la nouvelle transforme-t-elle un secret amoureux en problème de conduite ?
 
-Jusqu’à cette découverte, la comtesse peut dissimuler sa liaison en maîtrisant ses paroles et ses rencontres. La grossesse fait entrer dans le récit un changement de son corps que d’autres pourront bientôt constater. La brièveté du récit juxtapose la découverte et ses conséquences, tandis que la comtesse doit raisonner sur le délai qu’il lui reste pour agir.
+Le comte a annoncé à sa femme une visite d’une seule nuit, motivée, précise-t-il, par des travaux. La nouvelle de la grossesse change aussitôt le sens de cette visite. Éloignée de son mari, la comtesse ne peut lui attribuer la paternité de l’enfant. Un rapprochement lors de ce bref séjour pourrait encore sauver les apparences.
 
-Le lecteur mesure le danger avec ce qu’il sait de la liaison et que le mari ignore. La passion engage désormais aussi le statut de la comtesse dans son mariage et aux yeux de la cour. **La grossesse donne au secret une durée limitée. Le récit passe de la dissimulation d’un sentiment à l’urgence d’une décision.**
+Le récit demande au lecteur de juger du désespoir de la comtesse en rapprochant sa réputation et l’état de son mariage. La décision d’attendre la visite du comte donne la mesure du peu d’espoir qui lui reste. **La grossesse donne au secret une durée limitée. Le récit passe de la dissimulation d’un sentiment à l’urgence d’une décision.**
 
 ### Q24
 
@@ -296,7 +298,7 @@ Jean de La Fontaine, *Fables*
 
 Le mal atteint la communauté et le lion propose l’aveu des fautes. Son récit de prédateur pourrait le désigner comme victime expiatoire. Le renard réoriente aussitôt l’interprétation de ses actes par la flatterie. La scène place ainsi, après un premier récit de faute, un discours qui ajuste la qualification au rang du locuteur.
 
-L’âne reconnaît avoir brouté dans un pré où il en avait peu le droit. L’écart entre ce tort minime et la gravité que l’assemblée lui prête donne sa force à la chute. La morale explicite la règle que la confrontation des aveux a rendue sensible. **Le pouvoir des animaux se lit dans le droit qu’ils ont de faire redécrire leurs actes. Le plus faible perd jusque dans les mots dont les autres qualifient sa faute.**
+L’âne reconnaît n’avoir eu « nul droit » de brouter dans le pré des moines. Il mesure pourtant son larcin à la seule largeur de sa langue. L’écart entre ce tort minime et la gravité que l’assemblée lui prête donne sa force à la chute. La morale explicite la règle que la confrontation des aveux a rendue sensible. **Le pouvoir des animaux se lit dans le droit qu’ils ont de faire redécrire leurs actes. Le plus faible perd jusque dans les mots dont les autres qualifient sa faute.**
 
 ### Q25
 
@@ -304,11 +306,11 @@ Violette Leduc, *La Bâtarde*
 
 #### Solution
 
-*Entraînement — l’ouverture, autour de l’absence du geste de la main maternelle.* Comment le récit fait-il sentir une place incertaine dans la filiation à travers un détail du corps ?
+*Entraînement — vers la fin du récit, la scène sous le pommier où Leduc raconte comment elle a écrit la première phrase de L’Asphyxie.* Comment le récit fait-il sentir une place incertaine dans la filiation à travers un détail du corps ?
 
-La première phrase met ensemble une relation nommée sans détour, celle de la mère et de la fille, et un geste ordinaire que la mémoire donne comme toujours absent. La main ferait tenir physiquement les deux personnes ensemble. Son absence prend d’autant plus de poids que le geste serait simple et quotidien. L’adverbe de temps porte la privation à la mesure d’une enfance.
+Sous le pommier, la narratrice trempe sa plume dans l’encrier. Elle cite alors la première phrase de son premier livre, « Ma mère ne m’a jamais donné la main. » La main ferait tenir physiquement les deux personnes ensemble. Son absence prend d’autant plus de poids que le geste serait simple et quotidien. La négation « ne… jamais » étend la privation à toute l’enfance.
 
-Le titre désigne une place sociale. À l’ouverture, cette place devient sensible depuis l’expérience singulière de la narratrice et par ce qu’elle attend d’un corps proche. **L’écriture autobiographique part de la manière dont l’enfant a vécu son lien maternel. La phrase initiale donne forme à cette expérience par la netteté de sa syntaxe.**
+Le titre de *La Bâtarde* désigne une place sociale. La phrase citée la rend sensible à travers ce que l’enfant attendait de sa mère. Aussitôt après la citation, Leduc insiste sur la légèreté de sa plume. **Le récit rapproche deux gestes, celui que la mère n’a jamais fait et celui de la main qui écrit. Le souvenir d’une privation devient le point de départ d’un livre.**
 
 ### Q26
 
@@ -354,7 +356,7 @@ Molière, *Les Précieuses ridicules*
 
 *Entraînement — la récitation de l’impromptu de Mascarille devant Magdelon et Cathos.* Comment le faux marquis fabrique-t-il l’admiration de son public ?
 
-L’impromptu développe l’image du cœur dérobé par le regard, puis la prolonge en cri au voleur. Mascarille commente avec insistance la manière dont il vient de dire ses vers. Les reprises font de l’effet qu’il prétend avoir produit le sujet principal de l’échange. Les jeunes femmes répondent sur le même ton et donnent à sa performance l’accueil qu’elle sollicite.
+L’impromptu développe l’image du cœur dérobé par le regard, puis la prolonge en cri au voleur. Mascarille reprend plusieurs fois le « Oh ! oh ! » initial pour en expliquer l’effet de surprise. En demandant si ses auditrices ont remarqué ce début, il leur indique ce qu’il faut admirer. Les jeunes femmes répondent sur le même ton et donnent à sa performance l’accueil qu’elle sollicite.
 
 Le public de la comédie sait que le marquis est un valet déguisé. Ce surcroît d’information rend visibles les conventions par lesquelles ces personnages se reconnaissent comme gens d’esprit. **Mascarille produit l’apparence du talent en dirigeant la réception de sa petite pièce. La comédie fait du jugement de ses admiratrices un second spectacle.**
 
@@ -368,7 +370,7 @@ Marguerite de Navarre, *L’Heptaméron*
 
 Les eaux empêchent le départ et réunissent les voyageurs. Leur conversation établit des usages communs, de la lecture spirituelle proposée par Oisille aux histoires que chacun racontera selon le projet de Parlamente. L’alternance règle la journée et donne à la réunion forcée la forme d’une société de parole.
 
-La recherche d’histoires tenues pour vraies les rend disponibles pour la discussion des actes racontés. Chaque devisant peut reprendre un récit, juger un personnage ou contester le commentaire d’un autre. **Le prologue articule deux récits, l’aventure qui rassemble les voyageurs et les histoires qu’ils choisissent d’échanger. La pluralité des jugements devient ainsi une propriété du dispositif.**
+La recherche d’histoires tenues pour vraies les rend disponibles pour la discussion des actes racontés. Chaque devisant peut reprendre un récit, juger un personnage ou contester le commentaire d’un autre. **Le prologue articule deux niveaux de récit, l’aventure qui rassemble les voyageurs et les histoires qu’ils choisissent d’échanger. La pluralité des jugements devient ainsi une propriété du dispositif.**
 
 ### Q31
 
@@ -402,7 +404,7 @@ Francis Ponge, *Le Parti pris des choses*
 
 *Entraînement — « L’Huître ».* Comment la description donne-t-elle au lecteur l’expérience de l’ouverture de l’objet ?
 
-Le premier rapprochement avec le galet accentue l’opacité et la rudesse de la coquille. Les gestes nécessaires pour l’entrouvrir imposent un effort et des risques aux mains. L’ordre de la prose fait passer par cette résistance avant de faire voir l’intérieur. La perception de la forme extérieure se complète ainsi par une petite épreuve pratique.
+Le galet sert d’abord d’étalon de grosseur. Les comparatifs font ensuite ressortir ce qui distingue la coquille, plus rugueuse et de couleur moins unie. L’image d’un monde fermé sur lui-même invite à tenter de l’ouvrir. Les gestes nécessaires pour l’entrouvrir imposent un effort et des risques aux mains. L’ordre de la prose fait passer par cette résistance avant de faire voir l’intérieur. La perception de la forme extérieure se complète ainsi par une petite épreuve pratique.
 
 L’intérieur est alors offert comme un monde, avec ses reliefs et ses matières. La dernière phrase fait du nom de la perle un verbe dont le sujet est une formule. Le matériau de la parure et le travail de la langue se rejoignent dans ce jeu. **L’organisation du texte fait éprouver la résistance, l’accès, puis la découverte. Ce mouvement donne une valeur poétique aux propriétés les plus matérielles de l’objet.**
 
@@ -448,9 +450,9 @@ Jean Racine, *Bérénice*
 
 #### Solution
 
-*Entraînement — à l’acte IV, scène 5, la tirade de Bérénice qui s’ouvre sur « Pour jamais ! ».* Comment Bérénice donne-t-elle à l’annonce d’un départ toute la durée d’une séparation ?
+*Entraînement — à l’acte IV, scène 5, la tirade de Bérénice qui commence par « Eh bien ! régnez, cruel ».* Comment Bérénice donne-t-elle à l’annonce d’un départ toute la durée d’une séparation ?
 
-Bérénice reprend les mots de Titus et demande à son interlocuteur d’imaginer ce qu’ils signifient pour deux personnes qui s’aiment. Aux mots de la séparation définitive, elle donne d’abord les dimensions d’une expérience ordinaire, un mois, un an, le début et la fin d’une journée. Le retour du même scénario d’un jour à l’autre donne à la privation une durée sensible. La distance des mers se mesure à l’impossibilité de se voir.
+Bérénice semble céder à Titus en lui ordonnant de régner. Elle prend congé de lui, puis reprend au début du vers suivant les mots « Pour jamais » qu’elle vient elle-même de prononcer. L’adieu qui devait clore l’échange relance ainsi sa parole. Aux mots de la séparation définitive, elle donne d’abord les dimensions d’une expérience ordinaire, un mois, un an, le début et la fin d’une journée. Le retour du même scénario d’un jour à l’autre donne à la privation une durée sensible. La distance des mers se mesure à l’impossibilité de se voir.
 
 Les deux vers qui privent symétriquement chacun de la vue de l’autre supposent encore un manque partagé. Le nom de Titus passe de la place de celui qui voit à celle de celui que Bérénice voudrait voir. Puis la reine interroge cette réciprocité en prêtant à Titus une consolation anticipée. Les mêmes jours pourraient être ressentis par elle comme interminables et par lui comme trop courts. **Bérénice oppose à la décision de Titus une expérience du temps que leur séparation risque de rendre inégale.**
 
@@ -462,9 +464,9 @@ Pierre Reverdy, *La Lucarne ovale*
 
 *Entraînement — « Pour le moment ».* Comment le poème fait-il passer une joie éprouvée dans une chambre jusqu’à une adresse à autrui ?
 
-Le soleil se signale d’abord par un bruit et la lumière gagne ensuite la chambre et la tête du locuteur. Le déplacement d’une même clarté d’un lieu à l’autre rapproche perception et disposition intérieure. Le rire prolonge à son tour les sons du début. L’image de la maison secouée prête une étendue visible à cette joie.
+Le soleil se signale d’abord par un bruit et la lumière gagne ensuite la tête du locuteur, puis sa chambre. Le déplacement d’une même clarté d’un lieu à l’autre rapproche perception et disposition intérieure. Le rire prolonge à son tour les sons du début. L’image de la maison secouée prête une étendue visible à cette joie.
 
-Le chant faux et les notes lancées hors de la bouche donnent au poème un élan auquel participent les vers de longueurs différentes. L’escalier et la porte ouverte situent le locuteur au seuil de la maison. Les bras tendus et le passage au « vous » achèvent de donner un destinataire à son élan. **Le présent annoncé par le titre prend sa force dans ce passage du lieu habituel à la rencontre possible.**
+Le chant faux et les notes lancées hors de la bouche donnent au poème un élan auquel participent les vers de longueurs différentes. Les notes volent vers « d’autres oreilles » et l’impératif « Entendez » sollicite déjà un auditeur. Au bas de l’escalier, devant la porte ouverte, les bras tendus donnent une direction à cet appel. **La déclaration d’amour du dernier vers associe « aujourd’hui » au pronom « vous ». La joie de l’instant est devenue une parole adressée.**
 
 ### Q39
 
@@ -474,9 +476,9 @@ Arthur Rimbaud, *Poésies*
 
 *Entraînement — « Le Dormeur du val ».* Comment le sonnet fait-il de son dernier vers le point de départ d’une seconde lecture ?
 
-Le premier quatrain anime le vallon par le courant et la lumière. Le second installe dans ce paysage le corps d’un soldat que la répétition du sommeil et les images de lit invitent à croire au repos. Des indices troublent cependant cette interprétation. La pâleur appartient au corps, tandis que la chaleur et la lumière appartiennent d’abord à ce qui l’entoure.
+Le premier quatrain anime le vallon par le courant et la lumière. Le second installe dans ce paysage le corps d’un soldat. Le verbe « Dort », retardé jusqu’au début du septième vers, et l’image du lit vert invitent à le croire au repos. Des indices troublent cependant cette interprétation. La pâleur appartient au corps, tandis que la chaleur et la lumière appartiennent d’abord à ce qui l’entoure.
 
-La prière adressée à la Nature pour qu’elle réchauffe le soldat, puis l’absence de réaction aux parfums, rendent ce sommeil de plus en plus inquiétant. L’indication des deux trous rouges, réservée au dernier vers, explique la posture et l’immobilité. La précision de la couleur, au terme d’un poème qui avait commencé dans la verdure, distingue brutalement la blessure du paysage. **Le sonnet fait partager au lecteur une perception incomplète du corps avant de lui imposer la réalité de la mort.**
+La prière adressée à la Nature pour qu’elle réchauffe le soldat, puis l’absence de réaction aux parfums, rendent ce sommeil de plus en plus inquiétant. L’indication des deux trous rouges, réservée au dernier vers, explique la posture et l’immobilité. Du « trou de verdure » initial aux « deux trous rouges », un même nom passe du paysage au corps. La couleur suffit alors à opposer la blessure à la vitalité du vallon. **Le sonnet fait partager au lecteur une perception incomplète du corps avant de lui imposer la réalité de la mort.**
 
 ### Q40
 
@@ -512,7 +514,7 @@ Pierre de Ronsard, *Les Amours*
 
 Le premier quatrain mobilise le récit de Danaé. Le sujet voudrait se changer en pluie d’or pour atteindre Cassandre dans son sommeil. Le deuxième emprunte à l’enlèvement d’Europe le taureau qui peut s’approcher sous l’apparence de la douceur. Le retour du verbe de souhait maintient ces initiatives dans l’imaginaire, tandis que chaque métamorphose fournit une manière différente de réduire la distance.
 
-Les tercets redistribuent les rôles avec Narcisse. L’amant devient celui qui se penche et Cassandre la fontaine dans laquelle il voudrait se plonger. Puis le souhait touche la durée même de l’expérience. L’absence rêvée de l’aurore permettrait d’en prolonger indéfiniment le temps. **Les mythes font varier les scénarios du désir. La répétition du souhait expose, jusque dans le rêve d’une nuit sans fin, la dépendance de l’amant à ce qu’il imagine.**
+Les tercets redistribuent les rôles avec Narcisse. L’amant voudrait être Narcisse et faire de Cassandre la fontaine. Il voudrait s’y plonger, là où le héros du mythe contemplait sa propre image. Puis le souhait touche la durée même de l’expérience. L’absence rêvée de l’aurore permettrait d’en prolonger indéfiniment le temps. **Les mythes font varier les scénarios du désir. La répétition du souhait expose, jusque dans le rêve d’une nuit sans fin, la dépendance de l’amant à ce qu’il imagine.**
 
 ### Q43
 
@@ -522,7 +524,7 @@ Pierre de Ronsard, *Continuation des Amours*
 
 *Entraînement — le sonnet du bouquet envoyé à la dame.* Comment le don devient-il un argument pour presser la destinataire d’aimer ?
 
-Le premier quatrain présente les fleurs que la main du locuteur vient de cueillir. La proximité de la cueillette donne du poids à l’hypothèse de leur chute dès le lendemain. La dame peut mesurer la brièveté du délai sur l’objet qu’elle reçoit. Le second quatrain présente le bouquet à la dame comme un exemple. La comparaison transfère aux beautés de la destinataire le devenir visible de ce qu’elle reçoit.
+Le premier quatrain présente le bouquet que le locuteur a composé. Si personne ne les avait cueillies ce soir-là, les fleurs seraient tombées à terre dès le lendemain. La dame peut mesurer la brièveté du délai sur l’objet qu’elle reçoit. Le second quatrain présente le bouquet à la dame comme un exemple. La comparaison transfère aux beautés de la destinataire le devenir visible de ce qu’elle reçoit.
 
 Au premier tercet, le locuteur rectifie la formule du temps qui s’en va en reconnaissant que c’est le couple humain qui passe. Le pronom de première personne du pluriel l’inclut dans la condition qu’il rappelle à la dame. La dernière demande d’amour prend appui sur cette condition commune. **Le sonnet fait du bouquet la preuve sensible d’un raisonnement sur la brièveté de la vie et l’urgence d’aimer.**
 
@@ -534,7 +536,7 @@ Edmond Rostand, *Cyrano de Bergerac*
 
 *Entraînement — la tirade du nez, acte I, scène 4.* Comment Cyrano transforme-t-il un trait qu’un adversaire veut tourner en ridicule en preuve de sa propre maîtrise ?
 
-Valvert s’arrête à la taille du nez. Cyrano exploite la pauvreté de cette attaque et donne à son auteur une leçon d’invention. En multipliant les tons, il transforme sans cesse le même objet. Une gradation géographique projette par exemple du relief le plus resserré à la péninsule. La variété des genres et des interlocuteurs imaginés fait de la tirade une suite de petites scènes.
+Valvert s’arrête à la taille du nez. Cyrano exploite la pauvreté de cette attaque et donne à son auteur une leçon d’invention. En multipliant les tons, il transforme sans cesse le même objet. Du roc au pic, puis du cap à la péninsule, la gradation agrandit le nez jusqu’à en faire un territoire. La variété des genres et des interlocuteurs imaginés fait de la tirade une suite de petites scènes.
 
 Dans le retour final à Valvert, Cyrano évalue la capacité de celui-ci à produire les plaisanteries qu’il vient d’entendre. Le droit de parler ainsi du nez devient alors l’enjeu explicite du dialogue. **Cyrano reprend l’initiative en réglant lui-même la forme et les conditions de la raillerie. Le public juge l’esprit des rivaux sur ce qu’il vient d’entendre de chacun.**
 
@@ -594,7 +596,7 @@ Madame de Sévigné, *Lettres*
 
 *Entraînement — la lettre à Coulanges du 15 décembre 1670 sur le mariage annoncé de Lauzun et de la Grande Mademoiselle.* Comment la lettre communique-t-elle la surprise en différant l’information qui l’a causée ?
 
-L’ouverture multiplie les superlatifs autour d’une chose encore anonyme. La longueur de l’énumération fait grandir l’attente et oblige le destinataire à imaginer un événement capable de la justifier. Les injonctions à deviner prêtent des réactions au correspondant éloigné. La lettre donne à cette lecture solitaire le rythme d’une conversation fictive.
+L’ouverture multiplie les superlatifs autour d’une chose encore anonyme. La longueur de l’énumération fait grandir l’attente et oblige le destinataire à imaginer un événement capable de la justifier. Après les injonctions à deviner adressées à M. de Coulanges, l’épistolière fait parler Mme de Coulanges, avance d’autres réponses au nom de ses destinataires et les dément aussitôt. La lettre prend le rythme d’une conversation fictive.
 
 L’annonce progresse à travers les tentatives de nommer l’épouse. Les titres et les reprises construisent un délai avant l’identification. La disparité entre les deux situations rend intelligible l’étonnement que la phrase initiale avait déjà fait éprouver. **La lettre fait vivre au lecteur la circulation d’une nouvelle de cour. Son ordre donne une forme à la surprise autant qu’il la rapporte.**
 
@@ -606,9 +608,9 @@ Paul Verlaine, *Fêtes galantes*
 
 *Entraînement — « Colloque sentimental », dernier poème du recueil.* Comment le dialogue révèle-t-il l’impossibilité de faire du souvenir amoureux un passé commun ?
 
-Le vieux parc froid et solitaire revient à l’identique dans les premiers distiques. Entre les deux mentions, le passage des formes aux spectres retire aux personnages de la présence corporelle, et le lecteur est averti qu’on entend à peine leurs paroles. Dans ce lieu qui semble retenir le passé, une voix essaie pourtant de rendre l’intimité ancienne de nouveau présente.
+Le vers « Dans le vieux parc solitaire et glacé » ouvre le premier et le troisième distique. Le deuxième évoque les yeux morts, les lèvres molles et les paroles à peine audibles. Après ce portrait, le vers du parc revient à l’identique, mais les deux « formes » qui le traversaient sont devenues deux « spectres ». Dans ce lieu qui semble retenir le passé, une voix essaie pourtant de rendre l’intimité ancienne de nouveau présente.
 
-Le tutoiement, les questions répétées et le rappel du bonheur appellent une parole de reconnaissance. Le vouvoiement de la première réponse, puis la brièveté des suivantes font entendre un autre rapport au passé. Au ciel bleu qu’évoque la première voix répond le ciel noir de la seconde. **L’alternance des répliques rend la dissymétrie audible. Le cadre nocturne recueille les paroles dont le dialogue a établi la séparation.**
+Le tutoiement, les questions répétées et le rappel du bonheur appellent une parole de reconnaissance. Le vouvoiement de la première réponse, puis les deux répliques brèves qui partagent chacune un vers avec l’autre voix font entendre un autre rapport au passé. Au ciel bleu qu’évoque la première voix répond le ciel noir de la seconde. **L’alternance des répliques rend la dissymétrie audible. Le cadre nocturne recueille les paroles dont le dialogue a établi la séparation.**
 
 ### Q51
 
@@ -632,7 +634,7 @@ François Villon, *Ballades*
 
 L’adresse aux frères humains confère aux pendus un lien avec les vivants avant la description de leurs corps. Le pluriel donne une voix commune à ceux que le châtiment expose. La pluie, le vent et les oiseaux font voir ce que devient leur chair. Cette description est portée par ceux-là mêmes que les passants pourraient regarder de loin.
 
-Le refrain reconduit à la prière les réactions que peut provoquer le spectacle. À la fin, l’envoi porte l’adresse jusqu’au Christ et élargit l’enjeu au pardon. **Le partage d’une condition mortelle fonde la demande des pendus. La répétition du refrain fait de cette demande le terme de chaque mouvement du poème.**
+Dès le premier refrain, les pendus demandent aux vivants de prier pour leur pardon. L’envoi s’adresse directement au Christ, puis revient aux hommes pour les détourner de la moquerie et solliciter une dernière fois leur prière. **Le partage d’une condition mortelle fonde la demande des pendus. La répétition du refrain fait de cette demande le terme de chaque mouvement du poème.**
 
 ### Q53
 
@@ -640,7 +642,7 @@ Marguerite Yourcenar, *Mémoires d’Hadrien*
 
 #### Solution
 
-*Entraînement — l’ouverture, où Hadrien raconte à Marc Aurèle la visite de son médecin Hermogène.* Comment l’examen du corps donne-t-il à un empereur l’occasion de reconsidérer son existence ?
+*Entraînement — l’ouverture, où Hadrien raconte à Marc Aurèle sa visite chez son médecin Hermogène.* Comment l’examen du corps donne-t-il à un empereur l’occasion de reconsidérer son existence ?
 
 La lettre commence par un rendez-vous, des gestes prescrits et l’attention portée à des symptômes. Hadrien en rapporte la suite avec la précision de celui qui l’a vécue et avec la retenue de celui qui choisit ce qu’il confiera à son lecteur. Dans cette scène, le regard du médecin isole les signes du mal. Le patient fait l’expérience d’un corps dont le titre impérial change peu les réactions.
 

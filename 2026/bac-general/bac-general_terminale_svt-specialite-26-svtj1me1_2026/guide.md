@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 16 juin 2026 dure 3 h 30, sans calculatrice ni dictionnaire. Elle comprend deux exercices obligatoires. Le premier, sur 7 points, mobilise la physiologie du stress aigu, la commande volontaire et l’énergie de la contraction musculaire. Il demande d’appuyer le raisonnement par des expériences, des observations ou des exemples. Le second, sur 8 points, demande de croiser cinq documents avec le cours sur le bilan radiatif et le cycle du carbone. Sa difficulté tient au passage d’observations sur quelques années à des mécanismes qui s’étendent sur des temps géologiques.
@@ -12,7 +14,7 @@ Une répartition possible est de consacrer 1 h 25 au premier exercice, 1 h 45 au
 
 ## Exercice 1 — Stress et fuite
 
-Un message nerveux se propage le long d’une fibre sous forme de potentiels d’action. Une hormone libérée dans le sang agit sur les cellules qui possèdent des récepteurs adaptés. À une synapse, un neurotransmetteur assure la transmission locale du message d’une cellule à une autre.
+Un message nerveux se propage le long d’une fibre sous forme de potentiels d’action. Une hormone libérée dans le sang agit sur les cellules qui possèdent des récepteurs adaptés. À une synapse chimique, un neurotransmetteur assure la transmission locale du message d’une cellule à une autre.
 
 ### Q1
 
@@ -35,11 +37,11 @@ Une personne qui attend de prendre la parole peut constater que son pouls s’ac
 
 En parallèle, l’hypothalamus sécrète de la **CRH**, qui déclenche la libération d’**ACTH** par l’hypophyse. Transportée par le sang, l’ACTH stimule la corticosurrénale, partie externe de la glande surrénale, qui libère du **cortisol**. Le cortisol agit plus lentement que l’adrénaline. Il favorise notamment la production de glucose par le foie et contribue à maintenir la disponibilité de ce substrat si l’effort se prolonge. Le cortisol freine en retour la sécrétion de CRH et d’ACTH. Ce rétrocontrôle négatif participe au rétablissement de l’équilibre lorsque la menace a cessé.
 
-Le choix de courir dans une direction mobilise les régions cérébrales qui préparent le mouvement. Le **cortex moteur** émet des messages nerveux qui descendent dans la moelle épinière. Les motoneurones y intègrent les messages excitateurs et inhibiteurs qu’ils reçoivent aux synapses. Leurs axones gagnent les muscles en empruntant les nerfs. La modulation de l’activité des motoneurones permet de recruter les muscles au moment voulu.
+Le choix de courir dans une direction mobilise les régions cérébrales qui préparent le mouvement. Le **cortex moteur** émet des messages nerveux qui descendent dans la moelle épinière. Les motoneurones y intègrent les messages excitateurs et inhibiteurs qu’ils reçoivent aux synapses. Ils additionnent les effets des messages reçus simultanément à différentes synapses (sommation spatiale) ou à intervalles rapprochés à une même synapse (sommation temporelle). Les motoneurones qui atteignent le seuil d’excitation émettent des potentiels d’action. Leurs axones gagnent les muscles en empruntant les nerfs. La modulation de l’activité des motoneurones permet de recruter les muscles au moment voulu. La fréquence des potentiels d’action et le nombre de motoneurones recrutés permettent d’ajuster la force musculaire à chaque appui.
 
 Lors de la cartographie du cortex moteur, la stimulation électrique d’une région précise peut provoquer un mouvement du pied situé du côté opposé. Le lien entre la zone stimulée et le mouvement obtenu montre que des régions du cortex peuvent commander des mouvements ciblés. Dans la fuite, cette organisation permet de produire des contractions différentes selon les membres et les articulations mobilisés.
 
-À la **jonction neuromusculaire**, l’arrivée du message nerveux provoque la libération d’acétylcholine. Sa fixation sur les récepteurs de la fibre déclenche un message électrique musculaire, puis une augmentation du calcium disponible dans la fibre. Les filaments d’actine et de myosine glissent les uns par rapport aux autres avec consommation d’ATP. La fibre se raccourcit et le muscle exerce une traction sur les os par l’intermédiaire des tendons. L’ATP utilisé au cours des contractions est renouvelé, notamment par la respiration cellulaire qui utilise le dioxygène et des substrats comme le glucose.
+À la **jonction neuromusculaire**, l’arrivée du message nerveux provoque la libération d’acétylcholine. Sa fixation sur les récepteurs de la fibre déclenche un potentiel d’action musculaire. En réponse, le réticulum sarcoplasmique libère des ions calcium dans le cytosol. L’augmentation de leur concentration dans ce compartiment permet aux filaments d’actine et de myosine de glisser les uns par rapport aux autres avec consommation d’ATP. La fibre se raccourcit et le muscle exerce une traction sur les os par l’intermédiaire des tendons. L’ATP utilisé au cours des contractions est renouvelé, notamment par la respiration cellulaire qui utilise le dioxygène et des substrats comme le glucose.
 
 Au cours d’une foulée, des muscles permettent l’appui et la propulsion, puis d’autres ramènent la jambe vers l’avant. La commande nerveuse organise la succession de ces contractions. Les informations visuelles et celles qui renseignent sur la position des membres permettent d’ajuster les appuis et la direction en fonction des obstacles. **La fuite est efficace parce que la commande volontaire oriente la course pendant que la réponse au stress fournit les conditions nécessaires au départ rapide et à la poursuite de l’effort.**
 

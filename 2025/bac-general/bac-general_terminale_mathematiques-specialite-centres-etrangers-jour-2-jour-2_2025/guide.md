@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers jour 2, jour 2 2025 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers, jour 2 (2025) · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -13,7 +15,7 @@ L’épreuve dure quatre heures. Une calculatrice avec mode examen actif ou une 
 - **Exercice 3 (4 points).** On dénombre des séquences de caractères, puis on calcule des probabilités avec la loi binomiale. L’espérance et la variance portent enfin sur une somme de quatre variables.
 - **Exercice 4 (4 points).** On passe des coordonnées de trois points à une équation de plan, puis on décrit la droite commune à trois plans.
 
-Les premiers termes des suites, la pente de la tangente et les premiers dénombrements se calculent directement. Prévoir davantage de temps pour rédiger l’hérédité de la récurrence, la preuve d’existence et d’unicité du seuil dans l’exercice 2 et la conclusion sur les trois plans.
+Les premiers termes des suites, la pente de la tangente et les premiers dénombrements se calculent directement. Prévoir davantage de temps pour rédiger l’hérédité de la récurrence, la preuve d’existence et d’unicité de l’antécédent de $0{,}97$ dans l’exercice 2 et la conclusion sur les trois plans.
 
 ## Exercice 1 (6 points) — Partie A
 
@@ -216,10 +218,13 @@ Le membre de droite est environ $9{,}551$. Tous les rangs entiers à partir de $
 
 Dans le mode suite de la calculatrice, on entre la relation $v_{n+1}=-0{,}05v_n^2+1{,}1v_n$ et le terme initial $v_0=6$. On relève les deux lignes qui encadrent le seuil.
 
-| Rang $n$ | Année | $v_n$ en milliers (arrondi) |
-| --- | --- | ---: |
-| 5 | 2030 | $3{,}145$ |
-| 6 | 2031 | $2{,}965$ |
+$$
+\begin{array}{c|c|c}
+n & \text{Année} & v_n\ \text{en milliers (arrondi)}\\ \hline
+5 & 2030 & 3{,}145\\
+6 & 2031 & 2{,}965
+\end{array}
+$$
 
 On a $v_5>3$ et $v_6<3$. Comme $(v_n)$ est décroissante, tous les termes précédant $v_6$ dépassent le seuil et tous les termes suivants restent sous le seuil. **La première date est le 1er janvier 2031.**
 
@@ -257,13 +262,16 @@ print(2025 + n)
 
 La question 3 garantit que la boucle finit par s’arrêter au premier rang vérifiant $v>u$.
 
-**b.** En suivant le calcul à chaque tour, on obtient les valeurs suivantes autour de la sortie.
+**b.** En suivant le calcul à chaque tour, on obtient les valeurs suivantes autour de la sortie, en milliers d’individus, arrondies au millième.
 
-| Rang $n$ | $u_n$ (arrondi) | $v_n$ (arrondi) | Comparaison |
-| --- | ---: | ---: | --- |
-| 11 | $2{,}701$ | $2{,}464$ | $v_n<u_n$ |
-| 12 | $2{,}512$ | $2{,}406$ | $v_n<u_n$ |
-| 13 | $2{,}336$ | $2{,}358$ | $u_n<v_n$ |
+$$
+\begin{array}{c|cc|c}
+n & u_n & v_n & \text{Comparaison}\\ \hline
+11 & 2{,}701 & 2{,}464 & v_n<u_n\\
+12 & 2{,}512 & 2{,}406 & v_n<u_n\\
+13 & 2{,}336 & 2{,}358 & u_n<v_n
+\end{array}
+$$
 
 La boucle s’arrête au rang $13$. **Le programme affiche 2038.**
 
@@ -291,14 +299,12 @@ Le dépassement observé au rang $13$ persiste donc.
 
 #### Solution
 
-Sur le graphique, la verticale d’abscisse $10$ coupe $\mathcal C_f$ au point dont on cherche l’ordonnée. Celle-ci se lit en projetant ce point horizontalement sur l’axe des ordonnées. Le graphique est absent du texte extrait. Une valeur de référence se calcule avec la formule obtenue dans la suite de l’exercice.
+Entre les ordonnées $0{,}5$ et $1$, le quadrillage compte cinq intervalles de $0{,}1$.
+
+À l’abscisse $10$, le point $B$ est sur la tangente. La verticale coupe la courbe $\mathcal C_f$ un peu en dessous de la ligne d’ordonnée $0{,}9$. On lit donc
 
 $$
-f(10)=\frac{1}{1+\mathrm e^{-2}}
-$$
-
-$$
-\boxed{f(10)\approx 0{,}881}
+\boxed{f(10)\approx 0{,}88}
 $$
 
 ### Q2
@@ -500,7 +506,7 @@ La calculatrice donne environ $0{,}9133985$. **Au millième, $I\approx 0{,}913$.
 
 ## Exercice 3 (4 points) — Partie A
 
-**Rappel de cours.** Pour une suite de choix successifs, on multiplie les nombres de possibilités quand le nombre de choix à chaque étape est connu. Pour sélectionner $k$ positions parmi $n$ sans ordonner la sélection, on utilise le coefficient binomial $\binom nk$.
+**Rappel de cours.** Pour une suite de choix successifs, on multiplie les nombres de possibilités si, à chaque étape, le nombre de possibilités est le même quels que soient les choix précédents. Pour sélectionner $k$ positions parmi $n$ sans ordonner la sélection, on utilise le coefficient binomial $\binom nk$.
 
 ### Q1
 
@@ -838,6 +844,6 @@ Ces trois valeurs distinctes prouvent que les normales sont deux à deux non col
 ## Bilan
 
 - **Suites.** Pour une récurrence $v_{n+1}=f(v_n)$, repère un intervalle sur lequel $f$ conserve l’ordre. Établis les bornes et les variations avant de calculer la limite. Pour un seuil, convertis le premier rang obtenu en année et contrôle la persistance de l’inégalité.
-- **Analyse.** Exploite séparément l’ordonnée d’un point et la pente de sa tangente. Pour un seuil d’une fonction, la continuité donne l’existence et la stricte croissance l’unicité. Pour une intégrale, cherche une réécriture du quotient qui fait apparaître une dérivée connue.
+- **Analyse.** Exploite séparément l’ordonnée d’un point et la pente de sa tangente. Si les images des bornes d’un segment encadrent le seuil, la continuité sur ce segment garantit l’existence d’un antécédent. La stricte croissance sur tout le domaine assure son unicité. Pour une intégrale, cherche une réécriture du quotient qui fait apparaître une dérivée connue.
 - **Dénombrement et probabilités.** Revois le principe multiplicatif, les choix de positions et le complémentaire. Pense à l’indépendance quand tu passes de plusieurs variances à la variance de la somme.
 - **Géométrie.** Revois le lien entre coefficients d’une équation de plan et vecteur normal. Pour vérifier qu’une droite est incluse dans un plan, teste son point générique ou associe un point commun à une direction orthogonale à la normale.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de 3 h 30 porte sur la ligne 15 Sud du Grand Paris Express et la gare Arcueil-Cachan. La partie commune (14 points, 2 h 30 indicatives) étudie l’intérêt de la ligne, l’empreinte carbone des parois moulées, l’éclairage des rames et les escaliers mécaniques. La partie spécifique SIN (6 points, 1 h indicative) étudie la transmission et l’affichage du nombre de passagers par voiture. Les deux parties sont indépendantes et se traitent sur des copies séparées.
@@ -66,7 +68,9 @@ $$\boxed{\Delta t = 39\ \mathrm{min}\ 15\ \mathrm{s}}$$
 
 #### Solution
 
-Avec deux trains de capacité $C$, la part $p$ de voyageurs en échange donne $n = 2Cp$ par paire d’arrêts. Cela représente $2 \times 1\,000 \times 0{,}20$, soit 400 voyageurs. Les deux plages de pointe du DT4 cumulent 240 min. Le nombre $N$ de paires de passages s’obtient en rapportant cette durée $T$ à l’intervalle $\Delta t$ de 2 min.
+Avec deux trains de capacité $C$, la part $p$ de voyageurs en échange donne $n = 2Cp$ par paire d’arrêts. Cela représente $2 \times 1\,000 \times 0{,}20$, soit 400 voyageurs.
+
+Les deux plages de pointe du DT4 cumulent 240 min. Le nombre $N$ de paires de passages s’obtient en rapportant cette durée $T$ à l’intervalle $\Delta t$ de 2 min.
 
 $$N = \frac{T}{\Delta t}$$
 
@@ -147,7 +151,7 @@ La ligne en pourcentage du DR1 indique **une réduction de 46,8 %** avec le CEM 
 
 #### Solution
 
-La réduction de 46,8 % porte sur les émissions liées au ciment. Dans le modèle des DT6 et DT7, à dosage identique et à empreinte inchangée pour les autres constituants, la réduction de l’empreinte des constituants du béton vaut $r_{\mathrm{béton}} = 0{,}98\,r$, soit **environ 45,8 %**. **L’exigence d’au moins 40 % est donc satisfaite pour le béton des parois moulées dans ce modèle.**
+La réduction de 46,8 % porte sur les émissions liées au ciment. Dans le modèle des DT6 et DT7, à dosage identique et à empreinte inchangée pour les autres constituants, la réduction de l’empreinte des constituants du béton vaut $r_{\text{béton}} = 0{,}98\,r$, soit **environ 45,8 %**. **L’exigence d’au moins 40 % est donc satisfaite pour le béton des parois moulées dans ce modèle.**
 
 ## Partie 3 — Comment réduire l’énergie consommée par l’éclairage d’un train ?
 
@@ -186,7 +190,7 @@ $\boxed{E_{\mathrm{constant}} \simeq 42{,}46\ \mathrm{kWh}\ \text{par jour}}$
 
 #### Solution
 
-Dans le DR3, on teste d’abord l’ouverture des portes. Les trois autres blocs sont atteints lorsque le premier test donne « Non ». Les niveaux à inscrire sont les suivants.
+Dans le DR3, on teste d’abord l’ouverture des portes. Si le premier test donne « Non », l’horaire détermine lequel des trois autres blocs est exécuté. Les niveaux à inscrire sont les suivants.
 
 | Branche « Oui » du DR3 | Éclairages latéraux | Éclairages centraux | Seuils de porte |
 | --- | ---: | ---: | ---: |
@@ -353,7 +357,7 @@ $$t = \frac{104}{5\,500}\ \mathrm{s}$$
 
 #### Solution
 
-**Le réseau propriétaire satisfait les deux critères dans le modèle du DTS2.** Les 16,1 km se situent dans sa plage de portée typique annoncée de 15 à 20 km et les 18,9 ms calculées sont inférieures à 20 ms. Les autres technologies proposées ont une portée annoncée d’au plus 10 km.
+**Seul le réseau propriétaire peut satisfaire les deux critères d’après le DTS2.** Les 16,1 km se situent dans sa plage de portée typique annoncée de 15 à 20 km et les 18,9 ms calculées sont inférieures à 20 ms. Il faut vérifier que la portée effective atteint au moins 16,1 km, car 15 km ne suffiraient pas. Les autres technologies proposées ont une portée annoncée d’au plus 10 km.
 
 ## Partie B — Comment communiquer au sein du réseau informatique ?
 
@@ -405,11 +409,13 @@ Le préfixe `/27` laisse cinq bits d’hôte. En retranchant l’adresse de rés
 
 Le nombre de passagers est entier. L’orange comprend donc les valeurs de 50 à 100 incluses et le rouge commence à 101. La fonction utilise `imageElement`, déjà défini dans le DRS3.
 
+À la ligne 30 du DRS3, `else if ((` ouvre deux parenthèses. On inscrit `50)` dans la case qui suit `>=` pour fermer la première comparaison.
+
 ```javascript
 function changerCouleurVoiture(nombreDePersonnes) {
     if (nombreDePersonnes < 50) {
         imageElement.src = "voiture1.jpg";
-    } else if (nombreDePersonnes >= 50 && nombreDePersonnes < 101) {
+    } else if ((nombreDePersonnes >= 50) && nombreDePersonnes < 101) {
         imageElement.src = "voiture2.jpg";
     } else if (nombreDePersonnes >= 101) {
         imageElement.src = "voiture3.jpg";

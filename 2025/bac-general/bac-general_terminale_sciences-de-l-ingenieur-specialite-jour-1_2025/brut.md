@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 h 30. Les deux parties sont à traiter sur des copies séparées. La partie sciences de l’ingénieur (2 h 30 indicatives) étudie l’autonomie, la stabilité et l’enregistrement vidéo d’un drone sous-marin. Les documents réponses DR1 à DR3 l’accompagnent. La partie sciences physiques (1 h indicative) traite de la diffraction par un brin d’archet et du mouvement de l’exoplanète Kepler-1658b.
@@ -119,7 +121,9 @@ $$
 P e_x\vec y-P e_y\vec x=\vec 0
 $$
 
-Les composantes selon $\vec y$ et $\vec x$ s’annulent, avec $P>0$. On en déduit $e_x=0$ et $e_y=0$. **Pour l’équilibre dans la position verticale, $G$ et $C$ doivent être sur la même verticale et les deux forces doivent se compenser.** Pour que cet équilibre soit stable en tangage et en roulis, $G$ doit se trouver sous $C$, avec $e_z>0$. Une petite inclinaison crée alors un couple de rappel.
+Les composantes selon $\vec y$ et $\vec x$ s’annulent, avec $P>0$. On en déduit $e_x=0$ et $e_y=0$.
+
+**Pour l’équilibre dans la position verticale, $G$ et $C$ doivent être sur la même verticale et les deux forces doivent se compenser.** Pour que cet équilibre soit stable en tangage et en roulis, $G$ doit se trouver sous $C$, avec $e_z>0$. Une petite inclinaison crée alors un couple de rappel.
 
 ### Q1.8
 
@@ -185,7 +189,7 @@ On obtient 49 766 400 bits, **environ 50 millions de bits**.
 
 #### Solution
 
-Le codage répartit les 24 bits du pixel entre les trois composantes rouge, verte et bleue. Chaque composante a donc **8 bits**. Un mot de 8 bits possède $2^8$ configurations, soit **256 niveaux d’intensité par couleur**, de 0 à 255.
+Le codage RVB usuel répartit les 24 bits du pixel à parts égales entre les trois composantes rouge, verte et bleue. Chaque composante a donc **8 bits**. Un mot de 8 bits possède $2^8$ configurations, soit **256 niveaux d’intensité par couleur**, de 0 à 255.
 
 ### Q1.14
 
@@ -322,7 +326,9 @@ L’écart représente moins d’une incertitude-type. **Le diamètre mesuré du
 
 #### Solution
 
-Le point $P$ est sur un **cercle de centre $E$ et de rayon $r$**. Pour le sens de parcours choisi ci-dessous, $\vec u_t$ est tangent au cercle en $P$ et dirigé vers le haut. La flèche horizontale issue de $P$ représente $\vec u_n$, dirigé vers $E$.
+Le point $P$ est sur un **cercle de centre $E$ et de rayon $r$**.
+
+Pour le sens de parcours choisi ci-dessous, $\vec u_t$ est tangent au cercle en $P$ et dirigé vers le haut. La flèche horizontale issue de $P$ représente $\vec u_n$, dirigé vers $E$.
 
 ```text
                          ↑ u_t

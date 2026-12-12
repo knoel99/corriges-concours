@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de cinéma et audiovisuel du 17 juin 2025 dure **3 h 30**. La calculatrice et le dictionnaire sont interdits. La partie commune vaut **10 points**. Elle demande une analyse précise et argumentée d’un extrait de *La Bague qui tue*, épisode 2 de la série *Irma Vep* d’Olivier Assayas (2022), de **00:03:18 à 00:06:32**, soit 3 min 14 s.
@@ -12,21 +14,21 @@ La deuxième partie vaut **10 points**. Le candidat traite **une seule option**.
 
 Une répartition possible est de prévoir environ 1 h 35 pour l’analyse, 1 h 45 pour l’option choisie et 10 min pour la relecture, en tenant compte des conditions de projection. Pour le sujet A, anticiper le temps nécessaire au découpage. Pour le sujet B, repérer dans le dossier une décision de fabrication ou un indice visuel exploitable par document avant de composer le plan.
 
-La vidéo de la partie commune est absente des sources locales. Les données établies par l’énoncé permettent d’analyser la situation dramatique. Les relevés de plans et de sons demandent un visionnage. Pour le sujet B, les deux images du document 4 sont lisibles à la page 4 du PDF.
+La vidéo de l’extrait est absente des sources locales. Le séquencier de Réseau Canopé et les sous-titres de l’épisode permettent de situer les actions, les répliques et plusieurs sons. Le détail du découpage reste à vérifier au visionnage. Pour le sujet B, les deux images du document 4 sont lisibles à la page 4 du PDF.
 
 ## Première partie — Analyse
 
 ### Analyse du sujet
 
 > [!INDICATION]
-> Situez la séquence dans l’épisode. Repérez dans l’énoncé le lieu et la fonction de chaque interlocutrice.
+> Repérez le travail en cours au début de la séquence. À quel moment intervient la conversation mentionnée dans le sujet A ?
 
 > [!INDICATION]
 > Au visionnage, relevez à quels moments le cadre ou le son déplace votre attention d’une interlocutrice vers l’autre.
 
 #### Solution
 
-Le passage est borné par deux timecodes. L’étude doit donc porter sur cette unité de 3 min 14 s au sein de l’épisode 2. La consigne du sujet A confirme la situation de départ, une conversation entre Mira et son agente dans la loge. La demande d’introduire René en observateur appartient à l’exercice de réécriture.
+Le passage est borné par deux timecodes. L’étude doit donc porter sur cette unité de 3 min 14 s au sein de l’épisode 2. La conversation mentionnée dans le sujet A occupe la fin du passage. Il faut aussi analyser les essais de maquillage en costume et le trajet de Mira vers sa loge. La demande d’introduire René en observateur appartient à l’exercice de réécriture.
 
 Une **analyse de séquence** relie un indice sensible à une interprétation. Dans un dialogue, l’échelle des plans et leur durée distribuent l’attention. Le visage choisi à l’image peut appartenir à la personne qui parle ou à celle qui écoute. Une voix dont la source demeure dans l’espace de la scène peut continuer **hors champ**, c’est-à-dire en dehors des limites du cadre. Ces sollicitations de l’œil et de l’oreille importent autant que la teneur des répliques.
 
@@ -36,57 +38,59 @@ Une **analyse de séquence** relie un indice sensible à une interprétation. Da
 ### Problématique
 
 > [!INDICATION]
-> Interrogez l’intérêt dramatique de faire place à une agente dans une pièce réservée à l’actrice, au sein d’une série qui met en scène un tournage.
+> Comparez ce que les membres de l’équipe demandent à Mira au début du passage avec ce que lui propose ensuite son agente.
 
 #### Solution
 
-**Comment la conversation de loge fait-elle du travail de l’actrice et de sa place dans le monde du cinéma un enjeu de récit ?**
+**Comment le passage des essais en costume à l’échange avec son agente révèle-t-il la marge de liberté de Mira dans le choix de ses rôles ?**
 
-La question relie le lieu, la relation entre les personnages et le point de vue du spectateur sur la fabrication du film. Elle permet d’examiner le passage de la préparation du rôle aux relations professionnelles qui entourent l’actrice. Une autre formulation serait « Que révèle le détour par la loge de la place de Mira dans le film en train de se faire ? »
+La question relie le lieu, la relation entre les personnages et le point de vue du spectateur sur la fabrication du film. Elle permet d’examiner le passage de la préparation du rôle aux relations professionnelles qui entourent l’actrice. Une autre formulation serait « Qui décide de l’image de Mira, du plateau à la loge ? »
 
 ### Plan détaillé
 
-La progression va de l’espace concret de la loge à la relation que l’agente y introduit, puis à la fonction de la scène dans le récit du tournage. Les axes donnent un ordre à l’argumentation. Les moments précis de l’extrait doivent fournir la preuve de chaque interprétation formelle.
+La progression va des essais devant la caméra au retour en loge, puis à l’appel qui remet en cause le tournage. Les axes donnent un ordre à l’argumentation. Les moments précis de l’extrait doivent fournir la preuve de chaque interprétation formelle.
 
-#### Partie I — La loge, un lieu de travail dans les coulisses
+#### Partie I — Les essais, entre réglage technique et jeu de l’actrice
 
 > [!INDICATION]
-> Définissez la fonction d’une loge. Cherchez ensuite comment le cadre et les déplacements rendent cet espace lisible dans la scène.
+> Repérez les consignes données à Mira. Que vous font-elles regarder ? À quel moment le mouvement de l’actrice surprend-il celui qui la filme ?
 
 ##### Solution
 
-- **I.1 — Lier le lieu à la préparation du rôle.** La loge est un espace réservé à l’actrice au sein du tournage. Elle est associée aux moments de préparation et d’attente. Le dialogue donne une durée propre à ce temps du travail, habituellement en marge des prises.
-- **I.2 — Construire la preuve par l’observation du lieu.** Au visionnage, repérez à quel moment vous identifiez la pièce et à partir de quels indices. L’arrière-plan, les seuils visibles et la place des interlocutrices dans l’image et le son peuvent préciser la façon dont la série donne au spectateur accès à cet espace.
-- *Transition* — L’intérêt de la loge tient aussi à l’interlocutrice de Mira. L’agente relie le travail en cours à un ensemble plus vaste d’engagements professionnels.
+- **I.1 — Écouter les indications du directeur de la photographie.** La demande de silence et le bip de la caméra marquent l’entrée dans l’essai. Jérémie demande à Mira de s’approcher pour un très gros plan, puis de marcher pour tester les effets de la lumière sur la combinaison noire. Sa voix guide notre regard du visage au corps en mouvement.
+- **I.2 — Repérer un effet de jeu dans l’essai.** Jérémie signale qu’il a perdu Mira et lui demande de se rapprocher. L’incident prête à sourire. Avant même de jouer une scène des *Vampires*, l’actrice se dérobe déjà au cadre comme pourrait le faire la voleuse qu’elle incarne. La **mise en abyme du tournage** permet d’observer ensemble la figure d’Irma et le travail nécessaire pour la filmer.
+- *Transition* — À quel moment l’essai se termine-t-il pour Mira ? Après le signal de fin de prise, il reste encore une photographie à faire.
 
-#### Partie II — Mira et son agente, deux positions dans l’échange
+#### Partie II — Du plateau à la loge, le retour à la vie de l’actrice
 
 > [!INDICATION]
-> Repérez qui prend l’initiative, qui répond et à quel moment une réaction modifie l’attention du spectateur.
+> Suivez le changement de sujet de conversation pendant le déplacement de Mira. Que révèle-t-il des conditions du tournage ?
 
 ##### Solution
 
-- **II.1 — Rapprocher deux formes de représentation.** Mira prête un corps à un personnage. L’agente représente les intérêts professionnels de Mira. La conversation donne une place au métier de l’actrice au-delà de son seul jeu devant la caméra.
-- **II.2 — Établir le rapport de forces à partir de l’échange.** L’initiative d’une question, une pause, une interruption ou la durée accordée à une réaction peuvent éclairer ce rapport. Si l’image reste sur Mira pendant une réplique de l’agente, par exemple, on pourra se demander de quelle manière le jeu de Mira infléchit le sens de la parole entendue. L’attribution de l’initiative à l’une des femmes demande des indices convergents.
-- *Transition* — La répartition de la parole et de l’attention place à son tour le spectateur dans une certaine relation au travail de Mira.
+- **II.1 — Passer du modèle à l’interprète.** Le déclic de la dernière photo ponctue la séance. L’évocation de Musidora invite à juger la ressemblance avec l’actrice du muet. Quand on lui retire sa cagoule, Mira évoque la chaleur. Ce détail fait sentir au spectateur ce que coûte à l’interprète le port d’un costume devenu célèbre.
+- **II.2 — Relier les lieux par le dialogue.** En chemin vers la loge, la conversation porte sur la difficulté d’obtenir une suite convenable pour Mira. Aux soins apportés à son image répondent les économies sur son hébergement. La loge est un espace réservé à l’actrice au sein du tournage. Mais les trois appels de Zelda rappellent que, même ici, d’autres personnes disposent de son temps.
+- *Transition* — Mira voudrait remettre sa réponse au lendemain. Elle finit par rappeler son agente. La tonalité de l’appel introduit un second espace dans la scène.
 
-#### Partie III — Le récit donne accès à l’envers du tournage
+#### Partie III — L’échange avec Zelda, deux conceptions du métier
 
 > [!INDICATION]
-> Distinguez les aventures que l’équipe est en train d’adapter et la situation à laquelle la série donne accès dans ce passage.
+> Distinguez le lieu d’où parle chaque femme et l’information dont elle dispose. Relevez les arguments de l’agente et les questions de Mira.
 
 ##### Solution
 
-- **III.1 — Distinguer les niveaux de fiction.** Assayas raconte le travail d’une équipe qui adapte *Les Vampires*. Le titre *La Bague qui tue* rattache l’épisode à Feuillade. L’entretien donne accès aux conditions contemporaines dans lesquelles le personnage d’Irma peut être incarné. La **mise en abyme du tournage** désigne ici la présence, dans la fiction d’Assayas, d’une autre fiction dont on suit la fabrication.
-- **III.2 — Relier le montage de l’extrait à cet accès aux coulisses.** Comparez la première et la dernière situation perceptible dans les bornes données. Un changement d’attention vers le visage de Mira, une modification du rythme ou un silence final auraient chacun une portée différente. Le relevé permet de préciser ce que la conversation a changé pour les personnages ou pour le spectateur.
+- **III.1 — Rapprocher deux formes de représentation.** Mira prête un corps à un personnage. L’agente représente les intérêts professionnels de Mira. La tonalité de l’appel fait écho au bip qui ouvrait l’essai. L’équipe avait demandé le silence autour de Mira. Cette fois, la tablette fait entrer dans la loge la voix de Zelda depuis Los Angeles. Zelda annonce l’arrêt du tournage à cause des difficultés à assurer René. C’est son point de vue. L’extrait laisse en suspens le sort de la production.
+- **III.2 — Établir le rapport de forces à partir de l’échange.** Quand Mira se plaint de toujours jouer la petite amie du héros, Zelda réplique que cette fois la compagne du Surfeur d’argent lui succédera. Mira reformule l’offre deux fois, d’abord en interrogeant son agente, puis en parlant d’elle à la troisième personne. Ce changement de destinataire donne une dimension comique à sa surprise.
+- **III.3 — Faire entendre deux priorités.** Zelda fait miroiter un cachet exceptionnel. Mira demande qui réalisera le film, et Zelda a oublié son nom. Le contraste est d’autant plus frappant que, dans le cas du tournage français, le sort du réalisateur engage celui de toute l’équipe. Après un soupir de Mira, Zelda lui promet de veiller au paiement de son cachet même si *Irma Vep* ne se fait pas. L’ironie de cette consolation se mesure à l’énergie que l’actrice vient de dépenser pour incarner Irma.
 
 ### Références et exemples
 
 | Appui | Ce qu’il permet d’établir | Exploitation |
 |---|---|---|
 | *Irma Vep*, épisode 2, *La Bague qui tue*, 2022, 00:03:18–00:06:32 | Identification et bornes du passage. | Citer ces repères dans l’introduction et choisir des exemples à l’intérieur des bornes. |
-| Conversation de Mira avec son agente dans la loge, attestée par la consigne du sujet A | Lieu, interlocutrices et relation professionnelle. | Fonder les deux premiers axes sur l’espace et la situation d’échange. |
-| *Les Vampires*, Louis Feuillade, 1915–1916 | Le sérial adapté dans la fiction d’Assayas, dont elle reprend le titre d’épisode. | Situer brièvement le tournage enchâssé et revenir au rôle de la loge dans le passage. |
+| Essais de maquillage et trajet jusqu’à la loge | Consignes de Jérémie, combinaison, évocation de Musidora, hébergement de Mira. | Dans les deux premiers axes, passer du travail sur l’image aux conditions de travail de l’actrice. |
+| Appel de Mira à Zelda depuis la loge | Deux lieux reliés par la tablette et deux projets concurrents. | Dans le troisième axe, comparer les arguments de Zelda et les questions de Mira. |
+| *Les Vampires*, Louis Feuillade, 1915–1916 | Le sérial adapté dans la fiction d’Assayas, dont elle reprend le titre d’épisode. | Situer le tournage enchâssé et expliquer la référence à Musidora pendant les essais. |
 
 Pour constituer les preuves de mise en scène au visionnage, on peut utiliser cette grille.
 
@@ -100,13 +104,13 @@ Pour constituer les preuves de mise en scène au visionnage, on peut utiliser ce
 ### Introduction et conclusion rédigées
 
 > [!INDICATION]
-> Situez d’abord le passage dans le dispositif de la série. Dans la dernière phrase du devoir, revenez à l’effet produit par la situation de loge.
+> Situez d’abord le passage dans le dispositif de la série. Dans la dernière phrase du devoir, revenez au trajet parcouru par Mira entre les essais et la fin de l’appel.
 
 #### Solution
 
-**Introduction.** Dans *Irma Vep*, une actrice étrangère, Mira, arrive à Paris pour jouer dans une nouvelle version des *Vampires* de Louis Feuillade. Le passage de 00:03:18 à 00:06:32 du deuxième épisode, *La Bague qui tue*, donne accès à une conversation entre Mira et son agente dans la loge. Ce lieu inscrit l’échange dans les coulisses de la production et permet de saisir Mira à un autre moment de son travail que celui où elle joue devant la caméra. L’espace de la loge, la relation professionnelle des interlocutrices et leur place dans le récit éclairent ce déplacement.
+**Introduction.** Dans *Irma Vep*, une actrice étrangère, Mira, arrive à Paris pour jouer dans une nouvelle version des *Vampires* de Louis Feuillade. Le passage de 00:03:18 à 00:06:32 du deuxième épisode, *La Bague qui tue*, s’ouvre sur des essais de maquillage en costume. Depuis sa loge parisienne, Mira appelle son agente Zelda, qui se trouve à Los Angeles. Entre ces deux moments, le spectateur passe d’une question de cinéma à une autre. Comment filmer Mira en Irma Vep ? Pourra-t-elle seulement tenir ce rôle ?
 
-**Conclusion.** La conversation de loge fait du temps des coulisses un temps de récit à part entière. Le lieu noue le travail du rôle et celui de la carrière. L’agente, par sa seule fonction dans l’échange, donne une place au réseau professionnel dont dépend la présence de l’actrice sur le plateau.
+**Conclusion.** Du plateau à la loge, Mira passe des indications de Jérémie aux injonctions de Zelda. Elle se prête au jeu de la caméra, mais résiste au rôle que son agente lui destine. En lui faisant demander qui réalisera le film, Assayas lui donne voix au chapitre sur la fabrication de son image.
 
 ### Pièges à éviter
 
@@ -118,7 +122,7 @@ Pour constituer les preuves de mise en scène au visionnage, on peut utiliser ce
 
 ### Bilan
 
-Le lieu et la fonction des interlocutrices permettent de dégager une première interprétation. Pour la préciser, retenez quelques événements sensibles de la scène et reliez-les à la façon dont le spectateur perçoit l’échange.
+Pour chaque étape, reliez un événement perceptible à l’évolution de la situation. Les consignes de Jérémie, le déclic de l’appareil photo et la voix de Zelda sur la tablette donnent trois repères pour suivre le passage du travail de l’image à la négociation d’un rôle.
 
 ## Sujet A — Réécriture
 
@@ -129,7 +133,7 @@ Le lieu et la fonction des interlocutrices permettent de dégager une première 
 
 #### Solution
 
-Le point de départ reste la conversation en loge. La modification obligatoire est que **René Vidal espionne l’échange**. Il faut matérialiser sa position clandestine et sa possibilité d’écouter. La note d’intention expose l’effet recherché sur le spectateur. Le fragment de découpage le rend réalisable en indiquant où se trouvent les personnages, ce que cadre chaque plan et ce qui s’entend.
+Le point de départ est l’appel de Mira à Zelda depuis la loge. Le face-à-face imaginé ici est un choix de réécriture. La modification obligatoire est que **René Vidal espionne l’échange**. Il faut matérialiser sa position clandestine et sa possibilité d’écouter. La note d’intention expose l’effet recherché sur le spectateur. Le fragment de découpage le rend réalisable en indiquant où se trouvent les personnages, ce que cadre chaque plan et ce qui s’entend.
 
 **Rappel de cours.** Le **découpage** prévoit la succession des plans, leur échelle et leur contenu. Le **point d’écoute** désigne la position depuis laquelle la bande-son laisse entendre une action. Passer d’une voix proche à une voix atténuée peut déplacer ce point d’écoute et modifier l’information disponible pour le personnage ou le spectateur.
 
@@ -151,7 +155,7 @@ Le premier plan présente au spectateur les deux projets de tournage et leur con
 
 #### Solution
 
-Je conserve l’entretien entre Mira et son agente dans la loge. Dans ma réécriture, l’agente vient proposer à Mira un autre tournage, à Londres, dont une date coïncide avec une répétition du film de René. Mira compte maintenir la répétition. René arrive pour lui parler, entend les voix et s’arrête. Il se place contre le mur dans le couloir, près de la porte entrebâillée, à l’abri des regards. Le bruit d’un chariot lui dérobe le début d’une question. Il entend les mots qui restent et les rapporte à sa propre répétition. Il s’éloigne avant la réponse de Mira.
+Je reprends la conversation qui suit les essais en costume. Je transforme l’appel sur tablette en un face-à-face dans la loge pour que René puisse entendre les deux voix par la porte. Dans ma réécriture, l’agente vient proposer à Mira un autre tournage, à Londres, dont une date coïncide avec une répétition du film de René. Mira compte maintenir la répétition. René arrive pour lui parler, entend les voix et s’arrête. Il se place contre le mur dans le couloir, près de la porte entrebâillée, à l’abri des regards. Le bruit d’un chariot lui dérobe le début d’une question. Il entend les mots qui restent et les rapporte à sa propre répétition. Il s’éloigne avant la réponse de Mira.
 
 Je veux que le spectateur puisse comprendre la méprise au moment où elle se produit. Le premier plan présente les deux projets et rend visible la porte. Une fois la caméra dans le couloir, la cloison et la distance atténuent les voix. Le chariot passe au moment où l’agente nomme Londres, puis son bruit diminue assez vite pour laisser la fin de la phrase intelligible. Le regard de René vers sa feuille de service suffit à indiquer l’interprétation qu’il en tire. Le retour dans la loge rétablit des voix proches et fait entendre la décision de Mira. La comédie naît de l’avance du spectateur sur René. Je confie le rythme aux pas, aux roues et au froissement du papier. Le doute laisse une trace lisible lorsque René écrit sur sa feuille dans le dernier plan.
 
@@ -187,7 +191,7 @@ Je veux que le spectateur puisse comprendre la méprise au moment où elle se pr
 
 ### Présentation du sujet
 
-L’essai répond à la question « En quoi la réalisation de la série Irma Vep construit-elle un dialogue entre passé et présent ? » Le dossier comporte deux entretiens avec Assayas, un extrait de la bible de la série et une comparaison de deux images. Le questionnement « Un cinéaste au travail » invite à relier le sens de la série aux choix effectués en l’écrivant, en la jouant, en la tournant et en assemblant ses images.
+L’essai répond à la question « En quoi la réalisation de la série Irma Vep construit-elle un dialogue entre passé et présent ? » Le dossier comporte deux entretiens avec Assayas, un extrait de la bible de la série et une comparaison de deux images. Le programme limitatif de la session 2025 porte sur les trois premiers épisodes. Le questionnement « Un cinéaste au travail » invite à relier le sens de la série aux choix effectués en l’écrivant, en la jouant, en la tournant et en assemblant ses images.
 
 ### Analyse du sujet
 
@@ -244,18 +248,18 @@ La première partie montre comment des matériaux anciens sont réorganisés. La
 
 - **II.1 — Maintenir le jeu entre vedette et personnage.** En 1996, Maggie Cheung joue une version fictionnelle de Maggie Cheung. En 2022, Alicia Vikander joue Mira, qui incarne à son tour Irma Vep. La bible (document 2) explique l’intérêt de faire travailler la renommée de l’interprète dans le récit, jusque dans ses effets comiques. La différence de nom fixe une distinction dans le dispositif. Le public peut reconnaître une présence de vedette internationale et suivre les choix d’une actrice fictive.
 - **II.2 — Observer le travail de l’interprétation.** Jean-Pierre Léaud et Vincent Macaigne tiennent successivement le rôle de René Vidal. Cet exemple permet de développer le propos de la bible qui fait du scénario un point de départ. La réapparition d’un même personnage passe par un corps, une voix et un jeu différents. Assayas reprend des rôles et leur trouve de nouveaux interprètes.
-- **II.3 — Rendre lisibles les contraintes contemporaines.** Le document 3 nomme les agents, les marques de mode et la visibilité sur Internet. Ce sont des aspects du présent du cinéma que la série peut dramatiser à partir du même point de départ qu’en 1996. La conversation de loge de l’épisode 2 donne un exemple de la place de l’agente dans le quotidien professionnel de Mira. Le contenu précis des répliques demande le visionnage de l’extrait.
+- **II.3 — Rendre lisibles les contraintes contemporaines.** Le document 3 nomme les agents, les marques de mode et la visibilité sur Internet. Ce sont des aspects du présent du cinéma que la série peut dramatiser à partir du même point de départ qu’en 1996. Dans l’épisode 2, Zelda tente de détourner Mira de la reprise des *Vampires* au profit d’une nouvelle version du *Surfeur d’argent*. L’ironie du rapprochement tient à ce que les deux projets réinventent une figure du passé, mais n’ont pas la même valeur marchande aux yeux de l’agente.
 - *Transition* — Le passage entre les époques se lit dans le travail des corps et des voix. Il se donne également à voir dans la silhouette du personnage, que la série fait circuler depuis l’imagerie du muet.
 
-#### Partie III — Donner une nouvelle présence au masque et à la silhouette
+#### Partie III — Donner une nouvelle présence à la silhouette d’Irma
 
 > [!INDICATION]
 > Comparez l’échelle des figures, leur nombre, les couleurs et le fond des images du document 4. Reliez un élément conservé à un changement de fonction.
 
 ##### Solution
 
-- **III.1 — Comparer deux images qui présentent une œuvre au public.** Maurice Harford répète trois fois une tête masquée sur fond clair. Les points d’interrogation rouges et l’insistance des questions sous les figures associent le visage caché à l’enquête. Stéphane Manel isole une silhouette noire en pied sur fond bleu. Sa posture, avec une jambe pliée, et la ligne basse des toits lui donnent l’apparence d’un corps suspendu dans l’espace urbain. Le visage masqué reste un trait reconnaissable. Son inscription dans une autre composition renouvelle l’attente du spectateur.
-- **III.2 — Suivre le motif dans la fiction.** Le costume sombre qu’associe l’histoire du cinéma à Musidora revient avec Mira. La série lui donne un pouvoir fantastique lorsque Mira, en costume, traverse des murs. Ce passage donne une portée concrète aux propos du document 3 sur les fantômes du passé du cinéma. Une figure de l’œuvre tournée agit désormais dans le monde de l’actrice qui l’interprète.
+- **III.1 — Comparer deux images qui présentent une œuvre au public.** Maurice Harford répète trois fois une tête masquée sur fond clair. Les points d’interrogation rouges et l’insistance des questions sous les figures associent le visage caché à l’enquête. Stéphane Manel isole une silhouette noire en pied sur fond bleu. Sa posture, avec une jambe pliée, et la ligne basse des toits lui donnent l’apparence d’un corps suspendu dans l’espace urbain. Chez Harford, la cagoule ne laisse voir que les yeux. Chez Manel, elle encadre un visage découvert, bleu clair. La tête masquée invitait à deviner une identité. Le corps en équilibre invite aussi à imaginer le geste qui va suivre.
+- **III.2 — Suivre le motif dans la fiction.** Le costume sombre qu’associe l’histoire du cinéma à Musidora revient avec Mira. Dans l’épisode 1, l’essayage de la combinaison fait passer des photographies de Musidora au geste de Mira qui, vêtue de noir, dérobe une carte bancaire dans un bureau. Le modèle ancien inspire à l’actrice la conduite de la voleuse jusque dans les coulisses. Ce passage donne une portée concrète aux propos du document 3 sur les fantômes du passé du cinéma. Une figure de l’œuvre tournée agit désormais dans le monde de l’actrice qui l’interprète.
 - **III.3 — Situer le travail graphique dans celui de la réalisation.** L’affiche imprimée et le générique relèvent de deux manières d’annoncer des aventures à un public. Le travail de Manel fait passer une image du patrimoine cinématographique dans la présentation d’une série contemporaine. La collaboration autour du générique prolonge le travail d’Assayas sur les extraits et sur les acteurs.
 
 ### Références et exemples
@@ -278,7 +282,7 @@ La première partie montre comment des matériaux anciens sont réorganisés. La
 
 **Introduction.** En 2022, Olivier Assayas reprend dans la série *Irma Vep* une situation qu’il avait mise en scène dans son film homonyme de 1996. Une actrice étrangère arrive à Paris pour incarner Irma Vep, personnage du sérial muet *Les Vampires*, réalisé par Louis Feuillade en 1915–1916. Cet emboîtement de reprises lie trois moments de l’histoire du cinéma et trois manières de produire des images. Le dialogue tient à ce que le passé fournit des formes que la série transforme, tandis que le tournage contemporain se révèle à leur contact. Il se construit par la réorganisation du sérial, par la reprise du film de 1996 et par la circulation d’une figure du cinéma muet dans le présent de Mira.
 
-**Conclusion.** La réalisation d’*Irma Vep* donne au passé une prise sur le présent du cinéma. Assayas recompose l’intrigue du sérial, met le dispositif de 1996 à l’épreuve de nouveaux interprètes et donne au masque d’Irma une vie graphique et narrative contemporaine. Le dialogue se lit dans les décisions d’un cinéaste au travail et dans la contribution de celles et ceux qui font exister ces images avec lui.
+**Conclusion.** La réalisation d’*Irma Vep* donne au passé une prise sur le présent du cinéma. Assayas recompose l’intrigue du sérial, met le dispositif de 1996 à l’épreuve de nouveaux interprètes et donne à la silhouette d’Irma une vie graphique et narrative contemporaine. Le dialogue se lit dans les décisions d’un cinéaste au travail et dans la contribution de celles et ceux qui font exister ces images avec lui.
 
 ### Pièges à éviter
 
@@ -293,7 +297,7 @@ La première partie montre comment des matériaux anciens sont réorganisés. La
 
 ### Bilan
 
-Chaque document devient probant lorsqu’il éclaire une opération et un exemple. Reliez le montage à la continuité des fragments, la bible au jeu des interprètes, l’entretien de 2022 au milieu professionnel de Mira et la comparaison d’images au devenir de la silhouette masquée. Cette méthode s’applique aussi à une étude de remake ou d’adaptation.
+Chaque document devient probant lorsqu’il éclaire une opération et un exemple. Reliez le montage à la continuité des fragments, la bible au jeu des interprètes, l’entretien de 2022 au milieu professionnel de Mira et la comparaison d’images à la transformation de la silhouette en noir. Cette méthode s’applique aussi à une étude de remake ou d’adaptation.
 
 ## Bilan
 

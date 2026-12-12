@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2026 dure 3 h 30. Le dictionnaire unilingue non encyclopédique est autorisé. Le candidat choisit le sujet 1 ou le sujet 2 et indique son numéro sur la copie. Il rédige une synthèse en anglais d’environ 500 mots à partir des documents A, B et C du sujet choisi (16 points), puis traduit en français le passage imposé (4 points). Un plan possible est proposé pour chaque sujet.
@@ -72,7 +74,7 @@ Chaque visuel donne une idée du spectacle. Les lunettes de soleil du personnage
 
 La signature irrégulière au dos d’un carton de quincaillerie et le surnom « Bill » donnent au voyage dans le temps un cadre comique et quotidien. Le dialogue fait découvrir à Robertson un auteur admiré qui peine à comprendre les expressions modernes et les allusions postérieures à 1600. Shakespeare raconte, par l’intermédiaire de Welch, comment il a retravaillé une intrigue ancienne pour *Hamlet*. Robertson compare ce travail au polissage d’un miroir de télescope.
 
-Welch inscrit Shakespeare sous un nom d’emprunt pour qu’il découvre le regard de la postérité. La chute révèle que Robertson l’a recalé dans son cours sur l’œuvre du dramaturge. Ce paradoxe donne à la nouvelle sa portée satirique.
+Welch inscrit Shakespeare sous un nom d’emprunt pour qu’il découvre le regard de la postérité. Dans « courses in Shakespeare », le nom désigne l’œuvre étudiée. Dans la question incrédule de Robertson, il désigne l’élève. Le professeur se demande si l’alcool suffit à expliquer le récit de Welch, car il commence à se souvenir d’un homme chauve au parler singulier. La chute révèle que Robertson l’a recalé dans son cours sur l’œuvre du dramaturge. Ce paradoxe donne à la nouvelle sa portée satirique.
 
 ### Document C — Sujet 2 — Andrew Emery, « Shakespeare: How do I compare thee to hip-hop? », *The Guardian*, avril 2009
 
@@ -204,7 +206,7 @@ The workshop shows how making the work accessible can lead audiences to reshape 
 #### Solution
 
 - **III.1 — Toute reprise engage des choix.** Les visuels des pièces promettent des expériences distinctes aux spectateurs. Dans la nouvelle, *Hamlet* procède lui aussi du remaniement d’un récit existant. La réplique sur le miroir de télescope fait ressortir le travail qu’une telle adaptation exige.
-- **III.2 — Adapter une œuvre étend le cercle des participants.** Le test des cartes donne aux adolescents une tâche d’écoute et d’interprétation. En récrivant le sonnet, ils prennent des décisions de rythme et de formulation. Le projet d’Akala donne à cet apprentissage une portée plus large, la confiance en ses possibilités.
+- **III.2 — Adapter une œuvre étend le cercle des participants.** Les adolescents lisent les vers imprimés sur les cartes et tentent de les attribuer à Shakespeare ou à un rappeur. En récrivant le sonnet, ils prennent des décisions de rythme et de formulation. Le projet d’Akala donne à cet apprentissage une portée plus large, la confiance en ses possibilités.
 
 ## Traduction en français
 
@@ -243,7 +245,7 @@ Nos rencontres ont été très cordiales, bien que la barrière de la langue les
 ## Pièges à éviter
 
 > [!PIEGE]
-> Sujet 1. Résumer la rencontre à une entente immédiate. Les visites de Dunbar se répètent avec des progrès lents, le regard de Jim interprète une partie de l’échange et l’accueil du garçon reste en suspens. Pour la traduction, vérifiez la nuance de *highly amicable* et celle de *greatly hampered* pour conserver les deux intensités de la concession.
+> Sujet 1. Résumer la rencontre à une entente immédiate. Dunbar reçoit trois visites et la communication progresse lentement. Jim interprète les gestes d’Ántonia et l’accueil du garçon reste en suspens. Pour la traduction, vérifiez la nuance de *highly amicable* et celle de *greatly hampered* pour conserver les deux intensités de la concession.
 
 > [!PIEGE]
 > Sujet 2. Traiter le verdict de Robertson comme une donnée biographique, ou les neuf participants de Hoxton comme un échantillon représentatif. Le premier élément relève de la fiction satirique, le second d’une observation locale. Pour la traduction, la borne finale est *Poor fellow*. La révélation qui suit dans le dossier sert à la synthèse.

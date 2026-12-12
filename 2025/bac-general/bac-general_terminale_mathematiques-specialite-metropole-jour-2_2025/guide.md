@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 18 juin 2025 dure quatre heures. Les quatre exercices sont obligatoires et l’usage d’une calculatrice en mode examen ou d’une calculatrice sans mémoire de type collège est autorisé. Les thèmes couvrent les probabilités, la géométrie dans l’espace et l’analyse, avec une étude de modèle dans le dernier exercice.
@@ -302,7 +304,7 @@ $$
 \overrightarrow{AC}=\begin{pmatrix}2\\-1\\0\end{pmatrix}
 $$
 
-Le vecteur $\overrightarrow{AC}$ est non nul et toute direction colinéaire à ce vecteur a une troisième coordonnée nulle. Comme celle de $\overrightarrow{AB}$ est $1$, les deux vecteurs déterminent bien les directions du plan $(ABC)$. Dans le repère orthonormé,
+Le vecteur $\overrightarrow{AC}$ est non nul et tout vecteur qui lui est colinéaire a une troisième coordonnée nulle. Comme celle de $\overrightarrow{AB}$ est $1$, les deux vecteurs déterminent bien les directions du plan $(ABC)$. Dans le repère orthonormé,
 
 $$
 \vec n\cdot\overrightarrow{AB}=2-6+4
@@ -491,23 +493,25 @@ Les quatre affirmations se traitent indépendamment. Pour une affirmation univer
 ### Q1
 
 > [!INDICATION]
-> Au numérateur et au dénominateur, faire apparaître le facteur $n$. Appliquer les règles sur la limite d’un quotient.
+> Diviser le numérateur et le dénominateur par $3^n$. Comparer à $1$ les raisons des suites géométriques obtenues.
 
 #### Solution
 
-Pour calculer la limite, on travaille avec $n\geq 1$ et on divise le numérateur et le dénominateur par $n$.
+Dans $u_n=\frac{1+5^n}{2+3^n}$, la division par $3^n$ fait apparaître le quotient $\frac{5^n}{3^n}=\left(\frac53\right)^n$. On obtient
 
 $$
-u_n=\frac{\frac1n+5}{\frac2n+3}
+u_n=\frac{\frac{1}{3^n}+\left(\frac53\right)^n}{\frac{2}{3^n}+1}
 $$
 
-Le terme $\frac1n$ tend vers $0$. Le dénominateur tend vers $3$, valeur non nulle, donc la règle du quotient s’applique.
+Les termes $\frac{1}{3^n}$ et $\frac{2}{3^n}$ tendent vers $0$. Comme $\frac53>1$, la puissance $\left(\frac53\right)^n$ tend vers $+\infty$.
+
+Le numérateur tend donc vers $+\infty$ et le dénominateur vers $1$. Par quotient,
 
 $$
-\boxed{\lim_{n\to+\infty}u_n=\frac53}
+\boxed{\lim_{n\to+\infty}u_n=+\infty}
 $$
 
-**L’affirmation 1 est vraie.**
+**L’affirmation 1 est fausse.**
 
 ### Q2
 
@@ -584,7 +588,7 @@ L’horizontale d’ordonnée $15$ coupe $C_d$ à une abscisse voisine de $2$. *
 ### Q2
 
 > [!INDICATION]
-> Regarder ce que devient la distance quand le temps augmente. Relever sur le graphique l’ordonnée vers laquelle la courbe se rapproche.
+> Regarder ce que devient la distance quand le temps augmente. Relever sur le graphique la valeur dont la distance se rapproche.
 
 #### Solution
 
@@ -742,10 +746,13 @@ $$
 
 Pour $t\geq 0$, $e^{-0{,}6t}$ est positif et $-6{,}2-0{,}6t$ est strictement négatif. Leur produit est strictement négatif sur le domaine. **La vitesse décroît strictement de $12\ \mathrm{m\,s^{-1}}$ vers $0$.**
 
-| $t$ | $0$ | | $+\infty$ |
-| --- | --- | --- | --- |
-| $v'(t)$ | | $-$ | |
-| $v(t)$ | $12$ | $\searrow$ | $0$ |
+$$
+\begin{array}{c|ccc}
+t & 0 & & +\infty \\ \hline
+v'(t) & & - & \\ \hline
+v(t) & 12 & \searrow & 0
+\end{array}
+$$
 
 ### Q2d
 
@@ -854,6 +861,6 @@ $$
 ## Bilan
 
 - **Probabilités** — Distinguer le poids d’une branche conditionnelle de la probabilité d’un chemin. Pour un seuil binomial, écrire le complément avec les bons entiers. Dans Bienaymé-Tchebychev, repérer d’abord la moyenne, l’écart au seuil et le sens de la borne.
-- **Géométrie** — Deux produits scalaires nuls avec des directions non colinéaires certifient un vecteur normal. Pour établir une projection, vérifier l’appartenance au plan et la perpendicularité. Quand un paramètre décrit un segment, contrôler son intervalle après la résolution.
+- **Géométrie** — Un vecteur non nul orthogonal à deux vecteurs non colinéaires d’un plan est normal à ce plan. Pour établir une projection, vérifier l’appartenance au plan et la perpendicularité. Quand un paramètre décrit un segment, contrôler son intervalle après la résolution.
 - **Suites et fonctions** — Dans une récurrence, écrire la propriété au rang suivant avant le calcul. Pour la convexité, contrôler la position de la courbe par rapport à une tangente. L’étude d’un maximum permet de démontrer une inégalité sur tout un domaine.
-- **Étude d’un modèle** — Relier la pente de la courbe de distance à la vitesse. Utiliser la continuité et la monotonie pour prouver qu’un seuil est atteint une seule fois. Conserver des chiffres supplémentaires sur les résultats intermédiaires jusqu’à l’arrondi final.
+- **Étude d’un modèle** — Relier la pente de la courbe de distance à la vitesse. La continuité garantit que la vitesse atteint toute valeur intermédiaire, et la stricte monotonie qu’elle ne l’atteint qu’une fois. Conserver des chiffres supplémentaires sur les résultats intermédiaires jusqu’à l’arrondi final.

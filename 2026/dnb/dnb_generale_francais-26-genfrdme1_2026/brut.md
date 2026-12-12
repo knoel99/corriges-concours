@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette dictée de 20 minutes, notée sur 10 points, clôt la première partie de l’épreuve. Le passage, adapté de *L’Homme foudroyé* de Blaise Cendrars, dresse le portrait de Faval. Le surveillant inscrit au tableau le nom « Faval », le mot « fruste » et la référence de l’extrait.

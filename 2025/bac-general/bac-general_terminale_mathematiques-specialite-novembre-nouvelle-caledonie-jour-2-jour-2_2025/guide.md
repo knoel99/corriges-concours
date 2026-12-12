@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) (novembre) — Nouvelle Calédonie jour 2, jour 2 2025 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Nouvelle-Calédonie, novembre 2025, jour 2 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -65,7 +67,7 @@ $$
 On obtient $s=\frac32$, puis $t=\frac32$. Les deux ordonnées valent alors $-\frac12$. **L’affirmation 2 est vraie. Le point d’intersection a pour coordonnées $\left(\frac32\,;-\frac12\,;1\right)$.**
 
 > [!PIEGE]
-> Pour une droite paramétrée par un point et un vecteur directeur, le paramètre parcourt $\mathbb R$. La restriction à $[0\,;1]$ s’applique au segment reliant les deux points utilisés pour construire ce vecteur.
+> Pour une droite paramétrée par un point et un vecteur directeur, le paramètre parcourt $\mathbb R$. Dans le paramétrage $\overrightarrow{HM}=t\overrightarrow{HF}$, restreindre le paramètre à $[0\,;1]$ donne le segment $[HF]$.
 
 ### Q3
 
@@ -113,7 +115,7 @@ La valeur $\frac{8^2}{2}$ de l’énoncé vaut $32$. **L’affirmation 4 est fau
 
 **Rappel de cours.** On considère deux fonctions continues $p$ et $q$ sur $[a\,;b]$. Lorsque la courbe de $p$ est au-dessus de celle de $q$, l’aire entre les deux courbes est l’intégrale de $p-q$ sur cet intervalle. Une tranche verticale permet de repérer la fonction du haut et celle du bas.
 
-### Q1
+### Aires des trois zones
 
 > [!INDICATION]
 > Pour une abscisse entre zéro et un, ranger les ordonnées de l’axe, de la parabole, de la diagonale et du côté supérieur du carré.
@@ -332,7 +334,7 @@ E(Y) &= E(X_1)+E(X_2)+E(X_3) \\
 $$
 
 > [!METHODE]
-> La linéarité de l’espérance s’applique à toute somme finie de variables aléatoires. Pour additionner des variances dans une situation comme celle de Q2.c, utiliser l’indépendance.
+> La linéarité de l’espérance s’applique à toute somme finie de variables aléatoires d’espérance finie. Pour additionner des variances dans une situation comme celle de Q2.c, utiliser l’indépendance.
 
 ### Q2.c
 
@@ -362,7 +364,7 @@ On étudie la suite $u_{n+1}=f(u_n)$ avec $f(x)=\ln(\mathrm{e}^{x/2}+2)$ et $u_0
 
 #### Solution
 
-Pour tout réel $x$, la quantité $v(x)$ est strictement positive. La dérivée de $\ln(v(x))$ est $\frac{v'(x)}{v(x)}$. La dérivée de l’exponentielle composée vaut
+Pour tout réel $x$, la quantité $v(x)=\mathrm{e}^{x/2}+2$ est strictement positive. La dérivée de $\ln(v(x))$ est $\frac{v'(x)}{v(x)}$. La dérivée de l’exponentielle composée vaut
 
 $$
 v'(x)=\frac12\mathrm{e}^{x/2}
@@ -492,7 +494,7 @@ $$
 X^2-X-2=(X-2)(X+1)
 $$
 
-Le produit s’annule si l’un de ses facteurs s’annule. **L’ensemble des solutions est $\{-1\,;2\}$.**
+Le produit s’annule si et seulement si l’un de ses facteurs s’annule. **L’ensemble des solutions est $\{-1\,;2\}$.**
 
 ### Q6.b
 
@@ -528,7 +530,7 @@ $$
 \ln(\mathrm{e}^{x/2}+2)=x
 $$
 
-Le logarithme est défini pour tout $x$ car son argument est positif. En appliquant l’exponentielle, qui est injective, on obtient l’équation équivalente
+Le logarithme est défini pour tout $x$ car son argument est strictement positif. En appliquant l’exponentielle, qui est injective, on obtient l’équation équivalente
 
 $$
 \mathrm{e}^{x/2}+2=\mathrm{e}^{x}

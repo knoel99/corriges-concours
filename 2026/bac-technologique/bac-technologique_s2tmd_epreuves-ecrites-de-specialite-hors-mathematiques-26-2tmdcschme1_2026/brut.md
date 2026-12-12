@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de culture et sciences chorégraphiques du 16 juin 2026 dure quatre heures. Elle comprend une analyse d’extrait vidéo et une partie d’histoire de l’art chorégraphique, chacune sur 10 points et prévue pour deux heures. En histoire, le candidat traite un seul des deux sujets. Les deux options sont corrigées ici.
 
 ## Première partie — Analyse chorégraphique (sur 10 points)
 
-Les cinq questions valent chacune 2 points. Le dossier local contient le sujet écrit. Les constats sur l’œuvre demandent le visionnage de l’extrait diffusé pendant l’épreuve.
+Les cinq questions valent chacune 2 points. Le sujet écrit ne fournit ni l’extrait vidéo ni sa description. Les cinq réponses proposent donc une méthode d’analyse. Les exemples restent hypothétiques.
 
 ### Q1
 
@@ -32,7 +34,7 @@ Identifier les composantes de la bande sonore et leurs changements. Distinguer m
 
 #### Solution
 
-Découper l’extrait en séquences d’après des changements repérables d’effectif, d’espace, de dynamique ou de rapport au son. Décrire les transitions et rechercher le retour de motifs. Un motif repris par plusieurs interprètes avec des départs décalés permet d’identifier un canon. Une suite qui ajoute progressivement des gestes à un matériau conservé relève de l’accumulation. La reprise, la variation et les contrastes entre configurations éclairent la façon dont la composition construit une continuité ou crée une rupture.
+Découper l’extrait en séquences d’après des changements repérables d’effectif, d’espace, de dynamique ou de rapport au son. Décrire les transitions et rechercher le retour de motifs. Dans un canon, plusieurs interprètes reprennent la même phrase avec des départs décalés, de sorte que leurs mouvements se chevauchent. Une suite qui ajoute progressivement des gestes à un matériau conservé relève de l’accumulation. La reprise, la variation et les contrastes entre configurations éclairent la façon dont la composition construit une continuité ou crée une rupture.
 
 **Le découpage et les procédés effectivement employés demandent des indices dansés.**
 
@@ -40,7 +42,7 @@ Découper l’extrait en séquences d’après des changements repérables d’e
 
 #### Solution
 
-Caractériser deux motifs en relevant les parties du corps qui initient le mouvement, les appuis et transferts de poids, le trajet, les niveaux, l’amplitude et la qualité de l’effort. Préciser les enchaînements entre les actions. Une descente qui engage le poids puis prend appui au sol pour repartir forme, si elle est observée, un motif de chute et reprise. La durée des suspensions, la continuité ou la segmentation du geste et le passage entre plusieurs niveaux permettent de préciser la dynamique du matériau.
+Caractériser deux motifs en relevant les parties du corps qui initient le mouvement, les appuis et transferts de poids, le trajet, les niveaux, l’amplitude et la qualité de l’effort. Préciser les enchaînements entre les actions. Une perte d’équilibre suivie d’un rétablissement grâce à un nouvel appui peut constituer un motif de chute et de reprise. La durée des suspensions, la continuité ou la segmentation du geste et le passage entre plusieurs niveaux permettent de préciser la dynamique du matériau.
 
 **Les gestes et leurs qualités restent à identifier dans l’extrait.**
 
@@ -54,7 +56,7 @@ Rassembler des indices issus de la distribution, de la scénographie, du rapport
 
 ## Deuxième partie — Histoire de l’art chorégraphique (sur 10 points)
 
-Le sujet 1 appelle une réponse rédigée. Le sujet 2 comporte trois questions notées sur 4, 3 et 3 points.
+Le sujet 1 appelle une réponse rédigée qui s’appuie sur des expériences personnelles. L’exercice de duo proposé ici est un exemple à adapter à son propre vécu. Le sujet 2 comporte trois questions notées sur 4, 3 et 3 points.
 
 ## Sujet 1 — Les émotions des danseurs
 
@@ -66,7 +68,9 @@ Avant même que deux danseurs se touchent, la durée d’un regard ou la manièr
 
 Une émotion fournit d’abord au chorégraphe une voie d’accès à des gestes singuliers. Dans son travail avec les interprètes, Pina Bausch recourt à des questions et accueille des réponses prenant la forme d’un geste, d’une parole ou d’une brève action. Le souvenir ou la situation évoquée oriente l’attention de chacun vers un détail différent. Pour exprimer une gêne, une personne peut s’occuper les mains, une autre changer d’appui en cherchant à se dérober au regard. De telles réponses donnent accès à des rythmes et à des comportements qu’une consigne générale comme « dansez la gêne » laisserait indéterminés.
 
-Je pourrais mettre ce principe à l’épreuve en atelier avec une phrase brève à deux. Il s’agirait d’avancer, de tendre la main et de la retirer. Si je cherche le regard de mon partenaire avant d’avancer, l’attente d’une réponse peut se traduire par un arrêt sur mon appui arrière. Si j’engage le déplacement dès le premier échange de regards, le poids passe plus tôt vers l’avant et la main arrive autrement. En comparant ces essais, je peux retenir le moment où le transfert de poids et la suspension du bras rendent le plus sensible l’hésitation dans la rencontre. Le chorégraphe trouve ainsi dans l’expérience des danseurs des actions et des qualités précises qu’il peut retravailler.
+Ce qui me frappe à la lecture de l’entretien accordé en 2019 par Anne Martin sur la création de *Kontakthof*, c’est la confiance qu’elle décrit. Pina Bausch interrogeait les danseurs sur leurs gestes d’affection. Martin raconte qu’elle pouvait répondre sans se soucier de l’image qu’elle donnait. À sa surprise, Bausch a retenu l’un de ses mouvements pour le faire reprendre par tout le groupe. La confiance de l’interprète a ainsi permis à la chorégraphe de trouver, dans une réponse personnelle, un motif collectif.
+
+Je pourrais mettre ce principe à l’épreuve en atelier avec une phrase brève à deux. Il s’agirait d’avancer, de tendre la main et de la retirer. Si, une fois nos regards croisés, j’attends un signe de mon partenaire pour avancer, l’incertitude peut me retenir sur mon appui arrière. Si j’engage le déplacement dès le premier échange de regards, le poids passe plus tôt vers l’avant et la main arrive autrement. En comparant ces essais, je peux retenir le moment où le transfert de poids et la suspension du bras rendent le plus sensible l’hésitation dans la rencontre. Le chorégraphe trouve ainsi dans l’expérience des danseurs des actions et des qualités précises qu’il peut retravailler.
 
 * * *
 
@@ -108,7 +112,7 @@ La musicalité organise ces actions. Une pulsation peut rester lisible dans les 
 
 #### Solution
 
-**Katherine Dunham** est danseuse, chorégraphe et anthropologue. Ses recherches dans les Caraïbes alimentent un travail de scène et une technique qui articule notamment mobilité du bassin, isolations du torse et précision des appuis. Dans *L’Ag’Ya* (1938, Chicago), elle intègre une danse de combat de la Martinique. Le jeu de déplacements et d’esquives donne une forme dansée à l’affrontement dramatique. Dans *Southland* (1951, Santiago du Chili), elle inscrit la violence raciste dans le récit d’un ballet. Le traitement de l’action par le groupe montre aussi la portée politique qu’elle donne au théâtre chorégraphique.
+**Katherine Dunham** est danseuse, chorégraphe et anthropologue. Ses recherches dans les Caraïbes alimentent un travail de scène et une technique qui articule notamment mobilité du bassin, isolations du torse et précision des appuis. Dans *L’Ag’Ya* (1938, Chicago), elle intègre une danse de combat de la Martinique. Le jeu de déplacements et d’esquives donne une forme dansée à l’affrontement dramatique. Dans *Southland* (1950, Santiago du Chili), elle inscrit la violence raciste dans le récit d’un ballet. Le traitement de l’action par le groupe montre aussi la portée politique qu’elle donne au théâtre chorégraphique.
 
 **Bob Fosse** développe un jazz théâtral où l’angle des articulations, la précision des accents et le regard construisent des personnages. Dans le trio « Steam Heat » de *The Pajama Game* (Broadway, 1954), les chapeaux, les inclinaisons et les gestes brefs donnent à l’ensemble sa ponctuation comique. Dans « Big Spender », numéro de *Sweet Charity* (Broadway, 1966), les poses frontales et les accentuations du groupe d’hôtesses stylisent l’adresse aux clients. Dunham et Fosse illustrent deux voies de la création scénique, l’une nourrie par l’enquête sur les cultures dansées et l’autre par le travail dramaturgique du geste dans la comédie musicale.
 

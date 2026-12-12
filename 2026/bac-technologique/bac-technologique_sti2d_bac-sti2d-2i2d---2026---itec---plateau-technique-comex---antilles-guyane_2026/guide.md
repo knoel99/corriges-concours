@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 h 30. La partie commune (14 points, 2 h 30 indicatives) étudie quatre équipements du plateau technique de la COMEX à Marseille. Elle mobilise le calcul d’énergie et d’émissions, le débit de données, la flexion du rail de levage et la pression moyenne exercée sur un radier. La partie spécifique ITEC (6 points, 1 h indicative) vérifie les hublots d’un caisson hyperbare et les rampes de son chariot brancard. Elle mobilise la lecture d’un abaque, le calcul de forces et le choix de matériau.
@@ -275,9 +277,9 @@ $$r_{\min}=\frac{T_{\text{brut}}-T_{\text{RAM}}}{T_{\text{brut}}}$$
 
 $$\boxed{r_{\min}\simeq34{,}9\,\%}$$
 
-La taille comprimée doit donc représenter **au plus 65,1 %** de la taille brute, soit une compression d’un facteur **au moins égal à 1,54** si l’on rapporte la taille brute à la taille comprimée.
+La fraction maximale de la taille brute que l’on peut conserver vaut $72/110{,}625$, soit environ **65,1 %**. Le facteur minimal de compression (taille brute divisée par la taille comprimée) vaut $110{,}625/72$, soit environ **1,54**.
 
-Il faut retirer au minimum 38,625 Go au fichier initial. La diminution de taille, la part de taille restante et le quotient taille brute sur taille comprimée expriment la même contrainte avec des conventions différentes.
+Il faut retirer au minimum 38,625 Go au fichier initial. Une réduction de 35 % donne un fichier d’environ 71,91 Go, qui tient dans les 72 Go disponibles. La diminution de taille, la part de taille restante et le quotient taille brute sur taille comprimée expriment la même contrainte avec des conventions différentes.
 
 ### Q2.5
 
@@ -289,7 +291,7 @@ Il faut retirer au minimum 38,625 Go au fichier initial. La diminution de taille
 Le DT5 confirme le mode couleur 2 560 × 1 600 à 800 images par seconde, avec 12 bits par couleur. Pour 7,5 s, la diminution de taille nécessaire est d’environ 35 %, sous le plafond de 60 % donné par le DT1 avec cette convention. Le DT5 annonce cette durée à la résolution maximale avec la RAM maximale. **La Phantom VEO-E 340L est adaptée à l’enregistrement demandé avec une compression suffisante.**
 
 > [!METHODE]
-> Le débit calculé est celui de la prise de vue vers la mémoire. Le DT5 indique un débit Ethernet pour le contrôle et le téléchargement des fichiers enregistrés.
+> Le débit de 118 Gbit/s correspond aux images brutes, avant la compression nécessaire au stockage en RAM. Le DT5 indique un débit Ethernet pour le contrôle et le téléchargement des fichiers enregistrés.
 
 ## Partie 3 — Le pont roulant respecte-t-il la norme NF EN 15011 ?
 
@@ -732,7 +734,7 @@ Le maximum de l’échelle des contraintes de von Mises du DTS6 est $5{,}723\tim
 $$\boxed{\sigma_{\max}=57{,}23\ \mathrm{MPa}}$$
 
 > [!METHODE]
-> Une contrainte en newtons par mètre carré est exprimée en pascals. Pour lire correctement la barre de couleurs, conservez l’exposant de la notation scientifique lors de la conversion.
+> Une contrainte en newtons par mètre carré est exprimée en pascals. Pour passer des Pa aux MPa, divisez la valeur par $10^6$. L’exposant de 10 passe ici de 7 à 1.
 
 ### QB.8
 
@@ -758,7 +760,7 @@ On peut effectuer la même vérification en divisant 580 MPa par le coefficient 
 
 #### Solution
 
-**L’acier inoxydable convient aux rampes selon les critères de l’étude.** Le coefficient de sécurité de la rampe simulée dépasse 2 et la résistance à la corrosion de l’acier inoxydable répond à l’exigence de durabilité en milieu marin.
+Parmi les deux familles comparées dans le DTS5, seul l’acier inoxydable présente une plage de limites élastiques qui inclut les 580 MPa du DTS6. Le coefficient de sécurité de la rampe simulée dépasse 2. **L’acier inoxydable convient aux rampes à condition de choisir une nuance résistante à la corrosion en milieu marin.**
 
 ## Bilan
 
@@ -767,4 +769,4 @@ On peut effectuer la même vérification en divisant 580 MPa par le coefficient 
 - **Confronter un résultat à une exigence.** Enchaînez la lecture du document, le calcul avec des unités compatibles et la comparaison au seuil. Ce raisonnement sert aux indices de rigidité du rail, au choix de l’épaisseur du radier et au dimensionnement de la vitre.
 - **Lire les résultats mécaniques.** Repérez le point d’application et le sens d’une action avant de tracer son vecteur. Relisez la grandeur et l’unité de chaque légende de simulation avant de former un rapport, comme le coefficient de sécurité de la rampe.
 
-Reprenez les Q3.9, QA.4 à QA.7 et QB.3 à QB.8 pour vous entraîner aux changements de donnée et aux lectures graphiques. Dans chacune de ces questions, la conclusion dépend à la fois du résultat chiffré et des conditions auxquelles il se rapporte.
+Reprenez les Q3.9, QA.4 à QA.7 et QB.3 à QB.8 pour vous entraîner aux changements de donnée et aux lectures graphiques. En QB.5, le milieu d’utilisation détermine la propriété recherchée. En QB.6, le choix du matériau repose sur la comparaison des deux familles selon les deux axes du graphique.

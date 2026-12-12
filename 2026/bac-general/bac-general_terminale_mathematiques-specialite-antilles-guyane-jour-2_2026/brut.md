@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures et comporte quatre exercices obligatoires. Le premier porte sur les probabilités et les suites dans une chaîne de relais. Le deuxième étudie un tétraèdre en géométrie dans l’espace. Le troisième propose quatre affirmations d’analyse à justifier. Le dernier étudie une famille de fonctions à l’aide de dérivées, de primitives et d’une intégrale.
@@ -309,7 +311,7 @@ $$
 
 #### Solution
 
-La droite $(DH)$ est perpendiculaire au plan qui contient $H$ et $L$. Le triangle $DHL$ est donc rectangle en $H$. On a $DH=3\,\mathrm m$ et
+La droite $(DH)$ est perpendiculaire au plan $(ABC)$, qui contient la droite $(HL)$. Le triangle $DHL$ est donc rectangle en $H$. On a $DH=3\,\mathrm m$ et
 
 $$
 HL=\sqrt{(-4)^2+(-3)^2}\,\mathrm m.

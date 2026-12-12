@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du jeudi 11 juin 2026 dure quatre heures, coefficient 5. La calculatrice et le dictionnaire sont interdits. Le candidat remet **un seul devoir**, noté sur 20. Il choisit le commentaire ou la dissertation sur l’œuvre et le parcours étudiés en classe. Le sujet fournit la lettre pour le commentaire et les énoncés des dissertations. Chaque plan ci-dessous est une proposition possible.
@@ -66,7 +68,7 @@ Le plan suit trois opérations de la lettre. La diversité des tempéraments fai
 
 ##### Solution
 
-- **I.1 — Une discussion menée à l’intérieur d’une relation.** « Je crois » donne à l’entrée la forme d’une opinion, « mon ami » maintient l’affection au cœur de l’échange. « Vous m'annoncez » fait ensuite entendre le propos auquel on répond. Le passage de « chacun » à plusieurs interlocuteurs donne une situation concrète à l’argument sur la diversité. Madame de Montbrillant ne s’excepte pas de la difficulté, comme le marque l’insistance sur « moi ».
+- **I.1 — Une discussion menée à l’intérieur d’une relation.** « Je crois » donne à l’entrée la forme d’une opinion, « mon ami » maintient l’affection au cœur de l’échange. « Vous m'annoncez » fait ensuite entendre le propos auquel on répond. Le mot « chacun » prend un sens concret quand la rédactrice imagine un autre ami dont les attentes s’opposeraient à celles de René. Madame de Montbrillant ne s’excepte pas de la difficulté, comme le marque l’insistance sur « moi ».
 - **I.2 — Le ridicule d’une obligation impossible à remplir.** Faites suivre l’hypothèse des attentes opposées jusqu’à la conclusion introduite par « de sorte que ». Le nombre « dix fois par jour » et la chute « au diable » grossissent une difficulté familière jusqu’au comique. La réciprocité importe. La rédactrice se ferait maudire autant qu’elle maudirait les autres dans ce jeu de prétentions.
 - **I.3 — Un accord commun qui protège les singularités.** Le vocabulaire de l’obligation culmine dans « forcé de se réunir » alors qu’un des deux principes est la liberté. Dépliez ce paradoxe. L’obligation porte sur le respect de l’autre, ce qui laisse ouverte la manière dont il aimera. Le ton de « à peu près » et l’image de la rupture des liens donnent au « code » sa portée concrète.
 - *Transition* — Une fois posées les conditions générales du lien, la lettre peut montrer comment elles modifient les attentes et l’attention de chacun.
@@ -81,7 +83,7 @@ Le plan suit trois opérations de la lettre. La diversité des tempéraments fai
 
 ##### Solution
 
-- **II.1 — Une exigence proportionnée au caractère de l’autre.** La reprise de « avec » ouvre une liste indéfinie, prolongée par « etc., etc. ». L’expression « le mieux qu'il pourra » substitue à ce cahier des charges l’exigence d’aimer dans la mesure de ses dispositions. Les « ou » successifs donnent plusieurs figures de cette liberté. La description porte sur des traits de caractère qui peuvent coexister dans le cercle des amis.
+- **II.1 — Une exigence proportionnée au caractère de l’autre.** La préposition « avec » introduit les trois premiers termes de l’énumération. Son absence devant « effusion de cœur » accélère le rythme, puis « etc., etc. » laisse la liste ouverte. L’expression « le mieux qu'il pourra » substitue à ce cahier des charges l’exigence d’aimer dans la mesure de ses dispositions. Les « ou » successifs donnent plusieurs figures de cette liberté. La description porte sur des traits de caractère qui peuvent coexister dans le cercle des amis.
 - **II.2 — Deux façons de fixer l’attention.** Le raisonnement causal introduit par « car » explique comment le désir de réformer devient une source d’exaspération. Lisez ensemble « sans cesse » et « perpétuellement ». Dans le premier cas, l’attention transforme une qualité manquante en obsession. Dans le second, elle se porte sur les « beaux endroits ». Le détour par les connaisseurs de tableaux donne une scène visible à un exercice de jugement.
 - **II.3 — La confiance comme condition du regard généreux.** L’objection introduite par « dites-vous ? » permet de tester le principe en cas de querelle. En nommant la méfiance comme seul tort décisif, la rédactrice déplace le jugement de la faute alléguée vers la façon de lire les gestes de l’ami. La formule « confiante sécurité », à la fin, indique l’attitude dans laquelle des épanchements deviennent possibles.
 - *Transition* — Le dialogue sur les torts conduit à mettre en scène une amitié qui se laisse gagner par le soupçon et à examiner ce que chacun y perd.
@@ -92,13 +94,13 @@ Le plan suit trois opérations de la lettre. La diversité des tempéraments fai
 > Relevez les expressions du discours direct qui appartiennent au vocabulaire d’une dette. Quel effet produit la phrase qui suit la liste ?
 
 > [!INDICATION]
-> Lisez les trois derniers verbes d’action en précisant leur objet. Quelle échelle la fin de la lettre donne-t-elle aux petites disputes ?
+> Quels effets la rédactrice attribue-t-elle aux querelles dans les deux dernières lignes ? Que change la reprise du verbe « rendent » ?
 
 ##### Solution
 
 - **III.1 — Un échange rendu vivant par le jeu des voix.** Le discours de René est repris, interrompu et développé comme dans une conversation. Le récit des reproches enchaîne les jours et les occasions. À leur minutie répond la brièveté de « Et puis vient une bouderie ». Montrez comment cette variation de longueur fait tomber la prétendue gravité du cas.
 - **III.2 — Le procès de la mesquinerie.** Les mots « devait », « sacrifice » et « commerce » donnent au reproche la forme d’une comptabilité. L’impératif redoublé « laissez, laissez » change le rythme et traduit la conviction de la rédactrice. Les « cœurs vides » et les « têtes sans idées » associent les conséquences affectives et intellectuelles de cette attitude.
-- **III.3 — Deux effets possibles de l’amitié sur la personne.** Les « délicieux épanchemens » et la « confiante sécurité » ont une valeur positive, prolongée par la philosophie et la vertu. La dernière proposition fait tenir ensemble esprit, cœur et mœurs dans une gradation. L’adjectif « vicieuses » donne aux habitudes nées de ces querelles une portée durable. La lettre fait de l’amitié un lieu où se forme le jugement moral.
+- **III.3 — Deux effets possibles de l’amitié sur la personne.** Les « délicieux épanchemens » et la « confiante sécurité » ont une valeur positive, prolongée par la philosophie et la vertu. Les verbes « rétrécissent », « aigrissent » et « rendent » décrivent les effets des querelles sur l’esprit, le cœur et les mœurs. La reprise de « rendent » dans la dernière proposition aggrave le jugement en faisant passer de « plates » à « vicieuses ». La lettre fait de l’amitié un lieu où se forme le jugement moral.
 
 > [!METHODE]
 > Pour construire un paragraphe de commentaire, partez d’un effet à établir. Par exemple, pour montrer que la dispute prend la forme d’un compte, liez un verbe de dette du discours rapporté au nom donné ensuite à l’échange. Les deux observations convergent vers la même idée.
@@ -179,7 +181,7 @@ Une autre question possible serait de demander comment la liberté de marcher, d
 
 ### Plan détaillé
 
-La progression va des normes contestées aux manières de vivre et de percevoir, puis aux ressources du poème. Elle fait apparaître les étapes d’un affranchissement dans un ensemble de textes écrits au même moment. Un poème peut revenir dans deux parties si les observations portent sur deux propriétés différentes, par exemple la mise à nu d’un idéal et l’usage d’une forme fixe.
+La progression va des normes contestées aux manières de vivre et de percevoir, puis aux ressources du poème. Elle distingue plusieurs voies d’affranchissement dans des poèmes réunis à Douai en 1870. Un poème peut revenir dans deux parties si les observations portent sur deux propriétés différentes, par exemple la mise à nu d’un idéal et l’usage d’une forme fixe.
 
 #### Partie I — La révolte affranchit le regard des valeurs établies
 
@@ -206,7 +208,7 @@ La progression va des normes contestées aux manières de vivre et de percevoir,
 
 ##### Solution
 
-- **II.1 — La marche ouvre un avenir sensible.** Dans « Sensation », les futurs projettent la marche comme expérience désirable. Le contact de l’herbe et du vent inscrit cette possibilité dans un corps. La suspension de la parole et de la pensée laisse place à une attention différente. La comparaison finale avec le bonheur amoureux permet de nommer cette liberté comme joie et comme ouverture.
+- **II.1 — La marche ouvre un avenir sensible.** Dans « Sensation », les futurs projettent la marche comme expérience désirable. Les blés qui picotent le marcheur, l’herbe qui lui rafraîchit les pieds et le vent sur sa tête nue inscrivent cette possibilité dans un corps. La suspension de la parole et de la pensée laisse place à une attention différente. La comparaison finale avec le bonheur amoureux permet de nommer cette liberté comme joie et comme ouverture.
 - **II.2 — L’ordinaire devient digne d’un poème.** Dans « Au Cabaret-Vert, cinq heures du soir », Charleroi, l’heure et le repas situent une scène de voyage. Les détails visuels et gustatifs donnent une intensité à cette halte. On peut s’arrêter sur l’adjectif de la table, rejeté au vers suivant, et sur le soleil qui dore la mousse. Un mot concret ou une variation de lumière suffit à réorienter le regard porté sur une expérience commune.
 - **II.3 — L’adolescent éprouve ses propres enthousiasmes et apprend à en sourire.** Dans « Roman », le passage des cafés aux tilleuls puis le retour au café dessinent une boucle. Le passage du « on » au « vous » accueille le lecteur dans l’aventure, et la reprise des dix-sept ans lui donne une portée générale. On peut ainsi établir que le poème fait une place à l’intensité du désir et à l’ironie qui l’accompagne.
 - *Transition* — Le choix des lieux, des sensations et des émotions renouvelle la matière du vers. Il reste à expliquer comment les formes rendent ce changement perceptible.
@@ -318,7 +320,7 @@ Le plan part des gestes regroupés par la citation, les rapporte au temps de l�
 
 - **I.1 — Réparer un écart entre l’objet et la phrase.** Dans « Berges de la Loire », Ponge demande que toute trouvaille reste soumise à la singularité de ce qu’il observe. Une formule peut se mettre à valoir pour elle-même et faire oublier ce qui la justifiait. Le retour à l’objet est une procédure de vérification. Demandez quel détail reste encore mal dit. Le « mécanicien » aide ici à nommer une attention aux points où la formulation perd sa prise.
 - **I.2 — Assembler les traits qui font reconnaître une chose.** Dans « L’Œillet », la reconnaissance de la fleur par la lecture ou par l’audition donne un critère concret. L’odeur et la découpe des pétales mobilisent des voies différentes de perception. Une bonne notation ne se contente pas de rendre chacun de ces traits isolément. Le texte doit permettre à l’ensemble de désigner quelque chose d’aussi singulier qu’un œillet.
-- **I.3 — Rendre des rapports et des mouvements.** « La Guêpe » permet de passer d’une fleur à une présence mobile. On peut distinguer ce qui tient aux formes du corps, au mouvement et à ce qui s’entend. Leur rapprochement fait entrer un comportement dans la description. Le mot « articuler » prend ici un sens actif. Le choix de l’ordre des notations et de la syntaxe rend perceptible le passage d’un aspect de l’insecte à l’autre.
+- **I.3 — Rendre des rapports et des mouvements.** « La Guêpe » permet de passer d’une fleur à une présence mobile. Après le terme scientifique « Hyménoptère », observez comment l’image du « vol félin » appelle entre deux tirets la précision « d’ailleurs d’apparence tigrée ». La même image relie le mouvement aux rayures de l’insecte. La suite « vibrantes », « vibre », « vibrations » fait aussi entendre le battement des ailes. Voilà comment Ponge peut « articuler » ce qu’on voit et ce qu’on entend.
 - *Transition* — La vérification impose de recommencer, et le recueil donne à lire le chemin que prend ce travail.
 
 #### Partie II — Le livre conserve les essais et donne accès au temps de l’atelier
@@ -331,7 +333,7 @@ Le plan part des gestes regroupés par la citation, les rapporte au temps de l�
 
 ##### Solution
 
-- **II.1 — La suite des états d’un texte devient lisible.** « Le Carnet du bois de pins » garde des reprises et les inscrit dans un déroulement. Une proposition fait apparaître un aspect du bois. Une notation ultérieure peut mettre cet aspect en rapport avec un autre, qu’une première phrase laissait peu visible. Les dates et les remarques de travail invitent à suivre une enquête sur les mots. Elles donnent une place à la partialité de chaque prise.
+- **II.1 — La suite des états d’un texte devient lisible.** « Le Carnet du bois de pins » garde des reprises et les inscrit dans un déroulement. Dans « Formation d’un abcès poétique », un crochet réunit trois variantes d’un complément introduit par « parmi ». Essayez-les à la suite du même début de phrase. La disposition permet au lecteur de comparer les possibilités que le poète a laissées ouvertes. Les dates et les remarques de travail invitent à suivre cette enquête sur les mots.
 - **II.2 — L’expérience continue au moment de la rédaction.** « La Mounine » reprend après coup l’impression d’un ciel de Provence. Il faut rendre communicable une impression qui avait d’abord la force d’une évidence globale. L’écriture en détache des aspects et peut chercher à recomposer leur effet. Faire fonctionner le passage consiste à voir ce que les mots restituent de cette première saisie et ce que le temps de l’analyse permet de découvrir.
 - **II.3 — La révision est une matière littéraire.** Dans *L’Art poétique* (1674), Boileau associe le soin de l’écrivain au retour répété sur l’ouvrage. Ce rapprochement situe l’importance de la patience. Chez Ponge, choisissez un carnet où l’on voit la décision supplémentaire que suppose le fait de livrer ces étapes au lecteur. Chaque état est susceptible d’apprendre à lire le suivant. Le poète compose ainsi à la fois des formulations et les conditions dans lesquelles on les compare.
 - *Transition* — Cette visibilité du travail permet d’interroger ce qu’on attend d’une formule réussie et les raisons pour lesquelles la recherche continue.
@@ -346,7 +348,7 @@ Le plan part des gestes regroupés par la citation, les rapporte au temps de l�
 
 ##### Solution
 
-- **III.1 — L’attention aux choses engage la sensibilité de celui qui écrit.** « Le Mimosa » fait place au rapport personnel du poète aux fleurs qu’il essaie de saisir. Leur aspect visible et la valeur qu’elles ont acquise pour lui orientent la recherche. L’image de l’atelier décrit le geste de reprise et gagne à être complétée par cette histoire du regard. On peut ainsi commenter le mot « rage » dans le titre comme ténacité et désir de revenir sur quelque chose qui compte.
+- **III.1 — L’attention aux choses engage la sensibilité de celui qui écrit.** « Le Mimosa » fait place au rapport personnel du poète aux fleurs qu’il essaie de saisir. Rapprochez les souvenirs d’enfance du projet de passer du « mimosa et moi » au « mimosa sans moi ». L’exclamation « douce illusion ! » signale la difficulté d’effacer toute trace de l’expérience personnelle. L’image de l’atelier décrit le geste de reprise et gagne à être complétée par cette histoire du regard. On peut ainsi commenter le mot « rage » dans le titre comme ténacité et désir de revenir sur quelque chose qui compte.
 - **III.2 — Une phrase fonctionne aussi en déplaçant le regard.** Dans « Le Pain », tiré du *Parti pris des choses*, les reliefs de la croûte évoquent un paysage montagneux et la mie demande une description différente. Le lecteur fait l’expérience de plusieurs échelles dans l’objet ordinaire. Ce rapprochement donne un résultat concret auquel comparer les essais de *La rage de l’expression*. Ce que l’on éprouve à la lecture donne son critère poétique à l’ajustement des mots.
 - **III.3 — La lecture prolonge le travail de l’atelier.** En donnant à lire le carnet, Ponge laisse se répondre des façons incomplètes de dire une chose. Le lecteur peut reconnaître, dans une image abandonnée ou déplacée, une propriété du bois qu’une autre fait moins sentir. Le retour à l’objet nourrit à son tour ce jugement. Le « fonctionnement » du texte désigne aussi cette capacité de soutenir des regards successifs.
 
@@ -444,7 +446,7 @@ On part du bruit et du pas pour aborder la mémoire, puis on mesure comment la f
 
 - **I.1 — L’approche commence par un événement sensible.** Le grincement a une cause, la force du vent. Dans « L’écorce incertaine », l’écorce engage un regard rapproché et la possibilité du toucher. À cette matière reconnaissable, l’adjectif joint une instabilité. L’attention se porte sur un seuil entre l’arbre et ce qui l’entoure. Le lieu forestier est ainsi donné comme expérience avant de devenir matière à interprétation.
 - **I.2 — La matérialité de l’image fait sentir une durée.** Quand les forêts sont présentées comme « de longues traînées de temps », le temps reçoit une étendue presque visible. On peut analyser ce que les mots apportent séparément. Une traînée est ce qui demeure au passage d’une force ou d’un mouvement. Sa longueur donne une dimension à ce que le regard peut suivre. La forêt devient un lieu où l’on peut retrouver des traces et se demander de quel temps elles proviennent.
-- **I.3 — La disposition du poème fait pratiquer l’écoute.** Les blancs, les coupes et les retours du motif forestier scandent des moments d’arrêt et de relance. Reliez un de ces effets à une expression plutôt que de donner au blanc une valeur unique. Le rapprochement avec Baudelaire éclaire le passage dans un monde susceptible de faire signe. Chez Dorion, le grincement et les hésitations de la lecture donnent de l’importance à l’ouverture de l’écoute.
+- **I.3 — La disposition du poème fait pratiquer l’écoute.** Les blancs, les coupes et les retours du motif forestier scandent des moments d’arrêt et de relance. À la fin du poème liminaire, le groupe « mes forêts » forme un vers à lui seul. En séparant le sujet du verbe, la coupe retarde l’apparition de l’image des « nuits très hautes ». Le rapprochement avec Baudelaire éclaire le passage dans un monde susceptible de faire signe. Chez Dorion, le grincement et les hésitations de la lecture donnent de l’importance à l’ouverture de l’écoute.
 - *Transition* — La disponibilité aux matières et aux sons rend possible un déplacement intérieur, auquel les forêts donnent un espace.
 
 #### Partie II — La forêt donne forme à la mémoire et à l’intime
@@ -458,7 +460,7 @@ On part du bruit et du pas pour aborder la mémoire, puis on mesure comment la f
 ##### Solution
 
 - **II.1 — L’intime se découvre dans un mouvement de retour.** Le possessif « mes » exprime l’expérience singulière d’un lieu ou d’un motif. La reprise donne au même syntagme des voisinages différents, si bien que la familiarité du lieu ouvre sur des découvertes successives. L’image de « prendre le large » vers soi-même rend sensible ce pouvoir de distance. Le pas qui emporte le sujet au-dehors le conduit à éprouver des aspects nouveaux de sa vie intérieure.
-- **II.2 — Les matières du monde permettent de penser le souvenir.** Le titre « Une chute de galets » rapproche une matière lentement façonnée et un mouvement bref. Cette image donne des termes à une expérience de mémoire. Ce qui se présente à l’improviste a une histoire dont la remontée peut être longue. Pour argumenter, distinguez l’observation portant sur les mots du titre et l’interprétation de la durée qu’ils permettent de construire.
+- **II.2 — Les matières du monde permettent de penser le souvenir.** Le titre « Une chute de galets » rapproche une matière lentement façonnée et un mouvement bref. Cette image donne des termes à une expérience de mémoire. Ce qui se présente à l’improviste a une histoire dont la remontée peut être longue. Vérifiez cette lecture dans le poème. Entre deux reprises du « bruit du monde », le vers « nos souvenirs noués à la nuit » associe l’allitération en *n* à l’image du nœud. On peut rapprocher ce surgissement du souvenir de l’épisode de la madeleine chez Proust, puis montrer comment « nos » donne à la mémoire une dimension commune.
 - **II.3 — La fragilité relie les paysages et les existences.** Revenez au grincement de la citation, puis aux motifs de l’écorce et du bruissement. La force du vent touche le corps de l’arbre et rend audible sa vulnérabilité. Dans le recueil, cette façon de percevoir l’exposition au changement peut éclairer le rapport humain à l’altération, à la perte et au souvenir. L’analogie demeure mobile. La forêt permet de saisir plusieurs états de l’intime.
 - *Transition* — Les traces qui rendent la mémoire accessible renvoient aussi à des durées dont l’individu n’a pas l’expérience directe.
 
@@ -472,8 +474,8 @@ On part du bruit et du pas pour aborder la mémoire, puis on mesure comment la f
 
 ##### Solution
 
-- **III.1 — Le paysage donne une mesure à l’agitation contemporaine.** Le retour de « il fait un temps » permet de lire ensemble un état du monde sensible et l’état d’une époque. Dans « L’onde du chaos », l’irruption du vocabulaire technique fait entendre une autre vitesse. L’onde suggère des secousses qui se propagent et affectent un milieu. Reliez cette perception au sujet de dissertation en montrant ce que la confrontation avec les durées forestières révèle sur le mode de vie humain.
-- **III.2 — L’histoire des personnes prend place dans une temporalité plus vaste.** « Le bruissement du temps » associe un son faible à un horizon qui remonte aux commencements du monde. Le passage de l’histoire humaine à une durée d’une tout autre ampleur oblige à déplacer le point d’écoute. La mémoire y trouve une place comme manière de se rapporter à des traces plus anciennes qu’une existence.
+- **III.1 — Le paysage donne une mesure à l’agitation contemporaine.** Le retour de « il fait un temps » permet de lire ensemble un état du monde sensible et l’état d’une époque. Dans « L’onde du chaos », les « pixels » et les « algorithmes » nous projettent vers un avenir prometteur. Le vent dévore « aussitôt » cette promesse. Rapprochez ce vent de celui qui fait grincer l’arbre dans le texte de 1988. Il rend ici sensible la fragilité de notre confiance dans le progrès technique.
+- **III.2 — L’histoire des personnes prend place dans une temporalité plus vaste.** « Le bruissement du temps » associe un son faible à un horizon qui remonte aux commencements du monde. D’« Avant l’aube » à « Avant la nuit » en passant par « Avant l’horizon », la section conduit des origines du monde à l’histoire humaine puis à la mémoire personnelle. La mémoire y trouve une place comme manière de se rapporter à des traces plus anciennes qu’une existence.
 - **III.3 — Le milieu possède une durée et une présence à entendre pour elles-mêmes.** La force du vent et l’épaisseur de l’écorce rappellent ce que la rencontre doit à un monde matériel. Le recueil rend ainsi possible une lecture écologique à partir d’une expérience poétique précise. L’écart entre la durée des usages humains et le temps du vivant permet de réfléchir au soin que réclame le milieu partagé. La rencontre avec l’arbre prend par là une dimension collective.
 
 > [!METHODE]
@@ -486,8 +488,9 @@ On part du bruit et du pas pour aborder la mémoire, puis on mesure comment la f
 | Dorion, *Les corridors du temps* (1988), citation du sujet | Bruit, déplacement et parole pressentie fournissent trois termes à la lecture. | Introduction et I.1 |
 | Dorion, poème liminaire et « L’écorce incertaine », *Mes forêts* (2021) | Matières perceptibles, image d’une durée inscrite dans le paysage. | I.1 et I.2 |
 | Baudelaire, « Correspondances », *Les Fleurs du mal* (1857) | Exemple d’une traversée de la nature comme lieu de signes, à rapporter au rythme et à l’indétermination de l’écoute chez Dorion. | I.3 |
-| Dorion, reprises de « mes forêts » et « Une chute de galets », même recueil | L’intime comme relation renouvelée à un lieu et jeu de durées dans le souvenir. | II |
-| Dorion, « L’onde du chaos » et « Le bruissement du temps », même recueil | Agitation présente, histoire commune et changement d’échelle temporelle. | III |
+| Dorion, reprises de « mes forêts » et « Une chute de galets », *Mes forêts* | L’intime comme relation renouvelée à un lieu et jeu de durées dans le souvenir. | II |
+| Marcel Proust, *Du côté de chez Swann* (1913) | Le goût de la madeleine fait resurgir Combray. Ce rapprochement permet de préciser le rôle du son et du possessif « nos » chez Dorion. | II.2 |
+| Dorion, « L’onde du chaos » et « Le bruissement du temps », *Mes forêts* | Agitation présente, histoire commune et changement d’échelle temporelle. | III |
 
 ### Introduction et conclusion rédigées
 
@@ -502,7 +505,7 @@ On part du bruit et du pas pour aborder la mémoire, puis on mesure comment la f
 
 **Conclusion**
 
-Le passage écrit en 1988 éclaire donc le geste qui traverse *Mes forêts*. Se porter vers le monde naturel, c’est accepter qu’un bruit, une matière ou un rythme donne forme à une question sur notre existence. Le recueil développe ce geste en reliant la mémoire individuelle à l’histoire commune et au temps du vivant. La parole pressentie de l’arbre devient une expérience de lecture qui engage notre manière de nous écouter et d’habiter le monde.
+Le passage publié en 1988 éclaire donc le geste qui traverse *Mes forêts*. Se porter vers le monde naturel, c’est accepter qu’un bruit, une matière ou un rythme donne forme à une question sur notre existence. Le recueil développe ce geste en reliant la mémoire individuelle à l’histoire commune et au temps du vivant. La parole pressentie de l’arbre devient une expérience de lecture qui engage notre manière de nous écouter et d’habiter le monde.
 
 ### Pièges à éviter
 
