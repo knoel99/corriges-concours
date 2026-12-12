@@ -4,16 +4,18 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve commune de français-philosophie du concours CCINP, filières MP, PC, PSI, TSI et TPC, session 2019 (lundi 29 avril, 8 h - 12 h, code FRA0001) : **4 heures**, usage de tout document et de toute machine interdit. Deux exercices notés séparément mais formant un ensemble cohérent autour de l'amour et de son échec possible :
 
 - **Résumé de texte (10 points sur 30)** : résumer en **100 mots (± 10 %)**, soit 90 à 110 mots, un extrait de Robert Misrahi, *La Joie d'amour — pour une érotique du bonheur* (Autrement, 2014, p. 42-47) ; indiquer impérativement le nombre total de mots et poser **un trait vertical tous les vingt mots**. Convention de décompte du sujet : un mot est toute unité typographique signifiante séparée d'une autre par un espace, un tiret ou une apostrophe (« c'est-à-dire » = 4 mots, « j'espère » = 2 mots, « après-midi » = 2 mots, « a-t-il » = 2 mots), sauf quand les unités seules n'ont pas de sens (« aujourd'hui » = 1 mot, « socio-économique » = 1 mot) ; un pourcentage, une date, un sigle = 1 mot.
-- **Dissertation (20 points sur 30)** : à partir de la citation des lignes 32-33 — « Quand l'amour se transforme en lutte de prestige et tentative de domination, alors, oui, l'amour est comme une guerre, et c'est la réversibilité destructrice qui règle tous les rapports. » — « Dans quelle mesure votre lecture des œuvres du programme vous permet-elle de souscrire à ce jugement de Robert Misrahi ? » Le programme est celui du thème de l'année, **l'amour** : Platon, *Le Banquet* (vers 380 av. J.-C.) ; Stendhal, *De l'amour* (1822) ; Freud, « Contribution à la psychologie de la vie amoureuse » (1910).
+- **Dissertation (20 points sur 30)** : à partir de la citation des lignes 32-33 — « Quand l'amour se transforme en lutte de prestige et tentative de domination, alors, oui, l'amour est comme une guerre, et c'est la réversibilité destructrice qui règle tous les rapports. » — « Dans quelle mesure votre lecture des œuvres du programme vous permet-elle de souscrire à ce jugement de Robert Misrahi ? » Le thème de **l'amour** réunit *Le Banquet* de Platon (traduction de Luc Brisson), *Le Songe d'une nuit d'été* de William Shakespeare (traduction de Jean-Michel Déprats) et *La Chartreuse de Parme* de Stendhal.
 
 **Enjeu commun des deux exercices** : le texte de Misrahi analyse l'amour comme conflit des libertés (exigence indéfinie de preuves, autoritarisme, lutte de prestige, jalousie comme prétention à posséder l'aimé « corps et âme »), tout en jugeant ces conditions seulement contingentes — une autre démarche étant toujours possible. Le résumé doit restituer cette argumentation ; la dissertation doit l'éprouver par les œuvres du programme, sans la tenir pour démontrée par le seul prestige de l'auteur. La présentation générale et la correction de la langue peuvent coûter jusqu'à 2 points sur 20.
 
-**Difficulté et gestion du temps** : le résumé est très court — 90 à 110 mots obligent à hiérarchiser sévèrement (garder la thèse de chaque mouvement, couper les exemples et les citations). La dissertation, notée double, demande une problématisation fine de la forme « dans quelle mesure souscrire à ce jugement » et une lecture précise de la citation (une dérive de l'amour, non une thèse sur son essence). Répartition indicative : 30 min de lecture attentive du texte et repérage de la citation ; 45 à 60 min pour le résumé (construction, rédaction, décompte des mots) ; 2 h 15 pour la dissertation (analyse du sujet, plan, rédaction, relecture).
+**Difficulté et gestion du temps** : le résumé est très court — 90 à 110 mots obligent à hiérarchiser sévèrement (garder la thèse de chaque mouvement, couper les exemples et les citations). La dissertation, notée double, demande d'apprécier la portée de la comparaison guerrière. On peut consacrer 30 min à la lecture du texte et au repérage de la citation, 45 à 60 min au résumé et 2 h 15 à la dissertation. Il reste alors 15 à 30 min pour relire la copie et vérifier le décompte.
 
 **Le plan proposé ci-dessous est un plan possible**, non un corrigé type : toute problématique cohérente et effectivement traitée peut réussir.
 
@@ -26,13 +28,13 @@
 ### Document 1 — Robert Misrahi, *La Joie d'amour — pour une érotique du bonheur* (Autrement, 2014), p. 42-47
 
 > [!INDICATION]
-> Relevez d'abord la thèse initiale (l'amour menacé d'échec) et ses deux causes annoncées (lassitude sexuelle, conflit des libertés). Qui le texte convoque-t-il pour caractériser ce conflit ?
+> Qui prend en charge l'opinion des premières lignes ? Repérez la formule par laquelle Misrahi l'introduit et distinguez ce qu'il attribue à Sartre.
 
 > [!INDICATION]
-> Dans le développement, quels mécanismes Misrahi fait-il jouer successivement : sentiment d'être justifié parce qu'aimé, exigence de preuves, autoritarisme, dialectique tournante des exigences, volontés de puissance ? Quels connecteurs marquent les retournements (mais, pourtant) ?
+> Suivez le passage du monologue intérieur (l. 9-11) à l'interrogatoire (l. 19-21). Que demande désormais le premier amant ? Quelles réponses son partenaire peut-il lui opposer ?
 
 > [!INDICATION]
-> Quelle objection Misrahi oppose-t-il lui-même aux « auteurs pessimistes » (l. 34-40), et quelle notion illustre ensuite la volonté de puissance dans l'amour (l. 41-58) : quels présupposés sur l'aimé rendent la jalousie possible ?
+> À quelle conclusion des « auteurs pessimistes » Misrahi s'oppose-t-il (l. 34-41) ? Repérez le terme repris à la ligne 42 pour savoir à quel moment du raisonnement rattacher la jalousie.
 
 #### Solution
 
@@ -40,29 +42,29 @@
 
 **Mouvements du texte** :
 
-1. **L'échec annoncé (l. 1-4)** : l'amour ne peut être qu'un échec si l'on songe, à côté de la lassitude sexuelle, au conflit des libertés — que Sartre tient pour l'essence des relations à l'autre.
-2. **Le mécanisme des exigences (l. 5-33)** : chacun, sujet, se dirige vers l'autre (admiration, tendresse) mais ne se sent « fort et justifié » que parce qu'il est aimé (l. 9-11) ; cette assurance, nourrie par l'amour de soi, exige des « preuves », toujours plus de preuves (l. 14-19). Aucun geste, aucun acte, aucune parole ne pouvant témoigner mathématiquement d'une intériorité, la demande insatiable « se transforme en autoritarisme » : les témoignages d'amour deviennent des « dus », et l'autre bascule dans l'obéissance et la dépendance (l. 20-24). Mais l'autre est aussi un sujet : il refuse et exige à son tour (l. 25-30), la dialectique devient pure opposition de deux affirmations d'autorité — chacun veut devenir « le dieu de l'autre », et « deux dieux tout-puissants » ne sauraient coexister (l. 30-31) ; le conflit de prestige tourne au combat des volontés de puissance, la « réversibilité destructrice » règle les rapports : « Quand l'amour se transforme en lutte de prestige et tentative de domination, alors, oui, l'amour est comme une guerre » (l. 32-33, citation de la dissertation).
-3. **L'objection : des conditions contingentes (l. 34-40)** : « ces conditions » sont contingentes ; les auteurs pessimistes, « observateurs ou auteurs pressés », concluent hâtivement de l'observation fréquente à la nécessité universelle. puisqu'il y a conflit des libertés, il y a liberté, donc « possibilité constante d'inventer une autre démarche » (annoncée dans une partie positive).
-4. **La jalousie comme volonté de puissance (l. 41-58)** : la jalousie est souffrance — le sujet éprouve la décision de l'aimé vers un tiers comme agression contre son être et comme trahison (l. 45-48). Elle repose sur des présupposés : l'aimée « appartient entièrement, corps et âme » au sujet, qui se croit « maître et seigneur » (l. 50-55) ; que l'aimée agisse par sa propre liberté, et le sujet se sent « dépossédé » : sa propriété lui échappe, « il la nie et l'assassine » (l. 56-58).
+1. **L'échec annoncé (l. 1-4)**. « On croit » introduit une opinion répandue. La lassitude sexuelle ou le conflit des libertés condamneraient l'amour à l'échec. Misrahi attribue à Sartre l'idée que ce conflit définit les relations à autrui (l. 2-3).
+2. **Le mécanisme des exigences (l. 5-33)**. Chacun éprouve de l'admiration et de la tendresse pour l'autre, mais ne se sent « fort et justifié » que parce qu'il est aimé (l. 6-11). Ce besoin d'assurance peut conduire à réclamer toujours plus de « preuves » (l. 12-14). Aucun signe extérieur ne garantissant la réalité d'un sentiment, la demande insatiable « se transforme en autoritarisme » et les témoignages d'amour deviennent des « dus » (l. 14-21). L'autre peut résister ou exiger à son tour une position privilégiée (l. 22-24). Si chacun veut devenir « le dieu de l'autre », la rivalité finit par éclipser l'amour (l. 25-30). Qui tente de soumettre son partenaire s'expose en retour à la domination de celui-ci. C'est cette logique de représailles que désigne la « réversibilité destructrice » (l. 31-33).
+3. **L'objection des lignes 34-41**. L'échec est assuré dans de telles conditions, mais « ces conditions » sont « contingentes ». Les pessimistes concluent à tort de la fréquence des conflits à la nécessité de l'échec. Puisque deux libertés s'affrontent, elles peuvent aussi inventer d'autres manières d'aimer.
+4. **La jalousie comme volonté de puissance (l. 42-59)**. Misrahi revient au « conflit du prestige amoureux » (l. 42). Le jaloux souffre de l'intérêt que l'être aimé porte à un tiers et se croit trahi (l. 45-49). Persuadé que sa partenaire « lui appartient entièrement, corps et âme » (l. 51-52), il ressent toute initiative de sa part comme une dépossession (l. 53-57). Dans « le nie et l'assassine » (l. 59), c'est le jaloux qui se sent symboliquement anéanti, même si sa partenaire ne cherche nullement à le blesser.
 
-**Ton et genre** : essai de philosophie morale ; monologue intérieur cité entre guillemets (l. 9-11) ; questions rhétoriques (l. 20-24) ; allusion à Sartre ; annonce d'une « partie positive ».
+**Ton et genre** : essai de philosophie morale ; monologue intérieur cité entre guillemets (l. 9-11) ; interrogatoire de l'être aimé (l. 19-21) ; allusion à Sartre ; annonce d'une « partie positive ».
 
 ### Construire le résumé et répartir les mots
 
 > [!INDICATION]
-> Avec un budget de 90 à 110 mots, quelles idées faut-il garder impérativement (l'échec annoncé et le conflit des libertés ; le mécanisme des preuves virant à l'autoritarisme et au combat de prestige ; la réversibilité destructrice de la « guerre » ; la contingence et la jalousie) et que faut-il couper (les citations, les exemples de questions, le détail de la dialectique) ?
+> Quelle place réserver aux quatre premières lignes et au développement final ? Dans le passage central, que montre la succession des questions posées à l'être aimé ?
 
 > [!INDICATION]
-> Quels connecteurs du texte faut-il conserver pour que le résumé garde son mouvement (l'opposition « pourtant », la conséquence « car ») ? Faut-il garder le statut des idées (des conditions contingentes, non une nécessité) ?
+> Quel mode verbal permet de rapporter l'opinion initiale avec la distance nécessaire ? Comment signaler l'objection des lignes 34-41, puis le retour à la lutte de prestige ?
 
 #### Solution
 
-| Mouvement du texte | Ce que le résumé retient | Mots visés |
+| Mouvement du texte | Ce que le résumé retient | Mots du résumé |
 |---|---|---:|
-| L'échec annoncé (l. 1-4) | lassitude + conflit des libertés condamnent l'amour | 16 |
-| Le mécanisme des exigences (l. 5-33) | preuves toujours plus nombreuses ; aucun acte ne démontre une intériorité ; autoritarisme ; combat de prestige entre volontés de puissance | 42 |
-| La guerre et sa contingence (l. 32-40) | deux dieux tout-puissants ; réversibilité destructrice, « guerre » ; mais conditions contingentes, la liberté permet une autre attitude | 31 |
-| La jalousie (l. 41-58) | posséder l'aimé pour sa propriété fait de sa liberté une trahison qui nie et assassine | 20 |
+| L'échec annoncé (l. 1-4) | Les deux causes supposées de l'échec, au conditionnel | 13 |
+| Le mécanisme des exigences (l. 5-33) | De l'assurance procurée par l'amour reçu aux preuves exigées, puis aux représailles | 51 |
+| L'objection (l. 34-41) | La liberté rend évitable un affrontement pourtant fréquent | 13 |
+| La jalousie (l. 42-59) | Le jaloux se sent anéanti par la liberté de l'être qu'il croit posséder | 32 |
 | **Total** | | **109** |
 
 > [!METHODE]
@@ -78,64 +80,64 @@
 
 #### Solution
 
-L'amour semble voué à l'échec : outre la lassitude, le conflit des libertés le condamne.
+L'amour échouerait par lassitude sexuelle ou parce que deux libertés s'affrontent.
 
-Chacun exige des preuves | toujours plus nombreuses ; aucun acte ne pouvant en démontrer l'intériorité, la demande vire à l'autoritarisme. L'autre, sujet | lui aussi veut être le dieu du couple : l'amour devient combat de prestige entre volontés de puissance.
+Être aimé nous donne confiance en notre | valeur. Nous pouvons alors réclamer sans cesse des preuves, car aucun geste ne garantit la sincérité d'un sentiment. La | demande devient un ordre. Or l'autre peut à son tour vouloir nous soumettre. Si chacun veut l'emporter, les | représailles détruisent l'amour. Cette guerre, quoique fréquente, reste évitable puisque notre liberté permet d'aimer autrement.
 
-Deux dieux | tout-puissants ne pouvant coexister, la réversibilité destructrice règne : l'amour est comme une guerre. Pourtant ces conditions sont contingentes | car la liberté permet d'inventer une autre attitude. La jalousie le montre : posséder l'aimé pour sa propriété fait | de sa liberté une trahison qui nie et assassine.
+La jalousie manifeste | ce désir de domination. Se croyant propriétaire de l'autre, le jaloux vit la moindre inclination spontanée de son partenaire | pour un tiers comme une trahison qui l'anéantit.
 
 *(109 mots)*
 
 > [!PIEGE]
-> Le résumé garde le statut des idées : « contingentes » (l. 34-40) interdit de conclure à une nécessité de l'échec ; la jalousie est gardée comme la figure de la prétention à posséder, pas comme une preuve de la guerre. La mention de Sartre et les citations du texte (l. 9-11, l. 20-24) sont coupées pour tenir le budget : c'est un choix de compression, pas un oubli de thèse.
+> « Mais » (l. 34) introduit la réserve sur la fatalité de l'échec. Le retour au « conflit du prestige amoureux » (l. 42) rattache la jalousie aux conduites de domination. La présenter comme une façon d'aimer autrement inverserait le sens du passage. On peut omettre le nom de Sartre et les questions des lignes 19-21 en conservant leur fonction dans le raisonnement.
 
 ## Dissertation
 
-**Rappel de méthode.** La forme « Dans quelle mesure votre lecture des œuvres du programme vous permet-elle de souscrire à ce jugement ? » est une forme de discussion : on admet la portée du jugement, on en discute les limites, on précise ce à quoi on souscrit exactement. La citation (l. 32-33) porte sur une **transformation** de l'amour (lutte de prestige, domination), pas sur son essence : le texte lui-même juge ces conditions contingentes (l. 34-40). Les œuvres du programme doivent être éprouvées sur des points précis, pas récitées.
+**Rappel de méthode.** La question « Dans quelle mesure votre lecture des œuvres du programme vous permet-elle de souscrire à ce jugement de Robert Misrahi ? » invite à éprouver une thèse. La citation (l. 32-33) porte sur une **transformation** de l'amour. Repérez ce qui déclenche le conflit et demandez-vous si, une fois engagé, il commande vraiment toutes les relations entre les amants.
 
 **Rappel de cours — l'amour dans les œuvres du programme.**
 
-- **Platon, *Le Banquet* (vers 380 av. J.-C.)** : Éros est un « grand démon », fils de Poros (ressource) et de Pénia (manque) : l'amour naît du manque et désire ce qu'il n'a pas. Le mythe d'Aristophane : les amants, punis d'avoir voulu égaler les dieux, sont coupés en deux et cherchent leur moitié perdue — d'où le désir de fusion et la jalousie quand l'autre se détourne. L'échelle de Diotima : des beaux corps aux belles âmes, aux institutions, aux sciences, jusqu'à la Beauté en soi ; aimer, c'est vouloir enfanter dans la beauté et participer de l'immortel.
-- **Stendhal, *De l'amour* (1822)** : la « cristallisation » — l'imagination couvre de beautés l'objet aimé, né de l'espoir et de l'amour-propre. Quatre espèces d'amour : l'amour-passion, l'amour-tendresse, l'amour-physique, l'amour de vanité. L'amour-propre et la vanité rendent l'amant exigeant et jaloux ; l'amour-tendresse, lui, est doux et sans cristallisation.
-- **Freud, « Contribution à la psychologie de la vie amoureuse » (1910)** : dans l'amour, l'objet est surestimé et sert de substitut au moi idéal ; le fait d'être aimé fonde l'estime de soi. La crainte de perdre l'objet (blessure narcissique) engendre la jalousie, et l'amour côtoie la haine (ambivalence). La tendresse, composante de l'instinct sexuel inhibée quant à son but, fonde des liens durables.
-- **Sartre, cité par le texte de Misrahi** : le conflit est l'essence du rapport à autrui — le regard d'autrui me chosifie (*L'Être et le Néant*, 1943) ; « L'enfer, c'est les autres » (*Huis clos*, 1944). Sartre n'est pas au programme : on ne l'invoque que comme le texte le fait.
+- **Platon, *Le Banquet* (vers 380 av. J.-C.)**. Distinguez les voix du dialogue. Phèdre imagine une armée d'amants et d'aimés. Dans le mythe d'Aristophane, les humains divisés en deux recherchent leur moitié et rêvent de fusion. Socrate rapporte l'enseignement de Diotime. Éros, fils de Poros (ressource) et de Pénia (manque), désire ce qu'il n'a pas et s'ingénie à l'obtenir. L'ascension décrite par Diotime mène de la beauté d'un corps à celle de tous les beaux corps, des âmes, des lois et des sciences, jusqu'à la Beauté en soi. La scène de jalousie, elle, se joue à l'arrivée d'Alcibiade.
+- **William Shakespeare, *Le Songe d'une nuit d'été***. Obéron réclame pour page le jeune Indien. Titania le garde par fidélité à la mère de l'enfant. Une querelle de souveraineté s'envenime jusqu'à l'enchantement de la reine. Une autre scène de la forêt montre comment Lysandre réagit au refus d'Hermia avant que Puck ne se trompe de destinataire.
+- **Stendhal, *La Chartreuse de Parme* (1839)**. Dans la citadelle, Fabrice et Clélia communiquent à distance grâce à des alphabets. À la fin du roman, Fabrice veut que leur fils Sandrino vive auprès de lui. Le rapprochement de ces deux moments permet de mesurer ce qui change dans sa manière de solliciter Clélia.
+- **Sartre dans l'extrait**. Misrahi lui attribue deux idées, le conflit comme fondement des relations à autrui (l. 2-3) et la prétention de chaque amant à soumettre l'autre (l. 27-29). Ces allusions éclairent le texte à résumer. La discussion s'appuie sur les trois œuvres du programme.
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> Interrogez chaque terme de la citation : « lutte de prestige » (qui veut être reconnu le plus aimé, exige des preuves) ; « tentative de domination » (soumettre l'autre, le réduire en dépendance) ; « comme une guerre » (métaphore : rapport de forces où chacun peut asservir ou détruire l'autre) ; « réversibilité destructrice » (le rapport de forces se retourne contre celui qui le mène).
+> Lisez ensemble « Quand » et « alors, oui ». Quelle transformation doit avoir eu lieu pour que Misrahi accepte de comparer l'amour à une guerre ?
 
 > [!INDICATION]
-> Quel présupposé le jugement engage-t-il sur l'amour (la possession, la jalousie) — et quelles bornes assigner au sujet : on discute une dérive de l'amour, pas la guerre au sens militaire, ni l'amitié ?
+> Quel pouvoir cherche-t-on à obtenir quand on demande à l'autre des preuves de préférence ? Relisez la ligne 31 en inversant le point de vue des partenaires.
 
 > [!INDICATION]
-> La forme « dans quelle mesure souscrire » : quelles raisons d'admettre le jugement, quelles raisons de le limiter ? Où le texte lui-même ouvre-t-il la discussion (l. 34-40) ?
+> Quel sens donner au verbe « règle » ? Mesurez la force de « tous » et cherchez dans les œuvres une relation qui permettrait de mettre ce mot à l'épreuve.
 
 #### Solution
 
 - **Lutte de prestige** : prétention de chacun à être le plus aimé, à devenir « le dieu de l'autre », par des exigences de preuves sans cesse renouvelées.
-- **Tentative de domination** : soumettre l'autre à ses exigences, faire des témoignages d'amour des « dus », basculer l'autre dans l'obéissance et la dépendance.
-- **« Comme une guerre »** : métaphore du rapport de forces amoureux ; la « réversibilité destructrice » en est la loi (chacun peut asservir ou être asservi, détruire ou être détruit).
-- **La forme du sujet** (« dans quelle mesure souscrire ») invite à discuter la **portée** du jugement : décrit-il une fatalité de l'amour, ou seulement une dérive (prestige, domination, jalousie) ?
-- **Bornes** : l'amour comme rapport érotique entre deux sujets ; hors sujet : la guerre au sens militaire, une morale générale de la non-violence, l'amitié, une dissertation sur la jalousie seule.
-- **Présupposé à interroger** : l'amour confondu avec la possession de l'autre (« appartient entièrement, corps et âme »).
+- **Tentative de domination**. L'amant fait des témoignages d'amour des « dus » et cherche ainsi à faire basculer l'autre dans l'obéissance et la dépendance. Le mot « tentative » laisse ouverte la question du succès de cette entreprise.
+- **« comme une guerre »**. Le mot « comme » introduit une comparaison. Chacun risque de subir ce qu'il cherche à imposer. Misrahi vient de l'énoncer à la ligne 31. « Qui veut asservir aura à se défendre d'être asservi, ou à sortir du champ de bataille. »
+- **« la réversibilité destructrice qui règle tous les rapports »**. Les positions de celui qui contraint et de celui qui subit peuvent s'inverser. Le verbe « règle » signifie ici que cette logique dicte les conduites. À force de répondre à une exigence par une exigence, on peut détruire la spontanéité qui donne son prix à un témoignage d'amour.
+- **Bornes**. Le cœur du sujet est l'affrontement des partenaires. L'évocation de la guerre au sens militaire n'est pertinente que si elle éclaire la relation entre les amants, comme chez Phèdre.
+- **Présupposé à interroger**. Le jaloux croit que sa partenaire « lui appartient entièrement, corps et âme » (l. 51-52). Peut-on vouloir être préféré sans revendiquer ce droit de propriété ?
 
 ## Problématique
 
 > [!INDICATION]
-> Mettez en tension la citation et sa propre réfutation interne (l. 34-40) : si les conditions de la « guerre » sont contingentes, en quoi le jugement reste-t-il vrai ?
+> Quelle différence y a-t-il entre affirmer que l'amour tourne parfois à la guerre et soutenir qu'une fois la lutte engagée elle détermine toutes les relations du couple ?
 
 > [!INDICATION]
-> La question « dans quelle mesure » appelle une réponse nuancée : sur quoi porte exactement la souscription (le diagnostic de la dérive), et sur quoi porte la réserve (la non-nécessité) ?
+> Cherchez deux cas limites. Que reste-t-il de la comparaison si l'un cède sans riposter ? Que peut produire le désir d'être estimé par l'autre ?
 
 #### Solution
 
-**Dans quelle mesure l'amour qui se transforme en lutte de prestige et en tentative de domination est-il vraiment « comme une guerre » — et cette comparaison vaut-elle pour tout amour, ou seulement pour une manière d'aimer ?** Cette formulation conserve la force du jugement de Misrahi (la dérive en guerre est réelle) tout en ouvrant la discussion sur sa portée (dérive contingente, non essence de l'amour).
-Variante acceptable : *La guerre est-elle l'essence de l'amour, ou seulement le risque de sa dérive possessive ?*
+**Dans quelle mesure l'amour qui se transforme en lutte de prestige et en tentative de domination est-il vraiment « comme une guerre » ? L'inversion des rôles entre les amants est-elle toujours destructrice ?** Les lignes 34-41 précisent la condition énoncée par « Quand ». Misrahi conteste l'idée que tout amour soit condamné. Reste à éprouver la portée de son jugement jusque dans les couples où les volontés s'affrontent.
+On peut aussi se demander *à quelles conditions le désir de compter aux yeux de l'autre se transforme en volonté de le soumettre*.
 
 ## Plan détaillé
 
-Le plan part de ce que le jugement a de fondé (la guerre comme dynamique réelle du conflit des libertés), montre ensuite qu'il ne vaut pas pour tout amour (la contingence selon Misrahi, l'ascension et la tendresse selon les œuvres du programme), et précise enfin à quoi l'on souscrit exactement (un diagnostic de la dérive possessive, non une fatalité). Ce n'est ni un plan chronologique ni un catalogue d'auteurs : chaque partie fait progresser la réponse à la problématique.
+Le plan part des scènes où chaque partenaire retourne contre l'autre le reproche qu'il vient de recevoir. Il éprouve ensuite la portée de « tous les rapports » et cherche enfin comment le désir d'estime peut donner lieu à une émulation favorable aux deux amants.
 
 ### Partie I — Le jugement décrit une dynamique réelle : l'amour comme conflit de libertés et de volontés de puissance
 
@@ -143,96 +145,111 @@ Le plan part de ce que le jugement a de fondé (la guerre comme dynamique réell
 > Chez Misrahi : en quoi l'exigence de preuves, jamais satisfaite, vire-t-elle à l'autoritarisme, et en quoi la dialectique des exigences fait-elle de l'amour un combat de prestige entre « deux dieux tout-puissants » ?
 
 > [!INDICATION]
-> Dans les œuvres du programme : pourquoi l'amour naît-il du manque (Platon), pourquoi embellit-il et exige-t-il (Stendhal), et pourquoi blesse-t-il l'amour-propre et engendre-t-il la jalousie (Freud) ? Que dit Sartre, cité par le texte, du regard d'autrui ?
+> Dans *Le Banquet*, que reproche Alcibiade à Socrate après avoir entendu sa plainte ? Comparez cet échange aux premières répliques des souverains du *Songe*.
 
 #### Solution
 
-- **I.1 — Le mécanisme des preuves et la dérive autoritaire (Misrahi, l. 5-33 ; Sartre)** : chacun se sent « fort et justifié » parce qu'aimé ; l'exigence de preuves, indéfiniment renouvelée (aucun acte ne témoigne « mathématiquement » d'une intériorité), se transforme en autoritarisme ; l'autre, sujet lui aussi, refuse et exige à son tour ; la dialectique tourne au combat des volontés de puissance. Sartre (cité par le texte, l. 3) : le conflit est l'essence du rapport à l'autre, le regard chosifie — « L'enfer, c'est les autres » (*Huis clos*, 1944).
-- **I.2 — Le fondement dans les œuvres du programme** : Platon (*Le Banquet*) : Éros fils de Poros et de Pénia, l'amour naît du manque et veut posséder ; mythe d'Aristophane : la moitié perdue, la fusion désirée, la jalousie quand l'aimé se tourne vers un tiers. Stendhal (*De l'amour*) : la cristallisation embellit l'objet, l'amour de vanité fait de l'amant un exigeant qui demande des preuves. Freud (1910) : l'objet aimé substitut du moi idéal, l'être-aimé condition de l'estime de soi, la perte de l'objet comme blessure narcissique et la jalousie, l'ambivalence amour/haine.
-- *Transition* : mais cette guerre est-elle inévitable, ou seulement une possibilité de l'amour ?
+- **I.1 — De la preuve d'amour à la riposte.** Chacun se sent « fort et justifié » parce qu'aimé. À défaut de certitude sur les sentiments d'autrui, l'amant peut réclamer sans fin des preuves de préférence. Dans la jalousie, il vit la liberté de l'autre comme une atteinte à sa propre existence. Socrate et Alcibiade se reprochent tour à tour de surveiller les marques d'intérêt que chacun accorde à des tiers. Obéron et Titania échangent des soupçons analogues. Dans les deux dialogues, se défendre revient à accuser à son tour.
+- **I.2 — Quand la volonté de vaincre l'emporte.** La querelle des souverains dérègle les saisons. Pour obtenir l'enfant que garde Titania, Obéron va jusqu'à disposer du désir de la reine. Chez Stendhal, la crainte de Fabrice de voir Sandrino aimer un autre père se traduit dans la répétition de « je veux » face à Clélia. La comparaison porte sur ce que les amants prétendent imposer à leur partenaire.
+- *Transition*. Une volonté peut-elle détruire le lien même si l'autre cède sans chercher à prendre le dessus ?
 
-### Partie II — Le jugement ne vaut pas pour tout amour
-
-> [!INDICATION]
-> Chez Misrahi : en quoi les conditions de la guerre sont-elles « contingentes » (l. 34-40), et pourquoi la liberté qui fonde le conflit permet-elle d'inventer une autre démarche ?
+### Partie II — La comparaison guerrière a ses limites
 
 > [!INDICATION]
-> Dans les œuvres du programme : chez Platon, qu'est-ce que l'échelle de Diotima ajoute au mythe d'Aristophane ? Chez Stendhal, qu'est-ce que l'amour-tendresse apporte contre l'amour de vanité ? Chez Freud, que vaut la tendresse contre le narcissisme amoureux ?
+> Comparez les effets de la victoire d'Obéron et de celle de Fabrice. Dans quelles conditions Titania et Clélia ont-elles cédé ?
+
+> [!INDICATION]
+> Selon Aristophane, que répondraient les amants si Héphaïstos leur proposait de les réunir ? Confrontez cette hypothèse à la demande qu'Hermia adresse à Lysandre dans la forêt.
 
 #### Solution
 
-- **II.1 — Misrahi lui-même : des conditions contingentes (l. 34-40)** : les « auteurs pessimistes » généralisent abusivement de l'observation fréquente à la nécessité ; puisqu'il y a conflit des libertés, il y a liberté, donc « possibilité constante d'inventer une autre démarche » — la partie positive du livre, la « joie d'amour ».
-- **II.2 — Les œuvres du programme : l'amour comme ascension et comme tendresse** : Platon, l'échelle de Diotima — des beaux corps à la Beauté en soi, enfanter dans la beauté pour participer de l'immortel : l'amour élève au lieu de posséder. Stendhal : les quatre espèces d'amour (amour-passion, amour-tendresse, amour-physique, amour de vanité) ; l'amour-tendresse est doux, sans cristallisation ni exigence. Freud : la tendresse, composante inhibée quant au but, fonde des liens durables.
-- *Transition* : mais alors, que retenir exactement du jugement de Misrahi ?
+- **II.1 — La destruction sans riposte, la paix sans égalité.** Clélia consent par amour au projet de Fabrice. La maladie feinte de Sandrino devient réelle et sa mort est suivie de celle de Clélia. L'issue est tragique malgré l'absence de représailles. À l'inverse, la danse des époux réconciliés dans *Le Songe* laisse intacte la question du consentement de Titania au moment de céder l'enfant.
+- **II.2 — La liberté de consentir ou de refuser.** Les conditions de la guerre sont « contingentes » (l. 34-35). Aristophane imagine un désir de fusion partagé. Lysandre invoque lui aussi l'unité des cœurs, mais Hermia tient à ce qu'il dorme à quelque distance. Il respecte sa demande, même si Puck se méprend sur le sens de la distance qu'il observe entre eux. Un refus peut donc être entendu sans être traité comme une offense.
+- *Transition*. Faut-il pour autant renoncer à toute recherche de prestige pour échapper à la guerre ?
 
-### Partie III — Souscrire au jugement comme diagnostic d'une dérive, non comme fatalité
-
-> [!INDICATION]
-> Chez Misrahi (l. 41-58) : quels présupposés rendent la jalousie possible (l'aimé « appartient entièrement, corps et âme »), et pourquoi la liberté de l'aimée est-elle vécue comme une trahison qui « nie et assassine » ?
+### Partie III — Le désir d'estime peut fortifier le lien amoureux
 
 > [!INDICATION]
-> Que répond-on finalement à la question posée : sur quoi porte la souscription (le diagnostic de la guerre de la possession, la « réversibilité destructrice »), et sur quoi porte la réserve (la contingence, la liberté, la « joie d'amour ») ?
+> Qui doit faire ses preuves dans l'armée imaginée par Phèdre ? Rapprochez cette hypothèse du récit que fait Alcibiade de la conduite de Socrate à Potidée.
+
+> [!INDICATION]
+> Mettez en regard deux inventions, le recours d'Obéron au suc de la fleur et l'alphabet de Fabrice. Que peuvent encore décider Titania et Clélia ?
 
 #### Solution
 
-- **III.1 — La jalousie comme prétention à posséder (Misrahi, l. 41-58)** : la jalousie naît de la prétention à ce que l'aimée « appartienne entièrement, corps et âme » au sujet ; toute décision affective libre de l'aimée est vécue comme trahison et comme dépossession — le sujet « nie et assassine ». La « réversibilité destructrice » règne quand chacun veut asservir ou fuir : « Qui veut asservir aura à se défendre d'être asservi, ou à sortir du champ de bataille. »
-- **III.2 — La réponse à la question posée** : on souscrit au jugement dans la mesure où il diagnostique avec justesse la dérive de l'amour en guerre de la possession (prestige, domination, jalousie) ; on refuse d'en faire la vérité de tout amour, puisque la liberté qui fonde le conflit permet toujours d'inventer une autre manière d'aimer — l'amour comme rapport de deux libertés peut être la joie.
+- **III.1 — De la rivalité à l'émulation.** Dans l'armée de Phèdre, chaque amant tient à mériter l'estime de son compagnon. Après le combat de Potidée, Socrate et Alcibiade veulent chacun que l'autre soit distingué. La scène de jalousie du début de leur échange ne résume donc pas « tous les rapports » entre eux.
+- **III.2 — Laisser l'initiative à l'autre.** La double ascendance d'Éros chez Diotime associe le manque à l'ingéniosité. Mais toute invention ne sert pas la domination. Les deux alphabets préparés séparément à la prison permettent à Fabrice et à Clélia de poursuivre des fins différentes en se parlant. Le charme d'Obéron, lui, dispose du désir de Titania à son insu.
+- *Conclusion*. La comparaison éclaire l'escalade des contraintes. La possibilité de changer de rôle ouvre aussi la voie à une relation où chacun se montre digne de l'autre et l'accueille comme un interlocuteur libre.
 
 ## Références et exemples
 
 | Référence ou exemple | Ce qu'il apporte | Où il sert dans le plan |
 |---|---|---|
-| Robert Misrahi, *La Joie d'amour — pour une érotique du bonheur* (Autrement, 2014), p. 42-47 | le mécanisme des preuves et l'autoritarisme (l. 5-24) ; la dialectique des volontés de puissance et la citation (l. 25-33) ; la contingence (l. 34-40) ; la jalousie comme possession (l. 41-58) | I.1, III.1, amorce et transitions |
-| Platon, *Le Banquet* (vers 380 av. J.-C.) | Éros fils de Poros et Pénia (l'amour naît du manque) ; mythe d'Aristophane (moitié perdue, fusion, jalousie) ; échelle de Diotima (ascension vers la Beauté, enfanter dans la beauté) | I.2 (manque, jalousie), II.2 (ascension) |
-| Stendhal, *De l'amour* (1822) | la cristallisation ; les quatre espèces d'amour (passion, tendresse, physique, vanité) ; l'amour-propre comme ressort de l'exigence | I.2 (cristallisation, vanité), II.2 (amour-tendresse) |
-| Freud, « Contribution à la psychologie de la vie amoureuse » (1910) | l'objet aimé comme substitut du moi idéal ; la blessure narcissique et la jalousie ; l'ambivalence amour/haine ; la tendresse | I.2 (narcissisme, jalousie), II.2 (tendresse) |
-| Sartre, *Huis clos* (1944), « L'enfer, c'est les autres » — cité par le texte de Misrahi (l. 3) | le regard d'autrui comme conflit et chosification (relais du texte, hors programme) | I.1 |
-| Les questions de l'amant exigeant (l. 20-24) : « Tu m'aimes ? Te sacrifierais-tu pour moi ? » | l'exigence de preuves comme itération indéfinie | I.1 (exemple du texte, exploité) |
+| Robert Misrahi, *La Joie d'amour — pour une érotique du bonheur* (2014), p. 42-47 | exigence de preuves (l. 5-24), retournement de la contrainte (l. 25-33), contingence (l. 34-41), jalousie (l. 42-59) | Introduction, I.1, II.2 et conclusion |
+| Platon, *Le Banquet*, 213c-214d et 220d-221a | Socrate et Alcibiade se reprochent leur jalousie, mais chacun revendique pour l'autre le prix de la bravoure | I.1 et III.1 |
+| Platon, *Le Banquet*, 192c-e, 178e-179a et 203b-e | offre imaginée par Aristophane, armée de Phèdre, généalogie d'Éros chez Diotime | II.2, III.1 et III.2 |
+| Shakespeare, *Le Songe d'une nuit d'été*, acte II, scènes 1 et 2, et acte IV, scène 1 | querelle et enchantement de Titania, demande d'Hermia, levée du sort et réconciliation | I.1, I.2, II et III.2 |
+| Stendhal, *La Chartreuse de Parme*, chap. XXVIII | les exigences de Fabrice, le sacrifice de Clélia et la mort de Sandrino | I.2 et II.1 |
+| Stendhal, *La Chartreuse de Parme*, chap. XIX | les alphabets de Fabrice et de Clélia ouvrent une conversation dont chacun peut prendre l'initiative | III.2 |
 
 ## Dissertation rédigée
 
 > [!INDICATION]
-> Rédigez d'abord l'introduction (amorce sur le constat de l'échec, définitions des termes de la citation, bornes, annonce du plan) et vérifiez que chaque partie fait progresser la réponse à la problématique avant de lire la solution complète.
+> Partez du paradoxe d'une preuve d'amour exigée. Comment mène-t-il à la question de la réversibilité ? Vérifiez ensuite que chaque partie fait progresser votre réponse avant de lire la solution complète.
 
 #### Solution
 
-Misrahi part d'un constat souvent répété : l'amour ne pourrait être qu'un échec, à côté de la lassitude sexuelle, à cause du conflit des libertés. La citation soumise à la discussion en précise le second versant : quand l'amour se transforme en lutte de prestige et en tentative de domination, alors il est « comme une guerre », et c'est la « réversibilité destructrice » qui règle tous les rapports. La « lutte de prestige », c'est la prétention de chacun à être le plus aimé, à devenir « le dieu de l'autre », en exigeant des preuves sans cesse renouvelées. La « domination », c'est soumettre l'autre à ces exigences, le faire basculer dans l'obéissance et la dépendance. Dire que l'amour est « comme une guerre », c'est dire que le rapport amoureux devient un rapport de forces où chacun peut asservir ou détruire l'autre ; la « réversibilité destructrice », c'est le retournement de ce rapport de forces contre celui qui le mène. Le jugement porte sur une certaine manière d'aimer — celle qui confond amour et possession —, non sur l'amour en tant que tel. Les œuvres du programme, consacrées à l'amour — Platon, *Le Banquet* ; Stendhal, *De l'amour* ; Freud, « Contribution à la psychologie de la vie amoureuse » — permettent de l'éprouver. Dans quelle mesure peut-on souscrire au jugement de Misrahi : la guerre décrit-elle une fatalité de l'amour, ou seulement une de ses dérives ? Nous verrons d'abord que le jugement décrit une dynamique réelle et fréquente de l'amour ; puis qu'il ne vaut pas pour tout amour ; enfin nous préciserons à quoi l'on souscrit exactement.
+L'amant qui exige une déclaration et l'obtient sait qu'on lui a obéi. Sait-il pour autant qu'on l'aime ? Ce doute éclaire la comparaison de Robert Misrahi. Dans la « lutte de prestige », chacun aspire à être le plus aimé. Cette rivalité tourne à la « tentative de domination » dès que l'un prétend dicter à l'autre les marques de sa préférence. Il s'expose à subir la même contrainte en retour. L'amour devient « comme une guerre ». Mais suffit-il que deux volontés se mesurent pour que la « réversibilité destructrice » en vienne à régler « tous les rapports » ? En confrontant *Le Banquet* de Platon, *Le Songe d'une nuit d'été* de William Shakespeare et *La Chartreuse de Parme* de Stendhal, nous verrons comment le besoin d'être préféré peut faire des amants deux adversaires. Nous examinerons ensuite ce que la comparaison guerrière laisse échapper, avant de chercher à quelles conditions le désir d'estime mutuelle peut fortifier le lien amoureux.
 
 * * *
 
-Ce que le jugement a de fondé, c'est d'abord le constat du conflit des libertés. Le texte de Misrahi le déploie : chacun, parce qu'il est aimé, se sent « fort et justifié », et cette assurance, nourrie par un amour de soi déjà conséquent, exige des « preuves », toujours plus de preuves, de l'amour que l'autre lui porte. Mais aucun geste, aucun acte, aucune parole ne peut en témoigner mathématiquement : la demande, jamais satisfaite, « se transforme en autoritarisme », fait des témoignages d'amour des « dus », et bascule l'autre dans l'obéissance et la dépendance. Or, selon Sartre que cite le texte, le conflit est l'essence des relations à l'autre : le regard d'autrui me prend pour objet, me chosifie — « L'enfer, c'est les autres » (*Huis clos*, 1944). Platon, dans *Le Banquet*, fonde l'amour dans le manque : Éros est fils de Poros et de Pénia, de la ressource et du besoin ; aimer, c'est désirer ce que l'on n'a pas et vouloir se l'approprier. Le mythe d'Aristophane le dit : chaque amant cherche sa moitié perdue et rêve de fusion ; que l'aimé se tourne vers un tiers, et la jalousie s'installe. Stendhal, dans *De l'amour*, analyse la « cristallisation » : l'imagination embellit l'objet aimé, et l'amour-propre — l'« amour de vanité » — fait de l'amant un exigeant qui veut être préféré, craint la comparaison, demande des preuves : la lutte de prestige est déjà là. Freud, dans « Contribution à la psychologie de la vie amoureuse » (1910), montre que l'objet aimé sert de substitut au moi idéal : notre estime de nous-mêmes passe par le fait d'être aimé, et la crainte de perdre l'objet, blessure narcissique, engendre la jalousie ; l'amour côtoie ainsi la haine. La guerre des volontés de puissance que décrit Misrahi — « deux dieux tout-puissants » ne pouvant coexister — a donc un fondement réel dans cette structure de l'amour. Mais cette guerre est-elle inévitable, ou seulement une possibilité de l'amour ?
+Ce que le jugement a de fondé, c'est d'abord le constat du conflit des libertés. Chacun, parce qu'il est aimé, se sent « fort et justifié ». Mais aucune marque d'affection ne prouve à coup sûr ce que l'autre éprouve. Si l'amant fait des « preuves » qu'il réclame autant de « dus », un regard accordé à un tiers suffit à le blesser. Persuadé que l'être aimé lui appartient, le jaloux se sent lui-même nié dès que l'autre use de sa liberté. Dans *Le Banquet* (213c-214d), Socrate demande plaisamment à Agathon de le protéger. Il ne pourrait plus regarder un beau garçon ni lui parler sans provoquer la colère d'Alcibiade. Celui-ci retourne l'accusation. À l'en croire, Socrate ne supporterait pas de l'entendre louer en sa présence quelqu'un d'autre, fût-ce un dieu. Les convives devaient faire l'éloge d'Éros. Voici qu'il s'agit de savoir qui aura le droit de louer qui. La même symétrie gouverne la dispute d'Obéron et de Titania dans *Le Songe* (II, 1). Au roi qui rappelle qu'il est son seigneur, la reine réplique qu'elle est donc sa dame. Titania soupçonne Obéron d'aimer Hippolyta, Obéron soupçonne Titania d'aimer Thésée. Chacun se défend en accusant à son tour. Ainsi s'installe la « réversibilité » dont parle Misrahi.
+
+La lutte devient destructrice quand le désir de l'emporter éclipse le souci de l'être aimé. Titania rappelle que ses querelles avec Obéron interrompent les rondes des fées et dérèglent jusqu'au cours des saisons. Elle reconnaît qu'ils en sont tous deux responsables. Obéron en conclut que la reine peut rétablir la paix en lui cédant pour page le jeune Indien. Or Titania élève le garçon par fidélité à la mémoire de la mère de l'enfant. Même l'appel à la concorde sert à faire plier l'autre. Devant le refus de la reine, Obéron recourt à un charme qui la rendra amoureuse du premier être qu'elle verra à son réveil. Ce sera Bottom, affublé d'une tête d'âne. Pour s'assurer la victoire, le roi va jusqu'à disposer du désir de sa compagne.
+
+Chez Stendhal aussi, le sort d'un enfant devient l'enjeu d'une lutte entre les amants. À la fin de *La Chartreuse* (chap. XXVIII), Fabrice souffre à l'idée que Sandrino, son fils, puisse s'attacher au marquis Crescenzi comme à un père. Il demande à Clélia que l'enfant vive avec lui. Dans une seule phrase, « je veux » revient quatre fois, jusque dans l'étrange formule « je veux qu'il s'accoutume à m'aimer ». La crainte de ne pas être aimé prend la forme du commandement. On mesure alors la violence que peut dissimuler ce que le narrateur appelle un « caprice de tendresse ». Fabrice veut l'affection d'un fils, Obéron les services d'un page. Chacun fait de son désir une obligation pour sa compagne.
 
 * * *
 
-Le jugement ne vaut pourtant pas pour tout amour, et Misrahi le précise lui-même : « ces conditions » sont « contingentes » ; les « auteurs pessimistes », « observateurs ou auteurs pressés », généralisent abusivement de l'observation fréquente des conflits à la nécessité de l'échec. Puisqu'il y a conflit des libertés, il y a liberté, donc « possibilité constante d'inventer une autre démarche » en amour. Platon le montre avec l'échelle de Diotima dans *Le Banquet* : des beaux corps aux belles âmes, aux belles lois et aux belles sciences, jusqu'à la Beauté en soi ; aimer, c'est alors vouloir enfanter dans la beauté pour participer de l'immortel — l'amour élève au lieu de posséder. Stendhal distingue quatre espèces d'amour dans *De l'amour* : l'amour-passion, l'amour-tendresse, l'amour-physique, l'amour de vanité ; l'amour-tendresse est doux, sans cristallisation ni exigence, fondé sur l'affection réciproque. Freud distingue de son côté la tendresse, composante de l'instinct sexuel inhibée quant à son but, qui fonde des liens durables. L'amour n'est donc pas essentiellement guerre : il le devient quand on le confond avec la possession de l'autre. Mais alors, que retenir exactement du jugement ?
+La victoire d'un seul peut pourtant faire le malheur des deux amants. Où serait alors la riposte de l'adversaire ? Clélia est terrifiée à l'idée de simuler la maladie puis la mort de Sandrino pour le soustraire au marquis. Si elle finit par céder, c'est précisément parce qu'elle aime Fabrice. L'enfant tombe réellement malade et meurt quelques mois après la supercherie. Clélia lui survit à peine. Ce qui se retourne contre Fabrice, c'est le succès même de sa demande. La comédie de Shakespeare dissocie autrement domination et destruction. Obéron attend d'avoir obtenu l'enfant pour délivrer Titania du charme, puis les époux dansent ensemble (*Le Songe*, IV, 1). La réconciliation laisse entière la question du consentement de la reine. La paix peut donc recouvrir une victoire unilatérale, tout comme la catastrophe peut survenir sans représailles.
+
+Surtout, le jugement ne vaut pas pour tout amour, et Misrahi le précise lui-même. Puisqu'il y a conflit des libertés, il y a liberté, donc « possibilité constante d'inventer une autre démarche » en amour. L'un peut résister et l'autre accueillir ce refus sans y voir une offense. Dans le mythe d'Aristophane, chaque amant cherche sa moitié perdue et rêve de fusion. Si Héphaïstos proposait aux amants de les souder pour toujours, tous deux y consentiraient (*Le Banquet*, 192c-e). Lysandre fait un rêve analogue quand il propose à Hermia de partager sa couche sous prétexte que leurs deux cœurs n'en font qu'un (*Le Songe*, II, 2). Or Hermia lui demande de s'étendre plus loin. Lysandre y consent. Quand Puck les découvre endormis à distance, il prend pour une marque de dédain ce que le spectateur sait être un geste de respect. Voilà bien la difficulté de lire un sentiment dans un geste. L'accord des amants peut se manifester jusque dans leur façon d'accepter un désaccord.
+
+Faut-il pour autant renoncer à toute recherche de prestige pour échapper à la guerre ?
 
 * * *
 
-On souscrit au jugement de Misrahi comme à un diagnostic, non comme à une fatalité. La jalousie, selon le texte, naît de présupposés tenus pour évidents : l'aimée « appartient entièrement, corps et âme » à celui qui se croit le plus aimé, et elle doit s'interdire toute décision affective sans son consentement. Toute liberté de l'aimée est alors vécue comme une trahison, comme si la « propriété » échappait au sujet, qui la « nie et assassine ». La « réversibilité destructrice » règne quand chacun veut asservir l'autre ou fuir : « Qui veut asservir aura à se défendre d'être asservi, ou à sortir du champ de bataille. » L'amour est bien « comme une guerre » dans cette dérive, où il se transforme en lutte de prestige et en tentative de domination. Mais tant que chacun reconnaît l'autre comme un sujet libre, une autre érotique est possible — celle de la « joie d'amour » que Misrahi développe dans la partie positive de son livre, où aimer cesse d'exiger des preuves pour reconnaître la liberté de l'autre. Souscrire au jugement de Misrahi, c'est donc admettre qu'il diagnostique avec justesse une dérive fréquente de l'amour, la guerre de la possession ; c'est refuser d'en faire la vérité de tout amour, puisque la liberté qui fonde le conflit permet toujours d'inventer une autre manière d'aimer.
+Tout dépend de celui dont on attend des preuves. Désirer l'estime de l'autre peut conduire à s'imposer à soi-même le devoir de la mériter. Phèdre imagine une armée d'amants et d'aimés dont chacun rougirait de se montrer lâche sous les yeux de l'autre (*Le Banquet*, 178e-179a). L'émulation les rend solidaires. Le témoignage d'Alcibiade est d'autant plus saisissant qu'on l'a vu jaloux. Blessé à Potidée, il a dû la vie à Socrate, qui a refusé de l'abandonner. Chacun a ensuite voulu que l'autre reçût le prix de la bravoure (220d-221a). Au cœur de la guerre, les deux hommes qui s'accusaient de jalousie rivalisent de générosité. Chacun veut faire reconnaître le mérite de son compagnon. C'est dire combien pèse le mot « tous » dans le jugement de Misrahi.
+
+La réciprocité devient féconde quand chacun peut répondre à l'autre d'une façon que celui-ci n'avait pas prévue. Selon Diotime, Éros est fils de Poros et de Pénia, de la ressource et du manque (*Le Banquet*, 203b-e). Le désir aiguise l'invention. Encore faut-il savoir quelle part elle laisse à l'initiative d'autrui. Dans sa prison, Fabrice trace au charbon les lettres d'un alphabet sur les feuillets d'un bréviaire. Il ignore si Clélia consentira à s'en servir. De son côté, elle a déjà préparé à l'encre un alphabet plus lisible, car elle tient à l'avertir du danger d'empoisonnement qu'il court (*La Chartreuse*, chap. XIX). Le prisonnier espère un entretien amoureux et la jeune fille veut lui sauver la vie. De ces deux intentions naît une conversation qui se renouvelle chaque jour. Obéron aussi avait su inventer un moyen de vaincre un obstacle. Son sortilège décide à la place de Titania. L'alphabet de Fabrice laisse à Clélia le choix de ses mots.
+
+* * *
+
+On peut donc souscrire au jugement de Misrahi dans la mesure où il décrit l'engrenage des exigences réciproques. Sitôt que chaque signe de liberté vaut défi, même une déclaration d'amour peut devenir un acte de soumission. La comparaison guerrière a pourtant ses limites. Une victoire sans riposte peut suffire à tout détruire, et le désir de briller aux yeux de l'autre peut susciter l'émulation. La frontière décisive passe entre exiger d'avance la réponse qui nous rassure et laisser à l'être aimé la liberté de nous surprendre.
 
 > [!METHODE]
-> Pour une forme « dans quelle mesure souscrire à ce jugement » : trois temps — ce que le jugement explique bien (admettre), ce qu'il ne dit pas (limiter), ce à quoi on souscrit exactement (préciser) — et une conclusion qui répond explicitement à la question posée.
+> Pour confronter les œuvres, faites porter la comparaison sur une difficulté précise. Que révèlent, par exemple, les réactions de Titania et de Clélia aux demandes d'Obéron et de Fabrice ? Formulez ce que ce rapprochement change à votre lecture de la citation.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> Ne pas confondre le jugement sur une dérive de l'amour (l. 32-33) avec une thèse sur l'essence de l'amour : le texte dit lui-même, l. 34-40, que ces conditions sont « contingentes ». Inversement, ne pas récuser tout le jugement : la guerre de la possession est bien décrite.
+> « Quand » limite d'emblée le jugement à une transformation de l'amour. Les lignes 34-41 précisent ce point. Pour discuter réellement la thèse, éprouvez aussi la portée de « tous les rapports » et le caractère destructeur de l'inversion des rôles.
 
 > [!PIEGE]
-> Ne pas réduire Platon à la jalousie (mythe d'Aristophane) : ne pas oublier l'échelle de Diotima et l'ascension vers la Beauté. Ne pas réduire Stendhal à l'amour-passion : distinguer les quatre espèces d'amour, dont l'amour-tendresse. Ne pas réduire Freud au narcissisme : la tendresse fonde aussi le lien amoureux.
+> Distinguez l'hypothèse de la fusion chez Aristophane et la scène de jalousie à l'arrivée d'Alcibiade. Dans *Le Songe*, Obéron veut obtenir l'enfant que garde Titania. Lui prêter le projet de reconquérir son amour fausserait l'analyse de la domination.
 
 > [!PIEGE]
-> Sartre n'est pas au programme : le texte de Misrahi le cite (l. 3), on peut l'utiliser comme relais de l'extrait (« L'enfer, c'est les autres », *Huis clos*, 1944), mais les œuvres du programme restent Platon, Stendhal, Freud.
+> Dans *La Chartreuse*, distinguez la maladie simulée de Sandrino, sa maladie réelle puis sa mort quelques mois plus tard. La chronologie fait comprendre ce qui échappe à Fabrice après qu'il a obtenu l'accord de Clélia.
 
 > [!PIEGE]
 > Dans le résumé : ne pas citer le texte entre guillemets, ne pas dépasser 110 mots, et compter avec la convention du sujet — espace, tiret et apostrophe séparent quand les unités sont signifiantes (« l'amour » = 2 mots, « tout-puissants » = 2 mots), mais « aujourd'hui » = 1 mot ; une date, un pourcentage, un sigle = 1 mot.
 
 > [!JURY]
-> Aucun rapport de jury de cette épreuve n'étant déposé, on retient seulement les exigences générales de rédaction de ce type d'épreuve, formulées sans attribution : définitions précises des termes du sujet, références exactes (auteur, titre, date), aucune citation inventée, plan annoncé en introduction et effectivement suivi, aucune numérotation apparente dans le corps de la dissertation, respect de la longueur imposée pour le résumé et du décompte des mots avec la convention du sujet, orthographe et présentation soignées (jusqu'à 2 points sur 20).
+> Le rapport du jury de 2019 (p. 2-5) admet les plans en deux ou trois parties. Il demande de confronter les œuvres à partir d'exemples précis et analysés. Un rapprochement approfondi entre deux œuvres peut suffire pour un argument si les comparaisons varient au fil de la copie.
 
 ## Bilan
 
-- **Méthode du résumé** : repérer les mouvements du texte (échec annoncé et conflit des libertés ; mécanisme des preuves virant à l'autoritarisme et au combat de prestige ; guerre et réversibilité destructrice ; contingence et jalousie comme possession) ; garder la thèse de chaque mouvement et couper citations et exemples ; respecter le budget de 90-110 mots avec la convention de décompte du sujet (espace, tiret, apostrophe séparent si les unités sont signifiantes ; « aujourd'hui » = 1 mot) ; poser un trait vertical tous les vingt mots ; reformuler sans citer ; terminer par `*(109 mots)*`.
-- **Méthode de la dissertation** : la forme « dans quelle mesure souscrire » appelle une discussion en trois temps (admettre / limiter / préciser) ; chaque œuvre du programme (thème de l'amour) est éprouvée sur un point précis — Platon : Éros né du manque, mythe d'Aristophane, échelle de Diotima ; Stendhal : cristallisation, quatre espèces d'amour ; Freud : objet substitut du moi idéal, blessure narcissique, jalousie, tendresse — et le texte de Misrahi fournit à la fois le mécanisme (preuves, autoritarisme, prestige) et sa propre réfutation (contingence, l. 34-40) ; distinguer la dérive (guerre de la possession) de l'essence de l'amour.
-- **Notions et références à revoir** : le conflit des libertés et le regard chez Sartre (cité par le texte, l. 3 ; *Huis clos*, 1944) ; Éros fils de Poros et Pénia, Aristophane, Diotima (Platon, *Le Banquet*, vers 380 av. J.-C.) ; cristallisation et amour-tendresse (Stendhal, *De l'amour*, 1822) ; « Contribution à la psychologie de la vie amoureuse » (Freud, 1910) ; chez Misrahi (Autrement, 2014, p. 42-47) : preuves et autoritarisme, « deux dieux tout-puissants », contingence (l. 34-40), jalousie et possession « corps et âme » (l. 41-58).
+- **Méthode du résumé**. Restituer dans l'ordre l'opinion initiale, la surenchère des exigences, la réserve sur la fatalité de l'échec et le cas particulier de la jalousie. Reformuler, compter selon la convention du sujet, poser un trait vertical tous les vingt mots et indiquer le total exact. La proposition ci-dessus compte 109 mots.
+- **Méthode de la dissertation**. Distinguer ce qui déclenche l'affrontement, ce que l'inversion des rôles peut détruire et ce que le désir d'estime peut construire. La conclusion doit préciser jusqu'où l'on souscrit au jugement.
+- **Notions et références à revoir**. La réversibilité et la contingence chez Misrahi, la jalousie et l'émulation dans *Le Banquet*, le pouvoir et le consentement dans *Le Songe*, les initiatives de Clélia et les exigences de Fabrice dans *La Chartreuse*.
 - **Sujets voisins** : toute citation du texte invitant à discuter, par les œuvres du programme, l'amour comme conflit des libertés, la jalousie, le désir de possession et la possibilité d'une autre érotique ; tout sujet en « dans quelle mesure peut-on souscrire à… ».

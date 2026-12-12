@@ -4,6 +4,8 @@
 
 **Rédaction** · Claude Opus 5.5 Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 **L'épreuve.** La quatrième épreuve d'admissibilité de la voie Orient est commune au concours interne et au troisième concours ; en 2025, le sujet est le même pour les deux. Il s'agit de résoudre un cas pratique diplomatique et consulaire rédigé en anglais, à partir d'un dossier composé de documents en anglais et en français. La définition de l'épreuve annonce la rédaction, en anglais, d'une note verbale, d'un mémorandum, d'un communiqué de presse ou d'éléments de langage. Durée : 3 heures ; coefficient 2 ; toute note inférieure à 10 sur 20 est éliminatoire.
@@ -14,7 +16,7 @@
 - des éléments de langage pour répondre aux questions de la presse internationale qui couvrira le sommet (environ 300 mots) ;
 - des éléments de langage pour un entretien bilatéral du ministre avec un homologue étranger ; le pays est au choix du candidat, mais il ne doit pas encore être convaincu de suivre une diplomatie féministe, ou de l'annoncer publiquement (environ 300 mots).
 
-Les trois textes ont le même émetteur, mais trois destinataires et trois usages : un écrit publié tel quel, une parole orale et réactive face à des journalistes, une parole orale et persuasive en tête-à-tête. Tout le sujet tient dans cette différence de registre.
+Les trois textes ont le même émetteur et deux destinataires. Le ministre s'adresse à la presse internationale par écrit puis à l'oral, avant de chercher à convaincre un homologue en tête-à-tête. À chaque usage correspond un registre.
 
 **Le dossier (41 pages).**
 
@@ -22,12 +24,12 @@ Les trois textes ont le même émetteur, mais trois destinataires et trois usage
 |---|---|---|---|
 | 1. *Progress on the Sustainable Development Goals: The Gender Snapshot 2024*, ONU Femmes et département des affaires économiques et sociales des Nations unies (p. 4 à 36) | rapport statistique, anglais | l'état de l'égalité dans les 17 objectifs de développement durable : pauvreté, faim, santé, éducation, violences, conflits, climat, numérique, données | une ou deux données datées par production |
 | 2. Déclaration de Jean-Noël Barrot, réunion ministérielle du groupe FFP+, New York, 25 septembre 2024 (p. 37-38) | discours, français | la doctrine française et ses preuves ; l'annonce de la conférence de 2025 en France | source des positions du ministre |
-| 3. *Political Declaration on Feminist Approaches to Foreign Policy*, 78e Assemblée générale, 20 septembre 2023 (p. 39) | déclaration, anglais | la liste des pays du groupe FFP+ et six engagements, dont la reconnaissance de stades différents | réponse à l'objection « agenda occidental » |
+| 3. *Political Declaration on Feminist Approaches to Foreign Policy*, 78e Assemblée générale, 20 septembre 2023 (p. 39) | déclaration, anglais | des exemples de pays du groupe FFP+ en 2023 et six engagements, dont la reconnaissance de stades différents | réponse à l'objection « agenda occidental » |
 | 4. Dépliant du ministère, 8 mars 2024, « Nouvelles actions pour 2024-2025 » (p. 40-41) | dépliant, français | actions internationales, actions en faveur des Françaises à l'étranger, actions internes au ministère | preuves concrètes, volet consulaire, exemplarité |
 
-**Ce que l'épreuve évalue.** Trois savoir-faire : lire une commande administrative (émetteur, destinataire, genre, longueur) ; sélectionner, dans un dossier long, les faits qui servent chaque texte ; écrire un anglais diplomatique clair, dans trois registres différents. Les connaissances extérieures ne sont pas exigées, mais elles distinguent les meilleures copies, à condition d'être exactes.
+**Ce que l'épreuve évalue.** Trois savoir-faire : lire une commande administrative (émetteur, destinataire, genre, longueur) ; sélectionner, dans un dossier long, les faits qui servent chaque texte ; écrire un anglais diplomatique clair, dans trois registres différents. L'épreuve n'a pas de programme propre. Le jury valorise la connaissance des initiatives françaises et, lorsque l'anglais et la forme professionnelle sont maîtrisés, une réflexion personnelle étayée.
 
-**Difficulté.** Moyenne. La langue n'est pas le principal obstacle ; le tri l'est : le document 1 aligne trente-trois pages de statistiques, alors que les trois productions réunies tiennent en 800 mots. La troisième production est la plus discriminante, parce qu'elle oblige à choisir un pays crédible et à adapter l'argumentaire à ses intérêts.
+**Difficulté.** Moyenne. La langue n'est pas le principal obstacle ; le tri l'est : le document 1 aligne trente-trois pages de statistiques, alors que les trois productions réunies totalisent environ 800 mots. La troisième production demande un effort particulier, parce qu'elle oblige à choisir un pays crédible et à adapter l'argumentaire à ses intérêts.
 
 **Gestion du temps.**
 
@@ -39,9 +41,9 @@ Les trois textes ont le même émetteur, mais trois destinataires et trois usage
 | Éléments de langage bilatéraux, choix du pays compris | 50 min |
 | Relecture : anglais, chiffres, longueurs | 20 min |
 
-**À ne pas laisser passer.** Les trois productions sont obligatoires et la note est éliminatoire sous 10 : trois textes complets et sobres valent mieux qu'un texte brillant suivi de deux ébauches. Les longueurs sont indicatives (*approximately*) ; un écart d'environ 10 % reste raisonnable.
+**À ne pas laisser passer.** Les trois productions sont obligatoires et la note est éliminatoire sous 10 : trois textes complets et sobres valent mieux qu'un texte brillant suivi de deux ébauches. Les longueurs sont indicatives (*approximately*) ; viser un écart inférieur à 10 % est un repère de travail. Le sujet ne fixe aucune tolérance chiffrée.
 
-**Sources et limites.** Aucun rapport de jury n'est disponible pour cette session : les attentes décrites ici relèvent des règles générales de l'exercice et ne sont attribuées à aucun jury. Le texte extrait du sujet restitue mal plusieurs figures du document 1 : valeurs de la figure 2, carte de la figure 5, noms de pays de la figure 9, nuage de points de la figure 13, codes couleur du tableau de suivi de l'ODD 5 (p. 27 à 32). Aucune n'est nécessaire : les données utilisées ci-dessous figurent en clair dans les paragraphes du rapport.
+**Sources et limites.** Le rapport de la présidente des jurys de l'INSP pour 2025 (p. 116-117) traite de ce sujet commun aux deux concours. Pour le communiqué et les réponses à la presse, le jury invite à concilier l'angle français et la dimension multilatérale du sommet. Pour l'entretien, il apprécie le choix d'un partenaire exigeant et le tact des arguments qui relient la diplomatie féministe aux objectifs de développement durable. Il recommande de lire les publications du ministère en anglais.
 
 ## Rappels de cours
 
@@ -49,7 +51,7 @@ Les trois textes ont le même émetteur, mais trois destinataires et trois usage
 
 | Date | Repère |
 |---|---|
-| 1979 | Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes (CEDAW) ; son comité adopte des recommandations générales, dont le projet n° 40 sur la représentation égale et inclusive des femmes dans la décision, salué par le document 2 |
+| 1979 | Adoption de la Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes (CEDAW). Le comité institué par cette convention a adopté en octobre 2024 la recommandation générale n° 40 sur la représentation égale et inclusive des femmes dans la prise de décision, encore à l'état de projet dans le document 2 |
 | 1995 | Déclaration et Programme d'action de Pékin (quatrième Conférence mondiale sur les femmes), douze domaines critiques ; trentième anniversaire en 2025 |
 | 2000 | Résolution 1325 du Conseil de sécurité, fondatrice de l'agenda « Femmes, paix et sécurité » ; vingt-cinquième anniversaire en 2025 |
 | 2014 | La Suède adopte la première politique étrangère féministe (droits, représentation, ressources) ; le gouvernement suédois y renonce en 2022 |
@@ -67,7 +69,7 @@ Les trois textes ont le même émetteur, mais trois destinataires et trois usage
 - numérique : laboratoire pour les droits des femmes en ligne, projet de résolution de l'Assemblée générale présenté avec les Pays-Bas contre les violences en ligne, sommet de Paris sur l'intelligence artificielle de février 2025 (documents 2 et 4) ;
 - conflits : respect des droits des femmes posé comme condition à toute reprise du dialogue politique avec les Talibans ; condamnation des violences sexuelles commises par le Hamas le 7 octobre 2023 ; rappel du sort des femmes yézidies victimes de Daech ; soutien aux victimes des exactions russes en Ukraine et aux victimes de violences sexuelles en RDC et en RCA ; soutien au fonds de Nadia Murad et du Dr Denis Mukwege et à la première conférence internationale des procureurs contre l'impunité des violences sexuelles (La Haye, mars 2024) ; prix Simone Veil remis au Mouvement des survivantes de Centrafrique (documents 2 et 4) ;
 - financement : Fonds de soutien aux organisations féministes (FSOF), présenté comme le premier fonds au monde par ses financements et son amplitude géographique, que le ministre s'engage à pérenniser (document 2) ;
-- exemplarité : formation obligatoire des agents de catégorie A, programme « Tremplin » étendu aux agentes de catégorie B, travail sur les écarts de rémunération, conciliation des temps de vie (document 4).
+- exemplarité (mesures annoncées pour 2024-2025) : formation obligatoire des agents de catégorie A, programme « Tremplin » étendu aux agentes de catégorie B, travail sur les écarts de rémunération, conciliation des temps de vie (document 4).
 
 **3. Les genres de la communication diplomatique.**
 
@@ -81,11 +83,11 @@ Les trois textes ont le même émetteur, mais trois destinataires et trois usage
 
 Conventions de l'anglais écrit : choisir l'orthographe britannique et s'y tenir (*organisation*, *programme*, *recognise*, *per cent*) ; dates au format « 8 March 2024 » ; « the Minister for Europe and Foreign Affairs » pour le ministre ; nombres en chiffres au-delà de dix, sauf en début de phrase.
 
-**4. Le versant consulaire.** Les fonctions consulaires sont définies par l'article 5 de la Convention de Vienne sur les relations consulaires (1963) : notamment prêter secours et assistance aux ressortissants, sauvegarder les intérêts des mineurs, assurer leur représentation devant les tribunaux. La diplomatie féministe a donc un versant consulaire, que le dossier documente :
+**4. Le versant consulaire.** L'article 5 de la Convention de Vienne sur les relations consulaires (1963) prévoit notamment l'assistance aux ressortissants et, dans les limites du droit local, la protection des intérêts des mineurs. Si un ressortissant ne peut défendre ses droits à temps, le consulat peut, dans le respect des règles et procédures locales, le représenter ou organiser sa représentation pour demander des mesures provisoires (alinéa i). Le dossier illustre plusieurs enjeux consulaires.
 
 - le ministère accompagne les Françaises victimes de violences conjugales ou sexuelles et de mariages forcés dans les procédures judiciaires et les met en relation avec des structures d'hébergement (document 4) ;
 - dans 18 % des pays, les femmes n'ont pas les mêmes droits que les hommes pour transmettre leur nationalité à leur conjoint et à leurs enfants (document 1, p. 5 et 15), ce qui touche directement les familles binationales ;
-- en 2020, les femmes représentaient 64 % des victimes détectées de la traite à des fins d'exploitation sexuelle, et les filles 27 % de plus (document 1, p. 21).
+- en 2020, parmi les victimes détectées de la traite à des fins d'exploitation sexuelle, 64 % étaient des femmes et 27 % des filles, soit 91 % au total (document 1, p. 21).
 
 **5. Lexique.**
 
@@ -112,22 +114,22 @@ Conventions de l'anglais écrit : choisir l'orthographe britannique et s'y tenir
 | Donnée | Page | Usage possible |
 |---|---|---|
 | au rythme actuel, 137 ans de plus pour éliminer l'extrême pauvreté des femmes | 5, 11 | communiqué |
-| aucun indicateur de l'ODD 5 n'a atteint ou presque atteint sa cible | 27 | presse |
+| à l'échelle mondiale, aucun des 18 indicateurs et sous-indicateurs de l'ODD 5 n'entre dans la catégorie *target met or almost met* en 2024. Pour quatre d'entre eux, les données sont insuffisantes | 27 | presse |
 | 3 688 incidents de violences sexuelles liées aux conflits vérifiés par l'ONU en 2023, en hausse de 50 % sur 2022 ; 95 % des victimes sont des femmes et des filles | 24 | communiqué, presse |
 | 612 millions de femmes et de filles vivaient en 2023 à moins de 50 km d'un conflit armé, 41 % de plus qu'en 2015 | 6, 24 | presse, bilatéral |
 | femmes : 9,6 % des négociateurs en moyenne dans plus de 50 processus de paix (données préliminaires 2023) | 24 | bilatéral |
 | les sorties d'école précoces des filles coûtent 210 milliards de dollars par an à l'Afrique subsaharienne, plus de 10 % du PIB régional | 5, 9 | bilatéral |
-| l'électrification rend les femmes de 9 à 23 points plus susceptibles de travailler hors du foyer | 6, 8, 18 | bilatéral |
+| dans les foyers raccordés à l'électricité, les femmes ont une probabilité de trouver un emploi hors du foyer supérieure de 9 à 23 points de pourcentage à celle des femmes des foyers non raccordés | 6, 8, 18 | bilatéral |
 | d'ici 2050, dans le pire scénario, jusqu'à 158 millions de femmes et de filles de plus dans l'extrême pauvreté, dont près de la moitié en Afrique subsaharienne | 10 | bilatéral |
 | violences conjugales : 9,5 % dans les pays dotés d'une loi sur les violences domestiques, 16,1 % sans loi | 5, 15 | presse |
 | femmes parlementaires : 26,9 % ; 27,2 % avec quotas légaux, 23,2 % sans | 5, 16 | presse, bilatéral |
 | 56 % seulement des femmes de 15 à 49 ans mariées ou en couple décident elles-mêmes en matière de santé et de droits sexuels et reproductifs | 16 | presse |
 
-À écarter, parce que le texte extrait est ambigu ou incohérent : le temps gagné grâce à une cuisson propre (40 heures par semaine pour les femmes p. 5, pour les ménages p. 8, 1,5 heure par jour p. 18) ; la phrase sur l'âge minimal du mariage « below 18 years » dans 72 % des pays (p. 5 et 15), dont le sens est incertain ; la part des femmes parmi les cadres dirigeants (27,5 %), datée de 2023 p. 5 et de 2022 p. 16.
+À écarter, parce que le texte extrait est ambigu ou incohérent : le temps gagné grâce à une cuisson propre (40 heures par semaine pour les femmes p. 6, pour les ménages p. 8, 1,5 heure par jour p. 18) ; la phrase sur l'âge minimal du mariage « below 18 years » dans 72 % des pays (p. 5 et 15), dont le sens est incertain ; la part des femmes dans les postes d'encadrement (27,5 %), datée de 2023 p. 5 et de 2022 p. 16.
 
 ## Communiqué de presse
 
-Le communiqué est le seul des trois textes publié tel quel : il engage la parole du ministère, et chaque mot peut être repris. Il doit d'abord informer (que se passe-t-il, où, quand), puis dire pourquoi cela compte. Il s'écrit à la troisième personne ; la première personne n'apparaît que dans la citation du ministre.
+Le communiqué est le seul des trois textes publié tel quel : il engage la parole du ministère, et chaque mot peut être repris. Il doit d'abord informer (que se passe-t-il, où, quand), puis dire pourquoi cela compte. Il s'écrit à la troisième personne. Une citation directe peut introduire la première personne.
 
 ### Q1
 
@@ -148,37 +150,37 @@ Le communiqué est le seul des trois textes publié tel quel : il engage la paro
 
 **France to host the Shaping Feminist Foreign Policy Summit in Paris**
 
-*Ministers, international organisations and feminist civil society to turn commitments into results*
+*France calls on governments and civil society to turn commitments into results*
 
-**Paris, [date] 2025** – France will host the next Shaping Feminist Foreign Policy Summit in Paris in the second half of 2025. The summit will bring together ministers from countries pursuing feminist approaches to foreign policy, partner governments, United Nations agencies and feminist civil society organisations.
+**Paris** – France will host the next Shaping Feminist Foreign Policy Summit in Paris in the second half of 2025. The summit aims to bring together ministers from countries pursuing feminist approaches to foreign policy, partner governments, United Nations agencies and feminist civil society organisations.
 
-The summit comes thirty years after the Beijing Declaration and Platform for Action and twenty-five years after Security Council resolution 1325 on women, peace and security. Progress remains far too slow. According to the UN's *Gender Snapshot 2024*, ending extreme poverty among women would take another 137 years at current rates, and UN-verified incidents of conflict-related sexual violence rose by 50 per cent in 2023.
+The summit comes 30 years after the Beijing Declaration and Platform for Action and 25 years after Security Council resolution 1325 on women, peace and security. Progress remains far too slow. According to the UN's *Gender Snapshot 2024*, ending extreme poverty among women would take another 137 years at current rates, and UN-verified incidents of conflict-related sexual violence rose by 50 per cent in 2023.
 
-Participants will focus on four priorities: sexual and reproductive health and rights; ending violence against women and girls, online and in conflict; women's full, equal and meaningful participation in decision-making; and sustainable funding for feminist organisations.
+France will call for action to protect sexual and reproductive health and rights and to end violence against women and girls, online and in conflict. It will also advocate women's full, equal and meaningful participation in decision-making and sustainable funding for feminist organisations.
 
-"Feminist diplomacy is a political commitment, not a slogan. Paris must be a summit of results, open to every country ready to advance the rights of women and girls, whatever stage it has reached," said Jean-Noël Barrot, Minister for Europe and Foreign Affairs.
+Addressing the Feminist Foreign Policy Plus group in New York on 25 September 2024, Jean-Noël Barrot, Minister for Europe and Foreign Affairs, described feminist diplomacy as “a political commitment”.
 
-Media accreditation details will be published on diplomatie.gouv.fr.
+France encourages countries to share the steps they are taking towards gender equality by 2030, whatever stage they have reached.
 
 **Press contact:** Directorate for Communication and Press, Ministry for Europe and Foreign Affairs
 
 **ENDS**
 
-*(197 mots, hors titres et mentions de service)*
+*(200 mots, hors titres et mentions de service)*
 
 **Pourquoi ces choix.**
 
-- **Le titre** suit l'usage de la presse anglophone : infinitif à valeur de futur (« France to host… ») et nom exact de l'événement, repris du sujet. Le sous-titre dit qui vient et dans quel but.
-- **La date** de diffusion reste entre crochets : le sujet ne donne que le second semestre 2025, et un communiqué n'invente ni jour, ni lieu précis, ni liste de participants.
-- **Le premier paragraphe** répond aux questions du journaliste : qui (la France, des ministres, des agences des Nations unies, la société civile), quoi (le sommet), où (Paris), quand (second semestre 2025).
+- **Le titre** suit l'usage de la presse anglophone : infinitif à valeur de futur (« France to host… ») et nom exact de l'événement, repris du sujet. Le sous-titre exprime l'appel de la France aux gouvernements et à la société civile.
+- **La date** de diffusion n'est pas précisée. La mention de Paris et du second semestre 2025 situe le sommet sans inventer de jour ni laisser de blanc à remplir.
+- **Le premier paragraphe** donne l'organisateur, l'événement, la ville et la période. *Aims to bring together* précise qui la France souhaite réunir. Le document 2 décrit le public de la réunion de New York en 2024 et ne confirme aucune présence à Paris.
 - **Le contexte** associe deux anniversaires : les trente ans de la Déclaration et du Programme d'action de Pékin, rappelés par le document 2, et les vingt-cinq ans de la résolution 1325 du Conseil de sécurité (2000), connaissance extérieure qui rattache le sommet à l'agenda « Femmes, paix et sécurité ».
 - **Deux données seulement**, sourcées : les 137 ans nécessaires pour éliminer l'extrême pauvreté des femmes au rythme actuel (document 1, p. 5 et 11) et la hausse de 50 % des incidents de violences sexuelles liées aux conflits vérifiés par l'ONU en 2023 (p. 24). L'une relève du développement, l'autre de la sécurité : à elles deux, elles couvrent le champ du sommet.
-- **Les quatre priorités** condensent le dossier : droits sexuels et reproductifs (document 2 ; initiative She Decides, document 4) ; violences en ligne et dans les conflits (documents 2 et 4) ; participation des femmes à la décision (engagement 1 du document 3, recommandation générale n° 40 citée par le document 2) ; financement des organisations féministes (FSOF, documents 2 et 4).
-- **La citation** est rédigée pour le ministre, ce qui est l'objet même de l'exercice. Elle reprend sa définition (« un engagement politique », document 2) et l'idée du document 3 selon laquelle les pays sont à des stades différents : elle ouvre le sommet aux pays hésitants et prépare la troisième production.
-- **Les mentions de service** (diffusion immédiate, contact presse, « ENDS ») sont celles d'un vrai communiqué. Elles ne comptent pas dans la longueur, qui reste proche des 200 mots demandés.
+- **Les quatre priorités** sont celles que la France entend défendre, le dossier ne fixant pas le programme du sommet : droits sexuels et reproductifs (document 2 ; initiative She Decides, document 4) ; violences en ligne et dans les conflits (documents 2 et 4) ; participation des femmes à la décision (engagement 1 du document 3, projet de recommandation générale n° 40 cité par le document 2) ; financement des organisations féministes (FSOF, documents 2 et 4).
+- **La citation** traduit « un engagement politique », expression employée par le ministre le 25 septembre 2024 (document 2). L'appel final reprend l'idée du document 3 selon laquelle les pays sont à des stades différents. Il prépare la troisième production.
+- **Les mentions de service** (lieu de diffusion, contact presse, « FOR IMMEDIATE RELEASE » et « ENDS ») sont exclues du décompte retenu ici. Le dossier ne précise pas les modalités d'accréditation.
 
 > [!METHODE]
-> Liste de contrôle d'un communiqué : mention de diffusion ; titre informatif ; lieu et date ; premier paragraphe qui répond à qui, quoi, où, quand ; contexte avec une ou deux données sourcées ; citation qui exprime une conviction plutôt qu'une information ; informations pratiques ; marque de fin et contact. Test final : un journaliste pressé peut-il écrire sa brève avec le seul premier paragraphe ?
+> Liste de contrôle d'un communiqué : mention de diffusion ; titre informatif ; lieu et date si elle est connue ; premier paragraphe qui répond à qui, quoi, où, quand ; contexte avec une ou deux données sourcées ; citation vérifiable ; informations pratiques confirmées ; marque de fin et contact. Test final : un journaliste pressé peut-il écrire sa brève avec le seul premier paragraphe ?
 
 > [!PIEGE]
 > Inventer ce que le dossier ne dit pas (date précise, chefs d'État attendus, déclaration finale) ; transformer le communiqué en exposé sur la diplomatie féministe ou en liste de statistiques ; traduire mot à mot le français administratif. Le ministère se dit *Ministry for Europe and Foreign Affairs*, et non « Ministry of Europe and of Foreign Affairs ». ONU Femmes est une entité des Nations unies, dirigée par une directrice exécutive, et non une ONG, contrairement à ce que laisse lire la transcription du document 2.
@@ -206,27 +208,27 @@ Pendant le sommet, le ministre ou le porte-parole sera interrogé par des journa
 
 **Key messages**
 
-- **A summit for results.** Thirty years after Beijing, the world is off track: not a single indicator of Sustainable Development Goal 5 on gender equality has met or almost met its target. Paris is about accelerating.
-- **A political commitment.** Feminist diplomacy means fighting violence against women and girls everywhere, making equality a reality and defending the universality of their rights wherever they are threatened. Women are not only victims to protect: they are actors of peace and prosperity.
-- **France delivers.** Our Support Fund for Feminist Organisations is the world's leading fund of its kind, and we are committed to making it permanent. France was the first to back the Global Survivors Fund of Nadia Murad and Dr Denis Mukwege, and we launched an international lab for women's rights online.
+- **A summit for results.** Thirty years after Beijing, the world is off track. For Sustainable Development Goal 5 on gender equality, the UN's 2024 global assessment rated no indicator “target met or almost met”. We want governments in Paris to give women a greater say in peace negotiations.
+- **A political commitment.** Feminist diplomacy means fighting violence against women and girls everywhere, making equality a reality and defending the universality of their rights wherever they are threatened. Women are also agents of change for peace and prosperity.
+- **France delivers.** Our Support Fund for Feminist Organizations is the world's leading fund of its kind. France was the first to back the Global Survivors Fund founded by Nadia Murad and Dr Denis Mukwege. We also launched the Laboratory for Women's Rights Online.
 
 **If asked**
 
-- **Is this a Western agenda?** No. Women's rights are universal. The FFP+ group includes Liberia, Rwanda, Tunisia, Mongolia, Mexico and Colombia. We work with feminist civil society on the principle of "nothing about us, without us", and it will be at the table in Paris.
-- **Why abortion?** Because respecting women's rights means respecting their right to decide over their own bodies. France enshrined the freedom to have an abortion in its Constitution on 8 March 2024, and we call on all States to give it the highest legal protection.
+- **Is this a Western agenda?** No. Women's rights are universal. Liberia, Rwanda, Tunisia, Mongolia, Mexico and Colombia backed the 2023 Feminist Foreign Policy Plus declaration. We want feminist organisations at the table in Paris, in keeping with the principle of “nothing about us, without us”.
+- **Why abortion?** Because women have the right to make decisions about their own bodies. France enshrined the freedom to have an abortion in its Constitution on 8 March 2024, and we call on all States to give it the highest legal protection.
 - **Afghanistan?** Respect for women's rights is a clear condition for any resumption of political dialogue with the Taliban. We will not abandon Afghan women and girls.
-- **What about France's own record?** Feminist diplomacy starts at home. Training in feminist diplomacy is mandatory for all our executive-grade staff, we are working to close pay gaps, and our consulates support French women abroad facing domestic or sexual violence or forced marriage, in legal proceedings and in finding shelter.
-- **Any new money?** I will not pre-empt the summit. What matters is that funding reaches feminist organisations on the ground.
+- **What about France's own record?** Our ministry has announced mandatory training in feminist diplomacy for Category A staff. We are working to close pay gaps. Our consulates assist French women abroad facing domestic or sexual violence or forced marriage. They help them navigate legal proceedings and contact shelters.
+- **Any new money?** I will not pre-empt the summit. We are committed to making our Support Fund for Feminist Organizations permanent.
 
-*(318 mots, hors titre)*
+*(315 mots, hors titre)*
 
 **Pourquoi ces choix.**
 
-- **Deux étages.** Trois messages clés, que le ministre placera quelle que soit la question, puis cinq réponses aux questions les plus probables. Trois messages, c'est ce qu'un auditeur retient.
-- **Les messages** répondent à trois questions implicites : pourquoi maintenant (aucun indicateur de l'ODD 5 n'a atteint ou presque atteint sa cible, document 1, p. 27) ; de quoi parle-t-on (la définition du document 2, complétée par les femmes « actrices du changement ») ; qu'a fait la France (FSOF, fonds de Nadia Murad et du Dr Mukwege, laboratoire pour les droits des femmes en ligne).
-- **Les questions retenues** sont les plus probables et les plus difficiles : l'accusation d'agenda occidental, à laquelle répond la composition du groupe FFP+ (document 3 : pays d'Afrique subsaharienne, d'Afrique du Nord, d'Asie et d'Amérique latine) ; l'IVG, clivante dans de nombreux pays (constitutionnalisation du 8 mars 2024 et appel du document 2) ; l'Afghanistan (condition posée aux Talibans, document 2) ; le bilan de la France, auquel répondent les actions internes et consulaires du document 4 ; l'argent, sur lequel on n'annonce rien que le dossier ne contienne.
+- **Deux étages.** Trois messages clés donnent au ministre un fil conducteur, puis cinq réponses l'aident à traiter les questions sensibles.
+- **Les messages** répondent à trois questions implicites : pourquoi maintenant (aucun indicateur de l'ODD 5 n'est classé au niveau le plus élevé dans le bilan mondial de 2024, document 1, p. 27) ; de quoi parle-t-on (la définition du document 2, complétée par les femmes « actrices du changement ») ; qu'a fait la France (FSOF, fonds de Nadia Murad et du Dr Mukwege, laboratoire pour les droits des femmes en ligne).
+- **Les questions retenues** sont les plus probables et les plus difficiles : l'accusation d'agenda occidental, à laquelle répond la diversité des pays cités par la déclaration FFP+ de 2023 (document 3 : pays d'Afrique subsaharienne, d'Afrique du Nord, d'Asie et d'Amérique latine) ; l'IVG, clivante dans de nombreux pays (constitutionnalisation du 8 mars 2024 et appel du document 2) ; l'Afghanistan (condition posée aux Talibans, document 2) ; le bilan de la France, auquel répondent les actions internes et consulaires du document 4 ; l'argent, avec l'engagement de pérenniser le FSOF (document 2).
 - **Chaque réponse** commence par la réponse elle-même (« No. », « Because… »), puis donne une preuve. Les phrases sont courtes, pour être dites à voix haute.
-- **Le pronom** « we » désigne la France : le texte sert au ministre comme au porte-parole. Les agents de catégorie A deviennent *executive-grade staff*, plus parlant pour un public étranger.
+- **Le pronom** « we » désigne la France. La réponse sur le ministère reprend la catégorie administrative exacte (*Category A staff*) et présente la formation comme une mesure annoncée pour 2024-2025 (document 4). Les noms officiels anglais du fonds et du laboratoire sont conservés, y compris la graphie *Organizations* dans le nom du fonds.
 - **Le volet consulaire** apparaît dans la réponse sur le bilan de la France : l'aide aux Françaises victimes de violences ou de mariages forcés à l'étranger (document 4) montre que la diplomatie féministe concerne aussi les ressortissants.
 - **Ce qui est évité** : toute attaque contre un pays nommé, tout montant budgétaire, toute citation en français non traduite.
 
@@ -238,12 +240,12 @@ Pendant le sommet, le ministre ou le porte-parole sera interrogé par des journa
 
 ## Éléments de langage pour l'entretien bilatéral
 
-C'est la production la plus discriminante : le candidat choisit le pays, donc la difficulté et les arguments. L'objectif réaliste n'est pas une conversion, mais un premier pas que le partenaire peut accepter sans se déjuger.
+Le choix du pays détermine la difficulté de l'entretien et les arguments à préparer. L'objectif réaliste n'est pas une conversion, mais un premier pas que le partenaire peut accepter sans se déjuger.
 
 ### Q3
 
 > [!INDICATION]
-> Le choix du pays est un choix de méthode. Il doit être crédible (le pays ne figure pas dans la liste du groupe FFP+ du document 3), vous permettre d'utiliser le dossier et correspondre à un partenaire que la France a intérêt à convaincre.
+> Le choix du pays est un choix de méthode. Distinguez les engagements déjà pris par le partenaire, sa pratique et sa disposition à se réclamer publiquement d'une diplomatie féministe. Que peut-on déduire de la déclaration de 2023, et que faut-il poser comme hypothèse ?
 
 > [!INDICATION]
 > Demandez-vous ce qui retient ce partenaire : le mot « féministe », la crainte d'une conditionnalité, des sensibilités internes, le soupçon de double standard ? Chaque objection appelle une réponse préparée ; le document 3 contient la plus utile.
@@ -253,34 +255,34 @@ C'est la production la plus discriminante : le candidat choisit le pays, donc la
 
 #### Solution
 
-**Problématique** : convaincre l'Afrique du Sud, qui n'a pas adopté de politique étrangère féministe, de venir à Paris en partant de ses propres priorités, sans lui demander d'engagement public.
+**Problématique** : convaincre l'Afrique du Sud de mettre en pratique la diplomatie féministe et de venir à Paris en partant de ses propres priorités, sans lui demander d'annonce publique.
 
 **Bilateral meeting with South Africa's Minister of International Relations and Cooperation – Talking points**
 
-*Objective: secure South Africa's ministerial participation in the Paris summit and agree on a first concrete step, without seeking a public announcement.*
+*Objective: secure ministerial participation in Paris and a first step towards feminist foreign policy without a public announcement.*
 
 **Opening**
 
 - Congratulations on South Africa's G20 presidency.
-- The 1956 Women's March to the Union Buildings showed that women are actors of change, not only victims. That is what feminist diplomacy is about.
+- The 1956 Women's March to the Union Buildings showed that women are agents of change.
 
 **Key messages**
 
-- **Results, not labels.** Your Constitution guarantees equality and prohibits unfair discrimination on grounds including sex and gender. We share the same goals; what matters is what we achieve together.
-- **No single model.** The FFP+ group includes Liberia, Rwanda and Tunisia, and its 2023 declaration recognises that countries are at different stages. No template, no conditionality.
-- **Smart economics.** Girls leaving school early cost sub-Saharan Africa USD 210 billion a year, over 10 per cent of the region's GDP. Electrification makes women 9 to 23 percentage points more likely to work outside the home.
-- **Climate justice.** Climate change could push up to 158 million more women and girls into extreme poverty by 2050, nearly half of them in sub-Saharan Africa. UN Women's feminist climate justice framework calls for cancelling unsustainable debt and meeting climate finance commitments, both high on your G20 agenda.
-- **Peace.** Women make up under 10 per cent of peace negotiators. Your mediation experience in Africa would enrich our discussions.
+- **Results, not labels.** Your Constitution guarantees equality and prohibits unfair discrimination on grounds including sex and gender. Making equality a foreign policy priority would help us achieve Sustainable Development Goal 5.
+- **No single model.** The 2023 FFP+ declaration, backed by Liberia, Rwanda and Tunisia, recognises that countries are at different stages.
+- **Smart economics.** Early school leaving among girls costs sub-Saharan Africa USD 210 billion annually, over 10 per cent of regional GDP. Women in electrified households are 9 to 23 percentage points more likely to find work outside the home.
+- **Climate justice.** Under a worst-case climate scenario, up to 158 million more women and girls could fall into extreme poverty worldwide by 2050, nearly half in sub-Saharan Africa. UN Women's proposals on debt and climate finance echo your G20 priorities of debt sustainability and financing a just energy transition.
+- **Peace.** Women accounted for 9.6 per cent of negotiators on average across more than 50 peace processes (preliminary 2023 data). Your mediation experience in Africa would enrich our discussions.
 
 **Our asks**
 
-- Join us in Paris at ministerial level, as a participant or an observer.
-- Co-chair a session on gender and climate justice.
+- Join us in Paris at ministerial level.
+- Would you consider co-chairing a discussion on gender and climate justice?
 
 **Our offers**
 
-- Share our experience: training for diplomats, the Support Fund for Feminist Organisations.
-- Identify gender-responsive projects within the Just Energy Transition Partnership.
+- Share our experience with diplomatic training and the Support Fund for Feminist Organizations.
+- Involve women's organisations in designing a Just Energy Transition Partnership project and tracking women's access to jobs.
 
 **If raised**
 
@@ -292,26 +294,26 @@ C'est la production la plus discriminante : le candidat choisit le pays, donc la
 
 **Pourquoi ces choix.**
 
-- **Le pays.** L'Afrique du Sud ne figure pas dans la liste du groupe FFP+ (document 3) et n'a pas adopté de politique étrangère féministe. Puissance du continent, présidente du G20 du 1er décembre 2024 au 30 novembre 2025, attachée au non-alignement, elle est un partenaire que la France a intérêt à associer et qu'un argumentaire perçu comme venu du Nord risquerait de braquer. Sa réticence est une hypothèse du cas pratique : le texte ne lui prête aucune position officielle.
-- **L'objectif** est écrit en tête et il est réaliste : une participation à Paris et un premier pas concret, sans annonce publique.
+- **Le pays.** La déclaration de 2023 ne cite pas l'Afrique du Sud. Elle ne prétend pas dresser une liste exhaustive du groupe FFP+ (document 3, *including*). On suppose pour l'entretien que le gouvernement sud-africain hésite à revendiquer publiquement une diplomatie féministe. Puissance du continent, présidente du G20 du 1er décembre 2024 au 30 novembre 2025, attachée au non-alignement, l'Afrique du Sud est un partenaire que la France a intérêt à associer et qu'un argumentaire perçu comme venu du Nord risquerait de braquer.
+- **L'objectif** associe la participation à Paris à un premier pas vers une diplomatie féministe. Faire participer des organisations de femmes à un projet commun donne un contenu concret à l'ODD 5, sans exiger d'annonce publique.
 - **L'ouverture** crée la relation : la présidence du G20, puis la marche des femmes du 9 août 1956 vers les Union Buildings de Pretoria, contre l'extension aux femmes des laissez-passer de l'apartheid, que l'Afrique du Sud commémore chaque année par sa Journée nationale des femmes. Elle illustre l'idée du document 2 : les femmes sont « actrices du changement ».
-- **Les messages partent des intérêts sud-africains.** La Constitution de 1996 (article 9) garantit l'égalité et interdit les discriminations injustes fondées notamment sur le sexe et le genre : les objectifs sont communs, seule l'étiquette fait débat. La composition du groupe FFP+ et la reconnaissance de stades différents (document 3) répondent à la crainte d'un modèle imposé. Les données du document 1 sur l'Afrique subsaharienne (p. 9, 8 et 10) font de l'égalité une question de développement. Le cadre d'ONU Femmes pour une justice climatique féministe (p. 10), qui demande l'annulation des dettes insoutenables et le respect des engagements de financement climatique, rejoint deux priorités de la présidence sud-africaine du G20 : la soutenabilité de la dette des pays à faible revenu et le financement d'une transition énergétique juste. Enfin, la faible part des femmes parmi les négociateurs de paix (9,6 %, p. 24) valorise l'expérience sud-africaine de la médiation.
-- **Demandes et offres sont équilibrées.** Deux demandes graduées : venir à Paris, éventuellement comme observateur ; coprésider une séance sur un thème que l'Afrique du Sud peut porter. Deux offres : l'expérience française (formation des agents, FSOF) et des projets sensibles au genre dans le partenariat pour une transition énergétique juste (JETP), conclu en 2021 et auquel la France participe. L'électrification, qui accroît l'emploi des femmes de 9 à 23 points (p. 8), relie le message économique à cette offre.
+- **Les messages partent des intérêts sud-africains.** La Constitution de 1996 (article 9) garantit l'égalité et interdit les discriminations injustes fondées notamment sur le sexe et le genre : ce principe offre un point de départ commun pour aborder l'ODD 5. La diversité des pays cités en 2023 et la reconnaissance de stades différents (document 3) répondent à la crainte d'un modèle imposé. Le coût du décrochage scolaire concerne l'Afrique subsaharienne (p. 9). Les 158 millions de femmes et de filles supplémentaires exposées à l'extrême pauvreté constituent une estimation haute pour le monde entier dans le scénario climatique le plus défavorable (p. 10). Le cadre d'ONU Femmes pour une justice climatique féministe (p. 10), qui demande l'annulation des dettes insoutenables et le respect des engagements de financement climatique, rejoint deux priorités de la présidence sud-africaine du G20 : la soutenabilité de la dette des pays à faible revenu et le financement d'une transition énergétique juste. Enfin, la part de 9,6 % de femmes parmi les négociateurs est une moyenne sur plus de 50 processus de paix (données préliminaires de 2023, p. 24). L'expérience sud-africaine de la médiation peut aider à renforcer leur participation.
+- **Demandes et offres sont équilibrées.** La France invite le ministre à Paris, puis propose une coprésidence sur la justice climatique. Elle offre de partager son expérience (formation des agents, FSOF) et d'associer des organisations de femmes à la conception d'un projet du partenariat pour une transition énergétique juste (JETP), lancé en 2021 avec la participation de la France. Le suivi de l'accès des femmes à l'emploi donne un critère d'évaluation. L'écart de 9 à 23 points concerne la probabilité d'accéder à un emploi hors du foyer dans les ménages raccordés à l'électricité (p. 8 et 18). Il ne mesure pas l'effet du partenariat en Afrique du Sud.
 - **Les objections sont préparées**, y compris la plus délicate, le double standard dans les conflits : la réponse reprend le document 2 (condamner les violences sexuelles dans tous les conflits, lutter partout contre l'impunité), sans ouvrir de polémique.
 
-**Autres choix possibles.** L'Inde : le document 1 cite son programme national lancé en 2019, qui a étendu l'accès à l'eau courante à plus de 117 millions de foyers en moins de cinq ans (p. 17), et son *Right to Education Act* (p. 14) ; l'argumentaire part du développement et tient compte de l'attachement indien à l'autonomie stratégique, qui rend toute étiquette suspecte. Le Japon : partenaire du G7, engagé dans l'agenda « Femmes, paix et sécurité » ; on insiste sur la sécurité, l'économie et le numérique plutôt que sur le mot « féministe ». L'Indonésie, pays qui compte la plus grande population musulmane au monde : mieux vaut partir de l'éducation, de l'emploi et de la paix que des droits sexuels et reproductifs, sans renoncer à les défendre. Dans tous les cas, on ne prête au partenaire ni chiffre ni position qu'on ne peut vérifier.
+**Autres choix possibles.** L'Inde : le document 1 cite son programme national lancé en 2019, qui a étendu l'accès à l'eau courante à plus de 117 millions de foyers en moins de cinq ans (p. 17), et son *Right to Education Act* (p. 14) ; l'argumentaire part du développement et tient compte de l'attachement indien à l'autonomie stratégique, sans présumer de la réaction de l'interlocuteur au terme « féministe ». Le Japon : partenaire du G7, engagé dans l'agenda « Femmes, paix et sécurité » ; on insiste sur la sécurité, l'économie et le numérique plutôt que sur le mot « féministe ». L'Indonésie, pays qui compte la plus grande population musulmane au monde : mieux vaut partir de l'éducation, de l'emploi et de la paix que des droits sexuels et reproductifs, sans renoncer à les défendre. Dans tous les cas, on ne prête au partenaire ni chiffre ni position qu'on ne peut vérifier.
 
 > [!METHODE]
 > Un entretien bilatéral se prépare comme une négociation : un objectif réaliste en tête, une ouverture qui crée la relation, des messages qui partent des intérêts de l'autre, des demandes (*asks*) et des offres (*offers*) équilibrées, des réponses aux objections (*if raised*). Toujours laisser au partenaire une sortie honorable : « no announcement is expected » obtient plus qu'un ultimatum.
 
 > [!PIEGE]
-> Choisir un pays qui figure déjà dans la liste du document 3 (Mexique, Allemagne, Canada, Colombie…), ce qui contredit la commande ; écrire des éléments de langage interchangeables, valables pour n'importe quel pays ; faire la leçon (« your country must… ») ; prêter au partenaire des chiffres ou des positions invérifiables ; exiger d'emblée une adhésion publique. Choisir l'Afghanistan serait un contresens : la France n'y a pas d'homologue avec qui tenir un tel entretien.
+> La déclaration de 2023 cite des exemples de pays du groupe FFP+. La présence ou l'absence d'un nom ne suffit pas à établir la position d'un gouvernement en 2025. Évitez les arguments interchangeables, les leçons (« your country must… ») et l'exigence d'une adhésion publique immédiate. Un entretien politique avec les Talibans se heurterait à la condition posée par la France pour reprendre le dialogue (document 2, p. 38).
 
 ## Bilan
 
 **Méthode à retenir.**
 
-1. Lire la commande comme un cahier des charges : émetteur, destinataire, genre, usage, longueur. En 2025, un seul émetteur et trois destinataires : c'est ce qui fixe le registre de chaque texte.
+1. Lire la commande comme un cahier des charges. Le ministre s'adresse deux fois à la presse, par écrit puis à l'oral, et une fois à un homologue en privé. Chacun de ces usages appelle un registre distinct.
 2. Lire le dossier en fonction des productions : une fiche d'une dizaine de données datées et sourcées suffit ; les données ambiguës sont écartées.
 3. Répartir les preuves : le document 2 fournit les positions du ministre, le document 3 l'argument d'ouverture, le document 4 les actions concrètes et consulaires, le document 1 les chiffres.
 4. Écrire court : une idée par point, des phrases de quinze à vingt mots, des verbes d'action.
@@ -327,6 +329,6 @@ C'est la production la plus discriminante : le candidat choisit le pays, donc la
 |---|---|---|---|
 | Longueur visée | environ 200 mots | environ 300 mots | environ 300 mots |
 | Destinataire | presse internationale, par écrit | journalistes, à l'oral | homologue sud-africain |
-| Personne grammaticale | troisième, sauf la citation | « we », parfois « I » | « we » et « you » |
+| Personne grammaticale | troisième | « we », parfois « I » | « we » et « you » |
 | Données du dossier | deux, sourcées | une donnée et des faits datés | quatre, choisies pour l'interlocuteur |
-| Rien d'inventé | date entre crochets | aucun montant | aucune position prêtée au partenaire |
+| Rien d'inventé | période donnée, aucune présence confirmée | aucun montant | aucune position prêtée au partenaire |

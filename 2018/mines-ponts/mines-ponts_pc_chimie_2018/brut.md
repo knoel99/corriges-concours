@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve de Chimie du concours Mines-Ponts, filière PC, session 2018 (durée 4 h, calculatrice et tout dispositif électronique interdits, énoncé de 19 pages, données en fin d'énoncé : constantes, masses molaires, rayons, produits de solubilité, données thermodynamiques, potentiels standard, table IR). L'épreuve comporte **deux parties indépendantes et 56 questions** :
@@ -17,17 +19,17 @@
 
 ### Q1
 #### Solution
-D'après la nomenclature IUPAC de 1 (squelette 12,19,20-trioxatricyclo[13.3.1.1^5,9]icosane, substituants en 3, 7, 13, 18), les atomes de carbone portant un hydrogène et quatre substituants différents sont C3 (OMe), C5, C7, C9, C13, C15 et C18 :
+D'après la nomenclature IUPAC de 1 (squelette 12,19,20-trioxatricyclo[13.3.1.1^5,9]icosane, substituants en 3, 7, 13, 18), les atomes de carbone portant un hydrogène et quatre substituants différents sont C1 (tête de pont liée à O19, à C2 et à C18), C3 (OMe), C5, C7, C9, C13, C15 et C18 :
 
-$$\boxed{\text{7 centres stéréogènes : C3, C5, C7, C9, C13, C15, C18}}$$
+$$\boxed{\text{8 centres stéréogènes : C1, C3, C5, C7, C9, C13, C15, C18}}$$
 
-Les doubles liaisons C=C exocycliques, toutes de configuration E (pent-2-énoate, 4-méthylpent-1-én-1-yle en C13, propén-1-yle de la chaîne oxazole), sont stéréogènes :
+Les doubles liaisons C=C exocycliques, (E pour le 4-méthylpent-1-ényle, Z sur le dessin pour les deux autres : pent-2-énoate, 4-méthylpent-1-én-1-yle en C13, propén-1-yle de la chaîne oxazole), sont stéréogènes :
 
-$$\boxed{\text{3 doubles liaisons stéréogènes (E) — comptées comme 3 « axes » stéréogènes}}$$
+$$\boxed{\text{3 doubles liaisons stéréogènes — comptées comme 3 « axes » stéréogènes}}$$
 
 ### Q2
 #### Solution
-Au carbone C7, les quatre substituants sont : l'oxygène de la liaison ester, C8, C6 et H. Règles CIP : l'oxygène est prioritaire (Z = 8) : 1 = O. Entre C8 et C6 : C8 mène à C9 (lié à O20, C10, H) et C6 à C5 (lié à O20, C4, H) ; au rang suivant, C10 mène à C11 = C=O (O, O, C) tandis que C4 mène à C3 (O, C, H) : C11 l'emporte, donc 2 = C8 et 3 = C6. Enfin 4 = H.
+Au carbone C7, les quatre substituants sont : l'oxygène de la liaison ester, C8, C6 et H. Règles CIP : l'oxygène est prioritaire (Z = 8) : 1 = O. Entre C8 et C6 : C8 mène à C9 (lié à O20, C10, H) et C6 à C5 (lié à O20, C4, H) ; au rang suivant, C10 mène à C11 = C=O (O, O, O) tandis que C4 mène à C3 (O, C, H) : C11 l'emporte, donc 2 = C8 et 3 = C6. Enfin 4 = H.
 
 Sur la représentation dans l'espace de la figure 1, H étant orienté vers l'arrière, la lecture 1 → 2 → 3 est horaire :
 
@@ -37,9 +39,9 @@ $$\boxed{\text{C7 est de descripteur } R}$$
 
 ### Q3
 #### Solution
-- **A (1 → 2)** : déconnexion de la **liaison ester C1–O** (ouverture de la macrolactone) : 2 est le seco-acide (CO2H en C1, OH libre), obtenu par hydrolyse/saponification de la lactone.
-- **B (2 → 3)** : déconnexion de la **liaison C–C entre C13 et C14** : assemblage du fragment C1–C13 (3) et de la chaîne C14–C20 par addition d'un organométallique (dérivé de la chaîne nord) sur un carbonyle en C13 (aldéhyde).
-- **D (4 → 5 + 6)** : déconnexion de la **liaison C2(pyrone)–C(aldéhyde)** créée par addition de l'énolate de la pyrone 5 sur l'aldéhyde 6 (rétro-addition aldol).
+- **A (1 → 2)** : déconnexion de la **liaison ester C1–O** (ouverture de la macrolactone) **et de la liaison ester O–C(=O) en C5** (départ de la chaîne latérale oxazole, OH libre en C5 dans 2) : 2 est le seco-acide (CO2H en C1, OH libre), obtenu par hydrolyse/saponification de la lactone.
+- **B (2 → 3)** : déconnexion de la **liaison C–C entre C13 et C14** et de la **liaison O–C15** du tétrahydropyrane nord (l'oxygène porté par C11 est un OH libre dans 3) : assemblage du fragment C1–C13 (3) et de la chaîne C14–C20 par addition d'un organométallique (dérivé de la chaîne nord) sur un carbonyle en C13 (aldéhyde).
+- **D (4 → 5 + 6)** : déconnexion de la **liaison C8–C9** (carbone du méthyle de la pyrone – carbone de l'aldéhyde) et de la **liaison C7–O** du spirocétal (oxygène porté par C11) ; la liaison C8–C9 est créée par addition de l'énolate de la pyrone 5 sur l'aldéhyde 6 (rétro-addition aldol).
 
 ### Q4
 #### Solution
@@ -69,17 +71,17 @@ La conformation majoritairement adoptée par I est **Ia** (deux effets anomères
 
 ### Q6
 #### Solution
-Pour II = (2R,8S)-2,8-diméthyl-1,7-dioxaspiro[5.5]undécane, on fait pour chacune des quatre conformations IIa–IId (schéma 3) la somme : effets anomères (−5,9 kJ/mol chacun), IPG/IBG, et interactions 1,3-diaxiales des CH3 axiaux (valeurs indiquées sur le schéma 3 : 16,7 et 10,0 kJ/mol). Le conformère où **les deux oxygènes sont axiaux** (double effet anomère, −11,8 kJ/mol) et **les deux méthyles équatoriaux** (aucune interaction 1,3-diaxiale) est le plus stable :
+Pour II = (2R,8S)-2,8-diméthyl-1,7-dioxaspiro[5.5]undécane, on fait pour chacune des quatre conformations IIa–IId (schéma 3) la somme : effets anomères (−5,9 kJ/mol chacun), IPG/IBG, et interactions 1,3-diaxiales des CH3 axiaux (valeurs indiquées sur le schéma 3 : 16,7 et 10,0 kJ/mol). Les descripteurs étant différents (2R, 8S), la molécule n'a pas d'axe C2 : dans la conformation à **double effet anomère** (type Ia), un méthyle est équatorial et l'autre **axial**, en interaction 1,3-diaxiale avec l'oxygène axial (10,0) : −5,0 + 10,0 = +5,0 kJ/mol au minimum (+3,8 par IBG du méthyle axial). La conformation de type Ib où **les deux méthyles sont équatoriaux** (un seul effet anomère) vaut +5,1 kJ/mol, sans pénalité. Les deux autres (type Ib à deux méthyles axiaux : 5,1 + 16,7 + 10,0 ; type Ic à un méthyle axial : 15,2 + 16,7) dépassent 30 kJ/mol.
 
-$$\boxed{\text{Conformation majoritaire de II : IIa (double effet anomère, deux CH}_3\text{ équatoriaux)}}$$
+$$\boxed{\text{Majoritaire : la conformation à deux CH}_3\text{ équatoriaux (un effet anomère), } \approx +5{,}1\ \mathrm{kJ\cdot mol^{-1}}}$$
 
-Les conformères IIb, IIc, IId comportent au moins un CH3 axial (pénalité de 16,7 ou 10,0 kJ/mol) et/ou perdent un effet anomère.
+La conformation à double effet anomère et un méthyle axial en est très proche (+5,0 sans IBG, +8,8 avec une IBG) : elle coexiste, d'où le pluriel de l'énoncé. La lettre (IIa–IId) de chaque conformation se lit sur le schéma 3.
 
 ### Q7
 #### Solution
 Les groupes Bn et PMB ont été introduits par **protection de l'alcool sous forme d'éther benzylique** (réaction de Williamson). Mécanisme pour R1OPMB : déprotonation de R1OH par NaH (1 éq.) dans THF ou DMF → alcoolate R1O− Na+ ; substitution nucléophile SN2 de l'alcoolate sur le chlorure de p-méthoxybenzyle PMB–Cl → R1OPMB + NaCl.
 
-Mécanisme de la silylation (document 1) : en présence d'Et3N ou d'imidazole, ROH est déprotoné ; l'ion alcoolate attaque l'atome de silicium de ClSiR'3, qui peut porter 5 liaisons :
+Mécanisme de la silylation (document 1) : en présence d'Et3N ou d'imidazole, l'oxygène de l'alcool (écrit RO− pour alléger : la base B, trop faible pour former l'alcoolate, capte le proton au cours de l'étape) attaque l'atome de silicium de ClSiR'3, qui peut porter 5 liaisons :
 
 $$\mathrm{RO^- + Cl{-}SiR'_3 \rightarrow [RO{-}SiR'_3{-}Cl]^- \rightarrow ROSiR'_3 + Cl^-}$$
 
@@ -97,13 +99,13 @@ L'énolate de lithium formé est mésomère (formes céto et énolate, cette der
 
 ### Q9
 #### Solution
-BuLi est nucléophile (pas seulement basique) : outre la déprotonation, le groupe butyle s'additionne sur la pyrone. Produits parasites possibles : addition 1,2 de Bu− sur le **carbonyle C4=O** → après hydrolyse, carbinol (4-butyl-4-hydroxy-2-méthyl-2H-pyrane) ; et addition conjuguée 1,4 (butyle en C6, énolate puis cétone 6-butyl-2-méthyl-4H-pyran-4-one après hydrolyse).
+BuLi est nucléophile (pas seulement basique) : outre la déprotonation, le groupe butyle s'additionne sur la pyrone. Produits parasites possibles : addition 1,2 de Bu− sur le **carbonyle C4=O** → après hydrolyse, carbinol (4-butyl-2-méthyl-4H-pyran-4-ol) ; et addition conjuguée 1,4 (butyle en C6, énolate puis cétone 2-butyl-6-méthyl-2,3-dihydro-4H-pyran-4-one après hydrolyse).
 
 ### Q10
 #### Solution
 Mécanisme : l'énolate de lithium de 5 (Q8), nucléophile sur son carbone CH2−, attaque le carbone électrophile du carbonyle de l'aldéhyde 6 (addition 1,2) ; l'alcoolate formé est protoné à l'hydrolyse acide (H3O+) → alcool secondaire 7, avec création de la liaison C–C entre le CH2 de l'énolate et le carbone de l'aldéhyde.
 
-Structure topologique de 7 : 2-[CH2–CH(OH)–R]–4H-pyran-4-one, où R est la chaîne carbonée de 6 (portant les groupes protecteurs OBn/OPMB/OSi(i-Pr)3).
+Structure topologique de 7 : 2-[CH2–CH(OH)–R]–4H-pyran-4-one, où R est la chaîne carbonée de 6 (portant les groupes protecteurs OBn et OPMB).
 
 L'aldéhyde 6 étant chiral, l'attaque des deux faces de son carbonyle donne deux composés qui ne sont pas images l'un de l'autre dans un miroir :
 
@@ -127,7 +129,7 @@ $$\mathrm{R{-}O{-}CH_2{-}Ar + DDQ + H_2O \rightarrow R{-}OH + Ar{-}CHO + DDQH_2}
 
 avec Ar = C6H4–OMe (p-méthoxybenzaldéhyde comme coproduit) et DDQH2 = 2,3-dichloro-5,6-dicyanohydroquinone. Mécanisme : oxydation du carbone benzylique en cation oxocarbénium Ar–CH(+)–O–R, attaque de l'eau → **hémiacétal** Ar–CH(OH)–O–R, puis hydrolyse de cet hémiacétal → R–OH + Ar–CHO.
 
-9 est donc le composé déprotégé (OH libre à la place de l'éther PMB), les autres groupes (OBn, OTBS) intacts ; stéréochimie : l'attaque de l'eau sur l'oxocarbénium plan se fait du côté le moins encombré → un diastéréoisomère majoritaire.
+9 est donc le composé déprotégé (OH libre à la place de l'éther PMB), les autres groupes (OBn, OTBS) intacts ; stéréochimie : c'est la liaison O–CH2Ar qui est coupée, aucune liaison d'un centre stéréogène n'est rompue ; les configurations sont donc conservées (dont le centre R portant OTBS).
 
 ### Q13
 #### Solution
@@ -145,7 +147,7 @@ Dans le cas général, on obtient un acétal à partir d'une cétone ou d'un ald
 #### Solution
 Sites de protonation possibles du cycle pyrone de 9 : l'oxygène du cycle (O1), l'oxygène du carbonyle (C4=O), et les carbones C3 et C5 des doubles liaisons. Le plus probable est **l'oxygène du carbonyle C4=O** : la protonation donne l'ion 4-hydroxypyrilium, aromatique (6 électrons π), donc très stabilisé.
 
-Mécanisme plausible vers 10 : protonation sur O4 → ion pyrilium ; l'alcool libre de 9 (issu de la déprotection PMB, Q12) attaque par son oxygène le carbone C2 du pyrilium (carbone électrophile adjacent de O1+) → formation de la liaison C–O et du second cycle partageant C2 ; après déprotonation/déshydratation, on obtient la spiroénone 10 (carbone spirannique = C2, porteur de la fonction acétal, cf. Q14).
+Mécanisme plausible vers 10 : protonation sur O4 → ion pyrilium ; l'alcool libre de 9 (issu de la déprotection PMB, Q12) attaque par son oxygène le carbone C2 du pyrilium (carbone électrophile adjacent de O1+) → formation de la liaison C–O et du second cycle partageant C2 ; après déprotonation de l'oxonium puis tautomérie de l'énol en cétone (aucune molécule d'eau n'est éliminée : 10 est un isomère de 9), on obtient la spiroénone 10 (carbone spirannique = C2, porteur de la fonction acétal, cf. Q14).
 
 ### Q16
 #### Solution
@@ -155,7 +157,7 @@ Le taux de conversion de 50 % après 4 jours en milieu acide fort (acide trifluo
 
 ### Q17
 #### Solution
-Protocole simple : **ré-équilibrer** — remettre le mélange (9 résiduel + 10') dans les mêmes conditions (CF3COOH, benzène, plusieurs jours) : l'équilibre étant déplacé vers 10, la quantité de 10 augmente à chaque cycle. On peut aussi éliminer l'eau formée (tamis moléculaire 4 Å ou montage Dean-Stark) pour déplacer l'équilibre de formation de l'acétal vers 10.
+Protocole simple : **ré-équilibrer** — remettre le mélange (9 résiduel + 10') dans les mêmes conditions (CF3COOH, benzène, plusieurs jours) : l'équilibre étant déplacé vers 10, la quantité de 10 augmente à chaque cycle. Concrètement : séparer 10 (chromatographie), puis recycler 9 et 10' récupérés ; la réaction étant une isomérisation, il n'y a pas d'eau à éliminer.
 
 ### Q18
 #### Solution
@@ -165,7 +167,7 @@ Représentation de Cram (figure 2) : attaque du cuprate anti par rapport au OTBS
 
 ### Q19
 #### Solution
-La figure 3 donne, pour le modèle de 10, les charges partielles et la plus basse orbitale vacante (LUMO = π* de l'énone) : le plus gros coefficient de la LUMO est sur le **carbone β de l'énone**, qui porte aussi la charge partielle la plus positive (+0,6). L'attaque a donc lieu sur le carbone β :
+La figure 3 donne, pour le modèle de 10, les charges partielles et la plus basse orbitale vacante (LUMO = π* de l'énone) : le plus gros coefficient de la LUMO est sur le **carbone β de l'énone**, alors que la charge partielle la plus positive est sur le carbone du carbonyle (+0,645, contre +0,291 pour le carbone β). L'attaque observée sur le carbone β suit donc l'orbitale et non les charges :
 
 $$\boxed{\text{addition conjuguée 1,4, sous contrôle orbitalaire (cuprate = nucléophile mou, guidé par la LUMO)}}$$
 
@@ -186,7 +188,7 @@ Représentations de Cram de 13 et 14 : même squelette et mêmes configurations 
 
 ### Q22
 #### Solution
-Pour passer de 14 au spiranne 4 : **spiroacétalisation acido-catalysée** — l'alcool libre de 14 attaque le carbone anomérique (préalablement protoné) de l'hétérocycle, fermant le second cycle sur ce carbone. Conditions proposées : acide catalytique (APTS ou acide camphorsulfonique CSA) dans un solvant anhydre (toluène ou benzène, reflux, élimination de l'eau par Dean-Stark ou tamis moléculaire).
+Le spirocétal existe déjà dans 14 (il est formé dès 10) ; 4 n'en diffère que par le groupe OSi(i-Pr)3 en C9 à la place du OH libre : il s'agit d'une **silylation** (document 1). Conditions : chlorure de triisopropylsilyle (i-Pr)3SiCl, imidazole (ou Et3N), dans CH2Cl2 (ou DMF) anhydre, à température ambiante.
 
 Structure topologique de 4 : noyau **1,7-dioxaspiro[5.5]undécane** (deux cycles à six chaînons partageant le carbone spirannique, chacun portant un oxygène adjacent au spiro), substitué par deux groupes OBn, un groupe OSi(i-Pr)3 (TIPS), un méthyle et un groupe vinyle.
 
@@ -201,18 +203,18 @@ Produit minoritaire possible : l'épimère obtenu par attaque **équatoriale** d
 ### Q24
 #### Solution
 Série de transformations pour introduire CO2H en position 1 du THP 3 :
-1. déprotection de l'éther benzylique en C1 (par exemple BCl3 dans CH2Cl2 à froid, ou hydrogénolyse H2/Pd-C si la molécule ne comporte pas d'autre fonction sensible) → alcool primaire CH2OH ;
-2. oxydation de l'alcool primaire en acide : oxydation de Pinnick (NaClO2, NaH2PO4, 2-méthyl-2-butène, t-BuOH/H2O) ou TEMPO/NaClO, ou réactif de Jones (CrO3/H2SO4) → CO2H en C1.
+1. dans 3, C1 et C2 sont les carbones du groupe vinyle : hydroboration de l'alcène terminal (BH3 dans le THF), puis hydrolyse oxydante (H2O2, NaOH) → alcool primaire en C1 (régiosélectivité anti-Markovnikov) ; l'alcool secondaire libre en C11 est à protéger au préalable ;
+2. oxydation de l'alcool primaire en acide carboxylique par un oxydant fort en milieu aqueux acide (CrO3/H2SO4, réactif de Jones, dans la propanone) → CO2H en C1.
 
 ### Q25
 #### Solution
-La cyclisation qui a lieu lors du chauffage de 16' avec le butoxyéthène est une **cycloaddition [2+2]** entre un cétène et l'éther d'énol CH2=CH–O–n-Bu, qui conduit à une cyclobutanone.
+La cyclisation de 16' avec le butoxyéthène forme le cycle à six chaînons de 17 : elle s'apparente à une **réaction de Diels–Alder** (hétéro-Diels–Alder, cycloaddition [4+2]) entre l'hétérodiène O=C–C=C de 16' (C=O du groupe acide et C=C du cétène) et l'éther d'énol CH2=CH–O–n-Bu, diénophile riche en électrons.
 
-Étapes : à 85 °C dans le toluène, le 5-acétyl-Meldrum 16 subit une rétro-cycloaddition (perte d'acétone et de CO2) qui libère le **cétène 16'** ; celui-ci réagit avec le butoxyéthène par [2+2] (le carbone central du cétène se lie au CH2 terminal, nucléophile, de l'éther d'énol ; le carbone du C=O du cétène se lie au carbone porteur de OBu) → cyclobutanone 17.
+Étapes : à 85 °C, 16 perd une molécule de propanone (rétro-[4+2]) et libère le **cétène 16'** ; le CH2 nucléophile de l'éther d'énol se lie au carbone central (électrophile) du cétène, qui devient le C=O cétonique du cycle, et l'oxygène du groupe acide se lie au carbone porteur de OBu ; une tautomérie donne la forme énol (chélatée) du groupe acétyle : 17.
 
 ### Q26
 #### Solution
-Mécanisme acido-catalysé (APTS) de 17 → 5 dans THF/H2O au reflux, en plusieurs étapes : protonation de l'oxygène de l'OBu et hydrolyse (hémiacétal puis alcool + n-BuOH) ; ouverture électrocyclique conrotatoire de la cyclobutanone (cétène/diénone) ; hydratation et réarrangement vers un intermédiaire 1,3,5-tricarbonylé (β-céto-acide) ; cyclisation (l'OH attaque un carbonyle → lactol) puis déshydratation → **pyrone 5** (2-méthyl-4H-pyran-4-one).
+Mécanisme acido-catalysé (APTS) de 17 → 5 dans THF/H2O au reflux, en plusieurs étapes : protonation de l'oxygène de l'OBu et départ de n-BuOH (ion oxocarbénium), addition d'eau → hémiacétal, qui s'ouvre en aldéhyde et acide carboxylique (β-céto-acide) ; décarboxylation de ce β-céto-acide (CO2) → composé 1,3,5-tricarbonylé CH3CO–CH2–CO–CH2–CHO ; cyclisation (l'OH de l'énol du groupe acétyle attaque l'aldéhyde protoné → hémiacétal cyclique) puis déshydratation → **pyrone 5** (2-méthyl-4H-pyran-4-one).
 
 Sous-produits : le **n-BuOH** et un produit gazeux, le **CO2** (décarboxylation de l'intermédiaire β-céto-acide).
 
@@ -266,13 +268,13 @@ Lewis de I3− : [I–I–I]− linéaire, trois doublets sur chaque iode termin
 
 ### Q32
 #### Solution
-Observation : précipité **jaune de AgI** (et décoloration progressive de la solution de I2). Réactions impliquées : hydrolyse/disproportionation de I2, I2 + H2O ⇌ HIO + I− + H+, déplacée par la précipitation Ag+ + I− → AgI(s) (K = 1/Ks = 10^16,1). Réaction bilan :
+Observation : décoloration de la solution de I2 et apparition de précipités (AgI jaune, AgIO3 blanc). Réactions impliquées (espèces du diagramme E–pH) : dismutation 3 I2 + 3 H2O ⇌ IO3− + 5 I− + 6 H+, déplacée par les précipitations Ag+ + I− → AgI(s) (10^16,1) et, Ag+ étant en excès, Ag+ + IO3− → AgIO3(s) (10^7,5). Réaction bilan :
 
-$$\mathrm{I_2(aq) + Ag^+ + H_2O \rightarrow AgI_{(s)} + HIO + H^+}$$
+$$\mathrm{3\,I_2(aq) + 6\,Ag^+ + 3\,H_2O \rightarrow 5\,AgI_{(s)} + AgIO_{3(s)} + 6\,H^+}$$
 
-Constante à pH 3 : en présence de AgI(s), le couple effectif I2/AgI vaut E = E°(I2/I−) + 0,06 pKs = 0,62 + 0,06×16,1 = 1,59 V (à [Ag+] = 1 mol/L) ; à pH 3, E(HIO/I2) ≈ 1,27 V (lu sur le diagramme E–pH) ; d'où E°' = 0,32 V et, pour n = 1 :
+Constante à pH 3 : la frontière IO3−/I2 (5 e−, pente −0,072 V par unité de pH) se lit à ≈ 0,97 V à pH 3 sur le diagramme, et E°(I2/I−) = 0,62 V ; la dismutation échange 5 e− : log K1 = 5×(0,62 − 0,97)/0,06 ≈ −29. Avec les deux précipitations : log K = −29 + 5×16,1 + 7,5 ≈ 59 :
 
-$$\boxed{K = 10^{0{,}32/0{,}06} \approx 10^{5{,}3} \approx 2\times 10^{5}\ \text{à pH 3}\ \text{(réaction très favorisée)}}$$
+$$\boxed{K \approx 10^{59}\ \text{à pH 3}\ \text{(réaction quantitative)}}$$
 
 ### Q33
 #### Solution
@@ -320,11 +322,11 @@ $$\boxed{\text{le saut à l'équivalence est d'environ 0,5 V entre } \pm 1\,\%\ 
 
 ### Q38
 #### Solution
-Oui, en principe : AgI (pKs = 16,1) est beaucoup moins soluble que AgBr (pKs = 12,3), donc AgI précipite d'abord. Quand [Ag+] atteint le seuil de précipitation de AgBr, soit Ks(AgBr)/[Br−] = 10−10,3 mol/L pour [Br−] = 10−2 mol/L, il reste [I−] = Ks(AgI)/[Ag+] = 10−5,8 mol/L, c'est-à-dire que 99,999 % des I− sont déjà précipités. Les deux précipitations donnent **deux sauts de potentiel distincts** (ΔpKs ≈ 3,8 suffisant) : le dosage séparé I−/Br− est possible par argentimétrie avec détection potentiométrique.
+Oui, en principe : AgI (pKs = 16,1) est beaucoup moins soluble que AgBr (pKs = 12,3), donc AgI précipite d'abord. Quand [Ag+] atteint le seuil de précipitation de AgBr, soit Ks(AgBr)/[Br−] = 10−10,3 mol/L pour [Br−] = 10−2 mol/L, il reste [I−] = Ks(AgI)/[Ag+] = 10−5,8 mol/L, c'est-à-dire que 99,98 % des I− sont déjà précipités. Les deux précipitations donnent **deux sauts de potentiel distincts** (ΔpKs ≈ 3,8 suffisant) : le dosage séparé I−/Br− est possible par argentimétrie avec détection potentiométrique.
 
 ### Q39
 #### Solution
-Phase γ (zinc-blende) : 4 motifs AgI par maille cubique à faces centrées. Paramètre de maille from la masse volumique :
+Phase γ (zinc-blende) : 4 motifs AgI par maille cubique à faces centrées. Paramètre de maille à partir de la masse volumique :
 
 $$a = \left(\frac{4M}{\rho N_A}\right)^{1/3} = \left(\frac{4\times 0{,}235}{5710\times 6{,}0\times 10^{23}}\right)^{1/3} = 6{,}50\times 10^{-10}\ \mathrm{m} = 650\ \mathrm{pm}$$
 
@@ -338,9 +340,9 @@ $$\boxed{\text{la liaison Ag–I dans la phase } \gamma \text{ a un fort caract�
 
 ### Q40
 #### Solution
-Phase α : les I− forment un réseau cubique centré de paramètre a = 504 pm. Dans un modèle purement ionique, le site tétraédrique interstitiel (position (1/2, 1/4, 0)) est à la distance a√5/4 = 282 pm du I− le plus proche ; le « rayon du site » serait 282 − 216 = 66 pm, inférieur à r(Ag+) = 100 pm : Ag+ ne tient pas dans le site d'un réseau d'ions I− idéaux. De plus d(Ag–I) = 282 pm ≈ r(Ag) + r(I) = 284 pm (somme covalente), très inférieur à la somme ionique 316 pm.
+Phase α : les I− forment un réseau cubique centré de paramètre a = 504 pm. Dans le modèle ionique (sphères dures de rayon ionique), les I− plus proches voisins, distants de a√3/2 (demi-diagonale du cube), doivent être tangents : a√3/2 = 436 pm, à comparer à 2 r(I−) = 432 pm (soit r = a√3/4 = 218 pm pour 216 pm tabulé). L'accord est à 1 % près.
 
-$$\boxed{\text{le modèle ionique n'est pas valide pour la phase } \alpha :\ \text{liaison fortement covalente, Ag}^+\text{ délocalisé}}$$
+$$\boxed{\text{le modèle ionique est valide pour la phase } \alpha\ (\text{ions I}^-\text{ tangents suivant la diagonale du cube})}$$
 
 ### Q41
 #### Solution
@@ -348,7 +350,7 @@ Schéma : maille cubique centrée (I− aux 8 sommets et au centre), avec un sit
 
 $$d_{\mathrm{Ag-I}} = \frac{a\sqrt{5}}{4} = \frac{504\times 2{,}236}{4} = 282\ \mathrm{pm}$$
 
-Cette distance, identique à celle de la phase γ, est très courte (somme des rayons covalents) : les sites tétraédriques sont nombreux, équivalents et peu espacés, avec une barrière énergétique faible (Ag+ très polarisable) → le sous-réseau des Ag+ est quasi liquide :
+Cette distance est inférieure à r(Ag+) + r(I−) = 316 pm : le site (282 − 216 = 66 pm) est trop petit pour Ag+ (100 pm), qui n'y est pas retenu dans un puits profond ; de plus les sites tétraédriques sont nombreux, équivalents et peu espacés, avec une barrière énergétique faible (Ag+ très polarisable) → le sous-réseau des Ag+ est quasi liquide :
 
 $$\boxed{\text{oui, ce résultat explique la forte mobilité des Ag}^+\text{ et la conductivité } \approx 1\ \Omega^{-1}\mathrm{cm}^{-1}}$$
 
@@ -380,19 +382,19 @@ $$\boxed{S_{m,\alpha} - S_{m,\gamma} = \frac{\Delta H_{\gamma\to\alpha}}{T}}$$
 #### Solution
 Clapeyron : dP/dT = ΔH/(TΔV). À P = 1 atm et θ = 147 °C (T = 420 K), Q = ΔH(γ→α) = 6,7 kJ/mol (absorbée) et ΔV = −2,8×10−6 m³/mol :
 
-$$\frac{dP}{dT} = \frac{6700}{420\times(-2{,}8\times 10^{-6})} = -5{,}8\times 10^{6}\ \mathrm{Pa\cdot K^{-1}}$$
+$$\frac{dP}{dT} = \frac{\Delta H}{T\,\Delta V} < 0 \quad\Rightarrow\quad P - P^\circ = \frac{\Delta H}{\Delta V}\ln\frac{T}{T_0}$$
 
-Pour stabiliser α à 298 K (ΔT = 298 − 420 = −122 K) :
+Pour stabiliser α à T = 298 K (T0 = 420 K ; 420/298 ≈ √2, donc ln(T/T0) ≈ −0,35 d'après la courbe fournie) :
 
-$$\Delta P = \frac{dP}{dT}\Delta T = (-5{,}8\times 10^6)(-122) \approx 7\times 10^{8}\ \mathrm{Pa}$$
+$$P - P^\circ = \frac{6700}{-2{,}8\times 10^{-6}}\times(-0{,}35) \approx 8\times 10^{8}\ \mathrm{Pa}$$
 
-$$\boxed{P \approx 7\times 10^{8}\ \mathrm{Pa} \approx 7\ \mathrm{kbar}\ (\approx 7000\ \mathrm{atm})}$$
+$$\boxed{P \approx 8\times 10^{8}\ \mathrm{Pa} \approx 8\ \mathrm{kbar}\ (\approx 8000\ \mathrm{bar})}$$
 
-Approximations : ΔH et ΔV supposés constants sur l'intervalle, relation de Clapeyron intégrée linéairement.
+Approximations : ΔH et ΔV supposés indépendants de T et de P sur l'intervalle.
 
 ### Q46
 #### Solution
-La recristallisation α → γ est un processus de **nucléation + croissance** qui exige un réarrangement du réseau des I− et une réorganisation des Ag+. Dans une matrice vitreuse refroidie brutalement, la viscosité est énorme et la diffusion ionique nulle à température ambiante : la transformation est **cinétiquement bloquée**, la phase α métastable est piégée.
+La recristallisation α → γ est un processus de **nucléation + croissance** qui exige un réarrangement du réseau des I− et une réorganisation des Ag+. Dans une matrice vitreuse refroidie brutalement, la matrice rigide s'oppose à l'augmentation de volume qu'exige α → γ (Vm,γ > Vm,α de 7 %, Q42) et à la réorganisation des I− : la transformation est **cinétiquement bloquée**, la phase α métastable est piégée.
 
 ### Q47
 #### Solution
@@ -412,15 +414,15 @@ $$\boxed{\Delta_f G^\circ(\varphi, r) = \Delta_f G^\circ(\varphi, \infty) + \fra
 
 ### Q49
 #### Solution
-Différence d'enthalpie libre molaire entre nanocristaux de phase α et de phase γ (même rayon r supposé, chaque nanocristal conservant sa quantité de matière) :
+Différence d'enthalpie libre molaire entre nanocristaux de phase α et de phase γ (chaque nanocristal conservant sa quantité de matière : $r_\gamma^3/r_\alpha^3 = V_{m,\gamma}/V_{m,\alpha}$) :
 
 $$\Delta G(r) = \left[\Delta_f G^\circ_\alpha(\infty) - \Delta_f G^\circ_\gamma(\infty)\right] + \frac{3\sigma_\alpha V_{m,\alpha}}{r_\alpha} - \frac{3\sigma_\gamma V_{m,\gamma}}{r_\gamma}$$
 
-Avec Vm,α = Vm,γ(1+ε), le changement de phase est déplacé vers les basses températures si le terme de surface favorise α, soit :
+Avec Vm,γ = Vm,α(1+ε) (énoncé), donc rγ = rα(1+ε)^(1/3), le changement de phase est déplacé vers les basses températures si le terme de surface est négatif (α favorisée), soit σα Vm,α/rα < σγ Vm,γ/rγ :
 
-$$\boxed{\frac{\sigma_\alpha(1+\varepsilon)}{r_\alpha} < \frac{\sigma_\gamma}{r_\gamma}}$$
+$$\boxed{\sigma_\alpha < \sigma_\gamma\,(1+\varepsilon)^{2/3}}$$
 
-(typiquement $r_\alpha = r_\gamma$, soit $\sigma_\alpha(1+\varepsilon) < \sigma_\gamma$)
+(ici $\varepsilon \approx 0{,}07$ d'après Q42)
 
 ### Q50
 #### Solution
@@ -433,15 +435,17 @@ Schéma de la pile en fonctionnement :
    Ag+ ───────────────────────────────► (migration dans l'électrolyte)
 ```
 
-Demi-équations : anode (−) : Ag(s) → Ag+ + e− ; cathode (+) : ½I2(g) + e− → I−. Les électrons circulent dans le circuit extérieur (anode → cathode), les ions Ag+ migrent dans l'électrolyte solide de l'anode vers la cathode, et les I− formés à la cathode s'y accumulent. Bilan : Ag(s) + ½I2(g) → AgI(s).
+Demi-équations : anode (−) : Ag(s) → Ag+ + e− ; cathode (+) : ½I2(g) + e− → I−. Les électrons circulent dans le circuit extérieur (anode → cathode), les ions Ag+ migrent dans l'électrolyte solide de l'anode vers la cathode, où ils forment AgI avec les I− produits. Bilan : Ag(s) + ½I2(g) → AgI(s).
 
 ### Q51
 #### Solution
 Pour le bilan Ag(s) + ½I2(g) → AgI(s), n = 1 et :
 
-$$\Delta G^\circ = \Delta_f G^\circ(\mathrm{AgI}) - \tfrac{1}{2}\Delta_f G^\circ(\mathrm{I_2(g)}) = -66{,}2 - \tfrac{1}{2}\times 19 = -75{,}7\ \mathrm{kJ\cdot mol^{-1}}$$
+$$\Delta_r G = \Delta_f G^\circ(\mathrm{AgI}) - \tfrac{1}{2}\mu(\mathrm{I_2(g)}) = -66{,}2 - 0 = -66{,}2\ \mathrm{kJ\cdot mol^{-1}}$$
 
-$$\boxed{E_{\mathrm{vide}} = \frac{-\Delta G^\circ}{nF} = \frac{75\,700}{96\,500} = 0{,}78\ \mathrm{V}}$$
+car la vapeur de diiode est en équilibre avec I2(s) (rappel de l'énoncé) : son potentiel chimique est celui du solide (ΔfG° = 0), et non celui du gaz sous 1 bar (qui donnerait −75,7 kJ/mol, soit 0,78 V).
+
+$$\boxed{E_{\mathrm{vide}} = \frac{-\Delta_r G}{nF} = \frac{66\,200}{96\,500} \approx 0{,}69\ \mathrm{V}}$$
 
 ### Q52
 #### Solution
@@ -449,7 +453,7 @@ On serre une pastille de Ag3SI entre deux **électrodes bloquantes** (carbone ou
 
 ### Q53
 #### Solution
-La figure 8 représente la **polarisation des électrodes** (surtension) lors de la décharge : potentiel d'électrode en fonction du temps (ou de la charge passée). Interprétation de la différence cathode/anode : à la **cathode**, le potentiel chute fortement et continûment car le produit de décharge AgI, peu conducteur ionique, s'accumule à l'interface (couche résistive croissante, cf. Q54) ; à l'**anode**, le potentiel reste quasi stable car l'interface Ag/électrolyte solide est réversible (l'amalgame Ag–Hg améliore encore ce comportement).
+La figure 8 donne le potentiel de chaque électrode (par rapport à une référence d'argent) en fonction de la **densité de courant** débitée : ce sont des courbes de polarisation, qui mesurent les **surtensions** des électrodes. À la **cathode**, le potentiel reste voisin de 0,68 V (la tension à vide de Q51) jusqu'à quelques centaines de μA/cm² et ne fléchit que légèrement ensuite : la réduction de I2 sur le mélange graphite–iode (grande surface, I2 gazeux accessible) est rapide. À l'**anode**, le potentiel, nul à faible courant, croît fortement au-delà de quelques centaines de μA/cm² (≈ 0,3 V vers 700 μA/cm²) : l'oxydation Ag → Ag+ à l'interface solide/solide plaque d'argent–électrolyte est limitante (faible aire de contact réelle, qui se dégrade quand l'argent est consommé) ; l'amalgame Ag–Hg améliore ce contact.
 
 ### Q54
 #### Solution
@@ -461,13 +465,13 @@ Le diagramme de phase Ag3SI–AgI montre une **solution solide jusqu'à 8 % de A
 
 ### Q56
 #### Solution
-- **Pression** : stabilise efficacement α à l'ambiante, mais il faut ≈ 7 kbar → appareillage lourd et coûteux, peu transportable ; la stabilisation cesse dès que la pression est relâchée.
+- **Pression** : stabilise efficacement α à l'ambiante, mais il faut ≈ 8 kbar → appareillage lourd et coûteux, peu transportable ; la stabilisation cesse dès que la pression est relâchée.
 - **Matrice vitreuse** : simple et efficace (piégeage cinétique), mais ne concerne que de petits cristaux dispersés (faible fraction volumique d'α), conductivité globale réduite, phase métastable (recristallisation si l'on chauffe).
 - **Nanoparticules** : stabilisent α à l'ambiante si r est assez petit (condition de Q49 sur σ et ε) ; mais tailles très petites difficiles à manipuler, conductivité diminuée, risque d'agglomération/coalescence (retour à γ) à la chauffe.
 - **Solutions solides** (type Ag3SI) : structure de type α stable à température ambiante avec une bonne conductivité ionique (un peu inférieure à celle de α pur), mise en œuvre aisée → **meilleur compromis pour les électrolytes solides de piles** ; inconvénients : conductivité ionique < α pur et nécessité de vérifier que la conductivité électronique reste très faible.
 
 ## Bilan
 
-- **Partie I (chimie organique)** : dénombrement des éléments stéréogènes à partir de la nomenclature (7 centres + 3 C=C stéréogènes) ; règles CIP au C7 (O > C8 > C6 > H) ; rétrosynthèse (déconnexion ester, liaison C–C d'assemblage, rétro-aldol) ; analyse conformationnelle des spiro[5.5] (effet anomère −5,9 kJ/mol stabilisant vs IPG 1,7 et IBG 3,8 kJ/mol déstabilisants ; Ia majoritaire pour I, IIa pour II) ; protections d'alcools (Williamson Bn/PMB, silylation via Si pentacoordonné, déprotections TBAF et DDQ chimiosélective) ; énolate de pyrone (LiHMDS) et aldol (diastéréoisomères car aldéhyde chiral) ; acétalisation acido-catalysée (contrôle thermodynamique, épimère majoritaire = double effet anomère) ; cuprate vinylique en 1,4 (contrôle orbitalaire, LUMO sur le Cβ) ; réduction stéréosélective par les hydrures encombrés (produit cinétique) ; spectroscopie RMN/IR de la pyrone.
-- **Partie II (AgI)** : E°(Ag2O3/Ag+) par combinaison de couples (1,67 V), point triple A = (5,3 ; 1,25 V) ; diagramme E–pH de l'iode (I−/I2/I3−/HIO3/IO3−) ; précipitation AgI (pKs 16,1) et dosage argentimétrique (E = 0,80 + 0,06 log[Ag+], saut de ≈ 0,5 V à l'équivalence) ; dosage différencié I−/Br− (ΔpKs) ; structures zinc-blende (d = a√3/4 = 282 pm) et cubique centrée (site tétraédrique, d = a√5/4 = 282 pm) → liaison covalente, modèle ionique non valide en α, mobilité des Ag+ ; Vm,γ = 4,12×10−5 et Vm,α = 3,84×10−5 m³/mol ; Clapeyron (dP/dT = ΔH/(TΔV)) → ≈ 7 kbar pour stabiliser α à 298 K ; énergie de surface des nanoparticules (ΔfG°(r) = ΔfG°(∞) + 3σVm/r) et condition σα(1+ε)/rα < σγ/rγ ; pile Ag/Ag3SI/I2 (E = 0,78 V), électrodes bloquantes pour tester la conduction ionique, couche de AgI à la cathode et solution solide Ag3SI–AgI (8 %).
+- **Partie I (chimie organique)** : dénombrement des éléments stéréogènes à partir de la nomenclature (8 centres + 3 C=C stéréogènes) ; règles CIP au C7 (O > C8 > C6 > H) ; rétrosynthèse (déconnexion ester, liaison C–C d'assemblage, rétro-aldol) ; analyse conformationnelle des spiro[5.5] (effet anomère −5,9 kJ/mol stabilisant vs IPG 1,7 et IBG 3,8 kJ/mol déstabilisants ; Ia majoritaire pour I, conformation à deux CH3 équatoriaux pour II) ; protections d'alcools (Williamson Bn/PMB, silylation via Si pentacoordonné, déprotections TBAF et DDQ chimiosélective) ; énolate de pyrone (LiHMDS) et aldol (diastéréoisomères car aldéhyde chiral) ; acétalisation acido-catalysée (contrôle thermodynamique, épimère majoritaire = double effet anomère) ; cuprate vinylique en 1,4 (contrôle orbitalaire, LUMO sur le Cβ) ; réduction stéréosélective par les hydrures encombrés (produit cinétique) ; spectroscopie RMN/IR de la pyrone.
+- **Partie II (AgI)** : E°(Ag2O3/Ag+) par combinaison de couples (1,67 V), point triple A = (5,3 ; 1,25 V) ; diagramme E–pH de l'iode (I−/I2/I3−/HIO3/IO3−) ; précipitation AgI (pKs 16,1) et dosage argentimétrique (E = 0,80 + 0,06 log[Ag+], saut de ≈ 0,5 V à l'équivalence) ; dosage différencié I−/Br− (ΔpKs) ; structures zinc-blende (d = a√3/4 = 282 pm) et cubique centrée (site tétraédrique, d = a√5/4 = 282 pm) → liaison covalente, modèle ionique valide en α (I− tangents), mobilité des Ag+ ; Vm,γ = 4,12×10−5 et Vm,α = 3,84×10−5 m³/mol ; Clapeyron (dP/dT = ΔH/(TΔV)) → ≈ 8 kbar pour stabiliser α à 298 K ; énergie de surface des nanoparticules (ΔfG°(r) = ΔfG°(∞) + 3σVm/r) et condition σα < σγ(1+ε)^(2/3) ; pile Ag/Ag3SI/I2 (E = 0,69 V), électrodes bloquantes pour tester la conduction ionique, couche de AgI à la cathode et solution solide Ag3SI–AgI (8 %).
 - **Limites** : les questions appuyées sur des images non OCRisées (figures 1–8, schémas 1–4, diagrammes E–pH, tables IR) ont été traitées par la méthode et les réponses déductibles du texte ; les lectures graphiques ou 3D (descripteur de C7, conformères du schéma 3, charges/LUMO de la figure 3, numérotation des domaines E–pH, figure 8) sont signalées dans la revue.

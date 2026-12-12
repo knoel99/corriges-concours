@@ -4,157 +4,162 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-**Sujet : « Peut-on se mentir à soi-même ? »** Dissertation philosophique conçue par HEC Paris pour la filière littéraire BEL, programme BEL, session 2020 (épreuves écrites d'avril 2020), de 8 h à 12 h, code sujet 263. La page ne fixe pas de longueur ; elle indique que les qualités de plan et d'exposition ainsi que la correction de la langue sont prises en compte. Aucun document n'est autorisé.
+**Sujet : « Qu’est-ce qui gouverne la science ? »** Dissertation philosophique conçue par HEC Paris pour la filière littéraire BEL, programme BEL, session 2020, code sujet 263. La page porte la date du mardi 5 mai 2020, de 8 h à 12 h. Elle ne fixe pas de longueur et indique que les qualités de plan et d'exposition ainsi que la correction de la langue sont prises en compte. Aucun document n'est autorisé. L’usage de la calculatrice et de tout autre matériel électronique est interdit.
 
-La difficulté tient à la forme même de l'énoncé : **« peut-on »** interroge une possibilité, et le complément « à soi-même » supprime le second personnage que le mensonge exige d'ordinaire. Le sujet relève de la philosophie de la conscience et de la morale (véracité, responsabilité de soi), mais il gagne à être travaillé à partir d'exemples familiers : le fumeur, l'élève qui se persuade avoir révisé, le personnage de théâtre qui se défend contre ce qu'il a vu. Le plan ci-dessous est **un plan possible**, non un plan prescrit.
+Le thème commun de philosophie est **la science**. Toute la difficulté vient ici du verbe *gouverner*. Une assemblée peut commander une mesure à des astronomes. Peut-elle leur commander ce qu’ils devront trouver ? Cette distinction, facile à faire sur un exemple, se complique quand les savants eux-mêmes choisissent les règles de leur travail. Le plan ci-dessous est **un plan possible**.
 
-Sur les quatre heures, on peut réserver 30 minutes à éprouver deux ou trois exemples concrets, 30 minutes à fixer la problématique et les transitions, 2 h 30 à rédiger et 30 minutes à relire. Au brouillon, mieux vaut obtenir deux conduites bien distinctes — se mentir volontairement, se soustraire à ce qu'on sait — qu'accumuler des citations.
+Sur les quatre heures, on peut réserver 30 minutes à éprouver deux ou trois exemples concrets, 30 minutes à fixer la problématique et les transitions, 2 h 30 à rédiger et 30 minutes à relire. Au brouillon, chercher au moins un cas où il était raisonnable de conserver une théorie malgré une difficulté et un cas où il a fallu la rectifier. Leur confrontation donnera un rôle précis à la deuxième partie.
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> Comparer « mentir à quelqu'un » et « se mentir à soi-même ». Quelles sont les places du menteur et du trompé dans chaque cas ? Que se passe-t-il quand une seule et même conscience doit occuper les deux ?
+> Partir de deux emplois du verbe. Que fait celui qui gouverne un pays ? Que veut-on dire quand on parle du principe qui gouverne un raisonnement ?
 
 > [!INDICATION]
-> Reprendre le cas d'Orgon dans *Tartuffe* : après le scandale de l'acte IV, que sait-il exactement, et que continue-t-il de croire ? Qui le trompe, au juste ?
+> Remplacer tour à tour « qu’est-ce qui » par « qui » et « la science » par « les chercheurs ». Que perd-on à chacune de ces substitutions ?
 
 > [!INDICATION]
-> Le verbe « pouvoir » du sujet désigne-t-il une capacité psychologique (je peux me tromper) ou une légitimité (ai-je le droit de me mentir) ? Les deux lectures sont-elles exclusives ?
+> Une société savante adopte à l’unanimité un système d’unités pour ses travaux. Elle approuve ensuite à l’unanimité une démonstration. Dans quel cas la décision suffit-elle à rendre la chose acquise ?
 
 #### Solution
 
-**La forme interrogative.** « Peut-on » demande si quelque chose est possible, non s'il est permis. Mais le sujet engage les deux registres : une impossibilité logique (je ne peux pas me tromper volontairement) et une question morale (ai-je le droit de me cacher la vérité ?). Il ne faut pas choisir trop tôt : la dissertation consistera précisément à articuler les deux.
+**La forme interrogative.** « Qu’est-ce qui » permet de chercher un agent, une fin ou une règle. Répondre « les savants » ouvre aussitôt une nouvelle question. Qu’est-ce qui les guide, et qu’est-ce qui autorise l’un d’eux à contredire tous les autres ? Rien dans la question n’oblige à supposer qu’une seule puissance dirige toutes les opérations.
 
-**Le verbe « mentir ».** Mentir, c'est affirmer sciemment ce que l'on tient pour faux, en vue de faire croire le faux. Deux éléments sont requis : la connaissance du faux (le menteur sait) et l'intention de tromper un destinataire. Transposé à soi-même, le mensonge exige que je sache et que j'ignore à la fois : contradiction apparente.
+**Le verbe « gouverner ».** Gouverner une activité, c’est lui donner une direction, arrêter des choix et pouvoir en corriger le cours. Un pouvoir politique peut décider de consacrer des ressources à une question. Une théorie peut indiquer comment la poser. Une norme de preuve peut obliger à rejeter la réponse qu’on préférait. L’enjeu est de comprendre comment ces autorités se rencontrent dans une même recherche et laquelle doit prévaloir en cas de conflit.
 
-**Le pronom réfléchi « se ».** « Se mentir à soi-même » désigne une action réfléchie : le sujet est à la fois agent et patient. Cette réflexivité distingue le sujet d'un simple oubli ou d'une erreur : l'erreur peut m'atteindre sans que je la veuille ; le mensonge à soi, lui, semble exiger que je me fasse moi-même le complice de ma propre tromperie.
+**Le présent du verbe.** « Gouverne » demande d’abord ce qui agit effectivement. On manquerait une partie du sujet en se bornant à dire que les chercheurs devraient aimer la vérité. Mais une règle peut guider le travail sans être toujours suivie. Un calcul fautif reste soumis aux règles de l’arithmétique, puisque ce sont elles qui permettent de repérer et de corriger la faute. L’écart entre ce qui se fait et ce qui est fondé appartient donc au sujet.
 
-**Les présupposés.** Le sujet présuppose que la conscience puisse être opaque à elle-même, ou au contraire qu'elle soit transparente. Toute la dissertation consistera à discuter ce présupposé : la conscience est-elle un savoir total de soi, ou peut-elle se contenir elle-même en dehors d'elle-même ?
+**« La science » au singulier.** Le mot désigne un ensemble de connaissances, l’activité qui les produit et les institutions qui en permettent l’examen et la transmission. Pour éprouver l’unité suggérée par le singulier, comparer deux sciences dont les preuves diffèrent. Pourquoi une liste finie de nombres premiers, si longue soit-elle, ne tranche-t-elle pas la question de leur infinité, alors qu’un nombre limité de mesures bien choisies peut déjà départager des explications physiques ?
 
-**Les bornes.** Le sujet n'impose ni époque ni domaine. Un exemple littéraire ou clinique vaut s'il fait travailler la distinction entre savoir et croire, non s'il illustre un catalogue de « mensonges ». Le cas d'Orgon est daté (Montpellier n'est pas en jeu ; la scène se passe à Paris, en 1664) : il montre un homme qui sait et qui continue de croire.
+**Les bornes.** Le sujet n’impose ni époque ni discipline. Il faut toutefois respecter le sens de la relation. Expliquer comment la science permet de gouverner une société inverse la question. Parler des lois qui gouvernent le mouvement des astres devient pertinent si l’on montre comment la confiance accordée à ces lois dirige le travail de l’astronome.
 
 > [!METHODE]
-> Pour chaque exemple du brouillon, écrire deux phrases : *ce que le personnage sait* ; *ce qu'il continue néanmoins de croire*. La distance entre les deux phrases mesure l'auto-tromperie.
+> Pour chaque exemple, écrire au brouillon ce qui a motivé l’enquête, ce qui a guidé le choix de la méthode et ce qui justifie la conclusion. Essayer ensuite de changer le premier élément. Si l’Assemblée avait poursuivi un autre but, les mêmes calculs auraient-ils perdu leur validité ?
 
 ## Problématique
 
 > [!INDICATION]
-> Prendre au sérieux les deux réponses spontanées : « non, c'est contradictoire » et « oui, cela arrive tous les jours ». Que manque-t-il à chacune pour rendre compte de l'autre ?
+> Si la vérité gouverne la recherche, comment peut-elle guider le savant avant qu’il la connaisse ? Imaginer qu’il tombe sur la bonne réponse par hasard.
 
 > [!INDICATION]
-> Si se mentir à soi n'est pas un mensonge au sens propre, quelle en est la nature exacte — habitude, lâcheté, mécanisme de défense ? Et cette nature change-t-elle la question morale ?
+> Si les chercheurs apprennent de leurs maîtres ce qui compte comme une preuve, comment un élève peut-il montrer que ses maîtres se sont trompés ?
 
 #### Solution
 
-**Problématique retenue : si la conscience est transparente à elle-même, comment un mensonge que je m'adresse à moi-même serait-il possible ; et si pourtant je me surprends à croire ce que je sais faux, que faut-il penser de cette auto-tromperie, et que me dois-je à moi-même pour y mettre fin ?**
+**Problématique retenue.** Comment l’exigence de vérité peut-elle gouverner la science si les chercheurs fixent eux-mêmes les règles d’après lesquelles ils jugent de leurs résultats ?
 
-La première partie de la question refuse de réduire le sujet à une sottise : si le mensonge à soi est logiquement impossible, il faut le démontrer. La seconde partie prend acte de l'expérience : l'auto-tromperie existe, et elle a une structure propre, qu'il faut décrire. La troisième partie déplace la question du « peut-on » vers le « que dois-je » : la possibilité psychologique constatée fonde une responsabilité morale.
+La difficulté naît du rapprochement de deux exigences. Pour découvrir une erreur, il faut disposer de règles assez fermes pour s’imposer à chacun. Pour découvrir une erreur dans la méthode elle-même, il faut pouvoir mettre ces règles en discussion. La difficulté est à son comble quand la règle qu’il faudrait revoir est aussi celle dont on se sert pour juger les objections.
 
-**Variante acceptable :** le mensonge à soi est-il un mensonge, ou seulement une forme d'aveuglement sur soi ? Cette formulation conduit à réserver le mot « mensonge » à l'acte volontaire (deux places) et à décrire l'auto-tromperie comme un état de la conscience clivée. Elle exige de bien marquer la limite : un aveuglement subi n'est pas un acte par lequel je me manquerais de respect.
+**Autre formulation possible.** Jusqu’où peut-on commander une recherche sans commander ses résultats ? Cette formulation permet de commencer par l’intervention des pouvoirs publics. Il faudra aussi traiter le cas d’une communauté qui, libre de toute pression extérieure, se rendrait incapable de reconnaître une erreur commune.
 
 ## Plan détaillé
 
-Le mouvement va de l'impossibilité logique du mensonge volontaire à soi (partie I) au constat phénoménal de l'auto-tromperie et à sa structure de conscience clivée (partie II), puis à la responsabilité morale de la véracité envers soi (partie III). Cette progression vaut mieux qu'un plan par notions (vérité, inconscient, devoir) : un classement ferait comme si l'on savait déjà ce qu'est « se mentir à soi », alors que c'est précisément ce que le devoir doit élucider.
+On cherche d’abord ce qui oblige un chercheur à reconnaître une conclusion. On découvre ensuite que le choix de l’épreuve dépend de ce qu’il a appris à tenir pour solide. La dernière partie doit alors expliquer comment une communauté peut soumettre ses propres habitudes de jugement à la critique. Le même exemple revient lorsqu’une difficulté nouvelle oblige à le regarder autrement.
 
-### Partie I — L'impossibilité logique du mensonge volontaire à soi
-
-> [!INDICATION]
-> Écrire la définition du mensonge en faisant apparaître ses deux conditions (savoir le faux, vouloir tromper). Que devient chaque condition quand le destinataire est le sujet lui-même ?
+### Partie I — La recherche du vrai oblige à justifier ce qu’on avance
 
 > [!INDICATION]
-> Chercher chez Kant un argument qui fonde en droit l'impossibilité de se mentir à soi : quel traitement Kant réserve-t-il à celui qui ment, et pourquoi ce traitement s'applique-t-il aussi à soi-même ?
+> Deux personnes annoncent la même longueur. L’une a deviné, l’autre a mesuré. Qu’est-ce que la seconde peut faire que la première ne peut pas faire ?
+
+> [!INDICATION]
+> Chez Euclide et chez Pascal, repérer le moment où le chercheur prend une initiative et celui où il doit se soumettre à une contrainte. Est-ce la même contrainte dans les deux cas ?
 
 #### Solution
 
-- **I.1 — Le mensonge suppose deux places.** Mentir, c'est affirmer sciemment le faux en vue de faire croire le faux. Le menteur sait ; le trompé ignore. Si je me mens à moi-même, une seule conscience doit savoir et ignorer à la fois : la contradiction est immédiate. Si je me mens volontairement, je sais que je mens, donc je ne crois pas le faux, donc je ne me trompe pas. L'acte volontaire de se mentir s'autodétruit.
-- **I.2 — Kant : le mensonge comme atteinte à la dignité de soi.** Dans les *Fondements de la métaphysique des mœurs* (1785), Doctrine de la vertu, Kant soutient que le mensonge attente à la dignité de la personne humaine : on ne peut consentir à être traité comme un simple moyen, et le menteur traite ainsi celui à qui il ment. S'appliquer ce raisonnement à soi-même : me mentir à moi-même, ce serait me traiter comme un moyen, me manquer de respect à moi-même. Le mensonge à soi est donc impossible en droit, non seulement en fait.
-- **I.3 — Sartre : pourquoi la mauvaise foi est pourtant possible.** Dans *L'Être et le Néant* (1943), Sartre décrit la mauvaise foi comme le fait de se cacher à soi-même ce que l'on sait. Mais il montre que la conscience n'est pas un être plein et transparent : « l'homme est ce qu'il n'est pas et n'est pas ce qu'il est ». La mauvaise foi joue de cette dualité (facticité / transcendance) : elle se fait passer pour une nature tout en sachant qu'elle se choisit. Le « mensonge à soi » n'est pas un acte en pleine lumière, mais une conduite rendue possible par la non-transparence de la conscience à elle-même.
+- **I.1 — Distinguer les mobiles de la recherche et la valeur de ses résultats.** Un géomètre peut être animé par l’ambition. Cette indication ne permet pas de juger de son calcul. Inversement, même une réponse vraie laisse entière la tâche du savant si elle a été obtenue par chance. Le désir de connaître donne une direction générale. Il devient une règle de travail quand il oblige à produire les raisons qui autorisent à tenir une affirmation pour vraie.
+- **I.2 — La nécessité d’une démonstration.** Reprendre la proposition 20 du livre IX des *Éléments* d’Euclide sous une forme moderne. On se donne une liste finie non vide de nombres premiers. En ajoutant un au produit des nombres de la liste, on obtient un entier que ne divise aucun d’eux. Cet entier possède pourtant un diviseur premier, son plus petit diviseur supérieur à un. Si ce diviseur était composé, chacun de ses facteurs propres supérieurs à un diviserait déjà l’entier et serait plus petit. Toute liste finie peut donc être prolongée. La force de l’argument tient à ce que le choix de la liste initiale est indifférent. L’invention du procédé revient au mathématicien, la nécessité de la conclusion s’impose à tous.
+- **I.3 — L’initiative de la raison dans l’expérience.** Dans la seconde préface de la *Critique de la raison pure*, Kant figure la raison sous les traits du juge qui pose les questions aux témoins. Appliquer cette idée au puy de Dôme. Si la pression de l’air sur le mercure de la cuve soutient la colonne, le poids moindre de l’air en altitude doit se traduire, toutes choses égales par ailleurs, par une colonne moins haute. L’hypothèse explique pourquoi comparer deux altitudes. La baisse constatée par Périer apporte à cette explication un appui que la seule déduction de la prévision ne lui apportait pas.
 
-**Rappel de cours — La structure du mensonge.** Un mensonge comporte un énoncé faux, la connaissance de sa fausseté par l'énonciateur, et l'intention de faire croire cet énoncé à un destinataire. Retirer le destinataire (ou l'identifier à l'énonciateur) fait apparaître la contradiction : savoir et ignorer à la fois. C'est pourquoi la psychologie moderne réservera plutôt l'expression « mensonge à soi » à un phénomène non volontaire (voir partie II).
+**Rappel de cours — Démonstration et expérience.** Un exemple numérique permet de comprendre le geste d’Euclide. Partir de 2, 3 et 5 donne 31. Il n’est pas nécessaire que le nombre obtenu soit lui-même premier. Avec 2, 3, 5, 7, 11 et 13, le produit augmenté d’une unité vaut 30 031, soit 59 fois 509. Il suffit qu’un diviseur premier manque à la liste. En physique, l’expérience du puy de Dôme donne du poids à une hypothèse, mais ne démontre pas que toute autre explication imaginable soit impossible.
 
-*Transition.* L'impossibilité logique n'abolit pas le phénomène : elle en déplace l'explication. Si je ne puis me mentir volontairement, comment se fait-il que je me surprenne à croire ce que je sais faux ?
+*Transition.* Supposons que Périer ait trouvé la même hauteur de mercure aux deux endroits. Devrait-il renoncer à l’hypothèse du poids de l’air, contrôler ses instruments ou revoir les conditions de la comparaison ?
 
-### Partie II — Le constat de l'auto-tromperie : une conscience clivée
-
-> [!INDICATION]
-> Rassembler trois exemples précis (théâtre, roman, clinique) où un personnage ou un sujet « sait » et « croit » à la fois. Qu'ont-ils en commun ?
+### Partie II — Les traditions savantes orientent le choix des épreuves
 
 > [!INDICATION]
-> Chez Freud, distinguer refoulement et déni : dans quel cas le sujet sait-il ce qu'il récuse ?
+> Une mesure au sommet et une mesure en ville sont faites à plusieurs heures d’intervalle. Combien de choses ont pu changer entre les deux ? Quel renseignement peut donner un appareil resté en ville ?
+
+> [!INDICATION]
+> Une planète s’écarte de la trajectoire calculée. Avant de changer la loi du mouvement, que peut-on modifier dans le calcul ? Comparer ce qu’a donné la recherche d’un astre supplémentaire dans les cas d’Uranus et de Mercure.
 
 #### Solution
 
-- **II.1 — L'expérience ordinaire et littéraire.** La Rochefoucauld, *Maximes* (1665) : l'amour-propre nous flatte. Molière, *Tartuffe* (1664, acte IV) : Orgon a surpris Tartuffe et continue de le croire saint (« Le pauvre homme ! »). Stendhal, *Le Rouge et le Noir* (1830) : Julien croit aimer Mme de Rênal pendant qu'il calcule son ambition. Zola, *L'Assommoir* (1877) : Coupeau jure de ne plus boire en sachant qu'il boira. Dans chaque cas, personne d'extérieur n'est trompé : c'est la conscience qui se tient à elle-même un discours faux.
-- **II.2 — La clinique : anosognosie et déni.** Babinski décrit en 1914 l'anosognosie de l'hémiplégie : le malade nie sa paralysie alors qu'on lui en a donné la preuve. Freud, *Le Moi et le Ça* (1923), analyse le refoulement et le déni (Verleugnung) : le moi se défend contre une représentation qu'il sait intolérable. Le savoir n'est pas aboli ; il est tenu à l'écart de la conscience.
-- **II.3 — La structure : savoir sans savoir.** Si le mensonge volontaire à soi est contradictoire (I.1), l'auto-tromperie constatée s'explique comme un état de la conscience clivée, non comme un acte. Freud assigne au travail analytique de rendre à la conscience ce qui en est refoulé. Se mentir à soi, ce n'est donc pas affirmer le faux en pleine connaissance : c'est se soustraire à ce que l'on sait.
+- **II.1 — Une expérience engage plusieurs hypothèses.** Périer commence par comparer deux tubes à Clermont. Il en laisse un sous surveillance dans le jardin des Minimes. On peut ainsi chercher si, durant l’ascension, la pression a varié au lieu de départ. Le tube témoin est resté stable et, au retour, les deux niveaux coïncident à nouveau. Le détail compte pour comprendre la thèse de Duhem. Toute prévision physique suppose, en plus de la loi que l’on étudie, des conditions de mesure et des hypothèses sur les instruments. Un désaccord avéré atteint leur ensemble sans indiquer d’emblée ce qu’il faut corriger.
+- **II.2 — Des solutions antérieures orientent le choix des problèmes.** Kuhn appelle *science normale* le travail réglé par des réussites que les membres d’une discipline prennent pour modèles. L’astronome formé à la mécanique newtonienne sait calculer l’effet d’une planète sur une autre. Il peut donc poser le problème inverse. Connaissant les écarts entre les positions observées et les positions calculées d’Uranus, où chercher un astre capable de les produire ? Le Verrier calcule une position. Le 23 septembre 1846, à Berlin, Galle et d’Arrest repèrent Neptune à proximité. Une fidélité raisonnée à la théorie a permis d’inventer l’épreuve.
+- **II.3 — Le précédent ne suffit pas à décider.** Les calculs newtoniens laissent aussi inexpliquée une partie du déplacement du périhélie de Mercure, le point de l’orbite le plus proche du Soleil. Le Verrier envisage à nouveau la présence d’un astre inconnu. L’excès d’avance trouve en 1915 une explication dans la relativité générale d’Einstein. Pour Uranus, on avait complété l’inventaire des corps en présence. Pour Mercure, on a modifié la théorie de la gravitation. Le succès obtenu pour Uranus ne permettait donc pas de décider à l’avance ce qu’il faudrait changer dans le cas de Mercure.
 
-**Rappel de cours — Mauvaise foi et inconscient.** Sartre (*L'Être et le Néant*, 1943) : la mauvaise foi consiste à se cacher à soi-même ce que l'on sait, en jouant de la dualité de la conscience (elle est à la fois facticité et transcendance). Freud (*Le Moi et le Ça*, 1923) : le moi refoule ou dénie ce qui lui est pénible ; la conscience n'est pas transparente à elle-même, et il y a un « savoir » que le sujet a sans le savoir. Ces deux descriptions convergent : l'auto-tromperie n'est pas volontaire.
+**Rappel de cours — Deux problèmes distincts.** Duhem pose une question de logique. Que peut-on déduire de l’échec d’une prévision ? Kuhn aide à comprendre une pratique historique. Pourquoi les savants d’une époque explorent-ils de préférence telle piste ? L’analyse de Duhem laisse plusieurs voies ouvertes. Celle de Kuhn explique pourquoi elles ne paraissent pas toutes également prometteuses. Les deux épisodes astronomiques servent ici à construire la comparaison.
 
-*Transition.* Décrire le phénomène ne tranche pas encore la question morale. Si je me surprends à me mentir, que me dois-je à moi-même ?
+*Transition.* Une tradition indique ce qui vaut la peine d’être essayé. Si elle pouvait aussi décider par avance qu’aucune difficulté ne compterait contre elle, comment distinguer la confiance féconde dans une théorie du refus de la mettre à l’épreuve ?
 
-### Partie III — La responsabilité : la véracité envers soi comme devoir
-
-> [!INDICATION]
-> Peut-on manquer de respect à soi-même ? Reprendre l'argument kantien de la dignité en l'appliquant au rapport de soi à soi.
+### Partie III — La science se gouverne dans la mesure où elle organise sa propre critique
 
 > [!INDICATION]
-> La transparence totale de la conscience à elle-même est-elle un état accessible ? Que devient la responsabilité si cette transparence reste un horizon ?
+> Comparer l’affirmation vague qu’un astre invisible trouble les calculs à l’indication d’une région précise du ciel où il faudrait chercher. Que peut faire un autre astronome dans chaque cas ?
+
+> [!INDICATION]
+> Revenir à l’assemblée qui veut unifier les mesures. Que peut-elle légitimement décider avant le travail des astronomes ? Que perdrait-elle à exiger que les observations discordantes soient passées sous silence ?
 
 #### Solution
 
-- **III.1 — Kant : un devoir de véracité envers soi.** Puisque nul ne peut consentir à être traité comme un moyen, je ne puis me traiter moi-même comme tel en me cachant la vérité. La véracité envers soi est un devoir envers sa propre dignité (*Fondements de la métaphysique des mœurs*, 1785, « Du mensonge »).
-- **III.2 — Nietzsche et Kierkegaard : sincérité et authenticité.** Nietzsche, « La Vérité et le mensonge au sens extra-moral » (1873), montre que la vérité est une convention humaine ; mais c'est précisément parce que nous l'inventons que nous pouvons exiger la sincérité — envers les autres d'abord, envers soi ensuite. Kierkegaard, *Traité du désespoir* (1849), appelle désespoir le fait de ne pas vouloir être soi-même : se mentir à soi, c'est refuser d'assumer ce que l'on est.
-- **III.3 — La limite : la transparence totale est un horizon.** Freud suggère que l'inconscient restera en partie inaccessible. Mais cette limite ne délie pas : elle signifie que cesser de se mentir est un travail (celui de l'analyse, ou simplement de l'attention), non un acte instantané. La vérité envers soi n'est pas la connaissance totale de soi : c'est le refus de se soustraire à ce que l'on sait déjà.
+- **III.1 — Rendre possible une objection précise.** Supposer qu’un astre encore inconnu explique une anomalie peut servir à repousser indéfiniment la difficulté. La démarche d’Urbain Le Verrier change de portée lorsqu’il déduit de sa conjecture une indication qu’un autre observateur peut contrôler. Les observations d’Uranus ont servi à construire l’hypothèse. L’observation directe de la région du ciel indiquée apporte une épreuve nouvelle. La distinction entre ces deux opérations donne un critère pour juger la manière dont on conserve une théorie.
+- **III.2 — Donner prise à la critique dans les institutions savantes.** À partir d’Helen Longino, distinguer la sincérité d’un chercheur et l’objectivité d’une enquête collective. Un présupposé invisible pour l’un peut être aperçu par l’autre. Il faut donc des lieux où soulever des objections, des critères accessibles à la discussion et la possibilité de voir une critique fondée modifier le travail. Si un calcul contesté fait l’objet d’une nouvelle vérification, le désaccord a produit un effet, même si la conclusion initiale résiste. Un vote unanime n’offre à lui seul aucune de ces garanties.
+- **III.3 — Délimiter l’autorité politique et celle des savants.** L’ambition de disposer d’une mesure commune à différents peuples conduit à rechercher une référence terrestre. Le but collectif intervient dès la formation de la question. L’usage prévu de l’étalon justifie une exigence de précision plus élevée que pour la mesure courante d’un tissu. Les astronomes doivent encore montrer quelle précision leurs opérations permettent effectivement d’atteindre. Leurs calculs ne déterminent pas à quels autres usages il serait juste de renoncer pour financer l’entreprise. Inversement, empêcher la discussion d’une erreur pour accélérer la réforme ruinerait la justification scientifique dont l’assemblée a besoin.
 
-**Rappel de cours — Dignité et véracité chez Kant.** Dans la Doctrine de la vertu des *Fondements* (1785), Kant soutient que le mensonge attente à la dignité de la personne humaine, même quand il est « innocent » : on ne peut exiger d'autrui qu'il nous traite selon notre dignité tout en le traitant soi-même comme un moyen. Le devoir de véracité s'adresse donc aussi au rapport de soi à soi.
+**Dernière objection.** Du moment que toutes les règles peuvent être discutées, pourquoi conserver l’obligation de répondre aux critiques ? Celui qui déclare avoir établi une proposition prétend donner à celui qui en doute une raison de l’admettre. S’il interdit par principe d’examiner cette raison, son interlocuteur ne peut plus s’en remettre qu’à son autorité personnelle. Voilà pourquoi l’exigence de justification subsiste lorsque telle méthode, tel instrument ou telle théorie sont abandonnés.
 
-*Aboutissement.* On peut se mentir à soi-même, non comme on ment à autrui (la contradiction logique l'interdit), mais parce que la conscience n'est pas transparente à elle-même : l'auto-tromperie est un savoir sans savoir. Cette possibilité fonde une responsabilité : ne pas se traiter soi-même comme un moyen, c'est ne pas se cacher ce que l'on sait.
+*Aboutissement.* L’autonomie de la science se mesure à la possibilité effective de remettre en cause une affirmation, y compris lorsqu’elle convient à la fois à ceux qui financent la recherche et à ceux qui la conduisent.
 
 ## Références et exemples
 
 | Référence ou exemple | Point précis à en tirer | Emploi dans le devoir |
 |---|---|---|
-| Molière, *Tartuffe*, 1664, acte IV | Orgon a surpris Tartuffe et continue de croire à sa piété (« Le pauvre homme ! ») : savoir et croire peuvent coexister. | Amorce ; II.1 : test de l'auto-tromperie volontaire. |
-| Kant, *Fondements de la métaphysique des mœurs*, 1785, Doctrine de la vertu (« Du mensonge ») | Le mensonge attente à la dignité de la personne ; nul ne peut se traiter soi-même comme un moyen. | I.2 et III.1 : impossibilité en droit, puis devoir de véracité envers soi. |
-| Sartre, *L'Être et le Néant*, 1943, première partie, chapitre II | La mauvaise foi se cache à soi-même ce qu'elle sait ; « l'homme est ce qu'il n'est pas et n'est pas ce qu'il est ». | I.3 : la conscience n'est pas transparente ; II.3 : structure de la mauvaise foi. |
-| Freud, *Le Moi et le Ça*, 1923 | Refoulement et déni : le moi se défend contre ce qu'il sait intolérable ; le travail analytique rend au conscient ce qui est refoulé. | II.2 et II.3 : la conscience clivée, le savoir sans savoir. |
-| Babinski, « Contributions à la pathogénie des paralysies hémiplegiques d'origine cérébrale », *Revue neurologique*, 1914 | L'anosognosie de l'hémiplégie : le malade nie sa paralysie malgré les preuves. | II.2 : exemple clinique du déni. |
-| La Rochefoucauld, *Maximes*, 1665 | L'amour-propre est le plus grand flatteur : nous nous flattons nous-mêmes. | II.1 : l'auto-flatterie ordinaire. |
-| Stendhal, *Le Rouge et le Noir*, 1830 | Julien croit sincèrement aimer Mme de Rênal tout en calculant son ambition. | II.1 : le roman comme cas d'auto-tromperie. |
-| Zola, *L'Assommoir*, 1877 | Coupeau jure de ne plus boire en sachant qu'il boira. | II.1 : la résolution creuse. |
-| Nietzsche, « La Vérité et le mensonge au sens extra-moral », 1873 | La vérité est une convention humaine ; la sincérité reste exigible, et d'abord envers soi. | III.2 : nuancer sans abolir le devoir de sincérité. |
-| Kierkegaard, *Traité du désespoir* (1849) | Le désespoir, c'est ne pas vouloir être soi-même. | III.2 : se mentir, c'est refuser d'assumer ce que l'on est. |
+| Décret du 26 mars 1791 et mesure de l’arc Dunkerque–Barcelone par Delambre et Méchain à partir de 1792 | Une unité commune est un choix collectif. Sa détermination à partir du méridien exige des observations dont on peut discuter l’exactitude. | Introduction, III.3 et conclusion. |
+| Euclide, *Éléments*, vers 300 av. J.-C., livre IX, proposition 20 | Toute liste finie de nombres premiers laisse de côté au moins un nombre premier. | I.2. Distinguer l’invention du procédé et la nécessité de la conclusion. |
+| Kant, *Critique de la raison pure*, préface de la deuxième édition, 1787 | L’image du juge permet de comprendre comment la raison prend l’initiative de la question tout en ayant à apprendre de la nature. | I.3. Introduire la comparaison des deux altitudes. |
+| Pascal, *Récit de la grande expérience de l’équilibre des liqueurs*, 1648, lettre de Florin Périer du 22 septembre | La colonne baisse au sommet du puy de Dôme. Le tube laissé à Clermont permet de contrôler une autre cause de variation. | I.3 puis II.1. Distinguer prévision, observation et contrôle. |
+| Pierre Duhem, *La Théorie physique*, 1906, deuxième partie, chapitre VI, § II | Le désaccord avec une prévision ne désigne pas à lui seul l’hypothèse fautive. | II.1. Montrer la nécessité du jugement. |
+| Thomas Kuhn, *La Structure des révolutions scientifiques*, 1962, chapitres II à IV | Des réussites exemplaires donnent aux chercheurs des problèmes et des manières de les résoudre. | II.2. Expliquer la confiance accordée à un cadre de recherche. |
+| Uranus et la découverte de Neptune, Berlin, 1846 | En conservant la loi de gravitation, Le Verrier prédit où chercher l’astre perturbateur. | II.2 puis III.1. Expliquer ce que la prévision permet de contrôler. |
+| Mercure et la relativité générale, Einstein, 1915 | L’excès d’avance du périhélie reçoit une explication qui modifie la théorie de la gravitation. | II.3. Montrer les limites du précédent. |
+| Helen Longino, *Science as Social Knowledge*, 1990, chapitre IV | Une communauté est d’autant plus objective qu’une critique fondée peut transformer ses pratiques. | III.2. Préciser les conditions sociales de l’autonomie. |
 
 ## Introduction et conclusion rédigées
 
 > [!INDICATION]
-> Dans l'introduction, faire naître la difficulté d'un cas concret où le sujet sait et croit à la fois ; annoncer que la question porte autant sur la possibilité logique que sur la responsabilité morale.
+> Dans l’introduction, partir des verbes qui décrivent la naissance du mètre. Proposer, voter, mesurer et vérifier engagent-ils la même autorité ?
 
 > [!INDICATION]
-> Dans la conclusion, reprendre le même cas en disant enfin ce qui permettait de le décrire sans contradiction, puis ouvrir sur la limite (transparence totale, horizon).
+> Dans la conclusion, retrouver le cas de l’erreur de calcul. Quelle règle le géomètre doit-il accepter pour lui-même s’il veut avoir raison contre tous ?
 
 #### Solution
 
-**Introduction.** Qui n'a jamais surpris en soi une croyance qu'il savait fausse ? Le fumeur qui allume une cigarette en se disant que « celle-ci ne compte pas » croit-il vraiment ce qu'il se dit ? Mentir, dit-on, s'adresse à autrui : le mensonge suppose un trompeur qui sait et un trompé qui ignore. Se mentir à soi-même paraît donc absurde, la même conscience devant à la fois savoir et ignorer. Pourtant l'expérience atteste le phénomène, et la littérature en fait un motif : dans *Tartuffe* (Molière, 1664), Orgon a surpris de ses propres oreilles les avances de Tartuffe et continue néanmoins de le tenir pour un saint homme. Faut-il y voir une simple sottise, ou la preuve que la conscience n'est pas transparente à elle-même ? Il faudra d'abord éprouver la difficulté logique du « mensonge à soi » : peut-on se tromper volontairement sans autrui ? On examinera ensuite le phénomène réel de l'auto-tromperie, dans l'expérience et dans la clinique, pour en dégager la structure. On se demandera enfin quelle responsabilité il nous reste de dissiper ce que nous savons sans le savoir.
+**Introduction.** Le 26 mars 1791, sur la proposition de l’Académie des sciences, l’Assemblée nationale choisit le quart du méridien terrestre pour base du nouveau système de mesures. En 1792, Delambre et Méchain entreprennent d’en mesurer un arc, de Dunkerque à Barcelone. Du législateur et des astronomes, qui commande ici ? Le premier assigne aux seconds leur tâche. Mais que pèserait un vote unanime contre une erreur de calcul qu’un seul homme aurait su établir ?
 
-**Conclusion.** Le fumeur qui allume « une dernière » cigarette sait qu'il se ment ; pourtant il la fume. Nous pouvons donc nous mentir à nous-mêmes, non comme on ment à autrui — la même conscience devrait alors savoir et ignorer à la fois — mais parce qu'elle n'est jamais tout à fait présente à elle-même. Ce « mensonge » n'est pas un acte : il relève de ce savoir sans savoir que Freud décrit comme le propre de l'inconscient, et que Sartre retrouve dans la mauvaise foi. Notre responsabilité n'en est que plus grande : Kant nous rappelle que nous nous devons le respect de la véracité, et le travail sur soi consiste à rendre à la conscience ce qu'elle se cache à elle-même. Se mentir à soi-même est possible ; le permettre sciemment, ce serait se manquer de respect.
+Demander « Qu’est-ce qui gouverne la science ? », c’est chercher à la fois ce qui donne une direction à la recherche et ce qui fait autorité pour juger de ses résultats. On serait tenté de partager les pouvoirs. À la société reviendrait le choix des fins, à la raison seule celui des moyens de connaître. Pourtant, dans le cas du mètre, les savants ont eux-mêmes proposé le but à poursuivre. Et lorsqu’ils jugent de la précision suffisante d’une mesure, peuvent-ils faire abstraction de l’usage auquel on la destine ? Comment l’exigence de vérité peut-elle gouverner la science si les chercheurs fixent eux-mêmes les règles d’après lesquelles ils jugent de leurs résultats ? Il faut d’abord comprendre en quel sens la recherche du vrai impose ses règles au savant, puis examiner comment des communautés en viennent à privilégier certaines questions et certaines méthodes. Nous pourrons alors déterminer à quelles conditions la science se gouverne elle-même.
+
+**Conclusion.** Une assemblée peut choisir une unité de longueur. Un seul géomètre peut lui montrer qu’on s’est trompé en mesurant l’arc dont elle voulait la déduire, à condition qu’il soumette son propre calcul à l’examen de tous. Les fins collectives orientent la recherche et les traditions savantes lui fournissent ses méthodes. **Ce qui gouverne la science en tant que science, c’est l’exigence de répondre de ses affirmations devant quiconque peut les mettre à l’épreuve.** Par elle, la recherche du vrai exerce une autorité jusque sur les règles dont on s’est servi pour le chercher. La science se gouverne elle-même dans la mesure où elle organise la possibilité de se donner tort.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> **Conclure que le mensonge à soi est purement impossible, ou purement banal.** La contradiction logique vaut pour l'acte volontaire (I.1) ; elle n'abolit pas le phénomène constaté (II). Inversement, « cela arrive à tout le monde » n'abolit pas la question morale (III). Tenir les deux registres, c'est tout le travail du sujet.
+> **Inverser le sujet.** Un exposé sur le pouvoir des experts répond à la question de savoir si la science gouverne. Si l’on parle d’un expert, demander à quelle règle sa propre expertise est soumise.
 
 > [!PIEGE]
-> **Confondre erreur, oubli et mensonge à soi.** L'erreur m'atteint sans que je la veuille ; l'oubli soustrait une connaissance que je n'ai pas mobilisée ; le mensonge suppose la connaissance du faux. Ne pas confondre ces trois figures, sous peine de dissoudre le sujet dans la psychologie générale.
+> **Énumérer les influences.** La curiosité, le financement et la preuve ne dirigent pas la même opération. Pour chaque paragraphe, préciser ce qui est choisi, ce qui est imposé et ce qui peut encore être contesté.
 
 > [!PIEGE]
-> **Prêter à Freud ou à Sartre des thèses qu'ils n'ont pas soutenues.** Freud ne dit pas que toute la conscience est inconsciente ; Sartre ne dit pas que la mauvaise foi soit un mensonge au sens kantien. Donner la limite de chaque auteur prépare souvent mieux l'argument suivant que de le caricaturer.
+> **Faire dire au fait plus qu’il ne dit.** La découverte de Neptune confirme une prévision remarquable. Elle ne prouve pas la vérité définitive de toute la mécanique newtonienne. Inversement, l’existence d’une anomalie ne prescrit pas à elle seule d’abandonner la théorie.
 
 > [!PIEGE]
-> **Faire de la « transparence totale » une exigence réalisable.** Freud assigne au travail analytique de rendre au conscient le refoulé, mais ne promet pas une conscience sans reste. Poser la transparence totale comme un état accessible fait manquer la nuance de la partie III.
+> **Confondre autonomie et isolement.** L’intervention de l’Assemblée en 1791 a suscité un travail de connaissance. Pour montrer où commencerait une atteinte à l’autonomie, préciser quelle vérification une autorité empêcherait ou quelle conclusion elle imposerait.
 
 ## Bilan
 
-La méthode à retenir est la **distinction de deux registres** : le mensonge proprement dit, acte volontaire qui exige deux places (menteur et trompé), est impossible à soi (Kant : dignité) ; l'auto-tromperie constatée relève d'une conscience clivée qui sait sans savoir (Sartre, mauvaise foi ; Freud, refoulement et déni). La responsabilité morale (véracité envers soi, III) ne s'en trouve pas diminuée : elle se déplace du « puis-je ? » vers le « que dois-je ? ». Pour relire une copie sur ce sujet, vérifier que chaque exemple porte bien les deux phrases « ce que le sujet sait » / « ce qu'il continue de croire », et que la conclusion ne confond pas « cesser de se mentir » avec « tout se dire ». Références à revoir : Sartre, *L'Être et le Néant* (1943) ; Freud, *Le Moi et le Ça* (1923) ; Kant, *Fondements de la métaphysique des mœurs* (1785). Sujets voisins pour s'entraîner : « Faut-il être sincère ? », « La conscience peut-elle se tromper ? », « Peut-on se connaître soi-même ? ».
+Pour relire la copie, souligner dans chaque partie la réponse au verbe **gouverner**. La première explique pourquoi on doit rendre raison de ce qu’on affirme. La deuxième établit que l’on apprend dans une tradition à décider de ce qui vaut comme raison. La troisième montre comment cette tradition peut être mise en cause par ceux-là mêmes qu’elle a formés.
+
+Revoir en priorité la différence entre une conséquence nécessaire et une prévision confirmée, puis celle entre une objection permise et une objection effectivement examinée. Pour s’entraîner, reprendre le cas de Neptune sur deux sujets voisins, « Que prouve une expérience ? » et « Faut-il faire confiance aux savants ? ». Le fait historique reste le même. La question posée détermine ce qu’il faut en tirer.
