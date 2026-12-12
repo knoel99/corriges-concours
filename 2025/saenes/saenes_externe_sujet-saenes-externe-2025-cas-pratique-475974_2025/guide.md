@@ -1,8 +1,10 @@
-# SAENES Externe — sujet saenes externe 2025 cas pratique 475974 2025 · Corrigé guidé
+# SAENES Externe — Cas pratique 2025 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -32,9 +34,9 @@ Le bilan présenté en 2023 sur les relations avec les principales administratio
 
 La fracture numérique correspond aux inégalités d’accès à une connexion et à un équipement adaptés, de maîtrise des outils et de capacité à les utiliser pour accomplir une démarche. L’illectronisme désigne les difficultés liées à une maîtrise insuffisante des usages numériques. D’après les données reprises par Vie publique en 2022, la couverture numérique du territoire est passée de 72,7 % en 2017 à 85,4 % en 2021. Les écarts de maîtrise et d’équipement restent importants. Une étude de 2023 citée par Vie publique estime à 16 millions le nombre de personnes plus ou moins éloignées du numérique, soit 31,5 % de la population étudiée.
 
-Les difficultés se cumulent souvent chez les personnes précaires, âgées, peu diplômées ou en situation de handicap. Dans le Baromètre du numérique 2023 cité au dossier, un quart des jeunes de 12 à 17 ans interrogés disent mal maîtriser les outils. L’extrait du rapport de 2022 du Défenseur des droits indique que 40 % des sites publics sont accessibles aux personnes handicapées. Le dossier signale aussi que les personnes sans abri ou détenues accèdent très rarement à Internet.
+Les personnes précaires, âgées, peu diplômées ou en situation de handicap sont particulièrement exposées à ces difficultés. Dans le Baromètre du numérique 2023 cité au dossier, un quart des jeunes de 12 à 17 ans interrogés disent mal maîtriser les outils. L’extrait du rapport de 2022 du Défenseur des droits indique que 40 % des sites publics sont accessibles aux personnes handicapées. Le dossier signale aussi que les personnes sans abri ou détenues accèdent très rarement à Internet.
 
-Lorsque la voie en ligne devient exclusive, la dématérialisation reporte sur l’usager une partie des opérations auparavant prises en charge par l’administration. Il doit trouver le bon service, remplir le formulaire et transmettre les pièces. S’il abandonne faute de pouvoir achever l’une de ces étapes ou s’il dépasse une échéance, l’accès à un droit peut être retardé ou interrompu. Dès 2018, des milliers d’usagers ont saisi le Défenseur des droits à propos de difficultés à obtenir en ligne un permis de conduire ou une carte grise. L’institution a reçu près de 115 000 réclamations en 2021, dont 91 000 relatives aux services publics. Les difficultés de dématérialisation représentent une part de ces dossiers.
+Lorsque la voie en ligne devient exclusive, la dématérialisation reporte sur l’usager une partie des opérations auparavant prises en charge par l’administration. Il doit trouver le bon service, remplir le formulaire et transmettre les pièces. S’il abandonne faute de pouvoir achever l’une de ces étapes ou s’il dépasse une échéance, l’accès à un droit peut être retardé ou interrompu. En 2018, le Défenseur des droits s’est penché sur l’illectronisme après avoir été saisi par des milliers d’usagers qui peinaient à obtenir en ligne un permis de conduire ou une carte grise. L’institution a reçu près de 115 000 réclamations en 2021, dont 91 000 relatives aux services publics. Les difficultés de dématérialisation représentent une part de ces dossiers.
 
 **Maintenir plusieurs voies d’accès et améliorer la qualité des démarches.**
 
@@ -56,7 +58,7 @@ La Caisse des Dépôts et ses partenaires agissent aussi sur la défiance envers
 > **Rappel de cours sur l’égalité devant le service public.** L’égalité d’accès s’apprécie au regard de la possibilité concrète d’obtenir le service. Dans un cas pratique, vérifier successivement si l’usager peut trouver le bon canal, comprendre les demandes et achever sa démarche. La médiation agit sur la capacité d’agir de l’usager. L’accessibilité et la simplification agissent sur la conception de la démarche. Le maintien de plusieurs canaux répond aux situations où l’assistance en ligne demeure insuffisante.
 
 > [!PIEGE]
-> Les chiffres proches peuvent porter sur des groupes et des objets différents. Le taux de 82 % porte sur le volume de démarches effectuées en ligne dans le bilan des principales administrations. Les 53 % désignent une proportion de démarches dont la note de satisfaction dépasse un seuil. Les quelque 80 % de réclamations mentionnés par le Défenseur des droits portent sur les services publics. Pour chaque chiffre, la phrase doit permettre d’identifier ce qui est compté.
+> Les chiffres proches peuvent porter sur des groupes et des objets différents. Le taux de 82 % porte sur le volume de démarches effectuées en ligne dans le bilan des principales administrations. Les 53 % désignent une proportion de démarches dont la note de satisfaction dépasse un seuil. Selon le document 4, 80 % des réclamations adressées au Défenseur des droits concernent des difficultés d’accès aux services publics. Une partie de ces difficultés est liée à la dématérialisation. Pour chaque chiffre, la phrase doit permettre d’identifier ce qui est compté.
 
 ### Q2
 
@@ -72,7 +74,7 @@ La Caisse des Dépôts et ses partenaires agissent aussi sur la défiance envers
 
 Le plan Action publique 2022 a fait du numérique un levier de la transformation publique. Depuis 2019, la DINUM conçoit la stratégie numérique de l’État et en pilote la mise en œuvre. Selon la Cour des comptes, ses missions comprennent l’ouverture des données publiques, la conception et la gestion du réseau interministériel de l’État, l’innovation dans les administrations, ainsi que l’expertise et la sécurisation des grands projets.
 
-La feuille de route de mars 2023 retient quatre priorités. La conduite des projets doit reposer sur des équipes pluridisciplinaires intégrées, des améliorations successives et une mesure régulière des effets. Les expérimentations inspirées des start-up d’État permettent de tester un service avant d’en étendre le déploiement. Le renforcement des compétences numériques passe par l’attraction, le recrutement et la fidélisation des talents. Une meilleure exploitation des données doit rendre l’action publique plus efficace et simplifier les relations avec les usagers. La mutualisation d’outils, souvent développés à partir de logiciels libres, vise enfin à préserver la maîtrise des systèmes d’information. La doctrine commune prend en compte l’accessibilité, l’écoresponsabilité, l’identité numérique et le cloud.
+La feuille de route de mars 2023 retient quatre priorités. La conduite des projets doit reposer sur des équipes pluridisciplinaires intégrées, des améliorations successives et une mesure régulière des effets. Les expérimentations inspirées des start-up d’État permettent de tester un service avant d’en étendre le déploiement. Le renforcement des compétences numériques passe par l’attraction, le recrutement et la fidélisation des talents. Une meilleure exploitation des données doit rendre l’action publique plus efficace et simplifier les relations avec les usagers. La mutualisation d’outils, souvent développés à partir de logiciels libres, vise enfin à préserver la maîtrise des systèmes d’information. La doctrine commune doit prendre en compte l’accessibilité, l’écoresponsabilité, l’identité numérique et le cloud.
 
 En juillet 2024, la Cour des comptes relève que l’instabilité des directions et des orientations a fragilisé l’action de la DINUM. Elle recommande notamment un comité interministériel annuel présidé par le Premier ministre et un examen du positionnement de la direction. Elle appelle à associer davantage les ministères à la conception des services communs, à renforcer le suivi des grands projets et à consolider les dépenses numériques de l’État autour d’objectifs et de jalons partagés.
 
@@ -82,7 +84,7 @@ Lancée officiellement en mai 2024, après une expérimentation à partir de mar
 
 Le communiqué annonce un renforcement de l’interopérabilité et un élargissement de la gamme de services. Les travaux engagés début 2024 avec l’ANCT, l’Agence nationale de la sécurité des systèmes d’information (ANSSI) et les acteurs locaux étudient aussi l’adaptation de l’offre aux collectivités. La phase initiale prévoit de recueillir les retours des collectivités et d’ajuster les services à leurs besoins.
 
-L’étude prospective de la direction interministérielle de la transformation publique (DITP) a examiné seize familles de métiers dans les sphères étatique et hospitalière. Elle estime qu’environ 70 % des 3,5 millions d’agents de son périmètre pourraient voir leur métier évoluer. Elle identifie huit familles où ce potentiel est marqué, dont les métiers administratifs et de l’accueil, l’enseignement et les soins. L’automatisation de tâches répétitives et la mise à disposition de données, d’analyses ou de simulations peuvent faciliter l’instruction des dossiers et le travail de terrain. Le temps dégagé peut être consacré à des échanges mieux ciblés et à des situations complexes. Les coûts d’investissement, la complexité de certaines organisations et l’adaptation des pratiques déterminent les effets du déploiement.
+L’étude prospective de la direction interministérielle de la transformation publique (DITP) a examiné seize familles de métiers dans les sphères étatique et hospitalière. Elle estime que plus de 70 % des 3,5 millions d’agents de son périmètre pourraient voir leur métier évoluer. Elle identifie huit familles où ce potentiel est marqué, dont les métiers administratifs et de l’accueil, l’enseignement et les soins. L’automatisation de tâches répétitives et la mise à disposition de données, d’analyses ou de simulations peuvent faciliter l’instruction des dossiers et le travail de terrain. Le temps dégagé peut être consacré à des échanges mieux ciblés et à des situations complexes. Les coûts d’investissement, la complexité de certaines organisations et l’adaptation des pratiques déterminent les effets du déploiement.
 
 **Préparer les évolutions de métiers et accompagner les équipes.**
 
@@ -94,7 +96,7 @@ La DITP recommande d’examiner les effets possibles du numérique métier par m
 > **Rappel de cours sur la transformation des organisations.** L’achat ou le déploiement d’un outil correspond à un moyen. L’effet attendu se formule à partir d’une tâche et d’un résultat observable. Pour l’instruction d’un dossier, identifier quelle opération peut être simplifiée, quelles compétences les agents devront mobiliser et quel signe permettra d’apprécier l’évolution du travail. La gestion prévisionnelle relie ces changements aux formations et aux parcours professionnels.
 
 > [!PIEGE]
-> Le chiffre d’environ 70 % provient d’une étude prospective sur un périmètre étatique et hospitalier. Il porte sur une évolution possible des métiers dans la population étudiée. Dans le communiqué sur La Suite numérique, les 1,6 million de personnes correspondent à un potentiel d’accès à AgentConnect au moment du lancement. Pour évaluer l’usage, il faudrait une mesure des connexions ou des usages sur une période donnée.
+> Le chiffre de plus de 70 % provient d’une étude prospective sur un périmètre étatique et hospitalier. Il porte sur une évolution possible des métiers dans la population étudiée. Dans le communiqué sur La Suite numérique, les 1,6 million de personnes correspondent à un potentiel d’accès à AgentConnect au moment du lancement. Pour évaluer l’usage, il faudrait une mesure des connexions ou des usages sur une période donnée.
 
 ## Bilan
 
