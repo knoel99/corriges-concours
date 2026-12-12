@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 h 30. Elle porte sur la ligne 15 Sud du Grand Paris Express et sur la gare Arcueil-Cachan. La partie commune (14 points, 2 h 30 indicatives) demande de comparer des modes de transport et des ciments, puis d’étudier les consommations de l’éclairage et des escaliers mécaniques. La partie spécifique ITEC (6 points, 1 h indicative) associe la cinématique d’un vantail au dimensionnement d’un vitrage soumis à une poussée de foule. Les deux parties sont indépendantes et sont rédigées sur des copies séparées.
@@ -60,7 +62,7 @@ Le premier trajet comprend 13 km de métro puis 26 km de RER. Avec les facteurs 
 Le trajet sur la ligne 15 Sud se fait entièrement en métro. Le facteur est de 3,8 g CO₂e par voyageur et par kilomètre.
 
 $$
-E_{15} = d_{15}\,f_{\mathrm{métro}}
+E_{15} = d_{15}\,f_{\text{métro}}
 $$
 
 $$
@@ -70,7 +72,7 @@ $$
 Par rapport aux 221 g CO₂e du trajet actuel en métro puis RER, on évite 95,6 g CO₂e. On rapporte cette économie à l’émission initiale.
 
 $$
-r = \frac{E_{\mathrm{réf}}-E_{15}}{E_{\mathrm{réf}}}
+r = \frac{E_{\text{réf}}-E_{15}}{E_{\text{réf}}}
 $$
 
 $$
@@ -136,7 +138,7 @@ $$
 L’écart avec la prévision vaut 2 000 voyageurs. Pour en apprécier l’importance, on le compare à la prévision.
 
 $$
-r_{\mathrm{écart}} = \frac{2\,000}{95\,000}
+r_{\text{écart}} = \frac{2\,000}{95\,000}
 $$
 
 **L’estimation se situe environ 2,1 % sous la prévision, donc reste proche des 95 000 voyageurs attendus.**
@@ -263,10 +265,10 @@ La masse de ciment étant identique aux deux colonnes, on peut aussi utiliser di
 
 #### Solution
 
-La contribution du ciment baisse de 46,8 %. Si les autres constituants gardent la même empreinte, l’économie sur le béton est égale à celle sur le ciment, rapportée cette fois à l’empreinte totale du béton de référence. Avec la part moyenne du DT6, on obtient
+La contribution du ciment baisse de 46,8 %. Si les autres constituants gardent la même empreinte, l’économie sur le béton est égale à celle sur le ciment, rapportée cette fois à l’empreinte totale du béton de référence. Avec la part moyenne du DT6 et le taux de la Q2.5 avant arrondi, on obtient
 
 $$
-r_{\mathrm{béton}} \approx 0{,}98\,r_{\mathrm{ciment}}
+r_{\text{béton}} \approx 0{,}98\,r_{\mathrm{ciment}}
 $$
 
 soit **environ 45,8 % de réduction**. Cette estimation dépasse le seuil de 40 %. **L’exigence est donc satisfaite pour le béton des parois moulées, avec les données de l’étude.**
@@ -305,7 +307,7 @@ Il y a six voitures. Les puissances latérales et centrales sont multipliées pa
 Le total calculé pour les deux familles retenues vaut
 
 $$
-\boxed{P_{\mathrm{latéraux+centraux}} = 2\,178\,\mathrm{W}}
+\boxed{P_{\text{latéraux}+\text{centraux}} = 2\,178\,\mathrm{W}}
 $$
 
 ### Q3.3
@@ -690,6 +692,8 @@ La cible de $3{,}0\,\mathrm{s}$ à $\pm 0{,}5\,\mathrm{s}$ définit un intervall
 #### Solution
 
 **La fermeture est effectuée en 2,75 s**, soit 0,25 s sous la cible de 3 s et à l’intérieur de la plage autorisée. **L’énergie cinétique maximale des deux vantaux est de 16 J**, sous les 20 J admissibles d’après la norme citée. Ce profil concilie donc une fermeture dans le temps demandé et le respect du seuil d’énergie.
+
+La durée obtenue ne dépasse que de 0,25 s la borne basse de 2,50 s. La phase 1 fixe la vitesse du palier à 0,40 m/s et les deux rampes laissent 0,70 m à parcourir. On ne peut donc pas raccourcir les 1,75 s du palier en conservant ces rampes. Toute modification du profil demanderait de vérifier à nouveau le seuil de 20 J.
 
 ## Partie B — Comment choisir le type de verre des panneaux de la façade de quai et vérifier leur déformation en cas de poussée d’une foule de voyageurs ?
 
