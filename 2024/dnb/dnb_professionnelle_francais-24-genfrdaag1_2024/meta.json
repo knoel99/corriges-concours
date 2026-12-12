@@ -16,6 +16,16 @@
       "effort": "high",
       "vitesse": "standard",
       "perimetre": "Corrigé brut et guidé rédigés par une session Claude Code à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": "gpt-6.3-astra",
+      "provider": "codex",
+      "effort": "max",
+      "vitesse": "standard",
+      "date": "2026-12-12T13:37:08+00:00",
+      "modifications": true,
+      "perimetre": "Relecture indépendante du sujet, des résultats et de la forme ; corrections appliquées au corrigé brut et au corrigé guidé."
     }
   ],
   "figures": [],

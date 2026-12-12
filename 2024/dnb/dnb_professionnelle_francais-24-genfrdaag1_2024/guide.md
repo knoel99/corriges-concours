@@ -1,57 +1,59 @@
-# DNB Professionnelle — Français — 24-GENFRDAAG1 2024 · Corrigé guidé
+# DNB série générale — Français — 24GENFRDAAG1 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de français du DNB Professionnelle, session 2024 (code 24-GENFRDAAG1) : **dictée aménagée**, 20 minutes, 10 points, dictionnaire et calculatrice interdits, réponse directement sur le sujet qui est ensuite agrafé à la copie.
+Épreuve de français du DNB, série générale, session 2024 (code 24GENFRDAAG1). La **dictée aménagée** dure 20 minutes et vaut 10 points. Le dictionnaire et la calculatrice sont interdits. Le candidat répond directement sur le sujet, qui est ensuite agrafé à la copie.
 
 Le texte, d'environ 150 mots, est *d'après Cécile Ladjali, Illettré, 2016* : le narrateur y décrit un personnage persuadé que la vie racontée par les livres est plus réelle que le monde, et que les mots, en lisant comme en écrivant, sont « de la vie maîtrisée » — hors des livres, il n'est plus maître de son destin. Le thème sert le repérage : chaque mot choisi doit avoir un sens **dans ce texte**, ce qui élimine plusieurs distracteurs.
 
 Le dispositif : **10 lacunes**, chacune avec **trois mots proposés** au-dessus de la ligne, dont un seul convient ; le candidat recopie le bon en suivant la lecture du professeur. Les lacunes ne sont pas numérotées dans le sujet ; elles sont traitées ici dans l'ordre de lecture (Q1 à Q10).
 
-**Ce que chaque item mobilise** : conjugaison (passé composé Q1, conditionnel Q6, infinitif après un modal Q7), accords (participe passé Q2, adjectif attribut Q3), homophones grammaticaux (*ces/ses/c'est* Q4, *Hors/Or* Q5, *son/sont* Q8, *ou/où* Q9, *ce/ceux/se* Q10).
+**Ce que chaque item mobilise** — conjugaison (passé composé Q1, conditionnel Q6, infinitif après un modal Q7), accords (participe passé Q2, adjectif attribut Q3), mots de prononciation identique ou proche (*ces/ses/c'est* Q4, *Hors/Or* Q5, *son/sont* Q8, *ou/où* Q9, *ce/ceux/se* Q10).
 
-**Difficulté et gestion du temps** : 20 minutes pour 10 mots, soit largement deux minutes par item — le temps de lire la phrase entière autour de la lacune, pas seulement la ligne. Les items d'accord (Q2, Q3) sont les plus rentables : l'antécédent ou le sujet à accorder est imprimé dans le texte, donc vérifiable sans l'audition. Les homophones *ce/ceux* (Q10) et *Hors/Or* (Q5) sont les plus discriminants. Réserver les cinq dernières minutes à une relecture du texte complété : chaque mot retenu doit donner une phrase grammaticale **et** cohérente avec le sens du passage.
+**Difficulté et gestion du temps** — 20 minutes pour 10 mots donnent une moyenne de deux minutes par item, lecture et relecture comprises. Suivre le rythme du professeur et lire la phrase entière autour de la lacune. Pour les accords (Q2, Q3), le pronom ou le sujet qui commande l'accord est imprimé dans le texte. Pour *ce/ceux* (Q10) et *Hors/Or* (Q5), s'aider du sens du passage. Si le rythme de la dictée le permet, réserver les cinq dernières minutes à une relecture du texte complété. Chaque mot retenu doit donner une phrase grammaticale **et** cohérente avec le sens du passage.
 
 **Rappels de cours avant de commencer.**
 
-- **Passé composé** : auxiliary (*avoir* ou *être*) au présent + participe passé. Avec *avoir*, le participe s'accorde avec le complément d'objet direct **seulement s'il est placé avant** le verbe (« l'intuition qu'il a eue ») ; placé après ou absent, il reste invariable (« il a eu l'intuition »). Avec *être*, le participe s'accorde **toujours** avec le sujet.
+- **Passé composé** — auxiliaire (*avoir* ou *être*) au présent et participe passé. Avec *avoir*, le participe s'accorde en règle générale avec le complément d'objet direct si celui-ci est placé **avant** le verbe (« l'intuition qu'il a eue »). Quand ce complément suit le verbe ou qu'il est absent, le participe ne s'accorde pas (« il a eu l'intuition »). Avec *être*, hors des constructions pronominales, le participe s'accorde avec le sujet.
 - **Adjectif attribut** (après *être*, *devenir*, *sembler*, *paraître*…) : il s'accorde en genre et en nombre avec le **sujet**.
-- **Homophones** : à l'oral identiques, à l'écrit de classes grammaticales différentes. Le réflexe est de remplacer mentalement : *ses* → « les siens/siennes » ; *ces* → « ces … -ci/-là » ; *c'est* → « cela est » ; *son* → « le sien » ; *sont* → « étaient » ; *ou* → « ou bien » ; *où* → « dans lequel / au moment duquel » ; *ce* → « cela » ; *ceux* → « ceux-là, les … ».
-- **Infinitif après un verbe modal** : *pouvoir, vouloir, devoir* (conjugués) sont toujours suivis d'un infinitif, jamais d'un participe ni d'un temps personnel.
+- **Homophones** — ce sont des mots qui se prononcent de la même façon. Pour les distinguer à l'écrit, on peut essayer un remplacement qui conserve la construction de la phrase. Par exemple, « ses livres » devient « mes livres », « c'est » devient « cela est », « ils sont » devient « ils étaient » et « ou » peut se remplacer par « ou bien ».
+- **Infinitif après un verbe modal** — quand *pouvoir*, *vouloir* ou *devoir* est directement suivi d'un verbe qui exprime l'action envisagée, ce second verbe se met à l'infinitif (« il peut lire », « il veut lire », « il doit lire »).
 
 ### Q1
 > [!INDICATION]
 > Reconnaître le temps et l'auxiliaire de la première proposition, et repérer où se trouve le complément d'objet direct par rapport au verbe.
 
 > [!INDICATION]
-> Les trois formes *eut, eus, eu* appartiennent à des tiroirs verbaux différents ; une seule complète « a toujours … ».
+> Parmi *eut, eus, eu*, chercher la forme qui peut compléter « a toujours … » en tenant compte de la place de « l'intuition ».
 
 #### Solution
 « Il a toujours **eu** l'intuition… »
 
-La proposition « il a toujours … l'intuition » est un **passé composé** de *avoir* (« a » au présent + participe). Le complément d'objet direct « l'intuition » est placé **après** le verbe : le participe reste donc invariable, **eu**. *Eus* et *eut* sont des formes du subjonctif imparfait (« qu'il eût »), hors de propos dans une phrase affirmative au passé composé. À l'oreille, les trois se prononcent [y] : seul le contexte grammatical tranche.
+Dans « il a toujours … l'intuition », le verbe *avoir* est au **passé composé**. L'auxiliaire « a » au présent appelle un participe passé. Le complément d'objet direct « l'intuition » est placé **après** le verbe, donc le participe ne s'accorde pas. On écrit **eu**. Au passé simple, on écrit « j'eus », « tu eus », « il eut ». La forme *eus* peut aussi être un participe passé masculin pluriel (« les livres qu'il a eus »). À l'oreille, les trois formes se prononcent [y]. Seul le contexte grammatical tranche.
 
 > [!METHODE]
-> Devant un choix *eu / eus / eut* (ou *a / as / a*), chercher d'abord l'auxiliaire ou le sujet dans la suite imprimée de la phrase : la construction « a + participe » impose *eu*.
+> Devant un choix *eu / eus / eut*, retirer mentalement « toujours » pour rapprocher l'auxiliaire du participe, puis vérifier si un complément d'objet direct précède le verbe.
 
 ### Q2
 > [!INDICATION]
-> Développer mentalement la relative : que vaut « celle … par les livres » une fois réécrite avec un verbe conjugué ?
+> Comment développer « celle … par les livres » en ajoutant « qui était » ?
 
 > [!INDICATION]
-> À quoi renvoie le pronom « celle », et de quel auxiliaire le participe dépend-il alors ?
+> À quoi renvoie le pronom « celle » ? Quel est le sujet du verbe dans la relative ainsi obtenue ?
 
 #### Solution
 « … la vraie vie était celle **racontée** par les livres. »
 
-Réécrite avec un verbe conjugué, la relative donne « celle **qui était racontée** par les livres » : le participe est porté par l'auxiliaire **être**, il s'accorde avec le sujet de la relative. Ce sujet est le pronom **« celle »**, féminin singulier, qui renvoie à « la vie » : **racontée**, au féminin singulier. *Raconté* serait l'accord masculin, *raconter* l'infinitif — qui, avec l'auxiliaire *être*, donnerait « celle raconter par les livres », impossible.
+Le participe passé employé sans auxiliaire s'accorde avec le pronom **« celle »**, féminin singulier, qui renvoie à « la vie ». On écrit donc **racontée**. On peut le vérifier en développant le groupe en « celle **qui était racontée** par les livres ». Dans cette relative, le pronom **« qui »** est sujet du verbe et a pour antécédent « celle ». *Raconté* serait l'accord masculin et *raconter* est un infinitif.
 
 > [!PIEGE]
-> Ne pas accorder avec « les livres », qui suit le participe : « par les livres » est un complément d'agent, pas le mot qui commande l'accord.
+> Le groupe « par les livres » est un complément d'agent. Il indique qui raconte la vie et ne commande donc pas l'accord du participe.
 
 ### Q3
 > [!INDICATION]
@@ -60,25 +62,25 @@ Réécrite avec un verbe conjugué, la relative donne « celle **qui était raco
 #### Solution
 « Que les fictions étaient plus **réelles**… »
 
-L'adjectif suit « étaient » : il est **attribut du sujet** « les fictions », nom **féminin pluriel**. Il s'accorde donc en genre et en nombre : **réelles**. *Réelle* (singulier) conviendrait à « la fiction » ; *réels* (masculin pluriel) à « les récits ». Ici, le sujet est imprimé juste avant la lacune : l'accord est une lecture, pas une devinette.
+L'adjectif suit « étaient » : il est **attribut du sujet** « les fictions », groupe nominal **féminin pluriel**. Il s'accorde donc en genre et en nombre : **réelles**. *Réelle* (singulier) conviendrait à « la fiction » ; *réels* (masculin pluriel) à « les récits ». Ici, les mots « étaient plus » séparent le sujet de l'adjectif.
 
 > [!METHODE]
-> Pour tout adjectif : remonter au nom qu'il qualifie (souvent le sujet, quand l'adjectif suit *être/était/paraissait*) et reporter son genre **et** son nombre.
+> Pour accorder un adjectif attribut du sujet, retrouver le sujet du verbe (*être*, *paraître*…) et reporter son genre **et** son nombre.
 
 ### Q4
 > [!INDICATION]
-> Observer la suite imprimée de la lacune : le suffixe « -là » accolé au nom « matins » n'accompagne qu'un seul type de déterminant.
+> Observer la particule « -là » accolée au nom « matins ». À quels matins le texte vient-il de faire référence ?
 
 > [!INDICATION]
-> Tester chaque proposé par substitution : le mot peut-il déterminer « matins-là » ?
+> Tester chaque mot proposé par substitution. Peut-il déterminer « matins » et rappeler les matins déjà évoqués ?
 
 #### Solution
 « … même s'il reste à **ces** matins-là infiniment attaché. »
 
-« Matins-là » : le suffixe **-là** renforce le **déterminant démonstratif** *ce/ces*, comme dans « ce jour-là », « ces temps-ci ». Pluriel (« matins ») oblige : **ces**. *Ses* est un possessif — le personnage ne « possède » pas les matins du grand monde, et « ses matins-là » ne se construit pas ; *c'est* (« cela est ») est un verbe et ne peut jamais précéder un nom.
+Le groupe « **ces** matins-là » reprend « les matins blancs du grand monde ». La particule **-là** renforce le **déterminant démonstratif**, comme dans « ce jour-là ». Puisque « matins » est au pluriel, on écrit **ces**. *Ses* est un possessif, qui indiquerait un lien avec une personne. *C'est* (« cela est ») réunit le pronom *ce* élidé et le verbe *être*. Ce groupe ne peut pas déterminer « matins ».
 
 > [!PIEGE]
-> *Ces* et *ses* sont les jumeaux classiques de la dictée : quand le nom qui suit est suivi de « -ci/-là », la réponse est toujours le démonstratif *ce/ces*.
+> Pour distinguer *ces* et *ses*, passer le groupe au singulier. « Ces matins-là » devient « ce matin-là », tandis que « ses matins » devient « son matin ».
 
 ### Q5
 > [!INDICATION]
@@ -90,44 +92,44 @@ L'adjectif suit « étaient » : il est **attribut du sujet** « les fictions »
 #### Solution
 « … de la vie maîtrisée. **Hors** des livres, il a le sentiment physique d'être le jouet… »
 
-**Hors** est une **préposition invariable** : « hors des livres » = « en dehors des livres ». C'est le sens exact : dans le texte, hors des livres le personnage subit sa fortune, avec les mots il serait maître. *Or* est une **conjonction** : elle signifie « pourtant » et se construit isolée, suivie d'une virgule (« Or, il a le sentiment… ») — elle ne peut pas être suivie de « des livres » ; *ors* est un **nom pluriel** (la matière précieuse) qui n'a aucun sens ici. La majuscule ne change rien : c'est le même mot, en début de phrase.
+**Hors** est une **préposition invariable**. « Hors des livres » signifie « en dehors des livres ». Hors des livres, le personnage subit sa fortune. Avec les mots, il serait maître de son destin. *Or* est une **conjonction** qui introduit une proposition. Avec elle, le groupe « des livres » resterait ici sans lien avec le reste de la phrase. La virgule après *or* n'est pas obligatoire. *Ors* est un **nom pluriel** qui peut désigner des dorures et n'a aucun sens ici. La majuscule vient de la place du mot en début de phrase.
 
 > [!METHODE]
-> *Hors* (préposition, invariable) s'écrit sans « t » et se construit avec un complément : *hors la loi, hors de prix, hors des livres*. *Or* (conjonction) s'écrit avec le « r » final seul et s'emploie seul en tête de proposition.
+> Pour reconnaître *hors de*, essayer « en dehors de ». Dans « hors des livres », *des* est la contraction de *de* et *les*. La conjonction *or* relie deux idées, comme dans « Il veut lire. Or il n'a pas de livre. »
 
 ### Q6
 > [!INDICATION]
 > Qui est le sujet du verbe à compléter, et quel mode le contexte « Avec les mots… » appelle-t-il ?
 
 > [!INDICATION]
-> Vérifier la personne : le même verbe au même temps existe à trois personnes distinctes dans les proposés.
+> Comparer les terminaisons des trois formes proposées et les rapprocher de la forme « il pourrait » qui suit.
 
 #### Solution
 « Avec les mots, il **serait** le maître de son destin… »
 
-Le complément circonstanciel « avec les mots » exprime une **hypothèse** : la phrase décrit ce qui se passerait si les mots guidaient le personnage (par opposition à la phrase précédente, où il subit). Le verbe *être* se met au **conditionnel présent**, et son sujet est « il », **troisième personne du singulier** : **serait**. *Serais* est la première personne (« je serais »), *serez* la deuxième (« vous serez ») : aucun des deux ne s'accorde avec « il ».
+Le complément circonstanciel « avec les mots » exprime une **hypothèse** : la phrase décrit ce qui se passerait si les mots guidaient le personnage (par opposition à la phrase précédente, où il subit). Le verbe *être* se met au **conditionnel présent**, et son sujet est « il », **troisième personne du singulier** : **serait**. *Serais* s'emploie aux première et deuxième personnes du singulier du conditionnel présent (« je serais », « tu serais »). *Serez* est la deuxième personne du pluriel du futur simple (« vous serez »).
 
 > [!METHODE]
-> En cas de choix entre formes d'un même temps (*serais / serait / serez*), ne jamais quitter le sujet des yeux : ici, « il » est imprimé juste avant la lacune.
+> Pour choisir entre *serais*, *serez* et *serait*, vérifier la personne et le temps du verbe. Ici, « il » est imprimé juste avant la lacune et « il pourrait » confirme l'hypothèse.
 
 ### Q7
 > [!INDICATION]
-> Quel est le mot juste avant la lacune, et que son temps et son mode imposent-ils au mot qui suit ?
+> Quel verbe précède la lacune ? Essayer de compléter le groupe avec une forme de *prendre* pour entendre la différence entre l'infinitif et le participe passé.
 
 #### Solution
 « … il pourrait **aimer**. »
 
-« Pourrait » est *pouvoir* au **conditionnel** : c'est un verbe modal, il est toujours suivi d'un **infinitif**. Le mot attendu est donc **aimer**, infinitif présent. *Aimé* est un participe passé — après un modal, il faudrait un auxiliaire (« il pourrait avoir aimé ») ; *aimait* est un imparfait, temps personnel qui donnerait une succession impossible (« il pourrait il aimait »).
+« Pourrait » est *pouvoir* au **conditionnel**. Le verbe qui le complète directement se met à l'**infinitif**, comme dans « il pourrait prendre ». Le mot attendu est donc **aimer**, infinitif présent. Pour employer le participe passé *aimé*, il faudrait ici un auxiliaire (« il pourrait avoir aimé » ou « il pourrait être aimé »). *Aimait* est déjà conjugué à l'imparfait et ne peut pas suivre directement « pourrait ».
 
 > [!PIEGE]
-> Après *pouvoir, vouloir, devoir, savoir* conjugués, l'infinitif est la seule forme possible : écarter d'office tout participe passé ou tout temps personnel, même si la consonance « convient ».
+> *Aimer* et *aimé* se prononcent de la même façon. C'est la construction avec *pouvoir* qui impose ici l'infinitif, quel que soit le temps de ce verbe (« il peut aimer », « il pouvait aimer »).
 
 ### Q8
 > [!INDICATION]
 > Quelle est la fonction du mot à écrire entre « les livres » et « l'examen de la vie » ?
 
 > [!INDICATION]
-> Remplacer mentalement par un autre temps du même verbe pour entendre la terminaison.
+> Mettre la phrase au futur pour vérifier si le mot manquant est un verbe.
 
 #### Solution
 « Les livres **sont** l'examen de la vie. »
@@ -135,7 +137,7 @@ Le complément circonstanciel « avec les mots » exprime une **hypothèse** : l
 Entre le sujet « les livres » (pluriel) et l'attribut « l'examen de la vie », il manque le **verbe être**, à la troisième personne du **pluriel** : **sont**. La substitution le confirme : au futur, la phrase serait « les livres **seront** l'examen de la vie ». *Son* est un déterminant possessif (« son examen ») et ne peut pas relier un sujet à un attribut ; *sons* est un nom (« des sons »), sans sens ici.
 
 > [!METHODE]
-> *Son* (déterminant possessif, remplaçable par « le sien ») et *sont* (verbe, remplaçable par « étaient ») : la substitution tranche en une seconde.
+> Le déterminant possessif *son* peut se remplacer par *mon* (« son examen », « mon examen »). Le verbe *sont* peut se remplacer par *étaient* (« les livres étaient… »).
 
 ### Q9
 > [!INDICATION]
@@ -147,25 +149,25 @@ Entre le sujet « les livres » (pluriel) et l'attribut « l'examen de la vie »
 #### Solution
 « Un miroir où l'on se voit, par lequel on se connaît, **où** l'on apprend à nommer… »
 
-La phrase énumère trois propositions relatives portant sur le même antécédent « **un miroir** » : « où l'on se voit », « par lequel on se connaît », puis « … l'on apprend à nommer ». Le mot à écrire introduit donc une **relative de lieu** : il faut le pronom relatif **où**, avec accent grave, parallèle au premier « où » de la phrase. *Ou* sans accent est une **conjonction de coordination** (« ou bien ») : elle ne peut pas introduire une relative ; *houx* (l'arbuste aux baies rouges) est un nom commun sans aucun lien.
+La phrase énumère trois propositions relatives portant sur le même antécédent « **un miroir** » : « où l'on se voit », « par lequel on se connaît », puis « … l'on apprend à nommer ». Comme dans la première relative, le pronom relatif **où**, avec accent grave, est complément de lieu. On peut dire « un miroir dans lequel on apprend à nommer ». *Ou* sans accent est une **conjonction de coordination** (« ou bien ») et ne peut pas introduire une relative. *Houx* (l'arbuste aux baies rouges) est un nom commun sans aucun lien.
 
 > [!PIEGE]
 > Le contexte est le meilleur indice : quand la lacune s'ajoute à une série de relatives déjà imprimées (« où… », « par lequel… »), imiter la construction existante.
 
 ### Q10
 > [!INDICATION]
-> Deux des trois proposés sont des pronoms : distinguer le pronom neutre « ce » (suivi de « que ») du pronom « ceux », qui renvoie à un antécédent précis.
+> À quoi le lecteur est-il relié dans cette phrase ? Chercher le sens du groupe entier « … qu'on lit ».
 
 > [!INDICATION]
-> Que compare la phrase : des objets (les livres, déjà nommés) ou une expérience (la lecture en général) face à « soi-même » ?
+> Comparer « le contenu qu'on lit » et « les livres qu'on lit ». Quelle reformulation garde le sens général du passage ?
 
 #### Solution
 « … faire naître ce lien (même illusoire) entre **ce** qu'on lit et soi-même… »
 
-La tournure « **ce** qu'on lit » est un pronom neutre *ce* suivi de « que » (« qu' » élidé) : elle désigne **la lecture comme expérience** — ce que l'on lit en général — et c'est cette expérience que le texte met en regard de « soi-même » (le lien entre la lecture et soi). *Ceux* est un pronom **masculin pluriel** qui ne s'emploie qu'en renvoyant à un antécédent nommé (ici, « les livres ») : « entre ceux qu'on lit et soi-même » ferait des livres des objets lus, ce qui alourdit le sens et ne correspond pas à l'expérience que la phrase veut dire naître. *Se* est un **pronom personnel réfléchi** (comme dans « il se lit ») : il ne peut pas être suivi de « qu'on lit ».
+Dans « **ce** qu'on lit », *ce* est un **pronom démonstratif neutre**. Il est suivi du pronom relatif *que*, élidé devant « on ». Dans la relative, « qu' » est le complément d'objet direct de « lit ». L'ensemble « ce qu'on lit » désigne le contenu lu, que le lecteur met en relation avec lui-même. *Ceux* est un pronom **masculin pluriel**. « Ceux qu'on lit » pourrait reprendre « les livres », mais le texte dicté emploie la tournure de sens général « ce qu'on lit ». *Se* est un **pronom personnel réfléchi** (comme dans « il se lit »). Il ne peut pas être suivi ici de « qu'on lit ».
 
 > [!PIEGE]
-> *Ce / ceux / se* : *ce* est neutre et suit volontiers « que » ou « qui » (« ce qu'on lit », « ce qui arrive ») ; *ceux* est pluriel et s'appuie sur un antécédent masculin ; *se* est réfléchi, lié à un verbe pronominal.
+> La présence de *que* ne suffit pas à choisir. Comparer « J'aime ce que je lis » et « Parmi ces livres, voici ceux que je lis ». Dans le second exemple, *ceux* reprend un nom masculin pluriel.
 
 ## Bilan
 
@@ -173,11 +175,11 @@ La tournure « **ce** qu'on lit » est un pronom neutre *ce* suivi de « que » 
 
 **Méthodes à retenir** :
 
-- Le son ne décide jamais : dans les dix items, les trois mots proposés se prononcent à l'identique. La réponse vient toujours de **l'analyse de la phrase imprimée** autour de la lacune — sujet, auxiliaire, antécédent, construction.
-- Pour les **conjugaisons** (Q1, Q6, Q7, Q8) : repérer le sujet (sa personne et son nombre) et le temps appelé par le contexte (passé composé après « a », conditionnel après un complément d'hypothèse, infinitif après un modal).
-- Pour les **accords** (Q2, Q3) : chercher le mot qui commande — le sujet pour l'attribut et le participe avec *être* ; ne pas se laisser piéger par le mot qui suit (complément d'agent, complément placé après le verbe).
-- Pour les **homophones** (Q4, Q5, Q8, Q9, Q10) : substituer mentalement (*ses* → « les siens », *sont* → « étaient », *ou* → « ou bien », *ce* → « cela »), et regarder les indices du texte lui-même — le suffixe « -là » appelle *ces*, une série de relatives appelle *où*, « que » après la lacune appelle *ce*.
+- Suivre la lecture du professeur. Selon la prononciation, l'oreille peut distinguer certaines terminaisons, par exemple celles de *serez* et de *serait*. Quand les formes se prononcent de la même façon, s'appuyer sur **l'analyse de la phrase imprimée**.
+- Pour les **conjugaisons** (Q1, Q6, Q7, Q8), repérer la personne et le nombre du sujet, puis la construction du verbe. Dans cette dictée, « a » sert d'auxiliaire au passé composé, « pourrait » confirme l'hypothèse au conditionnel et appelle un infinitif.
+- Pour les **accords** (Q2, Q3), chercher ce qui commande l'accord. Le participe sans auxiliaire se rapporte à « celle » et l'adjectif attribut s'accorde avec le sujet « les fictions ».
+- Pour les **homophones et les mots de prononciation proche** (Q4, Q5, Q8, Q9, Q10), essayer une substitution qui conserve la construction (*ses* → « mes », *sont* → « étaient », *ou* → « ou bien »). Repérer ce que reprend le démonstratif et à quel mot se rattache la relative.
 
-**Pré-requis à revoir** : le passé composé et l'accord du participe passé (avec *avoir* et avec *être*), l'accord de l'adjectif attribut, les trois déterminants *ce/cet/ces* et le suffixe « -ci/-là », la construction des prépositions (*hors*), le conditionnel présent, l'infinitif après les verbes modaux, les paires d'homophones *ces/ses/c'est*, *son/sont*, *ou/où*, *ce/ceux/se*.
+**Prérequis à revoir** — le passé composé et l'accord du participe passé (avec ou sans auxiliaire), l'accord de l'adjectif attribut, les déterminants démonstratifs *ce/cet/cette/ces* et les particules *-ci/-là*, la construction des prépositions (*hors*), le conditionnel présent, l'infinitif après les verbes modaux, les mots de prononciation identique ou proche (*ces/ses/c'est*, *son/sont*, *ou/où*, *ce/ceux/se*).
 
-**Questions transposables** : ces dix items couvrent les familles d'homophones et d'accords qui reviennent chaque année dans les dictées aménagées du DNB ; les mêmes réflexes s'entraînent sur n'importe quelle dictée courte — se tester à compléter des phrases à trous en justifiant chaque choix à voix haute reste le meilleur exercice.
+**Questions transposables** — pour travailler les homophones et les accords sur une autre dictée courte, compléter des phrases à trous en justifiant chaque choix à voix haute.
