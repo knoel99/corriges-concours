@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers jour 2, jour 2 2026 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers, jour 2 2026 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -171,7 +173,7 @@ $$
 
 #### Solution
 
-La probabilité cherchée conditionne par $R$. On a $P(S\cap R)=0{,}33\times0{,}15$, d’où
+On cherche la probabilité de $S$ sachant $R$. On a $P(S\cap R)=0{,}33\times0{,}15$, d’où
 
 $$
 P_R(S)=\frac{0{,}33\times0{,}15}{0{,}4081}

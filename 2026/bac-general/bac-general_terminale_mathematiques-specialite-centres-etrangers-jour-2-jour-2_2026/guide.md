@@ -1,14 +1,16 @@
-# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers jour 2, jour 2 2026 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers, jour 2 2026 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de quatre heures comporte quatre exercices indépendants. Le sujet autorise la calculatrice avec le mode examen actif ou une calculatrice sans mémoire de type collège.
 
-- **Exercice 1 (4 points)** — Définir un plan dans l’espace, calculer un angle puis une distance à ce plan.
+- **Exercice 1 (4 points)** — Définir un plan dans l’espace, calculer un angle puis déterminer un point à une distance donnée de ce plan.
 - **Exercice 2 (4 points)** — Construire un arbre, utiliser une loi binomiale puis encadrer la probabilité portant sur une moyenne.
 - **Exercice 3 (6 points)** — Étudier un point fixe, établir la convergence d’une suite récurrente et interpréter une sortie Python.
 - **Exercice 4 (6 points)** — Associer des courbes, résoudre une équation différentielle, calculer une aire et compter des tangentes.
@@ -36,7 +38,7 @@ $$
 \overrightarrow{AC}=\begin{pmatrix}0\\1\\-2\end{pmatrix}
 $$
 
-Les multiples du vecteur non nul $\overrightarrow{AC}$ ont une première coordonnée nulle. Celle de $\overrightarrow{AB}$ vaut $1$. Les vecteurs non colinéaires $\overrightarrow{AB}$ et $\overrightarrow{AC}$ déterminent donc **le plan $(ABC)$**.
+Les multiples du vecteur non nul $\overrightarrow{AC}$ ont une première coordonnée nulle. Celle de $\overrightarrow{AB}$ vaut $1$. Le point $A$ et ces deux vecteurs non colinéaires déterminent donc **le plan $(ABC)$**.
 
 ### Q2
 
@@ -262,7 +264,7 @@ $$
 $$
 
 > [!PIEGE]
-> La donnée $0{,}15$ conditionne par la classe d’âge $S$. La question conditionne par le fait d’avoir publié, donc par $R$. Garder $0{,}4081$ au dénominateur jusqu’à l’arrondi final.
+> La donnée $0{,}15$ correspond à $P_S(R)$. Ici, on sait que la personne a déjà publié, donc on cherche $P_R(S)$. Garder $0{,}4081$ au dénominateur jusqu’à l’arrondi final.
 
 ## Exercice 2 — Partie B
 
@@ -916,7 +918,7 @@ Ces deux pentes diffèrent car $f''>0$ sur $]-\infty;2[$, où ces deux abscisses
 
 ## Bilan
 
-- En géométrie, partir des vecteurs qui déterminent le plan. Le vecteur normal sert ensuite à écrire son équation et à trouver la perpendiculaire qui porte le projeté orthogonal.
+- En géométrie, partir d’un point du plan et de deux vecteurs directeurs non colinéaires. Le vecteur normal sert ensuite à écrire son équation et à trouver la perpendiculaire qui porte le projeté orthogonal.
 - En probabilités, lire une intersection le long d’un chemin et une probabilité totale par réunion de chemins. Pour une moyenne, utiliser la linéarité de l’espérance, puis l’indépendance pour additionner les variances. Centrer l’intervalle avant d’appliquer Bienaymé-Tchebychev.
 - Pour une suite définie par $a_{n+1}=f(a_n)$, établir un encadrement invariant, étudier la différence $f(a_n)-a_n$ et prouver la convergence avant de résoudre l’équation de point fixe. Deux suites qui encadrent la limite donnent, par leur écart, une précision garantie.
-- Pour les courbes et tangentes, traduire variations et pentes par des dérivées. Le signe de $f$ sur les bornes d’intégration permet d’interpréter l’intégrale comme une aire. Pour compter des tangentes, vérifier la distinctivité des droites une fois trouvées les abscisses de tangence.
+- Pour les courbes et tangentes, traduire variations et pentes par des dérivées. Si $f$ est continue et positive ou nulle sur tout l’intervalle d’intégration, l’intégrale donne l’aire sous la courbe. Pour compter des tangentes, vérifier la distinctivité des droites une fois trouvées les abscisses de tangence.
