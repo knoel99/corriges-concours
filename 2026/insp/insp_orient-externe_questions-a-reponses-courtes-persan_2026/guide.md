@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Trois réponses courtes en persan sont demandées en trois heures, coefficient 3. Le point d’entrée le plus accessible est le titre interrogatif du premier article, «گشایش هسته‌ای در پاریس؟» (p. 4 à 6) : le déplacement du ministre est un fait ; ce qu’il change reste à établir. Le deuxième article (p. 7 à 9) présente les travaux de l’organe de recherche du Parlement iranien. Il faut y distinguer les risques observés des mesures proposées. Pour Q3, l’énoncé est lisible, mais la page 10 ne livre pas le contenu du document 3 : on peut raisonner sur l’influence des diasporas, sans l’attribuer à une communauté particulière.
+Trois réponses courtes en persan sont demandées en trois heures, coefficient 3. Le point d’entrée le plus accessible est le titre interrogatif du premier article, «گشایش هسته‌ای در پاریس؟» (p. 4 à 6) : le déplacement du ministre est un fait ; ce qu’il change reste à établir. Le deuxième article (p. 7 à 9) présente les travaux de l’organe de recherche du Parlement iranien. Il faut y distinguer les risques observés des mesures proposées. Pour Q3, la capture d’écran du document 3 (p. 10) permet de confronter les paroles d’une chanson, le commentaire de Pouria Zeraati et les chiffres de diffusion de son message.
 
 Une répartition possible est de réserver 30 minutes à la lecture, 45 minutes à chaque réponse et 15 minutes à la relecture. Le dictionnaire papier non annoté est autorisé dans les conditions du sujet. Il est surtout utile pour les expressions dont le sens change la portée d’un fait, comme «به قید وثیقه» : *sous caution*.
 
@@ -56,16 +58,20 @@ Une répartition possible est de réserver 30 minutes à la lecture, 45 minutes 
 > La formulation est elliptique. On peut la reformuler ainsi : «جوامع دور از وطن تا چه اندازه می‌توانند اثرگذار باشند؟» Que faut-il préciser sur le destinataire de l’action pour répondre à «تا چه اندازه» ?
 
 > [!INDICATION]
-> Comparer deux effets de nature différente. Si une association obtient une audience, quel indice supplémentaire faudrait-il pour lui attribuer un changement de politique ?
+> À qui un Iranien vivant à l’étranger pourrait-il penser en lisant le vers «اونایی که نیستن بیان» ? Quel lien le décor de la vidéo suggère-t-il avec le document 2 ? Que mesurent les compteurs sous la vidéo ?
 
 #### Solution
 
-ممکن است یک جامعهٔ مهاجر بر زندگی مردم اثر اقتصادی روشنی بگذارد، اما در تصمیم‌گیری سیاسی نقش محدودی داشته باشد. برای مثال، اگر کمک مالی مهاجری هزینهٔ تحصیل یکی از اعضای خانواده‌اش را تأمین کند، اثر آن در کشور مبدأ مستقیم است. در کشور میزبان نیز یک انجمن می‌تواند با آموزش زبان، پیوند نسل بعد را با فرهنگ مبدأ حفظ کند. اگر همین انجمن خواسته‌ای را از راه رسانه‌ها به گوش نمایندگان مجلس برساند، آن خواسته از حلقهٔ اعضای انجمن فراتر رفته است؛ اما این امر به‌تنهایی نشان نمی‌دهد که تصمیمی سیاسی تغییر کرده است.
+ممکن است یک جامعهٔ مهاجر بر زندگی مردم اثر اقتصادی روشنی بگذارد، اما در تصمیم‌گیری سیاسی نقش محدودی داشته باشد. برای مثال، اگر کمک مالی مهاجری هزینهٔ تحصیل یکی از اعضای خانواده‌اش را تأمین کند، اثر آن در کشور مبدأ مستقیم است. در کشور میزبان نیز یک انجمن می‌تواند با آموزش زبان، پیوند نسل بعد را با فرهنگ مبدأ حفظ کند.
 
-دامنهٔ این نفوذ به آزادی فعالیت در کشور میزبان، اعتبار انجمن نزد مخاطبانش و پیوند آن با مردم کشور مبدأ بستگی دارد. اختلاف نظر میان مهاجران نیز مانع از آن است که موضع یک گروه را لزوماً موضع همگان بدانیم. **بنابراین نه شمار مهاجران و نه حضور رسانه‌ای آنان به‌تنهایی معیار نفوذ نیست؛ باید دید فعالیت مشخص آنان برای چه کسانی و در چه زمینه‌ای نتیجه داشته است.**
+پوریا زراعتی در پیام ۱۹ نوامبر ۲۰۲۵ خود، اجرای حسین پارسا در کنار بستر خشک زاینده‌رود را بازتاب «حال این روزهای ما و ایران» می‌داند. در این ترانه، خواننده هم آرزو می‌کند باران ببارد و هم می‌خواهد غایبان به جمع بازگردند. عبارت «اونایی که نیستن بیان» می‌تواند در ایرانیان دور از وطن شوق دیدار دوبارهٔ نزدیکانشان را زنده کند. آنان با بازنشر این ترانه می‌توانند دغدغهٔ کم‌آبی در ایران را نیز با دیگران در میان بگذارند.
+
+حدود ۵۱ هزار بازدید و ۱۴۶ بازنشر نشان می‌دهد که پیام دست‌به‌دست شده است. از این ارقام نمی‌توان دریافت که چه تعداد از مخاطبان در خارج از ایران زندگی می‌کنند یا انتشار این پیام چه تأثیری بر سیاست‌گذاری در حوزهٔ آب داشته است.
+
+دامنهٔ نفوذ سیاسی مهاجران به آزادی فعالیت در کشور میزبان، اعتبار انجمن‌هایشان نزد مخاطبان و پیوندشان با مردم کشور مبدأ بستگی دارد. اختلاف نظر میان مهاجران نیز مانع از آن است که موضع یک گروه را لزوماً موضع همگان بدانیم. **بنابراین نه شمار مهاجران و نه حضور رسانه‌ای آنان به‌تنهایی معیار نفوذ نیست؛ باید دید فعالیت مشخص آنان برای چه کسانی و در چه زمینه‌ای نتیجه داشته است.**
 
 > [!METHODE]
-> Avec une page 10 lisible, relever le groupe concerné, le lieu, l’action et l’indice de son effet. Si le support donne un chiffre, en vérifier la date, l’unité et surtout l’objet : un effectif mesure une présence, pas nécessairement une influence. En l’absence du support, les exemples restent hypothétiques.
+> Distinguer le souhait exprimé dans la chanson de l’interprétation qu’en donne l’auteur du message. Pour reformuler «کاشکی یه بارون بزنه» en persan écrit, on peut employer «ای کاش باران ببارد». Le message date du 19 novembre 2025. Le 1er décembre 2025 indiqué en haut de la page correspond à la date de consultation.
 
 > [!PIEGE]
 > Les dossiers consulaires de Q1 concernent des ressortissants et des décisions judiciaires. Ils ne prouvent pas qu’une organisation de la diaspora ait pesé sur ces décisions.
