@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de Mathématiques I du concours Mines-Ponts, filière PSI, session 2015 : **3 heures, sans calculatrice ni ordinateur**, un seul problème en **cinq parties et 22 questions** sur la **méthode de Stein** (méthode de Chen–Stein d'approximation poissonienne).
@@ -11,18 +13,18 @@
 **Découpage et notions mobilisées** :
 
 - **Partie I — Préliminaires (Q1–Q3)** : la suite de Poisson $p_n^{(\lambda)} = e^{-\lambda}\lambda^n/n!$, l'espace $\mathcal{P}$ des lois de probabilité sur $\mathbb{N}$ et la distance $\operatorname{dist}(P,Q) = \sup_{A\subset\mathbb{N}}|P(A)-Q(A)|$ (distance en variation totale), la convergence des séries $\sum f(n)p_n$ pour $f$ bornée. Notions : série exponentielle, comparaison de séries à termes positifs.
-- **Partie II — Caractérisation (Q4–Q6)** : la loi de Poisson $P_\lambda$ est **caractérisée** par l'identité de Stein $\sum\lambda f(n+1)p_n^{(\lambda)} = \sum n f(n)p_n^{(\lambda)}$. Notions : changement d'indice dans une série absolument convergente, choix de fonctions test.
+- **Partie II — Caractérisation (Q4–Q6)** : la loi de Poisson $P_\lambda$ est **caractérisée** par l'identité de Stein $\sum\lambda f(n+1)p_n^{(\lambda)} = \sum n f(n)p_n^{(\lambda)}$ pour toute fonction bornée $f$. Notions : changement d'indice dans une série absolument convergente, choix de fonctions test.
 - **Partie III — Résolution de l'équation de Stein (Q7–Q9)** : l'équation $\lambda f(n+1)-nf(n) = \tilde h(n)$ admet une infinité de solutions (paramètre $f(0)$), avec deux formules explicites (3) et (4) ; toute solution est bornée. Notions : récurrence linéaire d'ordre 1, unicité, queues de séries.
-- **Partie IV — Propriété de Lipschitz (Q10–Q18)** : pour $f\in S_h$, $\sup_{n\ge1}|\Delta f(n)| \le \frac{1-e^{-\lambda}}{\lambda}(\sup h - \inf h)$, d'abord pour $h=\mathbb{1}_{\{m\}}$ (signe de $f_m$ et de $\Delta f_m$, pic en $n=m$), puis cas général par superposition. C'est le cœur du sujet.
+- **Partie IV — Propriété de Lipschitz (Q10–Q18)** : pour $f\in S_h$, $\sup_{n\ge1}|\Delta f(n)| \le \frac{1-e^{-\lambda}}{\lambda}(\sup h - \inf h)$, d'abord pour $h=\mathbb{1}_{\{m\}}$ (signe de $f_m$ et de $\Delta f_m$, pic en $n=m$ si $m\ge1$), puis cas général par superposition. C'est le cœur du sujet.
 - **Partie V — Application probabiliste (Q19–Q22)** : si $S = \sum_{k=1}^n X_k$ avec $X_k$ indépendantes de Bernoulli de paramètres $r_k$ et $\lambda = \sum r_k$, alors $\operatorname{dist}(\operatorname{loi}(S), P_\lambda) \le \frac{1-e^{-\lambda}}{\lambda}\sum_{k=1}^n r_k^2$. Notions : indépendance, espérance d'un produit.
 
 **Difficulté et gestion du temps** : 3 h pour 22 questions, soit environ 8 minutes par question en moyenne. Les parties I et II sont courtes et sûres (Q1–Q6 rapportent vite). Le cœur est la partie IV (Q10–Q18), qui demande des manipulations d'indices soignées ; ne pas s'y attarder plus de 70–80 minutes. La partie V est rapide une fois (5) acquise. **Questions à ne pas manquer** : Q1–Q6, Q7–Q9 (formules), Q19–Q22 (application directe).
 
-**Limite de la source** : le texte fourni est une extraction où quelques formules sont dégradées ; les lectures retenues (notamment la borne $+\infty$ dans la définition de $\tilde h(n) = h(n) - \sum_{k=0}^{+\infty} h(k)p_k^{(\lambda)}$, seule lecture compatible avec Q8) sont précisées dans la revue.
+On fixe $\lambda>0$ et une fonction bornée $h:\mathbb{N}\to\mathbb{R}$. On note $\tilde h(n)=h(n)-\sum_{k=0}^{+\infty}h(k)p_k^{(\lambda)}$.
 
 ## Partie I — Préliminaires
 
-**Rappel de cours.** Série exponentielle : $\sum_{n\ge0} \frac{x^n}{n!} = e^x$ pour tout réel $x$. L'ensemble $\mathcal{P}$ est l'ensemble des lois de probabilité sur $\mathbb{N}$ ; pour $P\in\mathcal{P}$, $P(A) = \sum_{n\in A}p_n$ converge absolument. La distance $\operatorname{dist}(P,Q) = \sup_{A\subset\mathbb{N}}|P(A)-Q(A)|$ est la distance en variation totale (moitié de la norme $\ell^1$ des différences).
+**Rappel de cours.** Série exponentielle : $\sum_{n\ge0} \frac{x^n}{n!} = e^x$ pour tout réel $x$. L'ensemble $\mathcal{P}$ est l'ensemble des lois de probabilité sur $\mathbb{N}$ ; pour $P\in\mathcal{P}$, $P(A) = \sum_{n\in A}p_n$ converge absolument. La distance $\operatorname{dist}(P,Q) = \sup_{A\subset\mathbb{N}}|P(A)-Q(A)|$ est la distance en variation totale.
 
 ### Q1
 > [!INDICATION]
@@ -32,21 +34,23 @@
 > La série $\sum \lambda^n/n!$ vaut $e^{\lambda}$ ; en déduire la valeur de $c$. Ne pas oublier la positivité.
 
 #### Solution
-La série $\sum_{n\ge0} c\lambda^n/n!$ est la série exponentielle : elle converge et vaut $c\,e^{\lambda}$. L'appartenance à $\mathcal{P}$ exige $c\lambda^n/n! \ge 0$ pour tout $n$ (donc $c>0$) et une somme égale à 1 :
+La série $\sum_{n\ge0} c\lambda^n/n!$ est la série exponentielle : elle converge et vaut $c\,e^{\lambda}$. L'appartenance à $\mathcal{P}$ exige $c\lambda^n/n! \ge 0$ pour tout $n$ (donc $c\ge0$) et une somme égale à 1 :
 
 $$c\,e^{\lambda} = 1$$
 
 $$\boxed{c = e^{-\lambda}}$$
 
+Cette valeur est strictement positive et vérifie donc les deux conditions.
+
 > [!METHODE]
-> Pour qu'une suite $(p_n)$ appartienne à $\mathcal{P}$, deux conditions : positivité terme à terme, et somme égale à 1 — la seconde se lit en général sur une série exponentielle.
+> Pour qu'une suite $(p_n)$ appartienne à $\mathcal{P}$, deux conditions : positivité terme à terme, et somme égale à 1 — ici, la série exponentielle donne la somme.
 
 ### Q2
 > [!INDICATION]
 > Quels éléments de $\mathbb{N}$ contribuent effectivement à $P(A)-Q(A)$ pour ces deux lois à deux points ?
 
 > [!INDICATION]
-> Il suffit d'examiner les parties $A\subset\{0,1\}$ : le supremum est atteint pour $A=\{0\}$ ou $A=\{1\}$.
+> Examiner les quatre possibilités pour $A\cap\{0,1\}$ et comparer les valeurs absolues obtenues.
 
 #### Solution
 Notons $P=(1-p,p,0,\dots)$ et $Q=(1-q,q,0,\dots)$. Pour $A\subset\mathbb{N}$, seuls les éléments $0$ et $1$ peuvent contribuer à $P(A)-Q(A)$ ; selon $A$ on obtient l'une des valeurs $0$, $(1-p)-(1-q)=q-p$, $p-q$, $(1-p+p)-(1-q+q)=0$. Le supremum est donc atteint pour $A=\{0\}$ ou $A=\{1\}$ :
@@ -113,7 +117,7 @@ $$\sum_{n=0}^{+\infty}\lambda f(n+1)p_n^{(\lambda)} = \sum_{m=1}^{+\infty}m f(m)
 puisque le terme d'indice $m=0$ est nul. C'est l'identité (1).
 
 > [!METHODE]
-> **Identité de Stein de la loi de Poisson** : $\lambda p_n^{(\lambda)} = (n+1)p_{n+1}^{(\lambda)}$, équivalente à $\sum \lambda f(n+1)p_n = \sum nf(n)p_n$. C'est la propriété caractéristique utilisée en Q6 et en partie V.
+> **Identité de Stein de la loi de Poisson** : $\lambda p_n^{(\lambda)} = (n+1)p_{n+1}^{(\lambda)}$, équivalente à $\sum \lambda f(n+1)p_n = \sum nf(n)p_n$ pour toute fonction bornée $f$. C'est la propriété caractéristique utilisée en Q6 et en partie V.
 
 ### Q6
 > [!INDICATION]
@@ -136,13 +140,15 @@ $$\boxed{q_k = e^{-\lambda}\frac{\lambda^k}{k!} = p_k^{(\lambda)} \text{ pour to
 
 #### Compléments de cours — Parties I et II
 
-**Loi de Poisson.** $P_\lambda = (e^{-\lambda}\lambda^n/n!)_{n\ge0}$ est une loi de probabilité sur $\mathbb{N}$ (série exponentielle) ; $\sum n p_n^{(\lambda)} = \lambda$ (espérance) ; plus généralement $\sum n(n-1)\cdots(n-r+1)p_n^{(\lambda)} = \lambda^r$. L'identité $\lambda p_n^{(\lambda)} = (n+1)p_{n+1}^{(\lambda)}$ se lit aussi $p_{n+1}^{(\lambda)} = \frac{\lambda}{n+1}p_n^{(\lambda)}$ : c'est la relation de récurrence caractéristique, qui détermine toute la suite dès $p_0$.
+**Loi de Poisson.** $P_\lambda = (e^{-\lambda}\lambda^n/n!)_{n\ge0}$ est une loi de probabilité sur $\mathbb{N}$ (série exponentielle) ; $\sum n p_n^{(\lambda)} = \lambda$ (espérance) ; pour tout entier $r\ge1$, on a aussi $\sum n(n-1)\cdots(n-r+1)p_n^{(\lambda)} = \lambda^r$. En effet, les termes d'indice $n<r$ sont nuls et les autres valent $\lambda^r p_{n-r}^{(\lambda)}$.
+
+L'identité $\lambda p_n^{(\lambda)} = (n+1)p_{n+1}^{(\lambda)}$ se lit aussi $p_{n+1}^{(\lambda)} = \frac{\lambda}{n+1}p_n^{(\lambda)}$ : c'est la relation de récurrence caractéristique, qui détermine toute la suite dès $p_0$.
 
 **Distance en variation totale.** $\operatorname{dist}(P,Q) = \sup_{A\subset\mathbb{N}}|P(A)-Q(A)|$ ; pour deux lois à support fini contenu dans $\{0,\dots,N\}$, il suffit d'examiner les parties de ce support fini.
 
 ## Partie III — Résolution de l'équation de Stein
 
-**Rappel de cours.** Récurrence linéaire d'ordre 1 : $u_{n+1} = a_n u_n + b_n$ admet, une fois $u_0$ (ou $u_1$) fixé, une unique solution, donnée par télescopage pondéré. Ici $a_n = n/\lambda$ et le produit $\frac{n!}{\lambda^n}$ fait apparaître le facteur $\frac{(n-1)!}{\lambda^n}$ de la formule (3).
+**Rappel de cours.** La récurrence $u_{n+1} = a_n u_n + b_n$ détermine tous les termes à partir du rang initial choisi. Ici $a_0=0$, donc $u_1=b_0$ quelle que soit la valeur de $u_0$.
 
 ### Q7
 > [!INDICATION]
@@ -154,7 +160,7 @@ $$\boxed{q_k = e^{-\lambda}\frac{\lambda^k}{k!} = p_k^{(\lambda)} \text{ pour to
 #### Solution
 L'équation (2) s'écrit, pour $n\ge0$, $f(n+1) = \frac{n}{\lambda}f(n) + \frac{\tilde h(n)}{\lambda}$. En $n=0$, elle donne $\lambda f(1) = \tilde h(0)$ : $f(1)$ est imposée et $f(0)$ est **libre**. Pour $n\ge1$, la récurrence détermine $f(n+1)$ de manière unique à partir de $f(n)$. Ainsi, à chaque choix de $f(0)\in\mathbb{R}$ correspond une unique solution de (2) : $S_h$ est en bijection avec $\mathbb{R}$, donc possède une infinité d'éléments.
 
-Vérifions (3). Posons, pour $n\ge1$,
+Vérifions (3). Posons $g(0)=0$ et, pour $n\ge1$,
 
 $$g(n) = \frac{(n-1)!}{\lambda^n}\sum_{k=0}^{n-1}\tilde h(k)\frac{\lambda^k}{k!}$$
 
@@ -171,7 +177,7 @@ $$\boxed{f(n) = \frac{(n-1)!}{\lambda^n}\sum_{k=0}^{n-1}\tilde h(k)\frac{\lambda
 
 ### Q8
 > [!INDICATION]
-> Montrer d'abord que $\sum_{k\ge0}\tilde h(k)p_k^{(\lambda)} = 0$ : écrire $\tilde h = h - \mathbb{E}h(S)$ avec $S\sim P_\lambda$ et échanger les sommations (tout est borné, $\sum p_k = 1$).
+> Calculer $\sum_{k\ge0}\tilde h(k)p_k^{(\lambda)}$ en remarquant que la moyenne de $h$ sous $P_\lambda$ est une constante. Justifier la convergence à l'aide de Q3.
 
 > [!INDICATION]
 > Retrancher cette somme nulle à la formule (3) pour obtenir (4).
@@ -186,7 +192,7 @@ Donc $\sum_{k=0}^{+\infty}\tilde h(k)\frac{\lambda^k}{k!} = e^{\lambda}\cdot 0 =
 $$\boxed{f(n) = -\frac{(n-1)!}{\lambda^n}\sum_{k=n}^{+\infty}\tilde h(k)\frac{\lambda^k}{k!} \qquad (n\ge1)}$$
 
 > [!METHODE]
-> Les deux formules (3) et (4) sont équivalentes parce que $\sum_k \tilde h(k)p_k^{(\lambda)} = 0$ : la solution de Stein est « centrée ». C'est (4), forme « queue », qui sert pour la bornitude.
+> Les deux formules (3) et (4) sont équivalentes parce que $\sum_k \tilde h(k)p_k^{(\lambda)} = 0$ : le second membre $\tilde h$ de l'équation de Stein est centré sous $P_\lambda$. C'est (4), forme « queue », qui sert pour la bornitude.
 
 ### Q9
 > [!INDICATION]
@@ -242,21 +248,32 @@ $$\boxed{f_m(n) = \frac{(n-1)!}{\lambda^n}\,p_m\sum_{k=n}^{+\infty}\frac{\lambda
 **Signe de $f_m(n)$ pour $n\ge1$** : $f_m(n)<0$ si $1\le n\le m$ (Q10) et $f_m(n)>0$ si $n>m$ (Q11).
 
 > [!METHODE]
-> Retenir le signe : $f_m$ est négative jusqu'à l'indice $m$ inclus, strictement positive au-delà — c'est le « point de bascule » en $m$.
+> Retenir le signe de $f_m(n)$ pour $n\ge1$. Il est strictement négatif jusqu'à l'indice $m$ inclus, strictement positif au-delà. La valeur $f_m(0)$ reste libre.
 
 ### Q12
 > [!INDICATION]
 > Distinguer $1\le n<m$ et $n>m$ (indication de l'énoncé) et calculer $\Delta f_m(n)$ avec Q10 ou Q11 appliquées en $n$ et $n+1$.
 
 > [!INDICATION]
-> Poser $v_n = nS_n-\lambda S_{n-1}$ : montrer $v_1=1$ et $v_{n+1}-v_n = S_{n-1}>0$. Pour $n>m$, comparer $\lambda T_n$ et $nT_{n+1}$ grâce à $\lambda T_n = \sum_{j\ge n+1} j\lambda^j/j!$.
+> Poser $v_n = nS_n-\lambda S_{n-1}$. Calculer $v_1$, puis simplifier $v_{n+1}-v_n$ en développant les derniers termes des sommes. Pour $n>m$, comparer $\lambda T_n$ et $nT_{n+1}$ grâce à $\lambda T_n = \sum_{j\ge n+1} j\lambda^j/j!$.
 
 #### Solution
 - **Cas $1\le n<m$.** Q10 appliqué en $n$ et en $n+1$ (on a $n+1\le m$) donne
 
 $$\Delta f_m(n) = -\frac{(n-1)!}{\lambda^{n+1}}p_m\,(nS_n-\lambda S_{n-1})$$
 
-Posons $v_n = nS_n-\lambda S_{n-1} = (n-\lambda)S_{n-1}+\frac{\lambda^n}{(n-1)!}$. On a $v_1 = 1$ et $v_{n+1}-v_n = S_{n-1}>0$, donc $v_n\ge1>0$ pour tout $n\ge1$. Ainsi $\Delta f_m(n)<0$.
+Posons $v_n = nS_n-\lambda S_{n-1} = (n-\lambda)S_{n-1}+\frac{\lambda^n}{(n-1)!}$. On a $v_1=1$ et, en isolant le dernier terme de chaque somme,
+
+$$
+\begin{aligned}
+v_{n+1}-v_n
+&=S_n+(n+1)\frac{\lambda^{n+1}}{(n+1)!}-\lambda\frac{\lambda^n}{n!}\\
+&=S_n>0.
+\end{aligned}
+$$
+
+Donc $v_n\ge1$ pour tout $n\ge1$. Ainsi $\Delta f_m(n)<0$.
+
 - **Cas $n>m\ge0$.** Q11 appliqué en $n$ et en $n+1$ donne
 
 $$\Delta f_m(n) = \frac{(n-1)!}{\lambda^{n+1}}p_m\,(nT_{n+1}-\lambda T_n)$$
@@ -266,21 +283,21 @@ Or $\lambda T_n = \sum_{j=n+1}^{+\infty}j\frac{\lambda^j}{j!} > n\sum_{j=n+1}^{+
 Conclusion : **$\Delta f_m$ est négative sur $\mathbb{N}\setminus\{0,m\}$**.
 
 > [!PIEGE]
-> Le point $n=m$ est exclu : c'est précisément le seul point (avec $0$) où $\Delta f_m$ change de signe — on le verra positif en Q13.
+> Le signe de $\Delta f_m(0)$ dépend du choix de $f_m(0)$. Pour $m\ge1$, le cas $n=m$ relève de Q13.
 
 ### Q13
 > [!INDICATION]
-> Pour $m=0$, lire l'équation (2) en $n=0$ : elle donne $f_0(1)$ (rappel : $f_0(0)$ est libre).
+> Pour $m=0$, lire l'équation (2) en $n=0$, puis écrire $\Delta f_0(0)$ en tenant compte de la liberté de choisir $f_0(0)$.
 
 > [!INDICATION]
 > Pour $m\ge1$, calculer $\Delta f_m(m) = f_m(m+1)-f_m(m)$ avec Q10 ($n=m$) et Q11 ($n=m+1$), et simplifier $\frac{(m-1)!}{\lambda^m}p_m$ et $\frac{m!}{\lambda^{m+1}}p_m$ grâce à $p_m = e^{-\lambda}\lambda^m/m!$.
 
 #### Solution
-Pour $m=0$, l'équation (2) en $n=0$ donne $\lambda f_0(1) = 1-p_0 = 1-e^{-\lambda}$ :
+Pour $m=0$, l'équation (2) en $n=0$ donne $\lambda f_0(1) = 1-p_0 = 1-e^{-\lambda}$. Ainsi
 
-$$\boxed{f_0(1) = \frac{1-e^{-\lambda}}{\lambda}}$$
+$$\boxed{\Delta f_0(0) = \frac{1-e^{-\lambda}}{\lambda}-f_0(0)}$$
 
-($f_0(0)$ étant libre, on peut réaliser $f_0(0) = \frac{1-e^{-\lambda}}{\lambda}$ en prenant $f_0(0)=f_0(1)$.)
+L'énoncé laisse $f_0(0)$ libre (Q7). L'identité demandée $\Delta f_0(0)=(1-e^{-\lambda})/\lambda$ est donc vraie **si et seulement si $f_0(0)=0$**. Seuls les indices $n\ge1$ interviennent en Q14.
 
 Pour $m\ge1$, Q10 en $n=m$ et Q11 en $n=m+1$ donnent
 
@@ -288,7 +305,11 @@ $$f_m(m) = -\frac{(m-1)!}{\lambda^m}p_m S_{m-1}, \qquad f_m(m+1) = \frac{m!}{\la
 
 Comme $p_m = e^{-\lambda}\frac{\lambda^m}{m!}$, on a $\frac{(m-1)!}{\lambda^m}p_m = \frac{e^{-\lambda}}{m}$ et $\frac{m!}{\lambda^{m+1}}p_m = \frac{e^{-\lambda}}{\lambda}$. Il vient :
 
-$$\boxed{\Delta f_m(m) = \frac{e^{-\lambda}}{\lambda}\sum_{k=m+1}^{+\infty}\frac{\lambda^k}{k!} + \frac{e^{-\lambda}}{m}\sum_{k=0}^{m-1}\frac{\lambda^k}{k!} > 0}$$
+$$\Delta f_m(m) = \frac{e^{-\lambda}}{\lambda}T_{m+1} + \frac{e^{-\lambda}}{m}S_{m-1}$$
+
+En décalant l'indice dans $\lambda S_{m-1}$, on obtient bien, pour $m\ge1$,
+
+$$\boxed{\Delta f_m(m) = \frac{e^{-\lambda}}{\lambda}\left(\sum_{k=m+1}^{+\infty}\frac{\lambda^k}{k!}+\sum_{k=1}^m\frac{k}{m}\frac{\lambda^k}{k!}\right)>0}$$
 
 ### Q14
 > [!INDICATION]
@@ -315,17 +336,17 @@ $$\frac{\lambda}{m}S_{m-1} = \frac1m\sum_{k=1}^m k\frac{\lambda^k}{k!}\le\sum_{k
 
 (car $k\le m$ dans la somme). Donc $T_{m+1}+\frac{\lambda}{m}S_{m-1}\le\sum_{k=m+1}^{+\infty}\frac{\lambda^k}{k!}+\sum_{k=1}^m\frac{\lambda^k}{k!} = e^{\lambda}-1$, d'où $\Delta f_m(m)\le\frac{1-e^{-\lambda}}{\lambda}$.
 
-$$\boxed{\sup_{n\ge1}|\Delta f_m(n)| \le \frac{1-e^{-\lambda}}{\lambda}}$$
+$$\boxed{\sup_{n\ge1}\Delta f_m(n)\le\sup_{n\ge1}|\Delta f_m(n)| \le \frac{1-e^{-\lambda}}{\lambda}}$$
 
 > [!METHODE]
-> Pour borner $\sup|\Delta f_m|$ : signe de $\Delta f_m$ (Q12) + monotonie de part et d'autre du point de bascule $m$ + valeur exacte du pic (Q13) + comparaison de sommes partielles/queues de $e^{\lambda}$. La constante $\frac{1-e^{-\lambda}}{\lambda}$ est la queue $\sum_{k\ge1}p_k$ divisée par $\lambda$.
+> Pour borner $\sup_{n\ge1}|\Delta f_m(n)|$ : signe de $\Delta f_m$ (Q12) + monotonie de part et d'autre du point de bascule $m$ + valeur du pic pour $m\ge1$ (Q13) + comparaison de sommes partielles/queues de $e^{\lambda}$. La constante $\frac{1-e^{-\lambda}}{\lambda}$ est la queue $\sum_{k\ge1}p_k$ divisée par $\lambda$.
 
 ### Q15
 > [!INDICATION]
-> $h^+ = h - \inf h$ ne change $\tilde h$ qu'à une constante près : calculer $\sum_k h^+(k)p_k^{(\lambda)}$ et constater que $\widetilde{h^+} = \tilde h$.
+> Comparer les moyennes de $h$ et de $h_+=h-\inf h$ sous $P_\lambda$. Que devient la constante soustraite lors du centrage ?
 
 #### Solution
-Notons $C_h = \sum_{k\ge0}h(k)p_k^{(\lambda)}$, de sorte que $\tilde h = h - C_h$. Alors $C_{h^+} = C_h - \inf h$ et
+On désigne par $h^+$ la fonction $h_+=h-\inf h$ de l'énoncé. Notons $C_h = \sum_{k\ge0}h(k)p_k^{(\lambda)}$, de sorte que $\tilde h = h - C_h$. Alors $C_{h^+} = C_h - \inf h$ et
 
 $$\widetilde{h^+}(n) = h^+(n) - C_{h^+} = h(n) - \inf h - C_h + \inf h = \tilde h(n)$$
 
@@ -341,78 +362,91 @@ $$\boxed{S_h = S_{h^+}}$$
 > Majorer $|f_m(n)|$ par une quantité sommable contre $h^+(m)$ : utiliser Q10/Q11 et $S_{n-1}, T_n \le e^{\lambda}$ pour obtenir $|f_m(n)|\le \frac{p_m}{np_n}$.
 
 > [!INDICATION]
-> Conclure par $\sum_m h^+(m)p_m \le \|h\|_\infty\sum_m p_m = \|h\|_\infty < +\infty$.
+> Majorer $h^+(m)=h(m)-\inf h$ à l'aide des bornes de $h$, puis utiliser $\sum_m p_m=1$.
 
 #### Solution
 Montrons d'abord que pour $n\ge1$ et tout $m\ge0$ (en notant $p_j = p_j^{(\lambda)}$) :
 
 $$|f_m(n)|\le\frac{p_m}{np_n}$$
 
-Si $1\le n\le m$, Q10 donne $|f_m(n)| = \frac{(n-1)!}{\lambda^n}p_mS_{n-1}\le\frac{(n-1)!e^{\lambda}}{\lambda^n}p_m = \frac{p_m}{np_n}$ (car $S_{n-1}\le e^{\lambda}$ et $np_n = e^{-\lambda}\lambda^n/(n-1)!$). Si $n>m$, Q11 donne $f_m(n) = \frac{(n-1)!}{\lambda^n}p_mT_n\le\frac{p_m}{np_n}$. Alors, comme $0\le h^+\le\|h\|_\infty$ :
+Si $1\le n\le m$, Q10 donne $|f_m(n)| = \frac{(n-1)!}{\lambda^n}p_mS_{n-1}\le\frac{(n-1)!e^{\lambda}}{\lambda^n}p_m = \frac{p_m}{np_n}$ (car $S_{n-1}\le e^{\lambda}$ et $np_n = e^{-\lambda}\lambda^n/(n-1)!$). Si $n>m$, Q11 donne $f_m(n) = \frac{(n-1)!}{\lambda^n}p_mT_n\le\frac{p_m}{np_n}$. Alors, comme $0\le h^+(m)\le\sup h-\inf h$, on obtient
 
-$$\sum_{m=0}^{+\infty}h^+(m)|f_m(n)| \le \frac{1}{np_n}\sum_{m=0}^{+\infty}h^+(m)p_m \le \frac{\|h\|_\infty}{np_n} < +\infty$$
+$$
+\begin{aligned}
+\sum_{m=0}^{+\infty}h^+(m)|f_m(n)|
+&\le \frac{1}{np_n}\sum_{m=0}^{+\infty}h^+(m)p_m\\
+&\le \frac{\sup h-\inf h}{np_n}<+\infty.
+\end{aligned}
+$$
 
 La série $\sum_m h^+(m)f_m(n)$ converge (absolument) pour tout $n\ge1$.
 
 ### Q17
 > [!INDICATION]
-> Sommer les équations (2) satisfaites par les $f_m$, pondérées par $h^+(m)$ ; justifier l'interversion somme/équation par Q16 (appliquée en $n$ et $n+1$).
+> Sommer les équations (2) satisfaites par les $f_m$, pondérées par $h^+(m)$. Pour $n\ge1$, utiliser Q16 aux rangs $n$ et $n+1$. Quel terme disparaît pour $n=0$ ?
 
 > [!INDICATION]
 > Reconnaître $\widetilde{h^+}(n)$ au second membre et conclure avec Q15. Ne pas oublier de définir $f(0)$ (l'équation en $n=0$ ne l'utilise pas).
 
 #### Solution
-Définissons $f(0) = 0$ (choix arbitraire) et $f(n) = \sum_{m=0}^{+\infty}h^+(m)f_m(n)$ pour $n\ge1$. Pour $n\ge0$, sommons les équations (2) des $f_m$ pondérées par $h^+(m)$ :
+Définissons $f(0) = 0$ (choix arbitraire) et $f(n) = \sum_{m=0}^{+\infty}h^+(m)f_m(n)$ pour $n\ge1$. Sommons les équations (2) des $f_m$ pondérées par $h^+(m)$.
 
-$$\lambda f(n+1)-nf(n) = \sum_{m=0}^{+\infty}h^+(m)\bigl(\mathbb{1}_{\{m\}}(n)-p_m\bigr) = h^+(n)-\sum_m h^+(m)p_m = \widetilde{h^+}(n)$$
+Pour $n\ge1$, Q16 assure la convergence absolue aux rangs $n$ et $n+1$. Pour $n=0$, chaque terme $nf_m(n)$ est nul et Q16 au rang $1$ suffit. Dans les deux cas, on obtient
+
+$$
+\begin{aligned}
+\lambda f(n+1)-nf(n)
+&=\sum_{m=0}^{+\infty}h^+(m)\bigl(\mathbb{1}_{\{m\}}(n)-p_m\bigr)\\
+&=h^+(n)-\sum_m h^+(m)p_m\\
+&=\widetilde{h^+}(n).
+\end{aligned}
+$$
 
 Or $\widetilde{h^+} = \tilde h$ (Q15). L'équation (2) est satisfaite pour tout $n\ge0$ (en $n=0$, elle ne fait pas intervenir $f(0)$) :
 
 $$\boxed{f\in S_h}$$
 
 > [!METHODE]
-> Superposition : une combinaison linéaire (à coefficients sommables contre $p_m$) de solutions de Stein pour des $h_m$ est solution pour $\sum h_m$. C'est le principe de la décomposition $h = \sum_m h(m)\mathbb{1}_{\{m\}}$ utilisée en Q17–Q18.
+> Dans la décomposition $h^+=\sum_m h^+(m)\mathbb{1}_{\{m\}}$, les mêmes coefficients pondèrent les solutions $f_m$. C'est la convergence établie en Q16 qui permet de sommer les équations pour obtenir une solution associée à $h^+$.
 
 ### Q18
 > [!INDICATION]
-> Écrire $\Delta f(n) = \sum_m h^+(m)\Delta f_m(n)$ (Q16 en $n$ et $n+1$) ; isoler le terme $m=n$, seul positif d'après Q12, et appliquer Q14.
+> Écrire $\Delta f(n) = \sum_m h^+(m)\Delta f_m(n)$ (Q16 en $n$ et $n+1$). Quel terme peut être strictement positif d'après Q12 et Q13 ? Le majorer par Q14.
 
 > [!INDICATION]
 > Pour la minoration, appliquer le résultat à $-f\in S_{h^-}$ avec $h^- = \sup h - h$ : vérifier que $\widetilde{h^-} = -\tilde h$ et que $\inf h^- = 0$, donc $(h^-)^+ = h^-$.
 
 #### Solution
-Pour $n\ge1$, Q16 (en $n$ et $n+1$) permet d'écrire $\Delta f(n) = \sum_m h^+(m)\Delta f_m(n)$. Par Q12, $\Delta f_m(n)\le0$ pour $m\ne n$, et $h^+\ge0$, donc tous les termes d'indice $m\ne n$ sont négatifs :
+D'après Q7, toutes les solutions de $S_h$ coïncident sur les entiers strictement positifs. On peut donc utiliser celle de Q17 pour calculer $\Delta f(n)$ pour tout $n\ge1$.
+
+Par Q16 aux rangs $n$ et $n+1$, on a $\Delta f(n) = \sum_m h^+(m)\Delta f_m(n)$. Par Q12, $\Delta f_m(n)\le0$ pour $m\ne n$. Comme $h^+\ge0$, tous les termes d'indice $m\ne n$ sont négatifs ou nuls. Ainsi
 
 $$\Delta f(n) \le h^+(n)\Delta f_n(n)$$
 
 Par Q13, $\Delta f_n(n)>0$, et par Q14, $\Delta f_n(n)\le\frac{1-e^{-\lambda}}{\lambda}$. Comme $h^+(n)\le\sup h^+ = \sup h - \inf h$ :
 
-$$\frac{1-e^{-\lambda}}{\lambda}\Delta f(n) \le \sup_{k\in\mathbb{N}}h(k)-\inf_{k\in\mathbb{N}}h(k)$$
+$$\Delta f(n) \le \frac{1-e^{-\lambda}}{\lambda}\Bigl(\sup h-\inf h\Bigr)$$
 
-Appliquons ce résultat à $-f$ et à $h^- = \sup h - h$ : on a $\widetilde{h^-} = -\tilde h$, donc $-f\in S_{h^-}$, et $\inf h^- = 0$ donc $(h^-)^+ = h^-$. Il vient
+Appliquons ce résultat à $-f$ et à $h^- = h_- = \sup h - h$. On a $\widetilde{h^-} = -\tilde h$, donc $-f\in S_{h^-}$. Comme $\inf h^-=0$ et $\sup h^-=\sup h-\inf h$, il vient
 
-$$\frac{1-e^{-\lambda}}{\lambda}\bigl(-\Delta f(n)\bigr) \le \sup h^- - \inf h^- = \sup h - \inf h$$
+$$-\Delta f(n) \le \frac{1-e^{-\lambda}}{\lambda}\Bigl(\sup h-\inf h\Bigr)$$
 
-d'où, pour tout $n\ge1$ :
-
-$$\boxed{\frac{1-e^{-\lambda}}{\lambda}\,|\Delta f(n)| \le \sup_{k\in\mathbb{N}}h(k)-\inf_{k\in\mathbb{N}}h(k)}$$
-
-et finalement l'inégalité (5) :
+En réunissant ces deux bornes puis en prenant le supremum sur $n\ge1$, on obtient l'inégalité (5).
 
 $$\boxed{\sup_{n\ge1}|\Delta f(n)| \le \frac{1-e^{-\lambda}}{\lambda}\Bigl(\sup_{k\in\mathbb{N}}h(k)-\inf_{k\in\mathbb{N}}h(k)\Bigr)}$$
 
 > [!METHODE]
-> Pour une inégalité en valeur absolue sur $\Delta f$, deux inégalités unilatérales : majorer $\Delta f(n)$ en isolant le seul terme positif de la superposition, et minorer en appliquant la majoration à $-f$ (le « $h^-$ » de l'énoncé). La constante $\frac{1-e^{-\lambda}}{\lambda}$ est optimale pour $h=\mathbb{1}_{\{m\}}$.
+> Pour majorer $|\Delta f(n)|$, isoler le seul terme susceptible d'être strictement positif, puis appliquer le même raisonnement à $-f$. La constante est optimale uniformément en $h$. Pour $h=\mathbb{1}_{\{1\}}$, l'oscillation vaut $1$ et Q13 donne $\Delta f_1(1)=\frac{e^{-\lambda}}{\lambda}(T_2+\lambda)=\frac{1-e^{-\lambda}}{\lambda}$.
 
 #### Compléments de cours — Partie IV
 
-**Équation de Stein et oscillation.** Pour $h$ bornée, $\operatorname{osc}(h) = \sup h - \inf h$. Le théorème de Stein pour la loi de Poisson affirme que la solution $f$ de $\lambda f(n+1)-nf(n) = h(n)-\mathbb{E}h(S)$ vérifie $\sup_{n\ge1}|\Delta f(n)| \le \frac{1-e^{-\lambda}}{\lambda}\operatorname{osc}(h)$ — c'est (5). La démonstration suivie ici : cas $h=\mathbb{1}_{\{m\}}$ par formules explicites (Q10–Q14), puis superposition (Q15–Q18).
+**Équation de Stein et oscillation.** Pour $h$ bornée, $\operatorname{osc}(h) = \sup h - \inf h$. Si $Z$ suit la loi $P_\lambda$, toute solution $f$ de $\lambda f(n+1)-nf(n) = h(n)-\mathbb{E}h(Z)$ vérifie $\sup_{n\ge1}|\Delta f(n)| \le \frac{1-e^{-\lambda}}{\lambda}\operatorname{osc}(h)$ — c'est (5). La démonstration suivie ici : cas $h=\mathbb{1}_{\{m\}}$ par formules explicites (Q10–Q14), puis superposition (Q15–Q18).
 
-**Formules à retenir pour $h=\mathbb{1}_{\{m\}}$.** $f_m(n) = -\frac{(n-1)!}{\lambda^n}p_m S_{n-1}$ pour $1\le n\le m$ ; $f_m(n) = \frac{(n-1)!}{\lambda^n}p_m T_n$ pour $n>m$ ; $\Delta f_m<0$ sur $\mathbb{N}\setminus\{0,m\}$ et $\Delta f_m(m) = \frac{e^{-\lambda}}{\lambda}T_{m+1}+\frac{e^{-\lambda}}{m}S_{m-1}>0$.
+**Formules à retenir pour $h=\mathbb{1}_{\{m\}}$.** $f_m(n) = -\frac{(n-1)!}{\lambda^n}p_m S_{n-1}$ pour $1\le n\le m$ ; $f_m(n) = \frac{(n-1)!}{\lambda^n}p_m T_n$ pour $n>m$ ; $\Delta f_m<0$ sur $\mathbb{N}\setminus\{0,m\}$ et, pour $m\ge1$, $\Delta f_m(m) = \frac{e^{-\lambda}}{\lambda}T_{m+1}+\frac{e^{-\lambda}}{m}S_{m-1}>0$.
 
 ## Partie V — Application probabiliste
 
-**Rappel de cours.** Si $X$ et $Y$ sont indépendantes, $\mathbb{E}[XY] = \mathbb{E}X\,\mathbb{E}Y$. Une variable de Bernoulli de paramètre $r$ vaut 1 avec probabilité $r$ et 0 sinon : $\mathbb{E}X = r$. Ici $S = \sum_{k=1}^n X_k$ et $W_k = S-X_k = \sum_{j\ne k}X_j$ est indépendante de $X_k$.
+**Rappel de cours.** Si $X$ et $Y$ sont indépendantes et d'espérance finie, $\mathbb{E}[XY] = \mathbb{E}X\,\mathbb{E}Y$. Une variable de Bernoulli de paramètre $r$ vaut 1 avec probabilité $r$ et 0 sinon : $\mathbb{E}X = r$. Ici $S = \sum_{k=1}^n X_k$ et $W_k = S-X_k = \sum_{j\ne k}X_j$ est indépendante de $X_k$.
 
 ### Q19
 > [!INDICATION]
@@ -426,7 +460,11 @@ On a $S = W_k+X_k$ avec $X_k\in\{0,1\}$. Sur $\{X_k=0\}$, $X_kf(S)=0=X_kf(W_k+1)
 
 $$X_kf(S) = X_kf(W_k+1)$$
 
-La variable $W_k = \sum_{j\ne k}X_j$ est indépendante de $X_k$, donc
+L'événement $\{W_k=j\}$ est la réunion disjointe des configurations des autres variables dont la somme vaut $j$. Par indépendance mutuelle, chacune de ces configurations est indépendante de $\{X_k=x\}$ pour $x\in\{0,1\}$. En sommant les probabilités, on obtient
+
+$$P(W_k=j,X_k=x)=P(W_k=j)P(X_k=x).$$
+
+Ainsi, $f(W_k)$ et $X_k$ sont indépendantes et bornées, d'où
 
 $$\mathbb{E}[f(W_k)X_k] = \mathbb{E}[f(W_k)]\,\mathbb{E}[X_k] = r_k\,\mathbb{E}[f(W_k)]$$
 
@@ -462,10 +500,10 @@ $$\boxed{\mathbb{E}[\lambda f(S+1)-Sf(S)] = \sum_{k=1}^n r_k\,\mathbb{E}\bigl[X_
 > Évaluer l'équation (2) satisfaite par $f_A\in S_{\mathbb{1}_A}$ au point $n=S$, puis prendre l'espérance des deux côtés.
 
 > [!INDICATION]
-> Conclure par la définition de $\operatorname{dist}$ : le supremum sur les $A$ des deux membres.
+> Prendre les valeurs absolues avant de passer au supremum sur les parties $A$ de $\mathbb{N}$.
 
 #### Solution
-Soit $A\subset\mathbb{N}$ et $f_A\in S_{\mathbb{1}_A}$ (bornée d'après Q9, donc intégrable). L'équation (2) évaluée en $n=S$ donne ponctuellement
+Soit $A\subset\mathbb{N}$ et $f_A\in S_{\mathbb{1}_A}$ (bornée d'après Q9). L'équation (2) évaluée en $n=S$ donne ponctuellement
 
 $$\lambda f_A(S+1)-Sf_A(S) = \mathbb{1}_A(S)-P_\lambda(A)$$
 
@@ -504,20 +542,18 @@ $$\boxed{\operatorname{dist}(\operatorname{loi}(S),P_\lambda) \le \frac{1-e^{-\l
 
 $$|P(S\in A)-P_\lambda(A)| \le \frac{1-e^{-\lambda}}{\lambda}\sum_{k=1}^n r_k^2$$
 
-d'où la borne sur $\operatorname{dist}(\operatorname{loi}(S),P_\lambda)$. LStage central est l'identité de Q20, qui exprime $\mathbb{E}[\lambda f(S+1)-Sf(S)]$ à l'aide des $W_k = S-X_k$, indépendantes de $X_k$.
+d'où la borne sur $\operatorname{dist}(\operatorname{loi}(S),P_\lambda)$. L'étape centrale est l'identité de Q20, qui exprime $\mathbb{E}[\lambda f(S+1)-Sf(S)]$ à l'aide des $W_k = S-X_k$. Pour chaque $k$, $W_k$ est indépendante de $X_k$.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
 - **Identité de Stein de la loi de Poisson** : $\lambda p_n^{(\lambda)} = (n+1)p_{n+1}^{(\lambda)}$, d'où $\sum\lambda f(n+1)p_n^{(\lambda)} = \sum nf(n)p_n^{(\lambda)}$ pour $f$ bornée ; réciproquement cette identité caractérise $P_\lambda$ (Q5–Q6 : prendre $f=\mathbb{1}_{\{k\}}$, obtenir $q_k=\frac{\lambda}{k}q_{k-1}$, normaliser).
-- **Résolution de l'équation de Stein** : paramètre libre $f(0)$, $f(1)$ imposée ; formules (3) (somme partielle) et (4) (queue), équivalentes car $\sum_k\tilde h(k)p_k^{(\lambda)} = 0$ ; bornitude par la queue $u_n\le\frac{1}{n-\lambda}$ (Q7–Q9).
-- **Cas indicatrice $h=\mathbb{1}_{\{m\}}$** : signe de $f_m$ (négative jusqu'en $m$, positive après), $\Delta f_m<0$ hors de $\{0,m\}$, pic $\Delta f_m(m)>0$ donné par Q13, et $\sup|\Delta f_m|\le\frac{1-e^{-\lambda}}{\lambda}$ par trois cas (Q10–Q14).
-- **Cas général et superposition** : $S_h = S_{h^+}$ (Q15), $|f_m(n)|\le\frac{p_m}{np_n}$ (Q16), $f=\sum h^+(m)f_m\in S_h$ (Q17), puis (5) en isolant le seul terme positif $m=n$ (Q18).
+- **Résolution de l'équation de Stein** : paramètre libre $f(0)$, $f(1)$ imposée ; formules (3) (somme partielle) et (4) (queue), équivalentes car $\sum_k\tilde h(k)p_k^{(\lambda)} = 0$ ; bornitude par la queue $u_n\le\frac{1}{n-\lambda}$ pour $n>\lambda$ (Q7–Q9).
+- **Cas indicatrice $h=\mathbb{1}_{\{m\}}$**. Pour $n\ge1$, $f_m(n)$ est négative jusqu'en $m$, positive ensuite. On a $\Delta f_m(n)<0$ pour $n\ne m$ et $\Delta f_m(m)>0$ si $m\ge1$ (Q13). La distinction des trois cas donne $\sup_{n\ge1}|\Delta f_m(n)|\le\frac{1-e^{-\lambda}}{\lambda}$ (Q10–Q14).
+- **Cas général et superposition**. On a $S_h = S_{h^+}$ (Q15). Pour $n\ge1$, la borne $|f_m(n)|\le\frac{p_m}{np_n}$ (Q16) permet d'écrire $f(n)=\sum_m h^+(m)f_m(n)$ (Q17). En isolant le seul terme éventuellement strictement positif, d'indice $m=n$, on obtient (5) (Q18).
 - **Application** : Q19–Q22, inégalité de Chen–Stein $\operatorname{dist}(\operatorname{loi}(S),P_\lambda)\le\frac{1-e^{-\lambda}}{\lambda}\sum r_k^2$.
 
 **Pré-requis à revoir** : série exponentielle et queues de séries, convergence absolue et changements d'indice, récurrence linéaire d'ordre 1, loi de Poisson (définition, espérance $\lambda$), indépendance et espérance d'un produit, distance en variation totale.
 
-**Questions classiques transposables à d'autres sujets** : Q2 (variation totale de lois à deux points), Q5–Q6 (identité caractéristique de Poisson), Q7–Q8 (formules de la solution de Stein, à rapprocher de l'équation de Stein des lois normales), Q9 (bornitude via la queue), Q12–Q14 (étude du signe et du sup de $\Delta f_m$), Q19–Q20 (lemme de $W_k = S-X_k$), Q22 (borne de Chen–Stein).
-
-**Limites** : le sujet fourni est une extraction de texte où quelques formules sont dégradées (borne de la somme définissant $\tilde h$, arguments de Q13) ; les lectures retenues, uniques compatibles avec la cohérence de l'ensemble (Q8 en particulier), sont détaillées dans la revue.
+**Questions classiques transposables à d'autres sujets** : Q2 (variation totale de lois à deux points), Q5–Q6 (identité caractéristique de Poisson), Q7–Q8 (résolution d'une récurrence à l'aide de sommes partielles et de restes), Q9 (bornitude via la queue), Q12–Q14 (étude du signe et du sup de $\Delta f_m$), Q19–Q20 (lemme de $W_k = S-X_k$), Q22 (borne de Chen–Stein).
