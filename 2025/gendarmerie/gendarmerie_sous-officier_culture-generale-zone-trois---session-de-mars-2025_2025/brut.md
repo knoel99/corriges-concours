@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 **Problématique** : À quelles conditions les jeux vidéo peuvent-ils enrichir l’expérience des jeunes tout en préservant leur équilibre de vie et leur autonomie ?
 
 Un adolescent apprend à coordonner ses actions avec celles de ses amis dans une partie en ligne. Le même soir, il repousse l’heure de se coucher pour poursuivre le jeu avec eux. La coopération qui fait l’intérêt de la partie peut aussi la rendre difficile à quitter. Cette situation aide à comprendre pourquoi les jeux vidéo, des aventures en solitaire aux compétitions en ligne, suscitent à la fois de l’enthousiasme et de l’inquiétude.
@@ -24,13 +26,13 @@ Le jeu peut d’abord développer des capacités en donnant au joueur un problè
 
 Le loisir partagé a également une valeur sociale. En mars 2020, au début du premier confinement en France, *Animal Crossing: New Horizons* permettait à des amis de se rendre visite sur leurs îles virtuelles. L’intérêt de ces visites tenait à la possibilité de se retrouver autour d’un projet ou d’une conversation, à un moment où les rencontres étaient difficiles. Une partie entre proches peut ainsi entretenir un lien existant et donner un sujet commun à des jeunes qui vivent loin les uns des autres.
 
-Enfin, un jeu vidéo peut éveiller la curiosité par ses images et son récit. Dans *Assassin’s Creed Unity*, publié par Ubisoft en 2014, le joueur parcourt une reconstitution de Paris pendant la Révolution française. La découverte d’un quartier peut donner envie de le retrouver sur un plan d’époque et de comprendre comment la ville a changé. C’est dans cette démarche que se prolonge l’intérêt culturel de l’expérience. La possibilité de tels apports invite à créer les conditions d’une pratique que le jeune peut choisir et maîtriser.
+Enfin, un jeu vidéo peut éveiller la curiosité par ses images et son récit. Dans *Assassin’s Creed Unity*, publié par Ubisoft en 2014, le joueur parcourt une reconstitution de Paris pendant la Révolution française. Ce titre est classé PEGI 18. Pour des élèves mineurs, un enseignant peut sélectionner des vues de la ville adaptées à leur âge. La découverte d’un quartier peut donner envie de le retrouver sur un plan d’époque et de comprendre comment la ville a changé. C’est dans cette démarche que se prolonge l’intérêt culturel de l’expérience. La possibilité de tels apports invite à créer les conditions d’une pratique que le jeune peut choisir et maîtriser.
 
 * * *
 
 Dans la famille, l’encadrement gagne à partir des usages concrets. Un adulte peut découvrir un jeu avec un enfant et examiner les contenus et les possibilités d’échange qu’il propose. La classification européenne PEGI renseigne sur l’âge conseillé au regard du contenu et sur la présence d’éléments comme la violence ou les achats intégrés. L’heure d’arrêt se règle en fonction de la journée du jeune. S’accorder sur cette heure avant une partie collective permet au jeune d’en prévenir ses coéquipiers. À mesure que l’adolescent gagne en autonomie, la discussion peut partir de ce qu’il observe lui-même, comme la fatigue du lendemain ou son aisance à quitter la partie à l’heure prévue.
 
-Les éducateurs peuvent mettre à profit la curiosité née du jeu. Comparer le Paris d’*Assassin’s Creed Unity* à une carte ou à une gravure d’époque conduit à relever des choix de représentation et à interroger leurs raisons. Ce travail aide le jeune à examiner un univers qu’il connaît et à devenir plus attentif à la manière dont les images racontent le passé. Jouer peut rester un divertissement à part entière, et la discussion autour d’un jeu peut en prolonger les apports.
+Les éducateurs peuvent mettre à profit la curiosité née du jeu. Comparer une vue de Paris tirée d’*Assassin’s Creed Unity* à une carte ou à une gravure d’époque conduit à relever des choix de représentation et à interroger leurs raisons. Ce travail aide le jeune à examiner un univers qu’il connaît et à devenir plus attentif à la manière dont les images racontent le passé. Jouer peut rester un divertissement à part entière, et la discussion autour d’un jeu peut en prolonger les apports.
 
 Les éditeurs et les plateformes ont enfin une responsabilité, car ils déterminent les conditions dans lesquelles un mineur peut acheter, communiquer ou signaler une agression. Des achats soumis à l’accord d’un adulte et une messagerie dont l’accès est limité par défaut sur les comptes d’enfants réduisent les occasions d’abus. Un signalement simple, suivi d’une modération effective, donne au jeune un recours quand des échanges deviennent hostiles. Ces mesures agissent sur les situations que les familles maîtrisent difficilement à elles seules.
 

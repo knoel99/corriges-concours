@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 La composition de culture générale du concours externe de sous-officier de gendarmerie, zone 3, session de mars 2025, dure **3 heures**. Son coefficient est **7** et une note **inférieure à 6/20** est éliminatoire. L’énoncé demande un devoir organisé en introduction, parties et conclusion, rédigé dans un français maîtrisé et qui expose un point de vue argumenté. La page du sujet réunit les consignes et la question « Les jeux vidéo : danger pour les jeunes ou activité enrichissante ? ». Le candidat mobilise sa culture générale et choisit la longueur de son devoir dans le temps imparti.
@@ -20,7 +22,7 @@ La difficulté est de donner des critères de jugement précis à partir d’un 
 
 #### Solution
 
-**Les jeux vidéo** sont des activités interactives dans lesquelles le joueur prend des décisions ou exécute des actions. Le pluriel recouvre aussi bien des aventures en solitaire que des constructions à plusieurs ou des compétitions en ligne. Les relations entre joueurs varient selon l’activité et ses règles.
+**Les jeux vidéo** sont des jeux électroniques dans lesquels les actions du joueur modifient le déroulement de la partie à l’écran. Le pluriel recouvre aussi bien des aventures en solitaire que des constructions à plusieurs ou des compétitions en ligne. Les relations entre joueurs varient selon l’activité et ses règles.
 
 **Les jeunes** désignent ici principalement les enfants et les adolescents. La place de l’école, les relations entre pairs et la capacité de se fixer des règles évoluent avec l’âge. Ces variations permettent de comparer l’accompagnement d’un enfant et l’autonomie attendue d’un adolescent.
 
@@ -60,7 +62,7 @@ La progression relie les risques aux circonstances, établit les apports du jeu 
 
 #### Solution
 
-- **I.1 — Un loisir peut déséquilibrer la journée.** Si une partie du soir se prolonge, le coucher recule alors que l’heure du lever reste la même. La comparaison avec une partie le samedi après-midi montre l’effet de l’horaire. La classification de l’OMS aide ensuite à distinguer l’engagement ordinaire d’une perte de maîtrise qui perturbe la vie quotidienne.
+- **I.1 — Un loisir peut déséquilibrer la journée.** La veille d’un jour de classe, une partie qui se prolonge peut retarder le coucher et réduire le temps de sommeil si l’heure du lever reste fixe. La comparaison avec une partie le samedi après-midi montre l’effet de l’horaire. La classification de l’OMS aide ensuite à distinguer l’engagement ordinaire d’une perte de maîtrise qui perturbe la vie quotidienne.
 - **I.2 — La conception du jeu peut encourager la dépense.** Avec les packs d’Ultimate Team dans *FIFA 18*, examinés en Belgique en 2018, le joueur pouvait payer pour un contenu aléatoire. L’espoir d’obtenir un élément précis peut inciter à recommencer. Le parcours d’achat joue donc un rôle dans la maîtrise du budget.
 - **I.3 — Les interactions en ligne peuvent devenir une source de pression.** Si des insultes se répètent dans une messagerie ouverte, un jeune peut renoncer à prendre part au jeu. Selon les règles de la partie, les autres joueurs et les modérateurs peuvent intervenir. Leur réaction influe sur la possibilité de rester dans le groupe.
 - *Transition* — Ces risques tiennent à des situations identifiables. Pour juger la pratique dans son ensemble, il reste à examiner les possibilités qu’elle offre.
@@ -75,9 +77,9 @@ La progression relie les risques aux circonstances, établit les apports du jeu 
 
 #### Solution
 
-- **II.1 — L’essai et la correction exercent des capacités.** Dans *Minecraft*, un groupe qui bâtit un pont doit décider de son emplacement, partager les tâches et revoir son plan en fonction du résultat. La possibilité de refaire une partie du travail rend les conséquences de la décision visibles. Faire expliquer le choix à un autre joueur aide à dégager une démarche qu’il pourra réutiliser.
+- **II.1 — L’essai et la correction exercent des capacités.** Dans *Minecraft*, un groupe qui bâtit un pont doit décider de son emplacement, partager les tâches et revoir son plan en fonction du résultat. Les joueurs voient aussitôt si un passage est mal placé et peuvent alors essayer un autre tracé. Faire expliquer le choix à un autre joueur aide à dégager une démarche qu’il pourra réutiliser.
 - **II.2 — Une partie peut entretenir une relation.** En France, lors du premier confinement de mars 2020, les visites entre îles dans *Animal Crossing: New Horizons* offraient un lieu de rendez-vous à distance et une activité commune. Cette possibilité peut prolonger un lien lorsque les rencontres en personne deviennent difficiles.
-- **II.3 — La fiction interactive peut éveiller une curiosité culturelle.** Dans *Assassin’s Creed Unity*, la promenade dans un décor inspiré du Paris révolutionnaire peut donner envie de retrouver les lieux sur une carte ancienne. La recherche qui suit permet de poser une question historique et d’examiner comment le jeu représente cette époque.
+- **II.3 — La fiction interactive peut éveiller une curiosité culturelle.** Dans *Assassin’s Creed Unity*, classé PEGI 18, le joueur explore le Paris révolutionnaire. Des vues de la ville choisies par un enseignant en fonction de l’âge de ses élèves peuvent leur donner envie de retrouver les lieux sur une carte ancienne. La recherche qui suit permet de poser une question historique et d’examiner comment le jeu représente cette époque.
 - *Transition* — La construction commune, le lien à distance et la curiosité culturelle dépendent de ce que fait le joueur. Les préserver demande d’agir sur les conditions de la partie.
 
 ### Partie III — Comment les jeunes peuvent-ils acquérir la maîtrise de leur pratique ?
@@ -88,7 +90,7 @@ La progression relie les risques aux circonstances, établit les apports du jeu 
 #### Solution
 
 - **III.1 — Adapter progressivement les règles de la famille.** Avec un enfant, vérifier les contenus à l’aide de PEGI et examiner les possibilités de communication. Avec un adolescent, convenir d’une heure d’arrêt avant la partie lui permet d’en tenir compte et d’avertir son équipe. La fatigue observée au réveil peut ensuite conduire à ajuster la règle.
-- **III.2 — Donner des occasions d’exercer son discernement.** Un éducateur peut proposer de vérifier ce qu’un décor de jeu doit à des documents d’époque. Dans l’exemple du Paris révolutionnaire, chercher sur un plan un trajet fait en jeu oblige à repérer les éléments documentés et les choix liés à la narration. Cette mise à distance est transposable aux images et aux récits que les jeunes croisent ailleurs.
+- **III.2 — Donner des occasions d’exercer son discernement.** Un éducateur peut proposer de vérifier ce qu’un décor de jeu doit à des documents d’époque. Les élèves peuvent comparer une vue du Paris révolutionnaire choisie par l’enseignant à un plan d’époque, puis se demander si les écarts observés tiennent aux besoins du récit. Cette mise à distance est transposable aux images et aux récits que les jeunes croisent ailleurs.
 - **III.3 — Agir sur les réglages et les recours.** Soumettre les achats d’un compte d’enfant à un accord préalable ajoute un frein aux dépenses. Restreindre par défaut les contacts inconnus réduit l’exposition aux messages hostiles. Le signalement et la modération donnent un recours au jeune confronté à ces échanges.
 
 ## Références et exemples
@@ -99,8 +101,8 @@ La progression relie les risques aux circonstances, établit les apports du jeu 
 | Commission des jeux de hasard belge, enquête de 2018 sur les coffres à contenu aléatoire, dont les packs d’Ultimate Team de *FIFA 18* | Un achat dont le résultat reste incertain peut susciter la répétition et compliquer la maîtrise des dépenses. | I.2 |
 | Mojang, *Minecraft*, version complète publiée en 2011, studio suédois | Le projet de construction illustre la répartition des tâches, l’essai et la révision. Le pont est une situation d’illustration. | II.1 |
 | Nintendo, *Animal Crossing: New Horizons*, sorti en mars 2020, exemple du premier confinement en France | Une visite à distance donne un cadre à un moment partagé entre amis. | II.2 |
-| Ubisoft, *Assassin’s Creed Unity*, 2014, décor inspiré du Paris de la Révolution française | Une fiction interactive peut servir de point de départ à une recherche historique, par exemple en la confrontant à un plan ancien. | II.3 et III.2 |
-| Classification PEGI, mise en place en Europe en 2003 | L’indication d’âge et les pictogrammes aident les adultes à examiner le contenu d’un titre. | III.1 |
+| Ubisoft, *Assassin’s Creed Unity*, 2014, classé PEGI 18, décor inspiré du Paris de la Révolution française | Une fiction interactive peut servir de point de départ à une recherche historique, par exemple en la confrontant à un plan ancien. | II.3 et III.2 |
+| Classification PEGI, mise en place en Europe en 2003 | L’indication d’âge et les pictogrammes aident les adultes à examiner le contenu d’un titre. | II.3 et III.1 |
 
 > [!METHODE]
 > **Rappel de cours — Argument et exemple.** L’argument énonce une idée générale à défendre. L’exemple décrit un cas qui la rend intelligible. Après avoir présenté le pont de *Minecraft*, précisez pourquoi la construction exerce la planification et à quelles conditions cette démarche pourrait être réutilisée. Ce lien explicite donne sa portée à l’exemple.
