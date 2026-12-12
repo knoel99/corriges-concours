@@ -4,37 +4,43 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Oral de philosophie (option) du concours BEL AL, session 2026, journées des 19 et 20 juin. Le sujet propose un tirage de onze passages de l'*Éthique* de Spinoza (traduction B. Pautrat) : le candidat tire l'un de ces textes, en prépare l'explication (commentaire composé), la présente au jury, puis répond à ses questions.
+Oral de philosophie (option) du concours BEL AL, session 2026, journées des 19 et 20 juin. Le sujet recense onze passages de l'*Éthique* de Spinoza (traduction B. Pautrat). Le candidat prépare l'explication du texte tiré au sort, la présente au jury, puis répond à ses questions.
 
-**Déroulement et enjeux.** L'épreuve évalue la lecture philosophique : savoir lire un texte de Spinoza précisément, en restituer la démonstration, en proposer une interprétation problématisée et la défendre à l'oral. La prestation attendue comporte une introduction (situer l'extrait dans l'*Éthique* — livre, proposition, scolie, appendice ou préface —, dégager la thèse et une problématique, annoncer un plan), un développement en deux ou trois axes qui suit l'ordre du texte (principes invoqués, objection réfutée, conséquence tirée), et une conclusion qui élargit vers l'enjeu du livre. Le jury poursuit par des questions sur le texte, sur les notions du système spinoziste ou sur les autres livres de l'*Éthique* : il faut répondre par des repères précis.
+**Déroulement et enjeux.** L'épreuve évalue la lecture philosophique. Il s'agit de lire précisément un texte de Spinoza, d'en restituer l'argumentation et de défendre une interprétation à l'oral. Après la lecture du texte, une introduction brève permet de situer l'extrait, de dégager sa thèse et son problème, puis d'annoncer ses mouvements. L'explication suit l'ordre du passage jusqu'à la dernière phrase. En conclusion, préciser ce que le passage a établi. Lors de l'entretien, revenir aux mots du texte et aux références qui éclairent la difficulté soulevée.
 
-**Les onze textes du tirage.** Ils couvrent les cinq livres de l'œuvre et forment un parcours de la métaphysique à la béatitude : le livre I (Q1-Q3) établit la nécessité absolue de l'ordre du monde et réfute les causes finales ; le livre II (Q4-Q6) montre la relativité du bien et du mal, l'absence de volonté libre et l'origine de l'illusion de liberté ; la préface du livre III (Q7) annonce l'étude géométrique des passions ; le livre IV (Q8-Q9) fonde l'utilité de l'homme pour l'homme et le droit souverain de la Cité ; le livre V (Q10-Q11) traite de la récompense de la vertu et de l'amour intellectuel de Dieu. Aucune question n'est à laisser passer : ce corrigé traite les onze textes dans l'ordre du sujet (Q1 à Q11). Les seuls mots placés entre guillemets sont les repères (incipit, excipit) donnés par le sujet lui-même ; tout le reste est paraphrasé.
+**Les onze textes des 19 et 20 juin.** Ils couvrent les cinq livres de l'œuvre et forment un parcours de la métaphysique à la béatitude. Le livre I (Q1-Q3) établit la nécessité de l'ordre du monde et réfute le finalisme. Le livre II (Q4-Q6) étudie la formation des idées générales, la suspension du jugement et les conséquences pratiques de la doctrine de la volonté. La préface du livre III (Q7) annonce l'étude géométrique des affects. Le livre IV (Q8-Q9) examine l'utilité mutuelle des hommes et la naissance de la Cité. Le livre V (Q10-Q11) traite de la puissance de l'esprit sur les affects et de l'amour intellectuel de Dieu. Les repères Q1 à Q11 suivent l'ordre des passages dans le sujet. Les titres en reprennent les premiers et les derniers mots.
 
 **Méthode de travail recommandée.** Chercher seul une problématique et un plan pour le texte tiré, lire les indications ci-dessous en cas de blocage, réessayer, puis seulement lire la solution. Pour chaque passage, retenir : le livre et la proposition, le statut du texte (proposition, scolie, appendice, préface), la thèse, l'objection réfutée s'il y en a une, et les notions du système mobilisées (substance, mode, conatus, affect, droit naturel, souveraineté, béatitude, amour intellectuel de Dieu).
 
 ### Q1 — Spinoza, *Éthique*, livre I, proposition XXXIII, scolie II (trad. B. Pautrat, p. 79-81, de « Et donc, puisque les choses n'ont pu être produites… » jusqu'à « … réfuter cette absurdité »)
 
 > [!INDICATION]
-> Repérer à quelle objection répond le scolie : qui sont ceux que Spinoza juge capables d'une absurdité, et quelle idée de Dieu leur attribue-t-on ?
+> Distinguer ce que la proposition XXXIII a déjà établi de ce que les adversaires de Spinoza lui objectent à propos de la perfection.
 
 > [!INDICATION]
-> Chercher dans le livre I le principe qui fonde la nécessité absolue de ce que Dieu produit : que dit la proposition XVI (corollaire) de l'intellect et de la volonté de Dieu ?
+> Comparer les deux hypothèses successives sur le bien. Dans laquelle Dieu aurait-il à se régler sur quelque chose d'extérieur à lui ?
 
-Rappel de cours : dans le livre I, Dieu est la substance unique, cause de soi, dont tout découle nécessairement ; rien n'existe hors de sa puissance (prop. 14-18). La proposition XVI (corollaire) identifie l'intellect et la volonté divins : ce que Dieu conçoit est aussitôt produit. La proposition XXXIII en conclut que les choses n'ont pu être produites autrement qu'elles ne l'ont été. Notions : substance, attribut, mode, nécessité absolue.
+**Rappel de cours** — De la nécessité de la nature divine découlent une infinité de choses d'une infinité de manières (I, XVI). Est libre ce qui existe par la seule nécessité de sa nature et se détermine par soi seul à agir (I, définition VII).
 
 #### Solution
 
-Le passage relève du second scolie de la proposition XXXIII du livre I, où Spinoza achève de montrer que les choses n'ont pu être produites par Dieu que de la manière et dans l'ordre où elles l'ont été. Le scolie répond à ceux qui imaginent que Dieu aurait pu créer les choses autrement, et mieux : une telle supposition ruinerait la perfection de Dieu, car elle laisserait en lui une puissance qui n'aurait pas été employée, ou une volonté qui n'aurait pas suivi son intellect. Or, depuis la proposition XVI du livre I, l'intellect et la volonté de Dieu sont un seul et même être : ce que Dieu conçoit, il le produit nécessairement, et rien ne peut être conçu par lui qui ne soit aussitôt produit. Imaginer un autre monde possible, c'est donc supposer un Dieu imparfait, d'où l'absurdité que le scolie entreprend de réfuter.
+*Pourquoi la perfection de Dieu exclut-elle aussi bien le pouvoir de décréter arbitrairement ce qui est parfait que la soumission à un modèle du bien ?*
 
-Les jugements de perfection et d'imperfection que les hommes portent sur les choses viennent de leur point de vue fini de modes de la substance : rapportées à la nature entière, les choses sont nécessairement parfaites, puisqu'elles expriment la puissance de Dieu avec une souveraine perfection. La sagesse ne consiste donc pas à demander pourquoi le monde est tel qu'il est, mais à le comprendre comme la conséquence nécessaire de la nature divine. C'est le programme de l'amour de Dieu dans la nécessité, que le livre V portera à son terme avec la béatitude.
+Le passage relève du second scolie de la proposition XXXIII du livre I, où Spinoza achève de montrer que les choses n'ont pu être produites par Dieu que de la manière et dans l'ordre où elles l'ont été. Cette nécessité découle de la perfection divine. Même en accordant à ses adversaires le langage de la création volontaire, Spinoza écarte donc l'idée que Dieu aurait voulu produire les choses avec moins de perfection qu'il n'en conçoit en elles.
+
+On lui objecte que le vouloir divin fixe à lui seul ce qui est parfait. Dieu aurait alors pu faire de la perfection présente la pire imperfection. Or Dieu comprend nécessairement ce qu'il veut. Il faudrait donc que sa volonté puisse modifier sa propre compréhension des choses. Spinoza retourne la concession de ses adversaires contre eux. Si tout dépend de la puissance de Dieu, un autre ordre des choses exigerait une autre volonté divine. Or ses adversaires tiennent l'intellect et la volonté de Dieu pour inséparables de son essence. Vouloir autrement supposerait donc une autre essence divine, ce qu'exclut l'immutabilité de Dieu (I, XX, corollaire II).
+
+Pourquoi l'opinion qui soumet tout au bon plaisir divin reste-t-elle pourtant plus proche du vrai que celle d'un Dieu guidé par le bien ? Elle maintient au moins que tout dépend de Dieu. Faire du bien un modèle à imiter ou une fin à atteindre, c'est poser hors de Dieu une règle qui le détermine. **L'absurdité finale serait de soumettre au destin la cause première et seule libre de l'essence et de l'existence des choses.** Agir par la nécessité de sa propre nature est précisément ce qui rend Dieu libre.
 
 > [!METHODE]
-> Pour un scolie du livre I, repérer l'objection réfutée et le principe métaphysique (identité de l'intellect et de la volonté, nécessité absolue) qui la rend absurde.
+> Distinguer une concession faite à l'adversaire d'une thèse de l'auteur. Repérer ensuite la prémisse que Spinoza retourne contre son interlocuteur.
 
 > [!PIEGE]
-> Ne pas faire de Spinoza un optimiste naïf : la perfection du monde se dit du point de vue du tout, non des parties finies qui souffrent.
+> Lorsque Spinoza classe les deux opinions selon leur éloignement du vrai, il continue de récuser la liberté d'indifférence.
 
 ### Q2 — Spinoza, *Éthique*, livre I, Appendice (trad. B. Pautrat, p. 87-89, de « J'ajouterai pourtant ceci… » jusqu'à « … l'asile de l'ignorance »)
 
@@ -42,16 +48,22 @@ Les jugements de perfection et d'imperfection que les hommes portent sur les cho
 > Situer le passage : à quelle thèse du livre I l'appendice répond-il, et quel préjugé y dénonce-t-on ?
 
 > [!INDICATION]
-> Suivre le mouvement du texte : de l'erreur sur les causes finales à la conséquence religieuse — quel mot de la fin désigne le refuge où prospère cette erreur ?
+> Reconstituer les deux séries de circonstances qui se rencontrent lors de la chute de la pierre. À quel moment les questions cessent-elles, et qu'a-t-on alors prouvé ?
 
-Rappel de cours : l'appendice du livre I réfute le préjugé des causes finales : la nature n'agit pas en vue de fins, et Dieu n'est ni un juge ni un prince qui délibère ; tout suit de la nécessité de la nature divine. L'imagination, qui rapporte tout à l'homme, engendre les fausses explications (desseins, signes célestes) et nourrit la superstition née de la crainte.
+**Rappel de cours** — L'appendice du livre I réfute le préjugé des causes finales. Les hommes imaginent que la nature poursuit des buts à leur manière. Spinoza vient de rappeler que tout suit nécessairement de la nature divine (I, XVI et XXXII, corollaires).
 
 #### Solution
 
-L'appendice du livre I conclut la démonstration que Dieu est la cause immanente de toutes choses et que tout en découle par nécessité. « J'ajouterai pourtant ceci… » : Spinoza y dénonce le préjugé, partagé selon lui par la plupart des hommes et même par des philosophes, selon lequel la nature agirait par causes finales, en vue de fins. Faute de connaître les vraies causes, les hommes s'imaginent que tout a été disposé pour eux, que la nature ne fait rien en vain et que Dieu gouvernerait le monde comme un prince selon ses desseins. Cette erreur métaphysique a une conséquence religieuse : quand un malheur frappe, au lieu d'en chercher la cause naturelle, on y voit un signe, une colère ou un avertissement célestes ; la crainte engendre alors la superstition, qui trouve dans l'ignorance des hommes son asile assuré (« … l'asile de l'ignorance »). La connaissance vraie, que Spinoza développera jusqu'à la science intuitive du livre V, délivre de cette crainte en montrant que tout arrive nécessairement de la nature divine.
+*Comment le finalisme renverse-t-il l'ordre des causes, et pourquoi ses défenseurs prennent-ils les limites de notre savoir pour la preuve d'une intention divine ?*
+
+L'appendice du livre I prolonge la démonstration que Dieu est la cause immanente de toutes choses et que tout en découle par nécessité. Spinoza montre ici comment on renverse cet ordre en supposant que la nature agit en vue de fins. Prendre le résultat pour la raison de ce qui l'a produit, c'est intervertir cause et effet et donner la priorité à ce qui vient en dernier. Même la hiérarchie des perfections s'inverse. Plus un effet requiert de causes intermédiaires, moins il est parfait. Si les effets immédiats de Dieu servaient de moyens en vue des effets les plus lointains, ces derniers auraient au contraire la plus haute valeur.
+
+Le finalisme compromet aussi la perfection de Dieu. Se donner des moyens pour atteindre une fin, c'est désirer ce dont on manque. Les théologiens distinguent la fin d'indigence, par laquelle on cherche à combler un manque, et la fin d'assimilation, par laquelle Dieu communiquerait sa perfection. Mais ils admettent que Dieu agit pour lui-même, puisque rien d'autre ne précède la création. Ils lui prêtent donc encore, selon Spinoza, le désir de ce que ses moyens doivent lui procurer.
+
+Une pierre tombe d'un toit et tue un passant. En conclure qu'elle est tombée pour le tuer, c'est faire de l'effet constaté la fin poursuivie. Le vent a détaché la pierre, l'homme passait à cet instant. Pourquoi ce vent et ce passage ? On peut encore invoquer l'agitation antérieure de la mer et l'invitation d'un ami. Les partisans des fins peuvent toujours demander pourquoi ces circonstances ont coïncidé. **Cette réduction à l'ignorance établit seulement que l'interlocuteur ne peut poursuivre indéfiniment son explication.** La volonté de Dieu, invoquée pour clore l'enquête sans avoir démontré l'impossibilité d'une explication naturelle, devient ainsi « l'asile de l'ignorance ».
 
 > [!METHODE]
-> Dans l'appendice, suivre le mouvement de la réfutation : thèse métaphysique (pas de causes finales), erreur psychologique (imagination anthropocentrique), conséquence religieuse (superstition).
+> Dans l'exemple de la pierre, comparer la conséquence constatée au but supposé. Pour mesurer la valeur de la preuve, chercher quelle contradiction le défenseur des fins a effectivement établie.
 
 > [!PIEGE]
 > Ne pas confondre cause efficiente et cause finale : Spinoza ne nie pas que les choses aient des causes, il nie que la nature poursuive des fins.
@@ -62,19 +74,25 @@ L'appendice du livre I conclut la démonstration que Dieu est la cause immanente
 > « Persuadés » de quoi les hommes le sont-ils dans ce passage, et à quoi cette persuasion les conduit-elle dans leur jugement des choses ?
 
 > [!INDICATION]
-> Quel changement de perspective le dernier mouvement du texte propose-t-il, et quelle joie y est associée ?
+> Comparer ce qui nous fait dire qu'une disposition est ordonnée et ce qui nous fait entendre une harmonie. Qui parle de Dieu dans la dernière phrase ?
 
-Rappel de cours : la fin de l'appendice montre que les hommes, une fois persuadés que tout a été créé pour eux, jugent du bien et du mal selon leurs affections (tempérament, complexion) ; le sage qui contemple l'univers entier se réjouit de son harmonie nécessaire — c'est l'annonce de l'amour intellectuel de Dieu développé au livre V.
+**Rappel de cours** — L'imagination nous représente les corps extérieurs d'après les effets qu'ils produisent sur notre corps (II, XVI, corollaire II). Il faut donc examiner ce qu'un jugement sensible nous apprend sur celui qui le porte.
 
 #### Solution
 
-Ce second extrait de l'appendice poursuit la critique du préjugé finaliste. « Une fois qu'ils se furent persuadés… » que toutes choses avaient été créées pour leur usage, les hommes se mettent à juger de tout selon leur propre tempérament et leurs affections : est bon ce qui leur convient, mauvais ce qui leur nuit ; beau ce qui leur plaît, laid ce qui leur déplaît. Ils classent ainsi l'ordre et le désordre, le parfait et l'imparfait d'après leurs passions, et de là naissent entre eux disputes, haines et controverses. Spinoza oppose à cette évaluation partielle la contemplation du tout : celui qui s'élève à la connaissance de l'univers entier, de sa nécessité et de son harmonie, trouve dans cette harmonie même sa joie (« … se délecte de l'harmonie »). C'est l'esquisse de la béatitude du livre V : aimer Dieu d'un amour intellectuel, c'est se réjouir de l'ordre nécessaire des choses plutôt que de les juger utiles ou nuisibles.
+*Comment les hommes en viennent-ils à transformer leurs façons d'imaginer en propriétés des choses, puis à prêter à Dieu leur propre plaisir ?*
+
+Ce second extrait de l'appendice poursuit la critique du préjugé finaliste. Une fois persuadés que toutes choses avaient été créées pour leur usage, les hommes érigent l'utile et l'agréable en critères d'excellence. Ils appellent bon ce qui favorise leur santé et le culte de Dieu, mauvais ce qui y fait obstacle. À la croyance en leur propre liberté se rattachent d'autres jugements, comme la louange et le blâme, dont Spinoza réserve l'examen.
+
+Le jugement d'ordre montre comment les hommes prennent leur façon d'imaginer pour une propriété des choses. Une disposition se laisse facilement imaginer et retenir, une autre nous embarrasse. La première nous plaît et nous la disons ordonnée. En prêtant cet ordre aux choses elles-mêmes, nous confondons imagination et intellect. Soutenir que Dieu a tout disposé avec ordre revient alors à lui prêter une imagination ou à supposer qu'il a voulu ménager la nôtre. Comment expliquer dans ce dernier cas tout ce qui la dépasse ou la confond ?
+
+L'analyse retrouve la même erreur dans les qualités sensibles. Nous disons beau ce dont l'action sur les nerfs par l'intermédiaire des yeux favorise la santé. Du côté de l'ouïe, nous distinguons bruit, son et harmonie. **La projection culmine quand les hommes croient que Dieu lui aussi se délecte de l'harmonie.** L'ironie de la dernière phrase vise la prétention de faire d'un plaisir de l'oreille humaine la mesure du goût divin.
 
 > [!METHODE]
-> Repérer le changement de sujet (les hommes qui jugent, puis celui qui contemple le tout) et le contraste entre évaluation passionnelle et joie de la contemplation.
+> Suivre le déplacement de l'attribution. Qui éprouve du plaisir, à quoi attribue-t-on la qualité, puis à qui prête-t-on ce plaisir ?
 
 > [!PIEGE]
-> Ne pas lire le passage comme un éloge de l'imagination : c'est précisément elle qui produit les faux jugements de valeur.
+> Distinguer la nécessité des rapports de cause à effet de l'ordre que nous prêtons aux choses parce qu'elles se laissent aisément imaginer.
 
 ### Q4 — Spinoza, *Éthique*, livre II, proposition XL, scolie I (trad. B. Pautrat, p. 173-175, de « J'ajouterai brièvement les causes… » jusqu'à « … tant de controverses »)
 
@@ -82,73 +100,101 @@ Ce second extrait de l'appendice poursuit la critique du préjugé finaliste. «
 > Quel est le point de départ de la proposition XL du livre II, et quelles « causes » le scolie annonce-t-il d'ajouter brièvement ?
 
 > [!INDICATION]
-> Pourquoi le bien et le mal seraient-ils relatifs au tempérament de chacun plutôt que propres aux choses elles-mêmes ?
+> Comparer ce qui subsiste des différences individuelles sous les termes *être* et *homme*. Pourquoi Spinoza donne-t-il plusieurs définitions de l'homme ?
 
-Rappel de cours : le livre II étudie la nature de l'âme humaine et ses affections. Le conatus (prop. 3, scolie) est l'effort de chaque chose pour persévérer dans son être ; la puissance d'agir, augmentée ou diminuée par les causes extérieures, définit pour chaque individu ce qui lui est bon ou nuisible.
+**Rappel de cours** — Les notions communes portent sur ce qui est également présent dans la partie et dans le tout et se conçoit adéquatement (II, XXXVIII). La proposition XL examine ce qui suit d'idées adéquates.
 
 #### Solution
 
-Le livre II s'ouvre sur la nature de l'âme humaine et sur ses affections. La proposition XL affirme que ce qui peut arriver de bon à l'homme, la raison le démontre aussi bien que l'expérience. Dans le premier scolie, « J'ajouterai brièvement les causes… », Spinoza explique pourquoi les hommes disputent sans fin du bien et du mal (« … tant de controverses ») : chacun rapporte tout à soi, à son tempérament propre, c'est-à-dire à ce qui conserve ou diminue sa puissance d'agir, son effort pour persévérer dans l'être (conatus). Ce qui convient à l'un nuit à l'autre : la musique, les aliments, les personnes n'ont pas la même valeur pour chacun. Aussi les philosophes se contredisent-ils sur le souverain bien, faute d'avoir rapporté le bien à la nature humaine réelle. Leçon : le bien et le mal ne sont pas des propriétés des choses extérieures, mais des rapports à notre nature ; le vrai bien est ce qui convient à l'homme en tant qu'homme, et c'est à la raison de le déterminer.
+*Pourquoi les notions les plus générales, que l'on croirait propres à mettre les philosophes d'accord, suscitent-elles tant de controverses ?*
+
+Selon la proposition XL du livre II, toute idée que l'esprit déduit d'idées qu'il possède adéquatement est elle-même adéquate. Le premier scolie vient de rappeler que les notions communes fondent le raisonnement. Elles saisissent ce qui est réellement commun aux corps, également présent dans la partie et dans le tout. Comment les distinguer de ce qui paraît universel à force d'être confus ?
+
+Le corps ne peut former à la fois qu'un nombre limité d'images distinctes. Au-delà de cette limite, les images se brouillent. Si elle est très largement dépassée, toute distinction se perd. L'esprit imagine alors ensemble les corps les plus divers et les rassemble sous des termes dits transcendantaux, tels qu'*être*, *chose* ou *quelque chose*. L'inégale vivacité des images peut aussi conduire à cette confusion.
+
+Dans le cas des notions universelles, la confusion est partielle. Devant une multitude d'hommes, on perd le compte des individus et le détail des tailles ou des couleurs. On retient pourtant le trait par lequel ils ont le plus fortement affecté notre corps, puis on l'attribue à une infinité d'individus. Selon les rencontres et les habitudes de chacun, le même mot *homme* évoque ainsi la station droite, la faculté de rire, le fait d'être un bipède sans plumes ou la raison. **L'accord sur le mot masque la diversité des images.** Les controverses surgissent lorsque les philosophes prétendent expliquer la nature des choses à partir de ces seules images.
 
 > [!METHODE]
-> Pour la scolie de II.XL, chercher pourquoi le bien est rapporté au conatus de chacun et non aux choses : le bien est un rapport, non une propriété.
+> Pour chaque degré de confusion, préciser ce que le corps peut encore distinguer, ce que l'esprit imagine et ce qu'il exprime par un nom.
 
 > [!PIEGE]
-> Ne pas confondre « relatif » et « arbitraire » : le bien est relatif à la nature de chaque chose, mais il est déterminé, et la raison peut le connaître.
+> La généralité d'un mot ne garantit pas l'adéquation d'une idée. Même la définition de l'homme comme animal raisonnable figure ici parmi les images que l'expérience peut suggérer.
 
-### Q5 — Spinoza, *Éthique*, livre II, proposition XLIX, scolie (trad. B. Pautrat, p. 201-203, de « À l'égard de la deuxième objection… » jusqu'à « … il en doutera nécessairement »)
+### Q5 — Spinoza, *Éthique*, livre II, proposition XLIX, scolie (trad. B. Pautrat, p. 201-203, de « A l'égard de la deuxième objection… » jusqu'à « … il en doutera nécessairement. »)
 
 > [!INDICATION]
 > Quelle est la thèse de la proposition XLIX du livre II sur la volonté ?
 
 > [!INDICATION]
-> La « deuxième objection » porte sur quelle capacité supposée de la volonté (se suspendre entre deux partis) ? Que répond Spinoza à qui affirme pouvoir suspendre son jugement ?
+> Quelles perceptions l'enfant a-t-il à sa disposition ? Qu'est-ce qui change, au cours d'un rêve, si l'on se met à rêver que l'on rêve ?
 
-Rappel de cours : la proposition XLIX du livre II nie l'existence d'une volonté absolue ou libre : l'âme est déterminée à affirmer ou à nier par les idées (causes) qui sont en elle. Le scolie réfute les objections tirées de l'expérience : la liberté ressentie, la suspension du jugement entre deux biens égaux (l'âne placé entre deux bottes de foin), la conscience de soi.
+**Rappel de cours** — La proposition XLVIII du livre II récuse une faculté absolue de vouloir. La proposition XLIX examine le rapport de chaque volition singulière à l'idée correspondante. Son corollaire identifie volonté et intellect.
 
 #### Solution
 
-La proposition XLIX du livre II affirme qu'il n'y a dans l'âme aucune volonté absolue ou libre : l'âme affirme ou nie par la seule détermination des idées qui sont en elle. Le scolie en réfute les objections. « À l'égard de la deuxième objection… » : certains soutiennent que la volonté peut demeurer en suspens entre deux biens égaux, comme l'âne placé à égale distance de deux bottes de foin, qui périrait faute de pouvoir se décider. Spinoza répond que celui qui croit suspendre son jugement affirme pourtant quelque chose — à savoir qu'il suspend —, et que cette affirmation a nécessairement une cause dans son esprit. Celui qui revendique cette puissance de suspendre finira nécessairement par en douter (« … il en doutera nécessairement ») : le doute ou le refus de choisir qu'il prend pour un acte libre lui apparaîtra lui-même comme produit par des causes. La volonté n'est jamais un pouvoir indifférent au milieu des options ; tout vouloir, y compris l'abstention, est déterminé.
+*Si toute idée enveloppe une affirmation ou une négation, comment expliquer que nous puissions imaginer un cheval ailé et suspendre notre jugement sur son existence ?*
+
+Selon la proposition XLIX du livre II, l'esprit n'affirme ni ne nie rien en dehors de ce que ses idées enveloppent. La deuxième objection invoque une expérience familière. Nous nous représentons une chose et pouvons pourtant réserver notre assentiment. Faut-il donc une volonté libre qui s'ajouterait à la perception ? Spinoza répond que suspendre son jugement, c'est encore percevoir, cette fois percevoir que l'on connaît la chose inadéquatement.
+
+Supposons qu'un enfant imagine un cheval et ne perçoive rien d'autre. L'image lui présente le cheval comme étant là (II, XVII, corollaire). Aucune idée n'en exclut la présence. Il ne peut donc douter de son existence. Cette absence de doute lui vient de ce qu'il ne perçoit rien d'autre et ne suffit pas à lui donner une certitude. De même, le rêveur ne décide pas à volonté de cesser de croire à son rêve. Il peut pourtant suspendre son jugement en rêvant qu'il rêve. Une perception nouvelle modifie alors la première.
+
+Spinoza accorde que l'imagination, prise en elle-même, n'est pas une erreur. Il refuse d'en conclure qu'elle n'affirme rien. Imaginer un cheval ailé, c'est déjà affirmer du cheval qu'il a des ailes. **Quant à son existence, l'esprit la nie nécessairement si une autre idée l'exclut, ou en doute nécessairement s'il perçoit l'insuffisance de son idée.** Le doute s'explique par ce que l'esprit perçoit.
 
 > [!METHODE]
-> Face à une objection sur la liberté, demander quelle capacité exacte on attribue à la volonté, et si cette attribution elle-même n'est pas causée.
+> Dans chaque exemple, faire varier une seule condition. Que se passe-t-il quand une seconde idée vient se joindre à l'image initiale ?
 
 > [!PIEGE]
-> Ne pas confondre volonté déterminée et fatalisme : pour Spinoza, la liberté véritable est du côté de la raison (livres IV-V), non de l'indifférence.
+> L'absence de motif de douter peut tenir à la pauvreté de nos perceptions. Elle ne suffit donc pas à établir la certitude. L'équilibre de l'âne de Buridan relève de la quatrième objection.
 
 ### Q6 — Spinoza, *Éthique*, livre II, proposition XLIX, scolie (trad. B. Pautrat, p. 205-207, de « Il reste enfin à indiquer… » jusqu'à « … l'établira la suite »)
 
 > [!INDICATION]
-> D'où vient, selon le scolie, que nous nous croyions libres ?
+> Quelle tâche reste à accomplir une fois les objections levées ? Repérer les quatre étapes de la réponse.
 
 > [!INDICATION]
-> Quelle comparaison illustre cette ignorance des causes de nos volontés, et à quelle partie de l'*Éthique* le texte renvoie-t-il pour l'élucidation complète ?
+> Suivre le passage de la conduite individuelle aux rapports avec autrui, puis au gouvernement des citoyens. À quelles conditions le service de Dieu et la vie politique sont-ils compatibles avec la liberté ?
 
-Rappel de cours : l'illusion de la liberté vient de ce que nous avons conscience de nos volitions mais ignorons leurs causes — comme une pierre lancée qui, si elle pensait, croirait se mouvoir par elle-même. Le livre III montrera l'origine et la force des affects, et comment la raison les domine.
+**Rappel de cours** — Le scolie clôt le livre II. Après avoir examiné le rapport entre vouloir et comprendre, Spinoza répond à un scrupule pratique. Que deviendrait la conduite de la vie si l'on renonçait au libre arbitre ?
 
 #### Solution
 
-« Il reste enfin à indiquer… » d'où naît en nous la croyance que notre volonté est libre. Spinoza la fait venir de ce que nous avons conscience de nos volontés et de nos désirs, mais que nous ignorons les causes qui les déterminent : de même qu'une pierre lancée, si elle pensait, croirait se mouvoir par elle-même, nous croyons vouloir librement parce que nous ignorons ce qui nous détermine à vouloir. Cette conscience de nous-mêmes, jointe à l'ignorance des causes, produit l'illusion de la liberté. Le texte ajoute que « … l'établira la suite » : c'est au livre III, consacré aux affections, que Spinoza montrera précisément comment naissent cette croyance et les passions qui nous asservissent, et comment la raison peut les dominer. Ce renvoi manifeste la méthode de l'*Éthique* : la métaphysique des livres I et II fonde la psychologie des livres III et IV, qui fonde la béatitude du livre V.
+*Comment la connaissance de la nécessité peut-elle nous apprendre à vivre et même à agir librement ?*
+
+À la fin du scolie de II, XLIX, Spinoza précise en quatre temps l'utilité de la doctrine qu'il vient de défendre.
+
+D'abord, nos actions suivent de la nature divine. Nous participons d'autant plus à sa puissance que nous comprenons davantage Dieu et agissons plus parfaitement. Cette connaissance apaise l'esprit et constitue la béatitude. Elle nous porte à agir par amour et par piété. Attendre un salaire de la vertu, ce serait traiter comme une servitude ce en quoi consiste déjà notre plus haute liberté.
+
+Ensuite, les événements de fortune échappent à notre pouvoir sans échapper à la nécessité. Ils suivent du décret éternel de Dieu aussi nécessairement que la somme des angles d'un triangle, égale à deux angles droits, suit de son essence. Comprendre cette nécessité aide à accueillir d'une âme égale les deux faces de la fortune.
+
+Dans les rapports avec autrui, comprendre que les conduites ont des causes détourne de la haine, du mépris, de la raillerie, de la colère et de l'envie. Chacun apprend à se contenter de ce qu'il a et à aider les autres selon la raison, en tenant compte des circonstances, sans se laisser guider par la seule pitié, la partialité ou la superstition.
+
+Enfin, un gouvernement doit permettre aux citoyens de faire librement ce qui est le meilleur. Le passage de la vertu individuelle à la vie politique retrouve ainsi le même refus de la servitude. **Comprendre la nécessité donne donc des raisons d'agir, jusque dans l'organisation de la vie commune.** La dernière phrase annonce les conséquences encore à tirer de l'étude de l'esprit et de ses propriétés.
 
 > [!METHODE]
-> Distinguer conscience de soi et connaissance des causes : l'illusion de la liberté naît de cette dissociation.
+> Distinguer le renvoi ponctuel au livre III à propos de l'aide à autrui du renvoi final, plus large, aux conséquences de toute la deuxième partie.
 
 > [!PIEGE]
-> Ne pas croire que Spinoza nie le témoignage de l'expérience : il l'explique, il ne le nie pas.
+> L'égalité d'âme devant la fortune n'autorise pas l'inaction. Les deux derniers usages de la doctrine demandent d'agir avec les autres et sur les conditions de la vie commune.
 
 ### Q7 — Spinoza, *Éthique*, Troisième Partie, Préface (trad. B. Pautrat, p. 209-211, de « Pour la plupart, ceux qui ont écrit… » jusqu'à « … la seule contemplation nous délecte »)
 
 > [!INDICATION]
-> Que reproche Spinoza à la plupart de ceux qui ont écrit sur les affections humaines avant lui ?
+> Que reproche Spinoza à la plupart de ceux qui ont écrit sur les affects humains avant lui ?
 
 > [!INDICATION]
-> Avec quelle méthode propose-t-il de traiter les actions et les appétits humains, et quel plaisir conclut le passage ?
+> Pourquoi la géométrie paraît-elle d'abord déplacée ? Identifier le terme de la comparaison auquel se rapporte « … la seule contemplation nous délecte ».
 
-Rappel de cours : la préface du livre III annonce la méthode géométrique appliquée aux actions humaines : les passions suivent nécessairement de la nature humaine, comme les figures de la géométrie suivent de leurs définitions. Seule la contemplation de la nécessité des choses procure une joie stable.
+**Rappel de cours** — Le livre III étudie l'origine et la nature des affects. Un affect peut être une action ou une passion selon que nous sommes ou non la cause adéquate de ce qui se produit en nous (III, définition III).
 
 #### Solution
 
-« Pour la plupart, ceux qui ont écrit… » sur les affections et sur la conduite des hommes ont traité celles-ci comme des vices, des maladies ou des accidents contraires à la nature ; ils ont écrit des satires au lieu d'une éthique, et ils ont décrit les hommes non tels qu'ils sont, mais tels qu'ils voudraient qu'ils fussent. À l'inverse, Spinoza annonce qu'il traitera des actions et des appétits humains comme la géométrie traite des lignes, des surfaces et des solides : il en montrera la nécessité, en les déduisant de la nature humaine comme des conséquences de définitions et de causes. Rien dans la conduite des hommes n'est contre nature : les passions suivent nécessairement de notre constitution, au même titre que les figures géométriques suivent de leurs définitions. Le passage se conclut sur la seule joie qui soit stable : la contemplation de la nécessité des choses (« … la seule contemplation nous délecte »), qui fonde l'amour intellectuel de Dieu. Enjeu : connaître les passions, c'est déjà commencer à les dominer ; la liberté ne s'obtient pas en niant les affects, mais en les comprenant.
+*En quoi le projet d'une étude géométrique des affects s'oppose-t-il à la manière dont la plupart des prédécesseurs de Spinoza ont traité des conduites humaines ?*
+
+La plupart de ceux qui ont écrit sur les affects supposent que l'homme forme un empire dans un empire. Ils lui accordent le pouvoir absolu de déterminer ses actes et voient dans son inconstance un vice qui troublerait la nature. Dès lors, ils se lamentent, raillent ou condamnent. Attribuer l'impuissance humaine à un défaut de l'homme laisse pourtant sa cause inexpliquée.
+
+Spinoza reconnaît la valeur des conseils de ses prédécesseurs. Mais il reste à déterminer la nature et la force des affects et la puissance effective de l'esprit sur eux. Descartes a cherché à les expliquer par leurs premières causes. En maintenant l'idée d'une maîtrise absolue, il laisse précisément en question l'étendue de cette puissance.
+
+Comment démontrer à la manière des géomètres ce que les moralistes déclarent contraire à la raison ? Une conduite déraisonnable peut être parfaitement intelligible. Les lois selon lesquelles les choses se produisent et se transforment sont partout les mêmes. Une seule méthode convient donc à leur connaissance. **La haine, la colère et l'envie ont des causes déterminées et des propriétés aussi dignes d'étude que celles des choses dont la contemplation nous plaît.** La comparaison finale étend l'enquête aux affects qui nous répugnent.
 
 > [!METHODE]
 > Lire une préface comme un programme : repérer la critique des prédécesseurs, la méthode annoncée et l'enjeu.
@@ -156,86 +202,116 @@ Rappel de cours : la préface du livre III annonce la méthode géométrique app
 > [!PIEGE]
 > Ne pas réduire les passions à des vices : pour Spinoza, elles sont nécessaires et objet de science, non de seule réprobation.
 
-### Q8 — Spinoza, *Éthique*, Quatrième Partie, Corollaire I, Corollaire II et Scolie de la Proposition XXXV (trad. B. Pautrat, p. 409-411, de « COROLLAIRE I – Il n'y a pas de singulier… » jusqu'à « … plutôt que ceux des bêtes »)
+### Q8 — Spinoza, *Éthique*, Quatrième Partie, Corollaire I, Corollaire II et Scolie de la Proposition XXXV (trad. B. Pautrat, p. 409-411, de « COROLLAIRE I – Il n'y a pas de singulier… » jusqu'à « … plutôt que ceux des bêtes. »)
 
 > [!INDICATION]
 > Quelle est la thèse de la proposition XXXV du livre IV, et que concluent les deux corollaires ?
 
 > [!INDICATION]
-> Quels deux régimes la scolie oppose-t-elle (raison contre passions), et à quoi rapporte-t-elle la comparaison des secours des bêtes ?
+> Repérer ce que compare le premier corollaire, puis la réserve introduite par le scolie. Sur quoi porte exactement la comparaison finale avec les bêtes ?
 
-Rappel de cours : le livre IV traite de la vie sous la conduite de la raison. Proposition XXXV : rien n'est plus utile à l'homme que l'homme ; corollaires : il n'y a pas de singulier dans la nature, et chacun doit rechercher l'utile de l'homme, c'est-à-dire la société. La scolie oppose la raison (secours mutuel) aux passions (chacun nuisible aux autres) et compare la société civile à l'instinct grégaire des bêtes.
+**Rappel de cours** — La proposition XXXV du livre IV établit que les hommes s'accordent toujours et nécessairement en nature dans la seule mesure où ils vivent sous la conduite de la raison. En IV, définition VIII, la vertu humaine se définit par la puissance d'agir suivant les lois de sa propre nature.
 
 #### Solution
 
-Le livre IV traite de la vie humaine sous la conduite de la raison. La proposition XXXV affirme que rien n'est plus utile à l'homme que l'homme : la conservation et la perfection de chacun passent par l'union avec les autres, car nul ne se suffit à soi. Le corollaire I en conclut qu'il n'y a pas de singulier dans la nature — aucun individu n'existe isolément, tout mode est partie du tout. Le corollaire II commande à chacun de rechercher ce qui est utile à l'homme, c'est-à-dire la société des hommes. La scolie développe cette thèse en opposant deux régimes : sous la conduite de la raison, chaque homme est pour un autre le plus grand des secours, tandis que sous l'empire des passions chacun est pour un autre un fléau ; et les secours que les hommes se prêtent, organisés par la raison, les lois et l'État, l'emportent de beaucoup sur ceux des bêtes (« … plutôt que ceux des bêtes »), qui ne vivent en troupeau que par instinct. Leçon : la société civile, fondée sur la raison, réalise ce que la nature humaine exige de plus haut.
+*Comment la recherche par chacun de son utile propre peut-elle rendre les hommes aussi utiles que possible les uns aux autres ?*
+
+Le premier corollaire de IV, XXXV classe les choses singulières selon leur utilité pour l'homme. Plus une chose s'accorde avec notre nature, plus elle nous est utile (IV, XXXI, corollaire). Or un autre homme partage notre nature et, dans la mesure où il vit sous la conduite de la raison, s'accorde nécessairement avec nous. Aucune chose singulière ne nous est donc plus utile qu'un homme guidé par la raison.
+
+Le second corollaire en tire une conséquence paradoxale. Plus chacun recherche ce qui lui est véritablement utile et s'efforce de se conserver, plus il manifeste de vertu (IV, XX), donc de puissance pour agir selon les lois de sa nature. Il vit d'autant plus sous la conduite de la raison. **C'est en recherchant le plus efficacement son propre utile que chacun est le plus utile aux autres.** La recherche du profit immédiat sous l'effet de l'envie ne satisfait pas à cette condition.
+
+Le scolie en appelle à l'expérience. On dit communément que l'homme est un dieu pour l'homme. Pourtant, les hommes vivent rarement selon la raison et se rendent souvent la vie pénible. Même alors, la vie commune offre plus d'avantages que de dommages. L'entraide facilite la satisfaction des besoins et seule l'union des forces permet d'écarter certains périls. Aux satiriques, aux théologiens et aux mélancoliques tentés de dénigrer l'humanité, Spinoza oppose cette expérience. Il ajoute que les actes humains méritent davantage notre étude que ceux des bêtes.
 
 > [!METHODE]
-> Articuler proposition, corollaires et scolie : la scolie illustre la thèse par le contraste entre les deux régimes de vie.
+> Suivre deux raisonnements distincts. Les corollaires établissent les conditions de l'utilité mutuelle maximale. Le scolie examine ce qui reste vrai quand ces conditions sont rarement réunies.
 
 > [!PIEGE]
-> Ne pas confondre « il n'y a pas de singulier dans la nature » avec l'inexistence des individus : le corollaire signifie qu'aucun n'existe isolé du tout.
+> Lire jusqu'au bout la phrase ouverte par « Il n'y a pas de singulier… ». La négation porte sur le comparatif d'utilité. Elle laisse intacte l'existence des individus.
 
 ### Q9 — Spinoza, *Éthique*, Quatrième Partie, Scolie II de la Proposition XXXVII (trad. B. Pautrat, p. 417-419, de « Chacun existe par le souverain droit… » jusqu'à « … est tenu d'obéir à la Cité »)
 
 > [!INDICATION]
-> Que signifie « chacun existe par le souverain droit de la Nature » : jusqu'où s'étend le droit naturel de chacun dans l'état de nature ?
+> Que permet le droit naturel à chacun ? Que se passerait-il si tous vivaient sous la conduite de la raison ?
 
 > [!INDICATION]
 > Comment naît la Cité, quel droit détient-elle sur les citoyens, et d'où vient l'obligation d'obéir ?
 
-Rappel de cours : dans le scolie II de IV.37, Spinoza fonde le droit politique : le droit naturel de chacun égale sa puissance ; par le pacte social, les individus transfèrent leur droit à la Cité, qui détient dès lors un droit souverain ; d'où l'obligation pour chaque citoyen d'obéir à la Cité.
+**Rappel de cours** — Le droit naturel de chacun s'étend aussi loin que sa puissance. Pour comprendre le passage à l'état civil, rapprocher le besoin d'entraide (IV, XXXV, scolie) de la condition à laquelle un affect peut être contrarié (IV, VII).
 
 #### Solution
 
-Le second scolie de la proposition XXXVII du livre IV fonde la souveraineté de l'État. « Chacun existe par le souverain droit de la Nature… » : dans l'état de nature, le droit de chacun s'étend aussi loin que sa puissance, et chacun fait nécessairement ce que sa nature lui dicte, sans être tenu envers personne. Mais cette condition, où chacun est exposé à la violence et aux passions des autres, est misérable et contraire à la raison. Les hommes conviennent donc de remettre leur droit entre les mains de la Cité, qui exerce dès lors sur toutes choses un droit souverain égal à toute sa puissance. De là suit que chacun est tenu d'obéir à la Cité (« … est tenu d'obéir à la Cité ») : l'obligation politique naît du pacte par lequel les individus, pour vivre en sécurité sous la raison, ont transféré au souverain le soin de la chose commune. Le droit de la Cité n'est ainsi que la somme des droits naturels des citoyens, concentrée entre les mains du souverain.
+*Comment le droit souverain de la Cité se fonde-t-il sur le droit naturel de chacun, et pourquoi chaque citoyen est-il tenu de lui obéir ?*
+
+Dans le second scolie de IV, XXXVII, le droit naturel de chacun s'étend aussi loin que sa puissance. Chacun agit selon la nécessité de sa nature. Il estime le bon et le mauvais d'après son propre intérêt, protège ce qu'il aime et se venge du tort subi. Si tous vivaient selon la raison, chacun pourrait exercer son droit sans dommage pour autrui. Or les passions opposent ceux-là mêmes qui ont besoin de s'entraider.
+
+Pour vivre en sécurité, les hommes doivent renoncer à exercer eux-mêmes leur droit de juger et de se venger, et se garantir mutuellement qu'ils ne se nuiront pas. Comment des êtres aussi changeants rendraient-ils cette assurance crédible ? Seul un affect contraire et plus fort peut contenir un affect (IV, VII). Ainsi, la crainte d'un dommage plus grand peut retenir celui qui s'apprête à nuire (III, XXXIX).
+
+La société se réserve donc le droit de juger du bon et du mauvais et d'exercer la vengeance. Elle fixe une règle commune et fait respecter ses lois en menaçant de sanctions ceux que la raison seule ne suffit pas à retenir. Cette société, dotée de lois et du pouvoir de se conserver, est la Cité. Ceux que protège son droit sont les citoyens.
+
+**Dans l'état de nature, chacun est seul juge de son utile et aucune loi commune ne permet de concevoir le péché.** Celui-ci devient concevable dans l'état civil, où le consentement commun fixe le bon et le mauvais et où chacun est tenu d'obéir à la Cité.
 
 > [!METHODE]
-> Pour un texte politique de Spinoza, reconstruire la chaîne : droit naturel (égal à la puissance) → état de nature → pacte → souveraineté → obligation d'obéir.
+> Distinguer le besoin d'une garantie mutuelle, le moyen de la rendre efficace et la règle qui rend l'obéissance exigible.
 
 > [!PIEGE]
-> Ne pas confondre état de nature et état civil : le droit naturel ne disparaît pas, il est transféré au souverain.
+> La crainte explique comment la loi peut l'emporter sur un désir de nuire. L'obligation suppose, elle, qu'une règle commune ait été instituée.
 
-### Q10 — Spinoza, *Éthique*, Cinquième Partie, Proposition XX, Scolie (trad. B. Pautrat, p. 529-531, de « Mais pour qu'on comprenne mieux… » jusqu'à « … concerne cette vie présente »)
-
-> [!INDICATION]
-> Quelle est la thèse de la proposition XX du livre V sur la béatitude et la vertu ?
+### Q10 — Spinoza, *Éthique*, Cinquième Partie, Proposition XX, Scolie (trad. B. Pautrat, p. 529-531, de « Mais pour qu'on comprenne mieux… » jusqu'à « … Concerne cette vie présente »)
 
 > [!INDICATION]
-> En quel sens le scolie dit-il que la récompense de la vertu « concerne cette vie présente » : quels biens accompagnent dès ici-bas l'homme vertueux ?
+> Relever les deux comparaisons qui permettent de dire qu'un affect est grand. Quelles puissances faut-il ensuite mettre en rapport ?
 
-Rappel de cours : au livre V, la proposition XX affirme que la béatitude n'est pas le prix de la vertu, mais la vertu même. Le scolie précise que cette récompense est immanente et concerne la vie présente : paix de l'âme, sécurité, estime des autres ; les biens de fortune parviennent au sage comme par surcroît.
+> [!INDICATION]
+> Comparer deux esprits ayant autant d'idées inadéquates. Quel rôle le changement d'objet de l'amour joue-t-il dans la suite du raisonnement ?
+
+**Rappel de cours** — Selon la proposition XX du livre V, l'amour envers Dieu échappe à l'envie et à la jalousie. Il se renforce à mesure que nous imaginons davantage d'hommes unis à Dieu par le même amour. Au début du scolie, Spinoza récapitule les remèdes aux affects. L'extrait commence après cette énumération.
 
 #### Solution
 
-La proposition XX du livre V affirme que la béatitude n'est pas le prix de la vertu, mais la vertu même. « Mais pour qu'on comprenne mieux… », le scolie précise en quoi consiste cette récompense : elle n'est pas un salaire différé, versé dans une autre vie, et elle ne consiste pas dans des biens extérieurs. Elle est immanente à la vertu, qui est sa propre joie, parce qu'elle consiste dans la connaissance vraie et dans l'amour intellectuel de Dieu. Et cette récompense « concerne cette vie présente » : dès ici-bas, l'homme vertueux jouit de la paix de l'âme, de la sécurité, de l'estime et de l'amitié des autres, tandis que le méchant est tourmenté par la crainte, la haine et le remords ; les biens de fortune parviennent au sage comme par surcroît, et non comme le prix de sa vertu. Leçon : la morale de Spinoza n'est ni intéressée ni fondée sur la crainte — le bonheur véritable est la connaissance même de la nécessité divine.
+*Comment la connaissance peut-elle réduire l'emprise des passions dans la vie présente alors même que l'esprit conserve des idées inadéquates ?*
+
+Pour comprendre ce que l'esprit peut sur les affects, Spinoza demande d'abord ce que signifie leur grandeur. Nous comparons soit deux hommes inégalement dominés par le même affect, soit deux affects qui meuvent inégalement un même homme. La force d'une passion se mesure en rapportant la puissance de sa cause extérieure à la nôtre (IV, V).
+
+Or la puissance propre de l'esprit consiste à connaître. Il agit dans la mesure où ses idées sont adéquates et pâtit dans la mesure où elles sont inadéquates. Deux esprits peuvent avoir autant d'idées inadéquates et différer profondément. Chez l'un, elles forment la plus grande part de sa vie mentale. Chez l'autre, les idées adéquates prédominent et caractérisent davantage son activité. La part relative des passions peut donc diminuer sans que toutes disparaissent.
+
+L'amour en fournit l'épreuve. Nous nous inquiétons de ce que nous aimons. Un attachement excessif à une chose changeante dont nous ne pouvons nous assurer la possession nous expose à l'anxiété, aux soupçons et aux inimitiés. La connaissance claire et distincte, surtout celle du troisième genre qui a pour fondement la connaissance de Dieu, réduit la place des passions. Elle engendre aussi l'amour de Dieu, objet immuable et éternel dont la jouissance nous est assurée. Cet amour échappe ainsi à l'inquiétude de perdre ce qu'on aime. Il peut croître jusqu'à occuper la plus grande part de l'esprit.
+
+**Le pouvoir de comprendre se mesure ainsi à la place que l'activité de l'esprit gagne sur la passivité.** La mention de la vie présente clôt l'étude de ce pouvoir dans les conditions de l'existence corporelle.
 
 > [!METHODE]
-> Distinguer la thèse (béatitude = vertu) de sa conséquence (récompense immanente, présente) : ne pas chercher un bonheur après la mort.
+> Rapprocher le critère donné au début et la conclusion. Comment la croissance d'un amour peut-elle modifier le poids relatif des autres affects ?
 
 > [!PIEGE]
-> Ne pas faire de la vertu un moyen en vue d'une récompense extérieure : ce serait manquer l'immanence de la béatitude.
+> La formule qui identifie la béatitude à la vertu appartient à V, XLII. Dans le scolie de V, XX, l'enjeu est de préciser la portée des remèdes aux affects.
 
-### Q11 — Spinoza, *Éthique*, Cinquième Partie, Proposition XXXVI, Démonstration, Corollaire et Scolie (trad. B. Pautrat, p. 549-550, de « PROPOSITION XXXVI – L'amour intellectuel de l'Esprit… » jusqu'à « … dépendre de Dieu »)
+### Q11 — Spinoza, *Éthique*, Cinquième Partie, Proposition XXXVI, Démonstration, Corollaire et Scolie (trad. B. Pautrat, p. 549-550, de « PROPOSITION XXXVI – L'amour intellectuel de l'Esprit… » jusqu'à « … dépendre de Dieu. »)
 
 > [!INDICATION]
 > Quelle thèse énonce la proposition XXXVI sur l'amour intellectuel de l'Esprit envers Dieu ?
 
 > [!INDICATION]
-> Quel corollaire en découle pour l'amour de Dieu envers les hommes, et quelle conséquence la scolie tire-t-elle pour notre salut ?
+> Quel est le sujet de l'acte de contemplation à chacune des étapes de la démonstration ? Comparer ensuite les deux voies par lesquelles l'esprit connaît sa dépendance à l'égard de Dieu.
 
-Rappel de cours : au livre V, la proposition XXXVI affirme que l'amour intellectuel de l'Esprit envers Dieu est une partie de l'amour infini que Dieu se porte à lui-même ; le corollaire en conclut que Dieu aime les hommes du même amour ; la scolie ajoute que notre salut ne dépend que de Dieu, non des biens de fortune.
+**Rappel de cours** — Du troisième genre de connaissance naît une joie accompagnée de l'idée de Dieu comme cause (V, XXXII et corollaire). La proposition XXXV établit que Dieu s'aime lui-même d'un amour intellectuel infini.
 
 #### Solution
 
-La proposition XXXVI du livre V énonce que l'amour intellectuel de l'Esprit envers Dieu — cet amour nécessaire et éternel par lequel l'esprit connaît Dieu et s'unit à lui — est une partie de l'amour infini dont Dieu s'aime lui-même. La démonstration établit que l'esprit, en tant qu'il participe de la nature divine, aime Dieu nécessairement, et que cet amour est un mode fini de l'amour que Dieu se porte à lui-même en tant que cause de soi. Le corollaire en conclut que Dieu aime les hommes du même amour intellectuel, identique à celui que les hommes lui portent en le connaissant : aimer Dieu et être aimé de Dieu, c'est une seule et même chose. La scolie en tire la conséquence dernière : notre salut, notre béatitude, ne dépend que de Dieu (« … dépendre de Dieu »), c'est-à-dire de la connaissance de la nécessité divine, et non des biens de fortune qui échappent à notre puissance. Le sage, uni à Dieu par l'amour intellectuel, possède un bien éternel que rien ne peut lui ravir.
+*En quoi l'amour intellectuel de l'Esprit envers Dieu est-il une partie de l'amour infini que Dieu se porte à lui-même, et comment cet amour peut-il constituer notre liberté ?*
+
+La proposition XXXVI du livre V énonce que l'amour intellectuel de l'Esprit envers Dieu est une partie de l'amour infini dont Dieu s'aime lui-même. Le mot *partie* s'éclaire par la restriction décisive de l'énoncé. Il s'agit de ce même amour en tant qu'il s'explique par l'essence de l'esprit humain considérée sous l'aspect de l'éternité.
+
+La démonstration part de la joie que donne la connaissance intuitive. Cette joie, accompagnée de l'idée de Dieu comme cause, est l'amour intellectuel. Comme il suit d'idées adéquates, cet amour est une action de l'esprit (III, III et V, XXXII, corollaire). L'esprit se contemple lui-même en concevant Dieu comme sa cause. Or l'esprit humain est un mode de la pensée divine et son activité de connaître s'explique par Dieu en tant qu'il constitue l'essence de cet esprit (I, XXV, corollaire et II, XI, corollaire). Dans cet acte, Dieu se contemple donc lui-même avec l'idée de lui-même. On retrouve, à la mesure de l'esprit humain, l'amour établi en V, XXXV.
+
+Le corollaire en conclut que Dieu, en s'aimant, aime les hommes. **L'amour de Dieu pour les hommes et l'amour intellectuel de l'esprit pour Dieu sont un seul et même amour.** Le scolie situe dans cet amour constant et éternel notre salut, notre béatitude ou notre liberté. Spinoza rapproche la gloire dont parlent les Écritures de la satisfaction intérieure, puisque cette joie s'accompagne de l'idée de soi. Il hésite à parler de joie à propos de Dieu, dont la perfection infinie ne saurait augmenter.
+
+Enfin, si l'essence de notre esprit consiste à connaître et si Dieu fonde cette connaissance, notre esprit dépend continûment de Dieu pour son essence et son existence. La première partie l'avait déjà démontré pour toute chose. La connaissance intuitive nous affecte davantage, car nous saisissons cette dépendance à partir de l'essence singulière de notre propre esprit, dans l'acte même où il est actif et libre.
 
 > [!METHODE]
-> Suivre la proposition, la démonstration et le corollaire jusqu'à la conséquence existentielle de la scolie.
+> Suivre le passage de l'esprit qui se contemple à Dieu qui se contemple. À la fin du scolie, distinguer la validité de la démonstration générale et la force avec laquelle la connaissance du singulier nous affecte.
 
 > [!PIEGE]
-> Ne pas confondre l'amour intellectuel de Dieu avec un amour passionnel ou intéressé : il est nécessaire, éternel, et identique à l'amour que Dieu se porte à lui-même.
+> Le corollaire formule une identité. Imaginer que Dieu répond à l'amour humain par un second sentiment réintroduirait une attente de réciprocité étrangère à l'amour intellectuel.
 
 ## Bilan
 
-Méthode à retenir pour l'oral de philosophie : situer l'extrait dans l'*Éthique* (livre, proposition, statut du passage — scolie, appendice, préface), dégager la thèse et la problématique, conduire l'explication en suivant l'ordre de la démonstration (principes invoqués, objection réfutée, conséquence tirée), conclure en élargissant vers l'enjeu du livre ; répondre aux questions du jury par des repères précis du système. Notions à revoir : substance, attribut, mode, cause immanente et nécessité (livre I) ; conatus, affects, volonté déterminée et illusion de la liberté (livre II) ; méthode géométrique des passions (livre III) ; utilité de l'homme pour l'homme, droit naturel, pacte et souveraineté (livre IV) ; béatitude et amour intellectuel de Dieu (livre V). Sujets voisins : les oraux des autres journées du concours (notamment l'option du 16 juin 2026), qui proposent d'autres passages de l'*Éthique* sur les mêmes notions.
+Méthode à retenir pour l'oral de philosophie : situer l'extrait dans l'*Éthique* (livre, proposition, statut du passage — scolie, appendice, préface), dégager la thèse et la problématique, conduire l'explication en suivant l'ordre de la démonstration (principes invoqués, objection réfutée, conséquence tirée), conclure en élargissant vers l'enjeu du livre ; répondre aux questions du jury par des repères précis du système. Notions à revoir : substance, attribut, mode, cause immanente et nécessité (livre I) ; notions communes et universaux, volonté et jugement (livre II), étude géométrique des affects et *conatus* (livre III), utilité mutuelle, droit naturel et état civil (livre IV), puissance de l'esprit, béatitude et amour intellectuel de Dieu (livre V). Sujets voisins : l'oral d'option du 16 juin 2026 propose d'autres passages de l'*Éthique* sur les mêmes notions.
