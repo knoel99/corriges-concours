@@ -4,31 +4,35 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de **contraction de texte** de la filière **ECE** du concours **BCE**, session **2021**, **code sujet 303**, conçue par **HEC Paris** : le dossier comporte **un seul texte** à contracter.
 
-**Consignes** (code 303, rappelées du corrigé de la même épreuve déposé dans ce dépôt, session 2019 ; à re-vérifier sur la page 1 du PDF original) : contraction en **400 mots avec une tolérance de 5 %**, soit entre $380$ et $420$ mots ; copie **impersonnelle**, entièrement rédigée, **jalonnée tous les 50 mots** (`(50)`, `(100)`…), terminée par la ligne `*(N mots)*` ; **durée 3 heures**.
+Le sujet du 4 mai 2021 accorde **3 heures** pour résumer le texte en **400 mots avec une tolérance de 5 %**, soit entre $380$ et $420$ mots. La copie, **impersonnelle** et entièrement rédigée, doit faire ressortir les idées essentielles et leurs articulations. Indiquer le décompte **tous les 50 mots** (`(50)`, `(100)`…) et le nombre total de mots en fin de copie.
 
 **Gestion du temps** (pour 3 h) : environ 45 min de lecture analytique, 30 min de plan et de répartition des mots, 75 min de rédaction, 30 min de relecture du sens et du décompte.
 
 **Difficulté** : la contraction pénalise la paraphrase et la juxtaposition d’exemples ; elle récompense la reformulation de la thèse et des articulations logiques, et un décompte exact.
 
-**Limite de la source** : `sujet.txt` (166 octets) ne contient que la page de garde (code 303, « Tournez la page S.V.P. », cartouche « IMPRIMERIE NATIONALE – 21 1238 – D’après documents fournis ») ; le PDF (5 389 081 octets) est un binaire non extractible avec les outils de lecture seule de cette session (pas d’exécution, pas d’OCR). Le texte à contracter n’est **pas lisible** : ce guide donne donc la **méthode complète** et les éléments déductibles, sans rien inventer (la limite est signalée dans la revue). Le plan proposé ci-dessous est un plan de travail possible, non imposé.
+Du premier jour d’école à l’entrée du professeur dans un amphithéâtre, Georges Gusdorf interroge ce qui se joue entre maître et élèves avant même que la leçon commence. Le plan proposé ci-dessous est un plan de travail possible, non imposé.
 
 ## Analyse du dossier
 
-### Document 1 — Auteur, titre et date non lisibles ici (texte source non extractible)
+### Document 1 — Georges Gusdorf, *Pourquoi des professeurs ?*, « La fonction enseignante » (1963)
 
 > [!INDICATION]
-> Un dossier de contraction ne comporte qu’un seul document ; la référence imprimée en tête de sujet (auteur, titre, source, nombre de mots du texte) se vérifie d’abord sur le PDF original.
+> À quelle condition le livre du maître ou une émission de radio pourraient-ils remplacer tout professeur ? Observer le ton sur lequel sont vantées les économies possibles.
 
 > [!INDICATION]
-> Ici, `sujet.txt` se réduit à la page de garde et le PDF est un binaire non extractible en lecture seule : aucune lecture du texte n’est possible sans exécution ni OCR.
+> Rapprocher les larmes de l’enfant du temps d’arrêt du professeur devant la porte de l’amphithéâtre. Qu’ont en commun ces deux moments ?
 
 #### Solution
 
-Le dossier se réduit à un seul texte, dont la référence (auteur, titre, date) figure normalement en première page du sujet imprimé ; elle n’est pas extractible dans cette session. Restent vérifiables : le code 303, la session 2021, la filière ECE, l’épreuve conçue par HEC, le cartouche « IMPRIMERIE NATIONALE – 21 1238 », les consignes de longueur et de forme. La thèse, le mouvement de l’argumentation, les notions-clés, le ton et le genre du texte ne sont pas déductibles d’une page illisible : rien n’est inventé ici.
+Dans cet essai (*Pourquoi des professeurs ?*, Paris, Payot, 1963, p. 40-49), Gusdorf pousse ironiquement à sa limite une conception de l’enseignement fondée sur la répétition. Si elle était juste, une voix enregistrée suffirait. Pour comprendre ce qui exige la présence du maître, il revient à la première classe, où presque aucun savoir ne se transmet et où pourtant une vie change.
+
+Le regard échangé à chaque rentrée engage à la fois l’autorité du professeur et la confiance de la classe. La portée de ce dialogue se révèle ensuite du côté du maître, qui s’interroge à son tour. Même silencieuse, la rencontre peut amener chacun à se découvrir. C’est ce qui subsiste quand les connaissances scolaires s’effacent.
 
 ## Problématique
 
@@ -37,69 +41,101 @@ Le dossier se réduit à un seul texte, dont la référence (auteur, titre, date
 
 #### Solution
 
-Non déductible ici, le texte étant illisible. Méthode : au brouillon, noter la question à laquelle le texte répond (hors décompte des mots, sous la forme « … ? ») ; la contraction épouse ensuite cette question sans la citer dans la copie.
+**Comment le dialogue entre maître et élèves peut-il conduire chacun à se découvrir au-delà des savoirs transmis ?**
+
+Cette question relie le dialogue posé dès la première phrase à la découverte de soi qui clôt le texte. Elle explique pourquoi le premier regard compte autant que les paroles échangées. Dans le corrigé brut, elle sert de repère de lecture et reste hors du décompte. La copie commence directement par la réponse.
 
 ## Plan détaillé
 
 La contraction suit **l’ordre et le mouvement du texte**, découpé en deux ou trois parties ; la répartition des 400 mots est proportionnée à l’importance de chaque mouvement.
 
-| Mouvement | Contenu attendu | Mots visés (exemple de répartition) |
-|---|---|---:|
-| I | thèse et amorce du texte | 150 |
-| II | développement et exemples | 150 |
-| III | bilan et dernière idée du texte | 100 |
+| Mouvement | Passage du sujet et idée directrice | Mots | Cumul |
+|---|---|---:|---:|
+| I | P. 1-2, jusqu’au souvenir de la première classe. Une initiation que les diplômes ne mesurent pas. | 130 | 130 |
+| II | P. 2-3, de chaque nouvelle rentrée au premier commandement. La classe reconnaît ou refuse l’autorité du maître. | 120 | 250 |
+| III | P. 4-5, de la parole collective à la conclusion. La rencontre engage chacun à se connaître. | 150 | 400 |
 
-Le découpage exact dépend du texte lu ; le tableau ci-dessus illustre la méthode (400 mots au total).
+Les trois passages rédigés ci-dessous forment la contraction du corrigé brut. Le décompte se poursuit d’un mouvement à l’autre.
 
-### Partie I — Premier mouvement du texte (thèse et amorce)
+### Partie I — Que découvre l’enfant le premier jour d’école ?
 
 > [!INDICATION]
 > Repérer la thèse dès les premières lignes et la reformuler en une seule phrase, sans citation.
 
 > [!INDICATION]
-> Pour chaque exemple de ce mouvement, noter sa fonction : illustre-t-il, nuance-t-il, s’oppose-t-il ?
+> Pour chaque exemple de ce mouvement, noter sa fonction. Comparer ce que saurait un enfant capable d’apprendre en dormant à ce que vit réellement l’écolier le premier matin.
 
 #### Solution
 
-- **I.1 — Thèse** : une phrase reformulée, à la troisième personne, qui rend la question du texte et sa réponse.
-- **I.2 — Exemples** : conservés s’ils portent l’argument, réduits à leur idée sinon.
-- *Transition* : reprendre le connecteur logique du texte (or, mais, ainsi, en sorte que…).
+- **I.1 — Deux monologues.** La radio suffit à condenser les exemples du manuel, de l’enregistrement et de l’Horloge parlante. L’exclamation sur les économies conserve l’ironie de Gusdorf.
+- **I.2 — La valeur des diplômes.** Concéder leur importance sociale permet de distinguer la réussite aux examens de l’expérience éducative. Un enfant qui assimilerait ses manuels en dormant pourrait réussir ses examens sans avoir vécu cette expérience.
+- **I.3 — Le seuil de l’école.** L’enfant quitte la sécurité familiale. Son émotion, la satisfaction des parents et les soucis pratiques du maître empêchent de mesurer la portée de cette première transformation.
+- *Transition.* Le souvenir s’efface, mais la scène se rejoue chaque année.
 
-### Partie II — Deuxième mouvement (développement)
+**Passage rédigé (130 mots)**
+
+Tout enseignement commence par un dialogue. Pourtant, la plupart des théories pédagogiques le réduisent à deux monologues successifs, celui du maître et celui de l’élève qui récite. À ce compte, quelle économie si l’on confiait à un seul professeur le soin d’instruire par radio des générations entières ! (50) Certes, les examens récompensent la restitution fidèle des connaissances acquises. Mais assimiler un manuel en dormant ruinerait toute éducation. Quelle que soit la valeur sociale des diplômes, l’essentiel échappe aux programmes.
+
+Au terme de sa première matinée de classe, l’enfant rentre chez lui transformé, sans avoir rien appris. (100) Loin du foyer protecteur, il découvre un monde où il devra apprendre à se connaître et à comprendre autrui. L’émotion puis la routine masquent la portée de cette initiation.
+
+### Partie II — Comment l’autorité du maître se forme-t-elle ?
 
 > [!INDICATION]
-> Suivre la progression logique du texte plutôt que le découpage en paragraphes si le texte en change.
+> Suivre la progression logique du texte. Qu’est-ce qui change lorsque les élèves peuvent comparer plusieurs professeurs ?
 
 > [!INDICATION]
 > Quand les exemples se multiplient, n’en garder que ceux qui servent la thèse et fondre les autres dans une formule générale.
 
 #### Solution
 
-- **II.1 — Idées directrices** : une phrase par articulation logique, dans l’ordre du texte.
-- **II.2 — Exemples** : leur fonction argumentative, pas leur récit.
-- *Transition* : marquer le tournant du raisonnement.
+- **II.1 — Un accord tacite.** Le jeune enfant respecte d’abord le maître en vertu de sa fonction. Par la suite, le degré d’autorité que les élèves lui accordent règle les rapports dans la classe et conditionne les apprentissages.
+- **II.2 — Les limites de la méthode.** Comparer l’efficacité d’un même procédé selon que le professeur est respecté ou chahuté. La théorie suppose une classe et un maître moyens qui n’existent pas. Elle fournit après coup des explications ou des excuses.
+- **II.3 — Le premier ordre.** Le grade du jeune officier ne lui garantit aucune obéissance effective. Le premier ordre exécuté établit un précédent. La comparaison conserve la force de l’anecdote sans reprendre le récit à la première personne.
+- *Transition.* Une fois l’autorité établie, il reste à comprendre ce que les élèves attendent de celui qui parle.
 
-### Partie III — Dernier mouvement (bilan du texte)
+**Passage rédigé (120 mots)**
+
+Or, à chaque rentrée, maître et élèves se dévisagent avec inquiétude. De ce premier échange silencieux dépend leur avenir commun. (150) Le prestige initial de la fonction cède bientôt devant le jugement des élèves. L’autorité qu’ils accordent ou refusent au maître influe autant sur sa parole que sur leur écoute. Les meilleures méthodes échouent si la classe le chahute, tandis que les plus rudimentaires réussissent quand elle le respecte. (200)
+
+Les théories pédagogiques, fondées sur des moyennes fictives, expliquent après coup succès et échecs sans guère les prévoir. Comme le jeune officier donnant son premier ordre, le maître doit vaincre son appréhension et obtenir du groupe une obéissance que son titre ne garantit pas. Ce premier succès engage l’avenir. (250)
+
+### Partie III — Pourquoi chaque leçon engage-t-elle le maître autant que les élèves ?
 
 > [!INDICATION]
-> La conclusion du texte se retrouve souvent dans ses dernières lignes ; la reformuler sans la recopier.
+> Comparer la liberté du public d’un orateur à la confiance que l’enfant place dans le maître. À quoi les élèves rendent-ils hommage en se levant ?
+
+> [!INDICATION]
+> La conclusion du texte se retrouve dans ses dernières lignes. Distinguer ce que les horaires rendent possible de ce qu’ils garantissent.
 
 #### Solution
 
-- **III.1 — Bilan** : la réponse du texte à sa question, reformulée.
-- **III.2 — Ouverture** : la dernière idée du texte, s’il en a une.
+- **III.1 — Une exigence impossible.** La classe participe à la parole qui doit la former. Investi par l’enfant du prestige autrefois réservé aux parents, le maître est censé dire toujours vrai alors qu’il se sait faillible. Le rituel du lever exprime une attente de sagesse et de culture qui dépasse toute discipline.
+- **III.2 — Une épreuve partagée.** L’inquiétude du professeur devant l’amphithéâtre répond aux larmes de l’enfant. De la formule de Hofmannsthal, retenir que la rencontre peut transformer chacun. Le recours à Heidegger précise pourquoi l’interrogation est métaphysique. Celui qui pose la question se trouve lui-même mis en question.
+- **III.3 — Ce qui demeure.** Les horaires assurent la cohésion de l’école et donnent au maître et à l’élève l’occasion de se rencontrer. Cette rencontre reste incertaine. L’éducation peut même se poursuivre sans enseignement, et la conscience de soi survit à l’oubli des leçons.
+
+**Passage rédigé (150 mots)**
+
+Mais le maître fait davantage que s’imposer. Présent parmi les élèves, il parle avec eux et pour eux afin de les former. Un orateur s’adresse à des adultes libres de le contredire. Les enfants attendent du maître la vérité. Conscient de ses limites, il doit pourtant paraître infaillible. (300)
+
+En se levant à son entrée, les élèves saluent en lui le dépositaire des plus hautes valeurs humaines. Chaque leçon renouvelle, quelle que soit la discipline, cette attente jamais pleinement satisfaite.
+
+Même au seuil d’un amphithéâtre, le professeur se demande avec angoisse ce que chacun attend de l’autre. (350) Le moindre échange peut bouleverser chacun en suscitant une interrogation métaphysique sur soi.
+
+On peut donc se former grâce à l’enseignement, mais aussi sans lui ou malgré lui. Indispensables à la vie scolaire, les horaires rendent ce dialogue possible. Les leçons s’oublient. Reste la lente découverte de soi. (400)
+
+*(400 mots)*
 
 #### Rappels de cours — méthode de la contraction et décompte des mots
 
 **Principe.** La contraction reformule le texte à la place de l’auteur : pas de « l’auteur dit », pas de citation entre guillemets, pas d’avis personnel, aucune connaissance extérieure au texte. Elle conserve l’ordre des idées, les articulations logiques et la thèse.
 
-**Lecture.** Repérer la thèse, les connecteurs logiques, le rôle de chaque exemple ; le nombre de mots du texte source, imprimé en tête de sujet, calibre le taux de réduction (400 mots demandés ici).
+**Lecture.** Repérer la thèse, les connecteurs logiques et le rôle de chaque exemple. La première page fixe la longueur du résumé. La référence de l’extrait se trouve à la fin de la page 5.
 
-**Plan.** Deux ou trois mouvements suivant le texte ; répartir les 400 mots au prorata de l’importance de chaque mouvement (exemple : 150 / 150 / 100).
+**Plan.** Répartir les 400 mots au prorata de l’importance de chaque mouvement. Ici, le premier mouvement s’achève au mot 130. Les 20 premiers mots du deuxième complètent donc la tranche qui se termine à `(150)`.
 
 **Rédaction.** Phrases courtes, connecteurs conservés, exemples réduits à leur idée ; jalons `(50)`, `(100)`… tous les 50 mots.
 
-**Décompte (convention des jurys BCE).** Un mot est une suite de lettres ou de chiffres ; **l’apostrophe coupe** (« l’homme » = 2 mots, « aujourd’hui » = 2), **le trait d’union ne coupe pas** (« peut-être » = 1) ; un nombre ou une date compte pour un mot ; chaque nom d’auteur du dossier compte pour un mot, prénom compris. Hors décompte : le titre, l’avertissement, la signature, les séparateurs `* * *`, les repères de décompte (`//`, `(50)`…) et la ligne `*(N mots)*`. Pour un résumé de texte, la ligne `**Problématique**` est hors décompte.
+**Décompte retenu pour ce corrigé.** Un mot est une suite de lettres ou de chiffres ; **l’apostrophe coupe** (« l’homme » = 2 mots, « aujourd’hui » = 2), **le trait d’union ne coupe pas** (« peut-être » = 1) ; un nombre ou une date compte pour un mot ; chaque nom d’auteur du dossier compte pour un mot, prénom compris. Hors décompte : le titre, l’avertissement, la signature, les séparateurs `* * *`, les repères de décompte (`//`, `(50)`…) et la ligne `*(N mots)*`. Pour un résumé de texte, la ligne `**Problématique**` est hors décompte.
 
 **Tolérance.** 5 % autour de 400 mots, soit l’intervalle $[380\,;\,420]$ ; la copie s’achève par `*(N mots)*`.
 
@@ -115,12 +151,12 @@ Le découpage exact dépend du texte lu ; le tableau ci-dessus illustre la méth
 > Décompte : l’apostrophe coupe (« l’homme » = 2), le trait d’union ne coupe pas (« peut-être » = 1) ; un nombre ou une date vaut 1 mot. Ne pas oublier la ligne `*(N mots)*` en dernière ligne.
 
 > [!PIEGE]
-> Ici, le texte source étant illisible (page de garde seule dans `sujet.txt`, PDF binaire non extractible), ne fabriquer aucune contraction, aucun auteur, aucun exemple : la méthode ci-dessus s’applique dès que le texte est lisible.
+> Le professeur connaît ses faiblesses. Lui attribuer une infaillibilité réelle effacerait la difficulté de sa mission. La formule « il doit pourtant paraître infaillible » préserve cette tension.
 
 ## Bilan
 
 - **Méthode à retenir** : lire pour la thèse et les articulations, planifier deux ou trois mouvements dans l’ordre du texte, reformuler à la troisième personne sans citer, jalonner tous les 50 mots, annoncer `*(N mots)*`, respecter 400 mots ± 5 %.
 - **Gestion du nombre de mots** : répartir les 400 mots avant de rédiger, vérifier les jalons en relisant, recompter les tranches indépendamment.
-- **Prérequis à revoir** : repérage des connecteurs logiques, reformulation, décompte des mots selon la convention des jurys BCE.
+- **Prérequis à revoir** : repérage des connecteurs logiques, reformulation, décompte des mots selon la convention précisée ci-dessus.
 - **Sujets voisins** : toutes les contractions de texte BCE (ECS/ECE, code 303) et les résumés de texte ECRICOME suivent la même méthode.
-- **Limite de cette session** : texte à contracter illisible (`sujet.txt` = page de garde de 166 octets ; PDF de 5 389 081 octets, binaire non extractible en lecture seule) — voir la revue ; aucune contraction n’a été inventée.
+- **Vérification du total.** Les trois mouvements comptent 130, 120 et 150 mots. Les huit repères correspondent chacun à 50 mots supplémentaires, soit 400 mots en tout.

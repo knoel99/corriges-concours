@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2025 dure 3 h 30. Dans le premier exercice (9 points), on synthétise et on identifie le bleu de bromophénol, puis on étudie les changements de couleur de cet indicateur dans un emballage alimentaire. Le deuxième exercice (6 points) associe décroissance radioactive et ajustement affine pour dater une roche. Le troisième (5 points) relie la vitesse limite d’une bille à la viscosité de l’huile et estime la durée du régime transitoire.
@@ -168,7 +170,9 @@ $$
 
 #### Solution
 
-Dans le bilan stœchiométrique du titrage, un ion hydroxyde ajouté avant l’équivalence consomme une entité de $\mathrm{BH_2}$ et forme un ion $\mathrm{BH^-}$. L’équivalence vérifie $c_b V_E=n_0$. On a donc versé à la demi-équivalence
+Au voisinage de la demi-équivalence, on néglige dans le bilan la quantité de $\mathrm{BH^-}$ formée par réaction de l’acide avec l’eau (Q5). On compte donc uniquement les ions $\mathrm{BH^-}$ formés par la réaction de titrage.
+
+Avant l’équivalence, les ions hydroxyde versés sont entièrement consommés. Chacun réagit avec une entité de $\mathrm{BH_2}$ et forme un ion $\mathrm{BH^-}$. L’équivalence vérifie $c_b V_E=n_0$. On a donc versé à la demi-équivalence
 
 $$
 n_{\text{versée}}(\mathrm{OH^-}) = c_b\frac{V_E}{2}
@@ -292,7 +296,7 @@ Ce volume est inférieur à celui de la plus petite pipette jaugée, de $1{,}0\ 
 
 #### Solution
 
-La méthanamine est $\mathrm{CH_3{-}NH_2}$. Chacun des deux préfixes $N$ désigne un méthyle lié à l’azote. Les deux hydrogènes de l’azote sont ainsi remplacés par des groupes méthyle. L’azote est lié à trois groupes $\mathrm{CH_3}$. La formule $(\mathrm{CH_3})_3\mathrm{N}$ correspond à la **molécule B**.
+La méthanamine est $\mathrm{CH_3{-}NH_2}$. Dans « N,N-diméthyl », « diméthyl » désigne deux groupes méthyle et chaque lettre $N$ indique que le groupe correspondant se fixe sur l’azote. Les deux hydrogènes de l’azote sont ainsi remplacés par des groupes méthyle. L’azote est lié à trois groupes $\mathrm{CH_3}$. La formule $(\mathrm{CH_3})_3\mathrm{N}$ correspond à la **molécule B**.
 
 ### Q15
 
@@ -387,11 +391,13 @@ Deux noyaux sont isotopes s’ils ont **le même nombre de protons $Z$ et des no
 
 #### Solution
 
-La flèche relie le rubidium 87, de numéro atomique 37, au strontium 87, de numéro atomique 38. Le bilan des nombres de masse donne 0 pour la particule émise. Le bilan des charges lui attribue un nombre de charge de $-1$. C’est un électron.
+La flèche relie le rubidium 87, de numéro atomique 37, au strontium 87, de numéro atomique 38. Le bilan des nombres de masse donne 0 pour la particule chargée émise. Le bilan des charges lui attribue un nombre de charge de $-1$. C’est un électron.
 
 $$
 \boxed{{}^{87}_{37}\mathrm{Rb} \longrightarrow {}^{87}_{38}\mathrm{Sr}+{}^{0}_{-1}\mathrm{e}}
 $$
+
+La désintégration émet aussi un antineutrino électronique. Cette particule est neutre et ne contient aucun nucléon. On l’omet dans cette écriture simplifiée car elle ne modifie aucun des deux bilans.
 
 ### Q3
 

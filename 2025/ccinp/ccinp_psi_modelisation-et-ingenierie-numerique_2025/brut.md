@@ -4,9 +4,11 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve spécifique de filière PSI (PSI3MO), session 2025 : durée 4 h, **calculatrices interdites**, sujet de 17 pages + 3 annexes (programme Python de régression linéaire, formulaire de propagation des incertitudes), découpé en **7 parties et 42 questions**. Le sujet modélise le **Mobilikit**, un lève-fauteuil autonome à vérin électrique :
+Épreuve spécifique de filière PSI (PSI3MO), session 2025 : durée 4 h, **calculatrices interdites**, sujet de 17 pages et deux annexes sur 3 pages (programme Python de régression linéaire, formulaire de propagation des incertitudes), découpé en **7 parties et 42 questions**. Le sujet modélise le **Mobilikit**, un lève-fauteuil autonome à vérin électrique :
 
 - **Partie I (Q1–Q6)** : batterie lithium-ion — cohérence C, U, E ; nombre de cellules en série ; chute de tension en charge ; courbes de décharge, loi de Nernst et courbes intensité-potentiel ;
 - **Partie II (Q7–Q10)** : hacheur réversible Full-Bridge alimentant le moteur du vérin — tension moyenne, rapports cycliques, montée/descente ;
@@ -16,19 +18,17 @@
 - **Partie VI (Q29–Q30)** : profil de vitesse trapézoïdal — accélération maximale, temps de levage ;
 - **Partie VII (Q31–Q42)** : boucle de vitesse — modèle continu (FTBF du 1er ordre), puis commande numérique échantillonnée (BOZ, équation de récurrence, stabilité, gain statique, correction proportionnelle).
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures 3, 6, 7, 9, 11, 17 et les schémas électriques/mécaniques sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée, avec la limite signalée (voir la revue).
-
 ## Partie I — Batterie du Mobilikit
 
 ### Q1
 #### Solution
 Cohérence : l'énergie annoncée doit vérifier $E = U \times C$ :
 
-$$E = U \times C = 25 \times 9{,}0 = 225 \text{ W·h}$$
+$$E = 25 \times 9{,}0 = 225 \text{ W·h}$$
 
 ce qui est exactement la valeur annoncée : les trois données $C$, $U$, $E$ sont **cohérentes**.
 
-Nombre de cellules en série : à 50 % de taux de décharge et sous un courant de 2,6 A, la figure 3 donne une tension d'environ 3,6 V par cellule LIR18650 (tension nominale du format 18650). Il faut donc :
+Nombre de cellules en série : à 50 % de taux de décharge et sous un courant de 2,6 A, la figure 3 donne une tension d'environ 3,6 V par cellule LIR18650. Il faut donc :
 
 $$N = \frac{U}{U_{\text{cellule}}} = \frac{25}{3{,}6} \approx 6{,}9$$
 
@@ -36,31 +36,32 @@ $$\boxed{N = 7 \text{ cellules en série}}$$
 
 (soit $7 \times 3{,}6 = 25{,}2$ V ≈ 25 V).
 
-*Limite* : figure 3 en image non OCRisée ; valeur lue ≈ 3,6 V, cohérente avec la tension nominale usuelle du format LIR18650.
-
 ### Q2
 #### Solution
 Durée de fonctionnement à vitesse maximale sur la distance maximale :
 
-$$\Delta t = \frac{d_{max}}{V_{max}} = \frac{12 \text{ km}}{4{,}0 \text{ km/h}} = 3{,}0 \text{ h}$$
+$$
+\begin{aligned}
+\Delta t &= \frac{d_{max}}{V_{max}} \\
+&= \frac{12 \text{ km}}{4{,}0 \text{ km/h}} = 3{,}0 \text{ h}
+\end{aligned}
+$$
 
-La batterie étant complètement chargée (capacité $C = 9{,}0$ A·h), l'intensité débitée vaut :
+Si la batterie délivre ses $9{,}0$ A·h sur ce trajet, l'intensité moyenne vaut
 
-$$\boxed{i = \frac{C}{\Delta t} = \frac{9{,}0 \text{ A·h}}{3{,}0 \text{ h}} = 3{,}0 \text{ A}}$$
+$$\boxed{i = \frac{C}{\Delta t} = 3{,}0 \text{ A}}$$
 
 ### Q3
 #### Solution
-À 100 % de charge, la figure 3 donne pour une cellule environ $U(0{,}5\text{ A}) \approx 4{,}2$ V et $U(7{,}6\text{ A}) \approx 3{,}9$ V (les courbes à fort courant démarrent nettement plus bas). La variation relative vaut :
+Une charge de 100 % correspond à **0 % de décharge**. Au bord gauche de la figure 3, on lit environ 4,15 V par cellule à 0,5 A et 3,75 V à 7,6 A. Pour la chaîne de sept cellules en série, la chute est donc de l'ordre de
 
-$$\frac{\Delta U}{U} \approx \frac{4{,}2 - 3{,}9}{4{,}2} \approx 7 \ \%$$
+$$\boxed{|\Delta U| \simeq 7(4{,}15-3{,}75)\ \mathrm{V} \simeq 2{,}8\ \mathrm{V}}$$
 
-La batterie étant constituée de $N$ cellules en série, parcourues par le même courant, la variation relative est la même à ses bornes :
+Rapportée à la tension initiale de la chaîne, cette chute représente
 
-$$\boxed{\frac{\Delta U}{U} \approx 7 \ \% > 5 \ \%}$$
+$$\boxed{\frac{|\Delta U|}{U_{\text{initiale}}} \simeq \frac{0{,}40}{4{,}15} \simeq 10\,\% > 5\,\%}$$
 
 La chute de tension dépasse les 5 % du cahier des charges. C'est pourquoi la batterie comporte **4 lignes de N cellules en parallèle** : le courant par ligne est divisé par 4 ($7{,}6/4 = 1{,}9$ A), la chute de tension est fortement réduite et le cahier des charges est validé.
-
-*Limite* : figure 3 en image ; ordre de grandeur lu (quelques pour cent, typiquement 7–10 %), supérieur à 5 %.
 
 ### Q4
 #### Solution
@@ -81,29 +82,39 @@ Par la loi de Nernst, $E_{2,eq} = E_2^\circ + k\log a_2$ **augmente** et $E_{1,e
 
 ### Q6
 #### Solution
-Les couples étant rapides et les paliers de diffusion non atteints, chaque courbe intensité-potentiel est une **verticale** au potentiel d'équilibre : cathode en $E_{1,eq} = 0{,}6$ V (branche $i < 0$, réduction), anode en $E_{2,eq} = -2{,}9$ V (branche $i > 0$, oxydation) :
+Les deux courbes $i(E)$ sont croissantes et raides au voisinage du courant nul. Un couple rapide ne nécessite qu'un faible surpotentiel pour débiter. Les points pleins repèrent le fonctionnement en décharge, en l'absence de palier de diffusion.
 
 ```text
- i
- ↑  branche anodique (i > 0, oxydation) : verticale en E = E2,eq = −2,9 V
-+i0┤ ·········●  point de fonctionnement (−2,9 V ; +i0)
-   │
-   │  branche cathodique (i < 0, réduction) : verticale en E = E1,eq = +0,6 V
-−i0┤ ·········●  point de fonctionnement (+0,6 V ; −i0)
-   └──────────┴──────────────────────────────────────→ E
+  i      LiC₆ ⇌ C₆ + Li⁺ + e⁻         LiFePO₄ ⇌ FePO₄ + Li⁺ + e⁻
+  ↑          anode                           cathode
+  │                 ╱                               ╱
++i₀ · · · · · · ·  ● (E₂, +i₀)                     ╱
+  │               ╱                               ╱
+  │              ╱                               ╱
+  0─────────────○───────────────────────────────○─────────→ E (V)
+  │            ╱ −2,9                          ╱ +0,6
+  │           ╱                               ╱
+−i₀ · · · · ·╱· · · · · · · · · · · · · · ·  ● (E₁, −i₀)
+  │         ╱                               ╱
 ```
 
-Pour un courant $i_0 \neq 0$, le point de fonctionnement est $(E_{1,eq}, -i_0)$ à la cathode et $(E_{2,eq}, +i_0)$ à l'anode. La force électromotrice vaut :
+- À l'anode, LiC₆ → C₆ + Li⁺ + e⁻. Le point $(E_2,+i_0)$ est à droite de $E_{2,eq}=-2{,}9$ V.
+- À la cathode, FePO₄ + Li⁺ + e⁻ → LiFePO₄. Le point $(E_1,-i_0)$ est à gauche de $E_{1,eq}=0{,}6$ V.
 
-$$E_1 - E_2 = E_{1,eq} - E_{2,eq} = 0{,}6 - (-2{,}9) = 3{,}5 \text{ V}$$
-
-Dans l'idéalisation de l'énoncé (courbes verticales), $E_1 - E_2$ **ne dépend pas de $i_0$** : la f.e.m. reste égale à 3,5 V. La baisse de la tension observée sur la figure 3 lorsque $i_0$ augmente (à taux de décharge fixé) provient de la **chute ohmique interne** $r\,i_0$ : $U = (E_1 - E_2) - r\,i_0$. Au cours de la décharge, c'est au contraire la baisse de $E_{1,eq} - E_{2,eq}$ (Q5) qui fait descendre les courbes. (Avec des surtensions d'activation réelles, $E_1$ diminue et $E_2$ augmente quand $i_0$ augmente, donc $E_1 - E_2$ diminue légèrement.)
+À courant nul, l'écart vaut $0{,}6-(-2{,}9)=3{,}5$ V. Quand $i_0>0$ augmente, $E_2$ augmente et $E_1$ diminue. Ainsi **$E_1-E_2$ diminue**. À taux de décharge fixé, les courbes de la figure 3 sont bien d'autant plus basses que le courant est fort. La chute ohmique interne $r i_0$ s'ajoute à cet effet.
 
 ## Partie II — Commande du vérin
 
 ### Q7
 #### Solution
-Circuits équivalents du pont en H :
+En prenant la borne basse de la batterie comme référence, les circuits équivalents de la figure 4 sont
+
+```text
+0 < t < αT      +U ─── T1 ─── (M) ─── T4 ─── 0
+αT < t < T       0 ─── T3 ─── (M) ─── T4 ─── 0
+```
+
+La flèche de $v_s$ pointe vers la gauche. On soustrait donc le potentiel de la borne droite du moteur à celui de la borne gauche.
 
 - $0 < t < \alpha T$ (T1 et T4 passants, moteur directement aux bornes de la batterie) :
 
@@ -115,7 +126,18 @@ $$v_s = 0$$
 
 ### Q8
 #### Solution
-Chronogramme : créneau de hauteur $U$ pendant la durée $\alpha T$, nul ensuite. Valeur moyenne :
+Chronogramme sur deux périodes
+
+```text
+ vₛ
+  ↑
+ U│────────┐         ┌────────┐
+  │        │         │        │
+ 0└┄┄┄┄┄┄┄┄└─────────┘┄┄┄┄┄┄┄┄└─────────→ t
+  0       αT         T      (1+α)T     2T
+```
+
+La valeur moyenne vaut
 
 $$\langle v_s \rangle = \frac{1}{T}\left(U \cdot \alpha T\right)$$
 
@@ -123,23 +145,28 @@ $$\boxed{\langle v_s \rangle = \alpha U}$$
 
 ### Q9
 #### Solution
-Mode 2 : sur $[0, \alpha T]$, T2 et T3 sont passants (pontage en diagonale inversée) ; sur $[\alpha T, T]$, T3 et T4 sont passants.
+```text
+ vₛ
+  ↑       αT         T      (1+α)T     2T
+ 0┼┄┄┄┄┄┄┄┄┌─────────┐┄┄┄┄┄┄┄┄┌─────────→ t
+  │        │         │        │
+−U└────────┘         └────────┘
+  0
+```
 
-- $0 < t < \alpha T$ (T2 et T3 passants, pontage en diagonale inversée) :
-
-$$v_s = -U$$
-
-- $\alpha T < t < T$ (T3 et T4 passants) :
-
-$$v_s = 0$$
+La tension vaut $-U$ durant $\alpha T$, puis zéro durant le reste de chaque période.
 
 $$\boxed{\langle v_s \rangle = -\alpha U}$$
 
 ### Q10
 #### Solution
-**Non**, le rapport cyclique n'est pas identique. À vitesse égale, la f.c.e.m. $E$ du moteur est la même ; en montée, l'effort à vaincre est plus important donc le courant $I$ est plus grand, d'où $\langle v_s \rangle = E + RI$ plus grand en montée qu'en descente (où la charge aide le mouvement, $I$ étant plus faible). Il faut donc :
+**Non.** À même vitesse en valeur absolue, la f.c.é.m. $E'=\Phi\Omega_1$ change de signe avec le sens de rotation. En régime périodique établi, la tension inductive moyenne est nulle. En orientant, pour chaque trajet, tension et courant dans le sens moteur correspondant, on obtient
 
-$$\boxed{\alpha_{montée} > \alpha_{descente}}$$
+$$\alpha U = |E'| + R I_{\text{moteur}}.$$
+
+En montée, le moteur doit fournir davantage de couple. Comme le couple est proportionnel au courant, $I_{\text{moteur}}$ est alors plus grand. À $|E'|$ fixé, il faut donc
+
+$$\boxed{\alpha_{\text{montée}} > \alpha_{\text{descente}}}$$
 
 ## Partie III — Étude du moteur du vérin électrique
 
@@ -147,7 +174,7 @@ $$\boxed{\alpha_{montée} > \alpha_{descente}}$$
 #### Solution
 Le rendement global est le rapport de la puissance mécanique utile de sortie à la puissance électrique absorbée en entrée :
 
-$$\boxed{\eta_g = \frac{P_s}{P_e} = \frac{F_{vérin}\, v}{U\, I}}$$
+$$\boxed{\eta_g = \frac{P_s}{P_e} = \frac{F_{\text{vérin}}\, v}{U\, I}}$$
 
 ### Q12
 #### Solution
@@ -163,6 +190,12 @@ $$\boxed{\mu = \frac{2\pi}{3{,}0\times10^{-3} \times \frac{1}{10}} = \frac{2\pi}
 #### Solution
 Schéma équivalent du moteur cc en régime permanent (récepteur) : source $U$, résistance d'induit $R$ et f.c.e.m. $E'$ en série, avec $E' = \Phi\,\Omega_1$ :
 
+```text
+             I →
+ (+) o─────[ R ]─────( + E′ − )─────o (−)
+     ←────────────── U ──────────────
+```
+
 $$U = R\, I + E'$$
 
 $$\Omega_1 = \frac{U - R\,I}{\Phi}$$
@@ -175,7 +208,16 @@ La fonction `f` met en œuvre la **méthode de Monte-Carlo** : à chaque tirage 
 
 ### Q15
 #### Solution
-Compléments du programme (annexe 1) : la régression s'écrit $w_1 = a\,I + b$ avec $a = -R/\Phi$ et $b = U/\Phi$, d'où $\Phi = U/b$ et $R = -a\,U/b$ ; la propagation (annexe 2, produit/quotient, $u(U)$ négligeable) donne les incertitudes :
+À 750 N, la figure 6 donne 5,0 mm/s et 0,82 A. On remplace les deux lignes de mesures incomplètes de l'annexe 1 par
+
+```python
+v = 1e-3 * np.array([6.8, 6.5, 6.0, 5.6, 5.4, 5.2, 5.0, 4.8, 4.7])
+I = np.array([0.14, 0.30, 0.46, 0.60, 0.67, 0.76, 0.82, 0.86, 0.88])
+```
+
+La régression s'écrit $\Omega_1=aI+b$ avec $a=-R/\Phi$ et $b=U/\Phi$. On en déduit $\Phi=U/b$ et $R=-aU/b$.
+
+Après le calcul de `uv` et `uI`, on applique la règle de propagation de l'annexe 2 en négligeant l'incertitude sur $U$ et la corrélation entre la pente et l'ordonnée à l'origine.
 
 ```python
 mu = 2*np.pi/(pas*r)                 # mu = 2*pi/(p*r)
@@ -189,15 +231,23 @@ uPhi = Phi*ub/abs(b)                 # u(Phi)/Phi = u(b)/|b|
 uR = abs(R)*np.sqrt((ua/a)**2 + (ub/b)**2)   # produit/quotient (annexe 2)
 ```
 
-Résultats donnés par l'énoncé : $R = 9{,}332291636352243\ \Omega$, $u(R) = 0{,}4770444850736393$ ; $\Phi = 0{,}15733967170583427$, $u(\Phi) = 0{,}001985407699473084$.
+La régression donne $a\simeq -59{,}31$ rad·s⁻¹·A⁻¹ et $b\simeq 152{,}54$ rad·s⁻¹. On retrouve $R\simeq 9{,}332\ \Omega$ et $\Phi\simeq 0{,}15734\ \mathrm{V\,s/rad}$.
+
+Les incertitudes varient légèrement d'une simulation à l'autre. Le tirage du sujet donne $u(R)\simeq 0{,}477\ \Omega$ et $u(\Phi)\simeq 0{,}001985\ \mathrm{V\,s/rad}$.
 
 ### Q16
 #### Solution
 On garde un seul chiffre significatif pour chaque incertitude, et on écrit la valeur avec la même précision :
 
-$$u(R) = 0{,}477 \approx 0{,}5\ \Omega \quad \Rightarrow \quad \boxed{R = (9{,}3 \pm 0{,}5)\ \Omega}$$
+$$u(R)\simeq 0{,}5\ \Omega$$
 
-$$u(\Phi) = 0{,}00199 \approx 0{,}002 \quad \Rightarrow \quad \boxed{\Phi = (0{,}157 \pm 0{,}002)\ \text{V·s/rad} \ (= \text{N·m/A})}$$
+$$\boxed{R = (9{,}3 \pm 0{,}5)\ \Omega}$$
+
+$$u(\Phi)\simeq 0{,}002\ \mathrm{V\,s/rad}$$
+
+$$\boxed{\Phi = (0{,}157 \pm 0{,}002)\ \mathrm{V\,s/rad}}$$
+
+La constante de couplage s'exprime aussi en N·m/A.
 
 ### Q17
 #### Solution
@@ -215,26 +265,39 @@ $$\boxed{\Gamma_{em} = \Gamma_u + \Gamma_p}$$
 
 $$\boxed{P_e = P_s + P_J + P_p}$$
 
-avec $P_s = P_u = F_{vérin}\, v$, $P_J = R I^2$ et $P_p = \Gamma_p\,\Omega_1$ (et $P_p = P_e - P_J - P_s = E'I - F_{vérin}\, v$).
+avec $P_s = P_u = F_{\text{vérin}}\, v$, $P_J = R I^2$ et $P_p = \Gamma_p\,\Omega_1$ (et $P_p = P_e - P_J - P_s = E'I - F_{\text{vérin}}\, v$).
+
+Les lignes du bilan de puissance de l'annexe 1 s'écrivent
+
+```python
+Pe = U*I
+Ps = F_verin*v
+Pj = R*I**2
+Pp = Pe - Pj - Ps
+```
 
 ### Q19
 #### Solution
 Schéma de la figure 8 complété :
 
 ```text
-Pe = U·I ──► [moteur cc : R, E'] ──► E'·I = Γem·Ω1 ──► [pertes fer + frottements] ──► Pu = Γu·Ω1 = Fvérin·v = Ps
-                │                                                  │
-                ▼                                                  ▼
-            PJ = R·I² (Joule, dissipée)                      Pp = Γp·Ω1 (dissipée)
+Pe = UI ───────┬───→ E′I = Γem Ω₁ ───┬───→ Ps = Pu = Fvérin v
+               │                     │
+               ▼                     ▼
+           PJ = RI²             Pp = Γp Ω₁
 ```
 
 Bilan global : $P_e = P_s + P_J + P_p$.
 
 ### Q20
 #### Solution
-À partir des données (U = 24 V), par exemple à $F = 1000$ N : $P_e = 24 \times 0{,}88 \approx 21{,}1$ W, $P_J = 9{,}33 \times 0{,}88^2 \approx 7{,}2$ W, $P_s = 1000 \times 4{,}7\times10^{-3} = 4{,}7$ W, donc $P_p \approx 9{,}2$ W ; à $F = 0$ : $P_p \approx 3{,}2$ W contre $P_J \approx 0{,}2$ W. À toutes les charges, $P_p > P_J$ :
+À partir des données (U = 24 V), par exemple à $F = 1000$ N : $P_e = 24 \times 0{,}88 \approx 21{,}1$ W, $P_J = 9{,}33 \times 0{,}88^2 \approx 7{,}2$ W, $P_s = 1000 \times 4{,}7\times10^{-3} = 4{,}7$ W, donc $P_p \approx 9{,}2$ W.
 
-$$\boxed{\text{la source principale de pertes est } P_p \text{ (pertes fer et frottements mécaniques, surtout vis-écrou)}}$$
+À $F = 0$ : $P_p \approx 3{,}2$ W contre $P_J \approx 0{,}2$ W. La courbe de $P_p$ reste au-dessus de celle de $P_J$ sur toute la figure 9.
+
+$$\boxed{\text{Les pertes fer et les frottements réunis } (P_p) \text{ dominent les pertes Joule.}}$$
+
+La figure 9 ne permet pas de séparer les pertes fer des différents frottements.
 
 Le ratio d'utilisation de 10 % (2 min d'utilisation suivies de 18 min de pause) sert à **limiter l'échauffement thermique** du moteur : les pertes dissipées le chauffent, et la pause permet leur évacuation.
 
@@ -242,11 +305,15 @@ Le ratio d'utilisation de 10 % (2 min d'utilisation suivies de 18 min de pause) 
 
 ### Q21
 #### Solution
+On note $B=B_x$ et $C=C_x$ pour les deux longueurs de l'énoncé.
+
 Fermeture géométrique sur la chaîne A → B → C → A :
 
 $$\overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CA} = \vec{0}$$
 
-avec $\overrightarrow{AB} = \lambda\,\vec{x_1}$, $\overrightarrow{BC} = -B\,\vec{x_3}$, $\overrightarrow{CA} = -C\,\vec{x_0}$. En projetant sur $\vec{x_0}$ et $\vec{y_0}$ (avec $\vec{x_1} = \cos\theta_{01}\vec{x_0} + \sin\theta_{01}\vec{y_0}$ et $\vec{x_3} = \cos\theta_{03}\vec{x_0} + \sin\theta_{03}\vec{y_0}$) :
+avec $\overrightarrow{AB} = \lambda\,\vec{x_1}$, $\overrightarrow{BC} = -B\,\vec{x_3}$, $\overrightarrow{CA} = -C\,\vec{x_0}$.
+
+En projetant sur $\vec{x_0}$ et $\vec{y_0}$ (avec $\vec{x_1} = \cos\theta_{01}\vec{x_0} + \sin\theta_{01}\vec{y_0}$ et $\vec{x_3} = \cos\theta_{03}\vec{x_0} + \sin\theta_{03}\vec{y_0}$) :
 
 $$\lambda\cos\theta_{01} - B\cos\theta_{03} - C = 0$$
 
@@ -258,67 +325,82 @@ $$\boxed{\lambda^2 = B^2 + C^2 + 2BC\cos\theta_{03}}$$
 
 ### Q22
 #### Solution
-En inversant la relation de Q21 :
+Sur la branche représentée, $0\leq\theta_{03}\leq\pi$ et $|C-B|\leq\lambda\leq C+B$. On peut donc inverser la relation de Q21.
 
 $$\boxed{\theta_{03} = \arccos\left(\frac{\lambda^2 - B^2 - C^2}{2BC}\right)}$$
 
 ### Q23
 #### Solution
-Le repère $R_5$ du marchepied est construit sur la base fixe $(\vec{x_0}, \vec{y_0}, \vec{z_0})$ : l'orientation de S5 est constante dans R0, seul le point E se déplace.
+La base de $R_5$ reste parallèle à celle de $R_0$. Le solide 5 garde une orientation constante.
 
-$$\boxed{S_5/0 \text{ est un mouvement de translation (curviligne)}}$$
+De plus, $\overrightarrow{DE}=B_x\vec{x}_3$ et $D$ est fixe. Le point $E$ décrit donc un arc de cercle de centre $D$ et de rayon $B_x$. Tous les autres points du marchepied décrivent des arcs déduits de celui-ci par translation.
+
+$$\boxed{S_5/0 \text{ est en translation circulaire.}}$$
 
 ### Q24
 #### Solution
-On donne $h = B_x \sin\theta_{03}$. Avec l'expression de $\cos\theta_{03}$ (Q22) :
+On a $h=B_x\sin\theta_{03}$ et $\sin\theta_{03}\geq 0$ sur la branche de Q22. On en déduit
 
 $$\boxed{h = B_x\sqrt{1 - \left(\frac{\lambda^2 - B^2 - C^2}{2BC}\right)^2}}$$
 
-La relation $h(\lambda)$ **n'est pas linéaire** (sinus d'un arccos d'un trinôme en $\lambda^2$).
+La relation $h(\lambda)$ **n'est pas linéaire**. En effet, $h^2$ est un polynôme de degré quatre en $\lambda$, alors que le carré d'une fonction affine est de degré au plus deux.
 
 ### Q25
 #### Solution
-La plage de fonctionnement est $\lambda \in [424 ; 437{,}5]$ mm (longueur du vérin). On linéarise $h(\lambda)$ autour du centre de la plage, $\lambda_m \approx 430{,}8$ mm (soit $\theta_{03} \approx 120°$) :
+La courbe de la figure 11 est presque rectiligne sur la plage utile $424\leq\lambda\leq437{,}5$ mm. On lit environ 1 mm puis 37 mm de hauteur aux deux extrémités. La pente moyenne vaut donc
 
-$$h \approx h(\lambda_m) + \left.\frac{dh}{d\lambda}\right|_{\lambda_m}(\lambda - \lambda_m)$$
+$$\boxed{\frac{\Delta h}{\Delta\lambda}\simeq\frac{37-1}{437{,}5-424}\simeq 2{,}7\ \mathrm{mm/mm}}$$
 
-$$\frac{dh}{d\lambda} = -\frac{B_x}{B}\,\frac{\lambda}{C}\,\cot\theta_{03}$$
+La courbure est plus sensible aux extrémités. Si l'on se limite à la portion centrale, de 426 à 435 mm environ, on lit 7 à 30 mm, soit une pente proche de $23/9\simeq 2{,}6$.
 
-Au centre de la plage, la pente vaut environ 2,6, cohérente avec la course $h = 35$ mm parcourue sur $\Delta\lambda = 13{,}5$ mm ($35/13{,}5 \approx 2{,}6$) :
+**Écart avec le modèle géométrique.** Avec $B_x=40$ mm et $C_x=450$ mm donnés en partie V, la formule de Q24 donne $h(424\ \mathrm{mm})\simeq29{,}5$ mm, loin de la figure 11. Sa dérivée
 
-$$\boxed{\text{linéarisation sur } \lambda \in [424 ; 437{,}5]\ \text{mm}, \quad \text{coefficient de linéarité (pente) } \approx 2{,}6 \ \text{mm/mm}}$$
+$$\frac{dh}{d\lambda}=-\frac{\lambda}{C_x}\cot\theta_{03}$$
 
-*Limite* : figure 11 en image ; la plage vient du texte, la pente est déduite de la course et de la formule analytique de Q24.
+vaut environ 0,58 au milieu de la plage. On retient donc pour Q25 la pente de la simulation demandée.
 
 ## Partie V — Validation des performances du vérin
 
 ### Q26
 #### Solution
-Graphe des liaisons (modèle plan) :
+La figure 10 donne deux boucles. Tous les pivots ont un axe parallèle à $\vec z_0$.
 
-- S1/S0 : pivot d'axe $(A, \vec{z_0})$ ;
-- S2/S1 : glissière de direction $\vec{x_1}$ (vérin) ;
-- S2/S3 : pivot d'axe $(B, \vec{z_0})$ ;
-- S3/S0 : pivot d'axe $(C, \vec{z_0})$ ;
-- S4/S0 : pivot d'axe $(D, \vec{z_0})$ ;
-- S3/S4 : ponctuelle en E ;
-- S5/S3 : pivot en E et S5/S4 : ponctuelle (le marchepied reste en translation).
+```text
+S0 ─ pivot A ─ S1 ─ glissière x₁ ─ S2 ─ pivot B ─ S3 ─ pivot C ─ S0
+S0 ─ pivot C ─ S3 ─ pivot B ─ S5 ─ pivot E ─ S4 ─ pivot D ─ S0
+```
 
-Comptage en problème plan : 6 solides dont 5 mobiles, soit $3 \times 5 = 15$ équations d'équilibre. Liaisons : 5 pivots (2 inconnues chacun), 1 glissière (2 inconnues), 2 ponctuelles (1 inconnue chacune), soit $N = 5\times2 + 2 + 2\times1 = 14$ inconnues d'efforts. Mobilité $m = 15 - 14 = 1$ (la commande du vérin). Degré d'hyperstatisme :
+Le pivot en $C$ est commun aux deux boucles. En $B$, les trois solides 2, 3 et 5 sont réunis par deux pivots coaxiaux, entre 2 et 3 et entre 3 et 5. On compte donc **six pivots et une glissière**, soit $N=7\times2=14$ inconnues de liaison dans le plan.
 
-$$h = N - 3(n-1) + m = 14 - 15 + 1 = \boxed{0}$$
+Hors position singulière, l'angle $\theta_{03}$ fixe la position de $B$, donc l'orientation et la longueur du vérin. Le parallélogramme $CBED$ impose alors les positions de 4 et 5. Il reste une seule mobilité $m=1$. Les cinq solides mobiles fournissent quinze équations scalaires de statique.
 
-Le problème est **isostatique** : il se résout directement par les théorèmes de la statique. (Dans la modélisation retenue, les actions de 5→3 et de 0→4 ont un moment nul en C, ce qui est utilisé en Q27.)
+$$h=N-3\times5+m$$
+
+$$\boxed{h=14-15+1=0}$$
+
+Le mécanisme est **isostatique** dans le plan. À configuration et charge données, la statique permet de déterminer les réactions et l'effort moteur du vérin.
 
 ### Q27
 #### Solution
-On isole $S = \{S_3, S_4, S_5, \text{pieds, personne}\}$. Actions extérieures : la pesanteur (glisseur en G, $-M_{tot} g\,\vec{y_0}$) et l'action du vérin (glisseur en B, $F_v\,\vec{x_1}$) ; la liaison pivot en C a un moment nul en C, et les actions de 5→3 et 0→4 ont un moment nul en C dans la modélisation retenue. Théorème du moment statique en C, avec $\overrightarrow{CG} = \overrightarrow{CB} = -B\,\vec{x_3}$ :
+On isole $S$ (solides 3, 4 et 5, pieds et personne). L'action de 5 sur 3 est interne. La réaction du pivot en $C$ a un moment nul en $C$. La réaction en $D$ est extérieure, mais l'énoncé écarte sa contribution pour ce prédimensionnement.
 
-$$B\,M_{tot}\,g\cos\theta_{03} + B\,F_v\sin(\theta_{03} - \theta_{01}) = 0$$
+Restent le poids en $G$ et la force du vérin en $B$. D'après les données,
 
-$$\boxed{F_v = \frac{M_{tot}\, g\,\cos\theta_{03}}{\sin(\theta_{01} - \theta_{03})}}$$
+$$\overrightarrow{CB}=B_x\vec x_3,$$
 
-Dans la configuration la plus défavorable de l'énoncé ($\theta_{03} = 120°$, $\theta_{01} = 5°$) : $\boxed{F_v = 400 \text{ N}}$ (valeur donnée par l'énoncé ; les constantes géométriques complètes figurent sur la figure 10, image).
+$$\overrightarrow{CG}=\frac{2}{3}\overrightarrow{CB}.$$
+
+Le théorème du moment statique en $C$, projeté sur $\vec z_0$, donne
+
+$$\left[\overrightarrow{CG}\wedge(-M_{tot}g\,\vec y_0)+\overrightarrow{CB}\wedge(F_v\,\vec x_1)\right]\cdot\vec z_0=0.$$
+
+Comme $(\vec x_3\wedge\vec y_0)\cdot\vec z_0=\cos\theta_{03}$ et $(\vec x_3\wedge\vec x_1)\cdot\vec z_0=-\sin\theta_{13}$, il vient
+
+$$-\frac{2}{3}B_x M_{tot}g\cos\theta_{03}-B_x F_v\sin\theta_{13}=0,$$
+
+$$\boxed{F_v=-\frac{2M_{tot}g\cos\theta_{03}}{3\sin(\theta_{03}-\theta_{01})}}.$$
+
+Pour $\theta_{03}=120^\circ$ et $\theta_{01}=5^\circ$, on obtient $F_v=100g/(3\sin115^\circ)\simeq 360$ N. On adopte pour Q28 la valeur de dimensionnement de **400 N** fournie par le sujet.
 
 ### Q28
 #### Solution
@@ -330,35 +412,51 @@ $$\boxed{\text{le vérin est validé pour la commande de soulèvement à } F_v =
 
 ### Q29
 #### Solution
-Profil trapézoïdal symétrique (figure 12) : accélération $a = V_{max}/t_1$. Pour satisfaire l'exigence d'accélération maximale avec les temps d'accélération et de décélération égaux, on choisit $t_1 = t_3 - t_2 = V_{max}/a_{max}$. La hauteur est l'aire du trapèze, $h = V_{max}(t_3 - t_1)$, d'où :
+Sur la figure 12, $t_1$, $t_2$ et $t_3$ sont les **durées** de l'accélération, du palier et de la décélération.
 
-$$t_1 = t_3 - t_2 = \frac{V_{max}}{a_{max}}$$
+On note $V$ la vitesse du palier, notée $V_{\max}$ sur le profil. Les pentes des rampes valent $+a_{\max}$ et $-a_{\max}$, donc
 
-$$t_3 = \frac{h}{V_{max}} + \frac{V_{max}}{a_{max}}$$
+$$\boxed{t_1=t_3=\frac{V}{a_{\max}}}.$$
 
-$$t_2 = t_3 - 2\frac{V_{max}}{a_{max}}$$
+L'aire sous la courbe est la hauteur parcourue.
 
-Application numérique (levage du fauteuil : $V_{max} = 18$ mm/s $= 0{,}018$ m/s, $a_{max} = 0{,}5$ m/s², $h = 35$ mm $= 0{,}035$ m) :
+$$h=V\left(\frac{t_1}{2}+t_2+\frac{t_3}{2}\right)$$
 
-$$\boxed{t_1 = \frac{0{,}018}{0{,}5} = 0{,}036 \text{ s}}$$
+$$\boxed{t_2=\frac{h}{V}-\frac{V}{a_{\max}}}.$$
 
-$$\boxed{t_3 = \frac{0{,}035}{0{,}018} + 0{,}036 \approx 1{,}98 \text{ s}}$$
+Avec $h=35$ mm et $a_{\max}=500$ mm/s², on obtient pour le **fauteuil** à $V=V_{h\max}=18$ mm/s
 
-$$\boxed{t_2 = 1{,}98 - 2 \times 0{,}036 \approx 1{,}91 \text{ s}}$$
+$$t_1=t_3=0{,}036\ \mathrm{s},$$
+
+$$t_2=\left(\frac{35}{18}-0{,}036\right)\mathrm{s}\simeq1{,}91\ \mathrm{s}.$$
+
+Pour le **marchepied**, auquel le texte attribue $V=V_{\max}=6{,}8$ mm/s, les mêmes calculs donnent $t_1=t_3=0{,}0136$ s et $t_2\simeq5{,}13$ s.
+
+On utilise ici les deux vitesses annoncées en partie VI. La figure 6 donne pour la tige environ 5,1 mm/s à 700 N, les 6,8 mm/s correspondant à l'essai à vide.
 
 ### Q30
 #### Solution
-Le temps total de levage est $t_R = t_3$ :
+En additionnant les trois durées de Q29, on obtient
 
-$$\boxed{t_R \approx 1{,}98 \text{ s} \approx 2{,}0 \text{ s} < 3 \text{ s}}$$
+$$\boxed{t_R=t_1+t_2+t_3=\frac{h}{V}+\frac{V}{a_{\max}}}.$$
 
-L'exigence 3.1.2 ($t_R = 3$ s) est **validée**, avec marge ; l'accélération vaut exactement $a_{max} = 0{,}5$ m/s² (exigence 3.1.3 atteinte à la limite).
+- **Fauteuil** à 18 mm/s. Le temps de levage est $t_R\simeq1{,}98$ s. L'exigence 3.1.2 est satisfaite si 3 s est le temps maximal admis. Pour viser exactement 3 s, il suffit d'abaisser la vitesse du palier à environ 11,8 mm/s, solution admissible de $35/V+V/500=3$ dans ces unités.
+- **Marchepied** à 6,8 mm/s. Pour la même course de 35 mm, $t_R\simeq5{,}16$ s. Même sans les rampes, $35/6{,}8>3$. Avec les vitesses indiquées, on ne peut donc pas valider les 3 s pour l'ensemble du levage.
 
 ## Partie VII — Modélisation de la commande du système de levage
 
 ### Q31
 #### Solution
-Le retour n'étant pas unitaire (gain $K_{cap}K_{CAN}$), on le fait passer dans la chaîne directe. Le schéma à retour unitaire a pour chaîne directe $K_{cap}K_{CAN}\,K_p\,K_{CNA}\,\dfrac{K}{1+\tau p}$ et un retour unitaire depuis $V(p)$.
+Le comparateur reçoit la consigne et la mesure multipliées par le même gain. Son signal de sortie est donc $K_{cap}K_{CAN}(V_{ref}(p)-V(p))$. On place ce facteur après le comparateur.
+
+```text
+          +
+Vref ────→ Σ ─→ [Kcap KCAN] ─→ [Kp] ─→ [KCNA] ─→ [K/(1+τp)] ─┬─→ V
+         − ↑                                                 │
+           └─────────────────────────────────────────────────┘
+```
+
+Le retour est unitaire. On note $K'=K_{cap}K_{CAN}K_pK_{CNA}$ le gain qui précède le système hacheur-vérin.
 
 ### Q32
 #### Solution
@@ -382,17 +480,26 @@ $$\boxed{\tau_F = \frac{\tau}{1+K'K}}$$
 
 ### Q34
 #### Solution
-De $\dfrac{V(p)}{U(p)} = \dfrac{K}{1+\tau p}$, on tire $(1+\tau p)V = K U$, soit en temporel (BOZ : $u$ constant par morceaux) :
+La transmittance de la figure 14 donne $(1+\tau p)V(p)=KU(p)$. Pour des conditions initiales nulles, $pV(p)$ est la transformée de la dérivée de $v$. On retrouve l'équation différentielle
 
 $$\boxed{\tau\,\frac{dv}{dt} + v = K\,u}$$
 
 ### Q35
 #### Solution
-Sur $[kT_e, (k+1)T_e]$, $u = u_k$ (BOZ) ; la solution de l'équation de Q34, avec $v(kT_e) = v_k$, est $v(t) = K u_k(1 - e^{-t/\tau}) + v_k e^{-t/\tau}$. À $t = (k+1)T_e$ :
+Sur $[kT_e,(k+1)T_e[$, le bloqueur impose $u(t)=u_k$. Dans la formule du sujet, $V_k$ est une constante d'intégration si $t$ désigne le temps absolu. Aux deux bornes, par continuité de $v$, on a
+
+$$
+\begin{aligned}
+v_k &= Ku_k+(V_k-Ku_k)e^{-kT_e/\tau},\\
+v_{k+1} &= Ku_k+(V_k-Ku_k)e^{-(k+1)T_e/\tau}.
+\end{aligned}
+$$
+
+En multipliant la première égalité par $e^{-T_e/\tau}$ et en la retranchant de la seconde, on élimine $V_k$.
 
 $$v_{k+1} = K u_k\left(1 - e^{-T_e/\tau}\right) + v_k\, e^{-T_e/\tau}$$
 
-(à $t = kT_e$, on retrouve bien $v_k$). La récurrence $v_{k+1} + A v_k = B u_k$ s'écrit donc :
+Par identification avec $v_{k+1}+A v_k=B u_k$, on obtient
 
 $$\boxed{A = -e^{-T_e/\tau}}$$
 
@@ -414,19 +521,21 @@ $$B_f = B K_p K_{CNA}K_{cap}K_{CAN}$$
 
 ### Q37
 #### Solution
-Échelon $v_{ref,k} = v_{cons}$ pour $k \geq 0$, état initial $v_0$. Régime permanent ($v_{k+1} = v_k = v_p$) : $v_p(1+A_f) = B_f v_{cons}$, soit $v_p = \dfrac{B_f v_{cons}}{1+A_f}$. La solution, somme du régime permanent et d'un transitoire en $(-A_f)^k$ déterminé par la condition initiale, est :
+Pour $v_{ref,k}=v_{cons}$, la valeur stationnaire vérifie $(1+A_f)v_p=B_fv_{cons}$. Les gains sont positifs et $A>-1$, donc $1+A_f>0$.
+
+On obtient $v_p=B_fv_{cons}/(1+A_f)$. En retranchant l'équation stationnaire à la récurrence, on trouve $v_{k+1}-v_p=-A_f(v_k-v_p)$. L'écart est géométrique de premier terme $v_0-v_p$.
 
 $$\boxed{v(kT_e) = \frac{B_f\, v_{cons}}{1+A_f} + \left(v_0 - \frac{B_f\, v_{cons}}{1+A_f}\right)(-A_f)^k}$$
 
 ### Q38
 #### Solution
-Le régime transitoire $(-A_f)^k$ converge si et seulement si $|-A_f| < 1$ :
+La stabilité exige que l'écart au régime permanent tende vers zéro pour toute condition initiale. Il faut et il suffit que $(-A_f)^k$ tende vers zéro, donc que $|A_f|<1$. Aux bornes, un écart initial non nul reste constant ou alterne sans décroître.
 
 $$\boxed{-1 < A_f < 1 \quad \text{(condition nécessaire et suffisante de stabilité)}}$$
 
 ### Q39
 #### Solution
-Gain statique du bouclé numérique : $\dfrac{v_p}{v_{cons}} = \dfrac{B_f}{1+A_f}$. Avec $A = -e^{-T_e/\tau}$ et $B = K(1-e^{-T_e/\tau})$ :
+Sous la condition de Q38, le gain statique de la boucle numérique vaut $\dfrac{v_p}{v_{cons}} = \dfrac{B_f}{1+A_f}$. Avec $A = -e^{-T_e/\tau}$ et $B = K(1-e^{-T_e/\tau})$ :
 
 $$1 + A_f = (1 - e^{-T_e/\tau})(1 + K K_p K_{CNA}K_{cap}K_{CAN})$$
 
@@ -434,43 +543,62 @@ $$B_f = (1 - e^{-T_e/\tau}) K K_p K_{CNA}K_{cap}K_{CAN}$$
 
 $$\boxed{\frac{B_f}{1+A_f} = \frac{K K_p K_{CNA}K_{cap}K_{CAN}}{1 + K K_p K_{CNA}K_{cap}K_{CAN}} = K_F}$$
 
-**Oui** : la commande numérique a le même gain statique que le modèle continu (propriété de la discrétisation par bloqueur d'ordre zéro).
+Les deux modèles ont donc **le même gain statique** si la boucle numérique est stable. Les transitoires diffèrent en général. D'un échantillon au suivant, l'écart au régime permanent est multiplié par $-A_f$ dans la boucle numérique, contre $e^{-T_e/\tau_F}$ dans la boucle continue. Le premier facteur peut même être négatif.
 
 ### Q40
 #### Solution
-Sur la simulation de la figure 17 (Kp = 1, consigne $V_{cons} = V_{max}$) : le gain statique est le rapport de la valeur finale à la consigne, et la constante de temps $\tau_F$ est le temps au bout duquel la réponse atteint 63 % de sa valeur finale (pour un premier ordre, $t_{r5\%} \approx 3\tau_F$) :
+Pour $K_p=1$, la graduation $0{,}5\,V_{\max}$ de la figure 17 est à cinq divisions de l'origine. Le palier est à six divisions, pour une consigne $V_{\max}$. Le gain statique de la boucle vaut donc
 
-$$K_F = \frac{v(\infty)}{V_{cons}}$$
+$$\boxed{K_F(1)=\frac{v(\infty)}{V_{\max}}\simeq0{,}60}.$$
 
-$$v(\tau_F) = 0{,}63\, v(\infty)$$
+La réponse du premier ordre atteint $(1-e^{-1})v(\infty)\simeq0{,}38\,V_{\max}$ au bout d'une constante de temps. On lit environ **0,10 s** sur l'axe des temps. C'est la constante de temps en boucle fermée $\tau_F(1)$.
 
-*Limite* : la figure 17 est une image non OCRisée ; ses valeurs numériques ne sont pas lisibles dans le texte source — méthode de lecture donnée (voir revue).
+Pour retrouver la constante $\tau$ de la figure 14, on utilise $\tau_F=(1-K_F)\tau$ d'après Q33.
+
+$$\boxed{\tau\simeq\frac{0{,}10}{1-0{,}60}\ \mathrm{s}\simeq0{,}25\ \mathrm{s}}$$
 
 ### Q41
 #### Solution
-L'erreur statique de la boucle vaut $\varepsilon = 1 - K_F = \dfrac{1}{1 + K K_{cap}K_{CAN}K_{CNA} K_p}$. L'exigence $\varepsilon < 2\,\%$ impose :
+Posons $G=K K_{cap}K_{CAN}K_{CNA}$, de sorte que $K'K=G K_p$. Pour $K_p=1$, on a $K_F(1)=G/(1+G)$, d'où
 
-$$\frac{1}{1 + K K_{cap}K_{CAN}K_{CNA} K_p} < 0{,}02 \quad \Rightarrow \quad \boxed{K_p > \frac{49}{K K_{cap}K_{CAN}K_{CNA}}}$$
+$$G=\frac{K_F(1)}{1-K_F(1)}\simeq1{,}5.$$
 
-Si la figure 17 (pour $K_p = 1$) donne le gain $g = \dfrac{K'K}{1+K'K}$, alors $K K_{cap}K_{CAN}K_{CNA} = \dfrac{g}{1-g}$ et :
+L'erreur statique relative à un échelon vaut $\varepsilon=1-K_F$. L'exigence 2.1.2 impose
 
-$$\boxed{K_p > 49\,\frac{1-g}{g}}$$
+$$\frac{1}{1+G K_p}<0{,}02.$$
+
+Il faut donc $G K_p>49$. Avec la valeur lue en Q40,
+
+$$\boxed{K_p>\frac{49}{1{,}5}\simeq32{,}67}.$$
+
+On peut choisir **$K_p=33$**.
 
 ### Q42
 #### Solution
-Le système bouclé est du premier ordre : erreur statique $\varepsilon = \dfrac{1}{1+K'K K_p}$ et temps de réponse à 5 % $t_{r5\%} = 3\tau_F = \dfrac{3\tau}{1+K'K K_p}$. Avec le gain $K_p$ de Q41 ($\varepsilon < 2\,\%$) et la constante de temps lue sur la figure 17, on vérifie $t_{r5\%} < 100$ ms (exigence 2.1.1) :
+Avec $K_p=33$ et $G\simeq1{,}5$, le dénominateur $1+GK_p$ vaut environ 50,5. La boucle continue vérifie
 
-$$\boxed{\text{oui : avec le } K_p \text{ de Q41, le système satisfait les exigences de positionnement (précision } < 2\,\% \text{ et } t_{r5\%} < 100 \text{ ms)}}$$
+$$\varepsilon\simeq\frac{1}{50{,}5}\simeq1{,}98\,\%<2\,\%,$$
 
-*Limite* : valeurs de la figure 17 (image) non lisibles dans le texte ; les critères sont donnés sous forme de conditions (voir revue).
+$$\tau_F\simeq\frac{0{,}25}{50{,}5}\ \mathrm{s}\simeq5\ \mathrm{ms}.$$
+
+L'écart à la valeur finale décroît comme $e^{-t/\tau_F}$. Il reste donc moins de 5 % de l'écart initial après environ trois constantes de temps.
+
+$$\boxed{t_{r5\%}=\tau_F\ln 20\simeq15\ \mathrm{ms}<100\ \mathrm{ms}}$$
+
+**Les deux exigences de la table 2 sont satisfaites** pour la boucle de vitesse dans le modèle continu retenu par l'énoncé. Cette vérification ne lève pas la réserve de Q30 sur la durée du levage complet.
 
 ## Bilan
 
-- **Partie I (batterie)** : cohérence $E = UC$ ; $N = U/U_{cellule}$ (≈ 7 cellules de 3,6 V en série) ; chute de tension en charge lue sur les courbes de décharge (≈ 7 % > 5 %, d'où les 4 lignes en parallèle) ; loi de Nernst ($E_{eq} = E^\circ + k\log a$) : pendant la décharge $a_1$ diminue et $a_2$ augmente, donc $E_{1,eq} - E_{2,eq}$ diminue (pente des courbes) ; courbes i–E verticales (couples rapides) aux potentiels d'équilibre, point de fonctionnement, f.e.m. = 3,5 V, chute ohmique $r i_0$.
-- **Partie II (hacheur Full-Bridge)** : mode 1 $\langle v_s \rangle = +\alpha U$, mode 2 $\langle v_s \rangle = -\alpha U$ ; montée et descente n'ont pas le même rapport cyclique ($\alpha_{montée} > \alpha_{descente}$ car l'effort est plus grand en montée).
-- **Partie III (moteur cc et incertitudes)** : $\eta_g = F v/(UI)$ ; $\mu = 2\pi/(pr) \approx 2{,}09\times10^4$ rad/m ; $U = RI + \Phi\Omega_1$ donc $\Omega_1 = U/\Phi - (R/\Phi)I$ ; régression linéaire + **Monte-Carlo** (N = 10 000 tirages gaussiens) : $R = (9{,}3 \pm 0{,}5)\ \Omega$, $\Phi = (0{,}157 \pm 0{,}002)$ V·s/rad ; bilans : $\Gamma_{em} = \Gamma_u + \Gamma_p$, $P_e = P_s + P_J + P_p$ ; pertes principales = frottements/pertes fer $P_p$ ; ratio 10 % contre l'échauffement.
-- **Partie IV (cinématique)** : fermeture géométrique $\lambda^2 = B^2 + C^2 + 2BC\cos\theta_{03}$ ; $\theta_{03} = \arccos((\lambda^2 - B^2 - C^2)/(2BC))$ ; marchepied en translation ; $h = B_x\sin\theta_{03}$ non linéaire en $\lambda$ ; linéarisation sur $\lambda \in [424 ; 437{,}5]$ mm, pente ≈ 2,6.
-- **Partie V (statique)** : graphe des liaisons, problème plan isostatique ($h = 0$) ; TMS en C : $F_v = M_{tot} g\cos\theta_{03}/\sin(\theta_{01}-\theta_{03})$, soit 400 N dans la configuration défavorable ; vérin validé (v ≈ 5,6 mm/s à 400 N).
-- **Partie VI (profil de vitesse)** : trapèze symétrique, $t_1 = V_{max}/a_{max}$, $h = V_{max}(t_3 - t_1)$ ; AN (Vmax = 18 mm/s) : $t_1 \approx 36$ ms, $t_2 \approx 1{,}91$ s, $t_R = t_3 \approx 2{,}0$ s < 3 s → exigences 3.1.2 et 3.1.3 validées.
-- **Partie VII (commande)** : FTBF continue du 1er ordre $K_F/(1+\tau_F p)$ ; équation différentielle $\tau \dot v + v = Ku$ ; discrétisation BOZ : $A = -e^{-T_e/\tau}$, $B = K(1-e^{-T_e/\tau})$ ; boucle fermée $A_f = A + B K_p K_{CNA}K_{cap}K_{CAN}$, $B_f = B K_p K_{CNA}K_{cap}K_{CAN}$ ; solution $v_k = \dfrac{B_f v_{cons}}{1+A_f} + (v_0 - \dfrac{B_f v_{cons}}{1+A_f})(-A_f)^k$ ; stabilité ssi $-1 < A_f < 1$ ; gain statique numérique $= K_F$ (identique au continu) ; correction : $K_p > 49/(K K_{cap}K_{CAN}K_{CNA})$ pour $\varepsilon < 2\,\%$.
-- **Limites** : questions appuyées sur des figures images non OCRisées (figures 3, 11, 17 principalement, et les schémas) → méthodes données, valeurs déduites du texte ou de l'annexe 1, lectures signalées (voir revue).
+- **Partie I (batterie)**. Les sept cellules en série délivrent environ 25 V dans les conditions de Q1. La chute de tension de Q3 atteint environ 10 %. En décharge, $a_1$ diminue et $a_2$ augmente, ce qui réduit l'écart des potentiels d'équilibre. À charge fixée, les surpotentiels réduisent $E_1-E_2$ quand le courant augmente.
+- **Partie II (hacheur Full-Bridge)** : mode 1 $\langle v_s \rangle = +\alpha U$, mode 2 $\langle v_s \rangle = -\alpha U$ ; montée et descente n'ont pas le même rapport cyclique ($\alpha_{\text{montée}} > \alpha_{\text{descente}}$ car l'effort est plus grand en montée).
+- **Partie III (moteur cc et incertitudes)** : $\eta_g = F v/(UI)$ ; $\mu = 2\pi/(pr) \approx 2{,}09\times10^4$ rad/m ; $U = RI + \Phi\Omega_1$ donc $\Omega_1 = U/\Phi - (R/\Phi)I$ ; régression linéaire + **Monte-Carlo** (N = 10 000 tirages gaussiens) : $R = (9{,}3 \pm 0{,}5)\ \Omega$, $\Phi = (0{,}157 \pm 0{,}002)$ V·s/rad.
+
+  Les bilans donnent $\Gamma_{em} = \Gamma_u + \Gamma_p$, $P_e = P_s + P_J + P_p$. Le taux d’utilisation de 10 % limite l’échauffement dû aux pertes.
+- **Partie IV (cinématique)** : fermeture géométrique $\lambda^2 = B^2 + C^2 + 2BC\cos\theta_{03}$ ; $\theta_{03} = \arccos((\lambda^2 - B^2 - C^2)/(2BC))$ ; marchepied en translation circulaire ; $h = B_x\sin\theta_{03}$ non linéaire en $\lambda$ ; linéarisation sur $\lambda \in [424 ; 437{,}5]$ mm, pente moyenne ≈ 2,7 d’après la figure 11.
+- **Partie V (statique)**. Les six pivots et la glissière donnent un mécanisme plan isostatique. Le bilan en C donne $F_v=-2M_{tot}g\cos\theta_{03}/(3\sin\theta_{13})$. À la charge retenue de 400 N, la tige avance encore à environ 5,6 mm/s.
+- **Partie VI (profil de vitesse)**. Les deux rampes ont la même durée $t_1=t_3=V/a_{\max}$. Le temps total $t_R=h/V+V/a_{\max}$ vaut 1,98 s pour le siège et 5,16 s pour le marchepied avec les vitesses respectives annoncées.
+- **Partie VII (commande)** : FTBF continue du 1er ordre $K_F/(1+\tau_F p)$ ; équation différentielle $\tau \dot v + v = Ku$ ; discrétisation BOZ : $A = -e^{-T_e/\tau}$, $B = K(1-e^{-T_e/\tau})$.
+
+  En boucle fermée, $A_f = A + B K_p K_{CNA}K_{cap}K_{CAN}$, $B_f = B K_p K_{CNA}K_{cap}K_{CAN}$ ; solution $v_k = \dfrac{B_f v_{cons}}{1+A_f} + (v_0 - \dfrac{B_f v_{cons}}{1+A_f})(-A_f)^k$.
+
+  La condition de stabilité est $|A_f|<1$. En régime permanent, la boucle numérique stable a le même gain que la boucle continue. Avec $K_p=33$, le modèle continu donne une erreur de 1,98 % et un temps de réponse à 5 % proche de 15 ms.

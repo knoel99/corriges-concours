@@ -4,9 +4,11 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de Sciences industrielles du concours CCINP, filière MP, session 2025 (épreuve mutualisée avec E3A-Polyttech, durée 4 h, **calculatrices interdites**). Sujet de 21 pages, 3 pages d'annexes et un document réponse (DR) de 22 pages. Le support est le **robot à géométrie variable B2P2** (VGTV, *Variable Geometry Tracked Vehicle*) du laboratoire LARIS (Angers) : châssis arrière propulsif à deux essieux, partie avant inclinable (angle θ) et translatable (élongation e), chenilles inextensibles.
+Épreuve de Sciences industrielles du concours CCINP, filière MP, session 2025 (épreuve mutualisée avec e3a-Polytech, durée 4 h, **calculatrices interdites**). Sujet de 21 pages, 3 pages d'annexes et un document réponse (DR) de 22 pages. Le support est le **robot à géométrie variable B2P2** (VGTV, *Variable Geometry Tracked Vehicle*) du laboratoire LARIS (Angers) : châssis arrière propulsif à deux essieux, partie avant inclinable (angle θ) et translatable (élongation e), chenilles inextensibles.
 
 **Quatre parties indépendantes, 48 questions** :
 
@@ -15,15 +17,13 @@
 - **Partie III (Q29–Q43)** : étalonnage de l'accéléromètre ADXL335, filtrage passe-bas et calcul des angles de tangage β et de roulis φ en Python, contrôle de validité (exigence 1.2.4) ;
 - **Partie IV (Q44–Q48)** : requêtes SQL sur la base de données sites/zones/mesures, puis synthèse globale.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures, l'annexe 1 (diagramme des exigences), la documentation technique du capteur et le DR sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée, avec la limite signalée.
-
 ## Partie I — Caractérisation des performances de franchissement et condition de fonctionnement à géométrie variable
 
 **I.1 — Ratio de franchissement (Q1–Q8).** Modélisation d'une roue (masse M, rayon R, centre G) franchissant une marche de hauteur h (0 ≤ h ≤ R) : contact au sol en A, contact avec le coin de la marche en I, force motrice F = F x0 appliquée en G, poids P = −Mg y0, actions du sol sur la roue en I : T = X x0 + Y y0, roulement sans glissement en I. Pour le robot B2P2 (figure 4) : R = 63,5 mm, Lmax = 280 mm, θmax = 75°.
 
 ### Q1
 #### Solution
-Pour déterminer F_S sans faire intervenir les actions inconnues au point de contact I, on applique le **théorème du moment statique au point I** : le moment en I des actions de contact exercées en I y est nul.
+On isole la roue dans le référentiel du sol supposé galiléen. Au décollement, la réaction en A s'annule. On applique le **théorème du moment statique en I**, projeté sur $\vec z_0$. La réaction en I a un moment nul en ce point.
 
 ### Q2
 #### Solution
@@ -33,11 +33,17 @@ $$\mathcal{M}_I(\vec{F})\cdot\vec{z_0} = -(R-h)\,F$$
 
 $$\mathcal{M}_I(\vec{P})\cdot\vec{z_0} = d\,Mg$$
 
+L'équilibre impose $dMg-(R-h)F_S=0$. Pour $0\le h<R$, on obtient
+
 $$\boxed{F_S = \frac{Mg\sqrt{h(2R-h)}}{R-h}}$$
 
 ### Q3
 #### Solution
-Pour h = 0 : d = 0 donc $F_S = 0$. Pour h = R : d = R et R−h = 0, donc $F_S \to +\infty$. La hauteur maximale franchissable par un robot classique est donc h = R = D/2 (au-delà, le coin de la marche passe au niveau du centre de la roue et la force nécessaire diverge), d'où :
+Pour $h=0$, $d=0$ et $F_S=0$. À l'autre extrémité,
+
+$$\lim_{h\to R^-}F_S=+\infty.$$
+
+À $h=R$, le bras de levier de la force motrice est nul et aucune force horizontale finie en G ne peut équilibrer le moment du poids. La hauteur limite est donc $R$, ce qui donne le rapport $R/(2R)$.
 
 $$\boxed{\text{ratio}_{classique} = 0{,}5}$$
 
@@ -57,40 +63,35 @@ $$\boxed{F_D = F_S + \Delta F}$$
 
 $$\boxed{\Delta F = M\ddot{x}(t_i) - \frac{J\,\dot{\Omega}(t_i)}{R-h}}$$
 
-Au contact avec l'obstacle, sans glissement en I, I est le centre instantané de rotation : $\dot{x} = -(R-h)\Omega$, donc $\ddot{x}(t_i) = -(R-h)\dot{\Omega}(t_i)$, et :
-
-$$\boxed{\Delta F = \ddot{x}(t_i)\left(M + \frac{J}{(R-h)^2}\right)}$$
-
 ### Q5
 #### Solution
-Au moment où la roue entre en contact avec l'obstacle, elle roule vers l'avant : $\Omega(t_i) = -\dot{x}/R < 0$. Pour basculer autour de I, la rotation doit accélérer dans le même sens : $\dot{\Omega}(t_i) < 0$, donc $\ddot{x}(t_i) = -(R-h)\dot{\Omega}(t_i) > 0$. Alors $\Delta F > 0$ :
+À l'approche, $\dot x>0$ et la roue tourne dans le sens horaire, donc $\Omega<0$. Au contact, on considère que l'obstacle ralentit à la fois l'avancement et la rotation de la roue. Ainsi $\dot x$ diminue et $\Omega$ se rapproche de zéro, d'où $\ddot x(t_i)<0$ et $\dot\Omega(t_i)>0$.
 
-$$\boxed{F_D > F_S}$$
+Pour $0<h<R$, les deux termes de $\Delta F$ sont alors négatifs.
 
-**Il faut davantage de force en dynamique qu'en statique pour effectuer le basculement.**
+$$\boxed{F_D<F_S}$$
+
+**Il faut davantage de force en statique.** En dynamique, l'énergie cinétique acquise avant le contact contribue au franchissement.
 
 ### Q6
 #### Solution
-D'après le relevé expérimental de la figure 5 et la figure 4 (θmax = 75°), l'angle θ évolue approximativement de 0° (situation initiale) jusqu'à +75° pendant l'accostage, puis redescend :
+La figure 5 montre un départ vers $+40^\circ$, un maximum voisin de $+47^\circ$ et un minimum voisin de $-64^\circ$. La plage observée est donc d'environ $[-64^\circ\,;\,+47^\circ]$, soit une excursion d'environ $110^\circ$.
 
-$$\boxed{\theta \in [0°\,;\,75°] \ \text{environ}}$$
-
-C'est **compatible avec le cahier des charges** (exigence 1.2.3 : θmax = 75° ; annexe 1 en image non OCRisée — limite signalée).
+Elle est **compatible** avec les limites de $-75^\circ$ et $+75^\circ$ par rapport au châssis (annexe 1, exigence 1.2.3.1.1).
 
 ### Q7
 #### Solution
-Les quatre étapes du franchissement d'une marche de 22 cm, dans l'ordre :
+Sur les photos du document réponse (p. 4), l'avant prend appui sur la marche de 22 cm, puis le châssis monte tandis que l'avant se rabat. On numérote les photos ainsi.
 
-1. **Étape 1** : approche en position repos (partie avant horizontale, θ ≈ 0, e = 0) ;
-2. **Étape 2** : accostage — inclinaison vers le haut (θ > 0, jusqu'à θmax ≈ 75°) pour poser la partie avant sur le bord supérieur de la marche ;
-3. **Étape 3** : franchissement — inclinaison vers le bas (θ < 0) avec élongation e(θ) pendant que le châssis monte sur l'obstacle ;
-4. **Étape 4** : arrivée — retour en position repos (θ ≈ 0, e = 0) une fois la marche franchie.
-
-(Ordre déduit du texte de présentation ; les quatre schémas à numéroter figurant sur le DR sont des images non OCRisées — limite signalée.)
+```text
+Photos du DR     À gauche     À droite
+En haut          Étape 1      Étape 3
+En bas           Étape 2      Étape 4
+```
 
 ### Q8
 #### Solution
-Géométrie de la figure 4 : la hauteur maximale de marche franchissable est la cote verticale de l'extrémité de la partie avant inclinée de longueur L :
+Sur la figure 4, le coin I est au niveau du centre de la poulie avant. Ce centre se trouve à la hauteur $L\sin\theta$ au-dessus de l'axe de la poulie médiane, lui-même à la hauteur $R$.
 
 $$H_{max} = R + L\sin\theta$$
 
@@ -98,30 +99,38 @@ Le ratio de franchissement est le rapport à la dimension caractéristique de la
 
 $$\boxed{\text{ratio} = \frac{R + L\sin\theta}{2R}}$$
 
-Avec R = 63,5 mm, Lmax = 280 mm et θmax = 75° :
+Avec $R=63{,}5\,\mathrm{mm}$, $L_{\max}=280\,\mathrm{mm}$ et $\theta_{\max}=75^\circ$, on utilise $\sin(45^\circ+30^\circ)=(\sqrt 6+\sqrt 2)/4\simeq 0{,}966$.
 
-$$H_{max} = 63{,}5 + 280\sin 75° \approx 334\ \text{mm}$$
+$$H_{\max} = (63{,}5 + 280\sin 75^\circ)\,\mathrm{mm} \approx 334\,\mathrm{mm}$$
 
 $$\boxed{\text{ratio}_{max} = \frac{334}{2\times 63{,}5} \approx 2{,}6}$$
 
-L'exigence 1.2.1 (tableau 1 : ratio annoncé 2,5 pour le B2P2) est **validée** : 2,6 ≥ 2,5, très supérieur au 0,5 d'un robot classique. **Conclusion** : le robot B2P2 satisfait l'exigence 1.2.1.
+Ce résultat dépasse le ratio demandé de 2,5 (annexe 1, exigence 1.2.1). **La capacité géométrique est suffisante.** Les cotes du tableau 1 donnent $35/12\simeq 2{,}9$, en désaccord avec son ratio affiché. Le calcul ci-dessus utilise les cotes de la figure 4, comme demandé.
 
 **I.2 — Condition géométrique de fonctionnement (Q9–Q15).** Chenille inextensible de longueur Lc, poulies de diamètre D aux points A (essieu arrière), B (articulation châssis/partie avant) et C (essieu avant) ; AB = L1 x0, BC = (L2 + e(θ)) x2, AC = L(θ) x1, avec e(0) = 0. R1 (angle α) est associé à la partie haute de la chenille, R2 (angle θ) à la partie avant.
 
 ### Q9
 #### Solution
-- **Paramètres constants** : L1, L2, D, Lc (géométrie du châssis et chenille inextensible) ;
-- **Paramètres variables** : θ, α, e(θ), L(θ).
+- **Paramètres constants parmi les six proposés** — $L_1$ et $L_2$.
+- **Paramètres variables** — $\theta$, $\alpha$, $e(\theta)$ et $L(\theta)$.
 
 ### Q10
 #### Solution
-À θ = α = 0 (robot aligné, e(0) = 0) : deux brins rectilignes de longueur L1 + L2 et deux demi-circonférences de diamètre D autour des poulies d'extrémité A et C :
+À $\theta=\alpha=0$, les trois centres sont alignés et $e(0)=0$.
+
+```text
+        ╭───────────────────────────╮  ↑
+       ( A ────── L₁ ── B ─── L₂ ── C ) D
+        ╰───────────────────────────╯  ↓
+```
+
+Les deux brins droits mesurent chacun $L_1+L_2$. Les deux demi-cercles aux extrémités forment un tour de diamètre $D$.
 
 $$\boxed{L_c = 2(L_1 + L_2) + \pi D}$$
 
 ### Q11
 #### Solution
-Dans le cas général, la chenille comporte le brin supérieur A→C de longueur L(θ), les brins inférieurs C→B et B→A de longueurs respectives L2 + e(θ) et L1, et les arcs autour des trois poulies dont la somme des angles de contact vaut 2π (soit un arc total de longueur πD) :
+Dans la configuration de la figure 7, la chenille comporte le brin supérieur A→C de longueur L(θ), les brins inférieurs C→B et B→A de longueurs respectives L2 + e(θ) et L1, et les arcs autour des trois poulies dont la somme des angles de contact vaut 2π (soit un arc total de longueur πD) :
 
 $$\boxed{L_c = L(\theta) + L_1 + L_2 + e(\theta) + \pi D}$$
 
@@ -157,7 +166,11 @@ $$\boxed{L^2(\theta) = L_1^2 + (L_2+e(\theta))^2 + 2L_1(L_2+e(\theta))\cos\theta
 
 ### Q15
 #### Solution
-En injectant L(θ) = L1 + L2 − e(θ) (Q12) dans la relation de Q14 et en développant :
+En développant $(L_1+L_2-e)^2$ dans l'égalité de Q14, les termes en $e^2$ s'annulent. Après division par 2, il reste
+
+$$e\bigl[L_1+2L_2+L_1\cos\theta\bigr]=L_1L_2(1-\cos\theta).$$
+
+Le coefficient de $e$ est au moins égal à $2L_2>0$, d'où
 
 $$\boxed{e(\theta) = \frac{F\,[1-\cos\theta]}{G + H\cos\theta}}$$
 
@@ -171,11 +184,17 @@ $$H = L_1$$
 
 ## Partie II — Vérification des performances des systèmes de commande (inclinaison et élongation)
 
-**II.1–II.2 (Q16–Q22)** : moteur CC de l'axe d'inclinaison (R = 0,41 Ω, L = 0,07 mH, ke = kc = 1,91·10⁻², J = 42·10⁻⁷ kg·m²), partie orientable de masse m = 2 kg assimilée à une masse ponctuelle à d = 15 cm de l'axe de rotation, réducteur de gain Kr = θ/θm = 1/43, codeur Kcap, adaptateur Ka, correcteur C(p), amplificateur-variateur G. On retiendra Hm(p) = Km/(1+τp). **II.3–II.4 (Q23–Q28)** : H(p) non corrigée = 25/[(1+τp)p(1+0,05p)] (Kcor = 1), performances (tableau 2 : MP = 80°, MG = 20 dB, dépassement 2 %, erreur statique 1°, tr5% ≈ 1 s), perturbation Cre, correcteur PI, protection du moteur (Umax = 20 V).
+**II.1–II.2 (Q16–Q22)** : moteur CC de l'axe d'inclinaison (R = 0,41 Ω, L = 0,07 mH, ke = kc = 1,91·10⁻², J = 42·10⁻⁷ kg·m²), partie orientable de masse m = 2 kg assimilée à une masse ponctuelle à d = 15 cm de l'axe de rotation, réducteur de gain Kr = θ/θm = 1/43, codeur Kcap, adaptateur Ka, correcteur C(p), amplificateur-variateur G. On retiendra Hm(p) = Km/(1+τp). **II.3–II.4 (Q23–Q28)** : $H(p)=25/[p(1+0{,}05p)]$ en boucle ouverte sans correction (Kcor = 1), performances (tableau 2 : MP = 80°, MG = 20 dB, dépassement 2 %, erreur statique 1°, tr5% ≈ 1 s), perturbation Cre, correcteur PI, protection du moteur (Umax = 20 V).
 
 ### Q16
 #### Solution
-L'inertie de la partie orientable, ramenée sur l'axe du moteur, est multipliée par (dθ/dθm)² = 1/43² :
+La vitesse de la masse ponctuelle a pour norme $d|\dot\theta|=d|\omega_m|/43$. L'égalité des énergies cinétiques donne l'inertie de la charge seule ramenée au moteur.
+
+$$\tfrac12 J_{\rm charge}\omega_m^2=\tfrac12 m(d\omega_m/43)^2$$
+
+$$\boxed{J_{\rm charge}=\frac{md^2}{43^2}\simeq 2{,}43\cdot10^{-5}\,\mathrm{kg\,m^2}}$$
+
+On a donc $J_{\rm charge}/J\simeq5{,}8$. En incluant le rotor, l'inertie totale à employer dans l'équation (4) vaut
 
 $$\boxed{J_{eq} = J + \frac{m d^2}{43^2}}$$
 
@@ -195,7 +214,7 @@ $$E(p) = k_e\,\Omega_m(p)$$
 
 $$C_m(p) - C_{re}(p) = J_{eq}\,p\,\Omega_m(p)$$
 
-Transmittances des blocs du schéma : **1/(R+Lp)** entre (U − E) et I, **kc** entre I et Cm, **ke** en retour (E = ke Ωm), **1/(Jeq p)** entre (Cm − Cre) et Ωm.
+Transmittances des blocs du schéma : **1/(R+Lp)** entre (U − E) et I, **kc** entre I et Cm, **ke** en retour (E = ke Ωm), **1/(Jeq p)** entre le couple résultant et Ωm. Sur le DR, $C_{re}=0$, donc le dernier bloc reçoit directement $C_m$.
 
 ### Q18
 #### Solution
@@ -215,77 +234,179 @@ $$\tau_e = \frac{L}{R} \approx 1{,}7\cdot10^{-4}\ \text{s}$$
 
 ### Q19
 #### Solution
-Réponse à un échelon de 10 V : la valeur finale donne $\Omega_m(\infty) = K_m \times 10$, soit $K_m \approx 52{,}4$ (rad/s)/V. La réponse est celle d'un second ordre apériodique (z ≫ 1 car τe ≪ τem) ; sous forme canonique :
+La courbe du DR (p. 10) croît sans dépassement et sa tangente initiale paraît oblique à l'échelle du tracé. On identifie un **premier ordre**. Pour l'échelon de 10 V, le palier est voisin de $525\,\mathrm{rad\,s^{-1}}$.
 
-$$H_m(p) = \frac{K_m}{1 + \frac{2z}{\omega_0}p + \frac{p^2}{\omega_0^2}}$$
+$$K_{m,\rm id}\simeq\frac{525}{10}=52{,}5\,\mathrm{rad\,s^{-1}\,V^{-1}}$$
 
-avec $\omega_0 = 1/\sqrt{\tau_{em}\tau_e} \approx 427$ rad/s et $z = (\tau_{em}+\tau_e)/(2\sqrt{\tau_{em}\tau_e}) \approx 6{,}9$ : deux pôles réels, $\tau_1 \approx \tau_{em} \approx 0{,}032$ s et $\tau_2 \approx \tau_e$. Forme retenue :
+Le seuil de 95 % vaut environ $500\,\mathrm{rad\,s^{-1}}$. Il est atteint vers $0{,}07\,\mathrm{s}$. Comme $e^{-t_{5\%}/\tau}=0{,}05$, on a $t_{5\%}=\tau\ln 20\simeq 3\tau$, d'où $\tau\simeq 0{,}023\,\mathrm{s}$.
 
-$$\boxed{H_m(p) \approx \frac{K_m}{1+\tau p}}$$
-
-avec τ ≈ τem ≈ 0,032 s. (Réponse indicielle sur le DR, image non OCRisée : la méthode est la lecture de la valeur finale et de la pente à l'origine — limite signalée.)
+$$\boxed{H_m(p)\simeq\frac{52{,}5}{1+0{,}023p}}$$
 
 ### Q20
 #### Solution
-Q18 (modèle) et Q19 (identification) donnent le même gain $K_m \approx 52{,}4$ et la même constante dominante $\tau \approx 0{,}032$ s. Les écarts viennent des termes négligés (couple résistant, saturation, non-linéarités) et du second pôle $\tau_e \approx 1{,}7\cdot10^{-4}$ s, invisible sur la réponse indicielle : le modèle du premier ordre $H_m = K_m/(1+\tau p)$ est validé.
+Les gains concordent à moins de 1 % ($52{,}4$ et $52{,}5\,\mathrm{rad\,s^{-1}\,V^{-1}}$). Dans le modèle de Q18, $\tau_e/\tau_{em}\simeq 0{,}005$. On peut donc approcher le dénominateur par
+
+$$1+\tau_{em}p+\tau_{em}\tau_e p^2\simeq(1+\tau_{em}p)(1+\tau_e p).$$
+
+Le pôle rapide, voisin de $-1/\tau_e$, a peu d'effet à l'échelle du DR. Le pôle dominant donne une constante de temps voisine de $32\,\mathrm{ms}$, contre $23\,\mathrm{ms}$ par identification. L'écart, environ 28 % de la prévision, peut notamment venir de l'estimation de l'inertie par une masse ponctuelle, puisque $\tau_{em}$ est proportionnelle à $J_{eq}$.
 
 ### Q21
 #### Solution
-En regroupant le schéma de la figure 8 (chaîne directe : ε → C(p) → G → Hm(p) → 1/p → θm → Kr → θ ; retour : θm → Kcap → ε) :
+Sur la figure 8, $H_1$ transforme la vitesse du moteur en position angulaire. À conditions initiales nulles,
 
-$$H_1(p) = C(p)\,G\,H_m(p)\,\frac{1}{p}$$
-
-$$H_1(p) = \frac{K_{cor}\,G\,K_m}{p\,(1+\tau p)(1+0{,}05p)}$$
+$$H_1(p)=\frac{\Theta_m(p)}{\Omega_m(p)}=\frac1p.$$
 
 $$H_2(p) = K_r$$
 
 $$K_r = \frac{1}{43}$$
 
-Pour un contrôle correct (comparaison en unités de θ, sachant θm = 43θ) :
+Le codeur mesure l'angle moteur. Le comparateur forme donc
 
-$$\boxed{K_a = \frac{1}{K_{cap}}}$$
+$$\varepsilon=K_a\Theta_c-\frac{K_{cap}}{K_r}\Theta.$$
+
+Pour que cet écart s'annule lorsque $\Theta=\Theta_c$ quelle que soit la consigne, il faut
+
+$$\boxed{K_a=\frac{K_{cap}}{K_r}=43K_{cap}}.$$
 
 ### Q22
 #### Solution
-Schéma équivalent à retour unitaire (figure 9) : H(p) = Ka·Kcap·H1·H2, soit :
+En remplaçant $\varepsilon$ par $K_a(\Theta_c-\Theta)$, on obtient
 
-$$\boxed{H(p) = \frac{K_{cor}\,G\,K_m\,K_r}{(1+\tau p)\,p\,(1+0{,}05p)}}$$
+$$\Theta=K_r H_1 H_m G K_{cor}K_a(\Theta_c-\Theta).$$
 
-(Ka = 1/Kcap ; avec Kcor = 1, l'énoncé donne K = G·Km·Kr = 25.)
+Puisque $K_aK_r=K_{cap}$, la fonction de transfert **en boucle ouverte** de la figure 9 est
+
+$$\boxed{H(p)=\frac{K_{cor}K_{cap}G K_m}{p(1+\tau p)}}.$$
 
 ### Q23
 #### Solution
-H(p) = 25/[(1+τp)p(1+0,05p)] avec τ ≈ 0,032 s. Pulsations de cassure : ω2 = 1/0,05 = 20 rad/s et ω1 = 1/τ ≈ 31 rad/s. Diagramme asymptotique du gain : 28 dB à ω = 1 rad/s, pente −20 dB/déc jusqu'à 20 rad/s, −40 dB/déc jusqu'à ≈ 31 rad/s, puis −60 dB/déc. Phase asymptotique : −90° (intégrateur), puis −180° au-delà de 20 rad/s, −270° au-delà de 31 rad/s. Caractéristiques : pulsation de coupure à 0 dB $\omega_{B0} \approx 17$ rad/s avec marge de phase MP ≈ 21° ; la phase vaut −180° à ω ≈ 25 rad/s où le gain vaut ≈ −6,5 dB, soit une marge de gain MG ≈ 6,5 dB.
+La partie II.3 impose $H(p)=25/[p(1+0{,}05p)]$. Pour $\omega$ en $\mathrm{rad\,s^{-1}}$, le gain réel en décibels et la phase sont
+
+$$G_{\rm dB}(\omega)=20\log_{10}(25/\omega)-10\log_{10}\bigl(1+(\omega/20)^2\bigr),$$
+
+$$\varphi(\omega)=-90^\circ-\arctan(\omega/20).$$
+
+La seule cassure est à $20\,\mathrm{rad\,s^{-1}}$. L'asymptote de gain part de 28 dB à $1\,\mathrm{rad\,s^{-1}}$, avec une pente de $-20$ dB/décade jusqu'à la cassure, puis de $-40$ dB/décade.
+
+À la cassure, le gain réel est de $-1{,}1$ dB, soit 3 dB sous l'asymptote, et la phase vaut $-135^\circ$. Les asymptotes de phase sont $-90^\circ$ puis $-180^\circ$.
+
+Les deux tracés ont pour abscisse la pulsation en rad/s, en échelle logarithmique. Le signe `+` repère les asymptotes, `o` la courbe réelle et `*` leur superposition à l'échelle du croquis.
+
+```text
+Gain (dB)
+   30 *                 │                 │                 │
+      │****             │                 │                 │
+   20 │    *****        │                 │                 │
+      │         ****    │                 │                 │
+   10 │             ****+                 │                 │
+      │                 o***+             │                 │
+    0 ──────────────────────o**+─────────────────────────────
+      │                 │      o**        │                 │
+  -10 │                 │         **      │                 │
+      │                 │           **+   │                 │
+  -20 │                 │             o** │                 │
+      │                 │                **                 │
+  -30 │                 │                 │**               │
+      │                 │                 │  ***            │
+  -40 │                 │                 │     **          │
+      │                 │                 │       **        │
+  -50 │                 │                 │         **      │
+      │                 │                 │           ***   │
+      1                 10                100               1000
+
+Phase (°)
+  -90 ****++++++++++++++++++++            │                 │
+      │   ooooooooo     │                 │                 │
+      │            oooo │                 │                 │
+      │                ooo                │                 │
+      │                 │ ooo             │                 │
+ -135 │                 │    oo           │                 │
+      │                 │      ooo        │                 │
+      │                 │         ooo     │                 │
+      │                 │            oooo │                 │
+      │                 │                ooooooooo          │
+ -180 │                 │     ++++++++++++++++++++***********
+      1                 10                100               1000
+```
+
+À 0 dB, $\omega_c^2[1+(\omega_c/20)^2]=25^2$, soit $\omega_c\simeq18{,}4\,\mathrm{rad\,s^{-1}}$. La phase vaut alors $-132{,}6^\circ$. Elle reste strictement supérieure à $-180^\circ$ à toute pulsation finie.
+
+$$\boxed{M_\varphi\simeq47{,}4^\circ}$$
+
+$$\boxed{M_G=+\infty}$$
 
 ### Q24
 #### Solution
-Tableau des performances du système non corrigé et non perturbé : **erreur statique nulle** (l'intégrateur 1/p de la chaîne directe annule l'erreur de position pour un échelon de consigne) ; marges (Q23) : MP ≈ 21° < 80° requis et MG ≈ 6,5 dB < 20 dB requis, donc stabilité non conforme ; dépassement et temps de réponse à 5 % se lisent sur la réponse temporelle de la figure 10 (image non OCRisée — méthode : D% au premier maximum, tr5% à l'entrée dans la bande ±5 % de la valeur finale — limite signalée).
+Le gain statique en boucle fermée est unitaire grâce à l'intégrateur de la boucle ouverte. La figure 10 donne un premier pic voisin de 1,23 rad pour 1 rad demandé. Le premier creux passe juste sous 0,95 rad. Il faut donc attendre le retour dans la bande de 0,95 à 1,05 rad après ce creux.
+
+```text
+Critère               Niveau       Validation (tableau 2)
+Marge de phase        47°          Non, minimum 80°
+Marge de gain         Infinie      Oui, minimum 20 dB
+Dépassement           ≈ 23 %       Non, maximum 2 %
+Erreur statique       0°           Oui, maximum 1°
+Réponse à 5 %         ≈ 0,35 s     Non si 1 s est la cible
+```
+
+Le temps de réponse paraît trop court pour faciliter la reprise en main. Le tableau 2 ne donne pas de tolérance précise autour de la seconde.
+
+**Le système est stable mais insuffisamment amorti.** La marge de phase et le dépassement suffisent à conclure à la non-conformité.
+
+La figure 10 et le modèle arrondi de II.3 diffèrent légèrement. Avec $0{,}05\,\mathrm{s}$, la fonction en boucle fermée est $500/(p^2+20p+500)$. Sa réponse à l'échelon unitaire vaut
+
+$$\theta(t)=1-e^{-10t}\bigl(\cos(20t)+0{,}5\sin(20t)\bigr).$$
+
+Elle donne 21 % de dépassement et un premier creux à $1-e^{-\pi}\simeq0{,}957$, déjà dans la bande. On trouverait alors environ $0{,}235\,\mathrm{s}$ à 5 %. Le tableau reprend la lecture graphique demandée.
 
 ### Q25
 #### Solution
-Origine physique de Cre (hors frottements) : le **couple de pesanteur de la partie orientable** (bras de levier de son poids autour de l'axe d'inclinaison). Dans le schéma de la figure 8, cette perturbation entre à la sommation de l'équation mécanique (4) : elle se soustrait à Cm **en amont du bloc 1/(Jeq p)** du modèle moteur.
+Origine physique de Cre (hors frottements) : le **couple de pesanteur de la partie orientable** (bras de levier de son poids autour de l'axe d'inclinaison). Dans le schéma de la figure 8, cette perturbation entre dans le bloc moteur $H_m(p)$, à la sommation de l'équation mécanique (4) : elle se soustrait à Cm **en amont du bloc 1/(Jeq p)** du modèle moteur.
 
 ### Q26
 #### Solution
-La perturbation échelon Cre0 entre avant l'intégrateur de position ; par le théorème de la valeur finale, l'erreur statique résultante vaut :
+Avec le correcteur proportionnel, la boucle ouverte est de classe 1. Son intégrateur de position est en aval de la perturbation. En régime permanent, le moteur est arrêté et doit équilibrer le couple $C_{re0}$. Sa force contre-électromotrice est nulle, d'où $u_\infty=R C_{re0}/k_c$.
+
+Or $u_\infty=GK_{cor}K_a\Delta\theta_\infty$, où $\Delta\theta_\infty$ est l'erreur de position. En utilisant $K=GK_{cor}K_{cap}/k_e=25$ et la relation de Q21, on trouve
 
 $$\Delta\theta_\infty = \frac{K_r\,R}{k_c k_e\,K}\,C_{re0}$$
 
-$$\frac{K_r R}{k_c k_e K} = \frac{0{,}41}{43\times(1{,}91\cdot10^{-2})^2\times25} \approx 1{,}05\ \text{rad/(N·m)} \approx 60°\text{/(N·m)}$$
+$$\frac{K_r R}{k_c k_e K} \simeq 1{,}05\,\mathrm{rad/(N\,m)} \simeq 60^\circ/\mathrm{(N\,m)}$$
 
-Avec le couple de pesanteur ramené sur l'axe moteur $C_{re0} = mgd/43 \approx 0{,}068$ N·m : $\Delta\theta_\infty \approx 4{,}1° > 1°$. **L'exigence n'est pas validée en proportionnel pur.** **Correcteur proposé : un PI**, $C(p) = K_{cor}(1+\tau_i p)/(\tau_i p)$, qui ajoute un intégrateur en amont du point d'injection de la perturbation et annule donc l'erreur statique vis-à-vis d'un échelon de couple résistant.
+La limite de $1^\circ$ impose donc $|C_{re0}|\lesssim 0{,}017\,\mathrm{N\,m}$. L'amplitude de l'échelon n'est pas fixée. Pour la charge de Q25, avec le bras horizontal et une transmission idéale, le couple ramené au moteur vaut au maximum $mgd/43\simeq0{,}068\,\mathrm{N\,m}$. L'erreur atteindrait $4{,}1^\circ$. **Le proportionnel seul ne garantit donc pas l'exigence.**
+
+On choisit un **correcteur PI**, $C(p)=K_i(1+\tau_i p)/(\tau_i p)$. Il porte la boucle ouverte en classe 2. Son intégrateur en amont de la perturbation permet de maintenir la tension nécessaire avec une erreur finale nulle, pour une boucle stable et hors saturation.
 
 ### Q27
 #### Solution
-Parmi les couples proposés (figures 11a et 11b), c'est **(Ki, τi) = (0,1 ; 100 s)** qui convient : la figure 11b (Ki = 0,1, τi = 100 s) donne une marge de phase ≈ 80° et une marge de gain ≥ 20 dB, et la figure 11a donne un dépassement ≈ 2 % avec un temps de réponse à 5 % de l'ordre de la seconde. **Synthèse** : avec $C(p) = K_i(1+\tau_i p)/(\tau_i p)$,
+On retient **$K_i=0{,}1$ et $\tau_i=100\,\mathrm{s}$** (trait plein, en bas à droite de la figure 11a). Pour cette constante de temps, $K_i=0{,}01$ donne une réponse trop lente et $K_i=1$ un dépassement excessif. Le modèle imposé en II.4 utilise désormais $0{,}055\,\mathrm{s}$.
 
-$$H_c(p) = \frac{25\,K_i\,(1+\tau_i p)}{\tau_i\,p^2\,(1+\tau p)(1+0{,}05p)}$$
+$$H_c(p)=\frac{25K_i(1+\tau_i p)}{\tau_i p^2(1+0{,}055p)}$$
 
-système de classe 2 : erreur statique nulle (consigne et perturbation échelon), marges et rapidité conformes au tableau 2 → **cahier des charges validé**. (Valeurs lues sur les figures 11a/11b, images non OCRisées — limite signalée.)
+À la coupure à 0 dB, $\omega_c\simeq 2{,}5\,\mathrm{rad\,s^{-1}}$ (figure 11b). La phase est voisine de $-98^\circ$ puisque
+
+$$\arg H_c(j\omega)=-180^\circ+\arctan(100\omega)-\arctan(0{,}055\omega).$$
+
+Elle reste supérieure à $-180^\circ$ pour toute pulsation strictement positive et finie. La réponse converge et l'intégrateur du PI assure le rejet statique de la perturbation (Q26).
+
+```text
+Critère                       Résultat       Exigence
+Marge de phase                ≈ 82°          ≥ 80°
+Marge de gain                 Infinie        ≥ 20 dB
+Dépassement                   ≈ 0 %          ≤ 2 %
+Erreur statique de consigne   0°             ≤ 1°
+Erreur finale sous charge     0°             ≤ 1°
+Temps de réponse à 5 %        ≈ 1,1 s        De l’ordre de 1 s
+```
+
+Sur la figure 11a, le dépassement est à peine perceptible et la réponse atteint 0,95 rad vers 1,1 s sans ressortir de la bande à 5 %.
+
+**Le réglage valide les six critères du tableau 2 dans le domaine linéaire.**
 
 ### Q28
 #### Solution
-C'est pour l'**échelon de forte amplitude (50°) sans protection** (figure 12a) que la tension maximale admissible Umax = 20 V est dépassée ; avec protection (figure 12b), elle ne l'est pas. **Composant proposé en sortie de variateur** : un limiteur de tension, par exemple un **montage écrêteur à diode Zener** réglé sur 20 V (ou la saturation du variateur). **Influence sur la rapidité** : pour un échelon de 50°, la tension étant écrêtée à 20 V, la montée est ralentie (pente limitée) : le temps de réponse augmente par rapport au cas sans limitation, au bénéfice de la protection du moteur.
+Sans protection (figure 12a), la tension initiale est d'environ 11 V pour 5° et 110 V pour 50°. **Seul l'échelon de 50° sans protection dépasse 20 V.**
+
+On place en sortie du variateur un **limiteur de tension** saturant à $\pm20\,\mathrm V$. Cette non-linéarité laisse la réponse à 5° inchangée. Pour 50°, la tension reste limitée pendant environ 1,8 s (figure 12b). Le seuil de 47,5° est atteint vers 2,2 s au lieu d'environ 1,1 s. Le moteur est protégé au prix d'un temps de réponse environ doublé.
 
 ## Partie III — Contrôle de la stabilité du robot B2P2 (Python)
 
@@ -293,21 +414,19 @@ Capteur accéléromètre triaxial ADXL335 (sorties Ax, Ay, Az en incréments ; p
 
 ### Q29
 #### Solution
-Ax mesure la projection selon l'axe x du capteur de l'accélération spécifique ; au repos avec x vertical (fig. 13), Ax = offset + 1g. Les grandeurs donnant l'offset (sortie pour 0 g) sont les mesures des axes horizontaux : **Ay = Az = 336 inc**. En tension :
+L'axe $x$ de la figure 13 est vertical. Au repos, la voie $A_x$ permet de mesurer une accélération de module $1\,g$. Les axes horizontaux donnent la sortie à $0\,g$. En supposant le même décalage sur les trois voies, **l'offset vaut $A_y=A_z=336$ incréments**.
 
 $$U_{offset} = 336\times\frac{5}{1024} \approx 1{,}64\ \text{V}$$
 
-C'est en accord avec la documentation technique (offset de l'ordre de Vcc/2 ≈ 1,65 V pour Vcc ≈ 3,3 V ; doc sur le DR, image non OCRisée — limite signalée).
+Le résultat concorde avec les **1,65 V à 0 g** annoncés dans le DR (p. 14).
 
 ### Q30
 #### Solution
-Le gain se déduit de la différence entre l'axe vertical et l'offset : 1 g correspond à Ax − Ay = 409 − 336 = 73 inc, soit :
+Pour une variation de $1\,g$, l'écart de lecture est $409-336=73$ incréments. La sensibilité mesurée vaut donc
 
-$$G_{capteur} = 73\times\frac{5}{1024} \approx 0{,}356\ \text{V/g}$$
+$$\boxed{G_{\rm capteur}=73\,\frac{5000}{1024}\,\mathrm{mV}/g\simeq356\,\mathrm{mV}/g}$$
 
-(soit environ 356 mV/g).
-
-En accord avec la documentation (≈ 300 mV/g typ, ≈ 330 mV/g à 3,3 V ; écart < 10 % avec la mesure) — limite : doc sur le DR en image.
+Le DR indique $300\,\mathrm{mV}/g$. La mesure est du même ordre de grandeur mais supérieure d'environ $(356-300)/300\simeq19\,\%$. **On ne peut pas conclure à la conformité du gain** sans tolérance sur la sensibilité.
 
 ### Q31
 #### Solution
@@ -319,9 +438,12 @@ En accord avec la documentation (≈ 300 mV/g typ, ≈ 330 mV/g à 3,3 V ; écar
 
 ### Q32
 #### Solution
-- `resu` : **liste de listes de chaînes de caractères** ; son premier élément est la liste des 4 champs de la première ligne de données ; dimension 120 × 4 (121 lignes du fichier moins la légende).
-- `resufloat` : **liste de listes de flottants**, même dimension 120 × 4.
-- Liste des temps (première colonne) :
+Après retrait de la légende, les deux listes contiennent 120 lignes de 4 éléments (figure 14).
+
+- `resu` est une **liste de listes de chaînes**. Son premier élément est `['0', '-0.040649', '0.013535', '-1.00293']`.
+- `resufloat` est une **liste de listes de flottants**. Son premier élément est `[0.0, -0.040649, 0.013535, -1.00293]`.
+
+La première colonne fournit la liste des temps en secondes.
 
 ```python
 temps = [L[0] for L in resufloat]
@@ -335,13 +457,13 @@ $$\boxed{\tau\,\frac{dA_f}{dt} + A_f = A}$$
 
 ### Q34
 #### Solution
-Par Euler explicite entre ti et ti+1 (A(ti) = Ai, Af(ti) = Aif) :
+La notation $A_f(t_i)=A^f_{i+1}$ imprimée avant Q33 décale l'indice d'un rang. Pour l'Euler explicite demandé, on note $A_i^f$ la valeur approchée de $A_f(t_i)$ et on évalue la dérivée au début du pas.
 
-$$\frac{A_{i f+1} - A_{i f}}{t_{i+1}-t_i} = \frac{A_i - A_{i f}}{\tau}$$
+$$\frac{A_{i+1}^f-A_i^f}{t_{i+1}-t_i}=\frac{A_i-A_i^f}{\tau}$$
 
-$$\boxed{A_{i f+1} = A_{i f} + \frac{t_{i+1}-t_i}{\tau}\,(A_i - A_{i f})}$$
+$$\boxed{A_{i+1}^f=A_i^f+\frac{t_{i+1}-t_i}{\tau}\,(A_i-A_i^f)}$$
 
-On propose **A0f = A0** (première mesure, non filtrée).
+On choisit $\boxed{A_0^f=A_0}$ pour initialiser le filtre à la première mesure.
 
 ### Q35
 #### Solution
@@ -359,22 +481,41 @@ def Filtrage(A, temps, f):
 
 ### Q36
 #### Solution
-Plus la fréquence de coupure fc est élevée, moins le filtrage lisse (Af reste proche du signal bruité A) ; plus fc est faible, plus le lissage est fort, mais plus le signal utile est déformé (atténuation et retard des variations rapides). Il faut un compromis : éliminer le bruit sans dénaturer la mesure.
+Quand la fréquence de coupure diminue, la constante de temps augmente. Le bruit rapide est mieux atténué, mais les variations utiles sont retardées et réduites. À 0,02 Hz, les deux pics de la figure 16 disparaissent presque. À 2 Hz, ils sont visibles et le signal reste lissé. À 20 Hz, les fluctuations rapides sont très marquées. Il faut donc préserver les variations utiles tout en atténuant le bruit.
 
 ### Q37
 #### Solution
-La fréquence retenue (figure 17) s'encadre par deux fréquences consécutives de la figure 16 : c'est la plus grande fréquence telle que le bruit soit encore nettement atténué sans déformation visible du signal utile. (Lecture directe sur les figures 16/17, images non OCRisées — limite signalée dans la revue ; aucune valeur chiffrée n'est inventée.)
+Sur la figure 17, les pics filtrés atteignent environ $\pm0{,}75\,g$. Ils sont plus marqués et moins retardés qu'à 2 Hz sur la figure 16. Les petites fluctuations sont encore nettement atténuées, alors qu'à 20 Hz le bruit est très présent. On en déduit l'encadrement graphique
+
+$$\boxed{2\,\mathrm{Hz}< f <20\,\mathrm{Hz}}.$$
 
 ### Q38
 #### Solution
-- **Tangage β** : figure plane dans le plan (Y0, Z0), rotation autour de X0 = X1 (vue selon l'axe x) ;
-- **Roulis φ** : figure plane dans le plan (X1, Z1), rotation autour de Y1 = Y2 (vue selon l'axe y).
+Les axes marqués ⊙ sortent de la feuille. Les angles positifs sont comptés dans le sens trigonométrique.
+
+```text
+  Tangage autour de X₀ = X₁       Roulis autour de Y₁ = Y₂
+
+     Z₁ ↖   ↑ Z₀  ↗ Y₁              X₂ ↖   ↑ X₁  ↗ Z₂
+         ╲  │  ╱                        ╲  │  ╱
+          ╲ │ ╱                          ╲ │ ╱
+           ╲│╱  β                         ╲│╱  φ
+            ⊙────────→ Y₀                  ⊙────────→ Z₁
+```
+
+Le tangage fait tourner le couple $(\vec Y_0,\vec Z_0)$ de $\beta$ vers $(\vec Y_1,\vec Z_1)$. Le roulis fait tourner $(\vec Z_1,\vec X_1)$ de $\varphi$ vers $(\vec Z_2,\vec X_2)$.
 
 ### Q39
 #### Solution
-Au repos (ou en quasi-statique), le capteur mesure A = +g Z0. Exprimé dans la base 2 (rotation β autour de x, puis φ autour de y) :
+En négligeant l'accélération due au mouvement, le capteur mesure $\vec A=g\vec Z_0$. Les deux figures de Q38 donnent successivement
 
-$$A_{x2} = g\cos\beta\sin\varphi$$
+$$\vec Z_0=\sin\beta\,\vec Y_1+\cos\beta\,\vec Z_1,$$
+
+$$\vec Z_1=\cos\varphi\,\vec Z_2-\sin\varphi\,\vec X_2.$$
+
+Comme $\vec Y_1=\vec Y_2$, on obtient
+
+$$A_{x2} = -g\cos\beta\sin\varphi$$
 
 $$A_{y2} = g\sin\beta$$
 
@@ -384,17 +525,27 @@ Pour β, φ ∈ [0, π/2], avec $A = \sqrt{A_{x2}^2+A_{y2}^2+A_{z2}^2} = g$ :
 
 $$\boxed{\beta = \arcsin\frac{A_{y2}}{A}}$$
 
-$$\beta = \arctan\frac{A_{y2}}{\sqrt{A_{x2}^2+A_{z2}^2}}$$
+Pour $\beta<\pi/2$, la projection sur le plan $(\vec X_2,\vec Z_2)$ a pour norme $g\cos\beta>0$. On a aussi
 
-$$\boxed{\varphi = \arctan\frac{A_{x2}}{A_{z2}}}$$
+$$\beta = \arctan\frac{A_{y2}}{\sqrt{A_{x2}^2+A_{z2}^2}}.$$
 
-(Cas φ = 0 : tanβ = Ay2/Az2, relation réutilisée ensuite par l'énoncé.)
+Pour $A_{z2}>0$, le quotient des deux autres composantes donne
+
+$$\boxed{\varphi = \arctan\frac{-A_{x2}}{A_{z2}}}.$$
+
+Si $A_{z2}=0$ et $A_{x2}<0$, alors $\varphi=\pi/2$.
+
+Si $A_{x2}=A_{z2}=0$, alors $\beta=\pi/2$ et **le roulis est indéterminable** par cette mesure. Sans roulis, on retrouve $\tan\beta=A_{y2}/A_{z2}$ lorsque le quotient est défini.
 
 ### Q40
 #### Solution
-M appartient au capteur en rotation autour de O (axe X0) à vitesse de rotation β̇ constante (β̈ = 0) : l'accélération est purement centripète, dirigée de M vers O :
+On pose $\vec u_r=\overrightarrow{OM}/r$ et $\vec u_t=\vec X_0\wedge\vec u_r$. En dérivant deux fois $\overrightarrow{OM}=r\vec u_r$, on obtient
 
-$$\vec{a}_{M\in capteur/0} = -r\,\dot{\beta}^2\,\vec{u_r}$$
+$$\vec a_{M/0}=r\ddot\beta\,\vec u_t-r\dot\beta^2\,\vec u_r.$$
+
+Sur les phases uniformes du tableau 4, $\ddot\beta=0$. L'accélération est centripète pendant les rotations.
+
+$$\vec a_{M/0}=-r\dot\beta^2\,\vec u_r$$
 
 $$\lVert\vec{a}_M\rVert = r\,\dot{\beta}^2$$
 
@@ -404,14 +555,15 @@ $$\lVert\vec{a}_M\rVert = 0{,}02\times(1{,}26)^2 \approx 0{,}032\ \text{m/s}^2$$
 
 $$\frac{\lVert\vec{a}_M\rVert}{g} \approx 0{,}3\,\% < 5\,\%$$
 
-**Conclusion** : l'hypothèse (accélérations propres < 5 % de g) est validée pendant le test de retournement, la mesure d'inclinaison est donc valide. (Angle du tableau 4 partiellement extrait de la source ; même avec Δβ = 2π, le rapport resterait inférieur à 5 %.)
+Le retour à vitesse opposée donne la même norme. Pendant la pause, l'accélération est nulle. **L'hypothèse de III.4 est vérifiée sur les trois phases**, hors transitions de vitesse que le tableau 4 ne modélise pas.
 
 ### Q41
 #### Solution
+Comme sur la figure 18, la liste non vide `A` contient les normes **en unités de $g$**. Les bornes 0,95 et 1,05 sont incluses. La longueur de la plus longue série est un nombre d'échantillons, renvoyé en flottant comme demandé.
+
 ```python
 def ControleA(A):
-    g = 9.81
-    hors = [abs(a - g) > 0.05*g for a in A]   # critère : A dans [0.95g ; 1.05g]
+    hors = [a < 0.95 or a > 1.05 for a in A]
     nb = sum(hors)
     pct = 100.0*nb/len(A)
     seq = 0
@@ -422,34 +574,48 @@ def ControleA(A):
             seq_max = max(seq_max, seq)
         else:
             seq = 0
-    return nb, pct, seq_max
+    return nb, pct, float(seq_max)
 ```
 
 ### Q42
 #### Solution
-Allure réelle attendue : β croît continûment de 0° à 180° pendant la phase 1, reste à 180° pendant la pause (phase 2), puis redescend à 0° pendant la phase 3 (courbe « en plateau »). La courbe fournie (Arctan) reste dans ]−90°, +90°[ et présente un **saut de 180°** lorsque β passe par 90°. **Cause de la discontinuité** : la fonction Arctan de Python ne renvoie que la valeur principale, dans ]−π/2, π/2[ ; quand β dépasse 90° (Az change de signe), l'angle affiché « saute » de +90° à −90°.
+Le tableau 4 impose une montée de 0° à 180°, une pause à 180°, puis le retour à 0°. À vitesse constante, les rampes idéales ont pour pentes $+72^\circ/\mathrm{s}$ et $-72^\circ/\mathrm{s}$.
+
+Sur le relevé du DR (p. 20), $A_z$ change de signe vers 2,5 s puis 8,7 s. Avant le premier saut et après le second, on suit la courbe fournie. **Entre les deux sauts, on la relève de 180°**. Aux deux passages, on place $\beta=90^\circ$. Le tracé en pointillés représente la branche à corriger.
+
+```text
+β (°)
+180 |              ╭──────────────╮
+    |            ╱                  ╲
+ 90 |          ●                      ●
+    |        ╱                          ╲
+  0 |──────╯       ················       ╰───────
+    |            ·                  ·
+-90 |          ·                      ·
+    0         2,5                    8,7         12  t (s)
+```
+
+En effet, $\arctan(A_y/A_z)$ ne détermine l'angle que modulo $180^\circ$ et renvoie une valeur dans $]-90^\circ,90^\circ[$. Le saut va de $+90^\circ$ à $-90^\circ$ à l'aller et en sens inverse au retour.
 
 ### Q43
 #### Solution
 ```python
-from math import atan, pi
-
 def Tangagecorrige(beta, accz, accy):
     betacor = []
     for i in range(len(beta)):
         x = accz[i]
         y = accy[i]
         if x > 0:
-            b = atan(y/x)
+            b = beta[i]
         elif x < 0 and y >= 0:
-            b = pi + atan(y/x)
+            b = beta[i] + 180.0
         elif x < 0 and y < 0:
-            b = -pi + atan(y/x)
+            b = beta[i] - 180.0
         elif x == 0 and y > 0:
-            b = pi/2
+            b = 90.0
         else:               # cas x == 0 et y < 0
-            b = -pi/2
-        betacor.append(180*b/pi)   # conversion en degrés
+            b = -90.0
+        betacor.append(b)
     return betacor
 ```
 
@@ -461,7 +627,7 @@ Base de données : table Site(refsite, nom, dates), table Zone(refzone, refsite,
 
 ### Q44
 #### Solution
-Les attributs **encadrés** sont les **clés primaires** (identifiant unique de chaque ligne dans sa table : refsite, refzone, refmesure, refcapteur) ; les attributs **soulignés** sont les **clés étrangères** (référence vers la clé primaire d'une autre table : refsite dans Zone, refzone et refcapteur dans Mesure).
+Les attributs **encadrés** sont les **clés primaires** qui identifient chaque ligne de leur table, soit `Site.refsite`, `Zone.refzone` et `Mesure.refmesure`. Les attributs **soulignés** sont les **clés étrangères**. `Zone.refsite` référence `Site.refsite` et `Mesure.refzone` référence `Zone.refzone`. Aucune de ces deux marques ne figure sur `refcapteur`.
 
 ### Q45
 #### Solution
@@ -474,7 +640,7 @@ WHERE nom = 'SITE1';
 ### Q46
 #### Solution
 ```sql
-SELECT SUM(Zone.duree)
+SELECT SUM(Zone."durée")
 FROM Zone
 JOIN Site ON Zone.refsite = Site.refsite
 WHERE Site.nom = 'SITE1';
@@ -494,12 +660,19 @@ WHERE M.refmesure = 1
 
 ### Q48
 #### Solution
-**Synthèse globale.** L'étude visait à valider partiellement le franchissement autonome d'un obstacle par le robot B2P2. La Partie I a caractérisé la capacité de franchissement par le ratio de franchissement : la modélisation statique puis dynamique d'une roue sur une marche a expliqué le ratio 0,5 des robots classiques et montré que le B2P2 atteint un ratio ≈ 2,6 (R = 63,5 mm, Lmax = 280 mm, θmax = 75°), validant l'exigence 1.2.1 (≥ 2,5) ; la condition géométrique de compatibilité entre élongation et inclinaison a ensuite été établie (L(θ) + e(θ) = L1 + L2, d'où e(θ) = L1L2(1−cosθ)/(L1+2L2+L1cosθ)), garantissant la tension de la chenille sans décheniller (exigence 1.2.3.2). La Partie II a modélisé l'axe d'inclinaison (moteur CC : Hm = Km/(1+τp) avec τ ≈ 0,032 s) et synthétisé la commande : le système non corrigé (MP ≈ 21°, MG ≈ 6,5 dB) ne satisfait pas le cahier des charges, mais le correcteur PI (Ki = 0,1, τi = 100 s) y parvient (MP ≈ 80°, MG ≥ 20 dB, dépassement ≈ 2 %, tr5% ≈ 1 s), l'erreur due à la perturbation étant annulée, avec une protection du moteur à 20 V (exigence 1.2.3.1.2). La Partie III a mis en place le traitement des données de l'accéléromètre ADXL335 (étalonnage : offset ≈ 1,64 V, gain ≈ 356 mV/g ; filtrage passe-bas ; calcul de β et φ ; contrôle de validité |A| ≈ g à 5 % près), validant le contrôle de stabilité du châssis (exigence 1.2.4). La Partie IV a enfin montré l'édition de rapports d'étude par requêtes SQL sur la base sites/zones/mesures. **Conclusion** : les exigences abordées (1.2.1, 1.2.3.1.2, 1.2.3.2, 1.2.4) sont satisfaites par les solutions retenues ; le principe de modification de la géométrie en autonomie est validé.
+**Synthèse globale.** L'étude visait à valider partiellement le franchissement autonome d'un obstacle par le robot B2P2.
+
+- **Franchissement.** La hauteur limite d'une roue simple correspond à un ratio de 0,5. Pour le B2P2, la géométrie à 75° donne un ratio voisin de 2,6, supérieur aux 2,5 demandés (1.2.1). L'inclinaison observée reste dans les limites de ±75° (1.2.3.1.1).
+- **Chenille.** La condition $L(\theta)+e(\theta)=L_1+L_2$ fournit la loi d'élongation nécessaire au maintien en tension (1.2.3.2). Il reste à vérifier que la course requise ne dépasse pas 10 cm et que les deux axes suivent cette loi de façon synchronisée.
+- **Inclinaison.** Sans correction, la marge de phase de 47° est trop faible et le dépassement d'environ 23 % est excessif. Le PI de gain 0,1 et de constante intégrale 100 s satisfait les critères dans le modèle linéaire (1.2.3.1.2). La limitation à 20 V protège le moteur, mais fait passer le temps de réponse à 5 % d'environ 1,1 s à 2,2 s pour un échelon de 50°.
+- **Stabilité.** L'étalonnage, le filtrage et la correction de quadrant permettent de suivre l'orientation du châssis en régime quasi statique. Sur la figure 18, la norme mesurée reste à moins de 5 % de $g$. Cette surveillance contribue à l'exigence 1.2.4. Pour prouver la stabilité, il faudrait aussi vérifier la position de la projection du centre de gravité dans le polygone de sustentation pendant tout le franchissement.
+- **Exploitation.** Les requêtes SQL permettent d'extraire les dates d'étude, la durée totale passée sur les zones et les mesures utiles au rapport.
+
+**Conclusion.** La géométrie et la commande d'inclinaison permettent d'envisager le franchissement. L'étude de l'axe isolé et le test du capteur ne suffisent pas à garantir le franchissement autonome complet.
 
 ## Bilan
 
-- **Partie I** : théorème du moment statique en I pour éliminer les actions de contact ; $F_S = Mg\sqrt{h(2R-h)}/(R-h)$, d'où le ratio 0,5 des robots classiques (h = R = D/2 au maximum) ; en dynamique $F_D = F_S + \ddot{x}(t_i)(M + J/(R-h)^2) > F_S$. Condition chenille : $L_c = L(\theta)+L_1+L_2+e(\theta)+\pi D = 2(L_1+L_2)+\pi D$, donc $L+e = \text{cste}$ ; fermeture du triangle ABC → $L^2 = L_1^2+(L_2+e)^2+2L_1(L_2+e)\cos\theta$ → $e(\theta) = L_1L_2(1-\cos\theta)/(L_1+2L_2+L_1\cos\theta)$. Ratio B2P2 ≈ 2,6 ≥ 2,5 (exigence 1.2.1 validée).
-- **Partie II** : moteur CC (équations (1)–(4) et schéma bloc), $H_m = K_m/(1+\tau_{em}p+\tau_{em}\tau_e p^2) \approx K_m/(1+\tau p)$ avec τ ≈ 0,032 s ; boucle $H(p) = K/[(1+\tau p)p(1+0{,}05p)]$ ; Bode (ω_B0 ≈ 17 rad/s, MP ≈ 21°, MG ≈ 6,5 dB) ; perturbation Cre (poids de la partie orientable) → erreur ≈ 60°/(N·m), non conforme → correcteur PI (Ki = 0,1, τi = 100 s) ; protection du moteur par écrêteur (Umax = 20 V).
-- **Partie III** : accéléromètre (offset 336 inc ≈ 1,64 V, gain 73 inc/g ≈ 356 mV/g) ; lecture de fichier (rstrip, replace, split, append, pop) ; filtre passe-bas $\tau\,dA_f/dt + A_f = A$ discrétisé par Euler explicite ; angles $\beta = \arcsin(A_{y2}/A)$, $\varphi = \arctan(A_{x2}/A_{z2})$ ; validité si $|A| \in [0{,}95g\,;\,1{,}05g]$ (aM ≈ 0,03 m/s² ≪ g) ; correction de l'angle par la fonction f(x,y) type atan2 pour lever la discontinuité de ±180°.
+- **Partie I** : théorème du moment statique en I pour éliminer les actions de contact ; $F_S = Mg\sqrt{h(2R-h)}/(R-h)$, d'où le ratio 0,5 des robots classiques (hauteur limite R = D/2) ; en dynamique $F_D<F_S$ lorsque l'obstacle freine la translation et la rotation. Condition chenille : $L_c = L(\theta)+L_1+L_2+e(\theta)+\pi D = 2(L_1+L_2)+\pi D$, donc $L+e = \text{cste}$ ; fermeture du triangle ABC → $L^2 = L_1^2+(L_2+e)^2+2L_1(L_2+e)\cos\theta$ → $e(\theta) = L_1L_2(1-\cos\theta)/(L_1+2L_2+L_1\cos\theta)$. Ratio B2P2 ≈ 2,6 ≥ 2,5 (exigence 1.2.1 validée).
+- **Partie II** — Le moteur CC est décrit par $H_m = K_m/(1+\tau_{em}p+\tau_{em}\tau_e p^2)$. La constante dominante prévue est de 32 ms, contre 23 ms par identification. Le modèle imposé en II.3, $H(p)=25/[p(1+0{,}05p)]$, donne une coupure à 18,4 rad/s, une marge de phase de 47° et une marge de gain infinie. Le PI de Q27 rejette un couple constant en régime permanent. La tension est limitée à 20 V.
+- **Partie III** — Accéléromètre (offset 336 inc ≈ 1,64 V, gain 73 inc/g ≈ 356 mV/g), lecture du fichier et filtre passe-bas $\tau\,dA_f/dt + A_f = A$ discrétisé par Euler explicite. En quasi-statique dans le domaine de Q39, $\beta=\arcsin(A_{y2}/A)$ et, pour $A_{z2}>0$, $\varphi=\arctan(-A_{x2}/A_{z2})$. Lors du retournement sans roulis, les signes de $A_y$ et $A_z$ permettent de corriger le quadrant du tangage. Le contrôle de la norme à 5 % près sert à repérer les mesures suspectes.
 - **Partie IV** : clés primaires/étrangères ; requêtes SQL (SELECT, JOIN, SUM, WHERE).
-- **Limites** : figures, annexe 1, documentation ADXL335 et DR en images non OCRisées → méthodes données, réponses déduites du texte ou lectures graphiques signalées (Q6, Q7, Q19, Q24, Q27, Q28, Q29–Q30, Q37, Q40, Q42).

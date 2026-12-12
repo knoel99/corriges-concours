@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet, série générale, session 2026 — sujet d'Amérique du Nord (code 26GENMATAN1, durée 2 h, coefficient 2, 8 pages). Le sujet comporte deux parties de nature très différente :
@@ -11,15 +13,23 @@
 - **Partie 1 — Automatismes** (6 points, 20 minutes, **calculatrice interdite**) : 8 questions sans justification demandée — calcul fractionnaire, pourcentage de réduction, QCM sur la nature d'un quadrilatère, équation du premier degré, lecture de repère, médiane d'une série, trigonométrie dans le triangle rectangle, diviseur d'un entier ;
 - **Partie 2 — Raisonnement et résolution de problèmes** (14 points, 1 h 40, calculatrice autorisée) : quatre exercices indépendants — exercice 1 (2,5 points) : réciproque de Pythagore, aires, parallélisme et théorème de Thalès ; exercice 2 (3,5 points) : fonctions $f(x)=(x-1)(x+3)$ et $g(x)=2x+1$, tableur, lecture graphique et équation ; exercice 3 (4 points, deux parties indépendantes) : pourcentages et probabilité sur une base de 50 000 images, puis écriture scientifique et conversions d'énergie (Wh, kWh, GWh) ; exercice 4 (2 points) : programmation par blocs de type Scratch (carrés et triangles équilatéraux).
 
-**Notions du programme mobilisées** : calcul fractionnaire et pourcentages ; équations du premier degré ; médiane ; cosinus dans le triangle rectangle ; divisibilité ; réciproque de Pythagore ; théorème de Thalès et angles alternes-internes ; image et antécédent, parabole et droite, références de cellules dans un tableur ; pourcentage, probabilité sur un effectif, proportionnalité ; écriture scientifique et conversions d'unités d'énergie ; lecture de blocs de programmation.
+**Notions du programme mobilisées** : calcul fractionnaire et pourcentages ; équations du premier degré ; médiane ; cosinus dans le triangle rectangle ; divisibilité ; réciproque de Pythagore ; théorème de Thalès et angles alternes-internes ; image et antécédent, lecture graphique et fonctions affines, références de cellules dans un tableur ; pourcentage, probabilité sur un effectif, proportionnalité ; écriture scientifique et conversions d'unités d'énergie ; lecture de blocs de programmation.
 
 **Difficulté et gestion du temps** : 20 minutes pour 8 questions en partie 1 (moins de 3 minutes par question, aucune justification : on enchaîne) ; environ 25 minutes par exercice en partie 2, la rédaction comptant pour 2 points. **Questions abordables à ne pas laisser passer** : Q1, Q2, Q4, Q6, Q7, Q8 de la partie 1, les questions 1 et 2 de l'exercice 1, les questions 1, 2, 3 et 5 de l'exercice 2, les questions 5, 6 et 7 de l'exercice 3.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (quadrilatère de la Q3, repère de la Q5, tableau du tableur et courbes de l'exercice 2, tableau de répartition de l'exercice 3, blocs, programmes et figures de l'exercice 4). Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; rien n'est inventé (limite détaillée dans la revue).
-
 ## Partie 1 — Automatismes (6 points)
 
-Partie « mécanismes » : aucune justification demandée, calculatrice interdite, une seule réponse exacte par QCM. Il faut enchaîner vite et juste. **Rappel de cours** : pour réduire un prix de $t\,\%$, on multiplie par le coefficient multiplicateur $1-\frac{t}{100}$ ; une équation $ax+b=c$ se résout en isolant $x$ ; la médiane d'une série de $n$ valeurs ($n$ impair) est, après tri croissant, la valeur de rang $\frac{n+1}{2}$ ; dans un triangle rectangle, $\cos(\text{angle}) = \frac{\text{côté adjacent à l'angle}}{\text{hypoténuse}}$ ; les diviseurs d'un entier s'obtiennent à partir de sa décomposition en produit de facteurs premiers.
+Partie « mécanismes » : aucune justification demandée, calculatrice interdite, une seule réponse exacte par QCM. Il faut enchaîner vite et juste.
+
+**Rappel de cours**
+
+Pour réduire un prix de $t\,\%$, on multiplie par le coefficient multiplicateur $1-\frac{t}{100}$. Une équation $ax+b=c$ avec $a\ne 0$ se résout en isolant $x$.
+
+La médiane d'une série de $n$ valeurs ($n$ impair) est, après tri croissant, la valeur de rang $\frac{n+1}{2}$.
+
+Dans un triangle rectangle, pour un angle aigu, $\cos(\text{angle}) = \frac{\text{côté adjacent à l'angle}}{\text{hypoténuse}}$.
+
+Les diviseurs d'un entier s'obtiennent à partir de sa décomposition en produit de facteurs premiers.
 
 ### Q1
 > [!INDICATION]
@@ -47,7 +57,7 @@ $$
 
 #### Solution
 
-Le prix après réduction est multiplié par $1-\frac{10}{100}$, soit $0{,}90$ :
+On multiplie le prix initial par $1-\frac{10}{100}$, soit $0{,}90$.
 
 $$
 \begin{aligned}
@@ -62,16 +72,16 @@ $$
 
 ### Q3
 > [!INDICATION]
-> Sur une figure tracée à main levée, seules les propriétés codées (traits de construction) comptent. Examiner les deux diagonales : se coupent-elles en leur milieu ? Sont-elles perpendiculaires ? Ont-elles même longueur ?
+> Sur une figure tracée à main levée, seules les propriétés codées comptent. Examiner les deux diagonales. Se coupent-elles en leur milieu ? Sont-elles perpendiculaires ? Ont-elles même longueur ?
 
 > [!INDICATION]
-> Rappeler les critères : parallélogramme si les diagonales se coupent en leur milieu ; losange si de plus elles sont perpendiculaires ; rectangle si de plus elles ont même longueur ; carré si les deux.
+> Comparer les marques sur les quatre demi-diagonales. Qu'indiquent-elles sur le milieu et la longueur de chaque diagonale ?
 
 #### Solution
 
-Méthode de lecture des diagonales : si elles se coupent en leur milieu, le quadrilatère est un parallélogramme ; si, de plus, elles sont perpendiculaires, c'est un **losange** (réponse A) ; si, de plus, elles ont même longueur, c'est un **rectangle** (réponse B) ; si les deux propriétés, c'est un **carré** (réponse C) ; sinon, réponse D.
+Les quatre demi-diagonales portent les mêmes doubles traits. Les diagonales se coupent donc en leur milieu, ce qui prouve que le quadrilatère est un parallélogramme. Comme elles ont aussi la même longueur, c'est un **rectangle (réponse B)**.
 
-La figure étant une image non lisible dans l'extraction textuelle, la lettre exacte se lit sur le sujet original en appliquant ces critères aux diagonales tracées.
+Aucun angle droit n'est codé entre les diagonales. On ne peut donc pas affirmer que ce rectangle est un carré.
 
 > [!METHODE]
 > Pour la nature d'un quadrilatère, on attaque toujours par les diagonales (milieu, perpendicularité, longueurs égales) ou par les côtés, jamais par l'allure du dessin à main levée.
@@ -102,11 +112,9 @@ $$
 
 #### Solution
 
-a. L'abscisse du point A est la projection verticale de A sur l'axe des abscisses (Ox).
+a. La verticale passant par A coupe l'axe des abscisses à la graduation $\boxed{-4}$.
 
-b. Les coordonnées du point B sont le couple (abscisse ; ordonnée) lu dans le repère : projection sur (Ox) puis sur (Oy).
-
-Les valeurs numériques de A et B sont portées sur le repère du sujet (image non lisible dans l'extraction textuelle) : la réponse s'y lit directement.
+b. B se trouve deux unités à gauche de l'origine et une unité en dessous. Ses coordonnées sont donc $\boxed{(-2\,;\,-1)}$.
 
 > [!PIEGE]
 > Ne pas inverser abscisse et ordonnée : l'abscisse est toujours la coordonnée « horizontale » (lue en premier), l'ordonnée la coordonnée « verticale ».
@@ -126,7 +134,7 @@ La médiane est la valeur de rang $\frac{9+1}{2}=5$ :
 $$\boxed{\text{médiane} = 11}$$
 
 > [!PIEGE]
-> La médiane n'est pas la moyenne : on ne calcule rien, on trie et on prend la valeur centrale. Avec un effectif impair, c'est une valeur de la série.
+> Ici, l'effectif est impair. Pour déterminer la médiane, il suffit de trier les valeurs et de prendre celle du milieu. Calculer la moyenne des neuf nombres répondrait à une autre question.
 
 ### Q7
 > [!INDICATION]
@@ -251,7 +259,7 @@ $$\boxed{\text{les droites (BC) et (ED) sont parallèles.}}$$
 > On a B ∈ (AE), C ∈ (AD) et (BC) ∥ (ED) : appliquer le théorème de Thalès dans le triangle AED.
 
 > [!INDICATION]
-> Isoler AB dans $\frac{AB}{AE}=\frac{BC}{ED}$ et conclure par une valeur exacte (fraction irréductible).
+> Isoler AB dans $\frac{AB}{AE}=\frac{BC}{ED}$ et donner sa valeur exacte.
 
 #### Solution
 
@@ -273,7 +281,9 @@ $$
 **La valeur exacte de AB est $\frac{33}{4}$ cm, soit 8,25 cm.**
 
 > [!PIEGE]
-> « Valeur exacte » = fraction irréductible ($\frac{33}{4}$), pas un arrondi. Ne pas écrire le rapport à l'envers : c'est $\frac{AB}{AE}=\frac{BC}{ED}$ (petit côté sur grand côté des deux côtés), pas $\frac{AB}{AE}=\frac{ED}{BC}$.
+> Dans les deux rapports, on divise une longueur du triangle ABC par la longueur correspondante du triangle AED. Ici, $AB>AE$ et $BC>ED$.
+>
+> Les écritures $\frac{33}{4}$ cm et $8{,}25$ cm sont toutes deux exactes.
 
 ### Q5
 > [!INDICATION]
@@ -287,7 +297,15 @@ $$\boxed{\widehat{ADE} \approx 49°}$$
 
 ## Partie 2 — Exercice 2 (3,5 points) : fonctions $f$ et $g$
 
-Exercice sur deux fonctions simples, $f(x)=(x-1)(x+3)$ (forme factorisée) et $g(x)=2x+1$ (affine). **Rappel de cours** : l'image de $x$ par $f$ s'obtient en remplaçant $x$ dans l'expression ; l'antécédent de $y$ par $g$ est la solution de $g(x)=y$ ; dans un tableur, une formule saisie en B3 et étirée vers la droite utilise des références relatives (B2 devient C2, D2…) ; un polynôme du second degré de coefficient dominant positif a pour courbe une parabole tournée vers le haut, une fonction affine a pour courbe une droite ; les solutions de $f(x)=g(x)$ sont les abscisses des points d'intersection des deux courbes.
+Exercice sur deux fonctions simples, $f(x)=(x-1)(x+3)$ (forme factorisée) et $g(x)=2x+1$ (affine).
+
+**Rappel de cours**
+
+L'image de $x$ par $f$ s'obtient en remplaçant $x$ dans l'expression. L'antécédent de $y$ par $g$ est la solution de $g(x)=y$.
+
+Dans un tableur, une référence relative se décale quand on étire une formule vers la droite. Par exemple, B1 devient C1, puis D1.
+
+Une fonction affine a pour représentation graphique une droite. Les solutions de $f(x)=g(x)$ sont les abscisses des points d'intersection des deux courbes.
 
 ### Q1
 > [!INDICATION]
@@ -322,73 +340,55 @@ $$
 
 ### Q3a
 > [!INDICATION]
-> La ligne 3 contient les images par $f$ des valeurs de $x$ situées en ligne 2, dans la même colonne. Traduire $f(x)=(x-1)(x+3)$ en remplaçant $x$ par la cellule de la ligne 2.
+> Repérer la fonction indiquée en A3 et la cellule de la colonne B qui contient la valeur de $x$.
 
 #### Solution
 
-En cellule B3 (colonne de la valeur $x=0$ en B2), on saisit :
+La ligne 3 donne les images par $g$ des nombres de la ligne 1. Dans la formule à saisir en B3, on remplace $x$ par B1 dans l'expression $2x+1$.
 
 ```text
-=(B2-1)*(B2+3)
+=2*B1+1
 ```
 
-On étire ensuite vers la droite : la référence relative B2 devient C2, D2, etc.
+On étire ensuite la formule vers la droite. La référence relative B1 devient C1, D1, etc.
 
 > [!METHODE]
-> Dans un tableur, pour recopier une formule vers la droite, la référence à la cellule de $x$ doit être relative (B2, pas $B$2) pour avancer d'une colonne à chaque recopie.
+> Pour que la formule utilise la valeur de $x$ de chaque colonne, laisser la lettre de colonne libre. Ainsi, `B1` devient `C1` lors de la recopie de B3 vers C3.
 
 ### Q3b
 > [!INDICATION]
-> Lire le tableau ligne 3 (images par $f$) et ligne 4 (images par $g$) : trouver la colonne où les deux valeurs sont égales. On peut aussi calculer $f(x)$ et $g(x)$ pour les entiers de 0 à 8.
+> Chercher une colonne où les lignes 2 et 3 donnent la même image, puis lire la valeur de $x$ sur la ligne 1.
 
 #### Solution
 
-Pour $x=2$ :
+Dans la colonne D, les cellules D2 et D3 contiennent toutes les deux 5. La valeur lue en D1 est donc une solution de $f(x)=g(x)$.
 
-$$f(2) = (2-1)(2+3) = 5$$
-
-$$g(2) = 2\times 2+1 = 5$$
-
-Donc :
-
-$$\boxed{x = 2 \text{ est une solution de } f(x)=g(x)}$$
+$$\boxed{x=2}$$
 
 ### Q4a
 > [!INDICATION]
-> Quelle est la nature de chaque fonction ? Un trinôme du second degré a une parabole pour courbe ; une fonction affine a une droite.
+> Lire dans le tableau les images de 0, puis repérer où chaque courbe coupe l'axe des ordonnées.
 
 #### Solution
 
-$f(x)=(x-1)(x+3)=x^2+2x-3$ est un **polynôme du second degré** de coefficient dominant $1>0$ : sa courbe est une **parabole tournée vers le haut**.
+On lit $f(0)=-3$ et $g(0)=1$ dans la colonne B. La courbe $\mathcal{C}_1$ coupe l'axe des ordonnées en $-3$ et la droite $\mathcal{C}_2$ le coupe en $1$.
 
-$g(x)=2x+1$ est une **fonction affine** : sa courbe est une **droite** de coefficient directeur 2.
-
-**$f$ est représentée par la parabole et $g$ par la droite** (l'étiquette C1 ou C2 de chaque courbe se lit sur la figure du sujet, image non lisible dans l'extraction textuelle).
+**La courbe $\mathcal{C}_1$ représente $f$ et la droite $\mathcal{C}_2$ représente $g$.**
 
 ### Q4b
 > [!INDICATION]
-> Les solutions de $f(x)=g(x)$ sont les abscisses des points d'intersection des deux courbes ; on peut les retrouver en résolvant l'équation.
+> Les solutions de $f(x)=g(x)$ sont les abscisses des points d'intersection des deux courbes. Repérer ces deux points, puis les projeter sur l'axe horizontal.
 
 #### Solution
 
-$$
-\begin{aligned}
-f(x) &= g(x)\\
-(x-1)(x+3) &= 2x+1\\
-x^2+2x-3 &= 2x+1\\
-x^2-4 &= 0\\
-(x-2)(x+2) &= 0.
-\end{aligned}
-$$
-
-Les deux solutions sont :
+On lit sur le graphique les points d'intersection $(-2\,;\,-3)$ et $(2\,;\,5)$. Leurs abscisses donnent les deux solutions de $f(x)=g(x)$.
 
 $$\boxed{x = -2}$$
 
 $$\boxed{x = 2}$$
 
 > [!METHODE]
-> Lecture graphique = calcul : les points d'intersection de deux courbes ont pour abscisses les solutions de l'équation « fonction 1 = fonction 2 ». Ici le produit nul donne directement les deux valeurs.
+> À une intersection, les deux fonctions donnent la même image. L'ordonnée indique cette image commune et l'abscisse donne la valeur cherchée de $x$.
 
 ### Q5
 > [!INDICATION]
@@ -419,11 +419,17 @@ C'est exactement l'équation $x^2-4=0$ : les deux équations ont les mêmes solu
 $$\boxed{\text{Oui, Lola a raison.}}$$
 
 > [!METHODE]
-> « Deux équations ont les mêmes solutions » se prouve en ramenant les deux à une même équation réduite (développer, développer/réduire, comparer membre à membre).
+> Pour montrer que les équations ont les mêmes solutions, transformer l'une en l'autre par des opérations réversibles. Ici, on soustrait $2x+1$ aux deux membres. On peut revenir à l'équation précédente en ajoutant $2x+1$ de chaque côté.
 
 ## Partie 2 — Exercice 3 (4 points) : intelligence artificielle
 
-Deux parties indépendantes : la partie A est un exercice de pourcentages et de probabilité sur une base de 50 000 images (tableau de répartition en image dans le sujet) ; la partie B est un exercice de conversions d'unités d'énergie et de proportionnalité. **Rappel de cours** : pourcentage d'un effectif = $\frac{\text{partie}}{\text{total}}\times 100$ ; probabilité d'un événement = $\frac{\text{effectif favorable}}{\text{effectif total}}$ (tirage équiprobable) ; écriture scientifique $a\times10^n$ avec $1 \le a < 10$ ; conversions : $1\ \text{kWh}=10^3\ \text{Wh}$ et $1\ \text{GWh}=10^9\ \text{Wh}$ ; proportionnalité : nombre de collèges = $\frac{\text{énergie totale}}{\text{énergie par collège}}$.
+Deux parties indépendantes. La partie A est un exercice de pourcentages et de probabilité sur une base de 50 000 images. La partie B est un exercice de conversions d'unités d'énergie et de proportionnalité.
+
+**Rappel de cours**
+
+- Le pourcentage d'un effectif se calcule par $\frac{\text{partie}}{\text{total}}\times 100$. Pour un tirage équiprobable, la probabilité d'un événement vaut $\frac{\text{effectif favorable}}{\text{effectif total}}$.
+- L'écriture scientifique d'un nombre positif est $a\times10^n$ avec $1 \le a < 10$ et $n$ entier.
+- On utilise $1\ \text{kWh}=10^3\ \text{Wh}$ et $1\ \text{GWh}=10^9\ \text{Wh}$. Pour obtenir le nombre de collèges, on divise l'énergie totale par la consommation annuelle d'un collège.
 
 **Partie A** — base de données de 50 000 images réparties en 4 catégories.
 
@@ -433,9 +439,15 @@ Deux parties indépendantes : la partie A est un exercice de pourcentages et de 
 
 #### Solution
 
-$$N_{\text{Autres}} = 50\,000 - \left(N_{\text{Objets du quotidien}} + N_{\text{Animaux}} + N_{\text{Véhicules}}\right)$$
+Le tableau donne 28 000 images d'objets du quotidien, 12 000 d'animaux et 8 000 de véhicules.
 
-Les trois effectifs se lisent dans le tableau du sujet (image non lisible dans l'extraction textuelle) : la valeur numérique s'y lit directement, et la somme des quatre effectifs fournit une vérification.
+$$
+\begin{aligned}
+N_{\text{Autres}} &= 50\,000 - (28\,000 + 12\,000 + 8\,000)\\
+&= 50\,000 - 48\,000\\
+&= \boxed{2\,000\ \text{images}}.
+\end{aligned}
+$$
 
 ### Q2
 > [!INDICATION]
@@ -443,9 +455,14 @@ Les trois effectifs se lisent dans le tableau du sujet (image non lisible dans l
 
 #### Solution
 
-$$N = 0{,}90 \times N_{\text{Objets du quotidien}}$$
+L'IA reconnaît correctement 90 % des 28 000 images de la catégorie « Objets du quotidien ».
 
-avec $N_{\text{Objets du quotidien}}$ effectif lu dans le tableau du sujet.
+$$
+\begin{aligned}
+N &= 0{,}90 \times 28\,000\\
+&= \boxed{25\,200\ \text{images}}.
+\end{aligned}
+$$
 
 ### Q3
 > [!INDICATION]
@@ -453,11 +470,14 @@ avec $N_{\text{Objets du quotidien}}$ effectif lu dans le tableau du sujet.
 
 #### Solution
 
-Le pourcentage de réussite dans la catégorie « Véhicules » vaut :
+Sur les 8 000 images de véhicules, l'IA en reconnaît correctement 5 600. La proportion de réussites vaut
 
-$$\frac{5\,600}{N_{\text{Véhicules}}} \times 100\ \%$$
-
-avec $N_{\text{Véhicules}}$ effectif de la catégorie lu dans le tableau du sujet.
+$$
+\begin{aligned}
+\frac{5\,600}{8\,000} &= 0{,}70\\
+&= \boxed{70\,\%}.
+\end{aligned}
+$$
 
 > [!PIEGE]
 > Le pourcentage se rapporte à l'effectif de la catégorie « Véhicules », pas au total des 50 000 images : ne pas diviser 5 600 par 50 000.
@@ -468,9 +488,14 @@ avec $N_{\text{Véhicules}}$ effectif de la catégorie lu dans le tableau du suj
 
 #### Solution
 
-$$P = \frac{N_{\text{Objets du quotidien}}}{50\,000}$$
+Les 50 000 images sont équiprobables et 28 000 représentent des objets du quotidien. La probabilité demandée est donc
 
-Le résultat en nombre décimal s'obtient en divisant l'effectif lu dans le tableau par 50 000 (c'est le pourcentage de la catégorie divisé par 100).
+$$
+\begin{aligned}
+P &= \frac{28\,000}{50\,000}\\
+&= \boxed{0{,}56}.
+\end{aligned}
+$$
 
 **Partie B** — consommation électrique.
 
@@ -540,31 +565,30 @@ $$
 $$\boxed{n \approx 58\ \text{ans}}$$
 
 > [!METHODE]
-> Conversions d'unités d'énergie : compter les puissances de 10 ($\text{Wh} \to \text{kWh} \to \text{GWh}$ : 3 en 3), poser $10^n \times 10^m = 10^{n+m}$, et écrire le résultat avec un seul chiffre avant la virgule (écriture scientifique).
+> Pour convertir en Wh, on multiplie par $10^3$ les valeurs en kWh et par $10^9$ les valeurs en GWh. Le passage de GWh à kWh correspond donc à un facteur $10^6$. Pour les calculs, on utilise $10^n \times 10^m = 10^{n+m}$.
 
 ## Partie 2 — Exercice 4 (2 points) : programmation par blocs
 
-Exercice de lecture de blocs de programmation (type Scratch) : aucune justification demandée. **Rappel de cours** : le lutin part de (0 ; 0) ; « s'orienter à 90 » signifie dirigé vers la droite ; « avancer de n » déplace de n unités dans la direction courante ; « tourner de … degrés » change la direction ; un carré se trace avec 4 côtés égaux et des rotations de 90° ; un triangle équilatéral avec 3 côtés égaux et des rotations de 120° (car $180°-60°=120°$).
+Dans cet exercice de programmation par blocs, aucune justification n'est demandée. Le bloc « Initialisation » fixe la position et l'orientation du lutin. L'instruction « s'orienter à 90 » le dirige vers la droite. « Avancer de $n$ pas » le déplace de $n$ unités dans la direction courante et « tourner de … degrés » change cette direction.
 
 ### Q1
 > [!INDICATION]
-> Exécuter le Bloc 1 instruction par instruction à partir de la position initiale (0 ; 0) : « s'orienter à 90 » = direction droite, puis sommer les déplacements horizontaux et verticaux.
+> Repérer l'instruction qui fixe les coordonnées du lutin. Les instructions suivantes du bloc 1 le déplacent-elles ?
 
 #### Solution
 
-Méthode : le lutin part de (0 ; 0). Chaque bloc « avancer de n » le déplace de n unités dans sa direction courante et chaque bloc « tourner de … » change cette direction. Les coordonnées finales sont (somme des déplacements horizontaux ; somme des déplacements verticaux).
-
-Le contenu exact du Bloc 1 étant une image non lisible dans l'extraction textuelle, les déplacements s'y lisent directement : la réponse est le couple (x ; y) obtenu en exécutant la séquence du bloc.
+Le bloc 1 place le lutin à l'origine. Les instructions suivantes modifient son orientation, effacent les tracés et mettent le stylo en position d'écriture. Le lutin reste donc en $\boxed{(0\,;\,0)}$.
 
 ### Q2
 > [!INDICATION]
-> A, B, C et D remplacent des longueurs ou des angles dans les blocs 2 et 3 : les retrouver grâce aux propriétés de la figure construite (carré : côtés égaux, rotations de 90° ; triangle équilatéral : côtés égaux, rotations de 120°).
+> A et C indiquent combien de fois on répète le tracé d'un côté. Pour trouver les angles de rotation B et D, répartir un tour complet entre les sommets de chaque figure.
 
 #### Solution
 
-Méthode : dans un **carré**, les quatre côtés sont égaux et chaque rotation vaut 90° ; dans un **triangle équilatéral**, les trois côtés sont égaux, chaque angle intérieur vaut 60° et le lutin tourne de $180°-60°=120°$ à chaque sommet.
+Dans chaque boucle, le lutin avance de 50 pas pour tracer un côté. Il effectue un tour complet en traçant le polygone.
 
-Les blocs 2 et 3 étant des images non lisibles dans l'extraction textuelle, les couples lettre/valeur se lisent sur le sujet original en appliquant ces propriétés.
+- **Bloc 2**. Le carré a quatre côtés, donc $\boxed{A=4}$. À chaque sommet, le lutin tourne de $360^\circ\div 4=90^\circ$, d'où $\boxed{B=90}$.
+- **Bloc 3**. Le triangle équilatéral a trois côtés, donc $\boxed{C=3}$. Chaque angle intérieur vaut $60^\circ$. Le lutin tourne de $180^\circ-60^\circ=120^\circ$ à chaque sommet, d'où $\boxed{D=120}$.
 
 ### Q3
 > [!INDICATION]
@@ -572,9 +596,11 @@ Les blocs 2 et 3 étant des images non lisibles dans l'extraction textuelle, les
 
 #### Solution
 
-Méthode : pour chaque programme, exécuter mentalement la séquence d'instructions en partant de (0 ; 0) et reconstituer la figure tracée (nombre de côtés, longueurs, angles) ; la figure obtenue est celle qui correspond au programme.
+Le bloc « carré » et le bloc « triangle équilatéral » ramènent chacun le lutin à son point de départ avec son orientation initiale. On peut donc suivre les déplacements de 50 pas et les rotations de la boucle principale.
 
-Les programmes 1, 2, 3 et les figures A, B, C étant des images non lisibles dans l'extraction textuelle, l'association se fait sur le sujet original ; la méthode ci-dessus est celle attendue.
+- **Figure A — programme 3**. Un premier triangle est tracé. À chaque répétition, le lutin avance d'un côté, tourne de $60^\circ$ à droite, trace un triangle extérieur et tourne encore de $60^\circ$ à droite. Les trois répétitions ajoutent trois triangles autour du premier.
+- **Figure B — programme 1**. Après le triangle initial, le lutin trace un carré sur chacun des trois côtés. Les rotations de $120^\circ$ à droite lui font suivre le contour du triangle.
+- **Figure C — programme 2**. Après le carré initial, le lutin trace un triangle sur chacun des quatre côtés. Les rotations de $90^\circ$ à gauche lui font suivre le contour du carré.
 
 > [!METHODE]
 > Pour associer un programme à sa figure : compter les répétitions, les longueurs d'« avancer » et les angles de « tourner » ; un polygone régulier à $n$ côtés se trace avec des rotations de $\frac{360°}{n}$ (90° pour un carré, 120° pour un triangle équilatéral).
@@ -583,14 +609,12 @@ Les programmes 1, 2, 3 et les figures A, B, C étant des images non lisibles dan
 
 **Méthodes à retenir** :
 
-- **Automatismes** : addition de fractions (même dénominateur), coefficient multiplicateur d'une réduction ($1-\frac{t}{100}$), isolation de $x$ dans une équation, médiane = valeur centrale de la série triée, cosinus = adjacent/hypoténuse dans le triangle rectangle, diviseurs via la décomposition en facteurs premiers (Q1–Q8).
+- **Automatismes** : addition de fractions (même dénominateur), coefficient multiplicateur d'une réduction ($1-\frac{t}{100}$), isolation de $x$ dans une équation, médiane d'une série d'effectif impair = valeur centrale après tri, cosinus = adjacent/hypoténuse dans le triangle rectangle, diviseurs via la décomposition en facteurs premiers (Q1–Q8).
 - **Géométrie (exercice 1)** : réciproque de Pythagore pour établir le caractère rectangle ($5{,}5^2+4{,}8^2=7{,}3^2$), aire du triangle rectangle, parallélisme par angles alternes-internes égaux (angles opposés par le sommet + deux angles droits), théorème de Thalès $\frac{AB}{AE}=\frac{BC}{ED}$ pour $AB=\frac{33}{4}$ cm (Q1–Q5).
-- **Fonctions (exercice 2)** : image par substitution, antécédent par résolution de $g(x)=y$, formule de tableur avec référence relative `=(B2-1)*(B2+3)`, parabole (trinôme, $a>0$) vs droite (affine), solutions de $f(x)=g(x)$ = abscisses des intersections = solutions de $x^2-4=0$, soit $-2$ et $2$ (Q1–Q5).
+- **Fonctions (exercice 2)**. Image par substitution, antécédent par résolution de $g(x)=y$, formule de tableur avec référence relative `=2*B1+1`. Les abscisses des intersections donnent les solutions de $f(x)=g(x)$, soit $-2$ et $2$ (Q1–Q5).
 - **Pourcentages, probabilité, énergie (exercice 3)** : pourcentage = partie/total × 100, probabilité = effectif/50 000, écriture scientifique et conversions ($8{,}2\times10^{13}$ Wh ; $2\times10^8$ Wh), quotient pour le nombre de collèges (410 000) puis pour la durée (≈ 58 ans) (Q1–Q7).
 - **Programmation (exercice 4)** : exécution pas à pas d'un lutin depuis (0 ; 0), rotations de 90° (carré) et 120° (triangle équilatéral) (Q1–Q3).
 
-**Pré-requis à revoir** : calcul fractionnaire et pourcentages, équations du premier degré, médiane, trigonométrie du triangle rectangle, divisibilité ; réciproque de Pythagore, théorème de Thalès, angles alternes-internes ; image/antécédent, courbes des fonctions affine et trinôme, tableur ; écriture scientifique et conversions d'unités ; lecture de blocs de type Scratch.
+**Pré-requis à revoir** : calcul fractionnaire et pourcentages, équations du premier degré, médiane, trigonométrie du triangle rectangle, divisibilité ; réciproque de Pythagore, théorème de Thalès, angles alternes-internes ; image/antécédent, lecture graphique et fonctions affines, tableur ; écriture scientifique et conversions d'unités ; lecture de blocs de type Scratch.
 
 **Questions classiques transposables à d'autres sujets** : Q2 (réduction de 10 %), Q6 (médiane d'une série impaire), Q7 (choix sin/cos/tan), exercice 1 tout entier (configuration de Thalès « papillon » avec deux triangles rectangles), exercice 2 Q5 (montrer que deux équations ont les mêmes solutions), exercice 3 partie B (conversions Wh/kWh/GWh et proportionnalité).
-
-**Limites** : les questions appuyées sur des figures (Q3 et Q5 de la partie 1, tableau et courbes de l'exercice 2, tableau de la partie A de l'exercice 3, blocs, programmes et figures de l'exercice 4) sont des images non lisibles dans l'extraction textuelle ; la méthode est donnée et les réponses déductibles du texte sont indiquées, les valeurs purement graphiques se lisent sur le sujet original (voir la revue).

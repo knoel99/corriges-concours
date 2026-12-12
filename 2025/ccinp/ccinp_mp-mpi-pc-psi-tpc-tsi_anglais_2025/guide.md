@@ -4,15 +4,17 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de langue vivante A (anglais, LVA6AN), commune aux filières MP, MPI, PC, PSI, TPC et TSI et mutualisée avec E3A-PolYTECH, session 2025, durée 3 heures, sans machine. Une seule rédaction : une **synthèse en anglais de 400 mots ± 10 % (360 à 440 mots), titre compris**, avec indication du nombre total de mots (titre inclus) et un trait vertical tous les vingt mots. Consignes de présentation : dans l'introduction, **source et date seules** pour chaque document ; dans le corps, références « doc. 1 », « doc. 2 », etc.
+Épreuve de langue vivante A (anglais, LVA6AN), commune aux filières MP, MPI, PC, PSI, TPC et TSI et mutualisée avec E3A-POLYTECH, session 2025, durée 3 heures, sans machine. Le sujet demande une **synthèse en anglais de 400 mots ± 10 % (360 à 440 mots), titre obligatoire compris**. Indiquer le nombre total de mots et placer un trait vertical tous les vingt mots dès le titre. Dans l'introduction, donner uniquement la **source et la date** pour présenter chaque document. Dans le corps, on peut employer « doc. 1 », « doc. 2 », etc. Écrire FIN en fin de copie.
 
 Quatre documents d'égale importance sur les Jeux olympiques : impacts environnementaux (doc. 1), changement social et inclusion (doc. 2), héritage pour les communautés locales (doc. 3), bénéfices économiques annoncés par le Comité international olympique (doc. 4).
 
-**Difficulté** : il ne s'agit pas de résumer quatre textes, mais de les confronter autour d'une question commune — les promesses (économie, inclusion, durabilité) contre les coûts constatés (environnement, déplacements, gentrification). Le doc. 4 n'étant lisible que par son titre dans l'extraction (son contenu est une image), il ne peut entrer dans la synthèse que par ce que son titre annonce ; c'est une limite de la source, signalée dans la revue.
+La **difficulté** consiste à confronter les promesses de croissance, d'inclusion et de durabilité aux coûts environnementaux et sociaux. L'infographie du CIO (doc. 4, p. 4) mêle résultats observés et prévisions. Sa date de publication permet de les distinguer.
 
-**Rappels de méthode** : en anglais de synthèse, registre soutenu (pas de contractions), connecteurs logiques explicites (yet, however, provided), chaque paragraphe fait dialoguer au moins deux documents, aucun avis personnel, aucune connaissance extérieure au dossier. Le décompte se prépare à la relecture : un mot est une suite de lettres ou de chiffres (l'apostrophe couperait le mot : éviter les contractions en anglais), le titre compte dans le total, les traits verticaux sont des repères hors décompte.
+**Rappels de méthode** — En anglais de synthèse, privilégier un registre soutenu et des connecteurs logiques explicites (*yet*, *however*, *while*). Rapprocher les documents autour d'une idée commune, sans avis personnel ni connaissance extérieure au dossier. Pour le décompte retenu ici, chaque suite de lettres ou de chiffres compte pour un mot. Ainsi, « doc. 4 » en compte deux. Les traits verticaux sont des repères hors décompte.
 
 **Gestion du temps** (3 h) : 45 min de lecture active (thèse et deux ou trois exemples par document), 30 min pour choisir la problématique et le plan, 1 h 15 de rédaction en anglais, 30 min de relecture, de décompte des mots et de pose des traits verticaux.
 
@@ -28,7 +30,7 @@ Quatre documents d'égale importance sur les Jeux olympiques : impacts environne
 
 #### Solution
 
-Le texte commence par l'argument classique des villes hôtes — tourisme, équipements, transports, emplois, croissance, « a win-win situation » — puis retourne la perspective : le poste infrastructure coûte entre 5 et 50 milliards de dollars, et les chantiers laissent des traces durables : décharges illégales, habitats détruits, voies d'eau polluées à Sotchi 2014 ; sites d'Athènes 2004 tombés en déshérence ; Pékin 2022 entièrement sur neige artificielle. Le contre-exemple de Tokyo 2020 (lits en carton recyclé, podiums en plastique recyclé, médailles en métal issu de téléphones recyclés, énergie verte, crédits carbone) inaugure une « compétition » à la durabilité que Paris 2024 entend remporter (« the most sustainable Games ever »).
+Le texte commence par l'argument classique des villes hôtes — tourisme, équipements, transports, emplois, croissance, « a win-win situation » — puis retourne la perspective. Les dépenses d'infrastructure peuvent aller de 5 à 50 milliards de dollars. Les chantiers de Sotchi 2014 ont laissé des décharges illégales, des habitats détruits et des cours d'eau pollués. Les sites d'Athènes 2004 sont tombés en déshérence. À Pékin en 2022, les organisateurs prévoyaient de recourir exclusivement à la neige artificielle. Le contre-exemple de Tokyo 2020 (lits en carton recyclé, podiums en plastique recyclé, médailles en métal issu de téléphones recyclés, énergie verte, crédits carbone) incite les organisateurs de Paris 2024 à viser des Jeux encore plus durables (« the most sustainable Games ever »).
 
 ### Document 2 — Emma Sherry & Kasey Symons, « "Faster, Higher, Stronger – Together": Social Change and the Olympic Games », Australian Institute of International Affairs, August 18, 2021
 
@@ -40,7 +42,7 @@ Le texte commence par l'argument classique des villes hôtes — tourisme, équi
 
 #### Solution
 
-Le texte montre les Jeux comme une plateforme de changement social : record de participation féminine, premières athlètes transgenres autorisées à concourir, mères de famille de retour au plus haut niveau, Tom Daley champion olympique assumé. Le CIO a amendé la règle 50 (protestation silencieuse tolérée avant la compétition et sur le podium) et a ajouté le mot « together » à la devise, devenue « Faster, Higher, Stronger – Together ». Les athlètes utilisent de plus en plus leur visibilité pour défendre des causes. Pour Brisbane 2032, les auteures posent le défi d'un événement inclusif, durable et porteur d'un héritage positif pour la communauté hôte.
+Pour les auteures, la réussite des Jeux se mesure aussi à leur capacité à faire évoluer les représentations. Elles soulignent le record de participation féminine à Tokyo, l'autorisation donnée aux athlètes transgenres de concourir et le retour de mères de famille au plus haut niveau. L'image de Tom Daley, champion ouvertement gay, tricotant dans les tribunes illustre la diversité des modèles de réussite. Selon le texte, le CIO a amendé la règle 50 pour permettre la protestation silencieuse avant la compétition et sur le podium. Il a ajouté le mot « together » à la devise, devenue « Faster, Higher, Stronger – Together ». Les athlètes utilisent de plus en plus leur visibilité pour défendre des causes. Pour Brisbane 2032, les auteures posent le défi d'un événement inclusif, durable et porteur d'un héritage positif pour la communauté hôte.
 
 ### Document 3 — Mike Duignan & Judith Mair, « Tokyo's Olympic legacy: Will hosting the Games have benefitted local communities? », The Conversation, September 7, 2021
 
@@ -49,21 +51,32 @@ Le texte montre les Jeux comme une plateforme de changement social : record de p
 
 #### Solution
 
-Le texte part d'une exigence formulée en 2006 — « It is the local people who should stand to gain most from the Games » — et montre que les habitants paient souvent le prix de l'accueil : expulsions autour du nouveau stade de Tokyo, sans-abri déplacés, prix immobiliers en hausse de 130 % à Barcelone, de 11 % au-dessus de la moyenne nationale à Sydney. La gentrification — petits commerces remplacés par des chaînes — est surnommée l'« Olympic effect » et survit aux Jeux ; les Jeux ne font qu'accélérer une évolution urbaine qui aurait eu lieu de toute façon, mais plus lentement. Prescription aux futurs hôtes (Paris 2024, Los Angeles 2028, Brisbane 2032) : limiter les impacts sociaux négatifs, car la culture vivante des quartiers est ce qui attire les visiteurs à long terme.
+Le texte part d'une exigence formulée en 2006 — « It is the local people who should stand to gain most from the Games » — et montre que les habitants paient souvent le prix de l'accueil. Les candidatures mettent de plus en plus en avant les bénéfices locaux. Pourtant, à Tokyo, la construction du stade a entraîné l'expulsion de locataires âgés et le déplacement de sans-abri. À Barcelone, les prix immobiliers ont augmenté de 130 % dans les cinq ans précédant les Jeux. Avant les Jeux de 2000, la hausse des prix des logements à Sydney a dépassé de 11 % celle du reste de l'Australie.
+
+Les Jeux accélèrent la gentrification. Des ménages plus aisés remplacent des habitants modestes et la hausse des loyers commerciaux contraint de petits commerces à fermer, laissant la place à des chaînes. Cet « Olympic effect » perdure après les Jeux. Les auteurs invitent Paris, Los Angeles et Brisbane à limiter les déplacements, car la culture vivante des quartiers attire les visiteurs à long terme.
 
 ### Document 4 — International Olympic Committee, « Economic benefits of hosting the Olympic Games: Job creation and business growth linked to hosting the Olympic and Paralympic Games », November 20, 2023
 
 > [!INDICATION]
-> Sachant que le corps du document est une image illisible dans l'extraction texte, que reste-t-il d'exploitable ?
+> Dans les deux colonnes de l'infographie, que mesurent les chiffres associés à chaque ville ? Repérer les périodes, les unités et les verbes qui annoncent une prévision.
 
 #### Solution
 
-Dans l'extraction texte, la page du doc. 4 est une image illisible ; n'y figurent en texte que la mention d'imprimerie (« IMPRIMERIE NATIONALE – 25 1080 – D'après documents fournis ») et la source (« International Olympic Committee, November 20, 2023 »). Seul le titre, annoncé dans la liste des documents de l'énoncé, est exploitable : il est consacré à la création d'emplois et à la croissance des entreprises liées à l'accueil des Jeux olympiques et paralympiques. **Aucun contenu chiffré ou argumentaire du document n'est reconstitué** : dans la synthèse, on ne lui prête que ce que son titre annonce.
+Le CIO rapproche six éditions des Jeux olympiques et paralympiques, trois d'été et trois d'hiver. Les chiffres portent sur des territoires et des périodes différents.
+
+- **Londres 2012.** De 2010 à 2017, 110 000 emplois ont été créés dans les six arrondissements entourant le parc olympique de l'est de Londres. Le chiffre porte sur toute la période et ne permet pas d'attribuer chaque création aux Jeux.
+- **Rio 2016.** Environ 2 200 microentreprises et petites entreprises ont obtenu des contrats pour 390 millions de reais brésiliens (BRL). Selon le CIO, ces contrats ont permis de créer 18 000 emplois.
+- **Paris 2024.** En novembre 2023, le CIO prévoyait 181 000 créations d'emplois pour l'organisation des Jeux et annonçait des mesures d'égalité des chances pour les chômeurs et d'autres publics défavorisés.
+- **Vancouver 2010.** Des entreprises appartenant à des Autochtones ont obtenu 59 millions de dollars canadiens de contrats. Le CIO y voit un exemple d'inclusion économique.
+- **Pékin 2022.** Plus de 346 millions de personnes ont pratiqué des sports d'hiver en Chine entre 2015 et 2022. La valeur du marché intérieur de la glace et de la neige pour 2025 était estimée à 105 milliards de dollars américains.
+- **Milan-Cortina 2026.** Le CIO relayait une prévision de 22 000 emplois en équivalent temps plein en Lombardie.
+
+Le CIO met en avant les retombées économiques. Pour en apprécier la portée, confronter la pratique sportive en Chine au coût écologique évoqué dans le doc. 1, l'accès aux marchés à Vancouver à la visibilité des athlètes du doc. 2, et les contrats de Rio aux difficultés des commerces du doc. 3.
 
 ## Problématique
 
 > [!INDICATION]
-> Une question qui ne porterait que sur les avantages des Jeux ignorerait les docs 1 et 3 ; une question qui ne porterait que sur les inconvénients ignorerait les docs 2 et 4. Quelle formulation couvre les quatre documents à la fois ?
+> Quelles promesses des Jeux les textes et l'infographie permettent-ils de comparer ? Comment interroger à la fois leurs bénéficiaires et leurs coûts ?
 
 #### Solution
 
@@ -73,44 +86,44 @@ Dans l'extraction texte, la page du doc. 4 est une image illisible ; n'y figuren
 
 Logique du plan : des promesses à leur vérification — on confronte d'abord le discours des bénéfices à son coût environnemental, puis on ouvre le volet social, enfin on interroge l'héritage réel pour les habitants. Ce plan par questions (promesses, coûts, héritage) fait dialoguer les documents mieux qu'un plan par document.
 
-| Question | doc. 1 | doc. 2 | doc. 3 | doc. 4 (titre seul) |
+| Question | doc. 1 | doc. 2 | doc. 3 | doc. 4 |
 |---|---|---|---|---|
-| Quels bénéfices promis ? | tourisme, emplois, croissance | inclusion, changement social | héritage pour les populations locales | emplois, croissance des entreprises |
-| Quels coûts constatés ? | environnement, sites abandonnés | — | expulsions, gentrification | — |
-| Quelles conditions de réussite ? | durabilité (Tokyo, Paris 2024) | inclusion et héritage positif | limiter les effets négatifs | — |
+| Quels bénéfices promis ? | tourisme, emplois, croissance | inclusion, changement social | héritage pour les populations locales | emplois à Rio, débouchés pour les sports d'hiver en Chine |
+| Quels coûts ou risques ? | dégradations à Sotchi, sites abandonnés à Athènes | inquiétudes pour les villes hôtes | expulsions, gentrification | coûts non chiffrés |
+| Quelles conditions de réussite ? | durabilité (Tokyo, Paris 2024) | inclusion et héritage positif | préserver les quartiers et leurs commerces | accès aux contrats à Vancouver et à l'emploi à Paris |
 
 ### Partie I — Des promesses économiques au coût environnemental
 
 > [!INDICATION]
-> Quels chiffres du doc. 1 mesurent le coût de l'accueil ? Quels exemples montrent que la facture environnementale dépasse les seuls chantiers ?
+> Quels chiffres du doc. 1 mesurent le coût de l'accueil ? Que change la lecture du passage sur Pékin lorsqu'on le rapproche des chiffres du CIO sur les sports d'hiver en Chine ?
 
 #### Solution
 
-- **I.1 — La promesse chiffrée.** Coût des infrastructures : 5 à 50 milliards de dollars ; emplois, tourisme et croissance annoncés (doc. 1, titre du doc. 4).
-- **I.2 — Le coût environnemental.** Sotchi 2014 (décharges, habitats, eau polluée), Athènes 2004 (sites abandonnés), Pékin 2022 (neige artificielle) — doc. 1.
+- **I.1 — La promesse chiffrée.** Le doc. 4 illustre le potentiel de croissance évoqué dans le doc. 1. Plus de 346 millions de personnes ont pratiqué des sports d'hiver en Chine entre 2015 et 2022. Les 105 milliards de dollars correspondent à une prévision pour ce marché en 2025.
+- **I.2 — Le coût de l'accueil.** Mettre cette perspective de croissance en regard du recours prévu à la neige artificielle à Pékin (doc. 1). Les infrastructures peuvent coûter de 5 à 50 milliards de dollars. Les dommages de Sotchi et les sites délaissés d'Athènes illustrent le coût environnemental.
 - **I.3 — Le contre-exemple de Tokyo et l'horizon de Paris 2024.** Matériaux recyclés, énergie verte, crédits carbone (doc. 1) : la durabilité devient un critère de compétition entre villes hôtes.
 
 ### Partie II — La plateforme de changement social
 
 > [!INDICATION]
-> Quels faits précis de Tokyo 2020 le doc. 2 donne-t-il comme preuves d'inclusion ? Quelles décisions du CIO les accompagnent ?
+> Quels faits précis de Tokyo 2020 le doc. 2 donne-t-il comme preuves d'inclusion ? Quelles décisions du CIO les accompagnent ? Quel sens prend le mot *inclusion* dans le doc. 4 ?
 
 #### Solution
 
-- **II.1 — L'inclusion constatée.** Record de femmes athlètes, premières compétitrices transgenres, mères de retour au haut niveau, Tom Daley (doc. 2).
+- **II.1 — L'inclusion des athlètes.** Le doc. 2 élargit la notion de réussite au-delà des médailles. Il associe participation féminine record, autorisation de concourir pour les athlètes transgenres, retour des mères au haut niveau et visibilité de Tom Daley.
 - **II.2 — Les signaux institutionnels.** Règle 50 amendée (protestation silencieuse), devise « Faster, Higher, Stronger – Together » (doc. 2).
-- **II.3 — Le défi de Brisbane 2032.** Un héritage positif, inclusif et durable pour la communauté hôte (doc. 2).
+- **II.3 — L'inclusion économique.** À Vancouver, elle se mesure à l'accès aux contrats. Des entreprises appartenant à des Autochtones en ont obtenu pour 59 millions de dollars canadiens (doc. 4).
 
 ### Partie III — L'héritage en question : qui gagne vraiment ?
 
 > [!INDICATION]
-> Quels chiffres du doc. 3 mesurent le prix payé par les habitants ? Pourquoi la préservation des commerces de proximité sert-elle aussi l'attractivité touristique de la ville ?
+> Le sort des petites entreprises est-il le même dans les docs 3 et 4 ? Que mesurent les deux pourcentages du doc. 3 ? Pourquoi la préservation des commerces de proximité sert-elle aussi l'attractivité touristique de la ville ?
 
 #### Solution
 
-- **III.1 — Déplacements et gentrification.** Expulsions à Tokyo, +130 % à Barcelone, +11 % à Sydney, « Olympic effect » (doc. 3).
-- **III.2 — Une accélération.** Les Jeux accélèrent une gentrification qui existerait de toute façon, mais plus lente (doc. 3).
-- **III.3 — La prescription.** Paris, Los Angeles et Brisbane doivent limiter ces effets ; la culture des quartiers vivants attire les visiteurs à long terme (doc. 3).
+- **III.1 — Les commerces locaux.** Rapprocher les 18 000 emplois liés aux contrats des petites entreprises de Rio (doc. 4) et le risque de fermeture des commerces dont le loyer augmente (doc. 3).
+- **III.2 — Déplacements et gentrification.** Le doc. 3 confronte les promesses des candidatures aux expulsions de Tokyo. À Barcelone, les prix ont augmenté de 130 % en cinq ans. À Sydney, la hausse a été de 11 % supérieure à celle du reste de l'Australie. Les Jeux accélèrent ainsi une évolution urbaine déjà à l'œuvre, qui se poursuit après les épreuves.
+- **III.3 — Le défi de Brisbane 2032.** Pour conclure, relier l'ambition d'un héritage inclusif et durable (doc. 2) à la protection des habitants et des commerces. La culture des quartiers vivants attire les visiteurs à long terme (doc. 3).
 
 ## Synthèse rédigée
 
@@ -121,42 +134,46 @@ Logique du plan : des promesses à leur vérification — on confronte d'abord l
 
 **The Olympic Games: promises and costs**
 
-This synthesis draws on four documents of equal importance: The Starfish (June 14, 2022), the Australian Institute of International Affairs | (August 18, 2021), The Conversation (September 7, 2021) and the International Olympic Committee (November 20, 2023).
+The Starfish (June 14, 2022), the Australian Institute of International Affairs (August 18, 2021), | The Conversation (September 7, 2021) and the International Olympic Committee (IOC, November 20, 2023) examine the legacy of hosting the | Olympic Games.
 
-What lasting benefits can | a host city and its communities expect from the Games, and at what environmental and social cost?
-
-* * *
-
-Doc. 1 opens | with the economic promise and its price. Hosting the Games costs five to fifty billion dollars in infrastructure. Sochi 2014, | meant to be sustainable, produced illegal landfills, destroyed habitats and polluted waterways. Athens 2004 venues now lie abandoned, and Beijing | 2022 relied entirely on artificial snow. Yet Tokyo 2020 set another precedent with recycled cardboard beds, plastic podiums, medals from | recycled phones and green energy. Paris 2024 promises the most sustainable Games ever. Doc. 4, an IOC text, announces jobs | and business growth, yet doc. 1 notes that venues are often abandoned afterwards.
+What lasting benefits can a host city and its communities expect from the Games, and at what environmental | and social cost?
 
 * * *
 
-Doc. 2 turns to the social promise | of the Games as a platform for change. Tokyo 2020 was the most visibly inclusive edition ever, with record numbers | of women athletes, first transgender competitors, mothers returning to elite sport, and champion Tom Daley. The IOC amended Rule 50 | to allow silent protest and added the word together to the motto, now Faster, Higher, Stronger, Together. Athletes increasingly use | their visibility to defend causes. For Brisbane 2032, the challenge is to combine inclusion, sustainability and a positive legacy for | the host community.
+The IOC infographic (doc. 4) illustrates the economic potential outlined in doc. 1. Over 346 million people | took part in winter sports in China between 2015 and 2022. The domestic market was projected to reach 105 billion | US dollars by 2025. Yet doc. 1 notes that Beijing planned to rely entirely on artificial snow in 2022. Infrastructure | upgrades alone can cost host countries between five and fifty billion dollars. Sochi 2014, meant to be sustainable, produced illegal | landfills, destroyed habitats and polluted waterways. Venues built for Athens 2004 fell into disrepair. Tokyo 2020, however, set a precedent | for Paris 2024 by using green energy and recycled materials for beds, podiums and medals.
 
 * * *
 
-Doc. 3 tempers this optimism. Legacy now decides every bid, yet local people often pay: evictions around | the Tokyo stadium, homeless displaced, property prices up 130 percent in Barcelona, 11 percent above the national average in Sydney. | Gentrification, small shops replaced by chains, is now called the Olympic effect, and it outlasts the Games. The Olympics hasten | changes that cities would otherwise experience more slowly. Future hosts such as Paris, Los Angeles and Brisbane must limit displacement | and protect local shops, since vibrant neighbourhoods attract visitors in the long run.
+Doc. 2 presents Tokyo as | a model of inclusion, redefining success beyond medals. It highlights record female participation, permission for transgender athletes to compete, mothers | returning to elite sport and openly gay champion Tom Daley knitting in the stands. Athletes increasingly use their visibility to | defend causes. The authors report that the IOC relaxed Rule 50 to allow silent protest and added “Together” to its | motto. In doc. 4, inclusion extends to business opportunities. For Vancouver 2010, businesses owned by Indigenous people secured contracts worth | 59 million Canadian dollars.
 
 * * *
 
-The documents converge: the Games can boost | economies, promote inclusion and pioneer sustainability, as Tokyo showed, provided organisers treat environmental limits and local communities as constraints from | the start. The promise is real yet conditional; the legacy depends less on the venues than on the people who | remain after the flame goes out.
+While contracts for micro and small businesses in Rio generated eighteen thousand jobs (doc. 4), rising | commercial rents can force local shops to close (doc. 3). Local benefits have become central to Olympic bids, yet elderly | tenants were evicted and homeless people displaced near the new stadium in Tokyo. In Barcelona, property prices rose by 130 | percent in the five years before the Games. Ahead of Sydney 2000, local house prices rose 11 percent more than | elsewhere in Australia. The Olympics accelerate gentrification as wealthier newcomers replace poorer residents. This “Olympic effect” can outlast the Games. |
 
-*(392 mots)*
+* * *
+
+For Brisbane 2032, the challenge is to combine inclusion, sustainability and a positive legacy for the host community (doc. 2). | As doc. 3 stresses, that means protecting residents and local shops, since vibrant neighbourhoods attract visitors in the long run. |
+
+*(400 mots)*
+
+FIN
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> Ne pas juxtaposer quatre résumés : chaque paragraphe doit confronter au moins deux documents. Une copie « un paragraphe par doc. » reste en dessous de la moyenne car elle ne synthétise rien.
+> Éviter de juxtaposer quatre résumés. Pour confronter deux sources, partir d'un thème commun. Quel sens chacune donne-t-elle, par exemple, à la notion d'inclusion ?
 
 > [!PIEGE]
-> Ne prêter aucun contenu chiffré au doc. 4 : son texte est illisible dans la source. Seul son titre (emplois, croissance des entreprises) est exploitable ; écrire « doc. 4 chiffre les emplois créés » serait une invention.
+> Dans le doc. 4, la date de l'édition et la période de mesure diffèrent parfois. Le total de 110 000 emplois à Londres couvre la période de 2010 à 2017. Le chiffre de Paris et la valeur du marché chinois en 2025 étaient encore des prévisions lors de la publication de l'infographie.
 
 > [!PIEGE]
-> Respecter strictement la consigne de présentation : source et date seules dans l'introduction (pas de nom d'auteur), « doc. N » dans le corps, titre obligatoire, décompte annoncé titre inclus, trait vertical tous les vingt mots. Un décompte hors de 360–440 mots entraîne des pénalités.
+> Pour présenter les documents dans l'introduction, s'en tenir aux sources et aux dates. Le titre est obligatoire et compte dès le premier mot. Un décompte hors de la fourchette de 360 à 440 mots entraîne des pénalités.
 
 > [!PIEGE]
 > En anglais de copie, registre soutenu : pas de contractions (don't, it's), pas d'avis personnel (« I think »), aucune connaissance extérieure au dossier — ne pas citer d'autres éditions des Jeux que celles mentionnées dans les documents.
 
 ## Bilan
 
-Méthode à retenir : lire chaque document en notant sa thèse et deux ou trois exemples précis ; choisir une problématique qui couvre les quatre documents ; construire un plan par questions (promesses, coûts, héritage) faisant dialoguer les documents deux à deux ; soigner l'introduction (source et date seules) et la conclusion (réponse explicite à la problématique). À la relecture : compter les mots titre inclus (un mot = suite de lettres ou de chiffres ; éviter les apostrophes et contractions en anglais), poser un trait vertical tous les vingt mots, annoncer le total en dernière ligne dans la fourchette 360–440. Limite de la source : le doc. 4 n'est exploitable que par son titre, son contenu étant une image illisible dans l'extraction ; la revue détaille cette limite.
+Lire chaque document en notant sa thèse et deux ou trois exemples précis. Choisir une problématique qui couvre les quatre documents et construire un plan par questions. Vérifier que chaque rapprochement sert la réponse finale.
+
+La synthèse proposée compte **400 mots**. Le titre en compte 6, l'introduction 57, les trois parties 112, 89 et 96 respectivement, et la conclusion 40. Le premier trait suit donc le quatorzième mot de l'introduction. Le vingtième suit le dernier mot de la conclusion. Indiquer le total puis écrire FIN.

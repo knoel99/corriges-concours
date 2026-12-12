@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 En 2026, l’épreuve de spécialité de STI2D dure **3 h 30**. À El Hierro, un parc éolien alimente un réseau insulaire et peut fournir l’électricité nécessaire au pompage entre deux réservoirs. La partie commune vérifie les performances de cette installation et examine un complément de stockage par les batteries de véhicules. La partie Architecture et Construction étudie la salle qui abrite les machines de turbinage.
@@ -13,7 +15,7 @@ En 2026, l’épreuve de spécialité de STI2D dure **3 h 30**. À El Hierro, un
 | Commune | 14 points, 2 h 30 | Lire les exigences, quantifier l’énergie de turbinage, exploiter un bilan de production, estimer la contribution du V2G et interpréter des données de supervision. |
 | Architecture et Construction | 6 points, 1 h | Vérifier l’isolation du mur et la résistance des poutres qui supportent les machines. |
 
-Les deux parties se rendent sur des copies séparées. Prévoyez une relecture du DR1 et du DR2, qui sont à joindre à la copie. Les questions de lecture directe et de conversion, comme Q1.1, Q3.1, Q5.1 et A.2, permettent d’avancer rapidement. Gardez du temps pour les bilans de Q3 et la vérification en flexion, qui demandent de recouper plusieurs documents. Les relevés de figures de ce corrigé se fondent sur le PDF du sujet présent dans le dépôt.
+Les deux parties se rendent sur des copies séparées. Prévoyez une relecture du DR1 et du DR2, qui sont à joindre à la copie. Les questions de lecture directe et de conversion, comme Q1.1, Q3.1, Q5.1 et A.2, permettent d’avancer rapidement. Gardez du temps pour les bilans de Q3 et la vérification en flexion, qui demandent de recouper plusieurs documents.
 
 ## Partie commune — Station hydro-éolienne de l’île d’El Hierro
 
@@ -61,7 +63,7 @@ $$\boxed{V_{\mathrm{Sup}}\approx 360\,714\ \mathrm{m^3}}$$
 > [!METHODE]
 > Pour conclure sur une exigence chiffrée, écrivez les deux valeurs dans la même unité et indiquez le sens de la comparaison.
 
-## Partie 2 — La centrale hydroélectrique de la station répond-t-elle aux appels de puissance électrique de l’île ?
+## Partie 2 — La centrale hydroélectrique de la station répond-elle aux appels de puissance électrique de l’île ?
 
 Une STEP stocke de l’énergie en relevant de l’eau lors du pompage. En turbinage, l’eau entraîne la turbine et l’alternateur restitue de l’électricité. La puissance mesure un débit d’énergie, en MW. L’énergie totale disponible, en MW·h, permet d’estimer une durée d’alimentation.
 
@@ -111,7 +113,7 @@ Cette masse d’eau perd de l’énergie potentielle en descendant.
 
 $$W_{\mathrm{p,max}}=\rho V_{\mathrm{bas}}gh$$
 
-Le produit de $1\,000$, $150\,000$, $9{,}81$ et $660$ donne $9{,}7119\times10^{11}\ \mathrm J$. On divise par $3{,}6\times10^9$ pour convertir les joules en mégawattheures.
+Avec $\rho=1\,000\ \mathrm{kg\cdot m^{-3}}$ et $g=9{,}81\ \mathrm{m\cdot s^{-2}}$, on obtient $9{,}7119\times10^{11}\ \mathrm J$. On divise par $3{,}6\times10^9$ pour convertir les joules en mégawattheures.
 
 $$\boxed{W_{\mathrm{p,max}}\approx 269{,}8\ \mathrm{MW\cdot h}}$$
 
@@ -205,7 +207,7 @@ $$p_{\mathrm{ren}}=100\frac{W_{\text{éolien}}}{W_{\mathrm{total}}}$$
 | Décembre 2024 | 4 560 | 1 921 | **42,13 %** |
 | Année 2024 | 63 677 | 31 845 | **50,01 %** |
 
-Le résultat annuel se calcule à partir des cumuls, ce qui pondère chaque mois par sa production. Le taux dépasse 80 % en juillet et passe sous le seuil en décembre. **L’objectif de maintenir 80 % tout au long de l’année (id 1.3.1) est manqué.**
+Le résultat annuel se calcule à partir des cumuls, ce qui pondère chaque mois par sa production. Le taux dépasse 80 % en juillet. Il est inférieur à ce seuil en décembre et sur l’ensemble de l’année. **L’objectif de maintenir 80 % tout au long de l’année (id 1.3.1) est manqué.**
 
 ### Q3.3
 
@@ -389,7 +391,7 @@ Les 12 bits hôte donnent $2^{12}$ adresses. On réserve l’adresse réseau et 
 
 $$\boxed{N_{\text{hôtes}}=2^{12}-2}$$
 
-**Le réseau peut adresser 4 094 machines.** Sa capacité couvre les 2 500 connexions prévues par l’exigence 1.5.1.
+**Le réseau peut adresser 4 094 machines.** Cette capacité suffit pour le maximum de 2 500 machines par réseau fixé par l’exigence 1.5.1. Pour vérifier le respect de ce plafond en exploitation, il faudrait connaître le nombre de machines effectivement connectées.
 
 ### Q5.4
 
@@ -523,6 +525,10 @@ Pour cette charge permanente, le coefficient à l’ELU est 1,35.
 $$q_{\mathrm{tot,ELU}}=1{,}35\,q_{\mathrm{poutre}}$$
 
 $$\boxed{q_{\mathrm{tot,ELU}}=12\,150\ \mathrm{N\cdot m^{-1}}}$$
+
+Ce calcul néglige le poids propre de la poutre. Si on l’inclut dans les charges permanentes, la masse linéique de 12,9 kg·m⁻¹ de l’IPE 140 (DTS7) conduit à
+
+$$1{,}35\,(9\,000+12{,}9\times9{,}81)\approx 12\,321\ \mathrm{N\cdot m^{-1}}$$
 
 ### QB.2
 

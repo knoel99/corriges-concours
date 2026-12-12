@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2026 dure 3 h 30, calculatrice autorisée dans les conditions indiquées par le sujet. Elle compte 34 questions réparties en trois exercices indépendants. Le kéfir de fruit (9 points) fait travailler le titrage conductimétrique, une loi de vitesse d’ordre 1, la spectroscopie infrarouge et la CCM. La yaourtière (5,5 points) relie énergie, puissance et décroissance exponentielle de la température. TESS (5,5 points) associe dynamique orbitale, loi de Kepler et exploitation d’un transit.
@@ -101,7 +103,7 @@ nproduit = [0, C * VE * 0.001, C * VE * 0.001]
 
 #### Solution
 
-La solution de la burette apporte un ion nitrate par ion argent. La réaction ne consomme aucun ion nitrate, donc, pour $V$ en litres,
+Dans la simulation, on suppose que le bécher ne contient initialement aucun ion nitrate. La solution de la burette apporte un ion nitrate par ion argent. La réaction ne consomme aucun ion nitrate, donc, pour $V$ en litres,
 
 $$
 \boxed{n(\mathrm{NO_3^-}) = C V}
@@ -193,11 +195,15 @@ Le dioxyde de carbone est le produit gazeux de la fermentation. On peut **suivre
 
 Dans le modèle de l’énoncé, l’éthanol est initialement absent. Le tableau d’avancement, limité aux espèces utiles pour le calcul, s’écrit comme suit.
 
-| État | Glucose | Éthanol |
-| --- | --- | --- |
-| Initial | $n_{\mathrm{glu}}(t_0)$ | $0$ |
-| Variation à la date $t$ | $-x(t)$ | $+2x(t)$ |
-| À la date $t$ | $n_{\mathrm{glu}}(t_0)-x(t)$ | $2x(t)$ |
+$$
+\begin{array}{lcc}
+\text{État} & \text{Glucose} & \text{Éthanol} \\
+\hline
+\text{Initial} & n_{\mathrm{glu}}(t_0) & 0 \\
+\text{Variation à la date }t & -x(t) & +2x(t) \\
+\text{À la date }t & n_{\mathrm{glu}}(t_0)-x(t) & 2x(t)
+\end{array}
+$$
 
 Comme le volume $V_{\mathrm{Boisson}}$ est considéré constant, la concentration mesurée permet d’obtenir l’avancement.
 
@@ -363,11 +369,9 @@ Le spectre B présente en plus une large absorption à grand nombre d’onde, da
 
 Le kéfir est un milieu aqueux. Pour extraire les trois espèces ensemble, on cherche un solvant dans lequel chacune est suffisamment soluble et qui forme une phase séparable de l’eau.
 
-| Solvant | Critère déterminant |
-| --- | --- |
-| Eau | Le limonène y est peu soluble et le citral très peu soluble. |
-| Cyclohexane | Il forme une phase séparée de l’eau et dissout bien le citral et le limonène. La solubilité de l’acide citrique y est nulle. |
-| Acétate d’éthyle | Sa miscibilité avec l’eau est faible. Le citral et le limonène y ont une solubilité convenable, et l’acide citrique y est très soluble selon le tableau. |
+- **Eau** — Le limonène y est peu soluble et le citral très peu soluble.
+- **Cyclohexane** — Il forme une phase séparée de l’eau et dissout bien le citral et le limonène. La solubilité de l’acide citrique y est nulle.
+- **Acétate d’éthyle** — Sa miscibilité avec l’eau est faible. Le citral et le limonène y ont une solubilité convenable, et l’acide citrique y est très soluble selon le tableau.
 
 **On choisit l’acétate d’éthyle pour l’extraction simultanée.**
 
@@ -463,11 +467,11 @@ $$
 E_{\text{élec}}\simeq 0{,}186\ \mathrm{kWh}
 $$
 
-| Dépense pour sept pots | Calcul à partir du tarif | Coût |
-| --- | --- | ---: |
-| Électricité de la yaourtière | $0{,}186\times 0{,}20$ | 0,037 € |
-| Lait | $0{,}700\times 1{,}05$ | 0,735 € |
-| Ferments lactiques | Un sachet de 2 g | 0,64 € |
+**Dépenses pour sept pots**
+
+- **Électricité de la yaourtière** — $0{,}186\times 0{,}20\simeq 0{,}037$ €.
+- **Lait** — $0{,}700\times 1{,}05=0{,}735$ €.
+- **Ferments lactiques** — 0,64 € pour un sachet de 2 g.
 
 Le lot coûte environ 1,41 €. En divisant par sept, on trouve **environ 0,20 € par pot**, soit environ 0,15 € de moins que le produit comparable du commerce. Ce chiffrage porte sur le lait, les ferments et l’électricité consommée par la yaourtière durant les deux étapes de chauffage.
 
@@ -600,7 +604,7 @@ L’intersection de cette tangente avec l’asymptote horizontale a également p
 ### Q9
 
 > [!INDICATION]
-> Calculer $\tau$ à partir des données. Pour expliquer la proximité des durées, remplacer l’énergie perdue et le flux initial dans le quotient de la Q7.
+> Calculer $\tau$ à partir des données. Pour comparer les deux durées, remplacer l’énergie perdue et le flux initial dans le quotient de la Q7 par leurs expressions littérales.
 
 > [!INDICATION]
 > Utiliser la température obtenue en Q8 pour interpréter physiquement l’état du pot au bout de $\tau$.

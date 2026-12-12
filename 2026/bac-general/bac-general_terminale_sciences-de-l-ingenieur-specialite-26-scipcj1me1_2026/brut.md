@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de 3 h 30 comporte deux parties obligatoires, à traiter sur des copies séparées. La partie de sciences de l’ingénieur, prévue pour 2 h 30, étudie le vol, l’autonomie et la direction d’un catamaran électrique à foils. Les documents réponses DR1 à DR3 sont à rendre. La partie de sciences physiques, prévue pour 1 h, étudie un mouvement sur un plan incliné et le bilan thermique d’un avion en croisière.
@@ -30,16 +32,19 @@ La masse du bateau est de 100 kg et celle du pilote de 90 kg, soit une **masse t
 
 #### Solution
 
-Sur le DR1, l’axe $\vec x$ pointe vers l’avant, à gauche, et $\vec z$ vers le haut. On trace les actions suivantes.
+Sur le DR1, l’axe $\vec x$ pointe vers l’avant, à gauche, et $\vec z$ vers le haut. On trace les actions suivantes sur l’ensemble formé par le bateau et son pilote.
 
-| Point d’application | Action | Direction et sens |
-| --- | --- | --- |
-| $G$ | Poids de l’ensemble bateau et pilote, $\vec P$ | Verticale, vers le bas selon $-\vec z$ |
-| $A$ | Portance des deux foils avant, $2\vec F_{z,\mathrm{avant}}$ | Verticale, vers le haut selon $\vec z$ |
-| $A$ | Traînée des deux foils avant, $2\vec F_{x,\mathrm{avant}}$ | Horizontale, vers l’arrière selon $-\vec x$ |
-| $B$ | Portance du foil arrière, $\vec F_{z,\text{arrière}}$ | Verticale, vers le haut selon $\vec z$ |
-| $B$ | Traînée du foil arrière, $\vec F_{x,\text{arrière}}$ | Horizontale, vers l’arrière selon $-\vec x$ |
-| $C$ | Poussée de l’eau sur l’hélice, $\vec F_{\mathrm{eau}\to\mathrm{bateau}}$, de norme $1\,200\ \mathrm N$ | Horizontale, vers l’avant selon $\vec x$ |
+$$
+\begin{array}{c|l|c}
+\text{Point} & \text{Action sur l’ensemble} & \text{Sens sur le DR1} \\ \hline
+G & \text{Poids } \vec P & \downarrow\ (-\vec z) \\
+A & \text{Portance des deux foils avant } 2\vec F_{z,\mathrm{avant}} & \uparrow\ (+\vec z) \\
+A & \text{Traînée des deux foils avant } 2\vec F_{x,\mathrm{avant}} & \rightarrow\ (-\vec x) \\
+B & \text{Portance du foil arrière } \vec F_{z,\text{arrière}} & \uparrow\ (+\vec z) \\
+B & \text{Traînée du foil arrière } \vec F_{x,\text{arrière}} & \rightarrow\ (-\vec x) \\
+C & \text{Poussée de l’eau sur l’hélice } \vec F_{\mathrm{eau}\to\mathrm{bateau}}\ (1\,200\ \mathrm N) & \leftarrow\ (+\vec x)
+\end{array}
+$$
 
 Dans le modèle de vol coque hors de l’eau, les portances équilibrent le poids à vitesse constante. La projection du théorème de la résultante dynamique sur $\vec z$ donne
 
@@ -81,12 +86,15 @@ $$
 
 Le signe d’immersion du DR1 suit la cote verticale. Lorsque les deux portances diminuent, le bateau descend, conformément au signe « − » déjà inscrit. Quand elles augmentent, le bateau monte et la variation de cote est positive. Une augmentation à l’avant combinée à une diminution à l’arrière fait monter le nez du bateau, placé à gauche. Cette rotation est horaire, donc négative selon le DR1. La combinaison inverse donne une rotation antihoraire, donc positive.
 
-| Variation de portance arrière | Variation de portance avant | Variation d’immersion | Sens de basculement |
-| --- | --- | --- | --- |
-| − | − | − | Case masquée |
-| − | + | Case masquée | **−** |
-| + | − | Case masquée | **+** |
-| + | + | **+** | Case masquée |
+$$
+\begin{array}{c|c|c|c}
+\Delta\text{ portance arrière} & \Delta\text{ portance avant} & \Delta\text{ cote} & \text{Basculement}\\ \hline
+- & - & - & \blacksquare \\
+- & + & \blacksquare & \boldsymbol{-} \\
++ & - & \blacksquare & \boldsymbol{+} \\
++ & + & \boldsymbol{+} & \blacksquare
+\end{array}
+$$
 
 ### Q1.5
 
@@ -164,7 +172,7 @@ $$
 
 #### Solution
 
-En associant les extrémités de la plage 0–5 V aux codes 0 et 1023, conformément au repère fourni sur le DR2, on obtient
+Sur 10 bits, le CAN fournit 1 024 codes. Un découpage en 1 024 intervalles égaux donne un quantum de $5/2^{10}\ \mathrm V\simeq4{,}88\ \mathrm{mV}$. Pour le tableau du DR2, on adopte l’étalonnage qui associe 0 V au code 0 et 5 V au code 1023. Le pas entre deux codes vaut alors
 
 $$
 q=\frac{5\ \mathrm V}{2^{10}-1}
@@ -174,19 +182,24 @@ $$
 \boxed{q\simeq4{,}89\times10^{-3}\ \mathrm V}
 $$
 
+Avec les $4{,}66\ \mathrm V$ inscrits sur le DR2 à pleine charge, le quotient $U_\mathrm{CAN}/q$ vaut $953{,}436$, soit 953 après arrondi. En gardant la tension exacte de $56/12\ \mathrm V$ jusqu’au calcul du code, on obtiendrait $954{,}8$, soit 955. On conserve la ligne fournie.
+
 La figure 10 donne environ 50 V à 50 % et 49 V à 30 %. On utilise le rapport $1/12$ du pont diviseur, puis on arrondit $U_\mathrm{CAN}/q$ à l’entier le plus proche, avec la demi-unité arrondie à l’entier supérieur. Les codes issus de la lecture graphique sont des estimations.
 
-| Charge de la batterie | $U_\mathrm{BAT}$ | $U_\mathrm{CAN}$ | Code en sortie du CAN |
-| --- | --- | --- | --- |
-| 100 % (ligne fournie) | 56 V | 4,66 V | 953 |
-| 50 % | ≈ 50 V | ≈ 4,17 V | ≈ 853 |
-| 30 % | ≈ 49 V | ≈ 4,08 V | ≈ 835 |
+$$
+\begin{array}{c|c|c|c}
+\text{Charge} & U_\mathrm{BAT} & U_\mathrm{CAN} & N_\mathrm{CAN} \\ \hline
+100\ \%\ \text{(ligne fournie)} & 56\ \mathrm V & 4{,}66\ \mathrm V & 953 \\
+50\ \% & \simeq 50\ \mathrm V & \simeq 4{,}17\ \mathrm V & \simeq 853 \\
+30\ \% & \simeq 49\ \mathrm V & \simeq 4{,}08\ \mathrm V & \simeq 835
+\end{array}
+$$
 
 ### Q1.11
 
 #### Solution
 
-Le code décroît avec la charge. On teste d’abord le seuil le plus bas, puis le seuil de 50 %.
+Quand la batterie se décharge, sa tension diminue et le code du CAN baisse. On teste d’abord le seuil le plus bas, puis le seuil de 50 %.
 
 ```python
 def testBatterie():
@@ -194,12 +207,12 @@ def testBatterie():
     if Ncan <= N30:
         afficherMessage("Charge inférieure à 30 %")
     elif Ncan <= N50:
-        afficherMessage("Charge inférieure à 50 %")
+        afficherMessage("Charge inférieure ou égale à 50 %")
     else:
         afficherMessage("Batterie suffisamment chargée")
 ```
 
-**À chaque mesure, le programme distingue les deux niveaux d’alerte et l’état de charge suffisant.** Les tests incluent le code de chaque seuil.
+**À chaque mesure, le programme distingue les deux niveaux d’alerte et l’état de charge suffisant.** Les tests incluent le code de chaque seuil. Le message « Charge inférieure à 30 % », imposé par le DR2, s’affiche donc aussi lorsque `Ncan == N30`.
 
 ## Sous-partie 3 — Contrôle de la direction
 
@@ -257,11 +270,14 @@ def comptage_decomptage(N: int) -> int:
 
 Sur chaque intervalle du DR3, quatre périodes correspondent à la fréquence haute et deux à la fréquence basse. On lit la donnée dans l’ordre de transmission suivant.
 
-| Rang transmis | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Poids du bit | $2^0$ | $2^1$ | $2^2$ | $2^3$ | $2^4$ | $2^5$ | $2^6$ | $2^7$ |
-| Nombre de périodes | 4 | 2 | 4 | 4 | 2 | 4 | 2 | 4 |
-| Niveau logique | 1 | 0 | 1 | 1 | 0 | 1 | 0 | 1 |
+$$
+\begin{array}{l|cccccccc}
+\text{Rang transmis} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\ \hline
+\text{Poids du bit} & 2^0 & 2^1 & 2^2 & 2^3 & 2^4 & 2^5 & 2^6 & 2^7 \\
+\text{Nombre de périodes} & 4 & 2 & 4 & 4 & 2 & 4 & 2 & 4 \\
+\text{Niveau logique} & 1 & 0 & 1 & 1 & 0 & 1 & 0 & 1
+\end{array}
+$$
 
 En écrivant le bit de poids fort à gauche, la donnée est **$1010\,1101_2$**, soit **$\mathrm{AD}_{16}$**. Elle contient cinq bits à 1. **Le bit de parité est 1**, ce qui donne six bits à 1 au total.
 
@@ -311,7 +327,21 @@ La figure 12 exige l’envoi des informations **au moins 20 fois par seconde**. 
 
 #### Solution
 
-Sur le schéma reproduit, placer au point $M$ le **poids $\vec P$**, vertical et orienté vers le bas. La **réaction normale $\vec R$** est perpendiculaire à la pente et dirigée du plan vers le mobile, dans le sens positif de l’axe $Oy$.
+$$
+\begin{array}{l}
+\quad\nearrow\,y\\[-2pt]
+O\\[-2pt]
+\quad\diagdown\\[-2pt]
+\qquad\diagdown\quad\nearrow\,\vec R\\[-2pt]
+\qquad\quad M\\
+\qquad\quad\;\downarrow\;\diagdown\\
+\qquad\quad\,\vec P\quad\diagdown\\[-1pt]
+\qquad\qquad\quad {\scriptstyle\theta}\ \searrow\,x\\
+\hline
+\end{array}
+$$
+
+Le plan fait un angle $\theta=30^\circ$ avec l’horizontale. Au point $M$, on trace le **poids $\vec P$**, vertical et orienté vers le bas. La **réaction normale $\vec R$** est perpendiculaire à la pente et dirigée du plan vers le mobile, dans le sens positif de l’axe $Oy$.
 
 ### Q2
 
@@ -479,7 +509,7 @@ $$
 
 #### Solution
 
-Après la panne, les passagers continuent de chauffer l’air et la conduction reste supposée constante. Pour l’air seul, le bilan sur une heure s’écrit
+Après la panne, les passagers continuent de chauffer l’air et la conduction reste supposée constante. D’après la Q4, l’air représente environ 96 % de la capacité thermique de l’habitacle. On néglige donc en première approximation l’énergie stockée par les autres éléments. Pour l’air seul, le bilan sur une heure s’écrit
 
 $$
 C_\mathrm{air}(T_\text{déf}-T_\mathrm{int})=(P_\mathrm{pass}-\Phi_\mathrm{cond})\,\Delta t
@@ -489,13 +519,15 @@ $$
 T_\text{déf}=T_\mathrm{int}+\frac{(P_\mathrm{pass}-\Phi_\mathrm{cond})\,\Delta t}{C_\mathrm{air}}
 $$
 
-La puissance nette reçue est d’environ $6{,}3\times10^3\ \mathrm W$ pendant $3\,600\ \mathrm s$. Avec la capacité thermique de l’air, l’élévation de température vaut environ $12\ \mathrm K$. On obtient
+La puissance nette reçue est d’environ $6{,}3\times10^3\ \mathrm W$ pendant $3\,600\ \mathrm s$. En conservant le flux non arrondi de la Q3 et la valeur $C_\mathrm{air}=1{,}82\times10^6\ \mathrm{J\,K^{-1}}$ de la Q4, on trouve une élévation de température d’environ $12{,}45\ \mathrm K$. On obtient
 
 $$
 \boxed{T_\text{déf}\simeq32\,^\circ\mathrm C}
 $$
 
 **L’habitacle se réchauffe sensiblement.** Les apports des passagers dépassent les pertes par conduction dans le modèle proposé.
+
+Avec la capacité globale $C$ de l’habitacle supposé à température uniforme, le même bilan donne $31{,}9\,^\circ\mathrm C$, soit le même résultat au degré près.
 
 ## Bilan
 

@@ -4,217 +4,246 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve écrite d'humanités de la filière Médecine-Humanités du concours ENS-PSL, session 2022. La forme est celle d'une **question contemporaine avec dossier documentaire** : un titre (« Le suicide assisté »), cinq documents hétérogènes, et une copie à rédiger sous forme de **dissertation argumentée** (introduction problématisée, développement en deux ou trois parties, conclusion). Le dossier fait partie du sujet : il est lu et exploité en entier, mais il aide le raisonnement sans en être l'objet — pas de paraphrase. Les consignes exactes (durée, longueur imposée) figurent sur la page de garde du sujet PDF et n'ont pas été extraites dans le fichier texte fourni : elles ne sont pas reproduites ici, et aucune longueur en mots n'est donc annoncée.
+Épreuve écrite d'étude de documents de la filière Médecine-Humanités du concours ENS-PSL, session 2022. Le sujet donne un titre, « Le suicide assisté », et cinq documents de nature différente. Les quatre pages du dossier ne comportent ni question numérotée, ni indication de durée, ni limite de mots. Le rapport du jury de 2022 (p. 2-3) invite à construire une **lecture croisée**. Le plan proposé ici est une possibilité parmi d'autres.
 
-**Les cinq documents et ce qu'ils apportent** :
+**Les cinq documents et ce qu'ils apportent**
 
-- **Document 1** — Alexandre Lunel, « La fin de vie d'hier à aujourd'hui : étude historique et juridique », Les Cahiers de la Justice 3, n° 3 (2017), p. 403-411 : la mutation du statut de la mort, d'un fait religieux et pénal à une question scientifique et éthique ; le glissement de vocabulaire (de l'« euthanasie » à la « mort dans la dignité » / l'« aide à mourir ») ; l'image de l'« hydre de Lerne » pour dire que la médecine repousse la mort.
-- **Document 2** — Emmanuèle Bernheim, Tout s'est bien passé, Gallimard, 2013, p. 176-177 : le témoignage littéraire d'un suicide assisté demandé à ses filles après un AVC, la scène du film exigé par le notaire, la réaction de l'avocat (Kiejman), le coût psychique pour les proches.
-- **Document 3** — Caricature d'Amy Asbrouk, publiée dans Mike Ervin, « Attack of the killer cliché », The Progressive Magazine, 13/06/2016 : **l'image n'est pas lisible dans l'extraction texte** ; seuls la caricaturiste, l'article et son titre le sont. On ne peut mobiliser que le fait qu'une caricature de presse dénonce les clichés du débat — aucun contenu visuel ne doit être inventé.
-- **Document 4** — Sondage Ifop pour l'ADMD, publié le 8/04/2021 (échantillon de 1 013 personnes, méthode des quotas, questionnaire en ligne des 6-7 avril 2021) : 93 % des Français favorables à ce que la loi autorise les médecins à mettre fin, sans souffrance, à la vie de personnes atteintes de maladies insupportables et incurables qui le demandent ; 89 % approuvent le suicide assisté (4 % pas du tout) ; 69 % jugent la loi Claeys-Leonetti de 2016 à fortement modifier ou abroger ; 87 % réclament un débat urgent ; 83 % estiment que l'Assemblée a vocation à légiférer ; 1 Français sur 2 (58 % pour un candidat aux législatives) refuserait de voter pour un candidat proche de sa sensibilité mais opposé à la légalisation (+18 points depuis 2017) ; contexte : la proposition de loi Falorni d'un « droit à une fin de vie libre et choisie ».
-- **Document 5** — Tribune d'Elisabeth Angellier (oncologue), Carole Bouleuc (oncologue) et Sylvie Dolbeault (psychiatre), « Avec l'aide active à mourir, la violence sera déplacée sur les professionnels de santé », Le Monde, 19/05/2022 : la loi Claeys-Leonetti de 2016 et la sédation profonde et continue jusqu'au décès ; la définition HAS du pronostic vital « engagé à court terme » (quelques heures ou quelques jours) qui en réduit la portée ; la proposition d'une redéfinition des conditions d'application plutôt qu'une nouvelle loi ; la violence du geste létal déplacée sur les soignants ; la pression sur un système de santé en tension ; les conséquences sur les proches.
+- **Document 1** — Dans « La fin de vie d'hier à aujourd'hui : étude historique et juridique » (*Les Cahiers de la Justice*, 2017/3, p. 403-411), Alexandre Lunel rapproche les progrès de la médecine et les mots nouveaux de la fin de vie. Son ouverture oppose deux façons d'envisager la souffrance.
+- **Document 2** — Dans *Tout s'est bien passé* (Gallimard, 2013, p. 176-177), Emmanuèle Bernheim raconte comment ses échanges avec son père après un AVC mettent à l'épreuve la possibilité d'attester sa volonté. Le notaire a recommandé de le filmer. L'avocat Kiejman s'inquiète des risques pour les filles.
+- **Document 3** — La caricature de la page 3 met en regard l'accès à la prévention du suicide et l'accès au suicide assisté. La légende renvoie à l'article de Mike Ervin « Attack of the killer cliché » (*The Progressive Magazine*, 13 juin 2016).
+- **Document 4** — Le sondage Ifop pour l'ADMD du 8 avril 2021 distingue les opinions sur l'euthanasie, le suicide assisté, l'évolution de la loi et l'urgence d'un débat parlementaire. Le commentaire de l'institut insiste sur le poids électoral de ces réponses.
+- **Document 5** — Dans « Avec l'aide active à mourir, la violence sera déplacée sur les professionnels de santé » (*Le Monde*, 19 mai 2022), Elisabeth Angellier et Carole Bouleuc, oncologues, et Sylvie Dolbeault, psychiatre, envisagent de revoir les conditions d'application de la sédation et s'inquiètent des conséquences d'une nouvelle loi pour les soignants et les proches.
 
-**Notions mobilisées** : droit pénal (art. 221-1, 223-13 du code pénal ; dépénalisation du suicide en 1987), droit de la santé publique (art. L. 1110-5 et L. 1111-6), déontologie médicale (art. R. 4127-38), lois Leonetti (2005) et Claeys-Leonetti (2016), droit comparé (art. 115 du code pénal suisse ; législations néerlandaise, belge, luxembourgeoise, orégonaise, canadienne, espagnole), éthique (autonomie, vulnérabilité, pente glissante ; avis n° 121 du CCNE, 2013), sociologie de l'opinion (sondage), histoire de la mort (Ariès, Elias), littérature testimoniale (Bernheim), philosophie (La Fontaine, Montaigne, Épicure, Camus, Jonas, Durkheim).
+**Notions mobilisées** — Autonomie, vulnérabilité, consentement aux soins, responsabilité des tiers, égalité d'accès à la prévention, histoire de la mort, lecture d'un récit à la première personne, analyse d'une image et interprétation d'un sondage. Les repères juridiques sont ceux de la session 2022.
 
-**Difficulté et gestion du temps** : le sujet n'est pas une question explicite — c'est un titre nominal qui présuppose que le suicide assisté est un problème public. Tout l'enjeu est de le problématiser. Le risque principal est la paraphrase du dossier ou le catalogue de références sans fil conducteur. Il faut mobiliser **les cinq documents** dans le développement, distinguer nettement suicide assisté et euthanasie, et réserver les chiffres du document 4 à l'argument qu'ils servent. Plan possible, non corrigé type : plusieurs problématiques sont acceptables (voir ci-dessous).
-
-**Limites de la source** : extraction texte du PDF sans OCR des images — la caricature du document 3 est illisible (seul son titre d'article l'est) ; la page de garde (consignes) n'est pas dans le texte. Ces limites sont signalées, rien n'est inventé.
+**Difficulté et gestion du temps** — Le sujet n'est pas une question explicite. Tout l'enjeu est de le problématiser. Le risque principal est la paraphrase du dossier ou le catalogue de références sans fil conducteur. Au brouillon, relever pour chaque document qui parle, sous quelle forme et avec quelle autorité. Choisir ensuite deux ou trois passages ou détails visuels à approfondir et les confronter aux autres pièces. Réserver du temps pour relire les citations, contrôler les chiffres et corriger la langue.
 
 ## Analyse du dossier
 
 ### Document 1 — Alexandre Lunel, « La fin de vie d'hier à aujourd'hui : étude historique et juridique », Les Cahiers de la Justice 3/2017
 > [!INDICATION]
-> Repérer la thèse générale (un changement de paradigme du statut de la mort), la période distinguée (« hier » / « aujourd'hui »), et les exemples concrets convoqués (vocabulaire, « hydre de Lerne »).
+> Repérer les mots par lesquels Lunel oppose deux époques. Comment les deux premières phrases font-elles varier le rapport entre souffrance et mort ?
 
 > [!INDICATION]
-> Noter le registre du discours (historico-juridique) et la fonction de la citation de La Fontaine en ouverture : quelle conception ancienne de la mort raken-t-elle ?
+> Quel rôle jouent la fable, l'image de l'hydre de Lerne et les trois couples de termes en fin d'extrait ?
 
 #### Solution
-La thèse de Lunel est que la mort est passée d'un **fait religieux et juridique subi** — « étape religieuse de la vie dans laquelle on ne peut dissocier l'aspect juridique de l'aspect religieux » — à une **question scientifique et éthique** ouverte par les progrès de la médecine, qui ont « repoussé le moment où la vie s'achève » (image de l'« hydre de Lerne » : chaque progrès repousse la mort, qui resurgit ailleurs). Le mouvement de l'argument est double : un constat historique (la médicalisation de la fin de vie) et un constat sémantique — « du vieillard à la personne âgée, de la vieillesse à la dépendance, de l'euthanasie à la mort dans la dignité ou l'aide à mourir » — qui montre que le droit et le vocabulaire déplacent le débat du pénal vers les droits du patient. La citation de La Fontaine (« Plutôt souffrir que mourir, c'est la devise des hommes ») incarne l'ancienne sagesse : la mort subie, acceptée. **À mobiliser en partie I** : mutation du statut de la mort, glissement sémantique, médicalisation.
+Dans « La Mort et le Bûcheron » (*Fables*, I, 16), le bûcheron qui a appelé la Mort lui demande finalement de l'aider à reprendre son fardeau. La préférence pour la vie malgré la souffrance éclaire la formule citée par Lunel. La phrase suivante retourne le rapport entre les deux termes puisque la souffrance peut motiver une demande de mort.
+
+L'historien du droit décrit le passage d'une « étape religieuse de la vie » où droit et religion sont étroitement liés à des interrogations « davantage scientifiques et éthiques ». La nuance de « davantage » importe. Le droit demeure présent dans la revendication actuelle d'un droit à la mort. Les progrès de la médecine ont « repoussé le moment où la vie s'achève » et multiplié les problèmes à résoudre, comme le suggère l'« hydre de Lerne ». Les trois glissements, « du vieillard à la personne âgée, de la vieillesse à la dépendance, de l'euthanasie à la mort dans la dignité ou l'aide à mourir », font passer d'une désignation à une autre qui engage des valeurs. **En partie I**, rapprocher le dernier couple de l'expression « fin de vie libre et choisie » dans le document 4.
 
 ### Document 2 — Emmanuèle Bernheim, Tout s'est bien passé, Gallimard, 2013, p. 176-177
 > [!INDICATION]
-> Lire la scène comme un moment de négociation : qui parle, quelles répliques, quels objets (caméra, kleenex) entrent en jeu ?
+> Lire la scène comme un moment de négociation. Qui parle ? Que révèlent les gestes de la narratrice lorsqu'elle tend le mouchoir puis sort la caméra ?
 
 > [!INDICATION]
-> Repérer ce que le contexte annonce (notaire, film exigé, avocat Kiejman) : pourquoi la volonté doit-elle être « très claire et authentique » ?
+> Relire le chapeau puis distinguer qui recommande le film, qui propose de refaire la prise et à qui les propos de Kiejman sont rapportés.
 
 #### Solution
-Le document est un **témoignage littéraire** : après un AVC, le père demande à ses filles Pascale et Emmanuèle (« Nuèle », la narratrice) de l'aider à se rendre en Suisse pour y commettre un suicide assisté. La scène citée montre la demande déplacée dans l'intimité : le père « fond en larmes », jure « J'en ai assez... J'aurais dû me faire sauter le caisson quand j'en avais l'occasion », exige d'être « refilmé » car la première prise donnait « l'impression de lire [son] texte ». Le contexte (la veille, il avait prétendu ne plus pouvoir reculer parce que ses filles l'en empêchaient ; le notaire a recommandé le film ; l'avocat Kiejman estime qu'il « se serait débrouillé tout seul ») fait de la mort assistée une **affaire de volonté attestée et de relations familiales** : le consentement doit être prouvé (d'où le film), et le geste engage les proches (la pâleur de Pascale), le notaire, l'avocat, les associations suisses. La réplique finale — « beaucoup de gens me trouvent très courageux et m'admirent » — montre aussi le poids du regard d'autrui sur la décision. **À mobiliser en partie II** : expérience vécue, preuve du consentement, coût psychique, dimension relationnelle.
+Le document est un **témoignage littéraire**. Après un AVC, le père demande à ses filles Pascale et Emmanuèle (« Nuèle », la narratrice) de l'aider à se rendre en Suisse. La veille de la scène, il a prétendu devant une cousine que ses filles l'empêchaient de revenir sur sa décision. Quand elles suggèrent qu'il parte seul, il se redresse et cesse de paraître abattu. Le récit à la première personne fait percevoir le désarroi des filles par le contraste entre l'élan retenu de la narratrice et le mouchoir tendu, puis par la pâleur de Pascale.
 
-### Document 3 — Caricature d'Amy Asbrouk, The Progressive Magazine, 13/06/2016 (article de Mike Ervin, « Attack of the killer cliché »)
+Le notaire a recommandé de filmer l'expression de la volonté du père. C'est Emmanuèle qui dit « Il faut que je te refilme », car il semblait lire son texte. Comment attester la spontanéité d'une parole qu'il faut rejouer ? L'extrait ne montre ni le nouvel enregistrement ni la mort du père. Kiejman, absent, s'exprime par la voix de la narratrice. Le sourire du père se fige lorsqu'elle lui rapporte que l'avocat aurait épargné une telle demande à ses propres enfants. La réplique finale — « beaucoup de gens qui me trouvent très courageux et qui m'admirent » — montre aussi le poids du regard d'autrui. **En partie II**, confronter la difficulté de témoigner d'une volonté aux conséquences pour les proches évoquées dans le document 5.
+
+### Document 3 — Caricature reproduite dans le dossier, p. 3
 > [!INDICATION]
-> Que peut-on retenir d'un document dont seule la légende est lisible dans l'extraction texte (caricaturiste, revue, date, titre de l'article) ?
+> Se placer au point de vue de la personne au premier plan. Lire les deux panneaux et suivre du regard les deux parcours.
 
 > [!INDICATION]
-> Quel est le genre et la fonction usuels d'une caricature de presse publiée dans un article titré « Attack of the killer cliché » ?
+> Que change le pictogramme d'accessibilité dans la lecture de l'image ? Le dessin permet-il d'attribuer une intention à la personne représentée ?
 
 #### Solution
-**Limite de la source** : l'image de la caricature n'est pas lisible dans le fichier texte ; aucun contenu visuel n'est décrit ni inventé ici. Ce qui est lisible et vérifiable : une caricature signée Amy Asbrouk, publiée le 13/06/2016 dans The Progressive Magazine, dans un article de Mike Ervin intitulé « Attack of the killer cliché » (« L'attaque des clichés meurtriers »). Le genre (caricature de presse) et le titre de l'article autorisent une seule conclusion prudente : le document **dénonce les clichés** qui saturent le débat public sur le suicide assisté. **À mobiliser comme indice du registre médiatique** du débat (avec le document 4), sans décrire le dessin.
+Au premier plan, une personne en fauteuil roulant est vue de dos. À gauche, la porte du « Programme de prévention du suicide » se trouve en haut d'un escalier. À droite, une rampe mène à la porte « Suicide assisté ». Le pictogramme du fauteuil roulant attire l'attention sur l'aménagement réservé à ce second accès.
+
+L'ironie vient de ce que le dispositif destiné à garantir l'égalité d'accès rend ici visible une **inégalité de traitement**. On propose deux voies en apparence, une seule est aménagée pour la personne représentée. Le dessin critique le risque de moins protéger les personnes handicapées. Il ne révèle ni la volonté du personnage ni la fréquence réelle d'une telle discrimination. **En I et III**, confronter le choix invoqué par le document 4 aux conditions sociales nécessaires pour choisir. **En II**, comparer ce que l'image laisse ignorer d'une volonté à ce que cherche à établir la caméra de Bernheim.
 
 ### Document 4 — Sondage Ifop pour l'ADMD, « Le regard des Français sur la fin de vie », 8/04/2021
 > [!INDICATION]
-> Noter les chiffres forts et leur stabilité depuis 2017 : que mesure chaque question (autorisation médicale, suicide assisté, loi Claeys-Leonetti, urgence du débat, vote) ?
+> À quelle question répond chaque pourcentage ? Distinguer les opinions sur la loi et les intentions déclarées pour les élections. Quels chiffres le texte compare-t-il effectivement à ceux de 2017 ?
 
 > [!INDICATION]
 > Quelles sont les caractéristiques méthodologiques de l'enquête (échantillon, méthode, dates) et le contexte législatif (proposition Falorni) ?
 
 #### Solution
-C'est un **sondage quantitatif** : 1 013 personnes de 18 ans et plus, représentativité par quotas (sexe, âge, profession) après stratification (région, catégorie d'agglomération), questionnaire auto-administré en ligne les 6-7 avril 2021, publié le 8/04/2021 pour l'ADMD. Les résultats, stables depuis 2017 : **93 %** des Français pour que la loi autorise les médecins à mettre fin, sans souffrance, à la vie de personnes atteintes de maladies insupportables et incurables qui le demandent (partisans de tous les partis à au moins 90 %) ; **89 %** approuvent le suicide assisté (4 % pas du tout) ; **69 %** jugent que la loi Claeys-Leonetti doit être fortement modifiée ou abrogée ; **87 %** estiment urgent que l'Assemblée nationale débatte ; **83 %** que celle-ci légifère ; **1 Français sur 2** (58 % pour un candidat aux législatives) refuserait de voter pour un candidat proche de sa sensibilité mais opposé à la légalisation de l'euthanasie, soit +18 points depuis 2017 (32 %). Le contexte est la proposition de loi Falorni d'un « droit à une fin de vie libre et choisie ». **À mobiliser en partie I et III** : l'opinion comme acteur du débat, la mort comme question démocratique prioritaire, le poids électoral du sujet.
+L'Ifop interroge pour l'ADMD, l'Association pour le droit de mourir dans la dignité, 1 013 personnes de 18 ans et plus. Les quotas portent sur le sexe, l'âge et la profession après stratification par région et catégorie d'agglomération. Les réponses sont recueillies en ligne les 6 et 7 avril 2021. La publication du 8 avril intervient le jour du débat à l'Assemblée sur la proposition Falorni.
+
+- **Acte envisagé.** Pour des maladies qualifiées d'insupportables et d'incurables, **93 %** approuvent que la loi autorise les médecins à mettre fin sans souffrance à la vie d'une personne qui le demande. Le taux d'approbation atteint au moins 90 % dans chaque groupe de sympathisants politiques cité par l'enquête. **89 %** approuvent l'autorisation du suicide assisté dans ce même cadre, contre 90 % en 2017. Les 4 % qui ne l'approuvent « pas du tout » ne représentent qu'une partie des 11 % de réponses défavorables. L'Ifop présente ces deux niveaux d'adhésion comme stables.
+- **Débat législatif.** **69 %** jugent que la loi Claeys-Leonetti doit être fortement modifiée ou abrogée. **87 %** estiment urgent que l'Assemblée nationale débatte de ces questions et **83 %** lui reconnaissent vocation à les traiter dans un texte de loi. Aucune de ces réponses ne vaut approbation d'un texte précis.
+- **Vote.** Pour la présidentielle, **50 %** des répondants se disent prêts à renoncer à voter pour un candidat proche de leur sensibilité mais opposé à la légalisation de l'euthanasie, contre 32 % en 2017. L'écart est de **18 points**. Le chiffre de **58 %** concerne les législatives. L'Ifop mesure une intention déclarée avant le scrutin.
+
+**En I et III**, interroger les adjectifs employés, le rôle du commanditaire et la portée de la majorité mesurée. Le sondage porte sur l'autorisation d'une pratique dans les conditions proposées. Il ne dit pas ce que les répondants souhaiteraient pour eux-mêmes.
 
 ### Document 5 — Tribune d'E. Angellier, C. Bouleuc et S. Dolbeault, Le Monde, 19/05/2022
 > [!INDICATION]
-> Identifier la thèse (contre une nouvelle loi sur l'aide active à mourir) et les deux arguments centraux (la sédation existante mal définie ; la violence déplacée sur les soignants).
+> Repérer le point d'accord posé en ouverture. À quel moment les autrices passent-elles du constat à la proposition, puis à la prévision ?
 
 > [!INDICATION]
 > Quels acteurs signent la tribune, et pourquoi leur parole a-t-elle du poids sur la question médicale ?
 
 #### Solution
-La thèse est une **objection de professionnels de santé** (deux oncologues et une psychiatre) à une nouvelle loi sur l'aide active à mourir. Premier argument : la loi Claeys-Leonetti de 2016 a déjà créé la sédation profonde et continue jusqu'au décès (associée à l'arrêt des traitements hormis les antalgiques, et à l'arrêt de l'hydratation et de l'alimentation), à condition d'une maladie incurable, d'une souffrance réfractaire et d'un pronostic vital engagé à court terme ; or les recommandations de la HAS définissent ce « court terme » comme « quelques heures ou quelques jours », ce qui « réduit considérablement la portée de ce nouveau droit » — d'où la proposition d'une **redéfinition des conditions d'application** plutôt qu'une loi nouvelle. Second argument : le suicide comporte « une violence physique radicale » ; avec l'aide active à mourir, le « rôle du geste homicidaire » est tenu par les médecins et infirmiers, qui « resteront vivants » : la violence est déplacée sur les soignants (« répercussions psychologiques inévitables »), dans un système de santé déjà en tension, avec des « conséquences encore mal évaluées sur les proches ». **À mobiliser en partie II et III** : l'objection soignante, la piste de la sédation élargie, la question de la violence déléguée.
+Deux oncologues et une psychiatre défendent dans une **tribune** une position argumentée. Elles commencent par le souci partagé de soulager les malades. Elles retiennent ensuite l'un des cas prévus par la loi Claeys-Leonetti de 2016 pour la sédation profonde et continue maintenue jusqu'au décès. Pour une personne atteinte d'une affection grave et incurable et présentant une souffrance réfractaire, le pronostic vital doit être engagé à court terme. La Haute Autorité de santé (HAS) entend par là « quelques heures ou quelques jours ». Les autrices envisagent de redéfinir les conditions d'application de ce droit. L'hypothèse qu'une telle révision suffirait reste à discuter.
+
+Leur second argument porte sur la « violence physique radicale » du geste et son déplacement vers ceux « qui resteront vivants ». Le futur du titre et l'expression « répercussions psychologiques inévitables » marquent la certitude des autrices, qui redoutent une pression accrue sur un système de santé déjà en tension. L'extrait n'apporte aucune mesure de ces effets et reconnaît des conséquences « encore mal évaluées sur les proches ».
+
+**En II et III**, confronter la tribune au récit de Bernheim et aux deux questions de l'Ifop. En parlant d'« aide active à mourir » et de « geste homicidaire », les autrices envisagent un geste confié aux soignants. Pour le suicide assisté au sens strict, la personne accomplit elle-même le geste final. La responsabilité des soignants et le poids vécu de leur participation restent à discuter dans les deux cas.
 
 ## Analyse du sujet
 > [!INDICATION]
-> Le titre est un nom (« Le suicide assisté »), pas une question : quels termes faut-il définir, et quelles distinctions introduire avant toute réflexion (suicide / suicide assisté / euthanasie / sédation) ?
+> Quel rôle joue l'adjectif « assisté » dans ce groupe nominal ? Quelles distinctions introduire entre suicide assisté, euthanasie et sédation ?
 
 > [!INDICATION]
 > Quels présupposés le titre contient-il (le suicide assisté existe comme fait social et comme problème public) et quelles bornes fixer (espace, temps, disciplines) ?
 
 #### Solution
-**Définitions**. Le *suicide* est le fait de se donner délibérément la mort (Durkheim, Le Suicide, 1897, en a fait un fait social). Le *suicide assisté* est le suicide accompli avec l'aide d'un tiers qui fournit les moyens du geste létal sans l'accomplir : c'est la demande du père du document 2. L'*euthanasie* est l'acte où un tiers administre le produit létal. La *sédation profonde et continue maintenue jusqu'au décès* (art. L. 1110-5, V, du code de la santé publique, issu de la loi Claeys-Leonetti de 2016) n'est ni l'un ni l'autre : c'est l'endormissement profond du patient jusqu'au décès, associé à l'arrêt des traitements, dans des conditions strictes (maladie incurable, souffrance réfractaire, pronostic vital engagé à court terme). L'*aide médicale à mourir* est le nom canadien (2016) d'une légalisation.
+**Définitions**. Le *suicide* est le fait de se donner délibérément la mort. Durkheim en a fait un objet d'étude sociologique dans *Le Suicide* (1897). Dans le *suicide assisté*, un tiers apporte son concours et la personne accomplit elle-même le geste final. Dans le document 2, l'aide demandée aux filles porte sur le déplacement et l'accompagnement. Dans l'*euthanasie* envisagée par le document 4, un tiers provoque intentionnellement la mort à la demande de la personne. La *sédation profonde et continue maintenue jusqu'au décès* vise à soulager la souffrance en altérant la conscience, dans les cas prévus par l'article L. 1110-5-2 du code de la santé publique. Il faut ainsi distinguer **l'auteur du geste et sa finalité**.
 
-**Forme du sujet**. Titre nominal : le sujet présuppose que le suicide assisté existe comme phénomène et comme problème de société ; il ne demande pas « faut-il... ? » explicitement, c'est au candidat de transformer ce constat en question. **Bornes** : la France contemporaine (session 2022), le droit français (art. 221-1 et 223-13 du code pénal, art. R. 4127-38 du code de déontologie médicale, lois de 2002, 2005, 2016), éclairé par le droit comparé (art. 115 du code pénal suisse ; Pays-Bas et Belgique 2002 ; Luxembourg 2009 ; Oregon 1994 ; Canada 2016 ; Espagne 2021) ; disciplines : droit, éthique médicale, sociologie de l'opinion (document 4), histoire (document 1), littérature (document 2). **Hors sujet** : la paraphrase des documents, le récit de cas non problématisé, le débat sur la peine de mort, une dissertation sur le suicide en général sans la dimension « assistée ».
+**Forme du sujet**. Le titre nominal appelle une question construite par le candidat. Un débat sur la légalisation est possible à condition de montrer comment la demande est formulée, entendue et discutée dans les cinq documents. **Bornes**. Le droit et le débat public sont replacés dans la France de 2022. Le détour par la Suisse éclaire le récit, l'histoire du droit éclaire les mots du sondage et l'analyse de l'image éclaire l'argument de la liberté de choisir. **Hors sujet**. Éviter la paraphrase, le récit de cas isolé, le débat sur la peine de mort ou une dissertation sur le suicide en général qui oublierait l'adjectif « assisté ».
 
 ## Problématique
 > [!INDICATION]
-> Chercher la tension centrale du dossier : d'un côté une liberté revendiquée (documents 2 et 4), de l'autre un encadrement nécessaire (documents 1 et 5, droit pénal).
+> Comparer la personne qui parle dans le récit, celle dont la voix est absente du dessin et les personnes interrogées par l'Ifop. De quelle liberté est-il question dans chaque cas ?
 
 > [!INDICATION]
 > La problématique doit relier l'individuel (la décision de mourir) et le collectif (la loi, la médecine, la famille) : quelle médiation la mort choisie exige-t-elle ?
 
 #### Solution
-**Problématique retenue** : en quoi la revendication d'un suicide assisté fait-elle de la mort, non plus un destin subi, mais une décision à prendre, et quelles médiations — juridiques, médicales, familiales — exige-t-elle ? Elle met en tension l'autonomie revendiquée par le mourant (document 2) et la demande sociale d'un droit (document 4) avec la crainte de déplacer la violence du geste sur des tiers (document 5) et avec l'encadrement pénal existant (document 1).
+**Problématique retenue** — en quoi la revendication d'un suicide assisté fait-elle du moment de la mort une décision à prendre, et quelles médiations — juridiques, médicales, familiales — exige-t-elle ? Le document 1 permet de comprendre pourquoi la durée de la vie devient matière à décision. La demande du père (document 2) et les réponses au sondage (document 4) prennent un sens différent si l'on demande qui peut réellement choisir (document 3) et ce qui est attendu de ceux qui accompagnent (document 5).
 
-**Variantes acceptables** : « Faut-il légaliser le suicide assisté en France ? » (plus directe, plus faible si elle reste oui/non) ; « La mort choisie est-elle un droit ? » ; « Le suicide assisté est-il une liberté ou un échec de la société à rendre la fin de vie supportable ? » — cette dernière oriente le plan vers une dialectique autonomie / protection.
+**Variantes possibles** — Comment la possibilité de décider de sa fin de vie modifie-t-elle ce que l'on attend du soin ? Cette piste rejoint l'exemple donné par le jury en 2022, qui valorise une réflexion sur la place de la mort dans la définition de la santé. On peut aussi partir de la question « La mort choisie est-elle un droit ? » en demandant quelles obligations cette revendication ferait peser sur autrui.
 
 ## Plan détaillé
 
-Logique du plan retenu : un plan **dialectique et notionnel**, qui part du constat (la mort est devenue une question de droit et de société), passe par l'expérience vécue (la mort assistée comme scène familiale et juridique), pour aboutir à la question normative (faut-il légaliser ?). Ce plan évite le plan chronologique (le sujet n'est pas une évolution à raconter) et le plan thématique (qui juxtaposerait les documents sans les faire dialoguer).
+Le plan part de l'évolution décrite par Lunel et en examine les traces dans l'enquête et la caricature. Il confronte ensuite le récit familial à la tribune des soignantes avant d'interroger la portée d'un droit. Chaque partie reprend une difficulté laissée ouverte par la précédente.
 
 ### Partie I — La mort devenue question : d'un destin subi à une fin de vie revendiquée
 > [!INDICATION]
 > Montrer le changement de statut de la mort en vous appuyant sur le document 1 : qu'est-ce qui, « hier », liait droit et religion, et qu'est-ce qui, « aujourd'hui », fait de la fin de vie une question médicale et éthique ?
 
 > [!INDICATION]
-> Faites dialoguer le document 1 et le document 4 : en quoi l'opinion chiffrée (93 %, 89 %, 69 %, 87 %) traduit-elle la même mutation ? Où placer le document 3 (les clichés du débat) ?
+> Faites dialoguer les documents 1 et 4. Quels mots le sondage associe-t-il au choix ? En quoi le dessin de la page 3 conduit-il à interroger cette notion ?
 
 #### Solution
-- **I.1 — La mort comme destin religieux et pénal** : document 1 (« étape religieuse », droit et religion indissociables) ; La Fontaine, Fables, III, 1 (1668) ; Montaigne, Essais, I, 20 (1580) ; Serment d'Hippocrate (paraphrase) ; Ariès (1975), mort « apprivoisée » puis médicalisée ; Elias (1982) ; droit pénal : suicide délit jusqu'en 1987, art. 223-13 CP (provocation au suicide punie si suivie d'effet).
-- **I.2 — La médicalisation de la fin de vie et le glissement sémantique** : l'« hydre de Lerne » du document 1 ; loi Leonetti (2005) et art. L. 1110-5 CSP (obstination déraisonnable, soins palliatifs) ; loi Kouchner (2002), personne de confiance (art. L. 1111-6 CSP) ; vocabulaire du document 1 (personne âgée, dépendance, « mort dans la dignité »).
-- **I.3 — L'opinion et le débat public** : chiffres du document 4 (93 %, 89 %, 69 %, 87 %, 50 % et +18 points) ; le document 3 comme indice des clichés médiatiques (titre de l'article seul, image illisible).
-- *Transition* : si la société revendique un droit de mourir, c'est que la mort a changé de statut : vécue, négociée, filmée — le document 2 en donne la scène.
+- **I.1 — De l'attitude devant la mort à son encadrement social.** Rapprocher la fable de La Fontaine (*Fables*, I, 16, 1668) des réflexions sur la mort chez Montaigne et Épicure. Lunel s'intéresse aux institutions qui associent droit et religion. Distinguer la disparition de l'incrimination du suicide en 1791 de la répression de la provocation au suicide instaurée en 1987.
+- **I.2 — La médicalisation de la fin de vie et le glissement sémantique.** Rapprocher la mort « apprivoisée » étudiée par Ariès et l'« hydre de Lerne » de Lunel. Les progrès médicaux conduisent à se demander qui décide de poursuivre ou d'arrêter un traitement. Relier les mots du document 1 aux droits du patient, au consentement et au refus de l'obstination déraisonnable (lois de 2002 et 2005).
+- **I.3 — L'opinion et le débat public.** Distinguer les deux autorisations envisagées par le sondage (93 % et 89 %), le souhait de modifier fortement ou d'abroger la loi (69 %) et l'urgence du débat (87 %). La part des personnes prêtes à renoncer à voter pour un candidat opposé à la légalisation de l'euthanasie passe de 32 % à 50 %. La rampe et l'escalier du document 3 invitent à examiner l'inégalité des possibilités entre lesquelles chacun est censé choisir.
+- *Transition.* À partir d'une opinion sur la liberté de choisir, comment passer à l'écoute d'une demande singulière ?
 
-### Partie II — Le suicide assisté comme expérience vécue : une mort demandée, partagée, filmée
+### Partie II — Le suicide assisté comme expérience vécue et l'expression filmée de la volonté
 > [!INDICATION]
-> Relire la scène du document 2 comme une négociation du consentement : quels éléments matériels (caméra, film exigé par le notaire) prouvent la volonté du père ?
+> Relire la scène du document 2 comme une négociation. Pourquoi la première prise pose-t-elle problème ? Que saura le lecteur que ne verra pas le spectateur du film familial ?
 
 > [!INDICATION]
-> Quels acteurs le geste engage-t-il (filles, notaire, avocat, associations suisses, art. 115 CP suisse) et quel coût le document 5 chiffre-t-il pour les soignants et les proches ?
+> Quels rôles jouent les filles, le notaire et l'avocat ? Sur quoi les autrices du document 5 fondent-elles leurs craintes pour les soignants et les proches ?
 
 #### Solution
-- **II.1 — La scène familiale et la preuve de la volonté** : document 2 (père après l'AVC, « refilmé », notaire, Kiejman, « très courageux ») ; Bernheim, Tout s'est bien passé (2013), adapté au cinéma par Téchiné (2021) ; le consentement comme sujet de droit.
-- **II.2 — Le cadre suisse de l'assistance au suicide** : art. 115 du code pénal suisse (assistance punissable seulement pour mobile intéressé) ; en pratique, examen médical, discernement, persistance de la volonté (associations Dignitas, Exit).
-- **II.3 — La violence du geste déplacée** : document 5 (« violence physique radicale », « geste homicidaire » des médecins et infirmiers, « répercussions psychologiques inévitables », proches) ; Camus, Le Mythe de Sisyphe (1942) : le suicide comme « seul problème philosophique vraiment sérieux » (paraphrase) ; affaire Lambert (2013-2019), procédure collégiale de l'art. L. 1110-5 CSP, CEDH, Lambert et autres c. France, 5 juin 2015.
-- *Transition* : l'expérience vécue débouche sur la question normative : faut-il légaliser, comme le demande l'opinion (document 4) ?
+- **II.1 — La scène familiale et la preuve de la volonté.** Suivre les renversements dans le récit de Bernheim et les réactions des deux filles. La narratrice veut recommencer la prise pour écarter l'impression d'un texte lu. La remarque rapportée de Kiejman et la réponse du père, qui insiste sur le courage que d'autres lui reconnaissent, font entendre le poids des jugements extérieurs.
+- **II.2 — Le cadre suisse de l'assistance au suicide.** L'article 115 du code pénal suisse s'intéresse au mobile du tiers. Le film recommandé par le notaire porte sur la volonté du père. Distinguer ces deux objets et ne pas ériger la précaution familiale en obligation légale.
+- **II.3 — La violence du geste déplacée.** Faire dialoguer la pâleur de Pascale et les craintes exprimées par les autrices du document 5. Leur affirmation sur le « geste homicidaire » suppose qu'un soignant accomplisse le geste. La comparaison avec les deux questions de l'Ifop en précise la portée. À la question philosophique posée par Camus dans *Le Mythe de Sisyphe* (1942) s'ajoute celle de la responsabilité des tiers. L'affaire Lambert offre un contrepoint précis, celui de l'arrêt de traitements lorsque le patient ne peut plus exprimer sa volonté.
+- *Transition.* Distinguer la demande d'une autorisation, mesurée par le sondage, et la demande de soulagement, mise en avant dans la tribune.
 
-### Partie III — Faut-il légaliser le suicide assisté ? Entre autonomie et protection des vulnérables
+### Partie III — Quelles garanties la loi peut-elle apporter entre autonomie et protection des personnes vulnérables ?
 > [!INDICATION]
-> Dresser l'état du droit français (quels textes interdisent aujourd'hui le geste létal ?) et la voie déjà ouverte par la loi Claeys-Leonetti (art. L. 1110-5, V, CSP).
-
-> [!INDICATION]
-> Confrontez les deux thèses du dossier : la proposition Falorni et l'opinion du document 4 d'un côté, la tribune du document 5 de l'autre — quels arguments le droit comparé (Suisse, Pays-Bas, Belgique, Oregon, Canada, Espagne) apporte-t-il ?
+> Dans le droit applicable en 2022, comment distinguer la provocation au suicide, l'homicide, l'arrêt d'un traitement et la sédation ?
 
 > [!INDICATION]
-> Quels sont les deux principes en tension (autonomie / protection) et quels garde-fous une légalisation devrait-elle prévoir ?
+> Que mesure le sondage du document 4 et que propose la tribune du document 5 ? Dans chaque cas, qui serait appelé à intervenir et dans quelle intention ?
+
+> [!INDICATION]
+> Revenir à la caricature et au projet d'enregistrement du père. Quelles limites d'une protection purement juridique font-ils apparaître ?
 
 #### Solution
-- **III.1 — L'état du droit français** : art. 221-1 et 223-13 CP ; art. R. 4127-38 du code de déontologie médicale ; loi Claeys-Leonetti (n° 2016-87 du 2 février 2016) et sédation profonde et continue jusqu'au décès (art. L. 1110-5, V, CSP) ; la limite pointée par le document 5 (HAS : « court terme » = quelques heures ou jours) et sa proposition de redéfinir les conditions d'application.
-- **III.2 — Les législations étrangères et l'argument d'effectivité** : Suisse (art. 115 CP), Pays-Bas et Belgique (2002), Luxembourg (2009), Oregon (1994, phase terminale < 6 mois), Canada (2016, « aide médicale à mourir »), Espagne (2021) ; la proposition Falorni (2022) et les chiffres du document 4 (89 % pour le suicide assisté).
-- **III.3 — Autonomie contre protection : les conditions d'une légalisation** : autonomie (loi Kouchner 2002, consentement, personne de confiance ; CCNE, avis n° 121, 2013) contre le risque de « pente glissante » vers un « devoir de mourir » (document 5 ; Jonas, Le Principe responsabilité, 1979) ; garde-fous : maladie incurable, souffrance réfractaire, discernement attesté, procédure collégiale, délai de réflexion, exclusion des mineurs ; à défaut, la voie française (soins palliatifs partout + sédation élargie).
-- *Transition vers la conclusion* : le débat oppose deux conceptions de la dignité en fin de vie.
+- **III.1 — L'état du droit français.** Distinguer l'homicide volontaire de la provocation au suicide (art. 221-1 et 223-13 du code pénal). Rapprocher les devoirs du médecin (art. R. 4127-38 du code de la santé publique) du droit à la sédation sous conditions (art. L. 1110-5-2). Les autrices du document 5 jugent le critère de proximité du décès trop restrictif. Élargir ce droit permettrait-il aussi de satisfaire une volonté de décider du moment de sa mort ?
+- **III.2 — Quel acte la loi autoriserait-elle ?** Situer la proposition Falorni dans le débat d'avril 2021. La loi belge sur l'euthanasie et celle de l'Oregon sur le suicide assisté illustrent la différence entre les deux hypothèses du sondage. L'existence d'un cadre légal étranger ne prouve ni son efficacité ni l'absence de risques.
+- **III.3 — Autonomie et protection.** Expliquer pourquoi pouvoir refuser un traitement ne suffit pas à fonder un droit d'exiger l'assistance d'un tiers. La scène du document 2 invite à envisager des garanties de libre expression et de rétractation. Le document 3 donne à penser le risque d'une pression implicite si la prévention et les soins restent hors d'atteinte. La protection ne saurait pour autant justifier de présumer une incapacité à choisir.
+- *Transition vers la conclusion.* Rapprocher la caméra et l'escalier pour distinguer l'attestation d'une volonté et les conditions matérielles de son exercice.
 
 ## Références et exemples
 
 | Référence ou exemple | Ce qu'il apporte | Où il sert |
 |---|---|---|
-| La Fontaine, Fables, III, 1, « La mort et le bûcheron » (1668), cité par le document 1 | L'ancienne sagesse : « Plutôt souffrir que mourir, c'est la devise des hommes » | Amorce, I.1, conclusion |
-| Alexandre Lunel, « La fin de vie d'hier à aujourd'hui », Les Cahiers de la Justice 3/2017 (document 1) | Mutation religieuse/juridique → scientifique/éthique ; glissement de vocabulaire ; « hydre de Lerne » | I.1, I.2 |
+| La Fontaine, *Fables*, I, 16, « La Mort et le Bûcheron » (1668), cité par le document 1 | La préférence donnée à la vie malgré la souffrance et le renversement opéré par Lunel | Amorce, I.1, conclusion |
+| Alexandre Lunel, « La fin de vie d'hier à aujourd'hui : étude historique et juridique », *Les Cahiers de la Justice*, 2017/3 (document 1) | Mutation des questions posées à la médecine, glissement de vocabulaire, « hydre de Lerne » | I.1, I.2 |
 | Montaigne, Essais, I, 20, « Que philosopher c'est apprendre à mourir » (1580) | La mort comme apprentissage philosophique | I.1 |
-| Épicure, Lettre à Ménécée ; Serment d'Hippocrate | « La mort n'est rien pour nous » ; l'interdit médical du poison (paraphrases) | I.1 |
-| Philippe Ariès, Essais sur l'histoire de la mort en Occident (1975) ; Norbert Elias, La Solitude des mourants (1982) | Mort « apprivoisée » puis médicalisée ; exclusion du mourant | I.1 |
-| Dépénalisation du suicide en France (1987) ; art. 223-13 et 221-1 du code pénal | Le suicide n'est plus un délit, mais l'aide à mourir relève de l'homicide ; provocation punie si suivie d'effet | I.1, III.1 |
-| Loi Kouchner, n° 2002-303 du 4 mars 2002 ; art. L. 1111-6 CSP | Droits du malade, consentement, personne de confiance | I.2, III.3 |
-| Loi Leonetti, n° 2005-370 du 22 avril 2005 ; art. L. 1110-5 CSP | Obstination déraisonnable interdite ; soins palliatifs ; procédure collégiale | I.2, II.3, III.1 |
-| Loi Claeys-Leonetti, n° 2016-87 du 2 février 2016 ; art. L. 1110-5, V, CSP | Sédation profonde et continue jusqu'au décès | III.1 |
+| Épicure, *Lettre à Ménécée* | La réflexion philosophique sur la crainte de la mort | I.1 |
+| Philippe Ariès, *Essais sur l'histoire de la mort en Occident* (1975) | Transformation du rapport collectif à la mort et place de l'hôpital | I.2 |
+| Code pénal de 1791, loi du 31 décembre 1987, art. 223-13 et 221-1 du code pénal | Distinguer suicide, provocation suivie d'un suicide ou d'une tentative, et meurtre | I.1, III.1 |
+| Loi Kouchner, n° 2002-303 du 4 mars 2002, art. L. 1111-4 et L. 1111-6 du code de la santé publique (CSP) | Consentement et personne de confiance | I.2, III.3 |
+| Loi Leonetti, n° 2005-370 du 22 avril 2005, puis loi de 2016, art. L. 1110-5-1 du CSP en 2022 | Refus de l'obstination déraisonnable, arrêt de traitements et soins palliatifs | I.2, II.3 |
+| Loi Claeys-Leonetti, n° 2016-87 du 2 février 2016, art. L. 1110-5-2 du CSP | Droit à la sédation profonde et continue maintenue jusqu'au décès dans des situations définies | III.1 |
 | Art. R. 4127-38 du code de déontologie médicale | Interdiction pour le médecin de provoquer délibérément la mort | III.1 |
-| Emmanuèle Bernheim, Tout s'est bien passé, Gallimard, 2013 (document 2) ; film d'André Téchiné (2021) | La scène familiale du suicide assisté, la preuve filmée du consentement | II.1 |
-| Art. 115 du code pénal suisse ; associations Dignitas, Exit | L'assistance au suicide tolérée si non intéressée | II.2 |
-| Sondage Ifop pour l'ADMD, 8/04/2021 (document 4) | 93 %, 89 %, 69 %, 87 %, 83 %, 50 % (+18 pts vs 2017) | I.3, III.2 |
-| Caricature d'Amy Asbrouk, The Progressive Magazine, 13/06/2016, article « Attack of the killer cliché » (document 3, image illisible) | Les clichés médiatiques du débat | I.3 |
-| Tribune Angellier, Bouleuc, Dolbeault, Le Monde, 19/05/2022 (document 5) | Violence déplacée sur les soignants ; sédation élargie plutôt que nouvelle loi | II.3, III.1, III.3 |
-| Proposition de loi Falorni, « droit à une fin de vie libre et choisie » (2022) | Le débat législatif en cours | III.2 |
-| Pays-Bas et Belgique (2002), Luxembourg (2009), Oregon (1994), Canada (2016), Espagne (2021) | La légalisation existe ailleurs, encadrée | III.2 |
-| Affaire Vincent Lambert (2013-2019) ; CEDH, Lambert et autres c. France, 5 juin 2015 | L'arrêt des traitements encadré, alternative au geste létal | II.3 |
-| CCNE, avis n° 121, « Fin de vie, autonomie de la personne, volonté de mourir » (2013) | L'éthique institutionnelle saisie de la question | III.3 |
-| Durkheim, Le Suicide (1897) ; Camus, Le Mythe de Sisyphe (1942) ; Jonas, Le Principe responsabilité (1979) | Le suicide comme fait social ; le « seul problème philosophique vraiment sérieux » ; l'éthique des vies menacées | définitions, II.3, III.3 |
+| Emmanuèle Bernheim, *Tout s'est bien passé*, Gallimard, 2013 (document 2), adapté au cinéma par François Ozon en 2021 | Le récit à la première personne et les limites du témoignage filmé | II.1 |
+| Art. 115 du code pénal suisse | Rôle du mobile égoïste du tiers dans l'incrimination | II.2 |
+| Sondage Ifop pour l'ADMD, 8 avril 2021 (document 4) | Distinguer approbation d'une autorisation, demande de débat et intention électorale | I.3, III.2 |
+| Caricature du document 3, attribuée à « Amy Asbrouk » dans la légende du sujet. La version anglophone est créditée à Amy Hasbrouck et Elissa Small. | La dissymétrie des accès interroge la liberté de choisir | I.3, III.3 |
+| Tribune d'Angellier, Bouleuc et Dolbeault, *Le Monde*, 19 mai 2022 (document 5) | Crainte d'une violence déplacée sur les soignants et proposition de revoir les conditions de la sédation | II.3, III.1 |
+| Proposition de loi Falorni n° 288, déposée le 17 octobre 2017 et débattue le 8 avril 2021 | Contexte législatif du sondage | III.2 |
+| Belgique (2002) et Oregon (vote de 1994, entrée en application en 1997) | Deux cadres qui attribuent un rôle différent au médecin | III.2 |
+| Affaire Vincent Lambert (2013-2019), CEDH, *Lambert et autres c. France*, 5 juin 2015 | Arrêt de traitements chez un patient incapable d'exprimer sa volonté | II.3 |
+| Comité consultatif national d'éthique (CCNE), avis n° 121, « Fin de vie, autonomie de la personne, volonté de mourir » (2013) | Pour approfondir la distinction entre laisser mourir et faire mourir | III.3 |
+| Durkheim, *Le Suicide* (1897), et Camus, *Le Mythe de Sisyphe* (1942) | Le suicide comme objet d'étude sociologique et comme question philosophique | Introduction, II.3 |
 
 ## Introduction et conclusion rédigées
 > [!INDICATION]
 > Vérifier la structure de l'introduction : amorce tirée du dossier, définitions des termes, bornes du sujet, problématique, annonce du plan en deux ou trois temps.
 
 #### Solution
-**Introduction** (reprise du brut) : « Plutôt souffrir que mourir, c'est la devise des hommes » — citée par Alexandre Lunel (document 1), cette formule de La Fontaine (Fables, III, 1, 1668) dit l'ancien rapport à la mort, une « étape religieuse de la vie dans laquelle on ne peut dissocier l'aspect juridique de l'aspect religieux », un destin subi que le droit prenait en charge (le suicide resta un délit jusqu'en 1987). Aujourd'hui, les progrès de la médecine ont engendré une « hydre de Lerne » qui « repousse le moment où la vie s'achève » (document 1) : la mort est devenue affaire de science et d'éthique, et le vocabulaire a glissé de l'« euthanasie » à la « mort dans la dignité ». Le suicide est le fait de se donner délibérément la mort (Durkheim, 1897) ; le suicide assisté ajoute l'intervention d'un tiers qui fournit les moyens du geste sans l'accomplir — la demande du père du document 2. En droit français, l'acte relève de l'homicide (art. 221-1 CP) et le médecin ne peut provoquer délibérément la mort (art. R. 4127-38). Le sujet porte sur la France de 2022 (proposition Falorni, document 4), éclairé par les législations étrangères (Suisse, art. 115 CP ; Pays-Bas, Belgique, Oregon, Canada, Espagne). Problématique : en quoi la revendication d'un suicide assisté fait-elle de la mort une décision à prendre, et quelles médiations — juridiques, médicales, familiales — exige-t-elle ? Nous verrons d'abord que la fin de vie est devenue un objet de droit et de société, puis le suicide assisté comme expérience vécue, enfin s'il faut légaliser cette mort choisie entre autonomie et protection des vulnérables.
+**Introduction**
 
-**Conclusion** (reprise du brut) : de La Fontaine à la revendication d'une « mort dans la dignité », c'est le statut même de la mort qui a changé : non plus un destin subi, mais une fin de vie médicalisée, négociable, revendiquée comme un droit quand la souffrance devient insupportable (documents 1 à 5). Pourtant, légaliser le suicide assisté bute sur une difficulté irréductible : le geste létal, même consenti et filmé, déplace une violence sur les soignants et les proches (document 5). Entre autonomie et protection des vulnérables, le législateur français a suivi une voie étroite (loi Claeys-Leonetti, sédation jusqu'au décès) ; mais l'opinion (87 %, 93 %, document 4) réclame un débat que la démocratie devra tenir. Peut-être la question contemporaine n'est-elle pas de savoir si l'on peut mourir, mais qui décide — et avec quels contre-pouvoirs — du moment et de la manière de mourir.
+« Plutôt souffrir que mourir, c'est la devise des hommes », écrit La Fontaine dans « La Mort et le Bûcheron » (*Fables*, I, 16, 1668). En ouvrant son étude sur cette formule, Alexandre Lunel (document 1) la confronte à la revendication contemporaine d'un droit à la mort lorsque la vie devient synonyme de souffrance. La souffrance qui semblait encore préférable à la mort peut donc devenir la raison invoquée pour la demander. Mais à qui s'adresse cette demande ?
+
+Le suicide est le fait de se donner délibérément la mort. Émile Durkheim en a fait dès 1897, dans *Le Suicide*, un objet d'étude sociologique. Le mot « assisté » fait apparaître une relation au cœur même de la décision individuelle. Dans le suicide assisté, un tiers apporte son concours et la personne accomplit elle-même le geste qui entraîne sa mort. Dans l'euthanasie envisagée par l'Ifop, un médecin accomplit ce geste à la demande du malade. Le père dont parle Emmanuèle Bernheim (document 2) sollicite encore une autre forme d'aide lorsqu'il demande à ses filles de l'aider à se rendre en Suisse.
+
+Dans la France de 2022, que peut signifier le « droit à une fin de vie libre et choisie » évoqué par le sondage du document 4 ? La liberté que revendique le père se heurte aux réticences de ses filles. La caricature du document 3 interroge les choix réellement ouverts à une personne en fauteuil roulant, et les soignantes du document 5 s'inquiètent du rôle qui leur serait assigné. En quoi la revendication d'un suicide assisté fait-elle du moment de la mort une décision à prendre, et quelles médiations — juridiques, médicales, familiales — exige-t-elle ?
+
+Nous verrons d'abord comment la médicalisation de la fin de vie a transformé les termes du débat public. Nous étudierons ensuite comment une volonté se dit et s'éprouve dans la relation aux proches et aux soignants. Nous discuterons enfin ce que la loi peut garantir à qui revendique une mort choisie.
+
+**Conclusion**
+
+De La Fontaine à la revendication d'une « mort dans la dignité », la possibilité médicale de prolonger la vie a fait du moment de la mort un objet de délibération. Les 87 % de personnes interrogées qui jugent le débat parlementaire urgent en avril 2021 en attestent l'importance publique. La décision la plus personnelle engage pourtant plusieurs libertés. Le père peut dire ce qu'il veut, ses filles peuvent dire jusqu'où elles sont prêtes à l'accompagner et les soignants doivent pouvoir préciser ce que signifie pour eux soulager. Il revient à la loi de distinguer ces responsabilités et de garantir que la personne puisse être entendue, changer d'avis et recevoir des soins. La caméra de Bernheim et l'escalier de la caricature désignent ensemble deux conditions d'un choix libre. Il faut pouvoir attester la volonté exprimée et s'assurer que d'autres voies sont effectivement ouvertes.
 
 ## Pièges à éviter
 > [!PIEGE]
-> La paraphrase du dossier : citer les documents les uns après les autres sans les faire servir un raisonnement. Chaque document doit entrer comme argument d'une partie (document 1 en I, document 2 en II, documents 4 et 5 en III, document 3 comme indice du registre médiatique).
+> La paraphrase du dossier. Réciter les cinq documents l'un après l'autre empêche de voir leurs désaccords. Confronter par exemple le droit de choisir invoqué dans l'enquête à l'inégalité d'accès figurée dans le dessin.
 
 > [!PIEGE]
-> La confusion entre suicide assisté (le malade accomplit le geste) et euthanasie (un tiers l'administre) : le sujet joue précisément sur ce voisinage ; une copie qui les confond perd la moitié de la question juridique.
+> La confusion entre suicide assisté et euthanasie. Pour interpréter les deux premières questions de l'Ifop ou apprécier la portée de la tribune, toujours identifier la personne qui accomplit le geste final.
 
 > [!PIEGE]
-> Un plan chronologique (« hier / aujourd'hui / demain ») ou un plan « constat / causes / solutions » préfabriqué : le sujet appelle une progression notionnelle (statut de la mort → expérience vécue → norme juridique).
+> Un plan préfabriqué peut faire perdre de vue la singularité des pièces. Vérifier que le raisonnement tient compte de la manière dont chacune s'exprime, par le dialogue, l'image, le chiffre ou l'argument.
 
 > [!PIEGE]
-> Les chiffres du sondage (document 4) donnés sans leur question exacte ou sans la date (avril 2021) : 93 % concerne l'autorisation médicale pour les maladies insupportables et incurables, 89 % le suicide assisté — ne pas les confondre.
+> Les chiffres du sondage (document 4) donnés sans leur question exacte ou sans la date. En avril 2021, les 93 % concernent l'autorisation de l'euthanasie à la demande de malades atteints de maladies insupportables et incurables, les 89 % celle du suicide assisté dans ce cadre et les 87 % l'urgence du débat.
 
 > [!PIEGE]
-> Inventer le contenu de la caricature (document 3), image illisible dans la source textuelle : on ne retient que le titre de l'article (« Attack of the killer cliché ») et le genre (caricature de presse).
+> Déduire l'intention du personnage à partir de sa position dans le dessin. On voit quels accès lui sont offerts. On ignore ce qu'il choisirait.
 
 > [!PIEGE]
-> Oublier le document 5, ou à l'inverse en faire la seule voix du dossier : la tribune des soignantes est une objection, pas la position de toute la profession médicale.
+> Oublier le document 5 ou, à l'inverse, faire des trois signataires les porte-parole de tous les soignants. Une tribune défend un point de vue.
 
 > [!JURY]
-> Exigences générales de rédaction d'une dissertation de ce type, formulées sans citation de rapport (aucun rapport de jury de cette épreuve n'est disponible pour la session 2022) : une problématique effectivement traitée dans le développement (et non un simple intitulé recopié) ; des définitions qui servent la réflexion ; un plan démonstratif en deux ou trois parties, sans numérotation apparente ; des références exactes (auteur, titre, date) et exploitées ; des exemples précis et datés ; les documents du sujet exploités comme arguments ; une conclusion qui répond à la problématique et ouvre éventuellement.
+> Le rapport du jury de 2022 (p. 2-3) valorise l'originalité de la problématique, la précision de la lecture de chaque genre, la confrontation des documents et la correction de la langue. Il juge utile de mobiliser les cinq pièces, tout en admettant qu'on en approfondisse deux ou trois. Les connaissances extérieures sont appréciées lorsqu'elles éclairent un document ou un rapprochement. Prévoir une relecture.
 
 ## Rappels de cours
 
-**Droit pénal français**. Le meurtre est puni par l'article 221-1 du code pénal ; la provocation au suicide est réprimée lorsqu'elle est suivie d'effet (art. 223-13). Le suicide lui-même a été dépénalisé en France en 1987 : se tuer n'est plus un délit, mais aider quelqu'un à mourir relève de l'homicide. Le code de déontologie médicale (art. R. 4127-38) interdit au médecin de provoquer délibérément la mort.
+**Droit pénal français en 2022**. Le suicide a cessé d'être un crime en 1791. La loi du 31 décembre 1987 a institué le délit de provocation au suicide. L'article 223-13 du code pénal exige que la provocation ait été suivie d'un suicide ou d'une tentative. L'article 221-1 réprime le fait de donner volontairement la mort à autrui. Toute aide apportée à une personne ne constitue pas, par elle-même, un meurtre ou une provocation. La qualification dépend des faits. La déontologie médicale impose au médecin d'accompagner le mourant et lui interdit de provoquer délibérément la mort (art. R. 4127-38 du CSP).
 
-**Droit de la santé publique et lois de fin de vie**. La loi Kouchner (n° 2002-303 du 4 mars 2002) fonde les droits du malade : consentement, personne de confiance (art. L. 1111-6 CSP). La loi Leonetti (n° 2005-370 du 22 avril 2005) interdit l'obstination déraisonnable et impose les soins palliatifs (art. L. 1110-5 CSP) ; elle organise aussi l'arrêt des traitements en procédure collégiale (art. L. 1110-5, IV). La loi Claeys-Leonetti (n° 2016-87 du 2 février 2016) ajoute le droit à la sédation profonde et continue maintenue jusqu'au décès (art. L. 1110-5, V), lorsque le patient atteint d'une maladie incurable a une souffrance réfractaire et un pronostic vital engagé à court terme. L'affaire Vincent Lambert (2013-2019) a illustré cette procédure (CEDH, Lambert et autres c. France, 5 juin 2015).
+**Droit de la santé publique en 2022**. La loi Kouchner du 4 mars 2002 a consacré le consentement libre et éclairé et la possibilité de désigner une personne de confiance (art. L. 1111-4 et L. 1111-6 du CSP). La loi Leonetti du 22 avril 2005 a interdit l'obstination déraisonnable. En 2022, l'article L. 1110-5-1 encadre à ce titre la limitation ou l'arrêt de traitements, avec une procédure collégiale si le patient ne peut exprimer sa volonté. Les soins palliatifs restent assurés.
 
-**Droit comparé**. Suisse : art. 115 du code pénal — l'assistance au suicide n'est punissable que si elle répond à un mobile intéressé (d'où les associations Dignitas et Exit). Pays-Bas et Belgique : euthanasie légalisée en 2002. Luxembourg : 2009. Oregon : suicide assisté médicalisé depuis 1994 (Death with Dignity Act, en vigueur en 1997, adultes en phase terminale, pronostic < 6 mois). Canada : « aide médicale à mourir » depuis 2016. Espagne : euthanasie légalisée en 2021.
+**Sédation**. L'article L. 1110-5-2, créé par la loi Claeys-Leonetti de 2016, prévoit plusieurs situations. Dans celle décrite par la tribune, le patient atteint d'une affection grave et incurable présente une souffrance réfractaire aux traitements et son pronostic vital est engagé à court terme. La loi envisage aussi, pour une affection grave et incurable, le cas où la décision du patient d'arrêter un traitement engage à court terme son pronostic vital et risque d'entraîner une souffrance insupportable. Dans ces deux situations, la demande émane du patient. Un autre cas concerne le patient hors d'état d'exprimer sa volonté lorsque le médecin arrête un traitement de maintien en vie au titre du refus de l'obstination déraisonnable. Une procédure collégiale vérifie les conditions. La sédation est associée à une analgésie. L'expression « traitements de maintien en vie » est plus précise que la formule générale employée dans la tribune.
 
-**Définitions d'éthique médicale**. Autonomie de la personne (consentement libre et éclairé) ; bienfaisance et non-malfaisance ; vulnérabilité et protection des personnes dépendantes ; « pente glissante » (risque que la liberté de mourir devienne un devoir de mourir). Le CCNE a consacré son avis n° 121 (2013) à la fin de vie, à l'autonomie de la personne et à la volonté de mourir.
+**Affaire Lambert**. Le 5 juin 2015, la Cour européenne des droits de l'homme a conclu que mettre en œuvre la décision du Conseil d'État de 2014 relative à un arrêt de traitements ne violerait pas l'article 2 de la Convention. La décision médicale de 2018, examinée par le Conseil d'État en 2019, relève d'une nouvelle procédure. L'arrêt de 2015 est antérieur à la loi Claeys-Leonetti.
 
-**Distinctions notionnelles**. Suicide (la personne se tue seule) ; suicide assisté (un tiers fournit les moyens, la personne accomplit le geste) ; euthanasie (un tiers administre le produit létal) ; sédation profonde et continue jusqu'au décès (le décès résulte de l'arrêt des traitements et de la sédation, sans geste létal administré).
+**Droit comparé**. En Suisse, l'article 115 du code pénal réprime l'incitation ou l'assistance motivée par un mobile égoïste si le suicide a été tenté ou consommé. En Oregon, la loi sur le suicide médicalement assisté a été adoptée en 1994 et appliquée à partir de 1997. Son critère pronostique est formulé en termes de décès attendu dans les six mois. Les lois encadrant l'euthanasie sont entrées en vigueur en 2002 aux Pays-Bas et en Belgique. Le Luxembourg a légiféré en 2009, l'Espagne en 2021. Le Canada a introduit l'« aide médicale à mourir » en 2016. Pour le commentaire, sélectionner les exemples qui éclairent la différence entre les actes envisagés dans le sondage.
+
+**Éthique médicale**. L'autonomie requiert de respecter la parole du patient. La protection des personnes vulnérables oblige à s'interroger sur les contraintes qui pèsent sur leur décision. L'idée d'un glissement possible vers un devoir de mourir est une interprétation du risque suggéré par la caricature. Les autrices du document 5 évoquent, elles, la pression sur les soignants et les effets mal connus sur les proches. L'avis n° 121 du CCNE (2013) permet d'approfondir ce débat. Une majorité de ses membres se prononçait alors contre la légalisation de l'assistance au suicide.
+
+**Distinctions notionnelles**. Pour distinguer le suicide assisté de l'euthanasie, identifier l'auteur du geste. Pour distinguer l'euthanasie de la sédation, examiner l'intention. La sédation vise à soulager une souffrance par une altération de la conscience. La présenter comme la cause nécessaire du décès confondrait l'effet recherché, l'arrêt des traitements de maintien en vie et l'évolution de la maladie.
 
 ## Bilan
 
-- **Méthode à retenir** : sur une question contemporaine avec dossier — lire chaque document en notant thèse, registre et exemples ; définir les termes du titre et tracer les bornes ; construire une problématique qui met en tension deux exigences du dossier ; choisir un plan notionnel en deux ou trois parties ; mobiliser chaque document comme argument d'une partie ; conclure en répondant à la problématique.
-- **Notions et références à revoir** : les distinctions suicide / suicide assisté / euthanasie / sédation ; le droit pénal et le droit de la santé publique de la fin de vie en France (1987, 2002, 2005, 2016, art. L. 1110-5 et L. 1111-6 CSP, art. R. 4127-38) ; l'art. 115 du code pénal suisse et les législations étrangères ; l'éthique (autonomie, vulnérabilité, pente glissante, avis n° 121 du CCNE) ; l'histoire de la mort (Ariès, Elias) ; la sociologie de l'opinion (lecture d'un sondage : échantillon, quotas, dates).
-- **Sujets voisins** : les autres annales de la filière Médecine-Humanités (ENS-PSL) portent sur des questions contemporaines avec dossier du même type — par exemple « la valeur de la vie », « contraindre pour soigner », « l'autisme », « les déserts médicaux » ; la méthode (problématique, plan notionnel, dossier mobilisé comme arguments) y est transposable.
-- **Limites de la source** : document 3 (caricature) illisible en texte — seul le titre de l'article est exploité, rien d'inventé ; consignes de durée/longueur absentes de l'extraction texte, signalées dans la présentation.
+- **Méthode à retenir** — Analyser chaque document selon son genre, construire une problématique commune, puis faire dialoguer les pièces dans chaque partie. Conclure en répondant à la question posée.
+- **Notions et références à revoir** — Les distinctions entre suicide assisté, euthanasie, arrêt des traitements et sédation, le consentement, l'autonomie, la vulnérabilité et la lecture critique d'un sondage. Les repères juridiques et historiques servent l'analyse des documents.
+- **Sujets voisins** — « Guerre et humanité », l'autre dossier de 2022, se prête au même exercice de lecture croisée. Pour les sessions suivantes, vérifier le nombre de pièces et les consignes propres à chaque sujet.

@@ -4,9 +4,11 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve spécifique filière PC (PC7MO), mutualisée avec E3A-Politech, session 2025 : durée **4 h**, **calculatrices interdites**, trois parties indépendantes et deux annexes (commandes usuelles de `numpy`/`matplotlib` en annexe 1, rappel de la méthode de Newton en annexe 2). Le sujet s'intitule « Impact de la carbonatation d'un béton sur son intégrité structurelle » : il modélise la carbonatation atmosphérique d'une **dalle en béton armé de 20 cm d'épaisseur**, posée sur un géotextile qui interdit tout échange de matière ou d'énergie avec le sol (problème plan, unidirectionnel selon l'épaisseur).
+Épreuve spécifique filière PC (PC7MO), mutualisée avec E3A-Polytech, session 2025 : durée **4 h**, **calculatrices interdites**, trois parties indépendantes et deux annexes (commandes usuelles de `numpy`/`matplotlib` en annexe 1, rappel de la méthode de Newton en annexe 2). Le sujet s'intitule « Impact de la carbonatation d'un béton sur son intégrité structurelle » : il modélise la carbonatation atmosphérique d'une **dalle en béton armé de 20 cm d'épaisseur**, posée sur un géotextile qui interdit tout échange de matière ou d'énergie avec le sol (problème plan, unidirectionnel selon l'épaisseur).
 
 **Découpage et notions mobilisées** — 45 questions en trois parties :
 
@@ -16,17 +18,17 @@
 
 **Difficulté et gestion du temps** : 4 h pour 45 questions (~5 min/question en moyenne), beaucoup de questions courtes de calcul ou de cours (Q1–Q12, Q19–Q24, Q37–Q40) qui rapportent vite des points ; les questions Python (Q14–Q17, Q26–Q36, Q42–Q45) demandent de compléter des scripts — les écrire proprement au brouillon d'abord. Questions à ne pas manquer : Q11–Q12 (seuil de carbonatation), Q18 (pH), Q32 (schéma numérique), Q41 (Faraday), Q45 (diamètre).
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures (schémas, diagramme de Pourbaix figure 7, courbe du front figure 5) sont des images sans texte. Pour les questions qui s'y appuient (Q35, Q38), la méthode est donnée et la réponse déductible du texte, la limite étant signalée dans la revue. Aucune valeur non déductible du texte n'est inventée.
-
 ## Partie I — Acidification du milieu
 
-Cette partie enchaîne la dissolution du CO₂ atmosphérique dans la solution interstitielle (Q1–Q12) et le calcul du pH par électroneutralité + Newton (Q13–Q18). **Rappels de cours** : loi de Dalton $p_i = x_i p_{tot}$ ; loi de Henry $[X_{aq}] \propto p_X$ à saturation ; constante d'équilibre avec activités normalisées ($c^0 = 1$ mol/L, $p^0 = 1$ bar) ; $K_a$ et $pK_a$ ; produit de solubilité ; $K_e = 10^{-14}$ à 25 °C ; une espèce prédomine tant que pH est de son côté du p$K_a$.
+Cette partie enchaîne la dissolution du CO₂ atmosphérique dans la solution interstitielle (Q1–Q12) et le calcul du pH par électroneutralité + Newton (Q13–Q18). **Rappels de cours** : loi de Dalton $p_i = x_i p_{tot}$ ; loi de Henry $[X_{aq}] \propto p_X$ à saturation ; constante d'équilibre avec activités normalisées ($c^0 = 1$ mol/L, $p^0 = 1$ bar).
+
+Pour les équilibres en solution, on utilise $K_a$ et $pK_a$, le produit de solubilité et $K_e = 10^{-14}$ à 25 °C. Le pH se compare au $pK_a$ de chaque couple.
 
 **I.1 — Risque de carbonatation à l'air ambiant**
 
 ### Q1
 > [!INDICATION]
-> Reconnaître la loi de Dalton : la pression partielle d'un gaz dans un mélange est sa fraction molaire fois la pression totale.
+> Appliquer la loi de Dalton en veillant à convertir le pourcentage en fraction molaire.
 
 #### Solution
 Loi de Dalton :
@@ -149,12 +151,14 @@ La constante de la réaction de précipitation écrite ci-dessus vaut $1/K_c = 1
 
 ### Q11
 > [!INDICATION]
-> Combiner les quatre constantes pour éliminer $[\mathrm{Ca^{2+}}]$, $[\mathrm{CO_3^{2-}}]$, $[\mathrm{HCO_3^-}]$ et ne garder que $[\mathrm{H_2CO_3}]$ : partir de $K_p$ et $K_c$ pour $[\mathrm{Ca^{2+}}][\mathrm{CO_3^{2-}}]$, puis remonter avec $K_2$ puis $K_1$.
+> Combiner les quatre constantes pour éliminer les ions et isoler $[\mathrm{H_2CO_3}]$.
 
 > [!INDICATION]
-> Avec $c^0 = 1$ mol/L : $[\mathrm{CO_3^{2-}}] = K_c/[\mathrm{Ca^{2+}}]$ et $[\mathrm{Ca^{2+}}] = K_p/[\mathrm{HO^-}]^2$, donc $[\mathrm{CO_3^{2-}}] = K_c[\mathrm{HO^-}]^2/K_p$ ; en déduire $[\mathrm{HCO_3^-}]$ puis $[\mathrm{H_2CO_3}]$. Le résultat ne dépend plus de $[\mathrm{HO^-}]$.
+> Diviser $K_c$ par $K_p$ pour éliminer les ions calcium. Remonter ensuite les deux équilibres de Q6 en commençant par $K_2$.
 
 #### Solution
+Les deux solides coexistent à l'équilibre. Comme dans l'équation (2) du sujet, les calculs ci-dessous utilisent les valeurs numériques des concentrations en mol/L, c'est-à-dire les concentrations divisées par $c^0$.
+
 $$[\mathrm{Ca^{2+}}] = \frac{K_p}{[\mathrm{HO^-}]^2}$$
 
 $$[\mathrm{CO_3^{2-}}] = \frac{K_c}{[\mathrm{Ca^{2+}}]}$$
@@ -184,7 +188,7 @@ $$[\mathrm{H_2CO_3}] \approx 2{,}0\times10^{-15}\ \mathrm{mol\cdot L^{-1}}$$
 #### Solution
 Seuil : $H\,x_{\mathrm{CO_2}}^*\,p_{\mathrm{air}} = 10^{-14{,}7}$ mol/L, donc
 
-$$x_{\mathrm{CO_2}}^* = \frac{10^{-14{,}7}}{H\,p_{\mathrm{air}}}$$
+$$x_{\mathrm{CO_2}}^* = \frac{10^{-14{,}7}\,c^0}{H\,p_{\mathrm{air}}}$$
 
 $$x_{\mathrm{CO_2}}^* = \frac{2{,}0\times10^{-15}}{4\times10^{-2}\times 1}$$
 
@@ -206,7 +210,7 @@ En effet, à l'air ambiant $[\mathrm{H_2CO_3}] = 4\times10^{-2}\times 4\times10^
 > Exprimer chaque concentration de l'électroneutralité (1) en fonction de $x = [\mathrm{HO^-}]$ grâce à $K_e$, $K_p$, $K_c$, $K_2$ (les mêmes substitutions que Q11), puis tout passer du même côté.
 
 > [!INDICATION]
-> On doit retrouver une équation du type $f(x) = \frac{2K_p}{x^2} + \frac{K_e}{x} - \frac{2K_c}{K_2K_p}x^2 - \frac{K_c}{K_2K_p}x - x = 0$.
+> Pour les ions carbonate, les deux produits de solubilité suffisent. Repérer l'espèce pour laquelle il faut aussi utiliser $K_2$.
 
 #### Solution
 Avec $x = [\mathrm{HO^-}]$ (et $c^0 = 1$ mol/L) :
@@ -217,22 +221,22 @@ $$[\mathrm{Ca^{2+}}] = \frac{K_p}{x^2}$$
 
 $$[\mathrm{HCO_3^-}] = \frac{K_c\,x}{K_2\,K_p}$$
 
-$$[\mathrm{CO_3^{2-}}] = \frac{K_c\,x^2}{K_2\,K_p}$$
+$$[\mathrm{CO_3^{2-}}] = \frac{K_c\,x^2}{K_p}$$
 
 L'électroneutralité (1) donne :
 
-$$\frac{K_e}{x} + \frac{2K_p}{x^2} = \frac{K_c\,x}{K_2\,K_p} + \frac{2K_c\,x^2}{K_2\,K_p} + x$$
+$$\frac{K_e}{x} + \frac{2K_p}{x^2} = \frac{K_c\,x}{K_2\,K_p} + \frac{2K_c\,x^2}{K_p} + x$$
 
 soit bien l'équation (2) :
 
-$$\boxed{f(x) = \frac{2K_p}{x^2} + \frac{K_e}{x} - \frac{2K_c}{K_2\,K_p}\,x^2 - \frac{K_c}{K_2\,K_p}\,x - x = 0}$$
+$$\boxed{f(x) = \frac{2K_p}{x^2} + \frac{K_e}{x} - \frac{2K_c}{K_p}\,x^2 - \frac{K_c}{K_2\,K_p}\,x - x = 0}$$
 
 ### Q14
 > [!INDICATION]
-> Justifier l'intervalle de $x = [\mathrm{HO^-}]$ par les pH usuels (0 à 14). Pour le point de départ, remarquer que le terme dominant est $2K_p/x^2$ contre $x$ : l'équilibre approché $2K_p/x^2 \approx x$ donne $x_0 = (2K_p)^{1/3}$.
+> Relier $x$ au pH par le produit ionique de l'eau. Pour estimer le point de départ, ne garder dans l'électroneutralité que les ions issus de la dissolution de la portlandite.
 
 #### Solution
-**a.** $x \in [10^{-14}; 1]$ mol/L (pH entre 0 et 14). Point de départ : $x_0 = (2K_p)^{1/3} \approx 2{,}7\times10^{-2}$ mol/L (pH ≈ 12,4), ou simplement `pH_depart = 12`.
+**a.** $x \in [10^{-14}; 1]$ mol/L (pH entre 0 et 14). En première approximation, les ions calcium et hydroxyde dominent le bilan des charges, donc $2K_p/x^2 \approx x$. On peut partir de $x_0 = (2K_p)^{1/3} \approx 2{,}7\times10^{-2}$ mol/L (pH ≈ 12,4), ou simplement `pH_depart = 12`.
 
 **b.**
 
@@ -253,18 +257,18 @@ OH_depart = 10**(pH_depart - 14)      # [HO-] initial = 10**(-2) mol/L
 
 ```python
 def Fonction(x):
-    return 2*Kp/x**2 + Ke/x - 2*Kc*x**2/(K2*Kp) - Kc*x/(K2*Kp) - x
+    return 2*Kp/x**2 + Ke/x - 2*Kc*x**2/Kp - Kc*x/(K2*Kp) - x
 ```
 
 **b.** Dérivée terme à terme :
 
-$$f'(x) = -\frac{4K_p}{x^3} - \frac{K_e}{x^2} - \frac{4K_c\,x}{K_2\,K_p} - \frac{K_c}{K_2\,K_p} - 1$$
+$$f'(x) = -\frac{4K_p}{x^3} - \frac{K_e}{x^2} - \frac{4K_c\,x}{K_p} - \frac{K_c}{K_2\,K_p} - 1$$
 
 **c.**
 
 ```python
 def Derive(x):
-    return -4*Kp/x**3 - Ke/x**2 - 4*Kc*x/(K2*Kp) - Kc/(K2*Kp) - 1
+    return -4*Kp/x**3 - Ke/x**2 - 4*Kc*x/Kp - Kc/(K2*Kp) - 1
 ```
 
 ### Q16
@@ -288,7 +292,7 @@ def Newton(g, dg, Pt, Er):
 
 ### Q17
 > [!INDICATION]
-> Un seul appel : `OH_Sol = Newton(Fonction, Derive, OH_depart, ...)` avec une précision choisie (ex. `1e-10`).
+> Passer à `Newton` les deux fonctions de Q15, le point de départ et une tolérance sur l'écart entre deux itérés.
 
 #### Solution
 
@@ -296,13 +300,15 @@ def Newton(g, dg, Pt, Er):
 OH_Sol = Newton(Fonction, Derive, OH_depart, 1e-10)
 ```
 
-qui renvoie bien `OH_Sol = 10**(-1.6)` (la racine est $(2K_p)^{1/3} \approx 10^{-1{,}57}$ mol/L).
+On obtient $[\mathrm{HO^-}] \approx 2{,}7144\times10^{-2}\ \mathrm{mol\cdot L^{-1}}$. Son logarithme décimal vaut environ $-1{,}5663$. La valeur $10^{-1{,}6}$ donnée dans le sujet correspond à un arrondi de l'exposant.
 
 ### Q18
 > [!INDICATION]
 > $pH = -\log[\mathrm{H_3O^+}]$ et $[\mathrm{H_3O^+}] = K_e/[\mathrm{HO^-}]$, donc $pH = 14 + \log[\mathrm{HO^-}]$. Placer ce pH sur le diagramme de prédominance de Q7.
 
 #### Solution
+En reprenant l'exposant arrondi de l'énoncé, on obtient
+
 $$[\mathrm{H_3O^+}] = \frac{K_e}{[\mathrm{HO^-}]}$$
 
 $$[\mathrm{H_3O^+}] = 10^{-14+1{,}6}\ \mathrm{mol\cdot L^{-1}}$$
@@ -323,11 +329,15 @@ $$\boxed{\mathrm{CO_3^{2-}\,(aq)} \text{ prédomine}}$$
 
 **Produits de solubilité.** $K_s$ se lit sur la réaction de **dissolution** du solide ; la constante de précipitation est $1/K_s$ (Q9–Q10). Attention aux puissances stœchiométriques ($[\mathrm{HO^-}]^2$ dans $K_p$).
 
-**Électroneutralité et méthode de Newton.** Toute solution aqueuse est électriquement neutre : somme des charges positives = somme des charges négatives, en comptant la multiplicité des charges (équation (1), avec le facteur 2 devant $[\mathrm{Ca^{2+}}]$ et $[\mathrm{CO_3^{2-}}]$). Après substitution des constantes, on obtient une équation scalaire $f(x) = 0$ (équation (2)) résolue par Newton (annexe 2) : $x_{i+1} = x_i - f(x_i)/f'(x_i)$, critère d'arrêt $|x_{i+1}-x_i| \le Er$. Ici le terme dominant est $2K_p/x^2$ (ions calcium) qui équilibre $[\mathrm{HO^-}]$, d'où $[\mathrm{HO^-}] \approx (2K_p)^{1/3}$ et $pH \approx 14 - \frac{1}{3}\log(2K_p) \approx 12{,}4$ (Q17–Q18).
+**Électroneutralité et méthode de Newton.** Toute solution aqueuse est électriquement neutre : somme des charges positives = somme des charges négatives, en comptant la multiplicité des charges (équation (1), avec le facteur 2 devant $[\mathrm{Ca^{2+}}]$ et $[\mathrm{CO_3^{2-}}]$). Après substitution des constantes, on obtient une équation scalaire $f(x) = 0$ (équation (2)) résolue par Newton (annexe 2) : $x_{i+1} = x_i - f(x_i)/f'(x_i)$, critère d'arrêt $|x_{i+1}-x_i| \le Er$.
+
+Ici le terme dominant est $2K_p/x^2$ (ions calcium) qui équilibre $[\mathrm{HO^-}]$, d'où $[\mathrm{HO^-}] \approx (2K_p)^{1/3}$ et $pH \approx 14 + \frac{1}{3}\log(2K_p) \approx 12{,}4$ (Q17–Q18).
 
 ## Partie II — Propagation du front de carbonatation
 
-Cette partie met en équation la diffusion-réaction du CO₂ dans le béton (Q19–Q25), puis la résout numériquement par un schéma d'Euler explicite (Q26–Q36). **Rappels de cours** : loi de Fick $\vec{j} = -D\vec{\nabla}C$ ; bilan local $\partial C/\partial t = -\vec{\nabla}\cdot\vec{j}$ ; cinétique d'ordre 1, $dC/dt = -kC$ donne $C(t) = C_0e^{-kt}$ ; pour deux réactions enchaînées $A \xrightarrow{k_1} B \xrightarrow{k_2} C$ avec $k_1 \ll k_2$, l'intermédiaire $B$ reste en régime quasi stationnaire : $[B] \approx (k_1/k_2)[A]$ ; Taylor-Young et différences finies centrées.
+Cette partie met en équation la diffusion-réaction du CO₂ dans le béton (Q19–Q25), puis la résout numériquement par un schéma d'Euler explicite (Q26–Q36). **Rappels de cours** : loi de Fick $\vec{j} = -D\vec{\nabla}C$ ; bilan local $\partial C/\partial t = -\vec{\nabla}\cdot\vec{j}$ ; cinétique d'ordre 1, $dC/dt = -kC$ donne $C(t) = C_0e^{-kt}$.
+
+Pour deux réactions enchaînées $A \xrightarrow{k_1} B \xrightarrow{k_2} C$ avec $k_1 \ll k_2$, l'intermédiaire $B$ atteint un régime quasi stationnaire après un transitoire : $[B] \approx (k_1/k_2)[A]$.
 
 **II.1 — Mise en équation du problème**
 
@@ -353,18 +363,22 @@ $N_C = \Phi(1-S)[\mathrm{CO_2\,(g)}] + \Phi S[\mathrm{H_2CO_3\,(aq)}] + N_{\math
 
 ### Q21
 > [!INDICATION]
-> Ordre apparent 1 : $v = k_1[\mathrm{CO_2\,(g)}]$ ; le CO₂(g) est consommé par (3), donc $d[\mathrm{CO_2\,(g)}]/dt = -v$. Équation différentielle linéaire du premier ordre.
+> Identifier le signe de la vitesse de formation d'un réactif consommé. Utiliser ensuite l'ordre apparent de la réaction (3).
 
 #### Solution
+Le CO₂ est consommé par (3) à la vitesse $k_1[\mathrm{CO_2\,(g)}]$. Sa vitesse de formation est donc négative.
+
 $$\frac{d[\mathrm{CO_2\,(g)}]}{dt} = -k_1\,[\mathrm{CO_2\,(g)}]$$
 
 $$\boxed{[\mathrm{CO_2\,(g)}](t) = c_0\,e^{-k_1 t}}$$
 
 ### Q22
 > [!INDICATION]
-> Bilan de $\mathrm{H_2CO_3}$ : formé par (3) ($k_1[\mathrm{CO_2\,(g)}]$), consommé par (4) ($k_2[\mathrm{H_2CO_3}]$). Pour vérifier (6), dériver $y(t)$ et montrer que $y' + k_2 y = k_1[\mathrm{CO_2\,(g)}]$ avec $y(0)=0$.
+> Distinguer l'étape de formation de l'acide carbonique de celle qui le consomme. Pour vérifier (6), dériver $y(t)$ et regrouper les termes de même exponentielle.
 
 #### Solution
+La réaction (3) produit une mole d'acide par mole de CO₂ consommée. La réaction (4) en consomme selon une loi du premier ordre.
+
 $$\frac{d[\mathrm{H_2CO_3}]}{dt} = k_1[\mathrm{CO_2\,(g)}] - k_2[\mathrm{H_2CO_3}]$$
 
 Avec $y(t) = \dfrac{c_0 k_1}{k_2-k_1}\left(e^{-k_1 t} - e^{-k_2 t}\right)$ :
@@ -381,23 +395,23 @@ et $y(0) = 0$ : (6) est bien la solution.
 
 ### Q23
 > [!INDICATION]
-> $k_1 \ll k_2$ : le terme $e^{-k_2 t}$ s'éteint beaucoup plus vite que $e^{-k_1 t}$. Après un temps de l'ordre de $1/k_2$, il reste $y \approx \frac{c_0k_1}{k_2-k_1}e^{-k_1t}$, à comparer à $[\mathrm{CO_2\,(g)}] = c_0e^{-k_1t}$.
+> Diviser (6) par la concentration obtenue en Q21. Repérer le terme qui devient négligeable et son temps caractéristique.
 
 #### Solution
 Pour $t \gg 1/k_2$ :
 
 $$[\mathrm{H_2CO_3}](t) \approx \frac{c_0 k_1}{k_2-k_1}\,e^{-k_1 t}$$
 
-$$\boxed{[\mathrm{H_2CO_3}] = \alpha\,[\mathrm{CO_2\,(g)}]}$$
+$$\boxed{[\mathrm{H_2CO_3}] \approx \alpha\,[\mathrm{CO_2\,(g)}]}$$
 
 $$\alpha = \frac{k_1}{k_2-k_1}$$
 
 $$\alpha \approx \frac{k_1}{k_2}$$
 
-après un intervalle de temps de l'ordre de $1/k_2$ (régime quasi stationnaire de l'intermédiaire $\mathrm{H_2CO_3}$).
+Le terme négligé, rapporté au terme conservé, vaut $e^{-(k_2-k_1)t}$. La proportionnalité est donc valable pour $(k_2-k_1)t \gg 1$, soit après plusieurs temps caractéristiques $1/k_2$ puisque $k_1 \ll k_2$.
 
 > [!METHODE]
-> Régime quasi stationnaire de l'intermédiaire d'une réaction enchaînée : $[B] \approx (k_1/k_2)[A]$ quand $k_2 \gg k_1$.
+> Après le régime transitoire, si $k_2 \gg k_1$, la vitesse de consommation de l'intermédiaire compense presque sa vitesse de formation. On retrouve ainsi $[B] \approx (k_1/k_2)[A]$.
 
 ### Q24
 > [!INDICATION]
@@ -406,7 +420,7 @@ après un intervalle de temps de l'ordre de $1/k_2$ (régime quasi stationnaire 
 #### Solution
 $$\frac{dN_{\mathrm{CaCO_3}}}{dt} = k_2\,[\mathrm{H_2CO_3\,(aq)}]$$
 
-$$\boxed{\frac{dN_{\mathrm{CaCO_3}}}{dt} = k_2\,\alpha\,[\mathrm{CO_2\,(g)}]}$$
+$$\boxed{\frac{dN_{\mathrm{CaCO_3}}}{dt} \approx k_2\,\alpha\,[\mathrm{CO_2\,(g)}]}$$
 
 ### Q25
 > [!INDICATION]
@@ -419,7 +433,7 @@ $$\frac{\partial N_C}{\partial t} = -\frac{\partial j_{\mathrm{CO_2}}}{\partial 
 
 $$\boxed{\frac{\partial N_C}{\partial t} = D_{\mathrm{CO_2}}\,\frac{\partial^2[\mathrm{CO_2\,(g)}]}{\partial x^2}}$$
 
-**b.** En dérivant (5) par rapport au temps (Q23 : $[\mathrm{H_2CO_3}] = \alpha[\mathrm{CO_2\,(g)}]$ ; Q24) :
+**b.** Dans l'approximation de Q23, on pose $[\mathrm{H_2CO_3}] = \alpha[\mathrm{CO_2\,(g)}]$. En dérivant (5) par rapport au temps et en utilisant Q24, on obtient
 
 $$\frac{\partial N_C}{\partial t} = \Phi(1-S)\frac{\partial[\mathrm{CO_2\,(g)}]}{\partial t} + \Phi S\,\alpha\,\frac{\partial[\mathrm{CO_2\,(g)}]}{\partial t} + k_2\alpha[\mathrm{CO_2\,(g)}]$$
 
@@ -431,7 +445,7 @@ $$\boxed{\Phi(1-S+\alpha S)\,\frac{\partial[\mathrm{CO_2\,(g)}]}{\partial t} + k
 
 ### Q26
 > [!INDICATION]
-> Un tableau 2D à $N_T$ lignes (temps) et $N_x$ colonnes (espace), rempli de zéros : `np.zeros((N_T, N_x))`.
+> Utiliser la fonction d'initialisation de l'annexe 1 en lui passant les deux dimensions dans l'ordre des indices de $c_{i,j}$.
 
 #### Solution
 Instruction 1 :
@@ -442,28 +456,29 @@ C_CO2 = np.zeros((N_T, N_x))
 
 ### Q27
 > [!INDICATION]
-> Conditions : concentration nulle à $t=0$ sauf en surface ($C_0$) ; en surface $c = C_0$ imposée ; au fond (géotextile) flux nul, soit $\partial c/\partial x = 0$, que l'on discrétise en recopiant la dernière colonne sur l'avant-dernière.
+> Distinguer la concentration imposée en surface du flux imposé au fond. À quel moment la valeur de l'avant-dernière colonne devient-elle disponible pour chaque instant ?
 
 #### Solution
 - **Condition initiale** : $c(x,0) = 0$ pour $x>0$, $c(0,0) = C_0$ ;
-- **Conditions aux limites** : $c(0,t) = C_0$ et $c_{i,N_x-1} = c_{i,N_x-2}$ (flux nul en $x = L_{max}$).
+- **Conditions aux limites** : $c(0,t) = C_0$ et $\partial c/\partial x = 0$ au fond, soit $c_{i,N_x-1} = c_{i,N_x-2}$ (flux nul en $x = L_{max}$).
 
 ```python
 for i in range(N_T):
-    C_CO2[i,0] = C0
-    C_CO2[i,N_x-1] = C_CO2[i,N_x-2]
-C_CO2[0,:] = 0
-C_CO2[0,0] = C0
+    C_CO2[i,0] = C0            # Instruction 2
 ```
+
+Les zéros de Q26 imposent déjà la condition initiale dans la dalle. Au fond, il faut recopier l'avant-dernière colonne dans la dernière **après chaque mise à jour des points intérieurs** (Q33).
 
 ### Q28
 > [!INDICATION]
-> Les grilles sont uniformes : $dx = L_{max}/N_x$, $dt = T_{max}/N_T$. (Unités usuelles ici : cm et jour, la dalle faisant 20 cm et la figure 5 étant graduée en jours.)
+> Compter les intervalles entre les points, en incluant les deux extrémités de chaque grille.
 
 #### Solution
+Les extrémités sont incluses. Il y a donc $N_x-1$ intervalles sur 20 cm et $N_T-1$ intervalles sur 100 jours.
+
 ```python
-dx = L_max/N_x      # Instruction 3.a : 20/50 = 0,4 (cm)
-dt = T_max/N_T      # Instruction 3.b : 100/1000 = 0,1 (jour)
+dx = L_max/(N_x - 1)    # Instruction 3.a, 20/49 cm
+dt = T_max/(N_T - 1)    # Instruction 3.b, 100/999 jour
 ```
 
 ### Q29
@@ -527,7 +542,7 @@ $$C = dt\,\frac{D_{\mathrm{CO_2}}}{dx^2}$$
 
 $$D = dt\,\frac{D_{\mathrm{CO_2}}}{dx^2}$$
 
-Valeurs numériques : $A = 5{,}15\times10^{-4}$, $C = D \approx 2{,}49\times10^{-4}$, $B \approx 1{,}7\times10^{-5}$.
+Valeurs numériques : $A = 5{,}15\times10^{-4}$, $C = D \approx 2{,}39\times10^{-4}$, $B \approx 3{,}66\times10^{-5}$.
 
 **b.** Instruction 4 :
 
@@ -543,24 +558,31 @@ D = dt*D_CO2/dx**2
 
 ### Q33
 > [!INDICATION]
-> Instruction 5 : appliquer (9) pour remplir le tableau, boucle sur `i` de 0 à N_T-2 et `j` de 1 à N_x-2 (les bords sont fixés par les conditions aux limites).
+> Appliquer (9) aux points intérieurs à partir de la ligne précédente. Une fois la boucle sur `j` terminée, imposer le flux nul sur la nouvelle ligne.
 
 #### Solution
 ```python
-C_CO2[i+1,j] = (B*C_CO2[i,j] + C*C_CO2[i,j-1] + D*C_CO2[i,j+1])/A
+for i in range(N_T - 1):
+    for j in range(1, N_x - 1):
+        # Instruction 5, calcul au point intérieur j
+        C_CO2[i+1,j] = (B*C_CO2[i,j] + C*C_CO2[i,j-1] + D*C_CO2[i,j+1])/A
+    # Flux nul au niveau du géotextile (Q27)
+    C_CO2[i+1,N_x-1] = C_CO2[i+1,N_x-2]
 ```
 
 ### Q34
 > [!INDICATION]
-> Pour chaque instant `i`, parcourir les profondeurs `j` ; dès que la concentration passe sous `Vseuil`, stocker la profondeur `j*dx` dans `Res[i]` et sortir de la boucle interne (`break`). Si le seuil n'est jamais atteint, `Res[i]` reste à 0 (tableau initialisé à zéro).
+> Pour un profil décroissant, situer le seuil entre deux points consécutifs. Examiner le début et le plateau de la figure 5 pour choisir le point à tracer.
 
 #### Solution
+À chaque instant, on parcourt les profondeurs depuis la surface et on retient le **premier point strictement sous le seuil**. Si le seuil n'est atteint nulle part, on trouve 0 dès la surface. Si toute la dalle a atteint ou dépassé le seuil, on borne la profondeur à $L_{\max}$ pour éviter un retour artificiel à 0.
+
 ```python
 def C_seuil(C, Vseuil):
     Res = np.zeros(N_T)                    # Instruction 6.a
     for i in range(N_T):                   # Instruction 6.b
         for j in range(N_x):               # Instruction 6.c
-            if C[i,j] < Vseuil:            # Instruction 6.d
+            if C[i,j] < Vseuil or j == N_x - 1:  # Instruction 6.d
                 Res[i] = j*dx              # Instruction 6.e
                 break
     return Res
@@ -571,44 +593,47 @@ def C_seuil(C, Vseuil):
 > L'armature est à 15 cm : lire sur la figure 5 l'instant où la courbe du front atteint 15 cm (intersection avec la droite horizontale 15 cm).
 
 #### Solution
-$$\boxed{\mathrm{Front}(t) = 15\ \mathrm{cm} \ \Rightarrow\ t_{\text{risque}} \text{ lu sur la figure 5}}$$
-
-La figure 5 étant une image non OCRisée dans l'extraction du sujet, la valeur numérique est une lecture graphique (intersection de la courbe rouge avec la profondeur 15 cm) ; la méthode est donnée ci-dessus et la limite est signalée dans la revue. Aucune valeur non déductible du texte n'est avancée ici.
+Sur la figure 5, l'horizontale à 15 cm coupe la marche qui fait passer le front d'environ 14,7 à 15,1 cm, entre 60 et 80 jours. Le risque de carbonatation au voisinage de l'armature apparaît donc **vers le 69ᵉ jour** (environ 70 jours).
 
 ### Q36
 > [!INDICATION]
-> **a.** `np.linspace(0, T_max, N_T)` pour les temps, `C_seuil(C_CO2, 4e-4)` pour le front. **b–e.** `plt.plot` en rouge continu `'-r'`, puis `xlabel`, `ylabel`, `title` avec les libellés demandés.
+> **a.** Utiliser la grille temporelle de Q28 et la fonction de Q34 avec le seuil indiqué. **b–e.** Chercher dans l'annexe 1 les codes de style et de couleur, puis reprendre les libellés de la figure 5.
 
 #### Solution
-**a.** `LT = np.linspace(0, T_max, N_T)` et `Front = C_seuil(C_CO2, 4e-4)`
+Le seuil de 4 × 10⁻⁴ mol/L imposé ici porte sur la concentration de CO₂ gazeux. La Q12 donnait une fraction molaire d'équilibre, sans dimension.
 
-**b.** `plt.plot(LT, Front, '-r')`
+Lorsque le premier point sous le seuil est d'indice $j>0$, le front se situe entre $(j-1)\,dx$ et $j\,dx$. Pour retrouver la **figure 5**, on trace le côté carbonaté de cet intervalle, soit un pas avant la profondeur de Q34. Au fond, la dernière colonne recopie la précédente. Le dernier point intérieur explique ainsi le plateau à $(N_x-2)\,dx \approx 19{,}6$ cm.
 
-**c.** `plt.xlabel('Temps (jours)')`
-
-**d.** `plt.ylabel('Profondeur (cm)')`
-
-**e.** `plt.title('Profondeur de carbonatation')`
+```python
+LT, Front = np.linspace(0, T_max, N_T), C_seuil(C_CO2, 4e-4)  # 7.a
+for i in range(N_T):
+    Front[i] = max(0, Front[i] - dx)         # côté carbonaté, figure 5
+plt.plot(LT, Front, '-r')                   # 7.b, rouge continu
+plt.xlabel('temps (jours)')                 # 7.c
+plt.ylabel('Profondeur (cm)')               # 7.d
+plt.title('Profondeur de carbonatation')    # 7.e
+plt.show()
+```
 
 #### Compléments de cours — Partie II (transport, réaction, différences finies)
 
-**Loi de Fick et équation de diffusion.** $\vec{j} = -D\vec{\nabla}C$ ; avec un bilan local sans réaction, $\partial C/\partial t = D\,\partial^2C/\partial x^2$ en 1D (Q19, Q25a). Le front de diffusion avance en $\sqrt{Dt}$.
+**Loi de Fick et équation de diffusion.** $\vec{j} = -D\vec{\nabla}C$ ; avec un bilan local sans réaction, $\partial C/\partial t = D\,\partial^2C/\partial x^2$ en 1D (Q19, Q25a). En diffusion pure, avant que le fond n'influence le profil, la longueur caractéristique est de l'ordre de $\sqrt{Dt}$. En Q25a, le bilan porte sur le carbone total $N_C$ et le flux dépend du seul CO₂ gazeux.
 
-**Diffusion-réaction et régime quasi stationnaire.** Quand une espèce intermédiaire réagit beaucoup plus vite qu'elle ne se forme ($k_2 \gg k_1$), sa concentration s'ajuste instantanément : $[\mathrm{H_2CO_3}] = \alpha[\mathrm{CO_2\,(g)}]$ avec $\alpha = k_1/(k_2-k_1)$ (Q22–Q23). L'équation (7) est alors une équation de diffusion-réaction avec terme puits $k_2\alpha[\mathrm{CO_2\,(g)}]$ et porosité effective $\Phi(1-S+\alpha S)$.
+**Diffusion-réaction et régime quasi stationnaire.** Pour $k_2 \gg k_1$, après le transitoire de Q23, on a $[\mathrm{H_2CO_3}] \approx \alpha[\mathrm{CO_2\,(g)}]$ avec $\alpha = k_1/(k_2-k_1)$ (Q22–Q23). L'équation (7) est alors une équation de diffusion-réaction avec terme puits $k_2\alpha[\mathrm{CO_2\,(g)}]$ et porosité effective $\Phi(1-S+\alpha S)$.
 
 **Différences finies et schéma d'Euler explicite.** Taylor-Young à l'ordre 1 en temps, à l'ordre 2 en espace (Q29–Q31) : $\partial c/\partial t \approx (c_{i+1,j}-c_{i,j})/dt$ (décentré avant) et $\partial^2c/\partial x^2 \approx (c_{i,j+1}-2c_{i,j}+c_{i,j-1})/dx^2$ (centré). La récurrence (9) s'obtient en isolant $c_{i+1,j}$ (Q32). Conditions aux limites de Dirichlet ($c = C_0$ en surface) et de Neumann nulle ($c_{N_x-1} = c_{N_x-2}$ au fond, Q27).
 
-**Seuils et lecture graphique.** `C_seuil` renvoie, pour chaque instant, la première profondeur où $c < V_{seuil}$ (0 sinon) ; le tracé `Front = f(t)` se lit à la profondeur visée (15 cm, Q35).
+**Seuils et lecture graphique.** `C_seuil` repère le premier point sous le seuil, dans la limite de l'épaisseur de la dalle. Pour le tracé, on retient le dernier point intérieur où $c \geq V_{\mathrm{seuil}}$, ou 0 si aucun ne convient. On relève le premier instant où cette profondeur atteint ou dépasse 15 cm (Q35).
 
 ## Partie III — Oxydation des armatures
 
-Dernière partie : oxydoréduction de l'armature de fer dans la solution interstitielle (Q37–Q41), puis validation numérique par traitement d'image (Q42–Q45). **Rappels de cours** : demi-équations redox (conservation de la charge par les électrons) ; diagramme de Pourbaix $E = f(pH)$ (frontières horizontales sans $\mathrm{H^+}$, pente $-0{,}059$ V/pH avec $\mathrm{H^+}$) ; domaines d'immunité, corrosion, passivation ; loi de Faraday $m = MIt/(zF)$ ; en traitement d'image binaire, le contour d'un objet noir est l'ensemble des pixels noirs ayant au moins un voisin blanc.
+Dernière partie : oxydoréduction de l'armature de fer dans la solution interstitielle (Q37–Q41), puis validation numérique par traitement d'image (Q42–Q45). **Rappels de cours** : demi-équations redox (conservation de la charge par les électrons) ; diagramme de Pourbaix $E = f(pH)$ (frontières de précipitation et d'oxydoréduction) ; domaines d'immunité, corrosion, passivation ; loi de Faraday $m = MIt/(zF)$ ; en traitement d'image binaire, le contour d'un objet noir est l'ensemble des pixels noirs ayant au moins un voisin blanc.
 
 **III.1 — Oxydation de l'armature**
 
 ### Q37
 > [!INDICATION]
-> Oxydation anodique : le fer métal cède des électrons (Fe → Fe²⁺ + 2e⁻). Réduction cathodique en milieu aéré basique : le dioxygène dissous est réduit en ions hydroxyde. Le précipité vient de la réaction des Fe²⁺ formés avec les HO⁻.
+> Repérer le sens de l'échange d'électrons à chaque électrode. En milieu basique, équilibrer la réduction du dioxygène à l'aide d'eau et d'ions hydroxyde.
 
 #### Solution
 Oxydation (anode) :
@@ -627,20 +652,45 @@ Bilan : $\mathrm{2\,Fe + O_2 + 2\,H_2O \rightarrow 2\,Fe(OH)_2}$.
 
 ### Q38
 > [!INDICATION]
-> Tracer $E = f(pH)$ : horizontales pour $\mathrm{Fe/Fe^{2+}}$ et $\mathrm{Fe^{2+}/Fe^{3+}}$, droites de pente $-0{,}059$ V/pH pour les frontières avec les hydroxydes. Placer Fe en bas (immunité), Fe²⁺ et Fe³⁺ au centre/haut à gauche (corrosion), Fe(OH)₂ et Fe(OH)₃ à droite (passivation).
+> Classer les espèces par nombre d'oxydation du fer. À nombre d'oxydation donné, chercher de quel côté de chaque verticale l'hydroxyde peut précipiter.
 
 #### Solution
-Placement des espèces (figure 7, espèces dissoutes à $10^{-6}$ mol/L) :
+Le nombre d'oxydation du fer augmente avec le potentiel, de 0 à +II puis +III. À nombre d'oxydation fixé, un pH croissant favorise la précipitation de l'hydroxyde. On obtient le schéma suivant d'après la figure 7.
 
-| Espèce | Domaine |
-|---|---|
-| $\mathrm{Fe}$ | immunité : bas du diagramme, sous $\mathrm{Fe/Fe^{2+}}$ et $\mathrm{Fe/Fe(OH)_2}$ |
-| $\mathrm{Fe^{2+}}$ | corrosion : centre, potentiels modérés, pH acides à neutres |
-| $\mathrm{Fe^{3+}}$ | corrosion : hauts potentiels ($E > 0{,}77$ V), pH acides |
-| $\mathrm{Fe(OH)_2}$ | passivation : pH basiques, au-dessus de Fe, sous $\mathrm{Fe(OH)_3}$ |
-| $\mathrm{Fe(OH)_3}$ | passivation : domaine supérieur droit |
+```text
+ E (V)  ↑
+  1,5   │         │
+        │  Fe³⁺   │
+        │         │               Fe(OH)₃
+  0,77  ├─────────┘
+        │          ╲
+        │            ╲
+        │              ╲
+        │                ╲
+        │                  ╲
+        │                    ╲
+        │                      ╲
+  0     │    Fe²⁺               ╲
+        │                         ╲
+        │                           ╲
+ −0,32  │                            ┌────╲
+        │                            │     ─────╲
+        │                            │           ─────╲
+ −0,60  ├────────────────────────────┴────╲   Fe(OH)₂  ─
+        │                                  ─────╲
+        │            Fe                          ─────╲
+ −0,95  │                                              ─
+        └─────────┬──────────────────┬─────────────────┬──→ pH
+        0        3,3                9,5               15
+```
 
-Repères : $E(\mathrm{Fe^{2+}/Fe}) = -0{,}44 + 0{,}03\log[\mathrm{Fe^{2+}}]$ (horizontale), $E(\mathrm{Fe^{3+}/Fe^{2+}}) = +0{,}77$ V (horizontale), frontières avec les hydroxydes de pente $-0{,}059$ V/pH.
+Les verticales vers pH 3,3 et 9,5 séparent respectivement les formes dissoute et solide du fer(III) et du fer(II). Les deux horizontales sont à environ $+0{,}77$ V et $-0{,}60$ V. À pH 9,5, les deux obliques parallèles partent d'environ $-0{,}32$ V et $-0{,}60$ V.
+
+La pente de la frontière entre $\mathrm{Fe(OH)_3}$ et $\mathrm{Fe^{2+}}$ se déduit de la demi-équation
+
+$$\mathrm{Fe(OH)_3 + 3\,H^+ + e^- \rightleftharpoons Fe^{2+} + 3\,H_2O}$$
+
+La loi de Nernst donne à 25 °C une pente de $-3\times 0{,}059 \approx -0{,}18$ V par unité de pH. Sur les deux obliques de droite, la réduction consomme un proton par électron, d'où une pente d'environ $-0{,}059$ V par unité de pH.
 
 ### Q39
 > [!INDICATION]
@@ -667,10 +717,10 @@ Valeurs usuelles ($M_{\mathrm{Fe}} = 55{,}85$, $M_{\mathrm{Fe(OH)_2}} = 89{,}86$
 
 ### Q41
 > [!INDICATION]
-> **a.** Faraday : $m(t) = MIt/(zF)$ avec $z = 2$ ; diviser par $\rho_2$ pour le volume. **b.** Le volume d'oxyde est la couronne du cylindre : $\pi L(r(t)^2 - r_s^2)$. **c.** Égaler, tirer $r(t)^2$ (affine en $t$), puis prendre la racine carrée.
+> **a.** Relier la masse formée au volume par la masse volumique. **b.** Identifier les deux rayons délimitant la couche si on néglige le recul du fer. **c.** Exprimer le carré du rayon, puis factoriser le coefficient du temps.
 
 #### Solution
-**a.**
+**a.** Chaque atome de fer oxydé cède deux électrons (Q37), donc $z=2$. Pour un courant constant, la loi de Faraday donne
 
 $$m(t) = \frac{M\,I\,t}{z\,F}$$
 
@@ -678,11 +728,11 @@ $$V_{\mathrm{ox}}(t) = \frac{m(t)}{\rho_2}$$
 
 $$\boxed{V_{\mathrm{ox}}(t) = \frac{M\,I\,t}{z\,F\,\rho_2}}$$
 
-**b.**
+**b.** Pour exprimer le volume formé à l'aide des seuls paramètres géométriques demandés, on néglige le recul du métal. L'hydroxyde occupe alors la couronne de longueur $L$ comprise entre les rayons $r_s$ et $r(t)$.
 
 $$\boxed{V_{\mathrm{ox}}(t) = \pi\,L\left(r(t)^2 - r_s^2\right)}$$
 
-**c.** En égalant :
+**c.** On égale les deux expressions du volume de l'hydroxyde.
 
 $$r(t)^2 = r_s^2 + \frac{M\,I}{\pi\,L\,z\,F\,\rho_2}\,t$$
 
@@ -694,28 +744,41 @@ $$t_0 = \frac{\pi\,L\,r_s^2\,z\,F\,\rho_2}{M\,I}$$
 
 $$t_0 = \frac{r_s^2}{K_r^2}$$
 
+Si l'on tient compte du fer consommé comme en Q40, la couronne extérieure mesure le **gain net** de volume $\delta V = \pi L(r(t)^2-r_s^2)$. En remplaçant $n$ par $It/(zF)$ dans la formule de Q40, on retrouve la même loi pour le rayon, avec $t_0=r_s^2/K_r^2$ et
+
+$$K_r^2 = \frac{I}{\pi L zF}\left(\frac{M}{\rho_2}-\frac{M_{\mathrm{Fe}}}{\rho_1}\right)$$
+
 > [!METHODE]
-> La section $\pi r^2$ croît **linéairement** en temps (Faraday), donc le rayon croît en racine carrée : loi parabolique classique de la croissance d'une couche d'oxyde.
+> La section totale est une fonction affine du temps. Le décalage $t_0$ garantit que $r(0)=r_s$.
 
 **III.2 — Validation numérique**
 
 ### Q42
 > [!INDICATION]
-> Un pixel du contour est un pixel noir (0) ayant au moins un voisin blanc (1) parmi ses 4 voisins. Initialiser une liste vide, parcourir le tableau, tester la condition, stocker `[i,j]`.
+> Observer les pixels en escalier de la figure 9. Pour chaque pixel noir, examiner les lignes qui coupent son voisinage, sans déborder de l'image.
 
 #### Solution
+On retient les huit voisins, diagonales comprises, pour inclure les pixels de la figure 9 qui touchent le blanc par un sommet. Il suffit qu'une des trois lignes du voisinage contienne un 1, car le pixel central vaut 0. On borne les indices pour ne jamais lire le bord opposé ou sortir du tableau.
+
 ```python
-Contour = []                                                         # Instruction 1
-for i in range(N_px):                                                # Instruction 2
-    for j in range(N_px):                                            # Instruction 3
+Np = len(image)
+Contour = []                                     # 1
+for i in range(Np):                              # 2
+    for j in range(Np):                          # 3
         I = image[i,j]
-        if I==0 and (image[i-1,j]==1 or image[i+1,j]==1 or image[i,j-1]==1 or image[i,j+1]==1):  # Instruction 4
-            Contour.append([i,j])                                    # Instruction 5
+        debut = max(0, j-1)
+        fin = min(Np, j+2)                       # borne exclue
+        if I == 0 and (                          # 4
+            (i > 0 and 1 in image[i-1, debut:fin])
+            or 1 in image[i, debut:fin]
+            or (i+1 < Np and 1 in image[i+1, debut:fin])
+        ):
+            Contour.append([i,j])                # 5
 ```
 
 ### Q43
 > [!INDICATION]
-> Distance euclidienne entre deux points du plan : racine de la somme des carrés des écarts de coordonnées.
+> Appliquer le théorème de Pythagore aux écarts entre les coordonnées.
 
 #### Solution
 ```python
@@ -727,9 +790,11 @@ def Distance(CoordA, CoordB):
 
 ### Q44
 > [!INDICATION]
-> Avant de chercher le maximum des distances, initialiser la variable qui le retiendra à 0.
+> Choisir une valeur initiale qui ne puisse dépasser aucune des distances à examiner.
 
 #### Solution
+Toutes les distances sont positives ou nulles. On peut donc partir de zéro.
+
 ```python
 Diametre = 0
 ```
@@ -748,28 +813,34 @@ for A in Contour:
             Diametre = d
 ```
 
-Le diamètre de l'armature est la plus grande distance euclidienne entre deux points du contour.
+Le diamètre de l'armature est la plus grande distance euclidienne entre deux points distincts du contour. Les couples d'un point avec lui-même donnent une distance nulle et ne changent donc pas le maximum.
 
 #### Compléments de cours — Partie III (redox, Pourbaix, Faraday, image)
 
 **Corrosion aqueuse aérée du fer.** En milieu basique aéré (solution interstitielle du béton), la corrosion est une pile électrochimique : oxydation anodique $\mathrm{Fe \rightarrow Fe^{2+} + 2e^-}$ et réduction cathodique $\mathrm{O_2 + 2H_2O + 4e^- \rightarrow 4HO^-}$, suivie de la précipitation de $\mathrm{Fe(OH)_2}$ (Q37).
 
-**Diagramme de Pourbaix.** $E = f(pH)$ à 25 °C ; frontières horizontales quand seuls des électrons sont échangés ($\mathrm{Fe/Fe^{2+}}$ à ≈ −0,44 V, $\mathrm{Fe^{3+}/Fe^{2+}}$ à +0,77 V), droites de pente $-0{,}059$ V/pH quand des $\mathrm{H^+}$ interviennent (frontières avec $\mathrm{Fe(OH)_2}$, $\mathrm{Fe(OH)_3}$). Trois types de domaines : immunité (Fe métallique stable), corrosion (ions dissous Fe²⁺/Fe³⁺), passivation (oxydes/hydroxydes solides protecteurs). La carbonatation fait chuter le pH de ≈ 13 à ≈ 9, ce qui déplace le point de fonctionnement de la passivation vers la corrosion (Q39).
+**Diagramme de Pourbaix.** Une frontière de précipitation est verticale. Pour une demi-équation de réduction qui consomme $m$ protons et $n$ électrons, la pente à 25 °C vaut $-0{,}059\,m/n$ V par unité de pH à activités des autres espèces fixées. Dans la figure 7, les horizontales se lisent à environ −0,60 V et +0,77 V.
+
+Trois types de domaines : immunité (Fe métallique stable), corrosion (ions dissous Fe²⁺/Fe³⁺), passivation (oxydes/hydroxydes solides protecteurs). La carbonatation fait chuter le pH de ≈ 13 à ≈ 9, ce qui déplace le point de fonctionnement de la passivation vers la corrosion (Q39).
 
 **Loi de Faraday et gonflement.** $m = MIt/(zF)$ (Q41a) ; comme $M_{\mathrm{Fe(OH)_2}}/\rho_2 > M_{\mathrm{Fe}}/\rho_1$, l'oxyde occupe un volume supérieur au métal consommé (× ≈ 3,7 avec les valeurs usuelles), ce qui crée des contraintes et l'écaillage (Q40). La section oxydée croît linéairement en $t$, donc $r(t) = K_r\sqrt{t+t_0}$ (Q41c).
 
-**Traitement d'image binaire.** Image carrée $N_{px}\times N_{px}$, 0 = armature (noir), 1 = béton (blanc). Le contour est l'ensemble des pixels noirs ayant au moins un voisin blanc (Q42) ; le diamètre s'obtient comme le maximum des distances euclidiennes entre points du contour (Q43–Q45).
+**Traitement d'image binaire.** Image carrée $N_p\times N_p$, 0 = armature (noir), 1 = béton (blanc). Le contour est l'ensemble des pixels noirs ayant au moins un voisin blanc, y compris en diagonale (Q42) ; le diamètre s'obtient comme le maximum des distances euclidiennes entre points du contour (Q43–Q45).
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- **Chimie des solutions (Partie I)** : loi de Dalton ; loi de Henry composée $H = K_dK_{hyd}c^0/p^0$ (Q2–Q4) ; constantes de réactions acido-basiques en milieu basique $K = K_a/K_e$ (Q6) ; produits de solubilité (Q9–Q10) ; combinaison des constantes pour un équilibre global : $[\mathrm{H_2CO_3}] = K_c/(K_1K_2K_p) = 10^{-14{,}7}$ mol/L (Q11) ; comparaison apport/équilibre pour le risque de carbonatation (Q12) ; électroneutralité + méthode de Newton en Python : $x = [\mathrm{HO^-}]$, $f$ et $f'$ explicites, `OH_Sol = 10**(-1.6)`, $pH = 12{,}4$, $\mathrm{CO_3^{2-}}$ prédominant (Q13–Q18).
-- **Transport-réaction et numérique (Partie II)** : loi de Fick $\vec{j} = -D\vec{\nabla}C$ (Q19) ; bilan de carbone (Q20) ; cinétique enchaînée $k_1 \ll k_2$ avec régime quasi stationnaire $[\mathrm{H_2CO_3}] = \alpha[\mathrm{CO_2\,(g)}]$, $\alpha = k_1/(k_2-k_1)$ (Q21–Q24) ; équation de transport (7) (Q25) ; différences finies (Taylor-Young, Euler explicite + centré) : $A = \Phi(1-S+\alpha S)$, $B = A - dt\,k_2\alpha - 2dtD/dx^2$, $C = D = dtD/dx^2$, récurrence (9) (Q29–Q33) ; fonction seuil `C_seuil` et tracé (Q34, Q36) ; lecture du front à 15 cm sur la figure 5 (Q35).
+- **Chimie des solutions (Partie I)** : loi de Dalton ; loi de Henry composée $H = K_dK_{hyd}c^0/p^0$ (Q2–Q4) ; constantes de réactions acido-basiques en milieu basique $K = K_a/K_e$ (Q6) ; produits de solubilité (Q9–Q10).
+  - Combinaison des constantes pour un équilibre global : $[\mathrm{H_2CO_3}] = c^0K_c/(K_1K_2K_p) = 10^{-14{,}7}$ mol/L (Q11) ; comparaison apport/équilibre pour le risque de carbonatation (Q12).
+  - Électroneutralité + méthode de Newton en Python : $x = [\mathrm{HO^-}]$, $f$ et $f'$ explicites, $x \approx 2{,}71\times10^{-2}$ mol/L, $pH = 12{,}4$, $\mathrm{CO_3^{2-}}$ prédominant (Q13–Q18).
+- **Transport-réaction et numérique (Partie II)** : loi de Fick $\vec{j} = -D\vec{\nabla}C$ (Q19) ; bilan de carbone (Q20) ; cinétique enchaînée $k_1 \ll k_2$ avec régime quasi stationnaire $[\mathrm{H_2CO_3}] \approx \alpha[\mathrm{CO_2\,(g)}]$, $\alpha = k_1/(k_2-k_1)$ (Q21–Q24).
+  - Équation de transport (7) (Q25) ; différences finies (Taylor-Young, Euler explicite + centré) : $A = \Phi(1-S+\alpha S)$, $B = A - dt\,k_2\alpha - 2dt\,D_{\mathrm{CO_2}}/dx^2$, $C = D = dt\,D_{\mathrm{CO_2}}/dx^2$, récurrence (9) (Q29–Q33).
+  - Fonction seuil `C_seuil` et tracé (Q34, Q36) ; le front atteint 15 cm vers 69 jours (figure 5, Q35).
 - **Oxydoréduction et image (Partie III)** : demi-équations Fe/O₂ et précipité $\mathrm{Fe(OH)_2}$ (Q37) ; Pourbaix : béton sain → passivation, carbonaté → corrosion (Q38–Q39) ; $\delta V = n(M_{\mathrm{Fe(OH)_2}}/\rho_2 - M_{\mathrm{Fe}}/\rho_1)$ (Q40) ; Faraday $V_{\mathrm{ox}} = MIt/(zF\rho_2)$, $r(t) = K_r\sqrt{t+t_0}$ (Q41) ; contour d'une image binaire et diamètre = max des distances euclidiennes (Q42–Q45).
 
 **Pré-requis à revoir** : loi de Henry et activités normalisées ; $pK_a$, prédominance, $K_e$ ; produits de solubilité et réactions de précipitation ; électroneutralité ; méthode de Newton (récurrence, critère d'arrêt) ; loi de Fick, équation de diffusion, régime quasi stationnaire ; Taylor-Young et différences finies (Euler explicite, schéma centré) ; demi-équations redox, diagramme de Pourbaix ; loi de Faraday ; bases du traitement d'image binaire.
 
 **Questions classiques transposables** : Q11–Q12 (combiner des constantes d'équilibre, seuil de risque), Q13–Q18 (électroneutralité + Newton en Python), Q22–Q23 (intermédiaire en régime quasi stationnaire), Q29–Q33 (différences finies d'une équation de diffusion-réaction), Q38–Q39 (lecture d'un diagramme de Pourbaix), Q41 (Faraday + géométrie cylindrique), Q42–Q45 (contour et diamètre d'une image binaire).
 
-**Limites** : figures 1 à 9 extraites en images non OCRisées (notamment figure 5 pour Q35 et figure 7 pour Q38) : méthodes données, réponses déductibles du texte, aucune valeur inventée — le détail est dans la revue. Unités de $dx$, $dt$, $D_{\mathrm{CO_2}}$ non précisées dans l'extraction : on a pris cm, jour, cm²/jour (dalle de 20 cm, figure 5 en jours).
+**Unités de la simulation.** D'après l'épaisseur de la dalle et les axes de la figure 5, on exprime $dx$ en cm, $dt$ en jours et $D_{\mathrm{CO_2}}$ en cm²/jour. Si `k2` est exprimé en j⁻¹, le produit `k2 * T_max` vaut seulement 3 × 10⁻⁵. Le transitoire de Q23 ne serait donc pas achevé au bout de 100 jours. La simulation applique l'équation (7) dès le départ comme le demande le sujet.

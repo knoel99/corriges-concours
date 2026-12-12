@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série professionnelle, session 2025 — sujet de Polynésie (code 25PROMATPO1) : durée 2 h 00, 100 points, 8 pages, deux annexes (pages 7/8 et 8/8) à rendre avec la copie. Calculatrice autorisée avec mode examen activé (ou sans mémoire « type collège »). Dans tout le sujet, F désigne le franc CFP. Consigne générale : si le travail n'est pas terminé, laisser une trace de la recherche, elle sera prise en compte dans la notation.
@@ -16,13 +18,19 @@
 - **Exercice 4 (33 points)** — géométrie du plan : aire d'un triangle rectangle, théorème de Thalès, théorème de Pythagore, périmètre, aires et seuils, deux tarifs de clôture (fonction linéaire et fonction affine) et lecture graphique ;
 - **Exercice 5 (11 points)** — probabilités : expérience équiprobable (sondage auprès de 800 élèves), probabilité d'un événement, événement contraire.
 
-**Difficulté et gestion du temps** : 2 h pour 100 points, soit environ 24 minutes par exercice en moyenne. L'exercice 1 (QCM) se traite en quelques minutes et rapporte des points sûrs. L'exercice 5 et la partie A de l'exercice 4 sont entièrement calculables à partir du texte. **Questions abordables à ne pas laisser passer** : tout l'exercice 1, tout l'exercice 5, les questions 1.1 à 2.4 de l'exercice 4 (partie A), les formules de l'exercice 2 (Q2 en particulier).
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; la facture (exercice 2), le script principal, le bloc « Motif », la figure 2 et le quadrillage (exercice 3), le graphique des deux tarifs (exercice 4, partie B, questions 3 à 5) et les annexes 1 et 2 sont des images non lisibles. Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; rien n'est inventé (limite détaillée dans la revue).
+**Difficulté et gestion du temps** : 2 h pour 100 points, soit environ 24 minutes par exercice en moyenne. L'exercice 1 (QCM) se traite en quelques minutes et rapporte des points sûrs. Pour la partie A de l'exercice 4, repérer les deux angles droits sur la figure de la page 5. **Questions abordables à ne pas laisser passer** : tout l'exercice 1, tout l'exercice 5, les questions 1.1 à 2.4 de l'exercice 4 (partie A), les formules de l'exercice 2 (Q2 en particulier).
 
 ## Exercice 1 (20 points) — questionnaire à choix multiples
 
-Pour chaque question, trois réponses sont proposées et une seule est exacte ; on recopie la lettre choisie, sans justifier. **Rappel de cours** : l'image de $a$ par une fonction $f$ est $f(a)$ (on remplace $x$ par $a$) ; le volume d'un cube de côté $c$ vaut $c^3$ ; deux fractions de même dénominateur s'additionnent en gardant le dénominateur ; pour résoudre $ax + b = c$, on isole $x$ par des opérations identiques des deux côtés ; la moyenne d'une série vaut la somme des valeurs divisée par l'effectif.
+Pour chaque question, trois réponses sont proposées et une seule est exacte ; on recopie la lettre choisie, sans justifier.
+
+**Rappel de cours**
+
+- L'image de $a$ par une fonction $f$ est $f(a)$ (on remplace $x$ par $a$).
+- Le volume d'un cube de côté $c$ vaut $c^3$.
+- Deux fractions de même dénominateur s'additionnent en gardant le dénominateur.
+- Pour résoudre $ax + b = c$ avec $a \ne 0$, on isole $x$ par des opérations identiques des deux côtés.
+- La moyenne d'une série vaut la somme des valeurs divisée par l'effectif.
 
 ### Q1
 > [!INDICATION]
@@ -92,7 +100,7 @@ $$
 $$\boxed{\text{Réponse B : } \frac{9}{5}}$$
 
 > [!PIEGE]
-> On n'additionne pas les dénominateurs : $\frac{14}{25}$ (réponse C) est faux.
+> En additionnant aussi les dénominateurs, on obtiendrait à tort $\frac{9}{10}$ (réponse A). La fraction $\frac{14}{25}$ (réponse C) est le produit des deux fractions.
 
 ### Q4
 > [!INDICATION]
@@ -118,7 +126,9 @@ $$
 $$\boxed{\text{Réponse C : } x = 3}$$
 
 > [!METHODE]
-> Résoudre $ax + b = c$ : ajouter (ou soustraire) $b$ des deux côtés, puis diviser par $a$ ; vérifier en remplaçant dans l'équation initiale ($8 \times 3 - 5 = 19$).
+> Pour résoudre $ax + b = c$ avec $a \ne 0$, soustraire $b$ aux deux membres, puis les diviser par $a$.
+>
+> Ici, soustraire $-5$ revient à ajouter 5. On vérifie la solution en remplaçant $x$ dans l'équation initiale ($8 \times 3 - 5 = 19$).
 
 ### Q5
 > [!INDICATION]
@@ -143,7 +153,11 @@ $$\boxed{\text{Réponse B : } 14}$$
 
 ## Exercice 2 (20 points) — facture et revente de gâteaux
 
-Une association achète des gâteaux à un commerçant (facture donnée dans le sujet, certaines données manquent) et les revend tous à 1 400 F l'unité. D'après la question 2, la ligne 5 de la facture est celle des gâteaux à la banane, de quantité en cellule B5 et de prix unitaire en cellule C5. **Rappel de cours** : dans un tableur, `=B5*C5` calcule le produit de deux cellules, `=SOMME(plage)` additionne une plage ; montant HT = somme des montants des lignes ; TVA = (taux/100) × HT ; TTC = HT + TVA ; bénéfice = recette − dépenses. **Limite de la source** : le tableau de la facture et l'annexe 1 sont des images non lisibles dans l'extraction textuelle ; la méthode et les formules sont données, aucune valeur d'image n'est inventée.
+Une association achète des gâteaux à un commerçant (facture donnée dans le sujet, certaines données manquent) et les revend tous à 1 400 F l'unité. La colonne B donne le prix unitaire en F, la colonne C la quantité et la colonne D le montant de chaque ligne.
+
+**Rappel de cours**
+
+Dans le tableur, `*` indique une multiplication et `SOMME` additionne les valeurs d'une plage. Le total hors taxe (HT) est la somme des montants des quatre lignes. On y ajoute la TVA pour obtenir le total toutes taxes comprises (TTC). Le bénéfice est la différence entre la recette et les dépenses.
 
 ### Q1
 > [!INDICATION]
@@ -154,11 +168,9 @@ Une association achète des gâteaux à un commerçant (facture donnée dans le 
 
 #### Solution
 
-Le montant total d'une ligne vaut quantité × prix unitaire. Pour les gâteaux à la banane (ligne 5) :
+La ligne 3 indique 22 gâteaux à la banane à 900 F l'unité. Le montant en D3 vaut donc
 
-$$\text{montant total} = B5 \times C5$$
-
-**Calcul** : montant total = (quantité de gâteaux à la banane) × (prix unitaire d'un gâteau à la banane), valeurs lues sur la facture (image — limite de la source, valeur non inventée).
+$$22 \times 900 = \boxed{19\,800\ \text{F}}$$
 
 ### Q2
 > [!INDICATION]
@@ -169,28 +181,47 @@ $$\text{montant total} = B5 \times C5$$
 
 #### Solution
 
-La cellule D5 doit contenir le montant total de la ligne 5, c'est-à-dire le produit de la quantité B5 par le prix unitaire C5 :
-
-$$\boxed{=B5*C5}$$
+Pour les gâteaux au chocolat, on multiplie le prix unitaire (B5) par la quantité (C5). La formule à saisir en D5 est **`=B5*C5`**.
 
 ### Q3.1
 > [!INDICATION]
-> Pour compléter le tableau de l'annexe 1 : que met-on dans chaque cellule de la colonne « montant total » ?
+> Quel montant peut-on calculer immédiatement pour les gâteaux au chocolat ? Comment retrouver ensuite le montant des gâteaux au beurre à partir du total HT déjà indiqué ?
 
 > [!INDICATION]
-> Ensuite, quelles formules pour le total HT, la TVA et le total TTC (somme d'une plage, produit par le taux, addition) ?
+> Une fois le montant des 35 gâteaux au beurre connu, comment retrouver le prix d'un seul gâteau ? Compléter ensuite les deux lignes sous le total HT.
 
 #### Solution
 
-On complète le tableau de l'annexe 1 ligne par ligne : chaque cellule de la colonne « montant total » reçoit le produit de la quantité par le prix unitaire de la ligne (formule de la Q2 recopiée). Puis :
+Pour les gâteaux au chocolat, on obtient en D5 le montant $1\,200 \times 28 = 33\,600$ F. Pour trouver le montant des gâteaux au beurre (D2), on retire du total HT les montants des gâteaux à la banane, à la vanille et au chocolat. On divise ensuite le résultat par 35 pour obtenir le prix d'un gâteau au beurre (B2).
 
-$$\text{total HT} = \text{somme des montants de toutes les lignes}$$
+$$
+\begin{aligned}
+\text{D2} &= 104\,900 - (19\,800 + 16\,500 + 33\,600)\\
+&= 35\,000\ \text{F}\\
+\text{B2} &= \frac{35\,000}{35}\\
+&= 1\,000\ \text{F}
+\end{aligned}
+$$
 
-$$\text{montant TVA} = \text{taux de TVA} \times \text{total HT}$$
+On ajoute au total HT la TVA de 5 245 F (D8, calcul en Q3.2). Le total TTC en D9 vaut $104\,900 + 5\,245 = 110\,145$ F.
 
-$$\text{total TTC} = \text{total HT} + \text{montant TVA}$$
+**Annexe 1 complétée** — les cinq valeurs à inscrire sont en gras.
 
-En formules de tableur : `=SOMME(D5:D...)` pour le total HT (plage des cellules « montant »), puis TVA = taux × cellule du total HT, puis TTC = HT + TVA. (Plage exacte et taux lus sur la facture et l'annexe 1, images — limite de la source.)
+$$
+\begin{array}{c|lrrr}
+ & \text{A} & \text{B} & \text{C} & \text{D}\\
+1 & \text{Gâteau} & \text{Prix unitaire (F)} & \text{Quantité} & \text{Total (F)}\\
+\hline
+2 & \text{Au beurre} & \mathbf{1\,000} & 35 & \mathbf{35\,000}\\
+3 & \text{À la banane} & 900 & 22 & 19\,800\\
+4 & \text{À la vanille} & 1\,100 & 15 & 16\,500\\
+5 & \text{Au chocolat} & 1\,200 & 28 & \mathbf{33\,600}\\
+\hline
+7 & & \text{Total HT} & & 104\,900\\
+8 & & \text{TVA } (5\,\%) & & \mathbf{5\,245}\\
+9 & & \text{Total TTC} & & \mathbf{110\,145}
+\end{array}
+$$
 
 ### Q3.2
 > [!INDICATION]
@@ -201,11 +232,14 @@ En formules de tableur : `=SOMME(D5:D...)` pour le total HT (plage des cellules 
 
 #### Solution
 
-Si le taux de TVA indiqué sur la facture vaut $t$ (en %), le montant de la TVA se détaille ainsi :
+Le taux de TVA est de 5 % et le montant total HT est de 104 900 F. On calcule donc
 
-$$\text{montant TVA} = \frac{t}{100} \times \text{montant total HT}$$
-
-(le taux $t$ est lu sur la facture, image — limite de la source ; le calcul demandé est ce produit.)
+$$
+\begin{aligned}
+\text{TVA} &= 104\,900 \times \frac{5}{100}\\
+&= \boxed{5\,245\ \text{F}}
+\end{aligned}
+$$
 
 > [!PIEGE]
 > Ne pas calculer la TVA sur le montant TTC : la TVA s'applique au montant HT.
@@ -215,15 +249,13 @@ $$\text{montant TVA} = \frac{t}{100} \times \text{montant total HT}$$
 > La quantité totale de gâteaux est la somme de quelles valeurs du tableau ?
 
 > [!INDICATION]
-> Quelle colonne du tableur contient les quantités ? Écrire la formule `=SOMME(...)` ou l'addition des cellules.
+> Quelle colonne du tableur contient les quantités ? Repérer les quatre cellules à additionner avec la fonction `SOMME`.
 
 #### Solution
 
-La quantité totale de gâteaux achetés est la somme des quantités de toutes les lignes (colonne B) :
+On additionne les quantités de la colonne C, de C2 à C5 (formule `=SOMME(C2:C5)`).
 
-$$Q_{\text{tot}} = \text{somme des quantités de la colonne B}$$
-
-(en tableur : `=SOMME(B5:B...)` ; valeur numérique lue sur la facture, image — limite de la source.)
+$$35 + 22 + 15 + 28 = \boxed{100\ \text{gâteaux}}$$
 
 ### Q5
 > [!INDICATION]
@@ -236,13 +268,7 @@ $$Q_{\text{tot}} = \text{somme des quantités de la colonne B}$$
 
 Tous les gâteaux sont revendus à 1 400 F l'unité, donc :
 
-$$
-\begin{aligned}
-\text{montant de la revente} &= 1\,400 \times Q_{\text{tot}}
-\end{aligned}
-$$
-
-(en francs CFP ; $Q_{\text{tot}}$ est la quantité totale de la Q4 — valeur image, limite de la source.)
+$$1\,400 \times 100 = \boxed{140\,000\ \text{F}}$$
 
 ### Q6
 > [!INDICATION]
@@ -255,9 +281,7 @@ $$
 
 D'après la donnée de l'énoncé, bénéfice = montant total de la revente − montant total TTC de la facture :
 
-$$\text{bénéfice} = 1\,400 \times Q_{\text{tot}} - \text{TTC}$$
-
-(valeur numérique dépendant des données de la facture, image — limite de la source.)
+$$140\,000 - 110\,145 = \boxed{29\,855\ \text{F}}$$
 
 ### Q7
 > [!INDICATION]
@@ -268,26 +292,47 @@ $$\text{bénéfice} = 1\,400 \times Q_{\text{tot}} - \text{TTC}$$
 
 #### Solution
 
-L'objectif de 30 000 F est atteint si et seulement si :
-
-$$\text{bénéfice} \geq 30\,000 \text{ F}$$
-
-On compare le bénéfice calculé en Q6 à 30 000 F : si bénéfice ≥ 30 000 F, l'objectif est atteint ; sinon, il ne l'est pas. (Conclusion numérique à établir avec les valeurs de la facture, image — limite de la source.)
+**Non, l'objectif n'est pas atteint.** Le bénéfice de 29 855 F est inférieur à 30 000 F. Il manque $30\,000 - 29\,855 = 145$ F.
 
 ## Exercice 3 (16 points) — programme de dessin
 
-Heimana a conçu un programme constitué d'un script principal et d'un bloc « Motif ». **Rappel de cours** : dans un programme par blocs (type Scratch), « avancer de n pas » trace un segment de n pas dans la direction courante ; « s'orienter vers la droite / le haut / la gauche / le bas » change la direction courante ; un bloc « répéter » exécute plusieurs fois la même séquence. **Limite de la source** : le script principal, le bloc « Motif », la figure 2 et le quadrillage de l'annexe 1 sont des images non lisibles dans l'extraction textuelle ; la méthode est donnée, les tracés exacts se lisent sur le sujet original.
+Heimana a conçu un programme constitué d'un script principal et d'un bloc « Motif ». **Rappel de cours** : dans un programme par blocs (type Scratch), si le stylo est en position d'écriture, « avancer de n pas » trace un segment de n pas dans la direction courante ; « s'orienter vers la droite / le haut / la gauche / le bas » change la direction courante ; un bloc « répéter » exécute plusieurs fois la même séquence.
 
 ### Q1
 > [!INDICATION]
 > Comment exécute-t-on un programme par blocs, instruction par instruction ?
 
 > [!INDICATION]
-> Que fait le bloc « Motif » lorsqu'on le déroule ? Et que trace « avancer » sur le quadrillage ?
+> Combien de carreaux représentent 120 pas ? Relever la direction et la longueur de chaque déplacement avant la boucle, puis repérer la suite à répéter.
 
 #### Solution
 
-**Méthode** : exécuter le script principal instruction par instruction, en déroulant le bloc « Motif » ; à chaque instruction « avancer », tracer un segment sur le quadrillage de l'annexe 1 dans la direction courante (droite, haut, gauche ou bas, selon le dernier bloc d'orientation exécuté). La figure 1 est le tracé obtenu. (Tracé à reproduire sur l'annexe 1 ; script en image — limite de la source.)
+Sur l'annexe 1, un carreau représente 10 pas. Depuis la croix de départ, on monte de 12 carreaux, on va de 2 carreaux vers la droite, puis on descend de 4 carreaux. Le stylo est alors orienté vers la droite.
+
+On trace **deux fois** la même suite de déplacements en carreaux, sans lever le stylo.
+
+**3 à droite, 2 vers le bas, 3 à gauche, 2 vers le bas.**
+
+Le bloc remet le stylo vers la droite à la fin de chaque tour. Voici la figure 1, graduée en carreaux à partir du départ.
+
+```text
+12  ┌───┐ · · ·
+11  │ · │ · · ·
+10  │ · │ · · ·
+ 9  │ · │ · · ·
+ 8  │ · └─────┐
+ 7  │ · · · · │
+ 6  │ · ┌─────┘
+ 5  │ · │ · · ·
+ 4  │ · └─────┐
+ 3  │ · · · · │
+ 2  │ · ┌─────┘
+ 1  │ · │ · · ·
+ 0  × · ● · · ·
+    0 1 2 3 4 5
+```
+
+Le point d'arrivée (●) est deux carreaux à droite du départ (×).
 
 > [!METHODE]
 > Pour tracer une figure donnée par un programme : dérouler les répétitions et exécuter les instructions dans l'ordre, en notant la direction courante après chaque bloc d'orientation.
@@ -301,38 +346,53 @@ Heimana a conçu un programme constitué d'un script principal et d'un bloc « M
 
 #### Solution
 
-**Méthode** : pour obtenir la figure 2, chaque segment fait 40 pas : le programme complété enchaîne, pour chaque segment de la figure 2, un bloc d'orientation (s'orienter vers la droite / le haut / la gauche / le bas selon le dessin) suivi de « avancer de 40 pas », les motifs répétés pouvant être regroupés dans un bloc « répéter ». (Séquence exacte lue sur la figure 2, image — limite de la source.)
+La figure 2 comporte trois motifs identiques. Pour chacun, on monte, on avance vers la droite, on descend, puis on avance encore vers la droite. Chaque déplacement mesure 40 pas.
+
+Dans les trois cases vides de l'annexe 1, on inscrit de haut en bas **3, 40 et 90**. On obtient la boucle suivante.
+
+```text
+répéter 3 fois
+    s'orienter à 0°
+    avancer de 40 pas
+    s'orienter à 90°
+    avancer de 40 pas
+    s'orienter à 180°
+    avancer de 40 pas
+    s'orienter à 90°
+    avancer de 40 pas
+```
 
 ### Q3
 > [!INDICATION]
 > Si la figure 2 comporte $n$ segments de 40 pas, quelle est la longueur totale en pas ?
 
 > [!INDICATION]
-> Sachant que 1 cm = 10 pas, combien vaut 40 pas en cm ? En déduire la longueur totale en cm.
+> Sachant que 1 cm = 10 pas, combien de centimètres représentent 40 pas ? En déduire la longueur totale en cm.
 
 #### Solution
 
-Chaque segment de la figure 2 mesure 40 pas. Si la figure 2 comporte $n$ segments, la longueur totale en pas vaut :
+Chaque motif comporte 4 segments, y compris le dernier segment horizontal en bas. Les 3 répétitions donnent donc $3 \times 4 = 12$ segments de 40 pas.
 
-$$L_{\text{pas}} = n \times 40 \text{ pas}$$
+$$12 \times 40 = 480\ \text{pas}$$
 
-Sachant que 1 cm vaut 10 pas, la longueur en cm vaut :
+Comme 10 pas correspondent à 1 cm, la longueur totale de la figure 2 est
 
-$$
-\begin{aligned}
-L_{\text{cm}} &= \frac{n \times 40}{10}\\
-&= 4n \text{ cm}
-\end{aligned}
-$$
-
-**La longueur totale de la figure 2 vaut $4n$ cm, où $n$ est le nombre de segments de la figure 2** (lu sur la figure, image — limite de la source).
+$$\frac{480}{10} = \boxed{48\ \text{cm}}$$
 
 > [!PIEGE]
 > Ne pas oublier la conversion : 40 pas ne valent pas 40 cm, mais $40/10 = 4$ cm.
 
 ## Exercice 4 (33 points) — Partie A : aires des deux parcelles
 
-Données de l'énoncé : $DC = 10$ m, $AC = 25$ m, $DE = 22$ m, $(AB) \parallel (DE)$. Le terrain est le triangle ABC, constitué des parcelles 1 et 2 ; la parcelle 1 est le triangle CDE (D appartient à [AC], E appartient à [BC]). D'après la figure, le triangle CDE est rectangle en D — cohérent avec l'aire 110 m² demandée en Q1.1, puisque $\frac{10 \times 22}{2} = 110$. **Rappel de cours** : l'aire d'un triangle rectangle vaut la moitié du produit des deux côtés de l'angle droit ; théorème de Thalès : si D ∈ [CA], E ∈ [CB] et $(DE) \parallel (AB)$, alors $\frac{CD}{CA} = \frac{CE}{CB} = \frac{DE}{AB}$ ; l'aire d'un triangle quelconque vaut $\frac{\text{base} \times \text{hauteur}}{2}$.
+Données de l'énoncé : $DC = 10$ m, $AC = 25$ m, $DE = 22$ m, $(AB) \parallel (DE)$.
+
+Le terrain est le triangle ABC, constitué des parcelles 1 et 2 ; la parcelle 1 est le triangle CDE (D appartient à [AC], E appartient à [BC]). D'après la figure, le triangle CDE est rectangle en D — cohérent avec l'aire 110 m² demandée en Q1.1, puisque $\frac{10 \times 22}{2} = 110$.
+
+**Rappel de cours**
+
+- L'aire d'un triangle rectangle vaut la moitié du produit des deux côtés de l'angle droit.
+- D'après le théorème de Thalès, si $D \in [CA]$, $E \in [CB]$ et $(DE) \parallel (AB)$, alors $\frac{CD}{CA} = \frac{CE}{CB} = \frac{DE}{AB}$.
+- L'aire d'un triangle quelconque vaut $\frac{\text{base} \times \text{hauteur}}{2}$.
 
 ### Q1.1
 > [!INDICATION]
@@ -372,7 +432,7 @@ $$110 > 90$$
 
 ### Q2.1
 > [!INDICATION]
-> Quels points sont alignés de part et d'autre de C ? Quelles droites sont parallèles ?
+> Quels points de la figure sont alignés sur la droite (CA) ? Et sur la droite (CB) ? Quelles droites sont parallèles ?
 
 > [!INDICATION]
 > Appliquer le théorème de Thalès : quel rapport fait intervenir DE et AB ? Isoler AB.
@@ -393,7 +453,7 @@ $$
 $$\boxed{AB = 55 \text{ m}}$$
 
 > [!METHODE]
-> Thalès « petit triangle / grand triangle » : $\frac{\text{côté du petit}}{\text{côté du grand}} = \frac{CD}{CA} = \frac{DE}{AB}$ ; isoler l'inconnue en « passant de l'autre côté ».
+> Associer les côtés correspondants des deux triangles et garder le même ordre dans chaque rapport (petit triangle sur grand triangle). Le produit en croix donne $CD \times AB = CA \times DE$. Pour obtenir $AB$, on divise les deux membres par $CD$.
 
 ### Q2.2
 > [!INDICATION]
@@ -457,7 +517,14 @@ $$577{,}5 \geq 550$$
 
 ## Exercice 4 (33 points) — Partie B : la clôture du terrain
 
-Teiki hésite entre deux clôtures : type A à 2 200 F le mètre avec livraison gratuite ; type B à 1 920 F le mètre avec un forfait livraison. Le graphique de l'annexe 2 représente le prix en F des deux types en fonction de la longueur en m. **Rappel de cours** : théorème de Pythagore dans un triangle rectangle ($hypoténuse^2 = \text{somme des carrés des deux autres côtés}$) ; périmètre = somme des longueurs des côtés ; prix du type A : $p_A(x) = 2\,200x$ (fonction linéaire, droite passant par l'origine) ; prix du type B : $p_B(x) = 1\,920x + f$ (fonction affine, ordonnée à l'origine $f$ = forfait) ; lecture graphique : pour une abscisse donnée, la droite la plus basse est la moins chère.
+Teiki hésite entre deux clôtures : type A à 2 200 F le mètre avec livraison gratuite ; type B à 1 920 F le mètre avec un forfait livraison. Le graphique de l'annexe 2 représente le prix en F des deux types en fonction de la longueur en m.
+
+**Rappel de cours**
+
+- D'après le théorème de Pythagore, dans un triangle rectangle, le carré de la longueur de l'hypoténuse est égal à la somme des carrés des longueurs des deux autres côtés.
+- Le périmètre est la somme des longueurs des côtés.
+- Pour une longueur de $x$ mètres, le prix en F du type A est $p_A(x) = 2\,200x$ (fonction linéaire, droite passant par l'origine). Celui du type B est $p_B(x) = 1\,920x + f$ (fonction affine, ordonnée à l'origine $f$ = forfait).
+- Pour une abscisse donnée, la droite la plus basse est la moins chère.
 
 ### Q1
 > [!INDICATION]
@@ -510,7 +577,7 @@ $$
 $$\boxed{P \approx 140 \text{ m (arrondi à l'unité)}}$$
 
 > [!PIEGE]
-> Garder la valeur exacte de BC ($\sqrt{3650}$) dans le calcul du périmètre, et n'arrondir qu'à la fin : $55 + 25 + 60 = 140$ m.
+> Garder la valeur exacte de BC dans le calcul du périmètre et n'arrondir qu'à la fin. On obtient $55 + 25 + \sqrt{3650} \approx 140{,}4$ m, soit 140 m à l'unité.
 
 ### Q3
 > [!INDICATION]
@@ -521,7 +588,9 @@ $$\boxed{P \approx 140 \text{ m (arrondi à l'unité)}}$$
 
 #### Solution
 
-**Méthode** : le type A coûte $2\,200 \times$ longueur avec livraison gratuite, donc son prix est nul pour 0 m : sa représentation est **la droite passant par l'origine**, de pente 2 200. Le type B coûte $1\,920 \times$ longueur + forfait : sa représentation est **l'autre droite** (pente 1 920, ordonnée à l'origine = forfait). Sur le graphique de l'annexe 2, on écrit « type A » sur la droite passant par l'origine et « type B » sur l'autre droite.
+Sur l'annexe 2, on inscrit **« type A » dans le cadre rouge**. La droite rouge passe par l'origine puisque la livraison est gratuite. Le prix augmente de 2 200 F par mètre.
+
+On inscrit **« type B » dans le cadre bleu**. La droite bleue coupe l'axe des prix au-dessus de l'origine à cause du forfait de livraison. Le prix augmente de 1 920 F par mètre.
 
 > [!METHODE]
 > Pour distinguer deux droites de tarifs : repérer celle qui passe par l'origine (coût fixe nul) et comparer les pentes (prix au mètre).
@@ -531,24 +600,38 @@ $$\boxed{P \approx 140 \text{ m (arrondi à l'unité)}}$$
 > Le forfait livraison est le prix du type B pour quelle longueur ?
 
 > [!INDICATION]
-> Sur le graphique, où lit-on ce prix (axe des ordonnées, prolongement de quelle droite) ?
+> Repérer le point où la droite du type B coupe l'axe des ordonnées. Quelle valeur lit-on sur cet axe ?
 
 #### Solution
 
-Le forfait livraison est le prix du type B pour une longueur nulle : c'est **l'ordonnée à l'origine de la droite du type B**, lue sur l'axe des ordonnées du graphique de l'annexe 2 (prolonger la droite (B) jusqu'à l'axe des ordonnées et y lire la valeur en F).
-
-**Limite de la source** : la valeur numérique du forfait ne se lit que sur le graphique (image) ; elle n'est pas déductible du texte seul et n'est pas inventée ici.
+Le forfait de livraison est le prix du type B pour une longueur nulle. À 0 m, la droite bleue coupe l'axe des prix à la première grande graduation au-dessus de 0. **Le forfait est de 20 000 F.**
 
 ### Q5
 > [!INDICATION]
-> Pour 140 m, calculer le prix du type A : $2\,200 \times 140$.
+> Une fois l'axe des longueurs placé à l'horizontale, tracer la verticale passant par la graduation 140 m. Quelle droite rencontre-t-on en premier en montant ?
 
 > [!INDICATION]
-> Le prix du type B vaut $1\,920 \times 140 + f$ ; sur le graphique, pour l'abscisse 140 m, quelle droite est la plus basse ? (Laisser les traits de lecture.) Quand le type B est-il moins cher que le type A ?
+> Depuis les deux points d'intersection, tracer les horizontales jusqu'à l'axe des prix. Comparer les deux montants et laisser les traits de lecture apparents.
 
 #### Solution
 
-Pour une longueur de 140 m, le type A coûte :
+Sur l'annexe 2, on place l'axe des longueurs à l'horizontale. On trace la verticale passant par 140 m, puis les horizontales reliant ses points d'intersection avec les deux droites à l'axe des prix. On laisse les traits de lecture apparents, comme sur ce schéma sans échelle.
+
+```text
+ Prix (F)
+        ↑
+308 000 ├··············●  type A
+        │              ┊
+289 000 ├··············●  type B
+        │              ┊
+        ⋮              ⋮
+      0 └──────────────┴────→ Longueur (m)
+                      140
+```
+
+À 140 m, la droite bleue est sous la droite rouge. On lit environ 289 000 F pour le type B contre 308 000 F pour le type A. **La clôture de type B est la moins chère.**
+
+Le calcul confirme la lecture pour le type A.
 
 $$
 \begin{aligned}
@@ -557,20 +640,16 @@ p_A(140) &= 2\,200 \times 140\\
 \end{aligned}
 $$
 
-et le type B coûte :
+Pour le type B, on ajoute le forfait de la Q4.
 
 $$
 \begin{aligned}
-p_B(140) &= 1\,920 \times 140 + f\\
-&= 268\,800 + f \text{ F}
+p_B(140) &= 1\,920 \times 140 + 20\,000\\
+&= 288\,800 \text{ F}
 \end{aligned}
 $$
 
-où $f$ est le forfait livraison (Q4). **Méthode graphique** : sur l'annexe 2, tracer la verticale d'abscisse 140 m ; la clôture la moins chère est celle dont la droite est la plus basse en ce point (lire les deux ordonnées et laisser les traits de lecture apparents). Analytiquement, le type B est moins cher que le type A si et seulement si :
-
-$$268\,800 + f < 308\,000$$
-
-c'est-à-dire si $f < 39\,200$ F. **Limite de la source** : la réponse (type A ou type B) se lit sur le graphique (image) ; elle n'est pas déductible du texte seul et n'est pas inventée ici.
+L'économie est de $308\,000 - 288\,800 = 19\,200$ F.
 
 ## Exercice 5 (11 points) — sondage sur le port de l'uniforme
 
@@ -589,13 +668,13 @@ Les 800 élèves sont les issues possibles, équiprobables. La probabilité que 
 
 $$
 \begin{aligned}
-P(\text{« d'accord »}) &= \frac{540}{800}\\
+P(\text{d'accord}) &= \frac{540}{800}\\
 &= \frac{27}{40}\\
 &= 0{,}675
 \end{aligned}
 $$
 
-$$\boxed{P(\text{« d'accord »}) = 0{,}675}$$
+$$\boxed{P(\text{d'accord}) = 0{,}675}$$
 
 ### Q2
 > [!INDICATION]
@@ -610,20 +689,20 @@ Les élèves donnant un avis positif ou négatif sont les 540 « d'accord » plu
 
 $$
 \begin{aligned}
-P(\text{« avis positif ou négatif »}) &= \frac{540 + 180}{800}\\
+P(\text{avis positif ou négatif}) &= \frac{540 + 180}{800}\\
 &= \frac{720}{800}\\
 &= 0{,}9
 \end{aligned}
 $$
 
-$$\boxed{P(\text{« avis positif ou négatif »}) = 0{,}9 \text{ : la valeur annoncée est justifiée.}}$$
+$$\boxed{P(\text{avis positif ou négatif}) = 0{,}9 \text{ : la valeur annoncée est justifiée.}}$$
 
 ### Q3
 > [!INDICATION]
 > Combien d'élèves n'ont donné aucune réponse (le « reste ») ?
 
 > [!INDICATION]
-> En déduire $P(\text{« sans avis »}) = \frac{\text{reste}}{800}$, ou utiliser l'événement contraire de la Q2 : $1 - 0{,}9$.
+> En déduire $P(\text{sans avis}) = \frac{\text{reste}}{800}$, ou utiliser l'événement contraire de la Q2 : $1 - 0{,}9$.
 
 #### Solution
 
@@ -639,13 +718,13 @@ Donc :
 
 $$
 \begin{aligned}
-P(\text{« sans avis »}) &= \frac{80}{800}\\
+P(\text{sans avis}) &= \frac{80}{800}\\
 &= \frac{1}{10}\\
 &= 0{,}1
 \end{aligned}
 $$
 
-$$\boxed{P(\text{« sans avis »}) = 0{,}1}$$
+$$\boxed{P(\text{sans avis}) = 0{,}1}$$
 
 (Vérification : $1 - 0{,}9 = 0{,}1$.)
 
@@ -657,13 +736,11 @@ $$\boxed{P(\text{« sans avis »}) = 0{,}1}$$
 **Méthodes à retenir** :
 
 - **Calcul numérique et QCM (exercice 1)** : image $f(a)$ = remplacer $x$ par $a$ ; volume du cube = $c^3$ ; fractions de même dénominateur ; isoler $x$ dans $ax + b = c$ ; moyenne = somme / effectif. Réponses : B, C, B, C, B.
-- **Tableur et gestion (exercice 2)** : montant d'une ligne `=B*C` ; total HT = `=SOMME(...)` des montants ; TVA = (taux/100) × HT ; TTC = HT + TVA ; quantité totale = somme de la colonne des quantités ; revente = 1 400 × quantité totale ; bénéfice = revente − TTC ; objectif atteint si bénéfice ≥ 30 000 F. Données de la facture en image : méthode donnée, rien d'inventé (revue).
-- **Programmation par blocs (exercice 3)** : dérouler le script et le bloc « Motif », tracer segment par segment sur le quadrillage ; figure 2 : « avancer de 40 pas » par segment avec les blocs d'orientation ; longueur totale = $4n$ cm pour $n$ segments (1 cm = 10 pas). Script et figures en images : méthode donnée (revue).
-- **Géométrie (exercice 4)** : aire du triangle rectangle CDE = $\frac{10 \times 22}{2} = 110$ m² ; Thalès $\frac{CD}{CA} = \frac{DE}{AB}$ → AB = 55 m ; ABC rectangle en A, aire 687,5 m² ; parcelle 2 = 577,5 m² ≥ 550 m² (maison possible) ; Pythagore : $BC = \sqrt{3650} \approx 60$ m ; périmètre ≈ 140 m ; tarif A = droite par l'origine de pente 2 200, tarif B = pente 1 920 + forfait $f$ ; à 140 m : A = 308 000 F, B = 268 800 + $f$ (moins chère = droite la plus basse sur le graphique, image).
+- **Tableur et gestion (exercice 2)** — Multiplier le prix unitaire par la quantité (`=B5*C5`), puis vérifier le total HT avec `=SOMME(D2:D5)`. Ajouter les 5 % de TVA au total HT. Pour les 100 gâteaux (`=SOMME(C2:C5)`), on soustrait le coût TTC de 110 145 F à la recette de 140 000 F. Le bénéfice de 29 855 F est inférieur de 145 F à l'objectif.
+- **Programmation par blocs (exercice 3)** — Pour la figure 1, dérouler le bloc « Motif » en comptant 10 pas par carreau. Pour la figure 2, répéter 3 fois les 4 déplacements de 40 pas, puis convertir les 480 pas en 48 cm.
+- **Géométrie (exercice 4)** : aire du triangle rectangle CDE = $\frac{10 \times 22}{2} = 110$ m² ; Thalès $\frac{CD}{CA} = \frac{DE}{AB}$ → AB = 55 m ; ABC rectangle en A, aire 687,5 m² ; parcelle 2 = 577,5 m² ≥ 550 m² (maison possible) ; Pythagore : $BC = \sqrt{3650} \approx 60$ m ; périmètre ≈ 140 m. La droite rouge représente le type A et la bleue le type B (forfait de 20 000 F). Pour 140 m, le type B coûte 288 800 F contre 308 000 F pour le type A.
 - **Probabilités (exercice 5)** : $P = \frac{\text{favorables}}{\text{total}}$ ; $\frac{540}{800} = 0{,}675$ ; $\frac{720}{800} = 0{,}9$ ; $\frac{80}{800} = 0{,}1 = 1 - 0{,}9$.
 
 **Pré-requis à revoir** : calcul littéral et équations du premier degré ; tableur (produit de cellules, SOMME, pourcentage) ; théorème de Thalès et théorème de Pythagore ; aires et périmètres ; fonctions linéaire et affine (pente, ordonnée à l'origine, lecture graphique) ; probabilités sur une expérience équiprobable.
 
-**Questions classiques transposables à d'autres sujets** : Q4 de l'exercice 1 (équation du premier degré) ; Q2 de l'exercice 2 (formule `=B*C`) ; Q3 de l'exercice 3 (conversion d'unités de longueur) ; Q2.1 de l'exercice 4 (Thalès) ; Q1 de la partie B de l'exercice 4 (Pythagore « direct ») ; Q3 de l'exercice 5 (probabilité de l'événement contraire).
-
-**Limites** : la facture (exercice 2), le script, le bloc « Motif », la figure 2 et le quadrillage (exercice 3), le graphique des tarifs et le forfait livraison (exercice 4, partie B, Q3 à Q5) sont des images non OCRisées → méthode + réponses déductibles du texte ; aucune valeur lisible seulement sur une image n'a été inventée (voir la revue).
+**Questions classiques transposables à d'autres sujets** : Q4 de l'exercice 1 (équation du premier degré) ; Q2 de l'exercice 2 (formule `=B5*C5`) ; Q3 de l'exercice 3 (conversion d'unités de longueur) ; Q2.1 de l'exercice 4 (Thalès) ; Q1 de la partie B de l'exercice 4 (Pythagore « direct ») ; Q3 de l'exercice 5 (probabilité de l'événement contraire).

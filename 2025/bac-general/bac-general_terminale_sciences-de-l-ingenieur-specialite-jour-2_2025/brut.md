@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 18 juin 2025 dure 3 h 30. Les deux parties sont à traiter sur des copies séparées et sont chacune notées sur 20. Les documents réponses DR1 et DR2 accompagnent la copie de sciences de l’ingénieur.
@@ -62,7 +64,7 @@ $$
 Le maximum de puissance mécanique de la figure 7 est d’environ $59\ \mathrm{W}$. Avec le rendement $\eta_m=0{,}90$ de la figure 3, la puissance électrique maximale absorbée par un moteur vaut
 
 $$
-P_{\mathrm{abs,max}} = \frac{P_{\mathrm{méc,max}}}{\eta_m}
+P_{\mathrm{abs,max}} = \frac{P_{\text{méc,max}}}{\eta_m}
 $$
 
 $$
@@ -84,7 +86,7 @@ L’énergie mécanique délivrée par un moteur est l’aire sous sa courbe de 
 La somme donne environ $2\,088\ \mathrm{J}$ pour un moteur. Pour les deux moteurs, l’énergie électrique absorbée est
 
 $$
-E_{\mathrm{abs}} = \frac{2E_{\mathrm{méc}}}{\eta_m}
+E_{\mathrm{abs}} = \frac{2E_{\text{méc}}}{\eta_m}
 $$
 
 Cela représente environ $4\,639\ \mathrm{J}$. En utilisant $1\ \mathrm{W\,h}=3\,600\ \mathrm{J}$, on obtient
@@ -294,7 +296,7 @@ $$
 \boxed{N_{\mathrm{adresses}} = 2^7}
 $$
 
-Cela représente **128 adresses théoriques**. Les quatre capteurs de la figure 10 ont des adresses distinctes. La capacité d’adressage est donc compatible avec le système.
+Cela représente **128 adresses théoriques**, soit jusqu’à 128 esclaves si chaque adresse est utilisable et attribuée à un seul esclave. En écartant les deux groupes de huit adresses réservées en I²C (0x00 à 0x07 et 0x78 à 0x7F), il reste **112 adresses ordinaires**. Les quatre capteurs de la figure 10 ont des adresses distinctes, de 0x46 à 0x49. La capacité d’adressage est donc compatible avec le système.
 
 ### Q1.15
 
@@ -326,6 +328,8 @@ $$
 \boxed{r \simeq 0{,}488\ {}^\circ\mathrm{C}}
 $$
 
+À $85\ {}^\circ\mathrm{C}$, la loi de codage de l’énoncé donne toutefois $\lfloor 85/r+82\rfloor=256$. Le plus grand code sur huit bits est 255. Le sujet ne précise pas comment le capteur traite ce dépassement.
+
 ### Q1.17
 
 #### Solution
@@ -343,11 +347,11 @@ $$
 Le code indique une température estimée par inversion de la loi de codage au pas de quantification près.
 
 $$
-\theta_{\mathrm{estimée}} = (N-82)r
+\theta_{\text{estimée}} = (N-82)r
 $$
 
 $$
-\boxed{\theta_{\mathrm{estimée}} \simeq 64{,}9\ {}^\circ\mathrm{C}}
+\boxed{\theta_{\text{estimée}} \simeq 64{,}9\ {}^\circ\mathrm{C}}
 $$
 
 **La limite de 50 °C est dépassée. Le pack est en dehors de la plage de fonctionnement de l’exigence 1.5 et le défaut doit être affiché.** L’exigence est donnée dans la figure 4.
@@ -383,6 +387,8 @@ def alerte_bat():
     else:
         print("Pas de défaut batterie")
 ```
+
+Ce test détecte les dépassements certains. Les températures −10,1 °C et −10 °C donnent le même code 61. De même, 50 °C et 50,1 °C donnent le code 184. Avec le seul code `temp`, il est donc impossible de détecter tous les dépassements sans fausse alerte.
 
 ## Partie 2 — Sciences physiques
 
@@ -486,22 +492,24 @@ $$
 
 #### Solution
 
-On représente la Terre par un cercle de centre $O$ et l’orbite par un cercle concentrique passant par $S$. Sur le rayon qui joint $O$ à $S$, le point $P$ de la surface délimite les longueurs $OP=R_T$ et $PS=h$. L’ISS est placée à droite et le mouvement est choisi vers le haut en $S$.
+On représente la Terre par un cercle de centre $O$ et l’orbite par un cercle concentrique passant par $S$. L’ISS est placée à droite et le mouvement est choisi vers le haut en $S$.
+
+Le rayon $[OS]$ coupe la surface terrestre en $P$. On a $OP=R_T$ et $PS=h$.
 
 ```text
-                         Orbite                    ↑ u_t
-               .-----------------------.           │
-           .--'          Terre          '--.       │
-        .-'          .---------.           '-.    │
-      .'           .'           '.            '.  │
-     |            |      O────────P──────←────────S
-      '.           '.           .'            .'
-        '-.          '---------'           .-'
-           '--.                         .--'
-               '-----------------------'
+                       Orbite                     ↑ u_t
+             .-------------------------.          │
+        .---'           Terre           '---.     │
+     .-'             .---------.             '-.  │
+   .'              .'       R_T '.        h     '.│
+  |               |       O───────P────←─────←────S
+   '.              '.           .'     F    u_n .'
+     '-.             '---------'             .-'
+        '---.                           .---'
+             '-------------------------'
 ```
 
-La flèche horizontale vers $O$, partant de $S$, représente à la fois les directions et sens de $\vec u_n$ et de $\vec F$. La flèche vers le haut en $S$ figure $\vec u_t$, tangent à l’orbite et orienté dans le sens du mouvement.
+Les flèches de $\vec F$ et de $\vec u_n$ partent toutes deux de $S$ et pointent vers le centre de la Terre. La flèche vers le haut en $S$ figure $\vec u_t$, tangent à l’orbite et orienté dans le sens du mouvement.
 
 ### Q2
 
@@ -529,7 +537,15 @@ $$
 
 #### Solution
 
-**L’accélération a pour direction la droite $(OS)$ et pour sens de $S$ vers $O$.** Sur le schéma de Q1, ajouter une flèche $\vec a$ d’origine $S$ le long de la flèche horizontale orientée vers $O$.
+**L’accélération a pour direction la droite $(OS)$ et pour sens de $S$ vers $O$.**
+
+Sur le rayon du schéma de Q1, la flèche $\vec a$ se superpose à celles de $\vec F$ et de $\vec u_n$.
+
+```text
+     R_T         h
+  O───────P────←──←──←────S
+               F  a u_n
+```
 
 ### Q4
 
@@ -613,7 +629,9 @@ $$
 N_{\mathrm{tours}} \simeq 15{,}49
 $$
 
-Cela correspond à **environ 16 levers et autant de couchers par jour**, soit environ **31 événements au total**. Le calcul avec les valeurs de 15 h 15 donne un nombre de tours juste sous $15{,}5$, donc 15 si l’on arrondit strictement à l’entier le plus proche. Les valeurs de 14 h 45 donnent environ $15{,}51$, ce qui explique la sensibilité de cet arrondi.
+Le nombre total moyen de levers et de couchers par jour vaut $2N_{\mathrm{tours}}\simeq 30{,}98$, soit **31 événements** à l’entier le plus proche.
+
+Pour chaque type de passage pris séparément, la moyenne calculée avec les valeurs de 15 h 15 est juste sous $15{,}5$ et s’arrondit à 15. Les valeurs de 14 h 45 donnent environ $15{,}51$ tours par jour, ce qui s’arrondit à 16. L’affirmation du sujet, **environ 16 levers et autant de couchers par jour**, est donc plausible. Pour obtenir le total, on double la moyenne avant de l’arrondir.
 
 ## Bilan
 

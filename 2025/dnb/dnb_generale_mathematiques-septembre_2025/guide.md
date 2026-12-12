@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session de septembre 2025 (code 25GENMATMEAG3, durée 2 h 00, 100 points, 8 pages). La calculatrice est autorisée avec mode examen actif (ou « type collège ») ; le dictionnaire est interdit. Le sujet comporte **cinq exercices indépendants**, à traiter dans l'ordre de son choix.
@@ -17,8 +19,6 @@
 - **Exercice 5 (20 points)** — aires d'un carré et de rectangles, pourcentage d'aire, transformation géométrique (rotation), programmation par blocs type Scratch (déplacements, rotations, boucle).
 
 **Difficulté et gestion du temps** : 2 h pour cinq exercices, soit environ 24 minutes par exercice. L'exercice 2 (QCM, aucune justification demandée) se traite en quelques minutes : il peut rapporter des points rapidement. L'exercice 1 enchaîne des calculs directs. **Questions abordables à ne pas laisser passer** : tout l'exercice 2, les Q1, Q2, Q3a et Q3b de l'exercice 1, les Q1a, Q1b et Q2 de l'exercice 3, la Q5 de l'exercice 4 (calcul guidé pas à pas par les documents), les Q1 et Q2 de l'exercice 5.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; la figure de l'exercice 3, la courbe de l'exercice 4 (Q3), la vue du dessus de la table, le bloc Scratch et les programmes A/B/C de l'exercice 5 sont des images non lisibles. Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; rien n'est inventé (limite détaillée dans la revue).
 
 ## Exercice 1 (20 points) — La playlist d'Aurélie
 
@@ -76,7 +76,10 @@ Comme $0{,}5 \times 60 = 30$ s :
 Il y a 6 comptines parmi 22 chansons, donc :
 
 $$
-P(\text{« comptine »}) = \frac{6}{22} = \boxed{\frac{3}{11}}.
+\begin{aligned}
+P(\text{comptine}) &= \frac{6}{22} \\
+&= \boxed{\frac{3}{11}}.
+\end{aligned}
 $$
 
 ### Q3b
@@ -88,7 +91,7 @@ Il y a 7 berceuses, donc :
 
 $$
 \begin{aligned}
-P(\text{« non berceuse »}) &= 1 - P(\text{« berceuse »}) \\
+P(\text{non berceuse}) &= 1 - P(\text{berceuse}) \\
 &= 1 - \frac{7}{22} \\
 &= \frac{22 - 7}{22} \\
 &= \boxed{\frac{15}{22}}.
@@ -106,7 +109,10 @@ $$
 Les nombres premiers entre 1 et 22 sont 2, 3, 5, 7, 11, 13, 17 et 19 : il y en a 8. Donc :
 
 $$
-P(\text{« numéro premier »}) = \frac{8}{22} = \frac{4}{11}.
+\begin{aligned}
+P(\text{numéro premier}) &= \frac{8}{22} \\
+&= \frac{4}{11}.
+\end{aligned}
 $$
 
 Comparaison :
@@ -161,7 +167,7 @@ $$
 8{,}6 \times 10^{-4} = \boxed{0{,}000\,86}.
 $$
 
-**Réponse D.**
+**Réponse B.**
 
 ### Q4
 > [!INDICATION]
@@ -175,7 +181,7 @@ $$
 **Réponse D.**
 
 > [!PIEGE]
-> Ne pas confondre ratio 3:2 et proportion « 2 pour 3 » : largeur = longueur × 2/3, pas × 3/2.
+> L'ordre des grandeurs compte. La longueur correspond à 3 parts et la largeur à 2 parts. Pour passer de la longueur à la largeur, on multiplie par $\frac{2}{3}$.
 
 ### Q5
 > [!INDICATION]
@@ -220,7 +226,7 @@ Cette partie enchaîne Thalès, la réciproque de Pythagore, la trigonométrie p
 > Exprimer CE à partir de BC et BE.
 
 #### Solution
-BE = 3 cm < BC = 7,5 cm, donc E est entre B et C, et :
+Sur la figure, E appartient au segment $[BC]$. On peut donc soustraire BE de BC pour obtenir CE.
 
 $$
 \begin{aligned}
@@ -298,7 +304,11 @@ Puisque $CF^2 + EF^2 = CE^2$, la réciproque du théorème de Pythagore assure q
 Dans le triangle ABC rectangle en B :
 
 $$
-\tan(\widehat{BCA}) = \frac{AB}{BC} = \frac{10}{7{,}5} = \frac{4}{3}.
+\begin{aligned}
+\tan(\widehat{BCA}) &= \frac{AB}{BC} \\
+&= \frac{10}{7{,}5} \\
+&= \frac{4}{3}.
+\end{aligned}
 $$
 
 Donc :
@@ -317,15 +327,20 @@ $$
 > On peut aussi comparer les rapports des côtés issus du sommet C ; calculer d'abord CA avec Pythagore.
 
 #### Solution
-Les points B, E, C d'une part et A, F, C d'autre part sont alignés : l'angle $\widehat{BCA}$ du triangle ABC et l'angle $\widehat{ECF}$ du triangle CEF sont le **même angle**. De plus ABC est rectangle en B et CEF est rectangle en F (Q2). Deux angles deux à deux égaux : **les triangles ABC et CEF sont semblables** (correspondance C ↔ C, B ↔ F, A ↔ E).
+Comme $E \in [CB]$ et $F \in [CA]$, les deux triangles ont le même angle en C, soit $\widehat{BCA} = \widehat{ECF}$. De plus, ABC est rectangle en B et CEF est rectangle en F (Q2). Les triangles ont deux angles deux à deux égaux, donc **les triangles ABC et CEF sont semblables** (correspondance C ↔ C, B ↔ F, A ↔ E).
 
 Vérification par les côtés : dans ABC rectangle en B,
 
 $$
-CA = \sqrt{AB^2 + BC^2} = \sqrt{10^2 + 7{,}5^2} = \sqrt{156{,}25} = 12{,}5 \text{ cm},
+\begin{aligned}
+CA &= \sqrt{AB^2 + BC^2} \\
+&= \sqrt{10^2 + 7{,}5^2} \\
+&= \sqrt{156{,}25} \\
+&= 12{,}5 \text{ cm}.
+\end{aligned}
 $$
 
-et les trois rapports issus de C sont égaux :
+Les trois rapports des longueurs des côtés correspondants sont égaux.
 
 $$
 \begin{aligned}
@@ -339,7 +354,11 @@ $$
 
 ## Exercice 4 (20 points) — Filtration de la piscine
 
-Cette partie traduit un programme de calcul en fonction affine, teste la proportionnalité, puis résout une équation et calcule un coût énergétique à partir de trois documents. **Rappel de cours** : une fonction $f(x) = ax + b$ est affine ; elle est proportionnelle (de la forme $f(x) = ax$) si et seulement si $f(0) = 0$, c'est-à-dire si sa courbe passe par l'origine. L'image de $x$ par $f$ est $f(x)$. Pour résoudre $ax + b = c$, on isole $x$. Énergie (kWh) = puissance (kW) × durée (h) ; coût = énergie × prix du kWh.
+Cette partie traduit un programme de calcul en fonction affine, teste la proportionnalité, puis résout une équation et calcule un coût énergétique à partir de trois documents. **Rappel de cours** : une fonction $f(x) = ax + b$ est affine ; elle est proportionnelle (de la forme $f(x) = ax$) si et seulement si $f(0) = 0$, c'est-à-dire si sa courbe passe par l'origine. L'image de $x$ par $f$ est $f(x)$.
+
+Pour résoudre $ax + b = c$ lorsque $a \neq 0$, on isole $x$.
+
+Énergie (kWh) = puissance (kW) × durée (h) ; coût = énergie × prix du kWh.
 
 ### Q1
 > [!INDICATION]
@@ -366,7 +385,7 @@ $$
 
 ### Q3a
 > [!INDICATION]
-> La proportionnalité se lit sur l'expression de $f$ (présence d'une ordonnée à l'origine ?) ou sur la courbe (passe-t-elle par l'origine ?).
+> Que vaut $f(0)$ ? Sur le graphique, la droite passe-t-elle par l'origine du repère ?
 
 #### Solution
 $f(x) = 0{,}5x + 2$ avec $f(0) = 2 \neq 0$ : la droite représentative ne passe pas par l'origine. **Le temps de filtration n'est pas proportionnel à la température de l'eau.**
@@ -421,7 +440,7 @@ Document 2 (prix du kWh : 0,23 €) :
 
 $$
 \begin{aligned}
-793{,}6 \times 0{,}23 &= \boxed{182{,}528 \text{ €}}.
+793{,}6 \times 0{,}23 &= \boxed{182{,}528\,\text{euros}}.
 \end{aligned}
 $$
 
@@ -432,7 +451,9 @@ $$
 
 ## Exercice 5 (20 points) — Le dessus de la table et Scratch
 
-Cette partie calcule des aires et un pourcentage, nomme une transformation, puis passe à la programmation Scratch. **Rappel de cours** : l'aire d'un carré de côté $c$ est $c^2$ ; l'aire d'un rectangle est longueur × largeur ; un pourcentage s'obtient par $\frac{\text{partie}}{\text{total}} \times 100$. Une rotation conserve les longueurs et les angles ; un quart de tour vaut 90°. En Scratch, pour tracer un rectangle de côtés $L$ et $\ell$ avec 1 pas = 1 cm, on avance de $L$ pas et $\ell$ pas en tournant de 90° à chaque coin.
+Cette partie calcule des aires et un pourcentage, nomme une transformation, puis passe à la programmation Scratch. **Rappel de cours** : l'aire d'un carré de côté $c$ est $c^2$ ; l'aire d'un rectangle est longueur × largeur ; un pourcentage s'obtient par $\frac{\text{partie}}{\text{total}} \times 100$. Une rotation conserve les longueurs et les angles ; un quart de tour vaut 90°.
+
+En Scratch, pour tracer un rectangle avec 1 pas pour 1 cm, alterner longueur et largeur en tournant de 90° à chaque coin jusqu'au retour au point de départ.
 
 ### Q1
 > [!INDICATION]
@@ -479,7 +500,7 @@ $$
 
 ### Q3
 > [!INDICATION]
-> Observer la place des rectangles n°1 et n°2 sur la vue du dessus : deux plaques identiques voisines, disposées symétriquement autour du centre de la table carrée.
+> Le rectangle n°1 est en bas et le n°2 à droite. Quel mouvement autour du centre de la table permet de passer de l'un à l'autre ?
 
 > [!INDICATION]
 > Nommer la transformation qui conserve les longueurs et les angles et envoie une plaque sur sa voisine.
@@ -487,33 +508,43 @@ $$
 #### Solution
 Les quatre plaques en bois sont identiques et disposées symétriquement autour de la plaque centrale : passer du rectangle n°1 au rectangle n°2, deux plaques voisines, se fait par un quart de tour autour du centre.
 
-**La transformation est une rotation d'un quart de tour (90°) autour du centre du dessus de la table.**
+**La transformation est une rotation d'un quart de tour (90°) autour du centre de la table, dans le sens inverse des aiguilles d'une montre.**
 
 ### Q4a
 > [!INDICATION]
 > Le bloc dessine le rectangle n°1 et 1 pas = 1 cm : quelles sont les dimensions en pas de ce rectangle ?
 
 > [!INDICATION]
-> Un rectangle a quatre angles droits : quelles valeurs faut-il écrire pour avancer (longueurs des côtés) et pour tourner (angle au coin) ?
+> Combien de côtés la boucle trace-t-elle à chaque passage ? Quel angle faut-il donner au lutin pour passer d'un côté au suivant ?
 
 #### Solution
-Le rectangle n°1 mesure 60 cm × 20 cm, donc 60 pas × 20 pas. Les lignes 3, 5 et 6 du bloc sont complétées par les valeurs déduites de ces dimensions et de la forme du rectangle : **60** (avancer de 60 pas), **20** (avancer de 20 pas) et **90** (tourner de 90° à chaque coin, le rectangle se fermant après deux rotations de 90°). On recopie le bloc en plaçant 60, 20 et 90 aux lignes vides. L'affectation exacte de chaque valeur à l'une des trois lignes du bloc, image non lisible dans l'extraction texte, n'est pas précisée ici (limite signalée dans la revue).
+Le rectangle n°1 mesure 60 cm × 20 cm, donc 60 pas × 20 pas. La ligne 4 indique déjà la longueur de 60 pas.
+
+- Ligne 3 — répéter **2 fois**.
+- Ligne 5 — tourner **de 90° vers la gauche**.
+- Ligne 6 — avancer **de 20 pas**.
+
+Chaque passage dans la boucle trace deux côtés consécutifs, de 60 puis de 20 pas. Après deux passages et quatre quarts de tour, le lutin retrouve son point de départ et son orientation initiale.
 
 > [!PIEGE]
-> Ne pas confondre longueur et largeur : avancer de 60 pas puis de 20 pas en tournant de 90° à chaque fois trace bien le rectangle ; une rotation de 60° ou 120° ne fermerait pas la figure.
+> Les deux déplacements d'un seul passage tracent seulement une longueur et une largeur. La ligne 3 indique combien de fois répéter ces déplacements.
 
 ### Q4b
 > [!INDICATION]
-> La vue du dessus comporte combien de plaques en bois et quelle plaque centrale ? Quelles dimensions en pas pour ce carré central ?
+> À la fin du bloc « Rectangle », où se trouve le lutin et dans quelle direction regarde-t-il ? Le stylo est-il levé ?
 
 > [!INDICATION]
-> Parmi A, B et C, retenir le programme qui répète le tracé du rectangle en tournant de 90° entre deux tracés, puis trace le carré central.
+> Comparer les déplacements prévus entre deux appels du bloc. Quelle distance sépare deux coins consécutifs de la table ?
 
 #### Solution
-La vue du dessus comporte **quatre rectangles en bois** et **une plaque carrée centrale**. Le programme cherché est celui qui trace le rectangle n°1 **quatre fois en tournant de 90° entre deux tracés** (quatre quarts de tour autour du centre), **puis trace le carré central de côté 40 pas**, car $80 - 2 \times 20 = 40$ cm. Parmi les programmes A, B et C, c'est celui qui réalise cette séquence ; les trois programmes étant des images non lisibles dans l'extraction texte, la lettre exacte n'est pas indiquée ici (limite signalée dans la revue).
+**Le programme C** trace la vue du dessus de la table. À la fin du bloc « Rectangle », le lutin revient à son point de départ et relève le stylo. Il avance alors de **80 pas**, soit la longueur d'un côté de la table, puis tourne de **90° vers la gauche**.
+
+Parti du coin inférieur gauche, le lutin atteint le coin inférieur droit et s'oriente vers le haut pour tracer le rectangle n°2. Dans le programme A, il tourne sur place. Dans le programme B, il tourne 20 pas avant le coin.
+
+Les quatre répétitions placent ainsi un rectangle à chaque coin. Leurs bords intérieurs délimitent le carré central de $80 - 2 \times 20 = 40$ pas de côté.
 
 > [!METHODE]
-> Pour choisir un programme de dessin, compter les figures attendues et les symétries : ici 4 rectangles identiques (boucle de 4 avec rotation de 90°) + 1 carré central de 40 pas de côté.
+> Pour comparer des programmes de dessin, suivre la position du lutin, son orientation et l'état du stylo après chaque bloc. Les côtés déjà tracés peuvent délimiter une autre figure.
 
 ## Bilan
 
@@ -521,12 +552,10 @@ La vue du dessus comporte **quatre rectangles en bois** et **une plaque carrée 
 
 - Probabilités sur un effectif : $P = \frac{\text{favorable}}{\text{total}}$ en équiprobabilité ; événement contraire $1 - P(A)$ ; lister soigneusement les nombres premiers (1 exclu, 2 inclus) et comparer deux fractions en les réduisant au même dénominateur (exercice 1).
 - QCM : étendue = max − min ; 1 L = 1 dm³ ; $10^{-n}$ décale la virgule de $n$ rangs vers la gauche ; ratio 3:2 → largeur = $\frac{2}{3}$ × longueur ; taux de réduction relatif au départ ; $a^2 - b^2 = (a-b)(a+b)$ (exercice 2).
-- Géométrie : alignements → Thalès dans le triangle CBD ($\frac{EF}{BD} = \frac{CE}{CB}$) ; réciproque de Pythagore en testant le carré du plus grand côté ; $\tan = \frac{\text{opposé}}{\text{adjacent}}$ puis arctan ; semblables = deux angles égaux, vérifiable par les rapports de côtés (exercice 3).
-- Fonction affine : $f(x) = ax + b$ proportionnelle ⇔ $f(0) = 0$ ; image $f(10)$ ; équation résolue en isolant $x$, conclue dans le contexte ; énergie = puissance × durée × jours, coût = énergie × prix du kWh (exercice 4).
-- Aires et Scratch : carré $c^2$, pourcentage = partie/total, rotation d'un quart de tour = 90° autour du centre ; rectangle en Scratch = avancer des côtés (60 et 20 pas) en tournant de 90°, carré central de 40 pas (exercice 5).
+- Géométrie : alignements et parallélisme de (EF) et (BD) → Thalès dans le triangle CBD ($\frac{EF}{BD} = \frac{CE}{CB}$) ; réciproque de Pythagore en testant le carré du plus grand côté ; $\tan = \frac{\text{opposé}}{\text{adjacent}}$ puis arctan ; semblables = deux angles égaux, vérifiable par les rapports de côtés (exercice 3).
+- Fonction affine : $f(x) = ax + b$ proportionnelle ⇔ $f(0) = 0$ ; image $f(10)$ ; équation résolue en isolant $x$, conclue dans le contexte ; énergie = puissance × durée quotidienne × nombre de jours, coût = énergie × prix du kWh (exercice 4).
+- L'aire d'un carré de côté $c$ vaut $c^2$. Pour exprimer la part du verre en pourcentage, multiplier le rapport $\frac{\text{aire du verre}}{\text{aire totale}}$ par 100. Dans Scratch, deux passages dans la boucle du bloc « Rectangle » tracent les quatre côtés. Le programme C répète ce bloc quatre fois avec un déplacement de 80 pas et un quart de tour entre deux rectangles (exercice 5).
 
 **Prérequis à revoir** : calcul littéral (développement, factorisation), fractions et priorités opératoires, théorèmes de Thalès et de Pythagore (énoncé et réciproque), trigonométrie du triangle rectangle, lecture et écriture de programmes par blocs (boucles, déplacements, rotations).
 
 **Questions classiques transposables à d'autres sujets** : moyenne et probabilité dans une liste (exercice 1, style « urne »), QCM rapide sans justification (étendue, écriture scientifique, pourcentage — exercice 2), Thalès + réciproque de Pythagore enchaînés (exercice 3), programme de calcul → fonction affine → équation → coût (exercice 4), aires et pourcentage + rotation (exercice 5).
-
-**Limites** : la figure de l'exercice 3, la courbe de l'exercice 4 (Q3), la vue du dessus de la table, le bloc Scratch et les programmes A/B/C de l'exercice 5 sont des images non OCRisées → méthodes données, réponses déductibles du texte (rotation d'un quart de tour ; valeurs 60, 20, 90 ; carré central de 40 pas), aucune valeur d'image inventée ; la revue détaille ces limites.

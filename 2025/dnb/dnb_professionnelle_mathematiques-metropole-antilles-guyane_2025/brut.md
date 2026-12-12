@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Diplôme national du brevet (DNB), série professionnelle, épreuve de mathématiques, session 2025, groupement Métropole — Antilles-Guyane (code 25PROMATMEAG1). Durée : 2 h 00 ; barème : 100 points ; sujet de 8 pages, dont les annexes 1 (page 7/8) et 2 (page 8/8) sont à rendre avec la copie. Calculatrice avec mode examen actif (ou « type collège ») autorisée ; dictionnaire interdit.
@@ -15,8 +17,6 @@ Cinq exercices indépendants :
 - **Exercice 3 — Destinations** (18 points) : lecture d'un diagramme en barres, fréquence, probabilité sur une roue à 8 secteurs ;
 - **Exercice 4 — Valise** (18 points) : théorème de Pythagore dans un rectangle ;
 - **Exercice 5 — Surpoids** (22 points, algorithme) : lecture et adaptation d'un programme Scratch.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR des figures (fractions du QCM, repère de l'exercice 2, roue et diagramme en barres de l'exercice 3, valise de l'exercice 4, blocs Scratch de l'exercice 5). Pour les questions appuyées sur une figure, la méthode est donnée et la réponse déductible du texte est indiquée ; les limites sont signalées dans la revue.
 
 ## Exercice 1 — QCM (20 points)
 
@@ -32,7 +32,7 @@ $$\boxed{340 \times \frac{25}{100} = 85}$$
 
 ### Q2
 #### Solution
-Dans l'extraction texte, l'exposant est aplati (« 35 ») : la question porte sur $3^5$. Une puissance est un produit de facteurs égaux :
+$3^5$ est un produit de cinq facteurs égaux à 3.
 $$3^5 = 3 \times 3 \times 3 \times 3 \times 3$$
 $$3^5 = 243$$
 Les autres propositions valent $3+3+3+3+3 = 15$, $3 \times 5 = 15$ et $3 - 5 = -2$.
@@ -67,26 +67,26 @@ Questions 1.a, 1.b, 1.c, 2.a, 2.b, 2.c, 2.d et 2.e du sujet, numérotées ici Q6
 #### Solution
 Prix de 3 billets sans carte :
 $$3 \times 80$$
-$$\boxed{240 \text{ €}}$$
+$$\boxed{240 \text{ euros}}$$
 
 ### Q7
 #### Solution
 Une remise de 30 % revient à multiplier le prix par $1 - \frac{30}{100} = 0{,}70$ :
 $$80 \times \left(1 - \frac{30}{100}\right)$$
 $$80 \times 0{,}70 = 56$$
-$$\boxed{\text{prix du billet après remise : } 56 \text{ €}}$$
+$$\boxed{\text{prix du billet après remise : } 56 \text{ euros}}$$
 
 ### Q8
 #### Solution
 Avec la carte : achat de la carte (49 €) puis 3 billets à 56 € :
 $$49 + 3 \times 56$$
 $$49 + 168$$
-$$\boxed{217 \text{ €}}$$
+$$\boxed{217 \text{ euros}}$$
 
 ### Q9
 #### Solution
 $f(0) = 0$ : la droite représentative de $f$ passe par l'origine. La droite représentative de $g$ a pour ordonnée à l'origine 49 (prix de la carte).
-**Annexe 2 : la droite passant par l'origine représente $f$ ; l'autre droite représente $g$.**
+**Sur l'annexe 2, inscrire $f$ dans la case du haut et $g$ dans celle du bas.**
 
 ### Q10
 #### Solution
@@ -102,7 +102,7 @@ $$\boxed{g(8) = 497}$$
 ### Q12
 #### Solution
 Le prix à payer pour 8 billets avec la carte est $g(8)$ :
-$$\boxed{497 \text{ €}}$$
+$$\boxed{497 \text{ euros}}$$
 
 ### Q13
 #### Solution
@@ -119,37 +119,34 @@ Questions 1 à 5 du sujet, numérotées ici Q14 à Q18. Roue partagée en 8 sect
 
 ### Q14
 #### Solution
-Le nombre de fois où la roue s'est arrêtée sur « Ville » se lit directement sur la barre « Ville » du diagramme (lecture graphique).
-Dans l'extraction texte du sujet, les seules étiquettes de barres conservées sont 55 (barre « Montagne ») et 35 (barre « Campagne ») ; l'étiquette de la barre « Ville » n'existe que sur l'image du diagramme. Sachant que le total vaut 200 (Q15), on a Ville + Mer = 110. **La valeur exacte de l'effectif « Ville » se lit sur le diagramme du sujet ; elle n'est pas déductible du texte seul (limite signalée dans la revue).**
+Entre 40 et 50, les cinq intervalles du diagramme valent chacun 2 tirages. La barre « Ville » atteint la première graduation au-dessus de 40.
+$$\boxed{42 \text{ tirages}}$$
 
 ### Q15
 #### Solution
-Le nombre total de tirages est la somme des quatre effectifs lus sur le diagramme. Étiquettes lisibles dans le texte : Montagne = 55 et Campagne = 35 ; les deux autres barres (Ville, Mer) totalisent 110 :
-$$\text{total} = \text{Ville} + 55 + \text{Mer} + 35$$
-$$\text{total} = 110 + 55 + 35$$
+La barre « Mer » atteint la première graduation sous 70, soit 68 tirages. On additionne les effectifs de « Ville », « Montagne », « Mer » et « Campagne ».
+$$\text{total} = 42 + 55 + 68 + 35$$
 $$\boxed{\text{total} = 200 \text{ tirages}}$$
 
 ### Q16
 #### Solution
-Fréquence d'apparition de « Montagne » = $\frac{\text{effectif de « Montagne »}}{\text{effectif total}}$ :
+Fréquence d'apparition de « Montagne » = $\frac{\text{effectif de Montagne}}{\text{effectif total}}$ :
 $$\frac{55}{200}$$
 $$\frac{55}{200} = 0{,}275$$
 $$\boxed{\text{fréquence} = 0{,}275 \text{ soit } 27{,}5\ \%}$$
 
 ### Q17
 #### Solution
-La roue compte 8 secteurs de même mesure, donc chaque secteur a la probabilité $\frac{1}{8}$. D'après la roue (figure), « Montagne » occupe 2 secteurs sur 8 :
-$$P(\text{« Montagne »}) = \frac{2}{8}$$
+La roue compte 8 secteurs de même mesure, donc chaque secteur a la probabilité $\frac{1}{8}$. Deux secteurs portent la mention « Montagne ».
+$$P(\text{Montagne}) = \frac{2}{8}$$
 $$\frac{2}{8} = \frac{1}{4}$$
-$$\boxed{P(\text{« Montagne »}) = \frac{1}{4} = 0{,}125 = 12{,}5\ \%}$$
-Méthode générale : $P = \frac{\text{nombre de secteurs « Montagne »}}{8}$ (répartition lue sur la figure de la roue — limite signalée dans la revue).
+$$\boxed{P(\text{Montagne}) = 0{,}25 \text{ soit } 25\ \%}$$
 
 ### Q18
 #### Solution
-D'après la roue, « Montagne » et « Ville » occupent chacun 2 secteurs de même mesure sur 8, donc :
-$$P(\text{« Montagne »}) = P(\text{« Ville »}) = \frac{2}{8} = \frac{1}{4}$$
-Les secteurs de même mesure étant équiprobables :
-$$\boxed{\text{Elsa a tort : « Montagne » et « Ville » ont la même probabilité } \frac{1}{4}.}$$
+« Montagne » et « Ville » occupent chacune 2 des 8 secteurs équiprobables.
+$$P(\text{Ville}) = \frac{2}{8}$$
+**Elsa a tort. Les deux destinations ont la même probabilité, soit 25 % chacune.**
 
 ## Exercice 4 — Valise (18 points)
 
@@ -170,8 +167,9 @@ $$\boxed{\text{Le triangle ABC est rectangle.}}$$
 #### Solution
 Théorème de Pythagore dans le triangle ABC rectangle en B :
 $$AC^2 = AB^2 + BC^2$$
-$$AC^2 = 32^2 + 45^2$$
-$$AC^2 = 1\,024 + 2\,025$$
+Sur le schéma, $AB = 45$ cm et $BC = 32$ cm.
+$$AC^2 = 45^2 + 32^2$$
+$$AC^2 = 2\,025 + 1\,024$$
 $$AC^2 = 3\,049$$
 $$AC = \sqrt{3\,049} \approx 55{,}2$$
 $$\boxed{AC \approx 55 \text{ cm (arrondi à l'unité)}}$$
@@ -189,10 +187,7 @@ Questions 1 à 5 du sujet, numérotées ici Q23 à Q27. Programme Scratch de 7 l
 
 ### Q23
 #### Solution
-La ligne 5 calcule le surcoût en multipliant la masse en trop par le prix d'un kilogramme supplémentaire :
-$$\text{surcoût} = \text{masse en trop} \times p$$
-Le prix du kilogramme supplémentaire est le nombre $p$ figurant à la ligne 5.
-**Limite** : les blocs Scratch sont des images non OCRisées dans l'extraction texte ; la valeur exacte de $p$ se lit sur la figure du programme (voir revue). Aucune valeur n'est inventée ici.
+À la ligne 5, le programme multiplie la masse en trop $x$ par $12{,}30$ pour calculer le surcoût. **Chaque kilogramme supplémentaire coûte donc 12,30 €.**
 
 ### Q24
 #### Solution
@@ -206,32 +201,30 @@ Pour une valise de 17,50 kg, la ligne 4 donne :
 $$17{,}50 - 15$$
 $$17{,}50 - 15 = 2{,}50 \text{ kg}$$
 Le montant affiché est ensuite calculé par la ligne 5 :
-$$\text{montant} = 2{,}50 \times p$$
-où $p$ est le prix du kilogramme supplémentaire lu à la ligne 5 (figure du programme, non OCRisée — voir revue).
-$$\boxed{\text{montant affiché} = 2{,}50 \times p \text{ €}}$$
+$$2{,}50 \times 12{,}30 = 30{,}75$$
+**Le montant affiché est de 30,75 €.**
 
 ### Q26
 #### Solution
-Pour adapter le programme à la soute, il faut modifier le seuil (15 → 23 kg) et le prix du kilogramme (→ 10,70 €), qui figurent aux lignes 4 et 5 :
+À la ligne 4, le seuil passe de 15 à 23 kg. À la ligne 5, le prix du kilogramme supplémentaire passe de 12,30 € à 10,70 €.
 $$\boxed{\text{Lignes 4 et 5.}}$$
 
 ### Q27
 #### Solution
 Les deux lignes modifiées :
-- ligne 4 : masse en trop = masse − 23 ;
-- ligne 5 : surcoût = (masse en trop) × 10,70.
+- Ligne 4 — `mettre x à (masse - 23)`
+- Ligne 5 — `mettre résultat à (x * 10.70)`
 
 Pour une valise en soute pesant 23 kg :
 $$23 - 23$$
 $$23 - 23 = 0$$
 $$\text{surcoût} = 0 \times 10{,}70$$
-$$\boxed{\text{Le prix à payer affiché est } 0 \text{ € (23 kg n'est pas supérieur à 23 kg).}}$$
+**Le surcoût est de 0 €**, car la valise ne dépasse pas le seuil de 23 kg.
 
 ## Bilan
 
 - **Exercice 1 (QCM)** : 25 % de 340 = $340 \times \frac{25}{100} = 85$ ; $3^5 = 243$ ; tableau de proportionnalité : $N = 19 \times 3 = 57$ ; volume du cube de côté 3 cm : $27 \text{ cm}^3$ ; équation $25x + 4 = 108 - x$ : $x = 4$.
 - **Exercice 2 (tarifs)** : 3 billets sans carte = 240 € ; billet après remise de 30 % = 56 € ; 3 billets + carte = 217 € ; $f$ = droite passant par l'origine, $g(x) = 56x + 49$ ; $g(8) = 497$ € ; seuil $80x = 56x + 49 \Rightarrow x = \frac{49}{24} \approx 2{,}04$ : au-delà de 8 billets, la carte est plus avantageuse.
-- **Exercice 3 (statistiques et probabilités)** : total des tirages = 200 ; fréquence de « Montagne » = $\frac{55}{200} = 27{,}5\ \%$ ; $P(\text{« Montagne »}) = \frac{2}{8} = 12{,}5\ \%$ ; Elsa a tort (secteurs de même mesure, en même nombre, équiprobables).
-- **Exercice 4 (Pythagore)** : bâton vertical impossible (45 cm < 48 cm) ; triangle ABC rectangle ; $AC = \sqrt{32^2 + 45^2} = \sqrt{3\,049} \approx 55$ cm ; le bâton tient dans le fond (48 ≤ 55).
-- **Exercice 5 (Scratch)** : ligne 4 = masse en trop (masse − 15) ; ligne 5 = surcoût (masse en trop × prix du kg) ; valise de 17,50 kg : masse en trop = 2,50 kg, montant = $2{,}50 \times p$ ; adaptation soute = lignes 4 et 5 (23 ; 10,70 €) ; valise de 23 kg en soute : 0 €.
-- **Limites** : figures non OCRisées (fractions du QCM, repère de l'exercice 2, roue et diagramme en barres de l'exercice 3, valise de l'exercice 4, blocs Scratch de l'exercice 5) : méthodes données, réponses déductibles du texte indiquées, valeurs lisibles uniquement sur les figures signalées ; rien d'inventé (détail dans la revue).
+- **Exercice 3 (statistiques et probabilités)** — Sur 200 tirages, « Ville » apparaît 42 fois et « Montagne » 55 fois, soit une fréquence de 27,5 % pour « Montagne ». Elsa a tort, car « Montagne » et « Ville » ont chacune deux secteurs sur huit, soit une probabilité de 25 %.
+- **Exercice 4 (Pythagore)** : bâton vertical impossible (45 cm < 48 cm) ; triangle ABC rectangle ; $AC = \sqrt{45^2 + 32^2} = \sqrt{3\,049} \approx 55$ cm ; le bâton tient dans le fond (48 ≤ 55).
+- **Exercice 5 (Scratch)** — La ligne 4 calcule la masse en trop et la ligne 5 le surcoût. En cabine, les 2,50 kg en trop de la valise de 17,50 kg coûtent 30,75 € à 12,30 € par kilogramme. En soute, le seuil passe à 23 kg et le tarif à 10,70 € par kilogramme supplémentaire. À 23 kg, le surcoût est nul.

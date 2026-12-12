@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Asie jour 1, jour 1 2025 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Asie, jour 1 2025 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -22,7 +24,7 @@ Un repère de temps est de consacrer environ 55 minutes à chaque exercice et de
 ### Q1
 
 > [!INDICATION]
-> Vérifiez successivement que les points définissent un plan et que le vecteur proposé est orthogonal à ce plan.
+> Les trois points définissent-ils un plan pour tout $\alpha$ ? Si oui, le vecteur proposé est-il orthogonal à ce plan ?
 
 > [!INDICATION]
 > Prenez les vecteurs $\overrightarrow{AB}$ et $\overrightarrow{AC}$. Comparez leurs deuxièmes coordonnées, puis calculez le produit scalaire de $\vec{\jmath}$ avec chacun d’eux.
@@ -412,7 +414,7 @@ La puissance reste strictement positive à chaque rang $N\ge1$. Cette différenc
 > Isolez la puissance de $0{,}8$ dans l’inéquation $u_N>9$.
 
 > [!INDICATION]
-> Prenez le logarithme des deux membres positifs, puis vérifiez le signe du nombre par lequel vous allez diviser.
+> Prenez le logarithme des deux membres strictement positifs, puis vérifiez le signe du nombre par lequel vous allez diviser.
 
 #### Solution
 
@@ -420,7 +422,7 @@ En utilisant l’expression de $u_N$, dépasser $9$ revient à demander que $8(0
 
 $$(0{,}8)^{N-1}<\frac18$$
 
-Le logarithme est strictement croissant sur les réels positifs, donc cette condition équivaut à
+Le logarithme est strictement croissant sur $]0,+\infty[$, donc cette condition équivaut à
 
 $$(N-1)\ln(0{,}8)<\ln(1/8)$$
 
@@ -546,7 +548,7 @@ Ainsi, même au rang $10$, la moyenne est strictement inférieure à $9\ \mathrm
 > **a)** Identifiez la fonction à l’intérieur de l’exponentielle et dérivez la composée sur son domaine.
 
 > [!INDICATION]
-> **b)** Écrivez $f$ comme le produit de $g$ par un multiple de $x^{-1/2}$. Utilisez a) pour dériver le premier facteur.
+> **b)** Écrivez $f$ comme le produit de $g$ par l’inverse de $2\sqrt{x}$. Utilisez a) pour dériver le premier facteur.
 
 #### Solution
 
@@ -556,11 +558,13 @@ $$g'(x)=\mathrm e^{\sqrt{x}}\frac{1}{2\sqrt{x}}$$
 
 $$\boxed{g'(x)=f(x)}$$
 
-**b)** Posons $v(x)=\frac12x^{-1/2}$ pour $x>0$. Alors $f=g v$, d’où
+**b)** Posons $v(x)=\frac{1}{2\sqrt{x}}$ pour $x>0$. Alors $f=g v$, d’où
 
 $$f'(x)=g'(x)v(x)+g(x)v'(x)$$
 
-En dérivant la puissance dans $v$, on trouve
+La dérivée de $x\mapsto 2\sqrt{x}$ vaut $\frac{1}{\sqrt{x}}$. La règle de dérivation de l’inverse donne
+
+$$v'(x)=-\frac{1/\sqrt{x}}{(2\sqrt{x})^2}$$
 
 $$v'(x)=-\frac{1}{4x\sqrt{x}}$$
 
@@ -615,10 +619,15 @@ $$\boxed{\lim_{x\to+\infty}f(x)=+\infty}$$
 
 **b)** Pour $x>0$, $\mathrm e^{\sqrt{x}}$ et $4x\sqrt{x}$ sont strictement positifs. Le signe de $f'(x)$ est donc celui de $\sqrt{x}-1$. Comme la racine est croissante et vaut $1$ en $1$, la dérivée est négative sur $]0,1[$, nulle en $1$ et positive sur $]1,+\infty[$. En remplaçant $x$ par $1$, on trouve $f(1)=\frac{\mathrm e}{2}$.
 
-| $x$ | $0^+$ | | $1$ | | $+\infty$ |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Signe de $f'(x)$ | | $-$ | $0$ | $+$ | |
-| Variations de $f$ | $+\infty$ | $\searrow$ | $\dfrac{\mathrm e}{2}$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & 0^+ & & 1 & & +\infty \\
+\hline
+f'(x) & & - & 0 & + & \\
+\hline
+f(x) & +\infty & \searrow & \dfrac{\mathrm e}{2} & \nearrow & +\infty
+\end{array}
+$$
 
 **La fonction décroît strictement sur $]0,1]$ et croît strictement sur $[1,+\infty[$.**
 
@@ -675,15 +684,15 @@ La somme est strictement positive puisque le carré est positif ou nul et que la
 
 $$\boxed{x-3\sqrt{x}+3>0}$$
 
-**b)** Dans la formule de $f''(x)$, le facteur $\mathrm e^{\sqrt{x}}$ est positif et $8x^2\sqrt{x}$ est strictement positif pour $x>0$. Le trinôme en $\sqrt{x}$ est strictement positif d’après a). On a donc
+**b)** Dans la formule de $f''(x)$, le facteur $\mathrm e^{\sqrt{x}}$ et le dénominateur $8x^2\sqrt{x}$ sont strictement positifs pour $x>0$. Le trinôme en $\sqrt{x}$ est strictement positif d’après a). On a donc
 
 $$f''(x)>0$$
 
-Sur $]0,+\infty[$, la dérivée $f'$ est ainsi strictement croissante, ce qui entraîne que **$f$ est strictement convexe sur $]0,+\infty[$**.
+Sur $]0,+\infty[$, la dérivée $f'$ est ainsi strictement croissante, ce qui entraîne que **$f$ est convexe sur $]0,+\infty[$**.
 
 ## Bilan
 
-- Pour vérifier une propriété dans l’espace, traduisez-la d’abord en un test sur les coordonnées. L’appartenance se teste avec un même paramètre dans les trois équations, l’orthogonalité avec un produit scalaire et la distance avec la somme des carrés.
+- Pour vérifier une propriété dans l’espace, traduisez-la d’abord en un test sur les coordonnées. L’appartenance se teste avec un même paramètre dans les trois équations, l’orthogonalité avec un produit scalaire. Dans un repère orthonormé, le carré de la distance est la somme des carrés des écarts de coordonnées.
 - Pour exploiter un arbre, attachez chaque condition au nœud où elle s’applique. Dans les questions sur des lots, convertissez les proportions en effectifs et vérifiez l’inclusion des bornes avant de cumuler les probabilités.
-- Pour un franchissement de seuil par une suite, l’expression du terme général permet une résolution par logarithme. Quand une suite est croissante, deux termes consécutifs de part et d’autre du seuil suffisent à localiser le premier rang.
+- Dans la partie A de l’exercice 3, le logarithme permet d’isoler le rang car il figure dans l’exposant de $0{,}8$. Quand une suite est croissante, deux termes consécutifs de part et d’autre du seuil suffisent à localiser le premier rang.
 - Pour étudier une courbe, faites figurer les limites et les valeurs critiques dans le tableau. La continuité sert à établir l’existence d’un antécédent, la stricte monotonie son unicité. Revoir la dérivation des fonctions composées, le calcul d’une intégrale à partir d’une primitive et le signe d’un trinôme sous forme canonique.

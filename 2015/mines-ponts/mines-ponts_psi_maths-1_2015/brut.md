@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de Mathématiques I du concours Mines-Ponts, filière PSI, session 2015 (durée 3 heures, calculatrice et ordinateur interdits). Le sujet est un problème de **méthode de Stein** en cinq parties et 22 questions :
@@ -16,17 +18,19 @@
 
 Notions mobilisées : séries (série exponentielle, changements d'indice, sommations par paquets), probabilités discrètes (loi de Poisson, Bernoulli, indépendance, espérance). Les difficultés sont les manipulations d'indices des parties III et IV.
 
-**Limite de la source** : le texte fourni est une extraction où quelques formules sont dégradées ; les lectures retenues (notamment la borne $+\infty$ dans la définition de $\tilde h(n) = h(n) - \sum_{k=0}^{+\infty} h(k)p_k^{(\lambda)}$, seule lecture compatible avec la question Q8) sont précisées dans la revue.
+On fixe $\lambda>0$ et une fonction bornée $h:\mathbb{N}\to\mathbb{R}$. On note $\tilde h(n)=h(n)-\sum_{k=0}^{+\infty}h(k)p_k^{(\lambda)}$.
 
 ## Partie I — Préliminaires
 
 ### Q1
 #### Solution
-La série $\sum_{n\ge0} c\lambda^n/n!$ est la série exponentielle : elle converge et vaut $c\,e^{\lambda}$. L'appartenance à $\mathcal{P}$ exige $c\lambda^n/n! \ge 0$ pour tout $n$ (donc $c>0$) et une somme égale à 1 :
+La série $\sum_{n\ge0} c\lambda^n/n!$ est la série exponentielle : elle converge et vaut $c\,e^{\lambda}$. L'appartenance à $\mathcal{P}$ exige $c\lambda^n/n! \ge 0$ pour tout $n$ (donc $c\ge0$) et une somme égale à 1 :
 
 $$c\,e^{\lambda} = 1$$
 
 $$\boxed{c = e^{-\lambda}}$$
+
+Cette valeur est strictement positive et vérifie donc les deux conditions.
 
 ### Q2
 #### Solution
@@ -86,7 +90,7 @@ $$\boxed{q_k = e^{-\lambda}\frac{\lambda^k}{k!} = p_k^{(\lambda)} \text{ pour to
 #### Solution
 L'équation (2) s'écrit, pour $n\ge0$, $f(n+1) = \frac{n}{\lambda}f(n) + \frac{\tilde h(n)}{\lambda}$. En $n=0$, elle donne $\lambda f(1) = \tilde h(0)$ (le terme $0\cdot f(0)$ est nul) : $f(1)$ est imposée et $f(0)$ est **libre**. Pour $n\ge1$, la récurrence détermine $f(n+1)$ de manière unique à partir de $f(n)$. Ainsi, à chaque choix de $f(0)\in\mathbb{R}$ correspond une unique solution de (2) : $S_h$ est en bijection avec $\mathbb{R}$, donc possède une infinité d'éléments.
 
-Vérifions (3). Posons, pour $n\ge1$,
+Vérifions (3). Posons $g(0)=0$ et, pour $n\ge1$,
 
 $$g(n) = \frac{(n-1)!}{\lambda^n}\sum_{k=0}^{n-1}\tilde h(k)\frac{\lambda^k}{k!}$$
 
@@ -144,7 +148,18 @@ $$\boxed{f_m(n) = \frac{(n-1)!}{\lambda^n}\,p_m\sum_{k=n}^{+\infty}\frac{\lambda
 
 $$\Delta f_m(n) = -\frac{(n-1)!}{\lambda^{n+1}}p_m\,(nS_n-\lambda S_{n-1})$$
 
-Posons $v_n = nS_n-\lambda S_{n-1} = (n-\lambda)S_{n-1}+\frac{\lambda^n}{(n-1)!}$. On a $v_1 = 1$ et $v_{n+1}-v_n = S_{n-1}>0$, donc $v_n\ge1>0$ pour tout $n\ge1$. Ainsi $\Delta f_m(n)<0$.
+Posons $v_n = nS_n-\lambda S_{n-1} = (n-\lambda)S_{n-1}+\frac{\lambda^n}{(n-1)!}$. On a $v_1=1$ et, en isolant le dernier terme de chaque somme,
+
+$$
+\begin{aligned}
+v_{n+1}-v_n
+&=S_n+(n+1)\frac{\lambda^{n+1}}{(n+1)!}-\lambda\frac{\lambda^n}{n!}\\
+&=S_n>0.
+\end{aligned}
+$$
+
+Donc $v_n\ge1$ pour tout $n\ge1$. Ainsi $\Delta f_m(n)<0$.
+
 - **Cas $n>m\ge0$.** Q11 appliqué en $n$ et en $n+1$ donne
 
 $$\Delta f_m(n) = \frac{(n-1)!}{\lambda^{n+1}}p_m\,(nT_{n+1}-\lambda T_n)$$
@@ -155,11 +170,11 @@ Conclusion : **$\Delta f_m$ est négative sur $\mathbb{N}\setminus\{0,m\}$**.
 
 ### Q13
 #### Solution
-Pour $m=0$, l'équation (2) en $n=0$ donne $\lambda f_0(1) = 1-p_0 = 1-e^{-\lambda}$ :
+Pour $m=0$, l'équation (2) en $n=0$ donne $\lambda f_0(1) = 1-p_0 = 1-e^{-\lambda}$. Ainsi
 
-$$\boxed{f_0(1) = \frac{1-e^{-\lambda}}{\lambda}}$$
+$$\boxed{\Delta f_0(0) = \frac{1-e^{-\lambda}}{\lambda}-f_0(0)}$$
 
-($f_0(0)$ étant libre, on peut réaliser $f_0(0) = \frac{1-e^{-\lambda}}{\lambda}$ en prenant $f_0(0)=f_0(1)$.)
+L'énoncé laisse $f_0(0)$ libre (Q7). L'identité demandée $\Delta f_0(0)=(1-e^{-\lambda})/\lambda$ est donc vraie **si et seulement si $f_0(0)=0$**. Seuls les indices $n\ge1$ interviennent en Q14.
 
 Pour $m\ge1$, Q10 en $n=m$ et Q11 en $n=m+1$ donnent
 
@@ -167,7 +182,11 @@ $$f_m(m) = -\frac{(m-1)!}{\lambda^m}p_m S_{m-1}, \qquad f_m(m+1) = \frac{m!}{\la
 
 Comme $p_m = e^{-\lambda}\frac{\lambda^m}{m!}$, on a $\frac{(m-1)!}{\lambda^m}p_m = \frac{e^{-\lambda}}{m}$ et $\frac{m!}{\lambda^{m+1}}p_m = \frac{e^{-\lambda}}{\lambda}$. Il vient :
 
-$$\boxed{\Delta f_m(m) = \frac{e^{-\lambda}}{\lambda}\sum_{k=m+1}^{+\infty}\frac{\lambda^k}{k!} + \frac{e^{-\lambda}}{m}\sum_{k=0}^{m-1}\frac{\lambda^k}{k!} > 0}$$
+$$\Delta f_m(m) = \frac{e^{-\lambda}}{\lambda}T_{m+1} + \frac{e^{-\lambda}}{m}S_{m-1}$$
+
+En décalant l'indice dans $\lambda S_{m-1}$, on obtient bien, pour $m\ge1$,
+
+$$\boxed{\Delta f_m(m) = \frac{e^{-\lambda}}{\lambda}\left(\sum_{k=m+1}^{+\infty}\frac{\lambda^k}{k!}+\sum_{k=1}^m\frac{k}{m}\frac{\lambda^k}{k!}\right)>0}$$
 
 ### Q14
 #### Solution
@@ -188,11 +207,11 @@ $$\frac{\lambda}{m}S_{m-1} = \frac1m\sum_{k=1}^m k\frac{\lambda^k}{k!}\le\sum_{k
 
 (car $k\le m$ dans la somme). Donc $T_{m+1}+\frac{\lambda}{m}S_{m-1}\le\sum_{k=m+1}^{+\infty}\frac{\lambda^k}{k!}+\sum_{k=1}^m\frac{\lambda^k}{k!} = e^{\lambda}-1$, d'où $\Delta f_m(m)\le\frac{1-e^{-\lambda}}{\lambda}$.
 
-$$\boxed{\sup_{n\ge1}|\Delta f_m(n)| \le \frac{1-e^{-\lambda}}{\lambda}}$$
+$$\boxed{\sup_{n\ge1}\Delta f_m(n)\le\sup_{n\ge1}|\Delta f_m(n)| \le \frac{1-e^{-\lambda}}{\lambda}}$$
 
 ### Q15
 #### Solution
-Notons $C_h = \sum_{k\ge0}h(k)p_k^{(\lambda)}$, de sorte que $\tilde h = h - C_h$. Alors $C_{h^+} = C_h - \inf h$ et
+On désigne par $h^+$ la fonction $h_+=h-\inf h$ de l'énoncé. Notons $C_h = \sum_{k\ge0}h(k)p_k^{(\lambda)}$, de sorte que $\tilde h = h - C_h$. Alors $C_{h^+} = C_h - \inf h$ et
 
 $$\widetilde{h^+}(n) = h^+(n) - C_{h^+} = h(n) - \inf h - C_h + \inf h = \tilde h(n)$$
 
@@ -206,17 +225,32 @@ Montrons d'abord que pour $n\ge1$ et tout $m\ge0$ (en notant $p_j = p_j^{(\lambd
 
 $$|f_m(n)|\le\frac{p_m}{np_n}$$
 
-Si $1\le n\le m$, Q10 donne $|f_m(n)| = \frac{(n-1)!}{\lambda^n}p_mS_{n-1}\le\frac{(n-1)!e^{\lambda}}{\lambda^n}p_m = \frac{p_m}{np_n}$ (car $S_{n-1}\le e^{\lambda}$ et $np_n = e^{-\lambda}\lambda^n/(n-1)!$). Si $n>m$, Q11 donne $f_m(n) = \frac{(n-1)!}{\lambda^n}p_mT_n\le\frac{p_m}{np_n}$. Alors, comme $0\le h^+\le\|h\|_\infty$ :
+Si $1\le n\le m$, Q10 donne $|f_m(n)| = \frac{(n-1)!}{\lambda^n}p_mS_{n-1}\le\frac{(n-1)!e^{\lambda}}{\lambda^n}p_m = \frac{p_m}{np_n}$ (car $S_{n-1}\le e^{\lambda}$ et $np_n = e^{-\lambda}\lambda^n/(n-1)!$). Si $n>m$, Q11 donne $f_m(n) = \frac{(n-1)!}{\lambda^n}p_mT_n\le\frac{p_m}{np_n}$. Alors, comme $0\le h^+(m)\le\sup h-\inf h$, on obtient
 
-$$\sum_{m=0}^{+\infty}h^+(m)|f_m(n)| \le \frac{1}{np_n}\sum_{m=0}^{+\infty}h^+(m)p_m \le \frac{\|h\|_\infty}{np_n} < +\infty$$
+$$
+\begin{aligned}
+\sum_{m=0}^{+\infty}h^+(m)|f_m(n)|
+&\le \frac{1}{np_n}\sum_{m=0}^{+\infty}h^+(m)p_m\\
+&\le \frac{\sup h-\inf h}{np_n}<+\infty.
+\end{aligned}
+$$
 
 La série $\sum_m h^+(m)f_m(n)$ converge (absolument) pour tout $n\ge1$.
 
 ### Q17
 #### Solution
-Définissons $f(0) = 0$ (choix arbitraire) et $f(n) = \sum_{m=0}^{+\infty}h^+(m)f_m(n)$ pour $n\ge1$. Pour $n\ge0$, sommons les équations (2) satisfaites par les $f_m$, pondérées par $h^+(m)$ (l'interversion est licite grâce à Q16 appliqué en $n$ et $n+1$) :
+Définissons $f(0) = 0$ (choix arbitraire) et $f(n) = \sum_{m=0}^{+\infty}h^+(m)f_m(n)$ pour $n\ge1$. Sommons les équations (2) des $f_m$ pondérées par $h^+(m)$.
 
-$$\lambda f(n+1)-nf(n) = \sum_{m=0}^{+\infty}h^+(m)\bigl(\mathbb{1}_{\{m\}}(n)-p_m\bigr) = h^+(n)-\sum_m h^+(m)p_m = \widetilde{h^+}(n)$$
+Pour $n\ge1$, Q16 assure la convergence absolue aux rangs $n$ et $n+1$. Pour $n=0$, chaque terme $nf_m(n)$ est nul et Q16 au rang $1$ suffit. Dans les deux cas, on obtient
+
+$$
+\begin{aligned}
+\lambda f(n+1)-nf(n)
+&=\sum_{m=0}^{+\infty}h^+(m)\bigl(\mathbb{1}_{\{m\}}(n)-p_m\bigr)\\
+&=h^+(n)-\sum_m h^+(m)p_m\\
+&=\widetilde{h^+}(n).
+\end{aligned}
+$$
 
 Or $\widetilde{h^+} = \tilde h$ (Q15). L'équation (2) est satisfaite pour tout $n\ge0$ (en $n=0$, elle ne fait pas intervenir $f(0)$) :
 
@@ -224,23 +258,21 @@ $$\boxed{f\in S_h}$$
 
 ### Q18
 #### Solution
-Pour $n\ge1$, Q16 (en $n$ et $n+1$) permet d'écrire $\Delta f(n) = \sum_m h^+(m)\Delta f_m(n)$. Par Q12, $\Delta f_m(n)\le0$ pour $m\ne n$, et $h^+\ge0$, donc tous les termes d'indice $m\ne n$ sont négatifs :
+D'après Q7, toutes les solutions de $S_h$ coïncident sur les entiers strictement positifs. On peut donc utiliser celle de Q17 pour calculer $\Delta f(n)$ pour tout $n\ge1$.
+
+Par Q16 aux rangs $n$ et $n+1$, on a $\Delta f(n) = \sum_m h^+(m)\Delta f_m(n)$. Par Q12, $\Delta f_m(n)\le0$ pour $m\ne n$. Comme $h^+\ge0$, tous les termes d'indice $m\ne n$ sont négatifs ou nuls. Ainsi
 
 $$\Delta f(n) \le h^+(n)\Delta f_n(n)$$
 
 Par Q13, $\Delta f_n(n)>0$, et par Q14, $\Delta f_n(n)\le\frac{1-e^{-\lambda}}{\lambda}$. Comme $h^+(n)\le\sup h^+ = \sup h - \inf h$ :
 
-$$\frac{1-e^{-\lambda}}{\lambda}\Delta f(n) \le \sup_{k\in\mathbb{N}}h(k)-\inf_{k\in\mathbb{N}}h(k)$$
+$$\Delta f(n) \le \frac{1-e^{-\lambda}}{\lambda}\Bigl(\sup h-\inf h\Bigr)$$
 
-Appliquons ce résultat à $-f$ et à $h^- = \sup h - h$ : on a $\widetilde{h^-} = -\tilde h$, donc $-f\in S_{h^-}$, et $\inf h^- = 0$ donc $(h^-)^+ = h^-$. Il vient
+Appliquons ce résultat à $-f$ et à $h^- = h_- = \sup h - h$. On a $\widetilde{h^-} = -\tilde h$, donc $-f\in S_{h^-}$. Comme $\inf h^-=0$ et $\sup h^-=\sup h-\inf h$, il vient
 
-$$\frac{1-e^{-\lambda}}{\lambda}\bigl(-\Delta f(n)\bigr) \le \sup h^- - \inf h^- = \sup h - \inf h$$
+$$-\Delta f(n) \le \frac{1-e^{-\lambda}}{\lambda}\Bigl(\sup h-\inf h\Bigr)$$
 
-d'où, pour tout $n\ge1$ :
-
-$$\boxed{\frac{1-e^{-\lambda}}{\lambda}\,|\Delta f(n)| \le \sup_{k\in\mathbb{N}}h(k)-\inf_{k\in\mathbb{N}}h(k)}$$
-
-et finalement l'inégalité (5) :
+En réunissant ces deux bornes puis en prenant le supremum sur $n\ge1$, on obtient l'inégalité (5).
 
 $$\boxed{\sup_{n\ge1}|\Delta f(n)| \le \frac{1-e^{-\lambda}}{\lambda}\Bigl(\sup_{k\in\mathbb{N}}h(k)-\inf_{k\in\mathbb{N}}h(k)\Bigr)}$$
 
@@ -252,7 +284,11 @@ On a $S = W_k+X_k$ avec $X_k\in\{0,1\}$. Sur $\{X_k=0\}$, $X_kf(S)=0=X_kf(W_k+1)
 
 $$X_kf(S) = X_kf(W_k+1)$$
 
-La variable $W_k = \sum_{j\ne k}X_j$ est indépendante de $X_k$, donc
+L'événement $\{W_k=j\}$ est la réunion disjointe des configurations des autres variables dont la somme vaut $j$. Par indépendance mutuelle, chacune de ces configurations est indépendante de $\{X_k=x\}$ pour $x\in\{0,1\}$. En sommant les probabilités, on obtient
+
+$$P(W_k=j,X_k=x)=P(W_k=j)P(X_k=x).$$
+
+Ainsi, $f(W_k)$ et $X_k$ sont indépendantes et bornées, d'où
 
 $$\mathbb{E}[f(W_k)X_k] = \mathbb{E}[f(W_k)]\,\mathbb{E}[X_k] = r_k\,\mathbb{E}[f(W_k)]$$
 
@@ -304,6 +340,6 @@ $$\boxed{\operatorname{dist}(\operatorname{loi}(S),P_\lambda) \le \frac{1-e^{-\l
 
 - **Identité de Stein pour la loi de Poisson** : $\lambda p_n^{(\lambda)} = (n+1)p_{n+1}^{(\lambda)}$, d'où $\sum\lambda f(n+1)p_n^{(\lambda)} = \sum nf(n)p_n^{(\lambda)}$ pour toute $f$ bornée ; réciproquement, cette identité caractérise $P_\lambda$ (Q6 : $q_k = \frac{\lambda}{k}q_{k-1}$, puis normalisation).
 - **Équation de Stein** : $\lambda f(n+1)-nf(n) = \tilde h(n)$ admet une infinité de solutions, paramétrées par $f(0)$ ; formules explicites (3) et (4), la seconde utilisant $\sum_k \tilde h(k)p_k^{(\lambda)} = 0$ ; toute solution est bornée (Q9).
-- **Propriété de Lipschitz** : pour $f\in S_h$, $\sup_{n\ge1}|\Delta f(n)|\le\frac{1-e^{-\lambda}}{\lambda}\operatorname{osc}(h)$ (Q18 et (5)) ; le cas $h=\mathbb{1}_{\{m\}}$ se traite par les signes de $f_m$ et $\Delta f_m$ (Q10–Q14), le pic $\Delta f_m(m)$ valant $\frac{e^{-\lambda}}{\lambda}T_{m+1}+\frac{e^{-\lambda}}{m}S_{m-1}$.
+- **Propriété de Lipschitz** : pour $f\in S_h$, $\sup_{n\ge1}|\Delta f(n)|\le\frac{1-e^{-\lambda}}{\lambda}\operatorname{osc}(h)$ (Q18 et (5)) ; le cas $h=\mathbb{1}_{\{m\}}$ se traite par les signes de $f_m$ et $\Delta f_m$ (Q10–Q14). Pour $m\ge1$ le pic $\Delta f_m(m)$ vaut $\frac{e^{-\lambda}}{\lambda}T_{m+1}+\frac{e^{-\lambda}}{m}S_{m-1}$.
 - **Application** : distance entre la loi d'une somme de Bernoulli indépendantes et la loi de Poisson $P_\lambda$, bornée par $\frac{1-e^{-\lambda}}{\lambda}\sum r_k^2$ (Q22) — méthode de Chen–Stein.
 - **Précautions** : convergence absolue avant tout changement d'indice ou sommation par paquets ; la constante $\frac{1-e^{-\lambda}}{\lambda}$ provient des queues de la série exponentielle.

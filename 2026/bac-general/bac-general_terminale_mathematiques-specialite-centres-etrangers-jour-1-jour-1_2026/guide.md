@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers jour 1, jour 1 2026 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers, jour 1 2026 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -264,7 +266,9 @@ Les abscisses des points communs sont les zéros de la fonction $h$ définie sur
 
 $$h'(x)=2-\cos x$$
 
-Pour tout $x$, le cosinus vaut au plus $1$. Donc $h'(x)\ge1$ et $h$ est strictement croissante sur $\mathbb R$. Une fonction strictement croissante prend une valeur donnée au plus une fois. Comme $h(0)=0$, l’équation $h(x)=0$ admet une unique solution.
+Pour tout $x$, le cosinus vaut au plus $1$. Donc $h'(x)\ge1$ et $h$ est strictement croissante sur $\mathbb R$.
+
+Une fonction strictement croissante prend une valeur donnée au plus une fois. Comme $h(0)=0$, l’équation $h(x)=0$ admet une unique solution.
 
 **L’affirmation 2 est vraie.** Les deux fonctions valent $0$ en $0$, donc le point d’intersection est $(0\,;\,0)$.
 
@@ -332,7 +336,9 @@ Dans le repère orthonormal du cube, le produit scalaire se calcule comme la som
 
 #### Solution
 
-L’origine est $A(0\,;\,0\,;\,0)$ et les trois axes suivent les arêtes issues de $A$. Le point $E$ a pour coordonnées $(0\,;\,0\,;\,1)$, et le point $F$ s’obtient en ajoutant une unité à l’abscisse de $E$. Le point $H$ s’obtient en ajoutant une unité à l’ordonnée de $E$. On a donc $F(1\,;\,0\,;\,1)$ et $H(0\,;\,1\,;\,1)$.
+L’origine est $A(0\,;\,0\,;\,0)$ et les trois axes suivent les arêtes issues de $A$. Le point $E$ a pour coordonnées $(0\,;\,0\,;\,1)$, et le point $F$ s’obtient en ajoutant une unité à l’abscisse de $E$.
+
+Le point $H$ s’obtient en ajoutant une unité à l’ordonnée de $E$. On a donc $F(1\,;\,0\,;\,1)$ et $H(0\,;\,1\,;\,1)$.
 
 Sur $[EF]$, seule l’abscisse varie. Sur $[EH]$, seule l’ordonnée varie. Sur $[AE]$, seule la cote varie. Les milieux sont
 
@@ -381,7 +387,9 @@ $$\boxed{\widehat{IAJ}\approx36{,}9^\circ}$$
 
 #### Solution
 
-Pour atteindre $C$, on peut suivre les arêtes de $A$ à $B$ puis de $B$ à $C$. Les deux déplacements sont donnés par $\overrightarrow{AB}$ et $\overrightarrow{AD}$. On a $C(1\,;\,1\,;\,0)$. Le vecteur $\overrightarrow{KC}$ a donc pour coordonnées $\left(1\,;\,1\,;\,-\frac12\right)$.
+Pour atteindre $C$, on peut suivre les arêtes de $A$ à $B$ puis de $B$ à $C$.
+
+Les deux déplacements sont donnés par $\overrightarrow{AB}$ et $\overrightarrow{AD}$. On a $C(1\,;\,1\,;\,0)$. Le vecteur $\overrightarrow{KC}$ a donc pour coordonnées $\left(1\,;\,1\,;\,-\frac12\right)$.
 
 La première coordonnée de $\overrightarrow{AI}$ est non nulle. Celle de $\overrightarrow{AJ}$ est nulle alors que ce dernier vecteur est non nul. Ces vecteurs sont donc non colinéaires et dirigent le plan. On vérifie les deux produits scalaires.
 
@@ -443,7 +451,9 @@ $$\boxed{L\left(\frac19\,;\,\frac19\,;\,\frac49\right)}$$
 
 #### Solution
 
-La distance du point $C$ au plan est la longueur $CL$. Dans la représentation de la question précédente, le point $C$ correspond à $t=1$ et $L$ à $t=\frac19$. Le déplacement de $C$ vers $L$ vaut donc
+La distance du point $C$ au plan est la longueur $CL$.
+
+Dans la représentation de la question précédente, le point $C$ correspond à $t=1$ et $L$ à $t=\frac19$. Le déplacement de $C$ vers $L$ vaut donc
 
 $$\overrightarrow{CL}=-\frac89\overrightarrow{KC}$$
 
@@ -504,7 +514,7 @@ Pour cette valeur, les trois coordonnées coïncident et les droites se coupent.
 
 ## Exercice 4 (6 points)
 
-## Partie A
+## Partie A — Étude de la fonction
 
 Le signe de la dérivée renseigne sur les variations. Le signe de la dérivée seconde renseigne sur la convexité et permet de situer la courbe par rapport à une tangente.
 
@@ -534,7 +544,9 @@ $$\boxed{\lim_{x\to+\infty}f(x)=0}$$
 
 #### Solution
 
-Les ordonnées deviennent arbitrairement négatives lorsque l’abscisse se rapproche de $0$ par la droite. La courbe $\mathcal C_f$ admet donc **l’asymptote verticale $x=0$**. À l’autre extrémité du domaine, les ordonnées tendent vers $0$ lorsque l’abscisse augmente indéfiniment. La courbe admet **l’asymptote horizontale $y=0$ en $+\infty$**. Pour $x>1$, le logarithme est positif et la courbe approche cette asymptote par le dessus.
+Les ordonnées deviennent arbitrairement négatives lorsque l’abscisse se rapproche de $0$ par la droite. La courbe $\mathcal C_f$ admet donc **l’asymptote verticale $x=0$**.
+
+À l’autre extrémité du domaine, les ordonnées tendent vers $0$ lorsque l’abscisse augmente indéfiniment. La courbe admet **l’asymptote horizontale $y=0$ en $+\infty$**. Pour $x>1$, le logarithme est positif et la courbe approche cette asymptote par le dessus.
 
 ### Q2
 
@@ -566,10 +578,15 @@ $$f(\sqrt{\mathrm e})=\frac{1}{2\mathrm e}$$
 
 En reportant les limites de Q1a, on obtient le tableau.
 
-| $x$ | $0^+$ | | $\sqrt{\mathrm e}$ | | $+\infty$ |
-|---|---|---|---|---|---|
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
-| Variations de $f$ | $-\infty$ | $\nearrow$ | $\dfrac{1}{2\mathrm e}$ | $\searrow$ | $0$ |
+$$
+\begin{array}{c|ccccc}
+x & 0^+ & & \sqrt{\mathrm e} & & +\infty \\
+\hline
+f'(x) & & + & 0 & - & \\
+\hline
+f(x) & -\infty & \nearrow & \dfrac{1}{2\mathrm e} & \searrow & 0
+\end{array}
+$$
 
 Le changement de signe du positif au négatif donne **un maximum égal à $\frac{1}{2\mathrm e}$**, atteint en $\sqrt{\mathrm e}$. La limite en $0^+$ exclut l’existence d’un minimum.
 
@@ -610,7 +627,9 @@ $$\boxed{f''(x)=\frac{-5+6\ln x}{x^4}}$$
 
 #### Solution
 
-Comme $x^4>0$, le signe de $f''(x)$ est celui de $-5+6\ln x$. Ce numérateur est strictement croissant et s’annule quand $\ln x=\frac56$. Posons $c=\mathrm e^{5/6}$. La dérivée seconde est négative sur $]0\,;\,c[$, nulle en $c$ et positive sur $]c\,;\,+\infty[$. Ainsi, **$f$ est concave sur $]0\,;\,c]$ et convexe sur $[c\,;\,+\infty[$**.
+Comme $x^4>0$, le signe de $f''(x)$ est celui de $-5+6\ln x$. Ce numérateur est strictement croissant et s’annule quand $\ln x=\frac56$. Posons $c=\mathrm e^{5/6}$.
+
+La dérivée seconde est négative sur $]0\,;\,c[$, nulle en $c$ et positive sur $]c\,;\,+\infty[$. Ainsi, **$f$ est concave sur $]0\,;\,c]$ et convexe sur $[c\,;\,+\infty[$**.
 
 Puisque la convexité change en $c$, $\mathcal C_f$ a un unique point d’inflexion. Son ordonnée est $f(c)$. On utilise $\ln c=\frac56$ et $c^2=\mathrm e^{5/3}$.
 
@@ -627,7 +646,7 @@ $$\boxed{\left(\mathrm e^{5/6}\,;\,\frac{5}{6\mathrm e^{5/3}}\right)}$$
 
 #### Solution
 
-Sur un intervalle où une fonction dérivable est concave, sa courbe est située en dessous de ses tangentes. Le point d’abscisse $1$ appartient à l’intervalle de concavité $]0\,;\,\mathrm e^{5/6}]$. La tangente en ce point a pour équation $y=x-1$ d’après Q4. On a donc, pour tout $x$ de l’intervalle,
+Sur un intervalle où une fonction dérivable est concave, sa courbe est située en dessous de ses tangentes. L’abscisse $1$ du point $A$ appartient à l’intervalle de concavité $]0\,;\,\mathrm e^{5/6}]$. La tangente en ce point a pour équation $y=x-1$ d’après Q4. On a donc, pour tout $x$ de l’intervalle,
 
 $$\boxed{x-1\ge\frac{\ln x}{x^2}}$$
 
@@ -655,9 +674,9 @@ Ces trois comparaisons donnent, pour tout $x\in[c\,;\,+\infty[$,
 $$\boxed{x-1\ge\frac{\ln x}{x^2}}$$
 
 > [!METHODE]
-> Si un écart a le signe voulu à la borne et que les deux termes évoluent ensuite dans des sens opposés, comparer chacun à sa valeur à la borne.
+> Pour montrer que $f(x)\le g(x)$ sur $[c\,;\,+\infty[$, vérifier d’abord que $f(c)\le g(c)$. Si $f$ décroît et que $g$ croît sur cet intervalle, comparer chaque fonction à sa valeur en $c$.
 
-## Partie B
+## Partie B — Suite d’intégrales
 
 Sur un intervalle où $f$ est continue et positive ou nulle, son intégrale représente une aire en unités d’aire. La relation de Chasles permet de comparer deux aires qui ont la même borne de départ.
 
@@ -668,7 +687,9 @@ Sur un intervalle où $f$ est continue et positive ou nulle, son intégrale repr
 
 #### Solution
 
-Comme $\ln 1=0$ et que le logarithme est croissant, $\ln x\ge0$ sur $[1\,;\,+\infty[$. Le dénominateur étant positif, $f$ est positive ou nulle sur ce même intervalle. **$I_n$ est l’aire**, en unités d’aire, de la région comprise entre $\mathcal C_f$ et l’axe des abscisses. Les droites $x=1$ et $x=n$ limitent la région.
+Comme $\ln 1=0$ et que le logarithme est croissant, $\ln x\ge0$ sur $[1\,;\,+\infty[$. Le dénominateur étant positif, $f$ est positive ou nulle sur ce même intervalle.
+
+**$I_n$ est l’aire**, en unités d’aire, de la région comprise entre $\mathcal C_f$ et l’axe des abscisses. Les droites $x=1$ et $x=n$ limitent la région.
 
 Pour $n=1$, les deux droites coïncident et l’aire est nulle.
 

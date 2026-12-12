@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du mardi 16 juin 2026 dure 3 h 30. La calculatrice est autorisée en mode examen actif ou sans mémoire, de type collège. Il faut rendre la page 13 avec la copie. Elle contient la courbe à compléter de l’annexe A1 et le mécanisme à annoter de l’annexe A2.
@@ -27,7 +29,7 @@ Le pressostat mesure la pression d’un gaz. Dans la loi des gaz parfaits, $P$ e
 
 #### Solution
 
-Dans le modèle de la cuve cubique, le volume à admettre est $a^3/2$. Le débit est constant, d’où
+En négligeant le faible volume d’eau qui entre dans la chambre de compression, le volume à admettre est $a^3/2$. Le débit est constant, d’où
 
 $$
 \Delta t_1 = \frac{a^3}{2D_v}
@@ -289,15 +291,19 @@ $$
 R_{\mathrm{cible}} = \frac{\Delta t_2}{C\ln 3}
 $$
 
-Pour $30\,\mathrm{s}$ et $4{,}70\times10^{-3}\,\mathrm{F}$, elle vaut environ $5{,}8\,\mathrm{k\Omega}$. Les durées calculées avec $\Delta t_2=RC\ln 3$ sont
+Pour $30\,\mathrm{s}$ et $4{,}70\times10^{-3}\,\mathrm{F}$, elle vaut environ $5{,}8\,\mathrm{k}\Omega$. Les durées calculées avec $\Delta t_2=RC\ln 3$ sont
 
-| Résistance | Durée |
-|---|---:|
-| $470\,\mathrm{\Omega}$ | $2{,}4\,\mathrm{s}$ |
-| $5{,}0\,\mathrm{k\Omega}$ | $26\,\mathrm{s}$ |
-| $100\,\mathrm{k\Omega}$ | $5{,}2\times10^2\,\mathrm{s}$ |
+$$
+\begin{array}{c|c}
+\text{Résistance} & \text{Durée} \\
+\hline
+470\,\Omega & 2{,}4\,\mathrm{s} \\
+5{,}0\,\mathrm{k}\Omega & 26\,\mathrm{s} \\
+100\,\mathrm{k}\Omega & 5{,}2\times10^2\,\mathrm{s}
+\end{array}
+$$
 
-On choisit **$R_2=5{,}0\,\mathrm{k\Omega}$**, qui donne la durée la plus proche de $30\,\mathrm{s}$.
+On choisit **$R_2=5{,}0\,\mathrm{k}\Omega$**, qui donne la durée la plus proche de $30\,\mathrm{s}$.
 
 > [!METHODE]
 > Calculer la durée pour la résistance retenue permet de dire à quel point elle approche la consigne de 30 s.
@@ -329,13 +335,13 @@ En prenant le conducteur inférieur comme référence, en position 2 la borne su
 
 #### Solution
 
-En décharge, la tension mesurée décroît exponentiellement. À la date $\tau_{\mathrm{exp}}$, elle vaut
+La figure 3 représente la valeur absolue de la tension de décharge. Elle décroît exponentiellement et vérifie
 
 $$
-u_R(\tau_{\mathrm{exp}}) = \frac{u_R(0^+)}{\mathrm e}
+|u_R(\tau_{\mathrm{exp}})| = \frac{|u_R(0^+)|}{\mathrm e}
 $$
 
-Cela correspond à environ $1{,}65\,\mathrm{V}$. L’horizontale à cette tension coupe le tracé à une abscisse **$\tau_{\mathrm{exp}}\simeq 24\,\mathrm{s}$**. La valeur théorique $\tau=RC$ est de $23{,}5\,\mathrm{s}$ avec les valeurs nominales. Les deux estimations concordent à la précision de la lecture graphique.
+Le niveau à repérer vaut donc environ $1{,}66\,\mathrm{V}$. L’horizontale à cette tension coupe le tracé à une abscisse **$\tau_{\mathrm{exp}}\simeq 24\,\mathrm{s}$**. La valeur théorique $\tau=RC$ est de $23{,}5\,\mathrm{s}$ avec les valeurs nominales. Les deux estimations concordent à la précision de la lecture graphique.
 
 > [!METHODE]
 > Pour une décroissance exponentielle vers zéro, lire le passage à environ $37\,\%$ de la tension initiale. La construction par la tangente à l’origine et son intersection avec l’axe des temps constitue une autre lecture de $\tau$.
@@ -384,13 +390,13 @@ Cela représente **$0{,}24\,\mathrm{MJ}$**.
 
 #### Solution
 
-Le thermoplongeur cède à l’eau un flux thermique constant égal à $P_{\mathrm{él}}$. La durée de chauffe vaut
+Le thermoplongeur cède à l’eau un flux thermique constant égal à $P_{\text{él}}$. La durée de chauffe vaut
 
 $$
-\Delta t_3 = \frac{Q}{P_{\mathrm{él}}}
+\Delta t_3 = \frac{Q}{P_{\text{él}}}
 $$
 
-Pour $P_{\mathrm{él}}=2\,000\,\mathrm{W}$, on trouve environ $119\,\mathrm{s}$, soit **$\Delta t_3\simeq 2{,}0\,\mathrm{min}$**.
+Pour $P_{\text{él}}=2\,000\,\mathrm{W}$, on trouve environ $119\,\mathrm{s}$, soit **$\Delta t_3\simeq 2{,}0\,\mathrm{min}$**.
 
 ### Q18
 
@@ -399,10 +405,10 @@ Pour $P_{\mathrm{él}}=2\,000\,\mathrm{W}$, on trouve environ $119\,\mathrm{s}$,
 
 #### Solution
 
-À la fin de la chauffe, $\theta_{\mathrm{eau}}=\theta_f$. En isolant la température du thermoplongeur dans la relation donnée, avec $\Phi=P_{\mathrm{él}}$, on obtient
+À la fin de la chauffe, $\theta_{\mathrm{eau}}=\theta_f$. En isolant la température du thermoplongeur dans la relation donnée, avec $\Phi=P_{\text{él}}$, on obtient
 
 $$
-\theta_{\mathrm{thermo}} = \theta_f+\frac{P_{\mathrm{él}}}{h_c S}
+\theta_{\mathrm{thermo}} = \theta_f+\frac{P_{\text{él}}}{h_c S}
 $$
 
 Avec le coefficient $h_{c,0}$, l’écart de température vaut $100\,\mathrm{K}$. **Sans brassage, le thermoplongeur atteint environ $130\,^\circ\mathrm C$.**
@@ -433,13 +439,13 @@ Sur la figure 4, l’horizontale à $30\,^\circ\mathrm C$ rencontre la courbe en
 
 #### Solution
 
-Sur la figure 4, l’horizontale à $30\,^\circ\mathrm C$ donne environ $120\,\mathrm{s}$ sans tartre et $135\,\mathrm{s}$ pour la courbe en pointillés, avec tartre. À puissance électrique constante, l’énergie consommée vaut $E_{\mathrm{él}}=P_{\mathrm{él}}t$. L’augmentation relative vaut donc
+Sur la figure 4, l’horizontale à $30\,^\circ\mathrm C$ donne environ $120\,\mathrm{s}$ sans tartre et $135\,\mathrm{s}$ pour la courbe en pointillés, avec tartre. À puissance électrique constante, l’énergie consommée vaut $E_{\text{él}}=P_{\text{él}}t$. L’augmentation relative vaut donc
 
 $$
 \frac{E_{\mathrm{avec}}-E_{\mathrm{sans}}}{E_{\mathrm{sans}}} = \frac{t_{\mathrm{avec}}-t_{\mathrm{sans}}}{t_{\mathrm{sans}}}
 $$
 
-Avec ces lectures arrondies, on trouve $15/120$, soit **environ $13\,\%$, de l’ordre des $15\,\%$ annoncés**.
+Avec ces lectures arrondies, on trouve $15/120$, soit $12{,}5\,\%$. Une hausse de $15\,\%$ correspondrait à une durée de $1{,}15\times120=138\,\mathrm{s}$ avec tartre. L’écart de $3\,\mathrm{s}$ avec la lecture représente moins d’un demi-carreau, puisque cinq carreaux séparent 100 et 150 s. **Le graphique est donc compatible avec la hausse d’environ $15\,\%$ annoncée.**
 
 La lecture des durées est arrondie. La conclusion physique est que le tartre ralentit l’élévation de température de l’eau. Le thermoplongeur fonctionne donc plus longtemps pour atteindre la même température de consigne.
 
@@ -457,7 +463,14 @@ L’estérification fait intervenir un acide carboxylique et un alcool. Le suivi
 La formule semi-développée, avec le groupe caractéristique encadré, s’écrit
 
 $$
-\mathrm{CH_3{-}}\boxed{\mathrm{C(=O){-}O}}\mathrm{{-}CH_2{-}C_6H_5}
+\mathrm{CH_3{-}}\boxed{\mathrm{C({=}O){-}O}}\mathrm{{-}CH_2{-}}\hspace{-1.25em}
+\begin{array}{c}
+\mathrm{HC{=}CH} \\[-0.18em]
+/\qquad\backslash \\[-0.15em]
+\phantom{\mathrm H}\mathrm{C}\hspace{2.55em}\mathrm{CH} \\[-0.18em]
+\backslash\!\!\backslash\hspace{1.65em}/\!\!/ \\[-0.18em]
+\mathrm{HC{-}CH}
+\end{array}
 $$
 
 Le fragment $\mathrm{C_6H_5}$ représente le cycle benzénique relié au $\mathrm{CH_2}$. La famille fonctionnelle est celle des **esters**.
@@ -634,7 +647,9 @@ Un **intermédiaire réactionnel** est une espèce formée lors d’une étape d
 
 #### Solution
 
-Dans l’annexe A2, on souligne **l’acide nitreux $\mathrm{HO{-}N{=}O}$**, produit à l’étape 1 et consommé à l’étape 2, puis **l’acide nitreux protoné $\mathrm{H_2O^{+}{-}N{=}O}$**, produit à l’étape 2 et consommé à l’étape 3.
+Pour les trois étapes de l’annexe A2, on souligne **l’acide nitreux $\mathrm{HO{-}N{=}O}$**, produit à l’étape 1 et consommé à l’étape 2, puis **l’acide nitreux protoné $\mathrm{H_2O^{+}{-}N{=}O}$**, produit à l’étape 2 et consommé à l’étape 3.
+
+Cette identification dépend du bilan considéré. Dans l’équation de la synthèse complète (p. 11), $\mathrm{HNO_2}$ figure parmi les réactifs. À cette échelle, les intermédiaires visibles sur l’annexe sont $\mathrm{H_2NO_2^+}$ et $\mathrm{NO^+}$, ce dernier étant formé à l’étape 3 puis consommé dans la suite de la synthèse.
 
 ### Q3
 
@@ -643,7 +658,7 @@ Dans l’annexe A2, on souligne **l’acide nitreux $\mathrm{HO{-}N{=}O}$**, pro
 
 #### Solution
 
-Le site **donneur** est l’oxygène chargé négativement sur la structure de l’ion nitrite donnée à l’étape 1. Il porte des doublets non liants et utilise l’un d’eux pour former une liaison. Le site **accepteur** est le proton $\mathrm H^+$, qui peut recevoir ce doublet.
+Le site **donneur** est l’oxygène chargé négativement sur la structure de l’ion nitrite donnée à l’étape 1. Il porte des doublets non liants et utilise l’un d’eux pour former une liaison. Le site **accepteur** est le proton $\mathrm H^+$, dont la lacune électronique est représentée par un rectangle vide sur l’annexe A2. Elle peut accueillir ce doublet.
 
 ### Q4
 
@@ -674,7 +689,7 @@ On reporte les flèches courbes suivantes sur les structures de l’annexe A2.
 
 #### Solution
 
-L’équation indique des coefficients stœchiométriques unitaires pour l’acide sulfanilique, le β-naphtol, l’acide nitreux et le colorant. L’acide nitreux est en excès. En utilisant $n=m/M$, on trouve environ $5{,}02\,\mathrm{mmol}$ d’acide sulfanilique et $4{,}99\,\mathrm{mmol}$ de β-naphtol. Ces valeurs intermédiaires montrent qu’avec les données nominales le β-naphtol fixe $x_{\max}$. Le mélange est pratiquement stœchiométrique.
+L’équation indique des coefficients stœchiométriques unitaires pour l’acide sulfanilique, le β-naphtol, l’acide nitreux et le colorant. L’acide nitreux est en excès. En utilisant $n=m/M$, on trouve environ $5{,}02\,\mathrm{mmol}$ d’acide sulfanilique et $4{,}99\,\mathrm{mmol}$ de β-naphtol. Ces valeurs intermédiaires montrent qu’avec les données nominales le β-naphtol fixe $x_{\max}$. L’acide sulfanilique et le β-naphtol sont donc en proportions pratiquement stœchiométriques.
 
 $$
 m_{\max} = \frac{m_{\beta\text{-naphtol}}}{M_{\beta\text{-naphtol}}}\,M_{\mathrm{colorant}}
@@ -682,7 +697,7 @@ $$
 
 Avec $M_{\mathrm{colorant}}=328{,}3\,\mathrm{g\,mol^{-1}}$, on obtient **$m_{\max}\simeq 1{,}64\,\mathrm{g}$**, soit environ $1{,}6\,\mathrm{g}$ à deux chiffres significatifs.
 
-À deux chiffres significatifs, les deux réactifs introduits en quantité finie donnent chacun $5{,}0\,\mathrm{mmol}$. Le calcul à chiffres de garde sert à désigner le réactif limitant pour les valeurs nominales. L’égalité apparente des valeurs arrondies explique que le résultat soit pratiquement celui d’un mélange stœchiométrique.
+À deux chiffres significatifs, l’acide sulfanilique et le β-naphtol donnent chacun $5{,}0\,\mathrm{mmol}$. Le calcul à chiffres de garde sert à désigner le réactif limitant pour les valeurs nominales. L’acide nitreux reste en excès.
 
 ### Q6
 
@@ -730,7 +745,7 @@ Au point d’équivalence d’un titrage, les réactifs ont été introduits dan
 La réaction de titrage est
 
 $$
-\mathrm{CH_3COOH\,(aq)}+\mathrm{HO^-\,(aq)} \longrightarrow \mathrm{CH_3COO^-\,(aq)}+\mathrm{H_2O\,(\ell)}
+\mathrm{CH_3COOH\,(aq)}+\mathrm{HO^-\,(aq)} \longrightarrow \mathrm{CH_3COO^-\,(aq)}+\mathrm{H_2O}\,(\ell)
 $$
 
 Les coefficients sont unitaires. À l’équivalence, si $C_{\mathrm d}$ est la concentration du vinaigre dilué,
@@ -812,7 +827,7 @@ Le quotient est sans unité. Ici, la distance à la référence est même infér
 
 ## Bilan
 
-- **Relier un capteur à la grandeur recherchée.** La loi des gaz parfaits explique la montée en pression. La loi hydrostatique convertit l’écart de pression en différence de hauteur. Le signe dépend de l’ordre des points et du choix de l’axe vertical.
+- **Relier un capteur à la grandeur recherchée.** La loi des gaz parfaits explique la montée en pression. La loi hydrostatique convertit l’écart de pression en différence de hauteur. Le point le plus bas est à la pression la plus élevée, quel que soit le sens de l’axe vertical.
 - **Traiter un circuit RC.** Écrire la maille dans la position effective de l’interrupteur. Lors d’un basculement, conserver la tension du condensateur à l’instant initial et vérifier la polarité de la tension lue. Le seuil du comparateur donne une durée de temporisation. La constante de temps est un paramètre du circuit que l’on peut estimer sur la décharge.
 - **Interpréter deux courbes de chauffage.** Fixer une même température cible pour comparer les durées, puis relier la durée à l’énergie à puissance constante.
 - **Suivre une transformation chimique.** Passer de la quantité du réactif dosé à l’avancement par l’équation. Calculer un temps de demi-réaction avec un niveau d’ordonnée, et une vitesse par la pente d’une tangente. Convertir ensuite le volume en litres pour une vitesse en $\mathrm{mol\,L^{-1}\,min^{-1}}$.

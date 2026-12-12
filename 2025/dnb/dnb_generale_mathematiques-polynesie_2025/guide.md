@@ -4,38 +4,36 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2025 — sujet de Polynésie (code 25GENMATPO1, durée 2 h 00, 100 points, 6 pages). Calculatrice autorisée avec mode examen activé (ou « type collège »), dictionnaire interdit. Dès que le sujet est remis, toutes les réponses doivent être justifiées (sauf indication contraire, notamment au QCM de l'exercice 3), et il faut laisser une trace de recherche même si le travail n'est pas terminé.
+Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2025 — sujet de Polynésie (code 25GENMATPO1, durée 2 h 00, 100 points, 6 pages). Calculatrice autorisée avec mode examen activé (ou sans mémoire, de « type collège »), dictionnaire interdit. Toutes les réponses doivent être justifiées (sauf pour le QCM de l'exercice 3 et la question 2a de l'exercice 4), et il faut laisser une trace de recherche même si le travail n'est pas terminé.
 
 **Découpage et notions mobilisées** — cinq exercices indépendants, à traiter dans l'ordre de son choix :
 
 - **Exercice 1 (20 points)** — statistiques et tableur : lecture d'une feuille de calcul, somme d'une plage (`=SOMME(...)`), proportion, moyenne pondérée, coefficient multiplicateur d'une augmentation en pourcentage ;
-- **Exercice 2 (22 points)** — géométrie dans le plan : somme de longueurs, théorème de Pythagore, sinus dans le triangle rectangle, théorème de Thalès et réciproque (parallélisme), périmètre, relation distance = vitesse × temps ;
+- **Exercice 2 (22 points)** — géométrie dans le plan : somme de longueurs, théorème de Pythagore, sinus dans le triangle rectangle, parallélisme, théorème de Thalès, périmètre, relation distance = vitesse × temps ;
 - **Exercice 3 (20 points)** — QCM (une seule réponse exacte, aucune justification) : puissance, décomposition en produit de facteurs premiers, aire du rectangle, lecture de figure (expression littérale), translation ;
 - **Exercice 4 (20 points)** — programme de calcul et fonction affine : vérification, expression littérale, double distributivité, représentation graphique d'une fonction affine, image, équation du premier degré ;
 - **Exercice 5 (18 points)** — partie A : probabilités avec un dé équilibré à 12 faces (équiprobabilité) ; partie B : algorithmique par blocs (type Scratch), variables, nombre aléatoire, affichage.
 
-**Difficulté et gestion du temps** : 2 h pour 100 points, soit environ 24 minutes par exercice en moyenne. L'exercice 3 (QCM) se traite rapidement (environ 10 minutes) et rapporte des points sûrs. L'exercice 4 est entièrement calculable sans figure (sauf la nature des courbes de la Q3a, que l'on caractérise par des points). L'exercice 2 enchaîne des résultats qui se réutilisent (DB, puis AD, puis l'angle, puis Thalès). **Questions abordables à ne pas laisser passer** : tout l'exercice 3 sauf les figures, tout l'exercice 4, tout l'exercice 5, les Q1 à Q3 de l'exercice 2, les questions de méthode de l'exercice 1 (formule de la cellule H2).
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs documents sont des images non lisibles (la feuille de calcul de l'exercice 1, la figure de l'exercice 2, les figures des questions 4 et 5 de l'exercice 3, les trois représentations graphiques de la question 3a de l'exercice 4, la photo du dé et le programme Scratch de l'exercice 5). Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; rien n'est inventé (limite détaillée dans la revue).
+**Difficulté et gestion du temps** : 2 h pour 100 points, soit environ 24 minutes par exercice en moyenne. L'exercice 3 (QCM) se traite rapidement (environ 10 minutes). L'exercice 4 est entièrement calculable sans figure (sauf la nature des courbes de la Q3a, que l'on caractérise par des points). Dans l'exercice 2, DB sert à calculer AD et le parallélisme permet ensuite d'appliquer le théorème de Thalès. **Questions abordables à ne pas laisser passer** : le QCM de l'exercice 3, tout l'exercice 4, tout l'exercice 5, les Q1 à Q3 de l'exercice 2, les questions de méthode de l'exercice 1 (formule de la cellule H2).
 
 ## Exercice 1 (20 points) — statistiques et tableur
 
-Cette partie travaille sur une feuille de calcul donnant la répartition par âge des inscrits à l'escalade. **Rappel de cours** : dans un tableur, `=SOMME(plage)` additionne toutes les cellules de la plage ; une proportion s'obtient en divisant l'effectif favorable par l'effectif total ; la moyenne d'une série pondérée vaut $\bar{x} = \frac{\sum x_i n_i}{\sum n_i}$ ; augmenter une quantité de $t\,\%$ revient à la multiplier par $1 + \frac{t}{100}$.
+Cette partie travaille sur une feuille de calcul donnant la répartition par âge des inscrits à l'escalade. **Rappel de cours** : dans un tableur, `=SOMME(plage)` additionne toutes les cellules de la plage ; une proportion s'obtient en divisant l'effectif favorable par l'effectif total ; pour calculer une moyenne pondérée, on additionne les produits de chaque valeur par son effectif et on divise par l'effectif total ; augmenter une quantité de $t\,\%$ revient à la multiplier par $1 + \frac{t}{100}$.
 
 ### Q1
 > [!INDICATION]
 > Dans le tableau de la feuille de calcul, quelle ligne ou quelle colonne correspond à l'âge 12 ans ?
 
 > [!INDICATION]
-> L'effectif cherché est la valeur située à l'intersection de la ligne « âge » et de la colonne « effectif » pour 12 ans.
+> Lis la ligne « Effectif » dans la colonne qui porte l'âge de 12 ans.
 
 #### Solution
 
-**Méthode** : dans le tableau, repérer la colonne (ou la cellule) correspondant à l'âge 12 ans, puis y lire l'effectif des élèves de 12 ans.
-
-**Limite de la source** : cette valeur n'est lisible que sur la feuille de calcul du sujet original (image) ; elle n'est pas déductible du texte seul et n'est pas inventée ici.
+L'âge de 12 ans figure en D1. On lit en D2 que **8 élèves** de 12 ans sont inscrits à l'escalade.
 
 ### Q2
 > [!INDICATION]
@@ -48,9 +46,12 @@ Cette partie travaille sur une feuille de calcul donnant la répartition par âg
 
 Le nombre total d'inscrits est la somme de tous les effectifs du tableau :
 
-$$N = \sum \text{effectifs par âge}$$
-
-**Limite de la source** : la valeur numérique de $N$ se lit (ou se calcule) sur le tableur du sujet (image) ; elle n'est pas déductible du texte seul et n'est pas inventée ici.
+$$
+\begin{aligned}
+N &= 1 + 3 + 8 + 12 + 4 + 2\\
+&= \boxed{30}.
+\end{aligned}
+$$
 
 ### Q3
 > [!INDICATION]
@@ -78,22 +79,30 @@ La cellule H2 est située en ligne 2, juste après les cellules contenant les ef
 
 #### Solution
 
-**Méthode** : calculer la proportion d'inscrits âgés de 14 ans ou plus, soit $\frac{\text{effectif des 14 ans ou plus}}{N}$, et la comparer à $\frac{1}{5}$. Le professeur a raison si et seulement si cette proportion vaut exactement $\frac{1}{5}$ (20 %).
+Il y a 4 élèves de 14 ans et 2 de 15 ans, soit $4 + 2 = 6$ élèves de 14 ans ou plus. Leur proportion est $\frac{6}{30} = \frac{1}{5}$.
 
-**Limite de la source** : les effectifs nécessaires ne sont lisibles que sur le tableur (image) ; la conclusion numérique n'est pas déductible du texte seul et n'est pas inventée ici.
+**Oui, le professeur a raison.**
 
 ### Q5
 > [!INDICATION]
-> Rappel : la moyenne d'une série pondérée vaut $\frac{\sum (\text{valeur} \times \text{effectif})}{\text{effectif total}}$. Ici, la « valeur » est l'âge.
+> Pour la somme des âges, combien de fois faut-il compter chaque âge ? Utilise les effectifs de la ligne 2.
 
 > [!INDICATION]
 > Calculer la moyenne des âges de cette année, puis la comparer à 13 (moyenne de l'an dernier) : a-t-elle augmenté ?
 
 #### Solution
 
-**Méthode** : calculer la moyenne des âges des inscrits cette année, soit $\bar{a} = \frac{\sum (\text{âge} \times \text{effectif})}{N}$, puis la comparer à 13 ans : la moyenne a augmenté si et seulement si $\bar{a} > 13$.
+On multiplie chaque âge par l'effectif correspondant, puis on divise la somme de ces produits par le nombre total d'inscrits.
 
-**Limite de la source** : le calcul se fait à partir des effectifs du tableur (image) ; la conclusion numérique n'est pas déductible du texte seul et n'est pas inventée ici.
+$$
+\begin{aligned}
+\bar{a} &= \frac{10 \times 1 + 11 \times 3 + 12 \times 8 + 13 \times 12 + 14 \times 4 + 15 \times 2}{30}\\
+&= \frac{381}{30}\\
+&= \boxed{12{,}7 \text{ ans}}.
+\end{aligned}
+$$
+
+**Non, la moyenne a diminué**, puisqu'elle était de 13 ans l'an dernier.
 
 ### Q6
 > [!INDICATION]
@@ -106,24 +115,32 @@ La cellule H2 est située en ligne 2, juste après les cellules contenant les ef
 
 Une hausse de 10 % revient à multiplier par $1 + \frac{10}{100} = 1{,}10$ :
 
-$$N' = 1{,}10 \times N$$
+$$
+\begin{aligned}
+N' &= 1{,}10 \times N\\
+&= 1{,}10 \times 30\\
+&= \boxed{33}.
+\end{aligned}
+$$
 
-Le nombre d'élèves inscrits l'année prochaine est donc $1{,}10 \times N$ (arrondi à l'unité près si nécessaire, puisqu'il s'agit d'un effectif), où $N$ est le nombre total d'inscrits (question 2).
-
-**Limite de la source** : la valeur numérique dépend de $N$, lu sur le tableur (image) ; elle n'est pas inventée ici.
+L'association prévoit donc **33 inscrits** l'année prochaine.
 
 > [!METHODE]
 > Coefficient multiplicateur d'une évolution de $t\,\%$ : augmentation → $1 + \frac{t}{100}$, réduction → $1 - \frac{t}{100}$.
 
 ## Exercice 2 (22 points) — le jardin botanique
 
-Le jardin botanique est représenté par le quadrilatère ABCD, avec $AB = 500$ m, $BE = 250$ m, $DE = 750$ m, et les segments [AC] et [BD] qui se coupent en E. **Rappel de cours** : théorème de Pythagore ($hypoténuse^2 = \text{côtés}^2$) dans un triangle rectangle ; dans un triangle rectangle, $\sin(\text{angle}) = \frac{\text{côté opposé}}{\text{hypoténuse}}$ ; théorème de Thalès et sa réciproque dans la configuration de deux triangles de sommet commun (points alignés de part et d'autre du sommet) ; si la vitesse est constante, $d = v \times t$.
+Le jardin botanique est représenté par le quadrilatère ABCD, avec $AB = 500$ m, $BE = 250$ m, $DE = 750$ m, et les segments [AC] et [BD] qui se coupent en E.
+
+**Rappel de cours** — Dans un triangle rectangle, le carré de la longueur de l'hypoténuse est la somme des carrés des longueurs des deux autres côtés. Le sinus d'un angle aigu est le quotient de la longueur du côté opposé par celle de l'hypoténuse. Pour la question 4, on utilisera les angles droits codés, puis le théorème de Thalès. La distance parcourue est $d = v \times t$, où $v$ est la vitesse moyenne.
 
 ### Q1
 > [!INDICATION]
 > Le point E appartient au segment [BD] : comment exprimer DB à partir de DE et EB ?
 
 #### Solution
+
+Comme E appartient au segment [BD], on peut additionner les longueurs DE et EB.
 
 $$
 \begin{aligned}
@@ -154,12 +171,17 @@ AD^2 &= DB^2 - AB^2\\
 \end{aligned}
 $$
 
-$$AD = \sqrt{750\,000} \approx 866{,}03$$
+$$
+\begin{aligned}
+AD &= \sqrt{750\,000}\\
+&\approx 866{,}03 \text{ m}.
+\end{aligned}
+$$
 
 **La longueur AD, arrondie au mètre, est $\boxed{866 \text{ m}}$.**
 
 > [!METHODE]
-> Pythagore « à l'envers » : connaissant l'hypoténuse et un côté, le côté manquant s'obtient par différence de carrés, puis racine carrée.
+> Pour calculer la longueur d'un côté de l'angle droit, on soustrait du carré de l'hypoténuse le carré du côté connu, puis on prend la racine carrée.
 
 ### Q3a
 > [!INDICATION]
@@ -181,7 +203,7 @@ $$
 $$
 
 > [!PIEGE]
-> $\sin = \frac{\text{opposé}}{\text{hypoténuse}}$ ; ne pas confondre avec le cosinus ($\frac{\text{adjacent}}{\text{hypoténuse}}$).
+> Pour le sinus d'un angle aigu, on divise la longueur du côté opposé par celle de l'hypoténuse. Pour le cosinus, on utilise le côté adjacent à la place du côté opposé.
 
 ### Q3b
 > [!INDICATION]
@@ -189,41 +211,32 @@ $$
 
 #### Solution
 
-On sait que $\sin(30°) = 0{,}5$ (ou calculatrice : $\sin^{-1}(0{,}5) = 30°$) :
+Dans le triangle ABE rectangle en E, l'angle $\widehat{EAB}$ est aigu. Son sinus vaut $0{,}5$ d'après la question 3a. Avec la calculatrice en mode degrés, on obtient
 
 $$
-\widehat{EAB} = \boxed{30°}
+\begin{aligned}
+\widehat{EAB} &= \sin^{-1}(0{,}5)\\
+&= \boxed{30^\circ}.
+\end{aligned}
 $$
 
 ### Q4a
 > [!INDICATION]
-> Les points A, E, C sont alignés et les points B, E, D sont alignés : quels rapports peut-on écrire en E dans les triangles ABE et CDE ?
+> Quels angles droits sont codés aux sommets A et D ?
 
 > [!INDICATION]
-> Calculer $\frac{BE}{DE}$ ; la figure donne le même rapport sur [AC]. Quelle conclusion tire la réciproque du théorème de Thalès ?
+> Quelle propriété s'applique à deux droites perpendiculaires à une même droite ?
 
 #### Solution
 
-On calcule le rapport en E sur [BD] :
+Les angles droits codés en A et en D indiquent que $(AB) \perp (AD)$ et $(DC) \perp (AD)$. Deux droites perpendiculaires à une même droite sont parallèles. On en déduit que
 
 $$
-\frac{BE}{DE} = \frac{250}{750} = \frac{1}{3}
-$$
-
-La figure montre que E partage [AC] dans le même rapport :
-
-$$
-\frac{AE}{CE} = \frac{1}{3}
-$$
-
-Les triangles ABE et CDE ont un sommet commun E et $\frac{AE}{CE} = \frac{BE}{DE}$ : d'après la **réciproque du théorème de Thalès** :
-
-$$
-\boxed{\text{Les droites (AB) et (DC) sont parallèles.}}
+\boxed{(AB) \parallel (DC)}.
 $$
 
 > [!METHODE]
-> Réciproque de Thalès : si deux droites coupent deux sécantes en un même point E avec des rapports égaux, alors elles sont parallèles.
+> Sur une figure qui n'est pas à l'échelle, on utilise les codages et les données de l'énoncé. Mesurer des segments sur le dessin ne permet pas de prouver une égalité de rapports.
 
 ### Q4b
 > [!INDICATION]
@@ -231,7 +244,7 @@ $$
 
 #### Solution
 
-D'après le **théorème de Thalès** :
+Les points A, E, C sont alignés, de même que B, E, D. D'après la question 4a, $(AB) \parallel (DC)$. On applique donc le **théorème de Thalès** aux triangles EAB et ECD.
 
 $$
 \begin{aligned}
@@ -248,7 +261,7 @@ $$
 > « Faire le tour du jardin » signifie parcourir quel périmètre ? Ensuite, quelle relation lie distance, vitesse et temps ?
 
 > [!INDICATION]
-> Convertir le temps obtenu en secondes (ou comparer directement à 3 600 s = 1 h) avant de conclure.
+> La durée obtenue est en secondes. À combien de secondes correspond une heure ?
 
 #### Solution
 
@@ -257,8 +270,8 @@ Le piéton parcourt le périmètre du quadrilatère ABCD :
 $$
 \begin{aligned}
 P &= AB + BC + CD + DA\\
-&= 500 + 1\,323 + 1\,500 + 866\\
-&= 4\,189 \text{ m}.
+&\approx 500 + 1\,323 + 1\,500 + 866\\
+&\approx 4\,189 \text{ m}.
 \end{aligned}
 $$
 
@@ -267,23 +280,19 @@ La durée vaut la distance divisée par la vitesse moyenne :
 $$
 \begin{aligned}
 t &= \frac{P}{v}\\
-&= \frac{4\,189}{1{,}1}\\
+&\approx \frac{4\,189}{1{,}1}\\
 &\approx 3\,808 \text{ s}.
 \end{aligned}
 $$
 
-Une heure vaut $3\,600$ s. Comme $3\,808 > 3\,600$ (soit environ 1 h 3 min 28 s) :
-
-$$
-\boxed{\text{Non, le temps mis n'est pas inférieur à une heure (environ } 3\,808 \text{ s).}}$$
-$$
+Une heure vaut $3\,600$ s. Comme $3\,808 > 3\,600$, **le tour du jardin prend plus d'une heure**, environ 1 h 3 min 28 s.
 
 > [!PIEGE]
-> Ne pas comparer 3 808 à 60 : 1 h = 3 600 s, pas 60 s. Convertir dans la même unité avant de conclure.
+> La vitesse est en mètres par seconde. Pour comparer la durée du tour à une heure, exprime les deux durées dans la même unité.
 
 ## Exercice 3 (20 points) — questionnaire à choix multiple
 
-Une seule réponse est exacte par question ; aucune justification n'est demandée. **Rappel de cours** : le carré d'un nombre négatif est positif ; décomposition en produit de facteurs premiers (on divise par les premiers nombres premiers) ; aire d'un rectangle = longueur × largeur ; une translation déplace chaque point d'un même vecteur (l'image a mêmes dimensions).
+Une seule réponse est exacte par question ; aucune justification n'est demandée. **Rappel de cours** : le carré d'un nombre négatif est positif ; décomposition en produit de facteurs premiers (on divise par les premiers nombres premiers) ; aire d'un rectangle = longueur × largeur ; une translation déplace tous les points dans la même direction, dans le même sens et sur la même distance.
 
 ### Q1
 > [!INDICATION]
@@ -299,18 +308,22 @@ $$
 
 ### Q2
 > [!INDICATION]
-> Décomposer 360 en produit de facteurs premiers : diviser par 2, puis 3, puis 5.
+> Diviser successivement par 2, puis par 3 et par 5, en répétant chaque division tant qu'elle donne un quotient entier.
 
 > [!INDICATION]
 > Écrire le résultat avec des puissances, puis comparer aux quatre propositions.
 
 #### Solution
 
-$360 = 36 \times 10 = (2^2 \times 3^2) \times (2 \times 5) = 2^3 \times 3^2 \times 5 = 8 \times 9 \times 5$. La seule proposition égale à $2^3 \times 3^2 \times 5$ est la B (A et D valent $180$, C vaut $252$).
+$$
+\begin{aligned}
+360 &= 36 \times 10\\
+&= (2^2 \times 3^2) \times (2 \times 5)\\
+&= \boxed{2^3 \times 3^2 \times 5}.
+\end{aligned}
+$$
 
-$$
-\boxed{\text{Réponse B : } 8 \times 3^2 \times 5.}$$
-$$
+**Réponse D.** Les produits A et B valent aussi 360, mais 9 dans A et 8 dans B ne sont pas premiers. Le produit C vaut 504.
 
 ### Q3
 > [!INDICATION]
@@ -319,38 +332,56 @@ $$
 #### Solution
 
 $$
-L = \frac{\mathcal{A}}{l} = \frac{135}{3} = 45 \text{ cm}
+\begin{aligned}
+L &= \frac{\mathcal{A}}{l}\\
+&= \frac{135}{3}\\
+&= 45 \text{ cm}.
+\end{aligned}
 $$
 
 $$
-\boxed{\text{Réponse B : 45 cm.}}$$
+\boxed{\text{Réponse B : 45 cm.}}
 $$
 
 ### Q4
 > [!INDICATION]
-> Sur la figure, quelles longueurs sont exprimées en fonction de $x$ le long du segment contenant [BG] ?
+> Qu'indiquent les mêmes marques sur les segments [BD] et [DE] ?
 
 > [!INDICATION]
-> Exprimer [BG] comme somme ou différence de ces longueurs, puis identifier la proposition.
+> Les points B, D, E et G sont alignés dans cet ordre. Additionne les longueurs des trois segments successifs.
 
 #### Solution
 
-**Limite de la source** : la figure donnant le segment [BG] et les longueurs codées en fonction de $x$ est une image non lisible dans l'extraction textuelle. **Méthode** : sur la figure, exprimer la longueur [BG] en fonction de $x$ (somme ou différence des segments exprimés avec $x$), puis identifier l'expression proposée qui convient. La lettre exacte ne se déduit pas du texte seul et n'est pas inventée ici.
+Les marques indiquent que $DE = BD = x$. On lit aussi $EG = 3$. Ainsi,
+
+$$
+\begin{aligned}
+BG &= BD + DE + EG\\
+&= x + x + 3\\
+&= \boxed{2x + 3}.
+\end{aligned}
+$$
+
+**Réponse D.**
 
 ### Q5
 > [!INDICATION]
-> L'image d'une figure par une translation a les mêmes dimensions : quels rectangles du pavage sont identiques à GFHI ?
+> Pour aller de D à M, combien de colonnes et de lignes faut-il parcourir, et dans quel sens ?
 
 > [!INDICATION]
-> La translation transforme D en M : de quel vecteur décale-t-on GFHI ? Quel rectangle occupe alors cette position dans le pavage de neuf rectangles ?
+> Applique le même déplacement à chacun des sommets G, F, H et I.
 
 #### Solution
 
-**Limite de la source** : la figure du rectangle ADCB partagé en neuf rectangles identiques est une image non lisible dans l'extraction textuelle. **Méthode** : l'image d'une figure par une translation est une figure de mêmes dimensions, déplacée du vecteur qui transforme D en M ; parmi les neuf rectangles identiques, c'est celui qui occupe la position de GFHI une fois glissé de D vers M. La lettre exacte ne se déduit pas du texte seul et n'est pas inventée ici.
+Pour aller de D à M, on se déplace d'une colonne vers la gauche et de deux lignes vers le bas. Par ce même déplacement, G devient K, F devient B, H devient O et I devient L.
+
+**Réponse C.** L'image de GFHI est le rectangle **KBOL**.
 
 ## Exercice 4 (20 points) — programme de calcul et fonction affine
 
-Programme de calcul : nombre de départ → ajouter 4 → soustraire 2 → multiplier les deux résultats → soustraire le carré du nombre de départ. **Rappel de cours** : double distributivité $(a+b)(c+d) = ac + ad + bc + bd$ ; une fonction affine $f(x) = ax + b$ a pour courbe représentative une droite de coefficient directeur $a$ et d'ordonnée à l'origine $b$ ; pour résoudre une équation, on isole l'inconnue par des opérations identiques des deux côtés.
+À partir du même nombre de départ, on ajoute 4 d'un côté et on soustrait 2 de l'autre. On multiplie les deux résultats, puis on soustrait le carré du nombre de départ.
+
+**Rappel de cours** : double distributivité $(a+b)(c+d) = ac + ad + bc + bd$ ; une fonction affine $f(x) = ax + b$ a pour courbe représentative une droite de coefficient directeur $a$ et d'ordonnée à l'origine $b$ ; pour résoudre une équation, on isole l'inconnue par des opérations identiques des deux côtés.
 
 ### Q1
 > [!INDICATION]
@@ -373,14 +404,14 @@ $$
 > Traduire le programme en expression littérale : quelles opérations, dans quel ordre, avec $x$ comme nombre de départ ?
 
 > [!INDICATION]
-> Attention : on multiplie les résultats de « ajouter 4 » et « soustraire 2 », puis on soustrait le carré de $x$ (et pas 2x).
+> Quelles parenthèses faut-il écrire pour multiplier les deux résultats ? Comment note-t-on le carré du nombre de départ ?
 
 #### Solution
 
 Le programme calcule $(x + 4) \times (x - 2)$, puis soustrait $x^2$ :
 
 $$
-\boxed{\text{Expression C : } (x + 4) \times (x - 2) - x^2.}$$
+\boxed{\text{Expression C : } (x + 4) \times (x - 2) - x^2.}
 $$
 
 ### Q2b
@@ -404,16 +435,18 @@ $$
 > $f(x) = 2x - 8$ : quelle est la forme de la courbe représentative d'une fonction affine ? Son coefficient directeur et son ordonnée à l'origine ?
 
 > [!INDICATION]
-> Quels points remarquables fait passer cette droite ? Calculer $f(0)$ et $f(4)$.
+> Par quels points remarquables passe cette droite ? Calculer $f(0)$ et $f(4)$.
 
 #### Solution
 
-$f$ est affine : sa représentation graphique est une **droite**, de coefficient directeur $2$ et d'ordonnée à l'origine $-8$. Elle passe par $(0 ; -8)$ (car $f(0) = -8$) et $(4 ; 0)$ (car $f(4) = 0$).
+$f$ est affine : sa représentation graphique est une **droite**, de coefficient directeur $2$ et d'ordonnée à l'origine $-8$.
+
+Elle passe par $(0 ; -8)$ (car $f(0) = -8$) et $(4 ; 0)$ (car $f(4) = 0$).
 
 - La représentation n°1 n'est pas une droite (c'est une courbe) : ce ne peut pas être la courbe de $f$.
-- La représentation n°2 est une droite, mais ce n'est pas celle qui passe par $(0 ; -8)$ et $(4 ; 0)$.
+- La droite n°2 coupe l'axe des abscisses en $(-4\,; 0)$, alors que la droite représentant $f$ le coupe en $(4\,; 0)$.
 
-C'est donc bien la représentation n°3. (Les trois représentations sont des images ; le critère décisif — droite passant par $(0 ; -8)$ et $(4 ; 0)$ — est déductible du texte.)
+C'est donc bien la représentation n°3.
 
 > [!PIEGE]
 > Une fonction affine a toujours une droite pour courbe : écarter d'abord toute représentation qui n'est pas une droite.
@@ -446,21 +479,21 @@ $$
 
 ## Exercice 5 (18 points) — probabilités et simulation
 
-**Partie A (questions 1 à 3)** : Tom lance un dé équilibré à 12 faces numérotées de 1 à 12. **Rappel de cours** : si toutes les issues sont équiprobables, $P(\text{événement}) = \frac{\text{nombre d'issues favorables}}{\text{nombre total d'issues}}$. **Partie B (questions 4 et 5)** : simulation de deux lancers par un bloc de type Scratch. **Rappel de cours** : un bloc « nombre aléatoire entre 1 et 12 » renvoie un entier au hasard parmi 1, 2, …, 12 ; une variable sert à mémoriser une valeur (résultat d'un dé, somme) ; le programme affiche la somme calculée.
+**Partie A (questions 1 à 3)** : Tom lance un dé équilibré à 12 faces numérotées de 1 à 12. **Rappel de cours** : si toutes les issues sont équiprobables, $P(\text{événement}) = \frac{\text{nombre d'issues favorables}}{\text{nombre total d'issues}}$.
 
-### Q1
+### Q1 — Partie A
 > [!INDICATION]
 > Le dé est équilibré et a 12 faces : combien d'issues, et sont-elles équiprobables ?
 
 #### Solution
 
-Les 12 issues sont **équiprobables** (dé équilibré), donc :
+Les 12 issues sont **équiprobables** (dé équilibré) et une seule face porte le numéro 4. On obtient donc
 
 $$
-\boxed{P(\text{« obtenir 4 »}) = \frac{1}{12}.}$$
+\boxed{P(\text{obtenir 4}) = \frac{1}{12}.}
 $$
 
-### Q2
+### Q2 — Partie A
 > [!INDICATION]
 > Quels numéros, entre 1 et 12, sont pairs ? Combien d'issues favorables ?
 
@@ -470,17 +503,17 @@ Les résultats pairs sont 2, 4, 6, 8, 10 et 12 : 6 issues sur 12.
 
 $$
 \begin{aligned}
-P(\text{« nombre pair »}) &= \frac{6}{12}\\
+P(\text{nombre pair}) &= \frac{6}{12}\\
 &= \boxed{\frac{1}{2}}.
 \end{aligned}
 $$
 
-### Q3
+### Q3 — Partie A
 > [!INDICATION]
 > Quels numéros entre 1 et 12 sont des multiples de 3 ? Combien d'issues favorables ?
 
 > [!INDICATION]
-> Comparer la probabilité obtenue à 0,3 (comparer $\frac{1}{3}$ et $\frac{3}{10}$, ou passer en décimal).
+> Écris $0{,}3$ sous forme de fraction, puis ramène les deux fractions au même dénominateur pour les comparer.
 
 #### Solution
 
@@ -488,41 +521,37 @@ Les multiples de 3 entre 1 et 12 sont 3, 6, 9 et 12 : 4 issues sur 12.
 
 $$
 \begin{aligned}
-P(\text{« multiple de 3 »}) &= \frac{4}{12}\\
+P(\text{multiple de 3}) &= \frac{4}{12}\\
 &= \frac{1}{3}\\
 &\approx 0{,}333.
 \end{aligned}
 $$
 
-Or $0{,}333 > 0{,}3$ :
-
-$$
-\boxed{\text{Oui, Tom a raison : } P = \frac{1}{3} \approx 0{,}33 > 0{,}3.}$$
-$$
+Comme $\frac{1}{3} = \frac{10}{30}$ et $0{,}3 = \frac{9}{30}$, la probabilité d'obtenir un multiple de 3 est strictement supérieure à $0{,}3$. **Oui, Tom a raison.**
 
 > [!PIEGE]
-> Ne pas conclure « 4/12 < 0,3 » sans calcul : $\frac{1}{3} = 0{,}333\ldots > 0{,}3$. Comparer en passant au même dénominateur ou en décimal.
+> Si deux fractions ont des dénominateurs différents, la comparaison des seuls numérateurs ne suffit pas.
 
-### Q4 — Partie B, question 1 (compléter le bloc « Lancer »)
+### Q1 — Partie B (compléter le bloc « Lancer »)
 > [!INDICATION]
-> La ligne 1 initialise le dé n°1. Que doit faire la ligne 2 pour tirer le second dé ? Et la ligne 3 pour calculer la somme ? Et la ligne 4 pour communiquer le résultat ?
+> À la ligne 1, on définit le bloc « Lancer ». Quelles sont les valeurs minimale et maximale que peut prendre chacun des deux dés ?
 
 > [!INDICATION]
-> Utilise les blocs « mettre ... à ... », « nombre aléatoire entre 1 et 12 », l'addition des deux variables, et un bloc d'affichage.
+> Quelles variables faut-il additionner pour que « Résultat » contienne la somme des deux dés ?
 
 #### Solution
 
-La ligne 1 du bloc « Lancer » initialise le dé n°1 (nombre aléatoire entre 1 et 12). Les lignes 2, 3 et 4 complétées sont :
+Les lignes 2 et 3 simulent chacune le lancer d'un dé à 12 faces. La ligne 4 enregistre la somme des deux valeurs obtenues.
 
-- ligne 2 : mettre « dé n°2 » à (nombre aléatoire entre 1 et 12) ;
-- ligne 3 : mettre « somme » à (« dé n°1 » + « dé n°2 ») ;
-- ligne 4 : afficher « somme ».
+```text
+2  mettre Dé 1 à (nombre aléatoire entre 1 et 12)
+3  mettre Dé 2 à (nombre aléatoire entre 1 et 12)
+4  mettre Résultat à (Dé 1 + Dé 2)
+```
 
-(La formulation exacte des blocs se lit sur le programme image du sujet ; la structure — tirage du second dé, calcul de la somme, affichage — est déduite du texte de l'énoncé.)
-
-### Q5 — Partie B, question 2 (lecture du programme)
+### Q2 — Partie B (lecture du programme)
 > [!INDICATION]
-> On applique le bloc « Lancer » avec dé n°1 = 8 et dé n°2 = 3 : que vaut la variable « somme » à la ligne 3, et que fait afficher le programme ?
+> Que vaut la variable « Résultat » à la fin du bloc « Lancer » ? Quel message le programme choisit-il après avoir testé si cette valeur est supérieure à 6 ?
 
 #### Solution
 
@@ -532,20 +561,18 @@ $$
 8 + 3 = \boxed{11}
 $$
 
-**Le programme affiche 11.**
+La variable « Résultat » vaut 11. Comme $11 > 6$, la condition est vraie. Le programme affiche **« Gagné ! » pendant 2 secondes**.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- **Statistiques et tableur (exercice 1)** : somme d'une plage avec `=SOMME(...)` ; proportion = $\frac{\text{favorable}}{\text{total}}$ ; moyenne pondérée $\bar{x} = \frac{\sum x_i n_i}{N}$ ; coefficient multiplicateur d'une évolution de $t\,\%$ : $1 \pm \frac{t}{100}$.
-- **Géométrie (exercice 2)** : $DB = DE + EB$ (E sur [BD]) ; Pythagore dans le triangle rectangle en A ; sinus = $\frac{\text{opposé}}{\text{hypoténuse}}$ ; réciproque de Thalès (rapports égaux en E → droites parallèles) puis théorème de Thalès ($CD = AB \times \frac{DE}{BE}$) ; durée = $\frac{\text{distance}}{\text{vitesse}}$, avec 1 h = 3 600 s.
-- **QCM (exercice 3)** : $(-a)^2 = a^2$ ; décomposition en facteurs premiers ; aire du rectangle ; lecture de figure ; translation (image de mêmes dimensions, déplacée du vecteur donné).
+- **Statistiques et tableur (exercice 1)** : somme d'une plage avec `=SOMME(...)` ; proportion = $\frac{\text{favorable}}{\text{total}}$ ; moyenne pondérée = $\frac{\text{somme des produits (valeur} \times \text{effectif)}}{\text{effectif total}}$ ; coefficient multiplicateur d'une évolution de $t\,\%$ : $1 \pm \frac{t}{100}$.
+- **Géométrie (exercice 2)** : $DB = DE + EB$ (E sur [BD]) ; Pythagore dans le triangle rectangle en A ; sinus = $\frac{\text{opposé}}{\text{hypoténuse}}$ ; parallélisme de deux droites perpendiculaires à une même droite puis théorème de Thalès ($CD = AB \times \frac{DE}{BE}$) ; durée = $\frac{\text{distance}}{\text{vitesse}}$, avec 1 h = 3 600 s.
+- **QCM (exercice 3)** : $(-a)^2 = a^2$ ; décomposition en facteurs premiers ; aire du rectangle ; lecture de figure ; translation (même déplacement pour chaque sommet).
 - **Programme de calcul et fonction affine (exercice 4)** : traduire un programme en expression littérale ; double distributivité ; $(x+4)(x-2) - x^2 = 2x - 8$ ; une fonction affine a une droite pour courbe (points $(0 ; -8)$ et $(4 ; 0)$ ici) ; résoudre $2x - 8 = 100$.
-- **Probabilités et Scratch (exercice 5)** : équiprobabilité → $P = \frac{\text{favorables}}{\text{total}}$ (dé à 12 faces : $\frac{1}{12}$, $\frac{6}{12}$, $\frac{4}{12}$) ; bloc « Lancer » : deux tirages aléatoires, somme, affichage.
+- **Probabilités et Scratch (exercice 5)** : équiprobabilité → $P = \frac{\text{favorables}}{\text{total}}$ (dé à 12 faces : $\frac{1}{12}$, $\frac{6}{12}$, $\frac{4}{12}$). Le bloc « Lancer » mémorise la somme des deux tirages dans « Résultat ». Le programme principal compare cette somme à 6 pour choisir le message à afficher.
 
-**Pré-requis à revoir** : théorème de Pythagore et trigonométrie dans le triangle rectangle ; théorème de Thalès et réciproque ; double distributivité et équations du premier degré ; probabilités sur une expérience équiprobable ; lecture et complétion d'un programme par blocs.
+**Prérequis à revoir** : théorème de Pythagore et trigonométrie dans le triangle rectangle ; perpendicularité, parallélisme et théorème de Thalès ; double distributivité et équations du premier degré ; probabilités sur une expérience équiprobable ; lecture et complétion d'un programme par blocs.
 
-**Questions classiques transposables à d'autres sujets** : Q3 de l'exercice 2 (Pythagore « à l'envers » et sinus), Q4 de l'exercice 2 (Thalès et réciproque), Q5 de l'exercice 2 (périmètre et conversion d'unités de durée), Q2b et Q4 de l'exercice 4 (développement et équation), partie A de l'exercice 5 (probabilités sur un dé équilibré).
-
-**Limites** : les questions appuyées sur des images non OCRisées (feuille de calcul de l'exercice 1, figure de l'exercice 2, figures de l'exercice 3 Q4/Q5, représentations de l'exercice 4 Q3a, photo du dé et blocs Scratch de l'exercice 5) ont été traitées par la méthode, avec les réponses déductibles du texte ; aucune valeur lisible seulement sur une image n'a été inventée (voir la revue).
+**Questions classiques transposables à d'autres sujets** : Q2 et Q3 de l'exercice 2 (Pythagore, puis sinus), Q4 de l'exercice 2 (parallélisme et théorème de Thalès), Q5 de l'exercice 2 (périmètre et conversion d'unités de durée), Q2b et Q4 de l'exercice 4 (développement et équation), partie A de l'exercice 5 (probabilités sur un dé équilibré).

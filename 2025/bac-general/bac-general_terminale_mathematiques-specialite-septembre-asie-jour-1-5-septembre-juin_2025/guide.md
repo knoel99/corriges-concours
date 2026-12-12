@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) (septembre) — Asie jour 1 5 septembre juin 2025 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Asie, jour 1, 5 septembre 2025 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -148,13 +150,16 @@ L’aire vaut **$\frac14-\frac{3\mathrm e^{-2}}4$ unité d’aire**. **L’affir
 
 #### Solution
 
-| Point | Coordonnées |
-|---|---|
-| $A$ | $(0\,;0\,;0)$ |
-| $B$ | $(1\,;0\,;0)$ |
-| $G$ | $(1\,;1\,;1)$ |
-| $I$ | $\left(\frac12\,;0\,;0\right)$ |
-| $J$ | $\left(1\,;\frac12\,;\frac12\right)$ |
+$$
+\begin{array}{c|c}
+\text{Point} & \text{Coordonnées}\\ \hline
+A & (0\,;0\,;0)\\
+B & (1\,;0\,;0)\\
+G & (1\,;1\,;1)\\
+I & \left(\frac12\,;0\,;0\right)\\
+J & \left(1\,;\frac12\,;\frac12\right)
+\end{array}
+$$
 
 ### Q2.a
 
@@ -224,7 +229,7 @@ On obtient $\frac32t=\frac12$, donc $t=\frac13$. En reprenant les coordonnées s
 ### Q3.a
 
 > [!INDICATION]
-> Tester le produit scalaire de $\vec n$ avec deux vecteurs non colinéaires du plan construits à partir de ses sommets.
+> Calculer les produits scalaires de $\vec n$ avec deux vecteurs non colinéaires construits à partir des sommets du triangle $ABG$.
 
 #### Solution
 
@@ -531,14 +536,21 @@ La note moyenne dans ce modèle est **$-1{,}25$ point par QCM**.
 
 L’arbre commence en $A_1$, qui est certain car $p_1=1$. Depuis un événement réalisé, la branche vers la réalisation au rang suivant porte $0{,}3$. Depuis un événement non réalisé, la branche vers la réalisation porte $0{,}7$. Les branches vers l’événement contraire portent dans chaque cas le complément à 1.
 
-| Départ | Arrivée | Probabilité sur la branche |
-|---|---|---|
-| $A_1$ | $A_2$ | $0{,}3$ |
-| $A_1$ | $\overline{A_2}$ | $0{,}7$ |
-| $A_2$ | $A_3$ | $0{,}3$ |
-| $A_2$ | $\overline{A_3}$ | $0{,}7$ |
-| $\overline{A_2}$ | $A_3$ | $0{,}7$ |
-| $\overline{A_2}$ | $\overline{A_3}$ | $0{,}3$ |
+$$
+A_1
+\begin{cases}
+\xrightarrow{0{,}3} A_2
+  \begin{cases}
+  \xrightarrow{0{,}3} A_3\\
+  \xrightarrow{0{,}7} \overline{A_3}
+  \end{cases}\\[1em]
+\xrightarrow{0{,}7} \overline{A_2}
+  \begin{cases}
+  \xrightarrow{0{,}7} A_3\\
+  \xrightarrow{0{,}3} \overline{A_3}
+  \end{cases}
+\end{cases}
+$$
 
 ### Q2
 
@@ -596,16 +608,25 @@ $$
 
 #### Solution
 
-Par définition, la branche initiale vers $A_n$ porte $p_n$. Celle vers $\overline{A_n}$ porte sa probabilité complémentaire. Les probabilités qui sortent des deux événements du rang $n$ sont les mêmes qu’en partie A, car les règles valent à tout rang.
+Par définition, la branche initiale vers $A_n$ porte $p_n$. Celle vers $\overline{A_n}$ porte sa probabilité complémentaire. Pour $n\ge 2$, les probabilités des branches du second niveau sont les mêmes qu’en partie A.
 
-| Départ | Arrivée | Probabilité sur la branche |
-|---|---|---|
-| Racine | $A_n$ | $p_n$ |
-| Racine | $\overline{A_n}$ | $1-p_n$ |
-| $A_n$ | $A_{n+1}$ | $0{,}3$ |
-| $A_n$ | $\overline{A_{n+1}}$ | $0{,}7$ |
-| $\overline{A_n}$ | $A_{n+1}$ | $0{,}7$ |
-| $\overline{A_n}$ | $\overline{A_{n+1}}$ | $0{,}3$ |
+$$
+\text{Racine}
+\begin{cases}
+\xrightarrow{p_n} A_n
+  \begin{cases}
+  \xrightarrow{0{,}3} A_{n+1}\\
+  \xrightarrow{0{,}7} \overline{A_{n+1}}
+  \end{cases}\\[1em]
+\xrightarrow{1-p_n} \overline{A_n}
+  \begin{cases}
+  \xrightarrow{0{,}7} A_{n+1}\\
+  \xrightarrow{0{,}3} \overline{A_{n+1}}
+  \end{cases}
+\end{cases}
+$$
+
+Pour $n=1$, la branche vers $\overline{A_1}$ a un poids nul. On ne peut donc pas conditionner par $\overline{A_1}$. Seules les branches issues de $A_1$ interviennent, comme en partie A.
 
 ### Q2.a
 
@@ -695,11 +716,13 @@ La probabilité $x$ donnée dans cette partie est celle d’un changement d’é
 
 #### Solution
 
-Depuis $\overline{A_n}$, le passage à $A_{n+1}$ a directement la probabilité $x$.
-
 Depuis $A_n$, c’est le passage à $\overline{A_{n+1}}$ qui a la probabilité $x$. La branche complémentaire porte donc $1-x$.
 
-On pondère ces probabilités par celles de leurs nœuds de départ. Au rang 1, le chemin par $\overline{A_1}$ contribue pour zéro et celui par $A_1$ a pour probabilité $1-x$. Pour tout $n\ge 1$, on obtient
+Au rang 1, $P(\overline{A_1})=0$, donc on ne peut pas conditionner par $\overline{A_1}$. Comme $A_1$ est certain, on a directement $p_2=1-x$.
+
+Dès le rang 2, les deux issues ont une probabilité strictement positive, car chaque nœud atteint donne deux branches de poids $x$ et $1-x$. Depuis $\overline{A_n}$, le passage à $A_{n+1}$ a alors la probabilité $x$.
+
+On pondère les deux probabilités de passage vers $A_{n+1}$ par celles de leurs nœuds de départ. La formule obtenue redonne aussi $p_2=1-x$ pour $n=1$, donc elle vaut pour tout $n\ge 1$.
 
 $$
 \begin{aligned}

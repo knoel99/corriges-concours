@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Mathématiques — Métropole La Réunion 2026 · Corrigé
+# Bac technologique STI2D — Physique-chimie et mathématiques — Métropole La Réunion 2026 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -14,7 +16,7 @@ L’épreuve de spécialité de physique-chimie et mathématiques du 16 juin 202
 
 #### Solution
 
-La courbe de l’acier $T_2$ descend plus vite que celles du plastique et du granit pendant les premières minutes. Vers $60\,\mathrm{s}$, la température est d’environ $16\,{}^\circ\mathrm{C}$ avec l’acier, contre environ $20\,{}^\circ\mathrm{C}$ avec le plastique et $21\,{}^\circ\mathrm{C}$ avec le granit. **On choisit les glaçons en acier inoxydable**, qui refroidissent rapidement la boisson sans lui ajouter d’eau.
+Pendant les premières minutes, la courbe de l’acier $T_2$ est en dessous de celles du plastique et du granit. Vers $60\,\mathrm{s}$, la température est d’environ $16\,{}^\circ\mathrm{C}$ avec l’acier, contre environ $20\,{}^\circ\mathrm{C}$ avec le plastique et $21\,{}^\circ\mathrm{C}$ avec le granit. **On choisit les glaçons en acier inoxydable**, qui refroidissent rapidement la boisson sans lui ajouter d’eau.
 
 ### Q2
 
@@ -105,7 +107,7 @@ $$
 La masse du glaçon vaut $0{,}0340\,\mathrm{kg}$. Tant qu’il reste solide, l’énergie reçue s’écrit
 
 $$
-Q_1=m_{\mathrm{glaçon}}c_{\mathrm{glace}}(T_s-T_i)
+Q_1=m_{\text{glaçon}}c_{\mathrm{glace}}(T_s-T_i)
 $$
 
 $$
@@ -123,7 +125,7 @@ $$
 Lors de la fusion, l’énergie reçue est
 
 $$
-Q_2=m_{\mathrm{glaçon}}L_f(\mathrm{glace})
+Q_2=m_{\text{glaçon}}L_f(\mathrm{glace})
 $$
 
 $$
@@ -141,7 +143,7 @@ $$
 Après la fusion, on utilise la capacité thermique massique de l’eau liquide.
 
 $$
-Q_3=m_{\mathrm{glaçon}}c_{\mathrm{eau}}(T_f-T_s)
+Q_3=m_{\text{glaçon}}c_{\mathrm{eau}}(T_f-T_s)
 $$
 
 $$
@@ -289,7 +291,7 @@ Rayonnement solaire → [Panneau photovoltaïque] → Énergie électrique
 La puissance nécessaire lorsque tous les appareils fonctionnent simultanément est la somme de leurs puissances.
 
 $$
-P_{\mathrm{tot}}=5\times 5+100+3\times 40+75+50+16
+P_{\mathrm{tot}}=(5\times 5+100+3\times 40+75+50+16)\,\mathrm{W}
 $$
 
 $$
@@ -438,7 +440,7 @@ $$
 
 #### Solution
 
-La colonne C contient les puissances instantanées de la pile. La fonction MOYENNE donne **la puissance moyenne fournie par la pile pendant le test, soit $24{,}04\,\mathrm{W}$**.
+La colonne C contient les puissances instantanées de la pile. La formule `=MOYENNE(C2:C1884)` donne **la moyenne arithmétique des puissances mesurées, soit $24{,}04\,\mathrm{W}$**.
 
 ### Q6
 
@@ -527,15 +529,15 @@ $$
 La masse molaire du dihydrogène est le double de celle de l’hydrogène atomique, soit $2{,}0\,\mathrm{g}\cdot\mathrm{mol}^{-1}$.
 
 $$
-m_{\mathrm{consommée}}=n(\mathrm{H_2})M(\mathrm{H_2})
+m_{\text{consommée}}=n(\mathrm{H_2})M(\mathrm{H_2})
 $$
 
 $$
-m_{\mathrm{consommée}}\approx 2{,}5\times 10^{-4}\times 2{,}0\,\mathrm{g}
+m_{\text{consommée}}\approx 2{,}5\times 10^{-4}\times 2{,}0\,\mathrm{g}
 $$
 
 $$
-\boxed{m_{\mathrm{consommée}}\approx 0{,}00050\,\mathrm{g}}
+\boxed{m_{\text{consommée}}\approx 0{,}00050\,\mathrm{g}}
 $$
 
 Cette diminution est vingt fois plus petite que le pas d’affichage de $0{,}01\,\mathrm{g}$. **Elle est compatible avec le même affichage de $93{,}20\,\mathrm{g}$ avant et après le test.**

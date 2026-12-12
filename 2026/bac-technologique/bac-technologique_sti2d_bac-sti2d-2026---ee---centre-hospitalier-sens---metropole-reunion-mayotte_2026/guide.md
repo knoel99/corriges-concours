@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de 3 h 30 étudie l’hélistation et le transport des patients au centre hospitalier de Sens. Les deux parties sont indépendantes et se traitent sur des copies séparées. Le sujet demande de rendre les documents réponses, même vierges.
@@ -264,7 +266,7 @@ On retire les bits de début et de fin. Les huit données de chaque bloc arriven
 |---|---|
 | **`01001000`** | **`01000001`** |
 
-Les deux blocs restent dans l’ordre de réception. L’inversion concerne seulement les huit positions de données de chaque bloc. Par exemple, le bit transmis en premier dans le second bloc est `b0` et vaut `1`. On retrouve bien ce `1` à droite de `01000001`.
+Les deux blocs restent dans l’ordre de réception. L’inversion concerne seulement les huit positions de données de chaque bloc. Par exemple, dans le second bloc, le bit de début vaut `0`, puis vient le premier bit de données, `b0`, qui vaut `1`. On retrouve bien ce `1` à droite de `01000001`.
 
 ### Q3.3
 
@@ -282,7 +284,7 @@ On convertit séparément les groupes de quatre bits et on lit les caractères c
 
 Les lettres H et A précèdent les lettres G et E déjà inscrites sur le DR4. **L’immatriculation est F-HAGE.**
 
-Le groupement `0100` a le poids 4. Il donne le premier chiffre des deux codes. Dans le premier octet, `1000` vaut 8. Dans le second, `0001` vaut 1. La table ASCII transforme chaque paire entière en un seul caractère.
+Le groupe `0100` vaut 4. Placé à gauche dans les deux octets, ce chiffre hexadécimal a pour poids 16 et contribue donc pour 64 à la valeur de chaque octet. Dans le premier octet, `1000` vaut 8. Dans le second, `0001` vaut 1. La table ASCII transforme chaque paire entière en un seul caractère.
 
 ### Q3.4
 
@@ -420,7 +422,7 @@ Les puissances intermédiaires se simplifient. Le produit décrit la fraction de
 
 #### Solution
 
-Le rendement donné pour la suite conduit à prendre les 60 Wh par cycle comme énergie utile au système. Pour vingt cycles,
+L’énoncé ne précise pas où sont comptés les 60 Wh par cycle. Pour utiliser le rendement de 0,30 donné pour la suite, on suppose que ces 60 Wh représentent l’énergie utile en sortie du mécanisme. Pour vingt cycles,
 
 $$E_{20\,\text{cycles}}=20E_{\text{cycle}}$$
 
@@ -444,14 +446,18 @@ Le rendement de 0,30 signifie que 30 Wh utiles correspondent à 100 Wh fournis a
 
 #### Solution
 
-Une batterie contient 960 Wh d’énergie nominale. Le nombre de batteries doit être entier et fournir au moins l’énergie calculée.
+Une batterie contient 960 Wh d’énergie nominale. On cherche le plus petit nombre entier de batteries dont l’énergie cumulée couvre le besoin.
 
 $$n_{\min}=\left\lceil\frac{E_{\text{batteries}}}{E_{\text{une batterie}}}\right\rceil$$
 
-Le quotient de 4 000 Wh par 960 Wh vaut environ 4,17. **Il faut au moins cinq batteries. Les six batteries installées sont suffisantes pour vingt cycles** dans le modèle du sujet.
+Le quotient de 4 000 Wh par 960 Wh vaut environ 4,17. **Il faut au moins cinq batteries** sous l’hypothèse de la Q4.8.
+
+Si les 60 Wh par cycle désignent déjà l’énergie électrique prélevée sur les batteries, les pertes sont incluses. Il faut alors fournir 1 200 Wh pour vingt cycles. Le quotient de 1 200 Wh par 960 Wh vaut 1,25, soit **deux batteries au minimum**.
+
+**Les six batteries installées suffisent pour vingt cycles dans les deux cas.**
 
 > [!METHODE]
-> Contrôler les deux entiers voisins. Quatre batteries fournissent 3 840 Wh, ce qui est insuffisant. Cinq en fournissent 4 800 Wh, ce qui dépasse les 4 000 Wh requis. La capacité nominale des six batteries atteint 5 760 Wh dans ce calcul.
+> Pour un besoin de 4 000 Wh, contrôler les deux entiers voisins. Quatre batteries fournissent 3 840 Wh, ce qui est insuffisant. Cinq en fournissent 4 800 Wh, ce qui dépasse les 4 000 Wh requis. La capacité nominale des six batteries atteint 5 760 Wh dans ce calcul.
 
 ## Partie enseignement spécifique — Énergie et environnement
 
@@ -459,7 +465,7 @@ L’alimentation de secours étudiée doit faire fonctionner un ascenseur et le 
 
 ## Partie A — Comment choisir la source d’énergie renouvelable la plus adaptée au contexte hospitalier ?
 
-Le DRS1 fixe le sens de la notation. Chaque ligne reçoit un point si l’effet décrit favorise l’installation dans ce contexte. En lisant les critères, repérer l’effet concret sur le vol, les services de soins ou la fiabilité du dispositif.
+Chaque ligne du DRS1 comporte trois critères à noter séparément. Chaque critère favorable rapporte un point. En lisant les critères, repérer l’effet concret sur le vol, les services de soins ou la fiabilité du dispositif.
 
 ### QA.1
 
@@ -494,7 +500,7 @@ Pondérations à reporter au DRS1, avec +1 pour un critère favorable et 0 pour 
 | Éolienne (C1) | 0 | +1 | 0 | +1 | +1 | +1 | 0 | +1 | 0 | **5** |
 | Solaire (C2) | +1 | +1 | 0 | +1 | +1 | +1 | +1 | +1 | +1 | **8** |
 
-On coche **« Solution solaire »** dans le DRS2. Elle obtient le total le plus élevé grâce notamment à l’absence d’obstacle aérien, au fonctionnement silencieux et à la maintenance réduite. Les reflets restent le critère défavorable relevé.
+On coche **« Solution solaire »** dans le DRS2. L’absence d’obstacle aérien favorise le solaire en sécurité aérienne (2 points contre 1). L’entretien réduit et la durée de vie prévisible lui donnent aussi l’avantage en maintenance et fiabilité (3 contre 1). Les deux solutions obtiennent 3 points pour l’environnement hospitalier. Les reflets restent le critère défavorable relevé.
 
 Le score additionne des critères de même poids. La solution solaire gagne notamment sur la maintenance et la fiabilité, avec trois critères favorables sur ces trois lignes. Ce premier choix doit être complété par le calcul de la puissance et du stockage en partie C.
 
@@ -519,7 +525,7 @@ $$d_{\text{course max}}=z_{\text{FATO}}-z_{\text{sous-sol}}$$
 
 $$\boxed{d_{\text{course max}}=17{,}56\ \mathrm{m}}$$
 
-Le MM3 relie le FATO au rez-de-chaussée bas. Le MP1 dessert le sous-sol jusqu’au niveau 2. Pour MM2, soustraire la cote négative du sous-sol revient à ajouter sa profondeur à la cote du FATO.
+Le MM3 relie le FATO au rez-de-chaussée bas. Le MP1 dessert le sous-sol et son accès le plus haut se situe au niveau 1, à 3,73 m. Pour MM2, soustraire la cote négative du sous-sol revient à ajouter sa profondeur à la cote du FATO.
 
 ### QB.2
 

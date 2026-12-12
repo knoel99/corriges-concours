@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité dure trois heures. L’exercice 1 associe lecture graphique et modèle exponentiel. L’exercice 2 étudie la rentabilité de panneaux photovoltaïques et leur résistance à la grêle. L’exercice 3 mobilise dérivation, logarithmes, programmation et intégration. L’exercice 4 relie les échanges d’électrons à la charge débitée par une pile.
@@ -84,7 +86,7 @@ pour tout $t\ge 0$.
 
 #### Solution
 
-Le coefficient $k$ est strictement positif, donc $-kt$ tend vers $-\infty$ quand $t$ tend vers $+\infty$. Comme l’exponentielle tend vers zéro en $-\infty$, la multiplication par $0{,}20$ conserve cette limite.
+Le coefficient $k$ est strictement positif, donc $-kt\to-\infty$ quand $t\to+\infty$. Comme l’exponentielle tend vers zéro en $-\infty$, la multiplication par $0{,}20$ conserve cette limite.
 
 $$
 \boxed{\lim_{t\to+\infty}y(t)=0}
@@ -390,7 +392,9 @@ La première question exploite la courbe de $f'$. Les suivantes utilisent la for
 
 #### Solution
 
-Juste à gauche de $0{,}5$, la courbe est sous l’axe des abscisses, donc $f'$ est négative et $f$ décroît. Juste à droite, $f'$ est positive et $f$ croît. La fonction admet un **minimum local** en $0{,}5$. Des valeurs prises juste à droite sont supérieures à $f(0{,}5)$, donc **l’affirmation est fausse**.
+Juste à gauche de $0{,}5$, la courbe est sous l’axe des abscisses, donc $f'$ est négative et $f$ décroît. Juste à droite, $f'$ est positive et $f$ croît.
+
+La fonction admet un **minimum local** en $0{,}5$. Des valeurs prises juste à droite sont supérieures à $f(0{,}5)$, donc **l’affirmation est fausse**.
 
 > [!PIEGE]
 > L’égalité $f'(0{,}5)=0$ indique un point stationnaire. Pour décider s’il y a un extremum, lire le signe de la dérivée de chaque côté du point.
@@ -623,6 +627,6 @@ $$
 ## Bilan
 
 - Revoir le signe de la dérivée, les règles de calcul du logarithme et la formule d’évaluation d’une intégrale par une primitive.
-- Pour comparer expérience et modèle, fixer le même seuil dans les deux démarches. Pour une boucle de recherche, tester les valeurs entières qui encadrent ce seuil.
+- Pour comparer expérience et modèle, fixer le même seuil dans les deux démarches. Dans la boucle de l’exercice 3, parcourir les entiers $i$ dans l’ordre croissant et s’arrêter au premier pour lequel $f(i)\ge 25$.
 - Distinguer puissance et énergie, et justifier les hypothèses d’une extrapolation annuelle. Pour un bilan mécanique, préciser la référence d’altitude et les forces retenues.
 - Passer des coulombs aux moles d’électrons, puis aux moles de l’espèce demandée grâce aux coefficients de la demi-équation.

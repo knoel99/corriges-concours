@@ -11,10 +11,8 @@
 - **Partie I — Température dans la couronne solaire** (Q1–Q19) : modèle d'atmosphère isotherme en champ de pesanteur (uniforme puis sphérique), loi de Boltzmann, hauteur d'échelle ; ionisation du fer (FeXIV) et énergie de photon ; énergie cinétique moyenne et chocs ; élargissement Doppler thermique des raies ;
 - **Partie II — Densité volumique d'électrons dans la couronne** (Q20–Q28) : onde plane progressive harmonique dans le vide, vecteur de Poynting, intensité ; diffusion Thomson par un électron (section efficace) ; contenu électronique d'une colonne coronale et densité moyenne ;
 - **Partie III — Rayonnement radio de la couronne** (Q29–Q39) : propagation dans un plasma (conductivité complexe, pulsation plasma, relation de dispersion) ; oscillations plasma (équations couplées, pulsation plasma) ; sursaut radio de type III et vitesse des particules excitatrices ;
-- **Partie IV — Prolongement de la couronne dans l'espace interplanétaire** (Q40–Q48) : conduction thermique à λ ∝ T^(5/2), profil de température, mission Parker Solar Probe (loi de Kepler, ellipse, vitesse au périhélie, durée passée à r ≤ 10 R_s) ;
+- **Partie IV — Prolongement de la couronne dans l'espace interplanétaire** (Q40–Q48) : conduction thermique à $\lambda \propto T^{5/2}$, profil de température, mission Parker Solar Probe (loi de Kepler, ellipse, vitesse au périhélie, durée passée à $r\leq 10R_s$) ;
 - **Partie V — Correction de trajectoire** (Q49–Q65) : propulseur à hydrazine (décomposition catalytique, bilan enthalpique, ΔT adiabatique monobare) ; synthèse Raschig (cinétique, ordre, constante de vitesse, énergie d'activation, temps de demi-réaction, catalyse par HO⁻) ; titrage spectrophotométrique de l'hydrazine (loi de Beer-Lambert, dilutions, teneur massique).
-
-**Limite de la source** : le sujet est une extraction texte où les figures 1 à 8 sont des images sans texte. L'axe de la figure 3 (log T de 5,9 à 6,7) et la droite d'étalonnage de la figure 8 (A = 0,05805 x, R² = 0,9999) sont lisibles dans le texte ; les positions des courbes de la figure 3 sont des lectures graphiques signalées comme telles. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée.
 
 ## Partie I — Température dans la couronne solaire
 
@@ -68,17 +66,19 @@ soit $dn/n = -(m g_s R_s^2 / k_B T)\, dr/r^2$. En intégrant de $R_s$ à $r$ :
 
 $$\ln\frac{n_2(r)}{n'_0} = \frac{m g_s R_s^2}{k_B T}\left(\frac{1}{r} - \frac{1}{R_s}\right) = -\frac{R_s}{H}\left(1 - \frac{R_s}{r}\right)$$
 
-$$\boxed{n_2(r) = n'_0 \exp\left[-\frac{R_s}{H}\left(1 - \frac{R_s}{r}\right)\right], \qquad H = \frac{k_B T}{m g_s}}$$
+$$\boxed{n_2(r) = n'_0 \exp\left[-\frac{R_s}{H}\left(1 - \frac{R_s}{r}\right)\right]}$$
 
 ### Q6
 #### Solution
-Le modèle prévoit que $\ln n_e$ est **affine en $1/r$**, de pente $R_s/H$ (en $n_e$ quelconque, le facteur 2 entre particules et électrons est absorbé dans $n'_0$). Avec le tableau 1, entre $r = 1{,}1 R_s$ et $r = 1{,}5 R_s$ :
+Le plasma d'hydrogène vérifie $n_e = n_2/2$. D'après Q5, pour $x=R_s/r$, la grandeur $y=\ln(n_e/n_{\mathrm{ref}})$ est affine en $x$, de pente $R_s/H$. On prend $n_{\mathrm{ref}}=10^{13}\ \mathrm{m}^{-3}$.
 
-$$\frac{n_e(1{,}1 R_s)}{n_e(1{,}5 R_s)} = \frac{3{,}5 \times 10^{14}}{3 \times 10^{13}} \approx 11{,}7 = \exp\left[\frac{R_s}{H}\left(\frac{1}{1{,}1} - \frac{1}{1{,}5}\right)\right]$$
+Les deux points extrêmes du tableau 1 donnent
 
-d'où $R_s/H = \ln(11{,}7)/0{,}2424 \approx 10{,}1$, soit $H \approx R_s/10 \approx 7{,}0 \times 10^7$ m. Les points intermédiaires du tableau donnent la même pente à quelques pour cent près : le modèle est pertinent. Alors :
+$$\frac{R_s}{H}\approx\frac{\ln(35/3)}{1/1{,}1-1/1{,}5}\approx 10{,}1.$$
 
-$$\boxed{T = \frac{m g_s H}{k_B} \approx \frac{8{,}37 \times 10^{-28} \times 274 \times 7{,}0 \times 10^7}{1{,}381 \times 10^{-23}} \approx 1{,}1 \times 10^6\ \text{K}}$$
+Sur les cinq points, la régression linéaire donne $y\simeq 10{,}38x-5{,}79$ avec un coefficient de détermination $R^2\simeq 0{,}993$. Le modèle décrit donc bien la décroissance sur l'intervalle étudié. La pente ajustée donne $H\simeq 6{,}71\times10^7\ \mathrm{m}$, d'où
+
+$$\boxed{T = \frac{m g_s H}{k_B} \approx \frac{8{,}37 \times 10^{-28} \times 274 \times 6{,}71 \times 10^7}{1{,}381 \times 10^{-23}} \approx 1{,}1 \times 10^6\ \text{K}}$$
 
 soit une température de l'ordre de $10^6$ K, cohérente avec la partie I.B.
 
@@ -86,13 +86,15 @@ soit une température de l'ordre de $10^6$ K, cohérente avec la partie I.B.
 
 ### Q7
 #### Solution
-Un photon incident peut ioniser FeXIII en FeXIV si son énergie dépasse $E_1 = 355$ eV :
+Un photon incident peut ioniser FeXIII en FeXIV si son énergie atteint ou dépasse $E_1 = 355$ eV :
 
-$$\frac{hc}{\lambda} \geq E_1 \quad \Longleftrightarrow \quad \lambda \leq \frac{hc}{E_1}$$
+$$\frac{hc}{\lambda} \geq E_1$$
 
-$$\boxed{\lambda_{max} = \frac{hc}{E_1} = \frac{6{,}626 \times 10^{-34} \times 2{,}998 \times 10^8}{355 \times 1{,}602 \times 10^{-19}} \approx 3{,}5 \times 10^{-9}\ \text{m} = 3{,}5\ \text{nm}}$$
+Il faut donc $\lambda\leq\lambda_{\max}$, avec
 
-**Condition** : $\lambda \leq 3{,}5$ nm. Ce domaine est celui des **rayons X** (X mous / UV extrême).
+$$\boxed{\lambda_{\max}=\frac{hc}{E_1}\simeq 3{,}5\ \mathrm{nm}}$$
+
+Le seuil se situe dans le domaine des **rayons X mous**.
 
 ### Q8
 #### Solution
@@ -102,31 +104,35 @@ $$\boxed{\langle E_c \rangle = \frac{3}{2} k_B T}$$
 
 ### Q9
 #### Solution
-L'ionisation est probable si la somme des énergies cinétiques moyennes de l'électron et de l'ion FeXIII dépasse $E_1$ :
+Selon le critère proposé, l'ionisation est probable si la somme des énergies cinétiques moyennes de l'électron et de l'ion FeXIII dépasse $E_1$ :
 
-$$\frac{3}{2} k_B T + \frac{3}{2} k_B T \geq E_1 \quad \Longleftrightarrow \quad T \geq \frac{E_1}{3 k_B}$$
+$$\frac{3}{2} k_B T + \frac{3}{2} k_B T > E_1$$
 
-$$\boxed{T \geq \frac{355 \times 1{,}602 \times 10^{-19}}{3 \times 1{,}381 \times 10^{-23}} \approx 1{,}4 \times 10^6\ \text{K}}$$
+$$\boxed{T > \frac{355 \times 1{,}602 \times 10^{-19}}{3 \times 1{,}381 \times 10^{-23}} \approx 1{,}4 \times 10^6\ \text{K}}$$
 
 La température de la couronne est donc de l'ordre de **$10^6$ K**.
 
 ### Q10
 #### Solution
-Sur la figure 3, la fraction massique de chaque ion passe par un maximum à une température caractéristique (lecture graphique) : la courbe **FeXII** culmine vers $\log T \approx 6{,}1$ et la courbe **FeXV** vers $\log T \approx 6{,}3$. Les régions les plus émissives sont donc :
+On estime la température des régions les plus émissives par celle où la fraction massique de l'ion est maximale. On lit sur la figure 3 l'abscisse $\log_{10}(T/\mathrm{K})$ de chaque maximum, puis on identifie les images grâce à la légende de la figure 4.
 
-$$\boxed{T_{\text{FeXII}} \approx 10^{6{,}1} \approx 1{,}3 \times 10^6\ \text{K} \quad (\text{image à } 19{,}5\ \text{nm})}$$
+- À droite, à $19{,}5\ \mathrm{nm}$, le maximum de FeXII se situe vers $6{,}20$.
 
-$$\boxed{T_{\text{FeXV}} \approx 10^{6{,}3} \approx 2 \times 10^6\ \text{K} \quad (\text{image à } 28{,}4\ \text{nm})}$$
+$$\boxed{T_{\mathrm{FeXII}}\simeq 10^{6{,}20}\ \mathrm{K}\simeq 1{,}6\times10^6\ \mathrm{K}}$$
 
-(valeurs lues au maximum des courbes de la figure 3, image non OCRisée).
+- À gauche, à $28{,}4\ \mathrm{nm}$, le maximum de FeXV se situe vers $6{,}35$.
+
+$$\boxed{T_{\mathrm{FeXV}}\simeq 10^{6{,}35}\ \mathrm{K}\simeq 2{,}2\times10^6\ \mathrm{K}}$$
 
 ### Q11
 #### Solution
-Chaque état d'ionisation du fer n'existe de manière abondante que dans une **plage de température étroite** (figure 3) : chaque raie émise par un ion donné est donc un **thermomètre** de la région où cet ion domine. Observer des raies de plusieurs états d'ionisation permet de **cartographier la structure thermique de la couronne** (par exemple des régions actives plus chaudes que la couronne calme) et, par les rapports d'intensité de raies, d'estimer aussi la densité électronique.
+Chaque état d'ionisation du fer n'existe de manière abondante que dans une **plage de température étroite** (figure 3) : chaque raie émise par un ion donné est donc un **thermomètre** de la région où cet ion domine. Observer des raies de plusieurs états d'ionisation permet de **cartographier la structure thermique de la couronne** (par exemple des régions actives plus chaudes que la couronne calme).
 
 ### Q12
 #### Solution
-À $T \sim 10^6$ K, on a $k_B T \sim 86$ eV, très supérieur à l'énergie d'ionisation de l'hydrogène (13,6 eV) : l'hydrogène y est **totalement ionisé**, il ne reste aucun électron lié, donc aucune transition possible et aucune raie. Le fer, de numéro atomique élevé ($Z = 26$), conserve des électrons liés même lorsqu'il a perdu 13 électrons ; les transitions de ces ions hautement chargés (par exemple la raie verte à 530,3 nm de FeXIV) ont des énergies de l'ordre de $k_B T$ et sont efficacement excitées par les chocs électroniques à ces températures : leurs raies sont intenses malgré la faible abondance du fer.
+À $10^6\ \mathrm{K}$, $k_BT\simeq 86\ \mathrm{eV}$ dépasse largement l'énergie d'ionisation de l'hydrogène ($13{,}6\ \mathrm{eV}$). L'hydrogène est presque entièrement ionisé. Les protons, dépourvus d'électron lié, ne produisent pas de raies de transition électronique.
+
+Le fer ($Z=26$) conserve des électrons liés même après treize ionisations. Les chocs électroniques peuvent exciter ces ions, dont la désexcitation produit des raies visibles malgré la faible abondance du fer. Par exemple, l'énergie du photon de la raie verte vaut $hc/(530{,}3\ \mathrm{nm})\simeq 2{,}34\ \mathrm{eV}$.
 
 **I.C — Des raies d'émission très larges**
 
@@ -136,13 +142,13 @@ L'effet décrit est l'**effet Doppler thermique** : le mouvement aléatoire des 
 
 ### Q14
 #### Solution
-La relation Doppler $\nu \approx (1 - (\vec{v}\cdot\vec{u})/c)\nu_0$ donne $\nu - \nu_0 = -(\nu_0/c)(\vec{v}\cdot\vec{u})$. Par définition de l'écart type :
+La relation Doppler $\nu \approx (1 - (\vec{v}\cdot\vec{u})/c)\nu_0$ donne $\nu - \nu_0 = -(\nu_0/c)(\vec{v}\cdot\vec{u})$. En élevant au carré puis en moyennant sur les ions, on obtient
 
 $$\boxed{\Delta\nu = \sqrt{\langle(\nu - \nu_0)^2\rangle_i} = \frac{\nu_0}{c} \sqrt{\langle(\vec{v}\cdot\vec{u})^2\rangle_i}}$$
 
 ### Q15
 #### Solution
-Par equipartition de l'énergie cinétique sur les 3 degrés de liberté :
+Par équipartition de l'énergie cinétique sur les 3 degrés de liberté :
 
 $$\frac{1}{2} m_{Fe} \langle v^2 \rangle_i = \frac{3}{2} k_B T$$
 
@@ -168,7 +174,7 @@ $$\boxed{\Delta\lambda = \lambda_0 \sqrt{\frac{k_B T}{m_{Fe} c^2}}}$$
 
 ### Q18
 #### Solution
-Avec $m_{Fe} = M_{Fe}/\mathcal{N}_A = 55{,}8 \times 10^{-3}/6{,}02 \times 10^{23} = 9{,}27 \times 10^{-26}$ kg, $\lambda_0 = 530{,}3$ nm et $\Delta\lambda = 0{,}03$ nm :
+Avec $m_{Fe} = M_{Fe}/\mathcal{N}_A = \dfrac{55{,}8 \times 10^{-3}}{6{,}02 \times 10^{23}} \approx 9{,}27 \times 10^{-26}$ kg, $\lambda_0 = 530{,}3$ nm et $\Delta\lambda = 0{,}03$ nm :
 
 $$T = \frac{m_{Fe} c^2}{k_B}\left(\frac{\Delta\lambda}{\lambda_0}\right)^2$$
 
@@ -176,7 +182,7 @@ $$\boxed{T \approx \frac{9{,}27 \times 10^{-26} \times (2{,}998 \times 10^8)^2}{
 
 ### Q19
 #### Solution
-On trouve $\log T \approx 6{,}29$. Sur la figure 3, la courbe de FeXIV (ion émetteur de la raie verte) culmine précisément vers $\log T \approx 6{,}2$–$6{,}3$ : la température déduite de la largeur de raie est **cohérente** avec l'abondance maximale de FeXIV (lecture graphique).
+La valeur non arrondie de Q18 donne $\log_{10}(T/\mathrm{K})\simeq 6{,}29$. Le maximum de la courbe de FeXIV se situe vers $6{,}30$ sur la figure 3. La température déduite de la largeur de la raie verte est donc **cohérente** avec celle où FeXIV est le plus abondant.
 
 ## Partie II — Densité volumique d'électrons dans la couronne solaire
 
@@ -184,7 +190,11 @@ On trouve $\log T \approx 6{,}29$. Sur la figure 3, la courbe de FeXIV (ion éme
 
 ### Q20
 #### Solution
-L'onde est plane, progressive, harmonique, polarisée rectilignement : $\vec{E}$ et $\vec{B}$ sont **transverses** (orthogonaux à $\vec{u}_z$), orthogonaux entre eux, avec $\vec{B} = (\vec{u}_z \wedge \vec{E})/c$ et $E = cB$ ; $\vec{E}$ et $\vec{B}$ sont **en phase**. La relation de dispersion est **linéaire** :
+Quelle que soit la polarisation, les champs $\vec E$ et $\vec B$ sont **transverses** (orthogonaux à $\vec u_z$) et orthogonaux entre eux. Ils vérifient à chaque instant
+
+$$\boxed{\vec B = \frac{\vec u_z \wedge \vec E}{c}}$$
+
+Ainsi $E=cB$ et les deux champs sont en phase. La relation de dispersion est **linéaire**
 
 $$\boxed{\omega = c k}$$
 
@@ -198,7 +208,11 @@ $$\boxed{\vec{\Pi} = \frac{E^2}{\mu_0 c}\vec{u}_z = \varepsilon_0 c E^2\, \vec{u
 
 ### Q22
 #### Solution
-L'intensité est la puissance surfacique moyenne : $I = \langle \vec{\Pi}\cdot\vec{u}_z\rangle = \varepsilon_0 c \langle E^2\rangle$. Pour $E = E_0\cos(\omega t - kz)$, $\langle E^2\rangle = E_0^2/2$ :
+D'après Q21, l'intensité vaut
+
+$$\boxed{I = \langle \vec{\Pi}\cdot\vec u_z\rangle = \varepsilon_0 c \langle E^2\rangle}$$
+
+Pour une onde harmonique, chaque composante a pour carré moyen la moitié du carré de son amplitude. En posant $E_0^2=E_{0x}^2+E_{0y}^2$, on a donc
 
 $$\boxed{I = \frac{1}{2}\varepsilon_0 c E_0^2}$$
 
@@ -206,25 +220,37 @@ $$\boxed{I = \frac{1}{2}\varepsilon_0 c E_0^2}$$
 
 ### Q23
 #### Solution
-Il faut que la force magnétique de Lorentz soit négligeable devant la force électrique : $e v B \ll e E$, soit $v \ll E/B = c$. **Condition** : mouvement non relativiste, $v \ll c$. Ordre de grandeur : la vitesse d'oscillation de l'électron est $v \sim eE_0/(m_e\omega)$ ; même pour la lumière solaire intense à la base de la couronne ($I \sim 6 \times 10^7$ W/m², $E_0 = \sqrt{2I/(\varepsilon_0 c)} \sim 2 \times 10^5$ V/m, $\omega \sim 4 \times 10^{15}$ rad/s), on trouve $v \sim 10$ m/s $\ll c$ : la condition est vérifiée avec une grande marge.
+La force magnétique a une norme au plus égale à $evB$. Comme $B=E/c$, elle est négligeable devant $eE$ si **$v\ll c$**.
+
+Pour un électron de la couronne à $T\sim10^6\ \mathrm K$, l'équipartition donne une vitesse quadratique moyenne
+
+$$v_{\mathrm{th}}=\sqrt{\frac{3k_BT}{m_e}}\simeq 6{,}7\times10^6\ \mathrm{m\,s^{-1}}\simeq 0{,}022\,c.$$
+
+La condition est donc satisfaite pour les vitesses thermiques typiques, en supposant que l'onde ne perturbe que faiblement le mouvement.
 
 ### Q24
 #### Solution
-On peut traiter le champ comme **uniforme** à l'échelle du mouvement de l'électron si l'amplitude du déplacement $x_0$ est très petite devant la longueur d'onde $\lambda$ : $x_0 \ll \lambda$. Avec $x_0 = eE_0/(m_e\omega^2) \sim 3 \times 10^{-15}$ m et $\lambda \sim 5 \times 10^{-7}$ m, la condition est vérifiée : on se ramène à une particule chargée dans un champ électrique uniforme harmonique.
+La phase de l'onde dépend de la position par $-kz$. Pendant une période $\mathcal T=2\pi/\omega=\lambda/c$, le déplacement longitudinal doit donc vérifier $k|\Delta z|\ll1$.
+
+Avec $|v_z|$ de l'ordre de $\sqrt{k_BT/m_e}$ par équipartition, à $10^6\ \mathrm K$ on trouve
+
+$$k|\Delta z|\simeq k|v_z|\mathcal T=\frac{2\pi|v_z|}{c}\sim 0{,}08.$$
+
+On peut donc négliger la variation spatiale du champ sur une période et conserver sa seule dépendance harmonique en temps.
 
 ### Q25
 #### Solution
 **Dimension** : $\sigma = \langle P\rangle/I$ a la dimension d'une puissance sur une puissance surfacique, soit $\text{W}/(\text{W}\cdot\text{m}^{-2}) = \text{m}^2$ : c'est bien une section.
 
-Équation du mouvement (force magnétique négligée, Q23) : $m_e \ddot{x} = -e E_0\cos\omega t$, d'où en régime établi $a(t) = -(eE_0/m_e)\cos\omega t$ et $\langle a^2\rangle = e^2E_0^2/(2m_e^2)$. La puissance moyenne rayonnée est :
+En négligeant la force magnétique, $m_e\vec a=-e\vec E$. On a donc $\langle a^2\rangle=(e/m_e)^2\langle E^2\rangle$. La puissance donnée dans l'énoncé a pour moyenne
 
-$$\langle P\rangle = \frac{e^2 \langle a^2\rangle}{6\pi\varepsilon_0 c^3} = \frac{e^4 E_0^2}{12\pi\varepsilon_0 c^3 m_e^2}$$
+$$\langle P\rangle = \frac{e^4}{6\pi\varepsilon_0 c^3 m_e^2}\langle E^2\rangle.$$
 
-Avec $I = \varepsilon_0 c E_0^2/2$ (Q22) :
+En divisant par $I=\varepsilon_0 c\langle E^2\rangle$ (Q22), on obtient
 
-$$\boxed{\sigma = \frac{\langle P\rangle}{I} = \frac{e^4}{6\pi\varepsilon_0^2 m_e^2 c^4} = \frac{8\pi}{3} r_e^2 = 6{,}65 \times 10^{-29}\ \text{m}^2}$$
+$$\boxed{\sigma = \frac{e^4}{6\pi\varepsilon_0^2 m_e^2 c^4} \simeq 6{,}65\times10^{-29}\ \mathrm{m}^2}$$
 
-où $r_e = e^2/(4\pi\varepsilon_0 m_e c^2) = 2{,}82 \times 10^{-15}$ m est le rayon classique de l'électron (diffusion Thomson, indépendante de $\omega$).
+Cette section efficace de diffusion Thomson, indépendante de la fréquence, vaut aussi $(8\pi/3)r_e^2$, où $r_e=e^2/(4\pi\varepsilon_0m_ec^2)\simeq 2{,}82\times10^{-15}\ \mathrm{m}$.
 
 **II.C — Contenu électronique de la couronne**
 
@@ -234,7 +260,9 @@ Bilan de puissance sur une tranche d'épaisseur $dz$ : la puissance diffusée pa
 
 $$\frac{dI}{dz} = -\sigma n_e(z) I$$
 
-$$\boxed{I(h) = I(0)\exp\left(-\sigma\int_0^h n_e(z)\,dz\right) = e^{-N\sigma} I(0), \qquad N = \int_0^h n_e(z)\,dz}$$
+En intégrant entre $0$ et $h$ et en notant $N=\int_0^h n_e(z)\,dz$, on trouve
+
+$$\boxed{I(h) = I(0)\exp\left(-\sigma\int_0^h n_e(z)\,dz\right) = e^{-N\sigma} I(0)}$$
 
 ### Q27
 #### Solution
@@ -244,11 +272,15 @@ $$\boxed{f \approx N\sigma}$$
 
 ### Q28
 #### Solution
-$N = f/\sigma = 10^{-6}/6{,}65 \times 10^{-29} \approx 1{,}50 \times 10^{22}$ m$^{-2}$. La colonne observable a pour hauteur $h = 0{,}6 R_s = 0{,}6 \times 6{,}96 \times 10^8 = 4{,}18 \times 10^8$ m, d'où :
+On assimile le trajet de la lumière à une traversée radiale de longueur $h=0{,}6R_s\simeq4{,}18\times10^8\ \mathrm m$. D'après Q27, le contenu électronique est
+
+$$N\simeq\frac{f}{\sigma}=\frac{10^{-6}}{6{,}65\times10^{-29}}\ \mathrm{m}^{-2}\simeq1{,}50\times10^{22}\ \mathrm{m}^{-2}.$$
+
+La moyenne le long de ce trajet vaut donc
 
 $$\boxed{\bar{n}_e = \frac{N}{h} = \frac{1{,}50 \times 10^{22}}{4{,}18 \times 10^8} \approx 3{,}6 \times 10^{13}\ \text{m}^{-3}}$$
 
-cohérent avec les valeurs du tableau 1 (quelques $10^{13}$–$10^{14}$ m$^{-3}$ entre 1,1 et 1,5 $R_s$).
+Cette estimation est du même ordre de grandeur que les densités de la partie haute du tableau 1.
 
 ## Partie III — Rayonnement radio de la couronne solaire
 
@@ -256,7 +288,9 @@ cohérent avec les valeurs du tableau 1 (quelques $10^{13}$–$10^{14}$ m$^{-3}$
 
 ### Q29
 #### Solution
-Hypothèses : plasma d'hydrogène totalement ionisé, localement neutre et dilué ; les **protons sont immobiles** ($m_p \gg m_e$) ; les électrons sont **libres** (pas de force de rappel) et en régime linéaire (petites perturbations) ; les **collisions sont négligeables** ($\omega\tau \gg 1$, conducteur de Drude sans frottement) ; le champ magnétique de l'onde est négligé (mouvement non relativiste). L'équation du mouvement d'un électron en régime harmonique $e^{i\omega t}$ s'écrit $i m_e \omega \vec{v} = -e\vec{E}$, d'où $\vec{j} = -n_e e\vec{v}$ :
+Hypothèses : plasma d'hydrogène totalement ionisé, localement neutre et dilué ; les **protons sont immobiles** ($m_p \gg m_e$) ; les électrons sont **libres** (pas de force de rappel) et en régime linéaire (petites perturbations) ; les **collisions sont négligeables** ($\omega\tau \gg 1$, où $\tau$ est le temps moyen entre collisions) ; le champ magnétique de l'onde est négligé (mouvement non relativiste). On suppose le plasma homogène à l'échelle de la longueur d'onde et les effets de pression négligeables.
+
+L'équation du mouvement d'un électron en régime harmonique $e^{i\omega t}$ s'écrit $i m_e \omega \vec{v} = -e\vec{E}$, d'où $\vec{j} = -n_e e\vec{v}$ :
 
 $$\boxed{\sigma(\omega) = \frac{n_e e^2}{i m_e \omega}}$$
 
@@ -264,19 +298,32 @@ $$\boxed{\sigma(\omega) = \frac{n_e e^2}{i m_e \omega}}$$
 
 ### Q30
 #### Solution
-Avec $\vec{j} = \sigma \vec{E}$, l'équation de Maxwell-Ampère s'écrit $\nabla\wedge\vec{B} = \mu_0\vec{j} + \mu_0\varepsilon_0\partial\vec{E}/\partial t$. Pour une onde plane $e^{i(\omega t - kx)}$ selon $\vec{u}_x$, combinée à l'équation de Maxwell-Faraday, il vient $k^2 = \omega^2/c^2 - i\mu_0\omega\sigma$. Avec $\sigma = n_e e^2/(i m_e\omega)$ :
+Pour une onde en $e^{i(\omega t-\vec k\cdot\vec r)}$, la neutralité locale impose $\vec k\cdot\vec E=0$ par Maxwell-Gauss. Avec $\vec j=\sigma\vec E$, Maxwell-Faraday et Maxwell-Ampère donnent respectivement
 
-$$\boxed{k^2 = \frac{\omega^2 - \omega_p^2}{c^2}, \qquad \omega_p^2 = \frac{n_e e^2}{\varepsilon_0 m_e}}$$
+$$
+\begin{aligned}
+\vec k\wedge\vec E &= \omega\vec B,\\
+-i\vec k\wedge\vec B &= \mu_0(\sigma+i\omega\varepsilon_0)\vec E.
+\end{aligned}
+$$
 
-soit la relation de dispersion $\omega^2 = \omega_p^2 + c^2 k^2$.
+La transversalité entraîne $\vec k\wedge(\vec k\wedge\vec E)=-k^2\vec E$. En éliminant $\vec B$, on trouve $ik^2/\omega=\mu_0(\sigma+i\omega\varepsilon_0)$, donc
+
+$$k^2=\frac{\omega^2}{c^2}-i\mu_0\omega\sigma.$$
+
+En remplaçant $\sigma$ par son expression de Q29 et en posant $\omega_p^2=n_e e^2/(\varepsilon_0m_e)$, il vient
+
+$$\boxed{k^2=\frac{\omega^2-\omega_p^2}{c^2}}$$
 
 ### Q31
 #### Solution
-La propagation (onde plane progressive, $k$ réel) exige :
+Une onde progressive exige un nombre d'onde réel non nul, soit
 
 $$\boxed{\omega > \omega_p}$$
 
-Si $\omega < \omega_p$, $k$ est imaginaire pur : l'onde est **évanescente** (amplitude décroissant exponentiellement), il y a réflexion totale à l'interface ; le plasma se comporte comme un milieu opaque.
+Si $\omega<\omega_p$, le nombre d'onde est imaginaire pur. Dans un plasma occupant $x>0$, avec la convention $e^{i(\omega t-kx)}$, on retient $k=-i\kappa$ où $\kappa=\sqrt{\omega_p^2-\omega^2}/c>0$. L'amplitude décroît en $e^{-\kappa x}$ dans le plasma. L'onde est **évanescente**.
+
+À la coupure $\omega=\omega_p$, $k=0$. Le champ harmonique est uniforme dans l'espace, sans propagation.
 
 **III.B — Oscillations plasma**
 
@@ -294,7 +341,7 @@ $$\boxed{\frac{\partial n_e}{\partial t} + \frac{\partial(n_e v_e)}{\partial x} 
 
 ### Q34
 #### Solution
-L'équation de Maxwell-Gauss $\nabla\cdot\vec{E} = \rho/\varepsilon_0$ se projette ici sur $\vec{u}_x$ :
+Pour $\vec E=E(x,t)\vec u_x$, la divergence se réduit à $\partial E/\partial x$. L'équation scalaire de Maxwell-Gauss $\nabla\cdot\vec E=\rho/\varepsilon_0$ donne donc
 
 $$\boxed{\frac{\partial E_x}{\partial x} = \frac{e\,(n_0 - n_e(x,t))}{\varepsilon_0}}$$
 
@@ -314,7 +361,7 @@ $$-ik E_0 = -\frac{eN}{\varepsilon_0}$$
 
 $$i\omega m_e V = -e E_0$$
 
-En éliminant $N$, $V$ et $E_0$ (par exemple $V = \omega N/(k n_0)$ et $E_0 = eN/(ik\varepsilon_0)$, puis $i\omega m_e V = -eE_0$) :
+Pour une onde de densité non triviale ($N\ne0$), les deux dernières équations donnent $k\omega m_e V=e^2N/\varepsilon_0$. En remplaçant $kV$ par $\omega N/n_0$ d'après la première et en simplifiant par $N$, on obtient
 
 $$\boxed{\omega^2 = \frac{n_0 e^2}{m_e \varepsilon_0} = \omega_p^2}$$
 
@@ -330,23 +377,34 @@ $$\boxed{f_p = \frac{1}{2\pi}\sqrt{\frac{n_0 e^2}{m_e \varepsilon_0}} = \frac{1}
 
 ### Q38
 #### Solution
-**Oui**, ce rayonnement atteint l'atmosphère terrestre et la traverse. La fréquence plasma de l'ionosphère (couche F, $n_e \sim 10^{12}$ m$^{-3}$) vaut $f_p \sim 9$ MHz : comme $90$ MHz $\gg 9$ MHz, l'onde n'est pas réfléchie par l'ionosphère ; elle franchit l'atmosphère (au-dessus de la fréquence de coupure ionosphérique, « fenêtre radio ») et atteint le sol, où les radiotélescopes la détectent.
+**Trajet jusqu'à la Terre.** À l'émission, la fréquence est à la coupure locale. Vers l'extérieur de la couronne, la densité électronique décroît et la fréquence plasma, proportionnelle à $\sqrt{n_e}$, diminue. Dès que $n_e<10^{14}\ \mathrm{m}^{-3}$, les $90\ \mathrm{MHz}$ de Q37 dépassent la coupure. L'onde peut donc atteindre l'atmosphère terrestre si elle ne rencontre pas de couche plus dense sur le trajet.
+
+**Traversée de l'atmosphère.** Pour une densité électronique maximale de l'ionosphère de l'ordre de $10^{12}\ \mathrm{m}^{-3}$, la fréquence plasma est de l'ordre de $9\ \mathrm{MHz}$. Elle est bien inférieure à $90\ \mathrm{MHz}$. L'onde peut donc aussi **atteindre le sol**.
 
 ### Q39
 #### Solution
 La fréquence d'émission est la fréquence plasma locale : $f^2 = K n_e$ avec $K = e^2/(4\pi^2\varepsilon_0 m_e) \approx 80{,}6$ SI. Avec $n_e(r) = N_1 e^{b R_s/r}$ ($N_1 = 4 \times 10^{10}$ m$^{-3}$, $b \approx 10$) :
 
-$$2f\frac{df}{dt} = K\frac{dn_e}{dt} = K v\frac{dn_e}{dr} = -v\,f^2\,\frac{b R_s}{r^2}$$
+$$
+\begin{aligned}
+2f\frac{df}{dt} &= Kv\frac{dn_e}{dr}\\
+&=-v f^2\frac{bR_s}{r^2}.
+\end{aligned}
+$$
 
 d'où :
 
 $$\boxed{v = -\frac{2r^2}{f\,b R_s}\frac{df}{dt}}$$
 
-Le balayage de 120 MHz à 75 MHz en 1 s correspond, via $n_e = f^2/K$, à $r$ passant de $\approx 1{,}19 R_s$ à $\approx 1{,}34 R_s$ (car $bR_s/r = \ln(n_e/N_1)$). Avec $\Delta r \approx 0{,}15 R_s \approx 1{,}0 \times 10^8$ m en $\Delta t = 1$ s :
+Pour estimer la vitesse moyenne, on inverse la relation entre le rayon et la fréquence,
+
+$$r(f)=\frac{bR_s}{\ln\!\left[f^2/(KN_1)\right]}.$$
+
+À $120\ \mathrm{MHz}$, on obtient $r\simeq 1{,}19R_s$. À $75\ \mathrm{MHz}$, on trouve $r\simeq 1{,}34R_s$. La distance radiale parcourue en une seconde vaut donc environ $0{,}15R_s$.
 
 $$\boxed{v \approx 1{,}0 \times 10^8\ \text{m/s} \approx \frac{c}{3}}$$
 
-**Commentaire** : les particules perturbatrices sont des électrons très rapides, de vitesse relativiste ($\sim c/3$, énergie cinétique $\sim 30$ keV), bien supérieure à la vitesse du son locale ; c'est cohérent avec l'interprétation des sursauts de type III, excités par des faisceaux d'électrons éjectés lors des éruptions.
+Cette vitesse radiale moyenne, de l'ordre du tiers de la vitesse de la lumière, dépasse de loin la vitesse thermique des électrons de la couronne (Q23). L'approximation $v\ll c$ devient discutable pour ces particules. Cette vitesse est compatible avec un faisceau d'électrons très énergétiques. La seule dérive de fréquence ne détermine pas la nature des particules.
 
 ## Partie IV — Prolongement de la couronne dans l'espace interplanétaire
 
@@ -368,25 +426,29 @@ $$\boxed{\vec{j}_t = -\lambda(T)\,\overrightarrow{\nabla} T}$$
 
 ### Q42
 #### Solution
-En régime permanent sans autre échange que diffusif, la conservation de l'énergie s'écrit $\overrightarrow{\nabla}\cdot\vec{j}_t = 0$. En symétrie sphérique, $T = T(r)$ et $\vec{j}_t = -\lambda(T)\dfrac{dT}{dr}\vec{u}_r$, donc :
+En régime permanent sans source, la puissance thermique $4\pi r^2 j_r$ traversant une sphère centrée sur le Soleil est indépendante de son rayon. La loi de Fourier donne $j_r=-\lambda(T)\,dT/dr$, donc, pour une constante $C$,
 
-$$\frac{1}{r^2}\frac{d}{dr}\left(r^2 \lambda(T)\frac{dT}{dr}\right) = 0 \quad\Longrightarrow\quad r^2\lambda(T)\frac{dT}{dr} = -C\ (\text{constante})$$
+$$r^2\lambda(T)\frac{dT}{dr}=-C.$$
 
 Avec $\lambda(T) = \lambda_0 (T/T_0)^{5/2}$ et en posant $u = (T/T_0)^{7/2}$ (de sorte que $du/dr = (7/2)(T/T_0)^{5/2}(1/T_0)\,dT/dr$) :
 
-$$r^2\frac{du}{dr} = \text{constante} \quad\Longrightarrow\quad u \text{ est affine en } \frac{1}{r}$$
+$$r^2\frac{du}{dr}=-\frac{7C}{2\lambda_0 T_0}$$
 
-La condition $T(r_0) = T_0$ donne finalement :
+Ainsi $u$ est affine en $1/r$. La condition $T(r_0)=T_0$ donne finalement
 
 $$\boxed{T(r) = T_0\left[1 - K\left(\frac{1}{r_0} - \frac{1}{r}\right)\right]^{2/7}}$$
 
-(forme annoncée par l'énoncé : $T$ affine de $1/r$ à une puissance près, $K$ constante homogène à une longueur, non déterminée ici).
+La constante $K$ est homogène à une longueur.
 
 ### Q43
 #### Solution
-Très loin du Soleil, $1/r \to 0$ et $T \ll T_0$ : il faut $1 - K/r_0 \approx 0$, donc :
+On néglige $T(\infty)$ devant $T_0$. La limite du crochet de Q42 est alors nulle, d'où $1-K/r_0=0$. Dans cette approximation,
 
-$$\boxed{K = r_0 \qquad \text{et} \qquad T(r) = T_0\left(\frac{r_0}{r}\right)^{2/7}}$$
+$$\boxed{K=r_0}$$
+
+$$\boxed{T(r)=T_0\left(\frac{r_0}{r}\right)^{2/7}}$$
+
+**IV.B — La mission Parker Solar Probe**
 
 ### Q44
 #### Solution
@@ -394,9 +456,13 @@ $$\boxed{K = r_0 \qquad \text{et} \qquad T(r) = T_0\left(\frac{r_0}{r}\right)^{2
 
 $$\boxed{T(r_p) = 10^6 \times \left(\frac{1{,}2}{9{,}6}\right)^{2/7} \approx 10^6 \times 0{,}55 \approx 5{,}5 \times 10^5\ \text{K}}$$
 
-Cette température de plasma dépasse largement les 1400 K du bouclier. **Mais** la couronne est extrêmement ténue à cette distance ($n_e \sim 10^{11}$ m$^{-3}$ d'après le modèle de la partie III) : le flux conductif $j_t = \lambda\,|dT/dr| \approx 0{,}05$ W/m² y est négligeable devant le flux radiatif solaire ($\sim 7 \times 10^5$ W/m² à 9,6 $R_s$). La température du bouclier est donc fixée par son **bilan radiatif** ($\sim 1400$ K), et non par la température cinétique du plasma : **le bouclier thermique est suffisant**.
+La température du plasma est très supérieure à $1400\ \mathrm K$. Si le bouclier était en équilibre thermique avec lui, il dépasserait donc sa limite de résistance. Or, d'après Q39, $n_e(r_p)\sim10^{11}\ \mathrm{m}^{-3}$. Dans ce milieu très ténu, la quantité d'énergie transmise par les particules dépend aussi de leur faible densité.
 
-**IV.B — La mission Parker Solar Probe**
+Le modèle de Q43 donne la densité de flux thermique radial **dans la couronne**,
+
+$$j_r(r_p)=\frac{2\lambda(T(r_p))T(r_p)}{7r_p}\simeq 4{,}8\times 10^{-2}\ \mathrm{W\,m^{-2}}.$$
+
+Ce flux ne mesure pas la puissance reçue par le bouclier. Sa température dépend notamment du rayonnement solaire absorbé et de la chaleur qu'il évacue. **Le bouclier peut donc suffire, mais les données ne permettent pas de garantir que sa température reste inférieure à $1400\ \mathrm K$.**
 
 ### Q45
 #### Solution
@@ -406,7 +472,11 @@ $$\boxed{T = 2\pi\sqrt{\frac{a^3}{\mathcal{G}M_s}} = 2\pi\sqrt{\frac{(5{,}82 \ti
 
 ### Q46
 #### Solution
-La vitesse au périhélie se déduit de la formule de Bernoulli (vis-viva) $v^2 = \mathcal{G}M_s(2/r - 1/a)$ évaluée en $r = r_p = 4{,}6 \times 10^{-2}$ u.a. $= 6{,}9 \times 10^9$ m :
+L'énergie mécanique par unité de masse sur une ellipse de demi-grand axe $a$ vaut $-\mathcal G M_s/(2a)$. En l'évaluant au périhélie, on obtient
+
+$$\frac{v_p^2}{2}-\frac{\mathcal G M_s}{r_p}=-\frac{\mathcal G M_s}{2a}.$$
+
+Avec $r_p=0{,}046\ \text{u.a.}=6{,}90\times10^9\ \mathrm m$, il vient
 
 $$\boxed{v_p = \sqrt{\mathcal{G}M_s\left(\frac{2}{r_p} - \frac{1}{a}\right)} \approx \sqrt{1{,}328 \times 10^{20} \times 2{,}73 \times 10^{-10}} \approx 1{,}9 \times 10^5\ \text{m/s} \approx 190\ \text{km/s}}$$
 
@@ -420,13 +490,23 @@ $$\boxed{p = \frac{2 r_a r_p}{r_a + r_p} \approx \frac{2 \times 0{,}73 \times 0{
 
 ### Q48
 #### Solution
-Le temps passé à $r \leq r_{10}$ s'obtient par la deuxième loi de Kepler (vitesse aréolaire constante), via l'anomalie excentrique $E$ définie par $r = a(1 - e\cos E)$. Le seuil $r_{10} = 10 R_s = 6{,}96 \times 10^9$ m correspond à :
+On conserve les données orbitales de Q45, sans arrondir $p$ ni $e$ avant le calcul de l'angle. Comme $r_p=6{,}90\times10^9\ \mathrm m$ et $r_{10}=6{,}96\times10^9\ \mathrm m$, les deux passages à la distance $r_{10}$ ont lieu aux angles $\pm\theta_{10}$, avec
 
-$$\cos E_1 = \frac{1 - r_{10}/a}{e} \approx \frac{1 - 0{,}1196}{0{,}881} \approx 0{,}9988 \quad\Rightarrow\quad E_1 \approx 0{,}048\ \text{rad}$$
+$$\theta_{10}=\arccos\!\left(\frac{p/r_{10}-1}{e}\right)\simeq 0{,}192\ \mathrm{rad}.$$
 
-L'anomalie moyenne à cet instant est $M_1 = E_1 - e\sin E_1 \approx 5{,}8 \times 10^{-3}$ rad, et le temps total passé à l'intérieur, pour une révolution de période $T$, est $\Delta t = (2M_1/2\pi)\,T = M_1 T/\pi$ :
+La force est centrale. La conservation du moment cinétique par unité de masse donne $r^2\dot\theta=r_pv_p$, car la vitesse au périhélie est orthogonale au rayon. Par symétrie,
 
-$$\boxed{\Delta t \approx \frac{5{,}8 \times 10^{-3} \times 7{,}7 \times 10^6}{\pi}\ \text{s} \approx 1{,}4 \times 10^4\ \text{s} \approx 3{,}9\ \text{h} \approx 0{,}16\ \text{jour}}$$
+$$\Delta t=\frac{2}{r_pv_p}\int_0^{\theta_{10}}\left(\frac{p}{1+e\cos\theta}\right)^2\,d\theta.$$
+
+Sur cet arc, $r_p^2\leq r^2\leq r_{10}^2$. On en déduit l'encadrement
+
+$$\frac{2\theta_{10}r_p}{v_p}\leq\Delta t\leq\frac{2\theta_{10}r_{10}^2}{r_pv_p}.$$
+
+Les bornes valent environ $3{,}87$ et $3{,}94\ \mathrm h$, ce qui suffit pour estimer
+
+$$\boxed{\Delta t\simeq 1{,}4\times10^4\ \mathrm s\simeq3{,}9\ \mathrm h}$$
+
+Ce résultat est très sensible à la valeur du périhélie. Avec l'unité astronomique arrondie de l'énoncé, Q45 donne $r_p\simeq9{,}91R_s$. Si l'on retient plutôt $r_p=9{,}6R_s$ indiqué en Q44 et le même aphélie, on obtient $\theta_{10}\simeq0{,}416\ \mathrm{rad}$ et, par intégration numérique, **environ $8{,}2\ \mathrm h$**.
 
 ## Partie V — Correction de trajectoire
 
@@ -456,9 +536,13 @@ $$\boxed{\Delta_r H^\circ = -50{,}6\ \text{kJ}\cdot\text{mol}^{-1} < 0 \; : \tex
 
 ### Q52
 #### Solution
-En transformation **adiabatique** ($Q = 0$) et **monobare** ($P = P_{ext}$ constante), le premier principe donne $\Delta H = Q_P = 0$. Pour une mole de $\mathrm{N_2H_4}$ décomposée, en négligeant la capacité thermique du liquide devant celles des gaz produits :
+L'évolution est adiabatique et la pression extérieure est constante. Si le seul travail est celui des forces de pression et si les états initial et final sont en équilibre mécanique avec l'extérieur, alors $\Delta H=Q=0$.
 
-$$\Delta H \approx \Delta_r H^\circ + \left[C_{P,m}^\circ(\mathrm{N_2}) + 2 C_{P,m}^\circ(\mathrm{H_2})\right]\Delta T = 0$$
+Pour une mole d'hydrazine liquide initialement à $298\ \mathrm K$, on décompose le bilan en deux étapes fictives. On fait d'abord réagir totalement l'hydrazine à $298\ \mathrm K$, puis on chauffe les gaz produits jusqu'à $T_f$. Avec des capacités thermiques molaires constantes, le bilan par mole d'hydrazine s'écrit
+
+$$\Delta_r H^\circ + \left[C_{P,m}^\circ(\mathrm{N_2})+2C_{P,m}^\circ(\mathrm{H_2})\right]\Delta T=0.$$
+
+Seuls les produits sont chauffés dans cette seconde étape.
 
 $$\boxed{\Delta T = \frac{-\Delta_r H^\circ}{29{,}1 + 2 \times 28{,}8} = \frac{50{,}6 \times 10^3}{86{,}7} \approx 5{,}8 \times 10^2\ \text{K}}$$
 
@@ -466,53 +550,86 @@ Si la chambre part de 298 K, elle atteint environ **880 K**.
 
 ### Q53
 #### Solution
-On peut améliorer le modèle en prenant en compte : la **capacité thermique du liquide** $\mathrm{N_2H_4}$ et sa variation avec $T$ ; la dépendance en température des $C_{P,m}^\circ$ des gaz ; la **dissociation partielle** des produits ($\mathrm{H_2}$, $\mathrm{N_2}$) à haute température, qui absorbe de l'énergie ; une décomposition **incomplète** (équilibre chimique) ; les **pertes thermiques** vers les parois (la transformation n'est pas parfaitement adiabatique) et par rayonnement.
+On peut intégrer les capacités thermiques molaires des gaz entre $T_i$ et $T_f$ en tenant compte de leur variation avec la température. On peut aussi tenir compte de l'échauffement du catalyseur et des parois, des pertes thermiques et d'une éventuelle décomposition incomplète. Si le liquide entre à une température différente de la température de référence, il faut corriger son enthalpie initiale.
 
 **V.B — Synthèse de l'hydrazine**
 
 ### Q54
 #### Solution
-$\mathrm{NH_3}$ est un **réactif** de la seconde étape. Un large excès de $\mathrm{NH_3}$ diminue le quotient réactionnel $Q_r$ (dénominateur de $Q_r$ augmenté) : tant que $Q_r < K^\circ$, la réaction évolue dans le sens direct. Par le **principe de Le Chatelier**, déplacer l'équilibre vers la droite améliore le **rendement** de la réaction en $\mathrm{N_2H_4}$ produit par quantité de monochloramine (réactif coûteux) engagée.
+En assimilant l'activité de l'eau à l'unité, le quotient de la seconde réaction est
+
+$$Q_r=\frac{a(\mathrm{N_2H_4})\,a(\mathrm{Cl^-})}{a(\mathrm{NH_2Cl})\,a(\mathrm{NH_3})\,a(\mathrm{HO^-})}.$$
+
+À température fixée, augmenter l'activité de l'ammoniac, les autres activités restant inchangées, diminue $Q_r$ sans modifier $K^\circ$. À partir de l'équilibre, on obtient alors $Q_r<K^\circ$. L'évolution dans le sens direct est favorisée, ce qui augmente le rendement en hydrazine par rapport à la monochloramine introduite.
 
 ### Q55
 #### Solution
-$\mathrm{NH_3}$ est en large excès ($1{,}00$ mol/L contre $2{,}00 \times 10^{-3}$ mol/L) : sa concentration reste quasiment constante, et la loi $v = k[\mathrm{NH_2Cl}]^\alpha[\mathrm{NH_3}]$ se réduit à $v \approx k' [\mathrm{NH_2Cl}]^\alpha$ avec $k' = k[\mathrm{NH_3}]$. Pour $\alpha = 1$, la loi intégrée $\ln([\mathrm{NH_2Cl}]_0/[\mathrm{NH_2Cl}]) = k't$ doit donner une droite passant par l'origine. Avec le tableau 2, $\ln(2{,}00 \times 10^{-3}/[\mathrm{NH_2Cl}])$ vaut 0 ; 0,072 ; 0,145 ; 0,217 ; 0,357 ; 0,503 ; 0,642 à $t$ = 0 ; 10 ; 20 ; 30 ; 50 ; 70 ; 90 min : le rapport à $t$ reste constant, égal à $\approx 7{,}2 \times 10^{-3}$ min⁻¹. **L'hypothèse $\alpha = 1$ est validée** (ordre 1 par rapport à la monochloramine).
+L'ammoniac est en excès d'un facteur 500. Même à conversion totale, sa concentration varie d'au plus $0{,}2\,\%$. En notant $C=[\mathrm{NH_2Cl}]$ et $k'=k[\mathrm{NH_3}]_0$, l'hypothèse $\alpha=1$ conduit à $-dC/dt=k'C$, soit
+
+$$\ln\!\left(\frac{C_0}{C(t)}\right)=k't.$$
+
+Avec les données du tableau 2, on obtient
+
+$$
+\begin{array}{c|rrrrrrr}
+t\ (\mathrm{min}) & 0 & 10 & 20 & 30 & 50 & 70 & 90\\
+\hline
+\ln(C_0/C) & 0 & 0{,}073 & 0{,}145 & 0{,}217 & 0{,}357 & 0{,}503 & 0{,}644
+\end{array}
+$$
+
+Pour $t>0$, les rapports $\ln(C_0/C)/t$ vont de $7{,}13$ à $7{,}26$ en unités de $10^{-3}\ \mathrm{min^{-1}}$. Ces valeurs s'écartent de moins de 2 % les unes des autres. **Les données sont compatibles avec l'ordre 1** en monochloramine.
 
 ### Q56
 #### Solution
-La pente de la droite précédente est $k' = k[\mathrm{NH_3}]_0$ :
+La pente de la droite ajustée en imposant le passage par l'origine vaut $k'\simeq 7{,}17\times10^{-3}\ \mathrm{min}^{-1}$. En divisant par $[\mathrm{NH_3}]_0=1{,}00\ \mathrm{mol\,L^{-1}}$, on trouve
 
-$$\boxed{k = \frac{7{,}2 \times 10^{-3}\ \text{min}^{-1}}{1{,}00\ \text{mol}\cdot\text{L}^{-1}} \approx 7{,}2 \times 10^{-3}\ \text{L}\cdot\text{mol}^{-1}\cdot\text{min}^{-1} \; \left(\approx 1{,}2 \times 10^{-4}\ \text{L}\cdot\text{mol}^{-1}\cdot\text{s}^{-1}\right)}$$
+$$\boxed{k = \frac{7{,}17 \times 10^{-3}\ \text{min}^{-1}}{1{,}00\ \text{mol}\cdot\text{L}^{-1}} \approx 7{,}2 \times 10^{-3}\ \text{L}\cdot\text{mol}^{-1}\cdot\text{min}^{-1} \; \left(\approx 1{,}2 \times 10^{-4}\ \text{L}\cdot\text{mol}^{-1}\cdot\text{s}^{-1}\right)}$$
 
 ### Q57
 #### Solution
-On mesure expérimentalement la constante de vitesse $k$ à **plusieurs températures** (en thermostatant le milieu réactionnel). La loi d'Arrhenius $k = A\,e^{-E_a/(\mathcal{R}T)}$ donne $\ln k = \ln A - \dfrac{E_a}{\mathcal{R}}\dfrac{1}{T}$ : le tracé de $\ln k$ en fonction de $1/T$ est une droite de pente $-E_a/\mathcal{R}$, d'où l'on tire l'**énergie d'activation** $E_a$.
+On mesure expérimentalement la constante de vitesse $k$ à **plusieurs températures** (en thermostatant le milieu réactionnel).
+
+La loi d'Arrhenius $k = A\,e^{-E_a/(\mathcal{R}T)}$ donne $\ln k = \ln A - \dfrac{E_a}{\mathcal{R}}\dfrac{1}{T}$ : le tracé de $\ln k$ en fonction de $1/T$ est une droite de pente $-E_a/\mathcal{R}$, d'où l'on tire l'**énergie d'activation** $E_a$.
 
 ### Q58
 #### Solution
-À 27,3 °C = 300,45 K, on a mesuré $k \approx 7{,}2 \times 10^{-3}$ L·mol⁻¹·min⁻¹. À 130 °C = 403 K, par Arrhenius avec $E_a = 74{,}0$ kJ/mol :
+Avec $T_1=300{,}45\ \mathrm K$ et $T_2\simeq403\ \mathrm K$, la loi d'Arrhenius donne
 
-$$k(403\ \text{K}) = k(300{,}45\ \text{K})\exp\left[\frac{E_a}{\mathcal{R}}\left(\frac{1}{300{,}45} - \frac{1}{403}\right)\right] \approx 7{,}2 \times 10^{-3} \times e^{7{,}54} \approx 13{,}5\ \text{L}\cdot\text{mol}^{-1}\cdot\text{min}^{-1}$$
+$$
+\begin{aligned}
+\frac{k(T_2)}{k(T_1)}
+&=\exp\!\left[\frac{E_a}{\mathcal R}\left(\frac{1}{T_1}-\frac{1}{T_2}\right)\right]\\
+&\simeq\exp\!\left[\frac{74\,000}{8{,}314}\left(\frac{1}{300{,}45}-\frac{1}{403}\right)\right]\\
+&\simeq 1{,}88\times10^3.
+\end{aligned}
+$$
 
-$\mathrm{NH_3}$ (30 mol/L) reste en large excès devant $\mathrm{NH_2Cl}$ (1 mol/L) : pseudo-ordre 1, $k' = k[\mathrm{NH_3}]_0 \approx 13{,}5 \times 30 \approx 4{,}0 \times 10^2$ min⁻¹, et :
+En utilisant la pente ajustée de Q56 avant arrondi, $k(T_2)\simeq13{,}5\ \mathrm{L\,mol^{-1}\,min^{-1}}$. L'ammoniac est encore en large excès (30 moles pour une mole de monochloramine). Dans le modèle de pseudo-ordre 1, $k'=k(T_2)[\mathrm{NH_3}]_0\simeq404\ \mathrm{min^{-1}}$, d'où
 
 $$\boxed{t_{1/2} = \frac{\ln 2}{k'} \approx \frac{0{,}693}{404}\ \text{min} \approx 1{,}7 \times 10^{-3}\ \text{min} \approx 0{,}10\ \text{s}}$$
 
-La demi-réaction est quasi instantanée dans les conditions réelles de synthèse.
+Cette estimation suppose que la loi cinétique simplifiée reste valable aux concentrations et à la température de synthèse.
 
 ### Q59
 #### Solution
-Par définition du pH, $10^{pH} = 1/[\mathrm{H_3O^+}]$, et comme $[\mathrm{HO^-}] = K_e/[\mathrm{H_3O^+}] = K_e \times 10^{pH}$ (en unités mol/L), le second terme s'écrit $k_2 \times 10^{pH} = (k_2/K_e)\,[\mathrm{HO^-}]$. La constante de vitesse est donc la somme de deux contributions :
+À température fixée, $K_e=a(\mathrm{H_3O^+})a(\mathrm{HO^-})$ et $a(\mathrm{H_3O^+})=10^{-\mathrm{pH}}$. Ainsi $10^{\mathrm{pH}}=a(\mathrm{HO^-})/K_e$. Dans l'approximation des solutions diluées, $a(\mathrm{HO^-})\simeq[\mathrm{HO^-}]/c^\circ$ avec $c^\circ=1\ \mathrm{mol\,L^{-1}}$.
 
-$$\boxed{k = k_1 + k_{\mathrm{HO^-}}[\mathrm{HO^-}]}$$
+En posant $k_{\mathrm{HO^-}}=k_2/(K_e c^\circ)$, on obtient
 
-ce qui traduit **deux chemins réactionnels en parallèle** : l'un indépendant du pH (constante $k_1$), l'autre **catalysé par les ions hydroxyde** $\mathrm{HO^-}$ (constante $k_2/K_e$). La réaction est d'autant plus rapide que le pH est élevé.
+$$\boxed{k\simeq k_1+k_{\mathrm{HO^-}}[\mathrm{HO^-}]}$$
+
+La vitesse est donc la somme de deux contributions,
+
+$$v\simeq k_1[\mathrm{NH_2Cl}][\mathrm{NH_3}]+k_{\mathrm{HO^-}}[\mathrm{HO^-}][\mathrm{NH_2Cl}][\mathrm{NH_3}].$$
+
+Cette somme est compatible avec **deux voies parallèles**, l'une indépendante du pH et l'autre accélérée par les ions hydroxyde. Dans une interprétation par catalyse basique, l'ion qui intervient comme catalyseur est régénéré. Il faut distinguer ce rôle cinétique de la consommation stœchiométrique de $\mathrm{HO^-}$ dans le bilan global.
 
 **V.C — Analyse de la pureté de l'hydrazine**
 
 ### Q60
 #### Solution
-On se place au **maximum d'absorption de l'azine**, $\lambda_{max} = 455$ nm (figure 8, gauche) : c'est là que le coefficient d'absorption molaire $\varepsilon$ est maximal, donc que l'absorbance $A = \varepsilon l c$ est la plus grande pour une concentration donnée — **sensibilité maximale** et erreur relative minimale. C'est aussi loin du domaine d'absorption intense du réactif PDAB (excessif), qui absorbe aux courtes longueurs d'onde : on limite ainsi les interférences.
+D'après le spectre de la figure 8, le coefficient d'absorption molaire de l'azine est maximal à **$455\ \mathrm{nm}$**. À épaisseur de cuve fixée, la pente $\partial A/\partial c=\varepsilon(\lambda)l$ est donc maximale. C'est là que la mesure est **la plus sensible aux variations de concentration**. De plus, au sommet de la bande, une petite erreur de réglage de la longueur d'onde influe peu sur l'absorbance.
 
 ### Q61
 #### Solution
@@ -533,7 +650,7 @@ Protocole de dilution au 1/100 : prélever **$1{,}00$ mL** de solution mère à 
 
 ### Q63
 #### Solution
-Il faut attendre **20 minutes** que la réaction de formation de l'azine soit **terminée** : le PDAB étant en large excès, la réaction évolue jusqu'à épuisement de l'hydrazine ; l'absorbance atteint alors sa valeur maximale et stable, proportionnelle à la quantité d'hydrazine initialement présente. Une mesure prématurée conduirait à une absorbance trop faible et à une **sous-estimation** de la teneur.
+La formation de l'azine prend du temps. Le délai de 20 minutes permet d'attendre la stabilisation de l'absorbance. Le dosage suppose que la réaction avec le PDAB en excès est alors quantitative. Une mesure prématurée conduirait à une absorbance trop faible et à une **sous-estimation** de la teneur.
 
 ### Q64
 #### Solution
@@ -541,7 +658,9 @@ D'après la loi de Beer-Lambert dans $S_1$ :
 
 $$c_{azine}(S_1) = \frac{A_1}{\varepsilon l} = \frac{0{,}90}{58\,050 \times 1} \approx 1{,}55 \times 10^{-5}\ \text{mol}\cdot\text{L}^{-1}$$
 
-La stœchiométrie de la réaction (figure 7) est 1 mol de $\mathrm{N_2H_4}$ pour 1 mol d'azine formée, donc $c(\mathrm{N_2H_4}, S_1) = 1{,}55 \times 10^{-5}$ mol/L. La préparation de $S_1$ (5,0 mL de $S_0$ dans une fiole de 50 mL) réalise une dilution au 1/10 :
+D'après la figure 7, une mole d'hydrazine consommée donne une mole d'azine. La quantité d'azine formée dans les $50\ \mathrm{mL}$ de $S_1$ est donc égale à la quantité d'hydrazine introduite avec les $5{,}0\ \mathrm{mL}$ de $S_0$. On a ainsi
+
+$$c(\mathrm{N_2H_4},S_0)\times 5{,}0\ \mathrm{mL}=c_{\mathrm{azine}}(S_1)\times 50\ \mathrm{mL}.$$
 
 $$\boxed{c(\mathrm{N_2H_4}, S_0) = 10 \times 1{,}55 \times 10^{-5} \approx 1{,}55 \times 10^{-4}\ \text{mol}\cdot\text{L}^{-1}}$$
 
@@ -551,17 +670,21 @@ $S_0$ résulte d'une dilution au 1/100 000 de la solution obtenue en portant un 
 
 $$c_{\text{éch}} = 2 \times 10^5 \times c(S_0) = 2 \times 10^5 \times 1{,}55 \times 10^{-4} \approx 31{,}0\ \text{mol}\cdot\text{L}^{-1}$$
 
-La teneur massique est $w = c_{\text{éch}} M/\rho$ avec $\rho = 1{,}005$ g/mL $= 1005$ g/L et $M = 32{,}0$ g/mol :
+On assimile la masse volumique de l'échantillon à celle de l'hydrazine liquide, soit $\rho=1{,}005\ \mathrm{g/mL}=1005\ \mathrm{g/L}$. Avec $M=32{,}0\ \mathrm{g/mol}$, la teneur massique vaut $w=c_{\text{éch}}M/\rho$, d'où
 
 $$\boxed{w = \frac{31{,}0 \times 32{,}0}{1005} \approx 0{,}987 \; \text{soit} \approx 98{,}7\ \%}$$
 
-**Conclusion** : la teneur massique en hydrazine (≈ 98,7 %, soit ≈ 99 %) est **inférieure aux 99,5 % exigés** pour le grade spatial : l'échantillon analysé n'est pas conforme.
+**Conclusion.** La teneur massique estimée est de $98{,}7\,\%$, inférieure au seuil de $99{,}5\,\%$. D'après cette mesure, l'échantillon ne satisfait pas au critère du grade spatial.
 
 ## Bilan
 
-- **Partie I (couronne solaire, température)** : atmosphère isotherme de gaz parfait → loi de Boltzmann $n = n_0 e^{-z/H}$, hauteur d'échelle $H = k_B T/(mg_s)$ ; en symétrie sphérique $g(r) = g_s R_s^2/r^2$ et $n(r) = n'_0\exp[-(R_s/H)(1-R_s/r)]$ (ln n affine en 1/r) → $T \sim 10^6$ K. Ionisation du fer : photon d'énergie $\geq 355$ eV (λ ≤ 3,5 nm, domaine X) ; chocs électron-ion : $T \geq E_1/(3k_B) \approx 1{,}4 \times 10^6$ K. Élargissement Doppler thermique : $\Delta\lambda = \lambda_0\sqrt{k_BT/(m_{Fe}c^2)}$ → $T \approx 1{,}9 \times 10^6$ K pour la raie verte de FeXIV.
+- **Partie I (couronne solaire, température)** : atmosphère isotherme de gaz parfait → loi de Boltzmann $n = n_0 e^{-z/H}$, hauteur d'échelle $H = k_B T/(mg_s)$ ; en symétrie sphérique $g(r) = g_s R_s^2/r^2$ et $n(r) = n'_0\exp[-(R_s/H)(1-R_s/r)]$ (ln n affine en 1/r) → $T \sim 10^6$ K.
+  Ionisation du fer : photon d'énergie $\geq 355$ eV (λ ≤ 3,5 nm, domaine X) ; chocs électron-ion : $T > E_1/(3k_B) \approx 1{,}4 \times 10^6$ K. Élargissement Doppler thermique : $\Delta\lambda = \lambda_0\sqrt{k_BT/(m_{Fe}c^2)}$ → $T \approx 1{,}9 \times 10^6$ K pour la raie verte de FeXIV.
 - **Partie II (contenu électronique)** : OPPH, $\vec{\Pi} = \varepsilon_0 c E^2\vec{u}_z$, $I = \varepsilon_0 c E_0^2/2$ ; diffusion Thomson $\sigma = (8\pi/3)r_e^2 = 6{,}65 \times 10^{-29}$ m² ; colonne : $I(h) = I(0)e^{-N\sigma}$, $f \approx N\sigma$, $\bar n_e \approx 3{,}6 \times 10^{13}$ m⁻³.
-- **Partie III (radio)** : plasma conducteur $\sigma(\omega) = n_e e^2/(i m_e\omega)$, dispersion $k^2 = (\omega^2-\omega_p^2)/c^2$, propagation ssi $\omega > \omega_p$ ; oscillations plasma $\omega = \omega_p$ (équations linéarisées III.1–III.3) ; $f_p \approx 90$ MHz à $n_0 = 10^{14}$ m⁻³, au-dessus de la fréquence de coupure ionosphérique → l'onde atteint le sol ; sursaut de type III : $v = -(2r^2/(f b R_s))\,df/dt \approx 10^8$ m/s $\approx c/3$.
-- **Partie IV (milieu interplanétaire, PSP)** : loi de Fourier, $\lambda \propto T^{5/2}$ ; en régime permanent $r^2\lambda(T)\,dT/dr = $ cte → $T(r) = T_0(r_0/r)^{2/7}$ ; à 9,6 $R_s$ le plasma est à $\sim 5 \times 10^5$ K mais le flux conductif y est négligeable (milieu ténu) → le bouclier (1400 K, bilan radiatif) suffit. Kepler : $T \approx 89$ j, $v_p \approx 190$ km/s, $e \approx 0{,}88$, $p \approx 0{,}087$ u.a. ; durée à $r \leq 10 R_s$ : ≈ 1,4 × 10⁴ s ≈ 3,9 h par révolution (anomalie excentrique).
-- **Partie V (hydrazine)** : $\mathrm{N_2H_4(l) \to N_2(g) + 2H_2(g)}$, $\Delta_rH^\circ = -50{,}6$ kJ/mol (exothermique), $\Delta T_{adiabatique,monobare} \approx 5{,}8 \times 10^2$ K ; cinétique Raschig : ordre 1 en $\mathrm{NH_2Cl}$ ($k \approx 7{,}2 \times 10^{-3}$ L·mol⁻¹·min⁻¹ à 27,3 °C), Arrhenius $E_a = 74$ kJ/mol → $t_{1/2} \approx 0{,}1$ s à 130 °C avec 30 mol/L de $\mathrm{NH_3}$ ; $k = k_1 + k_2 10^{pH}$ = deux chemins dont un catalysé par $\mathrm{HO^-}$ ; titrage Beer-Lambert à 455 nm : $c(S_0) \approx 1{,}55 \times 10^{-4}$ mol/L, teneur massique ≈ 98,7 % < 99,5 % (échantillon non conforme).
-- **Limites** : les lectures sur les figures 3 et 4 (positions des maxima des courbes d'ionisation) sont des lectures graphiques sur images non OCRisées, signalées comme telles ; le reste des réponses est déductible du texte et des données numériques.
+- **Partie III (radio)** : plasma conducteur $\sigma(\omega) = n_e e^2/(i m_e\omega)$, dispersion $k^2 = (\omega^2-\omega_p^2)/c^2$, propagation ssi $\omega > \omega_p$ ; oscillations plasma $\omega = \omega_p$ (équations linéarisées III.1–III.3).
+  $f_p \approx 90$ MHz à $n_0 = 10^{14}$ m⁻³, au-dessus de la fréquence de coupure ionosphérique → l'onde atteint le sol ; sursaut de type III : $v = -(2r^2/(f b R_s))\,df/dt \approx 10^8$ m/s $\approx c/3$.
+- **Partie IV (milieu interplanétaire, PSP)** — La loi de Fourier avec $\lambda\propto T^{5/2}$ conduit à $T(r)=T_0(r_0/r)^{2/7}$. À $9{,}6R_s$, le plasma est à $5{,}5\times10^5\ \mathrm{K}$. La température du bouclier exige un bilan des échanges thermiques.
+  La période est d'environ 89 jours, avec $v_p\simeq190\ \mathrm{km/s}$, $e\simeq0{,}88$ et $p\simeq0{,}087$ u.a. À $r\leq 10R_s$, la loi des aires donne 3,9 h avec le périhélie de Q45 et 8,2 h avec celui de Q44.
+- **Partie V (hydrazine)** : $\mathrm{N_2H_4(l) \to N_2(g) + 2H_2(g)}$, $\Delta_rH^\circ = -50{,}6$ kJ/mol (exothermique), $\Delta T_{adiabatique,monobare} \approx 5{,}8 \times 10^2$ K.
+  Cinétique Raschig : ordre 1 en $\mathrm{NH_2Cl}$ ($k \approx 7{,}2 \times 10^{-3}$ L·mol⁻¹·min⁻¹ à 27,3 °C), Arrhenius $E_a = 74$ kJ/mol → $t_{1/2} \approx 0{,}1$ s à 130 °C avec 30 mol/L de $\mathrm{NH_3}$.
+  La loi $k = k_1 + k_2 10^{\mathrm{pH}}$ est compatible avec deux voies dont une catalysée par $\mathrm{HO^-}$ ; titrage Beer-Lambert à 455 nm : $c(S_0) \approx 1{,}55 \times 10^{-4}$ mol/L, teneur massique ≈ 98,7 % < 99,5 % (échantillon non conforme).
