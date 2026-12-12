@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) (septembre) — Polynésie jour 1, jour 1 2025 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Polynésie, septembre 2025, jour 1 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -156,6 +158,8 @@ $$V(X)=10\times0{,}747\times0{,}253$$
 
 $$\boxed{V(X)=1{,}88991}$$
 
+Au millième, $V(X)\approx1{,}890$.
+
 Sur un grand nombre de groupes comparables de dix candidats, on attend en moyenne $7{,}47$ réussites par groupe.
 
 ### Q4
@@ -179,6 +183,8 @@ L’indépendance admise de $X$ et $Y$ donne $V(Z)=V(X)+V(Y)$. Par conséquent,
 $$V(Z)=1{,}88991+9{,}81$$
 
 $$\boxed{V(Z)=11{,}69991}$$
+
+Au millième, $V(Z)\approx11{,}700$.
 
 **b.** Les seuils $20$ et $40$ sont chacun à une distance de $10$ de l’espérance. L’événement demandé correspond à $\lvert Z-30\rvert>10$, donc il est inclus dans $D=\{\lvert Z-30\rvert\ge10\}$. L’inégalité de Bienaymé–Tchebychev majore la probabilité de $D$ par la variance divisée par le carré du seuil.
 
@@ -226,12 +232,16 @@ L’année 2005 correspond à $x=5$, d’où
 
 $$y(5)=10+40e^{0{,}25}$$
 
-| Année | Temps écoulé en années | Effectif recensé | Effectif modélisé au centième |
-| --- | ---: | ---: | ---: |
-| 2000 | 0 | 50 | 50,00 |
-| 2005 | 5 | 64 | 61,36 |
-| 2010 | 10 | 80 | 75,95 |
-| 2015 | 15 | 100 | 94,68 |
+$$
+\begin{array}{c|r|r|r}
+\text{Année} & x\ \text{(ans)} & \text{Effectif recensé} & \text{Effectif modélisé au centième}\\
+\hline
+2000 & 0 & 50 & 50{,}00\\
+2005 & 5 & 64 & 61{,}36\\
+2010 & 10 & 80 & 75{,}95\\
+2015 & 15 & 100 & 94{,}68
+\end{array}
+$$
 
 La valeur de 2000 coïncide avec le recensement, comme l’impose la condition initiale. **Le modèle sous-estime les trois effectifs suivants.** En 2015, l’écart est d’environ $5{,}32$ individus.
 
@@ -317,7 +327,7 @@ La condition de départ est $15e^{-0{,}05x}-1\ge0$. En ajoutant $1$ puis en divi
 
 $$e^{-0{,}05x}\ge\frac1{15}$$
 
-Le logarithme est strictement croissant sur les réels positifs. La condition équivaut donc à
+Le logarithme est strictement croissant sur $]0\,;+\infty[$. La condition équivaut donc à
 
 $$-0{,}05x\ge\ln\left(\frac1{15}\right)$$
 
@@ -341,10 +351,14 @@ $$f''(x)=\frac{30e^{-0{,}05x}}{(1+15e^{-0{,}05x})^3}\bigl(15e^{-0{,}05x}-1\bigr)
 
 Le premier facteur est strictement positif. Le signe de $f''$ et la convexité suivent donc de la question 5.
 
-| Intervalle | Signe de $f''$ à l’intérieur | Convexité de $f$ |
-| --- | --- | --- |
-| $[0\,;a]$ | Positif | Convexe |
-| $[a\,;+\infty[$ | Négatif | Concave |
+$$
+\begin{array}{c|c|c}
+\text{Intervalle} & \text{Signe de } f'' \text{ à l’intérieur} & \text{Convexité de } f\\
+\hline
+{[0\,;a]} & \text{Positif} & \text{Convexe}\\
+{[a\,;+\infty[} & \text{Négatif} & \text{Concave}
+\end{array}
+$$
 
 Le changement de signe de $f''$ en $a$ donne un unique point d’inflexion. Comme $15e^{-0{,}05a}=1$, on a $f(a)=800/2$. Le point d’inflexion est **$I\bigl(20\ln(15)\,;400\bigr)$**.
 
@@ -404,7 +418,7 @@ Les neuf valeurs affichées augmentent, avec des écarts qui se resserrent. On c
 La variable `c` passe de `1` à `0` en cas de baisse stricte. L’affichage `1` signifie que chaque valeur calculée est inférieure ou égale à la suivante. **Il est compatible avec la conjecture de croissance.**
 
 > [!PIEGE]
-> La comparaison `>` accepte que deux valeurs numériques successives soient égales. Ce test porte sur les valeurs approchées d’un préfixe fini de la suite. La preuve pour tous les rangs se fait par récurrence.
+> En cas d’égalité, la comparaison `L[i] > L[i + 1]` vaut `False` et `c` reste inchangé. Ce test porte sur les valeurs approchées d’un préfixe fini de la suite. La preuve pour tous les rangs se fait par récurrence.
 
 ## Exercice 3 · Partie B — Étude de la convergence de la suite $(u_n)$
 
@@ -462,14 +476,14 @@ On a $g(6)=2+\ln(33)$ et $33<e^4$, donc $g(6)<6$. Les trois inégalités de $\ma
 ### Q1
 
 > [!INDICATION]
-> Pour a), distinguez les intervalles où $f$ est strictement monotone. Si le tableau n’est pas visible, dérivez $f$ et factorisez le numérateur de $f'$.
+> Pour a), repérez dans le tableau de la page 7 les intervalles où $f$ est strictement monotone.
 
 > [!INDICATION]
 > Pour b), testez la borne gauche du domaine et recherchez à la calculatrice un changement de signe sur la branche décroissante.
 
 #### Solution
 
-**a.** Le tableau de la page 7 manque dans l’extraction texte. On retrouve les variations en dérivant $f$. Pour $x\ge2$,
+**a.** On peut vérifier les variations données dans le tableau de la page 7 en dérivant $f$. Pour $x\ge2$,
 
 $$f'(x)=\frac{2x}{x^2-3}-1$$
 
