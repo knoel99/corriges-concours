@@ -1,0 +1,26 @@
+{
+  "slug": "bac-technologique_sti2d_extrait-b-o-n24-du-12-juin-2025_2025",
+  "epreuve": {
+    "concours": "Bac technologique",
+    "filiere": "STI2D",
+    "matiere": "Extrait B O N°24 du 12 juin 2025",
+    "annee": 2025
+  },
+  "questions": 0,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.3-astra",
+      "provider": "codex",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.3-astra"
+  }
+}
