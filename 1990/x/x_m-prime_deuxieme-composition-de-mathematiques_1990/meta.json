@@ -1,0 +1,26 @@
+{
+  "slug": "x_m-prime_deuxieme-composition-de-mathematiques_1990",
+  "epreuve": {
+    "concours": "X-ENS",
+    "filiere": "M prime",
+    "matiere": "Deuxième composition de mathématiques",
+    "annee": 1990
+  },
+  "questions": 13,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.3-astra",
+      "provider": "codex",
+      "effort": "ultra",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.3-astra"
+  }
+}
