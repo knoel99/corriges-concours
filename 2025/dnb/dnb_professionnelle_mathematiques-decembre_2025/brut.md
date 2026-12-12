@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série professionnelle, session 2025 — sujet de décembre 2025 (code 25PROMATNC1, durée 2 h 00, 100 points, 12 pages). Les candidats répondent directement sur le sujet. L'usage de la calculatrice avec mode examen activé est autorisé (calculatrice « type collège » également autorisée) ; l'utilisation du dictionnaire est interdite. Le sujet comporte **sept exercices indépendants**, réunis autour du thème de l'apiculture (David, producteur de miel) :
@@ -14,9 +16,7 @@
 - **Exercice 4 — Géométrie (15 points)** : rectangle ABDE, triangle BCD isocèle en C, F milieu de [BD] ; théorème de Pythagore et cosinus dans un triangle rectangle ;
 - **Exercice 5 — Masse et volume de miel (20 points)** : proportionnalité masse/volume, fonction linéaire $f(x) = 1{,}4x$, formule de tableur, moyenne sur 5 ruches puis sur 6 ruches ;
 - **Exercice 6 — Statistiques (16 points)** : effectifs, fréquences en pourcentage, lecture de phrases à compléter, histogramme des effectifs ;
-- **Exercice 7 — Logo en alvéole (10 points)** : scripts de type Scratch traçant un hexagone régulier, probabilité, correction d'un script erroné.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (triangle de la question e) de l'exercice 1, schéma coté de l'exercice 3, schéma de l'exercice 4, grille de l'histogramme de l'exercice 6, programmes A/B/C et script de David de l'exercice 7). Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue).
+- **Exercice 7 — Logo en alvéole (10 points)**. Choix du programme qui trace un hexagone régulier parmi trois scripts Scratch, probabilité de se tromper et correction du script de David.
 
 ## Exercice 1 — Questionnaire à choix multiples (15 points)
 
@@ -41,7 +41,13 @@ $$650\,000 = 6{,}5 \times 100\,000 = 6{,}5 \times 10^5$$
 
 Pour $a = 6$ et $b = 2$ :
 
-$$5a - 3b = 5 \times 6 - 3 \times 2 = 30 - 6 = 24$$
+$$
+\begin{aligned}
+5a - 3b &= 5 \times 6 - 3 \times 2 \\
+        &= 30 - 6 \\
+        &= 24
+\end{aligned}
+$$
 
 **Réponse : 24.**
 
@@ -88,15 +94,20 @@ $$\frac{180}{60} = 3$$
 
 Facture complétée :
 
-| Désignation | Quantité | Prix unitaire (en francs) | Prix (en francs) |
-|---|---|---|---|
-| Kit ruche | 6 | 12 500 | 75 000 |
-| Plancher plastique | 6 | 1 190 | 7 140 |
-| Cadres filés | 40 | 290 | 11 600 |
-| Carton de cire | 3 | 4 000 | 12 000 |
-| **Total** | | | **105 740** |
-| Remise (5 %) | | | **5 287** |
-| **Net à payer** | | | **100 453** |
+$$
+\begin{array}{lrrr}
+\text{Désignation} & \text{Quantité} & \text{Prix unitaire (F)} & \text{Prix (F)} \\
+\hline
+\text{Kit ruche} & 6 & 12\,500 & 75\,000 \\
+\text{Plancher plastique} & 6 & 1\,190 & 7\,140 \\
+\text{Cadres filés} & 40 & 290 & 11\,600 \\
+\text{Carton de cire} & 3 & 4\,000 & 12\,000 \\
+\hline
+\text{Total} & & & \mathbf{105\,740} \\
+\text{Remise (5 \%)} & & & \mathbf{5\,287} \\
+\text{Net à payer} & & & \mathbf{100\,453}
+\end{array}
+$$
 
 Calculs intermédiaires :
 
@@ -126,15 +137,23 @@ Une ruche étant un pavé droit, chaque face latérale est un **rectangle**.
 ### Q3b
 #### Solution
 
-Seules les faces en bois sont à peindre : le plancher est en plastique et le toit en métal, donc seules les **4 faces latérales** sont concernées. L'aire cherchée est l'aire latérale du pavé droit, où $L$ et $\ell$ sont les dimensions de la base et $h$ la hauteur (dimensions portées sur le schéma du sujet, dont 24 cm est lisible) :
+Seules les faces en bois sont à peindre : le plancher est en plastique et le toit en métal, donc seules les **4 faces latérales** sont concernées. On lit sur le schéma les dimensions de la base, $L = 46\ \text{cm}$ et $\ell = 37\ \text{cm}$, ainsi que la hauteur $h = 24\ \text{cm}$.
 
-$$A = 2(L + \ell) \times h$$
+L'aire latérale est le produit du périmètre de la base par la hauteur.
 
-L'application numérique avec les dimensions du schéma donne :
+$$
+\begin{aligned}
+A &= 2(L + \ell) \times h \\
+  &= 2 \times (46 + 37) \times 24 \\
+  &= 2 \times 83 \times 24 \\
+  &= 166 \times 24 \\
+  &= 3\,984\ \text{cm}^2
+\end{aligned}
+$$
 
-$$\boxed{A = 0{,}4\ \text{m}^2}$$
+Comme $1\ \text{m}^2 = 10\,000\ \text{cm}^2$, on divise $3\,984$ par $10\,000$ pour convertir l'aire en mètres carrés.
 
-C'est la valeur que l'énoncé de la question Q3c retient pour la suite (« on considère que la surface à peindre sur une ruche est 0,4 m² »).
+**Pour une ruche, l'aire de bois à peindre est de $3\,984\ \text{cm}^2$, soit $0{,}3984\ \text{m}^2$.** La question Q3c retient la valeur arrondie de 0,4 m².
 
 ### Q3c
 #### Solution
@@ -164,7 +183,13 @@ $$BD = AE = 37\ \text{cm}$$
 
 F étant le milieu de [BD] :
 
-$$BF = \frac{BD}{2} = \frac{37}{2} = 18{,}5\ \text{cm}$$
+$$
+\begin{aligned}
+BF &= \frac{BD}{2} \\
+   &= \frac{37}{2} \\
+   &= 18{,}5\ \text{cm}
+\end{aligned}
+$$
 
 $$\boxed{BF = 18{,}5\ \text{cm}}$$
 
@@ -180,11 +205,18 @@ $$\boxed{BF^2 + CF^2 = BC^2}$$
 ### Q4c
 #### Solution
 
-Le triangle BCD est isocèle en C, donc $BC = CD$. Dans le triangle CDF rectangle en F, la question Q4e indique que l'angle $\widehat{CDF}$ vaut 37° arrondi à l'unité. On a :
+On lit $BC = 23{,}2\ \text{cm}$ sur le schéma et on a trouvé $BF = 18{,}5\ \text{cm}$ en Q4a. D'après la relation de Pythagore de la Q4b, avec les longueurs en centimètres,
 
-$$\tan(\widehat{CDF}) = \frac{CF}{DF}$$
+$$
+\begin{aligned}
+CF^2 &= BC^2 - BF^2 \\
+     &= 23{,}2^2 - 18{,}5^2 \\
+     &= 538{,}24 - 342{,}25 \\
+     &= 195{,}99
+\end{aligned}
+$$
 
-$$CF = DF \times \tan(37°) = 18{,}5 \times 0{,}754 \approx 13{,}9\ \text{cm}$$
+Comme $CF$ est une longueur, $CF = \sqrt{195{,}99}\ \text{cm} \approx 13{,}9996\ \text{cm}$.
 
 $$\boxed{CF \approx 14\ \text{cm}}$$
 
@@ -200,17 +232,21 @@ $$\cos(\widehat{CDF}) = \frac{\text{côté adjacent à } \widehat{CDF}}{\text{hy
 ### Q4e
 #### Solution
 
-$$\cos(\widehat{CDF}) = \frac{DF}{CD}$$
+Le schéma donne $DF = 18{,}5\ \text{cm}$ et $CD = 23{,}2\ \text{cm}$. D'après la Q4d,
 
-Avec $CD = BC = \frac{DF}{\cos(37°)} \approx \frac{18{,}5}{0{,}799} \approx 23{,}2$ cm (le triangle BCD étant isocèle en C) :
+$$
+\begin{aligned}
+\cos(\widehat{CDF}) &= \frac{DF}{CD} \\
+                    &= \frac{18{,}5}{23{,}2} \\
+                    &\approx 0{,}7974
+\end{aligned}
+$$
 
-$$\cos(\widehat{CDF}) = \frac{18{,}5}{23{,}2} \approx 0{,}80$$
+Avec la calculatrice en mode degrés, on utilise le quotient sans l'arrondir.
 
-Or $\cos(37°) \approx 0{,}80$, donc :
+$$\widehat{CDF} = \cos^{-1}\left(\frac{18{,}5}{23{,}2}\right) \approx 37{,}1^\circ$$
 
-$$\widehat{CDF} = \cos^{-1}(0{,}80) \approx 37°$$
-
-**La mesure de l'angle $\widehat{CDF}$, arrondie à l'unité, est bien $\boxed{37°}$.**
+**La mesure de l'angle $\widehat{CDF}$, arrondie à l'unité, est bien $\boxed{37^\circ}$.**
 
 ## Exercice 5 — Masse et volume de miel (20 points)
 
@@ -236,9 +272,9 @@ Tous les quotients sont égaux à 1,4 : **la masse de miel est proportionnelle a
 ### Q5b
 #### Solution
 
-La masse d'un litre de miel est le coefficient de proportionnalité :
+Pour 1 L de miel, on multiplie le volume par le coefficient de proportionnalité de 1,4 kg/L trouvé en Q5a.
 
-$$\boxed{1{,}4\ \text{kg}}$$
+$$1\ \text{L} \times 1{,}4\ \text{kg/L} = \boxed{1{,}4\ \text{kg}}$$
 
 ### Q5c
 #### Solution
@@ -257,7 +293,7 @@ $f(12) = 16{,}8$ kg est **la masse de miel correspondant à un volume de 12 L** 
 
 La cellule B2 doit calculer la masse à partir du volume de la cellule B1, et la formule doit pouvoir être recopiée vers la droite (référence relative) :
 
-$$\boxed{=1{,}4*B1}$$
+**`=1,4*B1`**
 
 **Réponse : la troisième proposition.**
 
@@ -310,15 +346,15 @@ $$60 - 14 - 21 - 9 = 16$$
 ### Q6b
 #### Solution
 
-La fréquence en pourcentage vaut $\frac{\text{effectif}}{60} \times 100$, arrondie au nombre entier :
+On calcule le nombre à inscrire dans la colonne « Fréquences (en %) » en multipliant chaque fréquence par 100, puis on arrondit à l'unité.
 
-$$\frac{14}{60} \times 100 \approx 23\ \%$$
+$$\frac{14}{60} \times 100 \approx 23$$
 
-$$\frac{21}{60} \times 100 = 35\ \%$$
+$$\frac{21}{60} \times 100 = 35$$
 
-$$\frac{16}{60} \times 100 \approx 27\ \%$$
+$$\frac{16}{60} \times 100 \approx 27$$
 
-$$\frac{9}{60} \times 100 = 15\ \%$$
+$$\frac{9}{60} \times 100 = 15$$
 
 **Colonne « Fréquences » complétée : 23 % ; 35 % ; 27 % ; 15 % ; total 100 %** ($23 + 35 + 27 + 15 = 100$).
 
@@ -329,32 +365,50 @@ $$\frac{9}{60} \times 100 = 15\ \%$$
 - les commandes les plus fréquentes (effectif 21, le plus grand) sont comprises entre **2 001 francs et 4 000 francs** ;
 - le pourcentage des commandes dont le montant est inférieur ou égal à 4 000 francs est :
 
-$$\frac{14 + 21}{60} \times 100 = \frac{35}{60} \times 100 \approx 58{,}3\ \% \approx \boxed{58\ \%}$$
+$$
+\begin{aligned}
+\frac{14 + 21}{60} &= \frac{35}{60} \\
+                   &\approx 58{,}3\ \% \\
+                   &\approx \boxed{58\ \%}
+\end{aligned}
+$$
 
 ### Q6d
 #### Solution
 
-Histogramme des effectifs : en abscisses les classes de montants des commandes, en ordonnées les effectifs ; chaque classe est représentée par un rectangle dont la hauteur est proportionnelle à l'effectif (14, 21, 16, 9) :
+Sur la grille du sujet, le dernier rectangle est déjà tracé. On complète l'histogramme avec trois rectangles accolés de même largeur, chacun sur deux graduations de 1 000 F.
 
 ```text
 Effectif
- 22 |
- 20 |     #
- 18 |     #
- 16 |     #  #
- 14 |  #  #  #
- 12 |  #  #  #
- 10 |  #  #  #
-  8 |  #  #  #  #
-  6 |  #  #  #  #
-  4 |  #  #  #  #
-  2 |  #  #  #  #
-  0 +--+--+--+--+----> Montant des commandes (F)
-     0-   2001-  4001-  6001-
-    2000  4000   6000   8000
+24 │
+   │
+22 │
+21 │       ┌───────┐
+20 │       │       │
+   │       │       │
+18 │       │       │
+   │       │       │
+16 │       │       ├───────┐
+   │       │       │       │
+14 ├───────┤       │       │
+   │       │       │       │
+12 │       │       │       │
+   │       │       │       │
+10 │       │       │       │
+ 9 │       │       │       ├───────┐
+ 8 │       │       │       │       │
+   │       │       │       │       │
+ 6 │       │       │       │       │
+   │       │       │       │       │
+ 4 │       │       │       │       │
+   │       │       │       │       │
+ 2 │       │       │       │       │
+   │       │       │       │       │
+ 0 └───────┴───────┴───────┴───────┴─→ Montant (F)
+   0     2 000   4 000   6 000   8 000
 ```
 
-Hauteurs des quatre rectangles : **14, 21, 16, 9** (échelle verticale : 1 ligne = 2 unités d'effectif).
+Les quatre hauteurs sont **14, 21, 16 et 9**. Sur la grille du sujet, chaque graduation verticale vaut 2 commandes. Le deuxième rectangle s'arrête donc à mi-chemin entre 20 et 22.
 
 ## Exercice 7 — Logo en alvéole (10 points)
 
@@ -363,16 +417,16 @@ Pour les étiquettes des pots de miel, David souhaite un logo en forme d'alvéol
 ### Q7a
 #### Solution
 
-Un alvéole est un hexagone régulier : 6 côtés de même longueur. À chaque sommet, le script doit tourner de l'angle extérieur du polygone régulier :
+Le logo est un hexagone régulier. Ses six côtés ont la même longueur et les six virages identiques forment un tour complet.
 
-$$\frac{360°}{6} = 60°$$
+$$\frac{360^\circ}{6} = 60^\circ$$
 
-**Le bon programme est celui qui répète 6 fois la suite « avancer de la longueur d'un côté ; tourner de 60° »** (la lettre A, B ou C se lit sur les trois programmes du sujet ; les programmes étant des images non lisibles dans l'extraction texte, le critère est donné et aucune lettre n'est inventée — limite signalée dans la revue).
+**Le programme B** s'oriente vers la droite, puis répète six fois « avancer de 100 » et « tourner à droite de 60° ». Il trace donc le logo demandé.
 
 ### Q7b
 #### Solution
 
-Il y a 3 programmes au total, dont un seul correct. La probabilité de ne pas choisir le bon programme est :
+Les trois programmes ont la même chance d'être choisis. Deux d'entre eux, A et C, ne tracent pas le logo. La probabilité de choisir l'un de ces deux programmes vaut
 
 $$P = \frac{2}{3} \approx 0{,}667$$
 
@@ -381,20 +435,17 @@ $$\boxed{P = \frac{2}{3}}$$
 ### Q7c
 #### Solution
 
-Pour tracer un hexagone régulier, le script de David doit comporter :
+Après la commande n° 1, le script doit alterner six fois une avancée de 100 pas et un virage à droite de 60°.
 
-- une boucle « répéter **6** fois » (6 côtés) ;
-- un virage de **60°** à chaque sommet, car $\frac{360°}{6} = 60°$.
-
-**Les deux commandes fausses sont donc la commande de répétition dont le nombre n'est pas 6 et la commande de rotation dont l'angle n'est pas 60°** (leurs numéros se lisent sur le script numéroté du sujet). **Commandes correctes : « répéter 6 fois » et « tourner de 60° ».**
+- **N° 7** — Remplacer « tourner à gauche de 90° » par **« tourner à droite de 60° »**.
+- **N° 12** — Remplacer « ajouter 10 à x » par **« avancer de 100 »** pour tracer le dernier côté.
 
 ## Bilan
 
 - **Exercice 1 (QCM)** : $4^3 = 4 \times 4 \times 4 = 64$ ; $650\,000 = 6{,}5 \times 10^5$ ; $5a - 3b = 24$ pour $a = 6$ et $b = 2$ ; réduction de 20 % de 520 F = 104 F ; troisième angle d'un triangle = $180° - 90° - 36° = 54°$.
 - **Exercice 2 (devis, facture)** : 180 feuilles / 60 = **3 cartons** ; facture : $75\,000 + 7\,140 + 11\,600 + 12\,000 = 105\,740$ F, remise de 5 % = 5 287 F, **net à payer 100 453 F**.
-- **Exercice 3 (aires)** : une face latérale d'un pavé droit est un rectangle ; aire latérale $A = 2(L + \ell)h = 0{,}4\ \text{m}^2$ par ruche ; 6 ruches × 4 couches = 9,6 m² à peindre ; pots de 8 m² → $\frac{9{,}6}{8} = 1{,}2$ → **2 pots** (arrondi à l'entier supérieur).
-- **Exercice 4 (géométrie)** : rectangle → côtés opposés égaux, $BD = AE = 37$ cm et $BF = 18{,}5$ cm ; Pythagore dans BCF rectangle en F : $BF^2 + CF^2 = BC^2$ ; cosinus : $\cos(\widehat{CDF}) = \frac{DF}{CD} \approx 0{,}80$ donc $\widehat{CDF} \approx 37°$ ; $CF = DF \times \tan(37°) \approx 14$ cm.
+- **Exercice 3 (aires)** : une face latérale d'un pavé droit est un rectangle ; aire latérale $A = 2(L + \ell)h = 0{,}3984\ \text{m}^2$ par ruche ; avec la valeur arrondie, 6 × 0,4 × 4 = 9,6 m² à peindre ; pots de 8 m² → $\frac{9{,}6}{8} = 1{,}2$ → **2 pots** (arrondi à l'entier supérieur).
+- **Exercice 4 (géométrie)** : rectangle → côtés opposés égaux, $BD = AE = 37$ cm et $BF = 18{,}5$ cm ; Pythagore dans BCF rectangle en F : $BF^2 + CF^2 = BC^2$ ; cosinus : $\cos(\widehat{CDF}) = \frac{DF}{CD} \approx 0{,}7974$ donc $\widehat{CDF} \approx 37°$ ; $CF = \sqrt{23{,}2^2 - 18{,}5^2} \approx 14$ cm.
 - **Exercice 5 (proportionnalité, fonction, moyenne)** : quotient masse/volume constant = 1,4 kg/L ; $f(12) = 16{,}8$ (masse de 12 L de miel) ; formule de tableur `=1,4*B1` ; moyenne sur 5 ruches = 107,8/5 = 21,56 kg ; avec 6 ruches la moyenne **baisse** à 21 kg ; 6ème ruche = $6 \times 21 - 107{,}8 = 18{,}2$ kg.
 - **Exercice 6 (statistiques)** : effectif manquant = 60 − 44 = **16** ; fréquences 23 %, 35 %, 27 %, 15 % (total 100 %) ; 9 commandes ≥ 6 001 F ; classe la plus fréquente : 2 001–4 000 F ; commandes ≤ 4 000 F : 35/60 ≈ **58 %** ; histogramme à 4 rectangles de hauteurs 14, 21, 16, 9.
-- **Exercice 7 (Scratch, probabilité)** : hexagone régulier = 6 côtés et virage de $\frac{360°}{6} = 60°$ à chaque sommet ; $P(\text{mauvais programme}) = \frac{2}{3}$ ; script corrigé : répéter 6 fois, tourner de 60°.
-- **Limites** : les questions appuyées sur des images non lisibles (schémas des exercices 3 et 4, grille de l'histogramme, programmes de l'exercice 7) ont été traitées par la méthode, avec les réponses déductibles du texte (0,4 m² ; 18,5 cm ; 37° ; CF ≈ 14 cm ; hauteurs 14, 21, 16, 9) ; rien n'a été inventé — la revue détaille ces limites.
+- **Exercice 7 (Scratch, probabilité)** — Le **programme B** trace les six côtés de l'hexagone avec un virage de $60^\circ$ à chaque sommet. La probabilité de choisir un mauvais programme est de $\frac{2}{3}$. David doit tourner à droite de 60° au n° 7 et avancer de 100 pas au n° 12.
