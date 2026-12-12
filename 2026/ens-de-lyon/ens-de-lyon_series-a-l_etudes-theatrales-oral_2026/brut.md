@@ -4,9 +4,11 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Oral d'études théâtrales du concours d'entrée de l'ENS de Lyon, séries A/L, session 2026 (livret « Concours d'entrée – Sujets Oraux – Arts 2026 »). L'épreuve, intitulée « Commentaire dramaturgique et présentation des connaissances pratiques », porte sur une œuvre dramatique contemporaine : Noëlle Renaude, *Ma Solange, comment t'écrire mon désastre* (la ligne du sujet mentionne à côté du titre le nom d'Alex Roux). Le candidat tire l'un des passages de l'œuvre, en propose un commentaire dramaturgique devant le jury, présente ses connaissances pratiques de la scène, puis répond aux questions du jury.
+Oral d'études théâtrales du concours d'entrée de l'ENS de Lyon, séries A/L, session 2026 (livret « Concours d'entrée – Sujets Oraux – Arts 2026 »). L'épreuve, intitulée « Commentaire dramaturgique et présentation des connaissances pratiques », porte sur une œuvre dramatique contemporaine : Noëlle Renaude, *Ma Solange, comment t’écrire mon désastre, Alex Roux*. Le candidat propose un commentaire dramaturgique d’un passage, en éprouve les hypothèses au plateau, puis s’entretient avec le jury. D’après le rapport 2026 (p. 5-6), il répartit les quarante premières minutes à peu près également entre commentaire et travail au plateau.
 
 Le sujet donne sept passages, repérés par leurs pages et par leurs repères textuels (incipit et excipit) :
 
@@ -18,98 +20,98 @@ Le sujet donne sept passages, repérés par leurs pages et par leurs repères te
 - pp. 283-284, de « 22. … je suis cet homme » à « de toute façon pas poète. »
 - pp. 305-306, de « Ma Solange » à « c’est Guy Bouset. »
 
-Ce corrigé traite les sept passages dans l'ordre du sujet (Q1 à Q7). **Limite de la source** : le sujet ne donne que les repères (pages, incipit, excipit), pas le texte intégral des passages. Chaque solution propose donc un commentaire dramaturgique fondé sur ces repères et sur la structure générale de la pièce, en formulant comme telles les hypothèses de lecture ; les seuls mots placés entre guillemets sont les repères donnés par le sujet lui-même. Chaque solution se conclut par les connaissances pratiques que le jury peut attendre sur le passage.
+Ce corrigé traite les sept passages dans l'ordre du sujet (Q1 à Q7). **Limite de la source.** La page 13 du livret donne seulement les pages et les bornes de chaque extrait. Les commentaires qui suivent proposent des hypothèses à confronter au texte intégral, notamment aux changements de voix et à ce qui précède et suit chaque passage. Les essais de plateau permettent d’en discuter les effets.
 
-Noëlle Renaude (née en 1965) est une autrice, comédienne et metteuse en scène française contemporaine. Le titre de la pièce est lui-même une adresse : « Ma Solange, comment t'écrire mon désastre » — une femme parle à sa sœur Solange et se demande comment lui écrire son désastre. Les repères du sujet (tableaux numérotés, titres de sections, noms propres de personnages, adresses à la sœur) indiquent une pièce où l'écriture et le récit du désastre — la lettre, la note, le témoignage — tiennent une place centrale, dans une structure par tableaux.
+Noëlle Renaude (née en 1949) a écrit et mis en scène ce feuilleton théâtral avec le comédien Christophe Brault, par livraisons successives de 1994 à 1997. Le titre fait entendre une adresse à Solange et la signature d’Alex Roux. Les lettres qu’il lui écrit alternent avec des récits, des dialogues et d’autres formes de parole. Comment un seul corps peut-il faire entendre tant de voix ?
 
 ### Q1 — pp. 48-49, de « Notes de Bernadette Fouineau » à « … encore comme chanson ? »
 
-**Problématique** : comment ce passage fait-il de la prise de notes et de l'air de chanson une mise en abyme de l'écriture que la pièce pratique — écrire le désastre ?
+**Problématique** — Comment faire entendre le passage des « Notes de Bernadette Fouineau » à une question sur la chanson ?
 
 #### Solution
 
-Le passage s'ouvre sur un titre de section, « Notes de Bernadette Fouineau » : comme les « Tableau 20 » et « 22 » repérés plus loin dans le sujet, ce titre fonctionne comme une didascalie élargie qui structure la pièce en unités nommées. Le nom propre désigne qui note : un personnage témoin prend des notes, consigne ce qui se dit. Toute la pièce étant bâtie sur l'écriture du désastre (la lettre à Solange), cette ouverture est une mise en abyme — la scène montre quelqu'un en train de faire ce que la pièce fait : écrire le désastre en direct.
+« Notes de Bernadette Fouineau » peut se lire comme un titre de rubrique. Prononcé à voix haute, ce titre introduit une première distance. Quelqu’un présente les notes, puis une voix peut les faire entendre de l’intérieur. Le nom propre permet de reconnaître Bernadette au fil du feuilleton, même si l’interprète change de rôle. Rien dans l’intitulé n’oblige à la montrer en train d’écrire.
 
-La fin du passage, « … encore comme chanson ? », est une question qui sonne comme un refrain : le désastre raconté prend la forme d'une chanson, c'est-à-dire d'une parole rythmée, populaire, adressée. Le mélange des registres — le drame dit sur un air de chanson — fait le sel du passage : le grave passe par le léger, et la question rhétorique suspend le sens (encore ? une chanson, vraiment ?).
+À l’autre borne, « … encore comme chanson ? » ouvre la parole à une réponse possible. « Encore » peut inviter à poursuivre une énumération ou à chercher dans sa mémoire. Le mot « chanson » fait alors résonner autrement le mot « Notes », qu’on peut aussi entendre au sens musical. Un rythme commun aux notations et à la question ferait percevoir cet écho, même en parlant.
 
-**Connaissances pratiques.** Sur le plateau, la note se joue comme un accessoire concret (cahier, crayon) ; le personnage qui note peut lever les yeux vers le public, transformant sa prise de notes en adresse directe. Si la fin est dite comme une chanson, le comédien tient une mélodie possible (sans musique obligée), un tempo régulier, une note tenue. Éclairage sobre, espace intime, jeu frontal.
+**Connaissances pratiques.** L’interprète, penché sur un cahier, lève les yeux vers le public pour poser la question. Le changement de regard fait de la salle un interlocuteur. À la reprise, il lève les yeux au même moment mais chante la question sur un tempo régulier en tenant la dernière note. Si la mélodie suggère un refrain, laisse-t-elle encore au public le temps de chercher une réponse ?
 
 ### Q2 — pp. 144-145, de « Un drame eut lieu » à « avec Bousincourt. »
 
-**Problématique** : comment l'annonce « Un drame eut lieu » fait-elle du récit après coup la matière même du passage, et que désigne le nom « Bousincourt » dans cette économie du récit ?
+**Problématique** — Comment l’annonce « Un drame eut lieu » fait-elle du récit après coup un événement pour le spectateur, et quel rôle peut jouer le nom « Bousincourt » dans son attente ?
 
 #### Solution
 
-« Un drame eut lieu » : la phrase annonce un événement au passé, raconté après coup. Le mot « drame » est un mot de théâtre — celui qui parle ne dit pas seulement « quelque chose est arrivé », il nomme un drame, comme on donne un titre à une pièce. Le passage est donc un récit enchâssé : au lieu de jouer la scène du désastre, on la raconte, et ce récit fait le spectacle. La pièce avance ainsi par récit plus que par action jouée, ce que confirment les autres repères (notes, lettres, constats).
+« Un drame eut lieu » annonce un événement passé, raconté après coup. Le passé simple le donne pour accompli, mais pour le public tout commence. L’article indéfini « Un » suscite une attente. Quel drame ? Le mot peut désigner un événement grave et, au théâtre, évoquer aussi une œuvre à jouer. L’annonce elle-même peut donc faire spectacle.
 
-La fin, « avec Bousincourt. », ajoute un nom propre en apposition : le drame a eu lieu avec quelqu'un. Le complément désigne le partenaire du désastre ; nommer, c'est déjà désigner. Les noms propres — Bousincourt ici, Guy Bouset en Q7 — fonctionnent comme les vraies didascalies du récit : ils plantent les personnages sans qu'on les voie, et le spectateur les imagine.
+À l’autre bout de l’extrait, « avec Bousincourt. » est un groupe prépositionnel. Le nom propre peut donner l’impression de préciser ce que l’annonce laissait indéterminé. Mais il faudrait savoir à quoi se rattache « avec » dans la dernière phrase et si la voix a changé entre les deux bornes. Les relier d’emblée ferait de Bousincourt un protagoniste du drame sur la seule foi du découpage.
 
-**Connaissances pratiques.** Raconter un drame passé demande au comédien un jeu frontal, adressé au public ou à un interlocuteur présent : regard fixe, débit posé, silences après les révélations. On ne joue pas l'émotion du moment vécu, on la dit rétrospectivement — c'est le théâtre du récit (proche des formes épiques), qui se joue souvent debout, en pleine lumière, sans décor, le corps servant de seul repère spatial.
+**Connaissances pratiques.** Essayer un récit frontal, regard fixe, débit posé. Le comédien détache le nom de Bousincourt après une pause, comme si la salle l’attendait. À la reprise, il enchaîne le groupe final sans accent particulier. Le premier essai donne au nom le poids d’une révélation. Le second permet d’entendre si la phrase lui confère vraiment ce poids.
 
 ### Q3 — pp. 126-127, de « Alex Roux serait-il un lâche ? » à « Pleuré à mort de Lise. »
 
-**Problématique** : comment le passage confronte-t-il le jugement sur un homme (« Alex Roux serait-il un lâche ? ») à la mort racontée d'une femme (« Pleuré à mort de Lise. »), pour faire du désastre un drame où les mots et les larmes tuent ?
+**Problématique** — Comment l’hésitation du jugement porté sur Alex Roux se prolonge-t-elle dans l’écoute de « Pleuré à mort de Lise. » ?
 
 #### Solution
 
-L'incipit est une question au conditionnel : « Alex Roux serait-il un lâche ? » On n'affirme pas, on interroge — le soupçon, la rumeur, le procès fait en l'absence de celui dont on parle. Alex Roux est le nom mentionné dans la ligne du sujet à côté du titre de la pièce ; le texte lui-même en fait une figure dont on discute la conduite, ce qui fait jouer le paratexte (la ligne du sujet) contre la fiction. Le conditionnel dit l'hésitation du jugement : peut-être, peut-être pas — la lâcheté n'est pas prouvée, elle est mise en question.
+L’incipit est une question au conditionnel. « Alex Roux serait-il un lâche ? » Le conditionnel met à distance le jugement, comme si l’on relayait un soupçon. Le nom qui, dans le titre, tient lieu de signature devient le sujet d’une question à la troisième personne. L’interprète qui a pu prêter sa voix à Alex peut à présent le juger ou même sembler se juger.
 
-L'excipit répond par une phrase nominale, sèche : « Pleuré à mort de Lise. » Lise est morte de pleurer — la mort poussée à l'extrême par les larmes. La juxtaposition des deux registres — la question rhétorique sur la lâcheté d'un homme, la constatation de la mort d'une femme — produit le tragique du passage : dans ce désastre, les mots blessent (on traite quelqu'un de lâche) et le chagrin tue (Lise pleurée à mort). Le tragique contemporain naît de cette juxtaposition, sans grandiloquence.
+« Pleuré à mort de Lise. » Le participe passé « Pleuré » arrive sans sujet exprimé. On peut d’abord entendre dans « à mort » une intensité extrême. Puis « de Lise » invite à regrouper les mots autrement, à entendre « mort de Lise » comme la circonstance des pleurs, avec l’article sous-entendu. Qui pleure ? À quel moment l’auditeur révise-t-il sa première lecture ? Le fragment entretient cette incertitude jusque dans sa brièveté.
 
-**Connaissances pratiques.** La question « serait-il un lâche ? » se dit comme une accusation contenue — voix basse, puis le silence qui laisse porter. La phrase « Pleuré à mort de Lise » se pose sans pathétique ajouté : le comédien dit la mort comme on constate un fait, et c'est ce neutre qui fait peur. Espace resserré, lumière dure, dépouillement total ; le passage se joue dans un minimalisme qui concentre l'attention sur la parole.
+**Connaissances pratiques.** Dire la question à voix basse, comme une accusation contenue. Pour la fin, l’interprète lie d’abord « Pleuré à mort » et fait attendre « de Lise ». À la reprise, il détache « Pleuré » et enchaîne la suite sans pause. Le déplacement du souffle fait entendre tantôt l’excès des larmes, tantôt un possible deuil. On peut alors discuter ce qu’une diction trop explicative ferait perdre.
 
 ### Q4 — pp. 187-188, de « Tableau 20. Déité. » à « Et ta sœur ! »
 
-**Problématique** : comment le « Tableau 20 » intitulé « Déité » fait-il basculer le registre de la pièce, et que révèle l'exclamation « Et ta sœur ! » sur les adresses et les cibles du désastre ?
+**Problématique** — Comment faire jouer le contraste entre l’annonce « Tableau 20. Déité. » et la riposte « Et ta sœur ! » ?
 
 #### Solution
 
-« Tableau 20. Déité. » : la didascalie numérotée confirme la structure de la pièce en tableaux autonomes, chacun titré — une dramaturgie par fragments, où chaque tableau est une unité de sens et de mise en scène (on pense aux formes épiques du théâtre, où le tableau est annoncé, titré, et se joue comme un bloc). Le titre « Déité » donne au tableau un nom de divinité : le désastre amoureux y est traité sur le registre du destin, de la fatalité — sans doute avec une pointe d'ironie, le divin réduit à une affaire de cœur.
+« Tableau 20. Déité. » Le numéro situe ce tableau dans une série. Les points après le numéro et après le titre donnent à l’annonce un rythme en deux temps. Isolé, le mot « Déité » peut prendre la solennité d’une invocation. Ce nom commun évoque le divin sans identifier de divinité particulière.
 
-« Et ta sœur ! » : l'exclamation interrompt ce registre élevé. L'apostrophe désigne une sœur — Solange, la destinataire de la lettre, ou la narratrice elle-même vue par un tiers. Le passage bascule du divin à la famille, du destin à l'accusation : le désastre se joue entre sœurs, et la sœur est apostrophée, prise à partie. Le décrochage de registre (du titre « Déité » à l'exclamation « Et ta sœur ! ») est le ressort dramatique du passage.
+« Et ta sœur ! » peut s’entendre comme une formule populaire qui écarte une parole jugée excessive. Le possessif « ta » vise un interlocuteur, sans donner son identité ni celle d’une sœur. Le décrochage de registre entre le titre et l’exclamation peut ainsi produire un effet comique. Si une même voix prend les deux tons, elle semble capable de tourner en dérision sa propre solennité.
 
-**Connaissances pratiques.** Un tableau titré se joue comme un changement d'espace-temps : le titre peut être dit à voix haute, projeté, ou simplement marqué par un changement de lumière et de disposition du plateau. Le registre de la « Déité » demande une diction plus soutenue, un port de tête ; la chute dans « Et ta sœur ! » se fait par un décrochage brutal — le rire ou la morsure naissent de ce contraste.
+**Connaissances pratiques.** Le titre peut être dit à voix haute. Essayer une diction soutenue, tête levée, puis un brusque changement d’axe vers un partenaire pour « Et ta sœur ! ». Reprendre la fin en conservant la pose et la diction solennelles. La première version souligne la riposte, la seconde laisse le spectateur découvrir le décalage entre les mots familiers et la tenue du corps.
 
 ### Q5 — p. 237, de « La franchise n’étant … » à « voilà quinze jours ! »
 
-**Problématique** : comment ce passage fait-il de la franchise — dire les choses — et de l'attente (« voilà quinze jours ! ») le cœur du désastre : le non-dit et le temps qui passe ?
+**Problématique** — Comment jouer sur l’écart entre l’attente ouverte par « La franchise n’étant … » et la durée chiffrée dans « voilà quinze jours ! » ?
 
 #### Solution
 
-L'incipit est une phrase suspendue : « La franchise n’étant … » — la subordonnée reste en l'air, son complément n'est pas dit. Ce qui manque, c'est précisément la franchise : on n'a pas dit les choses franchement, et le désastre est né de ce non-dit. La syntaxe inachevée imite la parole qui bute, qui n'ose pas finir sa phrase — la langue elle-même hésite.
+Dans « La franchise n’étant … », le participe présent du verbe être et la négation amorcée par « n’ » font attendre une suite. Si la franchise est l’art de parler sans détour, le détour de la construction participiale peut déjà prêter à sourire. Les points de suspension du repère peuvent abréger la citation. Seule la page du livre permettrait de savoir si la parole s’interrompt à cet endroit.
 
-L'excipit mesure le temps perdu : « voilà quinze jours ! » Le déictique « voilà » et le nombre : quinze jours d'attente, de silence, peut-être d'espoir. Le désastre, ici, n'est pas un événement spectaculaire mais une durée — le temps qui passe sans que rien ait été dit. La page (p. 237) situe ce constat au cœur de la pièce, entre les tableaux et les récits.
+« voilà quinze jours ! » rapporte une durée au moment où l’on parle. L’exclamation peut donner au décompte la force d’un reproche ou l’étonnement d’une découverte. Ces quinze jours mesurent-ils une attente, ou situent-ils un événement dans le passé ? La formule seule laisse les deux possibilités ouvertes. Sur scène, il suffit de quelques secondes pour faire sentir ce que cette durée coûte à qui l’énonce.
 
-**Connaissances pratiques.** La phrase suspendue se joue avec une respiration, une hésitation — le comédien laisse la phrase en suspens avant la reprise ou l'abandon. L'exclamation « voilà quinze jours ! » peut s'adresser au public comme un constat amer, parfois avec un geste vers une montre, une fenêtre, une porte : au théâtre, le temps se marque par la lumière qui baisse, par un objet, par un déplacement dans l'espace.
+**Connaissances pratiques.** Conserver la syntaxe de la page et essayer d’abord « voilà quinze jours ! » d’un seul souffle, en regardant un partenaire. Reprendre en laissant un silence avant le nombre, comme si le calcul s’effectuait sur place. L’interlocuteur reçoit-il un reproche déjà prêt ou assiste-t-il au moment où l’autre prend la mesure du temps écoulé ?
 
 ### Q6 — pp. 283-284, de « 22. … je suis cet homme » à « de toute façon pas poète. »
 
-**Problématique** : comment le passage confronte-t-il l'affirmation d'identité (« je suis cet homme ») à la dénégation (« de toute façon pas poète. »), pour dire le désastre comme crise de la parole et du sujet ?
+**Problématique** — Comment la scène peut-elle rendre sensible la tension entre l’affirmation d’identité « je suis cet homme » et la dénégation « de toute façon pas poète. » ?
 
 #### Solution
 
-« 22. » : le numéro, comme « Tableau 20 » (Q4), rappelle que la pièce avance par séquences numérotées — une dramaturgie de la liste, où chaque numéro est un épisode du désastre, un moment retenu. « … je suis cet homme » : la première personne s'assume, le sujet se reconnaît dans l'homme du drame — l'identification est dite, revendiquée, presque comme un constat de fait.
+« 22. » signale une numérotation. À la différence de « Tableau 20. » en Q4, le repère ne précise pas ce qui est compté. Dans « je suis cet homme », le pronom « je » renvoie à celui qui parle, tandis que le démonstratif « cet » invite à reconnaître un homme déjà évoqué ou qu’on pourrait montrer. Si l’interprète se désigne lui-même, il fait coïncider sous nos yeux ces deux façons de désigner quelqu’un.
 
-Mais la fin du passage refuse le beau mot : « de toute façon pas poète. » Celui ou celle qui écrit la lettre à Solange n'est pas poète — ou ne veut pas l'être. C'est une mise en abyme de l'écriture : la pièce raconte son désastre en affirmant qu'elle n'est pas de la poésie, que l'écriture du désastre est prosaïque, directe, sans ornement. Le sujet du désastre n'est pas un héros lyrique : il est « cet homme », et pas poète. Le désastre se dit dans le registre du quotidien, non du mythe.
+À la fin, « de toute façon » semble clore une discussion. Si la même voix se maintient, elle peut récuser pour elle-même la qualité de poète. Si une autre intervient, la dénégation peut faire entendre un jugement venu du dehors. Or l’allitération en *p* dans « pas poète » donne du relief à la formule même qui récuse cette qualité. Le jeu peut faire entendre ce paradoxe.
 
-**Connaissances pratiques.** « Je suis cet homme » se dit comme un constat, sans emphase — le comédien pose la phrase. « Pas poète » se dit avec une pointe de dérision ou de soulagement : au théâtre, ce refus du lyrisme se joue dans le prosaïque du geste quotidien (s'asseoir, poser un verre, regarder ailleurs), contre toute diction chantée.
+**Connaissances pratiques.** Un interprète pose « je suis cet homme » sans emphase et termine sur « de toute façon pas poète. » avec une pointe de dérision, en s’asseyant. À la reprise, une seconde voix prend en charge la fin au moment où il s’assoit. Le même geste peut alors passer du soulagement à l’embarras. Il faut confronter cette répartition des voix aux indices de la page.
 
 ### Q7 — pp. 305-306, de « Ma Solange » à « c’est Guy Bouset. »
 
-**Problématique** : comment ce dernier passage, de l'adresse « Ma Solange » à l'identification « c’est Guy Bouset. », conclut-il la pièce sur la question de savoir à qui l'on écrit le désastre, et qui l'a causé ?
+**Problématique** — De « Ma Solange » à « c’est Guy Bouset. », comment le passage fait-il varier la place de celui qui écoute ?
 
 #### Solution
 
-« Ma Solange » : l'adresse directe, en tête de lettre — le possessif « Ma » dit la proximité (ma sœur, ma confidente). C'est le début de la lettre que toute la pièce joue : écrire à Solange le désastre. Aux pp. 305-306, près de la fin du livre, l'adresse revient — la lettre se boucle sur elle-même, la pièce retrouve son point de départ, et le désastre a été raconté de la première à la dernière page sous forme d'adresse.
+« Ma Solange » reprend l’adresse qui ouvre le titre de l’œuvre. Le possessif « Ma » peut faire entendre une intimité. Pour qui reconnaît l’écho des lettres d’Alex Roux, le retour de cette formule crée une attente. L’interprète va-t-il de nouveau parler à Solange ? La salle peut se trouver dans la confidence ou avoir le sentiment de surprendre une parole privée.
 
-« c’est Guy Bouset. » : la phrase d'identification. Après Bousincourt (Q2), voici Guy Bouset : les noms propres désignent ceux par qui le drame est arrivé. La pièce s'achève sur une désignation — nommer, c'est à la fois accuser et conclure. Le désastre, parti de l'adresse à la sœur, se termine sur un nom d'homme : la cause est dite, sobrement.
+« c’est Guy Bouset. » Le présentatif introduit un prénom et un nom. Solange était appelée, Guy Bouset est identifié. Selon la situation, on peut ainsi se présenter ou désigner un tiers. Le titre s’achève lui aussi sur un nom complet, celui d’Alex Roux. Le rapprochement invite à écouter ce que devient la signature quand une voix prononce un autre nom. Le nom de Guy Bouset marque la fin de l’extrait retenu par le jury. Le feuilleton se poursuit au-delà de la page 306.
 
-**Connaissances pratiques.** L'adresse « Ma Solange » peut être dite au public comme à une absente — le quatrième mur est ici une personne : le comédien regarde quelqu'un (la sœur) hors du plateau, ou lit une lettre papier. La chute « c’est Guy Bouset » se pose comme une révélation sans effet : le nom est dit à voix égale, puis le noir. C'est un théâtre de la parole nue, où la scénographie (enveloppe, papier, chaise seule) suffit.
+**Connaissances pratiques.** Adresser « Ma Solange » à une absente en fixant un point hors du plateau. Garder cet axe jusqu’à « c’est Guy Bouset. », puis reprendre en cherchant cette fois le regard d’un spectateur sur le nom. Dans le premier essai, la salle reste témoin de l’adresse. Dans le second, elle peut se sentir sollicitée pour reconnaître quelqu’un.
 
 ## Bilan
 
-**Méthode du commentaire dramaturgique à l'oral.** Situer le passage dans l'œuvre (structure en tableaux numérotés et titrés, place dans la pièce, forme de la lettre à Solange), dégager une problématique, conduire l'analyse par deux ou trois axes appuyés sur des repères précis du texte (didascalies et titres de tableaux, noms propres, adresses, registres de langue, phrases nominales ou suspendues), et conclure en ouvrant sur les enjeux de la pièce. Les repères du sujet montrent une œuvre où l'écriture et le récit du désastre tiennent plus de place que l'action jouée.
+**Méthode du commentaire dramaturgique à l’oral.** Situer le passage dans l’œuvre, dégager une problématique et conduire l’analyse à partir des formes précises du texte. Les notes, le récit au passé, le titre d’un tableau ou l’adresse d’une lettre engagent différemment la voix et le corps. Dans ce feuilleton, c’est parfois à l’auditeur de relier deux fragments ou de reconnaître une voix qui revient.
 
-**Connaissances pratiques à mobiliser.** Le vocabulaire de la mise en scène (tableau, didascalie, adresse au public, quatrième mur, espace nu, accessoire — cahier, crayon, montre, enveloppe), le jeu du comédien (récit frontal au passé, dire la mort sans pathétique ajouté, phrase suspendue et respiration, refus du lyrisme et jeu prosaïque), la lumière (sobre, dure, qui baisse pour marquer le temps qui passe), le son (la chanson comme registre possible, sans musique obligée), le rapport au public (l'adresse à Solange comme adresse à une personne hors plateau).
+**Connaissances pratiques à mobiliser.** Le regard peut faire du public un interlocuteur, une pause peut changer le sens d’une phrase, la répartition des voix peut transformer un jugement sur soi en jugement d’autrui. Une reprise permet de mesurer ces effets et de revenir sur l’hypothèse de départ.
 
-**Limites.** Le texte intégral des passages n'étant pas fourni dans la source, les lectures proposées sont fondées sur les repères du sujet et formulées comme des hypothèses ; aucune citation hors sujet n'est avancée comme telle.
+**Limites.** Les bornes citées dans le sujet permettent d’ouvrir ces pistes. Sans les pages intégrales, on ne peut établir l’enchaînement des fragments ni l’attribution de toutes les paroles.
