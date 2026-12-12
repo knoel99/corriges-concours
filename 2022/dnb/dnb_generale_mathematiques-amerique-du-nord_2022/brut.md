@@ -4,6 +4,8 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet, série générale, session 2022, Amérique du Nord (sujet 22GENMATAN1, durée 2 h, 100 points, calculatrice autorisée avec mode examen, dictionnaire interdit). Le sujet comporte cinq exercices indépendants, que le candidat peut traiter dans l'ordre qu'il souhaite :
@@ -69,17 +71,29 @@ On retrouve le même résultat avec $\sin\left(\widehat{HMS}\right) = \dfrac{HS}
 #### Solution
 L'affirmation est **fausse**.
 
-Le triangle MAT est l'image du triangle MHS par une homothétie dont le rapport vaut $1{,}4$ en valeur absolue. Une homothétie de rapport $k$ multiplie les longueurs par $k$ mais les aires par $k^2$ :
+Le triangle MAT est l'image du triangle MHS par l'homothétie de centre M et de rapport $k = -1{,}4$. Les longueurs sont multipliées par $|k| = 1{,}4$ et les aires par $k^2$.
 
-$$k^2 = 1{,}4^2 = 1{,}96$$
+$$k^2 = (-1{,}4)^2 = 1{,}96$$
 
 Vérification numérique. L'aire du triangle MHS vaut
 
-$$\mathcal{A}_{MHS} = \frac{MH \times HS}{2} = \frac{5 \times 12}{2} = 30\ \text{cm}^2$$
+$$
+\begin{aligned}
+\mathcal{A}_{MHS} &= \frac{MH \times HS}{2} \\
+&= \frac{5 \times 12}{2} \\
+&= 30\ \text{cm}^2
+\end{aligned}
+$$
 
 et celle du triangle MAT vaut
 
-$$\mathcal{A}_{MAT} = \frac{MT \times AT}{2} = \frac{7 \times 16{,}8}{2} = 58{,}8\ \text{cm}^2$$
+$$
+\begin{aligned}
+\mathcal{A}_{MAT} &= \frac{MT \times AT}{2} \\
+&= \frac{7 \times 16{,}8}{2} \\
+&= 58{,}8\ \text{cm}^2
+\end{aligned}
+$$
 
 Or $58{,}8 = 1{,}96 \times 30$ : l'aire du triangle MAT est **1,96 fois** plus grande que celle du triangle MHS, et non 1,4 fois.
 
@@ -126,7 +140,13 @@ $195 = 3 \times 65 = 3 \times 5 \times 13$, et 3, 5, 13 sont des nombres premier
 #### Solution
 La base du prisme droit est un triangle rectangle dont les côtés de l'angle droit mesurent 3 cm et 5 cm ; la hauteur du prisme (longueur dans la profondeur) mesure 8 cm. Le volume vaut :
 
-$$V = \frac{3 \times 5}{2} \times 8 = 7{,}5 \times 8 = 60\ \text{cm}^3$$
+$$
+\begin{aligned}
+V &= \frac{3 \times 5}{2} \times 8 \\
+&= 7{,}5 \times 8 \\
+&= 60\ \text{cm}^3
+\end{aligned}
+$$
 
 **Réponse B.**
 
@@ -157,7 +177,7 @@ On range les 14 durées dans l'ordre croissant :
 
 0 ; 15 ; 15 ; 30 ; 30 ; 40 ; 50 ; 60 ; 60 ; 60 ; 60 ; 90 ; 90 ; 100.
 
-L'effectif 14 est pair : la médiane est la moyenne des 7e et 8e valeurs, qui sont 50 et 60 :
+L'effectif 14 est pair. Les 7e et 8e valeurs sont 50 et 60 min. On choisit leur moyenne comme médiane.
 
 $$\boxed{\text{médiane} = \frac{50 + 60}{2} = 55\ \text{min}}$$
 
@@ -190,15 +210,19 @@ Les questions 1 à 6 du sujet sont numérotées ici Q16 à Q21. Aucune justifica
 ### Q16
 
 #### Solution
-Le bloc « rectangle » fait avancer de 60 pas, tourner de 90°, avancer de 30 pas, tourner de 90°, puis répète ces deux déplacements une seconde fois : il trace un rectangle de **60 pas sur 30 pas**.
+Le bloc « rectangle » fait avancer de 60 pas, tourner de 90°, avancer de 80 pas, tourner de 90°, puis répète ces deux déplacements une seconde fois. Il trace un rectangle de **60 pas sur 80 pas**.
 
-À l'échelle 1 cm pour 20 pas : $60 \div 20 = 3$ cm et $30 \div 20 = 1{,}5$ cm. On trace donc un rectangle de 3 cm de long et 1,5 cm de large :
+À l'échelle de 1 cm pour 20 pas, la largeur vaut $60 \div 20 = 3$ cm et la hauteur vaut $80 \div 20 = 4$ cm. On trace donc un rectangle de **3 cm de large sur 4 cm de haut**.
 
 ```text
-+----------------------+
-|                      | 1,5 cm
-+----------------------+
-          3 cm
+┌────────┐
+│        │
+│        │
+│        │ 4 cm
+│        │
+│        │
+└────────┘
+   3 cm
 ```
 
 ### Q17
@@ -222,7 +246,16 @@ $$\boxed{P(\text{croix}) = \frac{1}{2}}$$
 #### Solution
 Chaque motif a 2 possibilités (croix ou rectangle) et il y a 3 motifs, soit $2^3 = 8$ affichages. En notant C une croix et R un rectangle :
 
-**C-C-C · C-C-R · C-R-C · R-C-C · C-R-R · R-C-R · R-R-C · R-R-R.**
+```text
+C-C-C    ×  ×  ×
+C-C-R    ×  ×  ▯
+C-R-C    ×  ▯  ×
+C-R-R    ×  ▯  ▯
+R-C-C    ▯  ×  ×
+R-C-R    ▯  ×  ▯
+R-R-C    ▯  ▯  ×
+R-R-R    ▯  ▯  ▯
+```
 
 ### Q20
 
@@ -260,7 +293,7 @@ La colonne A contient le nombre choisi au départ et la colonne B le nombre obte
 
 **=A2^2+A2**
 
-Elle s'écrit aussi =A2*A2+A2 ou =A2*(A2+1) ; recopiée vers le bas, elle calcule A3^2+A3 en B3, etc.
+Elle s'écrit aussi `=A2*A2+A2` ou `=A2*(A2+1)`. La première formule `=A2^2+A2` devient `=A3^2+A3` en B3.
 
 ### Q24
 
@@ -295,8 +328,9 @@ Dans tous les cas, **le nombre obtenu à l'arrivée est pair**.
 
 ## Bilan
 
-- **Géométrie** : Pythagore dans le triangle rectangle en H donne $HS = 12$ cm ; deux perpendiculaires à une même droite sont parallèles, ce qui ouvre Thalès en configuration papillon et donne $AT = 16{,}8$ cm ; $\cos\widehat{HMS} = \frac{5}{13}$ donne $67°$ au degré près ; la transformation est une **homothétie** de centre M, et une homothétie de rapport $k$ multiplie les aires par $k^2$ : l'aire est multipliée par $1{,}96$, l'affirmation de l'élève est fausse.
+- **Géométrie** : Pythagore dans le triangle rectangle en H donne $HS = 12$ cm ; deux perpendiculaires à une même droite sont parallèles, ce qui ouvre Thalès en configuration papillon et donne $AT = 16{,}8$ cm ; $\cos\widehat{HMS} = \frac{5}{13}$ donne $67°$ au degré près.
+- **Transformations** — La transformation est une **homothétie** de centre M, et une homothétie de rapport $k$ multiplie les aires par $k^2$ : l'aire est multipliée par $1{,}96$, l'affirmation de l'élève est fausse.
 - **QCM** : $P(\text{numéro} \leq 5) = \frac{1}{4}$ ; 490 mL d'eau ; $f(x) = \frac{5}{4}x$ ; $195 = 3 \times 5 \times 13$ ; volume du prisme $= \frac{3 \times 5}{2} \times 8 = 60$ cm³.
 - **Statistiques** : 1 296 000 adolescents ; étendue 100 min (1 h 40) ; médiane 55 min ; total des 14 jours 700 min < 840 min, objectif non atteint ; il faut au moins 560 min (9 h 20) sur les 7 derniers jours.
-- **Scratch et probabilités** : rectangle 3 cm sur 1,5 cm ; $d = 40$ pas ; $P(\text{croix}) = \frac{1}{2}$ ; 8 affichages ; $P(\text{gagner}) = \frac{1}{4}$ ; instruction « nombre aléatoire entre 1 et 3 = 1 ».
+- **Scratch et probabilités** : rectangle 3 cm sur 4 cm ; $d = 40$ pas ; $P(\text{croix}) = \frac{1}{2}$ ; 8 affichages ; $P(\text{gagner}) = \frac{1}{4}$ ; instruction « nombre aléatoire entre 1 et 3 = 1 ».
 - **Calcul littéral** : $15^2 + 15 = 240$ ; formule =A2^2+A2 ; expression $x^2 + x$ ; $x^2 + x = x(x+1)$, produit de deux entiers consécutifs, donc pair.
