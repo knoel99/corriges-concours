@@ -4,233 +4,93 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve écrite d'**arabe** du concours **BEL**, filière **BL**, session **2024** : épreuve de langue
-vivante à option dite « **analyse et commentaire de texte en langue étrangère** », sujet de **3 pages**
-publié par l'ENS Paris-Saclay. **Aucun rapport de jury écrit n'a été publié pour l'arabe en 2024** :
-aucun bloc `[!JURY]` ne pourra donc s'appuyer sur un rapport de la session, et aucune citation de
-rapport ne sera forgée.
+« Analysez et commentez, en arabe, les trois documents suivants » est l'unique consigne de l'épreuve écrite d'**arabe** du concours **BEL**, filière **BL**, session **2024**. Le devoir se rédige en arabe littéral moderne. Aucune traduction n'est demandée.
 
-**Limite de la source, signalée d'emblée.** Le fichier texte de l'annale (`sujet.txt`) ne contient que
-trois caractères de saut de page : aucune couche de texte n'en a été extraite. Le PDF source (3 pages)
-est un **scan sans texte extractible**, illisible avec les outils de lecture seule de cette session
-(pas d'OCR, pas de vision du PDF, pas de shell, pas de web). Le **texte arabe**, les **consignes exactes**
-(durée, extrait à traduire, longueur attendue, dictionnaire autorisé, lexique ou notes) et la
-**numérotation des questions** ne sont donc pas relus. Règle appliquée partout dans ce corrigé :
-**n'inventer rien** — aucun extrait arabe n'est cité, reconstruit ou traduit ; chaque étape est traitée
-par la méthode, et la réponse n'est donnée que lorsqu'elle est déductible (ici, aucune réponse textuelle
-ne l'est). Ce corrigé devra être **régénéré depuis une lecture du PDF (vision) ou une transcription OCR**
-du sujet ; la revue détaille cette limite.
+Les trois articles de presse s'intéressent au clip musical. Le premier part d'un désaccord familial, le deuxième observe les clients d'un café, le dernier rapporte une polémique en Arabie saoudite. La difficulté tient au nombre de voix qui se font entendre dans ces trois pages. Qui exprime un jugement sur le clip et quelle place le journaliste donne-t-il à ce jugement ?
 
-**Format attendu de l'épreuve** (type « analyse et commentaire en langue étrangère » ; non relu sur la
-page de garde illisible, signalé comme format attendu) : un **texte unique en arabe littéral** (fuṣḥā),
-en général un extrait de presse ou un passage littéraire d'environ une page ; le candidat **traduit en
-français l'extrait désigné** par le sujet, puis produit en français **l'analyse et le commentaire** de
-l'ensemble du texte.
+Les trois étapes ci-dessous servent à préparer puis à rédiger ce commentaire. Au brouillon, consacrer environ un tiers du temps à la lecture croisée et au plan. Garder quelques minutes à la fin pour vérifier les citations et leur attribution.
 
-**Découpage du corrigé** : comme les corrigés de langues de la même banque publiés au dépôt (version
-grecque 2025, version latine 2025), l'épreuve sans questions numérotées lisibles est traitée en **trois
-étapes du travail** : Q1 comprendre le texte arabe, Q2 traduire l'extrait, Q3 analyser et commenter.
-
-**Gestion du temps (indicative, la durée n'étant pas relue)** : compter environ un tiers du temps pour la
-traduction (Q2), les deux tiers restants pour le commentaire (Q3), en gardant dix minutes de relecture ;
-commencer par Q1, qui est rapide et débloque tout le reste.
-
-**L'arabe de l'épreuve** : de l'arabe littéral moderne (al-fuṣḥā), langue de la presse et des textes
-littéraires, écrit de droite à gauche — pas un dialecte (al-ʿāmmiyya). Les rappels de cours ci-dessous
-portent sur cette langue-là.
-
-### Q1 — Comprendre le texte arabe : repérages préalables
+### Étape 1 — Distinguer les voix dans les trois documents
 
 > [!INDICATION]
-> Avant toute traduction, se demander quel genre de texte on a sous les yeux (presse ? littérature ?) et quelle est sa structure d'ensemble.
+> Comparer les titres et les dernières lignes. Où le lecteur trouve-t-il une réponse aux questions du début ? Qui a le dernier mot ?
 
 > [!INDICATION]
-> Repérer les articulations du raisonnement : quels connecteurs introduisent, opposent, concluent ? Quelles reprises anaphoriques font progresser le texte ?
-
-> [!INDICATION]
-> Choisir deux ou trois phrases et les analyser complètement : phrase nominale ou verbale ? Pour chaque verbe, temps, voix, personne ?
+> Repérer les articulations du raisonnement. À quel moment le journaliste cesse-t-il de rapporter des avis pour prendre position ? Quel effet produit le retour du mot « المنطق » dans le deuxième texte ?
 
 #### Solution
 
-Méthode de première lecture, à appliquer au texte arabe imprimé :
-
-1. **Genre et source** : article de presse (مقالة) ou extrait littéraire (نصّ أدبي) ; titre, intertitres,
-   auteur et date lorsqu'ils figurent en tête.
-2. **Structure globale** : introduction (مقدمة), développement (عرض), conclusion (خاتمة). Les
-   articulations logiques sont marquées par les connecteurs usuels : و (wa-, « et »), ف (fa-, « donc »),
-   ثمّ (thumma, « puis »), بل (bal, « mais bien plutôt »), لكنّ (lākinna, « mais »), أمّا … ﬁـ
-   (ammā … fa-, « quant à … »), على سبيل المثال (« par exemple »), أوّلاً / ثانياً
-   (« premièrement / deuxièmement »), قبل / بعد (« avant / après »).
-3. **Reprises anaphoriques** : ذلك (dhālika, « cela »), هذه (hādhihi, « cette »), هؤلاء (hāʾulāʾi,
-   « ceux-ci »), على ذلك (ʿalā dhālika, « en outre »), عند ذلك (ʿinda dhālika, « à ce moment-là »).
-4. **Analyse des phrases** : phrase verbale (جملة فعلية : فعل + فاعل) et phrase nominale (جملة اسمية :
-   مبتدأ + خبر) ; pour chaque verbe, temps (الماضي māḍī, المضارع muḍāriʿ, الأمر amr), voix
-   (actif/passif) et personne ; à la troisième personne, le sujet est souvent suffixé au verbe.
-5. **Lexique inconnu et notes** : noter les mots inconnus et les notes de bas de page fournies par le
-   sujet (s'il y en a).
-
-**Résultat attendu** : une fiche de lecture (genre, thème, ton, structure, enjeux) qui sert de base à la
-traduction et au commentaire. **Thème et ton du texte 2024 : non relus** (scan illisible) — rien n'est
-affirmé ici sur le contenu du texte.
+- **Document 1, p. 15 et 16.** Dans *Dounia al-Watan* du 1er août 2017, محمود الفطافطة ouvre son enquête sur le second téléviseur acheté par un père. Le titre associe déjà la danse à l'égarement. Pourtant, la sociologue admet l'existence de clips de qualité et les deux jeunes interrogés revendiquent une faculté de choix. Après « خلاصة القول », le verbe « نرى » signale que le journaliste reprend la parole. La métaphore du poison donne à sa conclusion un ton bien plus catégorique que celui des témoignages.
+- **Document 2, p. 16 et 17.** Dans *Al-Quds al-Arabi* du 4 octobre 2007, مي المهدي observe avec ironie les hommes qui condamnent chez eux ce qui les captive au café. Elle rapproche les promesses du clip de celles des parlementaires et suit un même modèle de féminité de la chanson à la publicité. La disproportion entre la scène de départ et les experts internationaux convoqués à la fin donne son sens à la question du titre sur la logique de ces comportements.
+- **Document 3, p. 17.** Le 20 février 2020, le site d'Al Jazeera rapporte la controverse autour du clip de rap « بنت مكة » d'Asayel Slay. Distinguer la publication du clip sur YouTube, les directives de l'émir de La Mecque relayées sur Twitter et les réactions opposées des internautes. Le dernier avis cité émane de personnes qui défendent la chanteuse.
 
 > [!METHODE]
-> Lire d'abord pour le sens global, analyser ensuite. La fiche de lecture écrite avant la traduction fait gagner un temps considérable.
+> Lire d'abord pour le sens global, analyser ensuite. Dans la dernière phrase du document 3, rattacher « وقالوا » à « بعض المغردين » pour attribuer l'accusation de racisme à ceux qui la formulent.
 
 > [!PIEGE]
-> Ne pas traduire mot à mot dès la première lecture, et ne pas confondre fuṣḥā et ʿāmmiyya : un texte de presse peut contenir quelques tournures dialectales.
+> La proposition de former une commission internationale clôt une chronique satirique. Le troisième document rapporte un ordre d'interpellation et d'enquête visant les responsables de la production. Il ne dit pas si une sanction a été appliquée.
 
-#### Compléments de cours — lire l'arabe littéral (grammaire de base)
-
-- **Écriture et article défini.** L'arabe s'écrit de droite à gauche, avec 28 lettres. L'article défini
-  est الـ (al-), toujours soudé au mot ; devant les quatorze « lettres solaires » (t, th, d, dh, r, z,
-  s, sh, ṣ, ḍ, ṭ, ẓ, l, n), le l s'assimile : on prononce et écrit ash-shams, pas al-shams.
-- **Racines et formes (wazn).** Presque tous les mots dérivent d'une **racine trilittère** ; la **forme**
-  (wazn) du mot donne le sens précis. Exemple avec la racine k-t-b (« écrire ») : kataba « il a écrit »,
-  yaktubu « il écrit », uktub « écris ! », kutiba « cela a été écrit » (passif), kātib « scribe »,
-  maktūb « écrit », kitāb « livre », kutub « livres », maktaba « bibliothèque ». Formes dérivées usuelles : II
-  faʿʿala, III fāʿala, IV ʾafʿala, V tafaʿʿala, VI tafāʿala, VII infaʿala, VIII iftaʿala, IX ifʿalla,
-  X istafʿala.
-- **La phrase nominale (جملة اسمية)** : مبتدأ (sujet) + خبر (attribut). **La phrase verbale (جملة فعلية)**
-  : فعل (verbe) + فاعل (sujet) ; à la 3e personne, le sujet est suffixé : kataba al-waladu
-  « l'enfant a écrit » (verbe + suffixe -a).
-- **L'iʿrāb (الإعراب)** : les désinences de cas marquent les fonctions — nominatif /-u/, accusatif
-  /-a/, génitif /-i/ (avec tanwīn : /-un/, /-an/, /-in/) ; le sukūn marque l'absence de voyelle finale.
-- **Pluriels** : pluriel brisé (kitāb → kutub), pluriel masculin sain (-ūna / -īna), pluriel féminin
-  sain (-āt).
-- **Verbes** : الماضي māḍī (accompli), المضارع muḍāriʿ (inaccompli, préfixes أ / ت / ي / ن), الأمر amr.
-  Négations : ما + māḍī, لم + verbe au majzūm, لن + verbe au manṣūb, ليس.
-- **Pronoms** : suffixés (ـِي « mon », ـكَ « ton », ـهُ « son », ـها « sa », ـنا « notre », ـكم « votre »,
-  ـهم « leur ») et détachés (أنا, أنت, هو, هي, نحن, هم…).
-
-### Q2 — Traduire en français l'extrait désigné
+### Étape 2 — Construire une problématique et un plan comparatif
 
 > [!INDICATION]
-> Lire la phrase arabe entière avant d'écrire quoi que ce soit ; repérer le verbe principal et le sujet.
+> Qui observe qui dans la famille, au café et sur les réseaux sociaux ? Dans quel document le public peut-il répondre publiquement à ce qu'il voit ?
 
 > [!INDICATION]
-> Pour chaque verbe, chercher la racine trilitère et la forme (wazn) : le sens précis dépend du contexte, méfie-toi des faux amis de racine.
-
-> [!INDICATION]
-> L'iʿrāb (désinences -u / -a / -i) indique la fonction grammaticale : il ne se traduit pas. Choisis ensuite le temps français adapté au contexte.
+> Rapprocher les deux cafés du dossier. Que fait-on dans celui que décrit مي المهدي et dans celui de La Mecque ? Comparer ensuite le titre de la chanson au mot-dièse qui lui répond.
 
 #### Solution
 
-Méthode de version arabe → français, phrase par phrase :
+Les articles permettent de passer d'une question de goût à une question de représentation. L'enquêteur parle des jeunes après leur avoir donné la parole. La chroniqueuse retourne le regard sur les hommes qui jugent les femmes. Des internautes prétendent enfin définir qui peut représenter les filles de La Mecque. Le fil directeur sera donc le droit de parler au nom du groupe.
 
-1. **Lire la phrase arabe en entier**, repérer la structure (phrase verbale ou nominale), le verbe
-   principal et le sujet (explicite ou suffixé).
-2. **Décomposer à la racine et à la forme** : racine trilitère + wazn donnent le sens ; le contexte tranche
-   entre plusieurs sens possibles.
-3. **Lire l'iʿrāb pour les fonctions** : nominatif = sujet, accusatif = COD, génitif = complément du nom
-   (après حرف جر : إلى, في, على, من…). Les désinences ne passent pas en français.
-4. **Choisir les temps français** : māḍī → passé (passé simple du récit, ou passé composé selon le
-   contexte) ; muḍāriʿ → présent ou imparfait ; amr → infinitif (« écris ! » → « écrire »). Les négations
-   arabes rendent « ne … pas ».
-5. **Rendre en français fluide et fidèle** : restituer les connecteurs (et, donc, puis, mais, quant à),
-   transcrire les noms propres selon l'usage français (القاهرة → Le Caire), convertir chiffres et dates
-   ; **ni omission ni ajout** — traduire ce qui est écrit, y compris incises et marqueurs de discours ;
-   en cas de doute sur un mot, ne pas inventer un sens.
-
-**Traduction proposée : non fournie.** Le texte arabe n'étant pas lisible dans la source, aucune
-traduction n'est rédigée ici (règle « n'inventer rien »). La méthode ci-dessus est celle que le jury
-attend ; le lexique difficile se traite avec le dictionnaire arabe-français autorisé et les notes du
-sujet, s'il y en a.
+1. **Observer le public.** Opposer l'achat d'un téléviseur au silence des hommes devant celui du café. Confronter le portrait des jeunes en victimes à ce qu'ils disent de leurs propres choix.
+2. **Comprendre l'attrait du clip.** Distinguer le profit des chaînes et l'évasion offerte au spectateur. Le mot « النغمة » rapproche la chanson des discours répétitifs des parlementaires. Le troisième texte montre comment une chanson suscite l'intervention du pouvoir.
+3. **Interroger le droit de représenter les femmes.** Partir du paradoxe d'une beauté silencieuse dans un art chanté. Le café devient à La Mecque un lieu de tournage. Une femme y prend la parole et le débat porte sur la légitimité de l'image qu'elle propose. Qui doit rendre des comptes dans l'enquête imaginée par la chroniqueuse et dans celle qu'ordonne l'émir ?
 
 > [!METHODE]
-> Une bonne version se relit à voix haute en français comme un texte français ordinaire : si ça coince, la phrase arabe a été mal analysée.
+> Pour passer de l'analyse au commentaire, mettre à l'épreuve un jugement du texte. Le premier journaliste présente deux avis comme contraires. Relire les concessions de chacun permet de discuter cette opposition à partir de ses propres exemples.
 
-> [!PIEGE]
-> L'article الـ ne se traduit pas toujours par « le/la » (assimilation devant les lettres solaires) ; faux
-> amis de racine fréquents ; l'iʿrāb et le tanwīn n'ont aucun équivalent en français.
-
-#### Compléments de cours — la version arabe → français
-
-- **Ordre des mots.** L'arabe est VSO (verbe-sujet-objet) à la phrase verbale : « a écrit l'enfant le
-  livre » → « l'enfant a écrit le livre ». La phrase nominale arabe (sujet + attribut) correspond à
-  « être » en français, souvent sous-entendu.
-- **Le verbe et ses régimes.** Beaucoup de verbes arabes se construisent avec une préposition : repérer
-  le حرف جر après le verbe (ex. : « chercher dans » → chercher quelque chose en français).
-- **Passif.** kutiba « cela a été écrit » → « cela a été écrit » / « on a écrit cela ».
-- **Masdar (مصدر).** Le « nom verbal » (souvent en -a, -ā, -ma) se rend par un infinitif ou un nom
-  (« l'écriture », « le fait d'écrire »).
-- **Noms propres et translittération.** Suivre l'usage français consacré (Égypte pour مصر, Le Caire pour
-  القاهرة) ; sinon, translittération régulière et constante.
-- **Fidélité.** Ni rien ajouter (pas de « ce qui veut dire que… ») ni rien omettre ; les incises
-  (dit-il, selon lui) se rendent telles quelles.
-
-### Q3 — Analyser et commenter le texte en français
+### Étape 3 — Rédiger le commentaire en arabe
 
 > [!INDICATION]
-> Quelle question précise le texte permet-il de poser ? Formuler la problématique en une seule phrase.
+> Dans l'introduction, rapprocher deux scènes concrètes avant de présenter le troisième article. Pour chaque rapprochement du développement, quel mot précis permet d'en justifier l'interprétation ?
 
 > [!INDICATION]
-> Quelles sont les deux ou trois idées qui structurent le commentaire, du plus évident au plus profond ?
-
-> [!INDICATION]
-> Pour chaque idée, quelle citation courte du texte arabe l'illustre, et où placer sa traduction en français ?
+> Pour conclure, faire l'inventaire des personnes dont le dernier article rapporte les propos. De qui attendrait-on encore une réponse ?
 
 #### Solution
 
-Structure attendue d'un bon analyse-commentaire de texte en langue étrangère à la BEL BL :
+**كيف يتحوّل الجدل حول «الفيديو كليب» من اختلاف في الذوق إلى نزاع على حقّ الكلام باسم الجماعة؟**
 
-1. **Introduction** : présentation du texte (auteur, source, date, genre, thème en une phrase), amorce
-   (fait d'actualité, constat, ou remarque de méthode), **problématique** explicite, annonce du plan.
-2. **Développement en deux ou trois parties** : chaque partie commence par une **idée directrice**,
-   l'appuie sur une ou deux **citations courtes du texte arabe** — accompagnées de leur **traduction en
-   français** entre parenthèses ou en note — puis **commente les procédés** (lexique connoté, images,
-   registre de langue, longueur des phrases, phrase nominale ou verbale, anaphores, connecteurs) et dit
-   l'effet produit sur le lecteur. Les parties progressent du plus évident au plus profond.
-3. **Conclusion** : bilan de l'analyse en deux ou trois phrases, **réponse explicite à la
-   problématique**, ouverture (mise en perspective historique, comparaison, enjeu actuel).
+يشتري أبو سعيد تلفازًا جديدًا كي يتجنّب مشاهدة ما يشاهده أبناؤه، ويتسمّر رجال في المقهى أمام شاشة تعرض ما يستنكرونه في بيوتهم. يروي محمود الفطافطة حكاية الأب في تحقيق نشرته صحيفة «دنيا الوطن» الفلسطينية في ١ أغسطس ٢٠١٧، وترسم الباحثة المصرية مي المهدي صورة روّاد المقهى في مقال ساخر نشرته «القدس العربي» في ٤ أكتوبر ٢٠٠٧. وينقلنا خبر نشره موقع «الجزيرة» في ٢٠ فبراير ٢٠٢٠ إلى سجال علني بين مغرّدين سعوديين حول أغنية الراب «بنت مكة». فمَن يحكم على مَن في هذه المشاهد؟ سنتبيّن أولًا كيف يصبح المشاهد نفسه موضع نظر، ثم نبحث في الصلة بين ما تبيعه الفضائيات من أحلام وما يَعِد به السياسيون، لنقف أخيرًا عند ما يترتّب على اتّخاذ صورة المرأة مقياسًا لهويّة الجماعة.
 
-**Problématique et plan retenus : non fournis** — ils dépendent entièrement du texte, non lisible ici.
-Le gabarit ci-dessus est ce que le jury attend ; le corrigé complet devra être réécrit à partir d'une
-lecture du sujet (vision du PDF ou transcription OCR).
+تبدأ حكاية أبي سعيد بمفارقة. فالأب يستعين على حلّ الخلاف الذي أثاره التلفاز بشراء تلفاز آخر. ويهوّن الكاتب من شأن «العبء المالي» حين يقارنه بما سمّاه «العبء النفسي». يستطيع الأب أن يشتري شاشة تخصّه، فهل يشتري معها وفاقًا عائليًّا؟ ومن بيت واحد تتّسع دائرة الأسئلة لتشمل المجتمع والقيّمين على إنتاج الأغاني ونشرها. على أنّ عبارة «رقصة الضياع» في العنوان توحي بالجواب قبل أن يُدلي أحد بشهادته.
 
-> [!METHODE]
-> Chaque partie du commentaire suit le même mouvement : une idée, une citation traduite, un commentaire des procédés.
+وتكشف الشهادات عن فسحة للاختيار تضيق بها خلاصة التحقيق. فالمرشد التربوي ينفي عن «الفيديو كليب» صفة الأصالة، في حين ترى أستاذة علم الاجتماع سهى هندية أنّ منه ما ينسجم مع «الفن الأصيل» وإن قلّ. وعبد اللطيف حاج علي يستمع إلى الراديو ويُقرّ مع ذلك بجودة بعض الأغاني المصوّرة ويتابعها. وتقول الطالبة ديما حسن «قد نشاهد أغاني الفيديو كليب ولكن لدينا ضوابط أخلاقية ورقابة ضمير وأسرة». يقدّم الصحفي رأيها على أنّه «عكس موقف حاج علي»، مع أنّ كليهما يميّز بين ما يقبله وما يرفضه. وحين يدعو الكاتب في الختام الأسرة والمربّين ورجال الدين إلى مقاومة «السم الأخلاقي» بالتربية والنصح، يعود الشابّ الذي سمعنا حجّته قبل قليل ضحيّةً في حاجة إلى من يحميه.
 
-> [!PIEGE]
-> Ne pas paraphraser le texte sans l'analyser ; ne pas oublier de traduire les citations ; ne pas
-> transformer le commentaire en dissertation générale sur un thème voisin.
+أمّا مي المهدي فتجعل المتفرّجين أنفسهم فرجةً. فهي تُقابل بين الخطب الطويلة التي يُلقيها الرجل على مسامع زوجته في ذمّ التدهور الخُلقي وصمت الرجال في المقهى «كأن على رؤوسهم الطير». وما إن ترتسم في الذهن هذه الصورة المألوفة للسكينة حتى نقرأ أنّ «فوق رؤوسهم جهاز تلفاز». يحلّ الجهاز محلّ الطير، ويُفصح صمت الواعظ عن افتتانه بما يذمّه. وهكذا ينتقل النظر من سلوك الأبناء الذي أقلق أبا سعيد إلى سلوك الكبار أنفسهم.
 
-> [!JURY]
-> Aucun rapport de jury 2024 n'étant publié pour l'arabe, aucune citation de rapport n'est possible ici.
-> Exigences générales de rédaction : copie rédigée en français soutenu, problématique explicite, plan
-> annoncé en introduction, citations du texte traduites, conclusion qui répond à la problématique.
+فما الذي يشدّ هؤلاء الرجال إلى الشاشة؟ تجمع الكاتبة في حلم واحد «المرأة المغرية والقصر والسيارة». والعطف يضع المرأة في عداد الأشياء التي يتمنّى المشاهد امتلاكها، ويُتيح له الخيال أن يظفر بها جميعًا «في لحظة واحدة». وفي تحقيق الفطافطة ينسب الإعلامي ماهر خليل إلى عدد من المستثمرين في الفضائيات شعار «الربح فوق الشعب وقيمه». فإذا كان المستثمر يجني من بيع هذا الحلم مالًا، فماذا يجني المشاهد من حلم يعلم أنّه لن يتحقّق؟ حسبه، في رأي المهدي، أن ينسى إلى حين بؤس حاضره وغموض مستقبله.
 
-#### Compléments de cours — le commentaire de texte en langue étrangère
+من هنا نفهم كيف انتقلت المهدي من المقهى إلى البرلمان. ففي عبارة «خطب السياسيين المتكررة النغمة» تستعير للخطابة مفردة من معجم الموسيقى، فكأنّ للنوّاب أغنيتهم أيضًا. يعدون المواطن بإصلاحات يتكرّر الحديث عنها فيما يظلّ بؤسه على حاله. وتتفوّق الأغنية في رأي الكاتبة لأنّها تمنح الوعد صورةً وإيقاعًا يستغرقان حواسّه. وهكذا يلتقي الخطيب والمغنّية في صرف المواطن عن قضاياه، وإن اختلفت وسيلتاهما.
 
-- **Introduction.** Présenter le texte en trois ou quatre lignes (qui ? où ? quand ? quel genre ? quel
-  thème ?) ; poser la problématique comme une question précise ; annoncer le plan en une phrase.
-- **Les parties.** Une idée par partie, jamais deux ; chaque idée est justifiée par une citation courte
-  du texte arabe, traduite ; le commentaire porte sur la forme (procédés d'écriture) autant que sur le
-  fond. On peut étudier : le lexique (champs lexicaux, connotations), les images, le rythme (phrases
-  courtes/longues), le registre (soutenu, neutre, familier), les temps des verbes (récit au passé,
-  présent de vérité générale), les connecteurs logiques et leur effet.
-- **Conclusion.** Répondre nettement à la problématique (oui, mais… / non, car…), puis ouvrir : mise en
-  perspective, comparaison avec un autre texte, enjeu contemporain — sans hors-sujet.
+ولئن صرفت الأغنية المشاهد عن السياسة في مقال المهدي، فقد استدعت في خبر «الجزيرة» تدخّل السلطة. وعلى تويتر، حيث عبّر المغرّدون عن آرائهم، نشر حساب إمارة منطقة مكة توجيهات الأمير. فكيف صار تصوير أغنية في مقهى بمكة شأنًا يعني الإمارة؟
+
+يجدر بنا هنا أن نعود إلى ما تقوله المهدي عن صورة المرأة. فمن المفارقة أن تختار الكاتبة، وهي تتحدّث عن فنّ قوامه الصوت، عبارة «الجمال المغري الراقص والصامت». ومثالها من السينما يوضّح معنى هذا الصمت، إذ يستأثر البطل بالكلام والغناء فيما لا تتجاوز عبارات البطلة، على حدّ قول الكاتبة، ثلاث جمل في الفيلم كلّه. وتمتدّ سلطة هذا المثال إلى الطفولة في إعلان تتناقش فيه طفلتان أمام المرآة في سبل استعادة نضارة بشرتهما. وتبالغ الكاتبة ساخرةً فتجعل المراهقة تبدأ في السادسة بدلًا من السادسة عشرة.
+
+وتختلف الحال في «بنت مكة». فالفنّانة السعودية الإريترية الأصل تنشر على قناتها في يوتيوب أغنية تشير فيها إلى «جمال فتيات مكة». وحين تتولّى المغنّية بنفسها تقديم صورة عنهنّ، يصبح حقّها في ذلك موضع نزاع. فبإزاء المفرد في عنوان الأغنية يأتي الخطاب موجّهًا إلى جماعة من النساء في وسم «#لستن_بنات_مكة». ينتقل المعترضون من نقد العمل إلى نفي انتساب المخاطَبات إلى المدينة، ويتحدّثون باسم «صورة بنات مكة الحقيقية». فمن أين استمدّوا سلطة تحديد هذه الصورة؟
+
+على أنّ المعترضين لا ينفردون بالكلام في الخبر. فعبارة «على حد قولهم» تفصل بين رواية الصحفي واتهام بعض المغرّدين أصحاب الأغنية بتعمّد الإساءة. وفي ختام الخبر يُثني مغرّدون آخرون على أداء الفنّانة ويعزون الهجوم إلى دوافع عنصرية. واللافت أنّهم يقولون «ولو كانت فتاة سعودية لرحب الجميع بها»، وقد عرّفها النصّ منذ البداية بأنّها سعودية. تكشف المفارقة ما قد يكون بين الانتماء إلى بلد واعتراف الآخرين بهذا الانتماء من مسافة، من غير أن تُثبت دوافع كلّ معترض.
+
+وللخلاف هنا تبعات تتجاوز تبادل الآراء. فقد ختمت المهدي مقالها باقتراح تشكيل «لجنة تحقيق دولية» لكشف أسباب إقبال الرجال على مشاهدة الأغاني المصوّرة. ويُضحكنا التفاوت بين ضخامة اللجنة وبساطة المشهد الذي رأيناه في المقهى، فنعود إلى سؤال «المنطق» في عنوان المقال. أمّا في خبر «الجزيرة» فقد وجّه أمير مكة خالد الفيصل بإيقاف المسؤولين عن إنتاج الفيديو وإحالتهم إلى الجهات المختصّة للتحقيق معهم، معلّلًا قراره بالإساءة إلى عادات أهالي مكة وتقاليدهم. فاللجنة التي تخيّلتها الكاتبة تُسائل المتفرّج، والتحقيق الذي أمر به الأمير يطال صانع الصورة.
+
+هكذا يبدأ الخلاف باختيار ما يُعرض على شاشة البيت وينتهي إلى السؤال عمّن يحقّ له أن يظهر على الشاشة ويتكلّم باسم المدينة. وقد أسمعنا التحقيق الصحفي أصوات شباب يختارون، وكشفت السخرية تناقض الواعظ، وأظهر الخبر انقسام الجمهور نفسه. وإذا كان من حقّنا أن نسأل مع المهدي أين ذهب صوت المرأة حين اختزلتها الشاشة في مظهرها، فمن حقّنا أن نسأل أيضًا أين صوت المغنّية في خبر ينقل حجج خصومها والمدافعين عنها ويغيب عنه ردّها. فما أيسر أن نحجب هذا الصوت مرّة أخرى حين نزعم أنّ لنساء مدينة بأسرها صورةً واحدةً نملك نحن أن نحدّدها.
 
 ## Bilan
 
-- **Lire l'arabe littéral** : repérer genre, structure et connecteurs logiques ; distinguer phrase
-  nominale et phrase verbale ; analyser racine, forme (wazn), temps, voix et personne des verbes ; lire
-  l'iʿrāb pour les fonctions ; noter les anaphores (ذلك, هذه, على ذلك…).
-- **Traduire arabe → français** : phrase lue en entier, sens cherché à la racine et au contexte,
-  iʿrāb non traduit, temps français adaptés, connecteurs restitués, noms propres selon l'usage, et
-  une fidélité stricte — ni omission ni ajout.
-- **Commenter un texte en langue étrangère** : introduction (présentation, problématique, plan
-  annoncé), deux ou trois parties (idée + citation traduite + commentaire des procédés), conclusion
-  qui répond à la problématique.
-- **Prérequis à revoir** : racines trilittères et formes dérivées (wazn), iʿrāb et cas, pluriels
-  (brisé, sains), temps des verbes et négations, pronoms suffixés, connecteurs logiques, registres
-  (fuṣḥā / ʿāmmiyya).
-- **Limites de ce corrigé** : source = scan de 3 pages sans couche de texte (`sujet.txt` réduit à trois
-  sauts de page), illisible en lecture seule ; texte arabe, consignes et numérotation non relus ; aucune
-  réponse textuelle donnée, rien d'inventé ; **régénérer ce corrigé depuis une lecture du PDF (vision)
-  ou une transcription OCR du sujet**. Voir la revue.
-- **Sujets voisins transposables** : les autres langues de la même session BEL BL 2024 (allemand, anglais,
-  chinois, espagnol, italien, russe) sont des épreuves « analyse et commentaire » de même type ; les
-  versions grecque et latine 2025 de la même banque suivent la même convention de corrigé en étapes.
+- **Attribuer les propos.** Dans le dernier article, « على حد قولهم » marque la distance du journaliste à l'égard d'une accusation. Conserver cette distance dans le commentaire.
+- **Expliquer un procédé.** Chez مي المهدي, repérer la répétition de « رؤوسهم » permet de montrer comment le téléviseur prend la place de l'oiseau d'une expression imagée. Le comique tient au passage de l'expression à la scène concrète.
+- **Comparer sans généraliser.** Le dossier permet d'étudier plusieurs façons de juger une image. Ni l'histoire d'Abou Saïd ni les messages cités dans un article ne suffisent à établir l'opinion de toute une société.
