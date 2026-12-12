@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 16 juin 2026 dure **quatre heures**. Vous rédigez **une dissertation au choix**, dont vous indiquez le numéro sur la copie, **et l’étude critique de documents obligatoire**. Chacun des deux exercices vaut 10 points. La calculatrice et le dictionnaire sont interdits. Les trois développements ci-dessous proposent chacun un plan possible pour travailler l’argumentation.
@@ -87,7 +89,7 @@ Le plan suit trois opérations qui peuvent être simultanées. La guerre d’Alg
 ##### Solution
 
 - **III.1 — Le croisement des sources permet de reprendre l’enquête.** Dans *La France de Vichy*, publiée en français en 1973, Robert Paxton montre notamment à partir d’archives allemandes que la collaboration relève aussi d’initiatives du régime de Vichy. L’exemple justifie le lien entre renouvellement des sources et révision d’un récit. Lorsque Benjamin Stora remet en 2021 son rapport sur la colonisation et la guerre d’Algérie à la présidence française, son travail intervient dans un débat public et peut éclairer des décisions sur les archives ou les commémorations. Préciser dans chaque cas le rôle de l’enquête et celui des acteurs politiques qui s’en saisissent.
-- **III.2 — Les procédures judiciaires produisent des traces et rendent audibles des témoignages.** À Jérusalem en 1961, les dépositions au procès Eichmann donnent un large écho à la parole des survivants de la Shoah. Après le génocide des Tutsi de 1994, le Tribunal pénal international pour le Rwanda juge à Arusha, tandis que les juridictions *gacaca* permettent des audiences dans les communautés rwandaises, à l’échelle nationale à partir de 2005. L’échelle de jugement modifie la place des audiences dans la société. On peut comparer les apports des témoignages publics et les limites liées aux protections procédurales. Une décision pénale établit des responsabilités individuelles dans un cadre juridique. Les historiens peuvent reprendre les archives judiciaires et développer une enquête à une autre échelle.
+- **III.2 — Les procédures judiciaires produisent des traces et rendent audibles des témoignages.** À Jérusalem en 1961, les dépositions au procès Eichmann donnent un large écho à la parole des survivants de la Shoah. Après le génocide des Tutsi de 1994, le Tribunal pénal international pour le Rwanda juge à Arusha, tandis que les juridictions *gacaca* tiennent leurs audiences au sein des communautés rwandaises. Distinguez la collecte d’informations, étendue à tout le pays en 2005, des procès, généralisés en 2006 après une phase pilote. L’échelle de jugement modifie la place des audiences dans la société. On peut comparer les apports des témoignages publics et les limites liées aux protections procédurales. Une décision pénale établit des responsabilités individuelles dans un cadre juridique. Les historiens peuvent reprendre les archives judiciaires et développer une enquête à une autre échelle.
 
 ### Références et exemples
 
@@ -95,7 +97,7 @@ Le plan suit trois opérations qui peuvent être simultanées. La guerre d’Alg
 | --- | --- | --- |
 | Primo Levi, *Si c’est un homme*, première édition italienne en 1947 | L’écriture transmet une expérience vécue au-delà des témoins directs. | I.1 |
 | Serge Klarsfeld, *Mémorial de la déportation des Juifs de France*, 1978 | Les listes de convois individualisent les victimes et servent la mémoire des familles. | I.1 |
-| Indépendance de l’Algérie en 1962, dénomination légale en France en 1999, journée nationale fixée en 2012 | L’événement, sa qualification publique et sa commémoration correspondent à des moments différents. | I.2 et II |
+| Guerre d’Algérie, cessez-le-feu du 19 mars 1962 et lois françaises de 1999 et 2012 | En 1999, la loi nomme la guerre. En 2012, le législateur choisit la date du cessez-le-feu pour rendre hommage aux victimes. | I.2 et II |
 | Allocution de Jacques Chirac pour la commémoration de la rafle du Vélodrome d’Hiver, 16 juillet 1995 | La reconnaissance présidentielle modifie le récit officiel des responsabilités. | II.2 |
 | Robert Paxton, *La France de Vichy*, publication française en 1973 | La critique et le croisement d’archives renouvellent l’interprétation de la collaboration. | III.1 |
 | Arusha et juridictions *gacaca* après le génocide des Tutsi de 1994 | L’échelle du jugement influe sur la publicité des témoignages et sur les conditions de leur recueil. | III.2 |
@@ -217,7 +219,7 @@ Les trois périodes correspondent à des transformations dans la mobilisation de
 | Carl von Clausewitz, *De la guerre*, publication posthume à partir de 1832 | L’emploi de la force répond à une fin politique, dans des conditions que la réciprocité et les contraintes transforment. | I.2 |
 | Mobilisation industrielle en 1914-1918 et Blitz en 1940-1941 | La guerre atteint l’économie et les populations de l’arrière. | II.1 |
 | Crise de Cuba en 1962 et intervention américaine au Vietnam | La dissuasion pèse sur la relation directe des superpuissances et coexiste avec des guerres à d’autres échelles. | II.2 |
-| Al-Qaïda en 2001 et Daech en Irak et en Syrie à partir de 2014 | Les acteurs transnationaux peuvent combiner des logiques de réseau et de contrôle du territoire selon les cas. | III.1 |
+| Attentats d’Al-Qaïda en 2001 et proclamation du califat de Daech en Irak et en Syrie en 2014 | Les acteurs transnationaux peuvent combiner des logiques de réseau et de contrôle du territoire selon les cas. | III.1 |
 | Invasion russe à grande échelle de l’Ukraine en 2022 | La conduite d’une guerre interétatique incorpore des moyens nouveaux à des pratiques plus anciennes. | III.2 |
 
 ### Introduction et conclusion rédigées
@@ -333,8 +335,8 @@ Le plan part des liens entre développement et dégradation des milieux, puis é
 
 ##### Solution
 
-- **II.1 — La protection s’appuie sur l’expertise et une décision publique.** Johnson affirme que les efforts en cours « suffisent à peine à maintenir la situation » (document 1, ligne 11). Il souhaite renforcer la recherche sur les pollutions et mobiliser l’administration (lignes 13 à 23). Le fait qu’il publie le rapport révèle le souci de diffuser le diagnostic. Le genre de la préface renseigne sur l’orientation politique et administrative de la réponse. Les mesures effectivement adoptées doivent être établies à l’aide de repères complémentaires.
-- **II.2 — La mobilisation civique accompagne l’institution de normes environnementales.** *Silent Spring* de Rachel Carson (1962) alerte sur les effets des pesticides. La première Journée de la Terre en 1970 montre l’ampleur des mobilisations. La même année, la création de l’Agence de protection de l’environnement et le renforcement du *Clean Air Act* outillent la lutte contre la pollution. Le *Clean Water Act* de 1972 cible les rejets dans les eaux. Ces normes étendent la protection au-delà des parcs comme Yellowstone. Les pics de CO₂ fossile du document 2, autour de 22 tonnes par habitant dans les années 1970, mesurent une autre pression que les pollutions locales visées par ces mesures.
+- **II.1 — La protection s’appuie sur l’expertise et une décision publique.** Johnson affirme que les efforts en cours « suffisent à peine à maintenir la situation » (document 1, ligne 11). Il souhaite renforcer la recherche sur les pollutions et mobiliser l’administration (lignes 13 à 23). En autorisant la publication du rapport (ligne 23), il manifeste le souci de diffuser le diagnostic. Le genre de la préface renseigne sur l’orientation politique et administrative de la réponse. Les mesures effectivement adoptées doivent être établies à l’aide de repères complémentaires.
+- **II.2 — La mobilisation civique accompagne l’institution de normes environnementales.** *Silent Spring* de Rachel Carson (1962) alerte sur les effets des pesticides. La première Journée de la Terre en 1970 montre l’ampleur des mobilisations. La même année, la création de l’Agence de protection de l’environnement et le renforcement du *Clean Air Act* outillent la lutte contre la pollution. Le *Clean Water Act* de 1972 cible les rejets dans les eaux. Ces normes étendent la protection au-delà des parcs comme Yellowstone. Pour illustrer un effet de la réglementation, citez la baisse de 98 % des concentrations de plomb dans l’air entre 1980 et 2014. L’Agence de protection de l’environnement l’attribue notamment à la suppression progressive du plomb dans l’essence automobile. Les pics de CO₂ fossile du document 2, autour de 22 tonnes par habitant dans les années 1970, mesurent une autre pression que les pollutions locales visées par ces mesures.
 - *Transition* — Sur le temps long, la protection des milieux et la poursuite de l’exploitation s’accompagnent de changements visibles dans les émissions par personne.
 
 #### Partie III — La baisse récente des émissions par habitant rend compte d’une inflexion partielle
