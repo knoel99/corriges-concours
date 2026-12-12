@@ -4,6 +4,8 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet, série professionnelle, session septembre 2023 : **2 heures, 100 points, calculatrice autorisée** (avec mode examen actif, ou sans mémoire « type collège »), dictionnaire interdit. Les annexes 1, 2 et 3 (pages 6 à 8) sont **à rendre avec la copie** : c'est le cas de tout le QCM (annexe 1), du graphique et du tableau de valeurs de l'exercice 3 (annexe 2) et de la capture d'écran du jeu Scratch de l'exercice 4 (annexe 3). Une consigne générale invite à laisser une trace de toute recherche même inachevée : elle est prise en compte dans la notation.
@@ -14,33 +16,33 @@ Le sujet (8 pages) est entièrement construit sur un **contexte de rugby** et co
 - **Exercice 2 (20 points)** — lecture d'un diagramme en barres (nombre de licenciés des sept principales fédérations sportives en juin 2021 : football 1 900 000, tennis 950 000, équitation 664 000, basket 515 000, judo 512 000, handball 335 000, rugby 286 000), somme, moyenne, pourcentage et problème de part ;
 - **Exercice 3 (25 points)** — comparaison de deux tarifs de maillots imprimés : calcul direct, lecture graphique, expression d'une fonction linéaire, tableau de valeurs, tracé d'une droite, puis comparaison des tarifs affines $A(x) = 80x$ et $B(x) = 900 + 50x$ ;
 - **Exercice 4 (16 points)** — programmation Scratch : exécuter « sur papier » un programme de déplacement (coordonnées, orientations, rotations de 90°) et choisir le programme qui mène l'avatar dans la zone grisée sans toucher les autres joueurs ;
-- **Exercice 5 (19 points)** — géométrie dans un rectangle de 50 m sur 35 m : lire des longueurs, justifier $OC = 18$ m par un calcul, puis reconnaître et exploiter une égalité de rapports du théorème de Thalès pour calculer [AC].
+- **Exercice 5 (19 points)** — géométrie dans un rectangle de 50 m sur 35 m : lire des longueurs, justifier $OC = 18$ m par un calcul, puis reconnaître et exploiter une égalité de rapports du théorème de Thalès pour calculer la longueur de [AC].
 
 **Gestion du temps** : 120 minutes pour 100 points, soit un peu plus d'une minute par point. Le QCM (20 points) doit être bouclé en 20 à 25 minutes ; l'exercice 2 est du calcul direct et rapide ; réserver environ 30 minutes à l'exercice 3 (le plus lourd) et 15 minutes à chaque exercice 4 et 5, tracés compris. **Questions à ne pas manquer** : tout le QCM, Q6 à Q10 (lecture et calculs sur le diagramme), Q11 et Q14 à Q16 (tarif de l'entreprise A, calculs et tracé simples), Q20 à Q23 (soustractions et Thalès guidé).
 
-**Limite de la source** : les tracés demandés par le sujet (traits de lecture, droite des tarifs, chemins Scratch sur la capture d'écran) sont décrits ici avec les coordonnées de tous les sommets, mais ne sont pas fournis en image ; l'exercice 4 s'appuie sur les blocs Scratch du sujet, dont le sens de rotation est confirmé par les positions des joueurs de l'annexe 3 (voir la revue).
+Pour les **tracés sur les annexes**, les coordonnées indiquées dans les solutions permettent de reproduire les traits de lecture et la droite du tarif A sur l'annexe 2, puis les chemins des programmes Scratch sur l'annexe 3.
 
 ## Exercice 1 — QCM (20 points)
 
-Cinq questions indépendantes à répondre sans justification, sur l'annexe 1. **Rappel de cours** : quand toutes les issues sont équiprobables, une probabilité s'écrit $\dfrac{\text{nombre de cas favorables}}{\text{nombre de cas possibles}}$ ; une équation de la forme $\dfrac{a}{b} = \dfrac{c}{x}$ se résout par le produit en croix $a \times x = b \times c$ ; prendre une fraction d'une quantité revient à multiplier ; appliquer une remise de $t$ % revient à multiplier par $\dfrac{100-t}{100}$.
+Sur l'annexe 1, cocher une seule case par question, sans justification. **Rappel de cours** : quand toutes les issues sont équiprobables, une probabilité s'écrit $\dfrac{\text{nombre de cas favorables}}{\text{nombre de cas possibles}}$ ; une équation de la forme $\dfrac{a}{b} = \dfrac{c}{x}$ se résout par le produit en croix $a \times x = b \times c$ ; prendre une fraction d'une quantité revient à multiplier ; appliquer une remise de $t$ % revient à multiplier par $\dfrac{100-t}{100}$.
 
 ### Q1
 > [!INDICATION]
 > Compter d'abord les dossards bleus et le nombre total de dossards ; la probabilité d'un tirage équiprobable est le quotient des deux.
 
 #### Solution
-Le sac contient $12 + 28 + 6 + 18 = 64$ dossards, dont 28 bleus. Les dossards étant indiscernables au toucher, les 64 tirages sont équiprobables et 28 d'entre eux donnent un dossard bleu :
+Le sac contient $12 + 28 + 6 + 18 = 64$ dossards, dont 28 bleus. Comme on tire un dossard au hasard, chacun des 64 dossards a la même probabilité d'être choisi.
 
 $$P(\text{bleu}) = \frac{28}{64}$$
 
 **La bonne réponse est $\dfrac{28}{64}$** (troisième case cochée sur l'annexe 1).
 
 > [!PIEGE]
-> Les deux derniers choix proposés sont $\dfrac{28}{64}$ et $\dfrac{28}{36}$ : le second rapporterait la part des bleus parmi les non-bleus. Le dénominateur est toujours le nombre total de cas possibles, ici 64.
+> Le rapport $\dfrac{28}{36}$ compare le nombre de dossards bleus au nombre de dossards d'autres couleurs. Pour calculer la probabilité demandée, on divise 28 par le nombre total de dossards, soit 64.
 
 ### Q2
 > [!INDICATION]
-> Écrire l'égalité des produits en croix $\dfrac{17}{8} = \dfrac{5}{x}$ sous la forme $17 \times x = \ldots$, puis isoler $x$.
+> Partir de l'égalité $\dfrac{17}{8} = \dfrac{5}{x}$ et écrire les produits en croix sous la forme $17 \times x = \ldots$, puis isoler $x$.
 
 #### Solution
 Le produit en croix donne :
@@ -54,11 +56,11 @@ $$x = \frac{8 \times 5}{17}$$
 **La bonne opération est $8 \times 5 \div 17$** (deuxième case).
 
 > [!METHODE]
-> Pour une équation $\dfrac{a}{b} = \dfrac{c}{x}$, le produit en croix donne $a \times x = b \times c$, donc $x = \dfrac{b \times c}{a}$ : ici $a = 17$, d'où la division finale par 17.
+> Pour quatre nombres non nuls, l'égalité $\dfrac{a}{b} = \dfrac{c}{x}$ donne $a \times x = b \times c$. On divise par $a$ pour obtenir $x = \dfrac{b \times c}{a}$. Ici, on divise donc par 17.
 
 ### Q3
 > [!INDICATION]
-> « Un cinquième des joueurs » : la part des écossais se calcule en divisant l'effectif total par 5.
+> Pour trouver le nombre de joueurs écossais, prendre un cinquième de l'effectif total, donc le diviser par 5.
 
 #### Solution
 L'effectif total est de 40 joueurs et un cinquième d'entre eux sont écossais :
@@ -68,7 +70,7 @@ $$\frac{40}{5} = 8$$
 **Le nombre de joueurs écossais est 8** (troisième case).
 
 > [!PIEGE]
-> Les 7 argentins, 6 sud-africains et les 10 % d'anglais (soit 4 joueurs) sont des données parasites : elles permettent de vérifier la cohérence ($7 + 6 + 4 + 8 = 25$ joueurs, le reste étant français), mais la question ne demande que la part des écossais.
+> Les 7 Argentins, les 6 Sud-Africains et les 10 % d'Anglais (soit 4 joueurs) permettent de vérifier la cohérence du résultat ($7 + 6 + 4 + 8 = 25$ joueurs, le reste étant français). Seul le nombre de joueurs écossais est demandé.
 
 ### Q4
 > [!INDICATION]
@@ -104,14 +106,14 @@ $$76 \times \frac{80}{100} = 60{,}80$$
 
 L'exercice se fait entièrement par lecture du diagramme et calculs sur les sept valeurs étiquetées : football 1 900 000, tennis 950 000, équitation 664 000, basket 515 000, judo 512 000, handball 335 000, rugby 286 000. **Rappel de cours** : la moyenne d'une série est $\dfrac{\text{somme des valeurs}}{\text{effectif total}}$ ; un pourcentage est $\dfrac{\text{partie}}{\text{total}} \times 100$ ; pour atteindre une part visée d'un total fixé, on calcule la part visée puis on la compare à la valeur actuelle.
 
-### Q6
+### Q6 (question 1)
 > [!INDICATION]
 > C'est une lecture directe de l'étiquette portée sous la barre « Équitation ».
 
 #### Solution
 La barre « Équitation » porte l'étiquette 664 000 : **la fédération d'équitation compte 664 000 licenciés**.
 
-### Q7
+### Q7 (question 2)
 > [!INDICATION]
 > « Vérifier par un calcul » : additionner les sept valeurs du diagramme et comparer au total annoncé.
 
@@ -125,21 +127,21 @@ $$1\,900\,000 + 950\,000 + 664\,000 + 515\,000 + 512\,000 + 335\,000 + 286\,000 
 > [!METHODE]
 > Pour additionner de grands nombres sans erreur, poser l'addition par tranches de trois chiffres ou regrouper les compléments ($950\,000 + 335\,000 + 515\,000 = 1\,800\,000$ par exemple).
 
-### Q8
+### Q8 (question 3)
 > [!INDICATION]
 > Diviser le nombre total de licenciés par le nombre de fédérations, puis comparer au nombre annoncé — sans oublier la question de l'arrondi.
 
 #### Solution
 Le nombre moyen de licenciés par fédération est :
 
-$$\frac{5\,162\,000}{7} = 737\,428{,}57 \ldots$$
+$$\frac{5\,162\,000}{7} \approx 737\,428{,}57$$
 
-Ce quotient n'est pas exactement un entier : il vaut environ 737 428,57, qui s'arrondit à l'unité à 737 429. **L'affirmation est donc exacte** (le nombre moyen, arrondi à l'unité, est bien 737 429).
+**L'affirmation n'est pas exacte au sens strict.** La moyenne arrondie à l'unité est bien de **737 429 licenciés**.
 
 > [!PIEGE]
-> Le quotient exact est 737 428,571…, différent de 737 429 : l'affirmation n'est vraie qu'au sens de l'arrondi à l'unité. Écrire le calcul, le quotient approché et la conclusion d'arrondi, c'est ce qui justifie la réponse.
+> Pour vérifier l'affirmation sans arrondir, on peut multiplier le nombre annoncé par 7. On obtient $737\,429 \times 7 = 5\,162\,003$, soit trois licenciés de plus que le total du diagramme.
 
-### Q9
+### Q9 (question 4)
 > [!INDICATION]
 > Le pourcentage demandé rapporte les licenciés de rugby (286 000) au total des sept fédérations (5 162 000), multiplié par 100.
 
@@ -151,16 +153,16 @@ $$\frac{286\,000}{5\,162\,000} \times 100 \approx 5{,}54$$
 > [!METHODE]
 > Simplifier le quotient avant d'appliquer les 100 : $\dfrac{286\,000}{5\,162\,000} = \dfrac{286}{5\,162}$, ce qui limite les risques d'erreur de virgule à la calculatrice.
 
-### Q10
+### Q10 (question 5)
 > [!INDICATION]
 > Traduire d'abord l'objectif : 8 % du total fixé à 5 162 000 licenciés. Le nombre de nouveaux licenciés est l'écart entre cet objectif et l'effectif actuel de la fédération de rugby.
 
 #### Solution
-L'objectif de 8 % du total représente :
+On calcule l'effectif correspondant à 8 % du total.
 
 $$\frac{8}{100} \times 5\,162\,000 = 412\,960$$
 
-licenciés. La fédération de rugby en compte aujourd'hui 286 000 (Q9) ; le nombre de nouveaux licenciés nécessaires est :
+En juin 2021, la fédération de rugby comptait 286 000 licenciés (Q9). On soustrait cet effectif de l'objectif.
 
 $$412\,960 - 286\,000 = 126\,960$$
 
@@ -171,9 +173,9 @@ $$412\,960 - 286\,000 = 126\,960$$
 
 ## Exercice 3 — Deux tarifs de maillots (25 points)
 
-L'exercice confronte deux tarifs : l'entreprise A facture 80 € par maillot sans frais, l'entreprise B facture 50 € par maillot avec 900 € de frais d'impression pour toute la commande. **Rappel de cours** : un tarif proportionnel au nombre d'articles s'écrit $p \times x$ et sa représentation graphique est une droite qui passe par l'origine ; un tarif avec forfait s'écrit $p \times x + f$ et sa droite coupe l'axe des ordonnées à $f$. Deux droites qui ne sont pas parallèles se croisent : avant ce point, c'est le tarif au forfait élevé qui est le moins cher ; après, l'autre.
+L'exercice confronte deux tarifs : l'entreprise A facture 80 € par maillot sans frais, l'entreprise B facture 50 € par maillot avec 900 € de frais d'impression pour toute la commande. **Rappel de cours** : un tarif proportionnel au nombre d'articles s'écrit $p \times x$ et sa représentation graphique est une droite qui passe par l'origine ; un tarif avec forfait s'écrit $p \times x + f$ et sa droite coupe l'axe des ordonnées à $f$. Au point d'intersection des deux droites, les tarifs sont égaux. Pour une même quantité, le tarif le plus avantageux se lit sur la droite la plus basse.
 
-### Q11
+### Q11 (question 1)
 > [!INDICATION]
 > L'entreprise A n'a aucun frais d'impression : le prix est le produit du prix unitaire par le nombre de maillots.
 
@@ -184,19 +186,19 @@ $$20 \times 80 = 1\,600$$
 
 **Le prix de 20 maillots imprimés fournis par l'entreprise A est 1 600 €.**
 
-### Q12
+### Q12 (question 2)
 > [!INDICATION]
 > Lecture graphique sur l'annexe 2 : partir de 20 sur l'axe horizontal, monter verticalement jusqu'à la droite « Tarif de l'entreprise B », puis rejoindre horizontalement l'axe des prix. Laisser les deux traits de lecture.
 
 #### Solution
-Dans le repère de l'annexe 2, la verticale issue de 20 coupe la droite du tarif de l'entreprise B au niveau 1 900, que l'on rejoint à l'axe des prix par un trait horizontal.
+Sur l'annexe 2, on trace la verticale de (20 ; 0) jusqu'au point (20 ; 1 900) de la droite du tarif B, puis l'horizontale jusqu'au point (0 ; 1 900) de l'axe des prix.
 
-**Le prix de 20 maillots fournis par l'entreprise B, lu graphiquement, est 1 900 €** (traits de lecture laissés apparents sur l'annexe).
+**Le prix de 20 maillots fournis par l'entreprise B, lu graphiquement, est 1 900 €** (traits de lecture à laisser apparents sur l'annexe).
 
 > [!METHODE]
-> Une lecture graphique s'appuie toujours sur deux traits : vertical depuis l'abscisse jusqu'à la courbe, horizontal depuis la courbe jusqu'à l'axe des ordonnées. Ces traits font partie de la réponse demandée (« laisser apparents les traits de lecture »).
+> Pour lire le prix correspondant à une quantité donnée, on trace d'abord une verticale jusqu'à la droite du tarif, puis une horizontale vers l'axe des prix. Ces deux traits font partie de la réponse demandée.
 
-### Q13
+### Q13 (question 3)
 > [!INDICATION]
 > Comparer les deux prix obtenus pour 20 maillots : 1 600 € chez A (Q11) et 1 900 € chez B (Q12).
 
@@ -222,10 +224,15 @@ Chaque maillot coûte 80 € et il n'y a aucun frais fixe : pour $x$ maillots co
 #### Solution
 On calcule $80 \times 0 = 0$, puis $80 \times 20 = 1\,600$ et $80 \times 30 = 2\,400$ ; la valeur 4 800 pour 60 maillots est donnée ($80 \times 60 = 4\,800$, cohérent). Tableau complété de l'annexe 2 :
 
-| Nombre de maillots $x$ | 0 | 20 | 30 | 60 |
-|---|---|---|---|---|
-| Prix en € | 0 | 1 600 | 2 400 | 4 800 |
-| Coordonnées des points | K(0 ; 0) | L(20 ; 1 600) | M(30 ; 2 400) | N(60 ; 4 800) |
+$$
+\begin{array}{l|c|c|c|c}
+\text{Nombre de maillots } x & 0 & 20 & 30 & 60 \\
+\hline
+\text{Prix en euros} & 0 & 1\,600 & 2\,400 & 4\,800 \\
+\hline
+\text{Coordonnées des points} & K(0\,;0) & L(20\,;1\,600) & M(30\,;2\,400) & N(60\,;4\,800)
+\end{array}
+$$
 
 ### Q16 (question 4.c)
 > [!INDICATION]
@@ -235,9 +242,9 @@ On calcule $80 \times 0 = 0$, puis $80 \times 20 = 1\,600$ et $80 \times 30 = 2\
 On place dans le repère de l'annexe 2 les points K(0 ; 0), L(20 ; 1 600), M(30 ; 2 400) et N(60 ; 4 800), puis on trace la droite passant par ces quatre points : les quatre points sont alignés et la droite passe par l'origine du repère (point K). Cette droite représente le tarif de l'entreprise A en fonction du nombre de maillots commandés.
 
 > [!METHODE]
-> La droite représentant $80 \times x$ passe par l'origine et par N(60 ; 4 800) : si les points placés ne sont pas alignés, c'est qu'une valeur du tableau est fausse — le tracé sert de contrôle.
+> La droite représentant $80 \times x$ passe par l'origine et par N(60 ; 4 800). Si les points ne sont pas alignés, vérifier les valeurs du tableau et le placement de chaque point dans le repère.
 
-### Q17
+### Q17 (question 5)
 > [!INDICATION]
 > Écrire les deux tarifs en fonction de $x$, chercher pour quel nombre de maillots ils sont égaux, puis comparer les deux droites de part et d'autre de ce point d'intersection.
 
@@ -257,14 +264,14 @@ Pour 30 maillots, les deux entreprises coûtent $2\,400$ € ; au-delà de 30 ma
 > [!METHODE]
 > Comparer deux tarifs affines : résoudre l'égalité des deux expressions pour trouver le point de bascule, puis conclure sur un intervalle — ici, B est plus avantageux dès que $x > 30$, ce qui couvre toute la plage 35 à 50 demandée.
 
-> [!JURY]
-> Dans une comparaison de tarifs, la consigne « justifier la réponse » attend l'égalité résolue (ou deux calculs de part et d'autre du point de bascule), pas seulement la conclusion : un exemple unique ne suffit pas à couvrir tout l'intervalle demandé.
+> [!PIEGE]
+> Un seul exemple ne suffit pas pour justifier la réponse sur tout l'intervalle. On peut aussi le faire graphiquement en observant que la droite de B reste sous celle de A pour toutes les abscisses de 35 à 50.
 
 ## Exercice 4 — Chemins Scratch (16 points)
 
-L'exercice demande d'exécuter mentalement des programmes Scratch de déplacement sur la capture d'écran de l'annexe 3, repérée en nombre de pas sur les deux axes : l'avatar part de la mêlée au point (20 ; 20) et la zone grisée est la bande du haut, au-dessus de la droite $y = 180$. **Rappel de cours** : la commande « aller à x : … y : … » place le lutin au point de coordonnées données ; « s'orienter à 90 » le fait courir vers la droite (sens des $x$ croissants) ; « avancer de $n$ pas » le déplace de $n$ dans la direction où il est orienté ; « tourner de 90° » change son orientation d'un quart de tour dans le sens indiqué par la flèche du bloc, ce qui alterne ici les déplacements horizontaux et verticaux.
+L'exercice demande d'exécuter mentalement des programmes Scratch de déplacement sur la capture d'écran de l'annexe 3, repérée en nombre de pas sur les deux axes : l'avatar part de la mêlée au point (20 ; 20) et la zone grisée est la bande du haut, au-dessus de la droite $y = 180$. **Rappel de cours** : la commande « aller à x : … y : … » place le lutin au point de coordonnées données ; « s'orienter à 90 » l'oriente vers la droite sans le déplacer (sens des $x$ croissants) ; « avancer de $n$ pas » le déplace de $n$ dans la direction où il est orienté ; « tourner de 90° » change son orientation d'un quart de tour dans le sens indiqué par la flèche du bloc, ce qui alterne ici les déplacements horizontaux et verticaux.
 
-### Q18
+### Q18 (question 1)
 > [!INDICATION]
 > Exécuter le programme 3 ligne à ligne en tenant à jour la position : chaque « avancer de … pas » déplace l'avatar dans la direction courante, chaque « tourner de 90° » la change d'un quart de tour.
 
@@ -272,7 +279,7 @@ L'exercice demande d'exécuter mentalement des programmes Scratch de déplacemen
 > Repérer les quatre valeurs d'avancement du programme 3 (80, 80, 100, 20) et noter les coordonnées du point d'arrivée après chaque déplacement, pour pouvoir tracer la ligne en escalier à main levée.
 
 #### Solution
-L'avatar part du point de coordonnées (20 ; 20), orienté vers la droite. Le programme 3 enchaîne quatre déplacements :
+L'avatar part du point de coordonnées (20 ; 20), orienté vers la droite. Les flèches du programme 3 indiquent un quart de tour à gauche, puis à droite, puis à gauche. On obtient quatre déplacements successifs.
 
 - 80 pas vers la droite, jusqu'au point (100 ; 20) ;
 - 80 pas vers le haut, jusqu'au point (100 ; 100) ;
@@ -281,9 +288,9 @@ L'avatar part du point de coordonnées (20 ; 20), orienté vers la droite. Le pr
 
 Le chemin tracé à main levée sur l'annexe 3 est la ligne en escalier joignant (20 ; 20) → (100 ; 20) → (100 ; 100) → (200 ; 100) → (200 ; 120). Il s'arrête sur la croix située au point (200 ; 120) : l'avatar du programme 3 finit sur un autre joueur.
 
-### Q19
+### Q19 (question 2)
 > [!INDICATION]
-> Tracer les trois chemins (ils coïncident au départ, seule la longueur du premier segment change) et comparer leur extrémité à la zone grisée et aux croix : gagner exige d'entrer dans la bande du haut sans passer sur un joueur.
+> Les trois chemins se superposent au départ. Relever les quatre distances propres à chaque programme. Vérifier que le chemin entre dans la zone grisée et qu'aucun de ses segments ne passe par une croix.
 
 #### Solution
 **Le programme qui permet à l'avatar de gagner est le programme 2.**
@@ -293,7 +300,7 @@ Son chemin, tracé sur la capture d'écran de l'annexe 3, est la ligne en escali
 Les programmes 1 et 3 ne permettent pas de gagner : leurs chemins s'arrêtent respectivement sur les croix situées aux points (160 ; 80) et (200 ; 120), c'est-à-dire sur d'autres joueurs, sans atteindre la zone grisée.
 
 > [!METHODE]
-> Pour un programme de déplacement, tenir un tableau de positions (coordonnées après chaque bloc) plutôt que dessiner au jugé : les points d'arrivée se comparent alors exactement aux obstacles et à la zone d'arrivée.
+> Pour un programme de déplacement, tenir un tableau des positions successives. Relier les points dans l'ordre et vérifier chaque segment du trajet, car un obstacle peut se trouver entre deux points.
 
 > [!JURY]
 > La question demande de justifier le choix en traçant le chemin sur l'annexe : la trace graphique fait partie de la réponse attendue, au même titre que l'indication du programme choisi sur la copie.
@@ -302,9 +309,9 @@ Les programmes 1 et 3 ne permettent pas de gagner : leurs chemins s'arrêtent re
 
 La figure est un rectangle de 50 m sur 35 m : B est le coin supérieur gauche, D est sur le côté gauche à 15 m du coin inférieur gauche, les points O, C, D sont alignés horizontalement, A est sur le segment [OB] et le segment [AC] est vertical. **Rappel de cours** : dans un triangle, si un point d'un côté et un point d'un autre côté sont reliés par une droite parallèle au troisième côté (configuration de Thalès), les rapports des longueurs correspondants sont égaux — avec les notations du sujet, $\dfrac{OC}{OD} = \dfrac{OA}{OB} = \dfrac{AC}{BD}$.
 
-### Q20
+### Q20 (question 1)
 > [!INDICATION]
-> Les longueurs verticales se lisent sur le côté gauche du rectangle : la hauteur totale est 35 m et D est à 15 m du bas. [BD] est l'écart entre les deux niveaux.
+> Les longueurs verticales se lisent sur le côté gauche du rectangle. La hauteur totale est de 35 m et D se trouve à 15 m du bas. La longueur BD est l'écart entre les deux niveaux.
 
 #### Solution
 D'après la figure, le point D est situé sur le côté gauche du rectangle, à 15 m du coin inférieur gauche, et la hauteur totale du terrain est de 35 m :
@@ -313,7 +320,7 @@ $$BD = 35 - 15 = 20$$
 
 **La longueur du segment [BD] est 20 m.**
 
-### Q21
+### Q21 (question 2)
 > [!INDICATION]
 > Les longueurs horizontales se lisent sur le bord bas du rectangle : la verticale issue de C est à 22 m du coin gauche, celle issue de O à 10 m du bord droit, sur une largeur totale de 50 m.
 
@@ -329,7 +336,7 @@ $$OC = 50 - 22 - 10 = 18$$
 
 ### Q22 (question 3.a)
 > [!INDICATION]
-> Repérer la configuration : triangle ODB, A sur [OB], C sur [OD], (AC) parallèle à (BD). Écrire les trois rapports de Thalès et les confronter aux quatre propositions — les mauvaises mélangent des longueurs qui ne sont pas « du même côté » du parallélisme.
+> Dans le triangle ODB, A est sur [OB], C sur [OD] et (AC) est parallèle à (BD). Associer les côtés correspondants des triangles OAC et OBD et garder le même ordre dans chaque rapport.
 
 #### Solution
 Dans le triangle ODB, le point A est sur le côté [OB], le point C est sur le côté [OD] et les droites (AC) et (BD) sont parallèles. Le théorème de Thalès donne l'égalité des rapports des longueurs des côtés correspondants :
@@ -339,32 +346,38 @@ $$\frac{OC}{OD} = \frac{AC}{BD}$$
 **La bonne égalité est la première des quatre propositions : $\dfrac{OC}{OD} = \dfrac{AC}{BD}$.**
 
 > [!PIEGE]
-> La quatrième proposition, $\dfrac{OD}{OC} = \dfrac{OA}{OB}$, inverse numérateurs et dénominateurs d'une seule des deux colonnes de rapports : le rapport $\dfrac{OC}{OD}$ correspond à $\dfrac{OA}{OB}$, pas l'inverse des uns sans les autres. Vérifier chaque proposition en la réécrivant depuis la configuration, jamais en la reconnaissant « de vue ».
+> Dans la quatrième proposition, $\dfrac{OD}{OC} = \dfrac{OA}{OB}$, seul le premier rapport est inversé. Pour garder le même ordre des deux côtés, il faut écrire $\dfrac{OC}{OD} = \dfrac{OA}{OB}$.
 
 ### Q23 (question 3.b)
 > [!INDICATION]
-> Il manque la longueur OD pour exploiter l'égalité : l'obtenir depuis le bord gauche du rectangle (largeur 50 m, O à 10 m du bord droit). Puis écrire l'égalité de Thalès avec les quatre longueurs connues et isoler AC par le produit en croix.
+> Il manque la longueur OD pour exploiter l'égalité. La déduire de la largeur du rectangle et de la distance de O au bord droit. Puis remplacer les trois longueurs connues dans l'égalité de Thalès et isoler AC par le produit en croix.
 
 #### Solution
-Le point D est sur le bord gauche du rectangle et le pied de la verticale issue de O est à 10 m du bord droit, de largeur 50 m : $OD = 50 - 10 = 40$ m.
+Le rectangle mesure 50 m de large. Comme D est sur le bord gauche et O à 10 m du bord droit, $OD = 50 - 10 = 40$ m.
 
 D'après le théorème de Thalès (égalité de la question 3.a) :
 
 $$\frac{OC}{OD} = \frac{AC}{BD}$$
 
-d'où, par le produit en croix :
+On effectue le produit en croix, puis on divise les deux membres par $OD$.
 
-$$AC = \frac{OC \times BD}{OD}$$
-
-$$AC = \frac{18 \times 20}{40} = \frac{360}{40} = 9$$
+$$
+\begin{aligned}
+OD \times AC &= OC \times BD \\
+AC &= \frac{OC \times BD}{OD} \\
+   &= \frac{18 \times 20}{40} \\
+   &= \frac{360}{40} \\
+   &= 9.
+\end{aligned}
+$$
 
 **La longueur du segment [AC] est 9 m.**
 
 > [!METHODE]
-> Le produit en croix transforme une égalité de rapports en équation : dans $\dfrac{OC}{OD} = \dfrac{AC}{BD}$, l'inconnue AC est égale au produit des deux extrémités de la première fraction divisé par la longueur connue de la seconde. Donner toutes les étapes — égalité, produit en croix, valeur littérale, puis valeur numérique avec l'unité — est explicitement demandé ici.
+> Multiplier le numérateur de chaque fraction par le dénominateur de l'autre. Ici, $AC$ est multiplié par $OD$. Pour isoler $AC$, on divise donc le produit $OC \times BD$ par $OD$.
 
 > [!JURY]
-> La consigne « en donnant toutes les étapes du calcul » sanctionne les réponses qui sautent de l'égalité de Thalès au résultat : l'égalité des rapports, le produit en croix et l'expression de AC avant l'application numérique sont attendus, avec l'unité en conclusion.
+> La consigne « en donnant toutes les étapes du calcul » demande de détailler le calcul à partir de l'égalité de Thalès. Penser à préciser l'unité dans la réponse.
 
 ## Bilan
 
@@ -372,12 +385,10 @@ $$AC = \frac{18 \times 20}{40} = \frac{360}{40} = 9$$
 
 - **QCM** : probabilité d'un tirage équiprobable = cas favorables / cas possibles ; produit en croix pour $\dfrac{a}{b} = \dfrac{c}{x}$ ; fraction d'une quantité ; remise de $t$ % = multiplier par $\dfrac{100-t}{100}$. Aucune justification demandée, mais chaque réponse doit être vérifiée par un calcul au brouillon.
 - **Statistiques** : moyenne = total / effectif ; pourcentage = partie / total × 100 ; une part visée d'un total fixé se calcule avant d'être comparée à la valeur actuelle (Q10 : 8 % de 5 162 000, puis soustraction).
-- **Tarifs et graphiques** : tarif proportionnel $p \times x$ (droite par l'origine) contre tarif avec forfait $p \times x + f$ (ordonnée à l'origine $f$) ; le point d'intersection des deux droites ($x = 30$ ici) donne la zone où chaque entreprise est la plus avantageuse — méthode à réutiliser pour toute comparaison de forfaits (téléphones, abonnements, locations).
-- **Scratch** : exécuter un programme en tenant un tableau des positions successives ; les blocs « tourner de 90° » alternent les déplacements horizontaux et verticaux ; gagner se vérifie en comparant le point d'arrivée à la zone et aux obstacles.
-- **Thalès** : reconnaître la configuration (triangle, point sur chaque côté, droite parallèle au troisième côté), écrire l'égalité des rapports « grand/petit du même côté », puis produit en croix et application numérique avec les unités.
+- **Tarifs et graphiques** : tarif proportionnel $p \times x$ (droite par l'origine) contre tarif avec forfait $p \times x + f$ (ordonnée à l'origine $f$) ; repérer l'intersection des deux droites ($x = 30$ ici), puis regarder laquelle est la plus basse de chaque côté.
+- **Scratch** : exécuter un programme en tenant un tableau des positions successives ; les blocs « tourner de 90° » alternent les déplacements horizontaux et verticaux ; vérifier que le chemin entre dans la zone grisée en évitant les obstacles sur tout le trajet.
+- Pour appliquer le **théorème de Thalès**, repérer les deux triangles et les côtés parallèles. Écrire les rapports des côtés correspondants dans le même ordre, ici du petit triangle OAC au grand triangle OBD. Utiliser le produit en croix, puis donner la longueur avec son unité.
 
 **Prérequis à revoir** si une question a résisté : calcul de probabilité simple, opérations sur les grands nombres et arrondis, représentation graphique d'une fonction linéaire et d'une fonction affine, exécution de programmes Scratch (coordonnées, orientations), théorème de Thalès en configuration « triangle ».
 
-**Questions classiques transposables** : Q8 (moyenne avec arrondi à justifier), Q16 à Q17 (tableau de valeurs, droite passant par l'origine, point de bascule entre deux tarifs), Q22 à Q23 (reconnaître la bonne égalité de Thalès parmi quatre propositions, puis calculer la longueur manquante) — ce couple « reconnaître puis exploiter » est un grand classique des sujets de brevet.
-
-**Limite de la source** : les tracés demandés (traits de lecture de Q12, droite de Q16, chemins Scratch de Q18 et Q19) sont décrits par leurs coordonnées mais non fournis en image ; pour l'exercice 4, le sens de rotation des blocs « tourner », peu lisible dans le PDF, a été confirmé par la cohérence des chemins avec les positions des croix de l'annexe 3 (voir la revue).
+**Questions classiques transposables** : Q8 (moyenne avec arrondi à justifier), Q15 à Q17 (tableau de valeurs, droite passant par l'origine, point de bascule entre deux tarifs), Q22 à Q23 (reconnaître la bonne égalité de Thalès parmi quatre propositions, puis calculer la longueur manquante) — ce couple « reconnaître puis exploiter » est un grand classique des sujets de brevet.
