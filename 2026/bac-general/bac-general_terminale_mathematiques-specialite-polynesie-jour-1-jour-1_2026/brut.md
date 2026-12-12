@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Polynésie jour 1, jour 1 2026 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Polynésie 2026, jour 1 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -60,6 +62,13 @@ $$
 $$
 \boxed{P_{\overline M}(C)=0{,}15}
 $$
+
+```text
+non M
+|-- 0,60 --> B
+|-- 0,25 --> R
+\-- 0,15 --> C
+```
 
 ### Q3
 

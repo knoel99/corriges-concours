@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Polynésie jour 1, jour 1 2026 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Polynésie 2026, jour 1 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -87,6 +89,13 @@ $$
 $$
 
 Les branches de $\overline M$ vers $R$ et $C$ portent respectivement $0{,}25$ et $0{,}15$.
+
+```text
+non M
+|-- 0,60 --> B
+|-- 0,25 --> R
+\-- 0,15 --> C
+```
 
 > [!METHODE]
 > Quand on lit « parmi les planches en résine », le groupe de référence est $\overline M$. Si l’énoncé donne la proportion dans le stock entier d’une intersection avec $\overline M$, on la divise par la part des planches en résine pour obtenir la proportion dans ce groupe.
@@ -366,7 +375,7 @@ On obtient $u_1\approx 2{,}565$ à la calculatrice.
 ### Q2
 
 > [!INDICATION]
-> Suivez les ordonnées des points quand le rang augmente. Regardez dans quel sens elles évoluent et vers quelle hauteur elles semblent se rapprocher.
+> Suivez les ordonnées des points quand le rang augmente. Regardez dans quel sens elles évoluent et vers quelle valeur elles semblent tendre.
 
 #### Solution
 
@@ -419,7 +428,7 @@ On sait que $\ln(13)>2$ et que $\ln(49)\approx 3{,}892$, donc $\ln(49)<4$. On en
 **Conclusion.** Par récurrence, **$2\le u_n\le u_{n+1}\le4$ pour tout entier naturel $n$**.
 
 > [!METHODE]
-> Pour une suite définie par itération, appliquer $f$ à un encadrement décale d’un rang les termes de la suite. Si les images des bornes restent dans l’intervalle initial, on peut retrouver les mêmes bornes au rang suivant.
+> Si $f$ est croissante sur l’intervalle considéré, appliquer $f$ à l’encadrement conserve le sens des inégalités et décale d’un rang les termes de la suite. Si les images des bornes restent dans l’intervalle initial, on peut retrouver les mêmes bornes au rang suivant.
 
 ### Q4
 
@@ -708,7 +717,7 @@ $$
 
 #### Solution
 
-L’entrée 1 effectue le produit scalaire de $\overrightarrow{AH}$ par $\overrightarrow{BC}$. Comme la sortie vaut $0$, la droite $(AH)$ est perpendiculaire à $(BC)$.
+L’entrée 1 effectue le produit scalaire de $\overrightarrow{AH}$ par $\overrightarrow{BC}$. Comme la sortie vaut $0$, ces deux vecteurs sont orthogonaux.
 
 L’entrée 2 correspond au système qui doit fournir un paramètre de $H$ sur $(BC)$. La sortie imprimée affiche $k=-\frac13$ avec un signe erroné. L’équation de l’abscisse est
 
