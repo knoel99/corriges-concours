@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve de **3 heures sans calculatrice** du concours Mines-Ponts, filière PC, session 2018 : un problème en **six parties et 27 questions** qui démontre le **théorème de Komlós** — une matrice aléatoire $n\times n$ à coefficients de Rademacher (indépendants, $\pm1$ équirépartis) est inversible avec probabilité tendant vers 1 :
@@ -19,13 +21,13 @@ $$\lim_{n\to\infty} \mathbb P(\det M^{(n)} = 0) = 0.$$
 - **Partie E — Universalité (Q21–Q26)** : $k$-universalité, inégalité de l'union, bornes $\binom{n}{k}2^k(1-2^{-k})^d$, argument du vecteur de l'orthogonal et Littlewood–Offord local ;
 - **Partie F — Théorème de Komlós (Q27)** : synthèse des bornes (2), (3), (6) et choix de $t_n$.
 
-**Difficulté et gestion du temps** : 3 h pour 27 questions, soit environ 6 minutes par question. Les parties A, B, C sont très abordables et posent les outils ; la partie D (Sperner + ELO) est le cœur classique ; la partie E demande de bien manier l'union bound et le conditionnement ; Q27 n'est qu'une conclusion. **Questions à ne pas manquer** : Q1–Q3 (calculs directs), Q5–Q8 (très rapides), Q14–Q18 (Sperner, double counting soigné), Q19–Q20 (l'anti-chaîne clé), Q24 (raisonnement par l'absurde court), Q27 (synthèse). **Méthode générale** : dans tout le problème, $\{-1,1\}^n$ est muni de la probabilité uniforme ($2^n$ points équiprobables) et les lignes de $M^{(n)}$ sont des vecteurs de Rademacher indépendants.
+**Difficulté et gestion du temps** : 3 h pour 27 questions, soit un peu moins de 7 minutes par question. Les parties A, B, C sont très abordables et posent les outils ; la partie D (Sperner + Erdős–Littlewood–Offord) est le cœur classique ; la partie E demande de bien manier l'inégalité de l'union et le conditionnement ; Q27 n'est qu'une conclusion. **Questions à ne pas manquer** : Q1–Q3 (calculs directs), Q5–Q8 (très rapides), Q14–Q18 (Sperner, double dénombrement soigné), Q19–Q20 (l'anti-chaîne clé), Q24 (raisonnement par l'absurde court), Q27 (synthèse). **Méthode générale** : dans tout le problème, $\{-1,1\}^n$ est muni de la probabilité uniforme ($2^n$ points équiprobables) et les lignes de $M^{(n)}$ sont des vecteurs de Rademacher indépendants.
 
-**Limite de la source** : le texte fourni est une extraction où quelques formules sont partiellement illisibles (exposant de Q3, forme de l'intersection en Q21, constante de Q22, membres de droite de (4) et (6)). Les énoncés retenus sont la lecture mathématique usuelle de ces fragments ; la revue détaille chaque limite. Aucune figure n'est présente dans le sujet.
+**Notations** : l'énoncé identifie $\Omega_{1,n}$ à une partie de $\mathbb R^n$ ; on écrit donc $\{-1,1\}^n$ pour $\Omega_{1,n}$. On abrège $L_i^{(n)}$ en $L_i$, et $[x]$ désigne la partie entière de $x$. Aucune figure n'est présente dans le sujet.
 
 ## Partie A — Coefficients binomiaux
 
-**Rappel de cours.** Pour $0 \le k \le n-1$, $\frac{\binom{n}{k+1}}{\binom{n}{k}} = \frac{n-k}{k+1}$ ; la suite $\binom{n}{k}$ est symétrique ($\binom{n}{k} = \binom{n}{n-k}$). **Formule de Stirling** : $n! \sim \sqrt{2\pi n}\,(n/e)^n$ (l'énoncé rappelle la minoration $n! \ge (n/e)^n\sqrt{2\pi n}$). On utilisera aussi $k! \ge (k/e)^k$.
+**Rappel de cours.** Pour $0 \le k \le n-1$, $\frac{\binom{n}{k+1}}{\binom{n}{k}} = \frac{n-k}{k+1}$ ; la suite $\binom{n}{k}$ est symétrique ($\binom{n}{k} = \binom{n}{n-k}$). **Formule de Stirling** : $n! \sim \sqrt{2\pi n}\,(n/e)^n$ (rappelée par l'énoncé, d'usage libre). On utilisera aussi $k! \ge 2^{k-1}$.
 
 ### Q1
 > [!INDICATION]
@@ -40,9 +42,9 @@ Pour $0 \le k \le n-1$ :
 
 $$\frac{\binom{n}{k+1}}{\binom{n}{k}} = \frac{n-k}{k+1}.$$
 
-Ce rapport est $\ge 1$ si et seulement si $k \le \frac{n-1}{2}$. Or tout $k \le [n/2]-1$ vérifie $k \le \frac{n-1}{2}$ (à vérifier selon la parité de $n$) : la suite $k \mapsto \binom{n}{k}$ est croissante sur $\{0,\dots,[n/2]\}$.
+Ce rapport est $\ge 1$ si et seulement si $k \le \frac{n-1}{2}$. Or tout $k \le [n/2]-1$ vérifie $k \le \frac{n-1}{2}$, car $[n/2]-1 \le \frac{n}{2}-1 < \frac{n-1}{2}$ : la suite $k \mapsto \binom{n}{k}$ est croissante sur $\{0,\dots,[n/2]\}$.
 
-Par symétrie et croissance jusqu'à $[n/2]$, pour tout $k \in \{0,\dots,n\}$ :
+Soit $k \in \{0,\dots,n\}$. Si $k \le [n/2]$, la croissance conclut. Sinon $k > \frac{n}{2}$, donc l'entier $n-k < \frac{n}{2}$ vérifie $n-k \le [n/2]$, et la symétrie $\binom{n}{k} = \binom{n}{n-k}$ ramène au premier cas. Dans tous les cas :
 
 $$\boxed{\binom{n}{k} \le \binom{n}{[n/2]}}$$
 
@@ -72,7 +74,7 @@ Le rapport $\binom{n}{[n/2]}\sqrt{n}/2^n$ tend vers $\sqrt{2/\pi} \approx 0{,}80
 $$\boxed{\binom{n}{[n/2]} \le \frac{2^n}{\sqrt{n}}}\,. \tag{1}$$
 
 > [!METHODE]
-> Pour minorer un coefficient binomial « central », retenir l'équivalent $\binom{n}{[n/2]} \sim 2^n\sqrt{2/(\pi n)}$ : toute anti-chaîne de $\mathcal P(\{1,\dots,n\})$ a au plus environ $2^n/\sqrt{n}$ éléments.
+> Pour majorer un coefficient binomial « central », retenir l'équivalent $\binom{n}{[n/2]} \sim 2^n\sqrt{2/(\pi n)}$ : toute anti-chaîne de $\mathcal P(\{1,\dots,n\})$ a au plus environ $2^n/\sqrt{n}$ éléments.
 
 ### Q3
 > [!INDICATION]
@@ -80,7 +82,7 @@ $$\boxed{\binom{n}{[n/2]} \le \frac{2^n}{\sqrt{n}}}\,. \tag{1}$$
 
 #### Solution
 
-On a $\binom{n}{k} = \frac{n(n-1)\cdots(n-k+1)}{k!} \le \frac{n^k}{k!}$, et $k! \ge 2^{k-1}$. Donc :
+On a $\binom{n}{k} = \frac{n(n-1)\cdots(n-k+1)}{k!} \le \frac{n^k}{k!}$, et $k! \ge 2^{k-1}$ : pour $k \ge 1$, chacun des $k-1$ facteurs $2,\dots,k$ vaut au moins 2 ; pour $k = 0$, $0! = 1 \ge \frac12$. Donc :
 
 $$\boxed{\binom{n}{k} 2^{k-1} \le n^k}$$
 
@@ -95,13 +97,13 @@ En particulier $\binom{n}{k}2^k \le 2n^k$, ce qui servira en Q23.
 
 #### Solution
 
-$v = \sum_{i=1}^n e_i$ et $v - 2e_i$ sont des éléments de $\{-1,1\}^n$ (identifié à $M_{1,n}$), et :
+$v = \sum_{i=1}^n e_i$ et $v - 2e_i$ sont des éléments de $\Omega_{1,n} = \{-1,1\}^n$, et :
 
 $$v - (v - 2e_i) = 2e_i$$
 
 donc $e_i = \frac{v - (v-2e_i)}{2}$. Chaque $e_i$ est combinaison linéaire de deux éléments de $\{-1,1\}^n$, donc :
 
-$$\boxed{\mathrm{Vect}(\{-1,1\}^n) = \mathbb R^n}$$
+$$\boxed{\mathrm{Vect}(\Omega_{1,n}) = \mathbb R^n}$$
 
 ## Partie B — Dimension 2
 
@@ -123,6 +125,8 @@ $$\boxed{\mathbb E[\det M^{(2)}] = 0}$$
 
 #### Solution
 
+Comme $\mathbb E[\det M^{(2)}] = 0$ (Q5), la variance vaut $\mathbb E[(\det M^{(2)})^2]$. Les $M_{i,j}^2$ valent 1 et le produit des quatre variables est d'espérance nulle par indépendance :
+
 $$\begin{aligned}
 \mathbb E[(\det M^{(2)})^2] &= \mathbb E[M_{1,1}^2 M_{2,2}^2] + \mathbb E[M_{1,2}^2 M_{2,1}^2] - 2\,\mathbb E[M_{1,1}M_{2,2}M_{1,2}M_{2,1}]\\
 &= 1 + 1 - 0
@@ -136,13 +140,13 @@ $$\boxed{\mathrm{Var}(\det M^{(2)}) = 2}$$
 
 #### Solution
 
-Les deux membres sont des variables de Rademacher indépendantes, égales avec probabilité $\frac12$ (8 matrices singulières sur 16) :
+$\det M^{(2)} = 0$ si et seulement si $M_{1,1}M_{2,2} = M_{1,2}M_{2,1}$. Les deux membres sont des variables de Rademacher indépendantes, égales avec probabilité $\frac12$ (8 matrices singulières sur 16) :
 
 $$\boxed{\mathbb P(\det M^{(2)} = 0) = \frac12}$$
 
 ## Partie C — Quelques bornes
 
-**Rappel de cours.** **Formule des probabilités totales** et indépendance des lignes de $M^{(n)}$. Un sous-espace $H$ de dimension $d$ de $\mathbb R^n$ a un orthogonal de dimension $n-d$, et $H = \ker A$ où les lignes de $A$ forment une base de $H^\perp$. **Pivot de Gauss** : une matrice de rang $r$ possède $r$ colonnes pivots formant une sous-matrice inversible. La probabilité uniforme sur $\{-1,1\}^n$ charge chaque point de $2^{-n}$.
+**Rappel de cours.** **Formule des probabilités totales** et indépendance des lignes de $M^{(n)}$. Un sous-espace $H$ de dimension $d$ de $\mathbb R^n$ a un orthogonal de dimension $n-d$, et $H = \ker A$ où les lignes de $A$ forment une base de $H^\perp$. **Pivot de Gauss** : une matrice à $r$ lignes et de rang $r$ possède $r$ colonnes pivots formant une sous-matrice carrée inversible. La probabilité uniforme sur $\{-1,1\}^n$ charge chaque point de $2^{-n}$.
 
 ### Q8
 > [!INDICATION]
@@ -173,7 +177,7 @@ $$\boxed{\mathbb P(\det M^{(n)} = 0) \ge 2^{1-n}}$$
 
 #### Solution
 
-Si $l_{j+1} \in \mathrm{Vect}(l_1,\dots,l_j)$, la famille est liée. Réciproquement, si un tel $j$ n'existe pas, les dimensions augmentent de 1 à chaque étape (les $l_i$ sont non nuls), d'où $\dim\mathrm{Vect}(l_1,\dots,l_n) = n$ : la famille est libre. Ainsi :
+Si $l_{j+1} \in \mathrm{Vect}(l_1,\dots,l_j)$, la famille est liée. Réciproquement, si un tel $j$ n'existe pas, les dimensions augmentent de 1 à chaque étape à partir de $\dim\mathrm{Vect}(l_1) = 1$ (car $l_1 \ne 0$), d'où $\dim\mathrm{Vect}(l_1,\dots,l_n) = n$ : la famille est libre. Ainsi :
 
 $$\boxed{l_1,\dots,l_n \text{ liés} \iff \exists j \in \{1,\dots,n-1\},\ l_{j+1} \in \mathrm{Vect}(l_1,\dots,l_j)}$$
 
@@ -186,7 +190,7 @@ et par inégalité de Boole :
 $$\boxed{\mathbb P(\det M^{(n)} = 0) \le \sum_{j=1}^{n-1} \mathbb P\bigl(L_{j+1} \in \mathrm{Vect}(L_1,\dots,L_j)\bigr)}\,. \tag{2}$$
 
 > [!METHODE]
-> Pour minorer $\mathbb P(\det = 0)$, exhiber un événement simple de singularité (deux lignes proportionnelles) ; pour la majorer, décomposer selon le **premier rang de liaison** $j$ et utiliser l'union bound — c'est (2), le point de départ de toute la démonstration.
+> Pour minorer $\mathbb P(\det = 0)$, exhiber un événement simple de singularité (deux lignes proportionnelles) ; pour la majorer, décomposer selon le **premier rang de liaison** $j$ et utiliser l'inégalité de l'union — c'est (2), le point de départ de toute la démonstration.
 
 ### Q10
 > [!INDICATION]
@@ -194,7 +198,7 @@ $$\boxed{\mathbb P(\det M^{(n)} = 0) \le \sum_{j=1}^{n-1} \mathbb P\bigl(L_{j+1}
 
 #### Solution
 
-$H^\perp$ est de dimension $n-d$ ; soit $(h_1,\dots,h_{n-d})$ une base de $H^\perp$ et $\alpha_{i,j} = (h_i)_j$. Alors $x \in H \iff x \perp H^\perp \iff \langle h_i, x\rangle = 0$ pour tout $i$, c'est-à-dire :
+$H^\perp$ est de dimension $n-d$ ; soit $(h_1,\dots,h_{n-d})$ une base de $H^\perp$ et $\alpha_{i,j} = (h_i)_j$. Comme $(H^\perp)^\perp = H$, on a $x \in H \iff x \perp H^\perp \iff \langle h_i, x\rangle = 0$ pour tout $i$, c'est-à-dire :
 
 $$x = (x_1,\dots,x_n) \in H \iff \begin{pmatrix} \alpha_{1,1} & \cdots & \alpha_{1,n}\\ \vdots & & \vdots\\ \alpha_{n-d,1} & \cdots & \alpha_{n-d,n} \end{pmatrix} \begin{pmatrix} x_1\\ \vdots\\ x_n \end{pmatrix} = \begin{pmatrix} 0\\ \vdots\\ 0 \end{pmatrix}$$
 
@@ -204,7 +208,7 @@ $$x = (x_1,\dots,x_n) \in H \iff \begin{pmatrix} \alpha_{1,1} & \cdots & \alpha_
 
 #### Solution
 
-Les lignes de $A$ forment une base de $H^\perp$, donc $\mathrm{rg}(A) = n-d$. Le pivot de Gauss fournit des colonnes pivots $p_1 < \dots < p_{n-d}$ telles que $A_P$ (sous-matrice extraite) soit inversible. Posons $\{i_1 < \dots < i_d\} = \{1,\dots,n\} \setminus \{p_1,\dots,p_{n-d}\}$. Pour $x \in H = \ker A$ :
+Soit $A$ la matrice $(n-d)\times n$ de Q10 : ses lignes forment une base de $H^\perp$, donc $\mathrm{rg}(A) = n-d$. Le pivot de Gauss fournit des colonnes pivots $p_1 < \dots < p_{n-d}$ telles que $A_P$ (sous-matrice extraite) soit inversible. Posons $\{i_1 < \dots < i_d\} = \{1,\dots,n\} \setminus \{p_1,\dots,p_{n-d}\}$. Pour $x \in H = \ker A$, on note $x_P$ et $x_I$ les coordonnées de $x$ sur les colonnes pivots et sur les colonnes $i_k$, et $A_I$ la sous-matrice des colonnes $i_k$ :
 
 $$A_P x_P + A_I x_I = 0$$
 
@@ -231,13 +235,13 @@ $$|H \cap \{-1,1\}^n| \le 2^d$$
 
 Comme chaque point de $\{-1,1\}^n$ a probabilité $2^{-n}$ :
 
-$$\boxed{\mathbb P(L_1 \in H) \\, \le 2^{d-n}}$$
+$$\boxed{\mathbb P(L_1 \in H) \le 2^{d-n}}$$
 
 Pour $j \in \{1,\dots,n-1\}$, par probabilités totales puis indépendance des lignes :
 
 $$\mathbb P(L_{j+1}\in\mathrm{Vect}(L_1,\dots,L_j)) = \sum_{l_1,\dots,l_j} \mathbb P\bigl(L_{j+1}\in\mathrm{Vect}(l_1,\dots,l_j)\bigr)\,\mathbb P(L_1=l_1,\dots,L_j=l_j)$$
 
-Chaque probabilité conditionnelle vaut au plus $2^{j-n}$ (car $\dim\mathrm{Vect}(l_1,\dots,l_j) \le j$) et la somme des poids vaut 1, d'où :
+Comme $L_{j+1}$ a la même loi que $L_1$ et que $d = \dim\mathrm{Vect}(l_1,\dots,l_j) \le j$, chaque probabilité vaut au plus $2^{d-n} \le 2^{j-n}$. La somme des poids vaut 1, d'où :
 
 $$\boxed{\mathbb P\bigl(L_{j+1}\in\mathrm{Vect}(L_1,\dots,L_j)\bigr) \le 2^{j-n}}\,. \tag{3}$$
 
@@ -259,17 +263,17 @@ $$\boxed{\exists\, v \in \mathbb Z^n \setminus \{0\},\quad v \perp \mathrm{Vect}
 
 ## Partie D — Théorème d'Erdős–Littlewood–Offord
 
-**Rappel de cours.** Sur $\mathcal P(\{1,\dots,n\})$, deux parties sont **incomparables** si aucune n'est incluse dans l'autre ; une **anti-chaîne** est une partie dont les éléments sont deux à deux incomparables. Le **théorème de Sperner** affirme que $|\mathcal A| \le \binom{n}{[n/2]}$ ; on le démontre ici (Q15–Q18) par double counting. L'**inégalité d'Erdős–Littlewood–Offord** borne la probabilité qu'une somme de Rademacher pondérée tombe dans un petit intervalle.
+**Rappel de cours.** Sur $\mathcal P(\{1,\dots,n\})$, deux parties sont **incomparables** si aucune n'est incluse dans l'autre ; une **anti-chaîne** est une partie dont les éléments sont deux à deux incomparables. Le **théorème de Sperner** affirme que $|\mathcal A| \le \binom{n}{[n/2]}$ ; on le démontre ici (Q15–Q18) par double dénombrement. L'**inégalité d'Erdős–Littlewood–Offord** borne la probabilité qu'une somme de Rademacher pondérée tombe dans un petit intervalle.
 
 ### Q14
 > [!INDICATION]
-> Deux parties distinctes de même cardinal ne peuvent pas être incluses l'une dans l'autre ; appliquer ensuite Q1 et (1) à $|A_k| = \binom{n}{k}$.
+> Deux parties distinctes de même cardinal ne peuvent pas être incluses l'une dans l'autre ; appliquer ensuite Q1 et (1) à $|\mathcal A_k| = \binom{n}{k}$.
 
 #### Solution
 
-$A_k$ est une anti-chaîne, et :
+Deux parties distinctes de même cardinal $k$ ne peuvent pas être incluses l'une dans l'autre : $\mathcal A_k$ est une anti-chaîne, et :
 
-$$|A_k| = \binom{n}{k}.$$
+$$|\mathcal A_k| = \binom{n}{k}.$$
 
 Pour $n \ge n_0$, d'après Q1 et (1) :
 
@@ -280,7 +284,7 @@ $$\begin{aligned}
 
 d'où :
 
-$$\boxed{|A_k| \le \frac{2^n}{\sqrt{n}}}$$
+$$\boxed{|\mathcal A_k| \le \frac{2^n}{\sqrt{n}}}$$
 
 ### Q15
 > [!INDICATION]
@@ -337,7 +341,7 @@ d'où :
 $$\boxed{|\mathcal A| \le \binom{n}{[n/2]}}\quad\text{(Sperner)}$$
 
 > [!METHODE]
-> La preuve de Sperner par les $S_A$ est un **double counting** classique : deux à deux disjointes, les $S_A$ ont pour cardinaux $k!(n-k)!$. C'est la technique à retenir.
+> La preuve de Sperner par les $S_A$ est un **double dénombrement** classique : deux à deux disjointes, les $S_A$ ont pour cardinaux $k!(n-k)!$. C'est la technique à retenir.
 
 ### Q19
 > [!INDICATION]
@@ -365,7 +369,7 @@ $$\boxed{s_B - s_A \ge 2}$$
 
 #### Solution
 
-Avec l'identification ci-dessus, $\langle L_1, v\rangle = \sum_j \varepsilon_j v_j = s_{A_\varepsilon}$. Soit $\mathcal F = \{A : s_A \in J\}$. Si $A \subsetneq B$ dans $\mathcal F$, Q19 donne $s_B - s_A \ge 2$, impossible dans un intervalle ouvert de longueur 2. Donc $\mathcal F$ est une anti-chaîne, d'où pour $n \ge n_0$ :
+On identifie $\{-1,1\}^n$ à $\mathcal P(\{1,\dots,n\})$ par la bijection $\varepsilon \mapsto A_\varepsilon = \{j : \varepsilon_j = 1\}$ ; alors $\langle L_1, v\rangle = \sum_j \varepsilon_j v_j = s_{A_\varepsilon}$. Soit $\mathcal F = \{A : s_A \in J\}$. Si $A \subsetneq B$ dans $\mathcal F$, Q19 donne $s_B - s_A \ge 2$, impossible dans un intervalle ouvert de longueur 2. Donc $\mathcal F$ est une anti-chaîne, d'où pour $n \ge n_0$ :
 
 $$\begin{aligned}
 |\mathcal F| &\le \binom{n}{[n/2]}\\
@@ -376,10 +380,10 @@ Comme $\mathbb P(\langle L_1, v\rangle \in J) = |\mathcal F|/2^n$ :
 
 $$\boxed{\mathbb P(\langle L_1, v\rangle \in J) \le \frac{1}{\sqrt{n}}}$$
 
-Le cas $|v_j| \ge 1$ se traite par le changement de signes bijectif $\varepsilon_j \mapsto \varepsilon_j\,\mathrm{sign}(v_j)$, qui échange $\langle L_1,v\rangle$ et $\langle L_1,|v|\rangle$ sans changer la loi uniforme.
+Pour le cas $|v_j| \ge 1$, notons $|v| = (|v_1|,\dots,|v_n|)$. Le changement de signes bijectif $\varepsilon_j \mapsto \varepsilon_j\,\mathrm{sign}(v_j)$ échange $\langle L_1,v\rangle$ et $\langle L_1,|v|\rangle$ sans changer la loi uniforme : le résultat précédent s'applique à $|v|$.
 
 > [!PIEGE]
-> C'est le caractère **ouvert** de $J$ qui compte : deux points d'un intervalle ouvert de longueur 2 diffèrent de strictement moins de 2, ce qui rend l'anti-chaîne stricte (avec $s_B - s_A \ge 2$).
+> C'est le caractère **ouvert** de $J$ qui compte : deux points d'un intervalle ouvert de longueur 2 diffèrent de strictement moins de 2, ce qui est incompatible avec $s_B - s_A \ge 2$ : l'ensemble $\{A : s_A \in J\}$ ne contient aucune inclusion stricte.
 
 ## Partie E — Universalité
 
@@ -400,7 +404,7 @@ $$\boxed{\{L_1,\dots,L_d \text{ non } k\text{-universel}\} \subseteq \bigcup_{j_
 
 ### Q22
 > [!INDICATION]
-> Union bound sur les $\binom{n}{k}$ choix de colonnes et les $2^k$ motifs.
+> Inégalité de l'union sur les $\binom{n}{k}$ choix de colonnes et les $2^k$ motifs.
 
 > [!INDICATION]
 > Pour $(j,\varepsilon)$ fixés, utiliser l'indépendance des $d$ lignes : la probabilité vaut $(1-2^{-k})^d$, car $\mathbb P(\forall m,\ M_{i,j_m}=\varepsilon_m) = 2^{-k}$.
@@ -411,7 +415,7 @@ Pour $(j,\varepsilon)$ fixés, par indépendance des $d$ lignes :
 
 $$\mathbb P\Bigl(\bigcap_{i=1}^{d}\bigcup_{m=1}^{k}\{M_{i,j_m}\ne\varepsilon_m\}\Bigr) = (1-2^{-k})^d$$
 
-d'où, par union bound :
+d'où, par inégalité de l'union :
 
 $$\boxed{\mathbb P(\{L_1,\dots,L_d\}\text{ non }k\text{-universel}) \le \binom{n}{k} 2^k (1-2^{-k})^d}$$
 
@@ -424,48 +428,54 @@ $$\boxed{\mathbb P(\{L_1,\dots,L_d\}\text{ non }k\text{-universel}) \le \binom{n
 
 #### Solution
 
+Notons $p$ la probabilité que $\{L_1,\dots,L_d\}$ ne soit pas $k$-universel. On applique Q22, Q3 et $(1-2^{-k})^d \le e^{-d/2^k}$. Puis $d \ge n/2$ et $k \le \ln n$ donnent $n^k \le e^{(\ln n)^2}$ et $\frac{d}{2^k} \ge \frac12 n^{1-\ln 2}$ :
+
 $$\begin{aligned}
-\mathbb P &\le \binom{n}{k}2^k e^{-d/2^k}\\
+p &\le \binom{n}{k}2^k e^{-d/2^k}\\
 &\le 2n^k e^{-d/2^k}\\
 &\le 2\exp\Bigl((\ln n)^2 - \tfrac12 n^{1-\ln 2}\Bigr)
 \end{aligned}$$
 
-Pour $n$ assez grand, comme $n^{1-\ln 2}$ domine $(\ln n)^2$ :
+Ce majorant ne dépend ni de $d$ ni de $k$. Comme $1-\ln 2 > 0$, par croissances comparées :
 
-$$\boxed{\mathbb P(\{L_1,\dots,L_d\}\text{ non }k\text{-universel}) \le \frac{1}{n^2}}\,. \tag{4}$$
+$$(\ln n)^2 + \ln n + \ln 2 - \tfrac12 n^{1-\ln 2} \xrightarrow[n\to\infty]{} -\infty$$
+
+Le majorant est donc inférieur à $\frac1n$ à partir d'un rang qui ne dépend ni de $d$ ni de $k$ :
+
+$$\boxed{\mathbb P(\{L_1,\dots,L_d\}\text{ non }k\text{-universel}) \le \frac{1}{n}}\,. \tag{4}$$
 
 > [!METHODE]
-> Dès qu'un événement est « il existe un mauvais motif parmi $2^k$ », penser union bound d'abord, puis $(1-2^{-k})^d \le e^{-d/2^k}$ : la borne devient petite quand $d \gg 2^k$.
+> Dès qu'un événement est « il existe un mauvais motif parmi $2^k$ », penser inégalité de l'union d'abord, puis $(1-2^{-k})^d \le e^{-d/2^k}$ : la borne devient petite quand $d \gg 2^k$.
 
 ### Q24
 > [!INDICATION]
-> Raisonner par l'absurde : si $v$ a $m \le k$ coordonnées non nulles, compléter son support en un $k$-uplet de colonnes $j_1<\dots<j_k$.
+> Raisonner par l'absurde : si $v$ a au plus $k$ coordonnées non nulles, compléter son support en un $k$-uplet de colonnes $j_1<\dots<j_k$.
 
 > [!INDICATION]
 > Choisir le motif $\varepsilon_m = \mathrm{sign}(v_{j_m})$ ; la $k$-universalité fournit $v' \in V$ tel que $\langle v, v'\rangle > 0$, contredisant $v \in V^\perp$.
 
 #### Solution
 
-Si le support $S$ de $v$ a $m \le k$ éléments, on le complète en $j_1 < \dots < j_k$ (possible car $k < n$). Pour $\varepsilon_m = \mathrm{sign}(v_{j_m})$ si $v_{j_m}\ne0$ (et $1$ sinon), la $k$-universalité donne $v' \in V$ avec $v'_{j_m} = \varepsilon_m$ pour tout $m$, d'où :
+Si le support $S$ de $v$ a au plus $k$ éléments, on le complète en $j_1 < \dots < j_k$ (possible car $k \le n$). Pour $\varepsilon_m = \mathrm{sign}(v_{j_m})$ si $v_{j_m}\ne0$ (et $1$ sinon), la $k$-universalité donne $v' \in V$ avec $v'_{j_m} = \varepsilon_m$ pour tout $m$, d'où :
 
 $$\begin{aligned}
 \langle v, v'\rangle &= \sum_{m=1}^{k} |v_{j_m}|\\
 &> 0
 \end{aligned}$$
 
-contredisant $v \in V^\perp$. Donc :
+car $v \ne 0$ et son support est contenu dans $\{j_1,\dots,j_k\}$. Cela contredit $v \in V^\perp$. Donc :
 
 $$\boxed{v \text{ a au moins } k+1 \text{ coordonnées non nulles}}$$
 
 > [!PIEGE]
-> C'est parce que $V$ réalise **tous** les motifs sur n'importe quelles $k$ colonnes que $v$ doit avoir beaucoup de coordonnées non nulles : l'orthogonal d'un ensemble « gros combinatoirement » est « gros ».
+> La $k$-universalité porte sur des $k$-uplets de colonnes exactement : si le support de $v$ a moins de $k$ éléments, il faut le compléter, avec un signe arbitraire là où $v_{j_m} = 0$.
 
 ### Q25
 > [!INDICATION]
 > Justifier $L_1 \in \mathrm{Vect}(V) \Rightarrow \langle L_1,v\rangle = 0$ (car $v \in V^\perp \subseteq \mathrm{Vect}(V)^\perp$).
 
 > [!INDICATION]
-> Appliquer Q13 (coordonnées entières de $v$), Q24 ($m \ge k+1$ coordonnées non nulles), puis Q20 en dimension $m$ avec $J = \mathopen{]-1},1\mathclose{[}$ ; conditionner par les coordonnées nulles de $v$.
+> Appliquer Q13 (coordonnées entières de $v$), Q24 ($m \ge k+1$ coordonnées non nulles), puis Q20 en dimension $m$ avec $J = \mathopen{]-1},1\mathclose{[}$ : seules comptent les coordonnées de $L_1$ situées dans le support de $v$.
 
 #### Solution
 
@@ -473,7 +483,7 @@ $v \in V^\perp$ entraîne $v \in \mathrm{Vect}(V)^\perp$, donc $L_1 \in \mathrm{
 
 $$\mathbb P(L_1 \in \mathrm{Vect}(V)) \le \mathbb P(\langle L_1, v\rangle = 0).$$
 
-Par Q13 on prend $v \in \mathbb Z^n\setminus\{0\}$ ; par Q24 il a $m \ge k+1$ coordonnées non nulles, de valeur absolue $\ge 1$. Avec $J = \mathopen{]-1},1\mathclose{[}$ (ouvert, longueur 2), en conditionnant par les coordonnées nulles et par Q20 en dimension $m$ :
+Par Q13 on prend $v \in \mathbb Z^n\setminus\{0\}$ ; par Q24 il a $m \ge k+1$ coordonnées non nulles, de valeur absolue $\ge 1$. Avec $J = \mathopen{]-1},1\mathclose{[}$ (ouvert, longueur 2). Le produit $\langle L_1, v\rangle$ ne dépend que des $m$ coordonnées de $L_1$ situées dans le support de $v$, qui forment un vecteur de Rademacher de taille $m$. Par Q20 en dimension $m$, pour $m$ assez grand :
 
 $$\begin{aligned}
 \mathbb P(\langle L_1, v\rangle = 0) &\le \mathbb P(\langle L_1, v\rangle \in J)\\
@@ -481,12 +491,12 @@ $$\begin{aligned}
 &\le \frac{1}{\sqrt{k+1}}
 \end{aligned}$$
 
-Pour $k$ assez grand :
+Pour $k$ assez grand (alors $m \ge k+1$ est assez grand au sens de Q20) :
 
 $$\boxed{\mathbb P(L_1 \in \mathrm{Vect}(V)) \le k^{-1/2}}\,. \tag{5}$$
 
 > [!METHODE]
-> Chaîne d'implications clé : $L_1 \in \mathrm{Vect}(V) \Rightarrow \langle L_1,v\rangle = 0$, puis Erdős–Littlewood–Offord local en dimension $m \ge k+1$ : c'est ce « local Littlewood–Offord » qui fera fonctionner Q26.
+> Chaîne d'implications clé : $L_1 \in \mathrm{Vect}(V) \Rightarrow \langle L_1,v\rangle = 0$, puis Q20 restreinte aux $m \ge k+1$ coordonnées non nulles de $v$ : c'est cette borne en $k^{-1/2}$ qui fera fonctionner Q26.
 
 ### Q26
 > [!INDICATION]
@@ -496,25 +506,33 @@ $$\boxed{\mathbb P(L_1 \in \mathrm{Vect}(V)) \le k^{-1/2}}\,. \tag{5}$$
 > Dans le cas $k$-universel : comme $j \le n-1$, $\mathrm{Vect}(V_j)^\perp \ne \{0\}$ ; choisir $v$ dans cet orthogonal et appliquer Q24–Q25 à $L_{j+1}$, indépendante de $L_1,\dots,L_j$ et de même loi.
 
 > [!INDICATION]
-> Sommer les $t_n$ termes ; utiliser $[\ln n] \ge \frac12 \ln n$ pour conclure.
+> Sommer les $t_n - 1$ termes. Pour obtenir la constante 2, étudier la limite de $\sqrt{\ln n}\,\bigl(\frac1n + \frac{1}{\sqrt{[\ln n]}}\bigr)$ à l'aide de $[\ln n] > \ln n - 1$.
 
 #### Solution
 
-Soit $k = [\ln n]$. Comme $t_n/n \to 0$, pour $n$ assez grand $t_n \le n/2$, donc $n-t_n \ge n/2$ et $j \ge n/2$ dans toute la somme. Pour $j \in \{n-t_n+1,\dots,n-1\}$, conditionnellement à $L_1,\dots,L_j$ :
+Soit $k = [\ln n]$. Comme $t_n/n \to 0$, pour $n$ assez grand $t_n \le n/2$, donc $n-t_n \ge n/2$ et $j \ge n/2$ dans toute la somme. Pour $j \in \{n-t_n+1,\dots,n-1\}$, posons $V_j = \{L_1,\dots,L_j\}$ et séparons selon que $V_j$ est $k$-universel ou non :
 
-- si $V_j$ n'est pas $k$-universel : probabilité $\le p_n \le 1/n^2$ (Q23 avec $d = j \ge n/2$, $k \le \ln n$) ;
-- si $V_j$ est $k$-universel : on choisit $v \in \mathrm{Vect}(V_j)^\perp\setminus\{0\} \subseteq V_j^\perp$, et Q24–Q25 appliqués à $L_{j+1}$ donnent :
+$$\mathbb P\bigl(L_{j+1}\in\mathrm{Vect}(V_j)\bigr) \le \mathbb P(V_j \text{ non } k\text{-universel}) + \mathbb P\bigl(L_{j+1}\in\mathrm{Vect}(V_j) \text{ et } V_j\ k\text{-universel}\bigr)$$
 
-$$\mathbb P\bigl(L_{j+1}\in\mathrm{Vect}(V_j)\mid L_1,\dots,L_j\bigr) \le k^{-1/2}.$$
+- Premier terme : par (4), avec $d = j \ge n/2$ et $k = [\ln n] \le \ln n$, il est au plus $\frac1n$ pour $n$ assez grand.
+- Second terme : par la formule des probabilités totales et l'indépendance des lignes (comme en Q12), c'est la somme, sur les valeurs $(l_1,\dots,l_j)$ qui forment un ensemble $k$-universel, des produits :
 
-Donc $\mathbb P(L_{j+1}\in\mathrm{Vect}(L_1,\dots,L_j)) \le p_n + k^{-1/2}$, et la somme sur les $t_n$ valeurs de $j$ vérifie, pour $n$ assez grand :
+$$\mathbb P\bigl(L_{j+1}\in\mathrm{Vect}(l_1,\dots,l_j)\bigr)\,\mathbb P(L_1=l_1,\dots,L_j=l_j)$$
 
-$$\sum_{j=n-t_n+1}^{n-1} \mathbb P\bigl(L_{j+1}\in\mathrm{Vect}(L_1,\dots,L_j)\bigr) \le t_n\Bigl(\frac{1}{n^2} + \frac{1}{\sqrt{[\ln n]}}\Bigr)$$
+Pour une telle valeur, $V = \{l_1,\dots,l_j\}$ est $k$-universel et, comme $j \le n-1$, Q13 fournit $v \in V^\perp\setminus\{0\}$ à coordonnées entières. La ligne $L_{j+1}$ a la même loi que $L_1$, donc (5) donne, dès que $k = [\ln n]$ est assez grand :
 
-$$\boxed{\sum_{j=n-t_n+1}^{n-1} \mathbb P\bigl(L_{j+1}\in\mathrm{Vect}(L_1,\dots,L_j)\bigr) \le \frac{3t_n}{\sqrt{\ln n}}}\,. \tag{6}$$
+$$\mathbb P\bigl(L_{j+1}\in\mathrm{Vect}(l_1,\dots,l_j)\bigr) \le k^{-1/2}$$
+
+La somme des poids est au plus 1 : le second terme est au plus $k^{-1/2}$. La somme étudiée comporte $t_n - 1$ termes, donc pour $n$ assez grand :
+
+$$\sum_{j=n-t_n+1}^{n-1} \mathbb P\bigl(L_{j+1}\in\mathrm{Vect}(L_1,\dots,L_j)\bigr) \le t_n\Bigl(\frac{1}{n} + \frac{1}{\sqrt{[\ln n]}}\Bigr)$$
+
+Or $\ln n - 1 < [\ln n] \le \ln n$, donc $\sqrt{\ln n}\,\bigl(\frac1n + \frac{1}{\sqrt{[\ln n]}}\bigr)$ tend vers 1 : cette quantité est inférieure à 2 pour $n$ assez grand, d'où :
+
+$$\boxed{\sum_{j=n-t_n+1}^{n-1} \mathbb P\bigl(L_{j+1}\in\mathrm{Vect}(L_1,\dots,L_j)\bigr) \le \frac{2t_n}{\sqrt{\ln n}}}\,. \tag{6}$$
 
 > [!PIEGE]
-> Dans le cas non $k$-universel, on ne majore pas la probabilité conditionnelle par 1 brutalement : on pondère par la probabilité $p_n$ de la configuration (Q23), qui est très petite.
+> Dans le cas non $k$-universel, Q25 ne s'applique pas : on majore la probabilité conditionnelle par 1, mais ce cas ne pèse que $\mathbb P(V_j \text{ non } k\text{-universel}) \le \frac1n$ par (4).
 
 ## Partie F — Théorème de Komlós
 
@@ -525,7 +543,7 @@ $$\boxed{\sum_{j=n-t_n+1}^{n-1} \mathbb P\bigl(L_{j+1}\in\mathrm{Vect}(L_1,\dots
 > Partir de (2), couper la somme à $j = n-t_n$ : utiliser (3) sur $\{1,\dots,n-t_n\}$ (somme géométrique) et (6) sur $\{n-t_n+1,\dots,n-1\}$.
 
 > [!INDICATION]
-> Choisir $t_n$ croissante avec $t_n \to \infty$, $t_n/n \to 0$ et $t_n/\sqrt{\ln n} \to 0$, par exemple $t_n = \lfloor\ln\ln n\rfloor$. Conclure.
+> Choisir $t_n$ croissante avec $t_n \to \infty$, $t_n/n \to 0$ et $t_n/\sqrt{\ln n} \to 0$, par exemple $t_n = [\ln\ln n]$. Conclure.
 
 #### Solution
 
@@ -533,15 +551,15 @@ D'après (2) :
 
 $$\mathbb P(\det M^{(n)} = 0) \le \sum_{j=1}^{n-t_n} \mathbb P\bigl(L_{j+1}\in\mathrm{Vect}(L_1,\dots,L_j)\bigr) + \sum_{j=n-t_n+1}^{n-1} \mathbb P\bigl(L_{j+1}\in\mathrm{Vect}(L_1,\dots,L_j)\bigr).$$
 
-La première somme est une suite géométrique :
+Par (3), la première somme est majorée par une somme géométrique :
 
 $$\sum_{j=1}^{n-t_n} 2^{j-n} \le 2^{-n}\cdot 2^{n-t_n+1}$$
 
-soit $2^{1-t_n}$. Avec $t_n = \lfloor\ln\ln n\rfloor$ (croissante, $t_n \to\infty$, $t_n/n \to 0$), pour $n$ assez grand :
+soit $2^{1-t_n}$. Par (6), la seconde est au plus $\frac{2t_n}{\sqrt{\ln n}}$ pour $n$ assez grand. On choisit $t_n = [\ln\ln n]$ pour $n \ge 3$ et $t_n = 0$ pour $n \le 2$ : c'est une suite croissante d'entiers, $t_n \to\infty$ et $t_n/n \to 0$. Alors pour $n$ assez grand :
 
-$$\mathbb P(\det M^{(n)} = 0) \le 2^{1-t_n} + \frac{3t_n}{\sqrt{\ln n}}$$
+$$\mathbb P(\det M^{(n)} = 0) \le 2^{1-t_n} + \frac{2t_n}{\sqrt{\ln n}}$$
 
-qui tend vers 0, d'où :
+Ce majorant tend vers 0, car $t_n \to \infty$ et $\frac{t_n}{\sqrt{\ln n}} \le \frac{\ln\ln n}{\sqrt{\ln n}} \to 0$ (croissances comparées), d'où :
 
 $$\boxed{\lim_{n\to\infty} \mathbb P(\det M^{(n)} = 0) = 0}\quad\text{(théorème de Komlós)}$$
 
@@ -551,12 +569,10 @@ $$\boxed{\lim_{n\to\infty} \mathbb P(\det M^{(n)} = 0) = 0}\quad\text{(théorèm
 
 - **Binomiaux (A)** : rapport $\frac{\binom{n}{k+1}}{\binom{n}{k}} = \frac{n-k}{k+1}$, symétrie, Stirling pour l'équivalent central $\binom{n}{[n/2]} \sim 2^n\sqrt{2/(\pi n)}$ (Q1–Q2) ; $\binom{n}{k}2^k \le 2n^k$ (Q3).
 - **Probabilités sur $\{-1,1\}^n$ (B, C)** : indépendance et centrage des coefficients de Rademacher (Q5–Q7) ; $\det = 0 \iff$ lignes liées, d'où la décomposition (2) par premier rang de liaison (Q9) ; $\mathbb P(L_1 \in H) \le 2^{d-n}$ par le pivot de Gauss (Q10–Q12), et (3) par probabilités totales ; vecteur entier dans l'orthogonal (Q13).
-- **Sperner et Erdős–Littlewood–Offord (D)** : double counting des $S_A$ (Q15–Q18) ; l'ensemble $\{A : s_A \in J\}$ est une anti-chaîne quand $J$ est ouvert de longueur 2 et $v_j \ge 1$ (Q19–Q20), d'où $\mathbb P(\langle L_1,v\rangle \in J) \le 1/\sqrt{n}$.
-- **Universalité (E)** : union bound sur colonnes et motifs (Q21–Q22), borne $\le 1/n^2$ si $d \ge n/2$, $k \le \ln n$ (Q23) ; un vecteur de $V^\perp$ d'un ensemble $k$-universel a $\ge k+1$ coordonnées non nulles (Q24), d'où $\mathbb P(L_1 \in \mathrm{Vect}(V)) \le k^{-1/2}$ (Q25) ; somme des grands rangs $\le 3t_n/\sqrt{\ln n}$ (Q26).
-- **Conclusion (F)** : $t_n = \lfloor\ln\ln n\rfloor$, (2) + (3) + (6) donnent $\mathbb P(\det M^{(n)} = 0) \le 2^{1-t_n} + 3t_n/\sqrt{\ln n} \to 0$ (Q27).
+- **Sperner et Erdős–Littlewood–Offord (D)** : double dénombrement des $S_A$ (Q15–Q18) ; l'ensemble $\{A : s_A \in J\}$ est une anti-chaîne quand $J$ est ouvert de longueur 2 et $v_j \ge 1$ (Q19–Q20), d'où $\mathbb P(\langle L_1,v\rangle \in J) \le 1/\sqrt{n}$.
+- **Universalité (E)** : inégalité de l'union sur colonnes et motifs (Q21–Q22), borne $\le 1/n$ si $d \ge n/2$, $k \le \ln n$ et $n$ assez grand (Q23) ; un vecteur de $V^\perp$ d'un ensemble $k$-universel a $\ge k+1$ coordonnées non nulles (Q24), d'où $\mathbb P(L_1 \in \mathrm{Vect}(V)) \le k^{-1/2}$ (Q25) ; somme des grands rangs $\le 2t_n/\sqrt{\ln n}$ (Q26).
+- **Conclusion (F)** : $t_n = [\ln\ln n]$, (2) + (3) + (6) donnent $\mathbb P(\det M^{(n)} = 0) \le 2^{1-t_n} + 2t_n/\sqrt{\ln n} \to 0$ (Q27).
 
-**Pré-requis à revoir** : formule de Stirling et coefficients binomiaux ; indépendance, formule des probabilités totales, inégalité de l'union ; rang, pivot de Gauss, orthogonal et noyau ; anti-chaînes et Sperner ; inégalité d'Erdős–Littlewood–Offord.
+**Pré-requis à revoir** : formule de Stirling et coefficients binomiaux ; indépendance, formule des probabilités totales, inégalité de l'union ; rang, pivot de Gauss, orthogonal et noyau. Les anti-chaînes, le théorème de Sperner et l'inégalité d'Erdős–Littlewood–Offord sont hors programme : le sujet les définit et les fait démontrer.
 
-**Questions classiques transposables à d'autres sujets** : Q2 (équivalent du coefficient central), Q9 (décomposition par premier rang de liaison), Q11–Q12 (pivot de Gauss et borne $2^{d-n}$ sur $\mathbb P(L \in H)$), Q17–Q18 (Sperner par double counting), Q20 (ELO), Q22–Q23 (union bound sur les motifs), Q24–Q25 (orthogonal d'un ensemble universel et ELO local), Q26–Q27 (choix de $t_n$ et conclusion).
-
-**Limites** : extraction textuelle avec quelques formules partiellement illisibles (Q3, Q21, Q22, membres de droite de (4) et (6)) ; énoncés reconstitués à la lecture mathématique usuelle — la revue détaille chaque point.
+**Questions classiques transposables à d'autres sujets** : Q2 (équivalent du coefficient central), Q9 (décomposition par premier rang de liaison), Q11–Q12 (pivot de Gauss et borne $2^{d-n}$ sur $\mathbb P(L \in H)$), Q17–Q18 (Sperner par double dénombrement), Q20 (Erdős–Littlewood–Offord), Q22–Q23 (inégalité de l'union sur les motifs), Q24–Q25 (orthogonal d'un ensemble universel et Erdős–Littlewood–Offord local), Q26–Q27 (choix de $t_n$ et conclusion).
