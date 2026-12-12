@@ -4,6 +4,8 @@
 
 **Rédaction** · Claude Opus 5.5 Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 **Nature de l'épreuve.** Épreuve d'enseignement de spécialité « Ingénierie, innovation et développement durable » du baccalauréat STI2D, enseignement spécifique Systèmes d'information et numérique (SIN), session 2023, sujet de La Réunion (23-2D2IDSINLR1). Durée 4 h, calculatrice autorisée, 32 pages. Les deux parties sont indépendantes, se traitent dans l'ordre choisi et se rédigent sur des copies séparées ; tous les documents réponses sont à rendre, même vierges.
@@ -17,7 +19,7 @@
 
 **Notions mobilisées.** Lecture de documents et de graphiques, proportions et pourcentages, conversions d'unités (g et t, min et h, kW et kWh) ; énergie, puissance et consommation spécifique ; poids, représentation d'une force à l'échelle, moment d'une force, liaisons mécaniques ; chaîne d'information, signaux analogiques et numériques, quantum d'un convertisseur ; liaison série asynchrone, codage binaire, OU exclusif ; logique combinatoire, algorigramme et pseudo-code.
 
-**Difficulté et gestion du temps.** Le sujet est d'un niveau classique et très guidé. La partie commune compte environ 6 minutes par question, la partie spécifique environ 7. Les difficultés tiennent surtout à la lecture des documents graphiques (carte des flux, histogramme, vue de dessus du véhicule, schéma de la borne, trame LIN) et à la rigueur des conclusions, qui doivent toujours comparer un résultat chiffré à une exigence.
+**Difficulté et gestion du temps.** Le sujet est d'un niveau classique et très guidé. La partie commune compte environ 6 minutes par question, la partie spécifique environ 7. Les difficultés tiennent surtout à la lecture des documents graphiques (carte des flux, histogramme, vue de dessus du véhicule, schéma de la borne, trame LIN) et à la rigueur des conclusions, qui doivent s'appuyer sur les résultats obtenus.
 
 **Questions abordables à ne pas laisser passer.** Q1.2, Q2.1 à Q2.4, Q3.1, Q4.1 à Q4.4, Q4.6, Q5.2, Q5.3, QA.2, QA.3, QB.1, QB.2, QB.4, QB.6 et QC.3 se traitent en quelques lignes avec les données de l'énoncé.
 
@@ -101,13 +103,13 @@ Le mode de transport privilégié par les touristes pour venir sur l'agglomérat
 
 **Justification à l'aide du DT1 :** les trois parcs relais existants, entourés sur le DR1, sont placés aux entrées de l'agglomération, sur les principaux flux de véhicules entrants. Ils captent les voitures avant les zones congestionnées et proposent la fin du trajet en transport en commun.
 
-| Parc relais existant | Flux intercepté (DT1 2/2) |
+| Parc relais existant | Trafic de l'axe desservi (DT1 2/2) |
 |---|---|
-| Au nord, à Tarnos | véhicules venant des Landes par Tarnos et Ondres, environ 15 000 par jour |
-| Au nord-est, à Navarre | véhicules venant de Saint-Martin-de-Seignanx, environ 15 000 par jour |
-| Au sud, entre Bassussarry et Villefranque | véhicules venant d'Ustaritz, environ 15 000 par jour |
+| Au nord, à Tarnos | axe des Landes par Tarnos et Ondres, environ 15 000 véhicules par jour |
+| Au nord-est, à Navarre | axe de Saint-Martin-de-Seignanx, environ 15 000 véhicules par jour |
+| Au sud, entre Bassussarry et Villefranque | axe d'Ustaritz, environ 15 000 véhicules par jour |
 
-Le flux le plus important, **environ 30 000 véhicules par jour venant du sud-ouest** (Saint-Jean-de-Luz, côte basque), arrive aujourd'hui sans parc relais : le quatrième parking doit l'intercepter. Toute implantation au sud-ouest, sur cet axe et reliée au réseau en site propre, répond à la question.
+Les flèches du DT1 sont à double sens, sans détail par sens de circulation. L'axe du sud-ouest (Saint-Jean-de-Luz, côte basque) est le plus fréquenté, avec **environ 30 000 véhicules par jour**. Le quatrième parc relais permettrait d'y capter les automobilistes à l'entrée de l'agglomération. Toute implantation au sud-ouest, sur cet axe et reliée au réseau en site propre, répond à la question.
 
 > [!METHODE]
 > Pour justifier une implantation, croisez deux documents : celui qui donne le besoin (les flux) et celui qui donne l'existant (les parcs et les lignes). La justification doit citer des valeurs lues, ici les nombres de véhicules par jour.
@@ -217,14 +219,14 @@ Sur son cycle de vie, un bus VEB évite environ **1 139 t de CO₂e**, soit 84 %
 **Avantages du bus électrique VEB (DT2) :**
 
 - la plus faible empreinte carbone des six solutions comparées sur la durée de vie : 244 gCO₂e/km, soit 6,3 fois moins que le diesel (1 544), et moins que le bioGNC (360) ou que l'hydrogène (438 en France, 274 avec 100 % d'énergies renouvelables) ;
-- aucune émission de CO₂ en phase de roulage : les 244 g/km proviennent des autres étapes du cycle de vie, comme la fabrication du véhicule et de ses batteries ou la production de l'électricité ;
+- aucune émission directe de CO₂ à l'échappement en phase de roulage. Les 244 gCO₂e/km proviennent des autres étapes du cycle de vie, comme la fabrication du véhicule et de ses batteries ou la production de l'électricité ;
 - un véhicule silencieux, confortable et économique ;
 - un coût pour la collectivité plus avantageux que celui du diesel dès que l'on compte les coûts sanitaires des pollutions atmosphérique et sonore et l'impact sur le climat.
 
-**Conclusion :** avec 84 % d'émissions de CO₂ en moins sur le cycle de vie, sans gaz d'échappement ni bruit en ville, le choix du Trambus électrique est **pertinent d'un point de vue écologique**. Pour les huit véhicules de la ligne T2, l'économie dépasse 9 000 t de CO₂e sur 12 ans.
+**Conclusion :** avec 84 % d'émissions de CO₂e en moins sur le cycle de vie, une motorisation plus silencieuse et aucun gaz d'échappement en ville, le choix du Trambus électrique est **pertinent d'un point de vue écologique**. Pour les huit véhicules de la ligne T2, l'économie dépasse 9 000 t de CO₂e sur 12 ans.
 
 > [!PIEGE]
-> Un bus électrique n'est pas « zéro émission » sur son cycle de vie : il n'émet rien en roulant, mais sa fabrication et l'électricité consommée ont une empreinte, que le DT2 chiffre à 244 gCO₂e/km.
+> Un bus électrique n'est pas « zéro émission » sur son cycle de vie : il ne rejette pas de CO₂ à l'échappement, mais sa fabrication et l'électricité consommée ont une empreinte, que le DT2 chiffre à 244 gCO₂e/km.
 
 ## Partie 3 — Le Trambus est-il la meilleure solution d'un point de vue économique ?
 
@@ -238,7 +240,7 @@ On compare le coût par voyageur d'un tramway et d'un Trambus pour la fréquenta
 > Passez d'un nombre annuel à un nombre journalier.
 
 > [!INDICATION]
-> L'axe horizontal du DR2 n'est pas gradué de 0 en 0 : placez la valeur entre les deux graduations qui l'encadrent, au prorata de l'écart.
+> Sur l'axe horizontal du DR2, repérez les deux graduations qui encadrent la moyenne journalière, puis placez-la au prorata de l'écart.
 
 #### Solution
 
@@ -305,11 +307,11 @@ Avec P en kW et Δt en heures, E s'exprime en kWh. Une **consommation spécifiqu
 > Dans le tableau du DT4, colonne « Du lundi au vendredi », chaque tranche horaire a sa propre fréquence : comptez les départs tranche par tranche.
 
 > [!INDICATION]
-> Nombre de départs d'une tranche = durée de la tranche / intervalle entre deux départs. Chaque départ d'un terminus correspond à un aller-retour.
+> Nombre de départs d'une tranche = durée de la tranche / intervalle entre deux départs. Comptez les départs dans un seul sens pour éviter de compter les retours une deuxième fois.
 
 #### Solution
 
-Du lundi au vendredi (DT4), chaque départ de la ligne T2 correspond à un trajet aller-retour.
+On compte les départs du vendredi depuis un seul terminus (DT4). La fréquence est la même dans les deux sens. À chaque aller correspond donc un retour depuis l'autre terminus.
 
 | Tranche horaire | Durée | Fréquence | Nombre de départs |
 |---|---|---|---|
@@ -340,13 +342,13 @@ $$n = \frac{61}{8}$$
 
 $$n \approx 7{,}6$$
 
-En arrondissant à l'entier supérieur, chaque véhicule effectue **8 trajets aller-retour**. Un aller-retour mesure 2 × 13,3 km.
+Pour dimensionner un véhicule, on arrondit à l'entier supérieur et on retient **8 trajets aller-retour**. Un aller-retour mesure 2 × 13,3 km.
 
 $$D = 8 \times 2 \times 13{,}3$$
 
 $$\boxed{D = 212{,}8\ \text{km}}$$
 
-L'énoncé arrondit ensuite la distance journalière à 200 km, ce qui correspond à une soixantaine d'allers-retours répartis sur 8 véhicules : 60 / 8 = 7,5 allers-retours, soit 7,5 × 26,6 = 199,5 km. Il faut suivre cette valeur imposée pour la suite.
+Une répartition équilibrée des 61 allers-retours donne 8 allers-retours à cinq véhicules et 7 aux trois autres. La suite de l'énoncé impose de retenir 200 km pour la Q4.3.
 
 ### Q4.3
 
@@ -418,11 +420,13 @@ $$E_{\text{bib}} = P \times \Delta t$$
 
 $$E_{\text{bib}} = 500 \times \frac{5}{60}$$
 
+$$E_{\text{bib}} = \frac{125}{3}\ \text{kWh}$$
+
 $$\boxed{E_{\text{bib}} \approx 41{,}7\ \text{kWh}}$$
 
 Un trajet consomme 47 kWh : la recharge au terminus ne compense qu'environ 89 % de la consommation d'un trajet.
 
-$$\Delta E = 47 - 41{,}67$$
+$$\Delta E = 47 - \frac{125}{3}$$
 
 $$\Delta E \approx 5{,}3\ \text{kWh}$$
 
@@ -443,16 +447,16 @@ Chaque trajet suivi d'un biberonnage fait baisser l'énergie stockée d'environ 
 
 Huit allers-retours représentent 16 trajets d'un terminus à l'autre, chacun suivi d'une recharge de 5 min au terminus d'arrivée.
 
-$$E_{\text{fin}} = E_0 - 16 \times 47 + 16 \times 41{,}67$$
+$$E_{\text{fin}} = E_0 - 16 \times 47 + 16 \times \frac{125}{3}$$
 
-$$E_{\text{fin}} = 150 - 752 + 666{,}7$$
+$$E_{\text{fin}} = 150 - 752 + \frac{2\,000}{3}$$
 
 $$\boxed{E_{\text{fin}} \approx 64{,}7\ \text{kWh}}$$
 
-Il reste environ 65 kWh, soit 43 % de l'énergie stockée en début de journée. Chaque recharge est entièrement absorbée : après le premier trajet, l'énergie remonte à 144,7 kWh, sous la capacité de 150 kWh. Le niveau le plus bas est atteint à l'arrivée du dernier trajet, juste avant la dernière recharge : 64,7 − 41,7 = 23 kWh, toujours positif. Si l'on ne compte pas de recharge après le dernier trajet (retour au dépôt), il reste 23 kWh en fin de journée, ce qui ne change pas la conclusion.
+Il reste environ 65 kWh, soit 43 % de l'énergie stockée en début de journée. Chaque recharge est entièrement absorbée : après le premier trajet, l'énergie remonte à 144,7 kWh, sous la capacité de 150 kWh. Le niveau le plus bas est atteint à l'arrivée du dernier trajet, juste avant la dernière recharge : 150 − 752 + 15 × (125/3) = 23 kWh, toujours positif. Si l'on ne compte pas de recharge après le dernier trajet (retour au dépôt), il reste 23 kWh en fin de journée, ce qui ne change pas la conclusion.
 
 > [!METHODE]
-> Un bilan cumulé ne suffit pas toujours : il faut vérifier que le stock ne devient jamais négatif en cours de route et qu'il ne dépasse jamais la capacité. Ici, l'énergie juste avant la k-ième recharge vaut 150 − 47 k + 41,67 (k − 1), qui décroît de 5,33 kWh par trajet jusqu'à 23 kWh pour k = 16.
+> Un bilan cumulé ne suffit pas toujours : il faut vérifier que le stock ne devient jamais négatif en cours de route et qu'il ne dépasse jamais la capacité. Ici, l'énergie juste avant la k-ième recharge vaut 150 − 47 k + (125/3) × (k − 1) en kWh. Elle décroît d'environ 5,33 kWh par trajet jusqu'à 23 kWh pour k = 16.
 
 ### Q4.8
 
@@ -461,7 +465,9 @@ Il reste environ 65 kWh, soit 43 % de l'énergie stockée en début de journée.
 
 #### Solution
 
-L'énergie stockée reste positive pendant toute la journée et il reste environ 65 kWh après les huit allers-retours : **les véhicules peuvent assurer leurs huit trajets aller-retour quotidiens grâce au biberonnage**, même dans les conditions les plus sévères. La marge est toutefois faible : une seule recharge manquée en cours de journée (41,7 kWh) ferait tomber l'énergie sous zéro avant la fin du dernier trajet, puisque 23 − 41,7 < 0. Une surveillance de l'état des batteries et des recharges est donc nécessaire ; c'est l'objet de la partie spécifique.
+Avec les **47 kWh par trajet** fixés par l'énoncé, l'énergie stockée reste positive pendant toute la journée. **Les véhicules peuvent assurer leurs huit allers-retours quotidiens grâce au biberonnage.** Une seule recharge manquée avant le dernier trajet ferait toutefois perdre 41,7 kWh, plus que les 23 kWh de marge à la dernière arrivée. La surveillance des recharges est donc nécessaire.
+
+Cette conclusion dépend de la consommation retenue. Au taux maximal du DT5, les 212,8 km non arrondis demanderaient 212,8 × 3,7 = 787,36 kWh. Seules 15 recharges sont utilisables avant la dernière arrivée, soit 150 + 15 × (125/3) = 775 kWh disponibles en comptant la charge initiale. Il manquerait alors 12,36 kWh.
 
 ## Partie 5 — Le design de la borne suffit-il à sa propre stabilité ?
 
@@ -475,7 +481,7 @@ On étudie l'équilibre de la borne de recharge, dont la forme en crosse place l
 > Convertissez les coordonnées de G en distances sur le dessin à l'aide de l'échelle 1/20, puis mesurez la position des trois points proposés.
 
 > [!INDICATION]
-> Un repère rapide : G est à 670 mm à gauche de l'aplomb de A et à plus de 2 m de hauteur.
+> Comparez l'abscisse de chaque point à celle de A, puis vérifiez sa hauteur par rapport à l'axe horizontal.
 
 #### Solution
 
@@ -564,15 +570,15 @@ Pour l'équilibre, l'action du sol sur la borne en A doit comporter une force ve
 **Bien-fondé du bus électrique : les trois piliers du développement durable sont satisfaits.**
 
 - **Pilier social (sociétal)** : alternative fiable à la voiture face à la saturation annoncée et au doublement estival de la population, parcs relais aux entrées de l'agglomération, meilleure qualité de vie (partie 1).
-- **Pilier environnemental** : environ 1 139 t de CO₂e évitées par bus sur 12 ans (84 % de moins qu'un diesel), ni émission ni bruit en roulage (partie 2).
+- **Pilier environnemental** : environ 1 139 t de CO₂e évitées par bus sur 12 ans (84 % de moins qu'un diesel), aucune émission de CO₂ à l'échappement et moins de bruit de motorisation (partie 2).
 - **Pilier économique** : coût par voyageur inférieur d'environ 0,5 € à celui du tramway, soit environ 4 millions d'euros par an (partie 3).
 
 **Plus-value du biberonnage :**
 
-- il divise par cinq l'énergie à embarquer : 3 batteries (150 kWh) suffisent et logent sur le toit, alors que 15 batteries (740 kWh) seraient nécessaires sans recharge en ligne (partie 4) ;
-- moins de batteries, c'est un véhicule plus léger qui consomme moins et transporte plus de passagers, moins de matières premières à extraire, un coût d'achat et une empreinte carbone de fabrication réduits ;
+- le biberonnage divise par cinq le nombre de batteries à embarquer. Les 3 batteries du toit (150 kWh) suffisent avec les recharges de la Q4.7. Sans recharge en ligne, il faudrait 15 batteries de 50 kWh, soit 750 kWh de capacité pour les 740 kWh nécessaires en Q4.3.
+- réduire le nombre de batteries allège le véhicule et limite les besoins en matières premières. Cela peut aussi réduire la consommation, le coût d'achat des batteries et leur empreinte carbone de fabrication.
 - la recharge de 5 min s'effectue pendant l'arrêt prévu au terminus : le véhicule reste en service toute la journée sans retour au dépôt ;
-- le réseau informatique du Trambus (DT7) relie l'ordinateur de bord, la badgeuse et l'afficheur au poste de supervision par un modem Wi-Fi et des antennes relais. La supervision connaît en temps réel l'état du véhicule et le respect des horaires : elle adapte chaque recharge au besoin réel, intervient en cas de recharge manquée ou de défaillance, et informe les voyageurs.
+- le réseau informatique du Trambus (DT7) relie l'ordinateur de bord, la badgeuse et l'afficheur au poste de supervision par un modem Wi-Fi et des antennes relais. Cette liaison permet de transmettre régulièrement l'état des batteries au poste de supervision. En cas de recharge manquée, celui-ci peut prévenir le conducteur et organiser une intervention.
 
 **Le Trambus électrique à biberonnage s'inscrit donc pleinement dans une démarche de développement durable.**
 
@@ -587,7 +593,7 @@ L'état de chaque bloc de batteries est mesuré par un capteur intelligent IBS (
 
 $$q = \frac{PE}{2^n}$$
 
-soit la plus petite variation de tension qu'il distingue. La loi d'Ohm pour un shunt s'écrit U = R × I.
+soit la largeur d'un intervalle de tension associé à un code du CAN idéal. La loi d'Ohm pour un shunt s'écrit U = R × I.
 
 ### QA.1
 
@@ -595,7 +601,7 @@ soit la plus petite variation de tension qu'il distingue. La loi d'Ohm pour un s
 > Suivez le trajet de l'information dans le DRS1 de gauche à droite : mesure, conversion, calcul, transmission. Chaque bloc correspond à l'un des quatre mots proposés, un même mot pouvant servir plusieurs fois.
 
 > [!INDICATION]
-> Pour la nature de l'information, repérez le bloc où l'information change de nature : avant lui, tout est analogique ; après lui, tout est numérique.
+> Repérez le bloc qui change la nature de l'information. Sous quelle forme reçoit-il la mesure et sous quelle forme la transmet-il au contrôleur ?
 
 #### Solution
 
@@ -644,7 +650,7 @@ $$\boxed{U_{I\max} = 4{,}8\ \text{V}}$$
 La tension maximale de 4,8 V reste inférieure à 5 V : la plage du convertisseur **n'est pas utilisée dans toute son amplitude**, mais à 96 % (0,2 V restent inutilisés). Le choix est judicieux : la plage est presque entièrement exploitée, sans risque de saturation à 400 A.
 
 > [!METHODE]
-> Un capteur est bien adapté à son convertisseur quand le signal maximal approche la pleine échelle sans la dépasser : en dessous, on perd de la résolution ; au-dessus, la mesure sature.
+> Un capteur est bien adapté à son convertisseur quand le signal maximal approche la pleine échelle sans la dépasser : en dessous, on utilise moins de codes du convertisseur ; au-dessus, la mesure sature.
 
 ### QA.3
 
@@ -668,11 +674,11 @@ Quantum en courant, par la relation du shunt :
 
 $$q_I = \frac{q_U}{R_{\text{shunt}}}$$
 
-$$q_I = \frac{1{,}22 \times 10^{-3}}{12 \times 10^{-3}}$$
+$$q_I \approx \frac{1{,}22 \times 10^{-3}}{12 \times 10^{-3}}\ \text{A}$$
 
 $$\boxed{q_I \approx 102\ \text{mA}}$$
 
-Le capteur distingue des variations de courant d'environ 0,1 A, inférieures aux 500 mA exigés : **le capteur IBS respecte le cahier des charges.** Certains ouvrages divisent par 2¹² − 1 = 4 095 ; le résultat ne change pas au centième de millivolt près.
+Le pas de mesure de 102 mA est inférieur aux 500 mA exigés. **La résolution est suffisante dans le modèle du sujet.** Le quantum seul ne permet pas d'évaluer la précision globale du capteur. Certains ouvrages divisent par 2¹² − 1 = 4 095 ; le résultat ne change pas au centième de millivolt près.
 
 > [!PIEGE]
 > 2¹² vaut 4 096, pas 24. Et des millivolts divisés par des milliohms donnent des ampères : 1,22 mV / 12 mΩ ≈ 0,10 A.
@@ -743,7 +749,7 @@ Comme 192 ms < 500 ms, **l'état des trois blocs est obtenu dans le temps impos�
 > Le Break est déjà repéré sur le DRS2. Découpez la suite en paquets de 10 bits commençant chacun par un start à 0 et finissant par un stop à 1.
 
 > [!INDICATION]
-> L'ordre des champs est celui du DTS2 : Sync, Id, puis les données dans l'ordre d'envoi indiqué pour le capteur, enfin le contrôle.
+> Repérez dans le DTS2 les champs de l'en-tête et de la réponse. Pour les deux cases de données, retrouvez l'ordre d'envoi indiqué au début de la partie B.
 
 #### Solution
 
@@ -768,14 +774,14 @@ Les cinq cases grisées du DRS2 reçoivent, de gauche à droite : **Sync**, **Id
 ### QB.4
 
 > [!INDICATION]
-> Dans chaque champ, retirez le start et le stop, puis remettez les bits dans l'ordre du poids fort au poids faible.
+> Dans chaque champ, retirez le start et le stop, puis remettez les bits utiles dans l'ordre du poids fort au poids faible. Combien de bits du champ Id appartiennent à l'identifiant lui-même ?
 
 > [!INDICATION]
 > Pour la conversion en décimal, additionnez les poids des bits à 1.
 
 #### Solution
 
-Chaque champ est émis poids faible en tête : on réécrit les bits reçus dans l'ordre inverse, du poids fort au poids faible.
+Après retrait des bits de start et de stop, on conserve les six bits de l'identifiant sans les deux bits de parité, et les huit bits de chaque donnée. Ils sont émis poids faible en tête. On les réécrit donc du poids fort au poids faible.
 
 | Champ | Bits reçus après le start | Valeur binaire | Valeur décimale |
 |---|---|---|---|
@@ -791,7 +797,7 @@ $$\text{SoC} = 2^5 + 2^4 + 2^1$$
 
 $$\boxed{\text{SoC} = 50}$$
 
-À compléter sur le DRS2 : identifiant (101011)₂ ; SoH (01001011)₂, soit 75 ; SoC (00110010)₂, soit 50. L'identifiant lu est bien celui que l'énoncé impose ensuite, (101011)₂. L'octet de contrôle reçu, (01111101)₂ = 125, vaut 75 + 50 : il est cohérent avec la lecture des deux octets de données.
+À compléter sur le DRS2 : identifiant (101011)₂ ; SoH (01001011)₂, soit 75 ; SoC (00110010)₂, soit 50. L'identifiant lu est bien celui que l'énoncé impose ensuite, (101011)₂. L'octet de contrôle se lit (01111101)₂, soit 125. Le DTS2 ne donne pas sa règle de calcul. L'égalité 125 = 75 + 50 ne suffit donc pas à valider les données.
 
 > [!PIEGE]
 > Lire les bits dans l'ordre d'arrivée donnerait (11010010)₂ = 210 pour le SoH, valeur impossible pour un pourcentage. Un résultat supérieur à 100 doit alerter sur l'ordre des bits.
@@ -803,10 +809,10 @@ $$\boxed{\text{SoC} = 50}$$
 
 #### Solution
 
-- **SoH = 75 %** : le bloc a perdu un quart de sa capacité nominale. Il a vieilli mais reste en état de fonctionner ; son remplacement n'est pas urgent, son évolution est à suivre.
+- **SoH = 75 %** : le bloc a perdu un quart de sa capacité nominale.
 - **SoC = 50 %** : le bloc est chargé à la moitié de sa capacité actuelle, soit 0,75 × 0,50 = 37,5 % de sa capacité nominale.
 
-**Le bloc interrogé fonctionne, il est moyennement usé et à mi-charge : une recharge par biberonnage est à prévoir au prochain terminus.**
+**Le bloc a vieilli et il est à mi-charge.** Le DTS1 ne fixe aucun seuil de remplacement. La décision de recharger le véhicule dépend aussi de l'état des deux autres blocs et du retard éventuel du Trambus.
 
 > [!METHODE]
 > Les deux indicateurs se combinent : la charge réellement disponible, rapportée à la capacité d'une batterie neuve, vaut SoC × SoH.
@@ -846,7 +852,7 @@ $$\boxed{P_1 = 0}$$
 
 Les deux bits « ?? » du champ Id sur le DRS2 valent donc 0 et 0.
 
-Les bits de parité recalculés à la réception (P0 = 0 et P1 = 0) sont identiques à ceux de l'identifiant émis : **aucune erreur n'est détectée, l'identifiant a été transmis correctement.** Ce contrôle ne protège que l'identifiant, les données étant vérifiées par le checksum, et il ne détecte pas deux erreurs qui se compensent dans un même groupe de bits.
+Les valeurs recalculées à la réception (P0 = 0 et P1 = 0) concordent avec les valeurs attendues. **Le contrôle de parité ne détecte aucune erreur sur l'identifiant.** Il ne garantit pas que l'identifiant est exact. Par exemple, si id0 et id2 s'inversent ensemble, P0 reste inchangé et ces bits n'interviennent pas dans P1. La parité de l'identifiant ne contrôle pas les octets SoH et SoC.
 
 > [!PIEGE]
 > Oublier la barre sur P1 donne P1 = 1 et conduit à conclure, à tort, à une erreur de transmission.
@@ -855,7 +861,7 @@ Les bits de parité recalculés à la réception (P0 = 0 et P1 = 0) sont identiq
 
 Le serveur central décide, au terminus, de recharger ou non le véhicule selon son retard et l'énergie de ses batteries. On écrit l'équation logique de cette décision, puis on complète le programme correspondant à l'algorigramme du DTS4.
 
-**Rappel de cours.** En logique, « & » (ou ·) note le **ET**, « + » le **OU**, la barre le **NON** ; le ET est prioritaire sur le OU. Une comparaison (A < B) est une variable booléenne qui vaut 1 si elle est vraie. Dans un algorigramme, un rectangle est une action, un losange un test ; une boucle « Tant que condition Faire » répète son corps tant que la condition, testée avant chaque passage, est vraie.
+**Rappel de cours.** En logique, « & » (ou ·) note le **ET**, « + » le **OU**, la barre le **NON** ; le ET est prioritaire sur le OU. Une comparaison (A < B) est une expression booléenne qui vaut 1 si elle est vraie et 0 sinon. Dans un algorigramme, un rectangle est une action, un losange un test ; une boucle « Tant que condition Faire » répète son corps tant que la condition, testée avant chaque passage, est vraie.
 
 ### QC.1
 
@@ -937,18 +943,18 @@ Le programme exécute alors la ligne 13, stopperCharge(idTram) : **le chauffeur 
 - Sociétal : 205 274 personnes de plus début août, 81 % des touristes en voiture ; quatrième parc relais au sud-ouest, sur le flux de 30 000 véhicules par jour.
 - Écologique : 876 000 km en 12 ans, 1 352,5 t de CO₂e en diesel contre 213,7 t en VEB, soit 1 139 t évitées (84 %).
 - Économique : environ 21 900 voyageurs par jour, environ 3,45 € par voyageur en tramway contre 2,95 € en Trambus, près de 4 millions d'euros par an.
-- Énergie : 61 allers-retours le vendredi, 8 par véhicule, 740 kWh nécessaires (15 batteries) contre 150 kWh logeables (3 batteries) ; 41,7 kWh apportés par biberonnage pour 47 kWh consommés par trajet ; 64,7 kWh restants après 8 allers-retours.
+- Énergie : 61 allers-retours le vendredi, 8 retenus par véhicule pour le dimensionnement, 740 kWh nécessaires (15 batteries) contre 150 kWh logeables (3 batteries) ; 41,7 kWh apportés par biberonnage pour 47 kWh consommés par trajet ; 64,7 kWh restants après 8 allers-retours.
 - Borne : G = G1, P ≈ 2 590 N (5,2 cm), d = 670 mm (33,5 mm sur le dessin), M ≈ 1 735 N·m, liaison encastrement.
 - SIN : acquérir, adapter, traiter, communiquer ; 4,8 V sous 400 A ; quantum de 1,22 mV soit 102 mA ; trame de 64 bits, 64 ms, 192 ms pour trois blocs ; identifiant (101011)₂, SoH = 75 %, SoC = 50 %, P0 = 0 et P1 = 0 ; arrêt de la charge en cas de retard dès que l'énergie suffit.
 
 **Méthodes à retenir.**
 
-- Toute conclusion compare un résultat chiffré à une exigence (cahier des charges, besoin, capacité) et tranche nettement.
+- Pour vérifier une exigence chiffrée, comparer le résultat à la valeur demandée et conclure sur le respect du cahier des charges.
 - Dimensionner dans le cas le plus défavorable, arrondir vers le haut ce qui est nécessaire et vers le bas ce qui tient dans une place donnée.
 - Écrire un bilan énergétique complet (stock, consommations, apports) et vérifier qu'il reste dans les bornes physiques à chaque étape.
-- En liaison série, retirer start et stop puis inverser l'ordre des bits avant toute conversion.
+- Pour les octets de cette trame LIN, retirer les bits de start et de stop, puis réécrire les bits utiles du poids fort au poids faible. Écarter les bits de parité pour lire l'identifiant.
 - Traduire un cahier des charges en équation logique mot à mot : « et », « ou », « ne pas », « en moyenne », « plus de ».
 
 **Prérequis à revoir.** Conversions d'unités d'énergie et de masse ; E = P × Δt ; poids, échelle de représentation des forces, moment d'une force et liaisons usuelles ; chaîne d'information et nature des signaux ; quantum d'un CAN ; binaire, hexadécimal et OU exclusif ; structures algorithmiques Si et Tant que.
 
-**Questions transposables.** Le bilan énergétique avec recharge partielle (Q4.6 à Q4.8) se retrouve dans tous les sujets de véhicules électriques ; le quantum d'une chaîne capteur et CAN (QA.2, QA.3), la durée d'une trame série (QB.1, QB.2) et le décodage poids faible en tête (QB.4) sont des classiques de l'enseignement SIN ; le choix d'une liaison d'après les actions à transmettre (Q5.4) revient dans tous les problèmes de statique.
+**Questions transposables.** Le bilan énergétique avec recharge partielle (Q4.6 à Q4.8) peut se retrouver dans d'autres sujets sur les véhicules électriques ; le quantum d'une chaîne capteur et CAN (QA.2, QA.3), la durée d'une trame série (QB.1, QB.2) et le décodage poids faible en tête (QB.4) sont des classiques de l'enseignement SIN ; le choix d'une liaison d'après les actions à transmettre (Q5.4) se transpose à d'autres problèmes de statique.
