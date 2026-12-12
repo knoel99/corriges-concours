@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cinquième épreuve d’admissibilité du concours interne, voie Orient, section Maghreb et Moyen-Orient : 3 heures, coefficient 2. À la reprise des cours du Centre de langue française de Téhéran, l’adjoint du conseiller de coopération et d’action culturelle prépare deux textes en persan : l’allocution du conseiller aux apprenants et à leurs enseignants, en 500 mots au plus, puis, à la demande de l’ambassadeur, un communiqué de presse publiable sur le compte Instagram de l’ambassade de France en Iran, en 100 mots au plus.
@@ -15,27 +17,27 @@ Cinquième épreuve d’admissibilité du concours interne, voie Orient, section
 ### Q1
 #### Solution
 
-زبان آموزان عزیز، استادان گرامی،
+زبان‌آموزان عزیز، استادان گرامی،
 
-خوشحالم که امروز، با آغاز دوبارهٔ کلاس های مرکز زبان فرانسهٔ تهران، در جمع شما هستم. از سوی سفارت فرانسه در ایران به همگی خوشامد می گویم. برای کسی که تازه فرانسه می آموزد، گاه دشوارترین کار گفتن همان جملهٔ اول است. از شما استادان سپاسگزارم که به او فرصت می دهید واژهٔ مناسب را پیدا کند و حرفش را به پایان برساند.
+خوشحالم که امروز، با آغاز دوبارهٔ کلاس‌های مرکز زبان فرانسهٔ تهران، در جمع شما هستم. از سوی سفارت فرانسه در ایران به همگی خوشامد می‌گویم. برای کسی که تازه فرانسه می‌آموزد، گاه دشوارترین کار گفتن همان جملهٔ اول است. از شما استادان سپاسگزارم که به او فرصت می‌دهید واژهٔ مناسب را پیدا کند و حرفش را به پایان برساند.
 
-بیش از بیست سال است که این مرکز در قلب تهران میزبان دوستداران زبان فرانسه است. اینجا فقط شاگردان نیستند که از یکدیگر می آموزند. دوره های تربیت مدرس نیز فرصتی است تا شما استادان تجربهٔ کلاس خود را با همکارانتان در میان بگذارید.
+بیش از بیست سال است که این مرکز در قلب تهران میزبان دوستداران زبان فرانسه است. اینجا فقط شاگردان نیستند که از یکدیگر می‌آموزند. دوره‌های تربیت مدرس نیز فرصتی است تا شما استادان تجربهٔ کلاس خود را با همکارانتان در میان بگذارید.
 
-از شما زبان آموزان دعوت می کنم سری به کتابخانهٔ مرکز بزنید. از میان بیش از بیست و پنج هزار عنوان آن، داستانی به سلیقهٔ خود انتخاب کنید. کدام جملهٔ آن را دلتان می خواهد به فارسی برگردانید؟ شاید فردا هم بیتی فارسی را برای دوستی در کبک یا مراکش به فرانسه بازگو کنید. بیش از سیصد میلیون نفر در پنج قاره به زبان فرانسه سخن می گویند. ارزش این زبان مشترک در همین است: هم می توانیم قصهٔ دیگران را بشنویم و هم قصهٔ خود را بگوییم.
+از شما زبان‌آموزان دعوت می‌کنم سری به کتابخانهٔ مرکز بزنید. از میان بیش از بیست و پنج هزار عنوان آن، داستانی به سلیقهٔ خود انتخاب کنید. کدام جملهٔ آن را دلتان می‌خواهد به فارسی برگردانید؟ شاید فردا هم بیتی فارسی را برای دوستی در کبک یا مراکش به فرانسه بازگو کنید. بیش از سیصد میلیون نفر در پنج قاره به زبان فرانسه سخن می‌گویند. ارزش این زبان مشترک در همین است: هم می‌توانیم قصهٔ دیگران را بشنویم و هم قصهٔ خود را بگوییم.
 
 اگر قصد ادامهٔ تحصیل در فرانسه را دارید، همکاران ما در کامپوس فرانس ایران آمادهٔ راهنمایی شما هستند. حتی اگر در دانشگاه به انگلیسی درس بخوانید، دانستن فرانسه برای پرسیدن نشانی یا آشنایی با همسایه به کارتان خواهد آمد.
 
-امیدوارم در پایان این دوره از گفتن همان جمله ای که امروز دشوار به نظر می رسد لذت ببرید. از همهٔ شما سپاسگزارم.
+امیدوارم در پایان این دوره از گفتن همان جمله‌ای که امروز دشوار به نظر می‌رسد لذت ببرید. از همهٔ شما سپاسگزارم.
 
 ## Communiqué de presse de l’ambassade pour Instagram
 
 ### Q2
 #### Solution
 
-**از سرگیری کلاس های مرکز زبان فرانسهٔ تهران**
+**از سرگیری کلاس‌های مرکز زبان فرانسهٔ تهران**
 
-سفارت فرانسه در ایران به زبان آموزان و مدرسان مرکز خوشامد می گوید. این مرکز هر سال با برگزاری کلاس ها و کارگاه های حضوری و آنلاین در سطوح مختلف، میزبان بیش از چهار هزار زبان آموز است. آزمون های رسمی DELF و DALF نیز در همین مرکز برگزار می شود. برای آشنایی با دوره ها و آزمون ها به وبگاه مرکز مراجعه کنید: www.clf-teh.org
+سفارت فرانسه در ایران به زبان‌آموزان و مدرسان مرکز خوشامد می‌گوید. این مرکز هر سال با برگزاری کلاس‌ها و کارگاه‌های حضوری و آنلاین در سطوح مختلف، میزبان بیش از چهار هزار زبان‌آموز است. آزمون‌های رسمی DELF و DALF نیز در همین مرکز برگزار می‌شود. برای آشنایی با دوره‌ها و آزمون‌ها به وبگاه مرکز مراجعه کنید: www.clf-teh.org
 
 ## Bilan
 
-L’allocution remercie les enseignants et invite les apprenants à faire circuler les récits entre le français et le persan. Le communiqué annonce la reprise, présente l’offre du Centre et indique où se renseigner. **Allocution : 262 mots ; communiqué : 73 mots, titre et adresse du site compris**, par comptage des groupes séparés par des espaces.
+L’allocution remercie les enseignants et invite les apprenants à faire circuler les récits entre le français et le persan. Le communiqué annonce la reprise, présente l’offre du Centre et indique où se renseigner. Par comptage des groupes séparés par des espaces, **l’allocution compte 248 mots**, salutation comprise, et **le communiqué 63 mots**, titre et adresse du site compris.
