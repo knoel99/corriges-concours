@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-L’épreuve dure quatre heures et comporte quatre exercices indépendants et obligatoires, chacun sur cinq points. La calculatrice en mode examen ou sans mémoire est autorisée. Les exercices portent, dans l’ordre, sur une fonction exponentielle et un calcul d’aire, la géométrie dans l’espace, les probabilités et une suite récurrente.
+L’épreuve dure quatre heures et comporte quatre exercices indépendants et obligatoires, chacun sur cinq points. La calculatrice en mode examen ou sans mémoire est autorisée. Les exercices portent, dans l’ordre, sur une fonction faisant intervenir l’exponentielle et un calcul d’aire, la géométrie dans l’espace, les probabilités et une suite récurrente.
 
 ## Exercice 1 — Partie A · Étude de la fonction $f$
 
@@ -70,10 +72,15 @@ L’exponentielle est strictement positive, donc $f''(x)$ a le signe de $x-2$. L
 
 D’après le signe de $f''$, la fonction $f'$ décroît strictement jusqu’à $2$, puis croît strictement.
 
-| $x$ | $-\infty$ | | $2$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| $f''(x)$ | | $-$ | $0$ | $+$ | |
-| $f'(x)$ | | $\searrow$ | $2-\mathrm{e}^{-2}$ | $\nearrow$ | |
+$$
+\begin{array}{c|ccccc}
+x & -\infty & & 2 & & +\infty \\
+\hline
+f''(x) & & - & 0 & + & \\
+\hline
+f'(x) & & \searrow & 2-\mathrm{e}^{-2} & \nearrow & {}
+\end{array}
+$$
 
 En évaluant $f'$ en $2$, on obtient **le minimum $2-\mathrm{e}^{-2}$**.
 
@@ -398,9 +405,13 @@ $$\boxed{P(X=4)\approx 0{,}0006}$$
 
 #### Solution
 
-| $n$ | 0 | 1 | 2 | 3 | 4 | 5 |
-| --- | --- | --- | --- | --- | --- | --- |
-| $u_n$ | 0 | $\frac12$ | $\frac12$ | $\frac38$ | $\frac14$ | $\frac{5}{32}$ |
+$$
+\begin{array}{c|cccccc}
+n & 0 & 1 & 2 & 3 & 4 & 5 \\
+\hline
+u_n & 0 & \frac12 & \frac12 & \frac38 & \frac14 & \frac{5}{32}
+\end{array}
+$$
 
 ### Q27
 
