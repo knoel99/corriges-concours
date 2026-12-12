@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-L’épreuve d’arts plastiques dure 3 h 30. Dans la première partie obligatoire, notée sur 12 points, le candidat analyse au moins deux œuvres de l’annexe 1 et élargit sa réflexion sur la théâtralisation du réel à d’autres œuvres. Pour la deuxième partie, notée sur 8 points, il indique sur sa copie le sujet qu’il choisit entre A et B. Les deux choix font ici l’objet de propositions distinctes.
+L’épreuve d’arts plastiques dure 3 h 30. Dans la première partie obligatoire, notée sur 12 points, le candidat analyse au moins deux œuvres de l’annexe 1 et élargit sa réflexion sur la théâtralisation du réel à d’autres œuvres. Pour la deuxième partie, notée sur 8 points, il indique sur sa copie le sujet qu’il choisit entre A et B. Dans les deux cas, la rédaction tient en une à deux pages. Pour le sujet B, quelques schémas et croquis accompagnent obligatoirement la note d’intention. Les deux choix font ici l’objet de propositions distinctes.
 
 *Première partie — Documenter ou augmenter le réel*
 
@@ -16,7 +18,7 @@ Dans la vue de Toulon de Joseph Vernet, le regard traverse une terrasse animée 
 
 * * *
 
-Dans *La Ville et la rade de Toulon, deuxième vue, le port de Toulon, vue du mont Faron* (1755), Vernet peint à l’huile sur une toile de 160 × 260 cm. Au premier plan, les cavaliers et les promeneurs animent la terrasse. À gauche, une façade et un arbre, à droite, la fontaine et un arbre élancé encadrent l’ouverture sur le lointain. Le regard passe du sol ombragé à une étendue de terres, puis à la rade plus claire où se distinguent les mâts des navires. Le grand format horizontal permet de tenir ensemble cette succession de plans et l’ampleur du site. Les éléments latéraux jouent le rôle de coulisses, et la terrasse devient une scène de premier plan depuis laquelle le port se découvre. Le tableau apporte des repères sur la configuration de Toulon. La disproportion entre les petites silhouettes des navires et les figures plus présentes de la terrasse indique aussi ce que le peintre choisit de placer au plus près du regard.
+Vernet peint *La Ville et la rade de Toulon, deuxième vue, le port de Toulon, vue du mont Faron* à l’huile sur toile. Selon le Louvre, l’œuvre est datée de 1756 et mesure 165 × 263 cm (1755 et 160 × 260 cm dans la légende du document 1). Au premier plan, les cavaliers et les promeneurs animent la terrasse. À gauche, une façade et un arbre, à droite, la fontaine et un arbre élancé encadrent l’ouverture sur le lointain. Le regard passe du sol ombragé à une étendue de terres, puis à la rade plus claire où se distinguent les mâts des navires. Le grand format horizontal permet de tenir ensemble cette succession de plans et l’ampleur du site. Les éléments latéraux jouent le rôle de coulisses, et la terrasse devient une scène de premier plan depuis laquelle le port se découvre. Le tableau apporte des repères sur la configuration de Toulon. La disproportion entre les petites silhouettes des navires et les figures plus présentes de la terrasse indique aussi ce que le peintre choisit de placer au plus près du regard.
 
 Chez Eugène Delacroix, le rapprochement de deux œuvres rend ce travail de composition particulièrement lisible. Dans *Une cour à Tanger* (1832), une aquarelle et mine de plomb sur papier de 20 × 29 cm, les lignes des galeries, les portes et les aplats légers de couleur donnent la mesure d’une cour peu peuplée. Dans *Noces juives dans le Maroc* (1839), une huile sur toile de 105 × 140 cm, les galeries sombres de part et d’autre encadrent un mur clair. Les figures assises entourent une aire dégagée où se détache, à gauche du centre, une figure qui lève le bras. Des silhouettes regardent aussi depuis les galeries. Le changement d’échelle et la distribution des corps font de l’architecture le lieu d’une action. Vernet étend le regard de la terrasse vers l’horizon. Delacroix le fait converger des galeries et des groupes de figures vers l’espace partagé de la fête. L’aquarelle conserve la trace d’une attention au lieu, et la toile fait éprouver la disposition des participants à une cérémonie. Cette organisation porte le point de vue d’un peintre et donne un éclairage situé sur la scène qu’il représente.
 
@@ -74,13 +76,56 @@ Je propose de construire cette exposition autour de *Fagot de clarinettes* d’A
 
 En entrant, le visiteur trouve une station d’écoute facultative dans une alcôve. Au casque, une séquence brève fait entendre le souffle, quelques bruits de clés et une note tenue, enregistrés par une clarinettiste sur son propre instrument. Les trois sons sont séparés par des pauses, afin que l’on puisse les distinguer. Un panneau signale la provenance de l’enregistrement et donne une courte description écrite de chaque événement sonore. À l’issue de l’écoute, on franchit un seuil qui atténue les bruits de passage et l’on accède à la salle de la sculpture. Le souvenir du son prépare à remarquer les éléments qui le produisent dans un instrument, désormais pris dans l’assemblage.
 
+*Plan du parcours, sans échelle.* Les flèches indiquent les déplacements possibles. Le trajet direct permet de voir la sculpture sans passer par les alcôves.
+
+```text
+           ┌────────────────────────┐
+           │          Banc          │
+           │    ┌──────→───────┐    │
+┌──────────┤    ↑  ┌───────┐   ↓    ├──────────┐
+│  Casque  │    │  │Vitrine│   │    │  Casque  │
+│   Solo   │    │  └───────┘   │    │ Ensemble │
+│    ↕     │    │              │    │    ↕     │
+ ────┴──────────┴───────↔──────┴─────────┴─────→
+└──────────┴────────────────────────┴──────────┘
+  Entrée                                 Sortie
+```
+
 * * *
 
 Dans la salle centrale, je place l’original sur un socle dans une vitrine autoportante, avec un dégagement tout autour pour permettre plusieurs points de vue. La stabilité du support et les conditions de lumière seront réglées avec l’équipe de conservation selon les prescriptions du prêteur. Je souhaite un éclairage latéral doux, fixé au bâtiment, qui rende lisible le relief des clés et mette en évidence les ouvertures des pavillons. Un cartel mural indique l’auteur, le titre, la date, les matériaux et les dimensions. Le visiteur peut comparer de biais la répartition des différents pavillons, puis prendre du recul pour saisir la masse d’ensemble. Un banc offre un temps d’arrêt. Les casques et les équipements d’écoute se trouvent dans les alcôves, sur des supports indépendants. La salle centrale est ainsi réservée à l’observation de l’original.
 
+*Croquis de la vitrine, vue de face.* Les cercles repèrent les pavillons aux extrémités opposées du bloc. Les traits courts évoquent les clés.
+
+```text
+                              Lumière latérale
+                                ╱
+                              ↙
+        ┌─────────────────────┐
+        │                     │
+        │    ○══╪══╪═════     │
+        │     ═══╪═══╪══○     │
+        │     ○═══╪══╪═══     │
+        │    ═══╪══╪═════○    │
+        │  ┌───────────────┐  │
+        │  │               │  │
+        │  │     Socle     │  │
+        │  │               │  │
+────────┴──┴───────────────┴──┴─────────
+```
+
 * * *
 
-Dans une seconde alcôve, à la sortie, une composition stéréophonique au casque rapproche plusieurs pistes de clarinette spécialement enregistrées. Une note tenue à gauche et de brèves réponses à droite font d’abord percevoir des sources distinctes. Puis la superposition resserre l’écoute, en écho à l’empilement des instruments. Une frise lisible indique où et quand les sons entrent, se répondent et se recouvrent. Elle accompagne l’écoute et offre un accès au déroulement de la pièce sonore par la lecture. Les stations sont utilisables assis et leur volume est limité. Un parcours de plain-pied mène directement à la sculpture et à la sortie pour les visiteurs qui souhaitent se passer des casques. Avant l’ouverture, l’équipe vérifiera l’accessibilité du déplacement autour de la vitrine et l’isolation entre les espaces d’écoute et la salle centrale.
+Dans une seconde alcôve, à la sortie, une composition stéréophonique au casque rapproche plusieurs pistes de clarinette spécialement enregistrées. Une note tenue à gauche et de brèves réponses à droite font d’abord percevoir des sources distinctes. Puis la superposition resserre l’écoute, en écho à l’empilement des instruments. Une frise lisible indique où et quand les sons entrent, se répondent et se recouvrent. Elle accompagne l’écoute et offre un accès au déroulement de la pièce sonore par la lecture. Le public peut utiliser les stations en position assise et le volume des casques est limité. Un parcours de plain-pied mène directement à la sculpture et à la sortie pour les visiteurs qui souhaitent se passer des casques. Avant l’ouverture, l’équipe vérifiera l’accessibilité du déplacement autour de la vitrine et l’isolation entre les espaces d’écoute et la salle centrale.
+
+*Extrait de la frise d’écoute.* La longueur des traits indique la durée des sons. Quand les traits se superposent, les deux pistes se font entendre ensemble.
+
+```text
+            Dialogue       Superposition
+Gauche   ━━━━━━━━━         ━━━━━━━━━━━━━
+Droite              ━  ━     ━━  ━━ ━━━
+         ──────────────────────────────→ Temps
+```
 
 * * *
 
