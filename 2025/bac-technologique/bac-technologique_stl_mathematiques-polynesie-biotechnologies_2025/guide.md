@@ -1,25 +1,27 @@
-# Bac technologique STL — Mathématiques — Polynésie Biotechnologies 2025 · Corrigé guidé
+# Bac technologique STL — Biochimie, biologie et biotechnologies — Polynésie 2025 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve d'enseignement de spécialité du baccalauréat technologique STL, option Biochimie, Biologie et Biotechnologies, session 2025 (durée 3 h, calculatrice autorisée, 20 questions, compétences C1 à C6). Le sujet, « L'EPO : entre indications médicales et dérives sportives », suit une protéine de référence des biomédicaments, l'érythropoïétine, du banc de PCR à la controverse du dopage.
+Épreuve de spécialité « Biochimie, biologie et biotechnologies » du baccalauréat technologique STL, session 2025 (durée 3 h, calculatrice autorisée, 20 questions, compétences C1 à C6). Le sujet, « L'EPO : entre indications médicales et dérives sportives », suit une protéine de référence des biomédicaments, l'érythropoïétine, du banc de PCR à la controverse du dopage.
 
 **Découpage et notions mobilisées** :
 
 - **Partie I — Questionnement scientifique et technologique (Q1–Q19, 2 h 30 indicatives)**, en quatre blocs pour la production (1.1 amplification PCR et calculs de températures ; 1.2 clonage dans le pcDNA3.1+ ; 1.3 production par cellules CHO et sélection ; 1.4 effets physiologiques des injections), puis deux blocs pour la détection (2.1 dosage ELISA et exploitation d'une courbe d'étalonnage ; 2.2 focalisation isoélectrique et notion de pH isoélectrique) ;
 - **Partie II — Question de synthèse (Q20, 30 min)** : évolution des modes de production des biomédicaments depuis le scandale de l'hormone de croissance extractive jusqu'à la bioproduction en bioréacteur, et obstacles rencontrés.
 
-**Difficulté et gestion du temps** : 3 h pour 20 questions, avec deux grands calculs (Q2, Q15) et deux calculs courts (Q7, Q10) qui rapportent des points rapides. Les questions d'analyse (Q4, Q11–Q13, Q19) exigent de citer le document **et** de conclure : ne pas se contenter de décrire la courbe. La question de synthèse (Q20, compétence C5, 5 points) réclame une rédaction structurée en trois temps + obstacles : la préparer au brouillon en dix lignes. **Questions abordables à ne pas manquer** : Q1–Q3 (démarche guidée par les formules), Q5 (lecture de la légende du document 3), Q7–Q8, Q10, Q13–Q15, Q18 (raisonnement déductif à partir du document 6).
-
-**Limite de la source** : le sujet a été extrait en texte ; les documents 2 (électrophorégramme), 3 (carte du plasmide), 4 (graphique des effets de l'EPO), 5 (courbe d'étalonnage) et 6 (profil FIE) sont des images. Pour ces questions, la méthode est donnée et la réponse déduite des données textuelles et de la lecture attendue du document ; les valeurs lues sur graphique sont signalées comme telles.
+**Difficulté et gestion du temps** : 3 h pour 20 questions, avec deux grands calculs (Q2, Q15) et deux calculs courts (Q7, Q10) qui rapportent des points rapides. Les questions d'analyse (Q4, Q11–Q13, Q19) exigent de citer le document **et** de conclure : ne pas se contenter de décrire la courbe. La Q20 mobilise, comme la Q9, la compétence C5 (5 points au total). Préparer au brouillon un plan qui distingue les évolutions et les obstacles. **Questions abordables à ne pas manquer** : Q1–Q3 (démarche guidée par les formules), Q5 (lecture de la légende du document 3), Q7–Q8, Q10, Q13–Q15, Q18 (raisonnement déductif à partir du document 6).
 
 ## Partie I — Questionnement scientifique et technologique
 
-Cette partie suit le fil de la production d'un biomédicament : amplification du gène, clonage, expression dans des cellules de mammifères, effets de la protéine, puis détection du détournement sportif. **Rappels de cours** : la PCR amplifie une séquence d'ADN à l'aide d'un couple d'amorces complémentaires des deux brins, orientés tête-bêche (leurs 3' pointent l'un vers l'autre) ; la température d'hybridation se règle quelques degrés sous la plus basse température de fusion du couple. Un vecteur de clonage réunit une origine de réplication, des gènes de sélection et un promoteur adapté à la cellule hôte d'expression. Une protéine recombinante se produit en faisant d'abord proliférer le vecteur chez une bactérie, puis en l'exprimant dans une cellule eucaryote. Enfin, une protéine sécrétée subit des modifications post-traductionnelles (glycosylation) qui créent des isoformes de charges différentes, séparables par électrophorèse.
+Cette partie suit le fil de la production d'un biomédicament : amplification du gène, clonage, expression dans des cellules de mammifères, effets de la protéine, puis détection du détournement sportif. **Rappels de cours** : la PCR amplifie une séquence d'ADN à l'aide d'un couple d'amorces complémentaires des deux brins, orientés tête-bêche (leurs 3' pointent l'un vers l'autre) ; la température d'hybridation se règle quelques degrés sous la plus basse température de fusion du couple. Dans le cas de la rh-EPO, le plasmide sert au clonage chez la bactérie et à l'expression du gène dans des cellules de mammifères. Les modifications de l'EPO après sa synthèse créent des isoformes de charges différentes, séparables par électrophorèse.
+
+**1. — Production d'EPO recombinante et utilisation thérapeutique**
 
 **1.1 — Amplification de la séquence codante de l'EPO humaine**
 
@@ -28,30 +30,27 @@ Cette partie suit le fil de la production d'un biomédicament : amplification du
 > Chercher où s'hybride chaque amorce : une amorce ne se fixe que sur un segment **complémentaire** d'un des deux brins. Comparer la séquence de l'amorce sens aux premiers nucléotides du brin codant.
 
 > [!INDICATION]
-> Les brins d'ADN sont antiparallèles : une amorce hybridee sur un brin pointe son 3' dans le sens opposé à ce brin. Les deux 3' doivent délimiter le fragment amplifié.
+> Repérer le sens de lecture de chaque brin. Comment placer une amorce pour qu'elle soit antiparallèle au brin auquel elle s'hybride ?
 
 #### Solution
 
-L'amorce sens (5'-ATGGGGGTGCGCGTCCCAC-3') est **identique aux 19 premiers nucléotides du brin codant** (extrait du document 1 : ATGGGGGTGCGCGTCCCACG…). Une amorce ne s'hybride pas sur un brin dont elle est identique : elle se fixe sur le **brin complémentaire** (brin matrice), en face de ces 19 nucléotides, à l'**extrémité 5' de la séquence codante**.
+L'amorce sens (5'-ATGGGGGTGCGCGTCCCAC-3') est **identique aux 19 premiers nucléotides du brin codant** (document 1). Elle se fixe donc sur le **brin complémentaire** (brin matrice), en face de ces 19 nucléotides, à l'**extrémité 5' de la séquence codante**.
 
-L'amorce anti-sens (5'-CCACCGCCATCCGCCCGC-3') est **complémentaire d'un segment du brin codant** situé au voisinage de l'**extrémité 3'** de la séquence codante : elle s'hybride donc sur le **brin codant**.
+L'amorce anti-sens (5'-CCACCGCCATCCGCCCGC-3') est **complémentaire d'un segment du brin codant** situé au voisinage de l'**extrémité 3'** du fragment à amplifier : elle s'hybride donc sur le **brin codant**.
 
 Les deux amorces sont orientées **tête-bêche** et leurs extrémités 3' pointent **l'une vers l'autre**, vers l'intérieur de la séquence à amplifier — l'ADN polymérase n'allongeant une amorce qu'à partir de son 3'.
 
 Schéma simplifié (positions et orientations) :
 
 ```text
-                 amorce sens (5'→3')                      amorce anti-sens (5'→3')
-                5'-ATGGGGGTGCGCGTCCCAC-3'                 5'-CCACCGCCATCCGCCCGC-3'
-                    hybride sur le brin                      hybride sur le brin
-                    complémentaire                           codant
-                         ↓                                        ↓
-brin codant        5' ═ ATGGGGGTGCGCGTCCCACG ═════ séquence codante EPO (742 pb amplifiées) ═══ ...GGTGGCGGTAGGCGGGCG... ═ 3'
-brin complément.   3' ═ TACCCCCACGCGCAGGGTGC ════════════════════════════════════════════════════════ ...CCACCGCCATCCGCCCGC... ═ 5'
-                        3' de l'amorce sens →  (vers la droite)           (vers la gauche)  ← 3' de l'amorce anti-sens
+Brin codant          5' ───────────────────────────── 3'
+Amorce anti-sens                            3' ←───── 5'
+
+Amorce sens          5' ─────→ 3'
+Brin complémentaire  3' ───────────────────────────── 5'
 ```
 
-Les extrémités 3' des deux amorces délimitent le fragment amplifié de 742 paires de bases.
+Les extrémités **5'** des amorces marquent les limites du fragment amplifié de 742 paires de bases, amorces comprises.
 
 > [!METHODE]
 > Pour placer un couple d'amorces : trouver la séquence identique (amorce sens, hybride sur le brin matrice) et la séquence complémentaire (amorce anti-sens, hybride sur le brin codant), puis vérifier que les deux 3' se font face.
@@ -73,7 +72,7 @@ $$T_m = 2 \times 5 + 4 \times 14 = 10 + 56$$
 
 $$\boxed{T_m(\text{amorce sens}) = 66\ \text{°C}}$$
 
-La valeur est cohérente avec la donnée du sujet : $T_m(\text{amorce anti-sens}) = 66\ \text{°C}$ — les deux amorces ont le même contenu en bases A/T d'une part, C/G d'autre part.
+La valeur est cohérente avec la donnée du sujet : $T_m(\text{amorce anti-sens}) = 66\ \text{°C}$. Les compositions diffèrent pourtant, avec 5 bases A ou T et 14 bases C ou G pour l'amorce sens, contre 3 et 15 pour l'amorce anti-sens.
 
 > [!PIEGE]
 > Écrire la séquence d'une amorce dans le mauvais sens ou compter dans l'autre amorce : la question porte uniquement sur l'amorce **sens** ; compter posément, base par base.
@@ -100,18 +99,18 @@ $$\boxed{T_h = 61\ \text{°C}}$$
 
 ### Q4
 > [!INDICATION]
-> Se demander ce que chaque puits est censé montrer : le puits 2 est un **témoin négatif** (sans ADN), le puits 3 contient le produit. Que prouve une absence de bande dans le témoin ? Que prouve une bande unique à la taille attendue ?
+> Quel résultat attend-on dans le témoin sans ADN du puits 2 ? Comparer ensuite la position des bandes du puits 3 au marqueur de taille du puits 1.
 
 #### Solution
 
-**Puits 2 (contrôle de spécificité, amplification sans ADN)** : aucune bande n'est observée. Sans ADN matrice, la polymérase ne peut rien synthétiser ; l'absence de bande montre que les réactifs ne sont pas contaminés par de l'ADN parasite et que tout signal observé ailleurs provient bien d'une amplification. Le contrôle est valide.
+Le **puits 2**, témoin négatif sans ADN, ne présente aucune bande. On ne détecte donc pas de contamination par de l'ADN amplifiable. Le contrôle est valide.
 
-**Puits 3 (produits d'amplification)** : une bande unique est observée à environ 742 paires de bases, taille attendue du produit d'amplification (donnée du sujet). L'absence de bandes supplémentaires (produits non spécifiques, amorces-dimères) et la correspondance de la taille prouvent que l'amplification est **spécifique et efficace**.
+Dans le **puits 3** (produits d'amplification), on observe une seule bande nette, légèrement en dessous du repère de 750 pb du puits 1 (document 2). Sa position est compatible avec les 742 pb attendues.
 
-$$\boxed{\text{L'amplification par PCR est spécifique et efficace : bande unique à } 742\ \text{pb, témoin négatif propre.}}$$
+**L'amplification est efficace et paraît spécifique à la résolution du gel.** La taille seule ne permet pas d'identifier la séquence avec certitude.
 
-> [!JURY]
-> Une question d'analyse (C3) attend une interprétation appuyée sur le document et une conclusion explicite : le témoin valide l'expérience, la taille lue valide la spécificité. Décrire la bande sans conclure rapporte peu.
+> [!METHODE]
+> Distinguer ce que montre le marqueur de taille de ce que vérifie le témoin négatif, puis conclure sur l'efficacité de l'amplification.
 
 **1.2 — Clonage des produits d'amplification contenant la séquence codante de l'EPO**
 
@@ -121,67 +120,58 @@ $$\boxed{\text{L'amplification par PCR est spécifique et efficace : bande uniqu
 
 #### Solution
 
-Trois caractéristiques suffisent (la question en demande trois, on peut en citer davantage) :
+Trois caractéristiques du plasmide pcDNA3.1+ (document 3) facilitent le clonage dans les bactéries.
 
 1. **Le site multi-clonage (MCS)** contient plusieurs sites de restriction, dont BamH I et EcoR I : il permet d'insérer la séquence codante de l'EPO préalablement digérée par les mêmes enzymes, avec des extrémités compatibles.
 2. **Le gène de résistance AmpR** permet de sélectionner sur milieu à l'ampicilline les seules bactéries transformées par le plasmide (étape de production du plasmide recombiné).
-3. **Le gène de résistance NeoR** permet de sélectionner sur milieu à la néomycine les cellules CHO transfectées — c'est l'outil de sélection exploité en 1.3.
+3. **L'origine de réplication pUC ori** permet au plasmide de se répliquer dans la bactérie.
 
-Deux atouts supplémentaires : **l'origine de réplication pUC ori** (le plasmide se réplique dans la bactérie, qui amplifie le vecteur) et **le promoteur CMV**, d'origine virale, qui assure une forte expression de la séquence codante placée en aval dans une large gamme de cellules de mammifères, dont les cellules CHO choisies pour la production.
+Pour l'étape suivante, **NeoR** sert à la sélection des cellules CHO transfectées et le **promoteur CMV** permet une forte expression du gène situé en aval dans ces cellules.
 
 > [!METHODE]
 > Devant « identifier les caractéristiques d'un bon vecteur », penser la liste-cadre : origine de réplication (réplication dans l'hôte), gène(s) de sélection (résistances adaptées aux hôtes successifs), promoteur adapté à la cellule d'expression, site de clonage multiple pour l'insertion.
 
 ### Q6
 > [!INDICATION]
-> Dessiner un cercle (plasmide bicénaire) et y placer les cinq éléments de la légende ; l'insert EPO se place dans le MCS, donc après le promoteur CMV.
+> Reprendre la disposition des éléments sur la carte du document 3. Quelle région du plasmide a changé lors du clonage ?
 
 #### Solution
 
-Le plasmide recombiné est le pcDNA3.1+ dans le MCS duquel a été ligaturée la séquence codante de l'EPO (742 pb), entre les sites de restriction utilisés (BamH I et EcoR I) :
+Le plasmide recombiné est le pcDNA3.1+ dont le site de multiclonage (MCS) contient désormais le fragment de 742 pb portant la séquence codante de l'EPO. Le document 3 cite BamH I et EcoR I à titre d'exemples, sans préciser quels sites ont été utilisés.
 
 ```text
-              ~~~~~~~~~~~~~~~~~~~~~~~~~
-           ~~                          ~~
-          (   pUC ori : origine de          )
-          (   réplication                   )
-          (                                 )
-          (   AmpR : résistance à           )
-          (   l'ampicilline                 )
-          (                                 )
-          (   NeoR : résistance à           )
-          (   la néomycine                  )
-          (                                 )
-          (   Promoteur CMV → MCS :         )
-          (   BamH I — séquence codante     )
-          (   EPO (742 pb) — EcoR I         )
-           ~~                          ~~
-              ~~~~~~~~~~~~~~~~~~~~~~~~~
+                       Promoteur CMV
+                   ╭──────────→──────────╮
+          AmpR ────┤                     ├──── MCS avec insert EPO
+                   │      pcDNA3.1+      │     (742 pb)
+       pUC ori ────┤      recombiné      │
+                   ╰──────────┬──────────╯
+                             NeoR
 ```
 
-Légende : plasmide circulaire bicénaire ; l'insert EPO (742 pb) est dans le MCS, **en aval du promoteur CMV**, ce qui garantit son expression dans les cellules CHO ; AmpR sert à la sélection bactérienne, NeoR à celle des cellules transfectées ; pUC ori assure la réplication chez la bactérie.
+Le plasmide est circulaire et son ADN est bicaténaire. L'insert EPO (742 pb) est dans le MCS, **en aval du promoteur CMV**, ce qui permet son expression dans les cellules CHO. AmpR sert à la sélection bactérienne, NeoR à celle des cellules transfectées. pUC ori assure la réplication chez la bactérie.
 
 > [!PIEGE]
-> Dessiner l'insert à un endroit quelconque du cercle : il doit être **dans le MCS, après le promoteur** — sinon il n'est pas exprimé. Légender chaque élément, pas seulement le dessiner.
+> Le MCS doit rester repérable sur la carte après insertion. Vérifier en particulier sa position par rapport au promoteur CMV.
 
 ### Q7
 > [!INDICATION]
-> Le plasmide recombiné est le vecteur entier **plus** l'insert : la taille du pcDNA3.1+ se lit sur la carte du document 3, celle de l'insert est donnée au document 2.
+> La taille du pcDNA3.1+ se lit sur la carte du document 3, celle de l'insert est donnée au document 2. Exprimer les deux longueurs dans la même unité.
 
 #### Solution
 
-La taille du plasmide recombiné est la somme de la taille du vecteur et de celle de l'insert :
+La longueur des fragments retirés lors de la digestion n'est pas précisée. En la négligeant, on obtient l'estimation suivante.
 
-$$\text{taille} = \text{taille du pcDNA3.1+} + \text{taille de l'insert}$$
+$$\text{taille} \approx \text{taille du pcDNA3.1+} + \text{taille de l'insert}$$
 
-La carte du document 3 (image) indique un vecteur d'environ 5 400 pb (5,4 kb). Avec un insert de 742 pb :
+La carte du document 3 indique un vecteur d'environ 5 400 pb (5,4 kb). Avec un insert de 742 pb :
 
-$$\text{taille} = 5\,400 + 742 = 6\,142\ \text{pb}$$
+$$\text{taille} \approx 5\,400 + 742 = 6\,142\ \text{pb}$$
 
 $$\boxed{\text{taille du plasmide recombiné} \approx 6{,}1\ \text{kpb} \approx 6\,100\ \text{paires de bases}}$$
 
 > [!PIEGE]
-> Oublier que la digestion conserve le plasmide entier : on n'ajoute pas 742 pb deux fois, et on ne retire rien — l'insert remplace le petit fragment du MCS découpé, la taille reste « vecteur + insert ».
+> Le fragment de 742 pb ne se compte qu'une fois. La somme donne une valeur approchée, car une partie du MCS peut avoir été retirée.
 
 **1.3 — Production de l'EPO par des cultures de cellules de mammifères**
 
@@ -191,35 +181,35 @@ $$\boxed{\text{taille du plasmide recombiné} \approx 6{,}1\ \text{kpb} \approx 
 
 #### Solution
 
-Les cellules CHO utilisées sont **sensibles à la néomycine** : une cellule non transfectée, dépourvue du gène de résistance NeoR, meurt en présence de l'antibiotique. Seules les cellules qui ont intégré et expriment le plasmide recombiné — qui porte NeoR — survivent et prolifèrent.
+Les cellules CHO utilisées sont **sensibles à la néomycine** : une cellule non transfectée, dépourvue du gène de résistance NeoR, meurt en présence de l'antibiotique. Les cellules transfectées qui expriment le gène NeoR du plasmide résistent à cet antibiotique.
 
-$$\boxed{\text{La néomycine sélectionne les seules cellules CHO transfectées par le plasmide recombiné, donc productrices de rh-EPO.}}$$
+**La néomycine sélectionne les cellules CHO qui expriment NeoR.**
 
-L'intérêt est double : éliminer les cellules non transfectées (enrichissement de la culture en cellules productrices) et maintenir la pression de sélection au fil des divisions — une cellule qui perdrait le plasmide disparaît du milieu.
+Cette sélection enrichit la culture en cellules porteuses du plasmide. La résistance à elle seule ne prouve ni l'intégration du plasmide dans le génome ni la production effective de rh-EPO.
 
 > [!METHODE]
 > Chaque gène de résistance d'un vecteur sert une sélection à une étape précise : ici AmpR pour la bactérie (ampicilline), NeoR pour la cellule de mammifère (néomycine). Savoir l'associer à l'hôte et à l'étape.
 
 ### Q9
 > [!INDICATION]
-> Reprendre l'énoncé dans l'ordre (1.1, 1.2, 1.3) et rédiger la chronologie complète : amplification, digestion, ligation, transformation, production bactérienne, puis transfection et culture des CHO.
+> Suivre le plan des sections 1.1 à 1.3. Pour chaque étape, déterminer ce qui est obtenu et à quoi cela sert dans l'étape suivante.
 
 #### Solution
 
 Récapitulation chronologique de la production de la rh-EPO :
 
-1. **Amplification de la séquence codante de l'EPO par PCR** à partir d'ADN humain, avec le couple d'amorces sens/anti-sens ($T_h = 61\ \text{°C}$) ; contrôle par électrophorèse (bande unique à 742 pb).
-2. **Digestion enzymatique** des produits d'amplification et du plasmide pcDNA3.1+ par les mêmes enzymes de restriction du MCS (BamH I, EcoR I), créant des extrémités compatibles.
+1. **Amplification de la séquence codante de l'EPO par PCR** avec le couple d'amorces sens/anti-sens ($T_h = 61\ \text{°C}$) ; contrôle par électrophorèse (bande compatible avec les 742 pb attendues).
+2. **Choix du plasmide pcDNA3.1+** (Q5) et **digestion enzymatique** du plasmide et des produits d'amplification par les mêmes enzymes de restriction du MCS.
 3. **Ligation** de l'insert EPO dans le MCS du plasmide, en aval du promoteur CMV : obtention du plasmide recombiné.
 4. **Transformation de bactéries** sensibles à l'ampicilline par le plasmide recombiné.
 5. **Culture bactérienne en présence d'ampicilline** : sélection des bactéries transformées et production en grand nombre du plasmide recombiné.
 6. **Extraction et purification du plasmide recombiné** à partir des bactéries.
 7. **Transfection des cellules CHO** sensibles à la néomycine par le plasmide purifié.
-8. **Culture des cellules transfectées en milieu contenant de la néomycine** : sélection des cellules transfectées, qui expriment la séquence codante sous le promoteur CMV et sécrètent la rh-EPO.
+8. **Culture des cellules CHO en présence de néomycine** pour sélectionner les cellules résistantes. Les cellules qui expriment le gène de l'EPO sécrètent la rh-EPO.
 9. **Récolte de la rh-EPO** dans le milieu de culture, puis purification à usage thérapeutique.
 
-> [!JURY]
-> La compétence C5 valorise une synthèse **ordonnée et complète** : une liste numérotée qui reprend chaque étape de l'énoncé avec l'outil utilisé (enzyme, antibiotique, cellule) répond à la question ; un paragraphe narratif qui saute des étapes en perd.
+> [!METHODE]
+> Dans la synthèse, distinguer ce que produisent les bactéries de ce que produisent les cellules CHO.
 
 **1.4 — Effets de l'injection d'EPO chez l'être humain**
 
@@ -250,16 +240,16 @@ $$\boxed{C_{28} \approx 4{,}95 \times 10^{12}\ \text{érythrocytes}\cdot\text{L}
 
 #### Solution
 
-**Pendant les injections** (jour 0 au jour 28) : la concentration sanguine d'érythrocytes **augmente de façon régulière**, d'environ $+10\ \%$ au jour 28 par rapport au début.
+**Pendant les injections**, la concentration sanguine d'érythrocytes augmente rapidement jusqu'à environ $+8\ \%$ à J15, puis plus lentement jusqu'à $+10\ \%$ à J28 (document 4).
 
-**Après l'arrêt des injections** (au-delà du jour 28) : la concentration **diminue progressivement** et revient vers sa valeur initiale.
+**Après l'arrêt des injections**, la concentration diminue progressivement. À J50, elle reste supérieure de $6\ \%$ à sa valeur initiale.
 
-$$\boxed{\text{L'EPO stimule la production d'érythrocytes par la moelle osseuse (érythropoïèse) ; son effet est réversible.}}$$
+**Ces observations indiquent que l'EPO stimule la production d'érythrocytes par la moelle osseuse (érythropoïèse).**
 
-Interprétation : l'EPO injectée agit comme l'hormone naturelle — elle stimule la différenciation et la survie des précurseurs médullaires des érythrocytes, ce qui accroît la concentration sanguine. Quand les injections cessent, l'érythropoïèse n'est plus stimulée et les érythrocytes âgés sont éliminés sans être remplacés au même rythme : la concentration rejoint la valeur d'équilibre initiale. L'EPO joue donc un rôle de **régulation de la concentration sanguine d'érythrocytes**, donc de la capacité de transport du dioxygène par le sang.
+Interprétation : l'EPO injectée agit comme l'hormone naturelle — elle stimule la différenciation et la survie des précurseurs médullaires des érythrocytes, ce qui accroît la concentration sanguine. Après l'arrêt des injections, cette stimulation supplémentaire s'atténue. L'EPO joue donc un rôle de **régulation de la concentration sanguine d'érythrocytes**, donc de la capacité de transport du dioxygène par le sang.
 
 > [!METHODE]
-> Analyser une courbe « traitement puis arrêt » en trois temps : tendance pendant le traitement, tendance après arrêt, interprétation biologique qui relie les deux (effet dose-dépendant et réversible).
+> Comparer les valeurs à la fin du traitement et à la fin du suivi à la valeur initiale. Une diminution de l'écart ne suffit pas à établir un retour complet à la valeur initiale.
 
 ### Q12
 > [!INDICATION]
@@ -267,16 +257,14 @@ Interprétation : l'EPO injectée agit comme l'hormone naturelle — elle stimul
 
 #### Solution
 
-**Évolution de la VO2 max** : pendant la période d'injections, la VO2 max **augmente** (d'environ $5\ \%$ à la fin des injections, lecture du document 4), puis **diminue après l'arrêt**, revenant vers sa valeur initiale — elle suit, avec un léger décalage, l'évolution de la concentration d'érythrocytes.
+Sur la courbe à cercles blancs du document 4, la VO2 max augmente de $5\ \%$ entre J0 et J28. Elle **continue d'augmenter après l'arrêt des injections**, jusqu'à un maximum observé de $+7{,}5\ \%$ à J42. Elle diminue ensuite, mais reste à environ $+5{,}5\ \%$ à J50. Son maximum est donc décalé par rapport à celui des érythrocytes, atteint à J28.
 
 **Explication** : la VO2 max est la consommation maximale de dioxygène lors d'un exercice. Le dioxygène est transporté par les érythrocytes : l'augmentation de leur concentration accroît la capacité de transport du dioxygène vers les muscles, donc la consommation maximale possible.
 
-$$\boxed{\text{Les injections d'EPO augmentent la VO2 max, donc l'endurance aérobie : c'est l'intérêt recherché par le dopage.}}$$
+**Une VO2 max plus élevée peut permettre de soutenir un effort intense plus longtemps.** C'est l'avantage recherché dans les sports d'endurance. Le document 4 mesure la VO2 max et ne donne pas de résultat d'épreuve sportive.
 
-Pour un sportif d'endurance, une VO2 max accrue permet de soutenir un effort intense plus longtemps ; l'effet disparaît à l'arrêt des injections, ce qui pousse à des injections répétées — d'où l'enjeu de la détection traité en partie 2.
-
-> [!JURY]
-> La question porte sur l'**intérêt pour la performance** : la réponse attendue relie la courbe (hausse puis retour à l'état initial) au mécanisme (transport du dioxygène) puis à l'usage (dopage d'endurance). S'arrêter à la description de la courbe laisse la moitié des points.
+> [!METHODE]
+> Repérer séparément le jour d'arrêt des injections et le maximum de chaque courbe. Relier ensuite la consommation de dioxygène à son transport par le sang et à l'endurance.
 
 **2. — Détection de l'EPO recombinante dans le cadre d'un contrôle antidopage**
 
@@ -292,41 +280,39 @@ Pour un sportif d'endurance, une VO2 max accrue permet de soutenir un effort int
 
 Les étapes de lavage (3 lavages au tampon salin après l'incubation de l'échantillon, 3 après l'incubation de l'anticorps marqué) servent à **éliminer tout réactif non fixé** :
 
-- après l'étape 2 : l'EPO présente dans l'échantillon mais **non retenue** par les anticorps du fond du puits ;
-- après l'étape 4 : l'anticorps anti-EPO marqué à la HRP qui ne s'est **pas lié** à l'édifice moléculaire.
+- à l'étape 2, les lavages éliminent notamment l'EPO **non retenue** par les anticorps du fond du puits ;
+- à l'étape 4, ils éliminent l'anticorps anti-EPO marqué à la HRP qui ne s'est **pas lié** à l'édifice moléculaire.
 
-C'est un point critique car l'anticorps marqué est détecté par le substrat même s'il est libre : tout anticorps marqué non éliminé catalyse la réaction du TMB et produit une couleur parasite. Un lavage insuffisant augmente le signal de fond dans **tous** les puits, y compris sans EPO : surestimation et faux positifs. À l'inverse, un lavage trop agressif peut décrocher les complexes immunologiques et effacer le signal : faux négatifs.
+La HRP transforme le TMB même si l'anticorps qui la porte est resté libre dans le puits. Si le lavage est insuffisant, la HRP portée par les anticorps non fixés produit une couleur parasite. Le signal de fond peut alors entraîner une surestimation de la concentration, voire un faux positif dans un puits sans EPO. À l'inverse, un lavage trop agressif peut décrocher les complexes immunologiques et effacer le signal, d'où un risque de faux négatif.
 
-$$\boxed{\text{La qualité des lavages conditionne la spécificité et la sensibilité du dosage : c'est le point critique de l'ELISA.}}$$
+**La qualité des lavages conditionne la spécificité et la sensibilité du dosage ELISA.**
 
 > [!METHODE]
-> Dans un test immunologique, chaque étape de lavage enlève le réactif libre de l'étape précédente : toute la sensibilité du test tient à la différence entre « fixé » et « libre ».
+> Pour chaque lavage, identifier ce qui doit rester fixé au fond du puits et ce qui doit être éliminé. Relier ensuite la quantité d'enzyme restante à la coloration.
 
 ### Q14
 > [!INDICATION]
-> Empiler, du fond du puits vers le haut, les réactifs dans l'ordre du protocole : anticorps fixé au fond, cible de l'échantillon, anticorps marqué, substrat. La couleur vient de l'enzyme du marqueur.
+> Distinguer les molécules qui restent fixées au fond du puits après les lavages de celles qui interviennent dans la révélation de la couleur.
 
 #### Solution
 
-Si l'échantillon contient de l'EPO, les réactifs se fixent successivement : édifice « sandwich » obtenu au fond du puits :
+Lorsque l'échantillon contient de l'EPO, deux anticorps la reconnaissent et forment avec elle un « sandwich » fixé au fond du puits.
 
 ```text
-   ─────────────────────────────────────────
-   fond du puits (plastique de la microplaque)
-    │  anticorps de souris dirigé contre l'EPO humaine (immobilisé au fond)
-    │  EPO humaine de l'échantillon (retenue par l'anticorps)
-    │  anticorps anti-EPO humaine marqué à la péroxydase de raifort (HRP)
-    │  substrat chromogène TMB → produit coloré (catalysé par la HRP)
-   ─────────────────────────────────────────
-   lecture par spectrophotométrie à 450 nm
+Anticorps de souris anti-EPO couplé à la peroxydase (HRP)
+     │
+     EPO humaine de l'échantillon
+     │
+Anticorps de souris anti-EPO immobilisé (capture)
+══════════════════════════════════════════ Fond du puits
 ```
 
-La HRP fixée transforme le TMB incolore en produit coloré : la couleur obtenue est **jaune**, d'intensité proportionnelle à la quantité d'EPO présente.
+La HRP transforme le TMB incolore. Après l'arrêt de la réaction, la **solution est jaune**. Son absorbance à 450 nm augmente avec la concentration en EPO dans la gamme d'étalonnage.
 
 $$\boxed{\text{Anticorps fixé — EPO — anticorps marqué HRP ; couleur jaune (lecture à 450 nm).}}$$
 
 > [!PIEGE]
-> Placer le substrat « en haut de la pile » comme s'il se liait à l'anticorps : le TMB n'est pas un réactif de liaison, c'est le **substrat de l'enzyme** HRP — il n'apparaît coloré que si l'édifice complet s'est formé.
+> Le TMB est le **substrat de l'enzyme** HRP. Ni le TMB ni le produit coloré en solution ne font partie du « sandwich » fixé au fond du puits.
 
 ### Q15
 > [!INDICATION]
@@ -359,12 +345,12 @@ La concentration mesurée, environ 46 mUI·mL⁻¹, est **supérieure au seuil d
 
 Cependant, la méthode ELISA repose sur des anticorps dirigés contre l'EPO humaine : ils reconnaissent l'EPO **endogène** (produite par les reins du sportif) et l'EPO **recombinante** injectée de la même manière. Le dosage ne mesure qu'une **concentration totale**, sans conclure sur l'**origine** de l'EPO détectée : un sportif peut aussi présenter une concentration élevée pour une cause naturelle.
 
-$$\boxed{\text{La valeur obtenue (46 mUI}\cdot\text{mL}^{-1}\text{) constitue une suspicion, mais l'ELISA ne distingue pas l'origine de l'EPO : la poursuite par FIE est nécessaire.}}$$
+**La valeur obtenue (46 mUI·mL⁻¹) justifie une suspicion. La FIE est nécessaire pour rechercher l'origine de l'EPO.**
 
 La FIE sépare les isoformes de l'EPO selon leur pH isoélectrique, qui diffère selon le nombre de chaînes sialiques : elle permettra de caractériser la présence d'isoformes d'origine recombinante.
 
-> [!JURY]
-> Une question d'argumentation (C4) attend une réponse structurée : constat (valeur au-delà du seuil), limite de la méthode (aucune distinction endogène/exogène par des anticorps communs), nécessité de la seconde technique. Les trois temps valent mieux qu'un paragraphe unique.
+> [!METHODE]
+> Pour argumenter le choix d'une seconde technique, partir du résultat obtenu, préciser la limite de la première méthode et indiquer quelle information manque encore.
 
 **2.2 — Poursuite de l'analyse de l'échantillon**
 
@@ -376,17 +362,17 @@ La FIE sépare les isoformes de l'EPO selon leur pH isoélectrique, qui diffère
 
 Le support de FIE porte un gradient de pH régulier de 2 à 6 ; chaque isoforme s'immobilise à la position où le pH du solvant égale son pHi. La lecture du profil du document 6 sur l'échelle de pH donne :
 
-- l'isoforme A majoritaire de l'**EPO endogène** se concentre dans la zone acide du gradient : $\text{pHi} \approx 3$ ;
-- l'isoforme B majoritaire de l'**EPO recombinante** se concentre dans une zone moins acide : $\text{pHi} \approx 5$.
+- La flèche A (EPO **endogène**) est à mi-chemin entre pH 3 et pH 4.
+- La flèche B (EPO **recombinante**) est entre pH 4 et pH 5, aux deux tiers environ de cet intervalle en partant de la ligne de dépôt.
 
-$$\boxed{\text{pHi}(\text{isoforme A, endogène}) \approx 3}$$
+$$\boxed{\text{pHi}(A) \approx 3{,}5}$$
 
-$$\boxed{\text{pHi}(\text{isoforme B, recombinante}) \approx 5}$$
+$$\boxed{\text{pHi}(B) \approx 4{,}7}$$
 
-Cette différence s'explique par la glycosylation : les isoformes ne portent pas le même nombre de chaînes sialiques, chargées négativement. L'EPO endogène, plus riche en chaînes sialiques, porte plus de charges négatives et a un pHi plus faible que l'isoforme majoritaire de l'EPO recombinante.
+Les chaînes sialiques portent des charges négatives. Le pHi plus faible de l'isoforme A est compatible avec un plus grand nombre de ces chaînes que sur l'isoforme B.
 
 > [!PIEGE]
-> Rendre la charge positive « plus négative » : plus de chaînes sialiques chargées négativement abaisse le pHi — la protéine devient neutre à un pH **plus acide**. Les valeurs lues ici dépendent de la lecture du document (image) : la méthode et la justification biologique sont l'essentiel.
+> Lire le niveau de la pointe de chaque flèche sur l'échelle de pH. Arrondir à l'entier ferait perdre la distinction entre plusieurs bandes voisines.
 
 ### Q18
 > [!INDICATION]
@@ -400,74 +386,70 @@ Les protéines sont déposées au centre de la bande, où le pH du gradient vaut
 - chargée positivement, la protéine migre vers la **cathode** (électrode négative), c'est-à-dire du côté où le pH du gradient **augmente** ;
 - en migrant, elle traverse des zones de pH croissant : sa charge globale diminue. Arrivée dans la zone où le pH vaut 5, égal à son pHi, sa charge devient **nulle** : elle s'immobilise.
 
-$$\boxed{\text{Une isoforme de pHi = 5 migre du dépôt (pH = 4) vers la cathode, jusqu'à la zone de pH 5, où elle se focalise.}}$$
+**Une isoforme de pHi = 5 migre du dépôt (pH = 4) vers la cathode, jusqu'à la zone de pH 5, où elle se focalise.**
 
 > [!METHODE]
 > Toujours raisonner en deux étapes : charge au point de dépôt (règle « pH < pHi → positive »), puis électrode vers laquelle une charge donnée migre (positive → cathode). Le point d'arrêt est donné par l'égalité pH = pHi.
 
 ### Q19
 > [!INDICATION]
-> Comparer le profil de l'échantillon aux deux références : les isoformes acides (pHi ≈ 3) sont celles de l'EPO endogène ; la présence de l'isoforme B (pHi ≈ 5) est-elle explicable par la seule production naturelle ? Conclure sur l'origine, en reliant au résultat ELISA.
+> Prendre la ligne de dépôt comme repère. De quel côté se trouvent les bandes les plus intenses de chaque piste ? Comparer la répartition de ces bandes dans l'échantillon à celle des deux références.
 
 #### Solution
 
 Le profil FIE de l'échantillon urinaire du sportif (document 6) se compare aux profils de référence :
 
-- des isoformes dans la zone acide du gradient (pHi ≈ 3), caractéristiques de l'EPO **endogène**, sont présentes : le sportif produit son propre EPO ;
-- l'isoforme B majoritaire, focalisant à pHi ≈ 5, zone où l'EPO endogène ne produit pas de bande majoritaire, est **également présente** : elle correspond à l'EPO **recombinante**.
+- Les trois bandes les plus intenses de l'échantillon se situent **au-dessus de la ligne de dépôt** (pH 4), autour de pH 5. L'une est à la hauteur de B (pHi voisin de 4,7). Cette répartition est proche de celle de l'EPO recombinante.
+- Sous la ligne de dépôt, on ne retrouve pas les bandes intenses du témoin endogène, en particulier celle de l'isoforme A vers pH 3,5.
 
-$$\boxed{\text{La présence de l'isoforme B (pHi} \approx 5\text{) caractéristique de la rh-EPO montre que l'EPO de ce sportif n'est pas uniquement endogène : la suspicion de dopage est confirmée.}}$$
+**Le profil de l'EPO détectée chez ce sportif indique une origine recombinante.** L'ELISA avait révélé une concentration élevée (Q15–Q16). La comparaison des profils de FIE précise l'origine de l'EPO.
 
-Les deux techniques se complètent : l'ELISA (Q15–Q16) révèle un excès d'EPO, la FIE en établit l'origine recombinante.
-
-> [!JURY]
-> L'analyse attendue confronte l'échantillon à un référentiel (ici le profil endogène) et conclut : présence d'isoformes non endogènes → origine recombinante → dopage. Citer les deux familles d'isoformes, pas seulement la seconde.
+> [!METHODE]
+> Comparer les positions et les intensités de plusieurs bandes. Certaines isoformes des deux références se trouvent à des hauteurs voisines, si bien qu'une seule bande ne suffit pas à les distinguer.
 
 ## Partie II — Question de synthèse
 
-La question de synthèse (compétence C5, 5 points) demande une rédaction structurée : l'énoncé fournit le plan implicite du document 7 — l'avant (extraction), la rupture (génie génétique), le présent (bioproduction) — qu'il faut compléter par les obstacles. **Rappel de cours** : un biomédicament est produit à partir d'une source biologique vivante ; son histoire se confond avec celle du génie génétique depuis le début des années 1980.
+La question de synthèse mobilise la compétence C5, comme la Q9. Le document 7 suggère un plan chronologique qui va de l'extraction à la bioproduction en passant par le génie génétique. La consigne demande aussi d'exposer les obstacles rencontrés par les entreprises. Un **biomédicament** est produit à partir d'une source biologique vivante.
 
 ### Q20
 > [!INDICATION]
-> Le document 7 raconte une chronologie : noter les trois époques (extraction de fluides/organes, génie génétique, bioproduction en bioréacteur) et, pour chacune, ce qui change (matière première, sécurité, échelle). Les obstacles sont à la fin du communiqué du CEA.
+> Pour chaque mode de production décrit dans le document 7, identifier la source de la protéine et le risque à maîtriser. Repérer aussi les contraintes que rencontrent les entreprises françaises dans le dernier extrait.
 
 #### Solution
 
 **Une évolution en trois temps.**
 
-1. **L'extraction de substances biologiques (jusqu'au début des années 1980).** Les protéines thérapeutiques étaient extraites de fluides biologiques ou d'organes : l'hormone de croissance provenait d'hypophyses prélevées sur des cadavres, collectées à l'échelle nationale par l'association France Hypophyse. Le risque était la contamination par des agents pathogènes non détectés chez les sujets d'origine : le scandale de l'hormone de croissance « extractive » a déclenché, entre 1983 et 1985, la maladie de Creutzfeldt-Jakob chez plus de 800 enfants traités et causé 115 morts en France.
+1. **L'extraction de substances biologiques.** Les protéines thérapeutiques étaient extraites de fluides biologiques ou d'organes : l'hormone de croissance provenait d'hypophyses prélevées sur des cadavres, collectées à l'échelle nationale par l'association France Hypophyse. Des hypophyses contaminées ont transmis, par l'intermédiaire de l'hormone extraite, le prion responsable de la maladie de Creutzfeldt-Jakob. Des enfants traités dans les années 1980 ont développé la maladie plusieurs années plus tard.
 
-2. **La production par génie génétique (années 1980–1990).** La connaissance des gènes et le développement des procédés biotechnologiques ont ouvert, au début des années 1980, une nouvelle voie : la protéine est produite par des organismes vivants ayant reçu le gène d'intérêt. Les autorisations se succèdent — insuline (1982), hormone de croissance humaine (1985), EPO (1988), facteur VIII (1992) — supprimant la dépendance à une matière première humaine rare et potentiellement contaminée, et permettant une production industrielle à l'échelle des besoins. C'est le schéma illustré par la partie I : clonage du gène dans un plasmide, amplification bactérienne du vecteur, expression dans des cellules de mammifères (CHO).
+2. **La production par génie génétique (années 1980–1990).** La connaissance des gènes et le développement des procédés biotechnologiques ont ouvert, au début des années 1980, une nouvelle voie : la protéine est produite par des organismes vivants ayant reçu le gène d'intérêt. Les autorisations se succèdent — insuline (1982), hormone de croissance humaine (1985), EPO (1988), facteur VIII (1992) — ce qui facilite la production à grande échelle. Pour l'hormone de croissance, cette méthode évite le recours à des hypophyses humaines potentiellement contaminées. La partie I illustre ce procédé pour la rh-EPO avec le clonage du gène dans un plasmide, l'amplification bactérienne du vecteur et l'expression dans des cellules de mammifères (CHO).
 
 3. **La bioproduction industrielle contemporaine.** La production se fait dans des bioréacteurs confinés et stériles : croissance cellulaire dans un milieu de culture aux paramètres critiques contrôlés (température, métabolites, gaz dissous, viabilité cellulaire), puis récolte, purification, filtration et inactivation virale pour isoler la protéine d'intérêt, avec de nombreux contrôles de qualité et des cycles de 5 à 21 jours.
 
 **Les obstacles des sociétés de biotechnologies.**
 
 - **La complexité du procédé biologique** : la bioproduction est plus variable, complexe et difficile à paramétrer qu'une synthèse chimique, car elle repose sur des cellules vivantes sensibles à leur environnement.
-- **La réglementation et les contrôles qualité très stricts**, hérités des scandales sanitaires, qui alourdissent et rallongent les procédés.
+- **La réglementation et les contrôles qualité très stricts** imposent de nombreuses vérifications tout au long de la production.
 - **La dépendance industrielle** : la France manque de fournisseurs technologiques pour les équipements et les matières premières critiques (par exemple les plasmides), ce qui rend les producteurs dépendants de fournisseurs internationaux.
 - **La sécurité biologique** : maintenir un environnement stérile et maîtriser le risque viral (inactivation, filtration) reste une exigence permanente du procédé.
 
-$$\boxed{\text{Des fluides biologiques d'origine humaine aux bioréacteurs de cellules recombinées : la production des biomédicaments a gagné en sécurité et en échelle, au prix d'une complexité biologique, réglementaire et industrielle nouvelle.}}$$
+**Le passage de l'extraction à la production en bioréacteur a amélioré la sécurité et permis de produire à plus grande échelle. Il impose de maîtriser la variabilité du vivant et de sécuriser les approvisionnements.**
 
 > [!METHODE]
-> La question de synthèse se répond toujours en deux blocs : la progression attendue par le document (ici une chronologie en trois temps), puis la question complémentaire de l'énoncé (ici les obstacles). Mobiliser le reste du sujet comme exemple : la rh-EPO de la partie I illustre le deuxième temps.
+> Vérifier que le plan répond aux deux demandes de la Q20. Illustrer l'évolution des techniques par un exemple tiré du sujet, comme la rh-EPO étudiée en partie I.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- **Placer un couple d'amorces** (Q1) : séquence identique → amorce sens hybride sur le brin matrice ; séquence complémentaire → amorce anti-sens hybride sur le brin codant ; les 3' se font face et délimitent l'amplicon.
+- **Placer un couple d'amorces** (Q1) : séquence identique → amorce sens hybride sur le brin matrice ; séquence complémentaire → amorce anti-sens hybride sur le brin codant ; les 3' se font face et les 5' délimitent l'amplicon.
 - **Températures de PCR** (Q2–Q3) : formule de Wallace $T_m = 2(n_A+n_T) + 4(n_C+n_G)$ pour chaque amorce, puis $T_h = T_m - 5\ \text{°C}$, avec un écart de $T_h$ entre amorces au plus égal à 2 °C.
-- **Lire une électrophorèse** (Q4) : témoin négatif sans bande = expérience valide ; bande unique à la taille attendue = amplification spécifique et efficace.
-- **Qualifier un vecteur** (Q5–Q7) : origine de réplication, gènes de sélection adaptés aux hôtes (AmpR pour la bactérie, NeoR pour la cellule de mammifère), promoteur adapté à la cellule d'expression, MCS pour l'insert ; taille du recombiné = vecteur + insert.
-- **Comprendre une sélection** (Q8) : l'antibiotique tue les cellules sans gène de résistance ; seules les transfectées survivent.
-- **Exploiter un graphique de traitement** (Q10–Q12) : variation en pourcentage ramenée à la valeur initiale, description en deux phases (traitement, arrêt), interprétation biologique (érythropoïèse stimulée, effet réversible), lien physiologique érythrocytes → transport du dioxygène → VO2 max.
-- **Maîtriser l'ELISA** (Q13–Q15) : les lavages éliminent les réactifs libres (faux positifs sinon) ; édifice anticorps fixé — antigène — anticorps marqué, couleur jaune par la HRP ; concentration par inversion de l'équation de la droite d'étalonnage, pas par simple lecture.
-- **Raisonner en pHi** (Q17–Q19) : pH < pHi → charge positive → migration vers la cathode (pH croissant) ; focalisation à pH = pHi ; plus de chaînes sialiques → plus de charges négatives → pHi plus faible. L'origine d'une protéine recombinante se déduit du profil d'isoformes, pas de la concentration.
+- **Lire une électrophorèse** (Q4) en vérifiant le témoin négatif et en comparant la position de la bande à celles du marqueur de taille. Distinguer la taille observée de la taille théorique.
+- **Qualifier un vecteur** (Q5–Q7) : origine de réplication, gènes de sélection adaptés aux hôtes (AmpR pour la bactérie, NeoR pour la cellule de mammifère), promoteur adapté à la cellule d'expression, MCS pour l'insert ; taille du recombiné ≈ vecteur + insert.
+- **Comprendre une sélection** (Q8) : l'antibiotique tue les cellules sans gène de résistance ; les cellules sélectionnées expriment le marqueur de résistance.
+- **Exploiter un graphique de traitement** (Q10–Q12) : variation en pourcentage ramenée à la valeur initiale, description en deux phases (traitement, arrêt), interprétation biologique (érythropoïèse stimulée, décalage entre les deux maxima), lien physiologique érythrocytes → transport du dioxygène → VO2 max.
+- **Maîtriser l'ELISA** (Q13–Q15) : les lavages éliminent les réactifs libres (risque de faux positifs sinon) ; édifice anticorps fixé — antigène — anticorps marqué, couleur jaune par la HRP ; concentration par inversion de l'équation de la droite d'étalonnage, pas par simple lecture.
+- **Raisonner en pHi** (Q17–Q19) : pH < pHi → charge positive → migration vers la cathode (pH croissant) ; focalisation à pH = pHi ; plus de chaînes sialiques → plus de charges négatives → pHi plus faible. Ici, la comparaison des profils d'isoformes renseigne sur l'origine de l'EPO.
 
 **Prérequis à revoir** : structure de l'ADN et complémentarité des brins, principe de la PCR et rôle des amorces, étapes du clonage (digestion, ligation, transformation, sélection), expression d'un gène dans une cellule eucaryote (promoteur, modifications post-traductionnelles), immunologie des tests ELISA, électrophorèse et notion de pH isoélectrique, régulation de l'érythropoïèse et transport du dioxygène.
 
 **Questions classiques transposables** : tout sujet de production d'une protéine recombinante (choix du vecteur, sélections successives, contrôle de l'amplification) ; tout dosage immunologique avec courbe d'étalonnage (inversion de la droite) ; toute électrophorèse interprétée avec un témoin négatif ; toute question de synthèse appuyée sur un document historique (avant / rupture / aujourd'hui + obstacles).
-
-**Limites** : les documents 2, 3, 4 et 6 (électrophorégramme, carte du plasmide, graphique des effets, profil FIE) sont des images ; les lectures graphiques (variation au jour 28, taille du vecteur, pHi des isoformes) sont données avec la méthode correspondante et signalées dans la revue.
