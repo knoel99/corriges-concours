@@ -4,154 +4,125 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve écrite d'**italien** du concours **BEL**, filière **BL** (voie BLSES), session **2024** : l'épreuve de langue vivante à option dite « **analisi e commento di un testo in lingua straniera** », sujet de **5 pages** (source : `data/sources/annales/bel_bl_italien_2024/sujet.pdf`).
+L’épreuve écrite d’italien de la filière B/L dure **six heures**. La consigne de la page 29 du livret est « Analysez et commentez, en italien, les six documents suivants ». Le dossier de cinq pages interroge l’engagement des intellectuels en Italie, de la formation d’une conscience nationale aux débats sur le logement, l’immigration et les féminismes.
 
-**Limite de la source, signalée d'emblée.** Le fichier texte de l'annale (`data/sources/annales/bel_bl_italien_2024/sujet.txt`), lu en entier, ne contient que **cinq caractères de saut de page** : aucune couche de texte n'en a été extraite. Le PDF source (5 pages) est donc un **scan sans texte extractible**, illisible avec les outils de lecture seule de cette session (lecture et écriture de fichiers texte uniquement : pas d'OCR, pas de vision du PDF, pas de shell, pas de web). Le **texte italien**, les **consignes exactes** (durée, extrait à traduire, longueur attendue, langue des réponses, dictionnaire autorisé, lexique ou notes) et la **numérotation des questions** ne sont donc pas relus. Règle appliquée partout dans ce corrigé : **n'inventer rien** — aucun extrait italien n'est cité, reconstruit ou traduit ; chaque étape est traitée par la méthode, et la réponse n'est donnée que lorsqu'elle est déductible (ici, aucune réponse textuelle ne l'est). Ce corrigé devra être **régénéré depuis une lecture du PDF (vision) ou une transcription OCR** du sujet ; la revue détaille cette limite.
+Les trois étapes ci-dessous préparent **une seule composition en italien**. La difficulté est de faire dialoguer un entretien, une planche de bande dessinée, un bref essai, deux articles de presse et la transcription d’une vidéo. Pour chaque prise de parole, relever qui intervient, devant quel public et avec quels moyens.
 
-**Format attendu de l'épreuve** (type « analyse et commentaire en langue étrangère » ; non relu sur la page de garde illisible, signalé comme format attendu) : un **texte unique en italien**, en général un extrait de presse ou un passage littéraire d'environ une page avec lignes numérotées (righe numerate) ; le candidat répond à des **questions de compréhension**, **traduit en français l'extrait désigné** par le sujet (version), puis produit en français **l'analyse et le commentaire** de l'ensemble du texte.
+On peut consacrer 1 h 15 à la lecture et aux rapprochements, 45 min au plan, 3 h 30 à la rédaction et 30 min à la relecture.
 
-**Découpage du corrigé** : comme les corrigés de langues de la même banque publiés au dépôt (allemand 2024, espagnol 2024, arabe 2024, version grecque 2025, version latine 2025), l'épreuve, dont la numérotation propre est illisible, est traitée en **trois étapes du travail** : Q1 comprendre le texte italien, Q2 traduire l'extrait, Q3 analyser et commenter.
-
-**Méthode de travail recommandée.** Chercher seul une fiche de lecture, une traduction et une problématique pour le texte, lire les indications ci-dessous en cas de blocage, réessayer, puis seulement lire la solution. Les indications sont graduées du plus vague au plus précis et ne donnent jamais le résultat.
-
-**Gestion du temps (indicative, la durée n'étant pas relue)** : compter environ un tiers du temps pour la version (Q2), les deux tiers restants pour la compréhension et le commentaire (Q1, Q3), en gardant dix minutes de relecture ; commencer par Q1, qui est rapide et débloque tout le reste.
-
-**L'italien de l'épreuve** : de l'italien standard (italiano standard / lingua dell'uso medio), langue de la presse (articoli di Corriere della Sera, la Repubblica, La Stampa) et des textes littéraires ; repérer le registre (sostenuto, giornalistico, colloquiale, familiare) et, dans un texte familier, les formes tronquées (un instead of uno, so' pour sono). Les rappels de cours ci-dessous portent sur cette langue-là.
-
-### Q1 — Comprendre le texte italien : repérages préalables
+### Étape 1 — Lire et rapprocher les six documents
 
 > [!INDICATION]
-> Avant toute traduction, se demander quel genre de texte on a sous les yeux (presse ? littérature ?) et quelle est sa structure d'ensemble.
+> Distinguer la date de chaque intervention des événements qu’elle évoque. Dans quels documents une publication antérieure est-elle reprise sous un autre titre ou à propos d’un autre événement ?
 
 > [!INDICATION]
-> Repérer les articulations du raisonnement : quels connecteurs introduisent, opposent, concluent ? Quelles reprises anaphoriques font progresser le texte ?
+> Repérer les articulations du raisonnement. Quels connecteurs introduisent, opposent, concluent ? Quelles reprises anaphoriques font progresser le texte ?
 
 > [!INDICATION]
-> Choisir deux ou trois phrases et les analyser complètement : pour chaque verbe, temps, mode et personne ; qui est le sujet, quels sont les compléments ?
-
-Rappel de cours : les connettivi logici de l'italien s'organisent en classes — additifs (inoltre, anche, oltre a ciò, per di più, per non parlare di), adversatifs (ma, però, eppure, tuttavia, invece, al contrario, d'altra parte), causaux (perché, poiché, siccome, dato che, visto che), consécutifs (quindi, perciò, dunque, di conseguenza, così che, tanto che), concessifs (sebbene, anche se, benché, quantunque, nonostante), explicatifs (cioè, vale a dire, ossia), ordonnateurs (in primo luogo, in secondo luogo, poi, in seguito, infine, in conclusione, in sintesi). Les anaphores usuelles sont questo, ciò, tale, quest'ultimo, il primo / il secondo, lo stesso.
+> Comparer les deux mentions de Zola. Puis regarder, dans la troisième option dessinée par Zerocalcare, qui occupe l’image et qui prend la parole.
 
 #### Solution
 
-Méthode de première lecture, à appliquer au texte italien imprimé :
-
-1. **Genre et source** : article de presse (articolo di cronaca, di opinione, intervista) ou extrait littéraire (racconto, estratto di prosa, saggio) ; titre, intertitres, auteur et date en tête ; registre de langue (sostenuto, giornalistico, colloquiale, familiare).
-2. **Structure globale** : introduzione, sviluppo, conclusione. Repérer les connecteurs (voir le rappel ci-dessus) et les anaphores (questo, ciò, tale, quest'ultimo) qui organisent le raisonnement.
-3. **Analyse des phrases** : repérer le verbe principal, le sujet (souvent omis : canto = « je chante ») et les compléments (COD, COI introduit par « a », complément du nom introduit par « di »). Pour chaque verbe, noter le temps, le mode et la personne.
-4. **Lexique inconnu et notes** : noter les mots inconnus et les notes de bas de page fournies par le sujet (s'il y en a) ; repérer les régionalismes.
-5. **Fiche de lecture** : genre, thème, ton, structure, enjeux — elle sert de base à la version et au commentaire.
-
-**Forme des réponses de compréhension.** Répondre dans la langue exigée par le sujet (consigne non relue ici), par des phrases complètes, en justifiant et en citant le texte par son numéro de ligne (riga …) ; reformuler avec ses propres mots plutôt que recopier ; mobiliser le campo lessicale du texte pour nommer les procédés.
-
-**Résultat attendu** : la fiche de lecture. **Thème et ton du texte 2024 : non relus** (scan illisible) — rien n'est affirmé ici sur le contenu du texte.
+- **Document 1 — Alberto Asor Rosa, *Il grande silenzio*, entretien avec Simonetta Fiori (2009).** La question initiale suggère une « perpetua militanza ». La réponse la situe dans le temps. L’engagement se précise avec la construction nationale, puis le modèle vacille dans les années 1970 et 1980 (l. 9-16). De Sanctis agit à la fois par l’école et par l’écriture d’une histoire littéraire. Comparer ce cumul de fonctions à la distinction proposée par Eco.
+- **Document 2 — Zerocalcare, *Il loop infinito* (21 octobre 2022).** Le dessinateur reprend à propos de la via del Frantoio une planche de 2019 sur l’ancienne usine de pénicilline près de Rebibbia. L’œil suit les trois options numérotées, puis les silhouettes qui se dirigent vers le bord du cadre. Le passage de l’interpellation romaine « regà » au terme savant « ontologica » donne à une évidence matérielle le ton d’une démonstration. Où vont les personnes expulsées ? Les bulles laissent la question aux lecteurs.
+- **Document 3 — Umberto Eco, *Il primo dovere degli intellettuali. Stare zitti quando non servono a nulla* (1997, repris en 2000).** À la formule des lignes 14-15, confronter l’exception des lignes 16-20. Chacun peut donner l’alerte devant un fait grave inaperçu. Le nom de Zola augmente la portée de l’appel. La même référence servait à Asor Rosa à élargir la réflexion au-delà de l’Italie.
+- **Document 4 — Pier Paolo Pasolini, *Cos’è questo golpe?* (14 novembre 1974).** L’anaphore « Io so » conduit à l’aveu de la ligne 19. Relever ensuite les verbes qui décrivent le travail d’un écrivain (l. 20-24). Le titre de la reprise dans les *Scritti corsari* en 1975, *Il romanzo delle stragi*, invite à étudier comment il relie des faits épars.
+- **Document 5 — Roberto Saviano, *Rompiamo il silenzio contro la menzogna* (24 juillet 2018).** Les questions initiales visent les personnes qui ont un public. L’apostrophe « miei concittadini » (l. 24) élargit le cercle. En reprenant le mot « tutti », Saviano inclut ceux qui se croient à l’abri des atteintes aux droits. Il demande notamment la régularisation des immigrés et prend la défense des ONG de sauvetage en mer.
+- **Document 6 — Michela Murgia, vidéo du 7 juillet 2023, transcrite dans le sujet.** Aux lignes 12 à 17, chaque reprise de « chi » introduit une autre contribution à la lutte. L’image du « coro » permet de penser leur complémentarité jusque dans le désaccord. La fin du discours invite à examiner la limite que Murgia fixe elle-même à cette pluralité.
 
 > [!METHODE]
-> Lire d'abord pour le sens global, analyser ensuite. La fiche de lecture écrite avant la traduction fait gagner un temps considérable et évite les contresens.
+> Lire d’abord pour le sens global, analyser ensuite. Pour la bande dessinée, masquer les légendes et observer le déplacement des personnages, puis rétablir les mots. Que devient le pronom « li » de « Li cacci » une fois que les personnes désignées sont visibles ?
 
 > [!PIEGE]
-> Ne pas confondre passato prossimo (action ponctuelle achevée : ieri ho mangiato) et imperfetto (description, habitude : da bambino mangiavo…), que le français ne distingue pas toujours par un seul temps ; ne pas traduire mot à mot dès la première lecture.
+> Les questions en gras du premier document sont celles de Simonetta Fiori à Alberto Asor Rosa. Les trois options numérotées appartiennent à la satire de Zerocalcare. Seule la consigne de la page 29 s’adresse aux candidats.
 
-#### Compléments de cours — les temps de l'indicatif en italien
-
-- **Passato prossimo** (ho cantato) : action ponctuelle et achevée dans le passé, formée de l'auxiliaire (avere ou essere) + participe passé ; marqueurs usuels : ieri, la settimana scorsa, nel 2019, all'improvviso, poi.
-- **Imperfetto** (cantavo) : description, habitude, action en cours ou répétée dans le passé ; marqueurs : sempre, tutti i giorni, da bambino, mentre, poco a poco.
-- **Passato remoto** (cantai) : narration littéraire, faits historiques lointains (nel 1861, Dante morì) ; en français : passé simple.
-- **Trapassato prossimo** (avevo cantato) : antériorité par rapport à un autre moment du passé (« il avait chanté ») ; en français : plus-que-parfait.
-- **Presente** : vérité générale, habitude présente, ou présent de narration (presente storico) dans certains récits.
-- **Futuro semplice** (canterò) et **condizionale** (canterei) : le conditionnel exprime aussi l'hypothèse (« aurait chanté ») ou l'atténuation (« vorresti aiutarmi ? » = « voudrais-tu m'aider ? »).
-- **Congiuntivo** : employé après les verbes de volonté, de doute, de sentiment, dans les subordonnées de but, de concession, et dans certaines relatives à antécédent indéfini (« cerco una persona che sappia il tedesco » = « je cherche une personne qui sache l'allemand ») ; congiuntivo presente (che io canti) et imperfetto (che io cantassi).
-
-### Q2 — Traduire en français l'extrait désigné (version)
+### Étape 2 — Construire la problématique et le plan
 
 > [!INDICATION]
-> Lire la phrase italienne entière avant d'écrire quoi que ce soit ; repérer le verbe principal et le sujet.
+> Quelle question précise le dossier permet-il de poser ? Formuler la problématique en une seule phrase.
 
 > [!INDICATION]
-> Le congiuntivo italien ne se traduit pas mécaniquement : selon le sens (volonté, doute, sentiment, but → subjonctif français ; fait réel ou habituel → indicatif français).
-
-> [!INDICATION]
-> Les pronoms atoni italiens (mi, ti, ci, vi, lo, la, li, le, gli) sont antéposés au verbe conjugué, mais suffixés à l'infinitif, au gérondif et à l'imperativo positivo : « dimmi ».
-
-Rappel de cours : quand emploie-t-on le congiuntivo en italien ? Après les verbes exprimant la volonté (volere che), le doute (dubitare che), le sentiment (temere che, mi dispiace che), le but (affinché / perché + congiuntivo), la concession (sebbene, anche se), et dans certaines subordonnées de temps à valeur future (quando verrà). L'indicatif exprime le réel et l'habituel. Attention : « se » + indicatif = hypothèse réelle (« se piove, resto a casa » = « s'il pleut, je reste à la maison »), « se » + congiuntivo imperfetto = irréel (« se piovesse, resterei » = « s'il pleuvait, je resterais »).
+> Rapprocher les titres d’Eco et de Saviano. Que change la subordonnée introduite par « quando » ? Examiner ensuite si l’intervention de Pasolini répond au critère d’Eco.
 
 #### Solution
 
-Méthode de version italien → français, phrase par phrase :
+Chez Eco, le silence peut libérer de la place pour une information utile. Chez Saviano, il risque de laisser croire que tous approuvent la politique du gouvernement. La difficulté consiste à juger ce qu’une intervention rend perceptible et le pouvoir qu’elle donne à celui qui parle pour autrui.
 
-1. **Lire la phrase italienne en entier**, repérer la structure (proposition principale et subordonnées), le verbe principal, le sujet (explicite ou omis) et les compléments.
-2. **Traduire par unités de sens** (gruppi di senso), jamais mot à mot : découper en syntagmes et rendre en français fluide en respectant la ponctuation.
-3. **Rendre les articles et les prépositions articulées** : l'article défini élidé (l'amico, lo zio, la casa, i, gli, le) ; les prépositions articulées (del, dello, della, al, allo, alla, dal, nel, sul) = préposition + article contracté, à rendre en français par la préposition seule (« il libro dell'amico » = « le livre de l'ami », « andiamo al cinema » = « allons au cinéma »).
-4. **Traiter les temps et les modes** : passato prossimo = passé composé, imperfetto = imparfait, passato remoto = passé simple du récit littéraire, trapassato = plus-que-parfait ; condizionale = conditionnel ; congiuntivo = subjonctif (« penso che venga » = « je pense qu'il vienne ») ; imperativo = impératif ; gérondif (stare + gerundio = « être en train de », stare per + infinito = « être sur le point de »).
-5. **Placer les pronoms** : antéposés au verbe conjugué (« mi dice » = « il me dit »), suffixés à l'infinitif (« dirmi » = « me le dire »), au gérondif (« dicendomi » = « en me le disant ») et à l'impératif positif (« dimmi » = « dis-moi », « diglielo » = « dis-le-lui ») ; antéposés à l'impératif négatif (« non mi dire ») ; « ne » partitif (« ne ho due » = « j'en ai deux ») ; « ci » adverbial (« ci vado » = « j'y vais », « ci penso » = « j'y pense »).
-6. **Traiter les subordonnées** : « che » + congiuntivo selon le sens (« voglio che tu venga » = « je veux que tu viennes ») ; « quando » + indicatif (réel) ou + congiuntivo (futur) ; « se » + indicatif (hypothèse réelle) ou + congiuntivo imperfetto (irréel) ; « sebbene » + congiuntivo (« bien que ») ; « perché » + congiuntivo = « pour que ».
-7. **Faux amis fréquents** : attuale = « actuel », libreria = « librairie » (et biblioteca = « bibliothèque »), fabbrica = « usine », pretendere = « exiger », attendere = « attendre », realizzare = « réaliser » au sens de « se rendre compte de », succedere = « arriver » au sens de « se passer », sympathico = « sympathique » au sens de « gentil », guardare = « regarder », ascoltare = « écouter », chiedere = « demander », in carta : cordiali saluti = « cordialement ».
-8. **Rendre en français fluide et fidèle** : restituer les connecteurs, transcrire les noms propres selon l'usage français (Milan, Rome, Venise, Florence, la Toscane, la Sicile, le Piémont), convertir chiffres, dates et heures ; **ni omission ni ajout** — traduire ce qui est écrit, y compris incises ; en cas de doute, ne pas inventer un sens.
+**Problématique retenue**
 
-**Traduction proposée : non fournie.** Le texte italien n'étant pas lisible dans la source, aucune traduction n'est rédigée ici (règle « n'inventer rien »). La méthode ci-dessus est celle que le jury attend ; le lexique difficile se traite avec le dictionnaire italien-français autorisé et les notes du sujet, s'il y en a.
+*A quali condizioni l’intervento dell’intellettuale nella società italiana diventa necessario e come può la sua voce fare spazio a quella degli altri?*
 
-> [!METHODE]
-> Une bonne version se relit à voix haute en français comme un texte français ordinaire : si ça coince, la phrase italienne a été mal analysée (verbe, pronoms ou subordonnée mal repérés).
-
-> [!PIEGE]
-> Ne pas traduire « ci » et « ne » systématiquement par « y » et « en » sans vérifier leur fonction (pronom ou adverbe) ; ne pas confondre libreria (librairie, magasin de livres) et biblioteca (bibliothèque) ; attention au passé remoto, qui se rend par le passé simple, pas par le passé composé.
-
-#### Compléments de cours — la version italien → français
-
-- **Ordre des mots.** L'italien est SVO comme le français, mais plus souple : « A Marco ho detto la verità » se traduit « C'est à Marco que j'ai dit la vérité » (mise en relief conservée).
-- **Sujet omis.** Le pronom sujet est le plus souvent sous-entendu (canto = « je chante ») ; le rétablir en français.
-- **Articles et élision.** L'article défini s'élide devant une voyelle (l'amico, l'amica) ; devant z, gn, ps, s+consonne, l'article est « lo » (lo zio, lo studente) et « gli » au pluriel. En français, l'article défini suffit.
-- **Prépositions articulées.** di + il = del, a + il = al, da + il = dal, in + il = nel, su + il = sul (et leurs variantes) : en français, la préposition seule (« il tetto della casa » = « le toit de la maison »).
-- **Pronoms.** Antéposés au verbe conjugué, suffixés à l'infinitif, au gérondif et à l'impératif positif ; « ne » = partitif ou « en » (ne parlo = « j'en parle »), « ci » = « y » (ci credo = « j'y crois »).
-- **Périphrases verbales.** stare per + infinito = « être sur le point de » ; stare + gerundio = « être en train de » ; andare a + infinito = futur proche (« aller ») ; acabar de… n'existe pas en italien : « finir de » = finire di ; « venir de » = venire da / aver appena + participe.
-- **Auxiliaires.** avere pour la plupart des verbes, essere pour les verbes de mouvement et de changement d'état (andare, venire, arrivare, nascere, morire, diventare, rimanere) et les verbes réfléchis (mi sono alzato = « je me suis levé ») ; en français, le passé composé se forme avec « être » pour les mêmes verbes (aller, venir, arriver, naître, mourir, devenir, rester) et avec « avoir » pour les réfléchis.
-- **Fidélité.** Ni rien ajouter (pas de « ce qui veut dire que… ») ni rien omettre ; les incises (« dice lui », « secondo lei ») se rendent telles quelles.
-
-### Q3 — Analyser et commenter le texte (commentaire composé)
-
-> [!INDICATION]
-> Quelle question précise le texte permet-il de poser ? Formuler la problématique en une seule phrase.
-
-> [!INDICATION]
-> Quelles sont les deux ou trois idées qui structurent le commentaire, du plus évident au plus profond ?
-
-> [!INDICATION]
-> Pour chaque idée, quelle citation courte du texte italien l'illustre, et où placer sa traduction en français (entre parenthèses, ou en note) ?
-
-Rappel de cours : l'« analisi e commento di un testo » italien attend qu'on dégage la tesi (thèse) du texte, ses argomenti et ses esempi, puis qu'on étudie la forma : risorse retoriche (metafora, anafora, antitesi, iperbole), registro, immagini, ritmo delle frasi, scelta dei tempi verbali e dei connettivi logici.
-
-#### Solution
-
-Structure attendue d'un bon analyse-commentaire de texte en langue étrangère à la BEL BL :
-
-1. **Introduction** : présenter le texte en trois ou quatre lignes (qui ? où ? quand ? quel genre ? quel thème ?) ; poser une **problématique** explicite (question précise) ; annoncer le plan en une phrase.
-2. **Développement en deux ou trois parties** : chaque partie commence par une **idée directrice**, l'appuie sur une ou deux **citations courtes du texte italien** — accompagnées de leur **traduction en français** entre parenthèses ou en note — puis **commente les procédés** (lexique connoté, images, registre, rythme, temps verbaux, connecteurs logiques) et dit l'effet produit sur le lecteur. Les parties progressent du plus évident au plus profond.
-3. **Conclusion** : bilan de l'analyse en deux ou trois phrases, **réponse explicite à la problématique** (oui, mais… / non, car…), puis ouverture (mise en perspective historique, comparaison avec un autre texte, enjeu contemporain) — sans hors-sujet.
-
-**Problématique et plan retenus : non fournis** — ils dépendent entièrement du texte, non lisible ici. Le gabarit ci-dessus est ce que le jury attend ; le corrigé complet devra être réécrit à partir d'une lecture du sujet (vision du PDF ou transcription OCR).
-
-> [!METHODE]
-> Chaque partie du commentaire suit le même mouvement : une idée, une citation traduite, un commentaire des procédés. C'est la structure que le jury retrouve à chaque paragraphe.
-
-> [!PIEGE]
-> Ne pas paraphraser le texte sans l'analyser ; ne pas oublier de traduire les citations italiennes ; ne pas transformer le commentaire en dissertation générale sur un thème voisin du texte.
+- **I. D’où vient l’autorité de l’intellectuel ?** Le cas de De Sanctis lie engagement politique et création d’institutions culturelles. À propos de l’école, Eco dissocie ce que cet exemple réunissait. Le passage par Zola permet de poser la question de la notoriété et de son usage dans l’urgence (documents 1 et 3).
+- **II. Que peut-on révéler d’un événement déjà connu ?** Pasolini cherche une logique derrière plusieurs attentats. Saviano demande à qui profite l’attention accordée aux migrants. Leurs interventions mettent la règle d’Eco à l’épreuve. La demande de mesures immédiates chez Saviano pose à son tour la question du droit de parler au nom des autres (documents 3, 4 et 5).
+- **III. Qui se fait entendre ?** Les personnes que Zerocalcare fait entrer dans le champ de la vignette restent silencieuses. Murgia décrit les conditions dans lesquelles plusieurs voix peuvent à la fois se contredire et agir ensemble. En revenant à l’appel de Saviano, on peut distinguer parler pour autrui et apprendre d’autrui (documents 2, 5 et 6).
 
 > [!JURY]
-> Aucun rapport de jury 2024 n'étant disponible pour l'italien dans les sources de cette session, aucune citation de rapport n'est possible ici. Exigences générales de rédaction (formulées sans guillemets) : copie rédigée dans la langue exigée par le sujet, problématique explicite, plan annoncé en introduction, citations du texte traduites, conclusion qui répond nettement à la problématique, orthographe et syntaxe soignées.
+> Le rapport de l’écrit 2024 (p. 2) demande de présenter dès l’introduction ce qui unit les documents et ce qui les distingue. Le plan en deux ou trois parties doit faire progresser l’argumentation. Une référence culturelle trouve sa place quand elle éclaire un rapprochement précis.
 
-#### Compléments de cours — le commentaire de texte en langue étrangère
+### Étape 3 — Rédiger le commentaire en italien
 
-- **Introduction.** Qui écrit, où, quand, dans quel genre, de quel thème ? Une amorce (constat, fait d'actualité, remarque de méthode) amène la problématique, posée comme une question précise, puis l'annonce du plan.
-- **Les parties.** Une idée par partie, jamais deux ; chaque idée est justifiée par une citation courte du texte italien, traduite ; le commentaire porte sur la forme autant que sur le fond : campi lessicali et connotazioni, immagini e figure, registro (sostenuto, neutro, colloquiale, familiare), ritmo (phrases courtes / longues), tempi dei verbi (racconto al passato, presente di verità generale), connettivi logici et leur effet.
-- **Conclusion.** Répondre nettement à la problématique, puis ouvrir : mise en perspective, comparaison, enjeu contemporain — sans hors-sujet.
-- **Longueur.** Respecter la longueur éventuellement indiquée par le sujet (consigne non relue ici) ; un commentaire équilibré tient en deux ou trois parties nettes plutôt qu'en un long développement.
+> [!INDICATION]
+> Pour chaque idée, quelle citation courte ou quel détail graphique permet d’en montrer le bien-fondé ? Comment l’observation modifie-t-elle la lecture d’un autre document ?
+
+> [!INDICATION]
+> Relire chez Pasolini les lignes 19 à 27. À qui renvoient les verbes de savoir et de supposition ? Choisir en italien les expressions qui permettent de restituer ces degrés de certitude.
+
+#### Solution
+
+Nel 1997 Umberto Eco assegna agli intellettuali un primo dovere, quello di «stare zitti quando non servono a nulla» (doc. 3). Ventun anni dopo, dalle pagine della *Repubblica*, Roberto Saviano esorta i lettori a fare l’opposto. Già nel titolo del suo appello, *Rompiamo il silenzio contro la menzogna* (doc. 5), la prima persona plurale impegna chi scrive insieme a chi legge. Per Eco tacere può essere un gesto responsabile. Per Saviano, nell’Italia del 2018, chi tace acconsente.
+
+Nell’intervista del 2009 a cura di Simonetta Fiori, Alberto Asor Rosa ricostruisce le ragioni storiche della militanza degli intellettuali italiani (doc. 1). Nell’articolo pubblicato sul *Corriere della Sera* il 14 novembre 1974, Pier Paolo Pasolini si espone in prima persona per denunciare le responsabilità politiche delle stragi (doc. 4). Due interventi su Instagram estendono il dibattito ad altre cause. Nel 2022 Zerocalcare ripropone un fumetto sugli sgomberi a Roma (doc. 2), mentre nel video del 2023 qui trascritto Michela Murgia si rivolge alle compagne di lotta per difendere la pluralità dei femminismi (doc. 6).
+
+**A quali condizioni l’intervento dell’intellettuale nella società italiana diventa necessario e come può la sua voce fare spazio a quella degli altri?**
+
+Per rispondere, risaliremo alle origini dell’autorità civile degli uomini di cultura in Italia. Vedremo poi che cosa può rivelare uno scrittore mentre gli eventi sono ancora in corso. Resterà da capire chi riesca a farsi sentire quando la parola passa dalle pagine dei giornali ai social.
+
+* * *
+
+La «perpetua militanza» di cui parla Fiori nella prima domanda sembra quasi un tratto del carattere nazionale. Nella risposta di Asor Rosa è proprio l’aggettivo «perpetua» a perdere la sua evidenza. In un paese diviso e a lungo soggetto all’egemonia della Chiesa cattolica, già dalla metà del Settecento gli intellettuali prendono partito. Tra Otto e Novecento il loro impegno si precisa. Da «organizzatori della cospirazione» diventano «edificatori» della nazione (doc. 1, r. 12). A unire due attività così diverse è la necessità di creare anche il pubblico al quale ci si rivolge.
+
+È quanto mostra il ritratto di Francesco De Sanctis. Come ministro della Pubblica Istruzione contribuisce a formare dei lettori. Come critico, nella *Storia della letteratura italiana* (1870-1871), offre loro la possibilità di riconoscersi in un passato comune. Asor Rosa definisce il libro una «storia civile d’un popolo» (r. 20). Anche la lettura di un poeta può dunque contribuire a formare il cittadino. Il «ritardo» italiano, su cui insiste la seconda domanda, spiega per Asor Rosa l’intensità di questo legame. La menzione conclusiva di Zola e dell’affare Dreyfus ne allarga la prospettiva all’Europa.
+
+Che un intellettuale possa dirigere una scuola è pacifico anche per Eco. Proprio questo, però, è uno dei suoi esempi di attività che si possono svolgere senza esercitare la funzione specifica dell’intellettuale. Al congresso organizzato a Parigi da Jacques Attali, Eco spiazza i presenti affermando che gli intellettuali «le crisi le creano» (doc. 3, rr. 5-6). La battuta cambia il senso della parola *crisi*. Mettere in crisi una certezza significa restituire a un fenomeno la complessità che un’opinione rassicurante gli ha tolto. Se per De Sanctis il lavoro di una vita poteva servire a costruire una coscienza comune, anche rimetterne in discussione le certezze richiede, per Eco, tempi lunghi. Rispetto agli eventi l’intellettuale agisce dunque «prima e dopo, mai durante» (r. 14).
+
+Eppure anche Eco ricorre a Zola. Del *J’accuse* gli interessa l’effetto della firma. Quando un fatto grave passa inosservato, perfino un idraulico che dia l’allarme compie un atto intellettuale. La fama di uno scrittore può rendere l’allarme «più percepibile» (r. 20). Se invece il pericolo è già evidente a tutti, Eco invita lo scrittore a comportarsi da cittadino e a lasciare spazio sul giornale a notizie più urgenti. Come stabilire, però, che cosa sia sfuggito al pubblico quando il fatto è già sulle prime pagine dei giornali?
+
+* * *
+
+Pasolini scrive negli anni di piombo, proprio quando, secondo la periodizzazione di Asor Rosa, il modello dell’intellettuale impegnato comincia a subire un «tremendo scossone» (doc. 1, rr. 15-16). Chi apre il giornale il 14 novembre 1974 conosce già la strage di Milano del 12 dicembre 1969 e quelle che Pasolini ricorda a proposito di Brescia e Bologna nel 1974. A sfuggirgli, secondo lo scrittore, è il disegno politico che le collegherebbe in un unico «sistema di protezione del potere» (doc. 4, r. 3). L’anafora «Io so i nomi» suscita l’attesa di una rivelazione. Seguono nomi di città, date, elenchi di esecutori e di mandanti designati per categorie. Dei responsabili, però, non compare un solo nome proprio. Poi, dopo periodi sempre più fitti di incisi, tre frasi brevissime interrompono la serie. «Io so. Ma non ho le prove. Non ho nemmeno indizi» (doc. 4, r. 19).
+
+Che cosa rimane di quel «so»? Fra i verbi con cui Pasolini descrive il mestiere dello scrittore figura anche «immaginare» (r. 21). Lo scrittore legge ciò che si pubblica, intuisce ciò che si tace e mette in relazione fatti lontani. Ne ricava un’interpretazione coerente, la cui forza persuasiva rischia però di far dimenticare quanto resti da dimostrare. Questo lavoro di ricostruzione emerge dal cambiamento di titolo. Nel 1975, negli *Scritti corsari*, l’articolo *Cos’è questo golpe?* diventa *Il romanzo delle stragi*. A differenza del ministro De Sanctis, Pasolini vede nella distanza dal potere la condizione della propria libertà. Ne paga il prezzo proprio sul terreno della conoscenza. Secondo Pasolini il potere preclude agli intellettuali liberi l’accesso alle prove. I giornalisti e i politici, che a suo giudizio dispongono almeno di indizi, tacciono.
+
+Anche per Saviano un tema può occupare tutto il dibattito pubblico e insieme nascondere qualcosa. A suo avviso, gli attacchi ai migranti e alle ONG servono al governo della Lega e del Movimento 5 Stelle per distogliere l’attenzione dai dissensi fra i due alleati. L’autore definisce questa operazione un’«arma di distrazione di massa» (doc. 5, r. 13). Sostituendo *distrazione* a *distruzione* in una formula familiare, suggerisce che si possa colpire una democrazia orientando lo sguardo dei cittadini. A essere minacciati sono anche i diritti di chi si crede al sicuro, a cominciare dalla libertà di espressione.
+
+«Dove siete? Perché vi nascondete?» L’esordio sembra dar ragione a Eco, che ironizza sull’abitudine di invocare gli intellettuali a ogni crisi. L’appello di Saviano ha però un obiettivo preciso. Pur coinvolto in una vicenda giudiziaria che lo oppone a Matteo Salvini, lo scrittore si dice in grado di difendersi da sé e chiede ai suoi interlocutori di mobilitarsi per i diritti di tutti. L’insistenza sull’urgenza di regolarizzare gli immigrati, «ora, subito» (r. 18), va oltre la funzione di allarme ammessa da Eco. Saviano indica una scelta politica e per sostenerla si rivolge persino a cuochi, stilisti e youtuber. Quella possibilità di amplificare un allarme che Eco riconosceva allo scrittore famoso diventa qui, per chiunque abbia un seguito, il dovere di «parlare per chi non ha voce» (r. 17). Quale posto resta allora a chi viene rappresentato?
+
+* * *
+
+Nel fumetto di Zerocalcare la domanda si può prendere alla lettera. Sotto la scritta «Li cacci» alcune persone camminano con i bagagli verso il margine destro della vignetta. Nessuna di loro prende la parola. A sinistra la didascalia precisa che gli occupanti se n’erano già andati nei giorni precedenti. Si chiude sulla parola «vuoto», riferita all’edificio. A destra, proprio dove finisce il racconto dello sgombero, il disegno ci costringe a seguire con lo sguardo chi se ne va.
+
+La numerazione delle tre possibilità parodia la razionalità di chi deve decidere. L’accostamento di due vignette fa apparire la proposta di dare un tetto agli occupanti stravagante quanto un racconto di unicorni. L’ipotesi atroce di ucciderli è accompagnata dall’eufemismo «un po’ forte». Dal «regà» che crea familiarità con il lettore si passa, con un salto di registro, al lessico della fisica. Anche gli atomi, una volta spostati, si ritrovano da qualche parte. La dimostrazione più efficace di questa ovvietà è il riuso della tavola stessa. Nel 2022, per commentare lo sgombero di via del Frantoio, a Zerocalcare bastano le pagine di un fumetto del 2019 sull’ex fabbrica di penicillina dietro Rebibbia. Il «loop infinito» del titolo si realizza sotto gli occhi del lettore. Per raccontare un nuovo sgombero basta cambiare l’indirizzo.
+
+Chi ha voce in capitolo all’interno di un movimento? Nella trascrizione del video di Murgia, il femminismo intersezionale si declina in «mille femminismi» (doc. 6, r. 7). A chi pretende di «dare la patente di femminismo» (r. 21) Murgia oppone un elenco scandito dalla ripetizione di «chi». C’è chi studia il rapporto fra sessismo e capitalismo, chi combatte la discriminazione razziale, chi rende visibili violenze altrimenti ignorate. In Saviano il catalogo delle professioni estende a tutti un medesimo dovere. In Murgia la varietà delle competenze dà corpo alla premessa «non tutte possiamo studiare tutto» (rr. 11-12). Nel passaggio dal «non possiamo» all’inciso «io non posso» (rr. 17-18), la scrittrice si dichiara personalmente debitrice delle altre.
+
+Resta una tensione nel discorso di Murgia. Proprio mentre rifiuta di stabilire chi possa dirsi femminista, annuncia che chi le scriverà per screditare un’altra donna troverà «una porta chiusa» (r. 30). La distinzione sta nell’uso del dissenso. Le contraddizioni fra le posizioni di chi lotta possono rimanere aperte, mentre screditarsi a vicenda sottrae tempo alla lotta e fa il gioco del patriarcato. Il richiamo finale a chi sta facendo le leggi restituisce al «coro» una ragione politica per restare unito.
+
+* * *
+
+Per decidere se tacere, come talvolta consiglia Eco, o rompere il silenzio, come esige Saviano, occorre dunque chiedersi che cosa l’intervento di un intellettuale permetta di vedere. A volte i fatti sono di dominio pubblico e sfugge il nesso che li lega, come per Pasolini. Altre volte si vede benissimo lo stabile vuoto e si è già smesso di seguire chi ne è uscito. In entrambi i casi c’è motivo di intervenire. È cambiata intanto la comunità alla quale ci si rivolge. De Sanctis cercava di raccogliere un popolo intorno a una storia letteraria. In Saviano, subito prima dell’appello ai «concittadini», la frase nominale «Fieramente multietnico» (doc. 5, rr. 23-24) fa della diversità stessa del paese un motivo di orgoglio comune. La lezione di Murgia vale allora anche per chi aspira a parlare in nome di questa comunità. La sua credibilità dipende anche da quanto sa imparare dalle persone che intende difendere.
+
+> [!METHODE]
+> Pour commenter une énumération, préciser ce que produit sa longueur. Chez Saviano, la liste des métiers multiplie les destinataires de l’appel. Chez Murgia, la variété des tâches explique pourquoi chacune a besoin des autres.
+
+> [!PIEGE]
+> Pasolini distingue ce qu’il affirme savoir de ce qu’il pourrait prouver. Dans le commentaire, le conditionnel *collegherebbe* et l’incise *secondo lo scrittore* permettent de présenter son interprétation en gardant la distance nécessaire.
 
 ## Bilan
 
-- **Lire l'italien** : repérer genre, source, registre et structure (introduzione / sviluppo / conclusione) ; relever les connettivi logici classés (additivi : inoltre, anche, oltre a ciò ; adversativi : ma, però, eppure, tuttavia, invece ; causali : perché, poiché, siccome, dato che ; consecutivi : quindi, perciò, dunque, di conseguenza ; concessivi : sebbene, anche se, benché ; ordinatori : in primo luogo, poi, infine, in conclusione) et les anaphores (questo, ciò, tale, quest'ultimo) ; analyser temps, modes et personnes (passato prossimo / imperfetto / passato remoto / trapassato, condizionale, congiuntivo) ; noter le lexique inconnu et les régionalismes.
-- **Traduire italien → français** : phrase lue en entier, traduction par unités de sens, articles et prépositions articulées rendus, temps et modes (passato prossimo = passé composé, imperfetto = imparfait, passato remoto = passé simple, congiuntivo = subjonctif), pronoms antéposés/suffixés correctement rendus, « ci » et « ne » rendus, périphrases (stare per, stare + gerundio) rendues, auxiliaires avere/essere rendus, faux amis évités (attuale, libreria/biblioteca, fabbrica, pretendere, succedere), fidélité stricte — ni omission ni ajout.
-- **Commenter un texte en langue étrangère** : introduction (présentation, amorce, problématique, plan annoncé), deux ou trois parties (idée + citation traduite + commentaire des procédés), conclusion qui répond à la problématique et ouvre.
-- **Prérequis à revoir** : les temps de l'indicatif italiens et leurs marqueurs (passato prossimo, imperfetto, passato remoto, trapassato), le congiuntivo (presente e imperfetto) et ses emplois, les pronoms atoni et leur place, les prépositions articulées, les auxiliaires avere/essere, les périphrases verbales (stare per, stare + gerundio), les connettivi logici, les faux amis usuels.
-- **Limites de ce corrigé** : source = scan de 5 pages sans couche de texte (`sujet.txt` réduit à cinq sauts de page), illisible en lecture seule ; texte italien, consignes et numérotation non relus ; aucune réponse textuelle donnée, rien d'inventé ; **régénérer ce corrigé depuis une lecture du PDF (vision) ou une transcription OCR du sujet**. Voir la revue.
-- **Sujets voisins transposables** : les autres langues de la même session BEL BL 2024 (allemand, anglais, arabe, chinois, espagnol, russe) sont des épreuves « analyse et commentaire » de même type ; les versions grecque et latine 2025 de la même banque suivent la même convention de corrigé en étapes.
+À la relecture, vérifier que chaque document intervient dans un raisonnement. Pour passer d’une partie à la suivante, reprendre une difficulté laissée ouverte. Ainsi, l’exception admise par Eco conduit à examiner ce que Pasolini révèle à des lecteurs déjà informés des attentats.
+
+Le jury insiste sur la correction de la langue (rapport 2024, p. 3). Réserver une dernière lecture aux accords, aux consonnes doubles et aux accents. Dans *La notorietà dà più forza a un appello*, *dà* est un verbe. Dans *da una parte*, *da* est une préposition.
