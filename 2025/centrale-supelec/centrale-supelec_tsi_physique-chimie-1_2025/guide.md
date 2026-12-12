@@ -4,20 +4,20 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 En 4 heures, calculatrice autorisée, on étudie plusieurs systèmes associés au Blue Fire. Un même geste de modélisation revient dans tout le sujet : **choisir le système et préciser ce qui peut franchir sa frontière**. Pour la flamme, il s'agit du travail et de la chaleur ; pour l'oscillateur, des courants aux nœuds ; pour le train, du travail des forces.
 
-| Partie | Questions | Ce qu'il faut savoir construire |
-|---|---|---|
-| A – Origines du Blue Fire | Q1–Q11 | Un bilan de combustion, une température de flamme, un raisonnement de déplacement d'équilibre. |
-| B – Avant le départ | Q12–Q20 | Une évolution par intervalles : charge du condensateur, test du seuil, basculement. |
-| C – C'est parti ! | Q21–Q37 | Un raisonnement de symétrie, un bilan thermique, puis une loi du mouvement à intégrer. |
-| D – L'arrivée | Q38–Q48 | Un critère de netteté sur le capteur et un modèle de freinage vérifié par son bilan de puissance. |
+- **A – Origines du Blue Fire** (Q1–Q11) — Un bilan de combustion, une température de flamme, un raisonnement de déplacement d'équilibre.
+- **B – Avant le départ** (Q12–Q20) — Une évolution par intervalles : charge du condensateur, test du seuil, basculement.
+- **C – C'est parti !** (Q21–Q37) — Un raisonnement de symétrie, un bilan thermique, puis une loi du mouvement à intégrer.
+- **D – L'arrivée** (Q38–Q48) — Un critère de netteté sur le capteur et un modèle de freinage vérifié par son bilan de puissance.
 
 **Gestion du temps.** Une répartition possible est de consacrer 50 minutes à A, 40 à B, 80 à C, 50 à D et de garder 20 minutes pour les vérifications. Les représentations de Lewis, la loi de Hess, l'association de condensateurs et les calculs d'optique sont des points d'entrée abordables. Les questions longues demandent surtout d'expliciter les hypothèses : un calcul numérique seul ne montre pas, par exemple, pourquoi le train peut franchir une figure.
 
-Les indications ci-dessous peuvent être lues avant les solutions. Pour les figures 7 et 8, dont les traits ont disparu de l'extraction, on donne les règles permettant de compléter un exemplaire lisible sans inventer l'orientation d'un courant ou la lettre d'une courbe.
+Les indications ci-dessous peuvent être lues avant les solutions.
 
 ## Partie A – Origines du Blue Fire
 
@@ -34,10 +34,10 @@ La première étude utilise une combustion supposée complète. La seconde porte
 Le carbone possède quatre électrons de valence, l'hydrogène un, l'azote cinq et l'oxygène six. Une liaison simple représente un doublet partagé. On obtient :
 
 ```text
-    H                         ..   ..
-    |
+    H
+    |                         ..  ..
 H — C — H       :N≡N:         O=C=O
-    |                         ..   ..
+    |                         ..  ..
     H
 ```
 
@@ -71,7 +71,7 @@ $$\begin{aligned}
 
 $$\boxed{\Delta_r H^\circ=-802{,}5\ \mathrm{kJ\,mol^{-1}}}$$
 
-Pour un avancement d'une mole à pression constante, le système réactif cède environ 803 kJ : **le signe négatif caractérise une réaction exothermique**.
+**Le signe négatif caractérise une réaction exothermique.** À pression constante, pour un avancement d'une mole et des états initial et final à 298 K, le système cède environ 803 kJ de chaleur si seul intervient le travail des forces de pression.
 
 > [!PIEGE]
 > La donnée tabulée pour le méthane est déjà négative. La soustraire donne une contribution positive au calcul, ce qui ne rend pas la combustion endothermique.
@@ -129,10 +129,8 @@ Le dioxyde de carbone compte pour sa propre masse en équivalent $\mathrm{CO_2}$
 
 Choisissons une charge contenant une mole de méthane. La combustion stœchiométrique requiert deux moles de dioxygène. Comme il y a quatre fois plus de diazote que de dioxygène dans l'air donné, l'inventaire est :
 
-| État | Composition en moles |
-|---|---|
-| Initial, $T_i=293\ \mathrm K$ | 1 de $\mathrm{CH_4}$, 2 de $\mathrm{O_2}$, 8 de $\mathrm{N_2}$. |
-| Final, $T_f$ | 1 de $\mathrm{CO_2}$, 2 de $\mathrm{H_2O(g)}$, 8 de $\mathrm{N_2}$. |
+- **État initial** ($T_i=293\ \mathrm K$) — une mole de $\mathrm{CH_4}$, deux de $\mathrm{O_2}$, huit de $\mathrm{N_2}$.
+- **État final** ($T_f$) — une mole de $\mathrm{CO_2}$, deux de $\mathrm{H_2O(g)}$, huit de $\mathrm{N_2}$.
 
 Prenons le modèle de flamme **isobare**, avec pour seul travail celui des forces de pression. Le réacteur est adiabatique : son enthalpie finale est égale à son enthalpie initiale. Sur le chemin fictif, la réaction à $T_i$ fait baisser l'enthalpie ; l'échauffement de tous les produits la fait remonter. Pour une mole de méthane convertie, en assimilant $\Delta_r H^\circ(T_i)$ à sa valeur à 298 K :
 
@@ -143,12 +141,12 @@ C_{p,P}&=(45{,}4+2\times37{,}6+8\times30{,}1)\ \mathrm{J\,K^{-1}}\\
 
 $$0=(1\ \mathrm{mol})\Delta_rH^\circ+C_{p,P}(T_f-T_i).$$
 
-$$\boxed{T_f\simeq 293+\frac{802\,500}{361{,}4}\ \mathrm K\simeq 2{,}51\times10^3\ \mathrm K}$$
+$$\boxed{T_f\simeq \left(293+\frac{802\,500}{361{,}4}\right)\ \mathrm K\simeq 2{,}51\times10^3\ \mathrm K}$$
 
 La température estimée est d'environ **$2\,240\,^\circ\mathrm C$**. Le diazote absorbe à lui seul plus de la moitié de l'énergie sensible. Les pertes et les dissociations à haute température ne sont pas modélisées.
 
 > [!PIEGE]
-> « Fermé » signifie sans échange de matière, non « à volume constant ». La condition mécanique doit être précisée. Pour une bombe rigide adiabatique, le bilan serait $\Delta U=0$. Ici $\Delta\nu_g=0$, donc $\Delta_rU^\circ=\Delta_rH^\circ$ pour les gaz parfaits, mais la capacité des produits deviendrait $C_{V,P}=361{,}4-11R$ en $\mathrm{J\,K^{-1}}$. Ce modèle distinct donnerait environ $3{,}27\times10^3\ \mathrm K$.
+> « Fermé » signifie que le réacteur n'échange pas de matière. L'adiabaticité exclut les échanges de chaleur. La pression reste à préciser. On la suppose ici constante, comme pour une flamme à l'air libre.
 
 ### II – Le Power to Gas
 
@@ -172,7 +170,7 @@ $$\begin{aligned}
 &=\boxed{-172{,}7\ \mathrm{J\,K^{-1}\,mol^{-1}}}.
 \end{aligned}$$
 
-Le signe de l'entropie est cohérent avec le passage de cinq moles de gaz à trois pour une mole d'avancement.
+Le signe de l'entropie standard de réaction est cohérent avec le passage de cinq moles de gaz à trois pour une mole d'avancement.
 
 ### Q8
 > [!INDICATION]
@@ -204,7 +202,9 @@ Le dénominateur $RT^2$ est strictement positif. D'après Q7, le numérateur $\D
 
 $$\frac{d\ln K^\circ}{dT}<0.$$
 
-La constante décroît avec la température. À pression et alimentation fixées, **chauffer défavorise la conversion à l'équilibre** pour cette réaction exothermique. En revanche, abaisser fortement la température rendrait la production trop lente. Le choix de la plage de température est un compromis entre obtenir suffisamment de méthane à l'équilibre et l'obtenir **assez vite**.
+La constante décroît avec la température. Partons d'un mélange à l'équilibre et chauffons-le à pression constante. Tant que la composition n'a pas varié, les pressions partielles et donc $Q_r$ restent inchangés. Le quotient dépasse alors la nouvelle valeur de $K^\circ$, ce qui entraîne une évolution dans le sens inverse.
+
+À pression et alimentation fixées, **chauffer défavorise la conversion à l'équilibre** pour cette réaction exothermique. En revanche, abaisser fortement la température rendrait la production trop lente. Le choix de la plage de température est un compromis entre obtenir suffisamment de méthane à l'équilibre et l'obtenir **assez vite**.
 
 ### Q10
 > [!INDICATION]
@@ -327,11 +327,15 @@ Au franchissement vers le bas, $V_+-u_c$ tend à devenir positif : **la sortie r
 
 Utilisons une ordonnée commune normalisée par $V_{\mathrm{sat}}$. Les éléments de construction sont :
 
-| Temps | $V_s/V_{\mathrm{sat}}$ | $V_+/V_{\mathrm{sat}}$ | $u_c/V_{\mathrm{sat}}$ |
-|---|---:|---:|---|
-| $0\le t<t_1$ | $+1$ | $+\beta$ | Charge de 0 vers $+\beta$, concavité vers le bas. |
-| $t_1\le t<t_2$ | $-1$ | $-\beta$ | Décroissance de $+\beta$ vers $-\beta$, concavité vers le haut. |
-| $t_2\le t<t_3$ | $+1$ | $+\beta$ | Croissance de $-\beta$ vers $+\beta$, concavité vers le bas. |
+$$\begin{array}{c|c|c|c}
+t & V_s/V_{\mathrm{sat}} & V_+/V_{\mathrm{sat}} & u_c/V_{\mathrm{sat}} \\
+\hline
+0\le t<t_1 & +1 & +\beta & 0\nearrow +\beta \\
+t_1\le t<t_2 & -1 & -\beta & +\beta\searrow -\beta \\
+t_2\le t<t_3 & +1 & +\beta & -\beta\nearrow +\beta
+\end{array}$$
+
+La courbe de $u_c$ est concave vers le bas pendant les deux phases de croissance et vers le haut pendant la décroissance.
 
 En doubles traits pour la sortie, traits simples pour le seuil et pointillés pour la charge :
 
@@ -374,7 +378,7 @@ Deux condensateurs **en série** portent la même charge en valeur absolue et le
 
 $$\frac{1}{C_{\mathrm{eq}}}=\frac{1}{C_1}+\frac{1}{C_2}.$$
 
-Avec deux composants de $1{,}000\ \mathrm{\mu F}$, on trouve **$C_{\mathrm{eq}}=0{,}5000\ \mathrm{\mu F}=500{,}0\ \mathrm{nF}$**. Un montage parallèle aurait au contraire doublé la capacité.
+Avec deux composants de $1{,}000\ \mu\mathrm{F}$, on trouve **$C_{\mathrm{eq}}=0{,}5000\ \mu\mathrm{F}=500{,}0\ \mathrm{nF}$**. Un montage parallèle aurait au contraire doublé la capacité.
 
 ### Q19
 > [!INDICATION]
@@ -435,7 +439,7 @@ $$\nabla\times\vec B=\mu_0\vec j.$$
 
 Par intégration, pour un contour fermé $\mathcal C$ et une surface $S$ qui s'appuie sur lui :
 
-$$\boxed{\oint_{\mathcal C}\vec B\cdot d\vec\ell=\mu_0\iint_S\vec j\cdot d\vec S=\mu_0 I_{\mathrm{enlacé}}}$$
+$$\boxed{\oint_{\mathcal C}\vec B\cdot d\vec\ell=\mu_0\iint_S\vec j\cdot d\vec S=\mu_0 I_{\text{enlacé}}}$$
 
 Le courant est algébrique. Les doigts de la main droite suivent $\mathcal C$ quand le pouce pointe dans le sens de la normale choisie pour $S$.
 
@@ -464,19 +468,20 @@ La symétrie donne une **direction** mais ne fixe ni le signe de $B_y$ ni sa nor
 
 Le champ est tangent en chaque point à la ligne représentée. Pour une spire, on fait tourner les doigts de la main droite dans le sens du courant : le pouce donne le sens du champ sur l'axe au centre. On additionne les contributions des deux spires.
 
-Pour illustrer l'orientation sans supposer lisibles les flèches d'origine, prenons $+y$ vers la droite et $+z$ vers le haut. **Si les traversées du haut sont sortantes** ($\odot$) et celles du bas entrantes ($\otimes$), les champs axiaux des deux spires s'ajoutent vers la droite. Les lignes qui traversent la paire reviennent par l'extérieur :
+Sur les figures 6 et 7, $+y$ est dirigé vers la droite et $+z$ vers le haut. Pour $i>0$, les deux courants du haut sont sortants ($\odot$) et ceux du bas entrants ($\otimes$). Les deux spires créent donc sur l'axe un champ de même sens, **vers la droite**. Les lignes qui traversent la paire reviennent par l'extérieur.
 
 ```text
-                     ←─────────
-                  ↙             ↖
-                    ⊙         ⊙
- axe des spires     →    →    →
-                    ⊗         ⊗
-                  ↖             ↙
-                     ←─────────
+ z ↑             ╭────────←────────╮
+   │           ╭─╯                 ╰─╮
+   │           ↓     ⊙         ⊙     ↑
+   │           ╰──────────→──────────╯
+   │    ──────→───────────→───────────→──────  axe
+   │           ╭──────────→──────────╮
+   │           ↑     ⊗         ⊗     ↓
+   │           ╰─╮                 ╭─╯
+   │             ╰────────←────────╯
+   └─────────────────────────────────────────→ y
 ```
-
-Inverser les deux courants inverse toutes les flèches. La référence de sens pour $i>0$ n'apparaît pas dans le texte extrait : c'est la marque du courant sur la figure originale qui permet de fixer l'orientation absolue.
 
 Sur les parois latérales d'un tube de champ, $\vec B$ est tangent : le flux latéral est nul. Les flux en valeur absolue à l'entrée et à la sortie sont donc égaux par Maxwell-Thomson. Si le tube est mince et la section droite, ce flux vaut approximativement $B S_\perp$. **Un resserrement du tube correspond à un champ plus fort, un évasement à un champ plus faible.**
 
@@ -486,11 +491,15 @@ Sur les parois latérales d'un tube de champ, $\vec B$ est tangent : le flux lat
 
 #### Solution
 
-Par le théorème d'Ampère, chaque traversée dans le sens de la normale apporte $+\mu_0 i$ à la circulation, et chaque traversée en sens inverse apporte $-\mu_0 i$. Posons $k=n_+-n_-$. L'application numérique par unité de nombre d'enlacements est :
+Sur la figure 7, la flèche à droite du contour pointillé est dirigée vers le haut. Le parcours est donc antihoraire. Par la règle de la main droite, la normale à la surface plane délimitée par $\mathcal C$ sort de la feuille, suivant $+\vec e_x$.
 
-$$\boxed{\oint_{\mathcal C}\vec B\cdot d\vec\ell=k\,(1{,}26\times10^{-3}\ \mathrm{T\,m})}$$
+Le fil du haut à gauche est **hors du contour**. À l'intérieur, on compte une traversée positive en haut à droite et deux négatives en bas. Le courant enlacé est donc
 
-Par exemple, deux traversées positives donneraient $+2\mu_0i$, tandis qu'une positive et une négative donneraient zéro. Ce sont des cas distincts : **le contour pointillé et sa flèche sont indispensables pour choisir $k$**, et ils sont absents de l'extraction.
+$$I_{\text{enlacé}}=i-2i=-i.$$
+
+Avec $i=1{,}0\times10^3\ \mathrm A$, le théorème d'Ampère de Q21 donne
+
+$$\boxed{\oint_{\mathcal C}\vec B\cdot d\vec\ell=-\mu_0 i=-1{,}26\times10^{-3}\ \mathrm{T\,m}}$$
 
 > [!PIEGE]
 > Ne pas multiplier automatiquement par deux parce que le dispositif contient deux spires. On compte les intersections orientées avec la surface bordée par le contour, pas les spires visibles sur la page.
@@ -503,14 +512,12 @@ Par exemple, deux traversées positives donneraient $+2\mu_0i$, tandis qu'une po
 
 Gardons au mobile l'orientation dessinée : nord en haut et sud en bas. Les lettres de la figure permettent la comparaison suivante :
 
-| Alignement du mobile | Faces intérieures du stator, en haut et en bas | Interaction |
-|---|---|---|
-| Paire centrale, $x=0$ | N en haut, S en bas | N face à N et S face à S : répulsion. |
-| Paires latérales | S en haut, N en bas | N face à S et S face à N : attraction. |
+- **Paire centrale** ($x=0$) — En haut, N fait face à N. En bas, S fait face à S. Il y a répulsion.
+- **Paires latérales** — En haut, N fait face à S. En bas, S fait face à N. Il y a attraction.
 
 Dans l'alignement central symétrique, un petit déplacement longitudinal vers une paire attractive fait baisser l'énergie. On doit donc choisir **un sommet de $E_p$ à l'origine, avec un puits de chaque côté aux alignements attractifs**. L'origine additive de l'énergie n'a aucune importance ; ce sont bien les *positions* des extrema qui sélectionnent le profil.
 
-Les mots « Profil A », « Profil B », « Profil C » sont conservés dans l'extrait, mais pas les courbes. **Le critère de choix est déterminé, pas la lettre.**
+**C'est le profil B de la figure 8.** À l'origine, le profil A présente un minimum et le profil C a une pente non nulle.
 
 ### Q26
 > [!INDICATION]
@@ -520,7 +527,7 @@ Les mots « Profil A », « Profil B », « Profil C » sont conservés dans l'e
 
 La composante longitudinale de la force est $F_x=-dE_p/dx$. Pour qu'elle soit positive, l'énergie doit diminuer quand $x$ augmente. Pour qu'elle soit maximale, la tangente doit descendre **le plus fortement possible**.
 
-On place donc l'aimant entre la paire centrale répulsive et la paire de droite attractive, **à l'endroit le plus pentu du flanc descendant**. Aux alignements eux-mêmes, la tangente est horizontale, et la force longitudinale est nulle. Dans une représentation sinusoïdale, la position optimale est au milieu de l'intervalle ; pour un profil général, seule la pente permet de la fixer.
+On place donc l'aimant entre la paire centrale répulsive et la paire de droite attractive, **à l'endroit le plus pentu du flanc descendant**. Aux alignements eux-mêmes, la tangente est horizontale, et la force longitudinale est nulle. Sur le profil B de la figure 8, la pente est la plus négative à peu près à mi-distance des deux alignements.
 
 ### Q27
 > [!INDICATION]
@@ -528,7 +535,7 @@ On place donc l'aimant entre la paire centrale répulsive et la paire de droite 
 
 #### Solution
 
-Le signe du courant d'une spire détermine sa polarité, et son intensité détermine la force de son action. En alimentant successivement les groupes de spires avec des courants décalés en phase, on déplace la succession des configurations attractives et répulsives. Le train peut alors être **tiré vers un minimum qui avance**, au lieu de s'arrêter sur un minimum fixe.
+Le signe du courant d'une spire détermine sa polarité, et son intensité détermine la force de son action. En alimentant successivement les groupes de spires avec des courants décalés en phase, on déplace la succession des configurations attractives et répulsives. Le train peut alors être **tiré vers un minimum qui avance**. Avec un profil fixe, la force longitudinale s'annulerait au minimum puis s'inverserait dès que le train le dépasserait.
 
 Le contrôleur ajuste la phase des courants pour que l'aimant reste sur la pente descendante identifiée en Q26. Lors de l'accélération, la commutation doit devenir plus rapide. Un programme uniquement fonction du temps supposerait que le train passe exactement aux positions prévues. Avec une charge ou des pertes différentes, un déphasage pourrait réduire la poussée, voire l'inverser.
 
@@ -544,7 +551,9 @@ Avec une plaque isotherme, chaque face exposée $j$ évacue une puissance $\Phi_
 
 $$R_{\mathrm{th}}=\frac{1}{h\sum_j S_j}.$$
 
-Pour une plaque verticale de longueur $a$, de hauteur $b$ et d'épaisseur $e$, la tranche d'appui $ae$ n'échange pas avec l'air. Il reste les deux faces $ab$, les deux extrémités $be$ et la tranche supérieure $ae$ :
+Pour une plaque verticale de longueur $a$, de hauteur $b$ et d'épaisseur $e$, la tranche d'appui $ae$ n'échange pas avec l'air.
+
+Il reste les deux faces $ab$, les deux extrémités $be$ et la tranche supérieure $ae$ :
 
 $$S_{\mathrm{air}}=2ab+2be+ae.$$
 
@@ -659,16 +668,18 @@ Elle dépasse les 37 m demandés. Le modèle prévoit encore $v_{\mathrm{sommet}
 
 #### Solution
 
-Prenons comme origine de $\theta$ le point bas et comme sens positif le sens de parcours. En représentant la vitesse initiale vers la droite, on obtient, pour un point du premier quart :
+Comme sur la figure 11, la vitesse initiale est dirigée vers la gauche. L'angle $\theta$ se mesure à partir de la verticale descendante dans le sens horaire. Au point $M$ du premier quart de tour, le vecteur radial pointe vers le bas et la gauche, la tangente orientée vers le haut et la gauche.
 
 ```text
-                 sommet
-               .       .
-             .     O     .
-             .       ↘   .
-               .       M ↗ eθ, tangent
-                 ●      ↘ er, radial sortant
-                 → v0
+                      π
+                  .───●───.
+                .'         '.
+               /             \
+       π/2    ●       O       ●    3π/2
+               \    ╱ ┊      /
+          eθ ↖  M ╱ θ ┊     /
+              ↙   '───●───'
+            er     ← v0
 ```
 
 Au point bas, $\vec e_r$ pointe vers le bas et $\vec e_\theta$ dans le sens de $\vec v_0$. Sur le cercle, la position relative au centre est $R\vec e_r$. Les dérivées de la base mobile sont $\dot{\vec e}_r=\dot\theta\vec e_\theta$ et $\dot{\vec e}_\theta=-\dot\theta\vec e_r$. On en tire :
@@ -692,15 +703,25 @@ Le premier terme change la direction de la vitesse, le second sa norme.
 
 La réaction du rail n'a pas de composante tangentielle. Sur chacun des deux côtés, la tangente est verticale : la composante tangentielle de l'accélération est donc un vecteur dirigé vers le bas, de norme $g$. Elle ralentit la montée mais accélère la descente.
 
-Avec la convention graphique de Q33 :
+Sur le schéma de Q33, les trois flèches intérieures représentent les accélérations résultantes.
 
-| Angle | Composante normale | Composante tangentielle | Résultante |
-|---|---|---|---|
-| $\pi/2$ : flanc droit, montée | Gauche | Bas | Oblique vers la gauche et le bas. |
-| $\pi$ : sommet | Bas | Nulle | Verticale vers le bas. |
-| $3\pi/2$ : flanc gauche, descente | Droite | Bas | Oblique vers la droite et le bas. |
+```text
+                      π
+                  .───●───.
+                .'    ↓    '.
+               /             \
+       π/2    ● ↘     O     ↙ ●    3π/2
+               \    ╱ ┊      /
+          eθ ↖  M ╱ θ ┊     /
+              ↙   '───●───'
+            er     ← v0
+```
 
-En dessinant la vitesse initiale dans l'autre sens horizontal, il suffit de réfléchir les flèches droite/gauche : elles restent tournées **vers l'intérieur et vers le bas** sur les flancs. Les vitesses aux deux points de même altitude sont égales en norme par conservation de l'énergie.
+- **À $\theta=\pi/2$**, le train monte sur le flanc gauche. La composante normale pointe vers la droite et la composante tangentielle vers le bas. La résultante est donc oblique vers la droite et le bas.
+- **À $\theta=\pi$**, la tangente est horizontale. La composante tangentielle s'annule et seule subsiste la composante normale, verticale vers le bas.
+- **À $\theta=3\pi/2$**, le train descend sur le flanc droit. La composante normale pointe vers la gauche et la composante tangentielle vers le bas. La résultante est donc oblique vers la gauche et le bas.
+
+Les vitesses aux deux points de même altitude sont égales en norme par conservation de l'énergie. Les accélérations sur les deux flancs sont donc symétriques par rapport à la verticale.
 
 > [!PIEGE]
 > Au sommet, la composante tangentielle est nulle, pas l'accélération totale. La norme de l'accélération y vaut $v^2/R$ ; elle n'est pas imposée égale à $g$.
@@ -750,7 +771,7 @@ La condition initiale de vitesse est donc $1{,}8\ \mathrm{rad\,s^{-1}}$. Chaque 
 
 L'angle initial vaut zéro. La fin du looping est donc le premier instant où $\theta(t)=2\pi$, soit environ $6{,}28$ rad. Sur la figure, il faut partir de cette valeur sur l'axe vertical, rejoindre la courbe, puis descendre sur l'axe du temps.
 
-Dans l'extrait, les graduations subsistent mais pas la courbe. On retrouve la valeur à partir de Q36 ; l'angle étant croissant ici, on peut interpoler le temps en fonction de l'angle :
+Sur la figure 12, le point d'intersection est juste à droite de la graduation $5{,}0\ \mathrm s$. On lit **environ $5{,}1\ \mathrm s$**. Pour préciser cette valeur à partir de Q36, l'angle étant croissant, on peut interpoler le temps en fonction de l'angle.
 
 ```python
 t_tour = np.interp(2 * np.pi, res[:, 0], tabt)
@@ -758,7 +779,7 @@ t_tour = np.interp(2 * np.pi, res[:, 0], tabt)
 
 $$\boxed{t_{\mathrm{tour}}\simeq 5{,}05\ \mathrm s}$$
 
-Une lecture graphique à environ $5{,}1\ \mathrm s$ suffit. Pour vérifier l'ordre de grandeur, rouler tout le long à $27\ \mathrm{m\,s^{-1}}$ ne prendrait que $2\pi R/v_0\simeq 3{,}5\ \mathrm s$ : le passage réel du modèle doit durer davantage puisque la vitesse baisse dès que le train s'élève.
+Pour vérifier l'ordre de grandeur, rouler tout le long à $27\ \mathrm{m\,s^{-1}}$ ne prendrait que $2\pi R/v_0\simeq 3{,}5\ \mathrm s$ : le passage réel du modèle doit durer davantage puisque la vitesse baisse dès que le train s'élève.
 
 ## Partie D – L'arrivée
 
@@ -819,7 +840,7 @@ Le capteur enregistre la lumière durant tout cet intervalle : au lieu d'un poin
 
 $$\boxed{t_{\max}\simeq \frac{a}{|\gamma|v}=\frac{a(D-f')}{f'v}}$$
 
-Numériquement, la réduction optique est d'environ $1/59$. L'image se déplace donc à environ $0{,}254\ \mathrm{m\,s^{-1}}$ et parcourt $6{,}0\ \mathrm{\mu m}$ en **$2{,}4\times10^{-5}\ \mathrm s$, soit environ $24\ \mathrm{\mu s}$**. C'est un ordre de grandeur : un autre seuil de flou admissible changerait le facteur numérique.
+Numériquement, la réduction optique est d'environ $1/59$. L'image se déplace donc à environ $0{,}254\ \mathrm{m\,s^{-1}}$ et parcourt $6{,}0\ \mu\mathrm{m}$ en **$2{,}4\times10^{-5}\ \mathrm s$, soit environ $24\ \mu\mathrm{s}$**. C'est un ordre de grandeur : un autre seuil de flou admissible changerait le facteur numérique.
 
 > [!PIEGE]
 > Diviser directement $a$ par la vitesse du train mélange une longueur mesurée sur le capteur et une vitesse mesurée dans le plan objet.
@@ -845,17 +866,18 @@ La piste reçoit la force opposée. Étant fixe, elle ne gagne pas d'énergie ci
 
 #### Solution
 
-Prenons $+\vec e_x$ vers la droite, $+\vec e_z$ vers le haut, donc $+\vec e_y$ entrant dans la page. Choisissons $\vec e_y$ comme normale de flux : le sens positif associé est **horaire**. Le dessin montre une spire et le front d'un aimant en entrée ; les symboles $\otimes$ représentent son champ entrant.
+Sur la figure 16, $+\vec e_x$ pointe vers la droite et $+\vec e_z$ vers le bas. La normale $+\vec e_y$ sort donc de la page, dans le sens du champ de l'aimant ($\odot$).
+
+Par la règle de la main droite, le sens positif de la f.é.m. et du courant est **antihoraire**. On retrouve bien la flèche vers la gauche sur le côté supérieur de la spire. Le trait plein représente la spire et les pointillés délimitent la zone de champ de l'aimant.
 
 ```text
-                  sens + de e et de i
-                         →
-                ┌────────────────┐
-      ⊗    ⊗    ↑  ⊗  ⊗ ┆        ↓
-                │  ⊗  ⊗ ┆        │
-                └─────────←──────┘
-                0       x        ℓ     → X
-                        front →
+                     ← sens positif de e et i
+        ┌┄┄┄┄┄┄┄┬───────┬────────┐
+        ┆   ⊙   │   ⊙   ┆        │
+        ┆   ⊙   ↓   ⊙   ┆        ↑
+        ┆   ⊙   │   ⊙   ┆        │
+        └┄┄┄┄┄┄┄┴───────┴───→────┘
+       x−ℓ      0       x        ℓ    → X
 ```
 
 En abscisses fixes, la spire s'étend de 0 à $\ell$ et la zone de champ de $x-\ell$ à $x$. Pour $0<x<\ell$, la largeur commune est $x$, d'où $\Phi=B\ell x$. La spire étant fixe, la loi de Faraday donne directement :
@@ -866,7 +888,7 @@ On néglige l'inductance propre : il n'y a pas de terme en $di/dt$ dans la loi d
 
 $$\boxed{i=-\frac{B\ell v}{R}}$$
 
-Le signe négatif n'est pas à supprimer : pour $v>0$, il indique que le courant réel tourne dans le sens antihoraire et crée un champ sortant. Avec l'autre normale de référence, les valeurs algébriques de $e$ et de $i$ seraient toutes deux opposées, sans changer le phénomène.
+Le signe négatif n'est pas à supprimer : pour $v>0$, il indique que le courant réel tourne dans le sens horaire et crée un champ entrant. Avec l'autre normale de référence, les valeurs algébriques de $e$ et de $i$ seraient toutes deux opposées, sans changer le phénomène.
 
 ### Q44
 > [!INDICATION]
@@ -924,7 +946,10 @@ $$\boxed{\vec F_{\mathrm{spires}\to\mathrm{train}}=-N\frac{B^2\ell^2}{R}v\vec e_
 
 Sur la voie de freinage supposée horizontale, en négligeant les autres actions longitudinales, la projection de la deuxième loi de Newton donne $m\dot v=-N\alpha v$. On reconnaît une décroissance du premier ordre :
 
-$$\boxed{\dot v+\frac{v}{\tau}=0,\qquad \tau=\frac{mR}{NB^2\ell^2}}$$
+$$\boxed{\begin{aligned}
+\dot v+\frac{v}{\tau}&=0,\\
+\tau&=\frac{mR}{NB^2\ell^2}.
+\end{aligned}}$$
 
 Une résistance électrique plus grande laisse circuler moins de courant pour une même vitesse ; elle **augmente** donc le temps de freinage. Cette dépendance fournit un contrôle du placement de $R$ dans la formule.
 

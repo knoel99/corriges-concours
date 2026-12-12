@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-L'épreuve, d'une durée de 4 heures, calculatrice autorisée, suit le parcours d'un train du Blue Fire. Les quatre parties indépendantes portent sur le gaz naturel et la méthanation (Q1–Q11), un oscillateur électronique (Q12–Q20), le lancement et le mouvement du train (Q21–Q37), puis la photographie et le freinage inductif (Q38–Q48). Certains tracés des figures 7 et 8 manquent dans l'extraction ; on distingue ci-dessous les résultats physiques déterminés des lectures graphiques impossibles.
+L'épreuve, d'une durée de 4 heures, calculatrice autorisée, suit le parcours d'un train du Blue Fire. Les quatre parties indépendantes portent sur le gaz naturel et la méthanation (Q1–Q11), un oscillateur électronique (Q12–Q20), le lancement et le mouvement du train (Q21–Q37), puis la photographie et le freinage inductif (Q38–Q48).
 
 ## Partie A – Origines du Blue Fire
 
@@ -18,10 +20,10 @@ L'épreuve, d'une durée de 4 heures, calculatrice autorisée, suit le parcours 
 Les formules de Lewis sont les suivantes ; chaque paire de points représente un doublet non liant.
 
 ```text
-    H                         ..   ..
-    |                         
+    H
+    |                         ..  ..
 H — C — H       :N≡N:         O=C=O
-    |                         ..   ..
+    |                         ..  ..
     H
 ```
 
@@ -46,7 +48,7 @@ $$\begin{aligned}
 
 $$\boxed{\Delta_r H^\circ=-802{,}5\ \mathrm{kJ\,mol^{-1}}}$$
 
-La combustion est **exothermique** : à pression constante, le système cède de l'énergie thermique au milieu extérieur.
+La combustion est **exothermique**. À pression constante, si les produits reviennent à la température des réactifs et que seul intervient le travail des forces de pression, le système cède de la chaleur au milieu extérieur.
 
 ### Q4
 #### Solution
@@ -85,7 +87,7 @@ En décomposant le bilan en réaction à $T_i$, puis échauffement des produits,
 
 $$\boxed{T_f\simeq T_i-\frac{(1\ \mathrm{mol})\Delta_rH^\circ}{C_{p,P}}\simeq 2{,}51\times10^3\ \mathrm K\ \text{soit environ }2\,240\,^\circ\mathrm C}$$
 
-Ce modèle néglige notamment les dissociations. « Fermé adiabatique » ne fixe pas à lui seul la pression : pour un récipient **rigide**, on conserverait $U$, avec $C_{V,P}=C_{p,P}-11R$ pour ces onze moles de gaz parfaits. Comme $\Delta\nu_g=0$, $\Delta_rU^\circ=\Delta_rH^\circ$ ; on trouverait alors environ $3{,}27\times10^3\ \mathrm K$.
+Ce modèle néglige notamment les dissociations. L'hypothèse de pression constante convient à une flamme à l'air libre. Le seul caractère fermé et adiabatique du réacteur ne fixe pas la pression.
 
 ### II – Le Power to Gas
 
@@ -118,7 +120,9 @@ La constante, sans dimension, est nettement supérieure à 1 : **la méthanation
 ### Q9
 #### Solution
 
-D'après la loi de van't Hoff, $d\ln K^\circ/dT=\Delta_rH^\circ/(RT^2)<0$. **Augmenter la température défavorise le rendement d'équilibre** de la méthanation, exothermique. Une température trop basse ralentit en revanche la transformation. Le choix industriel est un compromis entre **conversion à l'équilibre et vitesse de production**.
+D'après la loi de van't Hoff, $d\ln K^\circ/dT=\Delta_rH^\circ/(RT^2)<0$. Si l'on chauffe le mélange à l'équilibre à pression fixée, $K^\circ$ diminue tandis que $Q_r$ reste d'abord inchangé à composition fixée. On a donc $Q_r>K^\circ$, ce qui favorise le sens inverse.
+
+**Augmenter la température défavorise le rendement d'équilibre** de la méthanation, exothermique. Une température trop basse ralentit en revanche la transformation. Le choix industriel est un compromis entre **conversion à l'équilibre et vitesse de production**.
 
 ### Q10
 #### Solution
@@ -156,9 +160,9 @@ Pour $\varepsilon>0$, $V_s=+V_{\mathrm{sat}}$ ; pour $\varepsilon<0$, $V_s=-V_{\
 
 Après fermeture de K, $V_-=u_c$. L'entrée inverseuse ne prélevant pas de courant, le courant dans $R$ charge le condensateur : $(V_s-u_c)/R=C\dot u_c$. Ainsi :
 
-$$\boxed{RC\dot u_c+u_c=V_s,\qquad u_c(0^+)=0}$$
+$$\boxed{RC\dot u_c+u_c=V_s}$$
 
-Sur le premier intervalle, le second membre vaut $+V_{\mathrm{sat}}$.
+Le condensateur étant initialement déchargé, la continuité de sa tension impose $u_c(0^+)=0$. Sur le premier intervalle, le second membre vaut $+V_{\mathrm{sat}}$.
 
 ### Q14
 #### Solution
@@ -212,7 +216,7 @@ $$\boxed{f=\frac{1}{2RC\ln(1+2R_2/R_1)}=1{,}049\ \mathrm{Hz}}$$
 ### Q18
 #### Solution
 
-On place **deux condensateurs de $1{,}000\ \mathrm{\mu F}$ en série**. Les inverses des capacités s'ajoutent, donc $C_{\mathrm{eq}}=C_1/2=0{,}5000\ \mathrm{\mu F}$, soit $500{,}0\ \mathrm{nF}$.
+On place **deux condensateurs de $1{,}000\ \mu\mathrm{F}$ en série**. Les inverses des capacités s'ajoutent, donc $C_{\mathrm{eq}}=C_1/2=0{,}5000\ \mu\mathrm{F}$, soit $500{,}0\ \mathrm{nF}$.
 
 ### Q19
 #### Solution
@@ -253,7 +257,7 @@ $$\nabla\times\vec B=\mu_0\vec j.$$
 
 Le théorème d'Ampère, sur un contour fermé $\mathcal C$ bordant une surface orientée $S$, s'écrit :
 
-$$\boxed{\oint_{\mathcal C}\vec B\cdot d\vec\ell=\mu_0\iint_S\vec j\cdot d\vec S=\mu_0 I_{\mathrm{enlacé}}}$$
+$$\boxed{\oint_{\mathcal C}\vec B\cdot d\vec\ell=\mu_0\iint_S\vec j\cdot d\vec S=\mu_0 I_{\text{enlacé}}}$$
 
 Les orientations de $S$ et de son bord sont associées par la règle de la main droite.
 
@@ -269,38 +273,39 @@ Le coefficient $B_y$ est algébrique.
 ### Q23
 #### Solution
 
-On enroule les doigts de la main droite dans le sens du courant de chaque spire : le pouce donne le sens du champ à son centre. Ainsi, dans le plan $(y,z)$ avec $y$ vers la droite et $z$ vers le haut, **si les deux courants du haut sortent du plan**, les lignes passant entre les spires sont orientées comme suit :
+Pour $i>0$, les courants sortent du plan en haut ($\odot$) et y entrent en bas ($\otimes$) sur les figures 6 et 7. La règle de la main droite appliquée à chaque spire donne **un champ dirigé vers la droite sur l'axe**, suivant $+\vec e_y$. Les lignes reviennent vers la gauche à l'extérieur.
 
 ```text
-               ↙       ←       ↖
-                  ⊙         ⊙
- axe commun       →    →    →
-                  ⊗         ⊗
-               ↖       ←       ↙
+ z ↑             ╭────────←────────╮
+   │           ╭─╯                 ╰─╮
+   │           ↓     ⊙         ⊙     ↑
+   │           ╰──────────→──────────╯
+   │    ──────→───────────→───────────→──────  axe
+   │           ╭──────────→──────────╮
+   │           ↑     ⊗         ⊗     ↓
+   │           ╰─╮                 ╭─╯
+   │             ╰────────←────────╯
+   └─────────────────────────────────────────→ y
 ```
-
-Les flèches sont inversées si les deux courants sont inversés. Les marques orientant $i$ ne sont pas lisibles dans l'extraction.
 
 Le flux est conservé le long d'un tube de champ puisque le flux latéral y est nul. Pour un tube mince, $B S_\perp$ est donc constant : **si le tube s'évase, le champ diminue ; s'il se resserre, le champ augmente.**
 
 ### Q24
 #### Solution
 
-Soit $k$ le nombre algébrique de traversées par le courant de la surface bordée par $\mathcal C$, une traversée dans le sens de la normale comptant $+1$. Le théorème d'Ampère donne :
+Sur la figure 7, le parcours de $\mathcal C$ est antihoraire. La normale associée $+\vec e_x$ sort du plan. Le contour entoure le courant sortant en haut à droite et les deux courants entrants du bas. Le courant enlacé vaut donc $i-2i=-i$. D'après le théorème d'Ampère,
 
-$$\boxed{\oint_{\mathcal C}\vec B\cdot d\vec\ell=k\mu_0i=k\,(1{,}26\times10^{-3}\ \mathrm{T\,m})}$$
-
-**La valeur signée de $k$ n'est pas déterminable dans l'extrait** : le parcours pointillé et sa flèche n'y apparaissent pas.
+$$\boxed{\oint_{\mathcal C}\vec B\cdot d\vec\ell=-\mu_0 i=-1{,}26\times10^{-3}\ \mathrm{T\,m}}$$
 
 ### Q25
 #### Solution
 
-En $x=0$, le pôle N de l'aimant fait face à N sur la plaque supérieure et son pôle S fait face à S sur la plaque inférieure. La configuration est répulsive, contrairement à l'alignement avec la paire voisine de droite ou de gauche, où les pôles opposés s'attirent. À orientation de l'aimant fixée, **il faut choisir le profil présentant un maximum d'énergie en $x=0$ et des minima en regard des paires voisines**. Les trois courbes ne sont pas visibles sous leurs libellés A, B, C ; leur lettre ne peut pas être attribuée sur cette extraction.
+En $x=0$, le pôle N de l'aimant fait face à N sur la plaque supérieure et son pôle S fait face à S sur la plaque inférieure. La configuration est répulsive, contrairement à l'alignement avec la paire voisine de droite ou de gauche, où les pôles opposés s'attirent. À orientation de l'aimant fixée, **seul le profil B** présente un maximum d'énergie en $x=0$ et des minima en regard des paires voisines.
 
 ### Q26
 #### Solution
 
-Puisque $F_x=-dE_p/dx$, on doit placer l'aimant **au point de pente la plus négative**, sur le flanc descendant allant de la paire centrale répulsive vers la paire attractive de droite. Ni le sommet ni le fond du puits ne conviennent : la pente y est nulle. Pour un profil sinusoïdal, le point recherché serait à mi-distance des deux alignements.
+Puisque $F_x=-dE_p/dx$, on doit placer l'aimant **au point de pente la plus négative**, sur le flanc descendant allant de la paire centrale répulsive vers la paire attractive de droite. Ni le sommet ni le fond du puits ne conviennent : la pente y est nulle. Sur le profil B de la figure 8, le point recherché est à peu près à mi-distance des deux alignements.
 
 ### Q27
 #### Solution
@@ -336,6 +341,19 @@ $$\boxed{T_{\mathrm{plaque}}(t)=T_{\mathrm{air}}+(T_0-T_{\mathrm{air}})e^{-t/\ta
 
 Pour $T_0>T_{\mathrm{air}}$, la courbe part de $T_0$, décroît avec une pente initiale $-(T_0-T_{\mathrm{air}})/\tau_{\mathrm{th}}$, puis s'aplatit vers l'asymptote horizontale $T_{\mathrm{air}}$ par valeurs supérieures.
 
+```text
+     T ↑
+    T0 ●
+       │╲
+       │ ╲
+       │  ╲__
+       │     ╲____
+       │          ╲____________
+  Tair ├···························
+       └───────────────────────────→ t
+       0
+```
+
 ### Q31
 #### Solution
 
@@ -361,16 +379,18 @@ Au sommet de la figure, il subsisterait même une vitesse $\sqrt{v_L^2-2gh}\sime
 ### Q33
 #### Solution
 
-On prend $\theta$ depuis le rayon vertical descendant, croissant dans le sens du mouvement. En $M$, $\vec e_r$ prolonge le rayon du centre vers $M$ ; $\vec e_\theta$ lui est perpendiculaire, tangent dans le sens de parcours. Par exemple, en dessinant $\vec v_0$ vers la droite :
+On prend $\theta$ depuis le rayon vertical descendant, croissant dans le sens horaire, avec $\vec v_0$ vers la gauche comme sur la figure 11. En $M$, $\vec e_r$ prolonge le rayon du centre vers $M$ et $\vec e_\theta$ lui est perpendiculaire, tangent dans le sens de parcours. Les trois flèches à l'intérieur du cercle représentent les accélérations de Q34.
 
 ```text
-                 sommet
-               .       .
-             .     O     .
-             .       ↘   .    le rayon va de O vers M
-               .       M ↗ eθ
-                 ●      ↘ er
-                 → v0
+                      π
+                  .───●───.
+                .'    ↓    '.
+               /             \
+       π/2    ● ↘     O     ↙ ●    3π/2
+               \    ╱ ┊      /
+          eθ ↖  M ╱ θ ┊     /
+              ↙   '───●───'
+            er     ← v0
 ```
 
 Comme $\vec v=v\vec e_\theta$ et $\dot{\vec e}_\theta=-\dot\theta\vec e_r$, avec $v=R\dot\theta$ :
@@ -380,13 +400,11 @@ $$\boxed{\vec a=-\frac{v^2}{R}\vec e_r+\dot v\,\vec e_\theta}$$
 ### Q34
 #### Solution
 
-La composante radiale pointe toujours vers le centre. La composante tangentielle est la projection de la pesanteur sur la tangente, puisque la réaction est normale.
+La composante radiale pointe toujours vers le centre. La composante tangentielle est la projection de la pesanteur sur la tangente, puisque la réaction est normale. Sur les deux flancs, cette projection est verticale vers le bas et les vitesses ont même norme par conservation de l'énergie mécanique à altitude égale.
 
-| Position | Accélération à tracer |
-|---|---|
-| $\theta=\pi/2$, flanc montant | Vers le centre horizontalement, **et vers le bas** ; résultante oblique intérieure. |
-| $\theta=\pi$, sommet | Tangente horizontale, donc **verticale vers le bas**, de norme $v^2/R$. |
-| $\theta=3\pi/2$, flanc descendant | Vers le centre horizontalement, **et vers le bas** ; résultante symétrique de celle du premier flanc. |
+- À $\theta=\pi/2$, sur le flanc gauche en montée, l'accélération pointe vers la droite et le bas.
+- À $\theta=\pi$, au sommet, la tangente est horizontale. L'accélération est **verticale vers le bas**, de norme $v^2/R$.
+- À $\theta=3\pi/2$, sur le flanc droit en descente, elle pointe vers la gauche et le bas.
 
 ### Q35
 #### Solution
@@ -415,7 +433,7 @@ La première colonne de `res` contient $\theta$, la seconde $\dot\theta$.
 ### Q37
 #### Solution
 
-La fin du tour est le **premier passage à $\theta=2\pi$**, dont on cherche l'abscisse sur la figure 12. La courbe étant effacée dans le texte, la même abscisse s'obtient par interpolation dans la première colonne de `res` :
+La fin du tour est le **premier passage à $\theta=2\pi$**. Sur la figure 12, l'horizontale d'ordonnée $6{,}28\ \mathrm{rad}$ coupe la courbe juste après $5\ \mathrm s$. Une interpolation dans la première colonne de `res` précise cette lecture.
 
 $$\boxed{t_{\mathrm{tour}}\simeq 5{,}05\ \mathrm s\quad\text{(environ }5{,}1\ \mathrm s\text{ graphiquement)}}$$
 
@@ -438,7 +456,7 @@ $$\boxed{d=\frac{f'D}{D-f'}=5{,}1\ \mathrm{cm}}$$
 
 Les $N_p=24\times10^6$ pixels carrés occupent la surface $L\ell$ du capteur. Ainsi :
 
-$$\boxed{a=\sqrt{\frac{L\ell}{N_p}}=6{,}0\ \mathrm{\mu m}}$$
+$$\boxed{a=\sqrt{\frac{L\ell}{N_p}}=6{,}0\ \mu\mathrm{m}}$$
 
 ### Q41
 #### Solution
@@ -447,7 +465,7 @@ Le mouvement est transverse à distance objet constante. Pendant $t_{\mathrm{exp
 
 $$\boxed{t_{\mathrm{exp}}\lesssim\frac{aD}{dv}=\frac{a(D-f')}{f'v}\simeq 2{,}4\times10^{-5}\ \mathrm s}$$
 
-La durée maximale est **de l'ordre de $24\ \mathrm{\mu s}$** pour ce critère de netteté.
+La durée maximale est **de l'ordre de $24\ \mu\mathrm{s}$** pour ce critère de netteté.
 
 ### Q42
 #### Solution
@@ -457,32 +475,40 @@ Le champ de l'aimant se déplace devant une spire fixe : le flux magnétique à 
 ### Q43
 #### Solution
 
-Choisissons la normale $+\vec e_y$ dans le sens de $\vec B$. Dans le croquis, $\vec e_x$ est vers la droite, $\vec e_z$ vers le haut et $+\vec e_y$ entre dans la page ($\otimes$). Le sens de référence commun de $e$ et $i$ est horaire. La ligne pointillée est le front de l'unique zone de champ.
+Comme sur la figure 16, l'axe $x$ pointe vers la droite et l'axe $z$ vers le bas. La normale $+\vec e_y$ sort du plan, dans le sens du champ ($\odot$).
+
+Le sens de référence commun de $e$ et $i$ est donc **antihoraire**. La spire est en trait plein et les pointillés délimitent la zone de champ de l'aimant.
 
 ```text
-                  sens positif →
-               ┌────────────────┐
-     ⊗    ⊗    ↑  ⊗   ┆         ↓
-               │  ⊗   ┆         │
-               └────────←───────┘
-               0      x         ℓ      → X
-                      front →
+                     ← sens positif de e et i
+        ┌┄┄┄┄┄┄┄┬───────┬────────┐
+        ┆   ⊙   │   ⊙   ┆        │
+        ┆   ⊙   ↓   ⊙   ┆        ↑
+        ┆   ⊙   │   ⊙   ┆        │
+        └┄┄┄┄┄┄┄┴───────┴───→────┘
+       x−ℓ      0       x        ℓ    → X
 ```
 
 En entrée, $0<x<\ell$ et le flux orienté vaut $\Phi=B\ell x$. La loi de Faraday et la loi d'Ohm, inductance propre négligée, donnent :
 
 $$\boxed{e=-\frac{d\Phi}{dt}=-B\ell v}$$
 
-$$\boxed{Ri=e,\qquad i=-\frac{B\ell v}{R}}$$
+$$\boxed{\begin{aligned}
+Ri&=e,\\
+i&=-\frac{B\ell v}{R}.
+\end{aligned}}$$
 
-Pour $v>0$, le courant réel est donc antihoraire en entrée.
+Pour $v>0$, le courant réel est donc horaire en entrée.
 
 ### Q44
 #### Solution
 
 Les forces de Laplace sur les portions horizontales soumises au champ se compensent. Seul le côté vertical gauche est dans le champ ; son orientation de référence est $+\vec e_z$. Comme $\vec e_z\times\vec e_y=-\vec e_x$, sa force est $-i\ell B\vec e_x$. Par Q43 :
 
-$$\boxed{\vec F_{\mathrm{aimant}\to\mathrm{spire}}=\alpha v\vec e_x,\qquad \alpha=\frac{B^2\ell^2}{R}}$$
+$$\boxed{\begin{aligned}
+\vec F_{\mathrm{aimant}\to\mathrm{spire}}&=\alpha v\vec e_x,\\
+\alpha&=\frac{B^2\ell^2}{R}.
+\end{aligned}}$$
 
 ### Q45
 #### Solution
@@ -500,7 +526,10 @@ $$\boxed{\vec F_{\mathrm{spires}\to\mathrm{train}}=-\frac{NB^2\ell^2}{R}v\vec e_
 
 En négligeant toute autre force longitudinale, le principe fondamental de la dynamique donne :
 
-$$\boxed{\dot v+\frac{v}{\tau}=0,\qquad \tau=\frac{mR}{NB^2\ell^2}}$$
+$$\boxed{\begin{aligned}
+\dot v+\frac{v}{\tau}&=0,\\
+\tau&=\frac{mR}{NB^2\ell^2}.
+\end{aligned}}$$
 
 ### Q47
 #### Solution
