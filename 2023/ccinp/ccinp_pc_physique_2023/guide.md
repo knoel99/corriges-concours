@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Physique du concours CCINP, filière PC, session 2023 (PC2P, durée 4 h, calculatrices autorisées). Le problème, « La qualité de l'air dans l'habitat », comporte **trois parties indépendantes** et **44 questions**, réparties approximativement à 25 % (partie I), 30 % (partie II), 45 % (partie III).
@@ -16,23 +18,23 @@
 
 **Difficulté et gestion du temps** : 4 h pour 44 questions (~5 min/question en moyenne) ; les trois parties sont indépendantes, on peut les aborder dans l'ordre. Questions de calcul rapide à ne pas manquer : Q5, Q6, Q12–Q13, Q15, Q18, Q20, Q22–Q23, Q28–Q31, Q34, Q37. Les questions plus longues (Q4, Q7, Q9–Q10, Q14, Q33–Q35, Q36, Q40, Q42–Q43) demandent un raisonnement structuré. Q35 est explicitement une démarche de résolution de problème : notations, hypothèses, calculs littéraux avant numériques.
 
-**Limite de la source** : extraction texte sans OCR des figures ; les schémas et courbes (figures 1 à 11) sont des images sans texte. Pour les questions qui s'y appuient (Q11, Q23, Q35, Q38, Q39, Q44), la méthode est donnée et la réponse déductible du texte, avec la limite signalée.
+**Lectures graphiques** : les questions Q23, Q35, Q38, Q39 et Q44 s'appuient sur les figures 6, 7, 9 et 11 du sujet ; les valeurs lues le sont à la précision du tracé.
 
 ## Partie I — Le renouvellement de l'air dans l'habitat
 
-Cette partie enchaîne la démonstration du premier principe pour un écoulement stationnaire (Q1–Q4) et son application à une VMC double flux (Q5–Q10). **Rappel de cours** : pour un système fermé, $\Delta U + \Delta E_c + \Delta E_p = W + Q$ ; le travail des forces pressantes à l'entrée d'un système ouvert fait intervenir $p/\rho$ ; l'enthalpie massique d'un gaz parfait ne dépend que de $T$ ($h = c_P T$) ; loi d'Ohm thermique $\Pi = \Delta T/R_{th}$.
+Cette partie enchaîne la démonstration du premier principe pour un écoulement stationnaire (Q1–Q4) et son application à une VMC double flux (Q5–Q10). **Rappel de cours** : pour un système fermé, $\Delta U + \Delta E_c + \Delta E_p = W + Q$ ; le travail des forces pressantes à l'entrée d'un système ouvert fait intervenir $p/\rho$ ; l'enthalpie massique d'un gaz parfait ne dépend que de $T$ ($h = c_P T$) ; loi d'Ohm thermique $\mathcal{P} = \Delta T/R_{th}$.
 
 **I.1 — Bilan énergétique pour un fluide en écoulement stationnaire**
 
 ### Q1
 > [!INDICATION]
-> Le système $(\Sigma^*)$ est un système **fermé** : sa masse totale est constante entre $t$ et $t+dt$.
+> Le système $(\mathcal{S}^*)$ est un système **fermé** : sa masse totale est constante entre $t$ et $t+dt$.
 
 > [!INDICATION]
-> Écrire la masse de $(\Sigma^*)$ à $t$ (contenu de $(\Sigma)$ + masse entrante $\delta m_1$) et à $t+dt$ (contenu de $(\Sigma)$ + masse sortante $\delta m_2$) ; en régime stationnaire, le contenu du volume de contrôle a même masse aux deux instants.
+> Écrire la masse de $(\mathcal{S}^*)$ à $t$ (contenu de $(\mathcal{S})$ + masse entrante $\delta m_1$) et à $t+dt$ (contenu de $(\mathcal{S})$ + masse sortante $\delta m_2$) ; en régime stationnaire, le contenu du volume de contrôle a même masse aux deux instants.
 
 #### Solution
-La masse de $(\Sigma^*)$ vaut $m(\Sigma,t) + \delta m_1$ à l'instant $t$ et $m(\Sigma,t+dt) + \delta m_2$ à l'instant $t+dt$. Système fermé = masse constante, et régime stationnaire = $m(\Sigma,t) = m(\Sigma,t+dt)$, donc :
+La masse de $(\mathcal{S}^*)$ vaut $m(\mathcal{S},t) + \delta m_1$ à l'instant $t$ et $m(\mathcal{S},t+dt) + \delta m_2$ à l'instant $t+dt$. Système fermé = masse constante, et régime stationnaire = $m(\mathcal{S},t) = m(\mathcal{S},t+dt)$, donc :
 
 $$\delta m_1 = \delta m_2$$
 
@@ -43,7 +45,7 @@ $$\boxed{\frac{\delta m_1}{dt} = \frac{\delta m_2}{dt} = D_m}$$
 
 ### Q2
 > [!INDICATION]
-> seules les sections d'entrée $(\Sigma_1)$ et de sortie $(\Sigma_2)$ sont le siège de forces pressantes extérieures sur $(\Sigma^*)$.
+> Seules les sections d'entrée $(\Sigma_1)$ et de sortie $(\Sigma_2)$ sont le siège de forces pressantes extérieures sur $(\mathcal{S}^*)$.
 
 > [!INDICATION]
 > À l'entrée, le fluide extérieur pousse $\delta m_1$ : travail reçu $p_1 s_1 v_1 dt = p_1\delta m_1/\rho_1$. À la sortie, le système cède $p_2 \delta m_2/\rho_2$ : travail reçu négatif. Diviser par la masse totale $D_m dt$.
@@ -57,16 +59,16 @@ Travail reçu à la sortie :
 
 $$\delta W_2 = -\frac{p_2}{\rho_2}D_m\,dt$$
 
-Le travail massique reçu par le fluide de $(\Sigma^*)$ vaut donc :
+Le travail massique reçu par le fluide de $(\mathcal{S}^*)$ vaut donc :
 
-$$\boxed{w = \frac{\delta W_1 + \delta W_2}{D_m\,dt} = \frac{p_1}{\rho_1} - \frac{p_2}{\rho_2}}$$
+$$\boxed{w_p = \frac{\delta W_1 + \delta W_2}{D_m\,dt} = \frac{p_1}{\rho_1} - \frac{p_2}{\rho_2}}$$
 
 > [!PIEGE]
 > Ne pas oublier le signe négatif à la sortie : le fluide du système fournit un travail au milieu extérieur, il en « reçoit » un négatif.
 
 ### Q3
 > [!INDICATION]
-> En régime stationnaire, l'énergie interne du contenu de $(\Sigma)$ est la même à $t$ et $t+dt$ ; seules comptent les masses $\delta m_1$ et $\delta m_2$ échangées.
+> En régime stationnaire, l'énergie interne du contenu de $(\mathcal{S})$ est la même à $t$ et $t+dt$ ; seules comptent les masses $\delta m_1$ et $\delta m_2$ échangées.
 
 #### Solution
 $$\boxed{dU = u_2\,\delta m_2 - u_1\,\delta m_1 = D_m\,(u_2 - u_1)\,dt}$$
@@ -79,19 +81,19 @@ $$dE_p = D_m\,(e_{p,2} - e_{p,1})\,dt$$
 
 ### Q4
 > [!INDICATION]
-> Appliquer le premier principe au système fermé $(\Sigma^*)$ : $\Delta U + \Delta E_c + \Delta E_p = W_{\text{pressantes}} + \Pi_u dt + \Pi_{th} dt$.
+> Appliquer le premier principe au système fermé $(\mathcal{S}^*)$ : $\Delta U + \Delta E_c + \Delta E_p = W_{\text{pressantes}} + \mathcal{P}_u dt + \mathcal{P}_{th} dt$.
 
 > [!INDICATION]
 > Remplacer le travail des forces pressantes par le résultat de Q2, puis faire apparaître $h = u + p/\rho$ : les termes en $p/\rho$ se compensent avec ceux de Q2.
 
 #### Solution
-Premier principe sur $(\Sigma^*)$ entre $t$ et $t+dt$ :
+Premier principe sur $(\mathcal{S}^*)$ entre $t$ et $t+dt$ :
 
-$$dU + dE_c + dE_p = D_m\left(\frac{p_1}{\rho_1} - \frac{p_2}{\rho_2}\right)dt + \Pi_u\,dt + \Pi_{th}\,dt$$
+$$dU + dE_c + dE_p = D_m\left(\frac{p_1}{\rho_1} - \frac{p_2}{\rho_2}\right)dt + \mathcal{P}_u\,dt + \mathcal{P}_{th}\,dt$$
 
 En remplaçant $dU$, $dE_c$, $dE_p$ par les expressions de Q3 et en regroupant $u_i + p_i/\rho_i = h_i$ :
 
-$$\boxed{D_m\left[(h_2 + e_{c,2} + e_{p,2}) - (h_1 + e_{c,1} + e_{p,1})\right] = \Pi_u + \Pi_{th}}$$
+$$\boxed{D_m\left[(h_2 + e_{c,2} + e_{p,2}) - (h_1 + e_{c,1} + e_{p,1})\right] = \mathcal{P}_u + \mathcal{P}_{th}}$$
 
 > [!METHODE]
 > Premier principe en écoulement stationnaire : c'est la **forme « enthalpique »** qui est opérationnelle — le terme $p/\rho$ du travail des forces pressantes fusionne avec l'énergie interne pour former l'enthalpie.
@@ -100,10 +102,10 @@ $$\boxed{D_m\left[(h_2 + e_{c,2} + e_{p,2}) - (h_1 + e_{c,1} + e_{p,1})\right] =
 
 ### Q5
 > [!INDICATION]
-> Loi d'Ohm thermique : le flux traversant les parois vaut $\Pi = (T_{int} - T_{ext})/R_{th}$ en régime stationnaire.
+> Loi d'Ohm thermique : le flux traversant les parois vaut $\mathcal{P} = (T_{int} - T_{ext})/R_{th}$ en régime stationnaire.
 
 #### Solution
-$$\boxed{R_{th} = \frac{T_{int} - T_{ext}}{\Pi_{th,p}} = \frac{20{,}0}{5{,}0\cdot 10^3} = 4{,}0\cdot 10^{-3}\ \mathrm{K\cdot W^{-1}}}$$
+$$\boxed{R_{th} = \frac{T_{int} - T_{ext}}{\mathcal{P}_{th,p}} = \frac{20{,}0}{5{,}0\cdot 10^3} = 4{,}0\cdot 10^{-3}\ \mathrm{K\cdot W^{-1}}}$$
 
 ### Q6
 > [!INDICATION]
@@ -127,13 +129,13 @@ $$c_P = \frac{1{,}4 \times 8{,}3}{0{,}4 \times 29\cdot 10^{-3}} \approx 1{,}0\cd
 
 ### Q7
 > [!INDICATION]
-> Choisir comme systèmes ouverts les deux courants d'air passant dans l'échangeur ; l'échangeur est isolé ($\Pi_{th}=0$) et sans pièce mobile ($\Pi_u=0$), et on néglige $\Delta e_c$, $\Delta e_p$.
+> Choisir comme systèmes ouverts les deux courants d'air passant dans l'échangeur ; l'échangeur est isolé de l'extérieur (ce que cède l'air vicié est reçu par l'air neuf) et sans pièce mobile ($\mathcal{P}_u=0$), et on néglige $\Delta e_c$, $\Delta e_p$.
 
 > [!INDICATION]
 > Pour un gaz parfait $h = c_P T$ : le bilan de la Q4 appliqué aux deux courants donne une relation entre les quatre températures.
 
 #### Solution
-Bilan sur l'échangeur (les deux débits massiques sont égaux à $D_m$) :
+Systèmes ouverts : la conduite d'air neuf ($T_{ext} \to T'_{ext}$) et la conduite d'air vicié ($T_{int} \to T'_{int}$), de même débit $D_m$. L'échangeur étant isolé du reste du système, le flux thermique $\mathcal{P}_{th}$ reçu par l'air neuf est cédé par l'air vicié : $D_m c_P (T'_{ext} - T_{ext}) = \mathcal{P}_{th}$ et $D_m c_P (T'_{int} - T_{int}) = -\mathcal{P}_{th}$. En sommant :
 
 $$D_m\,c_P (T'_{ext} - T_{ext}) + D_m\,c_P (T'_{int} - T_{int}) = 0$$
 
@@ -150,34 +152,34 @@ $$\boxed{T'_{int} = 5{,}0\ \degree\mathrm{C}}$$
 
 ### Q8
 > [!INDICATION]
-> L'air insufflé passe de $T'_{ext}$ à $T_{int}$ à débit $D_m$ : appliquer la Q4 (ou directement $\Pi = D_m c_P \Delta T$). Convertir $D_m = 150\ \mathrm{kg/h}$ en kg/s.
+> L'air insufflé passe de $T'_{ext}$ à $T_{int}$ à débit $D_m$ : appliquer la Q4 (ou directement $\mathcal{P} = D_m c_P \Delta T$). Convertir $D_m = 150\ \mathrm{kg/h}$ en kg/s.
 
 #### Solution
-$$\boxed{\Pi_{th,a} = D_m\, c_P\,(T_{int} - T'_{ext})}$$
+$$\boxed{\mathcal{P}_{th,a} = D_m\, c_P\,(T_{int} - T'_{ext})}$$
 
 Avec $D_m = 150/3600 = 4{,}17\cdot 10^{-2}\ \mathrm{kg\cdot s^{-1}}$ :
 
-$$\Pi_{th,a} = 4{,}17\cdot 10^{-2} \times 1002 \times 5{,}0$$
+$$\mathcal{P}_{th,a} = 4{,}17\cdot 10^{-2} \times 1002 \times 5{,}0$$
 
-$$\boxed{\Pi_{th,a} \approx 2{,}1\cdot 10^2\ \mathrm{W}}$$
+$$\boxed{\mathcal{P}_{th,a} \approx 2{,}1\cdot 10^2\ \mathrm{W}}$$
 
 ### Q9
 > [!INDICATION]
-> Bilan d'énergie pour l'air de la pièce en régime stationnaire : le chauffage $\Pi_c$ compense les pertes pariétales $\Pi_{th,p}$ et le réchauffage de l'air de ventilation de $T'_{ext}$ à $T_{int}$.
+> Bilan d'énergie pour l'air de la pièce en régime stationnaire : le chauffage $\mathcal{P}_c$ compense les pertes pariétales $\mathcal{P}_{th,p}$ et le réchauffage de l'air de ventilation de $T'_{ext}$ à $T_{int}$.
 
 #### Solution
-$$\boxed{\Pi_c = \Pi_{th,p} + \Pi_{th,a}}$$
+$$\boxed{\mathcal{P}_c = \mathcal{P}_{th,p} + \mathcal{P}_{th,a}}$$
 
-$$\Pi_c = 5{,}0\cdot 10^3 + 209 \approx 5{,}2\cdot 10^3\ \mathrm{W}$$
+$$\mathcal{P}_c = 5{,}0\cdot 10^3 + 209 \approx 5{,}2\cdot 10^3\ \mathrm{W}$$
 
-$$\boxed{\Pi_c \approx 5{,}2\ \mathrm{kW}}$$
+$$\boxed{\mathcal{P}_c \approx 5{,}2\ \mathrm{kW}}$$
 
 > [!PIEGE]
-> Ne pas retrancher $\Pi_{th,a}$ à $\Pi_{th,p}$ : l'air insufflé arrive à 15 °C, il faut encore lui fournir de la chaleur pour atteindre 20 °C — le chauffage fournit les deux postes.
+> Ne pas retrancher $\mathcal{P}_{th,a}$ à $\mathcal{P}_{th,p}$ : l'air insufflé arrive à 15 °C, il faut encore lui fournir de la chaleur pour atteindre 20 °C — le chauffage fournit les deux postes.
 
 ### Q10
 > [!INDICATION]
-> En simple flux, l'air entre à $T_{ext} = 0{,}0\ \degree\mathrm{C}$ : recommencer Q8–Q9 avec $T'_{ext}$ remplacé par $T_{ext}$, puis calculer le pourcentage $(\Pi'_c - \Pi_c)/\Pi'_c$.
+> En simple flux, l'air entre à $T_{ext} = 0{,}0\ \degree\mathrm{C}$ : recommencer Q8–Q9 avec $T'_{ext}$ remplacé par $T_{ext}$, puis calculer le pourcentage $(\mathcal{P}'_c - \mathcal{P}_c)/\mathcal{P}'_c$.
 
 > [!INDICATION]
 > Échange parfait = l'air vicié ressort à $T_{ext}$ : utiliser la relation de Q7 pour trouver $T'_{ext}$ dans ce cas limite.
@@ -185,29 +187,29 @@ $$\boxed{\Pi_c \approx 5{,}2\ \mathrm{kW}}$$
 #### Solution
 Flux de réchauffage de l'air insufflé :
 
-$$\Pi'_{th,a} = D_m\, c_P\,(T_{int} - T_{ext}) = 4{,}17\cdot 10^{-2} \times 1002 \times 20{,}0 \approx 8{,}3\cdot 10^2\ \mathrm{W}$$
+$$\mathcal{P}'_{th,a} = D_m\, c_P\,(T_{int} - T_{ext}) = 4{,}17\cdot 10^{-2} \times 1002 \times 20{,}0 \approx 8{,}3\cdot 10^2\ \mathrm{W}$$
 
-Puissance de chauffage : $\Pi'_c = \Pi_{th,p} + \Pi'_{th,a} \approx 5{,}8\ \mathrm{kW}$ (5 835 W). Pourcentage économisé avec la double flux :
+Puissance de chauffage : $\mathcal{P}'_c = \mathcal{P}_{th,p} + \mathcal{P}'_{th,a} \approx 5{,}8\ \mathrm{kW}$ (5 835 W). Pourcentage économisé avec la double flux :
 
-$$\boxed{\frac{\Pi'_c - \Pi_c}{\Pi'_c} = \frac{5835 - 5209}{5835} \approx 0{,}107 \ \text{soit} \approx 11\ \%}$$
+$$\boxed{\frac{\mathcal{P}'_c - \mathcal{P}_c}{\mathcal{P}'_c} = \frac{5835 - 5209}{5835} \approx 0{,}107 \ \text{soit} \approx 11\ \%}$$
 
-Si l'échange est parfait ($T'_{int} = T_{ext}$), la relation de Q7 donne $T'_{ext} = T_{int}$ : l'air est insufflé à 20 °C, $\Pi_c = \Pi_{th,p} = 5{,}0\ \mathrm{kW}$, et :
+Si l'échange est parfait ($T'_{int} = T_{ext}$), la relation de Q7 donne $T'_{ext} = T_{int}$ : l'air est insufflé à 20 °C, $\mathcal{P}_c = \mathcal{P}_{th,p} = 5{,}0\ \mathrm{kW}$, et :
 
-$$\boxed{\frac{\Pi'_c - \Pi_c}{\Pi'_c} = \frac{835}{5835} \approx 0{,}143 \ \text{soit} \approx 14\ \%}$$
+$$\boxed{\frac{\mathcal{P}'_c - \mathcal{P}_c}{\mathcal{P}'_c} = \frac{835}{5835} \approx 0{,}143 \ \text{soit} \approx 14\ \%}$$
 
 #### Compléments de cours — Partie I (thermodynamique des systèmes ouverts, transferts thermiques)
 
 **Premier principe pour un écoulement stationnaire.** Pour un volume de contrôle fixe parcouru par un fluide, on construit le système fermé constitué du fluide contenu à $t$ plus la masse qui entre pendant $dt$. La conservation de la masse donne l'égalité des débits massiques entrée/sortie ($D_m$). Le premier principe, avec le travail des forces pressantes $p/\rho$ à chaque section, se réécrit avec l'enthalpie massique $h = u + p/\rho$ :
 
-$$D_m\left[(h_2+e_{c,2}+e_{p,2}) - (h_1+e_{c,1}+e_{p,1})\right] = \Pi_u + \Pi_{th}$$
+$$D_m\left[(h_2+e_{c,2}+e_{p,2}) - (h_1+e_{c,1}+e_{p,1})\right] = \mathcal{P}_u + \mathcal{P}_{th}$$
 
 **Gaz parfait.** Relation de Mayer $C_P - C_V = nR$, rapport $\gamma = C_P/C_V$, d'où $c_P = \gamma R/((\gamma-1)M)$ et $c_V = R/((\gamma-1)M)$ ; pour l'air ($M \approx 29\ \mathrm{g/mol}$, $\gamma = 1{,}4$) : $c_P \approx 1{,}0\ \mathrm{kJ\cdot kg^{-1}\cdot K^{-1}}$. L'enthalpie massique d'un gaz parfait ne dépend que de $T$ : $h = c_P T$ (de même $u = c_V T$).
 
-**Transferts thermiques en régime stationnaire.** Loi d'Ohm thermique $\Pi = \Delta T/R_{th}$ (flux = différence de température sur résistance thermique, en K/W). Un échangeur thermique isolé, parcouru par deux courants de même débit, conserve la somme des puissances enthalpiques : $D_m c_P(T'_{ext}-T_{ext}) + D_m c_P(T'_{int}-T_{int}) = 0$. Pour un logement ventilé, le chauffage compense à la fois les pertes pariétales et le réchauffage de l'air neuf : $\Pi_c = \Pi_{th,p} + D_m c_P (T_{int} - T_{air\ insufflé})$.
+**Transferts thermiques en régime stationnaire.** Loi d'Ohm thermique $\mathcal{P} = \Delta T/R_{th}$ (flux = différence de température sur résistance thermique, en K/W). Un échangeur thermique isolé, parcouru par deux courants de même débit, conserve la somme des puissances enthalpiques : $D_m c_P(T'_{ext}-T_{ext}) + D_m c_P(T'_{int}-T_{int}) = 0$. Pour un logement ventilé, le chauffage compense à la fois les pertes pariétales et le réchauffage de l'air neuf : $\mathcal{P}_c = \mathcal{P}_{th,p} + D_m c_P (T_{int} - T_{air\ insufflé})$.
 
 ## Partie II — L'humidité de l'air dans l'habitat
 
-Cette partie passe du corps pur (diagramme des phases) au mélange air sec + vapeur d'eau (Q11–Q15), puis au capteur capacitif : électromagnétisme en régime quasi-statique dans le condensateur (Q16–Q20) et pont de Sauty (Q21–Q23). **Rappel de cours** : loi de Dalton $p = \sum p_i$ et gaz parfait $p_i V = (m_i/M_i)RT$ pour chaque espèce ; degré hygrométrique $\phi = p_e/p_{e,sat}$ ; un plan de symétrie de la distribution de charges contient le champ électrique ; théorème de Gauss ; ARQS valide si les dimensions $\ll \lambda/(2\pi)$ ; impédance d'un dipôle parallèle $Z = (1/R + jC\omega)^{-1}$.
+Cette partie passe du corps pur (diagramme des phases) au mélange air sec + vapeur d'eau (Q11–Q15), puis au capteur capacitif : électromagnétisme en régime quasi-statique dans le condensateur (Q16–Q20) et pont de Sauty (Q21–Q23). **Rappel de cours** : loi de Dalton $p = \sum p_i$ et gaz parfait $p_i V = (m_i/M_i)RT$ pour chaque espèce ; degré hygrométrique $\varphi = p_e/p_{e,sat}$ ; un plan de symétrie de la distribution de charges contient le champ électrique ; théorème de Gauss ; ARQS valide si les dimensions $\ll \lambda = c/f$ ; impédance d'un dipôle parallèle $Z = (1/R + jC\omega)^{-1}$.
 
 **II.1 — L'air humide**
 
@@ -219,19 +221,25 @@ Cette partie passe du corps pur (diagramme des phases) au mélange air sec + vap
 Diagramme $(p,T)$ de l'eau : courbes de sublimation (solide–gaz), de fusion (solide–liquide, quasi verticale, pente négative pour l'eau) et de vaporisation (liquide–gaz), toutes issues du **point triple** ($T_t \approx 273{,}16\ \mathrm{K}$, $p_t \approx 6{,}1\cdot 10^2\ \mathrm{Pa}$) où coexistent les trois phases ; la courbe de vaporisation s'arrête au **point critique** ($T_c \approx 647\ \mathrm{K}$, $p_c \approx 2{,}2\cdot 10^7\ \mathrm{Pa}$) au-delà duquel liquide et vapeur ne sont plus distinguables (fluide supercritique).
 
 ```text
-p ^   solide | liquide
-  |        /|       |
-  |       / |       |  vapeur
-  |      /  |       |
-  |   Tt,pt  fusion|..............
-  |    •----|--------------• C (critique)
-  |         |    vaporisation
-  +----------------------------> T
+p
+^            fusion
+|               \
+|     SOLIDE     \          LIQUIDE              • C (point critique)
+|                 \                          . '
+|                  \                    . '
+|                   \              . '   vaporisation
+|                    \        . '
+|                     \  . '
+|                      • T (point triple)        GAZ (vapeur)
+|                 . '
+|            . '   sublimation
+|       . '
++----------------------------------------------------------> T
 ```
 
 ### Q12
 > [!INDICATION]
-> Loi de Dalton : $p_0 = p_{as} + p_e$, avec $p_e = \phi p_{e,sat}(T)$. Chaque espèce obéit à l'équation des gaz parfaits.
+> Loi de Dalton : $p_0 = p_{as} + p_e$, avec $p_e = \varphi\,p_{e,sat}(T)$. Chaque espèce obéit à l'équation des gaz parfaits.
 
 > [!INDICATION]
 > $m_i = M_i p_i V/(RT)$ ; l'humidité spécifique est le rapport $m_e/m_{as}$, qui se simplifie en $(M_e p_e)/(M_{as} p_{as})$.
@@ -247,7 +255,7 @@ $$m_e = \frac{18\cdot 10^{-3} \times 1265 \times 50}{2432} \approx 0{,}47\ \math
 
 $$m_{as} = \frac{29\cdot 10^{-3} \times 9{,}87\cdot 10^4 \times 50}{2432} \approx 58{,}9\ \mathrm{kg}$$
 
-$$\boxed{\varphi = \frac{m_e}{m_{as}} = \frac{M_e\,p_e}{M_{as}\,p_{as}} \approx 8{,}0\cdot 10^{-3}\ \mathrm{kg_{eau}/kg_{as}}}$$
+$$\boxed{\phi = \frac{m_e}{m_{as}} = \frac{M_e\,p_e}{M_{as}\,p_{as}} \approx 8{,}0\cdot 10^{-3}\ \mathrm{kg_{eau}/kg_{as}}}$$
 
 ### Q13
 > [!INDICATION]
@@ -289,7 +297,7 @@ $$\boxed{D_{v,m} = \frac{S}{C_{lim} - C_{ext}}}$$
 #### Solution
 $$\boxed{D_{v,m} = \frac{0{,}30}{1{,}0\cdot 10^{-2} - 7{,}0\cdot 10^{-3}} = \frac{0{,}30}{3{,}0\cdot 10^{-3}} = 100\ \mathrm{m^3\cdot h^{-1}}}$$
 
-À $20\ \degree\mathrm{C}$, $\rho_{air} \approx \dfrac{p_0 M_{as}}{RT} \approx 1{,}2\ \mathrm{kg\cdot m^{-3}}$, donc $D_v \approx 150/1{,}2 \approx 126\ \mathrm{m^3\cdot h^{-1}} > 100\ \mathrm{m^3\cdot h^{-1}}$ : **le débit de la VMC double flux convient**, avec une marge d'environ 25 %.
+À $20\ \degree\mathrm{C}$, $\rho_{air} \approx \dfrac{p_0 M_{as}}{RT} \approx 1{,}19\ \mathrm{kg\cdot m^{-3}}$, donc $D_v \approx 150/1{,}19 \approx 126\ \mathrm{m^3\cdot h^{-1}} > 100\ \mathrm{m^3\cdot h^{-1}}$ : **le débit de la VMC double flux convient**, avec une marge d'environ 25 %.
 
 **II.2 — Principe d'un capteur d'humidité capacitif**
 
@@ -298,7 +306,7 @@ $$\boxed{D_{v,m} = \frac{0{,}30}{1{,}0\cdot 10^{-2} - 7{,}0\cdot 10^{-3}} = \fra
 > Invariance par rotation autour de $(O,\vec{u_z})$ → pas de dépendance en $\theta$. Tout plan contenant l'axe est plan de symétrie des charges → le champ y est contenu.
 
 #### Solution
-Invariance par rotation autour de $(O,\vec{u_z})$ : les composantes de $\vec{E}$ ne dépendent pas de $\theta$. Le plan $(\vec{u_r},\vec{u_z})$ passant par M est un plan de symétrie de la distribution de charges, donc $E_\theta = 0$ :
+Invariance par rotation autour de $(O,\vec{u_z})$ : les composantes de $\vec{E}$ ne dépendent pas de $\theta$. Le plan $(\vec{u_r},\vec{u_z})$ passant par M est un plan de symétrie de la distribution de charges et de courants, donc $E_\theta = 0$ :
 
 $$\boxed{\vec{E}(M,t) = E_r(r, z, t)\,\vec{u_r} + E_z(r, z, t)\,\vec{u_z}}$$
 
@@ -325,40 +333,43 @@ $$\boxed{\vec{E}(M,t) = E_z(r,t)\,\vec{u_z}}$$
 
 ### Q18
 > [!INDICATION]
-> Appliquer le théorème de Gauss à une « boîte à pilules » qui englobe l'armature supérieure : une face dans le conducteur ($E=0$), une face dans le gap, surface latérale négligeable.
+> Appliquer le théorème de Gauss à un cylindre fermé d'axe $(O,\vec{u_z})$ qui entoure l'armature supérieure : une base entre les armatures, l'autre à l'extérieur (champ nul d'après l'énoncé). Attention à l'orientation de la normale sortante.
 
 #### Solution
-Le flux à travers la face supérieure (section $\pi a^2$, champ uniforme $E_0(t)$) vaut $E_0(t)\,\pi a^2$ ; la charge intérieure est $q(t)$ :
+Surface de Gauss : cylindre fermé d'axe $(O,\vec{u_z})$ et de rayon $a$ entourant l'armature supérieure (charge $q(t)$, en $z=d$) ; base inférieure entre les armatures (normale sortante $-\vec{u_z}$), base supérieure à l'extérieur (champ nul). Le flux latéral est nul (champ selon $\vec{u_z}$), celui de la base inférieure vaut $-E_{0,z}(t)\,\pi a^2$ ; la charge intérieure est $q(t)$ :
 
-$$E_0(t)\,\pi a^2 = \frac{q(t)}{\varepsilon_0}$$
+$$-E_{0,z}(t)\,\pi a^2 = \frac{q(t)}{\varepsilon_0}$$
 
-$$\boxed{\vec{E}_0(t) = \frac{q(t)}{\varepsilon_0\,\pi a^2}\,\vec{u_z} = \frac{q_0\cos(2\pi f t)}{\varepsilon_0\,\pi a^2}\,\vec{u_z}}$$
+$$\boxed{\vec{E}_0(t) = -\frac{q(t)}{\varepsilon_0\,\pi a^2}\,\vec{u_z} = -\frac{q_0\cos(2\pi f t)}{\varepsilon_0\,\pi a^2}\,\vec{u_z}}$$
+
+> [!PIEGE]
+> L'armature supérieure porte $q(t)$ et $\vec{u_z}$ est dirigé vers le haut : pour $q>0$, le champ va de l'armature positive vers l'armature négative, donc selon $-\vec{u_z}$. Le signe se retrouve en Q20 : $V_0(z=d) - V_0(z=0) = +q/C$.
 
 ### Q19
 > [!INDICATION]
 > Le champ total est $\vec{E}_0 + \vec{E}_2$ ; la condition $rot\,\vec{E} \approx 0$ exige que le terme correctif soit négligeable devant le terme principal.
 
 > [!INDICATION]
-> $a \ll c/f$ signifie $a \ll \lambda/(2\pi)$ : interpréter en termes de longueur d'onde et de régime quasi-statique.
+> $c/f$ est la longueur d'onde $\lambda$ : interpréter en termes de longueur d'onde et de régime quasi-statique.
 
 #### Solution
-Condition : $\boxed{\dfrac{E_2}{E_0} \ll 1}$. Elle est réalisée si $a \ll \dfrac{c}{f} = \dfrac{\lambda}{2\pi}$. **Interprétation** : la taille du condensateur est très petite devant la longueur d'onde à la fréquence $f$ ; on est en **régime quasi-statique** (ARQS) — le champ à l'instant $t$ est le champ électrostatique des charges présentes à ce même instant, les effets de propagation étant négligeables.
+Condition : $\boxed{\dfrac{E_2}{E_0} \ll 1}$. Elle est réalisée si $a \ll \dfrac{c}{f} = \lambda$. **Interprétation** : la taille du condensateur est très petite devant la longueur d'onde $\lambda$ à la fréquence $f$ (durée de propagation $a/c$ très petite devant la période $1/f$) ; on est en **régime quasi-statique** (ARQS) — le champ à l'instant $t$ est le champ électrostatique des charges présentes à ce même instant, les effets de propagation étant négligeables.
 
 ### Q20
 > [!INDICATION]
 > $\vec{E}_0 = -\overrightarrow{grad}\,V_0$ avec un champ uniforme selon $\vec{u_z}$ s'intègre directement en $z$.
 
 > [!INDICATION]
-> $U = V_0(d) - V_0(0) = -E_0 d$ ; par définition $C = q/|U|$.
+> $V_0(d) - V_0(0) = -E_{0,z}\,d$, positif si $q > 0$ ; la capacité est définie par $q = C\,[V_0(d) - V_0(0)]$ ($q$ : charge de l'armature en $z = d$).
 
 #### Solution
-$$\frac{\partial V_0}{\partial z} = -E_0(t)$$
+$$\frac{\partial V_0}{\partial z} = -E_{0,z}(t) = \frac{q(t)}{\varepsilon_0\,\pi a^2}$$
 
-$$\boxed{V_0(M,t) = -E_0(t)\,z + C(t)}$$
+$$\boxed{V_0(M,t) = \frac{q(t)}{\varepsilon_0\,\pi a^2}\,z + \mathrm{cste}}$$
 
-$$V_0(d) - V_0(0) = -E_0(t)\,d = -\frac{q(t)\,d}{\varepsilon_0\,\pi a^2}$$
+$$V_0(d) - V_0(0) = \frac{q(t)\,d}{\varepsilon_0\,\pi a^2}$$
 
-$$\boxed{C = \frac{q}{|U|} = \frac{\varepsilon_0\,\pi a^2}{d}}$$
+$$\boxed{C = \frac{q}{V_0(d) - V_0(0)} = \frac{\varepsilon_0\,\pi a^2}{d}}$$
 
 ### Q21
 > [!INDICATION]
@@ -378,7 +389,7 @@ $$\boxed{u = \frac{R_2 Z_0 - R_1 Z}{(R_1+R_2)(Z_0+Z)}\,e}$$
 > Équilibre = $u = 0$ pour tout $e$, soit $R_2 Z_0 = R_1 Z$. Écrire $Z_0$ et $Z$ (associations parallèles $R//C$) sous la forme $R/(1+jRC\omega)$.
 
 > [!INDICATION]
-> Après produit en croix, identifier parties réelle et imaginaire (elles doivent s'annuler séparément, le rapport étant vrai à toute pulsation).
+> Après produit en croix, identifier parties réelle et imaginaire : une égalité entre deux complexes équivaut à deux égalités réelles.
 
 #### Solution
 $Z_0 = \dfrac{R_0}{1+jR_0C_0\omega}$, $Z = \dfrac{R}{1+jRC\omega}$. La condition $R_2Z_0 = R_1Z$ s'écrit :
@@ -392,7 +403,7 @@ $$\boxed{R = \frac{R_2}{R_1}\,R_0}$$
 $$\boxed{C = \frac{R_1}{R_2}\,C_0}$$
 
 > [!PIEGE]
-> L'équilibre doit être réalisé à **toute** pulsation : c'est pourquoi on identifie séparément les deux parties de l'équation complexe, ce qui fournit deux conditions (une pour $R$, une pour $C$).
+> La condition d'équilibre est une égalité entre **complexes** : elle fournit deux conditions réelles (une pour $R$, une pour $C$), d'où les deux réglages $R_0$ et $C_0$. Ici, elles ne dépendent pas de $\omega$.
 
 ### Q23
 > [!INDICATION]
@@ -401,19 +412,23 @@ $$\boxed{C = \frac{R_1}{R_2}\,C_0}$$
 #### Solution
 $$C = \frac{R_1}{R_2}\,C_0 = 0{,}1 \times 1{,}44\ \mathrm{nF} = 144\ \mathrm{pF} = 1{,}44\cdot 10^{-10}\ \mathrm{F}$$
 
-Le degré hygrométrique de la pièce est la valeur lue sur la **courbe d'étalonnage (figure 6)** à l'abscisse $C = 144\ \mathrm{pF}$. (Figure 6 = image non OCRisée dans la source texte : la capacité à lire, $144\ \mathrm{pF}$, est déductible du texte ; la lecture graphique elle-même n'est pas restituable ici.)
+Lecture de la **courbe d'étalonnage (figure 6)** à l'ordonnée $C = 144\ \mathrm{pF}$ (la courbe passe par $140\ \mathrm{pF}$ à 30 % et $145\ \mathrm{pF}$ vers 52 %) :
+
+$$\boxed{\varphi \approx 48\ \%}$$
+
+(lecture graphique, à quelques pour cent près).
 
 #### Compléments de cours — Partie II (air humide, condensateur, pont de Sauty)
 
-**Air humide.** Mélange idéal de gaz parfaits : loi de Dalton $p = p_{as} + p_e$ ; chaque espèce vérifie $p_i V = (m_i/M_i)RT$. Degré hygrométrique $\phi = p_e/p_{e,sat}(T)$ ; humidité spécifique $\varphi = m_e/m_{as} = (M_e p_e)/(M_{as} p_{as})$. Saturer un volume $V$ à $T$ fixée : ajouter $\Delta m_e = M_e V (p_{e,sat}-p_e)/(RT)$ de vapeur. Bilan sur une espèce dans un volume balayé à débit $D_v$ : $V\,dC/dt = S + D_v C_{ext} - D_v C$.
+**Air humide.** Mélange idéal de gaz parfaits : loi de Dalton $p = p_{as} + p_e$ ; chaque espèce vérifie $p_i V = (m_i/M_i)RT$. Degré hygrométrique $\varphi = p_e/p_{e,sat}(T)$ ; humidité spécifique $\phi = m_e/m_{as} = (M_e p_e)/(M_{as} p_{as})$. Saturer un volume $V$ à $T$ fixée : ajouter $\Delta m_e = M_e V (p_{e,sat}-p_e)/(RT)$ de vapeur. Bilan sur une espèce dans un volume balayé à débit $D_v$ : $V\,dC/dt = S + D_v C_{ext} - D_v C$.
 
-**Condensateur cylindrique en régime quasi-statique.** Symétrie cylindrique + plans de symétrie contenant l'axe → $\vec{E} = E_r(r,z,t)\vec{u_r} + E_z(r,z,t)\vec{u_z}$. Si $rot\,\vec{E}\approx 0$ et $d \ll a$ : $E_r/E_z \sim d/a \ll 1$, puis $div\,\vec{E}=0$ (vide) → $\vec{E} = E_z(r,t)\vec{u_z}$. Champ uniforme (effets de bord négligeables) : Gauss sur une boîte englobant l'armature → $E_0 = q/(\varepsilon_0\pi a^2)$ ; $V_0(z) = -E_0 z + C$ ; $C = \varepsilon_0\pi a^2/d$. Validité de l'ARQS : $a \ll \lambda/(2\pi) = c/(2\pi f)$.
+**Condensateur cylindrique en régime quasi-statique.** Symétrie cylindrique + plans de symétrie contenant l'axe → $\vec{E} = E_r(r,z,t)\vec{u_r} + E_z(r,z,t)\vec{u_z}$. Si $rot\,\vec{E}\approx 0$ et $d \ll a$ : $E_r/E_z \sim d/a \ll 1$, puis $div\,\vec{E}=0$ (vide) → $\vec{E} = E_z(r,t)\vec{u_z}$. Champ uniforme (effets de bord négligeables) : Gauss sur un cylindre entourant l'armature supérieure → $\vec{E}_0 = -q/(\varepsilon_0\pi a^2)\,\vec{u_z}$ ; $V_0(z) = qz/(\varepsilon_0\pi a^2) + \mathrm{cste}$ ; $C = \varepsilon_0\pi a^2/d$. Validité de l'ARQS : $a \ll \lambda = c/f$.
 
 **Pont de Sauty.** Deux branches en parallèle sous $e$ : $(R_1,R_2)$ et $(Z_0,Z)$ ; $u = u_{AN}-u_{BN}$ avec les diviseurs de tension. Impédance d'un parallèle $R//C$ : $Z = R/(1+jRC\omega)$. Équilibre ($u=0$ à toute pulsation) : $R_2Z_0 = R_1Z$, d'où $R = (R_2/R_1)R_0$ et $C = (R_1/R_2)C_0$ — le pont mesure simultanément la résistance de fuite et la capacité du capteur.
 
 ## Partie III — Nuisances sonores
 
-Cette partie construit l'acoustique linéaire (Q24–Q31), la théorie de Sabine (Q32–Q35), puis le résonateur de Helmholtz seul (Q36–Q40) et en charge sur une conduite (Q41–Q44). **Rappel de cours** : équation d'Euler $\rho\,\partial\vec{v}/\partial t = -\overrightarrow{grad}\,p$ ; conservation de la masse $\partial\rho/\partial t + div(\rho\vec{v}) = 0$ ; isentropique $p\rho^{-\gamma} = cste$ ; d'Alembert $\partial^2 p_1/\partial t^2 = c^2\partial^2 p_1/\partial x^2$ ; onde plane progressive : $v_1 = \pm p_1/(\rho_0 c)$ ; énergie sonore $\bar e_T = \frac{1}{2}\rho_0\langle v_1^2\rangle + \frac{1}{2}\chi_{S,0}\langle p_1^2\rangle$ ; intensité $I = \langle p_1 v_1\rangle = c\bar e_T$ ; niveau $LI = 10\log(I/I_0)$.
+Cette partie construit l'acoustique linéaire (Q24–Q31), la théorie de Sabine (Q32–Q35), puis le résonateur de Helmholtz seul (Q36–Q40) et en charge sur une conduite (Q41–Q44). **Rappel de cours** : équation d'Euler $\rho\,[\partial\vec{v}/\partial t + (\vec{v}\cdot\overrightarrow{\mathrm{grad}})\vec{v}] = -\overrightarrow{\mathrm{grad}}\,p$ ; conservation de la masse $\partial\rho/\partial t + div(\rho\vec{v}) = 0$ ; isentropique $p\rho^{-\gamma} = cste$ ; d'Alembert $\partial^2 p_1/\partial t^2 = c^2\partial^2 p_1/\partial x^2$ ; onde plane progressive : $v_1 = \pm p_1/(\rho_0 c)$ ; énergie sonore $\langle e\rangle_T = \frac{1}{2}\rho_0\langle v_1^2\rangle + \frac{1}{2}\chi_{S,0}\langle p_1^2\rangle$ ; intensité $I = \langle p_1 v_1\rangle = c\langle e\rangle_T$ ; niveau $L_I = 10\log(I/I_0)$.
 
 **III.1 — Correction acoustique et théorie de la réverbération de Sabine**
 
@@ -426,13 +441,13 @@ On suppose $|p_1| \ll p_0$, $|\rho_1| \ll \rho_0$ et $|v_1| \ll c$ : on linéari
 
 ### Q25
 > [!INDICATION]
-> Équation d'Euler 1D sans pesanteur, linéarisée avec $\rho = \rho_0 + \rho_1$, $p = p_0 + p_1$, $v = v_1$.
+> Équation d'Euler 1D sans pesanteur (ne pas oublier l'accélération convective $v\,\partial v/\partial x$, du second ordre), linéarisée avec $\rho = \rho_0 + \rho_1$, $p = p_0 + p_1$, $v = v_1$.
 
 > [!INDICATION]
 > Seconde équation : conservation de la masse $\partial\rho/\partial t + \partial(\rho v)/\partial x = 0$, linéarisée (le produit $\rho_1 v_1$ est du second ordre).
 
 #### Solution
-Euler : $\rho\dfrac{\partial v}{\partial t} = -\dfrac{\partial p}{\partial x}$, linéarisée :
+Euler : $\rho\left(\dfrac{\partial v}{\partial t} + v\dfrac{\partial v}{\partial x}\right) = -\dfrac{\partial p}{\partial x}$ ; le terme convectif et $\rho_1\,\partial v_1/\partial t$ sont du second ordre, d'où l'équation linéarisée :
 
 $$\boxed{\rho_0\frac{\partial v_1}{\partial t} + \frac{\partial p_1}{\partial x} = 0}$$
 
@@ -451,10 +466,10 @@ $$\boxed{\rho_1 = \rho_0\,\chi_{S,0}\,p_1}$$
 
 ### Q27
 > [!INDICATION]
-> Dériver l'équation d'Euler par rapport à $t$, l'équation de masse par rapport à $x$, éliminer $v_1$ et $\rho_1$ : il apparaît une équation de d'Alembert pour $p_1$.
+> Dériver l'équation d'Euler par rapport à $x$, l'équation de masse par rapport à $t$, éliminer $v_1$ puis $\rho_1$ : il apparaît une équation de d'Alembert pour $p_1$.
 
 #### Solution
-En combinant les deux équations de Q25 et la relation de Q26 :
+Euler dérivée par rapport à $x$ et masse dérivée par rapport à $t$ donnent $\dfrac{\partial^2\rho_1}{\partial t^2} = \dfrac{\partial^2 p_1}{\partial x^2}$ ; avec $\rho_1 = \rho_0\chi_{S,0}\,p_1$ (Q26) :
 
 $$\frac{\partial^2 p_1}{\partial t^2} = \frac{1}{\rho_0\chi_{S,0}}\frac{\partial^2 p_1}{\partial x^2}$$
 
@@ -487,40 +502,40 @@ Pour l'onde rétrograde ($\omega t + kx$) : $v_1 = -p_1/(\rho_0 c)$, soit $p_1/v
 
 ### Q30
 > [!INDICATION]
-> Identifier les deux termes de $\bar e_T$ (cinétique et élastique) ; utiliser $v_1 = p_1/(\rho_0 c)$ et $\chi_{S,0} = 1/(\rho_0 c^2)$ pour tout exprimer avec $p_{1,m}$.
+> Identifier les deux termes de $\langle e\rangle_T$ (cinétique et élastique) ; utiliser $v_1 = p_1/(\rho_0 c)$ et $\chi_{S,0} = 1/(\rho_0 c^2)$ pour tout exprimer avec $p_{1,m}$.
 
 #### Solution
 Terme $\frac{1}{2}\rho_0\langle v_1^2\rangle$ : énergie **cinétique** volumique moyenne. Terme $\frac{1}{2}\chi_{S,0}\langle p_1^2\rangle$ : énergie **potentielle élastique** (compression) volumique moyenne. Avec $\langle p_1^2\rangle = p_{1,m}^2/2$ :
 
-$$\bar e_T = \frac{1}{2}\rho_0\frac{p_{1,m}^2}{2\rho_0^2c^2} + \frac{1}{2}\frac{1}{\rho_0 c^2}\frac{p_{1,m}^2}{2}$$
+$$\langle e\rangle_T = \frac{1}{2}\rho_0\frac{p_{1,m}^2}{2\rho_0^2c^2} + \frac{1}{2}\frac{1}{\rho_0 c^2}\frac{p_{1,m}^2}{2}$$
 
-$$\boxed{\bar e_T = \frac{p_{1,m}^2}{2\rho_0 c^2}}$$
+$$\boxed{\langle e\rangle_T = \frac{p_{1,m}^2}{2\rho_0 c^2}}$$
 
 ### Q31
 > [!INDICATION]
-> $I = \langle p_1 v_1\rangle$ ; vérifier l'homogénéité de $p_1 v_1$ (Pa·m/s = W/m²) ; pour l'onde progressive, remplacer $v_1$ par $p_1/(\rho_0 c)$ et comparer à $\bar e_T$.
+> $I = \langle p_1 v_1\rangle$ ; vérifier l'homogénéité de $p_1 v_1$ (Pa·m/s = W/m²) ; pour l'onde progressive, remplacer $v_1$ par $p_1/(\rho_0 c)$ et comparer à $\langle e\rangle_T$.
 
 #### Solution
 $[p_1 v_1] = \mathrm{Pa\cdot m\cdot s^{-1}} = \mathrm{W\cdot m^{-2}}$ : c'est une puissance surfacique. Pour l'onde progressive :
 
 $$I = \left\langle \frac{p_1^2}{\rho_0 c}\right\rangle = \frac{p_{1,m}^2}{2\rho_0 c}$$
 
-$$\boxed{I = c\,\bar e_T}$$
+$$\boxed{I = c\,\langle e\rangle_T}$$
 
 ### Q32
 > [!INDICATION]
-> Puissance incidente sur les parois = intensité réverbérée × surface $S$ ; la fraction absorbée est $\alpha_m$. Pour l'énergie : utiliser $I_r = c\bar e_{r,T}/4$ et multiplier par $V$.
+> Puissance incidente sur les parois = intensité réverbérée × surface $S$ ; la fraction absorbée est $\alpha_m$. Pour l'énergie : utiliser $I_r = c\langle e_r\rangle_T/4$ et multiplier par $V$.
 
 #### Solution
-$$\boxed{\Pi_a = \alpha_m S\,I_r}$$
+$$\boxed{\mathcal{P}_a = \alpha_m S\,I_r}$$
 
-$$\bar E(t) = V\,\bar e_{r,T} = V\cdot\frac{4I_r}{c}$$
+$$\mathcal{E}(t) = V\,\langle e_r\rangle_T = V\cdot\frac{4I_r}{c}$$
 
-$$\boxed{\bar E(t) = \frac{4V\,I_r(t)}{c}}$$
+$$\boxed{\mathcal{E}(t) = \frac{4V\,I_r(t)}{c}}$$
 
 ### Q33
 > [!INDICATION]
-> Bilan d'énergie de la pièce après coupure de la source : $d\bar E/dt = -\Pi_a$. Substituer Q32.
+> Bilan d'énergie de la pièce après coupure de la source : $d\mathcal{E}/dt = -\mathcal{P}_a$. Substituer Q32.
 
 > [!INDICATION]
 > On obtient une équation du premier ordre ; poser $\tau$ et intégrer avec $I_r(0) = I_{r,0}$.
@@ -536,7 +551,7 @@ $$\boxed{I_r(t) = I_{r,0}e^{-t/\tau}}$$
 
 ### Q34
 > [!INDICATION]
-> $\Delta LI = 10\log(I_r(T_r)/I_{r,0}) = -60$ dB ; utiliser $I_r(T_r) = I_{r,0}e^{-T_r/\tau}$ et $\log = \ln/\ln 10$ (donné dans l'énoncé).
+> $\Delta L_I = 10\log(I_r(T_r)/I_{r,0}) = -60$ dB ; utiliser $I_r(T_r) = I_{r,0}e^{-T_r/\tau}$ et $\log = \ln/\ln 10$ (donné dans l'énoncé).
 
 > [!INDICATION]
 > Avec $\tau = 4V/(\alpha_m S c)$ et $c = 3{,}4\cdot 10^2\ \mathrm{m/s}$, retrouver le coefficient 0,16 de la formule de Sabine.
@@ -552,29 +567,33 @@ $$\boxed{T_r = 0{,}16\,\frac{V}{\alpha_m S}}$$
 
 ### Q35
 > [!INDICATION]
-> Démarche de résolution de problème : définir $V$ et $S$ de la salle parallélépipédique ; utiliser la mesure salle vide ($T_r = 5{,}0$ s) pour fixer l'absorption $(\alpha_m S)_{vide}$ ; ajouter l'absorption du public $\alpha_{m,p} S_{sol}$ ; calculer le nouveau $T_r$.
+> Démarche de résolution de problème : définir $V$ et $S$ de la salle parallélépipédique ; utiliser la mesure salle vide ($T_r = 5{,}0$ s) pour fixer l'absorption $(\alpha_m S)_{vide}$ ; remplacer, sur la surface occupée par le public, $\alpha_m$ par $\alpha_{m,p}$ ; calculer le nouveau $T_r$.
 
 > [!INDICATION]
 > Comparer au temps optimal lu sur la figure 7 (courbe « musique symphonique, audition directe ») à $V = 5000\ \mathrm{m^3}$.
 
 #### Solution
-Hypothèses : salle parallélépipédique ; le public recouvre le sol ($S_{sol} = L\lambda = 500\ \mathrm{m^2}$) et son absorption s'ajoute à celle de la salle vide. Calculs littéraux puis numériques :
+Hypothèses : salle parallélépipédique, $V = L\ell h$, $S = 2(L\ell + Lh + \ell h)$ ; le public occupe tout le sol ($S_p = L\ell = 500\ \mathrm{m^2}$), dont le coefficient d'absorption passe de $\alpha_m$ à $\alpha_{m,p}$, les autres parois gardant $\alpha_m$. Littéralement, $\alpha_m = \dfrac{0{,}16\,V}{S\,T_r}$ (salle vide) puis :
+
+$$T'_r = \frac{0{,}16\,V}{\alpha_m\,(S - S_p) + \alpha_{m,p}\,S_p}$$
+
+Numériquement :
 
 $$V = 25\times20\times10 = 5{,}0\cdot10^3\ \mathrm{m^3}$$
 
 $$S = 2(500+250+200) = 1900\ \mathrm{m^2}$$
 
-Salle vide : $(\alpha_m S)_{vide} = 0{,}16 V/T_r = 0{,}16\times5000/5{,}0 = 160\ \mathrm{m^2}$. Avec le public : $\alpha_m S = 160 + 0{,}90\times500 = 610\ \mathrm{m^2}$ :
+Salle vide : $\alpha_m = 0{,}16\times5000/(1900\times5{,}0) \approx 0{,}084$. Avec le public : $0{,}084\times1400 + 0{,}90\times500 \approx 568\ \mathrm{m^2}$ :
 
-$$T_r = \frac{0{,}16\times5000}{610} \approx 1{,}3\ \mathrm{s}$$
+$$\boxed{T'_r = \frac{0{,}16\times5000}{568} \approx 1{,}4\ \mathrm{s}}$$
 
-La figure 7 (courbe 2 à $V = 5{,}0\cdot10^3\ \mathrm{m^3}$, lecture graphique) donne $T_{r,op}$ de l'ordre de $1{,}5\ \mathrm{s}$. **Conclusion : oui**, avec le public $T_r \approx 1{,}3\ \mathrm{s}$ est proche de l'optimal : la qualité d'écoute est satisfaisante. (Lecture de $T_{r,op}$ sur image non OCRisée, à confirmer sur la figure.)
+La figure 7 (courbe 2 à $V = 5{,}0\cdot10^3\ \mathrm{m^3}$, lecture graphique) donne $T_{r,op} \approx 1{,}7$ à $1{,}8\ \mathrm{s}$. **Conclusion : oui**, le public ramène $T_r$ de $5{,}0\ \mathrm{s}$ à environ $1{,}4\ \mathrm{s}$, du même ordre que l'optimal (un peu en dessous si tout le sol est occupé ; un public sur environ 70 % du sol donnerait $T'_r \approx T_{r,op}$) : la qualité d'écoute devient satisfaisante.
 
 #### Compléments de cours — Partie III.1 (ondes sonores, Sabine)
 
-**Acoustique linéaire.** Approximation acoustique : $p_1 \ll p_0$, $\rho_1 \ll \rho_0$, $v_1 \ll c$ → équations linéarisées (Euler + conservation de la masse). Isentropique : $\rho_1 = \rho_0\chi_{S,0}p_1$. On aboutit à d'Alembert pour $p_1$ : $c = 1/\sqrt{\rho_0\chi_{S,0}}$ ; gaz parfait : $c = \sqrt{\gamma p_0/\rho_0}$ (Laplace $p\rho^{-\gamma} = cste$). Onde plane progressive $p_1 = p_{1,m}\cos(\omega t - kx)$ : $v_1 = p_1/(\rho_0 c)$ (signe $-$ en sens inverse), $Z_c = \rho_0 c$. Énergie volumique moyenne $\bar e_T = \frac{1}{2}\rho_0\langle v_1^2\rangle + \frac{1}{2}\chi_{S,0}\langle p_1^2\rangle = p_{1,m}^2/(2\rho_0 c^2)$ (équipartition cinétique/élastique) ; intensité $I = \langle p_1 v_1\rangle = c\bar e_T$ (W/m²).
+**Acoustique linéaire.** Approximation acoustique : $p_1 \ll p_0$, $\rho_1 \ll \rho_0$, $v_1 \ll c$ → équations linéarisées (Euler + conservation de la masse). Isentropique : $\rho_1 = \rho_0\chi_{S,0}p_1$. On aboutit à d'Alembert pour $p_1$ : $c = 1/\sqrt{\rho_0\chi_{S,0}}$ ; gaz parfait : $c = \sqrt{\gamma p_0/\rho_0}$ (Laplace $p\rho^{-\gamma} = cste$). Onde plane progressive $p_1 = p_{1,m}\cos(\omega t - kx)$ : $v_1 = p_1/(\rho_0 c)$ (signe $-$ en sens inverse), $Z_c = \rho_0 c$. Énergie volumique moyenne $\langle e\rangle_T = \frac{1}{2}\rho_0\langle v_1^2\rangle + \frac{1}{2}\chi_{S,0}\langle p_1^2\rangle = p_{1,m}^2/(2\rho_0 c^2)$ (équipartition cinétique/élastique) ; intensité $I = \langle p_1 v_1\rangle = c\langle e\rangle_T$ (W/m²).
 
-**Théorie de Sabine.** Champ réverbéré supposé uniforme : $I_r = c\bar e_{r,T}/4$. Puissance absorbée $\Pi_a = \alpha_m S I_r$ ; énergie $\bar E = 4V I_r/c$. Bilan après coupure de la source : $\dfrac{dI_r}{dt} + \dfrac{\alpha_m S c}{4V}I_r = 0$ → décroissance exponentielle de temps $\tau = 4V/(\alpha_m S c)$. Temps de réverbération ($-60$ dB) : $T_r = 6\ln 10\,\tau = \dfrac{24\ln 10}{c}\dfrac{V}{\alpha_m S} \approx 0{,}16\,\dfrac{V}{\alpha_m S}$ (Sabine, avec $c \approx 340\ \mathrm{m/s}$ à 20 °C).
+**Théorie de Sabine.** Champ réverbéré supposé uniforme : $I_r = c\langle e_r\rangle_T/4$. Puissance absorbée $\mathcal{P}_a = \alpha_m S I_r$ ; énergie $\mathcal{E} = 4V I_r/c$. Bilan après coupure de la source : $\dfrac{dI_r}{dt} + \dfrac{\alpha_m S c}{4V}I_r = 0$ → décroissance exponentielle de temps $\tau = 4V/(\alpha_m S c)$. Temps de réverbération ($-60$ dB) : $T_r = 6\ln 10\,\tau = \dfrac{24\ln 10}{c}\dfrac{V}{\alpha_m S} \approx 0{,}16\,\dfrac{V}{\alpha_m S}$ (Sabine, avec $c \approx 340\ \mathrm{m/s}$ à 20 °C).
 
 **III.2 — Principe d'un silencieux à résonateur de Helmholtz**
 
@@ -626,11 +645,11 @@ Fréquence propre du modèle avec $V_c = 7{,}91\cdot10^{-4}\ \mathrm{m^3}$, $s =
 
 $$f_0 = \frac{343}{2\pi}\sqrt{\frac{1{,}89\cdot10^{-4}}{5{,}0\cdot10^{-2}\times7{,}91\cdot10^{-4}}} \approx 119\ \mathrm{Hz}$$
 
-Facteur de qualité : avec $A_0 \approx 1\ \mathrm{V}$ et $A(0{,}2\ \mathrm{s}) \approx 0{,}1\ \mathrm{V}$ (lecture figure 9) :
+Facteur de qualité : l'enveloppe décroît comme $e^{-\omega_0 t/(2Q)}$ ; avec $A_0 \approx 0{,}8\ \mathrm{V}$, $A(0{,}10\ \mathrm{s}) \approx 0{,}2\ \mathrm{V}$ et une pseudo-fréquence voisine de $100\ \mathrm{Hz}$ (lecture figure 9, Q39) :
 
-$$Q = \pi f_0\frac{t}{\ln(A_0/A(t))} \approx \pi\times119\times\frac{0{,}2}{\ln 10} \approx 33$$
+$$Q = \pi f\frac{t}{\ln(A_0/A(t))} \approx \pi\times100\times\frac{0{,}10}{\ln 4} \approx 23$$
 
-$$\boxed{Q \approx 30 \ \text{(ordre de grandeur, lecture graphique)}}$$
+$$\boxed{Q \approx 2\cdot10^{1} \ \text{(ordre de grandeur, lecture graphique)}}$$
 
 ### Q39
 > [!INDICATION]
@@ -640,7 +659,7 @@ $$\boxed{Q \approx 30 \ \text{(ordre de grandeur, lecture graphique)}}$$
 > Les couches d'air de part et d'autre du col sont entraînées : la masse oscillante est plus grande → longueur effective $\ell_{eff} > \ell$ (corrections d'extrémité en $r = \sqrt{s/\pi}$).
 
 #### Solution
-Pseudo-période lue $\approx 8\ \mathrm{ms}$ → $f \approx 120$–$125\ \mathrm{Hz}$, cohérent avec $f_0 \approx 119\ \mathrm{Hz}$ (quelques % d'écart). La prise en compte des couches d'air situées **de part et d'autre du col** revient à remplacer $\ell$ par $\ell_{eff} = \ell + \delta_1 + \delta_2$ (typiquement $\delta \approx 0{,}8r$ par extrémité, $r = \sqrt{s/\pi} \approx 7{,}8\ \mathrm{mm}$, soit $\ell_{eff} \approx 63\ \mathrm{mm}$), ce qui donne $f \approx 107\ \mathrm{Hz}$ : meilleur accord avec la mesure.
+Une vingtaine de pseudo-périodes en $0{,}20\ \mathrm{s}$ : $T \approx 10\ \mathrm{ms}$, soit $f \approx 100$–$105\ \mathrm{Hz}$ (lecture graphique), environ 15 % sous $f_0 \approx 119\ \mathrm{Hz}$ : le modèle surestime la fréquence. La prise en compte des couches d'air situées **de part et d'autre du col** revient à remplacer $\ell$ par $\ell_{eff} = \ell + \delta_1 + \delta_2$ (typiquement $\delta \approx 0{,}8r$ par extrémité, $r = \sqrt{s/\pi} \approx 7{,}8\ \mathrm{mm}$, soit $\ell_{eff} \approx 62\ \mathrm{mm}$ ; ordre de grandeur hors programme), ce qui augmente la masse oscillante et abaisse la fréquence calculée à $f \approx 107\ \mathrm{Hz}$ : meilleur accord avec la mesure.
 
 ### Q40
 > [!INDICATION]
@@ -656,14 +675,14 @@ $$(-m\omega^2 + k)x_m = s\,p_m$$
 
 $$x_m = \frac{p_m}{\rho_0\ell(\omega_0^2 - \omega^2)}$$
 
-$$\boxed{x(t) = \frac{p_m}{\rho_0\ell(\omega_0^2-\omega^2)}\cos(\omega t)}$$
+$$\boxed{\underline{x}(t) = \frac{p_m}{\rho_0\ell(\omega_0^2-\omega^2)}e^{j\omega t}}$$
 
 $$\boxed{v_m = \frac{j\omega\,p_m}{\rho_0\ell(\omega_0^2 - \omega^2)}}$$
 
 À $\omega = \omega_0$ : $\lvert v_m\rvert \to \infty$ (résonance du modèle non amorti). En pratique, les pertes bornent l'amplitude.
 
 > [!PIEGE]
-> Ne pas oublier que la pression motrice est $s\,p(t)$ (force = pression × section du col), et que la masse de la tranche est $\rho_0 s\ell$ — le $s$ se simplifie dans $x_m$.
+> Ne pas oublier que la force motrice est $s\,p(t)$ (force = pression × section du col), et que la masse de la tranche est $\rho_0 s\ell$ — le $s$ se simplifie dans $x_m$.
 
 ### Q41
 > [!INDICATION]
@@ -715,7 +734,7 @@ Les courbes de la figure 11 présentent un **maximum d'atténuation centré sur 
 
 #### Compléments de cours — Partie III.2 (résonateur de Helmholtz, filtrage)
 
-**Résonateur de Helmholtz.** La tranche d'air du col (masse $m = \rho_0 s\ell$) sur la cavité (compression isentropique) forme un oscillateur de raideur $k = \gamma p_0 s^2/V_c = \rho_0 c^2 s^2/V_c$ et de fréquence propre $f_0 = \dfrac{c}{2\pi}\sqrt{\dfrac{s}{\ell V_c}}$. En pratique : oscillations amorties (viscosité, pertes thermiques), facteur de qualité $Q = \pi f_0\tau_a$ lu sur l'enveloppe ; longueur effective $\ell_{eff} > \ell$ (couches d'air entraînées aux extrémités du col). En régime forcée : $v_m = \dfrac{j\omega p_m}{\rho_0\ell(\omega_0^2-\omega^2)}$, résonance à $\omega_0$ (amplitude infinie sans amortissement, bornée en pratique).
+**Résonateur de Helmholtz.** La tranche d'air du col (masse $m = \rho_0 s\ell$) sur la cavité (compression isentropique) forme un oscillateur de raideur $k = \gamma p_0 s^2/V_c = \rho_0 c^2 s^2/V_c$ et de fréquence propre $f_0 = \dfrac{c}{2\pi}\sqrt{\dfrac{s}{\ell V_c}}$. En pratique : oscillations amorties (viscosité, pertes thermiques), facteur de qualité $Q = \pi f_0\tau_a$ lu sur l'enveloppe ; longueur effective $\ell_{eff} > \ell$ (couches d'air entraînées aux extrémités du col). En régime forcé : $v_m = \dfrac{j\omega p_m}{\rho_0\ell(\omega_0^2-\omega^2)}$, résonance à $\omega_0$ (amplitude infinie sans amortissement, bornée en pratique).
 
 **Résonateur en dérivation sur une conduite.** Ondes incidente/réfléchie/transmise : $v_i = p_i/Z_c$, $v_r = -p_r/Z_c$, $v_t = p_t/Z_c$ avec $Z_c = \rho_0 c$. En $z=0$ : continuité de la pression ($p_m = p_{i,m}+p_{r,m} = p_{t,m}$) et conservation du débit volumique ($S(v_i+v_r) = S v_t + s v_m$). Il en résulte un filtre **coupe-bande** centré sur $f_0$ : $L_{TL} = 10\log\left(1 + \dfrac{1}{4\beta^2(\omega/\omega_0-\omega_0/\omega)^2}\right)$ dB avec $\beta = \ell S\omega_0/(sc)$ ; l'amortissement $\alpha$ (matériaux poreux) abaisse et élargit le pic de résonance.
 
@@ -723,12 +742,12 @@ Les courbes de la figure 11 présentent un **maximum d'atténuation centré sur 
 
 **Méthodes à retenir** :
 
-- **Thermodynamique des systèmes ouverts** : construire le système fermé « contenu à t + masse entrante pendant dt » ; conservation de la masse → $D_m$ ; premier principe → forme enthalpique $D_m\Delta(h+e_c+e_p) = \Pi_u+\Pi_{th}$ (Q1–Q4) ; échangeur isolé = conservation des puissances enthalpiques (Q7) ; bilan de logement : chauffage = pertes pariétales + réchauffage de l'air neuf (Q9–Q10).
+- **Thermodynamique des systèmes ouverts** : construire le système fermé « contenu à t + masse entrante pendant dt » ; conservation de la masse → $D_m$ ; premier principe → forme enthalpique $D_m\Delta(h+e_c+e_p) = \mathcal{P}_u+\mathcal{P}_{th}$ (Q1–Q4) ; échangeur isolé = conservation des puissances enthalpiques (Q7) ; bilan de logement : chauffage = pertes pariétales + réchauffage de l'air neuf (Q9–Q10).
 - **Air humide** : Dalton + gaz parfaits espèce par espèce (Q12–Q13) ; bilan d'espèce dans un volume balayé, régime permanent (Q14–Q15) ; symétries puis Maxwell-Gauss en ARQS pour le condensateur (Q16–Q20) ; pont de Sauty : diviseurs de tension, impédances parallèles, identification réel/imaginaire (Q21–Q23).
-- **Acoustique linéaire** : linéarisation (Euler + masse) + isentropique → d'Alembert, $c = \sqrt{\gamma p_0/\rho_0}$, $Z_c = \rho_0 c$, $I = c\bar e_T$ (Q24–Q31) ; Sabine : bilan d'énergie du champ réverbéré, $T_r = 0{,}16\,V/(\alpha_m S)$ (Q32–Q35) ; Helmholtz : oscillateur $k = \rho_0c^2s^2/V_c$, $f_0 = \dfrac{c}{2\pi}\sqrt{s/(\ell V_c)}$, résonance forcée, filtre coupe-bande en charge (Q36–Q44).
+- **Acoustique linéaire** : linéarisation (Euler + masse) + isentropique → d'Alembert, $c = \sqrt{\gamma p_0/\rho_0}$, $Z_c = \rho_0 c$, $I = c\langle e\rangle_T$ (Q24–Q31) ; Sabine : bilan d'énergie du champ réverbéré, $T_r = 0{,}16\,V/(\alpha_m S)$ (Q32–Q35) ; Helmholtz : oscillateur $k = \rho_0c^2s^2/V_c$, $f_0 = \dfrac{c}{2\pi}\sqrt{s/(\ell V_c)}$, résonance forcée, filtre coupe-bande en charge (Q36–Q44).
 
 **Pré-requis à revoir** : premier principe et enthalpie, loi de Laplace et capacités thermiques des gaz parfaits, transferts thermiques conductifs (résistance thermique), équations de Maxwell (symétries, Gauss, ARQS), ponts en régime sinusoïdal (impédances complexes), équations différentielles du premier ordre et oscillateur harmonique, ondes mécaniques (d'Alembert, impédance, intensité).
 
 **Questions classiques transposables** : Q4 (premier principe en écoulement), Q7 (échangeur), Q10 (pourcentage d'économie), Q14 (bilan d'espèce), Q18/Q20 (capacité par Gauss), Q22 (équilibre d'un pont), Q27–Q29 (célérité et impédance acoustiques), Q33–Q34 (décroissance exponentielle et temps de réverbération), Q36–Q37 (modèle masse-ressort d'un résonateur), Q40 (résonance forcée), Q43–Q44 (filtre coupe-bande).
 
-**Limites** : les questions appuyées sur des figures non OCRisées (figures 6, 7, 9, 11 et schémas 1–5, 8, 10) ont été traitées par la méthode et les valeurs déduites du texte ; les lectures graphiques (Q23, Q35, Q38, Q39) sont signalées comme telles et détaillées dans la revue.
+**Lectures graphiques** : figure 6 (Q23, $\varphi \approx 48\ \%$), figure 7 (Q35, $T_{r,op} \approx 1{,}7$–$1{,}8\ \mathrm{s}$), figure 9 (Q38–Q39, $Q \approx 20$, $f \approx 100$–$105\ \mathrm{Hz}$), figure 11 (Q44) : valeurs données à la précision du tracé.
