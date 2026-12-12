@@ -1,0 +1,26 @@
+{
+  "slug": "bts_cim_e4-bts-cim-septembre-2020-corrige-1_2020",
+  "epreuve": {
+    "concours": "BTS",
+    "filiere": "CIM",
+    "matiere": "e4 bts cim septembre — 2020 corrige 1",
+    "annee": 2020
+  },
+  "questions": 34,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.3-astra",
+      "provider": "codex",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.3-astra"
+  }
+}
