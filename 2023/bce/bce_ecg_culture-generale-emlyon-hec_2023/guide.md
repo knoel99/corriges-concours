@@ -4,148 +4,161 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de culture générale commune à emlyon business school et HEC Paris, session 2023 du concours BCE, filière ECG (code sujet 254, « IMPRIMERIE NATIONALE – 23 1086 – D'après documents fournis ») : une **dissertation de 4 heures**, sans document autorisé, sans longueur imposée, portant sur la question « **Peut-on tout dire ?** ». C'est une épreuve rédactionnelle sans numérotation : le candidat choisit sa problématique et son plan, et rend une copie complète (introduction, développement en deux ou trois parties, conclusion).
+Épreuve de culture générale commune à emlyon business school et HEC Paris, session 2023 du concours BCE, filière ECG (code sujet 254). Le jeudi 27 avril, de 8 h à 12 h, les candidats avaient à traiter un seul sujet de dissertation sur le thème de l’année, « Le monde ».
 
-**Enjeu du sujet** : la question confronte un droit fondamental — la liberté d'expression, proclamée par l'article 11 de la Déclaration de 1789 et par l'article 10 de la Convention européenne des droits de l'homme — à ses limites : la parole agit sur autrui, elle peut mentir, accuser, humilier. Le sujet mobilise la philosophie du langage et de la liberté (Austin, Mill, Kant, Spinoza, Montesquieu), le droit (loi de 1881, loi Gayssot de 1990, CEDH), l'histoire des censures et des propagandes, et l'actualité récente (réseaux sociaux, modération privée, « post-vérité »).
+**L’épreuve du monde.**
 
-**Difficulté et gestion du temps** : sur 4 heures, compter environ 45 minutes d'analyse et de plan au brouillon, 2 h 30 de rédaction, 15 minutes de relecture. La question étant ouverte (« Peut-on… ? »), le risque principal est le plan oui/non mou ou le catalogue de lois sans problématisation ; il faut faire émerger une tension (liberté de la parole contre pouvoir de la parole) et déplacer la question. **Limite de la source** : la version texte locale (`sujet.txt`) ne contient que la page de garde (code sujet 254, 183 octets) ; le libellé est repris du libellé public de l'épreuve pour la session 2023, à confronter au PDF officiel (concours-bce.com, `2023-05/254.pdf`).
+Le point final importe. Les quatre mots laissent au candidat le soin de construire une question. L’énoncé attire l’attention sur le plan, l’exposition et la correction de la langue. Il ne fixe aucune longueur et interdit les documents, les calculatrices et tout autre matériel électronique.
 
-**Rappel notionnel** : la liberté d'expression est un droit fondamental mais non absolu — l'article 10 de la CEDH admet des restrictions « prévues par la loi » et nécessaires dans une société démocratique (protection de la réputation et des droits d'autrui, sécurité, ordre public). Un « acte de langage » (Austin) est un énoncé qui accomplit une action en étant prononcé (promettre, accuser, déclarer). L'« espace public » (Habermas) est la sphère où des particuliers usant de leur raison débattent pour former une opinion publique. La « censure » est le contrôle préalable ou répressif des énoncés par une autorité politique, religieuse ou privée.
+La difficulté consiste à saisir ce qui, dans une scène ordinaire, engage notre rapport au monde entier. Le plan qui suit est une proposition. Pour l’éprouver, on peut partir d’une scène de réveil, puis se demander ce qu’une personne parfaitement éveillée pourrait éprouver de semblable.
+
+Sur les **4 heures**, réserver 45 minutes à l’analyse des termes et à la recherche d’exemples, 30 minutes à la construction du plan, 2 h 30 à la rédaction et 15 minutes à la relecture.
 
 ## Analyse du sujet
-> [!INDICATION]
-> Interroger le verbe « dire » : s'agit-il seulement d'énoncer des vérités, ou aussi d'agir sur autrui (promettre, accuser, provoquer, blesser) ?
 
 > [!INDICATION]
-> Interroger le pronom « tout » : le sujet porte-t-il sur tous les contenus (faits, opinions, émotions, mensonges), ou seulement sur les opinions qui dérangent ?
+> Comparer deux situations. J’ai perdu la clé de ma chambre. Je me réveille sans savoir dans quelle chambre je suis. Que puis-je encore tenir pour acquis dans chaque cas ?
 
 > [!INDICATION]
-> Interroger le verbe « pouvoir » au double sens de capacité (est-ce possible ?) et de droit (est-ce permis ?) : le sujet porte-t-il sur la possibilité matérielle de parler, ou sur la légitimité de la parole sans limites ?
+> Mettre « épreuve » au pluriel, puis remplacer « du » par « dans le ». Qu’a-t-on changé dans ce qu’il faut expliquer ?
+
+> [!INDICATION]
+> Peut-on prendre du recul par rapport au monde comme on le ferait devant une maison pour mieux la voir ? Où se tiendrait l’observateur ?
 
 #### Solution
-« Dire » désigne l'acte par lequel un sujet exprime publiquement une pensée, une information, une opinion ou une accusation, par la parole orale, l'écrit ou l'image — ce n'est pas seulement décrire le réel, c'est agir dans l'espace commun. « Tout » vise l'ensemble des contenus imaginables : faits établis, opinions, émotions, provocations, mensonges. « Pouvoir » s'entend au double sens de capacité et de droit : la question est de savoir si la parole doit être sans limites, ou si elle peut et doit en avoir. Bornes du sujet : on s'intéresse aux sociétés démocratiques contemporaines (la liberté d'expression y est un droit proclamé mais encadré), et l'on mobilise la philosophie, le droit, l'histoire et la littérature plutôt que la technique des réseaux sociaux en tant que telle. Le présupposé à discuter est que la parole serait un droit absolu, ou au contraire un danger qu'il faudrait supprimer ; on verra que la question se déplace : qui décide des limites de la parole, et comment ? Hors-sujet partiel : une étude technique des algorithmes de modération, ou une psychologie individuelle de la parole, sans réflexion sur le droit et le pouvoir.
+
+**Une épreuve** peut être une difficulté qui nous fait souffrir, un essai qui révèle ce dont nous sommes capables ou une expérience qui remet en cause une assurance. La nuance se sent dans l’écart entre éprouver de la fatigue et faire l’épreuve de ses limites. Dans le second cas, l’idée que j’avais de ce que je pouvais faire est en jeu. Une épreuve peut ainsi faire apparaître une vérité sur soi, sans qu’il y ait nécessairement un examinateur, un classement ou un terme fixé.
+
+**Le monde** désigne ici le tout auquel j’appartiens et à partir duquel une chose peut m’apparaître comme familière, utile, menaçante ou désirable. Le mot *horizon* aide à le penser. Je peux rejoindre un point qui m’apparaît à l’horizon. De ce point, un horizon s’ouvre encore. De même, ce qui me permet de situer les choses se dérobe quand je cherche à le situer à son tour. Une photographie de la Terre prise depuis l’espace aurait encore un auteur, une date, un lieu et des spectateurs dans le monde.
+
+**Le complément « du monde »** invite à tenir ensemble deux questions. Que m’est-il donné d’éprouver du monde, moi qui n’en perçois jamais qu’une partie ? En quoi le fait même d’y appartenir me met-il à l’épreuve ? La première question, isolée, risquerait d’aboutir à un exposé sur les sens. La seconde deviendrait un inventaire de malheurs si l’on oubliait le singulier « l’épreuve ». Il faut donc montrer comment un événement limité peut inquiéter le rapport à l’ensemble de l’existence.
+
+Aucune époque ni région n’est imposée. Le choix de confronter des textes littéraires et philosophiques du XVIIᵉ au XXᵉ siècle permet ici de varier les situations tout en gardant la même question.
 
 ## Problématique
-> [!INDICATION]
-> Faire apparaître la tension du sujet : d'un côté le droit fondamental de tout exprimer, de l'autre les dommages que la parole peut causer à la vérité et à autrui ; la liberté de la parole peut-elle avoir des limites sans devenir censure ?
 
 > [!INDICATION]
-> Chercher une question qui oblige à dépasser le oui/non : borner la parole protège, mais quitrace la limite exerce un pouvoir — la vraie question n'est-elle pas celle de la responsabilité du sujet parlant ?
+> Si le monde était absolument étranger au dormeur, que pourrait-il encore chercher à retrouver ? S’il lui était entièrement familier, comment expliquer son désarroi ?
+
+> [!INDICATION]
+> Chercher une formulation où la raison même qui permet de se fier au monde puisse rendre cette confiance vulnérable.
 
 #### Solution
-**Problématique retenue** : si la parole est un pouvoir — elle informe, convainc, accuse, blesse —, faut-il la laisser sans limites au nom de la liberté, ou la borner au nom de la vérité, de la dignité d'autrui et de l'ordre commun, et à quelles conditions une parole responsable reste-t-elle possible dans l'espace public ? **Variante acceptable** : « La liberté d'expression peut-elle avoir des limites sans devenir un instrument de censure ? » — elle met d'emblée la tension liberté/pouvoir au centre et mène au même type de plan.
+
+**Comment le monde peut-il me mettre à l’épreuve s’il est ce qui me permet de me reconnaître et d’agir ?**
+
+Le paradoxe tient à la dépendance que révèle une perte de repères. Pour reconnaître ma chambre, j’ai besoin de savoir quel âge j’ai et où je vis. Or il se peut que j’aie précisément besoin de reconnaître ma chambre pour retrouver ces certitudes. Ce cercle oblige à demander ce que nous devons au monde avant même de nous interroger sur lui.
+
+Une autre formulation possible serait *Comment trouver ma place dans un tout dont je ne peux jamais avoir une vue d’ensemble ?* Elle exige d’examiner les deux sens de *place*, la position que j’occupe de fait et le rôle que je peux donner à ma vie.
 
 ## Plan détaillé
-Le plan retenu est dialectique : il part du constat que la parole agit et peut nuire, donc que tout dire n'est pas possible (partie I) ; il montre ensuite que borner la parole, c'est exercer un pouvoir sur les consciences, si bien que l'interdiction unilatérale n'est pas la solution (partie II) ; il déplace enfin la question vers les conditions d'une parole responsable, dans un cadre débattu démocratiquement (partie III). Ce plan évite le plan oui/non (trop pauvre) et le plan chronologique (les censures d'hier et d'aujourd'hui, peu fécond) ; il fait droit à la tension du sujet entre liberté de la parole et pouvoir sur la parole.
 
-### Partie I — La parole agit : on ne peut pas tout dire sans porter atteinte à la vérité et à autrui
-> [!INDICATION]
-> Quels effets la parole produit-elle indépendamment de sa vérité ? Penser aux actes de langage (promettre, accuser, déclarer) et à la rhétorique comme art de persuader.
+L’objection la plus forte à une première réponse fournit le point de départ de la suivante. Si le monde nous soutient, pourquoi nous éprouve-t-il ? Si son sens nous échappe, comment y agir encore ? Les numéros qui suivent servent à travailler au brouillon.
 
-> [!INDICATION]
-> Quels cadres juridiques encadrent déjà la liberté d'expression ? Penser à la Déclaration de 1789, à la CEDH, et aux lois françaises qui répriment certains abus de la parole.
+### Partie I — La perte de nos repères révèle notre appartenance au monde
 
 > [!INDICATION]
-> Quels exemples datés montrent qu'une parole non bornée peut blesser ou nuire ? Penser aux procès pour caricatures, au harcèlement en ligne, et au rôle de la caricature comme critique du pouvoir.
+> Revenir au dormeur de « Combray ». Qu’est-ce qui revient avec le souvenir du lit de son enfance ?
+
+> [!INDICATION]
+> Imaginer la carte la plus détaillée possible de la ville où il se trouve. À quelle question du dormeur resterait-elle incapable de répondre ?
 
 #### Solution
-**Rappel notionnel** : un énoncé performatif accomplit une action en étant prononcé (Austin, 1962) ; la liberté d'expression est encadrée par l'article 11 de la Déclaration de 1789 (« sauf à répondre de l'abus de cette liberté dans les cas déterminés par la Loi ») et par l'article 10 de la CEDH (1950).
 
-- **I.1 — La parole comme acte** : Austin, *Quand dire, c'est faire* (1962) : promettre, ordonner, accuser sont des actes accomplis par des énoncés ; Platon faisait déjà de la rhétorique un art de persuader indépendamment de la vérité (*Gorgias*, vers 380 av. J.-C.) et comparait l'écrit à un pharmakon, remède et poison (*Phèdre*, vers 370 av. J.-C.). Dire faux, c'est déjà faire mal.
-- **I.2 — Le cadre juridique** : article 11 de la Déclaration de 1789 et article 10 de la CEDH (1950), qui admet des restrictions prévues par la loi ; en France, la loi du 29 juillet 1881 réprime la diffamation, l'injure et certaines provocations, la loi du 13 juillet 1990 (dite Gayssot) réprime la négation des crimes contre l'humanité, la loi du 22 décembre 2018 réprime la manipulation de l'information en période électorale ; Mill, *De la liberté* (1859), chapitre II : on ne restreint la liberté d'expression que pour empêcher un dommage sérieux à autrui, car la discussion fait progresser la vérité.
-- **I.3 — Exemples datés** : Charlie Hebdo publie les caricatures de Mahomet en février 2006, procès conclu par une relaxe en 2007 au nom de la liberté d'expression, attentat du 7 janvier 2015 ; affaire Mila en janvier 2020 (vidéo critiquant l'islam sur les réseaux sociaux, dizaines de milliers de menaces de mort) ; la caricature de presse (Cabu) comme arme de critique du pouvoir ; Voltaire, *Traité sur la tolérance* (1763).
-- *Transition* : la parole peut donc blesser et nuire, et le droit l'encadre ; mais qui trace la limite entre le permis et l'interdit ?
+- **I.1 — Isoler ce qui vacille.** Une clé oubliée contrarie un projet bien déterminé. Dans *Du côté de chez Swann*, l’incertitude du réveil atteint jusqu’à la possibilité d’avoir un projet. Selon la chambre où il se croit, le narrateur peut encore attendre le baiser maternel ou avoir depuis longtemps quitté l’enfance. Un même instant hésite entre plusieurs passés et plusieurs avenirs.
+- **I.2 — Passer de la chambre au monde.** Il faut justifier le changement d’échelle. Agrandir la carte de la maison ne permet toujours pas d’y lire ce que veut dire *rentrer chez soi*. Les rues que je suis, les habitudes que j’ai prises et les personnes qui m’attendent donnent son sens à ce trajet. Je dépends de tout un ensemble de relations que je n’ai pas toutes choisies.
+- **I.3 — Distinguer l’objet et l’horizon.** Chez Merleau-Ponty, je vois la maison même quand je n’en aperçois que la façade. Je compte sur la possibilité de changer de place. En appliquant cette analyse au sujet, on atteint une limite. Toute nouvelle position suppose encore un monde où je puisse me déplacer.
 
-### Partie II — Mais borner la parole, c'est exercer un pouvoir sur les consciences
-> [!INDICATION]
-> Quels auteurs distinguent la liberté de penser, que les lois ne peuvent atteindre, des actions qu'elles règlent ? Penser à la limite classique entre opinion et action.
+*Transition.* Le dormeur désorienté se cherche encore quelque part. L’appartenance au monde paraît donc assurée jusque dans le trouble. D’où vient alors que cette appartenance puisse être éprouvante ?
+
+### Partie II — Avoir une place ne suffit pas à savoir quel sens lui donner
 
 > [!INDICATION]
-> Quels régimes ont montré que contrôler la parole, c'est contrôler la pensée ? Penser à la censure préalable, à la propagande, au spectacle, et à la fragilité de la vérité de fait.
+> Chez Pascal, suivre le mouvement du regard depuis les espaces célestes jusqu’au ciron, un minuscule acarien. Que devient le lecteur dans ce changement d’échelle ?
 
 > [!INDICATION]
-> Aujourd'hui, qui décide de ce qui peut être dit sur les grandes plateformes ? Penser à la modération privée, aux algorithmes de recommandation et au mot « post-vérité ».
+> Dans la journée que raconte Camus, repérer ce qui a changé le jour où la succession des gestes familiers devient étonnante. Un incident a-t-il eu lieu ?
 
 #### Solution
-**Rappel notionnel** : la censure est le contrôle des énoncés par une autorité ; la propagande fabrique le consentement ; la « bulle filtrante » est l'enfermement algorithmique dans des informations conformes.
 
-- **II.1 — Penser vs agir** : Montesquieu, *De l'esprit des lois* (1748, livre XII) : les lois punissent les actions, non les pensées ; Spinoza, *Traité théologico-politique* (1670) : l'État règle l'ordre public mais ne peut ôter la liberté de juger et de dire ce que l'on pense ; Kant, « Qu'est-ce que les Lumières ? » (1784) : la liberté de l'usage public de la raison est la sortie de la tutelle.
-- **II.2 — L'histoire de la censure et de la propagande** : ordonnance de Moulins (1566), permission royale d'imprimer sous l'Ancien Régime ; ministère de la Propagande confié à Joseph Goebbels en 1933 ; censure soviétique et samizdats ; Debord, *La Société du spectacle* (1967) : les images produites par d'autres parlent à la place des hommes ; Arendt, « Vérité et politique » (1961) : la vérité de fait dépend de témoins et de documents, le mensonge politique détruit la faculté de juger.
-- **II.3 — Le pouvoir privé sur la parole aujourd'hui** : rachat de Twitter par Elon Musk en octobre 2022 et licenciements dans la modération ; « Twitter Files » de décembre 2022 (décisions de retrait sans transparence) ; bulles filtrantes (Eli Pariser, *The Filter Bubble*, 2011) ; « post-vérité » élu mot de l'année par Oxford Dictionaries en 2016.
-- *Transition* : l'interdiction de dire n'est donc pas une solution neutre ; reste à savoir comment une parole libre et responsable peut exister.
+- **II.1 — Montrer pourquoi une limite du savoir affecte la vie.** Pour certaines décisions, je peux attendre d’être mieux informé. Mais attendre de connaître le sens de ma vie avant de choisir comment la conduire serait déjà une manière de la passer. Je suis engagé dans ce que j’essaie de comprendre.
+- **II.2 — Prendre sa propre mesure avec Pascal.** Dans « Disproportion de l’homme », le lecteur qui vient de se voir presque anéanti à l’échelle du ciel devient immense face aux parties du ciron. Les deux comparaisons sont légitimes. Aucune ne donne la mesure absolue de l’homme. Le vertige vient de ce que celui qui voudrait rapporter chaque partie au tout en fait lui-même partie.
+- **II.3 — Mettre à l’essai le refuge dans le quotidien.** Pour échapper au vertige, il semblerait suffisant de s’en tenir aux tâches dont on connaît le but. Dans *Le Mythe de Sisyphe*, on sait pourquoi on monte dans le tramway. Cette raison ne dit pas pourquoi recommencer jour après jour. Camus appelle *absurde* la confrontation de l’exigence humaine de clarté avec le silence du monde. Pascal prépare le lecteur à accueillir la foi, tandis que Camus s’attache à vivre cette tension sans la résoudre par l’espoir d’une autre vie.
 
-### Partie III — Une parole responsable dans un espace public débattu
-> [!INDICATION]
-> Quelles institutions garantissent que la limite de la parole soit débattue démocratiquement et non imposée unilatéralement ? Penser au rôle de la loi votée et du juge.
+*Transition.* L’absence de garantie sur le sens de l’ensemble suffit-elle à ôter tout intérêt aux choses que je peux rencontrer ? Il faut distinguer l’assurance d’une destination finale et la possibilité présente de s’orienter.
+
+### Partie III — Ce qui échappe à chacun rend possible une découverte en commun
 
 > [!INDICATION]
-> Qu'est-ce qu'un « espace public » où les opinions s'affrontent rationnellement ? Quels auteurs l'ont théorisé ?
+> Relire le passage du réveil en faisant attention aux verbes dont le corps est le sujet. Par quoi le dormeur commence-t-il à se retrouver ?
 
 > [!INDICATION]
-> En quoi dire engage-t-il la responsabilité de celui qui parle, et quelle éducation rend cette parole possible ?
+> Comparer deux scènes chez Proust. Le dormeur confond plusieurs chambres. Devant le tableau d’Elstir, le spectateur distingue mal la terre de la mer. Quel accueil chacun fait-il au trouble de ses repères ?
+
+> [!INDICATION]
+> Autour d’une table, que perdraient les convives si tous devaient occuper la même place ? Chercher une situation où la différence des positions aurait des conséquences pour une décision.
 
 #### Solution
-**Rappel notionnel** : l'espace public (Habermas) est la sphère du débat rationnel entre particuliers ; la responsabilité pénale et civile s'attache aux actes de langage abusifs.
 
-- **III.1 — Un cadre démocratique** : la liberté d'expression s'exerce sauf à répondre de son abus « dans les cas déterminés par la Loi » (article 11 de la Déclaration de 1789) ; la loi est votée par les représentants du peuple et contrôlée par un juge indépendant, ce qui distingue l'État de droit de la censure arbitraire.
-- **III.2 — L'espace public et la discussion** : Habermas, *L'Espace public* (1962) : des particuliers usant publiquement de leur raison forment une opinion publique légitime par la discussion ; Mill (1859) : la confrontation des opinions, même fausses, fait progresser la vérité.
-- **III.3 — La responsabilité du sujet parlant et l'éducation** : Sartre, *Qu'est-ce que la littérature ?* (1947) : la parole engage celui qui la tient ; tout acte de langage engage la responsabilité civile et pénale de son auteur ; l'éducation aux médias et à l'esprit critique apprend à distinguer fait, opinion et manipulation.
-- *Transition* : la conclusion peut alors répondre à la problématique : non, on ne peut pas tout dire, mais la limite se discute et la parole responsable reste libre.
+- **III.1 — Reconnaître le rôle du corps.** Le premier secours du dormeur vient de sa posture. Son côté engourdi lui rappelle les dispositions successives de ses chambres. Le corps peut l’égarer, mais c’est aussi par lui qu’il retrouve son chemin. Ce que j’ai appris en habitant un lieu reste disponible quand ma réflexion hésite.
+- **III.2 — Faire droit à la surprise.** Retrouver des habitudes laisserait entière l’objection de Camus. Chez le peintre fictif Elstir, les mâts dépassent des toits comme des cheminées, les églises paraissent sortir des flots. Le peintre suspend les identifications habituelles. Grâce à lui, le narrateur prend plaisir à voir ce qu’il aurait spontanément rectifié. L’écart entre le visible et le connu a changé de valeur.
+- **III.3 — Donner à la pluralité sa portée pratique.** Le tableau fait découvrir au spectateur ce que les yeux d’un autre ont saisi. Arendt aide à comprendre pourquoi cette différence importe aussi lorsqu’on doit agir. Sa table relie les convives en leur ménageant des places distinctes. Imaginons à notre tour une maison menacée de démolition. L’habitant et l’urbaniste doivent pouvoir reconnaître le même bâtiment sous des perspectives différentes pour reprendre ensemble le projet de rue. La pluralité oblige à réviser son jugement et donne la liberté de modifier ce qui était prévu.
+
+*Vers la conclusion.* Répondre au paradoxe de départ en précisant ce que nous pouvons attendre de notre appartenance au monde. Un être capable de s’orienter parmi les choses peut encore être surpris par elles et instruit par autrui.
 
 ## Références et exemples
 
-| Référence ou exemple | Ce qu'il apporte | Où il sert dans le plan |
+| Référence ou exemple | Ce qu’il apporte | Où il sert dans le plan |
 |---|---|---|
-| Déclaration de 1789, article 11 | Liberté de parler, écrire, imprimer, sauf abus prévu par la loi | I.2, III.1 |
-| CEDH, 1950, article 10 | Liberté d'expression avec restrictions légales possibles | I.2 |
-| Loi du 29 juillet 1881 sur la liberté de la presse | Réprime diffamation, injure, provocations | I.2 |
-| Loi du 13 juillet 1990 (dite Gayssot) | Réprime la négation des crimes contre l'humanité | I.2 |
-| Loi du 22 décembre 2018 | Réprime la manipulation de l'information en période électorale | I.2 |
-| J. Austin, *Quand dire, c'est faire*, 1962 | Les actes de langage : dire, c'est faire | I.1 |
-| Platon, *Gorgias* (vers 380 av. J.-C.) et *Phèdre* (vers 370 av. J.-C.) | La rhétorique persuade sans vérité ; l'écrit est un pharmakon | I.1 |
-| J. S. Mill, *De la liberté*, 1859, chapitre II | On ne restreint la parole que contre un dommage à autrui | I.2, III.2 |
-| Voltaire, *Traité sur la tolérance*, 1763 | Défendre les opinions que l'on réfute | I.3 |
-| Montesquieu, *De l'esprit des lois*, 1748, livre XII | Les lois punissent les actions, non les pensées | II.1 |
-| Spinoza, *Traité théologico-politique*, 1670 | L'État ne peut ôter la liberté de juger et de dire | II.1 |
-| Kant, « Qu'est-ce que les Lumières ? », 1784 | Liberté de l'usage public de la raison | II.1 |
-| Ordonnance de Moulins, 1566 | Censure préalable de l'imprimerie sous l'Ancien Régime | II.2 |
-| Ministère de la Propagande de Goebbels, 1933 ; censure soviétique et samizdats | Propagande et censure d'État | II.2 |
-| G. Debord, *La Société du spectacle*, 1967 | Le spectacle parle à la place des hommes | II.2 |
-| H. Arendt, « Vérité et politique », 1961 | Fragilité de la vérité de fait, mensonge politique | II.2 |
-| Rachat de Twitter par Elon Musk, octobre 2022 ; « Twitter Files », décembre 2022 | Modération privée et opaque des plateformes | II.3 |
-| E. Pariser, *The Filter Bubble*, 2011 ; « post-vérité », mot de l'année 2016 (Oxford Dictionaries) | Bulles algorithmiques, ère de la post-vérité | II.3 |
-| J. Habermas, *L'Espace public*, 1962 | La sphère publique du débat rationnel | III.2 |
-| J.-P. Sartre, *Qu'est-ce que la littérature ?*, 1947 | La parole engage la responsabilité de l'écrivain | III.3 |
-| Charlie Hebdo : caricatures de février 2006, relaxe de 2007, attentat du 7 janvier 2015 | La caricature entre liberté d'expression et violence | I.3 |
-| Affaire Mila, janvier 2020 | Harcèlement en ligne après une vidéo sur les réseaux sociaux | I.3 |
+| Marcel Proust, *Du côté de chez Swann* (1913), début de « Combray » | Le trouble du réveil atteint l’identité du dormeur. La mémoire du corps lui restitue ses repères. | Introduction, I.1, III.1 |
+| Maurice Merleau-Ponty, *Phénoménologie de la perception* (1945), début de la première partie | La maison voisine se donne sous un angle qui en laisse pressentir d’autres. | I.3 |
+| Blaise Pascal, *Pensées* (première édition posthume en 1670), « Disproportion de l’homme » | L’inversion des échelles déstabilise celui qui cherche sa propre mesure. | II.2 |
+| Albert Camus, *Le Mythe de Sisyphe* (1942), « Les murs absurdes » | L’interrogation sur le sens surgit au sein d’une journée dont chaque geste a une raison. | II.3, III.2 |
+| Marcel Proust, *À l’ombre des jeunes filles en fleurs* (mise en vente en 1919), visite à l’atelier d’Elstir à Balbec | La vue du port de Carquethuit rend féconde la confusion des repères. | III.2 |
+| Hannah Arendt, *Condition de l’homme moderne* (édition originale anglaise de 1958), chapitre II | La table figure ce qui rassemble les hommes tout en préservant la différence des places. | III.3 |
 
 ## Introduction et conclusion rédigées
-> [!INDICATION]
-> L'amorce doit être précise et datée (une affaire récente de liberté d'expression), puis définir les termes, borner le sujet, poser la problématique et annoncer le plan — sans annonce mécanique.
 
 > [!INDICATION]
-> La conclusion doit répondre explicitement à la problématique (non, on ne peut pas tout dire, mais la limite se discute), sans répéter le plan, et s'achever sur une formule forte.
+> Pour ouvrir la dissertation, quel détail du réveil de Proust interdit de réduire la situation à une erreur de localisation ?
+
+> [!INDICATION]
+> Pour conclure, reprendre le verbe *s’orienter*. Que signifie-t-il désormais pour celui qui doit se prononcer sur le sort de la maison ?
 
 #### Solution
-**Introduction** : En février 2006, le journal Charlie Hebdo reproduit les caricatures du prophète Mahomet publiées au Danemark ; le procès intenté contre le journal s'achève en 2007 par une relaxe au nom de la liberté d'expression, mais le 7 janvier 2015, douze personnes sont assassinées dans les locaux de la rédaction. En janvier 2020, une lycéenne qui publie sur les réseaux sociaux une vidéo critiquant l'islam reçoit des dizaines de milliers de menaces de mort. Ces affaires montrent que la parole n'est pas un acte neutre : elle peut informer ou manipuler, unir ou blesser, et elle s'exerce toujours dans un espace commun. « Dire » désigne l'acte par lequel un sujet exprime publiquement une pensée, une information, une opinion ou une accusation. « Tout » vise l'ensemble des contenus imaginables : faits établis, opinions, émotions, provocations, mensonges. « Pouvoir » s'entend au double sens de capacité et de droit. Peut-on tout dire ? Nous verrons que la liberté de tout dire se heurte à des limites objectives tenant à la vérité et à la dignité d'autrui, que borner la parole peut devenir un instrument de pouvoir sur les consciences, et qu'une parole responsable reste possible dans un espace public débattu démocratiquement.
 
-**Conclusion** : Peut-on tout dire ? Non : la parole agit sur le monde et sur autrui, et le droit encadre la liberté d'expression pour protéger la dignité de chacun et l'ordre commun. Mais cette limite ne doit pas devenir censure : qui interdit de dire exerce un pouvoir sur les consciences, et la liberté de l'usage public de la raison est la condition de toute recherche de la vérité. Peut-on alors presque tout dire ? Oui, à condition que la parole reste soumise à la discussion publique, dans un cadre débattu démocratiquement, et que celui qui parle assume la responsabilité de ses actes de langage. La liberté d'expression n'est pas le droit de nuire : c'est le droit de participer à la recherche commune de la vérité.
+**Introduction**
+
+Il arrive au narrateur de *Du côté de chez Swann* de s’éveiller la nuit sans savoir dans quelle chambre il se trouve. Ce qui l’étonne, c’est que, pour un instant, il ignore aussi qui il est. Il lui reste le sentiment d’exister, sans qu’il puisse rattacher cette existence à une vie qui soit la sienne. Pourquoi faut-il, pour se retrouver soi-même, retrouver autour de soi un monde ?
+
+Une épreuve nous apprend, parfois à nos dépens, ce que valent nos assurances. Encore faut-il, semble-t-il, qu’elle se présente devant nous pour que nous puissions en mesurer la difficulté, nous y préparer, parfois nous y soustraire. Or le monde enveloppe jusqu’au lieu où l’on voudrait se retirer. Il désigne le tout au sein duquel les choses se rapportent les unes aux autres, nos gestes ont un sens et nous rencontrons d’autres hommes. Parler de « l’épreuve du monde », c’est donc prêter à ce qui nous est le plus familier le pouvoir de nous dérouter. Comment le monde peut-il me mettre à l’épreuve s’il est ce qui me permet de me reconnaître et d’agir ? Il faut chercher ce que la défaillance de nos repères révèle de notre appartenance au monde. Nous comprendrons alors pourquoi avoir une place en lui ne suffit pas à savoir ce que nous y faisons. De cet écart dépend peut-être aussi la possibilité de l’habiter avec d’autres.
+
+**Conclusion**
+
+L’épreuve du monde tient à ce que je dois y prendre place sans pouvoir l’embrasser du dehors pour y lire la destination de ma vie. Voilà pourquoi le monde peut me devenir étranger jusque dans la chambre que j’habite ou sur le trajet que j’emprunte chaque matin. Mais si tout ce qui s’y donne excède ce que j’en saisis, un lieu peut aussi me rendre une part oubliée de moi-même et le regard d’autrui me faire découvrir ce que j’avais sous les yeux. Habiter le monde, c’est pouvoir s’y orienter assez pour risquer de changer de point de vue.
 
 ## Pièges à éviter
-> [!PIEGE]
-> Le plan oui/non (« oui on peut tout dire / non il faut interdire ») appauvrit la copie : il faut problématiser pour montrer que la limite de la parole est à la fois nécessaire et dangereuse si elle est unilatérale. Autre piège : le catalogue de lois sans réflexion sur le pouvoir de celui qui trace la limite, ou le hors-sujet technique sur les algorithmes.
 
 > [!PIEGE]
-> Ne pas confondre dire et faire (toute parole n'est pas un acte répréhensible), et ne pas confondre liberté d'expression et droit de nuire. Toute référence doit être vérifiable (auteur, titre, date) ; aucune citation de rapport de jury n'est citée ici, faute de rapport consulté pour cette session.
+> Dresser une liste de guerres, de maladies ou d’échecs laisse intacte la question du monde. Pour tester un exemple, retirer l’obstacle. Dans la scène du tramway, tout fonctionne. Il reste pourtant quelque chose d’éprouvant à expliquer.
+
+> [!PIEGE]
+> Lire « du monde » comme si le sujet demandait quels dommages l’humanité inflige à la planète inverse la difficulté. Distinguer aussi la Terre, que l’on peut observer à distance, et le monde, auquel appartient encore l’observateur.
+
+> [!PIEGE]
+> Prétendre que toute souffrance enrichit celui qui la subit ne découle d’aucun des exemples. Ce qui ouvre ici une possibilité de découverte, c’est que les choses et les autres excèdent ce que nous attendons d’eux.
 
 > [!JURY]
-> Exigences générales de rédaction attendues sur ce type d'épreuve, sans citation de rapport : définitions des termes du sujet en introduction, problématique explicite et annonce du plan, développement en parties articulées avec transitions, exemples précis et datés exploités dans l'argumentation, conclusion répondant à la problématique. Une copie qui reste au niveau du constat ou de l'opinion non argumentée est sanctionnée.
+> Le rapport de 2023 (p. 3 à 7) invite à expliquer en quoi le monde peut à la fois nous dépasser et nous accueillir. Pour la copie manuscrite (p. 9 et 10), laisser les numéros au brouillon, articuler les paragraphes par le raisonnement, souligner les titres d’œuvres et mettre les titres de chapitres entre guillemets.
 
 ## Bilan
 
-- **Méthode à retenir** : face à une question en « Peut-on… ? », ne jamais répondre par un oui/non mou ; définir les termes au double sens (ici « pouvoir » = capacité et droit), borner le sujet (quoi, quand, où, quelles disciplines), faire émerger une tension (liberté de la parole vs pouvoir sur la parole), construire un plan dialectique en trois parties qui déplace la question (effets de la parole → risque de la censure → parole responsable).
-- **Notions et références à revoir** : liberté d'expression (article 11 de la Déclaration de 1789, article 10 de la CEDH) ; actes de langage (Austin, 1962) ; rhétorique (Platon) ; limites légales de la parole (lois de 1881, 1990, 2018) ; censure et propagande (Moulins 1566, Goebbels 1933, URSS) ; spectacle (Debord, 1967) ; vérité de fait (Arendt, 1961) ; usage public de la raison (Kant, 1784) ; espace public (Habermas, 1962) ; engagement de la parole (Sartre, 1947) ; modération privée et bulles filtrantes (Twitter 2022, Pariser 2011, « post-vérité » 2016).
-- **Sujets voisins transposables** : « Faut-il dire la vérité ? », « La liberté d'expression a-t-elle des limites ? », « Peut-on tout savoir ? », « Faut-il se méfier des mots ? » — mêmes ressorts (définir la parole, peser ses effets, interroger qui en trace les limites).
-- **Limite de la source** : la version texte locale du sujet ne contient que la page de garde (code sujet 254, « 23 1086 », 183 octets) ; le libellé « Peut-on tout dire ? » est repris du libellé public de la session 2023 et doit être confronté au PDF officiel (concours-bce.com, `2023-05/254.pdf`) ; voir la revue pour le détail des incertitudes.
+Pour travailler une expression nominale, conserver le singulier et essayer de changer la préposition. Expliquer ensuite ce que la reformulation fait perdre. Ici, remplacer *du monde* par *dans le monde* transforme en simple décor ce dont il fallait comprendre le rôle.
+
+Pour relire le plan, revenir aux trois usages de la maison. Chez le dormeur, elle aide à se reconnaître. Chez Merleau-Ponty, elle permet de penser la différence entre un objet et l’horizon de sa perception. Dans la discussion sur le tracé de la rue, elle devient l’objet d’une décision commune. Chaque retour à l’exemple doit faire avancer l’argument.
+
+Pour prolonger ce travail, reprendre le tableau d’Elstir à propos d’un sujet voisin, « Faut-il se dépayser pour voir le monde ? » Expliquer ce que le peintre parvient à changer sans déplacer le spectateur.
