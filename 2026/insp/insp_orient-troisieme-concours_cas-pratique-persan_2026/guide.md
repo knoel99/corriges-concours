@@ -1,0 +1,87 @@
+# INSP Orient troisième concours — Cas pratique (Persan) 2026 · Corrigé guidé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.2 Sol Max standard
+
+## Présentation du sujet
+
+L’attaché de presse de l’ambassade de France en Iran doit faire connaître une aide à la production de courts métrages. La consigne fixe deux textes en persan, un discours de 500 mots destiné à une vidéo et une publication de 150 mots qui doit pouvoir paraître telle quelle sur les réseaux sociaux et sur le site de l’ambassade. L’épreuve dure trois heures, vaut un coefficient 2 et autorise les dictionnaires papier selon les modalités de la couverture.
+
+Dans la vidéo, une voix s’adresse à des cinéastes et à un public plus large. En ligne, le lecteur doit saisir l’annonce dès les premières lignes et savoir où trouver les modalités de candidature. On peut consacrer 40 minutes à la lecture et au plan, 80 au discours, 35 à la publication et 25 à la relecture des textes et au décompte.
+
+## Lecture du dossier
+
+| Pièce | Apport pour le cas pratique |
+| --- | --- |
+| 1. Appel de l’ambassade, 29 juillet 2025, p. 5 | L’atelier Serial Bridges à Istanbul, lancé par Series Mania Institute avec l’Institut français de Turquie et M2 Film Lab, illustre le développement de projets et la mise en réseau. Il s’adresse à des binômes scénariste-producteur, dont des candidats iraniens, travaillant sur une série. Il se tient en anglais du 1ᵉʳ au 5 décembre 2025 et présente les possibilités européennes de coproduction et de cofinancement. La vidéo peut reprendre l’exemple professionnel en attribuant ses modalités à l’atelier. |
+| 2. Instagram de l’ambassade, 11 novembre 2025, p. 6 | L’hommage en persan à Homayoun Ershadi articule un fait vérifiable, sa révélation internationale dans *Le Goût de la cerise*, et une parole institutionnelle adressée au public iranien. Le ton sobre est transposable à l’annonce et l’exemple illustre la circulation des œuvres. |
+| 3. Shargh, saison 2025–2026 de Cannes Cinéma, p. 7 | Le programme municipal annonce pour le 18 septembre *Melody*, coproduction irano-tadjike réalisée par Behrouz Sebt Rasoul, et *Daughter*, réalisé par Reza Mirkarimi. Les intrigues éclairent la diversité des œuvres choisies. La Palme d’or évoquée dans le document 2 relève du Festival de Cannes, qui est une manifestation distincte. |
+| 4. Assemblée nationale, avis sur le projet de loi de finances pour 2026, p. 8–9 | L’avis relie mobilité étudiante et liens de long terme avec les sociétés civiles. Campus France oriente les candidats aux études, la plateforme Études en France accompagne leurs démarches et les bourses du gouvernement français concernent études et stages. Le discours peut indiquer cette piste d’orientation en une phrase, avec une formulation propre à la mobilité étudiante. |
+| 5. MEAE, *Diplomatie culturelle*, décembre 2021, p. 10 | Le soutien aux scènes locales passe par la formation, l’expertise, les réseaux et le droit d’auteur. Le document cite des opérateurs du cinéma, le FSPI et Accès Culture. Il traite aussi de l’accueil des tournages étrangers en France. Pour cette annonce, les apports directs sont la production locale, les liens professionnels et le respect des droits. |
+| 6. RFI en persan, reprise d’un reportage de Ghazal Golshiri pour *Le Monde*, p. 11–12 | L’article décrit l’évolution du cinéma indépendant après le mouvement « Femme, Vie, Liberté », la place des cinéastes femmes et les risques signalés par le reportage. On peut saluer la diversité des récits en évoquant les œuvres et en laissant aux personnes concernées le choix de la publicité qu’elles souhaitent. |
+
+### Q1
+
+> [!INDICATION]
+> Repérez dans l’énoncé le rôle depuis lequel vous prenez la parole, le public et le passage que l’aide doit faciliter dans la vie d’un projet.
+
+> [!INDICATION]
+> Classez les exemples du dossier selon ce qu’ils peuvent illustrer dans un discours. Placez l’information que le public doit retenir dans les premières phrases et l’action qu’il peut entreprendre dans les dernières.
+
+#### Solution
+
+فیلمسازان و دوستداران سینما، سلام. امروز از طرف سفارت فرانسه در ایران برنامه اعطای کمک هزینه برای تولید فیلم کوتاه را معرفی می کنم. این برنامه برای یاری به فیلمسازانی طراحی شده است که می خواهند طرح خود را به فیلم تبدیل کنند و داستانشان را با تماشاگران در میان بگذارند.
+
+فیلم کوتاه قالبی است که در آن می توان با چند تصویر و در زمانی اندک، جهانی ساخت. یک صدا، یک مکان آشنا یا یک گفتگوی ساده گاه برای آغاز یک داستان کافی است. برای رساندن این داستان به پرده باید برای کار گروه، فیلمبرداری و تدوین وقت و امکانات فراهم کرد. کمک هزینه تولید برای پشتیبانی از همین مرحله در نظر گرفته شده است.
+
+سینمای ایران از دیرباز در فرانسه مخاطبان خود را داشته است. سفارت فرانسه در یادبود همایون ارشادی از نقش او در «طعم گیلاس» عباس کیارستمی یاد کرد، فیلمی که در سال ۱۹۹۷ نخل طلای جشنواره کن را به دست آورد. در فصل سینمایی ۲۰۲۵ تا ۲۰۲۶ شهر کن نیز «ملودی» ساخته بهروز سبط رسول و «دختر» ساخته رضا میرکریمی برای نمایش انتخاب شدند. در فیلم نخست، یک آموزگار موسیقی می کوشد برای کودکان بیمار قطعه ای بسازد. فیلم دوم با روایت رابطه پدر و دختر به اختلاف میان نسل ها می پردازد.
+
+در سال ۲۰۲۵ سفارت فرانسه فراخوان برگزاری کارگاه آموزشی «سریال بریجز» در استانبول را منتشر کرد. این کارگاه به گروه های دونفره متشکل از نویسنده و تهیه کننده، از جمله متقاضیان ایرانی، فرصت می داد تا طرح مجموعه تلویزیونی خود را با همراهی مربیان پیش ببرند و با فرصت های تولید و تأمین مالی مشترک در اروپا آشنا شوند. حمایت از ساخت فیلم کوتاه نیز می تواند به تقویت مهارت ها و گسترش پیوندهای حرفه ای میان سینماگران ایران و فرانسه یاری برساند.
+
+در سال های اخیر، سینماگران مستقل ایران، از جمله بسیاری از فیلمسازان زن، زاویه های تازه ای برای روایت زندگی روزمره یافته اند. این تنوع به سینما امکان می دهد که تجربه های متفاوت را پیش چشم تماشاگران بیاورد. احترام به آزادی آفرینش هنری با رعایت حقوق پدیدآورندگان، حریم خصوصی افراد و انتخاب فیلمسازان درباره معرفی آثارشان همراه است.
+
+اگر به تحصیل در رشته سینما در فرانسه علاقه دارید، برای آشنایی با دوره های آموزشی می توانید از کامپوس فرانس راهنمایی بگیرید. اگر طرح یک فیلم کوتاه در دست دارید، از خود بپرسید چرا می خواهید این داستان را در قالب کوتاه روایت کنید و برای ساخت آن به چه چیزهایی نیاز دارید.
+
+پیشنهاد می کنم خلاصه طرح، برآورد هزینه ها و زمان بندی واقع بینانه برای ساخت فیلم را آماده کنید. این کار به شما کمک می کند تا از همان آغاز، امکانات موجود و نیازهای طرح را مشخص کنید. برای اطلاع از شرایط، مهلت و شیوه ارسال درخواست، فراخوان رسمی را در وبگاه سفارت فرانسه در ایران دنبال کنید.
+
+امیدوارم این برنامه به ساخته شدن فیلم هایی کمک کند که تماشاگران را به دیدن دنیا از چشم دیگران دعوت می کنند و زمینه دیدار و گفتگوی بیشتری میان سینماگران دو کشور فراهم آورند. از توجه شما سپاسگزارم.
+
+*(500 mots)*
+
+> [!METHODE]
+> Annoncez l’aide, donnez une idée concrète du travail de production, puis reliez des exemples à l’objectif de coopération. Dans cette proposition, les projections à Cannes illustrent la rencontre avec des publics et Istanbul illustre le travail en réseau. La fin revient aux cinéastes qui souhaitent préparer leur projet. Lisez à voix haute pour repérer les phrases qui demandent une pause ou un verbe plus direct.
+
+> [!PIEGE]
+> Réservez les noms d’opérateurs et les dates à ce que le dossier établit précisément. Le portrait publié sur Instagram est un hommage et l’atelier d’Istanbul a ses propres conditions. Pour les montants, le calendrier et le dépôt des dossiers de courts métrages, renvoyez à l’appel de l’ambassade.
+
+### Q2
+
+> [!INDICATION]
+> Imaginez une personne qui découvre le message sur le site de l’ambassade sans avoir vu la vidéo. Quelles informations doit-elle pouvoir retrouver au premier regard ?
+
+> [!INDICATION]
+> Au brouillon, affectez une fonction à chaque paragraphe. Relisez le dernier en cherchant le verbe d’action et le canal qui reste compréhensible quel que soit le support.
+
+#### Solution
+
+برای ساخت یک فیلم کوتاه طرحی دارید؟ سفارت فرانسه در ایران برنامه کمک هزینه تولید فیلم کوتاه را معرفی می کند. این برنامه از فیلمسازان در مرحله ساخت اثر پشتیبانی می کند تا طرح خود را به فیلم تبدیل کنند و داستانشان را با تماشاگران در میان بگذارند.
+
+فیلم کوتاه فرصتی برای آزمودن شیوه های تازه روایت و بیان تجربه هایی است که کمتر بر پرده دیده می شوند. با حمایت از تولید فیلم کوتاه، به گوناگونی آثار و گفتگوی حرفه ای سینماگران ایران و فرانسه یاری می رسانیم. در آماده کردن طرح خود، به حقوق پدیدآورندگان و رضایت افراد حاضر در فیلم توجه کنید.
+
+برای شروع، ایده خود را در چند خط بنویسید و امکانات لازم برای ساخت فیلم را برآورد کنید. برای آگاهی از شرایط، مهلت و شیوه ارسال درخواست، فراخوان را در وبگاه رسمی سفارت فرانسه در ایران پیگیری کنید. فراخوان را با همکارانتان به اشتراک بگذارید.
+
+*(150 mots)*
+
+> [!METHODE]
+> Ici, le premier paragraphe nomme l’organisme, le dispositif et le public. Le deuxième explique la raison du soutien et le troisième indique où consulter les modalités. Une mention explicite du site officiel fonctionne aussi bien dans un fil de réseau social que sur une page web. L’invitation à partager porte sur l’appel public.
+
+## Rappels de langue et de méthode
+
+- **Lexique.** « کمک هزینه تولید » désigne l’aide à la production et « بورس تحصیلی » la bourse d’études. « فراخوان » désigne un appel à candidatures. « برآورد هزینه ها » et « زمان بندی » permettent de proposer une préparation concrète. Employez « می توانید » pour formuler une possibilité et « پیشنهاد می کنم » pour formuler un conseil.
+- **Registre.** La vidéo permet une adresse directe et un remerciement. Dans l’annonce écrite, une question initiale engage le lecteur. Une phrase courte avec « سفارت فرانسه در ایران » comme sujet indique clairement l’origine du message.
+- **Décompte.** Fixez un budget par paragraphe avant de rédiger, puis recomptez les seuls textes en persan. Les totaux ici suivent les unités graphiques séparées par des espaces. Pour raccourcir un texte, retirez d’abord un exemple ou une précision secondaire et conservez l’objet du dispositif et l’indication pratique.
+
+## Bilan
+
+Pour adapter une annonce à deux supports, fixez d’abord le contenu commun et l’action attendue du public. Affectez ensuite les exemples au discours et rendez la publication autonome. Vérifiez à la relecture que chaque exemple est attribué et que les conseils de préparation laissent à l’appel officiel le soin de fixer les conditions.
