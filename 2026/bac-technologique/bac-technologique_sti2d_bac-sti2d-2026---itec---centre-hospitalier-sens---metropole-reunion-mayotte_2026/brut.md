@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de 3 h 30 porte sur l’hélistation aménagée sur le toit de l’extension du centre hospitalier de Sens. La partie commune (2 h 30, 14 points) traite du bruit, du balisage, de l’identification radio et de l’autonomie du dispositif Hélilock. La partie spécifique ITEC (1 h, 6 points) étudie les liaisons du mécanisme de serrage, le choix du moteur et la résistance de la vis. Les deux parties sont indépendantes et se composent sur des copies séparées.
@@ -188,7 +190,7 @@ Dans le DR4, on inscrit **`4 8 4 1`** dans les cases hexadécimales et **F-HAGE*
 
 #### Solution
 
-**L’hélicoptère est admissible selon le critère de catégorie du sujet.** Le préfixe **F-H** de F-HAGE désigne un aéronef civil certifié selon le DT5. L’accès effectif suppose ensuite l’authentification de cette immatriculation et la vérification de son rattachement à un service habilité.
+**L’hélicoptère est admissible selon le critère de catégorie du sujet.** Le préfixe **F-H** de F-HAGE désigne un aéronef civil certifié selon le DT5. Ce document réserve toutefois l’héliport aux hélicoptères de la sécurité civile et de la gendarmerie. **L’immatriculation seule ne permet donc pas de confirmer l’autorisation d’atterrir.** Il reste à authentifier l’appareil et à vérifier son appartenance à l’un de ces deux services.
 
 ## Partie 4 — La batterie du système Hélilock est-elle suffisamment dimensionnée ?
 
@@ -281,11 +283,13 @@ $$E_{\text{batteries},20}=\frac{E_{\text{utile},20}}{\eta}$$
 
 $$\boxed{E_{\text{batteries},20}=4\,000\ \mathrm{Wh}}$$
 
+Si « consomme 60 Wh » désigne l’énergie déjà prélevée sur les batteries par cycle, les 20 cycles demandent **1 200 Wh aux batteries**. Diviser cette valeur par le rendement compterait deux fois les pertes.
+
 ### Q4.9
 
 #### Solution
 
-Si $E_{\text{bat}}$ désigne l’énergie disponible d’une batterie, le nombre minimal est l’entier supérieur ou égal au rapport des énergies.
+Pour 60 Wh utiles par cycle, on retient le besoin de 4 000 Wh aux batteries. Si $E_{\text{bat}}$ désigne l’énergie disponible d’une batterie, le nombre minimal est le plus petit entier supérieur ou égal au rapport des énergies.
 
 $$N_{\min}=\left\lceil\frac{E_{\text{batteries},20}}{E_{\text{bat}}}\right\rceil$$
 
@@ -294,6 +298,8 @@ $$N_{\min}=\left\lceil\frac{4\,000}{960}\right\rceil$$
 $$\boxed{N_{\min}=5\ \text{batteries}}$$
 
 Les **6 batteries** fournissent ensemble **5 760 Wh**, soit 1 760 Wh de plus que le besoin calculé. **Le parc est suffisamment dimensionné pour 20 cycles selon le bilan énergétique.**
+
+Si les 60 Wh sont mesurés à la batterie, le rapport $1\,200/960=1{,}25$ donne un minimum de **2 batteries**. Les six batteries suffisent donc dans les deux cas.
 
 ## Partie spécifique — Innovation technologique et éco-conception
 
@@ -320,8 +326,8 @@ Les **6 batteries** fournissent ensemble **5 760 Wh**, soit 1 760 Wh de plus que
 | **E0–E1** | Portées cylindriques dans les paliers BK12/BF12 avec maintien axial de la vis. |
 | **E1–E2** | Flancs du filetage trapézoïdal gauche (LH). |
 | **E1–E3** | Flancs du filetage trapézoïdal droit (RH). |
-| **E0–E2** | Surfaces de guidage longitudinal du chariot gauche suivant $x$. |
-| **E0–E3** | Surfaces de guidage longitudinal du chariot droit suivant $x$. |
+| **E0–E2** | Guidage du chariot gauche sur les surfaces cylindriques des deux rails parallèles à $x$. |
+| **E0–E3** | Guidage du chariot droit sur les surfaces cylindriques des deux rails parallèles à $x$. |
 | **E2–E4** | Contact linéaire entre le V du mors gauche et le cylindre du patin. |
 | **E3–E4** | Contact linéaire entre le V du mors droit et le cylindre du patin. |
 
@@ -350,7 +356,7 @@ Graphe des liaisons, toutes les liaisons de guidage et d’entraînement étant 
 ```text
                                   E4
         ┌─────────────────────────┴─────────────────────────┐
-      appui                                               appui
+  appui linéaire                                      appui linéaire
         │                                                   │
         E2 ─── hélicoïdale LH ─── E1 ─── hélicoïdale RH ─── E3
         │                         │                         │
@@ -373,6 +379,19 @@ Sur le DRS3, la **ligne horizontale du milieu** représente la **vis E1** et la 
 | Sur la vis, sous le mors droit E3 | Hélicoïdale $x$ (filetage RH, entre E1 et E3) |
 | Sur la vis, près du moteur, vers le bâti | Pivot $x$ (entre E1 et E0) |
 | Sur le bâti, sous E2 et sous E3 | Une glissière $x$ pour chaque mors (entre E0 et E2, puis entre E0 et E3) |
+
+```text
+                  E4
+          ┌──────⟨○⟩──────┐
+          │ E2         E3 │
+       ┌──┴──┐         ┌──┴──┐           ┌─────┐
+E1 ────┤~~~~~├─────────┤~~~~~├─────────┼─┼─────┼─┼── Moteur
+       └──┬──┘         └──┬──┘           └──┬──┘
+          │               │                 │
+       ┌──┴──┐         ┌──┴──┐              │
+E0 ────┤     ├─────────┤     ├──────────────┘
+       └─────┘         └─────┘
+```
 
 L’arbre du **moteur** entraîne la **vis E1** par l’accouplement. La vis entraîne chaque **noix**, solidaire de son **mors** E2 ou E3. Les deux V s’appuient sur le **patin E4** lorsque les mors se referment.
 
@@ -470,4 +489,4 @@ Ce coefficient est supérieur à 3. **La vis satisfait le critère de résistanc
 
 ## Bilan
 
-La trajectoire C limite l’exposition au bruit. Le balisage respecte les minima du DT3 et son pilotage économise environ 1 403 kWh par an. L’immatriculation décodée est **F-HAGE**. Le bilan énergétique de l’Hélilock conduit à **5 batteries au minimum** pour 20 cycles, pour 6 installées. Les filetages opposés réalisent le serrage symétrique. Le **FY56ED420A** couvre le couple calculé pour les deux mors et la vis satisfait le contrôle axial demandé.
+La trajectoire C limite l’exposition au bruit. Le balisage respecte les minima du DT3 et son pilotage économise environ 1 403 kWh par an. L’immatriculation décodée est **F-HAGE**. Avec 60 Wh utiles par cycle, l’Hélilock exige **5 batteries au minimum** pour 20 cycles, pour 6 installées. Les filetages opposés réalisent le serrage symétrique. Le **FY56ED420A** couvre le couple calculé pour les deux mors et la vis satisfait le contrôle axial demandé.

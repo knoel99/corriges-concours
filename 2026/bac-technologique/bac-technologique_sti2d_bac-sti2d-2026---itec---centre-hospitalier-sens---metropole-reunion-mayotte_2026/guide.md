@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2026 dure **3 h 30**. Le centre hospitalier de Sens a installé une hélistation sur le toit de son extension. Le sujet examine comment limiter les nuisances et sécuriser l’accueil d’un hélicoptère, puis comment maintenir ses patins avec le dispositif Hélilock. La calculatrice est autorisée avec le mode examen actif, ou sans mémoire.
@@ -66,7 +68,7 @@ La nuisance principale est **le bruit produit par les rotors et la motorisation*
 ### Q1.4
 
 > [!INDICATION]
-> Comparez les niveaux dB dans le tableau du DT1, puis identifiez les personnes exposées par chaque survol.
+> Comparez les niveaux sonores en dB dans le tableau du DT1, puis identifiez les personnes exposées par chaque survol.
 
 > [!INDICATION]
 > Vérifiez si l’itinéraire favorable selon le niveau sonore présente aussi un avantage pour les lieux les plus sensibles.
@@ -309,7 +311,7 @@ Le groupe `0100` vaut 4 dans les deux octets. Les groupes de droite valent respe
 
 #### Solution
 
-**L’hélicoptère est admissible selon le critère de catégorie du sujet.** Le préfixe **F-H** de F-HAGE désigne un aéronef civil certifié selon le DT5. L’accès effectif suppose ensuite l’authentification de cette immatriculation et la vérification de son rattachement à un service habilité.
+**L’hélicoptère est admissible selon le critère de catégorie du sujet.** Le préfixe **F-H** de F-HAGE désigne un aéronef civil certifié selon le DT5. Ce document réserve toutefois l’héliport aux hélicoptères de la sécurité civile et de la gendarmerie. **L’immatriculation seule ne permet donc pas de confirmer l’autorisation d’atterrir.** Il reste à authentifier l’appareil et à vérifier son appartenance à l’un de ces deux services.
 
 > [!METHODE]
 > Le DR4 fournit l’identifiant décodé et le DT5 indique la catégorie. Pour valider le droit d’accès individuel, il faudrait également disposer de la liste des appareils du service autorisé.
@@ -372,7 +374,7 @@ $$\omega_2=\frac{2\pi\times 0{,}01}{0{,}004}\ \mathrm{rad\cdot s^{-1}}$$
 
 $$\boxed{\omega_2\approx 15{,}7\ \mathrm{rad\cdot s^{-1}}}$$
 
-Le rapport de la vitesse linéaire au pas donne 2,5 tours par seconde. Chaque tour représente $2pi$ radians, ce qui permet de retrouver la vitesse angulaire.
+Le rapport de la vitesse linéaire au pas donne 2,5 tours par seconde. Chaque tour représente $2\pi$ radians, ce qui permet de retrouver la vitesse angulaire.
 
 ### Q4.5
 
@@ -449,6 +451,8 @@ $$E_{\text{batteries},20}=\frac{E_{\text{utile},20}}{\eta}$$
 
 $$\boxed{E_{\text{batteries},20}=4\,000\ \mathrm{Wh}}$$
 
+Si « consomme 60 Wh » désigne l’énergie déjà prélevée sur les batteries par cycle, les 20 cycles demandent **1 200 Wh aux batteries**. Diviser cette valeur par le rendement compterait deux fois les pertes.
+
 > [!PIEGE]
 > Avec le besoin placé en sortie, le calcul de l’énergie d’entrée consiste à diviser par le rendement. Le produit par le rendement sert à calculer la part utile d’une énergie fournie.
 
@@ -459,7 +463,7 @@ $$\boxed{E_{\text{batteries},20}=4\,000\ \mathrm{Wh}}$$
 
 #### Solution
 
-Si $E_{\text{bat}}$ désigne l’énergie disponible d’une batterie, le nombre minimal est l’entier supérieur ou égal au rapport des énergies.
+Pour 60 Wh utiles par cycle, on retient le besoin de 4 000 Wh aux batteries. Si $E_{\text{bat}}$ désigne l’énergie disponible d’une batterie, le nombre minimal est le plus petit entier supérieur ou égal au rapport des énergies.
 
 $$N_{\min}=\left\lceil\frac{E_{\text{batteries},20}}{E_{\text{bat}}}\right\rceil$$
 
@@ -470,6 +474,8 @@ $$\boxed{N_{\min}=5\ \text{batteries}}$$
 Les **6 batteries** fournissent ensemble **5 760 Wh**, soit 1 760 Wh de plus que le besoin calculé. **Le parc est suffisamment dimensionné pour 20 cycles selon le bilan énergétique.**
 
 Quatre batteries apporteraient 3 840 Wh. Cinq en apportent 4 800 Wh et franchissent le seuil de 4 000 Wh.
+
+Si les 60 Wh sont mesurés à la batterie, le rapport $1\,200/960=1{,}25$ donne un minimum de **2 batteries**. Les six batteries suffisent donc dans les deux cas.
 
 ## Partie spécifique — Innovation technologique et éco-conception
 
@@ -510,8 +516,8 @@ Quatre batteries apporteraient 3 840 Wh. Cinq en apportent 4 800 Wh et franchiss
 | **E0–E1** | Portées cylindriques dans les paliers BK12/BF12 avec maintien axial de la vis. |
 | **E1–E2** | Flancs du filetage trapézoïdal gauche (LH). |
 | **E1–E3** | Flancs du filetage trapézoïdal droit (RH). |
-| **E0–E2** | Surfaces de guidage longitudinal du chariot gauche suivant $x$. |
-| **E0–E3** | Surfaces de guidage longitudinal du chariot droit suivant $x$. |
+| **E0–E2** | Guidage du chariot gauche sur les surfaces cylindriques des deux rails parallèles à $x$. |
+| **E0–E3** | Guidage du chariot droit sur les surfaces cylindriques des deux rails parallèles à $x$. |
 | **E2–E4** | Contact linéaire entre le V du mors gauche et le cylindre du patin. |
 | **E3–E4** | Contact linéaire entre le V du mors droit et le cylindre du patin. |
 
@@ -554,7 +560,7 @@ Graphe des liaisons, toutes les liaisons de guidage et d’entraînement étant 
 ```text
                                   E4
         ┌─────────────────────────┴─────────────────────────┐
-      appui                                               appui
+  appui linéaire                                      appui linéaire
         │                                                   │
         E2 ─── hélicoïdale LH ─── E1 ─── hélicoïdale RH ─── E3
         │                         │                         │
@@ -586,6 +592,19 @@ Sur le DRS3, la **ligne horizontale du milieu** représente la **vis E1** et la 
 | Sur la vis, sous le mors droit E3 | Hélicoïdale $x$ (filetage RH, entre E1 et E3) |
 | Sur la vis, près du moteur, vers le bâti | Pivot $x$ (entre E1 et E0) |
 | Sur le bâti, sous E2 et sous E3 | Une glissière $x$ pour chaque mors (entre E0 et E2, puis entre E0 et E3) |
+
+```text
+                  E4
+          ┌──────⟨○⟩──────┐
+          │ E2         E3 │
+       ┌──┴──┐         ┌──┴──┐           ┌─────┐
+E1 ────┤~~~~~├─────────┤~~~~~├─────────┼─┼─────┼─┼── Moteur
+       └──┬──┘         └──┬──┘           └──┬──┘
+          │               │                 │
+       ┌──┴──┐         ┌──┴──┐              │
+E0 ────┤     ├─────────┤     ├──────────────┘
+       └─────┘         └─────┘
+```
 
 L’arbre du **moteur** entraîne la **vis E1** par l’accouplement. La vis entraîne chaque **noix**, solidaire de son **mors** E2 ou E3. Les deux V s’appuient sur le **patin E4** lorsque les mors se referment.
 
