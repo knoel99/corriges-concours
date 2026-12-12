@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve de Sciences industrielles de l'ingénieur du concours CCINP, filière PSI, session 2019 (PSISI08, jeudi 2 mai, 14 h – 18 h, 4 h, calculatrices autorisées). Le sujet comporte 20 pages (16 pages d'énoncé et 4 pages de documents réponse à rendre obligatoirement) et porte sur la **mise en œuvre du roulis sur un simulateur de moto** à plateforme mobile (simulateur Ifsttar à trois degrés de liberté : roulis, tangage, lacet).
@@ -16,14 +18,13 @@ Quatre parties, **32 questions** :
 - **Partie IV — Pilotage des vérins de roulis** (Q18–Q31) : chaîne d'énergie, théorème de l'énergie cinétique, fonctions de transfert H1 et H2, identification (Kt = 0,69 N·m/A, pas de vis p = 3 mm, codeur 256 fentes à 2 voies), gains du codeur et de l'adaptateur, correcteur proportionnel puis à avance de phase, validation sur le DR5 ;
 - **Conclusion** (Q32).
 
-**Limite de la source** : extraction texte sans OCR ; les figures 4, 6, 7, 9 (partiellement), 11, 12, 15, 16 et les documents réponse DR1–DR5 sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée, avec la limite signalée (voir la revue).
+**Lectures graphiques** : plusieurs réponses reposent sur la lecture des figures 6, 7, 9, 15 et des documents réponse DR4 et DR5 ; les valeurs lues sont données à la précision du tracé. Exigences de la figure 4 utilisées : amplitude de roulis de ± 20° (Id « 1.3.2.1 ») et vitesse de roulis maximale de 25°/s (Id « 1.3.2.2 »).
 
 ## Partie I — Étude du roulis en situation réelle
 
 ### Q1
 #### Solution
-Le point G décrit un cercle de centre O et de rayon ρ constant dans le plan horizontal : $\overrightarrow{OG} = 
-ho\,\vec{e_r}$ avec $\theta = (\vec{e_x},\vec{e_r})$. La dérivée dans le repère galiléen R0 donne :
+Le point G décrit un cercle de centre O et de rayon ρ constant dans le plan horizontal : $\overrightarrow{OG} = \rho\,\vec{e_r}$ avec $\theta = (\vec{e_x},\vec{e_r})$. La dérivée dans le repère galiléen R0 donne :
 
 $$\vec{V}(G/R_0) = \frac{d}{dt}\bigg|_{R_0}\left(\rho\,\vec{e_r}\right) = \rho\,\dot{\theta}(t)\,\vec{e_\theta}$$
 
@@ -57,7 +58,7 @@ $$\vec{M}(H, sol\to\Sigma)\cdot\vec{e_\theta} = 0$$
 
 ### Q4
 #### Solution
-Appliquons le théorème du moment dynamique en H dans R0. Comme H se déplace à la vitesse $\vec{V}(H/R_0) = V\vec{e_\theta} = \vec{V}(G/R_0)$, le terme correctif $\vec{V}(H/R_0)\wedge M\vec{V}(G/R_0)$ est nul. Le moment cinétique en H vaut (Σ assimilé à une masse ponctuelle en G) :
+Appliquons le théorème du moment dynamique en H dans R0. Comme H se déplace parallèlement à $\vec{e_\theta}$, sa vitesse est colinéaire à $\vec{V}(G/R_0)$ et le terme correctif $\vec{V}(H/R_0)\wedge M\vec{V}(G/R_0)$ est nul. Le moment cinétique en H vaut (Σ assimilé à une masse ponctuelle en G) :
 
 $$\vec{\sigma}(H/R_0) = \overrightarrow{HG}\wedge M\vec{V}(G/R_0) = Z_G\,\vec{z_1}\wedge M V\,\vec{e_\theta}$$
 
@@ -65,11 +66,13 @@ Avec $\vec{z_1} = \sin\phi\,\vec{e_r} + \cos\phi\,\vec{e_z}$ et ϕ constant :
 
 $$\frac{d\vec{\sigma}(H/R_0)}{dt}\bigg|_{R_0} = Z_G M\,\vec{z_1}\wedge\vec{\Gamma}(G/R_0) = -\frac{Z_G M V^2}{\rho}\cos\phi\,\vec{e_\theta}$$
 
-Le moment en H des actions extérieures vaut $\vec{M}(H, sol\to\Sigma) + \overrightarrow{HG}\wedge(-Mg\vec{e_z}) = -MgZ_G\sin\phi\,\vec{e_\theta}$ (le moment du sol selon $\vec{e_\theta}$ est nul d'après Q3). Le TMD donne :
+En projection sur $\vec{e_\theta}$, le moment du sol en H est nul (Q3) et celui du poids vaut $\left[\overrightarrow{HG}\wedge(-Mg\vec{e_z})\right]\cdot\vec{e_\theta} = +MgZ_G\sin\phi$, car $\vec{e_r}\wedge\vec{e_z} = -\vec{e_\theta}$. Le TMD donne :
 
-$$-\frac{Z_G M V^2}{\rho}\cos\phi = -MgZ_G\sin\phi$$
+$$-\frac{Z_G M V^2}{\rho}\cos\phi = MgZ_G\sin\phi$$
 
-$$\boxed{\tan\phi = \frac{V^2}{\rho g}}$$
+$$\boxed{\tan\phi = -\frac{V^2}{\rho g}}$$
+
+Le signe moins vient du paramétrage : ϕ > 0 incline G vers $+\vec{e_r}$, c'est-à-dire vers l'extérieur du virage (figure 5c), alors que la moto penche vers le centre O : $\phi = -\arctan\frac{V^2}{\rho g}$.
 
 **Conclusion** : lorsque la moto décrit une trajectoire circulaire, un angle de roulis non nul est nécessaire pour équilibrer le moment du poids ; la moto s'incline vers l'intérieur du virage.
 
@@ -87,9 +90,9 @@ Les roues glissent lorsque la composante tangentielle (dans le plan de la route)
 
 $$\boxed{V_{max} = \sqrt{f\,\rho\,g}}$$
 
-$$\tan\phi_{max} = \frac{V_{max}^2}{\rho g} = f$$
+$$|\tan\phi_{max}| = \frac{V_{max}^2}{\rho g} = f$$
 
-$$\boxed{\phi_{max} = \arctan f}$$
+$$\boxed{|\phi_{max}| = \arctan f}$$
 
 Application numérique (f = 0,8 ; ρ = 25 m ; g = 9,81 m/s²) :
 
@@ -97,7 +100,7 @@ $$V_{max} = \sqrt{0{,}8\times 25\times 9{,}81} = \sqrt{196{,}2} \approx 14{,}0\ 
 
 $$\boxed{V_{max} \approx 14{,}0\ \text{m/s} \approx 50{,}4\ \text{km/h}}$$
 
-$$\boxed{\phi_{max} = \arctan(0{,}8) \approx 38{,}7°}$$
+$$\boxed{|\phi_{max}| = \arctan(0{,}8) \approx 38{,}7°}$$
 
 ## Partie II — Étude du roulis sur simulateur
 
@@ -107,29 +110,46 @@ Trois comportements ont été observés : 40 % des motards « transition positiv
 
 $$f(v) = 0{,}4\,p_+(v) + 0{,}4\,p_-(v)$$
 
-où $p_+(v)$ et $p_-(v)$ sont les pourcentages lus sur les deux courbes de la figure 6 (la catégorie à 20 % ne contribue pas). Sur l'intervalle $[5;12]°\text{/s}$, la courbe « positive » reste basse (elle ne croît que vers les grandes vitesses) et la courbe « négative » reste basse (elle n'est élevée qu'aux petites vitesses) : $p_+(v) + p_-(v) < 0{,}5$, donc :
+où $p_+(v)$ et $p_-(v)$ sont les pourcentages lus sur les deux courbes de la figure 6 (la catégorie à 20 % ne contribue pas). Lectures :
 
-$$\boxed{f(v) < 0{,}4\times 0{,}5 = 20\ \% \ \text{sur } [5;12]\ °\text{/s}}$$
+| v (°/s) | $p_-$ (transition négative) | $p_+$ (transition positive) | f(v) |
+|---|---|---|---|
+| 5 | ≈ 50 % | ≈ 3 % | ≈ 21 % |
+| 8 | ≈ 30 % | ≈ 8 % | ≈ 15 % |
+| 12 | ≈ 18 % | ≈ 27 % | ≈ 18 % |
 
-(les pourcentages $p_+, p_-$ se lisent graphiquement sur la figure 6, image non OCR-isée ; les pondérations 40/40/20 sont celles de l'énoncé).
+En dessous de 5°/s, la courbe « négative » remonte vite (61 % à 4°/s) ; au-dessus de 12°/s, c'est la courbe « positive » qui monte (50 % à 16°/s). Entre les deux, $p_+ + p_-$ reste inférieur ou égal à 50 % environ, donc :
+
+$$\boxed{f(v) \lesssim 0{,}4\times 50\ \% = 20\ \% \ \text{sur } [5;12]\ °\text{/s}}$$
+
+(environ 20 % aux bornes, à la précision de lecture, et 15 % vers 8°/s).
 
 ### Q8
 #### Solution
-La figure 7 donne le temps de réponse $t_r(v)$ (courbe décroissante) et l'angle au temps de réponse $\alpha_r(v)$ en fonction de la vitesse de roulis v. La contrainte $t_r \leq 0{,}5$ s se traduit par $v \geq v^*$, où $v^*$ est la vitesse pour laquelle $t_r(v^*) = 0{,}5$ s (lecture sur la figure 7). L'intervalle est réduit à :
+Sur la figure 7, le temps de réponse décroît quand la vitesse de roulis augmente : il vaut environ 0,6 s à 8°/s et 0,4 s à 12°/s, soit 0,5 s vers 10°/s. La contrainte $t_r \leq 0{,}5$ s impose donc $v \geq 10$ °/s et l'intervalle de Q7 se réduit à :
 
-$$\boxed{[v^*;\ 12]\ °\text{/s}\quad\text{avec}\quad t_r(v^*) = 0{,}5\ \text{s}}$$
+$$\boxed{[10\ ;\ 12]\ °\text{/s}}$$
 
-Le déplacement angulaire à l'instant de la détection de la chute est $\alpha_r(v)$ ; sur le nouvel intervalle, la plage de valeurs est :
+Sur cet intervalle, la courbe « angle au temps de réponse » (échelle de droite) donne le déplacement angulaire à l'instant de la détection :
 
-$$\boxed{[\alpha_r(v^*);\ \alpha_r(12)]\ \text{(lecture de la courbe « angle au temps de réponse » de la figure 7)}}$$
+$$\boxed{\text{de } \approx 5{,}8° \text{ (à 10°/s) à } \approx 6{,}6° \text{ (à 12°/s), soit environ 6°}}$$
 
 ### Q9
 #### Solution
-Sur la figure 9, pour chaque inclinaison théorique (10°, 20°, 30°) et chaque rayon de courbure (150, 200, 300 m), on lit l'amplitude du roulis visuel et celle du roulis physique. Le rapport visuel/physique vaut environ 1,0 à 1,25 sur la plupart des points (jusqu'à ≈ 1,8 au point le plus chargé). On propose donc un gain constant :
+Sur la figure 9, pour chaque inclinaison théorique (10°, 20°, 30°) et chaque rayon de courbure (150, 200, 300 m), on lit l'amplitude du roulis visuel (haut de la barre) et celle du roulis physique (bas de la barre) :
+
+| Inclinaison théorique | 10° | 10° | 10° | 20° | 20° | 20° | 30° | 30° | 30° |
+|---|---|---|---|---|---|---|---|---|---|
+| Rayon (m) | 150 | 200 | 300 | 150 | 200 | 300 | 150 | 200 | 300 |
+| Visuel (°) | 5,9 | 4,4 | 7,1 | 9,4 | 9,6 | 11,4 | 13 | 14 | 18 |
+| Physique (°) | 5,5 | 5,9 | 6,9 | 9,2 | 8,9 | 9,3 | 10,2 | 11 | 11,5 |
+| Visuel / physique | 1,07 | 0,75 | 1,03 | 1,02 | 1,08 | 1,23 | 1,27 | 1,27 | 1,57 |
+
+Le rapport va de 0,75 à 1,57, pour une moyenne de 1,14 (rapport des sommes : 92,8 / 78,4 ≈ 1,18). On propose donc un gain constant de l'ordre de 1, par exemple :
 
 $$\boxed{g = \frac{\text{amplitude du roulis visuel}}{\text{amplitude du roulis physique}} \approx 1{,}2}$$
 
-(figure 9 partiellement OCR-isée : les étiquettes de données lisibles donnent des rapports de cet ordre ; l'exemple de la figure 8, 15° visuel pour 10° physique, soit 1,5, reste cohérent en ordre de grandeur).
+(un gain de 1, plus simple, convient aussi ; l'exemple de la figure 8, 15° visuel pour 10° physique, soit 1,5, est dans la plage observée).
 
 ### Q10
 #### Solution
@@ -137,9 +157,9 @@ Le roulis global est la somme du roulis physique et du roulis visuel : $\phi_{gl
 
 $$\Delta\phi_{sim} = \frac{40°}{1+g} \approx \frac{40°}{2{,}2}$$
 
-$$\boxed{\Delta\phi_{sim} \approx 18{,}2° \ \text{(débattement angulaire minimal du simulateur)}}$$
+$$\boxed{\Delta\phi_{sim} \approx 18{,}2° \ \text{(débattement angulaire minimal du simulateur ; 20° avec } g = 1\text{)}}$$
 
-**Compatibilité avec la figure 4** : le simulateur est compatible avec l'exigence d'amplitude Id = « 1.3.2.1 » si ce débattement minimal (≈ 18°) est supérieur à l'amplitude exigée ; la valeur exacte de l'exigence figure sur le diagramme des exigences (figure 4, image non OCR-isée dans l'extraction) — la comparaison se fait directement sur ce diagramme.
+**Compatibilité avec la figure 4** : l'exigence Id = « 1.3.2.1 » impose une amplitude de mouvement de ± 20° en roulis. Le débattement nécessaire (18° à 20° selon le gain retenu) ne dépasse pas ces 20° : le débattement prévu au cahier des charges est compatible, sans marge si l'on prend un gain de 1.
 
 ## Partie III — Mise en œuvre du roulis sur simulateur
 
@@ -150,10 +170,10 @@ Le tableau DR1 se complète ainsi (les axes sont ceux de la figure 11 : axe 1 ve
 | Mouvement | axe | vérin (2a 3a) | vérin (2b 3b) | chariot mobile (4) |
 |---|---|---|---|---|
 | Lacet | 1 | X | X | − (donné) |
-| Tangage | 3 | + | + | X |
-| Roulis | 2 | + | − | X |
+| Tangage | 3 | − | − | X |
+| Roulis | 2 | − | + | X |
 
-Justification : le lacet (rotation autour de l'axe vertical 1) est produit par la translation du chariot le long de la glissière arrière ; le tangage (rotation autour de l'axe transversal 3) par la sortie identique des deux vérins ; le roulis (rotation autour de l'axe longitudinal 2) par des sorties opposées des deux vérins (l'un monte pendant que l'autre descend). Les signes +/− correspondent au sens direct défini par l'orientation des axes de la figure 11.
+Justification : le lacet (rotation autour de l'axe vertical 1) est produit par la translation du chariot le long de la glissière arrière ; le tangage (rotation autour de l'axe transversal 3, qui passe par la liaison sphérique arrière) par un déplacement identique des deux vérins ; le roulis (rotation autour de l'axe longitudinal 2) par des déplacements opposés. Signes : pour un roulis direct autour de $\vec{x_{1,r}}$ ($\phi_S > 0$, figure 12), le point $A_b$ ($\overrightarrow{OA_b} = R\,\vec{y_1}$) monte et $A_a$ descend, donc la tige du vérin b sort (+) et celle du vérin a rentre (−). Pour un tangage direct autour de $\vec{y_0}$ (convention cohérente avec la ligne « Lacet » déjà remplie), l'avant de la plateforme descend, donc les deux tiges rentrent (−) ; si la flèche de l'axe 3 est lue dans l'autre sens, ces deux signes s'inversent ensemble.
 
 ### Q12
 #### Solution
@@ -165,14 +185,16 @@ avec n = nombre de solides (bâti compris), $u_i$ = nombre d'inconnues statiques
 
 | Liaison | Type | $u_i$ |
 |---|---|---|
-| 0–4 (chariot–bâti, rail) | glissière | 4 |
-| 4–1 (chariot–plateforme) | pivot glissant d'axe 1 | 4 |
-| 1–3a et 1–3b (tiges–plateforme) | 2 sphériques | 3 chacune |
-| 2a–3a et 2b–3b (tige–corps de vérin) | 2 glissières | 4 chacune |
-| 2a–5a, 2b–5b, 5a–0, 5b–0, 5a–6, 5b–6 | 6 pivots | 5 chacun |
-| 6–0 (pièce de symétrie dans la rainure) | ponctuelle | 1 |
+| 0–4 (chariot sur le bâti) | glissière | 5 |
+| 4–1 (chariot–plateforme) | sphérique | 3 |
+| 1–3a et 1–3b (plateforme–tiges) | 2 sphériques | 3 chacune |
+| 3a–2a et 3b–2b (tige–corps de vérin) | 2 glissières | 5 chacune |
+| 2a–5a et 2b–5b (corps de vérin–pivots mobiles) | 2 pivots | 5 chacune |
+| 5a–0 et 5b–0 (pivots mobiles sur le rail) | 2 glissières | 5 chacune |
+| 6–0 | pivot | 5 |
+| 5a–6 et 5b–6 (liaison de symétrie) | 2 linéaires rectilignes | 2 chacune |
 
-$$\sum_i u_i = 4 + 4 + 2\times3 + 2\times4 + 6\times5 + 1 = 53$$
+$$\sum_i u_i = 5 + 3 + 2\times3 + 2\times5 + 2\times5 + 2\times5 + 5 + 2\times2 = 53$$
 
 $$h = 53 - 6\times(10-1) + 3 = 53 - 54 + 3$$
 
@@ -180,59 +202,64 @@ $$\boxed{h = 2}$$
 
 ### Q13
 #### Solution
-L'hyperstatisme provient du dispositif « liaison de symétrie » (pièces 5a, 5b, 6). Pour le rendre isostatique sans modifier ni la mobilité ni le nombre de pièces, on remplace sur le DR2 les deux pivots 5a–6 et 5b–6 par deux **liaisons linéaires annulaires** de même axe (chacune ne transmet plus que 4 inconnues au lieu de 5) :
+L'hyperstatisme provient du dispositif « liaison de symétrie » (pièces 5a, 5b, 6) : chaque liaison linéaire rectiligne 5a–6 et 5b–6 transmet une force normale et un moment, alors que ce moment est déjà repris par les guidages (5a et 5b en glissière sur le bâti, 6 en pivot sur le bâti). Sur le DR2, on remplace donc ces deux liaisons par deux **liaisons sphère-plan (ponctuelles)** de même normale (une inconnue statique chacune au lieu de deux) :
 
 $$h = (53-2) - 54 + 3 = 0$$
 
-$$\boxed{h = 0\ \text{: le modèle modifié est isostatique, toujours 3 pièces et les 3 mobilités utiles conservées}}$$
+$$\boxed{h = 0\ \text{: le modèle modifié est isostatique, avec les mêmes pièces et la même mobilité}}$$
 
-(le guidage en rotation autour de l'axe et la translation suivant cet axe nécessaires à la symétrie sont conservés par le linéaire annulaire).
+Chaque contact ponctuel garde la seule contrainte utile : il lie la translation de 5a (ou 5b) à la rotation de 6, ce qui impose toujours le déplacement symétrique des deux pivots mobiles.
 
 ### Q14
 #### Solution
-Dans le modèle plan de la figure 12, le vérin relie le point Aa du bâti (0) au point Ab de la plateforme (1), avec $\overrightarrow{OA_b} = R\,\vec{y_1}$ (R = 0,3 m) et Aa fixe dans R0 ($\overrightarrow{OA_a} = L\,\vec{z_r}$, $\beta = (\vec{z_0},\vec{z_r})$ sur la figure). L'allongement du vérin est $z(t) = \lVert\overrightarrow{A_aA_b}\rVert$ :
+Dans le modèle plan de la figure 12, la plateforme (1) tourne autour de O d'un angle $\phi_S$ par rapport au bâti. Le vérin b reste parallèle à $\vec{z_r}$ (son pied coulisse sur le bâti suivant $\vec{y_{0,r}}$) et sa tige est articulée en $A_b$, avec $\overrightarrow{OA_b} = R\,\vec{y_1}$ et $\vec{y_1} = \cos\phi_S\,\vec{y_{0,r}} + \sin\phi_S\,\vec{z_r}$. La longueur du vérin vaut L pour $\phi_S = 0$ et $L + z(t)$ sinon : l'allongement est la cote de $A_b$ suivant $\vec{z_r}$,
 
-$$\overrightarrow{A_aA_b} = \overrightarrow{OA_b} - \overrightarrow{OA_a} = R\,\vec{y_1} - L\,\vec{z_r}$$
+$$z(t) = \overrightarrow{OA_b}\cdot\vec{z_r}$$
 
-Avec $\vec{y_1} = \cos\phi_S\,\vec{y_0} + \sin\phi_S\,\vec{z_0}$ et $\vec{z_r} = -\sin\beta\,\vec{y_0} + \cos\beta\,\vec{z_0}$, on a $\vec{y_1}\cdot\vec{z_r} = \sin(\phi_S-\beta)$, d'où :
+$$\boxed{z(t) = R\sin\phi_S(t)}$$
 
-$$\boxed{z(t)^2 = R^2 + L^2 - 2RL\sin\bigl(\phi_S(t)-\beta\bigr)}$$
+(pour le vérin a, $\overrightarrow{OA_a} = -R\,\vec{y_1}$ : allongement opposé). L'exigence Id = « 1.3.2.1 » demande une amplitude de ± 20° ; la course nécessaire est :
 
-La course nécessaire pour l'exigence d'amplitude Id = « 1.3.2.1 » (amplitude $\phi_{amp}$ lue sur la figure 4) est :
+$$\Delta Z = z(20°) - z(-20°) = 2R\sin 20° = 2\times0{,}3\times0{,}342$$
 
-$$\boxed{\Delta Z = z(\phi_{amp}) - z(-\phi_{amp})}$$
-
-(L, β et $\phi_{amp}$ sont lus sur les figures 12 et 4, images non OCR-isées ; la relation littérale ci-dessus est la réponse attendue.)
+$$\boxed{\Delta Z \approx 0{,}205\ \text{m} = 205\ \text{mm}}$$
 
 ### Q15
 #### Solution
-Linéarisation autour de $\phi_S = 0$ : $z \approx z_0 + k\,\phi_S$ avec $z_0 = z(0) = \sqrt{R^2+L^2+2RL\sin\beta}$ et $k = \frac{dz}{d\phi_S}\big|_{0} = -\frac{RL\cos\beta}{z_0}$ :
+Pour les petits angles, $\sin\phi_S \approx \phi_S$ (en radians) :
 
-$$\boxed{z \approx z_0 + k\,\phi_S}$$
+$$\boxed{z(t) \approx R\,\phi_S(t)}$$
 
-$$k = -\frac{RL\cos\beta}{z_0}$$
+L'erreur relative est la plus grande à l'amplitude maximale $\phi_S = 20° = 0{,}3491$ rad, où $\sin 20° = 0{,}3420$ :
 
-L'erreur relative de linéarisation, évaluée à l'amplitude $\phi_{amp}$, est :
+$$\left|\frac{z_{exact} - z_{approche}}{z_{exact}}\right| = \frac{|\sin\phi_S - \phi_S|}{\sin\phi_S} = \frac{0{,}3491 - 0{,}3420}{0{,}3420}$$
 
-$$\boxed{\frac{|z_{exact} - z_{approche}|}{z_{exact}} = \frac{|z(\phi_{amp}) - z_0 - k\,\phi_{amp}|}{z(\phi_{amp})}\ \text{(en \% ; valeurs de } L, \beta, \phi_{amp} \text{ sur les figures)}}$$
+$$\boxed{\left|\frac{z_{exact} - z_{approche}}{z_{exact}}\right| \approx 2{,}1\ \%}$$
+
+L'erreur reste faible sur tout le débattement : le modèle linéaire est acceptable.
 
 ### Q16
 #### Solution
 En dérivant la relation linéarisée :
 
-$$\boxed{\dot{z}(t) = k\,\dot{\phi_S}(t)}$$
+$$\boxed{\dot{z}(t) = R\,\dot{\phi_S}(t)}$$
 
-La vitesse de translation de la tige permettant de satisfaire l'exigence de vitesse Id = « 1.3.2.2 » (vitesse angulaire $\dot\phi_{max}$ lue sur la figure 4) est :
+L'exigence Id = « 1.3.2.2 » fixe la vitesse de roulis maximale à 25°/s, soit $25\times\frac{\pi}{180} = 0{,}436$ rad/s :
 
-$$\boxed{\dot{z}_{max} = |k|\,\dot\phi_{max}}$$
+$$\dot{z}_{max} = 0{,}3\times0{,}436$$
+
+$$\boxed{\dot{z}_{max} \approx 0{,}13\ \text{m/s} = 131\ \text{mm/s}}$$
 
 ### Q17
 #### Solution
-Règle de choix dans le tableau 2 : retenir le vérin dont la **course est supérieure à ΔZ** (Q14) et dont la **vitesse maxi est supérieure à żmax** (Q16) — les deux valeurs étant comparées aux exigences des figures 4 et 12. Les six modèles se distinguent par la course (75 / 150 / 250 mm) et la vitesse maxi (210 / 420 mm/s) ; le vérin retenu est donc celui de la classe de course et de vitesse immédiatement supérieure à (ΔZ, żmax).
+Il faut une course au moins égale à ΔZ ≈ 205 mm (Q14) et une vitesse maximale au moins égale à 131 mm/s (Q16). Dans le tableau 2 :
 
-$$\boxed{\text{Choix : } \text{course} \geq \Delta Z \ \text{et} \ \text{vitesse maxi} \geq \dot{z}_{max}\ \text{dans le tableau 2}}$$
+- course : seuls les vérins 5 et 6 (250 mm) conviennent, les courses de 75 mm et 150 mm sont insuffisantes ;
+- vitesse : 210 mm/s (pas de 2,5 mm) comme 420 mm/s (pas de 5 mm) dépassent 131 mm/s.
 
-(les valeurs numériques des exigences et de k sont sur les figures 4 et 12, images non OCR-isées ; la règle de sélection est la réponse déductible.)
+$$\boxed{\text{Vérin 5 (course 250 mm, vitesse maxi 210 mm/s) ; le vérin 6 convient aussi}}$$
+
+À performances suffisantes, le vérin 5 est préférable : son pas plus petit donne, pour le même couple moteur, un effort axial plus grand et une meilleure résolution en position.
 
 ## Partie IV — Pilotage des vérins de roulis
 
@@ -240,13 +267,18 @@ $$\boxed{\text{Choix : } \text{course} \geq \Delta Z \ \text{et} \ \text{vitesse
 #### Solution
 La chaîne d'énergie du DR3 se complète à partir de la figure 13 :
 
-```
-ALIMENTER :  énergie électrique 220 V alternatif --[Transformateur]--> énergie électrique 24 V continu
-CONVERTIR :  24 V continu --[Variateur de vitesse]--> énergie électrique modulée
-             --[Moteur, Kt = 0,69 N·m/A]--> énergie mécanique de rotation
-             --[Dispositif vis-écrou, pas p = 3 mm, 1 filet]--> plateforme déplacée (translation)
-TRAITER :    consignes/ordres --[Carte E/S]--> ordres ; [Codeur optique, 256 fentes, 2 voies]--> information de position --[Carte E/S]--> information vers le système de commande
-```
+| Case à compléter du DR3 | Réponse |
+|---|---|
+| Fonction du bloc entre « Position angulaire du moteur » et « Information position » | ACQUÉRIR |
+| Composant de ce bloc | Codeur optique (incrémental) |
+| Fonction du bloc « Variateur de vitesse » | DISTRIBUER (moduler l'énergie) |
+| Composant du bloc CONVERTIR | Moteur du vérin avant |
+| Fonction du bloc « Dispositif vis-écrou » | TRANSMETTRE (adapter) |
+| Flux entre variateur et moteur | énergie électrique modulée (tension, courant i) |
+| Flux entre moteur et vis-écrou | énergie mécanique de rotation ($C_m$, $\omega_m$) |
+| Flux entre vis-écrou et plateforme | énergie mécanique de translation (effort, vitesse $\dot{z}$) |
+
+Le reste est donné : ALIMENTER (transformateur, 220 V alternatif vers 24 V continu), TRAITER et COMMUNIQUER (carte E/S), AGIR (plateforme).
 
 ### Q19
 #### Solution
@@ -254,29 +286,37 @@ TRAITER :    consignes/ordres --[Carte E/S]--> ordres ; [Codeur optique, 256 fen
 
 $$T = \frac{1}{2}J_V\omega_{ma}^2 + \frac{1}{2}J_V\omega_{mb}^2 + \frac{1}{2}J_1\dot{\phi_S}^2 = \frac{1}{2}\left(2J_V + J_1K_R^2\right)\omega_m^2$$
 
-avec $\omega_{mb} = -\omega_{ma} = \omega_m$ et $\dot{\phi_S} = K_R\omega_m$. Le TEC ($dT/dt = \sum P_{ext}$) donne, après division par $\omega_m$ :
+avec $\omega_{mb} = -\omega_{ma} = \omega_m$ et $\dot{\phi_S} = K_R\omega_m$. Puissances : couples moteurs et résistants, $(C_{ma}+C_{ra})\,\omega_{ma} + (C_{mb}+C_{rb})\,\omega_{mb} = \left[(C_{mb}+C_{rb}) - (C_{ma}+C_{ra})\right]\omega_m$ ; frottement visqueux, $-f_v\omega_{ma}^2 - f_v\omega_{mb}^2 = -2f_v\omega_m^2$. Le TEC ($dT/dt = \sum P$) donne, après division par $\omega_m$ :
 
-$$\boxed{\left(2J_V + J_1K_R^2\right)\dot{\omega}_m + 2f_v\,\omega_m = (C_{ma} + C_{ra}) - (C_{mb} + C_{rb})}$$
+$$\boxed{\left(2J_V + J_1K_R^2\right)\dot{\omega}_m + 2f_v\,\omega_m = (C_{mb} + C_{rb}) - (C_{ma} + C_{ra})}$$
 
 (les couples résistants étant comptés algébriquement, conformément au modèle du vérin seul donné dans l'énoncé : $J_{eq}\dot{\omega}_m + f_v\omega_m = C_m + C_r$ ; la pesanteur a une puissance nulle puisque G appartient à l'axe de roulis).
 
 ### Q20
 #### Solution
-À partir du modèle du vérin seul, en régime libre ($C_r = 0$) et en dérivant : $J_{eq}\,p\,\Omega_m(p) + f_v\,\Omega_m(p) = C_m(p)$ et $\theta_m(p) = \Omega_m(p)/p$, d'où :
+À partir du modèle du vérin seul, par transformée de Laplace (conditions initiales nulles) : $J_{eq}\,p\,\Omega_m(p) + f_v\,\Omega_m(p) = C_m(p) + C_r(p)$ et $\theta_m(p) = \Omega_m(p)/p$. Sur le schéma bloc de la figure 14, $H_1$ a pour entrée la somme $C_m + C_r$, d'où :
 
-$$\boxed{H_1(p) = \frac{\Omega_m(p)}{C_m(p)} = \frac{1}{J_{eq}p + f_v}}$$
+$$\boxed{H_1(p) = \frac{\Omega_m(p)}{C_m(p) + C_r(p)} = \frac{1}{J_{eq}p + f_v}}$$
 
 $$\boxed{H_2(p) = \frac{\theta_m(p)}{\Omega_m(p)} = \frac{1}{p}}$$
 
 ### Q21
 #### Solution
-En régime stabilisé ($\dot{\omega}_m = 0$) : $f_v\omega_m = K_t\,i + C_r$, soit $i = \frac{f_v}{K_t}\omega_m - \frac{C_r}{K_t}$. La figure 15 (i en fonction de ωm) est donc une droite de pente $a = f_v/K_t$ et d'ordonnée à l'origine $b = -C_r/K_t$ :
+En régime stabilisé ($\dot{\omega}_m = 0$) : $f_v\omega_m = K_t\,i + C_r$, soit
 
-$$\boxed{C_r = -K_t\,b \approx -1\ \text{N·m}\ \text{(1 chiffre significatif)}}$$
+$$\omega_m = \frac{K_t}{f_v}\,i + \frac{C_r}{f_v}$$
 
-$$\boxed{f_v = K_t\,a\ \text{(2 chiffres significatifs)}}$$
+Les relevés de la figure 15 ($\omega_m$ en fonction de i) s'alignent donc sur une droite de pente $K_t/f_v$ qui coupe l'axe des abscisses en $i_0 = -C_r/K_t$. Points lus : (1,4 A ; 12 rad/s), (2,1 A ; 50 rad/s), (3,6 A ; 123 rad/s).
 
-La valeur $C_r \approx -1$ N·m est cohérente avec la valeur $C_{r0} = -1$ N·m ensuite imposée dans l'énoncé (Q28 et suite). La pente de la figure 15 (image non OCR-isée) se lit graphiquement.
+$$\frac{K_t}{f_v} \approx \frac{123 - 12}{3{,}6 - 1{,}4} \approx 50\ \text{rad/s par ampère}$$
+
+$$\boxed{f_v \approx \frac{0{,}69}{50} \approx 0{,}014\ \text{N·m·s/rad}}$$
+
+$$i_0 \approx 1{,}4 - \frac{12}{50} \approx 1{,}16\ \text{A}$$
+
+$$\boxed{C_r = -K_t\,i_0 \approx -0{,}8\ \text{N·m}}$$
+
+Le moteur ne tourne que si le courant dépasse $i_0$ : c'est l'effet du couple résistant. L'ordre de grandeur est celui de la valeur $C_{r0} = -1$ N·m retenue ensuite par l'énoncé.
 
 ### Q22
 #### Solution
@@ -286,11 +326,31 @@ $$\boxed{K_{VE} = \frac{p}{2\pi} = \frac{3\times10^{-3}}{2\pi} \approx 4{,}77\ti
 
 ### Q23
 #### Solution
-Les deux voies A et B du codeur sont en quadrature (déphasées d'un quart de période) : le compteur Nmes change à chaque front (4 fronts par période). Sur le chronogramme DR4 (période 0,01 s, fronts toutes les 0,0025 s), dans le sens direct de la figure 16, Nmes vaut donc :
+Les deux voies A et B du codeur sont en quadrature (déphasées d'un quart de période) : le compteur Nmes change à chaque front (4 fronts par période). Le sens du comptage est donné par la garde (état de l'autre voie au moment du front) :
 
-$$\boxed{N_{mes} = 0,\ 1,\ 2,\ \dots,\ 12 \ \text{sur } [0;0{,}03]\ \text{s}}$$
+- vers « Incrémentation » : B↑ si A = 1, A↑ si B = 0, A↓ si B = 1, B↓ si A = 0, c'est-à-dire **A en avance sur B** : c'est la **mesure 2** de la figure 16 ;
+- vers « Décrémentation » : A↑ si B = 1, A↓ si B = 0, B↑ si A = 0, B↓ si A = 1, c'est-à-dire **B en avance sur A** : c'est la **mesure 1**.
 
-(staircase en escalier, +1 à chaque front, conforme à la ligne pré-imprimée du DR4). Dans le diagramme d'état, la mesure 1 (front montant de la voie A, garde A[!B]) active l'état « Incrémentation » (Nmes = Nmes + 1) et la mesure 2 (front montant de la voie B, garde B[!A]) active également l'incrémentation dans le sens direct ; les quatre fronts d'une période se répartissent entre les états d'incrémentation et de décrémentation selon les gardes du diagramme (figure 16, image).
+Chronogramme du DR4 (un front toutes les 0,0025 s ; A vaut 1 sur [0 ; 0,005], [0,01 ; 0,0175] et [0,0225 ; 0,0275] ; B vaut 1 sur [0,0025 ; 0,0075], [0,0125 ; 0,015] et [0,02 ; 0,025]) :
+
+| Instant (s) | Front | Garde | Nmes après le front |
+|---|---|---|---|
+| 0 | état initial | A = 1, B = 0 | 0 |
+| 0,0025 | B↑ | A = 1 | 1 |
+| 0,005 | A↓ | B = 1 | 2 |
+| 0,0075 | B↓ | A = 0 | 3 |
+| 0,01 | A↑ | B = 0 | 4 |
+| 0,0125 | B↑ | A = 1 | 5 |
+| 0,015 | B↓ | A = 1 | 4 |
+| 0,0175 | A↓ | B = 0 | 3 |
+| 0,02 | B↑ | A = 0 | 2 |
+| 0,0225 | A↑ | B = 1 | 1 |
+| 0,025 | B↓ | A = 1 | 0 |
+| 0,0275 | A↓ | B = 0 | −1 |
+
+$$\boxed{N_{mes} = 0,\ 1,\ 2,\ 3,\ 4,\ 5,\ 4,\ 3,\ 2,\ 1,\ 0,\ -1}$$
+
+Le sens de rotation s'inverse entre 0,0125 s et 0,015 s (la voie B change deux fois de suite) : le compteur monte jusqu'à 5 puis redescend.
 
 ### Q24
 #### Solution
@@ -346,7 +406,7 @@ $$\boxed{K_P \geq 5}$$
 
 ### Q30
 #### Solution
-Avec $C(p) = K_{AP}\frac{1+\tau p}{1+a\tau p}$ et $\tau = 0{,}017$ s, la FTBO devient $\frac{5{,}5K_{AP}(1+\tau p)}{p(1+\tau p)(1+a\tau p)} = \frac{5{,}5K_{AP}}{p(1+a\tau p)}$ (compensation exacte du pôle du variateur). La FTBF vaut $\frac{1}{1+\frac{p}{5{,}5K_{AP}}+\frac{a\tau p^2}{5{,}5K_{AP}}}$, d'où $\omega_0^2 = \frac{5{,}5K_{AP}}{a\tau}$ et $\frac{2\xi}{\omega_0} = \frac{1}{5{,}5K_{AP}}$. Système le plus rapide sans dépassement : $\xi = 1$, soit $\omega_0 = 11K_{AP}$. Bande passante à −6 dB de 15 Hz avec $\xi = 1$ : $\omega_0 = 2\pi\times15 = 94{,}25$ rad/s. Donc :
+Avec $C(p) = K_{AP}\frac{1+\tau p}{1+a\tau p}$ et $\tau = 0{,}017$ s, la FTBO devient $\frac{5{,}5K_{AP}(1+\tau p)}{p(1+\tau p)(1+a\tau p)} = \frac{5{,}5K_{AP}}{p(1+a\tau p)}$ (le zéro du correcteur compense le pôle $1+\tau p$ de la FTBO). La FTBF vaut $\frac{1}{1+\frac{p}{5{,}5K_{AP}}+\frac{a\tau p^2}{5{,}5K_{AP}}}$, d'où $\omega_0^2 = \frac{5{,}5K_{AP}}{a\tau}$ et $\frac{2\xi}{\omega_0} = \frac{1}{5{,}5K_{AP}}$. Système le plus rapide sans dépassement : $\xi = 1$, soit $\omega_0 = 11K_{AP}$. Bande passante à −6 dB de 15 Hz avec $\xi = 1$ : $\omega_0 = 2\pi\times15 = 94{,}25$ rad/s. Donc :
 
 $$K_{AP} = \frac{94{,}25}{11} \approx 8{,}57$$
 
@@ -358,9 +418,15 @@ $$\boxed{a \approx 0{,}31}$$
 
 ### Q31
 #### Solution
-Sur le DR5 : la réponse à un échelon de 0,05 m ne présente **aucun dépassement** (exigence d'amortissement respectée) et la valeur finale est égale à la consigne (erreur statique nulle, inférieure à 2 mm) ; le diagramme de Bode donne une **bande passante à −6 dB d'environ 15 Hz** (gain = −6 dB lu à 15 Hz), conforme à l'exigence de rapidité. Les trois critères du tableau 3 sont donc validés par le modèle.
+Sur le DR5 :
 
-**Non-linéarité à ajouter** : une **saturation de la commande** (la tension délivrée par le variateur est limitée par l'alimentation 24 V continu : $|u| \leq 24$ V), éventuellement complétée des butées de fin de course de la tige. Justification : le modèle linéaire n'est valable que tant que la commande reste dans les bornes de l'alimentation ; au-delà, le variateur sature et la réponse ralentit.
+- **amortissement** : la réponse à l'échelon de 0,05 m est monotone, sans dépassement : exigence respectée ;
+- **précision** : la valeur finale est voisine de 0,049 m, soit une erreur statique d'environ 1 mm, inférieure à 2 mm (valeur attendue : $0{,}01/K_{AP} \approx 1{,}2$ mm avec $C_{r0} = -1$ N·m) : exigence respectée ;
+- **rapidité** : le gain en boucle fermée vaut −6 dB vers $\omega \approx 95$ rad/s (axe gradué en rad/s), soit environ 15 Hz : la bande passante [0 ; 15 Hz] est tout juste atteinte.
+
+Les trois exigences du tableau 3 sont donc validées par le modèle.
+
+**Non-linéarité à ajouter** : une **saturation** (vitesse du moteur, donc tension et courant délivrés par le variateur). Justification : la vitesse simulée de la tige atteint environ 1,75 m/s, alors que la vitesse maximale des vérins du catalogue est de 0,21 m/s (0,42 m/s avec le pas de 5 mm) ; le vérin réel ne peut pas suivre cette réponse. Avec la saturation, la tige se déplace d'abord à vitesse limitée et la réponse réelle est plus lente que celle du modèle linéaire.
 
 ## Conclusion
 
@@ -372,8 +438,8 @@ Il reste à mener : la **validation expérimentale sur le prototype réel** et l
 
 ## Bilan
 
-- **Partie I (roulis réel)** : en virage circulaire, $\vec{V} = V\vec{e_\theta}$, $\vec{\Gamma} = -\frac{V^2}{\rho}\vec{e_r}$ ; TMD en H (moment du sol nul selon $\vec{e_\theta}$) → $\tan\phi = \frac{V^2}{\rho g}$ ; TRD → $\vec{R} = -\frac{MV^2}{\rho}\vec{e_r} + Mg\vec{e_z}$ ; glissement quand $\frac{MV^2}{\rho} > fMg$ → $V_{max} = \sqrt{f\rho g}$, $\phi_{max} = \arctan f$ (AN : 50,4 km/h, 38,7° pour f = 0,8, ρ = 25 m).
-- **Partie II (perception)** : pondération des comportements 40/40/20 pour justifier < 20 % de détection sur [5;12] °/s ; contrainte de temps de détection 0,5 s pour réduire l'intervalle ; gain roulis visuel/physique constant ≈ 1,2 ; débattement minimal du simulateur = 40°/(1+g) ≈ 18°.
-- **Partie III (mise en œuvre)** : DR1 (roulis = sorties opposées des vérins autour de l'axe 2, tangage = sorties identiques autour de l'axe 3, lacet = chariot) ; hyperstatisme h = Σuᵢ − 6(n−1) + m_u = 2, ramené à 0 en remplaçant deux pivots de la liaison de symétrie par des linéaires annulaires ; relation $z^2 = R^2+L^2-2RL\sin(\phi_S-\beta)$, linéarisée $z \approx z_0 + k\phi_S$ ; choix du vérin par course ≥ ΔZ et vitesse ≥ żmax.
-- **Partie IV (pilotage)** : TEC → $(2J_V+J_1K_R^2)\dot\omega_m + 2f_v\omega_m = (C_{ma}+C_{ra})-(C_{mb}+C_{rb})$ ; $H_1 = \frac{1}{J_{eq}p+f_v}$, $H_2 = \frac{1}{p}$ ; $K_{VE} = \frac{p}{2\pi} \approx 4{,}77\times10^{-4}$ m/rad ; $K_{cap} = \frac{1024}{2\pi} \approx 163$ imp/rad ; $K_A = \frac{K_{cap}}{K_{VE}} \approx 3{,}41\times10^5$ imp/m ; avec C = KP : $K_1 = 1$, $K_2 = 0{,}01/K_P$, $\omega_0 \approx 18\sqrt{K_P}$, $\xi \approx 1{,}635/\sqrt{K_P}$ → amortissement : $K_P \leq 2{,}67$ (BP ≈ 4,7 Hz < 15 Hz : rapidité non satisfaite), précision : $K_P \geq 5$ ; correcteur à avance de phase : $K_{AP} \approx 8{,}6$, $a \approx 0{,}31$ (ξ = 1, BP(−6 dB) = 15 Hz) ; non-linéarité réaliste : saturation de la commande (24 V).
-- **Limites** : questions appuyées sur des images non OCR-isées (figures 4, 6, 7, 9 partiellement, 11, 12, 15, 16, DR1–DR5) → méthodes données, réponses déductibles du texte, lectures graphiques signalées ; aucune valeur de figure inventée (voir la revue).
+- **Partie I (roulis réel)** : en virage circulaire, $\vec{V} = V\vec{e_\theta}$, $\vec{\Gamma} = -\frac{V^2}{\rho}\vec{e_r}$ ; TMD en H (moment du sol nul selon $\vec{e_\theta}$) → $\tan\phi = -\frac{V^2}{\rho g}$ (ϕ < 0 avec le paramétrage du sujet : inclinaison vers l'intérieur du virage) ; TRD → $\vec{R} = -\frac{MV^2}{\rho}\vec{e_r} + Mg\vec{e_z}$ ; glissement quand $\frac{MV^2}{\rho} > fMg$ → $V_{max} = \sqrt{f\rho g}$, $|\phi_{max}| = \arctan f$ (AN : 50,4 km/h, 38,7° pour f = 0,8, ρ = 25 m).
+- **Partie II (perception)** : pondération des comportements 40/40/20 → environ 15 à 20 % de détection de chute sur [5;12] °/s ; temps de détection ≤ 0,5 s → intervalle réduit à [10;12] °/s, déplacement angulaire d'environ 6° à la détection ; gain roulis visuel/physique constant de l'ordre de 1 (1,2 retenu) ; débattement minimal du simulateur = 40°/(1+g) ≈ 18° (20° pour g = 1), compatible avec l'exigence de ± 20°.
+- **Partie III (mise en œuvre)** : DR1 (roulis autour de l'axe 2 : vérin a −, vérin b + ; tangage autour de l'axe 3 : les deux vérins dans le même sens ; lacet : chariot) ; hyperstatisme h = Σuᵢ − 6(n−1) + m_u = 53 − 54 + 3 = 2, ramené à 0 en remplaçant les deux liaisons linéaires rectilignes de la liaison de symétrie par des liaisons sphère-plan ; $z = R\sin\phi_S \approx R\phi_S$ (erreur ≈ 2,1 % à 20°), ΔZ ≈ 205 mm, $\dot{z}_{max} \approx 131$ mm/s → vérin 5 (course 250 mm, 210 mm/s).
+- **Partie IV (pilotage)** : TEC → $(2J_V+J_1K_R^2)\dot\omega_m + 2f_v\omega_m = (C_{mb}+C_{rb})-(C_{ma}+C_{ra})$ ; $H_1 = \frac{1}{J_{eq}p+f_v}$, $H_2 = \frac{1}{p}$ ; identification : $f_v \approx 0{,}014$ N·m·s/rad, $C_r \approx -0{,}8$ N·m ; codeur : comptage jusqu'à 5 puis décomptage jusqu'à −1 (inversion du sens) ; $K_{VE} = \frac{p}{2\pi} \approx 4{,}77\times10^{-4}$ m/rad ; $K_{cap} = \frac{1024}{2\pi} \approx 163$ imp/rad ; $K_A = \frac{K_{cap}}{K_{VE}} \approx 3{,}41\times10^5$ imp/m ; avec C = KP : $K_1 = 1$, $K_2 = 0{,}01/K_P$, $\omega_0 \approx 18\sqrt{K_P}$, $\xi \approx 1{,}635/\sqrt{K_P}$ → amortissement : $K_P \leq 2{,}67$ (BP ≈ 4,7 Hz < 15 Hz : rapidité non satisfaite), précision : $K_P \geq 5$ ; correcteur à avance de phase : $K_{AP} \approx 8{,}6$, $a \approx 0{,}31$ (ξ = 1, BP(−6 dB) = 15 Hz) ; DR5 : exigences validées ; non-linéarité à ajouter : saturation (vitesse simulée d'environ 1,75 m/s, très supérieure aux 0,21 m/s du vérin).
+- **Lectures graphiques** : les valeurs tirées des figures 6, 7, 9, 15 et du DR5 sont données à la précision du tracé ; les types de liaisons de la figure 11 et le sens de la flèche de l'axe 3 (DR1) sont à contrôler sur le schéma du sujet.
