@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Physique-Chimie du concours CCINP, filière MP, session 2018 (mercredi 2 mai, 8 h – 12 h, calculatrices autorisées). Le sujet, intitulé « Objectif Lune », comporte **trois parties totalement indépendantes** et **47 questions** :
@@ -12,7 +14,7 @@
 - **Partie II — On part vers la Lune (Q26 à Q31)** : écoulement unidirectionnel, stationnaire et isentropique dans une tuyère, premier principe en système ouvert, vitesse d'éjection d'un gaz parfait ;
 - **Partie III — On vit sur la Lune (Q32 à Q47)** : chimie du silicium et du sol lunaire (Q32–Q40), électrolyse de l'eau (Q41–Q42), bases de données SQL et Python (Q43–Q45), vitesse de libération et déplacements sur la Lune (Q46–Q47).
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR fiable ; les figures et quelques formules sont illisibles (couple de marée en Q11, moment d'inertie en Q12, unité de la longueur d'onde laser en Q25). Dans ces cas, la méthode est donnée et la réponse déductible du texte est indiquée, avec la limite signalée (voir la revue).
+**Remarque sur l'énoncé** : les figures du sujet ne sont pas reproduites. En Q25, l'énoncé imprime $\lambda = 0{,}532$ nm pour le laser ; la valeur réelle est 532 nm, sans effet sur les conclusions.
 
 ## Partie I — On vise la Lune
 
@@ -64,7 +66,7 @@ $$\vec{G}(C) = \vec{0}$$
 
 En un point M extérieur, avec $r = CM$ et $\vec{e_r} = \overrightarrow{CM}/r$ :
 
-$$\boxed{\vec{G}(M) = -\frac{\mathcal{G}\,m}{r^{2}}\,\vec{e_r}}$$
+$$\boxed{\vec{G}(M) = -\frac{\mathcal{G}\,m}{r^{2}}\,\vec{e_r} = -\frac{\mathcal{G}\,m}{r^{3}}\,\overrightarrow{CM}}$$
 
 c) À la surface de la Lune ($m_L = 7{,}34\times10^{22}$ kg, $R_L = 1{,}75\times10^{6}$ m) :
 
@@ -105,9 +107,9 @@ Le référentiel terrestre $R_T^{*}$ est galiléen si, de plus, la durée de l'�
 #### Solution
 La Lune présentant toujours la même face à la Terre, sa période de rotation propre autour de son axe est égale à sa période de révolution autour de la Terre (rotation **synchrone**) : $\Omega_L = \omega_{\text{orbite}}$.
 
-Si L décrit un cercle de rayon $d$ à vitesse uniforme autour de T, la troisième loi de Kepler (ou le PFD : $\frac{\mathcal{G}m_T}{d^{2}} = \frac{V^{2}}{d}$) donne la période de révolution :
+L décrivant un cercle à vitesse uniforme autour de T, sa vitesse angulaire orbitale est donc $\Omega_L = 2{,}66\times10^{-6}$ rad·s⁻¹ (donnée de l'énoncé), d'où la durée d'une révolution :
 
-$$T_{\text{rev}} = 2\pi\sqrt{\frac{d^{3}}{\mathcal{G} m_T}} = 2\pi\sqrt{\frac{(3{,}84\times10^{8})^{3}}{6{,}67\times10^{-11}\times5{,}98\times10^{24}}} \approx 2{,}37\times10^{6}\ \text{s}$$
+$$T_{\text{rev}} = \frac{2\pi}{\Omega_L} = \frac{2\pi}{2{,}66\times10^{-6}} \approx 2{,}36\times10^{6}\ \text{s}$$
 
 $$\boxed{T_{\text{rev}} \approx 27\ \text{jours}}$$
 
@@ -118,8 +120,9 @@ Ordre de grandeur : **quelques dizaines de jours (environ un mois)**.
 L'égalité est le **principe fondamental de la dynamique (théorème de la résultante cinétique) écrit dans le référentiel géocentrique $R_T$ supposé non galiléen** :
 
 - membre de gauche : masse $\mu$ × accélération de M dans $R_T$ ;
+- $\vec{R}_{\text{ext}}$ : résultante des forces non gravitationnelles exercées sur M (contact, tension…) ;
 - les trois termes $\mu\vec{G}_{\text{Terre}}$, $\mu\vec{G}_{\text{Lune}}$, $\mu\vec{G}_{\text{autres}}$ : forces de gravitation réelles exercées par la Terre, la Lune et les autres astres ;
-- le dernier terme $-\mu\,\frac{\mathrm{d}^{2}\overrightarrow{OT}}{\mathrm{d}t^{2}}\big|_{R_O}$ : **force d'inertie d'entraînement** (le terme de Coriolis, proportionnel à la vitesse relative, est négligé ou nul ici).
+- le dernier terme $-\mu\,\frac{\mathrm{d}^{2}\overrightarrow{OT}}{\mathrm{d}t^{2}}\big|_{R_O}$ : **force d'inertie d'entraînement** (pas de force de Coriolis : $R_T$ est en translation par rapport à $R_O$).
 
 $R_T$ n'est donc **pas supposé galiléen** dans cette écriture générale (le terme d'entraînement est présent) ; il sera considéré comme galiléen dans la suite de la partie I.2, ce qui revient à supprimer ce terme.
 
@@ -129,11 +132,11 @@ Le théorème de la résultante cinétique appliqué à la Terre (masse $m_T$, c
 
 $$\frac{\mathrm{d}\vec{p}_T}{\mathrm{d}t} = m_T\frac{\mathrm{d}^{2}\overrightarrow{OT}}{\mathrm{d}t^{2}} = \vec{F}_{\text{ext}\to\text{Terre}}$$
 
-Dans le système isolé Terre-Lune, la seule force extérieure est l'attraction lunaire, dirigée de T vers L :
+Les forces extérieures sont les attractions de la Lune et des autres astres (Soleil compris, non encore négligé à ce stade). La Terre étant à symétrie sphérique, chacune vaut ce que subirait la masse $m_T$ placée en T :
 
-$$\boxed{m_T\frac{\mathrm{d}^{2}\overrightarrow{OT}}{\mathrm{d}t^{2}} = \frac{\mathcal{G}\,m_T m_L}{d^{2}}\,\vec{u}}$$
+$$\boxed{m_T\left(\frac{\mathrm{d}^{2}\overrightarrow{OT}}{\mathrm{d}t^{2}}\right)_{R_O} = m_T\,\vec{G}_{\text{Lune}}(T) + m_T\,\vec{G}_{\text{autres}}(T)}$$
 
-avec $\vec{u} = \overrightarrow{TL}/d$.
+Reporté dans l'égalité de Q8, ce résultat ne laisse que les termes différentiels (de marée) $\mu[\vec{G}(M) - \vec{G}(T)]$ pour la Lune et les autres astres. Pour le système Terre-Lune isolé de la suite, le second membre se réduit à $\frac{\mathcal{G}\,m_T m_L}{d^{2}}\,\vec{u}$ avec $\vec{u} = \overrightarrow{TL}/d$.
 
 ### Q10
 #### Solution
@@ -141,7 +144,7 @@ Pour un mouvement circulaire uniforme de rayon $d$, le PFD dans $R_T$ galiléen 
 
 $$\boxed{V = \sqrt{\frac{\mathcal{G} m_T}{d}} = \sqrt{\frac{6{,}67\times10^{-11}\times5{,}98\times10^{24}}{3{,}84\times10^{8}}} \approx 1{,}02\times10^{3}\ \text{m}\cdot\text{s}^{-1}}$$
 
-Compatibilité avec Q7 : la période $T = 2\pi d/V \approx 2{,}37\times10^{6}$ s $\approx 27$ jours, conforme à l'ordre de grandeur de Q7. **Oui, c'est compatible.**
+Compatibilité avec Q7 : la vitesse angulaire orbitale $V/d \approx 2{,}65\times10^{-6}$ rad·s⁻¹ est égale à $\Omega_L$ à moins de 1 % près (période $2\pi d/V \approx 27{,}4$ jours, pour 27,3 jours en Q7). **Oui, c'est compatible.**
 
 Le moment cinétique de L par rapport à T (mouvement orbital, $\vec{V}_L \perp \overrightarrow{TL}$) :
 
@@ -149,19 +152,27 @@ $$\boxed{\sigma_L(T) = m_L\,d\,V = m_L\sqrt{\mathcal{G} m_T d} \approx 7{,}34\ti
 
 ### Q11
 #### Solution
-La formule imprimée du couple est $\vec{\Gamma}(T) = -a\sin(2\theta)\,\delta m\,\frac{\mathcal{G} m_L^{3} R_T^{2}}{d}\,\vec{e_z}$ (forme utilisée telle quelle ; voir la revue pour la limite de lecture). Par analyse dimensionnelle, avec $[\Gamma] = M L^{2} T^{-2}$ et $[\delta m\,\mathcal{G} m_L^{3} R_T^{2}/d] = M\times L^{3}M^{-1}T^{-2}\times M^{3}\times L^{2}\times L^{-1} = M^{3}L^{4}T^{-2}$ :
+Le couple s'écrit $\vec{\Gamma}(T) = -a\sin(2\theta)\,\delta m\,\frac{\mathcal{G} m_L}{d^{3}}R_T^{2}\,\vec{e_z}$. Par analyse dimensionnelle, avec $[\Gamma] = M L^{2} T^{-2}$ (force × longueur), $[\mathcal{G}] = L^{3}M^{-1}T^{-2}$ et $\sin(2\theta)$ sans dimension :
 
-$$\boxed{[a] = M^{-2}L^{-2}\quad\text{soit}\quad \text{kg}^{-2}\cdot\text{m}^{-2}}$$
+$$\left[\delta m\,\frac{\mathcal{G} m_L}{d^{3}}R_T^{2}\right] = M\times L^{3}M^{-1}T^{-2}\times M\times L^{-3}\times L^{2} = M L^{2}T^{-2}$$
+
+Ce facteur a déjà la dimension d'un couple :
+
+$$\boxed{a\ \text{est sans dimension}}$$
+
+La constante $K$ s'exprime donc en N·m.
 
 ### Q12
 #### Solution
-Méthode : **théorème du moment cinétique** appliqué à la Terre (solide en rotation autour de l'axe fixe $(T,\vec{e_z})$) dans le référentiel terrestre, galiléen sur les durées considérées, projeté sur $\vec{e_z}$ :
+Méthode : **théorème du moment cinétique** appliqué à la Terre (solide en rotation autour de l'axe fixe $(T,\vec{e_z})$) dans le référentiel géocentrique $R_T$ supposé galiléen (la Terre y tourne à la vitesse angulaire $\Omega_T$), projeté sur $\vec{e_z}$ :
 
 $$J\frac{\mathrm{d}\Omega_T}{\mathrm{d}t} = \Gamma_z = -K\sin(2\theta)$$
 
-Pour $\theta = 45°$, $\sin(2\theta) = 1$, donc avec $J = \frac{2}{5}m_T R_T^{2} \approx 9{,}7\times10^{37}\ \text{kg}\cdot\text{m}^{2}$ (sphère homogène ; voir revue) :
+Pour $\theta = 45^{\circ}$, $\sin(2\theta) = 1$, donc avec $J = \frac{2}{5}m_T R_T^{2} \approx 9{,}7\times10^{37}\ \text{kg}\cdot\text{m}^{2}$ :
 
 $$\boxed{\frac{\mathrm{d}\Omega_T}{\mathrm{d}t} = -\frac{K}{J} = -\frac{4{,}3\times10^{16}}{9{,}7\times10^{37}} \approx -4{,}4\times10^{-22}\ \text{rad}\cdot\text{s}^{-2}}$$
+
+$$\boxed{\frac{1}{\Omega_T}\frac{\mathrm{d}\Omega_T}{\mathrm{d}t} = -\frac{K}{J\,\Omega_T} \approx -6{,}1\times10^{-18}\ \text{s}^{-1}}$$
 
 **Commentaire** : la vitesse de rotation de la Terre décroît extrêmement lentement. Sur un an ($3{,}16\times10^{7}$ s), $\delta\Omega_T \approx -1{,}4\times10^{-14}$ rad/s, soit une variation relative $\delta\Omega_T/\Omega_T \approx -1{,}9\times10^{-10}$ par an ; le jour s'allonge d'environ $16\ \mu$s par an, effet cumulatif mais négligeable à l'échelle d'une vie.
 
@@ -187,7 +198,7 @@ La distance Terre-Lune augmente d'environ **quelques centimètres par an**.
 
 ### Q14
 #### Solution
-Un coin de miroirs est constitué de trois miroirs plans orthogonaux deux à deux. Une réflexion sur un miroir d normale $\vec{n}$ transforme la composante du vecteur d'onde selon $\vec{n}$ en son opposé, sans toucher aux deux autres composantes. Après trois réflexions sur trois normales orthogonales, les trois composantes de $\vec{k}$ ont changé de signe :
+Un coin de miroirs est constitué de trois miroirs plans orthogonaux deux à deux. Une réflexion sur un miroir de normale $\vec{n}$ transforme la composante du vecteur d'onde selon $\vec{n}$ en son opposé, sans toucher aux deux autres composantes. Après trois réflexions sur trois normales orthogonales, les trois composantes de $\vec{k}$ ont changé de signe :
 
 $$\vec{k}_{\text{sortie}} = -\vec{k}_{\text{entrée}}$$
 
@@ -215,7 +226,7 @@ En équilibre isotherme, la résultante des forces sur une tranche d'atmosphère
 
 $$\boxed{H = \frac{RT}{g\mathcal{M}} = \frac{8{,}31\times288}{9{,}81\times0{,}029} \approx 8{,}4\times10^{3}\ \text{m} \approx 8{,}4\ \text{km}}$$
 
-$$\boxed{\rho(z) = \rho_0\,e^{-z/H}}$$
+$$\boxed{\rho(z) = \rho_0\,e^{-z/H}, \qquad \rho_0 = \frac{\mathcal{M}P_0}{RT} \approx 1{,}2\ \text{kg}\cdot\text{m}^{-3}}$$
 
 Par la loi de Gladstone, $(n-1)/\rho$ est constant, donc :
 
@@ -231,6 +242,8 @@ Comme $H \ll h$, $\int_0^{h} e^{-z/H}\mathrm{d}z = H(1 - e^{-h/H}) \approx H$, d
 
 $$\boxed{\delta d = (n_0 - 1)\,H = 3{,}1\times10^{-4}\times8{,}4\times10^{3} \approx 2{,}6\ \text{m}}$$
 
+Sur l'aller-retour, l'écart entre $c\,t$ et $2d$ est le double : $2(n_0-1)H \approx 5{,}2$ m.
+
 ### Q19
 #### Solution
 Dans ce plasma localement neutre ($\rho_{\text{charge}} = 0$, ions immobiles, courant porté par les électrons) :
@@ -243,7 +256,7 @@ $$\vec{\nabla}\wedge\vec{E} = -\frac{\partial\vec{B}}{\partial t}$$
 
 $$\vec{\nabla}\wedge\vec{B} = \mu_0\vec{j} + \mu_0\varepsilon_0\frac{\partial\vec{E}}{\partial t}$$
 
-La structure de l'onde est une **onde plane** ; de plus $\vec{\nabla}\cdot\vec{E} = 0$ impose $\vec{k}\cdot\vec{E} = 0$ : l'onde est **transverse**.
+La structure de l'onde est une **onde plane** ; de plus $\vec{\nabla}\cdot\vec{E} = 0$ impose $\vec{k}\cdot\vec{E} = 0$ : l'onde est **transverse** ($\vec{E} \perp \vec{e_z}$). L'équation de Maxwell-Faraday donne $\vec{B} = \frac{k}{\omega}\,\vec{e_z}\wedge\vec{E}$ : $\vec{B}$ est aussi transverse, orthogonal à $\vec{E}$, et $(\vec{e_z}, \vec{E}, \vec{B})$ est un trièdre direct.
 
 ### Q20
 #### Solution
@@ -261,7 +274,7 @@ La densité volumique de courant est $\vec{j} = -N e\vec{V}$ :
 
 $$\boxed{\vec{j} = \alpha\vec{E}, \qquad \alpha = -\frac{i N e^{2}}{m\omega}}$$
 
-La conductivité complexe $\alpha$ est purement imaginary négative.
+La conductivité complexe $\alpha$ est imaginaire pure, de partie imaginaire négative.
 
 ### Q22
 #### Solution
@@ -275,7 +288,7 @@ Avec $\vec{j} = \alpha\vec{E}$ et l'onde plane $\vec{E} = \vec{E_0}e^{i(\omega t
 
 $$-k^{2}\vec{E} + \frac{\omega^{2}}{c^{2}}\vec{E} = i\omega\mu_0\alpha\vec{E}$$
 
-$$k^{2} = \frac{\omega^{2}}{c^{2}} + i\omega\mu_0\alpha$$
+$$k^{2} = \frac{\omega^{2}}{c^{2}} - i\omega\mu_0\alpha$$
 
 Avec $\alpha = -\frac{iNe^{2}}{m\omega}$ et en posant $\omega_p^{2} = \frac{Ne^{2}}{m\varepsilon_0}$ (pulsation plasma, puisque $i\omega\mu_0\alpha = \frac{\mu_0 Ne^{2}}{m} = \frac{\omega_p^{2}}{c^{2}}$) :
 
@@ -303,7 +316,7 @@ $$v_\phi = \frac{\omega}{k} = \frac{c}{\sqrt{1 - (\omega_p/\omega)^{2}}} = \boxe
 
 $$v_g = \frac{\mathrm{d}\omega}{\mathrm{d}k} = c\sqrt{1 - (\omega_p/\omega)^{2}} = \boxed{c\sqrt{1 - (\lambda/\lambda_p)^{2}}}$$
 
-Pour le laser de télémétrie $\lambda = 0{,}532\ \mu$m $= 532$ nm (l'énoncé imprime « 0,532 nm », lu 0,532 µm ; voir revue), $\lambda/\lambda_p \approx 1{,}6\times10^{-8}$, donc :
+Pour le laser de télémétrie $\lambda = 0{,}532\ \mu$m $= 532$ nm (l'énoncé imprime « 0,532 nm », lu 0,532 µm ; avec la valeur imprimée, $\lambda/\lambda_p \approx 1{,}6\times10^{-11}$ et la conclusion est la même), $\lambda/\lambda_p \approx 1{,}6\times10^{-8}$, donc :
 
 $$\boxed{v_\phi \approx v_g \approx c = 3{,}00\times10^{8}\ \text{m}\cdot\text{s}^{-1}}$$
 
@@ -331,9 +344,9 @@ $$\boxed{T\,P^{\frac{1-\gamma}{\gamma}} = \text{constante}}$$
 
 ### Q28
 #### Solution
-Pour $n$ moles de gaz parfait, $U = nC_V T$ (à une constante additive près) et $PV = nRT$, donc $H = U + PV = n(C_V + R)T$. Avec $C_P - C_V = nR$ et $\gamma = C_P/C_V$, on a $C_P = \frac{\gamma}{\gamma-1}R$ par mole :
+Pour un gaz parfait, $\mathrm{d}H = C_P\,\mathrm{d}T$. Avec $C_P - C_V = nR$ et $\gamma = C_P/C_V$ (capacités de la quantité $n$, comme dans l'énoncé), $C_P = \frac{\gamma\,nR}{\gamma-1}$, supposée constante :
 
-$$\boxed{H = n\,C_P T = \frac{n\gamma R}{\gamma-1}\,T \quad \text{(à une constante additive près)}}$$
+$$\boxed{H = C_P\,T = \frac{n\gamma R}{\gamma-1}\,T \quad \text{(à une constante additive près)}}$$
 
 ### Q29
 #### Solution
@@ -343,7 +356,11 @@ $$\boxed{\delta W = D_m\,\mathrm{d}t\,(P_e v_e - P_s v_s)}$$
 
 ### Q30
 #### Solution
-Premier principe appliqué au système fermé, adiabatique ($\delta Q = 0$) : variation d'énergie (interne + cinétique) égale au travail reçu. Entre $t$ et $t+\mathrm{d}t$, la masse $D_m\mathrm{d}t$ entre avec l'énergie $u_e + c_e^{2}/2$ et sort avec $u_s + c_s^{2}/2$, d'où, après simplification par le travail de Q29 :
+Premier principe appliqué au système fermé, adiabatique ($\delta Q = 0$) : variation d'énergie (interne + cinétique) égale au travail reçu. En régime stationnaire, la partie commune P'Q'RS garde la même énergie entre $t$ et $t+\mathrm{d}t$ : la variation se réduit à l'énergie de la masse $D_m\mathrm{d}t$ sortie (RSS'R') moins celle de la masse $D_m\mathrm{d}t$ entrée (PQQ'P'), égale au travail de Q29 :
+
+$$D_m\,\mathrm{d}t\left[\left(u_s + \frac{c_s^{2}}{2}\right) - \left(u_e + \frac{c_e^{2}}{2}\right)\right] = D_m\,\mathrm{d}t\,(P_e v_e - P_s v_s)$$
+
+Avec l'enthalpie massique $h = u + Pv$ :
 
 $$\boxed{h_e + \frac{c_e^{2}}{2} = h_s + \frac{c_s^{2}}{2}}$$
 
@@ -354,6 +371,10 @@ $$\boxed{D_m = \rho(x)\,c(x)\,A(x) = \frac{A(x)\,c(x)}{v(x)}}$$
 ### Q31
 #### Solution
 En négligeant $c_e^{2}/2$ devant les autres termes, Q30 donne $c_s^{2}/2 = h_e - h_s = c_p(T_e - T_s)$ (enthalpie massique d'un gaz parfait, $c_p = \frac{\gamma R}{\mathcal{M}(\gamma-1)}$). Avec la loi de Laplace $T_s = T_e\,(P_s/P_e)^{(\gamma-1)/\gamma}$ et $C^{2} = \frac{\gamma R T_e}{\mathcal{M}}$ (vitesse du son en entrée) :
+
+$$\boxed{\frac{c_s^{2}}{2} = \frac{C^{2}}{\gamma-1}\left[1 - \left(\frac{P_s}{P_e}\right)^{\frac{\gamma-1}{\gamma}}\right]}$$
+
+soit :
 
 $$\left(\frac{c_s}{C}\right)^{2} = \frac{2}{\gamma-1}\left[1 - \left(\frac{P_s}{P_e}\right)^{\frac{\gamma-1}{\gamma}}\right]$$
 
@@ -394,6 +415,8 @@ Structure de type diamant : les atomes de Si occupent les **sites cfc** (8 somme
 
 $$\boxed{\text{8 atomes de Si par maille} \qquad \text{coordinence} = 4}$$
 
+Schéma : cube d'arête $a$ avec un atome à chaque sommet et au centre de chaque face, plus quatre atomes aux centres de quatre des huit petits cubes d'arête $a/2$, pris en alternance : $(\frac14,\frac14,\frac14)$, $(\frac34,\frac34,\frac14)$, $(\frac34,\frac14,\frac34)$, $(\frac14,\frac34,\frac34)$ en unités de $a$. Chaque atome a quatre plus proches voisins, à la distance $a\sqrt{3}/4$, aux sommets d'un tétraèdre.
+
 La masse d'une maille est $8M/N_A$, donc $a^{3} = \frac{8M}{N_A\rho}$ :
 
 $$a = \left(\frac{8\times28{,}1\times10^{-3}}{6{,}02\times10^{23}\times2\,330}\right)^{1/3} \approx 5{,}43\times10^{-10}\ \text{m}$$
@@ -428,7 +451,7 @@ Pour $1683 < T < 1883$ K, $S^{\circ}(\mathrm{Si,l}) = S^{\circ}(\mathrm{Si,s}) +
 
 $$\boxed{\Delta_r S^{\circ}(1) = 46{,}3 + 205 - 40 \approx +211\ \text{J}\cdot\text{K}^{-1}\cdot\text{mol}^{-1}}$$
 
-**Commentaire** : $\Delta_r S^{\circ} > 0$ (un gaz est créé à partir de solides), la réaction est **entropique favorable**.
+**Commentaire** : $\Delta_r S^{\circ} > 0$ (une mole de gaz est formée à partir de phases condensées) : le désordre augmente.
 
 ### Q37
 #### Solution
@@ -436,7 +459,7 @@ Pour $1683 < T < 1883$ K, en supposant $\Delta_r H^{\circ}$ et $\Delta_r S^{\cir
 
 $$\boxed{\Delta_r G^{\circ}(1)(T) = 956 - 0{,}211\,T \quad (\text{kJ}\cdot\text{mol}^{-1})}$$
 
-À $T = 1880$ K : $\Delta_r G^{\circ} = 956 - 0{,}211\times1880 \approx 558\ \text{kJ}\cdot\text{mol}^{-1}$, d'où $\ln K^{0} = -\frac{\Delta_r G^{\circ}}{RT}$ :
+À $T = 1880$ K : $\Delta_r G^{\circ} = 956 - 0{,}2113\times1880 \approx 558{,}7\ \text{kJ}\cdot\text{mol}^{-1}$, d'où $\ln K^{0} = -\frac{\Delta_r G^{\circ}}{RT}$ :
 
 $$\ln K^{0} = -\frac{558\,700}{8{,}31\times1880} \approx -35{,}7$$
 
@@ -454,7 +477,7 @@ La respiration humaine exige une pression partielle de dioxygène de l'ordre de 
 
 $$\boxed{k = \frac{P_{\mathrm{O_2}}}{P^{0}} \approx 0{,}21}$$
 
-Dans le domaine $1883 < T < 2503$ K, $\Delta_r G^{\circ} = 948 - 0{,}205\,T$ kJ/mol reste positif (au moins $948 - 0{,}205\times2503 \approx 435$ kJ/mol en $T = 2503$ K), donc $\ln K^{0} = -\frac{\Delta_r G^{\circ}}{RT} \leq -20$, soit $K^{0} \leq 10^{-9} \ll 0{,}21$.
+Dans le domaine $1883 < T < 2503$ K, $\Delta_r G^{\circ} = 948 - 0{,}205\,T$ kJ/mol reste positif (au moins $948 - 0{,}205\times2503 \approx 435$ kJ/mol en $T = 2503$ K), donc $\ln K^{0} = -\frac{\Delta_r G^{\circ}}{RT} \leq -20{,}9$, soit $K^{0} \leq 8\times10^{-10} \ll 0{,}21$.
 
 **Conclusion : non, ce n'est pas possible dans ce domaine de température.**
 
@@ -467,7 +490,7 @@ Il faut $\Delta_r G^{\circ}(T) = -RT\ln k$, avec $\ln 0{,}21 \approx -1{,}56$, s
 
 $$\boxed{T = \frac{1237}{0{,}328} \approx 3{,}8\times10^{3}\ \text{K} \approx 3770\ \text{K}}$$
 
-À cette température ($T > 2628$ K, température d'ébullition de $\mathrm{SiO_2}$, et $> 2503$ K, ébullition de Si) : **tous les composés sont à l'état gazeux** ($\mathrm{SiO_2}$ gaz, Si gaz, $\mathrm{O_2}$ gaz).
+À cette température (supérieure aux températures d'ébullition de $\mathrm{SiO_2}$, 2503 K, et de Si, 2628 K) : **tous les composés sont à l'état gazeux** ($\mathrm{SiO_2}$ gaz, Si gaz, $\mathrm{O_2}$ gaz).
 
 **Conclusion** : obtenir du dioxygène respirable par la réaction (1) exigerait de porter le milieu à environ 3800 K, où la silice et le silicium sont eux-mêmes vaporisés : la méthode envisagée **n'est pas pertinente**.
 
@@ -498,15 +521,15 @@ $$n_{\mathrm{O_2}} = 4\times6{,}57\times10^{-2}\times2{,}6208\times10^{5} \appro
 
 $$\boxed{m_{\mathrm{H_2O}} \approx 1{,}38\times10^{5}\times18\ \text{g} \approx 2{,}5\times10^{3}\ \text{kg} \approx 2{,}5\ \text{tonnes d'eau}}$$
 
-Hydrogène produit simultanément : $n_{\mathrm{H_2}} = n_{\mathrm{O_2}} \approx 6{,}89\times10^{4}$ mol :
+Hydrogène produit simultanément : $n_{\mathrm{H_2}} = 2\,n_{\mathrm{O_2}} \approx 1{,}38\times10^{5}$ mol :
 
-$$\boxed{m_{\mathrm{H_2}} \approx 6{,}89\times10^{4}\times2\ \text{g} \approx 138\ \text{kg} \quad (V \approx 1{,}7\times10^{3}\ \text{m}^{3}\ \text{à 1 bar, 20 °C})}$$
+$$\boxed{m_{\mathrm{H_2}} \approx 1{,}38\times10^{5}\times2\ \text{g} \approx 276\ \text{kg} \quad (V \approx 3{,}4\times10^{3}\ \text{m}^{3}\ \text{à 1 bar, 20 °C})}$$
 
 ### Q42
 #### Solution
-a) À la **cathode** (réduction) : $2\mathrm{H_2O} + 2e^{-} \to \mathrm{H_2} + 2\mathrm{OH}^{-}$ (couple $\mathrm{H_2O/H_2}$, $E^{0} = 0{,}00$ V). À l'**anode** (oxydation) : $2\mathrm{H_2O} \to \mathrm{O_2} + 4\mathrm{H}^{+} + 4e^{-}$ (couple $\mathrm{O_2/H_2O}$, $E^{0} = 1{,}23$ V). Bilan : $2\mathrm{H_2O} \to 2\mathrm{H_2} + \mathrm{O_2}$. Du point de vue énergétique, il faut minimiser les surtensions : **platine à l'anode** (0,5 V plutôt que 1,6 V sur graphite) et **platine à la cathode** ($-0{,}07$ V plutôt que $-0{,}4$ V sur fer). Choix optimal : **électrodes de platine aux deux électrodes**.
+a) À la **cathode** (réduction) : $2\mathrm{H}^{+} + 2e^{-} \to \mathrm{H_2}$ en milieu acide (couple $\mathrm{H_2O/H_2}$, $E^{0} = 0{,}00$ V). À l'**anode** (oxydation) : $2\mathrm{H_2O} \to \mathrm{O_2} + 4\mathrm{H}^{+} + 4e^{-}$ (couple $\mathrm{O_2/H_2O}$, $E^{0} = 1{,}23$ V). Bilan : $2\mathrm{H_2O} \to 2\mathrm{H_2} + \mathrm{O_2}$. Du point de vue énergétique, il faut minimiser les surtensions : **platine à l'anode** (0,5 V plutôt que 1,6 V sur graphite) et **platine à la cathode** ($-0{,}07$ V plutôt que $-0{,}4$ V sur fer). Choix optimal : **électrodes de platine aux deux électrodes**.
 
-b) Allure des courbes intensité-potentiel : à la cathode, le courant de réduction devient significatif pour $E \lesssim E_{\text{éq}} - \lvert\eta_c\rvert$ (branche verticale montante en $|i|$ vers les potentiels décroissants) ; à l'anode, le courant d'oxydation démarre pour $E \gtrsim E_{\text{éq}} + \eta_a$. Entre les deux, seul un courant résiduel circule. La tension de cellule minimale est $U_{\min} = 1{,}23 + \eta_a + \lvert\eta_c\rvert$.
+b) Allure des courbes intensité-potentiel : à la cathode, le courant de réduction devient significatif pour $E \lesssim E_{\text{éq}} - \lvert\eta_c\rvert$ (soit $E \lesssim -0{,}07$ V sur platine) ; à l'anode, le courant d'oxydation démarre pour $E \gtrsim E_{\text{éq}} + \eta_a$ (soit $E \gtrsim 1{,}73$ V sur platine). Entre les deux, seul un courant résiduel circule. La tension de cellule minimale est $U_{\min} = 1{,}23 + \eta_a + \lvert\eta_c\rvert$.
 
 c) Avec électrodes de platine, $U_{\min} = 1{,}23 + 0{,}5 + 0{,}07 = 1{,}80$ V. La tension imposée $U = 3{,}8$ V sert d'abord à vaincre $U_{\min}$, le reste aux pertes ohmiques $RI$ :
 
@@ -564,6 +587,19 @@ Récupération des intensités dans une liste `flux` :
 flux = [ligne[2] for ligne in data]
 ```
 
+Extraits de `flux` de 8 h 00 à 13 h 00 (une mesure toutes les 10 min depuis 0 h 00 : indices 48 à 78) et tracé :
+
+```python
+import matplotlib.pyplot as plt
+
+extrait = flux[48:79]
+temps = [8 + k / 6 for k in range(len(extrait))]
+plt.plot(temps, extrait)
+plt.show()
+```
+
+Variante qui relit l'heure de chaque ligne de `data` au lieu de compter les indices.
+
 Représentation graphique le 27/10/1939 entre 8 h et 13 h :
 
 ```python
@@ -595,7 +631,7 @@ $$v_{\text{lib},T} = \sqrt{\frac{2\times6{,}67\times10^{-11}\times5{,}98\times10
 
 $$v_{\text{lib},L} = \sqrt{\frac{2\times6{,}67\times10^{-11}\times7{,}34\times10^{22}}{1{,}75\times10^{6}}} \approx 2{,}4\times10^{3}\ \text{m}\cdot\text{s}^{-1} = 2{,}4\ \text{km/s}$$
 
-La vitesse de libération lunaire est environ **5 fois plus faible** que la terrestre et du même ordre que les vitesses thermiques des molécules de gaz à la température du sol lunaire (quelques centaines de m/s) : la queue de la distribution de Maxwell dépasse $v_{\text{lib},L}$, les molécules s'échappent (échappement de Jeans, accentué par le vent solaire) au cours du temps géologique. La Lune ne peut donc retenir d'atmosphère, d'où la nécessité du **scaphandre** (atmosphère artificielle pressurisée et oxygénée).
+La vitesse de libération lunaire est environ **5 fois plus faible** que la terrestre et ne vaut qu'environ 5 fois la vitesse quadratique moyenne des molécules d'un gaz comme $\mathrm{N_2}$ ($\sqrt{3RT/\mathcal{M}} \approx 0{,}5$ km/s vers 300 K), contre plus de 20 fois sur Terre : la queue de la distribution de Maxwell dépasse $v_{\text{lib},L}$, les molécules s'échappent (échappement de Jeans, accentué par le vent solaire) au cours du temps géologique. La Lune ne peut donc retenir d'atmosphère, d'où la nécessité du **scaphandre** (atmosphère artificielle pressurisée et oxygénée).
 
 ### Q47
 #### Solution
@@ -606,4 +642,3 @@ Sur la Lune, $g_L \approx g_T/6$ (Q3c) : le poids est six fois plus faible. Une 
 - **Partie I** : théorème de Gauss (sphère chargée, puis analogie gravitation avec le signe $-4\pi\mathcal{G}$) ; référentiels galiléens et forces d'inertie ; troisième loi de Kepler ($V = \sqrt{\mathcal{G}m_T/d}$, $T_{\text{rev}} \approx 27$ j) ; théorème du moment cinétique pour les marées ($\mathrm{d}\Omega_T/\mathrm{d}t = -K/J \approx -4{,}4\times10^{-22}$ rad/s²) et conservation du moment cinétique Terre-Lune ($\delta d \approx 3{,}6$ cm/an) ; télémétrie laser ($t \approx 2{,}56$ s, surestimation atmosphérique $\approx 2{,}6$ m) ; plasma ionosphérique (relation de dispersion $k^{2} = (\omega^{2}-\omega_p^{2})/c^{2}$, filtre passe-haut, $\lambda_p \approx 33$ m, $v_\phi \approx v_g \approx c$ pour le laser visible).
 - **Partie II** : loi de Laplace, enthalpie du gaz parfait, premier principe en système ouvert ($h_e + c_e^{2}/2 = h_s + c_s^{2}/2$), débit massique, vitesse de sortie supersonique $c_s/C = \sqrt{\frac{2}{\gamma-1}[1-(P_s/P_e)^{(\gamma-1)/\gamma}]} \approx 1{,}9$.
 - **Partie III** : chimie (structures électroniques, maille diamant du Si : 8 atomes, coordinence 4, $a \approx 0{,}543$ nm ; $\Delta_r H^{\circ} = +910$ puis $+956$ kJ/mol, $\Delta_r S^{\circ} = +184$ puis $+211$ J/K/mol ; $K^{0}(1880\ \text{K}) \approx 3\times10^{-16}$ ; réaction (1) irréaliste, il faudrait $T \approx 3770$ K) ; électrolyse (Pt/Pt, $I = 40$ mA, $P = 0{,}152$ W, $E \approx 1{,}0\times10^{11}$ J pour 4 personnes pendant 6 mois) ; SQL et Python (clés, requêtes, `plot`) ; vitesses de libération (11,2 km/s contre 2,4 km/s) expliquant l'absence d'atmosphère lunaire et le déplacement en bonds.
-- **Limites** : quelques formules de l'extraction texte (Q11, Q12, Q25) sont partiellement illisibles ; la méthode et les réponses déductibles du texte sont données, et la revue détaille ces limites.
