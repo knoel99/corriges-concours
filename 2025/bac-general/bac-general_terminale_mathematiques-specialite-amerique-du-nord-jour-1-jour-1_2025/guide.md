@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord jour 1, jour 1 2025 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord 2025, jour 1 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -389,11 +391,13 @@ Cette écriture donne aussi le côté par lequel la suite approche sa limite. Le
 
 #### Solution
 
-Après $n$ tours de boucle, la variable « u » contient $u_n$. La convergence de la suite vers 1 assure l'arrêt pour une tolérance $p>0$.
+En arithmétique exacte, après $n$ tours de boucle, la variable « u » contient $u_n$. La convergence de la suite vers 1 assure l'arrêt pour une tolérance $p>0$.
 
 **La fonction renvoie le plus petit rang $n$ tel que $u_n-1\le p$, puis le terme $u_n$ correspondant.**
 
-En arithmétique exacte, pour $p\le 0$, la boucle se poursuit indéfiniment, car $a_n>1$ et $u_n-1=1/(a_n-1)$ à tout rang.
+Pour $p\le 0$, la boucle se poursuit indéfiniment, car $a_n>1$ et $u_n-1=1/(a_n-1)$ à tout rang.
+
+En Python, les arrondis peuvent empêcher l'arrêt de la boucle pour une tolérance positive très petite.
 
 > [!METHODE]
 > Identifier la quantité contrôlée à chaque test. Ici, $u_n>1$, donc $u_n-1$ est la distance à la limite. La fonction peut s'arrêter dès le test initial si la tolérance choisie est au moins égale à cette distance initiale.
@@ -461,7 +465,7 @@ $$\overrightarrow{AB}=(2\,;\,-1\,;\,1)$$
 
 $$\overrightarrow{AC}=(-1\,;\,2\,;\,1)$$
 
-Le produit scalaire se calcule en multipliant les coordonnées correspondantes.
+Dans ce repère orthonormé, le produit scalaire est la somme des produits des coordonnées correspondantes.
 
 $$\overrightarrow{AB}\cdot\overrightarrow{AC}=2\cdot(-1)+(-1)\cdot2+1\cdot1$$
 
@@ -476,7 +480,7 @@ $$\boxed{\widehat{BAC}=\frac{2\pi}{3}}$$
 **L'affirmation 3 est fausse.**
 
 > [!PIEGE]
-> Les deux vecteurs utilisés doivent partir de $A$. Remplacer l'un par son opposé inverse le signe du cosinus et donne l'angle supplémentaire.
+> On peut utiliser $\overrightarrow{AB}$ et $\overrightarrow{AC}$ ou leurs deux opposés. Remplacer un seul des vecteurs par son opposé inverse le signe du cosinus et donne l'angle supplémentaire.
 
 ### Q4
 
@@ -544,7 +548,9 @@ $$\boxed{y=2x+1}$$
 
 ## Partie B
 
-Pour une constante réelle $a$, les solutions de $y'=ay$ sont les fonctions $x\mapsto\lambda\mathrm{e}^{ax}$, avec $\lambda$ réel. Dans une équation du premier ordre avec second membre, une solution particulière permet de ramener le problème à cette forme.
+Pour une constante réelle $a$, les solutions de $y'=ay$ sont les fonctions $x\mapsto\lambda\mathrm{e}^{ax}$, avec $\lambda$ réel.
+
+Pour une équation de la forme $y'=ay+b(x)$, l'écart $h$ entre une solution et une solution particulière vérifie $h'=ah$.
 
 ### Q1
 
