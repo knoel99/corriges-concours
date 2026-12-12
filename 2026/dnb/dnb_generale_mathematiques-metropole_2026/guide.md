@@ -4,20 +4,24 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2026 — sujet de Métropole (code 26GENMATME1, durée 2 h 00, coefficient 2, 6 pages). Le sujet comporte deux parties :
 
 - **Partie 1 — Automatismes** (6 points, 20 minutes, calculatrice interdite) : 9 questions sans justification demandée. Thèmes : écriture fractionnaire d'un décimal, calcul avec des décimaux relatifs, tableau de proportionnalité, probabilité d'un événement simple, équation du premier degré, écriture scientifique, lecture d'un diagramme circulaire, périmètre d'une figure, cosinus dans un triangle rectangle ;
-- **Partie 2 — Raisonnement et résolution de problèmes** (14 points, 1 h 40, calculatrice autorisée, toutes les réponses justifiées) : quatre exercices — exercice 1 (3 points, statistiques : lecture de tableau, pourcentage, médiane, taux d'augmentation sur les médailles des Jeux Paralympiques de Paris 2024) ; exercice 2 (4 points, géométrie : réciproque de Pythagore, théorème de Thalès, angles correspondants, triangles semblables, aire d'un quadrilatère) ; exercice 3 (3 points, deux parties indépendantes : lecture graphique sur la courbe du volume d'une boule, puis calcul de volume, nombre maximal de boules et masse) ; exercice 4 (2 points, arithmétique : diviseurs, décomposition en facteurs premiers, PGCD et sachets de bonbons).
+- **Partie 2 — Raisonnement et résolution de problèmes** (14 points, 1 h 40, calculatrice autorisée, toutes les réponses justifiées) : quatre exercices — exercice 1 (3 points, statistiques : lecture de tableau, pourcentage, médiane, taux d'augmentation sur les médailles des Jeux Paralympiques de Paris 2024) ; exercice 2 (4 points, géométrie : réciproque de Pythagore, théorème de Thalès, angles alternes-internes, triangles semblables, aire d'un quadrilatère) ; exercice 3 (3 points, deux parties indépendantes : lecture graphique sur la courbe du volume d'une boule, puis calcul de volume, nombre maximal de boules et masse) ; exercice 4 (2 points, arithmétique : diviseurs, décomposition en facteurs premiers, PGCD et sachets de bonbons). Les 2 points restants évaluent la clarté et la précision des raisonnements ainsi que la rédaction.
 
 **Difficulté et gestion du temps** : la partie 1 offre environ 2 minutes par question — il faut enchaîner sans s'arrêter, les questions 1 à 6 sont des calculs immédiats qui rapportent des points sûrs. En partie 2, commencer par l'exercice 1 (statistiques, mécanique) et l'exercice 4 (arithmétique, rapide), garder l'exercice 2 (géométrie, 5 questions enchaînées) pour le milieu de l'épreuve, et finir par l'exercice 3 (calculs de volumes avec la calculatrice). **Questions abordables à ne pas laisser passer** : Q1–Q6 de la partie 1, l'exercice 1 en entier, Q1–Q3 de l'exercice 2, Q1–Q2 de la partie B de l'exercice 3, l'exercice 4 en entier.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (diagramme circulaire de la Q7, figure de la Q8, triangle de la Q9, figure de l'exercice 2, courbe de l'exercice 3). Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; les valeurs qui ne se lisent que sur l'image ne sont pas inventées (limite détaillée dans la revue).
-
 ## Partie 1 — Automatismes (6 points)
 
-**Rappel de cours** : un nombre décimal s'écrit toujours comme une fraction de dénominateur une puissance de 10 ($0{,}75 = \frac{75}{100}$), que l'on simplifie ensuite. Pour additionner deux décimaux de signes contraires, on soustrait la plus petite valeur absolue de la plus grande et on garde le signe de celle de plus grande valeur absolue. Dans un tableau de proportionnalité, le produit en croix est constant. La probabilité d'un événement est $\frac{\text{effectif favorable}}{\text{effectif total}}$. L'écriture scientifique d'un nombre est $a \times 10^n$ avec $1 \le a < 10$. Le périmètre d'une figure est une longueur (unité mm), à ne pas confondre avec l'aire (mm²). Enfin, dans un triangle rectangle, $\cos(\text{angle aigu}) = \frac{\text{adjacent}}{\text{hypoténuse}} < 1$.
+**Rappel de cours** : un nombre décimal s'écrit toujours comme une fraction dont le dénominateur est une puissance de 10. On peut ensuite simplifier cette fraction. Deux nombres opposés ont pour somme zéro. Pour deux nombres de signes contraires et de distances à zéro différentes, on soustrait la plus petite distance de la plus grande et on garde le signe du nombre le plus éloigné de zéro. Dans un tableau de proportionnalité, les produits en croix de deux colonnes sont égaux.
+
+Quand toutes les issues sont équiprobables, la probabilité d'un événement est $\frac{\text{effectif favorable}}{\text{effectif total}}$. L'écriture scientifique d'un nombre strictement positif est $a \times 10^n$ avec $1 \le a < 10$ et $n$ entier.
+
+Le périmètre d'une figure est une longueur (unité mm), à ne pas confondre avec l'aire (mm²). Enfin, dans un triangle rectangle, $\cos(\text{angle aigu}) = \frac{\text{adjacent}}{\text{hypoténuse}} < 1$.
 
 ### Q1
 > [!INDICATION]
@@ -35,7 +39,7 @@ $$\begin{aligned}
 
 ### Q2
 > [!INDICATION]
-> Somme de deux nombres de signes contraires : soustraire la plus petite valeur absolue de la plus grande, et garder le signe de celle de plus grande valeur absolue.
+> Comparer les distances à zéro de $-4{,}7$ et de $3{,}5$. Quel nombre donne son signe à la somme ?
 
 #### Solution
 
@@ -46,7 +50,7 @@ $$\begin{aligned}
 
 ### Q3
 > [!INDICATION]
-> Dans un tableau de proportionnalité, le produit en croix est le même dans les deux lignes : $6 \times a = 12 \times 18$.
+> Dans un tableau de proportionnalité, les produits en croix de deux colonnes sont égaux. Ici, $6 \times a = 12 \times 18$.
 
 > [!INDICATION]
 > On peut aussi calculer le coefficient multiplicateur de la première colonne vers la seconde, puis l'appliquer à l'autre ligne.
@@ -75,7 +79,7 @@ $$\frac{4}{20} = \frac{1}{5}$$
 $$\boxed{\text{Réponse B}}$$
 
 > [!PIEGE]
-> $\frac{4}{16}$ serait la probabilité si le sac contenait 16 boules (en oubliant les 4 boules rouges) ; le total est 20. $\frac{1}{4}$ oublierait les boules vertes.
+> Seules les boules rouges et vertes sont comptées dans le total de 16. Écrire $\frac{4}{16}$, soit $\frac{1}{4}$, revient à oublier les boules bleues dans le total. Le dénominateur doit compter les 20 boules.
 
 ### Q5
 > [!INDICATION]
@@ -96,7 +100,7 @@ x &= \boxed{-8}
 Vérification : $10 \times (-8) + 16 = -64$. **Réponse C.**
 
 > [!PIEGE]
-> L'erreur classique est de diviser seulement le $-64$ par 10 (ce qui donne $-6{,}4$) : le $-16$ doit d'abord être passé à droite.
+> Si l'on commence par diviser par 10, il faut diviser tous les termes de l'équation, y compris 16. On obtient alors $x + 1{,}6 = -6{,}4$.
 
 ### Q6
 > [!INDICATION]
@@ -113,18 +117,19 @@ $$0{,}00458 = 4{,}58 \times 10^{-3}$$
 
 ### Q7
 > [!INDICATION]
-> Sur un diagramme circulaire, l'effectif d'une catégorie vaut : effectif total $\times \frac{\text{angle du secteur}}{360°}$.
+> Dans un diagramme circulaire, le disque entier représente l'effectif total et correspond à un angle de $360^\circ$.
 
 > [!INDICATION]
-> Lire l'angle (ou le pourcentage) du secteur B sur le diagramme du sujet, puis multiplier par 24.
+> Repérer le petit carré au centre du secteur B. Quelle fraction d'un tour représente l'angle ainsi marqué ? Appliquer cette fraction aux 24 élèves.
 
 #### Solution
 
-Le diagramme circulaire étant une image non lisible dans l'extraction textuelle, on applique la méthode : le nombre d'élèves ayant choisi la réponse B est
+Le petit carré indique que l'angle au centre du secteur B mesure $90^\circ$. Ce secteur représente donc un quart du disque.
 
-$$24 \times \frac{\text{angle du secteur B}}{360°}$$
-
-(ou $24 \times$ le pourcentage du secteur B). La valeur numérique se lit sur le diagramme du sujet original ; elle n'est pas déductible du texte seul.
+$$\begin{aligned}
+24 \times \frac{90^\circ}{360^\circ} &= 24 \div 4\\
+&= \boxed{6 \text{ élèves}}
+\end{aligned}$$
 
 ### Q8
 > [!INDICATION]
@@ -135,36 +140,47 @@ $$24 \times \frac{\text{angle du secteur B}}{360°}$$
 
 #### Solution
 
-Le périmètre est une longueur : son unité est le millimètre (mm), ce qui exclut les réponses B et D. La valeur est la somme des longueurs des côtés :
+Le périmètre est une longueur : son unité est le millimètre (mm), ce qui exclut les réponses B et D. Le rectangle mesure 10 mm sur 5 mm. On additionne les longueurs de ses quatre côtés.
 
-$$\mathcal{P} = \text{somme des longueurs des côtés}$$
+$$\begin{aligned}
+\mathcal{P} &= 2 \times (10 + 5)\\
+&= \boxed{30 \text{ mm}}
+\end{aligned}$$
 
-La figure étant une image non lisible dans l'extraction textuelle, la valeur (30 mm ou 50 mm) se lit sur le sujet original en additionnant les côtés ; elle n'est pas déductible du texte seul.
+**Réponse A.**
 
 ### Q9
 > [!INDICATION]
 > Dans un triangle rectangle, $\cos(\widehat{EDF}) = \frac{\text{côté adjacent à } \widehat{EDF}}{\text{hypoténuse}}$.
 
 > [!INDICATION]
-> Un cosinus est toujours strictement inférieur à 1 : quelles propositions sont impossibles ? Quelles longueurs faut-il ensuite lire sur la figure ?
+> Le cosinus d'un angle aigu est strictement inférieur à 1. Quelles propositions sont impossibles ? Quelles longueurs faut-il ensuite lire sur la figure ?
 
 #### Solution
 
-Dans un triangle rectangle, le cosinus d'un angle aigu vaut :
+Le triangle DEF est rectangle en E. Pour l'angle $\widehat{EDF}$, le côté adjacent est [DE] et l'hypoténuse est [DF].
 
-$$\cos = \frac{\text{côté adjacent à l'angle}}{\text{hypoténuse}}$$
+$$\begin{aligned}
+\cos(\widehat{EDF}) &= \frac{DE}{DF}\\
+&= \frac{6}{10}\\
+&= \boxed{\frac{3}{5}}
+\end{aligned}$$
 
-C'est toujours un nombre strictement inférieur à 1, ce qui exclut les réponses C ($\frac{5}{3}$) et D ($\frac{4}{3}$). Entre A ($\frac{4}{5}$) et B ($\frac{3}{5}$), le choix dépend des longueurs portées sur le triangle (image non lisible dans l'extraction textuelle) : on lit sur la figure le côté adjacent à l'angle $\widehat{EDF}$ et l'hypoténuse, puis on forme leur quotient. La valeur n'est pas déductible du texte seul.
+**Réponse B.**
 
 ## Partie 2 — Exercice 1 (3 points) : médailles des Jeux Paralympiques de Paris 2024
 
-**Rappel de cours** : dans un tableau, le total d'une ligne est la somme des trois autres colonnes. Un pourcentage se calcule par $\frac{\text{partie}}{\text{total}} \times 100$. Pour « plus de 20 % », on peut comparer la partie à $20\%$ du total ou calculer le pourcentage de la partie. La médiane d'une série de $n$ valeurs triées par ordre croissant est la valeur de rang $\frac{n+1}{2}$ quand $n$ est impair. Le taux d'augmentation entre une valeur initiale $v_i$ et une valeur finale $v_f$ vaut $\frac{v_f - v_i}{v_i} \times 100$.
+**Rappel de cours** : pour trouver le total d'un pays, on additionne ses médailles d'or, d'argent et de bronze. Un pourcentage se calcule par $\frac{\text{partie}}{\text{total}} \times 100$. Pour « plus de 20 % », on peut comparer la partie à $20\%$ du total ou calculer le pourcentage de la partie.
+
+La médiane d'une série de $n$ valeurs triées par ordre croissant est la valeur de rang $\frac{n+1}{2}$ quand $n$ est impair. Le taux d'augmentation en pourcentage entre une valeur initiale $v_i$ et une valeur finale $v_f$ vaut $\frac{v_f - v_i}{v_i} \times 100$.
 
 ### Q1
 > [!INDICATION]
 > Lire directement la valeur à l'intersection de la ligne du pays et de la colonne « Or ».
 
 #### Solution
+
+On lit le nombre de médailles à l'intersection de la ligne « Pays-Bas » et de la colonne « Or ».
 
 $$\boxed{27 \text{ médailles d'or}}$$
 
@@ -228,15 +244,15 @@ $$\boxed{\text{médiane} = 82 \text{ médailles}}$$
 
 ### Q4b
 > [!INDICATION]
-> La médiane partage la série en deux moitiés : que signifie « 82 » pour les 9 pays ?
+> Dans la liste ordonnée, combien de pays se trouvent de chaque côté du pays qui a obtenu 82 médailles ?
 
 #### Solution
 
-**Interprétation** : la moitié des 9 pays a obtenu plus de 82 médailles au total et l'autre moitié moins de 82 médailles. La médiane caractérise le « pays central » du classement ; elle est ici plus représentative que la moyenne, très tirée vers le haut par le total de la Chine (220).
+Parmi les neuf pays du tableau, **quatre ont obtenu moins de 82 médailles, quatre en ont obtenu plus de 82 et l'Ukraine en a obtenu exactement 82**. Ainsi, au moins la moitié de ces pays ont obtenu 82 médailles ou moins, et au moins la moitié en ont obtenu 82 ou plus.
 
 ### Q5
 > [!INDICATION]
-> Taux d'augmentation = $\frac{\text{valeur finale} - \text{valeur initiale}}{\text{valeur initiale}} \times 100$.
+> Taux d'augmentation en pourcentage = $\frac{\text{valeur finale} - \text{valeur initiale}}{\text{valeur initiale}} \times 100$.
 
 > [!INDICATION]
 > Ici : valeur initiale 20 (Tokyo 2021), valeur finale 26 (Paris 2024).
@@ -244,7 +260,8 @@ $$\boxed{\text{médiane} = 82 \text{ médailles}}$$
 #### Solution
 
 $$\begin{aligned}
-\frac{26 - 20}{20} \times 100 &= \frac{6}{20} \times 100\\
+\frac{26 - 20}{20} &= \frac{6}{20}\\
+&= 0{,}30\\
 &= \boxed{30\%}
 \end{aligned}$$
 
@@ -255,14 +272,16 @@ $$\begin{aligned}
 
 ## Partie 2 — Exercice 2 (4 points) : géométrie
 
-**Rappel de cours** : réciproque du théorème de Pythagore — si dans un triangle le carré du plus grand côté égale la somme des carrés des deux autres côtés, alors le triangle est rectangle. Théorème de Thalès — si deux droites sécantes en A coupent deux droites parallèles, alors $\frac{AB}{AD} = \frac{AC}{AE} = \frac{BC}{DE}$. Deux parallèles coupées par une sécante forment des angles correspondants égaux. Deux triangles ayant deux angles respectivement égaux sont semblables. L'aire d'un quadrilatère peut se calculer en le découpant en triangles.
+**Rappel de cours** : réciproque du théorème de Pythagore — si dans un triangle le carré du plus grand côté égale la somme des carrés des deux autres côtés, alors le triangle est rectangle. Théorème de Thalès — si (BD) et (CE) sont sécantes en A et que (BC) et (DE) sont parallèles, alors $\frac{AB}{AD} = \frac{AC}{AE} = \frac{BC}{DE}$.
+
+Deux parallèles coupées par une sécante forment des angles alternes-internes égaux. Deux triangles ayant deux angles respectivement égaux sont semblables. L'aire d'un quadrilatère peut se calculer en le découpant en triangles.
 
 ### Q1
 > [!INDICATION]
 > Tester la réciproque de Pythagore : calculer séparément $AB^2 + AC^2$ et $BC^2$, puis comparer.
 
 > [!INDICATION]
-> Le plus grand côté du triangle ABC est BC (8 cm) : comparer son carré à la somme des deux autres.
+> Le plus grand côté du triangle ABC est BC (8 cm) : comparer son carré à la somme des carrés des deux autres côtés.
 
 #### Solution
 
@@ -281,18 +300,18 @@ $$BC^2 = 64$$
 On constate que $AB^2 + AC^2 = BC^2$ : d'après la réciproque du théorème de Pythagore, **le triangle ABC est rectangle en A**.
 
 > [!METHODE]
-> Réciproque de Pythagore : dans un triangle, si $c^2 = a^2 + b^2$ (c plus grand côté), alors le triangle est rectangle, l'angle droit étant en face de $c$. Ici, 6,4–4,8–8 est un triangle de Pythagore (multiple de 3–4–5).
+> Réciproque de Pythagore : dans un triangle, si $c^2 = a^2 + b^2$ (c plus grand côté), alors le triangle est rectangle, l'angle droit étant en face de $c$. Ici, les longueurs 4,8 cm, 6,4 cm et 8 cm s'obtiennent en multipliant respectivement 3 cm, 4 cm et 5 cm par 1,6.
 
 ### Q2
 > [!INDICATION]
 > Les droites (BD) et (CE) sont sécantes en A et (BC) ∥ (DE) : appliquer le théorème de Thalès.
 
 > [!INDICATION]
-> Calculer d'abord le rapport $\frac{AB}{AD}$, puis l'appliquer à BC pour obtenir DE et à AC pour obtenir AE.
+> Calculer d'abord le rapport $\frac{AB}{AD}$, puis diviser BC et AC par ce rapport pour obtenir respectivement DE et AE.
 
 #### Solution
 
-D'après le théorème de Thalès, les rapports $\frac{AB}{AD}$, $\frac{AC}{AE}$ et $\frac{BC}{DE}$ sont égaux. Or :
+Les droites (BD) et (CE) sont sécantes en A et les droites (BC) et (DE) sont parallèles. D'après le théorème de Thalès, les rapports $\frac{AB}{AD}$, $\frac{AC}{AE}$ et $\frac{BC}{DE}$ sont égaux. Or :
 
 $$\begin{aligned}
 \frac{AB}{AD} &= \frac{6{,}4}{4{,}8}\\
@@ -314,15 +333,15 @@ AE &= AC \times \frac{AD}{AB}\\
 \end{aligned}$$
 
 > [!PIEGE]
-> Ne pas inverser le rapport : c'est $\frac{AB}{AD}$ (grand triangle sur petit triangle) qui vaut $\frac{4}{3} > 1$, pas l'inverse.
+> Pour passer du grand triangle ABC au petit triangle ADE, on multiplie les longueurs par $\frac{AD}{AB}$, soit $\frac{3}{4}$. Le rapport $\frac{AB}{AD}$ sert à passer du petit triangle au grand.
 
 ### Q3
 > [!INDICATION]
-> (BC) et (DE) sont parallèles, et (BD) est une sécante commune : reconnaître des angles correspondants.
+> Repérer les deux parallèles (BC) et (DE). De quel côté de la sécante (BD) se trouve chacun des deux angles ?
 
 #### Solution
 
-Les droites (BC) et (DE) étant parallèles et la droite (BD) étant une sécante, les angles $\widehat{ABC}$ et $\widehat{ADE}$ sont des angles correspondants, donc égaux :
+Les angles $\widehat{ABC}$ et $\widehat{ADE}$ sont situés entre les droites (BC) et (DE), de part et d'autre de la sécante (BD). Ce sont des **angles alternes-internes**. Comme (BC) et (DE) sont parallèles, ces angles ont la même mesure.
 
 $$\boxed{\widehat{ABC} = \widehat{ADE}}$$
 
@@ -342,14 +361,14 @@ Les triangles ABC et ADE ont deux angles respectivement égaux : ils sont **semb
 
 ### Q5
 > [!INDICATION]
-> Découper le quadrilatère BCDE selon ses diagonales (BD) et (CE), qui sont sécantes en A : quelles sont les quatre aires à calculer ?
+> Découper le quadrilatère BCDE selon ses diagonales [BD] et [CE], qui sont sécantes en A : quelles sont les quatre aires à calculer ?
 
 > [!INDICATION]
 > Chaque triangle du découpage est rectangle en A : pourquoi ? Son aire vaut alors $\frac{\text{produit des deux côtés de l'angle droit}}{2}$.
 
 #### Solution
 
-Les diagonales (BD) et (CE) découpent le quadrilatère BCDE en quatre triangles de sommet A. Comme ABC est rectangle en A, les quatre triangles ABC, ACD, ADE et AEB sont rectangles en A (angles opposés par le sommet) :
+Les diagonales [BD] et [CE] du quadrilatère BCDE se coupent en A. D'après la question 1, les droites (AB) et (AC), donc (BD) et (CE), sont perpendiculaires. Les quatre triangles ABC, ACD, ADE et AEB sont ainsi rectangles en A. Leurs aires s'ajoutent.
 
 $$\begin{aligned}
 \mathcal{A}_{BCDE} &= \frac{6{,}4 \times 4{,}8}{2} + \frac{4{,}8 \times 4{,}8}{2} + \frac{4{,}8 \times 3{,}6}{2} + \frac{3{,}6 \times 6{,}4}{2}\\
@@ -366,41 +385,42 @@ $$\begin{aligned}
 
 ### Q1 (partie A)
 > [!INDICATION]
-> L'image de 3,6 se lit sur la courbe au point d'abscisse 3,6 (axe des ordonnées).
+> Repérer 3,6 sur l'axe des abscisses. Quelle est l'ordonnée du point de la courbe situé à la verticale de cette graduation ?
 
 > [!INDICATION]
 > La courbe est celle de la fonction $V(R) = \frac{4}{3}\pi R^3$ (formule rappelée en partie B) : on peut donc aussi calculer $V(3{,}6)$ pour contrôler la lecture graphique.
 
 #### Solution
 
+Sur l'axe des abscisses, chaque petit carreau vaut 0,2 cm. On part de 3,6, trois petits carreaux à droite de 3. On monte verticalement jusqu'à la courbe, puis on rejoint horizontalement l'axe des ordonnées. On lit un volume légèrement inférieur à 200 cm³, soit **environ 195 cm³**.
+
+On peut contrôler cette lecture avec la formule de la partie B.
+
 $$\begin{aligned}
 V(3{,}6) &= \frac{4}{3} \times \pi \times 3{,}6^3\\
 &= \frac{4}{3}\pi \times 46{,}656\\
-&\approx \boxed{195 \text{ cm}^3}
+&\approx 195{,}4 \text{ cm}^3
 \end{aligned}$$
-
-(calcul : $V(3{,}6) \approx 195{,}4$ cm³ ; lecture graphique : environ 195 cm³).
 
 ### Q2 (partie A)
 > [!INDICATION]
 > On cherche l'antécédent de 660 par la fonction volume : lire sur la courbe l'abscisse du point d'ordonnée 660.
 
 > [!INDICATION]
-> Contrôler avec la formule : résoudre $\frac{4}{3}\pi R^3 = 660$, c'est-à-dire $R^3 = \frac{495}{\pi}$.
+> Compter les petits carreaux entre 600 et 700 sur l'axe des ordonnées pour situer 660. Suivre ensuite une horizontale jusqu'à la courbe.
 
 #### Solution
 
+Sur l'axe des ordonnées, chaque petit carreau vaut 20 cm³. On part de 660, trois petits carreaux au-dessus de 600. On va horizontalement jusqu'à la courbe, puis on descend verticalement sur l'axe des abscisses. On lit un rayon d'environ **5,4 cm**.
+
+Pour vérifier cette lecture, on calcule le volume correspondant au rayon lu.
+
 $$\begin{aligned}
-R^3 &= \frac{3 \times 660}{4\pi}\\
-&= \frac{495}{\pi}\\
-&\approx 157{,}6
+V(5{,}4) &= \frac{4}{3} \times \pi \times 5{,}4^3\\
+&\approx 659{,}6 \text{ cm}^3
 \end{aligned}$$
 
-Or $5{,}4^3 = 157{,}464$, donc :
-
-$$\boxed{R \approx 5{,}4 \text{ cm}}$$
-
-(lecture graphique sur la courbe : environ 5,4 cm).
+Ce volume est bien proche de 660 cm³.
 
 ### Q1 (partie B)
 > [!INDICATION]
@@ -451,7 +471,9 @@ $$\boxed{m \approx 58{,}9 \text{ g}}$$
 
 ## Partie 2 — Exercice 4 (2 points) : sachets de bonbons
 
-**Rappel de cours** : un nombre $d$ divise un entier $n$ si le quotient $\frac{n}{d}$ est entier. Tout entier se décompose en produit de facteurs premiers (divisions successives par 2, 3, 5, 7…). Le PGCD de deux nombres s'obtient en prenant chaque facteur premier commun avec le plus petit exposant. Si l'on fabrique $n$ sachets identiques qui épuisent les stocks, alors $n$ divise chaque effectif, et le nombre maximal de sachets est le PGCD des effectifs ; chaque sachet contient alors $\frac{\text{effectif}}{n}$ bonbons de chaque sorte.
+**Rappel de cours** : un entier strictement positif $d$ divise un entier $n$ si le quotient $\frac{n}{d}$ est entier. Tout entier naturel supérieur ou égal à 2 se décompose en produit de facteurs premiers (divisions successives par 2, 3, 5, 7…). Le plus grand diviseur commun (PGCD) de deux entiers strictement positifs s'obtient en prenant chaque facteur premier commun avec le plus petit exposant.
+
+Si l'on fabrique $n$ sachets identiques qui épuisent les stocks, alors $n$ divise chaque effectif, et le nombre maximal de sachets est le PGCD des effectifs ; chaque sachet contient alors $\frac{\text{effectif}}{n}$ bonbons de chaque sorte.
 
 ### Q1
 > [!INDICATION]
@@ -468,7 +490,7 @@ On a $112 = 16 \times 7$ mais $\frac{140}{16} = 8{,}75$ n'est pas entier.
 
 ### Q2
 > [!INDICATION]
-> Décomposer 140 en facteurs premiers par divisions successives par les nombres premiers croissants (2, 5, 7…).
+> Diviser 140 par son plus petit diviseur premier, puis recommencer avec chaque quotient tant qu'il est supérieur à 1.
 
 #### Solution
 
@@ -489,9 +511,13 @@ $$\boxed{140 = 2^2 \times 5 \times 7}$$
 
 #### Solution
 
+Pour utiliser tous les bonbons et répartir chaque sorte à parts égales, le nombre de sachets doit diviser à la fois 112 et 140. On cherche donc le plus grand diviseur commun (PGCD) de ces deux nombres.
+
 $$112 = 2^4 \times 7$$
 
 $$140 = 2^2 \times 5 \times 7$$
+
+Le facteur 5 est absent de la décomposition de 112. D'après celle de 140, un diviseur commun peut donc contenir au plus deux facteurs 2 et un facteur 7. On peut les garder tous les trois puisqu'ils figurent aussi dans la décomposition de 112.
 
 $$\text{PGCD}(112, 140) = 2^2 \times 7$$
 
@@ -512,14 +538,12 @@ $$\frac{140}{28} = \boxed{5 \text{ bonbons au caramel}}$$
 
 **Méthodes à retenir** :
 
-- **Automatismes** : décimal → fraction puis simplification (Q1) ; somme de relatifs de signes contraires (Q2) ; produit en croix dans un tableau de proportionnalité (Q3) ; probabilité = favorable/total (Q4) ; équation du premier degré, isoler $x$ (Q5) ; écriture scientifique $a \times 10^n$ avec $1 \le a < 10$ (Q6) ; diagramme circulaire : effectif = total $\times \frac{\text{angle}}{360°}$ (Q7) ; périmètre = somme des côtés, en mm et non mm² (Q8) ; cosinus = adjacent/hypoténuse $< 1$ (Q9).
-- **Statistiques (exercice 1)** : total = somme des colonnes (Q2), pourcentage $\frac{\text{partie}}{\text{total}} \times 100$ (Q3), médiane = valeur centrale d'une série triée, de rang $\frac{n+1}{2}$ pour $n$ impair (Q4a) et son interprétation (Q4b), taux d'augmentation $\frac{v_f - v_i}{v_i} \times 100$ (Q5).
-- **Géométrie (exercice 2)** : réciproque de Pythagore pour montrer qu'un triangle est rectangle (Q1), théorème de Thalès pour les longueurs (Q2), angles correspondants de deux parallèles et d'une sécante (Q3), deux angles égaux suffisent pour la similitude (Q4), aire d'un quadrilatère par découpage en triangles (Q5).
+- **Automatismes** : décimal → fraction puis simplification (Q1) ; somme de relatifs de signes contraires (Q2) ; produit en croix dans un tableau de proportionnalité (Q3) ; probabilité en situation d’équiprobabilité = nombre de cas favorables / nombre de cas possibles (Q4) ; équation du premier degré, isoler $x$ (Q5) ; écriture scientifique $a \times 10^n$ avec $1 \le a < 10$ (Q6) ; diagramme circulaire : effectif = total $\times \frac{\text{angle}}{360^\circ}$ (Q7) ; périmètre = somme des côtés, en mm et non mm² (Q8) ; cosinus d'un angle aigu = adjacent/hypoténuse $< 1$ (Q9).
+- **Statistiques (exercice 1)** : total des médailles d'or, d'argent et de bronze (Q2), pourcentage $\frac{\text{partie}}{\text{total}} \times 100$ (Q3), médiane = valeur centrale d'une série triée, de rang $\frac{n+1}{2}$ pour $n$ impair (Q4a) et son interprétation (Q4b), taux d'augmentation en pourcentage $\frac{v_f - v_i}{v_i} \times 100$ (Q5).
+- **Géométrie (exercice 2)** : réciproque de Pythagore pour montrer qu'un triangle est rectangle (Q1), théorème de Thalès pour les longueurs (Q2), angles alternes-internes de deux parallèles et d'une sécante (Q3), deux angles égaux suffisent pour la similitude (Q4), aire d'un quadrilatère par découpage en triangles (Q5).
 - **Volumes (exercice 3)** : lecture graphique image/antécédent sur une courbe (partie A), formule $V = \frac{4}{3}\pi R^3$ (partie B), partie entière d'un quotient pour un nombre maximal d'objets, $m = \rho V$ pour une masse.
 - **Arithmétique (exercice 4)** : critère de divisibilité, décomposition en facteurs premiers, PGCD des effectifs pour le nombre maximal de sachets identiques.
 
 **Pré-requis à revoir** : fractions et décimaux, proportionnalité, probabilités, équations du premier degré, écritures scientifiques, statistiques (médiane, pourcentages), théorèmes de Pythagore et de Thalès, triangles semblables, aires, volume de la boule, masse volumique, diviseurs et PGCD.
 
 **Questions classiques transposables** : Q3 (proportionnalité), Q4 (probabilité), Q6 (écriture scientifique), Q4a de l'exercice 1 (médiane), Q5 de l'exercice 1 (taux d'augmentation), l'exercice 2 en entier (configuration de Thalès avec triangles semblables), Q2 de la partie B de l'exercice 3 (partie entière d'un quotient), l'exercice 4 (PGCD et sachets).
-
-**Limites** : les questions appuyées sur des figures images non lisibles (Q7, Q8, Q9, figure de l'exercice 2, courbe de l'exercice 3) ont été traitées par la méthode, et seules les réponses déductibles du texte ont été données (exercice 3 partie A, grâce à la formule du volume) ; pour l'exercice 2, la configuration (diagonales (BD) et (CE) sécantes en A du quadrilatère BCDE) est déduite de l'énoncé. La revue détaille ces limites.
