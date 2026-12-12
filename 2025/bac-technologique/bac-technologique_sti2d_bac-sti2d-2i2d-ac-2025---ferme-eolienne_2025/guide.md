@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Le sujet d’Architecture et Construction du 18 juin 2025 étudie la faisabilité d’un parc d’éoliennes terrestres. L’épreuve dure quatre heures. La partie commune (12 points, environ 2 h 30) aborde l’implantation, l’énergie, le financement, la résistance du mât et la surveillance. La partie spécifique (8 points, environ 1 h 30) traite des fondations et de l’acoustique.
@@ -126,7 +128,7 @@ Le seuil de rentabilité est le moment où les recettes cumulées rejoignent les
 
 Pour l’investissement, multiplier la puissance installée par le coût unitaire de 1 500 € par kW. Les 12 MW représentent 12 000 kW.
 
-$$I=12\,000\times1\,500\,\mathrm{€}$$
+$$I=12\,000\times1\,500\,\text{euros}$$
 
 La charge annuelle de maintenance vaut 3 % de l’investissement.
 
@@ -134,7 +136,7 @@ $$M=0{,}03I$$
 
 Pour la recette annuelle, prendre la production moyenne donnée dans cette partie, 25 000 MWh, et la multiplier par le tarif de 100 € par MWh.
 
-$$R=25\,000\times100\,\mathrm{€}$$
+$$R=25\,000\times100\,\text{euros}$$
 
 Le DR3 se complète en divisant les montants en euros par mille.
 
@@ -442,7 +444,7 @@ $$\boxed{n=10{,}5\,\mathrm{tr\,min^{-1}}}$$
 
 Les vingt sites représentent **100 éoliennes**. Le LAN de chaque site a de la place pour les cinq machines et pour les équipements de collecte. Le routeur relie le site au réseau distant. **Le centre peut superviser l’ensemble si les sites sont raccordés et si chaque mesure est associée au site et à l’éolienne qui l’a émise.**
 
-Sur un octet non signé, le plus grand code est 255. La plage représentable va de 0 à 25,5 tr/min. Le code de la limite constructeur de 13,2 tr/min est 132, compris dans cette plage. Deux codes successifs diffèrent de 0,1 tr/min. **Le codage couvre la vitesse maximale avec la résolution demandée.**
+Sur un octet non signé, le plus grand code est 255. La plage représentable va de 0 à 25,5 tr/min. La vitesse maximale de 13,2 tr/min correspond au code 132, compris entre 0 et 255. Deux codes successifs représentent des vitesses qui diffèrent de 0,1 tr/min. **Le codage couvre la vitesse maximale avec la résolution demandée.**
 
 ## Partie A — La structure est-elle stable sous l’effet du poinçonnement ?
 
@@ -457,11 +459,11 @@ Il s’agit ici de vérifier la pression moyenne du sol sous une charge vertical
 
 Les masses données sont **8,3 t pour une pale**, **72 t pour la nacelle** et **210 t pour le mât**. Le rotor comporte trois pales identiques. La somme des masses demandées est
 
-$$m_{\mathrm{éol}}=3m_{\mathrm{pale}}+m_{\mathrm{nacelle}}+m_{\mathrm{mât}}$$
+$$m_{\text{éol}}=3m_{\mathrm{pale}}+m_{\mathrm{nacelle}}+m_{\text{mât}}$$
 
-$$m_{\mathrm{éol}}=(3\times8{,}3+72+210)\,\mathrm{t}$$
+$$m_{\text{éol}}=(3\times8{,}3+72+210)\,\mathrm{t}$$
 
-$$\boxed{m_{\mathrm{éol}}=306{,}9\,\mathrm{t}}$$
+$$\boxed{m_{\text{éol}}=306{,}9\,\mathrm{t}}$$
 
 ### QA.2
 
@@ -506,7 +508,7 @@ En effectuant la multiplication avec le volume avant arrondi, on trouve **enviro
 
 La force verticale due à la pesanteur est dirigée vers le bas. Sa norme est
 
-$$P_V=(m_{\mathrm{éol}}+m_{\mathrm{fond}})g$$
+$$P_V=(m_{\text{éol}}+m_{\mathrm{fond}})g$$
 
 La masse totale est voisine de 1,481 million de kg. Avec $g=9{,}81\,\mathrm{m\,s^{-2}}$ et les masses avant arrondi, on obtient
 
@@ -698,7 +700,7 @@ L’addition de cinq contributions de même niveau augmente ce niveau de 6,99 dB
 
 L’émergence est donnée par
 
-$$E=L_{\mathrm{eq,ambiant}}-L_{\mathrm{eq,résiduel}}$$
+$$E=L_{\text{eq, ambiant}}-L_{\text{eq, résiduel}}$$
 
 Par exemple, le jour à 5 m/s, la différence vaut $46{,}8-44{,}5$, soit 2,3 dB(A). Les autres cases manquantes se calculent de la même façon. Elles sont en gras.
 
