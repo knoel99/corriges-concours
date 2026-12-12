@@ -4,11 +4,13 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de Mathématiques B/L (programme ENS B/L) du concours BCE, filière B/L, session 2026 (mardi 28 avril 2026, de 8 h à 12 h ; calculatrice et matériel électronique interdits ; code sujet 284). L'énoncé comporte **un exercice et un problème** :
 
-- **Exercice (10 questions)** — probabilités. À partir de $X \sim \mathcal{N}(0,1)$ et $Y = X^2 + 1$, on détermine la fonction de répartition puis une densité de $Y$, et l'on en déduit la convergence et la valeur de trois intégrales généralisées de type gaussien, ainsi que l'espérance de $Y$.
+- **Exercice (10 questions)** — probabilités. À partir de $X \sim \mathcal{N}(0,1)$ et $Y = X^2 + 1$, on détermine la fonction de répartition puis une densité de $Y$, et l'on en déduit la convergence et la valeur de quatre intégrales généralisées de type gaussien, ainsi que l'espérance de $Y$.
 - **Problème (15 questions, quatre parties)** — algèbre linéaire dans $\mathbb{R}^3$ muni du produit scalaire usuel, autour du produit vectoriel $\wedge$. Partie I : propriétés algébriques de $\wedge$ et formule du double produit vectoriel. Partie II : pour $u$ vecteur unitaire, l'endomorphisme $f(x) = u \wedge x$ (matrice, rang, valeurs propres) et la projection $p(x) = x - \langle u, x\rangle u$, avec les puissances de la matrice $M$ de $f$. Partie III : formule de Taylor avec reste intégral, appliquée à cosinus (série entière). Partie IV : l'endomorphisme $g = \mathrm{id}_{\mathbb{R}^3} + \sin(1) f + (1-\cos(1)) f^2$, qui s'identifie à une rotation d'axe $\mathrm{Vect}(u)$ et d'angle $1$.
 
 ## Exercice
@@ -19,7 +21,25 @@ La loi normale centrée réduite admet pour densité :
 
 $$\boxed{f(x) = \frac{1}{\sqrt{2\pi}}\, e^{-x^2/2} \quad \text{pour tout } x \in \mathbb{R}}$$
 
-Sa courbe représentative est la courbe « en cloche » usuelle : $f$ est paire, donc symétrique par rapport à l'axe des ordonnées ; $f$ est strictement positive, maximale en $x = 0$ avec $f(0) = \frac{1}{\sqrt{2\pi}} \approx 0{,}399$ ; elle admet des points d'inflexion en $x = \pm 1$ (là où $f''$ s'annule) et tend vers $0$ en $\pm\infty$.
+Sa courbe représentative est la courbe « en cloche » usuelle : $f$ est paire, donc symétrique par rapport à l'axe des ordonnées ; $f$ est strictement positive, maximale en $x = 0$ avec $f(0) = \frac{1}{\sqrt{2\pi}} \approx 0{,}399$ ; elle admet des points d'inflexion en $x = \pm 1$ (où $f''(x) = (x^2-1)f(x)$ change de signe) et tend vers $0$ en $\pm\infty$.
+
+Comme $f'(x)=-xf(x)$, la courbe monte jusqu'en $0$ puis redescend. Les ordonnées du croquis sont arrondies.
+
+```text
+                       f(x)
+                         ↑
+0,399                 .──●──.
+                     .´  │  `.
+                    /    │    \
+0,242              ●     │     ●
+                  /      │      \
+                 /       │       \
+               .´        │        `.
+0,054        ●´          │          `●
+      ··───´             │             `───··
+    0 ─┬─────┬─────┬─────┼─────┬─────┬─────┬─→ x
+      -3    -2    -1     0     1     2     3
+```
 
 ### Q2
 #### Solution
@@ -30,6 +50,8 @@ $$\Phi(-x) = \int_{-\infty}^{-x} f(t)\,\mathrm{d}t = \int_{x}^{+\infty} f(t)\,\m
 En particulier, en $x = 0$ :
 
 $$\boxed{\Phi(0) = \frac{1}{2}}$$
+
+Le graphe de $\Phi$ a donc pour centre de symétrie le point $\bigl(0,\tfrac12\bigr)$.
 
 ### Q3
 #### Solution
@@ -49,7 +71,7 @@ $$\boxed{\forall y > 1,\quad F_Y(y) = 2\,\Phi\bigl(\sqrt{y-1}\bigr) - 1}$$
 
 ### Q5
 #### Solution
-D'après Q3 et Q4, $F_Y$ est continue sur $\mathbb{R}$ (en $y = 1$ : $0 = 2\Phi(0) - 1$) et dérivable sur $]-\infty, 1[$ et sur $]1, +\infty[$. C'est donc la fonction de répartition d'une variable aléatoire à densité. Pour $y < 1$, $f_Y(y) = F_Y'(y) = 0$. Pour $y > 1$, en dérivant (dérivée de $x \mapsto \sqrt{x}$) :
+D'après Q3 et Q4, $F_Y$ est continue sur $\mathbb{R}$ (en $y = 1$ : $0 = 2\Phi(0) - 1$) et de classe $C^1$ sur $]-\infty, 1[$ et sur $]1, +\infty[$. Pour $y < 1$, $f_Y(y) = F_Y'(y) = 0$. Pour $y > 1$, en dérivant (dérivée de $x \mapsto \sqrt{x}$) :
 
 $$f_Y(y) = 2\,\varphi\bigl(\sqrt{y-1}\bigr) \cdot \frac{1}{2\sqrt{y-1}}$$
 
@@ -59,7 +81,11 @@ $$\boxed{f_Y(y) = \frac{1}{\sqrt{2\pi}\,\sqrt{y-1}}\, e^{-(y-1)/2}\ \text{ si } 
 
 $$\boxed{f_Y(y) = 0\ \text{ si } y \leqslant 1}$$
 
-(la valeur en $y = 1$ est arbitraire, par exemple $f_Y(1) = 0$).
+La valeur en $1$ peut être choisie arbitrairement parmi les réels positifs ou nuls.
+
+Pour $1<a<y$, on a $\int_a^y f_Y(t)\,\mathrm{d}t=F_Y(y)-F_Y(a)$. Quand $a$ tend vers $1$ par valeurs supérieures, $F_Y(a)$ tend vers $0$.
+
+Ainsi $F_Y(y)=\int_{-\infty}^y f_Y(t)\,\mathrm{d}t$, égalité également vraie pour $y\leqslant 1$. Cela prouve que $Y$ est à densité.
 
 ### Q6
 #### Solution
@@ -73,11 +99,21 @@ $$\boxed{\int_1^{+\infty} \frac{e^{-(y-1)/2}}{\sqrt{y-1}}\,\mathrm{d}y = \sqrt{2
 
 ### Q7
 #### Solution
-L'intégrale est convergente : au voisinage de $0$, $\frac{e^{-y}}{\sqrt{y}} \sim \frac{1}{\sqrt{y}}$ est intégrable ; en $+\infty$, $e^{-y}$ assure la convergence. Par le changement de variable $y = t^2$ ($t \geqslant 0$, $\mathrm{d}y = 2t\,\mathrm{d}t$, donc $\frac{\mathrm{d}y}{\sqrt{y}} = 2\,\mathrm{d}t$) :
+Pour $0 < y \leqslant 1$, l'intégrande est majoré par $1/\sqrt y$, intégrable en $0$. Pour $y\geqslant 1$, il est majoré par $e^{-y}$, intégrable en $+\infty$.
+
+Par le changement de variable $y = t^2$ ($t > 0$, $\mathrm{d}y = 2t\,\mathrm{d}t$, donc $\frac{\mathrm{d}y}{\sqrt{y}} = 2\,\mathrm{d}t$) :
 
 $$\int_0^{+\infty} \frac{e^{-y}}{\sqrt{y}}\,\mathrm{d}y = 2\int_0^{+\infty} e^{-t^2}\,\mathrm{d}t$$
 
-L'intégrale de Gauss vaut $\int_0^{+\infty} e^{-t^2}\,\mathrm{d}t = \frac{\sqrt{\pi}}{2}$, d'où :
+Avec $x=\sqrt{2}\,t$, la parité et la normalisation de la densité de Q1 donnent
+
+$$
+\begin{aligned}
+\int_0^{+\infty}e^{-t^2}\,\mathrm{d}t
+&=\frac{1}{\sqrt{2}}\int_0^{+\infty}e^{-x^2/2}\,\mathrm{d}x\\
+&=\frac{\sqrt{\pi}}{2}.
+\end{aligned}
+$$
 
 $$\boxed{\int_0^{+\infty} \frac{e^{-y}}{\sqrt{y}}\,\mathrm{d}y = \sqrt{\pi}}$$
 
@@ -91,7 +127,7 @@ $$\boxed{E[Y] = 2}$$
 
 ### Q9
 #### Solution
-Puisque $Y$ est à densité $f_Y$ supportée sur $]1, +\infty[$ et admet une espérance :
+Puisque $Y$ admet une espérance et que $f_Y$ est nulle sur $]-\infty,1]$, on a
 
 $$E[Y] = \int_1^{+\infty} y\, f_Y(y)\,\mathrm{d}y = 2$$
 
@@ -103,11 +139,13 @@ L'intégrale est convergente (dominée par $y f_Y(y)$, intégrable d'après Q8),
 
 $$\int_1^{+\infty} \frac{(y-1)\, e^{-(y-1)/2}}{\sqrt{y-1}}\,\mathrm{d}y = \sqrt{2\pi}\int_1^{+\infty} (y-1) f_Y(y)\,\mathrm{d}y$$
 
-$$\boxed{\int_1^{+\infty} \frac{(y-1)\, e^{-(y-1)/2}}{\sqrt{y-1}}\,\mathrm{d}y = \sqrt{2\pi}}$$
+Pour $y>1$, on a $(y-1)/\sqrt{y-1}=\sqrt{y-1}$. Ainsi
+
+$$\boxed{\int_1^{+\infty} \sqrt{y-1}\,e^{-(y-1)/2}\,\mathrm{d}y = \sqrt{2\pi}}$$
 
 ### Q10
 #### Solution
-Réécrivons le résultat de Q9 sous la forme $\int_1^{+\infty} \sqrt{y-1}\, e^{-(y-1)/2}\,\mathrm{d}y = \sqrt{2\pi}$. Par le changement de variable $y = 2t^2 + 1$ ($\mathrm{d}y = 4t\,\mathrm{d}t$, $\sqrt{y-1} = \sqrt{2}\,t$) :
+Dans l’intégrale de Q9, faisons le changement de variable $y = 2t^2 + 1$ ($\mathrm{d}y = 4t\,\mathrm{d}t$, $\sqrt{y-1} = \sqrt{2}\,t$) :
 
 $$\sqrt{2\pi} = 4\sqrt{2}\int_0^{+\infty} t^2 e^{-t^2}\,\mathrm{d}t$$
 
@@ -115,7 +153,7 @@ soit $\int_0^{+\infty} t^2 e^{-t^2}\,\mathrm{d}t = \frac{\sqrt{2\pi}}{4\sqrt{2}}
 
 $$\int_0^{+\infty} \sqrt{y}\, e^{-y}\,\mathrm{d}y = 2\int_0^{+\infty} t^2 e^{-t^2}\,\mathrm{d}t$$
 
-L'intégrale est convergente (mêmes arguments qu'en Q7) et :
+Les deux changements de variable se font pour $t>0$ entre bornes finies, puis par passage aux limites. La convergence de l'intégrale de Q9 entraîne donc celle de l'intégrale demandée.
 
 $$\boxed{\int_0^{+\infty} \sqrt{y}\, e^{-y}\,\mathrm{d}y = \frac{\sqrt{\pi}}{2}}$$
 
@@ -173,7 +211,17 @@ $$\boxed{x \wedge y = -\, y \wedge x}$$
 
 $$\boxed{(\lambda x) \wedge y = \lambda\, (x \wedge y)}$$
 
-**d)** Chaque composante de $x \wedge (y+z)$ est affine en les composantes de $y+z$ :
+Par antisymétrie, $x\wedge(\lambda y)=-(\lambda y)\wedge x=\lambda(x\wedge y)$.
+
+**d)** Pour toute permutation circulaire $(i,j,k)$ de $(1,2,3)$, on a
+
+$$
+\begin{aligned}
+\bigl(x\wedge(y+z)\bigr)_i
+&=x_j(y_k+z_k)-x_k(y_j+z_j)\\
+&=(x_jy_k-x_ky_j)+(x_jz_k-x_kz_j).
+\end{aligned}
+$$
 
 $$\boxed{x \wedge (y + z) = x \wedge y + x \wedge z}$$
 
@@ -227,9 +275,11 @@ $$\boxed{(x \wedge y) \wedge z = \langle x, z\rangle\, y - \langle y, z\rangle\,
 
 ## Partie II — L'endomorphisme $f : x \mapsto u \wedge x$ et la projection $p$
 
+Dans la suite, $u=(p,q,r)$ est un vecteur unitaire. La lettre $p$ désigne aussi la projection à partir de Q7.
+
 ### Q6
 #### Solution
-**a)** Pour tous $x, y \in \mathbb{R}^3$ et $\lambda, \mu \in \mathbb{R}$, par bilinéarité de $\wedge$ (Q3(c), (d), (e)) :
+**a)** Pour tous $x, y \in \mathbb{R}^3$ et $\lambda, \mu \in \mathbb{R}$, par bilinéarité de $\wedge$ (Q3(b) à (e)) :
 
 $$f(\lambda x + \mu y) = u \wedge (\lambda x + \mu y) = \lambda\, (u \wedge x) + \mu\, (u \wedge y) = \lambda f(x) + \mu f(y)$$
 
@@ -257,7 +307,7 @@ d'où :
 
 $$\boxed{M = \begin{pmatrix} 0 & -r & q \\ r & 0 & -p \\ -q & p & 0 \end{pmatrix}}$$
 
-**e)** $M$ n'est pas inversible : $M u = 0$ (car $f(u) = 0$) avec $u \neq 0$, donc $M$ est non injective. On peut aussi remarquer que $M$ est antisymétrique ($M^T = -M$), donc $\det M = \det(M^T) = \det(-M) = -\det M$, d'où $\det M = 0$.
+**e)** $M$ n'est pas inversible : $M u = 0$ (car $f(u) = 0$) avec $u \neq 0$, donc $M$ est non injective.
 
 ### Q7
 #### Solution
@@ -279,7 +329,7 @@ $$\boxed{\mathrm{Im}(p) = (\mathrm{Vect}(u))^\perp = u^\perp}$$
 
 **f)** $p(x) = 0 \iff x = \langle u, x\rangle u \iff x \in \mathrm{Vect}(u)$. Donc $\ker(p) = \mathrm{Vect}(u)$, de base $(u)$.
 
-**g)** D'après **e)** et **f)**, $\mathrm{Im}(p) = u^\perp = (\ker p)^\perp$ : les noyau et image de $p$ sont orthogonaux, donc **$p$ est une projection orthogonale** (on peut aussi le voir sur sa matrice $P = I_3 - u u^T$, symétrique).
+**g)** D'après **e)** et **f)**, $\mathrm{Im}(p) = u^\perp = (\ker p)^\perp$ : le noyau et l'image de $p$ sont orthogonaux, donc **$p$ est une projection orthogonale**.
 
 ### Q8
 #### Solution
@@ -315,23 +365,29 @@ Pour $n = 0$ : $M^1 = M$ et $M^2 = M^2$, c'est vrai. Si c'est vrai au rang $n$, 
 
 $$\boxed{\mathrm{sp}_{\mathbb{R}}(P) = \{0, 1\}}$$
 
-avec $E_0(P) = \mathrm{Vect}(u)$ et $E_1(P) = u^\perp$. Comme $\mathbb{R}^3 = \mathrm{Vect}(u) \oplus u^\perp$, la matrice $P$ est diagonalisable sur $\mathbb{R}$ (**oui**) — c'est d'ailleurs une matrice symétrique réelle, diagonalisable dans une base orthonormée d'après le théorème spectral.
+avec $E_0(P) = \mathrm{Vect}(u)$ et $E_1(P) = u^\perp$. Comme $\mathbb{R}^3 = \mathrm{Vect}(u) \oplus u^\perp$, la matrice $P$ est diagonalisable sur $\mathbb{R}$ (**oui**).
 
 **b)** La matrice $M$ est antisymétrique ($M^T = -M$). Si $\lambda \in \mathbb{R}$ est valeur propre de $M$ avec vecteur propre $x \neq 0$, alors $\lambda \|x\|^2 = \langle x, M x\rangle = 0$ car $\langle x, M x\rangle = {}^t x M x$ est un scalaire égal à sa transposée ${}^t x M^T x = -{}^t x M x$. Donc $\lambda = 0$. Comme $M u = 0$ avec $u \neq 0$, $0$ est bien valeur propre, et :
 
 $$\boxed{\mathrm{sp}_{\mathbb{R}}(M) = \{0\}}$$
 
-Le polynôme caractéristique est $\chi_M(X) = X^3 + X = X(X^2+1)$ (ses racines sont $0, i, -i$). **$M$ n'est pas diagonalisable sur $\mathbb{R}$** : si elle l'était, ayant pour seule valeur propre réelle $0$, elle serait semblable à la matrice nulle, donc nulle, ce qui contredit $\mathrm{rg}(M) = 2$.
+**$M$ n'est pas diagonalisable sur $\mathbb{R}$** : si elle l'était, ayant pour seule valeur propre réelle $0$, elle serait semblable à la matrice nulle, donc nulle, ce qui contredit $\mathrm{rg}(M) = 2$.
 
 ## Partie III — Formule de Taylor et série entière de cosinus
 
 ### Q10
 #### Solution
-**a)** Montrons la formule par récurrence sur $n$. Pour $n = 0$, c'est le théorème fondamental de l'analyse : $g(x) = g(0) + \int_0^x g'(t)\,\mathrm{d}t$. Supposons la formule vraie au rang $n$ et intégrons le reste par parties (les fonctions sont $C^{n+1}$, donc $g^{(n+1)}$ est $C^1$) :
+**a)** Montrons la formule par récurrence sur $n$. Pour $n = 0$, c'est le théorème fondamental de l'analyse : $g(x) = g(0) + \int_0^x g'(t)\,\mathrm{d}t$.
+
+Supposons la formule vraie au rang $n$ pour toute fonction de classe $C^{n+1}$ sur $\mathbb R$.
+
+Pour le rang $n+1$, prenons $g$ de classe $C^{n+2}$. L'hypothèse de récurrence s'applique à $g$ et $g^{(n+1)}$ est de classe $C^1$.
+
+Dans le reste, on intègre par parties avec la primitive $t\mapsto -(x-t)^{n+1}/(n+1)!$ de $t\mapsto (x-t)^n/n!$.
 
 $$\int_0^x \frac{(x-t)^n}{n!}\, g^{(n+1)}(t)\,\mathrm{d}t = \frac{x^{n+1}}{(n+1)!}\, g^{(n+1)}(0) + \int_0^x \frac{(x-t)^{n+1}}{(n+1)!}\, g^{(n+2)}(t)\,\mathrm{d}t$$
 
-ce qui donne la formule au rang $n+1$. Conclusion :
+Le premier terme complète la somme jusqu'à $n+1$ et l'intégrale est le nouveau reste. La récurrence établit donc, pour tout $n\in\mathbb N$ et toute fonction $g$ de classe $C^{n+1}$ sur $\mathbb R$,
 
 $$\boxed{\forall x \in \mathbb{R},\quad g(x) = \sum_{k=0}^{n} \frac{g^{(k)}(0)}{k!}\, x^k + \int_0^x \frac{(x-t)^n}{n!}\, g^{(n+1)}(t)\,\mathrm{d}t}$$
 
@@ -355,11 +411,11 @@ $$\left|\int_0^x \frac{(x-t)^n}{n!}\, \cos^{(n+1)}(t)\,\mathrm{d}t\right| \leqsl
 
 $$\boxed{\left|\cos(x) - \sum_{k=0}^{n} \frac{\cos^{(k)}(0)}{k!}\, x^k\right| \leqslant \frac{|x|^{n+1}}{(n+1)!}}$$
 
-**e)** Pour $x$ fixé, $\frac{|x|^{n+1}}{(n+1)!} \xrightarrow[n \to +\infty]{} 0$ (par exemple par le critère de d'Alembert appliqué à la série $\sum \frac{|x|^{n+1}}{(n+1)!}$). Le reste de **d)** tend donc vers $0$, la série converge et a pour somme $\cos(x)$. D'après **c)**, seuls les termes d'indice pair subsistent :
+**e)** Pour $x$ fixé, la série $\sum_{k=0}^{+\infty} |x|^k/k!$ converge vers $e^{|x|}$. Son terme général tend donc vers zéro, ce qui donne $\frac{|x|^{n+1}}{(n+1)!}\to 0$. En prenant $n=2m$ dans **d)** et en utilisant **c)**, seuls les termes d'indice pair subsistent. Lorsque $m\to +\infty$, on obtient
 
 $$\boxed{\forall x \in \mathbb{R},\quad \cos(x) = \sum_{k=0}^{+\infty} \frac{(-1)^k x^{2k}}{(2k)!}}$$
 
-**f)** Pour $x \neq 0$, en retranchant le premier terme ($k = 0$) de la série de **e)** :
+**f)** Pour $x\neq 0$, soustrayons à $1$ la série de **e)**. Son terme d'indice $0$ s'annule avec $1$ et les autres changent de signe.
 
 $$1 - \cos(x) = \sum_{k=1}^{+\infty} \frac{(-1)^{k-1} x^{2k}}{(2k)!}$$
 
@@ -375,7 +431,7 @@ $$\boxed{\sum_{n=0}^{N} \frac{M^{2n+1}}{(2n+1)!} = \sum_{n=0}^{N} \frac{(-1)^n}{
 
 $$\boxed{\sum_{n=1}^{N} \frac{M^{2n}}{(2n)!} = \sum_{n=1}^{N} \frac{(-1)^{n-1}}{(2n)!}\, M^2}$$
 
-**b)** Les séries numériques $\sum \frac{(-1)^n}{(2n+1)!}$ et $\sum \frac{(-1)^{n-1}}{(2n)!}$ convergent absolument (dominées par $e^1$). D'après Q10(e) appliqué à $x = 1$ pour cosinus, et à la série de sinus (admise dans l'énoncé) :
+**b)** Les sommes partielles des valeurs absolues sont majorées par $\sum_{k=0}^{+\infty}1/k!=e$, car elles ne retiennent que les indices impairs ou les indices pairs strictement positifs. En prenant $x=1$ dans la formule du sinus admise et dans Q10(f), on obtient
 
 $$\sum_{n=0}^{+\infty} \frac{(-1)^n}{(2n+1)!} = \sin(1)$$
 
@@ -399,11 +455,13 @@ $$\boxed{\exp(f) = \mathrm{id}_{\mathbb{R}^3} + \sin(1)\, f + (1 - \cos(1))\, f^
 
 ### Q12
 #### Solution
-D'après Q3(f), $u \wedge v$ est orthogonal à $u$ et à $v$ ; comme $(u, v, w)$ est orthonormée, $u \wedge v$ est colinéaire à $w$ : $u \wedge v = \lambda w$ avec $\lambda = \langle u \wedge v, w\rangle = \det(u, v, w)$. Or $\det(u,v,w) = \det(v,w,u)$ (permutation circulaire) et $\det(v,w,u) = \langle v \wedge w, u\rangle = \langle u, u\rangle = 1$. Donc $\lambda = 1$ :
+Comme $u=v\wedge w$, la seconde formule de Q5 donne, pour tout $z\in\mathbb R^3$,
+
+$$f(z)=(v\wedge w)\wedge z=\langle v,z\rangle w-\langle w,z\rangle v.$$
+
+La base $U$ est orthonormée, donc $\langle v,w\rangle=0$ et $\|v\|=\|w\|=1$. Pour $z=v$ puis $z=w$, on obtient
 
 $$\boxed{f(v) = u \wedge v = w}$$
-
-De même, $u \wedge w = \mu v$ avec $\mu = \det(u, w, v) = -\det(u, v, w) = -1$ :
 
 $$\boxed{f(w) = u \wedge w = -v}$$
 
@@ -441,12 +499,29 @@ $$\boxed{G = \begin{pmatrix} 1 & 0 & 0 \\ 0 & \cos(1) & -\sin(1) \\ 0 & \sin(1) 
 
 $$\boxed{{}^t G\, G = I_3}$$
 
-On en déduit que $G$ est orthogonale, donc que **$g$ est un endomorphisme orthogonal** de $\mathbb{R}^3$ : il conserve le produit scalaire et la norme. Géométriquement, $g$ fixe la droite $\mathrm{Vect}(u)$ et agit dans le plan $u^\perp$ comme la rotation d'angle $1$ (radian) — c'est la rotation d'axe $\mathrm{Vect}(u)$ et d'angle $1$, ce qui est cohérent avec $g = \exp(f)$ (Q11(c)).
+Ainsi $G$ est orthogonale et $G^{-1}=G^T$. Soient $X$ et $Y$ les colonnes des coordonnées de $x$ et $y$ dans la base orthonormée $U$. On a
+
+$$
+\begin{aligned}
+\langle g(x),g(y)\rangle
+&=X^T G^T G Y\\
+&=X^T Y\\
+&=\langle x,y\rangle.
+\end{aligned}
+$$
+
+Donc **$g$ est un endomorphisme orthogonal**. Il conserve aussi la norme, en prenant $y=x$.
+
+De plus, $g(u)=u$ et les formules d'addition donnent, pour tout réel $t$,
+
+$$g(\cos(t)v+\sin(t)w)=\cos(t+1)v+\sin(t+1)w.$$
+
+On reconnaît la **rotation d'axe dirigé par $u$ et d'angle $1$ radian**, l'angle étant mesuré de $v$ vers $w$.
 
 ## Bilan
 
-- **Exercice (probabilités)** : pour $Y = g(X)$ avec $X$ à densité, revenir à la définition $F_Y(y) = P(g(X) \leqslant y)$ et discuter selon le signe de $y - 1$ ; la densité s'obtient en dérivant $F_Y$ par morceaux ($\Phi(-a) = 1 - \Phi(a)$, $\Phi(0) = \frac12$). Les intégrales se ramènent à l'intégrale de Gauss par les changements de variable $t = \sqrt{y-1}$ ou $y = t^2$ ; l'espérance de $Y$ se calcule par transfert ($E[Y] = \int y f_Y$) ou par linéarité ($E[X^2] = 1$). Valeurs obtenues : $\int_1^{+\infty} \frac{e^{-(y-1)/2}}{\sqrt{y-1}}\,\mathrm{d}y = \sqrt{2\pi}$, $\int_0^{+\infty} \frac{e^{-y}}{\sqrt{y}}\,\mathrm{d}y = \sqrt{\pi}$, $\int_1^{+\infty} \frac{(y-1)e^{-(y-1)/2}}{\sqrt{y-1}}\,\mathrm{d}y = \sqrt{2\pi}$, $\int_0^{+\infty} \sqrt{y}\,e^{-y}\,\mathrm{d}y = \frac{\sqrt{\pi}}{2}$, $E[Y] = 2$.
+- **Exercice (probabilités)** : pour $Y = g(X)$ avec $g(x)=x^2+1$ et $X$ de loi normale centrée réduite, revenir à la définition $F_Y(y) = P(g(X) \leqslant y)$ et discuter selon le signe de $y - 1$ ; la densité s'obtient en dérivant $F_Y$ par morceaux ($\Phi(-a) = 1 - \Phi(a)$, $\Phi(0) = \frac12$). Les intégrales se ramènent à l'intégrale de Gauss par les changements de variable $t = \sqrt{y-1}$ ou $y = t^2$ ; l'espérance de $Y$ se calcule par transfert ($E[Y] = \int y f_Y$) ou par linéarité ($E[X^2] = 1$). Valeurs obtenues : $\int_1^{+\infty} \frac{e^{-(y-1)/2}}{\sqrt{y-1}}\,\mathrm{d}y = \sqrt{2\pi}$, $\int_0^{+\infty} \frac{e^{-y}}{\sqrt{y}}\,\mathrm{d}y = \sqrt{\pi}$, $\int_1^{+\infty} \sqrt{y-1}\,e^{-(y-1)/2}\,\mathrm{d}y = \sqrt{2\pi}$, $\int_0^{+\infty} \sqrt{y}\,e^{-y}\,\mathrm{d}y = \frac{\sqrt{\pi}}{2}$, $E[Y] = 2$.
 - **Partie I (produit vectoriel)** : bilinéarité et antisymétrie de $\wedge$ (Q3), $x \wedge a = 0 \iff x \in \mathrm{Vect}(a)$ pour $a \neq 0$ (Q4), orthogonalité de $x$ et $y$ à $x \wedge y$, et **double produit vectoriel** $x \wedge (y \wedge z) = \langle x, z\rangle y - \langle x, y\rangle z$ (Q5) — le produit vectoriel n'est pas associatif (Q2).
-- **Partie II (endomorphismes)** : pour $u$ unitaire, $f(x) = u \wedge x$ a pour matrice $M$ antisymétrique, $\ker f = \mathrm{Vect}(u)$, rang 2, $sp_{\mathbb{R}}(M) = \{0\}$ ($\chi_M = X^3 + X$, non diagonalisable sur $\mathbb{R}$) ; la projection $p(x) = x - \langle u,x\rangle u$ a pour matrice $P = I_3 - u\,{}^t u$ (projection orthogonale sur $u^\perp$, spectre $\{0,1\}$, diagonalisable) ; **$M^2 = -P$**, d'où $M^3 = -M$, $M^4 = -M^2$ et par récurrence $M^{2n+1} = (-1)^n M$, $M^{2n+2} = (-1)^n M^2$.
-- **Partie III (analyse)** : Taylor avec reste intégral (récurrence + IPP), dérivées de cosinus $\cos^{(k)}(x) = \cos(x + k\pi/2)$, reste majoré par $\frac{|x|^{n+1}}{(n+1)!}$, d'où la série entière $\cos(x) = \sum \frac{(-1)^k x^{2k}}{(2k)!}$ ; appliquée à la matrice $M$ grâce à Q8(d) : $\exp(M) = I_3 + \sin(1) M + (1 - \cos(1)) M^2$.
+- **Partie II (endomorphismes)** : pour $u$ unitaire, $f(x) = u \wedge x$ a pour matrice $M$ antisymétrique, $\ker f = \mathrm{Vect}(u)$, rang 2, $\mathrm{sp}_{\mathbb{R}}(M) = \{0\}$, non diagonalisable sur $\mathbb{R}$ ; la projection $p(x) = x - \langle u,x\rangle u$ a pour matrice $P = I_3 - u\,{}^t u$ (projection orthogonale sur $u^\perp$, spectre $\{0,1\}$, diagonalisable) ; **$M^2 = -P$**, d'où $M^3 = -M$, $M^4 = -M^2$ et par récurrence $M^{2n+1} = (-1)^n M$, $M^{2n+2} = (-1)^n M^2$.
+- **Partie III (analyse)** : Taylor avec reste intégral (récurrence + IPP), dérivées de cosinus $\cos^{(k)}(x) = \cos(x + k\pi/2)$, reste majoré par $\frac{|x|^{n+1}}{(n+1)!}$, d'où la série entière $\cos(x) = \sum \frac{(-1)^k x^{2k}}{(2k)!}$ ; en évaluant les séries du sinus et du cosinus en $1$ et en utilisant Q8(d) : $\exp(M) = I_3 + \sin(1) M + (1 - \cos(1)) M^2$.
 - **Partie IV (géométrie)** : dans une base orthonormée directe $U = (u,v,w)$ avec $v \wedge w = u$, on a $f(v) = w$, $f(w) = -v$ ; alors $g = \mathrm{id} + \sin(1) f + (1-\cos(1)) f^2$ a pour matrice $G = \begin{pmatrix} 1 & 0 & 0 \\ 0 & \cos 1 & -\sin 1 \\ 0 & \sin 1 & \cos 1 \end{pmatrix}$, qui vérifie ${}^t G G = I_3$ : **$g$ est la rotation d'axe $\mathrm{Vect}(u)$ et d'angle $1$ radian**.
