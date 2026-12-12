@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du mardi 17 juin 2025 dure **3 h 30**, calculatrice interdite. Les trois exercices sont indépendants et tous sont à traiter.
@@ -353,7 +355,7 @@ La tâche 3 ouvre le planning. Au bout d’un bloc, il lui reste 65 minutes, don
 Les valeurs négatives correspondent aux blocs où Alice se repose une fois la tâche terminée. Le planning comprend **17 blocs**, soit 425 minutes.
 
 > [!METHODE]
-> Pour vérifier le nombre de blocs, compter séparément les participations de chaque tâche. Une tâche de 60 minutes apparaît trois fois, même si elle partage ses blocs avec d’autres tâches de la même priorité.
+> Pour vérifier le nombre de blocs, compter séparément les participations de chaque tâche. Une tâche de 60 minutes apparaît trois fois. Ainsi, la tâche 2 occupe les blocs 7, 9 et 10. Au bloc 10, Alice travaille 10 minutes puis se repose pendant 15 minutes.
 
 ### Q10
 

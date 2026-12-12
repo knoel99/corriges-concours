@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du mardi 17 juin 2025 dure **3 h 30**, calculatrice interdite. Les trois exercices indépendants sont obligatoires.
@@ -66,7 +68,7 @@ WHERE id = 1;
 
 #### Solution
 
-L’ordre de création est **`marque`, puis `modele`, puis `guitare`**. La clé étrangère `modele.id_marque` référence `marque.id` et la clé étrangère `guitare.id_modele` référence `modele.id`. Chaque table référencée doit donc être créée avant la table qui la référence.
+L’ordre de création est **`marque`, puis `modele`, puis `guitare`**. La clé étrangère `modele.id_marque` référence `marque.id` et la clé étrangère `guitare.id_modele` référence `modele.id`. Cet ordre garantit que chaque table référencée existe dès la déclaration de la clé étrangère.
 
 ### Q7
 
@@ -359,7 +361,7 @@ Les octets 20 et 12 s’écrivent respectivement `00010100` et `00001100` sur hu
 
 #### Solution
 
-La ligne 7 est exécutée **quand les deux chaînes sont identiques**. Dans ce cas, les 35 comparaisons se terminent sans qu’aucun des deux tests de différence soit vrai.
+La ligne 7 est exécutée **quand les deux chaînes sont identiques**. À chacune des 35 positions, les deux tests `<` et `>` sont alors faux.
 
 ### Q12
 
@@ -381,7 +383,7 @@ def precede(ip_1, ip_2):
 
 #### Solution
 
-`adresse_ip` est un **attribut** de la classe `Abr` et `est_vide` est une **méthode**.
+`adresse_ip` est un **attribut** de chaque instance de `Abr` et `est_vide` est une **méthode**.
 
 ### Q14
 
