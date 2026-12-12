@@ -4,64 +4,72 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-L’épreuve dure 3 heures, avec un coefficient 3. Le dictionnaire papier non annoté est autorisé. Aucun nombre de mots n’est fixé dans les consignes lisibles. La difficulté tient moins à la longueur qu’à la nature des trois réponses : la première doit dégager des **perspectives**, la deuxième **qualifier une relation**, la troisième donner un sens concret au mot **place** dans un intitulé sans verbe.
+L’épreuve dure 3 heures, avec un coefficient 3. Le dictionnaire papier non annoté est autorisé. Aucun nombre de mots n’est fixé dans les consignes. La difficulté tient moins à la longueur qu’à la nature des trois réponses : la première doit dégager des **perspectives**, la deuxième **qualifier une relation**, la troisième donner un sens concret au mot **place** dans un intitulé sans verbe.
 
-Dans l’extraction disponible, on peut lire les questions et reconnaître, dans le lien du document 2, l’objectif de développement durable nº 13 sur le climat. On ne peut pas lire les cinq pièces elles-mêmes. Les solutions proposent donc des réponses en persan à partir des libellés et d’exemples de contexte ; elles ne reconstituent pas les arguments précis des auteurs.
+Pour la Q1, rapprocher l’annonce d’une coopération entre l’Iran et le Japon (document 1) des objectifs climatiques de l’ONU (document 2). Pour la Q2, confronter le compte rendu du ministère iranien des Affaires étrangères (document 3) à l’analyse de Tabnak (document 4). Pour la Q3, le reportage de BBC Persian (document 5) permet de comparer les déclarations des autorités iraniennes aux observations d’un journaliste à la frontière.
 
-**Gestion du temps possible** : avec un dossier lisible, consacrer 30 minutes à repérer les passages utiles, 45 minutes par question au choix des exemples et à la rédaction, puis 15 minutes à la relecture. Au brouillon, noter pour chaque passage *qui parle, de quoi et à quel titre* : l’annonce d’un ministère, l’objectif d’une organisation internationale et le récit d’une famille ne permettent pas les mêmes conclusions.
+Pour **gérer les 3 heures**, on peut consacrer 30 minutes à repérer les passages utiles, 45 minutes par question au choix des exemples et à la rédaction, puis 15 minutes à la relecture. Au brouillon, noter pour chaque passage *qui parle, de quoi et à quel titre*. L’annonce d’un ministère, l’objectif d’une organisation internationale et le témoignage d’un journaliste ne permettent pas les mêmes conclusions.
 
 ### Q1
 > [!INDICATION]
-> Que change le mot « آینده » par rapport à une question sur l’état actuel de l’environnement en Iran ? Choisir des verbes qui correspondent à ce que l’on peut effectivement affirmer.
+> Que change le mot « آینده » par rapport à une question sur l’état actuel de l’environnement en Iran ? Repérer ce qui est déjà fait dans le document 1 et ce que les objectifs du document 2 permettent d’envisager.
 
 > [!INDICATION]
 > Tester chaque piste par trois questions : avec qui l’Iran coopérerait-il ? Que pourrait-on partager ? Quel effet concret en attendrait-on en Iran ? Si l’on peut supprimer le partenaire sans rien changer à la phrase, la dimension internationale reste à expliquer.
 
 #### Solution
 
-هدف سیزدهم توسعه پایدار سازمان ملل به مقابله با تغییر اقلیم اختصاص دارد. در این چارچوب، ایران می‌تواند با جلب پشتیبانی فنی و مالی نهادهای بین‌المللی، تولید برق خورشیدی را گسترش دهد و از این راه مصرف سوخت‌های فسیلی و انتشار گازهای گلخانه‌ای را کاهش دهد. در سطح منطقه، ایران و همسایگانش می‌توانند داده‌های مربوط به بارش و جریان رودخانه‌های مشترک را مبادله کنند تا بتوانند زودتر درباره خطر خشکسالی به کشاورزان هشدار دهند. هماهنگی در تأمین آب تالاب‌های مرزی نیز می‌تواند خطر خشک شدن آن‌ها و برخاستن گردوغبار از بسترشان را کاهش دهد. **پس دو مسیر مکمل پیش روی ایران است: همکاری جهانی برای کاهش انتشار و همکاری منطقه‌ای برای سازگاری با کم‌آبی و حفاظت از زیست‌بوم‌های مشترک.**
+بنا بر گزارش نخست، ایران و ژاپن برای حفاظت از دریاچه ارومیه سند همکاری امضا کرده‌اند و ژاپن ۴٫۵ میلیون دلار برای احیای این دریاچه اهدا کرده است. این دومین همکاری دو کشور در زمینه حفاظت از تالاب‌های ایران است و می‌تواند الگویی برای احیای دیگر تالاب‌ها باشد.
+
+هدف سیزدهم توسعه پایدار سازمان ملل به مقابله با تغییر اقلیم اختصاص دارد. در این چارچوب، ایران می‌تواند با جلب پشتیبانی فنی و مالی نهادهای بین‌المللی، تولید برق خورشیدی را گسترش دهد و از این راه مصرف سوخت‌های فسیلی و انتشار گازهای گلخانه‌ای را کاهش دهد. در سطح منطقه، ایران و همسایگانش می‌توانند داده‌های مربوط به بارش و جریان رودخانه‌های مشترک را مبادله کنند تا بتوانند زودتر درباره خطر خشکسالی به کشاورزان هشدار دهند. **ایران می‌تواند با تکیه بر این همکاری‌ها، حفاظت از تالاب‌ها، کاهش انتشار گازهای گلخانه‌ای و سازگاری با کم‌آبی را در برنامه‌های ملی خود بگنجاند.**
 
 > [!METHODE]
 > Distinguer **atténuation** et **adaptation**. Réduire les émissions agit sur une cause du changement climatique ; avertir les agriculteurs leur permet de se préparer à un risque. En persan, « تا » suivi du subjonctif rend ce second mécanisme explicite : « تا بتوانند زودتر درباره خطر خشکسالی به کشاورزان هشدار دهند ». Sans cette proposition de but, l’échange de données resterait sans bénéficiaire identifiable.
 
 > [!PIEGE]
-> L’ODD 13 est un objectif, pas l’annonce d’un financement. « ایران می‌تواند » introduit une possibilité ; « قرار است ایران » laisserait entendre que l’action est déjà prévue.
+> Le don japonais de 4,5 millions de dollars concerne le lac d’Ourmia. La cible 13.a du document 2 rappelle un engagement collectif de financement en faveur des pays en développement, sans préciser de montant pour l’Iran. Pour le solaire et l’échange de données, « می‌تواند » et « می‌توانند » expriment des possibilités. « قرار است ایران » laisserait entendre que l’action est déjà prévue.
 
 ### Q2
 > [!INDICATION]
 > « چگونه می‌توانیم ... مشخص کنیم؟ » appelle-t-il une chronologie ou une qualification ? Avant de choisir un adjectif, chercher un cas régional dans lequel on peut préciser ce que les deux États ont fait.
 
 > [!INDICATION]
-> Tester la portée de cet adjectif en introduisant un troisième acteur. La position de Moscou à son égard permet-elle de déduire celle de Téhéran ?
+> Dans le document 3, repérer ce que les deux ministres disent ensemble (« طرفین ») et ce que chacun dit en son nom. Quels éléments du document 4 permettent de nuancer le qualificatif retenu ?
 
 #### Solution
 
-یکی از زمینه‌های نزدیکی تهران و مسکو، مخالفت هر دو با گسترش نفوذ آمریکا در خاورمیانه است. در جنگ سوریه نیز هر دو کشور حفظ دولت بشار اسد را به سود خود می‌دانستند و از آن پشتیبانی کردند. این همسویی بُعد دیپلماتیک هم داشت: ایران و روسیه همراه با ترکیه در گفت‌وگوهای آستانه شرکت کردند. با این حال، مسکو در عین همکاری با تهران کوشیده است مناسبات خود را با اسرائیل و کشورهای عربی خلیج فارس حفظ کند، حال آنکه تهران اسرائیل را تهدیدی برای امنیت خود می‌داند. **بنابراین، می‌توان از شراکتی عمل‌گرایانه با ابعاد راهبردی سخن گفت، نه از اتحادی که در هر بحران منطقه‌ای پشتیبانی متقابل را تضمین کند.**
+به گزارش وزارت امور خارجه ایران، عباس عراقچی و سرگئی لاوروف در گفت‌وگوی تلفنی ۱۰ آذر ۱۴۰۳ بر حفظ حاکمیت ملی و تمامیت ارضی سوریه تأکید کردند. هر دو از دولت وقت سوریه و ارتش این کشور در مقابله با گروه‌های تروریستی پشتیبانی کردند. این همسویی بُعد دیپلماتیک هم داشت. دو وزیر خواستار هماهنگی میان ایران، روسیه و ترکیه به‌عنوان سه کشور ضامن روند آستانه شدند. با این حال، این گزارش فقط از قول عراقچی نقل می‌کند که تحرکات این گروه‌ها بخشی از طرح آمریکا و اسرائیل برای بی‌ثبات کردن منطقه بوده است.
+
+به نوشته تابناک، مسکو در عین همکاری با تهران، با توسعه فناوری هسته‌ای نظامی ایران مخالف بود. تحریم‌ها نیز مبادلات تجاری دو کشور را محدود می‌کردند و تراز تجاری به سود روسیه بود. در سال ۲۰۱۹، ارزش صادرات روسیه به ایران بیش از سه برابر ارزش وارداتش از ایران بود. **بنابراین، می‌توان از شراکتی عمل‌گرایانه با ابعاد راهبردی سخن گفت، نه از اتحادی که در هر بحران منطقه‌ای پشتیبانی متقابل را تضمین کند.**
 
 > [!METHODE]
-> « در عین همکاری با » permet d’exposer une limite **sans effacer** la coopération déjà établie. Pour marquer ensuite le contraste, nommer les sujets de part et d’autre de « حال آنکه » : c’est Moscou qui entretient une relation, c’est Téhéran qui perçoit une menace. La différence de point de vue devient lisible sans commentaire supplémentaire.
+> « در عین همکاری با » permet d’exposer une limite **sans effacer** la coopération déjà établie. Dans « مسکو در عین همکاری با تهران، با توسعه فناوری هسته‌ای نظامی ایران مخالف بود », le premier « با » introduit le partenaire de Moscou et le second, l’objet de son opposition.
 
 > [!PIEGE]
-> Dater le raisonnement par le choix des temps. Le soutien commun au gouvernement de Bachar al-Assad est formulé au passé : il sert de précédent pour analyser une relation, non à désigner le gouvernement en place à la date de l’épreuve.
+> Dater le raisonnement par le choix des temps. « دولت وقت سوریه » désigne le gouvernement syrien en place au moment de l’entretien. Le communiqué attribue à Abbas Araghchi l’accusation visant les États-Unis et Israël. Il ne précise pas si Sergueï Lavrov partage cette analyse.
 
 ### Q3
 > [!INDICATION]
 > Transformer le groupe nominal « جایگاه افغان‌ها در جامعه ایران » en question complète. Une réponse consacrée uniquement aux raisons de quitter l’Afghanistan répondrait-elle à la précision « در جامعه ایران » ?
 
 > [!INDICATION]
-> Choisir une situation ordinaire, à l’école, au travail ou dans le voisinage. Que révèle-t-elle des liens d’une personne avec la société iranienne ? Que ne permet-elle pas de savoir sur cette personne ?
+> Dans le document 5, comparer l’affiche de la boulangerie aux précisions du procureur. Qui est visé, où et pour quel produit ? Comparer ensuite l’annonce concernant les expulsions à ce que le journaliste a vu à la frontière.
 
 #### Solution
 
-برخی از افغان‌ها برای گریز از جنگ و ناامنی به ایران پناه آورده‌اند، برخی در جست‌وجوی کار آمده‌اند و عده‌ای نیز در ایران به دنیا آمده و بزرگ شده‌اند. کارگران افغان در ساخت مسکن و تولید محصولات کشاورزی در ایران نقش دارند. پیوندهای اجتماعی به محیط کار محدود نمی‌شود: برای دری‌زبانان، نزدیکی دری و فارسی رایج در ایران ارتباط روزمره با همسایگان و همکلاسی‌ها را آسان‌تر می‌کند. با این همه، شرایط یک پناهنده ثبت‌شده با شرایط کسی که مدرک اقامت معتبر ندارد یکسان نیست. برای خانواده‌ای که در معرض اخراج است، حتی برنامه‌ریزی برای ادامه تحصیل فرزندان دشوار می‌شود. داشتن مدرک اقامت نیز به خودی خود کسی را از تبعیض مصون نمی‌کند. **پس فرد می‌تواند در جامعه ایران ریشه داشته باشد، بی‌آنکه از امنیت اقامت یا فرصت‌های برابر برخوردار باشد.**
+برخی از افغان‌ها برای گریز از جنگ و ناامنی به ایران پناه آورده‌اند، برخی در جست‌وجوی کار آمده‌اند و عده‌ای نیز در ایران به دنیا آمده و بزرگ شده‌اند. کارگران افغان در ساخت مسکن و تولید محصولات کشاورزی در ایران نقش دارند. با این همه، بی‌بی‌سی فارسی در شهریور ۱۴۰۳ از افزایش فشارها بر مهاجران افغان خبر داد. در بردسیر کرمان، انتشار تصویر اطلاعیه ممنوعیت فروش نان به اتباع خارجی واکنش‌هایی برانگیخت. رسول موسوی از وزارت خارجه با یادآوری سخن ابوالحسن خرقانی درباره مهمان‌نوازی به این ممنوعیت اعتراض کرد. دادستان بردسیر توضیح داد که محدودیت فقط شامل نان یارانه‌ای در سطح شهر می‌شود. به گفته او، اتباع خارجی می‌توانند این نان را از سه نانوایی تعیین‌شده در اردوگاه تهیه کنند.
+
+فرمانده کل انتظامی ایران از برنامه اخراج نزدیک به دو میلیون نفر از «اتباع غیرمجاز» تا پایان سال خبر داد. با این حال، خبرنگار بی‌بی‌سی در گذرگاه اسلام‌قلعه در میان اخراج‌شدگان افرادی را دید که گذرنامه یا مدرک اقامت معتبر داشتند. **پس فرد می‌تواند در جامعه ایران ریشه داشته باشد، بی‌آنکه از امنیت اقامت یا فرصت‌های برابر برخوردار باشد.**
 
 > [!METHODE]
 > Distinguer le parcours du statut. « به ایران پناه آورده است » signifie qu’une personne a cherché refuge en Iran ; « پناهنده ثبت‌شده است » affirme en outre qu’elle est enregistrée comme réfugiée. On ne peut déduire la seconde proposition de la première. « برخی » et « عده‌ای » permettent de décrire plusieurs parcours sans les attribuer à tous les Afghans.
 
 > [!PIEGE]
-> Dans l’exemple scolaire, c’est l’incertitude du séjour qui rend difficile un projet familial. En conclure que les enfants sans titre de séjour sont tous exclus de l’école transformerait un obstacle concret en une règle juridique que la source ne permet pas d’établir.
+> À Bardsir, la restriction ne s’applique pas aux boulangeries qui vendent le pain à prix libre. À l’échelle du pays, le chiffre de près de deux millions concerne les étrangers en situation irrégulière dont la police annonce l’expulsion d’ici à la fin de l’année. En faire un décompte d’Afghans déjà expulsés changerait à la fois la population visée et le sens de l’annonce.
 
 ## Bilan
 
