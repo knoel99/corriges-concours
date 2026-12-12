@@ -1,0 +1,379 @@
+# ENS de Lyon Série SES (B/L) — Économie (oral) 2025 · Corrigé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.3 Astra Max standard
+
+## Présentation du sujet
+
+Le fascicule de la série SES réunit **21 sujets indépendants d’oral d’économie**. Chaque numéro correspond ici à un exposé possible. Les questions portent sur la répartition des richesses, le travail, les politiques publiques, le fonctionnement des marchés et des entreprises, ainsi que sur la portée des modèles économiques.
+
+Quinze sujets sont sans document. Pour les sujets 2, 3, 4, 12, 14 et 16, le fascicule indique des sources sans reproduire les pièces. Les exposés exploitent les informations publiées dans ces notices et précisent quelles comparaisons permettraient les documents annoncés. Les exemples de calcul construits pour l’exposé sont signalés comme tels.
+
+## Sujet 1 — Construction européenne et inégalités économiques.
+
+### Q1
+
+#### Solution
+
+Le revenu moyen d’une région industrielle d’Europe centrale peut se rapprocher de la moyenne de l’Union tout en s’éloignant du revenu plus faible des campagnes voisines. La construction européenne, du marché commun à l’union monétaire pour une partie des États, modifie à la fois la localisation de la production et la répartition de ses fruits. Comment expliquer que le rapprochement des économies nationales puisse aller de pair avec une dispersion accrue des niveaux de vie à l’intérieur des pays ?
+
+L’ouverture du marché élargit les débouchés. Une entreprise peut amortir ses coûts fixes sur davantage de ventes. L’importation de biens d’équipement et l’implantation de producteurs étrangers peuvent diffuser des techniques plus efficaces. Après l’entrée de la Pologne dans l’Union en 2004, un équipementier polonais peut ainsi accéder plus facilement aux commandes de constructeurs allemands et apprendre à satisfaire leurs exigences techniques. À durée du travail et à part de la population employée comparables, des gains de productivité plus rapides dans les pays les moins riches réduisent l’écart relatif de PIB par habitant, mesuré en parité de pouvoir d’achat.
+
+Mais les mêmes économies d’échelle peuvent concentrer l’activité. Une implantation proche de fournisseurs spécialisés, de salariés qualifiés et d’un vaste marché attire de nouveaux producteurs. Ce mécanisme cumulatif, étudié par Paul Krugman en 1991, favorise certains pôles. Les consommateurs des autres régions bénéficient de variétés nouvelles et de prix plus faibles, tandis que les salariés d’usines concurrencées supportent des pertes concentrées. Les travailleurs se déplacent difficilement lorsque leur qualification est peu transférable ou le logement trop cher dans les régions en expansion.
+
+La monnaie commune supprime le risque de change entre ses membres. Face à un choc national, elle retire aussi la possibilité d’une dévaluation propre au pays. Si salaires et prix s’ajustent lentement, le chômage peut alors concentrer les pertes. La politique de cohésion, notamment le Fonds européen de développement régional, peut élargir l’accès aux infrastructures et aux compétences. Les prélèvements et prestations nationaux déterminent ensuite la part des écarts de revenus primaires qui subsiste.
+
+**La construction européenne peut favoriser le rattrapage entre pays sans assurer la convergence des ménages.** Pour en juger, il faut rapprocher la dispersion des productions par habitant de celle des niveaux de vie après transferts, en séparant écarts entre pays et écarts internes. Un simple changement de moyenne lors d’un élargissement ne suffit pas à établir un effet de l’intégration.
+
+## Sujet 2 — Taxer les ultrariches : pourquoi et comment ?
+
+### Q2
+
+#### Solution
+
+Deux entrepreneuses détiennent chacune la totalité du capital de leur société. À bénéfice identique, l’une se verse un dividende et l’autre laisse les sommes en réserve. Leurs revenus personnels déclarés diffèrent, alors que la seconde conserve, à travers ses titres, un droit sur le bénéfice accumulé. Quelle contribution demander aux foyers qui concentrent les plus grandes fortunes si leur revenu imposable rend imparfaitement compte de leur capacité contributive ?
+
+Le document du *Monde* du 6 juin 2023 porte sur la France en 2016. Il s’intéresse au dixième supérieur des foyers fiscaux classés selon le revenu fiscal ou le revenu économique. Être au sommet de la distribution du patrimoine ne garantit pas le même rang dans ces deux classements. Il faut distinguer trois opérations. On classe les foyers, on détermine les prélèvements qui leur sont imputés et on divise ces prélèvements par le revenu retenu. Intégrer au revenu économique la part des bénéfices non distribués qui revient à un actionnaire peut modifier son rang et abaisser son taux moyen à prélèvements donnés. Imputer aussi l’impôt sur les sociétés modifie le numérateur. La légende seule ne donne ni les taux ni le sens de leur évolution au sommet.
+
+Si la collectivité valorise davantage un euro supplémentaire pour un ménage modeste, redistribuer peut accroître le bien-être social. La concentration des ressources au sommet permet aussi de lever des recettes pour financer des services publics, dans la mesure où l’assiette réagit peu à la taxe. L’égalité devant l’impôt justifie de rapprocher le traitement de ressources économiquement comparables. Enfin, taxer la transmission de grandes fortunes peut réduire l’inégalité des chances. Le choix de l’instrument dépend de l’objectif privilégié.
+
+Un impôt progressif sur les revenus et les plus-values réalisées s’appuie sur des flux observables, mais permet de différer l’imposition en conservant des titres. Des droits progressifs sur les montants reçus par héritage ciblent directement la transmission. Un minimum annuel de contribution calculé sur le patrimoine net au-delà d’un seuil élevé, déduction faite des impôts déjà couverts par le dispositif, limiterait l’avantage du report. Il impose de valoriser les sociétés non cotées et peut grever fortement un actif peu rentable ou peu liquide.
+
+**Je privilégierais une assiette large, un traitement cohérent des revenus du capital et des transmissions, puis un minimum ciblé si le report reste important.** Échelonnement contrôlé des paiements, coopération entre administrations et évaluation des changements de résidence ou d’investissement conditionnent le rendement réel et l’équité de l’ensemble.
+
+## Sujet 3 — Politiques industrielles : retour gagnant ?
+
+### Q3
+
+#### Solution
+
+La pénurie d’un composant peu coûteux peut immobiliser une chaîne automobile entière. Sa part dans la valeur ajoutée mesure mal le coût de son indisponibilité. Le regain des politiques industrielles, ces interventions qui orientent la transformation du système productif, pose donc une question de critère. Quand le choix public de développer certaines capacités procure-t-il un gain collectif supérieur aux ressources engagées ?
+
+Les grands programmes de l’après-guerre ont cherché à coordonner des investissements lourds. La place ensuite accordée à la concurrence et aux mesures générales de formation ou de recherche n’a pas fait disparaître les interventions sélectives. Avec les ruptures d’approvisionnement et la décarbonation, la sécurité des approvisionnements et les technologies propres reprennent une place explicite dans les choix publics. Le plan France 2030, lancé en 2021, soutient par exemple la production de véhicules électriques et la décarbonation de sites industriels.
+
+Le document annoncé sur les comptes nationaux de l’Insee pour 2024, en base 2020, invite à rapporter la valeur ajoutée des branches industrielles à celle de l’ensemble des branches. La valeur ajoutée retranche les consommations intermédiaires de la production. Externaliser l’informatique d’une usine peut déplacer de la valeur ajoutée vers les services sans réduire le nombre de machines. Une seule année, dont les montants ne sont pas reproduits, ne permet d’établir ni un recul en volume ni le succès d’une politique.
+
+L’aide se justifie si une entreprise qui forme des techniciens ou expérimente un procédé transmet à ses concurrentes des connaissances qu’elle ne peut facturer. Elle investit alors trop peu au regard du rendement social. Dans les batteries, chacun peut aussi attendre les engagements des autres, du producteur de cellules au constructeur automobile. Des plateformes d’essai communes et des engagements de commande peuvent débloquer ces investissements complémentaires. Pour la sécurité, diversifier les fournisseurs ou constituer des stocks peut coûter moins cher que relocaliser toute la filière.
+
+La puissance publique connaît imparfaitement les technologies et risque de prolonger l’aide aux producteurs les mieux organisés. Il faut estimer ce que les investissements supplémentaires apportent en apprentissage, en émissions évitées et en continuité de production. Ces gains doivent couvrir le coût du financement et la valeur des autres usages possibles des ressources mobilisées. Des appels ouverts, des étapes vérifiables et une possibilité d’arrêt facilitent cette comparaison.
+
+**Le retour est gagnant si l’intervention crée des capacités socialement utiles qui auraient manqué sans elle.** Le montant des subventions et les emplois annoncés chez les bénéficiaires ne mesurent pas ce gain net.
+
+## Sujet 4 — Le travail est-il encore payant ?
+
+### Q4
+
+#### Solution
+
+Un emploi peut accroître le revenu d’un ménage sans lui permettre de payer un logement proche du poste. Une augmentation du salaire brut peut aussi laisser peu de revenu disponible supplémentaire. Le mot « encore » oblige à examiner à la fois le gain de la reprise d’emploi, la rémunération de l’effort supplémentaire et leur évolution en pouvoir d’achat.
+
+Pour une reprise d’emploi, la bonne comparaison porte sur le même ménage avec et sans emploi. Au salaire net s’ajoutent les prestations conservées ou nouvelles, dont la prime d’activité en France. Il faut retrancher les prestations perdues, le supplément d’impôts directs et les frais supplémentaires de garde et de transport. Dans un exemple fictif, un salaire net de 1 200 euros par mois, une baisse nette des prestations de 350 euros et des frais nouveaux de 250 euros, à impôt inchangé, laissent **600 euros de gain mensuel**. Le temps de loisir ou de travail domestique sacrifié peut avoir lui aussi une valeur.
+
+Pour un salarié déjà en poste, la question devient marginale. Si les prestations diminuent quand le salaire augmente, seule une fraction de la hausse reste disponible. Du côté de l’employeur, la diminution des allégements de cotisations au fil de la progression salariale peut renchérir une augmentation. Les deux mécanismes peuvent ainsi freiner les carrières près du bas de la distribution.
+
+Le temps change néanmoins la comparaison. Un premier emploi peut donner accès à une formation, à des droits à retraite et à des emplois ultérieurs mieux rémunérés. Inversement, un temps partiel subi et des contrats discontinus limitent le revenu annuel. En France, pendant la poussée inflationniste de 2022, les revalorisations automatiques du salaire minimum ont limité les pertes de pouvoir d’achat au bas de l’échelle. Les salaires immédiatement supérieurs ne bénéficient pas de la même indexation, d’où un risque de tassement de la hiérarchie salariale. Pour apprécier une dégradation, il faudrait comparer des budgets déflatés à situation familiale et durée du travail comparables. La référence à l’article de *La Croix* du 30 janvier 2024 sur les annonces de Gabriel Attal situe le débat politique. Le titre seul ne chiffre aucun gain.
+
+**Le travail peut procurer un gain immédiat et différé tout en payant trop peu pour sortir de la pauvreté ou progresser.** Lisser le retrait des prestations, rendre la garde accessible et ouvrir des perspectives de qualification agissent sur trois obstacles distincts.
+
+## Sujet 5 — La concurrence et le laissez-faire.
+
+### Q5
+
+#### Solution
+
+Si deux producteurs libres de contracter s’entendent pour limiter leurs ventes, la liberté de chacun peut supprimer la rivalité entre eux. Le laissez-faire, entendu comme la liberté de produire, d’échanger et de fixer ses conditions sans direction administrative, suffit-il à faire jouer la concurrence ?
+
+Lorsque les clients peuvent comparer les offres et changer de fournisseur, une hausse de prix isolée expose son auteur à perdre des ventes. La perspective d’un profit attire des entrants. Les prix communiquent aussi une information sur les raretés relatives. Un matériau qui renchérit incite ses utilisateurs à l’économiser sans qu’ils aient à connaître la cause précise de sa raréfaction. Dans son article de 1945 sur l’usage de la connaissance dans la société, Friedrich Hayek souligne ce rôle de coordination des prix.
+
+Dans le modèle de concurrence parfaite, une entreprise qui prend le prix comme donné produit, pour un optimum intérieur, jusqu’à égalité du coût marginal et du prix. Lorsque ce prix mesure aussi le bénéfice marginal des acheteurs, sans externalité ni asymétrie d’information, les gains à l’échange sur ce marché sont épuisés à l’équilibre. Le libre ajustement des décisions a donc une justification précise.
+
+Or les profits attendus peuvent récompenser aussi bien une innovation qu’une stratégie de fermeture du marché. Un producteur peut acquérir ses rivaux ou verrouiller l’accès à un réseau. Un cartel qui restreint les quantités élève le prix au-dessus du coût marginal et exclut des acheteurs prêts à couvrir ce coût. En France, la sanction de l’entente entre opérateurs de téléphonie mobile en 2005 illustre le rôle d’une autorité chargée de préserver l’autonomie des décisions commerciales.
+
+Lorsque le coût fixe d’une infrastructure est très élevé, dupliquer le réseau peut être coûteux. Organiser l’accès de plusieurs fournisseurs au même réseau permet de maintenir la rivalité dans les services. À l’inverse, des autorisations discrétionnaires d’entrée peuvent mettre les entreprises en place à l’abri de toute contestation.
+
+**La liberté d’initiative nourrit la concurrence si les clients ont des solutions de rechange et les producteurs la possibilité d’entrer.** Des règles contre les ententes et les exclusions peuvent protéger cette liberté. Leur justification dépend de l’obstacle identifié et du coût de l’intervention elle-même.
+
+## Sujet 6 — Le plein emploi, à quels prix ?
+
+### Q6
+
+#### Solution
+
+Une baisse du chômage obtenue par le découragement des demandeurs d’emploi ne rapproche guère du plein emploi. Celui-ci suppose qu’une personne disposée à travailler puisse trouver un emploi dans un délai raisonnable, même si les recherches et les changements de poste entretiennent du chômage frictionnel. Le pluriel « prix » invite à comparer la pression sur les prix des biens, le coût des politiques et les concessions faites sur la qualité du travail au coût du chômage lui-même.
+
+Lorsqu’une entreprise manque de clients et dispose de machines inutilisées, une commande supplémentaire peut d’abord entraîner une hausse de la production et des embauches. Les revenus distribués alimentent à leur tour la demande. Laisser s’installer le chômage de longue durée risque au contraire de dégrader les qualifications, de décourager les recherches et de rendre les employeurs plus réticents à embaucher. Par cet effet d’hystérèse, renoncer à soutenir l’activité aujourd’hui peut réduire l’emploi accessible demain.
+
+Quand les postes vacants deviennent difficiles à pourvoir, les salaires progressent plus vite. Si les gains de productivité et une baisse des marges n’absorbent pas le surcoût, les entreprises relèvent leurs prix. La courbe de Phillips augmentée des anticipations, dans la lignée des travaux de Phelps et de Friedman, éclaire la limite d’une relance permanente. Si le chômage est maintenu sous le niveau compatible avec une inflation stable, les salariés finissent par intégrer la hausse des prix aux négociations suivantes. Entretenir l’écart par la demande seule risque alors d’exiger une inflation accélérée. Ce seuil de stabilité du taux d’inflation est incertain, dépend des institutions et peut laisser à l’écart des personnes prêtes à travailler.
+
+La coexistence de postes vacants et de chômeurs appelle d’autres réponses. Une formation adaptée aux postes vacants et le financement de modes de garde facilitent l’appariement, avec un coût budgétaire et des délais. L’activité partielle française en 2020 a permis de préserver des relations de travail pendant les fermetures. La maintenir indéfiniment dans des activités durablement déclinantes freinerait les réaffectations.
+
+**Le coût du plein emploi dépend du chemin suivi.** Il est limité lorsque le soutien de la demande mobilise des ressources inutilisées et que l’offre peut suivre. Taux d’emploi, sous-emploi, salaires réels et stabilité des contrats permettent de vérifier que le recul du chômage ne s’achète pas par des sorties d’activité ou une précarité accrue.
+
+## Sujet 7 — La rationalité des individus.
+
+### Q7
+
+#### Solution
+
+Une personne choisit un trajet plus long pour accompagner un voisin. Est-elle irrationnelle ? Tout dépend de ce qu’elle cherche à réaliser. En économie, la rationalité désigne d’abord la cohérence des choix entre des possibilités soumises à des contraintes. Elle laisse ouverte la question des fins poursuivies. Jusqu’où cette hypothèse permet-elle d’expliquer les conduites observées ?
+
+Dans le modèle du consommateur, des préférences complètes permettent de comparer deux paniers et la transitivité assure la cohérence du classement. Sous les hypothèses usuelles de continuité, une fonction d’utilité représente cet ordre. Le consommateur choisit le panier le mieux classé parmi ceux que son revenu lui permet d’acquérir. L’utilité peut dépendre du bien-être d’autrui. Si le choix est intérieur et les préférences régulières, le taux auquel il accepte de substituer un bien à l’autre coïncide avec leur prix relatif.
+
+Cette représentation implique des restrictions observables. Supposons que l’optimum soit unique et que les préférences et l’information restent inchangées. Si un ménage choisit le panier A alors que B est accessible, il révèle qu’il préfère A à B. Choisir ensuite B dans un budget qui permet encore d’acheter A contredirait ce classement. En revanche, une issue malheureuse ne suffit pas à réfuter la rationalité. En situation de risque, un individu peut comparer les utilités des issues possibles pondérées par leurs probabilités. Une dépense de formation peut accroître cette espérance d’utilité au moment du choix, même si l’emploi espéré ne se matérialise pas.
+
+Le classement de toutes les solutions suppose cependant des informations et des capacités de calcul coûteuses. Pour Herbert Simon, un individu peut fixer un seuil d’acceptabilité et interrompre sa recherche à la première option satisfaisante. L’ordre de découverte des logements disponibles influence alors la location choisie. D’autres observations touchent à la stabilité des préférences elles-mêmes. Les travaux de 1979 de Daniel Kahneman et Amos Tversky sur les choix risqués montrent l’importance d’un point de référence et la sensibilité particulière aux pertes.
+
+Le mode de présentation des options peut aussi peser sur le choix. L’inscription automatique à un dispositif d’épargne, avec possibilité d’en sortir, peut modifier la participation à options finales identiques. Il faut alors départager coût de la démarche, inattention et interprétation de l’option par défaut comme un conseil.
+
+**La rationalité fournit une hypothèse de référence testable si l’on précise les options, l’information et les préférences tenues pour stables.** Les modèles de rationalité limitée enrichissent l’analyse lorsqu’ils prédisent dans quelles circonstances les choix changeront.
+
+## Sujet 8 — Revient-il à l’entreprise de porter la transition environnementale ?
+
+### Q8
+
+#### Solution
+
+Une cimenterie connaît ses fours et les procédés susceptibles de réduire ses émissions. Elle ne connaît pas à elle seule la valeur que la collectivité attribue à une tonne de carbone évitée. Lui revient-il de choisir les techniques, de fixer l’ambition environnementale et d’en supporter le coût ?
+
+L’entreprise décide de l’équipement, des matériaux, du dessin des produits et des relations avec ses fournisseurs. Ces choix engagent parfois plusieurs décennies d’émissions. Réduire les consommations d’énergie peut diminuer les coûts, tandis qu’un produit réparable peut attirer une nouvelle clientèle. Les salariés et les investisseurs peuvent aussi préférer une entreprise moins polluante. Anticiper un durcissement des normes évite enfin d’investir dans un équipement qui devrait fermer prématurément.
+
+Ces motifs privés laissent une partie du dommage sans contrepartie. Quand émettre est gratuit, une entreprise renonce à une réduction qui lui coûte davantage qu’elle ne lui rapporte, même si le bénéfice climatique pour tous dépasse ce coût. Une concurrente qui ne fait aucun effort peut pratiquer un prix plus bas. Les consommateurs peinent par ailleurs à vérifier des allégations concernant des chaînes mondiales de production. L’engagement volontaire risque donc de rester insuffisant.
+
+Une taxe par tonne émise fait entrer le dommage dans le calcul du producteur si son taux reflète le dommage marginal. Dans le système européen d’échange de quotas, lancé en 2005, la puissance publique limite les émissions couvertes et les échanges font émerger un prix. Une entreprise réduit ses rejets tant que la tonne évitée coûte moins que le quota qu’elle économise. Celles qui disposent des solutions les moins coûteuses réduisent davantage. La recherche, les réseaux électriques ou les transports collectifs appellent aussi des investissements coordonnés.
+
+Enfin, la charge effective dépend des hausses de prix possibles, des profits et des emplois concernés. Rendre compte des émissions de la chaîne de valeur limite les réductions purement apparentes par sous-traitance. La redistribution des recettes aux ménages contraints et l’accompagnement des reconversions relèvent de choix collectifs.
+
+**L’entreprise est responsable de la transformation concrète de sa production. La collectivité doit rendre cette transformation avantageuse, fixer les limites communes et arbitrer la répartition des coûts.** Cette complémentarité permet de juger la transition à la baisse des dommages effectivement causés.
+
+## Sujet 9 — Pauvreté et emploi.
+
+### Q9
+
+#### Solution
+
+Deux salariés au même salaire mensuel peuvent se trouver de part et d’autre du seuil de pauvreté. L’emploi caractérise une personne, tandis que la pauvreté monétaire s’apprécie à partir des ressources partagées dans son ménage. Comment l’emploi protège-t-il de la pauvreté et pourquoi cette protection reste-t-elle inégale ?
+
+En France, le seuil usuel de pauvreté monétaire relative vaut 60 % du niveau de vie médian. Le niveau de vie rapporte le revenu disponible du ménage au nombre d’unités de consommation. Dans un exemple fictif, avec 1 800 euros disponibles par mois, une personne seule dispose de 1 800 euros par unité. Deux adultes et deux enfants de moins de 14 ans comptent pour 2,1 unités. Avec le même revenu disponible total, le niveau de vie de chacun est d’environ 857 euros par mois. Avec un seuil fictif de 1 200 euros, seuls les membres du second ménage sont pauvres.
+
+L’accès à l’emploi apporte des revenus d’activité et des droits sociaux. Il peut aussi entretenir les qualifications et faciliter l’accès à un meilleur poste. La protection dépend toutefois du salaire horaire, du nombre d’heures payées et du nombre de mois travaillés. Un salaire horaire minimum ne garantit pas à un parent seul en temps partiel subi des ressources annuelles suffisantes. Inversement, les revenus d’un conjoint ou une indemnisation du chômage peuvent éviter qu’une perte d’emploi ne fasse passer le ménage sous le seuil.
+
+Le lien causal joue aussi dans l’autre sens. Le manque de ressources limite le rayon de recherche, la possibilité de financer une garde ou de déménager pour accepter un poste. Dans un bassin où les emplois sont rares, une formation peut modifier l’ordre des recrutements sans augmenter leur nombre. Observer davantage de pauvreté chez les chômeurs mêle donc l’effet de la perte de revenu, les obstacles à l’embauche et des difficultés communes.
+
+**Réduire la pauvreté par l’emploi suppose d’agir sur l’accès au travail et le volume d’activité rémunérée, puis sur les ressources de la famille.** Création de postes, accès à des horaires plus longs, modes de garde et prime d’activité répondent à des situations différentes. L’évolution de l’écart au seuil complète celle du taux de pauvreté lorsqu’une reprise d’emploi améliore le niveau de vie sans suffire à franchir le seuil.
+
+## Sujet 10 — Pourquoi les économistes ne sont-ils pas toujours d’accord ?
+
+### Q10
+
+#### Solution
+
+Deux économistes peuvent prévoir la même hausse du revenu des salariés qui gardent leur poste et recommander des politiques opposées à propos du salaire minimum. Leur désaccord peut porter sur le nombre de postes maintenus, sur la solidité des preuves ou sur la valeur relative accordée aux gains et aux pertes. À quelles conditions l’enquête économique peut-elle les départager ?
+
+Un modèle sélectionne les mécanismes jugés pertinents. Sur un marché du travail concurrentiel où le salaire équilibre initialement offre et demande, un plancher contraignant réduit la quantité de travail demandée si la demande est décroissante. Mais quand changer d’employeur est coûteux, une firme peut fixer un salaire inférieur à la valeur de la productivité marginale du travail. Dans ce modèle de monopsone, pour attirer un salarié supplémentaire, l’entreprise doit parfois augmenter tous les salariés en poste. Un plancher modéré peut élargir le nombre des candidats prêts à travailler au salaire désormais imposé. Le coût d’une embauche supplémentaire diminue alors, car elle n’exige plus de relever les autres salaires. Un plancher très élevé finit à nouveau par limiter les postes. Les hypothèses changent la prédiction.
+
+Pour tester ces mécanismes, il faudrait savoir ce qui serait arrivé sans réforme. Dans leur étude publiée en 1994, David Card et Alan Krueger comparent l’évolution de l’emploi dans la restauration rapide au New Jersey, qui relève son minimum en 1992, à celle de l’est de la Pennsylvanie voisine. Ils ne trouvent pas la baisse relative d’emploi qu’annonçait le modèle concurrentiel simple. La qualité de la mesure et la comparabilité des tendances en l’absence de réforme sont discutables. Même convaincant, ce résultat local ne fixe pas l’effet d’un relèvement beaucoup plus ample ailleurs, notamment après adaptation des équipements.
+
+Enfin, deux chercheurs qui s’accordent sur les effets moyens peuvent pondérer différemment l’amélioration des rémunérations les plus faibles, le risque de perte d’emploi pour un groupe restreint et le coût pour les consommateurs. Distinguer les conséquences prévisibles du jugement sur leur désirabilité rend ce dernier désaccord explicite.
+
+**Les économistes peuvent réduire leurs divergences en confrontant des prédictions rivales aux mêmes faits, sur le même champ et au même horizon.** La réplication et de nouvelles données peuvent trancher une controverse de mesure. Aucune estimation ne choisit à elle seule les poids qu’une collectivité donne aux intérêts en présence.
+
+## Sujet 11 — Ramener le déficit public français à 3% du PIB d’ici 2029 : comment faut-il réaliser l’ajustement budgétaire ?
+
+### Q11
+
+#### Solution
+
+Le déficit public mesure le besoin de financement annuel de l’ensemble des administrations publiques. Il couvre les administrations centrales, locales et de sécurité sociale. Au printemps 2025, l’Insee évalue celui de 2024 à 5,8 % du PIB. Rejoindre en 2029 la valeur de référence européenne de 3 % représente une baisse de **2,8 points de PIB en cinq ans**, soit 0,56 point par an en moyenne arithmétique. Quel ajustement permettrait d’obtenir ce résultat sans affaiblir les recettes futures ?
+
+Cette différence ne donne pas directement le montant des économies à voter. Le déficit comprend les intérêts sur la dette. Une hausse du coût de refinancement oblige à améliorer davantage le solde primaire, hors intérêts. Une reprise spontanée accroît au contraire certaines recettes et réduit les indemnités de chômage. Il faut établir une trajectoire à politiques inchangées, puis distinguer les effets de la conjoncture, les opérations exceptionnelles et les mesures durables.
+
+Un effort brutal sur les achats publics ou sur les revenus des ménages qui consomment presque tout peut réduire fortement la demande. Les entreprises diminuent leur production, les recettes fiscales déçoivent et le PIB au dénominateur progresse moins. Ce multiplicateur est particulièrement préoccupant en période de sous-emploi, surtout si les partenaires européens consolident simultanément leurs budgets. Tout reporter laisse cependant s’accumuler les intérêts et expose à une correction tardive plus coûteuse.
+
+Je proposerais dès 2025 une programmation jusqu’en 2029 portant sur toutes les administrations. Elle engagerait d’abord la suppression progressive des dépenses fiscales et des subventions dont l’effet additionnel est faible, avec un calendrier d’extinction. Elle associerait un réexamen des achats publics à un élargissement des assiettes de prélèvement. Par exemple, remplacer un avantage fiscal sectoriel bénéficiant largement aux ménages aisés par un soutien ciblé aux ménages modestes dégagerait une recette nette si le transfert coûte moins que l’avantage supprimé. Les gains de gestion seraient comptés à mesure de leur réalisation. Entretien des infrastructures, formation et investissements à rendement social élevé seraient protégés pour préserver la croissance potentielle.
+
+Un suivi annuel comparerait le rendement observé au scénario initial. Un transfert de charge de l’État aux collectivités serait neutralisé dans le calcul des économies globales. En expansion, les recettes supplémentaires accéléreraient la réduction du déficit. En récession, laisser jouer temporairement les stabilisateurs automatiques limiterait l’amplification du choc, avec réexamen public des mesures restantes.
+
+**La cible appelle un effort permanent, progressif, réparti et vérifiable.** Un déficit de 3 % ne garantit à lui seul ni la stabilisation du ratio de dette, qui dépend aussi de la croissance nominale, ni la qualité des comptes futurs.
+
+## Sujet 12 — Politique industrielle et politique de la concurrence.
+
+### Q12
+
+#### Solution
+
+Aider une entreprise à entrer sur un marché dominé par un fournisseur établi peut renforcer la concurrence. Réserver la même aide à l’opérateur dominant peut au contraire fermer le marché. Comment articuler l’orientation publique des capacités productives avec la préservation d’une rivalité effective ?
+
+La politique industrielle cherche à transformer les spécialisations, les technologies et les capacités de production. La politique de la concurrence combat les ententes et les abus de position dominante et examine les concentrations susceptibles de réduire la rivalité. Dans l’Union européenne, le contrôle des aides d’État vise aussi les distorsions que des soutiens nationaux sélectifs peuvent introduire entre producteurs. Un gouvernement peut préférer les gains de son champion national aux intérêts des clients ou des producteurs des pays voisins.
+
+Le conflit est net quand des coûts fixes de recherche élevés semblent justifier une grande taille. Une fusion peut éviter de dupliquer certains travaux et faciliter l’accès à des marchés mondiaux. Mais la disparition d’un rival proche peut relever les prix dès aujourd’hui et supprimer une voie d’innovation demain. En 2019, la Commission européenne a interdit le rapprochement entre Siemens et Alstom en raison notamment des risques pour la concurrence dans la signalisation ferroviaire et les trains à très grande vitesse. La seule perspective d’un concurrent mondial futur ne garantit pas aux acheteurs européens de pouvoir changer de fournisseur à temps.
+
+La coordination industrielle peut aussi élargir la concurrence. Une infrastructure d’essai ouverte abaisse le coût d’entrée, un standard commun facilite le changement de fournisseur. En 2019, la Commission a autorisé des soutiens publics à un projet important d’intérêt européen commun sur les batteries. Une coopération sur la recherche peut diffuser des connaissances tout en laissant les entreprises fixer séparément leurs prix et se disputer les commandes.
+
+Les références à l’étude *Enseignements des politiques industrielles passées* de *Trésor-Éco* du 13 février 2025 et aux *Tendances de l’OCDE sur la concurrence 2023* invitent à distinguer les effets productifs des aides et l’exercice du contrôle concurrentiel. Sans l’extrait, on ne peut chiffrer ces effets. Une hausse du nombre de décisions peut tenir au renforcement des contrôles, indépendamment du degré de rivalité.
+
+**Les deux politiques se complètent lorsque le soutien corrige un défaut précis de coordination et laisse les innovations concurrentes accéder au marché.** Il faut comparer la restriction de concurrence aux gains vérifiables et rechercher une solution moins restrictive, comme une recherche commune sans fusion.
+
+## Sujet 13 — Le concept d’équilibre en économie.
+
+### Q13
+
+#### Solution
+
+Sur un marché, on parle d’équilibre quand les quantités offertes et demandées coïncident. En macroéconomie, on peut pourtant parler d’équilibre de sous-emploi. Ce rapprochement pose la question centrale du concept. Quelles décisions ou anticipations doivent être compatibles pour qu’une situation puisse se reproduire dans le cadre considéré ?
+
+Sur un marché concurrentiel isolé, les ménages choisissent leurs achats et les producteurs leurs ventes en prenant le prix comme donné. Un prix d’équilibre rend les projets compatibles. Si la demande décroît et l’offre croît strictement avec le prix, une intersection, lorsqu’elle existe, est unique. Dire qu’un excès de demande fait monter le prix ajoute une hypothèse sur le processus d’ajustement. Des décisions de production prises une saison à l’avance peuvent engendrer des oscillations, même autour d’un prix d’équilibre unique.
+
+L’équilibre général de Walras prend en compte les interactions entre marchés. Une hausse du prix de l’énergie déplace les demandes de transport et modifie les coûts de nombreuses productions. Il faut chercher simultanément des prix relatifs qui rendent compatibles les plans de consommation et de production sous les contraintes de ressources. Sous les hypothèses du premier théorème du bien-être, notamment des marchés complets, des préférences localement non saturées et l’absence d’externalités, l’équilibre concurrentiel est efficace au sens de Pareto. On ne peut améliorer le sort de l’un sans détériorer celui d’un autre. Cette propriété reste compatible avec de grandes inégalités de dotations initiales.
+
+Dans une interaction stratégique, chaque décision dépend des choix anticipés des autres. À un équilibre de Nash, personne ne gagne à changer seul de stratégie. Deux entreprises qui doivent adopter le même standard pour vendre des produits compatibles peuvent se coordonner sur l’un ou l’autre. Chacune peut avoir intérêt à conserver le standard établi bien que toutes deux préfèrent en changer ensemble.
+
+Enfin, à prix rigides, les entreprises peuvent produire exactement ce que les clients prévoient d’acheter et n’avoir aucun motif individuel d’embaucher davantage. Les revenus distribués entretiennent alors une demande trop basse pour assurer le plein emploi. L’équilibre keynésien des dépenses prévues et de la production laisse subsister du chômage involontaire.
+
+**Un équilibre identifie une compatibilité conditionnelle dans un modèle.** Son existence, son unicité, la possibilité de l’atteindre, sa stabilité après un choc et sa valeur pour la collectivité sont cinq questions distinctes.
+
+## Sujet 14 — L’intervention de l’État sur le marché du logement est-elle justifiée ?
+
+### Q14
+
+#### Solution
+
+Un loyer peut augmenter moins vite grâce à une réglementation tout en continuant de croître. Il peut aussi devenir plus abordable pour les locataires en place alors que les nouveaux arrivants trouvent plus difficilement à se loger. L’intervention publique doit donc être jugée sur l’accès à un logement convenable autant que sur les loyers observés.
+
+Le logement est durable et immobile. Près des emplois, la rareté du foncier et les délais de construction rendent l’offre peu sensible au prix à court terme. Un loyer élevé peut exprimer cette rareté. D’autres mécanismes justifient une intervention pour améliorer l’allocation. Si un bailleur finance l’isolation alors que son locataire bénéficie des économies d’énergie, le bailleur risque de renoncer à des travaux pourtant rentables pour les deux pris ensemble. Un logement insalubre peut nuire à la santé du voisinage. Enfin, même sur un marché concurrentiel, les ressources d’une famille peuvent l’exclure d’un logement décent. Cet argument d’équité demeure distinct de celui des externalités.
+
+À Paris, l’encadrement réintroduit en juillet 2019 limite, pour les baux concernés et sous réserve des compléments admis, le loyer de base par référence à des logements comparables. Le document annoncé, tiré de l’évaluation du CESAER, du LéP, de SeLoger et de l’Apur (2025, p. 11), compare depuis 2018 le loyer mensuel moyen constaté et celui estimé sans mesure. À date identique, la différence entre le premier et le second estime l’effet si le scénario sans encadrement est crédible. Un écart négatif indiquerait une modération. La notice ne permet d’en lire ni le signe ni l’ampleur.
+
+Quand un plafond est contraignant, la demande peut excéder l’offre. La sélection par les garanties, une baisse de l’entretien ou un retrait du parc locatif peuvent réduire le gain collectif. Si des bailleurs disposent d’un pouvoir de marché, une limitation modérée peut aussi comprimer des rentes sans retrait important. Il faut suivre à qualité comparable les annonces, les baux conclus et les délais de recherche.
+
+Les aides personnelles améliorent la solvabilité mais risquent d’être captées en partie par les bailleurs quand l’offre réagit peu. Construire des logements sociaux, mobiliser du foncier desservi et soutenir la rénovation agissent sur d’autres marges.
+
+**L’action publique est justifiée par les défaillances du marché et par l’objectif d’accès au logement.** Son efficacité repose sur la combinaison d’une protection immédiate des ménages et d’une offre durable là où les besoins sont les plus forts.
+
+## Sujet 15 — Existe-t-il des lois en économie ?
+
+### Q15
+
+#### Solution
+
+L’égalité comptable entre ressources et emplois a-t-elle le même statut que la baisse des achats lorsque le prix augmente ? Une loi économique, au sens scientifique, devrait permettre de prévoir ce qui changerait si les circonstances variaient. Quel degré de généralité une proposition sur les choix humains peut-elle atteindre ?
+
+Une identité comptable est exacte par construction. Dans une économie fermée, l’épargne nationale réalisée est égale à l’investissement réalisé, variations de stocks comprises. Cette égalité ne dit pas si un désir d’épargner davantage finance une accumulation supplémentaire ou réduit l’activité et les revenus. Pour répondre, il faut ajouter des hypothèses sur les décisions et l’ajustement.
+
+La loi de la demande possède un contenu plus précis une fois isolés les mécanismes. À satisfaction constante, le renchérissement relatif d’un bien pousse le consommateur à le remplacer, lorsque c’est possible. À revenu monétaire donné, le même renchérissement réduit aussi le pouvoir d’achat. Pour un bien normal, les deux effets vont dans le même sens. Pour un bien inférieur occupant une grande part du budget, l’appauvrissement peut obliger à renoncer à des aliments coûteux et à acheter davantage de l’aliment de base qui a renchéri. C’est le cas limite d’un bien de Giffen. La portée de la loi dépend donc de ce que l’on tient constant.
+
+Une régularité statistique peut en outre changer de régime. La relation négative relevée par William Phillips en 1958 entre chômage et variation des salaires nominaux au Royaume-Uni ne fournit pas un menu permanent de couples inflation-chômage. Anticipations, règles d’indexation et chocs sur les coûts modifient les comportements. La critique de Robert Lucas en 1976 vise précisément la projection inchangée de relations estimées sous une politique quand on change les règles de cette politique.
+
+Ces difficultés n’interdisent pas la réfutation. Une variation de taxe indépendante de la demande locale peut aider à isoler l’effet d’un prix. Il faut vérifier qu’elle n’agit pas aussi par un autre canal et répéter la comparaison dans des contextes différents.
+
+**Il existe des lois économiques conditionnelles et des régularités empiriques dont on peut délimiter le domaine.** Leur force tient à la précision des hypothèses et des observations qui pourraient les mettre en défaut.
+
+## Sujet 16 — Faut-il craindre un retour de l’inflation ?
+
+### Q16
+
+#### Solution
+
+En France, selon les *Informations rapides* de l’Insee du 13 juin 2025 (n° 144), l’indice des prix à la consommation (IPC) diminue de 0,1 % en mai par rapport à avril et augmente de 0,7 % par rapport à mai 2024. Ces deux comparaisons sont compatibles. L’inflation annuelle demeure positive. Après les tensions de 2022, le risque à apprécier au printemps 2025 est celui d’une nouvelle accélération générale et durable des prix.
+
+Le glissement annuel compare le niveau d’un indice à celui du même mois un an plus tôt. Il peut remonter même si les prix restent stables entre deux mois consécutifs, dès lors qu’ils avaient baissé entre ces deux mêmes mois l’année précédente. C’est un effet de base. L’indice d’inflation sous-jacente (ISJ) écarte notamment des prix volatils et administrés et neutralise certaines mesures fiscales. L’indice des prix à la consommation harmonisé (IPCH) facilite les comparaisons européennes. La notice de l’Insee annonce les trois séries mais ne livre pas les valeurs de ces deux dernières. La cible de 2 % de la Banque centrale européenne concerne l’indice harmonisé de la zone euro à moyen terme.
+
+Un renchérissement de l’énergie importée augmente directement certaines dépenses et indirectement les coûts de transport et de fabrication. Si la hausse du prix de l’énergie ne se répète pas, sa contribution directe à l’inflation annuelle finit par s’effacer, même si le niveau des prix reste élevé. En revanche, des révisions répétées des salaires et des marges, facilitées par une demande soutenue et des anticipations de hausse, peuvent diffuser puis prolonger le choc. Une demande globale qui progresse plus vite que les capacités de production constitue un autre risque.
+
+Une inflation imprévue ampute particulièrement le pouvoir d’achat des ménages dont les revenus s’ajustent tard et dont les dépenses contraintes pèsent lourd. Sur une dette à taux nominal fixe, elle diminue la valeur réelle des remboursements au bénéfice du débiteur et au détriment du créancier. Mais resserrer le crédit à chaque hausse temporaire de l’énergie pèserait sur l’emploi sans créer d’énergie supplémentaire. Si les hausses se généralisent aux services et aux coûts salariaux unitaires, une politique monétaire plus restrictive peut contenir leur persistance.
+
+**Les chiffres français de mai ne suffisent pas à annoncer une reprise inflationniste durable.** La vigilance doit porter sur la diffusion des hausses, les anticipations et les tensions de capacité dans la zone euro, en distinguant le risque d’inflation du poids toujours élevé des prix déjà atteints.
+
+## Sujet 17 — Ajustement par les prix ou ajustement par les quantités ?
+
+### Q17
+
+#### Solution
+
+Quand la demande de chambres augmente à la veille d’un événement, les hôtels peuvent relever leurs tarifs, louer des chambres jusque-là vides ou refuser des clients. Le partage entre ces réponses dépend des possibilités de production et des règles de fixation des prix. Comment le même choc peut-il modifier tantôt surtout le prix, tantôt surtout la quantité échangée ?
+
+En concurrence, si la demande augmente à chaque prix, l’excès de demande au prix initial fait monter le prix. Cette hausse décourage une partie des achats et incite les producteurs à offrir davantage. À capacité hôtelière entièrement utilisée, l’offre est verticale à court terme. L’ajustement avec prix libres passe par le tarif qui ramène la demande au nombre de chambres. Avec des capacités disponibles et un coût marginal constant, l’offre peut au contraire satisfaire les réservations supplémentaires à prix presque inchangé. À long terme, la construction d’hôtels rend l’offre plus élastique si le foncier le permet.
+
+Il faut distinguer la variation de la quantité d’équilibre du rationnement. Si le prix est plafonné sous celui qui égaliserait offre et demande, des clients prêts à payer le tarif affiché ne trouvent pas de chambre. La quantité échangée est limitée par le côté court du marché. L’attente et les critères de sélection répartissent la pénurie. Des contrats nominaux, des coûts de modification des tarifs ou le souci de garder une clientèle régulière peuvent aussi ralentir une hausse de prix.
+
+Parfois, les vendeurs préfèrent volontairement limiter les quantités. Sur le marché du crédit, un taux plus élevé peut écarter les emprunteurs prudents et encourager des projets plus risqués. Si le rendement espéré de la banque diminue au-delà d’un certain taux, celle-ci peut refuser une partie des demandes au taux qu’elle choisit. C’est le mécanisme du rationnement étudié par Joseph Stiglitz et Andrew Weiss en 1981.
+
+À l’échelle macroéconomique, une baisse imprévue des débouchés, avec prix prédéterminés, produit d’abord des stocks involontaires puis une baisse de la production et des heures travaillées. La perte de revenus amplifie alors le choc initial.
+
+**Les prix et les quantités s’ajustent généralement ensemble.** Les élasticités déterminent leur partage à l’équilibre. Les rigidités et les problèmes d’information expliquent pourquoi certains projets d’échange restent insatisfaits.
+
+## Sujet 18 — La fourniture de biens et services gratuits ou quasi gratuits par les administrations publiques est-elle justifiée ?
+
+### Q18
+
+#### Solution
+
+L’éclairage d’une rue et une place en classe sont tous deux accessibles sans paiement direct dans de nombreuses communes. Pourtant, éclairer un passant supplémentaire ne prive personne de lumière, tandis qu’accueillir un élève dans une classe pleine mobilise des moyens nouveaux. Quand le prix demandé à l’usager doit-il être nul ou très inférieur au coût de production ?
+
+Un bien collectif pur est non rival et non excluable. Si chacun espère bénéficier de l’éclairage payé par ses voisins, les contributions volontaires risquent de ne pas financer un projet dont les bénéfices cumulés dépassent le coût. Le financement obligatoire résout ce problème de passager clandestin. Une fois la rue éclairée, décourager un passant par un tarif ferait perdre un bénéfice pour une économie de ressources négligeable. La décision d’éclairer une rue supplémentaire doit toutefois comparer son coût aux avantages procurés à tous.
+
+L’enseignement présente une logique différente. Les compétences acquises bénéficient à l’élève, mais aussi à ses futurs collègues et à la collectivité. Les familles ne peuvent pas toujours emprunter sur les revenus futurs de l’enfant. Externalités positives, contrainte de crédit et égalité des chances justifient alors une prise en charge publique. Un avantage externe justifie une subvention dont l’ampleur dépend de cet avantage. La gratuité complète se défend particulièrement pour garantir l’accès à un socle commun. En France, la gratuité de l’enseignement primaire public instaurée en 1881 réduit ainsi le coût direct de la scolarisation, un an avant que l’instruction ne devienne obligatoire.
+
+Il reste à financer les équipements et le personnel. Des prélèvements peuvent modifier les décisions de travail et d’investissement. À capacité limitée, l’absence de tarif peut remplacer la sélection par le revenu par une sélection selon le temps disponible, le lieu de résidence ou l’information. Dans les transports urbains, le report de l’automobile vers les transports collectifs réduit les nuisances. En heure de pointe, la surcharge des véhicules peut néanmoins rendre préférable une offre renforcée, assortie d’une tarification sociale.
+
+L’administration peut financer la prestation et en confier la production à un opérateur sous contrat. La qualité contrôlable, le coût de la surveillance et les impératifs de continuité influencent ce choix.
+
+**La gratuité à l’usage se justifie lorsque les gains d’accès et les bénéfices collectifs dépassent les coûts de financement et de saturation.** Un tarif réduit ou modulé peut mieux servir le même objectif pour un service rare dont les usages diffèrent.
+
+## Sujet 19 — Comment expliquer les inégalités de patrimoine ?
+
+### Q19
+
+#### Solution
+
+Considérons deux ménages au même revenu d’activité. Le premier possède un logement dont il a remboursé le crédit. Le second est locataire et endetté. Le patrimoine net est un stock d’actifs immobiliers, financiers et professionnels, entre autres, diminué des dettes. Pour comprendre sa dispersion, il faut reconstruire les trajectoires qui alimentent et revalorisent ce stock.
+
+Dans le modèle du cycle de vie de Modigliani et Brumberg, les ménages cherchent à répartir leur consommation au cours du temps. Ils peuvent emprunter en début de vie, épargner pendant les années d’activité puis puiser dans leurs avoirs à la retraite. Une partie des écarts à une date donnée tient donc aux âges. L’incertitude sur la durée de vie, les dépenses futures ou le souhait de transmettre peuvent cependant limiter la désépargne tardive.
+
+À âge égal, les revenus passés, leur stabilité et les dépenses contraintes déterminent la capacité d’accumulation. Un revenu élevé permet souvent d’épargner une part plus grande de ses ressources. Une période de chômage peut contraindre à liquider une épargne ou à emprunter. Les donations et successions apportent en outre un capital indépendant du travail du bénéficiaire. Une donation précoce peut fournir l’apport nécessaire à un achat immobilier, modifier l’accès au crédit et donner plus de temps à l’accumulation des rendements.
+
+Les portefeuilles eux-mêmes diffèrent. Un ménage disposant d’une réserve liquide peut immobiliser d’autres avoirs dans des placements risqués et diversifiés. Lorsque les revenus du capital sont réinvestis, les écarts de rendement net produisent des effets cumulatifs. Les prix relatifs des actifs importent aussi. Dans un exemple fictif, un logement de 200 000 euros financé avec 150 000 euros de dette représente 50 000 euros nets. Une hausse de 10 % du prix du logement, à dette inchangée, accroît ce patrimoine de 20 000 euros, soit **40 %**. Le même levier amplifie une baisse.
+
+Une comparaison entre générations doit donc distinguer prix d’achat, âge de réception des transmissions et conditions du crédit. La fiscalité des revenus du capital et des successions modifie les ressources conservées et transmises. Les droits futurs à retraite sont, eux, généralement exclus du patrimoine privé mesuré.
+
+**Les inégalités de patrimoine résultent du cumul de flux inégaux, de transmissions et de gains ou pertes sur des actifs inégalement détenus.** Un avantage initial peut en outre faciliter l’accès aux occasions d’accumulation ultérieures.
+
+## Sujet 20 — Le salaire est-il un prix comme les autres ?
+
+### Q20
+
+#### Solution
+
+Le salaire horaire exprime une somme versée en échange d’un service de travail. En ce sens, c’est un prix. Mais l’entreprise achète du temps et obtient une prestation dont l’intensité et la qualité dépendent en partie de la rémunération elle-même. Dans quelle mesure la formation du salaire et ses effets s’expliquent-ils par le modèle usuel d’un marché ?
+
+En concurrence, l’entreprise compare ce que rapporte une heure de travail supplémentaire à ce qu’elle coûte. Si le prix du bien produit est donné, la valeur de la productivité marginale est ce prix multiplié par le supplément de production. À l’optimum intérieur, elle égale le coût marginal du travail. Le salarié arbitre entre consommation et loisir en fonction du pouvoir d’achat de sa rémunération nette. Une qualification rare augmente la concurrence entre employeurs. Des horaires pénibles peuvent exiger une compensation pour attirer des candidats comparables.
+
+Cependant, le coût de changer d’emploi et l’information imparfaite donnent parfois à l’entreprise le pouvoir de proposer un salaire inférieur à la valeur du produit marginal. La négociation collective, le salaire minimum et les possibilités de retrouver un poste modifient le partage du surplus créé par la relation. Les grilles conventionnelles françaises associent en outre des minima à des classifications d’emplois.
+
+L’effort n’étant jamais entièrement spécifié dans le contrat, une baisse de salaire peut accroître les départs, détériorer la coopération et rendre le recrutement plus coûteux. L’entreprise peut préférer un salaire d’efficience, supérieur à celui qui suffirait à trouver des candidats. Une file de demandeurs d’emploi peut alors subsister sans provoquer de baisse de salaire. La productivité devient en partie une conséquence du salaire.
+
+Enfin, le salaire figure à la fois dans les coûts des entreprises et dans les revenus des ménages. Une baisse générale des salaires nominaux peut freiner la consommation si les salariés réduisent leurs achats plus que les bénéficiaires de la hausse des marges n’augmentent les leurs. Les effets sur les prix et les exportations conditionnent le résultat sur l’emploi.
+
+**Le salaire remplit des fonctions de prix, de répartition et d’incitation.** Sa capacité à équilibrer le marché du travail dépend des règles de négociation et de l’effet de la rémunération sur l’effort et les débouchés.
+
+## Sujet 21 — Qui dirige l’entreprise ?
+
+### Q21
+
+#### Solution
+
+Un actionnaire peut contribuer à révoquer un dirigeant sans pouvoir donner d’ordre à un ingénieur. Celui-ci peut de son côté écarter une technique que le dirigeant ne sait pas évaluer. « Diriger » recouvre donc plusieurs pouvoirs, de la fixation des objectifs à l’organisation du travail, en passant par le choix et le contrôle des décideurs. Comment ces pouvoirs se répartissent-ils ?
+
+Dans *The Nature of the Firm* (1937), Ronald Coase explique que négocier un contrat de marché pour chaque tâche est coûteux. Une relation d’autorité permet, dans les limites du contrat de travail, d’adapter les tâches sans renégocier chaque échange. L’entrepreneur individuel peut réunir financement, décision et contrôle. La grande société distingue davantage ces fonctions.
+
+Dans une société anonyme française à conseil d’administration, les actionnaires détiennent des titres de la société. Réunis en assemblée, ils nomment en règle générale les administrateurs, sous réserve notamment des sièges dévolus aux représentants des salariés. Le conseil détermine les orientations et contrôle leur mise en œuvre. Il nomme le directeur général, qui assure la direction opérationnelle avec ses équipes. Un actionnaire de contrôle peut peser sur la composition du conseil. Lorsque le capital est dispersé, chaque petit porteur a peu intérêt à financer une surveillance dont tous profiteraient.
+
+Cette délégation crée une relation d’agence. Les dirigeants connaissent mieux les projets que les investisseurs et peuvent rechercher le prestige d’une acquisition peu rentable. Le contrôle du conseil, l’audit et une rémunération liée aux résultats rapprochent certains intérêts. Une prime indexée sur le résultat annuel peut cependant inciter à sacrifier la recherche de long terme.
+
+Le pouvoir effectif dépend aussi des ressources indispensables. Un créancier dont dépend le refinancement peut peser sur un investissement. Les salariés détiennent des savoirs spécifiques, négocient collectivement et peuvent participer aux organes de gouvernance. Dans une société coopérative de production française, les salariés associés disposent de la majorité des droits de vote. Ils peuvent choisir leurs dirigeants tout en déléguant la gestion quotidienne.
+
+**Les dirigeants exercent l’autorité quotidienne. Les détenteurs des droits de vote contrôlent leur mandat, tandis que salariés et financeurs pèsent sur les décisions par les ressources qu’ils maîtrisent.** Pour identifier le pouvoir décisif, il faut préciser la forme de l’entreprise, la décision en jeu et les moyens d’en empêcher ou d’en imposer l’exécution.
+
+## Bilan
+
+Les 21 exposés font apparaître trois distinctions. **Une hausse de la production ne détermine pas son partage** entre territoires, travailleurs et détenteurs de patrimoine. **Un équilibre ne suffit pas à établir l’efficacité ou l’équité** d’une organisation économique. **L’effet d’une politique se mesure par comparaison avec une situation sans intervention**, en tenant compte des changements de comportement. Ces distinctions éclairent aussi bien l’intégration européenne que le salaire minimum, l’encadrement des loyers et l’ajustement budgétaire.
