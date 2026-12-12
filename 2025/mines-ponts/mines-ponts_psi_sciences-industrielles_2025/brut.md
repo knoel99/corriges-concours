@@ -4,46 +4,51 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Le SmarGon positionne et oriente un échantillon cristallin dans un faisceau de rayons X. L'épreuve étudie deux des six coordonnées de positionnement : l'abscisse $x_E$ et l'angle $\theta$. Deux actionneurs linéaires commandent ces coordonnées par l'intermédiaire d'un mécanisme parallèle.
 
-Les 33 questions portent sur l'architecture, le dimensionnement en course et en effort, puis la dynamique des actionneurs piézo-électriques dans les modes « scan » et « stick-slip ». On note les positions des coulisseaux $\lambda_2,\lambda_4$ et la longueur de bielle $l_3$. Les figures, le diagramme des exigences et le document-réponse ne sont pas lisibles dans l'extrait ; les résultats calculables sont distingués des lectures graphiques manquantes.
+Les 33 questions portent sur l'architecture, le dimensionnement en course et en effort, puis la dynamique des actionneurs piézo-électriques dans les modes « scan » et « stick-slip ». On note les positions des coulisseaux $\lambda_2,\lambda_4$ et la longueur de bielle $l_3$.
 
 ## 2. Modélisation des chaînes fonctionnelles
 
 ### Q1
 #### Solution
 
-**Alimenter** en énergie électrique → **distribuer/moduler** la tension suivant l'ordre de commande → **convertir** l'énergie électrique en énergie mécanique par effet piézo-électrique inverse → **transmettre et adapter** le déplacement linéaire par les coulisseaux et la structure parallèle → **orienter** le porte-échantillon.
+D'après l'annexe 2, la chaîne reçoit la puissance électrique du secteur (230 V, 50 Hz) et les ordres de l'organe de commande.
 
-Les grandeurs de puissance sont la tension et le courant côté électrique, la force et la vitesse côté actionneur, le couple et la vitesse angulaire pour la composante de rotation en sortie. L'angle dépend du déplacement **différentiel** des coulisseaux. Les désignations exactes des constituants de l'annexe 2 ne sont pas accessibles.
+1. **Distribuer** la puissance électrique par la carte de conditionnement.
+2. **Convertir** la puissance distribuée en puissance mécanique de translation par les deux actionneurs piézo-électriques.
+3. **Transmettre** cette puissance par la structure terminale à barres pour obtenir la puissance mécanique de rotation de l'axe étudié.
+4. **Agir** sur l'échantillon par son support. En sortie, l'échantillon est orienté à l'angle demandé.
+
+Les grandeurs de puissance sont la tension et le courant côté électrique, la force et la vitesse côté actionneur, le couple et la vitesse angulaire pour la composante de rotation en sortie. L'angle dépend du déplacement **différentiel** des coulisseaux.
 
 ## 3. Validation de la structure parallèle
 
 ### Q2
 #### Solution
 
-Le graphe correspondant à la boucle décrite par les données géométriques est le suivant, avec les articulations modélisées par des pivots :
+Le graphe de la figure 4 comporte **cinq solides et sept liaisons**.
 
-| Solides | Liaison | Caractéristique |
-|---|---|---|
-| 1–2 | Glissière | Direction $\vec x$ ; $A$ se déplace à l'ordonnée $e$ |
-| 2–3 | Pivot | Axe $(A,\vec z)$ |
-| 3–5 | Pivot | Axe $(B,\vec z)$ |
-| 5–4 | Pivot | Axe $(C,\vec z)$ |
-| 4–1 | Glissière | Direction $\vec x$ ; $C$ se déplace sur $(O,\vec x)$ |
+- **1–2** — Glissière de direction $\vec x$. Le point $A$ se déplace sur la droite $y=e$.
+- **2–3** — Pivot d'axe $(A,\vec z)$.
+- **3–5** — Deux liaisons sphériques (rotules) en parallèle de centres $B_1$ et $B_2$, avec $(B_1B_2)$ parallèle à $\vec z$.
+- **5–4** — Deux liaisons sphériques en parallèle de centres $C_1$ et $C_2$, avec $(C_1C_2)$ parallèle à $\vec z$.
+- **4–1** — Glissière de direction $\vec x$. Le point $C$ se déplace sur $(O,\vec x)$.
 
-**Boucle : $1-2-3-5-4-1$.** Le détail d'éventuelles liaisons supplémentaires ou dédoublées sur le modèle 3D de la figure 4 n'est pas restitué par le texte.
+Chaque paire de sphériques impose la coïncidence de deux points distincts et ne laisse libre que la rotation autour de leur droite. C'est ce qui donne les pivots équivalents en $B$ et $C$ de la figure 5.
 
 ### Q3
 #### Solution
 
-Pour le graphe de Q2, il y a quatre solides mobiles, cinq liaisons à un degré de liberté et deux mobilités indépendantes en configuration régulière, sans mobilité interne. En comptage **spatial**, chaque liaison impose cinq contraintes scalaires. Le degré d'hyperstatisme est alors
+Les quatre solides mobiles ont deux mobilités utiles en configuration régulière. Les deux translations fixent la configuration de la boucle à la branche d'assemblage près, sans mobilité interne. En comptage spatial, les deux glissières et le pivot fournissent chacun cinq inconnues statiques, les quatre sphériques chacune trois. On dispose de six équations d'équilibre par solide mobile.
 
-$$\boxed{h=5\times 5-6\times 4+2=3.}$$
+$$\boxed{h=(3\times5+4\times3)-6\times4+2=5.}$$
 
-Ce nombre est celui du modèle à deux glissières et trois pivots simples. Le comptage plan de la même boucle donnerait $h_{\rm plan}=5\times 2-3\times 4+2=0$ ; ce n'est pas le comptage demandé pour la figure 4.
+Remplacer chaque paire de sphériques par un pivot ferait perdre une inconnue par paire et donnerait $h=3$ pour le modèle simplifié.
 
 ### Q4
 #### Solution
@@ -60,24 +65,30 @@ Les contraintes redondantes permettent de reprendre une charge par plusieurs che
 Posons $g(\theta)=\overrightarrow{CE}\cdot\vec x$, $v(\theta)=\overrightarrow{CE}\cdot\vec y$ et notons $\delta(\theta)$ la valeur de $\Delta\lambda=\lambda_4-\lambda_2$ sur la branche de fonctionnement. On a $x_E=\lambda_4+g(\theta)$ et $g'(\theta)=-v(\theta)$.
 
 - **Mouvement 1 : les deux actionneurs avancent de la même quantité.** À angle fixé, $g$ et $\delta$ sont constants, d'où $\dot\lambda_2=\dot\lambda_4=\dot x_E>0$.
-- **Mouvement 2 :** à $x_E$ fixé et pour $\dot\theta>0$, les cases à cocher sont données par les signes suivants :
+- **Mouvement 2.** À $x_E$ fixé et pour $\dot\theta>0$, on obtient
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \dot\lambda_4&=v(\theta)\dot\theta,\\
 \dot\lambda_2&=\big[v(\theta)-\delta'(\theta)\big]\dot\theta .
-\end{aligned}$$
+\end{aligned}
+$$
 
-La fermeture de Q6 donne $\delta'=Y-X\tan\alpha$, où $X,Y$ sont les composantes de $\overrightarrow{CB}$ dans la base fixe. Le signe des deux angles ne suffit pas à déterminer les deux cases : il manque notamment la position de $E$ par rapport à $C$ sur la figure 5.
+Sur la figure 5, $E$ est à la hauteur de $C$, donc $v=0$ à cet instant.
+
+La fermeture de Q6 donne $\delta'=Y-X\tan\alpha>0$, car les deux composantes $X,Y$ de $\overrightarrow{CB}$ sont positives et $\tan\alpha<0$. Il faut cocher **$\dot\lambda_2<0$ et $\dot\lambda_4=0$** dans la position dessinée.
 
 ### Q6
 #### Solution
 
 On écrit $\overrightarrow{OA}+\overrightarrow{AB}=\overrightarrow{OC}+\overrightarrow{CB}$. En posant
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 X&=b\cos\theta-c\sin\theta,\\
 Y&=b\sin\theta+c\cos\theta,
-\end{aligned}$$
+\end{aligned}
+$$
 
 les projections sont $l_3\cos\alpha=\Delta\lambda+X$ et $l_3\sin\alpha=Y-e$. La somme des carrés donne
 
@@ -92,14 +103,33 @@ $$\boxed{B_1(\theta)=b^2+c^2+e^2-l_3^2-2e(b\sin\theta+c\cos\theta).}$$
 ### Q7
 #### Solution
 
-Sur la branche de la figure 6, on relève $\delta(\theta)$ dans la plage angulaire exigée. Les positions à atteindre sont
+L'exigence 1.2.3 impose une translation de $9\ \mathrm{cm}=90\ \mathrm{mm}$ et une orientation de $-90^\circ$ à $0^\circ$. Sur la figure 6, $\Delta\lambda$ passe de $50$ à environ $88\ \mathrm{mm}$, soit une variation de **38 mm**. La translation seule élimine les SLC 17 et SLC 24.
 
-$$\begin{aligned}
+En attribuant le débattement angulaire à 2, comme en Q5, et en négligeant la variation de la projection $g$ pour ce dimensionnement, les courses cumulées sont
+
+$$
+\begin{aligned}
+L_4&\simeq90\ \mathrm{mm},\\
+L_2&\simeq[90+(88-50)]\ \mathrm{mm}=128\ \mathrm{mm}.
+\end{aligned}
+$$
+
+Les **CLS 32, CLS 52 et CLS 92** conviennent pour 4. Pour 2, **seul le CLS 92** (160 mm) couvre 128 mm, le CLS 52 étant limité à 123 mm. On retient donc **le CLS 92** pour équiper les deux axes à l'identique.
+
+Cette estimation suppose $g$ constant. Les positions exactes sont
+
+$$
+\begin{aligned}
 \lambda_4&=x_E-g(\theta),\\
 \lambda_2&=x_E-g(\theta)-\delta(\theta).
-\end{aligned}$$
+\end{aligned}
+$$
 
-Sur le domaine exigé, on calcule pour chaque axe la course $L_i=\max\lambda_i-\min\lambda_i$. Pour équiper les deux axes d'une même référence, il faut **une course catalogue au moins égale à $\max(L_2,L_4)$**. Les références par course croissante sont SLC 17 (12 mm), SLC 24 (54 mm), CLS 32 (102 mm), CLS 52 (123 mm) et CLS 92 (160 mm). On conserve la première qui atteint la course requise et toutes les suivantes. Ni les bornes du domaine de l'annexe 1 ni les abscisses de la figure 6 ne sont lisibles : la liste ne peut être filtrée numériquement.
+Pour couvrir toutes les combinaisons des deux plages, il faut ajouter à $90\ \mathrm{mm}$ l'étendue de $g$ pour 4 et celle de $g+\delta$ pour 2.
+
+Si, comme le suggère la figure 5, $\overrightarrow{CE}$ est plus proche de $\vec x_5$ que de $\vec y_5$, alors $g(0)\geq g(-\pi/2)$. En combinant les extrêmes de translation et d'orientation, il faut donc au moins $(90+38)\ \mathrm{mm}=128\ \mathrm{mm}$ de course sur 2.
+
+La cote de $E$ sur 5 n'est pas donnée. La validation exacte du CLS 92 sur tout le domaine suppose que ces deux étendues restent inférieures ou égales à $160-90=70\ \mathrm{mm}$.
 
 ### 4.2. Choix d'un actionneur validant l'exigence 1.1 « Maintenir en position »
 
@@ -117,7 +147,11 @@ Isolons 5 et écrivons le **théorème du moment statique en $C$, projeté sur $
 
 $$D=c\cos(\theta-\alpha)+b\sin(\theta-\alpha).$$
 
-Le moment de la force en $B$ vaut $X_{53}D$ ; celui du poids vaut $-P(d\cos\theta-\tfrac c2\sin\theta)$. Hors singularité, leur somme nulle donne
+Le moment de l'effort en $B$ se calcule par $X_{53}(Y\cos\alpha-X\sin\alpha)=X_{53}D$. En ajoutant celui du poids, l'équation scalaire s'écrit
+
+$$X_{53}D-P\left(d\cos\theta-\tfrac c2\sin\theta\right)=0.$$
+
+Hors singularité, on obtient
 
 $$\boxed{X_{53}=P\,\frac{d\cos\theta-\tfrac c2\sin\theta}{c\cos(\theta-\alpha)+b\sin(\theta-\alpha)}.}$$
 
@@ -133,13 +167,16 @@ Les constantes sont **$A_2=-d$ et $B_2=c/2$**. Il s'agit de l'effort algébrique
 ### Q11
 #### Solution
 
-Il faut relever sur la plage utilisée de la figure 7 **$F_*=\max |F|$**, puis conserver les références telles que $F_{\rm catalogue}\ge F_*$. Les plafonds sont respectivement :
+La figure 7 donne des efforts négatifs. Vers $\Delta\lambda\simeq68\ \mathrm{mm}$, le minimum est voisin de $-6{,}4\ \mathrm N$. Il faut donc une capacité au moins égale à **$F_*=\max |F|\simeq6{,}4\ \mathrm N$**.
 
-| Référence | SLC 17 | SLC 24 | CLS 32 | CLS 52 | CLS 92 |
-|---|---:|---:|---:|---:|---:|
-| Force (N) | 3,5 | 5,5 | 7 | 10,5 | 16 |
+$$
+\begin{array}{c|ccccc}
+\text{Référence} &\text{SLC 17}&\text{SLC 24}&\text{CLS 32}&\text{CLS 52}&\text{CLS 92}\\ \hline
+\text{Force (N)} &3{,}5&5{,}5&7&10{,}5&16
+\end{array}
+$$
 
-Pour valider à la fois course et maintien, on prend l'intersection avec la sélection de Q7. Aucune valeur de $F_*$ n'est lisible dans l'extrait.
+Les **CLS 32, CLS 52 et CLS 92** vérifient le critère d'effort de l'exigence 1.1. Le **CLS 92** retenu en Q7 convient donc aussi pour le maintien.
 
 ## 5. Validation des exigences de stabilité et de précision
 
@@ -154,12 +191,14 @@ L'actionneur est modélisé par une conversion électro-mécanique couplée à u
 
 La symétrie par rapport au plan $(G_5,\vec x_5,\vec y_5)$ annule les produits d'inertie contenant une seule fois la coordonnée suivant $\vec z$. Ainsi **$D_5=E_5=0$**, sans condition de nullité sur $F_5$ :
 
-$$I(G_5,5)=
+$$
+I(G_5,5)=
 \begin{pmatrix}
 A_5&-F_5&0\\
 -F_5&B_5&0\\
 0&0&C_5
-\end{pmatrix}_{(\vec x_5,\vec y_5,\vec z)}.$$
+\end{pmatrix}_{(\vec x_5,\vec y_5,\vec z)}.
+$$
 
 ### Q13
 #### Solution
@@ -181,7 +220,11 @@ En dérivant la fermeture de Q6 sur une branche régulière, on obtient $d\Delta
 
 $$\boxed{K_c=\frac{1}{c-b\tan\alpha_0}.}$$
 
-Si $\Delta\lambda=0$ à $\theta=0$ dans les coordonnées géométriques elles-mêmes, les deux projections de Q6 donnent $b\tan\alpha_0=c-e$ et **$K_c=1/e$**. Sinon la loi linéarisée porte sur les écarts au point de fonctionnement. L'échelle de la figure 6 manque pour l'application numérique.
+Sur la figure 6, la tangente passe approximativement par $(88\ \mathrm{mm},0)$ et $(68\ \mathrm{mm},-0{,}62\ \mathrm{rad})$. Le triangle de pente donne
+
+$$\boxed{K_c\simeq\frac{0{,}62}{20}\ \mathrm{rad\,mm^{-1}}\simeq31\ \mathrm{rad\,m^{-1}}.}$$
+
+La loi locale est $\theta\simeq K_c(\Delta\lambda-\Delta\lambda_0)$ avec $\Delta\lambda_0\simeq88\ \mathrm{mm}$. Dans la relation linéarisée de l'énoncé, l'entrée désigne donc l'écart à ce point de fonctionnement.
 
 ### Q15
 #### Solution
@@ -199,11 +242,11 @@ $$\boxed{M_{\rm eq}=m_2+\left[C_5+m_5\left(d^2+\frac{c^2}{4}\right)\right]K_c^2.
 ### Q16
 #### Solution
 
-La figure 8 n'étant pas lisible, explicitons la topologie électrique utilisée : résistance série $R$ alimentant une capacité $C_p$ en parallèle avec le port électro-mécanique de tension $e$. Pour ce montage, le courant dans $R$ vaut $C_p\dot e+i_M$. Avec $e=F/k_i$ et $i_M=k_i\dot\lambda$, la loi des mailles donne
+Sur la figure 8, la capacité $C$ est en parallèle avec le port de tension $e$. La loi des nœuds donne $i_R=C\dot e+i_M$ et la loi des mailles $u_m=e+Ri_R$. Avec $e=F/k_i$ et $i_M=k_i\dot\lambda$, il vient
 
-$$\boxed{u_m=\frac{1}{k_i}F+\frac{RC_p}{k_i}\dot F+Rk_i\dot\lambda.}$$
+$$\boxed{u_m=\frac{1}{k_i}F+\frac{RC}{k_i}\dot F+Rk_i\dot\lambda.}$$
 
-Les coefficients dans l'ordre $F,\dot F,\dot\lambda$ sont **$a_0=1/k_i$, $a_1=RC_p/k_i$, $a_2=Rk_i$**. Leur identification aux composants précis est conditionnée par le schéma électrique ; la suite peut s'écrire directement avec les $a_j$.
+Les coefficients dans l'ordre $F,\dot F,\dot\lambda$ sont **$a_0=1/k_i$, $a_1=RC/k_i$, $a_2=Rk_i$**.
 
 ### Q17
 #### Solution
@@ -212,52 +255,48 @@ Les coefficients dans l'ordre $F,\dot F,\dot\lambda$ sont **$a_0=1/k_i$, $a_1=RC
 
 $$(a_0+a_1p)F(p)=U_m(p)-a_2p\Lambda(p).$$
 
-Les deux blocs électriques sont donc, **par leur fonction** :
+Le document-réponse prend le retour sur la vitesse $V(p)=p\Lambda(p)$.
 
-- de la tension corrigée vers la force : $1/(a_0+a_1p)$ ;
-- en retour négatif de la position vers le sommateur de tension : $a_2p$, ou $a_2$ si le retour part de la vitesse.
-
-Les numéros des cases ne sont pas localisables sans le document-réponse.
+- **Bloc 1** en voie directe, de la tension corrigée à la force, $1/(a_0+a_1p)=k_i/(1+RCp)$.
+- **Bloc 2** en retour négatif de vitesse, $a_2=Rk_i$.
 
 ### Q18
 #### Solution
 
-On isole la masse équivalente et on applique le **théorème de la résultante dynamique suivant l'axe du mouvement**, dans le référentiel galiléen. Les trois forces algébriques sont $F$, $-k\lambda$ et $-h\dot\lambda$. Ainsi
+On isole la masse équivalente et on applique le **théorème de la résultante dynamique suivant l'axe du mouvement**, dans le référentiel galiléen. Le poids et la réaction de la glissière parfaite ont une projection nulle sur cet axe horizontal. Restent l'effort moteur $F$, celui du ressort $-k\lambda$ et celui de l'amortisseur $-\eta\dot\lambda$.
 
-$$\boxed{M_{\rm eq}\ddot\lambda+h\dot\lambda+k\lambda=F.}$$
+$$\boxed{M_{\rm eq}\ddot\lambda+\eta\dot\lambda+k\lambda=F.}$$
 
 ### Q19
 #### Solution
 
-Une réalisation à trois blocs, avec retour de position, est la suivante :
+Avec $V=p\Lambda$, le bilan s'écrit $M_{\rm eq}pV=F-(\eta+k/p)V$. D'où les trois blocs du document-réponse.
 
-| Entrée → sortie | Transfert | Raccordement |
-|---|---:|---|
-| Force nette → $\Lambda$ | $1/(M_{\rm eq}p^2)$ | Voie directe |
-| $\Lambda$ → effort de rappel à retrancher | $k$ | Retour négatif |
-| $\Lambda$ → effort visqueux à retrancher | $hp$ | Retour négatif |
-
-Si le schéma fait apparaître la vitesse, le premier bloc se décompose en $1/(M_{\rm eq}p)$ puis $1/p$, et le retour visqueux depuis la vitesse est $h$. Ces transferts déterminent les cases par leurs signaux d'entrée et de sortie, à défaut de leur numérotation sur le document-réponse.
+- **Bloc 3** — La vitesse donne l'effort à retrancher par le transfert $\eta+k/p$.
+- **Bloc 4** — La force nette donne la vitesse par le transfert $1/(M_{\rm eq}p)$.
+- **Bloc 5** — La vitesse donne le déplacement par l'intégrateur $1/p$.
 
 ### Q20
 #### Solution
 
-Posons $M=M_{\rm eq}$. En substituant $F(p)=(Mp^2+hp+k)\Lambda(p)$ dans l'équation électrique, on obtient le dénominateur $(a_0+a_1p)(Mp^2+hp+k)+a_2p$. Après division par $a_0k$,
+Posons $M=M_{\rm eq}$. En substituant $F(p)=(Mp^2+\eta p+k)\Lambda(p)$ dans l'équation électrique, on obtient le dénominateur $(a_0+a_1p)(Mp^2+\eta p+k)+a_2p$. Après division par $a_0k$,
 
-$$\boxed{H(p)=\frac{\dfrac{1}{a_0k}}{1+\dfrac{a_0h+a_1k+a_2}{a_0k}p+\dfrac{a_0M+a_1h}{a_0k}p^2+\dfrac{a_1M}{a_0k}p^3}.}$$
+$$\boxed{H(p)=\frac{\dfrac{1}{a_0k}}{1+\dfrac{a_0\eta+a_1k+a_2}{a_0k}p+\dfrac{a_0M+a_1\eta}{a_0k}p^2+\dfrac{a_1M}{a_0k}p^3}.}$$
 
 Le gain statique est $H_0=k_i/k$ pour le modèle de Q16.
 
 ### Q21
 #### Solution
 
-Les coordonnées de la figure 9 ne sont pas lisibles. Elles se **reconstituent approximativement** avec les paramètres numériques donnés en 5.5 : $\tau=0{,}3$ ms, $\xi=0{,}08$ et $\omega_0=2\times10^4\ \mathrm{rad\,s^{-1}}$. Les pôles du facteur réel et du facteur quadratique sont alors
+On lit sur les axes réel et imaginaire de la figure 9, à la précision du graphique,
 
-$$\begin{aligned}
-p_1&=-1/\tau\simeq-3{,}3\times10^3\ \mathrm{s^{-1}},\\
-p_{2,3}&=-\xi\omega_0\pm j\omega_0\sqrt{1-\xi^2}
-\simeq(-1{,}6\pm j\,19{,}9)\times10^3\ \mathrm{s^{-1}}.
-\end{aligned}$$
+$$
+\begin{aligned}
+p_1&\simeq-3{,}43\times10^3\ \mathrm{s^{-1}},\\
+p_2&\simeq(-1{,}48+j\,1{,}94)\times10^3\ \mathrm{s^{-1}},\\
+p_3&\simeq(-1{,}48-j\,1{,}94)\times10^3\ \mathrm{s^{-1}}.
+\end{aligned}
+$$
 
 **Toutes les parties réelles sont strictement négatives : le modèle est asymptotiquement stable. L'exigence de stabilité 1.2.4 est vérifiée.**
 
@@ -272,16 +311,18 @@ $$\boxed{H(p)=\frac{H_0}{(1+\tau p)\left(1+\dfrac{2\xi}{\omega_0}p+\dfrac{p^2}{\
 
 Par identification des coefficients :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \tau&=-1/p_1,\\
 \omega_0&=\sqrt{p_2p_3}=|p_2|,\\
 \xi&=-\frac{p_2+p_3}{2\sqrt{p_2p_3}}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 ### Q23
 #### Solution
 
-Il n'y a pas de zéro permettant une compensation. Les temps de décroissance du mode réel et de la paire complexe sont respectivement $0{,}30$ ms et $1/(\xi\omega_0)\simeq0{,}63$ ms. Ils ne sont pas nettement séparés. De plus, à $\omega_0$, le module du facteur du premier ordre est $1/\sqrt{1+(\tau\omega_0)^2}=1/\sqrt{37}$, loin de 1. **Pas de réduction d'ordre justifiée pour décrire à la fois le transitoire et la résonance.** Une approximation de basse fréquence ne vaudrait que sur une bande restreinte.
+Il n'y a pas de zéro permettant une compensation. D'après la figure 9, les temps de décroissance du mode réel et de la paire complexe valent respectivement $1/|p_1|\simeq0{,}29\ \mathrm{ms}$ et $1/|\Re(p_2)|\simeq0{,}68\ \mathrm{ms}$. Leur rapport est de l'ordre de deux. **Aucun mode n'est assez rapide devant l'autre pour justifier une réduction d'ordre sur le transitoire.** Une approximation de basse fréquence ne vaudrait que sur une bande restreinte.
 
 ### Q24
 #### Solution
@@ -304,15 +345,47 @@ $$|\lambda_{\rm fin}|=\frac{4\times10}{16}\ \mu\mathrm m=2{,}5\ \mu\mathrm m.$$
 ### Q26
 #### Solution
 
-On utilise désormais $H_0=0{,}3\ \mu\mathrm m\,\mathrm V^{-1}$. Les cassures sont $\omega_1=1/\tau\simeq3{,}3\times10^3\ \mathrm{rad\,s^{-1}}$ et $\omega_0=2{,}0\times10^4\ \mathrm{rad\,s^{-1}}$. Avec $1\ \mu\mathrm m\,\mathrm V^{-1}$ comme référence, le niveau initial est $G_0=20\log_{10}(0{,}3)\simeq-10{,}5$ dB.
+On utilise désormais les valeurs imposées en 5.5. Elles diffèrent de celles déduites de la figure 9. Les cassures sont $\omega_1=1/\tau\simeq3{,}3\times10^3\ \mathrm{rad\,s^{-1}}$ et $\omega_0=2{,}0\times10^4\ \mathrm{rad\,s^{-1}}$.
 
-| Intervalle | Gain asymptotique (dB) | Pente (dB/décade) | Phase, asymptotes en paliers |
-|---|---|---:|---:|
-| $\omega<\omega_1$ | $G_0$ | 0 | $0^\circ$ |
-| $\omega_1<\omega<\omega_0$ | $G_0-20\log_{10}(\omega/\omega_1)$ | $-20$ | $-90^\circ$ |
-| $\omega>\omega_0$ | $G_0-20\log_{10}(\omega_0/\omega_1)-60\log_{10}(\omega/\omega_0)$ | $-60$ | $-270^\circ$ |
+Avec $H_0=0{,}3\ \mu\mathrm m\,\mathrm V^{-1}$ et $1\ \mu\mathrm m\,\mathrm V^{-1}$ comme référence, le niveau initial est $G_0=20\log_{10}(0{,}3)\simeq-10{,}5$ dB.
 
-À la deuxième cassure, le **gain asymptotique** vaut environ $-26$ dB, et non le gain réel à la résonance. Pour un tracé de phase par rampes conventionnelles, additionner la transition de $-90^\circ$ de $0{,}1\omega_1$ à $10\omega_1$ et celle de $-180^\circ$ de $0{,}1\omega_0$ à $10\omega_0$.
+- Avant $\omega_1$, le gain est constant à $G_0$. La phase vaut $0^\circ$.
+- De $\omega_1$ à $\omega_0$, le gain vaut $G_0-20\log_{10}(\omega/\omega_1)$. La phase vaut $-90^\circ$.
+- Après $\omega_0$, le gain vaut $G_0-20\log_{10}(\omega_0/\omega_1)-60\log_{10}(\omega/\omega_0)$. La phase vaut $-270^\circ$.
+
+À la deuxième cassure, le **gain asymptotique** vaut environ $-26$ dB, et non le gain réel à la résonance.
+
+Les deux diagrammes partagent le même axe logarithmique de pulsation.
+
+```text
+  Gain (dB)
+  −10,5 ────────●   0 dB/décade
+                  · · · ·   −20 dB/décade
+    −26                   · ●
+                              ╲
+                                ╲
+                                  ╲   −60 dB/décade
+                                    ╲
+    −68                               ●
+                                        ╲
+                                          ╲
+                                            ╲
+                                              ╲
+                                                ╲
+                                                  ╲
+                                                    ╲
+   −128                                               ●
+
+  Phase (°)
+      0 ────────┐
+    −90         └───────────┐
+                            │
+   −270                     └─────────────────────────
+        ┬───────┬──────┬────┬─────────┬───────────────┬─→ ω (rad/s)
+        10³     ω₁    10⁴   ω₀       10⁵             10⁶
+```
+
+Pour un tracé de phase par rampes conventionnelles, additionner la transition de $-90^\circ$ de $0{,}1\omega_1$ à $10\omega_1$ et celle de $-180^\circ$ de $0{,}1\omega_0$ à $10\omega_0$.
 
 ### Q27
 #### Solution
@@ -321,11 +394,11 @@ Avec $r=\omega/\omega_0$, le module est
 
 $$|H(j\omega)|=\frac{H_0}{\sqrt{1+(\tau\omega)^2}\sqrt{(1-r^2)^2+4\xi^2r^2}}.$$
 
-Dans la plage étudiée, son maximum se trouve tout près de $\omega_0$ (minimisation du dénominateur : $r\simeq0{,}987$). On obtient **$\omega_R\simeq2{,}0\times10^4\ \mathrm{rad\,s^{-1}}$**, avec un gain d'environ $-10$ dB, soit $0{,}31\ \mu\mathrm m\,\mathrm V^{-1}$. Pour une excitation harmonique d'amplitude $U_0$,
+Le sommet de la figure 12 est juste avant $2$ sur l'axe gradué en $10^4\ \mathrm{rad\,s^{-1}}$. On lit **$\omega_R\simeq1{,}97\times10^4\ \mathrm{rad\,s^{-1}}$** et un gain d'environ $-10{,}1$ dB, soit $0{,}31\ \mu\mathrm m\,\mathrm V^{-1}$. Pour une excitation harmonique d'amplitude $U_0=10\ \mathrm V$,
 
 $$\boxed{\widehat\lambda_R=U_0|H(j\omega_R)|\simeq3{,}1\ \mu\mathrm m.}$$
 
-C'est l'amplitude au sens du diagramme de Bode. Pour une tension non sinusoïdale, le gain à $\omega_R$ s'applique à la composante de Fourier à $\omega_R$, pas à toute la forme d'onde.
+C'est l'amplitude au sens du diagramme de Bode. Pour la dent de scie de la figure 11, la projection de $U_0t/T$ sur la fondamentale donne un coefficient en cosinus nul et un coefficient en sinus $\frac{2}{T}\int_0^T (U_0t/T)\sin(2\pi t/T)\,\mathrm dt=-U_0/\pi$. La composante du déplacement à $\omega_R$ a donc pour amplitude $U_0|H(j\omega_R)|/\pi\simeq1{,}0\ \mu\mathrm m$. La crête du signal complet dépend aussi de la moyenne et des autres harmoniques.
 
 ### Q28
 #### Solution
@@ -337,7 +410,11 @@ $$\boxed{\frac{\widehat\lambda_R}{\widehat\lambda_{10^4}}\simeq10^{8/20}\simeq2{
 ### Q29
 #### Solution
 
-**Piloter à la résonance maximise la sensibilité dans la plage étudiée**, à une fréquence $f_R=\omega_R/(2\pi)\simeq3{,}1$ kHz. La pulsation est supérieure à $10^4\ \mathrm{rad\,s^{-1}}$ et le gain en amplitude est d'un facteur voisin de 2,5 par rapport au bas de la plage. Ces résultats justifient le choix annoncé pour le mode d'approche. Le libellé chiffré de 1.2.2 d n'étant pas lisible, on ne peut pas attester une marge par rapport à un seuil contractuel absent.
+À la résonance, la pulsation dépasse $10^4\ \mathrm{rad\,s^{-1}}$ et la sensibilité vaut environ $0{,}31\ \mu\mathrm m\,\mathrm V^{-1}$. Pour vérifier le seuil strict sans erreur d'arrondi, on peut minorer le maximum par le module à $\omega_0$.
+
+$$|H(j\omega_R)|\geq |H(j\omega_0)|=\frac{0{,}3}{0{,}16\sqrt{37}}\ \mu\mathrm m\,\mathrm V^{-1}.$$
+
+Comme $0{,}16\sqrt{37}<1$, la sensibilité dépasse $0{,}3\ \mu\mathrm m\,\mathrm V^{-1}$. **L'exigence 1.2.2 d est vérifiée au point de pilotage choisi**, sans l'être sur toute la plage de hautes fréquences.
 
 ## 6. Synthèse : validation des performances en précision et en rapidité
 
@@ -346,7 +423,7 @@ $$\boxed{\frac{\widehat\lambda_R}{\widehat\lambda_{10^4}}\simeq10^{8/20}\simeq2{
 ### Q30
 #### Solution
 
-**Stick :** pendant l'avance lente, le coulisseau adhère à l'actionneur et est entraîné ; c'est la partie d'avance commune du cycle. **Slip :** lors du retour rapide, l'accélération nécessaire à l'entraînement devient trop forte ; il y a glissement relatif et le coulisseau ne reproduit pas le retour complet. Ces deux plages sont à reporter sur chaque période ; leurs bornes temporelles ne sont pas lisibles.
+Sur la figure 13, les montées de $\theta$ à vitesse positive correspondent au **stick** (avance par adhérence). Les paliers à vitesse nulle correspondent au **slip** (retrait de l'actionneur en glissant sous le coulisseau). Par exemple, on repère le **stick de 2,47 à 2,63 ms**, puis le **slip de 2,63 à 2,79 ms** environ. Le motif se répète à chaque période.
 
 ### Q31
 #### Solution
@@ -355,31 +432,29 @@ On prend deux points de la courbe de position au même endroit du cycle, sépar�
 
 $$\boxed{\overline{\dot\theta}=\frac{\theta(t+nT)-\theta(t)}{nT}.}$$
 
-Pour le pilotage à la résonance, $T\simeq0{,}32$ ms. Il faut comparer la valeur absolue de cette pente, en degrés par seconde, à la vitesse exigée, et non utiliser le pic de vitesse d'une phase isolée. L'incrément angulaire de la figure 13 et le seuil de 1.2.2 a manquent.
+Pour le pilotage à la résonance, $T\simeq0{,}32\ \mathrm{ms}$. Sur les deux derniers paliers de la figure 13, on lit environ $0{,}0421^\circ$ à $2{,}65\ \mathrm{ms}$ puis $0{,}0484^\circ$ à $2{,}97\ \mathrm{ms}$.
+
+$$\overline{\dot\theta}\simeq\frac{0{,}0484-0{,}0421}{0{,}32\times10^{-3}}\ {}^\circ\,\mathrm{s^{-1}}\simeq20^\circ\,\mathrm{s^{-1}}.$$
+
+**La vitesse moyenne en régime établi est compatible avec les $20^\circ\,\mathrm{s^{-1}}$ de l'exigence 1.2.2 a**, à la précision du graphique.
 
 ### Seconde phase : mode « scan »
 
 ### Q32
 #### Solution
 
-Le plateau se déduit de $\theta_{\rm fin}-\theta(0)=K_c\,\delta(\Delta\lambda)_{\rm fin}$, où $\delta(\Delta\lambda)$ désigne ici la **variation** de la différence des positions. Pour un seul coulisseau commandé,
+Sur la figure 14, l'ordonnée est en degrés avec un facteur $10^{-6}$. L'angle part de zéro et tend vers **$\theta_{\rm fin}\simeq6\times10^{-6}\,{}^\circ$**. On trace les deux horizontales à $5{,}7\times10^{-6}\,{}^\circ$ et $6{,}3\times10^{-6}\,{}^\circ$.
 
-$$\boxed{|\theta_{\rm fin}-\theta(0)|=|K_c|H_0U_0.}$$
-
-La variation de longueur vaut $2{,}5\ \mu\mathrm m$ avec les données de Q25 ou $3\ \mu\mathrm m$ avec le gain arrondi de 5.5. L'angle en degrés nécessite la valeur de $K_c$ et la conversion des radians en degrés.
-
-Tracer le plateau et ses deux parallèles à $\pm5\,\%$ de l'amplitude de l'échelon de sortie. **Le temps de réponse est la date de la dernière entrée dans cette bande**, comptée depuis l'échelon. À défaut de lecture de la figure 14, le modèle de 5.5 suivi du gain constant $K_c$ donne **$t_{5\%}\simeq1{,}1$ ms** : pour $s=t/(1\ \mathrm{ms})$, son écart au plateau, normalisé par la variation finale, est approximativement
-
-$$\varepsilon(s)=0{,}999e^{-3{,}333s}
-+e^{-1{,}6s}\big[0{,}0011\cos(19{,}94s)+0{,}167\sin(19{,}94s)\big].$$
-
-Le dernier passage par $+0{,}05$ se situe entre $1{,}06$ et $1{,}07$ ms. C'est une estimation avec les paramètres arrondis, pas une lecture du chronogramme.
+Après le creux vers $1{,}04\ \mathrm{ms}$, la courbe franchit la borne basse pour la dernière fois. La projection de cette intersection sur l'axe des temps donne **$t_{5\%}\simeq1{,}1\ \mathrm{ms}$**.
 
 ### Q33
 #### Solution
 
-Les deux tests sont **$|\theta_{\rm fin}-\theta(0)|\leq\theta_{\rm pas,max}$** pour la finesse angulaire et **$t_{5\%}\leq t_{\rm max}$** pour la rapidité. Il faut utiliser les seuils des exigences 1.2.1 b et 1.2.1 c dans les mêmes unités que les résultats de Q32. La validation est annoncée en fin de sujet ; les valeurs de l'annexe 1 et le plateau gradué de la figure 14 manquent pour la vérifier indépendamment.
+- **1.2.1 b.** Le pas lu vaut environ $6$ microdegrés, strictement inférieur aux $10$ microdegrés exigés.
+- **1.2.1 c.** Le temps de réponse vérifie $1{,}1\ \mathrm{ms}<1{,}2\ \mathrm{ms}$.
+
+**Les deux critères sont satisfaits d'après la figure 14.** Il subsiste une incohérence d'échelle pour l'angle. Avec un seul coulisseau actionné, Q14 et les données de 5.5 prévoient $|K_c|H_0U_0\simeq31\times3\times10^{-6}\ \mathrm{rad}$, soit environ $5{,}3\times10^{-3}\,{}^\circ$. Ce modèle ne reproduit donc pas le pas angulaire affiché et ne valide pas à lui seul 1.2.1 b.
 
 ## Bilan
 
-La fermeture géométrique relie l'angle au déplacement différentiel ; son gain local intervient au carré dans la masse équivalente. La statique fournit l'effort signé, dont le maximum en valeur absolue dimensionne l'actionneur. Le modèle dynamique est un troisième ordre stable : il prévoit un pas statique de **$2{,}5\ \mu\mathrm m$** en « scan » et une sensibilité harmonique multipliée par **environ 2,5** près de la résonance en approche. La sélection finale au catalogue et plusieurs comparaisons sur les simulations nécessitent les figures et seuils non restitués.
+La fermeture géométrique relie l'angle au déplacement différentiel ; son gain local intervient au carré dans la masse équivalente. La statique fournit l'effort signé, dont le maximum en valeur absolue dimensionne l'actionneur. Le modèle dynamique est un troisième ordre stable : il prévoit un pas statique de **$2{,}5\ \mu\mathrm m$** en « scan » et une sensibilité harmonique multipliée par **environ 2,5** près de la résonance en approche.
