@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 16 juin 2026 dure 3 h 30. La calculatrice et le dictionnaire sont interdits. Les deux exercices sont obligatoires. Le premier vaut 7 points et demande un texte argumenté sur le stress aigu et le mouvement volontaire. Le second vaut 8 points et s’appuie sur cinq documents pour expliquer les effets des grandes éruptions sur le climat.
@@ -20,9 +22,9 @@ L’hypothalamus mobilise rapidement le système nerveux sympathique. Des messag
 
 L’hypothalamus sécrète aussi de la CRH, qui stimule la libération d’ACTH par l’hypophyse. L’ACTH circule jusqu’au cortex des glandes surrénales, qui sécrète du cortisol. Son action, plus lente que celle de l’adrénaline, favorise la production hépatique de glucose et contribue à maintenir sa disponibilité si l’effort se prolonge. Le rétrocontrôle négatif du cortisol sur l’hypothalamus et l’hypophyse participe au retour à l’équilibre après le danger.
 
-En parallèle, les aires corticales impliquées dans la motricité préparent le mouvement volontaire. Des messages nerveux issus du cortex moteur descendent dans la moelle épinière et recrutent des motoneurones. Lors d’une cartographie du cortex moteur, la stimulation électrique d’une zone précise peut déclencher un mouvement du pied du côté opposé. Cette observation montre que l’activation d’une région corticale peut commander un mouvement ciblé.
+En parallèle, les aires corticales impliquées dans la motricité préparent le mouvement volontaire. Des messages nerveux issus du cortex moteur descendent dans la moelle épinière et recrutent des motoneurones. Chaque motoneurone intègre les messages excitateurs et inhibiteurs qu’il reçoit. Le résultat de cette sommation détermine s’il émet des potentiels d’action et à quelle fréquence. Lors d’une cartographie du cortex moteur, la stimulation électrique d’une zone précise peut déclencher un mouvement du pied du côté opposé. Cette observation montre que l’activation d’une région corticale peut commander un mouvement ciblé.
 
-Les motoneurones transmettent leurs messages aux muscles par les fibres motrices des nerfs. À la jonction neuromusculaire, ils libèrent de l’acétylcholine, qui se fixe sur les récepteurs des fibres musculaires et y déclenche un message électrique. La concentration intracellulaire de calcium augmente, ce qui permet le glissement des filaments d’actine et de myosine avec consommation d’ATP. La respiration cellulaire utilise du dioxygène et des substrats comme le glucose pour contribuer au renouvellement de cet ATP. La commande nerveuse coordonne les contractions successives des muscles qui assurent les appuis et la propulsion. Les informations sensorielles permettent d’ajuster la trajectoire pendant la course.
+Les motoneurones transmettent leurs messages aux muscles par les fibres motrices des nerfs. À la jonction neuromusculaire, ils libèrent de l’acétylcholine, qui se fixe sur les récepteurs des fibres musculaires et y déclenche un message électrique. Le réticulum sarcoplasmique libère alors des ions calcium dans le cytosol de la fibre, ce qui permet le glissement des filaments d’actine et de myosine avec consommation d’ATP. La respiration cellulaire utilise du dioxygène et des substrats comme le glucose pour contribuer au renouvellement de cet ATP. La commande nerveuse coordonne les contractions successives des muscles qui assurent les appuis et la propulsion. Les informations sensorielles permettent d’ajuster la trajectoire pendant la course.
 
 **La réaction de stress prépare et soutient l’effort musculaire. La commande motrice volontaire déclenche et dirige la course pour éloigner l’organisme du danger.**
 
