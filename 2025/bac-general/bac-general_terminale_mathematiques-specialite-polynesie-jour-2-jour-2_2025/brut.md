@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Polynésie jour 2, jour 2 2025 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Polynésie 2025, jour 2 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -18,14 +20,21 @@ Le premier exercice modélise la transmission d’une donnée binaire avec des p
 
 L’arbre a pour racine $V_1$, événement certain. Une transmission fidèle conserve la valeur reçue avec la probabilité $0{,}9$. Une transmission contraire la change avec la probabilité $0{,}1$.
 
-| Départ | Arrivée | Probabilité de la branche |
-| --- | --- | --- |
-| $V_1$ | $V_2$ | $0{,}9$ |
-| $V_1$ | $\overline{V_2}$ | $0{,}1$ |
-| $V_2$ | $V_3$ | $0{,}9$ |
-| $V_2$ | $\overline{V_3}$ | $0{,}1$ |
-| $\overline{V_2}$ | $V_3$ | $0{,}1$ |
-| $\overline{V_2}$ | $\overline{V_3}$ | $0{,}9$ |
+$$
+V_1
+\begin{cases}
+  \xrightarrow{0{,}9} V_2
+  \begin{cases}
+    \xrightarrow{0{,}9} V_3 \\[3pt]
+    \xrightarrow{0{,}1} \overline{V_3}
+  \end{cases} \\[6pt]
+  \xrightarrow{0{,}1} \overline{V_2}
+  \begin{cases}
+    \xrightarrow{0{,}1} V_3 \\[3pt]
+    \xrightarrow{0{,}9} \overline{V_3}
+  \end{cases}
+\end{cases}
+$$
 
 ### Q1.b
 
@@ -131,7 +140,11 @@ $$\lim_{x\to2^+}f(x)=-\infty$$
 
 $$\lim_{x\to+\infty}f(x)=+\infty$$
 
-La limite conjecturée en $2$ suggère **une asymptote verticale d’équation $x=2$**. Pour décider si la courbe admet une asymptote à droite, on peut utiliser l’expression de $f$. Le quotient $f(x)/x$ vaut $\ln(x-2)$, qui tend vers $+\infty$. Une asymptote d’équation $y=ax+b$ imposerait une limite finie $a$ pour ce quotient. **Il n’y a donc aucune asymptote en $+\infty$.**
+La limite conjecturée en $2$ suggère **une asymptote verticale d’équation $x=2$**.
+
+Pour décider si la courbe admet une asymptote à droite, on peut utiliser l’expression de $f$. Le quotient $f(x)/x$ vaut $\ln(x-2)$, qui tend vers $+\infty$.
+
+Si la droite $y=ax+b$ était asymptote à droite, la différence $f(x)-ax-b$ tendrait vers zéro. En la divisant par $x$, on en déduirait que $f(x)/x$ tend vers $a$. **Il n’y a donc aucune asymptote en $+\infty$.**
 
 ### Q2
 
@@ -185,10 +198,13 @@ $$\boxed{g(4)=2+\ln 2}$$
 
 En utilisant les limites admises, on obtient le tableau suivant.
 
-| $x$ | $2^+$ | $]2\,;4[$ | $4$ | $]4\,;+\infty[$ | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $g'(x)$ |  | $-$ | $0$ | $+$ |  |
-| Variations de $g$ | $+\infty$ | $\searrow$ | $2+\ln 2$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & 2^+ & & 4 & & +\infty \\ \hline
+g'(x) & & - & 0 & + & \\ \hline
+g(x) & +\infty & \searrow & 2+\ln 2 & \nearrow & +\infty
+\end{array}
+$$
 
 ### Q5.c
 
@@ -208,15 +224,27 @@ Comme $f'=g$ et que $g$ est strictement positive, **$f$ est strictement croissan
 
 #### Solution
 
-La dérivée seconde de $f$ est $g'$. Elle est négative sur $]2\,;4[$ et positive sur $]4\,;+\infty[$. Ainsi, **$f$ est concave sur $]2\,;4]$ et convexe sur $[4\,;+\infty[$**. La convexité change en $4$. Puisque $f(4)=4\ln 2$, la courbe admet le **point d’inflexion $I(4\,;4\ln 2)$**.
+La dérivée seconde de $f$ est $g'$. Elle est négative sur $]2\,;4[$ et positive sur $]4\,;+\infty[$.
+
+Ainsi, **$f$ est concave sur $]2\,;4]$ et convexe sur $[4\,;+\infty[$**.
+
+La convexité change en $4$. Puisque $f(4)=4\ln 2$, la courbe admet le **point d’inflexion $I(4\,;4\ln 2)$**.
 
 ### Q7
 
 #### Solution
 
-La pente de la tangente en un point d’abscisse $x$ vaut $g(x)$. On cherche donc le nombre de solutions de $g(x)=3$. Comme $1/t<1$ sur $]1\,;2]$, l’intégrale $\int_1^2\frac{1}{t}\,\mathrm dt$, égale à $\ln 2$, est strictement inférieure à $1$. Le minimum $2+\ln 2$ est ainsi inférieur à $3$.
+La pente de la tangente en un point d’abscisse $x$ vaut $g(x)$. On cherche donc le nombre de solutions de $g(x)=3$.
 
-La fonction $g$ est continue et strictement décroissante de $+\infty$ jusqu’à ce minimum sur $]2\,;4]$. Elle est ensuite continue et strictement croissante jusqu’à $+\infty$ sur $[4\,;+\infty[$. Le théorème des valeurs intermédiaires et la stricte monotonie donnent une solution dans chacun des intervalles $]2\,;4[$ et $]4\,;+\infty[$. **Il existe exactement deux abscisses où la tangente a pour pente $3$.**
+Pour comparer le minimum de $g$ à $3$, on utilise
+
+$$\ln 2=\int_1^2\frac{1}{t}\,\mathrm dt$$
+
+Comme $1/t<1$ sur $]1\,;2]$, cette intégrale est strictement inférieure à $1$. Le minimum $2+\ln 2$ est ainsi inférieur à $3$.
+
+La fonction $g$ est continue et strictement décroissante de $+\infty$ jusqu’à ce minimum sur $]2\,;4]$. Elle est ensuite continue et strictement croissante jusqu’à $+\infty$ sur $[4\,;+\infty[$.
+
+Le théorème des valeurs intermédiaires et la stricte monotonie donnent une solution dans chacun des intervalles $]2\,;4[$ et $]4\,;+\infty[$. **Il existe exactement deux abscisses où la tangente a pour pente $3$.**
 
 ## Exercice 3
 
@@ -224,7 +252,9 @@ La fonction $g$ est continue et strictement décroissante de $+\infty$ jusqu’�
 
 #### Solution
 
-Les coordonnées des vecteurs $\overrightarrow{AB}$ et $\overrightarrow{AC}$ sont respectivement $(-2\,;1\,;5)$ et $(-1\,;-2\,;0)$. Le premier a une troisième coordonnée non nulle, tandis que celle du second est nulle. Comme les deux vecteurs sont non nuls, ils sont non colinéaires. **Les trois points $A$, $B$ et $C$ déterminent donc un plan.**
+Les coordonnées des vecteurs $\overrightarrow{AB}$ et $\overrightarrow{AC}$ sont respectivement $(-2\,;1\,;5)$ et $(-1\,;-2\,;0)$. Le premier a une troisième coordonnée non nulle, tandis que celle du second est nulle.
+
+Comme les deux vecteurs sont non nuls, ils sont non colinéaires. **Les trois points $A$, $B$ et $C$ déterminent donc un plan.**
 
 ### Q2
 
@@ -288,7 +318,9 @@ Les coordonnées de $H$ vérifient l’équation du plan puisque
 
 $$2\left(-\frac23\right)-\frac43+\frac53+1=0$$
 
-Dans la représentation paramétrique de $\Delta$, la valeur $t=2/3$ donne les trois coordonnées de $H$. Ce point appartient donc à la fois au plan $(ABC)$ et à la droite qui passe par $D$ et lui est orthogonale. **$H$ est le projeté orthogonal de $D$ sur $(ABC)$.**
+Dans la représentation paramétrique de $\Delta$, la valeur $t=2/3$ donne les trois coordonnées de $H$. Ce point appartient donc à la fois au plan $(ABC)$ et à la droite qui passe par $D$ et lui est orthogonale.
+
+**$H$ est le projeté orthogonal de $D$ sur $(ABC)$.**
 
 ### Q5.a
 
