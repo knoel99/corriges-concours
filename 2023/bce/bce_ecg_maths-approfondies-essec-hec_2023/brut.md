@@ -4,265 +4,479 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
-Épreuve de **Mathématiques approfondies (ESSEC-HEC)** du concours **BCE**, filière **ECG**, session **2023** — code sujet **282**, 8 pages d'après les marqueurs de pagination, durée 4 h, calculatrice non autorisée.
+Épreuve de **Mathématiques approfondies (ESSEC-HEC)** du concours **BCE**, filière **ECG**, session **2023** (code sujet 282, jeudi 27 avril 2023, 4 heures, calculatrice interdite).
 
-Le sujet comporte **un problème unique en quatre parties, 20 questions**, consacré à une **chaîne de Markov à trois états**. Trois urnes A, B, C contiennent chacune une boule blanche et une boule noire ; à chaque tirage, on tire une boule au hasard dans l'urne courante : si elle est blanche, on passe à l'urne suivante dans le cycle A → B → C → A, si elle est noire, à l'urne précédente. On note $X_n$ l'urne occupée après le $n$-ième tirage, avec $X_0 = A$.
+Le sujet, **34 questions en trois parties**, étudie le **problème des moments** $\mathcal{M}^*(J)$ : étant donnés une suite réelle $(u_k)_{k\in\mathbb{N}}$ avec $u_0 = 1$ et un intervalle $J$, on cherche une variable aléatoire $X$ admettant une densité $f$ continue sur $J$, nulle hors de $J$, et telle que $m_k(X) = E(X^k) = u_k$ pour tout $k$.
 
-- **Partie I (Q1–Q5)** : matrice de transition $P$, calcul de $P^2$, valeurs propres, diagonalisation de $P$, expression de $P^n$ ;
-- **Partie II (Q6–Q10)** : loi de $X_n$, limite quand $n \to \infty$, distribution stationnaire, convergence depuis toute loi initiale ;
-- **Partie III (Q11–Q15)** : temps de retour $T_A$ en l'urne A, sa loi, son espérance, sa variance ;
-- **Partie IV (Q16–Q20)** : simulation en Python (fonction de transition, trajectoire, estimation de $P(X_n = A)$, intervalle de fluctuation, proportion de temps passé en A).
+- **Partie I (Q1)** : moments des lois uniforme et exponentielle ;
+- **Partie II (Q2–Q17)**, problème de Stieltjes ($J = \mathbb{R}_+$) : conditions nécessaires portant sur les matrices $H_n$ et $G_n$, test en Python, puis non-unicité de la solution grâce à la fonction $g(x) = e^{-x^{1/4}}\sin(x^{1/4})$ ;
+- **Partie III (Q18–Q34)**, problème de Hausdorff ($J = [0,1]$) : conditions nécessaires, test en Python, unicité parmi les densités de classe $C^1$ (polynômes de Bernstein), puis problème tronqué (fonction $G$ de deux variables).
 
-**Notions mobilisées** : matrices stochastiques, réduction des matrices symétriques réelles, chaînes de Markov à états finis, distribution stationnaire, loi géométrique, analyse du premier pas, algorithmique Python (`random`), intervalle de fluctuation asymptotique.
+**Notions mobilisées** : théorème de transfert, intégrales impropres (comparaison, intégration par parties, changement de variable), matrices symétriques et formes quadratiques, suites récurrentes matricielles, loi binomiale, inégalité des accroissements finis, formule de Taylor avec reste intégral, dérivées partielles, hessienne et extremums, Python (`numpy`).
 
-**Limite de la source** : le fichier texte local ne contient que l'en-tête de pagination (code 282, marqueurs 1/8–8/8, pied « IMPRIMERIE NATIONALE – 23 1099 ») ; le corps de l'énoncé et les éventuelles figures sont dans le PDF scanné, non lisible avec les outils de lecture de fichiers seuls. Le corrigé ci-dessous suit l'annale publique (code 282) ; les données purement graphiques sont traitées par la méthode, la limite étant signalée dans la revue.
-
-## Partie I — Matrice de transition et puissances de P
+## Partie I — Questions préliminaires
 
 ### Q1
 #### Solution
-En prenant les états dans l'ordre (A, B, C) et la convention « ligne = état courant, colonne = état suivant », la règle du jeu donne :
+**(a)** Une densité de $X$ vaut $1$ sur $[0,1]$ et $0$ ailleurs. Pour tout $k \in \mathbb{N}$, la fonction $x \mapsto x^k$ est continue sur le segment $[0,1]$ : par le théorème de transfert, $X$ admet un moment d'ordre $k$ et
 
-- depuis A : boule blanche (proba. $\frac12$) → B, boule noire (proba. $\frac12$) → C, jamais A ;
-- depuis B : blanche → C, noire → A ;
-- depuis C : blanche → A, noire → B.
+$$\boxed{m_k(X) = \int_0^1 x^k\,\mathrm{d}x = \frac{1}{k+1}}$$
 
-D'où :
+**(b)** Une densité de $X$ est $f(x) = \lambda e^{-\lambda x}$ si $x \geq 0$, $f(x) = 0$ sinon. Soit $k \in \mathbb{N}$. La fonction $x \mapsto x^k\lambda e^{-\lambda x}$ est continue et positive sur $\mathbb{R}_+$, et négligeable devant $\frac{1}{x^2}$ en $+\infty$ (croissances comparées) : l'intégrale $\int_0^{+\infty} x^k \lambda e^{-\lambda x}\,\mathrm{d}x$ converge absolument, donc $X$ admet un moment d'ordre $k$ (théorème de transfert). Le changement de variable affine $y = \lambda x$ donne
 
-$$\boxed{P = \begin{pmatrix} 0 & \frac{1}{2} & \frac{1}{2} \\ \frac{1}{2} & 0 & \frac{1}{2} \\ \frac{1}{2} & \frac{1}{2} & 0 \end{pmatrix}}$$
+$$m_k(X) = \frac{1}{\lambda^k}\int_0^{+\infty} y^k e^{-y}\,\mathrm{d}y$$
+
+et comme $\int_0^{+\infty} y^k e^{-y}\,\mathrm{d}y = \Gamma(k+1) = k!$ :
+
+$$\boxed{m_k(X) = \frac{k!}{\lambda^k}}$$
+
+## Partie II — Le problème de Stieltjes
 
 ### Q2
 #### Solution
-$P$ est **stochastique** : tous ses coefficients sont dans $[0,1]$ et chaque ligne somme à 1. Elle est de plus **symétrique** ($P^T = P$). En posant $J$ la matrice $3\times 3$ dont tous les coefficients valent 1, on a $P = \frac{1}{2}(J - I_3)$.
+Avec $(H_n)_{i,j} = u_{i+j-2}$ et $(G_n)_{i,j} = u_{i+j-1}$ :
 
-$$\boxed{P^2 = \begin{pmatrix} \frac{1}{2} & \frac{1}{4} & \frac{1}{4} \\ \frac{1}{4} & \frac{1}{2} & \frac{1}{4} \\ \frac{1}{4} & \frac{1}{4} & \frac{1}{2} \end{pmatrix}}$$
+$$\boxed{H_3 = \begin{pmatrix} u_0 & u_1 & u_2 \\ u_1 & u_2 & u_3 \\ u_2 & u_3 & u_4 \end{pmatrix}}$$
+
+$$\boxed{G_3 = \begin{pmatrix} u_1 & u_2 & u_3 \\ u_2 & u_3 & u_4 \\ u_3 & u_4 & u_5 \end{pmatrix}}$$
 
 ### Q3
 #### Solution
-Le polynôme caractéristique se calcule par exemple avec $P = \frac{1}{2}(J - I_3)$, ou directement ; il se factorise en $(\lambda - 1)(\lambda + \frac{1}{2})^2$ :
+La $i$-ième composante de $H_nW$ est $\sum_{j=1}^n u_{i+j-2}\alpha_j$. En multipliant à gauche par ${}^tW$ :
 
-$$\boxed{\det(\lambda I_3 - P) = \lambda^3 - \frac{3}{4}\lambda - \frac{1}{4}}$$
+$${}^tW H_n W = \sum_{i=1}^n \alpha_i \sum_{j=1}^n u_{i+j-2}\,\alpha_j = \sum_{i=1}^n\sum_{j=1}^n \alpha_i\alpha_j u_{i+j-2}$$
 
-Les valeurs propres de $P$ sont :
+ce qui est (1). Comme $X$ est solution de $\mathcal{M}^*(\mathbb{R}_+)$ et que $f$ est nulle hors de $\mathbb{R}_+$, le théorème de transfert donne, pour tout $k \in \mathbb{N}$ :
 
-$$\boxed{\lambda_1 = 1 \text{ (simple)}}$$
+$$u_k = \int_0^{+\infty} x^k f(x)\,\mathrm{d}x$$
 
-$$\boxed{\lambda_2 = \lambda_3 = -\frac{1}{2} \text{ (double)}}$$
+Toutes ces intégrales convergent ; par linéarité de l'intégrale, avec $x^{i+j-2} = x^{i-1}x^{j-1}$ :
+
+$$\begin{aligned} {}^tW H_n W &= \int_0^{+\infty} \Big(\sum_{i=1}^n \alpha_i x^{i-1}\Big)\Big(\sum_{j=1}^n \alpha_j x^{j-1}\Big) f(x)\,\mathrm{d}x \\ &= \int_0^{+\infty} (P(x))^2 f(x)\,\mathrm{d}x \end{aligned}$$
+
+ce qui est (2).
 
 ### Q4
 #### Solution
-$P$ est réelle symétrique, donc **orthogonalement diagonalisable**.
+$H_n$ est symétrique réelle (son coefficient $u_{i+j-2}$ est symétrique en $i$ et $j$) : ses valeurs propres sont réelles. Soit $\lambda$ une valeur propre et $W \neq 0$ un vecteur propre associé. Alors ${}^tWH_nW = \lambda\,{}^tWW = \lambda\|W\|^2$. Or, d'après (2), ${}^tWH_nW$ est l'intégrale d'une fonction positive ($f \geq 0$), donc ${}^tWH_nW \geq 0$. Comme $\|W\|^2 > 0$ :
 
-Le sous-espace propre pour $\lambda = 1$ est $\mathrm{vect}\{(1,1,1)\}$. Pour $\lambda = -\frac12$ : $Px = -\frac{x}{2}$ équivaut à $Jx = 0$, c'est-à-dire $x_1 + x_2 + x_3 = 0$ ; une base orthonormée de ce plan est $\frac{1}{\sqrt2}(1,-1,0)$ et $\frac{1}{\sqrt6}(1,1,-2)$.
+$$\boxed{\lambda = \frac{{}^tWH_nW}{\|W\|^2} \geq 0}$$
 
-En prenant pour colonnes ces vecteurs orthonormés, la matrice orthogonale $Q$ vaut :
-
-$$Q = \begin{pmatrix} \frac{1}{\sqrt3} & \frac{1}{\sqrt2} & \frac{1}{\sqrt6} \\ \frac{1}{\sqrt3} & -\frac{1}{\sqrt2} & \frac{1}{\sqrt6} \\ \frac{1}{\sqrt3} & 0 & -\frac{2}{\sqrt6} \end{pmatrix}$$
-
-et la matrice diagonale $D$ vaut :
-
-$$D = \begin{pmatrix} 1 & 0 & 0 \\ 0 & -\frac{1}{2} & 0 \\ 0 & 0 & -\frac{1}{2} \end{pmatrix}$$
-
-On a alors :
-
-$$\boxed{P = Q D Q^T}$$
+Toutes les valeurs propres de $H_n$ sont positives.
 
 ### Q5
 #### Solution
-De $P = QDQ^T$ on tire $P^n = QD^nQ^T$. Comme $q_2 q_2^T + q_3 q_3^T = I_3 - q_1 q_1^T = I_3 - \frac{1}{3}J$, pour tout $n \geq 1$ :
+Le même calcul qu'en Q3, avec $u_{i+j-1} = \int_0^{+\infty} x\,x^{i-1}x^{j-1}f(x)\,\mathrm{d}x$, donne pour tout $W$ :
 
-$$\boxed{P^n = \left(-\frac{1}{2}\right)^n I_3 + \frac{1}{3}\left(1 - \left(-\frac{1}{2}\right)^n\right) J}$$
+$$\boxed{{}^tW G_n W = \int_0^{+\infty} x\,(P(x))^2 f(x)\,\mathrm{d}x \geq 0}$$
 
-En particulier $P^n$ est de la forme suivante :
-
-$$P^n = \begin{pmatrix} a_n & b_n & b_n \\ b_n & a_n & b_n \\ b_n & b_n & a_n \end{pmatrix}$$
-
-avec :
-
-$$a_n = \frac{1}{3} + \frac{2}{3}\left(-\frac{1}{2}\right)^n$$
-
-$$b_n = \frac{1}{3}\left(1 - \left(-\frac{1}{2}\right)^n\right)$$
-
-## Partie II — Loi de X_n et distribution stationnaire
+la positivité venant de $x \geq 0$ sur $\mathbb{R}_+$ et $f \geq 0$. La matrice $G_n$ est symétrique réelle ; si $\lambda$ est une valeur propre et $W \neq 0$ un vecteur propre associé, $\lambda\|W\|^2 = {}^tWG_nW \geq 0$, donc $\lambda \geq 0$. Toutes les valeurs propres de $G_n$ sont positives.
 
 ### Q6
 #### Solution
-Si $\mu_n$ est la loi (ligne) de $X_n$, la formule de Chapman-Kolmogorov donne :
+D'après Q5, ${}^tWG_2W \geq 0$ pour tout $W \in \mathcal{M}_{2,1}(\mathbb{R})$, avec $G_2 = \begin{pmatrix} \frac12 & \frac13 \\ \frac13 & u_3 \end{pmatrix}$. Pour $W = \begin{pmatrix} -2 \\ 3 \end{pmatrix}$ :
 
-$$\boxed{\mu_n = \mu_0 P^n}$$
+$$\begin{aligned} {}^tWG_2W &= 4u_1 - 12u_2 + 9u_3 \\ &= 2 - 4 + 9u_3 \\ &= 9u_3 - 2 \end{aligned}$$
 
-Ici $\mu_0 = (1, 0, 0)$ puisque $X_0 = A$.
+Cette quantité étant positive :
+
+$$\boxed{u_3 \geq \frac{2}{9}}$$
+
+(C'est aussi la condition $\det(G_2) = \frac{u_3}{2} - \frac19 \geq 0$, le déterminant étant le produit des deux valeurs propres, positives.)
 
 ### Q7
 #### Solution
-$\mu_n$ est la première ligne de $P^n$, donc avec les notations de Q5 :
+**(a)** Soit $n \in \mathbb{N}^*$ et $\varphi(t) = t^n\exp(-t^\theta)$ pour $t \geq 0$. On a $\varphi(0) = 0$ et, pour $t > 0$ :
 
-$$\boxed{P(X_n = A) = \frac{1}{3} + \frac{2}{3}\left(-\frac{1}{2}\right)^n}$$
+$$\varphi'(t) = t^{n-1}\exp(-t^\theta)\,(n - \theta t^\theta)$$
 
-Par symétrie entre B et C, $P(X_n = B) = P(X_n = C)$, et :
+Donc $\varphi$ croît sur $[0, t_0]$ et décroît sur $[t_0, +\infty[$, où $t_0 = \left(\frac{n}{\theta}\right)^{1/\theta}$. Son maximum vaut $\varphi(t_0) = \left(\frac{n}{\theta}\right)^{n/\theta} e^{-n/\theta}$, d'où pour tout $t \in \mathbb{R}_+$ :
 
-$$\boxed{P(X_n = B) = \frac{1}{3}\left(1 - \left(-\frac{1}{2}\right)^n\right)}$$
+$$\boxed{t^n\exp(-t^\theta) \leq \left(\frac{n}{\theta}\right)^{\frac{n}{\theta}}\exp\left(-\frac{n}{\theta}\right)}$$
+
+**(b)** Posons $C = \int_0^{+\infty} f(t)\exp(t^\theta)\,\mathrm{d}t$. Comme $\exp(t^\theta) \geq 1$, on a $C \geq \int_0^{+\infty} f(t)\,\mathrm{d}t = 1$. Pour $n \geq 1$, en écrivant $t^nf(t) = t^n\exp(-t^\theta)\times f(t)\exp(t^\theta)$ et en utilisant (a) :
+
+$$u_n = \int_0^{+\infty} t^n f(t)\,\mathrm{d}t \leq C\left(\frac{n}{\theta}\right)^{\frac{n}{\theta}}\exp\left(-\frac{n}{\theta}\right)$$
+
+De plus $u_n > 0$ : $t \mapsto t^nf(t)$ est continue et positive sur $\mathbb{R}_+$, et n'est pas identiquement nulle sur $]0,+\infty[$ (sinon $f$ serait nulle sur $]0,+\infty[$, d'intégrale nulle). En élevant à la puissance $\frac{\theta}{n} > 0$ puis en passant à l'inverse :
+
+$$u_n^{-\theta/n} \geq \frac{\theta e}{n}\,C^{-\theta/n}$$
+
+Comme $C \geq 1$ et $n \geq 1$, $C^{-\theta/n} \geq C^{-\theta}$, donc :
+
+$$u_n^{-\theta/n} \geq \frac{\theta e\,C^{-\theta}}{n}$$
+
+Le minorant est le terme général d'une série à termes positifs divergente (série harmonique, à une constante strictement positive près). Par comparaison :
+
+$$\boxed{\text{la série } \sum_{n\geq1} (u_n)^{-\theta/n} \text{ diverge}}$$
 
 ### Q8
 #### Solution
-Comme $\left| -\frac12 \right| < 1$, on a $\left(-\frac12\right)^n \to 0$, donc :
+En Python, les indices commencent à 0 : `H[i, j]` doit valoir $u_{i+j}$. À l'étape `n`, on remplit la ligne et la colonne d'indice `n-1`, si bien que le bloc supérieur gauche de taille `n` est $H_n$, le reste étant nul. Les valeurs propres de `H` sont alors celles de $H_n$ et des zéros : on teste donc les `m` valeurs renvoyées.
 
-$$\boxed{\lim_{n\to\infty} P(X_n = A) = \frac{1}{3}}$$
+```python
+import numpy as np
+import numpy.linalg as al
 
-et par symétrie entre B et C, les limites de $P(X_n = B)$ et $P(X_n = C)$ valent aussi $\frac13$.
+def test_stieltjes(U):
+    N = len(U) - 1
+    m = 1 + N // 2
+    H = np.zeros((m, m))
+    for n in range(1, m+1):
+        for i in range(0, n):
+            H[i, n-1] = U[i+n-1]
+            H[n-1, i] = U[i+n-1]
+        valp = al.eigvalsh(H)
+        for k in range(0, m):
+            if (valp[k] < 0):
+                return 0
+    return 1
+```
+
+Le plus grand indice utilisé est $2m - 2 = 2\lfloor N/2\rfloor \leq N$ : on ne sort pas du tableau `U`.
 
 ### Q9
 #### Solution
-Une distribution $\pi = (\pi_A, \pi_B, \pi_C)$ est stationnaire si $\pi P = \pi$ et $\pi_A + \pi_B + \pi_C = 1$. Avec $P = \frac12(J - I_3)$, $\pi P = \pi$ équivaut à $\pi J = 3\pi$. La somme des coefficients de $\pi$ valant 1 :
-
-$$\boxed{\pi = \left(\frac{1}{3}, \frac{1}{3}, \frac{1}{3}\right)}$$
-
-On vérifie directement que $\pi P = \pi$.
+Soit $n \in \mathbb{N}$. Les fonctions $t \mapsto t^ne^{-t}\sin(t)$ et $t \mapsto t^ne^{-t}\cos(t)$ sont continues sur $[0,+\infty[$ et majorées en valeur absolue par $t^ne^{-t}$. Or $\int_0^{+\infty} t^ne^{-t}\,\mathrm{d}t$ converge (elle vaut $\Gamma(n+1)$). Par comparaison, les deux intégrales convergent absolument, donc convergent.
 
 ### Q10
 #### Solution
-Pour toute loi initiale $\mu_0$ (vecteur ligne à coefficients positifs de somme 1), d'après Q5 :
+La fonction $t \mapsto -\frac12 e^{-t}(\sin t + \cos t)$ a pour dérivée $e^{-t}\sin t$. Donc, pour $A > 0$ :
 
-$$\mu_0 P^n = \left(-\frac{1}{2}\right)^n \mu_0 + \frac{1}{3}\left(1 - \left(-\frac{1}{2}\right)^n\right) \mu_0 J$$
+$$\int_0^A e^{-t}\sin(t)\,\mathrm{d}t = \frac12 - \frac12 e^{-A}(\sin A + \cos A)$$
 
-Or $\mu_0 J = (1,1,1)$ car la somme des coefficients de $\mu_0$ vaut 1, donc :
+Comme $|e^{-A}(\sin A + \cos A)| \leq 2e^{-A}$ tend vers $0$ quand $A \to +\infty$ :
 
-$$\mu_0 P^n = \left(-\frac{1}{2}\right)^n \mu_0 + \left(\frac{1}{3} - \frac{1}{3}\left(-\frac{1}{2}\right)^n\right)(1,1,1)$$
-
-et comme $\left(-\frac12\right)^n \to 0$ :
-
-$$\boxed{\mu_0 P^n \xrightarrow[n\to\infty]{} \pi}$$
-
-**Conclusion** : quelle que soit la loi initiale, la loi de $X_n$ converge vers la distribution stationnaire $\pi = (\frac13, \frac13, \frac13)$.
-
-## Partie III — Temps de retour en A
+$$\boxed{S_0 = \frac12}$$
 
 ### Q11
 #### Solution
-$T_A = \min\{n \geq 1 : X_n = A\}$, sachant $X_0 = A$.
+On remarque que $\frac{\mathrm{d}}{\mathrm{d}t}\left(e^{-t}\cos t\right) = -e^{-t}(\sin t + \cos t)$ et $\frac{\mathrm{d}}{\mathrm{d}t}\left(e^{-t}\sin t\right) = -e^{-t}(\sin t - \cos t)$. Soit $A > 0$. Une intégration par parties sur le segment $[0,A]$ (fonctions de classe $C^1$) donne :
 
-$$\boxed{P(T_A = 1) = P_{AA} = 0}$$
+$$\int_0^A t^{n+1}e^{-t}(\sin t + \cos t)\,\mathrm{d}t = -A^{n+1}e^{-A}\cos A + (n+1)\int_0^A t^ne^{-t}\cos t\,\mathrm{d}t$$
 
-Pour $T_A = 2$ : il faut $X_1 \neq A$ puis $X_2 = A$ ; les deux chemins A → B → A et A → C → A ont chacun probabilité $\frac12 \times \frac12 = \frac14$ :
+Quand $A \to +\infty$, $A^{n+1}e^{-A}\cos A \to 0$ et les intégrales convergent (Q9), d'où :
 
-$$\boxed{P(T_A = 2) = \frac{1}{2}}$$
+$$\boxed{S_{n+1} + T_{n+1} = (n+1)T_n}$$
 
-Pour $T_A = 3$ : chemins A → B → C → A et A → C → B → A, chacun de probabilité $\frac12 \times \frac12 \times \frac12 = \frac18$ :
+De même :
 
-$$\boxed{P(T_A = 3) = \frac{1}{4}}$$
+$$\int_0^A t^{n+1}e^{-t}(\sin t - \cos t)\,\mathrm{d}t = -A^{n+1}e^{-A}\sin A + (n+1)\int_0^A t^ne^{-t}\sin t\,\mathrm{d}t$$
+
+et, en faisant tendre $A$ vers $+\infty$ :
+
+$$\boxed{S_{n+1} - T_{n+1} = (n+1)S_n}$$
 
 ### Q12
 #### Solution
-Posons $Q$ la matrice de transition restreinte aux états B et C (probabilités de rester dans $\{B,C\}$) :
+La demi-somme et la demi-différence de (3) et (4) donnent :
 
-$$Q = \begin{pmatrix} 0 & \frac{1}{2} \\ \frac{1}{2} & 0 \end{pmatrix}$$
+$$S_{n+1} = \frac{n+1}{2}(S_n + T_n)$$
 
-On a $Q^2 = \frac14 I_2$, donc $Q^{2m} = \frac{1}{4^m} I_2$ et $Q^{2m+1} = \frac{1}{4^m} Q$. Alors, pour $n \geq 1$ :
+$$T_{n+1} = \frac{n+1}{2}(-S_n + T_n)$$
 
-$$P(T_A > n) = \begin{pmatrix} \frac{1}{2} & \frac{1}{2} \end{pmatrix} Q^{n-1} \begin{pmatrix} 1 \\ 1 \end{pmatrix}$$
+soit, matriciellement :
 
-ce qui donne :
-
-$$\boxed{P(T_A > n) = 2^{1-n}}$$
-
-En particulier $P(T_A < \infty) = 1$. La loi de $T_A$ en découle : $P(T_A = k) = P(T_A > k-1) - P(T_A > k)$, soit pour $k \geq 2$ :
-
-$$\boxed{P(T_A = k) = \left(\frac{1}{2}\right)^{k-1}}$$
-
-et $P(T_A = 1) = 0$. Autrement dit $T_A - 1$ suit la **loi géométrique de paramètre $\frac12$**.
+$$\boxed{V_{n+1} = (n+1)MV_n \quad\text{avec}\quad M = \frac12\begin{pmatrix} 1 & 1 \\ -1 & 1 \end{pmatrix}}$$
 
 ### Q13
 #### Solution
-Avec $G \sim \mathcal{G}(\frac12)$ et $T_A = 1 + G$ ; comme $E(G) = \frac{1}{p} = 2$ :
+Par récurrence sur $n$. Pour $n = 0$ : $0!\,M^0V_0 = V_0$. Si $V_n = n!\,M^nV_0$, alors d'après Q12 :
 
-$$\boxed{E(T_A) = 3}$$
+$$V_{n+1} = (n+1)M\,n!\,M^nV_0 = (n+1)!\,M^{n+1}V_0$$
+
+Donc, pour tout $n \in \mathbb{N}$ :
+
+$$\boxed{V_n = n!\,M^nV_0}$$
 
 ### Q14
 #### Solution
-Analyse du premier pas : posons $e_A = E(T_A \mid X_0 = A)$, $e_B = E(T_A \mid X_0 = B)$, $e_C = E(T_A \mid X_0 = C)$. Par symétrie $e_B = e_C = e$. Depuis B : $e = 1 + \frac12 \times 0 + \frac12 e$, donc $e = 2$. Depuis A :
+On calcule successivement :
 
-$$e_A = 1 + \frac{1}{2} e_B + \frac{1}{2} e_C$$
+$$M^2 = \frac14\begin{pmatrix} 0 & 2 \\ -2 & 0 \end{pmatrix} = \frac12\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$$
 
-soit $e_A = 3$, c'est-à-dire :
+$$\boxed{M^4 = (M^2)^2 = -\frac14 I_2}$$
 
-$$\boxed{E(T_A \mid X_0 = A) = 3}$$
+Par ailleurs $M^3 = M^2M = \frac14\begin{pmatrix} -1 & 1 \\ -1 & -1 \end{pmatrix}$ et $V_0 = \begin{pmatrix} \frac12 \\ \frac12 \end{pmatrix}$ (Q10), donc $M^3V_0 = \begin{pmatrix} 0 \\ -\frac14 \end{pmatrix}$. D'après Q13 :
 
-On retrouve le théorème général $E(T_A) = \frac{1}{\pi_A} = 3$.
+$$V_{4n+3} = (4n+3)!\,(M^4)^nM^3V_0 = (4n+3)!\left(-\frac14\right)^n\begin{pmatrix} 0 \\ -\frac14 \end{pmatrix}$$
+
+La première composante donne, pour tout $n \in \mathbb{N}$ :
+
+$$\boxed{S_{4n+3} = 0}$$
 
 ### Q15
 #### Solution
-La variance de la loi géométrique de paramètre $p = \frac12$ vaut $\frac{1-p}{p^2}$. Comme $T_A = 1 + G$ avec $G \sim \mathcal{G}(\frac12)$ :
+La fonction $g$ est continue sur $[0,+\infty[$ (la fonction $x \mapsto x^{1/4}$ l'est, y compris en $0$), donc $x \mapsto x^ng(x)$ aussi. La fonction $t \mapsto t^4$ est de classe $C^1$, strictement croissante et bijective de $]0,+\infty[$ sur $]0,+\infty[$ : le changement de variable $x = t^4$ est licite, les intégrales $\int_0^{+\infty} x^ng(x)\,\mathrm{d}x$ et $\int_0^{+\infty} t^{4n}e^{-t}\sin(t)\,4t^3\,\mathrm{d}t$ sont de même nature et égales en cas de convergence. La seconde converge (Q9) et vaut $4S_{4n+3}$. D'après Q14, pour tout $n \in \mathbb{N}$ :
 
-$$\boxed{\mathrm{Var}(T_A) = 2}$$
-
-## Partie IV — Simulation Python
+$$\boxed{\int_0^{+\infty} x^ng(x)\,\mathrm{d}x = 4S_{4n+3} = 0}$$
 
 ### Q16
 #### Solution
-```python
-import random
+Posons, pour $x \geq 0$ :
 
-def suivant(urne):
-    if random.random() < 0.5:                       # boule blanche : on avance
-        return {"A": "B", "B": "C", "C": "A"}[urne]
-    return {"A": "C", "B": "A", "C": "B"}[urne]      # boule noire : on recule
-```
+$$g_1(x) = \exp(-x^{1/4})$$
 
-`random.random()` renvoie un réel uniforme de $[0,1[$, donc chaque boule a probabilité $\frac12$.
+$$g_2(x) = g_1(x) + g(x) = \exp(-x^{1/4})\left(1 + \sin(x^{1/4})\right)$$
+
+Ces fonctions sont continues sur $\mathbb{R}_+$, positives (car $1 + \sin \geq 0$) et distinctes : $g\left(\left(\frac{\pi}{2}\right)^4\right) = e^{-\pi/2} \neq 0$. Le changement de variable $x = t^4$ (comme en Q15) montre que $\int_0^{+\infty} x^ng_1(x)\,\mathrm{d}x$ converge et vaut :
+
+$$\int_0^{+\infty} x^ng_1(x)\,\mathrm{d}x = 4\int_0^{+\infty} t^{4n+3}e^{-t}\,\mathrm{d}t = 4\,(4n+3)!$$
+
+Par linéarité et Q15, $\int_0^{+\infty} x^ng_2(x)\,\mathrm{d}x$ converge et, pour tout $n \in \mathbb{N}$ :
+
+$$\boxed{\int_0^{+\infty} x^ng_2(x)\,\mathrm{d}x = \int_0^{+\infty} x^ng_1(x)\,\mathrm{d}x = 4\,(4n+3)!}$$
 
 ### Q17
 #### Solution
-```python
-def trajectoire(n):
-    etats = ["A"]                    # X_0 = A
-    for _ in range(n):
-        etats.append(suivant(etats[-1]))
-    return etats                     # liste de longueur n+1
-```
+Pour $n = 0$, les deux intégrales valent $4 \times 3! = 24$. Les fonctions $f_1 = \frac{g_1}{24}$ et $f_2 = \frac{g_2}{24}$, prolongées par $0$ sur $]-\infty,0[$, sont donc deux densités, continues sur $\mathbb{R}_+$, nulles hors de $\mathbb{R}_+$. Deux variables $X_1$ et $X_2$ de densités $f_1$ et $f_2$ admettent des moments de tout ordre, égaux :
+
+$$m_n(X_1) = m_n(X_2) = \frac{(4n+3)!}{6}$$
+
+Elles sont toutes deux solutions de $\mathcal{M}^*(\mathbb{R}_+)$ pour la suite $u_n = \frac{(4n+3)!}{6}$ (on a bien $u_0 = 1$). Or elles n'ont pas la même loi : si leurs fonctions de répartition coïncidaient, on aurait $\int_0^x g(t)\,\mathrm{d}t = 0$ pour tout $x \geq 0$, donc $g = 0$ en dérivant, ce qui est faux.
+
+**Conclusion** : le problème de Stieltjes peut admettre plusieurs solutions. Les moments ne déterminent pas la loi d'une variable à densité sur $\mathbb{R}_+$.
+
+## Partie III — Le problème de Hausdorff
 
 ### Q18
 #### Solution
-```python
-def frequence(n, m):
-    compteur = 0
-    for _ in range(m):
-        if trajectoire(n)[-1] == "A":
-            compteur += 1
-    return compteur / m              # estimation de P(X_n = A)
-```
+Par le théorème de transfert, $f$ étant nulle hors de $[0,1]$ :
 
-D'après Q7, la valeur théorique est $p_n = \frac13 + \frac23\left(-\frac12\right)^n$, qui tend vers $\frac13$ ; la fréquence simulée doit être proche de $p_n$ (d'autant plus que $m$ est grand).
+$$u_n = \int_0^1 x^nf(x)\,\mathrm{d}x$$
+
+La fonction $x \mapsto x^nf(x)$ est continue et positive sur $[0,1]$, donc $u_n \geq 0$. Si $u_n = 0$, cette fonction est nulle sur $[0,1]$, donc $f$ est nulle sur $]0,1]$, puis en $0$ par continuité : alors $\int_0^1 f = 0$, ce qui contredit $\int_0^1 f(x)\,\mathrm{d}x = 1$. Donc :
+
+$$\boxed{u_n > 0 \text{ pour tout } n \in \mathbb{N}}$$
 
 ### Q19
 #### Solution
-Pour $n = 30$, $\left(-\frac12\right)^{30} = 2^{-30} \approx 9{,}3 \times 10^{-10}$, donc $p_{30} \approx \frac13$. Si $f$ est la fréquence observée sur $m = 10\,000$ simulations, un intervalle de fluctuation asymptotique au seuil de 95 % est :
+Par linéarité de l'intégrale et la formule du binôme :
 
-$$\boxed{I = \left[\, f - 1{,}96\sqrt{\frac{f(1-f)}{m}} \,;\, f + 1{,}96\sqrt{\frac{f(1-f)}{m}} \,\right]}$$
+$$\begin{aligned} \sum_{k=0}^j (-1)^k\binom{j}{k}u_{i+k} &= \int_0^1 x^i\Big(\sum_{k=0}^j \binom{j}{k}(-x)^k\Big)f(x)\,\mathrm{d}x \\ &= \int_0^1 x^i(1-x)^jf(x)\,\mathrm{d}x \end{aligned}$$
 
-Avec $f \approx \frac13$ et $m = 10\,000$ : $\sqrt{\frac{f(1-f)}{m}} \approx 4{,}7 \times 10^{-3}$, soit un intervalle d'environ $f \pm 9{,}2 \times 10^{-3}$. La valeur théorique $p_{30} \approx 0{,}333$ doit appartenir à $I$.
+La fonction $x \mapsto x^i(1-x)^jf(x)$ est continue et positive sur $[0,1]$. Si son intégrale était nulle, elle serait nulle sur $[0,1]$, donc $f$ serait nulle sur $]0,1[$, puis sur $[0,1]$ par continuité : impossible, comme en Q18. Donc :
+
+$$\boxed{\sum_{k=0}^j (-1)^k\binom{j}{k}u_{i+k} = \int_0^1 x^i(1-x)^jf(x)\,\mathrm{d}x > 0}$$
 
 ### Q20
 #### Solution
+La relation (7) avec $(i,j) = (2,1)$ donne $u_2 - u_3 > 0$, soit $u_3 < \frac13$. Avec $(i,j) = (1,2)$ :
+
+$$u_1 - 2u_2 + u_3 = u_3 - \frac16 > 0$$
+
+Donc :
+
+$$\boxed{u_3 \in \left]\frac16, \frac13\right[}$$
+
+### Q21
+#### Solution
+$f$ est continue sur le segment $[0,1]$, donc majorée par une constante $B$. Pour tout $n \in \mathbb{N}$ :
+
+$$0 < u_n \leq B\int_0^1 x^n\,\mathrm{d}x = \frac{B}{n+1}$$
+
+Pour $\alpha > 0$ et $n \geq 1$, on a donc $0 < \frac{u_n}{n^\alpha} \leq \frac{B}{n^{1+\alpha}}$, terme général d'une série de Riemann convergente ($1+\alpha > 1$). Par comparaison de séries à termes positifs :
+
+$$\boxed{\text{pour tout } \alpha > 0,\ \sum_{n\geq1}\frac{u_n}{n^\alpha} \text{ converge}}$$
+
+Pour $\alpha = 0$, l'affirmation est fausse en général : la loi uniforme sur $[0,1]$ (densité égale à $1$ sur $[0,1]$) est solution du problème pour $u_n = \frac{1}{n+1}$ (Q1), et la série $\sum \frac{1}{n+1}$ diverge.
+
+### Q22
+#### Solution
+Pour $j = 0$, la somme (8) se réduit au terme $k = 0$ :
+
+$$\boxed{\Delta_{n,0} = u_n}$$
+
+### Q23
+#### Solution
+Soit $n \in \mathbb{N}$ et $j \in \{0,\dots,n\}$. Par définition, $\Delta_{n+1,j+1} = \sum_{k=0}^{j+1}(-1)^k\binom{j+1}{k}u_{n+k-j}$. La formule de Pascal $\binom{j+1}{k} = \binom{j}{k} + \binom{j}{k-1}$ (avec $\binom{j}{j+1} = \binom{j}{-1} = 0$) donne :
+
+$$\Delta_{n+1,j+1} = \sum_{k=0}^{j}(-1)^k\binom{j}{k}u_{n+k-j} + \sum_{k=1}^{j+1}(-1)^k\binom{j}{k-1}u_{n+k-j}$$
+
+La première somme est $\Delta_{n,j}$. Dans la seconde, le changement d'indice $\ell = k-1$ donne :
+
+$$\sum_{\ell=0}^{j}(-1)^{\ell+1}\binom{j}{\ell}u_{(n+1)+\ell-j} = -\Delta_{n+1,j}$$
+
+D'où :
+
+$$\boxed{\Delta_{n+1,j+1} = \Delta_{n,j} - \Delta_{n+1,j}}$$
+
+### Q24
+#### Solution
+On remplit le tableau ligne par ligne : la colonne 0 avec Q22, les suivantes avec la relation (9), qui s'écrit `Delta[k, j] = Delta[k-1, j-1] - Delta[k, j-1]` pour $1 \leq j \leq k$. La condition $(CH_k)$ échoue dès qu'un coefficient de la ligne `k` est négatif ou nul ; on ne modifie `info` que s'il vaut encore `-1`, ce qui retient le plus petit `k` fautif.
+
 ```python
-def proportion_A(n):
-    traj = trajectoire(n)
-    return traj.count("A") / len(traj)
+import numpy as np
+
+def test_hausdorff(U):
+    N = len(U) - 1
+    Delta = np.zeros((N+1, N+1))
+    info = -1
+    for k in range(0, N+1):
+        Delta[k, 0] = U[k]
+        if ((Delta[k, 0] <= 0) and (info == -1)):
+            info = k
+        for j in range(1, k+1):
+            Delta[k, j] = Delta[k-1, j-1] - Delta[k, j-1]
+            if ((Delta[k, j] <= 0) and (info == -1)):
+                info = k
+    return (info, Delta)
 ```
 
-Quand $n \to \infty$, la proportion de temps passé dans l'urne A converge vers la probabilité stationnaire :
+### Q25
+#### Solution
+Premier appel : $u_k = \frac{1}{k+1}$ est la suite des moments de la loi uniforme (Q1), dont la densité est adaptée à $\mathcal{M}^*([0,1])$. D'après Q19, tous les $\Delta_{n,j}$ sont strictement positifs (ici $\Delta_{n,j} = \int_0^1 x^{n-j}(1-x)^j\,\mathrm{d}x$, au moins de l'ordre de $10^{-4}$ pour $n \leq 10$, très au-dessus des erreurs d'arrondi) :
 
-$$\boxed{\frac{1}{n+1}\sum_{k=0}^{n} \mathbf{1}_{\{X_k = A\}} \xrightarrow[n\to\infty]{} \frac{1}{3}}$$
+$$\boxed{V[0] = -1}$$
 
-c'est-à-dire vers $\pi_A = \frac13$ (la fréquence empirique le long d'une trajectoire converge vers la distribution stationnaire).
+Second appel : seul $u_3 = 0{,}16$ change, donc les lignes 0, 1 et 2 restent strictement positives. Sur la ligne 3, $\Delta_{3,0} = 0{,}16 > 0$ et $\Delta_{3,1} = u_2 - u_3 > 0$, mais :
+
+$$\Delta_{3,2} = u_1 - 2u_2 + u_3 = 0{,}16 - \frac16 < 0$$
+
+(c'est la condition $u_3 > \frac16$ de Q20 qui est violée). La condition $(CH_3)$ est la première à échouer :
+
+$$\boxed{W[0] = 3}$$
+
+### Q26
+#### Solution
+$h = f_2 - f_1$ est de classe $C^1$ sur $[0,1]$ : $h'$ est continue sur le segment $[0,1]$, donc $|h'|$ y est majorée par une constante $K \geq 0$. L'inégalité des accroissements finis donne :
+
+$$\boxed{\forall (x,y) \in [0,1]^2,\quad |h(x) - h(y)| \leq K|x-y|}$$
+
+### Q27
+#### Solution
+**(a)** $Z_n$ prend un nombre fini de valeurs, toutes dans $[0,1]$ : $h(Z_n)$ et $|Z_n - x|$ admettent une espérance. Par linéarité, $h(x) - E(h(Z_n)) = E\big(h(x) - h(Z_n)\big)$. L'inégalité triangulaire, puis Q26 et la croissance de l'espérance donnent :
+
+$$\boxed{|h(x) - E(h(Z_n))| \leq E\big(|h(x) - h(Z_n)|\big) \leq K\,E(|Z_n - x|)}$$
+
+**(b)** La variance de $|Z_n - x|$ est positive, donc par la formule de Koenig-Huygens $\big(E(|Z_n-x|)\big)^2 \leq E\big((Z_n-x)^2\big)$. En prenant la racine carrée et en reportant dans (a) :
+
+$$\boxed{|h(x) - E(h(Z_n))| \leq K\sqrt{E\big((Z_n-x)^2\big)}}$$
+
+### Q28
+#### Solution
+On choisit $Y_n$ de loi binomiale $\mathcal{B}(n,x)$. Par le théorème de transfert :
+
+$$E(h(Z_n)) = \sum_{k=0}^n h\left(\frac{k}{n}\right)\binom{n}{k}x^k(1-x)^{n-k} = \widehat{h}_n(x)$$
+
+De plus $E(Z_n) = \frac{nx}{n} = x$, donc :
+
+$$E\big((Z_n-x)^2\big) = V(Z_n) = \frac{V(Y_n)}{n^2} = \frac{x(1-x)}{n}$$
+
+Enfin $x(1-x) = \frac14 - \left(x - \frac12\right)^2 \leq \frac14$. D'après Q27(b) :
+
+$$\boxed{|h(x) - \widehat{h}_n(x)| \leq K\frac{\sqrt{x(1-x)}}{\sqrt{n}} \leq \frac{K}{2\sqrt{n}}}$$
+
+(Pour $x = 0$ ou $x = 1$, $Y_n$ est constante et les formules restent vraies.)
+
+### Q29
+#### Solution
+Pour tout $p \in \mathbb{N}$, comme $X_1$ et $X_2$ sont solutions du même problème :
+
+$$\int_0^1 x^ph(x)\,\mathrm{d}x = m_p(X_2) - m_p(X_1) = u_p - u_p = 0$$
+
+Or $\widehat{h}_n$ est une fonction polynomiale : $\widehat{h}_n(x) = \sum_{p=0}^n c_px^p$. Par linéarité :
+
+$$\boxed{\int_0^1 \widehat{h}_n(x)h(x)\,\mathrm{d}x = \sum_{p=0}^n c_p\int_0^1 x^ph(x)\,\mathrm{d}x = 0}$$
+
+### Q30
+#### Solution
+D'après Q29 puis Q28 :
+
+$$\begin{aligned} \int_0^1 h^2(x)\,\mathrm{d}x &= \int_0^1 h(x)\big(h(x) - \widehat{h}_n(x)\big)\,\mathrm{d}x \\ &\leq \int_0^1 |h(x)|\,|h(x) - \widehat{h}_n(x)|\,\mathrm{d}x \\ &\leq \frac{K}{2\sqrt{n}}\int_0^1 |h(x)|\,\mathrm{d}x \end{aligned}$$
+
+D'où :
+
+$$\boxed{\int_0^1 h^2(x)\,\mathrm{d}x \leq \frac{K}{2\sqrt{n}}\int_0^1 |h(x)|\,\mathrm{d}x}$$
+
+### Q31
+#### Solution
+Le membre de gauche ne dépend pas de $n$ et le majorant tend vers $0$ quand $n \to +\infty$ : $\int_0^1 h^2(x)\,\mathrm{d}x = 0$. Comme $h^2$ est continue et positive sur $[0,1]$, $h$ est nulle sur $[0,1]$ ; hors de $[0,1]$, $f_1$ et $f_2$ sont nulles. Donc :
+
+$$\boxed{f_1 = f_2}$$
+
+**Conclusion** : $X_1$ et $X_2$ ont la même loi. Le problème de Hausdorff admet au plus une solution (en loi) parmi les variables dont la densité adaptée est de classe $C^1$ sur $[0,1]$, contrairement au problème de Stieltjes (Q17).
+
+### Q32
+#### Solution
+La formule de Taylor avec reste intégral à l'ordre 1 pour l'exponentielle donne, pour tout réel $x$ :
+
+$$e^x - 1 - x = \int_0^x (x-t)e^t\,\mathrm{d}t$$
+
+Si $x \in [0,1]$ : $0 \leq (x-t)e^t \leq e\,(x-t)$ sur $[0,x]$, donc $0 \leq e^x - 1 - x \leq \frac{e}{2}x^2$. Si $x \in [-1,0]$ : l'intégrale vaut $\int_x^0 (t-x)e^t\,\mathrm{d}t$ avec $0 \leq (t-x)e^t \leq t-x$, donc $0 \leq e^x - 1 - x \leq \frac{x^2}{2}$. Ainsi, avec $C = \frac{e}{2}$ :
+
+$$\boxed{\forall x \in [-1,1],\quad 0 \leq e^x - 1 - x \leq Cx^2}$$
+
+### Q33
+#### Solution
+**(a)** Soit $(\alpha_1,\alpha_2) \in \mathbb{R}^2$ et $s$ un réel tel que $0 < |s| \leq 1$. Par linéarité de l'intégrale :
+
+$$\frac{R_k(\alpha_1+s,\alpha_2) - R_k(\alpha_1,\alpha_2)}{s} - R_{k+1}(\alpha_1,\alpha_2) = \frac1s\int_0^1 t^k e^{\alpha_1t+\alpha_2t^2}\left(e^{st} - 1 - st\right)\mathrm{d}t$$
+
+Pour $t \in [0,1]$, $st \in [-1,1]$, donc d'après Q32 : $0 \leq e^{st} - 1 - st \leq Cs^2t^2$. Par suite :
+
+$$\left|\frac{R_k(\alpha_1+s,\alpha_2) - R_k(\alpha_1,\alpha_2)}{s} - R_{k+1}(\alpha_1,\alpha_2)\right| \leq C\,|s|\,R_{k+2}(\alpha_1,\alpha_2)$$
+
+Le majorant tend vers $0$ quand $s \to 0$ : le taux d'accroissement a une limite. $R_k$ admet donc une dérivée partielle par rapport à sa première variable en tout point, et :
+
+$$\boxed{\partial_1R_k(\alpha_1,\alpha_2) = R_{k+1}(\alpha_1,\alpha_2)}$$
+
+**(b)** $R_0 > 0$ (intégrale sur $[0,1]$ d'une fonction continue strictement positive), donc $F_k = \frac{R_k}{R_0}$ admet des dérivées partielles. Avec $\partial_iR_k = R_{k+i}$ et $\partial_iR_0 = R_i$ (relations (10) et (11)) :
+
+$$\begin{aligned} \partial_iF_k &= \frac{R_{k+i}R_0 - R_kR_i}{R_0^2} \\ &= \frac{R_{k+i}}{R_0} - \frac{R_k}{R_0}\times\frac{R_i}{R_0} \end{aligned}$$
+
+soit :
+
+$$\boxed{\partial_iF_k = F_{k+i} - F_kF_i}$$
+
+**(c)** On note $F_i$, $F_k$, $R_k$ les valeurs en $(\alpha_1,\alpha_2)$. En développant le produit, par linéarité :
+
+$$\int_0^1 (t^i - F_i)(t^k - F_k)e^{\alpha_1t+\alpha_2t^2}\,\mathrm{d}t = R_{k+i} - F_kR_i - F_iR_k + F_iF_kR_0$$
+
+En divisant par $R_0$, on obtient $F_{k+i} - F_kF_i - F_iF_k + F_iF_k = F_{k+i} - F_kF_i$, d'où avec (12) :
+
+$$\boxed{\partial_iF_k(\alpha_1,\alpha_2) = \frac{1}{R_0(\alpha_1,\alpha_2)}\int_0^1 \left(t^i - F_i(\alpha_1,\alpha_2)\right)\left(t^k - F_k(\alpha_1,\alpha_2)\right)e^{\alpha_1t+\alpha_2t^2}\,\mathrm{d}t}$$
+
+### Q34
+#### Solution
+**(a)** Comme $\partial_iR_0 = R_i$, on a $\partial_1G = \frac{R_1}{R_0} - u_1 = F_1 - u_1$ et $\partial_2G = F_2 - u_2$. Les dérivées secondes sont donc $\partial^2_{i,j}G = \partial_iF_j = F_{i+j} - F_iF_j$, continues car les $R_k$ le sont : $G$ est de classe $C^2$ et
+
+$$\boxed{\nabla^2G(\alpha_1,\alpha_2) = \begin{pmatrix} \partial_1F_1(\alpha_1,\alpha_2) & \partial_2F_1(\alpha_1,\alpha_2) \\ \partial_1F_2(\alpha_1,\alpha_2) & \partial_2F_2(\alpha_1,\alpha_2) \end{pmatrix}}$$
+
+Cette matrice est symétrique : $\partial_2F_1 = \partial_1F_2 = F_3 - F_1F_2$.
+
+**(b)** Avec Q33(c), pour $v = \begin{pmatrix} v_1 \\ v_2 \end{pmatrix}$ :
+
+$$\begin{aligned} {}^tv\,\nabla^2G(\alpha_1,\alpha_2)\,v &= \sum_{i=1}^2\sum_{j=1}^2 v_iv_j\,\partial_iF_j(\alpha_1,\alpha_2) \\ &= \frac{1}{R_0}\int_0^1 \big(v_1(t - F_1) + v_2(t^2 - F_2)\big)^2e^{\alpha_1t+\alpha_2t^2}\,\mathrm{d}t \end{aligned}$$
+
+C'est l'intégrale d'une fonction continue et positive : elle est positive, et elle ne s'annule que si $v_1(t-F_1) + v_2(t^2-F_2) = 0$ pour tout $t \in [0,1]$. Ce polynôme en $t$ aurait alors une infinité de racines, donc tous ses coefficients seraient nuls : $v_2 = 0$ puis $v_1 = 0$. Donc, pour $v \neq 0$ :
+
+$$\boxed{{}^tv\,\nabla^2G(\alpha_1,\alpha_2)\,v > 0}$$
+
+**(c)** $\nabla^2G(\alpha_1,\alpha_2)$ est symétrique réelle, ses valeurs propres sont réelles. Si $\lambda$ est une valeur propre et $v \neq 0$ un vecteur propre associé, ${}^tv\,\nabla^2G(\alpha_1,\alpha_2)\,v = \lambda\|v\|^2 > 0$, donc :
+
+$$\boxed{\lambda > 0}$$
+
+**(d)** Sous l'hypothèse faite, le théorème de transfert donne :
+
+$$u_1 = \int_0^1 t\,f(t)\,\mathrm{d}t = \frac{R_1(\alpha_1,\alpha_2)}{R_0(\alpha_1,\alpha_2)} = F_1(\alpha_1,\alpha_2)$$
+
+$$u_2 = \int_0^1 t^2f(t)\,\mathrm{d}t = F_2(\alpha_1,\alpha_2)$$
+
+Donc $\nabla G(\alpha_1,\alpha_2) = \begin{pmatrix} F_1 - u_1 \\ F_2 - u_2 \end{pmatrix} = 0$ : $(\alpha_1,\alpha_2)$ est un point critique de $G$, de classe $C^2$ sur l'ouvert $\mathbb{R}^2$. Comme les valeurs propres de la hessienne en ce point sont strictement positives (c) :
+
+$$\boxed{G \text{ admet un minimum local en } (\alpha_1,\alpha_2)}$$
 
 ## Bilan
 
-- **Partie I** : matrice de transition $P = \frac12(J - I_3)$ symétrique ; $P^2$ se calcule à la main ; valeurs propres $1, -\frac12, -\frac12$ ; diagonalisation orthogonale avec $Q$ explicite ; formule générale $P^n = \left(-\frac12\right)^n I_3 + \frac13\left(1-\left(-\frac12\right)^n\right)J$ (Q1–Q5).
-- **Partie II** : $\mu_n = \mu_0 P^n$ ; ici $P(X_n=A) = \frac13 + \frac23\left(-\frac12\right)^n$ et $P(X_n=B)=P(X_n=C)=\frac13\left(1-\left(-\frac12\right)^n\right)$ ; limite $\frac13$ ; $\pi = (\frac13,\frac13,\frac13)$ unique distribution stationnaire ; convergence depuis toute loi initiale (Q6–Q10).
-- **Partie III** : $P(T_A > n) = 2^{1-n}$, $T_A - 1 \sim \mathcal{G}(\frac12)$, $E(T_A) = 3 = 1/\pi_A$, $\mathrm{Var}(T_A) = 2$ (Q11–Q15).
-- **Partie IV** : simulation Python avec `random.random()` ; estimation de $P(X_n=A)$ par fréquence ; intervalle de fluctuation à 95 % $f \pm 1{,}96\sqrt{f(1-f)/m}$ ; proportion de temps en A → $\pi_A = \frac13$ (Q16–Q20).
-- **Méthodes à retenir** : diagonaliser une matrice symétrique via $P = \frac12(J-I_3)$ et les projecteurs ; exploiter $\mu_n = \mu_0 P^n$ et la limite $P^n \to \frac13 J$ ; temps de retour par matrice restreinte aux états transitoires ou par analyse du premier pas ; en Python, `random.random() < 0.5` pour une épreuve de Bernoulli($\frac12$).
-- **Pré-requis à revoir** : matrices stochastiques et réduction, chaînes de Markov (Chapman-Kolmogorov, stationnarité), lois géométriques, intervalles de fluctuation, module `random`.
-- **Limites** : le corps de l'énoncé n'étant pas extractible en texte localement (voir Présentation), les questions et données numériques sont celles de l'annale publique code 282 ; toute donnée purement graphique (figures) serait traitée par la méthode, la limite étant détaillée dans la revue.
+- **Partie I** : $m_k = \frac{1}{k+1}$ pour la loi uniforme sur $[0,1]$, $m_k = \frac{k!}{\lambda^k}$ pour la loi exponentielle (Q1).
+- **Stieltjes, conditions nécessaires** : ${}^tWH_nW = \int_0^{+\infty} P^2f$ et ${}^tWG_nW = \int_0^{+\infty} xP^2f$ sont positives, donc les valeurs propres de $H_n$ et $G_n$ le sont ; exemple $u_3 \geq \frac29$ ; divergence de $\sum u_n^{-\theta/n}$ (Q2–Q8).
+- **Stieltjes, non-unicité** : $M^4 = -\frac14I_2$ donne $S_{4n+3} = 0$, donc tous les moments de $g$ sont nuls ; $e^{-x^{1/4}}$ et $e^{-x^{1/4}}(1+\sin(x^{1/4}))$ ont les mêmes moments $4\,(4n+3)!$ (Q9–Q17).
+- **Hausdorff, conditions nécessaires** : $\sum_k (-1)^k\binom{j}{k}u_{i+k} = \int_0^1 x^i(1-x)^jf > 0$ ; exemple $u_3 \in \left]\frac16,\frac13\right[$ ; test Python par la relation $\Delta_{n+1,j+1} = \Delta_{n,j} - \Delta_{n+1,j}$, avec $V[0] = -1$ et $W[0] = 3$ (Q18–Q25).
+- **Hausdorff, unicité** : approximation $|h - \widehat{h}_n| \leq \frac{K}{2\sqrt{n}}$ par la loi binomiale, puis $\int_0^1 h^2 = 0$ (Q26–Q31).
+- **Problème tronqué** : $\partial_iF_k = F_{k+i} - F_kF_i$, hessienne de $G$ à valeurs propres strictement positives, minimum local au point où $F_1 = u_1$ et $F_2 = u_2$ (Q32–Q34).
+- **Méthodes à retenir** : traduire une forme quadratique en intégrale d'un carré ; lier signe de ${}^tWAW$ et signe des valeurs propres d'une matrice symétrique ; intégrer par parties sur un segment avant de passer à la limite ; dériver une intégrale à paramètre à la main, par majoration du taux d'accroissement.
