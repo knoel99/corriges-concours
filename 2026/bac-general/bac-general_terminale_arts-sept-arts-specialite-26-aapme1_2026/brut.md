@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-L’épreuve d’arts plastiques dure 3 h 30. La première partie, obligatoire et notée sur 12 points, demande une réflexion sur le rapport au réel à partir de deux œuvres au moins du corpus et de références personnelles. Pour la deuxième partie, notée sur 8 points, le candidat indique sur sa copie l’unique sujet qu’il traite. Les deux propositions sont rédigées ici.
+L’épreuve d’arts plastiques dure 3 h 30. La première partie, obligatoire et notée sur 12 points, demande une réflexion sur le rapport au réel à partir de deux œuvres au moins du corpus et de références personnelles. Pour la deuxième partie, notée sur 8 points, le candidat indique sur sa copie l’unique sujet qu’il traite. Le commentaire (sujet A) ou la note d’intention (sujet B) tient en une à deux pages. La note s’accompagne obligatoirement de quelques schémas et croquis. Les deux propositions sont rédigées ici.
 
 **Première partie — Documenter ou augmenter le réel**
 
@@ -48,7 +50,7 @@ Dans son enquête du 6 avril 2024 pour *Le Monde*, Selma Chougar demande si Midj
 
 * * *
 
-Chougar relève sur les réseaux sociaux des paysages qui évoquent la peinture à l’huile, des architectures futuristes et des scènes proches du cubisme. Leur apparence semble familière jusqu’à ce que la mention « AI Art » renseigne sur leur mode de production. L’utilisateur peut essayer rapidement une hypothèse de composition ou associer deux répertoires visuels. Le titre de l’article, qui rapproche impressionnisme et esthétique des samouraïs, rend visible cette possibilité d’association. Un amateur peut ainsi éprouver une idée avant d’avoir appris à en peindre les détails. La facilité porte à la fois sur la fabrication et sur la circulation. Le verbe « inonder » traduit la réserve de la journaliste face à l’abondance des images publiées, dont la qualité lui paraît variable. Son constat sur la diffusion laisse ouverte la question du travail qui précède la publication de chaque image.
+Chougar relève sur les réseaux sociaux des paysages qui évoquent la peinture à l’huile, des architectures futuristes et des scènes proches du cubisme. Leur apparence semble familière jusqu’à ce que la mention « AI Art » renseigne sur leur mode de production. L’utilisateur peut essayer rapidement une hypothèse de composition ou associer deux répertoires visuels. Le titre de l’article, qui rapproche impressionnisme et esthétique des samouraïs, rend visible cette possibilité d’association. Un amateur peut ainsi éprouver une idée avant d’avoir appris à en peindre les détails. L’IA permet de multiplier les variantes en peu de temps. Les réseaux sociaux facilitent ensuite leur diffusion. Le verbe « inonder » traduit la réserve de la journaliste face à l’abondance des images publiées, dont la qualité lui paraît variable. Son constat sur la diffusion laisse ouverte la question du travail qui précède la publication de chaque image.
 
 * * *
 
@@ -74,7 +76,48 @@ Je propose une exposition autour de *Roue de bicyclette* de Marcel Duchamp. Je p
 
 À l’entrée, une cloison oblique ménage un court vestibule. Deux verbes y sont inscrits à hauteur du regard, « rouler » et « s’asseoir ». Ce seuil active le souvenir de gestes familiers. Au bout de la cloison, le visiteur découvre la roue de face. La jante dessine un cercle au-dessus du tabouret. Dans la salle, un passage large invite à se décaler et à voir l’assemblage de biais. Le cercle apparaît alors comme une ellipse. L’œil suit la fourche jusqu’à l’assise, qui se lit comme un socle. Le mouvement du visiteur transforme l’image qu’il se fait d’un objet demeuré immobile.
 
+*Plan du parcours vu de dessus, sans échelle.* À l’entrée, la cloison oblique guide le visiteur vers le point 1. Le rectangle central délimite la vitrine et le trait intérieur figure la roue vue par la tranche. Les flèches indiquent le trajet du visiteur, les pointillés les directions de son regard.
+
+```text
+┌───────────────────────────────────┐
+│                                   │
+│     Passage de 1,50 m minimum     │
+│                                   │
+│           ┌───────────┐           │
+│           │ ───────── │           │
+│           └───────────┘           │
+│                 ·     ·           │
+│                 ·        ·  Cartel│
+│                 ·           ·
+│                 1 ───────────→ 2 ───→ Table
+│                 ↑
+└───────────      │      ───────────┘
+            ╲     │      │
+Entrée ───────────┘      │
+─────────────────────────┘
+```
+
 L’œuvre occupe le centre d’une salle claire. Elle est présentée sur un support stable, dans une vitrine dégagée sur ses quatre côtés selon les conditions fixées avec le prêteur. L’éclairage fixe et diffus laisse voir le métal et le bois peint tout en limitant les reflets. La vitrine et les cloisons sont indépendantes de l’assemblage, qui demeure dans sa configuration de prêt. Le plan réserve un passage de plain-pied d’au moins 1,50 m autour de la vitrine pour permettre à des personnes debout ou assises de rejoindre les deux points de vue. Un cartel lisible depuis le passage indique le métal, le bois peint et les dimensions de l’œuvre. Il donne aussi les trois repères qui distinguent la conception à Paris en 1913, la photographie de 1916 et la réalisation de cet exemplaire à Milan en 1964. Le visiteur peut ainsi comprendre comment un document a servi à transmettre la disposition des objets.
+
+*Croquis de l’assemblage depuis les points 1 et 2 du plan.*
+
+```text
+    1. De face            2. De biais
+      .─────.                 .─.
+    ╱    │    ╲             ╱  │  ╲
+   ╱  ╲  │  ╱  ╲           │ ╲ │ ╱ │
+  │──────●──────│          │───●───│
+   ╲  ╱  ║  ╲  ╱           │ ╱ ║ ╲ │
+    ╲    ║    ╱             ╲  ║  ╱
+      '──╫──'                 '╫'
+         ║                     ║
+      ═══╩═══               ═══╩═══
+      ││   ││               │ │ │ │
+      ╱├───┤╲               ╱ ├─┤ ╲
+     │ │   │ │             │  │ │  │
+     ├─┼───┼─┤             ├──┼─┼──┤
+     ╱ │   │ ╲             ╱  │ │  ╲
+```
 
 Après la salle, un espace de médiation propose un disque simple dont le visiteur peut modifier l’orientation sur une table. Le disque est présenté comme un dispositif d’observation. En le regardant de face puis de biais, chacun peut comparer ce qu’il voit avec sa première vision de la roue. La table, accessible en position assise, laisse la place à deux visiteurs pour échanger leurs observations. Cette expérience, située après la rencontre avec l’œuvre, permet de nommer ce qu’un déplacement a changé dans la perception de la forme.
 

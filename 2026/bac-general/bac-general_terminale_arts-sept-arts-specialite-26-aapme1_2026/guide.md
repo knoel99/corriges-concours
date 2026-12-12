@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Ce sujet d’arts plastiques dure **3 h 30**. La première partie est obligatoire et vaut **12 points**. Elle demande d’analyser au moins deux des quatre œuvres de l’annexe 1, puis de développer une réflexion personnelle sur le rapport au réel en mobilisant d’autres œuvres. La seconde vaut **8 points**. Choisissez et indiquez sur la copie le sujet A, commentaire critique à partir de l’annexe 2, ou le sujet B, note d’intention pour un projet d’exposition. Les deux options sont développées ici pour l’entraînement. Chaque proposition offre une manière de répondre à la consigne.
 
-Vous pouvez consacrer 20 minutes à lire les annexes et à bâtir les plans, 1 h 40 à la première partie, 1 h 15 au sujet choisi et 15 minutes à la relecture. Appuyez vos analyses sur les notices et sur les reproductions, aux pages 3 à 7 du PDF. Pour le sujet B, un croquis sur les feuilles A4 fournies peut préciser le trajet proposé.
+Vous pouvez consacrer 20 minutes à lire les annexes et à bâtir les plans, 1 h 40 à la première partie, 1 h 15 au sujet choisi et 15 minutes à la relecture. Appuyez vos analyses sur les notices et sur les reproductions, aux pages 3 à 7 du PDF. Pour la deuxième partie, rédigez **une à deux pages** sur le sujet choisi. Pour le sujet B, accompagnez obligatoirement la note de **quelques schémas et croquis**. Sur les feuilles A4 fournies, vous pouvez par exemple tracer le parcours et dessiner ce que le visiteur voit à deux endroits de la salle.
 
 ## Première partie — Documenter ou augmenter le réel
 
@@ -26,7 +28,7 @@ L’axe du **rapport au réel** porte sur ce que l’œuvre prélève du monde e
 
 **Rappels de cours.** Une représentation produit une image de son référent par des choix de cadrage, de composition, de couleur ou de matière. La présentation d’un assemblage donne à voir les objets eux-mêmes dans une disposition choisie. Documenter peut consister à rendre un milieu observable ou à conserver la trace d’une disposition. Augmenter le réel peut aussi bien passer par le grand format d’un tirage que par l’association de deux objets ou par les dimensions d’une sculpture. Pour préciser chaque opération, repérez ce qui reste reconnaissable et ce que le spectateur découvre grâce au travail de l’artiste.
 
-L’exercice demande une analyse **comparée** et une réflexion personnelle. Le verbe « analyser » appelle des observations situées, puis l’explication de leurs effets. Le recours à des œuvres de votre choix permet de mettre une hypothèse à l’épreuve. Un rapprochement entre deux œuvres de techniques différentes est fécond si vous nommez précisément le lien, par exemple l’usage transformé d’un objet ou le rôle de l’échelle dans la perception.
+L’exercice demande une analyse **méthodique** et une réflexion personnelle. Le verbe « analyser » appelle des observations situées, puis l’explication de leurs effets. Le recours à des œuvres de votre choix permet de mettre une hypothèse à l’épreuve. Un rapprochement entre deux œuvres de techniques différentes est fécond si vous nommez précisément le lien, par exemple l’usage transformé d’un objet ou le rôle de l’échelle dans la perception.
 
 ### Problématique
 
@@ -133,7 +135,7 @@ L’annexe 2 propose une capture et la retranscription du début d’une enquêt
 
 Suivez une image depuis sa production jusqu’à sa présentation. Examinez à quels moments la facilité signalée par Chougar intervient, puis ce qu’une démarche artistique peut faire des possibilités décrites dans le document.
 
-### Partie I — Une pratique plus accessible, des images plus faciles à diffuser
+### Partie I — Une pratique plus accessible, des images plus nombreuses sur les réseaux
 
 > [!INDICATION]
 > Relevez des indices qui renseignent sur l’apparence d’une image et sur sa fabrication. Expliquez comment on obtient ces deux informations dans le document.
@@ -141,7 +143,7 @@ Suivez une image depuis sa production jusqu’à sa présentation. Examinez à q
 #### Solution
 
 - **I.1 — L’accès à des effets visuels identifiables.** Les exemples de l’huile, du cubisme et de l’architecture futuriste illustrent la possibilité de produire rapidement un rendu évocateur. La consigne écrite permet à un amateur de travailler d’abord sur l’effet recherché et d’en essayer des variantes. La question de Chougar sur l’équivalent augmenté du peintre amateur mérite alors d’être précisée. La prise en main du logiciel et celle du pinceau engagent des savoir-faire différents.
-- **I.2 — La découverte du procédé à la lecture d’une légende.** La végétation floue et les ailes déployées donnent à l’illustration l’apparence d’une photographie rapprochée. La légende fait lire cette vraisemblance comme un effet de génération. La mention « AI Art » joue un rôle voisin dans les exemples de publications. La facilité de circulation explique pourquoi le lecteur découvre les images en série, avec des informations de provenance plus ou moins mises en avant. L’extrait établit surtout le point de vue d’une observatrice sur cette diffusion et laisse à examiner les étapes de travail de l’auteur.
+- **I.2 — La découverte du procédé à la lecture d’une légende.** La végétation floue et les ailes déployées donnent à l’illustration l’apparence d’une photographie rapprochée. La légende fait lire cette vraisemblance comme un effet de génération. La mention « AI Art » joue un rôle voisin dans les exemples de publications. Le verbe « inonder » suggère que la rapidité de la génération permet à chacun de multiplier les images publiées. Les réseaux sociaux en assurent la diffusion. L’extrait établit surtout le point de vue d’une observatrice sur cette diffusion et laisse à examiner les étapes de travail de l’auteur.
 - **Transition.** Le logiciel accélère la réalisation d’un premier état. L’analyse doit maintenant porter sur ce que l’auteur fait de cet état.
 
 ### Partie II — Les décisions artistiques s’exercent pendant et après la génération
@@ -198,7 +200,7 @@ Suivez une image depuis sa production jusqu’à sa présentation. Examinez à q
 
 #### Solution
 
-La note d’intention présente, à partir d’une seule œuvre de l’annexe 1, le sens du projet et les moyens de le rendre perceptible. Elle peut prendre la première personne. L’exposition s’intitule **Encore plus déroutant** et respecte l’intégrité de l’œuvre. Les dimensions de *Roue de bicyclette*, 126,5 × 31,5 × 63,5 cm, et sa construction en métal et bois peint aident à prévoir son implantation. La notice permet d’identifier précisément la version à présenter.
+La note d’intention présente, à partir d’une seule œuvre de l’annexe 1, le sens du projet et les moyens de le rendre perceptible. Vous pouvez l’écrire à la première personne. Les schémas et croquis qui l’accompagnent doivent permettre de comprendre vos choix de présentation. L’exposition s’intitule **Encore plus déroutant** et respecte l’intégrité de l’œuvre. Les dimensions de *Roue de bicyclette*, 126,5 × 31,5 × 63,5 cm, et sa construction en métal et bois peint aident à prévoir son implantation. La notice permet d’identifier précisément la version à présenter.
 
 **Rappels de cours.** La **scénographie** organise l’espace, l’éclairage, la visibilité et la circulation. La **médiation** aide à interpréter une œuvre, par exemple au moyen d’un cartel ou d’un dispositif d’observation. Une note d’intention relie ces moyens à une expérience précise du public.
 
@@ -264,7 +266,48 @@ Je propose une exposition autour de *Roue de bicyclette* de Marcel Duchamp. Je p
 
 À l’entrée, une cloison oblique ménage un court vestibule. Deux verbes y sont inscrits à hauteur du regard, « rouler » et « s’asseoir ». Ce seuil active le souvenir de gestes familiers. Au bout de la cloison, le visiteur découvre la roue de face. La jante dessine un cercle au-dessus du tabouret. Dans la salle, un passage large invite à se décaler et à voir l’assemblage de biais. Le cercle apparaît alors comme une ellipse. L’œil suit la fourche jusqu’à l’assise, qui se lit comme un socle. Le mouvement du visiteur transforme l’image qu’il se fait d’un objet demeuré immobile.
 
+*Plan du parcours vu de dessus, sans échelle.* À l’entrée, la cloison oblique guide le visiteur vers le point 1. Le rectangle central délimite la vitrine et le trait intérieur figure la roue vue par la tranche. Les flèches indiquent le trajet du visiteur, les pointillés les directions de son regard.
+
+```text
+┌───────────────────────────────────┐
+│                                   │
+│     Passage de 1,50 m minimum     │
+│                                   │
+│           ┌───────────┐           │
+│           │ ───────── │           │
+│           └───────────┘           │
+│                 ·     ·           │
+│                 ·        ·  Cartel│
+│                 ·           ·
+│                 1 ───────────→ 2 ───→ Table
+│                 ↑
+└───────────      │      ───────────┘
+            ╲     │      │
+Entrée ───────────┘      │
+─────────────────────────┘
+```
+
 L’œuvre occupe le centre d’une salle claire. Elle est présentée sur un support stable, dans une vitrine dégagée sur ses quatre côtés selon les conditions fixées avec le prêteur. L’éclairage fixe et diffus laisse voir le métal et le bois peint tout en limitant les reflets. La vitrine et les cloisons sont indépendantes de l’assemblage, qui demeure dans sa configuration de prêt. Le plan réserve un passage de plain-pied d’au moins 1,50 m autour de la vitrine pour permettre à des personnes debout ou assises de rejoindre les deux points de vue. Un cartel lisible depuis le passage indique le métal, le bois peint et les dimensions de l’œuvre. Il donne aussi les trois repères qui distinguent la conception à Paris en 1913, la photographie de 1916 et la réalisation de cet exemplaire à Milan en 1964. Le visiteur peut ainsi comprendre comment un document a servi à transmettre la disposition des objets.
+
+*Croquis de l’assemblage depuis les points 1 et 2 du plan.*
+
+```text
+    1. De face            2. De biais
+      .─────.                 .─.
+    ╱    │    ╲             ╱  │  ╲
+   ╱  ╲  │  ╱  ╲           │ ╲ │ ╱ │
+  │──────●──────│          │───●───│
+   ╲  ╱  ║  ╲  ╱           │ ╱ ║ ╲ │
+    ╲    ║    ╱             ╲  ║  ╱
+      '──╫──'                 '╫'
+         ║                     ║
+      ═══╩═══               ═══╩═══
+      ││   ││               │ │ │ │
+      ╱├───┤╲               ╱ ├─┤ ╲
+     │ │   │ │             │  │ │  │
+     ├─┼───┼─┤             ├──┼─┼──┤
+     ╱ │   │ ╲             ╱  │ │  ╲
+```
 
 Après la salle, un espace de médiation propose un disque simple dont le visiteur peut modifier l’orientation sur une table. Le disque est présenté comme un dispositif d’observation. En le regardant de face puis de biais, chacun peut comparer ce qu’il voit avec sa première vision de la roue. La table, accessible en position assise, laisse la place à deux visiteurs pour échanger leurs observations. Cette expérience, située après la rencontre avec l’œuvre, permet de nommer ce qu’un déplacement a changé dans la perception de la forme.
 
