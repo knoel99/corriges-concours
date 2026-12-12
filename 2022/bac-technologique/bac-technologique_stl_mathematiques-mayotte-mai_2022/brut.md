@@ -4,6 +4,8 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve d'enseignement de spécialité « Physique-Chimie et Mathématiques » de la série Sciences et Technologies de Laboratoire, session 2022 (sujet de Mayotte, mai 2022), durée 3 h, calculatrice avec mode examen actif autorisée. La répartition annoncée en page de garde est de 14 points de physique-chimie et 6 points de mathématiques. Quatre exercices :
@@ -11,15 +13,15 @@
 - **Exercice 1 (4 points, physique-chimie et mathématiques)** — décomposition du méthyltrichlorosilane (MTS) dans le procédé de dépôt de carbure de silicium : cinétique chimique (temps de demi-réaction, constante de vitesse, vitesse de disparition), puis exploitation d'un modèle exponentiel $C(t)$ (dérivée, sens de variation de la vitesse, résolution d'une équation).
 - **Exercice 2 (6 points, physique-chimie)** — ascension d'un ballon-sonde (poids, poussée d'Archimède, frottement, seconde loi de Newton, vitesse limite) puis chute et vitesse limite de Luke Aikins (chute libre, équation horaire, lectures graphiques).
 - **Exercice 3 (4 points, mathématiques)** — quatre questions au choix parmi six, indépendantes, notées 1 point chacune : nombre dérivé et équation de tangente, sens de variation d'une primitive, équation différentielle du premier ordre, dérivée et variations d'une fonction, logarithme décimal.
-- **Exercice 4 (6 points, physique-chimie, au choix du candidat : A ou B)** — A : l'éthylotest (équation d'oxydoréduction, quantités de matière, pile à combustible, taux d'alcoolémie) ; B : l'adrénaline (groupes caractéristiques, chiralité, couple acide-base, constante d'acidité, dosage d'une dose). Le corrigé traite les deux options.
-
-**Limite de la source** : le sujet a été extrait en texte ; les graphiques et schémas (concentration en MTS, bilan de forces du ballon, vitesse de chute, courbe de $h$, schéma de la pile, formules topologiques de l'adrénaline) ne sont pas reproduits. Pour les questions qui s'y appuient, la méthode est donnée, la réponse déductible du texte ou du modèle est indiquée, et la limite est signalée dans la revue.
+- **Exercice 4 (6 points, physique-chimie, au choix du candidat : A ou B)** — A : l'éthylotest (équation d'oxydoréduction, quantités de matière, pile à combustible, taux d'alcoolémie) ; B : l'adrénaline (groupes caractéristiques, chiralité, couple acide-base, constante d'acidité, masse d'adrénaline par dose). Le corrigé traite les deux options.
 
 ## Exercice 1 — Le carbure de silicium SiC (physique-chimie et mathématiques)
 
 ### Q1
 #### Solution
-Le temps de demi-réaction $t_{1/2}$ est la date à laquelle la concentration en réactif limitant a diminué de moitié : on cherche $t$ tel que $C(t) = C(0)/2$. La concentration initiale se lit sur le graphe : $C(0) = 0{,}30$ mol·L⁻¹, donc on cherche la date à laquelle $C = 0{,}15$ mol·L⁻¹. La lecture graphique donne :
+La transformation est totale et le volume constant. À mi-réaction, la moitié du MTS initial a donc disparu. On cherche $t$ tel que $C(t) = C(0)/2$.
+
+La concentration initiale se lit sur le graphe : $C(0) = 0{,}30$ mol·L⁻¹, donc on cherche la date à laquelle $C = 0{,}15$ mol·L⁻¹. La lecture graphique donne :
 
 $$\boxed{t_{1/2} \approx 20\ \text{min}}$$
 
@@ -29,15 +31,19 @@ Cohérence avec le modèle introduit à la question 5 : $0{,}30\,\mathrm{e}^{-0{
 #### Solution
 Avec $t_{1/2} = \ln 2 / k$ :
 
-$$k = \frac{\ln 2}{t_{1/2}} = \frac{0{,}693}{20}$$
+$$k = \frac{\ln 2}{t_{1/2}} \approx \frac{0{,}693}{20}\ \text{min}^{-1}$$
 
 $$\boxed{k \approx 3{,}5 \times 10^{-2}\ \text{min}^{-1}}$$
 
-$k$ est une constante de vitesse : son unité est l'inverse d'un temps, ici le $\text{min}^{-1}$ (le temps étant exprimé en minutes). Cette valeur est cohérente avec le coefficient $0{,}035$ du modèle exponentiel de la question 5.
+Dans la relation donnée, $\ln 2$ est sans dimension. L'unité de $k$ est donc l'inverse d'un temps, ici le $\text{min}^{-1}$ (le temps étant exprimé en minutes). Cette valeur est cohérente avec le coefficient $0{,}035$ du modèle exponentiel de la question 5.
 
 ### Q3
 #### Solution
-La vitesse de disparition du MTS à la date $t$ est l'opposé du coefficient directeur de la tangente à la courbe $C(t)$ en $t$ : $v(t) = -\dfrac{dC}{dt}$. À $t = 10$ min, la tangente a un coefficient directeur d'environ $-7 \times 10^{-3}$, d'où, par lecture graphique, une vitesse de l'ordre de $7 \times 10^{-3}$ mol·L⁻¹·min⁻¹.
+La vitesse de disparition du MTS à la date $t$ est l'opposé du coefficient directeur de la tangente à la courbe $C(t)$ en $t$ : $v(t) = -\dfrac{dC}{dt}$.
+
+On trace la tangente au point d'abscisse $10$ min sur le graphe de la page 2. Sur cette droite, on lit par exemple les points de coordonnées approchées $(2\,;\,0{,}27)$ et $(29\,;\,0{,}07)$, en minutes et en mol·L⁻¹. On obtient
+
+$$v(10) \approx -\frac{0{,}07-0{,}27}{29-2} \approx 7{,}4 \times 10^{-3}\ \text{mol}\cdot\text{L}^{-1}\cdot\text{min}^{-1}.$$
 
 Cette valeur est confirmée par le modèle de la question 5, $v(10) = -C'(10) = 1{,}05 \times 10^{-2} \times \mathrm{e}^{-0{,}35}$ :
 
@@ -47,7 +53,7 @@ $$v(10) \approx 7{,}4 \times 10^{-3}\ \text{mol}\cdot\text{L}^{-1}\cdot\text{min
 #### Solution
 La vitesse de disparition passe de $1{,}0 \times 10^{-2}$ mol·L⁻¹·min⁻¹ à $t = 1$ min à $3{,}5 \times 10^{-3}$ mol·L⁻¹·min⁻¹ à $t = 30$ min, pendant que la concentration en MTS diminue.
 
-**Conclusion** : la vitesse de disparition du MTS diminue au cours du temps, comme la concentration du réactif. La vitesse de la transformation est d'autant plus grande que la concentration en MTS est élevée : à mesure que le MTS est consommé, les rencontres entre espèces réactives se raréfient et la vitesse chute.
+**Conclusion** : la vitesse de disparition du MTS diminue au cours du temps, comme la concentration du réactif. La vitesse de la transformation est d'autant plus grande que la concentration en MTS est élevée.
 
 ### Q5
 #### Solution
@@ -67,7 +73,7 @@ $$v'(t) = -C''(t) = -3{,}675 \times 10^{-4}\,\mathrm{e}^{-0{,}035\,t}$$
 
 Comme $\mathrm{e}^{-0{,}035\,t} > 0$ pour tout $t$, on a $v'(t) < 0$ sur $[0\,;\,50]$ : **la vitesse de disparition du MTS est strictement décroissante au cours du temps**.
 
-Comparaison avec la question 4 : les deux vitesses relevées ($1{,}0 \times 10^{-2}$ à 1 min, $3{,}5 \times 10^{-3}$ à 30 min) décroissaient elles aussi ; l'étude de la fonction $v$ confirme quantitativement la conclusion de l'analyse expérimentale.
+Comme à la question 4, la vitesse diminue quand la concentration en MTS baisse. Le modèle confirme ainsi le sens de variation observé.
 
 ### Q7
 #### Solution
@@ -83,7 +89,7 @@ $$t = \frac{\ln 10}{0{,}035} \approx 65{,}8\ \text{min}$$
 
 $$\boxed{t = \frac{\ln 10}{0{,}035}\ \text{min} \approx 66\ \text{min}}$$
 
-Remarque : cette date est postérieure au bout de l'intervalle de modélisation $[0\,;\,50]$ (à $t = 50$ min, il reste encore environ 17 % du MTS) ; la valeur 66 min s'entend comme l'extrapolation du modèle.
+Sur $[0\,;\,50]$, la concentration décroît et $C(50)/C(0) = \mathrm{e}^{-1{,}75} \approx 0{,}174$. **Le seuil n'est donc pas atteint sur l'intervalle de l'énoncé.** Si l'on prolonge le modèle, la proportion restante est au plus égale à 10 % à partir de l'instant calculé, soit environ 66 min.
 
 ## Exercice 2 — « L'incroyable saut sans parachute de Lucky Luke » (physique-chimie)
 
@@ -97,7 +103,7 @@ $$m = 1{,}53 + 3{,}80 + 0{,}22 + 0{,}15 = 5{,}70\ \text{kg}$$
 
 Le poids a pour norme $P = m\,g$ :
 
-$$P = 5{,}70 \times 9{,}81 = 55{,}9\ \text{N}$$
+$$P = 5{,}70 \times 9{,}81 \approx 55{,}9\ \text{N}$$
 
 $$\boxed{P \approx 56\ \text{N}}$$
 
@@ -105,17 +111,23 @@ $$\boxed{P \approx 56\ \text{N}}$$
 #### Solution
 Au décollage, le mouvement est vertical ascendant et accéléré. La seconde loi de Newton impose alors que la résultante $\vec{F}_A + \vec{P} + \vec{f}$ soit verticale, orientée vers le haut, donc que $F_A > P + f$ ; le frottement de l'air, opposé au mouvement, est orienté vers le bas, tout comme le poids.
 
-La représentation correcte est donc **la situation où la poussée d'Archimède (vers le haut) est plus longue que le poids et que le frottement, tous deux représentés vers le bas** (les trois schémas ne sont pas reproduits dans la source texte ; les critères ci-dessus permettent de l'identifier sans ambiguïté).
+C'est la **situation C**. La situation A omet le poids. Dans la situation B, la somme des deux forces dirigées vers le bas l'emporte sur la poussée d'Archimède.
 
 ### Q3
 #### Solution
 Avec $V = 9{,}0$ m³ :
 
-$$F_A = \rho_{air} \cdot V \cdot g = 1{,}22 \times 9{,}0 \times 9{,}81 = 107{,}7\ \text{N}$$
+$$
+\begin{aligned}
+F_A &= \rho_{air} \cdot V \cdot g \\
+    &= 1{,}22 \times 9{,}0 \times 9{,}81\ \text{N} \\
+    &\approx 107{,}7\ \text{N}
+\end{aligned}
+$$
 
 $$\boxed{F_A \approx 108\ \text{N}}$$
 
-Comparaison : $F_A \approx 108\ \text{N} > P \approx 56\ \text{N}$. La poussée d'Archimède est environ le double du poids : le système s'élève, ce qui est cohérent avec un début d'envol accéléré.
+Comparaison : $F_A \approx 108\ \text{N} > P \approx 56\ \text{N}$. La poussée d'Archimède est environ le double du poids. Au départ, $v = 0$ et le frottement est nul. La résultante est donc dirigée vers le haut, ce qui explique le décollage.
 
 ### Q4
 #### Solution
@@ -133,7 +145,7 @@ $$\boxed{a_z = -g + \frac{1}{m}\,(F_A - f)}$$
 
 ### Q5
 #### Solution
-En régime permanent, le système se déplace à vitesse constante : son vecteur vitesse ne varie plus, donc son accélération, définie comme la dérivée du vecteur vitesse, est nulle :
+En régime permanent, le système se déplace verticalement vers le haut à vitesse constante : son vecteur vitesse ne varie plus, donc son accélération, définie comme la dérivée du vecteur vitesse, est nulle :
 
 $$\vec{a} = \frac{d\vec{v}}{dt} = \vec{0}$$
 
@@ -141,13 +153,25 @@ $$\vec{a} = \frac{d\vec{v}}{dt} = \vec{0}$$
 #### Solution
 Avec $a_z = 0$, l'expression de la question 4 donne :
 
-$$f_{\lim} = F_A - m\,g = 107{,}7 - 55{,}9 = 51{,}8\ \text{N}$$
+$$
+\begin{aligned}
+f_{\lim} &= F_A - m\,g \\
+         &= (107{,}7138 - 55{,}917)\ \text{N} \\
+         &= 51{,}7968\ \text{N}
+\end{aligned}
+$$
 
 Or $f = K v^2$, d'où :
 
-$$v_{\lim} = \sqrt{\frac{F_A - m\,g}{K}} = \sqrt{\frac{51{,}8}{0{,}31}} \approx 12{,}9\ \text{m}\cdot\text{s}^{-1}$$
+$$
+\begin{aligned}
+v_{\lim} &= \sqrt{\frac{F_A - m\,g}{K}} \\
+         &= \sqrt{\frac{51{,}7968}{0{,}31}}\ \text{m}\cdot\text{s}^{-1} \\
+         &\approx 12{,}926\ \text{m}\cdot\text{s}^{-1}
+\end{aligned}
+$$
 
-$$\boxed{v_{\lim} \approx 13\ \text{m}\cdot\text{s}^{-1} \approx 46\ \text{km}\cdot\text{h}^{-1}}$$
+$$\boxed{v_{\lim} \approx 13\ \text{m}\cdot\text{s}^{-1} \approx 47\ \text{km}\cdot\text{h}^{-1}}$$
 
 **Partie B — Étude du mouvement de Luke Aikins**
 
@@ -171,21 +195,21 @@ $$\boxed{v_z = g \cdot t}$$
 #### Solution
 Le modèle de la chute libre est valable tant que la courbe $v(t)$ se confond avec la droite $v = g\,t$ (tangente à l'origine, de pente $g = 9{,}81$ m·s⁻²) : l'écart qui apparaît ensuite traduit la croissance du frottement de l'air, qui finit par limiter la vitesse.
 
-D'après le graphe, la courbe quitte la droite après quelques secondes seulement — de l'ordre de 5 s, lorsque la vitesse atteint une cinquantaine de m·s⁻¹ — puis s'incurve et plafonne (lecture graphique ; le graphe n'est pas reproduit dans la source texte).
+À 2 s, on lit environ 19 m·s⁻¹ sur le graphe de la page 7, pour $gt \approx 19{,}6$ m·s⁻¹. À 3 s, on lit environ 27 m·s⁻¹, pour 29,4 m·s⁻¹ en chute libre. À 5 s, l'écart est net, avec environ 39 m·s⁻¹ au lieu de 49 m·s⁻¹.
 
-**Conclusion** : le modèle de la chute libre ne rend compte du saut que durant les toutes premières secondes de la chute, avant que le frottement de l'air ne devienne prépondérant.
+**Le modèle de chute libre convient donc pendant environ les deux premières secondes**, à la précision de la lecture graphique. Ensuite, le frottement de l'air n'est plus négligeable devant le poids.
 
 ### Q10
 #### Solution
 En régime permanent, la courbe $v(t)$ présente un palier dont l'ordonnée se lit directement sur le graphe :
 
-$$v_{\lim} \approx 55\ \text{m}\cdot\text{s}^{-1}$$
+$$v_{\lim} \approx 53{,}5\ \text{m}\cdot\text{s}^{-1}$$
 
 La valeur annoncée vaut, convertie en unités SI :
 
-$$200\ \text{km}\cdot\text{h}^{-1} = \frac{200}{3{,}6} \approx 55{,}6\ \text{m}\cdot\text{s}^{-1}$$
+$$200\ \text{km}\cdot\text{h}^{-1} = \frac{200}{3{,}6}\ \text{m}\cdot\text{s}^{-1} \approx 55{,}6\ \text{m}\cdot\text{s}^{-1}$$
 
-Les deux valeurs coïncident : la vitesse limite lue sur le graphe est bien de l'ordre de 200 km·h⁻¹, cohérente avec l'annonce de l'énoncé.
+Le palier correspond à environ $53{,}5 \times 3{,}6 \approx 193$ km·h⁻¹, soit environ 4 % de moins que la valeur annoncée. La vitesse limite est donc bien de l'ordre de 200 km·h⁻¹.
 
 ## Exercice 3 — Quatre questions au choix parmi six (mathématiques)
 
@@ -195,7 +219,14 @@ Le candidat choisit quatre questions parmi les six ; le corrigé traite les six,
 #### Solution
 **a)** Les points $A(-3\,;\,-2)$ et $B(-2\,;\,-4)$ appartiennent à $T$. Le coefficient directeur de $T$ est :
 
-$$a = \frac{y_B - y_A}{x_B - x_A} = \frac{-4 - (-2)}{-2 - (-3)} = \frac{-2}{1} = -2$$
+$$
+\begin{aligned}
+a &= \frac{y_B - y_A}{x_B - x_A} \\
+  &= \frac{-4 - (-2)}{-2 - (-3)} \\
+  &= \frac{-2}{1} \\
+  &= -2
+\end{aligned}
+$$
 
 L'équation réduite est $y = -2x + p$ ; avec $B(-2\,;\,-4)$ : $-4 = 4 + p$, donc $p = -8$ :
 
@@ -205,16 +236,18 @@ $$\boxed{T : y = -2x - 8}$$
 
 $$\boxed{h'(-2) = -2}$$
 
-**c)** Intersection avec l'axe des abscisses : $y = 0$ donne $-2x - 8 = 0$, soit $x = -4$, d'où le point $(-4\,;\,0)$. Intersection avec l'axe des ordonnées : $x = 0$ donne $y = -8$, d'où le point $(0\,;\,-8)$.
+**c)** Intersection avec l'axe des abscisses : $y = 0$ donne $-2x - 8 = 0$, soit $x = -4$, d'où le point $(-4\,;\,0)$.
+
+Intersection avec l'axe des ordonnées : $x = 0$ donne $y = -8$, d'où le point $(0\,;\,-8)$.
 
 ### Q2
 #### Solution
-$H$ est une primitive de $h$ sur $[-5\,;\,5]$ : on a $H' = h$. Or une fonction est croissante lorsque sa dérivée est positive et décroissante lorsque sa dérivée est négative. Donc :
+$H$ est une primitive de $h$ sur $[-5\,;\,5]$, donc $H' = h$. Sur le graphique de la page 8, la courbe $c_h$ coupe l'axe des abscisses uniquement en $(2\,;\,0)$.
 
-- $H$ est **croissante sur les intervalles où la courbe $c_h$ est située au-dessus de l'axe des abscisses** ($h \geq 0$) ;
-- $H$ est **décroissante sur les intervalles où $c_h$ est située en dessous** ($h \leq 0$).
+- Sur $[-5\,;\,2[$, la courbe est sous l'axe, donc $h < 0$. Ainsi, **$H$ est strictement décroissante sur $[-5\,;\,2]$**.
+- Sur $]2\,;\,5]$, la courbe est au-dessus de l'axe, donc $h > 0$. Ainsi, **$H$ est strictement croissante sur $[2\,;\,5]$**.
 
-Le sens de variation de $H$ se lit donc en repérant, sur le graphique, les abscisses des points où $c_h$ coupe l'axe des abscisses et le signe de $h$ entre eux (la courbe $c_h$ n'est pas reproduite dans la source texte ; la lecture ci-dessus s'y applique directement).
+$H$ atteint son minimum en $x = 2$.
 
 ### Q3
 #### Solution
@@ -247,15 +280,31 @@ $f$ admet donc un maximum en $0$, valant $f(0) = 1$.
 #### Solution
 **a)** Avec $I = 10^{-5}$ W·m⁻² et $I_0 = 10^{-12}$ W·m⁻² :
 
-$$L = 10\,\mathrm{Log}\!\left(\frac{10^{-5}}{10^{-12}}\right) = 10\,\mathrm{Log}\!\left(10^{7}\right) = 10 \times 7$$
+$$
+\begin{aligned}
+L &= 10\,\mathrm{Log}\!\left(\frac{10^{-5}}{10^{-12}}\right) \\
+  &= 10\,\mathrm{Log}\!\left(10^{7}\right) \\
+  &= 10 \times 7
+\end{aligned}
+$$
 
 $$\boxed{L = 70\ \text{dB}}$$
 
 **b)** Avec $L = 130$ dB :
 
-$$10\,\mathrm{Log}\!\left(\frac{I}{I_0}\right) = 130 \quad\Longrightarrow\quad \mathrm{Log}\!\left(\frac{I}{I_0}\right) = 13$$
+$$
+\begin{aligned}
+10\,\mathrm{Log}\!\left(\frac{I}{I_0}\right) &= 130 \\
+\mathrm{Log}\!\left(\frac{I}{I_0}\right) &= 13
+\end{aligned}
+$$
 
-$$\frac{I}{I_0} = 10^{13} \quad\Longrightarrow\quad I = 10^{-12} \times 10^{13}$$
+$$
+\begin{aligned}
+\frac{I}{I_0} &= 10^{13} \\
+I &= 10^{-12} \times 10^{13}\ \text{W}\cdot\text{m}^{-2}
+\end{aligned}
+$$
 
 $$\boxed{I = 10\ \text{W}\cdot\text{m}^{-2}}$$
 
@@ -279,6 +328,8 @@ Diminuer le niveau sonore de 10 dB revient à diviser l'intensité sonore par 10
 
 ## Exercice 4 — A : L'éthylotest (physique-chimie)
 
+### Partie A — L'éthylotest à usage unique
+
 ### Q1
 #### Solution
 **Oxydation de l'éthanol** (couple $\mathrm{CH_3COOH}/\mathrm{CH_3CH_2OH}$) : l'éthanol perd des électrons, on équilibre les atomes O puis H avec l'eau et les ions $\mathrm{H^+}$ :
@@ -301,33 +352,54 @@ La quantité de matière de dichromate de potassium correspondant à $m = 0{,}42
 
 $$n = \frac{m}{M\!\left(\mathrm{K_2Cr_2O_7}\right)} = \frac{0{,}425 \times 10^{-3}}{294{,}2}$$
 
-$$\boxed{n \approx 1{,}4 \times 10^{-6}\ \text{mol}}$$
+$$\boxed{n \approx 1{,}44 \times 10^{-6}\ \text{mol}}$$
 
 ### Q3
 #### Solution
 D'après les coefficients stœchiométriques de l'équation $R$, il faut 3 mol d'éthanol pour 2 mol de dichromate :
 
-$$n(\mathrm{CH_3CH_2OH}) = \frac{3}{2} \times n(\mathrm{K_2Cr_2O_7}) = \frac{3}{2} \times 1{,}44 \times 10^{-6} \approx 2{,}17 \times 10^{-6}\ \text{mol}$$
+$$
+\begin{aligned}
+n(\mathrm{CH_3CH_2OH}) &= \frac{3}{2}\,n(\mathrm{K_2Cr_2O_7}) \\
+&= \frac{3}{2} \times \frac{0{,}425 \times 10^{-3}}{294{,}2}\ \text{mol} \\
+&\approx 2{,}17 \times 10^{-6}\ \text{mol}
+\end{aligned}
+$$
 
-La masse d'éthanol correspondante est :
+En conservant la valeur non arrondie, on obtient la masse d'éthanol correspondante.
 
-$$m = n \times M(\mathrm{CH_3CH_2OH}) = 2{,}17 \times 10^{-6} \times 46{,}0 = 9{,}97 \times 10^{-5}\ \text{g}$$
+$$
+\begin{aligned}
+m &= n(\mathrm{CH_3CH_2OH}) \times M(\mathrm{CH_3CH_2OH}) \\
+  &= \frac{3}{2} \times \frac{0{,}425 \times 10^{-3}}{294{,}2} \times 46{,}0\ \text{g} \\
+  &\approx 9{,}97 \times 10^{-5}\ \text{g}
+\end{aligned}
+$$
 
 $$\boxed{m \approx 0{,}10\ \text{mg}}$$
 
 On retrouve la valeur annoncée en introduction : 0,1 mg d'éthanol par litre d'air expiré, cohérente avec le volume du sachet de 1,0 L.
 
+### Partie B — L'éthylomètre électronique
+
 ### Q4
 #### Solution
-Par définition, la **cathode** est l'électrode où se produit une **réduction** (captation d'électrons). Or, des deux demi-équations fournies, celle du couple $\mathrm{O_2}/\mathrm{H_2O}$ est une réduction : le dioxygène capte des électrons pour donner de l'eau.
+Par définition, la **cathode** est l'électrode où se produit une **réduction** (captation d'électrons). Les deux demi-équations du sujet sont écrites dans le sens de la réduction. Le schéma indique le sens réel des transformations.
 
-Le compartiment de droite est celui où arrive l'air, donc le dioxygène qui s'y réduit : c'est bien la cathode de la pile (schéma de l'annexe non reproduit dans la source texte).
+À droite, le dioxygène entre et de l'eau sort. La demi-équation est donc $\mathrm{O_2 + 4\,H^+ + 4\,e^- \rightarrow 2\,H_2O}$. Le dioxygène capte des électrons à **l'électrode de droite, qui est la cathode**.
 
 ### Q5
 #### Solution
-Annotations à porter sur le schéma de l'annexe (principe d'une pile, qui débite) :
+Sur l'annexe de la page 15, on repère les électrodes et on place les deux flèches sur le circuit extérieur C.
 
-**a) Polarité** : à l'anode a lieu l'oxydation (l'éthanol est oxydé en $\mathrm{CO_2}$) et à la cathode la réduction (le $\mathrm{O_2}$ est réduit). Dans une pile qui débite, l'anode est la borne négative et la cathode la borne positive : l'électrode du compartiment d'éthanol (gauche) porte le signe « − », celle du compartiment d'air (droite) le signe « + ».
+```text
+               électrons →
+Anode (−) ───────── C ───────── Cathode (+)
+   Pt           ← courant           Pt
+éthanol                         dioxygène
+```
+
+**a) Polarité** : à l'anode a lieu l'oxydation (l'éthanol est oxydé en $\mathrm{CO_2}$) et à la cathode la réduction (le dioxygène est réduit). Dans une pile qui débite, l'anode est la borne négative et la cathode la borne positive : l'électrode du compartiment d'éthanol (gauche) porte le signe « − », celle du compartiment du dioxygène (droite) le signe « + ».
 
 **b) Sens de circulation** : dans le circuit extérieur « C », les **électrons** partent de la borne négative (anode, à gauche) vers la borne positive (cathode, à droite) ; le **courant** électrique conventionnel circule dans le sens opposé, de la cathode vers l'anode à l'extérieur de la pile.
 
@@ -347,45 +419,76 @@ En additionnant et en simplifiant ($12\,\mathrm{H^+}$, $12\,\mathrm{e^-}$, puis 
 
 $$\boxed{\mathrm{CH_3CH_2OH + 3\,O_2 \rightarrow 2\,CO_2 + 3\,H_2O}}$$
 
+### Partie C — Étude de cas
+
 ### Q7
 #### Solution
 Avec $V = 25$ cL, $\rho = 5{,}1$, $K = 0{,}7$ et $m = 80$ kg :
 
-$$T = \frac{V \cdot \rho \cdot 8 \times 10^{-2}}{K \cdot m} = \frac{25 \times 5{,}1 \times 8 \times 10^{-2}}{0{,}7 \times 80} = \frac{10{,}2}{56}$$
+$$
+\begin{aligned}
+T &= \frac{V \cdot \rho \cdot 8 \times 10^{-2}}{K \cdot m} \\
+  &= \frac{25 \times 5{,}1 \times 8 \times 10^{-2}}{0{,}7 \times 80}\ \text{g}\cdot\text{L}^{-1} \\
+  &= \frac{10{,}2}{56}\ \text{g}\cdot\text{L}^{-1}
+\end{aligned}
+$$
 
 $$\boxed{T \approx 0{,}18\ \text{g d'éthanol par litre de sang}}$$
 
-Cette valeur est inférieure au seuil toléré de 0,2 g·L⁻¹ (mais proche).
+Ce taux calculé d'après les déclarations du conducteur est inférieur au seuil de 0,2 g·L⁻¹ indiqué dans l'énoncé.
 
 ### Q8
 #### Solution
-La masse d'éthanol dans l'air expiré donnée par la pile est :
+La mesure de la pile donne la masse d'éthanol par litre d'air expiré.
 
-$$m_{\mathrm{CH_3CH_2OH}} = \frac{M_{\mathrm{CH_3CH_2OH}}}{1{,}16 \times 10^{2}} \times I = \frac{46{,}0}{116} \times 0{,}39 \approx 0{,}15\ \text{mg}\cdot\text{L}^{-1}$$
+$$
+\begin{aligned}
+m_{\mathrm{CH_3CH_2OH}} &= \frac{M_{\mathrm{CH_3CH_2OH}}}{1{,}16 \times 10^{2}} \times I \\
+&= \frac{46{,}0}{116} \times 0{,}39\ \text{mg}\cdot\text{L}^{-1} \\
+&\approx 0{,}155\ \text{mg}\cdot\text{L}^{-1}
+\end{aligned}
+$$
 
 Le taux d'alcoolémie est proportionnel à la concentration dans l'air expiré, avec la correspondance 0,1 mg·L⁻¹ d'air $\leftrightarrow$ 0,2 g·L⁻¹ de sang :
 
-$$T_{\text{mesuré}} = 0{,}2 \times \frac{0{,}155}{0{,}1} \approx 0{,}31\ \text{g}\cdot\text{L}^{-1}$$
+$$T_{\text{mesuré}} \approx 0{,}2 \times \frac{0{,}155}{0{,}1} \approx 0{,}31\ \text{g}\cdot\text{L}^{-1}$$
 
-Le taux mesuré (≈ 0,31 g·L⁻¹) est nettement supérieur au taux correspondant à ses affirmations (≈ 0,18 g·L⁻¹) : **le conducteur ne dit pas la vérité sur sa consommation d'alcool** (l'éthylomètre détecte une alcoolémie d'environ 0,3 g·L⁻¹, au-dessus du seuil toléré de 0,2 g·L⁻¹).
+Le taux déduit de la mesure (≈ 0,31 g·L⁻¹) dépasse le seuil de l'énoncé et le taux calculé à la question 7 (≈ 0,18 g·L⁻¹). **Dans le modèle du sujet, la mesure est incompatible avec la consommation déclarée par le conducteur.**
 
 ## Exercice 4 — B : L'adrénaline (physique-chimie)
 
+### Partie A — La molécule d'adrénaline et sa structure
+
 ### Q1
 #### Solution
-Sur la formule topologique de l'adrénaline, hors du cycle benzénique (et sur lui), on identifie :
+Sur cette formule topologique de l'adrénaline, chaque point noir repère un atome de carbone. Les hydrogènes liés aux carbones sont implicites.
 
-- deux groupes hydroxyle $-\mathrm{OH}$ fixés directement sur le cycle aromatique : **fonctions phénol** ;
-- un groupe hydroxyle $-\mathrm{OH}$ porté par le carbone de la chaîne latérale : **fonction alcool** (alcool secondaire) ;
-- un groupe amine $-\mathrm{NH}-\mathrm{CH_3}$ : **fonction amine secondaire**.
+```text
+        OH               OH
+        │                │
+        ●═══════●        │
+       ╱         ╲       │
+      ╱           ╲      │
+HO───●             ●─────●
+      ╲╲         ╱╱       ╲
+       ╲╲       ╱╱         ╲
+        ●───────●           ●────NH
+                                  ╲
+                                   ●
+```
 
-(La formule topologique n'est pas reproduite dans la source texte ; les groupes sont ceux de la structure de l'adrénaline $\mathrm{C_9H_{13}NO_3}$ donnée dans l'énoncé.)
+La chaîne latérale porte deux groupes caractéristiques.
+
+- Le groupe hydroxyle $-\mathrm{OH}$ porté par le carbone lié au cycle caractérise un **alcool secondaire**.
+- Le groupe $-\mathrm{NH}-$ relie un groupe $-\mathrm{CH_2}-$ et un groupe $-\mathrm{CH_3}$. C'est une **amine secondaire**.
+
+Les deux autres groupes hydroxyle, fixés directement au cycle en positions 3 et 4 par rapport à la chaîne, correspondent à des **fonctions phénol**.
 
 ### Q2
 #### Solution
 Le carbone de la chaîne latérale porteur du groupe hydroxyle est lié à quatre groupes tous différents : l'atome d'hydrogène $-\mathrm{H}$, le groupe hydroxyle $-\mathrm{OH}$, le cycle aromatique substitué et le groupe $-\mathrm{CH_2}-\mathrm{NH}-\mathrm{CH_3}$. C'est un **carbone asymétrique** (stéréogène).
 
-Une molécule comportant un carbone asymétrique existe sous la forme de deux stéréoisomères non superposables et images l'un de l'autre dans un miroir : **le stéréoisomère A est chiral**.
+C'est le seul carbone asymétrique de l'adrénaline. L'image de A dans un miroir présente la configuration opposée à ce carbone et n'est donc pas superposable à A. **Le stéréoisomère A est chiral.**
 
 ### Q3
 #### Solution
@@ -398,33 +501,41 @@ La configuration absolue se détermine en classant les quatre groupes du carbone
 
 On oriente alors le groupe de priorité 4 vers l'arrière de la molécule : si la suite 1 → 2 → 3 tourne dans le sens horaire, la configuration est $R$ ; dans le sens antihoraire, elle est $S$.
 
-La représentation du stéréoisomère B n'est pas reproduite dans la source texte : la configuration ne peut pas être lue ici ; la méthode ci-dessus s'y applique directement.
+Sur le dessin de B (page 13), la liaison hachurée place le groupe $-\mathrm{OH}$ à l'arrière et l'hydrogène, de priorité 4, vers l'observateur. Sur la feuille, le trajet $1 \to 2 \to 3$ (haut, bas à droite, bas à gauche) est horaire. Comme l'hydrogène est à l'avant, on inverse le sens lu. **Le carbone asymétrique de B est de configuration $S$.**
 
 ### Q4
 #### Solution
-L'adrénaline ne possède qu'**un seul carbone asymétrique**. Deux stéréoisomères qui ne diffèrent que par la configuration de ce unique centre stéréogène sont images l'un de l'autre dans un miroir plan sans être superposables.
+L'adrénaline ne possède qu'**un seul carbone asymétrique**. La liaison vers le groupe $-\mathrm{OH}$ est en coin plein dans A et en coin hachuré dans B. Les configurations sont donc opposées ($R$ pour A, $S$ pour B). A et B sont images l'un de l'autre dans un miroir et ne sont pas superposables.
 
-**Les stéréoisomères A et B sont donc des énantiomères** (et non des diastéréoisomères : ceux-ci exigent au moins deux centres stéréogènes, comme c'est le cas pour des isomères qui ne sont pas images miroir). C'est cohérent avec l'énoncé : le mélange obtenu en fin de synthèse est racémique, c'est-à-dire un mélange équimolaire des deux énantiomères.
+**Les stéréoisomères A et B sont donc des énantiomères**. C'est cohérent avec l'énoncé : le mélange obtenu en fin de synthèse est racémique, c'est-à-dire un mélange équimolaire des deux énantiomères.
+
+### Partie B — L'auto-injection de l'adrénaline
 
 ### Q5
 #### Solution
-La forme acide du couple est $\mathrm{AH_2^+}$, la forme base conjuguée est $\mathrm{AH}$. La réaction de l'acide avec l'eau s'écrit :
+La forme acide du couple est $\mathrm{AH_2^+}$, sa base conjuguée est $\mathrm{AH}$. La réaction de l'acide avec l'eau s'écrit :
 
 $$\boxed{\mathrm{AH_2^+ + H_2O \rightleftharpoons AH + H_3O^+}}$$
 
 ### Q6
 #### Solution
-La constante d'acidité $K_A$ est la constante d'équilibre de la réaction écrite à la question 5. À l'équilibre :
+La constante d'acidité $K_A$ est la constante d'équilibre de la réaction écrite à la question 5. En prenant les valeurs numériques des concentrations à l'équilibre en mol·L⁻¹, on obtient
 
 $$K_A = \frac{[\mathrm{AH}]_{\text{éq}} \times [\mathrm{H_3O^+}]_{\text{éq}}}{[\mathrm{AH_2^+}]_{\text{éq}}}$$
 
-(l'eau, solvant, n'intervient pas dans l'expression).
+L'eau, qui est le solvant, n'intervient pas dans cette expression.
 
 ### Q7
 #### Solution
 Le pKa se déduit de la constante d'acidité par :
 
-$$pK_a = -\log K_A = -\log\!\left(2{,}57 \times 10^{-9}\right) = -\left(\log 2{,}57 - 9\right)$$
+$$
+\begin{aligned}
+pK_a &= -\log K_A \\
+     &= -\log\!\left(2{,}57 \times 10^{-9}\right) \\
+     &= -\left(\log 2{,}57 - 9\right)
+\end{aligned}
+$$
 
 $$\boxed{pK_a \approx 8{,}59}$$
 
@@ -440,34 +551,52 @@ Lorsque le pH est inférieur au pKa, la forme acide du couple prédomine : **c'e
 #### Solution
 La quantité de matière d'adrénaline dans une dose de $V = 0{,}5$ mL $= 0{,}5 \times 10^{-3}$ L de solution à $C = 5{,}46 \times 10^{-3}$ mol·L⁻¹ :
 
-$$n = C \times V = 5{,}46 \times 10^{-3} \times 0{,}5 \times 10^{-3} = 2{,}73 \times 10^{-6}\ \text{mol}$$
+$$
+\begin{aligned}
+n &= C \times V \\
+  &= 5{,}46 \times 10^{-3} \times 0{,}5 \times 10^{-3}\ \text{mol} \\
+  &= 2{,}73 \times 10^{-6}\ \text{mol}
+\end{aligned}
+$$
 
 La masse correspondante, avec $M = 183$ g·mol⁻¹ :
 
-$$m = n \times M = 2{,}73 \times 10^{-6} \times 183 = 5{,}0 \times 10^{-4}\ \text{g}$$
+$$
+\begin{aligned}
+m &= n \times M \\
+  &= 2{,}73 \times 10^{-6} \times 183\ \text{g} \\
+  &\approx 5{,}0 \times 10^{-4}\ \text{g}
+\end{aligned}
+$$
 
 $$\boxed{m \approx 0{,}50\ \text{mg d'adrénaline par dose}}$$
 
 ### Q10
 #### Solution
-La dose habituellement efficace pour une personne de 60 kg vaut :
+Pour 60 kg, la masse de référence donnée à titre indicatif dans l'énoncé est
 
-$$m_{\text{efficace}} = 0{,}010\ \text{mg}\cdot\text{kg}^{-1} \times 60\ \text{kg} = 0{,}60\ \text{mg}$$
+$$m_{\text{référence}} = 0{,}010\ \text{mg}\cdot\text{kg}^{-1} \times 60\ \text{kg} = 0{,}60\ \text{mg}$$
 
-Or une auto-injection délivre 0,50 mg (question 9), c'est-à-dire moins que la dose efficace : **une seule auto-injection n'est pas suffisante**.
+Une dose apporte environ $0{,}50$ mg (question 9), soit moins que $0{,}60$ mg. Deux doses représentent au total environ $1{,}0$ mg, soit plus que $0{,}60$ mg.
 
-En revanche, le protocole du fabricant autorise une nouvelle dose 10 à 15 minutes après la première : la dose cumulée vaut alors $0{,}50 + 0{,}50 = 1{,}0$ mg $\geq 0{,}60$ mg. **Deux auto-injections suffisent** pour cette personne de 60 kg.
+**Dans le calcul proposé, il faut donc deux doses entières pour atteindre ou dépasser la masse de référence.** Cette comparaison ne permet pas de prédire l'efficacité d'une injection pour cette personne. L'énoncé ne prévoit la possibilité d'une seconde injection après 10 à 15 minutes que chez certains patients.
 
 ## Bilan
 
-**Exercice 1 (cinétique et modèle exponentiel)** : $t_{1/2} \approx 20$ min lu à $C = C(0)/2$ ; $k = \ln 2/t_{1/2} \approx 3{,}5 \times 10^{-2}$ min⁻¹ ; vitesse de disparition $v = -C'$, décroissante ($v' = -C'' < 0$), plus faible lorsque la concentration en réactif diminue ; arrêt de la transformation à 10 % du MTS restant pour $t = \ln 10 / 0{,}035 \approx 66$ min.
+**Exercice 1 (cinétique et modèle exponentiel)** : $t_{1/2} \approx 20$ min lu à $C = C(0)/2$ ; $k = \ln 2/t_{1/2} \approx 3{,}5 \times 10^{-2}$ min⁻¹ ; vitesse de disparition $v = -C'$, décroissante ($v' = -C'' < 0$), plus faible lorsque la concentration en réactif diminue ; seuil de 10 % atteint par extrapolation pour $t = \ln 10 / 0{,}035 \approx 66$ min.
 
-**Exercice 2 (mécanique)** : poids $P = mg \approx 56$ N ; poussée d'Archimède $F_A = \rho_{air} V g \approx 108\ \text{N} > P$, d'où l'ascension ; $a_z = -g + (F_A - f)/m$ ; en régime permanent $a = 0$ et $v_{\lim} = \sqrt{(F_A - mg)/K} \approx 13$ m·s⁻¹ ; en chute libre $v_z = g\,t$ (valable quelques secondes), puis vitesse limite $v_{\lim} \approx 55$ m·s⁻¹ ≈ 200 km·h⁻¹.
+**Exercice 2 (mécanique)** : poids $P = mg \approx 56$ N ; poussée d'Archimède $F_A = \rho_{air} V g \approx 108\ \text{N} > P$ (situation C au décollage) ; $a_z = -g + (F_A - f)/m$ ; en régime permanent $a = 0$ et $v_{\lim} = \sqrt{(F_A - mg)/K} \approx 13$ m·s⁻¹.
 
-**Exercice 3 (analyse)** : tangente $T : y = -2x - 8$ et $h'(-2) = -2$ ; le sens de variation d'une primitive se lit sur le signe de la fonction dérivée ; $\boxed{f(x) = 80\,\mathrm{e}^{-0{,}04x} + 20}$ pour l'équation différentielle ; $f'(x) = -x\,\mathrm{e}^{-x}$, maximum $f(0) = 1$ ; 70 dB pour $I = 10^{-5}$ W·m⁻², $I = 10$ W·m⁻² pour 130 dB, et baisser de 10 dB revient à diviser $I$ par 10.
+En chute libre, $v_z = g\,t$ (valable environ 2 s), puis vitesse limite $v_{\lim} \approx 53{,}5$ m·s⁻¹ ≈ 193 km·h⁻¹.
 
-**Exercice 4-A (oxydoréduction et pile)** : équation bilan reconstruite à partir des couples (les électrons s'éliminent, les $\mathrm{H^+}$ et $\mathrm{H_2O}$ se simplifient) ; $n(\mathrm{K_2Cr_2O_7}) \approx 1{,}4 \times 10^{-6}$ mol pour 0,425 mg, d'où 0,10 mg d'éthanol ; pile : anode = oxydation = borne −, cathode = réduction = borne +, électrons de − vers + dans le circuit extérieur, réaction globale $\mathrm{CH_3CH_2OH + 3\,O_2 \rightarrow 2\,CO_2 + 3\,H_2O}$ ; taux calculé 0,18 g·L⁻¹ contre ≈ 0,31 g·L⁻¹ mesuré : le conducteur ment.
+**Exercice 3 (analyse)** : tangente $T : y = -2x - 8$ et $h'(-2) = -2$. La primitive $H$ décroît sur $[-5\,;\,2]$ et croît sur $[2\,;\,5]$.
 
-**Exercice 4-B (chimie organique et acide-base)** : fonctions phénol (×2), alcool secondaire, amine secondaire ; un carbone asymétrique rend la molécule chirale, et deux stéréoisomères d'un unique centre stéréogène sont des énantiomères ; $K_A = \frac{[\mathrm{AH}][\mathrm{H_3O^+}]}{[\mathrm{AH_2^+}]}$, $pK_a = -\log K_A \approx 8{,}59$ ; pH < pKa → forme acide $\mathrm{AH_2^+}$ prédominante dans le sang ; dose de 0,50 mg, insuffisante pour 60 kg (0,60 mg requis) : deux auto-injections.
+$\boxed{f(x) = 80\,\mathrm{e}^{-0{,}04x} + 20}$ pour l'équation différentielle ; $f'(x) = -x\,\mathrm{e}^{-x}$, maximum $f(0) = 1$.
 
-**Limites signalées** : les questions appuyées sur des graphiques ou schémas non reproduits dans la source texte (graphe de $C(t)$ en Q1 et Q3 de l'exercice 1, trois situations de forces en Q2 de l'exercice 2, graphe de $v(t)$ en Q9 et Q10, courbe $c_h$ en Q2 de l'exercice 3, schéma de la pile et annexe en Q4 et Q5 de l'exercice 4-A, formules topologiques en Q1 et Q3 de l'exercice 4-B) ont été traitées par la méthode, avec les valeurs déductibles du texte ou du modèle ; les lectures graphiques sont indicatives et la revue détaille ces limites.
+70 dB pour $I = 10^{-5}$ W·m⁻², $I = 10$ W·m⁻² pour 130 dB, et baisser de 10 dB revient à diviser $I$ par 10.
+
+**Exercice 4-A (oxydoréduction et pile)** : équation bilan reconstruite à partir des couples (les électrons s'éliminent, les $\mathrm{H^+}$ et $\mathrm{H_2O}$ se simplifient) ; $n(\mathrm{K_2Cr_2O_7}) \approx 1{,}44 \times 10^{-6}$ mol pour 0,425 mg, d'où 0,10 mg d'éthanol ; pile : anode = oxydation = borne −, cathode = réduction = borne +, électrons de − vers + dans le circuit extérieur, réaction globale $\mathrm{CH_3CH_2OH + 3\,O_2 \rightarrow 2\,CO_2 + 3\,H_2O}$. Le taux déduit de la mesure (0,31 g·L⁻¹) est incompatible avec celui calculé d'après la déclaration (0,18 g·L⁻¹).
+
+**Exercice 4-B (chimie organique et acide-base)** : fonctions phénol (×2), alcool secondaire, amine secondaire ; un seul carbone asymétrique, A ($R$) et B ($S$) sont énantiomères.
+
+$K_A = \frac{[\mathrm{AH}][\mathrm{H_3O^+}]}{[\mathrm{AH_2^+}]}$, $pK_a = -\log K_A \approx 8{,}59$ ; pH < pKa → forme acide $\mathrm{AH_2^+}$ prédominante dans le sang. Dans le calcul du sujet, deux doses de 0,50 mg dépassent la masse de référence de 0,60 mg pour 60 kg.
