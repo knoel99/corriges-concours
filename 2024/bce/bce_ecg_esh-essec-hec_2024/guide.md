@@ -4,126 +4,225 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-**Nature de l'épreuve et consignes.** Dissertation unique d'ESH (économie, sociologie et histoire du monde contemporain), Banque commune d'épreuves (BCE), filière ECG (voie générale), session 2024, épreuve commune ESSEC / HEC Paris (conception ESSEC / HEC Paris), code sujet 245. Durée usuelle : 4 heures. Aucun dossier documentaire n'est annoncé sur la page de garde (« D'après documents fournis » est la mention d'imprimerie standard des sujets de la banque). Programme : arrêté de 2021, quatre modules — fondements de l'économie et de la sociologie ; croissance et développement depuis le XIXe siècle ; mondialisation économique et financière ; déséquilibres, régulation et action publique.
+**Nature de l'épreuve et consignes.** Dissertation unique d'ESH (économie, sociologie et histoire du monde contemporain), Banque commune d'épreuves (BCE), filière ECG (voie générale), session 2024, épreuve commune ESSEC / HEC Paris (conception ESSEC / HEC Paris), code sujet 245. L’épreuve du 23 avril 2024 dure quatre heures, de 8 h à 12 h.
 
-**Limite de la source.** Le fichier `data/sources/annales/bce_ecg_esh-essec-hec_2024/sujet.txt`, lu en entier, ne contient que la page de garde ; le corps du sujet (`sujet.pdf`) n'est pas lisible en texte avec les outils de lecture disponibles. **L'intitulé de la dissertation n'est pas lisible : aucun intitulé, problématique, plan ou copie n'est fabriqué ici** (règle « n'invente rien »). Ce guidé donne la méthode complète de l'épreuve et les attentes attestées du jury ; la limite est consignée dans la revue.
+**« Pourquoi et comment évaluer les politiques publiques ? »**
 
-**Place dans le programme.** L'ESH de la filière ECG mobilise l'ensemble des quatre modules du programme ; sans l'intitulé lisible, aucun rattachement du sujet 245 à un module précis n'est possible.
+Le sujet demande de croiser économie, histoire et sociologie, d’utiliser les outils de la microéconomie et de la macroéconomie, de formaliser et de tracer des graphiques. Les schémas sont également appréciés. Le sujet recommande de s’en tenir à huit pages, sauf si la qualité du résultat justifie de dépasser cette longueur. Il insiste sur le plan, la clarté et la correction de la langue. L’usage de documents, d’une calculatrice ou de tout autre matériel électronique est interdit.
 
-**Gestion du temps (4 h).** Environ 25 minutes pour lire l'énoncé, définir les termes et rassembler des exemples concrets ; 30 minutes pour la problématique et le plan ; 2 h 50 pour la rédaction ; 15 minutes de relecture. Le rapport ESH de la BCE (rapport 2025, même épreuve) rappelle que le jury ne corrige pas à partir d'un corrigé type : il n'y a pas de plan attendu unique, seulement une problématique cohérente et un plan qu'elle justifie.
+**Place dans le programme.** Le module 4 du programme ECG de 2021 porte sur les déséquilibres, la régulation et l’action publique. On y trouve le multiplicateur, les politiques conjoncturelles et structurelles et la protection sociale. Le module 1 fournit l’analyse des externalités et les méthodes d’enquête sociologique. La difficulté consiste à choisir les instruments adaptés à chaque objectif. Plusieurs plans sont possibles.
+
+**Gestion du temps (4 h).** Environ 25 minutes pour lire l'énoncé, définir les termes et rassembler des exemples concrets ; 30 minutes pour la problématique et le plan ; 2 h 50 pour la rédaction ; 15 minutes de relecture.
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> Dès la lecture de l'intitulé, lister chaque terme avec ses sens possibles (polysémie), la forme de l'énoncé (question, notion unique, couple de notions, paradoxe, jugement à discuter) et les présupposés.
+> Si les dépenses d’une prestation diminuent, quelles explications faut-il départager avant de s’en féliciter ?
 
 > [!INDICATION]
 > Fixer les bornes : spatiales (quels pays, quelles échelles), temporelles (le programme porte sur le monde contemporain depuis le début du XIXe siècle), disciplinaires (économie, sociologie, histoire).
 
 #### Solution
 
-Méthode d'analyse applicable au sujet 245 dès que son intitulé sera lisible : définir chaque terme en précisant le sens retenu et pourquoi ; repérer la forme de l'énoncé, car elle commande la problématisation (une question appelle une discussion, un couple de notions une relation à interroger dans les deux sens) ; borner le sujet dans l'espace, le temps et les disciplines ; chasser le hors-sujet (ce qui ne relève ni des trois disciplines ni de la période du programme).
+L’expression **« politiques publiques »** désigne ici les décisions et les moyens que les pouvoirs publics coordonnent pour traiter un problème collectif. Le pluriel invite à varier les instruments et les horizons. Une relance budgétaire soutient l’activité en période de sous-emploi, une taxe environnementale modifie durablement des incitations, une prestation sociale protège contre la pauvreté. Une réglementation se prête aussi à l’évaluation, même si elle engage peu de crédits.
 
-**Limite** : l'intitulé du sujet 245 n'étant pas lisible dans la source textuelle fournie, aucune analyse terme à terme n'est produite ici — elle serait inventée.
+**« Évaluer »** associe une mesure et un jugement. Contrôler la régularité du versement du revenu de solidarité active (RSA) renseigne sur le respect des règles. Pour évaluer ce dispositif, il faut aussi savoir quels foyers éligibles y accèdent, dans quelle mesure il atténue la pauvreté et à quel coût. Le nombre de dossiers instruits mesure une activité administrative. Il laisse ouverte la question de ses effets.
+
+La double interrogation **« pourquoi et comment »** oblige à relier les finalités de l’évaluation aux moyens de les satisfaire. Pour choisir un projet, on simule les effets de plusieurs options. Pour rendre des comptes, on confronte les engagements aux résultats. Pour corriger un dispositif, on recherche les causes des écarts constatés. À chaque étape, il faut se demander qui évalue et qui peut discuter les conclusions.
+
+**Périmètre retenu.** L’énoncé ne fixe ni pays ni date de départ. Le cas français, depuis la rationalisation des choix budgétaires à la fin des années 1960, permet d’étudier l’évolution des pratiques. La comparaison européenne des prévisions de croissance met les modèles à l’épreuve. Le sujet serait détourné si l’on se bornait à justifier l’intervention de l’État.
 
 > [!METHODE]
-> Une définition ne vaut que si elle sert ensuite : chaque terme défini doit réapparaître dans la démonstration, pas seulement dans l'introduction. Le rapport ESH BCE 2025 relève parmi les défauts des copies faibles les définitions qui ne servent pas la réflexion.
+> Une définition ne vaut que si elle sert ensuite : chaque terme défini doit réapparaître dans la démonstration, pas seulement dans l'introduction. Pour chaque exemple, préciser l’objectif, l’indicateur, le point de comparaison et la décision que l’on pourrait prendre.
 
 ## Problématique
 
 > [!INDICATION]
-> La problématique n'est pas une reformulation de l'intitulé : c'est une mise en tension entre deux exigences, deux constats ou deux sens d'une même notion que le sujet fait apparaître.
+> Un même programme peut aider ses bénéficiaires à retrouver un emploi plus vite sans que l’emploi total augmente. À quelle échelle apprécier le résultat ?
 
 > [!INDICATION]
 > Tester la problématique retenue : le développement devra pouvoir y répondre effectivement, partie après partie ; sinon la reformuler.
 
 #### Solution
 
-Méthode : après les définitions et les bornes, formuler une question qui met le sujet en tension (par exemple entre deux objectifs, deux niveaux d'analyse, ou deux sens d'un même terme), puis annoncer le plan qui y répond. Le rapport ESH de la BCE (rapport 2025, même épreuve) insiste : « Problématiser le sujet est le défi majeur de l'épreuve de dissertation pour les candidats. » et « La problématique n'est pas le sujet ».
+**Comment l’évaluation peut-elle guider l’emploi des ressources publiques et permettre aux citoyens d’en juger lorsque les effets d’une politique sont difficiles à isoler et ses objectifs parfois concurrents ?**
 
-**Limite** : sans l'intitulé lisible du sujet 245, aucune problématique n'est proposée — aucune ne serait déductible de la source.
+La difficulté tient à deux incertitudes distinctes. On peut hésiter sur la part de l’amélioration imputable à la mesure. Même si l’on s’accorde sur cette part, une économie budgétaire, un gain d’emploi et une réduction des inégalités n’ont pas la même valeur pour tous les acteurs.
+
+Une autre formulation possible serait de demander à quelles conditions la mesure des performances de l’administration permet de juger des progrès accomplis pour les citoyens.
 
 ## Plan détaillé
 
 Un plan de dissertation ESH est démonstratif et progressif, en deux ou trois parties, avec des transitions explicites ; il évite le plan chronologique lorsque le sujet porte sur des mécanismes, et toute juxtaposition d'idées sans lien logique.
 
-Rappel de cours — la dissertation d'ESH à la BCE : introduction ordonnée (amorce, définitions des termes, bornes, problématique, annonce du plan) ; développement en deux ou trois parties, chaque partie appuyée sur des références exactes (auteur, titre, date) et des exemples précis, datés, localisés, exploités ; analyse croisant économie, sociologie et histoire en perspective dynamique (expliquer les faits par l'analyse, ou éclairer l'analyse par les faits) ; conclusion qui répond d'abord à la problématique, puis ouvre. Le jury ne corrige pas à partir d'un corrigé type : des plans très différents peuvent recevoir de très hautes notes, dès lors qu'une problématique cohérente les justifie (rapport ESH BCE 2025).
+La première partie explique le besoin de comparer les politiques et d’en rendre compte. La deuxième montre comment construire ces comparaisons. La troisième s’appuie sur leurs limites pour établir qui peut juger des résultats et comment les utiliser.
 
-**Limite** : aucun plan spécifique au sujet 245 n'est proposé, l'intitulé étant illisible. Les trois parties ci-dessous décrivent l'architecture démonstrative attendue de toute dissertation ESH de cette banque et la manière de l'instancier une fois l'énoncé lu.
-
-### Partie I — Poser la tension : définitions, constats et premiers éléments de réponse
+### Partie I — Évaluer permet d’arbitrer entre des usages concurrents des ressources et de rendre des comptes
 
 > [!INDICATION]
-> Une première partie part d'un constat concret, définit les termes en jeu et montre en quoi la réponse au sujet n'est pas évidente.
+> Quelle information manquerait à un parlementaire qui connaîtrait exactement le détail des dépenses de chaque ministère ?
+
+> [!INDICATION]
+> Imaginer deux dispositifs d’emploi qui atteignent la même cible. Quels éléments pourraient faire préférer l’un à l’autre ?
 
 #### Solution
 
-Rôle attendu de la partie I : définir les termes du sujet en faisant apparaître leur polysémie et en retenant un sens justifié ; poser un constat précis (exemple daté et localisé) qui illustre la question ; annoncer ce qui sera démontré ensuite. Chaque affirmation s'appuie sur une référence exacte ou un exemple exploité. Le rapport ESH BCE 2025 sanctionne la succession d'auteurs à peine évoqués et les définitions qui ne servent pas la réflexion : chaque référence citée doit donc être présentée, située et utilisée dans l'argument.
+- **I.1 — Choisir un critère adapté à la fonction de l’intervention.** Affecter des fonds à une mesure oblige à renoncer à d’autres usages. La valeur du meilleur usage sacrifié constitue le coût d’opportunité de la mesure. La distinction de Musgrave entre allocation, stabilisation et redistribution aide à définir le résultat à comparer. On peut retenir les dommages environnementaux évités, le supplément de production en période de récession ou la réduction de la pauvreté. Un solde budgétaire ne résume aucun de ces résultats.
+- **I.2 — Distinguer efficacité et efficience.** L’efficacité mesure le degré d’atteinte de l’objectif. L’efficience met les résultats en rapport avec les ressources employées. Si deux politiques créent autant d’emplois nets de même qualité pour des publics comparables, la moins coûteuse est la plus efficiente. Pour établir ce classement, il faut mesurer le coût par emploi durable supplémentaire, ce qui suppose de savoir combien d’emplois auraient existé sans aide.
+- **I.3 — Comprendre pourquoi les institutions ont changé.** En France, la rationalisation des choix budgétaires engagée en 1968 se heurte à l’insuffisance de données pour comparer coûts et résultats. Le décret du 22 janvier 1990 crée un comité interministériel de l’évaluation. Avec la loi organique relative aux lois de finances (LOLF) du 1er août 2001, pleinement appliquée au budget de 2006, les parlementaires disposent d’objectifs et d’indicateurs par programme. En rapprochant les projets et les rapports annuels de performances, ils peuvent interroger le Gouvernement sur les écarts constatés.
+- *Transition.* Une reprise économique peut faire baisser le chômage sans que les aides à l’emploi aient été décisives. Une cible atteinte laisse donc ouverte la question de l’effet propre de la mesure.
 
-### Partie II — Démontrer les mécanismes : faire réagir les notions entre elles
+### Partie II — Confronter les prévisions aux faits pour isoler les effets de l’intervention
 
 > [!INDICATION]
-> Dans la partie II, ce ne sont plus des constats mais des mécanismes qui sont établis : cause, canal de transmission, institution, arbitrage.
+> Avant d’instaurer une taxe, comment représenter le dommage que les décisions privées font subir aux tiers ?
+
+> [!INDICATION]
+> Pour une relance, suivre la dépense initiale, puis le revenu qu’elle distribue. Où les biens achetés avec ce revenu ont-ils été produits ?
+
+> [!INDICATION]
+> Après une aide à l’emploi, de quel point de comparaison aurait-on besoin pour interpréter le nombre de placements ?
 
 #### Solution
 
-Rôle attendu de la partie II : établir les mécanismes économiques, sociologiques et historiques qui relient les termes du sujet (par exemple le canal par lequel une institution modifie un comportement d'acteur) ; chaque mécanisme est expliqué, illustré par un exemple précis et rapporté à la problématique. Le rapport ESH BCE 2025 relève comme défauts les erreurs de titres ou de dates, la pensée des auteurs déformée pour servir l'argument, la récitation de fiches, et les graphiques incomplets ou faux : « le graphique ne prouve rien par lui-même ! ».
+- **II.1 — Simuler une mesure avant la décision.** L’évaluation *ex ante* compare plusieurs scénarios. La France a introduit en 2014 une composante carbone dans les taxes sur les énergies fossiles. Le modèle de Pigou aide à comprendre la tarification d’une externalité. Pour isoler le mécanisme, les valeurs suivantes sont fictives.
 
-### Partie III — Dépasser la tension : conditions, limites et ouverture
+En concurrence, représenter en abscisse la quantité $q$ et en ordonnée les valeurs marginales en euros par unité. Le bénéfice marginal $8-q$ décroît. Tracer deux droites horizontales à 2 euros pour le coût marginal privé et à 4 euros pour le coût marginal social. Leur écart est le dommage externe par unité.
+
+```text
+Euros par unité
+8 ●
+7 │ ╲   Bénéfice marginal
+6 │   ╲
+5 │     ╲
+4 ├───────S───────── Coût marginal social
+3 │       ┊ ╲
+2 ├───────┼───M───── Coût marginal privé
+1 │       ┊   ┊ ╲
+0 └───────┴───┴───●──→ Quantité q
+  0       4   6   8
+```
+
+Le bénéfice marginal rejoint le coût privé en M, pour $q=6$, et le coût social en S, pour $q=4$. Au-delà de S, une unité supplémentaire coûte à la société plus qu’elle ne lui rapporte. Une taxe unitaire de 2 euros porte le prix payé par les acheteurs à 4 euros et conduit à S. La base du triangle de perte évitée vaut $6-4=2$ unités et sa hauteur $4-2=2$ euros par unité.
+
+$$
+\begin{aligned}
+\text{Gain collectif} &= \tfrac{1}{2} \times 2 \times 2\\
+                      &= 2\ \text{euros},\\
+\text{Recettes fiscales} &= 2 \times 4\\
+                         &= 8\ \text{euros}.
+\end{aligned}
+$$
+
+Les recettes passent des acheteurs à la collectivité. Dans ce calcul sans frais de perception, seul le gain de 2 euros mesure le surplus supplémentaire. Pour évaluer la mesure française, il faudrait estimer les émissions effectivement évitées et la valeur des dommages correspondants.
+
+- **II.2 — Tester la sensibilité d’une prévision macroéconomique.** Dans le modèle keynésien simple, fixer les prix, les impôts forfaitaires, l’investissement et les exportations. Supposer des capacités inutilisées. Les propensions marginales à consommer et à importer sont respectivement $c$ et $m$. On suppose ici $0\leq m\leq c<1$. Pour des achats publics de biens nationaux, chaque tour de dépense induit donc une nouvelle demande de biens nationaux égale à la fraction $c-m$ du revenu créé.
+
+On note $Y$ la production réelle et $G$ les achats publics. À l’équilibre, la production varie comme la demande de biens nationaux.
+
+$$
+\begin{aligned}
+\Delta Y &= \Delta G+c\,\Delta Y-m\,\Delta Y,\\
+(1-c+m)\Delta Y &= \Delta G,\\
+\Delta Y &= \frac{\Delta G}{1-c+m}.
+\end{aligned}
+$$
+
+Avec $c=0{,}6$, simuler une commande publique supplémentaire de 4 milliards d’euros en faisant varier la propension à importer.
+
+- En économie fermée, $m=0$. Le multiplicateur vaut $1/0{,}4=2{,}5$. Le revenu augmente de $4\times 2{,}5=10$ milliards d’euros.
+- En économie ouverte, pour $m=0{,}1$, le multiplicateur vaut $1/0{,}5=2$. Le revenu augmente de $4\times 2=8$ milliards d’euros.
+
+```text
+Hausse simulée du revenu réel (milliards d’euros)
+Économie fermée  │████░░░░░░ 10
+Économie ouverte │████░░░░    8
+                 └─┬─┬─┬─┬─┬──→
+                 0 2 4 6 8 10
+█ Commande initiale    ░ Production induite
+```
+
+Chaque graduation représente 2 milliards d’euros. Retrancher la commande initiale de chaque total donne 6 puis 4 milliards de production induite. Ignorer les importations majore donc ici la prévision de 2 milliards.
+
+Blanchard et Leigh (2013) illustrent un autre risque de prévision. Ils étudient 26 économies européennes en 2010-2011. Les pays qui prévoyaient de réduire le plus fortement leur déficit ont eu tendance à enregistrer les écarts les plus défavorables entre croissance réalisée et croissance prévue. Les auteurs envisagent une sous-estimation des multiplicateurs durant la crise.
+
+- **II.3 — Évaluer les effets après la mise en œuvre.** L’évaluation *ex post* exploite des résultats observés. La situation qui aurait prévalu sans intervention, dite contrefactuelle, doit être reconstituée. Comparer les seuls volontaires à des non-volontaires risque de confondre motivation initiale et effet de l’aide. En France, Crépon et ses coauteurs ont étudié une offre d’accompagnement attribuée par tirage au sort. Le tirage au sort rend les groupes comparables en moyenne. Au bout de huit mois, les jeunes diplômés auxquels on avait proposé le dispositif avaient plus souvent trouvé un emploi durable. Cet avantage s’est ensuite estompé. La comparaison de bassins où la proportion de jeunes tirés au sort diffère suggère qu’une partie de cet avantage se fait aux dépens d’autres candidats.
+- *Transition.* Une mesure peut modifier la répartition des chances d’embauche tout en créant peu d’emplois. Les données éclairent cet arbitrage, dont l’appréciation dépend des priorités collectives.
+
+### Partie III — Organiser la discussion des résultats pour corriger l’action publique
 
 > [!INDICATION]
-> La dernière partie précise sous quelles conditions la démonstration de la partie II tient, et ce qui resterait à discuter ou à prolonger.
+> Comparer deux ménages de même revenu dont l’un dépend de la voiture pour travailler. Un même indicateur suffit-il pour juger la taxe carbone ?
+
+> [!INDICATION]
+> Qui échappe à une enquête sur le RSA conduite uniquement auprès des allocataires ? Qui devrait participer au choix des questions ?
 
 #### Solution
 
-Rôle attendu de la partie III : discuter les conditions de validité de la démonstration (échelle, période, hypothèses retenues), ouvrir sur une question voisine ; la conclusion reprend la réponse à la problématique et propose une ouverture. Selon le rapport ESH BCE 2025, les copies de 15 et plus sont celles d'« une problématisation efficace, un plan cohérent et une démonstration qui s'appuie sur des références riches et variées ». (Session 2025 : 2 943 candidats à l'épreuve ESH, moyenne 10,67, écart type 3,63.)
+- **III.1 — Examiner la répartition des effets.** Le gain de surplus calculé en II.1 laisse ouverte la question de l’équité. Avec Sen, considérer la liberté réelle de se déplacer. À revenu identique, la possibilité de prendre le train ou l’obligation d’utiliser une voiture changent les conséquences d’une hausse du prix des carburants. Pour décider de financer une ligne de transport avec les recettes de la taxe, on peut croiser le poids de la taxe dans le budget des ménages avec l’offre de transports collectifs dans leur commune.
+- **III.2 — Chercher qui manque dans les statistiques.** Un objectif de placements rapides peut inciter une agence à sélectionner les personnes les plus faciles à placer. Il faut aussi comparer les profils des personnes accueillies et du public visé. Dans le cas du RSA, la Direction de la recherche, des études, de l’évaluation et des statistiques (DREES) estime les droits à partir des caractéristiques des foyers et les rapproche des prestations perçues. En France métropolitaine, sur le champ de l’étude en 2018, le calcul à partir des effectifs trimestriels moyens arrondis donne
+
+$$
+\text{Taux de non-recours} = \frac{600\,000}{1\,760\,000} \approx 34\,\%.
+$$
+
+Le dénominateur comprend **tous les foyers estimés éligibles** sur ce champ, y compris les non-recourants. Cette proportion moyenne ne signifie pas que les mêmes foyers restent sans prestation toute l’année. Les entretiens et l’observation au guichet aident à comprendre les situations que distingue Philippe Warin. Si le droit est méconnu, on peut informer. Si l’on renonce à demander l’aide par crainte du stigmate, il faut interroger les conditions d’accueil. Si la demande reste sans suite, il faut examiner son traitement.
+
+- **III.3 — Distinguer l’enquête, le jugement et la décision.** Depuis la révision de 2008, l’article 24 de la Constitution charge le Parlement d’évaluer les politiques publiques. L’article 47-2 prévoit l’assistance de la Cour des comptes au Parlement et au Gouvernement. Dans son évaluation du RSA publiée en 2022, la Cour s’appuie sur des données nationales et des enquêtes dans neuf départements. Elle souligne la protection contre la grande pauvreté et recommande de tester l’envoi automatique d’une information aux foyers probablement éligibles. C’est une proposition d’expérimentation, dont l’effet reste à mesurer.
+- **Application à la décision.** Un comité réunissant usagers, agents et chercheurs peut proposer des critères de réussite. On pourrait répartir les foyers présumés éligibles au hasard entre deux groupes, dont un seul recevrait le courrier. Des évaluateurs indépendants vérifieraient les droits initiaux des foyers, y compris en l’absence de demande. Ils compareraient ensuite les taux de recours à six mois parmi les foyers effectivement éligibles de chaque groupe. Ils publieraient aussi le coût par foyer supplémentaire accédant au RSA et la fréquence des erreurs de ciblage. Les élus pourraient alors motiver publiquement la généralisation, la modification ou l’abandon de l’envoi.
 
 ## Références et exemples
 
-Références sûres (auteur, titre, date exacts), à mobiliser selon l'intitulé lu ; aucune n'est attribuée au sujet 245, dont l'intitulé est illisible :
-
-| Référence ou exemple | Ce qu'il apporte | Module du programme concerné |
-|---|---|---|
-| Adam Smith, *Recherches sur la nature et les causes de la richesse des nations* (1776) | Division du travail, coordination par le marché | Module 1 |
-| Émile Durkheim, *Les Règles de la méthode sociologique* (1895) | Le fait social, la méthode sociologique | Module 1 |
-| Max Weber, *L'Éthique protestante et l'esprit du capitalisme* (1905) | Rationalisation, désenchantement du monde | Modules 1 et 2 |
-| Karl Marx, *Le Capital* (1867) | Accumulation du capital, rapports de classes | Module 2 |
-| Joseph A. Schumpeter, *Capitalisme, socialisme et démocratie* (1942) | Destruction créatrice, innovation | Module 2 |
-| John Maynard Keynes, *Théorie générale de l'emploi, de l'intérêt et de la monnaie* (1936) | Demande effective, multiplicateur, rôle de l'investissement | Module 4 |
-| John Rawls, *A Theory of Justice* (1971) | Justice comme équité, principe de différence | Module 4 |
-| Amartya Sen, *Development as Freedom* (1999) | Capabilités, libertés réelles | Module 2 |
-| Thomas Piketty, *Le Capital au XXIe siècle* (2013) | Inégalités de patrimoine, rendement du capital | Module 2 |
-| Pierre Bourdieu, Jean-Claude Passeron, *Les Héritiers. Les étudiants et la culture* (1964) | Reproduction sociale, capital culturel | Module 2 |
-| France : ordonnance du 4 octobre 1945 (Sécurité sociale) ; gratuité du primaire public (1881) ; Chine : réformes à partir de 1978 | Exemples datés et localisés d'institutions et de transformations économiques et sociales | Modules 2 et 4 |
+- **I.1** · Richard Musgrave, *The Theory of Public Finance* (1959) — Choix du critère selon la fonction de l’intervention.
+- **I.3** · France, rationalisation des choix budgétaires (1968), décret du 22 janvier 1990, LOLF du 1er août 2001 — Passage de la comparaison des projets au suivi des résultats par programme.
+- **II.1** · Arthur C. Pigou, *The Economics of Welfare* (1920) et composante carbone française (2014) — Écart entre coûts privé et social, calcul du gain collectif.
+- **II.2** · John Maynard Keynes, *Théorie générale de l'emploi, de l'intérêt et de la monnaie* (1936) — Demande effective, multiplicateur, rôle de l'investissement.
+- **II.2** · Olivier Blanchard et Daniel Leigh, *Growth Forecast Errors and Fiscal Multipliers* (2013) — Écarts entre prévisions et réalisations en Europe.
+- **II.3** · Bruno Crépon, Esther Duflo, Marc Gurgand, Roland Rathelot et Philippe Zamora, *Do Labor Market Policies Have Displacement Effects? Evidence from a Clustered Randomized Experiment* (2013) — Effets directs et déplacements au détriment d’autres demandeurs d’emploi.
+- **III.1** · Amartya Sen, *Development as Freedom* (1999) — Capabilités, libertés réelles.
+- **III.2** · Philippe Warin, *Le non-recours : définition et typologies* (2010, actualisé en 2016) — Choix d’une réponse adaptée à la cause du non-recours.
+- **Introduction et III.2** · DREES, *Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats*, dossier n° 92 (2022) — Estimation du non-recours trimestriel en 2018.
+- **III.3** · Cour des comptes, *Le revenu de solidarité active (RSA)* (2022) — Enquêtes territoriales et proposition à expérimenter.
 
 ## Introduction et conclusion rédigées
 
 > [!INDICATION]
-> L'introduction suit un ordre fixe : amorce, définitions, bornes, problématique, annonce du plan. La conclusion répond d'abord à la problématique, puis ouvre.
+> Partir du non-recours au RSA. Quel sens prendrait une hausse des dépenses si davantage de foyers éligibles faisaient valoir leurs droits ? Revenir à cet exemple en conclusion.
 
 #### Solution
 
-Non rédigées ici : sans l'intitulé lisible du sujet 245, une introduction ou une conclusion rédigées seraient inventées. Structure attendue (rapport ESH BCE 2025 et programme de l'épreuve) : amorce concrète ; définitions des termes servant la réflexion ; bornes spatiales, temporelles et disciplinaires ; problématique ; annonce du plan en deux ou trois parties. Conclusion : rappel de la réponse apportée à la problématique, bilan des parties, ouverture sur une question voisine.
+**Introduction**
+
+Que vaut une économie sur les prestations sociales ? En 2022, le service statistique des ministères sociaux (DREES) publie une estimation du non-recours au revenu de solidarité active (RSA). En 2018, en moyenne chaque trimestre, 34 % des foyers éligibles dans la population étudiée en France métropolitaine ne percevaient pas cette prestation. Une dépense inférieure aux prévisions pourrait donc traduire aussi bien un recul de la pauvreté qu’une difficulté à faire valoir ses droits.
+
+Une politique publique est un ensemble de décisions et de moyens que les pouvoirs publics mobilisent pour répondre à un problème collectif. L’évaluer consiste à examiner sa mise en œuvre, à mesurer ses effets et à porter un jugement argumenté sur sa valeur au regard des besoins, des objectifs et des ressources engagées. Dans le cas du RSA, le diagnostic détermine s’il faut réduire les crédits ou financer une campagne d’accès aux droits. Comment l’évaluation peut-elle guider l’emploi des ressources publiques et permettre aux citoyens d’en juger lorsque les effets d’une politique sont difficiles à isoler et ses objectifs parfois concurrents ?
+
+L’expérience française depuis la fin des années 1960, éclairée par des comparaisons européennes, montre pourquoi les décideurs doivent rendre compte des résultats de leur action. Il faut pour cela confronter les effets attendus aux effets observés, puis organiser la discussion des critères de réussite et des corrections à apporter.
+
+**Conclusion**
+
+Évaluer les politiques publiques permet donc de choisir entre des usages concurrents des ressources, de corriger les dispositifs et de demander des comptes aux décideurs. La crédibilité du jugement tient à la confrontation des prévisions aux faits, à l’examen des effets sur les différents groupes et à la possibilité de discuter publiquement les critères retenus. Une hausse des versements de RSA peut ainsi signaler un progrès si elle résulte d’un meilleur accès aux droits. Le débat budgétaire suivant devrait permettre aux citoyens de savoir quelles conclusions les élus ont retenues, lesquelles ils ont écartées et pour quelles raisons.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> Ne pas réciter des fiches ni enchaîner des auteurs à peine évoqués : chaque référence doit être exacte (auteur, titre, date) et servir un argument. Défauts relevés par le rapport ESH BCE 2025 : définitions qui ne servent pas la réflexion, succession d'auteurs à peine évoqués, erreurs de titres ou de dates, pensée des auteurs déformée pour servir l'argument, récitation de fiches.
+> Ne pas réciter des fiches ni enchaîner des auteurs à peine évoqués : chaque référence doit être exacte (auteur, titre, date) et servir un argument. La distinction de Musgrave, par exemple, sert à choisir trois indicateurs différents.
 
 > [!PIEGE]
 > Ne pas confondre constat et causalité : deux phénomènes observés ensemble ne s'expliquent pas nécessairement l'un par l'autre. Nommer le canal précis (institution, incitation, transmission) avant d'affirmer un effet.
 
 > [!PIEGE]
-> Ne pas paraphraser un dossier documentaire s'il y en a un, et ne pas annoncer un plan qu'on ne suit pas : le rapport ESH BCE 2025 exige que la problématique annoncée soit effectivement traitée dans le développement.
+> Assimiler l’efficacité à l’efficience empêche d’identifier deux causes d’échec différentes. Vérifier d’abord si l’objectif est atteint, puis si une autre solution aurait permis un résultat équivalent avec moins de ressources.
 
 > [!JURY]
-> Rapport ESH BCE 2025 (même épreuve que le sujet 245, session la plus récente dont les critères sont publiés) : « Problématiser le sujet est le défi majeur de l'épreuve de dissertation pour les candidats. » ; « La problématique n'est pas le sujet » ; le jury ne corrige pas à partir d'un corrigé type. Barème par tranches : au-delà de 15, « une problématisation efficace, un plan cohérent et une démonstration qui s'appuie sur des références riches et variées ».
+> Dans son [rapport sur l’épreuve de 2024](https://www.concours-bce.com/sites/default/files/2024-10/245%20-%20Eco.%2C%20socio.%20et%20histoire%20ESSEC.HEC%20Paris.pdf), le jury relève que la question du « comment » a souvent été moins approfondie. Il souligne l’intérêt de distinguer les évaluations avant et après la décision, de justifier les indicateurs et d’identifier les évaluateurs. Les techniques économétriques d’identification ne sont pas exigées (p. 2 à 4). Les deux axes de chaque graphique doivent être explicités (p. 5).
 
 ## Bilan
 
 - **Méthode à retenir** : définir pour démontrer ; problématiser pour déplacer la question, pas pour la reformuler ; plan démonstratif en deux ou trois parties avec transitions ; références exactes (auteur, titre, date) exploitées ; exemples précis, datés, localisés, exploités ; croisement économie, sociologie et histoire en perspective dynamique ; introduction et conclusion construites.
-- **Prérequis à revoir** : les quatre modules du programme d'ESH de la filière ECG (arrêté 2021) — fondements de l'économie et de la sociologie, croissance et développement, mondialisation, déséquilibres et action publique — et les références du tableau ci-dessus.
-- **Limite majeure** : l'intitulé du sujet 245 est illisible dans la source textuelle fournie (page de garde seule ; PDF non extractible en texte avec les outils de lecture disponibles). Aucune copie modèle, aucune problématique spécifique n'est produite ; ce guidé fournit la méthode et les attentes du jury seulement. La revue détaille cette limite et recommande une lecture OCR du PDF 245.pdf avant toute copie attribuée au sujet 245.
-- **Transposition** : la méthode ci-dessus vaut pour toute dissertation ESH de la BCE, par exemple les sessions publiées sous le même code (voie ECE 2019 : « Performances économiques et justice sociale »).
+- **Prérequis à revoir.** Externalités et surplus, multiplicateur en économie ouverte, méthodes d’enquête, politiques sociales, efficacité et efficience.
+- **Transposition.** Pour le sujet HEC Paris de la voie ECE en 2019, « Performances économiques et justice sociale » (code 268), l’exemple de la fiscalité carbone permet également de discuter la répartition d’un gain collectif.
