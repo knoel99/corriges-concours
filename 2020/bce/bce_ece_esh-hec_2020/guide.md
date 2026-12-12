@@ -4,156 +4,172 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-**Nature de l'épreuve et consignes.** Dissertation unique d'ESH (économie, sociologie et histoire du monde contemporain), Banque commune d'épreuves (BCE), filière ECE (voie économique), session 2020, épreuve conçue par HEC Paris, code sujet 268. La page de garde du sujet porte « IMPRIMERIE NATIONALE – 20 1062 – D'après documents fournis » ; « D'après documents fournis » est la mention d'imprimerie standard des sujets de la banque, pas l'annonce d'un dossier documentaire (pour les sessions ECE 2017-2019 publiées dans ce dépôt, même code 268, il n'y a pas de dossier documentaire). Durée usuelle : 4 heures, avec la recommandation usuelle de ne pas dépasser huit pages, sauf justification par la qualité du résultat ; aucun document, aucune calculatrice ni aucun autre matériel électronique (consignes usuelles de la banque pour cette épreuve, confirmées pour les sessions ECE 2017-2019 publiées dans ce dépôt ; à confirmer sur le PDF 2020). Programme : ESH du monde contemporain depuis le début du XIXe siècle, en croisant science économique, histoire de la pensée et des faits économiques et sociaux, et sociologie. La version la plus proche du programme conservée localement est celle de la voie générale ECG (arrêté de 2021, `data/sources/programmes/programme_ecg1_esh_2021.md`), structurée en quatre modules : fondements de l'économie et de la sociologie ; croissance et développement ; mondialisation économique et financière ; modèles macroéconomiques, déséquilibres et action des pouvoirs publics.
+**Le capitalisme est-il soutenable ?**
 
-**Rappel de cours — la perspective du programme.** L'enseignement d'ESH associe trois approches complémentaires : la science économique, l'histoire de la pensée et des faits économiques et sociaux, la sociologie. Il vise à « expliquer les faits économiques et sociaux par l'analyse ou [à] éclairer l'analyse par les faits », dans une perspective dynamique : toute dissertation de cette épreuve croise donc les trois disciplines et met les phénomènes en perspective historique depuis le début du XIXe siècle.
+**Nature de l'épreuve et consignes.** Dissertation unique d'ESH (économie, sociologie et histoire du monde contemporain), Banque commune d'épreuves (BCE), filière ECE (voie économique), session 2020, épreuve conçue par HEC Paris, code sujet 268. L’épreuve dure quatre heures, sans dossier documentaire. Le sujet recommande expressément de ne pas dépasser huit pages, sauf si la qualité du résultat le justifie. Il demande d’éviter tout verbiage et insiste sur le plan, l’exposition et la correction de la langue. Aucun document, aucune calculatrice ni aucun autre matériel électronique ne sont autorisés.
 
-**Limite de la source.** Le fichier `data/sources/annales/bce_ece_esh-hec_2020/sujet.txt`, lu en entier, ne contient que la page de garde (183 octets, 7 lignes : code sujet 268 ; « I M P R I M E R I E N A T I O N A L E – 20 1062 – D'après documents fournis ») ; le corps du sujet (`sujet.pdf`, 319 036 octets) n'est pas lisible en texte avec les outils de lecture disponibles. **L'intitulé de la dissertation n'est pas lisible : aucun intitulé, problématique, plan ou copie n'est fabriqué ici** (règle « n'invente rien »). Ce guidé donne la méthode complète de l'épreuve et les attentes attestées du jury ; la limite est consignée dans la revue. Le registre du dépôt (`src/bellecopie/corpus/banques_donnees/bce_archives_2020.py`) atteste que la banque publie sous le code 268 le sujet (`2020-07/268.pdf`), un corrigé officiel de l'épreuve (dossier `2020-10`, fichier `268%20-%202020%20Economie%20socio%20HEC.pdf`) et une bonne copie (même dossier, fichier `268%20-%20bonne%20copie.pdf`) : une lecture OCR de ces PDF officiels est le préalable à toute copie modèle attribuée au sujet 268.
+**Place dans le programme.** Le programme d’ESH de la voie ECE associe science économique, histoire économique et sociale et sociologie. Le sujet relie l’étude de l’entreprise aux transformations de la production depuis le XIXe siècle. La soutenabilité du développement et le rôle des institutions relèvent notamment des points 2.3.2 et 2.3.3 du programme de 2013. Les crises financières, la réglementation des marchés et les politiques sociales relèvent du module 4.
 
-**Place dans le programme.** L'ESH de la filière ECE mobilise le programme du monde contemporain depuis le début du XIXe siècle ; sans l'intitulé lisible, aucun rattachement du sujet 268 à un thème ou à un module précis n'est possible.
+**Difficulté.** Une entreprise peut prospérer en reportant une partie de ses coûts sur d’autres. Que se passe-t-il si toutes les entreprises en font autant ? Changer d’échelle permet de passer de l’étude du profit à celle du système. Le plan qui suit propose une réponse parmi d’autres.
 
-**Gestion du temps (4 h).** Environ 25 minutes pour lire l'énoncé, définir les termes et rassembler des exemples concrets ; 30 minutes pour la problématique et le plan ; 2 h 50 pour la rédaction ; 15 minutes de relecture. Le rapport ESH de la BCE (rapport 2025, même épreuve) rappelle que le jury ne corrige pas à partir d'un « corrigé type » : il n'y a pas de plan attendu unique, seulement une problématique cohérente et un plan qu'elle justifie.
+**Gestion du temps (4 h).** Environ 25 minutes pour lire l'énoncé, définir les termes et rassembler des exemples concrets, 30 minutes pour la problématique et le plan, 2 h 50 pour la rédaction et 15 minutes de relecture.
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> Dès la lecture de l'intitulé, lister chaque terme avec ses sens possibles (polysémie), la forme de l'énoncé (question, notion unique, couple de notions, paradoxe, jugement à discuter) et les présupposés.
+> Un artisan sur un marché de village, une filature britannique du XIXe siècle et une entreprise publique vendent tous des biens. Quels critères permettent de caractériser le capitalisme ?
 
 > [!INDICATION]
-> Fixer les bornes : spatiales (quels pays, quelles échelles), temporelles (le programme porte sur le monde contemporain depuis le début du XIXe siècle), disciplinaires (économie, sociologie, histoire).
+> Une activité rentable depuis des décennies peut-elle être jugée insoutenable ? Préciser qui en reçoit les bénéfices et qui en supporte les coûts, aujourd’hui et demain.
 
 #### Solution
 
-Méthode d'analyse applicable au sujet 268 dès que son intitulé sera lisible : définir chaque terme en précisant le sens retenu et pourquoi, en écartant explicitement le sens écarté ; repérer la forme de l'énoncé, car elle commande la problématisation (une question appelle une discussion, un couple de notions une relation à interroger dans les deux sens, un jugement cité un débat) ; borner le sujet dans l'espace, le temps et les disciplines ; chasser le hors-sujet (ce qui ne relève ni des trois disciplines ni de la période du programme).
+**Le capitalisme.** Un marché permet d’échanger des biens. Le capitalisme désigne une organisation de la production. Les moyens de production sont principalement privés, le salariat est prédominant et les entreprises engagent du capital pour obtenir un profit dont elles peuvent réinvestir une partie. La concurrence les incite à renouveler cet investissement. L’accumulation désigne l’accroissement du capital productif. La croissance mesure la progression du volume produit. Confondre les deux ferait perdre de vue les décisions des propriétaires, des salariés et des pouvoirs publics.
 
-**Limite** : l'intitulé du sujet 268 n'étant pas lisible dans la source textuelle fournie, aucune analyse terme à terme n'est produite ici — elle serait inventée.
+**Le singulier.** On cherche ce qui est commun à des capitalismes différents. Le capitalisme industriel britannique du XIXe siècle et l’économie mixte française d’après 1945 diffèrent par le droit du travail, la protection sociale et le rôle de la production publique. À partir de quel point les transformations remettent-elles en cause la définition retenue ? La présence d’un secteur public reste compatible avec un rôle moteur de l’investissement privé.
+
+**Soutenable.** Retenir les deux sens du mot. Un système peut-il continuer à fonctionner ? Peut-on défendre les conditions auxquelles il le fait ? Le rapport Brundtland, *Notre avenir à tous* (1987), invite à prendre en compte les besoins présents et les possibilités laissées aux générations futures. On peut donc soumettre chaque exemple à trois questions.
+
+- **Économie.** Le mode de financement permet-il de renouveler la production ou la fragilise-t-il à terme ?
+- **Société.** Qui bénéficie des gains de productivité ? Les travailleurs et leurs enfants peuvent-ils accéder à la sécurité matérielle et à la mobilité sociale ?
+- **Environnement.** Quelles ressources et quelles fonctions des écosystèmes pourra-t-on préserver si cette production se généralise ?
+
+**La forme interrogative et les bornes.** L’énoncé ne fixe ni période ni pays. Pour instruire une question qui porte aussi sur l’avenir, partir de l’industrialisation britannique, puis comparer les évolutions observées aux États-Unis et en Europe de l’Ouest, notamment en France, jusqu’à la session 2020. Pour le climat, raisonner à l’échelle mondiale. Une baisse des émissions d’un pays peut résulter du déplacement de ses usines à l’étranger.
 
 > [!METHODE]
-> Une définition ne vaut que si elle sert ensuite : chaque terme défini doit réapparaître dans la démonstration, pas seulement dans l'introduction. Le rapport ESH BCE 2025 relève parmi les défauts des copies faibles les définitions qui ne servent pas la réflexion.
+> Une définition ne vaut que si elle sert ensuite. Souligner, dans chaque paragraphe du brouillon, la décision propre au capitalisme qui est en jeu. Dans le cas de l’automobile, pourquoi une entreprise a-t-elle intérêt à promouvoir des véhicules lourds ? À quelles conditions son calcul changerait-il ?
 
 ## Problématique
 
 > [!INDICATION]
-> La problématique n'est pas une reformulation de l'intitulé : c'est une mise en tension entre deux exigences, deux constats ou deux sens d'une même notion que le sujet fait apparaître.
+> Partir de ce que la longévité du capitalisme permet d’établir. Que laisse-t-elle en suspens pour ceux qui n’ont pas voix au chapitre dans les décisions d’aujourd’hui ?
 
 > [!INDICATION]
-> Tester la problématique retenue : le développement devra pouvoir y répondre effectivement, partie après partie ; sinon la reformuler.
+> Tester la problématique retenue en se demandant si l’entreprise peut rester libre d’investir quand la collectivité lui impose des limites.
 
 #### Solution
 
-Méthode : après les définitions et les bornes, formuler une question qui met le sujet en tension (par exemple entre deux objectifs, deux niveaux d'analyse, ou deux sens d'un même terme), puis annoncer le plan qui y répond. Le rapport ESH de la BCE (rapport 2025, même épreuve) insiste : « Problématiser le sujet est le défi majeur de l'épreuve de dissertation pour les candidats. » et « La problématique n'est pas le sujet » : elle suppose une reformulation, après définition des termes, et doit être effectivement traitée dans le développement.
+**Problématique** : Peut-on soumettre la recherche du profit à des exigences de stabilité économique, de justice sociale et de préservation du milieu naturel sans renoncer à l’accumulation privée du capital ?
 
-**Limite** : sans l'intitulé lisible du sujet 268, aucune problématique n'est proposée — aucune ne serait déductible de la source.
+Le même intérêt à réduire les coûts peut conduire l’entreprise à inventer une technique plus économe ou à faire payer une partie de la facture par autrui. Il faut expliquer ce qui rend l’une de ces stratégies plus profitable que l’autre. On doit ensuite vérifier si le cadre institutionnel qui favorise la première peut lui-même durer.
+
+**Variante possible.** La capacité d’adaptation dont les capitalismes ont fait preuve face aux crises économiques et sociales leur permet-elle de prévenir des dommages écologiques irréversibles ?
 
 ## Plan détaillé
 
-Un plan de dissertation ESH est démonstratif et progressif, en deux ou trois parties, avec des transitions explicites ; il évite le plan chronologique lorsque le sujet porte sur des mécanismes, et toute juxtaposition d'idées sans lien logique.
+Un plan chronologique montrerait les transformations du capitalisme, au risque de conclure trop vite de sa longévité à sa soutenabilité. Le plan proposé part des raisons de sa longévité, examine les coûts qu’elle peut dissimuler, puis évalue les institutions qui pourraient les prévenir.
 
-Rappel de cours — la dissertation d'ESH à la BCE : introduction ordonnée (amorce, définitions des termes, bornes, problématique, annonce du plan) ; développement en deux ou trois parties, chaque partie appuyée sur des références exactes (auteur, titre, date) et des exemples précis, datés, localisés, exploités ; analyse croisant économie, sociologie et histoire en perspective dynamique (expliquer les faits par l'analyse, ou éclairer l'analyse par les faits) ; conclusion qui répond d'abord à la problématique, puis ouvre. Le jury ne corrige pas à partir d'un « corrigé type » : des plans très différents peuvent recevoir de très hautes notes, dès lors qu'une problématique cohérente les justifie (rapport ESH BCE 2025).
-
-**Limite** : aucun plan spécifique au sujet 268 n'est proposé, l'intitulé étant illisible. Les trois parties ci-dessous décrivent l'architecture démonstrative attendue de toute dissertation ESH de cette banque et la manière de l'instancier une fois l'énoncé lu.
-
-### Partie I — Poser la tension : définitions, constats et premiers éléments de réponse
+### Partie I — L’accumulation a pu renouveler les bases productives et sociales du capitalisme
 
 > [!INDICATION]
-> Une première partie part d'un constat concret, définit les termes en jeu et montre en quoi la réponse au sujet n'est pas évidente.
+> Que risque de perdre l’entrepreneur qui consomme tous ses bénéfices ? Chercher ensuite chez Weber ce qui peut donner une valeur sociale au réinvestissement.
 
 > [!INDICATION]
-> Pour chaque terme, retenir un sens justifié et écarter explicitement le sens écarté : la définition prépare la tension de la problématique.
+> Suivre une innovation du point de vue de ceux qui en bénéficient et de ceux dont elle menace l’emploi. Que faudrait-il ajouter à une histoire des techniques pour expliquer la pérennité du système ?
 
 #### Solution
 
-- **I.1 — Définitions problématisantes** : chaque terme du sujet est défini dans un sens justifié, en écartant le sens écarté ; la définition prépare la tension de la problématique.
-- **I.2 — Constat concret** : un exemple précis, daté et localisé illustre la question posée (par exemple une institution, une crise, une réforme datée).
-- *Transition* : annoncer que la réponse n'est pas évidente et que la partie II établira les mécanismes en jeu.
+- **I.1 — Réinvestir pour rester compétitif.** L’entreprise qui modernise son équipement peut diminuer ses coûts et baisser ses prix. Ses concurrentes sont incitées à investir à leur tour. Max Weber éclaire la formation d’une disposition à réinvestir. Chez certains protestants, le travail vécu comme une vocation va de pair avec la modération de la consommation. L’accumulation est ainsi portée à la fois par des incitations économiques et par des normes sociales.
+- **I.2 — Comprendre ce qui survit à la destruction créatrice.** Chez Schumpeter, le profit temporaire attendu d’une innovation pousse à remettre en cause les procédés existants. En Grande-Bretagne, au tournant du XIXe siècle, la mécanisation du filage du coton prive des fileuses de leur activité, mais la baisse du coût du fil ouvre des débouchés au tissage. La continuité du capitalisme s’accommode de la disparition de métiers. Reste à expliquer comment les sociétés supportent cette transformation.
+- **I.3 — Protéger le travail et partager les gains.** Pour Polanyi, traiter le travail comme une simple marchandise menace les personnes qui le fournissent et suscite des mobilisations protectrices. La loi britannique de 1833 encadre le travail des enfants dans le textile. L’inspection donne des moyens de sanctionner les employeurs qui enfreignent la règle. En France, pendant les Trente Glorieuses, le partage des gains de productivité permet à la fois de relever les salaires réels et de financer l’investissement par les profits. La protection sociale stabilise les ressources des ménages. Les débouchés ainsi soutenus et les investissements publics dans l’électricité encouragent à leur tour l’investissement des entreprises.
+- *Transition.* La protection des travailleurs et la production publique ont contribué à prolonger l’expansion privée. Le compromis peut-il se maintenir lorsque chaque agent a intérêt à faire payer aux autres une partie des risques qu’il prend ?
 
-Le rapport ESH BCE 2025 sanctionne la succession d'auteurs à peine évoqués et les définitions qui ne servent pas la réflexion : chaque référence citée doit donc être présentée, située et utilisée dans l'argument.
+> [!METHODE]
+> Dans l’exemple français, distinguer deux interventions. L’État définit des droits à la protection sociale en 1945 et produit de l’électricité à travers un établissement public créé en 1946. La première agit notamment sur la sécurité des revenus, la seconde sur les capacités de production.
 
-### Partie II — Démontrer les mécanismes : faire réagir les notions entre elles
-
-> [!INDICATION]
-> Dans la partie II, ce ne sont plus des constats mais des mécanismes qui sont établis : cause, canal de transmission, institution, arbitrage.
+### Partie II — Des décisions rentables peuvent fragiliser l’économie, la société et le milieu naturel
 
 > [!INDICATION]
 > Pour chaque mécanisme, nommer le canal précis avant d'affirmer un effet, et illustrer par un exemple exploité, pas seulement cité.
 
+> [!INDICATION]
+> Comparer la possibilité de remettre en marche un système bancaire avec celle d’annuler les effets des émissions passées. Le délai de réaction a-t-il la même importance ?
+
 #### Solution
 
-- **II.1 — Mécanismes économiques** : établir les canaux par lesquels les comportements d'acteurs répondent à des incitations, des prix, des institutions (marché, monnaie, État, organisations). Par exemple, le taux de croissance annuel du produit par habitant réel $y_t$ se définit par $g_t = y_t/y_{t-1} - 1$ : un niveau qui monte et un taux qui augmente sont deux constats distincts, et confondre les deux fait perdre la question du sujet dès qu'elle porte sur la croissance.
-- **II.2 — Mécanismes sociaux et historiques** : montrer comment les structures sociales, les normes et les événements historiques pèsent sur les mêmes phénomènes, en sens inverse si le sujet l'exige.
-- **II.3 — Mise en perspective dynamique** : articuler les trois disciplines (expliquer les faits par l'analyse, ou éclairer l'analyse par les faits) et rapporter chaque mécanisme à la problématique.
-- *Transition* : la démonstration fait apparaître des conditions de validité et des limites, discutées en partie III.
+- **II.1 — Le financement de l’investissement peut devenir une source de crise.** Avec Minsky, partir du paradoxe de la stabilité. Après une longue période sans incident, les prêteurs acceptent plus facilement que les emprunteurs dépendent d’un nouveau crédit pour payer leurs dettes. Aux États-Unis, le retournement immobilier réduit la valeur des garanties. Des emprunteurs ne peuvent plus se refinancer. La titrisation, qui a permis de revendre les créances sous forme de titres, propage les pertes. La contraction du crédit en 2008 atteint alors des entreprises dont les projets étaient viables.
+- **II.2 — Le partage de la valeur engage la légitimité du salariat.** Marx appelle plus-value l’écart entre la valeur nouvelle créée par le travail salarié et la valeur de la force de travail. Une partie de cette plus-value, réinvestie, alimente l’accumulation. Les propriétaires peuvent transmettre le patrimoine ainsi constitué. Mais l’histoire des inégalités varie selon les institutions. Entre 1980 et 2016, la part du revenu national reçue par les 1 % les plus aisés augmente de neuf points aux États-Unis et de deux points en Europe de l’Ouest. Si le financement des études repose sur les familles, les inégalités de ressources risquent de se perpétuer d’une génération à l’autre et de discréditer la promesse de mobilité sociale.
+- **II.3 — L’efficacité technique a des limites.** Si le prix du carburant ignore une partie des dommages climatiques, des tiers supportent cette part du coût social des déplacements. Cette externalité négative favorise la vente de véhicules plus lourds. À l’échelle mondiale, la consommation de pétrole des voitures hors SUV a légèrement reculé de 2010 à 2018. Celle du parc entier a augmenté. Le progrès technique peut-il compenser la dégradation du climat ? La soutenabilité faible admet des substitutions entre capital naturel, capital humain et capital produit, sous condition de maintenir le capital total par habitant. La soutenabilité forte exige de préserver séparément les éléments critiques du capital naturel.
+- *Transition.* On peut restaurer la capacité de prêt des banques après une crise. Pour le climat, le cumul des émissions impose d’agir avant que certains dommages deviennent irréversibles.
 
-Le rapport ESH BCE 2025 relève comme défauts les erreurs de titres ou de dates, la pensée des auteurs déformée pour servir l'argument, la récitation de fiches, et les graphiques incomplets ou faux : « le graphique ne prouve rien par lui-même ! ».
+> [!METHODE]
+> Distinguer une baisse de l’intensité des émissions d’une baisse des émissions totales. Le taux de croissance annuel du produit réel par habitant $y_t$ se définit par $g_t = y_t/y_{t-1} - 1$. Supposons que ce taux soit de 2 %, que la population soit constante et que les émissions par unité produite baissent de 1 %. Les émissions totales sont multipliées par $1{,}02 \times 0{,}99 = 1{,}0098$. Elles augmentent encore de 0,98 %. Cet exemple fictif illustre le découplage relatif. Un découplage absolu exigerait ici que les émissions diminuent malgré la hausse de la production.
 
-### Partie III — Dépasser la tension : conditions, limites et ouverture
+### Partie III — Des règles collectives peuvent orienter l’investissement si elles sont contraignantes et équitables
 
 > [!INDICATION]
-> La dernière partie précise sous quelles conditions la démonstration de la partie II tient, et ce qui resterait à discuter ou à prolonger.
+> Chercher, pour une banque puis pour une entreprise industrielle, une règle qui modifie la rentabilité de ses choix sans décider à sa place.
+
+> [!INDICATION]
+> Une hausse du prix du carburant a-t-elle le même effet pour un ménage qui peut prendre le train et pour un ménage qui ne le peut pas ?
 
 #### Solution
 
-- **III.1 — Conditions de validité** : échelle (quels pays), période (quelle phase historique), hypothèses retenues ; les limites de la démonstration sont nommées.
-- **III.2 — Prolongement** : une question voisine, ouverte par la démonstration (sans introduire de nouvel élément non traité).
-- *Conclusion* : la conclusion reprend la réponse apportée à la problématique, dresse le bilan des parties et propose l'ouverture.
+- **III.1 — Faire supporter le risque à ceux qui le prennent.** Une banque peut accroître la rentabilité des capitaux apportés par ses actionnaires en empruntant à un taux inférieur au rendement de ses actifs. Mais une perte de valeur des actifs peut vite dépasser ces capitaux. En renforçant les fonds propres, les normes de Bâle III augmentent la capacité d’absorption des pertes. Elles encadrent la prise de risque tout en laissant aux banques privées la décision de prêter.
+- **III.2 — Fixer collectivement une limite physique.** Un plafond d’émissions peut laisser aux entreprises le choix des techniques. Depuis 2005, dans les secteurs couverts par le marché européen du carbone, une entreprise qui réduit ses émissions d’une tonne de dioxyde de carbone peut économiser un quota ou le vendre. Elle compare le coût de la réduction au prix du quota. Un plafond trop généreux fait chuter le prix, comme en 2007, et réduit l’incitation à innover. Le cumul des plafonds doit respecter le budget carbone, c’est-à-dire le volume d’émissions encore compatible avec l’objectif climatique. Il faut aussi coordonner les politiques nationales pour éviter que la pollution ne soit simplement déplacée.
+- **III.3 — Rendre la contrainte acceptable.** Le financement public des études peut atténuer l’inégalité des chances. Appliquer cette idée d’un accès équitable aux services collectifs au cas des déplacements. En France, la mobilisation des Gilets jaunes en 2018 montre la difficulté d’augmenter le coût de déplacements contraints. Une compensation forfaitaire ciblée sur les ménages modestes protège leur pouvoir d’achat. Comme le montant versé est indépendant du nombre de litres achetés, chacun garde intérêt à économiser le carburant. L’investissement public dans les transports collectifs élargit les choix réels.
+- *Réponse.* Les règles proposées modifient les conditions de rentabilité et la répartition des risques. Les propriétaires conservent l’initiative de l’investissement et peuvent en tirer un profit. Un capitalisme ainsi transformé reste concevable. Sa soutenabilité dépend de l’effet réel de ces règles sur les risques, les inégalités et les émissions.
 
-Selon le rapport ESH BCE 2025, les copies de 15 et plus sont celles d'« une problématisation efficace, un plan cohérent et une démonstration qui s'appuie sur des références riches et variées ». (Session 2025 : 2 943 candidats à l'épreuve ESH, moyenne 10,67, écart type 3,63.)
+> [!METHODE]
+> Reprendre l’objection la plus forte. Une entreprise économe en énergie peut utiliser ses gains pour accroître la production. Lier les incitations à innover à un plafond collectif permet de répondre à cette objection. Encore faut-il vérifier que le plafond couvre les activités visées et diminue suffisamment vite.
 
 ## Références et exemples
 
-Références sûres (auteur, titre, date exacts), à mobiliser selon l'intitulé lu ; aucune n'est attribuée au sujet 268, dont l'intitulé est illisible :
-
-| Référence ou exemple | Ce qu'il apporte | Discipline mobilisée |
+| Référence ou exemple | Ce qu’il apporte à la démonstration | Emploi |
 |---|---|---|
-| Adam Smith, *Recherches sur la nature et les causes de la richesse des nations* (1776) | Division du travail, coordination par le marché | Économie |
-| Karl Marx et Friedrich Engels, *Manifeste du parti communiste* (1848) | Rapports de classes, histoire comme lutte des classes | Sociologie, histoire |
-| Émile Durkheim, *Les Règles de la méthode sociologique* (1895) | Le fait social, la méthode sociologique | Sociologie |
-| Émile Durkheim, *De la division du travail social* (1893) | Solidarité mécanique et organique | Sociologie |
-| Alexis de Tocqueville, *De la démocratie en Amérique* (t. 1, 1835) | Individualisme, rôle des associations | Sociologie, histoire |
-| Max Weber, *L'Éthique protestante et l'esprit du capitalisme* (1905) | Rationalisation, désenchantement du monde | Sociologie, économie |
-| Karl Marx, *Le Capital* (t. 1, 1867) | Accumulation du capital, plus-value, rapports de classes | Économie, sociologie |
-| Joseph A. Schumpeter, *Capitalisme, socialisme et démocratie* (1942) | Destruction créatrice, innovation | Économie |
-| Thomas Piketty, *Le Capital au XXIe siècle* (2013) | Inégalités de patrimoine, rendement du capital | Économie |
-| Pierre Bourdieu, Jean-Claude Passeron, *Les Héritiers. Les étudiants et la culture* (1964) | Reproduction sociale, capital culturel | Sociologie |
-| Amartya Sen, *Development as Freedom* (1999) | Capabilités, libertés réelles | Économie, sociologie |
-| Karl Polanyi, *La Grande Transformation* (1944) | Marchandises fictives, démarchandisation, protection sociale | Économie, sociologie |
-| Douglass C. North, *Institutions, Institutional Change and Economic Performance* (1990) | Institutions, coûts de transaction, trajectoires historiques | Économie, histoire |
-| John Maynard Keynes, *Théorie générale de l'emploi, de l'intérêt et de la monnaie* (1936) | Demande effective, multiplicateur, rôle de l'investissement | Économie |
-| Friedrich A. Hayek, *La Route de la servitude* (1944) | Planification et liberté économique, critique de l'interventionnisme | Économie |
-| John Rawls, *A Theory of Justice* (1971) | Justice comme équité, principe de différence | Économie, philosophie sociale |
-| France : ordonnance du 4 octobre 1945 (Sécurité sociale) ; lois Ferry (gratuité du primaire public en 1881, laïcité et obligation en 1882) | Exemples datés et localisés d'institutions sociales et éducatives | Histoire, sociologie |
-| Chine : réformes à partir de 1978 | Transition économique, recul de la pauvreté absolue, maintien d'inégalités de droits | Économie, histoire |
-| Crise de 1929 ; accords de Bretton Woods (1944) ; choc Nixon (1971) ; chocs pétroliers (1973, 1979) ; crise financière (2008) | Repères datés de déséquilibres macroéconomiques et de régulation | Économie, histoire |
-| Trente Glorieuses (environ 1945-1973) | Croissance, salariat, extension de la protection sociale en France | Économie, sociologie, histoire |
+| Chaîne de montage mobile à Highland Park, Michigan, 1913 | L’automobile accessible à un public plus large illustre un gain matériel qui rend les déplacements dépendants du pétrole. | Introduction et conclusion |
+| Commission mondiale sur l’environnement et le développement, *Notre avenir à tous* (1987) | Les besoins des générations présentes et futures fournissent un critère pour juger la trajectoire du capitalisme. | Introduction |
+| Max Weber, *L’Éthique protestante et l’esprit du capitalisme* (1904-1905) | L’ascèse et la valorisation du travail contribuent à expliquer le réinvestissement. | I.1 |
+| Joseph A. Schumpeter, *Capitalisme, socialisme et démocratie* (1942) | La destruction créatrice renouvelle les activités tout en menaçant certains emplois. | I.2 |
+| Karl Polanyi, *La Grande Transformation* (1944) et loi britannique de 1833 sur les fabriques | La tentative de traiter le travail comme une marchandise suscite des protections collectives. | I.3 |
+| France, ordonnance du 4 octobre 1945 et création d’Électricité de France en 1946 | La protection des revenus soutient les débouchés. La production publique d’énergie facilite la modernisation. | I.3 |
+| Hyman Minsky, *The Financial Instability Hypothesis* (1992) et crise américaine de 2007-2008 | La hausse des prix des logements masque la dépendance des emprunteurs au refinancement. | II.1 |
+| Karl Marx, *Le Capital* (livre I, 1867) | L’appropriation et le réinvestissement de la plus-value éclairent le conflit sur la répartition. | II.2 |
+| *Rapport sur les inégalités mondiales 2018*, graphique E3 de la synthèse | Part du revenu national du centile supérieur de 1980 à 2016, de 11 % à 20 % aux États-Unis et de 10 % à 12 % en Europe de l’Ouest. | II.2 |
+| Agence internationale de l’énergie, étude du 14 octobre 2019 sur les SUV | La comparaison des consommations de pétrole avec et sans ces véhicules montre l’importance de la composition du parc. | II.3 |
+| Comité de Bâle, premières normes de Bâle III (2010) | Des fonds propres plus élevés réduisent le risque qu’une perte provoque l’insolvabilité de la banque. | III.1 |
+| Union européenne, première phase du marché de quotas (2005-2007) | Des quotas excédentaires, inutilisables lors de la phase suivante, ont vu leur prix tomber presque à zéro. | III.2 |
+| France, mobilisation des Gilets jaunes à l’automne 2018 | L’accès inégal à des solutions de remplacement conditionne l’acceptation de la fiscalité des carburants. | III.3 |
 
 ## Introduction et conclusion rédigées
 
 > [!INDICATION]
-> L'introduction suit un ordre fixe : amorce, définitions, bornes, problématique, annonce du plan. La conclusion répond d'abord à la problématique, puis ouvre.
+> Reprendre le même exemple en ouverture et en conclusion. Quel critère permet désormais de juger le succès de l’automobile ?
 
 #### Solution
 
-Non rédigées ici : sans l'intitulé lisible du sujet 268, une introduction ou une conclusion rédigées seraient inventées. Structure attendue (rapport ESH BCE 2025 et programme de l'épreuve) : amorce concrète ; définitions des termes servant la réflexion ; bornes spatiales, temporelles et disciplinaires ; problématique ; annonce du plan en deux ou trois parties. Conclusion : rappel de la réponse apportée à la problématique, bilan des parties, ouverture sur une question voisine.
+**Introduction**
+
+À Highland Park, dans le Michigan, Henry Ford introduit en 1913 la chaîne de montage mobile. La baisse des coûts met peu à peu la Ford T à la portée des familles ouvrières. Un siècle plus tard, la dépendance de millions de ménages à l’automobile complique la lutte contre le réchauffement climatique. Ce qui a fait le succès d’un mode de production peut donc compromettre son avenir.
+
+Le capitalisme est-il soutenable ? Les marchés existaient bien avant la révolution industrielle. Le capitalisme se caractérise par la prédominance de la propriété privée des moyens de production et du salariat. Les entreprises produisent pour le marché et réinvestissent une partie de leurs profits dans l’espoir de nouveaux gains. Cette logique d’accumulation a survécu à de nombreuses crises. Mais un système peut durer en faisant supporter ses coûts à ceux qui ont le moins de pouvoir pour les contester, y compris les générations futures. Dans l’esprit du rapport Brundtland de 1987, nous tiendrons pour soutenable une organisation économique capable de se reproduire, de satisfaire équitablement les besoins présents et de préserver la capacité des générations futures à satisfaire les leurs.
+
+Peut-on soumettre la recherche du profit à des exigences de stabilité économique, de justice sociale et de préservation du milieu naturel sans renoncer à l’accumulation privée du capital ? L’histoire des capitalismes industriels depuis le XIXe siècle montre comment ils ont renouvelé leurs bases productives et sociales. Elle révèle aussi pourquoi des décisions rentables peuvent les fragiliser. Il faut alors examiner jusqu’où les institutions peuvent réorienter ces décisions, en particulier face à la contrainte climatique.
+
+**Conclusion**
+
+Le capitalisme fondé sur une hausse indéfinie des émissions de carbone n’est donc pas soutenable. Sa capacité historique à renouveler les techniques et les compromis sociaux autorise pourtant une réponse différente pour d’autres formes de capitalisme. Les entreprises peuvent rester privées et rechercher un profit alors même que la collectivité limite les risques financiers, organise la solidarité et fixe des plafonds écologiques. La condition décisive est que ces limites s’imposent à l’investissement assez tôt et que leur coût soit équitablement réparti. Dans le cas de l’automobile, le progrès se mesurerait alors à la capacité d’assurer à chacun la mobilité dont il a besoin tout en réduisant les émissions totales, quitte à vendre moins de voitures.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> Ne pas réciter des fiches ni enchaîner des auteurs à peine évoqués : chaque référence doit être exacte (auteur, titre, date) et servir un argument. Défauts relevés par le rapport ESH BCE 2025 : définitions qui ne servent pas la réflexion, succession d'auteurs à peine évoqués, erreurs de titres ou de dates, pensée des auteurs déformée pour servir l'argument, récitation de fiches.
+> Transformer le sujet en une dissertation sur la croissance verte. Pour chaque exemple, revenir à la propriété, au salariat, à la recherche du profit ou à l’emploi des bénéfices.
 
 > [!PIEGE]
-> Ne pas confondre constat et causalité : deux phénomènes observés ensemble ne s'expliquent pas nécessairement l'un par l'autre. Nommer le canal précis (institution, incitation, transmission) avant d'affirmer un effet.
+> Ne pas confondre constat et causalité. Deux phénomènes observés ensemble ne s'expliquent pas nécessairement l'un par l'autre. L’écart entre les trajectoires américaine et européenne montre la diversité des capitalismes. À lui seul, il ne permet d’en attribuer la cause à une politique fiscale particulière. Les chiffres portent sur des parts de revenu, à distinguer des parts de patrimoine.
 
 > [!PIEGE]
-> Ne pas paraphraser un dossier documentaire s'il y en a un, et ne pas annoncer un plan qu'on ne suit pas : le rapport ESH BCE 2025 exige que la problématique annoncée soit effectivement traitée dans le développement.
+> Prêter à Schumpeter une garantie de survie du capitalisme au motif qu’il analyse la destruction créatrice, ou faire de la description marxienne du salariat une prévision chiffrée des inégalités. Une référence doit servir une étape précise du raisonnement.
 
 > [!JURY]
-> Rapport ESH BCE 2025 (même épreuve que le sujet 268, session la plus récente dont les critères sont publiés localement) : « Problématiser le sujet est le défi majeur de l'épreuve de dissertation pour les candidats. » ; « La problématique n'est pas le sujet » ; le jury ne corrige pas à partir d'un « corrigé type ». Barème par tranches : sous 5, copie inachevée, hors sujet ou très lacunaire ; 6 à 9, problématisation partielle et plan inadapté ; 10 à 14, plan correct mais argumentation qui s'éloigne du sujet ; 15 et plus, « une problématisation efficace, un plan cohérent et une démonstration qui s'appuie sur des références riches et variées ».
+> Le rapport HEC de 2020 (p. 2 à 4) valorise les comparaisons historiques entre capitalismes. Il invite à discuter ce qui est socialement défendable, à intégrer la sociologie et à étudier l’État aussi bien dans ses activités de production que dans son rôle de régulation. Le jury relève que beaucoup de développements sur la croissance ou la mondialisation perdaient de vue la question posée.
 
 ## Bilan
 
-- **Méthode à retenir** : définir pour démontrer ; problématiser pour déplacer la question, pas pour la reformuler ; plan démonstratif en deux ou trois parties avec transitions ; références exactes (auteur, titre, date) exploitées ; exemples précis, datés, localisés, exploités ; croisement économie, sociologie et histoire en perspective dynamique ; introduction et conclusion construites.
-- **Prérequis à revoir** : le programme d'ESH de la filière économique (monde contemporain depuis le début du XIXe siècle ; version ECG de l'arrêté de 2021 dans `data/sources/programmes/programme_ecg1_esh_2021.md`) et les références du tableau ci-dessus.
-- **Limite majeure** : l'intitulé du sujet 268 est illisible dans la source textuelle fournie (page de garde seule ; PDF non extractible en texte avec les outils de lecture disponibles). Aucune copie modèle, aucune problématique spécifique n'est produite ; ce guidé fournit la méthode et les attentes du jury seulement. La revue détaille cette limite et recommande une lecture OCR du PDF `2020-07/268.pdf` (publié par la banque) avant toute copie attribuée au sujet 268.
-- **Transposition** : la méthode ci-dessus vaut pour toute dissertation ESH de la BCE, par exemple les épreuves publiées dans ce dépôt sous les slugs `bce_ece_esh-hec_2017`, `bce_ece_esh-hec_2018`, `bce_ece_esh-hec_2019` (sujets lisibles et corrigés avec copie modèle), la session 2021 (`bce_ece_esh-hec_2021`) ou la session 2022 (`bce_ece_esh-essec-hec_2022`).
+- **Méthode à retenir.** Partir d’une décision avantageuse pour son auteur. Identifier ceux qui en supportent les coûts. Montrer comment une institution peut modifier la décision, puis préciser ce qui limite son efficacité.
+- **Prérequis à revoir.** Accumulation, destruction créatrice, salariat, instabilité financière, concentration des revenus, externalités, soutenabilité faible et forte.
+- **Transposition.** Pour un sujet sur la compatibilité entre croissance et protection de l’environnement, conserver la distinction entre émissions par unité et émissions totales. Pour un sujet sur la persistance du capitalisme, approfondir la diversité des compromis sociaux qui lui ont permis de se transformer.
