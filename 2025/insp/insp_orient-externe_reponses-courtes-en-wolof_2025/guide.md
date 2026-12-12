@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette cinquième épreuve d’admissibilité de la section Afrique demande trois réponses courtes en wolof, sans nombre de mots imposé (3 h, coefficient 3). Le dictionnaire papier non annoté est autorisé.
 
 Dans *Doomi golo* de Bubakar Bóris Jób (2003), Ngiraan imagine ce que Badu lui répondrait devant un spectacle de lutte, puis reprend la parole pour contester une idée reçue. Le documentaire de *Le Monde Afrique* (2023), traduit en wolof, suit l’argent d’un combat : le point de vue du champion y côtoie celui du promoteur et celui du jeune lutteur.
 
-Q1 offre un point d’entrée concret par la scène de l’arène. Q2 demande de croiser les deux documents ; Q3 exige surtout de relire la fin du roman. Un partage possible des trois heures : 40 minutes pour annoter le dossier, 1 h 55 pour rédiger, en accordant davantage de temps à Q2, et 25 minutes pour vérifier les formulations, les noms et les nombres.
+Q1 offre un point d’entrée concret par la scène de l’arène. Q2 demande de croiser les deux documents ; Q3 exige surtout de relire la fin de l’extrait de *Doomi golo*. Un partage possible des trois heures : 40 minutes pour annoter le dossier, 1 h 55 pour rédiger, en accordant davantage de temps à Q2, et 25 minutes pour vérifier les formulations, les noms et les nombres.
 
 ### Q1
 
@@ -22,24 +24,26 @@ Q1 offre un point d’entrée concret par la scène de l’arène. Q2 demande de
 
 #### Solution
 
-Aada mooy li nit ñi tàmm di def ; seen cosaan mooy seen reen ak li ñu donn ci seeni maam. Ci wàllu po ak tàggat-yaram, làmb ji moo koy gën a biral. Gannaaw góob gi la maam ya daan bëre. Ci géew gi, mbër yi dañuy ngemb ay sëri rabal, takk seeni gàllaaj te di bàkku. Ñu leen di tëggal, Xaar Mbay Majaaga di woy. Badu mën na tudd Tafaa Géy ; ku ko mag mën na ko fàttali jaloorey Mbay Ja Jóob. **Du siiw rekk moo tax làmb ji nekk cosaan : askan wi dafay dundal po mi te di jottali ndaw ñi woy yi ak jaar-jaaru mbër ya.**
+Aada mooy li nit ñi tàmm di def ; seen cosaan mooy seen reen ak li ñu donn ci seeni maam. Ci wàllu po ak tàggat-yaram, làmb ji moo koy gën a biral. Gannaaw ngóob mi la maam ya daan bëre. Ci géew gi, mbër yi dañuy ngembooy sëri rabal, takk seeni gàllaaj te di bàkku. Ñu leen di tëggal, Xaar Mbay Majaaga di woy. Badu mën na tudd Tafaa Géy. Ku ko mag mën na fàttali askan wi jaloorey Mbay Ja Jóob. **Du siiw rekk moo tax làmb ji nekk cosaan : askan wi dafay dundal po mi te di jottali ndaw ñi woy yi ak jaar-jaaru mbër ya.**
 
 > [!METHODE]
-> Choisissez un détail et dites ce qu’il prouve. Le combat après les récoltes inscrit la lutte dans la vie collective ; les exploits que les aînés peuvent raconter aux plus jeunes montrent une transmission. La popularité seule ne suffirait pas : le narrateur la reconnaît aussi au football.
+> Choisissez un détail et dites ce qu’il prouve. Le combat après les récoltes inscrit la lutte dans la vie collective ; les exploits que les aînés peuvent raconter aux plus jeunes montrent une transmission. La popularité seule ne suffirait pas. Dans la réponse qu’imagine Ngiraan, Badu reconnaît aussi celle du football.
 
 ### Q2
 
 > [!INDICATION]
-> À quel moment Ngiraan cesse-t-il d’imaginer les propos de Badu ? Repérez le geste précis sur lequel porte sa rectification.
+> À quel moment Ngiraan cesse-t-il d’imaginer les propos de Badu ? Repérez le geste précis sur lequel porte sa rectification. Que permet d’affirmer ce récit sur l’histoire de la lutte ?
 
 > [!INDICATION]
 > Dans le reportage, suivez un paiement : qui apporte l’argent, qui le touche, qui en reçoit ensuite une part ? Demandez-vous si le cas d’une vedette décrit aussi celui d’un débutant.
 
 #### Solution
 
-Déedéet. Ci li Ngiraan Fay nettali, maam ya dañu daan bëre, waaye dóor sa moroom bokkul woon ci po mi. Móris Sakeŋ moo dugal bëre-dóor ci Senegaal. Ci jamonoy Taysën la bisnes bi gën a am doole. Tey esponsoor yi dañuy fey ngir siiwal seen tur. Seetaankat yi dañuy jënd paas, te ñi nekk bitim-réew sax mën nañu fey ngir seetaan ci internet.
+Ci xalaatu Ngiraan Fay, déedéet. Nee na maam ya dañu daan bëre, waaye dóor sa moroom bokkul woon ci po mi. Ci moom, Móris Sakeŋ moo dugal bëre-dóor ci Senegaal. Julien Bonhomme ak Laurent Gabail nag bind nañu ne ca jamonoy buuri Wolof yi, mbër yi dañu sañoon a dóorante ci yenn làmb yi.
 
-Ca Pikin, ci atum 2019, Módu Ló moo daan Ëmë Seen. Teewul Ëmë Seen jot na 150 miliyoŋi faraŋ CFA, Módu Ló jot 100 miliyoŋ. Mbër mu mag mi dafay jox ekiri bi ak manaseer bi seen wàll. Góorgi, moom, dafay fey saal bi ak ki koy tàggat, te mën na toog ñaari at te bërewul. **Ci 3 300 mbër yi CNG bi ràññee, lu tollu ci fanweer rekk ñoo dunde làmb : siiwug po mi taxul ñépp jariñoo ko niroo.**
+Ca jamonoy nooteel, nit ñi dañu daan fey ngir seetaan bëre-dóor ca Ndakaaru. Ci jamonoy Taysën la bisnes bi gën a am doole. Tey esponsoor yi dañuy fey ngir siiwal seen tur. Seetaankat yi dañuy jënd paas, te ñi nekk bitim-réew sax mën nañu fey ngir seetaan ci internet.
+
+Ca Pikin, ci atum 2019, Módu Ló moo daan Ëmë Seen. Teewul Ëmë Seen jot na 150 miliyoŋi faraŋ CFA, Módu Ló jot 100 miliyoŋ. Giri Bórdó nee na bu mbër amee ndam, dafa war a jox ekiri bi ak manaseer bi seen wàll. Góorgi, moom, dafay fey saal bi ak ki koy tàggat. Nee na def na ñaari at bi mu bërewulee. **Làmb ji siiw na, waaye li mbër yi ciy jot dafa wuute. Ci 3 300 mbër yi CNG bi ràññee, lu tollu ci fanweer rekk ñoo dunde làmb.**
 
 > [!METHODE]
 > Pour suivre la hausse des cachets, relevez les verbes autant que les chiffres. En 1975, Mbay Géy **demande** un million ; en 2019, Ëmë Seen **touche** 150 millions. Ce sont deux jalons de la commercialisation, pas deux mesures du revenu d’un lutteur moyen.
