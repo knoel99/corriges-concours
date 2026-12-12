@@ -4,18 +4,20 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve de Chimie du concours CCINP, filière TPC, session 2022 (code TPC3C, durée 4 h, calculatrices autorisées). Le sujet comporte **deux problèmes indépendants** et **53 questions** (Q1–Q29 pour le problème 1, Q30–Q53 pour le problème 2), avec des données en fin de chaque problème.
 
 **Découpage et notions mobilisées** :
 
-- **Problème 1 — La radiochimie au service de la TEP** : partie I (Q1–Q7), le principe physique de la TEP (désintégration β+, propriétés du ¹¹C et du ¹⁸F) ; partie II (Q8–Q23), la synthèse de la [¹¹C]fotémustine, qui mobilise l'acido-basicité d'un C–H α d'un phosphonate, la chimie des imines (formation, hydrolyse, masquage d'amine), l'addition nucléophile sur un isocyanate, la théorie des OM appliquée à NO⁺ (diagramme corrélé, contrôle orbitalaire) et le contrôle analytique par CCM ; partie III (Q24–Q29), la synthèse du [¹⁸F]FDG, qui mobilise l'addition électrophile sur un glycal, la SN2 et la stéréochimie (épimères, descripteur CIP), la protection/déprotection d'alcools par des esters.
+- **Problème 1 — La radiochimie au service de la TEP** : partie I (Q1–Q7), le principe physique de la TEP (désintégration β+, propriétés du ¹¹C et du ¹⁸F) ; partie II (Q8–Q23), la synthèse de la [¹¹C]fotémustine, qui mobilise l'acido-basicité d'un C–H α d'un phosphonate, la chimie des imines (formation, hydrolyse, masquage d'amine), l'addition nucléophile sur un isocyanate, la théorie des OM appliquée à NO⁺ (diagramme corrélé, contrôle orbitalaire) et le contrôle analytique par CCM ; partie III (Q24–Q29), la synthèse du [¹⁸F]FDG, qui mobilise l'addition électrophile sur un glycal, la SN2 et la stéréochimie (anomères, descripteur CIP), la protection/déprotection d'alcools par des esters.
 - **Problème 2 — Autour de l'imidazole** : partie I (Q30–Q39), solutions tampons et titrage pH-métrique de l'histidine, puis complexation des ions Ag⁺ (courbes de distribution, constantes de formation, dismutation, loi de van't Hoff, entropie de réaction) ; partie II (Q40–Q46), la catalyse de l'hydrolyse de l'acétate de 4-nitrophényle (loi de vitesse expérimentale, ordre apparent, spectrophotométrie et méthode de Guggenheim, AEQS) ; partie III (Q47–Q53), les solvants eutectiques profonds imidazole–APTS (diagramme binaire, liaison hydrogène, potentiels chimiques et loi de Henry).
 
 **Difficulté et gestion du temps** : 4 h pour 53 questions, soit environ 4–5 minutes par question en moyenne. Les questions rapides et sûres sont les calculs numériques (Q1–Q4, Q30, Q37–Q39, Q51–Q53) et les questions de cours (Q5–Q7, Q31, Q48). Les questions de mécanisme (Q10, Q11, Q15, Q28, Q29) demandent de la rigueur mais suivent des schémas classiques. **Questions abordables à ne pas manquer** : Q1–Q7 (cours direct), Q30 (Henderson-Hasselbalch), Q35–Q39 (complexes, calculs guidés), Q40–Q43 (cinétique, formules), Q51–Q53 (potentiels chimiques et Henry).
 
-**Limite de la source** : extraction texte sans OCR ; les figures (schémas réactionnels, courbe de titrage figure 5, courbes de distribution figure 6, tracés de Guggenheim figure 8, diagramme binaire figure 9) sont des images. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte, avec la limite signalée.
+**Lectures graphiques** : les valeurs tirées des figures 5, 6 et 9 (pKa, maximum de la courbe b, points du diagramme binaire) sont lues à la précision du tracé.
 
 ## Problème 1 — La radiochimie au service de la tomographie par émission de positons
 
@@ -109,17 +111,17 @@ $$\boxed{(EtO)_2P(=O)-CH(^{11}CH_3)-N=CH-C_6H_5}$$
 > En séquence 2, quel groupe doit partir pour former C=N, et quel rôle joue H⁺ sur ce groupe ?
 
 #### Solution
-Séquence 1 : la cétone R₁COR₂ est l'**électrophile** (site : carbone du C=O, δ+) ; l'amine primaire R₃NH₂ est le **nucléophile** (site : doublet non liant de N). Séquence 2 : H⁺ **protone le OH de l'hémiaminal**, qui devient un bon groupe partant (H₂O), permettant la déshydratation en imine C=N.
+Séquence 1 : la cétone R₁COR₂ est l'**électrophile** (site : carbone du C=O, δ+) ; l'amine primaire R₃NH₂ est le **nucléophile** (site : doublet non liant de N). Séquence 2 : H⁺ **protone le OH de l'hémiaminal**, qui devient un bon groupe partant (H₂O), permettant la déshydratation en imine C=N. H⁺, régénéré dans la dernière étape, est un **catalyseur**.
 
 ### Q11
 > [!INDICATION]
-> Mécanisme 1bis : addition de ROH (ou RO⁻) sur C=O, puis déprotonation → hémiacétal (équilibre). Qu'est-ce qui diffère avec N : nucléophilie de N vs O, et devenir de l'intermédiaire tétraédrique (perte d'eau possible vers C=N, impossible vers C=OR⁺).
+> Mécanisme 1bis : l'alcool est un nucléophile médiocre ; quelle activation du carbonyle le milieu acide apporte-t-il ? L'amine, plus nucléophile, a-t-elle besoin de cette activation ? Que deviendrait-elle en milieu acide fort ?
 
 #### Solution
-**Mécanisme 1bis** : addition nucléophile de ROH sur le carbone carbonyle (milieu acide : protonation de C=O, attaque de ROH, déprotonation ; milieu basique : attaque de RO⁻), conduisant à l'hémiacétal R₁R₂C(OH)(OR), réaction d'équilibre. **Interprétation** : N est moins électronégatif que O (meilleur nucléophile), et surtout le doublet de N permet l'élimination d'eau vers une liaison **C=N stabilisée** ; avec O, la déshydratation mènerait à un oxocarbénium R₂C=OR⁺ très instable, et l'hémiacétal évolue plutôt vers l'acétal (seconde molécule ROH). La perte d'eau vers C=N est propre au dérivé azoté.
+**Mécanisme 1bis (catalyse acide)** : (1) protonation de l'oxygène du carbonyle, qui donne R₁R₂C=OH⁺ (activation électrophile du carbone) ; (2) addition nucléophile de ROH sur ce carbone ; (3) déprotonation, qui donne l'hémiacétal R₁R₂C(OH)(OR) et régénère H⁺ (étapes renversables). **Interprétation** : l'alcool, nucléophile médiocre, ne s'additionne efficacement que sur un carbonyle activé par protonation. L'amine est plus nucléophile (N moins électronégatif que O, doublet plus disponible) : elle s'additionne directement sur le carbonyle non activé, puis un transfert de proton donne l'hémiaminal. De plus, un milieu acide fort protonerait l'amine en ammonium, non nucléophile.
 
 > [!METHODE]
-> Carbonyle + amine → imine par addition puis déshydratation (catalysée par H⁺) ; carbonyle + alcool → hémiacétal (équilibre) puis acétal (et non déshydratation).
+> Carbonyle + alcool → hémiacétal par catalyse acide (protonation du C=O, addition, déprotonation) ; carbonyle + amine → addition directe de l'amine, puis déshydratation de l'hémiaminal catalysée par H⁺.
 
 ### Q12
 > [!INDICATION]
@@ -128,15 +130,19 @@ Séquence 1 : la cétone R₁COR₂ est l'**électrophile** (site : carbone du C
 #### Solution
 Montage de **Dean-Stark** : ballon chauffé contenant cétone + amine (léger excès) + APTS (catalyseur acide) dans le toluène ; une colonne de Dean-Stark piège l'eau azéotrope formée. Le déplacement de l'équilibre (Le Chatelier) assure un bon rendement en imine.
 
-```
-             eau vaporisée
-                  │   ┌────────────┐
-                  └───┤ réfrigérant│
-                      └─────┬──────┘
-                    ┌───────┴──────┐
-                    │    ballon    │  toluène + cétone + amine + APTS
-                    │   chauffé    │────► colonne de Dean-Stark
-                    └──────────────┘     (décanteur : eau azéotrope piégée)
+```text
+         ┌─────────────┐
+         │ réfrigérant │  (circulation d'eau)
+         │    à eau    │
+         └──────┬──────┘
+ ┌──────────────┴──┐
+ │ tube décanteur  ├──────────┐  bras latéral : montée des vapeurs,
+ │ gradué :        │          │  retour du toluène par trop-plein
+ │  toluène (haut) │     ┌────┴─────────┐
+ │  eau (bas)      │     │    ballon    │  cétone + amine + APTS
+ └────────┬────────┘     │              │  dans le toluène
+       robinet           └──────────────┘
+ (soutirage de l'eau)     chauffe-ballon
 ```
 
 ### Q13
@@ -171,10 +177,10 @@ Mécanisme : R–NH₂ attaque le carbone de l'isocyanate → R–NH₂⁺–C(O
 > NO⁺ a 10 électrons de valence : écrire les deux formes limites (liaison triple avec octets, liaison double avec sextet) et répartir la charge +.
 
 > [!INDICATION]
-> Déduire l'hybride (ordre de liaison 2,5, charge délocalisée) et les atomes porteurs de charge + = sites électrophiles.
+> Déduire l'hybride (liaison d'ordre compris entre 2 et 3, charge délocalisée) et les atomes porteurs de charge + = sites électrophiles.
 
 #### Solution
-Formes limites : N≡O⁺ (triple liaison, octets, charge + sur O — **prépondérante**) et ⁺N=O (double liaison, charge + sur N). Hybride : liaison N–O d'ordre **2,5**, charge + délocalisée sur N et O. **Sites électrophiles : N et O.**
+Formes limites : N≡O⁺ (triple liaison, octets, charge + sur O — **prépondérante**) et ⁺N=O (double liaison, charge + sur N). Hybride : liaison N–O d'ordre compris entre 2 et 3 (proche de 3), charge + délocalisée sur N et O. **Sites électrophiles : N et O.**
 
 ### Q17
 > [!INDICATION]
@@ -188,11 +194,11 @@ Chaque atome apporte **4 OA de valence** (2s, 2pₓ, 2p_y, 2p_z), soit 8 OA au t
 > Quelles 2p interagissent pour former des π (les 2p perpendiculaires à l'axe Oz) ? Schéma à deux niveaux : E(2p de O) < E(2p de N) ; où reporter −28,9 eV et −9,6 eV ?
 
 #### Solution
-Les π proviennent de 2pₓ(N)–2pₓ(O) et de 2p_y(N)–2p_y(O) : chaque couple donne une OM liante π et une antiliante π* (paires dégénérées). Comme O est plus électronégatif, E(2p O) < E(2p N) ; l'OM liante est plus proche de l'OA de O, l'antibiante plus proche de celle de N. Données : **π = OM 3 et 4 (−28,9 eV)** ; **π* = OM 6 et 7 (−9,6 eV)**.
+Les π proviennent de 2pₓ(N)–2pₓ(O) et de 2p_y(N)–2p_y(O) : chaque couple donne une OM liante π et une antiliante π* (paires dégénérées). Comme O est plus électronégatif, E(2p O) < E(2p N) ; l'OM liante est plus proche de l'OA de O, l'antiliante plus proche de celle de N. Données : **π = OM 3 et 4 (−28,9 eV)** ; **π* = OM 6 et 7 (−9,6 eV)**.
 
 ### Q19
 > [!INDICATION]
-> Combien d'électrons de valence pour NO⁺ ? Les placer dans les OM par ordre croissant d'énergie (règle de Klechkowski).
+> Combien d'électrons de valence pour NO⁺ ? Les placer dans les OM par ordre croissant d'énergie (deux électrons par OM, principe de Pauli).
 
 #### Solution
 10 électrons de valence → configuration **(1)²(2)²(3)²(4)²(5)²**, soit (σ₂s)²(σ*₂s)²(π₂p)⁴(σ₂p)². HOMO = OM 5 (−26,1 eV), LUMO = OM 6–7 (π*, −9,6 eV). Ordre de liaison (8−2)/2 = 3.
@@ -205,7 +211,7 @@ Les π proviennent de 2pₓ(N)–2pₓ(O) et de 2p_y(N)–2p_y(O) : chaque coupl
 > Comparer avec le produit expérimental 1 (nitrosation de l'urée) : sur quel atome de NO⁺ l'attaque forme-t-elle la liaison N–N ?
 
 #### Solution
-Dans une OM antiliante π*, le plus grand coefficient est sur l'atome le **moins électronégatif** : le site électrophile de NO⁺ est **l'azote**. L'attaque du doublet de l'azote de l'urée 7 sur N de NO⁺ forme la liaison N–N du produit 1 (N-nitrosourée), conforme à l'expérience. **Conclusion** : la transformation est bien sous **contrôle orbitalaire**.
+Dans une OM antiliante π*, le plus grand coefficient est sur l'atome le **moins électronégatif** : le site électrophile de NO⁺ est **l'azote** (figure 2, cas d et e : lobes plus développés sur N). L'attaque du doublet de l'azote de l'urée 7 sur N de NO⁺ forme la liaison N–N du produit 1 (N-nitrosourée), conforme à l'expérience. **Conclusion** : la transformation est bien sous **contrôle orbitalaire**.
 
 > [!METHODE]
 > Contrôle orbitalaire (FMO) : le site électrophile d'une espèce est l'atome au plus grand coefficient de sa LUMO ; le site nucléophile, celui au plus grand coefficient de sa HOMO.
@@ -217,21 +223,30 @@ Dans une OM antiliante π*, le plus grand coefficient est sur l'atome le **moins
 #### Solution
 Plaque à l'échelle (10 cm entre ligne de dépôt et front) :
 
+```text
+          A       B       C       D
+10 cm ─────────────────────────────────  front du solvant
+ 9 cm
+ 8 cm
+ 7 cm     ●                       ●      A et D : 7,0 cm
+ 6 cm                     ●              C : 5,6 cm
+ 5 cm
+                  ●                      B : 4,5 cm
+ 4 cm
+ 3 cm
+ 2 cm
+ 1 cm
+ 0 cm ────x───────x───────x───────x────  ligne de dépôt
 ```
-front du solvant ────────────────────  10,0 cm
-                          ● A   ● D    7,0 cm   (Rf = 0,70)
-                    ● C              5,6 cm   (Rf = 0,56)
-              ● B                    4,5 cm   (Rf = 0,45)
-ligne de dépôt ─────────────────────   0 cm
-    A       B       C       D   (dépôts)
-```
+
+Chaque tache est à la verticale de son dépôt.
 
 ### Q22
 > [!INDICATION]
 > Sur silice (stationnaire polaire), quels composés sont les plus retenus ? Comparer la polarité de l'amine 6, de l'urée 7 et de la nitrosourée 1.
 
 #### Solution
-**Pas simplement.** Qualitativement, la silice retient d'autant plus que le composé est polaire (liaisons H) : l'ordre Rf croissant B < C < D traduit une polarité décroissante (amine 6 > urée 7 > fotemustine 1). Mais plusieurs groupes polaires interviennent et aucun critère simple ne prévoit rigoureusement l'ordre.
+**Pas simplement.** Qualitativement, la silice retient d'autant plus que le composé est polaire (liaisons H) : l'ordre Rf croissant B < C < D traduit une polarité décroissante (amine 6 > urée 7 > fotémustine 1). Mais plusieurs groupes polaires interviennent et aucun critère simple ne prévoit rigoureusement l'ordre.
 
 ### Q23
 > [!INDICATION]
@@ -248,7 +263,7 @@ Le dépôt A ne donne qu'une seule tache, au même Rf (0,70) que la référence 
 
 **Isocyanates.** R–N=C=O : le carbone central (δ+) est attaqué par les nucléophiles (amines, alcools) pour donner respectivement urées et carbamates (urethanes), par adduit zwitterionique puis transfert de proton.
 
-**Ion nitrosonium NO⁺.** 10 électrons de valence ; formes limites N≡O⁺ (octets, prépondérante) et ⁺N=O ; ordre de liaison 2,5. Diagramme d'OM corrélé : 8 OA (2s, 2p de N et O) → 8 OM ; configuration (σ₂s)²(σ*₂s)²(π₂p)⁴(σ₂p)² ; LUMO = π* dégénérée, dont le plus grand coefficient est sur N (moins électronégatif) → sous contrôle orbitalaire, l'électrophile attaque par **N**.
+**Ion nitrosonium NO⁺.** 10 électrons de valence ; formes limites N≡O⁺ (octets, prépondérante) et ⁺N=O ; liaison d'ordre compris entre 2 et 3. Diagramme d'OM corrélé : 8 OA (2s, 2p de N et O) → 8 OM ; configuration (σ₂s)²(σ*₂s)²(π₂p)⁴(σ₂p)² ; LUMO = π* dégénérée, dont le plus grand coefficient est sur N (moins électronégatif) → sous contrôle orbitalaire, l'électrophile attaque par **N**.
 
 **CCM.** Rf = h_taché/h_front. Sur silice (polaire), les composés polaires (liaisons H donneurs/accepteurs) sont plus retenus (Rf faible). Dépôts de référence permettent d'identifier et de contrôler la pureté.
 
@@ -258,40 +273,35 @@ Cette partie compare l'addition électrophile de Br₂ et de F₂ sur un glycal,
 
 ### Q24
 > [!INDICATION]
-> Br₂ sur un alcène : ion bromonium ponté puis attaque anti de Br⁻ → dibromure vicinal trans. F₂ forme-t-il un ion ponté (F peut-il porter une charge + ?) ? Quel intermédiaire alors, et quelle stéréospécificité ?
+> Br₂ sur un alcène : ion bromonium ponté puis attaque anti de Br⁻ → dibromure trans ; le pont peut-il se former sur les deux faces de 9 ? Sur le schéma 4, les deux F de 10 (puis de 10bis) sont-ils du même côté du cycle ou de part et d'autre ?
 
 #### Solution
-Br₂ sur le glycal 9 donne le **1,2-dibromure vicinal trans** (3,4,6-tri-O-acétyl-1,2-dibromo-D-glucopyranose) par ion bromonium et attaque anti de Br⁻ (stéréospécifique). Avec [¹⁸F]F₂, **ce mécanisme n'est pas suivi** : pas d'ion fluoronium ponté (F trop électronégatif) ; l'addition passe par un carbocation, non stéréospécifique → mélange des deux stéréoisomères 10 et 10bis (4:1).
+Br₂ s'additionne sur la double liaison C1=C2 de 9 : formation d'un **ion bromonium ponté**, puis ouverture par Br⁻ sur la face opposée (addition anti, stéréospécifique). Le pont peut se former au-dessus ou au-dessous du cycle (faces non équivalentes) : on obtient **deux dibromures trans, diastéréoisomères**. Dans 10 comme dans 10bis, les deux F sont au contraire **du même côté du cycle** (au-dessous dans 10, au-dessus dans 10bis) : l'addition de F₂ est **syn**, **ce mécanisme n'est pas suivi** (pas d'ion fluoronium ponté ouvert en anti).
 
 > [!PIEGE]
-> Ne pas écrire un mécanisme à l'ion bromonium pour F₂ : la stéréospécificité perdue (deux produits) est le signe d'un intermédiaire carbocationique.
+> Obtenir deux produits ne prouve rien : l'addition anti en donnerait deux aussi. L'argument est la position relative des deux F (cis) dans 10 et 10bis.
 
 ### Q25
 > [!INDICATION]
-> 10 et 10bis ne diffèrent que par la configuration en C2 (carbone portant F) ; représenter les deux configurations de C2 en Fischer.
+> Dans 8, quelle liaison est ondulée (stéréochimie non fixée) ? Quel carbone du cycle peut donc exister sous deux configurations ?
 
 #### Solution
-8 et 8bis sont les deux **épimères en C2** du 2-désoxy-2-fluoro-D-glucose :
+La liaison C1–OH de 8 est ondulée : les deux isomères obtenus sont les deux **anomères**, OH de C1 **axial** (α) ou **équatorial** (β) sur la chaise de la figure 3, les autres substituants restant équatoriaux.
 
-```
-8 (config. gluco) :            8bis (config. manno) :
-       CHO                            CHO
-        │                              │
-    F — C — H   (C2)              H — C — F   (C2)
-        │                              │
-       …                              …
-        │                              │
-       CH₂OH                         CH₂OH
-```
+| Carbone du cycle | C1 | C2 | C3 | C4 | C5 |
+|---|---|---|---|---|---|
+| Substituant | OH | ¹⁸F | OH | OH | CH₂OH |
+| Anomère α | axial (vers le bas) | équatorial | équatorial | équatorial | équatorial |
+| Anomère β | équatorial | équatorial | équatorial | équatorial | équatorial |
 
-**Lien** : **diastéréoisomères** (épimères en C2), non images dans un miroir.
+**Lien** : **diastéréoisomères** (épimères en C1, appelés anomères). Les constituants 8 et 8bis, eux, sont épimères en C2.
 
 ### Q26
 > [!INDICATION]
 > Priorités CIP en C2 : comparer F, H, C1 et C3 (C1 lié à (O,O,H) ; C3 lié à (O,C,H)). En Fischer, le groupe 4 (H) est horizontal : inverser le sens lu.
 
 #### Solution
-Pour 8 (gluco, F à droite en Fischer) : priorités **1 = F**, **2 = C1** (lié à O,O,H), **3 = C3** (lié à O,C,H), **4 = H**. H en horizontal → on inverse le sens apparent : configuration **(2R)**. (8bis est (2S).)
+C2 a la même configuration dans les deux anomères de 8 ; sur la forme ouverte en Fischer (gluco, F à droite) : priorités **1 = F**, **2 = C1** (lié à O,O,H), **3 = C3** (lié à O,C,H), **4 = H**. H en horizontal → on inverse le sens apparent : configuration **(2R)**. (8bis est (2S).)
 
 $$\boxed{C2\ \text{de 8} : (2R)}$$
 
@@ -317,17 +327,17 @@ Les étapes 11 → 12 visent : (1) **protéger** les autres OH sous forme d'acé
 > Comment enlève-t-on des esters acétate (déprotection) ? Écrire le mécanisme d'hydrolyse d'un ester (attaque nucléophile sur C=O, intermédiaire tétraédrique, élimination).
 
 #### Solution
-13 → 8 : **saponification** des trois acétates (milieu basique NaOH/MeONa, ou hydrolyse acide). Mécanisme : attaque de HO⁻/MeO⁻ sur le carbonyle de l'acétate, intermédiaire tétraédrique, élimination de CH₃COO⁻, régénération de l'alcool → [¹⁸F]FDG 8.
+13 → 8 : **saponification** des quatre acétates (C1, C3, C4, C6) par NaOH aqueux puis neutralisation, ou hydrolyse acide. Mécanisme, pour un ester R–O–CO–CH₃ : (1) addition de HO⁻ sur le carbone du C=O → intermédiaire tétraédrique R–O–C(O⁻)(OH)–CH₃ ; (2) élimination de l'alcoolate R–O⁻, qui donne CH₃COOH ; (3) réaction acido-basique quantitative → CH₃COO⁻ + R–OH. Les quatre AcO sont remplacés par des OH → [¹⁸F]FDG 8.
 
 #### Compléments de cours — Partie III du problème 1 (addition électrophile, SN2, stéréochimie)
 
-**Addition électrophile de X₂ sur un alcène.** Br₂ (et I₂) forment un ion halonium ponté ; attaque anti de X⁻ → addition anti, stéréospécifique (trans). F₂ est particulier : pas d'ion fluoronium (F trop électronégatif), addition via un carbocation → non stéréospécifique (mélange de stéréoisomères).
+**Addition électrophile de X₂ sur un alcène.** Br₂ (et I₂) forment un ion halonium ponté ; attaque anti de X⁻ → addition anti, stéréospécifique (trans). F₂ est particulier : pas d'ion fluoronium ponté ; sur le glycal 9, l'addition est syn (les deux F du même côté du cycle).
 
 **SN2.** Substitution nucléophile bimoléculaire, concertée : attaque par la face opposée au groupe partant, inversion de configuration (Walden). Bons groupes partants : I⁻, Br⁻, OTf⁻ (triflate), OTs⁻. La SN2 sur un triflate secondaire (ici C2 d'un sucre) donne le produit d'inversion avec un bon rendement.
 
-**Protection des alcools.** Ester acétate (Ac₂O) : masque la fonction OH (plus nucléophile), solubilise en organique ; déprotection par hydrolyse basique (saponification : attaque nucléophile sur l'ester, élimination de l'alcoolate/acétate).
+**Protection des alcools.** Ester acétate (Ac₂O) : masque la fonction OH (plus nucléophile), solubilise en organique ; déprotection par hydrolyse basique (saponification : attaque nucléophile sur l'ester, élimination de l'alcoolate, puis réaction acide-base).
 
-**Stéréochimie.** Deux stéréoisomères différant par la configuration d'un seul centre sont des **épimères** (cas particulier de diastéréoisomères). Descripteur CIP : priorités par numéro atomique (à l'les ex aequo, on compare les atomes voisins) ; en Fischer, un groupe horizontal (vers l'observateur) inverse le sens de lecture.
+**Stéréochimie.** Deux stéréoisomères différant par la configuration d'un seul centre sont des **épimères** (cas particulier de diastéréoisomères). Descripteur CIP : priorités par numéro atomique (en cas d'ex aequo, on compare les atomes voisins) ; en Fischer, un groupe horizontal (vers l'observateur) inverse le sens de lecture.
 
 ## Problème 2 — Autour de l'imidazole
 
@@ -351,28 +361,28 @@ La recette donne bien pH ≈ 7,0.
 > Combien d'équivalents de H⁺ sont ajoutés par rapport à l'histidine ? Quelle forme de l'histidine (parmi HisH₃²⁺, HisH₂⁺, HisH, His⁻) peut capter 2 H⁺ ?
 
 #### Solution
-1,5 mmol de H⁺ pour 0,75 mmol d'histidine = **2 équivalents** : l'histidine est entièrement protonée sous la forme la plus acide **HisH₃²⁺**. Le titrage démarre d'une espèce unique bien définie (sauts d'équivalence nets) et l'histidine reste en solution.
+1,5 mmol de H⁺ pour 0,75 mmol d'histidine = **2 équivalents** : l'histidine est convertie en sa forme la plus acide **HisH₃²⁺**. Les **trois acidités sont alors dosées successivement** par la soude sur une seule courbe.
 
 ### Q32
 > [!INDICATION]
 > Bilan : n(His) = 0,75 mmol, n(H⁺) = 1,5 mmol = 2 n(His) → forme initiale HisH₃²⁺. Quels sont les trois protons neutralisés successivement par NaOH 2 mol/L, et quels volumes équivalents (V_E = n/2) ?
 
 #### Solution
-Au départ, histidine entièrement sous forme **HisH₃²⁺**. Titrage : HisH₃²⁺ → HisH₂⁺ → HisH → His⁻, avec trois zones tampon et trois sauts de pH aux volumes V₁ = 0,375 mL, V₂ = 0,750 mL, V₃ = 1,125 mL (n = 0,75 mmol, c(NaOH) = 2 mol/L).
+Au départ, histidine sous forme **HisH₃²⁺** (acide assez fort, pKa = 1,8, en partie dissocié : pH initial voisin de 2). Titrage : HisH₃²⁺ → HisH₂⁺ → HisH → His⁻, avec trois zones tampon et trois sauts de pH aux volumes V₁ = 0,375 mL, V₂ = 0,750 mL, V₃ = 1,125 mL (n = 0,75 mmol, c(NaOH) = 2 mol/L).
 
 ### Q33
 > [!INDICATION]
-> À la demi-équivalence d'un saut, pH = pKa : lire les pH à V = V₁/2 et à V = V₂ + (V₃−V₂)/2 sur la courbe.
+> À la demi-équivalence d'un saut, pH = pKa : lire les pH à V = (V₁+V₂)/2 et à V = (V₂+V₃)/2 sur la courbe.
 
 #### Solution
-Lecture sur la figure 5 : **pKa₂ (HisH₂⁺/HisH) ≈ 6,0** (à V₁/2) et **pKa₃ (HisH/His⁻) ≈ 9,2** (à mi-distance entre V₂ et V₃). (Valeurs usuelles de l'histidine ; la figure étant une image, ce sont les lectures graphiques standard.)
+Lecture sur la figure 5 : à V = (V₁+V₂)/2 ≈ 0,56 mL, **pKa₂ (HisH₂⁺/HisH) ≈ 6,2** ; à V = (V₂+V₃)/2 ≈ 0,94 mL, **pKa₃ (HisH/His⁻) ≈ 9,4**. Lecture à 0,2 unité près (valeurs tabulées à 25 °C : 6,0 et 9,2).
 
 ### Q34
 > [!INDICATION]
-> Tracer l'échelle de pH avec les trois pKa (1,8 ; ≈6,0 ; ≈9,2) et placer l'espèce dominante dans chaque intervalle.
+> Tracer l'échelle de pH avec les trois pKa (1,8 ; ≈6,2 ; ≈9,4) et placer l'espèce dominante dans chaque intervalle.
 
 #### Solution
-Diagramme de prédominance : **HisH₃²⁺** (pH < 1,8) ; **HisH₂⁺** (1,8 < pH < 6,0) ; **HisH** (6,0 < pH < 9,2) ; **His⁻** (pH > 9,2).
+Diagramme de prédominance : **HisH₃²⁺** (pH < 1,8) ; **HisH₂⁺** (1,8 < pH < 6,2) ; **HisH** (6,2 < pH < 9,4) ; **His⁻** (pH > 9,4).
 
 ### Q35
 > [!INDICATION]
@@ -386,7 +396,7 @@ Diagramme de prédominance : **HisH₃²⁺** (pH < 1,8) ; **HisH₂⁺** (1,8 <
 > La hauteur du maximum de la courbe b renseigne sur la stabilité de [AgL]⁺. Écrire la dismutation de [AgL]⁺ (réaction (0)).
 
 #### Solution
-Le maximum de b reste nettement inférieur à 1 : [AgL]⁺ **n'est pas très stable** (le second ligand se fixe presque aussi facilement que le premier). Réaction (0) :
+Le maximum de b (≈ 0,16) reste très inférieur à 1 : [AgL]⁺ n'est jamais majoritaire, il est **peu stable** (le second ligand se fixe plus facilement que le premier) et tend à se dismuter. Réaction (0) :
 
 $$2[AgL]^+ \rightleftharpoons Ag^+ + [AgL_2]^+$$
 
@@ -396,6 +406,8 @@ $$2[AgL]^+ \rightleftharpoons Ag^+ + [AgL_2]^+$$
 
 #### Solution
 K(0) = Kf₂/Kf₁ = exp(3,75 − 2,96) = exp(0,79) ≈ **2,2**. K(0) > 1 : la dismutation est favorisée — [AgL]⁺ est thermodynamiquement peu stable (mais K modérée → la courbe b garde un maximum réel).
+
+**Remarque** : sur la figure 6, a et c se croisent vers log [L] ≈ −3,35, soit β₂ ≈ 10^6,7 ; les valeurs 2,96 et 3,75 sont donc vraisemblablement des logarithmes décimaux (K(0) vaudrait alors 10^0,79 ≈ 6,2, en accord avec le maximum de 0,16 de b). On conserve ici les données telles qu'elles sont écrites (ln).
 
 ### Q38
 > [!INDICATION]
@@ -487,14 +499,20 @@ Régression linéaire de k_obs vs [Im] sur les 5 points du tableau 4 :
 
 $$\boxed{k_{cat} \approx 1,3\times10^{-1}\ \text{L·mol}^{-1}\text{·s}^{-1}}$$
 
-$$\boxed{k_0 \approx 0\ (\approx 10^{-5}\ \text{s}^{-1},\ \text{négligeable})}$$
+$$\boxed{k_0 \approx 4\times10^{-5}\ \text{s}^{-1}}$$
+
+Cette ordonnée à l'origine, de l'ordre de la dispersion des points, est peu précise : la réaction non catalysée est négligeable.
 
 ### Q46
 > [!INDICATION]
-> AEQS sur le premier intermédiaire I₁ : d[I₁]/dt = k₁[ester][Im] − (k₂+k₃)[I₁] ≈ 0 → [I₁] = k₁[ester][Im]/(k₂+k₃). v = k₃[I₁] ; négliger k₃ devant k₂.
+> AEQS sur le premier intermédiaire I₁ : ne pas oublier l'étape retour k₄ : d[I₁]/dt = k₁[ester][Im] − (k₂+k₃)[I₁] + k₄[I₂][RO⁻] ≈ 0, et v = k₃[I₁] − k₄[I₂][RO⁻]. Quel terme négliger ensuite ?
 
 #### Solution
-[I₁] = (k₁/(k₂+k₃))[ester][Im] ; v = k₃[I₁] = (k₁k₃/(k₂+k₃))[Im][ester] ≈ (k₁k₃/k₂)[Im][ester] si k₃ << k₂, soit v = k_cat[Im][R′COOR] avec k_cat = k₁k₃/k₂ : **loi expérimentale retrouvée**.
+On note I₂ l'ion N-acétylimidazolium formé avec RO⁻ (étape k₃, retour k₄). L'AEQS sur I₁ donne [I₁] = (k₁[ester][Im] + k₄[I₂][RO⁻])/(k₂+k₃). Alors v = k₃[I₁] − k₄[I₂][RO⁻], soit :
+
+$$v = \frac{k_1 k_3[ester][Im] - k_2 k_4[I_2][RO^-]}{k_2 + k_3}$$
+
+En négligeant le terme k₂k₄[I₂][RO⁻] (retour de I₂ vers I₁) devant k₁k₃[ester][Im], il reste v = (k₁k₃/(k₂+k₃))[Im][ester], soit v = k_cat[Im][R′COOR] avec k_cat = k₁k₃/(k₂+k₃) : **loi expérimentale retrouvée**.
 
 > [!METHODE]
 > AEQS : un intermédiaire réactif a une concentration quasi nulle et quasi constante ; il permet d'éliminer [I] et d'exprimer v en fonction des réactifs.
@@ -505,7 +523,7 @@ $$\boxed{k_0 \approx 0\ (\approx 10^{-5}\ \text{s}^{-1},\ \text{négligeable})}$
 
 **Suivi spectrophotométrique.** Si un seul produit absorbe à la longueur d'onde choisie, A = εℓ[produit] = εℓx (Beer-Lambert) et A_f = εℓc₀. **Méthode de Guggenheim** (A_f inconnue) : pour un ordre 1, log(A(t+Δt) − A(t)) est affine en t de pente −k/ln10, avec des mesures espacées d'un Δt fixe.
 
-**AEQS.** Pour un mécanisme en deux actes (formation de I avec k₁, retour k₂, consommation k₃), d[I]/dt ≈ 0 donne [I] = k₁/(k₂+k₃)[A][B] et v = k₃[I] ≈ (k₁k₃/k₂)[A][B] si k₂ >> k₃ (l'adduit revient majoritairement aux réactifs) — on retrouve une loi du type v = k_cat[Im][ester].
+**AEQS.** Pour un mécanisme en deux actes (formation de I avec k₁, retour k₂, consommation k₃), d[I]/dt ≈ 0 donne [I] = k₁/(k₂+k₃)[A][B] et v = k₃[I] = (k₁k₃/(k₂+k₃))[A][B], à condition de négliger le retour du produit vers I — on retrouve une loi du type v = k_cat[Im][ester].
 
 ## Partie III — Utilisation de l'imidazole dans les solvants eutectiques profonds
 
@@ -513,10 +531,10 @@ Cette partie relève de la thermodynamique des changements d'état (diagramme bi
 
 ### Q47
 > [!INDICATION]
-> Lire le diagramme à la composition x(imidazole) = 1 : où le liquidus coupe-t-il l'axe vertical ?
+> L'abscisse est la fraction molaire en APTS : à quelle abscisse se trouve l'imidazole pur ? Où le liquidus y coupe-t-il l'axe vertical ?
 
 #### Solution
-À x(imidazole) = 1, le liquidus coupe l'axe en la température de fusion de l'imidazole pur : **T_f ≈ 90 °C** (lecture graphique ; valeur usuelle 90–91 °C, cohérente avec T_éb = 255–256 °C donnée en données).
+L'imidazole pur correspond à x(APTS) = 0 : le liquidus y coupe l'axe à la température de fusion de l'imidazole pur, **T_f ≈ 90 °C** (lecture graphique, un peu plus de 90 °C).
 
 ### Q48
 > [!INDICATION]
@@ -530,14 +548,24 @@ L'imidazole possède un N–H : **liaisons hydrogène intermoléculaires N–H·
 > Sur un diagramme binaire avec composé défini : au-dessus du liquidus (domaine 1) = liquide ; entre liquidus et solidus = L + solide ; sous le solidus = solides. Que sont les points où le liquidus présente un minimum (eutectiques) et un maximum local (composé à fusion congruente) ?
 
 #### Solution
-Domaine **1** = liquide homogène L ; domaines **2, 3, 4** = coexistence L + solide (imidazole, composé, APTS) ; domaines **5, 6, 7** = solides hétérogènes (Im + composé ; composé + APTS ; APTS solide). Points **A et C = eutectiques** (invariants : L + 2 solides) ; point **B = fusion congruente du composé défini** imidazole–APTS. (Figure 9 en image : attribution standard d'un tel diagramme, décrite par l'énoncé.)
+Composé défini à x(APTS) = 0,5 (verticale passant par B) et deux eutectiques :
+
+- **1** : liquide homogène ;
+- **2** : liquide + imidazole solide ;
+- **3** : liquide + composé défini solide ;
+- **4** : imidazole solide + composé défini solide ;
+- **5** : liquide + composé défini solide ;
+- **6** : liquide + APTS solide ;
+- **7** : composé défini solide + APTS solide.
+
+Points **A** (x(APTS) ≈ 0,25 ; ≈ 10 °C) et **C** (x(APTS) ≈ 0,67 ; ≈ 46 °C) : **eutectiques** (liquide en équilibre avec deux solides) ; point **B** (x(APTS) = 0,5 ; ≈ 148 °C) : **fusion congruente du composé défini**.
 
 ### Q50
 > [!INDICATION]
 > Le SEP étudié est l'eutectique de plus basse température : le point le plus bas du liquidus. Que lire sur les deux axes ? Pourquoi un tel mélange est-il un bon solvant ?
 
 #### Solution
-On lit au minimum du liquidus le couple **(x_e, T_e)** : fraction molaire en imidazole et température de fusion de l'eutectique (lecture sur la figure 9, image non OCRisée — méthode : minimum du liquidus). **Intérêt** : T_e est très inférieure aux T_f des constituants purs (≈ 90 °C pour l'imidazole, ≈ 103 °C pour l'APTS) → le mélange est liquide à bien plus basse température, donc utilisable comme **solvant (SEP)** : préparation facile, stabilité thermique, faible pression de vapeur saturante (ininflammable).
+L'eutectique de plus faible température de fusion est le point **A** : x(APTS) ≈ 0,25, donc **x(imidazole) ≈ 0,75**, et **T_fus ≈ 10 °C**. **Intérêt** : cette température est très inférieure aux T_f des constituants purs (≈ 90 °C pour l'imidazole, ≈ 105 °C pour l'APTS) et inférieure à la température ambiante → le mélange est **liquide à température ambiante**, donc utilisable comme solvant (préparation facile, stabilité thermique, faible pression de vapeur saturante).
 
 ### Q51
 > [!INDICATION]
@@ -572,7 +600,7 @@ $$\boxed{\Delta_{sol}G^\circ \approx +12,8\ \text{kJ·mol}^{-1}\ \text{à 303,15
 
 **Diagrammes binaires solide-liquide (isobares).** Liquidus (au-dessus : liquide seul) ; solidus (en dessous : solides seuls) ; entre les deux, coexistence L + solide. Un **eutectique** est un invariant (L + 2 solides) au minimum du liquidus. Un **composé défini** (mélange de composition fixe, ici imidazole–APTS) fond de façon congruente (maximum local du liquidus). Un mélange eutectique a une température de fusion très inférieure à celles des constituants purs → liquide à basse température : d'où les « solvants eutectiques profonds » (SEP), liquides ioniques « verts » (préparation facile, faible pression de vapeur, ininflammables).
 
-**Liaison hydrogène.** L'imidazole (N–H···N) forme un réseau de liaisons H intermoléculaires à l'état condensé, d'où des températures de fusion/ébullition élevées ; le N-méthylimidazole (pas de N–H) n'en forme pas → températures much plus basses (T_f = −6 °C).
+**Liaison hydrogène.** L'imidazole (N–H···N) forme un réseau de liaisons H intermoléculaires à l'état condensé, d'où des températures de fusion/ébullition élevées ; le N-méthylimidazole (pas de N–H) n'en forme pas → températures bien plus basses (T_f = −6 °C).
 
 **Équilibre gaz–liquide et loi de Henry.** μ_gaz parfait = μ°(T) + RT ln(p/p°) ; μ_soluté (fraction molaire, état standard de Henry) = μ*(T) + RT ln x. À l'équilibre, p = H x (loi de Henry) et Δ_solG° = RT ln(H/p°). Ici Δ_solG° > 0 à 303 K : la dissolution standard est défavorisée, mais à p_CO₂ ≈ 1 bar, x ≈ 1/160 ≈ 6×10⁻³ (absorption modérée, réversible — d'où l'intérêt du captage du CO₂).
 
@@ -582,13 +610,13 @@ $$\boxed{\Delta_{sol}G^\circ \approx +12,8\ \text{kJ·mol}^{-1}\ \text{à 303,15
 
 - **Radioactivité** : conservation de A et Z dans une désintégration β+ (Q3) ; E = hc/λ (Q4) ; λ = ln2/t₁/₂ (Q5) ; isotopie = mêmes propriétés chimiques (Q7).
 - **Chimie organique mécanistique** : C–H acide en α de P=O déprotonné par BuLi en solvant aprotique anhydre (Q9) ; imine = masquage de l'amine permettant l'alkylation au carbone, hydrolyse → carbonyle + ammonium (Q8, Q13) ; addition nucléophile sur C=O (hémiaminal) puis déshydratation catalysée par H⁺ (Q10, Q11) ; Dean-Stark pour déplacer l'équilibre (Q12) ; isocyanate → urée (Q14, Q15) ; NO⁺ : 8 OA → 8 OM, LUMO π* à plus grand coefficient sur N → contrôle orbitalaire, attaque sur N (Q16–Q20) ; CCM : Rf et polarité (Q21–Q23).
-- **Stéréochimie et substitutions** : addition de Br₂ via l'ion bromonium (anti) mais pas F₂ (carbocation, mélange) (Q24) ; épimères, descripteur CIP en Fischer (Q25, Q26) ; protection acétate + triflate + SN2 de ¹⁸F⁻ (inversion de Walden) + saponification (Q27–Q29).
+- **Stéréochimie et substitutions** : addition de Br₂ via l'ion bromonium (anti) mais pas F₂ (addition syn) (Q24) ; anomères de 8, descripteur CIP en Fischer (Q25, Q26) ; protection acétate + triflate + SN2 de ¹⁸F⁻ (inversion de Walden) + saponification (Q27–Q29).
 - **Acido-basicité et complexes** : Henderson-Hasselbalch (Q30) ; titrage d'un triacide, pKa aux demi-équivalences, diagramme de prédominance (Q31–Q34) ; courbes de distribution, dismutation K = Kf₂/Kf₁, β₂ = Kf₁Kf₂, van't Hoff, ΔrS° < 0 (Q35–Q39).
-- **Cinétique** : ordre apparent et k_obs = k₀ + k_cat[Im] (Q41) ; Beer-Lambert A = εℓx (Q42) ; Guggenheim (Q43, Q44) ; k_cat ≈ 0,13 L·mol⁻¹·s⁻¹, k₀ ≈ 0 (Q45) ; AEQS → v = (k₁k₃/k₂)[Im][ester] (Q46).
+- **Cinétique** : ordre apparent et k_obs = k₀ + k_cat[Im] (Q41) ; Beer-Lambert A = εℓx (Q42) ; Guggenheim (Q43, Q44) ; k_cat ≈ 0,13 L·mol⁻¹·s⁻¹, k₀ ≈ 4×10⁻⁵ s⁻¹ (Q45) ; AEQS → v = (k₁k₃/(k₂+k₃))[Im][ester] (Q46).
 - **Thermodynamique des phases et Henry** : diagramme binaire, eutectique, composé défini (Q47, Q49, Q50) ; liaison H de l'imidazole (Q48) ; μ = μ° + RT ln(p/p°) et μ = μ* + RT ln x ; Δ_solG° = RT ln(H/p°) ≈ +12,8 kJ/mol (Q51–Q53).
 
 **Pré-requis à revoir** : lois de conservation en physique nucléaire, acides/bases (Henderson, titrages, diagrammes de prédominance), mécanismes réactionnels (addition nucléophile, SN2, addition électrophile), théorie des OM (diagrammes corrélés, contrôle orbitalaire), cinétique (ordres, AEQS, méthodes graphiques), thermodynamique (van't Hoff, potentiels chimiques, loi de Henry, diagrammes binaires).
 
 **Questions classiques transposables** : Q3 (conservation A, Z), Q30 (tampon), Q33 (pKa au titrage), Q36–Q38 (dismutation de complexes, van't Hoff), Q43 (Guggenheim), Q46 (AEQS), Q53 (Henry et Δ_solG°).
 
-**Limites** : les questions appuyées sur des figures en images non OCRisées (schémas réactionnels, figure 5, figure 6, figure 8, figure 9) ont été traitées par la méthode, avec les réponses déductibles du texte ou les valeurs usuelles signalées ; la revue détaille ces limites. Aucune valeur inventée.
+**Lectures graphiques** : pKa de l'histidine (figure 5), maximum de la courbe b (figure 6), points A, B, C et températures de fusion (figure 9) sont lus à la précision du tracé.
