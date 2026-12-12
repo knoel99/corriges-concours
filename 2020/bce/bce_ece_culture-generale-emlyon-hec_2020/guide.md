@@ -4,153 +4,177 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de culture générale commune à emlyon business school et HEC Paris, session 2020 du concours BCE, filière ECE (code sujet 254) : une **dissertation de 4 heures**, aucun document autorisé, sans longueur imposée. Le sujet proposé au candidat est la question « **La technique nous libère-t-elle ?** ». C'est une épreuve rédactionnelle sans numérotation : le candidat choisit sa problématique et son plan, et rend une copie complète (introduction, développement en deux ou trois parties, conclusion).
+L’épreuve de culture générale conçue par emlyon BS et HEC Paris pour la BCE 2020 (code sujet 254) est une **dissertation de 4 heures**, sans longueur imposée. Commune aux options scientifique, économique et technologique, elle porte sur une seule question.
 
-**Enjeu du sujet** : la question confronte la promesse d'émancipation portée par la technique (affranchir l'homme de la pénibilité, de la maladie, de la distance, de l'ignorance) à la crainte d'une aliénation nouvelle (travail machinal, surveillance, accélération, destruction écologique). « Technique » désigne l'ensemble des procédés et des savoirs organisés par lesquels l'homme agit sur la nature ; « libérer » signifie affranchir d'une contrainte ou d'une servitude. Le sujet interroge donc à la fois la réalité de la libération technique et sa condition : la technique libère-t-elle par elle-même, ou seulement lorsqu'elle est orientée par des fins humaines choisies ? Il mobilise la philosophie (Marx, Heidegger, Jonas, Simondon, Arendt, Sen), la sociologie et l'histoire des techniques (Ellul, Winner, Foucault, Zuboff, Rosa, Han) et des exemples historiques datés (révolution industrielle, médecine, numérique, confinement de 2020).
+**Peut-il y avoir une civilisation du désir ?**
 
-**Difficulté et gestion du temps** : sur 4 heures, compter environ 45 minutes d'analyse et de plan au brouillon, 2 h 30 de rédaction, 15 minutes de relecture. Le risque principal est le plan oui/non (« oui, la technique libère / non, elle aliène ») ou le catalogue d'exemples sans fil directeur ; il faut problématiser pour dépasser le constat. Un autre risque est le hors-sujet technologique (décrire des innovations) : le sujet porte sur le sens de la libération, pas sur un exposé de technique.
+Le désir est le thème de culture générale de seconde année en 2019-2020. La difficulté tient ici à la place que lui accorde le mot « civilisation ». Une cité peut apprendre à ses membres à contenir leurs appétits. Cela nous renseigne-t-il sur ce qu’elle propose à leur admiration ? Le plan qui suit est une manière de traiter cette difficulté. D’autres progressions sont possibles.
 
-**Rappels notionnels** : le mot « technique » vient du grec *technē*, « savoir-faire », « art de faire » ; la technique n'est pas la science (qui vise la connaissance) mais l'ensemble des moyens efficaces orientés vers une fin. « Libérer » vient du latin *liberare*, affranchir d'une servitude. On distingue classiquement le **travail** (assurer la vie), l'**œuvre** (produire un monde durable) et l'**action** (rapport aux autres dans l'espace public) chez Hannah Arendt (*La Condition de l'homme moderne*, 1958). L'« aliénation » désigne la dépossession de soi dans le travail (Marx, *Manuscrits de 1844*). Le *Gestell* (« arraisonnement ») heideggerien désigne le mode de révélation propre à la technique moderne, qui somme la nature de livrer son énergie comme un « fonds » disponible. Le « capitalisme de surveillance » (Zuboff, 2019) désigne l'extraction et la prédiction de nos comportements à partir de nos données.
-
-**Limite de la source** : la version texte locale ne contient que la page de garde (code sujet 254, « IMPRIMERIE NATIONALE – 20 1053 – D'après documents fournis ») ; le libellé est repris du libellé public retenu pour la session 2020, à confronter au PDF officiel (concours-bce.com, `2020-07/254.pdf`). Voir la revue.
+Le sujet exclut les documents, la calculatrice et tout autre matériel électronique. Il attire l’attention sur la qualité du plan et de l’exposition ainsi que sur la correction de la langue. On peut consacrer 45 minutes à l’analyse des termes et à la recherche d’exemples, 30 minutes au plan et aux transitions, 2 h 30 à la rédaction et 15 minutes à la relecture.
 
 ## Analyse du sujet
-> [!INDICATION]
-> Interroger le mot « technique » : un simple outil ? un savoir ? un système autonome de moyens ? Que change le grec *technē* (« savoir-faire ») par rapport à la science ou à la machine isolée ?
 
 > [!INDICATION]
-> Interroger le verbe « libérer » : affranchir de quoi (pénibilité, maladie, distance, rareté, surveillance) ? Et « nous » : l'individu, l'humanité, les seules sociétés industrialisées ?
+> Comparer « la civilisation des mœurs » et « une civilisation de l’écrit ». Quel rôle joue le complément dans chacune des expressions ?
 
 > [!INDICATION]
-> Repérer le présupposé du sujet : la technique présenterait une promesse de libération. Y a-t-il un hors-sujet à écarter (décrire des innovations, écrire une utopie/contre-utopie technologique) ?
+> Imaginer deux personnes qui désirent des choses incompatibles. Que pourraient-elles cependant approuver toutes les deux dans une civilisation *du désir*, au singulier ?
+
+> [!INDICATION]
+> Une enquête sur les habitudes de consommation d’un pays pourrait-elle, à elle seule, permettre de répondre à la question « Peut-il y avoir… » ?
 
 #### Solution
-**Rappel notionnel** : *technē* désigne en grec le savoir-faire efficace, l'art de produire un effet ; la technique est donc d'emblée un moyen ordonné à une fin, ce qui oriente d'emblée la réflexion : on ne se demande pas si la technique est « bonne », mais à quelles fins elle sert. « Libérer » (latin *liberare*) signifie affranchir d'une servitude ; la question porte sur la nature de cette servitude (naturelle ? sociale ? technique ?) et sur ce vers quoi on est libéré. « Nous » désigne à la fois l'individu et l'humanité : le sujet vaut pour toute époque et toute société, pas seulement pour le monde industrialisé. Bornes du sujet : toutes les techniques (mécanique, médicale, numérique), toutes les époques, toutes les disciplines — philosophie, sociologie, histoire, littérature, économie. Le présupposé à discuter est que la technique porterait en elle-même une promesse d'émancipation ; on verra qu'elle la tient en partie, mais qu'elle engendre aussi des servitudes nouvelles. Hors-sujet : l'exposé d'innovations récentes sans analyse, la science-fiction, et la réponse mécanique « oui » ou « non » sans problématisation. La forme interrogative « … nous libère-t-elle ? » ouvre deux questions qu'il faudra mener ensemble : une question de fait (la technique libère-t-elle ?) et une question de sens (que serait une véritable libération ?).
+
+Dans l’exemple de la faim, le **besoin** renvoie à une exigence vitale. Le **désir** engage la représentation d’un bien qui nous attire. Le **plaisir** est une expérience agréable, que peuvent procurer aussi bien l’attente que la satisfaction. On peut avoir besoin de manger, désirer retrouver des amis autour d’une table et prendre plaisir dès la veille à préparer le repas. Les distinctions se font ici sur une même expérience. Elles permettent de comprendre comment le désir peut avoir une histoire, s’enrichir de souvenirs et s’orienter vers autrui.
+
+Si la **civilisation** désigne un **processus**, le désir peut être ce que l’on civilise. Il faut alors préciser ce que change la formation reçue. Une interdiction peut modifier ma conduite en laissant mon désir intact. Une œuvre ou un usage peut me donner le goût d’une chose dont j’ignorais l’existence. On dispose déjà d’un moyen de distinguer la simple discipline et la formation de la sensibilité.
+
+Dans **« une civilisation »**, l’article indéfini invite à concevoir une culture parmi d’autres. Pour décrire une société, on peut étudier les règles qui assurent la coexistence de ses membres. Pour comprendre une civilisation, on interrogera aussi les biens auxquels elle attache assez de prix pour leur consacrer des œuvres et des institutions, et pour les transmettre. On évite ainsi de prendre les mœurs de son propre pays pour la mesure de toutes les cultures.
+
+Le complément **« du désir »** suggère aussi qu’une culture peut être animée *par* le désir. Un poète épris de gloire peut, par exemple, produire une œuvre durable. Il reste à établir ce que sa communauté honore en lui. Admire-t-elle la beauté de ses vers, l’éclat de son nom ou sa faculté d’imaginer ce qui n’existe pas encore ? Pour mériter son nom au sens fort, une civilisation du désir devrait faire de la faculté de désirer une valeur centrale. Le singulier permet précisément d’interroger ce principe alors que les désirs particuliers diffèrent.
+
+La tournure **« Peut-il y avoir… »** invite à se demander si un tel projet est cohérent, s’il peut prendre corps dans des pratiques durables et si nous serions fondés à l’adopter. L’existence d’une société qui stimule les achats éclaire la possibilité de fait. Pour juger de la légitimité de son idéal, il faut encore déterminer ce qu’y gagne celui qui désire. Aucune borne géographique ou historique n’est imposée.
 
 ## Problématique
-> [!INDICATION]
-> Faire apparaître la tension du sujet : d'un côté la technique affranchit des contraintes naturelles et de la pénibilité ; de l'autre elle semble aliéner, surveiller et menacer. La libération promise est-elle réelle, et à quelle condition ?
 
 > [!INDICATION]
-> Chercher une question qui oblige à dépasser le oui/non : la libération par la technique dépend-elle de la technique elle-même, ou de l'usage — individuel et collectif — que les hommes en font ?
+> Un enfant qui a appris à partager a-t-il renoncé à un plaisir ou découvert une nouvelle façon d’en prendre ? Comment passer de cette expérience à l’idéal d’une collectivité ?
+
+> [!INDICATION]
+> Penser à une activité que l’on a mis du temps à aimer. Que serait-il arrivé si toute l’éducation reçue avait consisté à satisfaire ses goûts du moment ?
 
 #### Solution
-**Problématique retenue** : si la « technique » désigne l'ensemble des procédés et des savoirs par lesquels l'homme agit sur la nature pour vivre, en quoi consiste au juste la « libération » qu'elle promet — et cette libération ne cache-t-elle pas de nouvelles servitudes ? La technique affranchit-elle l'homme de ses contraintes, ou le soumet-elle à ses propres créations ? **Variante acceptable** : « La technique nous libère-t-elle, ou nous rend-elle dépendants de nos propres outils ? » — elle met d'emblée la tension entre émancipation et dépendance au centre du débat et mène au même type de plan.
+
+**Problématique retenue** — Comment une civilisation pourrait-elle se donner pour idéal le désir même, alors qu’elle doit apprendre à chacun à renoncer à certaines satisfactions ?
+
+La difficulté vient de ce qu’une même culture peut exiger le sacrifice d’un plaisir et faire naître le désir qui donnera un sens à ce sacrifice. Un apprenti musicien consent à des exercices fastidieux parce qu’il a entendu jouer une œuvre qu’il voudrait à son tour interpréter. L’apprentissage contribue au désir qu’il présuppose. Peut-on donner à cette formation du désir assez de valeur pour en faire la fin des institutions communes ?
+
+**Variante possible** — À quelles conditions un monde que les hommes ont construit sous l’impulsion du désir mérite-t-il d’être transmis au nom du désir lui-même ?
+
+Cette variante oblige à examiner le passage d’une cause à une fin. Il est facile d’attribuer l’origine d’une œuvre à une ambition personnelle. Il est plus difficile de justifier la place que l’on voudrait voir les générations futures accorder à cette ambition.
 
 ## Plan détaillé
-Le plan retenu est dialectique et progressif : il établit d'abord que la technique est une puissance d'affranchissement contre la nature, la maladie et la pénibilité (partie I), puis montre que cette libération s'accompagne d'aliénations, de surveillances et de menaces nouvelles (partie II), pour déplacer enfin la question : la technique ne libère que si elle reste un moyen au service de fins choisies individuellement et démocratiquement (partie III). Ce plan évite le plan oui/non (trop pauvre) et le plan catalogue (qui resterait dans l'énumération d'exemples) ; il fait droit à la tension entre promesse d'émancipation et nouvelles servitudes.
 
-### Partie I — La technique comme puissance d'affranchissement
-> [!INDICATION]
-> Quels domaines de la vie la technique affranchit-elle des contraintes naturelles ? Penser pénibilité du travail, maladie et mortalité, distances, accès au savoir.
+Le premier mouvement détermine ce qu’une culture peut faire du désir. Le deuxième demande ce que vaudrait une culture qui mesurerait sa réussite à la satisfaction des désirs. Le troisième examine comment préserver la faculté de former des désirs nouveaux quand les institutions s’emploient à satisfaire ceux du présent.
 
-> [!INDICATION]
-> Quels exemples précis et datés peut-on mobiliser pour chaque domaine (industrie, médecine, transports, numérique) ? Quels auteurs théorisent cette promesse (progrès de l'esprit humain, machinisme) ?
+### Partie I — Une civilisation forme le désir jusque dans ses objets
 
 > [!INDICATION]
-> Quels gains d'autonomie individuelle peut-on aussi illustrer (contraception, électroménager, confinement de 2020 et outils numériques) ?
+> Au cours d’un repas, deux personnes laissent la dernière part à leur voisin. Ont-elles nécessairement désiré la même chose ?
+
+> [!INDICATION]
+> Chercher chez Freud deux destins possibles d’une poussée pulsionnelle confrontée aux exigences de la vie commune. Que permet de comprendre le travail de l’artiste ?
+
+> [!INDICATION]
+> Relire mentalement l’épisode du labyrinthe dans l’aveu de Phèdre à Hippolyte. Que change la reine dans la distribution des rôles ?
 
 #### Solution
-**Rappel notionnel** : le « progrès » désigne, depuis Condorcet (*Esquisse d'un tableau historique des progrès de l'esprit humain*, 1795), l'amélioration indéfinie des facultés humaines par l'accumulation des savoirs et des techniques.
 
-- **I.1 — Affranchir de la pénibilité et de la nécessité matérielle** : brevet de la machine à vapeur de Watt (1769), première ligne de chemin de fer Paris – Saint-Germain (1837), électricité (brevet de la lampe à incandescence d'Edison, 1879-1880) ; Marx, *Le Capital* (1867, livre I, chapitre XIII) : la machine raccourcit le temps de travail socialement nécessaire.
-- **I.2 — Affranchir de la maladie et de la mort prématurée** : vaccine de Jenner (1796), pénicilline (Fleming, 1928), première greffe cardiaque (Barnard, 1967), robot chirurgical da Vinci (approuvé par la FDA en 2000) ; les transports (frères Wright, 1903 ; TGV Paris – Lyon, 1981) abolissent les distances.
-- **I.3 — Affranchir de l'ignorance et maintenir le lien social** : ENIAC (1945), ARPANET (1969), microprocesseur Intel 4004 (1971), Web public (CERN, 1991) ; gains individuels : pilule (1960) et loi Neuwirth (28 décembre 1967), électroménager ; pendant le confinement du 17 mars au 11 mai 2020, télétravail et visioconférence tiennent la société à distance.
-- *Transition* : cette libération promise a pourtant un revers — le même Chaplin qui la célèbre en dénonce le coût.
+- **I.1 — De la règle de conduite à la découverte d’un bien.** L’enfant peut partager à regret, puis se réjouir par avance du plaisir qu’il fera à son ami. Le changement décisif porte sur la place qu’occupe autrui dans ce qu’il souhaite. Marx montre dans son *Introduction* de 1857 comment les pratiques de production déterminent les manières de consommer. Il rapproche l’exemple de la nourriture de celui de l’art. L’œuvre forme peu à peu un public capable de la goûter. On comprend ainsi comment le désir de réentendre une mélodie dépend de la rencontre avec une œuvre.
+- **I.2 — Le prix de cette transformation.** Le renoncement à certaines satisfactions suscite, selon Freud, une hostilité envers la civilisation. La sublimation désigne un autre processus. La pulsion, comprise comme une poussée qui cherche satisfaction, peut changer de but. Le travail de création devient lui-même satisfaisant. On tient une explication possible du lien entre une recherche de plaisir et la production d’une œuvre partageable. Freud précise toutefois que cette voie suppose des dispositions inégalement répandues.
+- **I.3 — Ce que le langage fait au désir.** Dans *Phèdre*, la reine prête au jeune Thésée les traits d’Hippolyte, puis imagine ce dernier en vainqueur du Minotaure. Elle prend elle-même la place de sa sœur Ariane et va jusqu’à s’imaginer entrant avec lui dans le labyrinthe. Un récit connu rend dicible la passion interdite. La scène fait éprouver au spectateur ce que coûte l’aveu et lui permet d’en suivre les détours. Distinguer ici la passion du personnage et le travail dramatique qui en fait un objet de connaissance pour le public.
+- *Transition vers la deuxième partie —* Nous comprenons mieux ce qu’une culture doit au désir. Quelle raison aurait-elle de lui confier la décision de ce qui vaut le plus ?
 
-### Partie II — Les servitudes nouvelles de la libération technique
-> [!INDICATION]
-> Quelles formes prend l'aliénation produite par la technique elle-même ? Penser au travail machinal, à la dépossession de soi, à la technique devenue système autonome.
+> [!METHODE]
+> Faire varier un seul trait d’une scène. Dans les deux cas, l’enfant laisse du gâteau pour quelqu’un d’autre. La permanence du geste fait ressortir le changement de ce qu’il attend du repas.
 
-> [!INDICATION]
-> Quels auteurs analysent la technique comme pouvoir de domination ou de destruction (arraisonnement, fonds disponible, bombe atomique) ? Quels exemples datés (Hiroshima, chaîne de montage, films) ?
+### Partie II — La satisfaction des désirs peut-elle servir de mesure à une civilisation ?
 
 > [!INDICATION]
-> Quelles dépendances contemporaines peut-on documenter (surveillance des données, algorithmes, accélération, empreinte écologique) ? Quels exemples datés (Facebook, iPhone, COMPAS, rapports) ?
+> Donner sa meilleure chance à l’hypothèse. Qu’y aurait-il de généreux à demander à chacun quelle vie il souhaite mener ?
+
+> [!INDICATION]
+> Revenir au conditionnel des premières pages des *Choses*. Quelle liberté semble-t-il laisser aux personnages ? Quel effet produit la précision du décor ?
+
+> [!INDICATION]
+> Dans le portrait de l’homme démocratique chez Platon, que devient un projet de longue durée si tous les plaisirs ont la même autorité ?
 
 #### Solution
-**Rappel notionnel** : l'« aliénation » (Marx, *Manuscrits de 1844*) désigne la dépossession de l'ouvrier dans son travail ; le *Gestell* heideggerien désigne l'arraisonnement de la nature comme « fonds » disponible.
 
-- **II.1 — L'aliénation du travail machinal** : Marx, *Manuscrits de 1844* (1844) ; chaîne de la Ford T (1913) et *Les Temps modernes* de Chaplin (1936) ; Ellul, *La Technique ou l'Enjeu du siècle* (1954) : la technique tend à devenir un système autonome dont l'homme est l'accessoire.
-- **II.2 — Un pouvoir de destruction et d'arraisonnement inédit** : Heidegger, « La Question de la technique » (1953) — le barrage sur le Rhin, le fleuve sommé de livrer son énergie ; Jonas, *Le Principe responsabilité* (1979) et Hiroshima (6 août 1945) : la technique moderne peut détruire les conditions de la vie humaine.
-- **II.3 — Surveillance, accélération et dépendances nouvelles** : Foucault, *Surveiller et punir* (1975) ; Zuboff, *The Age of Surveillance Capitalism* (2019) ; Facebook (2004), iPhone (2007), biais de l'algorithme COMPAS (enquête ProPublica, mai 2016) ; Rosa, *Accélération* (2005) ; Han, *La Société de la fatigue* (2010) ; coût écologique : cobalt du Katanga, rapport *Pour une sobriété numérique* (The Shift Project, 2018).
-- *Transition* : si la technique libère autant qu'elle asservit, à quelle condition peut-elle libérer sans asservir ?
+- **II.1 — Reconnaître à chacun le droit de dire ce qui lui importe.** Les parents qui choisissent une carrière pour leur enfant peuvent lui procurer une situation enviable qu’il ne désire aucunement. Une civilisation pourrait mesurer sa réussite à la diversité des existences auxquelles chacun peut aspirer et aux moyens dont il dispose pour les mener. Le principe serait commun même si chacun choisissait un métier différent. On passe ainsi de la tolérance des différences à la valorisation de l’aspiration personnelle.
+- **II.2 — Identifier la valeur que sert l’entretien du désir.** Dans *Les Choses*, Jérôme et Sylvie mènent des enquêtes sur les goûts d’autrui et empruntent eux-mêmes à la presse une partie de leurs critères de goût. Le conditionnel ouvre un avenir possible que le premier chapitre meuble jusque dans les moindres détails. Le roman donne à lire le moment où des marchandises en viennent à signifier la réussite d’une existence. Si les vendeurs ont intérêt à renouveler l’insatisfaction, le désir peut servir la prospérité du commerce. Cette hypothèse interdit de conclure trop vite à la primauté du désir sur les autres valeurs.
+- **II.3 — Éprouver la règle de la satisfaction immédiate.** Même en l’absence d’influence commerciale, des désirs également personnels peuvent entrer en conflit. Au livre VIII de *La République*, l’homme démocratique de Platon donne le pouvoir au plaisir qui se présente. Imaginer ensuite un pianiste débutant partagé entre l’envie de jouer une œuvre et celle de fermer son piano à la première difficulté. Comment juger de leurs mérites respectifs si le seul fait d’éprouver une envie suffit à l’autoriser ?
+- *Transition vers la troisième partie —* Porter le raisonnement à l’échelle d’une institution. Une bibliothèque qui n’acquerrait que des livres déjà demandés laisserait peu de place à la découverte. Que devrait-elle aux désirs qui ne se sont pas encore déclarés ?
 
-### Partie III — La condition d'une libération véritable : gouverner la technique
-> [!INDICATION]
-> La technique est-elle neutre ? Quels auteurs montrent que les objets techniques incorporent des rapports de pouvoir ou des choix de société ?
+> [!METHODE]
+> Après l’analyse des goûts façonnés par le commerce, reprendre le problème dans l’hypothèse la plus favorable à la liberté du choix. On évite ainsi de faire dépendre toute la critique du désir d’une simple dénonciation de la publicité.
 
-> [!INDICATION]
-> Quelle culture individuelle faut-il pour ne pas subir la technique ? Que signifie comprendre et orienter la technique plutôt que la subir ?
+### Partie III — Cultiver pour chacun le pouvoir de découvrir ce qui mérite d’être désiré
 
 > [!INDICATION]
-> Quelle condition politique (régulation démocratique, protection des données, droit à la déconnexion) fait de la technique un instrument d'émancipation ? Quels textes juridiques datés peut-on citer ?
+> Dans *Le Banquet*, quel lien Diotime établit-elle entre la condition mortelle du poète et le sort de ses œuvres ?
+
+> [!INDICATION]
+> Au terme de l’ascension de l’amant chez Platon, quel est l’objet de sa contemplation ? Quelle objection cela suggère-t-il contre l’expression « civilisation du désir » ?
+
+> [!INDICATION]
+> Comparer les possibilités offertes au lecteur qui doit commander un titre au guichet et à celui qui peut parcourir les rayons. Qu’accepte-t-on de laisser au hasard dans le second cas ?
 
 #### Solution
-**Rappel notionnel** : chez Arendt (*La Condition de l'homme moderne*, 1958), l'action se déploie entre les hommes dans l'espace public ; chez Sen (*Development as Freedom*, 1999), le développement est l'élargissement des libertés réelles (« capacités »).
 
-- **III.1 — La technique n'est jamais neutre** : Winner, « Do Artifacts Have Politics? », *Daedalus* (1980) — les artefacts incorporent des choix politiques (les ponts bas de Long Island conçus par Robert Moses) ; la technique libère ou asservit selon les fins qu'on lui assigne.
-- **III.2 — La culture technique comme condition individuelle** : Simondon, *Du mode d'existence des objets techniques* (1958) — il faut comprendre la machine pour la maîtriser et l'orienter ; Sen (1999) : la technique ne libère que si elle élargit les libertés réelles de chacun ; Arendt (1958) : la technique doit servir l'œuvre durable et l'action, non la seule production.
-- **III.3 — La régulation démocratique comme condition collective** : RGPD (règlement (UE) 2016/679, applicable 25 mai 2018) ; loi française du 8 août 2016 (droit à la déconnexion) ; sobriété numérique ; pendant le confinement du printemps 2020, les choix collectifs (protection des données de santé, continuité pédagogique) ont fait des outils numériques des instruments de lien social.
-- *Transition* : la libération n'est donc pas dans la machine, mais dans la société qui en oriente les usages.
+- **III.1 — Le désir peut produire ce qui durera au-delà d’une vie.** Diotime rapporte l’aspiration à l’immortalité au souhait de posséder toujours le bien. En engendrant, l’être mortel participe à l’immortalité. La fécondité de l’âme donne, par exemple, des poèmes et des lois. Poursuivre l’analyse en se plaçant du côté du destinataire. Un chant ne survivra au poète que si d’autres trouvent à leur tour une raison de le reprendre. Un désir singulier peut ainsi devenir le point de départ d’une tradition.
+- **III.2 — Distinguer la force qui conduit vers un bien et le bien recherché.** Chez Platon, l’itinéraire amoureux conduit à contempler le beau lui-même. Cette fin donne une direction au désir. Il reste donc à concevoir une institution pour laquelle éveiller le désir aurait une valeur propre, jusque dans le cas où l’objet finalement aimé déjouerait les prévisions de l’éducateur.
+- **III.3 — Donner une forme collective à cette ambition.** À L’Heure joyeuse, à Paris, dès 1924, la gratuité rend les livres accessibles aux enfants et le libre accès aux rayons leur permet de découvrir ce qu’ils n’auraient pas pensé demander. Distinguer ces deux décisions. L’enfant peut, par exemple, se prendre de passion pour les insectes au point de délaisser les livres pour aller observer des fourmis. Si la bibliothèque peut compter cette baisse des emprunts comme une réussite, c’est qu’elle place la curiosité de l’enfant au-dessus de sa propre fréquentation. On peut étendre le principe à l’école, à l’apprentissage d’un métier et au partage du temps libre. Qui dispose effectivement du temps nécessaire pour essayer, se tromper et reprendre ? Une civilisation qui reconnaît à chacun ce pouvoir doit aussi limiter les prétentions de ceux qui voudraient décider d’avance des aspirations d’autrui.
+
+> [!METHODE]
+> Vérifier la portée de l’exemple. Une bibliothèque atteste qu’une institution de ce genre est possible. Pour défendre un idéal de civilisation, indiquer aussi ce que le même principe changerait dans d’autres institutions et à quelle exigence de justice il répond.
 
 ## Références et exemples
 
-| Référence ou exemple | Ce qu'il apporte | Où il sert dans le plan |
+| Référence ou exemple | Détail à exploiter | Où il sert dans le plan |
 |---|---|---|
-| M. J. de Condorcet, *Esquisse d'un tableau historique des progrès de l'esprit humain*, 1795 | La technique comme progrès indéfini de l'humanité | I.1 |
-| K. Marx, *Le Capital*, livre I, ch. XIII, 1867 | La machine raccourcit le temps de travail nécessaire | I.1 |
-| Brevet de la machine à vapeur de Watt, 1769 ; ligne Paris – Saint-Germain, 1837 | La mécanisation affranchit de la force musculaire | I.1 |
-| Brevet de la lampe d'Edison, 1879-1880 | L'électricité domestique et industrielle | I.1 |
-| Vaccine de Jenner, 1796 ; pénicilline, Fleming, 1928 ; greffe cardiaque, Barnard, 1967 ; robot da Vinci, FDA 2000 | La médecine arrache à la maladie et à la mort | I.2 |
-| Frères Wright, 1903 ; TGV Paris – Lyon, 1981 | Les transports abolissent la distance | I.2 |
-| ENIAC 1945 ; ARPANET 1969 ; Intel 4004, 1971 ; Web, CERN, 1991 | Le numérique démocratise l'accès au savoir | I.3 |
-| Pilule, 1960 ; loi Neuwirth, 28 décembre 1967 | L'autonomie individuelle (contraception) | I.3 |
-| Confinement du 17 mars au 11 mai 2020, télétravail et visioconférence | Les outils numériques maintiennent le lien social | I.3 |
-| K. Marx, *Manuscrits de 1844*, 1844 | Le travail aliéné, la dépossession de soi | II.1 |
-| Chaîne de la Ford T, 1913 ; Chaplin, *Les Temps modernes*, 1936 | L'aliénation machinale | II.1 |
-| J. Ellul, *La Technique ou l'Enjeu du siècle*, 1954 | La technique comme système autonome | II.1 |
-| M. Heidegger, « La Question de la technique », 1953 | L'arraisonnement (*Gestell*), le « fonds » disponible | II.2 |
-| H. Jonas, *Le Principe responsabilité*, 1979 ; Hiroshima, 6 août 1945 | Le pouvoir de destruction de la technique moderne | II.2 |
-| M. Foucault, *Surveiller et punir*, 1975 | Le panoptique, la société de surveillance | II.3 |
-| S. Zuboff, *The Age of Surveillance Capitalism*, 2019 | Le capitalisme de surveillance des données | II.3 |
-| Facebook, 2004 ; iPhone, 2007 ; enquête ProPublica sur COMPAS, mai 2016 | Traçabilité, prédiction, biais algorithmiques | II.3 |
-| H. Rosa, *Accélération*, 2005 ; B.-C. Han, *La Société de la fatigue*, 2010 | Urgence permanente, auto-exploitation | II.3 |
-| Cobalt du Katanga ; The Shift Project, *Pour une sobriété numérique*, 2018 | Le coût écologique de la technique | II.3 |
-| L. Winner, « Do Artifacts Have Politics? », *Daedalus*, 1980 | Les artefacts incorporent des choix politiques (ponts de Long Island) | III.1 |
-| G. Simondon, *Du mode d'existence des objets techniques*, 1958 | La culture technique, comprendre pour orienter | III.2 |
-| A. Sen, *Development as Freedom*, 1999 | Le développement comme élargissement des libertés réelles | III.2 |
-| H. Arendt, *La Condition de l'homme moderne*, 1958 | Travail, œuvre, action | III.2 |
-| RGPD, règlement (UE) 2016/679, applicable 25 mai 2018 | La protection des données personnelles | III.3 |
-| Loi française du 8 août 2016 (droit à la déconnexion) | La limite entre vie professionnelle et vie privée | III.3 |
+| Georges Perec, *Les Choses. Une histoire des années soixante* (1965), première partie | Le conditionnel et les touches de couleur dans l’appartement rêvé, puis les enquêtes de Jérôme et Sylvie et leur lecture de *L’Express*. | Introduction, II.2 et conclusion |
+| Karl Marx, *Introduction à la critique de l’économie politique* (rédigée en 1857), passage sur la production et la consommation | L’exemple de la faim conduit à celui de l’œuvre qui forme son public. | I.1 |
+| Sigmund Freud, *Malaise dans la civilisation* (édition originale datée de 1930), chapitres II et III | Satisfaction de l’artiste dans son travail, sublimation et coût du renoncement. | I.2 |
+| Jean Racine, *Phèdre* (créée en 1677 sous le titre *Phèdre et Hippolyte*), II, 5 | Phèdre imagine qu’Hippolyte et elle auraient affronté ensemble l’épreuve du labyrinthe. | I.3 |
+| Platon, *La République* (IVe siècle av. J.-C.), VIII, 561 b-e | Les plaisirs se succèdent au pouvoir dans l’âme de l’homme démocratique. L’exemple du piano prolonge ce portrait. | II.3 |
+| Platon, *Le Banquet* (IVe siècle av. J.-C.), 206 a – 209 e et 210 a – 211 d | De la fécondité d’Homère et de Solon à la contemplation du beau. | III.1 et III.2 |
+| Bibliothèque L’Heure joyeuse, Paris, ouverture en 1924 | Les enfants peuvent choisir un ouvrage en parcourant les rayons. | III.3 |
 
 ## Introduction et conclusion rédigées
-> [!INDICATION]
-> L'amorce doit être précise et datée (un fait qui fait sentir à la fois la promesse et le coût de la technique), puis définir les termes, poser la problématique et annoncer le plan — sans annonce mécanique.
 
 > [!INDICATION]
-> La conclusion doit répondre explicitement à la problématique (ni oui ni non mou), sans répéter le plan, et s'achever sur une formule forte qui élargit la question.
+> Pour entrer dans le sujet, partir d’un détail qui pose problème. Comment le lecteur de Perec peut-il reconnaître les goûts d’une époque dans la rêverie privée de deux personnages ?
+
+> [!INDICATION]
+> Pour conclure, reprendre les livres de l’appartement après le détour par la bibliothèque. En quoi leur rôle a-t-il changé ?
 
 #### Solution
-**Introduction** : En 1936, Charlie Chaplin filme dans *Les Temps modernes* un ouvrier happé par les engrenages d'une chaîne de montage : la machine, censée affranchir l'homme du travail pénible, semble l'avaler tout entier. Pourtant, un siècle et demi plus tôt, la machine à vapeur et le chemin de fer avaient ouvert des vitesses et des échanges inédits. La « technique » désigne ici l'ensemble des moyens et des savoirs par lesquels l'homme transforme la nature pour assurer sa subsistance et satisfaire ses besoins : ce n'est ni un simple outil isolé, ni une science pure, mais un système de moyens mis au service de fins humaines. « Libérer », c'est affranchir d'une contrainte, d'une servitude, d'une nécessité — mais libérer de quoi, et vers quoi ? La question mérite d'être précisée avant d'être tranchée : s'agit-il de la libération du travail aliéné, de la maladie, de la distance, de l'ignorance, de la rareté ? Et une libération obtenue par des moyens techniques peut-elle être autre chose qu'une dépendance déplacée ? Nous verrons d'abord que la technique constitue bien une puissance d'affranchissement contre les contraintes naturelles et la pénibilité du travail ; nous montrerons ensuite que cette libération s'accompagne d'aliénations et de servitudes nouvelles ; il faudra enfin se demander à quelle condition la technique peut libérer sans asservir.
 
-**Conclusion** : La technique nous libère-t-elle ? Oui, au sens où elle affranchit l'homme de la maladie, de la pénibilité, de la distance et de l'ignorance, et où elle peut élargir les libertés réelles de chacun — à condition d'être orientée par des choix collectifs démocratiques et d'être accompagnée d'une culture technique qui permette à chacun de la comprendre plutôt que de la subir. Non, au sens où livrée à elle-même, elle aliène le travailleur, surveille le citoyen, accélère sans fin et menace jusqu'aux conditions de la vie sur Terre. La libération n'est donc pas dans la machine : elle est dans la société qui décide de ses usages. Il ne s'agit pas de renoncer à la technique, mais de la gouverner pour qu'elle reste ce qu'elle doit être — un moyen de l'émancipation humaine, et non son substitut.
+**Introduction**
+
+Dans les premières pages des *Choses*, roman de Georges Perec paru en 1965, des livres couvrent les murs d’un appartement. Quelques volumes se distinguent par la touche de couleur qu’ils apportent à l’ensemble. On sait déjà quel effet ils feraient dans la pièce avant de savoir qui les lirait. Le conditionnel gouverne toute la description. Cet intérieur dont on pourrait presque dessiner le plan n’existe encore qu’en désir. Comment deux êtres peuvent-ils rêver leur bonheur le plus intime avec une telle fidélité au goût de leur époque ?
+
+Peut-il y avoir une civilisation du désir ? Désirer, c’est tendre vers ce qu’on se représente comme un bien, au point parfois de prendre plaisir à l’imaginer en son absence. La civilisation désigne d’abord le travail par lequel les hommes façonnent leurs manières de sentir et d’agir. Parler d’*une* civilisation, c’est aussi chercher, au-delà des règles qui permettent à une société de subsister, ce qu’elle juge digne de durer. Ses œuvres, ses institutions, l’éducation qu’elle donne à ses enfants en témoignent. Le désir qu’elle travaille à former pourrait-il être pour elle la valeur suprême ? L’idée a de quoi séduire. Qui serait mieux placé que chacun de nous pour dire ce qui lui manque ? Pourtant, pour faire durer quelque chose en commun, il faut souvent renoncer à satisfaire ses propres désirs. Nous chercherons d’abord jusqu’où une culture peut transformer le désir. Nous examinerons ensuite ce que vaudrait une civilisation vouée à sa satisfaction. Il faudra enfin nous demander si la faculté même de désirer mérite d’être cultivée pour elle-même et transmise à tous.
+
+**Conclusion**
+
+Une civilisation du désir est donc possible. Toute culture façonne le désir. Faire de la satisfaction des désirs la mesure de sa réussite l’exposerait pourtant à une illusion. Une société peut fort bien combler les attentes qu’elle a pris soin de restreindre. Ce qui mérite de passer au premier rang, c’est le pouvoir de chacun de se découvrir des raisons de désirer, de les éprouver et d’en faire naître chez d’autres. Dans l’appartement des *Choses*, les livres trouvent leur place dans une vie dont le dessin est arrêté d’avance. Il suffit parfois d’en ouvrir un pour désirer changer de vie.
 
 ## Pièges à éviter
-> [!PIEGE]
-> Le plan oui/non (« oui, la technique libère / non, elle aliène ») appauvrit la copie : il faut problématiser pour distinguer les domaines où la technique affranchit (santé, savoir, transports) de ceux où elle asservit (travail machinal, surveillance). Autre piège : le catalogue d'innovations sans fil directeur — chaque exemple doit servir un argument, pas décorer.
 
 > [!PIEGE]
-> Ne pas confondre technique, science et machine, ni « libérer » et « faciliter » : une facilité d'usage (smartphone) peut s'accompagner d'une perte d'autonomie (dépendance, surveillance). Attention aussi à l'anachronisme : dans une copie de 2020, ne pas mobiliser d'exemples postérieurs à la session. Toute référence doit être vérifiable (auteur, titre, date) ; aucune citation d'auteur n'est reproduite entre guillemets dans ce corrigé.
+> Remplacer le sujet par « Peut-on éduquer les désirs ? » laisse de côté le choix des fins d’une civilisation. Après chaque exemple d’éducation, se demander quel bien l’éducateur voudrait transmettre et quelle place il réserve au désir de celui qu’il éduque.
+
+> [!PIEGE]
+> Déduire de la présence de la publicité que le désir règne en maître. Une vitrine peut susciter l’envie d’acheter pour augmenter les ventes. Il reste à prouver que ceux qui organisent ces échanges tiennent pour bonne en elle-même l’aptitude à désirer.
+
+> [!PIEGE]
+> Identifier la sublimation à la simple expression d’un désir. Phèdre avoue son amour et demeure prisonnière de sa passion. Pour parler de sublimation au sens de Freud, il faudrait établir que le but de la pulsion s’est modifié.
 
 > [!JURY]
-> Exigences générales de rédaction attendues sur ce type d'épreuve, sans citation de rapport : définitions des termes du sujet en introduction, problématique explicite et annonce du plan, développement en parties articulées avec transitions, exemples précis et datés exploités dans l'argumentation, conclusion répondant à la problématique. Une copie qui reste au niveau du constat ou de l'opinion non argumentée, ou qui confond exposé technique et dissertation, est sanctionnée.
+> Dans son rapport de 2020, le jury insiste sur les deux lectures de « civilisation » et sur la question de la légitimité ouverte par « peut-il » (p. 2-3). Il valorise les copies qui distinguent une organisation sociale d’un idéal de civilisation et qui explorent la portée créatrice du désir, y compris dans la pensée et les arts (p. 5-6). Il rappelle enfin l’importance d’une thèse défendue avec précision et de la qualité de la langue (p. 7).
 
 ## Bilan
 
-- **Méthode à retenir** : face à un sujet en « … nous libère-t-il(le) ? », ne jamais conclure par un oui/non mou ; définir les termes (au besoin par l'étymologie : *technē*, *liberare*), borner le sujet (quoi, quand, où, quelles disciplines), faire émerger une tension (promesse d'émancipation vs servitudes nouvelles), construire un plan dialectique en trois parties qui déplace la question (affranchissement → aliénation → condition d'une libération véritable).
-- **Notions et références à revoir** : *technē* et la définition de la technique ; progrès (Condorcet, 1795) ; machinisme et travail aliéné (Marx, 1844 et 1867) ; système technique autonome (Ellul, 1954) ; arraisonnement et *Gestell* (Heidegger, 1953) ; principe responsabilité (Jonas, 1979) ; panoptique (Foucault, 1975) ; capitalisme de surveillance (Zuboff, 2019) ; accélération (Rosa, 2005) et société de la fatigue (Han, 2010) ; artefacts politiques (Winner, 1980) ; culture technique (Simondon, 1958) ; travail/œuvre/action (Arendt, 1958) ; libertés réelles et capacités (Sen, 1999) ; exemples datés (Watt 1769, chemin de fer 1837, Ford T 1913, Chaplin 1936, ENIAC 1945, Hiroshima 1945, ARPANET 1969, 4004 1971, TGV 1981, Web 1991, Facebook 2004, iPhone 2007, COMPAS 2016, RGPD 2018, loi du 8 août 2016, loi Neuwirth 1967, confinement 2020).
-- **Sujets voisins transposables** : « Faut-il se méfier du progrès ? », « La technique nous rend-elle maîtres de la nature ? », « Peut-on se passer de la technique ? », « Le travail libère-t-il ? » — mêmes ressorts (définir la technique, peser bénéfices et coûts, interroger la régulation et la responsabilité humaine).
-- **Limite de la source** : la version texte locale du sujet ne contient que la page de garde (code sujet 254, « IMPRIMERIE NATIONALE – 20 1053 – D'après documents fournis ») ; le libellé « La technique nous libère-t-elle ? » est retenu d'après le libellé public de la session 2020 et doit être confronté au PDF officiel (concours-bce.com, `2020-07/254.pdf`) ; voir la revue pour le détail des incertitudes.
+Pour vérifier le plan au brouillon, compléter successivement ces trois phrases avec les exemples choisis.
+
+- **Une culture forme mon désir quand…** Montrer quelle envie nouvelle rend possible une expérience comme l’écoute d’une œuvre.
+- **Le désir anime une culture quand…** Expliquer comment la recherche d’un bien personnel, par exemple la gloire, donne naissance à une œuvre qui survivra à son auteur.
+- **Une culture fait du désir une fin quand…** Indiquer ce qu’elle s’engage à offrir à chacun, y compris à celui qui ignore encore ce qu’il aimera.
+
+Pour s’entraîner, comparer « Peut-on apprendre à désirer ? » et « Tout ce qui est désiré est-il désirable ? ». La première question permet de reprendre le repas partagé. La seconde conduit à départager les envies du pianiste. Le sujet de 2020 demande en outre de préciser ce qu’une civilisation pourrait légitimement choisir de transmettre.
