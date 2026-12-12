@@ -1,0 +1,26 @@
+{
+  "slug": "psyen_concours_sujet-474823_2023",
+  "epreuve": {
+    "concours": "PsyEN",
+    "filiere": "Concours",
+    "matiere": "Sujet 474823",
+    "annee": 2023
+  },
+  "questions": 4,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "DeepSeek V4.1 Flash via Fireworks Nexus",
+      "provider": "fireworks (Claude Code)",
+      "effort": "high",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Claude Code à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "fireworks",
+    "model": "DeepSeek V4.1 Flash via Fireworks Nexus"
+  }
+}
