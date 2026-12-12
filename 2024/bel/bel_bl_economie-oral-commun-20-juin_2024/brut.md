@@ -4,9 +4,11 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve orale commune sur dossier de la banque d'épreuves littéraires (BEL), filière B/L, session 2024, jeudi 20 juin 2024 (jury : Nina Guyon et Mathieu Parenti). Le candidat tire un dossier documentaire de cinq documents, dispose d'un temps de préparation, puis présente un exposé oral suivi d'un entretien avec le jury. Le sujet du jour est : **Logement, bâtiment et changement climatique**.
+Épreuve orale commune d'économie sur dossier du concours B/L de l'ENS (Paris), jeudi 20 juin 2024 (jury : Nina Guyon et Mathieu Parenti). Après 1 h 30 de préparation, le candidat présente un exposé de 15 minutes, suivi de 15 minutes d'entretien avec le jury. Le sujet du jour est **Logement, bâtiment et changement climatique**.
 
 Le dossier documentaire :
 
@@ -18,9 +20,7 @@ Le dossier documentaire :
 
 Notions mobilisées : trajectoire de réduction des émissions de gaz à effet de serre (objectif 2030, neutralité carbone 2050) ; investissement et croissance (effort exprimé en points de PIB) ; réglementation du bâtiment (décret tertiaire) et du marché locatif (loi Climat et résilience, DPE, gel des loyers, interdictions de louer, audit énergétique) ; effet rebond et politiques d'efficacité énergétique ; structure du parc de logements ; marché du travail, besoins de recrutement et formation dans le bâtiment.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR des figures. Le graphique du document 1 (investissements additionnels par secteur), le tableau du document 3, le tableau du document 4 et le détail du graphique du document 5 sont illisibles. Seules les valeurs assorties d'une « Lecture » ou d'un commentaire textuel sont exploitées ; pour le reste, la méthode est donnée et la réponse déductible du texte est indiquée, la limite étant signalée dans la revue.
-
-Les questions ci-dessous sont les questions d'entretien que le jury pose sur ce type de dossier ; elles couvrent l'ensemble des cinq documents, dans l'ordre du dossier, et se concluent par une question de synthèse.
+Le sujet comporte cinq documents et ne formule aucune question numérotée. **Q1 à Q7 sont des questions d'entraînement** pour préparer l'exposé et l'entretien. **Q8 propose une synthèse** qui articule les cinq documents.
 
 ### Q1 — Quels investissements le secteur du bâtiment doit-il réaliser d'ici 2030 pour atteindre l'objectif climatique, et à quel ordre de grandeur se situent-ils ?
 
@@ -29,32 +29,36 @@ Les questions ci-dessous sont les questions d'entretien que le jury pose sur ce 
 D'après le document 1 (rapport Pisani Ferry – Mahfouz, 2023), atteindre l'objectif 2030 exige de réduire les émissions d'environ 150 MtCO2e en dix ans :
 
 $$\Delta E \approx -150\ \text{MtCO}_2\text{e en dix ans}$$
-$$\text{soit une réduction d'environ } -35\ \%\ \text{des émissions}$$
+$$\frac{\Delta E}{E_{\text{initial}}} \approx -35\,\%$$
 
 85 % de cet effort repose sur une **substitution de capital aux combustibles fossiles**. Les estimations disponibles (France, Union européenne, Royaume-Uni) convergent vers un effort d'environ **2 points de PIB d'investissement supplémentaire par an** à l'horizon 2030.
 
-Dans le **bâtiment résidentiel**, la transition passe par le remplacement des vecteurs de chauffage (fioul et gaz) et l'isolation thermique : l'investissement supplémentaire serait de :
+Dans le **bâtiment résidentiel**, la transition passe par le remplacement des vecteurs de chauffage (fioul et gaz) et l'isolation thermique. Le rapport estime le supplément annuel d'investissement à l'horizon 2030.
 
-$$\boxed{I_{\text{résidentiel}} \approx 21\ \text{Md€ par an à l'horizon 2030}}$$
+$$\boxed{I_{\text{résidentiel, suppl.}} \approx 21\ \text{milliards d'euros}}$$
 
-Dans le **secteur tertiaire**, les investissements totaux nécessaires pour rénover les surfaces assujetties au décret tertiaire (décret n° 2019-771 du 23 juillet 2019, dit DEET : −40 % de consommation d'énergie finale en 2030 et −60 % en 2050 pour les bâtiments ≥ 1 000 m²) atteindraient près de 30 Md€ par an d'ici 2030, dont environ 10 Md€ pour les bâtiments publics, soit un investissement **supplémentaire** (par rapport à un scénario sans transition) d'environ :
+Dans le **secteur tertiaire**, le décret n° 2019-771 du 23 juillet 2019 (DEET) vise les surfaces d'activité tertiaire cumulées d'au moins 1 000 m². Le document 1 retient les objectifs relatifs de baisse de la consommation d'énergie finale de 40 % en 2030 et de 60 % en 2050. Les investissements totaux de rénovation atteindraient près de 30 Md€ par an d'ici 2030, dont environ 10 Md€ pour les bâtiments publics. L'investissement **supplémentaire** par rapport au scénario de référence serait moindre.
 
-$$\boxed{I_{\text{tertiaire, suppl.}} \approx 27\ \text{Md€ en 2030}}$$
+$$\boxed{I_{\text{tertiaire, suppl.}} \approx 27\ \text{milliards d'euros}}$$
 
-Au total, l'investissement supplémentaire du bâtiment est de près de 48 Md€ :
+Au total, le texte chiffre ainsi le supplément annuel d'investissement dans le bâtiment en 2030, en milliards d'euros de 2023.
 
-$$I_{\text{bâtiment}} \approx 21 + 27$$
-$$\boxed{I_{\text{bâtiment}} \approx 48\ \text{Md€}}$$
+$$I_{\text{bâtiment, suppl.}} \approx 21 + 27$$
+$$\boxed{I_{\text{bâtiment, suppl.}} \approx 48\ \text{milliards d'euros}}$$
+
+Le graphique place le tertiaire et le logement en tête, loin devant l'énergie (environ 8 Md€). La barre du logement se lit autour de 22 Md€. Pour retrouver les 48 Md€ annoncés, on retient les **21 Md€ explicitement indiqués dans le texte**.
 
 ### Q2 — Quelles hypothèses et quelles limites comportent ces chiffrages d'investissement ?
 
 #### Solution
 
-Le document 1 assortit le total de 48 Md€ de plusieurs réserves, qu'il faut restituer à l'oral :
+Le document 1 assortit le total de 48 Md€ de plusieurs réserves.
 
+- l'estimation pour le tertiaire suppose un **respect quasi intégral** des obligations du décret tertiaire ;
 - le total suppose que les rénovations des passoires thermiques et du tertiaire **ne se substituent pas** à d'autres travaux de rénovation qui auraient été réalisés de toute façon en l'absence d'effort climatique ;
-- il ne prend pas en compte une éventuelle **réduction de la construction neuve** : si celle-ci ne résulte que de la démographie, elle ne réduit pas l'investissement par rapport au scénario de référence ; en revanche, réduire le taux de logements vacants, augmenter le nombre de personnes par logement ou réduire les surfaces tertiaires diminuerait les besoins ;
-- le transport maritime et aérien et le secteur des déchets **ne sont pas couverts**, ce qui minore le total des investissements requis.
+- il ne prend pas en compte une éventuelle **réduction de la construction neuve** : si celle-ci ne résulte que de la démographie, elle ne réduit pas l'investissement par rapport au scénario de référence ; en revanche, réduire le taux de logements vacants, augmenter le nombre de personnes par logement ou réduire les surfaces tertiaires diminuerait les besoins.
+
+La note sous le graphique signale que les transports maritime et aérien ainsi que les déchets sont exclus. Cette omission minore le besoin estimé **tous secteurs confondus**. Elle ne modifie pas les 48 Md€ du bâtiment.
 
 **En résumé** : 48 Md€ est un chiffrage de l'investissement *supplémentaire* du seul secteur du bâtiment, conditionnel à ces hypothèses.
 
@@ -62,11 +66,11 @@ Le document 1 assortit le total de 48 Md€ de plusieurs réserves, qu'il faut r
 
 #### Solution
 
-D'après le document 2 (France Stratégie, rapport Criqui, 2022), l'**effet rebond** se définit conventionnellement comme la différence entre la réduction de consommation d'énergie **effective** et la réduction **théorique anticipée**, exprimée en pourcentage de cette dernière :
+D'après le document 2 (France Stratégie, rapport Criqui, 2022), l'**effet rebond** mesure la part de l'économie d'énergie anticipée qui est perdue. Notons $S_{\text{th}}>0$ l'économie théorique à usage inchangé et $S_{\text{eff}}$ l'économie effective, mesurées par rapport à la même consommation de référence. Une hausse de consommation correspond à $S_{\text{eff}}<0$.
 
-$$\text{rebond} = \frac{\Delta E_{\text{anticipée}} - \Delta E_{\text{effective}}}{\Delta E_{\text{anticipée}}}\ \text{(en \%)}$$
+$$\boxed{\text{Rebond (en \%)} = 100 \times \frac{S_{\text{th}}-S_{\text{eff}}}{S_{\text{th}}}}$$
 
-Dès 1865, Jevons observait que les gains d'efficacité énergétique faisaient **augmenter** la consommation de charbon au lieu de la réduire ; le cas extrême, où l'effet rebond « fait plus que compenser » les gains d'efficacité, est qualifié de « **backfire** » (rebond > 100 %).
+Dès 1865, Jevons observait que les gains d'efficacité énergétique faisaient **augmenter** la consommation de charbon au lieu de la réduire. Ce cas extrême, où le rebond dépasse 100 %, est qualifié de « **backfire** ».
 
 Les canaux distingués par le document sont :
 
@@ -77,25 +81,29 @@ Les canaux distingués par le document sont :
 
 #### Solution
 
-Seulement dans le cas particulier du « backfire » (rebond supérieur à 100 %), qui n'est pas le cas général : le document insiste sur la **pluralité des mécanismes** (canaux directs et indirects) et sur le fait que l'ampleur de l'effet rebond et de ses composantes **reste mal évaluée empiriquement**, les estimations étant très contrastées selon les définitions retenues, la qualité des données et les méthodologies.
+**Pour la consommation d'énergie**, un rebond positif inférieur à 100 % réduit l'économie sans l'annuler. À 100 %, la consommation reste au niveau de référence. Seul un rebond supérieur à 100 % la fait augmenter.
 
-**Conséquence pour l'action publique** : les politiques d'efficacité énergétique (rénovation, décret tertiaire) ne sont pas rendues contre-productives, mais leur rendement effectif est réduit d'un facteur mal connu. Il est donc rationnel de les **compléter** par des incitations portant sur le prix de l'énergie ou les émissions (tarification carbone, normes) plutôt que de compter sur les seules économies d'énergie anticipées.
+Le document 2 ne permet pas de généraliser ce dernier cas. L'ampleur du rebond **reste mal évaluée empiriquement**. Les estimations varient avec les définitions, la qualité des données et les méthodes retenues.
+
+La tarification du carbone peut **compléter** la rénovation. En renchérissant le chauffage fossile, elle limite l'incitation à chauffer davantage après isolation. Pour juger de l'effet climatique, il faut aussi tenir compte des émissions par unité d'énergie consommée.
 
 ### Q5 — Quelles mesures réglementaires frappent les logements à faible performance énergétique, et quelle part du parc locatif francilien est concernée ? (document 3)
 
 #### Solution
 
-D'après le document 3 (INSEE Analyses Île-de-France n° 159, octobre 2022), la **loi Climat et résilience** organise la sortie du marché locatif des logements énergivores :
+D'après le document 3 (INSEE Analyses Île-de-France n° 159, octobre 2022), la **loi Climat et résilience** vise à améliorer la performance énergétique du parc locatif.
 
-- **gel des loyers** des logements étiquetés F ou G, entré en vigueur en août 2022 ;
-- **interdictions de louer** progressives : 2025 pour la classe G, 2028 pour la classe F, 2034 pour la classe E ;
-- **audit énergétique obligatoire** à chaque vente, qui renforce l'information sur la performance des logements.
+- **Gel des loyers** dans le parc privé pour les logements classés F ou G au diagnostic de performance énergétique (DPE), depuis août 2022 en métropole.
+- **Interdictions de louer** progressives dans les parcs privé et social. En métropole, pour les baux signés, renouvelés ou reconduits, le calendrier du document vise la classe G en 2025, puis F en 2028 et E en 2034.
+- **Audit énergétique à la vente** pour informer les acheteurs. Le document 3 généralise cette obligation. En juin 2024, en métropole, elle concerne la vente de maisons individuelles et d'immeubles d'habitation en monopropriété classés F ou G.
 
-En Île-de-France, au 1er janvier 2018, **55 % des logements du parc locatif privé sont à faible performance énergétique** :
+Le tableau porte sur les résidences principales d'Île-de-France au 1er janvier 2018 dont le ménage occupant a un niveau de vie positif. Les logements à faible performance **E, F ou G** représentent **55 % du locatif privé** (745 340 sur 1 354 495) et **29 % du locatif social** (354 297 sur 1 202 817). Pour les deux parcs réunis, on additionne les effectifs.
 
-$$\boxed{\text{part du parc locatif privé francilien à faible performance} = 55\ \%}$$
+$$\boxed{\frac{745\,340 + 354\,297}{1\,354\,495 + 1\,202\,817} \approx 43{,}0\,\%}$$
 
-**Enjeu** : sans travaux de rénovation énergétique rapides, près d'un logement locatif privé francilien sur deux sera bientôt interdit à la location, ce qui peut **aggraver les tensions sur le marché du logement** (réduction de l'offre locative), en plus de l'enjeu climatique (émissions de GES) et social (confort, précarité énergétique).
+À parc et classements inchangés, les seuils de décence concernent successivement 187 725 logements locatifs en 2025 (G, soit 7,3 %), 487 029 en 2028 (F et G, soit 19,0 %) et 1 099 637 en 2034 (E, F et G, soit 43,0 %). Pour le gel des loyers, les 222 254 logements F et les 161 661 logements G du privé représentent 28,3 % du seul parc locatif privé.
+
+Ces proportions mesurent **l'exposition du parc de 2018** aux seuils successifs. Les rénovations peuvent permettre aux logements de rester loués. Si des bailleurs retirent des biens du marché faute de travaux, la baisse de l'offre peut aggraver les tensions locatives. La rénovation peut aussi réduire les émissions et la précarité énergétique tout en améliorant le confort.
 
 ### Q6 — Décrivez la structure du parc de logements français au 1er janvier 2023 (document 4).
 
@@ -103,22 +111,22 @@ $$\boxed{\text{part du parc locatif privé francilien à faible performance} = 5
 
 D'après le document 4 (INSEE Focus n° 309, 10 octobre 2023), la France hors Mayotte compte **37,8 millions de logements** au 1er janvier 2023, dont **31 031 milliers de résidences principales**, qui représentent 82,1 % du parc et ont augmenté de **1,1 % par an en moyenne depuis 1983** :
 
-$$\boxed{N_{\text{logements}} = 37{,}8\ \text{millions}}$$
+$$\boxed{N_{\text{logements}} = 37{,}818\ \text{millions}}$$
 $$\boxed{N_{\text{rés. princ.}} = 31{,}031\ \text{millions}}$$
-$$\boxed{\frac{N_{\text{rés. princ.}}}{N_{\text{logements}}} = 82{,}1\ \%\ \text{du parc}}$$
+$$\boxed{\frac{N_{\text{rés. princ.}}}{N_{\text{logements}}} \approx 82{,}1\,\%}$$
 
-Le reste du parc (résidences secondaires, logements vacants, autres catégories détaillées dans le tableau du document) représente environ :
+Les **résidences secondaires et logements occasionnels** représentent 3,701 millions de logements (9,8 %) et les **logements vacants** 3,086 millions (8,2 %).
 
-$$\boxed{37{,}8 - 31{,}031 \approx 6{,}8\ \text{millions de logements}}$$
-$$\text{soit environ } 18\ \%\ \text{du parc}$$
+$$\boxed{37{,}818 - 31{,}031 = 6{,}787\ \text{millions de logements}}$$
+$$\frac{6{,}787}{37{,}818} \approx 17{,}9\,\%$$
 
-**Limite** : le tableau du document 4 (répartition détaillée par catégorie) est une image non OCRisée dans l'extraction texte ; la répartition fine n'est pas chiffrée ici au-delà de ce qui est lisible dans la « Lecture ».
+Depuis 1983, la part des logements vacants est passée de 7,8 % à 8,2 %. Remettre certains de ces logements en usage peut limiter les besoins de construction neuve (document 1), si leur état et leur localisation le permettent.
 
 ### Q7 — Quels besoins en main-d'œuvre la rénovation énergétique du bâtiment requiert-elle à l'horizon 2030, et quels déséquilibres apparaissent ? (document 5)
 
 #### Solution
 
-D'après le document 5 (rapport France Stratégie/Dares « Les Métiers en 2030 », mars 2022), le graphique compare, pour chaque métier du bâtiment, les **besoins de recrutement à 2030** (créations nettes + départs en fin de carrière, surface des bulles proportionnelle) à la main-d'œuvre actuelle, et les **jeunes débutants** qui s'inséreraient dans ces métiers.
+D'après le document 5 (rapport France Stratégie/Dares « Les Métiers en 2030 », mars 2022), le graphique compare, pour chaque métier, les **besoins de recrutement** d'ici 2030 (créations nettes d'emplois et départs en fin de carrière) en abscisse et les **jeunes débutants** attendus en ordonnée. Ces deux flux sont rapportés à l'effectif initial du métier. La surface des bulles représente le volume des recrutements nécessaires.
 
 Exemple chiffré donné par la « Lecture » du graphique, pour les **ouvriers qualifiés du gros œuvre** :
 
@@ -126,25 +134,34 @@ $$\boxed{\text{besoins de recrutement 2030} = 37\ \%\ \text{de la main-d'œuvre 
 
 $$\boxed{\text{jeunes débutants} = 13\ \%\ \text{de la main-d'œuvre actuelle}}$$
 
-L'écart (37 % − 13 % = 24 points) pourrait conduire à un **déficit potentiel de main-d'œuvre** qualifiée, ce qui fait de l'emploi et de la formation (apprentissage, attractivité des métiers du bâtiment, OPQ et agents de maîtrise) une **contrainte** de la massification de la rénovation énergétique chiffrée au document 1.
+L'écart atteint **24 points de pourcentage** (37 − 13). Chez les ouvriers qualifiés du second œuvre, on lit environ 40 % de besoins pour 21 % de jeunes débutants, soit 19 points d'écart. Ces deux métiers cumulent des besoins supérieurs et des entrées de jeunes inférieures aux moyennes de l'ensemble des métiers (environ 32 % et 27 %). Chez les ouvriers peu qualifiés du second œuvre, les entrées de jeunes (environ 26 %) dépassent les besoins (16 %).
+
+Le graphique concerne l'ensemble de l'activité de ces métiers. Il ne chiffre pas les seuls emplois liés à la rénovation. Un **déficit potentiel** de travailleurs qualifiés peut retarder les chantiers ou en augmenter le coût. Les reconversions, l'apprentissage et l'amélioration des conditions de travail peuvent atténuer ces tensions.
 
 ### Q8 — Question de synthèse : à quelles conditions la rénovation énergétique du bâtiment peut-elle contribuer efficacement à la neutralité carbone en 2050 ?
 
 #### Solution
 
-Une bonne réponse d'oral articule les cinq documents autour de la contrainte de la **substitution de capital aux combustibles fossiles** (85 % de l'effort climatique, document 1) :
+En France hors Mayotte, les 31,031 millions de résidences principales recensées en 2023 (document 4) fournissent un service essentiel. Isoler ces logements peut réduire les émissions du chauffage et améliorer le confort. Mais si le coût des travaux conduit des bailleurs à retirer leurs biens, l'accès au logement se dégrade. **Comment réduire durablement les émissions du bâtiment tout en préservant l'offre de logements ?** Il faut d'abord orienter l'investissement, puis vérifier ses effets sur les consommations et enfin lever les obstacles à la réalisation des travaux.
 
-1. **Financement** : environ 48 Md€ d'investissement supplémentaire par an dans le bâtiment (21 résidentiel + 27 tertiaire), dans un effort total d'environ 2 points de PIB par an. Qui paie (ménages, bailleurs, État) et avec quelles incitations (aides à la rénovation, certificats d'économies d'énergie, éco-prêt) ?
-2. **Réglementation** : le décret tertiaire (−40 % en 2030, −60 % en 2050 pour les surfaces ≥ 1 000 m²) et la loi Climat et résilience (gel des loyers F/G, interdictions de louer en 2025/2028/2034, audit à la vente) ; 55 % du parc locatif privé francilien est à faible performance énergétique, d'où un risque de **tension sur l'offre locative** si la rénovation ne suit pas.
-3. **Effet rebond** : les économies d'énergie effectives sont inférieures aux économies théoriques (document 2), d'un facteur mal évalué ; les politiques d'efficacité doivent donc être complétées par des signaux-prix sur l'énergie ou le carbone.
-4. **Main-d'œuvre** : les besoins de recrutement des ouvriers qualifiés du gros œuvre atteignent 37 % de l'effectif actuel pour 13 % de jeunes débutants (document 5) ; sans formation et sans attractivité des métiers, la rénovation bute sur une contrainte d'offre de travail.
-5. **Acceptabilité et équité** : répartition de l'effort entre propriétaires bailleurs et locataires, traitement des passoires thermiques, précarité énergétique.
+**I. Financer la rénovation du parc existant.** Une partie des dommages climatiques causés par le chauffage fossile est supportée par des tiers. Cette externalité négative explique pourquoi un ménage qui compare le coût des travaux aux seules économies de facture peut renoncer à une rénovation utile à la collectivité. Une aide ciblée peut rendre les travaux rentables pour lui. Un prêt à taux réduit peut en faciliter le financement lorsque le coût initial est l'obstacle.
 
-**Conclusion** : le bâtiment est un pilier de la neutralité carbone 2050 (substitution de capital aux énergies fossiles), à condition de financer ~48 Md€/an d'investissements supplémentaires, de lever la contrainte de main-d'œuvre qualifiée et de corriger l'effet rebond par des incitations adaptées.
+Dans le scénario du document 1, 85 % de l'effort national de réduction des émissions d'ici 2030 passe par la substitution de capital aux combustibles fossiles. L'effort d'investissement supplémentaire, tous secteurs confondus, avoisine deux points de PIB en 2030. Le bâtiment en représente environ 48 Md€ cette année-là, dont 21 pour le résidentiel et 27 pour le tertiaire. Ce montant comprend les investissements privés des propriétaires occupants et des bailleurs ainsi que les investissements des administrations dans les bâtiments publics. Il ne mesure donc pas le coût budgétaire des aides.
+
+Le montant à investir dépend aussi de l'usage du parc. Sur les 3,086 millions de logements vacants en 2023 (document 4), certains pourraient être remis en service là où existe une demande. On éviterait alors une partie des constructions neuves et des émissions liées au chantier.
+
+**II. Passer des économies théoriques aux émissions évitées.** L'isolation réduit la dépense nécessaire pour maintenir une température donnée. Un ménage peut alors chauffer davantage, surtout s'il se privait de chauffage. Ce gain de confort absorbe une partie des économies prévues. Les dépenses financées par les gains de pouvoir d'achat peuvent aussi accroître la consommation d'énergie ailleurs (document 2).
+
+L'ampleur du rebond étant incertaine, il faut suivre les consommations réelles et le contenu en carbone des énergies utilisées. Les normes de performance et le remplacement des chaudières fossiles peuvent être complétés par une tarification du carbone qui maintient l'incitation à économiser l'énergie fossile. Une aide forfaitaire aux ménages modestes peut préserver leur pouvoir d'achat sans réduire le prix du kilowattheure supplémentaire.
+
+**III. Préserver l'offre de logements et disposer de travailleurs qualifiés.** Dans le locatif, le bailleur paie les travaux alors que le locataire bénéficie souvent de la baisse de la facture. Les restrictions de location incitent le bailleur à rénover pour conserver son revenu locatif. Mais si les travaux sont trop coûteux ou les délais trop courts, il peut retirer le logement. L'enjeu est particulièrement fort en Île-de-France, où 55 % du parc locatif privé était classé E, F ou G en 2018, contre 29 % du parc social (document 3).
+
+Même financés, les travaux exigent des compétences. Pour les ouvriers qualifiés du gros œuvre, les recrutements nécessaires d'ici 2030 correspondent à 37 % de l'effectif initial, contre 13 % pour les jeunes débutants (document 5). Si l'offre de travail qualifié s'ajuste lentement, les aides peuvent surtout accroître les prix et les délais à court terme. Former des apprentis, faciliter les reconversions et rendre les métiers plus attractifs permettent d'augmenter le nombre de chantiers réalisables.
+
+**Conclusion.** La rénovation peut contribuer à la neutralité carbone en 2050 si le financement, les compétences et le calendrier des obligations sont coordonnés. Son efficacité se juge aux émissions effectivement évitées et à la capacité de maintenir des logements accessibles et confortables.
 
 ## Bilan
 
-- **Chiffres à retenir** : objectif 2030 = −150 MtCO2e en dix ans (−35 %), dont 85 % par substitution de capital aux fossiles ; effort total ≈ 2 points de PIB d'investissement supplémentaire par an ; bâtiment ≈ 48 Md€ supplémentaires (21 résidentiel + 27 tertiaire, dont ~10 Md€ de bâtiments publics dans ~30 Md€ de tertiaire) ; décret tertiaire : −40 % en 2030, −60 % en 2050 (≥ 1 000 m²) ; 55 % du parc locatif privé francilien à faible performance énergétique (2018) ; interdictions de louer : G en 2025, F en 2028, E en 2034 ; parc français : 37,8 M de logements dont 31,031 M de résidences principales (82,1 %, +1,1 %/an depuis 1983) ; ouvriers qualifiés du gros œuvre : besoins 2030 = 37 % de l'effectif, jeunes débutants = 13 %.
+- **Chiffres à retenir** : objectif 2030 = −150 MtCO2e en dix ans (−35 %), dont 85 % par substitution de capital aux fossiles ; investissement supplémentaire en 2030 ≈ 2 points de PIB tous secteurs confondus, dont environ 48 Md€ pour le bâtiment (21 résidentiel + 27 tertiaire) ; décret tertiaire : −40 % en 2030, −60 % en 2050 (≥ 1 000 m²) ; 43 % du parc locatif francilien classé E, F ou G en 2018 (55 % du privé, 29 % du social) ; interdictions de louer : G en 2025, F en 2028, E en 2034 ; France hors Mayotte en 2023 : 37,8 M de logements dont 31,031 M de résidences principales (82,1 %, +1,1 %/an depuis 1983) ; ouvriers qualifiés du gros œuvre : besoins 2030 = 37 % de l'effectif, jeunes débutants = 13 %.
 - **Notions mobilisées** : effet rebond (définition en % de la réduction anticipée, canaux direct micro et indirects macro, backfire de Jevons) ; politiques climatiques et réglementaires (loi Climat et résilience, DEET, DPE) ; marché du logement (offre locative, gel des loyers) ; marché du travail et formation (besoins de recrutement vs jeunes débutants) ; financement de la transition et incitations.
-- **Méthode de l'oral sur dossier** : chiffrer d'abord ce que dit chaque document (avec ses « Lecture »), puis monter en généralité en articulant les documents (financement → réglementation → effet rebond → emploi → acceptabilité).
-- **Limites** : graphique du document 1, tableau du document 3, tableau du document 4 et détail du graphique du document 5 non OCRisés — seules les valeurs textuelles (Lecture) ont été utilisées ; les autres valeurs ne sont pas inventées (voir la revue).
+- **Méthode de l'oral sur dossier** — Introduire la problématique, puis appuyer chaque argument sur un mécanisme économique et sur les données des documents, en précisant leur champ et leurs limites.
