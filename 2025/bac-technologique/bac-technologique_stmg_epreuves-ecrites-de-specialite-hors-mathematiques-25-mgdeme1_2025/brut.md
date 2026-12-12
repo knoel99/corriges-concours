@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de droit et économie du 18 juin 2025 dure quatre heures. Elle comporte deux parties indépendantes de dix points, toutes deux obligatoires. Le dossier juridique porte sur un licenciement consécutif à la divulgation présumée d’informations d’entreprise dans une conversation privée. Le dossier économique traite des échanges de biens de la France, des contributions à la croissance du PIB et des effets des politiques commerciales.
@@ -24,7 +26,7 @@ Le 3 janvier 2024, un collaborateur transmet au gérant des messages provenant d
 
 L’article L1232-1 du Code du travail exige une cause réelle et sérieuse, c’est-à-dire des faits objectifs, vérifiables et suffisamment importants pour justifier le licenciement. L’article 9 du Code civil protège la vie privée. Selon l’article L1121-1 du Code du travail, une restriction aux libertés du salarié doit être justifiée par la tâche et proportionnée au but recherché. Un fait de la vie personnelle peut fonder une sanction disciplinaire s’il caractérise un manquement à une obligation découlant du contrat de travail.
 
-Iris Grondin peut soutenir que ses messages relevaient d’une conversation privée entre amis et que les éléments transmis étaient trop généraux pour révéler des informations confidentielles ou être exploités par un concurrent. La plupart des destinataires exerçaient en métropole ou à l’étranger. La portée restreinte de la diffusion qu’elle invoque, la faible utilité concurrentielle alléguée des informations et son professionnalisme reconnu peuvent également conduire à contester la gravité du grief.
+Iris Grondin peut soutenir que ses messages relevaient d’une conversation privée entre amis et que les éléments transmis étaient trop généraux pour révéler des informations confidentielles ou être exploités par un concurrent. Elle peut alors faire valoir qu’appliquer la clause de confidentialité absolue de l’article 7 du CDI à de tels propos serait disproportionné. La plupart des destinataires exerçaient en métropole ou à l’étranger. La portée restreinte de la diffusion qu’elle invoque, la faible utilité concurrentielle alléguée des informations et son professionnalisme reconnu peuvent également conduire à contester la gravité du grief.
 
 Elle peut discuter le contexte et l’intégrité des captures ainsi que les conditions de leur obtention. L’arrêt Petit Bateau présenté en annexe 4 subordonne la production d’éléments relevant de la vie privée à deux conditions. Elle doit être indispensable au droit à la preuve et l’atteinte doit être proportionnée à l’intérêt légitime poursuivi. Iris Grondin peut soutenir que l’employeur disposait de moyens moins intrusifs ou que les extraits produits excédaient ce qui était nécessaire.
 
@@ -36,7 +38,7 @@ Elle peut discuter le contexte et l’intégrité des captures ainsi que les con
 
 L’article L1222-1 du Code du travail impose une exécution de bonne foi du contrat, dont découle l’obligation de loyauté. L’article 7 du CDI impose en outre la confidentialité sur les faits connus dans l’exercice des fonctions et relatifs notamment aux projets de la société. Les missions de l’architecte, qui élabore des projets et des documents de consultation, justifient la protection des informations professionnelles sensibles, en particulier dans le cadre d’appels d’offres.
 
-La SARL peut soutenir que la salariée a communiqué de telles informations à des tiers, dont certains travaillent dans le même secteur. Si les messages révèlent effectivement des éléments confidentiels couverts par la clause, leur transmission caractérise un manquement contractuel. Le risque de diffusion ou d’exploitation peut subsister malgré l’éloignement géographique des destinataires. La gravité du manquement s’apprécie notamment au regard de la sensibilité des informations et des responsabilités exercées par la salariée.
+La SARL peut soutenir que la salariée a communiqué de telles informations à des tiers, dont certains travaillent dans le même secteur. Si les messages révèlent effectivement des éléments confidentiels couverts par la clause, leur transmission caractérise un manquement contractuel. L’article 7 n’exige pas que les informations divulguées soient exploitables par un concurrent. Le risque de diffusion ou d’exploitation peut subsister malgré l’éloignement géographique des destinataires. La gravité du manquement s’apprécie notamment au regard de la sensibilité des informations et des responsabilités exercées par la salariée.
 
 Pour défendre la loyauté de l’obtention des captures, la société peut invoquer une transmission spontanée par le collaborateur, si les circonstances l’établissent. Selon le raisonnement de l’annexe 4, elle doit aussi montrer que les passages relatifs aux projets sont indispensables pour prouver la divulgation et que leur production est limitée à ce qui est proportionné à la protection de ses affaires. **Si les éléments admissibles établissent un manquement suffisamment sérieux à la confidentialité, la SARL peut justifier le licenciement par une cause réelle et sérieuse.**
 
@@ -62,7 +64,7 @@ Le graphique de l’annexe 1 présente les échanges français de biens en milli
 
 Après un léger repli en 2016, les deux flux augmentent jusqu’en 2019. Le déficit se creuse jusqu’en 2018 avant de se réduire légèrement en 2019, à 57,9 milliards d’euros. En 2020, les exportations retombent à 428,6 milliards et les importations à 493,0 milliards. La baisse plus forte des exportations en valeur creuse le déficit, qui atteint 64,4 milliards.
 
-Les deux flux rebondissent en 2021 et en 2022. En 2022, les importations atteignent 759,2 milliards d’euros et les exportations 596,0 milliards, d’où un déficit de 163,2 milliards, le plus élevé de la période. En 2023, les importations reculent de 52,3 milliards et les exportations progressent de 11,3 milliards. **Le déficit se réduit de 63,6 milliards en 2023, à 99,6 milliards d’euros. Il reste supérieur à celui de 2015, qui s’élevait à 42,7 milliards.**
+Les deux flux rebondissent en 2021 et en 2022. En 2022, les importations atteignent 759,2 milliards d’euros et les exportations 596,0 milliards, d’où un déficit de 163,2 milliards, le plus élevé de la période. En 2023, les importations reculent de 52,3 milliards et les exportations progressent de 11,3 milliards. **Le déficit se réduit de 63,6 milliards en 2023, à 99,6 milliards d’euros. Il reste supérieur à celui de 2015, que le graphique chiffre à 42,7 milliards.** Pour 2015, la différence des flux affichés donne un solde de −42,8 milliards d’euros. L’écart de 0,1 milliard peut provenir des arrondis.
 
 ### Q2
 
@@ -84,7 +86,7 @@ La consommation soutient la croissance en 2019, tandis que le commerce extérieu
 
 #### Solution
 
-Un droit de douane est un prélèvement sur les biens importés. Sa hausse renchérit le coût d’entrée du produit. Si le surcoût est répercuté sur le prix de vente, la demande adressée aux importateurs et aux producteurs étrangers peut baisser. S’il est absorbé, leurs marges diminuent. Les entreprises qui utilisent des intrants importés taxés subissent également une hausse de coûts qui peut dégrader leur compétitivité.
+Un droit de douane est un prélèvement sur les biens importés. Sa hausse renchérit le coût d’entrée du produit. Si le surcoût est répercuté sur le prix de vente, la demande adressée aux importateurs et aux producteurs étrangers peut baisser. S’il est absorbé, la marge de l’entreprise qui le prend en charge diminue. Si les fournisseurs répercutent la hausse sur le prix des intrants importés, les coûts des entreprises qui les utilisent augmentent, ce qui peut dégrader leur compétitivité.
 
 Les producteurs nationaux qui vendent des produits concurrents des importations peuvent bénéficier d’un report de la demande, soutenir leur production et investir. L’annexe 4 illustre cet objectif avec les droits provisoires de 17,4 % à 38,1 % annoncés en juin 2024 par la Commission européenne sur les véhicules électriques à batterie importés de Chine, sauf accord. Le renchérissement de véhicules meilleur marché peut toutefois freiner les achats et ralentir leur diffusion.
 

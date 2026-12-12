@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2026 dure quatre heures. Calculatrice et dictionnaire sont interdits. Le candidat indique le numéro de la dissertation choisie et traite l’étude critique de documents. Chaque exercice vaut 10 points. Les deux dissertations sont corrigées ci-dessous, suivies de l’étude critique obligatoire.
@@ -12,7 +14,7 @@ L’épreuve du 17 juin 2026 dure quatre heures. Calculatrice et dictionnaire so
 
 **Problématique** : Comment l’État peut-il assurer la protection de l’environnement alors que les moyens d’agir et les causes des dégradations se répartissent entre de nombreux acteurs et à plusieurs échelles ?
 
-En 2015, l’accord de Paris fixe un objectif commun de limitation du réchauffement tout en laissant chaque partie déterminer sa contribution. Ce dispositif traduit une difficulté générale. La protection de l’environnement suppose de réglementer des activités sur un territoire, mais la pollution de l’air, le changement climatique et l’érosion de la biodiversité ont des causes et des effets qui débordent les frontières. Protéger l’environnement consiste à préserver les milieux et à réduire les atteintes qu’ils subissent, tout en arbitrant entre des usages concurrents. L’État dispose pour cela de la loi, de l’administration et de moyens financiers. Comment exerce-t-il cette responsabilité lorsque la connaissance des problèmes, les décisions économiques et leur mise en œuvre se jouent à d’autres échelles ? Les exemples français et états-unien éclairent d’abord le rôle des pouvoirs nationaux, puis la diversité des initiatives, avant d’examiner les conditions de leur coordination.
+En 2015, l’accord de Paris fixe un objectif commun de limitation du réchauffement tout en laissant chaque partie déterminer sa contribution. Ce dispositif traduit une difficulté générale. La protection de l’environnement suppose de réglementer des activités sur un territoire, mais la pollution de l’air, le changement climatique et l’érosion de la biodiversité ont des causes et des effets qui débordent les frontières. Protéger l’environnement consiste à préserver les milieux et à réduire les atteintes qu’ils subissent, tout en arbitrant entre des usages concurrents. L’État dispose pour cela de la loi, de l’administration et de moyens financiers. Comment exerce-t-il cette responsabilité lorsque la connaissance des problèmes, les décisions économiques et leur mise en œuvre se jouent à d’autres échelles ? Les exemples français et états-uniens éclairent d’abord le rôle des pouvoirs nationaux, puis la diversité des initiatives et enfin les conditions de leur coordination.
 
 * * *
 
@@ -44,7 +46,7 @@ En 1648, les traités signés à Münster et à Osnabrück mettent fin à la gue
 
 * * *
 
-La paix de Westphalie repose sur une négociation qui associe notamment l’empereur, des princes et États du Saint-Empire, la France et la Suède. Les traités règlent des questions territoriales, politiques et confessionnelles à l’issue de trois décennies de guerre. Ils constituent un repère dans l’affirmation d’un ordre européen où des autorités politiques négocient la reconnaissance de leurs droits. La guerre entre la France et l’Espagne se poursuit néanmoins jusqu’au traité des Pyrénées, en 1659. La portée d’un règlement dépend des conflits et des parties qu’il couvre. En 1814-1815, le congrès de Vienne illustre une autre forme de diplomatie entre puissances. Le règlement territorial consécutif aux guerres napoléoniennes vise à rétablir un équilibre européen, et la France vaincue participe à la négociation par l’intermédiaire de Talleyrand.
+La paix de Westphalie repose sur une négociation qui associe notamment l’empereur, des princes et États du Saint-Empire, la France et la Suède. À Münster, l’ambassadeur de Venise sert de médiateur entre la France et l’empereur. Les traités règlent des questions territoriales, politiques et confessionnelles à l’issue de trois décennies de guerre. Ils constituent un repère dans l’affirmation d’un ordre européen où des autorités politiques négocient la reconnaissance de leurs droits. La guerre entre la France et l’Espagne se poursuit néanmoins jusqu’au traité des Pyrénées, en 1659. La portée d’un règlement dépend des conflits et des parties qu’il couvre. En 1814-1815, le congrès de Vienne illustre une autre forme de diplomatie entre puissances. Le règlement territorial, arrêté le 9 juin 1815, neuf jours avant Waterloo, vise à rétablir un équilibre européen, et la France vaincue participe à la négociation par l’intermédiaire de Talleyrand.
 
 Les termes de la paix reflètent souvent le rapport de forces issu de la guerre. L’armistice du 11 novembre 1918 suspend les combats entre les Alliés et l’Allemagne sur le front occidental. Le traité de Versailles du 28 juin 1919 fixe ensuite les conditions territoriales et militaires de la paix avec l’Allemagne et le principe des réparations. L’Allemagne prend connaissance d’un texte préparé par les vainqueurs et le signe sous pression. La contestation durable du traité révèle la difficulté de faire accepter dans le temps un règlement fondé sur la contrainte. Le pacte de la Société des Nations, inséré dans le traité, exprime en même temps la volonté de prévenir de nouveaux affrontements par des règles communes.
 
@@ -62,7 +64,7 @@ La consolidation de la paix exige une action prolongée. En 2005, sous le mandat
 
 * * *
 
-**Depuis 1648, le traité et la négociation entre États demeurent des instruments de paix auxquels s’ajoutent la sécurité collective, la médiation et la consolidation sur le terrain.** Les organisations internationales peuvent encadrer la mise en œuvre du règlement et les acteurs locaux contribuent à son acceptation. La durabilité d’une paix dépend à la fois du rapport de forces, de l’accord des parties concernées et de la capacité à faire appliquer les engagements au-delà de l’arrêt des combats.
+**La négociation, la médiation et les traités, déjà employés en 1648, se combinent aujourd’hui avec les mécanismes de sécurité collective et de consolidation de la paix.** Les organisations internationales peuvent encadrer la mise en œuvre du règlement et les acteurs locaux contribuent à son acceptation. La durabilité d’une paix dépend à la fois du rapport de forces, de l’accord des parties concernées et de la capacité à faire appliquer les engagements au-delà de l’arrêt des combats.
 
 ## Étude critique de documents — Espace et océans, outils de la puissance des États
 
@@ -80,7 +82,7 @@ Le groupe aéronaval illustre la projection de puissance dans un autre milieu. L
 
 Ces capacités deviennent des signes de prestige et d’influence. En titrant « RACE FOR THE MOON », *Time* résume un ensemble de programmes scientifiques et techniques en une compétition que ses lecteurs peuvent suivre. L’astronaute américain au premier plan suggère une avance des États-Unis. La composition relève d’une mise en scène de presse. Les réussites soviétiques antérieures éclairent la distance entre cette hiérarchie visuelle et le bilan des deux puissances en décembre 1968. La couverture renseigne ainsi sur la dimension symbolique de la course lunaire dans le contexte de la guerre froide.
 
-Florence Parly s’adresse directement aux équipages et construit le sens politique de leur mission autour de trois objectifs. Il s’agit de protéger les Français et les Européens, de coopérer et de faire rayonner la France. Le futur et l’appel à la confiance du public français accompagnent un départ en mission. Comme la couverture de *Time*, le discours donne une visibilité publique à des capacités techniques. Il le fait au nom du gouvernement et présente les objectifs du déploiement. L’évaluation de ses résultats demanderait de confronter cette déclaration à des informations sur la mission une fois accomplie.
+Florence Parly s’adresse directement aux équipages et construit le sens politique de leur mission autour de trois objectifs. Il s’agit de protéger les Français et les Européens, de coopérer et de faire rayonner la France. Le futur annonce les actions à venir. En assurant aux équipages qu’ils ont « toute la confiance des Français » (l. 9), la ministre cherche à les mobiliser. Comme la couverture de *Time*, le discours donne une visibilité publique à des capacités techniques. Il le fait au nom du gouvernement et présente les objectifs du déploiement. L’évaluation de ses résultats demanderait de confronter cette déclaration à des informations sur la mission une fois accomplie.
 
 * * *
 

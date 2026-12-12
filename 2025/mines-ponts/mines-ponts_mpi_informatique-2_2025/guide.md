@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Les deux joueurs marquent des arêtes du même graphe, mais n'ont pas le même objectif. Positus doit construire un chemin de $s$ à $t$ ; pour Minus, il suffit que chaque chemin possible manque d'au moins une arête à la fin de la partie. Cette différence explique aussi bien le choix des structures de données en C que celui des invariants dans les preuves.
@@ -38,7 +40,7 @@ void gm_init(int n) {
     gm.nm = 0;
     gm.adj_arr = malloc(n * sizeof *gm.adj_arr);
     gm.cmps = malloc(n * sizeof *gm.cmps);
-    for (int u = 0; u < n; ++u) {
+    for (int u = 0; u < n; u = u + 1) {
         gm.adj_arr[u] = NULL;
         gm.cmps[u] = u;
     }
@@ -56,7 +58,7 @@ L'expression `sizeof *gm.adj_arr` mesure ici un pointeur vers un maillon, pas un
 L'ajout en tête est de coût constant. Il faut un maillon pour `v` dans la liste de `u`, et un autre pour `u` dans celle de `v`. On suppose, à la construction du graphe simple, que l'arête à ajouter est nouvelle et que ses extrémités sont distinctes.
 
 ```c
-static void add_arc(int u, int v) {
+void add_arc(int u, int v) {
     link_t *p = malloc(sizeof *p);
     p->node = v;
     p->next = gm.adj_arr[u];
@@ -66,7 +68,7 @@ static void add_arc(int u, int v) {
 void gm_addedge(int u, int v) {
     add_arc(u, v);
     add_arc(v, u);
-    ++gm.nm;
+    gm.nm = gm.nm + 1;
 }
 ```
 
@@ -85,7 +87,7 @@ void gm_addedge(int u, int v) {
 Le pointeur à réécrire est tantôt la tête de liste, tantôt le champ `next` du prédécesseur. Ces deux objets sont de type `link_t *` : on peut prendre leur adresse et traiter les deux cas par la même instruction.
 
 ```c
-static link_t **arc_slot(int u, int v) {
+link_t **arc_slot(int u, int v) {
     link_t **p = &gm.adj_arr[u];
     while (*p != NULL && (*p)->node != v)
         p = &(*p)->next;
@@ -104,7 +106,7 @@ bool gm_remove(int u, int v) {
     *b = y->next;
     free(x);
     free(y);
-    --gm.nm;
+    gm.nm = gm.nm - 1;
     return true;
 }
 ```
@@ -124,14 +126,14 @@ Une racine est son propre parent. On change la variable locale `u`, jamais une c
 
 ```c
 int uf_find(int n, int *A, int u) {
-    (void)n;
+    assert(0 <= u && u < n);
     while (A[u] != u)
         u = A[u];
     return u;
 }
 ```
 
-Le paramètre `n` appartient au prototype mais n'est pas nécessaire pour remonter un chemin valide. La durée est proportionnelle au nombre de liens remontés, à une constante près.
+Le paramètre `n` sert uniquement à vérifier l'indice de départ. La durée est proportionnelle au nombre de liens remontés, à une constante près.
 
 > [!PIEGE]
 > La compression de chemin est une optimisation classique de `find`, mais elle écrirait dans `A`, ce que la question interdit.
@@ -142,7 +144,7 @@ Le paramètre `n` appartient au prototype mais n'est pas nécessaire pour remont
 
 #### Solution
 
-Il faut relier **les racines**. En faisant de l'une la fille de l'autre, on transporte sa classe entière. On ne crée pas de cycle car on ne fait l'affectation que lorsque les deux arbres sont distincts.
+On choisit de relier **les racines**. En faisant de l'une la fille de l'autre, on transporte sa classe entière. Il suffirait aussi de rattacher la racine déplacée à un sommet quelconque de l'autre classe. On ne crée pas de cycle car on ne fait l'affectation que lorsque les deux arbres sont distincts.
 
 ```c
 bool uf_unite(int n, int *A, int u, int v) {
@@ -181,7 +183,7 @@ On réunit les deux classes dans le tableau du jeu. Le résultat booléen n'est 
 
 ```c
 void gm_unite(int u, int v) {
-    (void)uf_unite(gm.n, gm.cmps, u, v);
+    uf_unite(gm.n, gm.cmps, u, v);
 }
 ```
 
@@ -228,7 +230,7 @@ Si Positus a déjà gagné, on refuse de jouer. Sinon on tente la suppression ; 
 ```c
 void play_P(int u, int v) {
     if (has_P_won() || !gm_remove(u, v)) {
-        assert(false && "coup illicite de Positus");
+        assert(false);
         return;
     }
     gm_unite(u, v);
@@ -236,7 +238,7 @@ void play_P(int u, int v) {
 ```
 
 > [!PIEGE]
-> Avec `assert(gm_remove(u, v))`, la suppression elle-même disparaîtrait dans une compilation avec `NDEBUG`. Une opération nécessaire au jeu ne doit pas dépendre de l'activation des assertions.
+> Avec `assert(gm_remove(u, v))`, la suppression elle-même disparaîtrait si les assertions étaient désactivées. Une opération nécessaire au jeu ne doit pas dépendre de l'activation des assertions.
 
 ### Q11
 > [!INDICATION]
@@ -249,7 +251,7 @@ Tous les chemins acquis restent acquis. Le retrait de la liste des coups possibl
 ```c
 void play_M(int u, int v) {
     if (has_P_won() || !gm_remove(u, v)) {
-        assert(false && "coup illicite de Minus");
+        assert(false);
         return;
     }
 }
@@ -285,34 +287,29 @@ GROUP BY tr.TournoiID;
 
 #### Solution
 
-Pour chaque tournoi, `va` compte les matchs gagnés par A et `vb` ceux gagnés par B. Les rôles Positus et Minus n'interviennent pas. On garde le joueur qui a strictement plus de victoires que l'autre. Le sujet ne donnant pas de règle de départage, on n'attribue pas de tournoi gagné en cas d'égalité.
+La sous-requête `tot` compte les matchs de chaque tournoi. On regroupe ensuite les matchs par tournoi et par vainqueur pour compter les victoires de chacun. Comme il y a deux joueurs, un joueur gagne le tournoi si le double de son nombre de victoires dépasse le nombre de matchs. Le sujet ne donnant pas de règle de départage, on n'attribue pas de tournoi gagné en cas d'égalité.
 
 ```sql
-WITH scores AS (
-    SELECT tr.TournoiID, tr.JoueurAID, tr.JoueurBID,
-           SUM(CASE WHEN m.VainqueurID = tr.JoueurAID
-                    THEN 1 ELSE 0 END) AS va,
-           SUM(CASE WHEN m.VainqueurID = tr.JoueurBID
-                    THEN 1 ELSE 0 END) AS vb
-    FROM Tournois AS tr
-    LEFT JOIN Matchs AS m ON m.TournoiID = tr.TournoiID
-    GROUP BY tr.TournoiID, tr.JoueurAID, tr.JoueurBID
-), gagnes AS (
-    SELECT TournoiID,
-           CASE WHEN va > vb THEN JoueurAID ELSE JoueurBID END AS idj
-    FROM scores
-    WHERE va <> vb
-)
 SELECT j.JoueurID, j.NomJ, COUNT(g.TournoiID) AS nb_tournois_gagnes
 FROM Joueurs AS j
-LEFT JOIN gagnes AS g ON g.idj = j.JoueurID
+LEFT JOIN (
+    SELECT m.TournoiID, m.VainqueurID
+    FROM Matchs AS m
+    JOIN (
+        SELECT TournoiID, COUNT(*) AS nb
+        FROM Matchs
+        GROUP BY TournoiID
+    ) AS tot ON tot.TournoiID = m.TournoiID
+    GROUP BY m.TournoiID, m.VainqueurID, tot.nb
+    HAVING 2 * COUNT(*) > tot.nb
+) AS g ON g.VainqueurID = j.JoueurID
 GROUP BY j.JoueurID, j.NomJ;
 ```
 
-Ainsi, les deux victoires d'Alice dans le tournoi du 12 décembre donnent **une** ligne dans `gagnes`. Le joueur qui perd tous ses tournois apparaît quand même dans le résultat final.
+Ainsi, les deux victoires d'Alice dans le tournoi du 12 décembre donnent **une** ligne dans `g`. Le joueur qui perd tous ses tournois apparaît quand même dans le résultat final.
 
 > [!METHODE]
-> Pour contrôler une agrégation en plusieurs étapes, préciser la signification d'une ligne à chacune d'elles : ici « un tournoi et ses scores », puis « un tournoi et son vainqueur », enfin « un joueur et son total ».
+> Pour contrôler une agrégation en plusieurs étapes, préciser la signification d'une ligne à chacune d'elles : ici « un tournoi et son nombre de matchs », puis « un tournoi et son vainqueur », enfin « un joueur et son total ».
 
 ### Q14
 > [!INDICATION]
@@ -320,19 +317,17 @@ Ainsi, les deux victoires d'Alice dans le tournoi du 12 décembre donnent **une*
 
 #### Solution
 
-Chaque match a exactement un Positus. On construit sa ligne en prenant l'identité de A si A était Positus, celle de B sinon. Il ne reste qu'à compter les matchs ainsi attribués à chaque joueur.
+Chaque match a exactement un Positus. On associe à chaque match les identifiants de A et de B. La condition de la jointure gauche retient le joueur A si A était Positus, le joueur B si A était Minus. Elle conserve aussi les joueurs qui n'ont jamais eu ce rôle.
 
 ```sql
-WITH positus AS (
-    SELECT m.MatchID,
-           CASE WHEN m.RoleJoueurA = 'Positus' THEN tr.JoueurAID
-                ELSE tr.JoueurBID END AS idj
-    FROM Matchs AS m
-    JOIN Tournois AS tr ON tr.TournoiID = m.TournoiID
-)
 SELECT j.JoueurID, j.NomJ, COUNT(p.MatchID) AS nb_positus
 FROM Joueurs AS j
-LEFT JOIN positus AS p ON p.idj = j.JoueurID
+LEFT JOIN (
+    SELECT m.MatchID, m.RoleJoueurA, tr.JoueurAID, tr.JoueurBID
+    FROM Matchs AS m
+    JOIN Tournois AS tr ON tr.TournoiID = m.TournoiID
+) AS p ON (p.RoleJoueurA = 'Positus' AND p.JoueurAID = j.JoueurID)
+       OR (p.RoleJoueurA = 'Minus' AND p.JoueurBID = j.JoueurID)
 GROUP BY j.JoueurID, j.NomJ;
 ```
 
@@ -360,7 +355,7 @@ Une victoire de Positus peut l'arrêter avant cette borne. Si elle n'a pas lieu,
 
 #### Solution
 
-Une stratégie spécifie, à chaque historique non terminal où c'est au joueur de jouer, le coup légal qu'il choisit. Pour un ordre et un état de départ fixés, elle est gagnante si, en suivant cette règle, le joueur gagne **pour toute suite de choix légaux de l'adversaire**. Présenter une seule partie victorieuse n'établit donc pas l'existence d'une stratégie gagnante.
+La position précise les arêtes marquées par chacun et le joueur au trait. Une stratégie **sans mémoire** associe un coup légal à chaque position non terminale où ce joueur doit jouer. Deux historiques qui mènent à la même position donnent donc le même choix. Pour un ordre et un état de départ fixés, elle est gagnante si, en suivant cette règle, le joueur gagne **pour toute suite de choix légaux de l'adversaire**. Présenter une seule partie victorieuse n'établit donc pas l'existence d'une stratégie gagnante.
 
 ### Q17
 > [!INDICATION]
@@ -378,9 +373,11 @@ On maintient les propriétés suivantes :
 - les arêtes de Minus sont identiques dans les deux parties ;
 - toutes les arêtes du Positus fictif appartiennent au Positus réel.
 
-Le coup réel de Minus est légal dans la partie fictive, car celle-ci n'a pas davantage d'arêtes marquées. Pour la réponse, si l'arête prescrite est libre en réalité, Positus la joue. Sinon elle n'appartient pas à Minus, donc elle appartient déjà au Positus réel. On enregistre la prise prescrite dans la partie fictive et Positus choisit en réalité n'importe quelle autre arête libre. Cela conserve les deux propriétés.
+Le coup réel de Minus est légal dans la partie fictive, car toute arête marquée fictivement l'est aussi en réalité. Pour la réponse, si l'arête prescrite est libre en réalité, Positus la joue. Sinon elle n'appartient pas à Minus, donc elle appartient déjà au Positus réel. On enregistre la prise prescrite dans la partie fictive et Positus choisit en réalité n'importe quelle autre arête libre. Cela conserve les deux propriétés.
 
-Vérifions le bord de la simulation : si les arêtes réelles s'épuisaient avant la connexion, toutes les arêtes encore libres fictivement seraient déjà des arêtes réelles de Positus. Même en les donnant toutes au Positus fictif, on ne formerait pas de chemin, contrairement à sa stratégie gagnante. Il n'y a donc pas d'échec par manque de coup réel. Au plus tard lorsque la stratégie fictive forme un chemin, l'inclusion assure que ce chemin est réel. **Jouer le premier ne fait pas perdre la garantie de victoire.**
+Vérifions le bord de la simulation : si les arêtes réelles s'épuisaient avant la connexion, toutes les arêtes encore libres fictivement seraient déjà des arêtes réelles de Positus. Même en les donnant toutes au Positus fictif, on ne formerait pas de chemin, contrairement à sa stratégie gagnante. Il n'y a donc pas d'échec par manque de coup réel. Au plus tard lorsque la stratégie fictive forme un chemin, l'inclusion assure que ce chemin est réel.
+
+La simulation peut dépendre des coups passés. Pour en tirer une **stratégie sans mémoire**, considérons toutes les positions réelles accessibles par cette règle contre les divers choix de Minus. À chaque position non terminale de Positus ainsi atteinte, gardons le coup prescrit pour un seul des historiques qui y mènent. Ce coup reste dans l'ensemble considéré, tout comme chaque coup légal de Minus. Peu importe le choix fait ailleurs. Par Q15, on aboutit à une position terminale de cet ensemble, donc à une victoire de Positus. **Jouer le premier ne fait pas perdre la garantie de victoire.**
 
 > [!METHODE]
 > Dans une simulation de stratégie, il faut deux arguments distincts : les coups de l'adversaire peuvent être recopiés, et le gain obtenu dans la simulation se transfère au jeu réel. Ici les deux résultent de la même inclusion.
@@ -418,10 +415,14 @@ Un arbre admet deux opérations complémentaires. Si l'on **retire** une arête,
 
 #### Solution
 
-Soit $\alpha=\{x,y\}$. Le retrait de $\alpha$ coupe $T$ en deux composantes, l'une contenant $x$, l'autre $y$ ; un chemin subsistant entre eux donnerait un cycle dans $T$. Le chemin de $x$ à $y$ dans $T'$ doit passer d'une composante à l'autre. Choisissons une de ses arêtes de traversée $\beta$. Son ajout à la forêt rétablit la connexité sans créer de cycle. On a construit l'arbre
+Soit $\alpha=\{x,y\}$. Le retrait de $\alpha$ coupe $T$ en deux composantes, l'une contenant $x$, l'autre $y$ ; un chemin subsistant entre eux donnerait un cycle dans $T$.
+
+Le chemin de $x$ à $y$ dans $T'$ doit passer d'une composante à l'autre. Choisissons une de ses arêtes de traversée $\beta$. Son ajout à la forêt rétablit la connexité sans créer de cycle. On a construit l'arbre
 $$(T\setminus\{\alpha\})\cup\{\beta\}.$$
 
-Si $\alpha$ n'est pas dans $T'$, l'arête $\beta$ est distincte de $\alpha$ et n'était pas dans $T$ : $\alpha$ était la seule arête de $T$ traversant cette coupe. Si $\alpha$ est dans les deux arbres, la seule solution peut être de la remettre.
+Si $\alpha\notin T'$, l'arête $\beta$ est distincte de $\alpha$ et n'était pas dans $T$. En effet, $\alpha$ était la seule arête de $T$ traversant cette coupe.
+
+Si $\alpha$ est dans les deux arbres, la seule solution peut être de la remettre.
 
 > [!PIEGE]
 > L'ordre des opérations ensemblistes est important si $\beta=\alpha$. Avec $T'=T$, la lecture « unir avec $\{\beta\}$, puis enlever $\alpha$ » donne toujours $T\setminus\{\alpha\}$ et la conclusion demandée est fausse. L'échange général s'entend « enlever, puis ajouter ». En Q22, les coups légaux excluront le cas ambigu.
@@ -438,7 +439,7 @@ Si $\alpha$ n'est pas dans $T'$, l'arête $\beta$ est distincte de $\alpha$ et n
 L'arc `alpha` va du fils `a` à son parent `b`. Après coupure, le côté détaché est l'ensemble des descendants de `a`, y compris `a`. Pour tester l'appartenance d'un sommet à ce côté, on remonte ses parents jusqu'à `a` ou jusqu'à 0. Une arête de traversée a deux résultats de test différents.
 
 ```c
-static bool below(const int *T, int u, int a) {
+bool below(int *T, int u, int a) {
     while (u != 0 && u != a)
         u = T[u];
     return u == a;
@@ -446,18 +447,21 @@ static bool below(const int *T, int u, int a) {
 
 pair_t edge_find(int n, int *T, int *Tprime, pair_t alpha) {
     int a = alpha.first, b = alpha.second;
-    for (int v = 1; v < n; ++v) {
+    for (int v = 1; v < n; v = v + 1) {
         int p = Tprime[v];
-        if ((v == a && p == b) || (v == b && p == a))
-            continue;
-        if (below(T, v, a) != below(T, p, a))
-            return (pair_t){v, p};
+        bool meme_arete = (v == a && p == b) || (v == b && p == a);
+        if (!meme_arete && below(T, v, a) != below(T, p, a)) {
+            pair_t beta;
+            beta.first = v;
+            beta.second = p;
+            return beta;
+        }
     }
     return alpha;
 }
 ```
 
-La boucle privilégie un échange non trivial. Si elle n'en trouve pas, Q19 garantit au moins une traversée dans `Tprime`, qui ne peut alors être que l'arête `alpha` ignorée par le `continue`. Le retour est une **arête**, sans orientation exigée dans le second arbre.
+La boucle privilégie un échange non trivial. Si elle n'en trouve pas, Q19 garantit au moins une traversée dans `Tprime`, qui ne peut alors être que l'arête `alpha` écartée par le test `meme_arete`. Le retour est une **arête**, sans orientation exigée dans le second arbre.
 
 Pour un arbre `T` de hauteur $h$, cette version utilise $O(n(h+1))$ opérations et un espace auxiliaire constant. Si l'on dispose de listes d'enfants, on peut aussi marquer une fois tout le sous-arbre détaché, puis tester chaque traversée en temps constant.
 
@@ -474,14 +478,14 @@ Notons `x` l'extrémité intérieure de `beta`, et `pred` l'extrémité extérie
 
 ```c
 void edge_swap(int n, int *T, pair_t alpha, pair_t beta) {
-    (void)n;
     int a = alpha.first;
+    assert(0 < a && a < n);
     int x = beta.first, pred = beta.second;
     if (!below(T, x, a)) {
         x = beta.second;
         pred = beta.first;
     }
-    for (;;) {
+    while (true) {
         int old = T[x];
         T[x] = pred;
         if (x == a)
@@ -503,7 +507,9 @@ L'écriture dans `T[a]` efface l'ancien rattachement `alpha`. Si `x` valait déj
 
 #### Solution
 
-Notons $\mathcal I_k$ l'invariant du sujet : les deux arbres sur $U$ ont pour intersection exactement $M_k^+$ et leur union évite $M_k^-$. Si le coup de Minus est $\alpha\in T_k$, il n'est pas dans $T'_k$, puisque l'intersection était déjà jouée. L'arbre $T'_k$ fournit une arête $\beta$ traversant la coupe de $T_k-\alpha$.
+Notons $\mathcal I_k$ l'invariant du sujet : les deux arbres sur $U$ ont pour intersection exactement $M_k^+$ et leur union évite $M_k^-$.
+
+Si le coup de Minus est $\alpha\in T_k$, il n'est pas dans $T'_k$, puisque l'intersection était déjà jouée. L'arbre $T'_k$ fournit une arête $\beta$ traversant la coupe de $T_k-\alpha$.
 
 Vérifions **la légalité** de la réponse avant de vérifier l'invariant. L'arête $\beta$ est dans $T'_k$, donc évitée par les anciens coups de Minus. Elle est distincte de $\alpha$, et hors de $T_k$, car aucune autre arête de $T_k$ ne traverse cette coupe. Elle n'est donc pas non plus un ancien coup de Positus.
 
@@ -519,7 +525,9 @@ C'est un arbre par Q19. Les anciennes arêtes communes restent communes, et $\be
 
 Puisque la partie est en cours, toute la première arborescence ne peut être commune aux deux témoins : Positus posséderait alors déjà un chemin entre $s$ et $t$. Les arbres ayant la même taille, on peut choisir $\alpha\in T_k\setminus T'_k$.
 
-Faisons le calcul de Q22 avec $\alpha$ comme **coup supposé** de Minus. Il produit une arête $\beta\in T'_k\setminus T_k$. Le vrai coup de Minus est hors des deux arbres, donc n'a pas pris $\beta$. Positus peut marquer $\beta$ et remplacer $\alpha$ par $\beta$ dans le premier arbre. Rien n'oblige à marquer $\alpha$ dans le jeu réel : elle cesse seulement d'être utilisée par le certificat. L'intersection contient exactement une nouvelle arête de Positus, et ni l'ancien ni le nouveau marquage de Minus n'atteint l'union. C'est $\mathcal I_{k+1}$.
+Faisons le calcul de Q22 avec $\alpha$ comme **coup supposé** de Minus. Il produit une arête $\beta\in T'_k\setminus T_k$. Le vrai coup de Minus est hors des deux arbres, donc n'a pas pris $\beta$.
+
+Positus peut marquer $\beta$ et remplacer $\alpha$ par $\beta$ dans le premier arbre. Rien n'oblige à marquer $\alpha$ dans le jeu réel : elle cesse seulement d'être utilisée par le certificat. L'intersection contient exactement une nouvelle arête de Positus, et ni l'ancien ni le nouveau marquage de Minus n'atteint l'union. C'est $\mathcal I_{k+1}$.
 
 ### Q24
 > [!INDICATION]
@@ -527,7 +535,9 @@ Faisons le calcul de Q22 avec $\alpha$ comme **coup supposé** de Minus. Il prod
 
 #### Solution
 
-Fixons des témoins de $\mathcal I_{k_0}$. Un coup de Minus dans le premier arbre est traité par Q22 ; un coup dans le second est traité par la même construction en permutant les arbres. Un coup extérieur aux deux relève de Q23. Il n'existe pas de coup légal dans l'intersection, déjà marquée. Tant que la partie n'est pas gagnée par Positus, on dispose ainsi d'une réponse légale et de deux nouveaux témoins sur le même $U$.
+Fixons des témoins de $\mathcal I_{k_0}$. Après $k$ réponses, chaque arbre contient $|U|-1-k$ arêtes hors de l'autre. Elles sont toutes libres. Si Positus n'a pas gagné, les arbres ne sont pas confondus et Minus dispose donc encore d'un coup.
+
+Un coup de Minus dans le premier arbre est traité par Q22 ; un coup dans le second est traité par la même construction en permutant les arbres. Un coup extérieur aux deux relève de Q23. Il n'existe pas de coup légal dans l'intersection, déjà marquée. Tant que la partie n'est pas gagnée par Positus, on dispose ainsi d'une réponse légale et de deux nouveaux témoins sur le même $U$.
 
 L'intersection a initialement $k_0$ arêtes. À chaque réponse, elle en gagne exactement une. Or un arbre sur $U$ n'en contient que $|U|-1$. Quand l'intersection a cette taille, elle est égale aux deux arbres, donc elle relie $s$ à $t$. La connexion a pu se produire avant, mais ne peut se produire plus tard. **Depuis la position donnée, Positus force la victoire en au plus $|U|-1-k_0$ réponses.**
 
@@ -569,7 +579,9 @@ On pose $\widetilde T'=T'$. Le bilan des deux arêtes modifiées suffit : $\alph
 Choisissons $e\in L_1$ tel que $C(T',e)$ contienne $\alpha_2$. Le cycle est bien défini : les arêtes de $L_1$ sont la source inutilisée et des arêtes de $T$ dont aucune n'est dans $T'$.
 
 - Si $e=\alpha_0$, le deuxième arbre peut directement absorber l'arête inutilisée en abandonnant $\alpha_2$. Le premier arbre ne change pas.
-- Si $e\ne\alpha_0$, alors $e$ est utilisée dans $T$ seulement. Puisqu'elle est sur $C(T,\alpha_0)$, on peut la retirer de $T$ en y insérant $\alpha_0$. Elle est maintenant libre. On l'insère dans $T'$ à la place de $\alpha_2$, puisque $\alpha_2$ est sur $C(T',e)$.
+- Si $e\ne\alpha_0$, alors $e$ est utilisée dans $T$ seulement. Puisqu'elle est sur $C(T,\alpha_0)$, on peut la retirer de $T$ en y insérant $\alpha_0$. Elle est maintenant libre.
+
+  On l'insère dans $T'$ à la place de $\alpha_2$, puisque $\alpha_2$ est sur $C(T',e)$.
 
 Chaque remplacement laisse un arbre couvrant. Dans le deuxième cas, l'arête intermédiaire $e$ est toujours utilisée une seule fois, mais par l'autre arbre. Dans les deux cas $\alpha_0$ n'est plus libre et $\alpha_2$ n'est plus commune, sans nouvelle arête commune. **L'amélioration vaut encore une unité.**
 
@@ -582,13 +594,19 @@ Chaque remplacement laisse un arbre couvrant. Dans le deuxième cas, l'arête in
 
 #### Solution
 
-**Lecture de la récurrence.** Notons $D_A(e)$ le chemin dans l'arbre $A$ entre les extrémités de $e$. Lorsque $e\notin A$, le cycle fondamental est $\{e\}\cup D_A(e)$. Lorsque $e\in A$, le chemin est réduit à $e$ et l'on n'ajoute rien. Ainsi l'opération de développement d'un ensemble $L$ dans $A$ s'écrit sans ambiguïté
+**Lecture de la récurrence.** Notons $D_A(e)$ le chemin dans l'arbre $A$ entre les extrémités de $e$. Lorsque $e\notin A$, le cycle fondamental est $\{e\}\cup D_A(e)$.
+
+Lorsque $e\in A$, le chemin est réduit à $e$ et l'on n'ajoute rien. Ainsi l'opération de développement d'un ensemble $L$ dans $A$ s'écrit sans ambiguïté
 $$L\longmapsto L\cup\bigcup_{e\in L\setminus A} C(A,e).$$
 On alterne les arbres $T,T'$. Cette écriture garde les arêtes des anciens niveaux, y compris celles qui appartiennent déjà à l'arbre que l'on consulte.
 
-**Si l'on rencontre une arête commune.** Pour préparer les échanges, utilisons un graphe auxiliaire. Ses sommets sont les arêtes de $\widehat G$. Il y a un pas $e\to f$, étiqueté $A$, lorsque $e\notin A$ et $f\in D_A(e)$. Un tel pas signifie : « dans l'arbre initial $A$, il serait permis d'insérer $e$ en retirant $f$ ». Les nouvelles arêtes de chaque niveau sont obtenues par de tels pas ; une arête commune rencontrée est donc accessible depuis $\alpha_0$.
+**Si l'on rencontre une arête commune.** Pour préparer les échanges, utilisons un graphe auxiliaire. Ses sommets sont les arêtes de $\widehat G$. Il y a un pas $e\to f$, étiqueté $A$, lorsque $e\notin A$ et $f\in D_A(e)$.
 
-Choisissons un chemin **le plus court possible** depuis $e_0=\alpha_0$ vers une arête commune, et notons-le $e_0,e_1,\ldots,e_p$. Les $e_i$ sont distinctes. Pour $0<i<p$, l'arête $e_i$ appartient à un arbre, puisqu'on l'y a découverte, et pas aux deux, sinon on se serait arrêté plus tôt. Notons $A_i$ l'arbre qui étiquette le pas vers $e_i$.
+Un tel pas signifie : « dans l'arbre initial $A$, il serait permis d'insérer $e$ en retirant $f$ ». Les nouvelles arêtes de chaque niveau sont obtenues par de tels pas ; une arête commune rencontrée est donc accessible depuis $\alpha_0$.
+
+Choisissons un chemin **le plus court possible** depuis $e_0=\alpha_0$ vers une arête commune, et notons-le $e_0,e_1,\ldots,e_p$. Les $e_i$ sont distinctes.
+
+Pour $0<i<p$, l'arête $e_i$ appartient à un arbre, puisqu'on l'y a découverte, et pas aux deux, sinon on se serait arrêté plus tôt. Notons $A_i$ l'arbre qui étiquette le pas vers $e_i$.
 
 Dans $A_i$ il est prévu de retirer $e_i$ et d'insérer $e_{i-1}$. Exécutons ces opérations **en commençant par la fin du chemin**. Voici pourquoi elles restent valables :
 
@@ -608,7 +626,7 @@ Au bilan, $e_0$ entre dans un arbre. Chaque arête interne passe de l'arbre où 
 > Partir du couple éloigné qui omet l'arête distinguée. Lequel des deux cas de Q28 est compatible avec la minimalité ?
 
 > [!INDICATION]
-> Sur les sommets touchés par la limite stationnaire, essayer de remplacer chaque arête d'un chemin par le chemin de même extrémités dans le premier arbre, puis dans le second.
+> Sur les sommets touchés par la limite stationnaire, essayer de remplacer chaque arête d'un chemin par le chemin reliant les mêmes extrémités dans le premier arbre, puis dans le second.
 
 #### Solution
 
@@ -616,7 +634,9 @@ Prenons un couple éloigné $T,T'$ qui omet $e_*=\{s,t\}$, comme le permet la d�
 
 Soit $U$ l'ensemble des extrémités de ses arêtes. Le graphe $(U,\Omega(e_*))$ est connexe : on a commencé avec $e_*$, puis chaque développement a ajouté des chemins dont les extrémités étaient déjà dans le graphe. En particulier $s,t\in U$.
 
-Fixons $A=T$. Pour aller d'un sommet de $U$ à un autre, choisissons un chemin dans $\Omega(e_*)$. Pour chaque arête $e$ de ce chemin, la fermeture de la limite garantit que $D_A(e)$ est encore dans $\Omega(e_*)$. En concaténant ces chemins, on obtient une marche n'empruntant que des arêtes de $A\cap\Omega(e_*)$. Ainsi cette restriction relie tous les sommets de $U$. Comme elle est sans cycle, **c'est un arbre couvrant de $U$**. Le même raisonnement fonctionne pour $A=T'$.
+Fixons $A=T$. Pour aller d'un sommet de $U$ à un autre, choisissons un chemin dans $\Omega(e_*)$. Pour chaque arête $e$ de ce chemin, la fermeture de la limite garantit que $D_A(e)$ est encore dans $\Omega(e_*)$.
+
+En concaténant ces chemins, on obtient une marche n'empruntant que des arêtes de $A\cap\Omega(e_*)$. Ainsi cette restriction relie tous les sommets de $U$. Comme elle est sans cycle, **c'est un arbre couvrant de $U$**. Le même raisonnement fonctionne pour $A=T'$.
 
 Ces deux arbres n'ont aucune arête commune et, le couple de départ omettant $e_*$, ils n'ont pas besoin de l'arête ajoutée. Le graphe induit par $U$ dans $G$ contient bien toutes leurs arêtes ; il peut naturellement en contenir d'autres. À l'instant initial, il n'y a pas de marques à éviter. **On a démontré $\mathcal I_0$ sur $G$, et a fortiori sur $\widehat G$.**
 
@@ -643,9 +663,19 @@ Avec les listes d'adjacence, chaque sommet est enfilé une fois et chaque arc ex
 
 #### Solution
 
-On utilise un même ensemble ambiant $F$ pour tous les comptages : c'est $E$ pour une recherche sur $G$, et $\widehat E$ pour la recherche sur $\widehat G$. Ici $U$ désigne les **sommets** incidents aux arêtes de $P$. Écrivons $\rho$ pour le nombre de composantes de $(U,P)$ et $r=n_U-\rho$.
+Le texte du § 3.2 emploie $E$ dans les définitions de $P$, de $c$ et de $\widetilde c_1$, alors que les couples éloignés sont définis sur $\widehat G$. On prend pour les trois définitions le même ensemble d'arêtes que pour les arbres, soit $F=\widehat E$.
 
-**Comptage pour le couple fixé.** Chaque arête de $P$ appartient à au moins un ensemble stationnaire $\Omega$. Le chemin de $T$ entre ses extrémités est donc dans $P$, et de même pour $T'$. Prenons deux sommets d'une même composante de $(U,P)$ : le remplacement de chaque arête d'un chemin joignant ces sommets par son chemin dans $T$ prouve qu'ils sont reliés dans $T\cap P$. Dans une composante de $v$ sommets, la restriction de $T$ est donc un arbre de $v-1$ arêtes. En sommant sur les composantes, $T\cap P$ compte $r$ arêtes. C'est également le nombre d'arêtes de $T'\cap P$.
+L'inclusion de l'arête ajoutée est indispensable. Prenons le graphe complet sur $s,t,a,b,z$ privé de $st$ et de $ab$. Les deux chemins $s-a-z-b-t$ et $b-s-z-t-a$ sont des arbres disjoints qui couvrent ses huit arêtes.
+
+Ils sont donc éloignés aussi dans le graphe augmenté. Si l'on partait des seules arêtes inutilisées de $E$, on trouverait $P$ vide, alors que $st$ est principale puisqu'ils l'omettent.
+
+Ici $U$ désigne les **sommets** incidents aux arêtes de $P$. Écrivons $\rho$ pour le nombre de composantes de $(U,P)$ et $r=n_U-\rho$.
+
+**Comptage pour le couple fixé.** Chaque arête de $P$ appartient à au moins un ensemble stationnaire $\Omega$. Le chemin de $T$ entre ses extrémités est donc dans $P$, et de même pour $T'$.
+
+Prenons deux sommets d'une même composante de $(U,P)$ : le remplacement de chaque arête d'un chemin joignant ces sommets par son chemin dans $T$ prouve qu'ils sont reliés dans $T\cap P$.
+
+Dans une composante de $v$ sommets, la restriction de $T$ est donc un arbre de $v-1$ arêtes. En sommant sur les composantes, $T\cap P$ compte $r$ arêtes. C'est également le nombre d'arêtes de $T'\cap P$.
 
 Aucun $\Omega$ ne contient d'arête commune : les $2r$ arêtes ainsi comptées sont distinctes. Par ailleurs toute arête hors des deux arbres est dans $P$, puisqu'elle est la source de sa propre suite. En retranchant des $m_P$ arêtes de $P$ celles couvertes par les arbres, on obtient
 $$c=m_P-2r.$$
@@ -671,7 +701,9 @@ Les deux extrémités étant égales, les inégalités sont des égalités.
 
 **Arête principale $\Rightarrow$ appartenance à $P$.** Par définition, il existe un couple éloigné qui omet l'arête principale considérée. Or, pour ce couple, Q31 dit que les $c$ arêtes omises sont déjà toutes comptées dans $P$. L'arête considérée est donc dans $P$.
 
-**Appartenance à $P$ $\Rightarrow$ arête principale.** Soit $f\in P$. Elle a été atteinte depuis une source $\alpha_0$ inutilisée par le couple éloigné de départ. Si elle est elle-même inutilisée, il n'y a rien à faire. Sinon prenons un plus court chemin du graphe d'échanges allant de $\alpha_0$ à $f$. Tous les pas issus de $\Omega(\alpha_0)$ y restent, par fermeture sous les chemins des deux arbres. Aucune arête de ce chemin n'est donc commune.
+**Appartenance à $P$ $\Rightarrow$ arête principale.** Soit $f\in P$. Elle a été atteinte depuis une source $\alpha_0$ inutilisée par le couple éloigné de départ. Si elle est elle-même inutilisée, il n'y a rien à faire.
+
+Sinon prenons un plus court chemin du graphe d'échanges allant de $\alpha_0$ à $f$. Tous les pas issus de $\Omega(\alpha_0)$ y restent, par fermeture sous les chemins des deux arbres. Aucune arête de ce chemin n'est donc commune.
 
 Rejouons la construction à rebours de Q28. La validité des échanges tenait à l'absence de raccourci, pas au caractère commun de l'arête d'arrivée. Seul le **bilan final** change : $f$, utilisée une fois, n'est plus utilisée ; $\alpha_0$, utilisée zéro fois, l'est maintenant une fois. Toutes les arêtes intermédiaires ont seulement changé d'arbre. Ainsi $\vartheta$ est restée minimale et le nouveau couple omet $f$. C'est exactement ce que signifie « $f$ est principale ».
 
@@ -710,12 +742,40 @@ Les marques de visite sont ici celles d'un parcours informatique ; ce ne sont pa
 **Passage à une stratégie effective.** Tester l'appartenance de $e_*=\{s,t\}$ à $P$.
 
 - Si le test réussit et que $e_*$ n'est pas libre dans le couple final, utiliser le chemin d'échanges de Q32 pour la libérer sans perdre l'optimalité.
-- Depuis cette source libre, calculer $\Omega(e_*)$. Garder, dans chaque arbre, les arêtes de cet ensemble : Q29 donne deux arbres disjoints sur des sommets contenant $s,t$, sans utiliser l'arête artificielle.
+- Une fois cette arête libre, calculer $\Omega(e_*)$. Garder, dans chaque arbre, les arêtes de cet ensemble : Q29 donne deux arbres disjoints sur des sommets contenant $s,t$, sans utiliser l'arête artificielle.
 - Sur le plateau réel, si Minus prend une arête d'un témoin, trouver la traversée de la coupe dans l'autre arbre, la marquer et mettre le premier arbre à jour. Si Minus joue à l'extérieur, appliquer la réponse à une coupure supposée comme en Q23. Q24 prouve la victoire en second ; Q17 donne aussi une stratégie en premier.
 
 Il faut distinguer ce résultat du cas où l'on aurait seulement trouvé deux arbres disjoints **dans le graphe augmenté**, sans pouvoir se passer de $e_*$. Ce certificat suffit pour jouer Positus **en premier** par Q25.
 
-Enfin, le test de Q29 est présenté comme **suffisant**. Par exemple, prenons pour $G$ le graphe complet sur $s,t,a,b$ privé de $st$. Son augmenté a six arêtes, partitionnées en deux arbres, les chemins $s-a-t-b$ et $t-s-b-a$. Tout couple éloigné y est disjoint et utilise les six arêtes : il n'y a aucune arête principale. Pourtant Positus gagne en premier sur $G$ en prenant $ab$, puis en partageant les deux paires comme en Q18. Il serait donc incorrect d'annoncer automatiquement Minus gagnant si le test échoue. Pour obtenir un choix gagnant dans **toute** instance à ordre de jeu imposé, une solution générale, potentiellement coûteuse, reste la remontée de l'arbre des parties de Q18 : on conserve à chaque nœud gagnant le coup menant à un fils gagnant pour le joueur au trait.
+**Si $e_*\notin P$, comment faire gagner Minus lorsqu'il commence ?** On va remplacer les liaisons à l'intérieur des composantes de $(U,P)$ par des chemins fixes. L'objectif est de conserver une forêt contenant ces chemins, les arêtes de Positus extérieures à $P$ et l'arête ajoutée $e_*$.
+
+Posons $D=T\cap P$. Par Q31, dans chaque composante de $(U,P)$, les arêtes de $D$ relient exactement les mêmes sommets que celles de $T'\cap P$.
+
+On peut donc remplacer dans $T'$ toutes ses arêtes de $P$ par $D$. On conserve la connexité et le nombre d'arêtes, donc un arbre. Les deux arbres ainsi obtenus contiennent tous deux $D$ et couvrent ensemble toutes les arêtes hors de $P$ puisque chaque arête omise est dans $P$.
+
+On garde les liens de $D$ dans les deux arbres, même si Minus les joue sur le plateau. Ces liens fictifs permettent de remplacer toute arête de $P$ par un chemin de mêmes extrémités. Il suffit donc de surveiller les coups de Positus **hors** de $P$.
+
+Faisons comme si Positus venait de prendre $e_*$ dans le graphe augmenté. La réponse de Minus sera son premier coup réel. Après chaque réponse, les deux arbres, devenus éventuellement des forêts, doivent couvrir ensemble toutes les arêtes encore libres hors de $P$ et contenir chacun l'ensemble
+$$H=D\cup\{e_*\}\cup(M^+\setminus P),$$
+où $M^+$ désigne les coups réels de Positus. Les arêtes de Minus hors de $P$ sont retirées des deux forêts.
+
+1. Si Positus joue hors de $P$, son arête est déjà dans au moins une forêt. C'est vrai dès le coup fictif puisque $e_*\notin P$. Cette forêt contient donc tout le nouvel ensemble $H$, qui reste sans cycle. Un coup dans $P$ laisse $H$ inchangé.
+2. Si l'arête jouée hors de $P$ manque à l'autre forêt, on l'y ajoute. Si un cycle apparaît, il contient une arête hors de $H$. Elle est libre, car les seules arêtes de $P$ présentes sont celles de $D$, et aucun ancien coup de Minus hors de $P$ n'est présent. Minus prend cette arête.
+3. S'il n'y a aucun cycle à briser, Minus joue une arête libre quelconque, s'il en reste. Dans les deux cas, il retire des deux forêts l'arête qu'il vient de prendre si elle est hors de $P$. Il a ainsi rétabli les propriétés requises.
+
+Même juste après un coup de Positus, $H$ est sans cycle. Supposons qu'il existe un chemin gagnant réel. Remplaçons chaque arête de $P$ de ce chemin par son chemin dans $D$.
+
+On obtient dans $H$ une marche de $s$ à $t$ évitant $e_*$. On pourrait en extraire un chemin simple qui, avec $e_*$, formerait un cycle. La connexion est donc impossible et **Minus gagne par épuisement des arêtes**.
+
+Comme en Q17, on peut fixer une seule réponse par position accessible pour obtenir une stratégie sans mémoire.
+
+**Si Positus commence**, l'échec du test ne suffit pas à désigner le vainqueur. Sur le chemin $s-a-t$ de Q18, Minus gagne même en second. Dans le triangle obtenu par ajout de $st$, deux arbres éloignés couvrent les trois arêtes, donc aucune n'est principale.
+
+Prenons maintenant pour $G$ le graphe complet sur $s,t,a,b$ privé de $st$. Le graphe augmenté a six arêtes, partitionnées en deux arbres, les chemins $s-a-t-b$ et $t-s-b-a$. Tout couple éloigné y est disjoint et utilise les six arêtes : il n'y a aucune arête principale.
+
+Pourtant Positus gagne en premier sur $G$ en prenant $ab$, puis en partageant les deux paires comme en Q18.
+
+Pour obtenir un choix gagnant dans **toute** instance à ordre de jeu imposé, une solution générale, potentiellement coûteuse, reste la remontée de l'arbre des parties de Q18 : dans chaque position gagnante du joueur au trait, on conserve un coup qui lui assure la victoire.
 
 ## Bilan
 

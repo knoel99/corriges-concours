@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Le centre aquatique Balsan’éo, inauguré à Châteauroux, sert de support à l’épreuve de 2I2D. L’étude demande de lire un dossier technique, de transformer ses données en grandeurs calculables et de comparer chaque résultat au critère de conformité qui lui correspond.
@@ -295,7 +297,7 @@ Chaque débit manquant sur le DR3 est la somme des débits des branches reliées
 
 #### Solution
 
-Le DT2, exigence 1.6.2, demande un débit compris entre 20 000 et 25 000 L·s⁻¹. On multiplie le débit horaire de chaque courant par 1 000 pour le convertir en litres, puis on le divise par 3 600.
+Le DT2, exigence 1.6.2, demande un débit compris entre 20 000 et 25 000 L·s⁻¹. Les 80 000 m³·h⁻¹ de chaque courant correspondent à 80 000 000 L·h⁻¹. On divise ce débit par 3 600 pour l’exprimer en litres par seconde.
 
 $$Q_{\mathrm{CTA}}\simeq22\,222\ \mathrm{L\,s^{-1}}$$
 
@@ -362,7 +364,7 @@ Pour chaque poste, on divise la consommation annuelle, convertie en litres, par 
 **Entourer C** sur le DR4, puisque le ratio est compris entre 80 et 100 L par baigneur. La consommation est inférieure à 100 L par baigneur. **L’exigence 1.5.3 du DT2 est respectée.**
 
 > [!METHODE]
-> On retrouve le total en divisant par la fréquentation les 22 322 m³ obtenus en additionnant les cinq postes retenus. Cette vérification permet de limiter l’effet des arrondis effectués poste par poste.
+> Les cinq postes retenus totalisent 22 322 m³, soit 22 322 000 L. En divisant ce volume en litres par 245 000, on retrouve 91,11 L par baigneur. Cette vérification permet de limiter l’effet des arrondis effectués poste par poste.
 
 ### Q5.2
 
@@ -380,10 +382,10 @@ $$Q_c=\frac{m_{\mathrm{chlore}}}{V_{\text{renouvelé}}}$$
 
 $$\boxed{Q_c\simeq0{,}238\ \mathrm{mg\,L^{-1}}}$$
 
-Cette valeur dépasse 0,2 mg·L⁻¹. **L’exigence 1.5.2 du DT2 est respectée.**
+Pour la comparaison demandée, on assimile la teneur en chlore à la dose moyenne apportée par litre d’eau renouvelée. Cette valeur dépasse 0,2 mg·L⁻¹. **L’exigence 1.5.2 du DT2 est respectée dans ce modèle.**
 
 > [!METHODE]
-> Un kilogramme correspond à un million de milligrammes et un mètre cube à mille litres. Le calcul donne la masse de chlore gazeux utilisée par litre d’eau renouvelée, la grandeur que demande le DT2.
+> Un kilogramme correspond à un million de milligrammes et un mètre cube à mille litres. Le calcul donne la masse de chlore gazeux utilisée par litre d’eau renouvelée. Ces seules données ne permettent pas de connaître la teneur résiduelle dans le bassin.
 
 ## Partie spécifique — Architecture et construction (8 points)
 

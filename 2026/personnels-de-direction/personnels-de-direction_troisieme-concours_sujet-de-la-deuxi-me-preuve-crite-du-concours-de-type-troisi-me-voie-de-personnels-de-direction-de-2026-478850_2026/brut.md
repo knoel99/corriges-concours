@@ -1,12 +1,14 @@
-# Personnels de direction Troisième concours — sujet de la deuxi me preuve crite du concours de type troisi me voie de personnels de direction de 2026 478850 2026 · Corrigé
+# Personnels de direction, troisième concours 2026 — Deuxième épreuve écrite d’admissibilité (note de synthèse) · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 **Problématique** : Comment construire au collège un parcours d’orientation qui réduise le poids des déterminismes et permette à chaque élève de faire des choix éclairés et révisables ?
 
-Dans notre collège rural de 600 élèves, qui accueille des publics socialement divers, le taux d’orientation en seconde générale et technologique (GT) baisse depuis deux ans et se situe en deçà de la moyenne nationale. Les décisions en ce sens sont inférieures de plus de 15 % aux vœux des familles. En voie professionnelle, les spécialités choisies sont fortement différenciées selon le sexe. Notre réunion doit éclairer ces constats et définir les objectifs de l’accompagnement.
+Dans notre collège rural de 600 élèves, qui accueille des publics socialement divers, le taux d’orientation en seconde générale et technologique (GT) baisse depuis deux ans et se situe nettement en deçà de la moyenne nationale. Les décisions en ce sens sont inférieures de plus de 15 % aux vœux des familles. En voie professionnelle, les spécialités choisies sont fortement différenciées selon le sexe. Notre réunion doit éclairer ces constats et définir les objectifs de l’accompagnement.
 
 * * *
 
@@ -24,4 +26,4 @@ L’équipe de direction pilotera un diagnostic par cohorte de troisième, en ra
 
 Le diagnostic et les objectifs seront soumis à la communauté éducative. Le suivi des écarts entre vœux et décisions, de la mixité des spécialités et des poursuites d’études permettra d’ajuster le projet et d’élargir les choix accessibles à chaque élève.
 
-*(524 mots)*
+*(525 mots)*

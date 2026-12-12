@@ -4,11 +4,15 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 **Présentation du sujet**
 
 Le candidat dispose de 3 h 30 pour traiter l’un des deux sujets et en indique le numéro sur la copie. Pour le sujet choisi, il rédige une synthèse en anglais d’environ 500 mots (16 points) et traduit en français le passage demandé (4 points).
 
 **Sujet 1 — Expression et construction de soi**
+
+**Partie 1 — Synthèse du dossier, en anglais**
 
 **Problématique** : How do the three documents portray women’s claims to a place of their own in American society?
 
@@ -16,7 +20,7 @@ At a railway station, around a lunch table and in a room where a flag is being s
 
 * * *
 
-In *Day*, the narrative follows Isabel’s thoughts as she takes her time on her way to the office. The opening “should” suggests that she has a duty to be there, while “merely” makes it sound as though the delay requires an excuse. The station itself seems to expect travellers to keep moving, and its lack of benches or a waiting room makes it hard to pause between work and home. Mosler frames the collective work of four women inside a home, between a fireplace and a window. The size and central position of the flag give their work public significance. The family table in *Long Island* is also a domestic setting where public issues are at stake. In the middle of a conversation about the war, Enzo signals to Eilis to stop speaking.
+In *Day*, the narrative follows Isabel’s thoughts as she takes her time on her way to the office. The opening “should” suggests that she has a duty to be there, while “merely” makes it sound as though the delay requires an excuse. The station itself seems to expect travellers to keep moving, and its lack of benches or a waiting room makes it hard to pause between work and home. Mosler frames the collective work of four women inside a home, between a fireplace and a window. The size and central position of the flag give their work public significance. The family table in *Long Island* is also a domestic setting where public issues are at stake. During a discussion about protests against the Vietnam War, Enzo signals to Eilis to stop speaking.
 
 * * *
 
@@ -32,7 +36,7 @@ Across the dossier, women contribute to collective life and question what it ask
 
 *(501 mots)*
 
-**Traduction — document A, lignes 1 à 7**
+**Partie 2 — Traduction en français (document A, lignes 1 à 7)**
 
 Isabel devrait être au bureau. Elle est en chemin. Elle met simplement un peu plus de temps à s’y rendre depuis Grand Central.
 
@@ -41,6 +45,8 @@ Jusqu’à ce matin, elle n’avait jamais traversé le hall de Grand Central sa
 * * *
 
 **Sujet 2 — Voyages, territoires, frontières**
+
+**Partie 1 — Synthèse du dossier, en anglais**
 
 **Problématique** : How do the three documents portray industrialisation as a force that changes where and how people live and work?
 
@@ -52,7 +58,7 @@ The same building material conveys very different experiences of industrial work
 
 * * *
 
-Industrial growth also reorganises the space between home and work. Howard’s middle panel, “To-day”, separates suburban living from work in the smoke. The caption presents a partial improvement, with a different setting for the home and continued exposure at work. In Coe’s account, the Cadbury brothers move production out of Birmingham in 1879, and workers initially come from miles around by rail. The narrative links the difficulty of sustaining that arrangement to the growth of the workforce from two hundred to more than two and a half thousand by the end of the century. Where Coketown subjects the whole town to the rhythm of work, Coe and Howard draw attention to the journeys created when employment and home are separated.
+Industrial growth also reorganises the space between home and work. Howard’s middle panel, “To-day”, separates suburban living from work in the smoke. The caption presents a partial improvement, with a different setting for the home and continued exposure at work. In 1879, Coe explains, John Cadbury’s sons decide to move production out of Birmingham. Workers initially come from miles around by rail. The narrative links the difficulty of sustaining that arrangement to the growth of the workforce from two hundred to more than two and a half thousand by the end of the century. Where Coketown subjects the whole town to the rhythm of work, Coe and Howard draw attention to the journeys created when employment and home are separated.
 
 * * *
 
@@ -64,7 +70,7 @@ Together, the documents show that industrialisation reshapes daily routines as w
 
 *(497 mots)*
 
-**Traduction — document A, lignes 11 à 17**
+**Partie 2 — Traduction en français (document A, lignes 11 à 17)**
 
 Au départ, l’usine était petite. Un bâtiment de briques rouges sans étage, inondé de lumière sur trois côtés par de grandes fenêtres qui donnaient sur les espaces verts alentour. À côté de l’usine, on avait aménagé des terrains de sport, des jardins et une aire de jeux pour enfants. De là, le centre-ville semblait lointain. L’endroit se présentait comme un village, et l’on s’y sentait comme dans un village. Les ouvriers devaient venir de plusieurs kilomètres à la ronde. Ils arrivaient à la gare qui, à l’époque, s’appelait encore Stirchley Street.
 

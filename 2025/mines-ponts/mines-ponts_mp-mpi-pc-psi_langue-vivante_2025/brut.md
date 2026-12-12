@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Le candidat compose en **1 h 30**, sans document ni appareil, dans la seule langue indiquée à l’inscription. Pour chacune des six langues, le sujet comporte une question de compréhension sur 4 points, une question de réflexion personnelle sur 8 points et un thème sur 8 points. Les réponses d’expression écrite doivent compter respectivement **72 à 88 mots** et **162 à 198 mots**. Le thème est traduit sans son titre ni sa référence.
@@ -12,12 +14,12 @@ Le candidat compose en **1 h 30**, sans document ni appareil, dans la seule lang
 
 **Expression écrite**
 
-**Problématique** : qu’est-ce qui attire le jeune public à la foire du livre de Leipzig, et qu’apporte aujourd’hui la lecture d’un livre ?
+**Problématique** : comment expliquer la hausse de fréquentation de la foire du livre de Leipzig par rapport à l’année précédente, et qu’apporte aujourd’hui la lecture d’un livre ?
 
 ### Q1
 #### Solution
 
-Die Messe zog besonders viele Jugendliche und junge Erwachsene an. Wer auf TikTok mit anderen über Bücher sprach, konnte in Leipzig Gleichgesinnte und die eigenen Lieblingsautoren treffen. Vor allem lockten die New-Adult-Romane: Ihre Geschichten über das Erwachsenwerden und die erste große Liebe treffen den Geschmack dieses Publikums. Mit ihren aufwendig gestalteten Buchschnitten sind sie zudem begehrte Sammlerstücke. Die Verlage brachten eigens für die Messe Sonderausgaben heraus. Auch Fans von Mangas und Comics fanden in den Hallen etwas für sich.
+Die Lesebegeisterung junger Menschen könnte den Besucherzuwachs gegenüber dem Vorjahr erklären. Wer auf TikTok mit anderen über Bücher sprach, konnte in Leipzig Gleichgesinnte und die eigenen Lieblingsautoren treffen. Vor allem lockten die New-Adult-Romane: Ihre Geschichten über das Erwachsenwerden und die große Liebe treffen den Geschmack dieses Publikums. Mit ihren aufwendig gestalteten Buchschnitten sind sie zudem begehrte Sammlerstücke. Die Verlage brachten eigens für die Messe Sonderausgaben heraus. Auch Fans von Mangas und Comics fanden in den Hallen etwas für sich.
 
 *(79 Wörter)*
 
@@ -61,7 +63,7 @@ Er brach plötzlich ab, bevor er hinzufügte: „Und dann ist mein Vater gestorb
 ### Q1
 #### Solution
 
-Inflation has eroded the value of home fees, and tighter visa rules threaten income from abroad. Many universities already run deficits. Since graduates tend to earn more, they can fairly be asked to contribute; repayments start only above an income threshold and past increases did not discourage poorer students. Funding degrees entirely through taxation could restrict places. Nor can universities rely on international recruitment: demand fluctuates, some campuses attract few overseas students and others might favour them over local applicants. A gradual increase would ease these pressures.
+Inflation has eroded the value of home fees, and tighter visa rules threaten income from abroad. Many universities already run deficits. Since graduates tend to earn more, they can fairly be asked to contribute. In England, loan repayments start only above an income threshold and the previous fee rise did not discourage poorer students. Funding degrees entirely through taxation could restrict places. Overseas revenue fluctuates and favours universities in well-known cities. If home fees stagnate, international students could displace locals. A gradual increase would ease these pressures.
 
 *(87 words)*
 
@@ -149,7 +151,7 @@ Sintió alivio al ver a la familia de Samuel en el restaurante aquella noche. As
 
 En los días siguientes, Samuel no le dirigió la palabra. El miércoles por la noche reinaba una calma insólita en el restaurante. La mesa de su familia estaba vacía. Ni siquiera se había despedido de ella. Sin él, el lugar parecía desierto.
 
-Durmió mal. Al día siguiente no disfrutó ni nadando ni leyendo en la arena. Cuando, al volver de la playa, oyó las voces en torno a la mesa de ping-pong, sintió que se le henchían las venas de alegría. Durante la cena él se acercó para decirle que el día anterior habían ido de excursión a Mónaco y habían vuelto tarde. Como si le debiera algo.
+Durmió mal. Al día siguiente no disfrutó ni nadando ni leyendo en la arena. Cuando, al volver de la playa, oyó las voces en torno a la mesa de *ping-pong*, sintió que se le henchían las venas de alegría. Durante la cena él se acercó para decirle que el día anterior habían ido de excursión a Mónaco y habían vuelto tarde. Como si le debiera algo.
 
 ## Italien
 
@@ -209,7 +211,7 @@ Non tornerò mai più a Venezia. I luoghi che amavo cominciano a velarsi di nebb
 ### Thème
 #### Solution
 
-— (…) Я проснулась первой. Вы все ещё спали, а папа провёл ночь в кресле у изножья кровати. Он открыл глаза, я подбежала и забралась к нему на колени. Он подхватил меня на руки, и мы тихонько вышли. Он приготовил мне завтрак. Мой единственный завтрак наедине с отцом. Ты этого не помнишь, но где-то в глубине души у тебя это наверняка сохранилось. Мы тогда перепугались: никак не могли найти Мусташа. В машине он был с нами. Когда мы вернулись в Соманж, он сбежал. Мы искали его весь день, а вернулся он только через два дня.  
+— (…) Я проснулась первой. Вы все ещё спали, а папа провёл ночь в кресле у изножья кровати. Он открыл глаза, я подбежала и забралась к нему на колени. Он подхватил меня на руки, и мы тихонько вышли. Он приготовил мне завтрак. Мой единственный завтрак наедине с отцом. На сознательном уровне ты этого не помнишь, но где-то в глубине души у тебя это наверняка сохранилось. Мы тогда перепугались: никак не могли найти Мусташа. В машине он был с нами. Когда мы вернулись в Соманж, он сбежал. Мы искали его весь день, а вернулся он только через два дня.  
 — Помню, как я боялся его потерять, — сказал Элиас.  
 — Ты обожал этого кота.  
 — А я его ещё и боялся. Он спал со мной, и мне казалось, что он вот-вот на меня прыгнет (…).

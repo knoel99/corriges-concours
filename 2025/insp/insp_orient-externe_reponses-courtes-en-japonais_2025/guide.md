@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Les trois questions se placent **en novembre 2024, entre la victoire électorale de Donald Trump et sa prise de fonctions**. Dans son éditorial du 10 novembre, l’Asahi Shimbun défend une diplomatie japonaise capable de prendre des initiatives sans rompre avec Washington. Dans l’entretien de NHK publié le 20 novembre, le commentateur 奥谷龍太 distingue ce que Pékin a annoncé de ce qu’il pourrait chercher à obtenir. Une recommandation de l’éditorialiste et une hypothèse du commentateur ne se rédigent donc pas comme des faits accomplis.
@@ -59,7 +61,7 @@ Les consignes demandent successivement un **diagnostic comparé** (Q1), des **re
 
 習近平指導部は景気の低迷を受けて、9月に利下げなどの金融緩和策を発表した。その後、地方財政を支えるため地方債の発行枠を広げる方針を打ち出し、財政出動を含む追加の景気対策も視野に入れている。内需が拡大すれば、高関税で輸出が減った場合の打撃を和らげられる。対米交渉では、トランプ氏を支持したマスク氏が橋渡し役になり得る。同氏は中国にも工場を持つテスラを率い、習主席との面識もあるからだ。
 
-外交面では、習主席はアフリカ諸国に500億ドルの支援を表明した。BRICS首脳会議では非欧米諸国の連携強化を訴え、インドのモディ首相とも5年ぶりに会談して両国関係の改善を図った。ペルーで中国が建設を主導するチャンカイ港は、南米との貿易を広げる足掛かりとなる。米国と同盟国の関係が揺らげば、中国にとってはグローバルサウスの国々との距離を縮める好機となる。サウジアラビアとイランの国交再開を仲介したように、仲介外交を通じて発言力を高める余地もある。一方、台湾に対しては、大規模な軍事演習などで圧力を強めている。
+外交面では、習主席はアフリカ諸国に500億ドルの支援を表明した。BRICS首脳会議では非欧米諸国の連携強化を訴え、インドのモディ首相とも5年ぶりに会談して両国関係の改善を図った。中国はペルーで建設を主導するチャンカイ港を足掛かりに、南米との貿易拡大を目指している。米国と同盟国の関係が揺らげば、中国にとってはグローバルサウスの国々との距離を縮める好機となる。サウジアラビアとイランの国交再開を仲介したように、仲介外交を通じて発言力を高める余地もある。一方、台湾に対しては、大規模な軍事演習などで圧力を強めている。
 
 > [!METHODE]
 > 地方債の発行枠 est le plafond d’émission des obligations des collectivités locales : annoncer son relèvement ne signifie pas que tous les titres sont déjà émis. Distinguer aussi la baisse des taux, qui relève de la politique monétaire, de la relance budgétaire supplémentaire, encore envisagée.

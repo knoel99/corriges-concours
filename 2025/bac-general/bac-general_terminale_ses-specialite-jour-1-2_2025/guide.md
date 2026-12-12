@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Le sujet 25-SESJ1ME2 du mardi 17 juin 2025 dure quatre heures, sans calculatrice ni dictionnaire. Le candidat choisit entre la dissertation et l’épreuve composée et indique son choix sur la copie.
@@ -68,7 +70,7 @@ Le plan part de la construction des objectifs collectifs, puis étudie la façon
 
 - **I.3 — Traduire les engagements en objectifs et en actions territoriales**
 
-  La loi européenne sur le climat de 2021 inscrit la neutralité climatique et une baisse d’au moins 55 % des émissions de l’UE d’ici à 2030 par rapport à 1990 (document 1). Le renforcement des puits de carbone participe à l’équilibre recherché entre émissions et absorptions. Les États et collectivités agissent sur des usages précis. Un réseau de transports collectifs facilite la réduction des émissions des mobilités. Des aménagements végétalisés réduisent l’exposition à la chaleur lors des canicules.
+  La loi européenne sur le climat de 2021 inscrit la neutralité climatique et une baisse d’au moins 55 % des émissions nettes de l’UE d’ici à 2030 par rapport à 1990 (document 1). Le renforcement des puits de carbone participe à l’équilibre recherché entre émissions et absorptions. Les États et collectivités agissent sur des usages précis. Un réseau de transports collectifs facilite la réduction des émissions des mobilités. Des aménagements végétalisés réduisent l’exposition à la chaleur lors des canicules.
 
 *Une fois les objectifs fixés, la baisse des émissions dépend des mesures qui changent les décisions de production et de consommation.*
 
@@ -216,7 +218,7 @@ En France métropolitaine, parmi les personnes qui vivent dans un ménage dont l
 
 L’**espace social** ordonne des positions selon les ressources et les conditions de vie des individus. L’Insee mesure ici la part des personnes dont le niveau de vie est inférieur à 60 % du niveau de vie médian. Le niveau de vie rapporte le revenu disponible du ménage à un nombre d’unités de consommation qui dépend de sa composition. Cet indicateur permet de tenir compte du fait qu’une partie des dépenses peut être partagée.
 
-La vie en couple facilite cette mise en commun. Deux adultes peuvent apporter des revenus et des dépenses comme le loyer ou le chauffage augmentent moins que proportionnellement au nombre d’occupants. Le seul adulte d’une famille monoparentale peut devoir concilier activité professionnelle et garde des enfants avec des possibilités de partage plus limitées. En 2022, pour les ménages dont la personne de référence a moins de 65 ans, 31,4 % des personnes vivant en famille monoparentale sont pauvres contre 13,0 % des personnes vivant en couple avec enfant(s). Cet écart de 18,4 points illustre des positions différentes dans la hiérarchie des niveaux de vie.
+La vie en couple facilite cette mise en commun. Deux adultes peuvent apporter des revenus et des dépenses comme le loyer ou le chauffage augmentent moins que proportionnellement au nombre d’occupants. Dans une famille monoparentale, le parent peut devoir concilier activité professionnelle et garde des enfants avec des possibilités de partage plus limitées. En 2022, pour les ménages dont la personne de référence a moins de 65 ans, 31,4 % des personnes vivant en famille monoparentale sont pauvres contre 13,0 % des personnes vivant en couple avec enfant(s). Cet écart de 18,4 points illustre des positions différentes dans la hiérarchie des niveaux de vie.
 
 La nomenclature des professions et catégories socioprofessionnelles (PCS) distingue les positions professionnelles à partir de critères tels que le métier, la qualification et le statut d’emploi. Les écarts de salaire et de stabilité de l’emploi contribuent aux écarts de niveau de vie. En 2022, parmi les actifs ayant déjà travaillé, la pauvreté concerne 14,1 % des ouvriers et 2,9 % des cadres et professions intellectuelles supérieures, soit un écart de 11,2 points. Des ressources économiques différentes jouent ensuite sur les conditions de logement ou l’accès aux loisirs. **La composition du ménage et la catégorie socioprofessionnelle contribuent toutes deux à situer les individus dans l’espace social.** Leurs effets peuvent se cumuler.
 
@@ -238,7 +240,7 @@ La nomenclature des professions et catégories socioprofessionnelles (PCS) disti
 
 #### Solution
 
-En novembre 2023, le taux d’inflation annuel de la zone euro est de 2,8 %. Il s’établit à 2,5 % en juin 2024, mais l’évolution est différente selon les pays (document 3). La Banque centrale européenne (BCE) définit une politique monétaire commune, dont l’objectif principal est la stabilité des prix. Les États conservent des politiques budgétaires nationales, qui agissent sur les dépenses publiques et les prélèvements. La diversité des situations nationales complique les décisions monétaires et l’usage des budgets nationaux se heurte à des contraintes financières et à des règles communes.
+En juin 2024, le taux d’inflation annuel de la zone euro s’établit à 2,5 %, mais il varie sensiblement selon les pays (document 3). La Banque centrale européenne (BCE) définit une politique monétaire commune, dont l’objectif principal est la stabilité des prix. Les États conservent des politiques budgétaires nationales, qui agissent sur les dépenses publiques et les prélèvements. La diversité des situations nationales complique les décisions monétaires et l’usage des budgets nationaux se heurte à des contraintes financières et à des règles communes.
 
 * * *
 
@@ -258,7 +260,7 @@ La politique monétaire commune doit répondre à la situation de l’ensemble d
 > Le déficit public est un flux annuel, mesuré par l’excédent des dépenses publiques sur les recettes. La dette publique est un stock à une date donnée. Pour lire le document 2, reportez l’extrémité de chaque barre sur l’axe en pourcentage du PIB et donnez un ordre de grandeur. Les documents 1 et 2 portent sur l’Union européenne. Pour le raisonnement, retenez des pays qui appartiennent à la zone euro.
 
 > [!PIEGE]
-> Un taux d’inflation qui passe de 2,8 % à 2,5 % reste positif. Il indique une hausse des prix sur un an à un rythme moins élevé. Pour comparer les tensions inflationnistes entre pays, donnez les taux à une même date et exprimez leur écart en points.
+> En France, le taux d’inflation annuel passe de 3,9 % en novembre 2023 à 2,5 % en juin 2024 (document 3). Les prix augmentent toujours sur un an, mais à un rythme moins élevé. Pour comparer les tensions inflationnistes entre pays, donnez les taux à une même date et exprimez leur écart en points.
 
 ## Bilan
 

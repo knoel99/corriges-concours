@@ -4,9 +4,7 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
-## Présentation du sujet
-
-Cinquième épreuve d’admissibilité du concours interne, voie Orient, section Europe orientale et Asie centrale : 3 heures, coefficient 2. Le premier conseiller de l’ambassade de France en Turquie prépare deux textes en turc : un projet de communiqué de presse et des éléments de langage pour un entretien télévisé de l’ambassadrice.
+**Révision** · GPT-6.3 Astra Max standard
 
 **Problématique** : Comment reconnaître les efforts de la Turquie et maintenir un dialogue utile avec Ankara sans taire la solidarité de la France avec la Grèce et la République de Chypre ?
 
@@ -48,14 +46,10 @@ Doğu Akdeniz’de deniz yetki alanlarının sınırlandırılması ve doğal ga
 
 **Avrupa göç konusunda sorumluluğu Türkiye’ye mi bırakıyor?** — Suriye’den kaçanlara ev sahipliği yapan Türkiye’nin çabalarını görüyor ve takdir ediyoruz. Bu sorumluluğu tek bir ülkeye yükleyemeyiz. Fransa olarak göçmen kaçakçılığıyla mücadeleye de koruma arayan insanların sığınma başvurusunda bulunabilmesine de önem veriyoruz.
 
-**AB ile ilişkilerde başka hangi konularda ilerlenebilir?** — AB’nin 2021’de önerdiği pozitif gündem göçle sınırlı değil; ticaret ve enerji de var. Gümrük Birliği’nin güncellenmesi meşru bir talep, ancak çözülmesi gereken ticari anlaşmazlıklar bulunuyor. Üyelik ise ayrı bir süreç. Hukukun üstünlüğü, temel özgürlükler ve insan haklarına saygı tüm aday ülkeler için geçerli ölçütlerdir.
+**AB ile ilişkilerde başka hangi konularda ilerlenebilir?** — AB, 2021’de Türkiye ile ilişkiler için pozitif bir gündem önermişti. Bugün göçün yanı sıra ticaret ve enerji alanlarında da iş birliğimizi geliştirebiliriz. Gümrük Birliği’nin güncellenmesi meşru bir talep, ancak çözülmesi gereken ticari anlaşmazlıklar bulunuyor. Üyelik ise ayrı bir süreç. Hukukun üstünlüğü, temel özgürlükler ve insan haklarına saygı tüm aday ülkeler için geçerli ölçütlerdir.
 
 **Peki, bu ortaklık insanların hayatına nasıl yansıyor?** — Otomotivde çalışanları düşünün. Fransız ve Türk firmaları aynı üretim zincirlerinde yer alıyor. Bir ülkedeki sipariş, diğerindeki üretimi de ilgilendiriyor. Bu bağ otomotivle sınırlı değil: İki ülke arasındaki toplam ticarette yıllık 20 milyar avroluk hedefe 2022’de ulaştık.
 
-**Öğrenciler ve araştırmacılar için bir örnek verebilir misiniz?** — Galatasaray Lisesi ve Galatasaray Üniversitesi, Fransızca eğitimin iki toplumu nasıl yakınlaştırdığının iyi birer örneği. Bilimde de TÜBİTAK ile Fransa Dışişleri Bakanlığının Bosphorus Programı var. 2024 çağrısında Türkiye’deki bir araştırmacının başvurabilmesi için projeyi Fransa’daki bir ortakla hazırlaması gerekiyordu.
+**Öğrenciler ve araştırmacılar için bir örnek verebilir misiniz?** — Galatasaray Lisesi ve Galatasaray Üniversitesi, Fransızca eğitimin iki toplumu nasıl yakınlaştırdığının iyi birer örneği. Bilimde de TÜBİTAK ile Fransa Dışişleri Bakanlığının Bosphorus Programı var. 2024’teki çağrıda tek taraflı başvurular kabul edilmiyordu. Türkiye’deki araştırmacıların Fransa’daki meslektaşlarıyla projeyi birlikte yürütmek üzere anlaşmaları gerekiyordu.
 
 **Kapanış** — Anlaşamadığımız konuları açıkça konuşalım, birlikte çalışabildiğimiz alanları genişletelim. Fransa’nın tercihi budur.
-
-## Bilan
-
-**La France reconnaît des contributions turques précises sans donner un blanc-seing politique.** Elle soutient ses partenaires européens et la négociation entre les parties concernées. Les liens entre entreprises, établissements d’enseignement et équipes de recherche donnent au dialogue franco-turc une portée concrète.

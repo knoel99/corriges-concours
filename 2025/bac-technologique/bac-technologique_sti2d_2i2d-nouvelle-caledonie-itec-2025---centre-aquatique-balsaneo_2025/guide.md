@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 2I2D Nouvelle-Calédonie ITEC 2025 - Centre Aquatique Balsan’éo 2025 · Corrigé guidé
+# Bac technologique STI2D — 2I2D Nouvelle-Calédonie ITEC 2025 - Centre Aquatique Balsan’éo · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -52,7 +54,7 @@ Le dispositif décrit par le DT1 associe un système de management environnement
 L’exigence 1.1 du DT2 demande qu’au moins la moitié des quatorze cibles atteignent l’un de ces deux niveaux.
 
 $$
-\frac{4+4}{14}\times100\approx57{,}1\,\%
+\frac{4+4}{14}\approx57{,}1\,\%
 $$
 
 **Huit cibles sont au niveau performant ou très performant, pour un minimum de sept. L’exigence est satisfaite.**
@@ -258,11 +260,11 @@ $$
 #### Solution
 
 $$
-p_{\mathrm{solaire}}=\frac{A_{\mathrm{sthtot}}}{P_{\mathrm{tp}}}\times100
+p_{\mathrm{solaire}}=\frac{A_{\mathrm{sthtot}}}{P_{\mathrm{tp}}}
 $$
 
 $$
-p_{\mathrm{solaire}}=\frac{59\,420{,}7}{146\,029}\times100
+p_{\mathrm{solaire}}=\frac{59\,420{,}7}{146\,029}
 $$
 
 $$
@@ -586,12 +588,12 @@ Symboles plans à porter sur le DRS1, avec la direction de l’axe dessinée hor
 
 ```text
   1.5.1 Hélicoïdale                     1.5.2 Glissière
-             Tige                                  Tige
+             Corps                                 Corps
                │                                     │
           ┌────┴────┐                           ┌────┴────┐
      ─────┤/\/\/\/\/├─────┐  z →           ─────┤         ├─────┐  z →
           └─────────┘     │                     └─────────┘     │
-                         Corps                                 Corps
+                        Tige                                  Tige
 ```
 
 > [!METHODE]
@@ -743,7 +745,7 @@ $$
 \boxed{A_z\approx-1{,}08\ \mathrm{kN}}
 $$
 
-La tige exerce sur l’ancrage l’action opposée, soit une traction verticale d’environ **1,08 kN**. Le détail de la fixation sur cheville chimique du DTS4 indique une **tige M10**.
+Par action réciproque, le système $S$ exerce sur la tige d’ancrage une force dont la composante verticale est dirigée vers le haut. La traction vaut donc environ **1,08 kN**. Le détail de la fixation sur cheville chimique du DTS4 indique une **tige M10**.
 
 Sur une impression redimensionnée, la flèche du poids permet de rétablir l’échelle. On peut rapporter la longueur mesurée pour la projection à celle de la flèche du poids sur la même feuille. En multipliant ce rapport par 1 550 N, on retrouve la valeur absolue de la composante verticale.
 

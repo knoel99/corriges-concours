@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve 2I2D du 10 septembre 2025 dure 4 heures. La partie commune vaut 12 points et étudie le dimensionnement de la station de la Feyssine, la valorisation des boues, la sécurité du personnel, la centrifugation et l’implantation d’une torchère. La partie spécifique Systèmes d’information et numérique vaut 8 points et porte sur la mesure de température du digesteur, la transmission sur le bus de terrain et le traitement des relevés. Les deux parties sont indépendantes.
@@ -100,6 +102,8 @@ L’impact total est la somme algébrique des postes (1) à (5).
 | Type 2 | $760\,000 + 1\,284\,700 + 9\,767 - 1\,059\,200 - 106\,000$ | **889 267** |
 
 La digestion avec valorisation réduit le bilan du DR2 de **391 338 kg éq. CO₂/an**, soit environ **31 %** du total du type 1. La réinjection du biogaz et la valorisation des boues en combustible compensent une partie des émissions. Le transport des boues diminue également, avec 91 allers-retours contre 2 665.
+
+La vente du biogaz après filtration peut procurer une recette à la station. Pour les riverains, la digestion réduit les nuisances olfactives.
 
 ## Partie 3 — Comment la maîtrise de l’information permet de garantir la sécurité des personnes ?
 
@@ -202,7 +206,7 @@ La masse du fût est obtenue avec la masse volumique de l’inox 316, soit 8 000
 
 $$m_{\text{fût}} = \rho_{\mathrm{inox}} V_{\text{fût}}$$
 
-La masse du fût est d’environ **2 621 kg**. En supposant le poids du fût et des 1 250 kg d’équipements réparti uniformément sur les quatre cornières, la charge par cornière vaut
+En conservant le volume non arrondi de la Q5.1 ($0{,}327668\ldots\ \mathrm{m^3}$), on obtient une masse d’environ **2 621 kg**. En supposant le poids du fût et des 1 250 kg d’équipements réparti uniformément sur les quatre cornières, la charge par cornière vaut
 
 $$P_{\mathrm{c}} = \frac{(m_{\text{fût}} + m_{\text{équip.}})g}{4}$$
 
@@ -228,6 +232,8 @@ La contrainte de **0,020 MPa** est inférieure à la valeur admissible de 0,10 M
 
 La torchère permet de traiter les excédents de méthane en les brûlant. La combustion le transforme en dioxyde de carbone et en eau. Le dioxyde de carbone ayant un pouvoir de réchauffement plus faible que le méthane, cela limite l’impact climatique par rapport à son rejet direct. **La torchère est utile et son implantation est compatible avec la résistance du sol sous la dalle existante.**
 
+Il reste à vérifier que la dalle elle-même peut supporter les **9,49 kN par cornière** calculés en Q5.2. Le sujet donne la contrainte admissible du sol, mais aucune charge admissible pour la dalle au droit des appuis.
+
 ## Partie enseignement spécifique — Systèmes d’information et numérique
 
 La stabilité de la température du digesteur contribue à la stabilité de sa production de biogaz.
@@ -243,8 +249,8 @@ Dans le DRS1, les trois blocs fonctionnels se lisent de gauche à droite.
 | Bloc | Fonction à inscrire |
 | --- | --- |
 | Sonde PT100 | **Acquérir** la température avec une sonde dont la résistance varie |
-| Pont de Wheatstone, amplificateur, filtre et CAN | **Conditionner et numériser** le signal issu de la sonde |
-| Traitement, liaison PROFIBUS-PA et afficheur | **Traiter et communiquer** la mesure à la supervision et à l’opérateur |
+| Pont de Wheatstone, amplificateur, filtre et CAN | **Traiter** le signal issu de la sonde en le conditionnant et en le numérisant |
+| Traitement, liaison PROFIBUS-PA et afficheur | **Communiquer** la mesure à la supervision et à l’opérateur |
 
 | Repère | Nature de l’information |
 | --- | --- |

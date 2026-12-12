@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Cette épreuve de quatre heures, passée le 16 juin 2025, demande de traiter **un seul des trois sujets**. La calculatrice et le dictionnaire sont interdits. L’énoncé fixe la durée sans imposer de nombre de mots. Les sujets 1 et 2 sont des dissertations, respectivement sur la liberté et sur l’art. Le sujet 3 fournit un extrait d’Adam Smith sur la justice et la bienfaisance. Il prévoit deux options de rédaction, à annoncer au début de la copie. Le guide retient l’option n° 1 pour l’explication et propose un plan possible pour chacune des dissertations.
+Cette épreuve de quatre heures, passée le 16 juin 2025, demande de traiter **un seul des trois sujets**. La calculatrice et le dictionnaire sont interdits. L’énoncé fixe la durée sans imposer de nombre de mots. Les sujets 1 et 2 sont des dissertations, respectivement sur la liberté et sur l’art. Le sujet 3 fournit un extrait d’Adam Smith sur la justice et la bienfaisance. Pour ce sujet, le candidat indique au début de sa copie l’option de rédaction choisie parmi les deux proposées. Le guide retient l’option n° 1 pour l’explication et propose un plan possible pour chacune des dissertations.
 
 Une répartition possible est de consacrer 40 minutes à lire les sujets et à préparer celui qui est choisi, puis 3 heures à rédiger et 20 minutes à relire. Pour une dissertation, utiliser le brouillon pour formuler le problème, éprouver une objection et choisir les exemples. Pour l’explication, repérer les articulations du texte avant de répondre dans l’ordre. Garder du temps pour les deux questions de commentaire, qui demandent chacune de confronter une thèse à une objection.
 
@@ -179,7 +181,7 @@ Le plan part de la notion de besoin et cherche un critère pour en étendre l’
 
 ##### Solution
 
-- **I.1 — La survie fournit un premier critère.** La faim signale un besoin dont le défaut de satisfaction a des effets sur l’organisme. L’absence de fréquentation de telle pratique artistique peut laisser la vie matérielle intacte. On peut hiérarchiser les urgences dans une situation où il faut d’abord manger, dormir ou se protéger. Cette première réponse traite une acception de « besoin ». Pour en faire une réponse complète, il faudrait établir que toute privation importante se mesure à une nécessité biologique.
+- **I.1 — La survie fournit un premier critère.** La faim signale un besoin dont le défaut de satisfaction a des effets sur l’organisme. L’absence de fréquentation de telle pratique artistique peut laisser la vie matérielle intacte. Mais on peut aussi se passer de pain sans pouvoir se passer de nourriture. Il faut donc examiner si la survie exige une pratique artistique quelconque. L’exemple de l’abri montre qu’il peut remplir sa fonction protectrice indépendamment de sa valeur esthétique. On peut hiérarchiser les urgences dans une situation où il faut d’abord manger, dormir ou se protéger. Cette première réponse traite une acception de « besoin ». Pour en faire une réponse complète, il faudrait établir que toute privation importante se mesure à une nécessité biologique.
 - **I.2 — Le jugement esthétique est compatible avec l’absence d’un intérêt pratique.** Kant caractérise la satisfaction du beau par son désintéressement. Être attentif à la disposition des volumes d’un bâtiment constitue un autre rapport à lui que chercher un logement commode. Le même bâtiment peut satisfaire les deux attentes. Le désintéressement qualifie la manière de juger et permet de comprendre pourquoi mesurer l’art à son rendement pratique laisserait échapper une part de ce que l’on y trouve.
 - *Transition.* La satisfaction esthétique ne ressemble ni à la réponse à un besoin du corps ni à la réussite d’une technique. Il faut maintenant examiner ce que l’attention à la forme peut apporter à une personne et à ceux qui partagent cette expérience.
 
@@ -208,7 +210,7 @@ Le plan part de la notion de besoin et cherche un critère pour en étendre l’
 ##### Solution
 
 - **III.1 — Éprouver la nécessité de l’art par une substitution.** Un récit et un tableau peuvent renvoyer au même événement. Un compte rendu du bombardement rappelle ce qui est arrivé dans la ville basque. Une énumération de faits ne conserve pas l’effet des figures rapprochées et des contrastes du tableau. La substitution conserve une part du contenu et fait perdre un mode de perception. On peut donc reconnaître le caractère distinctif de l’art même quand une autre pratique, comme le témoignage, partage avec lui certaines fonctions.
-- **III.2 — La pluralité des formes rend le besoin compatible avec des goûts et des usages différents.** Une personne peut exprimer un deuil grâce à un chant, une autre en jouant une scène ou en écrivant. Composer ou interpréter une œuvre donne à celui qui le fait la possibilité de reconnaître ce qu’il éprouve, puis de le faire éprouver à d’autres. Cette capacité se développe par l’expérience et l’éducation. Sa place dans la vie commune se mesure à ce que sa disparition enlèverait aux manières d’exprimer, d’interpréter et de reconnaître des expériences humaines.
+- **III.2 — La pluralité des formes rend le besoin compatible avec des goûts et des usages différents.** Une personne peut exprimer un deuil grâce à un chant, une autre en jouant une scène ou en écrivant. Composer ou interpréter une œuvre donne à celui qui le fait la possibilité de reconnaître ce qu’il éprouve, puis de le faire éprouver à d’autres. Si le chanteur ne découvre son émotion qu’en cherchant les mots et le rythme, lui demander de la décrire d’emblée suppose qu’il l’ait déjà reconnue. Le travail de la forme lui est alors nécessaire pour comprendre ce qu’il vit et le partager. Cette capacité se développe par l’expérience et l’éducation. Sa place dans la vie commune se mesure à ce que sa disparition enlèverait aux manières d’exprimer, d’interpréter et de reconnaître des expériences humaines.
 - *Vers la conclusion.* Distinguer la nécessité vitale, la possibilité de se passer d’une œuvre déterminée et le manque qu’engendrerait la disparition des pratiques artistiques.
 
 ### Références et exemples
@@ -260,7 +262,7 @@ Dans chaque réponse, partez d’un mot, d’une proposition ou d’un exemple d
 **A.1 — En quoi les rapports entre les hommes en société peuvent-ils être comparés à des rapports « entre différents marchands » ?**
 
 > [!INDICATION]
-> Repérez ce que les marchands attendent d’un échange et ce que chacun doit convenir avec l’autre.
+> Repérez ce que les marchands attendent d’un échange et ce dont chacun doit convenir avec l’autre.
 
 > [!INDICATION]
 > Relisez la note 1 et les expressions qui renvoient à des sentiments ou à des liens personnels au début de l’extrait.
@@ -279,7 +281,7 @@ L’intérêt de l’analogie tient à ce qui devient possible sans affection ni
 **A.2 — En prenant appui sur l’exemple d’une association de brigands et d’assassins, expliquer quelle est la condition pour que la société puisse « subsister ».**
 
 > [!INDICATION]
-> Repérez à qui renvoie « les uns les autres ». Que deviendrait une action commune si ses membres s’attendaient à être lésés par leurs associés ?
+> Repérez à qui renvoie « les uns les autres ». Comment les membres du groupe pourraient-ils agir ensemble si chacun s’attendait à subir un tort de la part des autres ?
 
 > [!INDICATION]
 > Remettez dans l’ordre le dommage, le sentiment qu’il suscite et l’effet de ce sentiment sur les relations entre les membres.
@@ -291,7 +293,7 @@ Smith pousse l’épreuve jusqu’au cas d’une association dont l’activité 
 Le passage précise pourquoi. Les « préjudices » sont les dommages infligés, comme l’indique la note 2. Le ressentiment est la réaction de celui qui se sent lésé. L’« animosité », définie par la note 3 comme un sentiment hostile, devient réciproque lorsque les membres se tournent les uns contre les autres. Le risque de se nuire se nourrit alors des torts déjà commis. La dispersion des membres est l’aboutissement de cette rupture. La condition de la subsistance du groupe est donc que chacun puisse raisonnablement compter sur la retenue des autres à son égard.
 
 > [!METHODE]
-> Pour expliquer un exemple limite, identifiez la caractéristique commune qu’il conserve malgré sa singularité. La protection réciproque des membres est la condition que Smith isole en l’observant jusque dans cette association.
+> Pour expliquer un exemple limite, identifiez la caractéristique commune qu’il conserve malgré sa singularité. Même chez les brigands, la règle indispensable à la survie du groupe consiste à s’abstenir de se voler ou de s’assassiner les uns les autres.
 
 ### Q3
 
@@ -378,7 +380,7 @@ La compatibilité entre égoïsme et justice dépend ainsi de la possibilité d�
 **C.2 — L’injustice détruit-elle nécessairement la société ?**
 
 > [!INDICATION]
-> Examinez le dernier emploi du mot « injustice ». Le passage attribue-t-il le même effet à tout tort et à des torts devenus habituels ?
+> Relisez la dernière phrase de Smith. Le passage attribue-t-il le même effet à tout tort et à des torts devenus habituels ?
 
 > [!INDICATION]
 > Pensez à un ordre inégalitaire qui a duré. Distinguez ce qui peut maintenir ses institutions et ce qui peut donner aux individus des raisons de coopérer.
@@ -387,9 +389,9 @@ La compatibilité entre égoïsme et justice dépend ainsi de la possibilité d�
 
 Smith fait commencer la dégradation des liens avec les préjudices et en rapporte l’issue à la « prédominance de l’injustice ». Ces deux moments peuvent être distingués. Un tort occasionnel porte atteinte à un rapport, mais une réparation reconnue peut rétablir la confiance. Lorsque les torts restent couramment impunis et deviennent prévisibles, des personnes se protègent en refusant des échanges, en se retirant de certaines institutions ou en s’en remettant à leurs seules forces. Le dommage augmente l’hostilité et l’hostilité compromet la coopération future. Le texte donne ainsi une explication du processus qui peut défaire la société.
 
-L’apartheid en Afrique du Sud, instauré à partir de 1948, permet de discuter le sens de cette destruction. Un État a pu maintenir pendant des décennies des droits inégaux selon des catégories raciales. La contrainte institutionnelle et la persistance de coopérations partielles aident à comprendre cette durée. Il est donc possible que l’ordre politique demeure alors que les conditions d’une confiance et d’une participation communes sont profondément altérées. Ce cas invite à préciser quelle société l’injustice détruit et à quel rythme. L’existence d’institutions ne prouve pas que les personnes qui y sont soumises puissent se fier aux mêmes protections.
+L’apartheid en Afrique du Sud, instauré à partir de 1948, permet de discuter le sens de cette destruction. Un État a pu maintenir pendant des décennies des droits inégaux selon des catégories raciales. La contrainte institutionnelle et la persistance de coopérations partielles aident à comprendre cette durée. Il est donc possible que l’ordre politique demeure alors que les conditions d’une confiance et d’une participation communes sont profondément altérées. La durée du régime ne suffit pourtant pas à exclure que la société finisse par se défaire. Il faut aussi examiner les liens que les opposants à l’apartheid ont noués pour le combattre. Les solidarités ainsi formées ont contribué à transformer les institutions. En 1994, les premières élections au suffrage universel ont marqué la fin du régime sans entraîner la disparition de la société sud-africaine.
 
-On peut en conclure que l’injustice ne précipite pas inévitablement la disparition instantanée d’une société. Lorsque les injustices dominent les relations et privent les personnes de recours, elles s’attaquent à la confiance et à la coopération dont dépend une vie commune durable.
+**L’injustice ne détruit donc pas nécessairement la société.** Tant que des personnes peuvent compter les unes sur les autres pour combattre une injustice, une forme de coopération subsiste. On retrouve la limite posée par Smith lorsque l’hostilité se généralise au point de rendre impossible même cette action commune.
 
 > [!PIEGE]
 > Pour tester la thèse de Smith, un exemple de tort réparé et un exemple d’injustice durable répondent à des questions différentes. Le premier permet de réfléchir aux effets d’un acte particulier. Le second permet de discuter le lien entre la persistance d’un ordre et la qualité des rapports qu’il soutient.

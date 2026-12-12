@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve d’arts plastiques dure 3 h 30. La première partie vaut 12 points et porte sur « Documenter ou augmenter le réel », selon l’axe « théâtralisation du réel ». Il faut analyser au moins deux œuvres du corpus et élargir l’argumentation avec d’autres œuvres. L’annexe 1 comprend quatre documents, dont un rapproche deux réalisations de Delacroix. Le corpus permet de comparer peinture, aquarelle et dessin, assemblage et photomontage. La difficulté est de faire servir l’observation d’œuvres très différentes à une même réflexion.
 
-La deuxième partie vaut 8 points. Sur sa copie, le candidat indique le sujet retenu et traite soit le commentaire de l’extrait de *BeauxArts Magazine* sur l’artiste et l’intelligence artificielle (A), soit la note d’intention pour le projet « Espaces sonores » (B). Le guide propose un plan possible pour la partie obligatoire et pour chaque sujet au choix. Les reproductions de l’annexe 1 se trouvent aux pages 3 à 6 du PDF du sujet. L’annexe 2 figure à la page 7 avec sa retranscription.
+La deuxième partie vaut 8 points. Sur sa copie, le candidat indique le sujet retenu et traite soit le commentaire de l’extrait de *BeauxArts Magazine* sur l’artiste et l’intelligence artificielle (A), soit la note d’intention pour le projet « Espaces sonores » (B). Dans les deux cas, la rédaction tient en une à deux pages. Le guide propose un plan possible pour la partie obligatoire et pour chaque sujet au choix. Les reproductions de l’annexe 1 se trouvent aux pages 3 à 6 du PDF du sujet. L’annexe 2 figure à la page 7 avec sa retranscription.
 
 Un repère possible est de consacrer 2 h 05 à la partie obligatoire, 1 h 15 au sujet choisi et 10 minutes à la relecture d’ensemble. Au brouillon de la première partie, relevez d’abord un détail formel et son effet pour chaque œuvre que vous pensez mobiliser. Pour choisir le sujet de la deuxième partie, vérifiez que vous pouvez commenter des formulations précises de l’article ou proposer un parcours dont chaque étape découle d’un aspect de l’œuvre choisie.
 
@@ -101,7 +103,7 @@ Le raisonnement part de l’organisation d’un lieu observé, examine ensuite c
 
 | Référence | Élément à exploiter | Place dans le raisonnement |
 | --- | --- | --- |
-| Joseph Vernet, *La Ville et la rade de Toulon, deuxième vue, le port de Toulon, vue du mont Faron*, 1755, huile sur toile, musée du Louvre, Paris, annexe 1, doc. 1 | Les éléments latéraux et la terrasse organisent l’ouverture du paysage sur la rade. | I.1 et I.3, construction d’un point de vue sur un site. |
+| Joseph Vernet, *La Ville et la rade de Toulon, deuxième vue, le port de Toulon, vue du mont Faron*, huile sur toile, 1756, 165 × 263 cm d’après le musée du Louvre, Paris (la légende de l’annexe 1, doc. 1, indique 1755 et 160 × 260 cm) | Les éléments latéraux et la terrasse organisent l’ouverture du paysage sur la rade. | I.1 et I.3, construction d’un point de vue sur un site. |
 | Eugène Delacroix, *Une cour à Tanger*, 1832, aquarelle et mine de plomb sur papier, et *Noces juives dans le Maroc*, 1839, huile sur toile, musée du Louvre, Paris, annexe 1, doc. 2 | Les galeries et les portes permettent de comparer la description d’un lieu et la disposition d’une scène habitée. | I.2 et III.1, de l’espace architectural à la place donnée aux figures et au public. |
 | Arman, *Fagot de clarinettes*, 1976, clarinettes soudées, Musée national d’art moderne, Paris, annexe 1, doc. 3 | Les pavillons et les clés restent identifiables dans la masse soudée. Le volume évoque un son imaginé. | II.1 et II.3, fonction et présence matérielle. |
 | Martha Rosler, *Gray Drape (Drapé Gris)*, 2004–2008, poster à partir d’un photomontage de *House Beautiful : Bringing the War Home*, annexe 1, doc. 4 | Le drapé et les baies motivent visuellement le raccord entre deux scènes. | II.2 et III.2, coexistence fabriquée et distance du regard. |
@@ -159,7 +161,7 @@ Un commentaire critique rend compte de cette progression et discute les critère
 
 **En quoi la délégation de la génération d’une image à un modèle déplace-t-elle le rôle de l’artiste ?**
 
-Cette question fait travailler le verbe *concevoir* employé dans le document. On peut confier la production de formes à un modèle et prendre des décisions sur le cadre de la génération ou sur ce qui fait œuvre. Il reste à savoir comment l’artiste donne sens à ces décisions et comment les rend perceptibles. Une autre formulation consisterait à demander ce que l’analogie entre appareil photographique et modèle génératif explique, puis jusqu’où elle peut être poussée.
+Cette question fait travailler le verbe *concevoir* employé dans le document. On peut confier la production de formes à un modèle et prendre des décisions sur le cadre de la génération ou sur ce qui fait œuvre. Il reste à savoir comment l’artiste donne sens à ces décisions et comment il les rend perceptibles. Une autre formulation consisterait à demander ce que l’analogie entre appareil photographique et modèle génératif explique, puis jusqu’où elle peut être poussée.
 
 ### Plan détaillé
 
@@ -168,7 +170,7 @@ Le commentaire suit le mouvement de l’extrait. À chaque étape, une formulati
 #### Partie I — Le récit d’une vente ouvre la question de l’auteur
 
 > [!INDICATION]
-> Demandez-vous ce que le prix renseigne directement et ce qu’il faudrait examiner pour décrire le travail de création.
+> Demandez-vous ce que le prix révèle directement et ce qu’il faudrait examiner pour décrire le travail de création.
 
 ##### Solution
 
@@ -232,7 +234,7 @@ Pour commenter un document sur l’art, relevez une formulation, établissez sa 
 
 ### Présentation du sujet
 
-La note d’intention présente un projet d’exposition à partir d’une œuvre de l’annexe 1. Son titre imposé est « Espaces sonores » et l’intégrité de l’œuvre doit être respectée. Une proposition consiste à partir de *Fagot de clarinettes* d’Arman. Au brouillon, réservez un temps pour identifier un détail plastique qui donne son principe au projet. Tracez ensuite le trajet du public et indiquez l’emplacement de l’œuvre, des équipements d’écoute et des éléments de médiation.
+La note d’intention présente un projet d’exposition à partir d’une œuvre de l’annexe 1. Son titre imposé est « Espaces sonores » et l’intégrité de l’œuvre doit être respectée. Sur la copie, quelques schémas et croquis doivent obligatoirement accompagner la note. Une proposition consiste à partir de *Fagot de clarinettes* d’Arman. Au brouillon, réservez un temps pour identifier un détail plastique qui donne son principe au projet. Tracez ensuite le trajet du public et indiquez l’emplacement de l’œuvre, des équipements d’écoute et des éléments de médiation.
 
 ### Analyse du sujet
 
@@ -246,7 +248,7 @@ La note d’intention présente un projet d’exposition à partir d’une œuvr
 
 Une note d’intention expose le sens souhaité d’un projet, l’expérience donnée au visiteur et les modalités matérielles permettant cette expérience. Dans « Espaces sonores », le pluriel incite à préciser où l’on écoute, comment on passe d’un espace à l’autre et quel rôle joue le silence. La proposition s’appuie sur deux observations du *Fagot de clarinettes*. Les pavillons et les mécanismes rappellent la production du son, et la soudure rassemble les instruments dans une forme immobilisée. Cette tension donne sa raison au passage par plusieurs conditions d’écoute.
 
-L’intégrité impose de concevoir tous les éléments sonores sur des supports autonomes par rapport à l’original. La note doit identifier la provenance des sons, les modalités de présentation de l’œuvre et la séparation physique entre la salle centrale et les stations d’écoute. L’original garde une fonction précise dans l’exposition. Son volume et la disposition des instruments donnent à comparer ce que le public vient d’entendre et ce qu’il voit.
+Pour préserver l’intégrité de l’œuvre, le projet prévoit d’enregistrer les sons sur un autre instrument et de placer les équipements d’écoute sur des supports indépendants. La séparation entre la salle centrale et les alcôves répond au choix de ménager un temps de silence devant la sculpture. L’original garde une fonction précise dans l’exposition. Son volume et la disposition des instruments donnent à comparer ce que le public vient d’entendre et ce qu’il voit.
 
 > [!METHODE]
 > **Rappel de cours.** La scénographie organise l’espace, la lumière, les déplacements et les conditions de réception. L’intention précise l’effet recherché. Une décision scénographique se justifie en reliant un moyen matériel à cet effet, par exemple une circulation autour d’une vitrine qui rend possibles plusieurs angles d’observation.
@@ -276,6 +278,21 @@ La progression suit l’ordre éprouvé par le visiteur. Un son individuel rend 
 - **I.1 — Isoler des éléments du timbre.** Dans une alcôve d’entrée, une clarinettiste enregistrée sur son instrument fait entendre séparément du souffle, des bruits de clés et une note tenue. L’écoute facultative au casque et les pauses donnent le temps de relier chaque son à une action de jeu.
 - **I.2 — Identifier le statut de l’enregistrement.** Le panneau précise que la séquence a été produite pour accompagner l’exposition et donne des repères écrits sur son contenu. L’auditeur peut ensuite reconnaître les pavillons et le clétage dans la sculpture.
 
+*Plan du parcours, sans échelle.* Les flèches indiquent les déplacements possibles. Le trajet direct permet de voir la sculpture sans passer par les alcôves.
+
+```text
+           ┌────────────────────────┐
+           │          Banc          │
+           │    ┌──────→───────┐    │
+┌──────────┤    ↑  ┌───────┐   ↓    ├──────────┐
+│  Casque  │    │  │Vitrine│   │    │  Casque  │
+│   Solo   │    │  └───────┘   │    │ Ensemble │
+│    ↕     │    │              │    │    ↕     │
+ ────┴──────────┴───────↔──────┴─────────┴─────→
+└──────────┴────────────────────────┴──────────┘
+  Entrée                                 Sortie
+```
+
 *Transition.* En quittant cette écoute, le public retrouve ces éléments familiers sous la forme d’un assemblage dense. Le passage vers le silence rend ce changement sensible.
 
 #### Partie II — Présenter le volume de l’original dans le silence
@@ -288,6 +305,25 @@ La progression suit l’ordre éprouvé par le visiteur. Un son individuel rend 
 - **II.1 — Permettre des vues proches et en biais.** Un socle stable dans une vitrine autoportante, un espace de circulation autour de l’œuvre et une lumière latérale réglée avec l’équipe de conservation rendent possibles l’observation du détail et celle de la masse. La hauteur de présentation et le recul se décident en fonction des angles de lecture, de l’accès du public et des prescriptions du prêteur.
 - **II.2 — Assurer l’autonomie des aménagements.** Les équipements d’écoute restent dans les alcôves sur leurs propres supports. Les lumières, le cartel et le banc sont indépendants de l’œuvre. Le seuil et les choix de diffusion au casque maintiennent une salle centrale silencieuse. Une vérification avec l’équipe du lieu porte sur la stabilité, les accès et les transmissions de bruit.
 
+*Croquis de la vitrine, vue de face.* Les cercles repèrent les pavillons aux extrémités opposées du bloc. Les traits courts évoquent les clés.
+
+```text
+                              Lumière latérale
+                                ╱
+                              ↙
+        ┌─────────────────────┐
+        │                     │
+        │    ○══╪══╪═════     │
+        │     ═══╪═══╪══○     │
+        │     ○═══╪══╪═══     │
+        │    ═══╪══╪═════○    │
+        │  ┌───────────────┐  │
+        │  │               │  │
+        │  │     Socle     │  │
+        │  │               │  │
+────────┴──┴───────────────┴──┴─────────
+```
+
 *Transition.* Le regard a distingué plusieurs directions et plusieurs couches dans le même objet. La composition de sortie donne ensuite une durée à ces relations.
 
 #### Partie III — Traduire une disposition visible en relations d’écoute
@@ -299,6 +335,15 @@ La progression suit l’ordre éprouvé par le visiteur. Un son individuel rend 
 
 - **III.1 — Construire un équivalent sonore de la superposition.** Des pistes enregistrées spécialement se répartissent entre gauche et droite, se répondent, puis se superposent. L’ordre des entrées et le chevauchement proposent un équivalent temporel de l’assemblage. La note précise ce que le public doit pouvoir comparer quand il revient regarder les pavillons, les corps et l’ensemble.
 - **III.2 — Rendre les choix accessibles.** Une frise lisible permet de repérer les entrées et superpositions sans casque. Les stations sont accessibles en position assise, le volume des casques est limité et un trajet de plain-pied permet la visite de la sculpture et la sortie. La médiation explique le lien entre la composition sonore ajoutée et le volume original.
+
+*Extrait de la frise d’écoute.* La longueur des traits indique la durée des sons. Quand les traits se superposent, les deux pistes se font entendre ensemble.
+
+```text
+            Dialogue       Superposition
+Gauche   ━━━━━━━━━         ━━━━━━━━━━━━━
+Droite              ━  ━     ━━  ━━ ━━━
+         ──────────────────────────────→ Temps
+```
 
 ### Références et exemples
 

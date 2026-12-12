@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 16 juin 2026 dure 3 h 30, sans calculatrice. Les trois exercices indépendants sont à traiter. Le premier porte sur l’adressage IPv4, le routage et la sécurité des échanges (6 points). Le deuxième étudie le jeu du Recto-Verso par le codage binaire et les parcours de graphe (6 points). Le troisième modélise un débat par un arbre et une base de données relationnelle (8 points).
@@ -64,7 +66,7 @@ Le chemin indiqué est **R2 → R3 → R4 → R5**. Il emprunte trois liens, don
 
 #### Solution
 
-La liaison directe R2–R4 permettrait le chemin **R2 → R4 → R5**, de coût RIP 2. Le chemin observé coûte 3. Le lien direct peut être indisponible, par exemple si une de ses interfaces est hors service. RIP emprunte alors un chemin qui passe par R3.
+La liaison directe R2–R4 permettrait le chemin **R2 → R4 → R5**, de coût RIP 2. Le chemin observé coûte 3. Le lien direct peut être indisponible, par exemple si une de ses interfaces est hors service. Si seul ce lien est coupé, le trajet observé par R3 et le trajet R2 → R1 → R4 → R5 ont tous deux le coût minimal de 3.
 
 ### Q7
 

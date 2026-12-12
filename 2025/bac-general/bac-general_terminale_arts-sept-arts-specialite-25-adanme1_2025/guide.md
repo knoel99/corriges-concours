@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’écrit de spécialité danse du 17 juin 2025 dure 3 h 30. La calculatrice et le dictionnaire sont interdits. Il faut traiter **un seul des deux sujets** et indiquer son numéro sur la copie. Pour chacun, le guidé développe un plan possible. Le premier demande de discuter une affirmation à partir de connaissances et d’expériences. Le second demande aussi d’exploiter un dossier de trois photographies.
@@ -77,10 +79,10 @@ Le plan part des procédés d’invention déjà à l’œuvre dans la pratique,
 
 ##### Solution
 
-- **II.1 — Mettre en relation des qualités de mouvement singulières.** Dans *The Roots* (2013), Kader Attou compose avec onze danseurs. Un arrêt de groupe rend perceptible une pulsation commune. Un passage individuel invite à suivre la précision des appuis d’un danseur. En atelier, donnez quatre appuis et un arrêt à trois interprètes. Après une version simultanée, essayez un décalage régulier des entrées. La première version rend la rupture de rythme commune. Dans la seconde, les arrêts déplacent successivement l’attention d’une personne à l’autre. Le matériau gestuel reste identique durant l’essai.
+- **II.1 — Mettre en relation des qualités de mouvement singulières.** Dans *The Roots* (2013), Kader Attou compose avec onze danseurs. Un arrêt de groupe rend perceptible une pulsation commune. Un passage individuel invite à suivre la précision des appuis d’un danseur. Dans l’exemple fictif d’atelier, le candidat compose pour trois danseurs une phrase de breaking avec quatre changements d’appui, un par temps, puis un *freeze* au cinquième temps. Quand les trois danseurs s’arrêtent à l’unisson, il perçoit une seule rupture de rythme. Quand il décale les entrées aux temps 1, 3 et 5, les arrêts se succèdent aux temps 5, 7 et 9. Son regard passe ainsi d’un danseur à l’autre. Le matériau gestuel reste identique durant l’essai.
 - **II.2 — Modifier la perception de l’espace dansé.** Dans *Pixel* (2014), la chorégraphie de Mourad Merzouki dialogue avec la création numérique d’Adrien Mondot et Claire Bardainne. Les points projetés donnent à voir des surfaces dont le relief apparent évolue. La précision des changements d’appui du danseur devient sensible dans ce rapport entre une surface effectivement foulée et une surface perçue comme mouvante. L’exemple permet de décrire un enrichissement réciproque. Les mouvements des danseurs donnent une échelle et une dynamique au paysage projeté. La projection modifie à son tour la lecture spatiale de leurs gestes.
 
-**Rappel de cours.** Un unisson consiste à exécuter ensemble une même phrase. Un canon garde le motif reconnaissable et décale les départs. L’unisson peut faire sentir une masse ou une impulsion commune. Un canon peut faire voyager une forme du premier au dernier interprète. Ces effets varient selon les distances, les orientations et la place du public.
+**Rappel de cours.** Un unisson consiste à exécuter ensemble une même phrase. Dans un canon, les interprètes exécutent la même phrase en décalant leurs départs à intervalles réguliers, de sorte que leurs mouvements se superposent. L’unisson peut faire sentir une masse ou une impulsion commune. Un canon peut faire voyager une forme du premier au dernier interprète. Ces effets varient selon les distances, les orientations et la place du public.
 
 *Transition.* L’ajout d’un dispositif ou le changement de lieu offre des possibilités. L’enjeu est de savoir si l’œuvre les emploie pour transformer ses choix de composition.
 
@@ -207,8 +209,8 @@ Le plan va de la relation visible sur le plateau à celle qui engendre le geste 
 
 ##### Solution
 
-- **II.1 — Percevoir la proposition de l’autre par le toucher.** Les mains jointes du document 2 relient deux orientations corporelles. Les appuis au sol écartés et les inclinaisons donnent un point de départ pour interroger l’équilibre. À droite, les contacts se multiplient dans un espace plus serré. En contact improvisation, un changement de tonus, de direction ou de niveau peut modifier ce que le partenaire perçoit et ce à quoi il répond. On peut donc analyser la relation entre les corps à partir de l’image, puis mobiliser la connaissance de la pratique pour expliquer comment cette relation devient une source de mouvement.
-- **II.2 — Choisir une phrase à partir d’un essai.** Deux partenaires qui conservent un contact souple entre leurs avant-bras peuvent explorer une flexion et un déplacement en gardant chacun leurs appuis au sol. En échangeant l’initiative, ils peuvent comparer les orientations obtenues. Fixer ensuite le départ, la direction et la durée d’une réponse sélectionnée transforme un événement improvisé en matière reproductible. Le contact est une contrainte de départ, les ajustements des danseurs produisent plusieurs solutions et la sélection engage un choix de composition.
+- **II.1 — Percevoir la proposition de l’autre par le toucher.** Les mains jointes du document 2 relient deux orientations corporelles. La personne à gauche a les deux pieds écartés au sol. Sa partenaire au centre n’a qu’un pied au sol. Repérez les contacts avec le groupe de droite au niveau de son bras et de sa cuisse. Ces contacts invitent à interroger son équilibre sans que l’image permette de mesurer le poids supporté par chacun. En contact improvisation, un changement de tonus, de direction ou de niveau peut modifier ce que le partenaire perçoit et ce à quoi il répond. On peut donc analyser la relation entre les corps à partir de l’image, puis mobiliser la connaissance de la pratique pour expliquer comment cette relation devient une source de mouvement.
+- **II.2 — Choisir une phrase à partir d’un essai.** Partez d’un échange vécu et précisez ce que la réponse du partenaire a changé dans votre geste. Dans l’exemple fictif du duo, le candidat amorce une flexion. Son partenaire fait un pas de côté. Pour maintenir le contact des avant-bras, le candidat pivote. Après avoir échangé l’initiative et exploré d’autres directions, les deux partenaires retiennent le premier enchaînement. Fixer ensuite le départ, la direction et la durée d’une réponse sélectionnée transforme un événement improvisé en matière reproductible. Le contact est une contrainte de départ, les ajustements des danseurs produisent plusieurs solutions et la sélection engage un choix de composition. Comparez ce choix avec les performances de contact improvisation conçues par Steve Paxton à New York en 1972. Les partenaires y composent dans l’instant devant le public en ajustant leurs appuis aux transferts de poids.
 
 **Rappel de cours.** Une consigne d’improvisation fixe certains paramètres, comme une durée, une zone ou une relation de contact. Les interprètes décident d’autres paramètres par l’écoute et l’ajustement. On peut ensuite garder une séquence née de l’improvisation, la répéter et l’intégrer à une forme plus longue.
 
@@ -234,9 +236,10 @@ Le plan va de la relation visible sur le plateau à celle qui engendre le geste 
 | Référence ou situation | Détail à l’appui de l’analyse | Place dans le raisonnement |
 | --- | --- | --- |
 | *Le Lac des cygnes*, Ballet de l’Opéra national de Paris, 2020, d’après Petipa et Ivanov, 1895 (doc. 1) | Deux rangées latérales et une danseuse sur l’axe au fond | I.1 et III.2, pour relier formation et visibilité individuelle |
-| Atelier collectif de contact improvisation (doc. 2) | Mains jointes, appuis écartés et inclinaisons à gauche, contacts plus resserrés à droite | II et III.2, pour analyser les effets du contact sur l’ajustement et l’invention |
+| Atelier collectif de contact improvisation (doc. 2) | Mains jointes, deux pieds au sol à gauche, un seul pour la partenaire au centre, contacts avec le groupe à droite | II et III.2, pour analyser les effets du contact sur l’ajustement et l’invention |
 | Jérôme Bel, *Gala*, 2015 (doc. 3) | Danseur en suspension au premier plan et diversité des positions dans le groupe | I.2 et III, pour étudier la relation entre proposition commune et interprétations singulières |
-| Consigne d’atelier par deux | Contact entre avant-bras, échange de l’initiative puis choix d’une réponse à fixer | II.2, pour articuler improvisation et composition |
+| Expérience d’atelier en duo | Flexion, pas de côté et pivot pour maintenir le contact des avant-bras | II.2, pour articuler improvisation et composition |
+| Steve Paxton, performances de contact improvisation, galerie John Weber, New York, 1972 | Partage du poids et ajustements devant le public | II.2, pour comparer une phrase fixée en atelier et une composition improvisée en public |
 
 ### Introduction et conclusion rédigées
 

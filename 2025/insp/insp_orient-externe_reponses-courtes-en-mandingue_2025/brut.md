@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cinquième épreuve d’admissibilité, section Afrique : 3 heures, coefficient 3. L’article de *Kibaru* (n° 576, janvier 2020) rend compte du sommet de Pau. Les trois questions portent sur les demandes de départ des soldats français, la coopération souhaitable avec la France et l’avenir de l’union du Mali, du Niger et du Burkina Faso hors de la CEDEAO.
@@ -15,12 +17,12 @@ Cinquième épreuve d’admissibilité, section Afrique : 3 heures, coefficient 
 
 San 2020 la, Sahelikungo jamanakuntigi duuru sɔnna Faransi sɔrɔdasiw toli ma Po lajɛ la. Nka o waati yɛrɛ la, mɔgɔ dɔw tun bɛ wulikajɔw kɛ ka sɔrɔdasi ninnu bɔli ɲini. Mali fana tun b’a fɛ ka Kidali mara tuguni, ka fanga ka baarakɛlaw lasegin jamana fan bɛɛ fɛ.
 
-Ne hakili la, ni sɔrɔdasidunanw bɛ yen ka sɔrɔ binnkanniw tɛ dabila, mɔgɔw bɛ se ka sika o dɛmɛ nafa la. **San 2022 ni san 2024 laban cɛ, jamanakuntigi dɔw ye sɔrɔdasiw bɔli ɲini walasa ka jaabi di o jamanadenw ma, k’a jira fana ko u yɛrɛ de bɛ u ka baaraɲɔgɔnw sugandi lakana ko la.**
+Ne hakili la, ni sɔrɔdasidunanw bɛ yen kasɔrɔ binnkanniw tɛ dabila, mɔgɔw bɛ se ka siga o dɛmɛ nafa la. **San 2022 ni san 2024 laban cɛ, jamanakuntigi dɔw ye sɔrɔdasiw bɔli ɲini walasa ka jaabi di o jamanadenw ma, k’a jira fana ko u yɛrɛ de bɛ u ka baaraɲɔgɔnw sugandi lakana ko la.**
 
 ### Q2
 #### Solution
 
-Farafinna jamana kelenkelen mago bɛ min na, a yɛrɛ de ka kan k’o fɔ. O kɔfɛ, a ni Faransi ka bɛn baara kɛta n’a musaka kan, k’o bɛnkan jɛya jamanadenw ye. Jamana min sɔnna Faransi sɔrɔdasiw nali ma, o ka kan ka se k’u bɔli fana ɲini.
+Farafinna jamana kelen-kelen bɛɛ mago bɛ min na, a yɛrɛ de ka kan k’o fɔ. O kɔfɛ, a ni Faransi ka bɛn baara kɛta n’a musaka kan, k’o bɛnkan jɛya jamanadenw ye. Jamana min sɔnna Faransi sɔrɔdasiw nali ma, o ka kan ka se k’u bɔli fana ɲini.
 
 Baara man kan ka dan sɔrɔdasiw ko dɔrɔn ma. Misali la, ni jamana fila jɛra ka dɔgɔtɔrɔso jɔ, u ka yen baarakɛlaw fana kalan walasa furakɛli kana dabila ni dɛmɛ banna. **Ne hakili la, fan fila bɛɛ ka kan ka nafa sɔrɔ o baara la ; kelen man kan k’a sago jagoya tɔ kan.**
 
@@ -29,7 +31,7 @@ Baara man kan ka dan sɔrɔdasiw ko dɔrɔn ma. Misali la, ni jamana fila jɛra 
 
 Mali, Nizɛri ni Burukina Faso ko Sedeyawo tɛ a yɛrɛ ta ye bilen. Jamana saba ye sigiɲɔgɔnw ye ; u bɛ se k’u fanga fara ɲɔgɔn kan ka dancɛduguw lakana. U bɛ se fana ka jɛ ka siraw labɛn walasa sɛnɛkɛlaw ka se k’u ka suman feere jamana saba bɛɛ ka suguw la.
 
-Nka jamana saba si tɛ kɔgɔji da la. Walasa ka se yen, u ka jagokɛlaw bɛ tɛmɛ sigiɲɔgɔn jamanaw fɛ. Ni o tɛmɛni gɛlɛyara, jagofɛnw sɔngɔ bɛ se ka yɛlɛn. **Ne hakili la, u ka jɛ bɛ se ka ɲɛ Sedeyawo kɔ ni u ye a musaka bɔ ɲɔgɔn fɛ, ka bɛn ni Sedeyawo jamanaw ye jago ni mɔgɔw ka taamali ko la.**
+Nka jamana saba si tɛ kɔgɔjida la. Walasa ka se yen, u ka jagokɛlaw bɛ tɛmɛ sigiɲɔgɔn jamanaw fɛ. Ni o tɛmɛni gɛlɛyara, jagofɛnw sɔngɔ bɛ se ka yɛlɛn. **Ne hakili la, u ka jɛ bɛ se ka ɲɛ Sedeyawo kɔ ni u ye a musaka bɔ ɲɔgɔn fɛ, ka bɛn ni Sedeyawo jamanaw ye jago ni mɔgɔw ka taamali ko la.**
 
 ## Bilan
 

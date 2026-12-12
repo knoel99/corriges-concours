@@ -16,6 +16,16 @@
       "effort": "max",
       "vitesse": null,
       "perimetre": "Corrigé brut et guidé rédigés par l'API OpenAI (Responses) à partir du sujet fourni en texte extrait ou en PDF."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": "gpt-6.3-astra",
+      "provider": "codex",
+      "effort": "max",
+      "vitesse": "standard",
+      "date": "2026-12-12T21:44:10+00:00",
+      "modifications": true,
+      "perimetre": "Relecture indépendante du sujet, des résultats et de la forme ; corrections appliquées au corrigé brut et au corrigé guidé."
     }
   ],
   "figures": [],

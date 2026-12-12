@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve écrite de spécialité arts du cirque du 16 juin 2026 dure **3 h 30**. Le dictionnaire et la calculatrice sont interdits. Les deux parties valent **10 points chacune** et sont obligatoires. Le sujet laisse le choix des documents mobilisés dans les deux réponses. Il demande une réflexion fondée aussi sur la culture de spectateur, puis un **court numéro présenté par écrit**, nourri par l’expérience personnelle et accompagné d’un processus de création. La consigne ne fixe ni longueur de copie ni durée chiffrée pour le numéro.
@@ -46,7 +48,7 @@ Une autre formulation possible serait de demander comment la mise en mouvement d
 
 ## Plan détaillé
 
-Le plan part d’une situation dans laquelle l’anticipation du spectateur est facile à expliquer. Il éprouve ensuite ce repère quand l’objet change d’usage, puis quand l’objet devient difficile à suivre. Chaque mouvement mobilise plusieurs exemples autour d’une même question.
+Pour la première partie, l’essai part d’une situation dans laquelle l’anticipation du spectateur est facile à expliquer. Il éprouve ensuite ce repère quand l’objet change d’usage, puis quand l’objet devient difficile à suivre. Chaque mouvement mobilise plusieurs exemples autour d’une même question.
 
 ### Partie I — Le spectateur reconnaît des trajectoires organisées
 
@@ -73,7 +75,7 @@ Le plan part d’une situation dans laquelle l’anticipation du spectateur est 
 #### Solution
 
 - **II.1 — Un geste de métier peut devenir une action à regarder.** Dans le document 6, le four et les boîtes situent la manipulation dans une cuisine. La pâte visible au-dessus des mains a une forme qui se déploie. Sa déformation donne un enjeu particulier à la trajectoire et à la réception. Selon la suite des gestes et leur présentation, le spectateur peut lire une opération de préparation ou suivre la composition d’une performance. La photographie fournit l’indice d’un lancer et invite à chercher, dans le temps, l’organisation des reprises.
-- **II.2 — La composition change le rôle de l’objet.** Dans *Smashed* de Gandini Juggling, les pommes deviennent des agrès de jonglage tout en restant reconnaissables comme des objets ordinaires. Les lancers composés en groupe rendent leur circulation sensible. Rapporter cet exemple à la pâte à pizza apporte une distinction. La pâte se transforme physiquement au cours du geste. Pour les pommes, c’est d’abord le rôle donné à l’objet par la composition qui change. Dans les deux cas, le public peut reconnaître du jonglage en suivant la manière dont le mouvement est repris.
+- **II.2 — La composition change le rôle de l’objet.** Dans *Smashed* de Gandini Juggling, les pommes deviennent des agrès de jonglage tout en restant reconnaissables comme des objets ordinaires. Les premières cascades à l’unisson rendent leur circulation sensible. Rapporter cet exemple à la pâte à pizza apporte une distinction. La pâte se transforme physiquement au cours du geste. Pour les pommes, c’est d’abord le rôle donné à l’objet par la composition qui change. Dans les deux cas, le public peut reconnaître du jonglage en suivant la manière dont le mouvement est repris. Plus tard dans *Smashed*, des pommes s’écrasent au sol et la réception attendue n’a pas lieu.
 - *Transition.* La pomme et la pâte restent identifiables dans leur course. D’autres propositions déplacent l’intérêt vers un contact, une dispersion ou la transformation d’une forme que le regard peine à isoler.
 
 ### Partie III — Des formes limites obligent à examiner la relation entre le geste et la matière
@@ -98,7 +100,7 @@ Le plan part d’une situation dans laquelle l’anticipation du spectateur est 
 | Document 4, compagnie Non Nova, Phia Ménard, *P.P.P.*, photo de Jean-Luc Beaujault, 2011 | Arc de matière claire et traces au sol. La date est celle donnée par la légende. | III.1 et projet de numéro, trajectoire et trace |
 | Document 5, Adrien M & Claire B, *Faire corps*, photo de Vinciane Lebrun, La Gaîté Lyrique, 2020 | Mains et volutes lumineuses dans le même cadre. Examiner ce qu’il faudrait voir pour établir une réponse de la forme au geste. | III.3, perception de la relation geste-forme |
 | Document 6, photo de pizza acrobatique, Casa Pizza | Pâte au-dessus des mains, four visible. Le lieu et la déformation de la pâte donnent un sens particulier au lancer. | II.1 et projet, déformation de l’objet |
-| Gandini Juggling, *Smashed*, 2010 | Les pommes gardent leur apparence familière et acquièrent une fonction dans les lancers du groupe. | II.2, référence de culture circassienne |
+| Gandini Juggling, *Smashed*, 2010 | Les cascades à l’unisson font attendre une réception. L’écrasement des pommes déjoue cette attente. | II.2, référence de culture circassienne |
 
 ## Introduction et conclusion rédigées
 
@@ -133,7 +135,7 @@ Dans *Le dernier pli*, solo d’environ trois minutes, le public découvre d’a
 
 Le matériau est une feuille blanche au format A3. Une table stable et sombre est placée de biais devant un public frontal, avec un espace libre au sol du côté où tombera la feuille. Un éclairage fixe couvre ces deux surfaces. Le silence et la taille de la feuille rendent perceptibles les plis et le bruit du papier. Depuis la salle, on doit pouvoir voir à la fois le bord de la table et l’avant-bras qui vient s’y placer.
 
-Le point de départ est le geste familier qui consiste à retenir une feuille qui glisse. Le modèle transpose cette expérience ordinaire en exercice de plateau. La photographie de *P.P.P.* inspire le choix d’une forme qui laisse une trace du mouvement, ici les plis qui restent visibles au sol. La pâte du document 6 suggère de traiter la déformation comme une donnée du geste. La boule peut être lancée avec précision, tandis que la feuille ouverte invite à passer par des appuis.
+Le point de départ est le geste familier qui consiste à retenir une feuille qui glisse. Le jongleur y reconnaît son réflexe de préparer la réception d’une balle et choisit de le contrarier à la fin du solo. La photographie de *P.P.P.* inspire le choix d’une forme qui laisse une trace du mouvement, ici les plis qui restent visibles au sol. La pâte du document 6 suggère de traiter la déformation comme une donnée du geste. La boule peut être lancée avec précision, tandis que la feuille ouverte invite à passer par des appuis.
 
 ### Déroulement du numéro
 
@@ -145,8 +147,8 @@ Le point de départ est le geste familier qui consiste à retenir une feuille qu
 | Temps indicatif | Action sur le plateau | Effet pour le spectateur |
 | --- | --- | --- |
 | De 0 min à 0 min 40 | À hauteur de poitrine, lancer la boule de papier d’une main à l’autre à intervalles réguliers. Laisser un bref temps d’attente avant le dernier lancer de la série. | Le public associe la trajectoire à un rattrapage dans la main. La pause attire l’attention sur l’instant du départ. |
-| De 0 min 40 à 2 min 05 | Déplier la boule sur l’avant-bras gauche. L’incliner pour faire glisser la feuille vers la table. La guider jusqu’au bord et l’accueillir sur l’avant-bras droit. Reprendre le trajet dans l’autre sens. | Le trajet se lit désormais dans une succession de supports. La répétition donne un rythme aux glissements, même quand l’objet reste en contact avec une surface. |
-| De 2 min 05 à 3 min | Répéter deux réceptions sur l’avant-bras à la sortie de la table. À la troisième, engager le même geste, retirer l’appui, puis immobiliser le bras et suivre la feuille du regard jusqu’au sol. | Le public reconnaît la préparation du geste et éprouve le changement. L’arrêt laisse un temps pour voir la feuille dépliée et les marques de son état initial. |
+| De 0 min 40 à 2 min 05 | Ouvrir la boule et étendre la feuille sur l’avant-bras gauche. Incliner le bras pour faire glisser la feuille vers la table. La guider jusqu’au bord et l’accueillir sur l’avant-bras droit. Relever le bras droit au-dessus du plateau et l’incliner pour renvoyer la feuille vers le bras gauche en passant par la table. | Le trajet se lit désormais dans une succession de supports. La répétition donne un rythme aux glissements, même quand l’objet reste en contact avec une surface. |
+| De 2 min 05 à 3 min | Recevoir deux fois la feuille sur l’avant-bras et la ramener chaque fois sur la table. Au troisième passage, engager le même geste, puis retirer l’appui au dernier moment. Laisser tomber la feuille, garder un instant le bras en suspens, puis baisser les yeux vers le sol et rester immobile. | Le public reconnaît la préparation du geste et éprouve le changement. L’arrêt laisse un temps pour voir la feuille dépliée et les marques de son état initial. |
 
 > [!METHODE]
 > La **composition** organise les actions dans le temps et l’espace. Donner une fonction à chaque moment. Ici, la répétition installe une attente, le changement de support la déplace et le retrait du bras la déjoue. Une chute devient un événement de la composition quand elle prend place dans une suite de gestes qui la rendent lisible.
@@ -172,7 +174,7 @@ Le point de départ est le geste familier qui consiste à retenir une feuille qu
 ## Pièges à éviter
 
 > [!PIEGE]
-> Un paragraphe par document risque de juxtaposer les exemples. Faites répondre les documents à une même question. Le contraste entre les pommes de *Smashed* et la pâte en cuisine permet par exemple de distinguer la fonction scénique d’un objet et sa transformation physique.
+> Un paragraphe par document risque de juxtaposer les exemples. Faites répondre les documents à une même question. Le contraste entre les pommes des premières cascades de *Smashed* et la pâte en cuisine permet par exemple de distinguer la fonction scénique d’un objet et sa transformation physique.
 
 > [!PIEGE]
 > Quand une conclusion repose sur une suite d’actions, précisez ce qu’une image fixe permet d’établir. Les points clairs de *Faire corps* et les mains sont visibles ensemble. Pour parler de reprise d’une forme lumineuse, il faut décrire la réponse de la forme au geste comme un critère à vérifier.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Le sujet `25-NSIJ2ME1` du 18 juin 2025 comporte 15 pages. L’épreuve dure 3 h 30, sans calculatrice. Les trois exercices indépendants sont à traiter.
@@ -565,7 +567,7 @@ Le texte déchiffré est **`BRAVO`**.
 
 #### Solution
 
-Si $p$ est le rang en clair, $k$ celui de la clé et $c$ le rang chiffré, alors le chiffrement calcule le reste de $p+k$ modulo 26. Pour inverser cette opération, on retranche le rang de la clé du rang chiffré à chaque position.
+Notons $p$ le rang en clair et $k$ celui de la clé. Le rang chiffré $c$ est le reste de $p+k$ modulo 26. Pour inverser cette opération, on retranche le rang de la clé du rang chiffré à chaque position.
 
 $$\boxed{p = (c-k) \bmod 26}$$
 
@@ -638,7 +640,9 @@ Pour vérifier l’origine d’un message signé, Bob pourrait contrôler sa sig
 
 #### Solution
 
-HTTPS est **HTTP transporté dans une connexion TLS**. Lors d’une connexion initiale, le serveur présente un certificat qui relie sa clé publique au nom du site. Le navigateur contrôle la validité du certificat, sa chaîne de confiance et sa correspondance avec le nom demandé. Durant la négociation TLS, le serveur prouve qu’il possède la clé privée associée, et les deux parties établissent des clés de session.
+HTTPS est **HTTP transporté dans une connexion TLS**. Lors d’une connexion initiale, le serveur présente un certificat qui relie sa clé publique au nom du site. Le navigateur contrôle la validité du certificat, sa chaîne de confiance et sa correspondance avec le nom demandé. Durant la négociation TLS, le serveur prouve qu’il possède la clé privée associée.
+
+Pour établir les clés de session, le navigateur et le serveur utilisent généralement un **échange de clés asymétrique**. Chacun combine une valeur secrète qu’il a choisie avec une valeur publique envoyée par l’autre. Ils obtiennent ainsi le même secret sans le transmettre et en déduisent les clés de session.
 
 Ces clés symétriques servent ensuite à chiffrer les données HTTP et à vérifier leur intégrité. Le navigateur peut ainsi détecter une modification des données entre lui et le serveur.
 

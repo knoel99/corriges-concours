@@ -1,8 +1,10 @@
-# Bac technologique STI2D — bac STI2D 2I2D SIN 2025 - Bateau nettoyeur 2025 · Corrigé guidé
+# Bac technologique STI2D — 2I2D SIN 2025 · Le bateau nettoyeur des mers · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -63,7 +65,7 @@ $$\boxed{p \simeq 0{,}0056\ \%}$$
 ### Q1.3
 
 > [!INDICATION]
-> Dans le DT2, partir de l’exigence générale « Dépolluer les océans » et suivre ses branches principales. Repérer les fonctions qui complètent la collecte et le traitement.
+> Dans le DT2, partir de l’exigence générale « Dépolluer les océans » et suivre ses branches principales. Repérer les fonctions qui complètent la collecte et le traitement. Vérifier aussi quelles missions sont prévues dans la mise en situation et quels locaux leur sont destinés dans le DT3.
 
 #### Solution
 
@@ -72,6 +74,8 @@ Trois exigences du DT2 complètent la collecte et le traitement.
 - **Naviguer en haute mer** en utilisant le moins d’énergie possible (1.3).
 - **Limiter l’empreinte carbone** du bateau (1.4), en exploitant la force du vent pour la propulsion et en produisant de l’électricité pour les équipements de bord.
 - **Sensibiliser les populations** à l’état de l’océan (1.5), notamment en recevant le public à quai pour des conférences et des activités pédagogiques.
+
+La mise en situation prévoit aussi **l’accueil de missions scientifiques** pour quantifier, caractériser et localiser les nappes de déchets plastiques. Le laboratoire destiné aux chercheurs figure dans le DT3.
 
 > [!METHODE]
 > Une exigence décrit ce que le système doit faire. Un critère de performance précise la valeur attendue pour vérifier cette exigence. Dans le DT2, la vitesse de transit précise ainsi l’exigence de navigation.
@@ -120,7 +124,7 @@ $$S_R = 0{,}058 \times 4{,}6425\ \mathrm{km^2\,h^{-1}}$$
 $$\boxed{S_R \simeq 0{,}269\ \mathrm{km^2\,h^{-1}}}$$
 
 > [!METHODE]
-> La largeur balayée est une longueur et la vitesse est une longueur par unité de temps. Leur produit est une aire par unité de temps. Le contrôle des dimensions permet de repérer une largeur laissée en mètres.
+> La largeur balayée est une longueur et la vitesse est une longueur par unité de temps. Leur produit est une aire par unité de temps. Vérifier aussi les unités. Avec une largeur en mètres et une vitesse en km/h, on obtiendrait des m·km/h à convertir en km²/h.
 
 ### Q2.3
 
@@ -247,6 +251,8 @@ $$P_{\mathrm{disp}} = d P_{\mathrm{max}}$$
 | Hydrogénérateur | 160 | 83 % | **132,8** |
 | Unité de valorisation des déchets | 57 | 0 % | **0** |
 
+Sur le DR2, reporter les puissances des éoliennes et de l’hydrogénérateur. Les trois cases grisées de la ligne photovoltaïque restent vides. La valeur de 33,5 kW sert ici à la comparaison avec la journée type.
+
 ### Q3.5
 
 > [!INDICATION]
@@ -296,7 +302,7 @@ $$m_{\mathrm{fioul}} = 23{,}65\ \mathrm{t}$$
 
 $$C_{\mathrm{fioul,transit}} = m_{\mathrm{fioul}} C_{\mathrm{fioul}}$$
 
-$$\boxed{C_{\mathrm{fioul,transit}} = 23\,650\ \text{€}}$$
+$$\boxed{C_{\mathrm{fioul,transit}} = 23\,650\ \text{euros}}$$
 
 > [!METHODE]
 > Partir de l’unité du résultat. En multipliant les kW·h par des kg par kW·h, il reste des kg. Pour passer à des euros à partir d’un prix en euros par tonne, convertir cette masse en tonnes.
@@ -336,11 +342,11 @@ $$m_{\text{évitée}} = 15{,}48\ \mathrm{t}$$
 
 $$C_{\mathrm{gain}} = m_{\text{évitée}} C_{\mathrm{fioul}}$$
 
-$$\boxed{C_{\mathrm{gain}} = 15\,480\ \text{€ par transit}}$$
+$$\boxed{C_{\mathrm{gain}} = 15\,480\ \text{euros par transit}}$$
 
 On peut vérifier l’économie à partir du coût restant. Les générateurs fournissent encore 38 MW·h, ce qui représente 8,17 t de fioul et une dépense de 8 170 €.
 
-$$C_{\mathrm{gain}} = (23\,650 - 8\,170)\ \text{€}$$
+$$C_{\mathrm{gain}} = (23\,650 - 8\,170)\ \text{euros}$$
 
 ### Q3.9
 
@@ -418,7 +424,7 @@ Le diagramme de séquence ordonne les messages dans le temps. L’algorigramme t
 ### QA.1
 
 > [!INDICATION]
-> Suivre le DTS1 de haut en bas. Identifier le lancement par l’opérateur, la phase d’autotest, la préparation de la charge puis la mise en route.
+> Suivre le DTS1 de haut en bas. Repérer le remplissage de l’incinérateur et utiliser la case déjà renseignée du DRS1 pour placer les actions qui l’entourent.
 
 > [!INDICATION]
 > Faire correspondre les deux commandes envoyées au ventilateur avec les deux branches de température du DRS1.
@@ -534,7 +540,7 @@ $$\boxed{T_{\mathrm{max}} = 1\,638{,}3\,^\circ\mathrm{C}}$$
 
 #### Solution
 
-Pour représenter la température maximale affichée au DTS2 au dixième de degré, le code requis est
+Pour représenter au dixième de degré la température maximale à l’entrée de l’échangeur (800 °C au capteur TT-W2003 du DTS2), le code requis est
 
 $$N_{\mathrm{requis}} = \frac{T}{0{,}1\,^\circ\mathrm{C}}$$
 
@@ -594,11 +600,11 @@ Une adresse IPv4 compte 32 bits. Le préfixe de sous-réseau fixe la partie rés
 
 Le masque /24 conserve les trois premiers octets des adresses IPv4 du schéma. Le réseau est **192.168.110.0/24**. Les adresses se terminant par 0 et 255 sont réservées au réseau et à la diffusion.
 
-$$N_{\mathrm{hôtes}} = 2^{32-24}-2$$
+$$N_{\text{hôtes}} = 2^{32-24}-2$$
 
-$$N_{\mathrm{hôtes}} = 254$$
+$$N_{\text{hôtes}} = 254$$
 
-$$N_{\mathrm{libres}} = N_{\mathrm{hôtes}}-7$$
+$$N_{\mathrm{libres}} = N_{\text{hôtes}}-7$$
 
 $$\boxed{N_{\mathrm{libres}} = 247}$$
 

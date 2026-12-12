@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette quatrième épreuve d’admissibilité de la voie Orient, commune au concours interne et au troisième concours, dure **3 heures**, coefficient **2** ; toute note inférieure à 10/20 est éliminatoire. Les trois commandes, repérées ici Q1 à Q3 dans l’ordre des tirets du sujet, sont à rédiger **en anglais**. Il ne s’agit pas de résumer les neuf documents : le communiqué doit pouvoir être publié, les réponses doivent pouvoir être citées par un journaliste, et les propos de l’ambassadeur doivent permettre à son interlocuteur de répondre.
@@ -14,12 +16,13 @@ Les limites s’appliquent à chaque pièce séparément : **360 à 440 mots**, 
 
 | Pièces | Ce qu’elles permettent de dire | Précaution d’emploi |
 |---|---|---|
-| Résolution 5/14, doc. 8 ; rappel du mandat par le PNUE, doc. 3 | Le 2 mars 2022, l’Assemblée des Nations unies pour l’environnement a demandé l’ouverture d’une négociation sur un instrument juridiquement contraignant couvrant tout le cycle de vie, y compris la pollution du milieu marin. | Le dispositif du doc. 8 n’est pas lisible dans l’extraction. Le doc. 3 confirme le mandat et précise que le futur instrument peut combiner approches obligatoires et volontaires. La résolution n’a pas adopté le traité. |
+| Résolution 5/14, doc. 8 et rappel du mandat par le PNUE, doc. 3 | Le 2 mars 2022, l’Assemblée des Nations unies pour l’environnement a demandé de négocier un instrument juridiquement contraignant sur la pollution plastique, y compris en milieu marin, couvrant tout le cycle de vie des plastiques. | Le paragraphe 3 de la résolution permet de combiner mesures contraignantes et volontaires, comme le rappelle le PNUE. Le paragraphe 12 prévoit la convocation, après les négociations, d’une conférence diplomatique pour adopter l’instrument et l’ouvrir à la signature. |
 | Bilan du PNUE et analyse du Forum économique mondial, doc. 3 et 2 | À Genève, en août 2025, les délégations n’ont pas trouvé de consensus sur un texte mais ont décidé de poursuivre les négociations. La production, les substances, le financement et les décisions futures restent en discussion. | Ne pas désigner de responsable national de l’échec. Nairobi en novembre 2026 est le cadre fixé par l’énoncé. |
 | France Diplomatie et appel de Nice, doc. 5 et 6 | La position française se lit dans cinq demandes : objectif mondial sur les polymères primaires ; élimination progressive ciblée ; conception obligatoire plus sûre ; financement ; traité capable d’évoluer. L’appel comptait 95 soutiens nationaux au 10 juin 2025. | Ce sont des demandes politiques. L’objectif porte sur **la production et la consommation** ; ce n’est pas un quota uniforme imposé à chaque État. |
 | Proposition révisée de la présidence du 15 août 2025, doc. 1 | Les articles 4 à 9 donnent des exemples de mesures sur les produits, la conception, les fuites, les déchets et la transition juste. Les articles 10 à 15 éclairent le soutien, les plans, les rapports et l’évaluation. | Même une phrase sans crochets appartient à un projet sous la seule responsabilité de la présidence. L’annexe A n’est pas fournie : utiliser les **critères** de l’article 4, non une prétendue liste de produits interdits. |
 | Éclairage du Forum et plaidoyer du WWF, doc. 2 et 4 | Ils aident à expliquer pourquoi le recyclage ne suffit pas et ce que des règles de conception changeraient pour les entreprises. | Une estimation de déchets n’est pas une mesure de la production. Le chiffre arrondi de 460 millions de tonnes du doc. 5 désigne la **production annuelle**. Une demande du WWF n’est pas une décision de l’ONU. |
-| Notice sur l’INC-5.3 et extrait sur les déchets mal gérés, doc. 7 et 9 | Les intitulés identifient le sujet des pièces, mais leur contenu ne peut pas être lu dans le texte fourni. | Ne déduire ni calendrier du doc. 7, ni classement géographique du doc. 9. L’argument en faveur d’un soutien aux systèmes de collecte peut être étayé par les doc. 1, 2 et 6. |
+| Notice du PNUE sur l’INC-5.3, doc. 7 (p. 35) | Le PNUE annonçait pour le 7 février 2026 à Genève une journée consacrée aux questions d’organisation et d’administration, notamment à l’élection de la présidence du comité. | Aucune négociation de fond n’y était prévue. La notice ne donne pas de numéro de session pour Nairobi. |
+| Carte des déchets plastiques mal gérés, doc. 9 (p. 40) | Les quantités de déchets plastiques mal gérés, exprimées en kilogrammes par an, varient fortement d’une zone à l’autre. Les doc. 1, 2 et 6 étayent l’argument en faveur d’un soutien aux systèmes de collecte. | La carte ne mesure ni la production de plastique ni les rejets en mer. Elle ne fournit pas de classement des pays. |
 
 ## Problématique
 

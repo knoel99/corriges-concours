@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve écrite d’arts du cirque du mardi 17 juin 2025 dure 3 h 30. Elle comprend deux parties obligatoires de 10 points chacune. L’usage de la calculatrice et du dictionnaire est interdit. Le sujet demande d’abord d’expliquer en quoi l’expression « être le funambule de sa vie » éclaire les spectacles de la compagnie Les Colporteurs, en mobilisant tout ou partie du dossier et sa culture. Il faut ensuite composer un numéro qui évoque la vie d’artiste de cirque. L’énoncé laisse libres la discipline, la distribution et la durée du numéro.
@@ -44,7 +46,7 @@ Un découpage possible réserve 25 minutes à la lecture du dossier et à l’in
 
 Cette question relie le travail physique au sens que le public peut donner aux situations présentées. Le mot « travail » permet d’examiner aussi bien les réglages du corps que l’apprentissage collectif et la composition des tableaux. Les « parcours de vie » reprennent la portée de l’expression et permettent de s’intéresser au souvenir de Rigot, aux expériences des autres artistes et à la manière dont ils leur donnent une forme partageable.
 
-Une autre formulation possible est **comment Les Colporteurs font-ils éprouver au public la fragilité d’un équilibre et la possibilité de le retrouver ?** Elle invite à étudier les effets de rythme, de suspension et de reprise ainsi que les appuis concrets. Il faut alors expliquer en quoi ces effets peuvent prendre un sens qui dépasse le temps du numéro.
+La question **« Comment Les Colporteurs font-ils éprouver au public la fragilité d’un équilibre et la possibilité de le retrouver ? »** offre une autre piste. Elle invite à étudier les effets de rythme, de suspension et de reprise ainsi que les appuis concrets. Il faut alors expliquer en quoi ces effets peuvent prendre un sens qui dépasse le temps du numéro.
 
 ## Plan détaillé
 
@@ -72,7 +74,7 @@ La progression part de ce que l’on peut observer dans le geste, examine les re
 #### Solution
 
 - **II.1 — L’accord entre pratiques devient une condition du geste.** Les sept artistes de *Le Fil sous la neige* arrivent avec des techniques différentes. Selon Rigot, un mouvement peut créer une onde qui compromet l’équilibre de l’autre. Le vocabulaire commun permet d’anticiper des réactions, de mieux régler les départs et d’installer des réflexes de vigilance. C’est une condition de sécurité et d’unité scénique. On peut rapprocher cette organisation de la coexistence de plusieurs figures dans la photographie, sans attribuer à ce cliché un incident ou une action qui se prolongerait hors du cadre.
-- **II.2 — Le soutien peut devenir un signe scénique.** À gauche dans la photographie, des mains se rejoignent. Dans l’affiche de Camille Sauvage, une main vient du bas du cadre au voisinage d’un pied nu et attire le regard vers un appui possible. Le rouge du titre et la diagonale du fil associent l’idée de prendre la route à ce gros plan sur un geste de soutien. Dans *Man on Wire*, le récit des préparatifs de Philippe Petit fait percevoir l’engagement du groupe derrière la traversée que les spectateurs voient accomplie par un seul corps. Les Colporteurs peuvent faire lire cet engagement à même le dispositif scénique, quand les regards et les gestes d’autres artistes entrent dans le champ du spectateur.
+- **II.2 — Le soutien peut devenir un signe scénique.** À gauche dans la photographie, des mains se rejoignent. Dans l’affiche de Camille Sauvage, une main vient du bas du cadre au voisinage d’un pied nu et attire le regard vers un appui possible. Le rouge du titre et la diagonale du fil associent l’idée de prendre la route à ce gros plan sur un geste de soutien. Dans sa présentation de *Sur la route…*, Rigot explique comment le duo avec la funambule Sanja Kosonen lui permet, après son accident, de faire danser son corps blessé. La recherche d’un équilibre à deux devient une manière de poursuivre sa vie d’artiste. Dans *Man on Wire*, le récit des préparatifs de Philippe Petit fait percevoir l’engagement du groupe derrière la traversée que les spectateurs voient accomplie par un seul corps. Les Colporteurs peuvent faire lire cet engagement à même le dispositif scénique, quand les regards et les gestes d’autres artistes entrent dans le champ du spectateur.
 - *Transition.* L’accord technique facilite aussi l’invention commune. Les situations naissent des expériences que les artistes apportent et mettent au travail ensemble.
 
 ### Partie III — L’écriture par tableaux donne forme à des fragments de vie
@@ -128,7 +130,7 @@ L’image du funambule traduit le travail des Colporteurs parce que l’apprenti
 
 Le plateau frontal comporte trois repères utiles au mouvement. Au fond à jardin, la valise contient les deux balles souples et reste hors du trajet des artistes. La diagonale est l’axe de répétition. L’avant-scène est le lieu où les visages et le regard adressé au public deviennent lisibles. Les sons de la valise et des semelles donnent un rythme commun aux deux interprètes. Le premier éclairage valorise le point de départ. L’élargissement de la lumière de face accompagne l’accès à l’avant-scène. La zone de déplacement et les balles restent visibles pendant tout le jeu.
 
-**Rappel de cours.** Un *motif* est une forme reconnaissable qui revient et se transforme. Une *phrase* de jonglage organise des gestes dans un ordre et un rythme. La répétition peut figurer l’entraînement quand chaque reprise règle un détail. Le *relais* modifie la distribution des rôles quand la même phrase passe d’un corps à l’autre. Le passage d’un jeu côte à côte à une adresse commune donne un sens différent au même rythme.
+**Rappel de cours.** Un *motif* est une forme reconnaissable qui revient et se transforme. Une *phrase* de jonglage organise des gestes dans un ordre et un rythme. La répétition peut figurer l’entraînement quand chaque reprise règle un détail. Le *relais* modifie la distribution des rôles quand la même phrase passe d’un corps à l’autre. Le passage du face-à-face des jongleurs à une adresse commune au public donne un sens différent au même rythme.
 
 ### Déroulement du numéro
 
@@ -158,7 +160,7 @@ Pour obtenir une première version, les deux artistes essaient séparément le m
 
 Un regard extérieur placé face au plateau permet de tester deux moments. Au relais, a-t-il vu le premier artiste s’arrêter de lui-même, puis le second lui proposer une reprise ? À l’avant-scène, voit-il les deux réceptions et comprend-il que l’échange lui est à présent adressé ? Selon ce retour, les artistes peuvent ralentir le premier arrêt ou ouvrir leur orientation de façon à laisser voir la paume. En cas de balle échappée, ils suspendent ensemble le jeu, récupèrent la balle quand l’espace est libre et reprennent sur le rythme convenu. L’arrêt volontaire du milieu du numéro reste repérable par l’immobilité de la balle dans la main.
 
-La démarche de Rigot suggère une autre manière de préparer ce travail. À partir de mots comme *doute*, *route* et *appui*, chacun propose un geste bref. Le duo assemble ensuite les propositions qui se répondent. Cette transposition conserve l’idée d’une composition à partir d’expériences partagées tout en l’appliquant au jonglage.
+Pour composer le relais, les jongleurs transposent la démarche de Rigot (document 2). À partir des mots *doute* et *appui*, chacun propose un geste bref. Le duo associe le geste arrêté avant le lancer à la paume offerte. En essayant les deux gestes avec et sans pause, les artistes peuvent vérifier si le public distingue l’offre d’aide d’une simple passe. Cette transposition conserve l’idée d’une composition à partir d’expériences partagées tout en l’appliquant au jonglage.
 
 ## Pièges à éviter
 

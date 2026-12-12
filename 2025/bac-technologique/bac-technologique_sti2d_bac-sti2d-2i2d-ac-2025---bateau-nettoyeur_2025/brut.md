@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve d’ingénierie, innovation et développement durable (2I2D), enseignement spécifique Architecture et construction, étudie le Manta, un catamaran conçu pour collecter et valoriser les déchets plastiques marins. La durée est de 4 heures et la calculatrice est autorisée selon les modalités de la page de garde.
@@ -82,15 +84,15 @@ $$\boxed{S_R\approx 0{,}269\ \mathrm{km^2\cdot h^{-1}}}$$
 
 #### Solution
 
-Le produit de la densité surfacique de déchets par la surface ratissée en une heure donne la masse horaire.
+La surface ratissée en une heure vaut $S_R\times 1\ \mathrm{h}$. Avec une densité de déchets de 250 kg·km⁻², la masse récoltée pendant cette heure vaut
 
-$$M_h=\sigma_d S_R$$
+$$M_h=\sigma_d S_R\times 1\ \mathrm{h}$$
 
-$$M_h\approx 67{,}3\ \mathrm{kg\cdot h^{-1}}$$
+$$\boxed{M_h\approx 67{,}3\ \mathrm{kg}}$$
 
 Le DT4 prévoit 20 heures de collecte de surface par jour.
 
-$$M_j=M_h\times 20\ \mathrm{h}$$
+$$M_j=20\,M_h$$
 
 $$\boxed{M_j\approx 1{,}35\ \mathrm{t}}$$
 
@@ -99,6 +101,25 @@ $$\boxed{M_j\approx 1{,}35\ \mathrm{t}}$$
 #### Solution
 
 Sur le DR1, partir de l’abscisse 22 h, tracer une verticale jusqu’à la droite bleue, puis une horizontale jusqu’à l’axe des masses. Laisser ces deux traits visibles. L’intersection avec l’axe vertical se situe juste au-dessus de 1,75 t.
+
+```text
+      Déchets traités (t)
+ 2,00 |
+      |                                     .--
+      |                                 .--'
+ 1,76 |·······························*'
+      |                          .--' |
+      |                      .--'     |
+      |                  .--'         |
+      |              .--'             |
+      |           .-'                 |
+      |       .--'                    |
+      |   .--'                        |
+      +--'                            |
+      |                               |
+ 1,00 +-------+-------+-------+-------+-------+  Durée (h)
+     14      16      18      20      22      24
+```
 
 **La capacité est d’environ 1,76 t en 22 h.** Elle couvre la récolte estimée à 1,70 t par jour avec les quatre modes de collecte, avec une marge d’environ 60 kg dans le modèle de l’énoncé.
 
@@ -251,7 +272,15 @@ $$T=\frac{N_{\mathrm{tr}}\times21}{365}\ \mathrm{ans}$$
 
 $$\boxed{T\approx 2{,}56\ \mathrm{ans}}$$
 
-**Le projet est « Discutable »**, puisque ce délai se situe entre 2 et 3 ans sous cette hypothèse. Le retour effectif dépend de la fréquence annuelle des transits.
+**Le projet est « Discutable »**, puisque ce délai se situe entre 2 et 3 ans sous cette hypothèse.
+
+Le DT4 prévoit une semaine à terre après chaque mission. Si une mission de trois semaines procure l’économie d’un transit, le cycle complet dure 28 jours. À ce rythme, le temps de retour devient
+
+$$T_{\text{cycle}}=\frac{N_{\mathrm{tr}}\times28}{365}\ \mathrm{ans}$$
+
+$$\boxed{T_{\text{cycle}}\approx 3{,}42\ \mathrm{ans}}$$
+
+La qualification serait alors **« Rejetée »**, le délai dépassant 3 ans. Le sujet ne précise pas le nombre annuel de transits, donc la qualification dépend du rythme retenu.
 
 ## Partie 4 — Comment choisir les matériaux les plus adéquats pour la construction de la coque ?
 
@@ -346,18 +375,20 @@ $$M_f(x)=\frac{p_{\mathrm{ELU}}}{2}x(L-x)$$
 | $x$ (m) | 0,00 | 1,90 | 3,80 | 5,70 | 7,60 |
 | $M_f(x)$ (kN·m) | 0,00 | 16,25 | 21,66 | 16,25 | 0,00 |
 
-Reporter ces points sur le DRS3 et tracer la parabole concave, nulle aux deux appuis.
+Reporter ces points sur le DRS3 et tracer la parabole concave, nulle aux deux appuis. L’axe vertical se lit en kN·m. L’unité kN·m⁻¹ imprimée sur le DRS3 correspond à une charge linéique.
 
 ```text
-Mf (kN·m)
-21,66 |                    *
-      |              _.-'   '-._
-16,25 |          *.-'           '-.*
-      |       .-'                   '-.
-      |    .-'                         '-.
- 0,00 | *                                 *
-      +-------------------------------------- x (m)
-        0       1,90     3,80    5,70     7,60
+       Mf (kN·m)
+21,66  |              ..---*---..
+       |           .-'           '-.
+16,25  |        .*'                 '*.
+       |      .-                       -.
+       |    .-                           -.
+       |   -                               -
+       | .-                                 -.
+       |-                                     -
+ 0,00  *---------+---------+---------+---------*  x (m)
+       0       1,90      3,80      5,70      7,60
 ```
 
 La symétrie de la parabole place son sommet à mi-portée.
@@ -478,7 +509,7 @@ $$\Phi_{\mathrm{disponible}}=80\times 15{,}2\ \mathrm{W}$$
 
 $$\Phi_{\mathrm{disponible}}=1\,216\ \mathrm{W}$$
 
-**Le dimensionnement est suffisant.** La puissance disponible dépasse le besoin d’environ 1 086 W, avec une marge d’environ 130 W dans les conditions étudiées.
+**Le dimensionnement est suffisant.** Les 1 216 W disponibles couvrent le besoin d’environ 1 086 W et laissent une marge d’environ 130 W dans les conditions étudiées.
 
 ## Bilan
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de 4 heures étudie le centre aquatique Balsan’éo de Châteauroux, dans l’Indre. La partie commune vaut 12 points (2 h 30 indicatives) et la partie spécifique Énergies et environnement 8 points (1 h 30 indicative). Elles se traitent dans l’ordre choisi, sur des copies séparées. Tous les documents réponses sont à rendre.
@@ -75,7 +77,9 @@ Une résistance thermique surfacique mesure l’opposition d’une paroi au tran
 
 #### Solution
 
-Pour chaque paroi, le coefficient surfacique vaut $U=1/R_t$ et la déperdition par kelvin vaut $D=US$. Les coefficients $U$ sont arrondis au centième, comme dans le DR1. On obtient $U_{11}\approx 1{,}41\ \mathrm{W\cdot m^{-2}\cdot K^{-1}}$ en prenant l’inverse de $0{,}71$ et $U_A=0{,}16\ \mathrm{W\cdot m^{-2}\cdot K^{-1}}$ en prenant l’inverse de $6{,}25$.
+Pour chaque paroi, le coefficient surfacique vaut $U=1/R_t$ et la déperdition par kelvin vaut $D=US$. Les coefficients $U$ sont arrondis au centième, comme dans le DR1.
+
+On obtient $U_{11}\approx 1{,}41\ \mathrm{W\cdot m^{-2}\cdot K^{-1}}$ en prenant l’inverse de $0{,}71$. Pour la toiture A, l’inverse de $6{,}25$ donne $U_A=0{,}16\ \mathrm{W\cdot m^{-2}\cdot K^{-1}}$.
 
 | Repère du DR1 | $S$ (m²) | $R_t$ (m²·K·W⁻¹) | $U$ (W·m⁻²·K⁻¹) | $D$ (W·K⁻¹) |
 |---|---:|---:|---:|---:|
@@ -647,7 +651,15 @@ $$
 
 C’est environ 71 % de moins que les 2 952 kWh théoriques du DRS2 pour la halle. Sur la même plage de 7 h à 20 h, l’éclairage continu consommerait 3 731 kWh par semaine. **La commande selon l’éclairement naturel réduit la durée d’allumage et la consommation.**
 
-Avec une interpolation linéaire entre les points du DTS6, le seuil est franchi à la hausse vers 8 h 01 et à la baisse vers 18 h 18. Sous cette autre hypothèse, la durée d’allumage est d’environ 2,71 h par jour et l’énergie hebdomadaire d’environ 779 kWh. Les deux résultats sont des estimations fondées sur les points simulés du DTS6.
+Cette commande horaire ne garantit toutefois pas les 500 lx entre 18 h (712 lx) et 19 h (0 lx). Avec une interpolation linéaire entre les points du DTS6, le seuil est franchi à la hausse vers 8 h 01 et à la baisse vers 18 h 18. Une commande qui réagit dès le franchissement du seuil rallume donc les luminaires environ 42 minutes avant 19 h.
+
+Aux deux heures complètes d’allumage (7 h–8 h et 19 h–20 h) s’ajoutent deux fractions d’heure. Le matin, l’éclairement passe de 486 à 1 738 lx en une heure. Il ne manque que 14 lx à 8 h, soit $14/1\,252$ de la hausse horaire. Le soir, il faut éclairer pendant que la lumière naturelle décroît de 500 à 0 lx, soit pendant $500/712$ d’heure.
+
+$$
+t_{\text{jour}}=\left(2+\frac{500-486}{1\,738-486}+\frac{500}{712}\right)\ \mathrm{h}
+$$
+
+La durée d’allumage est alors d’environ 2,71 h par jour. Sur sept jours à 41 kW, le calcul avec la durée non arrondie donne **environ 779 kWh par semaine**. Les deux résultats sont des estimations fondées sur les points simulés du DTS6.
 
 > [!METHODE]
 > Les valeurs du tableau servent à repérer des intervalles d’allumage. Ici, 20 h est la borne de fin de la plage étudiée.

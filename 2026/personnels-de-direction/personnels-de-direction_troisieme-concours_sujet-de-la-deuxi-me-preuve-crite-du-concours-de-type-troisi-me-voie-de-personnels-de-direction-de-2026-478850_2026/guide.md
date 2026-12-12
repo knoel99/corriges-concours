@@ -1,8 +1,10 @@
-# Personnels de direction Troisième concours — sujet de la deuxi me preuve crite du concours de type troisi me voie de personnels de direction de 2026 478850 2026 · Corrigé guidé
+# Personnels de direction, troisième concours 2026 — Deuxième épreuve écrite d’admissibilité (note de synthèse) · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -30,7 +32,7 @@ Le plan prévoit dès la rentrée 2025 un projet d’orientation dans chaque ét
 
 #### Solution
 
-Dans le tableau d’Amiens, le taux de décisions favorables à la seconde GT à âge et note au brevet identiques décroît de la catégorie favorisée A à la catégorie défavorisée D. Il passe de 92,9 % à 84,8 % pour les filles et de 87,2 % à 75,4 % pour les garçons. Dans chaque catégorie, le taux est supérieur pour les filles. Le tableau laisse ouverte la question de la formation de ces écarts.
+Le tableau d’Amiens porte sur des élèves de 15 ans ayant obtenu 10 de moyenne aux épreuves du DNB. Le taux de décisions d’orientation en seconde GT décroît de la catégorie favorisée A à la catégorie défavorisée D. Il passe de 92,9 % à 84,8 % pour les filles et de 87,2 % à 75,4 % pour les garçons. Dans chaque catégorie, le taux est supérieur pour les filles. Le tableau laisse ouverte la question de la formation de ces écarts.
 
 > [!METHODE]
 > La différence entre deux taux s’exprime en points de pourcentage. Entre 92,9 % et 84,8 %, elle est de 8,1 points. Une variation relative rapporte cet écart au taux de référence.
@@ -45,7 +47,7 @@ Dans le tableau d’Amiens, le taux de décisions favorables à la seconde GT à
 
 #### Solution
 
-La note d’analyse n° 125 de France Stratégie identifie l’origine sociale comme le facteur qui pèse le plus sur les acquis, les aspirations et le regard de l’institution. Les différences de progression et de mixité au collège préparent les bifurcations. À caractéristiques sociales données, le poids propre de l’ascendance migratoire apparaît globalement limité. Les aspirations des enfants d’immigrés sont néanmoins moins souvent satisfaites à caractéristiques comparables.
+Des trois facteurs étudiés dans la note d’analyse n° 125 de France Stratégie, l’origine sociale pèse le plus sur les parcours scolaires, devant le genre et l’ascendance migratoire. Elle influe sur les acquis, les aspirations et le regard de l’institution. Les différences de progression et de mixité au collège préparent les bifurcations. À caractéristiques sociales données, le poids propre de l’ascendance migratoire apparaît globalement limité. Les aspirations des enfants d’immigrés sont néanmoins moins souvent satisfaites à caractéristiques comparables.
 
 Pour lire le graphique, comparez les deux groupes à la même date et rapportez chaque part à son groupe de départ, en sixième en 2007. En 2011-2012, 79,3 % du groupe d’origine favorisée et 35,8 % du groupe d’origine modeste sont en seconde GT. En 2013-2014, les parts en terminale générale sont de 57,7 % et 16,3 %.
 
@@ -66,7 +68,7 @@ Le plan part du diagnostic, définit les apprentissages du parcours et en dégag
 
 | Question à traiter | Plan Avenir | Rossignol | Barasz et Furic |
 | --- | --- | --- | --- |
-| Où se jouent les inégalités ? | Déterminismes sociaux, territoriaux et de genre. | Écarts à âge et note identiques. | Inégalités cumulées et spécialités genrées. |
+| Où se jouent les inégalités ? | Déterminismes sociaux, territoriaux et de genre. | Décisions différentes à âge égal et à moyenne égale aux épreuves du DNB. | Inégalités cumulées et spécialités genrées. |
 | Pourquoi construire un parcours ? | Apprentissage continu et droit à l’erreur. | Mesure ponctuelle à l’issue du collège. | Bifurcations préparées de longue date. |
 | Que doit permettre l’accompagnement ? | Dialogue, découverte des formations et métiers. | Comparer les décisions à résultats proches. | Suivre les aspirations et les parcours effectifs. |
 
@@ -77,8 +79,8 @@ Le plan part du diagnostic, définit les apprentissages du parcours et en dégag
 
 #### Solution
 
-- **I.1 — Poser le diagnostic local.** Reprendre le recul sur deux ans, l’écart de plus de 15 % avec les vœux et les choix de spécialités professionnelles. Le taux de demandes de seconde GT et celui de décisions favorables parmi les demandeurs éclairent deux étapes de l’orientation.
-- **I.2 — Interpréter les écarts.** Les écarts à note égale observés par Rossignol invitent à examiner le rôle des aspirations et des jugements scolaires décrit par Barasz et Furic. L’accès à la seconde GT et le choix d’une spécialité au sein d’une voie interviennent à des étapes distinctes.
+- **I.1 — Poser le diagnostic local.** Le taux d’orientation en seconde GT baisse depuis deux ans et se situe nettement sous la moyenne nationale. Dans le collège, les décisions en faveur de cette voie sont inférieures de plus de 15 % aux vœux des familles. En voie professionnelle, les choix de spécialités sont très genrés. Le taux de demandes de seconde GT et celui de décisions favorables parmi les demandeurs éclairent deux étapes de l’orientation.
+- **I.2 — Interpréter les écarts.** Les écarts observés par Rossignol à moyenne égale aux épreuves du DNB invitent à examiner le rôle des aspirations et des jugements scolaires décrit par Barasz et Furic. L’accès à la seconde GT et le choix d’une spécialité au sein d’une voie interviennent à des étapes distinctes.
 
 ### Partie II — Construire progressivement la capacité à s’orienter
 
@@ -103,7 +105,7 @@ Le plan part du diagnostic, définit les apprentissages du parcours et en dégag
 ## Pièges à éviter
 
 > [!PIEGE]
-> Conservez le « plus de 15 % » de l’énoncé. Son dénominateur et son mode de calcul restent indéterminés.
+> Conservez le « plus de 15 % » de l’énoncé. Les vœux des familles servent de référence, mais le détail du calcul manque. On ne peut en déduire ni un écart en points ni un taux de refus.
 
 > [!PIEGE]
 > Précisez, pour chaque comparaison, s’il s’agit de décisions d’orientation ou de situations scolaires observées.

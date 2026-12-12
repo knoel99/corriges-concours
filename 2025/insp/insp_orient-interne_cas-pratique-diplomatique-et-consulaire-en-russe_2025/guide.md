@@ -4,89 +4,117 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Il s’agit de produire un écrit diplomatique en russe, non de traduire à la suite les pièces du dossier. La difficulté tient autant au choix de ce que l’on peut annoncer qu’à la formulation russe de l’annonce. Le libellé de la page 2 manque dans l’extraction : **le plan proposé est celui d’un communiqué possible**, choisi parce que le document 3 contient des faits déjà publics.
+Cette cinquième épreuve d’admissibilité de la section Europe orientale et Asie centrale demande deux textes en russe. Le premier conseiller de l’ambassade de France en Ouzbékistan prépare pour l’ambassadrice **un projet de communiqué pour les médias ouzbeks**, puis **des éléments de langage pour son interview à la télévision ouzbèke**. La difficulté tient autant au choix de ce que l’on peut annoncer qu’à la formulation russe de l’annonce.
 
-L’épreuve dure trois heures, coefficient 2 ; une note inférieure à 10/20 est éliminatoire. Le russe ne figure pas parmi les langues pour lesquelles le dictionnaire est autorisé. Sur un dossier complet, on peut réserver 30 minutes à la lecture de la commande et des pièces, 35 minutes au relevé des faits et au plan, 95 minutes à la rédaction et 20 minutes à la relecture.
+L’épreuve dure trois heures, coefficient 2. Une note inférieure à 10/20 est éliminatoire. Le russe ne figure pas parmi les langues pour lesquelles le dictionnaire est autorisé. On peut réserver 30 minutes à la lecture de la commande et des pièces, 35 minutes au relevé des faits et au plan, 95 minutes à la rédaction et 20 minutes à la relecture.
 
 ## Analyse du dossier
 
 > [!INDICATION]
-> Distinguer ce que la page de garde prescrit pour l’épreuve de ce que la page « Sujet » devrait préciser pour cette situation particulière.
+> Relire la mise en situation et les deux tirets de la page 2. Qui a décidé de fermer les frontières, qui a fourni l’avion et qui a organisé le retour ?
 
 > [!INDICATION]
-> Pour chaque pièce, vérifier si l’on peut lire une affirmation complète, ou seulement reconnaître un média et une date.
+> Pour chaque pièce, relever un exemple utile au public ouzbek. Quels verbes distinguent une réalisation, un accord et une simple proposition ?
 
 #### Solution
 
-La langue est imposée. En revanche, l’énumération « note verbale, mémorandum, communiqué de presse ou éléments de langage » ne dit pas quel acte était demandé en 2025. Ni la fonction du rédacteur, ni son interlocuteur, ni l’occasion de la prise de parole ne sont récupérables.
+**La situation consulaire (p. 2).** En pleine pandémie et crise sanitaire en Asie centrale, les autorités ouzbèkes ont décidé de fermer les frontières. Elles ont mis un avion spécial à la disposition de la France. L’ambassade a ainsi organisé le retour en France de ressortissants français, dont des touristes. Le sujet ne précise ni la date du vol ni le nombre de passagers.
 
-Les documents 1, 2 et 4 ne livrent que des repères de presse ; du document 5 ne subsiste que la mention « juin 2024 ». Le document 3 permet, lui, d’identifier deux événements distincts : la **commission mixte**, organisée à Paris par la Direction générale du Trésor et coprésidée par les ministres, et le **forum d’affaires**, organisé par MEDEF International à la fin du déplacement. Les signatures relèvent de la commission ; les chiffres de participation concernent le forum.
+- **Document 1.** De janvier à juillet 2024, environ 12 200 Français ont visité l’Ouzbékistan, soit 31,2 % de plus que sur les mêmes mois de 2023. Les 10 780 visiteurs venus pour les loisirs font partie de ce total. Le total des cinq catégories, 12 153, s’arrondit bien à 12 200.
+- **Document 2.** En novembre 2023, les deux pays ont annoncé le lancement d’une chambre de commerce commune et signé des protocoles financiers sur l’eau potable. Les vols affrétés vers Samarcande, Boukhara et Khiva restent une proposition dans ce document.
+- **Document 3.** Le 4 juin 2024, à Paris, Franck Riester et Laziz Kudratov coprésident la dixième réunion de la commission économique mixte. Les deux ministres signent l’accord de prêt pour Chimgan. Le forum d’affaires organisé ensuite par MEDEF International réunit près de 50 **participants** issus de plus d’une vingtaine **d’entreprises**.
+- **Document 4.** Au salon du tourisme de Paris, le comité ouzbek du tourisme et un représentant des professionnels français sont convenus de préparer des circuits thématiques et des actions de promotion. C’est un exemple de coopération qui complète les chiffres de fréquentation.
+- **Document 5.** L’accord avec l’AP-HP prévoit la formation de soignants ouzbeks en France et la venue de médecins français en Ouzbékistan. Il porte aussi sur le partage d’expérience en matière de soins d’urgence. La pédiatrie et l’oncologie figurent parmi les extensions possibles.
 
 ## Problématique
 
 > [!INDICATION]
-> Relire le passage sur les résultats de la réunion. À quel objet se rapporte chacun des verbes exprimant un engagement des parties ?
+> Quel lien peut-on faire entre l’aide ponctuelle apportée aux voyageurs et des projets qui engagent les deux pays dans la durée ?
 
 #### Solution
 
-**Comment annoncer ce que les ministres ont signé tout en précisant ce qui reste à organiser ?** Le lecteur doit comprendre à quoi le crédit est destiné et à quoi servirait la feuille de route. Un titre du type « Signature d’une feuille de route économique » déplacerait la signature d’un instrument vers un autre.
+**Comment remercier les autorités ouzbèkes pour leur aide au rapatriement et faire connaître au public ouzbek les progrès de la coopération franco-ouzbèke en pleine crise sanitaire ?** Le communiqué part du retour des voyageurs pour aborder la santé et le tourisme. À la télévision, l’ambassadrice peut élargir le propos à l’eau potable et aux relations économiques en expliquant ce que les projets changent pour les habitants.
 
 ## Plan détaillé
 
-### Partie I — Ouvrir sur le résultat de la réunion
+### Partie I — Préparer le communiqué de l’ambassade
 
 > [!INDICATION]
-> Chercher un fait assez précis pour faire le titre. Dans le premier paragraphe, donner au lecteur de quoi identifier l’événement et les signataires.
+> Chercher un fait assez précis pour faire le titre. Le premier paragraphe permet-il de comprendre à qui s’adressent les remerciements et pourquoi ?
 
 > [!INDICATION]
-> Rattacher chaque précision financière à son nom : le montant désigne-t-il un prêt, un coût de construction ou un versement effectué ?
+> Associer à chacun des deux secteurs cités dans le premier tiret une initiative commune. Comment parler des voyages tout en tenant compte de la fermeture des frontières ?
 
 #### Solution
 
-- **I.1 — Situer et attribuer.** Le 4 juin 2024, à Paris, Franck Riester et Laziz Kudratov coprésident la dixième réunion de la commission. Ce sont les deux ministres, et non l’entreprise MND, qui signent l’accord intergouvernemental.
-- **I.2 — Définir la portée de chaque annonce.** Le prêt direct du Trésor porte sur 39,8 millions d’euros pour la station touristique toutes saisons de Chimgan, projet porté par MND. Pour la feuille de route, écrire « достигли принципиальной договорённости о подготовке » : l’entente porte sur sa préparation, pas sur l’approbation d’un texte définitif.
+- **I.1 — Situer et attribuer.** Remercier les autorités ouzbèkes pour l’avion spécial. Rappeler sobrement la décision de fermeture et le rôle de l’ambassade dans le retour des Français.
+- **I.2 — Montrer la réciprocité.** Préciser le rôle de chacun dans les échanges médicaux. Les soignants ouzbeks se formeront en France et les médecins français partageront leur expérience en Ouzbékistan.
+- **I.3 — Donner une perspective aux voyageurs.** Relier la hausse de la fréquentation en 2024 aux projets de circuits en précisant les mois de la comparaison. Exprimer un espoir de reprise des voyages dès que la situation sanitaire le permettra, sans annoncer de réouverture.
 
-### Partie II — Expliquer l’intérêt de la coopération
+### Partie II — Préparer l’interview de l’ambassadrice
 
 > [!INDICATION]
 > Choisir un secteur dans lequel le texte permet d’identifier à la fois une priorité ouzbèke et la contribution d’acteurs français. Quel exemple vaut mieux qu’une liste de sociétés ?
 
 #### Solution
 
-- **II.1 — Donner le contexte économique.** Distinguer les dates : 2017 marque le début de la politique d’ouverture évoquée ; 2021 est le point de départ de la série de records annuels d’exportations françaises relevée par le Service économique. Le constat est celui publié en juin 2024, pas une statistique actualisée pour 2025.
-- **II.2 — Montrer comment les partenaires travaillent.** Dans le secteur de l’eau, la partie ouzbèke présente les priorités d’Uzsuvtaminot ; l’AFD, Eiffage et Suez interviennent à partir de leurs projets. Cet échange illustre l’utilité de la commission sans supposer la conclusion d’un marché. Le forum clôt ensuite le récit du déplacement : près de 50 **participants**, issus de plus d’une vingtaine **d’entreprises**.
+- **II.1 — Prendre la parole.** Employer le féminin dans « Я искренне признательна ». Après les remerciements, partir d’une préoccupation du téléspectateur, par exemple la qualité des soins d’urgence. Relier ensuite l’intérêt des Français pour l’Ouzbékistan aux perspectives touristiques.
+- **II.2 — Définir la portée de chaque annonce.** Le prêt direct du Trésor de 39,8 millions d’euros concerne la station touristique toutes saisons de Chimgan, projet porté par MND. Pour la feuille de route, « достигли принципиальной договорённости о подготовке » restitue l’accord de principe sur sa préparation. Le document ne fait état d’aucune signature de cette feuille de route.
+- **II.3 — Montrer comment les partenaires travaillent.** Dans le secteur de l’eau, la partie ouzbèke présente les priorités d’Uzsuvtaminot. L’AFD, Eiffage et Suez interviennent à partir de leurs projets. Cet échange illustre l’utilité de la commission sans supposer la conclusion d’un marché. Pour les relations d’affaires, rapprocher l’ouverture économique de 2017 et l’annonce de la chambre de commerce en 2023.
 
-## Proposition rédigée en russe
+## Projet de communiqué en russe
 
 > [!INDICATION]
-> Rédiger d’abord le titre et les deux phrases sur les engagements. Relues seules, ces phrases doivent rester exactes, sans suggérer ni décaissement du prêt ni signature de la feuille de route.
+> Relire le titre et les deux premiers paragraphes seuls. Le lecteur peut-il distinguer le geste des autorités ouzbèkes de l’action de l’ambassade ?
 
 #### Solution
 
-**Пресс-релиз**
+**Проект пресс-релиза Посольства Франции в Узбекистане**
 
-**Франция и Узбекистан подписали соглашение о кредите на строительство курорта в районе Чимгана**
+**Франция благодарит Узбекистан за помощь в возвращении французских граждан на родину**
 
-4 июня 2024 года в Париже состоялось десятое заседание совместной экономической комиссии Франции и Узбекистана. Её сопредседатели — министр-делегат Франции по вопросам внешней торговли Франк Ристер и министр инвестиций, промышленности и торговли Республики Узбекистан Лазиз Кудратов — подписали межправительственное соглашение о предоставлении прямого кредита Казначейства Франции.
+**Ташкент.** Посольство Франции в Республике Узбекистан выражает искреннюю признательность узбекским властям за то, что они предоставили Франции специальный самолёт.
 
-Кредит в размере 39,8 млн евро предназначен для строительства круглогодичного курорта в районе Чимгана. Проект ведёт французская компания MND. Стороны также достигли принципиальной договорённости о подготовке экономической дорожной карты. Она позволила бы отслеживать ход реализации проектов французских компаний в Узбекистане.
+В условиях пандемии и кризиса в сфере здравоохранения в Центральной Азии власти Узбекистана приняли решение о закрытии границ. Благодаря содействию узбекской стороны посольство смогло организовать возвращение во Францию наших сограждан, в том числе туристов.
 
-С 2017 года, когда Узбекистан по инициативе президента Шавката Мирзиёева взял курс на открытость, французские компании расширили своё присутствие в стране. Рост экономики Узбекистана поддерживает спрос на потребительские товары и требует развития инфраструктуры. С 2021 года объём французского экспорта в Узбекистан ежегодно достигал нового максимума. Растёт и число инвестиционных проектов, особенно в коммунальном хозяйстве и возобновляемой энергетике.
+Один из приоритетов франко-узбекского сотрудничества — охрана здоровья. Соглашение с объединением парижских больниц AP-HP предусматривает подготовку и переподготовку медицинских работников Узбекистана во Франции. В свою очередь, французские врачи приедут в Узбекистан, чтобы поделиться опытом с коллегами. В числе общих приоритетов — качество экстренной медицинской помощи и санитарная безопасность.
 
-Первую отраслевую дискуссию посвятили водным ресурсам. Узбекская сторона представила приоритеты национального оператора водоснабжения Uzsuvtaminot. Представители Французского агентства развития (AFD) и компаний Eiffage и Suez обсудили эти приоритеты на примере собственных проектов. По вопросам энергетики выступили, в частности, представители EDF и Voltalia, по вопросам транспорта — представители Airbus и Alstom.
+Наши страны развивают сотрудничество и в области туризма. По данным Агентства по статистике Республики Узбекистан, с января по июль 2024 года страну посетили около 12 200 граждан Франции. Это на 31,2 % больше, чем за тот же период 2023 года. На международной туристической выставке в Париже представители Комитета по туризму Узбекистана и французских туристических организаций договорились совместно разрабатывать новые тематические маршруты и проводить презентации, посвящённые туристическим возможностям Узбекистана.
 
-В завершение визита Лазиза Кудратова состоялся деловой форум, организованный MEDEF International. Он собрал около 50 участников, представлявших более 20 компаний.
+Посольство надеется, что туристические поездки возобновятся, как только позволит эпидемиологическая обстановка.
+
+## Éléments de langage en russe
+
+> [!INDICATION]
+> Lire chaque message à voix haute. Peut-il servir de réponse à une question du journaliste sans qu’il faille reprendre tout le communiqué ?
+
+> [!INDICATION]
+> Rattacher chaque précision financière à son objet. Le montant désigne-t-il un prêt, un coût de construction ou un versement effectué ?
+
+#### Solution
+
+**Ключевые сообщения для интервью посла Франции узбекскому телевидению**
+
+- **Солидарность в трудную минуту.** Я искренне признательна властям Узбекистана за предоставленный нам специальный самолёт. Благодаря этой помощи наши сограждане смогли вернуться домой, к своим семьям.
+- **Сотрудничество врачей.** Что даёт наш обмен опытом пациентам? Одна из наших общих задач — повысить качество экстренной медицинской помощи. Узбекские специалисты смогут изучить, как эта помощь организована во Франции. Мы также рассматриваем возможность расширить сотрудничество в педиатрии и онкологии.
+- **Интерес к Узбекистану.** За первые семь месяцев 2024 года 10 780 французов приехали в вашу страну именно на отдых. Их привлекают богатая история и культура Узбекистана. Ещё в ноябре 2023 года прозвучало предложение организовать чартерные рейсы из городов Франции в Самарканд, Бухару и Хиву. Сейчас для нас главное — безопасность поездок.
+- **Туризм круглый год.** 4 июня 2024 года в Париже состоялось десятое заседание совместной экономической комиссии Франции и Узбекистана. Наши министры подписали межправительственное соглашение о предоставлении прямого кредита Казначейства Франции. Кредит в размере 39,8 млн евро предназначен для строительства круглогодичного курорта в районе Чимгана. Проект ведёт французская компания MND.
+- **Питьевая вода.** В ноябре 2023 года наши страны подписали финансовые протоколы по улучшению питьевого водоснабжения в Узбекистане. Как это сотрудничество выглядит на практике? На заседании совместной экономической комиссии в Париже наши узбекские партнёры представили приоритеты национального оператора водоснабжения Uzsuvtaminot. Представители Французского агентства развития и компаний Eiffage и Suez обсудили эти приоритеты на примере собственных проектов.
+- **Деловые связи.** С 2017 года, когда Узбекистан по инициативе президента Шавката Мирзиёева взял курс на открытость, французские компании расширили своё присутствие в стране. В ноябре 2023 года наши страны объявили о запуске совместной торговой палаты. Её задача — помочь предпринимателям двух стран найти партнёров.
+- **Дальнейшие шаги.** Нам важно следить за тем, как продвигаются проекты французских компаний в Узбекистане. С этой целью в июне 2024 года в Париже мы достигли принципиальной договорённости о подготовке экономической дорожной карты.
 
 ## Méthode et pièges
 
 > [!METHODE]
-> Adapter l’entrée en matière à l’acte demandé. Un communiqué commence par une information publiable. Une note verbale identifie les institutions en présence et emploie la troisième personne, avec une formule telle que « свидетельствует своё уважение ». Un mémorandum expose l’objet du dossier et les positions en présence. Des éléments de langage doivent pouvoir être prononcés par l’orateur désigné. Changer seulement le titre du texte ne suffit donc pas à changer de genre.
+> Adapter l’entrée en matière à l’acte demandé. Un communiqué commence par une information publiable. Des éléments de langage doivent pouvoir être prononcés par l’orateur désigné. Comparer la formule institutionnelle « Посольство Франции в Республике Узбекистан выражает искреннюю признательность » avec le remerciement personnel « Я искренне признательна ».
 
 > [!PIEGE]
-> Deux traductions changeraient le fond du dossier : « станция » ne désigne pas ici la station touristique, qui est un « круглогодичный курорт » ; « товарооборот » désignerait les échanges dans les deux sens, alors que le record porte sur le seul « французский экспорт в Узбекистан ». Pour le montant, conserver la virgule décimale et la devise : « 39,8 млн евро ».
+> En russe, « круглогодичный курорт » désigne la station touristique ouverte toute l’année. « Станция » évoquerait par exemple une gare. Pour le montant, conserver la virgule décimale et la devise dans « 39,8 млн евро ». Le document 3 évoque aussi les records annuels des exportations françaises depuis 2021. « Французский экспорт в Узбекистан » traduit ce flux, tandis que « товарооборот » englobe les deux sens du commerce.
 
 ## Bilan
 
-À la relecture, poser trois questions à chaque annonce : **qui a agi, par quel acte, sur quel objet ?** Cette vérification permet de distinguer le ministre qui signe, l’entreprise qui porte le projet et les partenaires qui en discuteront le suivi. Avec les pages manquantes, la première étape serait de rétablir le mandat avant de décider quels éléments de ce communiqué conserver.
+À la relecture, vérifier **qui a agi, par quel acte et sur quel objet**. Le communiqué doit remercier les autorités ouzbèkes et illustrer les deux domaines demandés. Pour l’interview, vérifier que chaque message associe une idée à un fait du dossier et que l’ambassadrice peut le prononcer sans promettre un vol, un financement supplémentaire ou une date de réouverture.

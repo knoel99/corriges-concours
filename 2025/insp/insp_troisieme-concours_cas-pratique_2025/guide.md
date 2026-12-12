@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 La quatrième épreuve d’admissibilité du troisième concours dure **quatre heures**, pour un coefficient 2. Le sujet comporte une commande professionnelle et sept documents. Aucun nombre de mots n’est imposé. Le destinataire est la cheffe du SSJCF : elle n’a pas besoin d’une introduction générale à l’IA, mais de savoir ce qui va changer pour ses équipes, ce qu’elle peut décider et ce qui justifierait de revoir sa décision.
@@ -47,11 +49,13 @@ Les articles 3 et 4 distinguent les données traitées, conservées six mois, de
 ### Document 2 — La création du SSJCF, groupe de travail du 9 septembre 2020
 
 > [!INDICATION]
-> Distinguer un rattachement attesté par la lettre de mission d’une répartition des rôles que vous allez proposer.
+> Repérer les services réunis en 2020. À qui une équipe du réseau peut-elle adresser une difficulté de droit soulevée par une alerte ?
 
 #### Solution
 
-Le titre situe le document dans l’histoire de l’organisation du service, mais son contenu n’est pas restitué dans l’extraction. Le rattachement à la DGFiP et le destinataire de la note sont certains puisqu’ils figurent dans la commande. Pour préciser davantage l’organisation existante, il faudrait relever sur les pages originales les attributions et liens entre unités. On peut, sans les inventer, répartir **pour le projet** les rôles de pilotage métier, d’appui technique et de décision locale.
+Le 1er octobre 2020, le SSJCF réunit le service juridique de la fiscalité et celui du contrôle fiscal. La réorganisation vise à garantir la sécurité juridique du contribuable à toutes les étapes, de l’accompagnement en amont du contrôle jusqu’au contentieux. Elle rapproche le pilotage des contrôles, l’expertise juridique et la mission Requêtes et valorisation au sein d’une même sous-direction. Les sous-directions de la sécurité juridique des particuliers et des professionnels traitent en premier ressort les demandes de solution du réseau dans leurs domaines respectifs.
+
+Ce partage suggère deux circuits pour le pilote. Une erreur récurrente de rapprochement doit remonter aux concepteurs des listes. Une difficulté d’interprétation fiscale appelle une réponse du service juridique compétent, que les autres unités pourront réutiliser.
 
 ### Document 3 — Les constats de la Cour des comptes, 18 juillet 2024
 
@@ -67,11 +71,13 @@ Les infrastructures sécurisées et les dispositifs de protection des données c
 ### Document 4 — Assemblée nationale, rapport d’information du 6 juin 2024
 
 > [!INDICATION]
-> Pour exploiter un chiffre sur l’usage des nouvelles technologies dans le contrôle fiscal, de quelles précisions sur la population et la période auriez-vous besoin ?
+> Quel périmètre couvre le montant annoncé pour CFVR ? Que recommande la rapporteure pour vérifier l’apport de ces outils ?
 
 #### Solution
 
-Le titre atteste l’objet du rapport de la commission des finances. Le corps de l’extrait n’est pas lisible ici. Sur l’original, il faudrait identifier, pour chaque résultat utile, l’année, le type de contribuable, le stade du contrôle et le dénominateur. En l’état, les chiffres utilisables pour la trajectoire du service sont ceux de la **commande**, sans les attribuer au rapport parlementaire.
+La rapporteure spéciale, Charlotte Leduc, indique que le projet informatique CFVR, estimé à **34,5 millions d’euros**, a abouti en 2023. Ce chiffre ne donne ni le coût complet de l’exploitation des listes depuis 2014 ni le budget disponible pour former les agents. Elle recommande de mesurer les résultats financiers impôt par impôt, de suivre les contrôles toutes origines confondues et de rapprocher les gains de productivité de l’évolution des effectifs. Une hausse des contrôles issus des listes peut en effet masquer un recul des initiatives locales.
+
+Elle propose aussi d’associer agents et syndicats aux évolutions des outils et de créer une commission indépendante réunissant notamment syndicats, CNIL et élus pour examiner la transparence des outils et rechercher d’éventuels biais. Cette commission et le moratoire sur les suppressions de postes dans les services de contrôle sont des **recommandations**. La cheffe de service peut organiser les retours du terrain et porter ces propositions auprès de la direction générale.
 
 ### Document 5 — Didier Rambaud et Sylvie Vermeillet, Sénat, 2023-2024
 
@@ -80,7 +86,11 @@ Le titre atteste l’objet du rapport de la commission des finances. Le corps de
 
 #### Solution
 
-Le rapport thématique sur l’IA et l’avenir du service public couvre l’impôt, les prestations sociales et la lutte contre la fraude. Le SSJCF n’est chargé ici que du volet fiscal. Les pages disponibles ne permettent pas de reprendre les exemples ou conclusions du rapport. En particulier, la proximité des enjeux de détection ne permet pas de transposer à un contribuable une procédure applicable à un allocataire.
+Le rapport thématique sur l’IA et l’avenir du service public couvre l’impôt, les prestations sociales et la lutte contre la fraude. Le SSJCF n’est chargé ici que du volet fiscal. La proximité des enjeux de détection ne permet pas de transposer à un contribuable une procédure applicable à un allocataire.
+
+Le Sénat distingue les croisements fondés sur des règles explicites et l’apprentissage automatique, qui représente une partie seulement de l’exploration de données. L’indicateur global de ciblage ne permet donc pas d’isoler l’effet de l’IA. Le rapport donne pour **cibles en 2024** une part de contrôles issus de l’exploration de données de 36 % pour les particuliers et de 50 % pour les professionnels. Il ne fournit pas ici de taux de réalisation. Pour les particuliers, la commande fixe à 50 % la part visée dans la programmation d’ici 2027.
+
+Dans le projet distinct **Foncier innovant**, un agent vérifie chaque anomalie après rapprochement des images aériennes et des données cadastrales. Dans les neuf départements pilotes de 2022, 23 744 piscines ont été reconnues taxables sur environ 40 000 détectées. L’exemple montre le travail qui subsiste après la détection. Il ne permet pas d’estimer le taux de confirmation des listes CFVR.
 
 ### Document 6 — CFE-CGC, groupe de travail informatif du 7 juin 2022
 
@@ -89,7 +99,11 @@ Le rapport thématique sur l’IA et l’avenir du service public couvre l’imp
 
 #### Solution
 
-Le compte rendu porte sur les projets numériques du SSJCF. Les interventions ne sont pas lisibles ; on ne peut en déduire ni un accord syndical ni une procédure arrêtée. La distinction est utile au plan d’action : informer les agents d’une nouvelle fiche est différent de leur faire tester cette fiche, recueillir leurs objections et leur montrer les modifications retenues avant le déploiement.
+Au groupe de travail de 2022, l’administration et la délégation UNSA/CGC saluent l’association des fiscalistes à la production des listes du bureau SJCF-1D, issu de la mission Requêtes et valorisation. La délégation signale néanmoins que le tri préalable a conduit à écarter plus des trois quarts des sociétés d’une liste. Ce cas illustre la charge de vérification, sans donner un taux général de faux positifs. Les anomalies peuvent remonter au bureau par les pôles interrégionaux de programmation des directions spécialisées de contrôle fiscal (DIRCOFI).
+
+Les positions divergent aussi sur l’origine des contrôles. L’administration indique compter les seuls contrôles résultant des listes. Les représentants signalent que des initiatives locales portant sur des sociétés également inscrites sur une liste seraient créditées au ciblage national. D’où l’intérêt de dater la source déterminante dès la programmation.
+
+Le projet PILAT, destiné à relier les étapes du contrôle jusqu’au recouvrement, fournit un précédent de participation avec quarante groupes de dix agents volontaires chargés de tester les fonctionnalités. La tenue d’une réunion d’information ne vaut pas accord syndical. La distinction est utile au plan d’action : informer les agents d’une nouvelle fiche est différent de leur faire tester cette fiche, recueillir leurs objections et leur montrer les modifications retenues avant le déploiement.
 
 ### Document 7 — Solidaires Finances publiques, enquête de décembre 2024
 
@@ -98,7 +112,9 @@ Le compte rendu porte sur les projets numériques du SSJCF. Les interventions ne
 
 #### Solution
 
-La critique du **4 septembre 2023**, lisible dans la commande, porte sur l’absence de concertation et la crainte de suppressions de postes. L’enquête de **décembre 2024** a pour objet l’impact de l’IA sur les missions et les conditions de travail. Ses résultats ne sont pas lisibles dans le texte fourni. Avant de citer une proportion, il faudrait vérifier la question posée, l’effectif des répondants et le périmètre de l’enquête. Le défaut de résultat quantifiable n’invalide pas l’alerte de 2023 : il justifie de documenter localement l’expérience des agents.
+La critique du **4 septembre 2023**, lisible dans la commande, porte sur l’absence de concertation et la crainte de suppressions de postes. L’enquête de **décembre 2024** a pour objet l’impact de l’IA sur les missions et les conditions de travail. Adressée à toute la DGFiP, elle a recueilli **4 199 réponses**. Parmi les répondants, 20,6 % déclarent utiliser l’IA. Parmi les utilisateurs interrogés, 85,7 % déclarent n’avoir reçu aucune formation à son utilisation dans leur mission.
+
+Dans le tableau sur la charge de travail, 48,32 % des réponses indiquent une hausse, 40,35 % une stabilité et 11,33 % une baisse. Le tableau sur les erreurs regroupe les réponses « Génère des erreurs » (35,26 %) et « Génère beaucoup d’erreurs » (16,07 %), soit 51,33 %. Ce dernier chiffre mesure une perception, sans renseigner la proportion de fiches erronées. Ces réponses ne sont pas extrapolables à l’ensemble du SSJCF. Elles justifient de mesurer localement le temps de tri et de vérifier les acquis en formation.
 
 ## Problématique
 
@@ -111,13 +127,15 @@ La critique du **4 septembre 2023**, lisible dans la commande, porte sur l’abs
 
 ## Plan détaillé
 
-Le plan suit les deux mouvements de la commande : établir ce que l’intensification change, puis rendre cette transformation praticable. Trois rapprochements documentaires évitent la juxtaposition des sources.
+Le plan suit les deux mouvements de la commande : établir ce que l’intensification change, puis rendre cette transformation praticable. Les rapprochements suivants évitent la juxtaposition des sources.
 
 | Éléments à rapprocher | Conséquence pour le raisonnement |
 |---|---|
 | L’arrêté de 2014 et les cibles de 2027 | Une hausse des volumes ne modifie pas à elle seule les finalités du traitement ni les habilitations. |
 | Les montants de 2022 et l’analyse de la Cour | La valeur des dossiers trouvés ne dit pas ce qu’aurait produit une autre méthode de programmation avec les mêmes moyens. |
-| L’alerte syndicale de 2023 et le constat de la Cour sur les emplois | Il faut instruire les effets sur la charge et les parcours professionnels, pas seulement mieux expliquer le logiciel. |
+| Le service réorganisé en 2020 et les échanges de juin 2022 | L’expertise fiscale améliore les listes. Le désaccord sur le décompte des initiatives locales appelle une règle d’attribution vérifiable. |
+| L’alerte syndicale de 2023, l’enquête de 2024 et les constats de la Cour | Le temps gagné en programmation peut être absorbé par le tri en aval. Il faut protéger le temps de formation et mesurer la charge à chaque étape. |
+| Les deux rapports parlementaires | Pour évaluer l’apport du ciblage, distinguer règles simples et apprentissage, puis comparer les résultats par impôt et par origine de programmation. |
 
 ### Partie I — Du signal à l’acte fiscal : identifier le gain et le déplacement du travail
 
@@ -130,7 +148,7 @@ Le plan suit les deux mouvements de la commande : établir ce que l’intensific
 #### Solution
 
 - **I.1 — Situer l’opportunité.** Le rapprochement de données à grande échelle permet de détecter une incohérence qui n’apparaît pas à la lecture isolée d’une déclaration. Le bénéfice attendu est double : rechercher des manquements autrement peu visibles et rendre du temps aux agents pour l’examen de fond. C’est un argument d’équité fiscale, non la promesse que le modèle traitera spontanément toutes les situations de façon égale. Employer les chiffres de la commande pour établir l’intérêt du projet, pas pour annoncer des recettes futures.
-- **I.2 — Décrire le geste professionnel qui change.** Hier déjà, l’agent pouvait travailler à partir d’une requête. Avec davantage de fiches issues du ciblage, une part plus grande de son temps risque d’être déterminée par les arrivées de listes. Il lui faut un motif lisible, une source et une période à vérifier, la faculté d’écarter ou de compléter le signal, puis un circuit de retour. Exemple de travail, et non fait rapporté par le dossier : une déclaration rectificative rend une alerte caduque. La bonne suite est de classer la fiche et de signaler le décalage de mise à jour. Exiger une ouverture de contrôle pour atteindre un objectif de volume dégraderait ici la performance.
+- **I.2 — Décrire le geste professionnel qui change.** Hier déjà, l’agent pouvait travailler à partir d’une requête. Avec davantage de fiches issues du ciblage, une part plus grande de son temps risque d’être déterminée par les arrivées de listes. Il lui faut un motif lisible, une source et une période à vérifier, la faculté d’écarter ou de compléter le signal, puis un circuit de retour. Exemple de travail, et non fait rapporté par le dossier : une déclaration rectificative rend une alerte caduque. La bonne suite est de classer la fiche et de signaler le décalage de mise à jour. Exiger une ouverture de contrôle pour atteindre un objectif de volume dégraderait ici la performance. L’exploration de textes envisagée en 2022 (document 6) ajoute un autre risque. Sur une déclaration de succession, l’agent peut retrouver plus vite un nom, mais doit relire le passage d’origine et éliminer une éventuelle homonymie.
 - **I.3 — Protéger le jugement et la procédure.** Si les contrôles passés ont surtout porté sur certaines situations, les prendre comme seul guide peut renforcer ce déséquilibre. La programmation locale conserve donc une fonction de découverte. Une revue d’échantillons de fiches écartées, de contrôles engagés et de cas repérés par d’autres voies aide à déceler les angles morts, dans les limites des données autorisées. Il faut aussi se protéger du biais d’automatisation : le responsable habilité doit pouvoir entendre une objection de l’agent. À l’égard du contribuable, ce sont les faits vérifiés et la procédure contradictoire applicable qui fondent une rectification, non le classement statistique.
 - **Transition.** Inscrire dans une charte qu’un agent peut écarter une fiche ne suffit pas si son supérieur attend qu’il les accepte toutes ou si le temps de vérification ne lui est pas accordé. Ce sont ces deux conditions qui relèvent du management.
 
@@ -148,16 +166,16 @@ Le plan suit les deux mouvements de la commande : établir ce que l’intensific
 #### Solution
 
 - **II.1 — Donner des engagements vérifiables.** Dire ce qui est fixé, la trajectoire ministérielle, et ce qui reste à construire, notamment la forme des fiches, la taille des lots, le temps de formation et le circuit de contestation interne. S’engager à ne pas évaluer un agent au pourcentage de fiches acceptées. Expliquer que la priorité proposée pour les gains de temps est l’investigation complexe et la qualité des échanges avec l’usager. Sur les effectifs, présenter à la direction générale des scénarios chiffrés après le test, plutôt que promettre le maintien de tous les postes ou annoncer une économie non démontrée.
-- **II.2 — Séparer conduite, expertise et arbitrage.** La cheffe de service porte la doctrine métier et décide des étapes dans son champ de compétence ; la direction générale arbitre les moyens qui le dépassent. Le chargé de mission consolide les résultats et les alertes. Dans le réseau, des encadrants et des agents des services de programmation, de vérification et de recouvrement instruisent les cas concrets. L’équipe de données et le service informatique assurent la qualité des sources, la documentation des versions et la maintenance ; en cas de prestation externe, il faut conserver la capacité interne d’expliquer et de faire évoluer l’outil. Le service juridique, le délégué à la protection des données et le responsable de la sécurité instruisent les garanties. Les ressources humaines et l’ENFiP organisent les parcours de formation. Les représentants du personnel sont associés avant les arbitrages qui affectent le travail ; la participation à un atelier ne remplace pas la saisine des instances compétentes.
+- **II.2 — Séparer conduite, expertise et arbitrage.** La cheffe de service porte la doctrine métier et décide des étapes dans son champ de compétence. Elle préside le comité mensuel associant les bureaux du pilotage (SJCF-1A) et de la programmation (SJCF-1D), les sous-directions de la sécurité juridique, les ressources humaines et les directions pilotes. La direction générale arbitre les demandes de moyens qui dépassent les compétences du service. La chargée de mission consolide les résultats et les alertes. Dans le réseau, des encadrants et des agents des services de programmation, de vérification et de recouvrement instruisent les cas concrets. Le bureau SJCF-1D et le service informatique assurent la qualité des sources, la documentation des versions et la maintenance ; en cas de prestation externe, il faut conserver la capacité interne d’expliquer et de faire évoluer l’outil. Le service juridique, le délégué à la protection des données et le responsable de la sécurité instruisent les garanties. Les ressources humaines et l’ENFiP organisent les parcours de formation. Avant le pilote, à son bilan puis avant chaque vague, le groupe de travail réunit agents, encadrants et représentants du personnel pour proposer des corrections au comité. Leur participation ne remplace pas la saisine des instances compétentes. Pour bénéficier d’un regard extérieur à la DGFiP, solliciter l’appui de la direction interministérielle du numérique sur l’évaluation des biais et le bilan du pilote.
 - **II.3 — Associer une échéance, un responsable et un résultat attendu à chaque action.** Le calendrier suivant est une proposition de conduite du changement, non un calendrier réglementaire.
 
 | Étape proposée | Action et responsable | Ce qui doit être disponible pour décider |
 |---|---|---|
-| Six premières semaines | La mission observe le traitement de dossiers dans des unités aux charges différentes. Agents, encadrants et RH recensent les tâches qui diminuent et celles qui augmentent. Les représentants du personnel discutent les effets sur l’autonomie et les conditions de travail. | Un état initial, un protocole de qualification, des limites de charge, un besoin de moyens et une liste des objections avec la réponse du service. |
-| Trimestre suivant | Les unités pilotes testent les fiches sans effet sur les décisions, puis traitent des lots limités. Fiscalistes et spécialistes des données forment sur des cas anonymisés ; les encadrants apprennent à réguler les arrivées. | Des agents capables de justifier aussi bien un classement qu’une proposition de contrôle. Une permanence et une revue hebdomadaire permettent de corriger une fiche ambiguë avant sa rediffusion. |
-| Déploiement par vagues jusqu’en 2027 | Le comité mensuel examine le résultat du pilote, la disponibilité des formateurs et les moyens en aval. Chaque nouvelle unité dispose d’un référent et d’une voie de signalement. | Une décision écrite d’étendre, de corriger ou de suspendre. Après un incident grave, le lot reste suspendu jusqu’à vérification de la correction ; la programmation habituelle demeure possible. |
+| Six premières semaines | La chargée de mission reconstitue avec les agents le parcours de dossiers clos dans des unités aux charges différentes. Agents, encadrants et RH recensent les tâches qui diminuent et celles qui augmentent. Le temps de formation est déduit du temps disponible pour traiter les dossiers. Les représentants du personnel discutent les effets sur l’autonomie et les conditions de travail. | Un état initial, un protocole de qualification, des limites de charge, un besoin de moyens et une liste des objections avec la réponse du service. |
+| Trimestre suivant | Des volontaires comparent les alertes d’une règle simple et celles du modèle sur les mêmes dossiers, sans influer sur les décisions. Les unités pilotes passent ensuite à des lots limités. Fiscalistes et spécialistes des données forment sur des cas anonymisés ; les encadrants apprennent à réguler les arrivées. | Des agents capables de justifier aussi bien un classement qu’une proposition de contrôle. Une permanence et une revue hebdomadaire permettent de corriger une fiche ambiguë avant sa rediffusion. |
+| Déploiement par vagues de 2026 à 2027 | Le comité mensuel examine les gains observés, les garanties, la formation des agents et la capacité à résorber le stock dans les délais convenus. Chaque nouvelle unité dispose d’un référent et d’une voie de signalement. | Une décision écrite d’étendre, de corriger ou de suspendre. Après un incident grave, le lot reste suspendu jusqu’à vérification de la correction ; la programmation habituelle demeure possible. |
 
-- **II.4 — Utiliser les indicateurs pour arbitrer.** Avant l’essai, définir ce qu’est un dossier « traité » et comment compter un contrôle issu à la fois d’une initiative locale et d’un signal national. Pour la cible de 50 %, le dénominateur est l’ensemble des contrôles des particuliers programmés sur le périmètre et la période retenus. Pour apprécier la qualité, rapporter les anomalies confirmées aux alertes effectivement examinées, puis les rectifications aux contrôles clos. Une fiche écartée comme doublon n’est pas nécessairement une alerte fiscalement erronée. Pour le résultat financier, suivre séparément les mises en recouvrement et les encaissements, à même recul, en tenant compte des dégrèvements.
+- **II.4 — Utiliser les indicateurs pour arbitrer.** Faire valider avant l’essai la période de référence de la hausse de 25 % et les règles de décompte. On propose de compter chaque dossier une seule fois à la fin de son examen, même en cas de classement. Pour la cible de 50 %, rapporter les contrôles de particuliers programmés du fait des listes à tous les contrôles de particuliers programmés sur le même périmètre et la même période. Consigner la date et le motif de la décision. Un contrôle déjà programmé localement à l’arrivée de la liste reste attribué à l’initiative locale. Pour apprécier la qualité, rapporter les alertes confirmées aux alertes examinées, puis les contrôles avec rectification aux contrôles clos. Une fiche écartée comme doublon n’est pas nécessairement une alerte fiscalement erronée. Comparer les résultats financiers par impôt et par source de programmation, en suivant séparément les mises en recouvrement et les encaissements, à même recul, compte tenu des dégrèvements.
 - **II.5 — Vérifier que le gain n’est pas payé ailleurs.** Observer aussi l’ancienneté du stock, le temps de qualification, la charge des vérificateurs, les retours des agents et les difficultés signalées par les usagers. Comparer l’évolution des services pilotes à celle de services proches restés au rythme habituel, en précisant les différences de moyens et de dossiers. Intégrer le coût de la formation, de la maintenance et des calculs ; à service rendu égal, retenir la solution la plus sobre. Les résultats sont discutés par unité et non utilisés comme palmarès individuel.
 
 > [!METHODE]

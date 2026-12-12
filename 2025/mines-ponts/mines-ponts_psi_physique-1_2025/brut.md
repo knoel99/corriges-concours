@@ -4,13 +4,13 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-L'épreuve dure **3 heures, sans calculatrice**. On distingue 25 repères de question dans l'extraction : Q1–Q6 portent sur un jet d'eau, Q7–Q14 sur la détente d'un gaz à covolume, Q15–Q25 sur le magnétisme et la conversion électromécanique.
+L'épreuve comporte **25 questions** à traiter en **3 heures, sans calculatrice**. Les réponses aux Q11, Q13, Q14, Q16 à Q19 et Q22 à Q25 se limitent aux lois physiques et à l'analyse des équations. Les calculs de dimensionnement et de performance des armes restent hors du corrigé.
 
-La plupart des phrases du sujet ont disparu, et pas seulement les figures. Les titres de partie ci-dessous sont descriptifs. Les hypothèses nécessaires à une réponse sont précisées lorsqu'elles ne sont plus lisibles. Pour les deux parties relatives à des lanceurs, les lois de physique générale sont traitées ; le dimensionnement d'une arme et le calcul de ses performances de tir ne sont pas développés.
-
-## Partie I — Écoulement et portée d'un jet d'eau
+## Partie I — Canon à eau
 
 ### Q1
 #### Solution
@@ -24,6 +24,10 @@ z(t)&=v_0\sin\theta\,t-\tfrac12gt^2.
 \end{aligned}
 $$
 
+En éliminant $t$ pour $\cos\theta\ne0$, on obtient l'équation d'une **parabole** concave vers le bas.
+
+$$z(x)=x\tan\theta-\frac{g x^2}{2v_0^2\cos^2\theta}.$$
+
 Le retour à l'altitude de départ a lieu à $t_f=2v_0\sin\theta/g$. La portée vaut donc $L=v_0^2\sin(2\theta)/g$. Elle est maximale pour $\theta=45^\circ$. Avec $L=150\ \mathrm m$ :
 
 $$\boxed{v_0=\sqrt{gL}\simeq 38\ \mathrm{m\,s^{-1}}}$$
@@ -35,18 +39,15 @@ $$\boxed{d=\sqrt{\frac{4D_v}{\pi v_0}}\simeq 5{,}8\ \mathrm{cm}}$$
 ### Q2
 #### Solution
 
-Dans le modèle du jet libre, la pression statique en $O$ est **$P_0=1{,}0\ \mathrm{bar}$**, par continuité de la pression à l'interface avec l'air, tension superficielle négligée.
+D'après Q1, chaque particule du jet a l'accélération $\vec g$. Le bilan local des forces, $\rho_0\vec a=\rho_0\vec g-\vec\nabla P$, impose donc $\vec\nabla P=\vec 0$. À la surface libre, la pression est celle de l'air, tension superficielle négligée. Ainsi **$P=P_0=1{,}0\ \mathrm{bar}$ dans tout le jet**.
 
-Pour un écoulement permanent, incompressible et parfait, sans machine entre une section amont $A$ et $O$, le théorème de Bernoulli sur une ligne de courant donne :
+Oui, pour ce jet permanent, parfait, homogène et incompressible, le théorème de Bernoulli s'applique le long de la ligne de courant parabolique. Avec $z(O)=0$, la pression s'élimine et il reste
 
-$$\boxed{P_A-P_0=\tfrac12\rho_0(v_0^2-v_A^2)+\rho_0g(z_O-z_A)}$$
+$$\frac{v^2}{2}+gz=\frac{v_0^2}{2}.$$
 
-Deux pressions doivent être distinguées :
+La vitesse est minimale au sommet. La composante verticale y est nulle et la composante horizontale est constante, d'où
 
-- Si $A$ est dans une réserve d'eau pratiquement au repos, à l'altitude de $O$, la surpression idéale est $\rho_0v_0^2/2$, soit environ $7{,}2\ \mathrm{bar}$ avec $v_0=38\ \mathrm{m\,s^{-1}}$.
-- Si $A$ est dans le tube **de même section** que la sortie, alors $v_A=v_0$. Seul demeure le terme d'altitude. Pour une montée de $\ell\sin45^\circ$ avec $\ell=1{,}0\ \mathrm m$, il vaut environ $0{,}069\ \mathrm{bar}$.
-
-La désignation de la section amont dans la question n'est pas lisible.
+$$\boxed{v_{\min}=v_0\cos45^\circ=\frac{v_0}{\sqrt2}\simeq27\ \mathrm{m\,s^{-1}}.}$$
 
 ### Q3
 #### Solution
@@ -55,16 +56,30 @@ Le nombre de Reynolds en conduite se calcule avec le diamètre intérieur et la 
 
 $$\boxed{\mathrm{Re}=\frac{\rho_0v_0d}{\eta}\simeq 2{,}2\times10^6}$$
 
-On a utilisé $\eta=1{,}0\times10^{-3}\ \mathrm{Pa\,s}$. Cette valeur est très supérieure au seuil de transition usuel en conduite : **l'écoulement est turbulent**.
+On a utilisé $\eta=1{,}0\times10^{-3}\ \mathrm{Pa\,s}$. Le nombre de Reynolds dépasse largement le seuil de transition usuel en conduite. **L'écoulement est turbulent.**
 
 ### Q4
 #### Solution
 
-Les deux rugosités $\varepsilon$ visibles, $0{,}1$ et $1{,}0\ \mathrm{mm}$, correspondent respectivement aux rugosités relatives $1{,}7\times10^{-3}$ et $1{,}7\times10^{-2}$. Pour chacune, il faut lire le coefficient $\xi$ à l'abscisse $\mathrm{Re}=2{,}2\times10^6$ sur l'abaque de perte de charge. La relation fournie donne :
+Les rugosités extrêmes sont $0{,}1$ et $1{,}0\ \mathrm{mm}$. Les rapports $\varepsilon/d$ correspondants valent $1{,}7\times10^{-3}$ et $1{,}7\times10^{-2}$. À $\mathrm{Re}=2{,}2\times10^6$, on lit par interpolation sur le diagramme de Moody (figure 3)
 
-$$\boxed{\Delta P=\xi\,\frac{\ell}{d}\frac{\rho_0v_0^2}{2}\simeq (1{,}2\times10^7\ \mathrm{Pa})\,\xi}$$
+$$
+\begin{aligned}
+\xi_{\min}&\simeq 0{,}023,\\
+\xi_{\max}&\simeq 0{,}046.
+\end{aligned}
+$$
 
-Les deux lectures de $\xi$ ne sont pas récupérables. **Contrôle indépendant :** si les $5{,}0\ \mathrm{bar}$ d'écart entre les pressions indiquées dans la suite représentent la perte de charge du tube, à dénivellation négligeable, ils correspondent à $\xi\simeq 0{,}040$. Ce n'est pas une lecture de l'abaque.
+Avec $v_0\simeq38\ \mathrm{m\,s^{-1}}$ et $d\simeq0{,}058\ \mathrm m$, la loi $\Delta P=\xi\,\ell\rho_0v_0^2/(2d)$ donne
+
+$$
+\begin{aligned}
+\Delta P_{\min}&\simeq 2{,}9\ \mathrm{bar},\\
+\Delta P_{\max}&\simeq 5{,}7\ \mathrm{bar}.
+\end{aligned}
+$$
+
+La perte de charge représente plusieurs fois la pression atmosphérique et double environ entre les deux rugosités. L'écart de $5{,}0\ \mathrm{bar}$ indiqué pour la pompe est compatible avec cet intervalle.
 
 ### Q5
 #### Solution
@@ -76,31 +91,42 @@ $$
 =D_v\left[P_2-P_1+\tfrac12\rho_0(v_2^2-v_1^2)+\rho_0g(z_2-z_1)+\Delta P_{\rm pertes}\right].
 $$
 
-Ici $\Delta P_{\rm pertes}$ est la perte de charge, en pascals, **entre les deux sections choisies**. Si l'eau est prélevée au repos sous $P_0$ et livrée à l'entrée du tube sous $P_e$ avec la vitesse $v_0$, à même altitude, la puissance hydraulique nette à fournir est :
+Ici $\Delta P_{\rm pertes}$ est la perte de charge, en pascals, **entre les deux sections choisies**. Entre le réservoir au repos sous $P_0$ et l'entrée du tube sous $P_e$, les altitudes sont identiques et la pompe est supposée sans frottement. La puissance fournie à l'eau est donc
 
 $$\boxed{\mathcal P_{\rm hyd}=D_v\left(P_e-P_0+\tfrac12\rho_0v_0^2\right)}$$
 
-La puissance cinétique du jet libre est $\mathcal P_{\rm jet}=\rho_0D_vv_0^2/2$. La puissance mécanique à l'arbre d'une pompe réelle exigerait, en plus, de connaître son rendement. La définition du coefficient $k$ a disparu.
+La puissance cinétique du jet libre est $\mathcal P_{\rm jet}=\rho_0D_vv_0^2/2$. Le rendement propulsif est la fraction de la puissance fournie qui se retrouve sous cette forme.
+
+$$
+\boxed{\begin{aligned}
+k&=\frac{\mathcal P_{\rm jet}}{\mathcal P_{\rm hyd}}\\
+ &=\frac{\rho_0v_0^2/2}{P_e-P_0+\rho_0v_0^2/2}.
+\end{aligned}}
+$$
 
 ### Q6
 #### Solution
 
 Avec $P_e-P_0=5{,}0\times10^5\ \mathrm{Pa}$, les applications du bilan précédent sont :
 
-| Grandeur | Expression | Valeur approchée |
-|---|---|---:|
-| Puissance de pression, relativement à $P_0$ | $(P_e-P_0)D_v$ | $50\ \mathrm{kW}$ |
-| Puissance cinétique | $\rho_0D_vv_0^2/2$ | $72\ \mathrm{kW}$ |
-| Puissance hydraulique nette dans l'hypothèse de Q5 | $\mathcal P_{\rm hyd}$ | $1{,}2\times10^2\ \mathrm{kW}$ |
+$$
+\begin{aligned}
+\mathcal P_{\rm pression}&=(P_e-P_0)D_v\simeq 5{,}0\times10^4\ \mathrm W,\\
+\mathcal P_{\rm jet}&=\tfrac12\rho_0D_vv_0^2\simeq72\ \mathrm{kW},\\
+\mathcal P_{\rm hyd}&=\mathcal P_{\rm pression}+\mathcal P_{\rm jet}\simeq1{,}2\times10^2\ \mathrm{kW}.
+\end{aligned}
+$$
 
-**La fraction cinétique de cette puissance est d'environ $0{,}59$.** Ce nombre répond à la demande sur $k$ seulement si $k$ désigne cette fraction ; on ne peut vérifier cette identification sur l'extrait.
+On obtient **$k\simeq0{,}59$**. Environ $59\,\%$ de la puissance se retrouve dans l'énergie cinétique du jet et les $41\,\%$ restants compensent essentiellement les pertes de charge.
 
-## Partie II — Thermodynamique d'un gaz à covolume
+## Partie II — Canon à propulsion chimique
+
+## II.A — Le modèle des gaz de Joule
 
 ### Q7
 #### Solution
 
-On note $\gamma>1$ le paramètre de l'exposant dans l'entropie molaire, dont la lettre n'est pas restituée. La différentielle de l'expression fournie est :
+En différentiant l'entropie molaire (3) avec $\gamma>1$, on obtient
 
 $$
 \mathrm dS_m=\frac{R}{\gamma-1}\frac{\mathrm dT}{T}
@@ -113,12 +139,23 @@ $$\boxed{U_m(T)-U_m(T_*)=\frac{R}{\gamma-1}(T-T_*)}$$
 
 $$\boxed{P=\frac{RT}{V_m-b}=\frac{nRT}{V-nb}}$$
 
-$R$ s'identifie à la constante des gaz parfaits dans la limite diluée. Le paramètre $b$ est un **covolume molaire**, de dimension $\mathrm{m^3\,mol^{-1}}$ ; le domaine du modèle est $V_m>b$.
+$R$ s'identifie à la constante des gaz parfaits dans la limite diluée. Le paramètre $b$ est un **covolume molaire** exprimé en $\mathrm{m^3\,mol^{-1}}$. Le domaine du modèle est $V_m>b$.
+
+Pour un gaz parfait monoatomique, il faut à la fois $PV_m=RT$ et $\mathrm dU_m/\mathrm dT=3R/2$. On retrouve donc ce modèle pour **$b=0$ et $\gamma=5/3$**. Avec $b>0$, la loi d'état du gaz parfait n'est qu'une approximation pour $V_m\gg b$.
 
 ### Q8
 #### Solution
 
-Par dérivation de l'énergie interne molaire :
+À quantité de matière fixée, les capacités thermiques molaires sont définies par
+
+$$
+\begin{aligned}
+C_{V,m}&=\left(\frac{\partial U_m}{\partial T}\right)_{V_m},\\
+C_{P,m}&=\left(\frac{\partial H_m}{\partial T}\right)_P.
+\end{aligned}
+$$
+
+D'après Q7, on obtient immédiatement
 
 $$\boxed{C_{V,m}=\frac{R}{\gamma-1}}$$
 
@@ -126,14 +163,14 @@ L'enthalpie molaire vérifie $H_m=U_m+PV_m=U_m+RT+bP$. À pression constante :
 
 $$\boxed{C_{P,m}=C_{V,m}+R=\frac{\gamma R}{\gamma-1}}$$
 
-Le rapport des capacités vaut donc $\gamma$. Pour un état initial $(T_i,V_c,n)$, l'équation d'état donne directement :
+Les deux capacités sont constantes, indépendantes de $b$, et vérifient la relation de Mayer $C_{P,m}-C_{V,m}=R$. Leur rapport vaut $\gamma$. Pour un état initial $(T_i,V_c,n)$, l'équation d'état donne directement
 
 $$\boxed{P_i=\frac{nRT_i}{V_c-nb}}\qquad (V_c>nb).$$
 
 ### Q9
 #### Solution
 
-Avec les variables $P,V_m,b$ lisibles dans la question, la relation $RT=P(V_m-b)$ donne :
+À partir de $RT=P(V_m-b)$ et de l'énergie interne de Q7, on trouve
 
 $$
 \mathrm dU_m=\frac{(V_m-b)\,\mathrm dP+P\,\mathrm dV_m}{\gamma-1}.
@@ -143,7 +180,9 @@ Par l'identité thermodynamique, on obtient :
 
 $$\boxed{\mathrm dS_m=C_{V,m}\frac{\mathrm dP}{P}+C_{P,m}\frac{\mathrm dV_m}{V_m-b}}$$
 
-En particulier, sur une **isentropique**, l'intégration conduit à $P(V_m-b)^\gamma=\mathrm{constante}$. Ce dernier résultat ne vaut pas pour une transformation quelconque.
+La détente adiabatique et réversible ne donne lieu ni à échange ni à création d'entropie. On a donc $\mathrm dS_m=0$. En divisant par $C_{V,m}$ puis en intégrant, il vient
+
+$$\boxed{P(V_m-b)^\gamma=\mathrm{constante}.}$$
 
 ### Q10
 #### Solution
@@ -163,33 +202,51 @@ $$\boxed{P(V_m-b)^q=\mathrm{constante}}$$
 
 $$\boxed{q=1+(1+\kappa)(\gamma-1)}$$
 
-Pendant une détente, $\delta W<0$ : si le gaz cède aussi de la chaleur, $\kappa>0$. Pour $\kappa=0$, on retrouve $q=\gamma$.
+Pendant la détente, $\delta W<0$. Le gaz très chaud cède vraisemblablement de la chaleur aux parois plus froides, donc $\delta Q<0$ et **$\kappa>0$**. Pour $\kappa=0$, on retrouve $q=\gamma$.
 
 ### Q11
 #### Solution
 
-La loi de pression applicable à une **cloison fixe** d'aire $A$, soumise à deux pressions uniformes, est :
+Sur une surface plane d'aire $A$ soumise à deux pressions uniformes, la résultante normale des forces de pression est
 
 $$\boxed{F_n=A(P_1-P_2)}$$
 
-La normale positive est orientée de la face 1 vers la face 2. Il faut distinguer la force exercée par le seul fluide 1 de la résultante exercée sur les deux faces. L'application qui convertit la loi de détente en force de propulsion du projectile n'est pas détaillée.
+La normale positive est orientée de la face 1 vers la face 2. Dans le vide, la pression sur la seconde face est nulle. Pour un état initial fixé, la loi de Q10 détermine la pression en fonction du seul volume. Comme celui-ci dépend uniquement de $X$, la force est une fonction $F_p(X)$ de la position.
 
 ### Q12
 #### Solution
 
-**Le repère est visible, mais aucun élément du libellé ne subsiste.** On ne peut identifier ni la grandeur demandée ni une proposition à démontrer.
+**Oui, dans le modèle unidimensionnel retenu.** La force de Q11 est une fonction continue de la seule position. Elle dérive de l'énergie potentielle
+
+$$E_p(X)=-\int_0^X F_p(u)\,\mathrm du.$$
+
+En effet, $F_p(X)=-\mathrm dE_p/\mathrm dX$. Son travail ne dépend donc que des positions initiale et finale.
+
+## II.B — Balistique intérieure
 
 ### Q13
 #### Solution
 
-Seul $X(t)$ est identifiable. Pour un mobile de masse constante en translation, l'équation de principe serait $M\ddot X=\sum F_x$. La définition de l'abscisse ne suffit ni à déterminer son évolution ni à savoir si la question demande une équation différentielle, une intégrale première ou une autre propriété. **Pas de réponse spécifique restituable.**
+Dans le référentiel terrestre supposé galiléen, on projette le principe fondamental de la dynamique suivant l'axe de translation. Le poids et les frottements sont négligés et la réaction normale est transversale. Il reste
+
+$$\boxed{M\ddot X(t)=F_p\bigl(X(t)\bigr).}$$
+
+La position initiale est $X(0)=0$ et le départ se fait au repos, soit $\dot X(0)=0$.
 
 ### Q14
 #### Solution
 
-On peut interpréter le préfacteur de la racine, transcrit « p1 » et noté ici $p_*$, sans calcul de performance. Le rapport $X_0/(\ell+X_0)$ est sans dimension : **$X_0$ est une longueur et $p_*$ une quantité de mouvement.** Pour $q>1$ et $X_0>0$, la racine imprimée tend vers 1 lorsque $\ell/X_0$ tend vers l'infini. **$p_*$ est donc la valeur limite dans cette expression.** Le calcul des paramètres de lancement à partir des données de la chambre et du projectile n'est pas développé.
+Le quotient $X_0/(\ell+X_0)$ est sans dimension. Ainsi **$X_0$ est une longueur et $p_\infty$ une quantité de mouvement**.
 
-## Partie III — Magnétostatique et conversion électromécanique
+Pour $q>1$ et $X_0>0$, le quotient élevé à la puissance $q-1$ tend vers zéro lorsque la longueur tend vers l'infini.
+
+$$\boxed{\lim_{\ell\to+\infty}p_s=p_\infty.}$$
+
+À longueur finie, le facteur sous la racine est strictement inférieur à 1. La limite est donc une borne supérieure, sans être atteinte.
+
+## Partie III — Canon électromagnétique
+
+## III.A — Ordres de grandeur
 
 ### Q15
 #### Solution
@@ -212,7 +269,11 @@ x(t)-x(0)&=\tfrac12at^2.
 \end{aligned}
 $$
 
-La vitesse moyenne sur l'intervalle est la moitié de la vitesse finale. Ces résultats supposent **une accélération constante**, pas seulement un mouvement rectiligne. L'accélération de tir requise par les spécifications du lanceur n'est pas chiffrée.
+La vitesse moyenne sur l'intervalle est la moitié de la vitesse finale. Pour un déplacement $\ell$ depuis le repos, on retient la racine positive de $\ell=a(\Delta t)^2/2$.
+
+$$\boxed{\Delta t=\sqrt{\frac{2\ell}{a}}.}$$
+
+Pour une inclinaison $\theta$ sur l'horizontale, la composante du poids le long du mouvement a pour norme $mg|\sin\theta|$. Son rapport à $ma$ est majoré par $g/a$. L'approximation est donc justifiée quelle que soit l'inclinaison si $g\ll a$.
 
 ### Q17
 #### Solution
@@ -221,12 +282,12 @@ Pour un conducteur d'essai dans un champ **extérieur**, la force élémentaire 
 
 $$\boxed{\mathrm d\vec F=I\,\mathrm d\vec l\times\vec B_{\rm ext}}$$
 
-$\mathrm d\vec l$ est orienté dans le sens conventionnel du courant. Pour un segment droit dans un champ uniforme, l'intégrale est $I\vec l\times\vec B_{\rm ext}$. La détermination d'un champ de lancement pour le projectile n'est pas fournie.
+$\mathrm d\vec l$ est orienté dans le sens conventionnel du courant. Pour un segment droit dans un champ uniforme, l'intégrale est $I\vec l\times\vec B_{\rm ext}$. À normes fixées, la force est maximale lorsque le segment et le champ sont perpendiculaires, car le sinus de l'angle entre eux vaut alors 1.
 
 ### Q18
 #### Solution
 
-En magnétostatique dans le vide, les champs de plusieurs conducteurs s'ajoutent **vectoriellement**. Une égalité de distances n'implique pas à elle seule que les champs aient même sens. La loi du fil isolé est celle de Q15 ; on ne la transforme pas ici en calcul du courant nécessaire à une arme.
+L'énoncé adopte le modèle d'**un seul fil infini**, étudié en Q15. Une superposition des champs de deux fils correspondrait à un autre modèle.
 
 ### Q19
 #### Solution
@@ -235,66 +296,100 @@ Pour une résistance positive, l'énergie dissipée par effet Joule sur un inter
 
 $$\boxed{E_J=\int_{t_1}^{t_2}R(t)I(t)^2\,\mathrm dt}$$
 
-Un rendement énergétique rapporte l'énergie utile à l'énergie reçue sur le même intervalle. Dans le rapport imprimé $\eta=R_u/R$, $R_u$ a nécessairement **la dimension d'une résistance**. Le calcul d'une résistance caractéristique pour atteindre la performance de tir n'est pas développé.
+Le rendement est le rapport de l'énergie cinétique $E_c$ à l'énergie électrique reçue. À intensité constante, si l'on modélise cette dernière par $RI^2\Delta t$, on obtient
+
+$$
+\begin{aligned}
+R_u&=\frac{E_c}{I^2\Delta t},\\
+\eta&=\frac{R_u}{R}.
+\end{aligned}
+$$
+
+Si $R$ est la seule résistance ohmique, on assimile ainsi l'énergie reçue aux pertes Joule. Cette approximation suppose que ces pertes dominent le bilan. Avec la valeur de $R_u$ indiquée, le rendement est très faible si $R\gg10^{-7}\ \Omega$.
+
+## III.B — Modélisation
 
 ### Q20
 #### Solution
 
-Le schéma équivalent montre une source $E_0$, une résistance et une inductance parcourues par un même courant. **Le texte de Q20 manque entièrement** : la seule topologie du circuit ne permet pas de déterminer la justification demandée.
+Le sens de parcours choisi détermine, par la règle de la main droite, la normale à la surface délimitée par le circuit. Pour le flux magnétique $\Phi$ à travers cette surface orientée, la loi de Faraday s'écrit
+
+$$\boxed{\mathcal E_{\rm ind}=-\frac{\mathrm d\Phi}{\mathrm dt}.}$$
+
+Sur la figure 7, le contour se déforme (induction de Lorentz) et le champ varie avec le courant (induction de Neumann). **Les deux effets coexistent** et la dérivée porte sur le flux total à travers le contour mobile.
 
 ### Q21
 #### Solution
 
-Pour un circuit série passif $R,L$ alimenté par une source, notons $\lambda$ le flux lié à l'inductance et orientons les tensions des dipôles en convention récepteur. Alors :
+Avec le sens du courant de la figure 7, la loi des mailles donne $E_0+\mathcal E_{\rm ind}=R(X)I$. Le flux propre est $\Phi=L(X)I$. D'après Q20, on obtient en dérivant le produit
 
-$$\boxed{E_0=R(t)i(t)+\frac{\mathrm d\lambda}{\mathrm dt}}$$
-
-Dans le modèle linéaire $\lambda=L(t)i(t)$, la tension inductive comporte deux termes :
-
-$$\boxed{u_L=L(t)\frac{\mathrm di}{\mathrm dt}+i(t)\frac{\mathrm dL}{\mathrm dt}}$$
+$$\boxed{E_0=R(X)I+L(X)\dot I+I\frac{\mathrm dL}{\mathrm dX}\dot X.}$$
 
 ### Q22
 #### Solution
 
-L'énergie stockée dans une inductance linéaire est $E_B=Li^2/2$. Le bilan de puissance d'un convertisseur sans autre perte que l'effet Joule s'écrit, avec la puissance mécanique comptée positivement en sortie :
+L'énergie stockée dans une inductance linéaire est $E_B=LI^2/2$. En l'absence d'autres pertes que l'effet Joule, on a $\mathcal P_{\rm mec}=E_0I-RI^2-\mathrm dE_B/\mathrm dt$. Multiplions l'équation de Q21 par $I$ et dérivons séparément l'énergie stockée.
 
-$$\boxed{\mathcal P_{\rm source}=Ri^2+\frac{\mathrm dE_B}{\mathrm dt}+\mathcal P_{\rm mec}}$$
+$$
+\begin{aligned}
+E_0 I-RI^2&=LI\dot I+I^2\dot L,\\
+\frac{\mathrm dE_B}{\mathrm dt}&=LI\dot I+\frac12 I^2\dot L.
+\end{aligned}
+$$
 
-La puissance de la source hors effet Joule ne peut donc pas être identifiée en totalité à la puissance mécanique. Le calcul de la force du lanceur n'est pas développé ; le facteur numérique de la formule imprimée ne peut pas non plus être certifié à partir de l'extraction.
+Par soustraction, il vient
+
+$$\boxed{\mathcal P_{\rm mec}=\tfrac12 I^2\dot L.}$$
+
+**La formule imprimée en Q22 est incompatible avec ce bilan.** En la multipliant par $\dot X$, on obtiendrait $I^2\dot L$, soit le double de la puissance disponible. Le facteur $1/2$ manque si $L$ est bien l'inductance propre de Q21.
 
 ### Q23
 #### Solution
 
-Pour un fil homogène de longueur $s$, de section constante $A$ et de conductivité $\sigma$, la loi d'Ohm locale intégrée donne :
+Pour un fil homogène de longueur $s$, de section constante $A$ et de conductivité $\gamma$, la loi d'Ohm locale intégrée donne
 
-$$\boxed{R_{\rm fil}=\frac{s}{\sigma A}}$$
+$$\boxed{R_{\rm fil}=\frac{s}{\gamma A}}$$
 
-La résistance est proportionnelle à la longueur si les contributions indépendantes de $s$, par exemple celles des contacts, sont négligeables. Dans la notation visible $R(X)=\rho X$, **$\rho$ s'exprime en $\Omega\,\mathrm{m^{-1}}$**, et non en $\Omega\,\mathrm m$ comme une résistivité.
+La longueur qui intervient est celle du **trajet parcouru par le courant**. Au-delà du contact mobile, le circuit est ouvert. La longueur totale $\ell$ ne fixe donc pas la résistance. Si les contributions fixes sont négligeables et la section uniforme, la longueur parcourue et la résistance sont proportionnelles à $X$.
+
+Dans $R(X)=\rho X$, **$\rho$ s'exprime en $\Omega\,\mathrm{m^{-1}}$**, et non en $\Omega\,\mathrm m$ comme une résistivité.
 
 ### Q24
 #### Solution
 
-La direction d'un champ magnétique se déduit des symétries **des courants**. Son énergie volumique dans le vide est :
+Dans l'approximation des régimes quasi stationnaires, on peut appliquer le théorème d'Ampère comme pour un solénoïde long. On suppose les courants uniformément répartis sur la hauteur $h$ et symétriques par rapport au plan médian. Le champ lui est alors normal. On le suppose uniforme à l'intérieur et négligeable à l'extérieur, loin des bords.
 
-$$\boxed{u_B=\frac{B^2}{2\mu_0}}$$
+Choisissons un contour rectangulaire traversant un seul conducteur, avec un côté de longueur $s<h$ parallèle au champ intérieur et le côté opposé à l'extérieur. Les côtés transversaux ne contribuent pas à la circulation et le courant enlacé vaut $Is/h$. On obtient donc
 
-L'énergie totale est l'intégrale de cette densité dans la région où le champ existe. Dimensionnellement, $\mu_0 I/h$ est bien un champ magnétique, et $\mathrm dL/\mathrm dX$ s'exprime en $\mathrm{H\,m^{-1}}$. Cela ne fixe pas un facteur géométrique. La détermination d'un gradient d'inductance pour le lanceur n'est pas développée.
+$$B_0s\simeq\mu_0 I\frac{s}{h}.$$
+
+Ainsi **$B_0\simeq\mu_0 I/h$**. Cette estimation néglige les effets de bord. La variation d'inductance par unité de longueur s'exprime en $\mathrm{H\,m^{-1}}$.
 
 ### Q25
 #### Solution
 
-L'équation visible $\ddot X=\alpha I^2$ impose :
+La première équation $\ddot X=\alpha I^2$ impose
 
 $$\boxed{[\alpha]=\mathrm{m\,s^{-2}\,A^{-2}}}$$
 
-Dans la seconde équation, la parenthèse est la dérivée du produit $XI$. Son addition à un terme en $XI$ après multiplication par $\tau$ impose :
+En posant $Y=XI$, la seconde équation devient
 
-$$\boxed{[\tau]=\mathrm s}$$
+$$Y+\tau\dot Y=\beta.$$
 
-Dans une équation du premier ordre à coefficients constants, un coefficient positif $\tau$ devant la dérivée de la grandeur décrit une durée de relaxation lorsque le coefficient de cette grandeur est ramené à 1. Le membre droit complet n'est pas lisible ; les coefficients ne sont pas identifiés à des paramètres de l'arme.
+Par homogénéité, $\beta$ s'exprime en $\mathrm{m\,A}$ et **$\tau$ a la dimension d'un temps**. La solution vérifie
+
+$$Y(t)-\beta=\bigl(Y(0)-\beta\bigr)\mathrm e^{-t/\tau}.$$
+
+Ainsi $\tau$ est le temps de relaxation électrique du produit $XI$ vers $\beta$.
+
+Lorsque l'inductance et la résistance sont proportionnelles à $X>0$, leur rapport est constant. Avec $\Phi=LI$, la loi de maille de Q21 donne
+
+$$\Phi+\frac LR\dot\Phi=\frac LR E_0.$$
+
+Le flux étant proportionnel à $Y$, on reconnaît $\tau=L/R$.
 
 ## Bilan
 
 Pour le jet d'eau, la portée fixe la vitesse, le débit fixe ensuite le diamètre, et le nombre de Reynolds impose une étude de perte de charge turbulente. La pression statique du jet libre reste la pression atmosphérique : **elle n'est pas sa pression dynamique**.
 
-Pour le gaz, c'est le volume molaire disponible $V_m-b$ qui intervient dans l'équation d'état et la loi de détente. En électromagnétisme, il faut distinguer le flux lié $Li$, l'énergie stockée $Li^2/2$ et l'énergie dissipée par effet Joule. Les limites de restitution question par question sont précisées dans la revue.
+Pour le gaz, c'est le volume molaire disponible $V_m-b$ qui intervient dans l'équation d'état et la loi de détente. En électromagnétisme, il faut distinguer le flux lié $LI$, l'énergie stockée $LI^2/2$ et l'énergie dissipée par effet Joule.

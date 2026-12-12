@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2026 dure 3 h 30. La calculatrice et le dictionnaire sont interdits. Les deux exercices sont obligatoires. Le premier demande un texte argumenté sur les rapports isotopiques en sciences de la Terre (7 points). Le second fait expliquer l’effet incrétine à partir de données expérimentales et des connaissances sur la régulation de la glycémie (8 points).
@@ -26,7 +28,7 @@ Les tests calcaires de foraminifères conservés dans les sédiments marins cons
 
 Pour dater un granite, on peut utiliser la désintégration du rubidium 87 en strontium 87. La demi-vie du rubidium 87 est le temps au bout duquel il reste la moitié des noyaux pères initialement présents. Dans un minéral fermé aux échanges de rubidium et de strontium, le rubidium 87 diminue et le strontium 87 radiogénique s’accumule. Le strontium 87 mesuré comprend aussi une part initiale, présente à la fermeture.
 
-On compare des minéraux d’un même granite qui avaient le même rapport initial strontium 87 sur strontium 86 et des teneurs différentes en rubidium. Pour chacun, on porte le rapport strontium 87 sur strontium 86 en ordonnée et le rapport rubidium 87 sur strontium 86 en abscisse. Si le système est resté fermé depuis le même événement pour ces minéraux, les points s’alignent sur une droite isochrone. Son ordonnée à l’origine donne le rapport initial du strontium. Sa pente $a$ dépend du temps écoulé depuis la fermeture et de la constante de désintégration $\lambda$ du rubidium 87.
+On compare des minéraux d’un même granite qui avaient le même rapport initial strontium 87 sur strontium 86. Pour chacun, on porte le rapport strontium 87 sur strontium 86 en ordonnée et le rapport rubidium 87 sur strontium 86 en abscisse. Pour déterminer la pente, il faut que ce dernier rapport varie entre les minéraux. Si le système est resté fermé depuis le même événement pour ces minéraux, les points s’alignent sur une droite isochrone. Son ordonnée à l’origine donne le rapport initial du strontium. Sa pente $a$ dépend du temps écoulé depuis la fermeture et de la constante de désintégration $\lambda$ du rubidium 87.
 
 $$t = \frac{\ln(1+a)}{\lambda}$$
 
@@ -50,8 +52,8 @@ Dans le document 4a, les taches correspondant aux ARNm de l’insuline sont plus
 
 Le document 4b montre, sur des îlots humains isolés, que la sécrétion passe de 100 % du niveau de base à environ 165 % quand la concentration de glucose passe de 0,6 à 1,8 g/L. À 1,8 g/L de glucose, l’ajout de 10 nmol/L de GLP-1 porte la sécrétion à environ 220 % du niveau de base. Les deux augmentations sont significatives. À concentration de glucose identique, le GLP-1 amplifie donc la sécrétion d’insuline.
 
-L’élévation de la glycémie stimule les cellules β dans les deux cas. **Après ingestion, le glucose présent dans la lumière intestinale déclenche en plus la libération de GLP-1. Cette hormone atteint les îlots pancréatiques par le sang, se fixe sur ses récepteurs et renforce la sécrétion d’insuline en réponse au glucose.** L’insulinémie s’élève ainsi davantage après ingestion qu’après injection intraveineuse isoglycémique.
+L’élévation de la glycémie stimule les cellules β dans les deux cas. **Après ingestion, le glucose présent dans la lumière intestinale déclenche en plus la libération de GLP-1. Cette hormone atteint les îlots pancréatiques par le sang, se fixe sur ses récepteurs et renforce la sécrétion d’insuline en réponse au glucose.** Ce mécanisme contribue à expliquer pourquoi l’insulinémie s’élève davantage après ingestion qu’après injection intraveineuse isoglycémique.
 
 ## Bilan
 
-Le sens d’une variation isotopique s’établit à partir de l’archive étudiée et du mécanisme qui modifie le rapport. Dans l’étude de l’effet incrétine, les comparaisons à concentration de glucose identique permettent d’attribuer l’amplification de la sécrétion d’insuline à un signal hormonal d’origine intestinale.
+Le sens d’une variation isotopique s’établit à partir de l’archive étudiée et du mécanisme qui modifie le rapport. Dans l’étude de l’effet incrétine, les comparaisons à concentration de glucose identique montrent qu’un signal hormonal d’origine intestinale amplifie la sécrétion d’insuline.

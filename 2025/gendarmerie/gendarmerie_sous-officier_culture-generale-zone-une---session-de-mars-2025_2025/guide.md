@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 La composition du concours externe de sous-officier de gendarmerie, zone 1, dure trois heures. Elle est de coefficient 7 et une note inférieure à 6/20 est éliminatoire. Sur une page, l’énoncé pose une question unique, « L'argent dans le sport : moteur de développement ou source de dérives ? » Il demande un point de vue argumenté dans un devoir organisé en introduction, parties et conclusion, en insistant sur la maîtrise du français. La longueur est laissée au candidat.
@@ -88,7 +90,7 @@ Suivre les moyens créés, les risques qui en découlent et les règles qui peuv
 #### Solution
 
 - **III.1 — Contrôler les engagements financiers.** Un club gagne en solidité s’il diversifie ses recettes et adapte ses engagements à celles qu’il peut raisonnablement anticiper. En novembre 2024, la Direction nationale du contrôle de gestion a interdit à l’Olympique lyonnais de recruter. L’exemple montre comment l’examen des comptes peut déboucher sur une mesure qui encadre les dépenses. Les salariés et les fournisseurs ont aussi intérêt à ce contrôle, puisqu’ils sont exposés à un défaut de paiement du club.
-- **III.2 — Protéger l’intégrité par des contrôles et une coopération.** Les contrôles antidopage doivent pouvoir s’exercer indépendamment des intérêts de l’équipe contrôlée. La convention ouverte à la signature en 2014 à Macolin prévoit une coopération contre la manipulation des compétitions. Les opérateurs connaissent les mises, les organisations sportives connaissent le déroulement des épreuves et les autorités compétentes peuvent rapprocher ces informations pour établir les faits.
+- **III.2 — Protéger l’intégrité par des contrôles et une coopération.** Les contrôles antidopage doivent pouvoir s’exercer indépendamment des intérêts de l’équipe contrôlée. La convention ouverte à la signature en 2014 à Macolin prévoit une coopération contre la manipulation des compétitions. Chaque État partie doit exiger des opérateurs qu’ils signalent sans délai les paris atypiques ou suspects. Pour établir les faits, les autorités compétentes peuvent confronter ces signalements aux observations des organisations sportives sur le déroulement des épreuves.
 - **III.3 — Assurer un usage durable des recettes et des équipements.** Une part des revenus de compétitions fortement médiatisées peut financer la formation ou l’accès aux clubs. Pour juger l’héritage du Centre aquatique olympique construit à Saint-Denis pour Paris 2024, examinez à terme les créneaux réservés à l’apprentissage, le prix des entrées, la fréquentation et les coûts d’entretien.
 
 **Rappel de cours.** Un **conflit d’intérêts** existe quand une personne chargée de décider ou de contrôler a un intérêt qui peut influer sur son jugement. Le **coût d’opportunité** d’une dépense correspond à la valeur du meilleur usage auquel on renonce en la choisissant. Pour un équipement public, cette notion conduit à examiner le projet et son entretien au regard d’autres usages possibles du budget, par exemple la remise en état de bassins de proximité.

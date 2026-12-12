@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve demande une seule synthèse en anglais : **500 mots, titre compris**, avec une tolérance de 10 %. La difficulté tient à une distinction : le dossier permet de savoir **ce que les investisseurs financent**, mais non **combien d’années de vie ils achètent**. Le plan proposé part de cet écart ; ce n’est pas le seul possible.
@@ -45,11 +47,11 @@ Le portrait publié dans le *Los Angeles Times* donne un visage au marché décr
 ### Document 4 — Ben Jennings, *Jeff Bezos’s Quest for Immortality*, 12 septembre 2021
 
 > [!INDICATION]
-> Examiner le possessif du titre. À quelle échelle situe-t-il l’ambition dont parle Harari ?
+> Examiner le possessif du titre. À quelle échelle situe-t-il l’ambition dont parle Harari ? Comparer ensuite les expressions des deux personnages au premier plan. Que promet l’un à l’autre ?
 
 #### Solution
 
-Le titre du dessin de *The Guardian* fait de la quête d’immortalité **celle de Jeff Bezos**. Ce choix fournit une entrée en matière : au nom propre chez Jennings répond le droit universel à la vie chez Harari. Shead donne à ce rapprochement un fondement concret en rapportant l’investissement de Bezos dans Altos Labs. Le dessin lui-même n’étant pas lisible dans l’extraction, rien ne permet d’en décrire la scène ni d’en préciser la chute. Avec l’image, on chercherait quel détail visible renforce ou déplace le sens du titre avant de l’intégrer à la comparaison.
+Le titre du dessin de *The Guardian* fait de la quête d’immortalité **celle de Jeff Bezos**. Ce choix fournit une entrée en matière : au nom propre chez Jennings répond le droit universel à la vie chez Harari. Shead donne à ce rapprochement un fondement concret en rapportant l’investissement de Bezos dans Altos Labs. Dans l’entrepôt, le sourire de Bezos en combinaison spatiale contraste avec la mine épuisée du salarié. La bulle passe de « MY QUEST » à « WORK FOR ME FOR EVER! ». Bezos présente comme une faveur la perspective de travailler pour lui éternellement. Même la Faucheuse, qui venait chercher les vivants dans les contes évoqués par Harari, tire ici un chariot de colis.
 
 ## Problématique
 
@@ -62,11 +64,11 @@ Le titre du dessin de *The Guardian* fait de la quête d’immortalité **celle 
 
 ## Plan détaillé
 
-| Question | Harari | Shead | Chang | Jennings : apport du titre |
+| Question | Harari | Shead | Chang | Jennings |
 |---|---|---|---|---|
 | Pourquoi investir ? | Primauté de la vie ; défi scientifique et marché | Capitaux de la Silicon Valley | Un entrepreneur à la fois client et investisseur | La quête porte un nom propre |
-| Qu’obtient-on déjà ? | Doute sur l’échéance des prophéties | Recherche de marqueurs de maladie | Procédure observable, gain de vie non établi | Une quête est nommée, non une victoire |
-| Qui pourrait y gagner ? | Tension entre égalité et immortalité | Diffusion possible, bénéfices médicaux, priorités concurrentes | L’accès actuel dépend des moyens | Le cas individuel contraste avec l’horizon collectif |
+| Qu’obtient-on déjà ? | Doute sur l’échéance des prophéties | Recherche de marqueurs de maladie | Procédure observable, gain de vie non établi | Bezos tient son succès futur pour acquis |
+| Qui pourrait y gagner ? | Tension entre égalité et immortalité | Diffusion possible, bénéfices médicaux, priorités concurrentes | L’accès actuel dépend des moyens | Le salarié resterait indéfiniment au service de Bezos |
 
 ### Partie I — Pourquoi la mort devient-elle un objet d’investissement ?
 
@@ -95,7 +97,7 @@ Le titre du dessin de *The Guardian* fait de la quête d’immortalité **celle 
 
 #### Solution
 
-- **III.1 — Retombées et diffusion.** Les découvertes intermédiaires envisagées par Harari trouvent un exemple chez Shead avec Calico. Soulager une maladie du grand âge bénéficierait à d’autres personnes qu’aux investisseurs. La diffusion future des innovations reste néanmoins une possibilité.
+- **III.1 — Retombées et diffusion.** Les découvertes intermédiaires envisagées par Harari trouvent un exemple chez Shead avec Calico. Soulager une maladie du grand âge bénéficierait à d’autres personnes qu’aux investisseurs. La diffusion des innovations qu’envisage Schubert suffirait-elle à réduire les inégalités ? Chez Jennings, le temps gagné par le salarié resterait du temps de travail pour Bezos.
 - **III.2 — Choix des priorités.** L’accès futur aux traitements, la pression démographique éventuelle et l’emploi présent de l’argent sont trois questions différentes. Restituer la réponse de Tallinn à Crowcroft sans arbitrer entre eux.
 
 > [!METHODE]
@@ -122,7 +124,7 @@ For now, that money pays for procedures rather than proven gains. Chang describe
 
 * * *
 
-Nevertheless, failure to defeat death need not mean failure to improve health. Harari expects even unsuccessful attempts to yield discoveries; Shead describes how Calico, backed by the founders of Google, tracks mice throughout their lives in search of disease markers. Progress against dementia, for instance, could benefit people with no ambition to live forever. Where Harari sees equality losing ground to immortality, contributors to the CNBC report point out that innovations initially affordable only to the rich often become widely accessible.
+Nevertheless, failure to defeat death need not mean failure to improve health. Harari expects even unsuccessful attempts to yield discoveries; Shead describes how Calico, backed by the founders of Google, tracks mice throughout their lives in search of disease markers. Progress against dementia, for instance, could benefit people with no ambition to live forever. Where Harari sees equality losing ground to immortality, Stefan Schubert tells Shead that innovations initially affordable only to the rich often become widely accessible. Jennings gives that prospect an ironic twist. In his cartoon, a beaming Bezos in a spacesuit promises a weary warehouse employee the chance to work for him forever.
 
 Wider access would not settle the question of priorities. Longer lives might strain finite resources, though one researcher interviewed by Shead expects greater opportunities for women to help stabilise populations in more regions before substantial life extension becomes possible. Another, Jon Crowcroft, would give climate change mitigation priority over longevity research. The investor Jaan Tallinn, for whom preventing involuntary death is a moral good, objects to setting worthy causes against each other when money is wasted elsewhere.
 
@@ -130,7 +132,7 @@ Wider access would not settle the question of priorities. Longer lives might str
 
 Private fortunes already buy access to costly procedures and influence over the questions scientists pursue. Whether they will buy more years of healthy life remains uncertain. Even a scientific breakthrough would leave open the question of who could benefit.
 
-*(500 mots)*
+*(525 mots)*
 
 ## Pièges à éviter
 
@@ -142,4 +144,4 @@ Private fortunes already buy access to costly procedures and influence over the 
 
 ## Bilan
 
-À la relecture, vérifier chaque promesse : **qui la formule, et à quel degré de certitude ?** Vérifier ensuite que chaque exemple sert une comparaison. S’il faut raccourcir, supprimer un nom de financeur ou un détail de routine plutôt que l’objection à laquelle répond un paragraphe. Compter le titre après sa formulation définitive.
+À la relecture, vérifier chaque promesse : **qui la formule, et à quel degré de certitude ?** Vérifier ensuite que chaque exemple sert une comparaison. S’il faut raccourcir, supprimer un nom de financeur ou un détail de routine plutôt que l’objection à laquelle répond un paragraphe. Compter le titre après sa formulation définitive et indiquer le total exact en fin de copie.

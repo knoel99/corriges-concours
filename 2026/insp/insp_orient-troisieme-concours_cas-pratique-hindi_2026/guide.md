@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette cinquième épreuve d’admissibilité, commune au concours interne et au troisième concours, dure **3 heures** et a pour **coefficient 2**. Toute note inférieure à 10 sur 20 est éliminatoire. À partir de cinq documents et avec un dictionnaire non électronique autorisé, rédigez en hindi **un communiqué d’environ 200 mots** pour la presse indienne et **des éléments de langage d’environ 300 mots** pour le ministre français des affaires étrangères.
@@ -68,6 +70,8 @@ Placez-vous au 15 janvier 2026 et relevez les faits acquis et les événements a
 > Quels éléments du déplacement préparatoire pourraient illustrer une coopération future ? Choisissez les verbes selon le degré de certitude.
 
 #### Solution
+
+**इंडिया एआई इम्पैक्ट शिखर सम्मेलन — भारत मंडपम, नई दिल्ली, 19 और 20 फरवरी 2026**
 
 **भारतीय प्रेस के सवालों के लिए मुख्य बिंदु**
 

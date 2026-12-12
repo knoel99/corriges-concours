@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve 2I2D du 10 septembre 2025 dure 4 heures. Le sujet numérote 35 pages et propose **35 questions** à traiter en deux parties indépendantes sur des copies séparées. La calculatrice en mode examen ou sans mémoire est autorisée.
@@ -150,7 +152,7 @@ L’impact à la ligne (4) vaut **−1 059 200 kg éq. CO₂/an**. Dans le DR2, 
 > Dans chaque colonne, relever les cinq postes avec leurs signes.
 
 > [!INDICATION]
-> Pour chiffrer la baisse relative, rapporter l’écart au total de la configuration de référence.
+> Rapporter l’écart au total de la configuration de référence. Chercher aussi dans l’énoncé les effets de la digestion sur les recettes de la station et sur la vie des riverains.
 
 #### Solution
 
@@ -162,6 +164,8 @@ L’impact total est la somme algébrique des postes (1) à (5).
 | Type 2 | $760\,000 + 1\,284\,700 + 9\,767 - 1\,059\,200 - 106\,000$ | **889 267** |
 
 La digestion avec valorisation réduit le bilan du DR2 de **391 338 kg éq. CO₂/an**, soit environ **31 %** du total du type 1. La réinjection du biogaz et la valorisation des boues en combustible compensent une partie des émissions. Le transport des boues diminue également, avec 91 allers-retours contre 2 665.
+
+La vente du biogaz après filtration peut procurer une recette à la station. Pour les riverains, la digestion réduit les nuisances olfactives.
 
 On peut contrôler la somme du type 2 en regroupant les termes. Les trois postes émetteurs totalisent 2 054 467 kg éq. CO₂/an. Les deux crédits représentent 1 165 200 kg éq. CO₂/an à déduire.
 
@@ -331,7 +335,7 @@ La masse du fût est obtenue avec la masse volumique de l’inox 316, soit 8 000
 
 $$m_{\text{fût}} = \rho_{\mathrm{inox}} V_{\text{fût}}$$
 
-La masse du fût est d’environ **2 621 kg**. En supposant le poids du fût et des 1 250 kg d’équipements réparti uniformément sur les quatre cornières, la charge par cornière vaut
+En conservant le volume non arrondi de la Q5.1 ($0{,}327668\ldots\ \mathrm{m^3}$), on obtient une masse d’environ **2 621 kg**. En supposant le poids du fût et des 1 250 kg d’équipements réparti uniformément sur les quatre cornières, la charge par cornière vaut
 
 $$P_{\mathrm{c}} = \frac{(m_{\text{fût}} + m_{\text{équip.}})g}{4}$$
 
@@ -373,6 +377,8 @@ La limite de 0,1 MPa représente 100 000 Pa. Le calcul donne une contrainte qui 
 
 La torchère permet de traiter les excédents de méthane en les brûlant. La combustion le transforme en dioxyde de carbone et en eau. Le dioxyde de carbone ayant un pouvoir de réchauffement plus faible que le méthane, cela limite l’impact climatique par rapport à son rejet direct. **La torchère est utile et son implantation est compatible avec la résistance du sol sous la dalle existante.**
 
+Il reste à vérifier que la dalle elle-même peut supporter les **9,49 kN par cornière** calculés en Q5.2. Le sujet donne la contrainte admissible du sol, mais aucune charge admissible pour la dalle au droit des appuis.
+
 Le stockage tampon et la réinjection sont le mode normal de valorisation du biogaz décrit dans le sujet. La torchère intervient en cas d’excédent.
 
 ## Partie enseignement spécifique — Systèmes d’information et numérique
@@ -398,8 +404,8 @@ Dans le DRS1, les trois blocs fonctionnels se lisent de gauche à droite.
 | Bloc | Fonction à inscrire |
 | --- | --- |
 | Sonde PT100 | **Acquérir** la température avec une sonde dont la résistance varie |
-| Pont de Wheatstone, amplificateur, filtre et CAN | **Conditionner et numériser** le signal issu de la sonde |
-| Traitement, liaison PROFIBUS-PA et afficheur | **Traiter et communiquer** la mesure à la supervision et à l’opérateur |
+| Pont de Wheatstone, amplificateur, filtre et CAN | **Traiter** le signal issu de la sonde en le conditionnant et en le numérisant |
+| Traitement, liaison PROFIBUS-PA et afficheur | **Communiquer** la mesure à la supervision et à l’opérateur |
 
 | Repère | Nature de l’information |
 | --- | --- |
@@ -671,10 +677,10 @@ $$V = 27\,648\,000\ \text{octets}$$
 
 Avec un mégaoctet égal à un million d’octets, il faut **27,648 Mo**, soit environ **28 Mo** pour les relevés.
 
+Pour une capacité exprimée en mébioctets, on divise le même nombre d’octets par $2^{20}$ et on obtient environ 26,37 Mio.
+
 > [!PIEGE]
 > Le relevé de supervision, l’exécution du script d’alarme et le stockage des 320 capteurs ont trois cadences. Pour calculer l’espace de la base, on prend la cadence de stockage indiquée à la Q C.3.
-
-La conversion décimale donne 27,648 Mo. Pour une capacité exprimée en mébioctets, on divise le même nombre d’octets par $2^{20}$ et on obtient environ 26,37 Mio.
 
 ### QC.4
 

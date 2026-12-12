@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité 2I2D du 18 juin 2025 (25-2D2IDSINME1) porte sur un parc éolien terrestre de cinq machines. Les 44 questions se répartissent en deux études indépendantes.
@@ -266,7 +268,7 @@ L’énergie finale est celle qui est livrée au consommateur. L’énergie util
 
 #### Solution
 
-En **rouge**, suivre le trajet **A (vent) → rotor à pales → arbre principal → multiplicateur → génératrice asynchrone → convertisseur → transformateur → B (réseau électrique)**. Dans le multiplicateur, le trajet passe par le train épicycloïdal puis le train classique.
+En **rouge**, suivre le trajet **A (vent) → rotor à pales → arbre principal → multiplicateur → génératrice asynchrone → convertisseur → transformateur → B (réseau électrique)**. Dans le multiplicateur, le trajet passe par le train épicycloïdal puis le train classique. Dans la génératrice, relier en rouge le rotor au stator.
 
 En **vert**, repasser les liaisons fines de l’unité de contrôle-commande. Elle reçoit les positions angulaires des pales et de la nacelle et échange des informations avec le groupe hydraulique, le système de lubrification, le convertisseur et le transformateur.
 
@@ -432,7 +434,7 @@ Elle vaut 206,8 MPa, ce qui est supérieur aux 70,56 MPa relevés dans la simula
 #### Solution
 
 - Adapter la géométrie à la flexion, par exemple en adoptant un mât conique creux plus large au pied, afin de placer davantage de matière dans la zone la plus sollicitée.
-- Choisir une nuance d’acier à limite élastique plus basse et vérifier que le coefficient de sécurité reste au moins égal à 3.
+- À géométrie inchangée, choisir une nuance d’acier moins coûteuse, même si sa limite élastique est plus basse, à condition de conserver un coefficient de sécurité d’au moins 3.
 
 À géométrie et contrainte maximale inchangées, un acier doit garder une limite élastique d’au moins 211,68 MPa pour atteindre le coefficient 3.
 
@@ -743,12 +745,14 @@ L’initialisation à ajouter avant la conversion peut s’écrire dans le style
 
 ```text
 mot binaire nbre_bin = 0;
+mot binaire valeur = nbre_a_conv;
 POUR (octet i = 0; tant que i < 12; par pas de 1) {
-    tab_g[i] = (nbre_a_conv >> (11 - i)) & 1;
+    tab_g[11 - i] = valeur MOD 2;
+    valeur = valeur DIV 2;
 }
 ```
 
-Le décalage amène le bit de poids `11 - i` à droite et le masque `& 1` l’isole. Dans la boucle de recomposition imprimée, `tab_b[11 - i]` est lu à l’envers pour remplir le mot à partir du poids faible.
+À chaque étape, le reste de la division par 2 (`MOD 2`) donne le bit de poids faible de `valeur`. On poursuit avec le quotient entier (`DIV 2`). Le bit de poids $2^i$ du mot initial est ainsi rangé à l’indice `11 - i` de `tab_g`. Dans la boucle de recomposition imprimée, `tab_b[11 - i]` est lu à l’envers pour remplir le mot à partir du poids faible.
 
 ### QB.4
 
@@ -881,13 +885,15 @@ $$
 
 L’écart calculé vaut **+5,3°**. Il appartient à la bande de tolérance de ±6°. **La nacelle est considérée comme alignée et le système ne commande aucune rotation dans ce cas.**
 
+La marge avant déclenchement est de 0,7°. Compte tenu de l’exactitude de ±2° de la girouette (DTS4), un vent à 272° peut être mesuré à 270°. Si la nacelle est bien à 264,7°, l’écart réel serait alors de 7,3°. L’alignement physique n’est donc pas garanti par cette seule mesure.
+
 Dans la chaîne de mesure du vent, le pas angulaire associé au convertisseur est
 
 $$
 q_\theta = \frac{360^\circ}{1\,024}
 $$
 
-Il vaut environ 0,352°, inférieur aux 2° de résolution demandés. Le DTS4 donne par ailleurs une exactitude de ±2° pour la girouette. La commande de QC.5 se décide avec les angles mesurés.
+Il vaut environ 0,352°. Ce pas est inférieur aux 2° de précision demandés. La résolution du convertisseur ne suffit pas à garantir cette précision pour l’ensemble de la chaîne de mesure.
 
 ## Partie D — Comment afficher les paramètres de chaque éolienne en temps réel dans la salle de supervision ?
 
@@ -929,7 +935,7 @@ $$
 n_{\max} = \left\lfloor \frac{1\ \mathrm{s}}{0{,}003601\ \mathrm{s}}\right\rfloor
 $$
 
-Le PC peut donc traiter **277 transferts complets par seconde**, à durée de dialogue identique et pour des transferts successifs.
+Le PC peut donc traiter **277 transferts complets par seconde**, à durée de dialogue identique et pour des transferts successifs. À raison d’un fichier par éolienne et par seconde, cela permet de superviser **277 éoliennes**.
 
 La dernière trame de données est reçue à 3,429 ms. Le dernier acquittement porte la fin du dialogue à 3,601 ms. À 278 transferts, il faudrait 1,001078 s, d’où l’arrondi à l’entier inférieur.
 
@@ -939,6 +945,8 @@ La dernière trame de données est reçue à 3,429 ms. Le dernier acquittement p
 > Effectuez le bilan pour l’ensemble des sites. Comparez la durée totale ou le nombre de fichiers à la capacité calculée.
 
 #### Solution
+
+Pour les cinq éoliennes de la ferme étudiée, le transfert prend $5 \times 3{,}601\ \mathrm{ms}$, soit **18,005 ms**.
 
 Les 20 sites de 5 éoliennes représentent 100 fichiers par rafraîchissement. Le temps correspondant est
 

@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette cinquième épreuve d’admissibilité dure **3 heures**, coefficient **3**. Une note inférieure à 10/20 est éliminatoire. Les dictionnaires non électroniques sont autorisés dans les conditions précisées par l’énoncé. Aucun nombre de mots n’est imposé ; chaque réponse doit néanmoins rester courte et aboutir à une conclusion en turc.
 
-Les cinq documents n’ont pas la même fonction. Le reportage économique du 15 janvier, en français dans l’extrait, fournit les faits les plus directement exploitables en Q1. Les documents 2 et 3 analysent le recul russe : il faut y distinguer les intérêts de Moscou des scénarios envisagés par les auteurs. Le document 4 rapporte un déplacement diplomatique et une prise de position française. Le document 5 reproduit un appel politique : pour l’utiliser en Q2, il faut en identifier le destinataire avant d’en discuter les effets possibles en Syrie.
+Les cinq documents n’ont pas la même fonction. Le reportage économique du 15 janvier, en français dans l’extrait, fournit les faits les plus directement exploitables en Q1. Les documents 2 et 3 analysent le recul russe : il faut y distinguer les intérêts de Moscou des scénarios envisagés par les auteurs. Le document 4 rapporte un déplacement diplomatique et une prise de position française. Le document 5 reproduit un appel politique : pour l’utiliser en Q2, il faut en identifier les destinataires avant d’en discuter les effets possibles en Syrie.
 
 Répartition possible : **35 minutes** pour lire et relever les faits datés, **35 minutes** pour Q1, **50 minutes** pour Q2, **40 minutes** pour Q3 et **20 minutes** pour relire. Q2 mérite le plus de préparation : il faut répondre à la question prospective sans attribuer à chaque État un projet de constitution que les textes ne décrivent pas.
 
@@ -40,7 +42,7 @@ Heyet Tahrir eş-Şam öncülüğündeki muhaliflerin 8 Aralık 2024’te Şam�
 > Faites deux colonnes, Ankara et Moscou. Qu’est-ce que chacune risquerait de perdre en cas de rupture du dialogue ? Distinguez ensuite l’unité du territoire de la répartition des compétences à l’intérieur de l’État.
 
 > [!INDICATION]
-> Dans le dernier paragraphe du document 5, qui est invité à réunir un congrès et à prendre une décision ? Cherchez sous quelle condition cet appel pourrait influer sur les discussions, sans présumer de la réponse des acteurs syriens.
+> Dans le dernier paragraphe du document 5, qui est invité à réunir un congrès et à prendre une décision ? À qui s’adresse l’appel à déposer les armes ? Cherchez sous quelle condition cet appel pourrait influer sur les discussions, sans présumer de la réponse des acteurs syriens.
 
 #### Solution
 
@@ -48,7 +50,7 @@ Heyet Tahrir eş-Şam öncülüğündeki muhaliflerin 8 Aralık 2024’te Şam�
 
 Bununla birlikte Ankara açısından güvenlik yetkisinin kimde olacağı belirleyicidir. Türkiye, sınırında PKK ile bağlantılı gördüğü grupların Şam’dan bağımsız bir silahlı güç olarak kalmasını istemiyor. Moskova açısından ise kurulacak yönetimin üsler konusunda vereceği güvenceler önceliklidir. Bu nedenle Kürt temsilcilerle yerel yetkiler üzerinde anlaşacak bir Şam yönetimi de Rusya’nın muhatabı olabilir; Moskova’nın belirli bir anayasa modelini şart koştuğu söylenemez.
 
-Öcalan’ın 27 Şubat’ta PKK’ya kongresini toplayıp silah bırakma ve fesih kararı alma çağrısı, karşılık bulursa siyasi çözüme alan açabilir. Ancak çağrı ne silahsızlanmanın gerçekleştiğini gösterir ne de Suriyeli Kürtler adına verilmiş bir taahhüttür. **Şam’ın karar yetkisine saygı gösterilmesi ve siyasi temsil ile silahlı grupların statüsünün ayrı ayrı ele alınması koşuluyla iş birliği mümkündür. Üsler veya Kürtlerin statüsü karşılıklı baskı aracına dönüşürse bu uzlaşma kırılgan kalır.**
+Öcalan 27 Şubat’ta tüm grupların silah bırakmasını, PKK’nin de kongresini toplayıp kendini feshetmesini istedi. Bu çağrı karşılık bulursa siyasi çözüme alan açabilir. Ancak çağrı ne silahsızlanmanın gerçekleştiğini gösterir ne de Suriyeli Kürtler adına verilmiş bir taahhüttür. **Şam’ın karar yetkisine saygı gösterilmesi ve siyasi temsil ile silahlı grupların statüsünün ayrı ayrı ele alınması koşuluyla iş birliği mümkündür. Üsler veya Kürtlerin statüsü karşılıklı baskı aracına dönüşürse bu uzlaşma kırılgan kalır.**
 
 > [!METHODE]
 > Pour donner un pronostic sans esquiver la question, nommer la condition et sa conséquence : *Şam’ın rızası alınırsa görüşmeler sürebilir*. La forme *-ırsa* pose la condition ; *sürebilir* exprime une possibilité, non une certitude.

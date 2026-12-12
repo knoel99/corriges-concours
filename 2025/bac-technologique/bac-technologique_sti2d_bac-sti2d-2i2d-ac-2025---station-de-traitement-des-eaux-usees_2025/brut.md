@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L'épreuve 25-2D2IDACME3 dure 4 heures. Elle étudie la station de traitement des eaux usées de la Feyssine et son unité de méthanisation. Les 19 questions de la partie commune portent sur l'implantation, le bilan carbone, la surveillance des personnels, la centrifugation et la torchère. Les 14 questions de la partie spécifique Architecture et Construction portent sur l'acoustique, la résistance d'une poutre et les déperditions thermiques du méthaniseur.
@@ -26,12 +28,10 @@ De 2006 à 2010, les barres de DBO5 entrante dépassent la charge nominale du DT
 
 Le site remplit **les quatre exigences d'implantation du DT2**, comme le montre le DT3.
 
-| Exigence | Justification |
-|---|---|
-| Accès | Le boulevard périphérique à deux fois deux voies permet l'accès des semi-remorques. |
-| Milieu récepteur | Le terrain borde le Rhône, qui reçoit les eaux traitées. |
-| Collecte de l'effluent | Un collecteur d'égout passe à proximité du terrain. |
-| Environnement direct | Le terrain se trouve à l'écart des zones d'habitation indiquées sur le plan, ce qui réduit les nuisances pour les riverains. |
+- **Accès** — Le boulevard périphérique à deux fois deux voies permet l'accès des semi-remorques.
+- **Milieu récepteur** — Le terrain borde le Rhône, qui reçoit les eaux traitées.
+- **Collecte de l'effluent** — Un collecteur d'égout passe à proximité du terrain.
+- **Environnement direct** — Le terrain se trouve à l'écart des zones d'habitation indiquées sur le plan, ce qui réduit les nuisances pour les riverains.
 
 ### Q1.3
 
@@ -59,9 +59,9 @@ Pour le biofiltre, on note $c_u$ le coût par équivalent-habitant.
 
 $$C_{\mathrm{inv}}=C\,c_u$$
 
-$$C_{\mathrm{inv}}=\frac{300\,000\times 2\,142}{10^6}\ \text{M€}$$
+$$C_{\mathrm{inv}}=\frac{300\,000\times 2\,142}{10^6}\ \text{millions d'euros}$$
 
-$$\boxed{C_{\mathrm{inv}}=642{,}6\ \text{M€}}$$
+$$\boxed{C_{\mathrm{inv}}=642{,}6\ \text{millions d'euros}}$$
 
 ### Q1.4
 
@@ -77,10 +77,15 @@ Les $400\,000\ \mathrm{m^2}$ disponibles permettent d'implanter les boues activ�
 
 Les traits continus du DT5 indiquent les flux d'énergie.
 
-| Type de STEU | Entrées d'énergie | Sorties d'énergie représentées |
-|---|---|---|
-| **Type 1, sans digestion** | Énergie électrique pour les traitements de l'eau et des boues. | Aucune. |
-| **Type 2, avec digestion** | Énergie électrique pour les deux traitements et énergie chimique du gaz fourni par le réseau GRDF. | Énergie chimique du biogaz réinjecté sur le réseau GRDF et énergie thermique perdue via la torchère en cas de surpression du gazomètre. |
+**Type 1, sans digestion**
+
+- Entrée — Énergie électrique pour les traitements de l'eau et des boues.
+- Sortie d'énergie représentée — Aucune.
+
+**Type 2, avec digestion**
+
+- Entrées — Énergie électrique pour les deux traitements et énergie chimique du gaz fourni par le réseau GRDF.
+- Sorties — Énergie chimique du biogaz réinjecté sur le réseau GRDF et énergie thermique perdue via la torchère en cas de surpression du gazomètre.
 
 Dans la STEU de type 2, **une partie du biogaz est utilisée en interne pour chauffer le digesteur**.
 
@@ -136,12 +141,15 @@ $$\boxed{N_{\max}=2^{16}-2}$$
 
 Le réseau peut donc adresser **65 534 hôtes**. La conversion de la première borne se fait octet par octet.
 
-| Octet binaire | Somme des poids actifs | Octet décimal |
-|---|---|---:|
-| `10101100` | $128+32+8+4$ | 172 |
-| `00010000` | $16$ | 16 |
-| `00110010` | $32+16+2$ | 50 |
-| `11001000` | $128+64+8$ | 200 |
+$$
+\begin{array}{c|c|c}
+\text{Octet binaire} & \text{Somme des poids actifs} & \text{Octet décimal}\\ \hline
+\mathtt{10101100} & 128+32+8+4 & 172\\
+\mathtt{00010000} & 16 & 16\\
+\mathtt{00110010} & 32+16+2 & 50\\
+\mathtt{11001000} & 128+64+8 & 200
+\end{array}
+$$
 
 L'adresse de la borne nº 1 est **172.16.50.200**.
 
@@ -165,12 +173,10 @@ La plage du DT6 comprend **256 adresses** dans le réseau $/16$, de quoi adresse
 
 Sur la chaîne de puissance du DR3, les flux sont les suivants.
 
-| Liaison | Nature du flux |
-|---|---|
-| Alimentation → variateur de vitesse | Énergie électrique, déjà indiquée. |
-| Variateur de vitesse → moteur | **Énergie électrique.** |
-| Moteur → multiplicateur à arbres parallèles | **Énergie mécanique de rotation.** |
-| Multiplicateur → bol et vis conique | **Énergie mécanique de rotation.** |
+- Alimentation → variateur de vitesse — Énergie électrique, déjà indiquée.
+- Variateur de vitesse → moteur — **Énergie électrique.**
+- Moteur → multiplicateur à arbres parallèles — **Énergie mécanique de rotation.**
+- Multiplicateur → bol et vis conique — **Énergie mécanique de rotation.**
 
 ### Q4.2
 
@@ -262,7 +268,7 @@ Cette valeur est inférieure à la contrainte admissible de $0{,}10\ \mathrm{MPa
 
 #### Solution
 
-**La torchère est pertinente pour traiter un excédent de méthane.** Sa combustion produit du dioxyde de carbone et de l'eau. Elle limite l'effet de serre par rapport à un rejet direct du méthane. La contrainte calculée sous la dalle étant admissible, **l'implantation est possible au regard de la portance du sol étudiée**.
+**La torchère est pertinente pour traiter un excédent de méthane.** La combustion du méthane produit du dioxyde de carbone et de l'eau. Du fait du fort pouvoir de réchauffement du méthane, le rejet direct de cet excédent contribuerait davantage à l'effet de serre que le CO₂ issu de sa combustion. La contrainte calculée sous la dalle étant admissible, **l'implantation est possible au regard de la portance du sol étudiée**.
 
 ## Partie spécifique — Architecture et construction
 
@@ -348,12 +354,14 @@ $$\boxed{g\approx 942\ \mathrm{daN\cdot m^{-1}}}$$
 
 Représenter **un appui simple à chaque extrémité**, conformément au DTS4. Tracer les flèches verticales descendantes de la **charge uniformément répartie de la dalle** sur toute la portée et **deux charges ponctuelles descendantes** pour les actions de la centrifugeuse sur la poutre.
 
+Pour placer ces deux flèches, reprendre les abscisses $2{,}95\ \mathrm{m}$ et $5{,}35\ \mathrm{m}$ mesurées depuis l'appui gauche sur le DTS4. Laisser le schéma du DRS1 sans valeurs.
+
 ```text
-↓   ↓   ↓   ↓   ↓   ↓   ↓   ↓   ↓   ↓   ↓   Charge de la dalle
-            ↓               ↓               Charges de la centrifugeuse
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   Poutre IPE450
-△                                       △
-○ ○                                   ○ ○   Appuis simples
+ ↓   ↓   ↓   ↓   ↓   ↓   ↓   ↓   ↓   ↓   ↓   Charge de la dalle
+               ↓           ↓                 Charges de la centrifugeuse
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   Poutre IPE450
+ △                                       △
+○ ○                                     ○ ○  Appuis simples
 ```
 
 ### QB.4
@@ -364,13 +372,13 @@ Sur le diagramme à l'ELU du DTS4, on relève **$M_{\max}=4{,}092\cdot 10^8\ \ma
 
 $$\boxed{W_{\mathrm{el},z}=1\,499{,}69\times 10^3\ \mathrm{mm^3}}$$
 
-Le DTS5 adopte la convention de signe $M_f=-R_e W_{\mathrm{el},z}$. L'amplitude du moment admissible se calcule avec la limite élastique $R_e=250\ \mathrm{N\cdot mm^{-2}}$.
+Le DTS5 adopte la convention de signe $M_f=-R_e W_{\mathrm{el},z}$. La limite élastique vaut $R_e=250\ \mathrm{N\cdot mm^{-2}}$.
 
-$$|M_f|=R_e W_{\mathrm{el},z}$$
+$$M_f=-250\times 1\,499\,690\ \mathrm{N\cdot mm}$$
 
-$$\boxed{|M_f|=374\,922\,500\ \mathrm{N\cdot mm}}$$
+$$\boxed{M_f=-374\,922\,500\ \mathrm{N\cdot mm}}$$
 
-Le moment maximal vaut $409{,}2\ \mathrm{kN\cdot m}$ pour un moment admissible d'environ $374{,}9\ \mathrm{kN\cdot m}$. **La poutre IPE450 est insuffisante vis-à-vis de la contrainte de flexion à l'ELU.**
+On compare les valeurs absolues. Le moment maximal vaut $409{,}2\ \mathrm{kN\cdot m}$ pour un moment admissible d'environ $374{,}9\ \mathrm{kN\cdot m}$. **La poutre IPE450 est insuffisante vis-à-vis de la contrainte de flexion à l'ELU.**
 
 ### QB.5
 
@@ -398,12 +406,16 @@ L'amplitude de $29\ \mathrm{mm}$ est inférieure à la limite. **Le critère de 
 
 La paroi latérale est verticale, donc le flux qui la traverse est horizontal. Le DTS6 donne **$R_{\mathrm{si}}=0{,}13\ \mathrm{m^2\cdot K\cdot W^{-1}}$** et **$R_{\mathrm{se}}=0{,}04\ \mathrm{m^2\cdot K\cdot W^{-1}}$**.
 
-| Couche | Épaisseur en m | Conductivité en $\mathrm{W\cdot m^{-1}\cdot K^{-1}}$ |
-|---|---:|---:|
-| Béton | 0,200 | 1,75 |
-| Polystyrène expansé | 0,100 | 0,043 |
-| Air | 0,010 | 0,024 |
-| Aluminium | 0,002 | 230 |
+$$
+\begin{array}{l|c|c}
+\text{Couche} & \text{Épaisseur }e & \text{Conductivité }\lambda\\
+ & \mathrm{m} & \mathrm{W\cdot m^{-1}\cdot K^{-1}}\\ \hline
+\text{Béton} & 0{,}200 & 1{,}75\\
+\text{Polystyrène expansé} & 0{,}100 & 0{,}043\\
+\text{Air} & 0{,}010 & 0{,}024\\
+\text{Aluminium} & 0{,}002 & 230
+\end{array}
+$$
 
 $$R_t=R_{\mathrm{si}}+\sum_i\frac{e_i}{\lambda_i}+R_{\mathrm{se}}$$
 
@@ -451,6 +463,6 @@ $$\boxed{\Delta\Phi\approx -2\,777\ \mathrm W}$$
 
 ## Bilan
 
-La Feyssine déleste Saint-Fons. Dans la comparaison proposée, la digestion réduit l'impact annuel du traitement des boues d'environ 31 %. Le plan d'adressage permet de déployer les 150 bornes et la compression sous la dalle est compatible avec l'implantation de la torchère.
+La Feyssine déleste Saint-Fons. Sur l'ensemble des cinq postes du DR2, la digestion réduit d'environ 31 % les émissions annuelles nettes de la station. Le plan d'adressage permet de déployer les 150 bornes et la compression sous la dalle est compatible avec l'implantation de la torchère.
 
 Le local des compresseurs demande un doublage acoustique. La poutre IPE450 satisfait le contrôle de flèche et échoue au contrôle de résistance. Le bilan des parois latérales du méthaniseur appelle un apport de chaleur d'environ $2{,}8\ \mathrm{kW}$ dans les conditions du sujet.

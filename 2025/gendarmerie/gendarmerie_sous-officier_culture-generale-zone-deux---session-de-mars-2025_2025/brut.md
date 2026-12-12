@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 **Problématique** : À quelles conditions les capacités nouvelles de l’intelligence artificielle constituent-elles un progrès durable, alors que leur diffusion peut compromettre la capacité des sociétés à décider de leur avenir ?
 
 Les 10 et 11 février 2025, le Sommet pour l’action sur l’intelligence artificielle a réuni à Paris des responsables publics, des chercheurs et des entreprises. La recherche scientifique et l’amélioration des services figuraient parmi les bénéfices attendus, tandis que la fiabilité de l’information et la protection des droits suscitaient des inquiétudes. L’intelligence artificielle désigne ici une famille de systèmes informatiques capables de produire, notamment à partir de données, des prévisions, des recommandations ou des contenus. La diffusion de ces systèmes étend leur influence à des domaines aussi différents que les soins, le travail et le débat public.
@@ -12,7 +14,7 @@ Une avancée technologique se reconnaît à la possibilité d’accomplir une t�
 
 * * *
 
-L’intelligence artificielle ouvre d’abord des possibilités nouvelles dans des domaines où ses résultats peuvent être confrontés à l’observation. Dans *Highly accurate protein structure prediction with AlphaFold*, paru dans *Nature* en 2021, John Jumper et ses collègues de DeepMind ont montré qu’AlphaFold2 pouvait prédire la structure tridimensionnelle de nombreuses protéines à partir de leur séquence. Pour les biologistes, disposer d’une structure plausible aide à choisir les hypothèses et les expériences à privilégier. L’épreuve du laboratoire reste décisive pour établir la fonction d’une protéine ou l’efficacité d’un traitement.
+L’intelligence artificielle ouvre d’abord des possibilités nouvelles dans des domaines où ses résultats peuvent être confrontés à l’observation. Dans *Highly accurate protein structure prediction with AlphaFold*, paru dans *Nature* en 2021, John Jumper et ses collègues de DeepMind ont montré qu’AlphaFold2 pouvait prédire la structure tridimensionnelle de nombreuses protéines à partir de leur séquence. En 2020, lors de l’évaluation internationale CASP14, ses prédictions se sont révélées nettement plus précises que celles des méthodes concurrentes. Pour les biologistes, disposer d’une structure plausible aide à choisir les hypothèses et les expériences à privilégier. L’épreuve du laboratoire reste décisive pour établir la fonction d’une protéine ou l’efficacité d’un traitement.
 
 L’IA peut aussi diffuser des savoir-faire au sein d’une organisation. Dans *Generative AI at Work*, une étude diffusée en 2023, Erik Brynjolfsson, Danielle Li et Lindsey Raymond ont examiné l’usage d’un assistant génératif dans le service d’assistance à la clientèle d’une entreprise américaine de logiciels. Les agents équipés résolvaient davantage de demandes par heure, avec des gains particulièrement marqués chez les moins expérimentés. En proposant des réponses inspirées des pratiques du service, l’outil pouvait aider un nouvel agent à trouver une démarche puis à l’adapter au cas du client. Ce résultat atteste un gain pour une activité donnée. Les effets sur les conditions de travail dépendent de la façon dont l’entreprise emploie le temps gagné.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’article de *Kibaru* (n° 576, janvier 2020) permet de distinguer, à propos d’une même présence militaire, ce que réclament des manifestants, ce que souhaitent les gouvernements sahéliens et ce que décide le sommet de Pau. Un détail fixe le sens de la décision de 2020 : les 220 soldats français annoncés doivent **renforcer** Barkhane, et non quitter le Sahel.
@@ -23,7 +25,7 @@ Sur les 3 heures, on peut consacrer 25 minutes au repérage des acteurs et des d
 
 San 2020 la, Sahelikungo jamanakuntigi duuru sɔnna Faransi sɔrɔdasiw toli ma Po lajɛ la. Nka o waati yɛrɛ la, mɔgɔ dɔw tun bɛ wulikajɔw kɛ ka sɔrɔdasi ninnu bɔli ɲini. Mali fana tun b’a fɛ ka Kidali mara tuguni, ka fanga ka baarakɛlaw lasegin jamana fan bɛɛ fɛ.
 
-Ne hakili la, ni sɔrɔdasidunanw bɛ yen ka sɔrɔ binnkanniw tɛ dabila, mɔgɔw bɛ se ka sika o dɛmɛ nafa la. **San 2022 ni san 2024 laban cɛ, jamanakuntigi dɔw ye sɔrɔdasiw bɔli ɲini walasa ka jaabi di o jamanadenw ma, k’a jira fana ko u yɛrɛ de bɛ u ka baaraɲɔgɔnw sugandi lakana ko la.**
+Ne hakili la, ni sɔrɔdasidunanw bɛ yen kasɔrɔ binnkanniw tɛ dabila, mɔgɔw bɛ se ka siga o dɛmɛ nafa la. **San 2022 ni san 2024 laban cɛ, jamanakuntigi dɔw ye sɔrɔdasiw bɔli ɲini walasa ka jaabi di o jamanadenw ma, k’a jira fana ko u yɛrɛ de bɛ u ka baaraɲɔgɔnw sugandi lakana ko la.**
 
 > [!METHODE]
 > *Toli* désigne ici le fait de rester, *bɔli* celui de partir. Changer le sujet du verbe change donc le sens politique de la phrase : les dirigeants consentent au maintien, des manifestants demandent le départ. *Ne hakili la* marque ensuite le passage du fait documenté à l’explication proposée.
@@ -40,7 +42,7 @@ Ne hakili la, ni sɔrɔdasidunanw bɛ yen ka sɔrɔ binnkanniw tɛ dabila, mɔg�
 
 #### Solution
 
-Farafinna jamana kelenkelen mago bɛ min na, a yɛrɛ de ka kan k’o fɔ. O kɔfɛ, a ni Faransi ka bɛn baara kɛta n’a musaka kan, k’o bɛnkan jɛya jamanadenw ye. Jamana min sɔnna Faransi sɔrɔdasiw nali ma, o ka kan ka se k’u bɔli fana ɲini.
+Farafinna jamana kelen-kelen bɛɛ mago bɛ min na, a yɛrɛ de ka kan k’o fɔ. O kɔfɛ, a ni Faransi ka bɛn baara kɛta n’a musaka kan, k’o bɛnkan jɛya jamanadenw ye. Jamana min sɔnna Faransi sɔrɔdasiw nali ma, o ka kan ka se k’u bɔli fana ɲini.
 
 Baara man kan ka dan sɔrɔdasiw ko dɔrɔn ma. Misali la, ni jamana fila jɛra ka dɔgɔtɔrɔso jɔ, u ka yen baarakɛlaw fana kalan walasa furakɛli kana dabila ni dɛmɛ banna. **Ne hakili la, fan fila bɛɛ ka kan ka nafa sɔrɔ o baara la ; kelen man kan k’a sago jagoya tɔ kan.**
 
@@ -58,7 +60,7 @@ Baara man kan ka dan sɔrɔdasiw ko dɔrɔn ma. Misali la, ni jamana fila jɛra 
 
 Mali, Nizɛri ni Burukina Faso ko Sedeyawo tɛ a yɛrɛ ta ye bilen. Jamana saba ye sigiɲɔgɔnw ye ; u bɛ se k’u fanga fara ɲɔgɔn kan ka dancɛduguw lakana. U bɛ se fana ka jɛ ka siraw labɛn walasa sɛnɛkɛlaw ka se k’u ka suman feere jamana saba bɛɛ ka suguw la.
 
-Nka jamana saba si tɛ kɔgɔji da la. Walasa ka se yen, u ka jagokɛlaw bɛ tɛmɛ sigiɲɔgɔn jamanaw fɛ. Ni o tɛmɛni gɛlɛyara, jagofɛnw sɔngɔ bɛ se ka yɛlɛn. **Ne hakili la, u ka jɛ bɛ se ka ɲɛ Sedeyawo kɔ ni u ye a musaka bɔ ɲɔgɔn fɛ, ka bɛn ni Sedeyawo jamanaw ye jago ni mɔgɔw ka taamali ko la.**
+Nka jamana saba si tɛ kɔgɔjida la. Walasa ka se yen, u ka jagokɛlaw bɛ tɛmɛ sigiɲɔgɔn jamanaw fɛ. Ni o tɛmɛni gɛlɛyara, jagofɛnw sɔngɔ bɛ se ka yɛlɛn. **Ne hakili la, u ka jɛ bɛ se ka ɲɛ Sedeyawo kɔ ni u ye a musaka bɔ ɲɔgɔn fɛ, ka bɛn ni Sedeyawo jamanaw ye jago ni mɔgɔw ka taamali ko la.**
 
 > [!METHODE]
 > *Bɛ se ka ɲɛ* signifie « peut réussir », non « réussira ». La condition introduite par *ni* permet de prendre position sans prédire l’avenir. Ainsi, *ni o tɛmɛni gɛlɛyara* examine l’effet d’un transit qui deviendrait difficile ; la phrase n’affirme pas que les frontières sont fermées.

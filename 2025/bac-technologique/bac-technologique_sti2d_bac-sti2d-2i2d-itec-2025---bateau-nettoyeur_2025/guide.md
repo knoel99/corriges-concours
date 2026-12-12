@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette épreuve de quatre heures étudie le Manta, un bateau conçu pour collecter et valoriser les déchets marins. L’énoncé autorise la calculatrice en mode examen ou la calculatrice sans mémoire. Les 32 questions sont réparties entre deux parties indépendantes à rédiger sur des copies séparées.
@@ -107,7 +109,7 @@ En une heure, la distance parcourue multipliée par la largeur de collecte donne
 ### Q2.2
 
 > [!INDICATION]
-> Employer le facteur de conversion en nœuds donné dans la question. Avant d’appliquer la relation de surface, prendre la même unité de longueur pour l’envergure et pour la distance parcourue en une heure.
+> Employer le facteur donné pour convertir les nœuds en kilomètres par heure. Avant d’appliquer la relation de surface, prendre la même unité de longueur pour l’envergure et pour la distance parcourue en une heure.
 
 #### Solution
 
@@ -369,7 +371,17 @@ Si le Manta effectue $N_{\mathrm{an}}$ transits équivalents par an, le temps de
 
 $$T_{\mathrm{retour}}=\frac{C_{\mathrm{inv}}}{N_{\mathrm{an}}C_{\text{éco}}}$$
 
-Il faut environ 14,86 transits équivalents par an pour atteindre le seuil des trois ans. Une cadence inférieure ferait dépasser ce seuil. Les 300 jours annuels du DT4 décrivent la collecte. La cadence de ces transits types reste à préciser.
+Il faut environ 14,86 transits équivalents par an pour atteindre le seuil des trois ans. Une cadence inférieure ferait dépasser ce seuil.
+
+Le DT4 prévoit une semaine à terre après chaque mission. Si l’on assimile une mission de trois semaines à un transit type, on économise 15 480 € par cycle de 28 jours, en comptant une économie de propulsion nulle à quai.
+
+On compte alors $365/28$ cycles par an, soit environ 13,04 transits équivalents.
+
+$$\boxed{T_{\mathrm{retour}}\approx 3{,}42\ \mathrm{ans}}$$
+
+**Avec cette cadence, le projet est « rejeté »**, car le délai dépasse 3 ans.
+
+Les 300 jours annuels du DT4 décrivent la collecte. Si l’on suppose que chaque jour de collecte procure la même économie qu’un jour de transit, les 936 jours nécessaires représentent $936/300=3{,}12$ ans. Le projet serait également rejeté. Le sujet ne précise ni l’économie en phase de collecte ni la cadence annuelle des transits.
 
 ## Partie 4 — Comment choisir les matériaux les plus adéquats pour la construction de la coque ?
 
@@ -593,15 +605,17 @@ $$363\ \mathrm{MPa}>206{,}8\ \mathrm{MPa}$$
 ### QB.3
 
 > [!INDICATION]
-> Dans l’inégalité du sujet, identifier les trois grandeurs sur lesquelles peut agir le bureau d’études. Pour chacune, préciser le sens de variation qui facilite le respect du critère.
+> Garder le coefficient de sécurité fixé par le bureau d’études. Chercher deux moyens de réduire la contrainte dans le bras et un moyen d’augmenter la contrainte admissible.
 
 #### Solution
 
-Le bureau d’études peut modifier chacune des trois grandeurs de la condition de résistance.
+Pour conserver le coefficient de sécurité de 3, le bureau d’études peut agir sur trois éléments.
 
-1. **Réduire la contrainte maximale $\lvert\sigma_{\max}\rvert$** en limitant la charge ou en modifiant la géométrie du bras, par exemple en renforçant sa section.
-2. **Augmenter la limite élastique $R_e$** avec un matériau à limite élastique plus élevée.
-3. **Diminuer le coefficient $C_s$** si les exigences de sécurité l’autorisent. Une diminution du dénominateur augmente la limite pratique $\sigma_e$.
+1. **La charge** diminue si l’on limite la masse soulevée. Le bras est alors moins sollicité.
+2. **La géométrie du bras** peut être modifiée, par exemple en renforçant sa section pour diminuer la contrainte maximale à charge identique.
+3. **Le matériau** peut être remplacé par un autre dont la limite élastique $R_e$ est plus élevée. La contrainte admissible $\sigma_e$ augmente alors.
+
+Diminuer $C_s$ augmenterait aussi la limite pratique, mais modifierait l’exigence de sécurité retenue pour le levage.
 
 ### QB.4
 
@@ -621,6 +635,8 @@ $$M_{\max}=M_0\frac{\sigma_e}{\lvert\sigma_{\max,0}\rvert}$$
 $$M_{\max}=10\,\frac{206{,}8}{363}\ \mathrm{t}$$
 
 $$\boxed{M_{\max}\approx 5{,}70\ \mathrm{t}}$$
+
+Le quotient vaut $5{,}696969\ldots\ \mathrm{t}$. L’arrondi à 5,70 t donne une estimation par excès. À cette masse, la contrainte atteindrait $363\times 5{,}70/10$, soit 206,91 MPa, au-dessus des 206,8 MPa admissibles. Pour fixer une limite au centième de tonne, on retient donc **5,69 t**.
 
 ## Bilan
 

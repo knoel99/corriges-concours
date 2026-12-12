@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette épreuve de droit et économie de terminale STMG, passée le 18 juin 2025, dure quatre heures et a un coefficient de 16. Les deux parties sont indépendantes, obligatoires et notées chacune sur dix points. On peut les traiter dans l’ordre de son choix en indiquant clairement la partie abordée. La numérotation va de 1 à 4 dans chacune.
@@ -45,7 +47,9 @@ Le 3 janvier 2024, le gérant reçoit d’un collaborateur des messages provenan
 
 Selon l’article L1232-1 du Code du travail, un licenciement pour motif personnel doit reposer sur une cause réelle et sérieuse. Une cause réelle repose sur des faits exacts, objectifs et vérifiables. Une cause sérieuse suppose une importance suffisante pour justifier la rupture. Un fait relevant de la vie personnelle peut avoir une portée disciplinaire lorsqu’il constitue un manquement à une obligation découlant du contrat de travail.
 
-Iris Grondin peut invoquer le droit au respect de sa vie privée, protégé par l’article 9 du Code civil. L’article L1121-1 du Code du travail exige que toute restriction à ses libertés soit justifiée par la nature de la tâche et proportionnée au but poursuivi. Elle présente ses messages comme une conversation entre amis à propos de son travail et conteste que les informations soient exploitables par un concurrent. Pour discuter l’application de la clause, elle peut demander que la société précise quels éléments professionnels auraient été divulgués et en quoi ils appelaient une protection. Elle peut aussi discuter l’importance du risque compte tenu de l’audience privée, de l’éloignement de la plupart des destinataires et de son professionnalisme reconnu.
+Iris Grondin peut invoquer le droit au respect de sa vie privée, protégé par l’article 9 du Code civil. L’article L1121-1 du Code du travail exige que toute restriction à ses libertés soit justifiée par la nature de la tâche et proportionnée au but poursuivi. Elle présente ses messages comme une conversation entre amis à propos de son travail et conteste que les informations soient exploitables par un concurrent.
+
+Pour discuter l’application de la clause, elle peut demander que la société précise quels éléments professionnels auraient été divulgués et en quoi ils appelaient une protection. L’article 7 du CDI prévoit une confidentialité absolue sur les projets. Iris Grondin peut toutefois soutenir qu’étendre cette obligation à de simples généralités sur son travail serait disproportionné au regard de l’intérêt de la SARL. Elle peut aussi discuter l’importance du risque compte tenu de l’audience privée, de l’éloignement de la plupart des destinataires et de son professionnalisme reconnu.
 
 La salariée peut demander à connaître les circonstances dans lesquelles le collaborateur a eu accès aux échanges et les a communiqués. Les captures peuvent aussi être discutées sur leur authenticité, leur intégrité et le contexte des passages sélectionnés. D’après l’annexe 4, le juge apprécie si leur production était indispensable à l’exercice du droit à la preuve et si l’atteinte à la vie privée était proportionnée à l’intérêt légitime de l’employeur. Iris Grondin peut soutenir qu’un moyen de preuve moins intrusif aurait suffi, ou que les captures livrent une part excessive de la conversation au regard du grief précis.
 
@@ -66,7 +70,7 @@ La salariée peut demander à connaître les circonstances dans lesquelles le co
 
 La SARL peut s’appuyer sur l’article L1222-1 du Code du travail, qui impose l’exécution de bonne foi du contrat et fonde notamment le devoir de loyauté de la salariée. L’article 7 du CDI oblige plus précisément Iris Grondin à garder confidentielles les informations relatives à la gestion, au fonctionnement, à la situation et aux projets de l’entreprise dont elle prend connaissance en raison de son emploi. L’entreprise peut défendre cette restriction au titre de l’article L1121-1 en la rapportant aux missions exercées. L’architecte a accès à des projets et à des documents de consultation dont la confidentialité peut être déterminante, notamment lors d’appels d’offres.
 
-L’employeur doit établir la teneur des messages et leur communication à des tiers. Si les extraits montrent le partage d’informations professionnellement sensibles, la SARL peut invoquer un manquement à la clause. Certains destinataires exercent dans le même secteur. L’éloignement d’une partie d’entre eux réduit éventuellement le risque de concurrence locale, mais les informations restent susceptibles d’être diffusées ou exploitées. La nature des projets et le niveau de responsabilité de l’architecte peuvent donner au manquement une gravité suffisante, même en l’absence d’un préjudice déjà chiffré.
+L’employeur doit établir la teneur des messages et leur communication à des tiers. Si les extraits montrent le partage d’informations professionnellement sensibles, la SARL peut invoquer un manquement à la clause. L’article 7 n’exige pas que les informations divulguées soient exploitables par un concurrent. Certains destinataires exercent dans le même secteur. L’éloignement d’une partie d’entre eux réduit éventuellement le risque de concurrence locale, mais les informations restent susceptibles d’être diffusées ou exploitées. La nature des projets et le niveau de responsabilité de l’architecte peuvent donner au manquement une gravité suffisante, même en l’absence d’un préjudice déjà chiffré.
 
 Dans l’affaire Petit Bateau présentée en annexe 4, le juge a admis la production d’éléments issus d’un compte Facebook privé pour établir le manquement à une clause de confidentialité. La SARL peut s’en inspirer. Si le collaborateur avait un accès autorisé aux messages et les a remis spontanément, la société peut faire valoir la loyauté de leur obtention. Elle doit encore démontrer que la preuve de la communication et de son contenu rend indispensable la production des extraits. En se limitant aux passages relatifs à la divulgation et en masquant les données personnelles sans lien avec elle, elle peut défendre la proportionnalité de l’atteinte à la vie privée à son objectif de protection des affaires.
 
@@ -126,6 +130,8 @@ Les exportations progressent ainsi d’environ 33,2 % et les importations de 41,
 
 **Le solde reste déficitaire de 99,6 milliards d’euros en 2023, contre 42,7 milliards en 2015.**
 
+Pour 2015, le déficit retenu est celui du graphique. En soustrayant les flux affichés en milliards d’euros, on trouve un solde de $455{,}8 - 498{,}6 = -42{,}8$ milliards. L’écart de 0,1 milliard peut provenir des arrondis.
+
 > [!PIEGE]
 > Une remontée du solde de −163,2 à −99,6 milliards correspond à un déficit moins élevé. Comme le graphique est en valeur, une variation des montants peut refléter des variations de prix comme de quantités.
 
@@ -143,7 +149,7 @@ Dans l’approche par la demande, on note $C$ la consommation finale, $I$ l’in
 
 $$\mathrm{PIB} = C + I + \Delta S + (X-M)$$
 
-Les importations sont retranchées parce qu’elles correspondent à une production réalisée à l’étranger, alors qu’une partie figure déjà dans les dépenses intérieures. Les exportations correspondent à une production intérieure achetée à l’étranger. La consommation finale de l’annexe comprend celle des ménages et des administrations publiques.
+On ajoute les exportations pour tenir compte de la demande étrangère. On retranche les importations pour exclure la production étrangère comprise dans la demande intérieure ou dans les exportations. Par exemple, le prix d’une voiture exportée peut inclure la valeur d’une batterie importée. La consommation finale de l’annexe comprend celle des ménages et des administrations publiques.
 
 | Année | Consommation, en points | Commerce extérieur, en points | Comparaison |
 |---|---:|---:|---|
@@ -153,7 +159,7 @@ Les importations sont retranchées parce qu’elles correspondent à une product
 | 2022 | +2,3 | −0,3 | La consommation soutient la croissance et le commerce extérieur la freine. |
 | 2023 | +0,6 | +0,6 | Les deux contributions sont égales. |
 
-En 2023, les deux contributions positives totalisent 1,2 point. L’investissement ajoute 0,1 point et la variation des stocks en retranche 0,4. Le taux de croissance du PIB réel est donc de 0,9 %. **La consommation a le plus souvent un effet plus marqué, tandis que le commerce extérieur alterne entre contribution positive, contribution négative et neutralité. En 2023, chacun contribue à hauteur de 0,6 point.**
+En 2023, les contributions de la consommation et du commerce extérieur totalisent 1,2 point. L’investissement ajoute 0,1 point et la variation des stocks en retranche 0,4. Le taux de croissance du PIB réel est donc de 0,9 %. **La consommation a le plus souvent un effet plus marqué, tandis que le commerce extérieur alterne entre contribution positive, contribution négative et neutralité. En 2023, chacun contribue à hauteur de 0,6 point.**
 
 > [!METHODE]
 > Une contribution indique la part de la variation du PIB attribuable à l’évolution d’un poste, en points de pourcentage. Un solde déficitaire peut coexister avec une contribution extérieure positive si les échanges évoluent favorablement. Dans ce dossier, le graphique des douanes porte sur les biens en valeur, tandis que l’Insee décompose la croissance en volume en tenant compte aussi des services.
@@ -168,7 +174,7 @@ En 2023, les deux contributions positives totalisent 1,2 point. L’investisseme
 
 #### Solution
 
-Les droits de douane sont des prélèvements sur les importations. Une hausse accroît le coût de mise en vente du bien importé. L’importateur ou le producteur étranger peut absorber tout ou partie du surcoût, ce qui réduit sa marge. Il peut aussi augmenter son prix de vente, au risque de perdre des commandes. Une entreprise nationale qui achète un composant importé taxé est également touchée. Elle supporte une hausse de coût qui peut affaiblir sa compétitivité, y compris sur ses marchés d’exportation.
+Les droits de douane sont des prélèvements sur les importations. Une hausse accroît le coût de mise en vente du bien importé. L’importateur ou le producteur étranger peut absorber tout ou partie du surcoût, ce qui réduit sa marge. Il peut aussi augmenter son prix de vente, au risque de perdre des commandes. Si l’importateur répercute le surcoût sur le prix d’un composant, les coûts de production de l’entreprise nationale qui l’achète augmentent. Sa compétitivité peut alors diminuer, y compris sur ses marchés d’exportation.
 
 Les entreprises nationales qui produisent un bien substituable peuvent gagner des parts de marché si les consommateurs se reportent vers leur offre. Elles peuvent alors accroître leur production, investir ou maintenir des emplois. L’annexe 4 présente l’annonce, en juin 2024, de droits provisoires de 17,4 % à 38,1 % sur les véhicules électriques à batterie importés de Chine, sauf accord. L’objectif est de protéger l’activité de l’industrie automobile européenne. La hausse du coût des modèles bon marché peut cependant réduire les achats et ralentir la diffusion des véhicules électriques.
 
@@ -193,7 +199,7 @@ Le libre-échange consiste à réduire les obstacles qui freinent les échanges 
 
 L’ouverture donne aux entreprises accès à une clientèle plus large. La hausse des ventes peut les conduire à accroître leur production, à investir et à embaucher. La production en plus grande série permet de répartir les coûts fixes sur davantage d’unités. Ces économies d’échelle réduisent le coût moyen et peuvent renforcer la compétitivité des entreprises. De plus, les économies peuvent se spécialiser dans les activités pour lesquelles leur coût d’opportunité est relativement plus faible. Cette spécialisation selon les avantages comparatifs permet une utilisation plus efficace des ressources disponibles.
 
-Les importations contribuent aussi à ce mécanisme. L’accès à des équipements plus performants ou à des intrants moins coûteux peut améliorer la productivité. Les ménages peuvent bénéficier de prix plus bas et de choix plus variés, ce qui soutient le pouvoir d’achat. La concurrence peut encourager les entreprises à innover. Dans l’annexe 2, la Banque mondiale rapporte des études qui estiment que la libéralisation des échanges augmente la croissance de 1,0 à 1,5 point de pourcentage en moyenne, avec une hausse des revenus estimée entre 10 et 20 % au bout d’une décennie.
+Les importations contribuent aussi à ce mécanisme. Des équipements plus performants peuvent améliorer la productivité en permettant de produire davantage pour un même nombre d’heures de travail. Des intrants moins chers réduisent le coût de production à quantités inchangées. Les ménages peuvent bénéficier de prix plus bas et de choix plus variés, ce qui soutient le pouvoir d’achat. La concurrence peut encourager les entreprises à innover. Dans l’annexe 2, la Banque mondiale rapporte des études qui estiment que la libéralisation des échanges augmente la croissance de 1,0 à 1,5 point de pourcentage en moyenne, avec une hausse des revenus estimée entre 10 et 20 % au bout d’une décennie.
 
 L’ouverture crée aussi des coûts d’adaptation. Certaines entreprises exposées aux importations peuvent perdre des ventes et supprimer des emplois. Les travailleurs concernés peuvent avoir besoin de temps et de formation pour rejoindre des secteurs en expansion. L’annexe 2 montre que l’accès réel aux marchés dépend de la qualité des transports, du financement et des infrastructures numériques. Le commerce électronique peut ouvrir des débouchés à de petites entreprises, sous réserve qu’elles disposent d’un accès technique et logistique suffisant. La répartition des gains varie donc selon les territoires et les capacités de reconversion.
 

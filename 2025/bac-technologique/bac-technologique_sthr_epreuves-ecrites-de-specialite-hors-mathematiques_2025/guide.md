@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette étude de cas d’économie et gestion hôtelière, passée le 17 juin 2025, dure quatre heures et a un coefficient de 16. Sébastien Velay reprend le Val d’Allier, un établissement de Prades dans les gorges du Haut-Allier. Son projet de modernisation doit permettre de relancer l’activité de l’hôtel de 25 chambres et du restaurant de 30 places en s’appuyant sur les ressources de la Haute-Loire.
@@ -84,7 +86,7 @@ Le Val d’Allier peut mettre ces activités à la portée de différents public
 
 La présence sur Partir-ici, **si l’offre satisfait aux critères de sélection**, peut accroître la visibilité du Val d’Allier auprès d’une clientèle régionale. L’annexe 2 explique que les sorties de proximité peuvent se multiplier sur des week-ends. Une formule avec une nuit, un dîner de produits locaux et une activité peut faciliter la réservation et augmenter le nombre de chambres louées, notamment aux dates creuses. Le dîner apporte des ventes de restauration associées au séjour. Les activités peuvent aussi donner aux clients d’autres raisons de revenir ou de recommander l’établissement.
 
-L’usage d’équipements moins gourmands et une meilleure maîtrise des quantités préparées peuvent alléger les charges liées à l’énergie et au gaspillage. Le projet demande cependant des dépenses de commercialisation, de formation, d’équipement et de prestations auprès des partenaires. Il faut les rapprocher du supplément de chiffre d’affaires et des économies. **La démarche améliore le résultat si le solde de ces effets est positif.**
+L’usage d’équipements moins gourmands et une meilleure maîtrise des quantités préparées peuvent alléger les charges liées à l’énergie et au gaspillage. Le projet demande cependant des dépenses de commercialisation, de formation, d’équipement et de prestations auprès des partenaires. Pour apprécier l’effet sur le résultat annuel, il faut comparer le supplément de chiffre d’affaires et les économies aux charges supplémentaires de l’exercice. Pour les équipements immobilisés, on retient la dotation de l’exercice aux amortissements. **La démarche améliore le résultat si le solde de ces effets est positif.**
 
 > [!METHODE]
 > Pour démontrer un effet sur la performance économique, reliez une mesure à un changement de volume, de prix ou de coût. Une formule séjour et activité peut augmenter les ventes. Pour en apprécier l’effet sur le résultat, examinez aussi le coût supplémentaire des prestations vendues.
@@ -182,7 +184,7 @@ Le résultat courant correspond à environ 4 % du chiffre d’affaires. Le résu
 
 $$23\,430 + 1\,570 - 1\,360 - 4\,800 = 18\,840\ \text{€}$$
 
-**Une offre de tourisme « bienveillant » est une piste cohérente pour l’activité des deux services.** Un séjour court avec un dîner et une activité proche peut remplir des chambres à des dates moins demandées et valoriser le repas. L’entreprise peut tester cette offre, puis suivre les réservations, le ticket moyen et la marge dégagée. L’achat de produits locaux, le prix des prestations partenaires et les dépenses de modernisation doivent être intégrés au calcul de cette marge.
+**Une offre de tourisme « bienveillant » est une piste cohérente pour l’activité des deux services.** Un séjour court avec un dîner et une activité proche peut remplir des chambres à des dates moins demandées et valoriser le repas. L’entreprise peut tester cette offre, puis suivre les réservations, le ticket moyen et la marge dégagée. Pour calculer la marge sur coûts variables d’un séjour, on déduit du prix HT les coûts variables, dont ceux des produits consommés et des prestations facturées par séjour. Il faut ensuite vérifier si le supplément de marge sur l’ensemble des séjours couvre la hausse éventuelle des charges fixes, dont l’amortissement des nouveaux équipements.
 
 > [!METHODE]
 > Pour commenter un résultat de gestion, indiquez d’abord son niveau et sa part du chiffre d’affaires. Situez ensuite les indicateurs qui disposent d’un repère comparable, puis reliez les écarts à une décision. Pour calculer un écart entre deux taux, retranchez le taux de référence du taux observé. Le résultat s’exprime en points de pourcentage.
@@ -209,7 +211,7 @@ Les leviers de motivation concernent la rémunération, les conditions de travai
 | Reconnaissance, formation et évolution | Retours réguliers sur le travail, formation, prise de responsabilités et promotion interne | Développer les compétences et donner des perspectives dans l’établissement |
 | Cohésion et participation | Moments d’échange en équipe et implication dans un projet commun | Renforcer le sentiment d’appartenance et donner une place aux propositions des salariés |
 
-L’annexe 6 illustre plusieurs de ces mesures. La Cheneaudière mentionne les heures supplémentaires majorées, les chèques-cadeaux et le logement. La Fourchette des Ducs fournit un exemple de promotion interne et d’organisation qui évite les coupures. Pour le Val d’Allier, **le logement, la prévisibilité des horaires et les possibilités d’évolution complètent la rémunération** quand il s’agit d’attirer des candidats et de leur donner envie de rester.
+L’annexe 6 illustre plusieurs de ces mesures. La Cheneaudière mentionne les heures supplémentaires majorées, les chèques-cadeaux et le logement. La Fourchette des Ducs fournit un exemple d’évolution professionnelle et d’organisation qui évite les coupures. Pour le Val d’Allier, **le logement, la prévisibilité des horaires et les possibilités d’évolution complètent la rémunération** quand il s’agit d’attirer des candidats et de leur donner envie de rester.
 
 ### Q3.2
 
@@ -223,7 +225,7 @@ L’annexe 6 illustre plusieurs de ces mesures. La Cheneaudière mentionne les h
 
 Le Val d’Allier doit **couvrir les besoins de la réception, du petit-déjeuner, de l’entretien des chambres et des services en salle et en cuisine**. Il peut organiser des jours de repos différents selon les équipes et renforcer les plages de forte activité, notamment le week-end. Le planning doit prévoir une solution pour les absences et tenir compte des compétences nécessaires à chaque service. Une fermeture du restaurant un jour de plus impose d’ajuster les réservations et la communication aux clients. À Nantes, le restaurateur a ajouté un service le midi pour compenser une fermeture, ce qui a intensifié le travail en salle (annexe 8).
 
-À durée hebdomadaire identique, la semaine sur quatre jours augmente la durée de chaque journée. Dans l’annexe 8, les salariés travaillent quatre jours de dix heures, soit quarante heures réparties du mercredi au samedi. Sébastien doit vérifier les durées journalières et hebdomadaires applicables, les temps de pause et de repos, ainsi que le traitement des heures supplémentaires et les éventuels aménagements contractuels. Si la durée hebdomadaire diminue, il faut recalculer le nombre d’heures de présence nécessaires et, le cas échéant, le coût des renforts.
+À durée hebdomadaire identique, passer par exemple de cinq à quatre jours de travail augmente la durée moyenne d’une journée travaillée. Dans l’annexe 8, les salariés travaillent quatre jours de dix heures, soit quarante heures réparties du mercredi au samedi. Sébastien doit vérifier les durées journalières et hebdomadaires applicables, les temps de pause et de repos, ainsi que le traitement des heures supplémentaires et les éventuels aménagements contractuels. Si la durée hebdomadaire diminue, il faut recalculer le nombre d’heures de présence nécessaires et, le cas échéant, le coût des renforts.
 
 La mise en œuvre exige aussi de **consulter les équipes** sur les horaires tardifs, les samedis et les jours de repos. Un essai permet de repérer les journées trop intenses et les postes insuffisamment couverts, puis d’ajuster le roulement.
 
@@ -287,7 +289,7 @@ La chaudière doit être dimensionnée pour les besoins de l’hôtel-restaurant
 
 #### Solution
 
-La valeur résiduelle est la valeur attendue à la fin de l’utilisation. On la déduit du coût d’acquisition pour déterminer la **base amortissable**.
+La valeur résiduelle correspond au prix de revente estimé en fin d’utilisation, déduction faite des frais de cession prévus. On la déduit du coût d’acquisition pour déterminer la **base amortissable**.
 
 $$25\,000 - 0 = 25\,000\ \text{€}$$
 
@@ -324,9 +326,9 @@ L’annexe donne la date de mise en service. Si la chaudière avait été acquis
 
 #### Solution
 
-Le **compte de résultat** enregistre les produits et les charges de l’exercice. Pour 2025, la dotation de 2 083 € est une charge d’exploitation calculée qui réduit le résultat d’exploitation et le résultat avant impôt. La date et le montant du décaissement lié à l’achat relèvent du paiement de l’investissement.
+Le **compte de résultat** enregistre les produits et les charges de l’exercice. Pour 2025, la dotation de 2 083 € est une charge d’exploitation calculée qui réduit le résultat d’exploitation et le résultat avant impôt. La dotation elle-même n’entraîne aucun décaissement. La sortie de trésorerie a lieu lors du paiement de la chaudière.
 
-Le **bilan** présente le patrimoine à la clôture. À l’actif, la chaudière figure parmi les immobilisations corporelles pour une valeur brute de 25 000 €. Le cumul des amortissements vient en déduction de cette valeur. À la fin de 2025, l’amortissement cumulé de 2 083 € aboutit à une **valeur nette comptable de 22 917 €**.
+Le **bilan** présente le patrimoine à la clôture. À l’actif, la chaudière figure parmi les immobilisations corporelles pour une valeur brute de 25 000 €. Le cumul des amortissements vient en déduction de cette valeur. À la fin de 2025, l’amortissement cumulé de 2 083 € aboutit à une **valeur nette comptable de 22 917 €**. Au passif, le résultat net de l’exercice fait partie des capitaux propres. La baisse de ce résultat, après prise en compte de l’impôt, réduit donc les capitaux propres.
 
 > [!METHODE]
 > Dans le plan d’amortissement, lisez la dotation de l’année pour calculer la charge de l’exercice et le cumul à la date de clôture pour obtenir la valeur nette comptable au bilan.

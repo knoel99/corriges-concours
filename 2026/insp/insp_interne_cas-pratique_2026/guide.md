@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Il s’agit de la quatrième épreuve d’admissibilité du concours interne, voie générale : **une note d’aide à la décision, en quatre heures, coefficient 2**, à partir de 21 documents. Aucun nombre de mots n’est imposé. Le secrétaire général est le destinataire ; les directeurs de réseau sont le public auquel il devra expliquer la démarche. Une bonne façon de vérifier l’utilité de la note est de se mettre à la place d’un de ces directeurs : *qu’aurai-je le droit de décider, avec quelle équipe, et que ferai-je si le nouveau circuit ne fonctionne pas ?*
@@ -22,7 +24,7 @@ Le plan proposé est **un plan possible** : choisir une organisation à partir d
 
 #### Solution
 
-En **décembre 2026**, le chargé de mission ne reçoit pas commande d’un nouvel audit. Il doit proposer au SG le mandat de travail des directeurs : comment répartir les responsabilités, libérer du temps, associer les équipes et encadrer les essais. Les quatres axes indiquent **sur quoi** agir ; l’AFOM, la gouvernance, la concertation et l’expérimentation indiquent **comment justifier et conduire** cette action. Ce ne sont pas huit dissertations à juxtaposer.
+En **décembre 2026**, le chargé de mission ne reçoit pas commande d’un nouvel audit. Il doit proposer au SG le mandat de travail des directeurs : comment répartir les responsabilités, libérer du temps, associer les équipes et encadrer les essais. Les quatre axes indiquent **sur quoi** agir ; l’AFOM, la gouvernance, la concertation et l’expérimentation indiquent **comment justifier et conduire** cette action. Ce ne sont pas huit dissertations à juxtaposer.
 
 À six mois, il faut davantage qu’un schéma sur papier : une doctrine ministérielle, des responsables en exercice, des délégations juridiquement sécurisées dans les pilotes et un bilan sur des dossiers traités. En revanche, rien ne commande une migration simultanée des douze réseaux en juin. L’horizon démographique est de cinq ans ; la programmation des moyens et du SIRH s’étend de 2027 à 2029.
 
@@ -49,7 +51,7 @@ L’audit couvre 12 directions centrales et 8 réseaux territoriaux. Sur 47 proc
 
 #### Solution
 
-Les douze entretiens montrent une demande d’**autonomie encadrée**. Les saisies répétées et les délais d’assistance expliquent pourquoi changer l’organigramme ne suffirait pas. Deux réponses concrètes en découlent : un décideur identifiable pour chaque acte et un support accessible aux petits sites comme aux grandes implantations. Les témoignages renseignent des situations de travail ; ils ne donnent pas une fréquence nationale d’incidents.
+Les entretiens avec les douze responsables RH régionaux montrent une demande d’**autonomie encadrée**. Les saisies répétées et les délais d’assistance expliquent pourquoi changer l’organigramme ne suffirait pas. Deux réponses concrètes en découlent : un décideur identifiable pour chaque acte et un support accessible aux petits sites comme aux grandes implantations. Les témoignages renseignent des situations de travail ; ils ne donnent pas une fréquence nationale d’incidents.
 
 ### Document 3 — DRH, sous-direction GPEC, analyse des effectifs et des départs, 25 septembre 2026
 
@@ -130,7 +132,7 @@ L’absentéisme de 7,8 % et la hausse des arrêts longs justifient une action, 
 
 #### Solution
 
-L’extrait publié en 2026 compare **2024 et 2025** : la satisfaction à l’égard des outils RH passe de 50 % à 38 %, soit une baisse de 12 points ; la part jugeant la charge soutenable passe de 44 % à 41 %. La fierté d’appartenance reste à 71 % en 2025. Il est donc possible de mobiliser l’attachement aux missions sans nier l’insatisfaction à l’égard des conditions de travail.
+L’extrait publié en 2026 compare **2024 et 2025** : la satisfaction à l’égard des outils RH passe de 50 % à 38 %, soit une baisse de 12 points ; la part jugeant la charge soutenable passe de 44 % à 41 %. La fierté d’appartenance recule d’un point, de 72 % à 71 %. Il est donc possible de mobiliser l’attachement aux missions sans nier l’insatisfaction à l’égard des conditions de travail.
 
 ### Document 12 — Audit interne, conditions de travail et performance, septembre 2026
 
@@ -139,7 +141,7 @@ L’extrait publié en 2026 compare **2024 et 2025** : la satisfaction à l’é
 
 #### Solution
 
-Une formation au management ne supprime aucun visa. Il faut donner aux encadrants la possibilité de prioriser, de faire remonter une prescription contradictoire et d’obtenir un arbitrage. L’audit recommande un pilotage national et local de la QVCT, un indicateur de charge perçue et la formation de **tous les encadrants** à la prévention. Cette dernière ambition a une population différente de celle de l’indicateur de formation ciblée du document 16.
+Une formation au management ne supprime aucun visa. Il faut donner aux encadrants la possibilité de prioriser, de faire remonter une prescription contradictoire et d’obtenir un arbitrage. L’audit recommande un pilotage national et local de la QVCT, un indicateur de charge perçue et la formation de **tous les encadrants** à la prévention. Le document 16 ne précise pas la population de référence du taux de formation ciblée. Sa cible de 75 % en 2028 ne permet donc pas de déduire la proportion d’encadrants à former à la prévention.
 
 ### Document 13 — DRH et mission QVCT, projet de plan de prévention 2027-2029, 15 octobre 2026
 
@@ -211,7 +213,7 @@ L’horizon 2028 suppose un pilotage conjoint DNUM-DRH, un PMO dédié dès janv
 
 #### Solution
 
-Le SG fait état d’une gouvernance installée, d’une concertation engagée, de plus de 80 correspondants identifiés et d’une feuille de route validée. Il annonce le PMO au 1er janvier et la présentation en janvier du schéma cible et du plan triennal. Il faut donner suite à ces engagements. La trajectoire présentée comme sécurisée ne vaut pas notification de chaque aide externe ou autorisation de tout développement.
+Le SG fait état d’une gouvernance installée, d’une concertation engagée, de plus de 80 correspondants identifiés et d’une feuille de route validée. Il annonce le lancement du PMO au 1er janvier et s’engage à proposer en janvier la présentation du schéma cible et du plan triennal. Il faut donner suite à ces engagements. La trajectoire présentée comme sécurisée ne vaut pas notification de chaque aide externe ou autorisation de tout développement.
 
 ### Document 21 — COPIL, synthèse globale, novembre 2026
 
@@ -271,8 +273,8 @@ Une variante recevable consiste à demander **à quelles conditions les résulta
 
 #### Solution
 
-- **II.1 — Organiser une chaîne courte de responsabilité.** Le SG préside le COPIL trimestriel : priorités, coûts, risques et décisions de passage à l’étape suivante. Le chef de mission anime le PMO par redéploiement et tient calendrier, registre des risques, tableau de bord et relevé des décisions. Le COPROJ, proposé chaque quinzaine, instruit avec la DRH, la DNUM, la DAF, la direction des réseaux, les métiers et les pilotes. Le binôme DRH-DNUM propose une liste ordonnée de livraisons : l’une valide l’usage et la règle, l’autre la faisabilité et la sécurité. En cas de désaccord persistant, le PMO présente au SG les options, leurs coûts et leurs effets sur le service. Un incident critique donne lieu à une alerte immédiate, pas à une attente de trois mois.
-- **II.2 — Payer le coût de transition sans créer de poste.** Chaque contribution au PMO, au tutorat ou aux essais est accompagnée d’une quotité disponible et d’une activité supprimée, allégée ou mutualisée. Au COPIL, la DAF distingue crédits notifiés, dépenses engagées, reste à financer et coût récurrent. Pour mars, elle rapproche les deux chiffrages ligne à ligne, notamment formation, migration, assistance et soutien aux pilotes. Elle prépare les demandes FTAP et programme 352 et documente les redéploiements visés dès 2028. En cas de refus d’aide, le choix proposé est de différer une fonctionnalité complémentaire, non de bâtir le projet sur un recrutement impossible ou sur une économie encore virtuelle.
+- **II.1 — Organiser une chaîne courte de responsabilité.** Le SG préside le COPIL trimestriel : priorités, coûts, risques et décisions de passage à l’étape suivante. La chargée de mission anime le PMO constitué par redéploiement et tient à jour le calendrier, le registre des risques, le tableau de bord et le relevé des décisions. Le COPROJ, proposé chaque quinzaine, instruit avec la DRH, la DNUM, la DAF, la direction des réseaux, les métiers et les pilotes. Le binôme DRH-DNUM propose une liste ordonnée de livraisons : l’une valide l’usage et la règle, l’autre la faisabilité et la sécurité. En cas de désaccord persistant, le PMO présente au SG les options, leurs coûts et leurs effets sur le service. Un incident critique donne lieu à une alerte immédiate, pas à une attente de trois mois.
+- **II.2 — Payer le coût de transition sans créer de poste.** Chaque contribution au PMO, au tutorat ou aux essais est accompagnée d’une quotité disponible et d’une activité supprimée, allégée ou mutualisée. Au COPIL, la DAF distingue crédits notifiés, dépenses engagées, reste à financer et coût récurrent. Dès février, elle chiffre les besoins pour le PLF 2028, à actualiser après le bilan de juin. Pour mars, elle rapproche les deux chiffrages ligne à ligne, notamment formation, migration, assistance et soutien aux pilotes. Elle prépare les demandes FTAP et programme 352 et documente les redéploiements visés dès 2028. En cas de refus d’aide, le choix proposé est de différer une fonctionnalité complémentaire, non de bâtir le projet sur un recrutement impossible ou sur une économie encore virtuelle.
 - **II.3 — Donner un objet et une suite au dialogue.** En décembre, partager avec les syndicats ce qui est fixé et ce qui reste ouvert : plafond d’emplois imposé, circuits et charge de transition discutables. En janvier, les directions métiers apportent des dossiers-types, les managers indiquent leurs pointes d’activité et les gestionnaires montrent les ressaisies. Les représentants des agents discutent des conséquences sur le travail ; les services de prévention instruisent les alertes. Les consultations formelles interviennent avant les décisions relevant des instances compétentes. La négociation QVCT et télétravail du premier semestre traite notamment déconnexion, équité et reconnaissance. À chaque étape, la DRH restitue les propositions, les réponses et leurs motifs aux deux pilotes **et** aux autres réseaux, pour ne pas préparer la généralisation sans eux.
 
 > [!METHODE]
@@ -289,8 +291,11 @@ Une variante recevable consiste à demander **à quelles conditions les résulta
 #### Solution
 
 - **III.1 — Établir la référence et sécuriser l’essai.** En décembre, vérifier les référents RH et SIRH, les formations, la hotline et les outils d’essai. Dans chaque réseau, décrire les volumes, le type de dossiers et les périodes de pointe. Fixer les mêmes bornes de mesure du délai, par exemple de la réception d’une demande complète à la notification, et mesurer à part les retours pour dossier incomplet. Relever temps de gestion de chaque intervenant, validations, erreurs, abandons et charge perçue. Conserver une trace des situations complexes : ne tester que des mobilités simples donnerait une image trop favorable. Les seuils de succès et les causes de suspension sont convenus avant les essais. Les situations individuelles de santé ne figurent pas dans le journal partagé.
-- **III.2 — Faire du calendrier une suite de décisions.** Le 1er janvier marque le lancement officiel ; le 2, le début des essais. Janvier est aussi le rendez-vous du schéma cible et du plan triennal. Au **15 février**, présenter un premier retour illustré par des dossiers : quelle étape a disparu, quelle difficulté reste entière ? En **mars**, soumettre les délégations envisagées, les livrables SIRH, les impacts sociaux et les crédits à l’arbitrage ministériel. En **avril**, corriger puis tester à nouveau. En **juin**, chaque directeur remet son bilan sur l’utilité, la faisabilité, l’acceptabilité, la charge, les risques et les ajustements ; le PMO rapproche les conclusions. Les journaux et les remontées deux fois par mois permettent d’agir entre ces rendez-vous.
-- **III.3 — Rendre une décision par mesure.** Pour poursuivre, il faut un gain documenté par rapport à la situation initiale, sans dégradation des droits, de la paie, de l’équité ou de la charge totale, ainsi que des moyens de support identifiés. Si un réseau progresse et l’autre non, rechercher ce qui diffère : composition des dossiers, formation, connectivité, délégation effective. Corriger et retester au lieu de moyenner les résultats. Si la sécurité n’est pas assurée, suspendre l’essai concerné et revenir au circuit antérieur. Au second semestre 2027, les deux laboratoires stabilisent le kit de déploiement : fiches de processus, matrice, guides, FAQ, formations et procédure de repli. La généralisation du socle en 2028 dépend de la préparation des réseaux et d’une recette technique distincte ; les modules complémentaires et le portail agents relèvent de 2029.
+
+  Le délai moyen de mutation de 6,5 mois relevé en 2024-2025 dépasse la durée de l’essai. En juin, ne retenir que les dossiers clos favoriserait les plus rapides. Comparer deux groupes de demandes de mobilité semblables, déposées avant et après la modification du circuit. Relever dans chaque groupe, par exemple au 90e jour après le dépôt, les parts de décisions notifiées, d’abandons et de dossiers encore ouverts. Suivre ces derniers au second semestre. Si le recul manque en juin, différer la décision d’extension. Si la délégation n’est pas en vigueur, simuler le circuit en laissant la décision à l’autorité compétente et distinguer les simulations des résultats réels.
+
+- **III.2 — Faire du calendrier une suite de décisions.** Le 1er janvier marque le lancement officiel ; le 2, le début des essais. Le SG propose en janvier de présenter au ministre le schéma cible et le plan triennal. Au **15 février**, présenter un premier retour illustré par des dossiers : quelle étape a disparu, quelle difficulté reste entière ? En **mars**, soumettre les délégations envisagées, les livrables SIRH, les impacts sociaux et les crédits à l’arbitrage ministériel. En **avril**, corriger puis tester à nouveau. En **juin**, chaque directeur remet son bilan sur l’utilité, la faisabilité, l’acceptabilité, la charge, les risques et les ajustements ; le PMO rapproche les conclusions. Les journaux et les remontées deux fois par mois permettent d’agir entre ces rendez-vous.
+- **III.3 — Rendre une décision par mesure.** Pour étendre une mesure, il faut un gain documenté par rapport à la situation initiale, sans dégradation des droits, de la paie, de l’équité ou de la charge totale, ainsi que des équipes formées et une assistance opérationnelle. Si un réseau progresse et l’autre non, rechercher ce qui diffère : composition des dossiers, formation, connectivité, délégation effective. Corriger et retester au lieu de moyenner les résultats. Si la sécurité n’est pas assurée, suspendre l’essai concerné et revenir au circuit antérieur. Au second semestre 2027, les deux laboratoires stabilisent le kit de déploiement : fiches de processus, matrice, guides, FAQ, formations et procédure de repli. La généralisation du socle en 2028 dépend de la préparation des réseaux et d’une recette technique distincte ; les modules complémentaires et le portail agents relèvent de 2029.
 
 Le tableau suivant permet au SG de relier la décision de juin aux résultats stratégiques attendus ensuite. Il reprend les **cibles proposées pour 2028**, pas des performances acquises.
 

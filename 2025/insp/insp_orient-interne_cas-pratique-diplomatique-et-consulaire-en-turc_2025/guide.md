@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-La cinquième épreuve d’admissibilité dure **3 heures**, avec un **coefficient 2** ; une note inférieure à 10/20 est éliminatoire. Les dictionnaires sur papier sont autorisés dans les conditions précisées par le sujet. Aucun nombre de mots n’est imposé.
+La cinquième épreuve d’admissibilité du concours interne, voie Orient, section Europe orientale et Asie centrale, dure **3 heures** avec un **coefficient 2**. Une note inférieure à 10/20 est éliminatoire. Les dictionnaires sur papier sont autorisés dans les conditions précisées par le sujet. Aucun nombre de mots n’est imposé.
 
-Les deux commandes numérotées correspondent à **deux usages de la parole française**. Le *basın bülteni taslağı* est un projet soumis à l’approbation de l’ambassadrice : son texte doit néanmoins pouvoir être publié tel quel. Les *konuşma notları* lui sont destinées personnellement : elle doit pouvoir y trouver en quelques secondes une réponse à une relance difficile. Il ne s’agit donc ni de résumer successivement quatre documents ni de rédiger deux fois le même discours.
+Le premier conseiller de l’ambassade de France en Turquie prépare **deux textes en turc**. Le *basın bülteni taslağı* est un projet soumis à l’approbation de l’ambassadrice : son texte doit néanmoins pouvoir être publié tel quel. Les *konuşma notları* lui sont destinées personnellement : elle doit pouvoir y trouver en quelques secondes une réponse à une relance difficile. Il ne s’agit donc ni de résumer successivement quatre documents ni de rédiger deux fois le même discours.
 
 | Pièce et statut | Ce que le rédacteur peut en tirer |
 |---|---|
@@ -83,11 +85,11 @@ Doğu Akdeniz’de deniz yetki alanlarının sınırlandırılması ve doğal ga
 
 **Avrupa göç konusunda sorumluluğu Türkiye’ye mi bırakıyor?** — Suriye’den kaçanlara ev sahipliği yapan Türkiye’nin çabalarını görüyor ve takdir ediyoruz. Bu sorumluluğu tek bir ülkeye yükleyemeyiz. Fransa olarak göçmen kaçakçılığıyla mücadeleye de koruma arayan insanların sığınma başvurusunda bulunabilmesine de önem veriyoruz.
 
-**AB ile ilişkilerde başka hangi konularda ilerlenebilir?** — AB’nin 2021’de önerdiği pozitif gündem göçle sınırlı değil; ticaret ve enerji de var. Gümrük Birliği’nin güncellenmesi meşru bir talep, ancak çözülmesi gereken ticari anlaşmazlıklar bulunuyor. Üyelik ise ayrı bir süreç. Hukukun üstünlüğü, temel özgürlükler ve insan haklarına saygı tüm aday ülkeler için geçerli ölçütlerdir.
+**AB ile ilişkilerde başka hangi konularda ilerlenebilir?** — AB, 2021’de Türkiye ile ilişkiler için pozitif bir gündem önermişti. Bugün göçün yanı sıra ticaret ve enerji alanlarında da iş birliğimizi geliştirebiliriz. Gümrük Birliği’nin güncellenmesi meşru bir talep, ancak çözülmesi gereken ticari anlaşmazlıklar bulunuyor. Üyelik ise ayrı bir süreç. Hukukun üstünlüğü, temel özgürlükler ve insan haklarına saygı tüm aday ülkeler için geçerli ölçütlerdir.
 
 **Peki, bu ortaklık insanların hayatına nasıl yansıyor?** — Otomotivde çalışanları düşünün. Fransız ve Türk firmaları aynı üretim zincirlerinde yer alıyor. Bir ülkedeki sipariş, diğerindeki üretimi de ilgilendiriyor. Bu bağ otomotivle sınırlı değil: İki ülke arasındaki toplam ticarette yıllık 20 milyar avroluk hedefe 2022’de ulaştık.
 
-**Öğrenciler ve araştırmacılar için bir örnek verebilir misiniz?** — Galatasaray Lisesi ve Galatasaray Üniversitesi, Fransızca eğitimin iki toplumu nasıl yakınlaştırdığının iyi birer örneği. Bilimde de TÜBİTAK ile Fransa Dışişleri Bakanlığının Bosphorus Programı var. 2024 çağrısında Türkiye’deki bir araştırmacının başvurabilmesi için projeyi Fransa’daki bir ortakla hazırlaması gerekiyordu.
+**Öğrenciler ve araştırmacılar için bir örnek verebilir misiniz?** — Galatasaray Lisesi ve Galatasaray Üniversitesi, Fransızca eğitimin iki toplumu nasıl yakınlaştırdığının iyi birer örneği. Bilimde de TÜBİTAK ile Fransa Dışişleri Bakanlığının Bosphorus Programı var. 2024’teki çağrıda tek taraflı başvurular kabul edilmiyordu. Türkiye’deki araştırmacıların Fransa’daki meslektaşlarıyla projeyi birlikte yürütmek üzere anlaşmaları gerekiyordu.
 
 **Kapanış** — Anlaşamadığımız konuları açıkça konuşalım, birlikte çalışabildiğimiz alanları genişletelim. Fransa’nın tercihi budur.
 
@@ -101,4 +103,6 @@ Doğu Akdeniz’de deniz yetki alanlarının sınırlandırılması ve doğal ga
 
 ## Bilan
 
-Pour s’autocorriger, enlever d’abord la ligne de transmission du communiqué : le texte restant doit identifier son émetteur, remercier explicitement les autorités turques et pouvoir être publié sans explication. Lire ensuite chaque réponse télévisée isolément : même interrompue après la première phrase, l’ambassadrice ne doit sembler ni renier un partenaire ni promettre une décision qui ne lui appartient pas. Enfin, rattacher chaque chiffre à **un objet et une date** : les 20 milliards d’euros concernent le commerce bilatéral annuel, non la seule automobile, et l’objectif a été atteint en 2022.
+**La France reconnaît des contributions turques précises sans donner un blanc-seing politique.** Elle soutient ses partenaires européens et la négociation entre les parties concernées. Les liens entre entreprises, établissements d’enseignement et équipes de recherche donnent au dialogue franco-turc une portée concrète.
+
+Pour s’autocorriger, retirer d’abord la ligne de transmission du communiqué et le mot *taslağı* (« projet ») de l’en-tête. Le texte restant doit identifier son émetteur, remercier explicitement les autorités turques et pouvoir être publié sans explication. Lire ensuite chaque réponse télévisée isolément : même interrompue après la première phrase, l’ambassadrice ne doit sembler ni renier un partenaire ni promettre une décision qui ne lui appartient pas. Enfin, rattacher chaque chiffre à **un objet et une date** : les 20 milliards d’euros concernent le commerce bilatéral annuel, non la seule automobile, et l’objectif a été atteint en 2022.

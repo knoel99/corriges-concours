@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de sciences et techniques sanitaires et sociales du 18 juin 2025 dure trois heures et a un coefficient de 16. La première partie, sur 6 points, porte sur les modes d’intervention en santé de l’offre de soins. La seconde, sur 14 points, s’appuie sur un dossier consacré à la baisse de la natalité en France. Elle demande d’en expliquer les déterminants puis de montrer la complémentarité des réponses sanitaires et sociales.
@@ -54,7 +56,7 @@ Lorsqu’un projet parental nécessite une AMP, le financement facilite l’acc�
 
 La **politique familiale** peut alléger la charge financière liée aux enfants par les prestations en espèces, comme les allocations familiales, et par les mesures fiscales. Le financement de services comme les crèches constitue une prestation en nature. Les modes d’accueil et l’aménagement du temps de travail facilitent la conciliation entre emploi et vie familiale. Ils peuvent réduire les contraintes qui conduisent à différer un projet parental (annexe 4).
 
-L’AMP illustre la complémentarité des mesures à une même étape. La prise en charge par l’Assurance maladie réduit le coût des actes. L’autorisation d’absence permet de se rendre aux rendez-vous médicaux nécessaires sans baisse de rémunération. Les absences comptent comme du temps de travail effectif pour les congés payés et l’ancienneté. La personne vivant en couple avec celle qui recourt à l’AMP peut aussi être autorisée à assister à trois de ces examens. **Le financement et le droit d’absence lèvent ainsi deux obstacles différents à la poursuite du même parcours de soins** (annexe 2).
+L’AMP illustre la complémentarité des mesures à une même étape. La prise en charge par l’Assurance maladie réduit le coût des actes. La salariée qui recourt à l’AMP a le droit de s’absenter pour les actes médicaux nécessaires sans baisse de rémunération. Les absences comptent comme du temps de travail effectif pour les congés payés et l’ancienneté. L’autre membre du couple, s’il est salarié, a aussi droit à une autorisation d’absence pour trois de ces examens au maximum par protocole. **Le financement et le droit d’absence lèvent ainsi deux obstacles différents à la poursuite du même parcours de soins** (annexe 2).
 
 Les mesures se complètent aussi dans le temps, depuis l’information et les soins liés au projet parental jusqu’à l’accueil et à l’éducation de l’enfant. Le renouvellement des générations est un objectif collectif des politiques familiales. Au niveau individuel, la prévention de l’infertilité, l’accès à la contraception et à l’interruption volontaire de grossesse (IVG) participent à la maîtrise de la procréation. **L’action conjointe des politiques de santé et des politiques sociales aide les personnes à réaliser les projets parentaux qu’elles souhaitent** (annexes 4 et 5).
 

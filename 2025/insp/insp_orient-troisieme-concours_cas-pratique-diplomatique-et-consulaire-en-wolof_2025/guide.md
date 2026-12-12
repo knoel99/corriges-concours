@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette cinquième épreuve d’admissibilité de la section Afrique dure **3 heures**, avec un **coefficient 2**. Une note inférieure à 10 sur 20 est éliminatoire. Pour le wolof, le dictionnaire papier non annoté est autorisé.
 
-Deux verbes commandent le travail : *tënk*, résumer, puis *bind*, rédiger. Le conseiller de presse écrit d’abord **sur** les paroles du président sénégalais, puis **pour** le ministre français. Dans le premier texte, il doit expliquer une position, y compris lorsqu’elle est délicate ; dans le second, il doit choisir ce que le ministre peut dire publiquement en son nom. Les deux productions sont en wolof. Aucun nombre de mots ni réseau particulier n’est imposé.
+Deux verbes commandent le travail : *tënk*, résumer, puis *bind*, rédiger. Le conseiller de presse de l’ambassade de France à Dakar écrit d’abord **sur** les paroles du président sénégalais, puis **pour** le ministre français. Dans le premier texte, il doit expliquer une position, y compris lorsqu’elle est délicate ; dans le second, il doit choisir ce que le ministre peut dire publiquement en son nom. Les deux productions sont en wolof. Aucun nombre de mots ni réseau particulier n’est imposé.
 
 On peut consacrer 30 minutes à la lecture des pièces, 25 minutes au rapprochement des idées, 80 minutes à la synthèse, 20 minutes au message et 25 minutes à la relecture. Le plan proposé est un plan possible : il part des personnes à protéger avant d’examiner les décisions qui engagent leur avenir.
 
@@ -26,7 +28,7 @@ On peut consacrer 30 minutes à la lecture des pièces, 25 minutes au rapprochem
 
 Pour Faye, un habitant de Gaza, de Tel Aviv ou de Dakar possède la même dignité. Pouvoir se nourrir, se loger, s’instruire et se soigner relève donc aussi de la paix. Cette définition explique pourquoi le discours passe des violences au Sahel et en Palestine aux inégalités économiques et climatiques : le changement de thème n’est pas une digression.
 
-Le président **soutient le multilatéralisme tout en contestant son fonctionnement**. Il salue la mission du secrétaire général mais déplore l’inertie fréquente du Conseil de sécurité au Sahel. Sur la Palestine, le Sénégal, qui préside le Comité pour l’exercice des droits inaliénables du peuple palestinien, formule des demandes précises. Enfin, quatre exigences organisent l’appel à un nouveau contrat mondial : mieux représenter l’Afrique, corriger les injustices économiques, financer une transition énergétique équitable et respecter la diversité des cultures.
+Le président **soutient le multilatéralisme tout en contestant son fonctionnement**. Il salue la mission du secrétaire général mais déplore l’inertie fréquente du Conseil de sécurité au Sahel. Il demande au Conseil de garantir la stabilité internationale, car il juge la paix en Afrique indissociable de la paix mondiale. Il attend aussi de l’ONU qu’elle serve de médiatrice dans les conflits. Sur la Palestine, le Sénégal, qui préside le Comité pour l’exercice des droits inaliénables du peuple palestinien, formule des demandes précises. Enfin, quatre exigences organisent l’appel à un nouveau contrat mondial : mieux représenter l’Afrique, corriger les injustices économiques, financer une transition énergétique équitable et respecter la diversité des cultures.
 
 ### Document 2 — Bassirou Diomaye Diakhar Faye, extrait du discours à la nation du 31 décembre 2024
 
@@ -72,7 +74,7 @@ Deux exemples portent l’argument national. **En Casamance**, accompagner le re
 
 #### Solution
 
-- **II.1 — À l’échelle mondiale.** Rattacher la représentation de l’Afrique au Conseil de sécurité, au FMI et à la Banque mondiale. Pour le climat, ne pas confondre responsabilité commune et charge identique : le président demande un effort financier accru aux pays industrialisés, sans sacrifier le développement des pays plus vulnérables.
+- **II.1 — À l’échelle mondiale.** Rattacher la représentation de l’Afrique au Conseil de sécurité, au FMI et à la Banque mondiale. Pour le climat, ne pas confondre responsabilité commune et charge identique : le président demande un effort financier accru aux pays industrialisés, sans sacrifier le développement des pays plus vulnérables. Parmi les engagements du Sénégal cités à l’ONU, la transparence de la gestion publique permet de faire le lien avec l’élargissement du COS-PETROGAZ dans le second discours.
 - **II.2 — À l’échelle sénégalaise.** Distinguer l’élection présidentielle du 24 mars et la majorité parlementaire issue du 17 novembre. Faye y lit une demande de changement. L’élargissement du COS-PETROGAZ en est l’exemple concret : davantage de place pour l’opposition, et une ouverture à la société civile, aux syndicats et aux experts.
 
 ## Rédaction des deux livrables
@@ -88,18 +90,24 @@ Deux exemples portent l’argument national. **En Casamance**, accompagner le re
 
 Benn xalaat moo boole kàddu gi Basiiru Jomaay Jaaxaar Fay wax ci ndajem Asamble seneraal bu ONU ci setembar 2024 ak gi mu jëmale askanu Senegaal ci 31 desembar 2024 : jàmm ak yokkute dañuy ànd. Ci Gaza, ci Tel Aviv ak ci Ndakaaru, nit ñépp a yem ci daraja. Jàmm du ñàkk xare rekk : mooy itam ku nekk mën a lekk ba suur, am fu mu dëkk, jàng te fajju.
 
-Ca ONU, Fay sargal na Amadou Makhtar Mbow, mi jiite woon UNESCO te xeex ngir réewi Afrig moom seen bopp. Jàppale na liggéeyu António Guterres. Ci Sahel nag, jàpp na ne Kureelu kaarange gi ci ONU faral na ne tekk, fekk mboolooy terorist yi di sàcc alalu nit ñi, di rey ñi bokkul ci xare bi. Bëggul itam Sahel nekk fu réew yu am doole yi di xëccoo. Ci mbirum Palestin, Senegaal laaj na ñu daldi dakkal xare bi te bañ koo tàmbaliwaat. Ànd na ak pexem ñaari réew, Israyil ak Palestin, Yerusalem Penku di péeyu Palestin, ni ko dogali ONU tërale. Fay laaj na ñu sàmm fépp yoon wi aar nit ñi ci jamonoy xare.
+Ca ONU, Fay sargal na Amadou Makhtar Mbow, mi jiite woon UNESCO te xeex ngir réewi Afrig moom seen bopp. Jàppale na liggéeyu António Guterres. Ci Sahel nag, jàpp na ne Kureelu kaarange gi ci ONU faral na ne tekk, fekk mboolooy terorist yi di sàcc alalu nit ñi, di rey ñi bokkul ci xare bi. Bëggul itam Sahel nekk fu réew yu am doole yi di xëccoo. Fay fàttali na ne jàmm ci Afrig ak jàmm ci àdduna si dañuy ànd. Kureel gi war na def lépp lu ko war ngir sàmm jàmm ci àdduna si.
+
+Ci mbirum Palestin, Senegaal laaj na ñu daldi dakkal xare bi te bañ koo tàmbaliwaat. Ànd na ak pexem ñaari réew, Israyil ak Palestin, Yerusalem Penku di péeyu Palestin, ni ko dogali ONU tërale. Fay laaj na ñu sàmm fépp yoon wi aar nit ñi ci jamonoy xare. Bëgg na itam ONU taxaw ci diggante ñiy xare ngir jubale leen.
 
 Ci Kaasamaas, Fay jàpp na ne fàww jàmm dellusi ngir gox bi mën a suqaliku ci biir *Vision Sénégal 2050*. *Plan Diomaye pour la Casamance* dafay gunge ñi bàyyi woon seen dëkk te di fa dellusi : dalal seen xel, dimbali leen ñu dëkkaat fa te yombal waxtaan wi.
 
-Ci kàddug 31 desembar gi, Fay ñaanal na askan wi jàmm ak wér-gu-yaram. Masawu na njaboot yi ñàkk seen bokk, dëgëral fitu ñi feebar, ñi nekk ci kaso ak ñiy dund ci jafe-jafe. Sargal na jigéen ñiy téye njaboot yi ak réew mi, doomi Senegaal yi nekk ci bitim-réew ak ñiy aar réew mi te di jàppale yeneen réew ngir jàmm sax fa.
+Ci kàddug 31 desembar gi, Fay ñaanal na askan wi jàmm ak wér-gu-yaram. Masawu na njaboot yi ñàkk seeni mbokk, dëgëral fitu ñi feebar, ñi nekk ci kaso ak ñiy dund ci jafe-jafe. Sargal na jigéen ñiy téye njaboot yi ak réew mi, doomi Senegaal yi nekk ci bitim-réew ak ñiy aar réew mi te di jàppale yeneen réew ngir jàmm sax fa.
 
-Ci wàllu dogal yi réew yi di jël àndandoo, Fay dafa woo réew yi ñu fas kóllëre gu bees gu aju ci ndimbalante. Bëgg na ñu soppali Kureelu kaarange gi, FMI ak Banku àdduna bi ngir Afrig gën a am baat ci dogal yi. Mu laaj ñu jubbal njënd ak njaay ci diggante réew yi, te xeex pexe yiy tax ñenn di moytu fey seen galag walla di génne xaalis ci réew yi ci lu yoon nanguwul. Ci xeex tàngoor wiy yokku ci àdduna si, réew yépp am nañu sas, waaye sas yi yemul : réew yi yàgg a bari ay usin ñoo war a gën a joxe xaalis ngir ñu jëm ci xeeti enerji yu set te bañ a gàllankoor yokkuteg réew yiy suqaliku. Benn réew warul itam teg aadaam ci kaw yeneen réew yi.
+Ci wàllu dogal yi réew yi di jël àndandoo, Fay dafa woo réew yi ñu fas kóllëre gu bees gu aju ci ndimbalante. Bëgg na ñu soppi doxalinu Kureelu kaarange gi, FMI ak Banku àdduna bi ngir Afrig gën a am baat ci dogal yi. Mu laaj ñu jubbal njënd ak njaay ci diggante réew yi, te xeex pexe yiy tax ñenn di moytu fey seen galag walla di génne xaalis ci réew yi ci lu yoon nanguwul. Ci xeex tàngoor wiy yokku ci àdduna si, réew yépp am nañu sas, waaye sas yi yemuñu : réew yi yàgg a bari ay usin ñoo war a gën a joxe xaalis ngir ñu jëm ci xeeti enerji yu set te bañ a gàllankoor yokkuteg réew yiy suqaliku. Benn réew warul itam teg aadaam ci kaw yeneen réew yi.
 
-Ci 24 mars 2024, askan wi fal na Fay njiitu réew mi. Ci 17 nowàmbar, ñi ànd ak moom ñoo am li ëpp ci siis yi ci ndajem ndawi askan wi. Ci gis-gisam, loolu wone na ne askan wi gëm na demokaraasi te bëgg na nguur gi soppi doxalinam, liggéeyal ñépp ci njub. Fay soppali na dogal biy tëral doxalinu COS-PETROGAZ, kureel giy saytu mbiri petrol ak gaas. Jox na fa parti yi àndul ak nguur gi baat bu gën a réy, ubbil kureel gi mbootaayi askan wi, mbootaayi liggéeykat yi ak ñi am xam-xam ci wàll woowu. Li mu ci jublu mooy alalu réew mi jariñ ñi fi nekk tey ak ñiy ñëw ëllëg.
+Ci ndajem ONU mi, Fay wax na itam ne Senegaal dafay liggéey ngir gën a jëfandikoo xeeti enerji yu set, moom boppam ci wàllu dund te fexe ba doxalinu nguur gi leer ñépp. Loolu laaj na ndimbalante ci diggante réew yi.
+
+Ci 24 mars 2024, askan wi fal na Fay njiitu réew mi. Ci 17 nowàmbar, ñi ànd ak moom ñoo am li ëpp ci siis yi ci ndajem ndawi askan wi. Ci gis-gisam, loolu wone na ne askan wi gëm na demokaraasi te bëgg na nguur gi soppi doxalinam, liggéeyal ñépp ci njub. Fay soppi na dogal biy tëral doxalinu COS-PETROGAZ, kureel giy saytu mbiri petrol ak gaas. Jox na fa parti yi àndul ak nguur gi baat bu gën a réy, ubbil kureel gi mbootaayi askan wi, mbootaayi liggéeykat yi ak ñi am xam-xam ci wàll woowu. Li mu ci jublu mooy alalu réew mi jariñ ñi fi nekk tey ak ñiy ñëw ëllëg.
+
+**Ci ñaari kàddu yi, kenn warul des gannaaw : Afrig war na gën a am baat ci dogali àdduna si, te alalu Senegaal war na jariñ askan wi tey ak ëllëg.**
 
 > [!METHODE]
-> Trois formulations permettent de contrôler le statut d’une information : *ci gis-gisam* (« à ses yeux ») attribue une interprétation ; *laaj na ñu…* (« il demande que… ») introduit une demande ; *soppali na…* (« il a modifié… ») rapporte un acte. Ce choix de verbe compte davantage qu’une traduction mot à mot du français.
+> Trois formulations permettent de contrôler le statut d’une information : *ci gis-gisam* (« à ses yeux ») attribue une interprétation ; *laaj na ñu…* (« il demande que… ») introduit une demande ; *soppi na…* (« il a modifié… ») rapporte un acte. Ce choix de verbe compte davantage qu’une traduction mot à mot du français.
 
 ### Le message public du ministre
 
@@ -120,4 +128,4 @@ Ci turu Faraas, maa ngi ñaanal askanu Senegaal jàmm ak wér-gu-yaram ci at mu 
 
 ## Bilan
 
-La dernière relecture se fait en deux temps. Dans la synthèse, vérifier pour chaque mesure **qui la demande ou l’a prise, et à qui elle doit servir**. Dans la publication, masquer le titre : les vœux doivent rester identifiables comme ceux du ministre français, l’appel de l’ONU comme celui du président sénégalais, et le dialogue en Casamance comme un effort à saluer, non comme un succès déjà acquis.
+La dernière relecture se fait en deux temps. Dans la synthèse, vérifier pour chaque mesure **qui la demande ou l’a prise, et à qui elle doit servir**. Relire la publication sans son titre. Le ministre présente ses vœux au nom de la France. À la tribune de l’ONU, c’est le président sénégalais qui a appelé les pays à s’unir. Le ministre salue les efforts de dialogue en Casamance sans annoncer le retour de la paix.

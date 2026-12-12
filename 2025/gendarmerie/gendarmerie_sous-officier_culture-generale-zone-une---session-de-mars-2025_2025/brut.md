@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 **Problématique** : Comment tirer parti des financements du sport pour élargir la pratique et soutenir la compétition tout en préservant la santé des sportifs et la sincérité des résultats ?
 
 À l’été 2024, le Centre aquatique olympique de Saint-Denis a accueilli des épreuves des Jeux de Paris. L’équipement est aussi destiné à servir aux habitants, notamment pour l’apprentissage de la natation. Un même investissement peut donc répondre aux exigences d’une compétition internationale et à un besoin quotidien, à condition que l’accès au bassin soit effectivement organisé après les Jeux.
@@ -28,9 +30,9 @@ Ces risques appellent des règles qui portent à la fois sur la solidité des bu
 
 * * *
 
-La première exigence est de construire des budgets à partir de recettes suffisamment sûres. Diversifier les financements et conserver une marge face aux imprévus évitent qu’un seul retrait de fonds suffise à mettre un club en difficulté. En novembre 2024, la Direction nationale du contrôle de gestion du football français a imposé une interdiction de recrutement à l’Olympique lyonnais. Cette mesure illustre la possibilité d’agir sur les dépenses d’un club en cours de saison. Le contrôle des comptes protège aussi les salariés et les fournisseurs, exposés aux conséquences d’un éventuel défaut de paiement.
+La première exigence est de construire des budgets à partir de recettes suffisamment sûres. Diversifier les financements et conserver une marge face aux imprévus réduisent le risque que le retrait d’un seul partenaire mette un club en difficulté. En novembre 2024, la Direction nationale du contrôle de gestion du football français a imposé une interdiction de recrutement à l’Olympique lyonnais. Cette mesure illustre la possibilité d’agir sur les dépenses d’un club en cours de saison. Le contrôle des comptes protège aussi les salariés et les fournisseurs, exposés aux conséquences d’un éventuel défaut de paiement.
 
-Il faut également protéger les règles du jeu. Les organismes chargés des contrôles antidopage doivent pouvoir agir indépendamment de ceux qui ont un intérêt sportif ou financier au classement. Face aux risques liés aux paris, la Convention du Conseil de l’Europe sur la manipulation de compétitions sportives, ouverte à la signature en 2014 à Macolin, en Suisse, prévoit la coopération des pouvoirs publics, des organisations sportives et des opérateurs de paris. Un opérateur peut signaler des mises inhabituelles, que les autorités compétentes pourront rapprocher de faits observés pendant la rencontre. La crédibilité du dispositif suppose que l’examen du signalement se fasse indépendamment des intérêts commerciaux en jeu.
+Il faut également protéger les règles du jeu. Les organismes chargés des contrôles antidopage doivent pouvoir agir indépendamment de ceux qui ont un intérêt sportif ou financier au classement. Face aux risques liés aux paris, la Convention du Conseil de l’Europe sur la manipulation de compétitions sportives, ouverte à la signature en 2014 à Macolin, en Suisse, prévoit la coopération des pouvoirs publics, des organisations sportives et des opérateurs de paris. Les États parties doivent exiger des opérateurs qu’ils signalent sans délai les paris atypiques ou suspects. Les autorités compétentes peuvent alors rapprocher ces signalements des faits observés pendant la rencontre. La crédibilité du dispositif suppose que l’examen du signalement se fasse indépendamment des intérêts commerciaux en jeu.
 
 Enfin, une part des recettes des compétitions les plus rentables peut financer la formation et soutenir les clubs qui ouvrent la pratique à des publics peu servis. Quand des fonds publics sont engagés dans un équipement, sa gestion après l’événement doit aussi être prévue dès le départ. À Saint-Denis, l’intérêt durable du Centre aquatique olympique dépendra des créneaux ouverts aux scolaires et aux clubs, des tarifs et du coût d’entretien. Des engagements sur ces points et un suivi de la fréquentation permettront de juger si l’investissement répond aux besoins des habitants.
 

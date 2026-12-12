@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cinquième épreuve d’admissibilité, section Afrique : trois réponses courtes en peul à partir de dix-sept documents, en trois heures, coefficient 3.
@@ -13,7 +15,7 @@ Cinquième épreuve d’admissibilité, section Afrique : trois réponses courte
 ### Q1
 #### Solution
 
-So ndiyam bonnii suudu e ngesa, ɓeynguure waawi waasde ɗo nde hoɗata, ko nde ñaamata e ko nde yeeyata. E Caad, Maali e Niijeer, waameeji 2024 ɗin ngaddii maayeele ; yimɓe ɗuuɗuɓe eggii, yoga e maɓɓe njahi haa to leyɗe kawtalɗe. To Niijeer, e 13/08/2024, limoore loriiɓe hewtii 137 000 ; ko ɓuri yimɓe 94 maayii.
+So ndiyam bonnii suudu e ngesa, ɓeynguure waawi waasde ɗo nde hoɗata, ko nde ñaamata e ko nde yeeyata. E Caad, Maali e Niijeer, waameeji 2024 ɗin ngaddii maayeele ; yimɓe ɗuuɗuɓe eggii, yoga e maɓɓe njahi haa to leyɗe kawtalje. To Niijeer, e 13/08/2024, limoore lorriiɓe hewtii 137 000 ; ko ɓuri yimɓe 94 maayii.
 
 E daande maayo Senegaal, huɗo *typha* no saɗtina awo liƴƴi. E Najeriya, yoga e durooɓe ɓen ngoppii golle maɓɓe sabu mbayliigu weeyo e anngal kisal. Tuundi henndu kadi no waawi bonnude cellal yimɓe. **Ko hoɗuɓe e daaɗe maaje e yimɓe ɓe nguurndam maɓɓe fawii e demal, e awo liƴƴi walla e ngaynaaka ɓuri lorroraade, tentinii so ɓe ngalaa feere woɗnde ngam wuurde.**
 
@@ -22,7 +24,7 @@ E daande maayo Senegaal, huɗo *typha* no saɗtina awo liƴƴi. E Najeriya, yoga
 
 To Moritani, cumuuji ladde, waaño e raddo ngo alaa keerol no lorra kulle ladde haa yoga e majje no mbaawi majjude. To Kano e Najeriya, coggu gaas ɓeydii haa ɓeyngureeji ɗuuɗuɗi ngartii e leɗɗe e ƴulɓe ngam defde ; ɗum no ɓeyda haaju leɗɗe. To Fonfo e Gine, ko ndiyam baaraasi Suwaapiti bonni cuuɗi e gese.
 
-**Mbayliigu weeyo, kam, alaa keerol leydi.** Gaasuuji ɗi usinaaji e otooji njaltinta e leyɗe keewɗe no ɓeyda nguleeki winndere ndee. Tuuɗe elektronik kadi no ɓeydoo e winndere ndee fof, wano ONU holliri ; ɗe no bonna taariindi e won e leyɗe Afrik. Ɗin sababuuji no mbaawi kawrude : e Moritani, wonaa waaño e cumuuji ladde tan lorrata kulle ɗen, mbayliigu weeyo kadi no lorra ɗe.
+**Mbayliigu weeyo, kam, alaa keerol leydi.** Yoga e gaasuuji ɗi isinaaji e otooji njaltinta e leyɗe keewɗe, wano dioksid karbon, no ɓeyda nguleeki winndere ndee. Tuuɗe elektronik kadi no ɓeydoo e winndere ndee fof, wano ONU holliri ; ɗe no bonna taariindi e won e leyɗe Afrik. Ɗin sababuuji no mbaawi kawrude : e Moritani, wonaa waaño e cumuuji ladde tan lorrata kulle ɗen, mbayliigu weeyo kadi no lorra ɗe.
 
 ### Q3
 #### Solution

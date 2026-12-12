@@ -4,11 +4,9 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 **Problématique** : Que peuvent réellement acheter les fortunes engagées dans la lutte contre le vieillissement, et à qui les bénéfices éventuels iraient-ils ?
-
-## Présentation du sujet
-
-En quatre heures, il faut confronter en anglais un essai, deux articles et un dessin de presse. La synthèse doit comporter un titre et compter de 450 à 550 mots, titre inclus.
 
 **Buying Time, but for Whom?**
 
@@ -24,7 +22,7 @@ For now, that money pays for procedures rather than proven gains. Chang describe
 
 * * *
 
-Nevertheless, failure to defeat death need not mean failure to improve health. Harari expects even unsuccessful attempts to yield discoveries; Shead describes how Calico, backed by the founders of Google, tracks mice throughout their lives in search of disease markers. Progress against dementia, for instance, could benefit people with no ambition to live forever. Where Harari sees equality losing ground to immortality, contributors to the CNBC report point out that innovations initially affordable only to the rich often become widely accessible.
+Nevertheless, failure to defeat death need not mean failure to improve health. Harari expects even unsuccessful attempts to yield discoveries; Shead describes how Calico, backed by the founders of Google, tracks mice throughout their lives in search of disease markers. Progress against dementia, for instance, could benefit people with no ambition to live forever. Where Harari sees equality losing ground to immortality, Stefan Schubert tells Shead that innovations initially affordable only to the rich often become widely accessible. Jennings gives that prospect an ironic twist. In his cartoon, a beaming Bezos in a spacesuit promises a weary warehouse employee the chance to work for him forever.
 
 Wider access would not settle the question of priorities. Longer lives might strain finite resources, though one researcher interviewed by Shead expects greater opportunities for women to help stabilise populations in more regions before substantial life extension becomes possible. Another, Jon Crowcroft, would give climate change mitigation priority over longevity research. The investor Jaan Tallinn, for whom preventing involuntary death is a moral good, objects to setting worthy causes against each other when money is wasted elsewhere.
 
@@ -32,8 +30,4 @@ Wider access would not settle the question of priorities. Longer lives might str
 
 Private fortunes already buy access to costly procedures and influence over the questions scientists pursue. Whether they will buy more years of healthy life remains uncertain. Even a scientific breakthrough would leave open the question of who could benefit.
 
-## Bilan
-
-Titre : 5 mots. Texte anglais hors titre : 495 mots.
-
-*(500 mots)*
+*(525 mots)*

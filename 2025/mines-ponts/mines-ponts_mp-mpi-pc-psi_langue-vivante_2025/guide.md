@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 En **1 h 30**, il faut rendre trois textes dans la langue d’inscription, à indiquer en tête de copie. Les six options ci-dessous sont indépendantes. Q1, sur 4 points, vérifie qu’on sait sélectionner et reformuler les idées d’un article en **72 à 88 mots**. Q2, sur 8 points, demande de répondre en son nom en **162 à 198 mots**. Le thème, sur 8 points, change entièrement la tâche : plutôt que de sélectionner les informations, il faut toutes les conserver, y compris une hésitation dans un dialogue ou le point de vue dont dépend la description.
@@ -25,7 +27,7 @@ Aucun document ni appareil n’est autorisé. Le sujet demande d’écrire toute
 
 #### Solution
 
-Die Messe zog besonders viele Jugendliche und junge Erwachsene an. Wer auf TikTok mit anderen über Bücher sprach, konnte in Leipzig Gleichgesinnte und die eigenen Lieblingsautoren treffen. Vor allem lockten die New-Adult-Romane: Ihre Geschichten über das Erwachsenwerden und die erste große Liebe treffen den Geschmack dieses Publikums. Mit ihren aufwendig gestalteten Buchschnitten sind sie zudem begehrte Sammlerstücke. Die Verlage brachten eigens für die Messe Sonderausgaben heraus. Auch Fans von Mangas und Comics fanden in den Hallen etwas für sich.
+Die Lesebegeisterung junger Menschen könnte den Besucherzuwachs gegenüber dem Vorjahr erklären. Wer auf TikTok mit anderen über Bücher sprach, konnte in Leipzig Gleichgesinnte und die eigenen Lieblingsautoren treffen. Vor allem lockten die New-Adult-Romane: Ihre Geschichten über das Erwachsenwerden und die große Liebe treffen den Geschmack dieses Publikums. Mit ihren aufwendig gestalteten Buchschnitten sind sie zudem begehrte Sammlerstücke. Die Verlage brachten eigens für die Messe Sonderausgaben heraus. Auch Fans von Mangas und Comics fanden in den Hallen etwas für sich.
 
 *(79 Wörter)*
 
@@ -94,7 +96,7 @@ Er brach plötzlich ab, bevor er hinzufügte: „Und dann ist mein Vater gestorb
 
 #### Solution
 
-Inflation has eroded the value of home fees, and tighter visa rules threaten income from abroad. Many universities already run deficits. Since graduates tend to earn more, they can fairly be asked to contribute; repayments start only above an income threshold and past increases did not discourage poorer students. Funding degrees entirely through taxation could restrict places. Nor can universities rely on international recruitment: demand fluctuates, some campuses attract few overseas students and others might favour them over local applicants. A gradual increase would ease these pressures.
+Inflation has eroded the value of home fees, and tighter visa rules threaten income from abroad. Many universities already run deficits. Since graduates tend to earn more, they can fairly be asked to contribute. In England, loan repayments start only above an income threshold and the previous fee rise did not discourage poorer students. Funding degrees entirely through taxation could restrict places. Overseas revenue fluctuates and favours universities in well-known cities. If home fees stagnate, international students could displace locals. A gradual increase would ease these pressures.
 
 *(87 words)*
 
@@ -250,7 +252,7 @@ Sintió alivio al ver a la familia de Samuel en el restaurante aquella noche. As
 
 En los días siguientes, Samuel no le dirigió la palabra. El miércoles por la noche reinaba una calma insólita en el restaurante. La mesa de su familia estaba vacía. Ni siquiera se había despedido de ella. Sin él, el lugar parecía desierto.
 
-Durmió mal. Al día siguiente no disfrutó ni nadando ni leyendo en la arena. Cuando, al volver de la playa, oyó las voces en torno a la mesa de ping-pong, sintió que se le henchían las venas de alegría. Durante la cena él se acercó para decirle que el día anterior habían ido de excursión a Mónaco y habían vuelto tarde. Como si le debiera algo.
+Durmió mal. Al día siguiente no disfrutó ni nadando ni leyendo en la arena. Cuando, al volver de la playa, oyó las voces en torno a la mesa de *ping-pong*, sintió que se le henchían las venas de alegría. Durante la cena él se acercó para decirle que el día anterior habían ido de excursión a Mónaco y habían vuelto tarde. Como si le debiera algo.
 
 > [!METHODE]
 > *Reinaba* et *estaba vacía* installent le calme qui lui fait croire à un départ ; *habían ido* et *habían vuelto* rapportent après coup la véritable explication. Garder la dernière phrase détachée : *Como si le debiera algo* relève du jugement de la protagoniste, non d’un aveu de Samuel.
@@ -360,7 +362,7 @@ Non tornerò mai più a Venezia. I luoghi che amavo cominciano a velarsi di nebb
 
 #### Solution
 
-— (…) Я проснулась первой. Вы все ещё спали, а папа провёл ночь в кресле у изножья кровати. Он открыл глаза, я подбежала и забралась к нему на колени. Он подхватил меня на руки, и мы тихонько вышли. Он приготовил мне завтрак. Мой единственный завтрак наедине с отцом. Ты этого не помнишь, но где-то в глубине души у тебя это наверняка сохранилось. Мы тогда перепугались: никак не могли найти Мусташа. В машине он был с нами. Когда мы вернулись в Соманж, он сбежал. Мы искали его весь день, а вернулся он только через два дня.  
+— (…) Я проснулась первой. Вы все ещё спали, а папа провёл ночь в кресле у изножья кровати. Он открыл глаза, я подбежала и забралась к нему на колени. Он подхватил меня на руки, и мы тихонько вышли. Он приготовил мне завтрак. Мой единственный завтрак наедине с отцом. На сознательном уровне ты этого не помнишь, но где-то в глубине души у тебя это наверняка сохранилось. Мы тогда перепугались: никак не могли найти Мусташа. В машине он был с нами. Когда мы вернулись в Соманж, он сбежал. Мы искали его весь день, а вернулся он только через два дня.  
 — Помню, как я боялся его потерять, — сказал Элиас.  
 — Ты обожал этого кота.  
 — А я его ещё и боялся. Он спал со мной, и мне казалось, что он вот-вот на меня прыгнет (…).

@@ -1,8 +1,10 @@
-# Bac technologique STI2D — bac STI2D 2I2D SIN 2025 - Bateau nettoyeur 2025 · Corrigé
+# Bac technologique STI2D — 2I2D SIN 2025 · Le bateau nettoyeur des mers · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -49,6 +51,8 @@ Trois exigences du DT2 complètent la collecte et le traitement.
 - **Naviguer en haute mer** en utilisant le moins d’énergie possible (1.3).
 - **Limiter l’empreinte carbone** du bateau (1.4), en exploitant la force du vent pour la propulsion et en produisant de l’électricité pour les équipements de bord.
 - **Sensibiliser les populations** à l’état de l’océan (1.5), notamment en recevant le public à quai pour des conférences et des activités pédagogiques.
+
+La mise en situation prévoit aussi **l’accueil de missions scientifiques** pour quantifier, caractériser et localiser les nappes de déchets plastiques. Le laboratoire destiné aux chercheurs figure dans le DT3.
 
 ### Q1.4
 
@@ -172,6 +176,8 @@ $$P_{\mathrm{disp}} = d P_{\mathrm{max}}$$
 | Hydrogénérateur | 160 | 83 % | **132,8** |
 | Unité de valorisation des déchets | 57 | 0 % | **0** |
 
+Sur le DR2, reporter les puissances des éoliennes et de l’hydrogénérateur. Les trois cases grisées de la ligne photovoltaïque restent vides. La valeur de 33,5 kW sert ici à la comparaison avec la journée type.
+
 ### Q3.5
 
 #### Solution
@@ -204,7 +210,7 @@ $$m_{\mathrm{fioul}} = 23{,}65\ \mathrm{t}$$
 
 $$C_{\mathrm{fioul,transit}} = m_{\mathrm{fioul}} C_{\mathrm{fioul}}$$
 
-$$\boxed{C_{\mathrm{fioul,transit}} = 23\,650\ \text{€}}$$
+$$\boxed{C_{\mathrm{fioul,transit}} = 23\,650\ \text{euros}}$$
 
 ### Q3.7
 
@@ -232,7 +238,7 @@ $$m_{\text{évitée}} = 15{,}48\ \mathrm{t}$$
 
 $$C_{\mathrm{gain}} = m_{\text{évitée}} C_{\mathrm{fioul}}$$
 
-$$\boxed{C_{\mathrm{gain}} = 15\,480\ \text{€ par transit}}$$
+$$\boxed{C_{\mathrm{gain}} = 15\,480\ \text{euros par transit}}$$
 
 ### Q3.9
 
@@ -357,7 +363,7 @@ $$\boxed{T_{\mathrm{max}} = 1\,638{,}3\,^\circ\mathrm{C}}$$
 
 #### Solution
 
-Pour représenter la température maximale affichée au DTS2 au dixième de degré, le code requis est
+Pour représenter au dixième de degré la température maximale à l’entrée de l’échangeur (800 °C au capteur TT-W2003 du DTS2), le code requis est
 
 $$N_{\mathrm{requis}} = \frac{T}{0{,}1\,^\circ\mathrm{C}}$$
 
@@ -393,11 +399,11 @@ $$\boxed{K \simeq 153}$$
 
 Le masque /24 conserve les trois premiers octets des adresses IPv4 du schéma. Le réseau est **192.168.110.0/24**. Les adresses se terminant par 0 et 255 sont réservées au réseau et à la diffusion.
 
-$$N_{\mathrm{hôtes}} = 2^{32-24}-2$$
+$$N_{\text{hôtes}} = 2^{32-24}-2$$
 
-$$N_{\mathrm{hôtes}} = 254$$
+$$N_{\text{hôtes}} = 254$$
 
-$$N_{\mathrm{libres}} = N_{\mathrm{hôtes}}-7$$
+$$N_{\mathrm{libres}} = N_{\text{hôtes}}-7$$
 
 $$\boxed{N_{\mathrm{libres}} = 247}$$
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L'épreuve d'option informatique (4 heures, calculatrice autorisée) comporte 42 questions. Elle construit une file de priorité persistante, étudie les minima pour un ordre produit, puis applique cette notion aux langages réguliers et aux chemins d'un réseau ferroviaire. Les programmes sont en OCaml. On distingue l'ordre produit, noté $\preceq$, de l'ordre lexicographique utilisé par le tas. Les comparaisons d'étiquettes du tas sont comptées à coût constant, comme dans l'énoncé.
@@ -109,7 +111,7 @@ Le tas contient initialement toutes les occurrences de la liste. Chaque extracti
 ### Q8
 #### Solution
 
-Pour une liste strictement décroissante, parcourue de gauche à droite par `fold_left`, chaque insertion rend l'ancien tas fils unique de la nouvelle racine. Le tas est une chaîne ; chaque suppression coûte $\Theta(1)$. La lecture de la liste et la production des $n$ éléments imposent un coût au moins linéaire. **Meilleur cas : $\Theta(n)$.**
+Pour une liste strictement décroissante, parcourue de gauche à droite par `fold_left`, la première insertion crée une feuille. Chaque insertion suivante rend l'ancien tas fils unique de la nouvelle racine. Le tas est une chaîne ; chaque suppression coûte $\Theta(1)$. La lecture de la liste et la production des $n$ éléments imposent un coût au moins linéaire. **Meilleur cas : $\Theta(n)$.**
 
 ## Partie II — Optimums de Pareto
 
@@ -280,13 +282,13 @@ Prenons $L=L_2\cup\{a\}$. En retranchant le singleton régulier $\{a\}$, on retr
 ### Q27
 #### Solution
 
-Notons $R_{ij}$ l'union des lettres portées par les arcs de $i$ vers $j$ dans la figure 4, et $\varnothing$ en l'absence d'arc. Le symbole $+$ dénote l'union. Ajoutons une entrée ayant des arcs $\varepsilon$ vers 0 et 1, et une sortie atteinte depuis 2 par $\varepsilon$.
+La figure 4 donne les transitions $0\xrightarrow{c}1$, $1\xrightarrow{a}2$ et $2\xrightarrow{c}1$. Le symbole $+$ dénote l'union. Ajoutons une entrée ayant des arcs $\varepsilon$ vers 0 et 1, et une sortie atteinte depuis 2 par $\varepsilon$.
 
-- **Élimination de 0.** Entre états restants $i,j\in\{1,2\}$, l'étiquette devient $S_{ij}=R_{ij}+R_{i0}R_{00}^*R_{0j}$. Depuis l'entrée, les étiquettes vers 1 et 2 deviennent respectivement $U_1=\varepsilon+R_{00}^*R_{01}$ et $U_2=R_{00}^*R_{02}$.
-- **Élimination de 1.** L'étiquette d'entrée vers 2 devient $V=U_2+U_1S_{11}^*S_{12}$. La boucle en 2 devient $B=S_{22}+S_{21}S_{11}^*S_{12}$.
-- **Élimination de 2.** L'expression de l'entrée à la sortie est **$VB^*$**, la dernière transition portant $\varepsilon$.
+- **Élimination de 0.** Le passage par 0 ajoute $c$ à l'accès direct à 1. L'étiquette de l'entrée vers 1 devient $\varepsilon+c$.
+- **Élimination de 1.** L'étiquette de l'entrée vers 2 devient $V=(\varepsilon+c)a$. Le chemin de 2 à 1 puis de 1 à 2 crée en 2 une boucle d'étiquette $B=ca$.
+- **Élimination de 2.** On parcourt cette boucle un nombre quelconque de fois avant de sortir par $\varepsilon$. L'expression régulière $VB^*$ qui dénote $L(A_1)$ est donc
 
-C'est l'expression de $L(A_1)$ en fonction des étiquettes orientées. L'extraction montre les lettres $a,c,c$, mais pas les flèches permettant d'attribuer chacune à un $R_{ij}$ ; elle ne fixe pas la simplification littérale.
+$$\boxed{(\varepsilon+c)a(ca)^*}$$
 
 **III.3 — Automates marqués**
 
@@ -323,15 +325,13 @@ En effet, on retire de $L$ exactement les mots strictement dominés par un mot d
 ### Q31
 #### Solution
 
-Les initiaux restent 0 et 1, le seul terminal reste 2. Avec les $R_{ij}$ de Q27, vus comme ensembles de lettres, voici la table des arcs de $\breve A_1^M$. Pour $i\in\{0,1\}$, posons $B_{ij}=\{y\in\Sigma_3\mid \exists x\in R_{ij},\ x<y\}$.
+Les initiaux restent 0 et 1, le seul terminal reste 2. On supprime $2\xrightarrow{c}1$. La lettre $c$ de l'arc de 0 vers 1 est maximale. Seul l'arc $1\xrightarrow{a}2$ engendre des transitions de lettres strictement supérieures. En ajoutant les boucles du terminal, on obtient toutes les transitions de $\breve A_1^M$.
 
 | Départ | Arrivée | Lettres non marquées | Lettres marquées |
 |---|---|---|---|
-| $i\in\{0,1\}$ | $j\in\{0,1,2\}$ | $R_{ij}\setminus B_{ij}$ | $B_{ij}$ |
-| $2$ | $0$ ou $1$ | $\varnothing$ | $\varnothing$ |
+| $0$ | $1$ | $c$ | $\varnothing$ |
+| $1$ | $2$ | $a$ | $b,c$ |
 | $2$ | $2$ | $\varnothing$ | $a,b,c$ |
-
-Ici $B_{ij}=\{b,c\}$ si $a\in R_{ij}$, et $B_{ij}=\varnothing$ sinon, les autres étiquettes visibles étant des $c$. Un ancien $c$ parallèle à un $a$ de même sens devient marqué. **Les seules sorties de 2 sont les trois boucles marquées.** Comme en Q27, le sens des arcs de la figure 4 manque pour nommer tous les couples $(i,j)$ concernés.
 
 ### Q32
 #### Solution
@@ -362,17 +362,15 @@ L'ordre OCaml sur `((temps, correspondances, prix), sommet)` compare d'abord les
 ### Q36
 #### Solution
 
-Notons $v:(T,C,P)$ une entrée de file. Les listes non mentionnées ne changent pas. La figure 6 extraite conserve les coûts mais pas toutes les pointes de flèches. Pour isoler la donnée manquante, notons $H_j$ l'insertion due à l'étiquette $(3\ \mathrm h,5\ \text{€})$ si son arc part de $j$, et aucune insertion sinon.
+Notons $v:(T,C,P)$ une entrée de file. Les listes non mentionnées ne changent pas. D'après la figure 6, les arcs issus de 2 mènent à 3, 4 et 5 avec pour couples (durée, prix) respectifs $(3,5)$, $(1,6)$ et $(1,32)$. De 4, le seul arc sortant mène à 5 avec le couple $(1,6)$.
 
 | Tour | Entrée retirée | Mise à jour de `d` | Entrées ajoutées à la file |
 |---|---|---|---|
-| 5 | $2:(3,0,88)$ | `d.(2) = [(3,0,88)]` | $4:(4,1,94)$, $5:(4,1,120)$ et $H_2$ |
-| 6 | $4:(4,0,84)$ | `d.(4) = [(4,0,84)]` | $5:(5,1,90)$ et $H_4$ |
+| 5 | $2:(3,0,88)$ | `d.(2) = [(3,0,88)]` | $3:(6,1,93)$, $4:(4,1,94)$ et $5:(4,1,120)$ |
+| 6 | $4:(4,0,84)$ | `d.(4) = [(4,0,84)]` | $5:(5,1,90)$ |
 | 7 | $4:(4,1,94)$ | aucune | aucune |
 
-En effet, les trajets (g) et (e) de la figure 3, à deux arcs, imposent respectivement $2\to5$ de coût $(1,32)$ et $4\to5$ de coût $(1,6)$ : via 1 ou 3 leurs poids auraient déjà été enfilés, et via 2 le trajet (e) exigerait un coût $(2,2)$ absent. Pour (f), les prolongements issus de 1 ou de 3 déjà traités ne donnent pas $(5,2,100)$ ; après le premier arc vers 2 il reste deux arcs totalisant $(2,12)$, soit les deux arcs $(1,6)$, par 4 puis 5. Au tour 7, **$(4,0,84)\preceq(4,1,94)$**, d'où le rejet.
-
-Si $x$ est la destination de l'arc $(3,5)$, $H_2$ vaut $x:(6,1,93)$ s'il part de 2, et $H_4$ vaut $x:(7,1,89)$ s'il part de 4. Ces entrées éventuelles ne changent aucun des trois minimums extraits. Le tableau décrit les modifications de la file fournie sans attribuer une direction illisible à cet arc.
+À durée 4, on extrait d'abord le poids à zéro correspondance, puis le moins cher des deux poids à une correspondance. Au tour 7, **$(4,0,84)\preceq(4,1,94)$**, d'où le rejet. La file contient successivement 9, 9 puis 8 entrées à la fin de ces tours.
 
 ### Q37
 #### Solution
