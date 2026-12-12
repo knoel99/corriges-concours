@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Il faut confronter quatre documents en **400 mots anglais, titre inclus** ; la fourchette admise est de **360 à 440 mots**. Le sigle *STEM* désigne les sciences, la technologie, l’ingénierie et les mathématiques. La difficulté tient au sens que prend la mise en avant des femmes : distinguer une chercheuse pour ses travaux et solliciter une lycéenne parce que c’est une fille ne sont pas deux formes équivalentes de reconnaissance.
@@ -37,16 +39,16 @@ Dans *The Guardian*, les Nobel illustrent ce que des femmes **ont accompli**, no
 
 #### Solution
 
-Cette lycéenne souhaite **déjà** devenir ingénieure. Dans son essai publié par *The World*, elle approuve l’ouverture des cursus aux filles mais conteste l’idée qu’une police décorative ou des jouets spécialement conçus pour elles éveilleront leur intérêt. Le cas de Curie ou de Lovelace lui sert de contre-exemple historique. Ce qu’elle réclame, c’est que l’on reconnaisse une aptitude et un goût pour le travail lui-même, sans imposer ni interdire des préférences féminines.
+Quand les universités la sollicitent, cette lycéenne s’intéresse **déjà** à l’ingénierie. Dans son essai publié par *The World*, elle approuve l’ouverture des cursus aux filles et précise qu’elle n’a rien contre les jouets qui les initient aux sciences. Elle juge offensant de supposer que seuls des codes réputés féminins peuvent éveiller leur intérêt. Le cas de Curie ou de Lovelace lui sert de contre-exemple historique. Ce qu’elle réclame, c’est que l’on reconnaisse une aptitude et un goût pour le travail lui-même, sans imposer ni interdire des préférences féminines.
 
 ### Document 4 — Elizabeth Pich et Jonathan Kunz, *Women in Science*, 11 février 2019
 
 > [!INDICATION]
-> Séparez ce qu’atteste le titre de ce qu’il faudrait voir dans le dessin pour pouvoir l’affirmer.
+> Que suggèrent les perruques et la plume ? Suivez les bulles des deux dernières cases. Qui prononce la dernière réplique et quelle nouvelle provoque sa réaction ?
 
 #### Solution
 
-Le titre du dessin de *War and Peas* désigne explicitement les femmes dans le domaine scientifique. On peut donc le rapprocher du nom de la journée internationale mentionnée par Ubalijoro. L’image n’est pas lisible dans l’extraction. Sur l’original, il faudrait relever un détail visible, le confronter au titre ou à une éventuelle réplique, puis expliquer ce que ce rapprochement apporte. Ici, ni la scène ni sa signification précise ne sont déductibles du titre.
+Dans le dessin de *War and Peas*, les deux hommes appartiennent au passé. De retour du futur, l’homme en rouge annonce avec étonnement que des femmes font de la recherche. Son interlocuteur demande si le sexisme et les inégalités structurelles leur compliquent toujours la tâche. Le voyageur répond que oui. La chute tient au **soulagement** de l’homme en bleu, qui s’exclame « THANK GOD! » La journée internationale évoquée par Ubalijoro vise précisément à attirer l’attention sur l’inégalité dont il se réjouit.
 
 ## Problématique
 
@@ -61,9 +63,9 @@ Le titre du dessin de *War and Peas* désigne explicitement les femmes dans le d
 
 | Question | Wakabayashi | Ubalijoro | Wheat | Pich et Kunz |
 |---|---|---|---|---|
-| Qui devient visible ? | Les femmes minoritaires dans les postes techniques | Les lauréates, davantage que les filles empêchées d’étudier | Les pionnières et les candidates ciblées | Les femmes en science, nommées dans le titre |
-| Comment expliquer l’écart ? | Hypothèse biologique de Damore, contestée | Obstacles éducatifs, matériels et sanitaires | Exclusion historique et présupposés du recrutement | Non déductible du titre |
-| Qu’est-ce qui permet de poursuivre ? | Un cadre où la parole d’une salariée n’est pas disqualifiée | Les moyens d’étudier et le soutien de l’entourage | La reconnaissance de l’intérêt et des aptitudes | Non déductible du titre |
+| Qui devient visible ? | Les femmes minoritaires dans les postes techniques | Les lauréates, davantage que les filles empêchées d’étudier | Les pionnières et les candidates ciblées | Les chercheuses que le voyageur découvre dans le futur |
+| Comment expliquer l’écart ? | Hypothèse biologique de Damore, contestée | Obstacles éducatifs, matériels et sanitaires | Exclusion historique et présupposés du recrutement | Le sexisme et les inégalités structurelles persistent |
+| Qu’est-ce qui permet de poursuivre ? | Un cadre où la parole d’une salariée n’est pas disqualifiée | Les moyens d’étudier et le soutien de l’entourage | La reconnaissance de l’intérêt et des aptitudes | Aucune mesure explicite, mais une critique de la complaisance envers le sexisme |
 
 ### Partie I — Que prouve une réussite visible ?
 
@@ -82,7 +84,7 @@ Le titre du dessin de *War and Peas* désigne explicitement les femmes dans le d
 
 #### Solution
 
-- **II.1 — Deux diagnostics opposés.** Damore invoque la biologie ; Wheat rappelle que les femmes ont longtemps été tenues à l’écart des professions techniques.
+- **II.1 — Deux diagnostics opposés.** Le dessin attribue les difficultés des chercheuses à des obstacles sociaux. Wheat rappelle que les femmes ont longtemps été tenues à l’écart des professions techniques. Damore, lui, invoque la biologie.
 - **II.2 — Un présupposé jusque dans l’invitation.** L’université veut recruter la lycéenne, non l’exclure. Mais son message suppose qu’il faut lui présenter autre chose que l’ingénierie pour l’intéresser.
 
 ### Partie III — À quelles conditions peut-on rester ?
@@ -104,15 +106,15 @@ Le titre du dessin de *War and Peas* désigne explicitement les femmes dans le d
 
 **Does Visibility Open Doors for Women in Science?**
 
-*Women in Science*, the title Pich and Kunz gave their 2019 *War and Peas* cartoon, echoes the name of the International Day of Women and Girls in Science. Yet drawing attention to gender can mean different things for a scientist honoured for a discovery and a schoolgirl singled out by college recruiters.
+In *Women in Science*, a 2019 *War and Peas* cartoon by Pich and Kunz, a time traveller returns from the future with news of women scientists. His companion is relieved to hear that sexism persists. For Ubalijoro, the International Day of Women and Girls in Science highlights the very inequality he welcomes.
 
 * * *
 
-In a 2024 article for *The Guardian*, Ubalijoro recalls the work on genome editing that earned Jennifer Doudna and Emmanuelle Charpentier a Nobel Prize in 2020. No science Nobel had previously gone to two women alone. Such recognition can help girls imagine a scientific career. For Wheat, a prospective engineering student, Marie Curie and Ada Lovelace show that women have long been drawn to science. Yet prizes reveal little about access. In 2023 women accounted for 35% of STEM graduates and only 12% of members of national science academies, according to UN figures cited by Ubalijoro.
+In a 2024 article for *The Guardian*, Ubalijoro recalls the work on genome editing that earned Jennifer Doudna and Emmanuelle Charpentier a Nobel Prize in 2020. No science Nobel had previously gone to two women alone. Such recognition can help girls imagine a scientific career. For Wheat, a high school student, Marie Curie and Ada Lovelace show that women have long been drawn to science. Yet prizes reveal little about access. In 2023 women accounted for 35% of STEM graduates and only 12% of members of national science academies, according to UN figures cited by Ubalijoro.
 
 * * *
 
-Why are women so underrepresented? In *The New York Times*, Wakabayashi describes a 2017 internal Google memo attributing the shortage of female engineers to biology rather than discrimination. Its author, software engineer James Damore, suggested that women were less inclined to seek stressful jobs. Wheat, by contrast, traces low participation to centuries of exclusion. Her 2015 essay in *The World* welcomes recruitment but questions the fancy lettering in emails she received from colleges. Building kits marketed to girls likewise steer them towards beach houses. She objects not to femininity but to the presumption that engineering holds no appeal without it.
+What explains the inequality the cartoonists satirise? In *The New York Times*, Wakabayashi describes a 2017 internal Google memo attributing the gender gap in technology to biology rather than discrimination. Its author, software engineer James Damore, suggested that women were less inclined to seek stressful jobs. Wheat, by contrast, traces low participation to centuries of exclusion. Her 2015 essay in *The World* welcomes recruitment but questions the fancy lettering in emails she received from colleges. She also cites beach house kits marketed to girls. She objects not to femininity but to the presumption that engineering holds no appeal without it.
 
 * * *
 
