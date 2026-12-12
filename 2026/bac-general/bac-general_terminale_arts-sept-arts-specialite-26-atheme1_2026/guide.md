@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve écrite de spécialité théâtre du 16 juin 2026 dure 3 h 30. Les textes du programme
@@ -15,9 +17,11 @@ formes de la fête qui suit la prise de la Bastille dans *1789*.
 La difficulté de la première partie consiste à relier un effet comique à une représentation de
 la famille et du couple. Dans la seconde, il faut articuler une intention politique et des choix
 de plateau que la compagnie puisse jouer. Un découpage possible est de consacrer 15 minutes au
-repérage, 1 h 15 à l’analyse, 1 h 45 au projet et 15 minutes à la relecture. La proposition pour
-*1789* donne un exemple de réalisation. Pour l’analyse de la production de 2012, les repères
-imprimés servent de base et la méthode indique quels détails relever lors d’un visionnage.
+repérage, 1 h 15 à l’analyse, 1 h 45 au projet et 15 minutes à la relecture. Les trois
+visionnages, espacés de dix minutes, sont compris dans le temps de la première partie.
+La proposition pour *1789* donne un exemple de réalisation. Le PDF du sujet ne contient pas la
+captation. Les détails du jeu de 2012 s’appuient sur le dossier pédagogique de la
+Comédie-Française, notamment les pages 23 et 24.
 
 ## Partie I
 
@@ -30,12 +34,12 @@ ou des déplacements dans l’action.
 ### Q1
 
 > [!INDICATION]
-> Relever dans la distribution les liens de couple et de parenté. Se demander quelles personnes
-> sont concernées par la noce et à quel titre.
+> Relever dans la distribution les liens de couple et de parenté. Observer qui mène la
+> cérémonie et à quel moment le futur époux apparaît.
 
 > [!INDICATION]
-> Replacer le détour chez Clara dans l’intrigue. Comparer ce que la famille peut comprendre des
-> déplacements de Fadinard et ce que le public sait de leur cause.
+> Suivre les écharpes et le grand livre. Que représentent ces objets pour Tardiveau et pour
+> la famille ? Observer aussi ce que le bouquet laisse deviner de l’émotion d’Hélène.
 
 > [!INDICATION]
 > Relire la façon dont Nonancourt nomme son interlocuteur, puis les mots qu’il emploie pour
@@ -50,15 +54,27 @@ borne oriente l’analyse vers la mise en péril du mariage au moment même où 
 mobilisé pour le célébrer. L’accident du chapeau, situé en amont, explique la pression qui
 s’exerce sur Fadinard dans ce passage.
 
-Fadinard, joué par Pierre Niney, doit épouser Hélène, fille de Nonancourt. Sa position de futur
-époux l’oblige à répondre de ses déplacements devant le groupe de la noce. Il doit aussi
-remplacer, avec l’aide d’une modiste, le chapeau d’Anaïs que son cheval a mangé. Le détour chez
-Clara fait ainsi dévier le parcours de la noce. Pour les personnages qui attendent le mariage,
-le départ, l’attente et la reprise de la marche engagent le bon déroulement d’une affaire
-commune. Pour le spectateur informé de l’accident, le retard a une cause urgente et précise.
-La pression de la famille aggrave, à ses yeux, la difficulté qu’éprouve Fadinard à mener de
-front ses deux obligations. Le comique du vaudeville vient de cette différence de perspective,
-qui fait aussi apparaître le mariage comme un événement surveillé par tout un entourage.
+Fadinard, joué par Pierre Niney, doit épouser Hélène, fille de Nonancourt. Il cherche chez
+la modiste Clara de quoi remplacer le chapeau d’Anaïs que son cheval a mangé. Or, pendant
+la scène 4, la noce se passe du futur époux pour commencer ce qu’elle croit être un mariage
+civil. Les guillemets de la question invitent à regarder comment les invités transforment
+un salon de modiste en mairie.
+
+Tardiveau, interprété par Nicolas Lormeau, se précipite vers le comptoir, les écharpes
+tricolores bien hautes. Tout à sa hâte de se changer, il n’a même pas remarqué la noce.
+Nonancourt le prend pour le maire et un invité le photographie. Ce geste ajouté par Corsetti
+est comique parce qu’il fixe pour l’album de famille l’image même de la méprise. Quand le père
+demande d’inscrire les noms, le teneur de livres ouvre son registre de commandes. Son aparté
+révèle au public qu’il pense servir des clients. La famille, elle, croit remplir les formalités
+de l’état civil. Dans ce simple geste d’ouvrir un livre, les uns voient le début d’un mariage,
+l’autre celui d’une vente. Le quiproquo fait ressortir ce que le rite a de mécanique.
+
+Nonancourt présente sa fille et lui souffle « Salue ! ». Hélène fait révérence à plusieurs
+reprises. Adeline d’Hermy communique au bouquet les tremblements de la mariée. Le père peut
+dicter un salut, mais le bouquet trahit l’angoisse que le geste de politesse devrait cacher.
+Christian Hecq fait aussi rire aux dépens de celui qui veille aux bonnes manières. Ses souliers
+vernis le font tant souffrir qu’il se contorsionne le long du comptoir et interrompt la
+déclaration de son état civil. Les corps résistent à la discipline de la cérémonie.
 
 La fonction du chapeau se comprend en mettant en regard les deux situations conjugales. Fadinard
 est sur le point d’entrer dans une famille. Anaïs est déjà la femme de Beauperthuis. L’accessoire
@@ -69,20 +85,32 @@ d’Hélène. Un objet suffit à créer un écart entre les apparences que les p
 à préserver et ce que leurs actions rendent visible. C’est à cette échelle, dans les attentes
 des proches et les justifications qu’elles imposent, que la scène met l’institution à l’épreuve.
 
-La réplique de Nonancourt, joué par Christian Hecq, redouble la contradiction. Dans « Mon gendre
+À la fin de la scène 4, Bobin attire l’attention de Nonancourt sur ce qui se passe à côté.
+Le père voit Fadinard embrasser une autre femme. La fidélité du futur époux est mise en cause
+avant même l’échange des consentements. Tandis que Vézinet, sourd, poursuit son discours de
+témoin au milieu du scandale, Nonancourt fait rayer l’inscription du registre. Il reprend sa
+fille pour la donner à Bobin. Hélène a exprimé son indignation, mais qui l’a consultée sur
+le choix de ce nouvel époux ? La facilité avec laquelle le père change de gendre fait du
+mariage une transaction qu’il s’estime libre d’annuler.
+
+Au retour de Fadinard, le chœur qui ouvre la scène 5 transforme les invités en juges.
+Dans le texte, Fadinard reprend les adjectifs « honteux », « odieux » et « monstrueux »
+dans une question. Le public entend les mêmes mots exprimer tour à tour la certitude du
+groupe et le désarroi de l’accusé.
+
+La réplique de Nonancourt redouble la contradiction. Dans « Mon gendre
 tout est rompu. », l’adresse « Mon gendre » donne à Fadinard une place dans la parenté, au
 moment où le père annonce la rupture de l’alliance. Le possessif rattache Fadinard au locuteur
 par le mariage projeté. Avec « tout est rompu », Nonancourt fait entendre sa décision sous la
 forme d’un état déjà acquis. Le pronom « tout » élargit l’enjeu à la relation entre les familles
 et à la mobilisation de la noce. La succession rapide de l’adresse et du verdict rend cette
 autorité comique et inquiétante. Le père peut, par une phrase, menacer l’aboutissement de la
-journée. L’arrêt de la séquence au début de la scène 5 laisse ce pouvoir revendiqué au premier
-plan. La distribution situe Hélène comme fille de Nonancourt. La manière dont elle réagit
-à la menace relève de l’observation du jeu.
+journée. Mais la formule, déjà prononcée à l’entrée de Nonancourt dans le salon, revient
+comme un refrain comique. L’arrêt de la séquence lui laisse le dernier mot.
 
-**Le passage fait du mariage une affaire publique et fragile.** Le groupe attend du futur époux
-qu’il tienne son rôle, l’histoire d’Anaïs expose l’importance des apparences conjugales et la
-rupture annoncée révèle le pouvoir que le père se donne sur l’engagement des futurs époux.
+**Le passage fait du mariage une affaire publique et fragile.** La noce sait jouer la cérémonie
+jusqu’à se passer du marié. Elle surveille pourtant sa conduite, tandis que le père s’arroge le
+droit de choisir à la place de sa fille.
 
 > [!METHODE]
 > Au visionnage, choisir deux moments de la scène 4 et un moment autour de la réplique finale.
@@ -92,8 +120,8 @@ rupture annoncée révèle le pouvoir que le père se donne sur l’engagement d
 
 | Moment à revoir | Détail observable à relever | Effet à mettre à l’épreuve |
 | --- | --- | --- |
-| L’organisation du groupe au début du passage | Personnages visibles, écarts et contacts entre eux, directions des regards | La noce s’organise-t-elle autour du couple, du père ou d’un autre centre d’attention ? |
-| Les déplacements et les prises de parole | Qui prend l’initiative, qui intervient, à quel rythme | Le jeu donne-t-il à sentir la pression du groupe ou la divergence des urgences ? |
+| L’entrée de Tardiveau | Hauteur des écharpes, direction des regards, geste du photographe | Comment le groupe donne-t-il une fonction officielle à l’employé ? |
+| La présentation d’Hélène | Voix du père, révérences et mouvements du bouquet | Que révèle le corps de la mariée pendant que son père parle pour elle ? |
 | La déclaration de Nonancourt et l’instant qui la précède | Destinataire du regard, débit, inflexion, réactions des partenaires visibles au moment de la phrase | La formule fonctionne-t-elle comme une sanction, un accès de dépit ou une surenchère comique ? |
 
 > [!PIEGE]
