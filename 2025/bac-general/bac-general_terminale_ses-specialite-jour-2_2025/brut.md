@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 18 juin 2025 dure quatre heures, sans calculatrice ni dictionnaire. Le candidat indique sur sa copie s’il choisit la dissertation sur la structure de la société française, accompagnée de quatre documents, ou l’épreuve composée. Celle-ci porte successivement sur le chômage structurel (4 points), les émissions de gaz à effet de serre et la coopération internationale (6 points), puis les avantages du protectionnisme (10 points).
@@ -88,4 +90,4 @@ Enfin, de telles mesures peuvent sécuriser l’approvisionnement en biens strat
 
 ## Bilan
 
-La dissertation conclut que les positions de classe éclairent la hiérarchie sociale française et que le genre, l’âge, le ménage et le territoire en complètent l’explication. Dans l’épreuve composée, le salaire d’efficience relie l’information imparfaite au chômage structurel. La stabilité du climat rend possible le passager clandestin, tandis que des mesures protectionnistes ciblées peuvent soutenir l’emploi, le développement industriel et la sécurité des approvisionnements.
+La dissertation conclut que les positions de classe éclairent la hiérarchie sociale française et que le genre, l’âge, le ménage et le territoire en complètent l’explication. Dans l’épreuve composée, le salaire d’efficience relie l’information imparfaite au chômage structurel. Chaque pays bénéficie des efforts climatiques des autres, ce qui peut l’inciter à se comporter en passager clandestin. Des mesures protectionnistes ciblées peuvent soutenir l’emploi, le développement industriel et la sécurité des approvisionnements.
