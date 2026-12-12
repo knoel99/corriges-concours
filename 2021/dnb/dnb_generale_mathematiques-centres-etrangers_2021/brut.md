@@ -4,6 +4,8 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve du diplôme national du brevet, série générale, session 2021, centres étrangers (sujet 21GENMATG11) : mathématiques, durée 2 h, 100 points, calculatrice autorisée. Le sujet comporte cinq exercices indépendants :
@@ -12,9 +14,7 @@
 - **Exercice 2 (21 points)** : probabilités — un dé (partie 1), puis deux dés avec tableau à double entrée (partie 2) : événement impossible, scores, nombres premiers et multiples ;
 - **Exercice 3 (16 points)** : trois programmes de calcul (deux en Scratch, un décrit pas à pas) : expressions littérales, équation produit ;
 - **Exercice 4 (19 points)** : géométrie en situation (col de Hardknott, à vélo) : dénivelé, perpendicularité, théorème de Thalès, vitesse, notion de pente ;
-- **Exercice 5 (20 points)** : trois formules de ski : tableau de valeurs, proportionnalité, fonctions linéaire et affines, lecture graphique.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures (pavage de l'exercice 1 question 2, captures Scratch de l'exercice 3, graphique page 7 de l'exercice 5) ne sont pas lisibles. Pour ces questions, la méthode est donnée et seule la réponse déductible du texte est indiquée ; la limite est signalée dans la revue.
+- **Exercice 5 (20 points)** : trois formules de ski : tableau de valeurs, proportionnalité, fonctions linéaires et affines, lecture graphique.
 
 ## Exercice 1 (24 points)
 
@@ -23,20 +23,23 @@
 
 Divisions successives par 2, puis par 3, puis par 5 :
 
-$$360 = 2 \times 180 = 2^2 \times 90 = 2^3 \times 45 = 2^3 \times 5 \times 9$$
+$$\begin{aligned}
+360 &= 2 \times 180\\
+&= 2^2 \times 90\\
+&= 2^3 \times 45\\
+&= 2^3 \times 3 \times 15
+\end{aligned}$$
 
 $$\boxed{360 = 2^3 \times 3^2 \times 5}$$
 
 ### Q2
 #### Solution
 
-La figure (pavage de triangles BEJ rectangle isocèle en J) n'est pas lisible dans la source texte ; on donne la méthode et ce qui en est déductible.
+a) B et J appartiennent à l'axe (BD) et restent fixes. Le symétrique de E est F. L'image du triangle BEJ est donc le **triangle BFJ**.
 
-a) La symétrie d'axe (BD) laisse invariant tout point situé sur l'axe : B appartient à (BD), donc B est sa propre image. L'image du triangle BEJ est le triangle ayant pour sommet B et pour autres sommets les symétriques de E et J par rapport à la droite (BD) — leurs noms sur la figure ne peuvent pas être restitués sans celle-ci.
+b) La translation qui transforme E en B envoie A sur E, M sur F et H sur M. L'image du triangle AMH est donc le **triangle EFM**.
 
-b) La translation qui transforme E en B a pour vecteur $\overrightarrow{EB}$ : l'image du triangle AMH est le triangle dont les sommets sont les images de A, M et H par cette translation (translatés du vecteur $\overrightarrow{EB}$).
-
-c) Les triangles AIH et AMD ont le sommet A commun : la transformation cherchee laisse A fixe. Dans un pavage de triangles rectangle-isocèles congruents, c'est une **rotation de centre A** (d'un quart de tour) ou une **symétrie d'axe passant par A** ; l'angle et le sens se lisent sur la figure.
+c) I est le milieu de [AM] et H celui de [AD]. L'**homothétie de centre A et de rapport 2** laisse A fixe, envoie I sur M et H sur D. Elle transforme donc le triangle AIH en AMD.
 
 ### Q3
 #### Solution
@@ -62,7 +65,7 @@ $$\boxed{\frac{7}{2} + \frac{15}{6} \times \frac{7}{25} = \frac{21}{5}}$$
 ### Q4
 #### Solution
 
-Le diamètre de la Lune est 3 474 km, donc son rayon vaut $R = \dfrac{3474}{2} = 1737$ km. Son volume est celui d'une sphère :
+En prenant 3 474 km pour diamètre de la Lune, on obtient un rayon de $R = 3\,474 \div 2 = 1\,737$ km. On assimile la Lune à une boule de rayon $R$.
 
 $$\begin{aligned}
 V &= \frac{4}{3} \times \pi \times R^3\\
@@ -72,8 +75,6 @@ V &= \frac{4}{3} \times \pi \times R^3\\
 
 $$\boxed{\text{Réponse D} : 2{,}2 \times 10^{10}\ \text{km}^3}$$
 
-(La réponse A vaut de l'ordre de $10^{18}$ km³ : un million de fois trop grande, et non écrite en notation scientifique.)
-
 ### Q5
 #### Solution
 
@@ -81,23 +82,28 @@ RS = 10 mm, ST = 24 mm, RT = 26 mm ; on vérifie que le triangle est bien rectan
 
 Angles (arrondis à l'unité), avec $\tan \widehat{STR} = \dfrac{RS}{ST} = \dfrac{10}{24}$ et $\tan \widehat{SRT} = \dfrac{ST}{RS} = \dfrac{24}{10}$ :
 
-$$\widehat{STR} \approx 22{,}6° \approx 23°$$
+$$\widehat{STR} \approx 22{,}6^\circ \approx 23^\circ$$
 
-$$\widehat{SRT} \approx 67{,}4° \approx 67°$$
+$$\widehat{SRT} \approx 67{,}4^\circ \approx 67^\circ$$
 
 Périmètre et aire :
 
 $$\mathcal{P} = 10 + 24 + 26 = 60\ \text{mm}$$
 
-$$\mathcal{A} = \frac{RS \times ST}{2} = \frac{10 \times 24}{2} = 120\ \text{mm}^2$$
+$$\begin{aligned}
+\mathcal{A} &= \frac{RS \times ST}{2}\\
+&= \frac{10 \times 24}{2}\\
+&= 120\ \text{mm}^2
+\end{aligned}$$
 
 Tableau complété :
 
-| Longueurs | Angles | Périmètre du triangle RST | Aire du triangle RST |
-|---|---|---|---|
-| RS = 10 mm | $\widehat{RST} = 90°$ | $\mathcal{P} = 60$ mm | $\mathcal{A} = 120$ mm² |
-| ST = 24 mm | $\widehat{STR} \approx 23°$ | | |
-| RT = 26 mm | $\widehat{SRT} \approx 67°$ | | |
+$$\begin{array}{c|c|c|c}
+\text{Longueurs} & \text{Angles} & \text{Périmètre} & \text{Aire}\\ \hline
+RS = 10\ \text{mm} & \widehat{RST} = 90^\circ &  & \\
+ST = 24\ \text{mm} & \widehat{STR} \approx 23^\circ & 60\ \text{mm} & 120\ \text{mm}^2\\
+RT = 26\ \text{mm} & \widehat{SRT} \approx 67^\circ &  &
+\end{array}$$
 
 ## Exercice 2 (21 points) — Partie 1
 
@@ -132,14 +138,15 @@ Un tel événement s'appelle un **événement impossible**.
 #### Solution
 Tableau complété (chaque case porte la somme du numéro du dé rouge, en ligne, et du dé vert, en colonne) :
 
-| Dé rouge \ Dé vert | 1 | 2 | 3 | 4 | 5 | 6 |
-|---|---|---|---|---|---|---|
-| **1** | 2 | 3 | 4 | 5 | 6 | 7 |
-| **2** | 3 | 4 | 5 | 6 | 7 | 8 |
-| **3** | 4 | 5 | 6 | 7 | 8 | 9 |
-| **4** | 5 | 6 | 7 | 8 | 9 | 10 |
-| **5** | 6 | 7 | 8 | 9 | 10 | 11 |
-| **6** | 7 | 8 | 9 | 10 | 11 | 12 |
+$$\begin{array}{c|cccccc}
+\text{Dé rouge}\backslash\text{Dé vert} & 1 & 2 & 3 & 4 & 5 & 6\\ \hline
+1 & 2 & 3 & 4 & 5 & 6 & 7\\
+2 & 3 & 4 & 5 & 6 & 7 & 8\\
+3 & 4 & 5 & 6 & 7 & 8 & 9\\
+4 & 5 & 6 & 7 & 8 & 9 & 10\\
+5 & 6 & 7 & 8 & 9 & 10 & 11\\
+6 & 7 & 8 & 9 & 10 & 11 & 12
+\end{array}$$
 
 ### Q2 b)
 #### Solution
@@ -183,11 +190,9 @@ La probabilité d'obtenir un score strictement supérieur à 7 vaut aussi $\dfra
 
 ### Q1 a)
 #### Solution
-Le programme A calcule le triple du nombre choisi. Avec 1 comme nombre de départ, il obtient :
+Avec 1 comme nombre de départ, le programme A calcule successivement $1 + 1 = 2$, puis $3 \times 2 = 6$ et enfin $6 - 3 = 3$.
 
-$$1 \times 3 = 3$$
-
-et il affiche pendant 2 s « On obtient 3 ».
+Il affiche pendant 2 s « On obtient 3 ».
 
 ### Q1 b)
 #### Solution
@@ -205,13 +210,23 @@ $$\boxed{7x + 3 - x = 6x + 3}$$
 
 ### Q3
 #### Solution
-**Oui, l'élève a raison.** Le programme A donne $3x$ quel que soit le nombre $x$ choisi : on obtient toujours le triple du nombre de départ. Les deux autres programmes ne vérifient pas cette propriété (par exemple $B(2) = -15$ et $C(1) = 9$).
+**Oui, l'élève a raison.** Pour un nombre de départ $x$, le programme A calcule d'abord $1 + x$, puis $3(1 + x)$. Il soustrait enfin 3.
+
+$$\begin{aligned}
+A(x) &= 3(1+x)-3\\
+&= 3+3x-3\\
+&= 3x
+\end{aligned}$$
+
+On obtient donc toujours le triple du nombre de départ. Les deux autres programmes ne vérifient pas cette propriété (par exemple $B(2) = -15$ et $C(1) = 9$).
 
 ### Q4 a)
 #### Solution
-Un produit de facteurs est nul si et seulement si l'un au moins de ses facteurs est nul :
+Un produit de facteurs est nul si et seulement si l'un au moins de ses facteurs est nul.
 
-$$(x+3)(x-5) = 0 \quad \Longleftrightarrow \quad x + 3 = 0 \ \text{ou} \ x - 5 = 0$$
+Pour que $(x+3)(x-5) = 0$, il faut et il suffit que $x+3 = 0$ ou que $x-5 = 0$.
+
+Le premier facteur s'annule pour $x = -3$ et le second pour $x = 5$.
 
 $$\boxed{S = \{-3\ ;\ 5\}}$$
 
@@ -276,14 +291,15 @@ Temps de parcours avec $t = \dfrac{d}{v}$, où $d = 596\ \text{m} = 0{,}596\ \te
 $$\begin{aligned}
 t &= \frac{0{,}596}{8}\\
 &= 0{,}0745\ \text{h}\\
-&\approx 4{,}5\ \text{min}
+&= 0{,}0745 \times 60\ \text{min}\\
+&= 4{,}47\ \text{min}
 \end{aligned}$$
 
 Arrondi à la minute, le trajet dure 4 min. Aurélie part à 9 h 55 du point D : **elle arrivera au point E vers 9 h 59**.
 
 ### Q4
 #### Solution
-La pente est le rapport du dénivelé à la longueur horizontale parcourue, c'est-à-dire ici $\dfrac{EC}{AC}$. Il faut donc d'abord AC.
+La pente est le rapport du dénivelé à la longueur horizontale parcourue, c'est-à-dire ici $\dfrac{EC}{AC}$. Le théorème de Thalès permet de calculer ce rapport à partir du triangle ADB.
 
 Le triangle ADB est rectangle en B : d'après le théorème de Pythagore,
 
@@ -315,13 +331,14 @@ $$\boxed{\text{pente} = 0{,}225 = 22{,}5\ \%}$$
 
 ### Q1
 #### Solution
-Tableau complété :
+Les montants du tableau sont en euros.
 
-| Nombre de journées de ski | 2 | 6 | 10 |
-|---|---|---|---|
-| Formule A | 73 € | 219 € | 365 € |
-| Formule B | 127 € | 201 € | 275 € |
-| Formule C | 448,50 € | 448,50 € | 448,50 € |
+$$\begin{array}{l|ccc}
+\text{Journées de ski} & 2 & 6 & 10\\ \hline
+\text{Formule A} & 73 & 219 & 365\\
+\text{Formule B} & 127 & 201 & 275\\
+\text{Formule C} & 448{,}50 & 448{,}50 & 448{,}50
+\end{array}$$
 
 (Formule A : $36{,}5 \times n$ ; formule B : $90 + 18{,}5 \times n$ ; formule C : montant fixe.)
 
@@ -350,36 +367,24 @@ x &= 5
 
 ### Q3 a)
 #### Solution
-Le graphique page 7 n'est pas lisible dans la source texte ; on donne les critères d'association. La droite **passant par l'origine** représente $h$ (fonction linéaire, formule A) ; la droite **horizontale** à la hauteur 448,5 représente $g$ (formule C) ; la droite **coupant l'axe des ordonnées à 90**, moins pentue que la première, représente $f$ (formule B). On associe (d1), (d2) et (d3) à $f$, $g$ ou $h$ selon ces trois critères lus sur la figure.
+- La droite horizontale $(d_1)$ représente **$g$** (formule C).
+- La droite $(d_2)$ passant par l'origine représente **$h$** (formule A).
+- La droite $(d_3)$ coupant l'axe des ordonnées à 90 représente **$f$** (formule B).
 
 ### Q3 b)
 #### Solution
-Avec un budget de 320 € :
-
-- formule A : $\dfrac{320}{36{,}5} \approx 8{,}8$, donc au plus **8 journées** ($8 \times 36{,}5 = 292$ € ; 9 journées coûteraient 328,50 €) ;
-- formule B : $\dfrac{320 - 90}{18{,}5} \approx 12{,}4$, donc au plus **12 journées** ($90 + 12 \times 18{,}5 = 312$ € ; 13 journées coûteraient 330,50 €) ;
-- formule C : 448,50 € > 320 €, donc **aucune journée**.
+Sur le graphique, l'horizontale d'ordonnée 320 coupe $(d_2)$ entre 8 et 9 journées et $(d_3)$ entre 12 et 13 journées. La droite $(d_1)$ est au-dessus du budget.
 
 $$\boxed{\text{Marin peut skier au maximum 12 journées, en choisissant la formule B}}$$
 
 ### Q3 c)
 #### Solution
-La formule C devient avantageuse lorsque son montant est inférieur ou égal aux autres, c'est-à-dire lorsque $f(x) \geq g(x)$ (la formule A est déjà plus chère que B dès 5 journées et que C dès 13 journées) :
-
-$$\begin{aligned}
-90 + 18{,}5x &\geq 448{,}5\\
-18{,}5x &\geq 358{,}5\\
-x &\geq \frac{358{,}5}{18{,}5}\\
-x &\geq 19{,}4
-\end{aligned}$$
-
-$x$ est un nombre entier de journées : **à partir de 20 journées de ski, la formule C est avantageuse**. Sur le graphique, cela se lit à l'abscisse du point d'intersection de la droite représentant $f$ et de la droite horizontale représentant $g$ (environ 19,4, arrondi à l'entier supérieur).
+La droite $(d_1)$ passe sous $(d_2)$ entre 12 et 13 journées, puis sous $(d_3)$ entre 19 et 20 journées. La formule C est donc la moins chère **à partir de 20 journées de ski**.
 
 ## Bilan
 
-- **Exercice 1** : décomposition en facteurs premiers par divisions successives ; transformations usuelles (symétrie, translation, rotation) à reconnaître sur un pavage, avec points invariants et vecteur de translation ; priorité de la multiplication sur l'addition et réduction en fraction irréductible ; volume de la sphère $V = \frac{4}{3}\pi R^3$ et écriture scientifique ; trigonométrie du triangle rectangle ($\tan = \dfrac{\text{opposé}}{\text{adjacent}}$), périmètre et aire.
+- **Exercice 1** : décomposition en facteurs premiers par divisions successives ; transformations usuelles (symétrie, translation, homothétie) à reconnaître sur un pavage, en suivant les sommets ; priorité de la multiplication sur l'addition et réduction en fraction irréductible ; volume de la boule $V = \frac{4}{3}\pi R^3$ et écriture scientifique ; trigonométrie du triangle rectangle ($\tan = \dfrac{\text{opposé}}{\text{adjacent}}$), périmètre et aire.
 - **Exercice 2** : en situation d'équiprobabilité, $P = \dfrac{\text{cas favorables}}{\text{cas possibles}}$ ; événement impossible de probabilité 0 ; le tableau à double entrée dénombre les 36 issues de deux dés et permet de compter premiers (15 issues), multiples de 4 (9) et scores > 7 (15).
 - **Exercice 3** : traduire un programme de calcul en expression littérale puis la réduire ($7x + 3 - x = 6x + 3$) ; équation produit : un produit est nul si et seulement si un facteur est nul ; résoudre $6x + 3 = 3x$ par transpositions successives.
 - **Exercice 4** : dénivelé = différence d'altitudes ; deux droites perpendiculaires à une même droite sont parallèles ; théorème de Thalès pour en déduire AE puis DE ; théorème de Pythagore pour AB ; $t = \dfrac{d}{v}$ avec conversion des unités (m en km, heures en minutes) ; pente = $\dfrac{\text{dénivelé}}{\text{longueur horizontale}}$.
-- **Exercice 5** : fonction linéaire $x \mapsto ax$ (proportionnalité, droite par l'origine), fonction affine $x \mapsto ax + b$ (ordonnée à l'origine b), fonction constante ; résoudre $h(x) = f(x)$ (égalité des formules A et B) et $f(x) \geq g(x)$ (à partir de quand C est avantageuse) ; comparer les formules pour un budget donné en quotientant puis en prenant l'entier inférieur.
-- **Limites de la source** : figures non lisibles (pavage, Scratch, graphique page 7) — méthodes données et réponses limitées à ce qui est déductible du texte, voir la revue.
+- **Exercice 5** : fonction linéaire $x \mapsto ax$ (proportionnalité, droite par l'origine), fonction affine $x \mapsto ax + b$ (ordonnée à l'origine b), fonction constante ; résoudre $h(x) = f(x)$ (égalité des formules A et B). Pour un budget ou un seuil de prix, lire les intersections sur le graphique et tenir compte du nombre entier de journées.
