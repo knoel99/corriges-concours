@@ -1,0 +1,26 @@
+{
+  "slug": "personnels-de-direction_interne_perdir-interne-2023---sujet-epreuve-ecrite-329922_2023",
+  "epreuve": {
+    "concours": "Personnels de direction",
+    "filiere": "Interne",
+    "matiere": "PerDir interne 2023 - sujet épreuve écrite-329922",
+    "annee": 2023
+  },
+  "questions": 0,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "DeepSeek V4.1 Flash via Fireworks Nexus",
+      "provider": "fireworks (Claude Code)",
+      "effort": "high",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Claude Code à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "fireworks",
+    "model": "DeepSeek V4.1 Flash via Fireworks Nexus"
+  }
+}
