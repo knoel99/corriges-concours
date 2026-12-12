@@ -1,21 +1,21 @@
-# Bac technologique STL — Mathématiques — Métropole — Antilles-Guyane Biotechnologies 2024 · Corrigé
+# Bac technologique STL — Biochimie, Biologie et Biotechnologies — Métropole — Antilles-Guyane 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de spécialité du baccalauréat technologique STL, option **Biochimie, Biologie et Biotechnologies** (BBB), session 2024 (jeudi 20 juin, 3 h, calculatrice autorisée). Le sujet s'appuie sur un scénario unique de **recherche et développement pharmaceutique** : étudier l'intérêt d'un traitement de l'acné fondé sur le **rééquilibrage du microbiote cutané** plutôt que sur la destruction de *Cutibacterium acnes*. Les compétences évaluées sont réparties en six colonnes (analyser 3 pts, calculer 2 pts, interpréter 4 pts, argumenter 5 pts, synthèse 5 pts, communiquer 1 pt), et le barème se répartit sur **vingt questions** (Q1 à Q20).
+Épreuve de spécialité du baccalauréat technologique STL en **Biochimie, Biologie et Biotechnologies** (BBB), session 2024 (jeudi 20 juin, 3 h, calculatrice en mode examen ou sans mémoire autorisée). Le sujet s'appuie sur un scénario unique de **recherche et développement pharmaceutique** : étudier l'intérêt d'un traitement de l'acné fondé sur le **rééquilibrage du microbiote cutané** plutôt que sur la destruction de *Cutibacterium acnes*. Les compétences évaluées sont réparties en six colonnes (analyser 3 pts, calculer 2 pts, interpréter 4 pts, argumenter 5 pts, synthèse 5 pts, communiquer 1 pt), et le barème se répartit sur **vingt questions** (Q1 à Q20).
 
 Le sujet comporte deux parties :
 
-- **Partie I — Questionnement scientifique et technologique** (Q1 à Q19) : 1. mise en évidence de l'apparition de souches de *C. acnes* résistantes à l'érythromycine (antibiogramme, cible de l'antibiotique, mécanisme de résistance) ; 2. répartition des phylotypes de *C. acnes* au sein du microbiote cutané (métagénomique, dysbiose à l'échelle de l'espèce) ; 3. conséquence du déséquilibre du microbiote (inflammation, TLR, interleukine-1, dosage ELISA) ; 4. bilan argumenté.
+- **Partie I — Questionnement scientifique et technologique** (Q1 à Q19) : 1. mise en évidence de l'apparition de souches de *C. acnes* résistantes à l'érythromycine (antibiogramme, cible de l'antibiotique, mécanisme de résistance) ; 2. répartition des phylotypes de *C. acnes* au sein du microbiote cutané (métagénomique, dysbiose à l'échelle des phylotypes) ; 3. conséquence du déséquilibre du microbiote (inflammation, TLR, interleukine-1, dosage ELISA) ; 4. bilan argumenté.
 - **Partie II — Question de synthèse** (Q20) : liens entre dysbiose et pathologie et stratégies thérapeutiques associées, à partir du dossier « microbiotes humains et santé » (document 8 : microbiote intestinal, transplantation de microbiote fécal, microbiote vaginal).
 
-**Notions mobilisées** : exigences de croissance d'une bactérie et milieux de culture, antibiogramme et concentrations critiques, cible moléculaire d'un antibiotique, résistance génétique, structure bactérienne, microbiote et phylotypes, dysbiose, immunité innée (cellules sentinelles, TLR, cytokines), dosage immunologique ELISA, diagnostic déductif à partir de documents. Les questions de calcul sont peu nombreuses (Q2 et Q17) mais comptent double : elles sont traitées intégralement.
-
-**Limite de la source** : le sujet a été extrait en texte ; les documents 4 (électronographie annotée A/B/C), 5 (graphiques métagénomiques), 6 (schéma de formation du bouton d'acné) et 7 (courbe d'étalonnage ELISA), ainsi que les représentations schématiques moléculaires de la Q16, sont des **images sans texte**. Pour ces questions, la méthode complète est donnée et la réponse est établie par ce qui reste déductible des textes (y compris les résultats publiés des sources citées par le sujet) ; les lectures dont la valeur exacte dépend de l'image sont signalées comme telles.
+**Notions mobilisées** : exigences de croissance d'une bactérie et milieux de culture, antibiogramme et diamètres critiques, cible moléculaire d'un antibiotique, résistance génétique, structure bactérienne, microbiote et phylotypes, dysbiose, immunité innée (cellules sentinelles, TLR, cytokines), dosage immunologique ELISA, diagnostic déductif à partir de documents. Les deux questions de calcul (Q2 et Q17) relèvent de la compétence C2, notée sur 2 points au total.
 
 ## Partie I — Questionnement scientifique et technologique
 
@@ -28,7 +28,7 @@ Le sujet comporte deux parties :
 
 Un milieu permet la culture d'une bactérie s'il réunit **les nutriments** qu'elle sait utiliser et **les conditions physico-chimiques** de sa croissance. Le document 1 montre que le milieu SLM remplit ces deux exigences pour *C. acnes*.
 
-**Nutriments.** *C. acnes* est un saprophyte qui dégrade de la matière organique riche en **lipides** et en **glucose**. Le milieu SLM contient précisément ces deux sources de carbone et d'énergie : 50 g·L⁻¹ de lipides et 5 g·L⁻¹ de glucose. Le Tween 80 (15 g·L⁻¹) émulsionne les lipides et les rend accessibles aux enzymes bactériennes. Les autres ingrédients couvrent les besoins généraux : peptone (10 g·L⁻¹), extraits de viande et de levure (10 et 3 g·L⁻¹) apportent acides aminés, vitamines et sels minéraux ; l'amidon soluble (1 g·L⁻¹) et l'acétate de sodium (3 g·L⁻¹) sont des nutriments complémentaires ; le chlorure de sodium (5 g·L⁻¹) assure la pression osmotique ; le chlorhydrate de cystéine (0,5 g·L⁻¹) est un agent réducteur qui abaisse le potentiel d'oxydoréduction, ce qui convient à cette bactérie vivant dans les profondeurs du follicule, pauvres en oxygène. L'agar (12 g·L⁻¹), non métabolisable, sert uniquement de gélifiant pour obtenir un milieu solide sur lequel les colonies sont dénombrables et séparées.
+**Nutriments.** *C. acnes* est un saprophyte qui dégrade de la matière organique riche en **lipides** et en **glucose**. Le milieu SLM contient précisément ces deux sources de carbone et d'énergie : 50 g·L⁻¹ de lipides et 5 g·L⁻¹ de glucose. Le Tween 80 (15 g·L⁻¹) émulsionne les lipides et les rend accessibles aux enzymes bactériennes. Les autres ingrédients couvrent les besoins généraux : peptone (10 g·L⁻¹), extraits de viande et de levure (10 et 3 g·L⁻¹) apportent acides aminés, vitamines et sels minéraux ; le chlorure de sodium (5 g·L⁻¹) assure la pression osmotique ; le chlorhydrate de cystéine (0,5 g·L⁻¹) est un agent réducteur qui abaisse le potentiel d'oxydoréduction, ce qui convient à cette bactérie vivant dans les profondeurs du follicule, pauvres en oxygène. L'agar (12 g·L⁻¹) est le gélifiant du milieu.
 
 **Conditions physico-chimiques.** Le pH final du milieu est de 6,8 (± 0,2), donc compris dans l'intervalle de pH optimal 6,0–7,0 donné par l'énoncé. Le milieu sera incubé à 37 °C (document 1), valeur de l'intervalle de température optimale 30–37 °C.
 
@@ -53,58 +53,49 @@ Le document 1 donne le résultat de la mise en culture de la même souche de *C.
 - **milieu ordinaire : absence de colonie** ;
 - **milieu SLM : présence de colonies**.
 
-L'absence de croissance sur milieu ordinaire montre que ce milieu ne convient pas à *C. acnes* : il ne lui fournit pas les nutriments particuliers qu'elle sait exploiter, en premier lieu les lipides abondants du sébum. La présence de colonies sur milieu SLM montre au contraire que celui-ci réunit toutes les exigences nutritionnelles et physiques de la bactérie (Q1) : la culture y réussit.
+Dans les conditions du document 1, **seul le milieu SLM a permis d'observer des colonies de la souche étudiée**. Ce résultat concorde avec la présence, dans le SLM, de nutriments du sébum utilisables par *C. acnes* (Q1).
 
-**Conclusion** : le milieu SLM, qui mime la composition du sébum, est **nécessaire et suffisant** à la culture de *C. acnes* ; la comparaison des deux milieux valide la spécificité de ce milieu pour cette bactérie et garantit que l'antibiogramme sera réalisé sur un milieu où la souche se développe effectivement.
+La composition du milieu ordinaire n'est pas précisée. La comparaison ne permet donc ni d'attribuer l'écart à un ingrédient particulier, ni d'affirmer que le SLM est indispensable ou spécifique à cette espèce.
 
 #### 1.2. Étude de la sensibilité à l'érythromycine de deux souches de C. acnes
 
 ### Q4
 #### Solution
 
-Un test de sensibilité n'est interprétable que si sa **procédure est validée par un contrôle**. Ici, le document 2 fournit les garanties suivantes :
+Le document 2 indique que le contrôle et l'essai ont été réalisés en parallèle dans les mêmes conditions. Dans les deux cas, le schéma montre des colonies jointives en dehors de la zone d'inhibition.
 
-1. **Conditions identiques pour les deux essais** : les deux milieux SLM (milieu qui convient à la bactérie, cf. Q3) ont été ensemencés en parallèle avec la même technique d'ensemencement en surface, et incubés dans les mêmes conditions (72 h à 37 °C) ; le même disque d'érythromycine est déposé dans les deux cas.
-2. **Un contrôle positif conforme** : le milieu témoin reçoit la souche de référence ATCC 6919, connue pour être **sensible** à l'érythromycine. La zone d'inhibition mesurée autour de son disque vaut 26 mm, valeur supérieure au diamètre correspondant à la concentration critique supérieure, $D_{\text{érythromycine}} = 16$ mm. Le témoin se comporte comme attendu pour une souche sensible : la technique (ensemencement, dépôt du disque, incubation, lecture) est donc **valide**.
-3. **Milieu et temps d'incubation adaptés** : le milieu SLM permet la croissance (Q3) et 72 h à 37 °C couvrent la croissance lente de la bactérie, donc la diffusion effective de l'antibiotique a pu s'observer.
-
-La procédure opératoire est **valide** : le contrôle répond comme une souche sensible doit répondre, et les conditions expérimentales n'introduisent aucune différence entre témoin et essai autre que la souche testée.
+La souche de référence ATCC 6919 est connue pour être **sensible** à l'érythromycine. Le diamètre de sa zone d'inhibition est de 26 mm, au-dessus du diamètre critique $D = 16\ \text{mm}$. Le résultat du contrôle est conforme à celui attendu pour une souche sensible. **La procédure est donc valide pour interpréter l'essai.**
 
 ### Q5
 #### Solution
 
-Pour la souche d'essai, isolée d'un patient atteint d'acné, le diamètre d'inhibition mesuré vaut 7 mm. On le compare aux deux concentrations critiques données :
+Pour la souche d'essai, isolée d'un patient atteint d'acné, le diamètre d'inhibition mesuré vaut 7 mm. On le compare aux deux diamètres critiques du document 2.
 
-$$7 < d_{\text{érythromycine}} = 12\ \text{mm} < D_{\text{érythromycine}} = 16\ \text{mm}$$
+$$7\ \text{mm} < d_{\text{érythromycine}} = 12\ \text{mm} < D_{\text{érythromycine}} = 16\ \text{mm}$$
 
-Le diamètre mesuré est **inférieur au diamètre correspondant à la concentration critique inférieure** : la souche n'est inhibée qu'au voisinage immédiat du disque et des colonies se développent jusqu'à celui-ci (« colonies jointives » du document 2). La souche d'essai est donc **résistante à l'érythromycine**, alors que la souche de référence, testée dans les mêmes conditions, est sensible (26 mm).
+Le diamètre mesuré est **inférieur au seuil de 12 mm**. Le schéma montre une étroite zone d'inhibition autour du disque. La souche d'essai est donc **résistante à l'érythromycine**, alors que la souche de référence, testée dans les mêmes conditions, est sensible (26 mm).
 
-**Conclusion** : ce résultat met en évidence l'apparition de souches de *C. acnes* **résistantes** à l'érythromycine parmi les souches cliniques, ce qui remet en cause l'efficacité du traitement antibiotique usuel de l'acné — première étape de la démarche du service R&D.
+Ce résultat établit la présence d'une souche résistante dans le prélèvement. Il ne permet pas de savoir quand cette résistance est apparue ni si sa fréquence a augmenté.
 
 #### 1.3. Cible de l'érythromycine et mécanisme de résistance
 
 ### Q6
 #### Solution
 
-D'après le document 3, les macrolides « se lient à la sous-unité 50 S du ribosome des microorganismes sensibles, ce qui bloque son activité de synthèse ». Le ribosome est l'organite moléculaire de la **traduction**, c'est-à-dire de la **synthèse des protéines** à partir de l'ARN messager.
+D'après le document 3, les macrolides « se lient à la sous-unité 50 S du ribosome des microorganismes sensibles, ce qui bloque son activité de synthèse ». Le ribosome assure la **traduction**, c'est-à-dire la **synthèse des protéines** à partir de l'ARN messager.
 
 $$\boxed{\text{La fonction métabolique bloquée est la synthèse des protéines (traduction).}}$$
 
-L'érythromycine se fixe sur la sous-unité 50 S du ribosome bactérien et empêche l'élongation de la chaîne peptidique : la bactérie ne peut plus fabriquer ses protéines et ne peut plus se multiplier ni se maintenir.
+L'érythromycine se fixe sur la sous-unité 50 S du ribosome bactérien et empêche l'élongation de la chaîne peptidique. Elle freine ainsi la multiplication des bactéries sensibles.
 
 ### Q7
 #### Solution
 
-Le document 3 classe, pour les macrolides, deux mécanismes de résistance : une **modification génétique entraînant une modification de la cible** de l'antibiotique, et la production d'une protéine d'efflux qui rejette l'antibiotique hors de la cellule. La résistance cherchée ici est d'origine **génétique**, donc le mécanisme à expliquer est le premier.
+Le document 3 mentionne une modification génétique qui affecte la cible de l'antibiotique. Par exemple, une **mutation spontanée** peut modifier la structure de la cible ribosomique de l'érythromycine (Q6). Si l'antibiotique se fixe alors moins bien, il inhibe moins la synthèse des protéines. La bactérie peut ainsi devenir résistante et transmettre ce caractère à sa descendance.
 
-Le raisonnement complet est le suivant :
+Le document évoque aussi la production d'une protéine qui expulse l'antibiotique. Ce mécanisme peut lui aussi avoir une origine génétique, par exemple l'acquisition d'un gène de résistance. L'antibiogramme de la Q5 ne permet pas de déterminer le mécanisme en cause chez la souche étudiée.
 
-1. **Événement génétique** : une mutation spontanée d'un gène de *C. acnes* (ou l'acquisition d'un gène de résistance par transfert horizontal de matériel génétique entre bactéries, par plasmide ou transposon) modifie la séquence du gène codant la cible de l'érythromycine — l'ARN ribosomique de la sous-unité 50 S.
-2. **Modification moléculaire de la cible** : la modification génétique entraîne une modification structurale du site de fixation de l'érythromycine sur le ribosome (par exemple par méthylation de l'ARNr 23 S).
-3. **Conséquence phénotypique** : l'érythromycine ne se fixe plus sur sa cible ; la synthèse des protéines redevient fonctionnelle en présence de l'antibiotique.
-4. **Sélection** : sous la pression de sélection exercée par les traitements prolongés à l'érythromycine (traitement de longue durée évoqué dans le contexte du sujet), seules les bactéries porteuses de la modification survivent et se multiplient : la souche résistante se développe et devient majoritaire.
-
-$$\boxed{\text{Une modification génétique (mutation ou transfert de gène) modifie la cible ribosomique de l'antibiotique, qui ne se fixe plus ; la pression de sélection du traitement fait émerger la souche résistante.}}$$
+**L'acquisition de la résistance et la sélection sont deux phénomènes distincts.** Le traitement peut favoriser les bactéries déjà résistantes, dont la proportion augmente alors dans la population.
 
 ### 2. Étude de la répartition de C. acnes au sein du microbiote cutané
 
@@ -113,56 +104,53 @@ Le document 4 est une électronographie en transmission de *C. acnes* ; le docum
 ### Q8
 #### Solution
 
-L'électronographie du document 4 est une **image** de la source (non reproductible en texte) ; la légende exacte s'obtient en reportant sur la copie les lettres A, B et C en face des repères du document. Les structures attendues sur une coupe d'un **bacille Gram positif** comme *C. acnes*, et qu'il faut donc savoir associer aux trois repères, sont :
+Sur l'électronographie du document 4, les flèches désignent les structures suivantes.
 
-- la **paroi bactérienne**, épaisse et riche en **peptidoglycane** — c'est la couche la plus externe dense ; c'est elle qui est reconnue par les récepteurs TLR des macrophages (partie 3 du sujet) et qui constitue la cible de la résistance décrite en Q7 ;
-- la **membrane plasmique** (membrane cytoplasmique), plus fine, située immédiatement sous la paroi, délimitant le cytoplasme ;
-- le **cytoplasme** avec le **nucléoïde** (ADN chromosomique non entouré d'une enveloppe) et les ribosomes, éventuellement des inclusions de réserve lipidique.
-
-La démarche attendue : reconnaître ces trois structures sur l'image (paroi externe épaisse, membrane interne fine, matériel nucléaire en zone centrale peu dense) et noter pour chaque lettre la structure correspondante. La correspondance exacte des lettres dépend de l'image du sujet, ce qui est signalé en limites ; la réponse attendue porte sur l'identification de ces structures bactériennes et sur leur organisation caractéristique d'un Gram positif.
+- **A — Paroi bactérienne**. Cette couche épaisse, riche en peptidoglycane, entoure le bacille à Gram positif.
+- **B — Nucléoïde**. La flèche vise la région centrale plus claire du cytoplasme qui contient le chromosome bactérien (ADN).
+- **C — Membrane plasmique**. Ce fin liseré délimite le cytoplasme juste sous la paroi.
 
 ### Q9
 #### Solution
 
-Le document 5 compare la **diversité des espèces bactériennes** du microbiote cutané d'une peau saine et d'une peau acnéique (graphique issu de Miquel Rozas et al., 2021, cité par le sujet — image de la source). L'interprétation s'appuie sur les principes de la métagénomique rappelés par l'énoncé : elle identifie les espèces présentes et leur abondance relative sans culture.
+Le premier graphique du document 5 donne l'abondance relative moyenne de *C. acnes* parmi les bactéries du microbiote cutané. Elle est d'environ **48 % chez les sujets sans acné et 47 % chez les sujets présentant de l'acné**. Les autres espèces représentent donc ensemble environ 52 % et 53 % respectivement.
 
-Le résultat attendu, celui qui structure toute la suite du sujet, est :
-
-- chez le **sujet ne présentant pas d'acné**, le microbiote cutané présente une **diversité d'espèces bactériennes élevée** : plusieurs genres coexistent, aucun ne domine excessivement ;
-- chez le **sujet présentant de l'acné**, cette diversité est **réduite** : le nombre d'espèces représentées diminue et la composition du microbiote se concentre sur un petit nombre d'entre elles, au premier rang desquelles *Cutibacterium acnes*, espèce majoritaire de la peau acnéique (donnée du contexte du sujet).
-
-**Interprétation** : la peau acnéique présente une **perte de diversité bactérienne** — un appauvrissement du microbiote au profit de *C. acnes*. Cette rupture de l'équilibre habituel de l'écosystème cutané est la signature d'un **déséquilibre du microbiote** (dysbiose), ce que la question suivante précise à l'échelle de l'espèce.
+La part de *C. acnes* est **très proche dans les deux groupes**. Le graphique ne montre pas d'augmentation de cette part avec l'acné. Les autres espèces étant regroupées, il ne permet pas de comparer leur nombre ni de conclure à une perte de diversité bactérienne.
 
 ### Q10
 #### Solution
 
-Le second graphique du document 5 (issu de Brigitte Dréno et al., 2020, cité par le sujet) donne la répartition des **phylotypes de *C. acnes*** (sous-groupes au sein de l'espèce, définis par leur séquence nucléotidique) chez des sujets sains et chez des sujets acnéiques — image de la source. La comparaison attendue, conforme aux résultats publiés de cette étude, est la suivante :
+Les deux diagrammes circulaires du document 5 montrent la répartition des phylotypes **au sein de l'espèce *C. acnes***.
 
-- chez les **sujets ne présentant pas d'acné**, les phylotypes **IA2** et **II** sont les plus représentés ; le phylotype IA1 y est peu abondant ;
-- chez les **sujets présentant de l'acné**, la répartition est inversée : le phylotype **IA1 devient majoritaire**, aux dépens des phylotypes IA2 et II qui reculent.
+$$
+\begin{array}{c|cc}
+\text{Phylotype} & \text{Sans acné} & \text{Avec acné} \\
+\hline
+\mathrm{IA1} & 0\,\% & 6\,\% \\
+\mathrm{IA2} & 33\,\% & 8\,\% \\
+\mathrm{IB}  & 17\,\% & 0\,\% \\
+\mathrm{IC}  & 42\,\% & 71\,\% \\
+\mathrm{II}  & 8\,\% & 15\,\%
+\end{array}
+$$
 
-$$\boxed{\text{La proportion des phylotypes change radicalement : IA1, minoritaire sur peau saine, devient dominant sur peau acnéique.}}$$
+**IC est le phylotype le plus représenté dans les deux groupes.** Sa part augmente de 29 points et dépasse la moitié chez les sujets acnéiques. Les parts des phylotypes II et IA1 augmentent aussi, mais IA1 reste minoritaire. Celles d'IA2 et d'IB diminuent.
 
 Le changement ne porte donc pas sur la présence de l'espèce *C. acnes* (présente dans les deux cas) mais sur **les sous-groupes qui la composent** : la répartition des phylotypes est un marqueur plus fin que la seule abondance de l'espèce.
 
 ### Q11
 #### Solution
 
-Argumenter l'existence d'un déséquilibre du microbiote cutané chez un sujet acnéique, c'est montrer que **deux caractéristiques de son microbiote s'écartent de l'état de référence** observé chez le sujet sain :
+La part globale de *C. acnes* est comparable dans les deux groupes (Q9). En revanche, chez les sujets présentant de l'acné, le phylotype IC représente à lui seul 71 % des *C. acnes*, contre 42 % chez les sujets sans acné. Dans le même temps, la part cumulée d'IA2 et d'IB passe de 50 % à 8 % (Q10).
 
-1. **Déséquilibre inter-espèces** (Q9) : la diversité bactérienne du microbiote cutané est réduite chez le sujet acnéique ; l'écosystème s'appauvrit et *C. acnes* devient l'espèce dominante, ce qui rompt l'équilibre des populations habituelles.
-2. **Déséquilibre intra-espèce** (Q10) : au sein même de l'espèce *C. acnes*, les proportions des phylotypes sont bouleversées — le phylotype IA1, peu abondant chez le sujet sain, devient majoritaire chez le sujet acnéique.
-
-Ces deux modifications concomitantes, observées systématiquement entre peaux saines et peaux acnéiques, constituent un **déséquilibre du microbiote cutané** : la composition du microbiote du sujet acnéique ne correspond plus à l'état d'équilibre associé à une peau saine. C'est l'argument qui justifie le terme de **dysbiose** et qui fonde la stratégie de traitement visant à **rééquilibrer** le microbiote plutôt qu'à détruire la bactérie.
+Cette répartition beaucoup moins équilibrée entre les phylotypes de *C. acnes* met en évidence une **dysbiose au sein de l'espèce**. Elle peut passer inaperçue si l'on considère seulement l'abondance relative de l'espèce dans le microbiote.
 
 ### Q12
 #### Solution
 
-Dans le contexte de l'acné, la notion classique de dysbiose (déséquilibre quantitatif d'un microbiote entre espèces) ne suffit plus : l'espèce *C. acnes* reste majoritaire et présente dans les deux situations. Ce qui change, c'est la **composition en phylotypes au sein de l'espèce**.
+Dans le contexte de l'acné, la part globale de *C. acnes* varie peu entre les deux groupes (Q9). Ce qui change, c'est la **composition en phylotypes au sein de l'espèce** (Q10).
 
-$$\boxed{\text{Nouvelle définition : dans le contexte de l'acné, la dysbiose est un déséquilibre de la composition en phylotypes de l'espèce } C. \textit{acnes}, caractérisé par la surabondance de phylotypes pro-inflammatoires (IA1) au sein du microbiote cutané.}}$$
-
-Autrement dit, la dysbiose doit être comprise **à l'échelle de l'espèce** : c'est le déplacement des proportions relatives des sous-groupes de *C. acnes*, et non la seule variation de l'abondance des espèces, qui définit l'état dysbiotique associé à l'acné.
+**La dysbiose cutanée associée à l'acné est un déséquilibre des proportions relatives des phylotypes de *C. acnes* par rapport à celles observées sur une peau sans acné.**
 
 ### 3. Étude de la conséquence du déséquilibre du microbiote cutané
 
@@ -179,26 +167,26 @@ Le schéma attendu met en scène l'information donnée par l'énoncé : le **pep
    │  paroi : PEPTIDOGLYCANE ──────┼── fixation ────┤─ TLR (récepteur membranaire) │
    │  membrane plasmique           │  moléculaire   │        │                     │
    │  cytoplasme (ADN, ribosomes)  │  (interaction  │        ▼                     │
-   └───────────────────────────────┘   spécifique    │  transduction intracellulaire│
-                                      entre les deux │        ▼                     │
-                                      molécules)     │  sécrétion d'INTERLEUKINES   │
-                                                     │  pro-inflammatoires          │
-                                                     └──────────────────────────────┘
+   └───────────────────────────────┘   spécifique   │  transduction intracellulaire│
+                                     entre les deux │        ▼                     │
+                                     molécules)     │  sécrétion d'INTERLEUKINES   │
+                                                    │  pro-inflammatoires          │
+                                                    └──────────────────────────────┘
 ```
 
-Annotations indispensables : **peptidoglycane** (paroi de *C. acnes*, molécule du non-soi) ; **TLR** (récepteur membranaire du macrophage, reconnaissance du non-soi) ; interaction moléculaire de reconnaissance entre les deux ; **interleukines pro-inflammatoires** libérées par le macrophage en réponse. La légende indique que la réaction inflammatoire en résulte (apparition de la lésion cutanée).
+Le contact entre le peptidoglycane de la paroi bactérienne et le TLR de la membrane du macrophage déclenche la réponse de cette cellule sentinelle. Les interleukines libérées contribuent à l'inflammation locale.
 
 ### Q14
 #### Solution
 
-Le document 6 (schéma de la source, image) présente les étapes de formation du bouton d'acné ; la démonstration attendue relie les étapes du schéma aux signes de l'inflammation :
+Le document 6 présente les étapes de formation du bouton d'acné.
 
 1. **Hyperproduction de sébum** par les glandes sébacées (hypersécrétion liée à l'acné) et obstruction du follicule pilo-sébacé : le sébum s'accumule dans le canal folliculaire.
-2. **Prolifération de *C. acnes*** dans ce milieu riche en lipides : la bactérie, dont le milieu SLM a montré qu'elle exploite le sébum (Q1 et Q3), se multiplie dans le follicule obstrué.
+2. **Prolifération de *C. acnes*** dans le follicule obstrué, au niveau du comédon.
 3. **Reconnaissance du peptidoglycane bactérien par les TLR des macrophages** (Q13) : les cellules sentinelles sont activées et libèrent des **interleukines pro-inflammatoires**.
-4. **Réaction inflammatoire locale** : les interleukines provoquent une vasodilatation et une attraction des cellules immunitaires vers le follicule — d'où les signes visibles du bouton : **rougeur (érythème), gonflement (œdème)** lié à l'afflux de liquide et de cellules dans le tissu, et sensibilité douloureuse.
+4. **Réaction inflammatoire locale**. À l'étape 3, le document signale une **rougeur** et un **œdème** (gonflement) autour du follicule. L'œdème reste visible à l'étape 4.
 
-Le bouton d'acné réunit ainsi les manifestations caractéristiques d'une réaction inflammatoire — rougeur, gonflement, chaleur et douleur, provoquées par l'afflux sanguin et l'infiltration cellulaire déclenchés par les interleukines libérées à la suite de la reconnaissance de *C. acnes* : **le bouton d'acné est bien associé à une réaction inflammatoire.**
+Ces deux signes, associés à la sécrétion d'interleukine-1 par les macrophages, montrent que **le bouton d'acné est bien associé à une réaction inflammatoire.**
 
 ### Q15
 #### Solution
@@ -207,73 +195,83 @@ Les interleukines (et notamment l'interleukine-1) sont des **cytokines** : des m
 
 1. Les macrophages activés par la reconnaissance de *C. acnes* (via TLR) **sécrètent de l'interleukine-1** dans le milieu extracellulaire du follicule.
 2. L'interleukine-1 diffuse et **se fixe sur les récepteurs spécifiques** présents sur les cellules de la zone inflammatoire : cellules endothéliales des vaisseaux, kératinocytes, autres cellules immunitaires.
-3. Cette fixation déclenche dans ces cellules des réponses qui **amplifient et entretiennent l'inflammation** : vasodilatation et perméabilisation des vaisseaux (œdème, rougeur), expression de molécules d'adhérence facilitant le passage des cellules immunitaires (neutrophiles, monocytes) du sang vers le tissu, et **sécrétion d'autres cytokines pro-inflammatoires** par les cellules recrutées.
+3. Cette fixation déclenche des réponses qui **amplifient et entretiennent l'inflammation**. L'interleukine-1 favorise la vasodilatation (document 6). L'afflux sanguin explique la **rougeur**. L'augmentation de la perméabilité des vaisseaux permet à du liquide de passer dans le tissu, d'où l'**œdème**. Des cellules immunitaires quittent aussi le sang et rejoignent le foyer inflammatoire.
 
-Il s'agit d'une **boucle d'amplification** : les cytokines libérées activent de nouvelles cellules, qui sécrètent à leur tour des interleukines, ce qui entretient la réaction inflammatoire au niveau du bouton d'acné tant que le stimulus (la bactérie) est présent.
+Les cellules recrutées peuvent à leur tour libérer des cytokines pro-inflammatoires. Cette **boucle d'amplification** peut entretenir l'inflammation locale.
 
 #### 3.2. Déséquilibre du microbiote cutané comme facteur aggravant l'inflammation
 
 ### Q16
 #### Solution
 
-Le dosage ELISA du document 7 est un **sandwich immunologique** : l'interleukine-1 est prise en sandwich entre deux anticorps spécifiques. L'édifice moléculaire obtenu **avant l'ajout du substrat** (c'est-à-dire à l'issue des étapes 1 à 6 du protocole, après dépôt de l'échantillon, incubation, lavages et dépôt de l'anticorps de détection) est, de haut en bas :
+Le dosage ELISA du document 7 est un **sandwich immunologique**. Avant l'ajout du substrat, à la fin de l'étape 6, l'interleukine-1 est liée à deux anticorps spécifiques.
 
 ```text
-        anticorps de détection (spécifique de l'interleukine-1)
-                couplé à l'enzyme E                ○E
-                            │
-                   ┌────────┴────────┐
-                   │  interleukine-1 │   (antigène dosé)
-                   └────────┬────────┘
-                            │
-        anticorps de capture (spécifique de l'interleukine-1)
-                            │
-══════════════════ fond du puits (adsorbé) ══════════════════
+               ( E )       Enzyme liée à l'anticorps de détection
+                 │
+                ╱ ╲        Anticorps de détection anti-interleukine-1
+               ╱   ╲
+              ◆            Interleukine-1
+         ╲   ╱
+          ╲ ╱              Anticorps de capture anti-interleukine-1
+           │
+───────────┴────────────   Support de la plaque (fond du puits)
 ```
 
-De bas en haut : l'**anticorps de capture** est fixé par adsorption au fond du puits ; il a immobilisé l'**interleukine-1** contenue dans l'échantillon ; l'**anticorps de détection**, spécifique d'un autre épitope de l'interleukine-1 et **couplé à l'enzyme (E)**, est fixé sur l'antigène. Les trois lavages ont éliminé tout ce qui n'est pas retenu dans ce complexe. C'est l'enzyme E de cet édifice qui transformera ensuite le substrat chromogène en produit coloré, dosé par absorbance à 450 nm. (Les représentations schématiques moléculaires du sujet sont des images de la source ; la structure logique de l'édifice — anticorps de capture / antigène / anticorps de détection-enzyme, un complexe par molécule d'interleukine-1 dosée — est celle qui est attendue.)
+De bas en haut : l'**anticorps de capture** est fixé par adsorption au fond du puits ; il a immobilisé l'**interleukine-1** contenue dans l'échantillon ; l'**anticorps de détection**, spécifique d'un autre épitope de l'interleukine-1 et **couplé à l'enzyme (E)**, est fixé sur l'antigène. Les lavages éliminent les molécules non fixées. C'est l'enzyme E de cet édifice qui transformera ensuite le substrat chromogène en produit coloré, dosé par absorbance à 450 nm.
 
 ### Q17
 #### Solution
 
-La méthode du dosage repose sur la **courbe d'étalonnage** (document 7, image de la source) :
+D'après la droite d'étalonnage du document 7, l'absorbance $A$ à 450 nm et la concentration en masse $C$ d'interleukine-1, exprimée en $\mathrm{pg\cdot mL^{-1}}$, vérifient la relation
 
-1. La solution d'essai « phylotype IA1 » a donné une absorbance $A_{450\ \text{nm}} = 0{,}349$.
-2. On projette cette valeur sur l'axe des ordonnées de la courbe d'étalonnage (absorbance en fonction de la concentration en masse d'interleukine-1), on rejoint la droite d'étalonnage, puis on abaisse la perpendiculaire vers l'axe des abscisses.
-3. La concentration lue à l'intersection est la concentration en masse recherchée.
+$$A = 0{,}0036\,C + 0{,}0536.$$
 
-$$C_{\text{IA1}} = \text{concentration lue sur la courbe d'étalonnage pour } A = 0{,}349$$
+Pour l'essai avec le phylotype IA1, $A = 0{,}349$. On obtient donc
 
-La courbe d'étalonnage étant une **image** de la source, la valeur numérique exacte dépend de cette lecture ; elle doit être supérieure aux concentrations obtenues pour les phylotypes IA2 (40 pg·mL⁻¹) et II (30 pg·mL⁻¹) — c'est précisément la hiérarchie que la question suivante exploite. La limite est signalée dans la revue du corrigé. Le résultat s'exprime en **pg·mL⁻¹**, unité de l'axe de la courbe.
+$$
+\begin{aligned}
+C &= \frac{A-0{,}0536}{0{,}0036} \\
+  &= \frac{0{,}349-0{,}0536}{0{,}0036} \\
+  &\approx 82{,}06.
+\end{aligned}
+$$
+
+La concentration en masse d'interleukine-1 est donc d'environ **82 pg·mL⁻¹**.
 
 ### Q18
 #### Solution
 
 Deux arguments, l'un de composition du microbiote, l'autre de pouvoir pro-inflammatoire, désignent le phylotype IA1 comme cible privilégiée d'un traitement ciblé :
 
-1. **Le phylotype IA1 est celui qui est associé à l'acné** : d'après l'étude métagénomique du document 5 (Q10), il est minoritaire chez les sujets sains et devient **majoritaire chez les sujets présentant de l'acné**. Cibler IA1, c'est cibler le sous-groupe dont la surabondance définit la dysbiose acnéique, sans viser les phylotypes IA2 et II qui composent l'espèce en peau saine.
-2. **Le phylotype IA1 est le plus pro-inflammatoire** : le dosage ELISA (Q17 et tableau du document 7) montre que sa présence induit la réponse la plus forte des cellules sentinelle — la concentration en masse d'interleukine-1 mesurée pour IA1 dépasse celles obtenues pour IA2 (40 pg·mL⁻¹) et II (30 pg·mL⁻¹). IA1 est donc le sous-groupe qui **active le plus fortement le système immunitaire inné** et provoque la réaction inflammatoire responsable du bouton d'acné.
+1. **Répartition associée à l'acné.** Le document 5 indique 6 % d'IA1 parmi les *C. acnes* chez les sujets présentant de l'acné, contre 0 % chez les sujets sans acné. Dans cette étude, IA1 n'est donc détecté que dans le groupe présentant de l'acné, même s'il reste minoritaire.
+2. **Réponse inflammatoire plus forte dans le modèle étudié.** La concentration d'interleukine-1 atteint environ 82 pg·mL⁻¹ en présence d'IA1 (Q17), contre 40 pg·mL⁻¹ avec IA2 et 30 pg·mL⁻¹ avec II (document 7). Parmi les trois phylotypes testés, IA1 est donc associé à la plus forte sécrétion de cette cytokine pro-inflammatoire.
 
-Cibler le phylotype IA1 revient ainsi à s'attaquer à la fois au marqueur de la dysbiose et à son principal agent aggravant l'inflammation, tout en épargnant les phylotypes compatibles avec un microbiote équilibré — ce qui illustre l'intérêt du rééquilibrage du microbiote plutôt que de la destruction de l'espèce entière.
+Ces résultats justifient d'étudier un traitement ciblant IA1, qui pourrait épargner les autres phylotypes. Ils ne permettent pas de classer IA1 par rapport à IC, le phylotype majoritaire, pour lequel le document 7 ne donne aucun dosage.
 
 ### 4. Bilan
 
 ### Q19
 #### Solution
 
-**Intérêt du traitement antibiotique.** L'érythromycine cible la sous-unité 50 S du ribosome bactérien et bloque la synthèse des protéines de *C. acnes* (Q6) : en détruisant la bactérie, elle supprime le stimulus inflammatoire au cœur de la pathologie, et elle a été très utilisée contre l'acné dès 1952 (document 3) — le traitement antibiotique est donc efficace sur l'agent causal.
+**Intérêt du traitement antibiotique.** L'érythromycine cible la sous-unité 50 S du ribosome bactérien et bloque la synthèse des protéines de *C. acnes* (Q6). Elle limite ainsi la multiplication des souches sensibles et peut réduire la stimulation des macrophages et l'inflammation.
 
-**Limite du traitement antibiotique.** Son usage prolongé exerce une pression de sélection : des souches résistantes apparaissent par modification génétique de la cible ribosomique (Q7) et se multiplient. L'antibiogramme le démontre (Q5) : une souche clinique de *C. acnes* est désormais résistante à l'érythromycine, et les études citées par le document 3 montrent une augmentation du nombre de souches résistantes. De plus, l'antibiotique détruit *C. acnes* sans distinction de phylotypes, ce qui appauvrit le microbiote au lieu de le rééquilibrer.
+**Limite du traitement antibiotique.** Son usage prolongé peut sélectionner des bactéries résistantes (Q7) et réduire l'efficacité du traitement. L'antibiogramme met en évidence une souche clinique résistante (Q5). Les études citées dans le document 3 signalent une augmentation du nombre de souches résistantes.
 
 **Éléments d'explication de l'apparition d'un état inflammatoire lors du développement de l'acné**, à rassembler sous forme de chaîne causale :
 
 1. L'acné s'accompagne d'une **hypersécrétion de sébum** par les glandes sébacées ; le follicule pilo-sébacé est obstrué et le sébum s'accumule.
-2. **C. acnes prolifère** dans ce milieu riche en lipides ; chez le sujet acnéique, la dysbiose s'installe : diversité bactérienne réduite (Q9) et **surabondance du phylotype IA1** (Q10), le plus pro-inflammatoire.
+2. ***C. acnes* prolifère localement** dans le comédon (document 6). À l'échelle du microbiote cutané, l'abondance relative de l'espèce est comparable entre les deux groupes. La **dysbiose** concerne les phylotypes, avec une prédominance accrue d'IC et la présence d'IA1 chez les sujets acnéiques (Q9–Q12).
 3. Le **peptidoglycane** de la paroi de *C. acnes* est reconnu par les **TLR des macrophages**, cellules sentinelles de l'immunité innée (Q13).
-4. Les macrophages activés **libèrent des interleukines pro-inflammatoires** (interleukine-1), dont la production est maximale pour le phylotype IA1 (Q17–Q18).
+4. Les macrophages activés **libèrent des interleukines pro-inflammatoires**, notamment l'interleukine-1 (IL-1). Dans le modèle étudié, IA1 induit une sécrétion d'interleukine-1 plus forte que celle mesurée avec IA2 ou II (Q17–Q18). Sa présence pourrait donc aggraver l'inflammation.
 5. Les interleukines déclenchent et amplifient la réaction inflammatoire locale (Q15) : vasodilatation, afflux de cellules immunitaires, rougeur et gonflement — **le bouton d'acné** (Q14).
 
-$$\boxed{\text{Hypersécrétion de sébum} \to \text{prolifération de } C. \textit{acnes} \text{ (dysbiose, phylotype IA1)} \to \text{reconnaissance par TLR} \to \text{interleukines} \to \text{inflammation.}}$$
+$$
+\boxed{\begin{aligned}
+&\text{Excès de sébum} \to \text{comédon} \to \text{prolifération locale de } \textit{C. acnes} \\
+&\quad \to \text{activation des macrophages} \to \text{libération d'IL-1} \to \text{inflammation}
+\end{aligned}}
+$$
 
 ## Partie II — Question de synthèse
 
@@ -282,29 +280,28 @@ $$\boxed{\text{Hypersécrétion de sébum} \to \text{prolifération de } C. \tex
 
 **Dysbiose et pathologie : des liens désormais établis dans de nombreux microbiotes.**
 
-Le dossier du document 8 montre que le concept forgé pour l'acné — une pathologie liée à un déséquilibre du microbiote — s'applique à d'autres organes, et que le sens du lien entre dysbiose et maladie est plus riche qu'une simple cause unique.
+Le document 8 met en relation, pour différents organes, un déséquilibre du microbiote et des troubles de santé. Le sens de cette relation peut varier selon la situation.
 
-**Le microbiote intestinal** (extrait 1, Inserm, 2021) est devenu central pour la recherche médicale : il constitue probablement un **biomarqueur** qui reflète différents états de santé. Le lien avec la pathologie est **bidirectionnel** : certaines maladies sont secondaires à une dysbiose, mais la dysbiose peut elle-même être causée par des événements de santé — l'extrait 2 en donne la démonstration clinique, où des traitements antibiotiques répétés ont fragilisé le microbiote intestinal de Benjamin et permis l'installation opportuniste de *Clostridioides difficile*, bactérie toxinogène responsable de diarrhées sévères. Le microbiote intestinal n'est d'ailleurs pas seulement bactérien (champignons, virus), et les interactions entre microbiotes de différents organes (bouche, fosses nasales, intestin, peau) sont un champ d'exploration récent.
+**Le microbiote intestinal** (extrait 1, Inserm, 2021) est devenu central pour la recherche médicale : il constitue probablement un **biomarqueur** qui reflète différents états de santé. Le lien avec la pathologie peut être **bidirectionnel** : certaines maladies sont secondaires à une dysbiose, mais la dysbiose peut elle-même être causée par des événements de santé. Dans le cas décrit par l'extrait 2, des traitements antibiotiques répétés ont fragilisé le microbiote intestinal de Benjamin et permis l'installation opportuniste de *Clostridioides difficile*, bactérie toxinogène responsable de diarrhées sévères. Le microbiote intestinal n'est d'ailleurs pas seulement bactérien (champignons, virus), et les interactions entre microbiotes de différents organes (bouche, fosses nasales, intestin, peau) sont un champ d'exploration récent.
 
-**Le microbiote vaginal** (extrait 3, 2023) illustre le lien direct entre composition et protection : les bactéries lactiques (*Lactobacillus*) maintiennent un pH acide (3,8–4,5) qui empêche la prolifération de pathogènes comme *Gardnerella vaginalis* et limite *Candida albicans*, et produisent des substances immunomodulatrices (cytokines, défensines). Sa dysbiose entraîne des pathologies : infections vaginales et déséquilibres associés.
+**Le microbiote vaginal** (extrait 3, 2023) illustre le lien entre composition et protection. Les bactéries lactiques du genre *Lactobacillus* produisent notamment de l'acide lactique et contribuent au maintien d'un pH acide (3,8 à 4,5). Cette acidité freine la prolifération de *Gardnerella vaginalis* et limite la croissance de *Candida albicans*. Le microbiote participe aussi aux défenses locales. Un déséquilibre peut donc favoriser des infections vaginales.
 
 Dans les trois cas — acné (partie I), intestin, vagin —, le schéma est le même : **un microbiote équilibré participe à la santé, et sa dysbiose est associée à une pathologie** ; la nature du lien (cause, conséquence, ou les deux) doit être établie pour chaque situation, comme le souligne l'extrait 1 sur les relations bidirectionnelles.
 
-**Stratégies thérapeutiques associées.** Le dossier fait apparaître trois niveaux de stratégie :
+**Stratégies thérapeutiques associées.** Les exemples du dossier illustrent deux objectifs complémentaires, limiter la prolifération de certaines bactéries et rétablir un microbiote protecteur.
 
-1. **Détruire l'agent pathogène : les antibiotiques.** C'est la stratégie classique, illustrée par le traitement de l'acné (partie I) et par le traitement antibiotique préalable à la transplantation de Benjamin. Ses limites sont doublement documentées : émergence de résistances (souches de *C. acnes* résistantes à l'érythromycine ; *C. difficile* multirésistante résistant à deux cures) et destruction du microbiote lui-même, qui fragilise l'organisme.
-2. **Restaurer l'équilibre du microbiote : la transplantation de microbiote fécal (TMF)** (extrait 2). L'injection de selles filtrées d'un donneur sain (100 mL) a rétabli l'équilibre bactérien de l'intestin du receveur et fait disparaître les symptômes en deux semaines, là où les antibiotiques avaient échoué : c'est le traitement du rééquilibrage, appliqué à l'intestin.
-3. **Restaurer ou soutenir le microbiote protecteur** (extrait 3) : pour le microbiote vaginal, un traitement approprié visant à restaurer l'équilibre (maintien des bactéries lactiques et du pH acide) prévient les infections ; c'est la même logique que celle proposée pour l'acné dans le contexte du sujet (partie I), où le service R&D développe un traitement qui cible le rééquilibrage du microbiote cutané plutôt que la destruction de *C. acnes* — avec la nuance apportée par la partie 2 du sujet qu'il faut viser les bons phylotypes (limiter IA1, préserver IA2 et II).
+1. **Limiter la multiplication des bactéries sensibles par les antibiotiques.** C'est la stratégie classique illustrée par le traitement de l'acné (partie I). Son efficacité est limitée par les résistances. Dans le cas intestinal de l'extrait 2, des traitements répétés ont fragilisé le microbiote, puis deux cures supplémentaires n'ont pas suffi à éliminer *C. difficile*, multirésistante.
+2. **Restaurer l'équilibre du microbiote intestinal par transplantation de microbiote fécal (TMF)** (extrait 2). Chez le patient décrit, le microbiote d'un donneur sain a permis de rétablir l'équilibre bactérien et de prévenir les récidives. Les symptômes avaient disparu deux semaines après la transplantation.
+3. **Restaurer ou soutenir le microbiote protecteur.** Pour le microbiote vaginal, le rétablissement d'un équilibre favorable aux bactéries lactiques peut aider à prévenir les infections (extrait 3). Dans l'acné, une piste à l'étude consiste à cibler le phylotype IA1 pour limiter la réponse inflammatoire tout en préservant les autres phylotypes de *C. acnes* (Q18).
 
-$$\boxed{\text{Dysbiose et pathologie sont liées dans de nombreux microbiotes (peau, intestin, vagin) ; face aux limites de l'antibiothérapie, les stratégies actuelles visent à restaurer l'équilibre du microbiote plutôt qu'à détruire ses composants.}}$$
+**Une dysbiose peut favoriser une pathologie ou en être la conséquence. Selon le cas, la restauration du microbiote peut compléter les traitements dirigés contre les agents responsables de la maladie.**
 
 ## Bilan
 
 - **Un sujet de biotechnologies en trois étapes** : caractériser une bactérie (milieu SLM, antibiogramme), caractériser son écologie (phylotypes, métagénomique, dysbiose), caractériser sa pathogénie (TLR, interleukines, ELISA) — puis remonter à la stratégie thérapeutique.
-- **Milieu de culture** (Q1–Q3) : tout milieu se justifie par ses nutriments (sources de carbone et d'énergie adaptées à la bactérie) et ses conditions physico-chimiques (pH, température) ; la comparaison avec un milieu ordinaire prouve la spécificité.
-- **Antibiogramme** (Q4–Q5) : la validité repose sur un contrôle de souche de référence de statut connu et sur des conditions identiques ; l'interprétation compare le diamètre d'inhibition aux concentrations critiques ($\leq d$ : résistant ; $\geq D$ : sensible).
-- **Antibiotique et résistance** (Q6–Q7) : cible moléculaire (ribosome 50 S, synthèse des protéines) puis mécanisme génétique (modification de la cible par mutation ou transfert de gène, sélection par la pression antibiotique) — deux questions consécutives très classiques.
-- **Microbiote et dysbiose** (Q8–Q12) : la métagénomique compare diversité et abondances sans culture ; le point original du sujet est le passage de la dysbiose **inter-espèces** à la dysbiose **intra-espèce** (phylotypes), qui conduit à redéfinir la dysbiose à l'échelle de l'espèce.
-- **Immunité innée** (Q13–Q18) : chaîne causale peptidoglycane → TLR → interleukines → inflammation ; schéma moléculaire du dosage ELISA sandwich (anticorps de capture / antigène / anticorps de détection-enzyme) ; lecture d'une courbe d'étalonnage par projection de l'absorbance.
-- **Argumentation et synthèse** (Q18–Q20) : un argument d'écologie (phylotype majoritaire dans la pathologie) et un argument fonctionnel (production maximale d'interleukine-1) ; la question de synthèse mobilise le dossier documentaire en rapprochant les trois microbiotes et les trois niveaux thérapeutiques (détruire, restaurer, soutenir).
-- **Limites** : les documents 4, 5, 6 et 7 (électronographie, graphiques métagénomiques, schéma du bouton, courbe d'étalonnage) sont des images de la source ; les réponses correspondantes sont établies par les textes du sujet et les résultats publiés des articles cités, et les lectures graphiques dont la valeur exacte dépend de l'image (légendes A/B/C de Q8, concentration de Q17) sont signalées.
+- **Milieu de culture** (Q1–Q3) : tout milieu se justifie par ses nutriments (sources de carbone et d'énergie adaptées à la bactérie) et ses conditions physico-chimiques (pH, température) ; le résultat de la comparaison vaut pour la souche et les conditions étudiées.
+- **Antibiogramme** (Q4–Q5) : la validité repose sur un contrôle de souche de référence de statut connu et sur des conditions identiques ; l'interprétation compare le diamètre d'inhibition aux diamètres critiques du document 2.
+- **Antibiotique et résistance** (Q6–Q7). Relier la sous-unité 50 S du ribosome à la synthèse des protéines. Distinguer l'origine génétique d'une résistance de la sélection des bactéries résistantes.
+- **Microbiote et dysbiose** (Q8–Q12). La métagénomique permet de distinguer l'abondance de *C. acnes* parmi les bactéries du microbiote et la répartition des phylotypes au sein de cette espèce. Le déséquilibre apparaît à cette seconde échelle.
+- **Immunité innée** (Q13–Q18) : chaîne causale peptidoglycane → TLR → interleukines → inflammation ; schéma moléculaire du dosage ELISA sandwich (anticorps de capture / antigène / anticorps de détection-enzyme) ; calcul de la concentration à partir de l'équation de la droite d'étalonnage.
+- **Argumentation et synthèse** (Q18–Q20). IA1, minoritaire, est détecté uniquement dans le groupe présentant de l'acné et induit la plus forte sécrétion d'interleukine-1 parmi les trois phylotypes testés. La synthèse rapproche les trois microbiotes et les stratégies thérapeutiques associées.
