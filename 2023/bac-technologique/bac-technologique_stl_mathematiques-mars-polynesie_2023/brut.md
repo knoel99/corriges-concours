@@ -4,16 +4,18 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve d'enseignement de spécialité « Physique-chimie et mathématiques » du baccalauréat technologique, série Sciences et technologies de laboratoire (STL), session 2023, Polynésie (mars), épreuve 23-TLPCMAPO1 : durée 3 h, coefficient 16, calculatrice à mode examen actif autorisée. Le libellé « Mathématiques » du registre désigne cette épreuve commune ; les quatre exercices sont corrigés en entier. La physique-chimie compte pour 14/20 points et les mathématiques pour 6/20.
+Épreuve d'enseignement de spécialité « Physique-chimie et mathématiques » du baccalauréat technologique, série Sciences et technologies de laboratoire (STL), session 2023, Polynésie (mars), épreuve 23-TLPCMAPO1 : durée 3 h, coefficient 16, calculatrice autorisée avec mode examen actif ou sans mémoire (type collège). La physique-chimie compte pour 14/20 points et les mathématiques pour 6/20.
 
 - **Exercice 1** (4 points, physique-chimie et mathématiques) — chute verticale d'une bille de plomb dans une huile alimentaire : lecture de la figure 1, deuxième loi de Newton, équation différentielle $y' = -27{,}7y + 9{,}81$, ensemble des solutions, condition initiale, limite et analyse du modèle ;
 - **Exercice 2** (6 points, physique-chimie) — silicium : géométrie VSEPR et chiralité du trichlorosilane, groupes caractéristiques et configuration absolue de la molécule A (règles de Cahn, Ingold et Prelog), puis cellule photovoltaïque (source réelle de tension, puissance maximale, programme Python, rendement) ;
 - **Exercice 3** (4 points, mathématiques) — étude de $f(x) = x\,e^{0{,}02x} - 10\,000$ : limite, dérivée, sens de variation, affirmation à juger, choix d'un algorithme Python ;
 - **Exercice 4** (6 points, physique-chimie) — piles : pile Daniell (polarité, demi-équations, pont salin, réactif limitant, capacité), pile alcaline Power+ (durée de fonctionnement, capacité), alimentation et performances d'une voiture télécommandée.
 
-**34 questions** au total, numérotées Q1 à Q34 dans la continuité du sujet. Les données des figures (figure 1, caractéristique $U(I)$, puissance $P(U)$, courbe $I(t)$) ont été lues sur le sujet PDF ; les lectures graphiques sont données avec leur précision de lecture.
+Les **34 questions** sont numérotées à partir de 1 dans chaque exercice.
 
 ## Exercice 1 — Chute verticale dans un fluide visqueux
 
@@ -29,9 +31,9 @@ En chute libre, la bille ne serait soumise qu'à son poids et sa vitesse vérifi
 
 En régime permanent, la vitesse est constante : on lit l'ordonnée du plateau de la figure 1.
 
-$$\boxed{v_{\text{lim}} \approx 0{,}27\ \mathrm{m\cdot s^{-1}}}$$
+$$\boxed{v_{\text{lim}} \approx 0{,}28\ \mathrm{m\cdot s^{-1}}}$$
 
-Lecture graphique : les points du plateau sont compris entre 0,25 et 0,29 m·s⁻¹, soit un ordre de grandeur de $3\times 10^{-1}$ m·s⁻¹.
+Une petite graduation verticale vaut 0,01 m·s⁻¹. À partir de 0,15 s environ, les points oscillent autour de 0,28 m·s⁻¹, juste en dessous de 0,30 m·s⁻¹.
 
 ### Q3
 
@@ -59,11 +61,17 @@ $$\frac{\mathrm{d}v}{\mathrm{d}t} = -\frac{6\pi\eta r}{m}\,v + g$$
 
 c'est-à-dire l'égalité demandée, le coefficient $\frac{6\pi\eta r}{m}$ étant positif.
 
+### Étude mathématique de la vitesse
+
 ### Q5
 
 #### Solution
 
-L'équation $(E)$ s'écrit $y' = -27{,}7\,y + 9{,}81$. L'équation homogène $y' = -27{,}7\,y$ a pour solutions $y_h(t) = C\,e^{-27{,}7t}$, avec $C$ réel quelconque. Une solution particulière constante $y_p$ vérifie $0 = -27{,}7\,y_p + 9{,}81$, soit $y_p = \frac{9{,}81}{27{,}7}$. L'ensemble des solutions de $(E)$ est donc :
+L'équation $(E)$ s'écrit $y' = -27{,}7\,y + 9{,}81$. L'équation homogène $y' = -27{,}7\,y$ a pour solutions $y_h(t) = C\,e^{-27{,}7t}$, avec $C$ réel quelconque.
+
+Une solution particulière constante $y_p$ vérifie $0 = -27{,}7\,y_p + 9{,}81$, soit $y_p = \frac{9{,}81}{27{,}7}$.
+
+L'ensemble des solutions de $(E)$ est donc :
 
 $$\boxed{y(t) = C\,e^{-27{,}7t} + \frac{9{,}81}{27{,}7}}$$
 
@@ -87,34 +95,38 @@ Comme $27{,}7 > 0$, on a $\lim_{t\to+\infty} e^{-27{,}7t} = 0$, donc :
 
 $$\boxed{\lim_{t\to+\infty} v(t) = \frac{9{,}81}{27{,}7} \approx 0{,}354\ \mathrm{m\cdot s^{-1}}}$$
 
+### Analyse du modèle obtenu
+
 ### Q8
 
 #### Solution
 
-La limite du modèle vaut $0{,}354$ m·s⁻¹ et l'estimation graphique $0{,}27$ m·s⁻¹ : les deux valeurs sont du même ordre de grandeur (quelques $10^{-1}$ m·s⁻¹), le modèle est donc cohérent avec l'expérience.
+La limite du modèle vaut environ $0{,}354$ m·s⁻¹ et l'estimation graphique $0{,}28$ m·s⁻¹. Ces deux valeurs sont du même ordre de grandeur (quelques $10^{-1}$ m·s⁻¹).
 
-L'écart (environ 30 %) s'explique par deux causes :
+Le modèle surestime la vitesse mesurée d'environ 26 %. Deux hypothèses peuvent expliquer cet écart.
 
-- **la poussée d'Archimède est négligée** dans le bilan des forces : le fluide exerce aussi une poussée verticale ascendante, qui diminue le poids apparent de la bille et donc la vitesse limite réelle ;
-- **la viscosité retenue est une valeur conventionnelle** ($\eta = 80$ mPa·s), alors que l'huile réelle a une viscosité comprise entre 60 et 100 mPa·s. Comme $v_{\text{lim}} = \frac{mg}{6\pi\eta r}$ varie comme $1/\eta$, une huile de viscosité voisine de 100 mPa·s donnerait $v_{\text{lim}} \approx 0{,}28$ m·s⁻¹, très proche de la lecture graphique.
+- **La poussée d'Archimède est négligée** dans le bilan des forces. Cette poussée verticale ascendante diminue le poids apparent de la bille et donc sa vitesse limite.
+- **La viscosité retenue** ($\eta = 80$ mPa·s) est une valeur parmi les valeurs courantes, comprises entre 60 et 100 mPa·s. Comme $v_{\text{lim}} = \frac{mg}{6\pi\eta r}$ varie comme $1/\eta$, une huile de viscosité voisine de 100 mPa·s donnerait $v_{\text{lim}} \approx 0{,}28$ m·s⁻¹, très proche de la lecture graphique.
 
 ## Exercice 2 — Le silicium dans les molécules organiques et dans les panneaux photovoltaïques
 
-### Q9
+### Silicium et structure spatiale de molécules
+
+### Q1
 
 #### Solution
 
 Dans la molécule de trichlorosilane $\mathrm{SiHCl_3}$, l'atome de silicium est lié à quatre atomes (un H et trois Cl) par quatre doublets liants, et ne porte aucun doublet non liant. Selon la théorie VSEPR, un atome central entouré de quatre doublets liants et de zéro doublet non liant (type $\mathrm{AX_4}$) impose une géométrie **tétraédrique**, avec des angles de liaison voisins de 109,5°.
 
-C'est exactement la géométrie courante d'un atome de carbone tétrasubstitué dans les molécules organiques (carbone $sp^3$, comme dans le méthane) : la géométrie autour du silicium est donc **identique** à celle d'un carbone tétraédrique.
+C'est aussi la géométrie d'un atome de carbone formant quatre liaisons simples, comme dans le méthane.
 
-### Q10
+### Q2
 
 #### Solution
 
 Une molécule est chirale si elle n'est pas superposable à son image dans un miroir. Ici, l'atome de silicium porte **trois atomes de chlore identiques** : il ne peut donc pas être un centre stéréogène. La molécule possède de plus des plans de symétrie (tout plan contenant l'axe Si–H et un atome de chlore échange les deux autres). La molécule de trichlorosilane est donc **achirale**.
 
-### Q11
+### Q3
 
 #### Solution
 
@@ -123,44 +135,46 @@ La molécule A comporte notamment :
 - le groupe **hydroxyle** $\mathrm{-OH}$, porté par le carbone terminal de gauche ($\mathrm{HO{-}CH_2{-}}$) : fonction **alcool** (alcool primaire) ;
 - le groupe **carbonyle** $\mathrm{C{=}O}$, dans la chaîne de droite ($\mathrm{-CH_2{-}C({=}O){-}CH_3}$) : fonction **cétone**.
 
-### Q12
+### Q4
 
 #### Solution
 
-Un atome de carbone asymétrique est un atome de carbone **tétraédrique** (lié à quatre atomes) qui porte **quatre groupes d'atomes tous différents**. Il constitue alors un centre stéréogène : l'échange de deux de ses substituants donne une molécule non superposable à la première (son énantiomère).
+Un atome de carbone asymétrique est un atome de carbone **tétraédrique** (lié à quatre atomes) qui porte **quatre groupes d'atomes tous différents**. Il constitue alors un centre stéréogène. L'échange de deux substituants inverse la configuration de ce centre. Si la molécule possède d'autres centres asymétriques, on peut ainsi obtenir un diastéréoisomère.
 
-### Q13
+### Q5
 
 #### Solution
 
-Règles de Cahn, Ingold et Prelog : on classe les quatre groupes selon le **numéro atomique décroissant de l'atome directement lié** au silicium ; en cas d'égalité, on passe à la couche d'atomes suivante (les liaisons multiples comptant double).
+On compare d'abord les **numéros atomiques des atomes directement liés** au silicium. L'oxygène ($Z=8$) est prioritaire sur le carbone ($Z=6$). Pour départager les trois carbones, on compare, par numéro atomique décroissant, leurs voisins autres que Si. La première différence fixe la priorité.
 
-Les quatre groupes portés par Si dans la molécule A sont : $\mathrm{-O{-}CH_2{-}C({=}O){-}CH_3}$ (liaison par un O), $\mathrm{-CH_2OH}$ (liaison par un C qui porte O, H, H), $\mathrm{-CH_2CH_3}$ (liaison par un C qui porte C, H, H) et $\mathrm{-CH_3}$ (liaison par un C qui porte H, H, H). D'où le classement par priorité décroissante :
+Sur le dessin, le carbone à l'extrémité du coin plein porte trois groupes méthyle. Il appartient donc à un groupe **tert-butyle**. Par ordre de priorité décroissante, on obtient les quatre groupes suivants.
 
-1. $\mathrm{-O{-}CH_2{-}C({=}O){-}CH_3}$ : atome lié O ($Z = 8$) ;
-2. $\mathrm{-CH_2OH}$ : C lié à (O, H, H) ;
-3. $\mathrm{-CH_2CH_3}$ : C lié à (C, H, H) ;
-4. $\mathrm{-CH_3}$ : C lié à (H, H, H).
+1. $\mathrm{{-}O{-}CH_2{-}C({=}O){-}CH_3}$, lié au silicium par O.
+2. $\mathrm{{-}CH_2OH}$, dont le premier C est lié à (O, H, H).
+3. $\mathrm{{-}C(CH_3)_3}$, dont le premier C est lié à (C, C, C).
+4. $\mathrm{{-}CH_3}$, dont le C est lié à (H, H, H).
 
-$$\boxed{1 > 2 > 3 > 4}$$
+Entre les trois derniers groupes, le premier voisin suffit à conclure puisque $Z(\mathrm{O})>Z(\mathrm{C})>Z(\mathrm{H})$.
 
-### Q14
+### Q6
 
 #### Solution
 
 On applique la méthode utilisée pour un atome de carbone asymétrique. Dans la représentation de Cram, le groupe de priorité 4 ($\mathrm{-CH_3}$) est en **pointillé**, donc dirigé vers l'arrière : la configuration se lit directement sur la projection des trois autres groupes.
 
-Les groupes 1, 2 et 3 se projettent respectivement à droite, à gauche et en bas à gauche (en avant). En parcourant $1 \to 2 \to 3$, on tourne dans le sens **antihoraire** ; le groupe 4 étant vers l'arrière, la configuration absolue de l'atome de silicium est :
+Les groupes 1, 2 et 3 se projettent respectivement en haut à droite, en haut à gauche et en bas à gauche (tert-butyle en avant). En parcourant $1 \to 2 \to 3$, on tourne dans le sens **antihoraire** ; le groupe 4 étant vers l'arrière, la configuration absolue de l'atome de silicium est :
 
 $$\boxed{S}$$
 
-### Q15
+### Structure cristalline des cellules en silicium d’un panneau photovoltaïque
+
+### Q7
 
 #### Solution
 
-La caractéristique tension-intensité du panneau montre que la tension $U$ **diminue fortement quand l'intensité $I$ augmente** : elle passe d'environ 2,17 V à très faible intensité à 0,11 V pour $I = 0{,}536$ A. Une source idéale de tension délivrerait une tension constante, indépendante de l'intensité débitée. La tension dépendant de l'intensité, le panneau solaire se comporte comme une source réelle, avec une résistance interne non nulle : ce n'est pas une source idéale de tension.
+La caractéristique tension-intensité du panneau montre que la tension $U$ **diminue fortement quand l'intensité $I$ augmente** : elle passe d'environ 2,17 V à très faible intensité à 0,11 V pour $I = 0{,}536$ A. Une source idéale de tension délivrerait une tension constante, indépendante de l'intensité débitée. Le panneau solaire **n'est donc pas une source idéale de tension**.
 
-### Q16
+### Q8
 
 #### Solution
 
@@ -176,7 +190,7 @@ $$\boxed{P_e \approx 0{,}80\ \mathrm{W}}$$
 
 C'est bien le point le plus haut de la courbe $P(U)$ (environ 0,8 W vers $U \approx 1{,}6$ V). Les valeurs voisines donnent 0,77 W (1,806 V ; 0,427 A) et 0,69 W (1,905 V ; 0,364 A), nettement en dessous.
 
-### Q17
+### Q9
 
 #### Solution
 
@@ -186,21 +200,38 @@ La ligne du programme qui calcule les valeurs successives de la puissance élect
 Pe.append(U[k]*I[k])
 ```
 
-### Q18
+### Q10
 
 #### Solution
 
 L'aire de la cellule vaut :
 
-$$S = 9{,}7 \times 7{,}6 = 73{,}72\ \mathrm{cm^2} = 7{,}372\times 10^{-3}\ \mathrm{m^2}$$
+$$
+\begin{aligned}
+S &= 9{,}7\ \mathrm{cm}\times 7{,}6\ \mathrm{cm}\\
+  &= 73{,}72\ \mathrm{cm^2}\\
+  &= 7{,}372\times 10^{-3}\ \mathrm{m^2}.
+\end{aligned}
+$$
 
 La puissance lumineuse reçue, sous un éclairement énergétique de 900 W·m⁻², vaut :
 
-$$P_{\text{reçue}} = 900 \times 7{,}372\times 10^{-3} \approx 6{,}63\ \mathrm{W}$$
+$$
+\begin{aligned}
+P_{\text{reçue}} &= 900 \times 7{,}372\times 10^{-3}\ \mathrm{W}\\
+                 &= 6{,}6348\ \mathrm{W}.
+\end{aligned}
+$$
 
 Le rendement de la cellule est le rapport de la puissance électrique maximale à la puissance reçue :
 
-$$\eta = \frac{P_e}{P_{\text{reçue}}} = \frac{0{,}80}{6{,}63} \approx 0{,}12$$
+$$
+\begin{aligned}
+\eta &= \frac{P_e}{P_{\text{reçue}}}\\
+     &= \frac{1{,}61\times 0{,}496}{6{,}6348}\\
+     &\approx 0{,}12.
+\end{aligned}
+$$
 
 $$\boxed{\eta \approx 12\ \%}$$
 
@@ -208,19 +239,19 @@ Cette valeur tombe dans la plage 11–18 % des cellules **polycristallines (mc-S
 
 ## Exercice 3 — Étude d'une fonction (mathématiques)
 
-### Q19
+### Q1
 
 #### Solution
 
-Pour $x > 0$, $f(x) = x\,e^{0{,}02x} - 10\,000$. Par croissances comparées, $x\,e^{0{,}02x}$ tend vers $+\infty$ quand $x \to +\infty$ (l'exponentielle l'emporte sur toute puissance de $x$), et la constante $-10\,000$ est négligeable devant ce terme :
+Lorsque $x\to+\infty$, les deux facteurs $x$ et $e^{0{,}02x}$ tendent vers $+\infty$. Leur produit tend donc vers $+\infty$. Soustraire la constante $10\,000$ ne change pas cette limite.
 
 $$\boxed{\lim_{x\to+\infty} f(x) = +\infty}$$
 
-### Q20
+### Q2
 
 #### Solution
 
-La fonction $f$ est dérivable sur $[0\,;\,+\infty[$ comme produit et composée de fonctions dérivables. Avec $u(x) = x$ et $v(x) = e^{0{,}02x}$, la règle $(uv)' = u'v + uv'$ donne :
+Le premier terme de $f$ est le produit des fonctions $u(x) = x$ et $v(x) = e^{0{,}02x}$, dérivables sur $[0\,;\,+\infty[$. La dérivée de la constante $-10\,000$ est nulle. On applique donc la règle $(uv)' = u'v + uv'$.
 
 $$f'(x) = 1 \cdot e^{0{,}02x} + x \cdot 0{,}02\,e^{0{,}02x}$$
 
@@ -228,7 +259,9 @@ soit, en factorisant par $e^{0{,}02x}$ :
 
 $$\boxed{f'(x) = (0{,}02x + 1)\,e^{0{,}02x}}$$
 
-### Q21
+L'énoncé de la question 2 (page 9) comporte une coquille. Il manque le $x$ dans l'exposant de l'exponentielle de la dérivée. La définition de $f$ et le programme Python donnent bien l'exposant $0{,}02x$.
+
+### Q3
 
 #### Solution
 
@@ -236,7 +269,7 @@ Pour tout $x \geq 0$, on a $0{,}02x + 1 \geq 1 > 0$ et $e^{0{,}02x} > 0$ : le pr
 
 $$\boxed{f \text{ est strictement croissante sur } [0\,;\,+\infty[}$$
 
-### Q22
+### Q4
 
 #### Solution
 
@@ -244,26 +277,28 @@ L'affirmation est **fausse**. Il suffit d'un contre-exemple : pour $x = 1000$,
 
 $$f(1000) = 1000\,e^{20} - 10\,000$$
 
-Or $e^{20} \approx 4{,}85\times 10^{8}$, donc $1000\,e^{20}$ est de l'ordre de $10^{11}$, très supérieur à $10\,000$ : $f(1000) > 0$. Le nombre réel $1000$, compris entre 0 et 1000, a donc une image **positive** ; l'affirmation « tout nombre réel $x$ compris entre 0 et 1000 a une image négative par $f$ » est réfutée.
+À la calculatrice, $f(1000) \approx 4{,}85\times 10^{11}>0$. Le nombre $1000$ appartient à l'intervalle considéré et son image est **strictement positive**.
 
-On peut préciser : $f$ est continue et strictement croissante, $f(0) = -10\,000 < 0$ et $f(1000) > 0$ ; le théorème des valeurs intermédiaires donne une unique racine $\alpha \in [0\,;\,1000]$, et $f(x) \geq 0$ pour tout $x \geq \alpha$.
-
-### Q23
+### Q5
 
 #### Solution
 
 La fonction qui convient est la fonction **B**.
 
 - **A** renvoie $n\,e^{0{,}02n} - 10\,000$ pour $n = 0$, c'est-à-dire $f(0) = -10\,000$ : ce n'est pas un entier dont l'image est positive ;
-- **B** incrémente $n$ tant que $f(n) < 0$ et s'arrête au premier entier $n$ tel que $f(n) \geq 0$, qu'elle renvoie : c'est exactement le plus petit entier dont l'image par $f$ est positive ;
-- **C** parcourt $n$ de 0 à 999 sans condition d'arrêt et renvoie la dernière valeur calculée, $f(999)$, et non l'entier cherché ;
+- **B** part de $n=0$ et incrémente $n$ tant que $f(n)<0$. L'instruction `return n`, placée après la boucle, renvoie le premier entier vérifiant $f(n)\geq 0$. L'arrêt est assuré puisque $f(1000)>0$.
+- **C** parcourt $n$ de 0 à 999 sans arrêt anticipé et renvoie la dernière valeur calculée, $f(999)$, et non l'entier cherché ;
 - **D** n'effectue qu'un seul test (une instruction `if`, pas de boucle) : elle renvoie $n = 1$ sans avoir cherché.
 
 $$\boxed{\text{La fonction B}}$$
 
+On vérifie que $f(196)\approx -121{,}5$ et $f(197)\approx 129{,}5$. Comme $f$ est strictement croissante, le premier entier trouvé est bien **197**, et son image est strictement positive.
+
 ## Exercice 4 — Piles électrochimiques et alimentation d'une voiture télécommandée
 
-### Q24
+### Étude d’une pile Daniell
+
+### Q1
 
 #### Solution
 
@@ -273,7 +308,7 @@ $$\boxed{\text{La lame de cuivre est le pôle positif, la lame de zinc le pôle 
 
 Ce résultat est cohérent avec les couples en présence : le zinc, plus réducteur que le cuivre, s'oxyde (il fournit les électrons, pôle négatif), tandis que les ions $\mathrm{Cu^{2+}}$ se réduisent sur la lame de cuivre (pôle positif).
 
-### Q25
+### Q2
 
 #### Solution
 
@@ -289,7 +324,7 @@ En additionnant les deux demi-équations (les électrons s'éliminent), la réac
 
 $$\boxed{\mathrm{Zn(s)} + \mathrm{Cu^{2+}(aq)} \longrightarrow \mathrm{Zn^{2+}(aq)} + \mathrm{Cu(s)}}$$
 
-### Q26
+### Q3
 
 #### Solution
 
@@ -302,30 +337,41 @@ $$\boxed{\mathrm{NH_4^+} \text{ migre vers la demi-pile de cuivre (cathode)}}$$
 
 $$\boxed{\mathrm{NO_3^-} \text{ migre vers la demi-pile de zinc (anode)}}$$
 
-### Q27
+### Q4
 
 #### Solution
 
 Les quantités de matière initiales sont :
 
-$$n(\mathrm{Zn}) = \frac{50{,}2}{65{,}4} \approx 0{,}768\ \mathrm{mol}$$
+$$n_0(\mathrm{Zn}) = \frac{50{,}2}{65{,}4} \approx 0{,}768\ \mathrm{mol}$$
 
-$$n(\mathrm{Cu^{2+}}) = C_0\,V_0 = 1{,}0\times 10^{-2} \times 20\times 10^{-3} = 2{,}0\times 10^{-4}\ \mathrm{mol}$$
+$$
+\begin{aligned}
+n_0(\mathrm{Cu^{2+}}) &= C_0\,V_0\\
+ &= 1{,}0\times 10^{-2} \times 20\times 10^{-3}\ \mathrm{mol}\\
+ &= 2{,}0\times 10^{-4}\ \mathrm{mol}.
+\end{aligned}
+$$
 
-La réaction $\mathrm{Zn} + \mathrm{Cu^{2+}} \to \mathrm{Zn^{2+}} + \mathrm{Cu}$ consomme les deux réactifs dans un rapport 1:1. Le tableau d'avancement (quantités en mol) s'écrit :
+La réaction $\mathrm{Zn} + \mathrm{Cu^{2+}} \to \mathrm{Zn^{2+}} + \mathrm{Cu}$ consomme les deux réactifs dans les mêmes proportions. La solution de sulfate de zinc contient initialement autant d'ions $\mathrm{Zn^{2+}}$ que la solution de sulfate de cuivre contient d'ions $\mathrm{Cu^{2+}}$. La lame de cuivre contient déjà $n_0(\mathrm{Cu}) = 62{,}8/63{,}5$ mol de cuivre.
 
-| État | Zn | Cu²⁺ | Zn²⁺ | Cu |
-|---|---|---|---|---|
-| Initial | 0,768 | 2,0×10⁻⁴ | 0 | lame |
-| Final (Cu²⁺ limitant) | 0,768 − 2,0×10⁻⁴ | 0 | 2,0×10⁻⁴ | 2,0×10⁻⁴ |
+Le tableau donne les quantités de matière en mol pour un avancement $x$ exprimé en mol.
 
-Les rapports $n(\mathrm{Zn})/1 \approx 0{,}768$ et $n(\mathrm{Cu^{2+}})/1 = 2{,}0\times 10^{-4}$ montrent que les ions $\mathrm{Cu^{2+}}$ sont en net défaut : le réactif limitant est l'ion **cuivre(II)**.
+$$
+\begin{array}{c|cccc}
+\text{État} & \mathrm{Zn} & \mathrm{Cu^{2+}} & \mathrm{Zn^{2+}} & \mathrm{Cu}\\ \hline
+\text{Initial} & n_0(\mathrm{Zn}) & 2{,}0\times 10^{-4} & 2{,}0\times 10^{-4} & n_0(\mathrm{Cu})\\
+\text{À l'avancement }x & n_0(\mathrm{Zn})-x & 2{,}0\times 10^{-4}-x & 2{,}0\times 10^{-4}+x & n_0(\mathrm{Cu})+x
+\end{array}
+$$
+
+Le zinc permettrait un avancement d'environ $0{,}768$ mol, alors que les ions cuivre(II) sont épuisés dès que $x$ atteint $2{,}0\times 10^{-4}$ mol.
 
 $$\boxed{\text{Réactif limitant : } \mathrm{Cu^{2+}}}$$
 
-La masse de la lame de cuivre ne sert pas : le cuivre métallique est un produit de la réaction, pas un réactif.
+La masse initiale de la lame de cuivre n'intervient pas dans la recherche du réactif limitant, car le cuivre métallique est un produit.
 
-### Q28
+### Q5
 
 #### Solution
 
@@ -341,15 +387,17 @@ $$Q_D = 4{,}0\times 10^{-4} \times 6{,}02\times 10^{23} \times 1{,}60\times 10^{
 
 $$\boxed{Q_D \approx 38{,}5\ \mathrm{C}}$$
 
-Commentaire : cette capacité est très faible, environ 11 mAh, à comparer aux 2 000 à 3 000 mAh d'une pile alcaline. Avec des solutions diluées et de faible volume, la pile Daniell de laboratoire ne peut débiter que très peu d'énergie ; elle servait de **pile étalon** (source de tension stable), pas de source d'énergie.
+Commentaire : cette capacité est très faible, environ 11 mAh, à comparer aux 2 000 à 3 000 mAh d'une pile alcaline. Le faible volume de solution et sa faible concentration en ions cuivre(II) limitent la charge disponible. La stabilité de la tension de la pile Daniell explique son emploi comme **pile étalon**.
 
-### Q29
+### Étude d’une pile alcaline Power+
+
+### Q6
 
 #### Solution
 
 L'énoncé indique que l'on utilise plus de dioxyde de manganèse qu'il n'est nécessaire pour consommer tout le zinc. Le zinc est donc épuisé avant le $\mathrm{MnO_2}$ : le réactif limitant de la pile alcaline est le **zinc** $\mathrm{Zn}$.
 
-### Q30
+### Q7
 
 #### Solution
 
@@ -361,31 +409,35 @@ $$\boxed{\text{Réducteur : } \mathrm{Zn}}$$
 
 Le zinc s'oxyde en $\mathrm{ZnO}$ (il cède des électrons) et le dioxyde de manganèse se réduit en $\mathrm{MnO(OH)}$ (il capte ces électrons).
 
-### Q31
+### Q8
 
 #### Solution
 
-La courbe $I(t)$ de la pile Power+ reliée à $10\ \Omega$ présente une décroissance lente puis une **chute brutale** entre $t = 27$ h et $t = 28$ h : l'intensité passe d'environ 50 mA à environ 17 mA. La durée de fonctionnement de la pile est donc :
+Avec la résistance de $10\ \Omega$, l'intensité passe brutalement d'environ 50 mA à 27 h à environ 16 mA à 27,5 h. On retient l'instant de la dernière mesure avant cette chute.
 
-$$\boxed{t \approx 28\ \mathrm{h}}$$
+$$\boxed{t \approx 27\ \mathrm{h}}$$
 
-### Q32
+### Q9
 
 #### Solution
 
-Sur l'intervalle $[0\,;\,28\ \mathrm{h}]$, l'intensité décroît à peu près linéairement de 125 mA à 50 mA ; l'intensité moyenne est voisine de :
+La décroissance s'accélère en fin de décharge. Pour estimer l'intensité moyenne sur 27 h, on lit la courbe au milieu de trois intervalles de 9 h. À 4,5 h, 13,5 h et 22,5 h, on relève respectivement environ 116, 108 et 82 mA.
 
-$$\boxed{I_{\text{moy}} \approx 90\ \mathrm{mA} = 0{,}090\ \mathrm{A}}$$
+$$I_{\text{moy}} \approx \frac{116+108+82}{3}\ \mathrm{mA}$$
+
+$$\boxed{I_{\text{moy}} \approx 102\ \mathrm{mA} = 0{,}102\ \mathrm{A}}$$
 
 La capacité de la pile est $Q_{P+} = I_{\text{moy}} \times t$ :
 
-$$Q_{P+} = 0{,}090 \times 28 \times 3\,600$$
+$$Q_{P+} \approx 0{,}102 \times 27 \times 3\,600\ \mathrm{C}$$
 
-$$\boxed{Q_{P+} \approx 9{,}1\times 10^{3}\ \mathrm{C} \approx 2\,500\ \mathrm{mAh}}$$
+$$\boxed{Q_{P+} \approx 9{,}9\times 10^{3}\ \mathrm{C}}$$
 
-Commentaire : cette valeur tombe dans la plage constructeur annoncée (2 000 à 3 000 mAh) : la lecture graphique et le modèle $Q = I\,t$ sont cohérents.
+Cela représente environ 2 750 mAh, dans la plage de 2 000 à 3 000 mAh indiquée pour une pile alcaline.
 
-### Q33
+### Alimentation d’une voiture radiocommandée et étude des performances
+
+### Q10
 
 #### Solution
 
@@ -399,11 +451,11 @@ $$\boxed{t_{\max} \approx 4{,}6\ \mathrm{h} \approx 4\ \mathrm{h}\ 38\ \mathrm{m
 
 Commentaire : l'autonomie est de quelques heures, cohérente avec l'usage d'un jouet ; elle reste limitée car le moteur consomme un courant important (600 mA).
 
-### Q34
+### Q11
 
 #### Solution
 
-L'énergie électrique transférée par le bloc pendant la durée $\Delta t$ est le produit de la puissance électrique $P = U_0\,I$ par la durée :
+On suppose l'intensité constante et on assimile la tension du bloc en fonctionnement à sa tension à vide $U_0$. L'énergie transférée pendant la durée $\Delta t$ est alors le produit de la puissance électrique $P = U_0\,I$ par cette durée.
 
 $$\boxed{E = U_0\,I\,\Delta t}$$
 
@@ -413,19 +465,35 @@ $$E = 9{,}23 \times 0{,}600 \times 12$$
 
 $$\boxed{E \approx 66\ \mathrm{J}}$$
 
-Si toute cette énergie est convertie en énergie cinétique, alors $\frac{1}{2}m v^2 = E$, donc :
+La voiture part du repos. Si toute cette énergie est convertie en énergie cinétique, sa vitesse finale $v$ vérifie $\frac{1}{2}m v^2 = E$. On en déduit l'expression de la vitesse finale.
 
 $$v = \sqrt{\frac{2E}{m}}$$
 
-$$v = \sqrt{\frac{2 \times 66{,}5}{0{,}741}} \approx 13{,}4\ \mathrm{m\cdot s^{-1}}$$
+$$v = \sqrt{\frac{2 \times 9{,}23 \times 0{,}600 \times 12}{0{,}741}}$$
 
 $$\boxed{v \approx 13{,}4\ \mathrm{m\cdot s^{-1}} \approx 48\ \mathrm{km\cdot h^{-1}}}$$
 
-Commentaire : cette vitesse est très supérieure à la vitesse moyenne réelle du test, $d/\Delta t = 9{,}0/12 = 0{,}75$ m·s⁻¹. L'hypothèse d'une conversion **intégrale** de l'énergie électrique en énergie cinétique est donc irréaliste : une grande partie de l'énergie est dissipée (frottements, pertes Joule, rendement du moteur). La valeur calculée est une borne supérieure, pas une vitesse attendue.
+La vitesse moyenne mesurée vaut $d/\Delta t = 9{,}0/12 = 0{,}75$ m·s⁻¹. Pour comparer cette mesure au modèle, il faut tenir compte de l'évolution de la vitesse.
+
+À puissance constante et avec une conversion intégrale, la voiture aurait acquis la moitié de son énergie cinétique finale au bout de 6 s. Sa vitesse vaudrait déjà $v/\sqrt{2}\approx 9{,}5$ m·s⁻¹ et continuerait à augmenter. Elle parcourrait donc plus de 50 m pendant les six dernières secondes, alors que la distance totale mesurée est de 9,0 m.
+
+L'hypothèse de conversion **intégrale** est irréaliste. Une partie de l'énergie est dissipée, notamment par frottement et par effet Joule.
 
 ## Bilan
 
-- **Exercice 1** : le plateau de la vitesse (figure 1) montre qu'une force de frottement fluide s'oppose au poids ; la deuxième loi de Newton projetée donne $\frac{\mathrm{d}v}{\mathrm{d}t} = -\frac{6\pi\eta r}{m}v + g$ ; les solutions de $(E)$ sont $y = C\,e^{-27{,}7t} + \frac{9{,}81}{27{,}7}$ et la condition $v(0) = 0$ fixe $C$ ; la limite vaut $\frac{9{,}81}{27{,}7} \approx 0{,}354$ m·s⁻¹, cohérente en ordre de grandeur avec la lecture graphique ($\approx 0{,}27$ m·s⁻¹), l'écart venant de la poussée d'Archimède négligée et de la viscosité réelle.
-- **Exercice 2** : VSEPR — Si entouré de quatre doublets liants, type $\mathrm{AX_4}$, géométrie tétraédrique (comme un carbone $sp^3$) ; trois Cl identiques, donc molécule achirale ; groupes caractéristiques de A : hydroxyle (alcool) et carbonyle (cétone) ; règles CIP, classement 1 > 2 > 3 > 4, configuration $S$ ; panneau : $U$ décroît quand $I$ croît (source réelle), puissance maximale $P_e \approx 0{,}80$ W pour $U \approx 1{,}61$ V et $I \approx 0{,}496$ A, ligne `Pe.append(U[k]*I[k])`, rendement $\eta \approx 12\ \%$, donc cellule polycristalline.
+- **Exercice 1** : le plateau de la vitesse (figure 1) montre qu'une force de frottement fluide s'oppose au poids ; la deuxième loi de Newton projetée donne $\frac{\mathrm{d}v}{\mathrm{d}t} = -\frac{6\pi\eta r}{m}v + g$.
+
+  Les solutions de $(E)$ sont $y = C\,e^{-27{,}7t} + \frac{9{,}81}{27{,}7}$ et la condition $v(0) = 0$ fixe $C$.
+
+  La limite vaut $\frac{9{,}81}{27{,}7} \approx 0{,}354$ m·s⁻¹, cohérente en ordre de grandeur avec la lecture graphique ($\approx 0{,}28$ m·s⁻¹). La poussée d'Archimède négligée et une viscosité plus élevée que prévu peuvent contribuer à l'écart.
+- **Exercice 2** : VSEPR — Si entouré de quatre doublets liants, type $\mathrm{AX_4}$, géométrie tétraédrique (comme dans le méthane) ; trois Cl identiques, donc molécule achirale ; groupes caractéristiques de A : hydroxyle (alcool) et carbonyle (cétone). Selon les règles CIP, le tert-butyle occupe le troisième rang et le méthyle le quatrième. La configuration est $S$.
+
+  Pour le panneau, $U$ décroît quand $I$ croît (source réelle), puissance maximale $P_e \approx 0{,}80$ W pour $U \approx 1{,}61$ V et $I \approx 0{,}496$ A, ligne `Pe.append(U[k]*I[k])`, rendement $\eta \approx 12\ \%$, donc cellule polycristalline.
 - **Exercice 3** : $f$ est strictement croissante sur $[0\,;\,+\infty[$ car $f'(x) = (0{,}02x+1)e^{0{,}02x} > 0$ ; l'affirmation est fausse ($f(1000) > 0$) ; la fonction B, qui incrémente tant que $f(n) < 0$, renvoie le plus petit entier dont l'image est positive.
-- **Exercice 4** : pile Daniell — cuivre pôle positif, zinc pôle négatif ; $\mathrm{Zn} \to \mathrm{Zn^{2+}} + 2e^-$ à l'anode, $\mathrm{Cu^{2+}} + 2e^- \to \mathrm{Cu}$ à la cathode ; $\mathrm{NH_4^+}$ vers le cuivre, $\mathrm{NO_3^-}$ vers le zinc ; $\mathrm{Cu^{2+}}$ limitant, $Q_D \approx 38{,}5$ C (très faible) ; pile alcaline — zinc limitant, $\mathrm{MnO_2}$ oxydant et Zn réducteur, durée $\approx 28$ h, $I_{\text{moy}} \approx 90$ mA, $Q_{P+} \approx 9\times 10^{3}$ C ; voiture — $t_{\max} \approx 4{,}6$ h, $E \approx 66$ J, $v \approx 13{,}4$ m·s⁻¹ (48 km/h), valeur irréaliste car l'énergie n'est pas intégralement convertie.
+- **Exercice 4** : pile Daniell — cuivre pôle positif, zinc pôle négatif ; $\mathrm{Zn} \to \mathrm{Zn^{2+}} + 2e^-$ à l'anode, $\mathrm{Cu^{2+}} + 2e^- \to \mathrm{Cu}$ à la cathode.
+
+  $\mathrm{NH_4^+}$ vers le cuivre, $\mathrm{NO_3^-}$ vers le zinc ; $\mathrm{Cu^{2+}}$ limitant, $Q_D \approx 38{,}5$ C (très faible).
+
+  Pile alcaline — zinc limitant, $\mathrm{MnO_2}$ oxydant et Zn réducteur, durée $\approx 27$ h, $I_{\text{moy}} \approx 102$ mA, $Q_{P+} \approx 9{,}9\times 10^{3}$ C.
+
+  Voiture — $t_{\max} \approx 4{,}6$ h, $E \approx 66$ J, $v \approx 13{,}4$ m·s⁻¹ (48 km/h), valeur irréaliste car l'énergie n'est pas intégralement convertie.
