@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve d'informatique de la filière MP du concours Mines-Ponts 2017 (également posée au concours Centrale-Supélec cycle international, au concours Mines-Télécom et au concours commun TPE/EIVP) : **durée 3 h**, calculatrice et tout dispositif électronique interdits, **Caml seul langage de programmation autorisé** (les fonctions `empiler`, `depiler`, `longueur`, `inverse` sur les listes sont fournies ; sur les vecteurs, `vect_length` et l'accès `t.(k)`). L'énoncé fait 7 pages et comporte **27 questions** en deux parties.
@@ -11,13 +13,11 @@
 - **Première partie — langages et automates (Q1–Q12)** : langages unaires $L(\alpha,\beta)=\{a^{k\alpha+\beta}\mid k\in\mathbb{N}\}$ sur l'alphabet $\{a\}$, automates finis unaires, automates « de la forme F » (un chemin initial puis un unique circuit), lemme de la progression contenue (Q10), et applications à la non-rationalité de $\{a^{u_n}\}$ (Q11) et $\{a^{n^2}\}$ (Q12). Notions mobilisées : déterminisation, automate émondé, chemins et circuits.
 - **Seconde partie — algorithmique et programmation (Q13–Q27)** : calcul de $a^n$ dans un monoïde $(U,\times,e)$ en peu de multiplications ; « suites pour l'obtention de la puissance $n$ » ; algorithmes `par_division` et `par_decomposition_binaire` avec bornes en $\lfloor\log_2 n\rfloor$ ; suites ad hoc pour $n=3^k$ et $n=5^k$ ; programmation Caml (listes, vecteurs, références) ; énumération exhaustive d'une suite optimale.
 
-**Difficulté et gestion du temps** : 3 h pour 27 questions, soit environ 6 minutes par question. La partie I est théorique mais courte (Q1, Q9, Q10 sont des classiques de cours ; Q11–Q12 se résolvent en trois lignes une fois Q10 acquis). La partie II enchaîne calculs rapides (Q14, Q17, Q20, Q22, Q23) et écritures de fonctions Caml (Q15, Q18, Q19, Q21, Q24, Q25, Q27) : les questions de code rapportent vite si l'on écrit directement la récursion demandée. **Questions à ne pas manquer** : Q1, Q9, Q10, Q13 (cours), Q14 et Q17 (calculs mécaniques), Q15, Q18, Q19, Q21 (Caml directs), Q24–Q25 (tableaux), Q23 (contre-exemple chiffré).
-
-**Limite de la source** : `sujet.txt` est une extraction texte du PDF sans OCR ; les dessins des automates $\mathcal{A}_\alpha$ (Q2) et $\mathcal{A}_\beta$ (Q3) sont des images dont seuls les états et leur disposition sont lisibles. Pour les questions qui s'y appuient (Q2 à Q5), la méthode de lecture est donnée et la réponse sous forme paramétrique ; aucune valeur non lisible n'est inventée (limite signalée dans la revue).
+**Difficulté et gestion du temps** : 3 h pour 27 questions, soit moins de 7 minutes par question. La partie I est théorique mais courte (Q2 à Q8 se traitent sans justification, par lecture des figures et dessin d'automates ; Q1, Q9, Q10 sont des classiques de cours ; Q11–Q12 se résolvent en trois lignes une fois Q10 acquis). La partie II enchaîne calculs rapides (Q14, Q17, Q20, Q22, Q23) et écritures de fonctions Caml (Q15, Q18, Q19, Q21, Q24, Q25, Q27) : les questions de code rapportent vite si l'on écrit directement la récursion demandée. **Questions à ne pas manquer** : Q1, Q9, Q10, Q13 (cours), Q14 et Q17 (calculs mécaniques), Q15, Q18, Q19, Q21 (Caml directs), Q24–Q25 (tableaux), Q23 (contre-exemple chiffré).
 
 ## Première partie — Langages et automates
 
-Cette partie étudie les langages unaires rationnels « en lasso » : un automate unaire déterministe émondé n'est jamais qu'un chemin qui boucle sur lui-même (forme F), et un tel automate reconnaît exactement une union finie de progressions arithmèses de même période. C'est ce fait (Q9–Q10) qui fait tomber la non-rationalité de Q11–Q12.
+Cette partie étudie les langages unaires rationnels « en lasso » : un automate unaire déterministe émondé qui reconnaît un langage infini n'est jamais qu'un chemin qui boucle sur lui-même (forme F), et un tel automate reconnaît, à un nombre fini de mots près, une union finie de progressions arithmétiques de même période. C'est ce fait (Q9–Q10) qui fait tomber la non-rationalité de Q11–Q12.
 
 **Rappel de cours.** Sur l'alphabet $\{a\}$, un chemin est une suite d'états $q_1,\dots,q_p$ telle que $q_i\to q_{i+1}$ existe pour tout $i$ ; un circuit est un chemin dont la dernière transition retourne au point de départ. Un automate est émondé si tout état est accessible depuis l'état initial et co-accessible vers un état final. Un langage non vide est rationnel ssi il est reconnu par un automate déterministe émondé. Par définition, $L(\alpha,\beta)=\{a^{k\alpha+\beta}\mid k\in\mathbb{N}\}$ est la progression arithmétique des longueurs $\beta+k\alpha$.
 
@@ -39,28 +39,46 @@ $$\boxed{\operatorname{card}L(0,\beta)=1}$$
 > Lire un automate « en lasso » : la période du langage est la longueur du circuit, et le rang (décalage) est la distance de l'état initial à l'état final.
 
 > [!INDICATION]
-> Sur le dessin, les cinq états $0,1,2,3,4$ sont alignés en chaîne ; l'arc de retour ferme un circuit du type $k\to\cdots\to4\to k$. Exprimer la longueur de ce circuit et la distance à l'état final en fonction de $k$.
+> Sur la figure, repérer l'état d'arrivée de l'arc de retour (il délimite le circuit) et l'état final, marqué par une flèche sortante.
 
 #### Solution
-Si l'arc de retour va de l'état $4$ vers l'état $k$ et si l'état final est l'état $4$, le circuit $k\to k+1\to\cdots\to4\to k$ comporte $5-k$ transitions et l'état final est à la distance $4$ de l'état initial, donc :
+Lecture de la figure de $A_1$ :
 
-$$L(\mathcal{A}_\alpha)=L(5-k,\,4)$$
+```text
+0 → 1 → 2 → 3 → 4 → 1      (état initial 0, état final 2)
+```
 
-**Limite** : l'arc de retour et le double cercle de l'état final figurent sur une image non extraite en texte ; les valeurs numériques exactes du couple $(\alpha,\beta)$ ne sont pas lisibles dans la source texte et ne sont pas inventées ici (voir revue).
+Le circuit $1\to2\to3\to4\to1$ a pour longueur 4. L'unique état final 2 est atteint après 2 transitions, puis de nouveau à chaque tour de circuit : les mots reconnus sont les $a^{4k+2}$.
+
+$$\boxed{L(A_1)=L(4,2)}$$
+
+soit $\alpha_1=4$ et $\beta_1=2$.
+
+> [!PIEGE]
+> L'arc de retour arrive dans l'état 1 et non dans l'état 0 : l'état 0 n'est pas sur le circuit, la période est 4 et non 5.
 
 ### Q3
 > [!INDICATION]
 > Deux branches partent de l'état initial : l'automate est non déterministe, et son langage est l'union des langages des deux branches.
 
 > [!INDICATION]
-> Chaque branche (une chaîne de trois transitions, refermée par un arc de retour sur la figure) est un lasso : appliquer la lecture de Q2 à chaque branche.
+> Lire chaque branche comme en Q2 : longueur de son circuit, nombre de transitions de l'état 0 à son état final.
 
 #### Solution
-D'après le dessin, $\mathcal{A}_\beta$ a deux branches issues de l'état initial $0$ : $0\to1\to2\to3$ et $0\to4\to5\to6$. Il est non déterministe (deux transitions $a$ depuis $0$), ce qui est cohérent avec l'affirmation de l'énoncé : $\mathcal{A}_\beta$ n'est pas de la forme F. Si la branche haute a pour arc de retour $3\to u$ avec état final $3$, elle reconnaît $L(3-u,\,3)$ ; si la branche basse a pour arc $6\to v$ avec état final $6$, elle reconnaît $L(6-v,\,6)$. D'où :
+Lecture de la figure de $A_2$ :
 
-$$L=L(3-u,\,3)\ \cup\ L(6-v,\,6)$$
+```text
+0 → 1 et 0 → 4          (état initial 0)
+1 → 2 → 3 → 1           (branche haute, état final 2)
+4 → 5 → 6 → 5           (branche basse, état final 6)
+```
 
-**Limite** : arcs de retour et états finals non lisibles en texte → réponse paramétrique (voir revue).
+- Branche haute : circuit $1\to2\to3\to1$ de longueur 3, état final 2 atteint après 2 transitions. Elle reconnaît $L(3,2)$.
+- Branche basse : circuit $5\to6\to5$ de longueur 2, état final 6 atteint après 3 transitions. Elle reconnaît $L(2,3)$.
+
+$$\boxed{L_2=L(3,2)\cup L(2,3)}$$
+
+soit $(\alpha_2,\beta_2)=(3,2)$ et $(\alpha_3,\beta_3)=(2,3)$, ou l'inverse. $A_2$ n'est pas de la forme F : deux transitions partent de l'état 0 et il y a deux circuits.
 
 ### Q4
 > [!INDICATION]
@@ -70,75 +88,98 @@ $$L=L(3-u,\,3)\ \cup\ L(6-v,\,6)$$
 > Construire les ensembles accessibles depuis $\{0\}$ étape par étape ; ne garder ensuite que les états co-accessibles vers un final (émondage).
 
 #### Solution
-On pose $\delta'(S,a)=\bigcup_{q\in S}\delta(q,a)$, état initial $\{0\}$, et états finals les sous-ensembles contenant un état final de $\mathcal{A}_\beta$. D'après la disposition des branches sur le dessin, les premiers ensembles accessibles sont $\{0\}\xrightarrow{a}\{1,4\}\xrightarrow{a}\{2,5\}\xrightarrow{a}\{3,6\}\xrightarrow{a}\cdots$, la suite du graphe dépendant des arcs de retour de la figure. Après émondage, l'énoncé annonce que l'automate obtenu est de la forme F : un lasso d'ensembles.
+Avec les transitions relevées en Q3, en partant de $\{0\}$ :
+
+$$\{0\}\to\{1,4\}\to\{2,5\}\to\{3,6\}\to\{1,5\}\to\{2,6\}\to\{3,5\}\to\{1,6\}\to\{2,5\}$$
+
+La dernière transition retombe sur $\{2,5\}$ : $A_3$ a huit états, un chemin $\{0\},\{1,4\}$ puis un circuit de longueur 6. Sont finals les ensembles qui contiennent 2 ou 6, états finals de $A_2$.
+
+| État de $A_3$ | $\{0\}$ | $\{1,4\}$ | $\{2,5\}$ | $\{3,6\}$ | $\{1,5\}$ | $\{2,6\}$ | $\{3,5\}$ | $\{1,6\}$ |
+|---|---|---|---|---|---|---|---|---|
+| Distance à $\{0\}$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| Final | non | non | oui | oui | non | oui | non | oui |
+
+L'automate est déterministe par construction. Tous ses états sont accessibles et chacun mène à un état final, puisque le circuit en contient : il est déjà émondé. Il est de la forme F, avec $r=2$ et $s=7$ ; la longueur de son circuit est $\operatorname{ppcm}(3,2)=6$.
 
 > [!METHODE]
 > Déterminiser un automate unaire non déterministe se fait « en largeur » depuis $\{q_0\}$ : chaque nouvel ensemble engendre au plus un successeur, le graphe des parties est donc lui-même un lasso dès qu'il boucle.
 
 ### Q5
 > [!INDICATION]
-> $\mathcal{A}_\gamma$ est un lasso : soit $\mu$ la longueur de son circuit. Quels états du circuit sont finals, et à quelles distances de l'état initial ?
+> $A_3$ est de la forme F : la période commune $\alpha_4$ est la longueur de son circuit.
 
 > [!INDICATION]
-> Chaque état final du circuit à la distance $\nu_i$ contribue la progression $L(\mu,\nu_i)$ ; l'énoncé remarque que l'union de ces progressions se réduit à un seul $L(\mu,\nu)$.
+> Chaque état final du circuit, situé à $\beta$ transitions de l'état initial, fournit la progression $L(\alpha_4,\beta)$. Il y a quatre états finals.
 
 #### Solution
-Le langage reconnu par $\mathcal{A}_\gamma$ est l'union des $L(\mu,\nu_i)$ sur tous les états finals du circuit situés aux distances $\nu_i$ de l'état initial, union que l'énoncé dit égale à un seul langage $L(\mu,\nu)$. Les valeurs de $\mu$ et des $\nu_i$ se lisent sur le dessin de $\mathcal{A}_\gamma$ (image non lisible en texte — voir revue).
+Le circuit de $A_3$ a pour longueur 6, donc $\alpha_4=6$. Ses quatre états finals sont à distance 2, 3, 5 et 7 de l'état initial (tableau de Q4) : ce sont les valeurs de $\beta_4$, $\beta_5$, $\beta_6$ et $\beta_7$.
+
+$$\boxed{L_3=L(6,2)\cup L(6,3)\cup L(6,5)\cup L(6,7)}$$
+
+Contrôle avec $L_2$ : $L(3,2)$ fournit les longueurs 2, 5, 8, 11… et $L(2,3)$ les longueurs 3, 5, 7, 9… ; leur réunion commence par 2, 3, 5, 7, 8, 9, 11, 13, ce que donnent aussi les quatre progressions de période 6.
 
 ### Q6
 > [!INDICATION]
-> Forme F = un chemin suivi d'un circuit. Pour reconnaître $L(\alpha,\beta)$ : quelle longueur pour le chemin, quelle longueur pour le circuit, et où placer l'unique état final ?
+> Forme F = un chemin suivi d'un circuit. $L(1,2)$ est l'ensemble des $a^n$ avec $n\ge2$ : quelle longueur pour le chemin, quelle longueur pour le circuit, et où placer l'état final ?
 
 #### Solution
-On prend $\beta+\alpha$ états $q_0,\dots,q_{\beta+\alpha-1}$, les transitions $q_i\to q_{i+1}$ pour $0\le i<\beta+\alpha-1$, la transition de bouclage $q_{\beta+\alpha-1}\to q_\beta$, l'état initial $q_0$ et l'unique état final $q_\beta$ (ici $r=\beta$, $s=\beta+\alpha-1$ ; si $\beta=0$, le chemin est vide, $r=0$).
+On prend un chemin de deux états $q_0,q_1$, puis l'état $q_2$ muni d'une boucle, seul état final : ici $r=s=2$.
 
 ```text
-q0 → q1 → … → qβ−1 → qβ → qβ+1 → … → qβ+α−1
-                     ↑________________________|
-        qβ = unique état final (double cercle)
+→ q0 → q1 → q2 ↺        (boucle : q2 → q2)
+état final : q2
 ```
 
-Les chemins acceptés ont pour longueurs $\beta+k\alpha$, $k\in\mathbb{N}$ : c'est bien $L(\alpha,\beta)$.
+Le mot $a^n$ mène en $q_n$ si $n\le2$ et reste en $q_2$ au-delà : les mots reconnus sont les $a^n$ avec $n\ge2$.
+
+> [!METHODE]
+> Cas général : pour $L(\alpha,\beta)$ avec $\alpha\ge1$, un chemin de $\beta$ états, puis un circuit de $\alpha$ états dont le premier est l'unique état final.
 
 ### Q7
 > [!INDICATION]
-> Un automate de la forme F n'a qu'un seul circuit, donc une seule période $\mu$ : toutes les progressions qu'il reconnaît sont de la forme $L(\mu,\nu_i)$. Ramener $L(\alpha,\beta)$ et $L(\gamma,\delta)$ à une période commune.
+> Un automate de la forme F n'a qu'un seul circuit, donc une seule période. Prendre pour longueur du circuit une période commune aux deux langages : $\operatorname{ppcm}(2,5)=10$.
 
 > [!INDICATION]
-> Période commune naturelle : $m=\operatorname{ppcm}(\alpha,\gamma)$. Quels rangs déclarer finals sur un circuit de $m$ états ?
+> Numéroter les états $q_0,q_1,\dots$ : $q_n$ est final si et seulement si $a^n$ est dans la réunion. Chercher à partir de quel rang la liste des longueurs reconnues se répète de 10 en 10 : c'est là que commence le circuit.
 
 #### Solution
-Avec $m=\operatorname{ppcm}(\alpha,\gamma)$, on prend un circuit de $m$ états (chemin vide, $r=0$) et on déclare finals les états de rang $\nu$ tel que $\nu\equiv\beta+t\alpha\pmod m$ ou $\nu\equiv\delta+s\gamma\pmod m$. Cas usuel $\alpha=\gamma$ : un circuit de $\alpha$ états et deux finals aux rangs $\beta$ et $\delta$ :
+$L(2,3)$ contient les $a^n$ avec $n$ impair et $n\ge3$ ; $L(5,2)$ contient les $a^n$ avec $n\ge2$ et $n\equiv2\pmod5$. On prend un chemin $q_0,q_1$ puis un circuit de 10 états, de $q_2$ à $q_{11}$.
 
 ```text
-q0 → q1 → … → qα−1 ↺   (circuit de longueur α : qα−1 → q0)
-états finals : qβ et qδ
+→ q0 → q1 → q2 → q3 → q4 → q5 → q6 → q7 → q8 → q9 → q10 → q11
+            ↑_______________________________________________|
+transition de retour : q11 → q2
+états finals : q2, q3, q5, q7, q9, q11
 ```
+
+L'état $q_i$ du circuit est atteint par les mots de longueur $i+10k$. Les états $q_3$, $q_5$, $q_7$, $q_9$, $q_{11}$ portent les longueurs impaires à partir de 3 ; les états $q_2$ et $q_7$ portent les longueurs congrues à 2 modulo 5.
+
+> [!PIEGE]
+> Le circuit ne peut pas commencer en $q_0$ ni en $q_1$ : $a$ n'est pas reconnu alors que $a^{11}$ l'est. Un circuit de 10 états sans chemin initial reconnaîtrait des mots trop courts.
 
 ### Q8
 > [!INDICATION]
-> S'inspirer de Q7 pour décrire l'automate. Pour l'égalité demandée : chercher deux progressions de même période dont l'union n'en fait qu'une — penser aux rangs congrus modulo la période.
+> Garder les états et les transitions de l'automate de Q7 : un mot est dans l'intersection s'il arrive dans un état qui était final à la fois pour $L(2,3)$ et pour $L(5,2)$.
+
+> [!INDICATION]
+> Pour $\alpha$ et $\beta$ : la période est la longueur du circuit ; $\beta$ est le plus petit entier impair, au moins égal à 3, et congru à 2 modulo 5.
 
 #### Solution
-(a) Circuit de longueur $m=\operatorname{ppcm}(\alpha,\gamma)$, états finals aux rangs congrus à $\beta+t\alpha$ et $\delta+s\gamma$ modulo $m$ (comme en Q7).
+Dans l'automate de Q7, les états finals pour $L(2,3)$ sont $q_3,q_5,q_7,q_9,q_{11}$ et ceux pour $L(5,2)$ sont $q_2,q_7$. On garde les mêmes états et les mêmes transitions (chemin $q_0,q_1$, circuit de $q_2$ à $q_{11}$, retour de $q_{11}$ vers $q_2$), avec $q_7$ pour seul état final : il est atteint par les mots de longueur $7+10k$.
 
-(b) Pour $\alpha\ge1$, $\beta\ge0$, $k\ge1$ :
+$$\boxed{L(2,3)\cap L(5,2)=L(10,7)}$$
 
-$$L(\alpha,\beta)\ \cup\ L(\alpha,\beta+k\alpha)=L(\alpha,\beta)$$
-
-car $\beta+k\alpha\equiv\beta\pmod\alpha$. Exemple numérique :
-
-$$L(3,1)\ \cup\ L(3,4)=L(3,1)$$
+soit $\alpha=10$ et $\beta=7$. Vérification : un entier impair et congru à 2 modulo 5 est congru à 7 modulo 10, et réciproquement ; le plus petit est 7.
 
 ### Q9
 > [!INDICATION]
-> Sur un alphabet à une lettre, un automate déterministe a au plus un successeur par état : le chemin partant de l'état initial est unique et finit par boucler (pigeonhole).
+> Sur un alphabet à une lettre, un automate déterministe a au plus un successeur par état : le chemin partant de l'état initial est unique, ne s'arrête pas (le langage est infini) et finit par boucler (principe des tiroirs).
 
 > [!INDICATION]
 > L'automate étant émondé, tous ses états sont sur ce chemin bouclé : c'est la forme F. Pour l'infinité du langage : quels états finals peuvent être atteints une infinité de fois ?
 
 #### Solution
-Soit $\mathcal{A}$ déterministe émondé, de langage unaire infini. La suite $q_0,\delta(q_0,a),\delta^2(q_0,a),\dots$ est un chemin ; il existe $i<j$ avec $q_i=q_j$, les états $q_0,\dots,q_{j-1}$ étant distincts et $q_{j-1}\to q_i$. Par émondage, tout état est accessible depuis $q_0$, donc $\mathcal{A}$ est exactement le lasso $q_0\to\cdots\to q_{j-1}\to q_i$ : forme F avec $r=i$, $s=j-1$ (si $i=0$, $r=0$, chemin vide).
+Soit $\mathcal{A}$ déterministe émondé, de langage unaire infini $L$, d'état initial $q_0$. Chaque état a au plus un successeur. Si le chemin issu de $q_0$ s'arrêtait après $p$ transitions, aucun mot de longueur supérieure à $p$ ne serait lu et $L$ serait fini : on peut donc noter $q_n$ l'état atteint après lecture de $a^n$, pour tout $n\ge0$. Les états sont en nombre fini : soit $j$ le plus petit indice tel que $q_j$ soit égal à un état antérieur $q_i$, avec $i<j$. Les états $q_0,\dots,q_{j-1}$ sont distincts et la transition issue de $q_{j-1}$ mène en $q_i$. Par émondage, tout état est accessible depuis $q_0$, donc $\mathcal{A}$ est exactement le lasso $q_0\to\cdots\to q_{j-1}\to q_i$ : forme F avec $r=i$, $s=j-1$ (si $i=0$, $r=0$, chemin vide).
 
 **CNS** : un automate de la forme F reconnaît un langage infini **ssi au moins un état final appartient au circuit** $q_r,\dots,q_s$. Les longueurs acceptées sont les distances de $q_0$ aux finals ; un final du chemin initial ne donne qu'un nombre fini de longueurs, tandis qu'un final $q_\nu$ du circuit donne toutes les longueurs $\nu+k(s-r+1)$, $k\in\mathbb{N}$.
 
@@ -150,7 +191,7 @@ Soit $\mathcal{A}$ déterministe émondé, de langage unaire infini. La suite $q
 > Appliquer Q9 à un automate déterministe émondé de $L$, puis choisir un état final du circuit (il en existe un puisque $L$ est infini).
 
 #### Solution
-Soit $\mu=s-r+1\ge1$ la longueur du circuit et $q_\nu$ un état final du circuit, à la distance $\nu$ de $q_0$. Alors $a^{\nu+k\mu}\in L$ pour tout $k\in\mathbb{N}$, avec $\mu\ge1$ et $\nu\ge0$, donc :
+$L$ est rationnel et non vide : il est reconnu par un automate déterministe émondé, de la forme F d'après Q9 puisque $L$ est infini. Soit $\mu=s-r+1\ge1$ la longueur du circuit et $q_\nu$ un état final du circuit (il en existe un d'après Q9), à la distance $\nu$ de $q_0$. Alors $a^{\nu+k\mu}\in L$ pour tout $k\in\mathbb{N}$, avec $\mu\ge1$ et $\nu\ge0$. Les entiers $\alpha=\mu$ et $\beta=\nu$ conviennent :
 
 $$\boxed{L(\mu,\nu)\subseteq L}$$
 
@@ -162,20 +203,27 @@ $$\boxed{L(\mu,\nu)\subseteq L}$$
 > Si $L$ était rationnel, Q10 fournirait $L(\mu,\nu)\subseteq L$. Comparer avec les écarts $d_n=u_{n+1}-u_n$, strictement croissants : au-delà d'un certain rang, tous les $d_n$ dépassent $\mu$.
 
 > [!INDICATION]
-> Prendre un élément de la progression $L(\mu,\nu)$ assez grand, et son successeur dans la progression : l'écart entre deux $u$ consécutifs entre eux est $\le\mu$, contradiction.
+> Prendre un élément de la progression $L(\mu,\nu)$ assez grand, et son successeur dans la progression : entre les deux se trouvent deux termes consécutifs de $(u_n)$ dont l'écart est $\le\mu$, contradiction.
 
 #### Solution
-Supposons $L=\{a^{u_n}\}$ rationnel. Par Q10, $L(\mu,\nu)\subseteq L$ avec $\mu\ge1$. Les écarts $d_n=u_{n+1}-u_n\ge1$ sont strictement croissants, donc $d_n\ge d_0+n\to\infty$ : il existe $N$ tel que $d_n>\mu$ pour $n\ge N$. Comme $u_n\to\infty$, choisissons $k$ avec $u_p:=\nu+k\mu\ge u_N$, et soit $q>p$ tel que $u_q=\nu+(k+1)\mu=u_p+\mu$. Alors $u_{q-1}\ge u_p$, donc $d_{q-1}=u_q-u_{q-1}\le\mu$, contredisant $d_{q-1}>\mu$ (car $q-1\ge N$). **Conclusion** : $L$ n'est pas rationnel.
+Les écarts $d_n=u_{n+1}-u_n$ sont des entiers positifs ou nuls et strictement croissants, donc $d_n\ge n$ : la suite $(u_n)$ est croissante, strictement à partir du rang 1, et tend vers $+\infty$. En particulier $L$ est infini.
+
+Supposons $L$ rationnel. Par Q10, $L(\mu,\nu)\subseteq L$ avec $\mu\ge1$. Soit $N=\mu+1$ : pour $n\ge N$, $d_n\ge n>\mu$. Choisissons $k$ avec $u_p:=\nu+k\mu\ge u_N$, et soit $q>p$ tel que $u_q=\nu+(k+1)\mu=u_p+\mu$. Alors $u_{q-1}\ge u_p$, donc $d_{q-1}=u_q-u_{q-1}\le\mu$, contredisant $d_{q-1}>\mu$ (car $q-1\ge N$). **Conclusion** : $L$ n'est pas rationnel.
 
 > [!PIEGE]
-> Ne pas écrire « les écarts croissants interdisent toute progression » : une progression peut se cacher dans une suite à écarts croissants si on ne regarde pas les bons indices. L'argument décisif est l'inégalité $d_{q-1}\le\mu$ ci-dessus.
+> Ne pas se contenter d'écrire « les écarts croissants interdisent toute progression » : deux termes consécutifs de la progression ne sont pas forcément deux termes consécutifs de la suite $(u_n)$. L'argument décisif est l'inégalité $d_{q-1}\le\mu$ ci-dessus.
 
 ### Q12
 > [!INDICATION]
-> Si $L=\{a^{n^2}\}$ était rationnel, Q10 donnerait une infinité de carrés en progression arithmétique : $\nu+k\mu=x_k^2$. Écrire la différence de deux carrés consécutifs et factoriser.
+> Le plus court : appliquer Q11 à $u_n=n^2$, en calculant $u_{n+1}-u_n$.
+
+> [!INDICATION]
+> Autre voie : si $L=\{a^{n^2}\}$ était rationnel, Q10 donnerait une infinité de carrés en progression arithmétique : $\nu+k\mu=x_k^2$. Écrire la différence de deux carrés consécutifs et factoriser.
 
 #### Solution
-Supposons $L$ rationnel. Par Q10, $\nu+k\mu=x_k^2$ pour tout $k$, avec $x_k\in\mathbb{N}$ strictement croissante et $x_k\to\infty$. Alors :
+Avec $u_n=n^2$, on a $u_{n+1}-u_n=2n+1$ : cette suite est positive et strictement croissante, donc Q11 s'applique et $L$ n'est pas rationnel.
+
+Vérification directe à partir de Q10 : $L$ est infini ; s'il était rationnel, on aurait $\nu+k\mu=x_k^2$ pour tout $k$, où $(x_k)$ est une suite strictement croissante d'entiers naturels, donc de limite $+\infty$. Alors :
 
 $$x_{k+1}^2-x_k^2=\mu$$
 
@@ -187,7 +235,7 @@ Or $x_{k+1}-x_k\ge1$ et $x_{k+1}+x_k\to\infty$ : le membre de gauche tend vers $
 
 ## Seconde partie — Algorithmique et programmation (Caml)
 
-Cette partie compte le nombre de multiplications nécessaires au calcul de $a^n$ dans un monoïde $(U,\times,e)$ quelconque : on définit des « suites pour l'obtenir de la puissance $n$ » (exposants croissants, chaque exposant somme de deux exposants précédents), on borne leur longueur par $\lceil\log_2 n\rceil\le\ell-1\le 2\lfloor\log_2 n\rfloor$, puis on programme en Caml.
+Cette partie compte le nombre de multiplications nécessaires au calcul de $a^n$ dans un monoïde $(U,\times,e)$ quelconque : on définit des « suites pour l'obtention de la puissance $n$ » (exposants croissants, chaque exposant somme de deux exposants précédents), on encadre le nombre minimal $m$ de multiplications par $\lceil\log_2 n\rceil\le m\le 2\lfloor\log_2 n\rfloor$, puis on programme en Caml.
 
 **Rappel de cours.** $a^0=e$ et $a^n=a^{n-1}\times a$ ; par associativité, $a^n=a^i\times a^j$ dès que $i+j=n$. Une suite pour la puissance $n$ est une suite strictement croissante $(n_0,\dots,n_r)$ d'entiers avec $n_0=1$, $n_r=n$ et $n_k=n_i+n_j$ pour deux indices $i,j<k$ ; elle correspond à $r$ multiplications. En Caml : les listes se construisent par `x :: l` et `l1 @ l2`, la longueur fournie est `longueur`, l'inversion fournie est `inverse` ; les vecteurs s'accèdent par `t.(k)`, `vect_length t` donne leur taille, `make_vect h v` crée un vecteur de $h$ fois `v` (`Array.make` en OCaml standard) ; `ref`, `:=`, `!` servent aux références ; `*.` est le produit de deux `float`.
 
@@ -199,14 +247,14 @@ Cette partie compte le nombre de multiplications nécessaires au calcul de $a^n$
 > Pour la famille qui atteint exactement la borne : penser aux puissances de 2 (carrés successifs).
 
 #### Solution
-Notons $M_k$ l'exposant maximal calculable après $k$ multiplications : $M_0=1$ et $M_{k+1}\le 2M_k$ (un produit $a^i\times a^j$ avec $i,j\le M_k$ donne $i+j\le 2M_k$). Donc $M_k\le 2^k$. Pour obtenir $a^n$ il faut $n\le 2^k$, d'où $k\ge\log_2 n$, et comme $k$ est entier, $k\ge\lceil\log_2 n\rceil$ (donc a fortiori $k\ge\lfloor\log_2 n\rfloor$) :
+Notons $M_k$ l'exposant maximal calculable après $k$ multiplications : $M_0=1$ et $M_{k+1}\le 2M_k$ (un produit $a^i\times a^j$ avec $i,j\le M_k$ donne $i+j\le 2M_k$). Donc $M_k\le 2^k$. Pour obtenir $a^n$ il faut $n\le 2^k$, d'où $k\ge\log_2 n$, et comme $k$ est entier, $k\ge\lceil\log_2 n\rceil$ :
 
 $$k\ge\lceil\log_2 n\rceil$$
 
 Pour $n=2^p$, la suite $(1,2,4,\dots,2^p)$ par carrés successifs a pour longueur $p+1$, soit exactement $p=\lfloor\log_2 n\rfloor=\lceil\log_2 n\rceil$ multiplications. La famille $n=2^p$ ($p\ge0$) est infinie et atteint exactement la borne.
 
 > [!METHODE]
-> Borne du « doublage » : toute chaîne de multiplications de $a^n$ vérifie $m\ge\lceil\log_2 n\rceil$ ; égalité seulement pour les $n=2^p$ (par unicité du chemin de doublage).
+> Borne du « doublage » : toute chaîne de multiplications de $a^n$ vérifie $m\ge\lceil\log_2 n\rceil$ ; il y a égalité pour les $n=2^p$ (carrés successifs), mais pas seulement : $a^3$ s'obtient en $2=\lceil\log_2 3\rceil$ multiplications.
 
 ### Q14
 > [!INDICATION]
@@ -236,7 +284,7 @@ let rec par_division n =
 Exemple : `par_division 14` renvoie `[1; 2; 3; 6; 7; 14]`.
 
 > [!PIEGE]
-> `n / 2` est la division entière (floor) en Caml sur les `int` — c'est bien la partie entière par défaut demandée. Ne pas confondre avec la division réelle `/` des `float`.
+> `n / 2` est la division entière en Caml sur les `int` — pour $n>0$, c'est bien la partie entière par défaut demandée. Ne pas confondre avec la division des `float`, notée `/.`.
 
 ### Q16
 > [!INDICATION]
@@ -260,7 +308,7 @@ La borne est atteinte pour une infinité de valeurs de $n$.
 
 ### Q17
 > [!INDICATION]
-> Écrire $n$ en binaire (bits de poids croissant, comme `binaire_inverse`). La suite contient les puissances $2,4,\dots,2^k$ (doublings) et, à chaque bit égal à 1, la somme partielle courante.
+> Écrire $n$ en binaire (bits de poids croissant, comme `binaire_inverse`). La suite contient les puissances $2,4,\dots,2^k$ (doublements) et, à chaque bit égal à 1, la somme partielle courante.
 
 > [!INDICATION]
 > Vérifier sur l'exemple $n=101$ de l'énoncé : bits $1,0,1,0,0,1,1$, sommes partielles $1,5,37,101$.
@@ -347,7 +395,7 @@ Exemple : `suite_3 3` renvoie `[1; 2; 3; 6; 9; 18; 27]`.
 
 ### Q22
 > [!INDICATION]
-> Même schéma que Q20, avec trois ajouts : $5^{k+1}=4\cdot5^k+5^k$, et $4m$ s'obtient depuis $m$ par deux doublings ($2m=m+m$, $4m=2m+2m$).
+> Même schéma que Q20, avec trois ajouts : $5^{k+1}=4\cdot5^k+5^k$, et $4m$ s'obtient depuis $m$ par deux doublements ($2m=m+m$, $4m=2m+2m$).
 
 > [!INDICATION]
 > Longueur : $3k+1$ pour $5^k$ ; vérifier sur $n=125=5^3$ et comparer à `par_division` (longueur 12, Q14).
@@ -377,7 +425,7 @@ La suite $(1,2,3,5,10,15)$ convient : $2=1+1$, $3=2+1$, $5=2+3$, $10=5+5$, $15=5
 #### Solution
 ```ocaml
 let chercher_indice t k =
-  let val = t.(k) in
+  let valeur = t.(k) in
   let i_res = ref 0 in
   let j_res = ref 0 in
   let trouve = ref false in
@@ -385,7 +433,7 @@ let chercher_indice t k =
   while !i < k && !trouve = false do
     let j = ref !i in
     while !j < k && !trouve = false do
-      if t.(!i) + t.(!j) = val then begin
+      if t.(!i) + t.(!j) = valeur then begin
         trouve := true;
         i_res := !i;
         j_res := !j
@@ -443,7 +491,7 @@ Principe : `suite_optimale n` initialise `meilleure := []` et appelle `suite_opt
 
 ### Q27
 > [!INDICATION]
-> Traduire le principe de Q26 : fonction auxiliaire `nieme` pour lire le $k$-ième élément d'une liste, récursion `explore` avec la référence `meilleure`, boucles `for` sur les couples d'indices.
+> Traduire le principe de Q26 : fonction auxiliaire `nieme` pour lire le $k$-ième élément d'une liste, récursion `suite_optimale_rec` sur la suite en cours, avec la référence `meilleure` en paramètre, boucles `for` sur les couples d'indices.
 
 #### Solution
 ```ocaml
@@ -451,29 +499,30 @@ let rec nieme l k =
   if k = 0 then hd l
   else nieme (tl l) (k - 1)
 
-let rec suite_optimale_rec n =
-  let meilleure = ref [] in
-  let rec explore suite =
-    let h = longueur suite in
-    let dernier = nieme suite (h - 1) in
-    if dernier = n then begin
-      if !meilleure = [] || longueur suite < longueur !meilleure then
-        meilleure := suite
-    end
-    else begin
-      for i = 0 to h - 1 do
-        for j = i to h - 1 do
-          let s = nieme suite i + nieme suite j in
-          if s > dernier && s <= n then explore (suite @ [s])
-        done
+let rec suite_optimale_rec n suite meilleure =
+  let h = longueur suite in
+  let dernier = nieme suite (h - 1) in
+  if dernier = n then begin
+    if !meilleure = [] || h < longueur !meilleure then
+      meilleure := suite
+  end
+  else begin
+    for i = 0 to h - 1 do
+      for j = i to h - 1 do
+        let s = nieme suite i + nieme suite j in
+        if s > dernier && s <= n then
+          suite_optimale_rec n (suite @ [s]) meilleure
       done
-    end
-  in
-  explore [1];
-  !meilleure
+    done
+  end
 
-let suite_optimale n = suite_optimale_rec n
+let suite_optimale n =
+  let meilleure = ref [] in
+  suite_optimale_rec n [1] meilleure;
+  !meilleure
 ```
+
+L'énoncé écrit « `suite_optimale_rec n` renvoie une liste » : on comprend que c'est `suite_optimale n` qui renvoie la suite, la fonction récursive recevant en plus la suite en cours de construction et la référence `meilleure`.
 
 Exemple : `suite_optimale 15` renvoie une suite de longueur $6$, par exemple `[1; 2; 3; 5; 10; 15]` (Q23).
 
@@ -491,6 +540,4 @@ Exemple : `suite_optimale 15` renvoie une suite de longueur $6$, par exemple `[1
 
 **Pré-requis à revoir** : automates finis (déterminisation, émondage, langages rationnels), division euclidienne et parties entières, écriture binaire d'un entier, complexité (notations $O$), listes et vecteurs en Caml.
 
-**Questions classiques transposables** : Q9–Q10 (lemme du lasso et progression contenue, base de nombreux exercices sur les langages unaires), Q11–Q12 (non-rationalité par « gaps » croissants ou carrés), Q13/Q16 (bornes $\log$ d'une chaîne de multiplications, exponentiation rapide), Q20/Q22 (suites ad hoc pour $a^k$ et $b^k$), Q24–Q25 (recherche d'indices dans un tableau trié, mémoïsation dans un vecteur), Q26–Q27 (backtracking exhaustif).
-
-**Limites** : les figures des automates $\mathcal{A}_\alpha$ (Q2) et $\mathcal{A}_\beta$ (Q3), donc aussi les valeurs exactes de Q4–Q5, ne sont pas lisibles dans l'extraction texte du sujet → méthodes et réponses paramétriques, aucune valeur inventée ; la revue détaille ces limites et les points à vérifier sur le PDF original.
+**Questions classiques transposables** : Q9–Q10 (lemme du lasso et progression contenue, base de nombreux exercices sur les langages unaires), Q11–Q12 (non-rationalité par écarts croissants ou carrés), Q13/Q16 (bornes $\log$ d'une chaîne de multiplications, exponentiation rapide), Q20/Q22 (suites ad hoc pour $a^k$ et $b^k$), Q24–Q25 (recherche d'indices dans un tableau trié, mémoïsation dans un vecteur), Q26–Q27 (backtracking exhaustif).

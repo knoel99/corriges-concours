@@ -4,16 +4,18 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve mutualisée CCINP / E3A-Polytech (FP4), épreuve commune aux filières MP, PC, PSI, TSI et TPC, session 2021 : **4 heures**, usage de tout document et de toute machine interdit. Deux exercices évalués indépendamment mais formant un ensemble cohérent :
 
 - **Résumé de texte (10 points sur 30)** : résumer en **100 mots (± 10 %)**, soit 90 à 110 mots, un extrait de Gustave-Nicolas Fischer, *Le Ressort invisible, Vivre l'extrême* (Seuil, 1994, p. 28-31) ; indiquer impérativement le nombre total de mots et poser **un trait vertical tous les vingt mots**. Convention de décompte du sujet : un mot est toute unité typographique signifiante séparée d'une autre par un espace ou un tiret (« c'est-à-dire » = 4 mots, « après-midi » = 2 mots, « j'espère » = 2 mots), sauf quand les unités seules n'ont pas de sens (« aujourd'hui » = 1 mot, « socio-économique » = 1 mot) ; « a-t-il » = 2 mots ; un pourcentage, une date, un sigle = 1 mot.
-- **Dissertation (20 points sur 30)** : à partir de la citation des lignes 43-44 — « Ainsi, c'est en faisant disparaître à notre tour ce que nous avons perdu que nous pouvons continuer notre vie et peut-être la refaire. » — « Dans quelle mesure votre lecture des œuvres du programme vous permet-elle de souscrire à ce jugement de Gustave-Nicolas Fischer ? » Le programme est celui du thème de la mort : Épicure, *Lettre à Ménécée* (vers 300 av. J.-C.) ; Montaigne, *Essais*, I, 20, « Que philosopher, c'est apprendre à mourir » (1580) ; Jankélévitch, *La Mort* (Flammarion, 1977).
+- **Dissertation (20 points sur 30)** : à partir de la citation des lignes 43-44 — « Ainsi, c'est en faisant disparaître à notre tour ce que nous avons perdu que nous pouvons continuer notre vie et peut-être la refaire. » — « Dans quelle mesure votre lecture des œuvres du programme vous permet-elle de souscrire à ce jugement de Gustave-Nicolas Fischer ? » Le thème « La force de vivre » réunit *La Supplication* de Svetlana Alexievitch, *Les Contemplations* de Victor Hugo (livres IV, « Pauca meae », et V, « En marche ») et *Le Gai Savoir* de Friedrich Nietzsche (préface à la seconde édition et livre IV).
 
-**Enjeu commun des deux exercices** : la situation extrême comme perte et comme confrontation à la mort. Le texte de Fischer analyse le temps propre de l'extrême (irréversible, ramené à l'instant présent), la perte d'un objet vital (sida, camp, mort d'un proche) et le deuil comme condition de la survie ; le résumé doit restituer cette argumentation, la dissertation doit l'éprouver par les œuvres du programme, sans la tenir pour démontrée par le seul prestige de l'auteur. La présentation générale et la correction de la langue peuvent coûter jusqu'à 2 points sur 20.
+**Enjeu commun des deux exercices** : la situation extrême comme perte et comme confrontation à la mort. Le texte de Fischer analyse le temps propre de l'extrême (irréversible, ramené à l'instant présent), la perte d'un objet vital (sida, camp, mort d'un proche) et le deuil comme condition de la survie. Il examine enfin ce que révèle la chute des protections sociales. Le résumé doit restituer ces trois moments. La dissertation confronte le jugement des lignes 43 et 44 aux œuvres du programme. La présentation générale et la correction de la langue peuvent coûter jusqu'à 2 points sur 20. Le sujet demande d'écrire FIN au terme de la composition.
 
-**Difficulté et gestion du temps** : le résumé est très court — 90 à 110 mots obligent à hiérarchiser sévèrement (les trois mouvements du texte, un mécanisme, pas d'exemple développé). La dissertation, notée double, demande une problématisation fine de la forme « dans quelle mesure souscrire à ce jugement ». Répartition indicative : 30 min de lecture attentive du texte et repérage de la citation ; 45 à 60 min pour le résumé (construction, rédaction, décompte des mots) ; 2 h 15 pour la dissertation (analyse du sujet, plan, rédaction, relecture).
+**Difficulté et gestion du temps** : le résumé est très court — 90 à 110 mots obligent à hiérarchiser sévèrement (les trois mouvements du texte, un mécanisme, pas d'exemple développé). La dissertation, notée double, demande une problématisation fine de la question introduite par « Dans quelle mesure ». Répartition indicative : 30 min de lecture attentive du texte et repérage de la citation ; 45 à 60 min pour le résumé (construction, rédaction, décompte des mots) ; 2 h 15 pour la dissertation (analyse du sujet, plan, rédaction, relecture).
 
 **Le plan proposé ci-dessous est un plan possible**, non un corrigé type : toute problématique cohérente et effectivement traitée peut réussir.
 
@@ -26,41 +28,41 @@
 ### Document 1 — Gustave-Nicolas Fischer, *Le Ressort invisible, Vivre l'extrême* (Seuil, 1994), p. 28-31
 
 > [!INDICATION]
-> Relevez d'abord la définition de la situation extrême et les deux grands temps du texte : la temporalité propre à l'extrême, puis la perte et le deuil. Quels connecteurs organisent le passage de l'un à l'autre ?
+> Repérez les reprises de « situation extrême » au début des paragraphes. Quel aspect de l'expérience chacune introduit-elle ?
 
 > [!INDICATION]
-> Dans le premier temps, quels couples d'oppositions structurent l'analyse (temps arrêté et dévié, horizon absent, instant présent précieux, temps cyclique du quotidien contre temps irréversible de l'extrême, vie éternelle contre vie fugitive) ?
+> Aux lignes 1 à 28, en quoi la perception habituelle du temps nous protège-t-elle ? Qu'est-ce qui change quand notre vie devient incertaine ?
 
 > [!INDICATION]
-> Dans le second temps, quelles pertes Fischer énumère-t-il, quelle notion empruntée à Freud introduit-il (lignes 33-37), et quelle thèse sur la survie conclut le passage (lignes 38-44) ? Que reste-t-il du texte après la ligne 44 (métaphore du fruit) ?
+> Aux lignes 29 à 44, que dit le texte de la difficulté du deuil ? Comment exprimer ensuite, sans reprendre l'image du fruit, ce que l'épreuve révèle de chacun (l. 45-61) ?
 
 #### Solution
 
-**Thèse** : la situation extrême bouleverse le vécu du temps (un temps « entre parenthèses », sans horizon, ramené à l'instant présent, vécu comme irréversible) et se définit comme perte d'un objet vital ; la survie psychique passe par le travail de deuil, c'est-à-dire par l'acceptation de la perte et le désinvestissement de l'objet perdu.
+**Thèse** : la situation extrême bouleverse le vécu du temps (un temps « entre parenthèses », sans horizon, ramené à l'instant présent, vécu comme irréversible) et se définit comme perte d'un objet vital ; la survie psychique passe par le travail de deuil, c'est-à-dire par l'acceptation de la perte et le désinvestissement de l'objet perdu. Une fois nos protections sociales arrachées, notre capacité à faire face se découvre et se mesure.
 
 **Mouvements du texte** :
 
-1. **La temporalité de l'extrême (l. 1-27)** : le déroulement ordinaire du temps est arrêté, dévié ; il se construit un temps entre parenthèses, sans horizon et parfois sans issue, ramené à l'heure, à la demi-journée, à la journée, à demain matin peut-être. Par absence de projet, on ne se projette plus que dans des échéances très rapprochées, la vie étant devenue fragile, éphémère. Le temps y est vécu comme irréversible, alors que le quotidien le vit comme cyclique, comme un éternel recommencement, parce que nous sommes incapables de réaliser que notre temps a une fin — nous vivons comme si notre temps était éternel. Pour celui qui vit l'extrême, au contraire, la reconnaissance du temps qui passe et du temps qui reste fait éprouver la finitude ; cette conscience de la fin proche engendre paradoxalement le désir de vivre intensément le temps qui reste : réaliser que la vie n'est qu'un souffle lui confère son prix extrême, celui d'exister encore.
+1. **La temporalité de l'extrême (l. 1-28)** : le déroulement ordinaire du temps est arrêté, dévié ; il se construit un temps entre parenthèses, sans horizon et parfois sans issue, ramené à l'heure, à la demi-journée, à la journée, à demain matin peut-être. La fragilité soudaine de la vie empêche d'abord de former des projets à long terme. Le temps y est vécu comme irréversible, alors que nous le percevons au quotidien comme cyclique, comme un éternel recommencement, parce que nous sommes incapables de réaliser que notre temps a une fin — nous vivons comme si notre temps était éternel. Pour celui qui vit l'extrême, au contraire, la reconnaissance du temps qui passe et du temps qui reste fait éprouver la finitude ; cette conscience de la fin proche engendre paradoxalement le désir de vivre intensément le temps qui reste : réaliser que la vie n'est qu'un souffle lui confère son prix extrême, celui d'exister encore.
 2. **La perte et le deuil (l. 29-44)** : toute situation extrême est une perte — séparation, privation souvent définitive d'un objet vital : le sida est une perte de la santé, le camp une perte de l'identité, la mort d'un proche la perte d'un être cher. Le deuil, notion introduite par Freud, est le travail psychique par lequel l'individu se détache progressivement, intérieurement, de ce qui le liait à l'objet perdu. Ce qu'on a perdu n'est pas facilement accepté comme perdu ; mais la condition de la survie propre réside dans cette acceptation, dans ce désinvestissement envers l'objet d'attachement. D'où le jugement cité en dissertation (l. 43-44).
-3. **L'épreuve de la vie et la métaphore du fruit (l. 45-60)** : la situation extrême est une mise à l'épreuve de la vie, à travers la confrontation à la mort. L'être humain ressemble à un fruit (peau = enveloppe socialisée, façade ou carapace ; noyau = ressort intérieur) ; quand la peau est arrachée et le noyau mis à nu, à vif comme une blessure mortelle, c'est la situation extrême — point de départ pour saisir ce que vivre implique dans cette condition.
+3. **L'épreuve de la vie et la métaphore du fruit (l. 45-61)** : la situation extrême est une mise à l'épreuve de la vie, à travers la confrontation à la mort. L'être humain ressemble à un fruit (peau = enveloppe socialisée, façade ou carapace ; noyau = ressort intérieur) ; quand la peau est arrachée et le noyau mis à nu, à vif comme une blessure mortelle, la résistance de chacun se révèle, avec ses limites. C'est de cette mise à nu que part l'enquête sur les conditions de la survie.
 
 **Ton et genre** : essai de psychologie et de philosophie de vulgarisation ; exemples cliniques et historiques (sida, camp, mort d'un proche) ; notion freudienne du deuil ; métaphore finale du fruit.
 
 ### Construire le résumé et répartir les mots
 
 > [!INDICATION]
-> Avec un budget de 90 à 110 mots, quelles sont les idées à garder impérativement (le temps de l'extrême vécu comme irréversible, la finitude et le désir de vivre le temps qui reste, la perte et le deuil comme condition de survie) et que faut-il couper (la métaphore du fruit, le détail des exemples) ?
+> Avec un budget de 90 à 110 mots, comment regrouper la réflexion sur le temps pour laisser une place aux deux autres mouvements ? Que pouvez-vous retrancher de l'énumération des pertes et de la comparaison finale ?
 
 > [!INDICATION]
-> Quels connecteurs du texte faut-il conserver pour que le résumé garde son mouvement (opposition, conséquence) ? Faut-il garder le statut des idées (une survie possible, non une guérison assurée) ?
+> Quel lien paradoxal unit la proximité de la mort au désir de vivre ? Le texte donne-t-il le même degré de certitude à la nécessité du deuil et à la possibilité de refaire sa vie ?
 
 #### Solution
 
 | Mouvement du texte | Ce que le résumé retient | Mots visés |
 |---|---|---:|
-| Temporalité de l'extrême | le temps ordinaire est interrompu ; un temps sans horizon, ramené à l'instant présent, vécu comme irréversible et précieux parce que la vie est fragile | 36 |
-| Finitude | la conscience de la mort proche fait éprouver la finitude et suscite le désir de vivre intensément le temps qui reste | 21 |
-| Perte et deuil | perte d'un objet vital (santé, identité, être cher) ; survivre exige d'accepter la perte et de se détacher de l'objet perdu | 47 |
+| Temporalité de l'extrême (l. 1-28) | L'avenir se rétrécit. La finitude que masquait la routine se fait sentir et donne son prix au présent. | 43 |
+| Perte et deuil (l. 29-44) | Le détachement progressif est difficile et nécessaire à la survie. Il peut permettre un nouveau départ. | 34 |
+| Mise à l'épreuve de soi (l. 45-61) | La disparition des protections sociales révèle les ressources intérieures dont chacun dispose pour vivre. | 27 |
 | **Total** | | **104** |
 
 > [!METHODE]
@@ -76,41 +78,41 @@
 
 #### Solution
 
-Toute situation extrême interrompt le temps ordinaire : il se construit un temps entre parenthèses, sans horizon, ramené à l'instant | présent vécu comme irréversible et comme le plus précieux, parce que la vie est devenue fragile.
+Toute situation extrême rend la vie si incertaine que nous peinons d'abord à envisager le lendemain. La routine nous | dissimulait que chaque jour passe sans retour. Désormais, la conscience douloureuse de notre fin prochaine avive notre désir de vivre | pleinement chaque instant.
 
-La conscience de la | mort proche fait éprouver la finitude et suscite le désir de vivre intensément le temps qui reste.
+Pareille épreuve nous prive d'un bien jugé vital. Pour survivre, il nous faut rompre progressivement les | liens affectifs qui nous y attachaient. Ce difficile travail de deuil rend parfois possible un nouveau départ.
 
-L'extrême est | aussi une perte : le sida ravit la santé, le camp l'identité, la mort d'un proche un être cher | Survivre exige d'accepter la perte et de se détacher de l'objet perdu : c'est alors seulement que la | vie peut se poursuivre.
+Face à la | mort, nos défenses sociales tombent, révélant notre capacité de résistance. Cette mise à nu permet de comprendre ce que vivre | exige alors de chacun.
 
 *(104 mots)*
 
-> [!PIEGE]
-> « Vivre intensément le temps qui reste » reformule à la fois la finitude éprouvée et le désir paradoxal qu'elle engendre ; ne pas séparer les deux idées, le texte les articule. La métaphore du fruit est absente du résumé : c'est un choix de compression, pas un oubli de thèse — elle sert surtout d'amorce à la dissertation.
+> [!JURY]
+> Le rapport 2021 (p. 3 à 6) invite à réunir en un seul mouvement la rupture avec le temps quotidien et le désir de vivre. On peut omettre les détails du fruit à condition de restituer ce que l'image explique. La résistance intérieure de chacun se révèle quand ses protections cèdent.
 
 ## Dissertation
 
-**Rappel de méthode.** La forme « Dans quelle mesure votre lecture des œuvres du programme vous permet-elle de souscrire à ce jugement ? » est une forme de discussion : on admet la portée du jugement, on en discute les limites, on précise ce à quoi on souscrit exactement. La citation (l. 43-44) porte sur la **condition de survie** après une perte : « faire disparaître à notre tour ce que nous avons perdu », c'est accepter la perte comme perdue, se désinvestir de l'objet. Les œuvres du programme doivent être éprouvées sur des points précis, pas récitées.
+**Rappel de méthode.** L'expression « Dans quelle mesure » appelle une discussion. Relisez le paragraphe que conclut « Ainsi » (l. 39-44). Fischer y évoque la difficulté d'accepter la perte, puis choisit dans la phrase à discuter un verbe plus fort. La différence entre ces deux formulations est au cœur du sujet.
 
-**Rappel de cours — la mort dans les œuvres du programme.** Épicure (*Lettre à Ménécée*, vers 300 av. J.-C.) : la mort est privation de sensation, « la mort n'est rien pour nous » ; ni bien ni mal, elle ne doit pas être crainte — mais la perte d'autrui est un mal présent, que le chagrin rend manifeste. Montaigne (*Essais*, I, 20, « Que philosopher, c'est apprendre à mourir », 1580) : philosopher, c'est apprendre à mourir — s'accoutumer à la finitude pour vivre librement, avec la mémoire des morts. Jankélévitch (*La Mort*, Flammarion, 1977) : la mort n'est pas une expérience possible en première personne, elle n'existe qu'à la troisième personne ; le temps est irréversible ; le deuil intériorise l'objet perdu (notion freudienne citée par le texte de Fischer).
+**Rappel de cours — La force de vivre.** Dans *La Supplication*, Alexievitch fait entendre plusieurs voix de survivants de Tchernobyl. Distinguez ce que chacun raconte de ce que suggère le rapprochement des récits. Dans *Les Contemplations*, l'ordre des poèmes des livres IV et V permet de suivre les changements de la parole du père. Chez Nietzsche, distinguez le récit de la convalescence dans la préface à la seconde édition et les expériences de pensée, vœux ou images que propose le livre IV du *Gai Savoir*.
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> Interrogez chaque verbe de la citation : « faire disparaître » — de quel type de disparition s'agit-il (oubli, mort, renoncement) ? « à notre tour » — qui disparaît, et comment ? « continuer notre vie et peut-être la refaire » — quelle différence entre continuer et refaire ?
+> Quel paradoxe y a-t-il à « faire disparaître » ce qui est déjà perdu ? Comparez le rôle du sujet dans « nous avons perdu » et dans « en faisant disparaître à notre tour ».
 
 > [!INDICATION]
-> Définissez les termes : perdre (subir une séparation définitive d'un objet vital), deuil / désinvestissement (travail psychique de détachement), survie. Quels présupposés le jugement engage-t-il (la perte comme condition de la vie plutôt que comme fin de la vie) ?
+> Aux lignes 39 à 44, quel lien peut subsister après la disparition effective d'un être ou d'un bien ? Quelle difficulté y aurait-il à le rompre ?
 
 > [!INDICATION]
-> Quelles bornes assigner au sujet : on discute la condition psychique de la survie après une perte extrême. Qu'est-ce qui serait hors sujet (l'oubli volontaire, une apologie du sacrifice, une psychologie individuelle coupée des œuvres du programme) ?
+> Sur quel verbe porte « peut-être » ? Que faudrait-il montrer en plus pour passer de la possibilité de continuer à vivre à celle de refaire sa vie ?
 
 #### Solution
 
 - **Perdre** : subir une séparation, une privation souvent définitive d'un objet tenu pour vital — la santé (sida), l'identité (camp), un être cher (mort d'un proche).
-- **« Faire disparaître à notre tour ce que nous avons perdu »** : accepter la perte comme perdue, rompre le lien affectif avec l'objet — le désinvestissement propre au travail de deuil ; « à notre tour » suggère qu'en perdant l'objet, une part de nous-mêmes disparaît aussi.
-- **« Continuer notre vie et peut-être la refaire »** : survivre psychiquement, puis reconstruire une existence ; « peut-être » marque l'incertitude de la reconstruction.
-- **La forme du sujet** (« dans quelle mesure souscrire ») invite à discuter la **portée** du jugement : la survie exige-t-elle vraiment cette « disparition », et que vaut la vie « refaite » ?
-- **Hors sujet** : l'oubli volontaire ou la négation de la perte ; une morale du sacrifice ; une dissertation générale sur la mort qui ne parte pas de la perte vécue.
+- **« en faisant disparaître à notre tour »**. La perte s'impose à nous. Nous deviendrions ensuite les auteurs d'une seconde disparition, intérieure cette fois, en dénouant le lien affectif qui subsiste. Ce travail de deuil, ou désinvestissement, va au-delà du constat de l'absence.
+- **« continuer notre vie et peut-être la refaire »**. La première possibilité est de tenir malgré la perte. La seconde suppose que l'existence trouve une orientation nouvelle. Le verbe « pouvons » exprime une possibilité et « peut-être » rend la reconstruction particulièrement incertaine.
+- **Portée du jugement.** Le détachement est-il indispensable pour continuer ? Suffit-il à rendre possible un nouveau départ ? Il faut examiner les deux questions à partir des œuvres.
+- **Hors sujet.** Un exposé général sur la mort ou un inventaire des moyens de surmonter la souffrance laisserait de côté l'acte précis que Fischer met en rapport avec la survie. L'oubli et le déni peuvent se discuter si l'on précise leur rapport au détachement.
 
 ## Problématique
 
@@ -118,69 +120,70 @@ L'extrême est | aussi une perte : le sida ravit la santé, le camp l'identité,
 > Mettez en tension « faire disparaître » et « refaire » : si la survie exige de faire disparaître ce que l'on a perdu, quelle vie peut-on refaire sur cette disparition ?
 
 > [!INDICATION]
-> La question « dans quelle mesure » appelle une réponse nuancée : quelles raisons d'admettre le jugement (la survie passe par l'acceptation de la perte), quelles raisons de le limiter (la « disparition » n'est pas un oubli) ?
+> Qu'arrive-t-il si le lien dont il faudrait se déprendre est aussi ce qui donne une raison d'agir ?
 
 #### Solution
 
-**Dans quelle mesure la survie après une perte extrême exige-t-elle de « faire disparaître » ce que l'on a perdu — et quelle vie peut-on alors « refaire » ?** Cette formulation conserve la force du jugement de Fischer (la condition de survie est l'acceptation de la perte) tout en ouvrant la discussion sur le sens de cette « disparition » et sur la valeur de la vie « refaite ».
+**Dans quelle mesure la survie après une perte extrême exige-t-elle de « faire disparaître » ce que l'on a perdu, et quelle vie peut-on alors « refaire » ?** La difficulté tient à ce que le même attachement peut nous enfermer dans l'attente du passé ou soutenir un projet. Il reste à savoir si l'action exige que ce lien soit rompu ou si elle peut le transformer.
 Variante acceptable : *Faut-il, pour continuer à vivre après une perte, renoncer à ce que l'on a perdu — et que reste-t-il alors de la vie ?*
 
 ## Plan détaillé
 
-Le plan part de ce que le jugement a de fondé (la perte comme épreuve qui révèle le prix de la vie), montre ensuite que la survie exige effectivement d'accepter la perte (le deuil comme désinvestissement), et discute enfin ce que « faire disparaître » signifie exactement, pour aboutir à une souscription mesurée. Ce n'est ni un plan chronologique ni un catalogue d'auteurs : chaque partie fait progresser la réponse à la problématique.
+On examine d'abord ce qui, dans l'attachement, peut empêcher de vivre, puis ce qu'une rupture complète ferait perdre. Reste à éprouver le sens de la relation proposée par Fischer. Le détachement doit-il précéder la reprise de la vie ou peut-il aussi en résulter ?
 
-### Partie I — La perte confronte à la mort et révèle le prix du temps
-
-> [!INDICATION]
-> Chez Fischer : en quoi le temps de l'extrême est-il arrêté, sans horizon, irréversible, et pourquoi l'instant présent devient-il le plus précieux ?
+### Partie I — Renoncer à attendre le retour du passé pour retrouver un avenir
 
 > [!INDICATION]
-> Chez Épicure (*Lettre à Ménécée*) : pourquoi « la mort n'est rien pour nous » — et pourquoi cette thèse vaut-elle pour notre propre mort, pas pour la perte de l'autre ? Chez Jankélévitch (*La Mort*, 1977) : en quoi la mort n'est-elle connaissable qu'à la troisième personne, et que fait l'irréversible au prix du temps présent ?
+> Dans le quatrième poème de « Pauca meae », que demande le père à son entourage ? Comparez cette attente à celle de la villageoise restée seule après l'évacuation dans *La Supplication*.
+
+> [!INDICATION]
+> Rapprochez la prière d'« À Villequier » du vœu de Nietzsche au § 276. Que deviennent les accusations dans chacun des textes ? Que reste-t-il de la douleur ?
 
 #### Solution
 
-- **I.1 — Le temps de l'extrême.** Fischer : temps entre parenthèses, sans horizon, ramené à l'instant présent ; vécu comme irréversible (contre le temps cyclique, l'éternel recommencement du quotidien) ; la conscience de la finitude (temps qui passe, temps qui reste) fait désirer de vivre intensément le temps restant — la vie, reconnue comme un souffle, acquiert son prix extrême.
-- **I.2 — La mort comme horizon.** Épicure : la mort est privation de sensation, ni bien ni mal, « la mort n'est rien pour nous » — il ne faut pas la craindre ; mais le chagrin de la perte d'autrui est un mal présent. Jankélévitch : la mort n'est pas une expérience de première personne, elle n'existe qu'à la troisième personne ; elle rend chaque vie irréversible et donne son sérieux au temps présent.
-- *Transition* : la confrontation à la mort révèle le prix de la vie ; mais la perte d'un objet vital met en jeu la survie elle-même.
+- **I.1 — Une attente qui suspend le présent.** Le père croit entendre sa fille à la porte. La villageoise espère que ses voisins reviendront. Malgré la différence des pertes, chacun attend de l'avenir qu'il lui rende le passé.
+- **I.2 — L'initiative du survivant.** Dans « À Villequier », cesser d'accuser Dieu laisse place aux larmes. Au § 276, l'*amor fati* engage à chercher la beauté dans la nécessité. Au-delà de la différence entre prière et vœu philosophique, chacun agit sur sa manière de répondre à l'irréversible.
+- *Transition.* Cesser de réclamer le retour de l'être aimé oblige-t-il à cesser de l'aimer ?
 
-### Partie II — Le deuil comme condition de la survie : accepter de perdre
-
-> [!INDICATION]
-> Chez Fischer : quelles pertes énumère-t-il, et en quoi le deuil (notion freudienne) est-il un désinvestissement progressif de l'objet perdu, exigé pour survivre ?
+### Partie II — Le lien qui subsiste peut donner une raison de vivre
 
 > [!INDICATION]
-> Chez Montaigne (*Essais*, I, 20, 1580) : en quoi « apprendre à mourir » permet-il de perdre sans être détruit ? Chez Épicure : en quoi ne pas craindre la mort permet-il de vivre intensément le temps qui reste ?
+> Qui attend qui dans « Demain, dès l'aube… » ? À quel moment la destination du voyage apparaît-elle ? Au § 279 du *Gai Savoir*, que reste-t-il aux amis dont les routes se séparent ?
+
+> [!INDICATION]
+> Comparez la porte que le père espère voir s'ouvrir chez Hugo et celle que conserve Nikolaï Kalouguine. Pourquoi ce dernier hésite-t-il à raconter ce qu'il a vécu ? Qu'apprend-on du pompier en écoutant son épouse dans le prologue de *La Supplication* ?
 
 #### Solution
 
-- **II.1 — La perte comme enjeu de survie.** Fischer : sida = perte de la santé, camp = perte de l'identité, mort d'un proche = perte d'un être cher ; le deuil est le travail psychique de détachement ; ce qu'on a perdu n'est pas facilement accepté comme perdu, mais la survie exige cette acceptation — le désinvestissement.
-- **II.2 — Apprendre à mourir pour vivre.** Montaigne : philosopher, c'est apprendre à mourir — s'accoutumer à la finitude pour vivre plus librement. Épicure : ne pas craindre la mort, c'est ne pas gaspiller le temps qui reste ; vivre intensément l'instant présent, c'est déjà « refaire » sa vie dans la conscience de la finitude.
-- *Transition* : mais cette « disparition » exigée ne risque-t-elle pas de vider de son sens la vie qu'elle permet de continuer ?
+- **II.1 — La fidélité donne un avenir à l'action.** Chez Hugo, la promesse d'aller fleurir la tombe engage le père envers sa fille. Chez Nietzsche, l'éloignement des deux navires dit à la fois la nécessité de se séparer et le prix que garde l'amitié.
+- **II.2 — Témoigner pour les disparus.** La porte de Kalouguine permet d'accomplir un rite familial. Son récit conteste l'oubli qui menace sa fille. La parole de la veuve du pompier restitue à l'homme irradié son identité d'époux.
+- *Transition.* Si l'attachement peut soutenir une action, en quoi consiste le travail qui revient au survivant ?
 
-### Partie III — « Faire disparaître » ne signifie pas oublier : la vie « refaite » porte la trace de la perte
-
-> [!INDICATION]
-> Chez Jankélévitch : pourquoi la mort de l'autre ne peut-elle être « faite sienne » en première personne — et qu'ajoute le deuil à la perte (l'intériorisation de l'objet perdu, chez Freud) ?
+### Partie III — Reprendre une activité transforme le lien et permet parfois de refaire sa vie
 
 > [!INDICATION]
-> Chez Épicure : si la mort n'est rien pour nous, que prouve le chagrin de la perte ? Chez Montaigne : en quoi la vie continue-t-elle portée par la mémoire des morts ? Que répond-on finalement à la question « dans quelle mesure souscrire au jugement » ?
+> Au § 304, dans quelles circonstances les feuilles jaunies se détachent-elles de l'arbre ? Rapprochez cette image du passage de « Charles Vacquerie » à « À Aug. V. ». Que demande le père à Auguste ?
+
+> [!INDICATION]
+> Revenez à la villageoise de *La Supplication*. Qu'attend-elle désormais ? Aux paragraphes 3 et 4 de la préface du *Gai Savoir*, comment la maladie a-t-elle changé la manière de penser et de sentir du convalescent ?
 
 #### Solution
 
-- **III.1 — La disparition n'est pas un oubli.** Jankélévitch : la mort de l'autre ne peut être vécue en première personne ; le deuil intériorise l'objet perdu (Freud) — on s'y identifie, il devient une part de soi. « Faire disparaître à notre tour » = mourir un peu soi-même avec l'autre, non l'effacer.
-- **III.2 — Le prix de ce qui est perdu.** Épicure : si la mort n'est rien pour nous, le chagrin prouve que l'autre n'était pas rien pour nous ; une vie « refaite » qui nierait la perte nierait ce qui faisait le prix du lien. Montaigne : vivre avec la mémoire de ceux que l'on a perdus.
-- *Aboutissement* : souscrire au jugement dans la mesure où il décrit la condition de la survie (accepter la perte, se désinvestir) ; refuser d'y voir un oubli — la vie « refaite » porte la trace de la perte, et c'est cette trace qui lui donne son prix.
+- **III.1 — Agir peut produire le détachement.** Chez Nietzsche, l'activité détermine ce à quoi l'on renonce. Transposons cette idée au deuil. Dans le premier poème d'« En marche », le père invite Auguste à devenir le frère de ses fils. En s'adressant à un vivant, il donne une autre forme à sa fidélité aux morts.
+- **III.2 — Ce que réserve « peut-être ».** La villageoise a cessé d'espérer le retour de ses voisins, mais elle dit attendre la mort. Le convalescent de la préface, lui, trouve jusque dans la perte de ses certitudes une façon nouvelle d'aimer la vie. Le seul renoncement ne garantit donc pas la reconstruction.
+- *Aboutissement.* On peut avoir à abandonner l'exigence de retrouver le passé à l'identique. Une fidélité active reste compatible avec cette renonciation et peut contribuer à refaire sa vie.
 
 ## Références et exemples
 
 | Référence ou exemple | Ce qu'il apporte | Où il sert dans le plan |
 |---|---|---|
-| Épicure, *Lettre à Ménécée* (vers 300 av. J.-C.) | « La mort n'est rien pour nous » : privation de sensation, ni bien ni mal, à ne pas craindre ; mais le chagrin de la perte d'autrui est un mal présent | I.2 (horizon), II.2 (vivre le temps qui reste), III.2 (prix de l'autre) |
-| Montaigne, *Essais*, I, 20, « Que philosopher, c'est apprendre à mourir » (1580) | Apprendre à mourir = s'accoutumer à la finitude pour vivre librement ; vivre avec la mémoire des morts | II.2 (perdre sans être détruit), III.2 (mémoire) |
-| Jankélévitch, *La Mort* (Flammarion, 1977) | La mort n'est pas une expérience de première personne, elle n'existe qu'à la troisième personne ; temps irréversible ; deuil comme intériorisation | I.2 (irréversible), III.1 (disparition ≠ oubli) |
-| Fischer, *Le Ressort invisible, Vivre l'extrême* (Seuil, 1994), p. 28-31 | Temps de l'extrême ; pertes (sida, camp, mort d'un proche) ; deuil comme désinvestissement ; métaphore du fruit | I.1, II.1, amorce de la copie |
-| Freud, notion de deuil (citée par le texte, l. 36) | Travail de deuil : détachement progressif, puis intériorisation de l'objet perdu | II.1, III.1 |
-| La métaphore du fruit (peau arrachée, noyau à vif, l. 48-60) | La situation extrême comme mise à nu de soi, confrontation à la mort | Amorce, III.1 |
+| Hugo, *Les Contemplations*, IV, 4 et 15 (« À Villequier ») | L'attente à la porte, puis la distinction entre renoncer à accuser et renoncer à pleurer | I.1, I.2 |
+| Hugo, IV, 14 (« Demain, dès l'aube… »), IV, 17 (« Charles Vacquerie ») et V, 1 (« À Aug. V. ») | L'emploi du futur dans le récit du pèlerinage et la fraternité proposée à Auguste | II.1, III.1 |
+| Alexievitch, *La Supplication*, « Monologue sur ce dont on peut parler avec les vivants et les morts » | La villageoise passe de l'attente des voisins à celle de la mort | I.1, III.2 |
+| Alexievitch, prologue et témoignage de Nikolaï Kalouguine | Le récit de la veuve du pompier et le témoignage du père préservent la singularité des disparus | II.2 |
+| Nietzsche, *Le Gai Savoir*, IV, §§ 276 et 279 | Le vœu d'aimer la nécessité, puis l'image des deux navires qui s'éloignent | I.2, II.1 |
+| Nietzsche, IV, § 304 et préface à la seconde édition, §§ 3 et 4 | L'action conduit à renoncer. La convalescence rend possible une autre manière d'aimer la vie. | III.1, III.2 |
+| Fischer, *Le Ressort invisible, Vivre l'extrême* (Seuil, 1994), p. 28-31 | Image du fruit (l. 48-59) et travail du deuil (l. 34-44) | Amorce et formulation du problème |
 
 ## Dissertation rédigée
 
@@ -189,40 +192,56 @@ Le plan part de ce que le jugement a de fondé (la perte comme épreuve qui rév
 
 #### Solution
 
-Dans *Le Ressort invisible, Vivre l'extrême*, Fischer compare l'être humain à un fruit formé d'une peau et d'un noyau : la peau, c'est l'enveloppe socialisée que l'expérience construit, tantôt façade, tantôt carapace, tantôt pure apparence ; le noyau, c'est ce qui est au fond de nous, notre ressort intérieur. Que se passe-t-il quand cette enveloppe est soudain arrachée, quand nous sommes dépouillés et que le noyau du fruit est mis à nu, à vif comme une blessure mortelle ? C'est alors, écrit Fischer, que nous sommes dans une situation extrême. Le jugement soumis à la discussion en tire la conséquence pratique : « Ainsi, c'est en faisant disparaître à notre tour ce que nous avons perdu que nous pouvons continuer notre vie et peut-être la refaire. » Perdre, c'est subir une séparation, une privation souvent définitive d'un objet tenu pour vital : le sida est une perte de la santé, le camp une perte de l'identité, la mort d'un proche la perte d'un être cher. « Faire disparaître à notre tour » ce que nous avons perdu, c'est l'accepter comme perdu, rompre le lien affectif qui nous liait à l'objet — c'est le désinvestissement propre au travail de deuil. « Continuer notre vie et peut-être la refaire », c'est survivre psychiquement, puis reconstruire une existence. Le jugement porte sur la condition de la survie après une perte extrême, non sur l'oubli volontaire ni sur une morale du sacrifice. Les œuvres du programme, réunies autour de la mort, permettent de l'éprouver : Épicure dans la *Lettre à Ménécée*, Montaigne dans les *Essais* (livre I, chapitre 20, « Que philosopher, c'est apprendre à mourir », 1580), Jankélévitch dans *La Mort* (1977). Dans quelle mesure la survie après la perte exige-t-elle vraiment de « faire disparaître » ce que l'on a perdu, et quelle vie peut-on alors « refaire » ? Nous verrons d'abord que la perte confronte à la mort et révèle le prix du temps ; puis que le deuil, comme acceptation de la perte, est bien la condition de la survie ; mais enfin que « faire disparaître » ne saurait signifier oublier, et que la vie « refaite » porte la trace de la perte.
+Dans *Le Ressort invisible, Vivre l'extrême*, Fischer compare l'être humain à un fruit formé d'une peau et d'un noyau. Quand une épreuve nous arrache l'enveloppe qui nous protégeait, notre premier mouvement serait de préserver ce qui nous reste. « Ainsi, c'est en faisant disparaître à notre tour ce que nous avons perdu que nous pouvons continuer notre vie et peut-être la refaire », écrit pourtant Fischer au terme de son analyse du deuil. Perdre, c'est subir une séparation, une privation souvent définitive d'un objet tenu pour vital. Comment faire disparaître ce qui a déjà disparu ? Par les mots « à notre tour », Fischer attribue au survivant un rôle actif. Après la privation subie, il lui faudrait encore rompre en lui le lien affectif qui le rattache à ce qu'il a perdu. C'est ce que Fischer appelle le désinvestissement. Mais si ce lien nous donnait justement une raison de vivre, que gagnerions-nous à le défaire ? Dans quelle mesure la survie après une perte extrême exige-t-elle de « faire disparaître » ce que l'on a perdu, et quelle vie peut-on alors « refaire » ? À la lumière des *Contemplations* de Victor Hugo, du *Gai Savoir* de Friedrich Nietzsche et de *La Supplication* de Svetlana Alexievitch, nous verrons d'abord ce qu'il en coûte de rester dans l'attente d'un retour. Nous examinerons ensuite ce que l'effacement du lien pourrait à son tour détruire. Nous chercherons enfin comment ce lien peut se transformer à mesure que l'on recommence à agir.
 
 * * *
 
-La situation extrême est d'abord une confrontation à la mort, et cette confrontation révèle le prix du temps. Fischer le décrit : le déroulement ordinaire du temps est arrêté, dévié ; il se construit un temps entre parenthèses, un temps sans horizon, ramené à l'heure, à la demi-journée, à la journée, à demain matin peut-être. Le temps y est vécu comme irréversible, alors que le quotidien le vit comme cyclique, comme un éternel recommencement, parce que nous sommes incapables de réaliser que notre temps a une fin. Pour celui qui vit l'extrême, au contraire, la reconnaissance du temps qui passe et du temps qui reste fait éprouver la finitude ; et cette conscience de la fin proche engendre paradoxalement le désir de vivre intensément le temps qui reste : réaliser que la vie n'est qu'un souffle lui confère son prix extrême, celui d'exister encore. Épicure, dans la *Lettre à Ménécée*, fonde cette sérénité : « la mort n'est rien pour nous », puisqu'elle est privation de sensation, ni bien ni mal ; il ne faut donc pas la craindre, et l'on cesse de gaspiller en craintes le temps qui reste. Mais cette indifférence vaut pour notre propre mort : la mort d'autrui est, elle, un mal présent, et le chagrin que nous en avons le prouve. Jankélévitch, dans *La Mort*, le précise : la mort n'est pas une expérience que je puisse vivre en première personne — tant que je vis, elle n'est pas ; elle n'a de réalité qu'à la troisième personne. C'est pourquoi elle rend chaque vie irréversible, non reproductible, et donne son sérieux au temps présent. La perte d'un objet vital nous apprend donc que la vie est un temps compté. Mais si la confrontation à la mort révèle la valeur de ce qui reste, elle met aussi en jeu la survie elle-même : comment continuer à vivre quand ce que l'on a perdu était vital ?
+La perte peut d'abord nous priver d'avenir tant que nous n'attendons de demain que la restitution d'hier. Dans le quatrième poème de « Pauca meae », le père croit entendre le rire de Léopoldine dans la chambre voisine, puis le bruit de sa main sur la clé. Quand il demande à ceux qui l'entourent de se taire et d'attendre, toute la maison semble suspendue à cette entrée imminente. Chaque bruit renouvelle ainsi une promesse que la mort a rendue impossible à tenir. À une autre échelle, dans *La Supplication*, une habitante restée seule dans son village après l'évacuation raconte qu'elle a d'abord attendu le retour de ses voisins. Leur départ devait être provisoire. La maison est toujours là, les gestes quotidiens restent possibles, mais ils ne retrouveront leur sens ancien que si le village se repeuple. Si le passé doit revenir à l'identique pour que la vie reprenne, la catastrophe a aussi confisqué l'avenir.
+
+Nous retrouvons une première liberté en renonçant à exiger que le cours des choses s'inverse. « Je cesse d'accuser, je cesse de maudire », déclare le père à Dieu dans « À Villequier ». La répétition du verbe donne à entendre l'effort par lequel il met un terme à sa révolte. Le vers bref qui suit, « Mais laissez-moi pleurer ! », en précise aussitôt la limite. Au seuil du livre IV du *Gai Savoir* (§ 276), Nietzsche fait lui aussi le vœu de ne plus accuser. Pour Hugo, la justice de Dieu excède ce que le père peut en comprendre. L'*amor fati* de Nietzsche se passe de cette garantie. Le philosophe se propose d'apprendre à voir de la beauté dans ce qui est nécessaire. Ces démarches si différentes éclairent le rôle que Fischer prête au survivant. Celui qui ne peut rien changer à l'événement peut encore travailler sur sa manière d'y répondre.
+
+Cesser de réclamer le retour de l'être aimé oblige-t-il pour autant à cesser de l'aimer ?
 
 * * *
 
-C'est que la perte est un enjeu de survie, et que la survie exige d'accepter la perte. Toute situation extrême, écrit Fischer, équivaut à une perte. Face à elle s'engage un travail psychique, le deuil — notion introduite par Freud —, par lequel l'individu se détache progressivement, intérieurement, de ce qui le liait à l'objet perdu. Ce qu'on a perdu n'est pas facilement accepté comme perdu ; mais la condition de la survie propre réside dans cette acceptation, dans ce désinvestissement envers l'objet d'attachement. « Faire disparaître à notre tour ce que nous avons perdu », c'est donc opérer ce détachement : renoncer à tenir l'objet perdu pour présent, mourir un peu soi-même avec lui, pour cesser de mourir tout à fait. Montaigne, dans « Que philosopher, c'est apprendre à mourir » (*Essais*, I, 20, 1580), formule la même exigence : apprendre à mourir, c'est s'accoutumer à la finitude, regarder la mort en face, pour n'attacher son bien-être à rien de ce qui peut lui être arraché — et vivre ainsi plus librement. Épicure enseigne de même que ne pas craindre la mort, c'est ne pas laisser la peur de la fin dévorer le présent : vivre intensément l'instant qui reste, c'est déjà « refaire » sa vie dans la conscience de la finitude. Le jugement de Fischer a donc pour lui la force de l'évidence vécue : on ne survit pas à une perte vitale en la niant, on survit en l'acceptant. Mais cette « disparition » exigée ne risque-t-elle pas de vider de son sens la vie qu'elle permet de continuer ?
+Un attachement peut au contraire donner au survivant une raison d'agir. Dans « Demain, dès l'aube… », c'est désormais la fille qui attend son père. Le renversement est décisif. Celui qui guettait un bruit de clé annonce au futur son départ, sa marche et son offrande. La mention tardive de la tombe nous oblige à relire cette promesse de rendez-vous. Le père sait qu'il ne retrouvera pas Léopoldine vivante et pourtant il a, grâce à elle, un projet pour demain. Le § 279 du *Gai Savoir* éclaire cette fidélité à travers une séparation d'un autre ordre. Nietzsche compare deux amis que leurs tâches ont éloignés à deux navires qui ont fait escale dans le même port. Chacun doit suivre sa route et le souvenir de leur ancienne amitié n'en devient que plus précieux. Si les amis peuvent s'honorer jusque dans leur éloignement, si le père peut encore tenir parole envers sa fille morte, la lucidité sur la perte est compatible avec un lien affectif intense.
+
+L'effacement de ce lien risquerait même de priver les disparus de ceux qui peuvent témoigner pour eux. Dans *La Supplication*, Nikolaï Kalouguine tient à sauver de son appartement évacué la porte sur laquelle on avait étendu son père avant la mise en bière. C'est sur cette même porte que la famille couche le corps de sa fillette. Là où le père de « Pauca meae » espérait voir une porte s'ouvrir, celui-ci conserve une porte sur laquelle s'accomplit le rite de la séparation. Son récit s'interrompt lorsqu'il éprouve le sentiment de trahir son enfant en décrivant ses souffrances comme celles d'une étrangère. S'il reprend la parole, c'est pour faire entendre le lien qu'il établit entre la mort de sa fille et Tchernobyl, contre ceux qui voudraient, dit-il, le faire oublier. De même, en racontant comment elle a accompagné son mari à l'hôpital, la narratrice du prologue rappelle que le pompier irradié dont on lui disait de se tenir à distance était l'homme qu'elle aimait. L'attachement qui survit à la mort rend ici possible une résistance à l'oubli collectif.
+
+Comment comprendre alors le travail qui revient au survivant si la fidélité même peut l'aider à vivre ?
 
 * * *
 
-« Faire disparaître » ce que l'on a perdu ne signifie pourtant pas l'oublier, et la vie « refaite » en porte la trace. Jankélévitch le rappelle : la mort de l'autre ne peut être vécue en première personne — je ne peux ni mourir avec lui ni faire semblant qu'il n'est pas mort. Le deuil est précisément cette impossibilité : il ne fait pas disparaître l'autre, il l'intériorise. Dans le travail de deuil qu'évoque Fischer, l'objet perdu devient une part de soi, on s'y identifie : « faire disparaître à notre tour » l'objet perdu, c'est mourir un peu en soi avec lui, non l'effacer de sa mémoire. Épicure le confirme à sa manière : si « la mort n'est rien pour nous », le chagrin de la perte prouve au contraire que l'autre n'était pas rien pour nous ; la douleur du deuil est le signe que le lien perdu comptait, et une vie « refaite » qui nierait cette douleur nierait ce qui faisait le prix de la relation. Montaigne y insiste aussi : apprendre à mourir, c'est apprendre à vivre avec la mémoire de ceux que l'on a perdus. Dans quelle mesure souscrire alors au jugement de Fischer ? On y souscrit pleinement là où il décrit la condition de la survie : sans acceptation de la perte, sans le désinvestissement que signifie « faire disparaître », aucune vie ne continue. On y souscrit plus mesurément sur un second point : cette disparition n'est pas un oubli, c'est une intériorisation — ce que nous avons perdu, nous le portons désormais en nous. C'est pourquoi la vie que nous pouvons « refaire » n'est pas une vie simplement continuée : elle est changée, marquée par la perte, et c'est précisément cette trace qui lui donne son prix.
+L'action qui nous rattache aux vivants peut elle-même accomplir une part du détachement que Fischer lui donne pour condition. Au § 304 du *Gai Savoir*, Nietzsche s'élève contre les morales qui commencent par prescrire des renoncements. Chez celui qu'absorbe une tâche, les habitudes devenues étrangères à cette activité se détachent comme des feuilles jaunies. Appliquée au deuil, cette image suggère que la disparition dont parle Fischer peut être un effet de la vie qui reprend. Le passage d'un livre à l'autre des *Contemplations* le fait saisir. Le livre IV se clôt sur « Charles Vacquerie », poème consacré à l'époux de Léopoldine, mort avec elle. Le livre V s'ouvre par une adresse à Auguste, frère de Charles. « Et toi, son frère, sois le frère de mes fils. » Le premier « frère » désigne une parenté que la mort a frappée, le second une fraternité que les vivants peuvent choisir. Les impératifs ont changé de sens depuis le début de « Pauca meae ». Le père demandait qu'on se taise pour écouter venir une absente. En demandant à Auguste de se joindre aux siens, il s'adresse à quelqu'un qui peut lui répondre.
+
+C'est ici que le « peut-être » de Fischer prend toute sa portée. Continuer sa vie peut déjà consister à tenir d'un jour à l'autre. La villageoise de *La Supplication* qui a cessé d'attendre ses voisins dit attendre désormais la mort. Renoncer au retour des absents ne suffit donc pas à ouvrir un avenir. Refaire sa vie, c'est parvenir à lui donner une direction que la perte ne dicte plus à elle seule. Dans la préface à la seconde édition du *Gai Savoir* (§§ 3 et 4), le convalescent a perdu la confiance qu'il accordait à la vie. Pourtant, il peut encore l'aimer. La maladie lui a appris à interroger ce qu'il tenait pour évident et a affiné son goût de la joie. Jusque dans le plaisir qu'il prend à questionner, il porte la trace de la confiance perdue. Cette manière nouvelle de vivre est une possibilité singulière. On ne saurait l'exiger de la femme qui a vu se vider son village.
+
+* * *
+
+Nous souscrivons donc en partie au jugement de Fischer. Ce que nous pouvons avoir à faire disparaître « à notre tour », c'est l'exigence que le passé nous soit rendu pour que l'avenir soit possible. Le geste du père qui porte des fleurs et la parole de celui qui témoigne démentent en revanche la nécessité de rompre tout lien affectif avec les disparus. Ce qui rend possible une vie nouvelle, c'est parfois la fidélité même, lorsqu'elle trouve à qui s'adresser et que celui qui se croyait condamné à attendre peut de nouveau promettre.
+
+FIN
 
 > [!METHODE]
-> Pour une forme « dans quelle mesure souscrire à ce jugement » : trois temps — ce que le jugement explique bien (admettre), ce qu'il ne dit pas (limiter), ce à quoi on souscrit exactement (préciser) — et une conclusion qui répond explicitement à la question posée.
+> Pour discuter un lien de cause à effet, éprouvez d'abord sa nécessité, puis sa suffisance. Pensez aussi à examiner la relation en sens inverse. Ici, l'activité retrouvée peut-elle contribuer au détachement ?
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> Ne pas confondre « faire disparaître ce que nous avons perdu » et « oublier » : Fischer parle de l'acceptation de la perte (désinvestissement du deuil), pas de sa négation. Inversement, ne pas récuser tout le jugement : la survie passe bien par cette acceptation.
+> Distinguez l'acceptation du fait, le travail de détachement et l'oubli. On peut savoir que la perte est définitive et rester profondément attaché à l'absent. Justifiez ce que vous faites entrer dans l'expression « faire disparaître ».
 
 > [!PIEGE]
-> Ne pas réduire Épicure à « il ne faut pas avoir peur de la mort » : sa thèse vaut pour notre propre mort (« la mort n'est rien pour nous »), pas pour la perte de l'autre, qui est un mal présent que le chagrin rend manifeste. Ne pas faire de Jankélévitch un auteur de la « mort vécue en première personne » : c'est précisément ce qu'il récuse.
+> Évitez de conclure que Hugo aurait achevé son deuil parce que le livre V s'intitule « En marche », ou qu'un témoignage recueilli par Alexievitch prouverait à lui seul la guérison de son auteur. Analysez ce que le texte permet réellement d'affirmer.
 
 > [!PIEGE]
-> Dans le résumé : ne pas citer le texte entre guillemets, ne pas dépasser 110 mots, ne pas oublier que l'apostrophe coupe (« l'objet » = 2 mots, « c'est » = 2 mots) et que le tiret coupe (« c'est-à-dire » = 4 mots), mais que « aujourd'hui » = 1 mot.
+> Dans le résumé, vérifiez les unités de sens de part et d'autre d'une apostrophe ou d'un trait d'union. Ainsi « l'objet » compte pour deux mots et « c'est-à-dire » pour quatre. Les exceptions « aujourd'hui » et « socio-économique » comptent chacune pour un mot.
 
 > [!JURY]
-> Aucun rapport de jury de cette épreuve n'étant déposé, on retient seulement les exigences générales de rédaction de ce type d'épreuve, formulées sans attribution : définitions précises des termes du sujet, références exactes (auteur, titre, date), aucune citation inventée, plan annoncé en introduction et effectivement suivi, aucune numérotation apparente dans le corps de la dissertation, respect de la longueur imposée pour le résumé et du décompte des mots avec la convention du sujet, orthographe et présentation soignées.
+> Le rapport 2021 (p. 2 et 7 à 10) admet les plans en deux ou trois parties. Il recommande de confronter des passages précis, éventuellement deux par deux. Pour ce sujet, il insiste sur l'initiative du survivant dans « à notre tour » et sur l'écart entre continuer à vivre et refaire sa vie.
 
 ## Bilan
 
-- **Méthode du résumé** : repérer les mouvements du texte (temporalité de l'extrême et temps irréversible ; finitude et désir de vivre le temps qui reste ; perte et deuil comme condition de survie) ; garder la thèse de chaque mouvement et couper les exemples détaillés ; respecter le budget de 90-110 mots avec la convention de décompte du sujet (l'apostrophe et le tiret coupent, « aujourd'hui » = 1 mot) ; poser un trait vertical tous les vingt mots ; reformuler sans citer.
-- **Méthode de la dissertation** : la forme « dans quelle mesure souscrire » appelle une discussion en trois temps (admettre / limiter / préciser) ; chaque œuvre du programme (thème de la mort) est éprouvée sur un point précis — Épicure : « la mort n'est rien pour nous », mais le chagrin de la perte est un mal présent ; Montaigne : apprendre à mourir pour vivre librement, vivre avec la mémoire des morts ; Jankélévitch : la mort n'existe qu'à la troisième personne, le deuil intériorise l'objet perdu ; distinguer la condition de survie (accepter la perte, se désinvestir) du sens de la « disparition » (intériorisation, non oubli).
-- **Notions et références à revoir** : la mort chez Épicure (*Lettre à Ménécée*, vers 300 av. J.-C.) ; « Que philosopher, c'est apprendre à mourir » (Montaigne, *Essais*, I, 20, 1580) ; la mort à la troisième personne et le deuil (Jankélévitch, *La Mort*, Flammarion, 1977) ; le travail de deuil et le désinvestissement (notion freudienne citée par le texte) ; le temps de l'extrême et la métaphore du fruit (Fischer, Seuil, 1994, p. 28-31).
+- **Méthode du résumé**. Distinguer le temps vécu, le deuil et la mise à l'épreuve des ressources intérieures. Reformuler, supprimer les exemples détaillés et préserver les nuances. Vérifier les 90 à 110 mots, les traits tous les vingt mots et la mention du total.
+- **Méthode de la dissertation**. Examiner ce que le survivant pourrait encore faire disparaître après la perte. Confronter les œuvres sur la nécessité et les limites de ce travail, puis distinguer la continuation de la vie et son éventuelle reconstruction.
+- **Notions et références à revoir**. Le travail du deuil chez Fischer, les différentes formes de l'attente chez Hugo et Alexievitch, le témoignage, l'*amor fati*, le rapport entre action et renoncement et la convalescence chez Nietzsche.
 - **Sujets voisins** : toute citation du texte invitant à discuter, par les œuvres du programme, la condition de survie après une perte (deuil, maladie, déportation) ; tout sujet en « dans quelle mesure peut-on souscrire à… ».

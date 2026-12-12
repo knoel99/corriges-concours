@@ -4,153 +4,163 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-**Nature de l'épreuve.** Épreuve écrite de sciences sociales de la filière littéraire (programme ENS B/L), session 2023 de la Banque commune d'épreuves, code sujet 286, conception Audencia / ESSEC BS / HEC Paris. Le pied de la source porte « D'après documents fournis » : c'est une **dissertation avec dossier documentaire** — une question unique et un dossier de textes, données et documents à confronter. Épreuve rédactionnelle : pas de questions numérotées, gabarit rédactionnel.
+**Nature de l'épreuve.** Épreuve écrite de sciences sociales de la filière littéraire (programme ENS B/L), session 2023 de la Banque commune d'épreuves, code sujet 286, conception Audencia / ESSEC BS / HEC Paris.
 
-**Limite de la source.** Le fichier texte de la source (`data/sources/annales/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2023/sujet.txt`, 183 octets, lu en entier) ne contient que l'en-tête administratif (« Code sujet : 286 », pied « IMPRIMERIE NATIONALE – 23 1103 – D'après documents fournis ») : le PDF (303 270 octets, binaire sans couche de texte lisible en lecture seule) n'a pas pu être extrait. La question de dissertation, le dossier et les consignes (durée, documents autorisés, calculatrice) ne sont donc **pas lisibles** ici et ne sont **pas inventés**. Ce guide donne la méthode complète de traitement de cette épreuve, valable telle quelle dès que le libellé réel est lu dans le PDF officiel (`https://www.concours-bce.com/sites/default/files/2023-05/286.pdf`) ; le plan proposé plus bas est un **plan de méthode**, pas un corrigé type d'un sujet précis.
+**« Peut-on gouverner par les incitations ? »** C’est l’unique question de cette dissertation du vendredi 28 avril 2023, de 8 h à 12 h. L’énoncé tient sur une page, sans dossier documentaire. Aucun document, aucune calculatrice ni aucun autre matériel électronique ne sont autorisés. La qualité du plan, de l’exposition et de la langue entre dans l’évaluation.
 
-**Gestion du temps indicative** (pour une épreuve de 4 h, durée usuelle de cette famille d'écrits BCE — non lisible sur la source 2023) : 40 min de lecture active du dossier et de la question, 30 min d'analyse du sujet, 30 min de problématique et de plan, 2 h de rédaction, 20 min de relecture. Le dossier se lit crayon en main, document par document.
+La difficulté est de passer de l’étude d’une décision individuelle à celle du pouvoir que l’on exerce sur un collectif. La question croise plusieurs thèmes du programme B/L, notamment les défaillances de marché, les normes sociales, la légitimité de l’autorité, les organisations et l’évaluation de l’action publique. Le plan qui suit est une proposition parmi d’autres.
+
+**Gestion du temps indicative.** Sur les quatre heures, consacrez 30 min à l’analyse des termes et à la recherche d’exemples, 30 min à la problématique et au plan, 2 h 40 à la rédaction et 20 min à la relecture. Au brouillon, gardez de la place en face de chaque exemple pour noter ce qui permettrait de juger du succès de la mesure.
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> La question n'étant pas lisible dans la source textuelle, exercez la procédure générale : repérez la forme de l'énoncé (interrogation ouverte, « faut-il… ? », « X est-il vraiment Y ? ») et ce que cette forme exige (discuter, peser, dépasser le constat).
+> Comparez trois décisions d’une municipalité qui souhaite limiter la circulation. Elle peut interdire l’accès à une rue, faire payer le stationnement ou subventionner les transports collectifs. Que peut encore décider l’automobiliste dans chaque cas ?
 
 > [!INDICATION]
-> Listez les termes de l'intitulé un par un : que désigne chacun dans le dossier ? Y a-t-il un terme qui porte un présupposé (une thèse déjà admise) ?
+> Changez d’échelle. Dans une entreprise, qui définit le résultat à atteindre ? Qui connaît le mieux les moyens de l’obtenir ?
 
 > [!INDICATION]
-> Fixez les bornes : période, aire géographique, disciplines concernées (sociologie, économie, histoire, philosophie sociale) ; notez ce qui serait hors sujet.
+> Une mesure peut-elle faire évoluer un comportement sans que son auteur ait pour autant atteint son objectif ? Que demande alors le verbe « pouvoir » ?
 
 #### Solution
 
-- **Forme du sujet.** Une question de dissertation en sciences sociales est presque toujours une interrogation qui admet deux réponses possibles ; la forme « vraiment », « encore », « toujours » invite à discuter le degré, la portée ou la persistance de la thèse, pas à y répondre par oui ou non.
-- **Termes à définir.** Chaque terme se définit en s'appuyant sur le dossier (qui en donne souvent le sens opératoire) et sur le programme ; une définition est une prise de position, pas une citation de dictionnaire.
-- **Présupposés et bornes.** Le sujet vaut pour une époque et un espace précisés par le dossier ou, par défaut, pour les sociétés occidentales contemporaines ; le hors-sujet typique est le pamphlet (pour ou contre sans discussion) ou l'exposé de cours non problématisé.
-- **Spécificité « d'après documents fournis ».** Le dossier fait partie du sujet : il doit être lu en entier, chaque document nommé et exploité ; la dissertation n'est pas une synthèse de dossier (pas de paraphrase), les documents servent le raisonnement.
+- **Gouverner.** Une autorité choisit des fins et cherche à coordonner les conduites dans la durée. Le gouvernement d’une société engage les pouvoirs publics. La gouvernance d’une entreprise pose aussi la question de la répartition des pouvoirs entre ceux qui fixent les règles, ceux qui les appliquent et ceux qui en évaluent les résultats. Une hausse fortuite de prix peut infléchir une décision. Pour l’étudier comme moyen de gouvernement, il faut identifier qui se sert de cette variation et dans quel but.
+- **Les incitations.** Une subvention rend une conduite plus avantageuse, une taxe peut la rendre plus coûteuse. Il existe aussi des incitations sociales, comme la reconnaissance ou la désapprobation des collègues. Une option proposée par défaut agit, elle, sur la manière de choisir. On peut inclure ce dernier procédé dans les incitations au sens large en précisant la différence avec une prime.
+- **La frontière avec l’obligation.** Interdire la circulation dans une rue retire une option licite. Faire payer le stationnement laisse la liberté de stationner aux conditions prévues. Le paiement est obligatoire pour qui stationne. Une amende sanctionne une transgression et peut en même temps dissuader de la commettre. Il faut donc distinguer le statut de la règle et l’effet recherché sur la conduite.
+- **« Peut-on » et « par ».** Le recours aux incitations est observable. Reste à savoir si elles obtiennent l’effet attendu, si elles suffisent à le maintenir et si l’autorité est fondée à orienter ainsi les choix d’autrui. La préposition « par » amène à comparer les moyens de gouvernement, sans supposer que l’autorité doit s’en remettre aux seules incitations.
+- **Périmètre.** L’énoncé n’impose ni pays ni période. On retient ici des situations contemporaines en Irlande, aux États-Unis, en Israël et en France. Les travaux plus anciens de Pigou et de Durkheim servent à expliquer des mécanismes observables dans ces situations.
 
 ## Problématique
 
 > [!INDICATION]
-> La problématique met en tension deux lectures possibles du sujet : quelles sont-elles dans le dossier (deux thèses, deux sens d'un terme) ?
+> Pourquoi laisser l’initiative aux intéressés quand on pourrait prescrire leur conduite ? Cherchez ensuite un cas où ils interprètent la mesure d’une façon que son auteur n’avait pas prévue.
 
 > [!INDICATION]
 > Formulez une seule question, qui commence souvent par « en quel sens », « dans quelle mesure », « jusqu'où » — et qui ne se réduit pas à l'intitulé.
 
 #### Solution
 
-**Problématique (forme générale retenue ici) :** dans quelle mesure la thèse suggérée par le dossier tient-elle, et quelles en sont les limites ou les effets inattendus ? La problématique doit couvrir tout le sujet, être une question (pas un constat), et annoncer implicitement le parcours des parties. **Variante acceptable :** toute question qui articule le constat du dossier et sa discussion (par exemple « X : acquis ou menace ? » devient « à quelles conditions X protège-t-il encore… ? »).
+**Comment une autorité peut-elle faire de la liberté de choix des gouvernés un moyen d’action collective, alors que cette liberté leur permet aussi de déjouer ses prévisions et de contester ses objectifs ?**
+
+Le même pouvoir de décision permet à chacun de trouver le moyen le moins coûteux de changer ses habitudes et de donner à la règle un sens inattendu. Le parent qui croit acheter du temps de garde supplémentaire répond à la pénalité, tout en contrariant le projet de la crèche. Il faut donc distinguer la réaction individuelle, le résultat collectif et l’adhésion à la règle.
+
+**Variante possible.** Dans quelle mesure l’efficacité des incitations dépend-elle de règles et de normes que l’autorité ne peut elle-même produire en jouant sur les récompenses et les sanctions ?
 
 ## Plan détaillé
 
-Logique du plan de méthode : la partie I tire du dossier les constats et les définitions qui cadrent la question ; la partie II construit et discute la thèse principale ; la partie III confronte cette thèse à ses limites, ses effets ou ses contestations, ce qui prépare la conclusion. Ce n'est ni un plan chronologique ni un plan thématique : chaque partie répond à une insuffisance de la précédente.
+On part des raisons pour lesquelles une autorité laisse une décision aux intéressés. On suit ensuite les effets de cette décision jusqu’au résultat collectif. Les écarts observés conduisent à s’interroger sur le pouvoir de fixer les règles du choix. Reprendre les mêmes cas d’une partie à l’autre permet de mettre chaque explication à l’épreuve.
 
-### Partie I — Ce que le dossier établit : définitions, notions, premiers constats
-
-> [!INDICATION]
-> Quels documents fondent la définition des termes du sujet ? Quels exemples datés donnent-ils ?
+### Partie I — L’autorité peut tirer parti de l’initiative individuelle
 
 > [!INDICATION]
-> Faites dialoguer deux documents du dossier sur un même objet : convergent-ils, divergent-ils, pourquoi ?
+> Dans le cas d’un déchet abandonné, qui profite du produit et qui supporte le dommage ? Dans un atelier, qui connaît le mieux l’effort nécessaire pour terminer une tâche ?
+
+> [!INDICATION]
+> Comparez deux formulaires d’adhésion à un dispositif facultatif. Dans le premier, il faut cocher une case pour entrer, dans le second pour sortir. Qu’arrive-t-il à celui qui reporte sa décision ?
 
 #### Solution
 
-- **I.1 — Définitions appuyées.** Chaque terme du sujet est défini à partir du dossier et du programme ; les notions-clés de chaque document sont notées (auteur, titre, date).
-- **I.2 — Premiers constats.** Les faits, données chiffrées et exemples datés du dossier sont extraits et localisés ; ils serviront d'appui, pas de décor.
-- **I.3 — Première tension.** Un désaccord ou un silence du dossier fait apparaître une question.
-- *Transition* : ces constats cadrent le sujet, mais ils ne répondent pas encore à la question : il faut une thèse.
+- **I.1 — Faire entrer un coût collectif dans un choix privé.** La dégradation du paysage par un déchet constitue une externalité négative. Dans la logique de Pigou, on rapproche le coût privé du coût social en taxant l’activité qui occasionne le dommage. En Irlande, en mars 2002, une taxe de quinze centimes d’euro frappe certains sacs en plastique auparavant gratuits. Les clients peuvent apporter un cabas ou continuer à prendre un sac en payant. L’usage des sacs concernés baisse d’environ 90 %. Cette baisse renseigne sur la réaction des clients. Elle ne mesure ni le dommage évité ni le montant idéal de la taxe.
+- **I.2 — Déléguer quand l’effort est mal observable.** Dans une relation d’agence, le mandant confie une tâche à un agent qui dispose d’informations que le mandant n’a pas. Le salarié peut réduire son effort à l’insu de l’employeur. Chez Safelite, aux États-Unis, le passage progressif à la rémunération à la pièce avec minimum garanti en 1994 et 1995 rend chaque pose de vitrage supplémentaire rémunératrice au-delà du minimum garanti. Lazear estime une hausse de productivité d’environ 44 % pour l’entreprise et de 22 % à salarié donné. Le premier chiffre inclut un effet de sélection. Les travailleurs les plus productifs sont aussi davantage attirés ou retenus par ce barème.
+- **I.3 — Organiser le choix.** En 1998, une entreprise américaine rend son plan d’épargne retraite accessible dès l’embauche et y inscrit par défaut ses nouvelles recrues. Madrian et Shea comparent notamment les nouveaux embauchés à des salariés qui doivent adhérer activement. L’inertie favorise désormais la participation. Au sens de Thaler et Sunstein, le changement d’option par défaut est un *nudge* quand le refus reste facile et que les incitations financières ne sont pas sensiblement modifiées. L’abondement versé par l’employeur relève, lui, d’une incitation monétaire.
+- *Transition.* Pour juger de la préparation de la retraite, suffit-il de compter les adhésions ?
 
-### Partie II — La thèse : ce que la question permet d'affirmer et de discuter
-
-> [!INDICATION]
-> Quelle thèse le dossier soutient-il majoritairement ? Quels documents la nuancent déjà ?
+### Partie II — Une réponse à l’incitation peut éloigner l’autorité de son but
 
 > [!INDICATION]
-> Appuyez chaque argument sur une référence exacte du programme (auteur, titre, date) et un exemple précis, daté, localisé.
+> Distinguez ce qu’on peut facilement compter de ce qu’on cherche à obtenir. Où placer la qualité du travail, le montant de l’épargne et le respect du personnel d’une crèche ?
+
+> [!INDICATION]
+> À propos des crèches, que faudrait-il observer dans des établissements sans pénalité pour apprécier l’effet de la mesure ?
 
 #### Solution
 
-- **II.1 — Argument central.** La thèse retenue est démontrée, chaque paragraphe articulant une idée, une référence et un exemple exploité.
-- **II.2 — Nuances du dossier.** Les documents divergents sont convoqués pour discuter la thèse, pas pour la contredire mécaniquement.
-- **II.3 — Élargissement.** Un apport du programme (auteur classique) éclaire la question au-delà du dossier.
-- *Transition* : la thèse tient, mais à quelles conditions ? Quels effets ou quelles limites le dossier lui-même laisse-t-il entrevoir ?
+- **II.1 — Comparer la participation au résultat final.** Beaucoup de salariés restent au taux par défaut de 3 % du salaire. Après un an d’ancienneté, l’entreprise abonde à hauteur de la moitié des versements dans la limite d’une cotisation de 6 % du salaire. Pour 100 unités de salaire, une cotisation de 3 unités entraîne un abondement de 1,5 unité. Une cotisation de 6 unités le porte à 3 unités. Le mécanisme qui facilite l’entrée peut aussi freiner l’augmentation des versements. Pour apprécier l’effet sur l’épargne totale, il faudrait encore savoir ce que ces salariés auraient épargné ailleurs. Pour apprécier leur bien-être, il faudrait connaître leurs besoins présents.
+- **II.2 — Suivre les déplacements d’effort.** L’analyse de Holmström et Milgrom permet de raisonner sur deux tâches qui se disputent un temps limité. Quand chaque pose rapporte un supplément, consacrer du temps aux vérifications peut faire perdre une partie de ce gain. Le salarié risque alors de les écourter. Chez Safelite, les défauts sont repérables et, dans le premier système de reprise, un collègue peut avoir à réparer la malfaçon sans rémunération supplémentaire. La désapprobation du groupe donne au poseur une raison de soigner le travail. La rémunération individuelle et les relations d’atelier agissent ensemble.
+- **II.3 — Examiner le sens social d’une pénalité.** À Haïfa en 1998, Gneezy et Rustichini suivent dix crèches. Après quatre semaines d’observation, six établissements tirés au sort introduisent une pénalité de dix shekels par enfant si les parents arrivent après 16 h 10, pour une fermeture à 16 h. En moyenne, on passe d’environ huit retards par crèche et par semaine avant la mesure à seize pendant les douze semaines d’application. Les quatre crèches témoins ne connaissent pas la même hausse. La fréquence reste élevée durant les quatre semaines observées après la suppression. La pénalité a pu être comprise comme le prix d’une prestation et affaiblir le scrupule d’imposer une attente au personnel. C’est une hypothèse sur les motifs des parents. L’expérience mesure les retards.
+- *Transition.* L’incitation s’appuie sur des attentes partagées qu’elle peut aussi fragiliser. Qui les établit et à quelles conditions la règle peut-elle durer ?
 
-### Partie III — Limites, effets, dépassement
-
-> [!INDICATION]
-> Quels effets inattendus, quelles limites ou quelles contestations le dossier et le programme suggèrent-ils ?
+### Partie III — Gouverner suppose de fixer et de justifier les règles du choix
 
 > [!INDICATION]
-> Cette partie prépare la conclusion : quelle réponse nuancée à la problématique ?
+> Pour qu’un tarif à la pièce soit crédible, sur quoi faut-il s’être entendu avant même d’en négocier le montant ?
+
+> [!INDICATION]
+> Comparez les possibilités de déplacement de deux salariés qui travaillent aux mêmes horaires, l’un près d’une ligne de transports collectifs, l’autre dans une commune mal desservie.
+
+> [!INDICATION]
+> Qui devrait pouvoir discuter le choix d’une mesure et la répartition de son coût ?
 
 #### Solution
 
-- **III.1 — Limites internes.** Les présupposés de la thèse, ses conditions de validité (époque, espace, hypothèses).
-- **III.2 — Effets et contestations.** Ce que la thèse produit ou ne produit pas ; les voix du dossier qui résistent.
-- **III.3 — Ouverture.** Un enjeu contemporain ou une question voisine, sans tomber dans le hors-sujet.
-- *Transition* : conclusion — réponse en deux temps à la problématique, puis ouverture.
-
-**Rappel de cours — la dissertation de sciences sociales « d'après documents fournis ».** Le dossier documentaire fait partie intégrante du sujet : on le lit en entier, on en nomme chaque auteur, on en exploite les thèses, données et exemples sans les paraphraser. La dissertation n'est pas une synthèse : elle confronte les documents à une question et construit une démonstration personnelle. Références exigées : auteur, titre, date exacts ; exemples précis, datés, localisés, et exploités (chaque exemple sert un argument). Plan en deux ou trois parties, annoncé dans l'introduction, lisible aussi dans les transitions, sans numérotation apparente du corps.
+- **III.1 — Établir les obligations communes.** Avec Durkheim, repérez les règles qui donnent force au contrat. Pour rémunérer une pose, il faut déterminer ce qui compte comme travail achevé et savoir qui tranche un désaccord. La complémentarité des instruments vaut aussi dans l’action publique. Si l’autorité ignore les coûts de dépollution des entreprises, elle ne sait pas quelle quantité de rejets subsistera pour un taux de taxe donné. Des limites réglementaires contrôlées peuvent fixer les quantités autorisées et la taxe encourager les réductions supplémentaires.
+- **III.2 — Tenir compte des possibilités réelles de choix.** Un ménage dépendant de l’automobile peut difficilement réduire ses déplacements à court terme. L’effort financier demandé varie avec le revenu et la desserte du territoire. En France, la contestation des taxes sur les carburants contribue à la mobilisation des Gilets jaunes à l’automne 2018. L’enquête de Challier dans un bourg lorrain montre comment les échanges sur un rond-point font émerger des solidarités et une critique commune des inégalités. Cette observation locale éclaire le passage d’une difficulté individuelle à l’action collective. À l’échelle nationale, la hausse prévue pour 2019 est abandonnée.
+- **III.3 — Rendre compte du pouvoir d’orienter les choix.** Dans le prolongement de Lascoumes et Le Galès, demandez qui est appelé à changer de conduite par le choix d’un instrument. L’action sur les prix sollicite l’automobiliste. La création d’une ligne de transport engage les collectivités et élargit les possibilités de déplacement. Associer les usagers au choix des horaires leur permet de discuter la répartition des efforts et rend l’alternative à la voiture plus crédible. Dans l’entreprise, l’employeur qui choisit le taux d’épargne par défaut exerce un pouvoir d’autant plus discret que les salariés peuvent le croire recommandé. L’explication du taux, la facilité de le modifier et la participation à sa révision sont trois garanties distinctes.
+- *Vers la conclusion.* L’autorité peut laisser aux intéressés le choix des moyens. Il lui reste à justifier les fins et les obligations qu’elle leur assigne.
 
 ## Références et exemples
 
-Le tableau ci-dessous est un **réservoir de références vérifiables** du programme ENS B/L, à mobiliser selon le dossier réel de l'épreuve ; aucune n'est attribuée ici à un document du dossier 2023, qui n'est pas lisible dans la source textuelle.
-
-| Référence (auteur, titre, date) | Ce qu'elle peut apporter | Où elle sert |
+| Référence ou exemple | Ce qu’il permet d’établir | Place dans le plan |
 |---|---|---|
-| Émile Durkheim, *De la division du travail social* (1893) | Solidarité mécanique / organique, règles et contrat | Définitions du lien social, du droit |
-| Max Weber, *L'Éthique protestante et l'esprit du capitalisme* (1905) | Rationalisation, calcul, désenchantement | Histoire économique, sociologie économique |
-| Marcel Mauss, « Essai sur le don » (*Année sociologique*, 1923-1924) | Échange non marchand, potlatch, lien social | Contre-exemples anthropologiques |
-| Karl Marx, *Le Capital* (1867) | Marchandise, fétichisme, force de travail | Économie politique, critique du marché |
-| Karl Polanyi, *La Grande Transformation* (1944) | Encastrement, marchandises fictives, double mouvement | Sociologie économique, histoire du marché |
-| Norbert Elias, *La Civilisation des mœurs* (1939) | Processus de civilisation, contrôle des pulsions | Sociologie des comportements |
-| Pierre Bourdieu, « Le champ économique » (*Actes de la recherche en sciences sociales*, n° 119, 1997) | Habitus, champs, capital symbolique | Sociologie générale, habitus calculateur |
-| Mark Granovetter, « Economic Action and Social Structure », *American Journal of Sociology* (1985) | Encastrement de l'action économique dans les réseaux | Sociologie économique |
-| Georg Simmel, *Philosophie de l'argent* (1900) | Monnaie comme confiance objectivée | Sociologie de la monnaie et de l'échange |
-| Adam Smith, *Recherches sur la nature et les causes de la richesse des nations* (1776) | Division du travail, « main invisible » | Science économique classique |
-| John Maynard Keynes, *Théorie générale de l'emploi, de l'intérêt et de la monnaie* (1936) | Demande effective, rôle de l'État | Macroéconomie, politiques publiques |
-| Peter Berger et Thomas Luckmann, *La Construction sociale de la réalité* (1966) | Notion de construction sociale, réalité tenue pour allant de soi | Analyse des institutions, des marchés |
+| Arthur Pigou, *The Economics of Welfare* (1920) | Prise en compte d’un coût externe dans une décision privée | I.1 |
+| Frank Convery, Simon McDonnell et Susana Ferreira, « The most popular tax in Europe? Lessons from the Irish plastic bags levy » (2007) | Évolution de l’usage des sacs après la taxe irlandaise de 2002 | I.1 |
+| Edward P. Lazear, « Performance Pay and Productivity » (2000) | Effort, sélection de la main-d’œuvre et contrôle des malfaçons chez Safelite | I.2, II.2 |
+| Brigitte C. Madrian et Dennis F. Shea, « The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior » (2001) | Effet du choix par défaut sur l’adhésion et le taux de cotisation | I.3, II.1, III.3 |
+| Richard H. Thaler et Cass R. Sunstein, *Nudge* (2008) | Architecture du choix et réversibilité de la décision | I.3 |
+| Bengt Holmström et Paul Milgrom, « Multitask Principal–Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design » (1991) | Arbitrage entre tâches inégalement mesurables | II.2 |
+| Uri Gneezy et Aldo Rustichini, « A Fine Is a Price » (2000) | Retards dans les crèches de Haïfa et interprétation d’une pénalité | Introduction, II.3 |
+| Émile Durkheim, *De la division du travail social* (1893) | Règles collectives qui rendent le contrat possible | III.1 |
+| Raphaël Challier, « Rencontres aux ronds-points. La mobilisation des gilets jaunes dans un bourg rural de Lorraine » (2019) | Enquête locale sur la formation d’un collectif protestataire | III.2 |
+| Pierre Lascoumes et Patrick Le Galès (dir.), *Gouverner par les instruments* (2004) | Rapports de pouvoir associés au choix des instruments publics | III.3 |
 
 ## Introduction et conclusion rédigées
 
 > [!INDICATION]
-> L'introduction doit partir d'une amorce concrète (un fait, un chiffre, une situation du dossier), définir les termes en deux ou trois phrases, poser la problématique et annoncer le plan en trois verbes.
+> Partez d’une situation où le résultat observé surprend. Gardez l’explication détaillée pour le développement.
 
 > [!INDICATION]
-> La conclusion ne résume pas : elle répond à la problématique en deux temps (la thèse tient, mais à quelles conditions / jusqu'où), puis ouvre sur un enjeu contemporain précis.
+> Revenez en conclusion sur la situation initiale. Pouvez-vous maintenant expliquer ce que le choix d’un tarif permet de gouverner et ce qui lui échappe ?
 
 #### Solution
 
-**Introduction (squelette).** Amorce concrète et datée → définition des termes du sujet appuyée sur le dossier → bornes du sujet → problématique (une question) → annonce du plan (« Nous verrons d'abord que…, nous montrerons ensuite que…, nous nous demanderons enfin… »).
+**Introduction**
 
-**Conclusion (squelette).** Réponse explicite à la problématique, en deux temps (oui, mais / dans quelle mesure) → bilan des apports décisifs du raisonnement → ouverture sur une question voisine ou un enjeu contemporain, sans hors-sujet.
+En 1998, à Haïfa, en Israël, six crèches affichent un avis aux parents. La fermeture reste fixée à 16 h. Désormais, les parents devront payer dix shekels pour chaque enfant qu’ils viendront chercher après 16 h 10. Les retards se multiplient. En voulant faire respecter l’heure de fermeture, les directrices auraient-elles fixé, aux yeux des parents, le tarif d’une garde prolongée ?
+
+Peut-on gouverner par les incitations ? Gouverner, pour les pouvoirs publics comme pour la direction d’une entreprise, consiste à définir des fins et à coordonner des conduites pour les atteindre. Une incitation encourage ou décourage une conduite en modifiant ce que l’on peut en attendre, qu’il s’agisse d’un gain, d’une perte ou de l’approbation d’autrui. Au sens large, on peut aussi inciter en aménageant les conditions du choix. Dans tous les cas, l’intéressé conserve une marge de décision. C’est précisément ce qui fait l’attrait de l’instrument pour une autorité qui connaît mal les situations particulières. Mais c’est aussi ce qui rend son effet incertain.
+
+Comment une autorité peut-elle faire de la liberté de choix des gouvernés un moyen d’action collective, alors que cette liberté leur permet aussi de déjouer ses prévisions et de contester ses objectifs ? Les expériences des pouvoirs publics et des entreprises dans les sociétés contemporaines montrent d’abord comment l’initiative individuelle peut servir une fin commune. Nous verrons ensuite pourquoi les réponses obtenues s’écartent parfois du but poursuivi, avant d’examiner ce qui rend ce mode de gouvernement durable et légitime.
+
+**Conclusion**
+
+On peut donc gouverner par les incitations, à condition de connaître les possibilités réelles de choix des intéressés et de vérifier le sens qu’ils donnent à la mesure. L’acheteur irlandais peut revenir avec son cabas et le salarié accroître sa production. Le parent de Haïfa, lui, peut comprendre qu’on lui propose un service. Pour savoir ce qu’elle obtient, l’autorité doit tenir compte des règles et des relations sociales qui donnent sens à son intervention. Elle doit aussi répondre du but choisi et de la répartition des efforts. Les incitations permettent de laisser à chacun une part de la décision sur les moyens. La décision collective sur les fins reste à prendre.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> **Paraphraser le dossier.** Une dissertation « d'après documents fournis » n'est pas une synthèse : on ne résume pas les documents, on les confronte à la question et on raisonne.
+> **Confondre le prélèvement et la conduite visée.** Dans l’exemple irlandais, quelle obligation le client doit-il respecter une fois qu’il a choisi de prendre un sac ? Quel choix une interdiction lui retirerait-elle ?
 
 > [!PIEGE]
-> **Le plan catalogue.** Citer des auteurs ou des exemples à la suite sans fil conducteur, ou un plan « pour / contre » mécanique, fait perdre la démonstration. Chaque partie doit répondre à une insuffisance de la précédente.
+> **Le plan catalogue.** Une suite d’auteurs ou d’exemples sans fil conducteur fait perdre la démonstration. Chaque partie doit répondre à une insuffisance de la précédente.
 
 > [!PIEGE]
-> **La problématique confondue avec le sujet.** Reformuler l'intitulé en question n'est pas problématiser : il faut une tension entre deux lectures possibles.
+> **La problématique confondue avec le sujet.** Demander simplement si les incitations sont efficaces laisse de côté le pouvoir de choisir les objectifs. Faites apparaître la tension entre l’autonomie des gouvernés et la volonté de diriger leurs conduites.
 
 > [!PIEGE]
-> **Références et exemples imprécis.** Auteur, titre et date exacts ; exemples datés, localisés et exploités. Toute citation entre guillemets doit être exacte mot pour mot.
+> **Références et exemples imprécis.** Vérifiez le nom des auteurs, le titre et la date de publication. Distinguez la date de l’expérience à Haïfa (1998) de celle de l’article (2000). Toute citation entre guillemets doit être exacte mot pour mot.
 
 > [!JURY]
-> Aucun rapport de jury de la session 2023 n'est lisible localement (le rapport officiel est publié sur concours-bce.com, octobre 2023). On retient, formulées sans guillemets et sans attribution nominative, les exigences générales des rapports BCE des épreuves de dissertation : problématiser effectivement le sujet, définir les termes au service de la réflexion, appuyer la démonstration sur des références exactes et des exemples précis, datés et localisés, soigner le plan et l'exposition ainsi que la correction de la langue.
+> Le rapport de 2023 souligne l’intérêt d’étudier aussi la gouvernance des entreprises (p. 2). Le jury a accepté des plans variés. Il a notamment sanctionné la confusion entre incitation et réglementation, le manque de recul sur les *nudges* et les graphiques erronés ou peu utiles (p. 4-5).
 
 ## Bilan
 
-**Méthode à retenir.** (1) Lire le dossier crayon en main : thèse, mouvement, notions, exemples de chaque document, puis tableau de confrontation. (2) Analyser la question : forme, termes, présupposés, bornes, hors-sujet. (3) Problématique = tension entre deux lectures, une seule question. (4) Plan en 2-3 parties démonstratives, transitions nommées, plan annoncé et lisible sans numérotation apparente. (5) Références exactes (auteur, titre, date), exemples datés et exploités, dossier lu en entier sans paraphrase. (6) Gestion du temps : dossier d'abord, rédaction jamais commencée avant d'avoir un plan tenable, 20 min de relecture.
+**Méthode à retenir.** Pour chaque exemple, identifiez l’autorité, la conduite visée et les options qui restent ouvertes. Expliquez ce qui rend l’une d’elles plus probable. Comparez ensuite la réaction observée au résultat recherché. Enfin, cherchez qui supporte le coût de la mesure et qui peut la contester.
 
-**Notions et références à revoir.** Sociologie classique (Durkheim, Weber, Mauss, Marx, Simmel), sociologie contemporaine (Bourdieu, Elias, Goffman), sociologie économique (Polanyi, Granovetter, Zelizer, Callon, White), science économique (Smith, Keynes, Hayek, Becker), histoire économique et sociale, philosophie sociale — selon le dossier réel de l'épreuve. Notions transversales souvent centrales dans cette épreuve : la construction sociale des institutions (Berger et Luckmann, 1966), l'encastrement de l'action économique (Polanyi, 1944 ; Granovetter, 1985), la marchandisation et ses limites.
+**Notions à revoir.** Externalité, asymétrie d’information, aléa moral, sélection, option par défaut, normes sociales, action collective et légitimité.
 
-**Sujets voisins transposables.** Toute dissertation de sciences sociales « d'après documents fournis » (BCE B/L, autres sessions) se traite avec la même trame : dossier → définitions → constats → thèse → limites → conclusion.
-
-**Compléments de cours — lire un dossier documentaire.** Pour chaque document : identifier l'auteur, le titre, la date, le genre (article scientifique, extrait d'ouvrage, données statistiques, texte littéraire ou juridique) ; noter la thèse en une phrase, le mouvement de l'argumentation, trois notions-clés, les exemples donnés. Puis confronter : tableau à double entrée (questions du sujet × documents), en notant convergences, divergences et silences. C'est ce tableau qui fournit la matière de la problématique et des parties.
-
-**Compléments de cours — problématiser une question de sciences sociales.** Une bonne problématique naît d'une tension repérée dans le dossier ou dans le sujet lui-même : deux définitions d'un même terme, un effet annoncé contredit par un exemple, un présupposé (naturel/artificiel, individu/société, échange/intérêt) que le dossier met en question. Elle se formule en une seule question, souvent introduite par « en quel sens », « dans quelle mesure », « jusqu'où », et elle doit être féconde : chaque partie du plan en constitue une réponse partielle.
+**Pour s’entraîner.** Une entreprise peut-elle rémunérer la coopération ? Reprenez le cas de l’atelier de pose. Imaginez que le temps passé à aider un collègue réduise le nombre de poses que chacun peut facturer. Étudiez ce que changerait une prime collective et la difficulté qui apparaîtrait pour apprécier la contribution de chacun.

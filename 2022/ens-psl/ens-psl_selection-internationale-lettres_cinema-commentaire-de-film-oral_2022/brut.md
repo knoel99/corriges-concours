@@ -4,85 +4,95 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve orale de la sélection internationale Lettres de l'ENS-PSL, session 2022, domaine arts — études cinématographiques : le **commentaire de film**. Le feuillet des sujets d'arts (commun à l'oral d'histoire de l'art) indique, pour l'oral « Commentaire de film (études cinématographiques) », un unique lien de visionnage : https://www.youtube.com/watch?v=IkxBoGYu1-w. Il précise qu'en arts trois candidates ont été retenues cette année, deux en études cinématographiques et une en histoire de l'art.
 
-Déroulement de l'épreuve : le candidat visionne l'extrait vidéo proposé — une séquence tirée d'un film —, dispose d'un temps de préparation, puis présente à l'oral son commentaire de l'extrait, suivi d'un échange avec le jury. À titre indicatif, le feuillet de la même épreuve en 2018 (commentaire d'un extrait de *Stromboli*, de Roberto Rossellini, 1950) prévoyait « Durée de passage : une demi-heure (préparation : une heure) » ; les modalités exactes de 2022 sont à confirmer sur le feuillet.
+**Problématique** — Comment Béla Tarr nous fait-il éprouver une attente commune sans rendre interchangeables ceux qui attendent ?
 
-**Ce que le jury évalue** : la culture cinématographique de base (identifier l'œuvre, le réalisateur, la date, le contexte), la précision de la description (raconter ce que montre l'extrait), la maîtrise du vocabulaire de l'analyse filmique (cadrage, échelle des plans, mouvements de caméra, montage, son), la capacité à problématiser (donner un sens à ce que la forme produit, au-delà du résumé), la structure de l'exposé (introduction avec problématique et annonce de plan, développement en deux ou trois parties, conclusion), et l'aisance à l'entretien.
-
-**Limite de la source** : l'extraction en texte du sujet ne contient que le lien YouTube ; le titre du film et le contenu de l'extrait ne sont pas lisibles dans la source texte et restent à vérifier en visionnant la vidéo. Conformément à la règle éditoriale, aucune scène, aucun plan, aucun dialogue n'est inventé dans ce corrigé : celui-ci déroule la méthode complète du commentaire de film, étape par étape (Q1 à Q8), avec les éléments que toute analyse d'extrait doit mobiliser. La limite est signalée en détail dans la revue.
-
-Le corrigé est découpé en huit questions, qui sont les huit étapes d'un commentaire de film réussi, de la prise de connaissance de l'extrait jusqu'à l'entretien avec le jury.
+Le feuillet de 2022 demande un seul commentaire, sans questions numérotées. Les huit étapes ci-dessous préparent le commentaire proposé en Q8.
 
 ### Q1 — Identifier et situer l'extrait visionné
 
 #### Solution
 
-Dès le visionnage, noter sur le brouillon la **fiche d'identité** de l'extrait : titre du film, réalisateur, année de sortie, pays de production, genre (fiction, documentaire, expérimental), format et durée de l'extrait, et sa place dans le film (prologue, scène centrale, dénouement). Noter aussi le contexte de production (studio, mouvement cinématographique, contraintes de production) et de réception (accueil critique, public visé). Si l'extrait est tiré d'un documentaire, le situer par rapport au réel filmé (sujet, époque, lieu de tournage).
+*Prologue* (*Prológus*, 2004) est la contribution du cinéaste hongrois Béla Tarr à *Visions of Europe*. Ce film collectif réunit vingt-cinq courts métrages, un par État membre de l'Union européenne au moment de son élargissement de 2004. Le court métrage de Tarr dure environ cinq minutes, générique compris. Robby Müller signe l'image en noir et blanc, Mihály Víg la musique.
 
-À l'oral, l'exposé commence toujours par cette présentation : « Cet extrait est tiré de *…*, réalisé par … en …, qui … ». Une présentation exacte, brève (environ une minute) et sans erreur, ancre le commentaire dans une œuvre réelle et montre au jury la culture du candidat ; une faute sur le titre ou la date coûte cher.
+Pour donner une vision de l'Europe, Tarr choisit une file d'attente. Le titre invite à se demander ce qui commence ici pour les personnes filmées. L'entrée de la Hongrie dans l'Union donne à cette question une portée politique, sans suffire à identifier le lieu de la scène ni la situation de chacun.
 
 ### Q2 — Décrire le déroulement de l'extrait, plan par plan
 
 #### Solution
 
-Revoir l'extrait en prenant des notes plan par plan (ou sur la séquence entière s'il s'agit d'un plan-séquence) : qui est présent, où, à quel moment, quelle action se déroule, quels dialogues sont échangés, quelle est la durée apparente de chaque plan. Distinguer **scène** (unité de lieu et de temps), **séquence** (ensemble de plans formant un moment narratif) et **plan** (prise de vue entre deux raccords).
+Des hommes et des femmes attendent le long d'un mur de briques. La caméra parcourt la file à hauteur de visage. Les personnes restent presque immobiles. On ignore encore ce qu'elles attendent.
 
-La description orale doit être **objective et ordonnée** avant toute interprétation : « L'extrait s'ouvre sur … ; on voit … ; puis … ; il s'achève sur … ». Elle donne au jury le référent concret auquel toute l'analyse se rapporte. Ne pas confondre description et explication : dire d'abord ce que l'on voit (un personnage traverse une rue, la caméra le suit), ensuite ce que cela signifie.
+En tête de file, la caméra se tourne vers une fenêtre et s'immobilise. Une jeune femme ouvre la fenêtre. Elle tend à chacun un sachet de nourriture et un gobelet, sourit et fait une marque sur un registre. Une horloge est visible derrière elle. Après plusieurs passages, la scène s'interrompt en pleine distribution. Le générique énumère les noms des personnes qui formaient la file.
 
 ### Q3 — Analyser l'image fixe : cadrage, échelle des plans, composition, lumière
 
 #### Solution
 
-Pour chaque plan marquant, relever : l'**échelle de plan** (plan général, d'ensemble, moyen, américain, rapproché, gros plan, très gros plan), l'**angle de prise de vue** (frontal, plongée, contre-plongée), la **composition** du cadre (règle des tiers, lignes de force, symétrie ou déséquilibre, champ et hors-champ), la **profondeur de champ**, la **lumière** (naturelle ou artificielle, dure ou douce, clair-obscur, surexposition) et la **couleur** ou le noir et blanc (contrastes, dominante chromatique).
+Le **cadrage rapproché** laisse voir ensemble plusieurs visages de trois quarts, des épaules et des fragments de mur. On distingue les traits d'une personne tout en voyant celle qui la précède ou la suit. Le noir et blanc fait ressortir les différences de lumière sur les visages et les plis des vêtements. La répétition des briques donne à ces variations un fond régulier.
 
-Interpréter ensuite chaque choix : un gros plan isole un visage et crée l'intimité ou la tension psychologique ; une plongée écrase le sujet, une contre-plongée le grandit ; un cadre déséquilibré traduit un malaise ; une profondeur de champ nette à l'avant-plan et floue à l'arrière-plan hiérarchise l'information. La règle : un choix de mise en scène se lit toujours comme un **effet de sens** — nommer le procédé, puis dire ce qu'il produit sur le spectateur.
+La file se prolonge **hors champ**. Faute de vue d'ensemble, on en découvre la longueur par le temps qu'il faut pour la parcourir. À la fin, la fenêtre dessine un second cadre dans l'image. Elle sépare l'intérieur de la rue et délimite précisément l'endroit où le sachet et le gobelet passent d'une main à l'autre.
 
 ### Q4 — Analyser les mouvements de caméra et le point de vue
 
 #### Solution
 
-Relever les mouvements de caméra : travelling avant, arrière ou latéral, panoramique horizontal ou vertical, zoom, caméra fixe, caméra portée ou à l'épaule, steadycam. Noter aussi la **focale** (grand-angle, qui élargit et déforme l'espace ; téléobjectif, qui écrase les plans) et le **point de vue** : objectif (la caméra comme témoin) ou subjectif (la caméra à la place d'un personnage).
+La caméra remonte la file en **travelling** jusqu'au guichet. En se déplaçant le long du mur, la caméra fait défiler des gens qui ne marchent presque pas. Leurs visages se succèdent à l'écran sans qu'une coupe les sépare. La hauteur de prise de vues nous rapproche des personnes filmées, mais aucun regard de personnage ne commande ce trajet.
 
-Interpréter : un travelling avant accompagne l'action ou la précède ; un travelling arrière découvre un espace ou fuit le sujet ; un panoramique balaye un lieu et peut révéler un personnage ; la caméra à l'épaule produit un effet de réel, de documentaire ou d'urgence ; le zoom isole un détail et en fait un objet de savoir ou d'obsession. Un changement de point de vue marque un changement de focalisation narrative.
+À l'approche de la fenêtre, un **panoramique** réoriente le cadre. La caméra s'arrête face au guichet. Les personnes avancent alors à tour de rôle dans le cadre fixe. Le mouvement passe de la caméra aux corps. Ce renversement rend sensible l'écart entre la liberté de notre regard, qui a parcouru toute la distance, et celle des personnes, qui doivent attendre leur tour.
 
 ### Q5 — Analyser le montage et le rythme
 
 #### Solution
 
-Relever la **durée des plans** et leur succession : plans longs (méditatifs, qui laissent le temps réel se déployer) ou plans courts (saccadés, rythmiques) ; le **type de raccords** (coupe franche, fondu au noir, fondu enchaîné, raccord regard, raccord mouvement, raccord dans l'axe, champ-contrechamp) ; les **ellipses** (ce que le montage passe sous silence, et ce que ce silence signifie) ; les accélérés et ralentis ; le cas échéant le **plan-séquence** (un seul plan pour toute la séquence, qui abolit le montage et restitue une durée quasi réelle).
+La scène forme un **plan-séquence**. Le passage du travelling au cadre fixe ne comporte aucune coupe visible. Le parcours de la file occupe près de trois minutes, la distribution environ une minute. Le film consacre ainsi plus de temps à l'attente encore inexpliquée qu'à la distribution qui en donne la clé.
 
-Le montage produit le **rythme** de l'extrait et construit du sens : le montage alterné (parallélisme de deux actions) crée la tension dramatique ou la simultanéité ; le champ-contrechamp structure le dialogue ; une ellipse condense le temps ou, inversement, rend une attente insupportable. Formulation attendue : « Le rythme de l'extrait est … parce que … ».
+Le rythme change à l'intérieur du plan. Au glissement continu de la caméra succèdent les gestes brefs de la distribution. Chaque marque sur le registre ponctue un passage. La **coupe vers le générique** intervient avant que la file ait disparu. On connaît le motif de l'attente, mais on n'en voit pas le terme pour tous.
 
 ### Q6 — Analyser le son et ses rapports à l'image
 
 #### Solution
 
-Distinguer les trois couches de la bande-son : les **paroles** (dialogues, voix off, monologue intérieur), la **musique** (diégétique — elle appartient au monde filmé et est entendue par les personnages — ou extradiégétique — ajoutée au montage et entendue par le seul spectateur), les **bruits** (bruitage, ambiances) et le **silence**. Noter le **mixage** (niveaux relatifs, spatialisation, réverbération) et les rapports son/image : son synchrone, son en avance ou en retard (off), contrepoint (le son contredit l'image), silence comme effet.
+La musique de **Mihály Víg** reprend un court motif. Rien dans la scène ne désigne une source pour cette musique d'accompagnement, que l'on peut donc entendre comme **extradiégétique**. Aucun dialogue ne vient expliquer le rassemblement. Le silence des gens qui attendent fait ressortir le retour insistant de la mélodie.
 
-Interpréter : une voix off crée une distance intime ou ironique ; une musique extradiégétique oriente l'émotion du spectateur à son insu ; un bruit répété peut annoncer un danger ; le silence suspend le temps. Un bon commentaire d'extrait ne néglige jamais le son : « On entend …, qui … ».
+D'un visage à l'autre, l'image change tandis que la phrase musicale revient. Elle nous fait entendre ce que l'attente a de commun à tous. La musique se poursuit à la coupe vers le générique. Cette continuité sonore invite à rapprocher les noms que nous lisons des visages que nous venons de voir.
 
 ### Q7 — Construire la problématique et le plan
 
 #### Solution
 
-La **problématique** met en tension ce que l'extrait montre et ce que sa forme en fait éprouver ou comprendre. Elle se formule en une question du type : « En quoi la manière dont … filme … produit-elle … ? » — par exemple : « En quoi le choix d'un plan-séquence plonge-t-il le spectateur au cœur de la scène ? » ou « En quoi le montage de cette séquence construit-il une vérité qui dépasse le simple témoignage ? ». Elle doit être **spécifique à l'extrait** (et non un sujet général sur le cinéma) et **ouverte** (elle se discute, elle n'a pas de réponse unique).
+**Problématique** — Comment Béla Tarr nous fait-il éprouver une attente commune sans rendre interchangeables ceux qui attendent ?
 
-Le **plan** articule deux ou trois parties qui répondent à la problématique, par exemple : I. ce que l'extrait donne à voir (description et mise en scène) ; II. comment il le donne à voir (analyse filmique : image, cadrage, mouvements, montage, son) ; III. ce que cette forme signifie (interprétation, portée de l'extrait dans l'œuvre). Un plan par objets filmiques est aussi possible : I. l'image, II. le montage, III. le son. **Annoncer le plan à l'oral** dès la fin de l'introduction, et le suivre visiblement pendant le développement.
+1. **Attendre de savoir.** Le cadrage rapproché et le travelling donnent le temps de distinguer les visages en maintenant hors champ le but de la file. Nous attendons une explication pendant que les personnes attendent leur tour.
+2. **Compter et nommer.** Au guichet, la répétition des gestes donne à chacun la même place. Le sourire, puis les noms inscrits au générique, permettent de relire cette série comme une suite de rencontres. La musique relie les deux moments.
 
 ### Q8 — Introduction, conclusion et entretien avec le jury
 
 #### Solution
 
-**Introduction** : une amorce (une question ou une remarque sur le cinéma), la présentation de l'extrait (Q1), l'annonce de la problématique (Q7) et du plan. **Développement** : deux ou trois parties, chacune appuyée sur des exemples précis tirés de l'extrait (plans nommés, moments cités) et sur des connaissances de cours. **Conclusion** : une réponse explicite à la problématique, un bilan de ce que l'extrait fait voir, et une ouverture (un autre extrait du même film, une comparaison avec un autre film du même auteur ou du même mouvement, une question laissée en suspens).
+**Proposition d'exposé**
 
-**Entretien** : écouter la question du jury, la reformuler si elle est longue, y répondre en s'appuyant sur l'extrait et sur ses connaissances, sans rien inventer — mieux vaut reconnaître une incertitude que fabriquer une référence. Les questions portent en général sur un choix analysé (« pourquoi avez-vous parlé de … ? »), sur le film ou le réalisateur, ou sur une notion de cours (qu'est-ce qu'un plan-séquence, un travelling, un champ-contrechamp ?).
+Pendant près de trois minutes, des gens presque immobiles défilent sous nos yeux. Ce paradoxe ouvre *Prologue*, le court métrage réalisé en 2004 par Béla Tarr pour *Visions of Europe*. L'année où la Hongrie rejoint l'Union européenne, le cinéaste hongrois choisit de représenter l'Europe par une file d'attente. Comment Béla Tarr nous fait-il éprouver une attente commune sans rendre interchangeables ceux qui attendent ? Je suivrai d'abord la caméra le long des visages, puis je m'arrêterai avec elle au guichet pour montrer comment le générique nous invite à revoir la scène.
+
+Le long d'un mur de briques, un visage apparaît, puis un autre. Le travelling les saisit de trois quarts, à hauteur de regard. Sur le fond régulier du mur, le noir et blanc fait ressortir le pli d'un vêtement, la lumière sur une joue. Je suis assez près pour distinguer une expression, l'inclinaison d'une tête. Mais déjà la personne suivante entre dans le cadre. Si je veux savoir jusqu'où va la file, je dois accepter de perdre de vue celui ou celle que je regardais. La mélodie de Mihály Víg revient sur ces visages différents. Elle me permet d'anticiper une répétition sans que je puisse en prévoir la fin.
+
+Cette durée fait de moi aussi quelqu'un qui attend. Pourtant, nos attentes diffèrent. Je me demande ce qu'il y a au bout de la file. Les personnes filmées, elles, doivent patienter pour obtenir de quoi manger. C'est l'ouverture de la fenêtre qui fait apparaître cet écart. Un plan d'ensemble montrant d'emblée la distribution m'aurait donné la réponse avant que j'aie eu le temps de regarder les gens.
+
+Au guichet, le rapport entre mouvement et immobilité s'inverse sans changement de plan. La caméra pivote, puis reste fixe face à la fenêtre. Les personnes s'avancent à tour de rôle dans ce cadre. Une jeune femme tend un sachet et un gobelet, puis fait une marque sur un registre. La même opération se répète. Quelque chose pourtant échappe au décompte. Le sourire que la jeune femme adresse à la personne devant elle transforme ce geste répété en un accueil personnel.
+
+Le film passe au générique en pleine distribution. La musique se poursuit. Les noms des figurants se succèdent à leur tour. Une marque sur le registre suffisait à compter un passage. Pour nommer quelqu'un, il faut chaque fois écrire autre chose. Même si nous ne savons pas associer chaque nom à un visage, le passage du registre au générique fait sentir ce qui se perd dans un simple décompte.
+
+Ainsi, le plan-séquence nous fait éprouver la longueur d'une attente partagée, tandis que le générique donne à chacun de ces visages une existence singulière, celle d'une personne qui porte un nom. Dans l'Europe élargie de 2004, quelle place fait-on à celles et ceux qui attendent de quoi manger ?
+
+**Question possible à l'entretien — Pourquoi parler de portraits si la caméra ne s'arrête sur personne dans la file ?**
+
+Le portrait tient ici au temps, même bref, pendant lequel un visage se distingue de ses voisins. Le cadre rapproché permet de voir ce qui varie d'une personne à l'autre, alors que le mur et la musique donnent des repères stables. Le générique prolonge cette attention individuelle en donnant les noms des participants.
 
 ## Bilan
 
-- **Méthode en huit étapes** : identifier et situer (Q1), décrire plan par plan (Q2), analyser l'image (Q3), les mouvements de caméra (Q4), le montage (Q5), le son (Q6), problématiser et planifier (Q7), conclure et soutenir l'entretien (Q8). Ne jamais sauter la description (Q2) : c'est elle qui fonde la crédibilité de toute l'analyse.
-- **Vocabulaire à maîtriser** : échelles de plans (général, d'ensemble, moyen, américain, rapproché, gros plan, très gros plan), angles (plongée, contre-plongée), mouvements (travelling, panoramique, zoom, caméra portée), raccords (champ-contrechamp, raccord regard, raccord mouvement, fondu), son (diégétique/extradiégétique, voix off, silence).
-- **Pièges à éviter** : résumer l'extrait au lieu de l'analyser ; énumérer des procédés sans leur donner de sens ; annoncer un plan et ne pas le suivre ; confondre le film (l'œuvre) et l'extrait (le passage commenté) ; inventer des citations de dialogues.
-- **Limite de la source** : le sujet texte ne donne que le lien de visionnage (https://www.youtube.com/watch?v=IkxBoGYu1-w) ; le contenu de l'extrait n'étant pas lisible dans la source, aucune scène n'est décrite ici — la méthode ci-dessus est la réponse déductible de l'épreuve, et le candidat nourrit chaque étape de son propre visionnage de la vidéo (voir la revue).
+**Le même plan fait d'abord défiler les visages devant une caméra mobile, puis avancer les personnes devant une caméra fixe.** La musique relie la série des visages à celle des noms. Cette construction donne à l'attente collective la forme d'une suite de portraits.

@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve de chimie du concours Mines-Ponts, filière PSI, session 2016 : 1 h 30, calculatrice et ordinateur interdits, énoncé de 8 pages avec données en fin de sujet. Le problème est consacré au **béton** et au **béton armé**, en quatre parties :
@@ -15,9 +17,7 @@
 
 **Notions du programme mobilisées** : stœchiométrie (tableau d'avancement, réactif limitant), thermochimie (enthalpie de réaction, calorimètre adiabatique), acido-basicité (pKa, diagramme de prédominance, produit ionique de l'eau), précipitation (produit de solubilité, loi de Van't Hoff), conductimétrie (loi de Kohlrausch), configurations électroniques (Klechkowski, Pauli, Hund), structures de Lewis et VSEPR, cristallographie (maille, volume formulaire), oxydoréduction (degrés d'oxydation, demi-équations), diagrammes potentiel-pH, cinétique électrochimique (courbes j–E, potentiel de corrosion, Tafel, loi de Faraday).
 
-**Difficulté et gestion du temps** : 22 questions en 1 h 30, soit environ 4 minutes par question — il faut avancer sans s'arrêter. Beaucoup de questions de cours ou de calcul direct rapportent vite des points et ne doivent pas être laissées : Q1, Q3, Q4, Q7, Q9, Q11, Q12, Q13, Q15, Q17, Q18, Q21. Les questions d'interprétation de figure (Q5, Q6, Q16, Q19, Q20) se traitent par la méthode même lorsque la figure est peu lisible. **Questions abordables à ne pas manquer** : Q1–Q4 (stœchiométrie, thermochimie, titrage), Q7–Q8 (cours), Q12–Q14 (Lewis, volumes), Q15, Q17–Q18 (cours), Q20–Q22 (Tafel et application numérique).
-
-**Limite de la source** : l'énoncé fourni est une extraction texte dont les figures sont illisibles (courbe σ(v), diagramme E–pH du fer, courbes j–E, libellé partiel de la relation de Tafel). Pour ces questions, la méthode est donnée et la réponse déductible des données chiffrées du texte ; la limite est signalée dans la revue.
+**Difficulté et gestion du temps** : 22 questions en 1 h 30, soit environ 4 minutes par question — il faut avancer sans s'arrêter. Beaucoup de questions de cours ou de calcul direct rapportent vite des points et ne doivent pas être laissées : Q1, Q3, Q4, Q7, Q9, Q11, Q12, Q13, Q15, Q17, Q18, Q21. Trois questions reposent sur la lecture d'une figure : le volume équivalent sur la courbe σ(v) (Q4), les domaines A à E du diagramme potentiel-pH (Q16) et les deux branches des courbes j–E (Q19). **Questions abordables à ne pas manquer** : Q1–Q4 (stœchiométrie, thermochimie, titrage), Q7–Q8 (cours), Q12–Q14 (Lewis, volumes), Q15, Q17–Q18 (cours), Q20–Q22 (Tafel et application numérique).
 
 ## Partie A — Prise d'un béton
 
@@ -35,7 +35,9 @@ Masse molaire du ciment modélisé :
 
 $$M(\mathrm{Ca_3SiO_5}) = 3\times 40 + 28 + 5\times 16 = 228\ \mathrm{g\cdot mol^{-1}}$$
 
-$$n_1 = \frac{228}{228} = 1{,}00\ \mathrm{mol}\qquad n(\mathrm{H_2O}) = \frac{90}{18} = 5{,}00\ \mathrm{mol}$$
+$$n_1 = \frac{228}{228} = 1{,}00\ \mathrm{mol}$$
+
+$$n(\mathrm{H_2O}) = \frac{90}{18} = 5{,}00\ \mathrm{mol}$$
 
 La stœchiométrie de (1) exige 6 mol d'eau pour 2 mol de ciment, soit 3 mol d'eau par mole de Ca₃SiO₅ : 1,00 mol de ciment exigerait 3,00 mol d'eau, on en dispose de 5,00.
 
@@ -81,7 +83,7 @@ La « prise » est exothermique (environ −6,6 kJ par mole de Ca₃SiO₅ conso
 
 ## Partie B — Basicité d'un béton
 
-Cette partie étudie le titrage de la solution interstitielle basique par l'acide chlorhydrique, suivi par conductimétrie. **Rappel de cours** : réaction acide fort/base forte, produit ionique de l'eau $K_e = 10^{-14}$ à 298 K ; loi de Kohlrausch $\sigma = \sum_i \lambda_i c_i$ avec les conductivités ioniques molaires limites $\Lambda^\circ$ fournies ; produit de solubilité $K_s = [\mathrm{Ca^{2+}}][\mathrm{HO^-}]^2$ pour une solution saturée de Ca(OH)₂ ; allure d'un titrage pH-métrique acide fort/base forte (saut de pH à l'équivalence, pH_eq = 7,00).
+Cette partie étudie le titrage de la solution interstitielle basique par l'acide chlorhydrique, suivi par conductimétrie. **Rappel de cours** : réaction acide fort/base forte, produit ionique de l'eau $K_e = 10^{-14}$ à 298 K ; loi de Kohlrausch $\sigma = \sum_i \lambda_i c_i$ avec les conductivités ioniques molaires limites $\Lambda^\circ$ fournies ; relation à l'équivalence $[\mathrm{HO^-}]_0 V_0 = c\,V_e$, le volume équivalent se lisant à la rupture de pente de la courbe ; allure d'un titrage pH-métrique acide fort/base forte (saut de pH à l'équivalence, pH_eq = 7,00).
 
 ### Q3
 > [!INDICATION]
@@ -104,26 +106,26 @@ $$\boxed{K^\circ = 10^{14}\ \text{à } 298\ \mathrm{K}}$$
 
 ### Q4
 > [!INDICATION]
-> La solution prélevée est saturée en hydroxyde de calcium : écrire $K_s(\mathrm{Ca(OH)_2})$ en fonction de la solubilité $s$ ($[\mathrm{Ca^{2+}}] = s$, $[\mathrm{HO^-}] = 2s$).
+> Le pH de la solution se déduit du titrage : lire le volume équivalent $V_e$ sur la courbe conductimétrique (rupture de pente).
 
 > [!INDICATION]
-> En déduire $[\mathrm{HO^-}]$, puis $\mathrm{pH} = 14 + \log[\mathrm{HO^-}]$ à 298 K.
+> À l'équivalence, $[\mathrm{HO^-}]_0 V_0 = c\,V_e$ : en déduire $[\mathrm{HO^-}]_0$, puis $\mathrm{pH} = 14 + \log[\mathrm{HO^-}]_0$ à 298 K ($\log 5 \approx 0{,}7$).
 
 #### Solution
-Avec $s = [\mathrm{Ca^{2+}}]$ et $[\mathrm{HO^-}] = 2s$ :
+La courbe conductimétrique présente une rupture de pente à l'équivalence, lue en $V_e = 1{,}0$ mL. À l'équivalence, les ions HO⁻ initialement présents ont été exactement consommés par les ions H₃O⁺ versés :
 
-$$K_s(\mathrm{Ca(OH)_2}) = [\mathrm{Ca^{2+}}]\,[\mathrm{HO^-}]^2 = 4s^3 = 5\cdot 10^{-6}$$
+$$[\mathrm{HO^-}]_0\,V_0 = c\,V_e$$
 
-$$s = \left(\frac{5\cdot 10^{-6}}{4}\right)^{1/3} \approx 1{,}08\cdot 10^{-2}\ \mathrm{mol\cdot L^{-1}}$$
+$$[\mathrm{HO^-}]_0 = \frac{c\,V_e}{V_0} = \frac{0{,}50\times 1{,}0}{100{,}0} = 5{,}0\cdot 10^{-3}\ \mathrm{mol\cdot L^{-1}}$$
 
-$$[\mathrm{HO^-}] = 2s \approx 2{,}2\cdot 10^{-2}\ \mathrm{mol\cdot L^{-1}}$$
+$$\mathrm{pH} = 14 + \log[\mathrm{HO^-}]_0 = 14 + \log 5 - 3 \approx 14 - 2{,}3$$
 
-$$\mathrm{pH} = 14 + \log[\mathrm{HO^-}] = 14 - 1{,}66$$
+$$\boxed{\mathrm{pH} \approx 11{,}7}$$
 
-$$\boxed{\mathrm{pH} \approx 12{,}3}$$
+Sans calculatrice, $\log 5 = \ln 5/\ln 10 \approx 1{,}6/2{,}3 \approx 0{,}7$ (courbe de $\ln x$ fournie). L'électroneutralité donne $[\mathrm{Ca^{2+}}]_0 = 2{,}5\cdot 10^{-3}$ mol·L⁻¹, d'où $[\mathrm{Ca^{2+}}]_0\,[\mathrm{HO^-}]_0^2 \approx 6\cdot 10^{-8} < K_s(\mathrm{Ca(OH)_2}) = 5\cdot 10^{-6}$ : la solution n'est pas saturée et ne contient que des ions, comme le suppose l'énoncé.
 
 > [!PIEGE]
-> Ne pas écrire $K_s = s^2$ : la stœchiométrie de Ca(OH)₂ donne $[\mathrm{HO^-}] = 2s$, d'où le facteur 4.
+> Ne pas supposer la solution saturée pour calculer le pH avec $K_s = 4s^3$ : on trouverait pH ≈ 12,3 et un volume équivalent d'environ 4,3 mL, ce que la courbe exclut. C'est le volume équivalent mesuré qui donne la concentration.
 
 ### Q5
 > [!INDICATION]
@@ -133,24 +135,24 @@ $$\boxed{\mathrm{pH} \approx 12{,}3}$$
 > Après l'équivalence, quels ions s'accumulent sans réagir ? ($\Lambda^\circ(\mathrm{H_3O^+}) = 35{,}0$, la plus grande). Où se situe le minimum de σ ?
 
 #### Solution
-La conductivité s'écrit $\sigma = \sum_i \lambda_i\,c_i$ (loi de Kohlrausch). Avant l'équivalence, chaque H₃O⁺ apporté consomme un HO⁻ et ajoute un Cl⁻ : HO⁻ ($\Lambda^\circ = 19{,}8$) est remplacé par Cl⁻ ($\Lambda^\circ = 7{,}6$), donc $\sigma$ diminue (branche de pente négative). Après l'équivalence, H₃O⁺ ($\Lambda^\circ = 35{,}0$, ion le plus mobile) et Cl⁻ s'accumulent : $\sigma$ croît fortement (branche de pente positive, plus raide). La courbe $\sigma(v)$ est formée de deux droites se coupant en un minimum atteint au volume équivalent $V_e$. (La dilution des ions Ca²⁺ atténue légèrement les pentes.)
+La conductivité s'écrit $\sigma = \sum_i \lambda_i\,c_i$ (loi de Kohlrausch). Avant l'équivalence, chaque H₃O⁺ apporté consomme un HO⁻ et ajoute un Cl⁻ : HO⁻ ($\Lambda^\circ = 19{,}8$) est remplacé par Cl⁻ ($\Lambda^\circ = 7{,}6$), donc $\sigma$ diminue (branche de pente négative). Après l'équivalence, H₃O⁺ ($\Lambda^\circ = 35{,}0$, ion le plus mobile) et Cl⁻ s'accumulent : $\sigma$ croît fortement (branche de pente positive, plus raide). La courbe $\sigma(v)$ est formée de deux droites se coupant en un minimum atteint au volume équivalent $V_e$. Le titrant est concentré : le volume versé (2 mL au plus) est négligeable devant $V_0 = 100$ mL, la dilution est négligeable et les deux branches sont bien des segments de droite. Les ions Ca²⁺, spectateurs, gardent une concentration constante : ils ne modifient pas les pentes et, avec les ions Cl⁻, ils expliquent que $\sigma$ ne s'annule pas à l'équivalence. Sur la courbe, $\sigma$ décroît de 0,125 à 0,06 S·m⁻¹ jusqu'à $V_e = 1{,}0$ mL, puis croît avec une pente environ trois fois plus forte en valeur absolue.
 
 > [!METHODE]
 > En conductimétrie, comparer les $\Lambda^\circ$ des ions consommés et apportés : la pente change de signe quand l'ion remplacé est plus conducteur que l'ion apporté (ou l'inverse).
 
 ### Q6
 > [!INDICATION]
-> Allure d'un titrage base forte–acide fort suivi au pH-mètre : pH initial (Q4), évolution lente, saut de pH à l'équivalence, pH asymptotique (celui du titrant, c = 0,50 mol·L⁻¹).
+> Allure d'un titrage base forte–acide fort suivi au pH-mètre : pH initial (Q4), évolution lente, saut de pH à l'équivalence, pH après l'équivalence (acide fort en excès).
 
 > [!INDICATION]
 > À l'équivalence d'un titrage acide fort/base forte, la solution ne contient qu'un sel neutre (CaCl₂) : quel est le pH ?
 
 #### Solution
-Le pH vaut ≈ 12,3 au départ, décroît lentement, puis chute brutalement (saut de pH) au voisinage de l'équivalence. À l'équivalence :
+Le pH vaut ≈ 11,7 au départ (Q4), décroît lentement, puis chute brutalement (saut de pH) au voisinage de l'équivalence, en $V_e = 1{,}0$ mL. À l'équivalence, la solution ne contient plus que des ions indifférents (Ca²⁺, Cl⁻) :
 
 $$\boxed{\mathrm{pH}_{eq} = 7{,}00}$$
 
-Au-delà, le pH tend vers celui du titrant : $\mathrm{pH} = -\log 0{,}50 = 0{,}30$. Allure : sigmoïde décroissante, quasi verticale à $V_e$.
+Au-delà, l'acide fort est en excès : en $v = 2{,}0$ mL, $[\mathrm{H_3O^+}] \approx c\,(v - V_e)/V_0 = 5{,}0\cdot 10^{-3}$ mol·L⁻¹, soit $\mathrm{pH} \approx 2{,}3$. Allure : courbe décroissante, de 11,7 à 2,3 environ entre 0 et 2 mL, presque verticale en $V_e$ et symétrique par rapport au point équivalent ($V_e$ ; 7,0).
 
 #### Compléments de cours — Partie B (titrage, conductimétrie, solubilité)
 
@@ -158,7 +160,7 @@ Au-delà, le pH tend vers celui du titrant : $\mathrm{pH} = -\log 0{,}50 = 0{,}3
 
 **Conductimétrie.** $\sigma = \sum_i \lambda_i\,c_i \approx \sum_i \Lambda_i^\circ\,c_i$ en solution diluée (loi de Kohlrausch). Ordres de grandeur donnés : $\Lambda^\circ(\mathrm{H^+}) = 35{,}0 > \Lambda^\circ(\mathrm{HO^-}) = 19{,}8 > \Lambda^\circ(\mathrm{Cl^-}) = 7{,}6$ mS·m²·mol⁻¹. Dans un titrage, la branche descendante correspond au remplacement d'un ion par un moins conducteur ; la branche montante à l'accumulation d'ions mobiles (H₃O⁺ est le plus mobile).
 
-**Solubilité et produit de solubilité.** Pour Ca(OH)₂(s) = Ca²⁺ + 2 HO⁻ : $K_s = [\mathrm{Ca^{2+}}][\mathrm{HO^-}]^2 = 4s^3$. Une solution saturée de portlandite a donc $[\mathrm{HO^-}] = 2(K_s/4)^{1/3}$, ici ≈ 2,2·10⁻² mol·L⁻¹, soit pH ≈ 12,3 — c'est la basicité de la solution interstitielle du béton.
+**Solubilité et produit de solubilité.** Pour Ca(OH)₂(s) = Ca²⁺ + 2 HO⁻ : $K_s = [\mathrm{Ca^{2+}}][\mathrm{HO^-}]^2 = 4s^3$. Une solution saturée de portlandite aurait donc $[\mathrm{HO^-}] = 2(K_s/4)^{1/3} \approx 2{,}2\cdot 10^{-2}$ mol·L⁻¹, soit pH ≈ 12,3. La solution titrée ici est moins concentrée ($[\mathrm{HO^-}]_0 = 5{,}0\cdot 10^{-3}$ mol·L⁻¹, pH ≈ 11,7) : elle n'est pas saturée, mais reste nettement basique.
 
 ## Partie C — Carbonatation d'un béton
 
@@ -185,7 +187,7 @@ Les deux électrons 4s sont les moins liés ; en les cédant, Ca forme Ca²⁺ d
 > Pour un couple acide/base, où se situe la frontière du diagramme de prédominance ? Tracer les trois domaines avec pKa1 = 6,4 et pKa2 = 10,4.
 
 > [!INDICATION]
-> Le pH de la solution interstitielle du béton (Q4) vaut ≈ 12,3 : de quel côté de pKa2 se situe-t-on ? Quelle espèce du carbone prédomine ?
+> Le pH de la solution interstitielle du béton (Q4) vaut ≈ 11,7 : de quel côté de pKa2 se situe-t-on ? Quelle espèce du carbone prédomine ?
 
 #### Solution
 À $\mathrm{pH} = \mathrm{p}K_a$, les formes acide et basique ont même concentration. D'où :
@@ -194,14 +196,14 @@ Les deux électrons 4s sont les moins liés ; en les cédant, Ca forme Ca²⁺ d
 - $6{,}4 < \mathrm{pH} < 10{,}4$ : HCO₃⁻ prédomine ;
 - $\mathrm{pH} > 10{,}4$ : CO₃²⁻ prédomine.
 
-Dans le béton, $\mathrm{pH} \approx 12{,}3 > \mathrm{p}K_{a2} = 10{,}4$ : le CO₂ dissous en surface se trouve bien sous forme d'ions carbonate CO₃²⁻.
+Dans le béton, $\mathrm{pH} \approx 11{,}7 > \mathrm{p}K_{a2} = 10{,}4$ : le CO₂ dissous en surface se trouve bien sous forme d'ions carbonate CO₃²⁻.
 
 ### Q9
 > [!INDICATION]
 > Écrire la réaction de précipitation de la calcite à partir des ions présents en milieu basique, puis calculer $\Delta_r H^\circ$ et $\Delta_r S^\circ$ avec les données (Ca²⁺, CO₃²⁻, CaCO₃).
 
 > [!INDICATION]
-> $\Delta_r G^\circ = \Delta_r H^\circ - T\Delta_r S^\circ$ à 298 K : quel signe ? $K^\circ = \exp(-\Delta_r G^\circ/RT)$ : conclure. (Recoupement possible avec les deux Ks.)
+> $\Delta_r G^\circ = \Delta_r H^\circ - T\Delta_r S^\circ$ à 298 K : quel signe ? $K^\circ = \exp(-\Delta_r G^\circ/RT)$ : conclure. Écrire ensuite le remplacement des ions HO⁻ de Ca(OH)₂(s) par CO₃²⁻ et exprimer sa constante avec les deux $K_s$.
 
 #### Solution
 $$\mathrm{Ca^{2+}(aq) + CO_3^{2-}(aq) = CaCO_3(s)}$$
@@ -214,24 +216,30 @@ $$\Delta_r G^\circ = 13\,000 - 298\times 203 \approx -47{,}5\ \mathrm{kJ\cdot mo
 
 $$K^\circ = \exp\!\left(\frac{47\,500}{8{,}3\times 298}\right) = e^{19{,}2} \approx 2\cdot 10^{8}$$
 
-$$\boxed{K^\circ \approx 2\cdot 10^{8} \gg 1 \text{ : la carbonatation est thermodynamiquement favorisée}}$$
+Cette valeur recoupe $1/K_s(\mathrm{CaCO_3}) \approx 3\cdot 10^{8}$ : la précipitation de la calcite est quasi totale. La carbonatation du béton est le remplacement des ions hydroxyde de Ca(OH)₂(s) par les ions carbonate :
 
-Complément : $K_s(\mathrm{CaCO_3}) = 3\cdot 10^{-9} \ll K_s(\mathrm{Ca(OH)_2}) = 5\cdot 10^{-6}$, donc $\mathrm{Ca(OH)_2(s) + CO_3^{2-} = CaCO_3(s) + 2\,HO^-}$ a pour constante $K \approx 1{,}7\cdot 10^{3} \gg 1$.
+$$\mathrm{Ca(OH)_2(s) + CO_3^{2-}(aq) = CaCO_3(s) + 2\,HO^-(aq)}$$
+
+$$K^\circ_{carb} = \frac{K_s(\mathrm{Ca(OH)_2})}{K_s(\mathrm{CaCO_3})} = \frac{5\cdot 10^{-6}}{3\cdot 10^{-9}} \approx 1{,}7\cdot 10^{3}$$
+
+$$\boxed{K^\circ_{carb} \approx 1{,}7\cdot 10^{3} \gg 1 \text{ : la carbonatation est thermodynamiquement favorisée}}$$
 
 > [!METHODE]
-> « Thermodynamiquement favorisée » = $\Delta_r G^\circ < 0$ (ou $K^\circ \gg 1$) pour l'équation-bilan écrite avec les espèces effectivement présentes (ici Ca²⁺ et CO₃²⁻ en milieu basique).
+> « Thermodynamiquement favorisée » = $\Delta_r G^\circ < 0$ (ou $K^\circ \gg 1$) pour l'équation-bilan écrite avec les espèces effectivement présentes (ici Ca(OH)₂(s) et CO₃²⁻ en milieu basique).
 
 ### Q10
 > [!INDICATION]
-> Hypothèse simple : $\Delta_r H^\circ$ de dissolution indépendant de T (Kirchhoff, $\Delta_r C_p^\circ \approx 0$). Loi de Van't Hoff : $\mathrm{d}\ln K_s/\mathrm{d}T = \Delta_r H^\circ/(RT^2)$.
+> Hypothèse simple : $\Delta_r H^\circ$ et $\Delta_r S^\circ$ de dissolution indépendants de T sur un intervalle de température étroit (approximation d'Ellingham). Loi de Van't Hoff : $\mathrm{d}\ln K_s/\mathrm{d}T = \Delta_r H^\circ/(RT^2)$.
 
 > [!INDICATION]
 > Calculer $\Delta_r H^\circ$ de la dissolution CaCO₃(s) = Ca²⁺ + CO₃²⁻ avec les données : quel signe ? Conséquence sur le sens de variation de Ks avec T ?
 
 #### Solution
-Hypothèse : $\Delta_r H^\circ \approx$ constante, justifiée par $\Delta_r C_p^\circ \approx 0$ (espèces condensées et ions en solution diluée, capacités thermiques comparables). Dissolution :
+Hypothèse (approximation d'Ellingham) : $\Delta_r H^\circ$ et $\Delta_r S^\circ$ de dissolution sont indépendants de la température. Elle se justifie parce que l'intervalle de température utile est étroit (eau liquide) et qu'aucune espèce n'y change d'état. Dissolution :
 
-$$\mathrm{CaCO_3(s) = Ca^{2+}(aq) + CO_3^{2-}(aq)}\qquad \Delta_r H^\circ_{diss} = -543 - 677 + 1207 = -13\ \mathrm{kJ\cdot mol^{-1}}$$
+$$\mathrm{CaCO_3(s) = Ca^{2+}(aq) + CO_3^{2-}(aq)}$$
+
+$$\Delta_r H^\circ_{diss} = -543 - 677 + 1207 = -13\ \mathrm{kJ\cdot mol^{-1}}$$
 
 Van't Hoff, intégrée entre $T_0$ et $T$ :
 
@@ -246,10 +254,14 @@ $$\boxed{\text{La calcite est plus soluble à froid}}$$
 
 ### Q11
 > [!INDICATION]
-> On cherche une situation usuelle où la faible solubilité de CaCO₃ (par rapport à Ca(OH)₂) est mise à profit : précipitation d'un ion Ca²⁺ en solution aqueuse, ou traitement des eaux.
+> On cherche une situation usuelle où la faible solubilité de CaCO₃ (par rapport à Ca(OH)₂) est mise à profit : penser à un test classique de caractérisation d'un gaz par une solution d'hydroxyde de calcium.
 
 #### Solution
-Exemple : mise en évidence des ions Ca²⁺ en solution aqueuse — l'ajout d'ions carbonate (par exemple une solution de Na₂CO₃) provoque un **précipité blanc de CaCO₃**, alors que Ca(OH)₂ reste en solution à ces concentrations. (Autre exemple : adoucissement des eaux dures, élimination de Ca²⁺ par précipitation de CaCO₃ à la chaux.)
+Exemple : le **test à l'eau de chaux**, qui caractérise le dioxyde de carbone. L'eau de chaux est une solution limpide d'hydroxyde de calcium ; quand on y fait barboter un gaz contenant du CO₂, elle se trouble par formation d'un **précipité blanc de CaCO₃**, bien moins soluble que Ca(OH)₂ :
+
+$$\mathrm{Ca^{2+}(aq) + 2\,HO^-(aq) + CO_2(g) = CaCO_3(s) + H_2O(l)}$$
+
+Autres exemples : la mise en évidence des ions Ca²⁺ par ajout d'ions carbonate (précipité blanc), ou l'adoucissement des eaux dures par précipitation de CaCO₃.
 
 ### Q12
 > [!INDICATION]
@@ -270,7 +282,7 @@ $$\boxed{\mu = 0 \text{ : pas de moment dipolaire permanent}}$$
 #### Solution
 $$V_{\text{formulaire}} = \frac{M}{\rho\,N_A} = \frac{0{,}100}{2{,}7\cdot 10^{3}\times 6{,}0\cdot 10^{23}}$$
 
-$$\boxed{V_{\text{formulaire}}(\text{calcite}) \approx 6{,}2\cdot 10^{-29}\ \mathrm{m^{3}} \;(\approx 62\ \mathrm{\AA^{3}})}$$
+$$\boxed{V_{\text{formulaire}}(\text{calcite}) \approx 6{,}2\cdot 10^{-29}\ \mathrm{m^{3}} \;(\approx 0{,}062\ \mathrm{nm^{3}})}$$
 
 ### Q14
 > [!INDICATION]
@@ -295,7 +307,7 @@ La transformation $\mathrm{Ca(OH)_2(s) + CO_2 \to CaCO_3(s) + H_2O}$ conserve un
 
 **Configuration électronique.** Klechkowski (ordre de remplissage 1s 2s 2p 3s 3p 4s 3d …), Pauli (2 e⁻ max par OA), Hund (spin max). Ca : …3p⁶4s² ; Ca²⁺ : [Ar], d'où sa stabilité (gaz noble).
 
-**Diagramme de prédominance.** Frontière verticale à pH = pKa ; l'acide prédomine à pH < pKa. Ici pKa1 = 6,4 (CO₂,H₂O/HCO₃⁻) et pKa2 = 10,4 (HCO₃⁻/CO₃²⁻) : au-delà de pH 10,4, CO₃²⁻ prédomine — c'est le cas de la solution interstitielle du béton (pH ≈ 12,3).
+**Diagramme de prédominance.** Frontière verticale à pH = pKa ; l'acide prédomine à pH < pKa. Ici pKa1 = 6,4 (CO₂,H₂O/HCO₃⁻) et pKa2 = 10,4 (HCO₃⁻/CO₃²⁻) : au-delà de pH 10,4, CO₃²⁻ prédomine — c'est le cas de la solution interstitielle du béton (pH ≈ 11,7).
 
 **Thermodynamique chimique.** $\Delta_r G^\circ = \Delta_r H^\circ - T\Delta_r S^\circ$ ; $K^\circ = \exp(-\Delta_r G^\circ/RT)$ ; loi de Van't Hoff $\mathrm{d}\ln K/\mathrm{d}T = \Delta_r H^\circ/(RT^2)$ (intégrée en supposant $\Delta_r H^\circ$ constant). Application : précipitation de CaCO₃ très favorisée ($\Delta_r G^\circ \approx -47{,}5$ kJ/mol) ; dissolution de CaCO₃ exothermique d'après les données, donc Ks décroissant avec T (calcite plus soluble à froid).
 
@@ -305,7 +317,7 @@ La transformation $\mathrm{Ca(OH)_2(s) + CO_2 \to CaCO_3(s) + H_2O}$ conserve un
 
 ## Partie D — Corrosion d'un béton armé
 
-Cette partie utilise le diagramme potentiel-pH du fer (Q15–Q18) puis les courbes densité de courant–potentiel pour la cinétique de corrosion (Q19–Q22). **Rappel de cours** : degré d'oxydation (O à −II, H à +I) ; construction d'un diagramme E–pH (frontières horizontales sans H⁺, pentes −0,06 m/n V/pH sinon ; domaines d'immunité, de corrosion, de passivation) ; courbes j–E (branches anodique et cathodique, intersection = point de corrosion) ; loi de Tafel en log j = f(E) ; loi de Faraday ($q = nF$) pour relier courant et quantité de métal dissous.
+Cette partie utilise le diagramme potentiel-pH du fer (Q15–Q18) puis les courbes densité de courant–potentiel pour la cinétique de corrosion (Q19–Q22). **Rappel de cours** : degré d'oxydation (O à −II, H à +I) ; construction d'un diagramme E–pH (frontières horizontales sans H⁺, pentes −0,06 m/n V/pH sinon ; domaines d'immunité, de corrosion, de passivation) ; courbes j–E (branches anodique et cathodique, point de corrosion où $j_a = -j_c$) ; loi de Tafel en log j = f(E) ; loi de Faraday ($q = nF$) pour relier courant et quantité de métal dissous.
 
 ### Q15
 > [!INDICATION]
@@ -319,10 +331,20 @@ Fe(s) : 0 ; FeOOH(s) : +III ; Fe₃O₄(s) : +8/3 en moyenne (oxyde mixte FeO·F
 > Sur un diagramme E–pH, les frontières horizontales correspondent aux couples sans H⁺ (Fe²⁺/Fe, Fe³⁺/Fe²⁺) ; les autres ont une pente −0,06 m/n V/pH. Les oxydes sont stables en milieu basique, les ions dissous en milieu acide.
 
 > [!INDICATION]
-> Placer les cinq domaines usuels à C_tracé = 10⁻² mol/L : métal en bas (immunité), Fe²⁺ à gauche (corrosion), Fe³⁺ en haut à gauche, Fe₃O₄ en bas à droite, FeOOH en haut à droite (passivation).
+> Classer les cinq espèces par degré d'oxydation croissant (de bas en haut), puis, à degré égal ou voisin, placer l'espèce la plus basique aux pH les plus élevés. Une frontière verticale sépare deux espèces de même degré d'oxydation.
 
 #### Solution
-Attribution : Fe(s) en bas (faibles E, immunité) ; Fe²⁺ à gauche (pH acides, E modérés, corrosion) ; Fe³⁺ en haut à gauche (pH acides, E élevés) ; Fe₃O₄(s) en bas à droite (pH basiques, E faibles) ; FeOOH(s) en haut à droite (pH basiques, E élevés, passivation). Justification : pentes de Nernst des frontières (horizontales pour Fe²⁺/Fe et Fe³⁺/Fe²⁺ ; −0,18 V/pH pour FeOOH/Fe²⁺, −0,06 V/pH pour Fe₃O₄/Fe²⁺, etc.) et stabilité des oxydes en milieu basique. (Figure du diagramme non lisible dans le texte extrait : attribution standard, à recouper avec la figure originale.)
+Le degré d'oxydation du fer augmente avec le potentiel (de bas en haut du diagramme). À degré d'oxydation égal ou voisin, l'espèce la plus basique (oxyde, oxyhydroxyde) occupe les pH les plus élevés.
+
+| Domaine | Position | Espèce | d.o. du fer |
+|---|---|---|---|
+| A | bas du diagramme | Fe(s) | 0 |
+| B | à gauche, potentiels intermédiaires | Fe²⁺(aq) | +II |
+| C | bande à droite, entre A et E | Fe₃O₄(s) | +8/3 |
+| D | en haut à gauche (pH très acides) | Fe³⁺(aq) | +III |
+| E | en haut à droite | FeOOH(s) | +III |
+
+Les frontières confirment cette attribution. A/B et B/D sont horizontales : les couples Fe²⁺/Fe et Fe³⁺/Fe²⁺ n'échangent pas de H⁺. D/E est verticale : $\mathrm{Fe^{3+} + 2\,H_2O = FeOOH(s) + 3\,H^+}$ se fait sans échange d'électron (même degré +III), Fe³⁺ étant du côté acide. Les autres frontières ont une pente de $-0{,}06\,(m/n)$ V par unité de pH (m H⁺ pour n e⁻) : −0,18 pour B/E ($\mathrm{FeOOH + 3\,H^+ + e^- = Fe^{2+} + 2\,H_2O}$), −0,24 pour B/C ($\mathrm{Fe_3O_4 + 8\,H^+ + 2\,e^- = 3\,Fe^{2+} + 4\,H_2O}$), −0,06 pour C/E et A/C, parallèles aux droites de l'eau. Vocabulaire : A est le domaine d'immunité, B et D les domaines de corrosion, C et E les domaines de passivation.
 
 ### Q17
 > [!INDICATION]
@@ -335,35 +357,39 @@ Demi-équations en milieu basique : $3\,\mathrm{Fe} + 8\,\mathrm{HO^-} = \mathrm
 
 ### Q18
 > [!INDICATION]
-> Dans un béton sain, le pH interstitiel vaut ≈ 12,3 (Q4) : dans quel domaine du diagramme E–pH le fer se trouve-t-il alors ?
+> Dans un béton sain, le pH interstitiel vaut ≈ 11,7 (Q4) : dans quel domaine du diagramme E–pH le fer se trouve-t-il alors ?
 
 > [!INDICATION]
 > Nommer le phénomène : un film d'oxyde/hydroxyde mince, adhérent et protecteur recouvre le métal.
 
 #### Solution
-À pH ≈ 12,3, le fer est dans son domaine de passivation (FeOOH(s)) : recouvert d'un film protecteur qui l'isole du milieu aqueux, la corrosion est négligeable. **Phénomène : la passivation de l'acier par le béton alcalin.** C'est la carbonatation (baisse du pH) qui fait perdre cette protection et peut initier la corrosion.
+À pH ≈ 11,7, l'oxydation du fer ne donne pas d'ions dissous mais des solides : Fe₃O₄(s) (domaine C, réaction de Q17), voire FeOOH(s) (domaine E) en présence de dioxygène. Ces oxydes forment sur l'armature un film mince, adhérent et protecteur qui isole le métal du milieu aqueux : la corrosion devient très lente. **Phénomène : la passivation de l'acier par le béton basique.** C'est la carbonatation (baisse du pH) qui fait perdre cette protection et peut initier la corrosion.
 
 ### Q19
 > [!INDICATION]
 > Deux phénomènes sur l'armature : oxydation de Fe en Fe²⁺ (branche anodique, j > 0) et réduction de l'eau en H₂ (branche cathodique, j < 0). Écrire les deux demi-équations.
 
 > [!INDICATION]
-> Sur le graphe j(E), E_cor et j_cor se lisent à l'intersection des deux courbes, où les courants se compensent.
+> Le courant total dans l'armature est nul : E_cor est le potentiel pour lequel les deux densités de courant sont opposées. Les deux branches, de part et d'autre de l'axe, ne se coupent pas.
 
 #### Solution
-Branche anodique (croissante avec E) :
+Branche du haut, anodique ($j > 0$, croissante avec $E$), oxydation du fer :
 
 $$\mathrm{Fe = Fe^{2+} + 2\,e^-}$$
 
-Branche cathodique (d'autant plus négative que E est faible) :
+Branche du bas, cathodique ($j < 0$, qui part de $j = 0$ vers $E = -0{,}1$ V et plonge quand $E$ diminue), réduction de l'eau :
 
 $$\mathrm{2\,H_2O + 2\,e^- = H_2 + 2\,HO^-}$$
 
-À l'intersection des deux courbes : $j_a(E_{cor}) = |j_c(E_{cor})| = j_{cor}$. (Figure non lisible dans le texte extrait : construction décrite.)
+L'armature n'est reliée à aucun circuit extérieur : le courant total est nul. Le potentiel de corrosion $E_{cor}$ est donc le potentiel pour lequel les deux densités de courant sont opposées :
+
+$$j_a(E_{cor}) = -j_c(E_{cor}) = j_{cor}$$
+
+Les deux branches ne se coupent pas (l'une est au-dessus de l'axe des potentiels, l'autre au-dessous). Sur la figure reproduite, on trace la verticale d'abscisse $E_{cor}$ pour laquelle les segments compris entre l'axe et chacune des branches ont la même longueur ; cette longueur commune est $j_{cor}$. $E_{cor}$ est inférieur à −0,1 V, potentiel où la branche cathodique rejoint l'axe.
 
 ### Q20
 > [!INDICATION]
-> Porter $\log j$ en fonction de $E$ : les points se répartissent sur deux droites de Tafel (régime anodique, régime cathodique).
+> Porter $\log|j|$ en fonction de $E$ : les points se répartissent sur deux droites de Tafel (régime anodique, régime cathodique).
 
 > [!INDICATION]
 > Prolonger les deux droites ; leur intersection donne E_cor (abscisse) et log j_cor (ordonnée).
@@ -371,20 +397,20 @@ $$\mathrm{2\,H_2O + 2\,e^- = H_2 + 2\,HO^-}$$
 #### Solution
 Les trois premiers points (−0,7 ; −5,7), (−0,6 ; −5,5), (−0,5 ; −5,3) sont alignés sur la droite anodique de pente $+2$ V⁻¹ :
 
-$$\log j = 2E - 4{,}3$$
+$$\log|j| = 2E - 4{,}3$$
 
 Les trois derniers (−0,2 ; −5,7), (−0,1 ; −6,1), (0,0 ; −6,5) sont alignés sur la droite cathodique de pente $-4$ V⁻¹ :
 
-$$\log j = -4E - 6{,}5$$
+$$\log|j| = -4E - 6{,}5$$
 
-Intersection : $2E - 4{,}3 = -4E - 6{,}5$, soit $E = -0{,}37$ V, puis $\log j = -5{,}03$.
+Intersection : $2E - 4{,}3 = -4E - 6{,}5$, soit $E = -0{,}37$ V, puis $\log|j| = -5{,}03$.
 
 $$\boxed{E_{cor} \approx -0{,}37\ \mathrm{V}}$$
 
 $$\boxed{j_{cor} \approx 9\cdot 10^{-6}\ \mathrm{A\cdot m^{-2}} \approx 1\cdot 10^{-5}\ \mathrm{A\cdot m^{-2}}}$$
 
 > [!METHODE]
-> En approximation de Tafel, $\log j = f(E)$ est linéaire par morceaux ; le point de corrosion est l'intersection des droites anodique et cathodique (méthode graphique standard).
+> En approximation de Tafel, $\log|j| = f(E)$ est linéaire par morceaux ; le point de corrosion est l'intersection des droites anodique et cathodique (méthode graphique standard).
 
 ### Q21
 > [!INDICATION]
@@ -402,41 +428,45 @@ $$\boxed{\frac{de}{dt} = -\frac{M\,j_{cor}}{2F\rho}}$$
 
 ### Q22
 > [!INDICATION]
-> Application numérique avec j_cor = 1,0·10⁻⁵ A·m⁻², M = 0,055 kg/mol, ρ = 8000 kg/m³, F = 96 500 C/mol.
+> Convertir d'abord la densité de courant : 1,0 µA/cm² = 1,0·10⁻² A·m⁻². Puis appliquer la formule de Q21 avec M = 0,055 kg/mol, ρ = 8000 kg/m³, F = 96 500 C/mol.
 
 > [!INDICATION]
-> Convertir le résultat en m/an (1 an ≈ 3,15·10⁷ s), puis en nm/an ou µm/an.
+> Convertir le résultat en m/an (1 an ≈ 3,15·10⁷ s), puis en µm/an.
 
 #### Solution
-$$\frac{de}{dt} = -\frac{0{,}055\times 1{,}0\cdot 10^{-5}}{2\times 96\,500\times 8000} = -3{,}6\cdot 10^{-16}\ \mathrm{m\cdot s^{-1}}$$
+Conversion de la densité de courant : $j_{cor} = 1{,}0\ \mathrm{\mu A\cdot cm^{-2}} = 1{,}0\cdot 10^{-2}\ \mathrm{A\cdot m^{-2}}$ (1 µA = 10⁻⁶ A et 1 cm² = 10⁻⁴ m²). Avec $M = 55\cdot 10^{-3}$ kg·mol⁻¹, $\rho = 8000$ kg·m⁻³ et $F = 96\,500$ C·mol⁻¹ :
 
-$$\boxed{\frac{de}{dt} \approx -1{,}1\cdot 10^{-8}\ \mathrm{m\cdot an^{-1}} \approx -11\ \mathrm{nm\cdot an^{-1}} \approx -0{,}011\ \mathrm{\mu m\cdot an^{-1}}}$$
+$$\frac{de}{dt} = -\frac{55\cdot 10^{-3}\times 1{,}0\cdot 10^{-2}}{2\times 96\,500\times 8000} \approx -3{,}6\cdot 10^{-13}\ \mathrm{m\cdot s^{-1}}$$
+
+Une année compte $365\times 24\times 3600 \approx 3{,}15\cdot 10^{7}$ s, d'où $3{,}6\cdot 10^{-13}\times 3{,}15\cdot 10^{7} \approx 1{,}1\cdot 10^{-5}$ m perdus par an :
+
+$$\boxed{\frac{de}{dt} \approx -11\ \mathrm{\mu m\cdot an^{-1}}}$$
+
+L'armature perd environ 11 µm d'épaisseur par an, soit de l'ordre du millimètre par siècle.
 
 > [!PIEGE]
-> Ne pas oublier le nombre d'électrons (2) dans la loi de Faraday, ni la conversion des unités (g/mol → kg/mol, m/s → m/an).
+> Ne pas oublier le nombre d'électrons (2) dans la loi de Faraday, ni les conversions d'unités (µA/cm² → A/m², g/mol → kg/mol, m/s → m/an).
 
 #### Compléments de cours — Partie D (oxydoréduction, diagramme E–pH, cinétique électrochimique)
 
 **Degrés d'oxydation.** O à −II, H à +I ; d.o. moyen dans Fe₃O₄ : +8/3 (oxyde mixte FeO·Fe₂O₃).
 
-**Diagramme potentiel-pH.** Construction : frontière entre deux espèces = courbe $E = E^\circ + \frac{0{,}06}{n}\log(\dots)$ ; horizontale si aucun H⁺ n'intervient (Fe²⁺/Fe, Fe³⁺/Fe²⁺), de pente $-0{,}06\,m/n$ V/pH sinon. Trois types de domaines : immunité (métal stable), corrosion (ions dissous Fe²⁺/Fe³⁺), passivation (oxydes solides Fe₃O₄, FeOOH protecteurs). À pH ≈ 12,3 (béton sain), le fer est passivé.
+**Diagramme potentiel-pH.** Construction : frontière entre deux espèces = courbe $E = E^\circ + \frac{0{,}06}{n}\log(\dots)$ ; horizontale si aucun H⁺ n'intervient (Fe²⁺/Fe, Fe³⁺/Fe²⁺), de pente $-0{,}06\,m/n$ V/pH sinon. Trois types de domaines : immunité (métal stable), corrosion (ions dissous Fe²⁺/Fe³⁺), passivation (oxydes solides Fe₃O₄, FeOOH protecteurs). À pH ≈ 11,7 (béton sain), le fer est passivé.
 
-**Courbes j–E et corrosion.** En milieu aqueux, l'armature est le siège de deux demi-réactions couplées : oxydation de Fe (branche anodique) et réduction de l'eau ou du dioxygène (branche cathodique). Le point de fonctionnement (E_cor, j_cor) est l'intersection des deux courbes (potentiel mixte). En approximation de Tafel, $\log j$ est linéaire en $E$ de part et d'autre : tracer les droites et lire leur intersection (Q20 : E_cor ≈ −0,37 V, j_cor ≈ 10⁻⁵ A·m⁻²).
+**Courbes j–E et corrosion.** En milieu aqueux, l'armature est le siège de deux demi-réactions couplées : oxydation de Fe (branche anodique) et réduction de l'eau ou du dioxygène (branche cathodique). Le point de fonctionnement (E_cor, j_cor) est celui où les deux densités de courant sont opposées, $j_a = -j_c$ (potentiel mixte). En approximation de Tafel, $\log|j|$ est linéaire en $E$ de part et d'autre : tracer les droites et lire leur intersection (Q20 : E_cor ≈ −0,37 V, j_cor ≈ 10⁻⁵ A·m⁻²).
 
-**Loi de Faraday et perte d'épaisseur.** Pour Fe → Fe²⁺ + 2e⁻, $j = 2F\times$ (flux molaire de Fe dissous), d'où $-de/dt = M j/(2F\rho)$. Application (Q22) : pour $j_{cor} = 10^{-5}$ A·m⁻², environ 11 nm/an — une corrosion lente mais significative à l'échelle de la durée de vie d'un ouvrage.
+**Loi de Faraday et perte d'épaisseur.** Pour Fe → Fe²⁺ + 2e⁻, $j = 2F\times$ (flux molaire de Fe dissous), d'où $-de/dt = M j/(2F\rho)$. Application (Q22) : pour $j_{cor} = 1{,}0$ µA·cm⁻² $= 10^{-2}$ A·m⁻², environ 11 µm/an, soit de l'ordre du millimètre par siècle : une corrosion lente mais significative à l'échelle de la durée de vie d'un ouvrage.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
 - Stœchiométrie : réactif limitant = plus petit $n_i/\nu_i$ ; état final par $n_f = n_i - \nu_i\xi$ (Q1). En calorimètre adiabatique à P constante, $\Delta H = 0$ et le cycle de Hess donne $\Delta_r H^\circ$ (Q2 : ≈ −13 kJ/mol).
-- Titrage acide fort/base forte : $K^\circ = 10^{14}$, pH_eq = 7,00 (Q3, Q6) ; conductimétrie : comparer les $\Lambda^\circ$ des ions consommés/apportés pour prévoir le sens de variation de σ (Q5) ; pH d'une solution saturée : $K_s = 4s^3$ (Q4 : pH ≈ 12,3).
+- Titrage acide fort/base forte : $K^\circ = 10^{14}$, pH_eq = 7,00 (Q3, Q6) ; conductimétrie : comparer les $\Lambda^\circ$ des ions consommés/apportés pour prévoir le sens de variation de σ (Q5) ; pH de la solution titrée par la relation à l'équivalence $[\mathrm{HO^-}]_0 = cV_e/V_0$, avec $V_e$ lu sur la courbe (Q4 : pH ≈ 11,7).
 - Acido-basicité : frontière à pH = pKa, espèce prédominante selon le pH (Q8) ; précipitation : $\Delta_r G^\circ = \Delta_r H^\circ - T\Delta_r S^\circ < 0$ et $K^\circ = e^{-\Delta_r G^\circ/RT} \gg 1$ (Q9) ; Van't Hoff pour Ks(T) (Q10 : calcite plus soluble à froid).
 - Structure : configurations électroniques (Klechkowski/Pauli/Hund, Q7), Lewis + VSEPR (CO₃²⁻ trigonal plan, apolaire, Q12), volume formulaire $M/(\rho N_A)$ et maille hexagonale (Q13–Q14 : +12 % de volume à la carbonatation).
-- Oxydoréduction et corrosion : d.o. (Q15), diagramme E–pH (Q16–Q18 : immunité/corrosion/passivation, passivation du béton sain), courbes j–E et Tafel en log j = f(E) (Q19–Q20 : E_cor ≈ −0,37 V, j_cor ≈ 10⁻⁵ A·m⁻²), loi de Faraday pour la perte d'épaisseur $de/dt = -M j/(2F\rho)$ (Q21–Q22 : ≈ −11 nm/an).
+- Oxydoréduction et corrosion : d.o. (Q15), diagramme E–pH (Q16–Q18 : immunité/corrosion/passivation, passivation du béton sain), courbes j–E et Tafel en log j = f(E) (Q19–Q20 : E_cor ≈ −0,37 V, j_cor ≈ 10⁻⁵ A·m⁻²), loi de Faraday pour la perte d'épaisseur $de/dt = -M j/(2F\rho)$ (Q21–Q22 : ≈ −11 µm/an pour 1,0 µA·cm⁻²).
 
 **Pré-requis à revoir** : tableaux d'avancement et premier principe, acido-basicité (pKa, Ks, Ke), thermochimie ($\Delta_r G^\circ$, Van't Hoff), configurations électroniques, Lewis/VSEPR, cristallographie (maille, volume formulaire), oxydoréduction, diagrammes E–pH, courbes courant-potentiel.
 
-**Questions classiques transposables à d'autres sujets** : Q1–Q2 (bilan de matière + calorimétrie), Q4 (pH d'une solution saturée), Q5–Q6 (allure de titrage suivi par conductimétrie/pH-métrie), Q8–Q9 (diagramme de prédominance + constante d'équilibre), Q10 (Van't Hoff), Q12 (Lewis/VSEPR et polarité), Q13–Q14 (volume formulaire, expansion volumique à la carbonatation), Q16–Q18 (lecture de diagramme E–pH, passivation), Q20 (Tafel graphique), Q21–Q22 (loi de Faraday appliquée à la corrosion).
-
-**Limites** : la courbe σ(v), le diagramme E–pH du fer et les courbes j–E sont des figures non lisibles dans le texte extrait ; les réponses données sont les méthodes et les résultats déductibles des données chiffrées (Q20 en particulier est entièrement déductible du tableau). La revue détaille ces limites.
+**Questions classiques transposables à d'autres sujets** : Q1–Q2 (bilan de matière + calorimétrie), Q4 (pH déduit d'un volume équivalent), Q5–Q6 (allure de titrage suivi par conductimétrie/pH-métrie), Q8–Q9 (diagramme de prédominance + constante d'équilibre), Q10 (Van't Hoff), Q12 (Lewis/VSEPR et polarité), Q13–Q14 (volume formulaire, expansion volumique à la carbonatation), Q16–Q18 (lecture de diagramme E–pH, passivation), Q20 (Tafel graphique), Q21–Q22 (loi de Faraday appliquée à la corrosion).

@@ -4,144 +4,280 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-**Nature de l'épreuve.** Dissertation littéraire ou dissertation philosophique de la banque BCE, filière littéraire BEL, session 2025, conçue par l'ESSEC BS et HEC Paris pour les programmes ENS ULM A/L – ENS Lyon (code sujet 261 ; sujet officiel `2025-04/261.pdf` sur concours-bce.com). L'épreuve dure 4 heures : lundi 28 avril 2025, de 14 h à 18 h — date déduite du calendrier BCE 2025, à confirmer sur le PDF. Le candidat traite **l'un des deux sujets au choix** et indique en en-tête de sa copie le numéro du sujet choisi. Aucun document n'est autorisé ; toute calculatrice et tout matériel électronique sont interdits. Une erreur d'énoncé éventuelle doit être signalée sur la copie en poursuivant la composition. Le jury tient compte des qualités de plan et d'exposition, ainsi que de la correction de la langue. La réflexion s'appuie sur les œuvres au programme et sur d'autres œuvres au choix. Ce format (deux sujets au choix, 4 h, consignes) est celui de la même épreuve, code 261, attesté en texte intégral par le sujet de la session 2026.
+**Nature de l’épreuve.** Dissertation littéraire ou dissertation philosophique de la Banque commune d’épreuves (BCE), filière littéraire BEL, session 2025, conçue par l’ESSEC BS et HEC Paris pour les programmes ENS Ulm A/L – ENS Lyon (code sujet 261). L’épreuve du lundi 28 avril 2025 dure quatre heures, de 14 h à 18 h. Le candidat traite **l’un des deux sujets au choix** et indique en tête de sa copie le numéro du sujet choisi. Aucun document n’est autorisé. L’utilisation de toute calculatrice et de tout autre matériel électronique est interdite. Le jury tient compte des qualités de plan et d’exposition, ainsi que de la correction de la langue.
 
-**Les deux formes de sujet.** Sujet n° 1 : **dissertation littéraire** — une citation d'un auteur est donnée, avec la consigne « Que pensez-vous de ce propos de … ? » : il faut discuter la thèse de l'auteur, pas la paraphraser. Sujet n° 2 : **dissertation philosophique** — une notion entre guillemets : il faut la définir, en interroger les présupposés, et construire soi-même la problématique.
+Seul le sujet littéraire prescrit d’associer aux œuvres du programme d’autres œuvres de son choix. Le sujet philosophique porte sur le thème annuel de la morale. Pour chaque sujet, le plan proposé est **un plan possible**. Les indications se lisent une à une, avant d’ouvrir la solution.
 
-**Ce corrigé guidé développe le sujet n° 2 — dissertation philosophique**, sous le libellé provisoire « Le bonheur » (le sujet n° 1 n'est pas développé : sa citation est en image dans le PDF, non relisible ici — voir la revue). Le plan proposé est **un plan possible**, pas un corrigé type : plusieurs problématiques et plusieurs plans peuvent mener à une très bonne note si la démonstration est cohérente.
+**Gestion du temps.** On peut réserver 5 minutes au choix, 50 minutes à l’analyse du libellé et à la préparation des arguments, 2 h 50 à la rédaction et 15 minutes à la relecture. Au brouillon, vérifier que l’on sait expliquer une scène ou reconstituer un raisonnement pour chaque idée avancée.
 
-**Difficulté et gestion du temps** : la notion est abstraite et familière à la fois ; le risque principal est le propos moralisateur ou le catalogue de citations ("les philosophes pensent que…") sans argumentation. Sur 4 heures : 5 min pour choisir le sujet (celui pour lequel on a le plus d'exemples précis et datés en tête) ; 30 à 45 min d'analyse au brouillon (définitions, bornes, deux lectures du sujet, problématique, plan, transitions) ; 2 h à 2 h 30 de rédaction ; 10 à 15 min de relecture (orthographe, titres d'œuvres en italiques, dates des références, plan annoncé respecté). Ne pas commencer à rédiger sans avoir écrit la problématique et annoncé le plan.
+## Sujet 1 — Dissertation littéraire sur le propos de Paul Valéry
 
-**Mode d'emploi de ce guidé.** Les encadrés `> [!INDICATION]` se déplient un par un : chercher seul d'abord, lire l'indication en cas de blocage, réessayer, puis seulement ouvrir la solution (`#### Solution`). Les indications orientent ; elles ne donnent jamais le résultat.
+### Présentation du sujet
 
-**Limite de la source** : l'extraction texte locale du sujet (`sujet.txt`, lu en entier) ne contient que l'en-tête administratif (code 261, « IMPRIMERIE NATIONALE – 25 1168 ») ; les libellés des deux sujets sont en image dans le PDF. Le libellé « Le bonheur » retenu pour le sujet n° 2 est **provisoire** et doit être contrôlé contre le PDF original (261.pdf) avant publication (voir la revue).
+Dans *Tel Quel* (*Œuvres*, t. II, Bibliothèque de la Pléiade, p. 639), Paul Valéry raille les expressions « Roman psychologique », « Vérité de ce caractère » et « Analyse ». La question « Pourquoi ne pas parler du système nerveux de la Joconde et du foie de la Vénus de Milo ? » donne à son objection un tour sarcastique. La consigne « Que pensez-vous de ce propos de Paul Valéry ? » appelle un jugement sur la force de cette comparaison.
 
-## Analyse du sujet
-> [!INDICATION]
-> Le sujet est une notion entre guillemets, au singulier : « le bonheur », pas « les bonheurs ». Quelles figures le mot recouvre-t-il (état, fin, activité) ? Quel présupposé le libellé contient-il — par exemple que le bonheur serait un état que l'on peut atteindre et garder ?
+Le programme associe le roman à deux questions, celle des propriétés et de la valeur de l’œuvre littéraire et celle de son rapport à l’auteur. Les quatre œuvres permettent de confronter la lettre, le récit d’un témoin, le style indirect libre et les conjectures d’un narrateur impliqué. Le danger serait de consacrer une partie à chaque livre sans jamais les faire répondre à Valéry.
 
-> [!INDICATION]
-> Distinguer soigneusement bonheur, plaisir, joie, satisfaction, eudaimonia. Quelles bornes temporelles (toute l'expérience humaine, toutes les époques) et disciplinaires (philosophie, littérature, sciences humaines) donner au sujet ?
+### Analyse du sujet
 
 > [!INDICATION]
-> Repérer ce qui serait hors sujet : un exposé de psychologie scientifique sur le bien-être mesuré, un discours moralisateur sur les « recettes » du bonheur, un catalogue de citations sans argument.
-
-#### Solution
-Le sujet nomme à la fois un **état** (la joie, la satisfaction, la paix intérieure) et une **fin** que l'on se propose (la vie bonne, l'« eudaimonia » d'Aristote). Le présupposé du libellé est que le bonheur serait quelque chose que l'on peut atteindre, voire posséder ; c'est précisément ce présupposé qu'il faut interroger, car l'expérience montre que le bonheur se dérobe dès qu'on le poursuit comme un objet. On distinguera le bonheur comme **plénitude** (absence de manque), comme **activité conforme à la raison** (vertu) et comme **idéal régulateur** (direction de la vie). Bornes : le sujet vaut pour toute l'expérience humaine, dans toutes les sociétés et à toutes les époques — inutile de se restreindre au monde contemporain. La forme est **notionnelle** : pas de question dans l'énoncé, donc la problématique devra être construite par le candidat à partir de la tension interne de la notion (bonheur-état revendiqué, bonheur fugace constaté). Hors sujet : les techniques de « développement personnel » ou la psychologie positive traitées pour elles-mêmes, un exposé sur les mesures du bien-être sans réflexion philosophique, une simple liste de citations. Si le candidat choisit le sujet n° 1 (citation), la méthode change : il faut découper la citation en propositions, définir chaque terme, et répondre à la question « que pensez-vous de ce propos ? » par un jugement argumenté — la paraphrase de la thèse de l'auteur ne suffit pas.
-
-## Problématique
-> [!INDICATION]
-> Chercher la tension entre deux exigences : le bonheur se revendique comme un état atteignable (tout le monde le recherche), et pourtant il semble se dérober, se confondre avec le plaisir, ou dépendre de la vertu. Où se situe exactement le problème ?
+> Qui emploie les trois « locutions » et à quel moment de la lecture ? Essayer de les placer dans trois phrases différentes à propos d’un même livre.
 
 > [!INDICATION]
-> La question retenue doit engager à la fois une théorie du bonheur (que fait-on quand on est heureux ?) et une norme de vie (que faut-il faire pour l'être ?). Éviter la question-piège « qu'est-ce que le bonheur ? » sans tension.
+> Comparer l’effet produit par l’évocation du système nerveux et par celle du foie. Qu’est-ce que le rire invite à tenir pour démontré ?
 
-#### Solution
-**Problématique retenue** : « Le bonheur est ce que tous recherchent, et pourtant il se dérobe dès qu'on veut le saisir : est-ce un état que l'on peut atteindre et garder, ou une idée que l'on se construit ? Autrement dit, faut-il chercher à être heureux, et que peut-on savoir du bonheur ? »
-Elle met en tension la thèse du bonheur-état (plénitude, satisfaction) et le constat du bonheur fugace ou construit, et elle ouvre sur la question de la conduite de la vie. **Variante acceptable** : « Le bonheur consiste-t-il dans la satisfaction des désirs, ou dans une vie conforme à la raison ? » — à condition que le développement montre que la question porte sur ce qu'il faut *faire*, pas seulement sur ce que l'on *éprouve*.
+##### Solution
 
-## Plan détaillé
-Le plan retenu est **dialectique** (thèse, antithèse, dépassement) : la notion appelle une discussion des présupposés, pas un catalogue. Un plan chronologique (Épicure, puis Kant, puis Comte-Sponville) ou purement thématique (bonheur et société, bonheur et religion) serait moins efficace ici, parce qu'il ne fait pas apparaître la tension propre au sujet. Le plan suit le mouvement même de la réflexion : état revendiqué, puis limite de cette conception, puis dépassement vers le bonheur comme manière de vivre.
+Avec « Roman psychologique », on classe un livre selon la place qu’il accorde aux mobiles intimes. Avec « Vérité de ce caractère », on juge de la justesse d’un portrait moral. Le démonstratif donne presque à croire qu’on pourrait désigner du doigt l’individu en question. « Analyse » nomme une opération que le romancier paraît accomplir en distinguant les mouvements d’une âme et que le lecteur reprend à son tour pour les expliquer. La même « confusion d’idées » menace dans les trois cas. Les motifs que la narration donne aux actes passent pour des réalités que le romancier aurait découvertes.
 
-### Partie I — Le bonheur se présente d'abord comme un état de plénitude
-> [!INDICATION]
-> Quels auteurs pensent le bonheur comme une satisfaction stable, une absence de manque plutôt qu'une accumulation de biens ?
+L’exclamation et l’abréviation « etc. » font entendre l’impatience de Valéry. La question feint de proposer une enquête. Le sourire peint pourrait à la rigueur appeler une explication nerveuse, mais l’évocation du foie dégonfle brutalement la prétention à l’expertise. Le trait porte sur les figures en tant qu’œuvres, indépendamment de l’existence d’un modèle vivant. Il vise de proche en proche tout roman qui nous fait croire à ses personnages.
 
-> [!INDICATION]
-> Penser à Épicure (les désirs naturels et nécessaires, l'ataraxie), à Rousseau (l'état de nature, les Rêveries), et à un exemple littéraire précis et daté où le bonheur se conclut par une limitation volontaire des désirs.
-
-#### Solution
-- **I.1 — Épicure, le bonheur comme absence de trouble** : dans la *Lettre à Ménécée* (IIIe siècle av. J.-C.), le plaisir est le souverain bien, mais seuls les désirs naturels et nécessaires fondent un bonheur durable ; le bonheur, c'est l'ataraxie (absence de douleur dans le corps) et laponie (absence de trouble dans l'âme).
-- **I.2 — Rousseau, le bonheur de l'homme naturel** : dans le *Discours sur l'origine et les fondements de l'inégalité parmi les hommes* (1755), l'homme de l'état de nature, autosuffisant, est heureux sans le savoir ; la société crée les besoins factices et le malheur comparatif. Dans les *Rêveries du promeneur solitaire* (posthume, 1782), la contemplation de la nature procure un bonheur où le moi se dissout.
-- **I.3 — Voltaire, la limitation volontaire** : à la fin de *Candide* (1759), le héros conclut qu'il faut cultiver son jardin — se donner des objets limités et réalisables au lieu de courir après le monde ; le bonheur y est une satisfaction maîtrisée, négative (l'absence de manque) plutôt que l'accumulation.
-- *Transition* : cette plénitude revendiquée est pourtant démentie par l'expérience : les plaisirs se succèdent sans laisser de paix.
-
-### Partie II — Le bonheur ne se réduit pas à la satisfaction des désirs
-> [!INDICATION]
-> Quels auteurs montrent que la satisfaction des désirs ne fait pas le bonheur — soit qu'elle soit impossible à assouvir, soit qu'elle rende malheureux ?
-
-> [!INDICATION]
-> Penser à Platon (*Gorgias* : le tonneau percé de Calliclès), à Aristote (le bonheur comme activité vertueuse, non comme état), à Kant (le bonheur n'est pas le souverain bien), à Pascal (le divertissement), à Schopenhauer (le désir renaît).
-
-#### Solution
-- **II.1 — Platon, le tonneau percé** : dans le *Gorgias* (vers 380 av. J.-C.), Socrate oppose à Calliclès l'image de celui qui satisfait tous ses désirs : un tonneau percé qu'on chercherait vainement à remplir ; le bonheur est dans la justice et la maîtrise de soi.
-- **II.2 — Aristote, le bonheur comme activité** : dans l'*Éthique à Nicomaque* (vers 330 av. J.-C.), l'*eudaimonia* n'est pas un état passager mais une activité de l'âme en accord avec la vertu, menée dans une vie entière ; la contemplation en est la forme la plus haute. Le bonheur n'est pas quelque chose qu'on éprouve, mais quelque chose qu'on fait.
-- **II.3 — Kant, bonheur et devoir** : dans les *Fondements de la métaphysique des mœurs* (1785) et la *Doctrine de la vertu*, le bonheur n'est pas le souverain bien ; la vertu seule mérite d'être heureuse, et le devoir peut entrer en conflit avec l'inclination au bonheur.
-- **II.4 — Pascal et Schopenhauer, la fuite et le désir renaissant** : dans les *Pensées* (1670), le divertissement fait fuir aux hommes le face-à-face avec eux-mêmes, seul moment où ils mesureraient leur bonheur ; Schopenhauer (*Le Monde comme volonté et comme représentation*, 1818) montre que le désir renaît aussitôt qu'il est satisfait : le bonheur-plaisir n'est qu'un soulagement négatif et fugace.
-- *Transition* : si le bonheur n'est pas un état à posséder, faut-il y renoncer ?
-
-### Partie III — Le bonheur comme manière de vivre, idéal régulateur
-> [!INDICATION]
-> Quels auteurs montrent qu'on peut viser le bonheur sans courir après les plaisirs — en vivant conformément à la nature, à la raison, en aimant ce qui est ?
-
-> [!INDICATION]
-> Penser aux stoïciens (Sénèque, Marc Aurèle : distinguer ce qui dépend de nous et ce qui n'en dépend pas), à Montaigne (accepter ce qui ne dépend pas de nous), à Alain et Comte-Sponville (le bonheur comme acte, non comme état). Un exemple collectif et daté peut clore la partie.
-
-#### Solution
-- **III.1 — Les stoïciens, vivre conformément à la nature** : Sénèque (*Lettres à Lucilius*, vers 63-65 apr. J.-C.) et Marc Aurèle (*Pensées*, vers 170-180 apr. J.-C.) : le bonheur consiste à vouloir ce qui dépend de nous et à accepter ce qui n'en dépend pas.
-- **III.2 — Montaigne, l'acceptation** : dans les *Essais* (1580), philosopher c'est apprendre à mourir, c'est-à-dire à ne plus redouter ce qui ne dépend pas de nous ; la sagesse est cette acceptation.
-- **III.3 — Alain et Comte-Sponville, le bonheur comme acte** : Alain (*Propos sur le bonheur*, 1928) définit le bonheur comme un acte de volonté et d'attention au réel, non comme un état ; Comte-Sponville (*Petit traité des grandes vertus*, 1995) invite à aimer ce qui est plutôt que ce que l'on voudrait.
-- **III.4 — Un exemple collectif et daté** : le « bonheur national brut » du Bhoutan, concept forgé en 1972 et inscrit dans la Constitution de 2008 : le bonheur pensé comme direction collective d'une société, non comme somme de bonheurs privés.
-- *Transition* : la conclusion répond à la problématique : ni état à posséder, ni illusion, mais manière de vivre.
-
-## Références et exemples
-
-| Référence ou exemple | Ce qu'il apporte | Où il sert |
-|---|---|---|
-| Épicure, *Lettre à Ménécée* (IIIe siècle av. J.-C.) | Le bonheur comme ataraxie ; tri des désirs | I.1 |
-| Rousseau, *Discours sur l'inégalité* (1755) ; *Rêveries du promeneur solitaire* (1782) | Le bonheur de l'homme naturel ; la contemplation | I.2 |
-| Voltaire, *Candide* (1759), fin du conte | Le bonheur comme limitation volontaire des désirs | I.3 |
-| Platon, *Gorgias* (vers 380 av. J.-C.) | Le tonneau percé ; bonheur et justice | II.1 |
-| Aristote, *Éthique à Nicomaque* (vers 330 av. J.-C.) | L'*eudaimonia* comme activité vertueuse | II.2 |
-| Kant, *Fondements de la métaphysique des mœurs* (1785) ; *Doctrine de la vertu* | Bonheur et devoir ; le bonheur n'est pas le souverain bien | II.3 |
-| Pascal, *Pensées* (1670) | Le divertissement ; la recherche universelle du bonheur | II.4, amorce |
-| Schopenhauer, *Le Monde comme volonté et comme représentation* (1818) | Le désir renaissant ; le bonheur-plaisir négatif | II.4 |
-| Sénèque, *Lettres à Lucilius* (vers 63-65 apr. J.-C.) ; Marc Aurèle, *Pensées* (vers 170-180 apr. J.-C.) | La dichotomie du contrôle ; vivre selon la nature | III.1 |
-| Montaigne, *Essais* (1580) | Apprendre à mourir ; l'acceptation | III.2 |
-| Alain, *Propos sur le bonheur* (1928) ; Comte-Sponville, *Petit traité des grandes vertus* (1995) | Le bonheur comme acte et comme amour de ce qui est | III.3 |
-| Bhoutan, « bonheur national brut » (1972 ; Constitution de 2008) | Le bonheur comme mesure collective | III.4, ouverture |
-
-## Introduction et conclusion rédigées
-> [!INDICATION]
-> L'amorce part d'un constat familier appuyé sur une référence exacte et datée ; les termes du sujet sont définis en montrant le présupposé ; la problématique est posée en une phrase ; le plan est annoncé en une phrase — sans titre ni numérotation apparente dans le corps de la copie.
-
-#### Solution
-**Introduction** : « Chacun, à un moment ou un autre, a fait du bonheur son horizon : dans les *Pensées* (posthume, 1670), Pascal remarque que tous les hommes, sans exception, recherchent le bonheur, quelles que soient les voies qu'ils empruntent. Pourtant, le bonheur se dérobe dès qu'on cherche à le posséder : il ressemble à ces biens qu'on ne connaît bien que par leur absence. Faut-il en conclure que le bonheur n'est qu'une illusion, ou faut-il le chercher autrement ? Le terme désigne à la fois un état — la joie, la satisfaction, la paix — et une fin que l'on se propose, la « eudaimonia » des Grecs, la vie bonne. Mais un état peut-il être un but, et une fin peut-elle se posséder ? Le bonheur serait-il la récompense d'une vie vertueuse, ou la simple absence de souffrance ? Nous verrons d'abord que le bonheur se présente naturellement comme un état de plénitude que l'on peut atteindre ; nous montrerons ensuite qu'il ne se réduit pas à la satisfaction des désirs et qu'il se confond avec une vie conforme à la raison ; il faudra enfin demander si le bonheur n'est pas moins un état à posséder qu'une manière de vivre. »
-
-**Conclusion** : « Le bonheur n'est donc ni un état de plénitude que l'on atteindrait une fois pour toutes, ni une simple illusion : c'est d'abord ce que tous recherchent (I), mais ce n'est pas la satisfaction des désirs, car il est activité vertueuse et maîtrise de soi (II) ; aussi faut-il le penser moins comme un bien à posséder que comme une manière de vivre, un idéal régulateur (III). Être heureux, ce n'est pas avoir tout : c'est faire de ce que l'on a l'objet d'une vie maîtrisée. À l'heure où le bien-être fait l'objet de mesures et de classements internationaux, la question de Pascal reste entière : peut-on être heureux sans cesser de courir après le bonheur ? »
-
-## Pièges à éviter
-> [!PIEGE]
-> Le propos moralisateur ou le catalogue de citations (« Épicure dit que…, Kant dit que…») sans argumentation : chaque référence doit servir un argument, et chaque exemple être précis, daté et exploité.
-
-> [!PIEGE]
-> Confondre bonheur et plaisir, ou bonheur et réussite sociale : le sujet interroge la conduite de la vie, pas les recettes du bien-être. La psychologie positive ou les classements internationaux ne sont utilisables que comme exemples philosophiquement problématisés.
-
-> [!PIEGE]
-> La numérotation apparente du plan (I., 1), 2)) dans le corps de la copie est proscrite et sanctionnée par les jurys des épreuves de dissertation BCE : le plan se lit dans l'annonce de l'introduction et dans les transitions.
+Une difficulté demeure. Dire que la Vénus possède un foie engage une affirmation sur son anatomie. Dire que Mariane redoute de finir sa lettre peut s’appuyer sur la façon dont elle s’interrompt et se reprend. Il faudra établir ce que la phrase donne effectivement à connaître et ce que le lecteur y ajoute.
 
 > [!JURY]
-> Aucun rapport de jury de cette épreuve BCE BEL 2025 n'a été consulté ici (le rapport publié par la banque n'était pas disponible localement). De façon générale, les rapports BCE des dissertations (rapports 2025, cf. docs/BAREME-DISSERTATION.md) attendent : des définitions qui servent la réflexion, une problématique qui n'est pas la simple reformulation du sujet et qui est effectivement traitée, un plan cohérent justifié par la problématique — le jury ne corrige pas d'après un corrigé type — des références exactes (auteur, titre, date) et des exemples précis, datés, exploités. Le rapport 2025 de culture générale rapporte à ce titre que « les précédents rapports de jury, qui font loi, stipulent que cette pratique est proscrite et qu'elle entraînera des sanctions » au sujet de la numérotation apparente.
+> Le rapport de la dissertation littéraire de 2025 (p. 1-3) insiste sur la portée du sarcasme, sur la consistance psychologique que nous prêtons au personnage et sur la croyance qu’elle suscite. Un développement général sur le réalisme laisse échapper ce lien.
 
-## Rappels de cours
+### Problématique
 
-- **Épicure, la sagesse du désir** (*Lettre à Ménécée*, IIIe siècle av. J.-C.) : le plaisir est le souverain bien, mais il faut distinguer les désirs naturels et nécessaires (corps, amitié, sécurité), seuls capables de fonder l'ataraxie, des désirs vains (richesse, gloire) qui engendrent l'inquiétude. Le bonheur est un état négatif : l'absence de douleur et de trouble.
-- **Platon, le bonheur et la justice** (*Gorgias*, vers 380 av. J.-C.) : contre Calliclès, Socrate montre que la vie de plaisirs illimités est celle d'un tonneau percé ; le bonheur véritable appartient à l'homme juste, maître de lui-même.
-- **Aristote, l'eudaimonia comme activité** (*Éthique à Nicomaque*, vers 330 av. J.-C.) : le bonheur n'est pas un état mais une activité de l'âme en accord avec la vertu, menée dans une vie entière et complète ; la contemplation en est la forme suprême. C'est parce que l'homme est un vivant raisonnable que sa fin propre est cette activité.
-- **Kant, bonheur et devoir** (*Fondements de la métaphysique des mœurs*, 1785 ; *Doctrine de la vertu*) : le bonheur n'est pas le souverain bien ; seul le respect de la loi morale rend digne d'être heureux. Le bonheur est la conséquence possible de la vertu, jamais son mobile.
-- **Pascal, le divertissement** (*Pensées*, 1670) : tous les hommes recherchent le bonheur ; mais par le divertissement (chasse, jeu, conversation, pouvoir), ils fuient le face-à-face avec leur condition, qui seule permettrait de juger s'ils sont heureux.
-- **Schopenhauer, le désir renaissant** (*Le Monde comme volonté et comme représentation*, 1818) : la vie oscille entre la souffrance du manque et l'ennui de la satisfaction ; le bonheur comme plaisir est négatif et fugace.
-- **Le stoïcisme** (Sénèque, *Lettres à Lucilius*, vers 63-65 apr. J.-C. ; Marc Aurèle, *Pensées*, vers 170-180 apr. J.-C.) : distinguer ce qui dépend de nous (nos jugements, nos actions) de ce qui n'en dépend pas (le monde, la santé, la réputation) ; le bonheur consiste à vivre conformément à la nature, en acceptant l'ordre du monde.
-- **Montaigne, apprendre à mourir** (*Essais*, 1580) : la sagesse n'est pas la recherche du plaisir mais l'acceptation de la condition mortelle ; philosopher, c'est apprendre à mourir.
-- **Alain et Comte-Sponville, le bonheur comme acte** (*Propos sur le bonheur*, 1928 ; *Petit traité des grandes vertus*, 1995) : le bonheur n'est pas un état qui nous advient, c'est une manière d'agir et d'aimer le réel tel qu'il est.
-- **Méthode commune aux deux sujets de l'épreuve** : sujet de citation (n° 1) — découper la citation, définir chaque terme, repérer la thèse et le doute de l'auteur, répondre au « que pensez-vous » par un jugement argumenté ; sujet de notion (n° 2) — définir, borner, problématiser à partir d'une tension interne de la notion, plan démonstratif en deux ou trois parties.
+> [!INDICATION]
+> Supposer que personne n’ait jamais écrit les lettres de Mariane à un amant réel. Que perd-on alors le droit d’affirmer ? Quelle expérience peut-on encore faire en les lisant ?
 
-## Bilan
+##### Solution
 
-- **Méthode à retenir** : pour une notion entre guillemets, définir chaque terme en montrant le présupposé du sujet, borner (temps, disciplines), construire une problématique qui met le présupposé en tension, choisir un plan dialectique quand la notion est conflictuelle, illustrer chaque argument par une référence exacte (auteur, titre, date) et un exemple précis et daté, conclure en répondant à la problématique puis en ouvrant. Pour une citation (sujet n° 1), la problématique naît de la discussion de la thèse de l'auteur, pas de sa paraphrase.
-- **Forme** : introduction (amorce, définitions, problématique, annonce du plan), développement sans numérotation apparente, transitions entre les parties, conclusion (réponse puis ouverture) ; titres d'œuvres en italiques ; correction de la langue soignée ; le numéro du sujet choisi indiqué en en-tête de la copie.
-- **Notions et références à revoir** : ataraxie (Épicure), bonheur et justice (Platon), eudaimonia (Aristote), souverain bien et devoir (Kant), divertissement (Pascal), volonté et représentation (Schopenhauer), dichotomie du contrôle (stoïciens), apprendre à mourir (Montaigne), bonheur comme acte (Alain, Comte-Sponville).
-- **Sujets voisins** : « La résistance du réel » (sujet n° 2, BCE BEL, dissertation philosophique 2026) ; propos de Michel Leiris sur le Merveilleux (sujet n° 1, BCE BEL, dissertation littéraire 2026) — pour la méthode de la citation à discuter.
-- **Limite** : libellés exacts des deux sujets 2025 non relisibles dans l'extraction texte locale (en-tête seul ; corps en image dans le PDF) ; le libellé « Le bonheur » retenu pour le sujet n° 2 est provisoire — voir la revue avant toute publication. Date et horaire (lundi 28 avril 2025, 14 h – 18 h) déduits du calendrier BCE 2025, à confirmer sur le PDF.
+**Problématique retenue** — En quoi le roman peut-il nous apprendre quelque chose de la vie intérieure en nous faisant croire à celle d’un être qui n’existe que par les mots ?
+
+La difficulté vient de ce que la même invention qui interdit de vérifier le portrait sur son modèle donne au romancier la liberté de nous faire éprouver une conscience de l’intérieur. Pour avancer, on distinguera la preuve de l’existence d’une personne, la crédibilité d’une conduite et ce que le lecteur apprend en la suivant.
+
+Une autre entrée serait de demander à quelles conditions l’analyse d’un personnage échappe au reproche d’inventer elle-même les mobiles qu’elle croit y découvrir. Il faudrait alors examiner aussi bien le travail du romancier que celui de l’interprète.
+
+### Plan détaillé
+
+Accorder d’abord au sarcasme toute sa portée. Tester ensuite l’analogie sur des scènes où le temps, la parole et le point de vue font apparaître un conflit intérieur. Reste enfin à apprécier ce qui change chez le lecteur et dans sa manière de comprendre autrui.
+
+#### Partie I — D’où vient l’impression de connaître une personne ?
+
+> [!INDICATION]
+> Essayer de prouver qu’un personnage est fidèle à lui-même. Sur quels renseignements indépendants du récit peut-on s’appuyer ?
+
+> [!INDICATION]
+> Dans la scène du naufrage, séparer ce que les témoins peuvent voir de l’interprétation que le vieillard propose à son auditeur. Lire également ce qui précède la première lettre de Mariane.
+
+##### Solution
+
+- **I.1 — La circularité du jugement.** Le romancier prête au personnage un mobile, rapporte un acte qui lui correspond et suscite l’admiration du lecteur devant leur accord. Cette cohérence prouve une réussite de composition. Pour y voir une preuve de ressemblance, il manquerait un terme de comparaison indépendant. Les trois expressions visées par Valéry supposent trop vite le problème résolu.
+- **I.2 — La tentation d’animer un tableau.** Chez Bernardin de Saint-Pierre, le vieillard décrit comment Virginie repousse le matelot, pose une main sur ses habits et l’autre sur son cœur, puis lève les yeux. La comparaison angélique invite à admirer une figure de vertu. La délibération qui aurait précédé le geste reste à la charge de l’interprète. On comprend ici la force de l’analogie avec les arts plastiques.
+- **I.3 — La fabrication d’un document.** Chez Guilleragues, l’avis au lecteur présente cinq lettres comme traduites. Le dispositif éditorial fait déjà de nous les lecteurs d’une correspondance privée. L’impression de surprendre un secret précède tout examen de la sincérité de Mariane.
+- *Transition.* Si le lecteur connaît le procédé et demeure néanmoins ému, l’efficacité de la lettre exige une autre explication.
+
+#### Partie II — Que permet le langage du roman ?
+
+> [!INDICATION]
+> Mesurer le temps qui sépare un premier adieu de la fin effective d’une lettre. Comparer cette durée avec les secondes que compte Julien Sorel.
+
+> [!INDICATION]
+> Chez Flaubert, relire la question sur ce qu’un homme devrait savoir. Quels mots changeraient si Emma prenait directement la parole ?
+
+##### Solution
+
+- **II.1 — Un congé qui se prolonge.** Vers la fin de la lettre IV, Mariane compare la difficulté de finir sa lettre à la facilité avec laquelle son amant l’a quittée. Le reproche relance l’adresse à l’absent. La longueur même de la lettre donne à éprouver la contradiction entre la recherche du soulagement et le besoin de prolonger le lien.
+- **II.2 — Un geste, plusieurs mobiles.** À dix heures, chez Stendhal, Julien prend la main de Mme de Rênal. Absorbé par son défi, Julien ne remarque pas que la voix de Mme de Rênal tremble. Le narrateur nous fait entendre ce trouble et nous prépare à reconnaître dans la joie de Julien le soulagement d’en avoir fini avec son épreuve. Cette répartition inégale de l’information constitue déjà une analyse.
+- **II.3 — Une opinion qui prend l’accent de l’évidence.** Si l’on transposait au discours direct la question de *Madame Bovary* (I, VII), Emma pourrait demander ce qu’un mari *doit* savoir. Le style indirect libre garde l’imparfait du récit tout en faisant entendre son impatience dans l’interrogation et dans le démonstratif dépréciatif qui suit. Le lecteur entre dans la déception d’Emma avant de discerner ce que son attente a de conventionnel.
+- *Transition.* Entrer dans une pensée au point de la partager peut donner plus de force à l’erreur. Comment tirer une connaissance de cette expérience ?
+
+#### Partie III — Que vaut l’expérience du lecteur ?
+
+> [!INDICATION]
+> Dans les pages de « Combray » consacrées à la lecture, chercher à qui appartiennent les yeux qui s’animent et la respiration qui s’accélère.
+
+> [!INDICATION]
+> Revenir à la phrase qu’Emma se répète après la promenade avec Rodolphe. Puis se demander qui établit le lien entre le bal et le champ de seigle chez Duras.
+
+##### Solution
+
+- **III.1 — Déplacer la question du corps.** Chez Proust, les malheurs d’un proche nous touchent déjà par l’image que nous nous en faisons. En composant tout un être d’éléments assimilables par l’imagination, la fiction peut intensifier cet effet. Les nerfs que Valéry cherche plaisamment dans l’œuvre sont du côté du lecteur. Le récit concentre dans le temps d’une lecture des changements affectifs qui, vécus sur plusieurs années, passeraient inaperçus.
+- **III.2 — Revenir sur une première lecture.** Au chapitre IX de la deuxième partie de *Madame Bovary*, le souvenir des héroïnes adultères éclaire après coup la formule d’Emma. Remplacer mentalement « un amant » par le prénom de Rodolphe fait sentir ce qui se perdrait. L’indéfini laisse entendre la joie de tenir enfin le rôle envié dans les livres. Le lecteur qui s’est laissé gagner par l’enthousiasme d’Emma peut l’analyser jusque dans sa propre réaction.
+- **III.3 — Savoir où arrêter l’interprétation.** Le témoignage de Tatiana et les inventions de Jacques Hold se mêlent dans l’évocation du bal. À l’hôtel, Jacques est à la fois celui qui raconte et l’homme du couple que Lol, depuis le champ de seigle, peut regarder. Le rapprochement des scènes est fondé. La certitude de savoir ce que Lol veut y retrouver le serait beaucoup moins. Le lecteur apprend à reconnaître sa propre tentation de conclure.
+
+> [!METHODE]
+> Pour éprouver une interprétation, modifier mentalement un détail, puis décrire exactement ce que la modification fait perdre. Sans l’échéance que Julien se fixe à dix heures, comment distinguerait-on l’impatience amoureuse de la peur d’échouer ? La réponse rattache une hypothèse psychologique à un choix de composition.
+
+### Références et exemples
+
+| Œuvre et passage | Détail à commenter | Usage dans le plan |
+|---|---|---|
+| Guilleragues, *Lettres portugaises* (1669), avis au lecteur et lettre IV | La traduction annoncée, les adieux répétés et l’attente de l’officier | I.3 et II.1 |
+| Bernardin de Saint-Pierre, *Paul et Virginie* (1788), naufrage du *Saint-Géran* | Le geste de Virginie et sa transfiguration dans le récit du vieillard | I.2 |
+| Flaubert, *Madame Bovary* (1857), I, VII et II, IX | Le jugement sur Charles au style indirect libre, puis l’exclamation d’Emma au discours direct | Introduction, II.3 et III.2 |
+| Marguerite Duras, *Le Ravissement de Lol V. Stein* (1964), bal de T. Beach et champ de seigle | Jacques Hold reconstitue le bal et prend part à la scène de l’hôtel | III.3 |
+| Stendhal, *Le Rouge et le Noir* (1830), I, IX, lecture personnelle | L’horloge et la voix de Mme de Rênal | II.2 |
+| Marcel Proust, *Du côté de chez Swann* (1913), « Combray », lecture personnelle | Les effets physiques de la lecture et la perception du changement | III.1 |
+
+### Introduction et conclusion rédigées
+
+> [!INDICATION]
+> Poser dans l’amorce une question spontanée sur Emma. À la fin, préciser ce que l’on a dû rectifier dans cette première façon de lire.
+
+##### Solution
+
+**Introduction**
+
+« J’ai un amant ! un amant ! » Dans *Madame Bovary*, Emma se répète ces mots au retour de sa promenade à cheval avec Rodolphe. À quoi tient sa joie ? On se le demande aussi naturellement que si l’on avait surpris la confidence d’une amie. Or c’est précisément ce naturel que Paul Valéry rend suspect dans *Tel Quel*. À qui s’émerveille de la « Vérité de ce caractère », il propose d’étudier le système nerveux de la Joconde et le foie de la Vénus de Milo. Pourquoi supposer une âme derrière des phrases quand il nous paraît absurde de chercher des organes sous la peinture ou dans le marbre ? Reste que Flaubert nous fait entendre ce qu’Emma se dit à elle-même, privilège que nous accorde rarement une amie. En quoi le roman peut-il nous apprendre quelque chose de la vie intérieure en nous faisant croire à celle d’un être qui n’existe que par les mots ? Il faut prendre au sérieux la supercherie que dénonce Valéry pour apprécier ce que son analogie laisse échapper, puis se demander à quelles conditions l’expérience du lecteur mérite le nom de connaissance.
+
+**Conclusion**
+
+Valéry a raison de railler le critique qui croit retrouver, intacte sous les mots, une personne dont le roman aurait fait le portrait fidèle. Sa plaisanterie perd de sa force dès que l’on regarde ce que les mots font. Un adieu prolonge une lettre, une question fait partager un préjugé, le retour d’une scène met en cause celui qui la raconte. Le roman donne prise à l’analyse en faisant accomplir au lecteur certains des mouvements qu’il lui propose de comprendre. La vérité d’un caractère se mesure alors aussi à ce qu’il nous oblige à rectifier dans notre façon de le lire.
+
+### Pièges à éviter
+
+> [!PIEGE]
+> Prendre le mot « Analyse » pour une consigne du sujet ou le réduire à la psychanalyse. Il appartient à la liste moquée par Valéry. La distinction entre les mobiles d’un acte concerne aussi bien Stendhal que le lecteur qui cherche à comprendre Julien.
+
+> [!PIEGE]
+> Ranger les quatre œuvres sous l’étiquette du roman psychologique. La scène composée par le vieillard, l’aveu de Mariane et les hésitations de Jacques Hold offrent des prises très différentes à l’interprétation.
+
+> [!PIEGE]
+> Conclure que l’émotion du lecteur suffit à prouver la vérité d’un caractère. Emma fournit elle-même un contre-exemple à cette confiance dans les pouvoirs de la lecture.
+
+### Bilan
+
+Pour discuter une analogie, préciser ce que les deux termes ont en commun, puis essayer de les séparer sur un cas précis. Ici, la statue et le personnage sont également des créations. La lettre qui s’allonge à chaque tentative de la finir fait cependant éprouver au lecteur une hésitation dans sa durée même. C’est ce retour aux mots qui permet de juger la formule de Valéry.
+
+## Sujet 2 — Dissertation philosophique · Le prix de la vertu
+
+### Présentation du sujet
+
+« Le prix de la vertu. » Le sujet n’impose ni auteur ni œuvre. Sa difficulté tient à la facilité avec laquelle on peut le transformer en une autre question, celle du bonheur du juste ou celle des sacrifices que nous impose le devoir. Un bon point de départ consiste à chercher une situation où une somme d’argent et une qualité morale sont effectivement mises en rapport.
+
+### Analyse du sujet
+
+> [!INDICATION]
+> Un maître demande à être payé pour former de bons citoyens. Pourrait-on dire à l’élève qu’il en a eu pour son argent ? Comment le vérifierait-il ?
+
+> [!INDICATION]
+> Distinguer ce que l’élève paie au maître, ce qu’il doit encore faire lui-même et ce qu’il attend de la formation. Qui peut, dans chaque cas, juger du résultat ?
+
+##### Solution
+
+La formule invite à parler de la vertu comme on parle du prix d’un service. Un prix propose une équivalence pratique. En versant la somme convenue, le client s’acquitte de sa dette. Si la vertu pouvait s’acheter, il faudrait dire qui la fournit, à qui, contre quoi et comment on reconnaît qu’elle a été effectivement livrée.
+
+Le complément « de la vertu » prend alors plusieurs sens liés. L’élève voudrait acquérir une qualité. Le marchand qui reste honnête peut y laisser une occasion de gain. La cité peut décerner une récompense à quelqu’un qui a fait preuve de dévouement. Dans le premier cas, on paie pour devenir vertueux. Dans le deuxième, on supporte le coût d’un choix. Dans le dernier, on donne un prix à une conduite déjà accomplie. Chaque fois, une même question se pose. Le montant permet-il d’estimer la vertu de la personne ?
+
+Une distinction est nécessaire entre l’avantage procuré au bénéficiaire, la qualité de l’acte et la disposition de l’agent à bien juger et à bien agir. Une conduite utile peut être dictée par la peur ou l’appât d’un gain. Inversement, une disposition acquise peut demeurer quand l’occasion d’agir manque. On comprend alors qu’une difficulté subsiste même lorsqu’on connaît exactement les sommes en jeu.
+
+> [!JURY]
+> Le rapport de philosophie de 2025 (p. 2, 4 et 10-11) recommande de partir de l’expression entière et de prendre au sérieux la possibilité d’un échange. Il relève que beaucoup de copies passent du sacrifice à la récompense puis à la valeur absolue sans expliquer comment on établirait une équivalence.
+
+### Problématique
+
+> [!INDICATION]
+> Si un commerçant refuse un bénéfice pour rester honnête, que révèle exactement la somme refusée ? Que faudrait-il observer pour connaître la limite de son honnêteté ?
+
+##### Solution
+
+**Problématique retenue** — Peut-on déterminer ce que vaut la vertu en examinant ce que l’on est prêt à donner pour elle ou à recevoir en échange ?
+
+La comparaison paraît d’abord permise par le choix même de l’agent. Entre une conduite honnête et un bénéfice, il a préféré la première. Or ce classement ne dit pas ce qu’il accepterait à la place de son honnêteté. Et s’il l’échangeait effectivement, le ferait-il encore en homme honnête ?
+
+Une autre formulation possible serait de demander comment reconnaître publiquement le prix d’une vertu sans faire de la récompense la raison d’agir. Il faudrait alors remonter des prix décernés aux échanges qu’ils semblent consacrer et à la formation de la disposition qu’ils honorent.
+
+### Plan détaillé
+
+Le plan met à l’épreuve un même critère, la possibilité de trouver un équivalent. Il le confronte à des transactions, puis aux raisons d’agir et enfin à la manière dont on juge une conduite.
+
+#### Partie I — Que paie-t-on lorsqu’on croit acquérir ou exercer une vertu ?
+
+> [!INDICATION]
+> Retrouver dans le *Protagoras* les deux manières de fixer les honoraires du sophiste. Quel trait de caractère le recours au serment suppose-t-il ?
+
+> [!INDICATION]
+> Faire varier le gain que le commerçant pourrait réaliser aux dépens de son client. Suivre séparément les changements du gain et ceux de sa conduite.
+
+##### Solution
+
+- **I.1 — La promesse du maître.** Protagoras prétend améliorer le jugement de son élève dans les affaires privées et publiques. Si ses leçons rendent cet apprentissage plus efficace, l’élève peut évaluer ce service en le comparant avec les autres moyens dont il dispose pour se former. Ce que l’élève serait prêt à dépenser pour gagner du temps donne une première estimation de la valeur des leçons.
+- **I.2 — Une transaction qui suppose déjà la probité.** L’élève du sophiste paie le tarif demandé ou fixe lui-même, sous serment dans un temple, la somme correspondant à ce qu’il estime avoir appris. L’honnêteté dont dépend la seconde procédure fait partie des qualités que l’enseignement est censé développer. La mauvaise foi de l’élève jetterait un doute à la fois sur la justesse du prix et sur le succès des leçons. Le paiement règle la dette de l’élève sans garantir sa vertu.
+- **I.3 — Le manque à gagner.** L’exemple des dix puis des cent pièces est une expérience de pensée. Si le gain possible passe de dix à cent pièces et que le refus reste le même, le manque à gagner décuple. Rien ne permet d’en déduire que la vertu a décuplé. Si l’agent finit par céder, le seuil observé renseigne sur les conditions de son renoncement à la probité.
+- *Transition.* Une même conduite peut encore avoir des raisons différentes. Il faut donc vérifier ce que l’on obtient exactement quand on récompense une action.
+
+#### Partie II — Jusqu’où une incitation peut-elle garantir la vertu ?
+
+> [!INDICATION]
+> Dans l’exemple de Kant, l’enfant quitte la boutique sans avoir été lésé. Que sait-il du commerçant ? Que ne sait-il toujours pas ?
+
+> [!INDICATION]
+> Pour mettre cette analyse à l’épreuve, se demander si l’on pourrait au moins échanger la vertu contre un bien que chacun recherche pour lui-même. Examiner la place de la prudence dans le calcul d’Épicure.
+
+##### Solution
+
+- **II.1 — Une conduite qui laisse ses raisons indécises.** Dans la première section des *Fondements*, le marchand pratique un prix fixe. Il peut y trouver son intérêt en conservant sa clientèle. Le critère kantien de la valeur morale oblige à se demander quelle règle détermine la décision. Si le seul bénéfice attendu la commande, la protection du client reste conditionnelle. Une conduite conforme au devoir ne suffit donc pas à établir qu’on a agi par devoir.
+- **II.2 — Ce que l’argent ne remplace pas.** Dans la deuxième section, ce qui a un prix admet un équivalent. Kant attribue une dignité à ce qui n’en admet aucun, notamment à l’humanité en tant qu’elle est capable de moralité. Le marchand qui laisse à son seul intérêt le soin de décider s’il trompera l’enfant subordonne le respect du client aux avantages qu’il en retire. Or prendre au sérieux l’humanité de l’acheteur exige de le traiter comme une fin. La question porte sur ce qui détermine l’acte. Un bénéfice peut fort bien accompagner une conduite honnête.
+- **II.3 — L’objection d’Épicure.** On peut comparer l’attrait immédiat d’un plaisir avec les peines qu’il entraînera. Mais pour faire de la vie heureuse l’équivalent de la vertu, il faudrait pouvoir choisir cette vie indépendamment d’elle. Or la prudence est déjà à l’œuvre dans la comparaison et la justice est inséparable de la vie agréable. Épicure et Kant ne donnent pas la même raison de récuser le marché. Chez le premier, les biens que l’on voulait échanger ne vont pas l’un sans l’autre. Chez le second, la dignité exclut qu’on lui substitue un autre bien.
+- *Transition.* Si une vertu peut entrer dans la vie bonne elle-même, comment juger de son prix dans une conduite concrète ?
+
+> [!METHODE]
+> Transformer une référence en objection. Après Kant, accorder à Épicure qu’un agent a de bonnes raisons de calculer. Identifier ensuite ce que le calcul compare effectivement. Ce détour éprouve la thèse au lieu de déclarer par avance que la morale exclut tout calcul.
+
+#### Partie III — Comment apprécier la vertu sans lui trouver d’équivalent ?
+
+> [!INDICATION]
+> Comparer la difficulté d’un premier acte de générosité et celle qu’éprouve une personne habituée à donner. Faudrait-il s’inquiéter de ses progrès ?
+
+> [!INDICATION]
+> Chercher à classer deux dons d’après leur montant, puis d’après les moyens du donateur. Quelles informations faudrait-il encore demander au bénéficiaire ?
+
+##### Solution
+
+- **III.1 — Le coût d’un apprentissage et la qualité d’une activité.** Le livre II de l’*Éthique à Nicomaque* distingue l’acte conforme à ce que ferait le juste et l’acte accompli en homme juste. L’agent sait ce qu’il fait, choisit l’acte pour lui-même et agit à partir d’une disposition ferme. Ce qui lui coûtait beaucoup peut lui devenir agréable. Le livre I rattache le bonheur à l’exercice de la vertu au cours d’une vie entière. Une activité peut avoir du prix en elle-même, jusque dans l’aisance acquise par l’exercice.
+- **III.2 — La libéralité comme art d’estimer.** Au livre IV, une somme modeste prélevée sur une petite fortune peut manifester plus de libéralité qu’une somme plus forte. Aller un pas plus loin en maintenant fixe la proportion donnée. Le moment, l’usage du don et les besoins de celui qui le reçoit permettent encore de distinguer deux conduites. On peut motiver cette appréciation sans convertir le discernement du donateur en argent.
+- **III.3 — Le sens d’un prix décerné.** Aux comices, le mot « servitude » oblige à s’interroger sur la liberté de Catherine. Une distinction peut rendre hommage à un dévouement dont elle n’était pas la cause. Elle ne prouve ni ce dévouement ni la justice des conditions de travail. Le jugement se retourne ainsi sur ceux qui évaluent. Que reconnaissent-ils et quelle dette croient-ils avoir réglée ?
+
+### Références et exemples
+
+| Référence | Point à établir | Usage dans le plan |
+|---|---|---|
+| Flaubert, *Madame Bovary* (1857), II, VIII | Cinquante-quatre ans dans la même ferme, une médaille d’argent de vingt-cinq francs, les mains de Catherine Leroux | Introduction, III.3 et conclusion |
+| Platon, *Protagoras* (IVe siècle av. J.-C.), 318e-319a et 328b-c | La promesse du sophiste et les deux modes de fixation des honoraires | I.1 et I.2 |
+| Expérience du gain refusé | La somme envisageable varie indépendamment de la décision | I.3 |
+| Kant, *Fondements de la métaphysique des mœurs* (1785), sections I et II | Le prix fixe du marchand, puis la différence entre prix et dignité | II.1 et II.2 |
+| Épicure, *Lettre à Ménécée*, §§ 129-132 | Peser les suites des plaisirs et des peines, puis examiner le lien entre prudence, justice et vie agréable | II.3 |
+| Aristote, *Éthique à Nicomaque* (IVe siècle av. J.-C.), livres I, II et IV | L’activité heureuse, la formation du caractère et le choix du donateur | III.1 et III.2 |
+
+### Introduction et conclusion rédigées
+
+> [!INDICATION]
+> Partir des deux nombres proclamés aux comices. En conclusion, indiquer sur qui porte désormais le jugement qu’ils suscitent.
+
+##### Solution
+
+**Introduction**
+
+Aux comices agricoles de Yonville, Catherine Leroux reçoit pour cinquante-quatre ans de service dans la même ferme une médaille d’argent de vingt-cinq francs. Dans *Madame Bovary*, Flaubert fait proclamer les deux nombres à la foule. Le rapprochement gêne. Chacun comprend que les vingt-cinq francs donnent le prix de la médaille. Qui accepterait d’y voir celui de la fidélité ? Et pourtant, si le montant nous paraît dérisoire, c’est bien que nous jugeons la conduite digne de plus. Un prix rend possible un échange en indiquant ce qui peut tenir lieu d’une chose. Or la vertu, cette disposition à discerner et à faire le bien, semble perdre tout son prix dès que l’on consent à la troquer contre un avantage. Peut-on déterminer ce que vaut la vertu en examinant ce que l’on est prêt à donner pour elle ou à recevoir en échange ? Nous chercherons d’abord ce que mesurent les transactions auxquelles la vertu donne lieu. Il faudra ensuite comprendre pourquoi l’équivalence risque de détruire ce qu’elle évalue, pour enfin préciser ce que nous devons à la vertu lorsque nous lui reconnaissons du prix.
+
+**Conclusion**
+
+On peut payer un enseignement, chiffrer un manque à gagner, récompenser un service. Aucun de ces prix ne donne l’équivalent de la vertu. Celle-ci tient notamment au pouvoir de juger ce qui, dans une situation, mérite qu’on lui sacrifie un avantage. C’est en exerçant nous-mêmes ce jugement que nous pouvons l’apprécier chez autrui. Les vingt-cinq francs des comices nous renseignent finalement davantage sur la société qui décerne la médaille que sur la vertu de Catherine Leroux.
+
+### Pièges à éviter
+
+> [!PIEGE]
+> Confondre le prix de la vertu avec un prix de vertu. Une distinction publique fournit un excellent exemple si l’on examine ce que sa dotation mesure et ce qu’elle laisse indéterminé.
+
+> [!PIEGE]
+> Confondre la souffrance avec le mérite. Une personne exercée peut agir avec facilité. Réciproquement, la seule difficulté d’un acte ne garantit ni la justice de sa fin ni la qualité du jugement.
+
+> [!PIEGE]
+> Attribuer à Kant la variation de dix à cent pièces ou présenter comme une thèse de Platon la promesse du sophiste. Distinguer l’exemple du texte, la position de celui qui parle et la variation que l’on propose soi-même.
+
+### Rappels de cours
+
+- **Chez Épicure**, l’aponie désigne l’absence de douleur corporelle et l’ataraxie l’absence de trouble de l’âme. Pour ce sujet, l’essentiel est le rôle de la prudence dans l’examen des conséquences et le choix des plaisirs.
+- **Chez Aristote**, la vertu morale est une disposition acquise par l’habitude. Le bonheur engage l’activité de l’âme en accord avec la vertu sur une vie entière. Posséder une disposition et l’exercer sont deux choses distinctes.
+- **Chez Kant**, la conformité au devoir se constate dans la conduite. Agir par devoir tient à la raison pour laquelle on adopte cette conduite. Le devoir peut entrer en conflit avec l’inclination au bonheur, sans que ce conflit soit requis pour donner à l’action sa valeur morale.
+
+### Bilan
+
+Pour vérifier une étape du raisonnement, demander ce qui pourrait être remplacé, par quoi et aux yeux de qui. Le maître reçoit des honoraires, le marchand renonce à un gain et la médaille a un prix. Il reste chaque fois à montrer ce qui autorise ou interdit de passer du montant mesuré à un jugement sur l’agent. C’est en conservant cette question que l’on peut parler du bonheur sans perdre de vue le sujet.

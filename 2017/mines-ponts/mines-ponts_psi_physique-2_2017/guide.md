@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve de Physique II du concours Mines-Ponts 2017, filière PSI (durée 4 h, calculatrice et tout dispositif électronique interdits), consacrée à la **mission spatiale Rosetta** et à la comète 67P Churyumov–Gerasimenko (« Churry »), rejointe par la sonde en août 2014 avant l'atterrissage du robot Philae en novembre 2014. Le sujet comporte **trois parties totalement indépendantes** et **32 questions** :
@@ -13,8 +15,6 @@
 - **Partie III (Q16–Q32)** — moteur synchrone diphasé à aimants permanents de la foreuse de Philae et son alimentation par onduleur à commande MLI (modulation de largeur d'impulsion) : essais préalables, diagramme vectoriel de Fresnel, couple électromagnétique, puis commande MLI simple, commande MLI précalculée avec élimination d'harmoniques, et surmodulation. Notions mobilisées : machine synchrone en régime sinusoïdal (modèle par phase, f.c.e.m., convention récepteur), puissances en sinusoïdal, séries de Fourier, symétries d'un signal, comparateurs et rapports cycliques.
 
 **Difficulté et gestion du temps** : 4 h pour 32 questions et trois parties indépendantes — on peut choisir son ordre. Les questions de cours ou à calcul direct (Q1, Q6, Q8–Q10, Q16, Q18, Q20–Q21, Q29) rapportent vite ; les questions de MLI (Q23–Q32) demandent de la méthode mais peu de calcul. **Questions abordables à ne pas manquer** : Q1–Q6 (mécanique céleste classique), Q8–Q11 (pressions et rapport de forces), Q16–Q22 (machine synchrone, diagramme de Fresnel), Q25–Q26 (symétries et spectre). Gardez du temps pour la lecture des chronogrammes de la partie III.
-
-**Limite de la source** : l'extraction texte ne comporte pas les figures (fig. 1 à 8 illisibles). Pour les questions qui s'y appuient (diagrammes vectoriels, chronogrammes, formes d'ondes), la méthode est donnée, les conventions sont explicitées et la réponse déductible du texte est indiquée ; les limites sont détaillées dans la revue.
 
 ## Partie I — Étude de la comète 67P Churyumov–Gerasimenko
 
@@ -73,22 +73,22 @@ $$
 \vec{\sigma}_{S} = \vec{r}\wedge m\vec{v} = m\,r^{2}\dot{\theta}\,\vec{e}_{z}
 $$
 
-La force étant centrale, $\vec{\sigma}_{S}$ est constant ; comme $\vec{r}\cdot\vec{\sigma}_{S} = 0$, la trajectoire est contenue dans le **plan perpendiculaire à $\vec{\sigma}_{S}$ passant par le Soleil** :
+La force étant centrale, $d\vec{\sigma}_{S}/dt = \vec{r}\wedge\vec{F} = \vec{0}$ : $\vec{\sigma}_{S}$ est constant ; comme $\vec{r}\cdot\vec{\sigma}_{S} = 0$, la trajectoire est contenue dans le **plan perpendiculaire à $\vec{\sigma}_{S}$ passant par le Soleil** :
 
 $$
-\boxed{C = \lVert\vec{\sigma}_{S}\rVert = m\,r^{2}\dot{\theta}}
+\boxed{C = \frac{\lVert\vec{\sigma}_{S}\rVert}{m} = r^{2}\dot{\theta}}
 $$
 
 ### Q3
 > [!INDICATION]
-> Partir de l'énergie mécanique en polaires, et éliminer $\dot{\theta}$ grâce à $C = mr^{2}\dot{\theta}$ pour faire apparaître une énergie « potentielle effective » en $1/r^{2}$ et $1/r$.
+> Partir de l'énergie mécanique en polaires, et éliminer $\dot{\theta}$ grâce à $C = r^{2}\dot{\theta}$ pour faire apparaître une énergie « potentielle effective » en $1/r^{2}$ et $1/r$.
 
 > [!INDICATION]
 > Pour le graphe : étudier les limites en $r\to0$ et $r\to\infty$, et le minimum ; une orbite liée ($E_{m}<0$) coupe la courbe en deux points où $\dot{r}=0$.
 
 #### Solution
 $$
-E_{m} = \frac{1}{2}m\dot{r}^{2} + \frac{1}{2}mr^{2}\dot{\theta}^{2} - \frac{GM_{\odot}m}{r} = \frac{1}{2}m\dot{r}^{2} + \frac{C^{2}}{2mr^{2}} - \frac{GM_{\odot}m}{r}
+E_{m} = \frac{1}{2}m\dot{r}^{2} + \frac{1}{2}mr^{2}\dot{\theta}^{2} - \frac{GM_{\odot}m}{r} = \frac{1}{2}m\dot{r}^{2} + \frac{mC^{2}}{2r^{2}} - \frac{GM_{\odot}m}{r}
 $$
 
 $$
@@ -96,7 +96,7 @@ $$
 $$
 
 $$
-\boxed{E_{\mathrm{eff}}(r) = \frac{C^{2}}{2mr^{2}} - \frac{GM_{\odot}m}{r}}
+\boxed{E_{\mathrm{eff}}(r) = \frac{mC^{2}}{2r^{2}} - \frac{GM_{\odot}m}{r}}
 $$
 
 Allure : $E_{\mathrm{eff}} \to +\infty$ en $r\to0$, minimum en $r_{0}$, puis $E_{\mathrm{eff}} \to 0^{-}$ en $r\to\infty$. La droite $E_{m}<0$ coupe la courbe en $r_{\min}$ et $r_{\max}$ (aphélie et périhélie, où $\dot{r}=0$) :
@@ -105,15 +105,17 @@ Allure : $E_{\mathrm{eff}} \to +\infty$ en $r\to0$, minimum en $r_{0}$, puis $E_
 E_eff
   +∞ |\
      | \
-     |  \              _
-   0 |---\------------/----------→ r
-     |    \__________/ r0
+     |  \              
+   0 |---\---------------------------------→ r
+     |    \           _..---''''''''''''''
  Em  |-----●---------●---------  (Em < 0 coupe en rmin et rmax)
+     |      \       /
+  E0 |- - - -\_____/      (minimum E0 en r0)
      |    rmin      rmax
 ```
 
 > [!PIEGE]
-> Ne pas oublier le terme centrifuge $C^{2}/(2mr^{2})$ dans l'énergie potentielle effective : c'est lui qui assure la barrière de potentiel en $r\to0$.
+> Ne pas oublier le terme centrifuge $mC^{2}/(2r^{2})$ dans l'énergie potentielle effective : c'est lui qui assure la barrière de potentiel en $r\to0$.
 
 ### Q4
 > [!INDICATION]
@@ -123,16 +125,18 @@ E_eff
 > Exprimer Ec(r0) et Ep(r0) avec r0, et comparer : on doit retrouver le théorème du viriel.
 
 #### Solution
+Si $E_{m} = E_{0} = E_{\mathrm{eff}}(r_{0})$, minimum de $E_{\mathrm{eff}}$, la condition $\frac{1}{2}m\dot{r}^{2} = E_{m} - E_{\mathrm{eff}}(r) \geq 0$ impose $r = r_{0}$ à tout instant : la trajectoire est circulaire.
+
 $$
-\frac{dE_{\mathrm{eff}}}{dr}(r_{0}) = 0 \ \Rightarrow\ \boxed{r_{0} = \frac{C^{2}}{Gm^{2}M_{\odot}}}
+\frac{dE_{\mathrm{eff}}}{dr}(r_{0}) = 0 \ \Rightarrow\ \boxed{r_{0} = \frac{C^{2}}{GM_{\odot}}}
 $$
 
 $$
-\boxed{E_{0} = E_{\mathrm{eff}}(r_{0}) = -\frac{GM_{\odot}m}{2r_{0}}}
+\boxed{E_{0} = E_{\mathrm{eff}}(r_{0}) = -\frac{GM_{\odot}m}{2r_{0}} = -\frac{G^{2}M_{\odot}^{2}m}{2C^{2}}}
 $$
 
 $$
-E_{c}(r_{0}) = \frac{C^{2}}{2mr_{0}^{2}} = \frac{GM_{\odot}m}{2r_{0}}
+E_{c}(r_{0}) = \frac{mC^{2}}{2r_{0}^{2}} = \frac{GM_{\odot}m}{2r_{0}}
 $$
 $$
 E_{p}(r_{0}) = -\frac{GM_{\odot}m}{r_{0}}
@@ -151,7 +155,7 @@ $$
 
 #### Solution
 $$
-E_{m}\,r^{2} + GM_{\odot}m\,r - \frac{C^{2}}{2m} = 0
+E_{m}\,r^{2} + GM_{\odot}m\,r - \frac{mC^{2}}{2} = 0
 $$
 
 Somme des racines : $r_{\min}+r_{\max} = 2a = -\dfrac{GM_{\odot}m}{E_{m}}$, d'où
@@ -160,11 +164,19 @@ $$
 \boxed{E_{m} = -\frac{GM_{\odot}m}{2a}}
 $$
 
-Le discriminant $\Delta = (GM_{\odot}m)^{2} + 2E_{m}C^{2}/m$ est positif pour une orbite liée. Produit des racines : $a^{2}(1-e^{2}) = -\dfrac{C^{2}}{2mE_{m}}$, d'où
+Le discriminant $\Delta = (GM_{\odot}m)^{2} + 2mC^{2}E_{m}$ est positif : comme $\frac{1}{2}m\dot{r}^{2}\geq 0$, on a $E_{m}\geq E_{\mathrm{eff}}(r)\geq E_{0} = -\dfrac{G^{2}M_{\odot}^{2}m}{2C^{2}}$ (Q4), donc $\Delta\geq 0$ (nul pour le cercle). Avec $GM_{\odot}m = -2aE_{m}$, il s'écrit $\Delta = 4a^{2}E_{m}^{2}\left(1 + \dfrac{mC^{2}}{2a^{2}E_{m}}\right)$ et les racines sont
 
 $$
-\boxed{e^{2} = 1 + \frac{2E_{m}C^{2}}{G^{2}m^{3}M_{\odot}^{2}}}
+r_{\min,\max} = \frac{-GM_{\odot}m \pm\sqrt{\Delta}}{2E_{m}} = a\left(1 \mp \sqrt{1 + \frac{mC^{2}}{2a^{2}E_{m}}}\right)
 $$
+
+Or, sur la figure 1, $r_{\min} = a(1-e)$ et $r_{\max} = a(1+e)$ (produit des racines : $a^{2}(1-e^{2}) = -\dfrac{mC^{2}}{2E_{m}}$), d'où
+
+$$
+\boxed{e^{2} = 1 + \frac{mC^{2}}{2a^{2}E_{m}}}
+$$
+
+(soit $C^{2} = GM_{\odot}a(1-e^{2})$).
 
 ### Q6
 > [!INDICATION]
@@ -175,16 +187,16 @@ $$
 
 #### Solution
 $$
-\frac{dS}{dt} = \frac{1}{2}r^{2}\dot{\theta} = \frac{C}{2m} = \mathrm{cte}
+\frac{dS}{dt} = \frac{1}{2}r^{2}\dot{\theta} = \frac{C}{2} = \mathrm{cte}
 $$
 
 C'est la **deuxième loi de Kepler**, identifiée par **Johannes Kepler**. Avec $S = \pi a^{2}\sqrt{1-e^{2}}$ :
 
 $$
-T = \frac{S}{dS/dt} = \frac{2\pi m a^{2}\sqrt{1-e^{2}}}{C}
+T = \frac{S}{dS/dt} = \frac{2\pi a^{2}\sqrt{1-e^{2}}}{C}
 $$
 
-En utilisant $C^{2} = Gm^{2}M_{\odot}a(1-e^{2})$ (Q5) :
+En utilisant $C^{2} = GM_{\odot}a(1-e^{2})$ (Q5) :
 
 $$
 \boxed{T^{2} = \frac{4\pi^{2}a^{3}}{GM_{\odot}}}
@@ -203,7 +215,7 @@ $$
 > Revenir au référentiel héliocentrique en ajoutant la vitesse de la planète U⃗ : quel est le gain maximal, et dans quelle configuration géométrique (passage « derrière » la planète) ?
 
 #### Solution
-L'**assistance gravitationnelle** est le passage de la sonde au voisinage d'une planète : dans le référentiel de la planète, la rencontre est élastique (hyperbole) — la norme de la vitesse relative $\vec{v}_{\mathrm{rel}} = \vec{v} - \vec{U}$ est conservée, seule sa direction tourne. Dans le référentiel héliocentrique, $\vec{v}_{\mathrm{out}} = \vec{v}_{\mathrm{rel},\mathrm{out}} + \vec{U}$ ; le gain est maximal pour un retournement complet de $\vec{v}_{\mathrm{rel}}$ en passant derrière la planète : $\vec{v}_{\mathrm{out}} = \vec{v}_{\mathrm{in}} + 2\vec{U}$. La sonde gagne de l'énergie, empruntée à la planète (qui ralentit imperceptiblement).
+L'**assistance gravitationnelle** est le passage de la sonde au voisinage d'une planète : dans le référentiel de la planète, la rencontre est élastique (hyperbole) — la norme de la vitesse relative $\vec{v}_{\mathrm{rel}} = \vec{v} - \vec{U}$ est conservée, seule sa direction tourne. Dans le référentiel héliocentrique, $\vec{v}_{\mathrm{out}} = \vec{v}_{\mathrm{rel},\mathrm{out}} + \vec{U}$ ; le gain est maximal pour un retournement complet de $\vec{v}_{\mathrm{rel}}$ en passant derrière la planète : $\vec{v}_{\mathrm{out}} = 2\vec{U} - \vec{v}_{\mathrm{in}}$ (en norme $v_{\mathrm{out}} = v_{\mathrm{in}} + 2U$ si la sonde arrive face à la planète). La sonde gagne de l'énergie, empruntée à la planète (qui ralentit imperceptiblement).
 
 ```text
 référentiel héliocentrique          référentiel de la planète
@@ -211,14 +223,14 @@ référentiel héliocentrique          référentiel de la planète
       ●──→                              ↷  hyperbole (norme conservée)
    v_in ↘ sonde                        v_rel,out = −v_rel,in
       ↙ hyperbole                     v_out = v_rel,out + U⃗
-   v_out ↗  soit v_out = v_in + 2U⃗ au mieux
+   v_out ↗  soit v_out = −v_in + 2U⃗ au mieux
 ```
 
 #### Compléments de cours — Partie I (mécanique en champ central)
 
-**Conservations dans un champ central.** Force centrale ⇒ moment cinétique conservé ⇒ mouvement plan, perpendiculaire à $\vec{\sigma}$, et vitesse aréolaire constante : $\frac{1}{2}r^{2}\dot{\theta} = C/(2m)$ (loi des aires de Kepler). Énergie conservée également (force conservative).
+**Conservations dans un champ central.** Force centrale ⇒ moment cinétique conservé ⇒ mouvement plan, perpendiculaire à $\vec{\sigma}$, et vitesse aréolaire constante : $\frac{1}{2}r^{2}\dot{\theta} = C/2$ (loi des aires de Kepler). Énergie conservée également (force conservative).
 
-**Forme « 1D » du problème radial.** Avec $C = mr^{2}\dot{\theta}$, $E_{m} = \frac{1}{2}m\dot{r}^{2} + E_{\mathrm{eff}}(r)$, $E_{\mathrm{eff}}(r) = \frac{C^{2}}{2mr^{2}} - \frac{GMm}{r}$ : le terme en $1/r^{2}$ est une « barrière centrifuge ». Orbite circulaire = minimum de $E_{\mathrm{eff}}$ ; orbite liée $E_{m}<0$ = deux points tournants $r_{\min}, r_{\max}$ ; parabole/hyperbole $E_{m}\geq0$ = un seul point tournant.
+**Forme « 1D » du problème radial.** Avec $C = r^{2}\dot{\theta}$, $E_{m} = \frac{1}{2}m\dot{r}^{2} + E_{\mathrm{eff}}(r)$, $E_{\mathrm{eff}}(r) = \frac{mC^{2}}{2r^{2}} - \frac{GMm}{r}$ : le terme en $1/r^{2}$ est une « barrière centrifuge ». Orbite circulaire = minimum de $E_{\mathrm{eff}}$ ; orbite liée $E_{m}<0$ = deux points tournants $r_{\min}, r_{\max}$ ; parabole/hyperbole $E_{m}\geq0$ = un seul point tournant.
 
 **Lois de Kepler.** 1) orbites elliptiques de foyer le Soleil ; 2) loi des aires (vitesse aréolaire constante) ; 3) $T^{2}/a^{3} = 4\pi^{2}/(GM_{\odot})$, indépendante de la masse du satellite. Pour le cercle ($e=0$, $r=a=r_{0}$), le viriel donne $E_{c} = -E_{p}/2$ et $E_{m} = -GMm/(2a) = E_{p}/2$.
 
@@ -239,7 +251,7 @@ $$
 \vec{\Pi} = \frac{1}{\mu_{0}}\,\vec{E}\wedge\vec{B}, \qquad \Phi_{\Pi} = \iint_{S}\vec{\Pi}\cdot d\vec{S}\ \text{(en W)}
 $$
 
-La pression de radiation s'écrit $P_{r} = \langle\Pi\rangle^{\alpha}/c^{\beta}$ avec, pour un absorbeur parfait :
+La pression de radiation s'écrit $P_{r} = \langle\Pi\rangle^{\alpha}/c^{\beta}$ avec, par analyse dimensionnelle ($\langle\Pi\rangle$ en W·m⁻², donc $\langle\Pi\rangle/c$ en J·m⁻³ = Pa), pour un absorbeur parfait :
 
 $$
 \boxed{\alpha = 1}
@@ -285,14 +297,14 @@ $$
 \boxed{\nu = \frac{F_{g}}{F_{r}} = \frac{16\pi}{3}\,\frac{GM_{\odot}c\,\rho\,R}{L_{\odot}}}
 $$
 
-**Commentaire** : $\nu \propto R$ — les petits grains sont poussés par la radiation, les gros restent dominés par la gravitation.
+**Commentaire** : $\nu$ est indépendant de r (deux forces en $1/r^{2}$) et $\nu \propto R$ — les petits grains sont poussés par la radiation, les gros restent dominés par la gravitation.
 
 > [!PIEGE]
 > Ne pas oublier que la section du grain est σ = πR² mais sa masse croît en R³ : c'est ce qui fait apparaître la dépendance linéaire en R dans ν.
 
 ### Q11
 > [!INDICATION]
-> Le rayon critique annule ν = 1 : l'isoler. Application numérique avec πG = 21×10⁻¹¹ (donné) et ρ = 3 g·cm⁻³ = 3×10³ kg·m⁻³.
+> Le rayon critique correspond à ν = 1 : l'isoler. Application numérique avec πG = 21×10⁻¹¹ (donné) et ρ = 3 g·cm⁻³ = 3×10³ kg·m⁻³.
 
 > [!INDICATION]
 > Sur la photo : quels grains forment la queue (poussée anti-solaire) et lesquels la traînée (restés sur l'orbite) ? Où est le Soleil sur la photo ?
@@ -310,7 +322,7 @@ $$
 \boxed{R_{c} \approx 0{,}2\ \mu\mathrm{m}}
 $$
 
-Sur la photo 2 : les grains $R < R_{c}$ forment la **queue**, repoussée à l'opposé du Soleil ; les grains $R > R_{c}$ forment la **traînée de poussière** le long de l'orbite. **Le Soleil est du côté opposé à la queue.**
+Sur la photo 2 : les grains $R < R_{c}$ forment la **queue**, repoussée à l'opposé du Soleil ; les grains $R > R_{c}$ forment la **traînée de poussière** le long de l'orbite. **Le Soleil est du côté opposé à la queue** (elle part de la chevelure vers la droite : le Soleil est vers la gauche de la photo).
 
 ### Q12
 > [!INDICATION]
@@ -334,7 +346,7 @@ $$
 > Bilan de moment cinétique entre t et t+dt : énergie absorbée-réémise dE = (σL⊙/4πr²)dt ; les photons réémis emportent dE/c, et l'aberration les concentre suivant v⃗ → recul (dE/c)(v/c).
 
 > [!INDICATION]
-> dL⃗/dt = r⃗ ∧ F⃗ avec F⃗ = −(dE/dt)(v⃗/c²)/dt ; poser L = mvr et conclure.
+> dL⃗/dt = r⃗ ∧ F⃗ avec F⃗ = −(dE/dt)(v⃗/c²) ; poser L = mvr et conclure.
 
 #### Solution
 $$
@@ -380,7 +392,7 @@ $$
 
 ### Q15
 > [!INDICATION]
-> Inverser la formule de Q14 : R = 3L⊙t/(4πρc²r²). t ≈ 10¹⁷ s (4,5 milliards d'années), r = distance moyenne de Mars ≈ 1,5 ua.
+> Inverser la formule de Q14 : R = 3L⊙t/(4πρc²r²). t ≈ 10¹⁷ s (4,5 milliards d'années), r = distance moyenne de Mars (√5×10⁸ km), et 1/(45π) ≈ 7×10⁻³.
 
 #### Solution
 $$
@@ -388,15 +400,15 @@ R = \frac{3L_{\odot}\,t}{4\pi\rho c^{2}r^{2}}
 $$
 
 $$
-R = \frac{3\times4\times10^{26}\times1{,}4\times10^{17}}{4\pi\times3\times10^{3}\times9\times10^{16}\times(2{,}25\times10^{11})^{2}} \approx 1\ \mathrm{m}
+R = \frac{3\times4\times10^{26}\times10^{17}}{4\pi\times3\times10^{3}\times9\times10^{16}\times5\times10^{22}} = \frac{10^{2}}{45\pi} \approx 0{,}7\ \mathrm{m}
 $$
 
 $$
-\boxed{R \approx 1\ \mathrm{m}}
+\boxed{R \approx 0{,}7\ \mathrm{m}}
 $$
 
 > [!PIEGE]
-> Convertir : 4,5 milliards d'années ≈ 1,4×10¹⁷ s, et 1 ua = 1,5×10¹¹ m. Un grain plus gros que ~1 m n'a pas eu le temps de tomber : il peuple encore la traînée de poussière.
+> Convertir : 4,5 milliards d'années ≈ 1,4×10¹⁷ s, et 1 ua = 1,5×10¹¹ m. L'énoncé arrondit la durée à 10¹⁷ s et écrit « √5 millions de km » pour Mars : lire √5×10⁸ km = √5×10¹¹ m (la lecture littérale donnerait R ≈ 7 km). Un grain plus gros que ~0,7 m n'a pas eu le temps de tomber.
 
 #### Compléments de cours — Partie II (onde électromagnétique et pression de radiation, effet Poynting–Robertson)
 
@@ -410,7 +422,7 @@ $$
 
 Cette partie étudie le **moteur synchrone diphasé à aimants permanents** (8 pôles, donc p = 4 paires de pôles) de la foreuse : essais préalables (Q16–Q18) pour trouver f, L et la constante A, modèle vectoriel (Q19–Q22) pour le couple, puis l'**onduleur à commande MLI** : logique à comparateurs (Q23–Q24), commande précalculée à six angles avec élimination d'harmoniques (Q25–Q28), et surmodulation (Q29–Q32).
 
-**Rappels de cours** : machine synchrone en convention récepteur, modèle par phase $\underline{V} = \underline{E} + (R + jL\omega)\underline{I}$ ; f.c.e.m. $E = \Phi_{0}\omega = A\Omega$ avec $\omega = p\Omega$. Diagramme de Fresnel : ψ = angle (E⃗, I⃗), ϕ = angle (V⃗, I⃗). Puissances : $P = VI\cos\phi = \mathrm{Re}(\underline{V}\underline{I}^{*})$. Couple : $C = P_{m}/\Omega$. Séries de Fourier : symétrie de demi-onde $f(t+T/2) = -f(t)$ ⇒ harmoniques impairs seuls. Comparateur : sortie à deux niveaux commandée par le signe de la différence des entrées.
+**Rappels de cours** : machine synchrone en convention récepteur, modèle par phase $\underline{V} = \underline{E} + (R + jL\omega)\underline{I}$ ; f.c.e.m. $E = \Phi_{0}\omega = A\Omega$ avec $\omega = p\Omega$. Diagramme de Fresnel : ψ = angle (E⃗, I⃗), ϕ = angle (V⃗, I⃗). Puissance par phase : $P = VI\cos\phi = \mathrm{Re}(\underline{V}\underline{I}^{*})$. Couple : $C = P_{m}/\Omega$. Séries de Fourier : symétrie de demi-onde $f(t+T/2) = -f(t)$ ⇒ harmoniques impairs seuls. Comparateur : sortie à deux niveaux commandée par le signe de la différence des entrées.
 
 ### Q16
 > [!INDICATION]
@@ -455,7 +467,7 @@ $$
 > E = Φ0ω : par analyse dimensionnelle, quelle est l'unité de Φ0 ? Que représente ce flux ? Avec ω = pΩ, mettre E sous la forme AΩ et calculer A = E/Ω.
 
 #### Solution
-$\Phi_{0}$ s'exprime en **V·s/rad = Wb (weber)** : c'est le **flux maximal du champ des aimants du rotor à travers un enroulement statorique** ; il dépend de l'induction rémanente des aimants, du nombre de spires et de la géométrie (surface polaire, entrefer).
+$\Phi_{0}$ s'exprime en **V·s/rad = Wb (weber)** : c'est le **flux (en valeur efficace, comme E) du champ des aimants du rotor à travers un enroulement statorique** ; il dépend de l'induction rémanente des aimants, du nombre de spires et de la géométrie (surface polaire, entrefer).
 
 $$
 E = \Phi_{0}\omega = A\Omega, \qquad A = p\Phi_{0} = \frac{E}{\Omega} = \frac{57}{2\pi\times25} \approx 0{,}36\ \mathrm{Wb}
@@ -467,32 +479,32 @@ $$
 
 ### Q19
 > [!INDICATION]
-> R négligé : V⃗ = E⃗ + jLωI⃗. Projeter cette égalité vectorielle sur la direction perpendiculaire à E⃗.
+> R négligé : V⃗ = E⃗ + jLωI⃗. Tracer le triangle (figure 3), puis projeter cette égalité vectorielle sur la direction qui élimine le terme en L : celle de I⃗.
 
 > [!INDICATION]
-> Les angles : ϕ = (V⃗,I⃗) et ψ = (E⃗,I⃗), donc (V⃗,E⃗) = ϕ−ψ ; le vecteur jLωI⃗ est perpendiculaire à I⃗, donc fait l'angle ψ avec la perpendiculaire à E⃗.
+> Les angles : ϕ = (V⃗,I⃗) et ψ = (E⃗,I⃗), donc (V⃗,E⃗) = ϕ−ψ ; le vecteur jLωI⃗ est perpendiculaire à I⃗ : il disparaît quand on projette sur I⃗.
 
 #### Solution
 $$
-\boxed{V\sin(\phi-\psi) = L\omega I\cos\psi}
+\boxed{V\cos\phi = E\cos\psi}
 $$
 
-(et sur la direction de $\vec{E}$ : $V\cos(\phi-\psi) = E + L\omega I\sin\psi$).
+(diagramme de la figure 3 : $\vec{I}$ en avance de $\psi$ sur $\vec{E}$, $jL\omega\vec{I}$ perpendiculaire à $\vec{I}$, $\vec{V} = \vec{E} + jL\omega\vec{I}$ ; $\phi$ est l'angle entre $\vec{V}$ et $\vec{I}$, et la projection sur $\vec{I}$ élimine le terme inductif).
 
 ### Q20
 > [!INDICATION]
-> En sinusoïdal, Pa = VI cos ϕ = Re(V̲ I̲*). Avec V̲ = E̲ + jLωI̲, la partie réelle ne retient que E̲I̲*.
+> La machine a deux phases identiques. En sinusoïdal, chaque phase absorbe VI cos ϕ = Re(V̲ I̲*). Avec V̲ = E̲ + jLωI̲, la partie réelle ne retient que E̲I̲*.
 
 > [!INDICATION]
 > Quelles pertes sont négligées dans l'énoncé ? Conclure sur Pa = Pm.
 
 #### Solution
 $$
-P_{a} = VI\cos\phi = EI\cos\psi
+P_{a} = 2VI\cos\phi = 2EI\cos\psi \quad\text{(deux phases, et } V\cos\phi = E\cos\psi\text{)}
 $$
 
 $$
-\boxed{P_{a} = EI\cos\psi}
+\boxed{P_{a} = 2EI\cos\psi}
 $$
 $$
 \boxed{P_{m} = P_{a}}
@@ -500,25 +512,25 @@ $$
 
 ### Q21
 > [!INDICATION]
-> C = Pm/Ω ; remplacer E par AΩ et Pm par EI cos ψ. Pour I fixé, maximiser cos ψ.
+> C = Pm/Ω ; remplacer E par AΩ et Pm par son expression de Q20. Pour I fixé, maximiser cos ψ.
 
 > [!INDICATION]
 > À ψ = 0, de quelle seule variable dépend C ? À quel moteur classique ce fonctionnement ressemble-t-il ?
 
 #### Solution
 $$
-\boxed{C = \frac{P_{m}}{\Omega} = A\,I\cos\psi}
+\boxed{C = \frac{P_{m}}{\Omega} = 2A\,I\cos\psi}
 $$
 
-Maximal à **ψ = 0** : $C = AI$, qui ne dépend plus que de I — fonctionnement de **moteur à courant continu** (couple ∝ courant).
+Maximal à **ψ = 0** : $C = 2AI$, qui ne dépend plus que de I — fonctionnement de **moteur à courant continu** (couple ∝ courant).
 
 ### Q22
 > [!INDICATION]
-> Point ψ = 0, I = IN = 155 A : C = A·IN. Diagramme : E⃗ ∥ I⃗, V⃗ = E⃗ + jLωI⃗ (triangle rectangle) → V = √(E²+(LωIN)²) et tan ϕ = LωIN/E.
+> Point ψ = 0, I = IN = 155 A : C se déduit de Q21. Diagramme : E⃗ ∥ I⃗, V⃗ = E⃗ + jLωI⃗ (triangle rectangle) → V = √(E²+(LωIN)²) et tan ϕ = LωIN/E.
 
 #### Solution
 $$
-C = A I_{N} = 0{,}36\times155 \approx 6\times10^{1}\ \mathrm{N\cdot m}
+C = 2A I_{N} = 2\times0{,}36\times155 \approx 1\times10^{2}\ \mathrm{N\cdot m}
 $$
 
 $$
@@ -526,68 +538,66 @@ V = \sqrt{57^{2} + (0{,}19\times155)^{2}} \approx 6\times10^{1}\ \mathrm{V}
 $$
 
 $$
-\tan\phi = \frac{L\omega I_{N}}{E} \Rightarrow \phi \approx 3\times10^{1}\ {}^{\circ}
+\tan\phi = \frac{L\omega I_{N}}{E} \approx \frac{1}{2} \simeq \frac{1}{\sqrt{3}} \Rightarrow \phi \approx \frac{\pi}{6}
 $$
 
 $$
-\boxed{C \approx 6\times10^{1}\ \mathrm{N\cdot m}}
+\boxed{C \approx 1\times10^{2}\ \mathrm{N\cdot m}}
 $$
 $$
 \boxed{V \approx 6\times10^{1}\ \mathrm{V}}
 $$
 $$
-\boxed{\phi \approx 3\times10^{1}\ {}^{\circ}}
+\boxed{\phi \approx \frac{\pi}{6} = 30^{\circ}\ (\vec{V}\ \text{en avance sur}\ \vec{I})}
 $$
 
 ### Q23
 > [!INDICATION]
-> Sur la rampe descendante du triangle, VT(t) = VT,m(1 − 4t/T) ; l'intersection avec le niveau constant VC donne t1.
+> Sur la figure 5, VT part de 0 et croît linéairement jusqu'à VT,m en T/4 ; l'intersection de cette rampe avec le niveau constant VC donne t1.
 
 > [!INDICATION]
-> V13 = +Vcc quand VT > VC, V24 = −V13 : sur une période, V13 est haut sur [0,t1] ∪ [T−t1,T].
+> Lire le câblage des comparateurs sur la figure 4 (quelle tension arrive sur l'entrée +) pour savoir quand V13 vaut +Vcc ; V24 est complémentaire.
 
 #### Solution
 $$
-\boxed{t_{1} = \frac{T}{4}\left(1 - \frac{V_{C}}{V_{T,m}}\right)}
+\boxed{t_{1} = \frac{T}{4}\,\frac{V_{C}}{V_{T,m}}}
 $$
 
-Chronogrammes : VT triangulaire $\pm V_{T,m}$, VC constant ; V13 créneau valant $+V_{cc}$ sur $[0,t_{1}]$ et $[T-t_{1},T]$, $-V_{cc}$ ailleurs ; V24 complémentaire.
+Chronogrammes : VT triangulaire $\pm V_{T,m}$, VC constant ; sur la première rampe (figure 5), $V_{T}(t) = 4V_{T,m}\,t/T$, d'où $t_{1}$. D'après la figure 4 (comparateur du haut : $V_{C}$ sur l'entrée +, $V_{T}$ sur l'entrée −), V13 vaut $+V_{cc}$ quand $V_{C} > V_{T}$, soit sur $[0,t_{1}]$ et $[T/2-t_{1},T]$, et $-V_{cc}$ sur $[t_{1},T/2-t_{1}]$ ; V24 complémentaire.
 
 ### Q24
 > [!INDICATION]
-> vch = V13 − V24 = ±2Vcc. Le rapport cyclique est la fraction de la période passée à +2Vcc : α = 2t1/T. Exprimer la valeur moyenne.
+> T1 et T3 fermés : vch = +E ; T2 et T4 fermés : vch = −E. Le rapport cyclique est la fraction de la période passée à +E : l'exprimer avec t1, puis calculer la valeur moyenne.
 
 > [!INDICATION]
-> Quel est le spectre d'un créneau à deux niveaux ? Quels harmoniques contient-il ?
+> Que vaut la valeur efficace d'un signal qui ne prend que les valeurs ±E ? Que dire de sa valeur moyenne et de ses harmoniques ?
 
 #### Solution
 $$
-\boxed{\alpha = \frac{2t_{1}}{T} = \frac{1}{2}\left(1 - \frac{V_{C}}{V_{T,m}}\right)}
+\boxed{\alpha = \frac{1}{2} + \frac{2t_{1}}{T} = \frac{1}{2}\left(1 + \frac{V_{C}}{V_{T,m}}\right)}
 $$
 
-$v_{ch}$ est un créneau $\pm2V_{cc}$ de valeur moyenne $\langle v_{ch}\rangle = -2V_{cc}V_{C}/V_{T,m}$.
+$v_{ch}$ vaut $+E$ quand $T_{1}$ et $T_{3}$ sont fermés ($V_{C} > V_{T}$, durée $T/2+2t_{1}$) et $-E$ quand $T_{2}$ et $T_{4}$ le sont : créneau $\pm E$ de valeur moyenne $\langle v_{ch}\rangle = (2\alpha-1)E = E\,V_{C}/V_{T,m}$ (avec le câblage inverse des comparateurs, on aurait $1-\alpha$).
 
-**Inconvénient** : amplitude fixe, spectre riche — tous les harmoniques impairs sont présents (en 1/n) ; la commande ne règle que la valeur moyenne et n'élimine aucun harmonique.
+**Inconvénient** : $v_{ch}$ ne prend que les valeurs $\pm E$, donc sa valeur efficace vaut toujours E : la commande ne règle que la valeur moyenne (composante continue, sans intérêt pour un moteur synchrone) et le signal est riche en harmoniques de rang faible, mal filtrés par l'inductance du moteur (ondulations de courant et de couple, pertes).
 
 ### Q25
 > [!INDICATION]
-> La symétrie de demi-onde vch(θ+π) = −vch(θ) (angles de [π,2π] déduits de ceux de [0,π]) ne laisse subsister que les rangs impairs. Écrire le coefficient de Fourier bn avec les six angles de commutation.
+> Sur la figure 6, vch vaut ±E pendant les impulsions et 0 entre elles : son carré vaut E² ou 0. Revenir à la définition de la valeur efficace (moyenne du carré sur une période).
 
 > [!INDICATION]
-> Vch,eff désigne la valeur efficace du fondamental (Vch,eff/f = cte commande le flux) : Vch,eff = |b1|/√2.
+> Par symétrie, les quatre quarts de période contribuent de la même façon : additionner les largeurs des trois impulsions du premier quart.
 
 #### Solution
-Pour n impair :
+Sur la figure 6, $v_{ch}$ est un signal à trois niveaux : sur $[0,\pi/2]$ il vaut E sur $[\alpha_{1},\alpha_{2}]$, $[\alpha_{3},\alpha_{4}]$, $[\alpha_{5},\alpha_{6}]$ et 0 ailleurs ; le reste de la période s'en déduit par symétrie par rapport à $\pi/2$, puis par $v_{ch}(\theta+\pi) = -v_{ch}(\theta)$. Les quatre quarts de période contribuent donc également à la moyenne de $v_{ch}^{2}$ :
 
 $$
-b_{n} = \frac{4E}{n\pi}\left[1 + \sum_{i=1}^{6}(-1)^{i}\cos(n\alpha_{i})\right]
+\left(V_{ch}^{\mathrm{eff}}\right)^{2} = \frac{1}{2\pi}\int_{0}^{2\pi}v_{ch}^{2}\,d\theta = \frac{4E^{2}}{2\pi}\left[(\alpha_{2}-\alpha_{1})+(\alpha_{4}-\alpha_{3})+(\alpha_{6}-\alpha_{5})\right]
 $$
 
 $$
-\boxed{V_{ch,\mathrm{eff}} = \frac{|b_{1}|}{\sqrt{2}} = \frac{2\sqrt{2}\,E}{\pi}\left|1 + \sum_{i=1}^{6}(-1)^{i}\cos\alpha_{i}\right|}
+\boxed{V_{ch}^{\mathrm{eff}} = E\sqrt{\frac{2}{\pi}\left(\alpha_{2}-\alpha_{1}+\alpha_{4}-\alpha_{3}+\alpha_{6}-\alpha_{5}\right)}}
 $$
-
-(la valeur efficace totale vaut E puisque $|v_{ch}| = E$ ; ce sont les $\alpha_{i}$ qui règlent le spectre.)
 
 ### Q26
 > [!INDICATION]
@@ -597,32 +607,36 @@ $$
 > Combien d'inconnues (les αi) et combien de conditions (b1 fixé + harmoniques à annuler) pour que le premier harmonique non nul après le fondamental soit d'ordre 13 ?
 
 #### Solution
-Seuls les **rangs impairs** figurent : les quatre premiers harmoniques sont aux rangs **1, 3, 5, 7**. Les 6 paramètres $\alpha_{i}$ permettent de fixer $b_{1}$ et d'annuler $b_{3}, b_{5}, b_{7}, b_{9}, b_{11}$ (6 équations, 6 inconnues) : le premier harmonique non nul après le fondamental est d'**ordre 13**.
+Seuls les **rangs impairs** figurent : les quatre premiers harmoniques sont aux rangs **1, 3, 5, 7**. Les 6 paramètres $\alpha_{i}$ permettent d'imposer la valeur efficace (une équation, Q25) et d'annuler les amplitudes (explicitées en Q28) $b_{3}, b_{5}, b_{7}, b_{9}, b_{11}$ (6 équations, 6 inconnues) : le premier harmonique non nul après le fondamental est d'**ordre 13**.
 
 ### Q27
 > [!INDICATION]
-> Tracer m1 et m2 (créneaux ±1 commutant en α1 et α2, symétrie de demi-onde) : m1 − m2 est une impulsion de largeur α2−α1. Comment combiner les mi pour reconstruire la forme de la figure 6 ?
+> Tracer m1 et m2 (figure 7 : +E entre αi et π−αi, −E entre π+αi et 2π−αi, 0 ailleurs) : que reste-t-il de m1 − m2 ? Comment combiner les mi pour reconstruire la forme de la figure 6 ?
 
 #### Solution
-$m_{i}(\theta)$ vaut $+1$ sur $[0,\alpha_{i}]$, $-1$ sur $[\alpha_{i},\pi]$ ; son développement ne contient que les harmoniques impairs :
+$m_{i}(\theta)$ (figure 7) vaut $+E$ sur $[\alpha_{i},\pi-\alpha_{i}]$, $-E$ sur $[\pi+\alpha_{i},2\pi-\alpha_{i}]$ et 0 ailleurs ; son développement ne contient que les harmoniques impairs :
 
 $$
-m_{i}(\theta) = -\frac{4}{\pi}\sum_{k\geq0}\frac{\cos\big((2k+1)\alpha_{i}\big)}{2k+1}\sin\big((2k+1)\theta\big)
+m_{i}(\theta) = \frac{4E}{\pi}\sum_{k\geq0}\frac{\cos\big((2k+1)\alpha_{i}\big)}{2k+1}\sin\big((2k+1)\theta\big)
 $$
 
-$m_{1}-m_{2}$ vaut 0, puis $-2$ sur $[\alpha_{1},\alpha_{2}]$, puis 0. La reconstruction de la figure 6 donne :
+Comme $\alpha_{1}<\alpha_{2}$, $m_{1}-m_{2}$ vaut $+E$ sur $[\alpha_{1},\alpha_{2}]$ et $[\pi-\alpha_{2},\pi-\alpha_{1}]$, $-E$ sur $[\pi+\alpha_{1},\pi+\alpha_{2}]$ et $[2\pi-\alpha_{2},2\pi-\alpha_{1}]$, 0 ailleurs : ce sont la première et la dernière impulsion de chaque alternance. La reconstruction de la figure 6 donne :
 
 $$
-\boxed{v_{ch}(\theta) = E\left[1 + m_{1} - m_{2} + m_{3} - m_{4} + m_{5} - m_{6}\right](\theta)}
+\boxed{v_{ch} = m_{1} - m_{2} + m_{3} - m_{4} + m_{5} - m_{6}}
 $$
 
 ### Q28
 > [!INDICATION]
-> L'harmonique 5 de vch est proportionnel à la somme des cos(5αi) pondérés par les signes de Q27, plus la constante. Écrire la condition b5 = 0.
+> L'harmonique 5 de vch est proportionnel à la somme des cos(5αi) pondérés par les signes de Q27. Écrire la condition b5 = 0.
 
 #### Solution
 $$
-\boxed{1 - \cos(5\alpha_{1}) + \cos(5\alpha_{2}) - \cos(5\alpha_{3}) + \cos(5\alpha_{4}) - \cos(5\alpha_{5}) + \cos(5\alpha_{6}) = 0}
+b_{n} = \frac{4E}{n\pi}\sum_{i=1}^{6}(-1)^{i+1}\cos(n\alpha_{i}) \quad (n\ \text{impair, par linéarité de Q27})
+$$
+
+$$
+\boxed{\cos(5\alpha_{1}) - \cos(5\alpha_{2}) + \cos(5\alpha_{3}) - \cos(5\alpha_{4}) + \cos(5\alpha_{5}) - \cos(5\alpha_{6}) = 0}
 $$
 
 ### Q29
@@ -636,13 +650,13 @@ $$
 
 ### Q30
 > [!INDICATION]
-> vch,F*(t) = vch*(t) × D(t) : en fréquence, convolution des spectres. Quelle composante de D multiplie le fondamental de vch* ? Quelles fréquences pour les autres produits ?
+> vch*(t) = vch(t) × D(t) : remplacer D par sa série de Fourier. Quel terme de D redonne une composante à la fréquence f ? Quelles fréquences pour les autres produits ?
 
 #### Solution
-La composante continue $A_{0} = \eta$ de D multiplie le fondamental de $v_{ch}^{*}$ ; les autres composantes placent le spectre de $v_{ch}^{*}$ autour des $k\omega_{d}$. Donc :
+La composante continue $A_{0} = \eta$ de D multiplie le fondamental de $v_{ch}$ ; les autres composantes de D donnent des termes de fréquences $kf_{d}\pm nf$, loin de f. Le fondamental de $v_{ch}^{*} = v_{ch}\times D$ est donc $v_{ch,F}^{*}(t) = \eta\,b_{1}\sin(\omega t)$, avec $b_{1}$ donné en Q28 :
 
 $$
-\boxed{V_{ch,F,\mathrm{eff}} = \eta\,V_{ch,\mathrm{eff}} = \frac{2\sqrt{2}\,\eta E}{\pi}\left|1 + \sum_{i=1}^{6}(-1)^{i}\cos\alpha_{i}\right|}
+\boxed{V_{ch,F}^{*,\mathrm{eff}} = \frac{2\sqrt{2}\,\eta E}{\pi}\left[\cos\alpha_{1}-\cos\alpha_{2}+\cos\alpha_{3}-\cos\alpha_{4}+\cos\alpha_{5}-\cos\alpha_{6}\right]}
 $$
 
 ### Q31
@@ -650,35 +664,35 @@ $$
 > Quel paramètre règle le fondamental en surmodulation, et jusqu'où peut-on monter (η = 1) ? Où partent les harmoniques (fd ≫ f) et qui les filtre ?
 
 #### Solution
-Le rapport cyclique η règle continûment l'amplitude du fondamental **jusqu'au créneau complet (η = 1)**, c'est-à-dire jusqu'à exploiter toute la tension du bus E — au-delà de la zone linéaire de la MLI classique. Les harmoniques sont rejetées autour de $f_{d} \gg f$ et filtrées par l'inductance du moteur.
+Le rapport cyclique η règle continûment l'amplitude du fondamental **sans modifier les angles $\alpha_{i}$**, précalculés une fois pour toutes pour éliminer les rangs 3 à 11 : on maintient ainsi $V_{ch}^{\mathrm{eff}}/f$ constant quand la vitesse varie. Les raies dues au découpage sont rejetées autour de $f_{d} \gg f$ et filtrées par l'inductance du moteur.
 
 ### Q32
 > [!INDICATION]
-> Spectre de vch,F* : une raie en f (amplitude ηb1), et des raies autour de chaque kfd (kf d ± nf). Conséquence sur le courant dans le moteur (inductance L) ?
+> Spectre de vch* : une raie en f (amplitude ηb1), et des raies autour de chaque kfd (kf d ± nf). Conséquence sur le courant dans le moteur (inductance L) ?
 
 #### Solution
-Le spectre comporte une raie au fondamental f et des raies groupées autour des multiples $kf_{d}$ de la fréquence de découpage. Comme $f_{d} \gg f$, tout est rejeté en haute fréquence : **le courant, filtré par l'inductance du moteur, est quasi sinusoïdal de fréquence f** — la machine ne voit que le fondamental $\eta\,v_{ch,1}$.
+Le spectre de $v_{ch}^{*}$ comporte une raie au fondamental f (amplitude $\eta b_{1}$), les harmoniques résiduels de $v_{ch}$ à partir du rang 13 (amplitudes $\eta b_{n}$) et des raies groupées autour des multiples $kf_{d}$ de la fréquence de découpage. Comme $f_{d} \gg f$, tout est rejeté en haute fréquence : **le courant, filtré par l'inductance du moteur, est quasi sinusoïdal de fréquence f** — la machine ne voit que le fondamental $\eta\,v_{ch,1}$.
 
 #### Compléments de cours — Partie III (machine synchrone et commande MLI)
 
-**Machine synchrone diphasée (convention récepteur).** Par phase : $\underline{V} = \underline{E} + (R+jL\omega)\underline{I}$. f.c.e.m. $E = \Phi_{0}\omega = A\Omega$ ($\omega = p\Omega$, p paires de pôles) ; $A = p\Phi_{0}$ en Wb. Angles : $\psi = (\vec{E},\vec{I})$, $\phi = (\vec{V},\vec{I})$. En négligeant R : $V\sin(\phi-\psi) = L\omega I\cos\psi$. Puissances : $P_{a} = VI\cos\phi = EI\cos\psi$ ; sans pertes, $P_{m} = P_{a}$. Couple : $C = P_{m}/\Omega = AI\cos\psi$, maximal à $\psi=0$ ($C = AI$, type moteur à courant continu).
+**Machine synchrone diphasée (convention récepteur).** Par phase : $\underline{V} = \underline{E} + (R+jL\omega)\underline{I}$. f.c.e.m. $E = \Phi_{0}\omega = A\Omega$ ($\omega = p\Omega$, p paires de pôles) ; $A = p\Phi_{0}$ en Wb. Angles : $\psi = (\vec{E},\vec{I})$, $\phi = (\vec{V},\vec{I})$. En négligeant R : $V\cos\phi = E\cos\psi$. Puissances (deux phases) : $P_{a} = 2VI\cos\phi = 2EI\cos\psi$ ; sans pertes, $P_{m} = P_{a}$. Couple : $C = P_{m}/\Omega = 2AI\cos\psi$, maximal à $\psi=0$ ($C = 2AI$, type moteur à courant continu).
 
 **Essais.** À vide (I≈0) à vitesse donnée : V = E calibre la f.c.e.m. ; essai en charge à ψ = 0 : $V^{2} = (E+RI)^{2} + (L\omega I)^{2}$ donne L.
 
-**Commande MLI.** Comparateur à deux niveaux $\pm V_{cc}$ ; porteuse triangulaire $\pm V_{T,m}$ de période T et modulation continue $V_{C}$ : intersection $t_{1} = (T/4)(1-V_{C}/V_{T,m})$, rapport cyclique de la sortie $\alpha = \frac{1}{2}(1-V_{C}/V_{T,m})$, créneau $\pm2V_{cc}$ riche en harmoniques. **MLI précalculée** : $v_{ch} = \pm E$ à six angles $\alpha_{i}$ par demi-période, symétrie de demi-onde ⇒ rangs impairs seuls, $b_{n} = \frac{4E}{n\pi}[1+\sum(-1)^{i}\cos(n\alpha_{i})]$ ; 6 angles règlent le fondamental et annulent les rangs 3–11 (premier harmonique : 13). Signaux de base $m_{i}$ (créneaux ±1) : $v_{ch} = E[1+m_{1}-m_{2}+m_{3}-m_{4}+m_{5}-m_{6}]$, et l'élimination du rang 5 s'écrit $1+\sum(-1)^{i}\cos(5\alpha_{i}) = 0$. **Surmodulation** : $v_{ch,F^{*}} = v_{ch}^{*}\times D(t)$ avec D de rapport cyclique η et de fréquence $f_{d}\gg f$ ; le fondamental vaut $\eta V_{ch,\mathrm{eff}}$ et les harmoniques sont rejetées autour des $kf_{d}$ : courant quasi sinusoïdal.
+**Commande MLI.** Comparateur à deux niveaux $\pm V_{cc}$ ; porteuse triangulaire $\pm V_{T,m}$ de période T et modulation continue $V_{C}$ : intersection $t_{1} = (T/4)\,V_{C}/V_{T,m}$, rapport cyclique de la sortie $\alpha = \frac{1}{2}(1+V_{C}/V_{T,m})$, créneau $\pm E$ de valeur efficace E, riche en harmoniques. **MLI précalculée** : signal à trois niveaux (0, ±E), trois impulsions par quart de période entre $\alpha_{1}$–$\alpha_{2}$, $\alpha_{3}$–$\alpha_{4}$, $\alpha_{5}$–$\alpha_{6}$ : $V_{ch}^{\mathrm{eff}} = E\sqrt{(2/\pi)(\alpha_{2}-\alpha_{1}+\alpha_{4}-\alpha_{3}+\alpha_{6}-\alpha_{5})}$ ; symétrie de demi-onde ⇒ rangs impairs seuls ; 6 angles règlent la valeur efficace et annulent les rangs 3–11 (premier harmonique : 13). Signaux de base $m_{i}$ (figure 7) : $v_{ch} = m_{1}-m_{2}+m_{3}-m_{4}+m_{5}-m_{6}$, $b_{n} = \frac{4E}{n\pi}\sum(-1)^{i+1}\cos(n\alpha_{i})$, et l'élimination du rang 5 s'écrit $\sum(-1)^{i+1}\cos(5\alpha_{i}) = 0$. **Surmodulation** : $v_{ch}^{*} = v_{ch}\times D(t)$ avec D de rapport cyclique η et de fréquence $f_{d}\gg f$ ; le fondamental est multiplié par η sans toucher aux angles et les harmoniques sont rejetées autour des $kf_{d}$ : courant quasi sinusoïdal.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- Mécanique en champ central (Q1–Q7) : PFD en polaires, $C = mr^{2}\dot{\theta}$, $E_{\mathrm{eff}} = C^{2}/(2mr^{2}) - GMm/r$, points tournants = racines de $E_{m} = E_{\mathrm{eff}}(r)$, loi des aires, $T^{2} = 4\pi^{2}a^{3}/(GM_{\odot})$. Assistance gravitationnelle : choc élastique dans le référentiel planetaire, gain $\Delta\vec{v}$ jusqu'à $2\vec{U}$.
+- Mécanique en champ central (Q1–Q7) : PFD en polaires, $C = r^{2}\dot{\theta}$, $E_{\mathrm{eff}} = mC^{2}/(2r^{2}) - GMm/r$, points tournants = racines de $E_{m} = E_{\mathrm{eff}}(r)$, loi des aires, $T^{2} = 4\pi^{2}a^{3}/(GM_{\odot})$. Assistance gravitationnelle : choc élastique dans le référentiel planetaire, gain $\Delta\vec{v}$ jusqu'à $2\vec{U}$.
 - Pression de radiation (Q8–Q11) : $P_{r} = \langle\Pi\rangle/c$, $B(r) = L_{\odot}/(4\pi r^{2})$, $F_{r} = \sigma L_{\odot}/(4\pi r^{2}c)$, $\nu = F_{g}/F_{r} \propto R$, $R_{c} \approx 0{,}2\ \mu$m ; queue = grains $R<R_{c}$ anti-solaires, traînée = grains $R>R_{c}$.
-- Poynting–Robertson (Q12–Q15) : $\dot{L} = -\sigma L_{\odot}L/(4\pi m r^{2}c^{2})$, $t_{\odot} = 4\pi\rho R c^{2}r^{2}/(3L_{\odot}) \propto R$, d'où $R_{\max} \approx 1$ m depuis l'orbite de Mars en 4,5 Ga.
-- Machine synchrone (Q16–Q22) : $f = pn/60$, $E = A\Omega$, $A = p\Phi_{0} \approx 0{,}36$ Wb, $V\sin(\phi-\psi) = L\omega I\cos\psi$, $P_{a} = VI\cos\phi = EI\cos\psi$, $C = AI\cos\psi$ (max à $\psi=0$).
-- MLI (Q23–Q32) : MLI à porteuse triangulaire → créneau $\pm2V_{cc}$, $\alpha = \frac{1}{2}(1-V_{C}/V_{T,m})$ ; MLI précalculée → rangs impairs, 6 angles pour fondamental + élimination des rangs 3–11 ; surmodulation → fondamental $\eta V_{ch,\mathrm{eff}}$, harmoniques rejetées vers $kf_{d} \gg f$, courant sinusoïdal.
+- Poynting–Robertson (Q12–Q15) : $\dot{L} = -\sigma L_{\odot}L/(4\pi m r^{2}c^{2})$, $t_{\odot} = 4\pi\rho R c^{2}r^{2}/(3L_{\odot}) \propto R$, d'où $R_{\max} \approx 0{,}7$ m depuis l'orbite de Mars en 4,5 Ga.
+- Machine synchrone (Q16–Q22) : $f = pn/60$, $E = A\Omega$, $A = p\Phi_{0} \approx 0{,}36$ Wb, $V\cos\phi = E\cos\psi$, $P_{a} = 2VI\cos\phi = 2EI\cos\psi$ (deux phases), $C = 2AI\cos\psi$ (max à $\psi=0$).
+- MLI (Q23–Q32) : MLI à porteuse triangulaire → créneau $\pm E$, $\alpha = \frac{1}{2}(1+V_{C}/V_{T,m})$ ; MLI précalculée → signal à trois niveaux, rangs impairs, 6 angles pour valeur efficace + élimination des rangs 3–11 ; surmodulation → fondamental multiplié par η, harmoniques rejetées vers $kf_{d} \gg f$, courant sinusoïdal.
 
 **Pré-requis à revoir** : PFD en coordonnées polaires et forces centrales, théorème de Gauss, onde électromagnétique plane et vecteur de Poynting, séries de Fourier et symétries d'un signal, modèle de la machine synchrone (diagramme de Fresnel, puissances en sinusoïdal), comparateurs et rapport cyclique.
 
 **Questions classiques transposables** : Q1/Q6 (Kepler par deux voies), Q4 (viriel), Q10–Q11 (rapport de deux forces en 1/r², rayon critique), Q13–Q14 (équation différentielle à variables séparées sur le moment cinétique), Q17/Q19/Q22 (diagramme de Fresnel d'une machine synchrone), Q24–Q26 (spectre d'un signal à symétrie de demi-onde, élimination d'harmoniques), Q30 (convolution des spectres, produit de signaux).
 
-**Limites** : les figures 1 à 8 n'ont pas été OCRisées ; pour les questions qui s'y appuient (diagrammes vectoriels fig. 3, chronogrammes fig. 5–8, photo 2), la méthode est donnée, les conventions sont explicitées et les réponses déductibles du texte sont indiquées — la revue détaille ces limites.
+**Points d'énoncé à signaler** : en Q15, « √5 millions de km » doit se lire √5×10⁸ km ; en Q23–Q24, le rapport cyclique dépend du câblage des comparateurs lu sur la figure 4 (câblage inverse : α devient 1 − α).
