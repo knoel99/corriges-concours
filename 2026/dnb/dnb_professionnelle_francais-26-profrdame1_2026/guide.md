@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 La dictée aménagée dure 20 minutes. Elle est notée sur 10 points et porte un coefficient de 2. Le candidat écoute la lecture du professeur et recopie, directement sur le sujet, l’une des formes proposées pour chacun des dix blancs. Le dictionnaire et la calculatrice sont interdits. Les repères Q1 à Q10 suivent l’ordre des blancs.
@@ -57,7 +59,7 @@ On écrit **à** dans « tout à fait ». Cette locution adverbiale signifie ici
 ### Q5
 
 > [!INDICATION]
-> Cherche quel personnage sourit. Quel est le genre et le nombre du nom qui le désigne ?
+> Cherche quel personnage sourit. Quels sont le genre et le nombre du nom qui le désigne ?
 
 #### Solution
 
@@ -75,7 +77,7 @@ On écrit **accéléré** dans « Mon cœur s’était accéléré ». Le verbe 
 ### Q7
 
 > [!INDICATION]
-> Essaie « dire » et « dit » à la place du mot manquant. Quelle forme convient après « entendu » ?
+> Essaie « dire » puis « dit » dans « J’avais entendu … que le bateau était arrivé ». Quelle forme convient après « entendu » ?
 
 #### Solution
 
@@ -109,7 +111,7 @@ On écrit **imprudents** dans « de marins imprudents ». Le préfixe négatif �
 
 #### Solution
 
-On écrit **d’eux** dans « On n’entendait plus jamais parler d’eux ». On parle « de » quelqu’un, et le pronom personnel « eux » reprend ici « les marins imprudents ». Le « e » de « de » s’efface devant la voyelle initiale de « eux ». L’apostrophe marque cette élision, comme dans « parler d’elle ».
+On écrit **d’eux** dans « On n’entendait plus jamais parler d’eux ». On parle « de » quelqu’un, et le pronom personnel « eux » reprend ici les « marins imprudents ». Le « e » de « de » s’efface devant la voyelle initiale de « eux ». L’apostrophe marque cette élision, comme dans « parler d’elle ».
 
 ## Bilan
 
