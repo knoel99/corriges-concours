@@ -4,22 +4,26 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet, série générale, session 2026 — sujet des centres étrangers (code 26GENMATG11, durée 2 h, coefficient 2, 7 pages). Le sujet comporte deux parties de nature très différente :
 
-- **Partie 1 — Automatismes** (6 points, 20 minutes, **calculatrice interdite**) : 9 questions sans justification demandée — médiane d'une série statistique, image d'un motif par une translation, probabilité sur un tirage équiprobable, cosinus dans le triangle rectangle, notation scientifique, distance parcourue à vitesse constante, factorisation (QCM), calcul d'un prix après réduction de 10 % (QCM), lecture graphique d'une courbe de hauteur d'eau ;
+- **Partie 1 — Automatismes** (6 points, 20 minutes, **calculatrice interdite**) : 9 questions sans justification demandée — médiane d'une série statistique, image d'un motif par une translation, probabilité sur un tirage équiprobable, cosinus dans le triangle rectangle, notation scientifique, distance parcourue à partir de la vitesse moyenne, factorisation (QCM), calcul d'un prix après réduction de 10 % (QCM), lecture graphique d'une courbe de hauteur d'eau ;
 - **Partie 2 — Raisonnement et résolution de problèmes** (14 points, 1 h 40, calculatrice autorisée) : trois exercices — exercice 1 (4 points) : théorème de Pythagore, parallélisme de droites et théorème de Thalès, comparaison de périmètres ; exercice 2 (3,5 points, deux parties indépendantes) : volume d'une gélule (cylindre + deux demi-boules), production journalière en litres, puis choix du format d'achat le moins cher avec une offre promotionnelle ; exercice 3 (4,5 points) : deux programmes de calcul (vérification, calcul, antécédents, programme Scratch, expression littérale et équation). La clarté et la précision des raisonnements ainsi que la rédaction sont évaluées sur 2 points.
 
-**Notions du programme mobilisées** : statistiques (médiane) ; translation dans le plan ; probabilité équiprobable ; trigonométrie dans le triangle rectangle (cosinus = adjacent/hypoténuse) ; écriture scientifique ; vitesse constante ($d = v \times t$) ; calcul littéral (factorisation, double distributivité) ; pourcentages (coefficient multiplicateur) ; lecture graphique ; théorème de Pythagore ; perpendicularité et parallélisme ; théorème de Thalès ; périmètres ; volumes (cylindre, boule) et conversions d'unités ($1\ \text{L} = 1\ \text{dm}^3$) ; proportionnalité ; programmes de calcul et blocs de programmation ; équations du premier degré et du second degré (équation produit).
+**Notions du programme mobilisées** : statistiques (médiane) ; translation dans le plan ; équiprobabilité ; trigonométrie dans le triangle rectangle (cosinus = adjacent/hypoténuse) ; écriture scientifique ; vitesse moyenne ($d = v \times t$) ; calcul littéral (factorisation, double distributivité) ; pourcentages (coefficient multiplicateur) ; lecture graphique ; théorème de Pythagore ; perpendicularité et parallélisme ; théorème de Thalès ; périmètres ; volumes (cylindre, boule) et conversions d'unités ($1\ \text{L} = 1\ \text{dm}^3$) ; proportionnalité ; programmes de calcul et blocs de programmation ; équations du premier degré et équations de la forme $x^2 = a$.
 
-**Difficulté et gestion du temps** : 20 minutes pour 9 questions en partie 1 (environ 2 minutes par question, aucune justification : on enchaîne vite) ; environ 25 minutes par exercice en partie 2, en soignant la rédaction. **Questions abordables à ne pas laisser passer** : Q1, Q3, Q5, Q6, Q7, Q8 de la partie 1, la question 1 et la question 3 de l'exercice 1, les questions 1, 2a, 2b et 4 de l'exercice 2, les questions 1, 2, 3, 5 et 6 de l'exercice 3.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (motifs de la Q2, codage du triangle de la Q4, graphique de la Q9, figure de l'exercice 1, schéma de la gélule, blocs Scratch de la question 4 de l'exercice 3). Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; rien n'est inventé (limite détaillée dans la revue).
+**Difficulté et gestion du temps** : 20 minutes pour 9 questions en partie 1 (environ 2 minutes par question, aucune justification : on enchaîne vite) ; environ 25 minutes par exercice en partie 2, en soignant la rédaction. **Questions abordables à ne pas laisser passer** : Q1, Q3, Q5, Q6, Q7, Q8 de la partie 1, la question 1 et la question 3 de l'exercice 1, les questions 1, 2a et 2b de la partie A et la partie B de l'exercice 2, les questions 1, 2, 3, 5 et 6 de l'exercice 3.
 
 ## Partie 1 — Automatismes (6 points)
 
-Partie « mécanismes » : aucune justification demandée, calculatrice interdite, une seule réponse exacte par QCM. Il faut enchaîner vite et juste. **Rappel de cours** : la médiane d'une série de $n$ valeurs ($n$ impair) est, après tri dans l'ordre croissant, la valeur de rang $\frac{n+1}{2}$ ; en cas d'équiprobabilité, $P(\text{événement}) = \frac{\text{nombre de cas favorables}}{\text{nombre de cas possibles}}$ ; dans un triangle rectangle, $\cos(\text{angle aigu}) = \frac{\text{côté adjacent}}{\text{hypoténuse}}$ ; la notation scientifique d'un nombre est $a \times 10^n$ avec $1 \le a < 10$ ; à vitesse constante, $d = v \times t$ ; pour réduire un prix de $t\,\%$, on multiplie par $1 - \frac{t}{100}$ ; une translation conserve les longueurs et les angles : l'image d'un motif est le motif translaté du même vecteur.
+Pour les automatismes, aucune justification n'est demandée. La calculatrice est interdite et chaque QCM admet une seule réponse exacte. Il faut enchaîner vite et juste. **Rappel de cours** : la médiane d'une série de $n$ valeurs ($n$ impair) est, après tri dans l'ordre croissant, la valeur de rang $\frac{n+1}{2}$ ; en cas d'équiprobabilité, $P(\text{événement}) = \frac{\text{nombre de cas favorables}}{\text{nombre de cas possibles}}$.
+
+Dans un triangle rectangle, $\cos(\text{angle aigu}) = \frac{\text{côté adjacent}}{\text{hypoténuse}}$. La notation scientifique d'un nombre strictement positif est $a \times 10^n$ avec $1 \le a < 10$ et $n$ entier.
+
+Si $v$ est la vitesse moyenne sur la durée $t$, alors $d = v \times t$. Pour réduire un prix de $t\,\%$, on multiplie par $1 - \frac{t}{100}$. Une translation déplace tous les points d'un motif dans la même direction, dans le même sens et sur la même distance.
 
 ### Q1
 > [!INDICATION]
@@ -43,16 +47,16 @@ $$\boxed{\text{médiane} = 1\,^\circ\text{C}}$$
 
 ### Q2
 > [!INDICATION]
-> Une translation est définie par un vecteur : celui qui envoie le motif n°2 sur le motif n°6. L'image du motif n°4 s'obtient en appliquant ce même vecteur au motif n°4.
+> Observer le déplacement de la pointe du haut entre le motif n° 2 et le motif n° 6.
 
 > [!INDICATION]
-> Sur la figure, lire le déplacement (en cases) entre le centre du motif n°2 et celui du motif n°6, puis reporter ce déplacement depuis le motif n°4.
+> Reproduire ce déplacement à partir de la pointe du haut du motif n° 4, en respectant le décalage entre les rangées.
 
 #### Solution
 
-Méthode : la translation qui transforme le motif n°2 en motif n°6 est caractérisée par le vecteur déplacement allant du centre du motif n°2 au centre du motif n°6. L'image du motif n°4 est le motif dont le centre est obtenu en appliquant ce même vecteur au centre du motif n°4.
+Pour passer du motif n° 2 au motif n° 6, on va d'un motif vers la droite jusqu'au n° 3, puis on descend d'une rangée en suivant la colonne oblique.
 
-La figure des motifs étant une image non lisible dans l'extraction textuelle, le numéro du motif image se lit directement sur le sujet original ; aucun numéro n'est inventé ici.
+Depuis le motif n° 4, le même déplacement mène au n° 5, puis au **motif n° 8**.
 
 > [!METHODE]
 > Pour trouver l'image d'un point par une translation, on applique au point le même déplacement que celui qui transforme le point de départ en le point d'arrivée donné.
@@ -65,7 +69,7 @@ La figure des motifs étant une image non lisible dans l'extraction textuelle, l
 
 Il y a $3 + 5 = 8$ boules au total, dont 3 rouges, toutes équiprobables :
 
-$$\boxed{P(\text{« tirer une boule rouge »}) = \frac{3}{8}}$$
+$$\boxed{P(\text{tirer une boule rouge}) = \frac{3}{8}}$$
 
 > [!PIEGE]
 > Ne pas répondre $\frac{3}{5}$ : le dénominateur est l'effectif total (8), pas seulement les boules vertes.
@@ -79,16 +83,16 @@ $$\boxed{P(\text{« tirer une boule rouge »}) = \frac{3}{8}}$$
 
 #### Solution
 
-Par rapport à l'angle $\widehat{LKJ}$ (le triangle étant rectangle en K, angle droit codé sur la figure du sujet) : le côté adjacent est $[KJ]$ et l'hypoténuse est $[LJ]$. Donc :
+Le triangle JLK est rectangle en L. L'hypoténuse est donc $[KJ]$ et le côté adjacent à l'angle $\widehat{LKJ}$ est $[KL]$.
 
-$$\boxed{\cos(\widehat{LKJ}) = \frac{KJ}{LJ}}$$
+$$\boxed{\cos(\widehat{LKJ}) = \frac{KL}{KJ}}$$
 
 > [!METHODE]
 > Cosinus = adjacent / hypoténuse ; sinus = opposé / hypoténuse ; tangente = opposé / adjacent. Toujours repérer l'angle de référence d'abord.
 
 ### Q5
 > [!INDICATION]
-> La notation scientifique est $a \times 10^n$ avec $1 \le a < 10$ : déplacer la virgule pour n'avoir qu'un chiffre avant la virgule et compter les déplacements.
+> La notation scientifique d'un nombre strictement positif est $a \times 10^n$ avec $1 \le a < 10$ et $n$ entier. Déplacer la virgule pour n'avoir qu'un chiffre avant la virgule et compter les déplacements.
 
 #### Solution
 
@@ -108,7 +112,7 @@ $$\boxed{3{,}112 \times 10^{8}}$$
 
 #### Solution
 
-$2\ \text{h}\ 30\ \text{min} = 2{,}5\ \text{h}$, et à vitesse constante $d = v \times t$ :
+$2\ \text{h}\ 30\ \text{min} = 2{,}5\ \text{h}$. Avec la vitesse moyenne $v$ et la durée $t$ du trajet, la distance vaut $d = v \times t$.
 
 $$
 \begin{aligned}
@@ -138,7 +142,7 @@ $$5x + 5 = 5 \times x + 5 \times 1 = 5(x+1)$$
 > Une baisse de 10 % signifie que le prix final vaut 90 % du prix initial : on retranche 10 % de 80 € à 80 €.
 
 > [!INDICATION]
-> 10 % de 80, c'est $\frac{10}{100} \times 80$. Le bon calcul est donc $80 - \frac{10}{100} \times 80$.
+> Écrire $10\,\%$ sous forme de fraction et repérer dans les propositions celle qui soustrait le montant de la réduction au prix initial.
 
 #### Solution
 
@@ -147,7 +151,7 @@ $$
 \text{prix final} &= 80 - \frac{10}{100} \times 80\\
 &= 80 - 0{,}10 \times 80\\
 &= 80 - 8\\
-&= \boxed{72\ \text{€}}.
+&= \boxed{72\ \text{euros}}.
 \end{aligned}
 $$
 
@@ -165,9 +169,7 @@ $$
 
 #### Solution
 
-Méthode : repérer sur le graphique les deux instants où la courbe de hauteur d'eau coupe la droite d'équation hauteur = 4 m ; la durée pendant laquelle la hauteur d'eau a été supérieure à 4 m est l'écart entre ces deux instants.
-
-Le graphique étant une image non lisible dans l'extraction textuelle, la durée (parmi 2 h 30 min, 4 h 30 min, 5 h 30 min et 7 h) se lit directement sur le sujet original ; aucune valeur n'est inventée ici.
+La courbe coupe l'horizontale de hauteur 4 m vers 14 h 30, puis vers 19 h. Entre ces deux instants, la hauteur d'eau dépasse 4 m pendant environ **4 h 30 min** (deuxième proposition).
 
 > [!METHODE]
 > Lecture graphique d'une durée sur un intervalle : repérer les deux intersections avec le seuil, puis faire la différence des abscisses (en lisant l'échelle de l'axe horizontal).
@@ -178,10 +180,10 @@ Exercice de géométrie dans le plan : deux triangles rectangles en situation de
 
 ### Q1
 > [!INDICATION]
-> Construire d'abord le segment [AB] de 6,4 cm, puis l'angle droit en B, puis placer C à 8 cm de A.
+> Commencer par le côté de longueur connue qui touche l'angle droit.
 
 > [!INDICATION]
-> Pour placer C : perpendiculaire à (AB) en B (équerre) + arc de cercle de centre A et de rayon 8 cm. Laisser les traits de construction.
+> Quelle droite permet de respecter l'angle droit en B ? Quel instrument permet de placer C à 8 cm de A ?
 
 #### Solution
 
@@ -252,7 +254,7 @@ $$\boxed{\text{les droites } (BC) \text{ et } (MN) \text{ sont parallèles.}}$$
 
 #### Solution
 
-D'après le théorème de Thalès :
+Dans le triangle AMN, $B$ appartient à $[AM]$ et $C$ à $[AN]$. Les droites $(BC)$ et $(MN)$ sont parallèles d'après la Q3. On peut donc appliquer le théorème de Thalès.
 
 $$\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC}$$
 
@@ -321,11 +323,15 @@ $$
 $$\boxed{\text{Oui, les deux périmètres sont égaux : } 19{,}2\ \text{cm chacun.}}$$
 
 > [!PIEGE]
-> Le quadrilatère BMNC a quatre côtés (BM, MN, NC, CB) : ne pas oublier le côté NC, qui n'est pas une donnée de l'énoncé et se déduit de AN − AC.
+> Le quadrilatère BMNC a quatre côtés (BM, MN, NC, CB) : ne pas oublier le côté NC, dont on déduit la longueur en retranchant $AC$ de $AN$.
 
 ## Partie 2 — Exercice 2 (3,5 points) : volume d'une gélule et achat de bonbons
 
-**Partie A** : géométrie dans l'espace et volumes. **Rappel de cours** : volume d'un cylindre de rayon $R$ et de hauteur $h$ : $V = \pi R^2 h$ ; volume d'une boule de rayon $R$ : $V = \frac{4}{3}\pi R^3$ ; deux demi-boules identiques forment une boule entière ; conversions : $1\ \text{L} = 1\ \text{dm}^3$, $1\ \text{dm} = 10\ \text{cm} = 100\ \text{mm}$, donc $1\ \text{L} = 10^6\ \text{mm}^3$. **Partie B** : arithmétique et comparaison de prix. **Rappel de cours** : pour acheter une masse donnée, le nombre de sachets est $\frac{\text{masse voulue}}{\text{masse d'un sachet}}$ (arrondi à l'entier supérieur) ; « pour 3 sachets achetés, le quatrième est à moitié prix » signifie que sur 4 sachets, on paie 3 au plein tarif et 1 à $\frac{\text{prix}}{2}$.
+**Partie A** : géométrie dans l'espace et volumes. **Rappel de cours** : volume d'un cylindre de rayon $R$ et de hauteur $h$ : $V = \pi R^2 h$ ; volume d'une boule de rayon $R$ : $V = \frac{4}{3}\pi R^3$. Deux demi-boules identiques forment une boule entière.
+
+On utilise les **conversions** $1\ \text{L} = 1\ \text{dm}^3$, $1\ \text{dm} = 10\ \text{cm} = 100\ \text{mm}$, donc $1\ \text{L} = 10^6\ \text{mm}^3$.
+
+**Partie B** : arithmétique et comparaison de prix. **Rappel de cours** : pour acheter une masse donnée, le nombre de sachets est $\frac{\text{masse voulue}}{\text{masse d'un sachet}}$ (arrondi à l'entier supérieur) ; « pour 3 sachets achetés, le quatrième est à moitié prix » signifie que sur 4 sachets, on paie 3 au plein tarif et 1 à $\frac{\text{prix}}{2}$.
 
 ### Q1
 > [!INDICATION]
@@ -406,27 +412,25 @@ $$\boxed{\text{Oui, Léa a raison : le volume total est compris entre 260 et 262
 > Convertir 83 L en mm³, puis diviser par le volume d'un bonbon ; comparer au nombre 300 000.
 
 > [!INDICATION]
-> $1\ \text{L} = 1\ \text{dm}^3 = 10^6\ \text{mm}^3$, donc 83 L = $8{,}3 \times 10^7\ \text{mm}^3$. Le nombre de bonbons vaut $\frac{\text{volume de mélange}}{V_{\text{total}}}$.
+> $1\ \text{L} = 1\ \text{dm}^3 = 10^6\ \text{mm}^3$, donc 83 L = $8{,}3 \times 10^7\ \text{mm}^3$. Conserver la valeur exacte du volume d'un bonbon pour la division. Seuls les bonbons entiers comptent.
 
 #### Solution
 
-$83\ \text{L} = 83\ \text{dm}^3 = 83\,000\,000\ \text{mm}^3 = 8{,}3 \times 10^7\ \text{mm}^3$. Nombre maximal de bonbons :
+$83\ \text{L} = 83\ \text{dm}^3 = 83\,000\,000\ \text{mm}^3 = 8{,}3 \times 10^7\ \text{mm}^3$. On divise le volume de mélange par le volume exact d'un bonbon.
 
 $$
 \begin{aligned}
-N &= \frac{8{,}3 \times 10^7}{V_{\text{total}}}\\
-&= \frac{8{,}3 \times 10^7}{\frac{250}{3}\pi}\\
-&\approx \frac{8{,}3 \times 10^7}{261{,}8}\\
-&\approx 3{,}17 \times 10^5.
+\frac{8{,}3 \times 10^7}{V_{\text{total}}} &= \frac{8{,}3 \times 10^7}{\frac{250}{3}\pi}\\
+&\approx 317\,036{,}65.
 \end{aligned}
 $$
 
-$$\boxed{\text{Oui : environ } 317\,000 \text{ bonbons par jour, donc plus de 300 000.}}$$
+On garde la partie entière du quotient. **Oui, la confiserie peut produire jusqu'à 317 036 bonbons par jour, soit plus de 300 000.**
 
 > [!PIEGE]
 > Les unités doivent être les mêmes au numérateur et au dénominateur : convertir les litres en mm³ (1 L = 10⁶ mm³) avant de diviser par un volume en mm³.
 
-### Q4
+### Partie B — Achat de 1 kg de bonbons
 > [!INDICATION]
 > Pour 1 kg = 1 000 g, compter les sachets nécessaires dans chaque format (500 g ou 250 g par sachet).
 
@@ -440,7 +444,7 @@ $$\boxed{\text{Oui : environ } 317\,000 \text{ bonbons par jour, donc plus de 30
 $$
 \begin{aligned}
 \text{prix A} &= 2 \times 7{,}90\\
-&= \boxed{15{,}80\ \text{€}}.
+&= \boxed{15{,}80\ \text{euros}}.
 \end{aligned}
 $$
 
@@ -450,24 +454,24 @@ $$
 \begin{aligned}
 \text{prix B} &= 3 \times 4{,}30 + \frac{4{,}30}{2}\\
 &= 12{,}90 + 2{,}15\\
-&= \boxed{15{,}05\ \text{€}}.
+&= \boxed{15{,}05\ \text{euros}}.
 \end{aligned}
 $$
 
 $15{,}05 < 15{,}80$ :
 
-$$\boxed{\text{Léa doit choisir le format B, qui lui coûte } 15{,}05\ \text{€.}}$$
+$$\boxed{\text{Léa doit choisir le format B, qui lui coûte } 15{,}05\ \text{euros.}}$$
 
 > [!PIEGE]
 > Ne pas oublier l'offre promotionnelle pour le format B : 4 sachets coûtent $4 \times 4{,}30 = 17{,}20$ € sans l'offre, mais seulement 15,05 € avec. C'est l'offre qui rend le format B intéressant.
 
 ## Partie 2 — Exercice 3 (4,5 points) : deux programmes de calcul
 
-Exercice de calcul littéral et d'algorithmique. **Rappel de cours** : un programme de calcul se traduit par une expression littérale en fonction du nombre de départ $x$ ; programme A : $(x+6)(x-4)$ ; programme B : $x^2 - 9$ ; double distributivité : $(a+b)(c+d) = ac + ad + bc + bd$ ; résoudre une équation, c'est isoler $x$ en appliquant la même opération aux deux membres ; dans un programme par blocs (type Scratch), « mettre [variable v] à … » stocke une valeur et « dire … » affiche le résultat.
+Exercice de calcul littéral et d'algorithmique. **Rappel de cours** : un programme de calcul se traduit par une expression littérale en fonction du nombre de départ $x$ ; programme A : $(x+6)(x-4)$ ; programme B : $x^2 - 9$ ; double distributivité : $(a+b)(c+d) = ac + ad + bc + bd$. Résoudre une équation, c'est trouver toutes les valeurs de l'inconnue qui rendent l'égalité vraie. Dans un programme par blocs (type Scratch), « mettre [variable] à … » stocke une valeur et « dire … » affiche le résultat.
 
 ### Q1
 > [!INDICATION]
-> Appliquer le programme A au nombre 1 : ajouter 6, soustraire 4, puis multiplier les deux nombres obtenus.
+> Partir de 1 dans chacune des deux branches du programme A, puis multiplier les deux résultats.
 
 #### Solution
 
@@ -512,30 +516,28 @@ x^2 &= 25.
 \end{aligned}
 $$
 
-$$\boxed{x = 5 \quad \text{ou} \quad x = -5}$$
+Comme $25 = 5^2$, les deux nombres de départ possibles sont **$5$ et son opposé $-5$**.
 
 > [!PIEGE]
-> Une équation en $x^2$ a deux solutions opposées : ne pas oublier $x = -5$.
+> L'équation $x^2 = a$ a deux solutions opposées lorsque $a > 0$. Ici, $(-5)^2 = 25$ aussi.
 
 ### Q4
 > [!INDICATION]
 > Le programme doit afficher le résultat du programme A, c'est-à-dire le produit de (nombre de départ + 6) et de (nombre de départ − 4).
 
 > [!INDICATION]
-> Stocker ces deux valeurs intermédiaires dans deux variables (lignes 3 et 4), puis afficher leur produit (ligne 5).
+> Repérer les variables des lignes 3 et 4 et celle que la ligne 6 utilise pour afficher le résultat.
 
 #### Solution
 
 ```text
-ligne 3 : mettre [a v] à (réponse + 6)
-ligne 4 : mettre [b v] à (réponse − 4)
-ligne 5 : dire ((a) * (b))
+ligne 3 : mettre [Valeur 1] à (réponse + 6)
+ligne 4 : mettre [Valeur 2] à (réponse − 4)
+ligne 5 : mettre [Résultat] à ((Valeur 1) * (Valeur 2))
 ```
 
-(Les noms des variables sont ceux du programme Scratch du sujet ; les blocs étant une image non lisible dans l'extraction textuelle, la structure ci-dessus est celle attendue.)
-
 > [!METHODE]
-> Pour traduire un programme de calcul en blocs : chaque étape intermédiaire est stockée dans une variable, et la dernière ligne affiche le résultat final.
+> La ligne 5 stocke le produit dans « Résultat ». Le bloc « dire » de la ligne 6 affiche ensuite la valeur de cette variable.
 
 ### Q5
 > [!INDICATION]
@@ -558,7 +560,7 @@ $$
 
 ### Q6
 > [!INDICATION]
-> Écrire l'égalité des deux résultats : $(x+6)(x-4) = x^2 - 9$, puis utiliser le développement de la Q5.
+> Écrire que les deux programmes donnent le même résultat pour un même nombre de départ, puis utiliser le développement de la Q5.
 
 > [!INDICATION]
 > Les termes en $x^2$ se simplifient ; il reste une équation du premier degré en $x$.
@@ -582,15 +584,14 @@ $$
 
 **Méthodes à retenir** :
 
-- **Partie 1 (automatismes)** : médiane = valeur triée de rang $\frac{n+1}{2}$ (effectif impair) ; probabilité équiprobable = cas favorables / cas possibles ; cosinus = adjacent / hypoténuse ; notation scientifique $a \times 10^n$ avec $1 \le a < 10$ ; $d = v \times t$ (unités cohérentes) ; factorisation par facteur commun ; réduction de $t\,\%$ : on retranche $\frac{t}{100} \times$ prix (ou on multiplie par $1 - \frac{t}{100}$) ; image par une translation = même vecteur appliqué ; lecture graphique d'une durée = différence des abscisses aux intersections avec le seuil.
+- **Partie 1 (automatismes)** : médiane = valeur triée de rang $\frac{n+1}{2}$ (effectif impair) ; probabilité en cas d’équiprobabilité = cas favorables / cas possibles ; cosinus = adjacent / hypoténuse ; notation scientifique d’un nombre strictement positif $a \times 10^n$ avec $1 \le a < 10$ et $n$ entier.
+  - $d = v \times t$ (vitesse moyenne et unités cohérentes) ; factorisation par facteur commun ; réduction de $t\,\%$ : on retranche $\frac{t}{100} \times$ prix (ou on multiplie par $1 - \frac{t}{100}$) ; image par une translation = même déplacement pour tous les points ; lecture graphique d'une durée = différence des abscisses aux intersections avec le seuil.
 - **Exercice 1 (géométrie)** : Pythagore dans le triangle rectangle ($BC^2 = AC^2 - AB^2$) ; parallélisme par double perpendicularité ; Thalès : rapport $k = \frac{AM}{AB}$ puis $MN = k \times BC$ et $AN = k \times AC$ ; périmètre = somme des côtés (attention aux côtés non donnés, à déduire : $NC = AN - AC$).
-- **Exercice 2 (volumes et achat)** : gélule = cylindre + deux demi-boules = cylindre + une boule ; $h + 2R =$ longueur totale ; $V_{\text{cylindre}} = \pi R^2 h$, $V_{\text{boule}} = \frac{4}{3}\pi R^3$ ; conversions $1\ \text{L} = 10^6\ \text{mm}^3$ ; nombre d'objets = volume total / volume d'un objet ; achat : nombre de sachets = masse voulue / masse d'un sachet, et appliquer l'offre promotionnelle avant de comparer.
+- **Exercice 2 (volumes et achat)** : gélule = cylindre + deux demi-boules = cylindre + une boule ; $h + 2R =$ longueur totale ; $V_{\text{cylindre}} = \pi R^2 h$, $V_{\text{boule}} = \frac{4}{3}\pi R^3$ ; conversions $1\ \text{L} = 10^6\ \text{mm}^3$ ; nombre d'objets entiers = partie entière du quotient du volume disponible par celui d'un objet ; achat : nombre de sachets = masse voulue / masse d'un sachet, et appliquer l'offre promotionnelle avant de comparer.
 - **Exercice 3 (programmes de calcul)** : traduire chaque programme en expression littérale (A : $(x+6)(x-4)$ ; B : $x^2 - 9$) ; vérification en remplaçant $x$ ; antécédents = résoudre l'équation ; blocs Scratch : stocker les valeurs intermédiaires puis afficher le produit ; double distributivité ; égalité de deux programmes = équation, qui se simplifie ici en équation du premier degré ($x = 7{,}5$).
 
-**Pièges classiques rencontrés dans ce sujet** : médiane confondue avec la moyenne ; probabilité avec le mauvais dénominateur ; oubli du carré sur $R$ dans le volume du cylindre ; oubli de convertir les litres en mm³ ; offre promotionnelle oubliée dans le choix du format ; oubli de la solution négative d'une équation en $x^2$ ; dans un programme de calcul, ordre des opérations non respecté.
+**Pièges classiques rencontrés dans ce sujet** : médiane confondue avec la moyenne ; probabilité avec le mauvais dénominateur ; oubli du carré sur $R$ dans le volume du cylindre ; oubli de convertir les litres en mm³ ; offre promotionnelle oubliée dans le choix du format ; oubli de la solution négative de l'équation $x^2 = 25$ ; dans un programme de calcul, ordre des opérations non respecté.
 
-**Pré-requis à revoir** : statistiques (médiane), probabilité, trigonométrie dans le triangle rectangle, calcul littéral (factorisation, double distributivité), équations, théorème de Pythagore et de Thalès, volumes de solides usuels, conversions d'unités, lecture graphique, programmation par blocs.
+**Prérequis à revoir** : statistiques (médiane), probabilité, trigonométrie dans le triangle rectangle, calcul littéral (factorisation, double distributivité), équations, théorèmes de Pythagore et de Thalès, volumes de solides usuels, conversions d'unités, lecture graphique, programmation par blocs.
 
 **Questions classiques transposables** : Q1 (médiane), Q3 (probabilité), Q5 (notation scientifique), Q6 (d = v × t), Q8 (pourcentage de réduction), exercice 1 (configuration de Thalès avec triangles rectangles emboîtés), exercice 2 partie A (volume d'un solide composé cylindre + boule), exercice 2 partie B (optimisation de prix avec promotion), exercice 3 (programmes de calcul et équation).
-
-**Limites** : les questions appuyées sur des figures non lisibles dans l'extraction textuelle (Q2, Q4 et Q9 de la partie 1, blocs Scratch de la question 4 de l'exercice 3) ont été traitées par la méthode, avec les réponses déductibles du texte ; les valeurs purement graphiques ne sont pas inventées (voir la revue).
