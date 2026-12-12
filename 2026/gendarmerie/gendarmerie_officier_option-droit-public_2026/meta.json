@@ -1,0 +1,26 @@
+{
+  "slug": "gendarmerie_officier_option-droit-public_2026",
+  "epreuve": {
+    "concours": "Gendarmerie",
+    "filiere": "Officier",
+    "matiere": "Option droit public",
+    "annee": 2026
+  },
+  "questions": 0,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.2-sol",
+      "provider": "codex",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.2-sol"
+  }
+}

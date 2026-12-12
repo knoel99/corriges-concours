@@ -3215,6 +3215,13 @@
 | 2006 | ENS | MP-PC | Mathématiques MPI 2 | [md](2006/ens/ens_mp-pc_mathematiques-mpi-2_2006/brut.md) | [md](2006/ens/ens_mp-pc_mathematiques-mpi-2_2006/guide.md) |
 | 2007 | ENS | MP-PC | Mathématiques MPI 2 | [md](2007/ens/ens_mp-pc_mathematiques-mpi-2_2007/brut.md) | [md](2007/ens/ens_mp-pc_mathematiques-mpi-2_2007/guide.md) |
 | 2008 | ENS | MP-PC | Mathématiques MPI 2 | [md](2008/ens/ens_mp-pc_mathematiques-mpi-2_2008/brut.md) | [md](2008/ens/ens_mp-pc_mathematiques-mpi-2_2008/guide.md) |
+| 2010 | ENS | MP-PC | Russe (LE2) | [md](2010/ens/ens_mp-pc_russe-le2_2010/brut.md) | [md](2010/ens/ens_mp-pc_russe-le2_2010/guide.md) |
+| 2005 | ENS | MP-PC | Russe (LV1) | [md](2005/ens/ens_mp-pc_russe-lv1_2005/brut.md) | [md](2005/ens/ens_mp-pc_russe-lv1_2005/guide.md) |
+| 2006 | ENS | MP-PC | Russe (LV1) | [md](2006/ens/ens_mp-pc_russe-lv1_2006/brut.md) | [md](2006/ens/ens_mp-pc_russe-lv1_2006/guide.md) |
+| 2007 | ENS | MP-PC | Russe (LV1) | [md](2007/ens/ens_mp-pc_russe-lv1_2007/brut.md) | [md](2007/ens/ens_mp-pc_russe-lv1_2007/guide.md) |
+| 2008 | ENS | MP-PC | Russe (LV1) | [md](2008/ens/ens_mp-pc_russe-lv1_2008/brut.md) | [md](2008/ens/ens_mp-pc_russe-lv1_2008/guide.md) |
+| 2009 | ENS | MP-PC | Russe (LV1) | [md](2009/ens/ens_mp-pc_russe-lv1_2009/brut.md) | [md](2009/ens/ens_mp-pc_russe-lv1_2009/guide.md) |
+| 2010 | ENS | MP-PC | Russe (LV1) | [md](2010/ens/ens_mp-pc_russe-lv1_2010/brut.md) | [md](2010/ens/ens_mp-pc_russe-lv1_2010/guide.md) |
 | 2011 | ENS | MP-PC | Portugais (langue étrangère B) | [md](2011/ens/ens_mp-pc_portugais-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp-pc_portugais-langue-etrangere-b_2011/guide.md) |
 | 2005 | ENS | MP-PC | Portugais (LE2) | [md](2005/ens/ens_mp-pc_portugais-le2_2005/brut.md) | [md](2005/ens/ens_mp-pc_portugais-le2_2005/guide.md) |
 | 2006 | ENS | MP-PC | Portugais (LE2) | [md](2006/ens/ens_mp-pc_portugais-le2_2006/brut.md) | [md](2006/ens/ens_mp-pc_portugais-le2_2006/guide.md) |
@@ -3239,6 +3246,12 @@
 | 2020 | ENS | MP | Informatique-mathématiques | [md](2020/ens/ens_mp_informatique-mathematiques_2020/brut.md) | [md](2020/ens/ens_mp_informatique-mathematiques_2020/guide.md) |
 | 2021 | ENS | MP | Informatique-mathématiques | [md](2021/ens/ens_mp_informatique-mathematiques_2021/brut.md) | [md](2021/ens/ens_mp_informatique-mathematiques_2021/guide.md) |
 | 2022 | ENS | MP | Informatique-mathématiques | [md](2022/ens/ens_mp_informatique-mathematiques_2022/brut.md) | [md](2022/ens/ens_mp_informatique-mathematiques_2022/guide.md) |
+| 2000 | ENS | MP | Informatique | [md](2000/ens/ens_mp_informatique_2000/brut.md) | [md](2000/ens/ens_mp_informatique_2000/guide.md) |
+| 2001 | ENS | MP | Informatique | [md](2001/ens/ens_mp_informatique_2001/brut.md) | [md](2001/ens/ens_mp_informatique_2001/guide.md) |
+| 2009 | ENS | MP | Informatique | [md](2009/ens/ens_mp_informatique_2009/brut.md) | [md](2009/ens/ens_mp_informatique_2009/guide.md) |
+| 2010 | ENS | MP | Informatique | [md](2010/ens/ens_mp_informatique_2010/brut.md) | [md](2010/ens/ens_mp_informatique_2010/guide.md) |
+| 2009 | ENS | MP | Mathématiques-informatique | [md](2009/ens/ens_mp_mathematiques-informatique_2009/brut.md) | [md](2009/ens/ens_mp_mathematiques-informatique_2009/guide.md) |
+| 2010 | ENS | MP | Mathématiques-informatique | [md](2010/ens/ens_mp_mathematiques-informatique_2010/brut.md) | [md](2010/ens/ens_mp_mathematiques-informatique_2010/guide.md) |
 | 2005 | ENS | MP | Mathématiques MPI 1 | [md](2005/ens/ens_mp_mathematiques-mpi-1_2005/brut.md) | [md](2005/ens/ens_mp_mathematiques-mpi-1_2005/guide.md) |
 | 2006 | ENS | MP | Mathématiques MPI 1 | [md](2006/ens/ens_mp_mathematiques-mpi-1_2006/brut.md) | [md](2006/ens/ens_mp_mathematiques-mpi-1_2006/guide.md) |
 | 2007 | ENS | MP | Mathématiques MPI 1 | [md](2007/ens/ens_mp_mathematiques-mpi-1_2007/brut.md) | [md](2007/ens/ens_mp_mathematiques-mpi-1_2007/guide.md) |
@@ -3279,6 +3292,8 @@
 | 2024 | ENS | MP | Maths D | [md](2024/ens/ens_mp_maths-d_2024/brut.md) | [md](2024/ens/ens_mp_maths-d_2024/guide.md) |
 | 2025 | ENS | MP | Maths D | [md](2025/ens/ens_mp_maths-d_2025/brut.md) | [md](2025/ens/ens_mp_maths-d_2025/guide.md) |
 | 2026 | ENS | MP | Maths D | [md](2026/ens/ens_mp_maths-d_2026/brut.md) | [md](2026/ens/ens_mp_maths-d_2026/guide.md) |
+| 2009 | ENS | MP | Physique MPI | [md](2009/ens/ens_mp_physique-mpi_2009/brut.md) | [md](2009/ens/ens_mp_physique-mpi_2009/guide.md) |
+| 2010 | ENS | MP | Physique MPI | [md](2010/ens/ens_mp_physique-mpi_2010/brut.md) | [md](2010/ens/ens_mp_physique-mpi_2010/guide.md) |
 | 2015 | ENS | PC | Chimie B | [md](2015/ens/ens_pc_chimie-b_2015/brut.md) | [md](2015/ens/ens_pc_chimie-b_2015/guide.md) |
 | 2016 | ENS | PC | Chimie B | [md](2016/ens/ens_pc_chimie-b_2016/brut.md) | [md](2016/ens/ens_pc_chimie-b_2016/guide.md) |
 | 2017 | ENS | PC | Chimie B | [md](2017/ens/ens_pc_chimie-b_2017/brut.md) | [md](2017/ens/ens_pc_chimie-b_2017/guide.md) |
@@ -3291,6 +3306,17 @@
 | 2024 | ENS | PC | Chimie B | [md](2024/ens/ens_pc_chimie-b_2024/brut.md) | [md](2024/ens/ens_pc_chimie-b_2024/guide.md) |
 | 2025 | ENS | PC | Chimie B | [md](2025/ens/ens_pc_chimie-b_2025/brut.md) | [md](2025/ens/ens_pc_chimie-b_2025/guide.md) |
 | 2026 | ENS | PC | Chimie B | [md](2026/ens/ens_pc_chimie-b_2026/brut.md) | [md](2026/ens/ens_pc_chimie-b_2026/guide.md) |
+| 2009 | ENS | PC | Chimie | [md](2009/ens/ens_pc_chimie_2009/brut.md) | [md](2009/ens/ens_pc_chimie_2009/guide.md) |
+| 2010 | ENS | PC | Chimie | [md](2010/ens/ens_pc_chimie_2010/brut.md) | [md](2010/ens/ens_pc_chimie_2010/guide.md) |
+| 2009 | ENS | PC | Mathématiques | [md](2009/ens/ens_pc_mathematiques_2009/brut.md) | [md](2009/ens/ens_pc_mathematiques_2009/guide.md) |
+| 2010 | ENS | PC | Mathématiques | [md](2010/ens/ens_pc_mathematiques_2010/brut.md) | [md](2010/ens/ens_pc_mathematiques_2010/guide.md) |
+| 2015 | ENS | PC | Physique C | [md](2015/ens/ens_pc_physique-c_2015/brut.md) | [md](2015/ens/ens_pc_physique-c_2015/guide.md) |
+| 2016 | ENS | PC | Physique C | [md](2016/ens/ens_pc_physique-c_2016/brut.md) | [md](2016/ens/ens_pc_physique-c_2016/guide.md) |
+| 2017 | ENS | PC | Physique C | [md](2017/ens/ens_pc_physique-c_2017/brut.md) | [md](2017/ens/ens_pc_physique-c_2017/guide.md) |
+| 2018 | ENS | PC | Physique C | [md](2018/ens/ens_pc_physique-c_2018/brut.md) | [md](2018/ens/ens_pc_physique-c_2018/guide.md) |
+| 2019 | ENS | PC | Physique C | [md](2019/ens/ens_pc_physique-c_2019/brut.md) | [md](2019/ens/ens_pc_physique-c_2019/guide.md) |
+| 2021 | ENS | PC | Physique C | [md](2021/ens/ens_pc_physique-c_2021/brut.md) | [md](2021/ens/ens_pc_physique-c_2021/guide.md) |
+| 2022 | ENS | PC | Physique C | [md](2022/ens/ens_pc_physique-c_2022/brut.md) | [md](2022/ens/ens_pc_physique-c_2022/guide.md) |
 | 2023 | ENS | PC | Physique C | [md](2023/ens/ens_pc_physique-c_2023/brut.md) | [md](2023/ens/ens_pc_physique-c_2023/guide.md) |
 | 2024 | ENS | PC | Physique C | [md](2024/ens/ens_pc_physique-c_2024/brut.md) | [md](2024/ens/ens_pc_physique-c_2024/guide.md) |
 | 2025 | ENS | PC | Physique C | [md](2025/ens/ens_pc_physique-c_2025/brut.md) | [md](2025/ens/ens_pc_physique-c_2025/guide.md) |
@@ -3307,6 +3333,11 @@
 | 2024 | ENS | PC | Physique-chimie | [md](2024/ens/ens_pc_physique-chimie_2024/brut.md) | [md](2024/ens/ens_pc_physique-chimie_2024/guide.md) |
 | 2025 | ENS | PC | Physique-chimie | [md](2025/ens/ens_pc_physique-chimie_2025/brut.md) | [md](2025/ens/ens_pc_physique-chimie_2025/guide.md) |
 | 2026 | ENS | PC | Physique-chimie | [md](2026/ens/ens_pc_physique-chimie_2026/brut.md) | [md](2026/ens/ens_pc_physique-chimie_2026/guide.md) |
+| 2009 | ENS | PC | Physique PC2 | [md](2009/ens/ens_pc_physique-pc2_2009/brut.md) | [md](2009/ens/ens_pc_physique-pc2_2009/guide.md) |
+| 2010 | ENS | PC | Physique PC2 | [md](2010/ens/ens_pc_physique-pc2_2010/brut.md) | [md](2010/ens/ens_pc_physique-pc2_2010/guide.md) |
+| 2017 | ENS | PSI | Physique U | [md](2017/ens/ens_psi_physique-u_2017/brut.md) | [md](2017/ens/ens_psi_physique-u_2017/guide.md) |
+| 2018 | ENS | PSI | Physique U | [md](2018/ens/ens_psi_physique-u_2018/brut.md) | [md](2018/ens/ens_psi_physique-u_2018/guide.md) |
+| 2019 | ENS | PSI | Physique U | [md](2019/ens/ens_psi_physique-u_2019/brut.md) | [md](2019/ens/ens_psi_physique-u_2019/guide.md) |
 | 2024 | ENS | PSI | Physique U | [md](2024/ens/ens_psi_physique-u_2024/brut.md) | [md](2024/ens/ens_psi_physique-u_2024/guide.md) |
 | 2025 | ENS | PSI | Physique U | [md](2025/ens/ens_psi_physique-u_2025/brut.md) | [md](2025/ens/ens_psi_physique-u_2025/guide.md) |
 | 1829 | ENS | Section des sciences | Mathématiques — racines des équations et asymptotes | [md](1829/ens/ens_section-des-sciences_mathematiques-racines-des-equations-et-asymptotes_1829/brut.md) | [md](1829/ens/ens_section-des-sciences_mathematiques-racines-des-equations-et-asymptotes_1829/guide.md) |
@@ -3320,7 +3351,36 @@
 | 2026 | G2E | BCPST | Géologie | [md](2026/g2e/g2e_bcpst_geologie_2026/brut.md) | [md](2026/g2e/g2e_bcpst_geologie_2026/guide.md) |
 | 2026 | G2E | BCPST | Maths | [md](2026/g2e/g2e_bcpst_maths_2026/brut.md) | [md](2026/g2e/g2e_bcpst_maths_2026/guide.md) |
 | 2026 | G2E | BCPST | Physique | [md](2026/g2e/g2e_bcpst_physique_2026/brut.md) | [md](2026/g2e/g2e_bcpst_physique_2026/guide.md) |
+| 2025 | Gendarmerie | Officier | Culture générale | [md](2025/gendarmerie/gendarmerie_officier_culture-generale_2025/brut.md) | [md](2025/gendarmerie/gendarmerie_officier_culture-generale_2025/guide.md) |
+| 2026 | Gendarmerie | Officier | Culture générale | [md](2026/gendarmerie/gendarmerie_officier_culture-generale_2026/brut.md) | [md](2026/gendarmerie/gendarmerie_officier_culture-generale_2026/guide.md) |
+| 2025 | Gendarmerie | Officier | Option droit pénal | [md](2025/gendarmerie/gendarmerie_officier_option-droit-penal_2025/brut.md) | [md](2025/gendarmerie/gendarmerie_officier_option-droit-penal_2025/guide.md) |
+| 2026 | Gendarmerie | Officier | Option droit pénal | [md](2026/gendarmerie/gendarmerie_officier_option-droit-penal_2026/brut.md) | [md](2026/gendarmerie/gendarmerie_officier_option-droit-penal_2026/guide.md) |
+| 2025 | Gendarmerie | Officier | Option droit public | [md](2025/gendarmerie/gendarmerie_officier_option-droit-public_2025/brut.md) | [md](2025/gendarmerie/gendarmerie_officier_option-droit-public_2025/guide.md) |
+| 2026 | Gendarmerie | Officier | Option droit public | [md](2026/gendarmerie/gendarmerie_officier_option-droit-public_2026/brut.md) | [md](2026/gendarmerie/gendarmerie_officier_option-droit-public_2026/guide.md) |
+| 2026 | Gendarmerie | Officier | Option finances publiques | [md](2026/gendarmerie/gendarmerie_officier_option-finances-publiques_2026/brut.md) | [md](2026/gendarmerie/gendarmerie_officier_option-finances-publiques_2026/guide.md) |
+| 2025 | Gendarmerie | Officier | Options sciences économiques et de gestion | [md](2025/gendarmerie/gendarmerie_officier_options-sciences-economiques-et-de-gestion_2025/brut.md) | [md](2025/gendarmerie/gendarmerie_officier_options-sciences-economiques-et-de-gestion_2025/guide.md) |
+| 2025 | Gendarmerie | Officier | Synthèse de dossier | [md](2025/gendarmerie/gendarmerie_officier_synthese-de-dossier_2025/brut.md) | [md](2025/gendarmerie/gendarmerie_officier_synthese-de-dossier_2025/guide.md) |
 | 2026 | Gendarmerie | Sous-officier externe | Composition de culture générale - Septembre, zone 1 | [md](2026/gendarmerie/gendarmerie_sous-officier-externe_composition-de-culture-generale---septembre-zone-1_2026/brut.md) | [md](2026/gendarmerie/gendarmerie_sous-officier-externe_composition-de-culture-generale---septembre-zone-1_2026/guide.md) |
+| 2023 | Gendarmerie | Sous-officier | Culture générale (Mars - Zone 1) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-mars---zone-1_2023/brut.md) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-mars---zone-1_2023/guide.md) |
+| 2023 | Gendarmerie | Sous-officier | Culture générale (Mars - Zone 2) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-mars---zone-2_2023/brut.md) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-mars---zone-2_2023/guide.md) |
+| 2023 | Gendarmerie | Sous-officier | Culture générale (Mars - Zone 3) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-mars---zone-3_2023/brut.md) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-mars---zone-3_2023/guide.md) |
+| 2023 | Gendarmerie | Sous-officier | Culture générale (Mars - Zone 4) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-mars---zone-4_2023/brut.md) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-mars---zone-4_2023/guide.md) |
+| 2023 | Gendarmerie | Sous-officier | Culture générale (Septembre - Zone 1) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-septembre---zone-1_2023/brut.md) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-septembre---zone-1_2023/guide.md) |
+| 2023 | Gendarmerie | Sous-officier | Culture générale (Septembre - Zone 2) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-septembre---zone-2_2023/brut.md) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-septembre---zone-2_2023/guide.md) |
+| 2023 | Gendarmerie | Sous-officier | Culture générale (Septembre - Zone 3) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-septembre---zone-3_2023/brut.md) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-septembre---zone-3_2023/guide.md) |
+| 2023 | Gendarmerie | Sous-officier | Culture générale (Septembre - Zone 4) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-septembre---zone-4_2023/brut.md) | [md](2023/gendarmerie/gendarmerie_sous-officier_culture-generale-septembre---zone-4_2023/guide.md) |
+| 2025 | Gendarmerie | Sous-officier | Culture générale (zone deux - Session de mars 2025) | [md](2025/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-deux---session-de-mars-2025_2025/brut.md) | [md](2025/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-deux---session-de-mars-2025_2025/guide.md) |
+| 2025 | Gendarmerie | Sous-officier | Culture générale (zone quatre - Session de mars 2025) | [md](2025/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-quatre---session-de-mars-2025_2025/brut.md) | [md](2025/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-quatre---session-de-mars-2025_2025/guide.md) |
+| 2024 | Gendarmerie | Sous-officier | Culture générale (zone Session de mars 2024) — PRINCIPAL MARS 2024 2 | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-mars-2024-principal-mars-2024-2_2024/brut.md) | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-mars-2024-principal-mars-2024-2_2024/guide.md) |
+| 2024 | Gendarmerie | Sous-officier | Culture générale (zone Session de mars 2024) — PRINCIPAL MARS 2024 3 | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-mars-2024-principal-mars-2024-3_2024/brut.md) | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-mars-2024-principal-mars-2024-3_2024/guide.md) |
+| 2024 | Gendarmerie | Sous-officier | Culture générale (zone Session de mars 2024) — PRINCIPAL MARS 2024 4 | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-mars-2024-principal-mars-2024-4_2024/brut.md) | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-mars-2024-principal-mars-2024-4_2024/guide.md) |
+| 2024 | Gendarmerie | Sous-officier | Culture générale (zone Session de mars 2024) — PRINCIPAL MARS 2024 | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-mars-2024-principal-mars-2024_2024/brut.md) | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-mars-2024-principal-mars-2024_2024/guide.md) |
+| 2024 | Gendarmerie | Sous-officier | Culture générale (zone Session de septembre 2024) — SOG1 SEPT 2024 2 | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-septembre-2024-sog1-sept-2024-2_2024/brut.md) | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-septembre-2024-sog1-sept-2024-2_2024/guide.md) |
+| 2024 | Gendarmerie | Sous-officier | Culture générale (zone Session de septembre 2024) — SOG1 SEPT 2024 3 | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-septembre-2024-sog1-sept-2024-3_2024/brut.md) | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-septembre-2024-sog1-sept-2024-3_2024/guide.md) |
+| 2024 | Gendarmerie | Sous-officier | Culture générale (zone Session de septembre 2024) — SOG1 SEPT 2024 4 | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-septembre-2024-sog1-sept-2024-4_2024/brut.md) | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-septembre-2024-sog1-sept-2024-4_2024/guide.md) |
+| 2024 | Gendarmerie | Sous-officier | Culture générale (zone Session de septembre 2024) — SOG1 SEPT 2024 | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-septembre-2024-sog1-sept-2024_2024/brut.md) | [md](2024/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-session-de-septembre-2024-sog1-sept-2024_2024/guide.md) |
+| 2025 | Gendarmerie | Sous-officier | Culture générale (zone trois - Session de mars 2025) | [md](2025/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-trois---session-de-mars-2025_2025/brut.md) | [md](2025/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-trois---session-de-mars-2025_2025/guide.md) |
+| 2025 | Gendarmerie | Sous-officier | Culture générale (zone une - Session de mars 2025) | [md](2025/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-une---session-de-mars-2025_2025/brut.md) | [md](2025/gendarmerie/gendarmerie_sous-officier_culture-generale-zone-une---session-de-mars-2025_2025/guide.md) |
 | 2026 | Greffier | Externe | Questions juridiques - Première session | [md](2026/greffier/greffier_externe_questions-juridiques---premiere-session_2026/brut.md) | [md](2026/greffier/greffier_externe_questions-juridiques---premiere-session_2026/guide.md) |
 | 1978 | HEC | Concours d’admission | Mathématiques II | [md](1978/hec/hec_concours-dadmission_mathematiques-ii_1978/brut.md) | [md](1978/hec/hec_concours-dadmission_mathematiques-ii_1978/guide.md) |
 | 1979 | HEC | Concours d’admission | Mathématiques II | [md](1979/hec/hec_concours-dadmission_mathematiques-ii_1979/brut.md) | [md](1979/hec/hec_concours-dadmission_mathematiques-ii_1979/guide.md) |
@@ -3353,10 +3413,12 @@
 | 1992 | HEC | Option générale | Mathématiques II | [md](1992/hec/hec_option-generale_mathematiques-ii_1992/brut.md) | [md](1992/hec/hec_option-generale_mathematiques-ii_1992/guide.md) |
 | 1993 | HEC | Option générale | Mathématiques II | [md](1993/hec/hec_option-generale_mathematiques-ii_1993/brut.md) | [md](1993/hec/hec_option-generale_mathematiques-ii_1993/guide.md) |
 | 1994 | HEC | Option générale | Mathématiques II | [md](1994/hec/hec_option-generale_mathematiques-ii_1994/brut.md) | [md](1994/hec/hec_option-generale_mathematiques-ii_1994/guide.md) |
+| 1995 | HEC | Option générale | Mathématiques II | [md](1995/hec/hec_option-generale_mathematiques-ii_1995/brut.md) | [md](1995/hec/hec_option-generale_mathematiques-ii_1995/guide.md) |
 | 1996 | HEC | Option scientifique | Mathématiques II | [md](1996/hec/hec_option-scientifique_mathematiques-ii_1996/brut.md) | [md](1996/hec/hec_option-scientifique_mathematiques-ii_1996/guide.md) |
 | 1998 | HEC | Option scientifique | Mathématiques II | [md](1998/hec/hec_option-scientifique_mathematiques-ii_1998/brut.md) | [md](1998/hec/hec_option-scientifique_mathematiques-ii_1998/guide.md) |
 | 1999 | HEC | Option scientifique | Mathématiques II | [md](1999/hec/hec_option-scientifique_mathematiques-ii_1999/brut.md) | [md](1999/hec/hec_option-scientifique_mathematiques-ii_1999/guide.md) |
 | 2000 | HEC | Option scientifique | Mathématiques II | [md](2000/hec/hec_option-scientifique_mathematiques-ii_2000/brut.md) | [md](2000/hec/hec_option-scientifique_mathematiques-ii_2000/guide.md) |
+| 2001 | HEC | Option scientifique | Mathématiques II | [md](2001/hec/hec_option-scientifique_mathematiques-ii_2001/brut.md) | [md](2001/hec/hec_option-scientifique_mathematiques-ii_2001/guide.md) |
 | 2002 | HEC | Option scientifique | Mathématiques II | [md](2002/hec/hec_option-scientifique_mathematiques-ii_2002/brut.md) | [md](2002/hec/hec_option-scientifique_mathematiques-ii_2002/guide.md) |
 | 2003 | HEC | Option scientifique | Mathématiques II | [md](2003/hec/hec_option-scientifique_mathematiques-ii_2003/brut.md) | [md](2003/hec/hec_option-scientifique_mathematiques-ii_2003/guide.md) |
 | 1982 | HEC | Toutes options | Mathématiques II | [md](1982/hec/hec_toutes-options_mathematiques-ii_1982/brut.md) | [md](1982/hec/hec_toutes-options_mathematiques-ii_1982/guide.md) |
@@ -3494,9 +3556,20 @@
 | 2025 | INSP | Orient interne | Deux séries de deux questions à réponse courte | [md](2025/insp/insp_orient-interne_deux-series-de-deux-questions-a-reponse-courte_2025/brut.md) | [md](2025/insp/insp_orient-interne_deux-series-de-deux-questions-a-reponse-courte_2025/guide.md) |
 | 2026 | INSP | Orient interne | Deux séries de deux questions à réponse courte | [md](2026/insp/insp_orient-interne_deux-series-de-deux-questions-a-reponse-courte_2026/brut.md) | [md](2026/insp/insp_orient-interne_deux-series-de-deux-questions-a-reponse-courte_2026/guide.md) |
 | 2026 | INSP | Orient interne | Résolution d’un cas pratique portant sur les enjeux managériaux et organisationnels | [md](2026/insp/insp_orient-interne_resolution-dun-cas-pratique-portant-sur-les-enjeux-manageriaux-et-organisationnels_2026/brut.md) | [md](2026/insp/insp_orient-interne_resolution-dun-cas-pratique-portant-sur-les-enjeux-manageriaux-et-organisationnels_2026/guide.md) |
+| 2026 | INSP | Orient troisième concours | Cas pratique (Chinois (mandarin)) | [md](2026/insp/insp_orient-troisieme-concours_cas-pratique-chinois-mandarin_2026/brut.md) | [md](2026/insp/insp_orient-troisieme-concours_cas-pratique-chinois-mandarin_2026/guide.md) |
+| 2025 | INSP | Orient troisième concours | Cas pratique diplomatique et consulaire en anglais | [md](2025/insp/insp_orient-troisieme-concours_cas-pratique-diplomatique-et-consulaire-en-anglais_2025/brut.md) | [md](2025/insp/insp_orient-troisieme-concours_cas-pratique-diplomatique-et-consulaire-en-anglais_2025/guide.md) |
 | 2025 | INSP | Orient troisième concours | Cas pratique diplomatique et consulaire en mandingue | [md](2025/insp/insp_orient-troisieme-concours_cas-pratique-diplomatique-et-consulaire-en-mandingue_2025/brut.md) | [md](2025/insp/insp_orient-troisieme-concours_cas-pratique-diplomatique-et-consulaire-en-mandingue_2025/guide.md) |
 | 2025 | INSP | Orient troisième concours | Cas pratique diplomatique et consulaire en wolof | [md](2025/insp/insp_orient-troisieme-concours_cas-pratique-diplomatique-et-consulaire-en-wolof_2025/brut.md) | [md](2025/insp/insp_orient-troisieme-concours_cas-pratique-diplomatique-et-consulaire-en-wolof_2025/guide.md) |
+| 2026 | INSP | Orient troisième concours | Cas pratique diplomatique et consulaire | [md](2026/insp/insp_orient-troisieme-concours_cas-pratique-diplomatique-et-consulaire_2026/brut.md) | [md](2026/insp/insp_orient-troisieme-concours_cas-pratique-diplomatique-et-consulaire_2026/guide.md) |
+| 2026 | INSP | Orient troisième concours | Cas pratique (Hindi) | [md](2026/insp/insp_orient-troisieme-concours_cas-pratique-hindi_2026/brut.md) | [md](2026/insp/insp_orient-troisieme-concours_cas-pratique-hindi_2026/guide.md) |
+| 2026 | INSP | Orient troisième concours | Cas pratique (Japonais) | [md](2026/insp/insp_orient-troisieme-concours_cas-pratique-japonais_2026/brut.md) | [md](2026/insp/insp_orient-troisieme-concours_cas-pratique-japonais_2026/guide.md) |
+| 2026 | INSP | Orient troisième concours | Cas pratique (Persan) | [md](2026/insp/insp_orient-troisieme-concours_cas-pratique-persan_2026/brut.md) | [md](2026/insp/insp_orient-troisieme-concours_cas-pratique-persan_2026/guide.md) |
+| 2025 | INSP | Orient troisième concours | Cas pratique portant sur des enjeux managériaux et organisationnels | [md](2025/insp/insp_orient-troisieme-concours_cas-pratique-portant-sur-des-enjeux-manageriaux-et-organisationnels_2025/brut.md) | [md](2025/insp/insp_orient-troisieme-concours_cas-pratique-portant-sur-des-enjeux-manageriaux-et-organisationnels_2025/guide.md) |
 | 2025 | INSP | Orient troisième concours | Composition (Afrique) | [md](2025/insp/insp_orient-troisieme-concours_composition-afrique_2025/brut.md) | [md](2025/insp/insp_orient-troisieme-concours_composition-afrique_2025/guide.md) |
+| 2026 | INSP | Orient troisième concours | Composition (Asie méridionale et Extrême-Orient) | [md](2026/insp/insp_orient-troisieme-concours_composition-asie-meridionale-et-extreme-orient_2026/brut.md) | [md](2026/insp/insp_orient-troisieme-concours_composition-asie-meridionale-et-extreme-orient_2026/guide.md) |
+| 2025 | INSP | Orient troisième concours | Deux séries de deux questions à réponse courte | [md](2025/insp/insp_orient-troisieme-concours_deux-series-de-deux-questions-a-reponse-courte_2025/brut.md) | [md](2025/insp/insp_orient-troisieme-concours_deux-series-de-deux-questions-a-reponse-courte_2025/guide.md) |
+| 2026 | INSP | Orient troisième concours | Deux séries de deux questions à réponse courte | [md](2026/insp/insp_orient-troisieme-concours_deux-series-de-deux-questions-a-reponse-courte_2026/brut.md) | [md](2026/insp/insp_orient-troisieme-concours_deux-series-de-deux-questions-a-reponse-courte_2026/guide.md) |
+| 2026 | INSP | Orient troisième concours | Résolution d’un cas pratique portant sur les enjeux managériaux et organisationnels | [md](2026/insp/insp_orient-troisieme-concours_resolution-dun-cas-pratique-portant-sur-les-enjeux-manageriaux-et-organisationnels_2026/brut.md) | [md](2026/insp/insp_orient-troisieme-concours_resolution-dun-cas-pratique-portant-sur-les-enjeux-manageriaux-et-organisationnels_2026/guide.md) |
 | 2024 | INSP | Troisième concours | Cas pratique | [md](2024/insp/insp_troisieme-concours_cas-pratique_2024/brut.md) | [md](2024/insp/insp_troisieme-concours_cas-pratique_2024/guide.md) |
 | 2025 | INSP | Troisième concours | Cas pratique | [md](2025/insp/insp_troisieme-concours_cas-pratique_2025/brut.md) | [md](2025/insp/insp_troisieme-concours_cas-pratique_2025/guide.md) |
 | 2026 | INSP | Troisième concours | Cas pratique | [md](2026/insp/insp_troisieme-concours_cas-pratique_2026/brut.md) | [md](2026/insp/insp_troisieme-concours_cas-pratique_2026/guide.md) |
@@ -3552,8 +3625,11 @@
 | 2025 | Mines-Ponts | MP-PC-PSI | Informatique commune | [md](2025/mines-ponts/mines-ponts_mp-pc-psi_informatique-commune_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mp-pc-psi_informatique-commune_2025/guide.md) |
 | 2026 | Mines-Ponts | MP-PC-PSI | Informatique commune | [md](2026/mines-ponts/mines-ponts_mp-pc-psi_informatique-commune_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mp-pc-psi_informatique-commune_2026/guide.md) |
 | 2015 | Mines-Ponts | MP-PC-PSI | Langue vivante | [md](2015/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2015/guide.md) |
+| 2016 | Mines-Ponts | MP-PC-PSI | Langue vivante | [md](2016/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2016/guide.md) |
+| 2017 | Mines-Ponts | MP-PC-PSI | Langue vivante | [md](2017/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2017/guide.md) |
 | 2018 | Mines-Ponts | MP-PC-PSI | Langue vivante | [md](2018/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2018/guide.md) |
 | 2019 | Mines-Ponts | MP-PC-PSI | Langue vivante | [md](2019/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2019/guide.md) |
+| 2020 | Mines-Ponts | MP-PC-PSI | Langue vivante | [md](2020/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2020/guide.md) |
 | 2021 | Mines-Ponts | MP-PC-PSI | Langue vivante | [md](2021/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2021/guide.md) |
 | 2022 | Mines-Ponts | MP-PC-PSI | Langue vivante | [md](2022/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_mp-pc-psi_langue-vivante_2022/guide.md) |
 | 2015 | Mines-Ponts | MP | Chimie | [md](2015/mines-ponts/mines-ponts_mp_chimie_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_mp_chimie_2015/guide.md) |
@@ -3608,6 +3684,7 @@
 | 2016 | Mines-Ponts | MP | Physique 1 | [md](2016/mines-ponts/mines-ponts_mp_physique-1_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_mp_physique-1_2016/guide.md) |
 | 2017 | Mines-Ponts | MP | Physique 1 | [md](2017/mines-ponts/mines-ponts_mp_physique-1_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_mp_physique-1_2017/guide.md) |
 | 2018 | Mines-Ponts | MP | Physique 1 | [md](2018/mines-ponts/mines-ponts_mp_physique-1_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_mp_physique-1_2018/guide.md) |
+| 2019 | Mines-Ponts | MP | Physique 1 | [md](2019/mines-ponts/mines-ponts_mp_physique-1_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_mp_physique-1_2019/guide.md) |
 | 2020 | Mines-Ponts | MP | Physique 1 | [md](2020/mines-ponts/mines-ponts_mp_physique-1_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_mp_physique-1_2020/guide.md) |
 | 2021 | Mines-Ponts | MP | Physique 1 | [md](2021/mines-ponts/mines-ponts_mp_physique-1_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_mp_physique-1_2021/guide.md) |
 | 2022 | Mines-Ponts | MP | Physique 1 | [md](2022/mines-ponts/mines-ponts_mp_physique-1_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_mp_physique-1_2022/guide.md) |
@@ -3632,6 +3709,7 @@
 | 2017 | Mines-Ponts | MP | Sciences industrielles | [md](2017/mines-ponts/mines-ponts_mp_sciences-industrielles_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_mp_sciences-industrielles_2017/guide.md) |
 | 2018 | Mines-Ponts | MP | Sciences industrielles | [md](2018/mines-ponts/mines-ponts_mp_sciences-industrielles_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_mp_sciences-industrielles_2018/guide.md) |
 | 2019 | Mines-Ponts | MP | Sciences industrielles | [md](2019/mines-ponts/mines-ponts_mp_sciences-industrielles_2019/brut.md) | [md](2019/mines-ponts/mines-ponts_mp_sciences-industrielles_2019/guide.md) |
+| 2020 | Mines-Ponts | MP | Sciences industrielles | [md](2020/mines-ponts/mines-ponts_mp_sciences-industrielles_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_mp_sciences-industrielles_2020/guide.md) |
 | 2021 | Mines-Ponts | MP | Sciences industrielles | [md](2021/mines-ponts/mines-ponts_mp_sciences-industrielles_2021/brut.md) | [md](2021/mines-ponts/mines-ponts_mp_sciences-industrielles_2021/guide.md) |
 | 2022 | Mines-Ponts | MP | Sciences industrielles | [md](2022/mines-ponts/mines-ponts_mp_sciences-industrielles_2022/brut.md) | [md](2022/mines-ponts/mines-ponts_mp_sciences-industrielles_2022/guide.md) |
 | 2023 | Mines-Ponts | MP | Sciences industrielles | [md](2023/mines-ponts/mines-ponts_mp_sciences-industrielles_2023/brut.md) | [md](2023/mines-ponts/mines-ponts_mp_sciences-industrielles_2023/guide.md) |
@@ -3780,6 +3858,7 @@
 | 2024 | Mines-Ponts | PSI | Physique 2 | [md](2024/mines-ponts/mines-ponts_psi_physique-2_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_psi_physique-2_2024/guide.md) |
 | 2025 | Mines-Ponts | PSI | Physique 2 | [md](2025/mines-ponts/mines-ponts_psi_physique-2_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_psi_physique-2_2025/guide.md) |
 | 2026 | Mines-Ponts | PSI | Physique 2 | [md](2026/mines-ponts/mines-ponts_psi_physique-2_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_psi_physique-2_2026/guide.md) |
+| 2015 | Mines-Ponts | PSI | Sciences industrielles | [md](2015/mines-ponts/mines-ponts_psi_sciences-industrielles_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_psi_sciences-industrielles_2015/guide.md) |
 | 2016 | Mines-Ponts | PSI | Sciences industrielles | [md](2016/mines-ponts/mines-ponts_psi_sciences-industrielles_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_psi_sciences-industrielles_2016/guide.md) |
 | 2017 | Mines-Ponts | PSI | Sciences industrielles | [md](2017/mines-ponts/mines-ponts_psi_sciences-industrielles_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_psi_sciences-industrielles_2017/guide.md) |
 | 2018 | Mines-Ponts | PSI | Sciences industrielles | [md](2018/mines-ponts/mines-ponts_psi_sciences-industrielles_2018/brut.md) | [md](2018/mines-ponts/mines-ponts_psi_sciences-industrielles_2018/guide.md) |
@@ -3798,8 +3877,47 @@
 | 2025 | Olympiades nationales de la chimie | Lycée | Épreuve collaborative | [md](2025/olympiades-nationales-de-la-chimie/olympiades-nationales-de-la-chimie_lycee_epreuve-collaborative_2025/brut.md) | [md](2025/olympiades-nationales-de-la-chimie/olympiades-nationales-de-la-chimie_lycee_epreuve-collaborative_2025/guide.md) |
 | 2025 | Olympiades nationales de mathématiques | Première hors spécialité mathématiques | Épreuve nationale | [md](2025/olympiades-nationales-de-mathematiques/olympiades-nationales-de-mathematiques_premiere-hors-specialite-mathematiques_epreuve-nationale_2025/brut.md) | [md](2025/olympiades-nationales-de-mathematiques/olympiades-nationales-de-mathematiques_premiere-hors-specialite-mathematiques_epreuve-nationale_2025/guide.md) |
 | 2025 | Olympiades nationales de mathématiques | Première spécialité mathématiques | Épreuve nationale | [md](2025/olympiades-nationales-de-mathematiques/olympiades-nationales-de-mathematiques_premiere-specialite-mathematiques_epreuve-nationale_2025/brut.md) | [md](2025/olympiades-nationales-de-mathematiques/olympiades-nationales-de-mathematiques_premiere-specialite-mathematiques_epreuve-nationale_2025/guide.md) |
+| 2023 | Personnels de direction | Interne | PerDir interne 2023 - sujet épreuve écrite-329922 | [md](2023/personnels-de-direction/personnels-de-direction_interne_perdir-interne-2023---sujet-epreuve-ecrite-329922_2023/brut.md) | [md](2023/personnels-de-direction/personnels-de-direction_interne_perdir-interne-2023---sujet-epreuve-ecrite-329922_2023/guide.md) |
+| 2024 | Personnels de direction | Interne | PerDir interne 2024 - Sujet de l'épreuve écrite-367401 | [md](2024/personnels-de-direction/personnels-de-direction_interne_perdir-interne-2024---sujet-de-l-epreuve-ecrite-367401_2024/brut.md) | [md](2024/personnels-de-direction/personnels-de-direction_interne_perdir-interne-2024---sujet-de-l-epreuve-ecrite-367401_2024/guide.md) |
+| 2018 | Personnels de direction | Interne | sujet de l preuve crite du concours interne de personnels de direction de 2018 474569 | [md](2018/personnels-de-direction/personnels-de-direction_interne_sujet-de-l-preuve-crite-du-concours-interne-de-personnels-de-direction-de-2018-474569_2018/brut.md) | [md](2018/personnels-de-direction/personnels-de-direction_interne_sujet-de-l-preuve-crite-du-concours-interne-de-personnels-de-direction-de-2018-474569_2018/guide.md) |
+| 2020 | Personnels de direction | Interne | sujet de l preuve crite du concours interne de personnels de direction de 2020 474557 | [md](2020/personnels-de-direction/personnels-de-direction_interne_sujet-de-l-preuve-crite-du-concours-interne-de-personnels-de-direction-de-2020-474557_2020/brut.md) | [md](2020/personnels-de-direction/personnels-de-direction_interne_sujet-de-l-preuve-crite-du-concours-interne-de-personnels-de-direction-de-2020-474557_2020/guide.md) |
+| 2021 | Personnels de direction | Interne | sujet de l preuve crite du concours interne de personnels de direction de 2021 474551 | [md](2021/personnels-de-direction/personnels-de-direction_interne_sujet-de-l-preuve-crite-du-concours-interne-de-personnels-de-direction-de-2021-474551_2021/brut.md) | [md](2021/personnels-de-direction/personnels-de-direction_interne_sujet-de-l-preuve-crite-du-concours-interne-de-personnels-de-direction-de-2021-474551_2021/guide.md) |
+| 2022 | Personnels de direction | Interne | sujet de l preuve crite du concours interne de personnels de direction de 2022 474536 | [md](2022/personnels-de-direction/personnels-de-direction_interne_sujet-de-l-preuve-crite-du-concours-interne-de-personnels-de-direction-de-2022-474536_2022/brut.md) | [md](2022/personnels-de-direction/personnels-de-direction_interne_sujet-de-l-preuve-crite-du-concours-interne-de-personnels-de-direction-de-2022-474536_2022/guide.md) |
+| 2025 | Personnels de direction | Interne | sujet de l preuve crite du concours interne de personnels de direction de 2025 474521 | [md](2025/personnels-de-direction/personnels-de-direction_interne_sujet-de-l-preuve-crite-du-concours-interne-de-personnels-de-direction-de-2025-474521_2025/brut.md) | [md](2025/personnels-de-direction/personnels-de-direction_interne_sujet-de-l-preuve-crite-du-concours-interne-de-personnels-de-direction-de-2025-474521_2025/guide.md) |
+| 2026 | Personnels de direction | Interne | sujet de l preuve crite du concours interne de personnels de direction de 2026 478844 | [md](2026/personnels-de-direction/personnels-de-direction_interne_sujet-de-l-preuve-crite-du-concours-interne-de-personnels-de-direction-de-2026-478844_2026/brut.md) | [md](2026/personnels-de-direction/personnels-de-direction_interne_sujet-de-l-preuve-crite-du-concours-interne-de-personnels-de-direction-de-2026-478844_2026/guide.md) |
+| 2023 | Personnels de direction | Troisième concours | PerDir troisième concours 2023 - sujet 1ère épreuve-329916 | [md](2023/personnels-de-direction/personnels-de-direction_troisieme-concours_perdir-troisieme-concours-2023---sujet-1ere-epreuve-329916_2023/brut.md) | [md](2023/personnels-de-direction/personnels-de-direction_troisieme-concours_perdir-troisieme-concours-2023---sujet-1ere-epreuve-329916_2023/guide.md) |
+| 2024 | Personnels de direction | Troisième concours | PerDir troisième concours 2024 - Sujet de la deuxième épreuve écrite-367407 | [md](2024/personnels-de-direction/personnels-de-direction_troisieme-concours_perdir-troisieme-concours-2024---sujet-de-la-deuxieme-epreuve-ecrite-367407_2024/brut.md) | [md](2024/personnels-de-direction/personnels-de-direction_troisieme-concours_perdir-troisieme-concours-2024---sujet-de-la-deuxieme-epreuve-ecrite-367407_2024/guide.md) |
+| 2024 | Personnels de direction | Troisième concours | PerDir troisième concours 2024 - Sujet de la première épreuve écrite-367404 | [md](2024/personnels-de-direction/personnels-de-direction_troisieme-concours_perdir-troisieme-concours-2024---sujet-de-la-premiere-epreuve-ecrite-367404_2024/brut.md) | [md](2024/personnels-de-direction/personnels-de-direction_troisieme-concours_perdir-troisieme-concours-2024---sujet-de-la-premiere-epreuve-ecrite-367404_2024/guide.md) |
+| 2022 | Personnels de direction | Troisième concours | sujet de la deuxi me preuve crite du concours de type troisi me voie de personnels de direction de 2022 474542 | [md](2022/personnels-de-direction/personnels-de-direction_troisieme-concours_sujet-de-la-deuxi-me-preuve-crite-du-concours-de-type-troisi-me-voie-de-personnels-de-direction-de-2022-474542_2022/brut.md) | [md](2022/personnels-de-direction/personnels-de-direction_troisieme-concours_sujet-de-la-deuxi-me-preuve-crite-du-concours-de-type-troisi-me-voie-de-personnels-de-direction-de-2022-474542_2022/guide.md) |
+| 2025 | Personnels de direction | Troisième concours | sujet de la deuxi me preuve crite du concours de type troisi me voie de personnels de direction de 2025 474527 | [md](2025/personnels-de-direction/personnels-de-direction_troisieme-concours_sujet-de-la-deuxi-me-preuve-crite-du-concours-de-type-troisi-me-voie-de-personnels-de-direction-de-2025-474527_2025/brut.md) | [md](2025/personnels-de-direction/personnels-de-direction_troisieme-concours_sujet-de-la-deuxi-me-preuve-crite-du-concours-de-type-troisi-me-voie-de-personnels-de-direction-de-2025-474527_2025/guide.md) |
+| 2026 | Personnels de direction | Troisième concours | sujet de la deuxi me preuve crite du concours de type troisi me voie de personnels de direction de 2026 478850 | [md](2026/personnels-de-direction/personnels-de-direction_troisieme-concours_sujet-de-la-deuxi-me-preuve-crite-du-concours-de-type-troisi-me-voie-de-personnels-de-direction-de-2026-478850_2026/brut.md) | [md](2026/personnels-de-direction/personnels-de-direction_troisieme-concours_sujet-de-la-deuxi-me-preuve-crite-du-concours-de-type-troisi-me-voie-de-personnels-de-direction-de-2026-478850_2026/guide.md) |
+| 2022 | Personnels de direction | Troisième concours | sujet de la premi re preuve crite du concours de type troisi me voie de personnels de direction de 2022 474539 | [md](2022/personnels-de-direction/personnels-de-direction_troisieme-concours_sujet-de-la-premi-re-preuve-crite-du-concours-de-type-troisi-me-voie-de-personnels-de-direction-de-2022-474539_2022/brut.md) | [md](2022/personnels-de-direction/personnels-de-direction_troisieme-concours_sujet-de-la-premi-re-preuve-crite-du-concours-de-type-troisi-me-voie-de-personnels-de-direction-de-2022-474539_2022/guide.md) |
+| 2025 | Personnels de direction | Troisième concours | sujet de la premi re preuve crite du concours de type troisi me voie de personnels de direction de 2025 474524 | [md](2025/personnels-de-direction/personnels-de-direction_troisieme-concours_sujet-de-la-premi-re-preuve-crite-du-concours-de-type-troisi-me-voie-de-personnels-de-direction-de-2025-474524_2025/brut.md) | [md](2025/personnels-de-direction/personnels-de-direction_troisieme-concours_sujet-de-la-premi-re-preuve-crite-du-concours-de-type-troisi-me-voie-de-personnels-de-direction-de-2025-474524_2025/guide.md) |
+| 2026 | Personnels de direction | Troisième concours | sujet de la premi re preuve crite du concours de type troisi me voie de personnels de direction de 2026 478847 | [md](2026/personnels-de-direction/personnels-de-direction_troisieme-concours_sujet-de-la-premi-re-preuve-crite-du-concours-de-type-troisi-me-voie-de-personnels-de-direction-de-2026-478847_2026/brut.md) | [md](2026/personnels-de-direction/personnels-de-direction_troisieme-concours_sujet-de-la-premi-re-preuve-crite-du-concours-de-type-troisi-me-voie-de-personnels-de-direction-de-2026-478847_2026/guide.md) |
+| 2025 | PsyEN | Concours | Sujet 474802 | [md](2025/psyen/psyen_concours_sujet-474802_2025/brut.md) | [md](2025/psyen/psyen_concours_sujet-474802_2025/guide.md) |
+| 2024 | PsyEN | Concours | Sujet 474811 | [md](2024/psyen/psyen_concours_sujet-474811_2024/brut.md) | [md](2024/psyen/psyen_concours_sujet-474811_2024/guide.md) |
+| 2023 | PsyEN | Concours | Sujet 474823 | [md](2023/psyen/psyen_concours_sujet-474823_2023/brut.md) | [md](2023/psyen/psyen_concours_sujet-474823_2023/guide.md) |
+| 2023 | PsyEN | Concours | Sujet 474826 | [md](2023/psyen/psyen_concours_sujet-474826_2023/brut.md) | [md](2023/psyen/psyen_concours_sujet-474826_2023/guide.md) |
+| 2026 | PsyEN | Concours | Sujet 474835 | [md](2026/psyen/psyen_concours_sujet-474835_2026/brut.md) | [md](2026/psyen/psyen_concours_sujet-474835_2026/guide.md) |
+| 2026 | PsyEN | Concours | Sujet 474838 | [md](2026/psyen/psyen_concours_sujet-474838_2026/brut.md) | [md](2026/psyen/psyen_concours_sujet-474838_2026/guide.md) |
+| 2021 | PsyEN | Concours | Sujet 474847 | [md](2021/psyen/psyen_concours_sujet-474847_2021/brut.md) | [md](2021/psyen/psyen_concours_sujet-474847_2021/guide.md) |
+| 2021 | PsyEN | Concours | Sujet 474850 | [md](2021/psyen/psyen_concours_sujet-474850_2021/brut.md) | [md](2021/psyen/psyen_concours_sujet-474850_2021/guide.md) |
+| 2021 | PsyEN | Concours | Sujet 474853 | [md](2021/psyen/psyen_concours_sujet-474853_2021/brut.md) | [md](2021/psyen/psyen_concours_sujet-474853_2021/guide.md) |
+| 2026 | PsyEN | Concours | Sujet 474862 | [md](2026/psyen/psyen_concours_sujet-474862_2026/brut.md) | [md](2026/psyen/psyen_concours_sujet-474862_2026/guide.md) |
+| 2026 | PsyEN | Concours | Sujet 474865 | [md](2026/psyen/psyen_concours_sujet-474865_2026/brut.md) | [md](2026/psyen/psyen_concours_sujet-474865_2026/guide.md) |
+| 2026 | PsyEN | Concours | Sujet 474868 | [md](2026/psyen/psyen_concours_sujet-474868_2026/brut.md) | [md](2026/psyen/psyen_concours_sujet-474868_2026/guide.md) |
+| 2026 | PsyEN | Concours | Sujet 474877 | [md](2026/psyen/psyen_concours_sujet-474877_2026/brut.md) | [md](2026/psyen/psyen_concours_sujet-474877_2026/guide.md) |
+| 2026 | PsyEN | Concours | Sujet 474880 | [md](2026/psyen/psyen_concours_sujet-474880_2026/brut.md) | [md](2026/psyen/psyen_concours_sujet-474880_2026/guide.md) |
+| 2026 | PsyEN | Concours | Sujet 474883 | [md](2026/psyen/psyen_concours_sujet-474883_2026/brut.md) | [md](2026/psyen/psyen_concours_sujet-474883_2026/guide.md) |
+| 2026 | PsyEN | Concours | Sujet 474889 | [md](2026/psyen/psyen_concours_sujet-474889_2026/brut.md) | [md](2026/psyen/psyen_concours_sujet-474889_2026/guide.md) |
+| 2026 | PsyEN | Concours | Sujet 474892 | [md](2026/psyen/psyen_concours_sujet-474892_2026/brut.md) | [md](2026/psyen/psyen_concours_sujet-474892_2026/guide.md) |
+| 2026 | PsyEN | Concours | Sujet 474898 | [md](2026/psyen/psyen_concours_sujet-474898_2026/brut.md) | [md](2026/psyen/psyen_concours_sujet-474898_2026/guide.md) |
+| 2026 | PsyEN | Concours | Sujet 474901 | [md](2026/psyen/psyen_concours_sujet-474901_2026/brut.md) | [md](2026/psyen/psyen_concours_sujet-474901_2026/guide.md) |
+| 2026 | PsyEN | Concours | Sujet 474904 | [md](2026/psyen/psyen_concours_sujet-474904_2026/brut.md) | [md](2026/psyen/psyen_concours_sujet-474904_2026/guide.md) |
 | 2025 | PsyEN | Externe | Questionnement relatif à la connaissance du système éducatif | [md](2025/psyen/psyen_externe_questionnement-relatif-a-la-connaissance-du-systeme-educatif_2025/brut.md) | [md](2025/psyen/psyen_externe_questionnement-relatif-a-la-connaissance-du-systeme-educatif_2025/guide.md) |
 | 2026 | PsyEN | Externe | Questionnement relatif à la connaissance du système éducatif | [md](2026/psyen/psyen_externe_questionnement-relatif-a-la-connaissance-du-systeme-educatif_2026/brut.md) | [md](2026/psyen/psyen_externe_questionnement-relatif-a-la-connaissance-du-systeme-educatif_2026/guide.md) |
+| 2024 | PsyEN | Troisième concours | sujet de la deuxi me preuve crite du concours externe de psyen de l preuve crite du troisi me concours et du concours | [md](2024/psyen/psyen_troisieme-concours_sujet-de-la-deuxi-me-preuve-crite-du-concours-externe-de-psyen-de-l-preuve-crite-du-troisi-me-concours-et-du-concours_2024/brut.md) | [md](2024/psyen/psyen_troisieme-concours_sujet-de-la-deuxi-me-preuve-crite-du-concours-externe-de-psyen-de-l-preuve-crite-du-troisi-me-concours-et-du-concours_2024/guide.md) |
+| 2026 | PsyEN | Troisième concours | Sujet de la deuxième épreuve écrite du concours externe de PsyEn, de l'épreuve écrite du troisième concours et du | [md](2026/psyen/psyen_troisieme-concours_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-psyen-de-l-epreuve-ecrite-du-troisieme-concours-et-du_2026/brut.md) | [md](2026/psyen/psyen_troisieme-concours_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-psyen-de-l-epreuve-ecrite-du-troisieme-concours-et-du_2026/guide.md) |
 | 2019 | Rédacteur territorial | Externe | Note | [md](2019/redacteur-territorial/redacteur-territorial_externe_note_2019/brut.md) | [md](2019/redacteur-territorial/redacteur-territorial_externe_note_2019/guide.md) |
 | 2021 | Rédacteur territorial | Externe | Note | [md](2021/redacteur-territorial/redacteur-territorial_externe_note_2021/brut.md) | [md](2021/redacteur-territorial/redacteur-territorial_externe_note_2021/guide.md) |
 | 2023 | Rédacteur territorial | Externe | Note | [md](2023/redacteur-territorial/redacteur-territorial_externe_note_2023/brut.md) | [md](2023/redacteur-territorial/redacteur-territorial_externe_note_2023/guide.md) |
@@ -3836,6 +3954,12 @@
 | 2021 | Rédacteur territorial | Interne et 3e concours | Note - Finances, budgets et intervention économique | [md](2021/redacteur-territorial/redacteur-territorial_interne-et-3e-concours_note---finances-budgets-et-intervention-economique_2021/brut.md) | [md](2021/redacteur-territorial/redacteur-territorial_interne-et-3e-concours_note---finances-budgets-et-intervention-economique_2021/guide.md) |
 | 2023 | Rédacteur territorial | Interne et 3e concours | Note - Finances, budgets et intervention économique | [md](2023/redacteur-territorial/redacteur-territorial_interne-et-3e-concours_note---finances-budgets-et-intervention-economique_2023/brut.md) | [md](2023/redacteur-territorial/redacteur-territorial_interne-et-3e-concours_note---finances-budgets-et-intervention-economique_2023/guide.md) |
 | 2025 | Rédacteur territorial | Interne et 3e concours | Note - Finances, budgets et intervention économique | [md](2025/redacteur-territorial/redacteur-territorial_interne-et-3e-concours_note---finances-budgets-et-intervention-economique_2025/brut.md) | [md](2025/redacteur-territorial/redacteur-territorial_interne-et-3e-concours_note---finances-budgets-et-intervention-economique_2025/guide.md) |
+| 2026 | SAENES | Externe | sujet sacn cas pratique session 2026 518801 | [md](2026/saenes/saenes_externe_sujet-sacn-cas-pratique-session-2026-518801_2026/brut.md) | [md](2026/saenes/saenes_externe_sujet-sacn-cas-pratique-session-2026-518801_2026/guide.md) |
+| 2026 | SAENES | Externe | sujet sacn qrc session 2026 518804 | [md](2026/saenes/saenes_externe_sujet-sacn-qrc-session-2026-518804_2026/brut.md) | [md](2026/saenes/saenes_externe_sujet-sacn-qrc-session-2026-518804_2026/guide.md) |
+| 2024 | SAENES | Externe | sujet saenes externe 2024 cas pratique 475980 | [md](2024/saenes/saenes_externe_sujet-saenes-externe-2024-cas-pratique-475980_2024/brut.md) | [md](2024/saenes/saenes_externe_sujet-saenes-externe-2024-cas-pratique-475980_2024/guide.md) |
+| 2024 | SAENES | Externe | sujet saenes externe 2024 qrc 475983 | [md](2024/saenes/saenes_externe_sujet-saenes-externe-2024-qrc-475983_2024/brut.md) | [md](2024/saenes/saenes_externe_sujet-saenes-externe-2024-qrc-475983_2024/guide.md) |
+| 2025 | SAENES | Externe | sujet saenes externe 2025 cas pratique 475974 | [md](2025/saenes/saenes_externe_sujet-saenes-externe-2025-cas-pratique-475974_2025/brut.md) | [md](2025/saenes/saenes_externe_sujet-saenes-externe-2025-cas-pratique-475974_2025/guide.md) |
+| 2025 | SAENES | Externe | sujet saenes externe 2025 qrc 475977 | [md](2025/saenes/saenes_externe_sujet-saenes-externe-2025-qrc-475977_2025/brut.md) | [md](2025/saenes/saenes_externe_sujet-saenes-externe-2025-qrc-475977_2025/guide.md) |
 | 2022 | TCF | Tout public | Expression écrite | [md](2022/tcf/tcf_tout-public_expression-ecrite_2022/brut.md) | [md](2022/tcf/tcf_tout-public_expression-ecrite_2022/guide.md) |
 | 2023 | X-ENS | MP-MPI-PC-PSI | Allemand | [md](2023/x-ens/x-ens_mp-mpi-pc-psi_allemand_2023/brut.md) | [md](2023/x-ens/x-ens_mp-mpi-pc-psi_allemand_2023/guide.md) |
 | 2024 | X-ENS | MP-MPI-PC-PSI | Allemand | [md](2024/x-ens/x-ens_mp-mpi-pc-psi_allemand_2024/brut.md) | [md](2024/x-ens/x-ens_mp-mpi-pc-psi_allemand_2024/guide.md) |
@@ -3857,10 +3981,50 @@
 | 2024 | X-ENS | MP-MPI-PC-PSI | Français | [md](2024/x-ens/x-ens_mp-mpi-pc-psi_francais_2024/brut.md) | [md](2024/x-ens/x-ens_mp-mpi-pc-psi_francais_2024/guide.md) |
 | 2025 | X-ENS | MP-MPI-PC-PSI | Français | [md](2025/x-ens/x-ens_mp-mpi-pc-psi_francais_2025/brut.md) | [md](2025/x-ens/x-ens_mp-mpi-pc-psi_francais_2025/guide.md) |
 | 2026 | X-ENS | MP-MPI-PC-PSI | Français | [md](2026/x-ens/x-ens_mp-mpi-pc-psi_francais_2026/brut.md) | [md](2026/x-ens/x-ens_mp-mpi-pc-psi_francais_2026/guide.md) |
+| 2015 | X-ENS | MP-PC-PSI | Allemand | [md](2015/x-ens/x-ens_mp-pc-psi_allemand_2015/brut.md) | [md](2015/x-ens/x-ens_mp-pc-psi_allemand_2015/guide.md) |
+| 2016 | X-ENS | MP-PC-PSI | Allemand | [md](2016/x-ens/x-ens_mp-pc-psi_allemand_2016/brut.md) | [md](2016/x-ens/x-ens_mp-pc-psi_allemand_2016/guide.md) |
+| 2017 | X-ENS | MP-PC-PSI | Allemand | [md](2017/x-ens/x-ens_mp-pc-psi_allemand_2017/brut.md) | [md](2017/x-ens/x-ens_mp-pc-psi_allemand_2017/guide.md) |
+| 2018 | X-ENS | MP-PC-PSI | Allemand | [md](2018/x-ens/x-ens_mp-pc-psi_allemand_2018/brut.md) | [md](2018/x-ens/x-ens_mp-pc-psi_allemand_2018/guide.md) |
+| 2019 | X-ENS | MP-PC-PSI | Allemand | [md](2019/x-ens/x-ens_mp-pc-psi_allemand_2019/brut.md) | [md](2019/x-ens/x-ens_mp-pc-psi_allemand_2019/guide.md) |
+| 2020 | X-ENS | MP-PC-PSI | Allemand | [md](2020/x-ens/x-ens_mp-pc-psi_allemand_2020/brut.md) | [md](2020/x-ens/x-ens_mp-pc-psi_allemand_2020/guide.md) |
+| 2021 | X-ENS | MP-PC-PSI | Allemand | [md](2021/x-ens/x-ens_mp-pc-psi_allemand_2021/brut.md) | [md](2021/x-ens/x-ens_mp-pc-psi_allemand_2021/guide.md) |
 | 2022 | X-ENS | MP-PC-PSI | Allemand | [md](2022/x-ens/x-ens_mp-pc-psi_allemand_2022/brut.md) | [md](2022/x-ens/x-ens_mp-pc-psi_allemand_2022/guide.md) |
+| 2015 | X-ENS | MP-PC-PSI | Anglais | [md](2015/x-ens/x-ens_mp-pc-psi_anglais_2015/brut.md) | [md](2015/x-ens/x-ens_mp-pc-psi_anglais_2015/guide.md) |
+| 2016 | X-ENS | MP-PC-PSI | Anglais | [md](2016/x-ens/x-ens_mp-pc-psi_anglais_2016/brut.md) | [md](2016/x-ens/x-ens_mp-pc-psi_anglais_2016/guide.md) |
+| 2017 | X-ENS | MP-PC-PSI | Anglais | [md](2017/x-ens/x-ens_mp-pc-psi_anglais_2017/brut.md) | [md](2017/x-ens/x-ens_mp-pc-psi_anglais_2017/guide.md) |
+| 2018 | X-ENS | MP-PC-PSI | Anglais | [md](2018/x-ens/x-ens_mp-pc-psi_anglais_2018/brut.md) | [md](2018/x-ens/x-ens_mp-pc-psi_anglais_2018/guide.md) |
+| 2019 | X-ENS | MP-PC-PSI | Anglais | [md](2019/x-ens/x-ens_mp-pc-psi_anglais_2019/brut.md) | [md](2019/x-ens/x-ens_mp-pc-psi_anglais_2019/guide.md) |
+| 2020 | X-ENS | MP-PC-PSI | Anglais | [md](2020/x-ens/x-ens_mp-pc-psi_anglais_2020/brut.md) | [md](2020/x-ens/x-ens_mp-pc-psi_anglais_2020/guide.md) |
+| 2021 | X-ENS | MP-PC-PSI | Anglais | [md](2021/x-ens/x-ens_mp-pc-psi_anglais_2021/brut.md) | [md](2021/x-ens/x-ens_mp-pc-psi_anglais_2021/guide.md) |
 | 2022 | X-ENS | MP-PC-PSI | Anglais | [md](2022/x-ens/x-ens_mp-pc-psi_anglais_2022/brut.md) | [md](2022/x-ens/x-ens_mp-pc-psi_anglais_2022/guide.md) |
+| 2015 | X-ENS | MP-PC-PSI | Arabe | [md](2015/x-ens/x-ens_mp-pc-psi_arabe_2015/brut.md) | [md](2015/x-ens/x-ens_mp-pc-psi_arabe_2015/guide.md) |
+| 2016 | X-ENS | MP-PC-PSI | Arabe | [md](2016/x-ens/x-ens_mp-pc-psi_arabe_2016/brut.md) | [md](2016/x-ens/x-ens_mp-pc-psi_arabe_2016/guide.md) |
+| 2017 | X-ENS | MP-PC-PSI | Arabe | [md](2017/x-ens/x-ens_mp-pc-psi_arabe_2017/brut.md) | [md](2017/x-ens/x-ens_mp-pc-psi_arabe_2017/guide.md) |
+| 2018 | X-ENS | MP-PC-PSI | Arabe | [md](2018/x-ens/x-ens_mp-pc-psi_arabe_2018/brut.md) | [md](2018/x-ens/x-ens_mp-pc-psi_arabe_2018/guide.md) |
+| 2019 | X-ENS | MP-PC-PSI | Arabe | [md](2019/x-ens/x-ens_mp-pc-psi_arabe_2019/brut.md) | [md](2019/x-ens/x-ens_mp-pc-psi_arabe_2019/guide.md) |
+| 2020 | X-ENS | MP-PC-PSI | Arabe | [md](2020/x-ens/x-ens_mp-pc-psi_arabe_2020/brut.md) | [md](2020/x-ens/x-ens_mp-pc-psi_arabe_2020/guide.md) |
+| 2021 | X-ENS | MP-PC-PSI | Arabe | [md](2021/x-ens/x-ens_mp-pc-psi_arabe_2021/brut.md) | [md](2021/x-ens/x-ens_mp-pc-psi_arabe_2021/guide.md) |
 | 2022 | X-ENS | MP-PC-PSI | Arabe | [md](2022/x-ens/x-ens_mp-pc-psi_arabe_2022/brut.md) | [md](2022/x-ens/x-ens_mp-pc-psi_arabe_2022/guide.md) |
+| 2015 | X-ENS | MP-PC-PSI | Chinois | [md](2015/x-ens/x-ens_mp-pc-psi_chinois_2015/brut.md) | [md](2015/x-ens/x-ens_mp-pc-psi_chinois_2015/guide.md) |
+| 2016 | X-ENS | MP-PC-PSI | Chinois | [md](2016/x-ens/x-ens_mp-pc-psi_chinois_2016/brut.md) | [md](2016/x-ens/x-ens_mp-pc-psi_chinois_2016/guide.md) |
+| 2017 | X-ENS | MP-PC-PSI | Chinois | [md](2017/x-ens/x-ens_mp-pc-psi_chinois_2017/brut.md) | [md](2017/x-ens/x-ens_mp-pc-psi_chinois_2017/guide.md) |
+| 2018 | X-ENS | MP-PC-PSI | Chinois | [md](2018/x-ens/x-ens_mp-pc-psi_chinois_2018/brut.md) | [md](2018/x-ens/x-ens_mp-pc-psi_chinois_2018/guide.md) |
+| 2019 | X-ENS | MP-PC-PSI | Chinois | [md](2019/x-ens/x-ens_mp-pc-psi_chinois_2019/brut.md) | [md](2019/x-ens/x-ens_mp-pc-psi_chinois_2019/guide.md) |
+| 2015 | X-ENS | MP-PC-PSI | Composition française | [md](2015/x-ens/x-ens_mp-pc-psi_composition-francaise_2015/brut.md) | [md](2015/x-ens/x-ens_mp-pc-psi_composition-francaise_2015/guide.md) |
+| 2016 | X-ENS | MP-PC-PSI | Composition française | [md](2016/x-ens/x-ens_mp-pc-psi_composition-francaise_2016/brut.md) | [md](2016/x-ens/x-ens_mp-pc-psi_composition-francaise_2016/guide.md) |
+| 2017 | X-ENS | MP-PC-PSI | Composition française | [md](2017/x-ens/x-ens_mp-pc-psi_composition-francaise_2017/brut.md) | [md](2017/x-ens/x-ens_mp-pc-psi_composition-francaise_2017/guide.md) |
+| 2015 | X-ENS | MP-PC-PSI | Espagnol | [md](2015/x-ens/x-ens_mp-pc-psi_espagnol_2015/brut.md) | [md](2015/x-ens/x-ens_mp-pc-psi_espagnol_2015/guide.md) |
+| 2016 | X-ENS | MP-PC-PSI | Espagnol | [md](2016/x-ens/x-ens_mp-pc-psi_espagnol_2016/brut.md) | [md](2016/x-ens/x-ens_mp-pc-psi_espagnol_2016/guide.md) |
+| 2017 | X-ENS | MP-PC-PSI | Espagnol | [md](2017/x-ens/x-ens_mp-pc-psi_espagnol_2017/brut.md) | [md](2017/x-ens/x-ens_mp-pc-psi_espagnol_2017/guide.md) |
+| 2018 | X-ENS | MP-PC-PSI | Espagnol | [md](2018/x-ens/x-ens_mp-pc-psi_espagnol_2018/brut.md) | [md](2018/x-ens/x-ens_mp-pc-psi_espagnol_2018/guide.md) |
+| 2019 | X-ENS | MP-PC-PSI | Espagnol | [md](2019/x-ens/x-ens_mp-pc-psi_espagnol_2019/brut.md) | [md](2019/x-ens/x-ens_mp-pc-psi_espagnol_2019/guide.md) |
+| 2020 | X-ENS | MP-PC-PSI | Espagnol | [md](2020/x-ens/x-ens_mp-pc-psi_espagnol_2020/brut.md) | [md](2020/x-ens/x-ens_mp-pc-psi_espagnol_2020/guide.md) |
+| 2021 | X-ENS | MP-PC-PSI | Espagnol | [md](2021/x-ens/x-ens_mp-pc-psi_espagnol_2021/brut.md) | [md](2021/x-ens/x-ens_mp-pc-psi_espagnol_2021/guide.md) |
 | 2022 | X-ENS | MP-PC-PSI | Espagnol | [md](2022/x-ens/x-ens_mp-pc-psi_espagnol_2022/brut.md) | [md](2022/x-ens/x-ens_mp-pc-psi_espagnol_2022/guide.md) |
+| 2018 | X-ENS | MP-PC-PSI | Français | [md](2018/x-ens/x-ens_mp-pc-psi_francais_2018/brut.md) | [md](2018/x-ens/x-ens_mp-pc-psi_francais_2018/guide.md) |
+| 2019 | X-ENS | MP-PC-PSI | Français | [md](2019/x-ens/x-ens_mp-pc-psi_francais_2019/brut.md) | [md](2019/x-ens/x-ens_mp-pc-psi_francais_2019/guide.md) |
+| 2020 | X-ENS | MP-PC-PSI | Français | [md](2020/x-ens/x-ens_mp-pc-psi_francais_2020/brut.md) | [md](2020/x-ens/x-ens_mp-pc-psi_francais_2020/guide.md) |
+| 2021 | X-ENS | MP-PC-PSI | Français | [md](2021/x-ens/x-ens_mp-pc-psi_francais_2021/brut.md) | [md](2021/x-ens/x-ens_mp-pc-psi_francais_2021/guide.md) |
 | 2022 | X-ENS | MP-PC-PSI | Français | [md](2022/x-ens/x-ens_mp-pc-psi_francais_2022/brut.md) | [md](2022/x-ens/x-ens_mp-pc-psi_francais_2022/guide.md) |
 | 2017 | X-ENS | MP-PC-PSI | Informatique B | [md](2017/x-ens/x-ens_mp-pc-psi_informatique-b_2017/brut.md) | [md](2017/x-ens/x-ens_mp-pc-psi_informatique-b_2017/guide.md) |
 | 2018 | X-ENS | MP-PC-PSI | Informatique B | [md](2018/x-ens/x-ens_mp-pc-psi_informatique-b_2018/brut.md) | [md](2018/x-ens/x-ens_mp-pc-psi_informatique-b_2018/guide.md) |
@@ -3871,12 +4035,38 @@
 | 2024 | X-ENS | MP-PC-PSI | Informatique B | [md](2024/x-ens/x-ens_mp-pc-psi_informatique-b_2024/brut.md) | [md](2024/x-ens/x-ens_mp-pc-psi_informatique-b_2024/guide.md) |
 | 2025 | X-ENS | MP-PC-PSI | Informatique B | [md](2025/x-ens/x-ens_mp-pc-psi_informatique-b_2025/brut.md) | [md](2025/x-ens/x-ens_mp-pc-psi_informatique-b_2025/guide.md) |
 | 2026 | X-ENS | MP-PC-PSI | Informatique B | [md](2026/x-ens/x-ens_mp-pc-psi_informatique-b_2026/brut.md) | [md](2026/x-ens/x-ens_mp-pc-psi_informatique-b_2026/guide.md) |
+| 2011 | X-ENS | MP-PC | Allemand | [md](2011/x-ens/x-ens_mp-pc_allemand_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_allemand_2011/guide.md) |
+| 2012 | X-ENS | MP-PC | Allemand | [md](2012/x-ens/x-ens_mp-pc_allemand_2012/brut.md) | [md](2012/x-ens/x-ens_mp-pc_allemand_2012/guide.md) |
+| 2013 | X-ENS | MP-PC | Allemand | [md](2013/x-ens/x-ens_mp-pc_allemand_2013/brut.md) | [md](2013/x-ens/x-ens_mp-pc_allemand_2013/guide.md) |
+| 2014 | X-ENS | MP-PC | Allemand | [md](2014/x-ens/x-ens_mp-pc_allemand_2014/brut.md) | [md](2014/x-ens/x-ens_mp-pc_allemand_2014/guide.md) |
+| 2011 | X-ENS | MP-PC | Anglais | [md](2011/x-ens/x-ens_mp-pc_anglais_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_anglais_2011/guide.md) |
+| 2012 | X-ENS | MP-PC | Anglais | [md](2012/x-ens/x-ens_mp-pc_anglais_2012/brut.md) | [md](2012/x-ens/x-ens_mp-pc_anglais_2012/guide.md) |
+| 2013 | X-ENS | MP-PC | Anglais | [md](2013/x-ens/x-ens_mp-pc_anglais_2013/brut.md) | [md](2013/x-ens/x-ens_mp-pc_anglais_2013/guide.md) |
+| 2014 | X-ENS | MP-PC | Anglais | [md](2014/x-ens/x-ens_mp-pc_anglais_2014/brut.md) | [md](2014/x-ens/x-ens_mp-pc_anglais_2014/guide.md) |
+| 2011 | X-ENS | MP-PC | Arabe | [md](2011/x-ens/x-ens_mp-pc_arabe_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_arabe_2011/guide.md) |
+| 2012 | X-ENS | MP-PC | Arabe | [md](2012/x-ens/x-ens_mp-pc_arabe_2012/brut.md) | [md](2012/x-ens/x-ens_mp-pc_arabe_2012/guide.md) |
+| 2013 | X-ENS | MP-PC | Arabe | [md](2013/x-ens/x-ens_mp-pc_arabe_2013/brut.md) | [md](2013/x-ens/x-ens_mp-pc_arabe_2013/guide.md) |
+| 2014 | X-ENS | MP-PC | Arabe | [md](2014/x-ens/x-ens_mp-pc_arabe_2014/brut.md) | [md](2014/x-ens/x-ens_mp-pc_arabe_2014/guide.md) |
+| 2012 | X-ENS | MP-PC | Chinois | [md](2012/x-ens/x-ens_mp-pc_chinois_2012/brut.md) | [md](2012/x-ens/x-ens_mp-pc_chinois_2012/guide.md) |
+| 2013 | X-ENS | MP-PC | Chinois | [md](2013/x-ens/x-ens_mp-pc_chinois_2013/brut.md) | [md](2013/x-ens/x-ens_mp-pc_chinois_2013/guide.md) |
+| 2014 | X-ENS | MP-PC | Chinois | [md](2014/x-ens/x-ens_mp-pc_chinois_2014/brut.md) | [md](2014/x-ens/x-ens_mp-pc_chinois_2014/guide.md) |
+| 2011 | X-ENS | MP-PC | Composition française | [md](2011/x-ens/x-ens_mp-pc_composition-francaise_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_composition-francaise_2011/guide.md) |
+| 2012 | X-ENS | MP-PC | Composition française | [md](2012/x-ens/x-ens_mp-pc_composition-francaise_2012/brut.md) | [md](2012/x-ens/x-ens_mp-pc_composition-francaise_2012/guide.md) |
+| 2013 | X-ENS | MP-PC | Composition française | [md](2013/x-ens/x-ens_mp-pc_composition-francaise_2013/brut.md) | [md](2013/x-ens/x-ens_mp-pc_composition-francaise_2013/guide.md) |
+| 2014 | X-ENS | MP-PC | Composition française | [md](2014/x-ens/x-ens_mp-pc_composition-francaise_2014/brut.md) | [md](2014/x-ens/x-ens_mp-pc_composition-francaise_2014/guide.md) |
+| 2011 | X-ENS | MP-PC | Espagnol | [md](2011/x-ens/x-ens_mp-pc_espagnol_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_espagnol_2011/guide.md) |
+| 2012 | X-ENS | MP-PC | Espagnol | [md](2012/x-ens/x-ens_mp-pc_espagnol_2012/brut.md) | [md](2012/x-ens/x-ens_mp-pc_espagnol_2012/guide.md) |
+| 2013 | X-ENS | MP-PC | Espagnol | [md](2013/x-ens/x-ens_mp-pc_espagnol_2013/brut.md) | [md](2013/x-ens/x-ens_mp-pc_espagnol_2013/guide.md) |
+| 2014 | X-ENS | MP-PC | Espagnol | [md](2014/x-ens/x-ens_mp-pc_espagnol_2014/brut.md) | [md](2014/x-ens/x-ens_mp-pc_espagnol_2014/guide.md) |
 | 2011 | X-ENS | MP-PC | Informatique B | [md](2011/x-ens/x-ens_mp-pc_informatique-b_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_informatique-b_2011/guide.md) |
 | 2012 | X-ENS | MP-PC | Informatique B | [md](2012/x-ens/x-ens_mp-pc_informatique-b_2012/brut.md) | [md](2012/x-ens/x-ens_mp-pc_informatique-b_2012/guide.md) |
 | 2013 | X-ENS | MP-PC | Informatique B | [md](2013/x-ens/x-ens_mp-pc_informatique-b_2013/brut.md) | [md](2013/x-ens/x-ens_mp-pc_informatique-b_2013/guide.md) |
 | 2014 | X-ENS | MP-PC | Informatique B | [md](2014/x-ens/x-ens_mp-pc_informatique-b_2014/brut.md) | [md](2014/x-ens/x-ens_mp-pc_informatique-b_2014/guide.md) |
 | 2015 | X-ENS | MP-PC | Informatique B | [md](2015/x-ens/x-ens_mp-pc_informatique-b_2015/brut.md) | [md](2015/x-ens/x-ens_mp-pc_informatique-b_2015/guide.md) |
 | 2016 | X-ENS | MP-PC | Informatique B | [md](2016/x-ens/x-ens_mp-pc_informatique-b_2016/brut.md) | [md](2016/x-ens/x-ens_mp-pc_informatique-b_2016/guide.md) |
+| 2011 | X-ENS | MP-PC | Italien | [md](2011/x-ens/x-ens_mp-pc_italien_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_italien_2011/guide.md) |
+| 2011 | X-ENS | MP-PC | Portugais | [md](2011/x-ens/x-ens_mp-pc_portugais_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_portugais_2011/guide.md) |
+| 2011 | X-ENS | MP-PC | Russe | [md](2011/x-ens/x-ens_mp-pc_russe_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_russe_2011/guide.md) |
 | 2011 | X-ENS | MP | Informatique A | [md](2011/x-ens/x-ens_mp_informatique-a_2011/brut.md) | [md](2011/x-ens/x-ens_mp_informatique-a_2011/guide.md) |
 | 2012 | X-ENS | MP | Informatique A | [md](2012/x-ens/x-ens_mp_informatique-a_2012/brut.md) | [md](2012/x-ens/x-ens_mp_informatique-a_2012/guide.md) |
 | 2013 | X-ENS | MP | Informatique A | [md](2013/x-ens/x-ens_mp_informatique-a_2013/brut.md) | [md](2013/x-ens/x-ens_mp_informatique-a_2013/guide.md) |
@@ -3918,6 +4108,7 @@
 | 2026 | X-ENS | MPI | Informatique C | [md](2026/x-ens/x-ens_mpi_informatique-c_2026/brut.md) | [md](2026/x-ens/x-ens_mpi_informatique-c_2026/guide.md) |
 | 2025 | X-ENS | MPI | Physique MPI | [md](2025/x-ens/x-ens_mpi_physique-mpi_2025/brut.md) | [md](2025/x-ens/x-ens_mpi_physique-mpi_2025/guide.md) |
 | 2026 | X-ENS | MPI | Physique MPI | [md](2026/x-ens/x-ens_mpi_physique-mpi_2026/brut.md) | [md](2026/x-ens/x-ens_mpi_physique-mpi_2026/guide.md) |
+| 2014 | X-ENS | PC | Chimie A | [md](2014/x-ens/x-ens_pc_chimie-a_2014/brut.md) | [md](2014/x-ens/x-ens_pc_chimie-a_2014/guide.md) |
 | 2015 | X-ENS | PC | Chimie A | [md](2015/x-ens/x-ens_pc_chimie-a_2015/brut.md) | [md](2015/x-ens/x-ens_pc_chimie-a_2015/guide.md) |
 | 2016 | X-ENS | PC | Chimie A | [md](2016/x-ens/x-ens_pc_chimie-a_2016/brut.md) | [md](2016/x-ens/x-ens_pc_chimie-a_2016/guide.md) |
 | 2017 | X-ENS | PC | Chimie A | [md](2017/x-ens/x-ens_pc_chimie-a_2017/brut.md) | [md](2017/x-ens/x-ens_pc_chimie-a_2017/guide.md) |
@@ -3930,8 +4121,12 @@
 | 2024 | X-ENS | PC | Chimie A | [md](2024/x-ens/x-ens_pc_chimie-a_2024/brut.md) | [md](2024/x-ens/x-ens_pc_chimie-a_2024/guide.md) |
 | 2025 | X-ENS | PC | Chimie A | [md](2025/x-ens/x-ens_pc_chimie-a_2025/brut.md) | [md](2025/x-ens/x-ens_pc_chimie-a_2025/guide.md) |
 | 2026 | X-ENS | PC | Chimie A | [md](2026/x-ens/x-ens_pc_chimie-a_2026/brut.md) | [md](2026/x-ens/x-ens_pc_chimie-a_2026/guide.md) |
+| 2012 | X-ENS | PC | Chimie | [md](2012/x-ens/x-ens_pc_chimie_2012/brut.md) | [md](2012/x-ens/x-ens_pc_chimie_2012/guide.md) |
+| 2013 | X-ENS | PC | Chimie | [md](2013/x-ens/x-ens_pc_chimie_2013/brut.md) | [md](2013/x-ens/x-ens_pc_chimie_2013/guide.md) |
 | 2011 | X-ENS | PC | Mathématiques | [md](2011/x-ens/x-ens_pc_mathematiques_2011/brut.md) | [md](2011/x-ens/x-ens_pc_mathematiques_2011/guide.md) |
+| 2012 | X-ENS | PC | Mathématiques | [md](2012/x-ens/x-ens_pc_mathematiques_2012/brut.md) | [md](2012/x-ens/x-ens_pc_mathematiques_2012/guide.md) |
 | 2013 | X-ENS | PC | Mathématiques | [md](2013/x-ens/x-ens_pc_mathematiques_2013/brut.md) | [md](2013/x-ens/x-ens_pc_mathematiques_2013/guide.md) |
+| 2014 | X-ENS | PC | Mathématiques | [md](2014/x-ens/x-ens_pc_mathematiques_2014/brut.md) | [md](2014/x-ens/x-ens_pc_mathematiques_2014/guide.md) |
 | 2015 | X-ENS | PC | Maths PC | [md](2015/x-ens/x-ens_pc_maths-pc_2015/brut.md) | [md](2015/x-ens/x-ens_pc_maths-pc_2015/guide.md) |
 | 2016 | X-ENS | PC | Maths PC | [md](2016/x-ens/x-ens_pc_maths-pc_2016/brut.md) | [md](2016/x-ens/x-ens_pc_maths-pc_2016/guide.md) |
 | 2017 | X-ENS | PC | Maths PC | [md](2017/x-ens/x-ens_pc_maths-pc_2017/brut.md) | [md](2017/x-ens/x-ens_pc_maths-pc_2017/guide.md) |
@@ -3944,12 +4139,26 @@
 | 2024 | X-ENS | PC | Maths PC | [md](2024/x-ens/x-ens_pc_maths-pc_2024/brut.md) | [md](2024/x-ens/x-ens_pc_maths-pc_2024/guide.md) |
 | 2025 | X-ENS | PC | Maths PC | [md](2025/x-ens/x-ens_pc_maths-pc_2025/brut.md) | [md](2025/x-ens/x-ens_pc_maths-pc_2025/guide.md) |
 | 2026 | X-ENS | PC | Maths PC | [md](2026/x-ens/x-ens_pc_maths-pc_2026/brut.md) | [md](2026/x-ens/x-ens_pc_maths-pc_2026/guide.md) |
+| 2011 | X-ENS | PC | Physique B | [md](2011/x-ens/x-ens_pc_physique-b_2011/brut.md) | [md](2011/x-ens/x-ens_pc_physique-b_2011/guide.md) |
+| 2012 | X-ENS | PC | Physique B | [md](2012/x-ens/x-ens_pc_physique-b_2012/brut.md) | [md](2012/x-ens/x-ens_pc_physique-b_2012/guide.md) |
+| 2013 | X-ENS | PC | Physique B | [md](2013/x-ens/x-ens_pc_physique-b_2013/brut.md) | [md](2013/x-ens/x-ens_pc_physique-b_2013/guide.md) |
+| 2014 | X-ENS | PC | Physique B | [md](2014/x-ens/x-ens_pc_physique-b_2014/brut.md) | [md](2014/x-ens/x-ens_pc_physique-b_2014/guide.md) |
+| 2015 | X-ENS | PC | Physique B | [md](2015/x-ens/x-ens_pc_physique-b_2015/brut.md) | [md](2015/x-ens/x-ens_pc_physique-b_2015/guide.md) |
+| 2016 | X-ENS | PC | Physique B | [md](2016/x-ens/x-ens_pc_physique-b_2016/brut.md) | [md](2016/x-ens/x-ens_pc_physique-b_2016/guide.md) |
+| 2017 | X-ENS | PC | Physique B | [md](2017/x-ens/x-ens_pc_physique-b_2017/brut.md) | [md](2017/x-ens/x-ens_pc_physique-b_2017/guide.md) |
+| 2018 | X-ENS | PC | Physique B | [md](2018/x-ens/x-ens_pc_physique-b_2018/brut.md) | [md](2018/x-ens/x-ens_pc_physique-b_2018/guide.md) |
+| 2019 | X-ENS | PC | Physique B | [md](2019/x-ens/x-ens_pc_physique-b_2019/brut.md) | [md](2019/x-ens/x-ens_pc_physique-b_2019/guide.md) |
+| 2021 | X-ENS | PC | Physique B | [md](2021/x-ens/x-ens_pc_physique-b_2021/brut.md) | [md](2021/x-ens/x-ens_pc_physique-b_2021/guide.md) |
+| 2022 | X-ENS | PC | Physique B | [md](2022/x-ens/x-ens_pc_physique-b_2022/brut.md) | [md](2022/x-ens/x-ens_pc_physique-b_2022/guide.md) |
 | 2023 | X-ENS | PC | Physique B | [md](2023/x-ens/x-ens_pc_physique-b_2023/brut.md) | [md](2023/x-ens/x-ens_pc_physique-b_2023/guide.md) |
 | 2024 | X-ENS | PC | Physique B | [md](2024/x-ens/x-ens_pc_physique-b_2024/brut.md) | [md](2024/x-ens/x-ens_pc_physique-b_2024/guide.md) |
 | 2025 | X-ENS | PC | Physique B | [md](2025/x-ens/x-ens_pc_physique-b_2025/brut.md) | [md](2025/x-ens/x-ens_pc_physique-b_2025/guide.md) |
 | 2026 | X-ENS | PC | Physique B | [md](2026/x-ens/x-ens_pc_physique-b_2026/brut.md) | [md](2026/x-ens/x-ens_pc_physique-b_2026/guide.md) |
 | 2015 | X-ENS | PSI-PT | Informatique | [md](2015/x-ens/x-ens_psi-pt_informatique_2015/brut.md) | [md](2015/x-ens/x-ens_psi-pt_informatique_2015/guide.md) |
 | 2016 | X-ENS | PSI-PT | Informatique | [md](2016/x-ens/x-ens_psi-pt_informatique_2016/brut.md) | [md](2016/x-ens/x-ens_psi-pt_informatique_2016/guide.md) |
+| 1997 | X-ENS | PSI | Maths PSI | [md](1997/x-ens/x-ens_psi_maths-psi_1997/brut.md) | [md](1997/x-ens/x-ens_psi_maths-psi_1997/guide.md) |
+| 1998 | X-ENS | PSI | Maths PSI | [md](1998/x-ens/x-ens_psi_maths-psi_1998/brut.md) | [md](1998/x-ens/x-ens_psi_maths-psi_1998/guide.md) |
+| 1999 | X-ENS | PSI | Maths PSI | [md](1999/x-ens/x-ens_psi_maths-psi_1999/brut.md) | [md](1999/x-ens/x-ens_psi_maths-psi_1999/guide.md) |
 | 2015 | X-ENS | PSI | Maths PSI | [md](2015/x-ens/x-ens_psi_maths-psi_2015/brut.md) | [md](2015/x-ens/x-ens_psi_maths-psi_2015/guide.md) |
 | 2016 | X-ENS | PSI | Maths PSI | [md](2016/x-ens/x-ens_psi_maths-psi_2016/brut.md) | [md](2016/x-ens/x-ens_psi_maths-psi_2016/guide.md) |
 | 2017 | X-ENS | PSI | Maths PSI | [md](2017/x-ens/x-ens_psi_maths-psi_2017/brut.md) | [md](2017/x-ens/x-ens_psi_maths-psi_2017/guide.md) |
@@ -3962,6 +4171,7 @@
 | 2024 | X-ENS | PSI | Maths PSI | [md](2024/x-ens/x-ens_psi_maths-psi_2024/brut.md) | [md](2024/x-ens/x-ens_psi_maths-psi_2024/guide.md) |
 | 2025 | X-ENS | PSI | Maths PSI | [md](2025/x-ens/x-ens_psi_maths-psi_2025/brut.md) | [md](2025/x-ens/x-ens_psi_maths-psi_2025/guide.md) |
 | 2026 | X-ENS | PSI | Maths PSI | [md](2026/x-ens/x-ens_psi_maths-psi_2026/brut.md) | [md](2026/x-ens/x-ens_psi_maths-psi_2026/guide.md) |
+| 2009 | X-ENS | PSI | Modélisation | [md](2009/x-ens/x-ens_psi_modelisation_2009/brut.md) | [md](2009/x-ens/x-ens_psi_modelisation_2009/guide.md) |
 | 2010 | X-ENS | PSI | Modélisation | [md](2010/x-ens/x-ens_psi_modelisation_2010/brut.md) | [md](2010/x-ens/x-ens_psi_modelisation_2010/guide.md) |
 | 2011 | X-ENS | PSI | Modélisation | [md](2011/x-ens/x-ens_psi_modelisation_2011/brut.md) | [md](2011/x-ens/x-ens_psi_modelisation_2011/guide.md) |
 | 2012 | X-ENS | PSI | Modélisation | [md](2012/x-ens/x-ens_psi_modelisation_2012/brut.md) | [md](2012/x-ens/x-ens_psi_modelisation_2012/guide.md) |
@@ -3979,6 +4189,13 @@
 | 2024 | X-ENS | PSI | Modélisation | [md](2024/x-ens/x-ens_psi_modelisation_2024/brut.md) | [md](2024/x-ens/x-ens_psi_modelisation_2024/guide.md) |
 | 2025 | X-ENS | PSI | Modélisation | [md](2025/x-ens/x-ens_psi_modelisation_2025/brut.md) | [md](2025/x-ens/x-ens_psi_modelisation_2025/guide.md) |
 | 2026 | X-ENS | PSI | Modélisation | [md](2026/x-ens/x-ens_psi_modelisation_2026/brut.md) | [md](2026/x-ens/x-ens_psi_modelisation_2026/guide.md) |
+| 2015 | X-ENS | PSI | Physique PSI | [md](2015/x-ens/x-ens_psi_physique-psi_2015/brut.md) | [md](2015/x-ens/x-ens_psi_physique-psi_2015/guide.md) |
+| 2016 | X-ENS | PSI | Physique PSI | [md](2016/x-ens/x-ens_psi_physique-psi_2016/brut.md) | [md](2016/x-ens/x-ens_psi_physique-psi_2016/guide.md) |
+| 2017 | X-ENS | PSI | Physique PSI | [md](2017/x-ens/x-ens_psi_physique-psi_2017/brut.md) | [md](2017/x-ens/x-ens_psi_physique-psi_2017/guide.md) |
+| 2018 | X-ENS | PSI | Physique PSI | [md](2018/x-ens/x-ens_psi_physique-psi_2018/brut.md) | [md](2018/x-ens/x-ens_psi_physique-psi_2018/guide.md) |
+| 2019 | X-ENS | PSI | Physique PSI | [md](2019/x-ens/x-ens_psi_physique-psi_2019/brut.md) | [md](2019/x-ens/x-ens_psi_physique-psi_2019/guide.md) |
+| 2020 | X-ENS | PSI | Physique PSI | [md](2020/x-ens/x-ens_psi_physique-psi_2020/brut.md) | [md](2020/x-ens/x-ens_psi_physique-psi_2020/guide.md) |
+| 2022 | X-ENS | PSI | Physique PSI | [md](2022/x-ens/x-ens_psi_physique-psi_2022/brut.md) | [md](2022/x-ens/x-ens_psi_physique-psi_2022/guide.md) |
 | 2023 | X-ENS | PSI | Physique PSI | [md](2023/x-ens/x-ens_psi_physique-psi_2023/brut.md) | [md](2023/x-ens/x-ens_psi_physique-psi_2023/guide.md) |
 | 2024 | X-ENS | PSI | Physique PSI | [md](2024/x-ens/x-ens_psi_physique-psi_2024/brut.md) | [md](2024/x-ens/x-ens_psi_physique-psi_2024/guide.md) |
 | 2025 | X-ENS | PSI | Physique PSI | [md](2025/x-ens/x-ens_psi_physique-psi_2025/brut.md) | [md](2025/x-ens/x-ens_psi_physique-psi_2025/guide.md) |
@@ -4071,6 +4288,59 @@
 | 2023 | X | FUI-FF 2 | Physique | [md](2023/x/x_fui-ff-2_physique_2023/brut.md) | [md](2023/x/x_fui-ff-2_physique_2023/guide.md) |
 | 2024 | X | FUI-FF 2 | Physique | [md](2024/x/x_fui-ff-2_physique_2024/brut.md) | [md](2024/x/x_fui-ff-2_physique_2024/guide.md) |
 | 2025 | X | FUI-FF 2 | Physique | [md](2025/x/x_fui-ff-2_physique_2025/brut.md) | [md](2025/x/x_fui-ff-2_physique_2025/guide.md) |
+| 1987 | X | M prime-P prime | Deuxième composition de mathématiques | [md](1987/x/x_m-prime-p-prime_deuxieme-composition-de-mathematiques_1987/brut.md) | [md](1987/x/x_m-prime-p-prime_deuxieme-composition-de-mathematiques_1987/guide.md) |
+| 1990 | X | M prime-P prime | Deuxième composition de mathématiques | [md](1990/x/x_m-prime-p-prime_deuxieme-composition-de-mathematiques_1990/brut.md) | [md](1990/x/x_m-prime-p-prime_deuxieme-composition-de-mathematiques_1990/guide.md) |
+| 1989 | X | M prime-P prime | Première composition de mathématiques | [md](1989/x/x_m-prime-p-prime_premiere-composition-de-mathematiques_1989/brut.md) | [md](1989/x/x_m-prime-p-prime_premiere-composition-de-mathematiques_1989/guide.md) |
+| 1985 | X | M prime | Deuxième composition de mathématiques | [md](1985/x/x_m-prime_deuxieme-composition-de-mathematiques_1985/brut.md) | [md](1985/x/x_m-prime_deuxieme-composition-de-mathematiques_1985/guide.md) |
+| 1986 | X | M prime | Deuxième composition de mathématiques | [md](1986/x/x_m-prime_deuxieme-composition-de-mathematiques_1986/brut.md) | [md](1986/x/x_m-prime_deuxieme-composition-de-mathematiques_1986/guide.md) |
+| 1988 | X | M prime | Deuxième composition de mathématiques | [md](1988/x/x_m-prime_deuxieme-composition-de-mathematiques_1988/brut.md) | [md](1988/x/x_m-prime_deuxieme-composition-de-mathematiques_1988/guide.md) |
+| 1989 | X | M prime | Deuxième composition de mathématiques | [md](1989/x/x_m-prime_deuxieme-composition-de-mathematiques_1989/brut.md) | [md](1989/x/x_m-prime_deuxieme-composition-de-mathematiques_1989/guide.md) |
+| 1991 | X | M prime | Deuxième composition de mathématiques | [md](1991/x/x_m-prime_deuxieme-composition-de-mathematiques_1991/brut.md) | [md](1991/x/x_m-prime_deuxieme-composition-de-mathematiques_1991/guide.md) |
+| 1992 | X | M prime | Deuxième composition de mathématiques | [md](1992/x/x_m-prime_deuxieme-composition-de-mathematiques_1992/brut.md) | [md](1992/x/x_m-prime_deuxieme-composition-de-mathematiques_1992/guide.md) |
+| 1993 | X | M prime | Deuxième composition de mathématiques | [md](1993/x/x_m-prime_deuxieme-composition-de-mathematiques_1993/brut.md) | [md](1993/x/x_m-prime_deuxieme-composition-de-mathematiques_1993/guide.md) |
+| 1994 | X | M prime | Deuxième composition de mathématiques | [md](1994/x/x_m-prime_deuxieme-composition-de-mathematiques_1994/brut.md) | [md](1994/x/x_m-prime_deuxieme-composition-de-mathematiques_1994/guide.md) |
+| 1995 | X | M prime | Deuxième composition de mathématiques | [md](1995/x/x_m-prime_deuxieme-composition-de-mathematiques_1995/brut.md) | [md](1995/x/x_m-prime_deuxieme-composition-de-mathematiques_1995/guide.md) |
+| 1996 | X | M prime | Deuxième composition de mathématiques | [md](1996/x/x_m-prime_deuxieme-composition-de-mathematiques_1996/brut.md) | [md](1996/x/x_m-prime_deuxieme-composition-de-mathematiques_1996/guide.md) |
+| 1985 | X | M prime | Première composition de mathématiques | [md](1985/x/x_m-prime_premiere-composition-de-mathematiques_1985/brut.md) | [md](1985/x/x_m-prime_premiere-composition-de-mathematiques_1985/guide.md) |
+| 1986 | X | M prime | Première composition de mathématiques | [md](1986/x/x_m-prime_premiere-composition-de-mathematiques_1986/brut.md) | [md](1986/x/x_m-prime_premiere-composition-de-mathematiques_1986/guide.md) |
+| 1987 | X | M prime | Première composition de mathématiques | [md](1987/x/x_m-prime_premiere-composition-de-mathematiques_1987/brut.md) | [md](1987/x/x_m-prime_premiere-composition-de-mathematiques_1987/guide.md) |
+| 1988 | X | M prime | Première composition de mathématiques | [md](1988/x/x_m-prime_premiere-composition-de-mathematiques_1988/brut.md) | [md](1988/x/x_m-prime_premiere-composition-de-mathematiques_1988/guide.md) |
+| 1990 | X | M prime | Première composition de mathématiques | [md](1990/x/x_m-prime_premiere-composition-de-mathematiques_1990/brut.md) | [md](1990/x/x_m-prime_premiere-composition-de-mathematiques_1990/guide.md) |
+| 1991 | X | M prime | Première composition de mathématiques | [md](1991/x/x_m-prime_premiere-composition-de-mathematiques_1991/brut.md) | [md](1991/x/x_m-prime_premiere-composition-de-mathematiques_1991/guide.md) |
+| 1992 | X | M prime | Première composition de mathématiques | [md](1992/x/x_m-prime_premiere-composition-de-mathematiques_1992/brut.md) | [md](1992/x/x_m-prime_premiere-composition-de-mathematiques_1992/guide.md) |
+| 1993 | X | M prime | Première composition de mathématiques | [md](1993/x/x_m-prime_premiere-composition-de-mathematiques_1993/brut.md) | [md](1993/x/x_m-prime_premiere-composition-de-mathematiques_1993/guide.md) |
+| 1994 | X | M prime | Première composition de mathématiques | [md](1994/x/x_m-prime_premiere-composition-de-mathematiques_1994/brut.md) | [md](1994/x/x_m-prime_premiere-composition-de-mathematiques_1994/guide.md) |
+| 1995 | X | M prime | Première composition de mathématiques | [md](1995/x/x_m-prime_premiere-composition-de-mathematiques_1995/brut.md) | [md](1995/x/x_m-prime_premiere-composition-de-mathematiques_1995/guide.md) |
+| 1996 | X | M prime | Première composition de mathématiques | [md](1996/x/x_m-prime_premiere-composition-de-mathematiques_1996/brut.md) | [md](1996/x/x_m-prime_premiere-composition-de-mathematiques_1996/guide.md) |
+| 2008 | X | MP-PC | Allemand | [md](2008/x/x_mp-pc_allemand_2008/brut.md) | [md](2008/x/x_mp-pc_allemand_2008/guide.md) |
+| 2009 | X | MP-PC | Allemand | [md](2009/x/x_mp-pc_allemand_2009/brut.md) | [md](2009/x/x_mp-pc_allemand_2009/guide.md) |
+| 2010 | X | MP-PC | Allemand | [md](2010/x/x_mp-pc_allemand_2010/brut.md) | [md](2010/x/x_mp-pc_allemand_2010/guide.md) |
+| 2008 | X | MP-PC | Anglais | [md](2008/x/x_mp-pc_anglais_2008/brut.md) | [md](2008/x/x_mp-pc_anglais_2008/guide.md) |
+| 2009 | X | MP-PC | Anglais | [md](2009/x/x_mp-pc_anglais_2009/brut.md) | [md](2009/x/x_mp-pc_anglais_2009/guide.md) |
+| 2010 | X | MP-PC | Anglais | [md](2010/x/x_mp-pc_anglais_2010/brut.md) | [md](2010/x/x_mp-pc_anglais_2010/guide.md) |
+| 2008 | X | MP-PC | Arabe | [md](2008/x/x_mp-pc_arabe_2008/brut.md) | [md](2008/x/x_mp-pc_arabe_2008/guide.md) |
+| 2009 | X | MP-PC | Arabe | [md](2009/x/x_mp-pc_arabe_2009/brut.md) | [md](2009/x/x_mp-pc_arabe_2009/guide.md) |
+| 2010 | X | MP-PC | Arabe | [md](2010/x/x_mp-pc_arabe_2010/brut.md) | [md](2010/x/x_mp-pc_arabe_2010/guide.md) |
+| 2008 | X | MP-PC | Espagnol | [md](2008/x/x_mp-pc_espagnol_2008/brut.md) | [md](2008/x/x_mp-pc_espagnol_2008/guide.md) |
+| 2009 | X | MP-PC | Espagnol | [md](2009/x/x_mp-pc_espagnol_2009/brut.md) | [md](2009/x/x_mp-pc_espagnol_2009/guide.md) |
+| 2010 | X | MP-PC | Espagnol | [md](2010/x/x_mp-pc_espagnol_2010/brut.md) | [md](2010/x/x_mp-pc_espagnol_2010/guide.md) |
+| 2008 | X | MP-PC | Français | [md](2008/x/x_mp-pc_francais_2008/brut.md) | [md](2008/x/x_mp-pc_francais_2008/guide.md) |
+| 2009 | X | MP-PC | Français | [md](2009/x/x_mp-pc_francais_2009/brut.md) | [md](2009/x/x_mp-pc_francais_2009/guide.md) |
+| 2010 | X | MP-PC | Français | [md](2010/x/x_mp-pc_francais_2010/brut.md) | [md](2010/x/x_mp-pc_francais_2010/guide.md) |
+| 2008 | X | MP-PC | Italien | [md](2008/x/x_mp-pc_italien_2008/brut.md) | [md](2008/x/x_mp-pc_italien_2008/guide.md) |
+| 2009 | X | MP-PC | Italien | [md](2009/x/x_mp-pc_italien_2009/brut.md) | [md](2009/x/x_mp-pc_italien_2009/guide.md) |
+| 2010 | X | MP-PC | Italien | [md](2010/x/x_mp-pc_italien_2010/brut.md) | [md](2010/x/x_mp-pc_italien_2010/guide.md) |
+| 2008 | X | MP-PC | Portugais | [md](2008/x/x_mp-pc_portugais_2008/brut.md) | [md](2008/x/x_mp-pc_portugais_2008/guide.md) |
+| 2009 | X | MP-PC | Portugais | [md](2009/x/x_mp-pc_portugais_2009/brut.md) | [md](2009/x/x_mp-pc_portugais_2009/guide.md) |
+| 2010 | X | MP-PC | Portugais | [md](2010/x/x_mp-pc_portugais_2010/brut.md) | [md](2010/x/x_mp-pc_portugais_2010/guide.md) |
+| 2008 | X | MP-PC | Russe | [md](2008/x/x_mp-pc_russe_2008/brut.md) | [md](2008/x/x_mp-pc_russe_2008/guide.md) |
+| 2009 | X | MP-PC | Russe | [md](2009/x/x_mp-pc_russe_2009/brut.md) | [md](2009/x/x_mp-pc_russe_2009/guide.md) |
+| 2010 | X | MP-PC | Russe | [md](2010/x/x_mp-pc_russe_2010/brut.md) | [md](2010/x/x_mp-pc_russe_2010/guide.md) |
+| 2010 | X | MP | Composition de physique et sciences de l’ingénieur | [md](2010/x/x_mp_composition-de-physique-et-sciences-de-lingenieur_2010/brut.md) | [md](2010/x/x_mp_composition-de-physique-et-sciences-de-lingenieur_2010/guide.md) |
+| 2010 | X | MP | Composition de physique | [md](2010/x/x_mp_composition-de-physique_2010/brut.md) | [md](2010/x/x_mp_composition-de-physique_2010/guide.md) |
+| 1997 | X | MP | Deuxième composition de mathématiques | [md](1997/x/x_mp_deuxieme-composition-de-mathematiques_1997/brut.md) | [md](1997/x/x_mp_deuxieme-composition-de-mathematiques_1997/guide.md) |
+| 1998 | X | MP | Deuxième composition de mathématiques | [md](1998/x/x_mp_deuxieme-composition-de-mathematiques_1998/brut.md) | [md](1998/x/x_mp_deuxieme-composition-de-mathematiques_1998/guide.md) |
+| 1999 | X | MP | Deuxième composition de mathématiques | [md](1999/x/x_mp_deuxieme-composition-de-mathematiques_1999/brut.md) | [md](1999/x/x_mp_deuxieme-composition-de-mathematiques_1999/guide.md) |
 | 2000 | X | MP | Deuxième composition de mathématiques | [md](2000/x/x_mp_deuxieme-composition-de-mathematiques_2000/brut.md) | [md](2000/x/x_mp_deuxieme-composition-de-mathematiques_2000/guide.md) |
 | 2001 | X | MP | Deuxième composition de mathématiques | [md](2001/x/x_mp_deuxieme-composition-de-mathematiques_2001/brut.md) | [md](2001/x/x_mp_deuxieme-composition-de-mathematiques_2001/guide.md) |
 | 2002 | X | MP | Deuxième composition de mathématiques | [md](2002/x/x_mp_deuxieme-composition-de-mathematiques_2002/brut.md) | [md](2002/x/x_mp_deuxieme-composition-de-mathematiques_2002/guide.md) |
@@ -4086,6 +4356,16 @@
 | 1998 | X | MP | Informatique (option) | [md](1998/x/x_mp_informatique-option_1998/brut.md) | [md](1998/x/x_mp_informatique-option_1998/guide.md) |
 | 1999 | X | MP | Informatique (option) | [md](1999/x/x_mp_informatique-option_1999/brut.md) | [md](1999/x/x_mp_informatique-option_1999/guide.md) |
 | 2000 | X | MP | Informatique (option) | [md](2000/x/x_mp_informatique-option_2000/brut.md) | [md](2000/x/x_mp_informatique-option_2000/guide.md) |
+| 2001 | X | MP | Informatique (option) | [md](2001/x/x_mp_informatique-option_2001/brut.md) | [md](2001/x/x_mp_informatique-option_2001/guide.md) |
+| 2002 | X | MP | Informatique (option) | [md](2002/x/x_mp_informatique-option_2002/brut.md) | [md](2002/x/x_mp_informatique-option_2002/guide.md) |
+| 2003 | X | MP | Informatique (option) | [md](2003/x/x_mp_informatique-option_2003/brut.md) | [md](2003/x/x_mp_informatique-option_2003/guide.md) |
+| 2004 | X | MP | Informatique (option) | [md](2004/x/x_mp_informatique-option_2004/brut.md) | [md](2004/x/x_mp_informatique-option_2004/guide.md) |
+| 2005 | X | MP | Informatique (option) | [md](2005/x/x_mp_informatique-option_2005/brut.md) | [md](2005/x/x_mp_informatique-option_2005/guide.md) |
+| 2006 | X | MP | Informatique (option) | [md](2006/x/x_mp_informatique-option_2006/brut.md) | [md](2006/x/x_mp_informatique-option_2006/guide.md) |
+| 2007 | X | MP | Informatique (option) | [md](2007/x/x_mp_informatique-option_2007/brut.md) | [md](2007/x/x_mp_informatique-option_2007/guide.md) |
+| 2008 | X | MP | Informatique (option) | [md](2008/x/x_mp_informatique-option_2008/brut.md) | [md](2008/x/x_mp_informatique-option_2008/guide.md) |
+| 2009 | X | MP | Informatique (option) | [md](2009/x/x_mp_informatique-option_2009/brut.md) | [md](2009/x/x_mp_informatique-option_2009/guide.md) |
+| 2010 | X | MP | Informatique (option) | [md](2010/x/x_mp_informatique-option_2010/brut.md) | [md](2010/x/x_mp_informatique-option_2010/guide.md) |
 | 2011 | X | MP | Maths B | [md](2011/x/x_mp_maths-b_2011/brut.md) | [md](2011/x/x_mp_maths-b_2011/guide.md) |
 | 2012 | X | MP | Maths B | [md](2012/x/x_mp_maths-b_2012/brut.md) | [md](2012/x/x_mp_maths-b_2012/guide.md) |
 | 2013 | X | MP | Maths B | [md](2013/x/x_mp_maths-b_2013/brut.md) | [md](2013/x/x_mp_maths-b_2013/guide.md) |
@@ -4107,6 +4387,9 @@
 | 2024 | X | MP | Physique et SI | [md](2024/x/x_mp_physique-et-si_2024/brut.md) | [md](2024/x/x_mp_physique-et-si_2024/guide.md) |
 | 2025 | X | MP | Physique et SI | [md](2025/x/x_mp_physique-et-si_2025/brut.md) | [md](2025/x/x_mp_physique-et-si_2025/guide.md) |
 | 2026 | X | MP | Physique et SI | [md](2026/x/x_mp_physique-et-si_2026/brut.md) | [md](2026/x/x_mp_physique-et-si_2026/guide.md) |
+| 1997 | X | MP | Première composition de mathématiques | [md](1997/x/x_mp_premiere-composition-de-mathematiques_1997/brut.md) | [md](1997/x/x_mp_premiere-composition-de-mathematiques_1997/guide.md) |
+| 1998 | X | MP | Première composition de mathématiques | [md](1998/x/x_mp_premiere-composition-de-mathematiques_1998/brut.md) | [md](1998/x/x_mp_premiere-composition-de-mathematiques_1998/guide.md) |
+| 1999 | X | MP | Première composition de mathématiques | [md](1999/x/x_mp_premiere-composition-de-mathematiques_1999/brut.md) | [md](1999/x/x_mp_premiere-composition-de-mathematiques_1999/guide.md) |
 | 2000 | X | MP | Première composition de mathématiques | [md](2000/x/x_mp_premiere-composition-de-mathematiques_2000/brut.md) | [md](2000/x/x_mp_premiere-composition-de-mathematiques_2000/guide.md) |
 | 2001 | X | MP | Première composition de mathématiques | [md](2001/x/x_mp_premiere-composition-de-mathematiques_2001/brut.md) | [md](2001/x/x_mp_premiere-composition-de-mathematiques_2001/guide.md) |
 | 2002 | X | MP | Première composition de mathématiques | [md](2002/x/x_mp_premiere-composition-de-mathematiques_2002/brut.md) | [md](2002/x/x_mp_premiere-composition-de-mathematiques_2002/guide.md) |
@@ -4120,11 +4403,46 @@
 | 2010 | X | MP | Première composition de mathématiques | [md](2010/x/x_mp_premiere-composition-de-mathematiques_2010/brut.md) | [md](2010/x/x_mp_premiere-composition-de-mathematiques_2010/guide.md) |
 | 2023 | X | MPI | Physique MPI | [md](2023/x/x_mpi_physique-mpi_2023/brut.md) | [md](2023/x/x_mpi_physique-mpi_2023/guide.md) |
 | 2024 | X | MPI | Physique MPI | [md](2024/x/x_mpi_physique-mpi_2024/brut.md) | [md](2024/x/x_mpi_physique-mpi_2024/guide.md) |
+| 1985 | X | P prime | Deuxième composition de mathématiques | [md](1985/x/x_p-prime_deuxieme-composition-de-mathematiques_1985/brut.md) | [md](1985/x/x_p-prime_deuxieme-composition-de-mathematiques_1985/guide.md) |
+| 1986 | X | P prime | Deuxième composition de mathématiques | [md](1986/x/x_p-prime_deuxieme-composition-de-mathematiques_1986/brut.md) | [md](1986/x/x_p-prime_deuxieme-composition-de-mathematiques_1986/guide.md) |
+| 1988 | X | P prime | Deuxième composition de mathématiques | [md](1988/x/x_p-prime_deuxieme-composition-de-mathematiques_1988/brut.md) | [md](1988/x/x_p-prime_deuxieme-composition-de-mathematiques_1988/guide.md) |
+| 1989 | X | P prime | Deuxième composition de mathématiques | [md](1989/x/x_p-prime_deuxieme-composition-de-mathematiques_1989/brut.md) | [md](1989/x/x_p-prime_deuxieme-composition-de-mathematiques_1989/guide.md) |
+| 1991 | X | P prime | Deuxième composition de mathématiques | [md](1991/x/x_p-prime_deuxieme-composition-de-mathematiques_1991/brut.md) | [md](1991/x/x_p-prime_deuxieme-composition-de-mathematiques_1991/guide.md) |
+| 1992 | X | P prime | Deuxième composition de mathématiques | [md](1992/x/x_p-prime_deuxieme-composition-de-mathematiques_1992/brut.md) | [md](1992/x/x_p-prime_deuxieme-composition-de-mathematiques_1992/guide.md) |
+| 1993 | X | P prime | Deuxième composition de mathématiques | [md](1993/x/x_p-prime_deuxieme-composition-de-mathematiques_1993/brut.md) | [md](1993/x/x_p-prime_deuxieme-composition-de-mathematiques_1993/guide.md) |
+| 1994 | X | P prime | Deuxième composition de mathématiques | [md](1994/x/x_p-prime_deuxieme-composition-de-mathematiques_1994/brut.md) | [md](1994/x/x_p-prime_deuxieme-composition-de-mathematiques_1994/guide.md) |
+| 1995 | X | P prime | Deuxième composition de mathématiques | [md](1995/x/x_p-prime_deuxieme-composition-de-mathematiques_1995/brut.md) | [md](1995/x/x_p-prime_deuxieme-composition-de-mathematiques_1995/guide.md) |
+| 1996 | X | P prime | Deuxième composition de mathématiques | [md](1996/x/x_p-prime_deuxieme-composition-de-mathematiques_1996/brut.md) | [md](1996/x/x_p-prime_deuxieme-composition-de-mathematiques_1996/guide.md) |
+| 1986 | X | P prime | Première composition de mathématiques | [md](1986/x/x_p-prime_premiere-composition-de-mathematiques_1986/brut.md) | [md](1986/x/x_p-prime_premiere-composition-de-mathematiques_1986/guide.md) |
+| 1987 | X | P prime | Première composition de mathématiques | [md](1987/x/x_p-prime_premiere-composition-de-mathematiques_1987/brut.md) | [md](1987/x/x_p-prime_premiere-composition-de-mathematiques_1987/guide.md) |
+| 1988 | X | P prime | Première composition de mathématiques | [md](1988/x/x_p-prime_premiere-composition-de-mathematiques_1988/brut.md) | [md](1988/x/x_p-prime_premiere-composition-de-mathematiques_1988/guide.md) |
+| 1990 | X | P prime | Première composition de mathématiques | [md](1990/x/x_p-prime_premiere-composition-de-mathematiques_1990/brut.md) | [md](1990/x/x_p-prime_premiere-composition-de-mathematiques_1990/guide.md) |
+| 1991 | X | P prime | Première composition de mathématiques | [md](1991/x/x_p-prime_premiere-composition-de-mathematiques_1991/brut.md) | [md](1991/x/x_p-prime_premiere-composition-de-mathematiques_1991/guide.md) |
+| 1992 | X | P prime | Première composition de mathématiques | [md](1992/x/x_p-prime_premiere-composition-de-mathematiques_1992/brut.md) | [md](1992/x/x_p-prime_premiere-composition-de-mathematiques_1992/guide.md) |
+| 1993 | X | P prime | Première composition de mathématiques | [md](1993/x/x_p-prime_premiere-composition-de-mathematiques_1993/brut.md) | [md](1993/x/x_p-prime_premiere-composition-de-mathematiques_1993/guide.md) |
+| 1994 | X | P prime | Première composition de mathématiques | [md](1994/x/x_p-prime_premiere-composition-de-mathematiques_1994/brut.md) | [md](1994/x/x_p-prime_premiere-composition-de-mathematiques_1994/guide.md) |
+| 1995 | X | P prime | Première composition de mathématiques | [md](1995/x/x_p-prime_premiere-composition-de-mathematiques_1995/brut.md) | [md](1995/x/x_p-prime_premiere-composition-de-mathematiques_1995/guide.md) |
+| 1996 | X | P prime | Première composition de mathématiques | [md](1996/x/x_p-prime_premiere-composition-de-mathematiques_1996/brut.md) | [md](1996/x/x_p-prime_premiere-composition-de-mathematiques_1996/guide.md) |
+| 1997 | X | PC | Deuxième composition de mathématiques | [md](1997/x/x_pc_deuxieme-composition-de-mathematiques_1997/brut.md) | [md](1997/x/x_pc_deuxieme-composition-de-mathematiques_1997/guide.md) |
+| 1998 | X | PC | Deuxième composition de mathématiques | [md](1998/x/x_pc_deuxieme-composition-de-mathematiques_1998/brut.md) | [md](1998/x/x_pc_deuxieme-composition-de-mathematiques_1998/guide.md) |
+| 1999 | X | PC | Deuxième composition de mathématiques | [md](1999/x/x_pc_deuxieme-composition-de-mathematiques_1999/brut.md) | [md](1999/x/x_pc_deuxieme-composition-de-mathematiques_1999/guide.md) |
+| 2011 | X | PC | Physique A | [md](2011/x/x_pc_physique-a_2011/brut.md) | [md](2011/x/x_pc_physique-a_2011/guide.md) |
+| 2013 | X | PC | Physique A | [md](2013/x/x_pc_physique-a_2013/brut.md) | [md](2013/x/x_pc_physique-a_2013/guide.md) |
+| 2014 | X | PC | Physique A | [md](2014/x/x_pc_physique-a_2014/brut.md) | [md](2014/x/x_pc_physique-a_2014/guide.md) |
 | 2015 | X | PC | Physique A | [md](2015/x/x_pc_physique-a_2015/brut.md) | [md](2015/x/x_pc_physique-a_2015/guide.md) |
+| 2016 | X | PC | Physique A | [md](2016/x/x_pc_physique-a_2016/brut.md) | [md](2016/x/x_pc_physique-a_2016/guide.md) |
+| 2017 | X | PC | Physique A | [md](2017/x/x_pc_physique-a_2017/brut.md) | [md](2017/x/x_pc_physique-a_2017/guide.md) |
+| 2018 | X | PC | Physique A | [md](2018/x/x_pc_physique-a_2018/brut.md) | [md](2018/x/x_pc_physique-a_2018/guide.md) |
+| 2019 | X | PC | Physique A | [md](2019/x/x_pc_physique-a_2019/brut.md) | [md](2019/x/x_pc_physique-a_2019/guide.md) |
+| 2021 | X | PC | Physique A | [md](2021/x/x_pc_physique-a_2021/brut.md) | [md](2021/x/x_pc_physique-a_2021/guide.md) |
+| 2022 | X | PC | Physique A | [md](2022/x/x_pc_physique-a_2022/brut.md) | [md](2022/x/x_pc_physique-a_2022/guide.md) |
 | 2023 | X | PC | Physique A | [md](2023/x/x_pc_physique-a_2023/brut.md) | [md](2023/x/x_pc_physique-a_2023/guide.md) |
 | 2024 | X | PC | Physique A | [md](2024/x/x_pc_physique-a_2024/brut.md) | [md](2024/x/x_pc_physique-a_2024/guide.md) |
 | 2025 | X | PC | Physique A | [md](2025/x/x_pc_physique-a_2025/brut.md) | [md](2025/x/x_pc_physique-a_2025/guide.md) |
 | 2026 | X | PC | Physique A | [md](2026/x/x_pc_physique-a_2026/brut.md) | [md](2026/x/x_pc_physique-a_2026/guide.md) |
+| 1997 | X | PC | Première composition de mathématiques | [md](1997/x/x_pc_premiere-composition-de-mathematiques_1997/brut.md) | [md](1997/x/x_pc_premiere-composition-de-mathematiques_1997/guide.md) |
+| 1998 | X | PC | Première composition de mathématiques | [md](1998/x/x_pc_premiere-composition-de-mathematiques_1998/brut.md) | [md](1998/x/x_pc_premiere-composition-de-mathematiques_1998/guide.md) |
+| 1999 | X | PC | Première composition de mathématiques | [md](1999/x/x_pc_premiere-composition-de-mathematiques_1999/brut.md) | [md](1999/x/x_pc_premiere-composition-de-mathematiques_1999/guide.md) |
 | 2002 | X | PSI-PT | Informatique facultative | [md](2002/x/x_psi-pt_informatique-facultative_2002/brut.md) | [md](2002/x/x_psi-pt_informatique-facultative_2002/guide.md) |
 | 2003 | X | PSI-PT | Informatique facultative | [md](2003/x/x_psi-pt_informatique-facultative_2003/brut.md) | [md](2003/x/x_psi-pt_informatique-facultative_2003/guide.md) |
 | 2004 | X | PSI-PT | Informatique | [md](2004/x/x_psi-pt_informatique_2004/brut.md) | [md](2004/x/x_psi-pt_informatique_2004/guide.md) |
@@ -4138,3 +4456,15 @@
 | 2012 | X | PSI-PT | Informatique | [md](2012/x/x_psi-pt_informatique_2012/brut.md) | [md](2012/x/x_psi-pt_informatique_2012/guide.md) |
 | 2013 | X | PSI-PT | Informatique | [md](2013/x/x_psi-pt_informatique_2013/brut.md) | [md](2013/x/x_psi-pt_informatique_2013/guide.md) |
 | 2014 | X | PSI-PT | Informatique | [md](2014/x/x_psi-pt_informatique_2014/brut.md) | [md](2014/x/x_psi-pt_informatique_2014/guide.md) |
+| 1985 | X | TA | Deuxième épreuve de mathématiques | [md](1985/x/x_ta_deuxieme-epreuve-de-mathematiques_1985/brut.md) | [md](1985/x/x_ta_deuxieme-epreuve-de-mathematiques_1985/guide.md) |
+| 1986 | X | TA | Deuxième épreuve de mathématiques | [md](1986/x/x_ta_deuxieme-epreuve-de-mathematiques_1986/brut.md) | [md](1986/x/x_ta_deuxieme-epreuve-de-mathematiques_1986/guide.md) |
+| 1987 | X | TA | Deuxième épreuve de mathématiques | [md](1987/x/x_ta_deuxieme-epreuve-de-mathematiques_1987/brut.md) | [md](1987/x/x_ta_deuxieme-epreuve-de-mathematiques_1987/guide.md) |
+| 1988 | X | TA | Deuxième épreuve de mathématiques | [md](1988/x/x_ta_deuxieme-epreuve-de-mathematiques_1988/brut.md) | [md](1988/x/x_ta_deuxieme-epreuve-de-mathematiques_1988/guide.md) |
+| 1989 | X | TA | Deuxième épreuve de mathématiques | [md](1989/x/x_ta_deuxieme-epreuve-de-mathematiques_1989/brut.md) | [md](1989/x/x_ta_deuxieme-epreuve-de-mathematiques_1989/guide.md) |
+| 1985 | X | TA | Épreuve pratique de mathématiques | [md](1985/x/x_ta_epreuve-pratique-de-mathematiques_1985/brut.md) | [md](1985/x/x_ta_epreuve-pratique-de-mathematiques_1985/guide.md) |
+| 1986 | X | TA | Épreuve pratique de mathématiques | [md](1986/x/x_ta_epreuve-pratique-de-mathematiques_1986/brut.md) | [md](1986/x/x_ta_epreuve-pratique-de-mathematiques_1986/guide.md) |
+| 1987 | X | TA | Épreuve pratique de mathématiques | [md](1987/x/x_ta_epreuve-pratique-de-mathematiques_1987/brut.md) | [md](1987/x/x_ta_epreuve-pratique-de-mathematiques_1987/guide.md) |
+| 1988 | X | TA | Épreuve pratique de mathématiques | [md](1988/x/x_ta_epreuve-pratique-de-mathematiques_1988/brut.md) | [md](1988/x/x_ta_epreuve-pratique-de-mathematiques_1988/guide.md) |
+| 1985 | X | TA | Première épreuve de mathématiques | [md](1985/x/x_ta_premiere-epreuve-de-mathematiques_1985/brut.md) | [md](1985/x/x_ta_premiere-epreuve-de-mathematiques_1985/guide.md) |
+| 1986 | X | TA | Première épreuve de mathématiques | [md](1986/x/x_ta_premiere-epreuve-de-mathematiques_1986/brut.md) | [md](1986/x/x_ta_premiere-epreuve-de-mathematiques_1986/guide.md) |
+| 1987 | X | TA | Première épreuve de mathématiques | [md](1987/x/x_ta_premiere-epreuve-de-mathematiques_1987/brut.md) | [md](1987/x/x_ta_premiere-epreuve-de-mathematiques_1987/guide.md) |
