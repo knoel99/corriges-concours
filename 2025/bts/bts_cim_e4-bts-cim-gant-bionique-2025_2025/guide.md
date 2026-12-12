@@ -1,8 +1,10 @@
-# BTS CIM — e4 bts cim — gant bionique 2025 2025 · Corrigé guidé
+# BTS CIM — E4 — Gant bionique 2025 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -110,6 +112,8 @@ $$
 \boxed{c_{\mathrm{gant}} \simeq 87\ \mathrm{mm}}
 $$
 
+Les éléments de correction de l’épreuve retiennent **135 mm doigt déplié et 45 mm doigt plié**, soit **90 mm** de déplacement. La mesure sur le dessin reste approximative.
+
 > [!METHODE]
 > Sur le DR1/5 imprimé en taille réelle, reporter les segments sur une bande de papier. Dans le PDF, convertir leurs longueurs à partir des dimensions physiques de la page.
 
@@ -133,7 +137,9 @@ $$
 \boxed{c_{\min} \simeq 132\ \mathrm{mm}}
 $$
 
-La course de dimensionnement de 150 mm imposée à la problématique suivante est supérieure à cette estimation d’environ 18 mm. Pour la suite, utiliser les données imposées à chaque sous-partie.
+Avec les 90 mm des éléments de correction et l’allongement arrondi à 1 mm, la même formule donne $1{,}5\times(90+1)=136{,}5\ \mathrm{mm}$.
+
+La course de dimensionnement de 150 mm imposée à la problématique suivante dépasse les deux estimations. Pour la suite, utiliser les données imposées à chaque sous-partie.
 
 ### Q6
 
@@ -186,11 +192,13 @@ Cases à cocher sur le DR1/5 d’après les qualités de chaque solution indiqu�
 | --- | --- | --- | --- | --- | --- |
 | Tambour d’enroulement | Oui | — | — | — | — |
 | Pignon-crémaillère | Oui | — | — | — | — |
-| Levier | Oui | — | — | — | — |
+| Levier | Oui | — | Oui | — | — |
 | Vis-écrou classique | Oui | — | — | Oui | Oui |
 | Vis-écrou à billes | Oui | Oui | Oui | Oui | Oui |
 | Moteur linéaire | Oui | — | Oui | Oui | — |
 | Pignon et courroie d’entraînement | — | Oui | — | — | — |
+
+Pour le levier, on retient la fiabilité d’une articulation simple, dont le DT8/16 ne signale aucun risque particulier d’usure. Pour la vis classique, le DT8/16 cite explicitement la rigidité parmi les avantages.
 
 Pour le moteur linéaire, le DT8/16 mentionne l’absence d’usure. Pour la vis à billes, le roulement limite l’usure par frottement par rapport à la vis classique. **La vis-écrou à billes est retenue** pour son très bon rendement, sa rigidité, sa compacité et la fiabilité permise par le roulement des billes. Son coût est plus élevé que celui de la vis classique.
 
@@ -357,8 +365,10 @@ N_m = \frac{N_{\mathrm{vis}}}{r}
 $$
 
 $$
-\boxed{N_m \simeq 5\,710\ \mathrm{tr\,min^{-1}}}
+\boxed{N_m \simeq 5\,714{,}3\ \mathrm{tr\,min^{-1}}}
 $$
+
+Pour respecter le délai de 1,5 s avec une consigne entière en tr/min, on arrondit $3\,000\times 40/21$ par excès à **5 715 tr/min**.
 
 ### Q14
 
@@ -510,26 +520,45 @@ Proposition à reporter sur la coupe C-C du DR3/5. La vis est en haut, le moteur
 
 | Ensemble | Mise en position (MIP) | Maintien en position (MAP) et jeux |
 | --- | --- | --- |
-| Guidage de la vis | Centrer les deux roulements dans des alésages coaxiaux des supports. Monter les bagues intérieures sur les portées de la vis en reprenant l’ajustement Ø5 H7/p6 indiqué. | À l’avant, arrêter la bague extérieure entre épaulement et couvercle, puis la bague intérieure entre un anneau dans la gorge de la vis et une entretoise retenue côté poulie. Ce palier reprend l’effort axial. À l’arrière, prévoir une bague extérieure coulissante axialement dans son logement et un jeu de bout. |
-| Supports avant et arrière sur le profilé | Appuyer les supports sur les faces de bout du tube et les centrer par un emboîtement court dans le profil. | Tracer les vis autotaraudeuses dans l’axe des logements longitudinaux repérés en vue de bout. Mettre les têtes en appui sur les supports, avec trous de passage, et engager les vis dans les avant-trous du tube. Sélectionner le bout selon la matière et l’épaisseur, d’après le DT12/16. |
-| Moteur sur le support avant | Plaquer la face de fixation du moteur sur le support et centrer son bossage Ø6 dans un alésage de montage (DT14/16). | Passer trois vis à 120° par le support et les engager dans les taraudages M1,6 sur le cercle Ø10. Adapter la longueur à l’épaisseur du support et à la profondeur taraudée de 3,5 mm. Dégager l’arbre et la poulie. |
-| Poulies-courroie | Monter la poulie de 21 dents à alésage Ø2 sur le moteur. Pour la vis, choisir la poulie de 40 dents à alésage Ø3 et la portée d’extrémité correspondante. Aligner les deux dentures dans un même plan. | Serrer les vis de pression des moyeux sur les portées, avec méplats si nécessaire. Enrouler la courroie crantée de 72 dents, au pas de 1 mm et de largeur 3 mm, autour des deux poulies flasquées. Prévoir le jeu avec le support et l’ajustement de la tension au montage. |
-| Écrou à billes et crochet | Sur la vis $5\times 2$, loger l’écrou cylindrique Ø10 g6 de longueur 14 mm dans un alésage de l’embase du crochet, avec appui sur un épaulement. | Fermer le logement par une bride vissée et engager une languette dans la rainure de l’écrou pour reprendre le couple. Guider le crochet en translation dans la fente longitudinale du tube. Laisser un jeu de coulissement sur toute la course. |
+| Guidage de la vis | Centrer les deux roulements dans des alésages coaxiaux des supports. Monter les bagues intérieures sur les portées de la vis en reprenant l’ajustement Ø5 H7/p6 indiqué. | À l’avant, arrêter la bague extérieure entre un épaulement et un couvercle vissé, avec jeu autour de l’arbre. Immobiliser la bague intérieure sur la portée lisse par le serrage indiqué, complété par collage. Ce palier fixe reprend l’effort axial. À l’arrière, prévoir une bague extérieure coulissante axialement dans son logement et un jeu de bout. |
+| Supports avant et arrière sur le profilé | Appuyer les supports sur les faces de bout du tube et les centrer par un emboîtement court dans le profil. | Tracer quatre vis autotaraudeuses par support dans l’axe des logements longitudinaux repérés en vue de bout. Loger les têtes cylindriques dans des lamages et laisser du jeu dans les trous de passage. Seuls les avant-trous du tube reçoivent les filets. Pour un profilé en métal tendre, choisir le bout plat F du DT12/16. |
+| Moteur sur le support avant | Plaquer la face de fixation du moteur sur le support et guider son bossage Ø6 avec un faible jeu dans une lumière verticale (DT14/16). | Passer trois vis à 120° dans trois lumières parallèles à la première et les engager dans les taraudages M1,6 sur le cercle Ø10. Adapter la longueur à l’épaisseur du support et à la profondeur taraudée de 3,5 mm. Serrer après réglage de la tension de la courroie. Laisser un jeu entre les têtes et la poulie. |
+| Poulies-courroie | Monter la poulie de 21 dents à alésage Ø2 H7 sur l’arbre du moteur. Pour la vis, choisir la poulie de 40 dents avec un ajustement Ø3 H7/h6 sur le tourillon d’extrémité. Orienter les moyeux vers le support et aligner les dentures dans un même plan. | Serrer les vis de pression des moyeux sur les portées, avec méplats si nécessaire. Enrouler la courroie crantée de 72 dents, au pas de 1 mm et de largeur 3 mm, autour des deux poulies flasquées. Laisser un jeu axial entre moyeux et support. |
+| Écrou à billes et crochet | Sur la vis $5\times 2$, loger l’écrou cylindrique Ø10 g6 de longueur 14 mm dans un porte-écrou alésé Ø10 H7, en appui sur un épaulement. Décaler ce logement le long de la vis pour dégager la lame du crochet. | Fermer le logement par une bride vissée et engager une languette dans la rainure de largeur 2 mm de l’écrou, avec jeu au fond, pour reprendre le couple. Fixer la lame entre les deux joues du porte-écrou par deux vis transversales passant dans les perçages du crochet. Guider le crochet en translation dans la fente longitudinale du tube. Laisser un jeu de coulissement sur toute la course. |
 
 Les références de poulies du DT11/16 correspondant à cette proposition sont **6A18M021DF3002** côté moteur et **6A18M040DF3003** côté vis.
 
-La disposition relative à tracer est la suivante.
-
 ```text
-  arrière       profilé et crochet coulissant      avant
- [palier] ─────────── vis et écrou ─────────── [palier] ── (40 dents)
-                                             [support]      │ courroie
-                                  moteur ─── [ avant ] ── (21 dents)
+Coupe C-C de principe, hors échelle
+  arrière                         crochet          avant
+                                     │
+       ┌──────────── profilé ────────┼───────────┐
+  ┌────┤         ┌─────────┬────●────┴───●──┐    ├────┐
+  │    │         │         ├────────────────┘    │    │
+  │ RL ╞══ vis ══╡  écrou  ╞═════════════════════╡ RF ╞══[40]
+  └────┤         └─────────┘                     │    │    ║
+       └─────────────────────────────────────────┤    │    ║
+                            ┌────────────────────┤    │    ║
+                            │       moteur       ╞════╪══[21]
+                            └────────────────────┴────┘
+
+Vue de bout côté poulies       Fixation du support avant
+  ┌─────────────────┐          (coupe locale passant par ○)
+  │ ○   ╭─────╮   ○ │
+  │    ╱       ╲    │            profilé     support
+  │   │    40   │   │          ────────────┬─────────┐
+  │ ○  ╲       ╱  ○ │             /////////│      ┌──┤
+  │     ╲     ╱     │             ════════════════╡  │
+  │      ╲   ╱      │             /////////│      └──┤
+  │      (21)       │          ────────────┴─────────┘
+  └─────────────────┘
 ```
+
+RL désigne le roulement arrière libre axialement dans son support et RF le roulement avant fixe. Les points pleins repèrent les fixations du crochet sur le porte-écrou et les cercles vides celles du support sur le tube. La courroie relie les poulies de 40 et 21 dents sans croisement.
 
 Les dispositifs d’arrêt doivent porter séparément sur la bague qu’ils retiennent. Comme les axes des autotaraudeuses sont hors du plan de coupe, les repérer en vue de bout dans les quatre logements du profilé.
 
-Pour le crochet, une coupe locale perpendiculaire à la vis montre le logement de l’écrou, la languette antirotation et le passage du crochet dans la fente.
+La lame du crochet représentée sur le DR3/5 est trop mince pour recevoir directement l’alésage Ø10. Dans une coupe transversale au niveau des deux joues, montrer le passage d’une vis à travers la première joue et le crochet, puis son engagement dans la joue opposée. Le porte-écrou et le crochet doivent pouvoir parcourir ensemble les 150 mm entre les supports.
 
 > [!PIEGE]
 > Choisir les alésages de poulies d’après le tourillon réduit côté vis et l’arbre du moteur. Le Ø5 du DR3/5 concerne les roulements.
@@ -649,8 +678,8 @@ $$
 \boxed{n_{\mathrm{course}} = 79\,360\ \text{impulsions}}
 $$
 
-> [!METHODE]
-> Les 155 tours sont la donnée de calcul de Q26. La revue relève leur écart avec le rapport de transmission utilisé en Q12.
+> [!PIEGE]
+> Avec les poulies de la Q12, 75 tours de vis correspondent à $75\times 40/21\simeq 142{,}86$ tours moteur, soit environ **73 143 impulsions par canal**. Les 79 360 impulsions répondent à la donnée de 155 tours de la Q26, incompatible avec ce rapport.
 
 ### 4.2 — Prise d’origine du système
 
@@ -716,10 +745,10 @@ Les niveaux immobiles dépendent de la position en butée. Fixer la temporisatio
 
 #### Solution
 
-Mesurer le courant moteur via la chute de tension aux bornes de la résistance $R_{\mathrm{SENSE}}$ du driver.
+Pendant le retour sous tension, le courant dans la résistance $R_{\mathrm{SENSE}}$ du pont en H circule vers la masse. Son intensité est la valeur absolue du courant moteur $I_m$ orienté de OUT+ vers OUT−.
 
 $$
-V_{\mathrm{SENSE}} = R_{\mathrm{SENSE}} I_m
+V_{\mathrm{SENSE}} = R_{\mathrm{SENSE}}\,\lvert I_m\rvert
 $$
 
 Au blocage, la force contre-électromotrice s’annule et le courant tend vers sa valeur de blocage. **Un dépassement persistant d’un seuil de courant pendant le retour signale la butée.** La temporisation évite de confondre ce cas avec la pointe de démarrage.
@@ -759,7 +788,7 @@ Sur le DR4/5, lire $N_{\mathrm{CAN}}$, puis suivre la branche « non » d’un t
 | $N_{\mathrm{CAN}}>767$ | `$3` |
 | $N_{\mathrm{CAN}}>736$ | `$1` |
 
-Si le dernier test est faux, écrire **`$16`** dans PORTB. Les valeurs de PORTB sont transcrites dans la notation du sujet.
+Si le dernier test est faux, écrire **`$16`** dans PORTB. Les valeurs de PORTB sont transcrites dans la notation du sujet. Si les quatre voyants blancs sont sur PB0 à PB3 et le rouge sur PB4, les nombres 15 et 16 sont à lire en décimal. Les masques hexadécimaux correspondants sont `0x0F` et `0x10`.
 
 Avec les comparaisons strictes du DR4/5, 828 allume trois voyants blancs, 796 en allume deux, 767 en allume un et 736 allume le voyant rouge. Le code 859 suit déjà la première branche « oui ». Chaque mesure doit mener à une seule écriture du port.
 
