@@ -4,130 +4,149 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-**Nature de l'épreuve.** Épreuve écrite de sciences sociales de la filière littéraire (programme ENS B/L), session 2024 de la Banque commune d'épreuves, code sujet 286, conception Audencia / ESSEC BS / HEC Paris. Le pied de la source porte « D'après documents fournis » : c'est une **dissertation avec dossier documentaire** — une question unique et un dossier de textes, données et documents à confronter. Épreuve rédactionnelle : pas de questions numérotées, gabarit rédactionnel.
+**Sujet** — « Sens et nouvelles organisations du travail. »
 
-**Limite de la source.** Le fichier texte de la source (`data/sources/annales/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2024/sujet.txt`, 183 octets) ne contient que l'en-tête administratif (« Code sujet : 286 », pied « IMPRIMERIE NATIONALE – 24 1181 – D'après documents fournis ») : l'extraction du PDF (307 262 octets, binaire sans couche de texte lisible en lecture seule) a échoué. La question de dissertation, le dossier et les consignes (durée, documents autorisés, calculatrice) ne sont donc **pas lisibles** ici et ne sont **pas inventés**. Ce guide donne la méthode complète de traitement de cette épreuve, valable telle quelle dès que le libellé réel est lu dans le PDF officiel (`https://www.concours-bce.com/sites/default/files/2024-04/286.pdf`) ; le plan proposé plus bas est un **plan de méthode**, pas un corrigé type d'un sujet précis.
+**Nature de l'épreuve.** Épreuve écrite de sciences sociales de la filière littéraire (programme ENS B/L), session 2024 de la Banque commune d'épreuves, code sujet 286, conception Audencia / ESSEC BS / HEC Paris. L’épreuve du jeudi 25 avril 2024 dure **quatre heures**, de 8 h à 12 h. Il s’agit d’une dissertation sans dossier documentaire. Aucun document n’est autorisé. L’usage d’une calculatrice ou de tout autre matériel électronique est interdit. L’énoncé précise que le plan, l’exposition et la correction de la langue entrent dans l’évaluation.
 
-**Gestion du temps indicative** (pour une épreuve de 4 h, durée usuelle de cette famille d'écrits BCE — non lisible sur la source 2024) : 40 min de lecture active du dossier et de la question, 30 min d'analyse du sujet, 30 min de problématique et de plan, 2 h de rédaction, 20 min de relecture. Le dossier se lit crayon en main, document par document.
+Le sujet croise deux objets communs à l’économie et à la sociologie du programme B/L, les organisations et le travail. Sa difficulté tient à la double lecture du mot « sens ». Le plan proposé est une possibilité parmi d’autres. Il part du cas de l’usine automobile de Fremont, où les ouvriers peuvent déclencher l’arrêt de la chaîne en signalant un défaut.
+
+**Gestion du temps indicative** — 30 min d’analyse du sujet, 30 min pour construire la problématique et le plan en choisissant les exemples, 2 h 40 de rédaction et 20 min de relecture.
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> La question n'étant pas lisible dans la source textuelle, exercez la procédure générale : repérez la forme de l'énoncé (interrogation ouverte, « faut-il… ? », « X est-il vraiment Y ? ») et ce que cette forme exige (discuter, peser, dépasser le constat).
+> L’intitulé ne comporte ni verbe ni point d’interrogation. Quelles relations le mot « et » laisse-t-il à construire ? Essayez de lire la relation dans les deux sens.
 
 > [!INDICATION]
-> Listez les termes de l'intitulé un par un : que désigne chacun dans le dossier ? Y a-t-il un terme qui porte un présupposé (une thèse déjà admise) ?
+> Comparez le pouvoir de choisir ses horaires, celui d’organiser les opérations à son poste et celui de fixer les critères d’évaluation. Qui détient chacun de ces pouvoirs ?
 
 > [!INDICATION]
-> Fixez les bornes : période, aire géographique, disciplines concernées (sociologie, économie, histoire, philosophie sociale) ; notez ce qui serait hors sujet.
+> À quel modèle comparez-vous une organisation pour la qualifier de « nouvelle » ? Que peut-elle en conserver ?
 
 #### Solution
 
-- **Forme du sujet.** Une question de dissertation en sciences sociales est presque toujours une interrogation qui admet deux réponses possibles ; la forme « vraiment », « encore », « toujours » invite à discuter le degré, la portée ou la persistance de la thèse, pas à y répondre par oui ou non.
-- **Termes à définir.** Chaque terme se définit en s'appuyant sur le dossier (qui en donne souvent le sens opératoire) et sur le programme ; une définition est une prise de position, pas une citation de dictionnaire.
-- **Présupposés et bornes.** Le sujet vaut pour une époque et un espace précisés par le dossier ou par défaut pour les sociétés occidentales contemporaines ; le hors-sujet typique est le pamphlet (pour ou contre sans discussion) ou l'exposé de cours non problématisé.
-- **Spécificité « d'après documents fournis ».** Le dossier fait partie du sujet : il doit être lu en entier, chaque document nommé et exploité ; la dissertation n'est pas une synthèse de dossier (pas de paraphrase), les documents servent le raisonnement.
+- **Organiser le travail.** La division horizontale répartit les opérations entre les postes. La division verticale distribue les pouvoirs de concevoir, d’exécuter et de contrôler le travail. La coordination relie ces postes entre eux. L’emploi désigne ici le cadre dans lequel la personne travaille, par exemple le salariat ou l’indépendance. Connaître ce statut ne suffit pas pour savoir qui fixe le rythme ou impose la méthode.
+- **Nouvelles organisations.** Le point de comparaison est l’organisation scientifique du travail de Taylor. On étudie la diffusion, depuis la fin du XXe siècle, de formes qui renouvellent la division du travail dans l’entreprise (équipes polyvalentes, projets) ou déplacent ses frontières (plateformes, coopératives de livreurs). Les exemples pris en France et aux États-Unis permettent d’étudier des combinaisons différentes entre initiative et contrôle. La date de diffusion d’une pratique peut être bien postérieure à son invention.
+- **Sens.** Pour une organisation, on cherche la direction du changement et sa raison économique. Pourquoi, par exemple, confier davantage de responsabilités à une équipe ? Pour une personne, on cherche ce qui rend l’activité intelligible et digne d’être accomplie. On peut se savoir utile à un client et souffrir de devoir le servir d’une façon que l’on réprouve. L’utilité sociale, la cohérence éthique et la possibilité de développer ses capacités peuvent donc évoluer séparément.
+- **Relation entre les termes.** Une règle d’évaluation modifie la manière de travailler et la valeur que l’on accorde au résultat. En retour, le souci de bien faire peut conduire des travailleurs à réclamer une autre règle, voire à créer leur propre organisation.
 
 ## Problématique
 
 > [!INDICATION]
-> La problématique met en tension deux lectures possibles du sujet : quelles sont-elles dans le dossier (deux thèses, deux sens d'un terme) ?
+> Imaginez un conseiller libre de conduire un entretien comme il le souhaite, mais récompensé selon le nombre d’appels traités. Que se passe-t-il quand un problème demande du temps ?
 
 > [!INDICATION]
 > Formulez une seule question, qui commence souvent par « en quel sens », « dans quelle mesure », « jusqu'où » — et qui ne se réduit pas à l'intitulé.
 
 #### Solution
 
-**Problématique (forme générale retenue ici) :** dans quelle mesure la thèse suggérée par le dossier tient-elle, et quelles en sont les limites ou les effets inattendus ? La problématique doit couvrir tout le sujet, être une question (pas un constat), et annoncer implicitement le parcours des parties. **Variante acceptable :** toute question qui articule le constat du dossier et sa discussion (par exemple « X : acquis ou menace ? » devient « à quelles conditions X protège-t-il encore… ? »).
+**Problématique retenue** — À quelles conditions l’initiative que les nouvelles organisations du travail sollicitent au nom de l’efficacité permet-elle aux travailleurs de donner du sens à leur activité ?
+
+La tension vient de ce que le même salarié peut avoir à prendre des initiatives et à respecter des critères qui les découragent. Une réponse doit expliquer à la fois l’intérêt économique de cette délégation et ce qui la rend effective ou contradictoire pour le travailleur.
+
+**Variante** — Comment la recherche d’un travail qui ait du sens transforme-t-elle les manières de produire, et pourquoi ces transformations peuvent-elles décevoir cette aspiration ?
 
 ## Plan détaillé
 
-Logique du plan de méthode : la partie I tire du dossier les constats et les définitions qui cadrent la question ; la partie II construit et discute la thèse principale ; la partie III confronte cette thèse à ses limites, ses effets ou ses contestations, ce qui prépare la conclusion. Ce n'est ni un plan chronologique ni un plan thématique : chaque partie répond à une insuffisance de la précédente.
+On part du problème de production que l’initiative peut résoudre. On examine ensuite les incitations qui détournent cette initiative de son but. On peut alors expliquer pourquoi la possibilité de réviser les règles est décisive.
 
-### Partie I — Ce que le dossier établit : définitions, notions, premiers constats
-
-> [!INDICATION]
-> Quels documents fondent la définition des termes du sujet ? Quels exemples datés donnent-ils ?
+### Partie I — Faire appel au jugement des travailleurs peut servir à la fois l’efficacité et le sens du travail
 
 > [!INDICATION]
-> Faites dialoguer deux documents du dossier sur un même objet : convergent-ils, divergent-ils, pourquoi ?
+> Dans la manufacture d’épingles de Smith, quel avantage y a-t-il à spécialiser chaque ouvrier ? Qui a le plus de chances d’apercevoir un défaut de fabrication au moment où il survient ?
+
+> [!INDICATION]
+> Revenez à la chaîne de Fremont. Comparez le coût d’un bref arrêt à celui d’une réparation tardive. Que peut apprendre l’ouvrier en échangeant avec l’équipe suivante ?
 
 #### Solution
 
-- **I.1 — Définitions appuyées.** Chaque terme du sujet est défini à partir du dossier et du programme ; les notions-clés de chaque document sont notées (auteur, titre, date).
-- **I.2 — Premiers constats.** Les faits, données chiffrées et exemples datés du dossier sont extraits et localisés ; ils serviront d'appui, pas de décor.
-- **I.3 — Première tension.** Un désaccord ou un silence du dossier fait apparaître une question.
-- *Transition* : ces constats cadrent le sujet, mais ils ne répondent pas encore à la question : il faut une thèse.
+- **I.1 — Distinguer spécialisation et séparation des décisions.** Chez Smith, la répétition d’une opération rend l’ouvrier plus habile. Chez Taylor, la direction recueille les savoirs de métier et prescrit la méthode. Une difficulté apparaît si l’information nouvelle détenue au poste ne remonte pas jusqu’aux concepteurs. L’ouvrier peut alors voir comment améliorer le produit sans pouvoir le faire.
+- **I.2 — Montrer comment la coopération rend l’utilité visible.** Durkheim explique que l’interdépendance prend sens pour le travailleur au contact des fonctions voisines. Dans l’usine NUMMI, à Fremont, les ouvriers apprennent plusieurs postes, signalent les défauts et participent à l’élaboration des méthodes. Leur intervention peut éviter une série de retouches coûteuses. La règle commune reste précise et chacun peut en comprendre la raison.
+- **I.3 — Inverser la relation.** Boltanski et Chiapello montrent comment les écrits de gestion ont intégré la critique de la rigidité hiérarchique. L’équipe constituée pour un projet promet des collaborations choisies et davantage d’initiative. Cette promesse aide à mobiliser des compétences le temps d’une commande. Il reste à en éprouver la portée dans le travail quotidien.
+- *Transition.* Une équipe peut organiser ses propres méthodes. Peut-elle aussi juger de la qualité du résultat ?
 
-### Partie II — La thèse : ce que la question permet d'affirmer et de discuter
+### Partie II — Le contrôle des résultats peut priver l’initiative de sa portée
 
 > [!INDICATION]
-> Quelle thèse le dossier soutient-il majoritairement ? Quels documents la nuancent déjà ?
+> Qu’enregistre le responsable du centre d’appels si le client rappelle deux fois pour la même panne ? Que souhaite le client ?
 
 > [!INDICATION]
 > Appuyez chaque argument sur une référence exacte du programme (auteur, titre, date) et un exemple précis, daté, localisé.
 
 #### Solution
 
-- **II.1 — Argument central.** La thèse retenue est démontrée, chaque paragraphe articulant une idée, une référence et un exemple exploité.
-- **II.2 — Nuances du dossier.** Les documents divergents sont convoqués pour discuter la thèse, pas pour la contredire mécaniquement.
-- **II.3 — Élargissement.** Un apport du programme (auteur classique) éclaire la question au-delà du dossier.
-- *Transition* : la thèse tient, mais à quelles conditions ? Quels effets ou quelles limites le dossier lui-même laisse entrevoir ?
+- **II.1 — Identifier qui choisit l’indicateur.** Dans l’enquête de Dujarier, les concepteurs des outils de gestion travaillent souvent loin de l’activité évaluée. Le nombre d’appels traités permet de comparer des équipes. Pour interpréter ce chiffre, il faudrait aussi connaître la difficulté des demandes et savoir si elles ont été satisfaites.
+- **II.2 — Expliquer l’effet de la prime.** Le centre d’appels est un exemple hypothétique du raisonnement de Holmström et Milgrom. Si les deux tâches se disputent le même temps, une prime au volume augmente le coût, pour le conseiller, du temps consacré à résoudre une panne difficile. Écourter un appel peut être avantageux pour lui, entraîner un rappel coûteux pour le service et heurter sa conception du métier. Les trois effets procèdent du même choix d’évaluation.
+- **II.3 — Changer d’échelle.** Dans le prolongement de Coase, la baisse du coût de recherche d’un prestataire permet de comprendre l’essor de la mise en relation numérique. Or l’application peut également imposer des conditions d’exécution. Dans l’affaire tranchée en France le 4 mars 2020, la liberté de se connecter coexistait avec des tarifs fixés par la plateforme et la possibilité d’une déconnexion temporaire après trois refus de courses. Le projet de travailler à son compte se heurte alors à une autorité exercée à distance.
+- *Transition.* Si les critères qui régissent le travail entrent en conflit avec le sens qu’on lui donne, comment les travailleurs peuvent-ils peser sur eux ?
 
-### Partie III — Limites, effets, dépassement
-
-> [!INDICATION]
-> Quels effets inattendus, quelles limites ou quelles contestations le dossier et le programme suggèrent-ils ?
+### Partie III — La recherche de sens transforme à son tour les règles du travail
 
 > [!INDICATION]
-> Cette partie prépare la conclusion : quelle réponse nuancée à la problématique ?
+> Quelles formes peut prendre le désaccord d’une personne avec la façon dont on lui demande de travailler ? Que peut-on en apprendre à partir d’une enquête sur la mobilité ?
+
+> [!INDICATION]
+> À Flins, quel interlocuteur peut agir sur la conception d’une pièce ? Dans une coopérative de livreurs, qui décide de l’organisation des tournées ?
 
 #### Solution
 
-- **III.1 — Limites internes.** Les présupposés de la thèse, ses conditions de validité (époque, espace, hypothèses).
-- **III.2 — Effets et contestations.** Ce que la thèse produit ou ne produit pas ; les voix du dossier qui résistent.
-- **III.3 — Ouverture.** Un enjeu contemporain ou une question voisine, sans tomber dans le hors-sujet.
-- *Transition* : conclusion — réponse en deux temps à la problématique, puis ouverture.
+- **III.1 — Relier le sens du travail aux réactions des salariés.** Hirschman distingue la défection et la prise de parole. Pour examiner l’hypothèse d’un départ lié au manque de sens, Coutrot et Perez rapprochent le sens du travail en 2013 de la mobilité observée entre 2013 et 2016. Le tableau 4 bis de leur étude porte sur des salariés interrogés aux deux dates, hors stagiaires, salariés en CDD et intérimaires. La part ayant changé d’établissement ou de profession atteint 22,3 % dans le premier quintile du score de sens et 15,8 % dans le dernier. La différence de **6,5 points de pourcentage** est compatible avec une difficulté à retenir les salariés. L’enquête ne permet de conclure ni à des départs tous volontaires ni à un effet causal de cette ampleur.
+- **III.2 — Suivre une prise de parole jusqu’à la décision.** À Flins, la difficulté de montage d’un joint de vitre semblait relever du geste de l’ouvrier. L’examen collectif du travail filmé a mis en cause la conception de la pièce. Le dispositif expérimenté donne aux référents élus du temps pour recueillir les problèmes et les soumettre aux responsables compétents. Les ouvriers peuvent vérifier la valeur de la solution au poste. C’est cette dernière étape qui donne du poids à leur définition du travail bien fait.
+- **III.3 — Montrer comment une finalité commune oriente le choix d’organisation.** Les coopératives de coursiers réunies dans CoopCycle partagent les coûts d’un logiciel et organisent localement les tournées. Protéger les livreurs par le salariat et assurer des livraisons à vélo font partie des raisons de ce choix. Un faible volume de commandes peut toutefois retarder les embauches. La comparaison avec la plateforme de transport met en évidence le rôle du pouvoir de décision dans deux usages de la coordination numérique.
 
-**Rappel de cours — la dissertation de sciences sociales « d'après documents fournis ».** Le dossier documentaire fait partie intégrante du sujet : on le lit en entier, on en nomme chaque auteur, on en exploite les thèses, données et exemples sans les paraphraser. La dissertation n'est pas une synthèse : elle confronte les documents à une question et construit une démonstration personnelle. Références exigées : auteur, titre, date exacts ; exemples précis, datés, localisés, et exploités (chaque exemple sert un argument). Plan en deux ou trois parties, annoncé dans l'introduction, lisible aussi dans les transitions, sans numérotation apparente du corps.
+> [!METHODE]
+> Pour chaque cas, indiquez ce que la source permet d’établir. L’arrêt du 4 mars 2020 documente un pouvoir de contrôle dans une relation particulière. Il ne renseigne pas sur le sentiment personnel du chauffeur. L’enquête de Coutrot et Perez mesure des dimensions de l’expérience du travail, mais une mobilité observée ne révèle pas à elle seule le motif du départ.
 
 ## Références et exemples
 
-Le tableau ci-dessous est un **réservoir de références vérifiables** du programme ENS B/L, à mobiliser selon le dossier réel de l'épreuve ; aucune n'est attribuée ici à un document du dossier 2024, qui n'est pas lisible dans la source textuelle.
-
-| Référence (auteur, titre, date) | Ce qu'elle peut apporter | Où elle sert |
+| Référence ou exemple | Apport au raisonnement | Partie |
 |---|---|---|
-| Émile Durkheim, *De la division du travail social* (1893) | Solidarité mécanique / organique, règles et contrat | Définitions du lien social, du droit |
-| Max Weber, *L'Éthique protestante et l'esprit du capitalisme* (1905) | Rationalisation, calcul, désenchantement | Histoire économique, sociologie économique |
-| Marcel Mauss, « Essai sur le don » (*Année sociologique*, 1923-1924) | Échange non marchand, potlatch, lien social | Contre-exemples anthropologiques |
-| Karl Marx, *Le Capital* (1867) | Marchandise, fétichisme, force de travail | Économie politique, critique du marché |
-| Karl Polanyi, *La Grande Transformation* (1944) | Encastrement, marchandises fictives, double mouvement | Sociologie économique, histoire du marché |
-| Norbert Elias, *La Civilisation des mœurs* (1939) | Processus de civilisation, contrôle des pulsions | Sociologie des comportements |
-| Pierre Bourdieu, « Le champ économique » (*Actes de la recherche en sciences sociales*, n° 119, 1997) | Habitus, champs, capital symbolique | Sociologie générale, habitus calculateur |
-| Mark Granovetter, « Economic Action and Social Structure », *American Journal of Sociology* (1985) | Encastrement de l'action économique dans les réseaux | Sociologie économique |
-| Adam Smith, *Recherches sur la nature et les causes de la richesse des nations* (1776) | Division du travail, « main invisible » | Science économique classique |
-| John Maynard Keynes, *Théorie générale de l'emploi, de l'intérêt et de la monnaie* (1936) | Demande effective, rôle de l'État | Macroéconomie, politiques publiques |
+| Adam Smith, *Recherches sur la nature et les causes de la richesse des nations* (1776), livre I, chap. I | La manufacture d’épingles illustre les gains de la spécialisation. | I.1 |
+| Frederick Winslow Taylor, *The Principles of Scientific Management* (1911) | La direction prend en charge la préparation du travail. | I.1 |
+| Émile Durkheim, *De la division du travail social* (1893), livre III, chap. I | Les contacts entre activités complémentaires font percevoir l’utilité de sa tâche. | I.2 |
+| Paul Adler, « “Democratic Taylorism”: The Toyota Production System at NUMMI », dans *Lean Work* (1995) | À Fremont, les ouvriers participent à la définition de procédures très détaillées. | Introduction et I.2 |
+| Luc Boltanski et Ève Chiapello, *Le Nouvel Esprit du capitalisme* (1999) | La critique de la hiérarchie nourrit la valorisation de l’autonomie dans le travail par projets. | I.3 |
+| Marie-Anne Dujarier, *Le Management désincarné* (2015) | L’évaluation à distance repose sur une sélection des aspects mesurables du travail. | II.1 |
+| Bengt Holmström et Paul Milgrom, « Multitask Principal–Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design » (1991) | Une incitation centrée sur la quantité peut détourner les efforts de la qualité. | II.2 |
+| Ronald Coase, « The Nature of the Firm » (1937) | Le coût du recours au marché éclaire le choix entre différentes formes de coordination. | II.3 |
+| Cour de cassation, chambre sociale, 4 mars 2020, n° 19-13.316 | Le choix des horaires est compatible, dans cette affaire, avec un lien de subordination. | II.3 |
+| Albert O. Hirschman, *Exit, Voice, and Loyalty* (1970) | Quitter l’organisation ou tenter de la transformer de l’intérieur. | III.1 et III.2 |
+| Thomas Coutrot et Coralie Perez, *Quand le travail perd son sens*, Dares, document d’études n° 249 (2021), tableau 4 bis | Le score de sens du travail est mis en relation avec la mobilité professionnelle ultérieure. | III.1 |
+| Jean-Yves Bonnefond, *Agir sur la qualité du travail* (2019) | À Flins, les opérateurs participent à la validation des solutions. | III.2 |
+| Corinne Vercher-Chaptal (dir.), rapport TAPAS, *Entreprises plateformes, plateformes collaboratives et communs numériques*, Dares, rapport d’études n° 28 (2022), section 2.2.3 | Le logiciel partagé permet aux collectifs de livreurs de garder la maîtrise des tournées. | III.3 |
 
 ## Introduction et conclusion rédigées
 
 > [!INDICATION]
-> L'introduction doit partir d'une amorce concrète (un fait, un chiffre, une situation du dossier), définir les termes en deux ou trois phrases, poser la problématique et annoncer le plan en trois verbes.
+> Partez d’un geste dont la logique semble paradoxale à première vue. Qu’est-ce que l’interruption de la chaîne révèle de la manière dont on juge le travail d’un ouvrier ?
 
 > [!INDICATION]
-> La conclusion ne résume pas : elle répond à la problématique en deux temps (la thèse tient, mais à quelles conditions / jusqu'où), puis ouvre sur un enjeu contemporain précis.
+> Reprenez ce geste en conclusion. Que changerait une évaluation portant exclusivement sur le temps d’arrêt ?
 
 #### Solution
 
-**Introduction (squelette).** Amorce concrète et datée → définition des termes du sujet appuyée sur le dossier → bornes du sujet → problématique (une question) → annonce du plan (« Nous verrons d'abord que…, nous montrerons ensuite que…, nous nous demanderons enfin… »).
+**Introduction**
 
-**Conclusion (squelette).** Réponse explicite à la problématique, en deux temps (oui, mais / dans quelle mesure) → bilan des apports décisifs du raisonnement → ouverture sur une question voisine ou un enjeu contemporain, sans hors-sujet.
+À Fremont, en Californie, la première voiture de l’usine NUMMI, commune à General Motors et Toyota, sort des chaînes en 1984. Dans cette usine, un ouvrier qui décèle un défaut peut tirer un cordon pour appeler le responsable de son équipe. Si le problème persiste, la chaîne s’arrête. Pourquoi une entreprise qui mesure le temps de chaque geste confie-t-elle aux ouvriers le pouvoir d’interrompre la production ?
+
+Organiser le travail, c’est répartir les tâches et le pouvoir de décision, coordonner les activités, fixer les rythmes et évaluer les résultats. Par rapport au modèle taylorien qui sépare la conception de l’exécution, la nouveauté tient ici au rôle des exécutants dans le contrôle de la qualité et la définition des méthodes. Elle concerne aussi les frontières de l’entreprise, lorsque des plateformes numériques coordonnent les prestations de travailleurs inscrits comme indépendants. Ces changements, intervenus dans les économies industrialisées depuis la fin du XXe siècle, vont-ils dans le même sens ?
+
+S’interroger sur le sens de ces évolutions, c’est en chercher la direction, mais aussi confronter les objectifs que poursuit l’organisation à la signification que chacun donne à son activité. On peut comprendre l’objectif assigné et juger pourtant qu’en l’atteignant, on ferait mal son métier. À quelles conditions l’initiative que les nouvelles organisations du travail sollicitent au nom de l’efficacité permet-elle aux travailleurs de donner du sens à leur activité ?
+
+Nous verrons pourquoi les entreprises ont intérêt à faire appel au jugement des travailleurs, puis comment le contrôle des résultats peut contrarier l’exercice de ce jugement. Nous étudierons enfin comment les travailleurs peuvent à leur tour infléchir les règles qui définissent le travail bien fait.
+
+**Conclusion**
+
+Les nouvelles organisations du travail ne dessinent donc pas une marche uniforme vers l’autonomie. Une entreprise peut solliciter le jugement de chacun pour améliorer la production et en restreindre l’usage par les critères qu’elle impose. L’initiative donne sens au travail quand elle permet d’en percevoir l’utilité, de développer son savoir-faire et d’agir en accord avec ses valeurs. Ces possibilités dépendent notamment du pouvoir collectif de discuter les objectifs et de réviser les règles. À Fremont, le cordon n’aurait guère de valeur si l’ouvrier qui le tire pour éviter un défaut était jugé sur les seules minutes perdues.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> **Paraphraser le dossier.** Une dissertation « d'après documents fournis » n'est pas une synthèse : on ne résume pas les documents, on les confronte à la question et on raisonne.
+> **Confondre emploi et organisation du travail.** Dire que le nombre d’indépendants évolue ne dit pas qui fixe les prix, les délais ou les méthodes. Précisez quelle décision le travailleur peut prendre et ce que cette décision change pour lui.
 
 > [!PIEGE]
 > **Le plan catalogue.** Citer des auteurs ou des exemples à la suite sans fil conducteur, ou un plan « pour / contre » mécanique, fait perdre la démonstration. Chaque partie doit répondre à une insuffisance de la précédente.
@@ -139,16 +158,12 @@ Le tableau ci-dessous est un **réservoir de références vérifiables** du prog
 > **Références et exemples imprécis.** Auteur, titre et date exacts ; exemples datés, localisés et exploités. Toute citation entre guillemets doit être exacte mot pour mot.
 
 > [!JURY]
-> Aucun rapport de jury de la session 2024 n'est lisible localement (le rapport officiel est publié sur concours-bce.com, septembre 2024). On retient, formulées sans guillemets et sans attribution nominative, les exigences générales des rapports BCE des épreuves de dissertation : problématiser effectivement le sujet, définir les termes au service de la réflexion, appuyer la démonstration sur des références exactes et des exemples précis, datés et localisés, soigner le plan et l'exposition ainsi que la correction de la langue.
+> Dans son rapport de 2024, le jury relève que des copies traitent d’abord les mutations de l’organisation du travail, puis le sens du travail sans les relier. Il valorise les raisonnements qui s’appuient sur des enquêtes ou des cas précis et signale les risques d’un graphique économique sans rapport avec la question posée.
 
 ## Bilan
 
-**Méthode à retenir.** (1) Lire le dossier crayon en main : thèse, mouvement, notions, exemples de chaque document, puis tableau de confrontation. (2) Analyser la question : forme, termes, présupposés, bornes, hors-sujet. (3) Problématique = tension entre deux lectures, une seule question. (4) Plan en 2-3 parties démonstratives, transitions nommées, plan annoncé et lisible sans numérotation apparente. (5) Références exactes (auteur, titre, date), exemples datés et exploités, dossier lu en entier sans paraphrase. (6) Gestion du temps : dossier d'abord, rédaction jamais commencée avant d'avoir un plan tenable, 20 min de relecture.
+**Méthode à retenir.** Pour vérifier un paragraphe, posez trois questions. Quelle règle a changé ? Quel problème de production ou de coordination doit-elle résoudre ? Que permet-elle ou empêche-t-elle de faire pour ceux qui travaillent ? Pour étudier l’effet en retour, cherchez un cas où les exigences du métier conduisent à changer la règle.
 
-**Notions et références à revoir.** Sociologie classique (Durkheim, Weber, Mauss, Marx, Simmel), sociologie contemporaine (Bourdieu, Elias, Goffman), sociologie économique (Polanyi, Granovetter, Zelizer, Callon, White), science économique (Smith, Keynes, Hayek, Becker), histoire économique et sociale, philosophie sociale — selon le dossier réel de l'épreuve.
+**Notions à revoir.** Division horizontale et verticale du travail, coûts de transaction, incitations, autonomie, cohérence éthique, défection et prise de parole.
 
-**Sujets voisins transposables.** Toute dissertation de sciences sociales « d'après documents fournis » (BCE B/L, autres sessions) se traite avec la même trame : dossier → définitions → constats → thèse → limites → conclusion.
-
-**Compléments de cours — lire un dossier documentaire.** Pour chaque document : identifier l'auteur, le titre, la date, le genre (article scientifique, extrait d'ouvrage, données statistiques, texte littéraire ou juridique) ; noter la thèse en une phrase, le mouvement de l'argumentation, trois notions-clés, les exemples donnés. Puis confronter : tableau à double entrée (questions du sujet × documents), en notant convergences, divergences et silences. C'est ce tableau qui fournit la matière de la problématique et des parties.
-
-**Compléments de cours — les couples notionnels usuels en sciences sociales B/L.** Le programme de la filière invite à raisonner par couples : individu et société, nature et culture, marché et État, égalité et liberté, don et marchandise, tradition et modernité, individu et institutions, local et global, norme et déviance, pouvoir et légitimité. Dans une dissertation, chaque terme du sujet gagne à être pensé dans un tel couple : la définition du terme vaut prise de position dans le débat que le couple organise.
+**Pour s’entraîner.** Un indicateur de productivité peut-il nuire à l’efficacité ? Le travail indépendant garantit-il l’autonomie ? Pour le premier sujet, reprenez le coût des appels répétés. Pour le second, comparez le pouvoir de décision du chauffeur et celui des livreurs associés.
