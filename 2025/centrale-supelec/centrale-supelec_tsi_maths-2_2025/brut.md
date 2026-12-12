@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure 4 heures, calculatrice autorisée. Ses 48 questions relient trois problèmes : décrire l’orthogonal de l’image d’une matrice, calculer une projection orthogonale, puis ajuster une droite à des observations par la méthode des moindres carrés. La dernière partie étudie l’espérance des coefficients estimés. On identifie $M_{r,1}(\mathbb R)$ à l’espace euclidien $\mathbb R^r$ des vecteurs colonnes.
@@ -25,7 +27,7 @@ $$\boxed{\operatorname{Im} A=\operatorname{Vect}(C_1,\ldots,C_p)}.$$
 
 On a $C_3=C_2$. Les colonnes $C_1,C_2,C_4$ sont indépendantes car
 $$\det\begin{pmatrix}1&1&1\\0&1&1\\1&0&1\end{pmatrix}=1.$$
-Ainsi **$(C_1,C_2,C_4)$ est une base de $\operatorname{Im} A$, qui est égal à $\mathbb R^3$.**
+Ainsi **$(C_1,C_2,C_4)$ est une base de l’image de $A$, qui est égale à $\mathbb R^3$.**
 
 ### Q3
 #### Solution
@@ -250,7 +252,7 @@ Les colonnes $u$ et $a$ ne sont pas colinéaires : elles forment une base de $\o
 ### Q34
 #### Solution
 
-En un extremum de $g$ sur l’ouvert $\mathbb R^2$, le gradient s’annule. D’après Q32, la colonne $\alpha=(\alpha_1,\alpha_2)^\top$ vérifie donc $A^\top A\alpha=A^\top b$. Par Q33,
+D’après Q30, $g$ est de classe $C^1$ sur l’ouvert $\mathbb R^2$. Son gradient s’annule donc en tout extremum. D’après Q32, la colonne $\alpha=(\alpha_1,\alpha_2)^\top$ vérifie alors $A^\top A\alpha=A^\top b$. Par Q33,
 $$\boxed{\alpha=(A^\top A)^{-1}A^\top b}.$$
 
 ### Q35
@@ -264,7 +266,7 @@ $$\boxed{p_F(b)=A\alpha}.$$
 
 Le résidu $b-A\alpha$ est orthogonal à $F$, tandis que $A(x-\alpha)\in F$. Par Pythagore,
 $$g(x)=g(\alpha)+\|A(x-\alpha)\|^2.$$
-Ainsi **$g(\alpha)$ est le minimum de $g$**. L’égalité n’a lieu que pour $x=\alpha$, car les colonnes de $A$ sont indépendantes.
+Ainsi **$g(\alpha)$ est le minimum de $g$**. L’égalité $g(x)=g(\alpha)$ n’a lieu que pour $x=\alpha$, car les colonnes de $A$ sont indépendantes.
 
 ### III – Une autre expression de la solution du problème de minimisation de $g$
 
@@ -282,7 +284,7 @@ S_{a,b}&=\sum_i a_ib_i-m_b\sum_i a_i-m_a\sum_i b_i+n m_a m_b\\
 ### Q38
 #### Solution
 
-La $i$-ième composante de $a-m_a u$ est $a_i-m_a$. La somme de leurs carrés est $S_{a,a}$, donc
+Les composantes de $a-m_a u$ sont les $a_i-m_a$. La somme de leurs carrés est $S_{a,a}$, donc
 $$\boxed{S_{a,a}=\|a-m_a u\|^2}.$$
 
 ### Q39
@@ -320,14 +322,14 @@ $$\boxed{(\alpha_1,\alpha_2)=(1,1/8)}.$$
 ### Q43
 #### Solution
 
-Les nombres $x_1,x_2,a_i$ sont déterministes et $E_i$ est centrée. Par linéarité,
+Les nombres $x_1,x_2,a_i$ sont déterministes et $\mathcal{E}_i$ est centrée. Par linéarité,
 $$\boxed{\mathbb E[B_i]=x_1+x_2 a_i}.$$
 Si l’on impose aussi, comme dans le texte, que les $B_i$ aient tous la même loi, leurs espérances sont égales. Les $a_i$ n’étant pas tous égaux, cela impose $x_2=0$. Les formules du modèle à erreurs centrées restent valables avec cette restriction.
 
 ### Q44
 #### Solution
 
-Ajouter une constante ne change pas la variance. Comme $E_i$ a pour écart type $\sigma$, on obtient
+Ajouter une constante ne change pas la variance. Comme $\mathcal{E}_i$ a pour écart type $\sigma$, on obtient
 $$\boxed{\operatorname{Var}(B_i)=\sigma^2}.$$
 
 ### Q45
