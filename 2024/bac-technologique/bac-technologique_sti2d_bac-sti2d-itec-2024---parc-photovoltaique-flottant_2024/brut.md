@@ -4,6 +4,8 @@
 
 **Rédaction** · Claude Opus 5.5 Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve d'enseignement de spécialité « Ingénierie, innovation et développement durable » du baccalauréat technologique STI2D, enseignement spécifique Innovation technologique et éco-conception (ITEC), session 2024 (jeudi 12 septembre 2024, 4 heures, calculatrice autorisée). Le support est le parc photovoltaïque flottant de Saint-Élix-le-Château (Haute-Garonne) : deux îlots de flotteurs portant 34 000 panneaux de 425 Wc sur le lac du Vignoble, plan d'eau de 27,6 ha.
@@ -25,15 +27,15 @@ On répartit la production annuelle du parc, $P = 15\,450$ MWh, selon les propor
 
 | Filière | Proportion | W : énergie produite (MWh/an) | M : émission annuelle (t CO₂eq) |
 |---|---|---|---|
-| Gaz (donné) | 6,3 % | 0,063 × 15 450 = 973,35 | 0,429 × 973,35 = 417,56 |
+| Gaz (donné) | 6,3 % | 0,063 × 15 450 = 973,35 | 0,429 × 973,35 = 417,56715 ≈ 417,57 |
 | Charbon | 0,7 % | 0,007 × 15 450 = 108,15 | 0,986 × 108,15 ≈ 106,64 |
 | Fioul | 0,4 % | 0,004 × 15 450 = 61,80 | 0,777 × 61,80 ≈ 48,02 |
 
-Masse totale émise par les filières carbonées :
+Le DR1 affiche 417,56 t pour le gaz par troncature. En conservant les valeurs non arrondies, on obtient la masse totale émise par les filières carbonées sur un an.
 
 $$\begin{aligned}
-M_{\text{tot}} &= 417{,}56 + 106{,}64 + 48{,}02 \\
-&\approx 572{,}2\ \text{t CO}_2\text{eq}
+M_{\text{tot}} &= 417{,}56715 + 106{,}6359 + 48{,}0186 \\
+&= 572{,}22165\ \text{t CO}_2\text{eq}
 \end{aligned}$$
 
 Le solaire ayant un impact nul en exploitation (DT1), produire ces 15 450 MWh avec la centrale plutôt qu'avec le mix français évite ces émissions :
@@ -50,7 +52,7 @@ $$\begin{aligned}
 
 **Le parc recouvre environ 43,5 % du plan d'eau.** Le cahier des charges (DT3, exigence Id 25 « Occuper une surface limitée ») impose d'occuper moins de 50 % de la surface totale du plan d'eau : 43,5 % < 50 %, **l'exigence est respectée**.
 
-Argumentation : plus de la moitié du lac, soit 27,6 − 12 = 15,6 ha, reste découverte. La lumière y atteint l'eau : la photosynthèse des algues et des plantes aquatiques se poursuit, l'eau reste oxygénée et le biotope aquatique est préservé. La marge restante permet aussi de respecter l'éloignement de 20 m des berges.
+Plus de la moitié du lac, soit 27,6 − 12 = 15,6 ha, reste découverte. La lumière qui y pénètre permet la photosynthèse des algues et des plantes aquatiques, ce qui contribue à l'oxygénation de l'eau. La distance de 20 m aux berges dépend de l'implantation des îlots et ne se déduit pas du seul taux de recouvrement.
 
 ### Q1.4
 #### Solution
@@ -90,7 +92,7 @@ $$\boxed{S_{\text{épargnée}} \approx 16{,}6\ \text{ha de terres cultivables}}$
 
 - En exploitation, le photovoltaïque n'émet pas de CO₂ (DT1). Par rapport au mix français, le parc évite environ 572 t CO₂eq par an (Q1.2). S'il remplaçait une production entièrement au gaz, l'économie atteindrait 0,429 × 15 450 ≈ 6 630 t CO₂eq par an, et environ 15 200 t pour le charbon.
 - Il n'entre pas en concurrence avec l'agriculture : environ 16,6 ha de terres cultivables épargnés (Q1.4), sur un plan d'eau jusque-là inexploité.
-- Le recouvrement limité à 43,5 % préserve la photosynthèse (Q1.3) ; l'ombrage limite l'évaporation (Q3.3) ; le refroidissement par l'eau améliore le rendement ; la faible hauteur (44 cm) réduit l'impact visuel.
+- Le recouvrement limité à 43,5 % laisse passer la lumière nécessaire à la photosynthèse sur la partie découverte (Q1.3). L'ombrage limite l'évaporation (Q3.3), le refroidissement par l'eau améliore le rendement et la faible hauteur (44 cm) réduit l'impact visuel.
 
 **Limites.**
 
@@ -128,7 +130,7 @@ P_{C25} &= 0{,}92 \times P_c \\
 
 $$\boxed{P_{C25} \approx 13{,}3\ \text{MWc}}$$
 
-Le cahier des charges (DT3, exigence Id 1.3) demande une puissance installée d'au moins 13 MWc après 25 ans de fonctionnement : 13,3 MWc ≥ 13 MWc, **l'installation est conforme**. Avec le taux de dégradation annuel maximal de 0,25 %, on trouverait 14,45 × (1 − 25 × 0,0025) ≈ 13,55 MWc ; la garantie de 92 % est la valeur la plus prudente.
+Le cahier des charges (DT3, exigence Id 1.3) demande une puissance installée d'au moins 13 MWc après 25 ans de fonctionnement : 13,3 MWc ≥ 13 MWc, **l'installation est conforme**. Le DT4 donne directement la puissance minimale garantie à 25 ans. Le taux annuel maximal de 0,25 % ne suffit pas à justifier une perte linéaire de 25 × 0,25 % de la puissance nominale.
 
 ### Q2.3
 #### Solution
@@ -160,7 +162,7 @@ Identifiants des flux sur le DR4 :
 | Position de montage | **À l'air libre** (structure flottante indépendante, non intégrée à un bâtiment) |
 | Puissance crête (kWc) | 20 × 0,425 = **8,5 kWc** |
 | Inclinaison (°) | **11** |
-| Azimut (°) | **15** (vers l'est du sud ; PVGIS compte l'azimut depuis le sud, négatif vers l'est, d'où une saisie à −15°) |
+| Azimut (°) | **15** (valeur donnée p. 7 pour le DR5). PVGIS compte les angles depuis le sud, positivement vers l'ouest. Un décalage de 15° vers l'est, comme le suggère le DT8, se saisit donc −15°. |
 
 ### Q2.6
 #### Solution
@@ -168,11 +170,11 @@ Ligne « Total » du DT8 (inclinaison 11°) :
 
 $$\boxed{E_{an} = 10\,002{,}5\ \text{kWh}}$$
 
-valeur à reporter dans la première colonne du DR6.
+On reporte ce total dans la première colonne du DR6. Les douze valeurs mensuelles de la colonne $E_m$ donnent pourtant 11 967,5 kWh, soit 1 965 kWh de plus. Pour les Q2.7 et Q2.8, on conserve les 10 002,5 kWh imprimés, puisque la consigne demande de relever le total.
 
 ### Q2.7
 #### Solution
-Les distances du DR6 (158, 205, 251) sont en centimètres, comme sur la figure 4 : $D_p$ vaut 1,58 m, 2,05 m et 2,51 m.
+Le DR6 indique des mètres, mais la figure 4 cote $D_p$ en centimètres. Vu les dimensions des panneaux, on interprète 158, 205 et 251 comme des centimètres, soit 1,58 m, 2,05 m et 2,51 m. On calcule $R_A = E_{an}/D_p$.
 
 $$\begin{aligned}
 R_{A,11} &= \frac{10\,002{,}5}{1{,}58} \\
@@ -195,11 +197,13 @@ R_{A,35} &= \frac{13\,053}{2{,}51} \\
 | Énergie Ean (kWh) | 10 002,5 | 12 673 | 13 053 |
 | Ratio RA (kWh·m⁻¹) | **≈ 6 331** | **≈ 6 182** | **≈ 5 200** |
 
+Avec l'unité « m » prise à la lettre dans le DR6, on obtiendrait respectivement 63,31, 61,82 et 52,00 kWh/m. Le classement reste le même.
+
 ### Q2.8
 #### Solution
-Plus une rangée est inclinée, plus elle produit (de 10 003 à 13 053 kWh entre 11° et 35°), mais plus son ombre portée est longue : il faut écarter davantage les rangées (de 1,58 à 2,51 m). Sur un plan d'eau de surface limitée, le critère pertinent est l'énergie produite par mètre de plan d'eau occupé : **le ratio RA est maximal à 11°** (environ 2,4 % de plus qu'à 22° et 22 % de plus qu'à 35°). On place donc plus de rangées, et la production totale injectée est la plus grande.
+Dans les trois configurations du DR6, plus une rangée est inclinée, plus elle produit (de 10 003 à 13 053 kWh entre 11° et 35°), mais plus son ombre portée est longue : il faut écarter davantage les rangées (de 1,58 à 2,51 m). Sur un plan d'eau de surface limitée, le critère pertinent est l'énergie produite par mètre de plan d'eau occupé : **le ratio RA est maximal à 11°** (environ 2,4 % de plus qu'à 22° et 22 % de plus qu'à 35°). À largeur de rangée fixée, on peut ainsi installer davantage de rangées sur la même surface. À nombre de rangées fixé, c'est en revanche la configuration à 35° qui produit le plus.
 
-**Paramètres influents** : l'inclinaison α et la distance entre rangées $D_p$ (ombrage mutuel), l'orientation (azimut proche du sud), et dans une moindre mesure la température des panneaux (refroidis par l'eau) et leur rendement. Le choix de 11° optimise la production dans l'espace disponible ; il limite aussi la hauteur du parc (44 cm), la prise au vent et l'impact visuel.
+**Paramètres influents** : l'inclinaison α et la distance entre rangées $D_p$ (ombrage mutuel), l'orientation (azimut proche du sud), la température des panneaux (refroidis par l'eau) et leur rendement. Parmi les trois configurations étudiées, le choix de 11° optimise la production dans l'espace disponible ; il limite aussi la hauteur du parc (44 cm), la prise au vent et l'impact visuel.
 
 ## Partie commune — Partie 3 : comment maintenir des modules photovoltaïques en surface d'un plan d'eau en toute sécurité et en minimisant les impacts environnementaux ?
 
@@ -221,36 +225,36 @@ S &= (1\,046 + 758) \times 1\,812 \\
 
 $$\boxed{S \approx 3{,}27\ \text{m}^2}$$
 
-Surface de masque, en retirant les surfaces hachurées qui laissent passer le rayonnement :
+Dans le rectangle du DT10, on compte **deux ouvertures oblongues** de surface $S_1$ chacune et **quatre bandes rectangulaires** de surface $S_2$ chacune. On les retranche toutes pour obtenir la surface de masque.
 
 $$\begin{aligned}
-S_m &= S - S_1 - S_2 \\
-&= 3\,268\,848 - 63\,248 - 35\,140 \\
-&= 3\,170\,460\ \text{mm}^2
+S_m &= S - 2S_1 - 4S_2 \\
+&= 3\,268\,848 - 2 \times 63\,248 - 4 \times 35\,140 \\
+&= 3\,001\,792\ \text{mm}^2
 \end{aligned}$$
 
-$$\boxed{S_m \approx 3{,}17\ \text{m}^2}$$
+$$\boxed{S_m \approx 3{,}00\ \text{m}^2}$$
 
-Pour les 34 000 panneaux :
+Pour les 34 000 panneaux, on garde la valeur non arrondie en mètres carrés.
 
 $$\begin{aligned}
-S_{mt} &= 34\,000 \times 3{,}170\,46 \\
-&\approx 107\,800\ \text{m}^2
+S_{mt} &= 34\,000 \times 3{,}001\,792 \\
+&= 102\,060{,}928\ \text{m}^2
 \end{aligned}$$
 
-$$\boxed{S_{mt} \approx 10{,}8\ \text{ha}}$$
+$$\boxed{S_{mt} \approx 10{,}2\ \text{ha}}$$
 
-soit environ 39 % de la surface du lac, ce qui est cohérent avec les 12 ha des îlots (Q1.3).
+Le masque représente environ 37 % des 27,6 ha du lac. Il est inférieur à l'emprise de 12 ha des îlots (Q1.3) puisque les ouvertures laissent passer la lumière.
 
 ### Q3.3
 #### Solution
 La centrale agit sur les facteurs d'évaporation listés :
 
-- **surface exposée** : environ 10,8 ha sur 27,6 ha sont masqués (Q3.2), la surface libre exposée au soleil et au vent diminue d'environ 39 % ;
-- **apport de chaleur** : les panneaux interceptent le rayonnement solaire, l'eau ombragée se réchauffe moins ;
-- **vent** : les îlots font écran, l'air au ras de l'eau est moins renouvelé ;
-- **humidité de l'air** : sous les panneaux, l'air confiné se charge en vapeur d'eau et reste humide, ce qui ralentit l'évaporation ;
-- **type de matériau** : les flotteurs en plastique étanche recouvrent l'eau sans laisser de surface d'évaporation.
+- **Surface exposée** — Les panneaux et les flotteurs masquent environ 10,2 ha, soit 37 % du lac (Q3.2).
+- **Apport de chaleur** — Les panneaux interceptent le rayonnement solaire, si bien que l'eau ombragée se réchauffe moins.
+- **Vent** — Les îlots peuvent ralentir le renouvellement de l'air au ras de l'eau.
+- **Humidité de l'air** — L'air moins renouvelé sous les panneaux peut se charger en vapeur d'eau, ce qui ralentit l'évaporation.
+- **Type de matériau** — Les flotteurs en plastique étanche réduisent la surface de contact direct entre l'eau et l'air.
 
 **La centrale limite donc l'évaporation et préserve la ressource en eau du lac.**
 
@@ -261,19 +265,19 @@ La surface grisée est le rectangle extérieur privé de l'évidement oblong cen
 $$\begin{aligned}
 S_{\text{évidement}} &= a \times d + \frac{\pi d^2}{4} \\
 &= 631 \times 315 + \frac{\pi \times 315^2}{4} \\
-&\approx 198\,765 + 77\,932 \\
-&\approx 276\,697\ \text{mm}^2
+&\approx 198\,765 + 77\,931 \\
+&\approx 276\,696\ \text{mm}^2
 \end{aligned}$$
 
 $$\begin{aligned}
 S_a &= L \times l - S_{\text{évidement}} \\
-&= 1\,890 \times 980 - 276\,697 \\
-&\approx 1\,575\,503\ \text{mm}^2
+&\approx 1\,890 \times 980 - 276\,696 \\
+&\approx 1\,575\,504\ \text{mm}^2
 \end{aligned}$$
 
 $$\boxed{S_a \approx 1{,}58\ \text{m}^2}$$
 
-L'énoncé arrondit ensuite cette valeur à 1,60 m².
+La Q3.5 impose ensuite la valeur approchée de 1,60 m².
 
 ### Q3.5
 #### Solution
@@ -291,7 +295,7 @@ $$\boxed{h_i = 21{,}5\ \text{mm}}$$
 
 ### Q3.6
 #### Solution
-**Oui, la structure reste en surface** : la hauteur d'immersion (21,5 mm) est bien inférieure à l'épaisseur du flotteur (150 mm), il reste environ 128,5 mm de franc-bord. Le flotteur ne serait totalement immergé que pour une masse de 1 000 × 1,60 × 0,150 = 240 kg, soit environ sept fois la masse de l'ensemble : la réserve de flottabilité couvre le passage du personnel de maintenance, la pluie ou les efforts du vent.
+**Oui, la structure reste en surface.** La hauteur d'immersion (21,5 mm) est bien inférieure à l'épaisseur du flotteur (150 mm). Il reste environ 128,5 mm de franc-bord. Le flotteur ne serait totalement immergé que pour une masse de 1 000 × 1,60 × 0,150 = 240 kg, soit environ sept fois la masse de l'ensemble. La flottaison est donc vérifiée pour le module de 34,4 kg à l'équilibre.
 
 ## Partie commune — Partie 4 : comment stabiliser la position de la centrale sur le lac ?
 
@@ -321,21 +325,21 @@ Pour 6 404 N·m, colonne « Capacité en tension » du tableau L5K-200 (DT13) :
 
 $$\boxed{T_{A\,L5K} = 47{,}3\ \text{kN}}$$
 
-(10 628 lbs, soit 4 821 kg ; valeur qui inclut déjà un facteur de sécurité d'au moins 2).
+Cette force correspond au poids d'une masse d'environ 4 821 kg. Le DT13 inclut déjà un facteur de sécurité d'au moins 2.
 
 ### Q4.5
 #### Solution
 $$\begin{aligned}
 T_{H\,L5K} &= T_{A\,L5K} \times \cos 12^\circ \\
-&= 47{,}3 \times 0{,}978 \\
+&= 47{,}3 \times \cos 12^\circ \\
 &\approx 46{,}3\ \text{kN}
 \end{aligned}$$
 
-Nombre de pieux nécessaires :
+En supposant l'effort réparti également entre les $n$ pieux, il faut $n\,T_{H\,L5K} \geq F_v$.
 
 $$\begin{aligned}
 n &\geq \frac{F_v}{T_{H\,L5K}} \\
-&= \frac{210}{46{,}3} \\
+&\approx \frac{210}{46{,}3} \\
 &\approx 4{,}54
 \end{aligned}$$
 
@@ -355,12 +359,12 @@ Le réseau local est 172.16.64.0/27 : masque 255.255.255.224, soit 32 adresses d
 
 ### Q5.3
 #### Solution
-Sur le schéma, **quatre équipements** sont reliés au réseau local Ethernet en plus du routeur : la caméra 1, la caméra 2 et la station météo (les clients) et le serveur DNS. Le masque /27 laisse $2^{5} - 2 = 30$ adresses d'hôtes, dont une pour le routeur : le réseau peut accueillir jusqu'à 29 équipements.
+La figure 8 montre **trois clients sur le LAN**, les deux caméras et la station météo. Le serveur DNS et le routeur ont d'autres rôles. Le schéma étant partiel, on ignore le nombre total de clients du site. Le masque /27 offre $2^5 - 2 = 30$ adresses d'hôtes, dont une pour le routeur et une pour le serveur DNS. Il reste donc au plus 28 adresses pour des clients, y compris les trois représentés.
 
 Les deux types de réseau :
 
-- **LAN** (réseau local) : le réseau Ethernet de la centrale, limité au site, en adressage privé 172.16.64.0/27 (plage privée 172.16.0.0/12) ;
-- **WAN** (réseau étendu) : Internet, atteint par l'interface WAN du routeur, d'adresse publique 203.0.113.1/30 (/30 : deux adresses utilisables, liaison point à point avec l'opérateur).
+- **LAN** (réseau local) — Le réseau Ethernet de la centrale se limite au site et utilise le sous-réseau privé 172.16.64.0/27 (plage privée 172.16.0.0/12).
+- **WAN** (réseau étendu) — Le routeur relie la centrale à des sites distants via Internet. Le schéma attribue à son interface WAN l'adresse 203.0.113.1/30, réservée à la documentation.
 
 Le routeur interconnecte les deux réseaux : c'est par lui que les données de la centrale rejoignent le logiciel SCADA distant.
 
@@ -428,7 +432,7 @@ $$\boxed{s \approx 6{,}8}$$
 
 ### QA.7
 #### Solution
-$s \approx 6{,}8 \geq 2$ : **la biellette est correctement dimensionnée**, avec une large marge ; elle est même surdimensionnée vis-à-vis de la seule résistance. Cette réserve couvre les rafales, la fatigue due aux vibrations et la corrosion en milieu humide ; une section plus faible économiserait de la matière.
+Pour le vent de 150 km/h étudié, $s \approx 6{,}8 \geq 2$. **La biellette est correctement dimensionnée au regard du critère de résistance imposé.** Cette simulation statique ne permet pas de conclure sur la fatigue ou la corrosion.
 
 ## Partie spécifique ITEC — Partie B : quel matériau choisir pour les flotteurs afin de réduire l'impact environnemental ?
 
@@ -438,7 +442,7 @@ $s \approx 6{,}8 \geq 2$ : **la biellette est correctement dimensionnée**, avec
 |---|---|---|---|
 | Module de Young E (mini 1 000 MPa) | 3 000 MPa (+) | 1 150 MPa (+) | 3 500 MPa (+) |
 | Étanchéité : absorption d'eau (maxi 0,2 %) | 0,2 % (+) | 0,01 % (+) | 0,25 % (−) |
-| Densité (maxi 1,36 g/cm³) | 1,36 (+) | 0,95 (+) | 1,39 (−) |
+| Masse volumique (« densité » du DRS3, maxi 1,36 g/cm³) | 1,36 (+) | 0,95 (+) | 1,39 (−) |
 | Température maxi d'utilisation (60 °C) | 60 °C (+) | 90 °C (+) | 100 °C (+) |
 | Température mini d'utilisation (mini −15 °C) | −16 °C (+) | −50 °C (+) | −20 °C (+) |
 | Bilan | 5 +, 0 − | **5 +, 0 −** | **3 +, 2 −** |
@@ -469,13 +473,13 @@ Les études couvrent les **cinq étapes du cycle de vie** (DTS4) :
 
 ### QB.5
 #### Solution
-**Le PEHD est le matériau le plus adapté.** À performances technologiques égales (5 + chacun, QB.1), il a le plus faible impact sur tous les indicateurs : empreinte carbone et acidification divisées par deux environ, eutrophisation de l'eau (critère essentiel pour un flotteur posé sur un lac) divisée par plus de deux, énergie consommée réduite d'environ 39 %, coût divisé par deux. De plus, sa densité inférieure à 1 (0,95 g/cm³) aide la flottaison, il n'absorbe pratiquement pas d'eau (0,01 %) et il supporte le mieux le froid (−50 °C).
+**Le PEHD est le matériau le plus adapté.** Le PEHD et le PVC satisfont tous deux aux cinq critères de la QB.1. Par rapport au PVC, le PEHD divise environ par deux l'empreinte carbone et l'acidification de l'air. Il réduit de plus de moitié l'eutrophisation de l'eau, critère essentiel pour un flotteur posé sur un lac. La consommation d'énergie diminue d'environ 39 % et le coût d'environ 52 %. De plus, sa masse volumique (0,95 g/cm³), inférieure à celle de l'eau (1 g/cm³), favorise la flottaison. Il n'absorbe pratiquement pas d'eau (0,01 %) et il supporte le mieux le froid (−50 °C).
 
 ## Partie spécifique ITEC — Partie C : la liaison entre les flotteurs d'accès est-elle adaptée aux conditions de houle ?
 
 ### QC.1
 #### Solution
-En position 1, le flotteur 2 relie la liaison pivot du creux à celle de la crête : la dénivellation entre ses deux liaisons vaut la hauteur des vagues, 60 cm, pour un entraxe de 1 m. L'angle β est mesuré entre la verticale et le flotteur :
+En position 1, le flotteur 2 relie le creux à la crête. Le DTS6 donne un entraxe de 1 m et une hauteur de vague cotée « 60 » sans unité. On l'interprète comme 60 cm, soit 0,60 m, ce que permet de vérifier le DRS5. L'angle β est mesuré entre la verticale et le flotteur.
 
 $$\begin{aligned}
 \cos\beta &= \frac{0{,}60}{1} \\
@@ -521,15 +525,15 @@ C'est cohérent avec la composition du DTS7 : les deux flotteurs tournent en sen
 
 ### QC.5
 #### Solution
-La vitesse de frottement maximale, 0,4 m/s, est inférieure à la limite de 1 m/s (marge d'un facteur 2,5). Comme elle a été calculée pour la vitesse de rotation maximale, la condition est vérifiée pendant toute l'oscillation : **la liaison pivot entre les flotteurs résiste à la houle** sans risque d'usure prématurée.
+La vitesse de frottement maximale, 0,4 m/s, est inférieure à la limite de 1 m/s (marge d'un facteur 2,5). **La liaison pivot respecte donc le critère de vitesse de frottement pendant toute l'oscillation étudiée.** Ce seul contrôle ne permet pas d'exclure toute usure prématurée.
 
 ## Bilan
 
 - **Partie 1** : 572 t CO₂eq évitées par an par rapport au mix français ; 43,5 % du lac recouvert (< 50 %) ; 16,6 ha de terres cultivables épargnés ; le parc flottant est le moins impactant (3 + contre 1 +).
-- **Partie 2** : $P_c$ = 14,45 MWc ; $P_{C25}$ ≈ 13,3 MWc ≥ 13 MWc ; flux DC BT, AC BT, AC HTA, onduleur DC → AC ; PVGIS : silicium monocristallin, à l'air libre, 8,5 kWc, 11°, 15° ; $E_{an}$ = 10 002,5 kWh ; RA ≈ 6 331, 6 182 et 5 200 kWh/m : 11° optimise la production par mètre de plan d'eau.
-- **Partie 3** : pilotis et fond de l'étang, plancher et piliers ; $S$ ≈ 3,27 m², $S_m$ ≈ 3,17 m², $S_{mt}$ ≈ 10,8 ha ; évaporation limitée ; $S_a$ ≈ 1,58 m² ; $h_i$ = 21,5 mm < 150 mm, la structure flotte.
+- **Partie 2** : $P_c$ = 14,45 MWc ; $P_{C25}$ ≈ 13,3 MWc ≥ 13 MWc ; flux DC BT, AC BT, AC HTA, onduleur DC → AC ; PVGIS : silicium monocristallin, à l'air libre, 8,5 kWc, 11°, azimut de 15° selon l’énoncé ; $E_{an}$ = 10 002,5 kWh ; RA ≈ 6 331, 6 182 et 5 200 kWh/m : 11° optimise la production par mètre de plan d'eau.
+- **Partie 3** : pilotis et fond de l'étang, plancher et piliers ; $S$ ≈ 3,27 m², $S_m$ ≈ 3,00 m², $S_{mt}$ ≈ 10,2 ha ; évaporation limitée ; $S_a$ ≈ 1,58 m² ; $h_i$ = 21,5 mm < 150 mm, la structure flotte.
 - **Partie 4** : rafale de 33,7 m/s ; $F_v$ ≈ 210 kN ; couple retenu 6 404 N·m, $T_A$ = 47,3 kN, $T_H$ ≈ 46,3 kN : 5 pieux.
-- **Partie 5** : flux d'information ; caméra 2 en 172.16.64.10/27 ; quatre équipements sur le LAN (jusqu'à 29), LAN privé et WAN public reliés par le routeur.
+- **Partie 5** — Le flux transporte de l'information. L'adresse 172.16.64.10/27 convient à la caméra 2 si elle est libre. Trois clients figurent sur le LAN, que le routeur relie au WAN.
 - **Partie A** : α ≈ 11,3°, conforme ; quatre forces ; biellette soumise à deux forces opposées de 302 N (20 mm), en compression ; $s$ ≈ 6,8 ≥ 2.
 - **Partie B** : PVC et PEHD retenus, PETP écarté ; cinq étapes du cycle de vie ; PEHD choisi (impacts environ deux fois plus faibles que le PVC).
 - **Partie C** : β ≈ 53,1° ; θ ≈ 73,7° ; ωMAXI = 4 rad/s pour β = 90° (flotteur horizontal) ; vitesse de frottement 0,4 m/s < 1 m/s, liaison adaptée.
