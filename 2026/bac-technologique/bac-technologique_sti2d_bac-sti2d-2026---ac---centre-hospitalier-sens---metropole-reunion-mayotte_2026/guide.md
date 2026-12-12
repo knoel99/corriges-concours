@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’extension du centre hospitalier de Sens comprend une hélistation en toiture destinée aux transferts sanitaires urgents. L’épreuve dure 3 h 30 et autorise la calculatrice dans les conditions de la page de garde. Les deux parties sont indépendantes et se traitent sur des copies distinctes.
@@ -301,7 +303,9 @@ Sur le DR4, inscrire **4 8 4 1** dans les quatre cases hexadécimales. Insérer 
 
 #### Solution
 
-Dans **F-HAGE**, F est la marque de nationalité française. D’après le DT5, la série F-H désigne un **aéronef civil certifié**. **Oui au regard du critère de certification vérifiable par l’immatriculation.** Le DT5 limite aussi l’utilisation aux hélicoptères de la sécurité civile et de la gendarmerie. Pour statuer sur l’autorisation opérationnelle, il faut rattacher l’immatriculation à un service admis, par exemple en la comparant à la liste des appareils autorisés.
+Dans **F-HAGE**, F est la marque de nationalité française. D’après le DT5, la série F-H désigne un **aéronef civil certifié**. L’appareil satisfait donc au critère de certification indiqué dans la partie 3.
+
+Le DT5 réserve aussi l’héliport aux hélicoptères de la Sécurité civile ou de la Gendarmerie. La série F-H ne renseigne pas sur le service qui exploite l’appareil. **L’autorisation d’atterrir reste donc à confirmer**, par exemple en vérifiant que F-HAGE figure sur la liste des appareils de ces deux services.
 
 ## Partie 4 — La batterie du système Hélilock est-elle suffisamment dimensionnée ?
 
@@ -469,7 +473,9 @@ $$
 \frac{E_{\mathrm{bat}}}{960\,\mathrm{Wh}} \approx 4{,}17
 $$
 
-Avec 4 batteries, l’énergie stockée serait de $3\,840\,\mathrm{Wh}$. Avec 5 batteries, elle est de $4\,800\,\mathrm{Wh}$, ce qui couvre les $4\,000\,\mathrm{Wh}$ calculés en Q4.8. **Le minimum est de 5 batteries. Les 6 batteries présentes assurent donc les 20 cycles sans recharge dans le modèle de l’exercice.**
+Avec 4 batteries, l’énergie stockée serait de $3\,840\,\mathrm{Wh}$. Avec 5 batteries, elle est de $4\,800\,\mathrm{Wh}$, ce qui couvre les $4\,000\,\mathrm{Wh}$ calculés en Q4.8. **Avec l’hypothèse de Q4.8, le minimum est de 5 batteries. Les 6 batteries présentes assurent donc les 20 cycles sans recharge dans le modèle de l’exercice.**
+
+Le sujet ne précise pas où sont mesurés les $60\,\mathrm{Wh}$ « consommés » par cycle. Si cette valeur est déjà prélevée sur les batteries, elle inclut les pertes de la chaîne. Les 20 cycles demandent alors $1\,200\,\mathrm{Wh}$ à la source, sans nouvelle division par le rendement. Comme $1\,200/960=1{,}25$, deux batteries suffiraient dans ce cas. Les six batteries conviennent dans les deux cas.
 
 ## Partie A — La structure métallique proposée est-elle correctement dimensionnée pour assurer la stabilité et la sécurité de l’hélistation ?
 
@@ -561,17 +567,17 @@ $$
 \boxed{f_{\max} = 1{,}76\times10^{-3}\,\mathrm{m}}
 $$
 
-La travée concernée relie les appuis 3 et 4. En utilisant les abscisses lues sur le diagramme de flèche, on calcule
+La travée concernée relie les appuis 3 et 4. Sa longueur est la différence de leurs abscisses.
 
 $$
 L = x_4-x_3
 $$
 
 $$
-\boxed{L \approx 7{,}16\,\mathrm{m}}
+\boxed{L \approx 7{,}2\,\mathrm{m}}
 $$
 
-La lecture à $7{,}2\,\mathrm{m}$ rend compte de la précision du repérage graphique.
+Sur le diagramme de flèche du DTS3, la différence $12{,}6-5{,}44$ donne $7{,}16\,\mathrm{m}$ avant arrondi. L’abscisse de l’appui 4 n’y est donnée qu’au dixième de mètre. Sur le diagramme de moment du même document, on lit $12{,}64\,\mathrm{m}$ pour cet appui. Les deux lectures donnent la même portée au dixième de mètre.
 
 ### QA.6
 
@@ -580,7 +586,7 @@ La lecture à $7{,}2\,\mathrm{m}$ rend compte de la précision du repérage grap
 
 #### Solution
 
-L’exigence 6.3 fixe une flèche maximale admissible de $L/350$. On applique ce rapport à la longueur de la travée qui fléchit le plus.
+L’exigence 6.3 fixe une flèche maximale admissible de $L/350$. Pour le calcul, on utilise les abscisses des appuis 3 et 4 cotées au centimètre sur le schéma mécanique du DTS2. La portée vaut donc $(12{,}63-5{,}44)\,\mathrm{m}$, soit $7{,}19\,\mathrm{m}$.
 
 $$
 f_{\mathrm{lim}} = \frac{L}{350}
@@ -641,7 +647,7 @@ Ce rapport est supérieur à 1 et traduit une marge sur la contrainte calculée.
 
 ## Partie B — En quoi la mise en place d’un système de dégivrage de la piste permet la sécurité des usagers ?
 
-**Rappel de cours.** Dans un circuit d’eau chaude, $C_p\Delta T$ mesure l’énergie que libère un kilogramme d’eau en se refroidissant du départ au retour. La puissance est cette énergie par kilogramme multipliée par la masse d’eau qui circule chaque seconde. Pour le choix d’une pompe, le débit volumique indique le volume d’eau à déplacer et la hauteur manométrique représente la pression que la pompe doit fournir pour vaincre les pertes de charge, exprimée en hauteur de fluide.
+**Rappel de cours.** Dans un circuit d’eau chaude, $C_p\Delta T$ mesure l’énergie que libère un kilogramme d’eau en se refroidissant du départ au retour. La puissance est cette énergie par kilogramme multipliée par la masse d’eau qui circule chaque seconde. Pour le choix d’une pompe, le débit volumique indique le volume d’eau à déplacer par unité de temps et la hauteur manométrique représente la pression que la pompe doit fournir pour vaincre les pertes de charge, exprimée en hauteur de fluide.
 
 ### QB.1
 
@@ -699,7 +705,7 @@ $$
 ### QB.4
 
 > [!INDICATION]
-> Passer de la masse au volume avec la masse volumique de l’eau. Calculer ensuite combien de volume s’écoule pendant une heure.
+> Passer de la masse au volume avec la masse volumique de l’eau. Calculer ensuite quel volume s’écoule pendant une heure.
 
 #### Solution
 
