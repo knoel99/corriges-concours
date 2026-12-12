@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve 25-2D2IDITECPO1 dure quatre heures. La calculatrice avec mode examen actif ou la calculatrice sans mémoire est autorisée. La partie commune (12 points, 2 h 30 indicatives) étudie la dépollution des océans par le Manta, la collecte, l’énergie à bord et le choix du matériau de coque. La partie spécifique ITEC (8 points, 1 h 30 indicative) porte sur le vérin de levage et la résistance du bras télescopique. Les deux parties sont indépendantes et se rédigent sur des copies séparées.
@@ -244,6 +246,14 @@ $$\boxed{T_{\mathrm{retour}}\approx 2{,}56\ \mathrm{ans}}$$
 
 **Le projet est « discutable » sous cette hypothèse**, car la durée est comprise entre 2 et 3 ans. La qualification annuelle dépend de la fréquence effective de ces transits.
 
+Le DT4 prévoit une semaine à terre après chaque mission. Si l’on compte un transit type par mission de trois semaines, l’économie de 15 480 € se répète tous les 28 jours.
+
+$$T_{\mathrm{retour}}=N_{\mathrm{retour}}\,\frac{28}{365}\ \mathrm{ans}$$
+
+$$\boxed{T_{\mathrm{retour}}\approx 3{,}42\ \mathrm{ans}}$$
+
+**Avec cette cadence, le projet est « rejeté »**, car le délai dépasse 3 ans. Les 300 jours de collecte du DT4 ne précisent pas le nombre de transits annuels. Si l’on suppose que ces 300 jours procurent chacun la même économie qu’un jour de transit, le retour prendrait $44{,}57\times 21/300\approx 3{,}12$ ans, ce qui conduirait aussi au rejet.
+
 ## Partie 4 — Comment choisir les matériaux les plus adéquats pour la construction de la coque ?
 
 ### Q4.1
@@ -374,7 +384,7 @@ $$\lvert\sigma_{\max}\rvert>\sigma_e$$
 
 #### Solution
 
-Le bureau d’études peut **réduire $\lvert\sigma_{\max}\rvert$** en limitant la charge ou en modifiant la géométrie du bras, **augmenter $R_e$** en sélectionnant un matériau à limite élastique plus élevée, ou **diminuer $C_s$** dans les limites des exigences de sécurité applicables.
+Avec le coefficient de sécurité fixé à 3, le bureau d’études peut **limiter la charge** ou **renforcer la section du bras** pour réduire $\lvert\sigma_{\max}\rvert$, ou **choisir un matériau à limite élastique plus élevée** pour augmenter $\sigma_e$. Diminuer $C_s$ reviendrait à modifier l’exigence de sécurité.
 
 ### QB.4
 
@@ -386,6 +396,8 @@ $$\frac{M_{\max}}{M_0}=\frac{\sigma_e}{\lvert\sigma_{\max,0}\rvert}$$
 
 $$\boxed{M_{\max}\approx 5{,}70\ \mathrm{t}}$$
 
+La limite calculée vaut $5{,}696969\ldots\ \mathrm{t}$. Au centième de tonne, la plus grande charge qui respecte l’inégalité est donc **5,69 t**.
+
 ## Bilan
 
-Le débit journalier de traitement couvre la collecte estimée et le tonnage annuel atteint 510 t. Les renouvelables couvrent environ 65,5 % du besoin du transit de référence. L’acier obtient le meilleur score pour la coque. Le vérin de 160 mm répond à l’effort spécifié, et la résistance du bras avec un coefficient de sécurité de 3 limite la charge à environ 5,70 t.
+Le débit journalier de traitement couvre la collecte estimée et le tonnage annuel atteint 510 t. Les renouvelables couvrent environ 65,5 % du besoin du transit de référence. L’acier obtient le meilleur score pour la coque. Le vérin de 160 mm répond à l’effort spécifié. Avec un coefficient de sécurité de 3, la charge admissible du bras reste légèrement inférieure à 5,70 t.
