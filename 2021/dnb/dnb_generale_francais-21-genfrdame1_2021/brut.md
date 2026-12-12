@@ -4,27 +4,27 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Dictée aménagée du diplôme national du brevet, série générale, session 2021 (code 21GENFRDAME1, 20 minutes, 10 points, dictionnaire et calculatrice interdits). Le candidat complète un texte lu par le professeur : dix lacunes, chacune munie de trois propositions, et il recopie le mot juste directement sur le sujet.
 
-Le texte à compléter est un extrait des *Mémoires d'outre-tombe* (1848-1850) de François-René de Chateaubriand : le narrateur, relégué dans un logement pauvre ouvert sur des galeries souterraines, y décrit les lumières de la nuit et les bruits des ténèbres. Une précision de l'énoncé indique que le narrateur est un homme — elle sert à l'accord du participe passé de la lacune Q6.
+Le texte à compléter est un extrait des *Mémoires d'outre-tombe* (1848-1850) de François-René de Chateaubriand. Le narrateur, relégué « dans l'endroit le plus désert, à l'ouverture des galeries », y décrit les lumières de la nuit et les bruits des ténèbres. Une précision de l'énoncé indique que le narrateur est un homme — elle sert à l'accord du participe passé de la lacune Q6.
 
 Les dix lacunes mobilisent quatre compétences :
 
-- les **homophones grammaticaux** : « qu'elle » vs « quelle » (Q1), « ses » vs « ces »/« c'est » (Q2), « ces » vs « ses »/« s'est » (Q9) ;
+- les **homophones grammaticaux** (« qu'elle », « quelle », « quel » en Q1, « ces », « ses », « c'est » en Q2 et « ces », « ses », « s'est » en Q9) ;
 - l'**accord du verbe** avec son sujet : « venaient » (Q3), « dessinaient » (Q5) ;
-- les **temps et modes après verbe ou préposition** : participe passé « Relégué » (Q6), infinitif après « laissait » (Q7), infinitif après « pour » (Q10) ;
+- le **choix entre participe passé et infinitif** (participe passé « Relégué » en Q6, infinitif après « laissait » en Q7 et après « pour » en Q10) ;
 - l'**orthographe lexicale** : « carreaux » (Q4), « mugissements » (Q8).
-
-Chaque mot recopié juste vaut 1 point.
 
 ### Q1
 #### Solution
 
 Phrase : « Lorsque la lune brillait et **qu'elle** s'abaissait à l'occident, j'en étais averti… ».
 
-Le mot à recopier est **qu'elle** : la conjonction de subordination « que » s'écrit seule, et « elle » est le pronom sujet renvoyant à « la lune » (« la lune … et qu'elle s'abaissait »).
+Le mot à recopier est **qu'elle**. Après « et », la conjonction « que » reprend « lorsque » et s'élide en « qu' » devant « elle ». Ce pronom, sujet de « s'abaissait », renvoie à « la lune ».
 
 $$\boxed{\text{qu'elle}}$$
 
@@ -40,9 +40,9 @@ $$\boxed{\text{ses}}$$
 ### Q3
 #### Solution
 
-Phrase : « … des rayons, qui **venaient** à mon lit au travers des carreaux losangés de la fenêtre ».
+Phrase : « … ses rayons, qui **venaient** à mon lit au travers des carreaux losangés de la fenêtre ».
 
-Le mot à recopier est **venaient** : le pronom relatif « qui » a pour antécédent « rayons », sujet au pluriel ; le verbe « venir » se met à la troisième personne du pluriel de l'imparfait.
+Le mot à recopier est **venaient**. Le pronom relatif « qui », sujet de « venir », a pour antécédent « ses rayons », au pluriel. Le verbe se met donc à la troisième personne du pluriel de l'imparfait.
 
 $$\boxed{\text{venaient}}$$
 
@@ -78,7 +78,7 @@ $$\boxed{\text{Relégué}}$$
 
 Phrase : « Quelquefois, le vent semblait courir à pas légers ; quelquefois il laissait **échapper** des plaintes ».
 
-Le mot à recopier est **échapper** : après le verbe « laisser » au sens de « permettre de », on emploie l'infinitif (« laisser échapper », comme « laisser courir ») ; « le vent » reste l'unique sujet conjugué.
+Le mot à recopier est **échapper**. Dans la construction « laisser échapper », seul « laisser » se conjugue à l'imparfait (« il laissait »). Le second verbe reste à l'infinitif, comme dans « laisser courir ».
 
 $$\boxed{\text{échapper}}$$
 
@@ -105,7 +105,7 @@ $$\boxed{\text{ces}}$$
 
 Phrase : « … puis ces bruits expiraient pour **recommencer** encore ».
 
-Le mot à recopier est **recommencer** : après la préposition « pour » exprimant le but, le verbe se met à l'infinitif présent.
+Le mot à recopier est **recommencer**. Le verbe qui suit directement la préposition « pour » se met à l'infinitif présent. Les bruits s'éteignent puis reprennent.
 
 $$\boxed{\text{recommencer}}$$
 
@@ -119,7 +119,7 @@ $$\boxed{\text{recommencer}}$$
 
 Les dix réponses, dans l'ordre du sujet : **qu'elle · ses · venaient · carreaux · dessinaient · Relégué · échapper · mugissements · ces · recommencer**.
 
-- Les homophones (Q1, Q2, Q9) se tranchent par la classe grammaticale : conjonction + pronom sujet (« qu'elle »), possessif ou démonstratif (« ses » devant ce qui appartient, « ces » devant ce qu'on montre), et jamais un verbe conjugué (« c'est », « s'est ») devant un nom.
-- L'accord du verbe (Q3, Q5) exige de retrouver le vrai sujet, séparé du verbe par des appositions au participe présent.
-- Les participes passés et infinitifs (Q6, Q7, Q10) se décident par la construction : participe passé accordé au sujet masculin pour « Relégué », infinitif obligatoire après « laisser » et après « pour » de but.
-- L'orthographe lexicale (Q4, Q8) porte sur des terminaisons fréquentes : « -eaux » de « carreau », « -ement » de « mugissement ».
+- En Q1, « qu'elle » associe une conjonction et un pronom sujet. En Q2 et Q9, il faut un déterminant. Le sens permet de choisir entre le possessif « ses » et le démonstratif « ces ».
+- En Q3, l'accord dépend de l'antécédent du sujet « qui ». En Q5, les groupes au participe présent séparent le sujet du verbe.
+- En Q6, « Relégué » s'accorde avec le sujet masculin singulier. En Q7 et Q10, l'infinitif suit respectivement « laissait » et « pour ».
+- L'orthographe lexicale (Q4, Q8) porte sur des terminaisons fréquentes comme « -eaux » dans « carreaux » et « -ement » dans « mugissement ».

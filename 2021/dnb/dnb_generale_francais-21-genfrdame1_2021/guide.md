@@ -4,63 +4,65 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Dictée aménagée du diplôme national du brevet, série générale, session 2021 (code 21GENFRDAME1). **Consignes** : 20 minutes, 10 points, dictionnaire et calculatrice interdits ; le texte est lu par le professeur et le candidat répond directement sur le sujet, qu'il recopie et agrafe à sa copie. Pour chaque lacune, **trois mots sont proposés** : on choisit le bon, on le recopie. Chaque mot juste vaut 1 point.
+Dictée aménagée du diplôme national du brevet, série générale, session 2021 (code 21GENFRDAME1). L'épreuve dure 20 minutes et vaut 10 points. Le dictionnaire et la calculatrice sont interdits. En écoutant le professeur, le candidat choisit **un des trois mots proposés** pour chaque lacune et le recopie directement sur le sujet. Il rend le sujet en fin d'épreuve. Celui-ci sera agrafé à l'intérieur de la copie.
 
-**Le texte** : un extrait des *Mémoires d'outre-tombe* (1848-1850) de François-René de Chateaubriand. Le narrateur décrit ses nuits dans un logement « relégué dans l'endroit le plus désert », ouvert sur des galeries souterraines : le ciel réduit à un « petit morceau », les rayons de la lune qui passent par les carreaux, les chouettes, le vent, les bruits des souterrains. C'est une prose descriptive du XIXe siècle, volontairement musicale, avec des phrases longues à appositions — d'où les accords de verbes qui en dépendent.
+**Le texte** est un extrait des *Mémoires d'outre-tombe* (1848-1850) de François-René de Chateaubriand. Depuis « l'endroit le plus désert, à l'ouverture des galeries », le narrateur décrit ce qu'il voit et entend la nuit. Il évoque le ciel réduit à un « petit morceau », les rayons de la lune qui passent par la fenêtre, les chouettes, le vent et les bruits des souterrains. Dans cette prose descriptive du XIXe siècle, des groupes de mots s'intercalent parfois entre le sujet et le verbe, ce qui peut compliquer l'accord.
 
 **Les notions mobilisées**, dix lacunes réparties en quatre familles :
 
 - **homophones grammaticaux** (Q1, Q2, Q9) : « qu'elle/quelle/quel », « ses/ces/c'est », « ces/ses/s'est » ;
-- **accord du verbe avec son sujet** (Q3, Q5) : « qui venaient », « les chouettes … dessinaient » ;
-- **temps et modes après verbe ou préposition** (Q6, Q7, Q10) : participe passé « Relégué », infinitifs « échapper » et « recommencer » ;
-- **orthographe lexicale** (Q4, Q8) : « carreaux », « mugissements ».
+- **accord du verbe avec son sujet** (Q3, Q5) dans une proposition relative ou lorsque le sujet est éloigné du verbe ;
+- **choix entre participe passé et infinitif** (Q6, Q7, Q10) selon la construction de la phrase ;
+- **orthographe lexicale** (Q4, Q8) de deux noms au pluriel.
 
-**Difficulté et gestion du temps** : avec 20 minutes pour dix mots, chaque lacune vaut deux minutes, lecture du contexte comprise — il reste du temps, inutile de se précipiter. La stratégie gagnante : pour chaque lacune, lire la phrase entière, identifier la classe grammaticale attendue (nom, déterminant, conjonction, verbe), éliminer les propositions impossibles, puis vérifier l'accord ou l'orthographe du survivant. **Lacunes à ne pas manquer** : Q3 et Q5 (accord du verbe, mécanique une fois le sujet trouvé), Q7 et Q10 (infinitif après verbe ou préposition), Q4 et Q8 (orthographe donnée dès qu'on a lu assez de français écrit). Les plus piégeuses sont les homophones Q1, Q2 et Q9, qui se ressemblent d'une lacune à l'autre : le même son [sɛ] se transcrit « ses » à la Q2 puis « ces » à la Q9, selon le sens.
+Pour **gérer les 20 minutes** de l'épreuve, compter en moyenne deux minutes par lacune, lecture et relecture comprises. Pour chaque lacune, lire la phrase entière, identifier la classe grammaticale attendue (nom, déterminant, conjonction, verbe), éliminer les propositions impossibles, puis vérifier l'accord ou l'orthographe du mot retenu. En Q3 et Q5, repérer le sujet. En Q7 et Q10, observer la construction du verbe. En Q4 et Q8, s'aider de la famille du mot. Les homophones de Q2 et Q9 demandent une attention particulière, car seul le contexte permet de choisir entre les deux déterminants.
 
-**Précision de l'énoncé** : « On précise que le narrateur est un homme. » Elle ne sert qu'à une lacune, la Q6 (« Relégué ») : le participe passé prend le masculin singulier.
+L'énoncé précise que **le narrateur est un homme**. Cette information sert à déterminer l'accord en Q6.
 
 **Rappels de cours pour toute l'épreuve** :
 
-- **Homophones de [sɛ]** : « ses » est un déterminant possessif (on peut le remplacer par « les siens ») ; « ces » est un déterminant démonstratif (on peut remplacer par « ceux-là ») ; « c'est » et « s'est » sont des formes verbales (on peut remplacer par « cela est » ou par « lui-même »). Aucun déterminant ne se met devant un verbe conjugué, aucune forme verbale ne se met devant un nom sans verbe.
-- **« Quelle/qu'elle »** : « quelle » est un déterminant ou pronom exclamatif ou interrogatif ; « qu'elle » s'écrit devant un verbe conjugué, comme « que » suivi du pronom sujet « elle » (on peut le remplacer par « que celui-ci »).
-- **Accord du verbe** : le sujet est le nom (ou le pronom) qui commande l'accord, jamais un participe présent apposé ; le pronom relatif « qui » hérite de son antécédent.
-- **Infinitif après préposition** : après « pour », « de », « sans », « avant de », le verbe reste à l'infinitif ; après les verbes de perception ou « laisser », le second verbe est aussi à l'infinitif (« il laissait échapper », comme « elle entendit chanter »).
-- **Participe passé en apposition** : un participe passé isolé en tête de phrase décrit le sujet du verbe principal et s'accorde avec lui en genre et en nombre.
+- Le déterminant possessif **« ses »** indique un lien avec une personne ou une chose (« la lune et ses reflets »). Le démonstratif **« ces »** sert à désigner ou à rappeler ce dont on parle (« ces reflets »). **« C'est »** signifie « cela est ». Dans « il **s'est** levé », « s' » est le pronom « se » élidé devant l'auxiliaire « est ».
+- On trouve **« quelle »** dans une question (« Quelle heure est-il ? ») ou une exclamation (« Quelle belle nuit ! »). Dans « je crois **qu'elle** dort », on peut remplacer « elle » par « il » et obtenir « je crois qu'il dort ».
+- Le sujet commande l'**accord du verbe**. Quand le sujet est le pronom relatif « qui », le verbe prend la personne et le nombre de son antécédent.
+- Un verbe qui suit directement une préposition comme « pour », « de » ou « sans » se met à l'**infinitif**. On trouve aussi l'infinitif dans des constructions comme « laisser passer » ou « entendre chanter ».
+- Le **participe passé en apposition** s'accorde en genre et en nombre avec le nom ou le pronom qu'il qualifie.
 
 ## Lacunes Q1 à Q5 — homophones et accords dans la première moitié du texte
 
-Cette moitié du texte décrit la lumière de la nuit (lune, rayons, chouettes) : les lacunes y portent surtout sur l'accord des verbes et les homophones de [sɛ].
+Cette moitié du texte décrit la lumière de la nuit (lune, rayons, chouettes). Les lacunes y portent surtout sur l'accord des verbes et les homophones grammaticaux.
 
 ### Q1
 > [!INDICATION]
-> Regarder ce qui suit la lacune : « s'abaissait » est un verbe conjugué. Chercher lequel des trois mots peut introduire un verbe à la troisième personne du singulier.
+> « S'abaissait » est un verbe conjugué. Quel est son sujet ? À quel nom du début de la phrase renvoie-t-il ?
 
 > [!INDICATION]
-> Remplacer par « que la lune » : le mot juste est la conjonction « que » suivie du pronom renvoyant à la lune.
+> Remplacer « la lune » par « le soleil ». Comment reprendrait-on ce nom masculin après « et » ?
 
 #### Solution
 
-La lacune suit « la lune brillait et » et précède « s'abaissait à l'occident » : il faut relier les deux verbes du même sujet dans une subordonnée de temps (« Lorsque la lune brillait et qu'elle s'abaissait »). On écrit **qu'elle** : la conjonction « que », écrite seule, et le pronom sujet « elle », qui renvoie à « la lune ». Contre-vérification : « quelle » (exclamation ou interrogation) ne peut pas introduire « s'abaissait », et « quel » déterminerait un nom inexistant.
+« Lorsque la lune brillait et **qu'elle** s'abaissait à l'occident » contient deux propositions subordonnées de temps coordonnées par « et ». Dans la seconde, « que » reprend « lorsque » et s'élide en « qu' » devant le pronom « elle ». Ce pronom, sujet de « s'abaissait », reprend « la lune ». Avec « le soleil », on aurait « Lorsque le soleil brillait et qu'il s'abaissait… ».
 
 $$\boxed{\text{qu'elle}}$$
 
 > [!PIEGE]
-> Écrire « quelle » parce que le son est le même que dans « Quelle belle lune ! » : devant un verbe conjugué, c'est toujours « qu'elle ».
+> La présence d'un verbe conjugué ne suffit pas à choisir. Dans « Quelle est la couleur de la lune ? », « quelle » précède aussi un verbe. Ici, « s'abaissait » a besoin d'un pronom sujet.
 
 ### Q2
 > [!INDICATION]
-> Le mot est suivi du nom « rayons ». Demander à qui appartiennent les rayons : à la lune, ou à des rayons qu'on montre ?
+> Relire « j'en étais averti par … rayons ». D'où viennent les rayons ? Quel lien faut-il exprimer ?
 
 #### Solution
 
-« … j'en étais averti par **ses** rayons » : les rayons sont ceux de la lune, évoquée juste avant. C'est le déterminant possessif **ses** (« ses rayons » = les rayons de la lune). « Ces » serait démonstratif (des rayons dont on aurait déjà parlé, ce qui n'est pas le cas : ils apparaissent ici pour la première fois) et « c'est » est une forme verbale impossible devant un nom.
+« … j'en étais averti par **ses** rayons ». Les rayons sont ceux de la lune, évoquée juste avant. Le déterminant possessif **ses** exprime ce lien. « Ces » servirait à désigner les rayons. Après « par », on attend ici un groupe nominal, ce qui exclut « c'est » (« cela est »).
 
 $$\boxed{\text{ses}}$$
 
 > [!METHODE]
-> Test standard des homophones [sɛ] devant un nom : « ses » se remplace par « les siens », « ces » par « ceux-là ». « Les siens rayons » convient au sens (les rayons de la lune, c'est-à-dire les siens) : c'est le possessif.
+> Mettre le groupe au singulier en gardant le même sens. « Ses rayons » devient « son rayon » et « ces rayons » devient « ce rayon ». Si l'on emploie « les siens », ce pronom remplace le groupe entier « ses rayons ».
 
 ### Q3
 > [!INDICATION]
@@ -68,12 +70,12 @@ $$\boxed{\text{ses}}$$
 
 #### Solution
 
-« … des rayons, qui **venaient** à mon lit » : le pronom relatif « qui » a pour antécédent « rayons », pluriel ; le verbe « venir » s'accorde donc à la troisième personne du pluriel de l'imparfait, **venaient**. « Venait » s'accorderait avec un antécédent singulier (« le rayon ») et « venez » est la deuxième personne du pluriel (vous venez), impossible après « qui » sans interlocuteur.
+« … ses rayons, qui **venaient** à mon lit ». Le pronom relatif « qui », sujet de « venir », a pour antécédent « ses rayons », au pluriel. Le verbe se met donc à la troisième personne du pluriel de l'imparfait, **venaient**. « Venait » conviendrait avec un antécédent singulier (« le rayon qui venait »). « Venez » est une forme de la deuxième personne du pluriel (« vous qui venez »).
 
 $$\boxed{\text{venaient}}$$
 
 > [!PIEGE]
-> Se laisser guider par le mot précédent « rayons, qui » — non : bien relire l'antécédent « rayons » au pluriel, et non « la lune » de la phrase précédente, qui est au singulier.
+> « La lune » apparaît plus tôt dans la même phrase. Pour vérifier l'accord, remplacer « qui » par son antécédent dans une phrase indépendante. On obtient « Ses rayons venaient à mon lit ».
 
 ### Q4
 > [!INDICATION]
@@ -100,11 +102,11 @@ $$\boxed{\text{dessinaient}}$$
 
 ## Lacunes Q6 à Q10 — participe, infinitifs et orthographe dans la seconde moitié
 
-Le texte passe de la lumière aux bruits : le vent, les plaintes, les mugissements des souterrains. Les lacunes portent sur les temps et modes (participe passé, infinitifs) et sur deux orthographes lexicales, dont un homophone démonstratif.
+Le texte passe de la lumière aux bruits du vent et des souterrains. Trois lacunes portent sur le choix entre participe passé et infinitif (Q6, Q7, Q10), une sur l'orthographe d'un nom (Q8) et une sur les homophones grammaticaux (Q9).
 
 ### Q6
 > [!INDICATION]
-> Le mot ouvre la phrase, suivie d'un complément de lieu, puis du sujet « je ». Chercher la fonction du mot : décrit-il le sujet ? S'accorde-t-il avec lui ?
+> Le mot qui ouvre la phrase est suivi d'un complément de lieu, puis du sujet « je ». Chercher la fonction du mot. Décrit-il le sujet ? S'accorde-t-il avec lui ?
 
 > [!INDICATION]
 > Se servir de la précision de l'énoncé : le narrateur est un homme. Choisir le genre et le nombre du participe passé.
@@ -116,20 +118,20 @@ Le texte passe de la lumière aux bruits : le vent, les plaintes, les mugissemen
 $$\boxed{\text{Relégué}}$$
 
 > [!PIEGE]
-> Confondre participe passé apposé et infinitif : « Reléguer » est la forme de dictionnaire, mais un mot en tête de phrase suivi de « , je … » décrit le sujet et s'accorde — ici en masculin singulier.
+> La place en tête de phrase ne suffit pas pour décider de l'accord. Ici, on peut reformuler le début par « Comme j'étais relégué dans l'endroit le plus désert… ». C'est bien le narrateur que le participe qualifie.
 
 ### Q7
 > [!INDICATION]
-> Le mot suit « il laissait ». Chercher la construction : « laisser » suivi d'un deuxième verbe, à quel mode ? Le sujet « il » peut-il être conjugué deux fois dans « il laissait échappait » ?
+> Le mot suit « il laissait ». Essayer de le remplacer par « sortir » ou « sortait ». Quelle forme convient dans cette construction ?
 
 #### Solution
 
-« Quelquefois, le vent semblait courir à pas légers ; quelquefois il laissait **échapper** des plaintes ». Après « laisser » au sens de « permettre de », le second verbe reste à l'**infinitif**, comme dans « laisser courir » ou « laisser passer » — la construction est celle de « semblait courir » de la même phrase : verbe conjugué + infinitif. Écrire « il laissait échappait » ferait se suivre deux verbes conjugués sans sujet pour le second.
+« Quelquefois, le vent semblait courir à pas légers ; quelquefois il laissait **échapper** des plaintes ». Dans « il laissait échapper », « il » reprend « le vent » et « laissait » est conjugué à l'imparfait. « Laisser » se construit ici avec un **infinitif**, comme dans « laisser courir » ou « laisser passer ». On retrouve la succession d'un verbe conjugué et d'un infinitif dans « semblait courir ».
 
 $$\boxed{\text{échapper}}$$
 
 > [!METHODE]
-> Devant « laisser », « faire », « voir », « entendre » + verbe : le second verbe est à l'infinitif. Test : remplacer par un verbe du troisième groupe — « il laissait courir des plaintes » — l'infinitif se conserve.
+> Pour distinguer « -er » de « -é », essayer un verbe dont l'infinitif et le participe passé se prononcent différemment. On peut dire « il laissait sortir des plaintes ». « Sortir » est à l'infinitif, comme « échapper ».
 
 ### Q8
 > [!INDICATION]
@@ -137,7 +139,7 @@ $$\boxed{\text{échapper}}$$
 
 #### Solution
 
-« … les souterrains poussaient des **mugissements** » : le nom dérive du verbe « mugir » (faire le mugissement, comme le taureau qui mugit). On écrit **mugissements** : « mugis- » avec un seul « u » après le « g » (de « mugir », pas de « mujir » qui n'existe pas), « -ss- » au milieu (le son [mugi-]), terminaison « -ement », et « s » final de pluriel après « des ». La graphie « mujissements » manque le lien avec « mugir » et « mugisements » n'écrit pas le son [s] de « mugis-[s]ements » avec un double « s ».
+« … les souterrains poussaient des **mugissements** ». Le nom vient de « mugir ». Le « g » est suivi directement du « i » et se prononce comme le « j » de « jour ». Entre les voyelles « i » et « e », il faut deux « s » pour noter le son [s]. Un seul « s » donnerait le son [z]. On ajoute au nom « mugissement » le « s » du pluriel.
 
 $$\boxed{\text{mugissements}}$$
 
@@ -147,25 +149,25 @@ $$\boxed{\text{mugissements}}$$
 
 #### Solution
 
-« … les souterrains poussaient des mugissements, puis **ces** bruits expiraient pour recommencer encore ». Les bruits viennent d'être décrits (les mugissements) : on les désigne, on ne les possède pas. C'est le déterminant démonstratif **ces** (« ces bruits » = les bruits dont on vient de parler, « ceux-là »). « Ses » serait possessif (les bruits de qui ? aucun possesseur n'est en jeu) et « s'est » est une forme verbale impossible devant un nom.
+« … les souterrains poussaient des mugissements, puis **ces** bruits expiraient pour recommencer encore ». Le groupe « ces bruits » reprend les sons qui viennent d'être décrits, notamment les mugissements. Le déterminant démonstratif **ces** permet cette reprise. « Ses » renverrait à un possesseur unique. « S'est » associe un pronom et un auxiliaire, alors qu'il faut ici un déterminant devant « bruits », dans le groupe sujet du verbe « expiraient ».
 
 $$\boxed{\text{ces}}$$
 
 > [!PIEGE]
-> Même son [sɛ] qu'à la Q2, réponse opposée : à la Q2, les rayons appartiennent à la lune (« ses ») ; à la Q9, les bruits sont montrés (« ces »). C'est le sens, pas le son, qui décide.
+> « Ses » et « ces » se prononcent de la même façon. La Q2 exprime le lien entre la lune et ses rayons. En Q9, « ces bruits » désigne les bruits déjà évoqués. C'est le sens qui guide le choix.
 
 ### Q10
 > [!INDICATION]
-> Le mot suit la préposition « pour ». Chercher ce que « pour » exprime ici (le but) et le mode du verbe après une préposition de but. Le sujet « ces bruits » est-il déjà conjugué dans la phrase ?
+> Observer le mot qui précède la lacune. Quelle forme prend un verbe directement introduit par la préposition « pour » ?
 
 #### Solution
 
-« … puis ces bruits expiraient pour **recommencer** encore ». La préposition « pour » introduit ici le but : les bruits expiraient afin de recommencer. Le verbe après « pour » de but se met à l'**infinitif** : **recommencer**. Le sujet « ces bruits » porte déjà son verbe conjugué « expiraient » ; « recommençaient » créerait un second verbe conjugué sans structure, et « recommencé » est un participe passé sans fonction dans la phrase.
+« … puis ces bruits expiraient pour **recommencer** encore ». Les bruits s'éteignent, puis reprennent. La préposition « pour » introduit ici le verbe **recommencer** à l'**infinitif**. « Recommençaient » est une forme conjuguée à l'imparfait et « recommencé » un participe passé.
 
 $$\boxed{\text{recommencer}}$$
 
 > [!METHODE]
-> Après « pour » exprimant le but, l'infinitif est la règle : « il sort pour jouer », « ces bruits expiraient pour recommencer ». Le verbe conjugué de la phrase est déjà posé avant « pour ».
+> Essayer un autre verbe de sens proche. Dans « les bruits expiraient pour reprendre encore », on entend l'infinitif « reprendre ».
 
 ## Bilan
 
@@ -173,12 +175,12 @@ Les dix réponses, dans l'ordre du sujet : **qu'elle · ses · venaient · carre
 
 **Méthodes à retenir** :
 
-- **Homophones** : identifier d'abord la classe grammaticale nécessaire. Devant un verbe conjugué, penser « qu'elle » (conjonction + pronom sujet) ; devant un nom, trancher entre possessif (« ses », remplaçable par « les siens ») et démonstratif (« ces », remplaçable par « ceux-là ») d'après le sens — la Q2 et la Q9 donnent le même son pour deux réponses différentes.
+- Pour distinguer les **homophones** en Q1, repérer le pronom sujet qui reprend « la lune ». En Q2 et Q9, chercher le sens du groupe nominal et le mettre au singulier pour vérifier le choix du déterminant (« son rayon », « ce bruit »).
 - **Accord du verbe** : retrouver le vrai sujet en éliminant les participes présents apposés entre virgules (Q5) et en remontant à l'antécédent du relatif « qui » (Q3).
-- **Infinitifs** : après « pour » de but (Q10) et après « laisser », « faire », « voir », « entendre » (Q7), le verbe reste à l'infinitif ; une phrase ne porte qu'un verbe conjugué par sujet.
+- Pour reconnaître les **infinitifs** après « laissait » (Q7) et « pour » (Q10), s'appuyer sur la construction. Un même sujet peut commander plusieurs verbes conjugués, comme dans « Le vent se lève et souffle ».
 - **Participe passé apposé** (Q6) : il décrit le sujet et s'accorde avec lui ; la précision « le narrateur est un homme » donnée sur le sujet sert exactement à cet accord.
 - **Orthographe lexicale** (Q4, Q8) : s'appuyer sur la famille de mots (« carreau », « carrelage » ; « mugir », « mugit ») et vérifier les lettres une à une contre les propositions.
 
-**Prérequis à revoir si des points ont été perdus** : les homophones [sɛ] et [kɛl], l'accord du verbe avec un sujet éloigné, les constructions verbe + infinitif, les terminaisons « -eaux » et « -ement ».
+**Prérequis à revoir si des points ont été perdus** : les homophones grammaticaux, l'accord du verbe avec un sujet éloigné, les constructions verbe + infinitif, les terminaisons « -eaux » et « -ement ».
 
-**Transpositions** : ces dix lacunes couvrent les quatre questions types de toutes les dictées à trous du brevet (homophones, accords, infinitifs, orthographe lexicale). Le même protocole — classe grammaticale attendue, élimination, vérification de l'accord ou de la famille de mots — résout toute dictée aménagée d'une autre session, y compris quand les propositions portent sur des temps verbaux ou des terminaisons différentes.
+Dans **d'autres dictées aménagées**, on peut reprendre la même démarche. Identifier la classe grammaticale attendue, puis vérifier l'accord dans la phrase ou s'aider d'un mot de la même famille pour retrouver l'orthographe.
