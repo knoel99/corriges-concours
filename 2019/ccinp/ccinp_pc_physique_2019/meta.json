@@ -16,6 +16,16 @@
       "effort": "high",
       "vitesse": null,
       "perimetre": "Corrigé brut et guidé rédigés par une session Mistral Vibe à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": "claude-fable-5-2",
+      "provider": "claude",
+      "effort": "max",
+      "vitesse": "standard",
+      "date": "2026-12-12T12:12:46+00:00",
+      "modifications": true,
+      "perimetre": "Relecture indépendante du sujet, des résultats et de la forme ; corrections appliquées au corrigé brut et au corrigé guidé."
     }
   ],
   "figures": [],
