@@ -4,6 +4,8 @@
 
 **Rédaction** · Claude Opus 5.5 Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Sujet de Nouvelle-Calédonie, jour 1, session 2023 (code 23MATJ1NC1, cinq pages) : épreuve de quatre heures, calculatrice en mode examen autorisée, quatre exercices indépendants notés chacun sur 5 points. Le sujet parcourt quatre chapitres centraux du programme de spécialité de terminale. Il ne présente pas de difficulté théorique majeure, mais il demande des calculs propres et des justifications complètes.
@@ -21,7 +23,7 @@ Sujet de Nouvelle-Calédonie, jour 1, session 2023 (code 23MATJ1NC1, cinq pages)
 
 **Questions à ne pas laisser passer.** Toute la partie A de l'exercice 1, les questions 1, 3.a, 3.b et 3.c de l'exercice 2, les questions 1, 4 et 5 du QCM, et les calculs de dérivées de l'exercice 4 (questions 2 et 3.a) rapportent des points avec peu de risque.
 
-**Deux remarques sur l'énoncé.** À la question 3 du QCM, la quatrième proposition porte par erreur la lettre c ; la bonne réponse étant b, cela n'a pas de conséquence. À la question 5.b de l'exercice 4, l'encadrement de $\alpha$ obtenu en 4.a ne suffit pas pour atteindre l'amplitude demandée : il faut l'affiner (voir Q35).
+**Deux remarques sur l'énoncé.** À la question 3 du QCM, les deux dernières propositions portent par erreur la même lettre c. À la question 5.b de l'exercice 4, l'encadrement de $\alpha$ obtenu en 4.a ne suffit pas pour atteindre l'amplitude demandée : il faut l'affiner (voir Q35).
 
 **Repères et mode d'emploi.** Les repères Q1 à Q35 suivent l'ordre des questions et sous-questions ; le numéro d'origine figure sous chaque repère. Chercher seul, lire la première indication en cas de blocage, réessayer, puis lire la suivante, et seulement ensuite la solution.
 
@@ -274,11 +276,14 @@ P(A) &= P(L\cap A)+P(\overline{L}\cap A) \\
 \end{aligned}
 $$
 
-Chaque location est assimilée au choix d'un client au hasard. Pour $i$ allant de 1 à 1000, soit $Y_i$ la variable aléatoire qui vaut 1 si le $i$-ième bateau loué subit une avarie et 0 sinon. Son espérance est $E(Y_i)=P(A)$. Le nombre d'avaries est $N=Y_1+Y_2+\cdots+Y_{1000}$ et, par linéarité de l'espérance :
+Chaque location est assimilée au choix d'un client au hasard. Pour $i$ allant de 1 à 1000, soit $Y_i$ la variable aléatoire qui vaut 1 si le $i$-ième bateau loué subit une avarie et 0 sinon. Son espérance est $E(Y_i)=P(A)$. Le nombre d'avaries est $N=Y_1+Y_2+\cdots+Y_{1000}$.
+
+Dans la moyenne pondérée qui définit $E(N)$, on peut regrouper les termes par bateau. Pour le $i$-ième bateau, seuls les cas d'avarie contribuent, pour un poids total de $P(A)$.
 
 $$
 \begin{aligned}
-E(N) &= 1000\times P(A) \\
+E(N) &= E(Y_1)+\cdots+E(Y_{1000}) \\
+&= 1000\times P(A) \\
 &= 1000\times 0{,}0717 \\
 &= 71{,}7
 \end{aligned}
@@ -287,7 +292,7 @@ $$
 **L'entreprise peut s'attendre à environ 72 avaries pour 1000 bateaux loués.**
 
 > [!METHODE]
-> Le nombre moyen de réalisations d'un événement de probabilité $p$ sur $n$ essais est $np$, par linéarité de l'espérance. Si les essais sont de plus indépendants, ce nombre suit la loi binomiale de paramètres $n$ et $p$, dont l'espérance est bien $np$.
+> Le nombre moyen de réalisations d'un événement de probabilité $p$ sur $n$ essais est $np$, par linéarité de l'espérance. Si les essais sont de plus indépendants, le nombre de réalisations suit la loi binomiale de paramètres $n$ et $p$, dont l'espérance est bien $np$.
 
 > [!PIEGE]
 > 71,7 est une moyenne : on répond par un ordre de grandeur, « environ 72 avaries », sans prétendre qu'il y en aura exactement autant.
@@ -427,9 +432,13 @@ $$
 
 La calculatrice donne les premiers termes :
 
-| $n$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| $u_n$ | $3$ | $12$ | $53$ | $254$ | $1\,255$ | $6\,256$ | $31\,257$ |
+$$
+\begin{array}{c|rrrrrrr}
+n & 0 & 1 & 2 & 3 & 4 & 5 & 6 \\
+\hline
+u_n & 3 & 12 & 53 & 254 & 1\,255 & 6\,256 & 31\,257
+\end{array}
+$$
 
 **Conjecture : la suite $(u_n)$ est croissante et tend vers $+\infty$.**
 
@@ -782,7 +791,7 @@ Tous les points de $(\Delta)$ sont dans $(P)$, ce qui confirme l'inclusion.
 > Un vecteur directeur orthogonal au vecteur normal signifie que la droite est parallèle au plan, et non orthogonale au plan : c'est le contresens le plus fréquent sur ce type de question.
 
 > [!METHODE]
-> La substitution de la représentation paramétrique dans l'équation du plan règle tous les cas d'un coup. Une identité vraie pour tout paramètre traduit l'inclusion, une égalité impossible une droite strictement parallèle, et une valeur unique du paramètre un point d'intersection.
+> La substitution de la représentation paramétrique dans l'équation du plan donne le nombre de points communs. Une identité vraie pour tout paramètre traduit l'inclusion, une égalité impossible une droite strictement parallèle, et une valeur unique du paramètre un point d'intersection. Dans ce dernier cas, la droite est orthogonale au plan si et seulement si son vecteur directeur est colinéaire à un vecteur normal au plan.
 
 ### Q24
 
@@ -858,24 +867,24 @@ $$
 \end{aligned}
 $$
 
-La calculatrice donne $\alpha\approx 70{,}5^\circ$, soit environ 71° au degré près. Comme $\cos\alpha>0$, l'angle est aigu, et il n'est pas nul puisque $\cos\alpha\neq 1$ : les propositions a, b et c sont exclues.
+La calculatrice donne $\alpha\approx 70{,}5^\circ$, soit environ 71° au degré près. Comme $0<\cos\alpha<1$, on a $0^\circ<\alpha<90^\circ$, ce qui exclut les propositions a, b et c.
 
 > [!PIEGE]
 > Prendre $\overrightarrow{FE}$ au lieu de $\overrightarrow{EF}$ change le signe du produit scalaire. On obtient alors l'angle supplémentaire, d'environ 109,5°, qui ferait choisir la proposition b à tort.
 
 > [!METHODE]
-> Le signe du produit scalaire suffit souvent à éliminer des propositions : positif, angle aigu ; nul, angle droit ; négatif, angle obtus.
+> Pour deux vecteurs non nuls, un produit scalaire strictement positif indique un angle inférieur à $90^\circ$, éventuellement nul. Un produit scalaire nul indique un angle droit et un produit strictement négatif un angle supérieur à $90^\circ$, éventuellement plat.
 
 ## Exercice 4 — Étude d'une fonction
 
-Étude complète d'une fonction qui mêle polynôme et logarithme. Le fil conducteur est une chaîne d'études de signe. Le signe de $f''$ donne les variations de $f'$. Ces variations donnent le signe de $f'$, donc les variations de $f$. La solution $\alpha$ de l'équation $f'(x)=0$ n'est pas calculable exactement : on l'encadre. On exploite ensuite l'égalité $f'(\alpha)=0$ pour simplifier $f(\alpha)$.
+Étude complète d'une fonction qui mêle polynôme et logarithme. Le fil conducteur est une chaîne d'études de signe. Le signe de $f''$ donne les variations de $f'$. Ces variations donnent le signe de $f'$, donc les variations de $f$. On encadre la solution $\alpha$ de l'équation $f'(x)=0$ par balayage à la calculatrice. On exploite ensuite l'égalité $f'(\alpha)=0$ pour simplifier $f(\alpha)$.
 
 **Rappels de cours.**
 
 - **Croissances comparées.** On a $\lim\limits_{x\to 0}x\ln(x)=0$ et $\lim\limits_{x\to+\infty}\frac{\ln(x)}{x}=0$.
 - **Dérivées.** Sur $]0\,;+\infty[$, la dérivée de $\ln$ est $x\mapsto\frac{1}{x}$. Pour un produit, $(uv)'=u'v+uv'$.
 - **Convexité.** Une fonction deux fois dérivable sur un intervalle est convexe sur cet intervalle si et seulement si sa dérivée seconde y est positive, c'est-à-dire si sa dérivée y est croissante. Sa courbe est alors au-dessus de chacune de ses tangentes. Un point où la dérivée seconde s'annule en changeant de signe est un point d'inflexion.
-- **Corollaire du théorème des valeurs intermédiaires.** Soit une fonction continue et strictement monotone sur un intervalle. Tout réel compris entre les valeurs (ou limites) aux bornes est atteint exactement une fois : l'équation correspondante admet une unique solution dans l'intervalle.
+- **Corollaire du théorème des valeurs intermédiaires.** Soit une fonction continue et strictement monotone sur un intervalle. Tout réel strictement compris entre les limites aux bornes est atteint exactement une fois. Une limite finie à une borne est atteinte si et seulement si cette borne appartient à l'intervalle.
 
 ### Q26
 
@@ -902,7 +911,7 @@ $$
 $$
 
 > [!PIEGE]
-> « $x^2$ tend vers 0, donc $x^2\ln(x)$ tend vers 0 » est un raisonnement faux. En effet, $\ln(x)$ tend vers $-\infty$ : le produit est une forme indéterminée, que seule la croissance comparée permet de lever.
+> « $x^2$ tend vers 0, donc $x^2\ln(x)$ tend vers 0 » est un raisonnement faux. En effet, $\ln(x)$ tend vers $-\infty$ : le produit est une forme indéterminée, que l'on lève ici par croissances comparées.
 
 ### Q27
 
@@ -1043,10 +1052,15 @@ $$
 
 avec $4e+2\approx 12{,}87$. Les limites aux bornes sont celles admises par l'énoncé (la valeur 0 est exclue).
 
-| $x$ | $0$ |  | $e$ |  | $+\infty$ |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| signe de $f''(x)$ |  | $+$ | $0$ | $-$ |  |
-| variations de $f'$ | $2$ | ↗ | $4e+2$ | ↘ | $-\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & 0^+ &  & e &  & +\infty \\
+\hline
+\text{signe de }f''(x) &  & + & 0 & - & \\
+\hline
+\text{variations de }f' & 2 & \nearrow & 4e+2 & \searrow & -\infty
+\end{array}
+$$
 
 > [!METHODE]
 > Les limites admises par l'énoncé se démontrent comme à la question 1 : en 0, le produit $x\ln(x)$ tend vers 0 ; en $+\infty$, on factorise par $x$.
@@ -1074,14 +1088,18 @@ avec $4e+2\approx 12{,}87$. Les limites aux bornes sont celles admises par l'én
 
 **Encadrement.** Par balayage à la calculatrice :
 
-| $x$ | $f'(x)$ (valeur approchée) | signe |
-| ---: | ---: | :---: |
-| $7$ | $3{,}51$ | $+$ |
-| $8$ | $-0{,}54$ | $-$ |
-| $7{,}8$ | $0{,}311$ | $+$ |
-| $7{,}9$ | $-0{,}113$ | $-$ |
-| $7{,}87$ | $0{,}0149$ | $+$ |
-| $7{,}88$ | $-0{,}0276$ | $-$ |
+$$
+\begin{array}{r|r|c}
+x & f'(x)\,\text{(valeur approchée)} & \text{signe} \\
+\hline
+7 & 3{,}51 & + \\
+8 & -0{,}54 & - \\
+7{,}8 & 0{,}311 & + \\
+7{,}9 & -0{,}113 & - \\
+7{,}87 & 0{,}0149 & + \\
+7{,}88 & -0{,}0276 & -
+\end{array}
+$$
 
 Comme $f'$ est strictement décroissante sur $[e\,;+\infty[$ et que $f'(\alpha)=0$, on obtient :
 
@@ -1110,10 +1128,15 @@ D'après la question 4.a, $f'(x)>0$ sur $]0\,;e]$. Sur $[e\,;+\infty[$, la fonct
 
 Avec les limites de la question 1 :
 
-| $x$ | $0$ |  | $\alpha$ |  | $+\infty$ |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| signe de $f'(x)$ |  | $+$ | $0$ | $-$ |  |
-| variations de $f$ | $0$ | ↗ | $f(\alpha)$ | ↘ | $-\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & 0^+ &  & \alpha &  & +\infty \\
+\hline
+\text{signe de }f'(x) &  & + & 0 & - & \\
+\hline
+\text{variations de }f & 0 & \nearrow & f(\alpha) & \searrow & -\infty
+\end{array}
+$$
 
 La fonction $f$ est strictement croissante sur $]0\,;\alpha]$. Elle est strictement décroissante sur $[\alpha\,;+\infty[$ et admet donc un maximum en $\alpha$.
 
@@ -1172,14 +1195,18 @@ $$
 
 #### Solution
 
-D'après la question 4.b, le maximum de $f$ sur $]0\,;+\infty[$ est $f(\alpha)=\alpha^2+\alpha$. La fonction $g:x\mapsto x^2+x$ est strictement croissante sur $]0\,;+\infty[$, car sa dérivée $2x+1$ y est strictement positive.
+D'après les questions 4.b et 5.a, le maximum de $f$ sur $]0\,;+\infty[$ est $f(\alpha)=\alpha^2+\alpha$. La fonction $g:x\mapsto x^2+x$ est strictement croissante sur $]0\,;+\infty[$, car sa dérivée $2x+1$ y est strictement positive.
 
 L'encadrement $7{,}87<\alpha<7{,}88$ donne seulement $69{,}80<f(\alpha)<69{,}98$, d'amplitude supérieure à $10^{-1}$. On affine l'encadrement de $\alpha$ à la calculatrice :
 
-| $x$ | $f'(x)$ (valeur approchée) | signe |
-| ---: | ---: | :---: |
-| $7{,}873$ | $2{,}2\times 10^{-3}$ | $+$ |
-| $7{,}874$ | $-2{,}1\times 10^{-3}$ | $-$ |
+$$
+\begin{array}{r|r|c}
+x & f'(x)\,\text{(valeur approchée)} & \text{signe} \\
+\hline
+7{,}873 & 2{,}2\times 10^{-3} & + \\
+7{,}874 & -2{,}1\times 10^{-3} & -
+\end{array}
+$$
 
 Comme $f'$ est strictement décroissante sur $[e\,;+\infty[$ et s'annule en $\alpha$ :
 
@@ -1225,6 +1252,6 @@ $$
 
 **Prérequis à revoir.** Formules de dérivation (produit, logarithme, exponentielle), propriétés algébriques du logarithme, équations cartésiennes de plans, calculs de normes, fonctions de répartition binomiale de la calculatrice.
 
-**Questions transposables.** L'arbre à deux niveaux avec une probabilité totale connue revient très souvent. La suite $u_{n+1}=au_n+bn+c$ s'étudie classiquement avec une suite auxiliaire du type $u_n$ moins une expression affine en $n$. Les positions relatives de droites et de plans forment le cœur des QCM d'espace. Enfin, l'expression d'un extremum en éliminant le logarithme grâce à l'équation de la dérivée est un classique des sujets d'analyse.
+**Questions transposables.** L'arbre à deux niveaux avec une probabilité totale connue revient très souvent. Si $a\ne 1$, on peut ramener la récurrence $u_{n+1}=au_n+bn+c$ à une suite géométrique en retranchant à $u_n$ une expression affine du rang. Les positions relatives de droites et de plans forment le cœur des QCM d'espace. Enfin, l'expression d'un extremum en éliminant le logarithme grâce à l'équation de la dérivée est un classique des sujets d'analyse.
 
 **Points de vigilance propres à ce sujet.** La quatrième proposition de la question 3 du QCM porte par erreur la lettre c. La question 5.b de l'exercice 4 demande d'affiner l'encadrement de $\alpha$ obtenu en 4.a pour atteindre l'amplitude $10^{-1}$.

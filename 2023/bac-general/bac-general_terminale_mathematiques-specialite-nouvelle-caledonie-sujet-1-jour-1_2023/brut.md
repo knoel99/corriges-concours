@@ -4,16 +4,16 @@
 
 **Rédaction** · Claude Opus 5.5 Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve écrite de quatre heures (sujet 23MATJ1NC1, cinq pages), calculatrice en mode examen autorisée. Les quatre exercices sont indépendants et notés chacun sur 5 points.
 
-| Exercice | Thème | Points |
-| --- | --- | ---: |
-| 1 | Probabilités conditionnelles et loi binomiale (location de bateaux) | 5 |
-| 2 | Suite récurrente, raisonnement par récurrence, suite géométrique, Python | 5 |
-| 3 | QCM : primitive, droites et plans de l'espace, produit scalaire | 5 |
-| 4 | Fonction avec logarithme : limites, convexité, maximum | 5 |
+- **Exercice 1** (5 points) — Probabilités conditionnelles et loi binomiale (location de bateaux)
+- **Exercice 2** (5 points) — Suite récurrente, raisonnement par récurrence, suite géométrique, Python
+- **Exercice 3** (5 points) — QCM : primitive, droites et plans de l'espace, produit scalaire
+- **Exercice 4** (5 points) — Fonction avec logarithme : limites, convexité, maximum
 
 Les repères Q1 à Q35 suivent l'ordre des questions et sous-questions. Le numéro d'origine figure sous chaque repère.
 
@@ -183,11 +183,14 @@ P(A) &= P(L\cap A)+P(\overline{L}\cap A) \\
 \end{aligned}
 $$
 
-Chaque location est assimilée au choix d'un client au hasard. Pour $i$ allant de 1 à 1000, soit $Y_i$ la variable aléatoire qui vaut 1 si le $i$-ième bateau loué subit une avarie et 0 sinon. Son espérance est $E(Y_i)=P(A)$. Le nombre d'avaries est $N=Y_1+Y_2+\cdots+Y_{1000}$ et, par linéarité de l'espérance :
+Chaque location est assimilée au choix d'un client au hasard. Pour $i$ allant de 1 à 1000, soit $Y_i$ la variable aléatoire qui vaut 1 si le $i$-ième bateau loué subit une avarie et 0 sinon. Son espérance est $E(Y_i)=P(A)$. Le nombre d'avaries est $N=Y_1+Y_2+\cdots+Y_{1000}$.
+
+Dans la moyenne pondérée qui définit $E(N)$, on peut regrouper les termes par bateau. Pour le $i$-ième bateau, seuls les cas d'avarie contribuent, pour un poids total de $P(A)$.
 
 $$
 \begin{aligned}
-E(N) &= 1000\times P(A) \\
+E(N) &= E(Y_1)+\cdots+E(Y_{1000}) \\
+&= 1000\times P(A) \\
 &= 1000\times 0{,}0717 \\
 &= 71{,}7
 \end{aligned}
@@ -275,9 +278,13 @@ $$
 
 La calculatrice donne les premiers termes :
 
-| $n$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| $u_n$ | $3$ | $12$ | $53$ | $254$ | $1\,255$ | $6\,256$ | $31\,257$ |
+$$
+\begin{array}{c|rrrrrrr}
+n & 0 & 1 & 2 & 3 & 4 & 5 & 6 \\
+\hline
+u_n & 3 & 12 & 53 & 254 & 1\,255 & 6\,256 & 31\,257
+\end{array}
+$$
 
 **Conjecture : la suite $(u_n)$ est croissante et tend vers $+\infty$.**
 
@@ -562,7 +569,7 @@ $$
 \end{aligned}
 $$
 
-La calculatrice donne $\alpha\approx 70{,}5^\circ$, soit environ 71° au degré près. Comme $\cos\alpha>0$, l'angle est aigu, et il n'est pas nul puisque $\cos\alpha\neq 1$ : les propositions a, b et c sont exclues.
+La calculatrice donne $\alpha\approx 70{,}5^\circ$, soit environ 71° au degré près. Comme $0<\cos\alpha<1$, on a $0^\circ<\alpha<90^\circ$, ce qui exclut les propositions a, b et c.
 
 ## Exercice 4 — Étude d'une fonction
 
@@ -687,10 +694,15 @@ $$
 
 avec $4e+2\approx 12{,}87$. Les limites aux bornes sont celles admises par l'énoncé (la valeur 0 est exclue).
 
-| $x$ | $0$ |  | $e$ |  | $+\infty$ |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| signe de $f''(x)$ |  | $+$ | $0$ | $-$ |  |
-| variations de $f'$ | $2$ | ↗ | $4e+2$ | ↘ | $-\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & 0^+ &  & e &  & +\infty \\
+\hline
+\text{signe de }f''(x) &  & + & 0 & - & \\
+\hline
+\text{variations de }f' & 2 & \nearrow & 4e+2 & \searrow & -\infty
+\end{array}
+$$
 
 ### Q32
 
@@ -706,14 +718,18 @@ avec $4e+2\approx 12{,}87$. Les limites aux bornes sont celles admises par l'én
 
 **Encadrement.** Par balayage à la calculatrice :
 
-| $x$ | $f'(x)$ (valeur approchée) | signe |
-| ---: | ---: | :---: |
-| $7$ | $3{,}51$ | $+$ |
-| $8$ | $-0{,}54$ | $-$ |
-| $7{,}8$ | $0{,}311$ | $+$ |
-| $7{,}9$ | $-0{,}113$ | $-$ |
-| $7{,}87$ | $0{,}0149$ | $+$ |
-| $7{,}88$ | $-0{,}0276$ | $-$ |
+$$
+\begin{array}{r|r|c}
+x & f'(x)\,\text{(valeur approchée)} & \text{signe} \\
+\hline
+7 & 3{,}51 & + \\
+8 & -0{,}54 & - \\
+7{,}8 & 0{,}311 & + \\
+7{,}9 & -0{,}113 & - \\
+7{,}87 & 0{,}0149 & + \\
+7{,}88 & -0{,}0276 & -
+\end{array}
+$$
 
 Comme $f'$ est strictement décroissante sur $[e\,;+\infty[$ et que $f'(\alpha)=0$, on obtient :
 
@@ -733,10 +749,15 @@ D'après la question 4.a, $f'(x)>0$ sur $]0\,;e]$. Sur $[e\,;+\infty[$, la fonct
 
 Avec les limites de la question 1 :
 
-| $x$ | $0$ |  | $\alpha$ |  | $+\infty$ |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| signe de $f'(x)$ |  | $+$ | $0$ | $-$ |  |
-| variations de $f$ | $0$ | ↗ | $f(\alpha)$ | ↘ | $-\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & 0^+ &  & \alpha &  & +\infty \\
+\hline
+\text{signe de }f'(x) &  & + & 0 & - & \\
+\hline
+\text{variations de }f & 0 & \nearrow & f(\alpha) & \searrow & -\infty
+\end{array}
+$$
 
 La fonction $f$ est strictement croissante sur $]0\,;\alpha]$. Elle est strictement décroissante sur $[\alpha\,;+\infty[$ et admet donc un maximum en $\alpha$.
 
@@ -777,14 +798,18 @@ $$
 
 #### Solution
 
-D'après la question 4.b, le maximum de $f$ sur $]0\,;+\infty[$ est $f(\alpha)=\alpha^2+\alpha$. La fonction $g:x\mapsto x^2+x$ est strictement croissante sur $]0\,;+\infty[$, car sa dérivée $2x+1$ y est strictement positive.
+D'après les questions 4.b et 5.a, le maximum de $f$ sur $]0\,;+\infty[$ est $f(\alpha)=\alpha^2+\alpha$. La fonction $g:x\mapsto x^2+x$ est strictement croissante sur $]0\,;+\infty[$, car sa dérivée $2x+1$ y est strictement positive.
 
 L'encadrement $7{,}87<\alpha<7{,}88$ donne seulement $69{,}80<f(\alpha)<69{,}98$, d'amplitude supérieure à $10^{-1}$. On affine l'encadrement de $\alpha$ à la calculatrice :
 
-| $x$ | $f'(x)$ (valeur approchée) | signe |
-| ---: | ---: | :---: |
-| $7{,}873$ | $2{,}2\times 10^{-3}$ | $+$ |
-| $7{,}874$ | $-2{,}1\times 10^{-3}$ | $-$ |
+$$
+\begin{array}{r|r|c}
+x & f'(x)\,\text{(valeur approchée)} & \text{signe} \\
+\hline
+7{,}873 & 2{,}2\times 10^{-3} & + \\
+7{,}874 & -2{,}1\times 10^{-3} & -
+\end{array}
+$$
 
 Comme $f'$ est strictement décroissante sur $[e\,;+\infty[$ et s'annule en $\alpha$ :
 
@@ -812,22 +837,20 @@ $$
 
 ## Bilan
 
-| Repère | Résultat |
-| --- | --- |
-| Q2 | $P(V\cap\overline{L})=0{,}48$ |
-| Q3 | $P(\overline{V}\cap L)=0{,}30$ |
-| Q4 | $P_{\overline{V}}(L)=0{,}75$ |
-| Q5 | $P_L(V)\approx 0{,}29$ |
-| Q6 | $P(L\cap A)=0{,}0021$ et $P(\overline{L}\cap A)=0{,}0696$ |
-| Q7 | $P(A)=0{,}0717$, soit environ 72 avaries sur 1000 locations |
-| Q8 | $X\sim\mathcal{B}(40\,;\,0{,}42)$ |
-| Q9 | $P(X\geq 15)\approx 0{,}768$ |
-| Q10 à Q14 | $u_2=53$, suite minorée par $n+1$, de limite $+\infty$ |
-| Q15 à Q18 | $v_n=2\times 5^n$, $u_n=2\times 5^n+n+1$, suite strictement croissante |
-| Q19 et Q20 | condition `u<10**7`, la fonction renvoie 10 |
-| Q21 à Q25 | a, a, b, c, d |
-| Q26 et Q27 | limite 0 en 0, limite $-\infty$ en $+\infty$ |
-| Q28 et Q29 | $f'(x)=8x+2-4x\ln(x)$ et $f''(x)=4(1-\ln(x))$ |
-| Q30 et Q31 | convexité sur $]0\,;e]$, maximum de $f'$ égal à $4e+2$ |
-| Q32 et Q33 | $7{,}87<\alpha<7{,}88$, maximum de $f$ atteint en $\alpha$ |
-| Q34 et Q35 | $f(\alpha)=\alpha^2+\alpha$ et $69{,}8<f(\alpha)<69{,}9$ |
+- **Q2** — $P(V\cap\overline{L})=0{,}48$
+- **Q3** — $P(\overline{V}\cap L)=0{,}30$
+- **Q4** — $P_{\overline{V}}(L)=0{,}75$
+- **Q5** — $P_L(V)\approx 0{,}29$
+- **Q6** — $P(L\cap A)=0{,}0021$ et $P(\overline{L}\cap A)=0{,}0696$
+- **Q7** — $P(A)=0{,}0717$, soit environ 72 avaries sur 1000 locations
+- **Q8** — $X\sim\mathcal{B}(40\,;\,0{,}42)$
+- **Q9** — $P(X\geq 15)\approx 0{,}768$
+- **Q10 à Q14** — $u_2=53$, suite minorée par $n+1$, de limite $+\infty$
+- **Q15 à Q18** — $v_n=2\times 5^n$, $u_n=2\times 5^n+n+1$, suite strictement croissante
+- **Q19 et Q20** — condition `u<10**7`, la fonction renvoie 10
+- **Q21 à Q25** — a, a, b, c, d
+- **Q26 et Q27** — limite 0 en 0, limite $-\infty$ en $+\infty$
+- **Q28 et Q29** — $f'(x)=8x+2-4x\ln(x)$ et $f''(x)=4(1-\ln(x))$
+- **Q30 et Q31** — convexité sur $]0\,;e]$, maximum de $f'$ égal à $4e+2$
+- **Q32 et Q33** — $7{,}87<\alpha<7{,}88$, maximum de $f$ atteint en $\alpha$
+- **Q34 et Q35** — $f(\alpha)=\alpha^2+\alpha$ et $69{,}8<f(\alpha)<69{,}9$
