@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) (septembre) — Métropole jour 1 9 septembre juin, jour 1 2025 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Métropole, 9 septembre 2025, jour 1 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -98,10 +100,15 @@ $$
 
 L’exponentielle est strictement positive. Le facteur $-0{,}4t+0{,}6$ est positif avant $1{,}5$, nul en $1{,}5$ et négatif après. La fonction est donc **strictement croissante sur $[0\,;\,1{,}5]$, puis strictement décroissante sur $[1{,}5\,;\,6]$**.
 
-| $t$ | $0$ | | $1{,}5$ | | $6$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f'(t)$ | | $+$ | $0$ | $-$ | |
-| $f(t)$ | $1$ | $\nearrow$ | $2{,}5\mathrm e^{-0{,}6}$ | $\searrow$ | $7\mathrm e^{-2{,}4}$ |
+$$
+\begin{array}{c|ccccc}
+t & 0 & & 1{,}5 & & 6 \\ \hline
+f'(t) & & + & 0 & - & \\ \hline
+ & & & 2{,}5\mathrm e^{-0{,}6} & & \\
+f(t) & & \nearrow & & \searrow & \\
+ & 1 & & & & 7\mathrm e^{-2{,}4}
+\end{array}
+$$
 
 ### Q2a
 
@@ -410,6 +417,8 @@ Dans la fonction `rang`, la variable `u` vaut $u_n$ lorsque le compteur vaut $n$
 
 En calcul exact, pour $a>2$, la convergence vers $2$ garantit que $u_n<a$ à partir d’un certain rang. Pour $a\leq 2$, tous les termes vérifient $u_n\geq 2$ et la condition de boucle reste vraie. **Le programme renvoie un résultat exactement pour $a\in]2\,;\,+\infty[$.**
 
+Avec les flottants usuels de Python, on observe que `u` décroît jusqu’à `2.0000000000000004` au rang $121$. L’itération suivante redonne la même valeur. La boucle s’arrête alors si et seulement si `a > 2.0000000000000004`.
+
 ## Exercice 3 — Partie B
 
 ### Q1
@@ -500,9 +509,12 @@ Tous les termes des deux suites sont supérieurs ou égaux à $2$. Pour $(v_n)$,
 
 Pour $(u_n)$, les itérations de la fonction de la partie A, ou l’appel `rang(2.01)`, donnent le passage du seuil entre les rangs $16$ et $17$.
 
-| $n$ | $16$ | $17$ |
-| --- | --- | --- |
-| $u_n$ arrondi à $10^{-5}$ | $2{,}01161$ | $2{,}00869$ |
+$$
+\begin{array}{c|cc}
+n & 16 & 17 \\ \hline
+u_n\ \text{arrondi à }10^{-5} & 2{,}01161 & 2{,}00869
+\end{array}
+$$
 
 On a $u_{16}>2{,}01$ et $u_{17}<2{,}01$. La décroissance de la suite assure que $u_n<2{,}01$ exactement dès le rang $17$. **Le plus petit rang qui convient aux deux suites est $N=17$.**
 
