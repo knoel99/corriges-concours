@@ -4,9 +4,11 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Dictée de l'épreuve de français du diplôme national du brevet, série générale, session 2025 (code 25-GENFRDME1). Durée : 20 minutes, 10 points ; dictionnaire et calculatrice interdits ; la dictée se compose sur la même copie que l'épreuve de « grammaire et compétences linguistiques – compréhension et compétences d'interprétation », non fournie dans la source. Le texte, extrait de *La Force de l'âge* de Simone de Beauvoir (1960), évoque les années de préparation de l'autrice à l'agrégation à Marseille : récit autobiographique à la première personne, au féminin, entièrement à l'imparfait. Deux mots sont inscrits au tableau avant la dictée (*docks*, *brouhaha*), ainsi que la ligne de source ; les candidats écrivent une ligne sur deux et ne peuvent poser de question après la relecture.
+Dictée de l'épreuve de français du diplôme national du brevet, série générale, session 2025 (code 25GENFRDME1). Durée : 20 minutes, 10 points ; dictionnaire et calculatrice interdits ; la dictée se compose sur la même copie que l'épreuve de « grammaire et compétences linguistiques – compréhension et compétences d'interprétation », non fournie dans la source. Dans ce passage d'après *La Force de l'âge* (1960), Simone de Beauvoir évoque ses promenades à Marseille et la mélancolie de certains retours du lycée. Ce récit autobiographique à la première personne, au féminin, est principalement à l'imparfait. Deux mots sont inscrits au tableau avant la dictée (*docks*, *brouhaha*), ainsi que la ligne de source ; les candidats écrivent une ligne sur deux. Avant la relecture, on les avertit qu'on ne répondra plus aux questions une fois celle-ci terminée.
 
 L'épreuve ne comporte aucune question numérotée : le corrigé est le texte correct, ponctuation comprise.
 
@@ -22,8 +24,8 @@ D'après Simone de Beauvoir, *La Force de l'âge*, 1960.
 
 ## Bilan
 
-- **Temps verbaux** : tout le texte est à l'imparfait ; les terminaisons en *-ais* (je), *-ait* (il/elle, ici « Marseille ne s'épuisait », « rien ne m'attendait ») et *-aient* (ils/elles, ici « se brisaient les lames ») portent l'essentiel des points.
+- **Temps verbaux** — L'imparfait domine avec les terminaisons *-ais* (*je*), *-ait* (*Marseille ne s'épuisait pas*, *rien ne m'attendait*) et *-aient* (*se brisaient les lames*). Dans *que je n'avais jamais connue*, le verbe *connaître* est au plus-que-parfait.
 - **Accords** : *battue* (jetée), *contente* (narratrice), *neuve* (une vie), *vieilles* (ruelles), *mélancoliques* (fins d'après-midi) ; participe passé *connue*, accordé avec le COD antéposé *que* (= cette nostalgie, féminin singulier).
 - **Mots donnés au tableau** : *docks*, *brouhaha*, ainsi que la source (*La Force de l'âge*).
 - **Lexique délicat** : *jetée*, *pêcheurs*, *crépuscule*, *nostalgie*, *au jour le jour*, *sans secours*, *à travers*.
-- **Ponctuation dictée** : deux-points (après *m'ennuyais*, avant *mais*), point-virgule (après *les lames* et après *de moi*), virgules encadrant les incises (*quand*, *au sortir du lycée*, *je revenais*, *à travers le crépuscule*).
+- **Ponctuation dictée** : deux-points (après *m'ennuyais*, avant *mais*), point-virgule (après *les lames* et après *de moi*), virgules encadrant les compléments circonstanciels *au sortir du lycée* et *à travers le crépuscule*.
