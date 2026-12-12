@@ -4,161 +4,176 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve écrite de la Banque commune d'épreuves (BCE), filière littéraire BEL, session 2021 : **dissertation philosophique**, conception HEC Paris (code sujet 263 ; sujet officiel `2021-05/263.pdf`, rapport « 263 - 2021 Disser. philosophique BEL HEC Paris.pdf », sur concours-bce.com). **Consignes** (format attesté par les sessions de la même épreuve dont le corrigé est publié dans ce dépôt, codes 263 de 2018, 2019 et 2020) : un **sujet unique**, présenté sous la forme d'une question ou d'une notion entre guillemets ; durée **4 heures** (session 2021 : épreuves écrites d'avril 2021, de 8 h à 12 h — date déduite du calendrier des écrits BCE 2021, à confirmer sur le PDF) ; **aucun document** autorisé, calculatrice et matériel électronique interdits, erreur d'énoncé éventuelle signalée sur la copie ; il est tenu compte des **qualités de plan et d'exposition** et de la **correction de la langue** ; aucune limite de mots. La réflexion s'appuie sur les œuvres au programme (programmes ENS ULM A/L – ENS Lyon) et sur d'autres œuvres au choix.
+**Le travail de la politique**
 
-**Limite de la source** : le fichier texte du sujet, lu en entier, ne contient que l'en-tête administratif (`Code sujet : 263` ; « IMPRIMERIE NATIONALE – 21 1213 – D'après documents fournis ») ; le corps du sujet (titre, date, consignes, libellé) est en image dans `sujet.pdf`, illisible en lecture de texte dans cette session (aucun OCR exécuté). **Le libellé exact du sujet 2021 n'a pas pu être relu** : à vérifier impérativement contre 263.pdf (concours-bce.com) avant publication. Ce corrigé guidé développe le libellé de travail **« Faut-il préférer l'utile à l'agréable ? »**, retenu à titre d'exemple de traitement complet : **libellé non confirmé par la source lisible**. Le plan proposé est **un plan possible**, pas un corrigé type : plusieurs problématiques et plusieurs plans mènent à une très bonne note si la démonstration est cohérente et effectivement menée.
+Épreuve écrite de la Banque commune d’épreuves (BCE), filière littéraire BEL, conçue par HEC Paris (code 263). Le mardi 4 mai 2021, de 8 h à 12 h, les candidats disposaient de **4 heures** pour traiter cet unique sujet de dissertation philosophique. Aucun document, aucune calculatrice ni aucun autre matériel électronique n’étaient autorisés. Le sujet ne fixe aucune limite de mots. Il précise que les qualités de plan et d’exposition ainsi que la correction de la langue entrent dans l’évaluation.
 
-**Difficulté et gestion du temps** : le risque principal est la réponse oui/non sans dialectique, ou le catalogue d'exemples (Covid-19, cas Pinto) sans problématisation, ou la paraphrase d'auteurs sans tension. Sur 4 heures : compter 30 à 40 minutes d'analyse au brouillon (définitions, présupposés, deux lectures de l'énoncé, problématique, plan, transitions), 2 h 15 à 2 h 30 de rédaction, 10 à 15 minutes de relecture (orthographe, titres d'œuvres en italique, dates des références, plan annoncé respecté, pas de numérotation apparente). Au brouillon, mieux vaut disposer de deux transitions convaincantes que d'une longue liste d'auteurs.
+Le thème commun de philosophie en 2020-2021 était **« La politique, le droit »**. La difficulté est de reconnaître une activité politique dans ce qui paraît aller de soi. Quand chacun peut voter dans le secret, par exemple, on voit fort peu de chose du travail qui a rendu ce geste possible. Comment le retrouver ? Le plan proposé est **un plan possible**. Il suit les transformations d’une institution pour éprouver ce que le mot *travail* explique et ce qu’il risque de dissimuler.
+
+**Gestion du temps.** On peut consacrer 35 minutes à l’analyse de la formule et au choix d’un exemple, 25 minutes à la problématique et au plan, 2 h 45 à la rédaction et 15 minutes à la relecture. Au brouillon, mieux vaut disposer de deux transitions convaincantes que d’une longue liste d’auteurs.
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> Le sujet oppose deux adjectifs substantivés, « l'utile » et « l'agréable ». Quelles définitions minimales recouvre chacun : moyen ordonné à une fin extérieure, ou ce qui plaît en soi, immédiatement ?
+> Imaginez que deux scrutins donnent exactement le même résultat. Qu’est-ce qui pourrait pourtant avoir changé du point de vue de la liberté des électeurs ?
 
 > [!INDICATION]
-> Interroger le verbe « préférer » et le modal « faut-il » : s'agit-il d'une capacité (peut-on ?) d'une légitimité (a-t-on le droit ?) ou d'une sagesse (est-ce souhaitable ?) ? Quels registres le sujet engage-t-il ?
+> Dans un bureau de vote, qui fabrique l’isoloir, qui en décide l’usage et qui peut contester les conditions d’admission au scrutin ? Cherchez ce qui relie ces interventions.
 
 > [!INDICATION]
-> Le sujet présuppose que l'utile et l'agréable sont deux biens séparés entre lesquels il faudrait choisir. Ce présupposé est-il évident ? Ne peut-on pas poursuivre les deux à la fois, ou viser un bien qui les unit ?
+> À quel moment l’artisan sait-il que son travail est achevé ? Essayez d’appliquer le même critère à l’établissement d’une liberté publique.
 
 #### Solution
 
-- **L'utile comme moyen.** L'utile sert à autre chose : il est relatif à une fin extérieure (le couteau du cuisinier, l'argent du commerçant). Sa valeur dépend de la fin poursuivie.
-- **L'agréable comme fin immédiate.** L'agréable plaît en soi, sans autre fin ; il touche directement au désir.
-- **Le présupposé du libellé.** « Préférer l'utile à l'agréable » suppose que les deux biens sont distincts, hiérarchisables, et qu'il faut en sacrifier un. Interroger ce présupposé est déjà problématiser : la question de la préférence a-t-elle un sens en général, ou seulement rapportée à une fin donnée ?
-- **Les registres du « faut-il ».** Le sujet engage à la fois la légitimité (a-t-on le droit de préférer le plaisir ?), la sagesse (est-ce raisonnable ?) et la possibilité (peut-on se passer de l'agréable ?). La dissertation devra articuler ces registres plutôt que choisir l'un d'eux trop tôt.
-- **Bornes.** Le sujet vaut pour toute l'expérience humaine, à toutes les époques ; la réflexion mobilise la philosophie morale, la philosophie politique et l'histoire des idées, et peut s'appuyer sur des exemples concrets datés (santé publique, économie, industrie). **Hors sujet** : un manifeste pour ou contre le plaisir sans définitions, un exposé de morale kantienne sans rapport à la question, une liste de « conseils bonheur ».
+- **Partir de la formule entière.** Demander quel travail la politique a accompli dans une situation, c’est chercher ce que des personnes peuvent désormais faire, subir ou empêcher dans leurs rapports avec les autres. Un élu peut avoir multiplié réunions et discours sans que rien ne change à cet égard. À l’inverse, l’apparente tranquillité d’une élection peut être un résultat chèrement acquis.
+- **Identifier les acteurs.** Qui agit sous le nom de « la politique » ? Des citoyens s’associent, des parlementaires décident, des agents publics font appliquer une règle, d’autres personnes en réclament la révision. Ces actes prennent un sens politique lorsqu’ils engagent la manière dont se distribue et se contrôle le pouvoir de décider pour tous. Personne ne maîtrise à lui seul les effets de toutes ces interventions.
+- **Éprouver l’idée de travail.** Le terme attire l’attention sur la dépense d’efforts, les obstacles, le temps et le résultat. Il contient aussi une tentation. Dès qu’on compare la société à un ouvrage, on cherche qui en serait le maître d’œuvre et quelle matière il aurait à façonner. Or les personnes auxquelles s’applique une décision peuvent répondre, s’associer et modifier le projet. Il faudra justifier ce qui reste de l’analogie.
+- **Repérer deux transformations.** Une règle peut déplacer le pouvoir qu’un particulier exerce sur un autre. Une mobilisation peut en retour changer la règle et même la composition de l’assemblée habilitée à la voter. La seconde possibilité oblige à inclure dans l’enquête les initiatives de ceux qui ne gouvernent pas.
+- **Délimiter le sujet.** La formule n’impose aucune époque ni aucun régime. La République romaine et la France des XIXe et XXe siècles fourniront deux terrains distincts. Une étude du métier des élus ou des politiques de l’emploi laisserait de côté l’opération à expliquer. Il faut également se garder de tenir la démocratie pour l’aboutissement nécessaire de tout effort politique. Une domination peut, elle aussi, être soigneusement organisée.
+
+> [!METHODE]
+> Faites varier un seul élément de la situation. Imaginez une cabine que l’on a le droit d’utiliser, puis la même cabine dont l’usage est obligatoire. Si cette différence change ce que le voisin peut deviner du vote, vous avez trouvé un rapport de pouvoir à analyser.
 
 ## Problématique
 
 > [!INDICATION]
-> Mettre à l'épreuve deux thèses extrêmes : il faudrait toujours préférer l'utile à l'agréable (la raison, le devoir, le calcul collectif l'exigent) ; il faudrait toujours préférer l'agréable à l'utile (le plaisir est le seul bien). Que manque-t-il à chacune ?
+> Pourquoi peut-on apprécier un meuble en le comparant au plan de l’artisan ? Que faudrait-il supposer des citoyens pour porter le même jugement sur une cité ?
 
 > [!INDICATION]
-> La question de la préférence présuppose que l'utile et l'agréable sont séparés. Et s'il existait un bien suprême en lequel ils se rejoignent ? La problématique retenue doit engager à la fois une définition des deux termes et une réflexion sur la fin de l'action humaine.
+> Si l’opposition à une décision pouvait la rendre meilleure, à quoi reconnaîtrait-on que la politique a réussi son travail ?
 
 #### Solution
 
-**Problématique retenue** : « L'utile et l'agréable étant deux biens que toute action poursuit, faut-il subordonner l'agréable à l'utile — ou l'utile à l'agréable —, ou existe-t-il un bien suprême en lequel ils se rejoignent, et que devient alors la question de la préférence ? »
+**Problématique retenue** — Comment la politique peut-elle donner une forme durable à la vie commune quand ceux qu’elle gouverne peuvent en redéfinir les règles et les fins ?
 
-Elle met en tension l'idée que la vie se réduirait à un calcul (il faudrait sacrifier le plaisir à l'utile) et l'idée que le plaisir serait le seul bien (il faudrait sacrifier l'utile à l'agréable), et elle ouvre sur la possibilité d'un dépassement : un bien suprême, la vie heureuse, où les deux biens coïncident. **Variante acceptable** : « Faut-il subordonner le plaisir à l'intérêt, ou l'intérêt au plaisir — et cette alternative a-t-elle seulement un sens ? » — à condition que le développement traite effectivement la possibilité d'un bien qui unit les deux termes.
+Une institution doit durer assez longtemps pour que l’on puisse compter sur elle. Pourtant, si ses concepteurs étaient assurés qu’aucune initiative ne viendrait jamais la modifier, on pourrait craindre qu’ils n’aient réduit les autres au silence. La difficulté porte sur la valeur d’un travail dont on attend à la fois un résultat durable et la possibilité d’une reprise.
+
+**Variante possible** — En quel sens la résistance de ceux que l’on gouverne peut-elle contribuer au travail de la politique ? Cette formulation demande de montrer à quelles conditions une résistance change la règle commune. Il resterait à expliquer pourquoi certains conflits n’aboutissent qu’à la victoire d’un camp.
 
 ## Plan détaillé
 
-Le plan retenu est **dialectique** (thèse, antithèse, dépassement) : l'utile paraît d'abord devoir l'emporter (raison, devoir, calcul collectif), puis la préférence systématique de l'utile apparaît contestable (dignité du plaisir, calculs inhumains), enfin l'opposition est dépassée dans l'idée d'un bien suprême à la fois utile et agréable. Un plan purement thématique (morale, économie, psychologie du plaisir) ou un plan d'exemples serait moins efficace ici, parce qu'il ne ferait pas apparaître la tension propre au sujet.
+Le premier mouvement examine comment une règle change une conduite. Le deuxième inverse le sens de l’enquête en partant des conduites qui font naître des règles. Le dernier met à l’épreuve le critère de réussite ainsi obtenu. Une institution peut régler efficacement les différends tout en maintenant à l’écart ceux qui auraient les meilleures raisons de la contester.
 
-### Partie I — L'utile paraît devoir l'emporter : raison, devoir, calcul collectif
-
-> [!INDICATION]
-> Quels auteurs ordonnent l'action à la raison ou au devoir plutôt qu'au penchant ? Pensez à Kant (*Fondements de la métaphysique des mœurs*, 1785, l'exemple du marchand) et aux stoïciens (Sénèque, *Lettres à Lucilius*, vers 63-65 ap. J.-C.).
+### Partie I — Donner à une décision commune le pouvoir de changer les conduites
 
 > [!INDICATION]
-> Quel auteur fonde la morale et la loi sur le calcul de l'utile collectif ? Pensez à Bentham (*Introduction aux principes de la morale et de la législation*, 1789, principe d'utilité). Quel exemple daté de 2020-2021 illustre un sacrifice du plaisir à l'utile sanitaire ?
+> Quel écart peut subsister entre le secret du scrutin inscrit dans un texte et la situation de celui qui va voter sous les yeux d’un homme dont il dépend ?
+
+> [!INDICATION]
+> Dans le livre IV du *Contrat social*, cherchez pourquoi Rousseau s’intéresse aux façons successives de recueillir les suffrages à Rome. Que change la possibilité d’en acheter ?
 
 #### Solution
 
-- **I.1 — L'utile est un moyen, l'agréable une fin immédiate.** Toute action vise un bien, et les biens se hiérarchisent en moyens jusqu'à un bien suprême (Aristote, *Éthique à Nicomaque*, IVe siècle av. J.-C., livre I) : l'utile relève de cette logique du moyen, l'agréable touche au désir sans autre fin.
-- **I.2 — Kant : le devoir contre l'inclination.** Dans les *Fondements de la métaphysique des mœurs* (1785), seul l'acte accompli par respect pour la loi morale a une valeur morale ; le marchand qui ne surfacture pas par seule prudence calcule encore, et son honnêteté reste fragile. Sénèque (*Lettres à Lucilius*, vers 63-65 ap. J.-C.) : le plaisir n'est pas le souverain bien.
-- **I.3 — Le calcul collectif de l'utile.** Bentham (1789) fonde morale et législation sur le principe d'utilité : le plus grand bonheur du plus grand nombre, mesuré par le calcul des plaisirs et des peines. Exemple daté : en 2020-2021, la pandémie de Covid-19 (déclarée par l'OMS le 11 mars 2020) fonde des arbitrages où les plaisirs et libertés immédiats (confinements dès le 17 mars 2020 en France, couvre-feu, passe sanitaire au printemps 2021) cèdent à l'utile collectif des vies épargnées.
-- *Transition* : la raison, le devoir et le calcul collectif semblent donc donner raison à l'utile — mais poussée à bout, cette préférence devient contestable.
+- **I.1 — Distinguer le principe et son exercice.** L’article 24 de la Constitution française du 4 novembre 1848 énonce déjà le secret du scrutin. La loi du 29 juillet 1913 règle notamment l’usage de l’enveloppe et de l’isoloir. Le rapprochement de ces dates fait surgir une question précise. Pourquoi a-t-il fallu légiférer sur la façon de se déplacer dans la salle pour donner effet à une liberté depuis longtemps formulée ?
+- **I.2 — Faire apparaître le pouvoir que la règle déplace.** Supposez qu’un propriétaire foncier remette à son fermier le bulletin d’un candidat. Si l’isoloir est facultatif, s’y rendre peut déjà éveiller les soupçons du propriétaire. Quand le passage est obligatoire, le même geste n’apprend rien sur les intentions du fermier. Celui-ci peut même voter comme le souhaite le propriétaire. L’indépendance gagnée tient à la possibilité d’agir autrement sans se trahir. La règle commune réduit ainsi les effets politiques d’une dépendance économique qui subsiste.
+- **I.3 — Ajuster la règle aux mœurs.** Au livre IV du *Contrat social* (1762), chapitre 4, Rousseau reconstitue une variation du sens du vote public. La honte de défendre une cause indigne peut encourager le citoyen à bien juger devant ses pairs. Quand les suffrages s’achètent, la publicité permet à l’acheteur de contrôler le vote. Le secret rend l’échange incertain. Retenez l’audace de l’argument. Pour décourager le trafic, on peut compter sur la faculté qu’a le vendeur de tromper son acheteur. Nul besoin de supposer que la loi l’aura rendu vertueux.
+- *Transition.* Si l’habileté politique consistait tout entière à calculer les effets d’un dispositif sur les conduites, la manipulation efficace d’un électorat serait exemplaire. Comment distinguer le pouvoir de rendre un choix possible du pouvoir de le dicter ?
 
-### Partie II — Pourtant, préférer toujours l'utile méconnaît la dignité du plaisir et fonde des calculs inhumains
+> [!METHODE]
+> Le fermier est un personnage hypothétique. La loi de 1913 est un fait historique. Le récit des comices est celui qu’en donne Rousseau. Marquez ces différences dans les verbes employés, par exemple « imaginons », « la loi impose », « Rousseau interprète ».
+
+### Partie II — La résistance des gouvernés peut faire naître des institutions
 
 > [!INDICATION]
-> Quels auteurs montrent que les plaisirs ont une qualité, pas seulement une quantité ? Pensez à Mill (*L'Utilitarisme*, 1863, plaisirs supérieurs et inférieurs) et à Aristote (livre I de l'*Éthique à Nicomaque* : qui ne poursuit que le plaisir corporel mène une vie indigne).
+> À laquelle des activités distinguées par Hannah Arendt rattacheriez-vous la fabrication de la cabine ? Que suppose en plus le fait de se concerter pour réclamer une réforme ?
 
 > [!INDICATION]
-> Quel exemple industriel daté montre que tout rendre utile rend tout calculable, y compris la vie humaine ? Pensez au cas de la Ford Pinto (1970, révélé par *Mother Jones* en 1977). Et peut-on mentir utilement ? Reprenez Kant, « Du mensonge » (1785).
+> Chez Machiavel, lisez ensemble les chapitres 3, 4 et 7 du premier livre des *Discours*. Que peuvent faire les plébéiens dans l’affaire de Coriolan grâce à ce qu’ils ont obtenu lors de conflits antérieurs ?
 
 #### Solution
 
-- **II.1 — Mill : la qualité des plaisirs.** Dans *L'Utilitarisme* (1863), Mill distingue les plaisirs supérieurs (esprit) des plaisirs inférieurs (corps) : mieux vaut un Socrate insatisfait qu'un porc satisfait — le calcul benthamien ignore cette hiérarchie qualitative.
-- **II.2 — Aristote : la vie réduite au plaisir est indigne.** Livre I de l'*Éthique à Nicomaque* : les plaisirs de la table et du ventre sont ceux des esclaves et des bêtes ; l'agréable, n'ayant pas de fin hors de lui, ne peut être le bien suprême.
-- **II.3 — Le calcul utilitaire appliqué à la vie humaine : le cas Ford Pinto.** Mise sur le marché en 1970, la Pinto voit sa firme calculer que renforcer le réservoir coûterait 11 dollars par véhicule, plus que les 200 000 dollars d'indemnisation prévus pour chacune des 180 morts attendues, et renoncer à la modification (révélé par *Mother Jones*, « Pinto Madness », 1977). Kant, dans « Du mensonge » (1785), le voyait : même un mensonge utile attente à la dignité de la personne, parce qu'on y traite l'humanité comme un simple moyen. L'utile seul ne fait pas le bien moral.
-- *Transition* : faut-il alors préférer l'agréable à l'utile ? Ce serait abandonner la raison au penchant — mais l'opposition elle-même mérite d'être dépassée.
+- **II.1 — Contester le modèle de la fabrication.** Dans *Condition de l’homme moderne* (1958), Arendt réserve le terme de travail aux activités récurrentes qui entretiennent la vie. L’artisan produit une œuvre durable suivant un projet. L’action engage plusieurs personnes, capables chacune d’initiative et de parole. La réponse d’autrui peut donner à mon acte une suite que je n’avais ni voulue ni prévue. C’est une objection de fond à notre première hypothèse. Celui qui voudrait disposer des citoyens aussi sûrement que l’artisan de son matériau devrait leur ôter ce qui rend possible une action commune.
+- **II.2 — Comprendre ce que le conflit rend possible.** Machiavel, dans les *Discours sur la première décade de Tite-Live* (1531), I, 3-4, invite à regarder ce que deviennent les rapports entre les grands et la plèbe, une fois dissipée la crainte des Tarquins. Les nobles ont moins de raisons de ménager le peuple. À s’en tenir au calme des rues, on risquerait alors de prendre l’impuissance des opprimés pour de la concorde. Les tumultes au terme desquels la plèbe obtient des tribuns ont des effets durables sur la répartition du pouvoir.
+- **II.3 — Montrer ce que l’institution fait du conflit.** Au chapitre 7, Coriolan veut profiter d’une disette pour retirer au peuple ses prérogatives. Les tribuns le citent à comparaître. L’indignation trouve une expression publique dans l’accusation, et l’accusé peut se défendre. Deux transformations se répondent. La contestation a produit une magistrature qui, à son tour, change la manière de contester. On comprend désormais ce qui peut durer dans une action dont aucun participant ne maîtrisait toutes les suites.
+- *Transition.* L’effort ainsi repris mérite le nom de travail au sens que la dissertation donne progressivement à ce mot. Il reste à examiner qui peut faire entendre un grief. Même parfaitement réglé, un débat peut ne réunir que ceux qui ont intérêt à en maintenir d’autres à l’écart.
 
-### Partie III — L'opposition est dépassée dans le bien suprême : la vie bonne est à la fois utile et agréable
+> [!METHODE]
+> Faites dialoguer les textes en formulant la difficulté que le premier laisse au second. Si nul ne maîtrise seul les effets d’une action, comment une liberté peut-elle tenir dans le temps ? Le récit de Machiavel offre un cas sur lequel mettre à l’épreuve la distinction d’Arendt. Le rapprochement vous appartient.
+
+### Partie III — Reprendre le partage entre affaires privées et affaires communes
 
 > [!INDICATION]
-> Chez quel auteur le bien suprême unit-il ce qui est désirable pour soi et ce qui est noble ? Pensez à Aristote, livre X de l'*Éthique à Nicomaque* (la vie contemplative, à la fois la plus noble et la plus agréable).
+> Reprenez le scrutin de 1914. Que laisserait échapper un observateur qui se contenterait de vérifier la régularité du dépouillement ?
 
 > [!INDICATION]
-> Chez quel autre auteur le bonheur agréable coïncide-t-il avec l'utile ? Pensez à Épicure (*Lettre à Ménécée*, début du IIIe siècle av. J.-C. ; le Jardin fondé à Athènes en 307 av. J.-C.) : l'ataraxie est à la fois le plaisir et la sécurité. Pensez aussi à Adam Smith (*Théorie des sentiments moraux*, 1759, contre la *Richesse des nations*, 1776).
+> Que fait une femme qui signe un bulletin portant la mention « Je désire voter » ? Distinguez ce que son geste accomplit dès 1914 et ce qui requiert une décision de droit.
+
+> [!INDICATION]
+> Pourrait-on garantir la liberté du vote en exigeant de chaque électeur qu’il justifie après coup l’indépendance de son choix devant les autorités ?
 
 #### Solution
 
-- **III.1 — Aristote : la vie bonne unit l'utile et l'agréable.** Le bonheur est l'activité de l'âme selon la vertu, désirable pour elle-même et autosuffisante (livre I) ; la vie contemplative est la plus haute, à la fois la plus noble et la plus agréable (livre X).
-- **III.2 — Épicure : le bonheur tranquille est aussi le plus sûr.** Dans la *Lettre à Ménécée*, le bonheur est l'ataraxie, absence de douleur dans le corps et de trouble dans l'âme, que donne une vie simple d'amitié et de retraite ; cette vie agréable est en même temps la plus sûre, donc la plus utile. Le Jardin d'Athènes (307 av. J.-C.) en fait l'expérimentation.
-- **III.3 — Smith : la société ne tient pas que par l'intérêt.** La *Théorie des sentiments moraux* (1759) fonde la morale sur la sympathie ; la *Richesse des nations* (1776) montre le rôle de l'intérêt individuel dans le commerce, mais ni l'une ni l'autre ne réduit la vie bonne au seul utile ni au seul agréable.
-- *Transition* : il reste à répondre nettement à la problématique.
+- **III.1 — Découvrir ce que l’ordre établi fait passer pour naturel.** En 1790, dans son article *Sur l’admission des femmes au droit de cité*, Condorcet examine l’objection tirée du manque d’expérience politique des femmes. À supposer même qu’on observe cette différence, l’éducation et l’exclusion des affaires peuvent l’expliquer. L’argument s’appuie sur les effets de l’exclusion pour la maintenir. Ce cercle révèle une activité politique là où l’on croyait seulement respecter un partage coutumier des rôles.
+- **III.2 — Distinguer la revendication, le droit et son exercice.** La consultation du quotidien *Le Journal* en 1914 donne à des femmes la possibilité d’intervenir dans la définition du corps électoral en empruntant le geste du vote. Leur bulletin signé n’élit aucun député. En 1919, la Chambre adopte une proposition en faveur du droit de vote des femmes, dont le Sénat refuse en 1922 d’examiner les articles. En mars 1944, à Alger, l’amendement de Fernand Grenier complète le projet qui prévoyait seulement l’éligibilité des femmes. Elles doivent aussi pouvoir élire leurs représentants. L’article 17 de l’ordonnance du 21 avril 1944 reconnaît les deux droits. Les élections municipales du 29 avril 1945 permettent aux Françaises de métropole de voter. Ces étapes montrent à la fois la portée et les limites d’une initiative extérieure à l’État.
+- **III.3 — Trouver une limite à la puissance commune.** Le choix d’un électeur ressortit à sa conscience. Savoir si un propriétaire a les moyens de le contrôler intéresse la collectivité. En instituant une règle publique, on soustrait une décision personnelle à ce contrôle, y compris à celui des pouvoirs publics. Le travail de la politique porte donc aussi sur la délimitation de son propre domaine. La liberté politique s’accroît lorsque ceux qui subissent ce partage peuvent obtenir qu’on le remette en discussion.
+- *Retour à la problématique.* La durée d’une institution peut servir la domination comme la liberté. Pour départager ces deux effets, examinez si la contestation de la règle peut trouver à s’exercer sans que la vie commune se défasse et si ceux que la règle exclut peuvent participer à sa révision.
 
 ## Références et exemples
 
-| Référence ou exemple | Ce qu'il apporte | Où il sert |
+| Référence ou exemple | Ce qu’il apporte | Où il sert |
 |---|---|---|
-| Aristote, *Éthique à Nicomaque*, IVe siècle av. J.-C., livres I et X | Hiérarchie des biens ; bonheur comme fin suprême autosuffisante ; plaisirs vulgaires ; vie contemplative à la fois noble et agréable | I.1, II.2, III.1 |
-| Immanuel Kant, *Fondements de la métaphysique des mœurs*, 1785 (« Du mensonge ») | Valeur morale de l'acte fait par devoir contre l'inclination ; marchand ; mensonge même utile attentatoire à la dignité | I.2, II.3 |
-| Sénèque, *Lettres à Lucilius*, vers 63-65 ap. J.-C. | Le plaisir n'est pas le souverain bien (stoïcisme) | I.2 |
-| Jeremy Bentham, *Introduction aux principes de la morale et de la législation*, 1789 | Principe d'utilité ; calcul des plaisirs et des peines | I.3, II.1 |
-| John Stuart Mill, *L'Utilitarisme*, 1863 | Plaisirs supérieurs et inférieurs ; critique du calcul quantitatif | II.1 |
-| Pandémie de Covid-19 (OMS, 11 mars 2020 ; confinements en France dès le 17 mars 2020 ; passe sanitaire au printemps 2021) | Arbitrage collectif plaisir immédiat / utilité sanitaire | I.3 |
-| Ford Pinto (1970 ; « Pinto Madness », *Mother Jones*, 1977) | Calcul coût/bénéfice appliqué à la vie humaine (11 $ contre 200 000 $ par vie) | II.3 |
-| Épicure, *Lettre à Ménécée*, début du IIIe siècle av. J.-C. ; Jardin d'Athènes fondé en 307 av. J.-C. | Ataraxie : bonheur tranquille, à la fois agréable et sûr (utile) | III.2 |
-| Adam Smith, *Théorie des sentiments moraux*, 1759 ; *Recherche sur la nature et les causes de la richesse des nations*, 1776 | Sympathie contre calcul de l'intérêt ; rôle de l'intérêt dans le commerce | III.3 |
-
-**Note.** La liste officielle des œuvres au programme ENS ULM A/L – ENS Lyon 2021 n'accompagne pas le texte lisible du sujet : rapporter ces références canoniques au programme officiel de la session.
+| Constitution française du 4 novembre 1848, art. 24, et loi du 29 juillet 1913, art. 3, 4 et 9 | Le secret du vote, le passage par l’isoloir et l’exclusion du décompte d’un bulletin identifiant son auteur sont trois objets distincts. | Introduction, I.1-2 |
+| Jean-Jacques Rousseau, *Du contrat social* (1762), IV, 4, « Des comices romains » | Un changement des mœurs peut inverser l’effet d’une même pratique électorale. | I.3 |
+| Hannah Arendt, *Condition de l’homme moderne* (édition originale de 1958), chap. III à V | La distinction du travail, de l’œuvre et de l’action oblige à préciser le sens métaphorique de l’intitulé. | II.1 |
+| Nicolas Machiavel, *Discours sur la première décade de Tite-Live* (publication posthume en 1531), I, 3-4 et 7 | La création des tribuns puis l’accusation de Coriolan montrent l’effet du conflit sur l’institution et l’effet inverse. | II.2-3 |
+| Condorcet, *Sur l’admission des femmes au droit de cité* (1790) | L’exclusion peut engendrer les différences alléguées pour la justifier. | III.1 |
+| France, élections législatives du 26 avril 1914 et consultation du quotidien *Le Journal* | La signature qui ferait écarter un bulletin électoral donne à la revendication la force d’un engagement personnel. | Introduction, III.2, conclusion |
+| France, ordonnance du 21 avril 1944, art. 17, et municipales du 29 avril 1945 | Distinguer l’obtention d’un droit et la première occasion de l’exercer. | III.2-3 |
 
 ## Introduction et conclusion rédigées
 
 > [!INDICATION]
-> L'amorce part d'un fait daté de la session (la pandémie de Covid-19 et ses arbitrages de 2020-2021) ; les termes sont définis en distinguant l'utile (moyen ordonné à une fin) de l'agréable (ce qui plaît en soi) ; la problématique est posée en une phrase ; le plan est annoncé — sans titre ni numérotation apparente dans le corps de la copie.
+> Pour l’amorce, comparez la valeur de la même marque, la signature, sur chacun des deux bulletins. À quelle difficulté concernant l’auteur du travail cette comparaison conduit-elle ?
 
 > [!INDICATION]
-> Pour la conclusion, rappelez d'abord la réponse à la problématique, puis revenez sur l'exemple de 2021 en disant ce qui permet de le traiter sans nier ni la dignité du plaisir ni la nécessité de l'utile.
+> Pour conclure, revenez aux deux gestes de départ. Dites en quoi ils permettent désormais de juger la réussite politique d’une institution.
 
 #### Solution
 
-**Introduction** : « En 2020-2021, la pandémie de Covid-19 confronte chacun à des arbitrages où le plaisir immédiat cède devant l'utile collectif : confinements décidés en France à partir du 17 mars 2020, couvre-feu, puis passe sanitaire institué au printemps 2021 pour permettre la réouverture tout en protégeant la santé publique. Pourtant, réduire la vie à ce qui sert serait se priver de ce qui la rend agréable, et sacrifier tous les plaisirs au seul calcul des intérêts paraît inhumain. L'utile désigne ce qui sert à autre chose : un moyen ordonné à une fin extérieure. L'agréable désigne ce qui plaît en soi, indépendamment de toute fin. Faut-il préférer l'un à l'autre ? La question présuppose que ces deux biens sont séparés et qu'il faudrait choisir entre eux ; or n'existe-t-il pas un bien suprême, la vie heureuse, en lequel l'utile et l'agréable se rejoignent ? Il faudra d'abord éprouver la thèse qui subordonne l'agréable à l'utile, au nom de la raison, du devoir et du calcul collectif. Nous verrons ensuite que cette préférence, poussée à bout, méconnaît la valeur propre du plaisir et peut fonder des calculs inhumains sur la vie même. Nous chercherons enfin si l'opposition n'est pas dépassable dans l'idée d'un bien suprême à la fois utile et agréable. »
+**Introduction**
 
-**Conclusion** : « En 2021 encore, chacun a dû arbitrer entre plaisirs immédiats et utilité sanitaire. Faut-il préférer l'utile à l'agréable ? Si l'on entend par là subordonner toute valeur à un calcul, la réponse est non : le plaisir a une dignité et une qualité propres (Mill), et tout rendre utile rend tout calculable, y compris la vie humaine (le cas Pinto). Si l'on entend par là ordonner l'action à la raison et au devoir contre le penchant, l'utile l'emporte sur l'agréable (Kant, les stoïciens). Mais la question elle-même présuppose une séparation artificielle : dans la vie bonne visée par Aristote, et dans le bonheur épicurien, le bien suprême est à la fois utile et agréable. Il ne faut donc pas préférer l'utile à l'agréable ni l'inverse : il faut chercher le bien suprême en lequel ils se rejoignent — la vie heureuse, où agir selon la vertu est aussi le plus agréable. »
+Le 26 avril 1914, en France, on dépose dans des urnes deux sortes de bulletins. Aux élections législatives, l’électeur passe par l’isoloir. S’il signait son bulletin, celui-ci serait écarté du décompte des suffrages. Le même jour, à l’occasion d’une consultation organisée par le quotidien *Le Journal*, des Françaises, exclues du scrutin, apposent leur signature sous les mots « Je désire voter ». Pour exercer un droit, les uns doivent se soustraire aux regards. Pour revendiquer ce même droit, les autres se font connaître. Où s’accomplit, ce jour-là, le travail de la politique ?
+
+Prêter un travail à la politique, c’est supposer que les efforts de ceux qui se disputent le pouvoir, édictent les lois ou les contestent transforment quelque chose dans leurs rapports mutuels. Le mot invite à chercher ce qui résiste à ces efforts et ce qui, une fois la tâche accomplie, en subsiste. Or l’artisan peut se représenter son ouvrage achevé avant même d’y mettre la main. Le législateur ne dispose jamais ainsi de ce sur quoi il agit. Celles qu’il exclut du vote lui disputent jusqu’au droit de décider sans elles. Comment la politique peut-elle donner une forme durable à la vie commune quand ceux qu’elle gouverne peuvent en redéfinir les règles et les fins ? Nous examinerons d’abord comment une décision collective entre dans les usages et modifie un rapport de pouvoir. Il faudra ensuite comprendre comment la résistance à l’ordre établi peut elle-même produire des institutions. Nous pourrons alors nous demander à quelles conditions cet effort toujours repris accroît la liberté de ceux qu’il engage.
+
+**Conclusion**
+
+Le travail de la politique transforme les rapports de pouvoir jusque dans les gestes les plus ordinaires. Il leur donne, par le droit et les usages, une forme qui peut survivre à ceux qui l’ont voulue. Sa difficulté tient à ce que cette durée peut aussi bien consacrer une domination que garantir une liberté. Une cité libre trouve une source de stabilité dans la possibilité même qu’elle offre de remanier ses institutions sans détruire la vie commune. Encore faut-il que ceux qui en sont écartés puissent prendre part à ce travail. En 1914, l’électeur qui tire un rideau en recueille les fruits. La femme qui signe un bulletin sans valeur légale le poursuit. Il a fallu que des femmes fassent entendre leur voix pour que chacune ait à son tour le droit de garder son choix secret.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> **Répondre oui ou non sans dialectique.** « Il faut toujours préférer l'utile » ignore la dignité du plaisir (Mill) et mène au calcul sur la vie humaine (Pinto) ; « il faut préférer l'agréable » abandonne la raison au penchant (Aristote, vie indigne). Le sujet exige de tenir les deux registres avant de les dépasser.
+> **Substituer un autre sujet à la formule.** Décrire l’emploi du temps d’un ministre expliquerait le travail d’un responsable politique. Pour revenir au sujet, cherchez quelle décision il a défendue, qui y a résisté et quel rapport entre les personnes s’en est trouvé modifié.
 
 > [!PIEGE]
-> **Confondre l'utile et le moral.** Un acte peut être utile et immoral (un mensonge utile, chez Kant, attente à la dignité) ; inversement un acte moral n'est pas nécessairement utile à court terme. Ne pas réduire la valeur morale au calcul de l'utile.
+> **Attribuer à Arendt le sens du mot que vous défendez.** Dans ses catégories, fabriquer une cabine relève de l’œuvre. Le maintien du mot *travail* pour désigner l’effort de transformation des institutions exige un argument de votre part.
 
 > [!PIEGE]
-> **Le catalogue d'exemples sans argument.** Covid-19, le cas Pinto, le Jardin d'Épicure cités les uns après les autres sans question philosophique forment une juxtaposition, pas une démonstration : chaque exemple doit servir un argument précis (devoir contre penchant, qualité des plaisirs, calcul inhumain, dépassement dans la vie bonne).
+> **Prêter une vertu automatique aux conflits.** Ôtez les tribuns du récit de Coriolan. Quel sort aurait pu attendre l’accusé ? Cette question fait comprendre le rôle précis de l’institution dans le passage de la colère à l’accusation.
 
 > [!PIEGE]
-> **Oublier d'interroger le présupposé du sujet.** « Préférer l'utile à l'agréable » suppose que les deux biens sont séparés et hiérarchisables en général ; or ils ne le sont peut-être que relativement à une fin donnée. Poser cette question est souvent ce qui distingue une problématique d'une simple reformulation.
-
-> [!PIEGE]
-> **La numérotation apparente du plan** (I., 1), 2)) dans le corps de la copie est proscrite et sanctionnée par les jurys des épreuves de dissertation BCE : le plan se lit dans l'annonce de l'introduction et dans les transitions.
+> **Transformer une succession de dates en relation de cause à effet.** Les bulletins signés de 1914 rendent visible une revendication. Ils n’expliquent pas à eux seuls l’ordonnance de 1944. Le refus du Sénat en 1922 permet de montrer ce qui pouvait encore faire obstacle à la réforme.
 
 > [!JURY]
-> Aucun rapport de jury de cette épreuve BCE BEL 2021 n'a été consulté ici. De façon générale, les rapports BCE des dissertations (rapports 2025, cf. `docs/BAREME-DISSERTATION.md`) attendent : des définitions qui servent la réflexion, une problématique distincte de l'intitulé et effectivement traitée (« Problématiser le sujet est le défi majeur de l’épreuve de dissertation pour les candidats », rapport ESH 2025 ; « La problématique n’est pas le sujet ») ; un plan cohérent justifié par la problématique — le jury ne corrige pas d'après un « corrigé type » ; des références exactes (auteur, titre, date) et des exemples précis, datés, exploités. Le rapport 2025 de culture générale rapporte à ce titre que « les précédents rapports de jury, qui font loi, stipulent que cette pratique est proscrite et qu’elle entraînera des sanctions » au sujet de la numérotation apparente.
+> Le rapport du jury d’HEC Paris pour la session 2021 (p. 1-2 et 4-5) invite à interpréter d’emblée la formule dans son ensemble et à suivre le devenir des décisions jusque dans les pratiques. Il relève notamment, parmi les meilleures copies, celles qui examinent comment se déplace la limite entre ce qui appelle une décision politique et ce qu’on laisse hors de son domaine (p. 3). Un exemple peut donc servir plusieurs fois, à condition que chaque reprise fasse progresser l’argument.
 
 ## Rappels de cours
 
-- **Utile et agréable.** L'utile est relatif à une fin extérieure (moyen) ; l'agréable plaît en soi (fin immédiate). Toute action vise un bien ; les biens se hiérarchisent jusqu'au bien suprême (Aristote, *Éthique à Nicomaque*, livre I).
-- **Kant, le devoir contre l'inclination.** *Fondements de la métaphysique des mœurs* (1785) : valeur morale de l'acte accompli par devoir, non par penchant (exemple du marchand) ; « Du mensonge » : même un mensonge utile attente à la dignité de la personne (on ne traite personne comme un moyen).
-- **Le stoïcisme.** Sénèque, *Lettres à Lucilius* (vers 63-65 ap. J.-C.) : le plaisir n'est pas le souverain bien ; il faut apprendre à s'en passer.
-- **L'utilitarisme classique.** Bentham, *Introduction aux principes de la morale et de la législation* (1789) : principe d'utilité, calcul des plaisirs et des peines, plus grand bonheur du plus grand nombre. Mill, *L'Utilitarisme* (1863) : plaisirs supérieurs (esprit) et inférieurs (corps) ; il vaut mieux un Socrate insatisfait qu'un porc satisfait (paraphrase, sans guillemets).
-- **Aristote, le bien suprême.** Bonheur = activité de l'âme selon la vertu, autosuffisant (livre I) ; les plaisirs vulgaires sont indignes d'un homme libre (livre I) ; la vie contemplative est à la fois la plus noble et la plus agréable (livre X).
-- **Épicure, le bonheur tranquille.** *Lettre à Ménécée* (début du IIIe siècle av. J.-C.) : ataraxie (absence de douleur du corps et de trouble de l'âme) ; vie simple d'amitié et de retraite, à la fois agréable et sûre ; Jardin d'Athènes fondé en 307 av. J.-C.
-- **Smith, sympathie et intérêt.** *Théorie des sentiments moraux* (1759) : la morale fonde sur la sympathie ; *Richesse des nations* (1776) : l'intérêt individuel fait marcher le commerce — deux registres à ne pas confondre.
-- **Exemples historiques datés.** Covid-19 (OMS, 11 mars 2020 ; confinements en France dès le 17 mars 2020 ; passe sanitaire au printemps 2021) ; Ford Pinto (1970 ; *Mother Jones*, « Pinto Madness », 1977) : 11 dollars par véhicule contre 200 000 dollars d'indemnisation par vie attendue.
+- **Validité et effectivité.** Une règle peut être juridiquement en vigueur alors que ses destinataires ont du mal à s’en prévaloir dans les faits. Demandez-vous quelles possibilités d’action elle leur procure effectivement.
+- **Efficacité et légitimité.** La conformité d’une conduite au but recherché prouve au mieux l’efficacité du procédé. La justification du but et du pouvoir de l’imposer reste à établir.
+- **Action et fabrication.** Le fabricant peut choisir ses moyens en fonction d’un résultat prévu. Celui qui prend une initiative devant d’autres s’expose à des réponses qui redéfiniront peut-être le but poursuivi en commun.
+- **Électorat et éligibilité.** Être électeur donne le droit de participer au choix des représentants. Être éligible permet d’être choisi. La distinction explique l’enjeu de l’amendement discuté à Alger en 1944.
 
 ## Bilan
 
-- **Méthode à retenir** : pour un sujet qui oppose deux biens, définir chaque terme en exhibant le présupposé de l'énoncé (ici : les deux biens seraient séparés et hiérarchisables), borner le sujet, construire une problématique qui met ce présupposé en tension, choisir un plan dialectique (thèse de l'utile / antithèse / dépassement dans le bien suprême), illustrer chaque argument par une référence exacte (auteur, titre, date) et un exemple précis et daté, conclure en répondant à la problématique puis en ouvrant.
-- **Forme** : introduction (amorce, définitions, problématique, annonce du plan), développement sans numérotation apparente, transitions entre les parties, conclusion (réponse puis ouverture) ; titres d'œuvres en italique, dates exactes, correction de la langue soignée.
-- **Notions et références à revoir** : hiérarchie des biens et eudaimonia (Aristote) ; devoir contre inclination et dignité (Kant) ; stoïcisme (Sénèque) ; principe d'utilité (Bentham) et plaisirs supérieurs (Mill) ; ataraxie (Épicure) ; sympathie et intérêt (Smith).
-- **Sujets voisins pour s'entraîner** : « Règles morales et conduites sociales » (BCE BEL, dissertation philosophique HEC, session 2018, corrigé publié dans ce dépôt) ; « Qu'est-ce qui n'existe pas ? » (même épreuve, session 2019) ; « Peut-on se mentir à soi-même ? » (même épreuve, session 2020) ; « La vérité » (libellé de travail, même épreuve, session 2022).
-- **Limite** : le libellé exact du sujet 2021 n'est pas relisable dans l'extraction texte locale (en-tête seul, code 263) — le libellé « Faut-il préférer l'utile à l'agréable ? » est un libellé de travail non confirmé ; voir la revue avant toute publication.
+Pour préparer un sujet de cette forme, partez d’un geste dont le sens paraît évident. Reconstituez la règle qui lui donne sa portée, puis le conflit qui a rendu cette règle nécessaire. Cherchez enfin qui demeure à l’écart de la solution obtenue. Ici, chaque retour au bureau de vote fait apparaître une difficulté différente, de l’indépendance de l’électeur à la définition du corps électoral.
+
+**Exercice de relecture.** Masquez les noms d’auteurs dans votre plan. Si l’on comprend encore pourquoi la deuxième partie est nécessaire et quelle objection oblige à passer à la troisième, la discussion des textes sert votre démonstration.
+
+**Pour s’entraîner**, reprenez le sujet « Règles morales et conduites sociales » (BCE BEL, dissertation philosophique HEC, session 2018). L’exemple du vote public chez Rousseau peut encore servir, à condition d’examiner ce qui distingue la peur du jugement des autres du souci de bien agir.
+
+**Autres sujets de la même épreuve.** « Qu’est-ce qui n’existe pas ? » (2019), « Qu’est-ce qui gouverne la science ? » (2020) et « Les règles de l’art » (2022).
