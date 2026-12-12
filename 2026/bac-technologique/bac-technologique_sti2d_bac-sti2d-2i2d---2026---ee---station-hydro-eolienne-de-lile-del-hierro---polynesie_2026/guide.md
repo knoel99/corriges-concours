@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité STI2D de la session 2026 dure 3 h 30. Les calculatrices prévues par l’énoncé sont autorisées. Les deux parties sont indépendantes, se traitent sur des copies séparées et comportent des documents réponses à rendre. Le temps indicatif est de 2 h 30 pour la partie commune (14 points) et de 1 h pour la partie spécifique Énergies et environnement (6 points).
@@ -179,7 +181,7 @@ $$\boxed{P_{\mathrm{max}} = 11{,}32\ \mathrm{MW}}$$
 Cette puissance dépasse la pointe de $7{,}5\ \mathrm{MW}$. **La STEP peut satisfaire l’appel de puissance maximal tant qu’elle dispose de suffisamment d’eau pour turbiner.**
 
 > [!PIEGE]
-> Comparer deux puissances en mégawatts. Une comparaison avec la réserve d’énergie en mégawattheures donnerait un temps de fonctionnement sous une autre hypothèse de demande.
+> Comparer deux puissances en mégawatts. Pour obtenir une durée de fonctionnement en heures, il faudrait diviser la réserve d’énergie en mégawattheures par la puissance demandée en mégawatts, supposée constante.
 
 ## Partie 3 — La station hydro-éolienne permet-elle d’atteindre les objectifs fixés par les exploitants ?
 
@@ -286,7 +288,7 @@ Le V2G (vehicle-to-grid) consiste à restituer au réseau une partie de l’éne
 ### Q4.1
 
 > [!INDICATION]
-> Convertir le pourcentage de pente en tangente de l’angle, puis utiliser la fonction inverse de la tangente.
+> Convertir le pourcentage de pente en tangente de l’angle, puis retrouver l’angle avec la touche arctan de la calculatrice.
 
 > [!INDICATION]
 > Calculer la composante longitudinale du poids avec le sinus. Relever les résistances du DT7 et appliquer le bilan sur la direction de déplacement.
@@ -305,7 +307,7 @@ $$\boxed{P_x \approx 735\ \mathrm{N}}$$
 
 En ajoutant les résistances au roulement ($178\ \mathrm{N}$) et à la traînée ($55{,}5\ \mathrm{N}$), on obtient
 
-$$F_{\mathrm{motrice}} = F_{\mathrm{traînée}} + F_{\mathrm{roulement}} + P_x$$
+$$F_{\mathrm{motrice}} = F_{\text{traînée}} + F_{\mathrm{roulement}} + P_x$$
 
 $$\boxed{F_{\mathrm{motrice}} \approx 968\ \mathrm{N}}$$
 
@@ -422,6 +424,8 @@ Le DT8 porte deux adresses IPv4 pour l’éolienne 5. Celle de son interface sur
 > Dans l’adresse de diffusion, garder le préfixe et mettre tous les bits hôte à 1. Les deux machines extrêmes ont les adresses utilisables voisines des deux bornes.
 
 #### Solution
+
+Après réservation des adresses de réseau et de diffusion, onze bits d’hôte permettent d’adresser $2^{11}-2 = 2\,046$ machines et douze bits en permettent $2^{12}-2 = 4\,094$. Pour accueillir les $2\,500$ machines prévues par l’exigence 1.5.1 du DT1, le préfixe le plus long possible est donc de $32-12 = 20$ bits.
 
 Le réseau exploitant est 172.16.32.0/20 sur le DT8. Le masque comporte vingt bits à 1 suivis de douze bits à 0. Les deux premiers octets valent 255 et le troisième est 11110000 en binaire, soit 240. Le quatrième est nul. On retrouve le masque **255.255.240.0**.
 

@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) (septembre) — Métropole jour 2 10 septembre juin, jour 2 2025 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Métropole, 10 septembre 2025, jour 2 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -66,14 +68,22 @@ $$
 
 Les poids de deux branches issues d’un même nœud ont pour somme $1$. L’arbre complété se lit ainsi.
 
-| Départ | Arrivée | Poids |
-| --- | --- | --- |
-| Racine | $E_n$ | $p_n$ |
-| Racine | $\overline{E_n}$ | $1-p_n$ |
-| $E_n$ | $E_{n+1}$ | $0{,}5$ |
-| $E_n$ | $\overline{E_{n+1}}$ | $0{,}5$ |
-| $\overline{E_n}$ | $E_{n+1}$ | $0{,}3$ |
-| $\overline{E_n}$ | $\overline{E_{n+1}}$ | $0{,}7$ |
+$$
+\left\{
+\begin{array}{rl}
+\xrightarrow{p_n} E_n &
+\left\{\begin{array}{l}
+\xrightarrow{0{,}5} E_{n+1}\\
+\xrightarrow{0{,}5} \overline{E_{n+1}}
+\end{array}\right.\\[6pt]
+\xrightarrow{1-p_n} \overline{E_n} &
+\left\{\begin{array}{l}
+\xrightarrow{0{,}3} E_{n+1}\\
+\xrightarrow{0{,}7} \overline{E_{n+1}}
+\end{array}\right.
+\end{array}
+\right.
+$$
 
 ### Q2
 
@@ -101,9 +111,13 @@ $$
 
 **a.** Les premiers termes calculés par récurrence sont les suivants.
 
-| $n$ | 0 | 1 | 2 | 3 | 4 | 5 |
-| --- | --- | --- | --- | --- | --- | --- |
-| $p_n$ | $0$ | $0{,}3$ | $0{,}36$ | $0{,}372$ | $0{,}3744$ | $0{,}37488$ |
+$$
+\begin{array}{c|cccccc}
+n & 0 & 1 & 2 & 3 & 4 & 5\\
+\hline
+p_n & 0 & 0{,}3 & 0{,}36 & 0{,}372 & 0{,}3744 & 0{,}37488
+\end{array}
+$$
 
 On conjecture que **la suite est strictement croissante et tend vers $0{,}375$**.
 
@@ -237,6 +251,14 @@ $$
 
 Cette expression est strictement positive par l’hypothèse sur $y$. Toute solution vérifiant cette hypothèse est convexe sur $\mathbb R$. **L’affirmation 5 est juste sous l’hypothèse de l’énoncé.**
 
+En fait, **aucune solution de $(E_2)$ n’est positive sur tout $\mathbb R$**. Pour toute solution, posons $v(x)=y(x)+5e^{0{,}4x}$. L’équation donne $v'=v$, donc $v(x)=Ce^x$ pour une constante réelle $C$. Ainsi,
+
+$$
+\frac{y(x)}{e^{0{,}4x}}=Ce^{0{,}6x}-5
+$$
+
+Ce quotient tend vers $-5$ quand $x$ tend vers $-\infty$. Son dénominateur étant positif, $y(x)$ est alors strictement négatif pour tout $x$ suffisamment petit.
+
 ## Exercice 3 · Partie A
 
 ### Q1
@@ -321,6 +343,8 @@ def pluspetitevaleur(k):
         x = x + 0.1
     return x
 ```
+
+Ce balayage suppose des dixièmes exacts. En Python, le cumul des erreurs d’arrondi peut faire dépasser $8$ pour $k=10^{-14}$. Pour éviter ce décalage, on peut utiliser `while A(round(x, 1)) > k:` à la ligne 8 et `return round(x, 1)` à la ligne 10.
 
 ### Q2
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Ses quatre exercices indépendants et obligatoires valent chacun cinq points. La calculatrice en mode examen ou sans mémoire est autorisée.
@@ -111,10 +113,15 @@ f'(2)&=2+(1-2)\mathrm{e}^{-2}\\
 \end{aligned}
 $$
 
-| $x$ | $-\infty$ | | $2$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| $f''(x)$ | | $-$ | $0$ | $+$ | |
-| $f'(x)$ | | $\searrow$ | $2-\mathrm{e}^{-2}$ | $\nearrow$ | |
+$$
+\begin{array}{c|ccccc}
+x & -\infty & & 2 & & +\infty \\
+\hline
+f''(x) & & - & 0 & + & \\
+\hline
+f'(x) & & \searrow & 2-\mathrm{e}^{-2} & \nearrow & {}
+\end{array}
+$$
 
 **Le minimum de $f'$ vaut $2-\mathrm{e}^{-2}$.** Les cases aux extrémités restent vides, conformément à la consigne sur les limites de $f'$.
 
@@ -605,9 +612,13 @@ $$u_3=\frac12-\frac14\times\frac12$$
 
 Pour la case suivante, les termes à utiliser sont $u_3$ et $u_2$. En poursuivant de la même façon, on obtient le tableau demandé.
 
-| $n$ | 0 | 1 | 2 | 3 | 4 | 5 |
-| --- | --- | --- | --- | --- | --- | --- |
-| $u_n$ | 0 | $\frac12$ | $\frac12$ | $\frac38$ | $\frac14$ | $\frac{5}{32}$ |
+$$
+\begin{array}{c|cccccc}
+n & 0 & 1 & 2 & 3 & 4 & 5 \\
+\hline
+u_n & 0 & \frac12 & \frac12 & \frac38 & \frac14 & \frac{5}{32}
+\end{array}
+$$
 
 ### Q27
 

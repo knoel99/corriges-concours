@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord jour 2, jour 2 2026 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord, jour 2 — 2026 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -95,7 +97,7 @@ $$
 
 #### Solution
 
-Comme $P_B(\overline C)=0{,}15$, les deux branches menant à $\overline C$ donnent
+Comme $P_B(\overline C)=0{,}15$, les deux chemins menant à $\overline C$ donnent
 
 $$
 \begin{aligned}
@@ -455,7 +457,7 @@ $$
 
 ## Exercice 2 — Partie C — Étude de la convergence de la somme de termes
 
-À chaque tour de boucle, l’accumulateur doit représenter exactement la somme des carrés des termes déjà traités. Pour les questions de limite, une inégalité peut être sommée terme à terme. On utilise ensuite un seul minorant pour établir la divergence vers $+\infty$, ou deux bornes de même limite pour appliquer le théorème des gendarmes.
+À chaque tour de boucle, l’accumulateur doit représenter exactement la somme des carrés des termes déjà traités. Pour les questions de limite, une inégalité peut être sommée terme à terme. Pour prouver qu’une suite tend vers $+\infty$, on la minore par une suite qui tend vers $+\infty$. Pour appliquer le théorème des gendarmes, on l’encadre entre deux suites de même limite.
 
 ### Q1
 
@@ -827,11 +829,16 @@ $$
 
 Le facteur $\ln x$ s’annule en $1$. Le facteur $2+\ln x$ s’annule en $e^{-2}$. Chacun est strictement croissant et change de signe en son zéro.
 
-| Intervalle | $]0\,;e^{-2}[$ | $]e^{-2}\,;1[$ | $]1\,;+\infty[$ |
-| --- | --- | --- | --- |
-| Signe de $\ln x$ | − | − | + |
-| Signe de $2+\ln x$ | − | + | + |
-| Signe de $f'(x)$ | + | − | + |
+$$
+\begin{array}{c|ccc}
+\text{Intervalle} & ]0\,;e^{-2}[ & ]e^{-2}\,;1[ & ]1\,;+\infty[ \\
+\hline
+\text{Signe de }\ln x & - & - & + \\
+\text{Signe de }2+\ln x & - & + & + \\
+\hline
+\text{Signe de }f'(x) & + & - & +
+\end{array}
+$$
 
 **La fonction est strictement croissante sur $]0\,;e^{-2}]$, strictement décroissante sur $[e^{-2}\,;1]$, puis strictement croissante sur $[1\,;+\infty[$.**
 
@@ -868,7 +875,7 @@ La limite de $f$ à l’infini vaut $+\infty$. On peut donc choisir un réel $M>
 **L’unique solution $\alpha$ appartient à $]1\,;+\infty[$.**
 
 > [!METHODE]
-> Le théorème des valeurs intermédiaires donne l’existence sur un intervalle fermé dont les valeurs aux extrémités encadrent le niveau cherché. Pour l’unicité, justifier la stricte monotonie là où une solution peut se trouver.
+> Le théorème des valeurs intermédiaires garantit l’existence d’une solution si la fonction est continue sur un segment et si ses valeurs aux extrémités encadrent le niveau cherché. Pour l’unicité, justifier la stricte monotonie là où une solution peut se trouver.
 
 ### Q4.b
 
@@ -983,6 +990,6 @@ $$
 ## Bilan
 
 - **Probabilités.** Identifier la population imposée par le conditionnement, utiliser une somme de chemins pour une probabilité totale et traduire « exactement » ou « au plus » en événements avant de calculer. Pour une fréquence, repérer l’espérance, calculer la variance avec le carré du facteur d’échelle et passer à l’événement complémentaire centré pour appliquer Bienaymé–Tchebychev.
-- **Suites.** L’exercice 2, partie B, illustre deux démarches réutilisables. La monotonie et une borne établissent la convergence avant le passage à la limite. Le changement de suite fournit une expression au rang $n$ dont on peut lire le comportement. Pour une somme, compter les termes avant de sommer les encadrements, puis adapter celui-ci à chaque grandeur dont on cherche la limite.
+- **Suites.** L’exercice 2, partie B, illustre deux démarches réutilisables. La croissance et la majoration de la suite établissent sa convergence avant le passage à la limite. Le changement de suite fournit une expression au rang $n$ dont on peut lire le comportement. Pour une somme, compter les termes avant de sommer les encadrements, puis adapter l’encadrement obtenu à chaque grandeur dont on cherche la limite.
 - **Géométrie.** Les deux contrôles d’un projeté orthogonal sont son appartenance au support et la perpendicularité du segment de projection. Quand un volume est déjà connu, reprendre sa formule en changeant de base permet de calculer une hauteur, comme à l’exercice 3, Q4.c.
 - **Analyse.** Revoir les limites de croissance comparée, la continuité et le théorème des valeurs intermédiaires. Les deux intégrations par parties de l’exercice 4 illustrent la baisse du degré du logarithme à chaque étape. Garder la même orientation pour les intégrales jusqu’à l’évaluation des crochets rend le signe plus facile à contrôler.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 18 juin 2025 (25-HLPJ2ME1) dure quatre heures. Les deux parties sont obligatoires, valent chacune dix points et se composent sur des copies séparées. La calculatrice et le dictionnaire sont interdits. Le poème « Je ne sais quelles gens » de Wisława Szymborska, traduit du polonais par Piotr Kaminski, est donné sous la référence *Vue avec grain de sable* (1996). L’interprétation littéraire étudie la représentation des victimes de la guerre. L’essai philosophique examine les effets de l’adversité sur notre capacité à agir humainement.

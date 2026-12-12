@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures et comprend quatre exercices obligatoires. Elle porte sur la géométrie dans l’espace (5 points), deux modèles de pollution d’un bassin (5 points), les probabilités et le dénombrement (4 points) puis l’étude d’une fonction et le calcul du volume d’un porte-clé (6 points).

@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Asie jour 2, jour 2 2026 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Asie, jour 2, session 2026 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -55,10 +57,13 @@ $$
 \lim_{x\to(\frac32)^-}f(x)=+\infty
 $$
 
-| $x$ | $-\infty$ | $]-\infty\,;\tfrac32[$ | $\tfrac32$ |
-| :--- | :---: | :---: | :---: |
-| Signe de $f'(x)$ | | $+$ | |
-| Variations de $f$ | $\tfrac12$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|cccc}
+x & -\infty & & & \tfrac32 \\ \hline
+f'(x) & & + & & \Vert \\ \hline
+f(x) & \tfrac12 & \nearrow & +\infty & \Vert
+\end{array}
+$$
 
 ### Q2
 
@@ -87,7 +92,7 @@ L’intervalle $[\frac23\,;1]$ est contenu dans $[0\,;1]$. **Pour tout $x$ de $[
 ### Q1
 
 > [!INDICATION]
-> Prendre pour propriété de récurrence toute l’inégalité demandée, puis la vérifier pour les rangs $0$ et $1$ pris ensemble.
+> Prendre pour propriété de récurrence toute l’inégalité demandée, puis la vérifier au rang $0$ à l’aide de $u_0$ et de $u_1$.
 
 > [!INDICATION]
 > À l’étape d’hérédité, comparer les images des deux termes successifs et contrôler à quel intervalle elles appartiennent.
@@ -181,9 +186,12 @@ u_3&=\frac{\frac45-2}{2\cdot\frac45-3} \\
 \end{aligned}
 $$
 
-| Rang $n$ | $0$ | $1$ | $2$ | $3$ |
-| :--- | :---: | :---: | :---: | :---: |
-| Terme $u_n$ | $\frac01$ | $\frac23$ | $\frac45$ | $\frac67$ |
+$$
+\begin{array}{c|cccc}
+n & 0 & 1 & 2 & 3 \\ \hline
+u_n & \frac01 & \frac23 & \frac45 & \frac67
+\end{array}
+$$
 
 Dans chaque fraction, le numérateur et le dénominateur sont consécutifs, donc premiers entre eux.
 
@@ -227,7 +235,7 @@ Il est au plus $10^{-4}$ lorsque $2n+1\ge 10\,000$. Le premier entier naturel qu
 
 ## Exercice 2 — Partie A
 
-Un schéma de Bernoulli répète une épreuve à deux issues avec une probabilité de succès constante et des répétitions mutuellement indépendantes. On adopte ici cette hypothèse d’indépendance mutuelle pour effectuer les calculs binomiaux demandés.
+Un schéma de Bernoulli répète une épreuve à deux issues avec une probabilité de succès constante et des répétitions mutuellement indépendantes. L’énoncé indique seulement que les lancers sont « indépendants deux à deux ». Cela ne garantit pas que l’on puisse multiplier les probabilités pour une série entière de trois ou de seize lancers. On ajoute donc l’hypothèse d’indépendance mutuelle dans les deux parties.
 
 ### Q1
 
@@ -259,7 +267,7 @@ $$
 \boxed{\mathbb E(X)=7{,}872}
 $$
 
-**Sur un grand nombre de séries de seize lancers dans les mêmes conditions, le joueur en réussit en moyenne environ $7{,}9$ par série.**
+**Sur un grand nombre de séries de seize lancers dans les mêmes conditions, le joueur en réussit en moyenne environ $7{,}872$ par série.**
 
 ### Q3
 
@@ -306,7 +314,7 @@ $$
 
 ## Exercice 2 — Partie B
 
-On modélise trois lancers mutuellement indépendants par un schéma de Bernoulli avec une probabilité de succès variable. La probabilité de réussir au moins deux lancers devient une fonction que l’on peut étudier sur $[0\,;1]$.
+Pour chaque valeur de $p$, on suppose les trois lancers mutuellement indépendants, avec la même probabilité de succès $p$ à chaque lancer. La probabilité de réussir au moins deux lancers devient une fonction que l’on peut étudier sur $[0\,;1]$.
 
 ### Q1
 
@@ -341,9 +349,12 @@ $$
 
 Le scénario de trois échecs est unique, de même que celui de trois réussites. Pour une seule réussite, on peut choisir sa position de trois façons et chaque scénario a une probabilité $p(1-p)^2$. La valeur pour deux réussites a été calculée en Q2. Ces calculs donnent la loi binomiale de paramètres $3$ et $p$, présentée ci-dessous.
 
-| $k$ | $0$ | $1$ | $2$ | $3$ |
-| :--- | :---: | :---: | :---: | :---: |
-| $P(Y=k)$ | $(1-p)^3$ | $3p(1-p)^2$ | $3p^2(1-p)$ | $p^3$ |
+$$
+\begin{array}{c|cccc}
+k & 0 & 1 & 2 & 3 \\ \hline
+P(Y=k) & (1-p)^3 & 3p(1-p)^2 & 3p^2(1-p) & p^3
+\end{array}
+$$
 
 ### Q4
 
@@ -384,10 +395,13 @@ Les facteurs $x$ et $1-x$ sont positifs sur $]0\,;1[$. La dérivée est donc str
 
 Les valeurs $f(0)=0$ et $f(1)=1$ complètent le tableau.
 
-| $x$ | $0$ | $]0\,;1[$ | $1$ |
-| :--- | :---: | :---: | :---: |
-| Signe de $f'(x)$ | $0$ | $+$ | $0$ |
-| Variations de $f$ | $0$ | $\nearrow$ | $1$ |
+$$
+\begin{array}{c|ccc}
+x & 0 & & 1 \\ \hline
+f'(x) & 0 & + & 0 \\ \hline
+f(x) & 0 & \nearrow & 1
+\end{array}
+$$
 
 ### Q5.b
 
@@ -711,10 +725,13 @@ $$
 
 Sur l’arbre de la page 5, on lit $P(A)=\frac25$, $P_A(B)=\frac14$ et $P_{\overline A}(\overline B)=\frac7{10}$. Les deux probabilités issues d’un même nœud ont pour somme $1$, ce qui donne le tableau des branches.
 
-| Issue du premier niveau | Probabilité | Poids vers $B$ | Poids vers $\overline B$ |
-| :--- | :---: | :---: | :---: |
-| $A$ | $\frac25$ | $\frac14$ | $\frac34$ |
-| $\overline A$ | $\frac35$ | $\frac3{10}$ | $\frac7{10}$ |
+$$
+\begin{array}{c|ccc}
+\text{Issue } I & P(I) & P_I(B) & P_I(\overline B) \\ \hline
+A & \frac25 & \frac14 & \frac34 \\
+\overline A & \frac35 & \frac3{10} & \frac7{10}
+\end{array}
+$$
 
 On multiplie les poids le long de chaque chemin qui mène à $B$.
 
@@ -794,5 +811,5 @@ $$
 
 - **Suites.** Contrôler l’intervalle des termes et leurs variations à partir de la fonction de récurrence. Pour un programme de seuil, associer les variables de la boucle au rang et au terme courant avant d’interpréter la valeur renvoyée.
 - **Probabilités.** Relier le nombre de succès à la loi binomiale, traduire précisément les bornes de l’événement et calculer le complément quand il est plus court. Dans un arbre, la condition fixée détermine la probabilité qui doit figurer au dénominateur.
-- **Géométrie.** Construire le plan avec deux directions, utiliser un vecteur normal pour trouver le pied de la hauteur, puis associer la hauteur à la face choisie. Le produit scalaire relie directement les coordonnées au calcul d’un angle.
+- **Géométrie.** Déterminer un plan à partir d’un point et de deux directions non colinéaires, utiliser un vecteur normal pour trouver le pied de la hauteur, puis associer la hauteur à la face choisie. Le produit scalaire relie directement les coordonnées au calcul d’un angle.
 - **Affirmations.** Une convexité se contrôle sur tout l’intervalle annoncé. Un dénombrement d’événement « au moins un » se ramène souvent aux choix qui l’évitent. Pour une équation différentielle, une solution particulière et les solutions de l’équation homogène donnent ensemble la famille complète.

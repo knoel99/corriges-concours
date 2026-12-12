@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers jour 1, jour 1 2025 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers, jour 1 2025 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -41,10 +43,10 @@ Contrôle
     └── non E (0,85)
 ```
 
-Le chemin qui passe par $T$ puis par $E$ a pour probabilité le produit $0{,}10\times0{,}30$.
+Le chemin qui passe par $\overline{T}$ (contrôle partiel) puis par $E$ a pour probabilité le produit $0{,}90\times0{,}15$.
 
 $$
-\boxed{P(T\cap E)=0{,}03}
+\boxed{P(\overline{T}\cap E)=0{,}135}
 $$
 
 ### Q2
@@ -60,7 +62,7 @@ $$
 P(E)=P(T\cap E)+P(\overline T\cap E).
 $$
 
-Le premier terme vaut $0{,}03$. Le deuxième est le produit $0{,}90\times0{,}15$, soit $0{,}135$.
+Le premier terme vaut $0{,}10\times0{,}30$, soit $0{,}03$. Le deuxième vaut $0{,}135$ d'après la question précédente.
 
 $$
 \boxed{P(E)=0{,}165}
@@ -329,7 +331,9 @@ Le signe de la dérivée donne le sens de variation d'une fonction. Sur un inter
 
 #### Solution
 
-Quand $x\to-1^+$, l'argument $x+1$ tend vers $0^+$. Le logarithme tend donc vers $-\infty$ et le facteur $4$ conserve le signe de cette limite. Le terme quadratique $-x^2/25$ tend vers $-1/25$.
+Quand $x\to-1^+$, l'argument $x+1$ tend vers $0^+$. Le logarithme tend donc vers $-\infty$ et le facteur $4$ conserve le signe de cette limite.
+
+Le terme quadratique $-x^2/25$ tend vers $-1/25$.
 
 $$
 \boxed{\lim_{x\to-1^+}f(x)=-\infty}
@@ -342,7 +346,7 @@ $$
 
 #### Solution
 
-Pour une fonction positive $v$, la dérivée de $\ln v$ est $v'/v$. Avec $v(x)=x+1$, le numérateur de ce quotient vaut $1$. En dérivant aussi $-x^2/25$, on obtient
+Pour une fonction $v$ dérivable et strictement positive, la dérivée de $\ln v$ est $v'/v$. Avec $v(x)=x+1$, le numérateur de ce quotient vaut $1$. En dérivant aussi $-x^2/25$, on obtient
 
 $$
 f'(x)=\frac{4}{x+1}-\frac{2x}{25}.
@@ -364,14 +368,21 @@ $$
 
 #### Solution
 
-Sur $]-1\,;+\infty[$, $25(x+1)$ est positif. Le numérateur a le signe de $-2(x^2+x-50)$. Le discriminant de $x^2+x-50$ vaut $201$. Les racines sont $\frac{-1-\sqrt{201}}2$ et $r=\frac{-1+\sqrt{201}}2$. La première est inférieure à $-1$. Le coefficient dominant du numérateur est négatif, donc son signe est positif entre ses racines et négatif au-delà de $r$.
+Sur $]-1\,;+\infty[$, $25(x+1)$ est positif. Le numérateur a le signe de $-2(x^2+x-50)$.
+
+Le discriminant de $x^2+x-50$ vaut $201$. Les racines sont $\frac{-1-\sqrt{201}}2$ et $r=\frac{-1+\sqrt{201}}2$. La première est inférieure à $-1$. Le coefficient dominant du numérateur est négatif, donc son signe est positif entre ses racines et négatif au-delà de $r$.
 
 Le quotient $\ln(x+1)/x^2$ est le produit de $\ln(x+1)/(x+1)$ et de $(x+1)/x^2$. Les deux facteurs tendent vers zéro à l'infini, le premier par croissance comparée. Ainsi, $f(x)/x^2\to-1/25$, ce qui donne $f(x)\to-\infty$.
 
-| $x$ | $-1$ | $]-1\,;r[$ | $r$ | $]r\,;+\infty[$ | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
-| Variations de $f$ | $-\infty$ | ↗ | $f(r)$ | ↘ | $-\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & -1 & & r & & +\infty \\
+\hline
+f'(x) & \Vert & + & 0 & - & \\
+\hline
+f(x) & -\infty & \nearrow & f(r) & \searrow & -\infty
+\end{array}
+$$
 
 Enfin, $201>14^2$, donc $\sqrt{201}>14$ et $r>6{,}5$. **L'intervalle $[2\,;6{,}5]$ est inclus dans la zone où $f$ est strictement croissante.**
 
@@ -391,7 +402,9 @@ $$
 h'(x)=\frac{75-27x-2x^2}{25(x+1)}.
 $$
 
-Sur $[2\,;6{,}5]$, le dénominateur est positif et le numérateur décroît strictement, puisque sa dérivée est $-27-4x$. La résolution de l'équation du second degré donne pour seule racine dans l'intervalle $m=\frac{\sqrt{1329}-27}{4}$, soit environ $2{,}364$. La dérivée est positive à gauche de $m$ et négative à droite. La fonction $h$ est donc strictement croissante sur $[2\,;m]$ et strictement décroissante sur $[m\,;6{,}5]$.
+Sur $[2\,;6{,}5]$, le dénominateur est positif et le numérateur décroît strictement, puisque sa dérivée est $-27-4x$. La résolution de l'équation du second degré donne pour seule racine dans l'intervalle $m=\frac{\sqrt{1329}-27}{4}$, soit environ $2{,}364$.
+
+La dérivée est positive à gauche de $m$ et négative à droite. La fonction $h$ est donc strictement croissante sur $[2\,;m]$ et strictement décroissante sur $[m\,;6{,}5]$.
 
 $$
 h(2)\simeq 2{,}234
@@ -401,7 +414,9 @@ $$
 h(6{,}5)\simeq -0{,}130
 $$
 
-Sur $[2\,;m]$, la croissance assure que $h(x)$ reste au moins égale à $h(2)$ et donc strictement positive. Sur $[m\,;6{,}5]$, on a $h(m)>0$ et $h(6{,}5)<0$. Le théorème des valeurs intermédiaires garantit un zéro sur ce second intervalle. La stricte décroissance y garantit l'unicité. **Il existe exactement une solution $\alpha$ sur $[2\,;6{,}5]$.**
+Sur $[2\,;m]$, la croissance assure que $h(x)$ reste au moins égale à $h(2)$ et donc strictement positive.
+
+Sur $[m\,;6{,}5]$, on a $h(m)>0$ et $h(6{,}5)<0$. Le théorème des valeurs intermédiaires garantit un zéro sur ce second intervalle. La stricte décroissance y garantit l'unicité. **Il existe exactement une solution $\alpha$ sur $[2\,;6{,}5]$.**
 
 ### Q5.a
 
@@ -415,10 +430,14 @@ Sur $[2\,;m]$, la croissance assure que $h(x)$ reste au moins égale à $h(2)$ e
 
 Le programme part de $6$ et avance d'un pas de $0{,}01$ tant que $h(x)>0$. Par décroissance de $h$ sur $[6\,;6{,}5]$, deux évaluations consécutives de signes opposés repèrent le premier test faux.
 
-| Abscisse testée | Valeur approchée de $h(x)$ | Effet du test |
-| --- | --- | --- |
-| $6{,}36$ | $0{,}00626$ | La boucle continue. |
-| $6{,}37$ | $-0{,}00341$ | La boucle s'arrête. |
+$$
+\begin{array}{c|r|l}
+x & h(x)\text{ arrondi} & \text{Effet du test} \\
+\hline
+6{,}36 & 0{,}00626 & \text{La boucle continue.} \\
+6{,}37 & -0{,}00341 & \text{La boucle s'arrête.}
+\end{array}
+$$
 
 À l'arrêt, `x` correspond à $6{,}37$ et `x-p` est l'abscisse précédente. **La commande `bornes(2)` renvoie $6{,}36$ et $6{,}37$ au centième.**
 
@@ -447,7 +466,9 @@ Les bornes permettent d'utiliser la croissance de $f$ à chaque étape de la ré
 
 #### Solution
 
-Au rang $0$, on a $u_0=2$ et $u_1=f(2)$. Le signe de $h(2)$ donne $f(2)>2$. Par croissance de $f$ sur l'intervalle, $f(2)\le f(6{,}5)$. Le signe de $h(6{,}5)$ donne $f(6{,}5)<6{,}5$. La propriété est donc vraie au rang $0$.
+Au rang $0$, on a $u_0=2$ et $u_1=f(2)$. Le signe de $h(2)$ donne $f(2)>2$.
+
+Par croissance de $f$ sur l'intervalle, $f(2)\le f(6{,}5)$. Le signe de $h(6{,}5)$ donne $f(6{,}5)<6{,}5$. La propriété est donc vraie au rang $0$.
 
 Supposons $2\le u_n\le u_{n+1}\le 6{,}5$ pour un entier naturel $n$. L'ordre des deux termes se conserve par application de $f$ sur l'intervalle.
 
@@ -475,7 +496,9 @@ La suite est croissante d'après $u_n\le u_{n+1}$ et majorée par $6{,}5$. Le th
 
 #### Solution
 
-La suite décalée $(u_{n+1})$ a la même limite $\ell$ que $(u_n)$. La fonction $f$ est continue sur $[2\,;6{,}5]$. Comme $\ell$ appartient à cet intervalle, $(f(u_n))$ converge vers $f(\ell)$. La relation $u_{n+1}=f(u_n)$ implique
+La suite décalée $(u_{n+1})$ a la même limite $\ell$ que $(u_n)$.
+
+La fonction $f$ est continue sur $[2\,;6{,}5]$. Comme $\ell$ appartient à cet intervalle, $(f(u_n))$ converge vers $f(\ell)$. La relation $u_{n+1}=f(u_n)$ implique
 
 $$
 f(\ell)=\ell.
@@ -522,7 +545,9 @@ $$
 
 #### Solution
 
-Si $y$ vérifie $(E_1)$, les seconds membres de son équation et de celle de $h$ se compensent quand on les soustrait. La différence $g=y-h$ vérifie donc $g'+0{,}48g=0$. Réciproquement, si $g$ vérifie cette équation homogène, $h+g$ vérifie $(E_1)$. Les solutions sont donc, pour $C\in\mathbb R$,
+Si $y$ vérifie $(E_1)$, les seconds membres de son équation et de celle de $h$ se compensent quand on les soustrait. La différence $g=y-h$ vérifie donc $g'+0{,}48g=0$.
+
+Réciproquement, si $g$ vérifie cette équation homogène, $h+g$ vérifie $(E_1)$. Les solutions sont donc, pour $C\in\mathbb R$,
 
 $$
 \boxed{y(t)=\frac{1}{120}+C\mathrm e^{-0{,}48t}}

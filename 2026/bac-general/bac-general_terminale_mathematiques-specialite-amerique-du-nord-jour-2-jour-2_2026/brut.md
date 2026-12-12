@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord jour 2, jour 2 2026 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord, jour 2 — 2026 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -67,7 +69,7 @@ $$
 
 #### Solution
 
-Comme $P_B(\overline C)=0{,}15$, les deux branches menant à $\overline C$ donnent
+Comme $P_B(\overline C)=0{,}15$, les deux chemins menant à $\overline C$ donnent
 
 $$
 \begin{aligned}
@@ -609,11 +611,16 @@ $$
 
 Le facteur $\ln x$ s’annule en $1$. Le facteur $2+\ln x$ s’annule en $e^{-2}$. Chacun est strictement croissant et change de signe en son zéro.
 
-| Intervalle | $]0\,;e^{-2}[$ | $]e^{-2}\,;1[$ | $]1\,;+\infty[$ |
-| --- | --- | --- | --- |
-| Signe de $\ln x$ | − | − | + |
-| Signe de $2+\ln x$ | − | + | + |
-| Signe de $f'(x)$ | + | − | + |
+$$
+\begin{array}{c|ccc}
+\text{Intervalle} & ]0\,;e^{-2}[ & ]e^{-2}\,;1[ & ]1\,;+\infty[ \\
+\hline
+\text{Signe de }\ln x & - & - & + \\
+\text{Signe de }2+\ln x & - & + & + \\
+\hline
+\text{Signe de }f'(x) & + & - & +
+\end{array}
+$$
 
 **La fonction est strictement croissante sur $]0\,;e^{-2}]$, strictement décroissante sur $[e^{-2}\,;1]$, puis strictement croissante sur $[1\,;+\infty[$.**
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Les quatre exercices sont obligatoires et valent respectivement 4, 6, 4 et 6 points. Ils portent sur les probabilités et la concentration, deux modèles d’évolution d’une quantité, la géométrie dans l’espace et l’étude d’une fonction logarithmique.
@@ -99,9 +101,13 @@ $$
 
 Les états $A$, $R$ et $N$ correspondent respectivement à des productions de 0, 10 et 16 GWh. Ils donnent la loi suivante.
 
-| $k$ (en GWh) | 0 | 10 | 16 |
-| --- | ---: | ---: | ---: |
-| $p_k$ | $0{,}20$ | $0{,}05$ | $0{,}75$ |
+$$
+\begin{array}{c|ccc}
+k\ \text{(en GWh)} & 0 & 10 & 16 \\
+\hline
+p_k & 0{,}20 & 0{,}05 & 0{,}75
+\end{array}
+$$
 
 ### Q1b
 
@@ -559,7 +565,7 @@ $$
 
 #### Solution
 
-La fonction $f$ est positive sur $[1\,;2]$. L’aire en unités d’aire vaut donc $\int_1^2 f(x)\,\mathrm dx$. On intègre par parties avec $u(x)=\ln(2x-1)$ et $v(x)=\frac{x^2}{2}$. Ces deux fonctions sont de classe $\mathcal C^1$ sur l’intervalle d’intégration.
+La fonction $f$ est positive sur $[1\,;2]$. L’aire en unités d’aire vaut donc $\int_1^2 f(x)\,\mathrm dx$. On intègre par parties avec $u(x)=\ln(2x-1)$ et $v(x)=\frac{x^2}{2}$. Ces deux fonctions sont dérivables sur l’intervalle d’intégration et leurs dérivées y sont continues.
 
 $$
 \mathcal A=\left[\frac{x^2}{2}\ln(2x-1)\right]_1^2-\int_1^2\frac{x^2}{2x-1}\,\mathrm dx

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de management, sciences de gestion et numérique dure quatre heures, a un coefficient de 16 et est notée sur 20. La calculatrice en mode examen actif ou sans mémoire est autorisée. Les quatorze documents décrivent les choix de Saveurs et Voile, entreprise de torréfaction et de chocolaterie qui utilise son propre voilier-cargo. Le cas demande dans quelles conditions son engagement responsable est compatible avec sa finalité économique.
@@ -51,12 +53,12 @@ Le directeur indique dans le document 1 que l’entreprise a absorbé une partie
 
 Saveurs et Voile suit **une approche mercatique réactive** pour son café bio. Cette démarche consiste à repérer un besoin déjà exprimé sur le marché et à y répondre par une offre adaptée. Les consommateurs recherchent davantage un café naturel et respectueux de l’environnement. La hausse de la demande de 39,2 % citée dans le document 5 rend cette tendance observable.
 
-L’entreprise répond à cette attente en privilégiant des approvisionnements issus de filières responsables et en maintenant cette offre même quand la matière première renchérit (document 1). Le document 13 indique que son café est à 95 % bio.
+L’entreprise répond à cette attente en privilégiant des approvisionnements issus de filières responsables et en maintenant cette offre même quand la matière première renchérit (document 1). Le café bio représente 95 % de sa production de café (document 13).
 
 ### Q1.3
 
 > [!INDICATION]
-> Reconstituez la chronologie des activités de Saveurs et Voile. À partir de quelle date l’entreprise s’adresse-t-elle aussi à des clients qui lui achètent un service de transport ?
+> Reconstituez la chronologie des activités de Saveurs et Voile. À partir de quelle date le voilier transporte-t-il aussi les marchandises d’autres entreprises ?
 
 > [!INDICATION]
 > Cherchez les moyens utilisés en commun par les activités et l’intérêt économique que l’entreprise peut en tirer.
@@ -65,7 +67,7 @@ L’entreprise répond à cette attente en privilégiant des approvisionnements 
 
 La stratégie globale est **la diversification**. Saveurs et Voile a commencé en 2012 avec la torréfaction de café, puis s’est lancée dans la fabrication de chocolat en 2016. C’est une diversification liée, car les deux métiers s’appuient sur des activités communes de sélection et de transport de matières premières, puis sur des circuits de vente similaires (document 6). Le chocolat représente aujourd’hui 80 % de son activité. Son développement a donc modifié le poids des métiers de l’entreprise.
 
-Depuis 2022, les cales du voilier sont aussi proposées à d’autres entreprises pour des expéditions de marchandises vers les États-Unis. Le transport maritime, d’abord un moyen d’acheminement pour Saveurs et Voile, devient ainsi une prestation vendue à des clients professionnels. Elle valorise une capacité qui restait disponible sur le trajet au départ de France et ajoute une source de recettes aux ventes de café et de chocolat.
+Depuis 2022, les cales du voilier sont aussi proposées à d’autres entreprises pour des expéditions de marchandises vers les États-Unis. Le transport maritime, d’abord un moyen d’acheminement pour Saveurs et Voile, devient ainsi une prestation destinée à des clients professionnels. Elle valorise une capacité qui restait disponible sur le trajet au départ de France et peut, si elle est facturée, procurer des recettes en complément des ventes de café et de chocolat.
 
 > [!METHODE]
 > Pour analyser une diversification, identifiez le métier d’origine, puis la nouvelle activité, ses clients et les ressources réutilisées. Expliquez aussi l’effet sur les débouchés ou la répartition des recettes.
@@ -107,7 +109,7 @@ Bpifrance et le Crédit Mutuel rejoignent le capital de Saveurs et Voile. Il s�
 
 Le second voilier-cargo est estimé entre 10 et 15 millions d’euros. L’usine de Dunkerque représente de 6 à 7 millions d’euros supplémentaires. L’addition des deux estimations donne un investissement de **16 à 22 millions d’euros**. Ce montant est important à l’échelle de l’entreprise, dont le chiffre d’affaires de 2025 est de 15 millions d’euros et le résultat net de 430 000 € (document 8).
 
-L’investissement doit financer des moyens de production et de transport qui seront utilisés sur plusieurs années. Des fonds propres supplémentaires apportent des ressources durables et limitent le recours additionnel à des emprunts assortis d’intérêts et de remboursements. Les deux partenaires financiers accompagnent ainsi un changement d’échelle qui concerne à la fois la fabrication et la logistique à la voile.
+Les deux investissements portent sur des moyens de production et de transport qui seront utilisés sur plusieurs années. Des fonds propres supplémentaires apportent des ressources durables et limitent le recours additionnel à des emprunts assortis d’intérêts et de remboursements. Les deux partenaires financiers accompagnent ainsi un changement d’échelle qui concerne à la fois la fabrication et la logistique à la voile.
 
 > [!METHODE]
 > Identifiez le mode de financement d’après la nature de l’opération. Une prise de participation apporte des capitaux propres lorsqu’elle intervient dans une levée de fonds, y compris quand l’investisseur est une banque.
@@ -187,7 +189,7 @@ Avec **54 %**, Saveurs et Voile dépasse le taux sectoriel de 50 % de **4 points
 
 #### Solution
 
-La boutique en ligne élargit la zone de vente, notamment pour les clients éloignés d’un point de vente physique, et permet à Saveurs et Voile de présenter les modalités de livraison liées à ses engagements. Depuis septembre 2022, l’entreprise privilégie le **point relais** (document 10). La livraison de plusieurs colis à une même adresse permet de mutualiser les trajets des véhicules et de réduire potentiellement leurs émissions par colis. Le retrait peut se faire lors d’un déplacement déjà prévu. Le relais apporte aussi de la fréquentation au commerce de proximité.
+La boutique en ligne élargit la zone de vente, notamment pour les clients éloignés d’un point de vente physique, et permet à Saveurs et Voile de présenter les modalités de livraison liées à ses engagements. Depuis septembre 2022, l’entreprise privilégie le **point relais** (document 10). Dès 59 € d’achat, elle offre la livraison uniquement en point relais, ce qui incite les clients à choisir ce mode de retrait. La livraison de plusieurs colis à une même adresse permet de mutualiser les trajets des véhicules et de réduire potentiellement leurs émissions par colis. Le retrait peut se faire lors d’un déplacement déjà prévu. Le relais apporte aussi de la fréquentation au commerce de proximité.
 
 D’après le document 11, les émissions dépendent surtout des véhicules, des distances parcourues, de leur taux de chargement, des emballages et des comportements de livraison et de retrait. Le suremballage, les retours et le recours éventuel au transport express ou aérien peuvent dégrader le bilan. Un client qui fait un trajet spécifique en voiture pour rejoindre un point relais peut annuler le gain de la mutualisation. À l’échelle de la livraison, l’étude attribue une contribution faible à la passation de commande et au site d’achat.
 
@@ -243,9 +245,9 @@ Les conditions d’emploi et de rémunération sont des leviers extrinsèques de
 #### Solution
 
 La **performance globale** réunit les résultats économiques, sociaux et environnementaux.
-Chez Saveurs et Voile, le voilier-cargo réduit de 90 à 97 % les émissions liées au transport
-selon le sujet. La vente de fret à d’autres entreprises sur le trajet vers les États-Unis
-génère des recettes supplémentaires. Le don de 7 400 € à Océanopolis Acts contribue
+Chez Saveurs et Voile, le voilier-cargo réduit de 90 à 97 % les émissions du transport
+maritime selon le sujet. Le fret pour des tiers vers les États-Unis évite les départs
+à vide et peut générer des recettes. Le don de 7 400 € à Océanopolis Acts contribue
 à l’éducation à la protection de l’océan et peut renforcer l’image de l’entreprise.
 
 L’accueil d’une vingtaine de travailleurs d’ESAT favorise l’insertion.

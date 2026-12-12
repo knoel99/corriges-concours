@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Asie jour 1, jour 1 2026 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Asie 2026, jour 1 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -55,16 +57,23 @@ $$
 
 #### Solution
 
-Au second niveau de l’arbre, on lit des probabilités conditionnelles, l’issue du tir $n$ étant fixée. Les deux branches issues d’un même nœud ont des probabilités de somme $1$. Le tableau donne les valeurs à reporter.
+Au second niveau de l’arbre, on lit des probabilités conditionnelles, l’issue du tir $n$ étant fixée. Les deux branches issues d’un même nœud ont des probabilités de somme $1$. On obtient l’arbre suivant.
 
-| Départ de la branche | Arrivée de la branche | Probabilité |
-| --- | --- | --- |
-| Racine | $T_n$ | $p_n$ |
-| Racine | $\overline{T_n}$ | $1-p_n$ |
-| $T_n$ | $T_{n+1}$ | $\frac45$ |
-| $T_n$ | $\overline{T_{n+1}}$ | $\frac15$ |
-| $\overline{T_n}$ | $T_{n+1}$ | $\frac13$ |
-| $\overline{T_n}$ | $\overline{T_{n+1}}$ | $\frac23$ |
+$$
+\bullet\;
+\begin{array}{cl}
+\overset{p_n}{\nearrow} & T_n\;
+\begin{array}{cl}
+\overset{4/5}{\nearrow} & T_{n+1}\\
+\underset{1/5}{\searrow} & \overline{T_{n+1}}
+\end{array}\\[1em]
+\underset{1-p_n}{\searrow} & \overline{T_n}\;
+\begin{array}{cl}
+\overset{1/3}{\nearrow} & T_{n+1}\\
+\underset{2/3}{\searrow} & \overline{T_{n+1}}
+\end{array}
+\end{array}
+$$
 
 ### Q3
 
@@ -125,7 +134,7 @@ $$
 La suite $(u_n)$ est donc **géométrique de raison $\frac7{15}$**.
 
 > [!METHODE]
-> Face à une récurrence de la forme $p_{n+1}=a p_n+b$, cherchez un réel $L$ vérifiant $L=aL+b$. En soustrayant ces deux égalités, on obtient une récurrence géométrique sur l’écart à $L$.
+> Face à une récurrence de la forme $p_{n+1}=a p_n+b$ avec $a\ne 1$, résolvez l’équation $L=aL+b$. En soustrayant ces deux égalités, on obtient une récurrence géométrique sur l’écart à $L$.
 
 ### Q4b
 
@@ -651,10 +660,13 @@ $$
 
 Le signe de $g'$ justifie la stricte décroissance sur $[0;\pi]$, puis la stricte croissance sur $[\pi;2\pi]$. Voici le tableau avec le signe qui justifie chaque flèche.
 
-| $x$ | $0$ | $]0;\pi[$ | $\pi$ | $]\pi;2\pi[$ | $2\pi$ |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| Signe de $g'(x)$ | $0$ | $-$ | $0$ | $+$ | $0$ |
-| Variations de $g$ | $0$ | $\searrow$ | $-\pi$ | $\nearrow$ | $2\pi$ |
+$$
+\begin{array}{c|ccccc}
+x & 0 & & \pi & & 2\pi\\ \hline
+g'(x) & 0 & - & 0 & + & 0\\ \hline
+g(x) & 0 & \searrow & -\pi & \nearrow & 2\pi
+\end{array}
+$$
 
 ### Q1c
 
@@ -678,9 +690,12 @@ La fonction $g$ décroît strictement à partir de $g(0)=0$. Elle est donc stric
 
 Sur $[\pi;2\pi]$, $g$ est strictement croissante et $g(\alpha)=0$. Le signe est donc négatif avant $\alpha$ et positif après. En réunissant les deux intervalles de signe négatif, on obtient
 
-| $x$ | $0$ | $]0;\alpha[$ | $\alpha$ | $]\alpha;2\pi]$ |
-| --- | :---: | :---: | :---: | :---: |
-| Signe de $g(x)$ | $0$ | $-$ | $0$ | $+$ |
+$$
+\begin{array}{c|cccc}
+x & 0 & ]0;\alpha[ & \alpha & ]\alpha;2\pi]\\ \hline
+g(x) & 0 & - & 0 & +
+\end{array}
+$$
 
 ### Q2a
 
@@ -716,9 +731,12 @@ $$
 
 Le carré $x^2$ est strictement positif pour tout $x\in]0;2\pi]$. Le signe de $f'(x)$ est donc donné par celui de $g(x)$ sur cet intervalle.
 
-| $x$ | $]0;\alpha[$ | $\alpha$ | $]\alpha;2\pi]$ |
-| --- | :---: | :---: | :---: |
-| Signe de $f'(x)$ | $-$ | $0$ | $+$ |
+$$
+\begin{array}{c|ccc}
+x & ]0;\alpha[ & \alpha & ]\alpha;2\pi]\\ \hline
+f'(x) & - & 0 & +
+\end{array}
+$$
 
 > [!PIEGE]
 > Le tableau de $g$ inclut $0$. Celui de $f'$ commence à droite de $0$, puisque le quotient qui définit $f$ exige $x\ne 0$.
@@ -747,7 +765,7 @@ $$
 \lim_{x\to a}\frac{h(x)-h(a)}{x-a}=h'(a)
 $$
 
-Pour le sinus, $\sin(0)=0$. Quand $x>0$, on a donc
+Pour le sinus, $\sin(0)=0$. Quand $x\in]0;2\pi]$, on a donc
 
 $$
 f(x)=\frac{\sin(x)-\sin(0)}{x-0}
@@ -783,7 +801,7 @@ $$
 
 ## Bilan
 
-- **Probabilités et suites.** Pour relier deux rangs, décomposez l’événement selon les deux issues du tir précédent. Quand la récurrence est affine, cherchez la valeur qui reste fixe par cette relation. Pour un seuil, associez à chaque rang sa probabilité et vérifiez de quel côté du seuil se placent les deux rangs consécutifs décisifs.
+- **Probabilités et suites.** Pour relier deux rangs, décomposez l’événement selon les deux issues du tir précédent. Pour une récurrence affine de coefficient différent de $1$, cherchez la valeur qui reste fixe par cette relation. Pour un seuil, associez à chaque rang sa probabilité et vérifiez de quel côté du seuil se placent les deux rangs consécutifs décisifs.
 - **Vrai ou faux.** Sous une racine, la factorisation du terme dominant demande de vérifier le signe de la quantité que l’on sort. Dans une intégrale, évaluez la primitive aux deux bornes. Dans un dénombrement, identifiez les décisions à prendre et vérifiez que le nombre d’options reste le même à chaque étape.
 - **Géométrie.** Deux vecteurs non colinéaires donnent les directions d’un plan. Le produit scalaire permet de contrôler leur orthogonalité à un vecteur normal. Pour deux plans, deux points communs distincts déterminent leur droite d’intersection dès que les plans sont distincts.
 - **Étude de fonctions.** La continuité permet d’établir l’existence d’un zéro entre deux valeurs de signes opposés, et la stricte monotonie donne son unicité sur l’intervalle. Pour appliquer une inégalité issue de la monotonie, situez d’abord les deux arguments sur le même intervalle et vérifiez le signe des facteurs utilisés.

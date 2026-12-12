@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve d’économie et gestion hôtelière du 16 juin 2026 dure quatre heures et a un coefficient de 16. Le cas porte sur Le Swing, un restaurant du complexe du Golf du Lac, près de Troyes. Monsieur Norbert, son directeur, veut mesurer l’effet d’une salle réaménagée, étudier l’installation d’un simulateur de golf et préparer ses équipes à la hausse d’activité.
@@ -131,9 +133,9 @@ $$\frac{321\,869}{804\,673} \approx 40\,\%$$
 |---|---:|---:|---:|---:|---:|
 | Chiffre d’affaires HT | 646 935 € | 100 % | 804 673 € | 100 % | — |
 | Coût des matières consommées | 188 277 € | 29 % | **241 402 €** | **30 %** | 26 à 35 % |
-| Marge brute | 458 658 € | — | **563 271 €** | **70 %** | — |
+| Marge brute | 458 658 € | — | **563 271 €** | — | — |
 | Charges de personnel | 248 795 € | 38 % | **321 869 €** | **40 %** | 30 à 35 % |
-| Marge sur coût principal | 209 863 € | — | **241 402 €** | **30 %** | — |
+| Marge sur coût principal | 209 863 € | — | **241 402 €** | — | — |
 | Frais généraux | 80 690 € | 12 % | **88 514 €** | **11 %** | 10 à 15 % |
 | Résultat brut d’exploitation | 129 173 € | 20 % | **152 888 €** | **19 %** | — |
 
@@ -281,7 +283,7 @@ Cet écart indique de combien le CA pourrait baisser avant que le résultat devi
 - **Activités groupes.** Le Swing peut ajouter l’animation aux offres de séminaire et aux réceptions familiales. La salle modulable permet de combiner réunions, repas et activité de jeu. Le format intérieur sécurise le programme en cas de pluie. Les groupes de plus de 16 participants peuvent passer par rotations pendant qu’une autre partie du groupe profite de la salle ou du bar.
 - **Location du simulateur.** Les heures facturées constituent un nouveau CA. Les formats d’initiation peuvent faire découvrir le lieu à des personnes qui viennent pour le jeu ou accompagnent un client.
 
-**Le simulateur peut ainsi créer des recettes de location et soutenir les autres ventes.** L’annexe 4 associe la diversification des activités de TeamGolf à une fréquentation accrue et à des visites plus longues dans les établissements concernés. La progression de 15 % est celle du CA de l’ensemble du pôle restauration-bar du groupe en 2025. Elle éclaire le potentiel des animations à l’échelle du groupe. Le Swing peut mesurer l’effet propre de son offre en suivant les achats de bar et de restauration associés aux réservations.
+**Le simulateur peut ainsi créer des recettes de location et soutenir les autres ventes.** L’annexe 4 associe la diversification des activités de TeamGolf à une fréquentation accrue et à des visites plus longues dans les établissements concernés. La progression de 15 % est celle du CA de l’ensemble du pôle restauration-bar du groupe en 2025. Elle éclaire le potentiel des animations à l’échelle du groupe. Le Swing peut suivre les achats de bar et de restauration associés aux réservations. Certains clients auraient consommé sur place même sans jouer. Pour estimer les ventes supplémentaires, il peut comparer les recettes avant et après l’installation, par exemple celles des samedis pluvieux à la même saison.
 
 ## Dossier 3 — Améliorer le climat social
 
@@ -343,7 +345,7 @@ Le salarié A rapporte de la fatigue et des difficultés à concilier les horair
 
 **Associer et former l’équipe au projet.** Présenter le simulateur en réunion, expliquer la hausse attendue et demander à la cuisine, à la salle et au bar de proposer leur organisation. Prévoir une prise en main du matériel et des réservations sur un créneau dédié. Confier des responsabilités à des référents volontaires, par exemple l’accueil des groupes ou l’accompagnement des nouveaux. Une initiation au golf en équipe répond au souhait de B et crée le moment collectif demandé par C. Remercier les salariés qui prennent ces responsabilités et discuter avec eux des possibilités d’évolution.
 
-**Suivre les effets après le démarrage.** En réunion courte, faire le point sur les prochaines réservations et les difficultés du service. Des entretiens individuels réguliers permettent de détecter la fatigue et de revoir les besoins de formation ou d’aménagement des horaires. À partir du bilan social 2025, suivre l’évolution des heures supplémentaires, des jours d’arrêt, des démissions et de la satisfaction sur les plannings, ainsi que la charge par créneau. Ajuster les renforts et l’organisation à partir de ces constats.
+**Suivre les effets après le démarrage.** En réunion courte, faire le point sur les prochaines réservations et les difficultés du service. Des entretiens individuels réguliers permettent de détecter la fatigue et de revoir les besoins de formation ou d’aménagement des horaires. Prendre le bilan social 2025 comme référence pour les jours d’arrêt, les démissions et la satisfaction à l’égard des plannings. Avant le lancement puis chaque semaine, relever les heures supplémentaires et mesurer la charge par créneau à l’aide du nombre de clients servis par salarié. Ajuster les renforts et l’organisation à partir de ces constats.
 
 > [!METHODE]
 > Faites correspondre chaque action à un signal du diagnostic. Une équipe peut anticiper les pics de charge en révisant les plannings et renforcer la cohésion par un temps commun. Pour juger des effets du plan, associez à ces actions des indicateurs de travail et de satisfaction.

@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) (septembre) — Polynésie jour 1, jour 1 2025 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Polynésie, septembre 2025, jour 1 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -106,6 +108,8 @@ $$V(X)=10\times0{,}747\times0{,}253$$
 
 $$\boxed{V(X)=1{,}88991}$$
 
+Au millième, $V(X)\approx1{,}890$.
+
 ### Q4
 
 #### Solution
@@ -121,6 +125,8 @@ Les variables $X$ et $Y$ sont indépendantes. Ainsi,
 $$V(Z)=V(X)+V(Y)$$
 
 $$\boxed{V(Z)=11{,}69991}$$
+
+Au millième, $V(Z)\approx11{,}700$.
 
 **b.** Obtenir moins de $20$ ou plus de $40$ réussites revient à avoir $\lvert Z-30\rvert>10$. Cet événement est inclus dans $D=\{\lvert Z-30\rvert\ge10\}$. L’inégalité de Bienaymé–Tchebychev donne
 
@@ -144,12 +150,16 @@ $$\boxed{y(x)=10+40e^{0{,}05x}}$$
 
 On évalue $10+40e^{0{,}05x}$ en prenant pour $x$ le nombre d’années écoulées depuis 2000.
 
-| Année | Temps écoulé en années | Effectif recensé | Effectif modélisé au centième |
-| --- | ---: | ---: | ---: |
-| 2000 | 0 | 50 | 50,00 |
-| 2005 | 5 | 64 | 61,36 |
-| 2010 | 10 | 80 | 75,95 |
-| 2015 | 15 | 100 | 94,68 |
+$$
+\begin{array}{c|r|r|r}
+\text{Année} & x\ \text{(ans)} & \text{Effectif recensé} & \text{Effectif modélisé au centième}\\
+\hline
+2000 & 0 & 50 & 50{,}00\\
+2005 & 5 & 64 & 61{,}36\\
+2010 & 10 & 80 & 75{,}95\\
+2015 & 15 & 100 & 94{,}68
+\end{array}
+$$
 
 **Le modèle coïncide avec le recensement initial et sous-estime l’effectif lors des trois recensements suivants.**
 

@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers jour 1, jour 1 2025 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers, jour 1 2025 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -26,10 +28,10 @@ Contrôle
     └── non E (0,85)
 ```
 
-L'événement $T\cap E$ correspond au chemin qui passe par $T$ et mène à $E$. On multiplie $0{,}10$ par $0{,}30$.
+L'événement $\overline{T}\cap E$ correspond au chemin qui passe par $\overline{T}$ (contrôle partiel) et mène à $E$. On multiplie $0{,}90$ par $0{,}15$.
 
 $$
-\boxed{P(T\cap E)=0{,}03}
+\boxed{P(\overline{T}\cap E)=0{,}135}
 $$
 
 ### Q2
@@ -146,7 +148,9 @@ $$
 
 #### Solution
 
-On centre le calcul en $10$, comme demandé. Soit $F$ l'événement $|S-10|\ge 4$, contraire de $6<S<14$. En prenant $10$ pour l'espérance, l'inégalité de Bienaymé-Tchebychev donne le minorant $1-8{,}2665/16$, soit $0{,}48334375$.
+On centre le calcul en $10$, comme demandé. Soit $F$ l'événement $|S-10|\ge 4$, contraire de $6<S<14$.
+
+En prenant $10$ pour l'espérance, l'inégalité de Bienaymé-Tchebychev donne le minorant $1-8{,}2665/16$, soit $0{,}48334375$.
 
 Pour justifier le résultat avec l'espérance exacte, on utilise que $(S-10)^2$ vaut au moins $16$ sur $F$ et est positif ou nul partout. L'argument de la preuve de l'inégalité donne alors
 
@@ -174,7 +178,9 @@ Ce minorant vaut $0{,}48271875$. **La probabilité que le nombre total soit stri
 
 #### Solution
 
-Pour $t=1$, la droite $(d)$ passe par $A$. Les droites ont pour vecteurs directeurs $\overrightarrow{AB}(4\,;4\,;-2)$ et $\vec v(3\,;0\,;-5)$. Les deuxièmes coordonnées établissent la non-colinéarité. Le produit scalaire vaut $4\times3+(-2)\times(-5)$, soit $22$.
+Pour $t=1$, la droite $(d)$ passe par $A$. Les droites ont pour vecteurs directeurs $\overrightarrow{AB}(4\,;4\,;-2)$ et $\vec v(3\,;0\,;-5)$. Les deuxièmes coordonnées établissent la non-colinéarité.
+
+Le produit scalaire vaut $4\times3+(-2)\times(-5)$, soit $22$.
 
 **Réponse a. Les droites sont sécantes non perpendiculaires.**
 
@@ -238,9 +244,13 @@ $$
 
 #### Solution
 
-Le dénominateur de $f'(x)$ est strictement positif pour $x>-1$. Son numérateur, $-2(x^2+x-50)$, s'annule en $\frac{-1-\sqrt{201}}2$ et en $r=\frac{-1+\sqrt{201}}2$. La première racine est inférieure à $-1$. Le numérateur est positif sur $]-1\,;r[$ et négatif sur $]r\,;+\infty[$.
+Le dénominateur de $f'(x)$ est strictement positif pour $x>-1$. Son numérateur, $-2(x^2+x-50)$, s'annule en $\frac{-1-\sqrt{201}}2$ et en $r=\frac{-1+\sqrt{201}}2$.
 
-**La fonction $f$ croît strictement sur $]-1\,;r]$ puis décroît strictement sur $[r\,;+\infty[$.** Elle atteint son maximum en $r$. Par croissance comparée, $\ln(x+1)/x^2$ tend vers zéro lorsque $x\to+\infty$. Ainsi, $f(x)/x^2\to-1/25$ et $f(x)\to-\infty$.
+La première racine est inférieure à $-1$. Le numérateur est positif sur $]-1\,;r[$ et négatif sur $]r\,;+\infty[$.
+
+**La fonction $f$ croît strictement sur $]-1\,;r]$ puis décroît strictement sur $[r\,;+\infty[$.** Elle atteint son maximum en $r$.
+
+Par croissance comparée, $\ln(x+1)/x^2$ tend vers zéro lorsque $x\to+\infty$. Ainsi, $f(x)/x^2\to-1/25$ et $f(x)\to-\infty$.
 
 Comme $\sqrt{201}>14$, on a $r>6{,}5$. **La fonction $f$ est strictement croissante sur $[2\,;6{,}5]$.**
 
@@ -270,7 +280,9 @@ Sur $[2\,;m]$, $h$ est strictement positive. Sur $[m\,;6{,}5]$, $h$ est continue
 
 #### Solution
 
-Avec $n=2$, le pas vaut $0{,}01$ et les valeurs testées partent de $6$. La fonction $h$ est strictement décroissante sur $[6\,;6{,}5]$. Les signes de $h(6{,}36)\simeq 0{,}00626$ et de $h(6{,}37)\simeq -0{,}00341$ montrent que la boucle s'arrête à $6{,}37$.
+Avec $n=2$, le pas vaut $0{,}01$ et les valeurs testées partent de $6$.
+
+La fonction $h$ est strictement décroissante sur $[6\,;6{,}5]$. Les signes de $h(6{,}36)\simeq 0{,}00626$ et de $h(6{,}37)\simeq -0{,}00341$ montrent que la boucle s'arrête à $6{,}37$.
 
 La commande `bornes(2)` renvoie, **au centième, $6{,}36$ et $6{,}37$**.
 
@@ -286,9 +298,13 @@ Les valeurs de $h$ aux deux bornes sont de signes opposés. Par continuité et u
 
 #### Solution
 
-Au rang $0$, on a $u_0=2$. Les évaluations de $h$ aux bornes donnent $f(2)>2$ et $f(6{,}5)<6{,}5$. Comme $f$ est croissante sur l'intervalle, $u_1=f(2)\le f(6{,}5)$. La propriété est donc vraie au rang $0$.
+Au rang $0$, on a $u_0=2$. Les évaluations de $h$ aux bornes donnent $f(2)>2$ et $f(6{,}5)<6{,}5$.
 
-Supposons que $2\le u_n\le u_{n+1}\le 6{,}5$ pour un entier naturel $n$. En appliquant $f$ à l'inégalité $u_n\le u_{n+1}$, on obtient $u_{n+1}\le u_{n+2}$. De plus, $u_{n+2}=f(u_{n+1})\le f(6{,}5)<6{,}5$ et l'hypothèse donne $u_{n+1}\ge 2$. La propriété est héréditaire.
+Comme $f$ est croissante sur l'intervalle, $u_1=f(2)\le f(6{,}5)$. La propriété est donc vraie au rang $0$.
+
+Supposons que $2\le u_n\le u_{n+1}\le 6{,}5$ pour un entier naturel $n$. En appliquant $f$ à l'inégalité $u_n\le u_{n+1}$, on obtient $u_{n+1}\le u_{n+2}$.
+
+De plus, $u_{n+2}=f(u_{n+1})\le f(6{,}5)<6{,}5$ et l'hypothèse donne $u_{n+1}\ge 2$. La propriété est héréditaire.
 
 Par récurrence, **$2\le u_n\le u_{n+1}\le 6{,}5$ pour tout entier naturel $n$**.
 
@@ -302,7 +318,9 @@ La suite $(u_n)$ est croissante et majorée par $6{,}5$. Par le théorème de co
 
 #### Solution
 
-Par continuité sur $[2\,;6{,}5]$, on a $f(u_n)\to f(\ell)$. Or $f(u_n)=u_{n+1}$, donc $f(u_n)\to\ell$. Il vient $f(\ell)=\ell$, soit $h(\ell)=0$. Par unicité du zéro de $h$ sur l'intervalle,
+Par continuité sur $[2\,;6{,}5]$, on a $f(u_n)\to f(\ell)$. Or $f(u_n)=u_{n+1}$, donc $f(u_n)\to\ell$.
+
+Il vient $f(\ell)=\ell$, soit $h(\ell)=0$. Par unicité du zéro de $h$ sur l'intervalle,
 
 $$
 \boxed{\ell=\alpha}.

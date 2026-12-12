@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve d’Ingénierie, innovation et développement durable dure 3 h 30. Le support est la gare Arcueil-Cachan de la ligne 15 Sud. On traite les deux parties sur des copies séparées, avec un temps indicatif de 2 h 30 pour la partie commune (14 points) et de 1 h pour l’Architecture et construction (6 points).
@@ -11,7 +13,7 @@ L’épreuve d’Ingénierie, innovation et développement durable dure 3 h 30. 
 - **Partie commune.** Les Q1.1 à Q1.7 comparent les trajets et estiment la fréquentation de la gare. Les Q2.1 à Q2.6 portent sur les émissions liées au ciment des parois moulées. Les Q3.1 à Q3.7 passent de la puissance des éclairages à leur commande et à leur consommation quotidienne. Les Q4.1 à Q4.6 étudient la chaîne de puissance, le temps de parcours et l’énergie d’un escalier mécanique.
 - **Architecture et construction.** Les QA.1 à QA.6 vérifient la réverbération sur un quai. Les QB.1 à QB.8 enchaînent l’identification des efforts, la vérification en compression et le calcul de la déformation d’un buton.
 
-Les calculs eux-mêmes sont courts. Les principales difficultés sont le choix du scénario de référence, le traitement des plages qui traversent minuit et la portée des conclusions de conformité. Les conversions de Q2.3, Q3.1 et QB.3 peuvent être faites rapidement, avec une vérification des unités. Prévoir du temps pour suivre les branchements des DR3 et DR5, puis relire les cases des documents-réponses avant de les rendre.
+Les calculs eux-mêmes sont courts. Les principales difficultés sont le choix du scénario de référence, le traitement des plages qui traversent minuit et la portée des conclusions de conformité. Les conversions de Q2.3, Q3.3 et QB.3 peuvent être faites rapidement, avec une vérification des unités. Prévoir du temps pour suivre les branchements des DR3 et DR5, puis relire les cases des documents-réponses avant de les rendre.
 
 Chercher d’abord avec le document technique cité, puis ouvrir la première indication en cas de blocage. Pour une vérification, conserver les valeurs non arrondies jusqu’à la comparaison finale.
 
@@ -480,7 +482,7 @@ Le coffret reçoit l’alimentation du réseau. Le variateur commande l’énerg
 | Transmissions par chaînes → marches | **Mécanique de translation** |
 
 > [!PIEGE]
-> Les flèches de commande et d’information du DR5 relient le module aux composants pilotés. Les cases à remplir pointent vers les liaisons de puissance.
+> Dans le DR5, le module reçoit les informations de commande et du système. Il envoie ses ordres au variateur et au frein. Les cases à remplir pointent vers les liaisons de puissance.
 
 ### Q4.3
 
@@ -813,7 +815,7 @@ Pour juger l’acceptabilité du raccourcissement au service, il faudrait dispos
 
 ## Bilan
 
-- **Comparer deux scénarios.** Définir l’unité de comparaison et le périmètre avant de calculer. Le DT2 utilise un trajet par voyageur. Le DR1 utilise la même masse de ciment dans les deux variantes.
+- **Comparer deux scénarios.** Définir l’unité de comparaison et le périmètre avant de calculer. Le DT2 donne les facteurs d’émission par voyageur-kilomètre. En Q1.2 et Q1.3, on compare les émissions par voyageur sur le trajet complet. Le DR1 utilise la même masse de ciment dans les deux variantes.
 - **Passer de la commande à l’énergie.** Relever pour chaque niveau sa puissance et sa durée. Contrôler que les plages s’additionnent à la durée de service avant de sommer les énergies.
 - **Suivre la puissance.** Partir du réseau et identifier l’énergie le long des liaisons. Le changement de forme au moteur aide à repérer le point de conversion.
 - **Vérifier une exigence.** Choisir le seuil correspondant au local ou à l’organe étudié. Écrire une comparaison par critère et rattacher la conclusion aux hypothèses du modèle.

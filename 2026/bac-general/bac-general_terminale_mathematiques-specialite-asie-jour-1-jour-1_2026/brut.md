@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Asie jour 1, jour 1 2026 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Asie 2026, jour 1 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -30,14 +32,21 @@ $$
 
 Les branches issues d’un même nœud portent des probabilités dont la somme vaut $1$.
 
-| Départ de la branche | Arrivée de la branche | Probabilité |
-| --- | --- | --- |
-| Racine | $T_n$ | $p_n$ |
-| Racine | $\overline{T_n}$ | $1-p_n$ |
-| $T_n$ | $T_{n+1}$ | $\frac45$ |
-| $T_n$ | $\overline{T_{n+1}}$ | $\frac15$ |
-| $\overline{T_n}$ | $T_{n+1}$ | $\frac13$ |
-| $\overline{T_n}$ | $\overline{T_{n+1}}$ | $\frac23$ |
+$$
+\bullet\;
+\begin{array}{cl}
+\overset{p_n}{\nearrow} & T_n\;
+\begin{array}{cl}
+\overset{4/5}{\nearrow} & T_{n+1}\\
+\underset{1/5}{\searrow} & \overline{T_{n+1}}
+\end{array}\\[1em]
+\underset{1-p_n}{\searrow} & \overline{T_n}\;
+\begin{array}{cl}
+\overset{1/3}{\nearrow} & T_{n+1}\\
+\underset{2/3}{\searrow} & \overline{T_{n+1}}
+\end{array}
+\end{array}
+$$
 
 ### Q3
 
@@ -407,10 +416,15 @@ $$
 g(2\pi)=2\pi
 $$
 
-| Intervalle | Variation de $g$ |
-| --- | --- |
-| $[0;\pi]$ | Strictement décroissante de $0$ à $-\pi$ |
-| $[\pi;2\pi]$ | Strictement croissante de $-\pi$ à $2\pi$ |
+Ainsi, $g$ est strictement décroissante sur $[0;\pi]$, puis strictement croissante sur $[\pi;2\pi]$.
+
+$$
+\begin{array}{c|ccccc}
+x & 0 & & \pi & & 2\pi\\ \hline
+g'(x) & 0 & - & 0 & + & 0\\ \hline
+g(x) & 0 & \searrow & -\pi & \nearrow & 2\pi
+\end{array}
+$$
 
 ### Q1c
 
@@ -428,9 +442,12 @@ Sur $]0;\pi]$, la décroissance à partir de $g(0)=0$ donne $g(x)<0$.
 
 Sur $[\pi;2\pi]$, la croissance et $g(\alpha)=0$ donnent un signe négatif avant $\alpha$ et positif après.
 
-| $x$ | $0$ | $]0;\alpha[$ | $\alpha$ | $]\alpha;2\pi]$ |
-| --- | :---: | :---: | :---: | :---: |
-| Signe de $g(x)$ | $0$ | $-$ | $0$ | $+$ |
+$$
+\begin{array}{c|cccc}
+x & 0 & ]0;\alpha[ & \alpha & ]\alpha;2\pi]\\ \hline
+g(x) & 0 & - & 0 & +
+\end{array}
+$$
 
 ### Q2a
 
@@ -454,9 +471,12 @@ $$
 
 Le dénominateur $x^2$ est strictement positif sur le domaine de $f$. La dérivée a donc le signe de $g$.
 
-| $x$ | $]0;\alpha[$ | $\alpha$ | $]\alpha;2\pi]$ |
-| --- | :---: | :---: | :---: |
-| Signe de $f'(x)$ | $-$ | $0$ | $+$ |
+$$
+\begin{array}{c|ccc}
+x & ]0;\alpha[ & \alpha & ]\alpha;2\pi]\\ \hline
+f'(x) & - & 0 & +
+\end{array}
+$$
 
 ### Q2c
 
@@ -468,7 +488,7 @@ D’après le signe de sa dérivée, **$f$ est strictement décroissante sur $]0
 
 #### Solution
 
-Pour $x>0$, on peut écrire
+Pour $x\in]0;2\pi]$, on peut écrire
 
 $$
 f(x)=\frac{\sin(x)-\sin(0)}{x-0}

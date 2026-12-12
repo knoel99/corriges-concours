@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) (novembre) — Nouvelle Calédonie jour 2, jour 2 2025 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Nouvelle-Calédonie, novembre 2025, jour 2 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -75,7 +77,7 @@ $$
 
 ## Exercice 2 (6 points) — Partie A
 
-### Q1
+### Aires des trois zones
 
 #### Solution
 
@@ -125,7 +127,7 @@ Départ
     └── non G (5/6)
 ```
 
-La branche issue de $T$ correspond à la pièce équilibrée. Celle issue de $\overline T$ correspond au dé équilibré.
+Les deux branches issues de $T$ correspondent à pile et face. Celles issues de $\overline T$ distinguent la face 6 des cinq autres faces du dé.
 
 ### Q2
 

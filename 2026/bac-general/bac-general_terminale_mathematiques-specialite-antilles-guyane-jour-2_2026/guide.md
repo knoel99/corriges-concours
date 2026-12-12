@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Les quatre exercices sont à traiter et la calculatrice est autorisée dans les conditions précisées par l’énoncé.
@@ -65,7 +67,7 @@ $$
 
 #### Solution
 
-Ici, $A_2$ est l’événement sachant lequel on calcule la probabilité. Le dénominateur rassemble donc tous les messages reçus sans erreur au deuxième relais. Au numérateur, on prend seulement le chemin qui part de $\overline{A_1}$ et aboutit à $A_2$.
+Ici, $A_2$ est l’événement sachant lequel on calcule la probabilité. Le dénominateur rassemble donc tous les messages reçus sans erreur au deuxième relais. Au numérateur, on prend seulement le chemin qui passe par $\overline{A_1}$ et aboutit à $A_2$.
 
 $$
 \begin{aligned}
@@ -297,7 +299,7 @@ $$
 ### Q1b
 
 > [!INDICATION]
-> Prendre $[AB]$ pour base. Repérer le point de cette droite qui a la même abscisse que $C$.
+> Prendre $[AB]$ pour base. Repérer le point de ce segment qui a la même abscisse que $C$.
 
 #### Solution
 
@@ -362,7 +364,7 @@ $$
 
 ## Partie B
 
-On construit une droite normale à une face puis son intersection avec la base. Pour établir qu’un vecteur non nul est normal à un plan, il suffit de vérifier qu’il est orthogonal à deux directions non colinéaires du plan.
+On construit une droite normale à une face puis son intersection avec le plan de la base. Pour établir qu’un vecteur non nul est normal à un plan, il suffit de vérifier qu’il est orthogonal à deux directions non colinéaires du plan.
 
 ### Q1a
 
@@ -684,7 +686,7 @@ $$
 ### Q2a
 
 > [!INDICATION]
-> Étudier le signe de $2\ln x-1$ en utilisant les variations du logarithme. Remplacer ensuite $x$ par sa valeur d’annulation dans $f_1'$.
+> Étudier le signe de $2\ln x-1$ en utilisant les variations du logarithme. Évaluer ensuite $f_1'$ au point où $f_1''$ s’annule.
 
 #### Solution
 
@@ -744,7 +746,7 @@ La dérivée de $f_1$ est positive sur $]0\,;\,\alpha[$ et négative sur $]\alph
 
 #### Solution
 
-La fonction $d$ renvoie $f_1'$. Elle est positive à gauche de $\alpha$, nulle en $\alpha$ et négative à droite. Il faut donc avancer tant que le test répond que $u$ est à gauche de la racine.
+Pour $x>0$, la fonction $d$ renvoie la valeur $f_1'(x)$. Elle est positive à gauche de $\alpha$, nulle en $\alpha$ et négative à droite. Il faut donc avancer tant que le test répond que $u$ est à gauche de la racine.
 
 ```python
 from math import log as ln

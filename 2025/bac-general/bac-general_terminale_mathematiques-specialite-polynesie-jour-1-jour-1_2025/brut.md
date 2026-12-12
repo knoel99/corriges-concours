@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Polynésie jour 1, jour 1 2025 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Polynésie 2025, jour 1 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -215,22 +217,24 @@ s+t=6
 \end{cases}
 $$
 
-En substituant $s=6-t$ dans la première équation, on obtient $7t=16$. Il vient $t=16/7$ et $s=26/7$. Pour ces paramètres, les cotes valent respectivement
+En substituant $s=6-t$ dans la première équation, on obtient $7t=16$. Il vient $t=16/7$ et $s=26/7$.
+
+Notons $M$ et $N$ les points correspondants de $d_A$ et $d_B$ respectivement. Leurs cotes valent
 
 $$
-z_A=7-3\times\frac{26}{7}
-$$
-
-$$
-z_A=-\frac{29}{7}
-$$
-
-$$
-z_B=11-4\times\frac{16}{7}
+z_M=7-3\times\frac{26}{7}
 $$
 
 $$
-z_B=\frac{13}{7}
+z_M=-\frac{29}{7}
+$$
+
+$$
+z_N=11-4\times\frac{16}{7}
+$$
+
+$$
+z_N=\frac{13}{7}
 $$
 
 Les cotes diffèrent. **Les droites n’ont aucun point commun, donc les avions ne peuvent pas entrer en collision sur ces trajectoires.**
@@ -353,10 +357,15 @@ $$
 
 On retrouve le tableau de variations.
 
-| $x$ | $0$ | $]0\,;n[$ | $n$ | $]n\,;+\infty[$ | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| $f_n'(x)$ | | $+$ | $0$ | $-$ | |
-| $f_n(x)$ | $0$ | $\nearrow$ | $\left(\dfrac{n}{\mathrm{e}}\right)^n$ | $\searrow$ | $0$ |
+$$
+\begin{array}{c|ccccc}
+x & 0 & & n & & +\infty \\
+\hline
+f_n'(x) & & + & 0 & - & \\
+\hline
+f_n(x) & 0 & \nearrow & \left(\dfrac{n}{\mathrm{e}}\right)^n & \searrow & 0
+\end{array}
+$$
 
 ### Q2
 
@@ -438,7 +447,7 @@ La suite $(I_n)$ est décroissante et minorée par $0$, y compris au rang $0$ pu
 
 #### Solution
 
-On effectue une intégration par parties sur $[0\,;1]$ avec $u(x)=x^{n+1}$ et $v(x)=-\mathrm{e}^{-x}$. Ces fonctions sont de classe $\mathcal C^1$ et $v'(x)=\mathrm{e}^{-x}$.
+On effectue une intégration par parties sur $[0\,;1]$ avec $u(x)=x^{n+1}$ et $v(x)=-\mathrm{e}^{-x}$. Leurs dérivées $u'(x)=(n+1)x^n$ et $v'(x)=\mathrm{e}^{-x}$ sont continues.
 
 $$
 I_{n+1}=\bigl[-x^{n+1}\mathrm{e}^{-x}\bigr]_0^1+(n+1)\int_0^1 x^n\mathrm{e}^{-x}\,\mathrm{d}x

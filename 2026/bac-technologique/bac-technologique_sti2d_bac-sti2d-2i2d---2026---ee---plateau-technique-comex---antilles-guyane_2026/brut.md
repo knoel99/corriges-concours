@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2026 porte sur le plateau technique de la Compagnie Maritime d’Expertises (COMEX) à Marseille. Elle dure 3 h 30 et comporte deux parties indépendantes.
@@ -42,7 +44,7 @@ C_{\mathrm{remplissage}}=cV
 $$
 
 $$
-\boxed{C_{\mathrm{remplissage}}=531{,}60\ \text{€}}
+\boxed{C_{\mathrm{remplissage}}=531{,}60\ \text{euros}}
 $$
 
 $$
@@ -59,7 +61,7 @@ Pour les deux remplissages, le coût de l’eau vaut **1 063,20 € par an** ($2
 
 #### Solution
 
-Le croisement des températures du DT2 et des intervalles du DT3 donne les valeurs à reporter dans le DR1.
+Le croisement des températures du DT2 et des intervalles du DT3 donne les cadences suivantes. Dans la colonne des cycles du DR1, seules les cases d’avril, juillet, septembre et novembre sont à remplir.
 
 | Nombre de cycles par jour | Mois |
 | ---: | --- |
@@ -83,9 +85,9 @@ $$
 
 | Mois à compléter dans le DR1 | Énergie mensuelle (kWh) |
 | --- | ---: |
-| Janvier, février, mars | 180 |
-| Avril, mai, novembre, décembre | 360 |
-| Juillet, août, septembre | 540 |
+| Mars | 180 |
+| Mai, décembre | 360 |
+| Août | 540 |
 
 Les valeurs de **360 kWh** déjà inscrites pour juin et octobre correspondent à deux cycles par jour.
 
@@ -120,7 +122,7 @@ C_{\text{électricité}}=E_{\mathrm{an}}c_e
 $$
 
 $$
-\boxed{C_{\text{électricité}}=900\ \text{€}}
+\boxed{C_{\text{électricité}}=900\ \text{euros}}
 $$
 
 Les produits coûtent 750 € par an. Le total pour un bassin est donc
@@ -130,7 +132,7 @@ C_{\mathrm{traitement}}=C_{\text{électricité}}+C_{\mathrm{produits}}
 $$
 
 $$
-\boxed{C_{\mathrm{traitement}}=1\,650\ \text{€ par an}}
+\boxed{C_{\mathrm{traitement}}=1\,650\ \text{euros par an}}
 $$
 
 ### Q1.7
@@ -143,7 +145,7 @@ $$
 m_{\mathrm{mois}}=E_{\mathrm{mois}}k_{\mathrm{mois}}
 $$
 
-En juin, par exemple, on multiplie 360 kWh par 11 g de CO₂ par kWh. Voici le DR1 complété.
+En juin, par exemple, on multiplie 360 kWh par 11 g de CO₂ par kWh. Le tableau récapitule les douze mois, y compris les données correspondant aux cases grisées du DR1. Dans la colonne du CO₂, seules les valeurs de juin et d’octobre sont à reporter.
 
 | Mois | Cycles par jour | Énergie (kWh) | CO₂ (g) |
 | --- | ---: | ---: | ---: |
@@ -251,7 +253,9 @@ Au seuil, le fichier stocké représente environ **65,1 %** de la taille brute, 
 
 La Phantom VEO-E 340L dispose du mode **2 560 × 1 600 pixels à 800 images par seconde**, avec **12 bits par couleur RVB**, comme le demande le DT1. Le constructeur annonce **7,5 s** d’enregistrement dans ce mode avec la mémoire maximale. Le DT5 indique la prise en charge de formats compressés. La réduction d’environ **34,9 %** nécessaire pour les 72 Go est inférieure au maximum de **60 %** fixé par le DT1.
 
-**La caméra est adaptée aux séquences demandées si le mode de compression ramène la taille de la séquence à 72 Go au plus.**
+Une réduction de 34,9 % exactement laisserait environ 72,017 Go. Avec 35 % de réduction, la taille passe à $110{,}625\times0{,}65\approx71{,}91\ \mathrm{Go}$.
+
+**La caméra est adaptée si le mode choisi ramène la séquence à 72 Go au plus sans dépasser 60 % de réduction.**
 
 ## Partie 3 — Le pont roulant respecte-t-il la norme NF EN 15011 ?
 
@@ -547,7 +551,17 @@ $$
 
 #### Solution
 
-Le DTS4 indique pour **IEC 112 type M4** une puissance nominale de **4,00 kW** et une vitesse nominale de **1 450 tr/min**. Le moteur couvre le besoin de 3,64 kW. Sa vitesse nominale est proche des 1 491 tr/min calculés, avec un écart d’environ 2,8 %. **Le modèle convient pour le dimensionnement approché demandé.**
+Le DTS4 indique pour **IEC 112 type M4** une puissance nominale de **4,00 kW** et une vitesse nominale de **1 450 tr/min**. Le moteur couvre le besoin de 3,64 kW. Sa vitesse nominale est proche des 1 491 tr/min calculés, avec un écart d’environ 2,8 %. À la vitesse nominale $N_{\mathrm{nom}}$, le tambour effectue $N_{\mathrm{nom}}/i$ tours par minute et enroule $2\pi r$ mètres de câble par tour. La durée de montée en secondes vaut donc
+
+$$
+t=\frac{60H_{\max}i}{2\pi r N_{\mathrm{nom}}}
+$$
+
+$$
+t=\frac{60\times15\times438{,}67}{2\pi\times0{,}100\times1\,450}\approx433\ \mathrm{s}
+$$
+
+**Le modèle convient si une montée en 7 min 13 s est admise.** Pour garantir une montée en 7 min, il reste à vérifier la vitesse effective en charge.
 
 ## Partie B — Quelle solution est envisagée pour éclairer le caisson hyperbare CX1800 ?
 
@@ -643,10 +657,10 @@ Le DTS7 donne pour la **GPV-35-24V** une sortie de 24 V continus et des limites 
 
 #### Solution
 
-L’alimentation est **IP67** d’après le DTS7. Le DTS8 associe au premier chiffre, **6**, l’étanchéité totale à la poussière. Le second chiffre, **7**, indique la protection contre une entrée d’eau en cas d’immersion temporaire, jusqu’à 1 m pendant 30 min.
+L’alimentation est **IP67** d’après le DTS7. Le DTS8 associe au premier chiffre, **6**, l’étanchéité totale à la poussière. Le second chiffre, **7**, indique la protection contre une entrée d’eau en cas d’immersion temporaire, jusqu’à 1 m pendant 30 min. Sur ce plateau d’essais en milieu aquatique, cette protection se justifie par le risque d’immersion accidentelle de l’alimentation dans ces limites.
 
 ## Bilan
 
-D’après les coûts et les émissions calculés, le renouvellement avec récupération de l’eau est préférable au traitement par recirculation. La caméra convient au mode haute vitesse demandé avec une réduction de taille d’environ 34,9 %. Les deux indices du pont roulant dépassent la plage de rigidité recommandée, et les radiers de 47 cm satisfont le critère d’épaisseur de l’étude.
+D’après les coûts et les émissions calculés, le renouvellement avec récupération de l’eau est préférable au traitement par recirculation. Avec 35 % de réduction, la séquence à haute vitesse tient dans les 72 Go de la caméra. Les deux indices du pont roulant dépassent la plage de rigidité recommandée, et les radiers de 47 cm satisfont le critère d’épaisseur de l’étude.
 
 Dans la partie spécifique, le moteur IEC 112 M4 offre la puissance requise pour le levage et une vitesse nominale proche de la vitesse calculée. Le ruban LED atteint environ 432 lx sur le livre. Les 72 tronçons installés peuvent être alimentés par la GPV-35-24V, de protection IP67.

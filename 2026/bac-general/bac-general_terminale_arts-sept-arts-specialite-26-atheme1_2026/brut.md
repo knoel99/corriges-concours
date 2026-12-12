@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité théâtre du 16 juin 2026 dure 3 h 30. Les textes du programme limitatif
@@ -25,13 +27,18 @@ dans la mise en scène de Giorgio Barberio Corsetti, de la scène 4 de l’acte 
 scène 5, aboutit à une menace de rupture. La noce y apparaît comme un engagement public dont la
 bonne marche dépend de la conduite du groupe et de l’autorité qu’exerce le père de la mariée.
 
-L’étape chez la modiste Clara dérègle le parcours de la noce. Pour le cortège, le rentier
-qu’interprète Pierre Niney est le futur époux dont on attend qu’il conduise le groupe vers la
-cérémonie. Pour le spectateur qui connaît l’accident, l’urgence est de trouver un chapeau
-semblable. Les mêmes allées et venues peuvent donc se comprendre comme les efforts d’un
-homme pressé de tirer Anaïs d’embarras et, aux yeux de la famille, comme un retard dont il doit
-répondre. Le vaudeville tire son rythme de ces deux obligations simultanées. Chaque détour imposé
-par la recherche coûte du temps à la noce, et la présence de la suite rend ce retard visible.
+L’étape chez la modiste Clara dérègle le parcours de la noce. Les invités se croient à la
+mairie et commencent la cérémonie en l’absence du futur époux. Quand Tardiveau, joué par
+Nicolas Lormeau, se précipite vers le comptoir en levant bien haut les écharpes tricolores,
+Nonancourt le prend pour le maire. Un invité va jusqu’à photographier le malheureux employé.
+Pour le teneur de livres, qui croit avoir affaire à des clients, il s’agit d’enregistrer une
+commande. Pour la famille, son grand livre tient lieu de registre de l’état civil. Les guillemets
+autour de « mariage » prennent tout leur sens devant cette parodie de cérémonie civile.
+
+Nonancourt en règle jusqu’aux gestes. À son ordre, Hélène multiplie les révérences. Dans les
+mains d’Adeline d’Hermy, le bouquet tremble si fort que l’on rit tout en percevant la peur de
+la mariée. Le père lui-même, gêné par ses souliers vernis, se contorsionne le long du comptoir
+en déclinant son état civil. L’effort de chacun pour paraître digne tourne au burlesque.
 
 Le chapeau fait aussi communiquer deux situations conjugales. Anaïs, déjà mariée à Beauperthuis,
 risque de devoir expliquer la disparition de son chapeau alors qu’elle se trouvait avec le
@@ -40,7 +47,14 @@ secret de cette rencontre, au risque de compromettre son propre mariage. La disp
 la perte d’un chapeau et la crise qu’elle déclenche donne sa force comique à l’intrigue et montre
 combien chacun dépend de ce que son entourage peut voir, apprendre ou soupçonner.
 
-Au début de la scène 5, Nonancourt, interprété par Christian Hecq, concentre la question de
+Le soupçon se retourne justement contre le futur époux. Alerté par Bobin, Nonancourt surprend
+Fadinard en train d’embrasser une autre femme. Il ordonne à Tardiveau de biffer ce qu’il vient
+d’inscrire et donne aussitôt sa fille à Bobin. Hélène a pu s’écrier « C’est affreux ! », mais
+c’est son père qui choisit pour elle. Au début de la scène 5, le chœur de la noce accueille
+Fadinard, joué par Pierre Niney, par une série d’accusations. Le marié reprend sur le mode
+interrogatif les mots qui le condamnent. La noce s’est changée en tribunal.
+
+Nonancourt, interprété par Christian Hecq, concentre la question de
 l’autorité familiale dans la formule « Mon gendre tout est rompu. » Par « Mon gendre », le père
 d’Hélène donne à Fadinard la place qu’il doit tenir dans la famille. Dans le même souffle, « tout
 est rompu » présente la rupture comme une décision acquise, que le père s’arroge. Le mot « tout »
@@ -101,6 +115,6 @@ perceptible en faisant circuler entre tous l’espace, le rythme et le droit de 
 
 ## Bilan
 
-La noce de Labiche et Marc-Michel fait apparaître les contraintes du groupe à travers le retard,
-le secret et la menace de rupture. Dans la proposition pour *1789*, la circulation des corps et
+La fausse cérémonie de Labiche et Marc-Michel révèle la pression des convenances et le pouvoir
+du père sur le choix d’un époux. Dans la proposition pour *1789*, la circulation des corps et
 des voix donne une forme scénique à la victoire collective.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2026 dure quatre heures et comporte quatre exercices obligatoires. La calculatrice avec mode examen actif ou la calculatrice sans mémoire de type collège est autorisée. L’énoncé invite à consigner les traces de recherche, même incomplètes.
@@ -445,7 +447,7 @@ $$\binom42\binom63=6\times20$$
 Il y a **$120$ équipes différentes. L’affirmation 4 est vraie.**
 
 > [!METHODE]
-> Un coefficient binomial compte des groupes sans ordre. On multiplie les deux nombres de choix, car chaque groupe de musiciens peut être associé à chaque groupe de non-musiciens.
+> Un coefficient binomial compte des groupes sans ordre. On multiplie les deux nombres de choix, car chaque paire de musiciens professionnels peut être associée à n’importe quel trio parmi les six autres joueurs.
 
 ## Exercice 4 — Partie A
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 h 30. La partie commune (14 points) traite des bénéfices de la ligne 15 Sud pour les usagers et les riverains, de l’empreinte carbone des parois moulées, de l’éclairage des trains et de la consommation des escaliers mécaniques. La partie Architecture et construction (6 points) vérifie le confort acoustique du quai direction Défense et le comportement d’un buton en compression.

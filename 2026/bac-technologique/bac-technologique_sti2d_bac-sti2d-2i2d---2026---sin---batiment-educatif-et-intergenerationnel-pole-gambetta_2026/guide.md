@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Bac STI2D-2I2D - 2026 - SIN - Bâtiment éducatif et intergénérationnel « pôle Gambetta 2026 · Corrigé guidé
+# Bac technologique STI2D — 2I2D SIN 2026 — Bâtiment éducatif et intergénérationnel « pôle Gambetta » · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -175,7 +177,7 @@ La cuve de $1\,\mathrm{m^3}$ peut contenir **1 000 L à la fois**, soit moins qu
 
 ## Partie 3 — Comment concevoir le bâti pour un meilleur confort d’été des occupants ?
 
-**Rappel de cours.** Le watt est un joule par seconde. Le transfert thermique par une fenêtre dépend de son coefficient de transmission et de l’écart de température. L’ensoleillement s’évalue avec le facteur solaire. Pour relier un apport d’énergie en joules à une variation de température, il faut connaître la masse d’air et sa capacité thermique massique.
+**Rappel de cours.** Le watt est un joule par seconde. Le transfert thermique par une fenêtre dépend de son coefficient de transmission et de l’écart de température. Le facteur solaire indique la fraction de la puissance solaire incidente qui entre dans la salle à travers le vitrage. Pour relier un apport d’énergie en joules à une variation de température, il faut connaître la masse d’air et sa capacité thermique massique.
 
 ### Q3.1
 
@@ -216,11 +218,11 @@ Avec l’extérieur à $34\,^\circ\mathrm{C}$, cette puissance est **un apport d
 ### Q3.2
 
 > [!INDICATION]
-> Reprendre la surface utilisée à la question précédente. Repérer la part de l’irradiation incidente que le facteur solaire fait entrer dans le local.
+> Reprendre la surface utilisée à la question précédente. Chercher quelle fraction de la puissance reçue entre dans le local.
 
 #### Solution
 
-Avec le facteur solaire $S_g$ et l’irradiation $I_r$, la puissance solaire transmise à travers les deux ouvrants est
+Avec le facteur solaire $S_g$ et la puissance solaire incidente par unité de surface $I_r$, la puissance solaire transmise à travers les deux ouvrants est
 
 $$
 P_s=S\,S_g\,I_r
@@ -234,7 +236,7 @@ $$
 \boxed{P_s=1\,118\,\mathrm{W}}
 $$
 
-Les deux baies reçoivent 1 720 W d’irradiation incidente avec les données du modèle. La puissance transmise est une fraction de cette valeur.
+La puissance solaire reçue par les deux baies vaut $3{,}44\times 500\,\mathrm{W}$, soit 1 720 W. La puissance transmise est une fraction de cette valeur.
 
 ### Q3.3
 
@@ -651,23 +653,23 @@ La formule donnée à la fin du DTS4 suffit pour décoder la mesure. Avant d’u
 > Lire les losanges de gauche à droite en suivant les branches « Non ». Associer les actions les plus fortes à la branche qui contient le plus de cases à compléter.
 
 > [!INDICATION]
-> Suivre une mesure qui échoue au premier test. Vérifier si le test central préimprimé peut devenir vrai avec la même mesure.
+> Suivre une mesure qui échoue au premier test. Vérifier si le test central préimprimé peut devenir vrai avec la même mesure. En cas de doublon, chercher dans le graphique du DTS1 le repère associé au renouvellement de l’air.
 
 #### Solution
 
-Le DRS3 se complète en plaçant **« CO₂ > 800 ppm ? »** dans le premier losange et **« CO₂ > 600 ppm ? »** dans le dernier. On inscrit les actions suivantes sur les branches « Oui », dans l’ordre des tests.
+**La liste du DRS3 ne permet pas à elle seule d’obtenir trois niveaux d’alerte.** Le test « CO₂ > 800 ppm ? » est déjà imprimé dans le losange central. Si l’on place ce même test dans le premier losange et « CO₂ > 600 ppm ? » dans le dernier, le « Non » du premier test rend le « Oui » du deuxième inaccessible.
 
-| Test | Actions |
+Le graphique du DTS1 associe **1 200 ppm** à la consigne « Renouveler l’air de la pièce ». On peut donc compléter le premier losange avec ce seuil absent de la liste. Avant d’introduire l’hystérésis de la partie C, on obtient les trois niveaux suivants.
+
+| Losange, de gauche à droite | Actions sur la branche « Oui » |
 | --- | --- |
-| Premier losange | Allumer la LED, activer le buzzer, ouvrir la fenêtre. |
-| Losange central | Allumer la LED, activer le buzzer. |
-| Dernier losange | Allumer la LED. |
+| CO₂ > 1 200 ppm ? | Allumer la LED, activer le buzzer, ouvrir la fenêtre. |
+| CO₂ > 800 ppm ? | Allumer la LED, activer le buzzer. |
+| CO₂ > 600 ppm ? | Allumer la LED. |
 
 Si tous les tests sont faux, le DRS3 prévoit d’éteindre la LED, de désactiver le buzzer et de fermer la fenêtre. Chaque branche retourne à la lecture de la concentration.
 
-Le losange central porte déjà le test **« CO₂ > 800 ppm ? »**. Lorsque le premier test est faux, celui du milieu est donc faux lui aussi. Pour rétablir une alerte graduée, on peut utiliser **le seuil haut de 900 ppm de la partie C** dans le premier losange et conserver les tests de 800 ppm puis de 600 ppm. La partie C précise ensuite la commande d’ouverture et de fermeture avec hystérésis.
-
-Avec les trois seuils distincts proposés, une mesure qui monte à 850 ppm commande la LED et le buzzer. En montant à 950 ppm, la commande d’ouverture s’ajoute aux deux alertes.
+Avec les trois seuils distincts proposés, une mesure qui monte à 850 ppm commande la LED et le buzzer. À 1 250 ppm, la commande d’ouverture s’ajoute aux deux alertes. À la baisse, le DRS3 ne commande explicitement la fermeture qu’à 600 ppm ou moins. La partie C modifie la commande de la fenêtre.
 
 ### QB.5
 
@@ -676,7 +678,7 @@ Avec les trois seuils distincts proposés, une mesure qui monte à 850 ppm comma
 
 #### Solution
 
-Le capteur NDIR peut mesurer de part et d’autre des seuils utiles. La carte exploite cette mesure pour prévenir les occupants par la LED et le buzzer et pour commander l’ouverture de la fenêtre, qui permet le renouvellement de l’air. **Le système peut donc gérer l’aération en fonction du CO₂**, avec une trame valide et des seuils distincts pour les alertes. L’efficacité de l’aération se vérifie ensuite sur la diminution mesurée de la concentration.
+Le capteur NDIR peut mesurer de part et d’autre des seuils utiles. La carte exploite cette mesure pour prévenir les occupants par la LED et le buzzer et pour commander l’ouverture de la fenêtre, qui permet le renouvellement de l’air. **Le système peut donc gérer l’aération en fonction du CO₂**, avec une trame valide et des seuils distincts pour les alertes. Comme l’alerte sonore précède l’ouverture automatique, le système ne garantit pas à lui seul que la concentration reste inférieure ou égale à 800 ppm. L’efficacité de l’aération se vérifie ensuite sur la diminution mesurée de la concentration.
 
 La concentration de CO₂ sert ici d’indicateur de renouvellement de l’air. Le DTS1 cite plusieurs autres polluants intérieurs, dont la mesure relève d’une instrumentation adaptée.
 
@@ -687,17 +689,17 @@ La concentration de CO₂ sert ici d’indicateur de renouvellement de l’air. 
 ### QC.1
 
 > [!INDICATION]
-> Partir du seuil acceptable indiqué au DTS1, puis placer un seuil à la même distance de chaque côté.
+> Retrouver dans le graphique du DTS1 la concentration associée à l’action sur la fenêtre en B.4. Placer un seuil à la même distance de chaque côté.
 
 > [!INDICATION]
 > Sur le DRS4, suivre la flèche sur la branche basse quand la concentration augmente. Repérer de la même façon la bascule pendant la descente sur la branche haute.
 
 #### Solution
 
-Le seuil de référence du DTS1 est
+Le texte du DTS1 fixe le seuil de qualité acceptable à **800 ppm** (A.1). Pour la commande de la fenêtre, on retient le repère de **renouvellement de l’air** du graphique du DTS1, comme en B.4.
 
 $$
-\text{seuilOuv}=800\,\mathrm{ppm}
+\text{seuilOuv}=1\,200\,\mathrm{ppm}
 $$
 
 Les deux seuils de commutation sont
@@ -707,7 +709,7 @@ $$
 $$
 
 $$
-\boxed{\text{seuilBas}=700\,\mathrm{ppm}}
+\boxed{\text{seuilBas}=1\,100\,\mathrm{ppm}}
 $$
 
 $$
@@ -715,10 +717,12 @@ $$
 $$
 
 $$
-\boxed{\text{seuilHaut}=900\,\mathrm{ppm}}
+\boxed{\text{seuilHaut}=1\,300\,\mathrm{ppm}}
 $$
 
-Dans le DRS4, reporter **700 ppm à gauche**, **800 ppm au repère central** et **900 ppm à droite**. La transition vers l’état ouvert se fait à droite lorsque la concentration monte au-delà de 900 ppm. La transition vers l’état fermé se fait à gauche lorsqu’elle redescend sous 700 ppm.
+Dans le DRS4, reporter **1 100 ppm à gauche**, **1 200 ppm au repère central** et **1 300 ppm à droite**. La transition vers l’état ouvert se fait à droite lorsque la concentration monte au-delà de 1 300 ppm. La transition vers l’état fermé se fait à gauche lorsqu’elle redescend sous 1 100 ppm.
+
+Le DTS1 ne nomme pas explicitement `seuilOuv`. Si l’on prend comme référence les 800 ppm de la question A.1, on obtient 700, 800 et 900 ppm sur le DRS4. Avant l’ajout de l’hystérésis, cette hypothèse confondrait le seuil d’ouverture et celui du buzzer sur le DRS3.
 
 ### QC.2
 
@@ -727,10 +731,10 @@ Dans le DRS4, reporter **700 ppm à gauche**, **800 ppm au repère central** et 
 
 #### Solution
 
-Les trois blancs du DRS5 reçoivent **`800`**, **`seuilOuv + 100`** et **`seuilOuv - 100`** dans cet ordre. Les lignes concernées s’insèrent ainsi dans le programme.
+Les trois blancs du DRS5 reçoivent **`1200`**, **`seuilOuv + 100`** et **`seuilOuv - 100`** dans cet ordre. Les lignes concernées s’insèrent ainsi dans le programme.
 
 ```cpp
-const int seuilOuv = 800; // ppm
+const int seuilOuv = 1200; // ppm
 int co2Value = 0;
 
 void loop() {
@@ -751,6 +755,8 @@ void loop() {
 }
 ```
 
+Si l’on retenait la variante à 800 ppm de C.1, seul le premier blanc changerait et les deux tests deviendraient `> 900` et `< 700`.
+
 > [!METHODE]
 > Écrire les seuils à partir de la constante de référence permet de déplacer la bande d’hystérésis en modifiant une seule valeur. Les deux tests restent exclusifs pour une même lecture.
 
@@ -761,9 +767,9 @@ void loop() {
 
 #### Solution
 
-Sur une mesure valide, **la fenêtre s’ouvre au-dessus de 900 ppm et se ferme en dessous de 700 ppm**. De 700 à 900 ppm, bornes comprises, la commande conserve la position précédente. Cette bande évite les ouvertures et fermetures répétées quand la concentration oscille autour de 800 ppm en restant entre les deux seuils. Une lecture invalide vaut `-1` dans le DRS5 et satisferait le test de fermeture. La gestion d’une erreur de lecture demande un test de validité préalable.
+Sur une mesure valide, **la fenêtre s’ouvre au-dessus de 1 300 ppm et se ferme en dessous de 1 100 ppm**. De 1 100 à 1 300 ppm, bornes comprises, la commande conserve la position précédente. Cette bande évite les ouvertures et fermetures répétées quand la concentration oscille autour de 1 200 ppm en restant entre les deux seuils. En cas de trame incomplète ou d’en-tête incorrect, `lireCO2()` renvoie `-1` dans le DRS5. Cette valeur satisfait aussi le test de fermeture. À l’inverse, une trame complète avec un en-tête correct peut donner une valeur supérieure aux 2 000 ppm du capteur sans que le programme la rejette. Il faut donc vérifier la validité de la mesure avant de commander la fenêtre.
 
-En partant fenêtre fermée, une lecture à 820 ppm conserve la fermeture. Une lecture à 920 ppm commande l’ouverture. Le retour à 810 ppm maintient l’ouverture, puis une lecture à 690 ppm commande la fermeture.
+En partant fenêtre fermée, une lecture à 1 220 ppm conserve la fermeture. Une lecture à 1 320 ppm commande l’ouverture. Le retour à 1 210 ppm maintient l’ouverture, puis une lecture à 1 090 ppm commande la fermeture.
 
 ## Bilan
 

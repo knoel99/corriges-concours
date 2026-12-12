@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette épreuve de quatre heures comporte quatre exercices obligatoires. Une calculatrice en mode examen actif ou une calculatrice sans mémoire de type collège est autorisée. Le sujet invite à laisser sur la copie les traces de recherche et à justifier les réponses.
@@ -142,9 +144,13 @@ On passe de la production d’un seul réacteur à la somme des productions. L�
 
 La production nulle correspond à l’arrêt, la production de $10$ GWh au fonctionnement au ralenti et celle de $16$ GWh au fonctionnement normal. Chaque valeur est associée à un seul état.
 
-| $k$ (en GWh) | 0 | 10 | 16 |
-| --- | ---: | ---: | ---: |
-| $p_k$ | $0{,}20$ | $0{,}05$ | $0{,}75$ |
+$$
+\begin{array}{c|ccc}
+k\ \text{(en GWh)} & 0 & 10 & 16 \\
+\hline
+p_k & 0{,}20 & 0{,}05 & 0{,}75
+\end{array}
+$$
 
 Les trois probabilités s’additionnent à $1$, comme les probabilités des états correspondants.
 
@@ -891,7 +897,7 @@ $$
 \mathcal A=\int_1^2 x\ln(2x-1)\,\mathrm dx
 $$
 
-On choisit $u(x)=\ln(2x-1)$ et $v(x)=\frac{x^2}{2}$. Ces deux fonctions sont de classe $\mathcal C^1$ sur $[1\,;2]$. Leurs dérivées sont
+On choisit $u(x)=\ln(2x-1)$ et $v(x)=\frac{x^2}{2}$. Ces deux fonctions sont dérivables sur $[1\,;2]$. Leurs dérivées, continues sur cet intervalle, sont
 
 $$
 u'(x)=\frac{2}{2x-1}

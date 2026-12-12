@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2026 dure 3 h 30. Les durées indicatives sont de 2 h 30 en sciences de l’ingénieur et de 1 h en sciences physiques. Les deux parties se rendent sur des copies distinctes. Le sujet autorise la calculatrice en mode examen ou une calculatrice sans mémoire. Les documents réponses DR1 et DR2 accompagnent la copie de sciences de l’ingénieur.
@@ -188,15 +190,18 @@ Le modèle ramène les deux moteurs à un seul moteur équivalent. Dans une cha�
 
 #### Solution
 
-Les échanges de puissance du DR1 se complètent dans le sens de la chaîne.
+Les échanges de puissance du DR1 se complètent dans le sens de la chaîne. La première liaison est déjà renseignée.
 
-| Liaison | Effort $e$ | Flux $f$ |
-| --- | --- | --- |
-| Alimentation → modulateur (déjà renseignée) | Tension batterie (V) | Courant batterie (A) |
-| Modulateur → moteur | Tension moteur (V) | Courant moteur (A) |
-| Moteur → transmission | Couple moteur (N·m) | Vitesse angulaire moteur (rad·s⁻¹) |
-| Transmission → roue | Couple roue (N·m) | Vitesse angulaire roue (rad·s⁻¹) |
-| Roue → déplacement | Force motrice (N) | Vitesse du robot (m·s⁻¹) |
+```text
+Liaison                    Effort e              Flux f
+Alimentation → modulateur  Tension batterie (V)  Courant batterie (A)
+Modulateur → moteur        Tension moteur (V)    Courant moteur (A)
+Moteur → transmission      Couple moteur (N·m)   Vitesse angulaire moteur
+                                                 (rad·s⁻¹)
+Transmission → roue        Couple roue (N·m)     Vitesse angulaire roue
+                                                 (rad·s⁻¹)
+Roue → déplacement         Force motrice (N)     Vitesse du robot (m·s⁻¹)
+```
 
 Le modulateur fournit toujours une puissance électrique. Le moteur assure le passage vers la rotation, la transmission adapte couple et vitesse angulaire, puis la roue relie la rotation à la translation. Au dernier port, les unités se vérifient par
 
@@ -214,7 +219,7 @@ $$
 Les 20 W concernent le moteur équivalent, alimenté sous 30 V en moyenne à la sortie du modulateur. Sur le plat,
 
 $$
-I_{\mathrm{moteur}}=\frac{P_{\mathrm{élec}}}{U_{\mathrm{moteur}}}
+I_{\mathrm{moteur}}=\frac{P_{\text{élec}}}{U_{\mathrm{moteur}}}
 $$
 
 $$
@@ -256,14 +261,15 @@ Le point repéré à 2,664 s sur la courbe donne **un courant simulé d’enviro
 
 L’énergie consommée est l’aire sous la courbe de puissance. Chaque palier contribue par le produit de sa puissance et de sa durée.
 
-| Intervalle (min) | Durée (min) | Puissance (W) |
-| --- | ---: | ---: |
-| 0 à 10 | 10 | 40 |
-| 10 à 25 | 15 | 60 |
-| 25 à 30 | 5 | 120 |
-| 30 à 40 | 10 | 20 |
-| 40 à 50 | 10 | 60 |
-| 50 à 60 | 10 | 40 |
+```text
+Intervalle (min)   Durée (min)   Puissance (W)
+    0 à 10             10             40
+   10 à 25             15             60
+   25 à 30              5            120
+   30 à 40             10             20
+   40 à 50             10             60
+   50 à 60             10             40
+```
 
 $$
 E_{\mathrm{parcours}}=\sum_i P_i\Delta t_i
@@ -495,12 +501,15 @@ while True:
 
 Au code 859, le DR2 impose le blanc. Pour appliquer le passage au jaune dès 50 % décrit dans le texte, le premier test serait `Batterie > 859` et le deuxième `721 < Batterie <= 859`.
 
-| Intervalle des codes du DR2 | Voyants commandés | Signal sonore |
-| --- | --- | --- |
-| 859 à 1023 | Blanc continu sur la roue | Éteint |
-| 722 à 858 | Jaune continu sur la roue | Éteint |
-| 720 à 721 | Jaune clignotant sur la roue et le bouton | Discontinu |
-| 0 à 719 | Rouge continu sur la roue et le bouton | Actif dans la branche critique |
+```text
+Codes du DR2   Voyants commandés                  Signal sonore
+859 à 1023     Blanc continu sur la roue          Éteint
+722 à 858      Jaune continu sur la roue          Éteint
+720 à 721      Jaune clignotant sur la roue       Discontinu
+               et le bouton
+  0 à 719      Rouge continu sur la roue          Actif dans la
+               et le bouton                       branche critique
+```
 
 > [!METHODE]
 > Tester les codes frontières 859, 721 et 719, puis leurs voisins, permet de vérifier qu’à chaque lecture correspond une seule couleur. Les codes 721 et 719 passent dans l’état d’alerte atteint à leur seuil respectif.
@@ -699,7 +708,9 @@ Les trois premières questions se traitent sur le même dessin, en repérant l�
 
 #### Solution
 
-Sur la figure 2, $G$ est le foyer de gauche et $C$ désigne le centre de l’ellipse. Le **périastre** est $J_1$, à gauche, au plus près de $G$. L’**apoastre** est $J_2$, à droite. Le **demi-grand axe** est le segment horizontal de $C$ à $J_2$. Le **demi-petit axe** est le segment vertical de $C$ au sommet inférieur $S'$.
+Sur la figure 2, $G$ est le foyer de gauche et $C$ désigne le centre de l’ellipse. Le **périastre** est $J_1$, à gauche, au plus près de $G$. L’**apoastre** est $J_2$, à droite.
+
+Le **demi-grand axe** est le segment horizontal de $C$ à $J_2$. Le **demi-petit axe** est le segment vertical de $C$ au sommet inférieur $S'$.
 
 ```text
                         S
@@ -727,7 +738,7 @@ Le segment du centre à l’extrémité supérieure $S$ a la même longueur que 
 
 **Deuxième loi de Kepler.** Le rayon vecteur joignant Ganymède à la sonde balaie des aires égales pendant des durées égales.
 
-Sur l’ellipse, on marque les positions de la sonde un peu avant et un peu après chacun des passages en $J_1$ et en $J_2$, en choisissant deux intervalles de même durée. On relie les quatre points à $G$ et on hachure les secteurs limités par ces rayons et par les arcs correspondants. **Le secteur près de $J_1$ est plus ouvert et celui près de $J_2$ s’étend plus loin de $G$. Leurs aires sont égales.**
+Sur l’ellipse, on marque les positions de la sonde un peu avant et un peu après chacun des passages en $J_1$ et en $J_2$, en choisissant deux intervalles de même durée. On relie les quatre points à $G$ et on hachure les secteurs limités par ces rayons et par les arcs correspondants. **Le secteur près de $J_1$ est plus ouvert et celui près de $J_2$ s’étend plus loin de $G$. Leurs aires sont égales.** Le schéma complété figure à la fin de la Q3.
 
 ### Q3
 
@@ -748,6 +759,26 @@ $$
 Les deux aires sont égales pour la même durée. Ainsi, la plus courte distance à $G$, en $J_1$, correspond à l’arc parcouru le plus long et donc à la plus grande vitesse.
 
 On trace **en $J_1$ une flèche verticale vers le bas, plus longue que la flèche verticale vers le haut tracée en $J_2$**. Les deux flèches sont tangentes à l’ellipse et orientées suivant le sens de parcours indiqué.
+
+Sur le schéma complété des Q2 et Q3, les quatre étoiles délimitent les deux arcs parcourus en une même durée. Les secteurs en pointillés ont la même aire.
+
+```text
+                       .-----S-----.
+                 .----'      |      '----.
+             .--'            |            '--.
+          *-'                |                '-.
+        .::\                 |                   '.
+       /::::\                |                    \
+      /::::::\            ...|........-------------*↑ v2
+   J1 o:::::::G··········::::C::::::::::::::::::::::o J2
+      |.:::::/            '''|''''''''-------------*
+      | \:::/                |                    /
+      | '::/                 |                   .'
+      |   *-.                |                .-'
+   v1 ↓      '--.            |            .--'
+                 '----.      |      .----'
+                       '-----S'----'
+```
 
 ### Q4
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité physique-chimie et mathématiques du 16 juin 2026 dure trois heures. Elle comprend quatre exercices indépendants et la calculatrice est autorisée dans les conditions précisées sur le sujet. Les mathématiques comptent pour 6 points sur 20. Elles interviennent dans l’étude de la décroissance du césium 134 et dans l’exercice 3. Les autres questions portent sur la radioactivité, l’énergie fournie par les graisses et le fonctionnement d’une balise. Le document réponse de la page 12 est à rendre pour les lectures graphiques.
@@ -208,9 +210,9 @@ $$\boxed{\Delta H_{\mathrm{c,m}} \approx -2{,}2\times10^4\,\mathrm{J}\cdot\mathr
 
 #### Solution
 
-L’énergie utile au vol représente $7{,}5\,\%$ de l’énergie fournie par un kilogramme de graisse.
+L’énergie utile au vol représente $7{,}5\,\%$ de l’énergie $E$ fournie par un kilogramme de graisse. On la rapporte à cette masse.
 
-$$E_{\mathrm{vol}} = \frac{7{,}5}{100}\,E$$
+$$E_{\mathrm{vol}} = \frac{7{,}5}{100}\,\frac{E}{1\,\mathrm{kg}}$$
 
 $$E_{\mathrm{vol}} = 0{,}075\times40\times10^6\,\mathrm{J}\cdot\mathrm{kg}^{-1}$$
 
@@ -328,7 +330,9 @@ Le rendement trouvé est inférieur à $13\,\%$, la borne la plus basse des plag
 
 #### Solution
 
-Dans la demi-équation donnée pour l’électrode positive, l’ion $\mathrm{Li^+}$ capte un électron pour former $\mathrm{Li}$. **La réaction est une réduction.**
+Dans la demi-équation donnée pour l’électrode positive, l’ion $\mathrm{Li^+}$ capte un électron pour former $\mathrm{Li}$. **La réaction écrite est une réduction.**
+
+L’énoncé inverse les polarités des électrodes. Lors de la charge, la réduction a lieu à l’électrode négative et l’oxydation à l’électrode positive.
 
 ### Q7
 

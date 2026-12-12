@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 h 30. La partie commune (14 points, 2 h 30 indicatives) étudie les réservoirs, le turbinage, la production électrique, le stockage par les véhicules et la supervision du parc. La partie spécifique ITEC (6 points, 1 h indicative) porte sur le calage des pales, l’orientation de la nacelle et la résistance du mât.
@@ -333,7 +335,7 @@ L’interface de l’éolienne 5 reliée au réseau exploitant du DT8 porte l’
 
 #### Solution
 
-Le réseau doit pouvoir accueillir 2 500 machines. Avec 11 bits d’hôte, seules 2 046 adresses sont utilisables. Avec 12 bits, il y en a 4 094. Il faut donc 20 bits de réseau sur les 32 bits d’une adresse IPv4. Les deux premiers octets du masque valent 255, le troisième vaut 240 en raison de ses quatre bits de poids fort à 1, et le quatrième vaut 0. Le masque est **`255.255.240.0`**.
+Le réseau doit pouvoir accueillir 2 500 machines. Avec 11 bits d’hôte, seules 2 046 adresses sont utilisables. Avec 12 bits, il y en a 4 094. Le plus petit bloc suffisant réserve donc 12 bits aux hôtes. Sur les 32 bits de l’adresse IPv4, il en reste 20 pour le réseau, ce qui correspond au préfixe `/20` du DT8. Les deux premiers octets du masque valent 255, le troisième vaut 240 en raison de ses quatre bits de poids fort à 1, et le quatrième vaut 0. Le masque est **`255.255.240.0`**.
 
 Le DT8 donne le réseau `172.16.32.0/20`. Les quatre bits d’hôte du troisième octet font varier cet octet de 32 à 47.
 
@@ -387,13 +389,14 @@ $$
 
 #### Solution
 
-La tige se translate par rapport au corps suivant l’axe du vérin. Dans le modèle plan du DRS1, on représente une **glissière** dans le cadre côté corps, alignée sur la tige rouge. Le modèle spatial usuel d’un guidage cylindrique libre en rotation axiale est le **pivot glissant** de même axe.
+La tige se translate par rapport au corps suivant l’axe du vérin. Le modèle spatial usuel d’un guidage cylindrique libre en rotation axiale est le **pivot glissant** de même axe. Le DTS2 identifie une **rotule** en bout de tige.
 
-Le DTS2 identifie une **rotule** en bout de tige. Dans le cadre côté embase, placer son centre à la jonction entre la tige rouge et le bras bleu. Dans le schéma plan, cette articulation se ramène à un pivot d’axe perpendiculaire au dessin.
+| Cadre du DRS1 | Tracé des deux liaisons |
+| --- | --- |
+| À gauche, corps–tige | Relier au corps vert le rectangle du **pivot glissant**. Aligner son grand axe sur les deux segments rouges de la tige. |
+| À droite, tige–embase | Centrer la **rotule** à la rencontre des prolongements de la tige rouge et du bras bleu. Relier le cercle au bras bleu et l’arc concentrique à l’œil de la tige rouge. |
 
-```text
-Corps du vérin ── [glissière] ── Tige ── (rotule) ── Embase des pales
-```
+Si l’on ne retient que les mouvements dans le plan du DRS1, le pivot glissant se réduit à une **glissière** suivant la tige et la rotule à un **pivot** d’axe perpendiculaire au dessin, comme en O et en B.
 
 ### QA.2
 

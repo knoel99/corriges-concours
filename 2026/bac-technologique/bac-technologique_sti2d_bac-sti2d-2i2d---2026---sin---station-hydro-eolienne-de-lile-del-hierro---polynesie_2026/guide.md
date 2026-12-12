@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’île d’El Hierro possède un réseau électrique isolé. Les éoliennes produisent quand le vent le permet. La station de transfert d’énergie par pompage (STEP) stocke une partie de cette production en remontant de l’eau, puis turbine cette eau quand le réseau a besoin d’électricité.
@@ -80,7 +82,7 @@ Le volume estimé dépasse de près de 11 000 m³ les 350 000 m³ demandés.
 
 L’estimation dépasse le besoin d’environ 3 %. La conclusion dépend donc de l’approximation demandée, en particulier de la profondeur supposée constante sur toute la surface.
 
-## Partie 2 — La centrale hydroélectrique de la station répond-t-elle aux appels de puissance électrique de l’île ?
+## Partie 2 — La centrale hydroélectrique de la station répond-elle aux appels de puissance électrique de l’île ?
 
 Une puissance mesure un débit d’énergie. Un watt délivré pendant une heure correspond à un wattheure, soit 3 600 joules. En turbinage, la hauteur de chute détermine la variation d’énergie potentielle par kilogramme d’eau et le rendement fixe la fraction finalement livrée sous forme d’électricité.
 
@@ -139,7 +141,7 @@ $$
 Pour contrôler l’ordre de grandeur, 1 m³ d’eau représente une tonne. Les 150 000 m³ correspondent donc à $1{,}50\times10^8$ kg. La hauteur $h$ mesure le dénivelé entre les deux surfaces d’eau prises dans le modèle, même si la conduite qui les relie est plus longue.
 
 > [!PIEGE]
-> Le volume d’eau transférable est borné par la capacité du bassin d’arrivée et par l’eau disponible au départ. Lors d’une conversion J vers MWh, le facteur 3 600 s’ajoute au préfixe méga.
+> Le volume d’eau transférable est borné par la capacité du bassin d’arrivée et par l’eau disponible au départ. Pour passer des joules aux MWh, diviser par 3 600 pour obtenir des Wh, puis par un million pour obtenir des MWh.
 
 ### Q2.3
 
@@ -234,7 +236,7 @@ On relève les points d’ordonnée maximale et minimale du DT4 pour chaque ann�
 ### Q3.2
 
 > [!INDICATION]
-> Sur chaque ligne du DR2, recopier dans le DT5 le total et la production éolienne pour la même période.
+> Pour chaque période, relever dans le DT5 la production totale et la production éolienne, puis les reporter sur la ligne correspondante du DR2.
 
 > [!INDICATION]
 > Former le quotient production renouvelable sur production totale, puis lire la condition de durée attachée au seuil dans le DT1.
@@ -327,12 +329,12 @@ On peut vérifier le calcul en considérant uniquement les 31 845 MWh qui chan
 
 ## Partie 4 — La technologie V2G peut-elle répondre à l’accroissement de l’autonomie énergétique de l’île ?
 
-La technologie V2G (Vehicle-to-Grid) permet au réseau de prélever une partie de l’énergie stockée dans les batteries lors de la recharge. La montée augmente l’effort à fournir et la récupération d’énergie au retour limite le prélèvement sur la batterie. L’énergie à restituer dépend ensuite de la réserve minimale que la batterie doit conserver.
+La technologie V2G (Vehicle-to-Grid) permet aux véhicules branchés de restituer au réseau une partie de l’énergie stockée dans leurs batteries. La montée augmente l’effort à fournir et la récupération d’énergie au retour limite le prélèvement sur la batterie. L’énergie à restituer dépend ensuite de la réserve minimale que la batterie doit conserver.
 
 ### Q4.1
 
 > [!INDICATION]
-> La pente est 100 fois la tangente de l’angle. Utiliser la fonction inverse avant de projeter le poids.
+> La pente en pourcentage est 100 fois la tangente de l’angle. Utiliser la fonction réciproque de la tangente avant de projeter le poids.
 
 > [!INDICATION]
 > Faire le bilan des efforts dans le sens du déplacement. À vitesse constante, leur somme algébrique vaut zéro.
@@ -639,14 +641,20 @@ La différence élimine $c$. La moitié de cette différence donne $v$. On peut 
 Sur le DRS1, depuis le centre $O$, tracer $\vec V_{\mathrm{NS}}$ sur **7 graduations vers le sud** et $\vec V_{\mathrm{EW}}$ sur **12 graduations vers l’ouest**. La résultante $\vec V_{\mathrm r}$ est la diagonale issue de $O$ du rectangle construit sur ces deux vecteurs. Avec l’est en abscisse positive et le nord en ordonnée positive, la diagonale aboutit au point **$(-12\,;\,-7)$**.
 
 ```text
-                         N
-                         │
-W        ◄───────────────O──────── E
-         ┆            ↙  │
-         ┆         ↙     │
-         ┆      ↙        │
-         ●┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄▼
-         R               S
+                             N
+                             │             ·
+                             │  θ      ·
+                             │      ·
+     12 m/s                  │  ·
+W    ◄───────────────────────O────────────── E
+     ┆                    ╱  │
+     ┆                ╱      │
+     ┆             ╱         │
+     ┆         ╱             │
+     ┆      ╱                │
+     ┆  ╱                    │
+   R ↙┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄▼ 7 m/s
+                             S
 ```
 
 ### QA.4
@@ -839,7 +847,9 @@ Le RS-232 accepte un récepteur selon le DTS5. Il convient donc à une liaison p
 
 #### Solution
 
-**Le module PCM-3680** est le choix selon le DTS6 et le repérage série du schéma. Il s’enfiche en PC/104 et dispose de **quatre ports RS-422/485**, ce qui permet d’affecter un port à chacune des trois liaisons, en suivant le repère RS-485 de la liaison du nez dans le sujet. Le DTS6 décrit la PCM-3680I comme la variante PCI-104 à deux ports CAN isolés. Une liaison CAN native nécessite un port CAN adapté.
+Si l’on suit le repère « RS485 » de la liaison vers le nez (p. 20), on retient **le module PCM-3680**. Son interface PC/104 convient au calculateur et la rubrique « Ordering Information » du DTS6 lui attribue **quatre ports RS-422/485** pour les trois liaisons. La PCM-3680I est la variante PCI-104 à deux ports CAN isolés.
+
+Ce choix reste conditionnel. La ligne « Ports » de la même colonne du DTS6 indique seulement deux ports. De plus, le schéma désigne aussi la liaison vers le nez comme un bus CAN. Un port RS-485 seul ne permet pas de communiquer en CAN natif. Le DTS6 ne confirme donc pas qu’une seule carte puisse gérer les deux liaisons Modbus et une liaison CAN native.
 
 > [!METHODE]
 > Pour choisir une carte d’extension, vérifier sur la référence exacte le format d’enfichage, le standard de chaque port et le nombre total de ports utilisables.

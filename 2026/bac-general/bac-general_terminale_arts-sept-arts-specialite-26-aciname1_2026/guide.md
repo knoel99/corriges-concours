@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette épreuve de cinéma et audiovisuel dure 3 h 30. Le sujet compte cinq pages. L’usage de la calculatrice et du dictionnaire est interdit. Sur les 20 points, 10 reviennent à l’analyse d’un extrait de *La Féline* de Jacques Tourneur (1942), de 01:09:13 à 01:12:22, et 10 au sujet choisi pour la deuxième partie. Le sujet A demande une réécriture filmable et le sujet B un essai mobilisant l’ensemble du film, quatre documents et le questionnement « Transferts et circulations culturels ». Les trois démarches présentées ici sont des propositions possibles.
 
 On peut consacrer environ 1 h 35 à chaque partie et garder 20 minutes pour la relecture. Dans la première partie, le repérage des changements de lieu et de point de vue donne des appuis pour l’analyse. Pour le sujet A, préparer ensemble le geste qui modifie le dénouement et les moyens de le rendre perceptible. Pour le sujet B, consacrer quelques minutes à relier chaque document à une scène ou à un détail visuel qui en éprouve l’idée.
 
-Les trois photogrammes du document 3 sont lisibles à la page 4 du PDF local. La vidéo correspondant aux bornes de la première partie est absente du dépôt. Le plan d’analyse s’appuie sur les repères narratifs du dénouement. Le relevé des plans, des raccords et des sons demande l’extrait projeté.
+Les trois photogrammes de la page 4 appartiennent au dossier du sujet B. Le sujet écrit ne fournit ni leur minutage ni la vidéo projetée en première partie. Il faut donc distinguer les observations sur ces images de celles qui portent sur l’extrait.
 
 ## Première partie — Analyse
 
@@ -21,7 +23,7 @@ Les trois photogrammes du document 3 sont lisibles à la page 4 du PDF local. La
 
 #### Solution
 
-L’extrait dure 3 min 09 s. La consigne « de manière précise et argumentée » engage à choisir des observations que l’on peut rapporter à un effet, puis à les organiser. Le lieu constitue un premier appui sûr. La réécriture demandée dans la seconde partie identifie l’arrivée au zoo et, par la modification qu’elle prescrit, le sort d’Irena. Le contexte du film donne un second appui. Le zoo est aussi le lieu où Irena dessine la panthère et rencontre Oliver au début. La répétition d’un lieu invite à considérer les changements de position et de regard.
+L’extrait dure 3 min 09 s. La consigne « de manière précise et argumentée » engage à choisir des observations que l’on peut rapporter à un effet, puis à les organiser. Deux lieux structurent le passage. Dans l’immeuble, Oliver et Alice ne voient pas Irena qui s’éloigne. Au zoo, ils la retrouvent trop tard. Le zoo est aussi le lieu où Irena dessine la panthère et rencontre Oliver au début. La répétition d’un lieu invite à considérer les changements de position et de regard.
 
 **Rappel de cours.** Un plan, au montage, est un fragment de film compris entre deux transitions. Une séquence forme une unité narrative et peut réunir plusieurs plans ou plusieurs espaces. L’échelle de plan indique la place relative du sujet dans le cadre. Le cadrage et la disposition du décor orientent le regard vers un corps, un accessoire ou un espace qu’un personnage pourrait traverser. Un changement d’échelle est intéressant lorsque le détail isolé donne un poids nouveau à une action ou à une réaction.
 
@@ -41,15 +43,15 @@ L’extrait dure 3 min 09 s. La consigne « de manière précise et argumentée 
 
 On peut suivre ce que la fin fait successivement à l’espace, à la figure d’Irena et à ceux qui lui survivent. La comparaison avec l’ouverture intervient à l’intérieur de ce parcours pour expliquer la fonction du zoo.
 
-#### Partie I — Le retour au zoo et le franchissement de la grille
+#### Partie I — De l’escalier à la cage, se cacher puis s’exposer
 
 > [!INDICATION]
-> Replacez mentalement Irena et le félin de part et d’autre de la grille. Cherchez quel geste rend possible un changement de cette disposition.
+> Suivez les déplacements d’Irena dans l’escalier, puis devant la cage. Quel rôle le décor joue-t-il chaque fois dans ce que les personnages peuvent voir ?
 
 ##### Solution
 
-- **I.1 — La cage comme condition du regard.** Au début du film, l’enclos met Irena à distance de la panthère qu’elle observe et dessine. La reprise du même lieu convoque cette position initiale. Pour rendre la comparaison précise, examiner la place de la grille dans la profondeur du cadre au moment du retour et la position d’Irena par rapport à l’allée et à l’enclos.
-- **I.2 — L’espace rendu franchissable.** L’ouverture inverse le trajet possible du regard et du corps. Le félin peut traverser la séparation et gagner la rue. Le décor intervient donc dans la progression dramatique. Avec l’extrait, on peut identifier le moment où le film signale l’ouverture et déterminer à partir de quels indices le spectateur comprend le déplacement de l’animal.
+- **I.1 — Passer près d’Irena sans la voir.** Irena, blessée à l’épaule, descend l’escalier. Le feuillage la cache aux yeux d’Oliver et d’Alice qui montent. Elle suit Oliver des yeux. Le spectateur partage son regard et sait ce qui échappe à Oliver. Dans l’appartement, une voisine rappelle qu’il faut attendre la police avant de toucher aux objets. Le dialogue attire l’attention sur la lame brisée de Judd. Quand Oliver et Alice décident de chercher Irena, nous mesurons l’avance qu’elle a prise sur eux.
+- **I.2 — S’exposer au regard du fauve.** Au début du film, l’enclos met Irena à distance de la panthère qu’elle observe et dessine. Dans la brume nocturne, elle rejoint lentement la grille et l’ouvre avec la clé volée. Le fauve gronde et recule avant de bondir. Ce temps d’arrêt fait ressortir l’immobilité d’Irena devant la porte ouverte. Après s’être dérobée aux regards dans l’escalier, elle reste à découvert face à l’animal.
 - *Transition.* En rendant possible la rencontre d’Irena et du félin, la grille ouverte donne une forme concrète au rapprochement que le film a préparé.
 
 #### Partie II — Le rapprochement de la femme et du fauve
@@ -59,8 +61,8 @@ On peut suivre ce que la fin fait successivement à l’espace, à la figure d�
 
 ##### Solution
 
-- **II.1 — Du récit à l’image.** La légende d’Irena donne au félin une valeur de figure possible du personnage. Le dessin du début, où une épée traverse l’animal, donne corps à cette crainte. La canne à lame de Judd, puis sa mort après sa tentative d’embrasser Irena, font revenir le motif de la lame. Cette comparaison porte sur des scènes du film entier et sert à comprendre ce que le retour au zoo rappelle au spectateur.
-- **II.2 — Un rapprochement à interpréter.** Au dénouement, il y a un animal du zoo et une femme dont le destin se noue auprès de l’enclos. Le rapprochement autorise la lecture du fauve comme double d’Irena et donne aussi du poids à sa croyance en la métamorphose. Faire la part de ce que le film donne à voir, de ce que le récit rapporte et de ce que le rapprochement amène à supposer. Une affirmation sur la cause ou l’instant d’un événement demande un détail observable dans le passage.
+- **II.1 — Du récit à l’image.** La légende d’Irena donne au félin une valeur de figure possible du personnage. Le dessin du début, où une épée traverse l’animal, donne corps à cette crainte. Judd a embrassé Irena de force. Le médecin est mort dans la lutte qui a suivi, et Irena en est sortie blessée. La lame brisée, remarquée dans l’appartement, fait de la blessure à l’épaule un écho du dessin initial. Le baiser et le dessin éclairent ici les indices que l’extrait met en relation.
+- **II.2 — Deux morts rapprochées par le montage.** La panthère renverse Irena, puis franchit le mur du zoo. Le choc avec une voiture s’entend hors champ. L’animal à terre dans la rue et le corps sombre près de la cage se répondent par leur forme et leur immobilité. Le montage réunit ainsi la femme et le fauve que la fuite de l’animal venait de séparer.
 - *Transition.* Le sort d’Irena acquiert une autre signification lorsque le film déplace l’attention vers les personnages qui arrivent au zoo.
 
 #### Partie III — La reconnaissance après la mort
@@ -70,16 +72,16 @@ On peut suivre ce que la fin fait successivement à l’espace, à la figure d�
 
 ##### Solution
 
-- **III.1 — Un changement de position pour le spectateur.** Le retour au zoo suit d’abord le trajet d’Irena. L’arrivée d’Oliver et d’Alice conduit à considérer avec eux ce qui s’est joué. Cette arrivée transforme une action en scène de reconnaissance. Au visionnage, relever l’ordre dans lequel sont présentés les personnages qui regardent, l’objet de leur regard et la prise de parole. Cet ordre permet d’expliquer comment le montage oriente la compréhension du dénouement.
-- **III.2 — Une parole qui vient trop tard.** En reconnaissant qu’Irena disait vrai, Oliver relit les avertissements qu’elle avait formulés. Le fait qu’il lui accorde finalement crédit donne sa portée tragique à la scène. Le zoo de leur première rencontre devient le lieu de cette reconnaissance définitive. La paraphrase du dialogue suffit à l’argument. Une citation demande la formulation exacte de la version projetée.
+- **III.1 — Un changement de position pour le spectateur.** À l’arrivée d’Oliver et d’Alice, le spectateur connaît déjà le sort du fauve échappé. Oliver s’agenouille devant une masse sombre au pied de la cage. Dans l’escalier, Irena le regardait sans être vue. À présent, c’est lui qui la regarde et ne peut plus croiser son regard. Les contours indistincts du corps évoquent un félin, sans que le film montre une métamorphose.
+- **III.2 — Une parole qui vient trop tard.** Entre la décision de partir à la recherche d’Irena et le constat final, le dialogue s’interrompt. Le grondement du fauve et le bruit de l’accident permettent de suivre l’action à l’oreille. Quand Oliver reconnaît qu’Irena ne leur a jamais menti, sa voix tranche sur ce long intervalle sans paroles. Il lève le doute sur la sincérité d’Irena, tandis que l’image laisse sa métamorphose incertaine. Le fait qu’il lui accorde finalement crédit donne sa portée tragique à la scène. Le zoo de leur première rencontre devient le lieu de cette reconnaissance définitive. La paraphrase du dialogue suffit à l’argument. Une citation demande la formulation exacte de la version projetée.
 
 ### Références et exemples
 
 | Repère dans le film | Ce qu’il apporte à l’analyse | Emploi dans le plan |
 |---|---|---|
 | Le zoo au début de *La Féline* (Jacques Tourneur, 1942) | La cage permet l’observation de l’animal et la rencontre d’Irena avec Oliver. | I, puis III pour le retour au lieu de la rencontre. |
-| Le dessin du félin et l’épisode de Judd | L’épée du dessin et la lame de Judd relient deux moments du film. | II, en contextualisation. |
-| La cage ouverte et la venue d’Oliver et d’Alice au zoo | Les verbes d’action, puis l’évolution du regard d’Oliver, donnent les deux pôles du dénouement. | I et III. |
+| L’escalier, puis la découverte de la lame brisée dans l’appartement | Les directions opposées des personnages expliquent le retard d’Oliver et d’Alice. La blessure d’Irena rappelle le félin transpercé de son dessin. | I et II. |
+| La cage ouverte, la rue et le retour à l’enclos | Le choc entendu hors champ, la ressemblance des deux corps et la reprise de la parole relient la mort du fauve à la découverte d’Irena. | II et III. |
 
 ### Introduction et conclusion rédigées
 
@@ -88,7 +90,7 @@ On peut suivre ce que la fin fait successivement à l’espace, à la figure d�
 
 #### Solution
 
-**Introduction.** Dans *La Féline*, Irena vit à New York et redoute de se changer en panthère si elle cède au désir. Le zoo donne une forme concrète à cette crainte. Irena y observe et dessine un félin au début du film. Lorsqu’elle y revient à la fin, le même espace accueille sa mort. Comment le retour d’Irena au zoo transforme-t-il un lieu familier en lieu du dénouement tragique ? Ce retour condense le récit autour de trois événements, le franchissement d’une limite, la rencontre des deux figures et la reconnaissance tardive d’Oliver.
+**Introduction.** Dans *La Féline*, Irena vit à New York et redoute de se changer en panthère si elle cède au désir. Le zoo donne une forme concrète à cette crainte. Irena y observe et dessine un félin au début du film. Lorsqu’elle y revient à la fin, le même espace accueille sa mort. Comment le retour d’Irena au zoo transforme-t-il un lieu familier en lieu du dénouement tragique ? De l’escalier de l’immeuble à la cage du zoo, le film organise une rencontre manquée, un face-à-face avec le fauve et la reconnaissance tardive d’Oliver.
 
 **Conclusion.** Le dénouement donne un sens nouveau aux éléments de l’ouverture. Il transforme une cage qu’Irena pouvait regarder en frontière qu’elle choisit d’ouvrir. La fin rend définitif son destin et laisse au rapprochement entre la femme et le fauve sa puissance d’évocation.
 
@@ -128,7 +130,7 @@ Je veux que l’on entende distinctement deux événements. Un frottement orient
 
 #### Solution
 
-**Rappel de cours.** Un découpage fixe l’ordre des plans et les relations d’image et de son entre eux. Un plan d’ensemble situe les rapports entre le décor et les personnages. Un gros plan donne au détail une importance dramatique. Un son diégétique appartient à l’univers de l’histoire. Un son hors champ est entendu alors que sa source se trouve en dehors de l’image. Le déplacement d’un bruit dans le récit se prépare en indiquant quand il commence, où le spectateur cherche sa source et dans quel plan celle-ci devient éventuellement visible.
+**Rappel de cours.** Un découpage fixe l’ordre des plans et les relations d’image et de son entre eux. Un plan d’ensemble situe les rapports entre le décor et les personnages. Un gros plan donne au détail une importance dramatique. Un son diégétique appartient à l’univers de l’histoire. Un son hors champ provient d’une source invisible que l’on peut situer dans le prolongement de l’espace filmé. Au plan 5, on entend la voix d’Irena tout près du gardien, seul à l’image. Le déplacement d’un bruit dans le récit se prépare en indiquant quand il commence, où le spectateur cherche sa source et dans quel plan celle-ci devient éventuellement visible.
 
 Dans l’allée, la cage et le muret se trouvent entre l’entrée d’Irena, située à gauche, et la sortie de service, visible à droite. Le plan d’ensemble initial et sa reprise permettent au spectateur de retrouver ces repères après les plans rapprochés. Le fragment suivant dure environ 1 min 30 s. Les durées servent de repères aux interprètes et au montage.
 
@@ -157,7 +159,7 @@ L’essai répond à la question « Comment le film La Féline donne-t-il vie à
 ### Analyse du sujet
 
 > [!INDICATION]
-> Décrivez les trois photogrammes en observant où se trouvent les zones claires et sombres. Demandez-vous ensuite ce que le verbe « anime » pourrait désigner dans un plan et dans une suite de plans.
+> Décrivez les trois photogrammes en observant où se trouvent les zones claires et sombres. Demandez-vous ensuite comment comprendre « donne-t-il vie » à l’échelle d’un plan, puis d’une séquence.
 
 #### Solution
 
@@ -188,8 +190,8 @@ Partir d’une composition repérable permet de préciser les phénomènes visue
 
 ##### Solution
 
-- **I.1 — Dessiner un second espace.** Dans le premier photogramme, les bandes sombres sur la page dessinent comme une grille sur le félin traversé par une épée. Deux systèmes de lignes coexistent, le trait dessiné et l’ombre portée. La lecture du fauve comme figure à la fois captive et menacée part de cette superposition. Dans le deuxième photogramme, la silhouette sombre aux deux pointes s’inscrit sur le mur, tout près d’une figure féminine nettement reconnaissable. La proximité suffit pour faire envisager un double animal. La source exacte de la silhouette reste indéterminée dans cette image fixe.
-- **I.2 — Distribuer le visible.** Sur le troisième photogramme, deux visages apparaissent sur la gauche au-dessus d’un premier plan sombre tandis qu’un mur gradué reste visible. Le mur et sa graduation donnent une mesure de l’espace qui échappe en partie au regard au premier plan. Florence Gravas associe ces masses de noir au travail de Nicholas Musuraca et à l’influence de l’expressionnisme allemand. Dans un décor de bureau ou d’escalier, la lumière prolonge une esthétique expressive au cœur d’un cinéma de studio attentif aux lieux quotidiens. La référence de Gravas à *La Griffe du passé* (1947) donne un autre exemple de la circulation de ce savoir-faire entre genres.
+- **I.1 — Dessiner un second espace.** Dans le premier photogramme, les bandes sombres sur la page dessinent comme une grille sur le félin traversé par une épée. Deux systèmes de lignes coexistent, le trait dessiné et l’ombre portée. La lecture du fauve comme figure à la fois captive et menacée part de cette superposition. Dans le deuxième photogramme, la silhouette sombre aux deux pointes s’inscrit sur le mur, tout près d’Irena. L’image fixe laisse la source de l’ombre hors champ. Dans la scène du musée, on reconnaît la statue égyptienne à tête de chacal qui la projette. Le cadrage sépare l’ombre de la statue et la rapproche d’Irena, à qui le spectateur peut alors prêter un double animal.
+- **I.2 — Distribuer le visible.** Sur le troisième photogramme, à gauche, la table de dessin éclaire par en dessous les visages d’Alice et d’Oliver. L’espace sombre qui s’étend devant eux attire le regard vers l’endroit d’où pourrait surgir la menace. Le mur et sa graduation donnent une mesure de l’espace qui échappe en partie au regard au premier plan. Florence Gravas associe ces masses de noir au travail de Nicholas Musuraca et à l’influence de l’expressionnisme allemand. Dans un décor de bureau ou d’escalier, la lumière prolonge une esthétique expressive au cœur d’un cinéma de studio attentif aux lieux quotidiens. La référence de Gravas à *La Griffe du passé* (1947) donne un autre exemple de la circulation de ce savoir-faire entre genres.
 - *Transition.* Une ombre peut déjà susciter une hypothèse sur un photogramme. Le film éprouve cette hypothèse dans la durée, lorsque le son suggère une source et qu’un événement vient la déplacer.
 
 #### Partie II — Une menace animée par le son et le montage
@@ -211,7 +213,7 @@ Partir d’une composition repérable permet de préciser les phénomènes visue
 ##### Solution
 
 - **III.1 — Déplacer la légende.** Irena raconte dans un milieu urbain américain une légende de son village serbe. Nicole Brenez rapproche la guerre, le génocide, le folklore et le freudisme du côté du Vieux Continent, et associe Oliver et Alice au rêve américain de santé. La psychanalyse de Judd et le récit d’Irena donnent deux langages pour interpréter sa peur. Leur rencontre à New York situe le fantastique dans un espace moderne, aux prises avec ces héritages et leurs tensions. L’interprétation de Brenez donne une portée historique à ce conflit d’imaginaires.
-- **III.2 — Faire changer les signes de fonction.** Au bureau, l’équerre en T levée par Oliver prend une forme protectrice qui rappelle une croix. La peur fait passer un objet du dessin industriel dans le registre du rite. Dans le dénouement, la reconnaissance tardive d’Oliver modifie à son tour la valeur des paroles d’Irena. La circulation se lit à l’échelle de ces gestes précis. L’un transforme un instrument, l’autre donne un crédit nouveau à un récit longtemps reçu avec distance.
+- **III.2 — Faire changer les signes de fonction.** Revenir au mur gradué du troisième photogramme. Dans la suite de la scène, Oliver lève son té de dessinateur en invoquant Dieu. L’ombre projetée sur le mur dessine une croix. Par le jeu de la lumière, un instrument de mesure devient un signe de protection. Le geste d’Oliver complique ainsi l’opposition entre l’Amérique rationnelle et les croyances venues d’Europe. Dans le dénouement, la reconnaissance tardive d’Oliver modifie à son tour la valeur des paroles d’Irena. La circulation se lit à l’échelle de ces gestes précis. L’un transforme un instrument, l’autre donne un crédit nouveau à un récit longtemps reçu avec distance.
 
 ### Références et exemples
 
@@ -221,7 +223,7 @@ Partir d’une composition repérable permet de préciser les phénomènes visue
 | Document 2 — Florence Gravas, « Less is more : traces, indices, suggestion », *Cahier des Ailes du désir*, 2026 | Le noir intense de Musuraca relève d’un travail photographique dont Gravas suit les liens avec l’expressionnisme allemand et le film noir. | I.2. |
 | Document 3 — Jacques Tourneur, *La Féline*, 1942, photogrammes 1 à 3 | Les trois compositions montrent les effets d’une grille d’ombres sur une surface, d’une silhouette adjacente à un corps et d’un premier plan obscur. | I.1 et I.2. |
 | Document 4 — Nicole Brenez, *De la figure en général et du corps en particulier : l’invention figurative au cinéma*, De Boeck, 1998 | La lecture des deux imaginaires situe la légende et la peur dans un récit de déplacement culturel. | III.1. |
-| L’équerre au bureau et le retour au zoo dans *La Féline* | Un signe professionnel reçoit un usage protecteur. Le regard d’Oliver sur Irena change. | III.2. |
+| L’ombre du té de dessinateur au bureau et le retour au zoo dans *La Féline* | Un signe professionnel reçoit un usage protecteur. Le regard d’Oliver sur Irena change. | III.2. |
 
 ### Introduction et conclusion rédigées
 

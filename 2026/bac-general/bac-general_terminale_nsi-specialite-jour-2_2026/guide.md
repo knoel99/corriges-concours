@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2026 dure **3 h 30**, sans calculatrice. Les **37 questions** sont réparties en trois exercices indépendants, tous obligatoires.
@@ -257,7 +259,7 @@ Une inversion est une paire de positions prise dans l’ordre de lecture, avec u
 
 #### Solution
 
-Les valeurs 1 à 13 sont dans l’ordre et inférieures à toutes les valeurs qui les suivent. Les inversions sont donc les couples de valeurs **$(16,15)$, $(16,14)$ et $(15,14)$**.
+Les valeurs 1 à 13 sont dans l’ordre et inférieures à toutes les valeurs qui les suivent. Les trois inversions sont donc les couples d’indices **$(13,14)$, $(13,15)$ et $(14,15)$**. Les couples de valeurs correspondants sont respectivement `(16, 15)`, `(16, 14)` et `(15, 14)`.
 
 La tuile vide passe de la colonne d’indice 1 à celle d’indice 3 dans la dernière ligne. On additionne les trois inversions et les deux pas horizontaux.
 
@@ -308,7 +310,7 @@ Les deux tests distinguent maintenant une liste ordonnée, de résultat 0, et ce
 
 #### Solution
 
-La double boucle visite toutes les cases. Lorsque `grille[i][j]` vaut `n * n`, on a trouvé le vide. Pour atteindre le coin inférieur droit, la ligne doit passer de `i` à `n - 1` et la colonne de `j` à `n - 1`. Les deux écarts sont positifs ou nuls. On peut retourner leur somme dès que la tuile vide est repérée, puisqu’elle est unique.
+La double boucle parcourt la grille ligne par ligne jusqu’à la tuile vide. Lorsque `grille[i][j]` vaut `n * n`, on a trouvé le vide. Pour atteindre le coin inférieur droit, la ligne doit passer de `i` à `n - 1` et la colonne de `j` à `n - 1`. Les deux écarts sont positifs ou nuls. On peut retourner leur somme dès que la tuile vide est repérée, puisqu’elle est unique.
 
 ```python
 def distance_tuile_vide(grille, n):
@@ -432,6 +434,8 @@ Les passagers concernés sont 4, 15 et 38. La requête renvoie **3**.
 > Choisir la colonne de la ville d’arrivée. Pour la date de départ, prendre un intervalle allant du début de la journée au début du lendemain. Terminer par le tri.
 
 #### Solution
+
+La colonne `heure` indique le départ et la base ne fournit aucun horaire d’arrivée. On suppose donc que chaque trajet se termine le jour de son départ.
 
 On impose la destination Nancy et on filtre la colonne `heure` du 19 juin à minuit inclus au 20 juin à minuit exclu. Ce choix inclut un départ le 19 à `00:00:00`. `ORDER BY heure ASC` classe le résultat de l’heure la plus matinale à la plus tardive sur cette journée.
 

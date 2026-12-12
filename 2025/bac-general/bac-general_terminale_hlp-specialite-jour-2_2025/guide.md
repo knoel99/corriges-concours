@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 18 juin 2025 (25-HLPJ2ME1) dure quatre heures. La calculatrice et le dictionnaire sont interdits. Les deux parties sont obligatoires et valent chacune dix points. Chacune est rédigée sur une copie distincte. Le document est un poème de Wisława Szymborska, « Je ne sais quelles gens », traduit du polonais par Piotr Kaminski et donné sous la référence *Vue avec grain de sable* (1996).

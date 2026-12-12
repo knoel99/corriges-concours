@@ -4,9 +4,11 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de français du diplôme national du brevet, **série professionnelle**, session 2026 (code 26PROFRQGCME1) : durée **1 h 10**, coefficient **2**, note sur **50 points**, dictionnaire et calculatrice interdits. Toutes les réponses doivent être rédigées, et la maîtrise de la langue est évaluée sur l'ensemble de l'épreuve.
+Épreuve de français du diplôme national du brevet, **série professionnelle**, session 2026 (code 26PROFRQGCME1) : durée **1 h 10**, coefficient **2**, note sur **50 points**, dictionnaire et calculatrice interdits. La maîtrise de la langue est évaluée sur l'ensemble de l'épreuve.
 
 **Documents** :
 
@@ -15,23 +17,21 @@
 
 **Découpage et notions mobilisées** :
 
-- **Partie I — Compréhension et compétences d'interprétation (32 points, Q1 à Q6)** : résumer une expérience vécue (Q1) ; relever des caractéristiques physiques dans un texte (Q2a) ; justifier un jugement par trois extraits (Q2b) ; décrire des étapes en citant au moins quatre éléments (Q3) ; expliquer le sens d'une phrase et nommer une figure de style (Q4) ; argumenter sur l'ensemble du texte (Q5) ; confronter un texte et une image (Q6). Notions : citation avec numéro de ligne et analyse, comparaison, personnification, champ lexical, méthode de lecture texte/image ;
-- **Partie II — Grammaire et compétences linguistiques (18 points, Q7 à Q10)** : formation d'un adverbe en *-ment* (Q7a), nature d'un mot (Q7b), justification d'une terminaison de pronom possessif (Q8), fonction dans une construction impersonnelle (Q9), réécriture par changement de personne (Q10a) puis de temps (Q10b).
+- **Partie I — Compréhension et compétences d'interprétation (32 points, Q1 à Q6)** : résumer une expérience vécue (Q1) ; relever des caractéristiques physiques dans un texte (Q2a) ; justifier un jugement par trois extraits (Q2b) ; décrire des étapes en s’appuyant sur au moins quatre éléments précis (Q3) ; expliquer le sens d'une phrase et nommer une figure de style (Q4) ; argumenter sur l'ensemble du texte (Q5) ; confronter un texte et une image (Q6). Notions : citation avec numéro de ligne et analyse, comparaison, personnification, champ lexical, méthode de lecture texte/image ;
+- **Partie II — Grammaire et compétences linguistiques (18 points, Q7 à Q10)** : formation d'un adverbe en *-ment* (Q7a), nature d'un mot (Q7b), accord d'un participe passé (Q8), fonction d'un groupe nominal introduit par une préposition (Q9), réécriture par changement de personne (Q10a) puis de temps (Q10b).
 
-**Difficulté et gestion du temps** : 1 h 10 pour 10 questions et 50 points, soit environ 7 minutes par question. Les questions de grammaire (Q7, Q8, Q9) sont courtes et sûres ; Q2a et Q4b rapportent vite des points ; Q3, Q5 et Q6 demandent des réponses rédigées et argumentées, qu'il faut construire avec des citations. **Questions abordables à ne pas manquer** : Q1, Q2a, Q4b, Q7, Q8, Q9, Q10a. Attention : la maîtrise de la langue est évaluée dans toutes les réponses.
-
-**Limite de la source** : la gravure (document B) n'est pas lisible dans l'extraction textuelle du sujet. Pour la Q6, on applique la méthode d'analyse texte/image et on s'appuie sur la légende (journal, date) et sur le texte, sans inventer de contenu d'image.
+**Difficulté et gestion du temps** : 1 h 10 pour 10 questions et 50 points, soit environ 7 minutes par question. Les questions de grammaire (Q7, Q8, Q9) sont courtes et sûres ; Q2a et Q4b rapportent vite des points ; Q3, Q5 et Q6 demandent des réponses rédigées et argumentées, à appuyer sur des éléments précis du texte et, pour la Q6, de l'image. **Questions abordables à ne pas manquer** : Q1, Q2a, Q4b, Q7, Q8, Q9, Q10a. Attention : la maîtrise de la langue est évaluée dans toutes les réponses.
 
 ## Partie I — Compréhension et compétences d'interprétation (32 points)
 
-Cette partie se lit en deux temps : les lignes 1 à 14 présentent ce que la narratrice sait des pieuvres, les lignes 15 à 40 racontent ce qu'elle vit. **Rappel de cours** : dans un récit à la première personne, le narrateur est aussi un personnage (« je ») ; on analyse ce qu'il sait, ce qu'il voit, ce qu'il ressent et ce qu'il fait. Pour répondre à une question de compréhension, on **cite le texte mot à mot, entre guillemets, avec le numéro de ligne**, puis on **explique** la citation : une citation sans commentaire ne rapporte pas tous les points. Une **comparaison** est un rapprochement de deux éléments introduite par un mot-outil (« comme », « tel », « à la façon de ») ; une **personnification** prête des qualités humaines à un animal ou un objet.
+Cette partie se lit en deux temps : les lignes 1 à 14 présentent ce que la narratrice sait des pieuvres, les lignes 15 à 40 racontent ce qu'elle vit. **Rappel de cours** : dans un récit à la première personne, le narrateur est aussi un personnage (« je ») ; on analyse ce qu'il sait, ce qu'il voit, ce qu'il ressent et ce qu'il fait. Quand on vous demande de justifier une réponse par des extraits, **citez le texte mot à mot, entre guillemets**, puis **expliquez** ce que montre chaque passage. Une **comparaison** rapproche deux éléments à l'aide d'un mot ou d'une expression (« comme », « tel », « à la façon de »). Une **personnification** prête des qualités humaines à un animal ou à un objet.
 
 ### Q1
 > [!INDICATION]
 > Une seule phrase suffit : qui fait quoi, où, quand ?
 
 > [!INDICATION]
-> Le texte ne raconte pas toute une vie : une seule expérience, vécue pendant un stage de plongée. Cherchez l'action principale du récit (la rencontre avec l'animal) et le lieu.
+> Relisez la première phrase du troisième paragraphe, puis repérez ce qui arrive à la narratrice à la fin de sa plongée.
 
 #### Solution
 Le texte raconte une **expérience de plongée sous-marine vécue par la narratrice** : à dix-huit ans, pendant un stage « au large de Marseille » (l. 15-16), alors qu'elle termine sa plongée, elle fait la rencontre d'une pieuvre ; elle la caresse, la laisse se poser contre elle, la baptise « Ignacio » (l. 37), puis la voit repartir vers le fond (l. 39-40).
@@ -44,7 +44,7 @@ Le texte raconte une **expérience de plongée sous-marine vécue par la narratr
 > a) « Caractéristiques physiques » = ce que le corps de l'animal possède. Relisez les lignes 1 à 14 en ne gardant que ce qui décrit le corps de la pieuvre.
 
 > [!INDICATION]
-> b) La narratrice trouve-t-elle ces animaux étonnants ? Cherchez trois extraits qui le prouvent (des anecdotes commencent souvent par « on a vu », « des poulpes éteignaient »…).
+> b) Relisez les anecdotes des lignes 3 à 8. Repérez trois comportements et demandez-vous en quoi chacun peut étonner la narratrice.
 
 #### Solution
 a) Trois caractéristiques physiques des pieuvres (lignes 1 à 14) :
@@ -57,7 +57,7 @@ b) **Oui**, selon la narratrice, les pieuvres et les poulpes sont des animaux su
 
 1. « elles changent de couleur dans leur sommeil, preuve de leur émotivité et de leur faculté à rêver » (l. 3-4) : la narratrice leur prête même une vie intérieure ;
 2. « En Indonésie, on a vu des poulpes faire du surf sur des pentes sableuses, chevauchant une moitié de noix de coco » (l. 4-5) : un comportement ludique et inattendu ;
-3. « des poulpes éteignaient la lumière du laboratoire en envoyant, depuis leur aquarium, de puissants jets d'eau sur les ampoules » (l. 6-7) : une intelligence pratique, puisqu'ils « causèrent tant de courts-circuits » (l. 7-8).
+3. « des poulpes éteignaient la lumière du laboratoire en envoyant, depuis leur aquarium, de puissants jets d'eau sur les ampoules » (l. 6-7). La précision des jets, qui atteignent les ampoules depuis l'aquarium, suggère une intelligence pratique.
 
 > [!PIEGE]
 > En a), ne citez pas des comportements (surf, jets d'eau) : la question demande des caractéristiques **physiques** (cœurs, sang, cerveau). En b), pensez à **expliquer** chaque extrait : ce qui rend l'animal surprenant doit apparaître dans votre commentaire.
@@ -67,100 +67,96 @@ b) **Oui**, selon la narratrice, les pieuvres et les poulpes sont des animaux su
 > Relisez les lignes 15 à 40 en suivant le regard de la narratrice : que voit-elle, que fait-elle, que fait la pieuvre, du début à la fin ?
 
 > [!INDICATION]
-> Le récit avance par étapes : l'approche, le contact, l'étreinte, la séparation, le départ. Citez au moins quatre moments précis, avec les numéros de ligne.
+> Repérez les verbes qui marquent un changement dans la scène. Retenez au moins quatre détails précis pour raconter les étapes dans l'ordre.
 
 #### Solution
 Les étapes de la rencontre (lignes 15 à 40) :
 
 1. **La fin de la plongée** : elle dérive « juste sous la surface […] le long d'une paroi rocheuse » (l. 20-21) ;
 2. **L'apparition** : « Il y eut comme un mouvement dans un trou, une ombre qui se déplaçait dans sa cachette » (l. 21-22) ; elle s'approche, et « un bras couvert de ventouses s'est déroulé juste devant mon masque » (l. 23), « on aurait dit qu'il me faisait signe » (l. 24) ; puis « une pieuvre minuscule, pas plus grande qu'une main, a surgi devant mes yeux » (l. 25-26) ;
-3. **Le contact** : elle l'« effleurée, du bout des doigts », puis la caresse « franchement, grattant sa tête comme celle d'un petit chat » (l. 26-28) ;
+3. **Le contact** : la narratrice effleure la pieuvre « du bout des doigts », puis la caresse « franchement, grattant sa tête comme celle d'un petit chat » (l. 26-28) ;
 4. **L'étreinte** : la pieuvre « a exploré ma combinaison de ses ventouses, avant de se poser, ramassée sur elle-même, au milieu de ma poitrine » (l. 29-30) ; toutes deux restent immobiles, « nos quatre cœurs battant à l'unisson » (l. 32) ;
-5. **La séparation** : sa bouteille « presque vide », elle « a détaché ses ventouses, les unes après les autres » (l. 32-33) ; « la séparation ne fut pas facile, ni pour elle, ni pour moi » (l. 34) ;
-6. **Le départ** : la pieuvre « finit par lâcher prise » et « se déploie à la façon d'une étoile, ou d'un parachute, passant du brun foncé au blanc le plus pâle » (l. 34-36) ; la narratrice la baptise : « je te baptise Ignacio » (l. 37) ; enfin elle « replia ses bras sous elle, enfla […] puis se propulsa vers le fond et disparut dans le bleu » (l. 39-40).
+5. **La séparation** — Comme sa bouteille est « presque vide », la narratrice détache les ventouses « les unes après les autres » (l. 32-34). Toutes deux ont du mal à se quitter (« La séparation ne fut pas facile, ni pour elle, ni pour moi », l. 34).
+6. **Le départ** — La pieuvre « finit par lâcher prise, avant de se déployer à la façon d'une étoile, ou d'un parachute, passant du brun foncé au blanc le plus pâle » (l. 34-36). La narratrice lui donne un nom (« je te baptise Ignacio », l. 37). Après avoir frôlé le masque de la plongeuse, la pieuvre se propulse « vers le fond » et disparaît « dans le bleu » (l. 37-40).
 
 > [!METHODE]
-> Pour décrire des étapes : suivre l'ordre du texte, nommer chaque étape en une phrase et la justifier par une citation avec numéro de ligne. La question demande **au moins quatre éléments précis** : comptez vos citations.
+> Suivez l'ordre du texte et appuyez-vous sur **au moins quatre éléments précis**. Vous pouvez les citer ou les reformuler fidèlement.
 
 ### Q4
 > [!INDICATION]
-> a) Que se passe-t-il concrètement dans cette phrase ? La pieuvre était accrochée à la plongeuse : que fait-elle ensuite, avec ses bras et avec sa couleur ?
+> a) Que retenaient les ventouses de la pieuvre ? Quelle forme prend l'animal lorsqu'il se déploie ?
 
 > [!INDICATION]
-> b) « À la façon de » est un mot-outil de quelle figure de style ? Cherchez-le dans la phrase.
+> b) Quels éléments sont rapprochés par l'expression « à la façon de » ? Quel nom donne-t-on à cette figure de style ?
 
 #### Solution
-a) La pieuvre, après s'être accrochée à la plongeuse par ses ventouses, accepte de se détacher et déploie tous ses bras en s'ouvrant largement — comme une étoile ou un parachute qui s'ouvre — tout en changeant de couleur, « passant du brun foncé au blanc le plus pâle » (l. 35-36). C'est un geste gracieux, presque cérémonieux, qui accompagne la séparation.
+a) La pieuvre finit par se détacher de la plongeuse à laquelle elle s'agrippait par ses ventouses. Elle étend alors ses bras dans toutes les directions. Sa silhouette rappelle les branches d'une étoile ou la toile d'un parachute ouvert.
 
-b) C'est une **comparaison**, introduite par « à la façon de » : le déploiement des bras de la pieuvre est comparé à l'ouverture d'une étoile, puis d'un parachute.
+b) La figure de style est une **comparaison**. L'expression « à la façon de » rapproche la pieuvre qui se déploie d'une étoile ou d'un parachute.
 
 > [!PIEGE]
-> Ne pas répondre « métaphore » : la présence de « à la façon de » fait de la figure une **comparaison**. Ne pas oublier, dans le sens de la phrase, le changement de couleur (l. 35-36).
+> L'expression « à la façon de » permet de distinguer ici la **comparaison** de la métaphore. Pour le sens de la phrase, arrêtez-vous au mot « parachute », comme dans la citation de la question.
 
 ### Q5
 > [!INDICATION]
 > Relisez d'abord les connaissances scientifiques du début du texte (l. 1-14), puis cherchez dans le récit de la rencontre (l. 15-40) celles qui se retrouvent concrètement.
 
 > [!INDICATION]
-> Pensez aux ventouses, au changement de couleur, aux yeux, aux cœurs. L'expression « nos quatre cœurs » est un indice fort : combien de cœurs la pieuvre a-t-elle d'après le début du texte, et combien en a la narratrice ?
+> Comparez les lignes 3 et 35-36. Dans quelles circonstances le phénomène se produit-il chaque fois ? Demandez-vous aussi ce que la narratrice peut vérifier par elle-même et ce qu'elle imagine.
 
 #### Solution
-**Oui**, la rencontre confirme largement les connaissances scientifiques de la narratrice (l. 1-14) :
+**Oui, en partie.** La rencontre permet à la narratrice de vérifier certaines de ses connaissances et en rappelle d'autres.
 
-- **les ventouses** : « un bras couvert de ventouses » (l. 23), « a exploré ma combinaison de ses ventouses » (l. 29-30) ;
-- **le changement de couleur** : « passant du brun foncé au blanc le plus pâle » (l. 35-36), comme celles qui « changent de couleur » (l. 3) ;
-- **la sensibilité** : « le signe des êtres sensibles » (l. 1-2) se vérifie dans « Ses yeux étaient doux et profonds » (l. 28), dans le fait qu'elle « semblait apprécier » les caresses (l. 27) et dans ses « yeux mélancoliques […] plongés dans les miens » (l. 36-37) ;
-- **les trois cœurs** : « nos quatre cœurs battant à l'unisson » (l. 32) — trois pour la pieuvre, un pour la narratrice — confirment que « les pieuvres ont trois cœurs » (l. 1).
+- **Le changement de couleur.** Au début, certains affirment que les pieuvres « changent de couleur dans leur sommeil » (l. 3). La narratrice voit la sienne passer « du brun foncé au blanc le plus pâle » (l. 35-36). Elle constate donc que la pieuvre peut changer de couleur, mais elle ne l'observe pas pendant son sommeil.
+- **La sensibilité.** La narratrice voit dans les trois cœurs des pieuvres « le signe des êtres sensibles » (l. 1-2). La pieuvre « semblait apprécier » les caresses (l. 27) et la narratrice lui trouve des « yeux mélancoliques » (l. 36). Ces indices renforcent son impression, mais le verbe « semblait » montre qu'elle interprète les réactions de l'animal.
+- **Les trois cœurs.** L'expression « nos quatre cœurs battant à l'unisson » (l. 32) rappelle les trois cœurs de la pieuvre (l. 1) auxquels s'ajoute celui de la plongeuse. Elle traduit leur complicité. La narratrice n'a pas pu compter les cœurs de la pieuvre ni vérifier que son sang est bleu (l. 2).
 
 La rencontre ajoute cependant une dimension affective : la narratrice baptise l'animal du prénom du pêcheur qui lui a transmis sa passion, « Ignacio » (l. 17 et l. 37).
 
 > [!METHODE]
-> Pour une question « cela confirme-t-il ? », mener l'enquête : lister les connaissances du début, chercher chacune dans le récit avec une citation et un numéro de ligne, puis conclure nettement (oui/non) en nuançant éventuellement.
+> Pour savoir si une rencontre confirme une connaissance, rapprochez un passage du début d'une observation faite pendant la plongée. Distinguez ce que la narratrice voit de ce qu'elle en déduit.
 
 ### Q6
 > [!INDICATION]
-> Commencez par le point commun entre le texte et l'image : quel animal, quel monde, quelle époque ? La légende donne un journal et une date (1902).
+> Observez la scène et lisez la légende imprimée au bas de la gravure. À quel passage du texte cette scène vous fait-elle penser ?
 
 > [!INDICATION]
-> Formulez trois arguments ; chacun doit s'appuyer sur le texte (citation) et dire ce que l'image montrerait du même thème (la mer, la pieuvre, la peur ou la fascination).
+> Comparez le lieu de la rencontre, la taille de l'animal et la façon dont il touche la personne. Quelle impression se dégage de chaque document ?
 
 #### Solution
-**Méthode** : chercher d'abord le thème et le contexte communs aux deux documents, puis relever dans l'image ce qui fait écho au texte ; chaque argument s'appuie sur le texte ET sur l'image.
+**Oui, la gravure pourrait illustrer les « pieuvres-épouvante »** évoquées au début du texte (l. 10). En revanche, elle donnerait une fausse idée de la rencontre vécue par la narratrice.
 
-**Oui**, cette gravure pourrait illustrer le texte, pour trois raisons :
-
-1. **Le thème de la mer et de la pieuvre** : tout le texte est consacré à une rencontre avec une pieuvre (l. 15-40) ; une gravure de presse publiée en 1902 dans ce contexte a pour sujet l'animal marin et la fascination qu'il exerce sur les hommes ;
-2. **Le versant « pieuvre-épouvante »** : le texte oppose « les pieuvres-épouvante » aux « poulpes rigolos » (l. 10-11) ; la presse illustrée de 1902 cultivait volontiers l'image d'un poulpe géant et inquiétant, qui illustrerait ce versant du texte ;
-3. **La curiosité scientifique pour les profondeurs** : le texte mêle faits scientifiques (« trois cœurs », « sang bleu », l. 1-2) et émerveillement ; la grande presse de 1902 vulgarisait justement auprès du grand public les « bêtes » des profondeurs.
-
-**Limite** : la gravure n'étant pas lisible dans l'extraction textuelle du sujet, on ne décrit aucun détail de l'image ; seuls les arguments déductibles de la légende (journal, date) et du texte sont proposés.
+1. **Le cadre.** Dans les deux documents, une personne en plongée rencontre une pieuvre. Le scaphandrier se tient au fond de la mer, près d'une ancre, tandis que la narratrice dérive « juste sous la surface » (l. 20).
+2. **La taille de la pieuvre.** Sur la gravure, les bras de la pieuvre dépassent largement la tête du scaphandrier. La narratrice, elle, rencontre « une pieuvre minuscule, pas plus grande qu'une main » (l. 25).
+3. **Le contact.** Les bras de la pieuvre s'enroulent autour d'un bras et d'une jambe du scaphandrier. La légende « Un scaphandrier attaqué par une pieuvre » souligne le danger. La narratrice, elle, interprète le frôlement de son masque comme un geste de tendresse (« c'était presque un baiser », l. 37-38).
 
 > [!PIEGE]
-> Ne jamais inventer le contenu d'une image non lisible : on s'appuie sur la légende et sur le texte. Chaque argument doit citer le texte ; un argument qui ne parlerait que de l'image (ou que du texte) ne rapporte pas tous les points.
+> La date de publication ne suffit pas pour décrire la scène. Justifiez votre avis en rapprochant trois détails visibles de passages précis du texte.
 
 #### Compléments de cours — Partie I : lire un récit et confronter des documents
 
-**Citer et analyser.** Une citation se donne mot à mot, entre guillemets, avec son numéro de ligne, et elle est toujours suivie d'une explication de ce qu'elle montre ou de l'effet produit. Exemple : « nos quatre cœurs battant à l'unisson » (l. 32) montre le moment d'accord parfait entre la narratrice et l'animal.
+**Citer et analyser.** Reproduisez l'extrait mot à mot entre guillemets et indiquez le numéro de ligne pour le situer. Si vous justifiez une interprétation, expliquez ce que montre la citation. Ainsi, « nos quatre cœurs battant à l'unisson » (l. 32) évoque l'accord parfait entre la narratrice et l'animal.
 
-**Les figures de style usuelles au brevet.**
+**Les figures de style et les champs lexicaux.**
 
 - **comparaison** : rapprochement de deux éléments avec un mot-outil (« comme », « tel », « à la façon de ») — « se déployer à la façon d'une étoile » (Q4) ;
 - **métaphore** : comparaison sans mot-outil ;
-- **personnification** : on prête des qualités humaines à un animal ou un objet — la pieuvre « faisait signe » (l. 24), elle « semblait apprécier » (l. 27), elle « se propulsa vers le fond et disparut » comme un être qui prend congé (l. 40) ;
-- **champ lexical** : ensemble de mots d'un même domaine — ici la mer et le corps : « ventouses », « houle », « bouteille d'air comprimé », « cœurs », « yeux », « masque », « détendeur » ;
-- **anaphore** : répétition d'un même mot en début de phrase ou de vers.
+- **personnification** — La narratrice prête au bras de la pieuvre un geste humain de salutation (« on aurait dit qu'il me faisait signe », l. 24).
+- **anaphore** — Répétition d'un mot ou d'un groupe de mots au début de plusieurs phrases ou vers successifs.
 
-**Le récit à la première personne.** Le narrateur est le personnage (« je ») : on repère ce qu'il sait (l. 1-14), ce qu'il voit (l. 21-26), ce qu'il ressent (l. 28, l. 32, l. 34) et ce qu'il fait (l. 26-28, l. 32-33, l. 37). Les temps du passé (passé simple, imparfait) racontent ; les paroles rapportées (« je te baptise Ignacio ») donnent de la force à la scène.
+Un **champ lexical** regroupe les mots d'un même domaine. Ici, « masque », « bouteille d'air comprimé » et « détendeur » appartiennent au champ lexical de la plongée.
 
-**Texte et image.** On cherche d'abord le thème et le contexte communs (ici la mer, la pieuvre, l'année 1902 pour l'image), puis on confronte : qu'est-ce que l'image montre que le texte dit, ou inversement ? Chaque argument doit s'appuyer sur les deux documents, en citant le texte.
+**Le récit à la première personne.** Le narrateur est le personnage (« je ») : on repère ce qu'il sait (l. 1-14), ce qu'il voit (l. 21-26), ce qu'il ressent (l. 28, l. 32, l. 34) et ce qu'il fait (l. 26-28, l. 32-33, l. 37). La narratrice emploie le passé simple, l'imparfait et le passé composé pour raconter la rencontre ; les paroles rapportées (« je te baptise Ignacio ») donnent de la force à la scène.
+
+**Texte et image.** Repérez le thème commun, puis cherchez aussi les différences. Une image peut illustrer un passage du texte tout en donnant une impression très différente de celle du récit dans son ensemble.
 
 ## Partie II — Grammaire et compétences linguistiques (18 points)
 
-**Rappel de cours** : l'adverbe en *-ment* se forme sur la forme féminine de l'adjectif qualificatif, suivie de *-ment*. Les pronoms possessifs (« le mien », « la mienne », « les miens », « les miennes ») remplacent un nom précédé d'un possessif et s'accordent avec ce nom. Dans une construction impersonnelle (« il y a », « il y eut », « il neige »), « il » est le sujet apparent et le groupe nominal qui suit le verbe est le sujet réel. Pour réécrire un passage en changeant de personne ou de temps, on repère toutes les formes concernées et on les modifie une à une.
+**Rappel de cours** — Beaucoup d'adverbes en *-ment* se forment sur le féminin de l'adjectif. Pour justifier un accord, on cherche le mot ou le groupe qui le commande. Pour déterminer la fonction d'un groupe, on observe ce qu'il précise et on essaie de le déplacer ou de le supprimer. Pour réécrire un passage en changeant de personne ou de temps, on repère toutes les formes concernées et on les modifie une à une.
 
 ### Q7
 > [!INDICATION]
-> a) « franchement » ressemble à un adjectif suivi de quelque chose : lequel ? À quelle forme (masculin ou féminin) faut-il prendre l'adjectif pour former l'adverbe en -ment ?
+> a) Quel adjectif reconnaissez-vous dans « franchement » ? À quelle forme (masculin ou féminin) apparaît-il devant le suffixe ?
 
 > [!INDICATION]
 > b) « franchement » décrit-il un nom, un verbe, une manière d'agir ? Quelle est la classe des mots en -ment formés sur un adjectif ?
@@ -171,37 +167,37 @@ a) « franchement » (l. 27) est construit à partir de l'adjectif qualificatif 
 b) C'est un **adverbe** (adverbe de manière).
 
 > [!METHODE]
-> Règle générale : adverbe en -ment = forme féminine de l'adjectif + -ment (« franc → franche → franchement » ; « lent → lente → lentement » ; « heureux → heureuse → heureusement »).
+> Pour former de nombreux adverbes en *-ment*, on part du féminin de l'adjectif (« franc → franche → franchement », « lent → lente → lentement », « heureux → heureuse → heureusement »).
 
 ### Q8
 > [!INDICATION]
-> « miens » remplace quel nom dans la phrase ? De quelle personne est le pronom possessif correspondant, et à quel genre et quel nombre est-il employé ?
+> De quel verbe vient « plongés » ? Repérez la forme du verbe « être » qui le précède.
 
 > [!INDICATION]
-> La terminaison « -iens » : le mot « miens » est accordé avec quel nom ? Quels sont le genre et le nombre de ce nom ?
+> Quel est le sujet de « étaient » ? Cherchez le nom principal de ce groupe et précisez son genre et son nombre.
 
 #### Solution
-Dans « Ses yeux mélancoliques étaient toujours plongés dans les miens » (l. 36-37), « **miens** » est le **pronom possessif de la 1re personne du singulier**, employé au **masculin pluriel**. Sa terminaison « **-iens** » s'explique par l'accord en genre et en nombre avec le nom qu'il remplace, « yeux » (« les miens » = « mes yeux », nom masculin pluriel) : d'où « miens », et non « mien » (masculin singulier) ni « miennes » (féminin pluriel).
+Dans « Ses yeux mélancoliques étaient toujours plongés dans les miens » (l. 36-37), **« plongés »** est le participe passé du verbe « plonger ». Employé avec « être » (« étaient »), il s'accorde en genre et en nombre avec le sujet « Ses yeux mélancoliques ». Le nom « yeux » est **masculin pluriel**. On ajoute donc un **-s** à « plongé », ce qui donne la terminaison **-és**.
 
 > [!PIEGE]
-> Le pronom possessif s'accorde toujours avec le nom qu'il remplace : « mes yeux » → « les miens » (masculin pluriel), mais « mes mains » → « les miennes » (féminin pluriel). Ne pas confondre avec l'adjectif possessif « mes », invariable devant un nom.
+> Le mot « toujours » s'intercale entre « étaient » et « plongés ». Pour vérifier l'accord, mettez le sujet au singulier. On obtient « Son œil mélancolique était toujours plongé dans le mien ».
 
 ### Q9
 > [!INDICATION]
-> « Il y eut… » : « il » est-il ici un personnage ? Le verbe est-il conjugué à une personne déterminée ? Cherchez le véritable sujet de la phrase.
+> Relisez la phrase en vous arrêtant après « mouvement ». Quelle information manque-t-il alors ?
 
 > [!INDICATION]
-> « il y eut » est une tournure impersonnelle : quel groupe nominal, placé après le verbe, fait réellement l'action d'« y avoir » ?
+> Placez « dans un trou » au début de la phrase. À quelle question ce groupe répond-il ?
 
 #### Solution
-Dans « Il y eut comme un mouvement dans un trou » (l. 21-22), le groupe nominal souligné est le **sujet réel du verbe « y eut »** : « il » est le **sujet apparent** (impersonnel) de cette construction impersonnelle. La préposition « comme » adoucit l'affirmation en introduisant une comparaison.
+Dans « Il y eut comme un mouvement dans un trou » (l. 21-22), le groupe **« dans un trou »** est un **complément circonstanciel de lieu**. Il indique où la narratrice a perçu le mouvement.
 
 > [!METHODE]
-> Pour trouver la fonction d'un groupe nominal, se demander qui fait l'action (sujet) ou qui la subit (complément). Ici, c'est le mouvement qui « a lieu » : le mouvement est donc le sujet réel.
+> Vérifiez que le groupe répond à la question « Où ? » et que vous pouvez le déplacer. La phrase « Dans un trou, il y eut comme un mouvement » garde le même sens.
 
 ### Q10
 > [!INDICATION]
-> a) « nous » devient la 1re personne du singulier : quels mots du passage dépendent de « nous » (pronom sujet, verbe, possessif) ?
+> a) Les deux « nous » ont-ils la même fonction ? Repérez le sujet de chaque verbe et le déterminant possessif à modifier.
 
 > [!INDICATION]
 > b) Quels verbes du passage sont conjugués à un autre temps que le présent ? Ramenez-les tous au présent de l'indicatif, un par un, en vérifiant chaque terminaison.
@@ -209,7 +205,7 @@ Dans « Il y eut comme un mouvement dans un trou » (l. 21-22), le groupe nomina
 #### Solution
 a) « Rien ne **m'arrêtait** : **j'étais** sous l'eau le matin, le midi et le soir, et la nuit, dans **mes** songes. »
 
-b) « Sa tête **vient** frôler mon masque, **c'est** presque un baiser. Enfin, elle **replie** ses bras sous elle, **enfle**, puis se **proulse** vers le fond et **disparaît** dans le bleu. »
+b) « Sa tête **vient** frôler mon masque, **c'est** presque un baiser. Enfin, elle **replie** ses bras sous elle, **enfle**, puis se **propulse** vers le fond et **disparaît** dans le bleu. »
 
 Détail des modifications de b) : « vint » → « vient », « c'était » → « c'est », « replia » → « replie », « enfla » → « enfle », « se propulsa » → « se propulse », « disparut » → « disparaît ».
 
@@ -217,31 +213,29 @@ Détail des modifications de b) : « vint » → « vient », « c'était » →
 > Méthode sûre pour une réécriture : surligner dans le texte toutes les formes qui dépendent de ce que l'on change (personne ou temps), les remplacer une à une, puis relire la phrase en vérifiant chaque accord.
 
 > [!PIEGE]
-> En a), « nos songes » devient « mes songes » (possessif) et « nous étions » devient « j'étais » : on oublie souvent l'une des deux formes. En b), « c'était » (imparfait) devient « c'est » (présent) : ne laisser aucun verbe au passé.
+> En a), le premier « nous » est complément d'objet direct du verbe « arrêter » et devient « m' ». Le sujet « Rien » reste au singulier. Le second « nous » est sujet, donc « nous étions » devient « j'étais ». Pensez aussi à remplacer « nos songes » par « mes songes ». En b), « c'était » (imparfait) devient « c'est » (présent).
 
 #### Compléments de cours — Partie II : grammaire et langue
 
-**La formation de l'adverbe en -ment.** L'adverbe en -ment se forme sur la forme féminine de l'adjectif qualificatif, suivie de -ment : franc → franche → franchement ; lent → lente → lentement ; heureux → heureuse → heureusement. Sa nature est « adverbe » (le plus souvent adverbe de manière, qui précise le verbe).
+**La formation de l'adverbe en -ment.** On ajoute souvent le suffixe *-ment* à la forme féminine de l'adjectif qualificatif, comme dans « franche → franchement ». Il existe des exceptions, par exemple « vrai → vraiment ». Dans « la caresser franchement » (l. 27), l'adverbe précise la manière de caresser la pieuvre.
 
-**Les pronoms possessifs.** Ils remplacent un nom précédé d'un adjectif possessif : « mes yeux » → « les miens ». Ils varient selon la personne (mien, tien, sien, nôtre, vôtre, leur) et s'accordent en genre et en nombre avec le nom remplacé : le mien, la mienne, les miens, les miennes. « Les miens » (l. 36-37) = « mes yeux » : masculin pluriel, d'où la terminaison -iens.
+**L'accord du participe passé avec être.** Le participe passé s'accorde ici avec le sujet. Comparez « Son œil était plongé dans le mien » et « Ses yeux étaient plongés dans les miens ». Le passage au pluriel change à la fois la forme du verbe « être » et celle du participe passé.
 
-**La construction impersonnelle.** « Il y a », « il y eut », « il neige », « il faut » : « il » est un sujet apparent, invariable et impersonnel ; le groupe nominal placé après le verbe est le sujet réel (« Il y eut un mouvement dans un trou » : c'est le mouvement qui eut lieu).
+**Le complément circonstanciel.** Il précise les circonstances d'un événement. Dans le récit, « l'été de mes dix-huit ans » (l. 15) indique quand la rencontre a eu lieu et « dans un trou » (l. 22) indique où la narratrice a perçu un mouvement.
 
-**La réécriture (changer de personne ou de temps).** Changer de personne (« nous » → « je ») ou de temps (passé → présent) oblige à modifier : le pronom sujet, le verbe (sa terminaison), les pronoms réfléchis, les adjectifs possessifs, et à accorder les adjectifs. Au présent de l'indicatif : « nous étions » → « j'étais », « nous allons » → « je vais » ; à l'imparfait : « nous étions » → « j'étais ». Les participes et les tournures impersonnelles (« c'est ») ne changent pas.
+**La réécriture (changer de personne ou de temps).** En a), on garde l'imparfait en passant de « nous étions » à « j'étais ». En b), la personne reste la même et les six verbes conjugués passent au présent. Dans « Sa tête vient frôler mon masque », seul « vient » est conjugué. « Frôler » reste à l'infinitif.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
 - Résumer une expérience vécue (Q1) : une phrase avec personnage, action, lieu, moment.
-- Relever des caractéristiques (Q2a) : ne garder que ce qui décrit le corps de l'animal ; citer mot à mot avec les numéros de ligne. Justifier un jugement (Q2b, Q5) : trois extraits cités et expliqués, en allant du début du texte au récit de la rencontre.
-- Décrire des étapes (Q3) : suivre l'ordre du texte, une phrase par étape, au moins quatre citations avec leurs lignes.
+- Relever des caractéristiques (Q2a) : ne garder que ce qui décrit le corps de l'animal ; citer mot à mot avec les numéros de ligne. Pour la Q2b, citer et expliquer trois extraits des lignes 1 à 14. Pour la Q5, confronter ce que sait la narratrice au début du texte à ce qu'elle observe pendant la rencontre.
+- Décrire les étapes (Q3) dans l'ordre du récit en s'appuyant sur au moins quatre éléments précis.
 - Analyser une phrase (Q4) : sens littéral d'abord, puis figure de style nommée (« à la façon de » = comparaison).
-- Texte et image (Q6) : thème et contexte communs d'abord, puis trois arguments appuyant chacun sur le texte ET sur l'image ; ne jamais inventer le contenu d'une image non lisible.
-- Grammaire (Q7-Q10) : adverbe en -ment = adjectif au féminin + -ment ; pronom possessif accordé avec le nom remplacé ; sujet réel dans les constructions impersonnelles ; réécriture méthodique, forme par forme, en relisant chaque accord.
+- Texte et image (Q6) — Justifier son avis par trois éléments précis en rapprochant, pour chacun, un détail de la gravure et un passage du texte.
+- Grammaire (Q7-Q10) — Repérer la base et le suffixe d'un adverbe, trouver le sujet qui commande l'accord du participe passé avec « être », identifier la circonstance précisée par un groupe et relire chaque forme modifiée lors d'une réécriture.
 
-**Pré-requis à revoir** : les figures de style usuelles (comparaison, métaphore, personnification, champ lexical, anaphore) ; la formation des adverbes en -ment ; les pronoms possessifs et leurs accords ; les constructions impersonnelles (sujet apparent / sujet réel) ; la conjugaison au présent et à l'imparfait, aux 1re personnes du singulier et du pluriel.
+**Prérequis à revoir** — Les figures de style (comparaison, métaphore, personnification, anaphore), les champs lexicaux, la formation des adverbes en *-ment*, l'accord du participe passé avec « être », les compléments circonstanciels et la conjugaison à l'imparfait et au présent de l'indicatif.
 
 **Questions classiques transposables** : résumer une expérience vécue (Q1) ; relever et citer des caractéristiques (Q2a) ; décrire des étapes avec citations (Q3) ; nommer une comparaison (Q4b) ; réécriture « nous » → « je » (Q10a, grand classique du brevet) et réécriture au présent de l'indicatif (Q10b).
-
-**Limites** : la gravure du document B n'étant pas lisible dans l'extraction textuelle du sujet, la question 6 a été traitée par la méthode et les arguments déductibles de la légende (journal, date) et du texte ; la limite est signalée dans le brut et dans la revue.

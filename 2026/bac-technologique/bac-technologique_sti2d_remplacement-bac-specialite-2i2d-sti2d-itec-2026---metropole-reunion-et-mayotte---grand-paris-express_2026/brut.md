@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette épreuve de 3 h 30 étudie la ligne 15 Sud du Grand Paris Express et la gare Arcueil-Cachan. La partie commune vaut 14 points et porte sur les transports, l’empreinte carbone du béton, l’éclairage du train et les escaliers mécaniques. La partie spécifique d’innovation technologique et éco-conception vaut 6 points. Elle étudie la fermeture des portes palières et la résistance du vitrage de la façade de quai. Les deux parties sont indépendantes et se traitent sur des copies séparées.
@@ -41,17 +43,17 @@ Pour chaque tronçon, l’émission est le produit de la distance parcourue par 
 Pour un trajet intégralement en métro, on applique le facteur du métro à la distance $d_{15}$ de 33 km.
 
 $$
-E_{15} = d_{15}\,f_{\mathrm{métro}}
+E_{15} = d_{15}\,f_{\text{métro}}
 $$
 
 $$
 \boxed{E_{15} = 125{,}4\,\mathrm{g\,CO_2e}\text{ par voyageur}}
 $$
 
-L’émission de référence $E_{\mathrm{réf}}$ est de 221 g CO₂e par voyageur (Q1.2).
+L’émission de référence $E_{\text{réf}}$ est de 221 g CO₂e par voyageur (Q1.2).
 
 $$
-r = \frac{E_{\mathrm{réf}}-E_{15}}{E_{\mathrm{réf}}}
+r = \frac{E_{\text{réf}}-E_{15}}{E_{\text{réf}}}
 $$
 
 $$
@@ -173,7 +175,7 @@ $$
 
 #### Solution
 
-Le changement de ciment réduit de 46,8 % la contribution du ciment. En prenant la part de 98 % du DT6 pour le béton de référence et à empreinte inchangée pour les autres constituants, on estime la baisse sur le béton à $0{,}98\times 46{,}8\,\%$, soit environ 45,8 %. **L’exigence d’au moins 40 % de réduction est satisfaite pour le béton des parois moulées dans cette estimation.**
+Le changement de ciment réduit de 46,8 % la contribution du ciment. En prenant la part de 98 % du DT6 pour le béton de référence et à empreinte inchangée pour les autres constituants, on estime la baisse sur le béton à $0{,}98\times\frac{866-461}{866}$, soit environ 45,8 %. **L’exigence d’au moins 40 % de réduction est satisfaite pour le béton des parois moulées dans cette estimation.**
 
 ## Partie 3 — Comment réduire l’énergie consommée par l’éclairage d’un train ?
 
@@ -199,7 +201,7 @@ Le train est constitué de six voitures. On multiplie les puissances par six en 
 | Puissance retenue (W) | **1 728** | **450** | Négligeable |
 
 $$
-\boxed{P_{\mathrm{latéraux+centraux}} = 2\,178\,\mathrm{W}}
+\boxed{P_{\text{latéraux}+\text{centraux}} = 2\,178\,\mathrm{W}}
 $$
 
 ### Q3.3
@@ -478,6 +480,8 @@ $$
 #### Solution
 
 **Le profil étudié ferme la porte en 2,75 s, dans la tolérance et 0,25 s sous la cible de 3 s.** Son énergie cinétique maximale de 16 J pour les deux vantaux respecte le seuil de 20 J fixé par la norme citée dans le sujet.
+
+La fermeture dure 0,25 s de plus que le minimum admis de 2,50 s. Les rampes du DTS1 imposent de parcourir les 0,70 m du palier à 0,40 m/s. Pour fermer plus vite, il faudrait donc modifier ces rampes.
 
 ## Partie B — Comment choisir le type de verre des panneaux de la façade de quai et vérifier leur déformation en cas de poussée d’une foule de voyageurs ?
 

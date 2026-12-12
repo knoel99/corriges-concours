@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve commune de spécialité de physique-chimie et mathématiques dure trois heures. Elle comprend quatre exercices. L’exercice 1 (4 points) traite de l’isolation par la laine de chanvre et d’un modèle de refroidissement. L’exercice 2 (6 points) porte sur la pile à combustible et le stockage du dihydrogène. L’exercice 3 (4 points) réunit quatre questions indépendantes sur les équations différentielles, les nombres complexes, la dérivation et le logarithme. L’exercice 4 (6 points) étudie la puissance, le rendement et le courant de court-circuit d’une cellule photovoltaïque.
@@ -45,7 +47,7 @@ La conductivité de la laine de chanvre est proche de celle de la laine de verre
 ### Q5
 #### Solution
 
-Lorsque $t$ tend vers $+\infty$, l’exposant $-0{,}0045t$ tend vers $-\infty$. Ainsi le terme $10\mathrm e^{-0{,}0045t}$ tend vers $0$.
+Lorsque $t\to+\infty$, l’exposant $-0{,}0045t$ tend vers $-\infty$. Ainsi le terme $10\mathrm e^{-0{,}0045t}$ tend vers $0$.
 
 $$
 \boxed{\lim_{t\to+\infty}g(t)=15}
@@ -235,7 +237,9 @@ Le pictogramme représentant une **flamme** indique un **produit inflammable**. 
 ### Q1
 #### Solution
 
-**1.** La solution constante de l’équation est $45$, car $-2\times 45+90=0$. En posant $u(x)=y(x)-45$, l’équation devient $u'=-2u$. Les solutions de cette équation sont les fonctions $u(x)=C\mathrm e^{-2x}$, avec $C$ réel. Les solutions de (E) sont donc les fonctions définies sur $\mathbb R$ par
+**1.** La solution constante de l’équation est $45$, car $-2\times 45+90=0$. En posant $u(x)=y(x)-45$, l’équation devient $u'=-2u$.
+
+Les solutions de cette équation sont les fonctions $u(x)=C\mathrm e^{-2x}$, avec $C$ réel. Les solutions de (E) sont donc les fonctions définies sur $\mathbb R$ par
 
 $$
 \boxed{y(x)=45+C\mathrm e^{-2x}}
@@ -269,7 +273,9 @@ $$
 \boxed{g'(x)=\frac{-1-x}{\mathrm e^x}}
 $$
 
-**2.** Le signe de $g'(x)$ est celui de $-1-x$. Il est positif pour $x<-1$, nul pour $x=-1$ et négatif pour $x>-1$. Ainsi **$g$ est strictement croissante sur $]-\infty\,;\,-1]$ et strictement décroissante sur $[-1\,;\,+\infty[$**. Son maximum est $g(-1)=\mathrm e$.
+**2.** Le signe de $g'(x)$ est celui de $-1-x$. Il est positif pour $x<-1$, nul pour $x=-1$ et négatif pour $x>-1$.
+
+Ainsi **$g$ est strictement croissante sur $]-\infty\,;\,-1]$ et strictement décroissante sur $[-1\,;\,+\infty[$**. Son maximum est $g(-1)=\mathrm e$.
 
 ### Q4
 #### Solution
@@ -336,6 +342,13 @@ $$
 #### Solution
 
 La figure 5 se complète avec **l’énergie lumineuse** sur la flèche d’entrée et **la cellule photovoltaïque** dans le cercle. La flèche horizontale de sortie représente **l’énergie électrique utile** et la flèche oblique **l’énergie thermique dissipée vers l’environnement**.
+
+$$
+\begin{array}{rrl}
+\xrightarrow{\text{Énergie lumineuse}} & \boxed{\text{Cellule photovoltaïque}} & \xrightarrow{\text{Énergie électrique utile}} \\
+& \searrow & \scriptstyle\text{Énergie thermique dissipée}
+\end{array}
+$$
 
 ### Q6
 #### Solution

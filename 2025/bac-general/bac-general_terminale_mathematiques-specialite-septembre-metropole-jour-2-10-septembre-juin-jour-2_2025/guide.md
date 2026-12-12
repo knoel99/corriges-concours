@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) (septembre) — Métropole jour 2 10 septembre juin, jour 2 2025 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Métropole, 10 septembre 2025, jour 2 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -100,14 +102,22 @@ L’état d’une année détermine les probabilités de transition vers l’ann
 
 Le premier niveau contient $E_n$ et $\overline{E_n}$. Les transitions du second niveau sont données par le modèle ou calculées par complément à $1$. On obtient l’arbre suivant, décrit par ses branches.
 
-| Départ | Arrivée | Poids |
-| --- | --- | --- |
-| Racine | $E_n$ | $p_n$ |
-| Racine | $\overline{E_n}$ | $1-p_n$ |
-| $E_n$ | $E_{n+1}$ | $0{,}5$ |
-| $E_n$ | $\overline{E_{n+1}}$ | $0{,}5$ |
-| $\overline{E_n}$ | $E_{n+1}$ | $0{,}3$ |
-| $\overline{E_n}$ | $\overline{E_{n+1}}$ | $0{,}7$ |
+$$
+\left\{
+\begin{array}{rl}
+\xrightarrow{p_n} E_n &
+\left\{\begin{array}{l}
+\xrightarrow{0{,}5} E_{n+1}\\
+\xrightarrow{0{,}5} \overline{E_{n+1}}
+\end{array}\right.\\[6pt]
+\xrightarrow{1-p_n} \overline{E_n} &
+\left\{\begin{array}{l}
+\xrightarrow{0{,}3} E_{n+1}\\
+\xrightarrow{0{,}7} \overline{E_{n+1}}
+\end{array}\right.
+\end{array}
+\right.
+$$
 
 Chaque paire de branches issues d’un même nœud a une somme des poids égale à $1$.
 
@@ -167,9 +177,13 @@ $$
 
 **a.** La relation de récurrence donne le tableau suivant.
 
-| $n$ | 0 | 1 | 2 | 3 | 4 | 5 |
-| --- | --- | --- | --- | --- | --- | --- |
-| $p_n$ | $0$ | $0{,}3$ | $0{,}36$ | $0{,}372$ | $0{,}3744$ | $0{,}37488$ |
+$$
+\begin{array}{c|cccccc}
+n & 0 & 1 & 2 & 3 & 4 & 5\\
+\hline
+p_n & 0 & 0{,}3 & 0{,}36 & 0{,}372 & 0{,}3744 & 0{,}37488
+\end{array}
+$$
 
 Les termes augmentent et semblent se rapprocher de $0{,}375$. On conjecture que **$(p_n)$ est strictement croissante et converge vers $0{,}375$**.
 
@@ -253,7 +267,7 @@ $$
 **d.** Le rang $n$ désigne l’année $2023+n$. Pour une année de plus en plus éloignée de 2023, la probabilité de dominance prévue par le modèle se rapproche de **37,5 %**.
 
 > [!METHODE]
-> Dans une récurrence de la forme $v_{n+1}=av_n+b$, cherchez une valeur $L$ telle que $aL+b=L$. En étudiant l’écart à $L$, on transforme la récurrence affine en récurrence géométrique.
+> Dans une récurrence de la forme $v_{n+1}=av_n+b$ avec $a\ne 1$, cherchez une valeur $L$ telle que $aL+b=L$. En étudiant l’écart à $L$, on transforme la récurrence affine en récurrence géométrique.
 
 ## Exercice 2
 
@@ -349,7 +363,7 @@ $$
 L’exponentielle étant strictement positive, le membre de gauche est strictement supérieur à $1{,}2$ pour tout $t$. La fonction proposée échoue donc au test de l’équation. **L’affirmation 4 est fausse.**
 
 > [!METHODE]
-> Pour retrouver la forme des solutions, écrivez $y'=1{,}2-0{,}06y$. Le coefficient de $y$ dans ce membre de droite donne le signe de l’exposant dans la solution de l’équation homogène.
+> Pour retrouver la forme des solutions, écrivez $y'=1{,}2-0{,}06y$. Le coefficient de $y$ multiplie $t$ dans l’exposant. Les solutions de l’équation homogène associée sont donc de la forme $t\mapsto Ce^{-0{,}06t}$, avec $C\in\mathbb R$.
 
 ### Q5
 
@@ -377,6 +391,26 @@ y''(x)=y(x)+4{,}2e^{0{,}4x}
 $$
 
 L’hypothèse sur $y$ et la positivité de l’exponentielle donnent $y''(x)>0$ pour tout réel $x$. Une fonction deux fois dérivable dont la dérivée seconde est positive ou nulle est convexe. **L’affirmation 5 est juste sous l’hypothèse de l’énoncé.**
+
+Il reste une difficulté dans l’énoncé. **Aucune solution de $(E_2)$ n’est positive sur tout $\mathbb R$.** Pour le vérifier, partons d’une solution quelconque et posons $v(x)=y(x)+5e^{0{,}4x}$. En dérivant et en utilisant $(E_2)$, on obtient
+
+$$
+\begin{aligned}
+v'(x)&=y'(x)+2e^{0{,}4x}\\
+     &=y(x)+5e^{0{,}4x}\\
+     &=v(x).
+\end{aligned}
+$$
+
+Les solutions de $v'=v$ sont les fonctions $x\mapsto Ce^x$, où $C$ est une constante réelle. En revenant à $y$ et en divisant par l’exponentielle strictement positive, on trouve
+
+$$
+\frac{y(x)}{e^{0{,}4x}}=Ce^{0{,}6x}-5
+$$
+
+Le quotient tend vers $-5$ quand $x$ tend vers $-\infty$. Toute solution prend donc des valeurs strictement négatives. L’implication démontrée est vraie, mais aucune fonction ne satisfait toutes ses hypothèses.
+
+Sans l’hypothèse de positivité, la convexité n’est plus garantie. Pour $C=0$, la solution $y(x)=-5e^{0{,}4x}$ a pour dérivée seconde $-0{,}8e^{0{,}4x}<0$.
 
 ## Exercice 3 · Partie A
 
@@ -438,7 +472,9 @@ L’aire se calcule dans le repère orthonormé à partir des longueurs des côt
 
 #### Solution
 
-Le point $M$ a pour coordonnées $(x\,;f(x))$. Le segment $MN$ est vertical et $N$ est sur l’axe des abscisses, donc **$N(x\,;0)$**. Le segment $MP$ est horizontal et $P$ est sur l’axe des ordonnées, donc **$P(0\,;f(x))$**.
+Le point $M$ a pour coordonnées $(x\,;f(x))$. Pour $x<8$, le segment $MN$ est vertical. Comme $N$ est sur l’axe des abscisses, on obtient **$N(x\,;0)$**.
+
+Le segment $MP$ est horizontal et $P$ est sur l’axe des ordonnées, donc **$P(0\,;f(x))$**. En $x=8$, ces coordonnées conviennent encore puisque $M=N$ et $P=O$.
 
 ### Q2
 
@@ -471,7 +507,7 @@ Au point d’abscisse $8$, la hauteur est nulle. Cette formule donne alors une a
 
 #### Solution
 
-Comme le logarithme est strictement croissant, $A$ et son argument atteignent leur maximum aux mêmes abscisses. On reconnaît le carré centré en $\frac72$.
+Comme le logarithme est strictement croissant, l’aire $A(x)$ et le trinôme $-x^2+7x+9$ atteignent leur maximum aux mêmes abscisses. On reconnaît le carré centré en $\frac72$.
 
 $$
 x^2-7x=\left(x-\frac72\right)^2-\frac{49}{4}
@@ -516,6 +552,8 @@ def pluspetitevaleur(k):
 ```
 
 Sur la grille exacte des dixièmes de $3{,}5$ à $8$, la recherche aboutit puisque $A(8)=0$ et que $k$ est strictement positif. Le seuil est testé dès l’abscisse initiale.
+
+En Python, l’addition répétée de `0.1` peut décaler le test. Par exemple, après 45 pas, `x` vaut environ `7.999999999999986`. L’aire calculée dépasse encore $10^{-14}$. Pour ce seuil, la boucle effectue un pas de trop et sort de l’intervalle. Pour tester et renvoyer le dixième prévu, on peut écrire `while A(round(x, 1)) > k:` à la ligne 8 et `return round(x, 1)` à la ligne 10.
 
 ### Q2
 

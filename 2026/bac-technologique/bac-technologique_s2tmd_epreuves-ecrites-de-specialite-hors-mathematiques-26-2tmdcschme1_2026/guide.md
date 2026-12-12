@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de culture et sciences chorégraphiques du mardi 16 juin 2026 dure quatre heures. Les documents et la calculatrice sont interdits. La première partie comporte cinq questions à 2 points sur un extrait vidéo. La deuxième partie porte sur l’histoire de l’art chorégraphique et vaut aussi 10 points. Le candidat choisit entre une réponse argumentée sur les émotions des interprètes et trois questions sur la danse jazz. Les deux options sont traitées ici.
 
-L’énoncé indique trois diffusions, au début de l’épreuve, quinze minutes après la première diffusion, puis trente minutes avant la fin. Profitez de la première pour repérer l’organisation d’ensemble, de la deuxième pour ancrer vos observations dans des passages précis, et de la dernière pour éprouver une hypothèse ou préciser une transition. Les deux heures par partie sont indicatives. Prenez en compte la dernière diffusion quand vous répartissez la rédaction et la relecture. L’extrait est absent du dossier local. Les cinq premières solutions indiquent comment exploiter des indices visuels et sonores le jour de l’épreuve.
+L’énoncé indique trois diffusions, au début de l’épreuve, quinze minutes après la première diffusion, puis trente minutes avant la fin. Profitez de la première pour repérer l’organisation d’ensemble, de la deuxième pour ancrer vos observations dans des passages précis, et de la dernière pour éprouver une hypothèse ou préciser une transition. Les deux heures par partie sont indicatives. Prenez en compte la dernière diffusion quand vous répartissez la rédaction et la relecture. Le sujet écrit ne fournit ni l’extrait vidéo ni sa description. Les exemples des cinq premières réponses illustrent la méthode d’analyse et restent hypothétiques.
 
 ## Première partie — Analyse chorégraphique (sur 10 points)
 
@@ -64,12 +66,12 @@ Vérifiez ensuite le **rapport entre danse et son** à partir de moments netteme
 
 Présentez d’abord la **structure de l’extrait**. Localisez les passages successifs avec un repère observable, comme une entrée, une redistribution du plateau, une modification de vitesse ou un silence. Pour chaque transition, dites si la nouvelle organisation succède brusquement à la précédente, se met en place par paliers ou lui est d’abord superposée. Un retour à une disposition initiale peut produire un effet de boucle si des indices permettent de reconnaître les deux moments.
 
-Identifiez ensuite les **procédés de composition** qui construisent cette structure. La répétition rend un motif reconnaissable. La variation en conserve assez de traits pour que l’on perçoive une transformation d’orientation, de durée, de niveau ou de qualité. À l’unisson, plusieurs interprètes réalisent ensemble un même mouvement. En canon, ils reprennent la même phrase avec des entrées décalées. Une accumulation ajoute des éléments à une suite conservée. Appuyez chaque procédé retenu sur une comparaison entre deux passages ou deux interprètes, puis expliquez ce qu’il fait à l’ensemble. Un canon, si on le repère, permet par exemple à une même action de se propager et de changer de foyer sur le plateau.
+Identifiez ensuite les **procédés de composition** qui construisent cette structure. La répétition rend un motif reconnaissable. La variation en conserve assez de traits pour que l’on perçoive une transformation d’orientation, de durée, de niveau ou de qualité. À l’unisson, plusieurs interprètes réalisent ensemble un même mouvement. En canon, ils reprennent la même phrase avec des entrées décalées, de sorte que plusieurs moments de cette phrase se superposent. Une accumulation ajoute des éléments à une suite conservée. Appuyez chaque procédé retenu sur une comparaison entre deux passages ou deux interprètes, puis expliquez ce qu’il fait à l’ensemble. Un canon, si on le repère, permet par exemple à une même action de se propager et de changer de foyer sur le plateau.
 
 **Le découpage et les procédés de l’extrait restent à établir à partir des enchaînements observés.**
 
 > [!PIEGE]
-> Réservez le terme « canon » à une phrase reconnaissable qui passe d’un interprète à l’autre avec un décalage. Pour des actions différentes exécutées en même temps, décrivez leur superposition et son effet.
+> Si le deuxième danseur attend que le premier ait terminé sa phrase pour la reprendre, il s’agit d’un relais. Dans un canon, il commence pendant que le premier danse encore. Pour des actions différentes exécutées en même temps, décrivez leur superposition et son effet.
 
 ### Q4
 
@@ -83,7 +85,7 @@ Identifiez ensuite les **procédés de composition** qui construisent cette stru
 
 Choisissez deux motifs représentatifs. Pour chacun, nommez les **actions** et leur ordre, puis précisez l’initiation du mouvement, les articulations engagées et les appuis. Une rotation, par exemple, peut s’analyser par l’orientation initiale du regard, le passage du poids sur un pied et l’enchaînement ou le retard du buste. Situez les gestes dans l’espace proche du corps et dans leurs déplacements sur le plateau. Notez les directions, les niveaux, les amplitudes et, dans un duo, les éventuels contacts ou partages de poids.
 
-Caractérisez aussi les **qualités du mouvement**. Du côté du temps, observez les attaques, les suspensions et l’accélération. Du côté du poids, observez la cession, l’appui, la poussée ou la retenue. Qualifiez la continuité du flux et précisez si la trajectoire est directe ou sinueuse. Si un passage au sol est visible, le trajet des appuis et l’effort qui relance le corps permettent d’expliquer comment il s’intègre à la phrase. Comparez les deux motifs pour dégager une qualité dominante ou une opposition qui donne sa variété à l’extrait.
+Caractérisez aussi les **qualités du mouvement**. Du côté du temps, observez les attaques, les suspensions et l’accélération. Du côté du poids, observez la cession, l’appui, la poussée ou la retenue. Qualifiez la continuité du flux et précisez si la trajectoire est directe ou sinueuse. Si un passage au sol est visible, le trajet des appuis et l’effort qui relance le corps permettent d’expliquer comment il s’intègre à la phrase. Pour parler de chute et de reprise, repérez à quel moment le corps perd puis retrouve son équilibre. Comparez les deux motifs pour dégager une qualité dominante ou une opposition qui donne sa variété à l’extrait.
 
 **Le vocabulaire gestuel et les dynamiques propres à l’œuvre demandent l’observation des corps en mouvement.**
 
@@ -108,13 +110,13 @@ Graduez la conclusion selon la force des recoupements. Une période ou un couran
 
 ## Deuxième partie — Histoire de l’art chorégraphique (sur 10 points)
 
-Pour choisir, prenez quelques minutes pour vérifier que vous disposez d’œuvres précises et d’exemples à analyser. Le sujet 1 demande aussi de travailler une expérience d’interprète. Le sujet 2 répartit les points entre une chronologie, des principes de mouvement et l’étude de chorégraphes.
+Pour choisir, prenez quelques minutes pour vérifier que vous disposez d’œuvres précises et d’exemples à analyser. Pour le sujet 1, choisissez une expérience personnelle qui éclaire le travail des interprètes. Le sujet 2 répartit les points entre une chronologie, des principes de mouvement et l’étude de chorégraphes.
 
 ## Sujet 1 — Les émotions des danseurs
 
 ### Présentation du sujet
 
-Le sujet demande un développement argumenté à partir de la formule attribuée à Pina Bausch et de l’expérience du candidat. Les références à d’autres chorégraphes permettent d’élargir le raisonnement. Les deux heures indicatives comprennent le choix des exemples, la construction du devoir et sa rédaction. Le plan ci-dessous est un plan possible. Il prend pour fil conducteur un exercice de duo formulé comme expérience possible. En copie, on peut mobiliser de la même façon une situation de pratique vécue.
+Le sujet demande un développement argumenté à partir de la formule attribuée à Pina Bausch et de l’expérience du candidat. Les références à d’autres chorégraphes permettent d’élargir le raisonnement. Les deux heures indicatives comprennent le choix des exemples, la construction du devoir et sa rédaction. Le plan ci-dessous est un plan possible. Il s’appuie sur la lecture d’un témoignage et sur un exemple de duo. En copie, partez d’une expérience vécue, en atelier ou face à une œuvre par exemple, et montrez ce qu’elle vous apprend sur le travail des danseurs.
 
 ### Analyse du sujet
 
@@ -147,8 +149,8 @@ Chaque partie suit une étape du travail. On examine comment une réaction susci
 
 ##### Solution
 
-- **I.1 — La question comme point de départ du geste.** Dans la démarche de Pina Bausch, l’interprète peut répondre à une question par une parole ou une action. Une situation d’attente ou de gêne engage l’attention et favorise l’apparition de détails singuliers. Un temps de suspension, un changement dans le regard ou un transfert de poids précipité donnent au chorégraphe quelque chose à observer et à retenir.
-- **I.2 — Éprouver deux réponses à une même situation.** À partir de la phrase avancer, tendre la main, retirer la main, comparer un essai où l’on attend le regard de l’autre et un essai où l’on prend soi-même l’initiative. Relever le temps de l’appui arrière, la distance entre les partenaires et la durée du geste de la main. Dans une expérience vécue, préciser ce qui a été réellement senti puis le changement visible que la consigne a produit.
+- **I.1 — La question comme point de départ du geste.** Dans la démarche de Pina Bausch, l’interprète peut répondre à une question par une parole ou une action. À propos de *Kontakthof*, Anne Martin évoque les questions sur les gestes d’affection et la confiance qui lui permettait de répondre librement. Bausch a retenu un de ses mouvements pour tout le groupe. La lecture de ce témoignage permet de relier les conditions de la répétition à un choix de composition. Une situation d’attente ou de gêne engage l’attention et favorise l’apparition de détails singuliers. Un temps de suspension, un changement dans le regard ou un transfert de poids précipité donnent au chorégraphe quelque chose à observer et à retenir.
+- **I.2 — Éprouver deux réponses à une même situation.** À partir de la phrase avancer, tendre la main, retirer la main, comparer un essai où l’on attend un signe du partenaire après l’échange de regards et un essai où l’on avance dès que les regards se croisent. Relever le temps de l’appui arrière, la distance entre les partenaires et la durée du geste de la main. Dans une expérience vécue, préciser ce qui a été réellement senti puis le changement visible que la consigne a produit.
 - *Transition.* Les gestes ainsi trouvés deviennent travaillables quand la répétition permet d’en préciser la durée, le trajet et la relation aux autres.
 
 #### Partie II — Transformer le geste en forme scénique
@@ -176,7 +178,7 @@ Chaque partie suit une étape du travail. On examine comment une réaction susci
 
 | Référence ou exemple | Ce que l’analyse en retient | Place |
 | --- | --- | --- |
-| Démarche de création de Pina Bausch avec ses interprètes | Des questions suscitent des réponses de forme et de contenu divers. | I |
+| Anne Martin, entretien du 19 février 2019 sur la création de *Kontakthof* | La confiance favorise une proposition personnelle dont Bausch fait un motif collectif. | I |
 | Exercice de duo autour d’une main tendue | La comparaison des appuis et des regards relie l’expérience à un geste que l’on peut retravailler. | I et III |
 | Pina Bausch, *Café Müller*, 1978, Wuppertal | L’étreinte, la chute et leur reprise font sentir les fluctuations du soutien. | II |
 | Martha Graham, *Lamentation*, 1930, New York | Le tissu et le siège font de l’effort un matériau scénique du deuil. | II |
@@ -196,7 +198,7 @@ Chaque partie suit une étape du travail. On examine comment une réaction susci
 ### Pièges à éviter
 
 > [!PIEGE]
-> Un développement sur l’émotion du public répond seulement à une partie de la question. Revenez à la situation proposée à l’interprète et à l’action que le chorégraphe en tire.
+> Le sujet porte sur les émotions des danseurs. Votre ressenti en salle peut orienter l’analyse, mais il ne suffit pas à établir ce qu’éprouvent les interprètes. Revenez à la situation proposée à l’interprète et à l’action que le chorégraphe en tire.
 
 > [!PIEGE]
 > Quand vous commentez une œuvre, appuyez-vous sur des gestes et des choix de composition pour parler de leurs effets. Pour dire ce qu’un danseur a personnellement éprouvé, appuyez-vous sur un témoignage précis ou sur votre propre pratique.
@@ -254,7 +256,7 @@ Le **phrasé rythmique** demande une pulsation intériorisée, visible par exemp
 
 #### Solution
 
-**Katherine Dunham**, danseuse, chorégraphe et anthropologue, place son travail au croisement de la recherche sur les danses des Caraïbes, de la technique corporelle et du spectacle. La mobilité du bassin, les isolations et la précision des appuis qu’elle travaille donnent des ressources au jazz de scène. Dans *L’Ag’Ya* (1938, Chicago), le matériau de départ est une danse de combat martiniquaise. Les esquives et les changements d’appui organisent la confrontation. Ils donnent au mouvement une fonction dramatique. *Southland* (1951, Santiago du Chili) montre une autre dimension de son théâtre dansé. L’action collective autour d’un lynchage inscrit la violence raciste dans les rapports d’une communauté représentée sur scène.
+**Katherine Dunham**, danseuse, chorégraphe et anthropologue, place son travail au croisement de la recherche sur les danses des Caraïbes, de la technique corporelle et du spectacle. La mobilité du bassin, les isolations et la précision des appuis qu’elle travaille donnent des ressources au jazz de scène. Dans *L’Ag’Ya* (1938, Chicago), le matériau de départ est une danse de combat martiniquaise. Les esquives et les changements d’appui organisent la confrontation. Ils donnent au mouvement une fonction dramatique. *Southland* (1950, Santiago du Chili) montre une autre dimension de son théâtre dansé. L’action collective autour d’un lynchage inscrit la violence raciste dans les rapports d’une communauté représentée sur scène.
 
 **Bob Fosse** fait du jazz théâtral un langage de comédie musicale. Dans « Steam Heat », trio de *The Pajama Game* (Broadway, 1954), le jeu des chapeaux, l’inclinaison des corps et les accents des gestes courts rythment la situation comique. L’effet tient à la synchronisation minutieuse des trois silhouettes. Dans *Sweet Charity* (Broadway, 1966), « Big Spender » présente les hôtesses dans une disposition frontale, avec des poses et des regards acérés. Le vocabulaire de Fosse règle leur adresse aux clients et rend perceptible la dimension professionnelle de la séduction. **L’étude des pièces permet de relier chez Dunham la transformation de matériaux dansés à leur fonction théâtrale et, chez Fosse, la stylisation des gestes à la situation dramatique.**
 

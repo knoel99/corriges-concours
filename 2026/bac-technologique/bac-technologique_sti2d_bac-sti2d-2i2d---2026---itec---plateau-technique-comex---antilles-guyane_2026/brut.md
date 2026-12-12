@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de 3 h 30 porte sur le plateau technique d’essais et d’entraînement de la COMEX. La partie commune (14 points, 2 h 30 indicatives) étudie les petits bassins, une caméra rapide, le pont roulant et les radiers. La partie spécifique ITEC (6 points, 1 h indicative) porte sur les hublots d’un caisson hyperbare et les rampes d’accès du chariot brancard. Les deux parties sont indépendantes et se traitent sur des copies séparées.
@@ -185,7 +187,7 @@ $$r_{\min}=\frac{T_{\text{brut}}-T_{\text{RAM}}}{T_{\text{brut}}}$$
 
 $$\boxed{r_{\min}\simeq34{,}9\,\%}$$
 
-La taille comprimée doit donc représenter **au plus 65,1 %** de la taille brute, soit une compression d’un facteur **au moins égal à 1,54** si l’on rapporte la taille brute à la taille comprimée.
+La fraction maximale de la taille brute que l’on peut conserver vaut $72/110{,}625$, soit environ **65,1 %**. Le facteur minimal de compression (taille brute divisée par la taille comprimée) vaut $110{,}625/72$, soit environ **1,54**.
 
 ### Q2.5
 
@@ -495,7 +497,7 @@ Il dépasse le minimum exigé de 2. **Le critère de résistance mécanique est 
 
 #### Solution
 
-**L’acier inoxydable convient aux rampes selon les critères de l’étude.** Le coefficient de sécurité de la rampe simulée dépasse 2 et la résistance à la corrosion de l’acier inoxydable répond à l’exigence de durabilité en milieu marin.
+Parmi les deux familles comparées dans le DTS5, seul l’acier inoxydable présente une plage de limites élastiques qui inclut les 580 MPa du DTS6. Le coefficient de sécurité de la rampe simulée dépasse 2. **L’acier inoxydable convient aux rampes à condition de choisir une nuance résistante à la corrosion en milieu marin.**
 
 ## Bilan
 

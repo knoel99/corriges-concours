@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de management, sciences de gestion et numérique dure quatre heures et porte sur l’entreprise Saveurs et Voile, torréfacteur et chocolatier qui transporte ses matières premières à la voile. Les trois dossiers étudient ses choix stratégiques, les conditions financières et commerciales de son développement, puis les effets de ses engagements sociaux et environnementaux sur sa performance globale.
@@ -35,7 +37,7 @@ Saveurs et Voile adopte **une approche mercatique réactive**. Elle propose du c
 
 Saveurs et Voile poursuit **une stratégie globale de diversification**. Elle a commencé par la torréfaction du café à Morlaix en 2012 et a ajouté la fabrication de chocolat en 2016. Ces métiers présentent des complémentarités dans la sélection et l’acheminement des fèves et des grains ainsi que dans la distribution des produits finis. Le chocolat est devenu son activité principale avec 80 % de l’activité selon le sujet.
 
-Depuis 2022, l’entreprise vend aussi des prestations de fret maritime à d’autres entreprises françaises vers les États-Unis. Cette activité s’appuie sur un moyen de transport déjà utilisé pour ses propres approvisionnements. Elle élargit la clientèle et les sources de revenus tout en valorisant la capacité du voilier sur un trajet auparavant effectué à vide.
+Depuis 2022, l’entreprise propose aussi des prestations de fret maritime à d’autres entreprises françaises pour leurs expéditions vers les États-Unis. Cette activité s’appuie sur un moyen de transport déjà utilisé pour ses propres approvisionnements. Elle élargit la clientèle potentielle et valorise la capacité du voilier sur un trajet auparavant effectué à vide. Si le transport est facturé, il diversifie aussi les sources de revenus.
 
 ### Q1.4
 
@@ -99,7 +101,7 @@ Le taux de marge de la tablette est de **54 %, soit 4 points de pourcentage au-d
 
 #### Solution
 
-La boutique en ligne rend l’offre accessible à une clientèle éloignée des points de vente et permet à l’entreprise de communiquer sur ses engagements. Le recours privilégié aux points relais depuis septembre 2022 centralise les livraisons, peut réduire les kilomètres et les émissions par colis et soutient les commerces de proximité qui accueillent les retraits (document 10).
+La boutique en ligne rend l’offre accessible à une clientèle éloignée des points de vente et permet à l’entreprise de communiquer sur ses engagements. Le recours privilégié aux points relais depuis septembre 2022 centralise les livraisons, peut réduire les kilomètres et les émissions par colis et soutient les commerces de proximité qui accueillent les retraits (document 10). Pour encourager ce choix, l’entreprise offre la livraison dès 59 € d’achat uniquement en point relais.
 
 Le commerce en ligne entraîne aussi des transports, des emballages et d’éventuels retours. Les émissions dépendent de la distance, du remplissage des véhicules et du mode de transport. Un déplacement en voiture effectué spécialement pour retirer un colis peut réduire le gain de la mutualisation (document 11). **L’intérêt environnemental de la boutique dépend donc de l’organisation des livraisons et du trajet effectué par le client.**
 
@@ -119,7 +121,7 @@ Pour les décisions structurantes, la démarche comporte **une dimension consult
 
 - **Rémunération et équité.** Les salaires supérieurs au SMIC et le faible écart entre les rémunérations peuvent renforcer le sentiment d’être justement rémunéré (document 13).
 - **Actionnariat salarié et stabilité de l’emploi.** La possibilité de devenir actionnaire associe les salariés au projet et aux résultats futurs de l’entreprise. Les emplois pérennes renforcent la sécurité professionnelle (document 13).
-- **Autonomie, reconnaissance et appartenance.** L’accès aux dirigeants, la latitude laissée au quotidien et la possibilité de proposer des idées en comité valorisent la contribution des salariés et favorisent la cohésion (document 12).
+- **Autonomie, reconnaissance et appartenance.** La disponibilité de Jacques Séné, la latitude laissée au quotidien et la possibilité de proposer des idées en comité valorisent la contribution des salariés et favorisent la cohésion (document 12).
 - **Sens du travail.** La production biologique, le transport à la voile et l’accueil de travailleurs d’ESAT peuvent renforcer la fierté de contribuer à un projet responsable (document 13).
 
 ### Q3.3
@@ -127,9 +129,9 @@ Pour les décisions structurantes, la démarche comporte **une dimension consult
 #### Solution
 
 La **performance globale** réunit les résultats économiques, sociaux et environnementaux.
-Chez Saveurs et Voile, le voilier-cargo réduit de 90 à 97 % les émissions liées au transport
-selon le sujet. La vente de fret à d’autres entreprises sur le trajet vers les États-Unis
-génère des recettes supplémentaires. Le don de 7 400 € à Océanopolis Acts contribue
+Chez Saveurs et Voile, le voilier-cargo réduit de 90 à 97 % les émissions du transport
+maritime selon le sujet. Le fret pour des tiers vers les États-Unis évite les départs
+à vide et peut générer des recettes. Le don de 7 400 € à Océanopolis Acts contribue
 à l’éducation à la protection de l’océan et peut renforcer l’image de l’entreprise.
 
 L’accueil d’une vingtaine de travailleurs d’ESAT favorise l’insertion.

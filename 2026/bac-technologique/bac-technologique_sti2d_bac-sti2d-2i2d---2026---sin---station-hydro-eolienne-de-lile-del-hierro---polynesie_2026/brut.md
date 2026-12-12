@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 h 30. La partie commune (14 points, 2 h 30 indicatives) étudie la station hydro-éolienne d’El Hierro, son bilan énergétique et environnemental, l’apport éventuel du stockage dans les véhicules électriques et la supervision des éoliennes. La partie spécifique SIN (6 points, 1 heure indicative) porte sur l’anémomètre ultrasonique et les liaisons série de l’éolienne. Les deux parties sont indépendantes et se rendent sur des copies séparées avec les documents réponses.
@@ -52,7 +54,7 @@ $$
 
 Le volume estimé dépasse de près de 11 000 m³ les 350 000 m³ demandés. **L’exigence 1.2.1 est satisfaite avec le modèle proposé.**
 
-## Partie 2 — La centrale hydroélectrique de la station répond-t-elle aux appels de puissance électrique de l’île ?
+## Partie 2 — La centrale hydroélectrique de la station répond-elle aux appels de puissance électrique de l’île ?
 
 ### Q2.1
 
@@ -447,14 +449,20 @@ Les résultats positifs correspondent aux sens des parcours $T_1$, du nord vers 
 Sur le DRS1, depuis le centre $O$, tracer $\vec V_{\mathrm{NS}}$ sur **7 graduations vers le sud** et $\vec V_{\mathrm{EW}}$ sur **12 graduations vers l’ouest**. La résultante $\vec V_{\mathrm r}$ est la diagonale issue de $O$ du rectangle construit sur ces deux vecteurs. Avec l’est en abscisse positive et le nord en ordonnée positive, la diagonale aboutit au point **$(-12\,;\,-7)$**.
 
 ```text
-                         N
-                         │
-W        ◄───────────────O──────── E
-         ┆            ↙  │
-         ┆         ↙     │
-         ┆      ↙        │
-         ●┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄▼
-         R               S
+                             N
+                             │             ·
+                             │  θ      ·
+                             │      ·
+     12 m/s                  │  ·
+W    ◄───────────────────────O────────────── E
+     ┆                    ╱  │
+     ┆                ╱      │
+     ┆             ╱         │
+     ┆         ╱             │
+     ┆      ╱                │
+     ┆  ╱                    │
+   R ↙┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄▼ 7 m/s
+                             S
 ```
 
 ### QA.4
@@ -590,7 +598,9 @@ En pratique, pour des échanges Modbus RTU où plusieurs esclaves répondent sur
 
 #### Solution
 
-**Le module PCM-3680** est le choix selon le DTS6 et le repérage série du schéma. Il s’enfiche en PC/104 et dispose de **quatre ports RS-422/485**, ce qui permet d’affecter un port à chacune des trois liaisons, en suivant le repère RS-485 de la liaison du nez dans le sujet. Le DTS6 décrit la PCM-3680I comme la variante PCI-104 à deux ports CAN isolés. Une liaison CAN native nécessite un port CAN adapté.
+Si l’on suit le repère « RS485 » de la liaison vers le nez (p. 20), on retient **le module PCM-3680**. Son interface PC/104 convient au calculateur et la rubrique « Ordering Information » du DTS6 lui attribue **quatre ports RS-422/485** pour les trois liaisons. La PCM-3680I est la variante PCI-104 à deux ports CAN isolés.
+
+Ce choix reste conditionnel. La ligne « Ports » de la même colonne du DTS6 indique seulement deux ports. De plus, le schéma désigne aussi la liaison vers le nez comme un bus CAN. Un port RS-485 seul ne permet pas de communiquer en CAN natif. Le DTS6 ne confirme donc pas qu’une seule carte puisse gérer les deux liaisons Modbus et une liaison CAN native.
 
 ### QB.4
 

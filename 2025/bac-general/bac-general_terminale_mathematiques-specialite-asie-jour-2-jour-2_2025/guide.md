@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Asie jour 2, jour 2 2025 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Asie 2025, jour 2 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -590,7 +592,7 @@ $$
 
 ## Exercice 3 — Géométrie dans l’espace
 
-**Rappel de cours.** Pour un plan d’équation $ax+by+cz+d=0$, le triplet $(a\,;\,b\,;\,c)$ donne un vecteur normal au plan. Dans une représentation paramétrique d’une droite, les coefficients du paramètre donnent un vecteur directeur de la droite. En repère orthonormé, le produit scalaire se calcule en sommant les produits des coordonnées de même rang.
+**Rappel de cours.** Dans un repère orthonormé, le triplet $(a\,;\,b\,;\,c)$ donne un vecteur normal au plan d’équation $ax+by+cz+d=0$. Dans une représentation paramétrique d’une droite, les coefficients du paramètre donnent un vecteur directeur de la droite. En repère orthonormé, le produit scalaire se calcule en sommant les produits des coordonnées de même rang.
 
 ### Q22
 
@@ -1013,4 +1015,4 @@ La calculatrice donne environ $52{,}93\ ^\circ\mathrm C$. **La température moye
 - En probabilités, s’entraîner à reconnaître l’événement placé en condition, puis à construire le quotient à partir de l’arbre. Pour « au moins un », commencer par calculer la probabilité de zéro succès.
 - Pour une récurrence affine, chercher une valeur fixe et mesurer l’écart à cette valeur. Quand deux suites interviennent dans un programme, vérifier quels indices sont stockés avant et après chaque tour de boucle.
 - En géométrie, choisir les vecteurs d’après la question. Un vecteur normal sert à reconnaître la direction orthogonale à un plan. Le produit scalaire permet de calculer un angle ou de caractériser un projeté.
-- En analyse, justifier l’existence d’une solution par la continuité et son unicité par la stricte monotonie sur l’intervalle pertinent. Pour une valeur moyenne, revoir le calcul d’une intégrale définie et la division par la longueur de l’intervalle.
+- En analyse, pour établir l’existence d’une solution, vérifier la continuité sur l’intervalle et encadrer la valeur visée par les images des bornes. La stricte monotonie sur cet intervalle garantit l’unicité. Pour une valeur moyenne, revoir le calcul d’une intégrale définie et la division par la longueur de l’intervalle.
