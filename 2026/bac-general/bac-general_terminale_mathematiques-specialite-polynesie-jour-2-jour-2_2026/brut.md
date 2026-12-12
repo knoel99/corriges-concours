@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Polynésie jour 2, jour 2 2026 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Polynésie, jour 2, session 2026 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -576,4 +578,4 @@ L’aire vaut **$4{,}5$ unités d’aire**. **L’affirmation 5 est fausse.**
 
 ## Bilan
 
-Dans l’exercice 1, l’événement contraire ramène la recherche d’un seuil binomial à une inéquation logarithmique et l’inégalité de Bienaymé-Tchebychev donne la borne demandée. Dans l’exercice 2, la monotonie assure la convergence de la suite, puis la continuité identifie sa limite. Dans l’exercice 3, le projeté orthogonal donne à la fois la distance à la droite et la hauteur du triangle. Dans l’exercice 4, les trois premières affirmations sont vraies et les deux dernières sont fausses.
+Dans l’exercice 1, l’événement contraire ramène la recherche d’un seuil binomial à une inéquation logarithmique et l’inégalité de Bienaymé-Tchebychev donne la borne demandée. Dans l’exercice 2, la suite converge car elle est croissante et majorée par 10. La continuité de $f$ et l’unicité de son point fixe permettent ensuite d’identifier la limite. Dans l’exercice 3, le projeté orthogonal donne à la fois la distance à la droite et la hauteur du triangle. Dans l’exercice 4, les trois premières affirmations sont vraies et les deux dernières sont fausses.

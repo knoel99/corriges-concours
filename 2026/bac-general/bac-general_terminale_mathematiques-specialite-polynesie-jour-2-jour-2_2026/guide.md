@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Polynésie jour 2, jour 2 2026 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Polynésie, jour 2, session 2026 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -204,7 +206,7 @@ $$
 
 ## Exercice 1 — Partie C
 
-Les données de cette partie portent sur dix échantillons. Leurs moyennes et leurs variances permettent d’étudier la concentration du total autour de son espérance.
+Les données de cette partie portent sur dix échantillons. Les espérances et les variances des dix variables aléatoires $X_i$, ainsi que leur indépendance, permettent d’étudier la concentration du total autour de son espérance.
 
 ### Q1
 
@@ -290,7 +292,7 @@ La dérivée de $f$ permet de comparer ses valeurs aux bornes de l’intervalle.
 
 #### Solution
 
-Pour $x\in[4\,;10]$, le nombre $8x^3-1$ est positif. On peut appliquer la formule $(\ln u)'=u'/u$ à $u(x)=8x^3-1$. La dérivée de $u$ vaut $24x^2$, donc
+Pour $x\in[4\,;10]$, on a $8x^3-1\ge 511>0$. On peut appliquer la formule $(\ln u)'=u'/u$ à $u(x)=8x^3-1$. La dérivée de $u$ vaut $24x^2$, donc
 
 $$
 f'(x)=\frac{24x^2}{8x^3-1}.
