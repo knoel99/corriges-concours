@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Sciences industrielles, filière MP (repère MPSI007), concours CCINP, session 2018 (jeudi 3 mai, 14 h – 18 h, **durée 4 h**, calculatrices autorisées). Le sujet porte sur la **tête de coupe de tissus Lectra** d'une table de découpe automatisée : table 0 (bâti, référentiel galiléen R0), bras transversal 1 en translation selon $\vec{y_0}$, tête de coupe 2 en translation selon $\vec{x_0}$, lame 5 en translation alternative selon $\vec{z_2}$.
@@ -11,17 +13,17 @@
 **Découpage et notions mobilisées** — quatre parties indépendantes, 44 questions dans le PDF :
 
 - **Partie I — Moteur de coupe (Q1–Q10)** : asservissement en vitesse d'un moteur à courant continu (schéma bloc, transformée de Laplace, fonction de transfert du 2nd ordre), chaîne de mesure par codeur incrémental (fréquences, chronogrammes, quadrature, diagramme d'états, erreur de quantification), correcteur PI et critères de l'exigence 1.2.2.1 (erreur statique, dépassement, temps de réponse) ;
-- **Partie II — Plan de coupe en Python (Q11–Q16, absentes de l'extraction texte)** : polygones de non-recouvrement (NFP) de deux polygones convexes, tri de segments par orientation, test d'appartenance d'un point à un polygone ;
+- **Partie II — Plan de coupe en Python (Q11–Q16)** : polygones de non-recouvrement (NFP) de deux polygones convexes, tri de segments par orientation, test d'appartenance d'un point à un polygone ;
 - **Partie III — Mécanique de la tête de coupe (Q17–Q31)** : cinématique d'une chaîne de solides (fermeture géométrique, loi entrée-sortie d'un bielle-manivelle, amplitude, approximation $L_4 \gg L_3$, loi en vitesse), puis dynamique par le théorème de l'énergie cinétique (énergie cinétique équivalente, puissances, couple moteur en régime permanent) ;
 - **Partie IV — Vibrations et équilibrage (Q32–Q44)** : résultante dynamique d'un ensemble de solides en régime permanent, identification de la pièce responsable des vibrations, masses excentrées synchronisées (équilibrage), validation sur l'effort de coupe, synthèse.
 
 **Difficulté et gestion du temps** : 4 h pour 44 questions, soit environ 5 minutes par question en moyenne — les parties I et III sont très guidées (beaucoup de points rapides en Q2–Q4, Q17–Q20, Q26–Q28) ; la partie IV demande des calculs soignés (Q33–Q34, Q39–Q41). **Questions abordables à ne pas manquer** : Q2–Q4 (Laplace et fréquences directes), Q7 (quantification), Q17–Q22 (géométrie de la bielle-manivelle), Q26–Q28 (énergies), Q32–Q34 (dérivations vectorielles). La synthèse Q44 se prépare au brouillon au fur et à mesure.
 
-**Limite de la source** : l'extraction texte du sujet ne contient pas les questions Q11–Q16 (partie II) ni Q36–Q38 (partie IV.2) — les pages du PDF qui les portent sont réduites à des images — et le diagramme des exigences (figure 2), les courbes (figures 4, 10–12, 16), les schémas des masses excentrées (figures 13–14) et les documents réponse DR1–DR5 sont des images sans texte. Pour ces questions, la méthode est donnée et la réponse déductible du texte, la limite étant signalée (voir la revue). Rien n'est inventé.
+**Lectures graphiques** : les valeurs tirées des figures 4, 12 et 16 sont des lectures approchées ; les documents réponse DR1–DR5, à compléter sur la copie, sont décrits en texte.
 
 ## Partie I — Modélisation du comportement du moteur de coupe
 
-Cette partie enchaîne la modélisation du moteur (Q1–Q3), l'étude du codeur incrémental (Q4–Q7) et le réglage du correcteur PI (Q8–Q10). **Rappels de cours** : transformée de Laplace à conditions initiales nulles ($d/dt \to p$) ; fonction de transfert d'un moteur CC $H_m(p) = \Omega_m(p)/U_m(p)$ ; un codeur à $N$ fentes délivre $N$ impulsions par tour, la fréquence du signal vaut $f = N \cdot N_m/60$ ; signaux en quadrature = déphasés d'un quart de période ; en boucle fermée, un intégrateur dans la chaîne directe annule l'erreur statique pour une entrée échelon ; correcteur PI $H_{cor}(p) = K_p + K_i/p$.
+Cette partie enchaîne la modélisation du moteur (Q1–Q3), l'étude du codeur incrémental (Q4–Q7) et le réglage du correcteur PI (Q8–Q10). **Rappels de cours** : transformée de Laplace à conditions initiales nulles ($d/dt \to p$) ; fonction de transfert d'un moteur CC $H_m(p) = \Omega_m(p)/U_m(p)$ ; un codeur à $N$ fentes délivre $N$ impulsions par tour, la fréquence du signal vaut $f = N \cdot N_m/60$ ; ici, signaux décalés d'un quart de largeur de fente ; en boucle fermée, un intégrateur dans la chaîne directe annule l'erreur statique pour une entrée échelon ; correcteur PI $H_{cor}(p) = K_p + K_i/p$.
 
 **I.1 — Modélisation du moteur (Q1–Q3).**
 
@@ -83,20 +85,25 @@ Gain statique $1/k_e$, ordre 2, $\omega_0 = \sqrt{k_e k_c/(LJ)}$, $\dfrac{2z}{\o
 
 ### Q4
 > [!INDICATION]
-> Fréquence de rotation en tr/s, puis fréquence du signal = N × fréquence de rotation. T1 est la période du signal a ; T2 est le décalage entre a et b (récepteurs décalés d'un quart de pas → signaux en quadrature).
+> Fréquence de rotation en tr/s, puis fréquence du signal = N × fréquence de rotation. Sur le DR2, T1 est la durée de l'état haut de a (une fente, soit une demi-période) et T2 le retard de b sur a (un quart de largeur de fente).
 
 #### Solution
 $f_{rot} = 3\,000/60 = 50$ tr/s ; $f_a = 2\,500 \times 50 = 125$ kHz :
 
-$$\boxed{T_1 = \frac{1}{125\,000} = 8\ \mu\text{s}, \qquad T_2 = \frac{T_1}{4} = 2\ \mu\text{s}}$$
+La période de $a$ vaut $1/f_a = 8\ \mu$s ; fentes et zones opaques ont la même largeur, et $b$ est décalé d'un quart de largeur de fente (2 carreaux pour 8 sur le DR2) :
+
+$$\boxed{T_1 = \frac{1}{2f_a} = 4\ \mu\text{s}, \qquad T_2 = \frac{T_1}{4} = 1\ \mu\text{s}}$$
+
+> [!PIEGE]
+> $T_1$ n'est pas la période du signal : lire sur le DR2 ce que désignent les deux cotes avant de calculer.
 
 ### Q5
 > [!INDICATION]
 > Même nombre de fentes, donc période inversement proportionnelle à la vitesse. Pour le sens négatif, c'est l'ordre des fronts de a et b qui s'inverse.
 
 #### Solution
-- $N_m = 1\,500$ tr/min : $T_1 = 16\ \mu$s, $T_2 = 4\ \mu$s (chronogramme dilaté ×2, même échelle) ;
-- $N_m = -3\,000$ tr/min : $T_1 = 8\ \mu$s, $T_2 = 2\ \mu$s, mais **b en avance sur a** (ordre des fronts inversé), traduisant le sens négatif.
+- $N_m = 1\,500$ tr/min : $T_1 = 8\ \mu$s, $T_2 = 2\ \mu$s (un carreau = 0,5 µs : $a$ à 1 pendant 16 carreaux puis à 0 pendant 16 carreaux, $b$ retardé de 4 carreaux) ;
+- $N_m = -3\,000$ tr/min : $T_1 = 4\ \mu$s, $T_2 = 1\ \mu$s, mais **b en avance de $T_2$ sur a** (ordre des fronts inversé) : $a$ à 1 pendant 8 carreaux puis à 0 pendant 8 carreaux ; $b$ vaut déjà 1 à $t = 0$, retombe au carreau 6, remonte au carreau 14.
 
 ### Q6
 > [!INDICATION]
@@ -110,14 +117,14 @@ Transitions du DR3 :
 
 ### Q7
 > [!INDICATION]
-> L'erreur de comptage est un pas de quantification : compter le nombre d'impulsions par tour (fronts montants des deux voies), puis convertir en angle.
+> L'erreur de comptage est un pas de quantification : compter le nombre d'impulsions par tour (un front montant par fente), puis convertir en angle.
 
 #### Solution
-$2N = 5\,000$ impulsions par tour, donc :
+Un front montant de $a$ par fente, soit $N = 2\,500$ impulsions par tour : $\theta_m$ n'est connu qu'à un pas près, donc :
 
-$$\boxed{\Delta\theta_{max} = \frac{2\pi}{2N} = \frac{\pi}{2\,500} \approx 1{,}26 \times 10^{-3}\ \text{rad}}$$
+$$\boxed{\Delta\theta_{max} = \frac{2\pi}{N} = \frac{2\pi}{2\,500} \approx 2{,}5 \times 10^{-3}\ \text{rad}}$$
 
-(si seule la voie a est comptée : $2\pi/N \approx 2{,}51 \times 10^{-3}$ rad).
+(les fronts de $b$, décalés d'un huitième de période seulement, ne divisent pas ce pas par deux : l'intervalle le plus long reste $\tfrac{7}{8}$ du pas).
 
 **I.3 — Correcteur PI et critères (Q8–Q10).**
 
@@ -126,24 +133,24 @@ $$\boxed{\Delta\theta_{max} = \frac{2\pi}{2N} = \frac{\pi}{2\,500} \approx 1{,}2
 > Propriété du PI : l'intégrateur annule l'erreur statique en boucle fermée pour un échelon. Repérer sur la figure 4 quelles courbes atteignent exactement la consigne en régime permanent.
 
 #### Solution
-Les courbes qui atteignent $N_0 = 3\,000$ tr/min en régime permanent (**courbes 1 et 2**, lecture figure 4, image) ont **$K_i \neq 0$** ; celles qui présentent une erreur statique (**courbes 3 et 4**) ont **$K_i = 0$**.
+Seule la **courbe ③** tend vers $N_0 = 3\,000$ tr/min : **$K_i \neq 0$**. Les **courbes ① et ②** se stabilisent à environ 550 tr/min et 2 100 tr/min, avec une erreur statique : **$K_i = 0$**.
 
 > [!METHODE]
 > Erreur statique nulle ⇔ présence d'un intégrateur dans la chaîne directe (classe ≥ 1) : c'est le critère qui distingue immédiatement les courbes PI des courbes P.
 
 ### Q9
 > [!INDICATION]
-> À Ki = 0 (P pur), augmenter Kp augmente le gain de boucle : erreur statique plus faible et réponse plus rapide. Parmi 3 et 4, la plus rapide / la plus proche de la consigne a le plus grand Kp.
+> À Ki = 0 (P pur), augmenter Kp augmente le gain de boucle : erreur statique plus faible et réponse plus rapide. Entre ① et ②, comparer les valeurs finales.
 
 #### Solution
-La **courbe 3** (plus rapide et moins d'erreur statique que la 4, lecture figure 4) correspond au **plus grand $K_p$**.
+La **courbe ②** (erreur statique d'environ 900 tr/min contre 2 450 tr/min pour ①, réponse plus vive et plus oscillante) correspond au **plus grand $K_p$**.
 
 ### Q10
 > [!INDICATION]
 > Évaluer sur la figure 4, pour chaque courbe : erreur statique, dépassement, temps de réponse à 5 %, temps de montée ; confronter aux valeurs du diagramme des exigences (figure 2). Seules les courbes à Ki ≠ 0 satisfont l'erreur statique nulle.
 
 #### Solution
-On retient le **correcteur PI de la courbe 2** : $K_i \neq 0$ (erreur statique nulle), réponse la plus rapide respectant les critères de dépassement et de temps de réponse à 5 % de l'exigence 1.2.2.1 (seuils lus sur la figure 2, image non OCRisée ; temps de réponse lus sur la figure 4, axe 0–0,1 s).
+L'exigence 1.2.2.1 impose : précision absolue, dépassement maximal de 20 %, rapidité de 0,5 s, stabilité absolue. Courbe ③ (lectures) : erreur statique nulle, pic à environ 3 500 tr/min soit un dépassement d'environ 17 %, temps de réponse à 5 % d'environ 0,045 s, réponse stable. Les courbes ① et ②, stables et rapides, gardent une erreur statique (environ 2 450 et 900 tr/min). On retient le **correcteur PI de la courbe ③**, le seul à respecter les quatre critères.
 
 > [!PIEGE]
 > Ne pas choisir une courbe à Ki = 0 même très rapide : l'erreur statique non nulle viole l'exigence 1.2.2.1.
@@ -152,17 +159,90 @@ On retient le **correcteur PI de la courbe 2** : $K_i \neq 0$ (erreur statique n
 
 **Modèle de Laplace du moteur CC.** Les quatre équations ($u = Ri + L\,di/dt + e$ ; $J\,d\omega/dt = c_m + c_r$ ; $c_m = k_c i$ ; $e = k_e\omega$) se transforment à CI nulles ; en éliminant le courant, $H_m(p) = \dfrac{1/k_e}{1 + \frac{RJ}{k_e k_c}p + \frac{LJ}{k_e k_c}p^2}$ : système du 2nd ordre, gain statique $1/k_e$ (en régime permanent, $c_r = 0$ : $u = k_e\omega$).
 
-**Codeur incrémental.** Disque à deux pistes : piste intérieure (1 fente → 1 impulsion/tour, origine) ; piste extérieure à $N = 2\,500$ fentes, lue par deux récepteurs décalés d'un quart de pas → signaux carrés $a$ et $b$ en quadrature ($f = N N_m/60$ ; décalage $T/4$). La quadrature permet de déterminer le sens (front montant de a avec b = 0 ou 1) et de compter $2N$ fronts montants par tour (résolution $2\pi/(2N)$).
+**Codeur incrémental.** Disque à deux pistes : piste intérieure (1 fente → 1 impulsion/tour, origine) ; piste extérieure à $N = 2\,500$ fentes, lue par deux récepteurs décalés d'un quart de largeur de fente → signaux carrés $a$ et $b$ ($f = N N_m/60$) décalés d'un huitième de période. Ce décalage permet de déterminer le sens (front montant de a avec b = 0 ou 1) ; un front compté par fente donne une résolution de $2\pi/N$.
 
 **Correcteur PI.** $H_{cor}(p) = K_p + K_i/p$ : le terme en $K_i/p$ annule l'erreur statique de position/vitesse en boucle fermée (pour un échelon) ; $K_p$ fixe la rapidité (et le dépassement). Compromis classique : P pur = rapide mais erreur statique ; PI = erreur nulle, à régler pour garder un dépassement et un temps de réponse acceptables.
 
 ## Partie II — Optimisation de la réalisation d'un patron (partie informatique)
 
+**Rappel de l'énoncé** : pour deux polygones convexes P1 (m sommets, sens anti-horaire) et P2 (n sommets, sens horaire), le NFP — trajectoire du point de référence de P2 pour laquelle P1 et P2 sont en contact, P2 restant à l'extérieur de P1 — s'obtient en centrant tous les segments orientés en un même point, en les ordonnant par pente, puis en les concaténant (au plus m + n segments) ; si le point de référence de P2 est à l'intérieur du NFP, il y a collision. Les procédures Orientation(A,B) (angle dans $[0, 2\pi]$) et Norme(A,B) sont fournies ; chaque polygone est une liste de sommets dont le premier est (0, 0). Convention : un polygone est une liste de points `[x, y]`, le dernier répétant le premier.
+
+### Q11
 > [!INDICATION]
-> Cette partie aurait dû porter sur la construction du polygone de non-recouvrement (NFP) en Python.
+> Parcourir les segments de P1 dans l'ordre de la liste, puis ceux de P2 en sens inverse ; pour chacun, stocker `[Orientation, Norme]`.
 
 #### Solution
-**Les questions Q11 à Q16 ne figurent pas dans l'extraction texte du sujet** (pages 9–10 du PDF réduites à des images, avec le DR4) ; elles ne sont pas traitées ici pour ne rien inventer. Rappel de ce que contient le texte : pour deux polygones convexes P1 (m sommets, sens anti-horaire) et P2 (n sommets, sens horaire), le NFP — trajectoire du point de référence de P2 pour laquelle P1 et P2 sont en contact, P2 restant à l'extérieur de P1 — s'obtient en centrant tous les segments orientés en un même point, en les ordonnant par pente, puis en les concaténant (au plus m + n segments) ; si le point de référence de P2 est à l'intérieur du NFP, il y a collision. Les procédures Orientation(A,B) (angle dans $[0, 2\pi]$) et Norme(A,B) sont fournies ; chaque polygone est une liste de sommets dont le premier est (0, 0). Le DR4 contient l'algorithme (tri par insertion) et l'algorigramme associé.
+```python
+segNFP = []
+for i in range(len(P1) - 1):          # segments de P1, sens anti-horaire
+    segNFP.append([Orientation(P1[i], P1[i + 1]), Norme(P1[i], P1[i + 1])])
+for i in range(len(P2) - 1, 0, -1):   # segments de P2, lus en sens horaire
+    segNFP.append([Orientation(P2[i], P2[i - 1]), Norme(P2[i], P2[i - 1])])
+```
+
+### Q12
+> [!INDICATION]
+> Traduire la boucle « tant que » : deux tests successifs, un retour vers le premier test, une sortie commune.
+
+#### Solution
+- `j = i − 1` → test `j ≥ 0` ;
+- test `j ≥ 0` : **oui** → test `tab[j] > temp` ; **non** → `tab[j+1] = temp` ;
+- test `tab[j] > temp` : **oui** → `tab[j+1] = tab[j]`, puis `j = j − 1`, puis retour au test `j ≥ 0` ; **non** → `tab[j+1] = temp` ;
+- `tab[j+1] = temp` → `i = i + 1` → test `i = N` : **oui** → Fin ; **non** → retour à `temp = tab[i]`.
+
+### Q13
+> [!INDICATION]
+> Chaque élément est inséré à sa place parmi les précédents, déjà triés. Compter les comparaisons pour un tableau déjà trié, puis trié à l'envers.
+
+#### Solution
+**Tri par insertion**. Pire des cas (ordre décroissant) : $N(N-1)/2$ comparaisons, **$O(N^2)$**. Meilleur des cas (déjà trié) : une comparaison par rang, **$O(N)$**.
+
+### Q14
+> [!INDICATION]
+> Partir de l'origine et ajouter à chaque étape le vecteur de norme `seg[1]` et d'orientation `seg[0]`.
+
+#### Solution
+```python
+from math import cos, sin
+
+NFP = [[0, 0]]
+for seg in segNFP_tri:
+    x = NFP[-1][0] + seg[1] * cos(seg[0])
+    y = NFP[-1][1] + seg[1] * sin(seg[0])
+    NFP.append([x, y])
+```
+
+Le polygone est construit à une translation près ; il se referme, car la somme des vecteurs de chaque polygone est nulle.
+
+### Q15
+> [!INDICATION]
+> Additionner les coûts des trois étapes pour $N = m + n$ segments ; le tri domine.
+
+#### Solution
+Construction des segments et des points en $O(N)$, tri en $O(N)$ au mieux et $O(N^2)$ au pire : **$O(m+n)$ dans le meilleur des cas, $O((m+n)^2)$ dans le pire**.
+
+### Q16
+> [!INDICATION]
+> L'angle orienté sous lequel M voit deux sommets consécutifs est une différence de deux orientations, à ramener dans $]-\pi, \pi]$. La somme vaut $\pm 2\pi$ à l'intérieur, 0 à l'extérieur.
+
+#### Solution
+```python
+from math import pi
+
+def TestPoly(M, poly):
+    somme = 0
+    for k in range(len(poly) - 1):
+        alpha = Orientation(M, poly[k + 1]) - Orientation(M, poly[k])
+        if alpha > pi:                 # angle orienté ramené dans ]-pi, pi]
+            alpha = alpha - 2 * pi
+        elif alpha <= -pi:
+            alpha = alpha + 2 * pi
+        somme = somme + alpha
+    return abs(abs(somme) - 2 * pi) < 1e-6
+```
+
+> [!PIEGE]
+> Sans le recalage dans $]-\pi, \pi]$, la somme des différences d'orientations est toujours nulle et le test ne distingue rien.
 
 ## Partie III — Modélisation du comportement mécanique de la tête de coupe
 
@@ -175,7 +255,7 @@ Cette partie passe de la cinématique (Q17–Q23) à la dynamique (Q24–Q31). *
 > Toutes les liaisons pivot ont des axes parallèles à y2 : écrire la composition des angles (z2,z3), (z3,z4), (z4,z2).
 
 #### Solution
-$$\boxed{\theta_{32} + \theta_{43} + \theta_{54} = 0 \quad (2\pi\ \text{près})}$$
+$$\boxed{\theta_{32} + \theta_{43} + \theta_{54} = 0 \quad (\text{à } 2\pi \text{ près})}$$
 
 ### Q18
 > [!INDICATION]
@@ -200,14 +280,14 @@ $$\lambda_{max} = L_3+L_4 = 92{,}5\ \text{mm}, \quad \lambda_{min} = L_4-L_3 = 6
 
 $$\boxed{\Delta z = 2L_3 = 25\ \text{mm}}$$
 
-Exigence 1.2.2.3 validée (course de coupe, figure 2 image).
+Exigence 1.2.2.3 respectée : 25 mm ≥ 20 mm (amplitude minimale imposée).
 
 ### Q20
 > [!INDICATION]
 > Calculer L4/L3, constater qu'il est grand devant 1, puis développer la racine carrée à l'ordre 1 en (L3/L4)².
 
 #### Solution
-$\dfrac{L_4}{L_3} = 6{,}4 > 1$ et $\sqrt{L_4^2 - L_3^2\sin^2\theta} = L_4\sqrt{1 - \frac{L_3^2}{L_4^2}\sin^2\theta} \approx L_4$ (erreur relative ≤ $\frac{L_3^2}{2L_4^2} \approx 1{,}2\ \%$), d'où :
+$\left(\dfrac{L_4}{L_3}\right)^2 = 6{,}4^2 \approx 41 \gg 1$ et $\sqrt{L_4^2 - L_3^2\sin^2\theta} = L_4\sqrt{1 - \frac{L_3^2}{L_4^2}\sin^2\theta} \approx L_4$ (erreur relative ≤ $\frac{L_3^2}{2L_4^2} \approx 1{,}2\ \%$), d'où :
 
 $$\boxed{\lambda(t) \approx L_3\cos\theta_{32}(t) + L_4}$$
 
@@ -234,7 +314,7 @@ $\omega_{32} = 100\pi \approx 314{,}16$ rad/s :
 
 $$\lvert\dot\lambda\rvert_{max} = L_3\omega_{32} = 0{,}0125 \times 314{,}16 \approx \boxed{3{,}93\ \text{m/s}}$$
 
-La loi exacte donne un maximum très voisin (figure 11, image) : **oui, la loi simplifiée valide l'exigence 1.2.2.4** (seuil figure 2, image).
+L'exigence 1.2.2.4 impose 4 m/s à ± 5 %, soit entre 3,8 et 4,2 m/s ; la loi exacte donne un maximum voisin (figure 11). **Oui, la loi simplifiée valide l'exigence 1.2.2.4** (3,93 m/s, à 1,8 % de 4 m/s).
 
 > [!METHODE]
 > Bielle-manivelle : loi exacte λ = L3 cosθ + √(L4² − L3² sin²θ) ; si L4/L3 ≳ 5, l'approximation λ ≈ L3 cosθ + L4 est excellente (erreur en (L3/L4)²) et donne λ̇ = −L3 ω sinθ.
@@ -246,14 +326,14 @@ La loi exacte donne un maximum très voisin (figure 11, image) : **oui, la loi s
 > Lire sur la figure 12, uniquement pendant la phase de coupe : valeur moyenne, borne supérieure (max), borne inférieure (min).
 
 #### Solution
-Lecture figure 12 (image) : moyenne ≈ **−100 N**, max ≈ **−75 N**, min ≈ **−125 N** (lectures graphiques indicatives).
+Lecture figure 12 (image) : moyenne ≈ **−150 N**, max ≈ **−140 N**, min ≈ **−160 N**, en début de coupe (lectures graphiques).
 
 ### Q25
 > [!INDICATION]
-> Comparer |Fc|max à la valeur seuil de l'exigence 1.2.1.1 (diagramme des exigences, figure 2).
+> L'exigence 1.2.1.1 (figure 2) porte sur la variation relative de l'effort de coupe : comparer l'écart à la moyenne à ± 10 %.
 
 #### Solution
-$\lvert F_c \rvert_{max} \approx 125$ N < seuil usuel 150 N (figure 2, image) : **exigence 1.2.1.1 validée**.
+L'exigence tolère une variation de ± 10 %, soit ± 15 N autour de 150 N en valeur absolue ; l'effort s'écarte d'environ 10 N de sa moyenne (≈ 7 %) : **exigence 1.2.1.1 validée**, avec peu de marge en début de coupe.
 
 ### Q26
 > [!INDICATION]
@@ -311,7 +391,7 @@ Les termes en $\sin\theta_{32}$ (bras de levier variable de l'effort de coupe) e
 
 ## Partie IV — Optimisation du comportement dynamique (version améliorée)
 
-Cette partie identifie la cause des vibrations (Q32–Q35) puis dimensionne l'équilibrage (Q39–Q41, Q36–Q38 absentes du texte source) et valide (Q42–Q44). **Rappels de cours** : vitesse d'un point lié à un solide en rotation : $\vec{V}(P\in i/j) = \vec{\omega}_{ij}\wedge\overrightarrow{OP}$ (si O fixe dans j) ; résultante dynamique $\vec{R}_d(S/0) = \sum m_i\vec{A}(G_i/0)$ ; en régime permanent $\omega_{32}$ cte, dériver deux fois la position. **Rappel de l'énoncé** : $V_a = 0$, $\omega_{32} = 3\,000$ tr/min, $a_3 = 0{,}5$ mm, $M_3 = 350$ g, $a_5 = 120$ mm, $M_5 = 100$ g, loi approchée $\lambda = L_3\cos\theta_{32}+L_4$.
+Cette partie identifie la cause des vibrations (Q32–Q35) puis dimensionne l'équilibrage (Q36–Q41) et valide (Q42–Q44). **Rappels de cours** : vitesse d'un point lié à un solide en rotation : $\vec{V}(P\in i/j) = \vec{\omega}_{ij}\wedge\overrightarrow{OP}$ (si O fixe dans j) ; résultante dynamique $\vec{R}_d(S/0) = \sum m_i\vec{A}(G_i/0)$ ; en régime permanent $\omega_{32}$ cte, dériver deux fois la position. **Rappel de l'énoncé** : $V_a = 0$, $\omega_{32} = 3\,000$ tr/min, $a_3 = 0{,}5$ mm, $M_3 = 350$ g, $a_5 = 120$ mm, $M_5 = 100$ g, loi approchée $\lambda = L_3\cos\theta_{32}+L_4$.
 
 **IV.1 — Analyse du phénomène vibratoire (Q32–Q35).**
 
@@ -350,17 +430,38 @@ $$\lVert R_{d,z}\rVert_{max} = (M_3 a_3 + M_5 L_3)\omega_{32}^2 \approx 141\ \te
 > [!METHODE]
 > Pour identifier la pièce responsable de vibrations : calculer la résultante dynamique de chaque sous-ensemble et comparer les ordres de grandeur des composantes.
 
-**IV.2 — Masses excentrées (Q39–Q41).**
+**IV.2 — Masses excentrées (Q36–Q41).**
 
+### Q36
 > [!INDICATION]
-> Les questions Q36–Q38 (choix des configurations du DR5) sont absentes de l'extraction texte (pages images) et ne sont pas traitées.
+> Une roue située à l'intérieur de la boucle de courroie tourne dans le sens de la poulie motrice ; une roue entraînée par le dos de la courroie tourne en sens inverse.
+
+#### Solution
+Cas 1 et 2 : poulie et roues sont toutes à l'intérieur de la boucle, les deux masses tournent dans le **même sens** que le moteur. Cas 3 et 4 : le galet tendeur fait passer la courroie par son dos sur la roue de gauche ; la roue de droite tourne dans le sens du moteur, la roue de gauche en **sens inverse**.
+
+### Q37
+> [!INDICATION]
+> Chaque masse crée un effort d'inertie tournant. Comparer, pour chaque cas, les composantes verticales et horizontales des deux efforts.
+
+#### Solution
+- **Cas 1** (même sens, masses en phase) : composantes verticales ajoutées, compensation possible, mais vibrations horizontales créées ;
+- **Cas 2** (même sens, masses opposées) : les deux efforts s'annulent à chaque instant, aucune compensation ;
+- **Cas 3** (sens contraires, masses symétriques par rapport à la verticale) : composantes verticales ajoutées, horizontales annulées, compensation possible ;
+- **Cas 4** (sens contraires, une masse en haut quand l'autre est en bas) : composantes verticales annulées, aucune compensation, et vibrations horizontales créées.
+
+### Q38
+> [!INDICATION]
+> Chercher le cas qui compense la verticale sans rien ajouter à l'horizontale.
+
+#### Solution
+On retient le **cas 3**, seul à compenser les vibrations verticales sans créer de vibrations horizontales (masses en haut quand la lame est en bas).
 
 ### Q39
 > [!INDICATION]
-> Chaque masse m, à la distance e de son axe (excentricité, figure 13), tourne à ω32 aux angles θd et θg. Position = e(sinθ x2 + cosθ z2) ; accélération = dérivée seconde en régime permanent = −eω32²(sinθ x2 + cosθ z2). Sommer pour les deux masses.
+> Chaque masse m, à la distance r = 8 mm de son axe (figure 15), tourne à ω32 aux angles θd et θg. Position = r(sinθ x2 + cosθ z2) ; accélération = dérivée seconde en régime permanent = −eω32²(sinθ x2 + cosθ z2). Sommer pour les deux masses.
 
 #### Solution
-$$\boxed{\vec{R}_d(\text{masses}) = -me\omega_{32}^2\left[(\sin\theta_d+\sin\theta_g)\vec{x_2} + (\cos\theta_d+\cos\theta_g)\vec{z_2}\right]}$$
+$$\boxed{\vec{R}_d(\text{masses}) = -mr\omega_{32}^2\left[(\sin\theta_d+\sin\theta_g)\vec{x_2} + (\cos\theta_d+\cos\theta_g)\vec{z_2}\right]}$$
 
 ### Q40
 > [!INDICATION]
@@ -376,9 +477,13 @@ $$\boxed{\theta_g = -\theta_d \quad (2\pi\ \text{près})}$$
 > Avec θg = −θd, il reste R_d,z = −2meω32² cos θd. Pour annuler la composante verticale totale, placer les masses en opposition de phase avec la manivelle (θd = θ32 + π) et égaler les coefficients de ω32² cos θ32.
 
 #### Solution
-$$\boxed{m = \frac{M_3 a_3 + M_5 L_3}{2e} = \frac{1{,}425\times10^{-3}}{2e}\ \text{kg}}$$
+Avec $r = 8$ mm et les masses calées en opposition avec la manivelle, la composante verticale totale a pour maximum $\lvert M_3 a_3 + M_5 L_3 - 2mr\rvert\,\omega_{32}^2$. L'exigence 1.2.2.2 la limite à 40 N :
 
-L'excentricité $e$ est lue sur la figure 13 (image non OCRisée) : l'application numérique dépend de cette lecture, non inventée ici (limite signalée dans la revue ; exigence 1.2.2.2 : seuil de vibration, figure 2, image).
+$$\boxed{m \geq \frac{M_3 a_3 + M_5 L_3 - 40/\omega_{32}^2}{2r} = \frac{1{,}425\times10^{-3} - 4{,}05\times10^{-4}}{0{,}016} \approx 64\ \text{g}}$$
+
+(et $m \leq 114$ g). L'équilibrage vertical est complet, quelle que soit la vitesse, pour :
+
+$$\boxed{m = \frac{M_3 a_3 + M_5 L_3}{2r} = \frac{1{,}425\times10^{-3}}{0{,}016} \approx 89\ \text{g}}$$
 
 **IV.3 — Validation (Q42–Q44).**
 
@@ -387,21 +492,21 @@ L'excentricité $e$ est lue sur la figure 13 (image non OCRisée) : l'applicatio
 > Dans l'expression de Q33, comment dépend la résultante dynamique de ω32 ? Si la vitesse double, que devient l'effort dynamique ?
 
 #### Solution
-$R_d \propto \omega_{32}^2$ : **doubler la vitesse de rotation multiplie par 4 l'effort de coupe dynamique** (et les vibrations). La figure 16 (image) le confirme : à 6 000 tr/min, la version améliorée a un effort de coupe comparable à la version initiale à 3 000 tr/min.
+$R_d \propto \omega_{32}^2$ : **doubler la vitesse de rotation (de 3 000 à 6 000 tr/min) multiplie par 4 les efforts d'inertie** : sans équilibrage, l'effort de coupe et ses fluctuations devraient augmenter fortement avec la vitesse.
 
 ### Q43
 > [!INDICATION]
 > Relire la figure 16 : que valent vibrations et variation d'effort de coupe pour la version améliorée à 6 000 tr/min ?
 
 #### Solution
-Les masses excentrées annulent la composante verticale de la résultante dynamique : vibrations supprimées (exigence 1.2.2.2) et **effort de coupe quasi constant** pendant la phase de coupe (figure 16), ce qui permet de couper deux fois plus vite (6 000 tr/min) avec la même qualité — gain de productivité.
+Sur la figure 16, la version améliorée à 6 000 tr/min présente un effort de coupe d'environ −88 N, plus faible en valeur absolue que celui de la version initiale à 3 000 tr/min (environ −150 N) et plus régulier, alors que les efforts d'inertie auraient dû quadrupler. Les masses excentrées **compensent donc la composante verticale de la résultante dynamique** : elles permettent de doubler la vitesse de coupe en réduisant les vibrations (exigence 1.2.2.2) et les variations de l'effort de coupe (exigence 1.2.1.1).
 
 ### Q44
 > [!INDICATION]
 > Reprendre la démarche dans l'ordre : cinématique → TEC → résultante dynamique → identification → équilibrage → validation, en une dizaine de lignes structurées.
 
 #### Solution
-(1) La cinématique du bielle-manivelle donne $\lambda \approx L_3\cos\theta_{32}+L_4$ et $\dot\lambda = -L_3\omega_{32}\sin\theta_{32}$. (2) Le TEC montre qu'en régime permanent le couple moteur n'est pas constant (termes en $F_c L_3\sin\theta_{32}$ et $M_5 L_3^2\omega_{32}^2\sin\theta_{32}\cos\theta_{32}$). (3) La résultante dynamique de S vaut $-M_3a_3\omega_{32}^2\sin\theta_{32}\vec{x_2} - (M_3a_3+M_5L_3)\omega_{32}^2\cos\theta_{32}\vec{z_2}$ : à 3 000 tr/min, ≈ 17 N selon $\vec{x_2}$ et ≈ 141 N selon $\vec{z_2}$, proportionnelle à $\omega_{32}^2$ → la **lame** est la cause principale des vibrations verticales. (4) Deux masses excentrées synchronisées sur le moteur, symétriques ($\theta_g=-\theta_d$) et en opposition de phase, de masse $m=(M_3a_3+M_5L_3)/(2e)$, annulent cette composante verticale. (5) La figure 16 valide la solution : effort de coupe constant en version améliorée à 6 000 tr/min. Les exigences 1.2.2.2 (vibrations) et la qualité de coupe sont respectées.
+(1) La cinématique du bielle-manivelle donne $\lambda \approx L_3\cos\theta_{32}+L_4$ et $\dot\lambda = -L_3\omega_{32}\sin\theta_{32}$. (2) Le TEC montre qu'en régime permanent le couple moteur n'est pas constant (termes en $F_c L_3\sin\theta_{32}$ et $M_5 L_3^2\omega_{32}^2\sin\theta_{32}\cos\theta_{32}$). (3) La résultante dynamique de S vaut $-M_3a_3\omega_{32}^2\sin\theta_{32}\vec{x_2} - (M_3a_3+M_5L_3)\omega_{32}^2\cos\theta_{32}\vec{z_2}$ : à 3 000 tr/min, ≈ 17 N selon $\vec{x_2}$ et ≈ 141 N selon $\vec{z_2}$, proportionnelle à $\omega_{32}^2$ → la **lame** est la cause principale des vibrations verticales. (4) Deux masses excentrées synchronisées sur le moteur, symétriques ($\theta_g=-\theta_d$) et en opposition de phase, de masse $m=(M_3a_3+M_5L_3)/(2r) \approx 89$ g (cas 3 du DR5), annulent cette composante verticale. (5) La figure 16 valide la solution : à 6 000 tr/min, l'effort de coupe de la version améliorée (environ −88 N) est plus faible et plus régulier que celui de la version initiale à 3 000 tr/min (environ −150 N). Les exigences 1.2.2.2 (résultante dynamique d'au plus 40 N) et 1.2.1.1 (variation de ± 10 %) sont respectées.
 
 #### Compléments de cours — Partie IV (résultante dynamique et équilibrage)
 
@@ -424,4 +529,4 @@ Les masses excentrées annulent la composante verticale de la résultante dynami
 
 **Questions classiques transposables** : Q3 (fonction de transfert d'un moteur CC), Q4/Q7 (codeur : fréquences et résolution), Q8–Q10 (choix d'un PI sur critères), Q18–Q20 (bielle-manivelle et approximation), Q27–Q30 (TEC avec inertie équivalente variable), Q33–Q34 (résultante dynamique et ordres de grandeur), Q39–Q41 (équilibrage par masses excentrées).
 
-**Limites** : Q11–Q16 et Q36–Q38 absentes de l'extraction texte (pages images du PDF) → non traitées ; questions sur images (figures 2, 4, 10–14, 16, DR1–DR5) traitées par la méthode, avec lectures graphiques indicatives (Q8–Q10, Q21, Q23–Q25, Q41–Q42) signalées dans la revue.
+**Lectures graphiques** : les valeurs tirées des figures 4, 12 et 16 (Q8–Q10, Q24–Q25, Q43) sont approchées ; les conclusions n'en dépendent pas à quelques pour cent près.
