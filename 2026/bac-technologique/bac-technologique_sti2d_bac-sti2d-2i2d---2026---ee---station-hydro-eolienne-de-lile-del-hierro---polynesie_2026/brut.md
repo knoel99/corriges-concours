@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité de la session 2026 dure 3 h 30. La partie commune (14 points) étudie le stockage d’eau et d’énergie, le bilan environnemental, l’apport des véhicules électriques au réseau et la supervision du parc. La partie spécifique Énergies et environnement (6 points) porte sur le choix des turbines et des pompes puis sur la réversibilité de la chaîne de puissance d’un véhicule électrique. Les deux parties sont indépendantes et se traitent sur des copies séparées.
@@ -193,7 +195,7 @@ $$\boxed{P_x \approx 735\ \mathrm{N}}$$
 
 En ajoutant les résistances au roulement ($178\ \mathrm{N}$) et à la traînée ($55{,}5\ \mathrm{N}$), on obtient
 
-$$F_{\mathrm{motrice}} = F_{\mathrm{traînée}} + F_{\mathrm{roulement}} + P_x$$
+$$F_{\mathrm{motrice}} = F_{\text{traînée}} + F_{\mathrm{roulement}} + P_x$$
 
 $$\boxed{F_{\mathrm{motrice}} \approx 968\ \mathrm{N}}$$
 
@@ -266,6 +268,8 @@ Le DT8 porte deux adresses IPv4 pour l’éolienne 5. Celle de son interface sur
 ### Q5.2
 
 #### Solution
+
+Après réservation des adresses de réseau et de diffusion, onze bits d’hôte permettent d’adresser $2^{11}-2 = 2\,046$ machines et douze bits en permettent $2^{12}-2 = 4\,094$. Pour accueillir les $2\,500$ machines prévues par l’exigence 1.5.1 du DT1, le préfixe le plus long possible est donc de $32-12 = 20$ bits.
 
 Le réseau exploitant est 172.16.32.0/20 sur le DT8. Le masque comporte vingt bits à 1 suivis de douze bits à 0. Les deux premiers octets valent 255 et le troisième est 11110000 en binaire, soit 240. Le quatrième est nul. On retrouve le masque **255.255.240.0**.
 
