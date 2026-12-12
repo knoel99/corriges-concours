@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 La partie écrite d’histoire des arts du mardi 16 juin 2026 dure 3 h 30. Le candidat choisit un seul sujet et l’indique sur sa copie. L’usage de la calculatrice et du dictionnaire est interdit. Les trois plans présentés ici sont des propositions possibles.
@@ -30,7 +32,7 @@ La composition demande de mobiliser les cinq documents et des connaissances pers
 
 Un *débat* peut porter sur la vraisemblance d’une couverture ou le sens d’un remaniement. Une *polémique* engage publiquement des valeurs. Anatole France qualifie ainsi la destruction des ruines de vandalisme. Le pluriel *les restaurations* invite à comparer les résultats et les contraintes de trois chantiers français. *Depuis le XIXe siècle* demande de suivre l’évolution de leur réception jusqu’à la reconstruction de Notre-Dame après 2019.
 
-**Rappels de cours.** Un relevé consigne par le dessin ou la mesure un état observé. Une élévation représente une face selon un plan vertical. Une restitution propose la forme d’un état incomplet ou disparu, à partir des indices disponibles. Dans la restauration dite stylistique, l’étude d’un système architectural permet de proposer les compléments qui donneront à l’ensemble une cohérence. L’authenticité matérielle se juge à partir de la substance historique conservée. La vraisemblance de la forme et la valeur d’usage fournissent deux autres critères pour évaluer une intervention.
+**Rappels de cours.** Un relevé consigne par le dessin ou la mesure un état observé. Une élévation représente une face selon un plan vertical. Une coupe verticale montre l’intérieur de l’édifice comme si on l’avait tranché de haut en bas. Une restitution propose la forme d’un état incomplet ou disparu, à partir des indices disponibles. Dans la restauration dite stylistique, l’étude d’un système architectural permet de proposer les compléments qui donneront à l’ensemble une cohérence. L’authenticité matérielle se juge à partir de la substance historique conservée. La vraisemblance de la forme et la valeur d’usage fournissent deux autres critères pour évaluer une intervention.
 
 ### Problématique
 
@@ -58,7 +60,7 @@ Le plan suit le travail du restaurateur, du diagnostic à la transformation de l
 ##### Solution
 
 - **I.1 — La sauvegarde des monuments historiques engage un diagnostic.** La création de la commission des Monuments historiques en 1837 donne un cadre à la protection publique. À l’abbatiale de Vézelay, confiée à Viollet-le-Duc en 1840, la consolidation demande de comprendre les poussées des voûtes et l’état des maçonneries.
-- **I.2 — Le dessin rend visible le passage de l’observation à la proposition.** Dans le document 2, les masses de l’enceinte apparaissent dans l’état relevé en haut, puis dans les élévations projetées en bas. L’ajout de couvrements coniques sur plusieurs tours illustre le passage à l’« état complet » défini dans le document 1.
+- **I.2 — Le dessin rend visible le passage de l’observation à la proposition.** La légende du document 2 annonce une élévation de la façade ouest. Sur la planche reproduite page 4, les murs en coupe laissent voir les étages des tours et, dans le projet, les personnages qui les occupent. Chacune des deux coupes du château présente l’état relevé en haut et l’état projeté en bas. L’ajout de couvrements coniques sur plusieurs tours illustre le passage à l’« état complet » défini dans le document 1.
 - *Transition.* Les choix repérables sur le dessin prennent tout leur sens quand on examine les formes et les usages donnés aux édifices restaurés.
 
 #### Partie II — Compléter un édifice engage des choix de formes et d’usages
@@ -97,8 +99,8 @@ Le plan suit le travail du restaurateur, du diagnostic à la transformation de l
 
 | Référence ou exemple | Élément à mobiliser | Rôle dans le plan |
 | --- | --- | --- |
-| Doc. 1 · Eugène Viollet-le-Duc, « Restauration », *Dictionnaire raisonné de l’architecture française du XIe au XVIe siècle*, tome VIII, 1858 selon la notice du sujet | L’« état complet » peut être un état auquel l’édifice n’a jamais correspondu intégralement | I.2, puis III.2 pour la comparaison des doctrines |
-| Doc. 2 · Eugène Viollet-le-Duc, élévation de la façade ouest de Carcassonne, 1853 | La comparaison des deux registres isole les volumes ajoutés aux tours dans le projet | I.2 et II.1 |
+| Doc. 1 · Eugène Viollet-le-Duc, « Restauration », *Dictionnaire raisonné de l’architecture française du XIe au XVIe siècle*, tome VIII, A. Morel, 1866 (la notice du sujet indique B. Bance, 1858) | L’« état complet » peut être un état auquel l’édifice n’a jamais correspondu intégralement | I.2, puis III.2 pour la comparaison des doctrines |
+| Doc. 2 · Eugène Viollet-le-Duc, coupes du château de Carcassonne, état relevé et projet de restauration, 1853 | La comparaison des deux registres isole les volumes ajoutés aux tours dans le projet | I.2 et II.1 |
 | Doc. 3 · Pierrefonds, vue actuelle du salon de réception de l’Empereur, daté de 1865 dans le sujet | La cheminée, les frises et le plafond à poutres donnent une cohérence à l’aménagement du salon | II.2 |
 | Doc. 4 · Anatole France, *Pierre Nozière*, chapitre « Pierrefonds », 1899 | Le texte distingue la justesse de l’aspect restitué de la valeur documentaire des vieilles pierres | III.1 |
 | Doc. 5 · Charles Marville, *Flèche de la cathédrale Notre-Dame de Paris*, vers 1867 | Le cadrage vertical donne à voir le rôle urbain de la flèche et fixe un état du monument | II.3 et III.3 |
@@ -158,7 +160,7 @@ Cette dissertation sans dossier laisse ouvertes l’aire géographique, la péri
 ### Problématique
 
 > [!INDICATION]
-> Comparer deux formes de réussite dans le corpus. Qu’est-ce qui change lorsque l’artiste déplace les règles d’accès ou les critères de reconnaissance ?
+> Comparer deux formes de réussite à partir des exemples choisis au brouillon. Qu’est-ce qui change lorsque l’artiste déplace les règles d’accès ou les critères de reconnaissance ?
 
 ##### Solution
 
@@ -194,7 +196,7 @@ Le plan suit trois modes d’affirmation qui peuvent coexister à une même épo
 
 ##### Solution
 
-- **II.1 — Rosa Bonheur conquiert un terrain d’observation et un format public.** Une autorisation de porter des vêtements masculins l’aide à étudier ses modèles dans des lieux de travail comme les marchés. La variété des allures des chevaux et le format du *Marché aux chevaux*, présenté au Salon de 1853, donnent une ampleur nouvelle à un genre placé au-dessous de la peinture d’histoire.
+- **II.1 — Rosa Bonheur conquiert un terrain d’observation et un format public.** Une autorisation de porter des vêtements masculins l’aide à étudier ses modèles dans des lieux de travail comme les marchés. La variété des allures des chevaux et le format du *Marché aux chevaux*, salué au Salon de 1853, donnent une ampleur nouvelle à un genre placé au-dessous de la peinture d’histoire.
 - **II.2 — Berthe Morisot associe une recherche sur le regard à une exposition indépendante.** Le voile, le regard maternel et les transparences structurent *Le Berceau* (1872). Sa présentation à la première exposition impressionniste à Paris en 1874 relie cette recherche à l’initiative d’un groupe qui crée son propre cadre de diffusion.
 - **II.3 — Loïe Fuller compose avec la lumière et l’étoffe.** Aux Folies-Bergère à partir de 1892, le mouvement de ses bras anime les voiles éclairés. La danseuse affirme par ce dispositif une invention qui tient à la fois au geste et à la technique scénique.
 - *Transition.* L’accès à un public ouvre une carrière. La place accordée aux œuvres dans les collections et dans les récits historiques se joue aussi au sein des institutions.
@@ -213,7 +215,7 @@ Le plan suit trois modes d’affirmation qui peuvent coexister à une même épo
 ##### Solution
 
 - **III.1 — Judy Chicago relie la reconnaissance des femmes à celle de certaines techniques.** Les trente-neuf couverts de *The Dinner Party*, installation collective réalisée de 1974 à 1979, honorent des figures historiques ou mythiques. La céramique et la broderie font partie des moyens qui leur donnent une présence. L’ensemble invite à reconnaître les techniques associées au travail des femmes.
-- **III.2 — Les Guerrilla Girls rendent visibles des décisions de programmation.** L’affiche de 1989 sur le Metropolitan Museum of Art emprunte le corps de *La Grande Odalisque* à Ingres et lui ajoute une tête de gorille. Elle compare la place des femmes parmi les artistes exposés et la fréquence des figures féminines dans les nus. Les chiffres et le détournement d’une œuvre célèbre désignent au public une sélection muséale située dans le temps.
+- **III.2 — Les Guerrilla Girls rendent visibles des décisions de programmation.** L’affiche de 1989 sur le Metropolitan Museum of Art emprunte le corps de *La Grande Odalisque* à Ingres et lui ajoute une tête de gorille. D’après le comptage du collectif dans les salles d’art moderne, les femmes représentent moins de 5 % des artistes exposés, tandis que 85 % des nus sont féminins. Les chiffres et le détournement d’une œuvre célèbre désignent au public une sélection muséale située dans le temps.
 - **III.3 — La reconnaissance s’évalue aussi dans la durée.** La commande et le succès en exposition permettent des carrières. Les décisions d’acquisition et les usages des collections définissent ensuite la place des œuvres dans la mémoire collective.
 
 ### Références et exemples
@@ -302,7 +304,7 @@ La périodisation suit les transformations des lieux et des échanges qui donnen
 ##### Solution
 
 - **I.1 — Les Salons et la presse donnent un écho collectif à des innovations.** En 1905, au Salon d’Automne, les couleurs vives du visage de *Femme au chapeau* d’Henri Matisse heurtent les attentes attachées au portrait. La réunion des tableaux en un lieu et les réactions de la presse, dont celle de Louis Vauxcelles, rendent le fauvisme identifiable dans le débat public.
-- **I.2 — Les ateliers et les marchands créent d’autres formes d’échange.** Les figures anguleuses et l’espace fragmenté des *Demoiselles d’Avignon*, peintes au Bateau-Lavoir en 1907, témoignent d’une expérience d’atelier. Certains visages permettent d’évoquer la circulation de formes d’arts africains via des réseaux coloniaux. Les recherches cubistes se développent ensuite dans le dialogue entre Picasso et Braque, avec le soutien du marchand Kahnweiler qui leur donne accès à des collectionneurs.
+- **I.2 — Les ateliers et les marchands créent d’autres formes d’échange.** Les figures anguleuses et l’espace fragmenté des *Demoiselles d’Avignon*, peintes au Bateau-Lavoir en 1907, témoignent d’une expérience d’atelier. Certains visages permettent d’évoquer la circulation de formes d’arts africains via des réseaux coloniaux. Dès 1907, Braque voit dans l’atelier ce tableau qui ne sera exposé au public qu’en 1916, au Salon d’Antin. Les recherches cubistes d’avant-guerre se développent dans le dialogue entre Picasso et Braque, avec le soutien du marchand Kahnweiler qui leur donne accès à des collectionneurs.
 - **I.3 — Le spectacle réunit des créateurs et des publics de différentes origines.** Le 29 mai 1913, *Le Sacre du printemps* réunit au théâtre des Champs-Élysées la compagnie de Diaghilev, la musique de Stravinski et la chorégraphie de Nijinski. Les accents irréguliers et les appuis frappés bousculent les attentes des spectateurs. Le théâtre offre un lieu de rencontre entre des créateurs réunis par une compagnie internationale et un public parisien.
 - *Transition.* Les bouleversements de 1914–1918 déplacent les foyers d’expérimentation et les voies de diffusion que les créateurs avaient déjà commencé à relier.
 
