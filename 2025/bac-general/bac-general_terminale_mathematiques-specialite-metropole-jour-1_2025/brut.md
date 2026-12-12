@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2025 dure 4 heures. La calculatrice en mode examen et la calculatrice sans mémoire de type collège sont autorisées. Les quatre exercices sont obligatoires.
@@ -28,12 +30,16 @@ $$
 
 Pour chaque groupe, les probabilités conditionnelles des deux rhésus sont complémentaires. Voici les dix valeurs à placer dans l’arbre. Les tirets repèrent les deux branches sans pointillés.
 
-| Premier nœud | Probabilité du groupe | Branche vers $R$ | Branche vers $\overline R$ |
-|---|---:|---:|---:|
-| $A$ | $0{,}45$ | $0{,}85$ | $0{,}15$ |
-| $B$ | $0{,}10$ | $0{,}84$ | $0{,}16$ |
-| $AB$ | $0{,}03$ | $0{,}82$ | $0{,}18$ |
-| $O$ | $0{,}42$ | — | — |
+$$
+\begin{array}{c|c|cc}
+\text{Groupe }G & P(G) & P_G(R) & P_G(\overline R)\\
+\hline
+A & 0{,}45 & 0{,}85 & 0{,}15\\
+B & 0{,}10 & 0{,}84 & 0{,}16\\
+AB & 0{,}03 & 0{,}82 & 0{,}18\\
+O & 0{,}42 & \text{—} & \text{—}
+\end{array}
+$$
 
 ### Q2
 
@@ -315,7 +321,7 @@ $$
 
 #### Solution
 
-Sur $[1\,;\mathrm e]$, on choisit $u(x)=\ln x$ et $v(x)=x^2/2$. Ces deux fonctions sont de classe $\mathcal C^1$. On a $u'(x)=1/x$ et $v'(x)=x$. Par intégration par parties,
+Sur $[1\,;\mathrm e]$, on choisit $u(x)=\ln x$ et $v(x)=x^2/2$. Ces deux fonctions sont dérivables et leurs dérivées $u'(x)=1/x$ et $v'(x)=x$ sont continues sur cet intervalle. Par intégration par parties,
 
 $$
 \begin{aligned}
@@ -346,13 +352,13 @@ Le résultat est exprimé en unités d’aire.
 
 ## Exercice 3
 
-### Q1
+### Q1 — Affirmation 1
 
 #### Solution
 
 **Affirmation 1 vraie.** La représentation proposée définit une droite de vecteur directeur non nul $(-2\,;-1\,;3)$. Pour $t=0$, elle donne $B(3\,;2\,;-1)$. Pour $t=2$, elle donne $A(-1\,;0\,;5)$. C’est donc la droite $(AB)$.
 
-### Q2
+### Q1 — Affirmation 2
 
 #### Solution
 
@@ -367,7 +373,7 @@ $$
 
 Ce produit scalaire est non nul. **L’affirmation 2 est fausse.**
 
-### Q3
+### Q2 — Affirmation 3
 
 #### Solution
 
@@ -375,7 +381,7 @@ En prenant $k=-4$ pour $d$, on obtient le point $I(11\,;12\,;-14)$. Avec $s=5/2$
 
 Les vecteurs directeurs $(1\,;-1\,;2)$ et $(4\,;4\,;-6)$ ne sont pas colinéaires. Les droites sont donc sécantes en $I$, et par conséquent coplanaires. **L’affirmation 3 est fausse.**
 
-### Q4
+### Q3 — Affirmation 4
 
 #### Solution
 
@@ -469,6 +475,8 @@ def seuil():
         n = n + 1
         u = -0.02 * u**2 + 1.3 * u
     return n
+
+print(seuil())
 ```
 
 À chaque test, `u` vaut $u_n$. La boucle parcourt les rangs successifs jusqu’au premier pour lequel $u_n>14$. L’appel `print(seuil())` affiche **18**, soit le nombre d’années au bout duquel le seuil est franchi au relevé annuel.

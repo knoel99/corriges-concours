@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2025 dure 4 heures. Il faut traiter les quatre exercices. La calculatrice en mode examen ou la calculatrice sans mémoire de type collège est autorisée. L’énoncé valorise la qualité des justifications et les traces de recherche.
@@ -47,12 +49,16 @@ $$
 
 Le même calcul aux nœuds $B$ et $AB$ donne le tableau. Les deux branches du nœud $O$ seront chiffrées ensuite. Sur l’arbre, elles sont tracées sans pointillés.
 
-| Premier nœud | Probabilité du groupe | Probabilité de $R$ sachant le groupe | Probabilité de $\overline R$ sachant le groupe |
-|---|---:|---:|---:|
-| $A$ | $0{,}45$ | $0{,}85$ | $0{,}15$ |
-| $B$ | $0{,}10$ | $0{,}84$ | $0{,}16$ |
-| $AB$ | $0{,}03$ | $0{,}82$ | $0{,}18$ |
-| $O$ | $0{,}42$ | — | — |
+$$
+\begin{array}{c|c|cc}
+\text{Groupe }G & P(G) & P_G(R) & P_G(\overline R)\\
+\hline
+A & 0{,}45 & 0{,}85 & 0{,}15\\
+B & 0{,}10 & 0{,}84 & 0{,}16\\
+AB & 0{,}03 & 0{,}82 & 0{,}18\\
+O & 0{,}42 & \text{—} & \text{—}
+\end{array}
+$$
 
 ### Q2
 
@@ -254,7 +260,7 @@ $$
 
 #### Solution
 
-La moyenne est dans $]7\,;7{,}28[$ exactement lorsque sa distance à $7{,}14$ est strictement inférieure à $0{,}14$. L’événement contraire comprend les deux bornes. L’inégalité de Bienaymé–Tchebychev donne
+La moyenne est dans $]7\,;7{,}28[$ exactement lorsque sa distance à $7{,}14$ est strictement inférieure à $0{,}14$. L’événement contraire comprend les deux bornes. Pour tout réel $a>0$, l’inégalité de Bienaymé–Tchebychev donne
 
 $$
 P\bigl(|M_N-E(M_N)|\ge a\bigr)\le\frac{V(M_N)}{a^2}
@@ -405,11 +411,15 @@ $$
 
 Le dénominateur $x$ est strictement positif. Le numérateur $4\ln x+1$ est strictement croissant et s’annule lorsque $\ln x=-1/4$. L’unique abscisse où $f''$ s’annule est donc $x_0=\mathrm e^{-1/4}$.
 
-| Abscisses | Signe de $f''$ | Convexité de $f$ |
-|---|---|---|
-| $0<x<x_0$ | Négatif | Concave |
-| $x_0$ | Nul | Changement de convexité |
-| $x>x_0$ | Positif | Convexe |
+$$
+\begin{array}{c|c|c}
+\text{Abscisses} & \text{Signe de }f'' & \text{Convexité de }f\\
+\hline
+0<x<x_0 & \text{Négatif} & \text{Concave}\\
+x_0 & \text{Nul} & \text{Changement de convexité}\\
+x>x_0 & \text{Positif} & \text{Convexe}
+\end{array}
+$$
 
 **$f$ est concave sur $]0\,;x_0]$ et convexe sur $[x_0\,;+\infty[$.**
 
@@ -470,7 +480,9 @@ $$
 
 #### Solution
 
-On choisit $u(x)=\ln x$ et $v'(x)=x$. Alors $u'(x)=1/x$ et on peut prendre $v(x)=x^2/2$. Le produit $u'v$ est simplement $x/2$. L’intégration par parties donne
+On choisit $u(x)=\ln x$ et $v'(x)=x$. Alors $u'(x)=1/x$ et on peut prendre $v(x)=x^2/2$. Les deux dérivées sont continues sur $[1\,;\mathrm e]$.
+
+Le produit $u'v$ est simplement $x/2$. L’intégration par parties donne
 
 $$
 \begin{aligned}
@@ -524,7 +536,7 @@ L’aire vaut environ $1{,}574$ en unités d’aire.
 
 Une droite est déterminée par un point et un vecteur directeur non nul. Un vecteur normal à un plan est orthogonal à tout vecteur directeur du plan.
 
-### Q1
+### Q1 — Affirmation 1
 
 > [!INDICATION]
 > Lire un point et un vecteur directeur dans la représentation proposée. Comparer ce vecteur à celui obtenu en soustrayant les coordonnées de $A$ à celles de $B$.
@@ -549,7 +561,7 @@ $$
 
 La droite proposée passe par $B$ et a une direction parallèle à celle de $(AB)$. Elle coïncide donc avec $(AB)$. **L’affirmation 1 est vraie.**
 
-### Q2
+### Q1 — Affirmation 2
 
 > [!INDICATION]
 > Tester l’orthogonalité de $\vec n$ avec des vecteurs du plan. Prendre ceux qui joignent l’origine à $A$ et $B$.
@@ -574,7 +586,7 @@ $$
 
 Le second produit scalaire est non nul, donc $\vec n$ ne peut pas être un vecteur normal du plan. **L’affirmation 2 est fausse.**
 
-### Q3
+### Q2 — Affirmation 3
 
 > [!INDICATION]
 > Deux droites qui se coupent sont coplanaires. Chercher des paramètres $k$ et $s$ qui donnent le même point.
@@ -602,7 +614,7 @@ $$
 
 Ainsi $I(11\,;12\,;-14)$ est un point commun. Les vecteurs directeurs $(1\,;-1\,;2)$ et $(4\,;4\,;-6)$ sont non colinéaires, comme le montrent les deux premières composantes. Les droites sont sécantes en $I$. Elles appartiennent au plan passant par $I$ et dirigé par ces deux vecteurs. **L’affirmation 3 est fausse.**
 
-### Q4
+### Q3 — Affirmation 4
 
 > [!INDICATION]
 > Pour calculer la distance, chercher le projeté orthogonal $H$ de $C$ sur le plan. Les coefficients de l’équation cartésienne donnent la direction de $(CH)$.
@@ -771,6 +783,8 @@ def seuil():
         n = n + 1
         u = -0.02 * u**2 + 1.3 * u
     return n
+
+print(seuil())
 ```
 
 À chaque test, `u` vaut $u_n$. La boucle parcourt les relevés dans l’ordre. La convergence vers $15$ garantit qu’elle s’arrête et la condition d’arrêt assure que le rang renvoyé est celui du premier dépassement strict.
