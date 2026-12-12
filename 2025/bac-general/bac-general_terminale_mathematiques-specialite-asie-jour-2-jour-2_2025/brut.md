@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Asie jour 2, jour 2 2025 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Asie 2025, jour 2 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
