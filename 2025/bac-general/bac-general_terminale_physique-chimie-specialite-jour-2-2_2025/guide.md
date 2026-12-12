@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve 25-PYCJ2ME4 dure 3 h 30. La calculatrice en mode examen actif ou sans mémoire est autorisée. Les trois exercices sont indépendants.
@@ -30,16 +32,17 @@ La partie sur le savon est la plus longue. Après 10 min de lecture, on peut lui
 Chaque extrémité ou sommet sans symbole représente un carbone. Les hydrogènes liés aux carbones sont implicites. Les deux oxygènes et les trois liaisons doubles restent visibles dans le tracé à angles droits.
 
 ```text
-      O           │
-      ║           │
+    ┌┄┄┄┄┄┄┄┄┐
+    ┊ O      ┊    │
+    ┊ ║      ┊    │
 ──────╨────O──────┼────┐
-                  │    │
+    └┄┄┄┄┄┄┄┄┘    │    │
                   │    └─────╖
                   │          ║
                   ╘════  ────╨────
 ```
 
-À gauche, un même carbone est lié à deux oxygènes, l’un par liaison double et l’autre par liaison simple. **Entourer sur le tracé le motif $\mathrm{-C(=O)-O-}$, caractéristique de la famille des esters.** Le carbone du groupe est à la jonction sous l’oxygène du haut.
+À gauche, un même carbone est lié à deux oxygènes, l’un par liaison double et l’autre par liaison simple. **Le cadre en pointillés entoure le motif $\mathrm{-C(=O)-O-}$, caractéristique de la famille des esters.** Le carbone du groupe est à la jonction sous l’oxygène du haut.
 
 > [!METHODE]
 > Sur une formule topologique, vérifier la continuité de la chaîne en suivant les traits de sommet en sommet. Le nombre de liaisons de chaque carbone permet de contrôler le nombre d’hydrogènes implicites.
@@ -54,7 +57,7 @@ Chaque extrémité ou sommet sans symbole représente un carbone. Les hydrogène
 L’acide éthanoïque cède un proton et se transforme en son ion conjugué, l’ion éthanoate. L’ion hydroxyde capte ce proton pour former l’eau.
 
 $$
-\boxed{\mathrm{C_2H_4O_2(aq)}+\mathrm{OH^-(aq)}\longrightarrow\mathrm{C_2H_3O_2^-(aq)}+\mathrm{H_2O(\ell)}}
+\boxed{\mathrm{C_2H_4O_2(aq)}+\mathrm{OH^-(aq)}\longrightarrow\mathrm{C_2H_3O_2^-(aq)}+\mathrm{H_2O}(\ell)}
 $$
 
 Les ions sodium de la solution titrante sont spectateurs. Une charge négative figure de chaque côté de l’équation.
@@ -268,19 +271,19 @@ $$
 Le chromatogramme avec APTS autorise, pour ce calcul, à assimiler la phase recueillie à l’ester. Le volume de $9{,}4\ \mathrm{mL}$ donne alors
 
 $$
-n_{\mathrm{ester},\mathrm{isolé}}=\frac{\rho_\mathrm{ester}V_\mathrm{org}}{M_\mathrm{ester}}
+n_{\mathrm{ester},\text{isolé}}=\frac{\rho_\mathrm{ester}V_\mathrm{org}}{M_\mathrm{ester}}
 $$
 
 $$
-n_{\mathrm{ester},\mathrm{isolé}}=\frac{0{,}89\times9{,}4}{196}\ \mathrm{mol}
+n_{\mathrm{ester},\text{isolé}}=\frac{0{,}89\times9{,}4}{196}\ \mathrm{mol}
 $$
 
 $$
-n_{\mathrm{ester},\mathrm{isolé}}\simeq 4{,}27\times10^{-2}\ \mathrm{mol}
+n_{\mathrm{ester},\text{isolé}}\simeq 4{,}27\times10^{-2}\ \mathrm{mol}
 $$
 
 $$
-\eta=\frac{n_{\mathrm{ester},\mathrm{isolé}}}{n_{\mathrm{ester},\max}}
+\eta=\frac{n_{\mathrm{ester},\text{isolé}}}{n_{\mathrm{ester},\max}}
 $$
 
 $$
@@ -308,23 +311,31 @@ Dans la liaison $\mathrm{C=O}$, l’oxygène d’électronégativité $3{,}4$ at
 ### Q13
 
 > [!INDICATION]
-> Repérer, dans les réactifs, le doublet porté par le nucléophile et le site accepteur trouvé en Q12.
+> Repérer, dans les réactifs, le donneur de doublet (nucléophile) et le site accepteur trouvé en Q12.
 
 > [!INDICATION]
 > Vérifier que le carbone respecte la règle de l’octet après formation de sa nouvelle liaison. Repérer sur quel oxygène apparaît la charge négative dans l’intermédiaire.
 
 #### Solution
 
-On recopie la première étape comme suit, avec les groupes carbonés $\mathrm{R_1}$ et $\mathrm{R_2}$ du sujet.
+On recopie la première étape comme suit, avec les groupes carbonés $\mathrm{R_1}$ et $\mathrm{R_2}$ du sujet. Chaque paire de points représente un doublet non liant.
 
 ```text
-R₁–C(=O)–O–R₂ + HO⁻  ⇌  R₁–C(O⁻)(OH)–O–R₂
+       ··                         ··
+  ╭──→ O:                        :O:⁻
+  ╰────║  ╭─────────╮             │
+       ║  │         ··            │  ··
+  R₁───C ←╯    +  ⁻:O─H    ⇌ R₁───C──O──R₂
+       │            ··            │  ··
+      :O:                        :O:
+       │                          │
+       R₂                         H
 ```
 
-Sur le schéma des réactifs, placer **deux flèches courbes**.
+Les **deux flèches courbes** montrent comment les doublets se déplacent.
 
-1. Faire partir la première flèche d’un doublet non liant de l’oxygène de l’ion hydroxyde et la faire pointer vers le carbone du carbonyle. Une liaison entre ces deux atomes est créée.
-2. Faire partir la seconde flèche du doublet $\pi$ de la liaison $\mathrm{C=O}$ et la faire pointer vers l’oxygène de cette liaison. La liaison devient simple et cet oxygène porte la charge négative de l’intermédiaire.
+1. La première flèche part d’un doublet non liant de l’oxygène de l’ion hydroxyde et pointe vers le carbone du carbonyle. Une liaison entre ces deux atomes est créée.
+2. La seconde flèche part de l’un des deux doublets liants de $\mathrm{C=O}$ et pointe vers l’oxygène de cette liaison. La liaison devient simple et cet oxygène porte la charge négative de l’intermédiaire.
 
 Le carbone central a ainsi quatre liaisons simples. La charge totale est $-1$ avant et après l’étape.
 
@@ -410,7 +421,7 @@ Les rapports sous la racine sont sans unité. L’incertitude-type sur le titre 
 
 #### Solution
 
-La valeur mesurée de $17{,}6\ {}^\circ\mathrm{f}$ classe l’eau titrée parmi les eaux moyennement dures. Elle correspond à une concentration en ions calcium et magnésium inférieure à celle de l’eau à $30\ {}^\circ\mathrm{f}$. Ceux-ci précipitent une partie des ions carboxylate. À quantité de savon égale, moins d’ions carboxylate précipitent dans l’eau titrée, et davantage restent disponibles pour le moussage. **Le pouvoir moussant est donc plus important dans l’eau titrée.**
+La valeur mesurée de $17{,}6\ {}^\circ\mathrm{f}$ classe l’eau titrée parmi les eaux moyennement dures. Elle correspond à une concentration totale en ions calcium et magnésium inférieure à celle de l’eau à $30\ {}^\circ\mathrm{f}$. Ceux-ci précipitent une partie des ions carboxylate. À volume d’eau et quantité de savon égaux, moins d’ions carboxylate précipitent dans l’eau titrée, et davantage restent disponibles pour le moussage. **Le pouvoir moussant est donc plus important dans l’eau titrée.**
 
 ## Exercice 2 — Jeu de billes et gravité (5 points)
 
