@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 **Présentation du sujet**
 
 En 3 h 30, le candidat traite un seul des deux sujets proposés et en inscrit le numéro sur sa copie. Chaque sujet comprend une synthèse en anglais d’environ 500 mots à partir de trois documents (16 points), puis la traduction en français d’un passage imposé (4 points). Le sujet 1 porte sur la rencontre entre deux mondes en Amérique, le sujet 2 sur la présence et l’héritage de Shakespeare.
@@ -20,7 +22,7 @@ Each document makes a place of arrival into a threshold. In Dunbar’s entry for
 
 * * *
 
-Blake and Cather show how people improvise ways of communicating. Dunbar’s wry remarks about the amount of sugar one visitor puts into his coffee convey a familiarity that develops alongside the slow pantomime. The man he calls “the quiet one” and Dunbar teach each other words, and getting the sounds right takes time. While Krajiek interprets for Mr Shimerda, Cather brings Jim and Ántonia together through movement and touch. The children run towards the creek, Jim points to the golden treetops, and Ántonia squeezes his hand. Jim takes her gesture as a sign that she is glad he has come. Coppola’s still likewise asks the viewer to read the boy’s expression, leaving his reaction to the new country open.
+Blake and Cather show how people improvise ways of communicating. Dunbar’s wry remarks about the amount of sugar one visitor puts into his coffee convey a familiarity that develops alongside the slow pantomime. The man he calls “the quiet one” and Dunbar teach each other words, and getting the sounds right takes time. While Krajiek interprets for Mr Shimerda, Cather brings Jim and Ántonia together through movement and touch. Before they race towards Squaw Creek, Jim points to the golden treetops and Ántonia squeezes his hand. Jim takes her gesture as a sign that she is glad he has come. Coppola’s still likewise asks the viewer to read the boy’s expression, leaving his reaction to the new country open.
 
 * * *
 
@@ -54,7 +56,7 @@ The documents first show the public forms taken by Shakespeare’s prestige. The
 
 * * *
 
-The documents then test who can participate in that heritage. The campaign advertises family activities and tickets from £5 alongside the reviews, inviting commuters to become spectators. In Emery’s report, only two of the nine teenagers say they would have come without rap. Some describe their school experience of Shakespeare as boring. Asimov carries this gap between admiration and access into fiction. His Shakespeare needs help with modern idioms and historical references. Welch enrols him under an assumed name, and Robertson, who teaches a course devoted to Shakespeare, ends up failing him. The dialogue prepares that irony through the professor’s disbelief and Welch’s familiar references to “Bill”.
+The documents then test who can participate in that heritage. The campaign advertises family activities and tickets from £5 alongside the reviews, inviting commuters to become spectators. In Emery’s report, only two of the nine teenagers say they would have come without rap. Some describe their school experience of Shakespeare as boring. Asimov carries this gap between admiration and access into fiction. His Shakespeare needs help with modern idioms and historical references. Welch enrols him under an assumed name, and Robertson, who teaches a course devoted to Shakespeare, ends up failing him. The dialogue prepares that irony through the professor’s disbelief and Welch’s use of “poor Bill”.
 
 * * *
 
