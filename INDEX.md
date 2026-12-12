@@ -781,6 +781,8 @@
 | 2022 | Bac technologique | STI2D | Corrigé — STI2D - 2I2D ITEC - mayotte-2022 Photovoltaique | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-sti2d---2i2d-itec---mayotte-2022-photovoltaique_2022/brut.md) | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-sti2d---2i2d-itec---mayotte-2022-photovoltaique_2022/guide.md) |
 | 2022 | Bac technologique | STI2D | Corrigé — sti2d 2i2d ee mayotte 2022 photovoltaique | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-sti2d-2i2d-ee-mayotte-2022-photovoltaique_2022/brut.md) | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-sti2d-2i2d-ee-mayotte-2022-photovoltaique_2022/guide.md) |
 | 2022 | Bac technologique | STI2D | Corrigé — sti2d 2i2d sin mayotte 2022 | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-sti2d-2i2d-sin-mayotte-2022_2022/brut.md) | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-sti2d-2i2d-sin-mayotte-2022_2022/guide.md) |
+| 2021 | Bac technologique | STI2D | Corrigé — STI2D sept-2021-sujet -ITEC (septembre) | [md](2021/bac-technologique/bac-technologique_sti2d_corrige-sti2d-sept-2021-sujet--itec-septembre_2021/brut.md) | [md](2021/bac-technologique/bac-technologique_sti2d_corrige-sti2d-sept-2021-sujet--itec-septembre_2021/guide.md) |
+| 2021 | Bac technologique | STI2D | Corrigé — STI2D sept-2021-sujet -SIN (septembre) | [md](2021/bac-technologique/bac-technologique_sti2d_corrige-sti2d-sept-2021-sujet--sin-septembre_2021/brut.md) | [md](2021/bac-technologique/bac-technologique_sti2d_corrige-sti2d-sept-2021-sujet--sin-septembre_2021/guide.md) |
 | 2021 | Bac technologique | STI2D | EDS 2I2D et EE 2021 (mars) | [md](2021/bac-technologique/bac-technologique_sti2d_eds-2i2d-et-ee-2021-mars_2021/brut.md) | [md](2021/bac-technologique/bac-technologique_sti2d_eds-2i2d-et-ee-2021-mars_2021/guide.md) |
 | 2018 | Bac technologique | STI2D | Enseignements technologiques transversaux - Bac STI2D - Métropole septembre 2018 | [md](2018/bac-technologique/bac-technologique_sti2d_enseignements-technologiques-transversaux---bac-sti2d---metropole-septembre-2018_2018/brut.md) | [md](2018/bac-technologique/bac-technologique_sti2d_enseignements-technologiques-transversaux---bac-sti2d---metropole-septembre-2018_2018/guide.md) |
 | 2018 | Bac technologique | STI2D | Enseignements technologiques transversaux - Bac STI2D - Polynésie - Juin 2018 | [md](2018/bac-technologique/bac-technologique_sti2d_enseignements-technologiques-transversaux---bac-sti2d---polynesie---juin-2018_2018/brut.md) | [md](2018/bac-technologique/bac-technologique_sti2d_enseignements-technologiques-transversaux---bac-sti2d---polynesie---juin-2018_2018/guide.md) |
@@ -913,6 +915,8 @@
 | 2024 | BCE | B/L | Sciences sociales B/L (Audencia-ESSEC-HEC) | [md](2024/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2024/brut.md) | [md](2024/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2024/guide.md) |
 | 2025 | BCE | B/L | Sciences sociales B/L (Audencia-ESSEC-HEC) | [md](2025/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2025/brut.md) | [md](2025/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2025/guide.md) |
 | 2026 | BCE | B/L | Sciences sociales B/L (Audencia-ESSEC-HEC) | [md](2026/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2026/brut.md) | [md](2026/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2026/guide.md) |
+| 2020 | BCE | BEL | Contraction de texte (HEC) | [md](2020/bce/bce_bel_contraction-de-texte-hec_2020/brut.md) | [md](2020/bce/bce_bel_contraction-de-texte-hec_2020/guide.md) |
+| 2021 | BCE | BEL | Contraction de texte (HEC) | [md](2021/bce/bce_bel_contraction-de-texte-hec_2021/brut.md) | [md](2021/bce/bce_bel_contraction-de-texte-hec_2021/guide.md) |
 | 2022 | BCE | BEL | Contraction de texte (HEC) | [md](2022/bce/bce_bel_contraction-de-texte-hec_2022/brut.md) | [md](2022/bce/bce_bel_contraction-de-texte-hec_2022/guide.md) |
 | 2023 | BCE | BEL | Dissertation littéraire ou philosophique (ESSEC-HEC) | [md](2023/bce/bce_bel_dissertation-litteraire-ou-philosophique-essec-hec_2023/brut.md) | [md](2023/bce/bce_bel_dissertation-litteraire-ou-philosophique-essec-hec_2023/guide.md) |
 | 2024 | BCE | BEL | Dissertation littéraire ou philosophique (ESSEC-HEC) | [md](2024/bce/bce_bel_dissertation-litteraire-ou-philosophique-essec-hec_2024/brut.md) | [md](2024/bce/bce_bel_dissertation-litteraire-ou-philosophique-essec-hec_2024/guide.md) |
@@ -1003,8 +1007,12 @@
 | 2025 | BCE | ECG | Synthèse de textes (ESCP-HEC) | [md](2025/bce/bce_ecg_synthese-de-textes-escp-hec_2025/brut.md) | [md](2025/bce/bce_ecg_synthese-de-textes-escp-hec_2025/guide.md) |
 | 2026 | BCE | ECG | Synthèse de textes (ESCP-HEC) | [md](2026/bce/bce_ecg_synthese-de-textes-escp-hec_2026/brut.md) | [md](2026/bce/bce_ecg_synthese-de-textes-escp-hec_2026/guide.md) |
 | 2019 | BCE | ECS | Contraction de texte (HEC) | [md](2019/bce/bce_ecs_contraction-de-texte-hec_2019/brut.md) | [md](2019/bce/bce_ecs_contraction-de-texte-hec_2019/guide.md) |
+| 2020 | BCE | ECS | Contraction de texte (HEC) | [md](2020/bce/bce_ecs_contraction-de-texte-hec_2020/brut.md) | [md](2020/bce/bce_ecs_contraction-de-texte-hec_2020/guide.md) |
+| 2021 | BCE | ECS | Contraction de texte (HEC) | [md](2021/bce/bce_ecs_contraction-de-texte-hec_2021/brut.md) | [md](2021/bce/bce_ecs_contraction-de-texte-hec_2021/guide.md) |
 | 2022 | BCE | ECS | Contraction de texte (HEC) | [md](2022/bce/bce_ecs_contraction-de-texte-hec_2022/brut.md) | [md](2022/bce/bce_ecs_contraction-de-texte-hec_2022/guide.md) |
 | 2019 | BCE | ECS | Culture générale (emlyon-HEC) | [md](2019/bce/bce_ecs_culture-generale-emlyon-hec_2019/brut.md) | [md](2019/bce/bce_ecs_culture-generale-emlyon-hec_2019/guide.md) |
+| 2020 | BCE | ECS | Culture générale (emlyon-HEC) | [md](2020/bce/bce_ecs_culture-generale-emlyon-hec_2020/brut.md) | [md](2020/bce/bce_ecs_culture-generale-emlyon-hec_2020/guide.md) |
+| 2021 | BCE | ECS | Culture générale (emlyon-HEC) | [md](2021/bce/bce_ecs_culture-generale-emlyon-hec_2021/brut.md) | [md](2021/bce/bce_ecs_culture-generale-emlyon-hec_2021/guide.md) |
 | 2022 | BCE | ECS | Culture générale (emlyon-HEC) | [md](2022/bce/bce_ecs_culture-generale-emlyon-hec_2022/brut.md) | [md](2022/bce/bce_ecs_culture-generale-emlyon-hec_2022/guide.md) |
 | 2019 | BCE | ECS | Mathématiques 2 S (ESCP-HEC) | [md](2019/bce/bce_ecs_mathematiques-2-s-escp-hec_2019/brut.md) | [md](2019/bce/bce_ecs_mathematiques-2-s-escp-hec_2019/guide.md) |
 | 2020 | BCE | ECS | Mathématiques 2 S (ESCP-HEC) | [md](2020/bce/bce_ecs_mathematiques-2-s-escp-hec_2020/brut.md) | [md](2020/bce/bce_ecs_mathematiques-2-s-escp-hec_2020/guide.md) |
@@ -1016,9 +1024,13 @@
 | 2022 | BCE | ECS | Mathématiques S (ESSEC-HEC) | [md](2022/bce/bce_ecs_mathematiques-s-essec-hec_2022/brut.md) | [md](2022/bce/bce_ecs_mathematiques-s-essec-hec_2022/guide.md) |
 | 2017 | BCE | ECS | Mathématiques S (HEC) | [md](2017/bce/bce_ecs_mathematiques-s-hec_2017/brut.md) | [md](2017/bce/bce_ecs_mathematiques-s-hec_2017/guide.md) |
 | 2018 | BCE | ECS | Mathématiques S (HEC) | [md](2018/bce/bce_ecs_mathematiques-s-hec_2018/brut.md) | [md](2018/bce/bce_ecs_mathematiques-s-hec_2018/guide.md) |
+| 2020 | BCE | ECT | Contraction de texte (HEC) | [md](2020/bce/bce_ect_contraction-de-texte-hec_2020/brut.md) | [md](2020/bce/bce_ect_contraction-de-texte-hec_2020/guide.md) |
+| 2021 | BCE | ECT | Contraction de texte (HEC) | [md](2021/bce/bce_ect_contraction-de-texte-hec_2021/brut.md) | [md](2021/bce/bce_ect_contraction-de-texte-hec_2021/guide.md) |
 | 2022 | BCE | ECT | Contraction de texte (HEC) | [md](2022/bce/bce_ect_contraction-de-texte-hec_2022/brut.md) | [md](2022/bce/bce_ect_contraction-de-texte-hec_2022/guide.md) |
 | 2025 | BCE | ECT | Culture générale (Audencia) | [md](2025/bce/bce_ect_culture-generale-audencia_2025/brut.md) | [md](2025/bce/bce_ect_culture-generale-audencia_2025/guide.md) |
 | 2026 | BCE | ECT | Culture générale (Audencia) | [md](2026/bce/bce_ect_culture-generale-audencia_2026/brut.md) | [md](2026/bce/bce_ect_culture-generale-audencia_2026/guide.md) |
+| 2020 | BCE | ECT | Culture générale (emlyon-HEC) | [md](2020/bce/bce_ect_culture-generale-emlyon-hec_2020/brut.md) | [md](2020/bce/bce_ect_culture-generale-emlyon-hec_2020/guide.md) |
+| 2021 | BCE | ECT | Culture générale (emlyon-HEC) | [md](2021/bce/bce_ect_culture-generale-emlyon-hec_2021/brut.md) | [md](2021/bce/bce_ect_culture-generale-emlyon-hec_2021/guide.md) |
 | 2022 | BCE | ECT | Culture générale (emlyon-HEC) | [md](2022/bce/bce_ect_culture-generale-emlyon-hec_2022/brut.md) | [md](2022/bce/bce_ect_culture-generale-emlyon-hec_2022/guide.md) |
 | 2025 | BCE | ECT | Culture générale (Excelia) | [md](2025/bce/bce_ect_culture-generale-excelia_2025/brut.md) | [md](2025/bce/bce_ect_culture-generale-excelia_2025/guide.md) |
 | 2026 | BCE | ECT | Culture générale (Excelia) | [md](2026/bce/bce_ect_culture-generale-excelia_2026/brut.md) | [md](2026/bce/bce_ect_culture-generale-excelia_2026/guide.md) |
@@ -1050,6 +1062,8 @@
 | 2026 | BCE | ECT | Synthèse de textes (ESCP-HEC) | [md](2026/bce/bce_ect_synthese-de-textes-escp-hec_2026/brut.md) | [md](2026/bce/bce_ect_synthese-de-textes-escp-hec_2026/guide.md) |
 | 2017 | BEL | AL | Allemand (commentaire et traduction) | [md](2017/bel/bel_al_allemand-commentaire-et-traduction_2017/brut.md) | [md](2017/bel/bel_al_allemand-commentaire-et-traduction_2017/guide.md) |
 | 2019 | BEL | AL | Allemand (commentaire et traduction) | [md](2019/bel/bel_al_allemand-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_allemand-commentaire-et-traduction_2019/guide.md) |
+| 2020 | BEL | AL | Allemand (commentaire et traduction) | [md](2020/bel/bel_al_allemand-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_allemand-commentaire-et-traduction_2020/guide.md) |
+| 2021 | BEL | AL | Allemand (commentaire et traduction) | [md](2021/bel/bel_al_allemand-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_allemand-commentaire-et-traduction_2021/guide.md) |
 | 2022 | BEL | AL | Allemand (commentaire et traduction) | [md](2022/bel/bel_al_allemand-commentaire-et-traduction_2022/brut.md) | [md](2022/bel/bel_al_allemand-commentaire-et-traduction_2022/guide.md) |
 | 2023 | BEL | AL | Allemand (commentaire et traduction) | [md](2023/bel/bel_al_allemand-commentaire-et-traduction_2023/brut.md) | [md](2023/bel/bel_al_allemand-commentaire-et-traduction_2023/guide.md) |
 | 2024 | BEL | AL | Allemand (commentaire et traduction) | [md](2024/bel/bel_al_allemand-commentaire-et-traduction_2024/brut.md) | [md](2024/bel/bel_al_allemand-commentaire-et-traduction_2024/guide.md) |
@@ -1057,6 +1071,8 @@
 | 2026 | BEL | AL | Allemand (commentaire et traduction) | [md](2026/bel/bel_al_allemand-commentaire-et-traduction_2026/brut.md) | [md](2026/bel/bel_al_allemand-commentaire-et-traduction_2026/guide.md) |
 | 2017 | BEL | AL | Allemand (thème Lyon) | [md](2017/bel/bel_al_allemand-theme-lyon_2017/brut.md) | [md](2017/bel/bel_al_allemand-theme-lyon_2017/guide.md) |
 | 2019 | BEL | AL | Allemand (thème Lyon) | [md](2019/bel/bel_al_allemand-theme-lyon_2019/brut.md) | [md](2019/bel/bel_al_allemand-theme-lyon_2019/guide.md) |
+| 2020 | BEL | AL | Allemand (thème Lyon) | [md](2020/bel/bel_al_allemand-theme-lyon_2020/brut.md) | [md](2020/bel/bel_al_allemand-theme-lyon_2020/guide.md) |
+| 2021 | BEL | AL | Allemand (thème Lyon) | [md](2021/bel/bel_al_allemand-theme-lyon_2021/brut.md) | [md](2021/bel/bel_al_allemand-theme-lyon_2021/guide.md) |
 | 2022 | BEL | AL | Allemand (thème Lyon) | [md](2022/bel/bel_al_allemand-theme-lyon_2022/brut.md) | [md](2022/bel/bel_al_allemand-theme-lyon_2022/guide.md) |
 | 2023 | BEL | AL | Allemand (thème Lyon) | [md](2023/bel/bel_al_allemand-theme-lyon_2023/brut.md) | [md](2023/bel/bel_al_allemand-theme-lyon_2023/guide.md) |
 | 2024 | BEL | AL | Allemand (thème Lyon) | [md](2024/bel/bel_al_allemand-theme-lyon_2024/brut.md) | [md](2024/bel/bel_al_allemand-theme-lyon_2024/guide.md) |
@@ -1065,6 +1081,8 @@
 | 2026 | BEL | AL | Allemand (version et thème Ulm) | [md](2026/bel/bel_al_allemand-version-et-theme-ulm_2026/brut.md) | [md](2026/bel/bel_al_allemand-version-et-theme-ulm_2026/guide.md) |
 | 2017 | BEL | AL | Anglais (commentaire et traduction) | [md](2017/bel/bel_al_anglais-commentaire-et-traduction_2017/brut.md) | [md](2017/bel/bel_al_anglais-commentaire-et-traduction_2017/guide.md) |
 | 2019 | BEL | AL | Anglais (commentaire et traduction) | [md](2019/bel/bel_al_anglais-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_anglais-commentaire-et-traduction_2019/guide.md) |
+| 2020 | BEL | AL | Anglais (commentaire et traduction) | [md](2020/bel/bel_al_anglais-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_anglais-commentaire-et-traduction_2020/guide.md) |
+| 2021 | BEL | AL | Anglais (commentaire et traduction) | [md](2021/bel/bel_al_anglais-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_anglais-commentaire-et-traduction_2021/guide.md) |
 | 2022 | BEL | AL | Anglais (commentaire et traduction) | [md](2022/bel/bel_al_anglais-commentaire-et-traduction_2022/brut.md) | [md](2022/bel/bel_al_anglais-commentaire-et-traduction_2022/guide.md) |
 | 2023 | BEL | AL | Anglais (commentaire et traduction) | [md](2023/bel/bel_al_anglais-commentaire-et-traduction_2023/brut.md) | [md](2023/bel/bel_al_anglais-commentaire-et-traduction_2023/guide.md) |
 | 2024 | BEL | AL | Anglais (commentaire et traduction) | [md](2024/bel/bel_al_anglais-commentaire-et-traduction_2024/brut.md) | [md](2024/bel/bel_al_anglais-commentaire-et-traduction_2024/guide.md) |
@@ -1079,12 +1097,16 @@
 | 2026 | BEL | AL | Anglais (oral tronc commun 23 juin) | [md](2026/bel/bel_al_anglais-oral-tronc-commun-23-juin_2026/brut.md) | [md](2026/bel/bel_al_anglais-oral-tronc-commun-23-juin_2026/guide.md) |
 | 2017 | BEL | AL | Anglais (thème Lyon) | [md](2017/bel/bel_al_anglais-theme-lyon_2017/brut.md) | [md](2017/bel/bel_al_anglais-theme-lyon_2017/guide.md) |
 | 2019 | BEL | AL | Anglais (thème Lyon) | [md](2019/bel/bel_al_anglais-theme-lyon_2019/brut.md) | [md](2019/bel/bel_al_anglais-theme-lyon_2019/guide.md) |
+| 2020 | BEL | AL | Anglais (thème Lyon) | [md](2020/bel/bel_al_anglais-theme-lyon_2020/brut.md) | [md](2020/bel/bel_al_anglais-theme-lyon_2020/guide.md) |
+| 2021 | BEL | AL | Anglais (thème Lyon) | [md](2021/bel/bel_al_anglais-theme-lyon_2021/brut.md) | [md](2021/bel/bel_al_anglais-theme-lyon_2021/guide.md) |
 | 2022 | BEL | AL | Anglais (thème Lyon) | [md](2022/bel/bel_al_anglais-theme-lyon_2022/brut.md) | [md](2022/bel/bel_al_anglais-theme-lyon_2022/guide.md) |
 | 2023 | BEL | AL | Anglais (thème Lyon) | [md](2023/bel/bel_al_anglais-theme-lyon_2023/brut.md) | [md](2023/bel/bel_al_anglais-theme-lyon_2023/guide.md) |
 | 2024 | BEL | AL | Anglais (thème Lyon) | [md](2024/bel/bel_al_anglais-theme-lyon_2024/brut.md) | [md](2024/bel/bel_al_anglais-theme-lyon_2024/guide.md) |
 | 2025 | BEL | AL | Anglais (thème Lyon) | [md](2025/bel/bel_al_anglais-theme-lyon_2025/brut.md) | [md](2025/bel/bel_al_anglais-theme-lyon_2025/guide.md) |
 | 2026 | BEL | AL | Anglais (thème Lyon) | [md](2026/bel/bel_al_anglais-theme-lyon_2026/brut.md) | [md](2026/bel/bel_al_anglais-theme-lyon_2026/guide.md) |
 | 2026 | BEL | AL | Anglais (version et thème Ulm) | [md](2026/bel/bel_al_anglais-version-et-theme-ulm_2026/brut.md) | [md](2026/bel/bel_al_anglais-version-et-theme-ulm_2026/guide.md) |
+| 2020 | BEL | AL | Arabe (commentaire et traduction) | [md](2020/bel/bel_al_arabe-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_arabe-commentaire-et-traduction_2020/guide.md) |
+| 2021 | BEL | AL | Arabe (commentaire et traduction) | [md](2021/bel/bel_al_arabe-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_arabe-commentaire-et-traduction_2021/guide.md) |
 | 2022 | BEL | AL | Arabe (commentaire et traduction) | [md](2022/bel/bel_al_arabe-commentaire-et-traduction_2022/brut.md) | [md](2022/bel/bel_al_arabe-commentaire-et-traduction_2022/guide.md) |
 | 2023 | BEL | AL | Arabe (commentaire et traduction) | [md](2023/bel/bel_al_arabe-commentaire-et-traduction_2023/brut.md) | [md](2023/bel/bel_al_arabe-commentaire-et-traduction_2023/guide.md) |
 | 2024 | BEL | AL | Arabe (commentaire et traduction) | [md](2024/bel/bel_al_arabe-commentaire-et-traduction_2024/brut.md) | [md](2024/bel/bel_al_arabe-commentaire-et-traduction_2024/guide.md) |
@@ -1095,6 +1117,8 @@
 | 2025 | BEL | AL | Arabe (thème Lyon) | [md](2025/bel/bel_al_arabe-theme-lyon_2025/brut.md) | [md](2025/bel/bel_al_arabe-theme-lyon_2025/guide.md) |
 | 2026 | BEL | AL | Arabe (thème Lyon) | [md](2026/bel/bel_al_arabe-theme-lyon_2026/brut.md) | [md](2026/bel/bel_al_arabe-theme-lyon_2026/guide.md) |
 | 2019 | BEL | AL | Chinois (commentaire et traduction) | [md](2019/bel/bel_al_chinois-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_chinois-commentaire-et-traduction_2019/guide.md) |
+| 2020 | BEL | AL | Chinois (commentaire et traduction) | [md](2020/bel/bel_al_chinois-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_chinois-commentaire-et-traduction_2020/guide.md) |
+| 2021 | BEL | AL | Chinois (commentaire et traduction) | [md](2021/bel/bel_al_chinois-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_chinois-commentaire-et-traduction_2021/guide.md) |
 | 2022 | BEL | AL | Chinois (commentaire et traduction) | [md](2022/bel/bel_al_chinois-commentaire-et-traduction_2022/brut.md) | [md](2022/bel/bel_al_chinois-commentaire-et-traduction_2022/guide.md) |
 | 2023 | BEL | AL | Chinois (commentaire et traduction) | [md](2023/bel/bel_al_chinois-commentaire-et-traduction_2023/brut.md) | [md](2023/bel/bel_al_chinois-commentaire-et-traduction_2023/guide.md) |
 | 2024 | BEL | AL | Chinois (commentaire et traduction) | [md](2024/bel/bel_al_chinois-commentaire-et-traduction_2024/brut.md) | [md](2024/bel/bel_al_chinois-commentaire-et-traduction_2024/guide.md) |
@@ -1102,6 +1126,8 @@
 | 2026 | BEL | AL | Chinois (commentaire et traduction) | [md](2026/bel/bel_al_chinois-commentaire-et-traduction_2026/brut.md) | [md](2026/bel/bel_al_chinois-commentaire-et-traduction_2026/guide.md) |
 | 2017 | BEL | AL | Chinois (thème Lyon) | [md](2017/bel/bel_al_chinois-theme-lyon_2017/brut.md) | [md](2017/bel/bel_al_chinois-theme-lyon_2017/guide.md) |
 | 2019 | BEL | AL | Chinois (thème Lyon) | [md](2019/bel/bel_al_chinois-theme-lyon_2019/brut.md) | [md](2019/bel/bel_al_chinois-theme-lyon_2019/guide.md) |
+| 2020 | BEL | AL | Chinois (thème Lyon) | [md](2020/bel/bel_al_chinois-theme-lyon_2020/brut.md) | [md](2020/bel/bel_al_chinois-theme-lyon_2020/guide.md) |
+| 2021 | BEL | AL | Chinois (thème Lyon) | [md](2021/bel/bel_al_chinois-theme-lyon_2021/brut.md) | [md](2021/bel/bel_al_chinois-theme-lyon_2021/guide.md) |
 | 2022 | BEL | AL | Chinois (thème Lyon) | [md](2022/bel/bel_al_chinois-theme-lyon_2022/brut.md) | [md](2022/bel/bel_al_chinois-theme-lyon_2022/guide.md) |
 | 2023 | BEL | AL | Chinois (thème Lyon) | [md](2023/bel/bel_al_chinois-theme-lyon_2023/brut.md) | [md](2023/bel/bel_al_chinois-theme-lyon_2023/guide.md) |
 | 2024 | BEL | AL | Chinois (thème Lyon) | [md](2024/bel/bel_al_chinois-theme-lyon_2024/brut.md) | [md](2024/bel/bel_al_chinois-theme-lyon_2024/guide.md) |
@@ -1127,6 +1153,8 @@
 | 2025 | BEL | AL | Deuxième composition de philosophie (Lyon) | [md](2025/bel/bel_al_deuxieme-composition-de-philosophie-lyon_2025/brut.md) | [md](2025/bel/bel_al_deuxieme-composition-de-philosophie-lyon_2025/guide.md) |
 | 2026 | BEL | AL | Deuxième composition de philosophie (Lyon) | [md](2026/bel/bel_al_deuxieme-composition-de-philosophie-lyon_2026/brut.md) | [md](2026/bel/bel_al_deuxieme-composition-de-philosophie-lyon_2026/guide.md) |
 | 2019 | BEL | AL | Espagnol (commentaire et traduction) | [md](2019/bel/bel_al_espagnol-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_espagnol-commentaire-et-traduction_2019/guide.md) |
+| 2020 | BEL | AL | Espagnol (commentaire et traduction) | [md](2020/bel/bel_al_espagnol-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_espagnol-commentaire-et-traduction_2020/guide.md) |
+| 2021 | BEL | AL | Espagnol (commentaire et traduction) | [md](2021/bel/bel_al_espagnol-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_espagnol-commentaire-et-traduction_2021/guide.md) |
 | 2022 | BEL | AL | Espagnol (commentaire et traduction) | [md](2022/bel/bel_al_espagnol-commentaire-et-traduction_2022/brut.md) | [md](2022/bel/bel_al_espagnol-commentaire-et-traduction_2022/guide.md) |
 | 2023 | BEL | AL | Espagnol (commentaire et traduction) | [md](2023/bel/bel_al_espagnol-commentaire-et-traduction_2023/brut.md) | [md](2023/bel/bel_al_espagnol-commentaire-et-traduction_2023/guide.md) |
 | 2024 | BEL | AL | Espagnol (commentaire et traduction) | [md](2024/bel/bel_al_espagnol-commentaire-et-traduction_2024/brut.md) | [md](2024/bel/bel_al_espagnol-commentaire-et-traduction_2024/guide.md) |
@@ -1140,6 +1168,8 @@
 | 2026 | BEL | AL | Espagnol (oral tronc commun) | [md](2026/bel/bel_al_espagnol-oral-tronc-commun_2026/brut.md) | [md](2026/bel/bel_al_espagnol-oral-tronc-commun_2026/guide.md) |
 | 2017 | BEL | AL | Espagnol (thème Lyon) | [md](2017/bel/bel_al_espagnol-theme-lyon_2017/brut.md) | [md](2017/bel/bel_al_espagnol-theme-lyon_2017/guide.md) |
 | 2019 | BEL | AL | Espagnol (thème Lyon) | [md](2019/bel/bel_al_espagnol-theme-lyon_2019/brut.md) | [md](2019/bel/bel_al_espagnol-theme-lyon_2019/guide.md) |
+| 2020 | BEL | AL | Espagnol (thème Lyon) | [md](2020/bel/bel_al_espagnol-theme-lyon_2020/brut.md) | [md](2020/bel/bel_al_espagnol-theme-lyon_2020/guide.md) |
+| 2021 | BEL | AL | Espagnol (thème Lyon) | [md](2021/bel/bel_al_espagnol-theme-lyon_2021/brut.md) | [md](2021/bel/bel_al_espagnol-theme-lyon_2021/guide.md) |
 | 2022 | BEL | AL | Espagnol (thème Lyon) | [md](2022/bel/bel_al_espagnol-theme-lyon_2022/brut.md) | [md](2022/bel/bel_al_espagnol-theme-lyon_2022/guide.md) |
 | 2023 | BEL | AL | Espagnol (thème Lyon) | [md](2023/bel/bel_al_espagnol-theme-lyon_2023/brut.md) | [md](2023/bel/bel_al_espagnol-theme-lyon_2023/guide.md) |
 | 2024 | BEL | AL | Espagnol (thème Lyon) | [md](2024/bel/bel_al_espagnol-theme-lyon_2024/brut.md) | [md](2024/bel/bel_al_espagnol-theme-lyon_2024/guide.md) |
@@ -1190,6 +1220,7 @@
 | 2025 | BEL | AL | Géographie | [md](2025/bel/bel_al_geographie_2025/brut.md) | [md](2025/bel/bel_al_geographie_2025/guide.md) |
 | 2026 | BEL | AL | Géographie | [md](2026/bel/bel_al_geographie_2026/brut.md) | [md](2026/bel/bel_al_geographie_2026/guide.md) |
 | 2019 | BEL | AL | Grec moderne (commentaire et traduction) | [md](2019/bel/bel_al_grec-moderne-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_grec-moderne-commentaire-et-traduction_2019/guide.md) |
+| 2020 | BEL | AL | Grec moderne (commentaire et traduction) | [md](2020/bel/bel_al_grec-moderne-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_grec-moderne-commentaire-et-traduction_2020/guide.md) |
 | 2023 | BEL | AL | Grec moderne (commentaire et traduction) | [md](2023/bel/bel_al_grec-moderne-commentaire-et-traduction_2023/brut.md) | [md](2023/bel/bel_al_grec-moderne-commentaire-et-traduction_2023/guide.md) |
 | 2026 | BEL | AL | Grec (oral option 16 et 18 juin) | [md](2026/bel/bel_al_grec-oral-option-16-et-18-juin_2026/brut.md) | [md](2026/bel/bel_al_grec-oral-option-16-et-18-juin_2026/guide.md) |
 | 2026 | BEL | AL | Grec (oral option 24 juin) | [md](2026/bel/bel_al_grec-oral-option-24-juin_2026/brut.md) | [md](2026/bel/bel_al_grec-oral-option-24-juin_2026/guide.md) |
@@ -1224,6 +1255,8 @@
 | 2026 | BEL | AL | Histoire et théorie des arts | [md](2026/bel/bel_al_histoire-et-theorie-des-arts_2026/brut.md) | [md](2026/bel/bel_al_histoire-et-theorie-des-arts_2026/guide.md) |
 | 2017 | BEL | AL | Italien (commentaire et traduction) | [md](2017/bel/bel_al_italien-commentaire-et-traduction_2017/brut.md) | [md](2017/bel/bel_al_italien-commentaire-et-traduction_2017/guide.md) |
 | 2019 | BEL | AL | Italien (commentaire et traduction) | [md](2019/bel/bel_al_italien-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_italien-commentaire-et-traduction_2019/guide.md) |
+| 2020 | BEL | AL | Italien (commentaire et traduction) | [md](2020/bel/bel_al_italien-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_italien-commentaire-et-traduction_2020/guide.md) |
+| 2021 | BEL | AL | Italien (commentaire et traduction) | [md](2021/bel/bel_al_italien-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_italien-commentaire-et-traduction_2021/guide.md) |
 | 2022 | BEL | AL | Italien (commentaire et traduction) | [md](2022/bel/bel_al_italien-commentaire-et-traduction_2022/brut.md) | [md](2022/bel/bel_al_italien-commentaire-et-traduction_2022/guide.md) |
 | 2023 | BEL | AL | Italien (commentaire et traduction) | [md](2023/bel/bel_al_italien-commentaire-et-traduction_2023/brut.md) | [md](2023/bel/bel_al_italien-commentaire-et-traduction_2023/guide.md) |
 | 2024 | BEL | AL | Italien (commentaire et traduction) | [md](2024/bel/bel_al_italien-commentaire-et-traduction_2024/brut.md) | [md](2024/bel/bel_al_italien-commentaire-et-traduction_2024/guide.md) |
@@ -1231,6 +1264,8 @@
 | 2026 | BEL | AL | Italien (commentaire et traduction) | [md](2026/bel/bel_al_italien-commentaire-et-traduction_2026/brut.md) | [md](2026/bel/bel_al_italien-commentaire-et-traduction_2026/guide.md) |
 | 2017 | BEL | AL | Italien (thème Lyon) | [md](2017/bel/bel_al_italien-theme-lyon_2017/brut.md) | [md](2017/bel/bel_al_italien-theme-lyon_2017/guide.md) |
 | 2019 | BEL | AL | Italien (thème Lyon) | [md](2019/bel/bel_al_italien-theme-lyon_2019/brut.md) | [md](2019/bel/bel_al_italien-theme-lyon_2019/guide.md) |
+| 2020 | BEL | AL | Italien (thème Lyon) | [md](2020/bel/bel_al_italien-theme-lyon_2020/brut.md) | [md](2020/bel/bel_al_italien-theme-lyon_2020/guide.md) |
+| 2021 | BEL | AL | Italien (thème Lyon) | [md](2021/bel/bel_al_italien-theme-lyon_2021/brut.md) | [md](2021/bel/bel_al_italien-theme-lyon_2021/guide.md) |
 | 2022 | BEL | AL | Italien (thème Lyon) | [md](2022/bel/bel_al_italien-theme-lyon_2022/brut.md) | [md](2022/bel/bel_al_italien-theme-lyon_2022/guide.md) |
 | 2023 | BEL | AL | Italien (thème Lyon) | [md](2023/bel/bel_al_italien-theme-lyon_2023/brut.md) | [md](2023/bel/bel_al_italien-theme-lyon_2023/guide.md) |
 | 2024 | BEL | AL | Italien (thème Lyon) | [md](2024/bel/bel_al_italien-theme-lyon_2024/brut.md) | [md](2024/bel/bel_al_italien-theme-lyon_2024/guide.md) |
@@ -1269,6 +1304,8 @@
 | 2024 | BEL | AL | Philosophie | [md](2024/bel/bel_al_philosophie_2024/brut.md) | [md](2024/bel/bel_al_philosophie_2024/guide.md) |
 | 2025 | BEL | AL | Philosophie | [md](2025/bel/bel_al_philosophie_2025/brut.md) | [md](2025/bel/bel_al_philosophie_2025/guide.md) |
 | 2026 | BEL | AL | Philosophie | [md](2026/bel/bel_al_philosophie_2026/brut.md) | [md](2026/bel/bel_al_philosophie_2026/guide.md) |
+| 2020 | BEL | AL | Polonais (commentaire et traduction) | [md](2020/bel/bel_al_polonais-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_polonais-commentaire-et-traduction_2020/guide.md) |
+| 2021 | BEL | AL | Polonais (commentaire et traduction) | [md](2021/bel/bel_al_polonais-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_polonais-commentaire-et-traduction_2021/guide.md) |
 | 2022 | BEL | AL | Polonais (commentaire et traduction) | [md](2022/bel/bel_al_polonais-commentaire-et-traduction_2022/brut.md) | [md](2022/bel/bel_al_polonais-commentaire-et-traduction_2022/guide.md) |
 | 2023 | BEL | AL | Polonais (commentaire et traduction) | [md](2023/bel/bel_al_polonais-commentaire-et-traduction_2023/brut.md) | [md](2023/bel/bel_al_polonais-commentaire-et-traduction_2023/guide.md) |
 | 2024 | BEL | AL | Polonais (commentaire et traduction) | [md](2024/bel/bel_al_polonais-commentaire-et-traduction_2024/brut.md) | [md](2024/bel/bel_al_polonais-commentaire-et-traduction_2024/guide.md) |
@@ -1279,6 +1316,8 @@
 | 2025 | BEL | AL | Polonais (thème Lyon) | [md](2025/bel/bel_al_polonais-theme-lyon_2025/brut.md) | [md](2025/bel/bel_al_polonais-theme-lyon_2025/guide.md) |
 | 2026 | BEL | AL | Polonais (thème Lyon) | [md](2026/bel/bel_al_polonais-theme-lyon_2026/brut.md) | [md](2026/bel/bel_al_polonais-theme-lyon_2026/guide.md) |
 | 2019 | BEL | AL | Portugais (commentaire et traduction) | [md](2019/bel/bel_al_portugais-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_portugais-commentaire-et-traduction_2019/guide.md) |
+| 2020 | BEL | AL | Portugais (commentaire et traduction) | [md](2020/bel/bel_al_portugais-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_portugais-commentaire-et-traduction_2020/guide.md) |
+| 2021 | BEL | AL | Portugais (commentaire et traduction) | [md](2021/bel/bel_al_portugais-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_portugais-commentaire-et-traduction_2021/guide.md) |
 | 2022 | BEL | AL | Portugais (commentaire et traduction) | [md](2022/bel/bel_al_portugais-commentaire-et-traduction_2022/brut.md) | [md](2022/bel/bel_al_portugais-commentaire-et-traduction_2022/guide.md) |
 | 2023 | BEL | AL | Portugais (commentaire et traduction) | [md](2023/bel/bel_al_portugais-commentaire-et-traduction_2023/brut.md) | [md](2023/bel/bel_al_portugais-commentaire-et-traduction_2023/guide.md) |
 | 2024 | BEL | AL | Portugais (commentaire et traduction) | [md](2024/bel/bel_al_portugais-commentaire-et-traduction_2024/brut.md) | [md](2024/bel/bel_al_portugais-commentaire-et-traduction_2024/guide.md) |
@@ -1288,6 +1327,8 @@
 | 2022 | BEL | AL | Portugais (thème Lyon) | [md](2022/bel/bel_al_portugais-theme-lyon_2022/brut.md) | [md](2022/bel/bel_al_portugais-theme-lyon_2022/guide.md) |
 | 2023 | BEL | AL | Portugais (thème Lyon) | [md](2023/bel/bel_al_portugais-theme-lyon_2023/brut.md) | [md](2023/bel/bel_al_portugais-theme-lyon_2023/guide.md) |
 | 2019 | BEL | AL | Russe (commentaire et traduction) | [md](2019/bel/bel_al_russe-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_russe-commentaire-et-traduction_2019/guide.md) |
+| 2020 | BEL | AL | Russe (commentaire et traduction) | [md](2020/bel/bel_al_russe-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_russe-commentaire-et-traduction_2020/guide.md) |
+| 2021 | BEL | AL | Russe (commentaire et traduction) | [md](2021/bel/bel_al_russe-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_russe-commentaire-et-traduction_2021/guide.md) |
 | 2022 | BEL | AL | Russe (commentaire et traduction) | [md](2022/bel/bel_al_russe-commentaire-et-traduction_2022/brut.md) | [md](2022/bel/bel_al_russe-commentaire-et-traduction_2022/guide.md) |
 | 2023 | BEL | AL | Russe (commentaire et traduction) | [md](2023/bel/bel_al_russe-commentaire-et-traduction_2023/brut.md) | [md](2023/bel/bel_al_russe-commentaire-et-traduction_2023/guide.md) |
 | 2024 | BEL | AL | Russe (commentaire et traduction) | [md](2024/bel/bel_al_russe-commentaire-et-traduction_2024/brut.md) | [md](2024/bel/bel_al_russe-commentaire-et-traduction_2024/guide.md) |
@@ -1295,6 +1336,8 @@
 | 2026 | BEL | AL | Russe (commentaire et traduction) | [md](2026/bel/bel_al_russe-commentaire-et-traduction_2026/brut.md) | [md](2026/bel/bel_al_russe-commentaire-et-traduction_2026/guide.md) |
 | 2017 | BEL | AL | Russe (thème Lyon) | [md](2017/bel/bel_al_russe-theme-lyon_2017/brut.md) | [md](2017/bel/bel_al_russe-theme-lyon_2017/guide.md) |
 | 2019 | BEL | AL | Russe (thème Lyon) | [md](2019/bel/bel_al_russe-theme-lyon_2019/brut.md) | [md](2019/bel/bel_al_russe-theme-lyon_2019/guide.md) |
+| 2020 | BEL | AL | Russe (thème Lyon) | [md](2020/bel/bel_al_russe-theme-lyon_2020/brut.md) | [md](2020/bel/bel_al_russe-theme-lyon_2020/guide.md) |
+| 2021 | BEL | AL | Russe (thème Lyon) | [md](2021/bel/bel_al_russe-theme-lyon_2021/brut.md) | [md](2021/bel/bel_al_russe-theme-lyon_2021/guide.md) |
 | 2022 | BEL | AL | Russe (thème Lyon) | [md](2022/bel/bel_al_russe-theme-lyon_2022/brut.md) | [md](2022/bel/bel_al_russe-theme-lyon_2022/guide.md) |
 | 2023 | BEL | AL | Russe (thème Lyon) | [md](2023/bel/bel_al_russe-theme-lyon_2023/brut.md) | [md](2023/bel/bel_al_russe-theme-lyon_2023/guide.md) |
 | 2024 | BEL | AL | Russe (thème Lyon) | [md](2024/bel/bel_al_russe-theme-lyon_2024/brut.md) | [md](2024/bel/bel_al_russe-theme-lyon_2024/guide.md) |
@@ -1517,19 +1560,26 @@
 | 2025 | BTS | CIM | e4 bts cim — gant bionique 2025 | [md](2025/bts/bts_cim_e4-bts-cim-gant-bionique-2025_2025/brut.md) | [md](2025/bts/bts_cim_e4-bts-cim-gant-bionique-2025_2025/guide.md) |
 | 2019 | BTS | CIM | e4 bts cim juin — sujet e4 2019 | [md](2019/bts/bts_cim_e4-bts-cim-juin-sujet-e4-2019_2019/brut.md) | [md](2019/bts/bts_cim_e4-bts-cim-juin-sujet-e4-2019_2019/guide.md) |
 | 2016 | BTS | CIM | e4 bts cim juin | [md](2016/bts/bts_cim_e4-bts-cim-juin_2016/brut.md) | [md](2016/bts/bts_cim_e4-bts-cim-juin_2016/guide.md) |
+| 2021 | BTS | CIM | e4 bts cim juin | [md](2021/bts/bts_cim_e4-bts-cim-juin_2021/brut.md) | [md](2021/bts/bts_cim_e4-bts-cim-juin_2021/guide.md) |
+| 2020 | BTS | CIM | e4 bts cim septembre — 2020 corrige 1 | [md](2020/bts/bts_cim_e4-bts-cim-septembre-2020-corrige-1_2020/brut.md) | [md](2020/bts/bts_cim_e4-bts-cim-septembre-2020-corrige-1_2020/guide.md) |
 | 2020 | BTS | CIM | e4 bts cim septembre — e4 2020 sujet | [md](2020/bts/bts_cim_e4-bts-cim-septembre-e4-2020-sujet_2020/brut.md) | [md](2020/bts/bts_cim_e4-bts-cim-septembre-e4-2020-sujet_2020/guide.md) |
 | 2025 | BTS | CIM | e51 bts cim — e51 gant bionique 2 | [md](2025/bts/bts_cim_e51-bts-cim-e51-gant-bionique-2_2025/brut.md) | [md](2025/bts/bts_cim_e51-bts-cim-e51-gant-bionique-2_2025/guide.md) |
 | 2025 | BTS | CIM | e51 bts cim — e51 gant bionique 3 | [md](2025/bts/bts_cim_e51-bts-cim-e51-gant-bionique-3_2025/brut.md) | [md](2025/bts/bts_cim_e51-bts-cim-e51-gant-bionique-3_2025/guide.md) |
 | 2025 | BTS | CIM | e51 bts cim — e51 gant bionique | [md](2025/bts/bts_cim_e51-bts-cim-e51-gant-bionique_2025/brut.md) | [md](2025/bts/bts_cim_e51-bts-cim-e51-gant-bionique_2025/guide.md) |
 | 2025 | BTS | CIM | e51 bts cim — gant bionique 2025 | [md](2025/bts/bts_cim_e51-bts-cim-gant-bionique-2025_2025/brut.md) | [md](2025/bts/bts_cim_e51-bts-cim-gant-bionique-2025_2025/guide.md) |
 | 2015 | BTS | CIM | e51 bts cim juin — complet e51 2015 | [md](2015/bts/bts_cim_e51-bts-cim-juin-complet-e51-2015_2015/brut.md) | [md](2015/bts/bts_cim_e51-bts-cim-juin-complet-e51-2015_2015/guide.md) |
+| 2021 | BTS | CIM | e51 bts cim juin — corrige e51 2021 | [md](2021/bts/bts_cim_e51-bts-cim-juin-corrige-e51-2021_2021/brut.md) | [md](2021/bts/bts_cim_e51-bts-cim-juin-corrige-e51-2021_2021/guide.md) |
 | 2021 | BTS | CIM | e51 bts cim juin — sujet e51 2021 | [md](2021/bts/bts_cim_e51-bts-cim-juin-sujet-e51-2021_2021/brut.md) | [md](2021/bts/bts_cim_e51-bts-cim-juin-sujet-e51-2021_2021/guide.md) |
 | 2022 | BTS | CIM | e51 bts cim mai — e51 2022 corrige | [md](2022/bts/bts_cim_e51-bts-cim-mai-e51-2022-corrige_2022/brut.md) | [md](2022/bts/bts_cim_e51-bts-cim-mai-e51-2022-corrige_2022/guide.md) |
 | 2022 | BTS | CIM | e51 bts cim mai — e51 2022 sujet | [md](2022/bts/bts_cim_e51-bts-cim-mai-e51-2022-sujet_2022/brut.md) | [md](2022/bts/bts_cim_e51-bts-cim-mai-e51-2022-sujet_2022/guide.md) |
 | 2021 | BTS | CRSA | e4 bts crsa juin sujet 1 | [md](2021/bts/bts_crsa_e4-bts-crsa-juin-sujet-1_2021/brut.md) | [md](2021/bts/bts_crsa_e4-bts-crsa-juin-sujet-1_2021/guide.md) |
+| 2021 | BTS | CRSA | e4 bts crsa juin sujet 2 | [md](2021/bts/bts_crsa_e4-bts-crsa-juin-sujet-2_2021/brut.md) | [md](2021/bts/bts_crsa_e4-bts-crsa-juin-sujet-2_2021/guide.md) |
 | 2021 | BTS | CRSA | e51 bts crsa juin — 2021 sujet 2 | [md](2021/bts/bts_crsa_e51-bts-crsa-juin-2021-sujet-2_2021/brut.md) | [md](2021/bts/bts_crsa_e51-bts-crsa-juin-2021-sujet-2_2021/guide.md) |
+| 2021 | BTS | CRSA | e51 bts crsa juin — elements de correction | [md](2021/bts/bts_crsa_e51-bts-crsa-juin-elements-de-correction_2021/brut.md) | [md](2021/bts/bts_crsa_e51-bts-crsa-juin-elements-de-correction_2021/guide.md) |
 | 2019 | BTS | Environnement nucléaire | sous e41 bts environnement nucleaire juin | [md](2019/bts/bts_environnement-nucleaire_sous-e41-bts-environnement-nucleaire-juin_2019/brut.md) | [md](2019/bts/bts_environnement-nucleaire_sous-e41-bts-environnement-nucleaire-juin_2019/guide.md) |
+| 2020 | BTS | Environnement nucléaire | sous e41 bts environnement nucleaire juin | [md](2020/bts/bts_environnement-nucleaire_sous-e41-bts-environnement-nucleaire-juin_2020/brut.md) | [md](2020/bts/bts_environnement-nucleaire_sous-e41-bts-environnement-nucleaire-juin_2020/guide.md) |
 | 2020 | BTS | Environnement nucléaire | sous e42 bts environnement nucleaire juin 0 — ene4jct u42 sujet | [md](2020/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin-0-ene4jct-u42-sujet_2020/brut.md) | [md](2020/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin-0-ene4jct-u42-sujet_2020/guide.md) |
+| 2020 | BTS | Environnement nucléaire | sous e42 bts environnement nucleaire juin 0 — ene4mod u41 corrige | [md](2020/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin-0-ene4mod-u41-corrige_2020/brut.md) | [md](2020/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin-0-ene4mod-u41-corrige_2020/guide.md) |
 | 2015 | BTS | Environnement nucléaire | sous e42 bts environnement nucleaire juin | [md](2015/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin_2015/brut.md) | [md](2015/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin_2015/guide.md) |
 | 2019 | BTS | Environnement nucléaire | sous e42 bts environnement nucleaire juin | [md](2019/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin_2019/brut.md) | [md](2019/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin_2019/guide.md) |
 | 2015 | BTS | STI | sous e41 etudes techniques et economiques — u41 2015 sujet | [md](2015/bts/bts_sti_sous-e41-etudes-techniques-et-economiques-u41-2015-sujet_2015/brut.md) | [md](2015/bts/bts_sti_sous-e41-etudes-techniques-et-economiques-u41-2015-sujet_2015/guide.md) |
@@ -1916,6 +1966,7 @@
 | 2020 | Centrale-Supélec | MP-PC-PSI | Rédaction | [md](2020/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2020/guide.md) |
 | 2021 | Centrale-Supélec | MP-PC-PSI | Rédaction | [md](2021/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2021/brut.md) | [md](2021/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2021/guide.md) |
 | 2022 | Centrale-Supélec | MP-PC-PSI | Rédaction | [md](2022/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2022/brut.md) | [md](2022/centrale-supelec/centrale-supelec_mp-pc-psi_redaction_2022/guide.md) |
+| 2020 | Centrale-Supélec | MP | Informatique commune | [md](2020/centrale-supelec/centrale-supelec_mp_informatique-commune_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_mp_informatique-commune_2020/guide.md) |
 | 2017 | Centrale-Supélec | MP | Informatique | [md](2017/centrale-supelec/centrale-supelec_mp_informatique_2017/brut.md) | [md](2017/centrale-supelec/centrale-supelec_mp_informatique_2017/guide.md) |
 | 2018 | Centrale-Supélec | MP | Informatique | [md](2018/centrale-supelec/centrale-supelec_mp_informatique_2018/brut.md) | [md](2018/centrale-supelec/centrale-supelec_mp_informatique_2018/guide.md) |
 | 2019 | Centrale-Supélec | MP | Informatique | [md](2019/centrale-supelec/centrale-supelec_mp_informatique_2019/brut.md) | [md](2019/centrale-supelec/centrale-supelec_mp_informatique_2019/guide.md) |
@@ -1988,6 +2039,7 @@
 | 2024 | Centrale-Supélec | PC | Chimie | [md](2024/centrale-supelec/centrale-supelec_pc_chimie_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_pc_chimie_2024/guide.md) |
 | 2025 | Centrale-Supélec | PC | Chimie | [md](2025/centrale-supelec/centrale-supelec_pc_chimie_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_pc_chimie_2025/guide.md) |
 | 2026 | Centrale-Supélec | PC | Chimie | [md](2026/centrale-supelec/centrale-supelec_pc_chimie_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_pc_chimie_2026/guide.md) |
+| 2020 | Centrale-Supélec | PC | Informatique commune | [md](2020/centrale-supelec/centrale-supelec_pc_informatique-commune_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_pc_informatique-commune_2020/guide.md) |
 | 2018 | Centrale-Supélec | PC | Maths 1 | [md](2018/centrale-supelec/centrale-supelec_pc_maths-1_2018/brut.md) | [md](2018/centrale-supelec/centrale-supelec_pc_maths-1_2018/guide.md) |
 | 2019 | Centrale-Supélec | PC | Maths 1 | [md](2019/centrale-supelec/centrale-supelec_pc_maths-1_2019/brut.md) | [md](2019/centrale-supelec/centrale-supelec_pc_maths-1_2019/guide.md) |
 | 2020 | Centrale-Supélec | PC | Maths 1 | [md](2020/centrale-supelec/centrale-supelec_pc_maths-1_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_pc_maths-1_2020/guide.md) |
@@ -2024,6 +2076,7 @@
 | 2024 | Centrale-Supélec | PC | Physique 2 | [md](2024/centrale-supelec/centrale-supelec_pc_physique-2_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_pc_physique-2_2024/guide.md) |
 | 2025 | Centrale-Supélec | PC | Physique 2 | [md](2025/centrale-supelec/centrale-supelec_pc_physique-2_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_pc_physique-2_2025/guide.md) |
 | 2026 | Centrale-Supélec | PC | Physique 2 | [md](2026/centrale-supelec/centrale-supelec_pc_physique-2_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_pc_physique-2_2026/guide.md) |
+| 2020 | Centrale-Supélec | PSI | Informatique commune | [md](2020/centrale-supelec/centrale-supelec_psi_informatique-commune_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_psi_informatique-commune_2020/guide.md) |
 | 2018 | Centrale-Supélec | PSI | Maths 1 | [md](2018/centrale-supelec/centrale-supelec_psi_maths-1_2018/brut.md) | [md](2018/centrale-supelec/centrale-supelec_psi_maths-1_2018/guide.md) |
 | 2019 | Centrale-Supélec | PSI | Maths 1 | [md](2019/centrale-supelec/centrale-supelec_psi_maths-1_2019/brut.md) | [md](2019/centrale-supelec/centrale-supelec_psi_maths-1_2019/guide.md) |
 | 2020 | Centrale-Supélec | PSI | Maths 1 | [md](2020/centrale-supelec/centrale-supelec_psi_maths-1_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_psi_maths-1_2020/guide.md) |
@@ -2078,6 +2131,7 @@
 | 2024 | Centrale-Supélec | TSI | Anglais | [md](2024/centrale-supelec/centrale-supelec_tsi_anglais_2024/brut.md) | [md](2024/centrale-supelec/centrale-supelec_tsi_anglais_2024/guide.md) |
 | 2025 | Centrale-Supélec | TSI | Anglais | [md](2025/centrale-supelec/centrale-supelec_tsi_anglais_2025/brut.md) | [md](2025/centrale-supelec/centrale-supelec_tsi_anglais_2025/guide.md) |
 | 2026 | Centrale-Supélec | TSI | Anglais | [md](2026/centrale-supelec/centrale-supelec_tsi_anglais_2026/brut.md) | [md](2026/centrale-supelec/centrale-supelec_tsi_anglais_2026/guide.md) |
+| 2020 | Centrale-Supélec | TSI | Informatique commune | [md](2020/centrale-supelec/centrale-supelec_tsi_informatique-commune_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_tsi_informatique-commune_2020/guide.md) |
 | 2018 | Centrale-Supélec | TSI | Maths 1 | [md](2018/centrale-supelec/centrale-supelec_tsi_maths-1_2018/brut.md) | [md](2018/centrale-supelec/centrale-supelec_tsi_maths-1_2018/guide.md) |
 | 2019 | Centrale-Supélec | TSI | Maths 1 | [md](2019/centrale-supelec/centrale-supelec_tsi_maths-1_2019/brut.md) | [md](2019/centrale-supelec/centrale-supelec_tsi_maths-1_2019/guide.md) |
 | 2020 | Centrale-Supélec | TSI | Maths 1 | [md](2020/centrale-supelec/centrale-supelec_tsi_maths-1_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_tsi_maths-1_2020/guide.md) |
@@ -2651,7 +2705,14 @@
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition d'histoire (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-d-histoire-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-d-histoire-ecrit_2022/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition de géographie (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-geographie-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-geographie-ecrit_2022/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition de philosophie (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-philosophie-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-philosophie-ecrit_2022/guide.md) |
+| 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition française (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-francaise-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-francaise-ecrit_2022/guide.md) |
+| 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Épreuves de spécialité (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuves-de-specialite-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuves-de-specialite-ecrit_2022/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Épreuves de spécialité géographie (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuves-de-specialite-geographie-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuves-de-specialite-geographie-ecrit_2022/guide.md) |
+| 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Épreuves de spécialité version grecque (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuves-de-specialite-version-grecque-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuves-de-specialite-version-grecque-ecrit_2022/guide.md) |
+| 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Espagnol (oral) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_espagnol-oral_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_espagnol-oral_2022/guide.md) |
+| 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Géographie (oral) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_geographie-oral_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_geographie-oral_2022/guide.md) |
+| 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Italien (oral) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_italien-oral_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_italien-oral_2022/guide.md) |
+| 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Philosophie (oral) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_philosophie-oral_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_philosophie-oral_2022/guide.md) |
 | 2026 | ENS Louis-Lumière | Master Photographie | Sciences | [md](2026/ens-louis-lumiere/ens-louis-lumiere_master-photographie_sciences_2026/brut.md) | [md](2026/ens-louis-lumiere/ens-louis-lumiere_master-photographie_sciences_2026/guide.md) |
 | 2019 | ENS Paris-Saclay | BEL anglais | Espagnol LV2 (oral, sujet 1) | [md](2019/ens-paris-saclay/ens-paris-saclay_bel-anglais_espagnol-lv2-oral-sujet-1_2019/brut.md) | [md](2019/ens-paris-saclay/ens-paris-saclay_bel-anglais_espagnol-lv2-oral-sujet-1_2019/guide.md) |
 | 2019 | ENS Paris-Saclay | BEL anglais | Espagnol LV2 (oral, sujet 2) | [md](2019/ens-paris-saclay/ens-paris-saclay_bel-anglais_espagnol-lv2-oral-sujet-2_2019/brut.md) | [md](2019/ens-paris-saclay/ens-paris-saclay_bel-anglais_espagnol-lv2-oral-sujet-2_2019/guide.md) |
@@ -2663,6 +2724,7 @@
 | 2019 | ENS Paris-Saclay | BEL anglais | Espagnol LV2 (oral, sujet 8) | [md](2019/ens-paris-saclay/ens-paris-saclay_bel-anglais_espagnol-lv2-oral-sujet-8_2019/brut.md) | [md](2019/ens-paris-saclay/ens-paris-saclay_bel-anglais_espagnol-lv2-oral-sujet-8_2019/guide.md) |
 | 2024 | ENS Paris-Saclay | Cycle master anglais | Anglais de spécialité (dossier thématique A) | [md](2024/ens-paris-saclay/ens-paris-saclay_cycle-master-anglais_anglais-de-specialite-dossier-thematique-a_2024/brut.md) | [md](2024/ens-paris-saclay/ens-paris-saclay_cycle-master-anglais_anglais-de-specialite-dossier-thematique-a_2024/guide.md) |
 | 2024 | ENS Paris-Saclay | Cycle master anglais | Anglais de spécialité (dossier thématique B) | [md](2024/ens-paris-saclay/ens-paris-saclay_cycle-master-anglais_anglais-de-specialite-dossier-thematique-b_2024/brut.md) | [md](2024/ens-paris-saclay/ens-paris-saclay_cycle-master-anglais_anglais-de-specialite-dossier-thematique-b_2024/guide.md) |
+| 2022 | ENS Paris-Saclay | Cycle master mathématiques | Français et culture générale | [md](2022/ens-paris-saclay/ens-paris-saclay_cycle-master-mathematiques_francais-et-culture-generale_2022/brut.md) | [md](2022/ens-paris-saclay/ens-paris-saclay_cycle-master-mathematiques_francais-et-culture-generale_2022/guide.md) |
 | 2015 | ENS Paris-Saclay | Design | Design d'espace | [md](2015/ens-paris-saclay/ens-paris-saclay_design_design-d-espace_2015/brut.md) | [md](2015/ens-paris-saclay/ens-paris-saclay_design_design-d-espace_2015/guide.md) |
 | 2016 | ENS Paris-Saclay | Design | Design d'espace | [md](2016/ens-paris-saclay/ens-paris-saclay_design_design-d-espace_2016/brut.md) | [md](2016/ens-paris-saclay/ens-paris-saclay_design_design-d-espace_2016/guide.md) |
 | 2017 | ENS Paris-Saclay | Design | Design d'espace | [md](2017/ens-paris-saclay/ens-paris-saclay_design_design-d-espace_2017/brut.md) | [md](2017/ens-paris-saclay/ens-paris-saclay_design_design-d-espace_2017/guide.md) |
@@ -2958,8 +3020,11 @@
 | 2022 | ENS-PSL | Sélection internationale Lettres | Philosophie — Foucault et le pouvoir | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-foucault-et-le-pouvoir_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-foucault-et-le-pouvoir_2022/guide.md) |
 | 2016 | ENS-PSL | Sélection internationale Lettres | Philosophie — Foucault et les rapports de pouvoir (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-foucault-et-les-rapports-de-pouvoir-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-foucault-et-les-rapports-de-pouvoir-oral_2016/guide.md) |
 | 2016 | ENS-PSL | Sélection internationale Lettres | Philosophie — histoire, nécessité et hasard | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-histoire-necessite-et-hasard_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-histoire-necessite-et-hasard_2016/guide.md) |
+| 2022 | ENS-PSL | Sélection internationale Lettres | Philosophie — la différence ontologique chez Heidegger (oral) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-la-difference-ontologique-chez-heidegger-oral_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-la-difference-ontologique-chez-heidegger-oral_2022/guide.md) |
+| 2022 | ENS-PSL | Sélection internationale Lettres | Philosophie — la natalité chez Hannah Arendt (oral) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-la-natalite-chez-hannah-arendt-oral_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-la-natalite-chez-hannah-arendt-oral_2022/guide.md) |
 | 2018 | ENS-PSL | Sélection internationale Lettres | Philosophie — La reconnaissance (oral) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_philosophie-la-reconnaissance-oral_2018/brut.md) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_philosophie-la-reconnaissance-oral_2018/guide.md) |
 | 2018 | ENS-PSL | Sélection internationale Lettres | Philosophie — la traduction | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_philosophie-la-traduction_2018/brut.md) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_philosophie-la-traduction_2018/guide.md) |
+| 2022 | ENS-PSL | Sélection internationale Lettres | Philosophie — le concept de norme selon Canguilhem (oral) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-le-concept-de-norme-selon-canguilhem-oral_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-le-concept-de-norme-selon-canguilhem-oral_2022/guide.md) |
 | 2019 | ENS-PSL | Sélection internationale Lettres | Philosophie — le mépris | [md](2019/ens-psl/ens-psl_selection-internationale-lettres_philosophie-le-mepris_2019/brut.md) | [md](2019/ens-psl/ens-psl_selection-internationale-lettres_philosophie-le-mepris_2019/guide.md) |
 | 2017 | ENS-PSL | Sélection internationale Lettres | Philosophie — Le pouvoir est-il un théâtre (oral) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_philosophie-le-pouvoir-est-il-un-theatre-oral_2017/brut.md) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_philosophie-le-pouvoir-est-il-un-theatre-oral_2017/guide.md) |
 | 2022 | ENS-PSL | Sélection internationale Lettres | Philosophie — le rêve, source d’erreur ou de vérité (oral) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-le-reve-source-derreur-ou-de-verite-oral_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-le-reve-source-derreur-ou-de-verite-oral_2022/guide.md) |
@@ -3255,6 +3320,7 @@
 | 2018 | ENS | Cycle master mathématiques | Français et culture générale | [md](2018/ens/ens_cycle-master-mathematiques_francais-et-culture-generale_2018/brut.md) | [md](2018/ens/ens_cycle-master-mathematiques_francais-et-culture-generale_2018/guide.md) |
 | 2019 | ENS | Cycle master mathématiques | Français et culture générale | [md](2019/ens/ens_cycle-master-mathematiques_francais-et-culture-generale_2019/brut.md) | [md](2019/ens/ens_cycle-master-mathematiques_francais-et-culture-generale_2019/guide.md) |
 | 2020 | ENS | Cycle master mathématiques | Français et culture générale | [md](2020/ens/ens_cycle-master-mathematiques_francais-et-culture-generale_2020/brut.md) | [md](2020/ens/ens_cycle-master-mathematiques_francais-et-culture-generale_2020/guide.md) |
+| 2021 | ENS | Cycle master mathématiques | Français et culture générale | [md](2021/ens/ens_cycle-master-mathematiques_francais-et-culture-generale_2021/brut.md) | [md](2021/ens/ens_cycle-master-mathematiques_francais-et-culture-generale_2021/guide.md) |
 | 2023 | ENS | Cycle master mathématiques | Français et culture générale | [md](2023/ens/ens_cycle-master-mathematiques_francais-et-culture-generale_2023/brut.md) | [md](2023/ens/ens_cycle-master-mathematiques_francais-et-culture-generale_2023/guide.md) |
 | 2024 | ENS | Cycle master mathématiques | Français et culture générale | [md](2024/ens/ens_cycle-master-mathematiques_francais-et-culture-generale_2024/brut.md) | [md](2024/ens/ens_cycle-master-mathematiques_francais-et-culture-generale_2024/guide.md) |
 | 2017 | ENS | Cycle master mathématiques | Mathématiques 1 | [md](2017/ens/ens_cycle-master-mathematiques_mathematiques-1_2017/brut.md) | [md](2017/ens/ens_cycle-master-mathematiques_mathematiques-1_2017/guide.md) |
@@ -4278,6 +4344,11 @@
 | 2011 | X-ENS | MP-PC | Italien | [md](2011/x-ens/x-ens_mp-pc_italien_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_italien_2011/guide.md) |
 | 2011 | X-ENS | MP-PC | Portugais | [md](2011/x-ens/x-ens_mp-pc_portugais_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_portugais_2011/guide.md) |
 | 2011 | X-ENS | MP-PC | Russe | [md](2011/x-ens/x-ens_mp-pc_russe_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_russe_2011/guide.md) |
+| 2021 | X-ENS | MP | Allemand | [md](2021/x-ens/x-ens_mp_allemand_2021/brut.md) | [md](2021/x-ens/x-ens_mp_allemand_2021/guide.md) |
+| 2021 | X-ENS | MP | Anglais | [md](2021/x-ens/x-ens_mp_anglais_2021/brut.md) | [md](2021/x-ens/x-ens_mp_anglais_2021/guide.md) |
+| 2021 | X-ENS | MP | Arabe | [md](2021/x-ens/x-ens_mp_arabe_2021/brut.md) | [md](2021/x-ens/x-ens_mp_arabe_2021/guide.md) |
+| 2021 | X-ENS | MP | Espagnol | [md](2021/x-ens/x-ens_mp_espagnol_2021/brut.md) | [md](2021/x-ens/x-ens_mp_espagnol_2021/guide.md) |
+| 2021 | X-ENS | MP | Français | [md](2021/x-ens/x-ens_mp_francais_2021/brut.md) | [md](2021/x-ens/x-ens_mp_francais_2021/guide.md) |
 | 2010 | X-ENS | MP | Informatique A | [md](2010/x-ens/x-ens_mp_informatique-a_2010/brut.md) | [md](2010/x-ens/x-ens_mp_informatique-a_2010/guide.md) |
 | 2011 | X-ENS | MP | Informatique A | [md](2011/x-ens/x-ens_mp_informatique-a_2011/brut.md) | [md](2011/x-ens/x-ens_mp_informatique-a_2011/guide.md) |
 | 2012 | X-ENS | MP | Informatique A | [md](2012/x-ens/x-ens_mp_informatique-a_2012/brut.md) | [md](2012/x-ens/x-ens_mp_informatique-a_2012/guide.md) |
@@ -4336,6 +4407,9 @@
 | 2026 | X-ENS | MPI | Informatique C | [md](2026/x-ens/x-ens_mpi_informatique-c_2026/brut.md) | [md](2026/x-ens/x-ens_mpi_informatique-c_2026/guide.md) |
 | 2025 | X-ENS | MPI | Physique MPI | [md](2025/x-ens/x-ens_mpi_physique-mpi_2025/brut.md) | [md](2025/x-ens/x-ens_mpi_physique-mpi_2025/guide.md) |
 | 2026 | X-ENS | MPI | Physique MPI | [md](2026/x-ens/x-ens_mpi_physique-mpi_2026/brut.md) | [md](2026/x-ens/x-ens_mpi_physique-mpi_2026/guide.md) |
+| 2021 | X-ENS | PC | Allemand | [md](2021/x-ens/x-ens_pc_allemand_2021/brut.md) | [md](2021/x-ens/x-ens_pc_allemand_2021/guide.md) |
+| 2021 | X-ENS | PC | Anglais | [md](2021/x-ens/x-ens_pc_anglais_2021/brut.md) | [md](2021/x-ens/x-ens_pc_anglais_2021/guide.md) |
+| 2021 | X-ENS | PC | Arabe | [md](2021/x-ens/x-ens_pc_arabe_2021/brut.md) | [md](2021/x-ens/x-ens_pc_arabe_2021/guide.md) |
 | 2014 | X-ENS | PC | Chimie A | [md](2014/x-ens/x-ens_pc_chimie-a_2014/brut.md) | [md](2014/x-ens/x-ens_pc_chimie-a_2014/guide.md) |
 | 2015 | X-ENS | PC | Chimie A | [md](2015/x-ens/x-ens_pc_chimie-a_2015/brut.md) | [md](2015/x-ens/x-ens_pc_chimie-a_2015/guide.md) |
 | 2016 | X-ENS | PC | Chimie A | [md](2016/x-ens/x-ens_pc_chimie-a_2016/brut.md) | [md](2016/x-ens/x-ens_pc_chimie-a_2016/guide.md) |
@@ -4351,6 +4425,8 @@
 | 2026 | X-ENS | PC | Chimie A | [md](2026/x-ens/x-ens_pc_chimie-a_2026/brut.md) | [md](2026/x-ens/x-ens_pc_chimie-a_2026/guide.md) |
 | 2012 | X-ENS | PC | Chimie | [md](2012/x-ens/x-ens_pc_chimie_2012/brut.md) | [md](2012/x-ens/x-ens_pc_chimie_2012/guide.md) |
 | 2013 | X-ENS | PC | Chimie | [md](2013/x-ens/x-ens_pc_chimie_2013/brut.md) | [md](2013/x-ens/x-ens_pc_chimie_2013/guide.md) |
+| 2021 | X-ENS | PC | Espagnol | [md](2021/x-ens/x-ens_pc_espagnol_2021/brut.md) | [md](2021/x-ens/x-ens_pc_espagnol_2021/guide.md) |
+| 2021 | X-ENS | PC | Français | [md](2021/x-ens/x-ens_pc_francais_2021/brut.md) | [md](2021/x-ens/x-ens_pc_francais_2021/guide.md) |
 | 2011 | X-ENS | PC | Mathématiques | [md](2011/x-ens/x-ens_pc_mathematiques_2011/brut.md) | [md](2011/x-ens/x-ens_pc_mathematiques_2011/guide.md) |
 | 2012 | X-ENS | PC | Mathématiques | [md](2012/x-ens/x-ens_pc_mathematiques_2012/brut.md) | [md](2012/x-ens/x-ens_pc_mathematiques_2012/guide.md) |
 | 2013 | X-ENS | PC | Mathématiques | [md](2013/x-ens/x-ens_pc_mathematiques_2013/brut.md) | [md](2013/x-ens/x-ens_pc_mathematiques_2013/guide.md) |
@@ -4386,6 +4462,11 @@
 | 2026 | X-ENS | PC | Physique B | [md](2026/x-ens/x-ens_pc_physique-b_2026/brut.md) | [md](2026/x-ens/x-ens_pc_physique-b_2026/guide.md) |
 | 2015 | X-ENS | PSI-PT | Informatique | [md](2015/x-ens/x-ens_psi-pt_informatique_2015/brut.md) | [md](2015/x-ens/x-ens_psi-pt_informatique_2015/guide.md) |
 | 2016 | X-ENS | PSI-PT | Informatique | [md](2016/x-ens/x-ens_psi-pt_informatique_2016/brut.md) | [md](2016/x-ens/x-ens_psi-pt_informatique_2016/guide.md) |
+| 2021 | X-ENS | PSI | Allemand | [md](2021/x-ens/x-ens_psi_allemand_2021/brut.md) | [md](2021/x-ens/x-ens_psi_allemand_2021/guide.md) |
+| 2021 | X-ENS | PSI | Anglais | [md](2021/x-ens/x-ens_psi_anglais_2021/brut.md) | [md](2021/x-ens/x-ens_psi_anglais_2021/guide.md) |
+| 2021 | X-ENS | PSI | Arabe | [md](2021/x-ens/x-ens_psi_arabe_2021/brut.md) | [md](2021/x-ens/x-ens_psi_arabe_2021/guide.md) |
+| 2021 | X-ENS | PSI | Espagnol | [md](2021/x-ens/x-ens_psi_espagnol_2021/brut.md) | [md](2021/x-ens/x-ens_psi_espagnol_2021/guide.md) |
+| 2021 | X-ENS | PSI | Français | [md](2021/x-ens/x-ens_psi_francais_2021/brut.md) | [md](2021/x-ens/x-ens_psi_francais_2021/guide.md) |
 | 1997 | X-ENS | PSI | Maths PSI | [md](1997/x-ens/x-ens_psi_maths-psi_1997/brut.md) | [md](1997/x-ens/x-ens_psi_maths-psi_1997/guide.md) |
 | 1998 | X-ENS | PSI | Maths PSI | [md](1998/x-ens/x-ens_psi_maths-psi_1998/brut.md) | [md](1998/x-ens/x-ens_psi_maths-psi_1998/guide.md) |
 | 1999 | X-ENS | PSI | Maths PSI | [md](1999/x-ens/x-ens_psi_maths-psi_1999/brut.md) | [md](1999/x-ens/x-ens_psi_maths-psi_1999/guide.md) |
