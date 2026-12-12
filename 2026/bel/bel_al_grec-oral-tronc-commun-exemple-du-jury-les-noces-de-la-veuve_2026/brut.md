@@ -4,15 +4,17 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Le sujet publié est la section « II. Choix des textes » du rapport du jury de l'oral de grec 2026 : la liste des **auteurs proposés cette année** (Aelius Aristide, Aristophane, Démosthène, Diodore de Sicile, Eschine, Eschyle, Euripide, Galien, Héliodore, Longus, Lucien de Samosate, Lysias, Ménandre, Paul d'Égine, Philostrate, Platon, Plutarque, Pseudo-Lucian, Sophocle, Xénophon), puis un **exemple de billet** — Plutarque, *Dialogue sur l'Amour*, 10, « Les noces de la veuve » — avec son **chapeau**, son **texte grec**, ses **notes**, et enfin une **rubrique lexicale** recensant les confusions les plus fréquentes.
+Le billet figure à la page 6 du rapport du jury de l'oral de grec 2026. La section « II. Choix des textes » réunit la liste des **auteurs proposés cette année** (Aelius Aristide, Aristophane, Démosthène, Diodore de Sicile, Eschine, Eschyle, Euripide, Galien, Héliodore, Longus, Lucien de Samosate, Lysias, Ménandre, Paul d'Égine, Philostrate, Platon, Plutarque, Pseudo-Lucien, Sophocle, Xénophon), un **exemple de billet** — Plutarque, *Dialogue sur l'Amour*, 10, « Les noces de la veuve » — avec son **chapeau**, son **texte grec**, ses **notes**, et enfin une **rubrique lexicale** recensant les confusions les plus fréquentes.
 
-Le chapeau du billet annonce : « Plutarque, dans un dialogue enchâssé, démontre la puissance d'Érôs, capable d'un mariage improbable : celui d'une veuve, Isménodore, et d'un jeune homme nommé Bacchon. » Le texte grec raconte comment la veuve Isménodore, à Thespies en Béotie, fait saisir Bacchon à sa sortie de la palestre et le revêt d'un habit nuptial, tandis que serviteurs et musiciens improvisent des noces sous les couronnes d'olivier et de laurier, au milieu des rires et des indignations de la cité.
+Le chapeau du billet annonce : « Plutarque, dans un dialogue enchâssé, démontre la puissance d'Érôs, capable d'un mariage improbable : celui d'une veuve, Isménodore, et d'un jeune homme nommé Bacchon. » Le texte grec raconte comment la veuve Isménodore, à Thespies en Béotie, fait saisir Bacchon alors qu'il se rend à la palestre. Les femmes le revêtent d'un habit nuptial, les serviteurs couronnent les portes d'olivier et de laurier et une joueuse de flûte traverse la ruelle, au milieu des rires et des indignations de la cité.
 
 Le rapport précise que « toute particularité linguistique qui s'écarte des normes du dialecte attique classique […] est signalée et éclaircie dans les notes fournies par le jury » (ici : προέσθαι, verbe composé en προ- ; δυεῖν, variante de δυοῖν ; la scène se déroule à Thespies, en Béotie) et que « le jury ne valorise pas tant l'érudition que la méthode, la rigueur grammaticale et la capacité d'analyse et de synthèse ».
 
-L'épreuve de l'oral de tronc commun reste « traduction et commentaire d'un texte grec » tiré au sort, avec le dictionnaire grec-français (Grand Bailly) en salle de préparation : présentation brève du texte, lecture à haute voix, version avec reprise par le jury, puis commentaire avec citations en grec, et entretien. Ce corrigé travaille l'exemple de billet en neuf questions : présentation et repérage grammatical (Q1–Q2), traduction et justifications (Q3–Q5), commentaire (Q6–Q9).
+Le thème de l'année est « Amour et amitié ». Le candidat dispose de 1 h 30 de préparation avec le Grand Bailly, puis de 30 minutes devant le jury. Il présente brièvement le texte, le lit à haute voix, le traduit par groupes et le commente. La reprise de la traduction peut précéder ou suivre le commentaire. Le corrigé répartit le travail en neuf questions d'entraînement, de la présentation et du repérage grammatical (Q1–Q2) au commentaire et à l'entretien (Q6–Q9), en passant par la traduction et sa justification (Q3–Q5).
 
 ## Le billet et sa présentation
 
@@ -20,24 +22,24 @@ L'épreuve de l'oral de tronc commun reste « traduction et commentaire d'un tex
 
 #### Solution
 
-**Auteur** : Plutarque (v. 46–119 ap. J.-C.), écrivain béotien de langue attique, auteur des *Vies parallèles* et des *Œuvres morales* (Moralia). Le *Dialogue sur l'Amour* appartient aux dialogues des *Œuvres morales*.
+**Auteur** : Plutarque (Ier–IIe siècles ap. J.-C.), écrivain béotien de l'époque impériale, auteur des *Vies parallèles* et des *Œuvres morales* (Moralia). Le *Dialogue sur l'Amour* appartient aux dialogues des *Œuvres morales*.
 
-**Œuvre et situation** : le passage est le §10 du dialogue ; dans un **dialogue enchâssé**, Plutarque y démontre la **puissance d'Érôs**, capable de susciter un mariage improbable.
+**Œuvre et situation** — Au §10 de ce **dialogue enchâssé**, un messager interrompt le débat sur le mariage de Bacchon en annonçant qu'Isménodore l'a enlevé. L'événement illustre la **puissance d'Érôs**, capable de susciter une union improbable.
 
-**Sujet du texte** : Isménodore, **veuve** de Thespies (en Béotie), aime **Bacchon**, un **jeune homme** (τὸ μειράκιον). Pensant que le mariage ne lui est pas désagréable, mais que ceux qui le détournent de ce mariage en ont honte, elle décide de ne pas « livrer » le jeune homme (ἔγνω μὴ προέσθαι) et organise un piège : elle rassemble ses jeunes amis amoureux d'elle et ses femmes familières, guette l'heure où Bacchon passe devant chez elle en allant à la palestre, et le fait saisir, revêtir d'un habit nuptial et enfermer avec elle, pendant que les serviteurs couronnent les portes des deux maisons et que la joueuse de flûte parcourt la ruelle — sous les rires des uns et l'indignation des autres, qui excitent les gymnasiarques.
+**Sujet du texte** — À Thespies, en Béotie, Isménodore, une **veuve**, croit que le **jeune homme** qu'elle aime (τὸ μειράκιον) hésite par égard pour ceux qui le dissuadent. Avec l'aide de ses proches, elle le fait enlever sur le chemin de la palestre et organise des noces qui font rire les uns et indignent les autres.
 
 ### Q2 — Lecture à haute voix et repérage des difficultés grammaticales
 
 #### Solution
 
-Repérages phrase par phrase, à faire avant toute traduction :
+À la lecture, détacher l'incise ὡς ἔοικεν et faire entendre les oppositions μὲν … δέ. Marquer une pause après τὸ μειράκιον puis après κοσμίως. Lors de la traduction par groupes, rétablir les lettres élidées dans les trois δʼ (δέ) et dans ὑπʼ (ὑπό).
 
-- **Ἡ γὰρ Ἰσμηνοδώρα … ἔγνω** : sujet Ἰσμηνοδώρα ; participe présent οἰομένη, régissant deux infinitives coordonnées par μὲν … δέ (οὐκ ἀηδῶς ἔχειν … πρός + accusatif ; αἰσχύνεσθαι + sujet τοὺς ἀποτρέποντας) ; verbe principal ἔγνω, aoriste de γιγνώσκω au sens de « décider », avec infinitif négatif μὴ προέσθαι.
-- **Τῶν οὖν φίλων … παρεφύλαττε** : génitif partitif Τῶν φίλων avec superlatif τοὺς μάλιστα τοῖς βίοις νεαροί (« les plus jeunes par leur genre de vie », datif τοῖς βίοις) ; participe présent συνερῶντας (d ἐράω, « épris de », + datif αὐτῇ) ; aoristes moyens μεταπεμψαμένη (« elle fit appeler ») et συγκροτήσασα (« ayant rassemblé ») ; imparfait παρεφύλαττε (« elle guetta ») ; proposition relative ἣν … παρεξιέναι avec ἔθος εἶχεν + infinitif (« l'heure où il avait l'habitude de passer ») ; adverbe κοσμίως (« décemment »).
-- **Ὡς οὖν τότε προσῄει …** : imparfait προσῄει (de προσέρχομαι, « il venait ») ; μετὰ δυεῖν ἢ τριῶν ἑταίρων (note du billet : δυεῖν pour δυοῖν) ; participe parfait passif ἀληλιμμένος (d ἀλείφω, « oint d'huile », de la palestre).
-- **αὐτὴ μὲν … ἀπέκλεισαν** : aoriste ἀπήντησεν (d ἀπαντάω, « elle alla au-devant ») ; imparfait ἔθιγε (de θιγγάνω, « elle touchait », ici « elle ne toucha que ») ; aoristes συναρπάσαντες (de συναρπάζω, « saisir brusquement ») et παρήνεγκαν (de παραφέρω, « entraîner ») ; aoriste ἀπέκλεισαν (« ils fermèrent »).
-- **ἅμα δʼ αἱ μὲν γυναῖκες …** : particules ἅμα (« en même temps »), μὲν … δέ ; aoristes ἀφαρπάσασαι (« ayant arraché ») et περιέβαλον (de περιβάλλω, **double accusatif** : « revêtir quelqu'un de quelque chose ») ; imparfait ἀνέστεφον (de στεφανόω, « couronner », + datifs instrumentaux ἐλαίᾳ καὶ δάφνῃ) ; négation renforcée οὐ μόνον … ἀλλὰ καὶ ; participe présent αὐλοῦσα (« en jouant de la flûte ») ; aoriste διεξῆλθε (« elle traversa »).
-- **Τῶν δὲ Θεσπιέων …** : génitif partitif Τῶν Θεσπιέων καὶ τῶν ξένων (note du billet : Thespies, en Béotie) ; imparfaits ἐγέλων et ἠγανάκτουν (« riaient », « s'indignaient ») et παρώξυνον (« excitaient », de παροξύνω) ; présent Ἄρχουσι (d ἄρχω, + génitif τῶν ἐφήβων, « ils exercent leur autorité sur les éphèbes ») ; προσέχουσι τὸν νοῦν + datif (προσέχω, « appliquer son esprit à »), avec τοῖς ὑπʼ αὐτῶν πραττομένοις (participe présent passif de πράττω, datif pluriel, « à leurs agissements »).
+- **Ἡ γὰρ Ἰσμηνοδώρα … ἔγνω** — Le participe présent οἰομένη s'accorde avec Ἰσμηνοδώρα et régit deux infinitives coordonnées par μὲν … δέ. Le sujet commun de ἔχειν et d'αἰσχύνεσθαι est τὸν Βάκχωνα, souligné par αὐτόν. Bacchon, pour sa part, n'est pas mal disposé envers le mariage (οὐκ ἀηδῶς ἔχειν … πρὸς τὸν γάμον), mais il éprouve de la gêne devant ceux qui l'en détournent. Le participe substantivé τοὺς ἀποτρέποντας est le complément d'αἰσχύνεσθαι à l'accusatif. Le verbe principal ἔγνω, aoriste de γιγνώσκω au sens de « décider », a pour sujet Isménodore et pour complément μὴ προέσθαι τὸ μειράκιον.
+- **Τῶν οὖν φίλων … παρεφύλαττε** — Les génitifs partitifs τῶν φίλων et τῶν γυναικῶν répondent aux deux groupes à l'accusatif τοὺς μάλιστα τοῖς βίοις νεαροὺς καὶ συνερῶντας αὐτῇ et τὰς συνήθεις. Μάλιστα donne à νεαρούς une valeur superlative et τοῖς βίοις précise sous quel rapport ils sont jeunes. Συνερῶντας, participe présent de συνεράω, se construit avec le datif αὐτῇ (« qui la secondent dans ses amours »). Deux participes aoristes, μεταπεμψαμένη au moyen (« ayant fait appeler ») et συγκροτήσασα à l'actif (« ayant rassemblé »), précèdent l'imparfait παρεφύλαττε (« elle guettait »). Dans la relative introduite par ἣν, qui reprend τὴν ὥραν, ἔθος εἶχεν régit παρεξιέναι (« il avait l'habitude de passer »). Le participe présent ἀπιὼν (d'ἄπειμι, « s'en aller ») se rapporte à Bacchon et l'adverbe κοσμίως précise sa manière de passer.
+- **Ὡς οὖν τότε προσῄει …** — L'imparfait προσῄει (« il s'approchait ») est formé sur πρόσειμι, composé de εἶμι, et sert d'imparfait à προσέρχομαι. Μετὰ δυεῖν ἢ τριῶν ἑταίρων indique l'accompagnement (δυεῖν pour δυοῖν). Le participe parfait médio-passif ἀληλιμμένος, d'ἀλείφω, décrit l'état de Bacchon (« oint d'huile »).
+- **αὐτὴ μὲν … ἀπέκλεισαν** — Aux deux aoristes ἀπήντησεν (d'ἀπαντάω, « elle alla au-devant de lui ») et ἔθιγε (aoriste second de θιγγάνω, « elle toucha », avec le génitif τῆς χλαμύδος) répondent les gestes des amis. Le participe aoriste συναρπάσαντες (de συναρπάζω, « saisir brusquement ») se rapporte à οἱ φίλοι, sujet des aoristes παρήνεγκαν (de παραφέρω, « ils emportèrent ») et ἀπέκλεισαν (« ils fermèrent »).
+- **ἅμα δʼ αἱ μὲν γυναῖκες …** — Ἅμα (« en même temps ») marque la simultanéité. Aux femmes se rapportent le participe aoriste ἀφαρπάσασαι (« ayant arraché ») et l'indicatif aoriste περιέϐαλον (« elles revêtirent »). Aux serviteurs se rapportent δραμόντες (participe aoriste de τρέχω, « ayant couru ») et ἀνέστεφον (imparfait d'ἀναστέφω, « ils couronnaient »), avec les datifs instrumentaux ἐλαίᾳ καὶ δάφνῃ. La corrélation οὐ μόνον … ἀλλὰ καὶ étend le geste aux deux maisons. Le participe présent αὐλοῦσα (« en jouant de la flûte ») accompagne l'aoriste διεξῆλθε (« elle traversa »).
+- **Τῶν δὲ Θεσπιέων …** — Les génitifs partitifs Τῶν δὲ Θεσπιέων καὶ τῶν ξένων portent sur les deux groupes. À οἱ μὲν se rattache ἐγέλων (« les uns riaient »), à οἱ δʼ les deux imparfaits ἠγανάκτουν (« s'indignaient ») et παρώξυνον (« poussaient à agir », de παροξύνω). Les gymnasiarques deviennent sujets des présents Ἄρχουσι (d'ἄρχω, avec le génitif τῶν ἐφήϐων) et προσέχουσι. Dans προσέχουσι τὸν νοῦν σφόδρα τοῖς ὑπʼ αὐτῶν πραττομένοις, le participe présent passif substantivé de πράττω est au datif neutre pluriel. Son complément d'agent ὑπʼ αὐτῶν désigne les éphèbes.
 
 ## La traduction et sa reprise
 
@@ -45,34 +47,59 @@ Repérages phrase par phrase, à faire avant toute traduction :
 
 #### Solution
 
-> Car Isménodore, à ce qu'il semble, pensant que Bacchon ne trouvait pas le mariage désagréable — mais que ceux qui le détournaient de ce mariage en avaient honte —, décida de ne pas livrer le jeune homme. Ayant donc fait appeler, parmi ses amis, ceux qui étaient les plus jeunes par leurs mœurs et épris d'elle, et, parmi les femmes, ses plus familières, et les ayant rassemblés, elle guetta l'heure à laquelle Bacchon, en allant à la palestre, avait l'habitude de passer devant sa maison, bien mis. Lorsqu'il passa donc à ce moment-là avec deux ou trois compagnons, tout oint d'huile, Isménodore elle-même alla à sa rencontre devant les portes et ne toucha que le bord de son manteau ; mais ses amis, ayant brusquement saisi le beau jeune homme, bien enveloppé dans son manteau et son petit manteau de voyage, l'entraînèrent dans la maison et aussitôt en fermèrent les portes ; en même temps, les femmes, à l'intérieur, lui ayant arraché son petit manteau, le revêtirent d'un habit de noces ; les serviteurs, accourus en cercle tout autour, couronnèrent d'olivier et de laurier les portes, non seulement celles d'Isménodore, mais aussi celles de Bacchon ; et la joueuse de flûte, en jouant, traversa la ruelle. Parmi les Thespiens et les étrangers, les uns riaient, les autres s'indignaient et excitaient les gymnasiarques : car ceux-ci exercent une forte autorité sur les éphèbes et appliquent leur esprit de très près à ce que font leurs pupilles.
+> Car Isménodore, à ce qu'il semble, pensant que Bacchon, pour sa part, ne trouvait pas le mariage désagréable, mais qu'il éprouvait de la gêne devant ceux qui l'en détournaient, décida de ne pas laisser échapper le jeune homme.
+>
+> Après avoir donc fait venir et réuni, parmi ses amis, ceux qui étaient les plus jeunes par leur façon de vivre et qui la secondaient dans ses amours, et, parmi les femmes, ses intimes, elle guettait l'heure à laquelle Bacchon avait l'habitude, en allant à la palestre, de passer fort sagement devant chez elle.
+>
+> Comme il s'approchait donc à ce moment-là avec deux ou trois compagnons, tout oint d'huile, Isménodore elle-même vint à sa rencontre sur le seuil et se contenta de toucher sa chlamyde. Ses amis, eux, s'étant emparés de belle façon du beau garçon, dans sa chlamyde et son manteau double, l'emportèrent tous ensemble dans la maison et aussitôt en fermèrent les portes.
+>
+> En même temps, les femmes, à l'intérieur, lui ayant arraché sa petite chlamyde, le revêtirent d'un habit de noces. Les serviteurs, après avoir fait le tour en courant, couronnaient d'olivier et de laurier les portes, non seulement celles d'Isménodore, mais aussi celles de Bacchon. Et la joueuse de flûte, en jouant, traversa la ruelle.
+>
+> Parmi les Thespiens et les étrangers, les uns riaient, les autres s'indignaient et poussaient les gymnasiarques à intervenir. Car ceux-ci exercent une forte autorité sur les éphèbes et surveillent de très près ce que font ces derniers.
 
-Choix de traduction à justifier à la reprise : οὐκ ἀηδῶς ἔχειν πρός τι = « ne pas trouver désagréable » (ἔχειν + adverbe) ; ἔγνω + infinitif = « elle décida de » ; τοῖς βίοις νεαροί = « jeunes quant à leur genre de vie » ; συνερῶντας = participe d ἐράω, « épris d'elle » ; ἔθος εἶχεν + infinitif = « avoir l'habitude de » ; κοσμίως = « décemment, en bon ordre » ; ἀληλιμμένος = « oint (d'huile) » ; τῆς χλαμύδος ἔθιγε μόνον = « elle ne toucha que le (bord de son) manteau » ; διϐολία = le petit manteau de voyage ; ἀθρόοι = « tous ensemble, en foule » ; ἱμάτιον νυμφικόν = « habit nuptial » ; περικύκλῳ = « en cercle, tout autour » ; ἐλαίᾳ καὶ δάφνῃ = « d'olivier et de laurier » (datifs de matière) ; στενωπόν = « la ruelle » ; ἄρχουσι τῶν ἐφήβων = « ils exercent leur autorité sur les éphèbes » ; προσέχουσι τὸν νοῦν τοῖς … πραττομένοις = « ils appliquent leur esprit à leurs agissements ».
+**Choix de traduction à justifier à la reprise**
+
+- Dans οὐκ ἀηδῶς ἔχειν … πρὸς τὸν γάμον, ἔχειν avec l'adverbe exprime une disposition. La litote « ne trouvait pas le mariage désagréable » garde la réserve du grec.
+- Τοῖς βίοις précise la manière de vivre des amis. Dans συνερῶντας αὐτῇ, le préverbe συν- et le datif associent les amis à l'amour d'Isménodore. Ils la soutiennent dans son projet.
+- Ἔθος εἶχεν + infinitif exprime l'habitude. Κοσμίως (« fort sagement ») caractérise la conduite de Bacchon. Le parfait ἀληλιμμένος le montre déjà oint d'huile.
+- Dans τῆς χλαμύδος ἔθιγε μόνον, μόνον limite le geste d'Isménodore. À τὸν καλὸν (« le beau garçon ») répond καλῶς (« de belle façon »), qui porte sur συναρπάσαντες. La διϐολία est un manteau double. L'adjectif ἀθρόοι (« tous ensemble ») s'accorde avec οἱ φίλοι.
+- Περικύκλῳ précise le trajet des serviteurs. Les datifs ἐλαίᾳ καὶ δάφνῃ indiquent ce dont ils ornent les portes. Τὸν στενωπόν désigne la ruelle que traverse la musicienne.
+- Ἄρχουσι … τῶν ἐφήϐων exprime l'autorité des gymnasiarques sur les éphèbes. Προσέχουσι τὸν νοῦν σφόδρα avec le datif signifie qu'ils prêtent une très grande attention à ce que font ces derniers.
 
 ### Q4 — Les notes du billet et les points de grammaire à justifier
 
 #### Solution
 
-Les trois notes du billet couvrent les seules formes signalées par le jury :
+Les deux premières notes guident l'analyse d'une forme, la troisième situe la scène.
 
-- **προέσθαι** : infinitif aoriste de προΐεμαι, verbe **composé en προ-** (préverbe προ- + ἵημι, « envoyer devant soi, livrer ») ; sens ici « livrer, abandonner » (τὸ μειράκιον, « le jeune homme ») ; la négation μή donne « ne pas livrer », c'est-à-dire retenir le jeune homme pour le mariage.
-- **δυεῖν** : datif duel du numéral deux, **variante de δυοῖν** ; avec ἢ τριῶν, « avec deux ou trois compagnons ».
-- **τῶν δὲ Θεσπιέων** : la scène se déroule à **Thespies, en Béotie** ; les Θεσπιεῖς sont les citoyens de cette ville, et les γυμνασιάρχοι les magistrats chargés de la surveillance de l'entraînement des éphèbes au gymnase.
+- **προέσθαι** est l'infinitif aoriste moyen de προΐημι (προ- et ἵημι). Le moyen a ici le sens de « laisser échapper ». Avec ἔγνω et la négation μή, Isménodore « décida de ne pas laisser échapper le jeune homme » (τὸ μειράκιον).
+- **δυεῖν**, variante de δυοῖν, est une forme commune au génitif et au datif du duel. Dans μετὰ δυεῖν ἢ τριῶν ἑταίρων (« avec deux ou trois compagnons »), μετά marque l'accompagnement et régit le **génitif**, comme le confirme τριῶν.
+- **τῶν δὲ Θεσπιέων** : la scène se déroule à **Thespies, en Béotie** ; les Θεσπιεῖς sont les citoyens de cette ville, et les γυμνασίαρχοι les magistrats chargés de la surveillance de l'entraînement des éphèbes au gymnase.
 
-Autres points que le jury peut reprendre : ὡς ἔοικεν (« à ce qu'il semble », tournure impersonnelle) ; la construction οἰομένη + deux infinitives coordonnées par μὲν … δέ ; παρεξιέναι = « passer à côté de » (παρά + accusatif + infinitif) ; προσῄει de προσέρχομαι ; συναρπάζω (« saisir ensemble, brusquement ») ; περιβάλλω au double accusatif ; στεφανόω avec le datif instrumental ; παροξύνω (« aiguillonner, exciter ») ; ἄρχω + génitif ; προσέχω τὸν νοῦν + datif (προσέχω, « appliquer son attention à »).
+**Autres points de reprise**
+
+- Ὡς ἔοικεν (« à ce qu'il semble ») est une incise impersonnelle. Le participe οἰομένη, suivi des deux infinitives, introduit le jugement d'Isménodore.
+- Παρεξιέναι (« passer devant ») dépend d'ἔθος εἶχεν. La préposition παρά régit τὴν οἰκίαν dans παρὰ τὴν οἰκίαν αὐτῆς. Avec ἀπιὼν, εἰς παλαίστρας indique la destination. L'accusatif pluriel grec se rend ici en français par le singulier « à la palestre ».
+- Dans αὐτοῦ τὸ χλαμύδιον ἀφαρπάσασαι, αὐτοῦ est un génitif qui renvoie à Bacchon. Dans περιέϐαλον ἱμάτιον νυμφικόν, le seul accusatif exprimé est celui du vêtement. Le destinataire, Bacchon, est sous-entendu.
+- Ἀναστέφω se construit ici avec les datifs instrumentaux ἐλαίᾳ καὶ δάφνῃ. À la fin du passage, distinguer παροξύνω (« aiguillonner, exciter »), ἄρχω avec le génitif et προσέχω τὸν νοῦν avec le datif (« appliquer son attention à »).
 
 ### Q5 — La rubrique lexicale : confusions fréquentes et application à ce texte
 
 #### Solution
 
-La rubrique lexicale du rapport liste les confusions les plus fréquentes ; celles qui concernent directement ce billet :
+Plusieurs distinctions de la rubrique lexicale du rapport éclairent directement le billet.
 
 - **γιγνώσκω peut avoir le sens de décider** : c'est le cas ici avec ἔγνω (« elle décida »), et non « elle sut ».
 - **ἀπαντᾷ / ἅπαντα** : ἀπήντησεν vient d'ἀπαντάω (« aller au-devant de »), non de ἅπαντα (« toutes choses »).
-- **article ἡ / conjonction ἤ** : ἢ τριῶν est la **conjonction** « ou » ; ἡ Ἰσμηνοδώρα et ἡ αὐλητρίς commencent par l'**article** féminin.
+- **article ἡ / conjonction ἤ** : dans δυεῖν ἢ τριῶν, ἢ est la **conjonction** « ou » ; ἡ Ἰσμηνοδώρα et ἡ δʼ αὐλητρὶς commencent par l'**article** féminin.
+- **βία / βίος** — Τοῖς βίοις est le datif pluriel de βίος (« vie », ici « façon de vivre »).
+- **ἥν / ἤν** — Dans τὴν ὥραν, ἣν …, le relatif a pour antécédent « l'heure ».
+- **εἰς / εἷς / εἵς** — Dans εἰς παλαίστρας et εἰς τὴν οἰκίαν, la préposition εἰς avec l'accusatif marque la direction.
+- **ἐράω / ἐρωτάω** — Συνερῶντας se rattache à συνεράω, composé d'ἐράω (« aimer »).
+- **κάλλος / καλός / καλλίων** — Τὸν καλὸν est un adjectif substantivé au positif, repris par l'adverbe καλῶς.
 - **προσέχω / προσήκω** : προσέχουσι τὸν νοῦν vient de προσέχω (« appliquer son esprit à »), non de προσήκω (« appartenir, revenir à »).
 
-Les autres couples de la rubrique (αἱρέω-ῶ / αἴρω, ἀπέωσα / ἀπέσωσα, βία / βίος, βουλεύω / βούλομαι, δεινός / δειλός, δοκέω-ῶ / δίδωμι, δέχομαι / δείκνυμαι, ἐᾶν / ἐάν, ἐράω-ῶ / ἐρωτάω-ῶ, ἕψομαι / ὄψομαι, οἶδα / εἶδον, ὅ τι / ὅτι, οὐδέ / οὔτε, πεῖρα / πειράω-ῶ, πείσομαι / πείσομαι, etc.) forment une **fiche anti-confusion** générale : le rapport recommande de réviser les hellénismes répertoriés dans la *Syntaxe grecque* de M. Bizos (p. 242-256), le dictionnaire Bailly restant disponible en salle de préparation.
+D'autres exemples de la rubrique (αἱρέω-ῶ / αἴρω, ἀπέωσα / ἀπέσωσα, βουλεύω / βούλομαι, δεινός / δειλός, δοκέω-ῶ / δίδωμι, δέχομαι / δείκνυμαι, ἐᾶν / ἐάν, ἕψομαι / ὄψομαι, οἶδα / εἶδον, ὅ τι / ὅτι, οὐδέ / οὔτε, πεῖρα / πειράω-ῶ, πείσομαι (futur de πάσχω) / πείσομαι (futur de πείθομαι), etc.) forment une **fiche anti-confusion** générale : le rapport recommande de réviser les hellénismes répertoriés dans la *Syntaxe grecque* de M. Bizos (p. 242-256). Reconnaître d'emblée les tournures courantes permet de réserver le temps de consultation du Bailly aux difficultés du texte.
 
 ## Le commentaire
 
@@ -82,10 +109,10 @@ Les autres couples de la rubrique (αἱρέω-ῶ / αἴρω, ἀπέωσα / 
 
 Quatre mouvements :
 
-1. **Début — « … μὴ προέσθαι τὸ μειράκιον »** : la décision d'Isménodore ; la veuve pèse le pour et le contre (le mariage ne déplaît pas au jeune homme ; ce sont ceux qui le détournent qui en ont honte) et décide de ne pas « livrer » le jeune homme.
-2. **« Τῶν οὖν φίλων … κοσμίως »** : la mise en place du piège ; elle convoque ses complices (jeunes amis épris d'elle, femmes familières) et guette l'heure habituelle du passage de Bacchon devant sa maison, en route pour la palestre.
+1. **Début — « … μὴ προέσθαι τὸ μειράκιον »** — Isménodore pense que Bacchon hésite par égard pour ceux qui le dissuadent, bien que le mariage ne lui déplaise pas. Elle décide de ne pas le laisser échapper.
+2. **« Τῶν οὖν φίλων … κοσμίως »** : la mise en place du piège ; elle convoque ses complices (amis qui la soutiennent dans ses amours, femmes de son entourage) et guette l'heure habituelle du passage de Bacchon devant sa maison, en route pour la palestre.
 3. **« Ὡς οὖν τότε προσῄει … τὸν στενωπόν »** : l'enlèvement et le « mariage » ; saisie du jeune homme oint d'huile, portes fermées, habit nuptial, couronnes d'olivier et de laurier sur les portes des deux maisons, joueuse de flûte dans la ruelle.
-4. **« Τῶν δὲ Θεσπιέων … πραττομένοις »** : la réaction de la cité ; rires et indignations des Thespiens et des étrangers, qui excitent les gymnasiarques, maîtres des éphèbes.
+4. **« Τῶν δὲ Θεσπιέων … πραττομένοις »** — Parmi les Thespiens et les étrangers, les uns rient, les autres s'indignent. Seuls ces derniers poussent les gymnasiarques à intervenir. Le récit s'achève sur un rappel de leur autorité sur les éphèbes.
 
 ### Q7 — Problématique et annonce du plan
 
@@ -93,29 +120,35 @@ Quatre mouvements :
 
 **Problématique** : en quoi la scène de l'enlèvement, traitée sur le mode comique, fait-elle la démonstration de la puissance d'Érôs annoncée par le dialogue enchâssé ?
 
-**Annonce du plan** : I. Une veuve qui passe à l'acte : la décision et la ruse d'Isménodore ; II. Du rapt aux noces : la saisie de Bacchon et le rituel nuptial improvisé ; III. Rire et scandale à Thespies : la réaction de la cité et des gymnasiarques.
+**Annonce du plan** : I. Une veuve qui passe à l'acte : la décision et la ruse d'Isménodore ; II. Du rapt aux noces : la saisie de Bacchon et le rituel nuptial improvisé ; III. Rire et scandale à Thespies : les réactions de la foule et l'appel aux gymnasiarques.
 
 ### Q8 — Développement du commentaire
 
 #### Solution
 
-**I. Une veuve qui passe à l'acte.** Tout le début est soutenu par la psychologie d'Isménodore : ὡς ἔοικεν (« à ce qu'il semble ») marque le jugement qu'elle porte sur la situation, et la coordination μὲν … δέ oppose son calcul (οὐκ ἀηδῶς ἔχειν … τὸν Βάκχωνα πρὸς τὸν γάμον : le mariage ne lui déplaît pas) à la honte des autres (αἰσχύνεσθαι τοὺς ἀποτρέποντας). La décision ἔγνω μὴ προέσθαι inverse la situation : ce n'est pas Bacchon qui renonce, c'est la veuve qui refuse de « livrer » le jeune homme. L'amour qu'elle inspire (συνερῶντας αὐτῇ) fait des jeunes gens ses complices ; les aoristes μεταπεμψαμένη (« elle fit appeler ») et συγκροτήσασα (« elle eut rassemblé ») montrent une organisation méthodique, presque militaire, du piège.
+**I. Une veuve qui passe à l'acte.** L'incise ὡς ἔοικεν (« à ce qu'il semble ») marque la réserve du narrateur. Le participe οἰομένη (« pensant ») introduit à son tour le point de vue d'Isménodore. C'est donc à travers elle que nous devinons les sentiments de Bacchon. À ses yeux, le mariage ne lui déplaît pas (οὐκ ἀηδῶς ἔχειν), mais il est gêné devant ceux qui l'en détournent (αἰσχύνεσθαι δὲ τοὺς ἀποτρέποντας). À cette hésitation répond la décision de la veuve, ἔγνω μὴ προέσθαι (« elle décida de ne pas le laisser échapper »).
 
-**II. Du rapt aux noces.** Le mouvement central bascule au ὡς οὖν τότε (« lorsqu'il vint à ce moment-là ») : l'habitude passée (ἔθος εἶχεν παρεξιέναι) fait place à l'événement. La saisie est rendue par des aoristes rapides (συναρπάσαντες … παρήνεγκαν … ἀπέκλεισαν) ; le détail réaliste ἀληλιμμένος (« oint d'huile », de la palestre) ancre la scène dans le quotidien du gymnase, et le geste discret de la veuve (τῆς χλαμύδος ἔθιγε μόνον, « elle ne toucha que le bord de son manteau ») donne le signal. Le « mariage » est aussitôt célébré par tous les signes du rituel nuptial : l'habit neuf (τὸ χλαμύδιον ἀφαρπάσασαι … περιέβαλον ἱμάτιον νυμφικόν), les couronnes (ἐλαίᾳ καὶ δάφνῃ … ἀνέστεφον) posées non seulement sur les portes d'Isménodore mais aussi sur celles de Bacchon — les deux maisons sont unies —, et la musique (ἡ δʼ αὐλητρὶς αὐλοῦσα) qui parcourt la ruelle (στενωπόν) comme une procession. Le rapt est ainsi travesti en mariage consenti.
+Tandis que des proches dissuadent Bacchon, les amis d'Isménodore la secondent dans ses amours (συνερῶντας αὐτῇ). Le récit donne ainsi à voir comment l'amitié peut contrarier ou servir un projet amoureux. Les participes aoristes μεταπεμψαμένη (« ayant fait appeler ») et συγκροτήσασα (« ayant rassemblé ») montrent une organisation méthodique, presque militaire, du piège. L'imparfait παρεφύλαττε (« elle guettait ») prolonge l'attente.
 
-**III. Rire et scandale.** La dernière phrase élargit la scène à la cité : οἱ μὲν ἐγέλων, οἱ δʼ ἠγανάκτουν (« les uns riaient, les autres s'indignaient »), et les deux réactions convergent pour saisir les magistrats (τοὺς γυμνασιάρχους παρώξυνον). La phrase explicative (γάρ) souligne le pouvoir des gymnasiarques sur les éphèbes (Ἄρχουσι … τῶν ἐφήβων) et leur vigilance (προσέχουσι τὸν νοῦν σφόδρα τοῖς ὑπʼ αὐτῶν πραττομένοις) : le mariage « improbable » d'une veuve et d'un jeune homme menace l'ordre de la cité, qui veille sur la conduite des éphèbes. Le rire, lui, enregistre la victoire d'Érôs sur les conventions.
+**II. Du rapt aux noces.** Avec Ὡς οὖν τότε προσῄει (« comme il s'approchait donc à ce moment-là »), l'habitude (ἔθος εἶχεν … παρεξιέναι) fait place à l'événement. Le détail réaliste ἀληλιμμένος (« oint d'huile ») ancre la scène dans le quotidien du gymnase. Le geste discret de la veuve (τῆς χλαμύδος ἔθιγε μόνον, « elle se contenta de toucher sa chlamyde ») semble donner le signal. Les aoristes se succèdent rapidement (συναρπάσαντες … παρήνεγκαν … ἀπέκλεισαν). L'écho τὸν καλὸν, καλῶς prête au rapt une élégance comique. Les amis s'emparent « de belle façon » du « beau garçon ».
+
+Le changement d'habit fait de Bacchon, en un instant, le marié. Les femmes lui arrachent sa petite chlamyde (τὸ χλαμύδιον ἀφαρπάσασαι) et lui passent un habit de noces (ἱμάτιον νυμφικόν). Les portes que les amis viennent de fermer sur le jeune homme sont aussi celles que les serviteurs couronnent d'olivier et de laurier (ἀνέστεφον ἐλαίᾳ καὶ δάφνῃ). Le décor réunit les deux maisons, celle d'Isménodore et celle de Bacchon. La musique de la joueuse de flûte (ἡ δʼ αὐλητρὶς αὐλοῦσα) porte la fête jusque dans la ruelle (στενωπόν). Tout donne au rapt l'apparence de noces, sans que Bacchon ait dit un mot.
+
+**III. Rire et scandale.** L'avant-dernière phrase élargit la scène à la cité. La symétrie οἱ μὲν ἐγέλων, οἱ δʼ ἠγανάκτουν (« les uns riaient, les autres s'indignaient ») se rompt avec καὶ τοὺς γυμνασιάρχους παρώξυνον. Seuls les indignés pressent les magistrats d'agir. La phrase explicative (γάρ) passe au présent pour rappeler le pouvoir des gymnasiarques sur les éphèbes (Ἄρχουσι … τῶν ἐφήϐων) et leur vigilance (προσέχουσι τὸν νοῦν σφόδρα τοῖς ὑπʼ αὐτῶν πραττομένοις). Leur réaction reste en suspens. Ce qui prête à rire pour les uns met en jeu, pour les autres, l'autorité de la cité sur ses jeunes gens.
 
 ### Q9 — Conclusion du commentaire et entretien avec le jury
 
 #### Solution
 
-**Conclusion** : le récit montre qu'Érôs fait triompher un mariage que la bienséance condamnait. La veuve, par la ruse et avec l'aide de ses complices, transforme le passage ordinaire du jeune homme devant sa maison en cérémonie nuptiale, et la cité, entre rire et indignation, constate la puissance du dieu. La démonstration du dialogue enchâssé passe ainsi par une scène de mœurs, haute en couleur, où le travestissement du rapt en noces dit assez l'« improbable » de l'union.
+**Conclusion** : la puissance d'Érôs se mesure ici à l'inversion des rôles. Isménodore prend l'initiative et Bacchon, enlevé puis paré pour ses noces, reste silencieux. La veuve, par la ruse et avec l'aide de ses complices, transforme le passage ordinaire du jeune homme devant sa maison en cérémonie nuptiale. Le rire des uns et l'indignation des autres donnent la mesure du bouleversement. La démonstration du dialogue enchâssé passe ainsi par une scène de mœurs, haute en couleur, où le travestissement du rapt en noces dit assez l'« improbable » de l'union.
 
-**Entretien** : le jury peut revenir sur un point de traduction (προέσθαι, δυεῖν, προσέχουσι τὸν νοῦν), sur le sens de γιγνώσκω (« décider »), sur le rôle des γυμνασιάρχοι, ou demander d'élargir : la place d'Érôs dans les *Œuvres morales* de Plutarque, d'autres exemples de mariages « improbables » dans le dialogue, la comparaison avec la comédie (l'enlèvement de la fiancée). On répond en citant brièvement le grec, et l'on reconnaît volontiers une erreur pour la corriger.
+**Entretien** — Le jury peut revenir sur un point de traduction (προέσθαι, δυεῖν, προσέχουσι τὸν νοῦν), sur le sens de γιγνώσκω (« décider »), sur le rôle des γυμνασίαρχοι ou sur le comique de la scène.
+
+**Bacchon a-t-il donné son accord ?** La litote οὐκ ἀηδῶς indique, selon Isménodore, que le mariage ne lui déplaît pas. Le participe οἰομένη attribue cette appréciation à la veuve. L'extrait ne rapporte aucune réponse du jeune homme.
 
 ## Bilan
 
-- **Le billet** : Plutarque, *Dialogue sur l'Amour*, §10 ; texte grec + chapeau + trois notes (προέσθαι, δυεῖν, Θεσπιεῖς) + rubrique lexicale. L'oral de tronc commun reste « traduction et commentaire d'un texte grec » tiré au sort, Grand Bailly en salle de préparation.
-- **Traduction** : repérer d'abord les formes (aoristes, participes, infinitives avec μή et ἔθος εἶχεν, construction οἰομένη + infinitif, double accusatif de περιβάλλω, datifs instrumentaux) ; traduire par groupes de mots ; justifier à la reprise (ἔγνω = « décider », προσέχω ≠ προσήκω, ἢ = conjonction).
-- **Commentaire** : quatre mouvements (décision, piège, enlèvement-noces, réaction de la cité) ; problématique sur la puissance d'Érôs ; plan en trois parties ; citations courtes en grec (ὡς ἔοικεν, ἔγνω μὴ προέσθαι, συναρπάσαντες … ἀπέκλεισαν, ἱμάτιον νυμφικόν, ἐλαίᾳ καὶ δάφνῃ, οἱ μὲν ἐγέλων οἱ δʼ ἠγανάκτουν, Ἄρχουσι … τῶν ἐφήβων).
-- **Méthode** : le jury ne valorise pas l'érudition mais la méthode, la rigueur grammaticale, l'analyse et la synthèse ; les notes du billet compensent la difficulté du texte ; la rubrique lexicale se travaille comme une fiche anti-confusion (réviser les hellénismes de la *Syntaxe grecque* de M. Bizos, p. 242-256).
+- **Le billet** : Plutarque, *Dialogue sur l'Amour*, §10 ; texte grec, chapeau et trois notes (προέσθαι, δυεῖν, τῶν δὲ Θεσπιέων). La rubrique lexicale appartient au rapport. L'oral de tronc commun reste « traduction et commentaire d'un texte grec » tiré au sort, Grand Bailly en salle de préparation.
+- **Traduction** : repérer d'abord les formes (aoristes, participes, infinitifs après ἔγνω et ἔθος εἶχεν, infinitives de même sujet après οἰομένη, complément sous-entendu de περιέϐαλον, datifs instrumentaux) ; traduire par groupes de mots ; justifier à la reprise (ἔγνω = « décider », προσέχω ≠ προσήκω, ἢ = conjonction).
+- **Commentaire** : quatre mouvements (décision, piège, enlèvement-noces, réaction de la cité) ; problématique sur la puissance d'Érôs ; plan en trois parties ; citations courtes en grec (ὡς ἔοικεν, ἔγνω μὴ προέσθαι, συναρπάσαντες … ἀπέκλεισαν, ἱμάτιον νυμφικόν, ἐλαίᾳ καὶ δάφνῃ, οἱ μὲν ἐγέλων, οἱ δʼ ἠγανάκτουν, Ἄρχουσι … τῶν ἐφήϐων).
+- **Méthode** : le jury privilégie la méthode, la rigueur grammaticale, l'analyse et la synthèse ; les notes du billet compensent la difficulté du texte ; la rubrique lexicale se travaille comme une fiche anti-confusion (réviser les hellénismes de la *Syntaxe grecque* de M. Bizos, p. 242-256).
