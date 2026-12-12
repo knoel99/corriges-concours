@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Le problème propose d’apprendre un langage régulier inconnu en interrogeant un oracle. On programme d’abord les mots et les automates en OCaml, puis on établit une borne sur le nombre de mots deux à deux séparables. Cette borne sert à prouver la terminaison de l’apprentissage et la minimalité de l’automate obtenu. Aux Q25 et Q26, on distingue la construction demandée sous les admissions de l’énoncé de celle qui garantit effectivement le résultat de Q27.
@@ -128,7 +130,7 @@ Pour tout suffixe $v$, la composition des parcours donne
 
 $$\delta^*(q_0,u_iv)=\delta^*(\delta^*(q_0,u_i),v).$$
 
-L’état intermédiaire étant le même pour les deux préfixes, l’état final du parcours est aussi le même. Ainsi $u_1v$ et $u_2v$ ont la même appartenance à $L_A$ pour tout $v$, soit **$u_1\equiv_{L_A}u_2$**.
+L’état intermédiaire étant le même pour les deux préfixes, l’état d’arrivée est aussi le même. Ainsi $u_1v$ et $u_2v$ ont la même appartenance à $L_A$. Comme cela vaut pour tout $v$, on a **$u_1\equiv_{L_A}u_2$**.
 
 ### Q13
 #### Solution
@@ -200,7 +202,7 @@ C’est la contraposée de Q18 : si les mots sont inséparables, leurs criblats 
 ### Q20
 #### Solution
 
-Deux étiquettes distinctes d’un arbre accessible ont pour criblats ces étiquettes elles-mêmes. Elles sont donc séparables d’après Q18. L’application qui associe à une feuille la classe de son étiquette est injective. Ainsi
+Deux étiquettes de feuilles distinctes d’un arbre accessible ont pour criblats ces étiquettes elles-mêmes. Elles sont donc séparables d’après Q18. L’application qui associe à une feuille la classe de son étiquette est injective. Ainsi
 
 $$\boxed{\#\{\text{feuilles de }T\}\leq N_L,}$$
 
@@ -259,11 +261,17 @@ Les mots $w$ et $\varepsilon$ sont distincts, et chacun est envoyé sur sa propr
 ### Q24
 #### Solution
 
-Notons $\rho_i$ le reste à lire après $\pi_i$ : pour $i<\gamma$, $\rho_i=c_i\sigma_i$ ; à l’extrémité, $\rho_\gamma=\varepsilon$. Il faut donc lire $\tau_\gamma=p_\gamma$ et $\widehat\tau_\gamma=\widehat p_\gamma$.
+L’état initial noté $q_\varepsilon$ est $\varepsilon$. Notons $\rho_i$ le reste à lire après $\pi_i$.
+
+Pour $i<\gamma$, la factorisation de $c$ impose de lire $\sigma_i=c_{i+1}\cdots c_{\gamma-1}$. On a alors $\rho_i=c_i\sigma_i$, avec $\sigma_{\gamma-1}=\varepsilon$.
+
+À l’extrémité, $\rho_\gamma=\varepsilon$. Il faut donc lire $\tau_\gamma=p_\gamma$ et $\widehat\tau_\gamma=\widehat p_\gamma$.
 
 Le criblat de $c$ est $p_\gamma$. Par accessibilité, c’est aussi celui de $p_\gamma$. La Q21 donne alors $1_L(p_\gamma)=1_L(c)$.
 
-Pour tout état $q$, l’accessibilité et le test $\varepsilon$ à la racine donnent $1_F(q)=1_L(q)$. Or $\widehat p_\gamma$ est l’état atteint en lisant $c$ dans $A$. Ainsi $1_L(\widehat p_\gamma)=1_{L_A}(c)$. Les deux réponses sur $c$ diffèrent, puisque c’est un contre-exemple. Donc
+Pour tout état $q$, l’accessibilité et le test $\varepsilon$ à la racine donnent $1_F(q)=1_L(q)$. Or $\widehat p_\gamma$ est l’état atteint en lisant $c$ dans $A$.
+
+Ainsi $1_L(\widehat p_\gamma)=1_{L_A}(c)$. Les deux réponses sur $c$ diffèrent, puisque c’est un contre-exemple. Donc
 
 $$\boxed{1_L(\tau_\gamma)\ne 1_L(\widehat\tau_\gamma).}$$
 
@@ -289,7 +297,13 @@ let split (t:disctree) (c:word) : state * state * disc =
   scan [] [] [] c
 ```
 
-**Limite de l’admission.** Q24 garantit un premier passage de l’égalité des états à leur inégalité, mais pas la séparation par le suffixe indiqué. Par exemple, prenons $L=\{aa,aaa\}$, une racine $\varepsilon$, une feuille gauche $aa$ et une feuille droite $\varepsilon$. C’est un crible ; l’automate reste en $\varepsilon$ depuis l’état initial. Pour le contre-exemple $c=aaa$, le seul passage de l’égalité à l’inégalité a lieu à $i=1$. Les deux mots à séparer sont $a$ et $aa$, et le suffixe est $a$ : or $aa$ et $aaa$ appartiennent tous deux à $L$. **Aucun triplet ne satisfait alors la spécification littérale.**
+**Limite de l’admission.** Q24 garantit un premier passage de l’égalité des états à leur inégalité, mais pas la séparation par le suffixe indiqué.
+
+Par exemple, prenons $L=\{aa,aaa\}$. Le crible a pour racine $\varepsilon$, pour feuille gauche $aa$ et pour feuille droite $\varepsilon$. L’automate reste en $\varepsilon$ depuis l’état initial.
+
+Pour le contre-exemple $c=aaa$, le seul passage de l’égalité à l’inégalité a lieu à $i=1$. Les deux mots à séparer sont $a$ et $aa$, et le suffixe est $a$.
+
+Or $aa$ et $aaa$ appartiennent tous deux à $L$. **Aucun triplet ne satisfait alors la spécification littérale.**
 
 ### Q26
 #### Solution
@@ -320,7 +334,9 @@ Modifier la feuille $p_{j+1}$ ne change donc pas le parcours de `pp` dans l’an
 
 Sous les deux admissions, la boucle attendue consiste à proposer l’automate de Q22 et, à chaque contre-exemple, à recommencer sur `substitute t (split t c)`. **Pour obtenir un algorithme valide avec les définitions données**, on conserve la substitution et on corrige la coupure.
 
-Posons $B_i=1_L(\widehat p_i\rho_i)$ avec le reste à lire de Q24. Alors $B_0=1_L(c)$, tandis que $B_\gamma=1_{L_A}(c)$. Il existe donc deux termes consécutifs différents. À un tel indice $i$, posons `pp` égal à $\widehat p_i c_i$ et `p` égal à $\widehat p_{i+1}$. La différence des deux termes signifie exactement que $\sigma_i$ sépare `pp` et `p`. De plus, **le criblat de `pp` est `p`**, par définition de la transition.
+Posons $B_i=1_L(\widehat p_i\rho_i)$ avec le reste à lire de Q24. Alors $B_0=1_L(c)$, tandis que $B_\gamma=1_{L_A}(c)$. Il existe donc deux termes consécutifs différents.
+
+À un tel indice $i$, posons `pp` égal à $\widehat p_i c_i$ et `p` égal à $\widehat p_{i+1}$. La différence des deux termes signifie exactement que $\sigma_i$ sépare `pp` et `p`. De plus, **le criblat de `pp` est `p`**, par définition de la transition.
 
 ```ocaml
 let split_valide (t:disctree) (c:word) : state * state * disc =
