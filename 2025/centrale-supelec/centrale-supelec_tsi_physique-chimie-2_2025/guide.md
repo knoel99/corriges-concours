@@ -4,16 +4,16 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Comment un appareil autonome peut-il descendre à 4 000 m, mesurer la salinité, revenir transmettre ses données et recommencer pendant plusieurs années ? L’épreuve construit une réponse en quatre parties indépendantes.
 
-| Partie | Questions | Raisonnement principal |
-|---|---|---|
-| A — Flottabilité | Q1–Q7 | Relier la pression à la densité, puis la densité au volume d’eau à déplacer. |
-| B — Conductimètre | Q8–Q28 | Suivre le signal depuis un oscillateur jusqu’à une tension étalonnée, en passant par deux transformateurs. |
-| C — Énergie | Q29–Q42 | Passer de l’atome au métal, puis du bilan thermodynamique de la pile à une masse de lithium. |
-| D — Localisation | Q43–Q48 | Relier la géométrie du survol à une variation de distance, puis à une variation de fréquence. |
+- **A — Flottabilité (Q1–Q7)**. Relier la pression à la masse volumique, puis celle-ci au volume d’eau à déplacer.
+- **B — Conductimètre (Q8–Q28)**. Suivre le signal depuis un oscillateur jusqu’à une tension étalonnée, en passant par deux transformateurs.
+- **C — Énergie (Q29–Q42)**. Passer de l’atome au métal, puis du bilan thermodynamique de la pile à une masse de lithium.
+- **D — Localisation (Q43–Q48)**. Relier la géométrie du survol à une variation de distance, puis à une variation de fréquence.
 
 **Gestion des 4 h.** On peut réserver 30 min à A, 95 min à B, 55 min à C, 40 min à D et garder 20 min pour la lecture et les vérifications. B est la partie la plus longue : si un signe de mutuelle bloque le calcul, utiliser l’admittance fournie en Q21 pour poursuivre. Les questions d’atomistique et de cristallographie ainsi que le calcul d’orbite restent accessibles sans avoir abouti en électrocinétique. La calculatrice est autorisée ; conserver les valeurs non arrondies, particulièrement pour la différence de volumes en Q6.
 
@@ -100,11 +100,11 @@ Une hausse de densité de 1,8 % au fond est compatible avec une correction de pr
 
 ### Q5
 > [!INDICATION]
-> Écrire la condition de flottabilité neutre avec la densité de l’eau entourant effectivement l’appareil.
+> Écrire la condition de flottabilité neutre avec la masse volumique de l’eau entourant effectivement l’appareil.
 
 #### Solution
 
-En l’absence de mouvement, le poids et la poussée d’Archimède doivent se compenser. La densité de l’océan varie à l’échelle des kilomètres ; on peut la prendre égale à $\rho_{e,4000}$ sur la hauteur du flotteur. Avec la vessie vide, le volume immergé est précisément $V_0$.
+En l’absence de mouvement, le poids et la poussée d’Archimède doivent se compenser. La masse volumique de l’eau varie à l’échelle des kilomètres ; on peut la prendre égale à $\rho_{e,4000}$ sur la hauteur du flotteur. Avec la vessie vide, le volume immergé est précisément $V_0$.
 
 $$\rho_{e,4000} gV_0=m_fg.$$
 
@@ -184,10 +184,10 @@ Pour un trajet uniforme de longueur $d$ et de section $S$, la résistance vaut $
 
 L’impédance d’entrée infinie impose **$i_+=i_-=0$** dans tous les régimes du modèle. La sortie est une source de tension d’impédance interne nulle ; le modèle idéal ne présente pas de retard ni de limite de bande passante.
 
-Le gain en tension différentiel en boucle ouverte est infini. Pour obtenir une tension de sortie finie en régime linéaire, il faut donc **$v_+-v_-=0$**. Dans le montage étudié, la tension reste alors dans l’intervalle des tensions de saturation. Si l’ALI sature, la sortie est bloquée à l’une des deux limites et on ne peut plus poser $v_+=v_-$.
+Le gain en tension différentiel en boucle ouverte est infini. Pour obtenir une tension de sortie finie en régime linéaire, il faut donc **$v_+-v_-=0$**. Dans le montage étudié, la tension reste alors dans l’intervalle des tensions de saturation. En saturation, le signe de la tension différentielle détermine la limite atteinte. La sortie vaut $+V_{\rm sat}$ si $v_+>v_-$ et $-V_{\rm sat}$ si $v_+<v_-$.
 
 > [!PIEGE]
-> Le courant de **sortie** n’est pas nul. Les deux propriétés « courant nul » et « potentiels égaux » concernent les entrées et n’ont pas les mêmes conditions de validité.
+> Le courant de **sortie** peut être non nul. Les deux propriétés « courant nul » et « potentiels égaux » concernent les entrées et n’ont pas les mêmes conditions de validité.
 
 ### Q10
 > [!INDICATION]
@@ -285,7 +285,9 @@ Des deux facteurs $N_a$ de $L_a$, l’un vient du **champ créé**, l’autre du
 
 #### Solution
 
-Prenons $r_a\le r_b$. Le champ créé par $S_a$ est nul dans la couronne comprise entre $r_a$ et $r_b$. Une spire de $S_b$ enlace donc le flux $B_a\pi r_a^2$, et non $B_a\pi r_b^2$. Le flux total sur $S_b$ vaut
+Prenons $r_a\le r_b$. Le champ créé par $S_a$ est nul dans la couronne comprise entre $r_a$ et $r_b$.
+
+Une spire de $S_b$ enlace donc le flux $B_a\pi r_a^2$, et non $B_a\pi r_b^2$. Le flux total sur $S_b$ vaut
 
 $$\Phi_{b\leftarrow a}=N_b\frac{\mu_0 N_ai_a}{\ell}\pi r_a^2.$$
 
@@ -456,7 +458,11 @@ Appelons $i_{\rm ent}$ le courant venant de la bobine et entrant dans le nœud i
 
 $$\boxed{v_m=-R_M i_{\rm ent}}.$$
 
-Si le courant $i_{4,\lim}$ sur le fil supérieur est orienté du convertisseur vers le bobinage, on a $i_{\rm ent}=-i_{4,\lim}$, d’où $v_m=R_M i_{4,\lim}$. Si on le repère entrant dans le convertisseur, la loi comporte le signe moins. Dans tous les cas, **l’amplitude de la tension est $R_M$ fois l’amplitude du courant**.
+Sur le fil supérieur de la figure 8, la flèche de $i_{4,\lim}$ pointe du convertisseur vers le bobinage. On a donc $i_{\rm ent}=-i_{4,\lim}$. Avec le sens choisi par l’énoncé,
+
+$$\boxed{v_m=R_M i_{4,\lim}}.$$
+
+**L’amplitude de la tension est $R_M$ fois l’amplitude du courant.**
 
 ### Q26
 > [!INDICATION]
@@ -466,7 +472,7 @@ Si le courant $i_{4,\lim}$ sur le fil supérieur est orienté du convertisseur v
 
 Le dispositif vu par la bobine présente une borne à la masse réelle et une borne à la masse virtuelle. Sa tension d’entrée $u_4$ est nulle, même si le courant imposé n’est pas nul. Le rapport tension/courant vaut donc
 
-$$\boxed{R_{\rm entrée}=0}.$$
+$$\boxed{R_{\text{entrée}}=0}.$$
 
 Du point de vue du secondaire, on a réalisé précisément la condition $R_m\to0$ étudiée en Q24. Pourtant, la tension **de sortie** peut être non nulle et on peut adapter sa valeur mesurable en choisissant $R_M$, sous réserve de rester hors saturation.
 
@@ -479,9 +485,11 @@ Du point de vue du secondaire, on a réalisé précisément la condition $R_m\to
 
 #### Solution
 
-Un courant qui entre dans le secondaire par une borne doit ressortir par l’autre. Si $i_{4,\lim}$ va du nœud inverseur vers la bobine sur le fil supérieur, le courant sur le fil inférieur va de la bobine vers la masse avec la même valeur algébrique dans ce sens. Ainsi, **$i_m=i_{4,\lim}$ pour des flèches faisant le tour de la maille** ; avec deux flèches toutes deux dirigées vers le convertisseur, $i_m=-i_{4,\lim}$.
+Un courant qui entre dans le secondaire par une borne doit ressortir par l’autre. Sur la figure 8, $i_{4,\lim}$ entre dans la bobine par le fil supérieur et $i_m$ en sort par le fil inférieur vers la masse. Les deux flèches suivent la circulation dans la maille. En reprenant Q24, on obtient
 
-L’induction fixe le courant du secondaire. Du côté du convertisseur, son trajet se ferme par **l’étage de sortie de l’ALI, la résistance de contre-réaction et le commun de l’alimentation**. Cette alimentation peut fournir ou absorber le courant. Le fait que le courant de l’entrée non inverseuse soit nul n’impose nullement un courant nul dans le fil de masse.
+$$\boxed{i_m=i_{4,\lim}=-\frac{u_1}{N_1N_4R_e}}.$$
+
+Le courant ionique dans la boucle d’eau induit ce courant dans le secondaire. Du côté du convertisseur, son trajet se ferme par **l’étage de sortie de l’ALI, la résistance de contre-réaction et le commun de l’alimentation**. Cette alimentation peut fournir ou absorber le courant. Le fait que le courant de l’entrée non inverseuse soit nul n’impose nullement un courant nul dans le fil de masse.
 
 ### VI – Étalonnage du capteur
 
@@ -494,7 +502,9 @@ L’induction fixe le courant du secondaire. Du côté du convertisseur, son tra
 
 #### Solution
 
-Une mole de $\mathrm{CaSO_4}$ libère une mole de $\mathrm{Ca^{2+}}$ et une mole de $\mathrm{SO_4^{2-}}$. Une mole de $\mathrm{KMnO_4}$ libère également une mole de chacun de ses deux ions. Dans le modèle où les activités sont assimilées à $s/c^\circ$, le produit de solubilité vaut donc $(s/c^\circ)^2$ dans les deux cas. Avec $c^\circ=1\ \mathrm{mol\,L^{-1}}$ :
+Une mole de $\mathrm{CaSO_4}$ libère une mole de $\mathrm{Ca^{2+}}$ et une mole de $\mathrm{SO_4^{2-}}$. Une mole de $\mathrm{KMnO_4}$ libère également une mole de chacun de ses deux ions.
+
+Dans le modèle où les activités sont assimilées à $s/c^\circ$, le produit de solubilité vaut donc $(s/c^\circ)^2$ dans les deux cas. Avec $c^\circ=1\ \mathrm{mol\,L^{-1}}$ :
 
 $$\begin{aligned}
 s_1&\simeq4{,}90\times10^{-3}\ \mathrm{mol\,L^{-1}},\\
@@ -836,9 +846,34 @@ $$\boxed{\frac{v_r}{\mathrm{km\,s^{-1}}}\simeq-0{,}746\,\frac{f-f_a}{\mathrm{kHz
 
 Si $f_a$ n’est qu’un décalage d’affichage, il faut repérer ou estimer $f_c$ avant de prendre le zéro des vitesses. Par exemple, dans un passage symétrique avec deux mesures à des instants symétriques, les contributions Doppler s’opposent : la moyenne des fréquences redonne la porteuse.
 
-**Lien avec la localisation.** Si le passage est vertical et que l’orbite est connue, l’instant du minimum de distance désigne le point de l’océan sous le satellite à cet instant. Plus généralement, on ajuste la courbe Doppler prévue pour une position candidate aux fréquences mesurées. Un changement de signe à lui seul ne fournit pas deux coordonnées ; des points symétriques de part et d’autre du plan orbital peuvent notamment donner la même évolution de distance dans le modèle sans rotation.
+**Lecture de la figure 15.** La courbe est presque antisymétrique autour de son passage par zéro, ce qui justifie de prendre $f_c\simeq f_a$. Le satellite **passe au plus près vers $t_*=1\,465\ \mathrm s$**.
 
-La figure 15 extraite ne conserve que les axes et la valeur de $f_a$, pas les points ni le trait mesuré. L’échelle du kilohertz est cohérente avec des vitesses orbitales, mais **on ne peut pas lire honnêtement l’heure du minimum ni une vitesse extrême de cet enregistrement**. Les valeurs de Q46 sont celles du survol théorique ; elles ne constituent pas une mesure de Q48.
+On lit un décalage de $+6{,}1\ \mathrm{kHz}$ vers 1 190 s et de $-6{,}1\ \mathrm{kHz}$ vers 1 740 s. La vitesse radiale passe donc d’environ $-4{,}6$ à $+4{,}6\ \mathrm{km\,s^{-1}}$.
+
+**Le survol est-il vertical ?** Les quelque 550 s enregistrées peuvent ne couvrir qu’une partie du survol. Pour éviter de confondre les extrémités du tracé avec les passages à l’horizon, utilisons la pente au voisinage de $t_*$. On lit environ $+1{,}5\ \mathrm{kHz}$ à $t_*-50\ \mathrm s$ et $-1{,}5\ \mathrm{kHz}$ à $t_*+50\ \mathrm s$. On en déduit
+
+$$\begin{aligned}
+\dot f(t_*)&\simeq\frac{-3{,}0\times10^3\ \mathrm{Hz}}{100\ \mathrm s}=-30\ \mathrm{Hz\,s^{-1}},\\
+\dot v_r(t_*)&\simeq-\frac{c}{f_a}\dot f(t_*)\simeq22\ \mathrm{m\,s^{-2}}.
+\end{aligned}$$
+
+Reprenons l’orbite circulaire de Q45, avec F fixe, en permettant au flotteur d’être hors du plan orbital. Soit P la projection orthogonale de F sur ce plan et $b=\mathrm{OP}$. Le produit scalaire $\overrightarrow{OF}\cdot\overrightarrow{OS}$ vaut $\overrightarrow{OP}\cdot\overrightarrow{OS}$ car $\overrightarrow{PF}$ est perpendiculaire au plan. Il est maximal lorsque S est au plus près de F, donc lorsque les rayons OP et OS sont de même sens.
+
+L’angle balayé depuis cet instant vaut $\omega(t-t_*)$ en valeur algébrique. La formule de Q46 se généralise en écrivant $d^2=\|\overrightarrow{OS}-\overrightarrow{OF}\|^2$. On obtient successivement
+
+$$\begin{aligned}
+d^2&=r^2+R_T^2-2rb\cos\big(\omega(t-t_*)\big),\\
+d\,v_r&=rb\omega\sin\big(\omega(t-t_*)\big),\\
+v_r^2+d\,\dot v_r&=rb\omega^2\cos\big(\omega(t-t_*)\big).
+\end{aligned}$$
+
+À $t_*$, la vitesse radiale est nulle et le cosinus vaut 1. La dernière égalité donne $d_*\dot v_r(t_*)=rb\omega^2$, où $d_*$ est la distance minimale. En éliminant $rb$ grâce à la première égalité, il reste
+
+$$d_*^2+\frac{2\dot v_r(t_*)}{\omega^2}d_*-(r^2+R_T^2)=0.$$
+
+La racine positive donne **$d_*\simeq2\,200\ \mathrm{km}$**. Un passage à la verticale donnerait seulement $h_s=650\ \mathrm{km}$. **Le satellite ne passe donc pas à la verticale du flotteur.**
+
+**Lien avec la localisation.** La position du satellite à $t_*$ donne la direction et le sens de $\overrightarrow{OP}$. La relation $b=d_*\dot v_r(t_*)/(r\omega^2)$ fixe alors P. La perpendiculaire au plan orbital en P coupe la surface terrestre en deux points symétriques. Dans ce modèle sans rotation, ils donnent la même courbe Doppler. Un autre survol dans un plan différent peut lever cette ambiguïté.
 
 ## Bilan
 
