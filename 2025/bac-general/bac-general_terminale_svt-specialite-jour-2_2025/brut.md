@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 18 juin 2025 dure 3 h 30 et comporte deux exercices obligatoires. Le premier (7 points) demande un exposé argumenté sur la production des réserves chez les plantes cultivées et la domestication. Le second (8 points) demande d’expliquer, à partir d’un dossier documentaire, les deux origines possibles de la robe très claire d’un poulain.
@@ -16,7 +18,7 @@ L’épreuve du 18 juin 2025 dure 3 h 30 et comporte deux exercices obligatoires
 
 La betterave sucrière accumule du saccharose dans sa racine renflée. La formation de cette réserve repose sur la production de matière organique par la plante. La domestication, en favorisant la reproduction de plantes qui possèdent certains caractères héréditaires, peut accentuer cette accumulation au fil des générations.
 
-L’eau absorbée par les racines gagne les feuilles dans la sève brute, qui circule dans le xylème. Le dioxyde de carbone de l’air pénètre dans les feuilles par les stomates. Dans les chloroplastes des cellules chlorophylliennes, l’énergie lumineuse permet la synthèse de glucides à partir de ces deux matières premières, avec libération de dioxygène. Le bilan global de la photosynthèse, exprimé pour le glucose, s’écrit ainsi.
+L’eau absorbée par les racines gagne les feuilles dans la sève brute, qui circule dans le xylème. Le dioxyde de carbone de l’air pénètre dans les feuilles par les stomates. Dans les chloroplastes, l’énergie lumineuse captée par les pigments chlorophylliens est convertie en énergie chimique. La photolyse de l’eau libère du dioxygène et fournit des électrons. Ces électrons et l’énergie chimique permettent la réduction du dioxyde de carbone et la formation de glucides. Le bilan global de la photosynthèse, exprimé pour le glucose, s’écrit ainsi.
 
 $$
 6\,\mathrm{CO_2} + 6\,\mathrm{H_2O} \xrightarrow{\text{lumière}} \mathrm{C_6H_{12}O_6} + 6\,\mathrm{O_2}
@@ -24,7 +26,7 @@ $$
 
 Sur une feuille verte préalablement maintenue à l’obscurité pour épuiser son amidon, on masque une zone avant de remettre la plante à la lumière. Après décoloration de la feuille, l’eau iodée colore en bleu-noir la zone éclairée. La zone sous le cache conserve la teinte du réactif. Cette comparaison montre que l’amidon s’accumule dans la zone qui a reçu de la lumière.
 
-Une partie des sucres produits dans les feuilles est exportée sous forme de saccharose par le phloème, dans la sève élaborée. Le devenir de ce carbone peut être suivi en fournissant du dioxyde de carbone marqué à une feuille. La présence du marqueur dans les sucres de la sève élaborée puis dans un organe de réserve met en évidence ce transfert. Les sucres peuvent être stockés sous forme de saccharose dans la racine de betterave ou transformés en amidon dans les amyloplastes d’un tubercule de pomme de terre. Ils fournissent aussi le carbone nécessaire à la synthèse des lipides de réserve dans les graines de tournesol. Ces réserves peuvent ensuite être mobilisées lors de la reprise de la croissance ou lors de la germination.
+Une partie des sucres produits dans les feuilles est exportée sous forme de saccharose par le phloème, dans la sève élaborée. Le devenir de ce carbone peut être suivi en fournissant du dioxyde de carbone marqué à une feuille. La présence du marqueur dans les sucres de la sève élaborée puis dans un organe de réserve met en évidence ce transfert. Les sucres peuvent être stockés sous forme de saccharose dans la racine de betterave ou transformés en amidon dans les amyloplastes d’un tubercule de pomme de terre. Dans ces organites, des enzymes assemblent des unités de glucose en longues chaînes pour former l’amidon. Les sucres fournissent aussi le carbone nécessaire à la synthèse des lipides de réserve dans les graines de tournesol. Ces réserves peuvent ensuite être mobilisées lors de la reprise de la croissance ou lors de la germination.
 
 Les mutations et le brassage génétique lors de la reproduction sexuée produisent une diversité héréditaire sur laquelle s’exerce la sélection humaine. Les cultivateurs choisissent comme reproducteurs des plantes dont les organes de réserve sont plus développés ou plus riches en sucre. En répétant ce choix au fil des générations, ils augmentent la fréquence des allèles qui contribuent aux caractères recherchés. Des croisements dirigés peuvent aussi réunir des caractères intéressants chez des descendants, puis la sélection permet de retenir les plantes qui les expriment. Le document illustre le résultat de cette sélection. La racine principale de la betterave maritime, ancêtre supposé de la betterave cultivée, mesure 3 à 4 cm de diamètre pour une teneur en sucre d’environ 4,5 %. La racine de la betterave sucrière atteint environ 15 cm de diamètre avec une teneur voisine de 20 %.
 

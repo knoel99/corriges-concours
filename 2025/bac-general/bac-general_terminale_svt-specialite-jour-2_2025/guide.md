@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Les deux exercices du 18 juin 2025 sont obligatoires. Le premier (7 points) mobilise le fonctionnement de la plante à fleurs et la domestication. Le document sur la betterave est une illustration au service d’une réponse fondée sur les connaissances. Le second (8 points) mobilise le brassage génétique, la lecture de résultats expérimentaux et l’expression du phénotype au cours du développement. La difficulté consiste à remonter d’une même couleur de pelage à deux mécanismes possibles.
@@ -29,7 +31,7 @@ Le développement d’un organe de réserve s’explique à l’échelle d’une
 
 Une plante constitue des réserves en accumulant dans certains organes des molécules organiques qu’elle pourra remobiliser, par exemple lors de la reprise de la croissance ou lors de la germination. Pour comprendre ce que la domestication a modifié chez la betterave sucrière, il faut d’abord expliquer comment le sucre parvient à sa racine et s’y accumule.
 
-Les racines prélèvent l’eau et les ions minéraux du sol. Cette sève brute circule dans le xylème jusqu’aux organes aériens. Le dioxyde de carbone entre dans les feuilles par les stomates. Les chloroplastes des cellules chlorophylliennes captent l’énergie lumineuse, qui rend possible la production de glucides à partir du dioxyde de carbone et de l’eau. Le dioxygène est libéré. En prenant le glucose comme représentant des glucides produits, on peut écrire le bilan global suivant.
+Les racines prélèvent l’eau et les ions minéraux du sol. Cette sève brute circule dans le xylème jusqu’aux organes aériens. Le dioxyde de carbone entre dans les feuilles par les stomates. Dans les chloroplastes, les pigments chlorophylliens captent l’énergie lumineuse. Sa conversion en énergie chimique s’accompagne de la photolyse de l’eau, qui libère du dioxygène et fournit des électrons. Grâce à cette énergie chimique et à ces électrons, la plante réduit le dioxyde de carbone et forme des glucides. En prenant le glucose comme représentant des glucides produits, on peut écrire le bilan global suivant.
 
 $$
 6\,\mathrm{CO_2} + 6\,\mathrm{H_2O} \xrightarrow{\text{lumière}} \mathrm{C_6H_{12}O_6} + 6\,\mathrm{O_2}
@@ -39,7 +41,7 @@ On peut tester le rôle de la lumière en comparant deux zones vertes d’une m�
 
 Dans la plante, une partie des sucres sert à la respiration ou à la croissance et une partie est exportée vers d’autres organes. Dans le phloème, la sève élaborée transporte notamment du saccharose des feuilles matures, organes sources, vers des organes consommateurs ou de stockage, appelés organes puits. Si l’on fournit du dioxyde de carbone contenant du carbone marqué à une feuille, on peut ensuite suivre ce carbone dans les sucres du phloème, puis dans les molécules d’un organe de réserve. Le marquage retrace ainsi le déplacement du carbone incorporé lors de la photosynthèse.
 
-Dans la racine renflée de la betterave sucrière, le saccharose s’accumule dans les vacuoles des cellules de réserve. Dans un tubercule de pomme de terre, qui est une tige souterraine renflée, une partie des sucres importés est transformée en amidon et stockée dans les amyloplastes. Une coupe de tubercule qui bleuit au contact de l’eau iodée illustre la présence d’amidon dans un organe souterrain alimenté par les feuilles. Dans une graine de tournesol, le carbone des sucres importés sert à la synthèse de lipides de réserve que la jeune plantule peut mobiliser après la germination.
+Dans la racine renflée de la betterave sucrière, le saccharose s’accumule dans les vacuoles des cellules de réserve. Dans un tubercule de pomme de terre, qui est une tige souterraine renflée, des enzymes assemblent en longues chaînes des unités de glucose issues des sucres importés. L’amidon ainsi formé s’accumule dans les amyloplastes. Une coupe de tubercule qui bleuit au contact de l’eau iodée illustre la présence d’amidon dans un organe souterrain alimenté par les feuilles. Dans une graine de tournesol, le carbone des sucres importés sert à la synthèse de lipides de réserve que la jeune plantule peut mobiliser après la germination.
 
 Le choix des reproducteurs agit sur la diversité héréditaire de la population. Les mutations fournissent de nouveaux allèles et le brassage génétique lors de la reproduction sexuée forme de nouvelles combinaisons d’allèles. Dans une population cultivée, certaines plantes ont des racines plus épaisses ou plus riches en sucre. Les cultivateurs peuvent laisser se reproduire préférentiellement ces plantes et ressemer leurs graines. Pour la part héréditaire de ces différences, les allèles qui contribuent aux caractères choisis deviennent plus fréquents au fil des générations. Des croisements dirigés peuvent également combiner deux caractères recherchés chez des descendants. La sélection des descendants qui les expriment, suivie de leur multiplication, permet d’obtenir des variétés cultivées.
 
