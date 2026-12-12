@@ -1,0 +1,26 @@
+{
+  "slug": "personnels-de-direction_troisieme-concours_perdir-troisieme-concours-2023---sujet-1ere-epreuve-329916_2023",
+  "epreuve": {
+    "concours": "Personnels de direction",
+    "filiere": "Troisième concours",
+    "matiere": "PerDir troisième concours 2023 - sujet 1ère épreuve-329916",
+    "annee": 2023
+  },
+  "questions": 5,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "DeepSeek V4.1 Flash via Fireworks Nexus",
+      "provider": "fireworks (Claude Code)",
+      "effort": "high",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Claude Code à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "fireworks",
+    "model": "DeepSeek V4.1 Flash via Fireworks Nexus"
+  }
+}
