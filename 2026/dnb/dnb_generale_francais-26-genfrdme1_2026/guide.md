@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette dictée de 20 minutes, notée sur 10 points, est adaptée de *L’Homme foudroyé* de Blaise Cendrars. Le narrateur décrit Faval, que ses camarades taquinent à cause de sa peur de mourir. Les changements de sujet dans la phrase qui commence par « Mais lui » et les accords dans l’énumération du portrait demandent une attention particulière.
