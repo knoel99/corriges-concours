@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Métropole, Antilles-Guyane jour 2, jour 2 2024 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Métropole, Antilles-Guyane jour 2 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · Claude Opus 5.5 Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -29,7 +31,7 @@
 
 ## Exercice 1
 
-L'exercice part d'un arbre pondéré (questions 1 à 3), passe à la loi binomiale (question 4), puis à la somme et à la moyenne de dix notes indépendantes (questions 5 et 6). Les valeurs exactes de chaque question resservent dans les suivantes.
+L'exercice part d'un arbre pondéré (questions 1 à 3), passe à la loi binomiale (question 4), puis à la somme et à la moyenne de dix notes indépendantes (questions 5 et 6). La question 3 utilise la valeur de $x$ trouvée en 2.b, et la question 6 reprend les résultats de la question 5.
 
 **Rappels de cours.**
 
@@ -166,7 +168,7 @@ $$
 
 #### Solution
 
-Si la directrice récompense les étudiants ayant obtenu au moins la note $k$, la proportion d'étudiants récompensés est $P(N\geqslant k)$. Cette probabilité diminue quand $k$ augmente. On cherche donc l'entier $k$ pour lequel $P(N\geqslant k)$ vaut $0{,}65$ à l'arrondi près.
+Si la directrice récompense les étudiants ayant obtenu au moins la note $k$, la proportion d'étudiants récompensés est $P(N\geqslant k)$. Cette probabilité diminue quand $k$ augmente. On compare les probabilités obtenues à $0{,}65$.
 
 La variable $N$ prend des valeurs entières, donc :
 
@@ -174,14 +176,18 @@ $$
 P(N\geqslant k)=1-P(N\leqslant k-1)
 $$
 
-À la calculatrice (fonction de répartition de la loi binomiale $\mathcal{B}(20\,;0{,}615)$) :
+Avec la fonction de répartition de la loi binomiale $\mathcal{B}(20\,;0{,}615)$, on obtient à la calculatrice les probabilités suivantes, arrondies à $10^{-3}$.
 
-| $k$ | $11$ | $12$ | $13$ |
-| :---: | :---: | :---: | :---: |
-| $P(N\leqslant k-1)$ | $0{,}203$ | $0{,}351$ | $0{,}529$ |
-| $P(N\geqslant k)$ | $0{,}797$ | $0{,}649$ | $0{,}471$ |
+$$
+\begin{array}{c|ccc}
+k & 11 & 12 & 13\\
+\hline
+P(N\leqslant k-1) & 0{,}203 & 0{,}351 & 0{,}529\\
+P(N\geqslant k) & 0{,}797 & 0{,}649 & 0{,}471
+\end{array}
+$$
 
-Avec le seuil 12, environ 64,9 % des étudiants sont récompensés, soit 65 % en arrondissant à l'unité. Le seuil 11 en récompenserait près de 80 %, le seuil 13 environ 47 %.
+Aucun seuil entier ne donne exactement 65 %. Avec le seuil 12, environ 64,9 % des étudiants sont récompensés, soit 65 % en arrondissant à l'unité. Le seuil 11 en récompenserait près de 80 %, le seuil 13 environ 47 %.
 
 **La directrice doit attribuer les récompenses à partir de la note 12.**
 
@@ -191,7 +197,7 @@ Remarque : $0{,}649$ est légèrement inférieur à $0{,}65$. La question se lit
 > Pour une variable à valeurs entières, $P(N\geqslant k)=1-P(N\leqslant k-1)$, et non $1-P(N\leqslant k)$. Cette seconde formule donne $P(N\geqslant k+1)$ et décale le seuil d'une unité.
 
 > [!METHODE]
-> Sur calculatrice, la fonction de répartition binomiale (par exemple binomFRép sur TI ou BinomialCD sur Casio) donne $P(N\leqslant k)$. Un tableau de valeurs de $k\mapsto 1-P(N\leqslant k-1)$ fait apparaître le seuil d'un coup d'œil.
+> Sur calculatrice, la fonction de répartition binomiale donne $P(N\leqslant k)$. Un tableau de valeurs de $k\mapsto 1-P(N\leqslant k-1)$ fait apparaître le seuil d'un coup d'œil.
 
 ### Q5
 
@@ -456,7 +462,7 @@ L'intervalle ouvert $]3\,;4[$ contient $3{,}75$. Par définition de la limite, i
 **À long terme, le taux de chlore dépasse $3\ \text{mg}\cdot\text{L}^{-1}$ : il n'est pas conforme à la préconisation des piscinistes.**
 
 > [!PIEGE]
-> Dire seulement « la limite est supérieure à 3 » laisse un trou : c'est la définition de la limite (ou la croissance de la suite) qui garantit que les termes eux-mêmes finissent par dépasser 3.
+> La limite strictement supérieure à 3 garantit que les termes finissent par dépasser 3. La croissance assure qu'une fois le seuil franchi, le taux reste au-dessus.
 
 ### Q4
 
@@ -478,15 +484,17 @@ def alerte_chlore(s):
     return n
 ```
 
-La boucle se poursuit tant que $v_n\leqslant s$ : à chaque passage, on augmente le rang de 1 et on calcule le terme suivant. Elle s'arrête au premier rang $n$ tel que $v_n>s$, que la fonction renvoie.
+En calcul exact, la boucle se poursuit tant que $v_n\leqslant s$. À chaque passage, on augmente le rang de 1 et on calcule le terme suivant. Elle s'arrête au premier rang $n$ tel que $v_n>s$, que la fonction renvoie.
 
 Ce rang existe lorsque $s<3{,}75$, limite de la suite. Si $s\geqslant 3{,}75$, la boucle ne s'arrête pas : la suite croissante $(v_n)$ reste inférieure ou égale à sa limite.
+
+En Python, les arrondis peuvent modifier le résultat du test si le seuil est très proche d'un terme.
 
 > [!PIEGE]
 > Écrire `while v > s` est l'erreur classique : pour $s\geqslant 0{,}7$, la boucle ne tourne jamais et la fonction renvoie 0. La condition de poursuite est le contraire de la condition d'arrêt.
 
 > [!METHODE]
-> Pour vérifier un algorithme de seuil, dérouler les premiers tours à la main ($n=0$ et $v=0{,}7$, puis $n=1$ et $v=0{,}944$) et contrôler qu'à chaque instant la variable `v` contient bien $v_n$ pour la valeur courante de `n`.
+> Pour vérifier un algorithme de seuil, dérouler les premiers tours à la main ($n=0$ et $v=0{,}7$, puis $n=1$ et $v=0{,}944$) et contrôler qu'au début et à la fin de chaque tour la variable `v` contient bien $v_n$ pour la valeur courante de `n`.
 
 ### Q5
 
@@ -628,7 +636,7 @@ Cette partie se traite uniquement par lecture du graphique (un carreau vaut $0{,
 
 **Rappels de cours.**
 
-- Le nombre dérivé $f'(a)$ est le coefficient directeur de la tangente à la courbe au point d'abscisse $a$. Le coefficient directeur d'une droite passant par deux points $A$ et $B$ est $\dfrac{y_B-y_A}{x_B-x_A}$.
+- Le nombre dérivé $f'(a)$ est le coefficient directeur de la tangente à la courbe au point d'abscisse $a$. Si $x_A\neq x_B$, le coefficient directeur de la droite $(AB)$ est $\dfrac{y_B-y_A}{x_B-x_A}$.
 - Une fonction dérivable est convexe sur un intervalle si et seulement si sa courbe y est au-dessus de chacune de ses tangentes, si et seulement si $f'$ y est croissante. Si $f$ est deux fois dérivable, cela équivaut à $f''\geqslant 0$.
 - Un point d'inflexion est un point où la courbe traverse sa tangente ; la convexité y change. Si $f''$ s'annule en changeant de signe en $a$, la courbe admet un point d'inflexion d'abscisse $a$.
 
@@ -712,7 +720,7 @@ $$
 - $\lim_{X\to 0^+}\ln X=-\infty$ et $\lim_{X\to+\infty}\ln X=+\infty$.
 - Si $u$ est dérivable et strictement positive, $\ln(u)$ est dérivable et $(\ln u)'=\dfrac{u'}{u}$. De plus $\left(\dfrac{1}{u}\right)'=-\dfrac{u'}{u^2}$.
 - Un trinôme $ax^2+bx+c$ de discriminant négatif garde le signe de $a$ ; de discriminant positif, il est du signe de $a$ à l'extérieur des racines et du signe contraire entre elles.
-- Corollaire du théorème des valeurs intermédiaires : si $f$ est continue et strictement monotone sur un intervalle, elle prend une fois et une seule toute valeur comprise entre ses limites (ou ses valeurs) aux bornes.
+- D'après le corollaire du théorème des valeurs intermédiaires, une fonction continue et strictement monotone sur un intervalle prend une fois et une seule toute valeur strictement comprise entre ses limites aux bornes. Elle atteint la valeur limite à une borne si et seulement si cette borne appartient à l'intervalle.
 - Une limite infinie en un réel $a$ donne une asymptote verticale d'équation $x=a$.
 
 ### Q1
@@ -742,7 +750,8 @@ $$
 **Interprétation graphique : la droite d'équation $x=-2$ est asymptote verticale à la courbe $\mathcal{C}_f$.**
 
 > [!METHODE]
-> Limite infinie quand $x$ tend vers un réel $a$ : asymptote verticale $x=a$. Limite finie $\ell$ en $+\infty$ ou $-\infty$ : asymptote horizontale $y=\ell$.
+> Limite infinie quand $x$ tend vers un réel $a$ : asymptote verticale $x=a$.
+> Limite finie $\ell$ en $+\infty$ ou $-\infty$ : asymptote horizontale $y=\ell$.
 
 ### Q2
 
@@ -797,10 +806,15 @@ Comme $\Delta<0$, le trinôme ne s'annule pas et garde le signe de son coefficie
 
 Avec la limite obtenue à la question 1 et la limite admise en $+\infty$, le tableau de variations complet est :
 
-| $x$ | $-2$ | | $+\infty$ |
-| :--- | :---: | :---: | :---: |
-| signe de $f'(x)$ | ‖ | $+$ | |
-| variations de $f$ | $-\infty$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|ccc}
+x & -2 & & +\infty\\
+\hline
+\text{signe de }f'(x) & \Vert & + & \\
+\hline
+\text{variations de }f & -\infty & \nearrow & +\infty
+\end{array}
+$$
 
 > [!PIEGE]
 > Un tableau de variations « complet » comporte les limites aux bornes de l'intervalle ; la valeur interdite $-2$ se signale par une double barre.
@@ -825,9 +839,13 @@ Le réel $0$ est compris entre ces deux limites. D'après le corollaire du théo
 
 Valeurs obtenues à la calculatrice :
 
-| $x$ | $0{,}11$ | $0{,}115$ | $0{,}12$ |
-| :---: | :---: | :---: | :---: |
-| $f(x)$ | $\approx -0{,}021$ | $\approx -0{,}008$ | $\approx 0{,}006$ |
+$$
+\begin{array}{c|ccc}
+x & 0{,}11 & 0{,}115 & 0{,}12\\
+\hline
+f(x) & \approx -0{,}021 & \approx -0{,}008 & \approx 0{,}006
+\end{array}
+$$
 
 On a $f(0{,}115)<0<f(0{,}12)$, soit $f(0{,}115)<f(\alpha)<f(0{,}12)$. Comme $f$ est strictement croissante, on en déduit $0{,}115<\alpha<0{,}12$, donc :
 
@@ -836,7 +854,8 @@ $$
 $$
 
 > [!PIEGE]
-> L'encadrement $0{,}11<\alpha<0{,}12$ ne suffit pas pour arrondir à $10^{-2}$ : il faut savoir si $\alpha$ est avant ou après $0{,}115$. Ici $f(0{,}115)<0$, donc $\alpha>0{,}115$ ; plus précisément, $\alpha\approx 0{,}118$.
+> L'encadrement $0{,}11<\alpha<0{,}12$ ne suffit pas pour arrondir à $10^{-2}$ : il faut savoir si $\alpha$ est avant ou après $0{,}115$.
+> Ici $f(0{,}115)<0$, donc $\alpha>0{,}115$ ; plus précisément, $\alpha\approx 0{,}118$.
 
 > [!JURY]
 > Exigence générale de rédaction : énoncer les hypothèses du corollaire (continuité, stricte monotonie, limites aux bornes) avant d'en tirer la conclusion, et justifier l'arrondi par un encadrement explicite.
@@ -853,9 +872,13 @@ La fonction $f$ est strictement croissante sur $]-2\,;+\infty[$ et $f(\alpha)=0$
 - Si $-2<x<\alpha$, alors $f(x)<f(\alpha)$, c'est-à-dire $f(x)<0$.
 - Si $x>\alpha$, alors $f(x)>f(\alpha)$, c'est-à-dire $f(x)>0$.
 
-| $x$ | $-2$ | | $\alpha$ | | $+\infty$ |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| signe de $f(x)$ | ‖ | $-$ | $0$ | $+$ | |
+$$
+\begin{array}{c|ccccc}
+x & -2 & & \alpha & & +\infty\\
+\hline
+\text{signe de }f(x) & \Vert & - & 0 & + &
+\end{array}
+$$
 
 **La fonction $f$ est strictement négative sur $]-2\,;\alpha[$, s'annule en $\alpha$ et est strictement positive sur $]\alpha\,;+\infty[$.**
 
@@ -932,7 +955,9 @@ soit environ $-1{,}29$.
 > [!PIEGE]
 > Vérifier que chaque racine appartient à l'ensemble de définition : $-2-\dfrac{\sqrt{2}}{2}$ est hors de $]-2\,;+\infty[$ et ne donne aucun point d'inflexion.
 
-Cohérence avec la partie A : $f$ est concave sur $]-2\,;-1{,}29]$, donc non convexe sur tout l'intervalle. Le point $B$, d'abscisse $-1$, est dans la zone de convexité : près de $B$, la courbe est au-dessus de sa tangente $T$, comme sur la figure.
+Sur $]-2\,;x_2[$, la dérivée seconde est strictement négative. La fonction $f$ n'est donc pas convexe sur tout son domaine, comme on l'a vu en partie A.
+
+Le point $B$, d'abscisse $-1$, est dans la zone de convexité : près de $B$, la courbe est au-dessus de sa tangente $T$, comme sur la figure.
 
 ## Exercice 3 — Partie C : une distance minimale
 
@@ -976,10 +1001,15 @@ $$
 
 Pour tout $x>-2$, le dénominateur $x+2$ est strictement positif. Donc $h'(x)$ est du signe de $f(x)$, étudié à la question 5 de la partie B :
 
-| $x$ | $-2$ | | $\alpha$ | | $+\infty$ |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| signe de $h'(x)$ | ‖ | $-$ | $0$ | $+$ | |
-| variations de $h$ | | $\searrow$ | $h(\alpha)$ | $\nearrow$ | |
+$$
+\begin{array}{c|ccccc}
+x & -2 & & \alpha & & +\infty\\
+\hline
+\text{signe de }h'(x) & \Vert & - & 0 & + & \\
+\hline
+\text{variations de }h & & \searrow & h(\alpha) & \nearrow &
+\end{array}
+$$
 
 **La fonction $h$ est strictement décroissante sur $]-2\,;\alpha]$ et strictement croissante sur $[\alpha\,;+\infty[$.**
 
@@ -1073,7 +1103,7 @@ Dans un repère orthonormé, deux droites dont le produit des coefficients direc
 
 ## Exercice 4
 
-Quatre affirmations indépendantes de géométrie repérée dans l'espace. Le sujet précise : « Chaque réponse doit être justifiée. Une réponse non justifiée ne rapporte aucun point. » Une réponse « vraie » ou « fausse » sans calcul ne vaut donc rien.
+Quatre affirmations indépendantes de géométrie repérée dans l'espace. Le sujet précise : « Chaque réponse doit être justifiée. Une réponse non justifiée ne rapporte aucun point. »
 
 **Rappels de cours.**
 
@@ -1081,7 +1111,7 @@ Quatre affirmations indépendantes de géométrie repérée dans l'espace. Le su
 - Un point appartient au plan d'équation $ax+by+cz+d=0$ si et seulement si ses coordonnées vérifient l'équation. Le vecteur de coordonnées $(a\,;b\,;c)$ est normal au plan.
 - La droite passant par $A$ et dirigée par $\vec{u}$ est l'ensemble des points $M$ tels que $\overrightarrow{AM}=t\vec{u}$, avec $t$ réel.
 - Deux droites de l'espace sont soit coplanaires (sécantes ou parallèles), soit non coplanaires.
-- Le projeté orthogonal $H$ d'un point $D$ sur un plan est l'unique point du plan tel que $\overrightarrow{DH}$ soit normal au plan.
+- Le projeté orthogonal $H$ d'un point $D$ sur un plan est l'unique point du plan tel que $\overrightarrow{DH}$ soit colinéaire à un vecteur normal au plan.
 
 ### Q1
 
@@ -1249,11 +1279,11 @@ Le point $H$ appartient au plan $(ABC)$ et la droite $(DH)$ est orthogonale à c
 
 - Probabilités : traduire chaque donnée en probabilité simple ou conditionnelle ; compléter l'arbre par différence avec 1 ; probabilités totales pour une probabilité inconnue ; définition de la probabilité conditionnelle pour inverser un conditionnement.
 - Loi binomiale : un seuil se cherche avec $P(N\geqslant k)=1-P(N\leqslant k-1)$ et un tableau de valeurs.
-- Sommes de variables aléatoires : l'espérance est toujours additive, la variance seulement pour des variables indépendantes ; diviser par $n$ divise la variance par $n^2$.
+- L'espérance d'une somme est la somme des espérances. L'indépendance suffit pour additionner les variances. Diviser une variable par $n$ divise sa variance par $n^2$.
 - Bienaymé-Tchebychev : centrer l'intervalle sur l'espérance, choisir $\delta$ égal à la demi-largeur, puis passer à l'événement contraire.
 - Suites : récurrence avec une fonction croissante ; convergence monotone ; limite par l'équation $\ell=g(\ell)$ ; contrôle par une suite géométrique auxiliaire.
 - Algorithme de seuil : la condition de la boucle `while` est la négation du critère cherché.
-- Équation $y'=ay+b$ : solution constante $-\dfrac{b}{a}$, plus les solutions $C\mathrm{e}^{ax}$ de l'équation homogène ; paramètres fixés par la condition initiale et la limite.
+- Pour $y'=ay+b$ avec $a\neq 0$, on ajoute la solution constante $-\dfrac{b}{a}$ aux solutions $C\mathrm{e}^{ax}$ de l'équation homogène. Ici, la condition initiale et la limite fixent les paramètres.
 - Fonctions : limites par composition avec $\ln$ ; signe d'une dérivée par un trinôme ; corollaire du théorème des valeurs intermédiaires et encadrement adapté à l'arrondi ; point d'inflexion par changement de signe de $f''$.
 - Optimisation : minimiser une distance, c'est minimiser son carré.
 - Espace : trois points non alignés pour définir un plan ; appartenance par l'équation ; intersection de droites avec deux paramètres ; projeté orthogonal par deux conditions.

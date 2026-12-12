@@ -1,12 +1,14 @@
-# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers jour 1, jour 1 2024 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers, jour 1 — 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · Claude Opus 5.5 Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve écrite de l'enseignement de spécialité mathématiques du baccalauréat général, session 2024, centres étrangers, jour 1 (sujet 24-MATJ1G11). Durée : 4 heures, calculatrice autorisée en mode examen. Le sujet comporte quatre exercices notés chacun sur 5 points :
+Épreuve écrite de l'enseignement de spécialité mathématiques du baccalauréat général, session 2024, centres étrangers, jour 1 (sujet 24-MATJ1G11). L'épreuve dure 4 heures. Les calculatrices avec mode examen actif et les calculatrices sans mémoire de type « collège » sont autorisées. Le sujet comporte quatre exercices notés chacun sur 5 points :
 
 - **Exercice 1** : dérivée et sens de variation d'une fonction quotient (partie A), puis probabilités conditionnelles appliquées à un test antidopage et à sa valeur prédictive positive (partie B) ;
 - **Exercice 2** : étude de la fonction $x\mapsto 2x\,\mathrm{e}^{-x}$ sur $[0\,;1]$, suite récurrente associée, convergence vers $\ln 2$ et algorithme de seuil en Python ;
@@ -56,6 +58,8 @@ Ainsi $f'(x)>0$ pour tout $x\in[0\,;1]$.
 
 #### Solution
 
+On suppose d'abord $0<x<1$ pour que les événements $D$ et $\overline{D}$ aient tous deux une probabilité non nulle.
+
 L'énoncé donne $P(D)=x$ et les probabilités conditionnelles $P_D(T)=0{,}96$ et $P_{\overline{D}}(T)=0{,}03$.
 
 Les probabilités des branches issues d'un même nœud ont pour somme $1$. On en déduit $P_D(\overline{T})=0{,}04$ et $P_{\overline{D}}(\overline{T})=0{,}97$.
@@ -104,6 +108,11 @@ $$
 \boxed{P(T)=0{,}93x+0{,}03}
 $$
 
+Les formules des questions 2 et 3 restent valables aux bornes.
+
+- Si $x=0$, aucun sportif n'est dopé, donc $P(D\cap T)=0$ et $P(T)=0{,}03$.
+- Si $x=1$, tous sont dopés, donc $D\cap T$ et $T$ ont la même probabilité $0{,}96$.
+
 ### Q4
 
 #### Solution
@@ -138,7 +147,7 @@ $$
 
 #### Solution
 
-La valeur prédictive positive du test est $P_T(D)$. Le calcul de la question 4 vaut pour toute proportion $x$ de $]0\,;1]$ : la valeur prédictive positive est égale à $f(x)$.
+La valeur prédictive positive du test est $P_T(D)$. Pour tout $x\in[0\,;1]$, on a $P(T)\ge 0{,}03>0$. Le calcul de la question 4 donne donc $P_T(D)=f(x)$.
 
 Comme $0{,}93x+0{,}03>0$, l'inéquation $f(x)\ge 0{,}9$ équivaut successivement à :
 
@@ -153,7 +162,7 @@ $$
 
 Or $\dfrac{27}{123}=\dfrac{9}{41}$ et $\dfrac{9}{41}\approx 0{,}2195$.
 
-**La valeur prédictive positive est supérieure ou égale à $0{,}9$ si et seulement si $x\ge\dfrac{9}{41}$, c'est-à-dire à partir de $x\approx 0{,}22$** : il faut qu'environ 22 % des sportifs testés soient dopés.
+**La valeur prédictive positive est supérieure ou égale à $0{,}9$ si et seulement si $x\ge\dfrac{9}{41}$.** Le seuil arrondi au centième est **$0{,}22$**, soit environ 22 %.
 
 ### Q5.b
 
@@ -163,7 +172,7 @@ En ne testant que les sportifs les plus performants, supposés plus fréquemment
 
 La valeur prédictive positive vaut $f(x)$. D'après la partie A (question 2), la fonction $f$ est strictement croissante sur $[0\,;1]$.
 
-**Cette décision augmente la valeur prédictive positive du test : un sportif contrôlé positif a une probabilité plus grande d'être réellement dopé.**
+**Sous cette hypothèse, le ciblage augmente la valeur prédictive positive du test. Un sportif contrôlé positif a une probabilité plus grande d'être réellement dopé.**
 
 ## Exercice 2
 
@@ -217,10 +226,15 @@ Donc $f'(x)>0$ sur $[0\,;1[$ et $f'(1)=0$. La fonction $f$ est strictement crois
 
 On a $f(0)=0$ et $f(1)=\dfrac{2}{\mathrm{e}}\approx 0{,}74$.
 
-| $x$ | $0$ | | $1$ |
-|:---:|:---:|:---:|:---:|
-| signe de $f'(x)$ | | $+$ | $0$ |
-| variations de $f$ | $0$ | $\nearrow$ | $\dfrac{2}{\mathrm{e}}$ |
+$$
+\begin{array}{c|ccc}
+x & 0 & & 1 \\
+\hline
+\text{signe de } f'(x) & & + & 0 \\
+\hline
+\text{variations de } f & 0 & \nearrow & \dfrac{2}{\mathrm{e}}
+\end{array}
+$$
 
 ### Q2.a
 
@@ -307,10 +321,15 @@ La boucle se termine, car $\ln 2-u_n$ tend vers $0$. À la sortie, $0\le\ln 2-u\
 
 À la calculatrice (mode suite) ou en exécutant le script, on obtient les valeurs arrondies suivantes :
 
-| $n$ | $9$ | $10$ | $11$ |
-|:---:|:---:|:---:|:---:|
-| $u_n$ | $0{,}692656$ | $0{,}692996$ | $0{,}693101$ |
-| $\ln 2-u_n$ | $4{,}9\times 10^{-4}$ | $1{,}5\times 10^{-4}$ | $4{,}6\times 10^{-5}$ |
+$$
+\begin{array}{c|c|c}
+n & u_n & \ln 2-u_n \\
+\hline
+9 & 0{,}692656 & 4{,}9\times 10^{-4} \\
+10 & 0{,}692996 & 1{,}5\times 10^{-4} \\
+11 & 0{,}693101 & 4{,}6\times 10^{-5}
+\end{array}
+$$
 
 La suite étant croissante, l'erreur $\ln 2-u_n$ diminue quand $n$ augmente. Elle est strictement supérieure à $10^{-4}$ jusqu'au rang $10$ et devient inférieure à $10^{-4}$ au rang $11$.
 
@@ -626,17 +645,15 @@ $$
 
 ## Bilan
 
-| Question | Résultat |
-|:---|:---|
-| Ex. 1, A.1 et A.2 | $f'(x)=\dfrac{0{,}0288}{(0{,}93x+0{,}03)^2}$ ; $f$ strictement croissante sur $[0\,;1]$ |
-| Ex. 1, B.2 et B.3 | $P(D\cap T)=0{,}96x$ et $P(T)=0{,}93x+0{,}03$ |
-| Ex. 1, B.4 | $P_T(D)=f(0{,}05)$, soit environ $0{,}63$ |
-| Ex. 1, B.5 | valeur prédictive positive au moins égale à $0{,}9$ dès $x\ge\dfrac{9}{41}$, soit $x\approx 0{,}22$ ; le ciblage l'augmente |
-| Ex. 2, 1 | solutions de $f(x)=x$ : $0$ et $\ln 2$ ; $f$ strictement croissante, $f(1)=\dfrac{2}{\mathrm{e}}$ |
-| Ex. 2, 2 et 3 | $(u_n)$ strictement croissante, majorée par $1$, de limite $\ln 2$ |
-| Ex. 2, 4 | condition `ln(2) - u > 0.0001`, mise à jour `u=2*u*exp(-u)`, valeur renvoyée $n=11$ |
-| Ex. 3, 2 et 5 | solutions $x\mapsto C\,\mathrm{e}^{x}$ de $(E_0)$ ; solutions $x\mapsto C\,\mathrm{e}^{x}+2\cos x+\sin x$ de $(E)$ |
-| Ex. 3, 6 et 7 | $g(x)=-2\,\mathrm{e}^{x}+2\cos x+\sin x$ ; intégrale égale à $5-2\,\mathrm{e}^{\frac{\pi}{2}}$, environ $-4{,}62$ |
-| Ex. 4, 1 et 2 | $A$, $B$, $C$ non alignés ; $(ABC)$ : $x+3y+5z-8=0$ ; $D$ hors du plan |
-| Ex. 4, 3 | $\mathcal{D}_1$ hauteur issue de $D$ ; intersection $K\left(\frac{1}{7}\,;\frac{3}{7}\,;\frac{26}{7}\right)$ |
-| Ex. 4, 4 | $H\left(-\frac{1}{5}\,;-\frac{3}{5}\,;2\right)$ ; distance $\dfrac{\sqrt{35}}{5}$, environ $1{,}18$ |
+- **Ex. 1, A.1 et A.2** — $f'(x)=\dfrac{0{,}0288}{(0{,}93x+0{,}03)^2}$ ; $f$ strictement croissante sur $[0\,;1]$
+- **Ex. 1, B.2 et B.3** — $P(D\cap T)=0{,}96x$ et $P(T)=0{,}93x+0{,}03$
+- **Ex. 1, B.4** — $P_T(D)=f(0{,}05)$, soit environ $0{,}63$
+- **Ex. 1, B.5** — valeur prédictive positive au moins égale à $0{,}9$ dès que $x\ge\dfrac{9}{41}$ (seuil arrondi à $0{,}22$). Le ciblage l'augmente si la proportion de sportifs dopés est plus élevée dans le groupe testé.
+- **Ex. 2, 1** — solutions de $f(x)=x$ : $0$ et $\ln 2$ ; $f$ strictement croissante, $f(1)=\dfrac{2}{\mathrm{e}}$
+- **Ex. 2, 2 et 3** — $(u_n)$ strictement croissante, majorée par $1$, de limite $\ln 2$
+- **Ex. 2, 4** — condition `ln(2) - u > 0.0001`, mise à jour `u=2*u*exp(-u)`, valeur renvoyée $n=11$
+- **Ex. 3, 2 et 5** — solutions $x\mapsto C\,\mathrm{e}^{x}$ de $(E_0)$ ; solutions $x\mapsto C\,\mathrm{e}^{x}+2\cos x+\sin x$ de $(E)$
+- **Ex. 3, 6 et 7** — $g(x)=-2\,\mathrm{e}^{x}+2\cos x+\sin x$ ; intégrale égale à $5-2\,\mathrm{e}^{\frac{\pi}{2}}$, environ $-4{,}62$
+- **Ex. 4, 1 et 2** — $A$, $B$, $C$ non alignés ; $(ABC)$ : $x+3y+5z-8=0$ ; $D$ hors du plan
+- **Ex. 4, 3** — $\mathcal{D}_1$ hauteur issue de $D$ ; intersection $K\left(\frac{1}{7}\,;\frac{3}{7}\,;\frac{26}{7}\right)$
+- **Ex. 4, 4** — $H\left(-\frac{1}{5}\,;-\frac{3}{5}\,;2\right)$ ; distance $\dfrac{\sqrt{35}}{5}$, environ $1{,}18$

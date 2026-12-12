@@ -4,146 +4,152 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve d’**étude et synthèse de textes** de la banque **BCE**, filière **ECG** (filière économique et commerciale, voie générale), **session 2023**, **code sujet 304**, conçue par **ESCP BS – HEC Paris**. Le sujet fait **5 pages** « d’après documents fournis » : la page de garde (code 304, mention « Imprimerie nationale – 23 1113 ») puis les **trois textes** du dossier sur les pages 2 à 5.
+Épreuve d’**étude et synthèse de textes** de la banque **BCE**, filière **ECG** (filière économique et commerciale, voie générale), **session 2023**, **code sujet 304**, conçue par **ESCP BS – HEC Paris**. L’épreuve a eu lieu le **mercredi 3 mai 2023, de 14 h à 18 h**. Le premier texte commence sous les consignes, dès la page 1.
 
-**Consignes de l’épreuve**, relevées sur le libellé du code 304 dont le texte de la session 2026 est conservé en clair dans le dépôt (`data/sources/annales/bce_bel_synthese-de-textes-escp-hec_2026/sujet.txt`) ; mêmes consignes confirmées pour 2025 par le rapport BCE 2025 de la même épreuve :
+**Consignes de l’épreuve** (p. 1)
 
 - « Vous présenterez, en 300 mots (tolérance de 10% en plus ou en moins), une synthèse des trois textes ci-après, en confrontant, sans aucune appréciation personnelle et en évitant autant que possible les citations, les divers points de vue exprimés par leurs auteurs. »
-- « Mentionnez le décompte par 50 mots et indiquez, en fin de copie, le nombre de mots utilisés. »
-- Aucun document n’est autorisé ; calculatrice et tout matériel électronique interdits ; une erreur d’énoncé repérée se signale sur la copie. Durée **4 heures** (8 h – 12 h) d’après le même libellé ; le jour exact de la session ECG 2023 n’est pas lisible dans la source textuelle.
+- « Mentionnez le décompte par 50 mots et indiquez en fin de copie le nombre de mots utilisés. »
+- Aucun document n’est autorisé. L’utilisation de toute calculatrice et de tout matériel électronique est interdite.
 
-**Enjeu commun du dossier** : le thème que les trois textes éclairent ensemble. **Limite de la source** : l’extraction textuelle du sujet 2023 (`sujet.txt`, lu en entier, 198 octets) ne contient que la page de garde ; les pages 2 à 5, qui portent les trois textes, sont des **pages scannées sans couche de texte** (le PDF de 4 846 747 octets est un binaire illisible à la lecture de fichiers, et aucune OCR n’est déposée). Ce guidé donne donc la **méthode complète** et la **structure du corrigé**, sans inventer le contenu des textes ; la limite est signalée dans la revue. Si une transcription du dossier est déposée un jour, les sections « Analyse du dossier », « Problématique » et « Plan détaillé » devront être réécrites à partir des textes.
+**Enjeu commun du dossier.** Les trois textes explorent la façon dont une émotion change le regard que l’on porte sur les autres et sur sa propre place parmi eux. La difficulté est de comparer la pitié, la colère et l’indignation sans attribuer à Rousseau les préoccupations politiques de Fœssel et de Knops. Le corrigé propose **un plan possible** pour les confronter.
 
 **Gestion du temps sur 4 heures** : environ 45 à 50 minutes de lecture structurée des trois textes, 30 minutes pour la problématique et le plan, 2 heures de rédaction, 30 à 40 minutes de relecture, de décompte des mots et de recopie au propre. Ne pas commencer à rédiger avant d’avoir une question de confrontation claire.
 
-**Rappel de cours — ce qu’est une synthèse de textes.** Ce n’est ni un résumé en série ni une dissertation : on confronte les **points de vue** de plusieurs auteurs sur une **question commune**, à partir du **dossier seul**, sans appréciation personnelle et sans connaissance extérieure. La copie commence par la **question initiale** (elle compte dans les 300 mots), puis enchaîne deux ou trois parties de confrontation ; chaque auteur du dossier est **nommé** au moins une fois ; les citations directes sont évitées au profit de la paraphrase. D’après le **rapport 2025 de la même épreuve** (conception ESCP BS / HEC Paris), quatre critères sont « tous également essentiels » : le **respect des consignes**, la **compréhension des textes**, la **qualité de l’expression**, la **composition et l’organisation de la confrontation**. Les pénalités chiffrées publiées sont : pour la longueur, hors de 270–330 mots, « 1 point par tranche de 10 mots manquant ou en excès » ; pour l’orthographe, « 1 point est enlevé toutes les trois fautes, dans la limite de 4 points » ; « tous les mots comptent, question initiale comprise, et chaque nom d’auteur du corpus compte pour un mot ». Les défauts relevés par ce rapport : problématique trop générale ou partielle, questions redondantes, plans préfabriqués (constat, causes, solutions), propos d’un auteur prêtés à un autre, confrontation réduite à des différences de degré, anachronismes.
-
 ## Analyse du dossier
 
-Trois documents, imprimés pages 2 à 5 du sujet. **Limite** : leurs pages sont scannées et illisibles dans la source textuelle ; on indique ci-dessous ce qu’il faut y repérer à la lecture, sans inventer aucun contenu.
-
-### Document 1 — premier texte du dossier (pages 2 à 5), auteur, titre et date non lisibles dans la source textuelle
+### Document 1 — Jean-Jacques Rousseau, *Émile ou de l’éducation*, 1762 (p. 1 à 3)
 
 > [!INDICATION]
 > Dès la première lecture, noter en tête de brouillon cinq éléments avant tout résumé : auteur, titre, date ; thèse principale en une phrase ; mouvement de l’argumentation ; notions-clés ; ton et genre du texte.
 
 > [!INDICATION]
-> Repérer le moment où l’auteur marque une nuance, une concession ou un exemple : c’est souvent là que se jouera la confrontation avec les deux autres textes.
+> Relire les trois maximes. De qui prend-on la place ? Quel malheur peut nous toucher ? Qu’est-ce qui règle l’intensité de notre pitié ?
 
 #### Solution
 
-Pour le premier texte, la fiche de lecture comporte cinq cases : **l’identification** (auteur, titre, date — à recopier exactement, car chaque nom d’auteur compte pour un mot dans le décompte et doit être nommé dans la copie) ; **la thèse** (une phrase, à la voix de l’auteur, pas la vôtre — la distinguer du thème et de la conclusion) ; **le mouvement** (deux à quatre moments logiques, avec les connecteurs qui les relient et les éventuelles réfutations) ; **les notions-clés** (les concepts que le texte mobilise et définit) ; **le ton et le genre** (essai, discours, article de presse, lettre, extrait d’ouvrage — le ton oriente la manière de le confronter). La nuance ou la concession relevée en cours de lecture servira de charnière avec les autres textes. Limite : le contenu de ce premier texte n’est pas lisible dans la source textuelle ; la méthode est donnée, aucun contenu n’est inventé.
+Dans ce traité d’éducation, Rousseau s’adresse à celui qui forme un jeune homme. **L’imagination éveille la pitié** en permettant à l’enfant de s’identifier à un autre être et de souffrir avec lui. L’éducateur doit favoriser ce mouvement. Rousseau donne à ses conseils le ton d’un dialogue. À qui lui objecterait qu’il risque de rendre l’élève peureux, il répond que l’urgence est de le rendre humain.
+
+- **Première maxime.** Nous nous mettons à la place de ceux qui sont plus à plaindre que nous. Le bonheur des bergers semble faire exception. Il nous plaît pourtant parce que nous nous croyons libres de partager leur vie. Admirer le sort brillant des puissants risque, en revanche, de nourrir l’envie.
+- **Deuxième maxime.** Nous plaignons les maux dont nous nous croyons nous-mêmes menacés. Le riche se montre dur envers le pauvre quand il s’imagine assuré de sa fortune. Faire sentir à l’élève qu’il peut tout perdre le prépare à la compassion.
+- **Troisième maxime.** La pitié varie avec la souffrance que l’on prête à l’autre. La mémoire prolonge la douleur passée et l’imagination anticipe celle qui viendra. Rousseau avance là une explication possible de notre moindre compassion pour les animaux, dont il reconnaît la sensibilité.
 
 > [!METHODE]
-> Pour lire un texte de synthèse rapidement : thèse en une phrase, puis « à quoi sert chaque paragraphe ? » en trois ou quatre mots. C’est la grille de lecture qui fait gagner du temps, pas la relecture intégrale.
+> Donner une fonction à chaque exemple. Le bonheur pastoral permet de lever une objection à la première maxime. L’indifférence du riche illustre la deuxième en montrant ce qui arrive quand on se croit invulnérable.
 
-### Document 2 — deuxième texte du dossier (pages 2 à 5), auteur, titre et date non lisibles dans la source textuelle
+### Document 2 — Michaël Fœssel, « Les raisons de la colère », *Esprit*, mars-avril 2016 (p. 3 et 4)
 
 > [!INDICATION]
 > Lire le deuxième texte avec la fiche du premier à côté : quelles notions réemploie-t-il ? Sur quelle question précise se sépare-t-il du premier auteur ?
 
 > [!INDICATION]
-> Noter les emprunts et les désaccords de vocabulaire : deux auteurs peuvent employer le même mot pour des réalités différentes.
+> Comparer le rôle du public au début et à la fin de l’article. Que peut dire celui qui se met en colère dans chacun des deux cas ?
 
 #### Solution
 
-Le deuxième texte se lit en référence au premier : on note ce qu’il **reprend** (mêmes notions, même constat) et ce qu’il **déplace** (autre thèse, autre exemple, autre ton). Un désaccord de vocabulaire est souvent un désaccord de conception : le noter explicitement, car c’est un ressort de la confrontation. On relève aussi ce que ce texte apporte de nouveau — une notion, un exemple, un contre-exemple, un déplacement de la question — car c’est ce qui fera progresser la synthèse au-delà du constat. Limite : le contenu de ce deuxième texte n’est pas lisible dans la source textuelle ; on indique la méthode, on n’invente rien.
+Fœssel défend d’abord un trait souvent reproché à la colère, sa théâtralité. Celui qui se croit lésé cherche des témoins capables de reconnaître le tort subi. Même la colère silencieuse entretient un discours intérieur. **L’émotion pousse à chercher des raisons**, y compris lorsque l’emportement paraît déraisonnable.
 
-### Document 3 — troisième texte du dossier (pages 2 à 5), auteur, titre et date non lisibles dans la source textuelle
+L’article passe de cette analyse à une réflexion sur la démocratie. En se faisant entendre, le plaignant transforme une offense en litige public. La discussion peut alors porter sur les règles qui produisent un partage jugé inéquitable. La colère en elle-même échappe au jugement de justice. Ses raisons, elles, se discutent. Les règles du débat démocratique supposent déjà que la justice importe assez aux citoyens pour les émouvoir.
+
+La colère reste vaine lorsque l’individu érige ses préférences en règles pour tous et traite ce qui lui déplaît comme un scandale. Le ton devient polémique quand Fœssel examine la mise en scène médiatique de l’indignation. Si l’image tient lieu d’argument, le public est sommé de se rallier contre un coupable. L’unanimité ainsi obtenue préserve l’ordre que la colère pouvait ébranler. C’est en laissant l’offensé raconter et argumenter que l’on peut découvrir ce qu’il désire au-delà de l’offense.
+
+### Document 3 — Louise Knops, « Si vous n’êtes pas en colère, c’est que vous ne faites pas attention », *Politique*, n° 118, décembre 2021 (p. 4 et 5)
 
 > [!INDICATION]
-> Après le troisième texte, dresser la liste des convergences et des divergences entre les trois auteurs : c’est la matière brute de la problématique.
+> Dans les slogans qui ouvrent l’article, rapprocher l’appel à la science et le reproche adressé aux aînés. Pourquoi figurent-ils ensemble ?
 
 > [!INDICATION]
-> Vérifier que les trois textes forment bien un dossier : existe-t-il une question à laquelle chacun répond, même différemment ?
+> Distinguer ce que les manifestations ont déjà changé de ce qui reste à accomplir dans le dernier paragraphe.
 
 #### Solution
 
-Le troisième texte complète le tableau comparatif : pour chaque question repérée, on obtient la position des trois auteurs. C’est souvent le troisième texte qui fait le plus nettement diverger les points de vue ; repérer ce qui le distingue des deux autres (objet, méthode, vocabulaire, exemples). On dispose alors de la matière de la synthèse : un constat partagé éventuel, une divergence nette, des nuances. Avec trois thèses en une phrase chacune, la question commune apparaît en creux : la noter pour la section suivante. Limite : le contenu de ce troisième texte n’est pas lisible dans la source textuelle ; la méthode est donnée, aucun contenu n’est inventé.
+Knops part des slogans des jeunes mobilisés pour le climat. Plus l’urgence leur paraît scientifiquement établie, plus l’inaction des responsables politiques et des aînés leur semble une trahison. Les recherches en neurosciences citées dans l’article confortent cette intuition en montrant l’imbrication du jugement et de l’affect.
 
-> [!PIEGE]
-> Ne pas confondre « thème du dossier » et « problématique » : le thème est le sujet commun, la problématique est la question précise à laquelle les textes répondent différemment. Confondre les deux produit une problématique « trop générale », défaut sanctionné par le rapport BCE 2025.
+Derrière la joie des manifestations hebdomadaires de 2019 domine **l’indignation**. Les jeunes subiront plus que d’autres les effets des décisions comme des hésitations politiques. Beaucoup étaient trop jeunes pour voter. En dénonçant ensemble cette injustice, ils font partager à une fraction croissante de la société leur refus de l’inaction climatique.
+
+L’analyse se fait ensuite mise en garde. La mobilisation peut retomber et laisser place au désenchantement. Pour inscrire la contestation dans la durée, Knops appelle à transformer aussi nos désirs. Face à l’optimisme permanent qu’exige le capitalisme, elle propose de mobiliser des émotions douloureuses, comme la culpabilité, le deuil et la peur, et de repenser ce que nous espérons.
 
 ## Problématique
 
 > [!INDICATION]
-> La problématique d’une synthèse est la question à laquelle les trois textes répondent **différemment** — ce n’est ni un titre, ni l’intitulé du sujet, ni une question à réponse oui/non.
+> Tester une question centrée sur la colère. Quelle place laisserait-elle à la première maxime de Rousseau ?
 
 > [!INDICATION]
-> Test de couverture : la question retenue doit rendre compte des trois textes **en entier**, sans en laisser un de côté ni les paraphraser ; peut-on la traiter en deux ou trois parties d’environ 100 mots chacune ?
+> Comparer les changements de point de vue chez l’élève, chez l’offensé et chez les jeunes qui manifestent. Qu’est-ce qui peut faire obstacle à chacun de ces changements ?
 
 #### Solution
 
-**Méthode de construction.** Première étape : à partir de la liste des convergences et divergences dressée à la lecture, formuler en une phrase neutre la question sur laquelle les auteurs s’opposent. Deuxième étape : vérifier que chaque texte y répond avec sa thèse et ses nuances, et que la question ne se réduit pas à une différence de degré. Troisième étape : écrire la question en tête de copie — pour une synthèse, cette question initiale compte dans le décompte des mots (sans le libellé « Problématique : »). **Aucune problématique n’est proposée ici** : elle ne peut se déduire que des trois textes, illisibles dans la source textuelle (voir la revue) ; aucune n’est inventée. Forme type une fois le dossier lu : une seule phrase interrogative, par exemple « Dans quelle mesure les trois auteurs répondent-ils différemment à la question de… ? », une variante acceptable pouvant inverser l’ordre des auteurs ou déplacer l’accent sur l’enjeu commun.
+**À quelles conditions nos émotions peuvent-elles transformer nos rapports avec autrui ?**
+
+La pitié rapproche l’élève de celui qui souffre. La colère peut faire d’autrui un interlocuteur auquel on demande justice. L’indignation rassemble des personnes qui refusent ensemble une situation devenue intolérable. La formule « à quelles conditions » ménage la possibilité d’un échec dans chacun des cas, de l’envie au désenchantement en passant par la désignation d’un ennemi.
 
 > [!METHODE]
 > Une bonne problématique de synthèse se reconnaît à ce qu’elle rend la confrontation nécessaire : sans elle, on juxtaposerait trois résumés ; avec elle, chaque partie fait dialoguer les auteurs.
 
 ## Plan détaillé
 
-Un plan de synthèse n’est **ni chronologique ni thématique par auteur** : c’est un plan de **confrontation**. La logique la plus sûre en trois parties : d’abord ce que les trois textes établissent **en commun**, puis la **divergence de conceptions** sur la question retenue, enfin **ce qui est en jeu** dans ce débat. Une variante en deux parties est acceptable si le dossier s’y prête (convergences + divergences, ou bien deux moments du débat). Ne jamais faire une partie par texte. Ce plan est **un plan possible**, construit à la lecture du dossier, non un plan imposé.
+On examine d’abord le lien entre ce que l’on pense et ce que l’on ressent. On peut alors comparer les chemins qui mènent de l’expérience individuelle au souci d’autrui ou à la contestation collective, puis rechercher ce qui favorise ou contrarie ces changements.
 
-Tableau de confrontation à remplir à la lecture du dossier :
-
-| Question de la synthèse | Document 1 (position) | Document 2 (position) | Document 3 (position) | Convergence / divergence |
+| Question | Rousseau | Fœssel | Knops | Point de confrontation |
 |---|---|---|---|---|
-| Question retenue pour la problématique | thèse de l’auteur 1 | thèse de l’auteur 2 | thèse de l’auteur 3 | ce qui rapproche, ce qui oppose |
-| Notions mobilisées | notions de l’auteur 1 | notions de l’auteur 2 | notions de l’auteur 3 | emprunts, déplacements de sens |
-| Exemples et ton | exemples de l’auteur 1 | exemples de l’auteur 2 | exemples de l’auteur 3 | registres comparés |
+| I. Quel rôle joue le jugement ? | La pitié dépend du sentiment prêté à autrui. | La colère appelle des raisons. | Le savoir scientifique avive l’indignation. | Le jugement nourrit l’émotion ou l’émotion sollicite le jugement. |
+| II. Comment dépasser son propre point de vue ? | On se reconnaît dans le malheur d’autrui. | On soumet un tort à la discussion publique. | De jeunes manifestants font partager leur refus de l’inaction. | La vulnérabilité rapproche les individus. La contestation met en cause les règles communes. |
+| III. Comment entretenir ce pouvoir ? | L’éducateur prévient l’envie en montrant la fragilité des fortunes. | La parole de l’offensé peut déjouer l’unanimité imposée. | De nouvelles aspirations peuvent prolonger la mobilisation. | L’éducation de la sensibilité et la transformation de la vie collective appellent des moyens différents. |
 
-Règles de remplissage : une position = une phrase, pas un résumé ; ne garder que les éléments qui servent la question de la ligne ; la dernière colonne indique si la synthèse constate un accord, une opposition ou un déplacement.
-
-### Partie I — <question de la partie : ce que les trois textes établissent en commun>
+### Partie I — Quel rôle joue le jugement dans nos émotions ?
 
 > [!INDICATION]
 > Quels objets, quelles notions ou quel constat les trois auteurs partagent-ils, au-delà de leurs divergences ?
 
 > [!INDICATION]
-> Dans chaque texte, souligner la phrase qui fonde ce constat partagé ; ne pas empiler trois résumés.
+> Dans quel ordre interviennent le savoir et l’indignation chez Knops, la colère et la recherche de raisons chez Fœssel ?
 
 #### Solution
 
-- **I.1 — Formuler le constat partagé.** Une phrase, neutre, qui nomme ce que les trois textes admettent ensemble (un fait, une définition, un constat). Ce constat n’est pas la thèse de la copie : c’est le socle à partir duquel les positions divergent.
-- **I.2 — Le faire porter par les trois auteurs.** Montrer, pour chacun, l’endroit où il reprend ce constat, avec ses propres mots et ses propres notions, auteur nommé ; c’est ce qui fonde la légitimité de la confrontation.
-- *Transition* : ce constat partagé étant posé, la question est de savoir sur quoi les auteurs se séparent.
+- **I.1 — Du jugement au sentiment.** Rapprocher la troisième maxime de Rousseau et les slogans étudiés par Knops. L’idée que l’enfant se fait de la douleur d’un autre détermine sa pitié. La clarté des alertes scientifiques rend l’inaction des aînés d’autant plus révoltante pour les jeunes.
+- **I.2 — Du sentiment au jugement.** Chez Fœssel, c’est l’émotion qui appelle la réflexion. Même celui qui s’emporte sans raison valable éprouve le besoin de se justifier. Cette recherche autorise à discuter ses arguments sans disqualifier d’avance son émotion.
 
-### Partie II — <question de la partie : la divergence de conceptions>
+*Transition.* L’offensé cherche à convaincre quelqu’un. Quel rôle les autres jouent-ils dans chacune de ces expériences ?
 
-> [!INDICATION]
-> Sur quelle question précise les auteurs divergent-ils ? La formuler en une phrase neutre avant de la traiter.
+### Partie II — Comment l’émotion nous fait-elle sortir de nous-mêmes ?
 
 > [!INDICATION]
 > Ne pas réduire la confrontation à des différences de degré (« l’un insiste plus que l’autre ») : chercher la différence de conception, de principe ou de conséquence.
 
-#### Solution
-
-- **II.1 — Exposer la position de chaque auteur.** Pour chaque texte, une thèse, un argument, un exemple — attribués au bon auteur (le jury sanctionne les propos prêtés au mauvais auteur).
-- **II.2 — Faire dialoguer les positions.** Rapprocher ou opposer les auteurs deux à deux sur la même question, avec des connecteurs de concession et d’opposition justes (« tandis que… », « tous deux constatent que…, mais… ») ; éviter les questions redondantes.
-- *Transition* : une fois les positions confrontées, il reste à dire ce qui est en jeu dans ce débat.
-
-### Partie III — <question de la partie : ce qui est en jeu dans le débat>
-
 > [!INDICATION]
-> Quelles conséquences chaque position entraîne-t-elle ? Le dossier permet-il de trancher, ou le débat reste-t-il ouvert ?
-
-> [!INDICATION]
-> Vérifier que cette troisième partie ne répète pas les deux premières sous une autre forme (défaut de « questions redondantes » relevé par le rapport BCE 2025).
+> Qui souffre et qui est témoin dans le premier texte ? Reposer ces deux questions à propos du début du deuxième.
 
 #### Solution
 
-- **III.1 — Les enjeux de chaque position.** Pour chaque auteur, ce que sa thèse implique (conséquence pratique, conception théorique, conséquence sur l’objet étudié).
-- **III.2 — La réponse à la problématique.** La conclusion d’une synthèse répond à la question initiale en disant ce que la confrontation a établi — sans appréciation personnelle, sans ouverture extérieure au dossier.
+- **II.1 — Changer de place.** Chez Rousseau, le témoin rejoint en imagination celui qui souffre. Le riche n’y parvient guère tant qu’il se croit à l’abri de la pauvreté. Chez Fœssel, le mouvement peut partir de celui qui souffre et qui prend les autres à témoin. La discussion du tort subi peut le conduire à examiner les normes qui s’appliquent à tous.
+- **II.2 — Rendre une injustice sensible à d’autres.** Les jeunes étudiés par Knops subiront plus que leurs aînés les effets des choix climatiques actuels, alors que beaucoup n’ont pas pu voter. Leur protestation fait de cette inégalité entre générations une affaire commune. On retrouve ici le passage du grief au débat public analysé par Fœssel.
 
-**Rappel de cours — conduire une confrontation.** Dans chaque partie, chaque auteur dont on utilise la pensée est **nommé** ; on **paraphrase** (pas de citation directe, la consigne demande de les éviter « autant que possible ») ; les positions sont rapprochées ou opposées par des connecteurs logiques justes. Les parties se répondent (constat → analyse → enjeu, ou question → réponses → limite), avec une **transition** en fin de partie ; pas de plan « constat, causes, solutions » préfabriqué. La copie reste **impersonnelle** : aucun « je », aucun jugement de valeur sur les auteurs, aucune connaissance extérieure au dossier.
+*Transition.* Une foule unanime peut aussi faire taire le débat. Comment éviter que l’émotion perde sa force de contestation ou que la sensibilité se referme sur soi ?
 
-**Rappel de cours — la longueur se prépare avant d’écrire.** 300 mots ± 10 % : ni 200 ni 400. Astuce de gestion : viser 300 mots au brouillon, rédiger chaque partie en comptant, et ajuster en relecture avec les repères `(50)`, `(100)`, `(150)`, `(200)`, `(250)`, `(300)` posés en fin de ligne.
+### Partie III — Comment cultiver ce pouvoir de transformation ?
+
+> [!INDICATION]
+> Comparer ce que l’éducateur donne à voir chez Rousseau et ce que montrent les médias chez Fœssel.
+
+> [!INDICATION]
+> Relever ce que chacun des deux derniers textes dit du désir dans ses dernières lignes.
+
+#### Solution
+
+- **III.1 — Comparer deux usages du spectacle.** Rousseau préfère aux leçons abstraites l’exemple frappant d’un puissant déchu. L’enfant perçoit sa propre vulnérabilité. Chez Fœssel, l’émotion montrée à l’écran peut au contraire dispenser le spectateur d’écouter les raisons de l’offensé et l’inciter à s’en prendre à un ennemi commun.
+- **III.2 — Retrouver un désir de changement.** Pour Fœssel, la parole permet de comprendre ce que souhaite celui qui s’insurge. Knops s’interroge sur la suite à donner à la mobilisation. Au risque de récupération que décrit Fœssel, elle ajoute celui du découragement. À ses yeux, l’action climatique exige de renouveler les aspirations collectives autant que de trouver des solutions techniques.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> **La juxtaposition** : une partie par texte, ou des résumés successifs, ne confrontent rien. Chaque partie doit faire dialoguer les auteurs sur une même question. Le rapport BCE 2025 relève aussi les plans préfabriqués (constat, causes, solutions), les questions redondantes, une confrontation réduite à des différences de degré, les propos d’un auteur prêtés à un autre, et les anachronismes.
+> **La juxtaposition.** Une partie consacrée à la seule pitié isolerait Rousseau des deux autres textes. Chaque partie doit faire dialoguer les auteurs sur une même question.
+
+> [!PIEGE]
+> **Une opposition trop rapide.** Fœssel se méfie de l’indignation unanime alors que Knops souligne la force d’une indignation partagée. Chez Fœssel, le public peut se liguer contre un coupable et cesser de discuter. Chez Knops, les manifestants rendent contestables des choix politiques jusque-là tolérés. Le nombre de personnes émues ne suffit donc pas à rapprocher ou à opposer les deux analyses.
 
 > [!PIEGE]
 > **L’appréciation personnelle et le hors-dossier** : « je pense que… », toute connaissance extérieure aux trois textes, tout jugement de valeur sur les auteurs sont interdits par la consigne (« sans aucune appréciation personnelle »).
@@ -152,15 +158,10 @@ Règles de remplissage : une position = une phrase, pas un résumé ; ne garder 
 > **La citation** : à éviter autant que possible ; si une citation courte est indispensable, elle doit être exacte, entre guillemets, et attribuée au bon auteur.
 
 > [!PIEGE]
-> **La longueur et l’oubli du décompte** : hors de 270–330 mots, la copie perd 1 point par tranche de 10 mots entamée ; l’absence des repères par 50 mots et du total final est un défaut de forme. L’orthographe se paie aussi : 1 point toutes les trois fautes, 4 au plus.
-
-> [!JURY]
-> D’après le rapport 2025 de la même épreuve (conception ESCP BS / HEC Paris) : quatre critères « tous également essentiels » — respect des consignes, compréhension des textes, qualité de l’expression, composition et organisation de la confrontation ; pénalités : « 1 point est enlevé toutes les trois fautes, dans la limite de 4 points », et, pour la longueur, « les copies de moins de 270 ou de plus de 330 mots perdent 1 point par tranche de 10 mots manquant ou en excès », « tous les mots comptent, question initiale comprise, et chaque nom d’auteur du corpus compte pour un mot ». Statistiques publiées pour la session 2025 : 8 852 copies, moyenne 10,14, écart type 3,71.
+> **La longueur et l’oubli du décompte.** La tolérance de 10 % représente 30 mots. Vérifier que la copie compte de **270 à 330 mots**, marquer chaque tranche de 50 mots et donner le total en fin de copie.
 
 ## Bilan
 
 - **Méthode de la synthèse de textes** : lire les trois textes avec une fiche structurée (auteur/titre/date, thèse, mouvement, notions, ton) → dresser convergences et divergences → formuler une problématique de confrontation couvrant tout le dossier → plan en deux ou trois parties dialoguées → rédaction impersonnelle de 270 à 330 mots, repères par 50 mots, total en dernière ligne.
-- **Gestion du nombre de mots** : un mot est une suite de lettres ou de chiffres ; l’apostrophe coupe (« l’homme » = 2), le trait d’union ne coupe pas (« peut-être » = 1) ; un nombre ou une date compte pour un mot ; chaque nom d’auteur du dossier compte pour un mot, prénom compris ; la question initiale de la ligne `**Problématique**` compte sans son libellé ; hors décompte, le titre, la mention non officielle, la signature, les séparateurs `* * *` et les repères `(50)`, `(100)`… ou `//`.
-- **Consignes sûres du code 304** : 300 mots ± 10 % ; trois textes confrontés sans aucune appréciation personnelle et en évitant autant que possible les citations ; décompte par 50 mots ; total en fin de copie ; aucun document autorisé ; 4 heures.
-- **Pénalités à surveiller** : 1 point par tranche de 10 mots hors de 270–330 ; 1 point toutes les trois fautes d’orthographe, 4 au plus (rapport BCE 2025 de la même épreuve).
-- **Limites de ce corrigé guidé** : les trois textes du dossier 2023 (pages 2 à 5, pages scannées sans couche de texte) ne sont pas lisibles dans la source textuelle ; l’analyse du dossier, la problématique et le plan sont donnés **en méthode**, avec des indications graduées, et aucune copie de 300 mots n’est rédigée dans le brut. Rien n’a été inventé — la revue détaille cette limite et les incertitudes (contenu des trois textes, thème du dossier, répartition exacte sur les pages 2 à 5, jour exact de la session). À compléter dès qu’une transcription OCR du PDF sera déposée dans le dépôt.
+- **Décompte retenu ici.** L’apostrophe sépare deux mots (« l’inaction ») et le trait d’union les réunit (« nous-mêmes »). Chaque nom d’auteur compte pour un mot. On compte la question initiale sans son libellé et on exclut l’en-tête, les séparateurs et les repères de décompte.
+- **Vérification du corrigé brut.** La question initiale compte 11 mots. Le premier paragraphe en compte 89, le deuxième 100 et le troisième 100, questions comprises. Les six repères suivent respectivement « injustice », « discute », « personnelle », « société », « ennemi » et « espérer ». Le total est de **300 mots**.

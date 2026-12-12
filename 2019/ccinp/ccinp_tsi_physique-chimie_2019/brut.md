@@ -4,254 +4,777 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
-Épreuve spécifique de physique-chimie de la filière TSI, session 2019 — mardi 30 avril, 8 h – 12 h (durée 4 h). Le sujet lu dans `data/sources/annales/ccinp_tsi_physique-chimie_2019/sujet.txt` est un problème couplant physique et chimie autour d'un gaz parfait placé dans le champ de pesanteur :
+Épreuve spécifique de la filière TSI, session 2019 (4 h, calculatrices interdites), intitulée « Autour de la randonnée ». Le sujet compte 68 questions réparties en trois parties indépendantes :
 
-- **Partie I** : repère terrestre $(O, \vec{e_x}, \vec{e_y}, \vec{e_z})$, champ de pesanteur $\vec{g} = -g\,\vec{e_z}$, points A et B d'altitudes $z_A$, $z_B$ avec $h = z_B - z_A$, énergie potentielle de pesanteur $E_p = mgz + \mathrm{Cte}$.
-- **Partie II** : gaz parfait ($pV = nRT$), données $R = 8{,}31\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}}$, $T = 298\ \mathrm{K}$, $P_0 = 1{,}013\times10^5\ \mathrm{Pa}$, compartiments A et B, fractions molaires $x_A$, $x_B$ et pressions partielles $p_i = x_i\,p$.
-- **Partie III** : thermochimie de l'équilibre ($\Delta_r G^\circ = -RT\ln K^\circ$, quotient réactionnel $Q_r$) et cinétique formelle (loi de vitesse $v = k\ldots$, ordres $(a, \alpha, \beta)$, vitesse maximale).
-- **Partie IV** : système linéaire du premier ordre à deux inconnues, écrit sous forme matricielle.
-- **Partie V** : mouvement dans le champ de pesanteur avec frottement (termes en $v$ et $v^2$), vitesse limite.
+- **Partie I — La marche à pied** (Q1 à Q26) : bilan énergétique d'une ascension, champ de gravitation terrestre et théorème de Gauss, jambe modélisée par un pendule pesant.
+- **Partie II — Le repas en altitude** (Q27 à Q58) : thermochimie de la combustion de l'hexamine, bilans enthalpiques sur l'eau, atmosphère isotherme et diagramme de phases de l'eau, oxydoréduction et dosage du diiode.
+- **Partie III — Beauté de la nature** (Q59 à Q68) : réflexion, réfraction et interférences par une couche mince.
 
-Notions du programme mobilisées : mécanique du point (travail d'une force, énergie potentielle, théorème de l'énergie cinétique), équation d'état des gaz parfaits, loi de Dalton, équilibre d'un fluide dans le champ de pesanteur, thermochimie ($\Delta_r G^\circ$, $K^\circ$, $Q_r$), cinétique formelle (loi de vitesse, ordres, temps de demi-réaction), systèmes linéaires du premier ordre.
+Conformément à l'énoncé, les applications numériques sont données avec un seul chiffre significatif (la valeur avant arrondi est indiquée quand elle sert dans la suite).
 
-Remarque de lecture : l'extraction textuelle de la source comporte de nombreuses zones illisibles (police du PDF non décodée, figures non extraites). Les questions sont numérotées dans l'ordre d'apparition du texte (Q1 à Q18) ; chaque solution donne la méthode et le résultat déductibles des éléments lisibles de l'énoncé. Les limites de lisibilité sont détaillées dans la revue.
+## Partie I — La marche à pied
 
-## Partie I — Repère, champ de pesanteur et énergie potentielle
+**I.1 — Marcher en montagne**
 
 ### Q1
 
 #### Solution
 
-Dans le repère $(O, \vec{e_x}, \vec{e_y}, \vec{e_z})$ où $\vec{e_z}$ est vertical ascendant, le champ de pesanteur terrestre, uniforme à l'échelle du problème, est vertical et dirigé vers le bas :
+La puissance d'une force est le produit scalaire de la force par la vitesse de son point d'application. Le point d'appui du pied a une vitesse nulle dans le référentiel terrestre, donc :
 
-$$\boxed{\vec{g} = -g\,\vec{e_z}}$$
+$$\boxed{\mathcal{P}(\vec{R}) = \vec{R}\cdot\vec{v} = 0}$$
 
-Le poids d'un point matériel de masse $m$ est donc $\vec{P} = m\vec{g} = -mg\,\vec{e_z}$.
+La réaction du sol ne travaille pas : elle n'apporte aucune énergie au randonneur.
 
 ### Q2
 
 #### Solution
 
-La dénivelée entre les points A et B, d'altitudes $z_A$ et $z_B$, est :
+L'axe $(O, \vec{e}_z)$ est vertical ascendant, donc :
 
-$$\boxed{h = z_B - z_A}$$
+$$\boxed{E_p = m g z_I + \text{constante}}$$
 
 ### Q3
 
 #### Solution
 
-Les coordonnées du vecteur position s'écrivent :
+La vitesse du randonneur est nulle en $A$ et en $B$, son énergie cinétique aussi :
 
-$$\vec{OM} = x\,\vec{e_x} + y\,\vec{e_y} + z\,\vec{e_z}$$
-
-soit, dans la base $(\vec{e_x}, \vec{e_y}, \vec{e_z})$, le triplet $(x, y, z)$.
+$$\boxed{\Delta E_c = E_c(B) - E_c(A) = 0}$$
 
 ### Q4
 
 #### Solution
 
-L'énergie potentielle de pesanteur est définie par $dE_p = -\vec{P}\cdot d\vec{OM}$. Avec $\vec{P} = -mg\,\vec{e_z}$ et $d\vec{OM} = dx\,\vec{e_x} + dy\,\vec{e_y} + dz\,\vec{e_z}$ :
+L'énergie mécanique est la somme de l'énergie cinétique et de l'énergie potentielle : $E_m = E_c + E_p$. Entre $A$ et $B$ :
 
-$$dE_p = mg\,dz$$
+$$\Delta E_m = \Delta E_c + \Delta E_p = 0 + m g (z_B - z_A)$$
 
-d'où, à une constante près :
-
-$$\boxed{E_p = mgz + \mathrm{Cte}}$$
-
-(formule donnée par l'énoncé ; on peut choisir $\mathrm{Cte} = 0$ à l'altitude $z = 0$, d'où $E_p = mgz$).
+$$\boxed{\Delta E_m = m g h}$$
 
 ### Q5
 
 #### Solution
 
-La variation d'énergie potentielle de pesanteur entre A et B vaut :
+Seul le dénivelé intervient, pas la distance parcourue. Avec $m = 60\ \mathrm{kg}$, $g = 10\ \mathrm{m\cdot s^{-2}}$ et $h = 1\ \mathrm{km} = 1\cdot10^{3}\ \mathrm{m}$ :
 
-$$\Delta E_p = E_p(B) - E_p(A) = mg\,(z_B - z_A)$$
+$$\Delta E_m = 60 \times 10 \times 1\cdot10^{3}$$
 
-$$\boxed{\Delta E_p = mg\,h}$$
-
-## Partie II — Gaz parfaits et compartiments A et B
+$$\boxed{\Delta E_m = 6\cdot10^{5}\ \mathrm{J}}$$
 
 ### Q6
 
 #### Solution
 
-L'équation d'état du gaz parfait est :
+Sans dénivelé, $h = 0$ quelle que soit la distance parcourue :
 
-$$\boxed{pV = nRT}$$
+$$\boxed{\Delta E_m = 0}$$
 
-avec $R = 8{,}31\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}}$ (constante des gaz parfaits), $T = 298\ \mathrm{K}$ et $P_0 = 1{,}013\times10^5\ \mathrm{Pa}$ (pression de référence).
-
-Le volume molaire vaut $V_m = V/n = RT/p$. À $T = 298\ \mathrm{K}$ sous $P_0$ :
-
-$$V_m = \frac{RT}{P_0} = \frac{8{,}31 \times 298}{1{,}013\times10^5} \approx 2{,}45\times10^{-2}\ \mathrm{m^3\cdot mol^{-1}}$$
-
-$$\boxed{V_m \approx 24{,}5\ \mathrm{L\cdot mol^{-1}}}$$
+Dans ce modèle, marcher à plat ne demande aucun apport d'énergie mécanique, alors que la montée en demande $6\cdot10^{5}\ \mathrm{J}$. Cela rejoint l'expérience rappelée par l'énoncé : marcher en montée est plus fatigant que marcher à plat.
 
 ### Q7
 
 #### Solution
 
-Dans un mélange de gaz parfaits, la pression partielle du constituant $i$ est (loi de Dalton) :
+$$\frac{\Delta E_m}{E_n} = \frac{6\cdot10^{5}}{12\cdot10^{6}} = 0{,}05$$
 
-$$\boxed{p_i = x_i\,p}$$
+$$\boxed{\frac{\Delta E_m}{E_n} = 5\ \%}$$
 
-où $x_i = n_i/n$ est sa fraction molaire et $p$ la pression totale, somme des pressions partielles $p = \sum_i p_i$. Dans les compartiments A et B : $p_A = x_A\,p$ et $p_B = x_B\,p$, avec $p = p_A + p_B$ pour un mélange binaire.
+Ce supplément paraît faible à l'échelle de la journée, mais il est fourni en trois heures, soit un huitième de la journée. Pendant cette durée, la dépense « normale » est $12 \times 3/24 = 1{,}5\ \mathrm{MJ}$ : l'ascension l'augmente de $0{,}6/1{,}5 = 40\ \%$. De plus, le rendement des muscles est nettement inférieur à 1 : la dépense réelle de l'organisme dépasse largement $\Delta E_m$.
 
 ### Q8
 
 #### Solution
 
-Avec $n = m/M$ ($M$ masse molaire du gaz) et $\rho = m/V$, l'équation d'état donne :
+Le randonneur doit compenser la dépense normale et le supplément dû à l'ascension :
 
-$$pV = \frac{m}{M}\,RT \implies pM = \rho RT$$
+$$E = E_n + \Delta E_m = 12\cdot10^{6} + 0{,}6\cdot10^{6} = 12{,}6\cdot10^{6}\ \mathrm{J}$$
 
-$$\boxed{\rho = \frac{pM}{RT}}$$
+$$\boxed{E \approx 1\cdot10^{7}\ \mathrm{J}}$$
+
+soit environ 13 MJ.
+
+**I.2 — Le champ de pesanteur et l'altitude**
+
+On confond l'origine $O$ du repère sphérique avec le centre $T$ de la Terre.
 
 ### Q9
 
 #### Solution
 
-Pour une même quantité $n$ de gaz parfait passant de l'état $(p_1, V_1, T_1)$ à l'état $(p_2, V_2, T_2)$ :
+Soit $M$ un point quelconque. Tout plan contenant la droite $(OM)$ est un plan de symétrie de la distribution de masse (boule homogène de centre $O$). Le champ gravitationnel en $M$ appartient à chacun de ces plans, donc à leur intersection, la droite $(OM)$ :
 
-$$\frac{p_1V_1}{T_1} = \frac{p_2V_2}{T_2} = nR$$
-
-$$\boxed{\frac{p_1V_1}{T_1} = \frac{p_2V_2}{T_2}}$$
-
-(les températures sont exprimées en kelvin).
-
-## Partie III — Équilibre chimique et cinétique formelle
+$$\boxed{\vec{\mathcal{G}}(M) = \mathcal{G}_r(r,\theta,\varphi)\,\vec{e}_r}$$
 
 ### Q10
 
 #### Solution
 
-À l'équilibre dans le champ de pesanteur, la pression d'un gaz parfait de masse molaire $M$ décroît avec l'altitude. En combinant la loi fondamentale de la statique des fluides appliquée à une tranche de gaz, $dp/dz = -\rho g$, et l'expression de la masse volumique (Q8), $\rho = pM/(RT)$ :
+La distribution de masse est invariante par toute rotation autour de $O$, c'est-à-dire par toute variation de $\theta$ ou de $\varphi$. La composante radiale ne dépend donc ni de $\theta$ ni de $\varphi$ :
 
-$$\frac{dp}{dz} = -\frac{pM}{RT}\,g$$
-
-d'où, en intégrant entre $z = 0$ (où $p = p_0$) et l'altitude $z$ :
-
-$$p(z) = p_0\,\exp\!\left(-\frac{Mgz}{RT}\right) = p_0\,f(M)$$
-
-$$\boxed{f(M) = \exp\!\left(-\frac{Mgz}{RT}\right), \qquad p(z) = p_0\,f(M)}$$
+$$\boxed{\vec{\mathcal{G}}(M) = \mathcal{G}_r(r)\,\vec{e}_r}$$
 
 ### Q11
 
 #### Solution
 
-À la température $T$, la constante d'équilibre $K^\circ$ est reliée à l'enthalpie libre standard de réaction par :
+Le théorème de Gauss de l'électrostatique s'écrit :
 
-$$\boxed{\Delta_r G^\circ = -RT\ln K^\circ}$$
+$$\oiint \vec{E}(M)\cdot\vec{dS} = \frac{Q_{\text{int}}}{\varepsilon_0}$$
 
-soit $K^\circ = \exp\!\left(-\dfrac{\Delta_r G^\circ}{RT}\right)$.
+Par identification :
+
+- $\vec{\mathcal{G}}(M)$ est l'analogue du champ électrostatique $\vec{E}(M)$ ;
+- la masse $m$ intérieure à la surface est l'analogue de la charge intérieure $Q_{\text{int}}$ ;
+- $-4\pi G$ est l'analogue de $1/\varepsilon_0$, donc $G$ est l'analogue de $-\dfrac{1}{4\pi\varepsilon_0}$, où $\varepsilon_0$ est la permittivité diélectrique du vide.
+
+Le signe traduit le caractère toujours attractif de la gravitation, alors que deux charges de même signe se repoussent.
 
 ### Q12
 
 #### Solution
 
-Pour un mélange de gaz parfaits, le quotient réactionnel s'écrit avec les activités $a_i = p_i/p^\circ$ ($p^\circ = 1\ \mathrm{bar}$) :
+D'après le théorème de Gauss, $G$ a la dimension d'un flux de $\vec{\mathcal{G}}$ divisé par une masse. Le champ $\vec{\mathcal{G}}$ est une accélération ($\mathrm{m\cdot s^{-2}}$) et son flux s'exprime en $\mathrm{m\cdot s^{-2}\cdot m^{2}} = \mathrm{m^{3}\cdot s^{-2}}$. Donc :
 
-$$Q_r = \prod_i \left(\frac{p_i}{p^\circ}\right)^{\nu_i}$$
+$$\boxed{[G] = \mathrm{m^{3}\cdot kg^{-1}\cdot s^{-2}}}$$
 
-L'enthalpie libre de réaction vaut :
-
-$$\Delta_r G = \Delta_r G^\circ + RT\ln Q_r = RT\ln\frac{Q_r}{K^\circ}$$
-
-Le système évolue spontanément dans le sens qui fait tendre $Q_r$ vers $K^\circ$ : si $Q_r < K^\circ$, alors $\Delta_r G < 0$ et l'évolution se fait dans le sens direct.
-
-$$\boxed{\Delta_r G = RT\ln\frac{Q_r}{K^\circ}}$$
+Vérification avec la force de gravitation $F = G m_1 m_2/r^2$ : $\mathrm{N\cdot m^{2}\cdot kg^{-2}} = \mathrm{kg\cdot m\cdot s^{-2}\cdot m^{2}\cdot kg^{-2}} = \mathrm{m^{3}\cdot kg^{-1}\cdot s^{-2}}$.
 
 ### Q13
 
 #### Solution
 
-Pour un constituant gazeux du mélange, la pression $P_{(g)}$ qui intervient dans $Q_r$ est sa pression partielle (Q7) :
+On choisit comme surface de Gauss la sphère de centre $O$ et de rayon $r > R_T$. Sur cette sphère, $\vec{\mathcal{G}} = \mathcal{G}_r(r)\,\vec{e}_r$ avec $\mathcal{G}_r(r)$ uniforme, et $\vec{dS} = dS\,\vec{e}_r$ :
 
-$$\boxed{P_{(g)} = x\,p}$$
+$$\oiint \vec{\mathcal{G}}\cdot\vec{dS} = \mathcal{G}_r(r)\times 4\pi r^{2}$$
 
-et son activité est $a_{(g)} = P_{(g)}/p^\circ$ avec $p^\circ = 1\ \mathrm{bar}$.
+La masse intérieure est celle de toute la Terre, $M_T$. Le théorème de Gauss donne $4\pi r^{2}\,\mathcal{G}_r(r) = -4\pi G M_T$, soit :
+
+$$\boxed{\vec{\mathcal{G}}(M) = -\frac{G M_T}{r^{2}}\,\vec{e}_r \quad (r > R_T)}$$
 
 ### Q14
 
 #### Solution
 
-La loi de vitesse formelle de la réaction fait intervenir les ordres partiels $(a, \alpha, \beta)$, déterminés expérimentalement :
+La norme du champ est $\mathcal{G}(r) = G M_T/r^{2}$. À l'altitude $a \ll R_T$, on utilise $(1+\varepsilon)^{-2} \approx 1 - 2\varepsilon$ :
 
-$$\boxed{v = k\,p_A^{a}\,p_B^{\alpha}\,p_C^{\beta}}$$
+$$\begin{aligned}
+\mathcal{G}(R_T + a) &= \frac{G M_T}{R_T^{2}}\left(1 + \frac{a}{R_T}\right)^{-2} \\
+&\approx \frac{G M_T}{R_T^{2}}\left(1 - \frac{2a}{R_T}\right)
+\end{aligned}$$
 
-L'ordre global est $n = a + \alpha + \beta$. La constante de vitesse $k$ ne dépend que de la température (loi d'Arrhenius $k = A\,e^{-E_a/(RT)}$) ; son unité dépend de l'ordre global ($\mathrm{mol^{1-n}\,L^{n-1}\,s^{-1}}$ en concentrations).
+La variation $\Delta\mathcal{G} = \mathcal{G}(R_T + a) - \mathcal{G}(R_T)$ vaut donc $-2 G M_T a/R_T^{3}$ à l'ordre 1, d'où :
+
+$$\boxed{|\Delta\mathcal{G}| = 2\,\frac{G M_T\,a}{R_T^{3}}}$$
 
 ### Q15
 
 #### Solution
 
-La vitesse de réaction $v = k\,p_A^{a}p_B^{\alpha}p_C^{\beta}$ est maximale lorsque les pressions des réactifs sont maximales, c'est-à-dire à l'instant initial :
+Avec $a = 1\cdot10^{3}\ \mathrm{m}$ et $R_T = 6\cdot10^{6}\ \mathrm{m}$ :
 
-$$\boxed{v_{\max} = k\,p_{A,0}^{a}\,p_{B,0}^{\alpha}\,p_{C,0}^{\beta}}$$
+$$|\Delta\mathcal{G}| = \frac{2 \times 7\cdot10^{-11} \times 6\cdot10^{24} \times 1\cdot10^{3}}{(6\cdot10^{6})^{3}} = \frac{8{,}4\cdot10^{17}}{2{,}16\cdot10^{20}}$$
 
-Pour une réaction d'ordre 1 ($v = k[A]$), la loi d'évolution est $[A](t) = [A]_0\,e^{-kt}$ et le temps de demi-réaction vaut :
+$$\boxed{|\Delta\mathcal{G}| \approx 4\cdot10^{-3}\ \mathrm{m\cdot s^{-2}}}$$
 
-$$\boxed{t_{1/2} = \frac{\ln 2}{k}}$$
+Il faut comparer cette variation à la valeur du champ à la surface de la Terre :
 
-## Partie IV — Système linéaire du premier ordre
+$$\mathcal{G}(R_T) = \frac{G M_T}{R_T^{2}} = \frac{7\cdot10^{-11} \times 6\cdot10^{24}}{36\cdot10^{12}} \approx 1\cdot10^{1}\ \mathrm{m\cdot s^{-2}}$$
+
+Le rapport $|\Delta\mathcal{G}|/\mathcal{G} = 2a/R_T \approx 3\cdot10^{-4}$ est très petit devant 1. **La variation est négligeable : il n'y a pas lieu d'en tenir compte dans l'étude énergétique de la sous-partie I.1**, où $g$ a été supposé uniforme.
+
+**I.3 — Marcher à son rythme pour aller loin**
 
 ### Q16
 
 #### Solution
 
-En posant $x$ la position et $z = dx/dt$ la vitesse, le système se met sous la forme du premier ordre à deux inconnues :
+Pour un solide en rotation autour de l'axe fixe $(O, \vec{e}_x)$, de moment d'inertie $J$ :
 
-$$
-\begin{cases}
-\dfrac{dx}{dt} = z \\[8pt]
-\dfrac{dz}{dt} = -\dfrac{k}{M}\,x - \dfrac{\lambda}{M}\,z
-\end{cases}
-$$
+$$\boxed{L_{Ox} = J\,\dot{\gamma}}$$
 
-soit, sous forme matricielle $\dfrac{dX}{dt} = A\,X$ avec $X = \begin{pmatrix} x \\ z \end{pmatrix}$ :
-
-$$\boxed{A = \begin{pmatrix} 0 & 1 \\ -\dfrac{k}{M} & -\dfrac{\lambda}{M} \end{pmatrix}}$$
+L'angle $\gamma$ est bien orienté dans le sens direct autour de $\vec{e}_x$ (de $-\vec{e}_z$ vers $\vec{e}_y$).
 
 ### Q17
 
 #### Solution
 
-En dérivant la première équation de Q16 et en substituant la seconde, on obtient l'équation du second ordre :
+La liaison pivot d'axe $(O, \vec{e}_x)$ est parfaite (sans frottement) : son action n'a pas de moment par rapport à l'axe de rotation.
 
-$$M\ddot{x} + \lambda\dot{x} + kx = 0$$
-
-C'est l'équation d'un oscillateur harmonique amorti (masse $M$, constante de rappel $k$, coefficient de frottement $\lambda$). Si $\lambda^2 < 4Mk$, le régime est pseudo-périodique, de pseudo-période :
-
-$$\boxed{T = \frac{2\pi}{\sqrt{\dfrac{k}{M} - \dfrac{\lambda^2}{4M^2}}}}$$
-
-## Partie V — Mouvement avec frottement et vitesse limite
+$$\boxed{\Gamma_{Ox}(\text{liaison}) = 0}$$
 
 ### Q18
 
 #### Solution
 
-Le principe fondamental de la dynamique appliqué au point matériel de masse $m$ en mouvement vertical, soumis à son poids et à une force de frottement fluide (l'énoncé fait apparaître des termes en $v$ et en $v^2$), s'écrit sur l'axe vertical :
+Le poids $\vec{P} = -m_o g\,\vec{e}_z$ s'applique en $H$, avec $\overrightarrow{OH} = d'(\sin\gamma\,\vec{e}_y - \cos\gamma\,\vec{e}_z)$ :
 
-$$m\frac{dv}{dt} = mg - \lambda v - \mu v^2$$
+$$\overrightarrow{OH}\wedge\vec{P} = -m_o g d'\sin\gamma\,(\vec{e}_y\wedge\vec{e}_z) = -m_o g d'\sin\gamma\,\vec{e}_x$$
 
-La vitesse limite $v_{\lim}$ (notée $v_{\max}$ dans l'énoncé) est atteinte lorsque $dv/dt = 0$. Si le frottement quadratique domine, avec $\mu v^2 = \tfrac{1}{2}\rho S C_x\,v^2$ (force de traînée) :
+$$\boxed{\Gamma_{Ox} = -m_o\,g\,d'\sin\gamma}$$
 
-$$\frac{1}{2}\rho S C_x\,v_{\lim}^2 = mg$$
+On retrouve ce résultat avec le bras de levier $d'\sin\gamma$ ; le signe négatif traduit que le poids ramène la jambe vers la verticale.
 
-$$\boxed{v_{\lim} = \sqrt{\frac{2mg}{
-ho S C_x}}}$$
+### Q19
+
+#### Solution
+
+On applique le théorème du moment cinétique à la jambe, par rapport à l'axe fixe $(O, \vec{e}_x)$, dans le référentiel terrestre galiléen :
+
+$$\frac{dL_{Ox}}{dt} = \Gamma_{Ox}(\text{poids}) + \Gamma_{Ox}(\text{liaison})$$
+
+soit $J\ddot{\gamma} = -m_o g d'\sin\gamma$ :
+
+$$\boxed{\ddot{\gamma} + \frac{m_o g d'}{J}\sin\gamma = 0}$$
+
+### Q20
+
+#### Solution
+
+$$\boxed{E_c = \frac{1}{2}\,J\,\dot{\gamma}^{2}}$$
+
+### Q21
+
+#### Solution
+
+La jambe est soumise à son poids, qui est conservatif (il dérive de l'énergie potentielle (3)), et à l'action de la liaison pivot, dont la puissance $\Gamma_{Ox}(\text{liaison})\,\dot{\gamma}$ est nulle car la liaison est parfaite. Il n'y a aucun frottement. D'après le théorème de l'énergie mécanique, $dE_m/dt$ est égal à la puissance des actions non conservatives, ici nulle :
+
+$$\boxed{E_m = \frac{1}{2}J\dot{\gamma}^{2} - m_o g d'\cos\gamma + \text{constante} = \text{constante}}$$
+
+### Q22
+
+#### Solution
+
+On dérive $E_m$ par rapport au temps :
+
+$$\frac{dE_m}{dt} = J\dot{\gamma}\ddot{\gamma} + m_o g d'\dot{\gamma}\sin\gamma = 0$$
+
+La vitesse angulaire $\dot{\gamma}$ n'est pas identiquement nulle au cours du mouvement ; on simplifie par $\dot{\gamma}$ :
+
+$$\boxed{J\ddot{\gamma} + m_o g d'\sin\gamma = 0}$$
+
+C'est l'équation obtenue en Q19.
+
+### Q23
+
+#### Solution
+
+Pour les petites oscillations, $\sin\gamma \approx \gamma$ et l'équation devient celle d'un oscillateur harmonique :
+
+$$\ddot{\gamma} + \omega_0^{2}\gamma = 0 \qquad\text{avec}\qquad \omega_0 = \sqrt{\frac{m_o g d'}{J}}$$
+
+La période propre est $T = 2\pi/\omega_0$ :
+
+$$\boxed{T = \frac{2\pi\sqrt{J}}{\sqrt{m_o g d'}}}$$
+
+### Q24
+
+#### Solution
+
+Avec $J = k m_o d^{2}$ et $d' = d/2$ :
+
+$$T = 2\pi\sqrt{\frac{k m_o d^{2}}{m_o g\,d/2}}$$
+
+$$\boxed{T = 2\pi\sqrt{\frac{2kd}{g}}}$$
+
+La masse $m_o$ se simplifie : la période est indépendante de la masse et proportionnelle à $\sqrt{d}$.
+
+### Q25
+
+#### Solution
+
+Les périodes sont dans le rapport des racines carrées des longueurs :
+
+$$T_{\text{enfant}} = T_{\text{adulte}}\sqrt{\frac{d_{\text{enfant}}}{d_{\text{adulte}}}} = 1{,}6\times\sqrt{\frac{40}{90}} = 1{,}6\times\frac{2}{3}$$
+
+$$\boxed{T_{\text{enfant}} \approx 1\ \mathrm{s}}$$
+
+(1,1 s avant arrondi.)
+
+### Q26
+
+#### Solution
+
+Un pas correspond à un balancement de la jambe de l'arrière vers l'avant, soit une demi-oscillation de durée $T/2$. Si $\gamma_m$ est l'amplitude angulaire, la longueur du pas est $2d\sin\gamma_m$ : elle est proportionnelle à $d$, l'amplitude $\gamma_m$ étant supposée la même pour tous les marcheurs. La vitesse de marche est donc :
+
+$$v = \frac{2d\sin\gamma_m}{T/2} = \frac{4d\sin\gamma_m}{T}$$
+
+Comme $T$ est proportionnelle à $\sqrt{d}$ (Q24), $v$ est proportionnelle à $d/\sqrt{d}$ :
+
+$$\boxed{v \propto \sqrt{d}}$$
+
+Pour l'adulte et l'enfant :
+
+$$\frac{v_{\text{adulte}}}{v_{\text{enfant}}} = \sqrt{\frac{90}{40}} = \frac{3}{2}$$
+
+**La vitesse « naturelle » de l'enfant est 1,5 fois plus petite que celle de l'adulte.**
+
+## Partie II — Le repas en altitude
+
+**II.1 — La combustion des tablettes d'hexamine solide**
+
+### Q27
+
+#### Solution
+
+On écrit la conservation de chaque élément :
+
+- carbone : $c = 6$ ;
+- hydrogène : $12 = 2d$, donc $d = 6$ ;
+- azote : $4 = 2b$, donc $b = 2$ ;
+- oxygène : $2a = 2c + d = 18$, donc $a = 9$.
+
+$$\boxed{\mathrm{C_6H_{12}N_4(s)} + 9\,\mathrm{O_2(g)} = 2\,\mathrm{N_2(g)} + 6\,\mathrm{CO_2(g)} + 6\,\mathrm{H_2O(g)}}$$
+
+### Q28
+
+#### Solution
+
+Le diazote gazeux et le dioxygène gazeux sont les corps simples correspondant à l'état standard de référence des éléments azote et oxygène à 25 °C. Leur réaction de formation est la transformation d'un corps en lui-même :
+
+$$\boxed{\Delta_f H^\circ(\mathrm{N_2(g)}) = \Delta_f H^\circ(\mathrm{O_2(g)}) = 0}$$
+
+### Q29
+
+#### Solution
+
+D'après la loi de Hess :
+
+$$\Delta_r H^\circ = 6\,\Delta_f H^\circ(\mathrm{CO_2}) + 6\,\Delta_f H^\circ(\mathrm{H_2O}) + 2\,\Delta_f H^\circ(\mathrm{N_2}) - \Delta_f H^\circ(\mathrm{C_6H_{12}N_4}) - 9\,\Delta_f H^\circ(\mathrm{O_2})$$
+
+$$\Delta_r H^\circ = 6\times(-4{,}0\cdot10^{2}) + 6\times(-2{,}5\cdot10^{2}) - 1{,}23\cdot10^{2} = -4023\ \mathrm{kJ\cdot mol^{-1}}$$
+
+$$\boxed{\Delta_r H^\circ \approx -4\cdot10^{3}\ \mathrm{kJ\cdot mol^{-1}}}$$
+
+$\Delta_r H^\circ < 0$ : la réaction est exothermique, ce qui est cohérent avec une combustion, qui libère de l'énergie thermique.
+
+### Q30
+
+#### Solution
+
+Système : le mélange réactionnel (combustible, dioxygène, produits), fermé. La transformation est monobare (pression extérieure constante de 1 bar, équilibre mécanique dans les états initial et final) et les états initial et final sont à la même température de 25 °C. Seules les forces de pression travaillent.
+
+Pour une transformation monobare, le premier principe donne :
+
+$$\Delta H = Q$$
+
+où $Q$ est le transfert thermique reçu par le système. Pour une réaction chimique dont les états initial et final sont à la même température, sous $P = P^\circ = 1\ \mathrm{bar}$, d'avancement final $\xi_f$ :
+
+$$\Delta H = \xi_f\,\Delta_r H^\circ$$
+
+La combustion est complète et l'hexamine est le réactif limitant : pour une masse $m$ de combustible, $\xi_f = m/M_h$. Donc :
+
+$$Q = \frac{m}{M_h}\,\Delta_r H^\circ < 0$$
+
+Le système cède à l'extérieur le transfert thermique $-Q$. Le pouvoir calorifique est l'énergie libérée par unité de masse de combustible, $PC = -Q/m$ :
+
+$$\boxed{PC = -\frac{\Delta_r H^\circ}{M_h}}$$
+
+### Q31
+
+#### Solution
+
+Avec $M_h = 0{,}140\ \mathrm{kg\cdot mol^{-1}}$ :
+
+$$PC = \frac{4023}{0{,}140} \approx 2{,}9\cdot10^{4}\ \mathrm{kJ\cdot kg^{-1}}$$
+
+$$\boxed{PC \approx 3\cdot10^{1}\ \mathrm{MJ\cdot kg^{-1}}}$$
+
+Le fournisseur annonce $31\ \mathrm{MJ\cdot kg^{-1}}$ : la valeur calculée ($29\ \mathrm{MJ\cdot kg^{-1}}$ avant arrondi) s'en écarte de moins de 10 %. **La donnée du fournisseur est correcte.**
+
+### Q32
+
+#### Solution
+
+Le quotient de réaction de (5) s'écrit, l'activité du solide valant 1 et celle d'un gaz $x_i P/P^\circ$ :
+
+$$Q_r = \frac{x_{\mathrm{N_2}}^{2}\,x_{\mathrm{CO_2}}^{6}\,x_{\mathrm{H_2O}}^{6}}{x_{\mathrm{O_2}}^{9}}\left(\frac{P}{P^\circ}\right)^{5}$$
+
+L'exposant 5 est la variation de la quantité de gaz : $2 + 6 + 6 - 9 = 5$. Partant d'un état d'équilibre ($Q_r = K^\circ$), une diminution de $P$ à température et composition fixées diminue $Q_r$, alors que $K^\circ$, qui ne dépend que de la température, est inchangée. On a alors $Q_r < K^\circ$ : **l'équilibre est déplacé dans le sens direct**, celui de la combustion (sens qui augmente la quantité de gaz).
+
+La baisse de pression favorise donc la combustion : **le réchaud reste performant en altitude**, comme l'annonce le document 2.
+
+### Q33
+
+#### Solution
+
+Deux tablettes représentent $m = 8\ \mathrm{g} = 8\cdot10^{-3}\ \mathrm{kg}$ de combustible :
+
+$$E = m\times PC = 8\cdot10^{-3}\times 31\cdot10^{6} = 2{,}48\cdot10^{5}\ \mathrm{J}$$
+
+$$\boxed{E \approx 2\cdot10^{5}\ \mathrm{J}}$$
+
+### Q34
+
+#### Solution
+
+Système : la masse $m_{\text{eau}} = \mu_{\text{eau}} V$ d'eau liquide, fermé. La transformation est monobare, avec équilibre mécanique dans les états initial et final, et seules les forces de pression travaillent : le premier principe s'écrit $\Delta H = Q$. L'eau liquide est une phase condensée de capacité thermique massique constante, donc $\Delta H = m_{\text{eau}} c_{\text{eau}}(T_2 - T_1)$ :
+
+$$\boxed{Q = \mu_{\text{eau}}\,V\,c_{\text{eau}}\,(T_2 - T_1)}$$
+
+Application numérique : $Q = 1{,}0\times0{,}25\times4{,}2\times80 = 84\ \mathrm{kJ}$.
+
+$$\boxed{Q \approx 8\cdot10^{4}\ \mathrm{J}}$$
+
+### Q35
+
+#### Solution
+
+Le rendement est le rapport de l'énergie reçue par l'eau à l'énergie libérée par la combustion des deux tablettes :
+
+$$\eta = \frac{Q}{E} = \frac{84}{248} \approx 0{,}34$$
+
+$$\boxed{\eta \approx 0{,}3}$$
+
+Le fournisseur compte donc sur un rendement d'environ 30 % : les deux tiers de l'énergie libérée sont perdus (air ambiant, casserole, rayonnement).
+
+### Q36
+
+#### Solution
+
+Système : la masse $m' = \mu_{\text{eau}} V'$ d'eau, fermé. Le changement d'état se fait à pression constante (1 bar) et à température constante (100 °C). La transformation est monobare, donc $Q' = \Delta H$, et la variation d'enthalpie lors de la vaporisation est $m'\ell_V$ :
+
+$$\boxed{Q' = \mu_{\text{eau}}\,V'\,\ell_V}$$
+
+Application numérique : $Q' = 1{,}0\times0{,}05\times2{,}3\cdot10^{3} = 115\ \mathrm{kJ}$.
+
+$$\boxed{Q' \approx 1\cdot10^{5}\ \mathrm{J}}$$
+
+Commentaire : vaporiser seulement 50 mL d'eau (un cinquième du volume) demande plus d'énergie que porter les 250 mL de 20 °C à 100 °C (84 kJ). Maintenir l'ébullition coûte très cher en combustible.
+
+### Q37
+
+#### Solution
+
+Le couvercle limite les pertes d'énergie et de matière vers l'air ambiant : l'eau chauffe plus vite et on consomme moins de combustible. Le phénomène en partie évité est **l'évaporation** (vaporisation de l'eau à la surface libre), très coûteuse en énergie d'après Q36 : la vapeur retenue se condense sous le couvercle et retombe dans la casserole. Le couvercle réduit aussi les pertes thermiques par convection au-dessus de la surface de l'eau.
+
+**II.2 — Utilisation du réchaud en altitude**
+
+### Q38
+
+#### Solution
+
+L'air est composé presque exclusivement de diazote $\mathrm{N_2}$ (environ 80 %) et de dioxygène $\mathrm{O_2}$ (environ 20 %), deux molécules diatomiques.
+
+### Q39
+
+#### Solution
+
+L'équation d'état du gaz parfait, pour une masse $m$ d'air occupant le volume $V$, s'écrit $pV = \dfrac{m}{M_{air}}RT_o$. Avec $\mu_{air} = m/V$ :
+
+$$\boxed{\mu_{air} = \frac{p\,M_{air}}{R\,T_o}}$$
+
+### Q40
+
+#### Solution
+
+On reporte dans la relation (6) :
+
+$$\frac{dp}{dz} = -\frac{M_{air}\,g}{R\,T_o}\,p$$
+
+soit $\dfrac{dp}{dz} + \dfrac{p}{D} = 0$ avec :
+
+$$\boxed{D = \frac{R\,T_o}{M_{air}\,g}}$$
+
+### Q41
+
+#### Solution
+
+*Avec l'équation différentielle.* Les deux termes de (7) ont la même dimension : $p/D$ est homogène à $dp/dz$, c'est-à-dire à une pression divisée par une longueur. Donc $D$ est une longueur.
+
+*Avec l'expression.* $R$ s'exprime en $\mathrm{J\cdot K^{-1}\cdot mol^{-1}} = \mathrm{kg\cdot m^{2}\cdot s^{-2}\cdot K^{-1}\cdot mol^{-1}}$, $T_o$ en K, $M_{air}$ en $\mathrm{kg\cdot mol^{-1}}$ et $g$ en $\mathrm{m\cdot s^{-2}}$ :
+
+$$[D] = \frac{\mathrm{kg\cdot m^{2}\cdot s^{-2}\cdot mol^{-1}}}{\mathrm{kg\cdot mol^{-1}\cdot m\cdot s^{-2}}} = \mathrm{m}$$
+
+$$\boxed{D \text{ s'exprime en mètres}}$$
+
+### Q42
+
+#### Solution
+
+L'équation (7) est linéaire, du premier ordre, à coefficients constants ; sa solution est $p(z) = A\,e^{-z/D}$. La condition $p(0) = p_o$ donne $A = p_o$ :
+
+$$\boxed{p(z) = p_o\,\exp\left(-\frac{z}{D}\right)}$$
+
+Comme $D > 0$, $p$ est une fonction décroissante de $z$ : la pression diminue bien avec l'altitude.
+
+### Q43
+
+#### Solution
+
+$$p = p_o\exp\left(-\frac{2}{8}\right) = p_o\exp(-0{,}25)$$
+
+Le graphe de l'annexe donne $\exp(-0{,}25) \approx 0{,}78$, d'où :
+
+$$\boxed{p \approx 0{,}8\ \mathrm{bar}}$$
+
+### Q44
+
+#### Solution
+
+Le diagramme comporte trois courbes d'équilibre issues d'un même point, qui délimitent trois domaines :
+
+| Courbe issue du point commun | Équilibre | Domaines séparés |
+|---|---|---|
+| très pentue, vers le haut, de pente négative | fusion (solide-liquide) | solide à gauche, liquide à droite |
+| vers la droite et le haut | vaporisation (liquide-vapeur) | liquide au-dessus, gaz en dessous |
+| vers la gauche et le bas | sublimation (solide-vapeur) | solide au-dessus, gaz en dessous |
+
+Le solide occupe donc la zone des basses températures (à gauche), le liquide la zone située entre les courbes de fusion et de vaporisation (en haut), le gaz la zone des basses pressions (en bas et à droite). **Le point d'intersection des trois courbes est le point triple**, seul état où les trois phases coexistent.
+
+### Q45
+
+#### Solution
+
+L'ébullition a lieu lorsque le point représentatif de l'eau est sur la courbe de vaporisation, c'est-à-dire lorsque la pression de vapeur saturante est égale à la pression atmosphérique : $p_s(T_{\text{éb}}) = p$. Cette courbe est croissante. En altitude, la pression atmosphérique est plus faible : le point de la courbe de vaporisation d'ordonnée $p$ a une abscisse plus petite. **La température d'ébullition diminue avec l'altitude.**
+
+### Q46
+
+#### Solution
+
+À 2 km d'altitude, $p \approx 0{,}8\ \mathrm{bar}$ (Q43). Sur la figure 4, la pression de vapeur saturante vaut 0,8 bar pour :
+
+$$\boxed{\theta_{\text{éb}} \approx 93\ ^\circ\mathrm{C}}$$
+
+soit environ 90 °C. L'eau bouillante est moins chaude qu'au niveau de la mer : **la cuisson des aliments est plus longue en altitude.**
+
+**II.3 — Rendre l'eau potable**
+
+### Q47
+
+#### Solution
+
+- Pour les 5 mL d'eau purifiée : une **éprouvette graduée** de 10 mL. Ce volume ne demande pas une grande précision, puisqu'on complète ensuite avec de l'eau purifiée jusqu'à 100,0 g.
+- Pour le diiode (1,00 g) et l'iodure de potassium (0,60 g) : une **balance de précision** au centième de gramme, une spatule et une coupelle de pesée en verre (le document 5 demande des récipients en verre).
+
+### Q48
+
+#### Solution
+
+D'après le document 4, l'action du diiode « est due à son pouvoir oxydant » sur les protéines des micro-organismes : ce sont des **réactions d'oxydoréduction**, dans lesquelles le diiode est l'oxydant.
+
+### Q49
+
+#### Solution
+
+Les réactions de désinfection ne sont pas instantanées : ce sont des transformations lentes, et il faut attendre que leur avancement soit suffisant pour que les micro-organismes soient détruits. La température est un facteur cinétique : elle agit sur la **constante de vitesse** $k$ de la réaction, qui diminue quand la température diminue (loi d'Arrhenius). La vitesse de réaction est alors plus faible et le temps de contact nécessaire plus long.
+
+### Q50
+
+#### Solution
+
+Dans le corps simple $\mathrm{I_2}$, le nombre d'oxydation de l'iode est 0. Dans l'ion monoatomique $\mathrm{I^-}$, il est égal à la charge, soit $-\mathrm{I}$. La demi-équation du couple s'écrit :
+
+$$\mathrm{I_2} + 2\,e^- = 2\,\mathrm{I^-}$$
+
+Le nombre d'oxydation de l'iode diminue de 0 à $-\mathrm{I}$ : le diiode capte des électrons, il est réduit. **Le diiode est donc l'oxydant du couple** : il oxyde les espèces avec lesquelles il réagit.
+
+### Q51
+
+#### Solution
+
+Description du montage :
+
+- une **burette graduée**, fixée sur un support, contient la solution titrante de **thiosulfate de sodium** à $0{,}1\ \mathrm{mol\cdot L^{-1}}$ ;
+- sous la burette, la **fiole conique** (erlenmeyer) contient la solution titrée : les 10,00 g d'**alcool iodé**, 20 mL d'eau, 1 mL d'acide sulfurique dilué et la solution d'amidon ;
+- la fiole conique est posée sur un agitateur magnétique et contient un barreau aimanté.
+
+**L'alcool iodé est dans la fiole conique, la solution de thiosulfate de sodium dans la burette.**
+
+### Q52
+
+#### Solution
+
+Les demi-équations des deux couples sont :
+
+$$\mathrm{I_2} + 2\,e^- = 2\,\mathrm{I^-}$$
+
+$$2\,\mathrm{S_2O_3^{2-}} = \mathrm{S_4O_6^{2-}} + 2\,e^-$$
+
+d'où la réaction de dosage :
+
+$$\boxed{\mathrm{I_2} + 2\,\mathrm{S_2O_3^{2-}} \longrightarrow 2\,\mathrm{I^-} + \mathrm{S_4O_6^{2-}}}$$
+
+Le diiode est l'oxydant du couple de potentiel standard le plus élevé (0,62 V) et l'ion thiosulfate le réducteur du couple de potentiel standard le plus faible (0,08 V). L'écart, 0,54 V, est grand : la constante d'équilibre est très supérieure à 1 et **la réaction est totale**.
+
+### Q53
+
+#### Solution
+
+L'équivalence est repérée par un changement de couleur, grâce à la solution d'amidon. Avant l'équivalence, la fiole conique contient encore du diiode : la solution est bleue. À l'équivalence, tout le diiode a été consommé et les autres espèces ($\mathrm{I^-}$, $\mathrm{S_2O_3^{2-}}$, $\mathrm{S_4O_6^{2-}}$) sont incolores : **la solution passe du bleu à l'incolore**, à la goutte près.
+
+### Q54
+
+#### Solution
+
+À l'équivalence, les réactifs ont été introduits dans les proportions stœchiométriques de la réaction de dosage :
+
+$$n(\mathrm{I_2}) = \frac{n(\mathrm{S_2O_3^{2-}})_{\text{versé}}}{2}$$
+
+$$\boxed{n(\mathrm{I_2}) = \frac{C\,V'}{2}}$$
+
+avec $C$ en $\mathrm{mol\cdot L^{-1}}$ et $V'$ en litres.
+
+### Q55
+
+#### Solution
+
+La masse molaire du diiode est $M(\mathrm{I_2}) = 2M(\mathrm{I})$ :
+
+$$\boxed{m' = 2\,M(\mathrm{I})\,n(\mathrm{I_2})}$$
+
+### Q56
+
+#### Solution
+
+D'après Q54 et Q55 :
+
+$$m' = 2\,M(\mathrm{I})\times\frac{C\,V'}{2} = M(\mathrm{I})\,C\,V'$$
+
+Le volume $V$ du document 6 est en millilitres : $V' = V\cdot10^{-3}$. Avec $M(\mathrm{I}) = 126{,}9\ \mathrm{g\cdot mol^{-1}}$, la masse en grammes est :
+
+$$m' = 126{,}9\cdot10^{-3}\times C\times V$$
+
+La teneur est le pourcentage massique de diiode, soit la masse de diiode (en g) pour 100 g d'alcool iodé :
+
+$$\text{teneur} = 100\times\frac{m'}{m} = \frac{100\times126{,}9\cdot10^{-3}\times C\times V}{m}$$
+
+$$\boxed{\text{teneur} = \frac{V\times C\times12{,}69}{m}}$$
+
+On retrouve aussi l'indication du document : pour $V = 1\ \mathrm{mL}$ et $C = 0{,}1\ \mathrm{mol\cdot L^{-1}}$, $m' = 12{,}69\ \mathrm{mg}$.
+
+### Q57
+
+#### Solution
+
+Avec $V = 10{,}1\ \mathrm{mL}$ et $C = 0{,}1\ \mathrm{mol\cdot L^{-1}}$ :
+
+$$m' = M(\mathrm{I})\,C\,V' = 126{,}9\times0{,}1\times10{,}1\cdot10^{-3} = 0{,}128\ \mathrm{g}$$
+
+$$\boxed{m' \approx 0{,}13\ \mathrm{g}}$$
+
+La prise d'essai de 10,00 g contient 0,13 g de diiode (teneur de 1,3 %).
+
+### Q58
+
+#### Solution
+
+Dix gouttes représentent un volume $10\,V_g = 0{,}5\ \mathrm{mL}$. En assimilant la masse volumique de l'alcool iodé à celle de l'eau ($1\ \mathrm{g\cdot mL^{-1}}$), cela correspond à environ 0,5 g d'alcool iodé. D'après Q57, 10,00 g d'alcool iodé contiennent 0,128 g de diiode :
+
+$$m(\mathrm{I_2}) \approx 0{,}5\times\frac{0{,}128}{10{,}00} = 6{,}4\cdot10^{-3}\ \mathrm{g}$$
+
+$$\boxed{m(\mathrm{I_2}) \approx 6\ \mathrm{mg}}$$
+
+## Partie III — Beauté de la nature
+
+### Q59
+
+#### Solution
+
+Le rayon (a) est le rayon réfléchi en $I$. D'après la loi de Snell-Descartes de la réflexion, le rayon réfléchi est dans le plan d'incidence et l'angle de réflexion est égal à l'angle d'incidence :
+
+$$\boxed{\beta = \alpha}$$
+
+### Q60
+
+#### Solution
+
+En $I$, la lumière passe de l'air, d'indice $n_o$, au matériau $c_1$, d'indice $n \neq n_o$ : le rayon transmis est dévié. C'est le phénomène de **réfraction**, décrit par la loi de Snell-Descartes :
+
+$$n_o\sin\alpha = n\sin\varphi$$
+
+Comme $n \neq n_o$, on a $\varphi \neq \alpha$.
+
+### Q61
+
+#### Solution
+
+Deux ondes lumineuses interfèrent si elles se superposent et si elles sont cohérentes : même fréquence (ondes synchrones) et déphasage constant au cours du temps. En pratique, elles doivent provenir d'une même source.
+
+Ici, les rayons (a) et (b) sont issus du même rayon incident monochromatique, divisé en $I$ : ils ont la même longueur d'onde et leur déphasage, fixé par la différence de marche $\delta$, est constant. Parallèles, ils se superposent à l'infini (ou sur la rétine de l'œil qui observe) : ils interfèrent.
+
+### Q62
+
+#### Solution
+
+On note $I_0$ l'intensité lumineuse du rayon (a) seul, égale à celle du rayon (b) seul, $\delta$ la différence de marche entre (a) et (b), $\lambda$ la longueur d'onde dans le vide et $\Delta\phi = 2\pi\delta/\lambda$ le déphasage entre les deux ondes. La formule de Fresnel donne l'intensité résultante :
+
+$$\boxed{I = 2I_0\left[1 + \cos\left(\frac{2\pi\delta}{\lambda}\right)\right]}$$
+
+### Q63
+
+#### Solution
+
+La loi de la réfraction en $I$ donne $\sin\varphi = \dfrac{n_o}{n}\sin\alpha$. L'angle $\varphi$ est compris entre 0 et $\pi/2$, donc $\cos\varphi > 0$ :
+
+$$\cos\varphi = \sqrt{1 - \sin^{2}\varphi} = \sqrt{1 - \frac{n_o^{2}\sin^{2}\alpha}{n^{2}}} = \frac{1}{n}\sqrt{n^{2} - n_o^{2}\sin^{2}\alpha}$$
+
+On reporte dans la relation (8) :
+
+$$\boxed{\delta = 2e\sqrt{n^{2} - n_o^{2}\sin^{2}\alpha} + \frac{\lambda}{2}}$$
+
+### Q64
+
+#### Solution
+
+D'après Q62, l'intensité est maximale, égale à $4I_0$, lorsque le cosinus vaut 1 :
+
+$$\frac{2\pi\delta}{\lambda} = 2p\pi \quad (p \text{ entier})$$
+
+$$\boxed{\delta = p\lambda}$$
+
+Les deux ondes sont alors en phase : on voit de la lumière dans la direction $\beta = \alpha$ correspondante. **Les interférences sont dites constructives.**
+
+### Q65
+
+#### Solution
+
+En lumière blanche, pour une direction d'observation $\beta = \alpha$ donnée, seules les longueurs d'onde vérifiant $\delta = p\lambda$ sont réfléchies avec une intensité maximale. D'après (9), cette condition s'écrit $2e\sqrt{n^{2} - n_o^{2}\sin^{2}\beta} = \left(p - \tfrac{1}{2}\right)\lambda$, soit :
+
+$$\boxed{\lambda_p = \frac{2e\sqrt{n^{2} - n_o^{2}\sin^{2}\beta}}{p - \frac{1}{2}}}$$
+
+avec $p$ entier supérieur ou égal à 1. Les longueurs d'onde voisines de celles pour lesquelles $\delta = \left(p + \tfrac{1}{2}\right)\lambda$ sont au contraire éteintes. Les longueurs d'onde $\lambda_p$ renforcées dépendent de $\beta$ : quand l'angle d'observation change, ce ne sont plus les mêmes radiations du spectre visible qui dominent dans la lumière réfléchie, et **la couleur observée change**.
+
+### Q66
+
+#### Solution
+
+Le paramètre modifié est **l'indice $n_o$ du milieu extérieur**, qui passe de celui de l'air à celui de l'eau. Dans une direction donnée, la quantité $2e\sqrt{n^{2} - n_o^{2}\sin^{2}\alpha}$ est modifiée (elle diminue quand $n_o$ augmente). Les longueurs d'onde $\lambda_p$ des interférences constructives (Q65) ne sont donc plus les mêmes : **la couleur observée dans cette direction change**.
+
+### Q67
+
+#### Solution
+
+On écrit la condition d'interférences constructives de Q65 pour $\beta = 30^\circ$, avec $\sin^{2}30^\circ = 0{,}25$, dans chacun des deux milieux :
+
+$$2e\sqrt{n^{2} - 1{,}0^{2}\times0{,}25} = \left(p - \tfrac{1}{2}\right)\lambda_{\text{bleu}}$$
+
+$$2e\sqrt{n^{2} - 1{,}4^{2}\times0{,}25} = \left(p' - \tfrac{1}{2}\right)\lambda_{\text{vert}}$$
+
+où $p$ et $p'$ sont des entiers. Les longueurs d'onde du bleu (environ 450 nm) et du vert (environ 530 nm) sont connues, ainsi que $n$. Le rapport des deux relations ne contient plus $e$ : il fixe les ordres entiers $p$ et $p'$ compatibles. Chacune des relations donne alors l'épaisseur :
+
+$$\boxed{e = \frac{\left(p - \frac{1}{2}\right)\lambda_{\text{bleu}}}{2\sqrt{n^{2} - 0{,}25}}}$$
+
+Remarque : à ordre fixé, $\lambda_p$ diminue quand $n_o$ augmente ; le passage du bleu au vert correspond donc à un ordre plus petit dans l'acétone ($p' < p$).
+
+### Q68
+
+#### Solution
+
+Les rayons (a) et (b) n'interfèrent que s'ils proviennent du même train d'onde, donc si la différence de marche $\delta \approx 2ne\cos\varphi$ reste inférieure à la longueur de cohérence de la lumière, qui est très courte pour la lumière du soleil (de l'ordre du micromètre). Si $e$ est grande, $\delta$ dépasse cette longueur : les deux ondes ne sont plus cohérentes, leurs intensités s'ajoutent simplement et il n'y a plus d'interférences.
+
+Autre façon de le dire : quand $e$ est grande, un très grand nombre de longueurs d'onde $\lambda_p$, réparties dans tout le spectre visible, vérifient $\delta = p\lambda$. Aucune couleur n'est privilégiée : la lumière réfléchie reste blanche et la structure ne paraît plus colorée.
 
 ## Bilan
 
-- **Mécanique du point** : dans le repère terrestre, $\vec{g} = -g\,\vec{e_z}$ (Q1) ; $\vec{OM} = x\vec{e_x} + y\vec{e_y} + z\vec{e_z}$ (Q3) ; $E_p = mgz + \mathrm{Cte}$ (Q4), donc $\Delta E_p = mg(z_B - z_A) = mgh$ entre A et B (Q2, Q5).
-- **Gaz parfaits** : $pV = nRT$ (Q6) avec $R = 8{,}31\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}}$, $T = 298\ \mathrm{K}$, $P_0 = 1{,}013\times10^5\ \mathrm{Pa}$ ; volume molaire $V_m = RT/p \approx 24{,}5\ \mathrm{L\cdot mol^{-1}}$ à 298 K sous 1,013 bar (Q6) ; loi de Dalton $p_i = x_i\,p$ dans les compartiments A et B (Q7) ; masse volumique $\rho = pM/(RT)$ (Q8) ; entre deux états, $p_1V_1/T_1 = p_2V_2/T_2$ (Q9).
-- **Répartition barométrique** : $dp/dz = -\rho g$ combinée à $\rho = pM/(RT)$ donne $p(z) = p_0\exp(-Mgz/(RT)) = p_0 f(M)$ (Q10).
-- **Thermochimie** : $\Delta_r G^\circ = -RT\ln K^\circ$ (Q11) ; $\Delta_r G = RT\ln(Q_r/K^\circ)$, évolution spontanée vers $Q_r = K^\circ$ (Q12) ; activité d'un gaz $a = P_{(g)}/p^\circ$ avec $P_{(g)} = x\,p$ (Q13).
-- **Cinétique formelle** : $v = k\,p_A^a p_B^\alpha p_C^\beta$, ordres $(a, \alpha, \beta)$ (Q14) ; $v_{\max}$ à l'instant initial et, à l'ordre 1, $t_{1/2} = \ln 2/k$ (Q15).
-- **Système linéaire** : forme matricielle $X' = AX$ avec $A = \begin{pmatrix} 0 & 1 \\ -k/M & -\lambda/M \end{pmatrix}$ (Q16), équivalent à $M\ddot{x} + \lambda\dot{x} + kx = 0$, régime pseudo-périodique si $\lambda^2 < 4Mk$ (Q17).
-- **Frottement et vitesse limite** : $m\,dv/dt = mg - \lambda v - \mu v^2$ ; à la vitesse limite, $v_{\lim} = \sqrt{2mg/(\rho S C_x)}$ pour un frottement quadratique (Q18).
-
-Méthodes à retenir : dériver $E_p$ à partir du travail du poids (Q4) ; combiner statique des fluides et équation d'état des gaz parfaits pour la loi barométrique (Q10) ; écrire $\Delta_r G = RT\ln(Q_r/K^\circ)$ pour le sens d'évolution (Q12) ; passer d'un système d'ordre 2 à la forme matricielle $X' = AX$ (Q16) ; la vitesse limite s'obtient en annulant $dv/dt$ (Q18).
+- **Énergie et marche** : la réaction du sol ne travaille pas ; $\Delta E_m = mgh$ ne dépend que du dénivelé ($6\cdot10^{5}\ \mathrm{J}$ pour 60 kg et 1 km, soit 5 % de la dépense quotidienne).
+- **Gravitation** : symétries et invariances donnent $\vec{\mathcal{G}} = \mathcal{G}_r(r)\,\vec{e}_r$ ; le théorème de Gauss donne $\vec{\mathcal{G}} = -(GM_T/r^{2})\,\vec{e}_r$ hors de la Terre ; la variation relative sur 1 km, $2a/R_T \approx 3\cdot10^{-4}$, est négligeable.
+- **Pendule pesant** : théorème du moment cinétique ou conservation de l'énergie mécanique, puis $T = 2\pi\sqrt{J/(m_o g d')} = 2\pi\sqrt{2kd/g}$ ; la vitesse naturelle de marche varie comme $\sqrt{d}$.
+- **Thermochimie** : loi de Hess, $\Delta_r H^\circ \approx -4\cdot10^{3}\ \mathrm{kJ\cdot mol^{-1}}$, $PC = -\Delta_r H^\circ/M_h \approx 3\cdot10^{1}\ \mathrm{MJ\cdot kg^{-1}}$ ; bilans monobares $Q = \Delta H$ pour le chauffage (84 kJ) et la vaporisation (115 kJ) ; rendement espéré d'environ 30 %.
+- **Atmosphère isotherme et changement d'état** : $p(z) = p_o e^{-z/D}$ avec $D = RT_o/(M_{air}g)$ ; 0,8 bar et ébullition vers 93 °C à 2 km.
+- **Oxydoréduction et dosage** : $\mathrm{I_2} + 2\,\mathrm{S_2O_3^{2-}} \to 2\,\mathrm{I^-} + \mathrm{S_4O_6^{2-}}$, équivalence repérée par l'amidon, $n(\mathrm{I_2}) = CV'/2$, 0,13 g de diiode dans la prise d'essai et environ 6 mg ingérés par litre d'eau traitée.
+- **Interférences par une couche mince** : $\beta = \alpha$, réfraction $n_o\sin\alpha = n\sin\varphi$, formule de Fresnel, interférences constructives pour $\delta = p\lambda$ ; la couleur dépend de l'angle d'observation et de l'indice du milieu extérieur.

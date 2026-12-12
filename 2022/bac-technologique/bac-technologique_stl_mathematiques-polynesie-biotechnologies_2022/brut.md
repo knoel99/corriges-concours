@@ -1,23 +1,23 @@
-# Bac technologique STL — Mathématiques — Polynésie Biotechnologies 2022 · Corrigé
+# Bac technologique STL — Biochimie, Biologie et Biotechnologies — Polynésie 2022 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve d'enseignement de spécialité du baccalauréat technologique STL, option Biochimie, Biologie et Biotechnologies, session 2022, Polynésie (durée 3 h, calculatrice autorisée). Le sujet, « La ruminococcine C1 contre la résistance aux antibiotiques », étudie un peptide antimicrobien, RumC1, produit naturellement par *Ruminococcus gnavus*, puis produit par une souche d'*Escherichia coli* transformée, en vue d'une utilisation thérapeutique contre les infections du tube digestif.
+Épreuve de spécialité « Biochimie, Biologie et Biotechnologies » du baccalauréat technologique STL, session 2022, Polynésie (durée 3 h, calculatrice autorisée). Le sujet, « La ruminococcine C1 contre la résistance aux antibiotiques », étudie un peptide antimicrobien, RumC1, produit naturellement par *Ruminococcus gnavus*, puis produit par une souche d'*Escherichia coli* transformée, en vue d'une utilisation thérapeutique contre les infections du tube digestif.
 
 Le sujet comporte **deux parties et 16 questions** :
 
-- **Partie I — Questionnement scientifique et technologique** (Q1 à Q15, durée indicative 2 h 30) : conditions de culture des deux souches (Q1–Q3) ; transformation de *E. coli* et sélection des clones recombinés (Q4–Q6) ; extraction, purification et quantification du peptide (Q7–Q10) ; détermination de l'activité antibactérienne (Q11–Q12) ; étude de la toxicité et de la stabilité digestive (Q13–Q15) ;
+- **Partie I — Questionnement scientifique et technologique** (Q1 à Q15, durée indicative 2 h 30) : conditions de culture des deux souches (Q1–Q3) ; transformation d'*E. coli* et sélection des clones recombinés (Q4–Q6) ; extraction, purification et quantification du peptide (Q7–Q10) ; détermination de l'activité antibactérienne (Q11–Q12) ; étude de la toxicité et de la stabilité digestive (Q13–Q15) ;
 - **Partie II — Question de synthèse** (Q16, durée indicative 30 min) : intérêt d'une nouvelle réglementation sur l'usage des antibiotiques dans les élevages.
 
 Le sujet propose des choix : compétence C1, deux questions parmi Q1\*, Q4\* et Q15\* ; compétence C3, trois questions parmi Q5\*\*, Q9\*\*, Q11\*\* et Q13\*\* ; compétence C4, trois questions parmi Q3\*\*\*, Q6\*\*\*, Q12\*\*\* et Q14\*\*\*. Les questions Q2, Q7, Q8, Q10 et Q16 sont obligatoires. Ce corrigé traite toutes les questions, de sorte qu'il couvre toutes les combinaisons possibles.
 
 Notions mobilisées : croissance microbienne et milieux de culture, transformation bactérienne, enzymes de restriction, plasmides, sélection par résistance à un antibiotique, gène rapporteur GFP, dosage des protéines par la méthode du biuret, concentration minimale inhibitrice, spectre d'action, cytotoxicité, digestion et antibiorésistance.
-
-**Limite de la source** : le sujet a été extrait en texte ; la courbe de croissance (document 1b), la carte du plasmide (document 2, dont les éléments sont toutefois listés en texte), le graphique de viabilité cellulaire (document 5) et le tableau des conditions du tube digestif (document 6a) sont des images sans texte exploitable. Pour les questions qui s'y appuient, la méthode est donnée et la réponse est déduite de la lecture attendue du document, avec la limite signalée.
 
 ## Partie I — Questionnement scientifique et technologique
 
@@ -26,50 +26,48 @@ Notions mobilisées : croissance microbienne et milieux de culture, transformati
 ### Q1
 #### Solution
 
-Le tableau suivant compare les deux souches à partir du document 1a.
+D'après le document 1a, les deux souches sont cultivées à 37 °C dans des milieux complexes. Les conditions diffèrent sur les points suivants.
 
-| Critère | *E. coli* | *R. gnavus* |
-|---|---|---|
-| Milieu | Bouillon LB : peptones trypticase-soja (10 g), extrait de levure (5 g), NaCl (10 g), eau qsp 1 L | Bouillon Schaedler : peptones trypticase-soja (10 g), peptones de viande (5 g), extrait de levure (5 g), glucose (5 g), tampon Tris (0,75 g), cystéine (0,4 g), hémine (0,01 g), NaCl (1,7 g), eau qsp 1 L |
-| Incubation | Aérobiose, 37 °C | Anaérobiose, 37 °C |
-| Coût du milieu | 1,20 €/L | 4,90 €/L |
-| Vitesse de croissance | µexpo à déterminer (Q2), de l'ordre de 2 h⁻¹ | µexpo = 1,0 h⁻¹ |
+- **Milieu d'*E. coli*** — Bouillon LB : peptones trypticase-soja (10 g), extrait de levure (5 g), NaCl (10 g), eau qsp 1 L. La culture se fait en aérobiose et le milieu coûte 1,20 €/L.
+- **Milieu de *R. gnavus*** — Bouillon Schaedler : peptones trypticase-soja (10 g), peptones de viande (5 g), extrait de levure (5 g), glucose (5 g), tampon Tris (0,75 g), cystéine (0,4 g), hémine (0,01 g), NaCl (1,7 g), eau qsp 1 L. La culture se fait en anaérobiose et le milieu coûte 4,90 €/L.
 
-Les deux souches sont cultivées à 37 °C, température optimale de croissance. Le milieu LB d'*E. coli* est un milieu complexe simple, à trois composants, tandis que le milieu Schaedler de *R. gnavus* est plus riche et supplémenté : glucose, tampon Tris pour limiter les variations de pH, cystéine (agent réducteur qui consomme l'oxygène), hémine (facteur de croissance). *R. gnavus* est une bactérie anaérobie stricte : sa culture exige une atmosphère sans oxygène et un milieu réducteur, alors qu'*E. coli* se cultive facilement en aérobiose. Le milieu de *R. gnavus* coûte 4,90 €/L, soit environ quatre fois plus cher que le LB (1,20 €/L).
+Le bouillon LB ne contient que trois constituants en plus de l'eau, tandis que le milieu Schaedler de *R. gnavus* est plus riche et supplémenté : glucose, tampon Tris pour limiter les variations de pH, cystéine (agent réducteur qui consomme l'oxygène), hémine (facteur de croissance). Dans les conditions du document, la culture de *R. gnavus* exige une atmosphère sans oxygène et un milieu réducteur, alors qu'*E. coli* se cultive facilement en aérobiose. Le milieu de *R. gnavus* coûte 4,90 €/L, soit environ quatre fois plus cher que le LB (1,20 €/L).
 
-L'intérêt de produire RumC1 par *E. coli* est donc triple : la culture est plus simple (aérobiose, milieu ordinaire), le milieu est moins coûteux et la croissance est plus rapide, ce qui augmente la productivité. *E. coli* est en outre un hôte de laboratoire bien connu, facile à transformer génétiquement, ce qui permet d'y introduire le gène *rumC1* et d'en contrôler l'expression.
+L'intérêt de produire RumC1 par *E. coli* est donc triple : la culture est plus simple (aérobiose, milieu ordinaire), le milieu est moins coûteux et la croissance est plus rapide (Q2). La masse de peptide obtenue sera comparée en Q9. *E. coli* est en outre un hôte de laboratoire bien connu, facile à transformer génétiquement, ce qui permet d'y introduire le gène *rumC1* et d'en contrôler l'expression.
 
 ### Q2
 #### Solution
 
-En phase exponentielle, la concentration en bactéries suit la loi :
+Soit $t_0$ un instant de la phase exponentielle et $N_0 = N(t_0)$. Au cours de cette phase, la concentration en bactéries suit la loi
 
-$$N(t) = N_0 e^{\mu_{\text{expo}} t}$$
+$$N(t) = N_0 e^{\mu_{\text{expo}}(t-t_0)}$$
 
 En prenant le logarithme népérien des deux membres :
 
-$$\ln N(t) = \ln N_0 + \mu_{\text{expo}} t$$
+$$\ln N(t) = \ln N_0 + \mu_{\text{expo}}(t-t_0)$$
 
-La courbe du document 1b représente $\ln N$ en fonction du temps : sa partie linéaire (phase exponentielle) est une droite de coefficient directeur $\mu_{\text{expo}}$. On choisit deux points $M_1(t_1, \ln N_1)$ et $M_2(t_2, \ln N_2)$ de cette partie linéaire :
+La courbe du document 1b représente $\ln N$ en fonction du temps : sa portion rectiligne croissante (phase exponentielle) a pour coefficient directeur $\mu_{\text{expo}}$. On choisit deux points $M_1(t_1, \ln N_1)$ et $M_2(t_2, \ln N_2)$ de cette portion. On applique la formule du document 1b.
 
 $$\mu_{\text{expo}} = \frac{\ln N_2 - \ln N_1}{t_2 - t_1}$$
 
-La lecture de la pente sur le graphique donne :
+Sur la portion presque rectiligne entre 5 h et 10 h, on lit $\ln N_1 \approx 4$ et $\ln N_2 \approx 12$. On obtient
 
-$$\boxed{\mu_{\text{expo}} \approx 2{,}0\ \text{h}^{-1}}$$
+$$\mu_{\text{expo}} \approx \frac{12-4}{10-5}\ \text{h}^{-1}$$
 
-soit un temps de doublement d'environ 0,35 h, c'est-à-dire environ 21 min. Cette valeur est cohérente avec la croissance rapide d'*E. coli* en milieu LB à 37 °C ; elle est à confirmer par la lecture précise du graphique original (voir la revue).
+$$\boxed{\mu_{\text{expo}} \approx 1{,}6\ \text{h}^{-1}}$$
+
+Le temps de doublement $t_d = \ln 2 / \mu_{\text{expo}}$ vaut donc environ 0,43 h, soit 26 min.
 
 ### Q3
 #### Solution
 
 Les trois critères de choix sont la facilité de culture, le coût minimum du milieu et la vitesse spécifique de croissance élevée.
 
-- **Facilité de culture** : *E. coli* se cultive en aérobiose, dans un milieu LB simple ; *R. gnavus* est anaérobie stricte et exige un milieu réducteur supplémenté (cystéine, hémine, tampon), donc un dispositif de culture anaérobie plus contraignant.
+- **Facilité de culture** : *E. coli* se cultive en aérobiose, dans un milieu LB simple ; la culture de *R. gnavus* nécessite ici un milieu réducteur supplémenté (cystéine, hémine, tampon), donc un dispositif de culture anaérobie plus contraignant.
 - **Coût** : le milieu LB coûte 1,20 €/L contre 4,90 €/L pour le milieu Schaedler, soit un coût environ quatre fois plus faible pour *E. coli*.
-- **Vitesse de croissance** : la vitesse spécifique de croissance d'*E. coli* en phase exponentielle (Q2) est d'environ 2,0 h⁻¹, soit deux fois celle de *R. gnavus* (1,0 h⁻¹) ; *E. coli* atteint donc plus vite une biomasse élevée.
+- **Vitesse de croissance** : la vitesse spécifique de croissance d'*E. coli* en phase exponentielle (Q2) est d'environ 1,6 h⁻¹, soit 60 % de plus que celle de *R. gnavus* (1,0 h⁻¹).
 
-*E. coli* satisfait les trois critères, alors que *R. gnavus* n'en satisfait aucun : culture plus difficile, milieu plus cher et croissance plus lente. De plus, *E. coli* est un hôte bien caractérisé, facile à transformer par un plasmide recombinant, ce qui permet d'y produire le peptide RumC1 qu'il ne synthétise pas naturellement. Le choix d'*E. coli* pour la production de RumC1 est donc pleinement justifié.
+Les trois critères sont donc en faveur d'*E. coli*. De plus, *E. coli* est un hôte bien caractérisé, facile à transformer par un plasmide recombinant, ce qui permet d'y produire le peptide RumC1 qu'il ne synthétise pas naturellement. Le choix d'*E. coli* pour la production de RumC1 est donc pleinement justifié.
 
 **2. Transformation de la bactérie *E. coli***
 
@@ -79,32 +77,25 @@ Les trois critères de choix sont la facilité de culture, le coût minimum du m
 Le gène *rumC1* est amplifié avec un site SmaI à chaque extrémité, puis digéré par SmaI ; le plasmide pETM-40 est digéré par la même enzyme. La ligation insère le gène *rumC1* au site SmaI du plasmide, à l'intérieur du gène codant la GFP. Le plasmide recombiné comporte donc :
 
 - le gène *rumC1* inséré au site SmaI, encadré par les deux sites SmaI reconstitués ;
-- le gène GFP interrompu par l'insert (GFP inactif) ;
+- le gène de la GFP interrompu par l'insert (GFP non fonctionnelle) ;
 - le gène *kanR*, conférant la résistance à la kanamycine ;
 - l'origine de réplication Ori ;
-- le promoteur P, en amont du gène inséré, qui contrôle sa transcription.
+- le promoteur P, situé en amont du gène de la GFP interrompu.
 
-Schéma simplifié du plasmide recombiné :
+Schéma simplifié du plasmide circulaire recombiné d'après le document 2. Les deux parties du gène de la GFP sont notées 5′ et 3′.
 
 ```text
-                         SmaI                  SmaI
-                           │                     │
-        P ──▶  [GFP 5'] ───┤      rumC1         ├─── [GFP 3']
-                           │   (gène inséré)     │
-        ┌──────────────────┴─────────────────────┴──────────────────┐
-        │                  pETM-40 recombiné (circulaire)           │
-        │                                                           │
-        │   Ori (origine de réplication)                            │
-        │   kanR (résistance à la kanamycine)                       │
-        └───────────────────────────────────────────────────────────┘
+┌── P → ──[GFP 5′ (ClaI)]──SmaI──[rumC1]──SmaI──[GFP 3′]──┐
+│                    pETM-40 recombiné                    │
+└──[← Ori]────────────────────────────────XbaI──[kanR →]──┘
 ```
 
-Le gène *rumC1* doit être orienté dans le sens de transcription du promoteur P pour être exprimé ; comme la digestion par SmaI produit des extrémités identiques, la ligation n'est pas orientée et seule une partie des plasmides recombinés porte l'insert dans le bon sens.
+Les sites ClaI et XbaI conservent leur position relative. Les deux extrémités issues de la coupure par SmaI étant identiques, l'insert peut se trouver dans deux sens. La carte seule ne prouve donc pas la production de RumC1.
 
 ### Q5
 #### Solution
 
-Le plasmide pETM-40 porte le gène *kanR*, qui confère à la bactérie une résistance à la kanamycine. Ce gène code une enzyme capable d'inactiver la kanamycine (par phosphorylation), de sorte que la bactérie qui l'exprime peut croître en présence de l'antibiotique.
+Le plasmide pETM-40 porte le gène *kanR*, qui confère à la bactérie une résistance à la kanamycine.
 
 Après transformation, les bactéries sont cultivées sur un milieu contenant de la kanamycine. Seules les bactéries ayant acquis le plasmide, et donc le gène *kanR*, peuvent s'y multiplier et former des colonies ; les bactéries non transformées, sensibles à la kanamycine, ne se développent pas. Ce milieu sélectionne donc les bactéries transformées.
 
@@ -115,9 +106,9 @@ Cette sélection repose sur la présence du plasmide, mais elle ne permet pas de
 
 Le site SmaI utilisé pour le clonage se situe à l'intérieur du gène codant la GFP. Lorsque le gène *rumC1* est inséré à ce site, il interrompt la séquence codante de la GFP : la protéine GFP n'est plus produite sous forme fonctionnelle, et la colonie ne fluoresce pas. C'est le phénomène d'inactivation insertionnelle.
 
-Inversement, une colonie fluorescente possède un gène GFP intact : son plasmide s'est refermé sans insérer le gène *rumC1* (ou ne porte pas l'insert), et elle ne produit donc pas le peptide RumC1.
+Dans le modèle du sujet, une colonie fluorescente possède un gène de la GFP intact. Son plasmide s'est refermé sans l'insert *rumC1*.
 
-Ainsi, parmi les colonies résistantes à la kanamycine, les colonies non fluorescentes sont celles qui portent le plasmide recombiné avec l'insert *rumC1*. Ce sont elles qui peuvent être utilisées pour la suite du processus de production du peptide.
+Les colonies résistantes à la kanamycine et **non fluorescentes** sont donc les candidates retenues pour la suite. L'absence de fluorescence indique que le gène de la GFP est interrompu, sans démontrer à elle seule que le peptide RumC1 est produit.
 
 **3. Extraction, purification et quantification du peptide RumC1**
 
@@ -130,11 +121,11 @@ $$\rho(\text{RumC1}) = \rho_{\text{étalon}} \times \frac{A_{\text{échantillon}
 
 Avec $\rho_{\text{étalon}} = 5{,}00\ \text{g}\cdot\text{L}^{-1}$, $A_{\text{étalon}} = 0{,}313$ et $A_{\text{échantillon}} = 0{,}387$ :
 
-$$\rho(\text{RumC1}) = 5{,}00 \times \frac{0{,}387}{0{,}313}$$
+$$\frac{\rho(\text{RumC1})}{\text{g}\cdot\text{L}^{-1}} = 5{,}00 \times \frac{0{,}387}{0{,}313}$$
 
 $$\boxed{\rho(\text{RumC1}) \approx 6{,}18\ \text{g}\cdot\text{L}^{-1}}$$
 
-Cette valeur est inférieure à la limite de linéarité de la méthode (10 g/L) : le dosage est donc valide.
+Cette valeur est inférieure à la limite de linéarité de la méthode (10 g/L). La relation de proportionnalité utilisée est donc applicable.
 
 ### Q8
 #### Solution
@@ -145,7 +136,12 @@ $$m = \rho(\text{RumC1}) \times V$$
 
 Le volume de la fraction purifiée est $V = 30\ \text{mL}$, soit $0{,}030\ \text{L}$ :
 
-$$m = 6{,}18 \times 0{,}030$$
+$$
+\begin{aligned}
+m &\approx 6{,}18\ \text{g}\cdot\text{L}^{-1} \times 0{,}030\ \text{L}\\
+  &\approx 0{,}185\ \text{g}
+\end{aligned}
+$$
 
 $$\boxed{m \approx 185\ \text{mg}}$$
 
@@ -156,62 +152,44 @@ La fraction purifiée contient donc environ 185 mg de peptide RumC1.
 
 La souche *R. gnavus* cultivée dans des conditions identiques produit 10 mg de peptide RumC1, tandis que la stratégie par *E. coli* permet d'en obtenir environ 185 mg. Le rapport des masses vaut :
 
-$$\frac{m_{\text{E. coli}}}{m_{\text{R. gnavus}}} = \frac{185}{10}$$
+$$\frac{m_{\text{E. coli}}}{m_{\text{R. gnavus}}} \approx \frac{185}{10}$$
 
 $$\boxed{\frac{m_{\text{E. coli}}}{m_{\text{R. gnavus}}} \approx 18{,}5}$$
 
-La stratégie choisie par les chercheurs est donc nettement plus efficace que la culture directe de *R. gnavus* : à volume de culture identique, elle fournit une quantité de peptide environ dix-huit fois supérieure. Ce résultat confirme l'intérêt du choix d'*E. coli* et valide le procédé de production in vitro.
+Dans les conditions de l'essai, la masse obtenue avec *E. coli* représente **environ 18,5 fois celle obtenue avec *R. gnavus***. Ce résultat confirme l'intérêt du choix d'*E. coli*.
 
 ### Q10
 #### Solution
 
-Logigramme des étapes de la démarche, de l'amplification du gène à la quantification du peptide :
+Logigramme à partir des bactéries transformées
 
 ```text
-[ADN génomique de R. gnavus]
-             │
-             │ PCR avec des amorces portant un site SmaI
-             ▼
-[gène rumC1 amplifié, flanqué de deux sites SmaI]
-             │
-             │ digestion par SmaI
-             ▼
-[insert rumC1]        [plasmide pETM-40 digéré par SmaI]
-             └──────────────┬──────────────┘
-                            │ ligation
-                            ▼
-[plasmide recombinant pETM-40-rumC1]
-                            │
-                            │ transformation
-                            ▼
 [bactéries E. coli transformées]
-                            │
-                            │ sélection sur milieu à la kanamycine
-                            ▼
+          │
+          │ sélection sur milieu à la kanamycine
+          ▼
 [clones résistants à la kanamycine]
-                            │
-                            │ criblage : colonies non fluorescentes
-                            ▼
+          │
+          │ criblage : colonies non fluorescentes
+          ▼
 [clone recombinant retenu]
-                            │
-                            │ culture en milieu LB, 37 °C, aérobiose
-                            ▼
+          │
+          │ culture en milieu LB, 37 °C, aérobiose
+          ▼
 [biomasse bactérienne]
-                            │
-                            │ extraction du peptide
-                            ▼
+          │
+          │ extraction du peptide
+          ▼
 [fraction peptidique brute]
-                            │
-                            │ purification
-                            ▼
+          │
+          │ purification
+          ▼
 [fraction purifiée de RumC1 (30 mL)]
-                            │
-                            │ dosage du biuret
-                            ▼
+          │
+          │ dosage par la méthode du biuret
+          ▼
 [quantification : ρ ≈ 6,18 g/L, m ≈ 185 mg]
 ```
-
-Les étapes situées avant la transformation (amplification, digestion, ligation) construisent le plasmide recombinant ; la production proprement dite commence avec la culture du clone recombinant, puis se poursuit par l'extraction, la purification et la quantification.
 
 **4. Vérification de l'effet antibactérien du peptide RumC1 sur différentes souches bactériennes**
 
@@ -220,13 +198,11 @@ Les étapes situées avant la transformation (amplification, digestion, ligation
 
 La concentration minimale inhibitrice (CMI) est la plus faible concentration d'agent antibactérien qui inhibe totalement la croissance visible après 24 à 48 h à 37 °C. Dans le tableau du document 4, la croissance est notée « + » et l'absence de croissance « − ». Pour chaque souche, on cherche la plus faible concentration pour laquelle la croissance est absente.
 
-| Souche | CMI (µmol·L⁻¹) |
-|---|---|
-| *Clostridium difficile* (Gram +) | 6,25 |
-| *Enterococcus faecalis* (Gram +) | 12,5 |
-| *Staphylococcus aureus* (Gram +) | 25 |
-| *Pseudomonas aeruginosa* (Gram −) | > 100 (non atteinte) |
-| *Salmonella enterica* (Gram −) | > 100 (non atteinte) |
+- *Clostridium difficile* (Gram +) — 6,25 µmol·L⁻¹.
+- *Enterococcus faecalis* (Gram +) — 12,5 µmol·L⁻¹.
+- *Staphylococcus aureus* (Gram +) — 25 µmol·L⁻¹.
+- *Pseudomonas aeruginosa* (Gram −) — CMI supérieure à 100 µmol·L⁻¹ (non atteinte).
+- *Salmonella enterica* (Gram −) — CMI supérieure à 100 µmol·L⁻¹ (non atteinte).
 
 Pour *C. difficile*, la croissance est absente à 6,25 µmol·L⁻¹ et présente à 3,125 µmol·L⁻¹ : la CMI vaut 6,25 µmol·L⁻¹. Pour *E. faecalis*, elle vaut 12,5 µmol·L⁻¹ ; pour *S. aureus*, 25 µmol·L⁻¹. Pour *P. aeruginosa* et *S. enterica*, la croissance est présente à toutes les concentrations testées, y compris 100 µmol·L⁻¹ : la CMI n'est pas atteinte et dépasse 100 µmol·L⁻¹.
 
@@ -237,9 +213,9 @@ Une molécule est qualifiée d'antibactérienne vis-à-vis d'une souche si sa CM
 
 Les trois souches sensibles à RumC1 (*C. difficile*, *E. faecalis*, *S. aureus*) sont des bactéries à Gram positif. Les deux souches insensibles (*P. aeruginosa* et *S. enterica*) sont des bactéries à Gram négatif.
 
-Un agent antibactérien à spectre large agit à la fois sur les bactéries Gram + et Gram −. RumC1 n'agit que sur les bactéries Gram + et reste sans effet sur les Gram − : son spectre d'action est donc **étroit**.
+Un agent antibactérien à spectre large agit à la fois sur les bactéries Gram + et Gram −. Dans le document 4, seules les trois souches Gram + sont sensibles à RumC1.
 
-$$\boxed{\text{RumC1 présente un spectre d'action étroit, limité aux bactéries Gram +}}$$
+**Sur les cinq souches testées, RumC1 présente donc un spectre d'action étroit.**
 
 **5. Étude de l'utilisation possible in vivo du peptide RumC1 en thérapeutique**
 
@@ -248,30 +224,30 @@ $$\boxed{\text{RumC1 présente un spectre d'action étroit, limité aux bactéri
 
 Le document 5 mesure la viabilité de cellules intestinales et gastriques en présence de concentrations croissantes de RumC1 ; la survie est considérée comme satisfaisante au-delà de 80 %.
 
-La lecture du graphique consiste à repérer, pour chaque type cellulaire, la concentration à partir de laquelle la viabilité descend sous le seuil de 80 %. Les courbes restent au-dessus de ce seuil dans la gamme des concentrations actives (CMI inférieure ou égale à 25 µmol·L⁻¹) : aux concentrations nécessaires à l'activité antibactérienne, la viabilité des cellules intestinales et gastriques reste satisfaisante.
+Sans RumC1, la viabilité est de 100 % pour les deux types cellulaires. Sur toute la gamme testée, jusqu'à 200 µmol·L⁻¹, elle reste comprise entre environ 94 et 100 % pour les cellules intestinales et entre 85 et 100 % pour les cellules gastriques. Le minimum, environ 85 %, est observé pour les cellules gastriques à 3,1 µmol·L⁻¹.
 
-RumC1 n'exerce donc pas d'effet toxique notable sur les cellules intestinales et gastriques aux doses thérapeutiques envisagées. La condition d'absence de toxicité pour le patient est remplie (lecture graphique à confirmer sur le document original, voir la revue).
+À 25 µmol·L⁻¹, la plus élevée des trois CMI mesurées en Q11, on lit environ 94 % de viabilité pour les cellules intestinales et 87 % pour les cellules gastriques.
+
+**La survie des deux types de cellules est satisfaisante à toutes les concentrations testées.** Ce résultat in vitro est encourageant, mais il ne démontre pas l'absence de toxicité chez le patient.
 
 ### Q14
 #### Solution
 
 Chaque expérience du document 6 reproduit les conditions physico-chimiques d'un compartiment du tube digestif.
 
-- **Expérience 1** : pepsine, pH 2,0, 37 °C, 2 h. La pepsine est une enzyme sécrétée dans l'estomac ; le pH 2,0 correspond à l'acidité gastrique ; 37 °C est la température corporelle ; la durée de 2 h représente le temps de séjour gastrique. Cette expérience reproduit donc les conditions de l'estomac.
-- **Expérience 2** : pancréatine, pH 7,3, 37 °C, 2 h. La pancréatine est un mélange d'enzymes sécrétées par le pancréas et libérées dans l'intestin grêle ; le pH 7,3 correspond au pH neutre de l'intestin ; 37 °C est la température corporelle ; la durée de 2 h représente le temps de transit intestinal. Cette expérience reproduit donc les conditions de l'intestin grêle.
+- **Expérience 1** — La pepsine est sécrétée dans l'estomac. Le pH de 2,0 se situe dans l'intervalle gastrique de 1,5 à 2,0 indiqué dans le document 6a. L'expérience reproduit donc le milieu acide de l'estomac.
+- **Expérience 2** — La pancréatine est un mélange d'enzymes sécrétées par le pancréas et libérées dans l'intestin grêle. Le pH de 7,3 appartient à l'intervalle de 7,2 à 7,5 indiqué pour l'intestin grêle. L'expérience reproduit donc ce milieu légèrement basique.
 
-Le choix de ces conditions est pertinent : il couvre les deux principaux compartiments du tube digestif, avec leurs enzymes, leur pH et leur température, et permet de vérifier si RumC1 conserve son activité antimicrobienne lors de son passage dans l'appareil digestif.
+Dans les deux expériences, 37 °C correspond à la température corporelle. La même durée d'incubation de 2 h permet de comparer les activités résiduelles après un temps d'exposition identique. Le document ne précise pas les durées réelles de transit.
 
 ### Q15
 #### Solution
 
 Après 2 h d'incubation en présence de pepsine à pH 2,0 (expérience 1) comme en présence de pancréatine à pH 7,3 (expérience 2), l'activité antimicrobienne résiduelle du peptide RumC1 est de 100 %.
 
-Cela signifie que RumC1 n'est pas inactivé par les conditions acides de l'estomac ni par les enzymes protéolytiques du tube digestif : il conserve intégralement son activité antibactérienne après passage dans les conditions gastriques et intestinales.
+**RumC1 conserve donc toute son activité antimicrobienne dans chacun des deux milieux digestifs simulés.** Les deux expériences sont distinctes. Elles ne reproduisent pas le passage successif dans les deux milieux.
 
-$$\boxed{\text{RumC1 résiste aux conditions du tube digestif et y conserve son activité}}$$
-
-Le peptide peut donc être administré par voie orale et rester actif dans le tube digestif, ce qui est compatible avec le traitement d'infections digestives. La condition d'activité effective dans le tube digestif est remplie ; associée à l'absence de toxicité (Q13), elle fait de RumC1 un candidat thérapeutique prometteur. Ces résultats sont obtenus in vitro et devront être confirmés in vivo.
+Ces résultats et la viabilité satisfaisante des cellules étudiées en Q13 justifient de poursuivre l'étude d'une administration orale pour traiter des infections digestives. L'activité dans le tube digestif et l'innocuité chez l'être humain restent à établir in vivo.
 
 ## Partie II — Question de synthèse
 
@@ -282,42 +258,42 @@ L'antibiorésistance est un phénomène mondial en constante augmentation : l'OM
 
 **I. La réglementation agit sur les causes de l'antibiorésistance en élevage**
 
-Le document 7 rappelle que l'usage excessif des antibiotiques en élevage accélère l'apparition de résistances. La nouvelle législation européenne limite fortement le recours aux antibiotiques dans les élevages : les médicaments vétérinaires ne doivent plus servir à améliorer la performance ou à compenser le non-respect des bonnes pratiques d'élevage. Autrement dit, l'usage non thérapeutique, qui exerce une pression de sélection permanente sur les bactéries, est interdit. En réduisant l'exposition des animaux aux antibiotiques, la réglementation réduit la pression de sélection qui favorise l'émergence et la multiplication des bactéries résistantes. Le plan Écoantibio illustre cette logique : il vise à maintenir la baisse de l'exposition des animaux aux antibiotiques, et les résultats montrent une diminution de 10,9 % de l'exposition globale entre 2018 et 2019.
+Le document 7 rappelle que l'usage excessif des antibiotiques en élevage accélère l'apparition de résistances. La nouvelle législation européenne limite fortement le recours aux antibiotiques dans les élevages : les médicaments vétérinaires ne doivent plus servir à améliorer la performance ou à compenser le non-respect des bonnes pratiques d'élevage. Lors d'un traitement, les bactéries sensibles sont éliminées ou leur croissance est freinée. Les bactéries résistantes sont alors avantagées et leur proportion peut augmenter. Éviter les usages injustifiés réduit cette pression de sélection et contribue à préserver l'efficacité des traitements chez les animaux. Le plan Écoantibio illustre cette logique : il vise à maintenir la baisse de l'exposition des animaux aux antibiotiques, et les résultats montrent une diminution de 10,9 % de l'exposition globale entre 2018 et 2019.
 
-**II. Elle limite la transmission des bactéries résistantes à l'homme**
+**II. Elle vise à réduire le risque de transmission des bactéries résistantes à l'homme**
 
-Le document du ministère de l'Agriculture souligne que l'antibiorésistance est un problème commun à l'être humain et à l'animal : la résistance peut se propager dans l'environnement, être transmise à d'autres bactéries et être à l'origine de résistances croisées. Le risque pour la santé humaine existe par voie de contamination alimentaire ou par contact direct avec des animaux contaminés. La nouvelle réglementation européenne vise précisément à exclure les bactéries résistantes de l'alimentation humaine et impose que les denrées alimentaires importées respectent les normes de l'UE, notamment l'interdiction d'utiliser des antibiotiques pour favoriser la croissance des animaux. En empêchant les bactéries résistantes d'atteindre le consommateur par la chaîne alimentaire, la réglementation protège la santé humaine. Elle s'inscrit ainsi dans une approche « une seule santé », qui relie santé animale, santé humaine et environnement.
+Le document du ministère de l'Agriculture souligne que l'antibiorésistance est un problème commun à l'être humain et à l'animal : la résistance peut se propager dans l'environnement, être transmise à d'autres bactéries et être à l'origine de résistances croisées. Le risque pour la santé humaine existe par voie de contamination alimentaire ou par contact direct avec des animaux contaminés. La nouvelle réglementation européenne vise précisément à exclure les bactéries résistantes de l'alimentation humaine et impose que les denrées alimentaires importées respectent les normes de l'UE, notamment l'interdiction d'utiliser des antibiotiques pour favoriser la croissance des animaux. Ces mesures peuvent réduire le risque de contamination du consommateur sans l'éliminer. La réglementation s'inscrit ainsi dans une approche « une seule santé », qui relie santé animale, santé humaine et environnement.
 
 **III. Elle préserve les antibiotiques critiques pour la médecine humaine**
 
-Le document de l'ANSES rappelle que certains antibiotiques, dits critiques, sont particulièrement importants en médecine humaine : ils constituent une alternative, parfois la seule, aux antibiotiques auxquels les bactéries sont devenues résistantes. La nouvelle législation confie à la Commission européenne le pouvoir de sélectionner les antimicrobiens qui devront être réservés aux traitements humains. En réservant ces molécules à la médecine humaine et en limitant leur usage vétérinaire, la réglementation préserve leur efficacité pour le traitement des infections humaines. Les résultats du plan Écoantibio confirment l'efficacité de cette approche : l'exposition aux antibiotiques d'importance critique a diminué de 86,0 % pour les fluoroquinolones et de 94,1 % pour les céphalosporines de dernières générations par rapport à 2013.
+Le document de l'ANSES rappelle que certains antibiotiques, dits critiques, sont particulièrement importants en médecine humaine : ils constituent une alternative, parfois la seule, aux antibiotiques auxquels les bactéries sont devenues résistantes. La nouvelle législation confie à la Commission européenne le pouvoir de sélectionner les antimicrobiens qui devront être réservés aux traitements humains. Réserver certaines molécules à l'usage humain limite la sélection, chez l'animal, de bactéries résistantes à ces molécules. Le bilan du plan Écoantibio montre qu'une forte réduction de l'exposition des animaux aux antibiotiques critiques est possible. Cette exposition a diminué de 86,0 % pour les fluoroquinolones et de 94,1 % pour les céphalosporines de dernières générations par rapport à 2013.
 
 **Conclusion**
 
-La nouvelle réglementation sur l'usage des antibiotiques dans les élevages est un levier essentiel contre l'antibiorésistance : elle supprime les usages non thérapeutiques qui favorisent l'émergence de résistances, elle limite la transmission des bactéries résistantes à l'homme par l'alimentation et le contact, et elle préserve les antibiotiques critiques pour la médecine humaine. Les résultats du plan Écoantibio montrent que cette action réglementaire produit des effets mesurables. Elle doit toutefois être complétée par la surveillance, la formation des éleveurs et des prescripteurs, la recherche d'alternatives aux antibiotiques — comme les peptides antimicrobiens tels que RumC1 — et une coordination internationale, car l'antibiorésistance ne connaît pas les frontières.
+La nouvelle réglementation sur l'usage des antibiotiques dans les élevages est un levier essentiel contre l'antibiorésistance : elle interdit notamment l'usage des antibiotiques comme facteurs de croissance et vise à réduire le risque de transmission de bactéries résistantes à l'homme tout en préservant les traitements critiques. Les baisses d'exposition rapportées par l'ANSES en 2020 précèdent l'application de la réglementation européenne, prévue fin 2021 ou début 2022 d'après le document 7. Elles ne mesurent donc ni l'effet de cette réglementation ni l'évolution de la fréquence des résistances. La réglementation doit toutefois être complétée par la surveillance, la formation des éleveurs et des prescripteurs, la recherche d'alternatives aux antibiotiques — comme les peptides antimicrobiens tels que RumC1 — et une coordination internationale, car l'antibiorésistance ne connaît pas les frontières.
 
 ## Bilan
 
 **Méthodes à retenir**
 
 - **Comparer deux procédés** : dresser un tableau critère par critère (milieu, atmosphère, température, coût, vitesse de croissance) et conclure sur les critères imposés (Q1, Q3).
-- **Déterminer une vitesse spécifique de croissance** : en phase exponentielle, $\ln N = \ln N_0 + \mu t$ ; µ est la pente de la partie linéaire de la courbe $\ln N = f(t)$ (Q2).
+- **Déterminer une vitesse spécifique de croissance** : en phase exponentielle, $\ln N = \ln N_0 + \mu t$ ; µ est la pente de la partie rectiligne croissante de la courbe $\ln N = f(t)$ (Q2).
 - **Clonage** : amplification avec des sites de restriction, digestion par la même enzyme, ligation, transformation, sélection par un gène de résistance, criblage par inactivation insertionnelle d'un gène rapporteur (Q4–Q6).
-- **Dosage colorimétrique** : appliquer l'équation aux grandeurs du biuret, vérifier la limite de linéarité, puis convertir une concentration en masse en masse par le volume (Q7–Q8).
-- **Évaluer un rendement** : comparer les masses obtenues dans les mêmes conditions et exprimer le rapport (Q9).
+- **Dosage colorimétrique** : appliquer l'équation aux grandeurs du biuret, vérifier la limite de linéarité, puis multiplier la concentration en masse par le volume pour obtenir la masse de peptide (Q7–Q8).
+- **Comparer deux productions** : comparer les masses obtenues dans les mêmes conditions et exprimer le rapport (Q9).
 - **Déterminer une CMI** : chercher la plus faible concentration inhibant totalement la croissance visible ; en déduire le spectre d'action à partir de la coloration de Gram (Q11–Q12).
-- **Interpréter un test de cytotoxicité** : comparer la viabilité au seuil de 80 % aux concentrations actives (Q13).
-- **Justifier un protocole** : associer chaque paramètre (enzyme, pH, température, durée) aux conditions physiologiques de l'organe étudié (Q14).
+- **Interpréter un test de cytotoxicité** : comparer la viabilité au seuil de 80 % sur toute la gamme testée (Q13).
+- **Justifier un protocole** : relier l'enzyme, le pH et la température au milieu étudié et expliquer l'intérêt d'une durée commune (Q14).
 - **Question de synthèse** : organiser la réponse en parties argumentées, chaque argument appuyé sur un document précis (Q16).
 
 **Résultats numériques**
 
-$\mu_{\text{expo}} \approx 2{,}0\ \text{h}^{-1}$ pour *E. coli* ; $\rho(\text{RumC1}) \approx 6{,}18\ \text{g}\cdot\text{L}^{-1}$ ; $m \approx 185\ \text{mg}$ ; rapport *E. coli*/*R. gnavus* $\approx 18{,}5$ ; CMI : 6,25 µmol·L⁻¹ (*C. difficile*), 12,5 µmol·L⁻¹ (*E. faecalis*), 25 µmol·L⁻¹ (*S. aureus*), supérieure à 100 µmol·L⁻¹ (*P. aeruginosa*, *S. enterica*).
+$\mu_{\text{expo}} \approx 1{,}6\ \text{h}^{-1}$ pour *E. coli*.
 
-**Pré-requis à revoir**
+$\rho(\text{RumC1}) \approx 6{,}18\ \text{g}\cdot\text{L}^{-1}$ ; $m \approx 185\ \text{mg}$ ; rapport *E. coli*/*R. gnavus* $\approx 18{,}5$.
+
+CMI en µmol·L⁻¹ — 6,25 (*C. difficile*), 12,5 (*E. faecalis*), 25 (*S. aureus*), supérieure à 100 (*P. aeruginosa*, *S. enterica*).
+
+**Prérequis à revoir**
 
 Croissance bactérienne et milieux de culture ; transformation génétique et plasmides ; enzymes de restriction et ligation ; sélection et criblage ; dosage des protéines ; CMI et spectre d'action ; coloration de Gram ; physiologie de la digestion ; antibiorésistance et approche « une seule santé ».
-
-**Limites**
-
-La courbe de croissance (document 1b), le graphique de viabilité (document 5) et le tableau des conditions digestives (document 6a) sont des images non exploitables en texte. Les valeurs qui en dépendent ($\mu_{\text{expo}} \approx 2{,}0\ \text{h}^{-1}$ ; viabilité supérieure à 80 % aux concentrations actives) sont des lectures attendues, à confirmer sur le document original ; la méthode et le raisonnement restent valables.

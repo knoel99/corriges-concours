@@ -1,31 +1,33 @@
-# Bac technologique STD2A — CCDMA 2021 session mars 2021 · Corrigé guidé
+# Bac technologique STD2A — CCDMA du 16 mars 2021 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de spécialité du baccalauréat technologique STD2A, **Conception et création en design et métiers d'art** (CCDMA), session de mars 2021 (4 heures, calculatrice et dictionnaire interdits ; papier dessin 160 g et papier layout 90 g au format A4, copie double ; matériel graphique personnel hors techniques à séchage lent). Le sujet **« Relation et distanciation »** a été donné au moment où la crise sanitaire rendait la distanciation physique quotidienne : le corpus en rend compte sans s'y réduire.
+Épreuve de spécialité du baccalauréat technologique STD2A, **Conception et création en design et métiers d'art** (CCDMA), prévue le 16 mars 2021 (4 heures, calculatrice et dictionnaire interdits ; papier dessin 160 g et papier layout 90 g au format A4, copie double ; matériel graphique personnel hors techniques à séchage lent). Le sujet **« Relation et distanciation »** s'inscrit dans le contexte de la crise sanitaire. Seul le document 3 date de cette période.
 
-**Thèmes et découpage.** Un corpus de trois documents : un article de presse (*Le Monde*, 9 mars 2017) sur les réseaux sociaux et le sentiment d'isolement ; une pièce de design (*Sofa Wallfa*, Jordi Canudas, 2007), paroi-canapé en membrane textile extensible ; une signalétique de distanciation dans l'espace public parisien (Studio 5.5, 2020). Puis une question centrale (« Comment permettre à l'usager de maintenir des relations sociales à distance ? »), cinq incitations créatives, une demande (cheminement créatif, hypothèses divergentes, communication graphique annotée) et quatre critères d'évaluation. Ce sont ces critères qui découpent le travail : **Q1** les enjeux, **Q2** l'incitation et l'axe de recherche, **Q3** les hypothèses divergentes, **Q4** le développement de la solution, **Q5** la communication des intentions.
+**Thèmes et découpage.** Un corpus de trois documents : un article de presse (*Le Monde*, 9 mars 2017) sur les réseaux sociaux et le sentiment d'isolement ; une pièce de design (*Sofa Wallfa*, Jordi Canudas, 2007), paroi-canapé en membrane textile extensible ; une signalétique de distanciation dans l'espace public parisien (Studio 5.5, 2020). Puis une question centrale (« Comment permettre à l'usager de maintenir des relations sociales à distance ? »), cinq incitations créatives, une demande (cheminement créatif, hypothèses divergentes, communication graphique annotée) et quatre critères d'évaluation. **Q1 à Q5 sont des repères propres au corrigé.** Ils présentent les enjeux, le choix d'une incitation et d'un axe, les hypothèses divergentes, l'approfondissement facultatif d'une piste et la mise en page. Les croquis annotés rendent visible la recherche dès les premières hypothèses.
 
-**Notions du programme mobilisées** : les domaines du design (objet, espace, graphique, signalétique) et des métiers d'art (textile, bois, tressage) ; le vocabulaire d'analyse d'un document de design (dénomination, matériau, procédé, usages, contexte) ; la démarche de création (recherche divergente puis convergence) ; les moyens d'expression graphique (plan, élévation, coupe, échelle, cotation, annotations).
+**Notions du programme mobilisées** : les domaines du design (objet, espace, graphique, signalétique) et des métiers d'art (textile, bois, tressage) ; le vocabulaire d'analyse d'un document de design (dénomination, matériau, procédé, usages, contexte) ; la démarche de création (exploration de plusieurs pistes, essais et comparaisons) ; les moyens d'expression graphique (plan, élévation, coupe, échelle, cotation, annotations).
 
-**Difficulté et longueur.** L'épreuve ne récompense ni la copie des documents ni l'invention gratuite : la difficulté principale est de **faire dialoguer le corpus avec un projet personnel** — chaque document doit servir une thèse sur la distance, et la solution doit répondre à la question centrale *mot à mot*. Le second piège est le temps : quatre heures couvrent analyse, cadrage, divergences, développement et planche graphique.
+**Difficulté et longueur.** La difficulté principale est de **faire dialoguer le corpus avec un projet personnel**. Un détail observé dans une photographie peut conduire à plusieurs croquis. En quatre heures, la priorité est de montrer ce qui distingue les réponses et comment chacune entretient le lien à distance.
 
-**Gestion du temps conseillée** : 40 à 45 minutes de lecture et d'analyse du corpus (Q1) ; 25 minutes pour choisir l'incitation et formuler l'axe (Q2) ; 60 minutes pour diverger en trois ou quatre hypothèses (Q3) ; 70 à 80 minutes pour développer la solution retenue (Q4) ; le reste, soit 50 à 60 minutes, pour la planche annotée (Q5) — il ne faut jamais lui sacrifier les quatre premières étapes, mais jamais non plus la bâcler : les critères d'évaluation donnent autant de poids à la communication graphique qu'à l'analyse.
+**Gestion du temps conseillée.** Sur les 240 minutes, consacrer 40 minutes à la lecture et aux premiers croquis (Q1), 25 au choix de l'incitation et de l'axe (Q2), 80 aux hypothèses dessinées et annotées (Q3), 35 à la comparaison ou à l'approfondissement d'une piste (Q4) et 60 à la mise en page, aux dernières annotations et à la vérification du rendu (Q5).
 
-**Questions abordables à ne pas laisser passer** : Q1 et Q2 rapportent vite des points si l'on reste collé aux documents et à la question centrale ; Q3 est accessible dès qu'on comprend que « divergent » signifie *d'écarts de nature, pas de détail*. La vraie sélection se joue sur la qualité du développement (Q4) et la lisibilité de la planche (Q5).
+**Critères d'évaluation.** Les quatre critères cités page 5 portent sur les enjeux, les contextes d'intervention, la divergence des hypothèses et la communication graphique annotée. Un même croquis peut en servir plusieurs en situant une personne, son geste et la réponse d'un autre usager.
 
-**Limite de la source** : dans le sujet extrait en texte, les documents 2 et 3 ne sont présents que par leur légende officielle ; l'analyse s'appuie sur ces légendes, sans rien inventer des images (composition, couleurs, graphismes). La production graphique est décrite précisément dans le texte — sa reproduction dessinée est impossible ici.
+Les schémas de principe ci-dessous sont sans échelle. Sur la copie, les croquis et leurs annotations doivent montrer les gestes des usagers et le fonctionnement envisagé.
 
 ## Q1 — Les enjeux du sujet à la lecture du corpus
 
-**Rappel de cours** : l'analyse d'un corpus en design se fait document par document — nature du document (presse, pièce de design, dispositif graphique), auteur et date, description matérielle, puis apport au sujet — avant une mise en relation. Un « enjeu » n'est pas un thème général (parler « de la distance » ne suffit pas) : c'est un problème précis que le projet devra résoudre, formulé si possible en une phrase.
+**Rappel de cours** : pour repérer les enjeux, on peut examiner chaque document — nature du document (presse, pièce de design, dispositif graphique), auteur et date, description matérielle, puis apport au sujet — avant une mise en relation. Un « enjeu » n'est pas un thème général (parler « de la distance » ne suffit pas) : c'est un problème précis que le projet devra résoudre, formulé si possible en une phrase.
 
 > [!INDICATION]
-> Chercher ce que chaque document affirme à propos de la distance : le premier parle d'une relation qui échoue à distance, le second d'une séparation qui laisse passer le lien, le troisième d'une distance imposée qu'il faut faire accepter.
+> Distinguer ce que le questionnaire mesure, ce que montrent les photographies et ce que précisent les légendes.
 
 > [!INDICATION]
 > Relier les trois apports à la question centrale : que manque-t-il à la relation à distance (corps, présence, code) ? Quels leviers le designer a-t-il pour y répondre (matériau, espace, graphisme) ?
@@ -34,16 +36,16 @@
 
 Les trois documents donnent trois figures de la distance et, ensemble, définissent le problème du sujet.
 
-**Document 1 — la distance sans le corps.** L'article du *Monde* (Luc Vinogradoff, 9 mars 2017) rapporte l'étude de chercheurs de l'université de Pittsburgh : 1787 Américains de 19 à 32 ans, interrogés sur onze réseaux sociaux (Facebook, YouTube, Twitter, Instagram, Snapchat, etc.), mesurés non sur un isolement objectif mais sur l'« isolement social perçu », c'est-à-dire « la perception d'être évité, exclu, détaché, déconnecté ou inconnu des autres ». L'article souligne que la causalité reste ouverte — se sent-on seul parce qu'on passe trop de temps en ligne, ou l'inverse ? — et cite le professeur Brian Primack : les réseaux sociaux « ne sont peut-être pas la solution que les gens espéraient ». Premier enjeu : **la relation sociale ne se réduit pas à l'échange d'informations**. La distance visée par le sujet n'est pas une panne technique : c'est un appauvrissement du lien — la perception d'être coupé — que le design peut travailler.
+**Document 1 — la distance sans le corps.** L'article du *Monde* (Luc Vinogradoff, 9 mars 2017) rapporte l'étude de chercheurs de l'université de Pittsburgh. En 2014, 1 787 Américains de 19 à 32 ans ont été interrogés sur la fréquence et la durée de leur utilisation de onze réseaux sociaux hors temps de bureau. L'« isolement social perçu » désigne ici « la perception d’être évité, exclu, détaché, déconnecté ou inconnu des autres ». Le questionnaire mesure un ressenti. La causalité reste ouverte. Se sent-on seul parce qu'on passe trop de temps en ligne, ou l'inverse ? À propos des réseaux sociaux, Brian Primack, qui a dirigé l'étude, estime que « ce n’est peut-être pas la solution que les gens espéraient ». Pour le projet, je retiens que **la relation sociale ne se réduit pas à l'échange d'informations**. Comment, à distance, sentir qu'une autre personne répond à notre geste ?
 
-**Document 2 — la distance comme matière.** Le *Sofa Wallfa* (contraction de « wall » et « sofa ») du designer catalan Jordi Canudas est une membrane textile extensible de h. 190 × L. 260 × P. 100 cm qui divise l'espace : un mur et un canapé en même temps. Sa légende indique l'essentiel : « le matériau souple permet de sentir ce qui se passe de l'autre côté de la paroi : mouvements, échanges tactiles, sons ». La pièce prouve qu'**une mise à distance matérielle peut devenir une interface de relation** : le mur devient peau. Deuxième enjeu : la distance n'est pas une épaisseur à annuler, c'est un milieu à régler — et le designer dispose pour cela du matériau, de la tension, de la porosité, de l'acoustique.
+**Document 2 — la distance comme matière.** Le *Sofa Wallfa* (contraction de « Wall » et « Sofa ») du designer catalan Jordi Canudas est une membrane textile extensible de h. 190 × L. 260 × P. 100 cm qui divise l'espace : un mur et un canapé en même temps. Sur les photos du modèle noir, le textile se creuse sous le poids des personnes assises de part et d'autre de la paroi. Sur le modèle rouge, trois personnes sont assises côte à côte. La légende mentionne les mouvements, les échanges tactiles et les sons que le matériau souple permet de sentir de l'autre côté de la paroi. **Une mise à distance matérielle peut devenir une interface de relation.** La tension de la membrane permet d'explorer comment une personne peut sentir le mouvement de l'autre à travers la paroi.
 
-**Document 3 — la distance comme code.** La signalétique de distanciation que le Studio 5.5 (collectif de designers) imagine pour la ville de Paris en 2020 répond à une mise à distance réglementaire : marquer les intervalles, orienter les flux, rappeler les gestes. Troisième enjeu : la distanciation impose une **grammaire graphique**, dont l'efficacité dépend de son acceptabilité. Une signalétique qui fait peur ou qui culpabilise échoue ; une signalétique qui invente une forme hospitalière du « bien se tenir à distance » réussit à la fois l'information et l'adhésion.
+**Document 3 — la distance comme code.** Sur la chaussée devant une école parisienne, le Studio 5.5 associe en 2020 des lignes ondulées bleues au message « BIENVENUE AUX ABORDS D’UNE ÉCOLE ». Plus loin, des repères blancs accompagnent l'inscription « 1m ENTRE NOUS ». Le mètre donne une mesure, le mot « nous » inclut les passants dans une même situation. Le troisième enjeu est de **rendre l'écart lisible tout en souhaitant la bienvenue**. Le motif répété au sol peut aider chacun à se placer.
 
-**Synthèse des enjeux.** Le sujet demande de maintenir la relation *à* distance, non de la supprimer : il s'agit de concevoir la distance comme un **médium de relation** — protéger sans isoler, séparer sans couper. Les usagers s'identifient facilement (familles et voisins confinés, personnes âgées, usagers des espaces publics et de travail), de même que les registres de réponse : le **corps** (toucher, voix, regard), le **matériau** (souplesse, porosité, acoustique), l'**espace** (traversées, seuils, distances réglées) et le **code** (graphisme, signalétique, rituels).
+**Synthèse des enjeux.** Le sujet demande de maintenir la relation *à* distance, non de la supprimer : il s'agit de concevoir la distance comme un **médium de relation** — préserver l’intimité sans isoler, séparer sans couper. Plusieurs publics sont envisageables (familles et voisins confinés, personnes âgées, usagers des espaces publics et de travail), et plusieurs registres de réponse peuvent se combiner, dont le **corps** (toucher, voix, regard), le **matériau** (souplesse, porosité, acoustique), l'**espace** (traversées, seuils, distances réglées) et le **code** (graphisme, signalétique, rituels).
 
 > [!METHODE]
-> Un enjeu bien formulé se reconnaît à ce qu'il annonce déjà une famille de solutions : « la relation ne passe pas par la seule information » appelle un objet ; « la distance est un milieu » appelle un matériau ; « la distance imposée doit être acceptée » appelle un graphisme.
+> Passer de l'observation à une question de conception. Par exemple, si le textile se déforme sous le corps, quel geste plus léger pourrait-on rendre perceptible sur l'autre face ?
 
 > [!JURY]
 > Le premier critère d'évaluation affiché par le sujet est d'« identifier les principaux enjeux du sujet proposé » : une lecture qui se contente de résumer les documents, sans les rapporter à la question centrale, ne répond pas à ce critère.
@@ -53,20 +55,20 @@ Les trois documents donnent trois figures de la distance et, ensemble, définiss
 **Rappel de cours** : une incitation créative n'est pas une consigne à recopier mais une porte d'entrée ; la choisir suppose de savoir ce qu'on en fera. L'axe de recherche se formule en une phrase de projet — qui, où, quoi — assez resserrée pour orienter les croquis, assez large pour permettre plusieurs réponses.
 
 > [!INDICATION]
-> Relire les cinq incitations et chercher celle qui transforme la contrainte de distance en objet de design, plutôt que celle qui suppose la distance déjà réglée.
+> Relire les cinq incitations en associant à chacune un usager, une situation et un geste à explorer.
 
 > [!INDICATION]
-> Vérifier le choix contre le corpus : au moins un document doit justifier l'incitation, et la question centrale doit rester entière dans l'axe formulé.
+> Repérer dans le corpus ce qui motive le choix. L'axe permet-il d'imaginer plusieurs manières de maintenir une relation à distance ?
 
 #### Solution
 
 **Incitation retenue : « imaginer des dispositifs de mise à distance qui n'entravent pas le contact ».**
 
-Le choix se justifie par le corpus. C'est la seule des cinq incitations qui porte sur la condition même de la relation à distance : les quatre autres (modalités de communication, rituels d'échange, loisirs, espaces de rencontre et de travail) supposent la distance acquise et cherchent à meubler le temps qu'elle crée. Celle-ci demande de concevoir l'interface même entre distance et contact. Elle dialogue directement avec le *Sofa Wallfa*, qui en est la démonstration matérielle, et elle répond au constat du document 1 : puisque l'échange d'informations ne suffit pas, il faut un dispositif qui rétablisse ce qui manque — le corps, la voix, la présence.
+Je retiens cette incitation pour travailler sur un geste précis. Comme les personnes assises de part et d'autre du *Sofa Wallfa*, deux proches peuvent garder chacun leur espace et sentir la présence de l'autre. Le document 1 m'amène à chercher un signe de réponse perceptible. Dans le document 3, les mots « ENTRE NOUS » suggèrent de rendre l'invitation à échanger visible des deux côtés.
 
 **Axe de recherche : la paroi sensible — une cloison domestique qui transmet le toucher, la voix et la présence.**
 
-Formulé en une phrase : *concevoir, entre deux pièces ou deux logements, une cloison de mise à distance qui serve d'interface de relation, du contact de la main à la conversation*. L'axe se situe au croisement du design d'objet (les interfaces de la cloison), du design d'espace (la cloison elle-même) et des métiers d'art (le textile, le bois, le tressage). Il reste assez ouvert pour nourrir des hypothèses divergentes, assez clos pour aboutir à une solution argumentée dans le temps de l'épreuve.
+Dans un séjour partagé, une grand-mère lit pendant que sa petite-fille dessine. Comment leur permettre de se saluer, puis de partager une histoire, tout en gardant chacune son coin ? L'axe se situe au croisement du design d'objet (les interfaces de la cloison), du design d'espace (la cloison elle-même) et des métiers d'art (le textile, le bois, le tressage). Il reste assez ouvert pour nourrir des hypothèses divergentes, assez précis pour comparer les gestes proposés.
 
 > [!METHODE]
 > Justifier une incitation en trois temps : ce qu'elle a de spécifique parmi les cinq, le document qui la soutient, la réponse qu'elle apporte à la question centrale.
@@ -76,128 +78,187 @@ Formulé en une phrase : *concevoir, entre deux pièces ou deux logements, une c
 
 ## Q3 — Hypothèses divergentes
 
-**Rappel de cours** : la recherche divergente vise la quantité et l'écart, pas la qualité finale. Des hypothèses sont divergentes quand elles varient en **nature** — domaine du design ou du métier d'art, registre d'usage, matériau dominant, échelle — et non en détail. Trois à quatre hypothèses bien opposées valent mieux que six variantes d'un même objet. Chacune se présente nommée, en trois à cinq lignes, avec son domaine et ses matériaux.
+**Rappel de cours** : des hypothèses divergent quand elles proposent des manières différentes de répondre au problème. On peut faire varier le geste, les usagers, le temps de l'échange, le matériau ou l'échelle. Pour chaque piste, un croquis annoté situe le geste et son effet de l'autre côté de la paroi.
 
 > [!INDICATION]
-> Faire varier systématiquement le levier sensoriel d'une hypothèse à l'autre : la main (toucher), la voix (ouïe), la silhouette et la lumière (vue) — ce sont les trois canaux que le corpus a déjà ouverts (tactile et sonore chez Canudas, regard et signe dans la signalétique).
+> Que perçoit l'autre personne lorsque l'on agit sur la cloison ? Chercher plusieurs réponses en changeant de matériau ou de sens sollicité.
 
 > [!INDICATION]
-> Penser aussi à varier le domaine : une hypothèse produit, une d'espace, une de métier d'art suffisent à montrer l'amplitude de la recherche.
+> Comparer un échange simultané et une réponse différée. Quel indice peut rester perceptible après le départ d'une personne ?
 
 #### Solution
 
-Quatre hypothèses, qui explorent des domaines différents et ne partagent que l'axe de recherche.
+Les quatre hypothèses explorent des gestes et des durées d'échange différents.
 
-**Hypothèse 1 — « La poignée à travers le mur » (design produit).** À hauteur de main, une cloison reçoit deux poignées de bois tourné fixées sur une platine traversante : deux personnes se serrent la main d'un mur qu'elles ne franchissent pas. Le geste est ancien — la main donnée à travers une grille ou une portière — l'objet le rend banal et sûr. Matériaux : bois massif, laiton, joint élastomère pour l'étanchéité du passage.
+**Hypothèse 1 — « La poignée à travers le mur » (design produit).** À hauteur de main, deux poignées de bois tourné sont solidaires d'un même axe en laiton qui pivote dans la cloison. Une personne tourne légèrement sa poignée pour saluer l'autre. Celle-ci sent la rotation sous sa paume et ramène la poignée à sa position initiale en réponse.
 
-**Hypothèse 2 — « Le poste de voix » (design d'espace, acoustique).** Un tube acoustique incliné, garni de feutre de laine, traverse la cloison comme les porte-voix des navires : la voix passe, le bruit ambiant reste. Chaque côté reçoit un pavillon de bois cintré à hauteur de visage assis. Une communication sans électricité, mieux isolée qu'un appel téléphonique et plus intime qu'une fenêtre.
+**Hypothèse 2 — « Le poste de voix » (design d'espace, acoustique).** Un tube acoustique traverse la cloison en biais et relie deux pavillons de bois cintré à hauteur du visage des personnes assises. Une bague de feutre de laine entoure le tube à sa fixation. Les deux lectrices peuvent alterner récit et écoute sans électricité. L'essai à voix basse permettra de vérifier si les mots restent compréhensibles avec le bruit du séjour.
 
-**Hypothèse 3 — « Le métier voisin » (métiers d'art, textile).** Un grand tissu est tissé à deux, de part et d'autre d'une ouverture : chaque voisin tire les fils d'une chaîne commune, et l'ouvrage d'une saison devient la paroi que les deux pièces partagent. Le temps du faire remplace la contiguïté : c'est le lien social porté par la technique de métier d'art.
+**Hypothèse 3 — « Le métier voisin » (métiers d'art, textile).** De part et d'autre d'un cadre, deux voisins glissent à tour de rôle un fil de trame coloré alternativement au-dessus et au-dessous des fils tendus d'une chaîne commune. Chacun reprend le motif laissé par l'autre, même en son absence. L'ouvrage d'une saison devient la paroi que les deux pièces partagent.
 
 **Hypothèse 4 — « Le tableau vivant » (design d'objet, détournement).** Un cadre tendu d'une membrane élastique opalescente, héritière du *Wallfa* : les silhouettes se devinent, les mains dessinent des reliefs de l'autre côté, la lumière s'anime. Moins intime que la poignée, plus discret qu'une ouverture, il convient aux pièces de séjour comme aux halls d'accueil.
 
-**Convergence.** Les quatre hypothèses se valent en écart — le signe d'une vraie divergence. On retient la voie qui les **systématise** : une cloison **modulaire** qui juxtapose les interfaces (main, voix, regard) sur un même corps d'ouvrage, au lieu d'un objet unique. C'est l'objet de la question suivante.
+```text
+1  Saluer                    │ cloison
+   main → [bois] ────────────┼──────────── [bois] ← main
+                 axe mobile  │  retour du geste
+
+2  Raconter                  │
+   voix →  ╲                 │                 ╱  → oreille
+            ═════════════════╪═════════════════
+           ╱   pavillon      │ tube    pavillon ╲
+   écoute  ←───────────────────────────────────  récit
+
+3  Tisser à tour de rôle      chaîne tendue
+                             │ │ │ │ │ │
+   trame claire  →         ──┼─│─┼─│─┼─│──   premier passage
+   trame foncée  ←         ──│─┼─│─┼─│─┼──   passage suivant
+                             │ │ │ │ │ │
+
+4  Se signaler               │ tissu au repos
+                             ╰─╮
+   paume en appui  ─────────→  │ ← main qui suit le relief
+                             ╭─╯
+                             │
+```
+
+**Comparaison des pistes.** La poignée permet un salut bref, le tube prolonge l'échange par la voix, le tissage en garde une trace et la membrane rend le geste visible. Pour le rituel de lecture, je rapproche les pistes 2 et 4. Le relief d'une main permet de proposer une histoire et d'attendre une réponse avant de lire à haute voix. La piste 3 inspire un tressage où glisser une illustration.
 
 > [!METHODE]
-> Tester sa divergence en essayant d'annuler une hypothèse par une autre : si la poignée et le poste de voix peuvent se raconter dans la même phrase d'objet, elles sont trop proches. Ici, aucune ne remplace une autre — c'est bon signe.
+> Pour comparer deux croquis, décrire ce que fait chaque usager et ce qui lui indique qu'on lui répond. En quoi les deux situations diffèrent-elles ?
 
 > [!PIEGE]
-> La « variante » n'est pas l'hypothèse : changer la couleur ou la taille d'un même objet n'est pas diverger. De même, des hypothèses qui utilisent toutes les trois le même canal sensoriel (par exemple tout le visuel) tournent en rond.
+> Changer uniquement la couleur d'un objet produit une variante. Deux pistes visuelles peuvent en revanche diverger si l'une permet de suivre un geste en direct et l'autre de découvrir plus tard une trace laissée par un proche.
 
-## Q4 — Développement de la solution retenue
+## Q4 — Approfondissement possible d'une piste
 
-**Rappel de cours** : développer une solution, c'est passer du croquis d'intention à la définition du projet : géométrie et dimensions, matériaux et procédés, implantation et usages, variantes éventuelles. Chaque choix doit rester justifié par l'axe de recherche et par le corpus — c'est là que les références travaillent encore.
+**Rappel de cours** : on peut préciser une piste par ses dimensions, ses matériaux, son implantation et ses usages. Le sujet laisse les réponses ouvertes. Chaque choix doit rester justifié par l'axe de recherche et par le corpus — c'est là que les références travaillent encore.
 
 > [!INDICATION]
 > Chercher d'abord la logique d'ensemble : une seule interface ou plusieurs ? Un objet autonome ou un aménagement ? Puis donner les dimensions et la structure qui rendent la solution plausible.
 
 > [!INDICATION]
-> Affecter à chaque zone du projet le canal sensoriel qu'elle transmet, et vérifier que le corpus reste visible dans les choix (la membrane de Canudas pour le tactile, le tube feutré pour la voix, la logique graphique du Studio 5.5 pour la version d'espace public).
+> Vérifier le rôle de chaque zone du projet. Quel geste, quelle matière ou quel signe observé dans le corpus a orienté sa conception ?
 
 #### Solution
 
-**La solution retenue : « Entre-nous », une cloison d'échange modulaire.**
+**« Entre-nous », une cloison d'échange modulaire.**
 
-Un panneau vertical de **260 cm de long et 220 cm de haut** (dimensions héritées du *Sofa Wallfa*, pour la comparaison d'échelle), de **12 cm d'épaisseur**, monté sur montants de bois massif, se pose au sol sans percer les murs (patins et tendeurs) : il s'installe dans un séjour, un hall d'immeuble, une maison de retraite.
+Le panneau reprend la longueur de **260 cm** du *Sofa Wallfa*. Je choisis une hauteur de **220 cm** pour ménager une bande de lumière au-dessus des échanges, contre 190 cm pour le canapé. Le panneau de **12 cm d'épaisseur** est monté sur des montants de bois massif avec des pieds transversaux sur patins. Pour cette pose sans perçage, la stabilité sous la poussée des mains reste à vérifier.
 
 Trois bandes horizontales superposées organisent la mise à distance :
 
-- **Bande basse (0 à 80 cm) — le socle.** Réservoirs de rangement fermés (jeux, livres, vaisselle) : la cloison porte les objets de l'échange, dont la tasse posée « comme chez l'autre » est déjà un rituel — c'est la reprise discrète de l'incitation « réinventer les rituels sociaux d'échange ». Face visible en frêne naturel huilé.
+- **Bande basse (0 à 80 cm) — le socle.** Des rangements fermés peu profonds accueillent les cartes illustrées qui servent de point de départ aux histoires. Face visible en frêne naturel huilé.
 - **Bande d'échange (80 à 160 cm) — la peau.** Zone des trois interfaces, montée sur châssis démontable :
-  - la **fenêtre tactile** : un battant tendu d'une membrane textile élastique double face ; chaque main appuie, l'autre suit le relief — le geste du *Wallfa* ramené à la taille d'une porte ;
-  - les **postes de voix** : deux pavillons de bois cintré reliés par un tube feutré incliné ; une conversation à voix basse possible de part et d'autre, sans électricité ;
-  - la **claire-voie** : une bande tressée (rotin, papier japonais) ajourée, où l'on se voit en silhouette et où l'on passe les petits objets.
-- **Bande haute (160 à 220 cm) — la lumière.** Panneau translucide dépoli qui laisse passer la lumière du jour et l'ombre mouvante des corps : on sait que l'autre est là.
+  - la **fenêtre tactile** : une membrane textile élastique tendue sur un cadre à hauteur de main. Une paume appuie, l'autre suit le relief, comme sur la paroi du *Wallfa* lors d'un échange tactile.
+  - les **postes de voix** : deux pavillons de bois cintré reliés par un tube incliné dans le plan horizontal, pour se parler de part et d'autre sans électricité. Une bague de feutre entoure le tube à sa fixation.
+  - la **claire-voie** : une bande tressée (rotin, papier japonais) dont les jours permettent d'apercevoir l'autre et de lui passer une carte.
+- **Bande haute (160 à 220 cm) — la lumière.** Le panneau translucide dépoli laisse passer la lumière du jour. À contre-jour, l'ombre d'une personne qui se lève peut signaler sa présence.
 
-**Usages et variantes.** À la maison, la cloison isole un parent fragile tout en lui laissant la famille à portée de main et de voix ; en maison de retraite, elle prolonge une chambre jusqu'aux visites ; dans un hall, une version haute et fine sert de signalétique intérieure qui *indique* la distance et *invite* à l'échange — c'est le lien avec la signalétique du Studio 5.5, moins prescriptive, plus hospitalière. Toutes les interfaces sont démontables : la cloison peut redevenir une bibliothèque murale quand la distance n'est plus nécessaire.
+**Usages et variantes.** La petite-fille glisse son dessin dans le tressage. Sa grand-mère répond par une pression sur la fenêtre tactile, puis improvise une histoire au pavillon. Les ouvertures laissent circuler l'air et les bruits du séjour. La cloison délimite deux espaces d'activité sans assurer d'isolement sanitaire. Dans un hall, des lignes ondulées de part et d'autre du panneau pourraient indiquer où se placer pour écouter. Comme le nom « Entre-nous », ce repère reprend un élément de la signalétique du Studio 5.5.
 
-**Résultat final : « Entre-nous », une cloison de 2,60 × 2,20 m en trois bandes — socle de rangement en frêne huilé, peau d'échange tactile et sonore (fenêtre tactile, postes de voix, claire-voie tressée), bande translucide — un dispositif de mise à distance qui transmet le contact au lieu de l'entraver.**
+**Piste développée — « Entre-nous », une cloison de 2,60 × 2,20 m en trois bandes — socle de rangement en frêne huilé, peau d'échange tactile, sonore et visuel (fenêtre tactile, postes de voix, claire-voie tressée), bande translucide — un dispositif de mise à distance qui transmet le contact au lieu de l'entraver.**
 
 > [!METHODE]
-> Un développement crédible tient par quatre rubriques : géométrie (dimensions, épaisseur, fixations), matière (essences, textiles, translucides), usage (qui, où, quel geste), réversibilité (que devient l'objet quand le besoin disparaît). Même à quatre heures, les quatre rubriques doivent être effleurées.
+> Choisir les détails utiles au geste étudié. Ici, la hauteur du pavillon dépend de la position de la personne assise. Un essai avec deux sièges aiderait à ajuster cette cote.
 
 > [!JURY]
-> Les critères d'évaluation du sujet demandent des « hypothèses de réponse divergentes apportant des solutions aux problèmes soulevés » : un développement qui décrit un objet sans montrer quel problème il résout — ici le paradoxe *protéger sans isoler* — perd le fil qui le relie à Q1 et Q2.
+> Les critères d'évaluation du sujet demandent des « hypothèses de réponse divergentes apportant des solutions aux problèmes soulevés » : un développement qui décrit un objet sans montrer quel problème il résout — ici le besoin de *garder son espace tout en partageant une histoire* — perd le fil qui le relie à Q1 et Q2.
 
-## Q5 — Communication des intentions : plan annoté
+## Q5 — Communication des intentions par des croquis annotés
 
-**Rappel de cours** : la communication graphique d'un projet de design repose sur des conventions — élévation (vue de face cotée), coupe (structure et assemblages), échelle régulière, personnage d'échelle — et sur des **annotations écrites** qui expliquent le *pourquoi* de chaque choix, reliées au dessin par des repères. La planche se compose : une lecture principale, des vues d'explication, une scène d'usage, une hiérarchie de valeurs.
+**Rappel de cours** : la communication graphique d'un projet de design repose sur des conventions — élévation (vue de face cotée), coupe (structure et assemblages), échelle régulière, personnage d'échelle — et sur des **annotations écrites** qui expliquent le *pourquoi* de chaque choix, reliées au dessin par des repères. On peut hiérarchiser les vues en réservant le trait le plus contrasté à la vue principale.
 
 > [!INDICATION]
 > Organiser la planche en trois temps de lecture : le dessin coté qui définit (élévation), le dessin qui explique (coupe de la zone d'échange), le dessin qui montre (scènes d'usage). Réserver une couleur d'accent aux interfaces pour guider l'œil.
 
 > [!INDICATION]
-> Écrire les annotations comme des consignes de matière et de geste (« la voix passe, le bruit reste »), jamais comme des opinions (« joli », « pratique »). Chaque repère du dessin doit renvoyer à une ligne d'écriture.
+> Relier une matière à un geste observable, par exemple « tendre le textile pour sentir la pression de la paume ». Chaque repère du dessin doit renvoyer à une annotation.
 
 #### Solution
 
-La communication tient sur une planche A3 (papier layout 90 g), complétée d'un croquis de détail sur papier dessin 160 g. Composition de la planche :
+Les croquis des quatre hypothèses figurent sur le papier dessin A4 de 160 g fourni. Pour présenter « Entre-nous », j'assemble deux feuilles A4 de papier layout 90 g par leur grand côté. La planche ouverte mesure 42 × 29,7 cm (A3 paysage). La documentation du sujet reste intacte. Je replie la planche au format A4 et glisse toute la production dans la copie double d'examen.
 
-- **À gauche, l'élévation principale au trait** (échelle 1:20, mine graphite puis rehaussement au feutre fin noir) : la cloison de face, ses trois bandes cotées, un personnage de chaque côté pour les hauteurs d'usage (fenêtre tactile à 1,10 m, pavillons de voix à 1,35 m assis).
-- **Au centre, la coupe horizontale de la zone d'échange** (1:5) : châssis démontable, membrane tendue double face, tube acoustique incliné avec son garnissage de feutre, platine traversante de la poignée. Chaque élément de coupe porte un repère (A à H) renvoyant à l'annotation écrite.
+- **À gauche, l'élévation principale au trait** (échelle 1:20, mine graphite puis rehaussement au feutre fin noir). Sur la feuille, la cloison mesure 13 × 11 cm. Les trois bandes mesurent, de bas en haut, 4 cm, 4 cm et 3 cm. Le centre de la fenêtre tactile se situe à 1,10 m du sol et l'axe des pavillons à 1,35 m, hauteur à essayer en position assise.
+- **Au centre, une coupe horizontale de détail du poste de voix** (1:5). Seul le raccord des pavillons au tube et au châssis est agrandi. Les 12 cm d'épaisseur de la cloison occupent 2,4 cm sur la feuille, perpendiculairement aux faces. Les repères A à H se répartissent entre l'élévation et la coupe.
 - **À droite, l'usager en situation** : deux scènes d'usage croquées (grand-mère et petite-fille à la fenêtre tactile ; conversation aux pavillons), en deux tons — gris chaud et une couleur d'accent (rouge vermillon) réservée aux interfaces, pour qu'elles se lisent immédiatement.
 - **En bandeau bas, les annotations** au feutre fin, reliées aux repères par des traits, et le nom du projet en capitales.
 
-Annotations écrites (relevé intégral, à reporter sur la planche) :
+```text
+ENTRE-NOUS   —   Élévation
+       ←─────────────────── 260 cm ────────────────────→
+220 cm ┌───────────────────────────────────────────────┐
+       │              F   lumière diffuse              │
+160 cm ├───────────────┬───────────────┬───────────────┤ ← H
+135 cm │   ╭───────╮   │   C  ( O )    │  D  ╳ ╳ ╳ ╳   │
+110 cm │   │   A   │   │     voix      │  carte → ╳ ╳  │
+       │   ╰───────╯   │               │    ╳ ╳ ╳ ╳    │
+ 80 cm ├───────────────┴───────────────┴───────────────┤
+       │           E   rangement des cartes            │
+  0 cm ┴───────────────────────────────────────────────┴ ← G
+
+Coupe horizontale locale à 135 cm du sol
+                          ╱            ╱
+               C         ╱    H       ╱       C
+               ╲────────▒────────────▒────────╱
+ récit     →        B   tube acoustique          →   écoute
+ réponse   ←        passage de la voix           ←   parole
+               ╱───────▒────────────▒─────────╲
+                      ╱            ╱
+                 ▒  feutre autour du tube
+
+Deux moments de la lecture
+
+   petite-fille   grand-mère      petite-fille   grand-mère
+               A                              B
+               │                              │
+      O       ╭╯       O               O  ╲───┼───╱  O
+     ╱┼──────→│←───────┼╲             │├╲ ╱───┼───╲ ╱┤│
+      │       ╰╮       │              ├┴──┐   │   ┌──┴┤
+     ╱ ╲       │      ╱ ╲             │   └   │   ┘   │
+   sentir   ←    appuyer             écouter  ←   raconter
+```
+
+**Annotations reliées aux repères**
 
 ```text
 A — Membrane élastique double face, tension réglable par laçage :
     suivre le relief de la main d'en face.
-B — Tube acoustique ø 40 mm, garni de feutre de laine 10 mm :
-    la voix passe, le bruit reste.
-C — Pavillon bois cintré, hauteur d'écoute assise :
-    conversation à voix basse, sans électricité.
-D — Claire-voie tressée (rotin) : regard en silhouette, passage d'objets.
-E — Socle frêne huilé : rangement des objets de l'échange.
+B — Tube acoustique de 40 mm de diamètre intérieur, entouré
+    de 10 mm de feutre à la fixation. Tester la clarté des mots.
+C — Pavillon en bois cintré à hauteur du visage en position assise.
+    Parler ou écouter à tour de rôle, sans électricité.
+D — Claire-voie en rotin et papier. Glisser une carte dans un jour.
+E — Socle en frêne huilé. Garder les cartes à portée de main.
 F — Translucide dépoli : présence devinée, lumière partagée.
-G — Montants frêne massif sur patins : pose sans perçage, réversible.
+G — Montants en frêne, pieds sur patins. Pose sans perçage.
 H — Châssis démontable : chaque interface se remplace ou se retire.
 ```
 
 **Mise en valeur du résultat** : le nom « Entre-nous » figure en capitales au bandeau ; la coupe centrale porte un cartouche (échelle, matériaux, cotes principales) ; l'élévation de gauche, la plus contrastée, guide la première lecture. La planche se parcourt du dessin (gauche) vers l'usage (droite), les annotations faisant le lien entre la matière et le geste.
 
 > [!METHODE]
-> Une planche se lit à distance : avant de la rendre, la regarder de trois mètres — si l'élévation, la coupe et les scènes ne se distinguent pas, renforcer le contraste, pas la quantité de dessin.
+> Prendre du recul pour vérifier que l'élévation, la coupe et les scènes se distinguent. Revenir à distance de lecture pour contrôler les annotations et les traits de rappel.
 
 > [!PIEGE]
-> L'annotation descriptive (« panneau en bois ») ne suffit pas : le critère d'évaluation demande d'« exploiter des moyens graphiques adaptés et des annotations écrites », c'est-à-dire des lignes qui défendent un choix (matériau, geste, raison). Et un repère sans annotation — ou une annotation sans repère — casse la lecture.
+> Le sujet demande de « communiquer ses intentions en exploitant des moyens graphiques adaptés et des annotations écrites ». À côté du dessin, préciser ce que la matière ou la forme permet à l'usager de faire. Vérifier que chaque repère renvoie à la bonne annotation.
 
 ## Compléments de cours — les notions mobilisées par le sujet
 
-**Les domaines du design et des métiers d'art.** Le sujet appelle à circuler entre le **design produit** (l'objet : poignée, poste de voix), le **design d'espace** (la cloison, sa place dans le logement ou l'espace public), le **design graphique** (la signalétique de distanciation) et les **métiers d'art** (tissage, tournage, bois cintré). Une copie forte montre qu'elle sait nommer le domaine de chaque proposition : c'est ce qui distingue une hypothèse « divergente » d'une simple variante.
+**Les domaines du design et des métiers d'art.** Les hypothèses proposées font dialoguer le **design produit** (l'objet : poignée, poste de voix), le **design d'espace** (la cloison, sa place dans le logement ou l'espace public), le **design graphique** (la signalétique de distanciation) et les **métiers d'art** (tissage, tournage, bois cintré). La divergence se lit dans les différences de fonctionnement ou d'usage. Le poste de voix, par exemple, associe un objet à une disposition des sièges dans l'espace.
 
 **Lire un document de design.** Quatre questions suffisent : *qu'est-ce que c'est ?* (dénomination, auteur, date, dimensions), *comment est-ce fait ?* (matériau, procédé, structure), *à quoi et comment sert-il ?* (usages, gestes, postures), *qu'est-ce qu'il dit du sujet ?* (le terme ou la thèse qu'il apporte à la question centrale). Appliqué au corpus : une paroi-canapé de 2007 apporte au sujet la thèse de la distance-matière ; une signalétique de 2020, la thèse de la distance-code ; un article de 2017, la thèse de la distance sans le corps.
 
-**La distanciation n'est pas l'isolement.** Le vocabulaire du sujet le dit deux fois : « maintenir des relations sociales à distance » suppose les relations (le lien existe déjà, il faut l'entretenir) et une distance (une mesure, un écart à gérer). Les dispositifs de mise à distance qui n'entravent pas le contact jouent sur la **transmission sélective** : laisser passer un canal (la main, la voix, la silhouette) et arrêter les autres (le souffle, le bruit, le visage). C'est exactement la logique du *Sofa Wallfa* — mouvements, échanges tactiles et sons passent, le mur reste — transposée au projet.
+**La distanciation n'est pas l'isolement.** Le vocabulaire du sujet le dit deux fois : « maintenir des relations sociales à distance » suppose les relations (le lien existe déjà, il faut l'entretenir) et une distance (une mesure, un écart à gérer). Le *Sofa Wallfa* sépare deux espaces tout en transmettant des mouvements et des sons. Dans « Entre-nous », la main reste de son côté du textile et l'autre personne en sent la pression. Le tube ouvert laisse aussi passer des bruits ambiants.
 
-**La communication graphique annotée.** Les trois outils de base : l'**élévation** (vue de face, cotée, à l'échelle régulière) qui définit les proportions ; la **coupe** (ou le détail à plus grande échelle) qui explique la structure et les assemblages ; la **scène d'usage** qui montre le geste et l'usager. Les **annotations** relient les trois : chaque repère du dessin renvoie à une ligne qui justifie un choix de matériau, de dimension ou de geste. La hiérarchie de valeurs (trait graphite, feutre noir, une couleur d'accent réservée aux points-clés) fait le reste : une planche lisible à trois mètres est une planche qui communique.
+**La communication graphique annotée.** Les trois outils de base : l'**élévation** (vue de face, cotée, à l'échelle régulière) qui définit les proportions ; la **coupe** (ou le détail à plus grande échelle) qui explique la structure et les assemblages ; la **scène d'usage** qui montre le geste et l'usager. Les **annotations** relient les trois : chaque repère du dessin renvoie à une ligne qui justifie un choix de matériau, de dimension ou de geste. Le contraste entre le gris et le vermillon aide à repérer les zones d'échange.
 
 ## Bilan
 
-**Méthode à retenir** : l'épreuve se gagne en suivant l'ordre des critères d'évaluation, qui sont aussi l'ordre du temps — enjeux (lecture croisée du corpus, chaque document tenu pour une thèse), cadrage (une incitation justifiée par le corpus, un axe en une phrase), divergence (trois ou quatre hypothèses d'écarts de nature), convergence et développement (géométrie, matière, usage, réversibilité), communication (élévation cotée, coupe expliquée, scène d'usage, annotations justificatives).
+**Méthode à retenir.** Les critères d'évaluation permettent de relire la production à chaque étape. Quel enjeu le corpus fait-il apparaître ? Qui utilise le dispositif, où et pour quoi faire ? En quoi les hypothèses diffèrent-elles ? Le dessin et les annotations montrent-ils comment la relation se maintient à distance ?
 
 **Prérequis à revoir** : le vocabulaire des domaines du design et des métiers d'art ; l'analyse d'un document de design (dénomination, matériau, procédé, usages, apport au sujet) ; les notions élémentaires d'acoustique (absorption par le feutre, transmission dans un tube) et le comportement des textiles extensibles (tension, porosité, réglage) ; les conventions du dessin (échelle, cotation, personnage, cartouche, repères d'annotation).
 
-**Questions classiques transposables** : toute question centrale du même type (« Comment permettre à l'usager de … ? ») suivie d'incitations créatives — la démarche enjeux → cadrage → divergence → développement → communication vaut telle quelle pour d'autres corpus (mobilité, alimentation, habitat partagé, espaces de soin). Les réflexes particulièrement réutilisables : la lecture d'un corpus en trois thèses (Q1), la justification d'une incitation par le corpus (Q2), la divergence par canaux sensoriels et par domaines (Q3), la systématisation qui fait converger (Q4), et la planche annotée organisée en définir / expliquer / montrer (Q5).
+**Questions classiques transposables** : toute question centrale du même type (« Comment permettre à l'usager de … ? ») suivie d'incitations créatives — la recherche d'hypothèses divergentes par le croquis annoté peut s'adapter à d'autres corpus (mobilité, alimentation, habitat partagé, espaces de soin). Les réflexes particulièrement réutilisables : la lecture croisée du corpus (Q1), la justification d'une incitation par le corpus (Q2), la divergence par canaux sensoriels et par domaines (Q3), l'approfondissement possible d'une piste (Q4), et la planche annotée organisée en définir / expliquer / montrer (Q5).
 
-**Limites** : les documents 2 et 3 ne sont connus ici que par leur légende officielle (l'image du sujet n'est pas dans la source extraite) ; aucune caractéristique visuelle des œuvres n'a été utilisée au-delà. La planche et le croquis de l'épreuve sont décrits et non dessinés : les dimensions, matériaux et annotations donnés ici forment une proposition complète, mais la qualité graphique — critère d'évaluation explicite — ne peut se juger que sur l'original d'un candidat.
+**Limites du rendu.** Les schémas indiquent les gestes, les cotes et les correspondances entre les vues. La mise en couleur et le tracé à l'échelle sont à réaliser sur les supports fournis.

@@ -4,13 +4,11 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
-## Présentation du sujet
-
-L'épreuve de grammaire et compréhension (50 points, 1 h 10) porte sur « Le Lion et le Moucheron », fable 9 du livre II des *Fables* de Jean de La Fontaine (1668). Le texte versifié, suivi de son glossaire, est complété par une illustration d'Auguste Vimar (1897). La partie A (questions 1 à 7, 32 points) travaille la compréhension et l'interprétation : identification des voix, suivi du combat, étude des désignations du lion, retournement final, valeur morale et lecture de l'image. La partie B (questions 8 à 11, 18 points) teste les compétences linguistiques : fonctions et manipulations syntaxiques, transformation en phrase complexe, formation du mot par préfixation, et accord complet au pluriel d'un passage (10 points, la question la plus lourde du barème). Le sujet est accessible : la fable est courte, très dialoguée et narrative ; les points se gagnent en citant précisément les vers et en justifiant chaque réponse. La question 11 exige une relecture rigoureuse de tous les accords.
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Compréhension et compétences d'interprétation (32 points)
 
-### Q1
+### Q1 — Vers 1 à 8
 
 **a) Qui parle au vers 1 ? À qui s'adresse-t-il ? (1 point)**
 
@@ -22,9 +20,9 @@ Au vers 1, c'est le **Lion** qui parle (« Va-t'en, chétif insecte, excrément 
 
 #### Solution
 
-Ce propos insultant déclenche la **guerre** : « L'autre lui déclara la guerre » (vers 4). Le Moucheron s'offense d'une telle injure, et surtout de la supériorité revendiquée par le Lion : il conteste le « titre de Roi » (vers 5), qu'il n'accepte pas comme un titre de noblesse, et prouve par le bœuf, « plus puissant » que le Lion et pourtant mené « à sa fantaisie » (vers 7-8), que la force n'est pas un privilège du roi des animaux. L'insolence du propos appelle une revanche.
+Le Moucheron **déclare la guerre au Lion**, comme le montre le vers 4 (« L'autre lui déclara la guerre »). Il s'offense d'une telle injure et refuse de se laisser intimider par le « titre de Roi » du Lion (vers 5-6). Il se vante même de mener à sa guise un animal plus fort que le Lion, le bœuf (vers 7-8).
 
-### Q2
+### Q2 — Vers 9 à 29
 
 **a) Quel animal domine le combat ? Justifiez votre réponse en relevant trois expressions dans ce passage. (2 points)**
 
@@ -32,7 +30,7 @@ Ce propos insultant déclenche la **guerre** : « L'autre lui déclara la guerre
 
 C'est le **Moucheron** qui domine le combat. Trois expressions du passage le montrent :
 
-- « **lui-même il sonna la charge**, Fut le Trompette et le Héros » (vers 10-11) : il conduit les opérations ;
+- « **lui-même il sonna la charge**, / Fut le Trompette et le Héros » (vers 10-11) : il conduit les opérations ;
 - « Un avorton de Mouche **en cent lieux le harcelle** » (vers 19) : il frappe partout sans être atteint ;
 - « **L'invisible ennemi triomphe, et rit de voir** » (vers 23) : il triomphe et se moque de son adversaire impuissant.
 
@@ -40,9 +38,9 @@ C'est le **Moucheron** qui domine le combat. Trois expressions du passage le mon
 
 #### Solution
 
-Le moucheron pratique une tactique de **guérilla** : d'abord « il se met au large » (vers 12) pour esquiver, « puis prend son temps » avant de « fond[re] sur le cou / Du Lion » (vers 13-14). Ensuite il harcèle l'adversaire de coups brefs et dispersés — « Tantôt pique l'échine, et tantôt le museau, / Tantôt entre au fond du naseau » (vers 20-21) — sans jamais rester à portée de griffes.
+Le moucheron pratique une tactique de **guérilla** : d'abord « il se met au large » (vers 12) pour esquiver, puis « prend son temps » et « fond sur le cou / Du Lion » (vers 13-14). Ensuite il harcèle l'adversaire de coups brefs et dispersés — « Tantôt pique l'échine, et tantôt le museau, / Tantôt entre au fond du naseau » (vers 20-21) — sans jamais rester à portée de griffes.
 
-Le résultat est complet : le Lion, incapable d'atteindre l'insecte, « se déchire lui-même », « Bat l'air » et s'épuise — sa fureur « Le fatigue, l'abat : le voilà sur les dents » (vers 26-29). Le puissant est vaincu sans avoir été touché ; le moucheron peut « sonn[er] la victoire » (vers 31).
+Le résultat est complet : le Lion, incapable d'atteindre l'insecte, « se déchire lui-même », « Bat l'air » et s'épuise — sa fureur « Le fatigue, l'abat : le voilà sur les dents » (vers 26-29). Piqué à plusieurs reprises, le Lion est vaincu sans avoir pu toucher le Moucheron.
 
 **c) Comment le fabuliste met-il en évidence le mouvement et l'agitation du combat ? Pour justifier votre réponse, vous vous appuierez notamment sur les verbes, les adverbes et le rythme des vers. (4 points)**
 
@@ -50,9 +48,9 @@ Le résultat est complet : le Lion, incapable d'atteindre l'insecte, « se déch
 
 Le fabuliste donne au combat une agitation fiévreuse par trois moyens principaux :
 
-- **Les verbes**, nombreux et au présent de narration, qui se succèdent sans transition : « écume », « étincelle », « rugit », « se cache », « tremble » (vers 15-16), puis côté moucheron « pique », « harcèle » (vers 19-20). Cette accumulation d'actions brèves mime les coups et les réactions du duel.
-- **Les adverbes et les compléments de lieu dispersés**, qui font sentir l'imprévisibilité des attaques : « en cent lieux », « Tantôt… tantôt… tantôt » (vers 19-21). L'anaphore de « tantôt » donne le tempo d'un assaillant qui frappe de tous les côtés.
-- **Le rythme des vers** : l'enchaînement rapide des propositions (« Il rugit ; on se cache, on tremble à l'environ »), les enjambements (« fond / sur le cou ») et les verbes d'action placés en tête de vers créent un mouvement précipité, que soulignent les allitérations en [k] et [t] (« se cache, on tremble »).
+- **Les verbes**, nombreux et au présent de narration, qui se succèdent sans transition : « écume », « étincelle », « rugit », « se cache », « tremble » (vers 15-16), puis côté moucheron « harcelle », « pique » (vers 19-20). Cette accumulation d'actions brèves mime les coups et les réactions du duel.
+- **Les adverbes et les compléments de lieu** font sentir l'imprévisibilité des attaques. Le Moucheron frappe « en cent lieux » (vers 19) et la répétition de « tantôt » à trois reprises (vers 20-21) souligne ses brusques changements de cible.
+- **Le rythme des vers** se précipite avec l'enchaînement des propositions brèves (« Il rugit ; on se cache, on tremble à l'environ », vers 16). L'enjambement « fond sur le cou / Du Lion » (vers 13-14) prolonge l'élan du Moucheron d'un vers à l'autre.
 
 L'ensemble transforme un duel inégal en scène très cinétique, où le lecteur voit autant qu'il lit.
 
@@ -64,7 +62,7 @@ L'ensemble transforme un duel inégal en scène très cinétique, où le lecteur
 
 Dans ces vers, le lion est désigné par trois groupes nominaux : « **Le quadrupède** » (vers 15), « **la bête irritée** » (vers 24) et « **Le malheureux Lion** » (vers 26).
 
-L'effet produit est une **dévalorisation** : le « Roi » des premiers vers est réduit à une espèce zoologique neutre (« quadrupède »), puis à l'animal entièrement dominé par sa fureur (« la bête irritée »), avant que le nom même de « Lion » ne soit accompagné du qualificatif pitoyable « malheureux ». Cette gradation rapproche le roi des animaux d'une simple bête en proie à la rage, et contraste avec les désignations du moucheron (« Trompette et le Héros », « invisible ennemi »), qui l'anoblit au contraire. Le perdant est animalisé, le vainqueur héroïsé : la hiérarchie du début est renversée jusque dans le lexique.
+L'effet produit est une **dévalorisation** : le « Roi » des premiers vers est réduit à un animal à quatre pattes (« quadrupède »), puis à l'animal entièrement dominé par sa fureur (« la bête irritée »), avant que le nom même de « Lion » ne soit accompagné du qualificatif pitoyable « malheureux ». Cette gradation rapproche le roi des animaux d'une simple bête en proie à la rage. À l'inverse, le Moucheron reçoit le titre de « Héros » (vers 11). Le perdant est animalisé, le vainqueur héroïsé : la hiérarchie du début est renversée jusque dans le lexique.
 
 ### Q4
 
@@ -72,7 +70,7 @@ L'effet produit est une **dévalorisation** : le « Roi » des premiers vers est
 
 #### Solution
 
-Le retournement est brutal : à peine vainqueur, le moucheron périt. « Comme il sonna la charge, il sonne la victoire, / Va partout l'annoncer » (vers 31-32) — et c'est en chemin, transporté par sa gloire, qu'il « rencontre en chemin / L'embuscade d'une araignée ; / Il y rencontre aussi sa fin » (vers 32-34). Le triomphateur d'hier devient une proie sans gloire : la victoire éclatante est suivie d'une mort presque immédiate, provoquée par sa propre étourderie.
+Le retournement est brutal : à peine vainqueur, le moucheron périt. « Comme il sonna la charge, il sonne la victoire, / Va partout l'annoncer » (vers 31-32) — mais il « rencontre en chemin / L'embuscade d'une araignée ; / Il y rencontre aussi sa fin » (vers 32-34). Le vainqueur du Lion devient à son tour une proie.
 
 ### Q5
 
@@ -82,10 +80,10 @@ Le retournement est brutal : à peine vainqueur, le moucheron périt. « Comme i
 
 Le Lion et le Moucheron font tour à tour preuve du même défaut : **l'orgueil**, cette confiance exagérée en soi qui rend méprisant puis imprudent.
 
-- **L'orgueil du Lion**, au début : il commence par humilier son interlocuteur (« chétif insecte, excrément de la terre », vers 1), car il s'estime, en « Roi », au-dessus des autres. Cette morgue le rend ridicule : le bien plus faible, il se laisse harceler, s'emporte et s'épuise en fureurs inutiles (vers 15-29) au lieu de garder son calme.
-- **L'orgueil du Moucheron**, à la fin : sa victoire le grise. Il n'a pas fini de triompher qu'il « sonne la victoire » et « Va partout l'annoncer » (vers 31-32) : il cherche à étaler sa gloire au lieu de rester prudent. C'est précisément cette désinvolture qui l'égare « en chemin » et le livre à l'araignée (vers 33-34).
+- **L'orgueil du Lion**, au début : il commence par humilier son interlocuteur (« chétif insecte, excrément de la terre », vers 1), car il s'estime, en « Roi », au-dessus des autres. Cette morgue le rend ridicule : il se laisse harceler par bien plus faible que lui, s'emporte et s'épuise en fureurs inutiles (vers 15-29) au lieu de garder son calme.
+- **L'orgueil du Moucheron**, à la fin : sa victoire le grise. Il n'a pas fini de triompher qu'il « sonne la victoire » et « Va partout l'annoncer » (vers 31-32) : il cherche à étaler sa gloire au lieu de rester prudent. Tout à sa gloire, il tombe « en chemin » dans le piège de l'araignée (vers 32-34).
 
-Les deux protagonistes sont donc punis du même travers à des moments opposés : l'orgueil du Lion est immédiatement humilié, celui du Moucheron est suivi d'un châtiment posthume. Le défaut est ainsi montré universel, digne d'une morale.
+Le même défaut coûte donc au Lion son prestige et au Moucheron la vie.
 
 ### Q6
 
@@ -97,9 +95,9 @@ Le fabuliste annonce « deux » enseignements.
 
 **Premier enseignement** : « qu'entre nos ennemis / Les plus à craindre sont souvent les plus petits » (vers 36-37). Il ne faut pas juger un adversaire à sa taille : le faible peut vaincre le fort par son adresse et sa mobilité, comme le moucheron a vaincu le lion. C'est la condamnation du mépris affiché au vers 1.
 
-**Deuxième enseignement** : « qu'aux grands périls tel a pu se soustraire, / Qui périt pour la moindre affaire » (vers 38-39). Celui qui a survécu aux grandes épreuves peut succomber à une bagatelle, parce qu'il baisse sa garde : le moucheron a affronté un lion et meurt d'une araignée. La prudence doit être constante, surtout au moment précis où l'on se croit tiré d'affaire.
+**Deuxième enseignement** : « qu'aux grands périls tel a pu se soustraire, / Qui périt pour la moindre affaire » (vers 38-39). Celui qui a survécu aux grandes épreuves peut succomber à une bagatelle, parce qu'il baisse sa garde : le moucheron a affronté un lion et périt dans le piège d'une araignée. La prudence doit être constante, surtout au moment précis où l'on se croit tiré d'affaire.
 
-Les deux morales se complètent : la première invite à ne pas mépriser les petits, la seconde à ne pas se croire jamais à l'abri.
+Les deux morales se complètent : la première invite à ne pas mépriser les petits, la seconde à ne jamais se croire à l'abri.
 
 ### Q7
 
@@ -107,13 +105,13 @@ Les deux morales se complètent : la première invite à ne pas mépriser les pe
 
 #### Solution
 
-L'illustration d'Auguste Vimar rend visible le déséquilibre du combat. Le lion, occupant tout l'espace de l'image, est montré en pleine fureur : corps dressé, gueule ouverte, griffes déployées, crinière hérissée, il s'agite de tous les côtés — exactement le « quadrupède [qui] écume » et « rugit » des vers 15 à 16. Le moucheron, au contraire, n'est qu'un point minuscule esquissé autour de sa tête : l'œil ne l'aperçoit qu'à force d'attention, ce qui rend sensible l'« invisible ennemi » du vers 23. Le contraste des tailles et l'agitation du grand animal — qui ne frappe que du vide — font comprendre que toute cette fureur est vaine : l'illustrateur montre un géant battant l'air face à un adversaire intouchable.
+L'illustration d'Auguste Vimar rend visible le déséquilibre du combat. Le lion domine la partie droite du dessin. En équilibre sur une seule patte arrière, le dos courbé et la tête baissée, il lève une patte avant, griffes sorties, et saisit sa propre queue de l'autre. Cette posture contorsionnée rend sa fureur à la fois spectaculaire et comique. Le moucheron, minuscule sous le museau du lion, reste hors d'atteinte. Le contraste des tailles souligne l'impuissance du grand animal qui « Bat l'air » (vers 28).
 
 **b) Comment s'y prend l'illustration pour laisser entrevoir la fin de la fable ? (2 points)**
 
 #### Solution
 
-L'illustrateur glisse dans le décor un élément que le texte ne révèle qu'aux vers 33-34 : la **toile d'araignée** tendue non loin du lion. Ce détail discret, presque invisible au premier regard comme l'insecte lui-même, annonce au lecteur attentif l'embuscade qui attend le moucheron : le décor contient déjà la fin de l'histoire.
+Au premier plan, à gauche, une **araignée** attend au centre de sa **toile** tendue entre des brindilles. Le moucheron se trouve entre le lion et la toile. Le lecteur voit donc déjà le piège qui causera la mort du vainqueur, « L'embuscade d'une araignée » (vers 33).
 
 ## Compétences linguistiques et grammaticales (18 points)
 
@@ -140,11 +138,8 @@ Le pronom « lui », placé avant le verbe à la forme simple, renvoie au Lion, 
 
 #### Solution
 
-Plusieurs manipulations possibles, dont deux suffisent :
-
-- **La question posée au verbe** : « L'autre déclare quoi ? » → « la guerre » : le complément répond à la question « qui/quoi ? », propre au COD ;
-- **La pronominalisation** : « L'autre **la** déclara » — « la guerre » se remplace par le pronom COD « la » (et non « lui », réservé au COI) ;
-- On peut aussi citer **la transformation à la voix passive** : « La guerre fut déclarée au Lion » — seul un COD peut devenir sujet d'une phrase passive.
+- Par **pronominalisation**, j'obtiens « L'autre **la** lui déclara ». Le pronom COD « la » remplace « la guerre ».
+- À la **voix passive**, j'obtiens « **La guerre** lui fut déclarée par l'autre ». Le groupe « la guerre » devient sujet du verbe au passif, ce qui confirme sa fonction de COD à l'actif.
 
 ### Q9
 
@@ -154,7 +149,7 @@ Plusieurs manipulations possibles, dont deux suffisent :
 
 Par exemple : « **Quand il rugit, on se cache.** »
 
-Les deux indépendantes sont liées par le subordonnant « quand » : « quand il rugit » est une proposition subordonnée circonstancielle de temps, dont « on se cache » est la principale. D'autres liens sont acceptables (« Il rugit si fort que l'on se cache », « On se cache lorsqu'il rugit »), pourvu qu'une subordonnée apparaisse.
+La proposition « quand il rugit » est une subordonnée circonstancielle de temps introduite par « quand ». La principale est « on se cache ». D'autres liens sont acceptables (« Il rugit si fort que l'on se cache », « On se cache lorsqu'il rugit »), pourvu qu'une subordonnée apparaisse.
 
 ### Q10
 
@@ -162,18 +157,17 @@ Les deux indépendantes sont liées par le subordonnant « quand » : « quand i
 
 #### Solution
 
-Le mot « **invisible** » est composé :
+Le mot « **invisible** » se décompose en trois éléments.
 
-- du **préfixe privatif « in- »**, qui exprime la négation (« ne… pas ») ;
-- du **radical « visible »**, adjectif dérivé du verbe « voir ».
-
-C'est une formation par **dérivation préfixale** : préfixe + radical.
+- Le **préfixe « in- »** exprime la négation.
+- Le **radical « vis- »** renvoie à l'action de voir.
+- Le **suffixe « -ible »** exprime la possibilité.
 
 **b) Donnez sa définition en vous appuyant sur la signification des éléments qui le composent. (0,5 point)**
 
 #### Solution
 
-« Invisible » signifie donc : **qu'on ne peut pas voir**, que l'œil ne peut pas apercevoir. Le moucheron est « invisible » parce qu'il est trop petit pour être suivi des yeux — ce qui explique l'impuissance du lion.
+« Visible » signifie « qu'on peut voir ». Avec le préfixe négatif « in- », « invisible » signifie donc **qu'on ne peut pas voir**. Le moucheron est « invisible » parce qu'il est trop petit pour être suivi des yeux — ce qui explique l'impuissance du lion.
 
 ### Q11
 
@@ -181,13 +175,9 @@ C'est une formation par **dérivation préfixale** : préfixe + radical.
 
 #### Solution
 
-« **Les malheureux Lions se déchirent eux-mêmes,**
-**Font résonner leurs queues à l'entour de leurs flancs,**
-**Battent l'air ; et leur fureur extrême**
-**Les fatigue, les abat.** »
+« **Les malheureux Lions se déchirent eux-mêmes,**  
+**Font résonner leur queue à l'entour de leurs flancs,**  
+**Battent l'air […] ; et leur fureur extrême**  
+**Les fatigue, les abat** »
 
-Les accords à effectuer : verbes au pluriel (« se déchirent », « font », « battent ») ; pronom réfléchi pluriel « eux-mêmes » ; possessifs pluriels (« leurs queues », « leurs flancs », « leur fureur » — « fureur » reste au singulier car chaque groupe a une fureur) ; pronoms COD « les » et adjectif « malheureux » déjà au pluriel dans l'amorce.
-
-## Bilan
-
-Ce sujet récompense trois habitudes. **Toujours citer** : chaque réponse de compréhension gagne ses points par une expression relevée avec son numéro de vers, pas par une paraphrase. **Lire la fable comme un récit construit** : La Fontaine organise le renversement des rôles jusque dans le lexique (« Roi » contre « quadrupède », « Héros » contre « avorton »), et la question 3 comme la question 5 ne se traitent bien qu'en suivant cette gradation. **Manipuler la langue** plutôt que deviner : pour les fonctions (question 8), les transformations (questions 9 et 11) et la dérivation (question 10), la méthode remplace l'intuition. La question 11, la plus lourde (10 points), est une question d'exactitude plus que de réflexion : relire tous les accords une fois la réécriture faite — verbes, possessifs, pronoms — est le meilleur investissement en temps de l'épreuve.
+Les Lions sont plusieurs, mais chacun n'a qu'une queue. Le sujet de « fatigue » et « abat » est « leur fureur extrême », au singulier. Les deux pronoms « les » sont COD et renvoient aux Lions.

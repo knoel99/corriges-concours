@@ -4,48 +4,50 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de **dictée aménagée** du diplôme national du brevet, série générale, session 2023 (code 23-GENFRDAME1, durée **20 minutes**, **10 points**, dictionnaire et calculatrice interdits). Le candidat répond directement sur le sujet, qui sera agrafé à l'intérieur de la copie.
+Épreuve de **dictée aménagée** du diplôme national du brevet, série générale, session 2023 (code 23GENFRDAME1, durée **20 minutes**, **10 points**, dictionnaire et calculatrice interdits). Le candidat répond directement sur le sujet, qui sera agrafé à l'intérieur de la copie.
 
 Le support est un extrait de George Sand, *Histoire de ma vie* (1855), récit autobiographique : un souvenir d'enfance où le jeu avec la cousine sous les plis du rideau transforme l'appartement en « sombre paysage », jusqu'au retour au réel quand la mère vient chercher l'enfant pour le dîner. Le texte alterne imparfait et passé simple, avec des subordonnées relatives et des groupes prépositionnels — autant de contextes qui servent de pièges grammaticaux.
 
-**Consigne et découpage** : dix lacunes, chacune surmontée d'une proposition de **trois graphies** ; il faut choisir le mot correct en écoutant le texte lu par le professeur. Ce ne sont pas dix dictées séparées mais dix questions d'orthographe grammaticale, chacune centrée sur une règle précise du programme de troisième :
+**Consigne et découpage** — Chaque lacune est surmontée de **trois graphies**. Il faut choisir le mot correct en écoutant le texte lu par le professeur. Les dix questions portent sur l'orthographe grammaticale et lexicale.
 
-- **homophones grammaticaux** : où/ou (Q1), s'était/c'était (Q2), ses/ces (Q7), vint/vingt (Q6) ;
-- **formes verbales** : participe passé ou infinitif (Q3, Q8), présent ou imparfait de l'indicatif (Q5) ;
-- **dérivation et accords** : nom d'action en -ée (Q4), nom en -ment (Q9), nom en -tion (Q10).
+- **Homophones** — où/ou (Q1), s'était/c'était (Q2), ses/ces (Q7), vint/vingt (Q6).
+- **Formes verbales** — participe passé après « avait » (Q3), accord du verbe à l'imparfait (Q5), infinitif après « pour » (Q8).
+- **Noms** — nom en -ée (Q4), nom en -ment (Q9), nom en -tion (Q10).
 
-**Difficulté et gestion du temps** : 20 minutes pour dix mots, soit environ une minute par lacune, en gardant au moins trois minutes de relecture finale. Aucune question n'est difficile en soi, mais chaque proposition fautive est choisie pour ressembler de près à la bonne graphie : c'est la **relecture raisonnée** qui fait la note, pas la première intuition. **Questions à ne pas manquer** : Q1, Q2, Q7 et Q8 sont des règles très connues ; Q9 et Q10 (dérivation) sont celles qui tracent le plus de candidats.
+**Difficulté et gestion du temps** — Les 20 minutes comprennent la lecture du professeur. Suivre le texte au fil de la lecture et garder du temps pour relire les dix réponses. En Q9 et Q10, des graphies différentes peuvent se prononcer de la même façon. Il faut donc vérifier les lettres une à une.
 
-**Méthode générale** (identique aux dix questions) : avant de choisir, identifier la **classe grammaticale** attendue (adverbe, nom, verbe conjugué, participe, infinitif, déterminant), puis la **fonction** du mot dans la phrase. Deux des trois propositions tombent presque toujours d'elles-mêmes dès que la classe est trouvée ; la troisième se tranche par la règle d'accord ou de dérivation.
+**Méthode générale** — Avant de choisir, identifier la **classe grammaticale** attendue (adverbe, nom, verbe conjugué, participe, infinitif, déterminant), puis la **fonction** du mot dans la phrase. Si plusieurs propositions sont de même classe, vérifier l'accord, le sens ou l'orthographe du mot.
 
 ## Texte à compléter
 
-Les dix lacunes se suivent dans le même paragraphe de George Sand ; chaque question reprend la phrase complète, montre comment trouver la classe et la fonction du mot manquant, puis justifie la graphie retenue et élimine les deux autres.
+Les questions Q1 à Q10 suivent l'ordre des lacunes. Chaque solution s'appuie sur le passage concerné et explique pourquoi les deux autres graphies ne conviennent pas.
 
 ### Q1
 > [!INDICATION]
-> Regarder ce que suit le mot : « le dîner étant servi, la nuit s'était faite » est une proposition qui a son propre verbe. Chercher à quelle classe appartient un mot qui peut introduire une telle proposition.
+> Lire la phrase en laissant provisoirement de côté « le dîner étant servi », placé entre virgules. Que précise la suite de la phrase ?
 
 > [!INDICATION]
-> L'antécédent est « un jour d'automne » : le mot manquant relie ce nom à la proposition qui le précise. Demander quel mot exprime un moment (« le jour **où** la nuit s'était faite »).
+> L'antécédent est « un jour d'automne ». Quel mot permet de rattacher à ce groupe nominal un événement survenu ce jour-là ?
 
 #### Solution
 
-La proposition « le dîner étant servi, la nuit s'était faite dans la chambre » est une **subordonnée relative** complétant « un jour d'automne » : le mot manquant est le relatif-**adverbe** « où », qui a ici une valeur de temps (« le jour où… »).
+Dans « un jour d'automne **où**, le dîner étant servi, la nuit s'était faite dans la chambre », la **subordonnée relative** commence par « où ». Elle complète l'antécédent « un jour d'automne ». Le relatif « où » est complément circonstanciel de temps de « s'était faite ». On peut retrouver son sens en disant « La nuit s'était faite ce jour-là ».
 
-- « Ou » avec accent grave s'écrit « où » quand on peut le remplacer par « dans lequel / auquel » ; la conjonction « ou » (sans accent) ne peut que relier deux éléments de même nature (« ou ceci ou cela »), ce qui n'est pas le cas.
+- La conjonction « ou » (sans accent) marquerait un choix. On ne peut pas dire « un jour d'automne ou bien la nuit s'était faite ».
 - Le nom « houx » désigne un arbre à feuilles piquantes : il n'a aucun sens dans la phrase, il n'est là que pour sa ressemblance phonétique avec « où ».
 
 $$\boxed{\text{où}}$$
 
 > [!METHODE]
-> Test unique pour la paire où/ou : peut-on dire « dans lequel » ? Sinon, c'est « ou ».
+> Pour reconnaître la conjonction « ou », essayer « ou bien », comme dans « ce soir ou bien demain ». Quand le mot reprend un antécédent de temps ou de lieu dans une relative (« le jour où… », « la chambre où… »), il prend un accent grave.
 
 ### Q2
 > [!INDICATION]
-> Le mot se termine par « faite » : chercher de quel verbe il s'agit et quel temps exige ce participe.
+> Le participe passé « faite » suit la lacune. Quel verbe reconnaît-on dans cette phrase ?
 
 > [!INDICATION]
 > La nuit « se fait » quand elle tombe : le verbe est pronominal. Pour un pronominal, l'auxiliaire est toujours *être*.
@@ -54,9 +56,9 @@ $$\boxed{\text{où}}$$
 
 La phrase « la nuit **s'était** faite » met le verbe pronominal « se faire » au **plus-que-parfait** : pronom réfléchi *se* (élidé en s') + auxiliaire *être* à l'imparfait (« était ») + participe passé « faite ».
 
-- Le pronominal s'accompagne de l'auxiliaire *être*, jamais de *avoir* : on écrit « la nuit **s'**était faite », pas « la nuit c'était faite ».
-- « C'était » vient du démonstratif « ce » : il sert à présenter un fait (« c'était la nuit ») et n'a pas de participe « faite » derrière lui qui se justifie.
-- « S'étée » n'existe pas dans la langue : aucune forme du verbe « être » ne commence par « étée » après « s' » en cette position.
+- Le pronom « se » appartient au verbe « se faire ». On le retrouve au présent dans « la nuit se fait ».
+- Dans « c'était la nuit », le pronom démonstratif « ce » sert à présenter la nuit. Ici, « la nuit » est déjà le sujet de « se faire ».
+- Dans « s'été », « été » est le participe passé du verbe « être ». Il faut ici l'auxiliaire conjugué à l'imparfait.
 
 L'accord final est correct : « faite » s'accorde avec « la nuit », sujet féminin singulier du verbe pronominal.
 
@@ -66,7 +68,7 @@ $$\boxed{\text{s'était}}$$
 > À l'oreille, « s'était » et « c'était » sont strictement homophones. La seule clef est le verbe : si l'on peut dire « la nuit se fait », c'est le pronom réfléchi « se » ; si l'on présente simplement (« c'était le soir »), c'est « ce ».
 
 > [!METHODE]
-> Pour tout verbe pronominal au composé, poser l'auxiliaire *être* : « elle s'est lavée », « ils s'étaient vus ». Le plus-que-parfait se construit exactement comme le passé composé, avec « était » au lieu de « est ».
+> Aux temps composés, un verbe pronominal se conjugue avec l'auxiliaire *être*. Pour passer du passé composé au plus-que-parfait, mettre cet auxiliaire à l'imparfait. Ainsi, « elle s'est lavée » devient « elle s'était lavée » et « ils se sont vus » devient « ils s'étaient vus ».
 
 ### Q3
 > [!INDICATION]
@@ -76,32 +78,32 @@ $$\boxed{\text{s'était}}$$
 
 La structure « avait + participe passé » forme le **plus-que-parfait** à l'auxiliaire *avoir*. Le participe de « disparaître » est « disparu » :
 
-- « L'appartement avait **disparu** à nos yeux » : le participe est invariable avec *avoir* en l'absence de complément d'objet direct antéposé (et le sujet « l'appartement » est masculin singulier, donc pas d'accord à faire de toute façon).
-- « Disparut » est la troisième personne du **passé simple** : elle formerait une phrase sans verbe conjugué après « avait » ; l'écart entre les deux temps (« avait disparut ») est impossible.
-- « Disparue » est la forme féminine du participe : elle ne convient pas au sujet masculin « l'appartement ».
+- Dans « L'appartement avait **disparu** à nos yeux », le verbe « disparaître » n'a pas de complément d'objet direct. Avec *avoir*, le participe passé reste donc invariable ici.
+- « Disparut » est déjà conjugué à la troisième personne du singulier du **passé simple**. On pourrait écrire « L'appartement disparut » en supprimant « avait ».
+- « Disparue » est la forme féminine du participe. Avec *avoir*, le participe ne s'accorde pas avec le sujet.
 
 $$\boxed{\text{disparu}}$$
 
-> [!JURY]
-> Le barème d'une dictée aménagée sanctionne autant la justification que la graphie choisie : pour chaque mot, dire explicitement la classe et la règle (participe passé après « avait ») évite de perdre le point sur une hésitation non levée. Les exigences sont générales et formulées d'après le format de l'épreuve ; elles ne citent aucun rapport de jury propre à cette session.
+> [!METHODE]
+> Remplacer « l'appartement » par « les maisons ». On écrit toujours « les maisons avaient disparu ». Seul l'auxiliaire change avec le sujet.
 
 ### Q4
 > [!INDICATION]
-> Le mot suit la préposition « à l' » : quelle seule classe grammaticale peut venir directement après un article défini ?
+> Dans « à l'… de la nuit », repérer la préposition et l'article défini élidé. Quelle proposition désigne le moment où la nuit commence ?
 
 #### Solution
 
 « À l'… de la nuit » exige un **nom** : c'est la locution « à l'**entrée** de la nuit », où « entrée » est le nom féminin dérivé du verbe « entrer » (suffixe -ée formant le nom d'action ou le résultat de l'action).
 
-- « Entré » est un participe passé masculin : un participe ne suit pas directement un article défini sans verbe auxiliaire ni construction particulière.
-- « Entrer » est l'infinitif : on ne peut pas dire « à l'entrer de la nuit ».
+- « Entré » est le participe passé masculin de « entrer ». Il ne désigne pas le début de la nuit.
+- « Entrer » est l'infinitif du verbe. L'expression employée ici se construit avec le nom « entrée ».
 
 Le sens guide aussi : « à l'entrée de la nuit » signifie « au moment où la nuit commence », expression figée du récit.
 
 $$\boxed{\text{entrée}}$$
 
 > [!METHODE]
-> Devant un article (« à l' », « la », « une »), il faut un nom. Les propositions fautives d'une même lacune changent presque toujours de classe grammaticale (participe, infinitif, nom) : nommer la classe attendue élimine deux choix sur trois.
+> La préposition est « à » et l'article défini est « l' ». Remplacer le groupe par « au début de la nuit » permet de reconnaître la place du nom. Un adjectif peut aussi s'intercaler entre un article et un nom, comme dans « un sombre paysage ».
 
 ### Q5
 > [!INDICATION]
@@ -109,24 +111,24 @@ $$\boxed{\text{entrée}}$$
 
 #### Solution
 
-Dans « On nous **appelait** pour dîner », le sujet est le pronom indéfini « on », toujours de **troisième personne du singulier** ; « nous » est complément d'objet (on appelle *nous*).
+Dans « On nous **appelait** pour dîner et nous n'entendions rien », le sujet d'« appelait » est le pronom indéfini « on », toujours de **troisième personne du singulier**. Le premier « nous » est complément d'objet direct. En le remplaçant par le groupe nominal qu'il représente, on obtient « On appelait les deux cousines pour dîner ».
 
-- Le contexte est une description de la scène enfantine (« nous n'entendions rien » est à l'imparfait) : l'**imparfait** « appelait » convient, même personne et même temps que le second verbe de la phrase.
+- Les deux verbes conjugués sont à l'**imparfait**, mais ils ont des sujets différents. « On appelait » est à la troisième personne du singulier et « nous n'entendions rien » à la première personne du pluriel.
 - « Appelaient » est la troisième personne du pluriel : il faudrait un sujet pluriel (« ils appelaient ») ; « on » refuse cet accord.
 - « Appelés » est un participe passé : sans auxiliaire, il n'a pas de fonction verbale dans cette phrase.
 
 $$\boxed{\text{appelait}}$$
 
 > [!PIEGE]
-> Le piège classique de la lacune est le pronom « on » suivi d'un complément pluriel : « on nous appelle », « on nous a vus ». C'est le sujet « on » qui gouverne l'accord du verbe, jamais le complément « nous ».
+> Le piège classique de la lacune est le pronom « on » suivi d'un complément pluriel : « on nous appelle », « on nous appelait ». C'est le sujet « on » qui commande l'accord du verbe.
 
 ### Q6
 > [!INDICATION]
-> Regarder ce qui suit le mot : « me prendre dans ses bras » est un groupe avec un verbe à l'infinitif. Quelle classe de mot peut introduire un tel groupe avec un sujet exprimé (« ma mère ») ?
+> Après la lacune, « me prendre » contient un infinitif. Quel type de mot manque entre le sujet « ma mère » et cet infinitif ?
 
 #### Solution
 
-Le mot manquant est le **verbe conjugué** dont « ma mère » est le sujet : « Ma mère **vint** me prendre dans ses bras ». « Vint » est la troisième personne du singulier du **passé simple** de « venir », temps de la narration au récit.
+Le mot manquant est le **verbe conjugué** dont « ma mère » est le sujet : « Ma mère **vint** me prendre dans ses bras ». « Vint » est la troisième personne du singulier du **passé simple** de « venir », qui marque ici une action nouvelle dans le récit.
 
 - « Vingt » est le nombre cardinal : il ne peut pas porter un complément infinitival « me prendre dans ses bras ».
 - « Vins » est soit le nom du vin au pluriel, soit la première ou deuxième personne du singulier du passé simple de « venir » (« je vins », « tu vins ») : ni l'une ni l'autre ne convient au sujet de troisième personne « ma mère ».
@@ -134,7 +136,7 @@ Le mot manquant est le **verbe conjugué** dont « ma mère » est le sujet : «
 $$\boxed{\text{vint}}$$
 
 > [!METHODE]
-> Quand deux propositions ressemblent à l'oreille (vint/vingt/vins), conjuguer le verbe supposé avec son sujet : « ma mère vint », « ma mère vint me prendre ». Une forme qui ne se conjugue pas avec ce sujet est éliminée d'office.
+> Les trois propositions se prononcent ici de la même façon. Pour reconnaître le verbe, passer au présent (« ma mère vient me prendre »), puis conjuguer « venir » au passé simple avec le même sujet.
 
 ### Q7
 > [!INDICATION]
@@ -142,15 +144,15 @@ $$\boxed{\text{vint}}$$
 
 #### Solution
 
-« Ma mère vint me prendre dans **ses** bras » : les bras appartiennent à la mère, le déterminant est le **possessif** « ses » (troisième personne du pluriel, qui correspond à « ma mère »).
+Dans « Ma mère vint me prendre dans **ses** bras », le déterminant **possessif** « ses » renvoie à une seule personne, la mère (troisième personne du singulier). Il prend la forme du pluriel parce qu'il détermine le nom « bras » au pluriel.
 
-- « Ces » est un **démonstratif** : « ces bras » désignerait des bras précis sans lien de possession, ce qui ne répond pas à la construction « prendre dans ses bras », expression figée où le possessif est attendu.
-- « S'est » est une forme verbale (pronom *se* + auxiliaire *être*) : elle ne peut pas précéder un nom sans verbe (« s'est bras » n'existe pas) ; elle s'emploie dans « elle s'est levée ».
+- « Ces » est un **démonstratif**. Il désigne des bras précis sans indiquer à qui ils appartiennent. L'expression « prendre dans ses bras » appelle ici un possessif.
+- « S'est » associe le pronom *se* et l'auxiliaire *être*, comme dans « elle s'est levée ». Ce groupe ne peut pas servir de déterminant à « bras ».
 
 $$\boxed{\text{ses}}$$
 
 > [!PIEGE]
-> Les trois graphies sont homophones. Pour trancher entre possessif et démonstratif, reformuler : « ses bras » = « les bras d'elle » (on peut poser la question « à qui ? ») ; « ces bras » = « les bras-là » (on montre du doigt).
+> « Ses bras » désigne ici les bras de la mère. En changeant de personne, on obtient « je la prends dans mes bras ». Avec le démonstratif, on pourrait ajouter « -là » et dire « ces bras-là ».
 
 ### Q8
 > [!INDICATION]
@@ -161,52 +163,46 @@ $$\boxed{\text{ses}}$$
 « Pour me **porter** à table » : après « pour » de but, on emploie l'**infinitif** du verbe. « Porter » est ici à l'infinitif présent, forme invariable dont le complément « me » est antéposé (les pronoms compléments se placent devant l'infinitif).
 
 - « Portait » est une forme conjuguée à l'imparfait : la construction « pour me portait » est impossible après la préposition.
-- « Porté » est un participe passé : il faudrait un auxiliaire (« m'a porté ») pour qu'il ait une fonction verbale.
+- « Porté » est un participe passé, comme dans « elle a porté l'enfant ». La préposition « pour » appelle ici un infinitif.
 
-La phrase complète : « Ma mère vint me prendre dans ses bras pour me porter à table » — deux verbes coordonnés par le but : elle *vint* (passé simple) pour me *porter* (infinitif).
+Dans « Ma mère vint me prendre dans ses bras pour me porter à table », le groupe infinitif « pour me porter à table » est **complément circonstanciel de but**. Il indique dans quel but la mère prend l'enfant dans ses bras.
 
 $$\boxed{\text{porter}}$$
 
 > [!METHODE]
-> Devant « pour » de but, l'infinitif s'impose : « pour manger », « pour dormir », « pour me porter ». Tester en remplaçant par un autre verbe du premier groupe élimine aussitôt les formes conjuguées.
+> Pour distinguer les finales « -er » et « -é », remplacer le verbe par un autre dont l'infinitif et le participe passé s'entendent différemment. Dans « pour me conduire à table », c'est l'infinitif « conduire » qui convient. On écrit donc « porter ».
 
 ### Q9
 > [!INDICATION]
-> Le mot suit « mon » : c'est un nom. Chercher le verbe dont il dérive (« étonner »), puis rappeler la graphie du suffixe -ment formé sur un verbe en -er.
+> Le déterminant « mon » introduit ici un nom. Retrouver les consonnes du verbe « étonner » et vérifier comment s'écrit le suffixe ajouté pour former le nom.
 
 #### Solution
 
-« Mon **étonnement** en voyant les objets réels » : le nom est dérivé du verbe « étonner » par le suffixe **-ment**, qui forme le nom d'action ou de résultat. La graphie correcte est « étonnement » : radical « étonne- » + « -ment ».
+Dans « mon **étonnement** en voyant les objets réels », « mon » est un déterminant possessif. Le nom « étonnement » est dérivé du verbe « étonner » à l'aide du suffixe **-ment**. Le groupe « mon étonnement » est complément d'objet direct de « me rappellerai ».
 
-- Les noms en **-ment** formés sur un verbe en -er s'écrivent avec **un seul m final** : « étonner » → « étonnement », comme « commencer » → « commencement ».
-- Le double « mm » ne s'observe que dans les adverbes formés sur un **adjectif en -ent** : « lentement » (lent), « prudemment » (prudent), « éloquemment » (éloquent). « Étonnemment » confond ces deux familles.
-- « Étonement » n'a qu'un seul « n » : il perd le n du radical « étonner ».
+- « Étonnement » conserve les deux « n » consécutifs du verbe « étonner ». Il en manque un dans « étonement ».
+- Le suffixe « -ment » commence par un seul « m ». La graphie « étonnemment » ajoute un « m » en imitant la finale d'adverbes comme « prudemment ».
 
 $$\boxed{\text{étonnement}}$$
 
 > [!METHODE]
-> Pour tout nom ou adverbe en -ment, remonter au mot de départ : verbe en -er → un seul m final ; adjectif en -ent → -emment. Le test de « étonner » ferme la question.
+> Partir de la forme « il étonne » et ajouter « -ment » à « étonne ». On retrouve les deux « n » côte à côte et le seul « m » d'« étonnement ». On peut faire le même rapprochement entre « il change » et « changement ».
 
 ### Q10
 > [!INDICATION]
-> Le mot suit « d'une » : c'est un nom féminin. Chercher son radical et son suffixe : comment s'écrit le nom d'action en -tion, et le mot conserve-t-il son double l initial ?
+> Comparer d'abord les premières lettres des trois propositions, puis leurs terminaisons. Quelle lettre du début peut passer inaperçue à l'oral ?
 
 #### Solution
 
-« Je sortais d'une **hallucination** complète » : le nom féminin, emprunté au latin *hallucinari* (« divaguer »), s'écrit avec :
+Dans « Je sortais d'une **hallucination** complète », le nom féminin désigne ce que l'enfant croyait voir. Elle prenait les plis du rideau pour des arbres. Deux détails permettent de reconnaître la bonne graphie.
 
-- le début « **ha-** » avec deux l (hallucination) : le double l du radical se conserve ;
-- le suffixe **-tion**, qui forme le nom d'action et ne prend jamais de double s.
-
-Les deux graphies fautives sont reconnaissables : « hallucinassion » double le s du suffixe -tion (faute classique par surcorrection phonétique), et « allucination » perd un l du radical. Le sens est cohérent avec le texte : l'enfant quitte brusquement l'univers imaginaire créé sous les rideaux (« je sortais d'une hallucination complète »).
+- « Hallucination » commence par un **« h » muet**, comme le montre l'élision dans « l'hallucination ». « Allucination » conserve les deux « l », mais il y manque le « h ».
+- Le mot se termine par **-tion**. Dans « hallucinassion », la suite « ss » remplace à tort le « t ».
 
 $$\boxed{\text{hallucination}}$$
 
 > [!PIEGE]
-> Les noms d'action en **-tion** s'écrivent toujours avec un seul s (« construction », « action », « hallucination »). Le double s appartient aux formes verbales (« il passa », « il hallucinassa » n'existe pas) ou à d'autres familles de mots. De même, les emprunts en ha- initial (« hall », « harcèlement ») conservent leur double consonne : ne pas « simplifier » à l'oreille.
-
-> [!JURY]
-> Sur les dix lacunes, quatre relèvent des homophones (Q1, Q2, Q6, Q7), trois des formes verbales (Q3, Q5, Q8) et trois de la dérivation (Q4, Q9, Q10). Réviser la dérivation (suffixes -ment, -tion, -ée et leurs graphies fixes) est le meilleur investissement pour ce type de sujet : ce sont les deux dernières questions, donc celles dont on se souvient le moins bien à la relecture. Exigences générales de rédaction, sans citation d'un rapport propre à cette session.
+> Le son entendu à la fin du mot peut s'écrire « -tion » dans « action » ou « -ssion » dans « mission ». Pour retenir l'orthographe d'« hallucination », rapprocher ce nom du verbe « halluciner » et mémoriser la terminaison « -tion ».
 
 ## Bilan
 
@@ -214,11 +210,11 @@ Le texte complété donne, dans l'ordre : **où · s'était · disparu · entré
 
 **Méthode à retenir** — la même pour les dix lacunes, et transposable à toute dictée ou texte à compléter :
 
-1. **Nommer la classe grammaticale attendue** avant de choisir : adverbe relatif (Q1), verbe pronominal (Q2), participe après auxiliaire (Q3), nom après article (Q4, Q9, Q10), verbe conjugué (Q5, Q6), déterminant devant nom (Q7), infinitif après préposition (Q8). Deux propositions sur trois changent de classe : elles tombent aussitôt.
+1. **Nommer la classe grammaticale attendue** et observer la construction. Un relatif introduit la proposition en Q1. On trouve un verbe pronominal en Q2, un participe après l'auxiliaire en Q3, un nom après un déterminant en Q4, Q9 et Q10, un verbe conjugué en Q5 et Q6, un déterminant devant le nom en Q7 et un infinitif après une préposition en Q8.
 2. **Conjuguer avec le sujet** pour les verbes : « on » → singulier (Q5), « ma mère » → troisième personne du passé simple (Q6).
-3. **Remonter au mot de départ** pour la dérivation : verbe en -er → nom en -ment à un seul m final ; suffixe -tion à un seul s ; radical conservé intact (double l de « hallucination »).
-4. **Relire la phrase complétée en entier** : un mot grammaticalement juste mais absurde dans le contexte (« vingt » pour « vint », « houx » pour « où ») est la faute que le sujet exploite systématiquement.
+3. **Remonter au mot de départ** et vérifier la terminaison. « Étonnement » conserve les deux « n » consécutifs d'« étonner » et se termine par « -ment ». « Hallucination » commence comme « halluciner » et se termine par « -tion ».
+4. **Relire la phrase complétée en entier** pour vérifier la construction et le sens. Par exemple, dans « ma mère vint me prendre », « vingt » priverait la phrase du verbe conjugué attendu après « ma mère ».
 
 **Prérequis à revoir** si une question a résisté : la liste des homophones usuels (où/ou, ses/ces, c'était/s'était, vint/vingt), l'accord du participe passé avec *avoir* et *être*, l'infinitif après les prépositions, et la dérivation en -ment/-tion/-ée.
 
-**Sujets voisins** : toute dictée aménagée des sessions passées suit ce moule (texte d'auteur, dix lacunes, propositions de trois graphies) ; les mêmes familles de règles reviennent, la dérivation et les homophones en tête. Le vocabulaire du récit au passé (passé simple, imparfait) et les expressions figées (« à l'entrée de », « prendre dans ses bras ») y servent de contexte : les repérer aide à justifier chaque choix.
+**Sujets voisins** — Dans d'autres dictées de récits au passé, repérer les changements de temps et les expressions figées. Ici, « à l'entrée de la nuit » et « prendre dans ses bras » aident à justifier les choix des Q4 et Q7.

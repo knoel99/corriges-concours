@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Physique-Chimie du concours CCINP, filière MP, session 2018 (mercredi 2 mai, 8 h – 12 h, **calculatrices autorisées**). Le sujet, intitulé « Objectif Lune », comporte **trois parties totalement indépendantes** et **47 questions** :
@@ -16,7 +18,7 @@
 
 **Difficulté et gestion du temps** : 4 h pour 47 questions, soit environ 5 minutes par question. Les questions de cours ou d'application numérique directe (Q1–Q3, Q5, Q15–Q18, Q24–Q25, Q27–Q28, Q33–Q34, Q41, Q43–Q46) rapportent vite des points et ne doivent pas être manquées. Les questions plus délicates (Q12–Q13 sur les marées, Q21–Q23 sur le plasma, Q38–Q39 sur la réduction de la silice) demandent de poser calmement les équations. Les questions Q43–Q45 (SQL/Python) sont rapides si l'on connaît les syntaxes de base.
 
-**Limite de la source** : extraction texte sans OCR fiable ; figures et quelques formules illisibles (couple de marée Q11, moment d'inertie Q12, unité de la longueur d'onde laser Q25). Méthode donnée et réponse déductible du texte dans ces cas ; limites détaillées dans la revue.
+**Remarque sur l'énoncé** : les figures du sujet ne sont pas reproduites. En Q25, l'énoncé imprime $\lambda = 0{,}532$ nm pour le laser ; la valeur réelle est 532 nm, sans effet sur les conclusions.
 
 ## Partie I — On vise la Lune
 
@@ -81,7 +83,7 @@ $$\oiint_{S}\vec{G}\cdot\mathrm{d}\vec{S} = -4\pi\mathcal{G}M_{\text{int}}$$
 
 b) Par symétrie, $\vec{G}(C) = \vec{0}$. Pour M extérieur :
 
-$$\boxed{\vec{G}(M) = -\frac{\mathcal{G}m}{r^{2}}\,\vec{e_r}}$$
+$$\boxed{\vec{G}(M) = -\frac{\mathcal{G}m}{r^{2}}\,\vec{e_r} = -\frac{\mathcal{G}m}{r^{3}}\,\overrightarrow{CM}}$$
 
 c) Numériquement :
 
@@ -129,15 +131,15 @@ $R_T$ galiléen si la durée de l'étude $\ll 1$ an et les distances $\ll D$ (at
 
 ### Q7
 > [!INDICATION]
-> « Toujours la même face » = rotation propre synchrone de la révolution. Évaluer la période de révolution par Kepler (Q10) ou directement.
+> « Toujours la même face » = rotation propre synchrone de la révolution. Que peut-on dire de la vitesse angulaire orbitale de la Lune ?
 
 > [!INDICATION]
-> Troisième loi de Kepler pour une orbite circulaire de rayon d autour de la masse centrale m_T : T = 2π√(d³/(G m_T)).
+> La vitesse angulaire orbitale est égale à Ω_L, donnée par l'énoncé : T = 2π/Ω_L, à convertir en jours (1 jour = 86 400 s).
 
 #### Solution
 La Lune tourne sur elle-même à la même vitesse angulaire que sa révolution autour de la Terre (rotation synchrone). La période de révolution vaut :
 
-$$T_{\text{rev}} = 2\pi\sqrt{\frac{d^{3}}{\mathcal{G}m_T}} \approx 2{,}37\times10^{6}\ \text{s} \approx \boxed{27\ \text{jours}}$$
+$$T_{\text{rev}} = \frac{2\pi}{\Omega_L} = \frac{2\pi}{2{,}66\times10^{-6}} \approx 2{,}36\times10^{6}\ \text{s} \approx \boxed{27\ \text{jours}}$$
 
 Ordre de grandeur : quelques dizaines de jours.
 
@@ -149,19 +151,19 @@ Ordre de grandeur : quelques dizaines de jours.
 > Le terme −µ d²OT/dt² est-il une force réelle ou une force d'inertie ? Que devient-il si R_T est galiléen ?
 
 #### Solution
-C'est le PFD dans $R_T$ non galiléen : $\mu\,\mathrm{d}^{2}\overrightarrow{TM}/\mathrm{d}t^{2}$ = forces gravitationnelles réelles (Terre, Lune, autres astres) + force d'inertie d'entraînement $-\mu\,\mathrm{d}^{2}\overrightarrow{OT}/\mathrm{d}t^{2}\big|_{R_O}$. $R_T$ n'est **pas supposé galiléen** dans cette écriture (le terme d'entraînement est présent) ; il le devient dans la suite (terme supprimé).
+C'est le PFD dans $R_T$ non galiléen : $\mu\,\mathrm{d}^{2}\overrightarrow{TM}/\mathrm{d}t^{2}$ = résultante $\vec{R}_{\text{ext}}$ des forces non gravitationnelles + forces de gravitation (Terre, Lune, autres astres) + force d'inertie d'entraînement (sans terme de Coriolis, $R_T$ étant en translation par rapport à $R_O$) $-\mu\,\mathrm{d}^{2}\overrightarrow{OT}/\mathrm{d}t^{2}\big|_{R_O}$. $R_T$ n'est **pas supposé galiléen** dans cette écriture (le terme d'entraînement est présent) ; il le devient dans la suite (terme supprimé).
 
 ### Q9
 > [!INDICATION]
-> TRC sur la Terre dans R_O galiléen : dérivée de la quantité de mouvement = force extérieure (attraction lunaire).
+> TRC sur la Terre dans R_O galiléen : dérivée de la quantité de mouvement = résultante des forces extérieures. Quels astres attirent la Terre à ce stade de l'énoncé ?
 
 > [!INDICATION]
-> Quelle est la direction et le sens de la force d'attraction exercée par la Lune sur la Terre ?
+> La Terre étant à symétrie sphérique, un astre exerce sur elle la force que subirait la masse m_T placée en T : m_T G(T).
 
 #### Solution
-$$m_T\frac{\mathrm{d}^{2}\overrightarrow{OT}}{\mathrm{d}t^{2}} = \vec{F}_{L\to T} = \boxed{\frac{\mathcal{G}m_T m_L}{d^{2}}\,\vec{u}}$$
+$$\boxed{m_T\left(\frac{\mathrm{d}^{2}\overrightarrow{OT}}{\mathrm{d}t^{2}}\right)_{R_O} = m_T\,\vec{G}_{\text{Lune}}(T) + m_T\,\vec{G}_{\text{autres}}(T)}$$
 
-avec $\vec{u} = \overrightarrow{TL}/d$ (force dirigée de T vers L).
+Le Soleil n'est pas encore négligé à ce stade. Reporté dans Q8, ce résultat ne laisse que les termes différentiels (de marée) $\mu[\vec{G}(M) - \vec{G}(T)]$. Pour le système Terre-Lune isolé de la suite, le second membre se réduit à $\frac{\mathcal{G}m_T m_L}{d^{2}}\,\vec{u}$ avec $\vec{u} = \overrightarrow{TL}/d$.
 
 ### Q10
 > [!INDICATION]
@@ -175,7 +177,7 @@ PFD radial : $\frac{\mathcal{G}m_T}{d^{2}} = \frac{V^{2}}{d}$, donc
 
 $$V = \sqrt{\frac{\mathcal{G}m_T}{d}} \approx \boxed{1{,}02\times10^{3}\ \text{m}\cdot\text{s}^{-1}}$$
 
-Période $2\pi d/V \approx 27$ jours : **compatible avec Q7**.
+Vitesse angulaire orbitale $V/d \approx 2{,}65\times10^{-6}$ rad/s, égale à $\Omega_L$ à moins de 1 % près (période $2\pi d/V \approx 27{,}4$ jours pour 27,3 en Q7) : **compatible avec Q7**.
 
 Moment cinétique orbital de L en T :
 
@@ -186,12 +188,14 @@ $$\sigma_L(T) = m_L d V = \boxed{m_L\sqrt{\mathcal{G}m_T d} \approx 2{,}87\times
 > Faire l'analyse dimensionnelle de la formule imprimée du couple : isoler [a] à partir de [Γ] = M L² T⁻².
 
 > [!INDICATION]
-> Dimensions usuelles : [G] = L³M⁻¹T⁻² et [Γ] = M L²T⁻² (N·m) ; poser le calcul des dimensions de δm G m_L³ R_T²/d.
+> Dimensions usuelles : [G] = L³M⁻¹T⁻² et [Γ] = M L²T⁻² (N·m) ; poser le calcul des dimensions de δm G m_L R_T²/d³.
 
 #### Solution
-Avec $\vec{\Gamma}(T) = -a\sin(2\theta)\,\delta m\,\frac{\mathcal{G}m_L^{3}R_T^{2}}{d}\vec{e_z}$ (formule imprimée ; limite de lecture signalée en revue) :
+Avec $\vec{\Gamma}(T) = -a\sin(2\theta)\,\delta m\,\frac{\mathcal{G}m_L}{d^{3}}R_T^{2}\,\vec{e_z}$ et $\sin(2\theta)$ sans dimension :
 
-$$[a] = \frac{M L^{2}T^{-2}}{M\times L^{3}M^{-1}T^{-2}\times M^{3}\times L^{2}\times L^{-1}} = \boxed{M^{-2}L^{-2}\ \text{soit}\ \text{kg}^{-2}\cdot\text{m}^{-2}}$$
+$$[a] = \frac{M L^{2}T^{-2}}{M\times L^{3}M^{-1}T^{-2}\times M\times L^{-3}\times L^{2}} = \boxed{1\quad (a\ \text{est sans dimension})}$$
+
+La constante $K$ s'exprime donc en N·m.
 
 ### Q12
 > [!INDICATION]
@@ -201,13 +205,15 @@ $$[a] = \frac{M L^{2}T^{-2}}{M\times L^{3}M^{-1}T^{-2}\times M^{3}\times L^{2}\t
 > Exprimer dΩ/dt en fonction de K et J, évaluer numériquement, puis commenter sur la durée d'un an.
 
 #### Solution
-Théorème du moment cinétique sur $(T,\vec{e_z})$ :
+Théorème du moment cinétique appliqué à la Terre, solide en rotation autour de l'axe fixe $(T,\vec{e_z})$, dans le référentiel géocentrique supposé galiléen :
 
 $$J\frac{\mathrm{d}\Omega_T}{\mathrm{d}t} = -K\sin(2\theta)$$
 
-À $\theta = 45°$, $\sin(2\theta) = 1$ ; avec $J = \frac{2}{5}m_TR_T^{2} \approx 9{,}7\times10^{37}$ kg·m² (sphère homogène ; voir revue) et $K = 4{,}3\times10^{16}$ SI :
+À $\theta = 45^{\circ}$, $\sin(2\theta) = 1$ ; avec $J = \frac{2}{5}m_TR_T^{2} \approx 9{,}7\times10^{37}$ kg·m² et $K = 4{,}3\times10^{16}$ SI :
 
 $$\boxed{\frac{\mathrm{d}\Omega_T}{\mathrm{d}t} = -\frac{K}{J} \approx -4{,}4\times10^{-22}\ \text{rad}\cdot\text{s}^{-2}}$$
+
+$$\boxed{\frac{1}{\Omega_T}\frac{\mathrm{d}\Omega_T}{\mathrm{d}t} = -\frac{K}{J\,\Omega_T} \approx -6{,}1\times10^{-18}\ \text{s}^{-1}}$$
 
 Sur un an : $\delta\Omega_T \approx -1{,}4\times10^{-14}$ rad/s, variation relative $\approx -1{,}9\times10^{-10}$ par an (le jour s'allonge d'environ $16\ \mu$s/an). C'est une décroissance très lente mais cumulative.
 
@@ -285,6 +291,8 @@ $$H = \frac{RT}{g\mathcal{M}} = \frac{8{,}31\times288}{9{,}81\times0{,}029} \app
 
 $$\rho(z) = \rho_0 e^{-z/H} \qquad n(z)-1 = (n_0-1)e^{-z/H} = \boxed{3{,}1\times10^{-4}e^{-z/H}}$$
 
+avec $\rho_0 = \mathcal{M}P_0/(RT) \approx 1{,}2$ kg·m⁻³.
+
 ### Q18
 > [!INDICATION]
 > Le temps de traversée de l'atmosphère (épaisseur h ≫ H) vaut ∫ n(z) dz / c : calculer ∫₀^h (n(z)−1) dz ≈ (n0−1)H. En déduire l'écart entre c·t/2 et d.
@@ -294,7 +302,7 @@ Aller-retour : $t = \frac{2}{c}[d + \int_0^{h}(n(z)-1)\mathrm{d}z]$ et $\int_0^{
 
 $$\boxed{\delta d = (n_0-1)H = 3{,}1\times10^{-4}\times8{,}4\times10^{3} \approx 2{,}6\ \text{m}}$$
 
-L'évaluation par $c\,t/2$ surestime la distance d'environ 2,6 m.
+L'évaluation par $c\,t/2$ surestime la distance d'environ 2,6 m (le double, 5,2 m, sur le trajet aller-retour $c\,t$).
 
 ### Q19
 > [!INDICATION]
@@ -306,7 +314,7 @@ L'évaluation par $c\,t/2$ surestime la distance d'environ 2,6 m.
 #### Solution
 $$\vec{\nabla}\cdot\vec{E} = 0 \qquad \vec{\nabla}\cdot\vec{B} = 0 \qquad \vec{\nabla}\wedge\vec{E} = -\frac{\partial\vec{B}}{\partial t} \qquad \vec{\nabla}\wedge\vec{B} = \mu_0\vec{j} + \mu_0\varepsilon_0\frac{\partial\vec{E}}{\partial t}$$
 
-L'onde est plane et **transverse** ($\vec{k}\cdot\vec{E} = 0$).
+L'onde est plane et **transverse** ($\vec{k}\cdot\vec{E} = 0$). Maxwell-Faraday donne $\vec{B} = \frac{k}{\omega}\,\vec{e_z}\wedge\vec{E}$ : $\vec{B}$ est transverse, orthogonal à $\vec{E}$, et $(\vec{e_z}, \vec{E}, \vec{B})$ est un trièdre direct.
 
 ### Q20
 > [!INDICATION]
@@ -327,7 +335,7 @@ $$i\omega m\vec{V} = -e\vec{E} \ \Rightarrow\ \vec{V} = \frac{ie}{m\omega}\vec{E
 
 $$\vec{j} = -Ne\vec{V} = \boxed{\alpha\vec{E}, \quad \alpha = -\frac{iNe^{2}}{m\omega}}$$
 
-Conductivité complexe purement imaginary négative.
+Conductivité complexe imaginaire pure, de partie imaginaire négative.
 
 ### Q22
 > [!INDICATION]
@@ -344,7 +352,7 @@ $$\Delta\vec{E} - \frac{1}{c^{2}}\frac{\partial^{2}\vec{E}}{\partial t^{2}} = \m
 > Onde plane e^{i(ωt−kz)} : remplacer Δ par −k² et ∂t par iω dans l'équation de Q22. Faire apparaître ω_p² = Ne²/(mε0).
 
 #### Solution
-$$k^{2} = \frac{\omega^{2}}{c^{2}} + i\omega\mu_0\alpha = \frac{\omega^{2}}{c^{2}} + \frac{Ne^{2}}{mc^{2}}$$
+$$k^{2} = \frac{\omega^{2}}{c^{2}} - i\omega\mu_0\alpha = \frac{\omega^{2}}{c^{2}} - \frac{\mu_0Ne^{2}}{m}$$
 
 avec $\mu_0\varepsilon_0 = 1/c^{2}$ et $\omega_p^{2} = \frac{Ne^{2}}{m\varepsilon_0}$ :
 
@@ -371,7 +379,7 @@ $$\boxed{\lambda < 33\ \text{m} \quad (f > 9\ \text{MHz})}$$
 #### Solution
 $$v_\phi = \frac{c}{\sqrt{1-(\lambda/\lambda_p)^{2}}} \qquad v_g = c\sqrt{1-(\lambda/\lambda_p)^{2}}$$
 
-Avec $\lambda = 0{,}532\ \mu$m (lu pour l'impression « 0,532 nm » ; voir revue), $\lambda/\lambda_p \approx 1{,}6\times10^{-8}$ :
+Avec $\lambda = 0{,}532\ \mu$m (lu pour l'impression « 0,532 nm » ; avec la valeur imprimée, $\lambda/\lambda_p \approx 1{,}6\times10^{-11}$ et la conclusion est la même), $\lambda/\lambda_p \approx 1{,}6\times10^{-8}$ :
 
 $$\boxed{v_\phi \approx v_g \approx 3{,}00\times10^{8}\ \text{m}\cdot\text{s}^{-1}}$$
 
@@ -384,7 +392,7 @@ C'est la **vitesse de groupe** qui gouverne la propagation du signal (et de l'é
 
 **Théorème de Gauss et analogie électro-gravitation.** Élec : $\oiint\vec{E}\cdot\mathrm{d}\vec{S} = Q_{\text{int}}/\varepsilon_0$ ; gravitation : $\oiint\vec{G}\cdot\mathrm{d}\vec{S} = -4\pi\mathcal{G}M_{\text{int}}$. Toute distribution à symétrie sphérique se comporte à l'extérieur comme un point au centre (Q1, Q3).
 
-**Référentiels.** Un référentiel galiléen est un référentiel où le PFD s'applique sans force d'inertie. En pratique : Copernic (origine au barycentre du système solaire) ; géocentrique galiléen si durée $\ll 1$ an et taille $\ll D$ ; terrestre galiléen si de plus durée $\ll 1$ jour (Q4–Q6, Q8). Troisième loi de Kepler sur un cercle : $V = \sqrt{\mathcal{G}M/d}$, $T = 2\pi\sqrt{d^{3}/\mathcal{G}M}$ (Q7, Q10).
+**Référentiels.** Un référentiel galiléen est un référentiel où le PFD s'applique sans force d'inertie. En pratique : Copernic (origine au barycentre du système solaire) ; géocentrique galiléen si durée $\ll 1$ an et taille $\ll D$ ; terrestre galiléen si de plus durée $\ll 1$ jour (Q4–Q6, Q8). Troisième loi de Kepler sur un cercle : $V = \sqrt{\mathcal{G}M/d}$, $T = 2\pi\sqrt{d^{3}/\mathcal{G}M}$ (Q10 ; Q7 par $2\pi/\Omega_L$).
 
 **Marées et moment cinétique.** Couple de marée $\Gamma \propto -\sin(2\theta)$ ; théorème du moment cinétique sur l'axe : $J\,\mathrm{d}\Omega/\mathrm{d}t = \Gamma_z$ (Q12). Conservation de $J\Omega_T + \sigma_L$ avec $\sigma_L \propto \sqrt{d}$ : la Lune s'éloigne de $\approx 3{,}6$ cm/an (Q13).
 
@@ -420,19 +428,19 @@ $$
 \begin{aligned}
 PV^{\gamma} &= \text{constante} \\
 T\,V^{\gamma-1} &= \text{constante} \\
-T\,P^{\frac{1-\gamma}{\gamma}} &= \boxed{\text{constante}}
+T\,P^{\frac{1-\gamma}{\gamma}} &= \text{constante}
 \end{aligned}
 $$
 
 ### Q28
 > [!INDICATION]
-> H = U + PV ; pour un gaz parfait U = nC_VT et C_P − C_V = nR, avec γ = C_P/C_V.
+> H = U + PV ; pour un gaz parfait dH = C_P dT, avec les capacités de la quantité n : C_P − C_V = nR, avec γ = C_P/C_V.
 
 > [!INDICATION]
-> Exprimer C_P en fonction de R et de γ, puis H en fonction de n, R, T et γ.
+> Exprimer C_P en fonction de nR et de γ, puis H en fonction de n, R, T et γ.
 
 #### Solution
-$$H = n(C_V+R)T = nC_PT = \boxed{\frac{n\gamma R}{\gamma-1}T}\ \text{(à une constante additive près)}$$
+$$H = C_PT = \boxed{\frac{n\gamma R}{\gamma-1}T}\ \text{(à une constante additive près)}$$
 
 ### Q29
 > [!INDICATION]
@@ -449,6 +457,12 @@ $$\boxed{\delta W = D_m\,\mathrm{d}t\,(P_ev_e - P_sv_s)}$$
 > Premier principe sur le système fermé, adiabatique : variation d'énergie interne + cinétique = travail reçu. Faire apparaître les enthalpies h = u + Pv. Pour le débit : D_m = ρ c A avec v = 1/ρ.
 
 #### Solution
+En régime stationnaire, la partie commune P'Q'RS garde la même énergie entre $t$ et $t+\mathrm{d}t$ : la variation d'énergie du système fermé se réduit à celle de la masse $D_m\mathrm{d}t$ sortie moins celle de la masse $D_m\mathrm{d}t$ entrée. Premier principe, avec $\delta Q = 0$ et le travail de Q29 :
+
+$$D_m\,\mathrm{d}t\left[\left(u_s + \frac{c_s^{2}}{2}\right) - \left(u_e + \frac{c_e^{2}}{2}\right)\right] = D_m\,\mathrm{d}t\,(P_ev_e - P_sv_s)$$
+
+Avec $h = u + Pv$ :
+
 $$\boxed{h_e + \frac{c_e^{2}}{2} = h_s + \frac{c_s^{2}}{2}}$$
 
 $$\boxed{D_m = \rho(x)c(x)A(x) = \frac{A(x)c(x)}{v(x)}}$$
@@ -464,6 +478,10 @@ $$\boxed{D_m = \rho(x)c(x)A(x) = \frac{A(x)c(x)}{v(x)}}$$
 > Application numérique : P_s/P_e = 1/80 et (γ−1)/γ = 0,286 pour γ = 1,4 ; calculer (1/80)^0,286 avant de conclure.
 
 #### Solution
+$$\boxed{\frac{c_s^{2}}{2} = \frac{C^{2}}{\gamma-1}\left[1 - \left(\frac{P_s}{P_e}\right)^{\frac{\gamma-1}{\gamma}}\right]}$$
+
+soit :
+
 $$\left(\frac{c_s}{C}\right)^{2} = \frac{2}{\gamma-1}\left[1 - \left(\frac{P_s}{P_e}\right)^{\frac{\gamma-1}{\gamma}}\right]$$
 
 Avec $P_e = 80$ bar, $P_s = 1$ bar, $\gamma = 1{,}4$ : $(1/80)^{0{,}286} \approx 0{,}286$, donc
@@ -474,7 +492,7 @@ $$\boxed{\frac{c_s}{C} = \sqrt{5\times0{,}714} \approx 1{,}9}$$
 
 #### Compléments de cours — Partie II (thermodynamique des écoulements)
 
-**Écoulement isentropique d'un gaz parfait.** Adiabatique réversible : $PV^{\gamma} = \text{cte}$, $TV^{\gamma-1} = \text{cte}$, $TP^{(1-\gamma)/\gamma} = \text{cte}$ (Q27). L'enthalpie de $n$ moles vaut $H = nC_PT = \frac{n\gamma R}{\gamma-1}T$ (Q28). La vitesse du son vaut $C = \sqrt{\gamma RT/\mathcal{M}}$.
+**Écoulement isentropique d'un gaz parfait.** Adiabatique réversible : $PV^{\gamma} = \text{cte}$, $TV^{\gamma-1} = \text{cte}$, $TP^{(1-\gamma)/\gamma} = \text{cte}$ (Q27). L'enthalpie de $n$ moles vaut $H = C_PT = \frac{n\gamma R}{\gamma-1}T$ (Q28). La vitesse du son vaut $C = \sqrt{\gamma RT/\mathcal{M}}$.
 
 **Premier principe en système ouvert.** Pour un système fermé suivi dans son mouvement entre deux sections, le travail des forces de pression fait intervenir les volumes massiques d'entrée et de sortie : $\delta W = D_m\mathrm{d}t(P_ev_e - P_sv_s)$ (Q29). En régime permanent adiabatique, il en résulte la conservation de l'enthalpie totale le long de la tuyère : $h_e + c_e^{2}/2 = h_s + c_s^{2}/2$ (Q30). Le débit massique se conserve : $D_m = \rho cA = Ac/v$. En négligeant l'énergie cinétique d'entrée, on obtient la vitesse de sortie $c_s^{2} = 2c_pT_e[1-(P_s/P_e)^{(\gamma-1)/\gamma}]$, d'où $\frac{c_s}{C} = \sqrt{\frac{2}{\gamma-1}[1-(P_s/P_e)^{(\gamma-1)/\gamma}]} \approx 1{,}9$ pour une détente de 80 bar à 1 bar avec $\gamma = 1{,}4$ (Q31) : l'écoulement est supersonique en sortie, ce qui est le régime cherché pour une tuyère propulsive.
 
@@ -516,7 +534,7 @@ $$\boxed{M(\mathrm{SiO_2}) = 28{,}1 + 2\times16{,}0 = 60{,}1\ \text{g}\cdot\text
 > Une maille cfc contient 4 atomes ; il y a 8 sites tétraédriques par maille. Masse d'un atome : M/N_A.
 
 #### Solution
-Maille cfc : $8\times\frac{1}{8} + 6\times\frac{1}{2} = 4$ atomes ; sites tétraédriques : 8, occupés pour moitié : 4 atomes. Total :
+Maille cfc : $8\times\frac{1}{8} + 6\times\frac{1}{2} = 4$ atomes ; sites tétraédriques : 8, occupés pour moitié : 4 atomes, aux centres de quatre des huit petits cubes d'arête $a/2$ pris en alternance, soit $(\frac14,\frac14,\frac14)$, $(\frac34,\frac34,\frac14)$, $(\frac34,\frac14,\frac34)$, $(\frac14,\frac34,\frac34)$ en unités de $a$ (schéma : ces quatre atomes, plus ceux des sommets et des centres des faces). Chaque atome a quatre plus proches voisins à $a\sqrt{3}/4$. Total :
 
 $$\boxed{8\ \text{atomes par maille}, \quad \text{coordinence } 4}$$
 
@@ -543,14 +561,14 @@ Réaction fortement **endothermique** (signe + défavorable).
 > Δ_rS°(1) = S°(Si) + S°(O2) − S°(SiO2). Pour Si liquide, ajouter Δ_fusH/T_fus à S°(Si,s).
 
 > [!INDICATION]
-> Lors d'une fusion à T_fus, l'entropie molaire augmente de Δ_fusH/T_fus (relation de Clapeyron à l'équilibre).
+> Lors d'une fusion à T_fus, l'entropie molaire augmente de Δ_fusH/T_fus (changement d'état réversible à T et P fixées : ΔS = ΔH/T).
 
 #### Solution
 $T < 1683$ K : $\Delta_rS^{\circ}(1) = 19 + 205 - 40 = \boxed{+184\ \text{J}\cdot\text{K}^{-1}\cdot\text{mol}^{-1}}$.
 
 $1683 < T < 1883$ K : $S^{\circ}(\mathrm{Si,l}) = 19 + 46\,000/1683 \approx 46{,}3$, donc $\Delta_rS^{\circ}(1) \approx \boxed{+211\ \text{J}\cdot\text{K}^{-1}\cdot\text{mol}^{-1}}$.
 
-Signe + : un gaz est formé, la réaction est **entropique favorable**.
+Signe + : une mole de gaz est formée à partir de phases condensées, le désordre augmente.
 
 ### Q37
 > [!INDICATION]
@@ -575,7 +593,7 @@ Pression négligeable.
 #### Solution
 $$\boxed{k \approx 0{,}21}$$
 
-Dans $1883 < T < 2503$ K, $\Delta_rG^{\circ} = 948 - 0{,}205T \geq 435$ kJ/mol, donc $K^{0} \leq e^{-20} \approx 10^{-9} \ll 0{,}21$ : **non, impossible dans ce domaine**.
+Dans $1883 < T < 2503$ K, $\Delta_rG^{\circ} = 948 - 0{,}205T \geq 435$ kJ/mol, donc $K^{0} \leq e^{-20{,}9} \approx 8\times10^{-10} \ll 0{,}21$ : **non, impossible dans ce domaine**.
 
 ### Q39
 > [!INDICATION]
@@ -587,7 +605,7 @@ $\Delta_rG^{\circ} = -RT\ln(0{,}21) \approx 0{,}0130\,T$ (kJ/mol).
 - Domaine 2503–2628 K : $T \approx 4370$ K, hors domaine.
 - Domaine $T > 2628$ K : $1237 - 0{,}315T = 0{,}0130T$ donne $\boxed{T \approx 3770\ \text{K}}$.
 
-À 3770 K, SiO₂ (éb. 2628 K) et Si (éb. 2503 K) sont **gazeux** : tous les composés sont en phase vapeur. **La méthode n'est pas pertinente** : il faudrait vaporiser le sol lunaire.
+À 3770 K, SiO₂ (éb. 2503 K) et Si (éb. 2628 K) sont **gazeux** : tous les composés sont en phase vapeur. **La méthode n'est pas pertinente** : il faudrait vaporiser le sol lunaire.
 
 > [!PIEGE]
 > Toujours vérifier que la température trouvée appartient bien au domaine de validité de l'expression de Δ_rG° utilisée.
@@ -612,7 +630,7 @@ $$\boxed{\mathrm{CaAl_2Si_2O_8 + CO_2 + 2H_2O \to CaCO_3 + Al_2Si_2O_5(OH)_4}}$$
 
 ### Q41
 > [!INDICATION]
-> Loi des gaz parfaits pour q = PV/(RT) par minute et par personne ; multiplier par 4 personnes et par la durée en minutes ; électrolyse 2H2O → 2H2 + O2 (stœchiométrie 2 pour l'eau, 1 pour H2).
+> Loi des gaz parfaits pour q = PV/(RT) par minute et par personne ; multiplier par 4 personnes et par la durée en minutes ; électrolyse 2H2O → 2H2 + O2 (stœchiométrie 2 pour l'eau et 2 pour H2, par O2).
 
 > [!INDICATION]
 > Convertir les unités : 1 bar = 10⁵ Pa, 1,6 L = 1,6×10⁻³ m³, 20 °C = 293 K.
@@ -624,10 +642,10 @@ Durée : $182\times1440 = 2{,}6208\times10^{5}$ min. O₂ total : $n_{\mathrm{O_
 
 $$\boxed{m_{\mathrm{H_2O}} = 2n_{\mathrm{O_2}}\times18\ \text{g} \approx 2{,}5\times10^{3}\ \text{kg}}$$
 
-$$\boxed{m_{\mathrm{H_2}} = n_{\mathrm{O_2}}\times2\ \text{g} \approx 138\ \text{kg} \ (V \approx 1{,}7\times10^{3}\ \text{m}^{3}\ \text{à 1 bar, 20 °C})}$$
+$$\boxed{m_{\mathrm{H_2}} = 2n_{\mathrm{O_2}}\times2\ \text{g} \approx 276\ \text{kg} \ (V \approx 3{,}4\times10^{3}\ \text{m}^{3}\ \text{à 1 bar, 20 °C})}$$
 
 > [!PIEGE]
-> Ne pas oublier le facteur 4 (habitants) et la stœchiométrie ×2 pour l'eau ; convertir les jours en minutes (182 × 24 × 60).
+> Ne pas oublier le facteur 4 (habitants) et la stœchiométrie ×2 pour l'eau comme pour H₂ (2 H₂O → 2 H₂ + O₂) ; convertir les jours en minutes (182 × 24 × 60).
 
 ### Q42
 > [!INDICATION]
@@ -637,7 +655,7 @@ $$\boxed{m_{\mathrm{H_2}} = n_{\mathrm{O_2}}\times2\ \text{g} \approx 138\ \text
 > 4 électrons par O2 (n = It/4F) ; puissance P = UI ; énergie totale = U × 4F × n_O2 (indépendante de I).
 
 #### Solution
-a) Cathode : $2\mathrm{H_2O} + 2e^{-} \to \mathrm{H_2} + 2\mathrm{OH}^{-}$ ($E^{0} = 0{,}00$ V) ; anode : $2\mathrm{H_2O} \to \mathrm{O_2} + 4\mathrm{H}^{+} + 4e^{-}$ ($E^{0} = 1{,}23$ V). Choix optimal : **platine aux deux électrodes** (surtensions 0,5 V et −0,07 V).
+a) Cathode : $2\mathrm{H}^{+} + 2e^{-} \to \mathrm{H_2}$ en milieu acide ($E^{0} = 0{,}00$ V) ; anode : $2\mathrm{H_2O} \to \mathrm{O_2} + 4\mathrm{H}^{+} + 4e^{-}$ ($E^{0} = 1{,}23$ V). Choix optimal : **platine aux deux électrodes** (surtensions 0,5 V et −0,07 V).
 
 b) Allure i–E : branche cathodique pour $E \lesssim -0{,}07$ V, branche anodique pour $E \gtrsim 1{,}73$ V ; entre les deux, courant résiduel. Tension minimale de cellule (Pt) : $U_{\min} = 1{,}23 + 0{,}5 + 0{,}07 = 1{,}80$ V.
 
@@ -695,6 +713,19 @@ WHERE Tobservatoire.nom = 'Mont Wilson'
 flux = [ligne[2] for ligne in data]
 ```
 
+Extraits de `flux` de 8 h 00 à 13 h 00 (indices 48 à 78, une mesure toutes les 10 min) et tracé :
+
+```python
+import matplotlib.pyplot as plt
+
+extrait = flux[48:79]
+temps = [8 + k / 6 for k in range(len(extrait))]
+plt.plot(temps, extrait)
+plt.show()
+```
+
+Variante qui relit l'heure de chaque ligne de `data` :
+
 ```python
 import matplotlib.pyplot as plt
 
@@ -729,7 +760,7 @@ plt.show()
 #### Solution
 $$v_{\text{lib},T} = \sqrt{\frac{2\mathcal{G}m_T}{R_T}} \approx 11{,}2\ \text{km/s} \qquad v_{\text{lib},L} = \sqrt{\frac{2\mathcal{G}m_L}{R_L}} \approx 2{,}4\ \text{km/s}$$
 
-La vitesse de libération lunaire est ~5 fois plus faible et proche des vitesses thermiques : la queue de Maxwell dépasse $v_{\text{lib},L}$, les molécules s'échappent au fil du temps géologique (vent solaire aidant). **Pas d'atmosphère sur la Lune** → scaphandre indispensable.
+La vitesse de libération lunaire est ~5 fois plus faible et ne vaut qu'environ 5 fois la vitesse quadratique moyenne de N₂ (≈ 0,5 km/s vers 300 K), contre plus de 20 fois sur Terre : la queue de Maxwell dépasse $v_{\text{lib},L}$, les molécules s'échappent au fil du temps géologique (vent solaire aidant). **Pas d'atmosphère sur la Lune** → scaphandre indispensable.
 
 ### Q47
 > [!INDICATION]
@@ -766,5 +797,3 @@ Avec $g_L \approx g_T/6$, une même impulsion donne des bonds 6 fois plus hauts 
 **Pré-requis à revoir** : théorème de Gauss et symétries, référentiels non galiléens et forces d'inertie, lois de Kepler et moment cinétique, équations de Maxwell et relation de dispersion, thermodynamique des gaz parfaits (Laplace, enthalpie) et des réactions, électrochimie (électrolyse, surtensions), bases de données SQL et bases de Python/matplotlib.
 
 **Questions classiques transposables** : Q1/Q3 (Gauss sphère chargée/masse), Q10 (Kepler circulaire), Q12–Q13 (moment cinétique + conservation), Q17–Q18 (atmosphère isotherme), Q21–Q24 (plasma, passe-haut), Q30–Q31 (tuyère, premier principe ouvert), Q37–Q39 ($K^{0}$ et température), Q42 (électrolyse avec surtensions), Q43–Q45 (SQL/Python), Q46 (vitesse de libération).
-
-**Limites** : extraction texte sans OCR fiable — figures non exploitables et quelques formules partiellement lisibles (Q11, Q12, Q25) ; méthode et réponses déductibles du texte données, limites détaillées dans la revue.

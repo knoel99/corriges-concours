@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve de Mathématiques 1 du concours CCINP, filière MP, session 2022 (durée 4 h, **calculatrices interdites**). Le sujet comporte un **exercice** et un **problème** largement indépendants, soit **27 questions** :
@@ -12,17 +14,17 @@
 - **Problème — Intégrales de Fresnel (Q7–Q27)**, en trois parties :
   - **Partie I (Q7–Q14)** : étude de $H(x)=\int_0^x e^{it^2}\,dt$ — régularité, parité, série entière, changement de variable $u=t^2$, intégration par parties, convergence de $\int_0^{+\infty}e^{it^2}\,dt$, méthodes des rectangles en Python ;
   - **Partie II (Q15–Q21)** : calcul des intégrales de Fresnel via $g(x)=\int_{-\infty}^{+\infty}\frac{e^{-x^2(t^2-i)}}{t^2-i}\,dt$ — convergence dominée, dérivation sous le signe intégral, décomposition en éléments simples de $\frac{1}{X^2-i}$, valeur de $g(0)$, puis valeurs de $\int_0^{+\infty}e^{it^2}\,dt$, $\int_0^{+\infty}\cos t^2\,dt$, $\int_0^{+\infty}\sin t^2\,dt$ ;
-  - **Partie III (Q22–Q27)** : étude de $S(x)=\sum_{n\ge1}\frac{e^{inx}}{n}$ sur $]0,2\pi[$ — transformation d'Abel, somme géométrique, comparaison série/intégrale, limite de $I(x)=x\int_1^{+\infty}\frac{e^{itx}}{t}\,dt$ et équivalent de $S(x)$ en $0^+$.
+  - **Partie III (Q22–Q27)** : étude de $S(x)=\sum_{n\ge1}\frac{e^{inx}}{\sqrt n}$ sur $]0,2\pi[$ — transformation d'Abel, somme géométrique, comparaison série/intégrale, limite de $I(x)=\sqrt x\int_1^{+\infty}\frac{e^{itx}}{\sqrt t}\,dt$ et équivalent de $S(x)$ en $0^+$.
 
-**Notions du programme mobilisées** : probabilités discrètes (loi géométrique, fonction génératrice $\mathbb{E}(z^X)$) ; séries entières (exponentielle) et intégration terme à terme ; intégrales à borne variable, IPP, critère de Cauchy pour les intégrales généralisées ; théorèmes de convergence dominée et de dérivation sous le signe $\int$ ; décomposition en éléments simples dans $\mathbb{C}(X)$ ; transformation d'Abel (sommation par parties) ; comparaison série/intégrale ; algorithmique Python (boucles `while`, fonctions, nombres complexes `1j`).
+**Notions du programme mobilisées** : probabilités discrètes (loi géométrique, fonction génératrice $\mathbb{E}(z^X)$) ; séries entières (exponentielle) et intégration terme à terme ; intégrales à borne variable, IPP, intégrales généralisées (intégrabilité, changement de variable) ; théorèmes de convergence dominée et de dérivation sous le signe $\int$ ; décomposition en éléments simples dans $\mathbb{C}(X)$ ; transformation d'Abel (sommation par parties) ; comparaison série/intégrale ; algorithmique Python (boucles `while`, fonctions, nombres complexes `1j`).
 
-**Difficulté et gestion du temps** : 4 h pour 27 questions, soit environ 9 minutes par question en moyenne. Les questions courtes et très classiques (Q2–Q4, Q8, Q15, Q22, Q23) doivent être enchaînées sans s'arrêter ; les quatre questions Python (Q5, Q6, Q13, Q14) sont rapides et rapportent des points sûrs. Les questions plus délicates sont Q11–Q12 (IPP sur une intégrale singulière en 0 — penser à couper en $2\pi$), Q17–Q18 (théorèmes d'intégration sous le signe somme), Q20 (DES dans $\mathbb{C}(X)$ et intégrales de $\frac{1}{t^4+1}$), Q25–Q27 (Abel et comparaisons). **Questions abordables à ne pas manquer** : Q1–Q4, Q6, Q8–Q10, Q13–Q15, Q19, Q22–Q24.
+**Difficulté et gestion du temps** : 4 h pour 27 questions, soit environ 9 minutes par question en moyenne. Les questions courtes et très classiques (Q2–Q4, Q8, Q15, Q22, Q23) doivent être enchaînées sans s'arrêter ; les quatre questions Python (Q5, Q6, Q13, Q14) sont rapides et rapportent des points sûrs. Les questions plus délicates sont Q11–Q12 (IPP sur une intégrale singulière en 0 — penser à couper en $2\pi$), Q17–Q18 (théorèmes d'intégration sous le signe somme), Q20 (DES dans $\mathbb{C}(X)$, intégrales en arctangente, regroupement des termes logarithmiques), Q25–Q27 (comparaison série/intégrale et retour à la partie I). **Questions abordables à ne pas manquer** : Q1–Q4, Q6, Q8–Q10, Q13–Q15, Q19, Q22–Q24.
 
-**Limite de la source** : extraction texte de l'énoncé ; quelques formules (Q10, Q11, Q20, Q21, Q25) y sont partiellement illisibles et ont été restituées par le calcul, avec cohérence interne des résultats (voir la revue). Aucune figure.
+**Source** : énoncé officiel de la banque (PDF), formules relues sur l'original. Aucune figure.
 
 ## Exercice — Deviner un code à 4 chiffres
 
-**Rappel de cours.** Loi géométrique de paramètre $p\in\,]0,1[$ sur $\mathbb{N}^*$ : $\mathbb{P}(X=k)=(1-p)^{k-1}p$ ; fonction génératrice $G_X(z)=\mathbb{E}(z^X)=\sum_k\mathbb{P}(X=k)z^k$, définie au voisinage de 1, avec $\mathbb{E}(X)=G_X'(1)$ (et plus généralement $\mathbb{E}(X(X-1)\cdots(X-k+1))=G_X^{(k)}(1)$). Loi uniforme sur $\{1,\dots,N\}$ : $\mathbb{P}(X=k)=\frac1N$ et $\mathbb{E}(X)=\frac{N+1}{2}$.
+**Rappel de cours.** Loi géométrique de paramètre $p\in\,]0,1[$ sur $\mathbb{N}^*$ : $\mathbb{P}(X=k)=(1-p)^{k-1}p$ ; fonction génératrice $G_X(z)=\mathbb{E}(z^X)=\sum_k\mathbb{P}(X=k)z^k$, de rayon de convergence au moins 1 ; $X$ est d'espérance finie si et seulement si $G_X$ est dérivable en 1, et alors $\mathbb{E}(X)=G_X'(1)$. Loi uniforme sur $\{1,\dots,N\}$ : $\mathbb{P}(X=k)=\frac1N$ et $\mathbb{E}(X)=\frac{N+1}{2}$.
 
 ### Q1
 > [!INDICATION]
@@ -42,7 +44,7 @@ $$
 \boxed{G_X(z)=\frac{pz}{1-(1-p)z}\qquad\left(|z|<\frac{1}{1-p}\right)}
 $$
 
-On dérive : $G_X'(z)=\frac{p}{(1-(1-p)z)^2}$, d'où
+Le rayon de convergence $\frac{1}{1-p}$ est strictement supérieur à 1, donc $G_X$ est dérivable en 1 : $X$ est d'espérance finie et $\mathbb{E}(X)=G_X'(1)$. Or $G_X'(z)=\frac{p}{(1-(1-p)z)^2}$, d'où
 
 $$
 \boxed{\mathbb{E}(X)=G_X'(1)=\frac{1}{p}}
@@ -67,7 +69,13 @@ $$
 > Pour une loi uniforme sur $\{1,\dots,N\}$, $\mathbb{E}(X)=\frac{N+1}{2}$.
 
 #### Solution
-Par symétrie des $10^4$ codes, la position $X$ du bon code est uniforme sur $\{1,\dots,10^4\}$ :
+Notons $N=10^4$. Sachant que les $j-1$ premiers essais ont échoué, il reste $N-j+1$ codes équiprobables, dont le bon : le $j$-ième essai échoue avec la probabilité $\frac{N-j}{N-j+1}$ et réussit avec la probabilité $\frac{1}{N-j+1}$. Par la formule des probabilités composées (produit télescopique), pour $k\in\{1,\dots,N\}$ :
+
+$$
+\mathbb{P}(X=k)=\frac{N-1}{N}\times\frac{N-2}{N-1}\times\cdots\times\frac{N-k+1}{N-k+2}\times\frac{1}{N-k+1}=\frac{1}{N}
+$$
+
+$X$ suit donc la loi uniforme sur $\{1,\dots,10^4\}$ :
 
 $$
 \forall k\in\{1,\dots,10^4\},\quad \mathbb{P}(X=k)=\frac{1}{10^4}
@@ -140,7 +148,7 @@ Vérification : `crypte([4,7,1,4])` renvoie `[9,2,6,9]`, conforme à l'exemple d
 
 Cette partie enchaîne l'étude de la fonction $H(x)=\int_0^x e^{it^2}\,dt$ (Q7–Q10) et la preuve de la convergence de l'intégrale de Fresnel $\int_0^{+\infty}e^{it^2}\,dt$ (Q11–Q12), avant deux questions Python (Q13–Q14).
 
-**Rappels de cours.** Théorème fondamental de l'analyse : si $f$ est continue, $x\mapsto\int_0^x f$ est $C^1$ de dérivée $f$. Série entière de l'exponentielle : $e^z=\sum\frac{z^n}{n!}$ (rayon $+\infty$), intégrable terme à terme sur tout segment. Intégration par parties sur $[a,b]$ avec $a>0$ pour des intégrales singulières en 0. Critère de Cauchy pour les intégrales généralisées : $\int_a^{+\infty}f$ converge ssi $\forall\varepsilon>0,\exists A,\forall x_2>x_1>A,\left|\int_{x_1}^{x_2}f\right|\le\varepsilon$. Méthode des rectangles : $\int_a^b f\approx\frac{b-a}{n}\sum_{k=0}^{n-1}f(a+kh)$.
+**Rappels de cours.** Théorème fondamental de l'analyse : si $f$ est continue, $x\mapsto\int_0^x f$ est $C^1$ de dérivée $f$. Série entière de l'exponentielle : $e^z=\sum\frac{z^n}{n!}$ (rayon $+\infty$), intégrable terme à terme sur tout segment. Intégration par parties sur $[a,b]$ avec $a>0$ pour des intégrales singulières en 0. Intégrales généralisées : $\int_a^{+\infty}f$ converge si et seulement si $x\mapsto\int_a^x f$ a une limite finie en $+\infty$ ; c'est le cas dès que $f$ est intégrable sur $[a,+\infty[$ (par exemple $|f(u)|\le\frac{1}{u^{\alpha}}$ avec $\alpha>1$). Changement de variable par une bijection strictement croissante de classe $C^1$. Méthode des rectangles : $\int_a^b f\approx\frac{b-a}{n}\sum_{k=0}^{n-1}f(a+kh)$.
 
 ### Q7
 > [!INDICATION]
@@ -198,10 +206,10 @@ $$
 > Pour $x>0$, poser $u=t^2$ dans $H(x)=\int_0^x e^{it^2}\,dt$ ; attention à l'expression de $dt$ en fonction de $du$.
 
 #### Solution
-$u=t^2$, $t=\sqrt u$, $dt=\frac{du}{2\sqrt u}$, et $u$ parcourt $[0,x^2]$ :
+$u\mapsto\sqrt u$ est une bijection strictement croissante de classe $C^1$ de $]0,x^2]$ sur $]0,x]$ : le changement de variable $t=\sqrt u$, $dt=\frac{du}{2\sqrt u}$, est licite, et l'intégrale obtenue (généralisée en 0) converge :
 
 $$
-\boxed{H(x)=\int_0^{x^2}\frac{e^{iu}}{2\sqrt u}\,du\qquad(x>0)}
+\boxed{H(x)=\frac12\int_0^{x^2}\frac{e^{iu}}{\sqrt u}\,du\qquad(x>0)}
 $$
 
 > [!PIEGE]
@@ -209,57 +217,55 @@ $$
 
 ### Q11
 > [!INDICATION]
-> Partir de Q10 et écrire $H(x)-H(2\pi)$ comme intégrale sur $[2\pi,x^2]$ (licite car $x^2>2\pi$), puis intégrer par parties en écrivant $e^{iu}=\frac{1}{i}\frac{d}{du}(e^{iu})$.
+> Appliquer Q10 en $x$ et en $\sqrt{2\pi}$ : $H(x)-H(\sqrt{2\pi})$ est une intégrale sur $[2\pi,x^2]$ (l'hypothèse $x>4\pi^2$ assure largement $x^2>2\pi$), puis intégrer par parties en écrivant $e^{iu}=\frac{1}{i}\frac{d}{du}(e^{iu})$.
 
 > [!INDICATION]
 > Le bord inférieur fait intervenir $e^{2\pi i}=1$ ; le reste est une intégrale de $\frac{e^{iu}}{u^{3/2}}$.
 
 #### Solution
-Pour $x>2\pi$ (i.e. $x^2>4\pi^2>2\pi$) :
+Soit $x>4\pi^2$ ; en particulier $x>\sqrt{2\pi}$, donc $x^2>2\pi$. Par Q10 en $x$ et en $\sqrt{2\pi}$ (relation de Chasles) :
 
 $$
-H(x)-H(2\pi)=\int_{2\pi}^{x^2}\frac{e^{iu}}{2\sqrt u}\,du
+H(x)-H(\sqrt{2\pi})=\frac12\int_{2\pi}^{x^2}\frac{e^{iu}}{\sqrt u}\,du
 $$
 
-IPP avec $v=\frac{1}{2\sqrt u}$, $dw=e^{iu}du$, $w=\frac{e^{iu}}{i}$ :
+IPP sur le segment $[2\pi,x^2]$ : on dérive $u\mapsto\frac{1}{2\sqrt u}$ et on primitive $u\mapsto e^{iu}$ en $u\mapsto\frac{e^{iu}}{i}$ :
 
 $$
-H(x)-H(2\pi)=\left[\frac{e^{iu}}{2i\sqrt u}\right]_{2\pi}^{x^2}+\frac{1}{4i}\int_{2\pi}^{x^2}\frac{e^{iu}}{u^{3/2}}\,du
+H(x)-H(\sqrt{2\pi})=\left[\frac{e^{iu}}{2i\sqrt u}\right]_{2\pi}^{x^2}+\frac{1}{4i}\int_{2\pi}^{x^2}\frac{e^{iu}}{u^{3/2}}\,du
 $$
 
+Avec $\frac1i=-i$, $\sqrt{x^2}=x$ et $e^{2i\pi}=1$ :
+
 $$
-\boxed{H(x)-H(2\pi)=-\frac{i\,e^{ix^2}}{2x}+\frac{i}{2\sqrt{2\pi}}-\frac{i}{4}\int_{2\pi}^{x^2}\frac{e^{iu}}{u^{3/2}}\,du}
+\boxed{H(x)-H(\sqrt{2\pi})=-i\,\frac{e^{ix^2}}{2x}+\frac{i}{2\sqrt{2\pi}}-\frac{i}{4}\int_{2\pi}^{x^2}\frac{e^{iu}}{u^{3/2}}\,du}
 $$
 
 > [!PIEGE]
-> On ne peut pas intégrer par parties directement sur $[0,x^2]$ : le bord en $u=0$ de $\frac{e^{iu}}{2i\sqrt u}$ n'existe pas. C'est pourquoi on coupe en $2\pi$ (d'où la condition $x^2>2\pi$).
+> On ne peut pas intégrer par parties directement sur $[0,x^2]$ : le bord en $u=0$ de $\frac{e^{iu}}{2i\sqrt u}$ n'existe pas. C'est pourquoi on coupe en $u=2\pi$, c'est-à-dire en $t=\sqrt{2\pi}$ : c'est $H(\sqrt{2\pi})$, et non $H(2\pi)$, qui vaut $\frac12\int_0^{2\pi}\frac{e^{iu}}{\sqrt u}\,du$.
 
 ### Q12
 > [!INDICATION]
-> Reprendre le calcul de Q11 entre $x_1^2$ et $x_2^2$ (avec $x_2>x_1>2\pi$) pour majorer $|H(x_2)-H(x_1)|$ par une quantité qui tend vers 0 quand $x_1\to+\infty$.
+> Faire tendre $x$ vers $+\infty$ dans l'égalité de Q11 : que devient le terme $\frac{e^{ix^2}}{2x}$ ?
 
 > [!INDICATION]
-> Conclure avec le critère de Cauchy pour les intégrales généralisées.
+> Montrer que $u\mapsto\frac{e^{iu}}{u^{3/2}}$ est intégrable sur $[2\pi,+\infty[$ (son module vaut $\frac{1}{u^{3/2}}$, Riemann) : l'intégrale de Q11 a donc une limite finie.
 
 #### Solution
-Le même IPP sur $[x_1^2,x_2^2]$ donne, avec $|e^{iu}|=1$ :
+Quand $x\to+\infty$ dans Q11 : d'une part $\left|\frac{e^{ix^2}}{2x}\right|=\frac{1}{2x}\to0$ ; d'autre part $\left|\frac{e^{iu}}{u^{3/2}}\right|=\frac{1}{u^{3/2}}$, intégrable sur $[2\pi,+\infty[$ (Riemann, $\frac32>1$), donc $\int_{2\pi}^{x^2}\frac{e^{iu}}{u^{3/2}}\,du$ a une limite finie. Ainsi
 
 $$
-|H(x_2)-H(x_1)|\le\frac{1}{2x_1}+\frac{1}{2x_2}+\frac14\int_{x_1^2}^{x_2^2}u^{-3/2}\,du
+\lim_{x\to+\infty}H(x)=H(\sqrt{2\pi})+\frac{i}{2\sqrt{2\pi}}-\frac{i}{4}\int_{2\pi}^{+\infty}\frac{e^{iu}}{u^{3/2}}\,du
 $$
 
-$$
-|H(x_2)-H(x_1)|\le\frac{1}{2x_1}+\frac{1}{2x_2}+\frac12\left(\frac{1}{x_1}-\frac{1}{x_2}\right)=\frac{1}{x_1}\xrightarrow[x_1\to+\infty]{}0
-$$
-
-Par le critère de Cauchy, $H(x)$ a une limite quand $x\to+\infty$ :
+$H(x)=\int_0^x e^{it^2}\,dt$ a une limite finie quand $x\to+\infty$, ce qui est la définition de la convergence :
 
 $$
 \boxed{\int_0^{+\infty}e^{it^2}\,dt\text{ converge}}
 $$
 
 > [!METHODE]
-> Pour prouver la convergence d'une intégrale généralisée oscillante : IPP pour faire apparaître un reste absolument convergent ($\int u^{-3/2}$) plus un bord qui tend vers 0, puis critère de Cauchy.
+> Pour prouver la convergence d'une intégrale généralisée oscillante : IPP pour faire apparaître un reste absolument convergent ($\int u^{-3/2}$) plus un terme de bord qui a une limite. L'intégrale converge sans que $t\mapsto e^{it^2}$ soit intégrable sur $[0,+\infty[$ (son module vaut 1).
 
 ### Q13
 > [!INDICATION]
@@ -296,7 +302,7 @@ def H(x, n):
 
 Cette partie calcule les intégrales de Fresnel par une fonction auxiliaire $g(x)=\int_{-\infty}^{+\infty}\frac{e^{-x^2(t^2-i)}}{t^2-i}\,dt$ : on montre que $g$ tend vers 0 en $\pm\infty$ (Q17), qu'elle est dérivable avec $g'(x)=-2\sqrt\pi e^{ix^2}$ (Q18–Q19), puis on relie $g$ à $H$ par la valeur de $g(0)$ (Q20–Q21).
 
-**Rappels de cours.** $|e^z|=e^{\operatorname{Re}z}$, $|z|=\sqrt{(\operatorname{Re}z)^2+(\operatorname{Im}z)^2}$. Théorème de convergence dominée : si $f_n\to f$ p.p. et $|f_n|\le g$ intégrable, alors $\int f_n\to\int f$. Théorème de dérivation sous le signe $\int$ : si $\frac{\partial f}{\partial x}$ est dominée (localement en $x$) par une fonction intégrable en $t$, alors $\frac{d}{dx}\int f=\int\frac{\partial f}{\partial x}$. Décomposition en éléments simples dans $\mathbb{C}(X)$ : racines de $X^2-i$. Valeur admise : $\int_{-\infty}^{+\infty}e^{-t^2}\,dt=\sqrt\pi$. Changement de variable $u=xt$ dans une intégrale gaussienne.
+**Rappels de cours.** $|e^z|=e^{\operatorname{Re}z}$, $|z|=\sqrt{(\operatorname{Re}z)^2+(\operatorname{Im}z)^2}$. Théorème de convergence dominée : si $(f_n)$ converge simplement vers $f$ sur l'intervalle $I$ et si $|f_n|\le\varphi$ avec $\varphi$ intégrable sur $I$, alors $\int_I f_n\to\int_I f$. Théorème de dérivation sous le signe $\int$ : si $\frac{\partial f}{\partial x}$ est dominée (localement en $x$) par une fonction intégrable en $t$, alors $\frac{d}{dx}\int f=\int\frac{\partial f}{\partial x}$. Décomposition en éléments simples dans $\mathbb{C}(X)$ : racines de $X^2-i$. Valeur admise : $\int_{-\infty}^{+\infty}e^{-t^2}\,dt=\sqrt\pi$. Changement de variable $u=xt$ dans une intégrale gaussienne.
 
 ### Q15
 > [!INDICATION]
@@ -319,7 +325,7 @@ $$
 > Dominer $|f(x,t)|$ par une fonction intégrable indépendante de $x$ (utiliser Q15), puis conclure par convergence dominée pour la continuité.
 
 #### Solution
-$f(x,-t)=f(x,t)$, donc $g(x)=2\int_0^{+\infty}f(x,t)\,dt$. D'après Q15,
+Pour tout $x$, $t\mapsto f(x,t)$ est continue sur $\mathbb{R}$ ($t^2-i$ ne s'annule pas) et paire : $f(x,-t)=f(x,t)$, donc $g(x)=2\int_0^{+\infty}f(x,t)\,dt$ sous réserve de convergence. D'après Q15,
 
 $$
 |f(x,t)|=\frac{e^{-x^2t^2}}{\sqrt{t^4+1}}\le\frac{1}{\sqrt{t^4+1}}
@@ -333,16 +339,16 @@ $$
 
 ### Q17
 > [!INDICATION]
-> Appliquer le théorème de convergence dominée à $f(x_n,t)$ avec la domination de Q16 ; la limite simple est nulle pour $t\neq0$.
+> Appliquer le théorème de convergence dominée à $f(x_n,t)$ sur $]0,+\infty[$ (parité, Q16) avec la domination de Q16 ; la limite simple y est nulle, alors qu'en $t=0$ la suite $(f(x_n,0))$ ne converge pas.
 
 > [!INDICATION]
 > Pour la limite en $-\infty$, utiliser la parité de $g$ (qui vient de celle de $f$ en $t$).
 
 #### Solution
-Pour $t\neq0$, $e^{-x_n^2t^2}\to0$ donc $f(x_n,t)\to0$ ; comme $|f(x_n,t)|\le\frac{1}{\sqrt{t^4+1}}$ intégrable, la convergence dominée donne
+Par parité (Q16), $g(x_n)=2\int_0^{+\infty}f(x_n,t)\,dt$. Pour tout $t>0$, $|f(x_n,t)|=\frac{e^{-x_n^2t^2}}{\sqrt{t^4+1}}\to0$ : convergence simple vers 0 sur $]0,+\infty[$ (en $t=0$, $f(x_n,0)=i\,e^{ix_n^2}$ ne tend pas vers 0, d'où le choix de l'intervalle ouvert). Comme $|f(x_n,t)|\le\frac{1}{\sqrt{t^4+1}}$, intégrable sur $]0,+\infty[$ et indépendante de $n$, la convergence dominée donne
 
 $$
-\lim_{n}g(x_n)=\int_{-\infty}^{+\infty}0\,dt=0
+\lim_{n}g(x_n)=2\int_0^{+\infty}0\,dt=0
 $$
 
 pour toute suite $x_n\to+\infty$, d'où $\lim_{x\to+\infty}g(x)=0$. La parité $g(-x)=g(x)$ donne aussi
@@ -352,7 +358,7 @@ $$
 $$
 
 > [!METHODE]
-> Pour la limite en l'infini d'une intégrale dépendant d'un paramètre : convergence dominée avec une domination indépendante du paramètre, et limite simple nulle presque partout.
+> Pour la limite en l'infini d'une intégrale dépendant d'un paramètre : convergence dominée avec une domination indépendante du paramètre, et limite simple nulle sur l'intervalle d'intégration (quitte à retirer un point où la convergence simple échoue).
 
 ### Q18
 > [!INDICATION]
@@ -368,7 +374,7 @@ $$
 \left|\frac{\partial f}{\partial x}(x,t)\right|=2|x|e^{-x^2t^2}\le 2M\,e^{-a_0^2t^2}
 $$
 
-intégrable en $t$. Donc $g$ est $C^1$ sur $\mathbb{R}^*$ et
+intégrable en $t$. De plus, pour tout $t$, $x\mapsto f(x,t)$ est $C^1$ ; pour tout $x$, $t\mapsto f(x,t)$ est intégrable (Q16) et $t\mapsto\frac{\partial f}{\partial x}(x,t)$ est continue. Par le théorème de dérivation sous le signe $\int$ (domination sur tout segment), $g$ est $C^1$ sur $]-\infty,0[$ et sur $]0,+\infty[$, donc sur $\mathbb{R}^*$, et
 
 $$
 g'(x)=-2x\int_{-\infty}^{+\infty}e^{-x^2(t^2-i)}\,dt
@@ -396,7 +402,10 @@ $$
 > Les racines de $X^2-i$ sont $\pm e^{i\pi/4}=\pm\frac{1+i}{\sqrt2}$ ; décomposer $\frac{1}{(X-a)(X+a)}$.
 
 > [!INDICATION]
-> Pour $g(0)$, utiliser plutôt $\frac{1}{t^2-i}=\frac{t^2+i}{t^4+1}$ et les intégrales de $\frac{1}{t^4+1}$ et $\frac{t^2}{t^4+1}$ (obtenues via $\frac{t^2\pm\sqrt2 t+1}{t^4+1}=\frac{1}{t^2\mp\sqrt2 t+1}$ et un arctangente).
+> Pour l'intégrale : forme canonique $t^2-\sqrt2\,t+1=\left(t-\frac{\sqrt2}{2}\right)^2+\frac12$ et primitive en arctangente ; l'autre intégrale s'en déduit par $t\mapsto-t$.
+
+> [!INDICATION]
+> Pour $g(0)$ : intégrer la décomposition admise, en regroupant les deux termes en $\frac{2t\mp\sqrt2}{t^2\mp\sqrt2\,t+1}$ (non intégrables séparément) ; leur différence a pour primitive un logarithme de limite nulle en $\pm\infty$.
 
 #### Solution
 Avec $a=\frac{1+i}{\sqrt2}$ (vérifier $a^2=i$) :
@@ -405,34 +414,46 @@ $$
 \boxed{\frac{1}{X^2-i}=\frac{1-i}{2\sqrt2}\left(\frac{1}{X-\frac{1+i}{\sqrt2}}-\frac{1}{X+\frac{1+i}{\sqrt2}}\right)}
 $$
 
-L'énoncé admet ensuite une décomposition réelle faisant intervenir $X^4+1=(X^2-\sqrt2 X+1)(X^2+\sqrt2 X+1)$. On retient $\frac{1}{X^2-i}=\frac{X^2+i}{X^4+1}$. Alors $\frac{t^2-\sqrt2 t+1}{t^4+1}=\frac{1}{t^2+\sqrt2 t+1}$ et, par $u=\sqrt2 t+1$ :
+**Première intégrale.** $t^2-\sqrt2\,t+1=\left(t-\frac{\sqrt2}{2}\right)^2+\frac12$ ne s'annule pas : $t\mapsto\frac{1}{t^2-\sqrt2\,t+1}$ est continue sur $\mathbb{R}$, équivalente à $\frac{1}{t^2}$ en $\pm\infty$, donc intégrable. Une primitive est $t\mapsto\sqrt2\arctan(\sqrt2\,t-1)$ :
 
 $$
-\int_{-\infty}^{+\infty}\frac{t^2-\sqrt2 t+1}{t^4+1}\,dt=\int_{-\infty}^{+\infty}\frac{dt}{(t+\frac{1}{\sqrt2})^2+\frac12}=\pi\sqrt2
-$$
-
-$$
-\boxed{\int_{-\infty}^{+\infty}\frac{t^2-\sqrt2 t+1}{t^4+1}\,dt=\pi\sqrt2}
-$$
-
-Par symétrie $t\mapsto-t$, $\int_{-\infty}^{+\infty}\frac{t^2+\sqrt2 t+1}{t^4+1}\,dt=\pi\sqrt2$. Comme $t^2+1$ est la demi-somme des deux numérateurs, $\int\frac{t^2+1}{t^4+1}=\pi\sqrt2$, et par $t\mapsto1/t$ les deux intégrales $\int\frac{dt}{t^4+1}$ et $\int\frac{t^2 dt}{t^4+1}$ sont égales :
-
-$$
-\boxed{\int_{-\infty}^{+\infty}\frac{dt}{t^4+1}=\int_{-\infty}^{+\infty}\frac{t^2\,dt}{t^4+1}=\frac{\pi\sqrt2}{2}}
-$$
-
-Enfin :
-
-$$
-g(0)=\int_{-\infty}^{+\infty}\frac{dt}{t^2-i}=\int_{-\infty}^{+\infty}\frac{t^2+i}{t^4+1}\,dt
+\int_{-\infty}^{+\infty}\frac{dt}{t^2-\sqrt2\,t+1}=\left[\sqrt2\arctan(\sqrt2\,t-1)\right]_{-\infty}^{+\infty}=\sqrt2\left(\frac\pi2+\frac\pi2\right)
 $$
 
 $$
-\boxed{g(0)=\frac{\pi\sqrt2}{2}+i\frac{\pi\sqrt2}{2}=\frac{(1+i)\pi}{\sqrt2}}
+\boxed{\int_{-\infty}^{+\infty}\frac{dt}{t^2-\sqrt2\,t+1}=\pi\sqrt2}
+$$
+
+**Deuxième intégrale.** Le changement de variable $t\mapsto-t$ échange les deux trinômes :
+
+$$
+\boxed{\int_{-\infty}^{+\infty}\frac{dt}{t^2+\sqrt2\,t+1}=\pi\sqrt2}
+$$
+
+**Valeur de $g(0)$.** $g(0)=\int_{-\infty}^{+\infty}\frac{dt}{t^2-i}$ ; on intègre la décomposition admise. Les termes en $\frac{2t\mp\sqrt2}{t^2\mp\sqrt2\,t+1}$ ne sont pas intégrables séparément (équivalents à $\frac2t$) : on les regroupe.
+
+$$
+\frac{2t-\sqrt2}{t^2-\sqrt2\,t+1}-\frac{2t+\sqrt2}{t^2+\sqrt2\,t+1}=\frac{2\sqrt2\,(t^2-1)}{t^4+1}
+$$
+
+Cette différence est intégrable sur $\mathbb{R}$ (continue, dominée par $\frac{1}{t^2}$ en $\pm\infty$) et a pour primitive $t\mapsto\ln\frac{t^2-\sqrt2\,t+1}{t^2+\sqrt2\,t+1}$, de limite $\ln1=0$ en $+\infty$ comme en $-\infty$ :
+
+$$
+\int_{-\infty}^{+\infty}\left(\frac{2t-\sqrt2}{t^2-\sqrt2\,t+1}-\frac{2t+\sqrt2}{t^2+\sqrt2\,t+1}\right)dt=0
+$$
+
+Par linéarité (trois fonctions intégrables) :
+
+$$
+g(0)=\frac{1-i}{4}\left(\frac{\sqrt2}{2}\times0+i\,\pi\sqrt2+i\,\pi\sqrt2\right)=\frac{(1-i)\,i\,\pi\sqrt2}{2}
+$$
+
+$$
+\boxed{g(0)=\frac{(1+i)\,\pi\sqrt2}{2}=\frac{(1+i)\pi}{\sqrt2}}
 $$
 
 > [!METHODE]
-> Pour $\int_{-\infty}^{+\infty}\frac{dt}{t^4+1}$ : soit DES réelle avec $t^4+1=(t^2+\sqrt2t+1)(t^2-\sqrt2t+1)$ et arctangentes, soit le truc $t\mapsto1/t$ qui échange $\frac{1}{t^4+1}$ et $\frac{t^2}{t^4+1}$ après division par $t^2$ (forme $d(t-1/t)$).
+> Fraction $\frac{1}{at^2+bt+c}$ sans racine réelle : forme canonique puis arctangente. Avant d'intégrer une décomposition terme à terme sur $\mathbb{R}$, vérifier l'intégrabilité de chaque terme : ici les termes en $\frac{u'}{u}$ ne sont intégrables que regroupés.
 
 ### Q21
 > [!INDICATION]
@@ -463,9 +484,9 @@ $$
 
 ## Partie III — Étude d'une série de fonctions
 
-Cette partie établit la convergence de $S(x)=\sum_{n\ge1}\frac{e^{inx}}{n}$ sur $]0,2\pi[$ par la transformation d'Abel (Q22–Q24), puis compare $S(x)$ à une intégrale (Q25) pour trouver un équivalent en $0^+$ (Q26–Q27).
+Cette partie établit la convergence de $S(x)=\sum_{n\ge1}\frac{e^{inx}}{\sqrt n}$ sur $]0,2\pi[$ par la transformation d'Abel (Q22–Q24), puis compare $S(x)$ à une intégrale (Q25) pour trouver un équivalent en $0^+$ (Q26–Q27).
 
-**Rappels de cours.** Transformation d'Abel (sommation par parties) : $\sum a_n(b_n-b_{n-1})=\sum(a_n-a_{n+1})b_n+a_{N+1}b_N-a_1b_0$. Si $(a_n)$ positive décroissante de limite nulle et $(b_n)$ bornée, alors $\sum a_n(b_n-b_{n-1})$ converge (critère d'Abel/Dirichlet). Somme géométrique : $\sum_{k=1}^n r^k=r\frac{1-r^n}{1-r}$ pour $r\neq1$, et $|1-e^{ix}|=2|\sin(x/2)|$. Comparaison série/intégrale : si $|u_k-\int_k^{k+1}v(t)dt|\le\frac{C}{k^2}$, alors $|\sum u_k-\int v|$ est bornée. Croissance comparée : $x\ln x\to0$ en $0^+$.
+**Rappels de cours.** Transformation d'Abel (sommation par parties) : $\sum a_n(b_n-b_{n-1})=\sum(a_n-a_{n+1})b_n+a_{N+1}b_N-a_1b_0$. Si $(a_n)$ positive décroissante de limite nulle et $(b_n)$ bornée, alors $\sum a_n(b_n-b_{n-1})$ converge (critère d'Abel/Dirichlet). Somme géométrique : $\sum_{k=1}^n r^k=r\frac{1-r^n}{1-r}$ pour $r\neq1$, et $|1-e^{ix}|=2|\sin(x/2)|$. Comparaison série/intégrale : si $\left|u_k-\int_k^{k+1}v(t)\,dt\right|\le w_k$ avec $\sum w_k$ convergente (ici série de Riemann d'exposant $\frac32>1$), alors $\left|\sum_{k=1}^N u_k-\int_1^{N+1}v\right|\le\sum_{k\ge1}w_k$ pour tout $N$.
 
 ### Q22
 > [!INDICATION]
@@ -514,7 +535,7 @@ $$
 
 ### Q24
 > [!INDICATION]
-> Appliquer Q22 avec $a_n=\frac1n$ et $b_n=\sum_{k=1}^n e^{ikx}$ (et $b_0=0$) : vérifier que $b_n-b_{n-1}=e^{inx}$.
+> Appliquer Q22 avec $a_n=\frac{1}{\sqrt n}$ et $b_n=\sum_{k=1}^n e^{ikx}$ (et $b_0=0$) : vérifier que $b_n-b_{n-1}=e^{inx}$.
 
 > [!INDICATION]
 > Q23 borne $|b_n|$ par $\frac{1}{\sin(x/2)}$ pour $x\in\,]0,2\pi[$ : la suite $(b_n)$ est bornée.
@@ -526,91 +547,107 @@ $$
 |b_n|=\left|e^{i(n+1)x/2}\frac{\sin(nx/2)}{\sin(x/2)}\right|\le\frac{1}{\sin(x/2)}
 $$
 
-La suite $(b_n)$ est bornée, $(a_n)=(\frac1n)$ est positive décroissante de limite nulle, donc Q22 s'applique :
+La suite $(b_n)$ est bornée, $(a_n)=\left(\frac{1}{\sqrt n}\right)$ est positive décroissante de limite nulle, donc Q22 s'applique à $\sum a_n(b_n-b_{n-1})=\sum\frac{e^{inx}}{\sqrt n}$ :
 
 $$
-\boxed{S(x)=\sum_{n=1}^{+\infty}\frac{e^{inx}}{n}\text{ est définie pour tout }x\in\,]0,2\pi[}
+\boxed{S(x)=\sum_{n=1}^{+\infty}\frac{e^{inx}}{\sqrt n}\text{ est définie pour tout }x\in\,]0,2\pi[}
 $$
 
 ### Q25
 > [!INDICATION]
-> Remarquer que $\frac{e^{i(k+1)x}-e^{ikx}}{ikx}=\frac{e^{ix}-1}{ix}\cdot\frac{e^{ikx}}{k}$, puis sommer l'inégalité admise de $k=1$ à $N$ (les morceaux d'intégrale se recollent).
+> Remarquer que $\frac{e^{i(k+1)x}-e^{ikx}}{ix\sqrt k}=\frac{e^{ix}-1}{ix}\cdot\frac{e^{ikx}}{\sqrt k}$, puis sommer l'inégalité admise de $k=1$ à $N$ (les morceaux d'intégrale se recollent).
 
 > [!INDICATION]
-> Majorer $\sum_{k\ge1}\frac{3}{4k^2}$ par $\frac{\pi^2}{8}$ et passer à la limite $N\to+\infty$.
+> $\sum\frac{1}{k^{3/2}}$ est une série de Riemann convergente : sa somme fournit une constante indépendante de $x$ et de $N$. Passer ensuite à la limite $N\to+\infty$ (Q24 pour la série ; pour l'intégrale, le changement $t=\frac{u^2}{x}$ ramène à Q12).
 
 #### Solution
-En sommant l'inégalité admise :
+Soient $x\in\,]0,2\pi[$ et $k\ge1$. L'inégalité admise s'écrit
 
 $$
-\left|\frac{e^{ix}-1}{ix}\sum_{k=1}^{N}\frac{e^{ikx}}{k}-\int_1^{N+1}\frac{e^{itx}}{t}\,dt\right|\le\sum_{k=1}^{N}\frac{3}{4k^2}\le\frac{\pi^2}{8}
+\left|\frac{e^{ix}-1}{ix}\cdot\frac{e^{ikx}}{\sqrt k}-\int_k^{k+1}\frac{e^{itx}}{\sqrt t}\,dt\right|\le\frac{1}{4k^{3/2}}
 $$
 
-À la limite $N\to+\infty$ (Q24 pour la série, IPP pour l'intégrale) :
+En sommant de $k=1$ à $N$ (relation de Chasles, inégalité triangulaire) :
 
 $$
-\boxed{\exists C>0\ (C=\tfrac{\pi^2}{8}),\ \forall x\in\,]0,2\pi[\ :\ \left|\frac{e^{ix}-1}{ix}\,S(x)-\int_1^{+\infty}\frac{e^{itx}}{t}\,dt\right|\le C}
+\left|\frac{e^{ix}-1}{ix}\sum_{k=1}^{N}\frac{e^{ikx}}{\sqrt k}-\int_1^{N+1}\frac{e^{itx}}{\sqrt t}\,dt\right|\le\sum_{k=1}^{N}\frac{1}{4k^{3/2}}\le C
+$$
+
+où $C=\frac14\sum_{k=1}^{+\infty}\frac{1}{k^{3/2}}>0$ (série de Riemann convergente, $\frac32>1$) ne dépend ni de $x$ ni de $N$. Quand $N\to+\infty$ : la somme partielle tend vers $S(x)$ (Q24), et $\int_1^{+\infty}\frac{e^{itx}}{\sqrt t}\,dt$ converge car le changement de variable $t=\frac{u^2}{x}$ (bijection strictement croissante de classe $C^1$ de $[\sqrt x,+\infty[$ sur $[1,+\infty[$, $\sqrt t=\frac{u}{\sqrt x}$, $dt=\frac{2u}{x}\,du$) la ramène à $\frac{2}{\sqrt x}\int_{\sqrt x}^{+\infty}e^{iu^2}\,du$, convergente d'après Q12. À la limite :
+
+$$
+\boxed{\forall x\in\,]0,2\pi[,\quad\left|\frac{e^{ix}-1}{ix}\,S(x)-\int_1^{+\infty}\frac{e^{itx}}{\sqrt t}\,dt\right|\le C\qquad\text{avec }C=\frac14\sum_{k=1}^{+\infty}\frac{1}{k^{3/2}}}
 $$
 
 ### Q26
 > [!INDICATION]
-> Par le changement $u=tx$, montrer $I(x)=x\int_x^{+\infty}\frac{e^{iu}}{u}\,du$.
+> Faire le changement de variable $t=\frac{u^2}{x}$ pour faire apparaître $e^{iu^2}$ : on retrouve la fonction $H$ de la partie I.
 
 > [!INDICATION]
-> Couper en $\int_x^1+\int_1^{+\infty}$ ; sur $]0,1]$ écrire $e^{iu}=1+(e^{iu}-1)$ avec $|e^{iu}-1|\le u$ ; conclure avec $x\ln x\to0$.
+> On obtient $I(x)=2\int_{\sqrt x}^{+\infty}e^{iu^2}\,du$ ; conclure avec la continuité de $H$ en 0 et la valeur de l'intégrale de Fresnel (Q21).
 
 #### Solution
-$$
-I(x)=x\int_1^{+\infty}\frac{e^{itx}}{t}\,dt=x\int_x^{+\infty}\frac{e^{iu}}{u}\,du
-$$
-
-$\int_1^{+\infty}\frac{e^{iu}}{u}\,du$ converge (IPP), donc $x\int_1^{+\infty}\to0$. Et
+Le changement de variable $t=\frac{u^2}{x}$ de Q25 ($\sqrt t=\frac{u}{\sqrt x}$, $dt=\frac{2u}{x}\,du$, $e^{itx}=e^{iu^2}$) donne
 
 $$
-\int_x^1\frac{e^{iu}}{u}\,du=\int_x^1\frac{du}{u}+\int_x^1\frac{e^{iu}-1}{u}\,du=-\ln x+O(1)
+\int_1^{+\infty}\frac{e^{itx}}{\sqrt t}\,dt=\frac{2}{\sqrt x}\int_{\sqrt x}^{+\infty}e^{iu^2}\,du
 $$
 
-donc $x\int_x^1\frac{e^{iu}}{u}\,du=-x\ln x+O(x)\to0$. D'où
+Donc, en notant $L=\int_0^{+\infty}e^{iu^2}\,du$ (Q12) :
 
 $$
-\boxed{\lim_{x\to0^+}I(x)=0}
+I(x)=2\int_{\sqrt x}^{+\infty}e^{iu^2}\,du=2\left(L-H(\sqrt x)\right)
+$$
+
+$H$ est continue en 0 et $H(0)=0$, donc $H(\sqrt x)\to0$ quand $x\to0^+$. Avec la valeur de $L$ (Q21) :
+
+$$
+\boxed{\lim_{x\to0^+}I(x)=2\int_0^{+\infty}e^{iu^2}\,du=\frac{(1+i)\sqrt{2\pi}}{2}=(1+i)\sqrt{\frac{\pi}{2}}}
 $$
 
 > [!PIEGE]
-> La majoration naïve $|I(x)|\le x\int_x^{+\infty}\frac{du}{u}$ est divergente : il faut exploiter l'oscillation de $e^{iu}$ (ou le développement $e^{iu}=1+O(u)$) près de 0.
+> La majoration $|I(x)|\le\sqrt x\int_1^{+\infty}\frac{dt}{\sqrt t}$ ne donne rien (intégrale divergente) : l'intégrale n'est que semi-convergente, il faut la transformer par changement de variable et non la majorer en module.
 
 ### Q27
 > [!INDICATION]
 > $\frac{e^{ix}-1}{ix}\to1$ quand $x\to0^+$ (taux d'accroissement de l'exponentielle).
 
 > [!INDICATION]
-> Q25 donne $\frac{e^{ix}-1}{ix}S(x)=\frac{I(x)}{x}+O(1)$ ; or $\frac{I(x)}{x}=\int_x^{+\infty}\frac{e^{iu}}{u}\,du=-\ln x+O(1)$ d'après Q26. Conclure.
+> Multiplier l'inégalité de Q25 par $\sqrt x$ : $\sqrt x\int_1^{+\infty}\frac{e^{itx}}{\sqrt t}\,dt=I(x)$ et $C\sqrt x\to0$. En déduire la limite de $\sqrt x\,S(x)$.
 
 #### Solution
+Comme $e^{ix}=1+ix+o(x)$ quand $x\to0$ :
+
 $$
 \frac{e^{ix}-1}{ix}\xrightarrow[x\to0^+]{}1
 $$
 
-Q25 s'écrit $\frac{e^{ix}-1}{ix}S(x)=\frac{I(x)}{x}+O(1)$ avec $\frac{I(x)}{x}\sim-\ln x\to+\infty$ (Q26). Comme $\frac{e^{ix}-1}{ix}\to1$ :
+Notons $\ell=(1+i)\sqrt{\frac{\pi}{2}}\neq0$ la limite de Q26. L'inégalité de Q25 multipliée par $\sqrt x$ donne
 
 $$
-\boxed{S(x)\sim\frac{I(x)}{x}\sim-\ln x\qquad(x\to0^+)}
+\left|\frac{e^{ix}-1}{ix}\,\sqrt x\,S(x)-I(x)\right|\le C\sqrt x\xrightarrow[x\to0^+]{}0
+$$
+
+Donc $\frac{e^{ix}-1}{ix}\,\sqrt x\,S(x)\to\ell$, puis $\sqrt x\,S(x)\to\ell$. Comme $\ell\neq0$ :
+
+$$
+\boxed{S(x)\underset{x\to0^+}{\sim}\frac{\ell}{\sqrt x}=(1+i)\sqrt{\frac{\pi}{2x}}}
 $$
 
 > [!METHODE]
-> En $0^+$, la série $S(x)=\sum\frac{e^{inx}}{n}$ diverge comme $-\ln x$ : c'est le même ordre de grandeur que la série harmonique tronquée à $N\sim1/x$, cohérent avec $\sum_{n\le N}\frac1n\sim\ln N$.
+> En $0^+$, $|S(x)|\sim\sqrt{\frac{\pi}{x}}$ : même ordre de grandeur que la somme $\sum_{n\le N}\frac{1}{\sqrt n}\sim2\sqrt N$ tronquée à $N\sim\frac1x$. Pour obtenir un équivalent, il suffit d'une limite non nulle de $\sqrt x\,S(x)$.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
 - **Probabilités** : fonction génératrice d'une loi géométrique $G(z)=\frac{pz}{1-(1-p)z}$, $\mathbb{E}(X)=G'(1)=\frac1p$ ; tirage sans remise parmi $N$ codes → loi uniforme, $\mathbb{E}(X)=\frac{N+1}{2}$ ; tirage avec remise → loi géométrique, $\mathbb{E}(X)=N$ (Q1–Q4) ; Python : boucle `while` avec compteur d'essais, cryptage par compréhension de liste (Q5–Q6).
-- **Intégrales à borne variable et généralisées** : $H'=e^{ix^2}$ (TFA), parité, série entière intégrée terme à terme ; changement de variable $u=t^2$ ; IPP en coupant en $2\pi$ pour éviter la singularité en 0, puis $|H(x_2)-H(x_1)|\le\frac1{x_1}$ et critère de Cauchy → convergence de $\int_0^{+\infty}e^{it^2}dt$ (Q7–Q12) ; méthode des rectangles `I(f,a,b,n)` et `H(x,n)` (Q13–Q14).
-- **Théorèmes d'intégration sous le signe somme** : convergence dominée (domination par $\frac{1}{\sqrt{t^4+1}}$, limite simple nulle en $\pm\infty$) pour $g$ définie, continue, de limite nulle (Q16–Q17) ; dérivation sous le signe $\int$ sur $\mathbb{R}^*$ avec domination $C e^{-ct^2}$, donnant $g'(x)=-2\sqrt\pi e^{ix^2}$ via $\int e^{-x^2t^2}dt=\frac{\sqrt\pi}{x}$ (Q18–Q19) ; DES dans $\mathbb{C}(X)$ de $\frac{1}{X^2-i}$ et intégrales de $\frac{1}{t^4+1}$ (Q20) ; raccordement $g(x)=g(0)-2\sqrt\pi H(x)$ et valeurs de Fresnel $\frac{(1+i)\sqrt{2\pi}}{4}$, $\frac{\sqrt{2\pi}}{4}$ (Q21).
-- **Séries de fonctions** : transformation d'Abel (lemme d'Abel) + somme géométrique bornée par $\frac{1}{\sin(x/2)}$ → convergence de $S$ sur $]0,2\pi[$ (Q22–Q24) ; comparaison terme à terme série/intégrale $\frac{e^{ikx}}{k}\approx\int_k^{k+1}\frac{e^{itx}}{t}dt$ à $\frac{3}{4k^2}$ près (Q25) ; $I(x)\to0$ et $S(x)\sim-\ln x$ en $0^+$ (Q26–Q27).
+- **Intégrales à borne variable et généralisées** : $H'=e^{ix^2}$ (TFA), parité, série entière intégrée terme à terme ; changement de variable $u=t^2$ ; IPP en coupant en $u=2\pi$ pour éviter la singularité en 0, reste $\int\frac{e^{iu}}{u^{3/2}}du$ absolument convergent → convergence de $\int_0^{+\infty}e^{it^2}dt$ (Q7–Q12) ; méthode des rectangles `I(f,a,b,n)` et `H(x,n)` (Q13–Q14).
+- **Théorèmes d'intégration sous le signe somme** : convergence dominée (domination par $\frac{1}{\sqrt{t^4+1}}$, limite simple nulle en $\pm\infty$) pour $g$ définie, continue, de limite nulle (Q16–Q17) ; dérivation sous le signe $\int$ sur $\mathbb{R}^*$ avec domination $C e^{-ct^2}$, donnant $g'(x)=-2\sqrt\pi e^{ix^2}$ via $\int e^{-x^2t^2}dt=\frac{\sqrt\pi}{x}$ (Q18–Q19) ; DES dans $\mathbb{C}(X)$ de $\frac{1}{X^2-i}$, intégrales $\int_{-\infty}^{+\infty}\frac{dt}{t^2\mp\sqrt2\,t+1}=\pi\sqrt2$ et $g(0)=\frac{(1+i)\pi}{\sqrt2}$ (Q20) ; raccordement $g(x)=g(0)-2\sqrt\pi H(x)$ et valeurs de Fresnel $\frac{(1+i)\sqrt{2\pi}}{4}$, $\frac{\sqrt{2\pi}}{4}$ (Q21).
+- **Séries de fonctions** : transformation d'Abel (lemme d'Abel) + somme géométrique bornée par $\frac{1}{\sin(x/2)}$ → convergence de $S$ sur $]0,2\pi[$ (Q22–Q24) ; comparaison terme à terme série/intégrale, à $\frac{1}{4k^{3/2}}$ près (Q25) ; changement de variable $t=\frac{u^2}{x}$ ramenant à l'intégrale de Fresnel : $I(x)\to(1+i)\sqrt{\frac{\pi}{2}}$ et $S(x)\sim(1+i)\sqrt{\frac{\pi}{2x}}$ en $0^+$ (Q26–Q27).
 
-**Pré-requis à revoir** : lois usuelles discrètes et fonctions génératrices ; séries entières et intégration terme à terme ; IPP et critère de Cauchy pour les intégrales généralisées ; convergence dominée et dérivation sous le signe $\int$ (hypothèses de domination) ; DES dans $\mathbb{C}(X)$ ; transformation d'Abel ; bases de Python (`while`, `input`, compréhensions, `cmath.exp`).
+**Pré-requis à revoir** : lois usuelles discrètes et fonctions génératrices ; séries entières et intégration terme à terme ; IPP, changement de variable et intégrabilité pour les intégrales généralisées ; convergence dominée et dérivation sous le signe $\int$ (hypothèses de domination) ; DES dans $\mathbb{C}(X)$ ; transformation d'Abel ; bases de Python (`while`, `input`, compréhensions, `cmath.exp`).
 
-**Questions classiques transposables à d'autres sujets** : Q1/Q4 (loi géométrique et espérance $1/p$), Q11–Q12 (IPP + Cauchy pour une intégrale oscillante, ex. $\int_0^{+\infty}\frac{\sin t}{t}dt$), Q17 (limite d'une intégrale dépendant d'un paramètre par CD), Q19 (intégrale gaussienne avec paramètre), Q20 (intégrales de $\frac{1}{t^4+1}$), Q22 (lemme d'Abel), Q25–Q27 (comparaison série/intégrale et équivalent en un bord).
+**Questions classiques transposables à d'autres sujets** : Q1/Q4 (loi géométrique et espérance $1/p$), Q11–Q12 (IPP pour une intégrale oscillante, ex. $\int_0^{+\infty}\frac{\sin t}{t}dt$), Q17 (limite d'une intégrale dépendant d'un paramètre par CD), Q19 (intégrale gaussienne avec paramètre), Q20 (intégrales en arctangente), Q22 (lemme d'Abel), Q25–Q27 (comparaison série/intégrale et équivalent en un bord).
 
-**Limites de la source** : extraction texte sans OCR des formules ; les énoncés de Q10, Q11, Q20, Q21, Q25 ont été restitués par le calcul (les résultats sont cohérents entre eux et avec les valeurs classiques des intégrales de Fresnel) — voir la revue. Aucune figure dans le sujet.
+**Source** : énoncé officiel (PDF), formules relues sur l'original. Aucune figure dans le sujet.

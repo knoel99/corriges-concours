@@ -4,9 +4,11 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
-Épreuve spécifique d'informatique de la filière TSI, session 2018 (jeudi 3 mai, 14 h – 17 h, durée 3 h, sans calculatrice) : « Optimisation d'un correcteur PID par un algorithme génétique ». Les réponses se rendent sur un Document Réponse (DR) de 12 pages ; les bibliothèques usuelles sont préchargées :
+Épreuve spécifique d'informatique de la filière TSI, session 2018 (jeudi 3 mai, 14 h – 17 h, durée 3 h, sans calculatrice) : « Optimisation d'un correcteur P.I.D. par un algorithme génétique ». Les réponses se rendent sur un Document Réponse (DR) de 12 pages ; les bibliothèques usuelles sont préchargées :
 
 ```python
 from numpy import min, max, zeros, roots, real
@@ -16,45 +18,42 @@ from matplotlib import pyplot as plt
 from random import random
 ```
 
-Le sujet comporte cinq parties et 29 questions :
+Le sujet comporte six parties et 29 questions :
 
-- **Partie I — Problématique** : schéma de l'asservissement à retour unitaire (consigne $e(p)$, erreur $\varepsilon(p)$, correcteur PID $C(p)$, procédé $G(p)$, sortie $s(p)$), FTBO et FTBF ; Q1 déclare le procédé, du premier ordre, $G(p) = \frac{K}{1+\tau p}$ avec $K = 1{,}13$ et $\tau = 0{,}273$ s, sous la forme `lti(numG, denG)`.
-- **Partie II — Correcteur du système** (Q2 à Q10) : représentation des fonctions de transfert par listes de coefficients (`num`, `den`, puissances décroissantes de $p$) ; produit de polynômes (`multi_listes`) et somme ; FTBO = $C(p)G(p)$ et FTBF = $\frac{\mathrm{FTBO}}{1+\mathrm{FTBO}}$ ; réponse indicielle, temps de réponse à 5 % et dépassement.
-- **Partie III — Règles d'évaluation** (Q11 à Q15) : critère de coût combinant temps de réponse à 5 % ($T_5$) et dépassement relatif ($D_1$) ; fonction d'évaluation d'un correcteur.
-- **Partie IV — Bureau d'étude, algorithme génétique** (Q16 à Q24) : codage binaire des trois paramètres $(K_p, Ti, Td)$ (16 bits par gène, chromosome de 32 bits), population initiale, sélection, croisement à deux points (figure 9), mutation, nouvelle génération et tri.
-- **Partie V — Historique des données, cas concret** (Q25 à Q29) : table `HISTORIQUE(N°, GENE_KP, GENE_TI, GENE_TD, SCORE, APPARITION, DISPARITION)` et cinq requêtes SQL.
+- **Partie I — Problématique** (Q1) : asservissement à retour unitaire, correcteur $C(p)$, système $G(p) = \frac{8}{1 + 1{,}13\,p + 0{,}273\,p^2 + 0{,}0072\,p^3}$, à déclarer avec `lti(numG, denG)`.
+- **Partie II — Correction du système** (Q2 à Q6) : correcteur P.I.D. sous forme de fraction, produit et somme de polynômes représentés par des listes, fonctions de transfert en boucle ouverte et en boucle fermée.
+- **Partie III — Détermination des critères d'optimisation** (Q7 à Q15) : stabilité, temps de réponse à 5 %, dépassement relatif, critère IAE, fonction coût, nombre de combinaisons à tester.
+- **Partie IV — Résolution par un algorithme génétique** (Q16 à Q24) : gènes binaires de 16 caractères, décodage, tri, croisement, mutation, nouvelle génération, élimination des clones.
+- **Partie V — Historique des candidats** (Q25 à Q28) : requêtes SQL sur la table `Historique`.
+- **Partie VI — En conclusion** (Q29) : intérêt de l'algorithme génétique.
 
-**Précision sur les figures.** Plusieurs schémas et blocs de code de l'énoncé utilisent des polices de symboles non restituées par l'extraction texte (les formules y apparaissent illisibles). Là où une valeur numérique n'est pas lisible, la méthode et la réponse déductible du texte sont données, sans inventer de valeur ; la limite est signalée dans la revue.
+Convention de tout le sujet (annexe A.1) : une liste qui représente un polynôme range ses coefficients par puissances **décroissantes** de $p$.
 
 ## Partie I — Problématique
 
-Schéma de l'asservissement à retour unitaire : $u(p) = C(p)\,\varepsilon(p)$ et $s(p) = G(p)\,u(p)$ avec $\varepsilon(p) = e(p) - s(p)$ ; la FTBO vaut $C(p)G(p)$ et la FTBF $\frac{C(p)G(p)}{1+C(p)G(p)}$, de sorte que $s(p) = \mathrm{FTBF}(p)\,e(p)$. Le correcteur est un PID : $C(p) = K_p\left(1 + \frac{1}{T_i p} + T_d p\right)$. Le procédé étudié est du premier ordre : $G(p) = \frac{K}{1+\tau p}$, avec $K = 1{,}13$ et $\tau = 0{,}273$ s.
-
-**I.2 — Système asservi**
+**I.2 — Système à réguler**
 
 ### Q1
 
 #### Solution
 
-$G(p) = \frac{K}{1+\tau p}$, donc le numérateur est le polynôme constant $K$ et le dénominateur $1 + \tau p$. En listant les coefficients par puissances décroissantes de $p$ (convention `scipy.signal.lti`) :
+$N_G(p) = 8$ et $D_G(p) = 0{,}0072\,p^3 + 0{,}273\,p^2 + 1{,}13\,p + 1$. Les coefficients sont rangés par puissances décroissantes de $p$ (annexe A.1) :
 
 ```python
-numG = [1.13]
-denG = [0.273, 1]
+numG = [8]
+denG = [0.0072, 0.273, 1.13, 1]
 G = lti(numG, denG)
 ```
 
-**Remarque.** Une troisième constante figure à côté du schéma de l'énoncé sans être lisible dans le texte extrait ; si le procédé comporte un retard pur $e^{-Tp}$, celui-ci n'entre pas dans la représentation `lti` (qui ne gère que les fractions rationnelles).
+## Partie II — Correction du système
 
-## Partie II — Correcteur du système
-
-**II.1 — Déclaration du correcteur PID**
+**II.1 — Définition du correcteur P.I.D.**
 
 ### Q2
 
 #### Solution
 
-$C(p) = K_p\left(1 + \frac{1}{T_i p} + T_d p\right) = \frac{K_p T_i T_d\, p^2 + K_p T_i\, p + K_p}{T_i p}$ :
+$C(p) = K_p\left(1 + \frac{1}{T_i p} + T_d p\right) = \frac{K_p T_i T_d\, p^2 + K_p T_i\, p + K_p}{T_i p}$, soit $N_C(p) = K_p T_i T_d\,p^2 + K_p T_i\,p + K_p$ et $D_C(p) = T_i\,p$ :
 
 ```python
 def correcteur(Kp, Ti, Td):
@@ -67,410 +66,421 @@ numC, denC = correcteur(Kp, Ti, Td)
 
 Le dénominateur a un coefficient constant nul (présence du terme intégrateur $\frac{1}{T_i p}$).
 
-**II.2 — FTBO et FTBF par listes de coefficients**
+**II.2 — Détermination des fonctions de transfert en boucle ouverte et en boucle fermée**
 
 ### Q3
 
 #### Solution
 
-`multi_listes(A, B)` renvoie la liste des coefficients du produit des deux polynômes de coefficients `A` et `B` (convolution des listes) :
+Avec `P = [a, b, c]` et `Q = [r, s]` : `deg_max = (3-1) + (2-1) = 3`, donc `P1`, `Q1` et `R` sont des listes de 4 zéros. Les lignes 6 à 9 recopient `P` et `Q` au début de `P1` et `Q1` : `P1 = [a, b, c, 0]`.
 
-```python
-def multi_listes(A, B):
-    R = [0] * (len(A) + len(B) - 1)
-    for i in range(len(A)):
-        for k in range(len(B)):
-            R[i + k] = R[i + k] + A[i] * B[k]
-    return R
-```
+- **Avant la boucle `for k`** (ligne 11) : `Q1 = [r, s, 0, 0]` (elle valait `[0, 0, 0, 0]` à sa création, ligne 4).
+- Déroulement de la double boucle, `R[k]` recevant la somme des `P1[i]*Q1[k-i]` pour $i$ de 0 à $k$ :
+  - $k = 0$ : `R[0] = a*r` ;
+  - $k = 1$ : `R[1] = a*s + b*r` ;
+  - $k = 2$ : $i = 0$ ajoute `a*Q1[2] = 0`, $i = 1$ ajoute `b*s`. **Pour $k = 2$ et $i = 1$ : `R = [a*r, a*s + b*r, b*s, 0]`**. Puis $i = 2$ ajoute `c*r` ;
+  - $k = 3$ : seul le terme $i = 2$ est non nul, `R[3] = c*s`.
+- **À la fin de l'exécution** : `R = [a*r, a*s + b*r, b*s + c*r, c*s]`.
 
-Trace demandée : à l'itération $(i = 1,\ k = 2)$, on ajoute $A[1] \times B[2]$ à `R[3]` (car $i + k = 3$). Le produit des numérateurs de la boucle ouverte est :
+**Que fait `multi_listes` ?** Elle renvoie la liste des coefficients du produit des deux polynômes dont `P` et `Q` sont les listes de coefficients, l'élément d'indice $k$ étant le coefficient de $p^k$ (puissances croissantes) :
 
-$$Q_1 = \text{multi\_listes(numC, numG)} = [K_p T_i T_d K,\ K_p T_i K,\ K_p K]$$
-
-**Que fait `multi_listes` ?** Elle multiplie deux polynômes représentés par leurs listes de coefficients et renvoie la liste des coefficients du produit (de longueur `len(A) + len(B) - 1`).
+$$(a + b\,p + c\,p^2)(r + s\,p) = ar + (as + br)\,p + (bs + cr)\,p^2 + cs\,p^3$$
 
 ### Q4
 
 #### Solution
 
-La fonction `multi` applique `multi_listes` aux numérateurs et aux dénominateurs de deux fonctions de transfert :
-
 ```python
-def multi(num1, den1, num2, den2):
-    num = multi_listes(num1, num2)
-    den = multi_listes(den1, den2)
-    return num, den
+def inverse(liste):
+    liste_r = []
+    for i in range(len(liste)):
+        liste_r.append(liste[len(liste) - 1 - i])
+    return liste_r
 ```
+
+La liste d'entrée n'est pas modifiée ; `inverse([1, 2, 3])` renvoie `[3, 2, 1]`.
 
 ### Q5
 
 #### Solution
 
-La somme de deux polynômes s'obtient en complétant la liste la plus courte par des zéros du côté des constantes, puis en ajoutant terme à terme :
+$F_1(p) \times F_2(p) = \frac{N_1(p)\,N_2(p)}{D_1(p)\,D_2(p)}$ : on multiplie les numérateurs entre eux et les dénominateurs entre eux. `multi_listes` travaille en puissances croissantes : on inverse les listes avant le produit, puis on inverse le résultat pour revenir aux puissances décroissantes.
 
 ```python
-def somme_listes(A, B):
-    n = max(len(A), len(B))
-    R = [0] * n
-    for i in range(len(A)):
-        R[i] = R[i] + A[i]
-    for i in range(len(B)):
-        R[i] = R[i] + B[i]
-    return R
+def multi_FT(num1, den1, num2, den2):
+    num = inverse(multi_listes(inverse(num1), inverse(num2)))
+    den = inverse(multi_listes(inverse(den1), inverse(den2)))
+    return num, den
 ```
 
+**Remarque.** Le produit de `multi_listes` est symétrique : inverser les deux listes d'entrée inverse exactement la liste de sortie. `multi_listes(num1, num2)` donne donc déjà la même liste que la ligne ci-dessus. En revanche, inverser **seulement** le résultat (sans inverser les entrées) rangerait les coefficients à l'envers.
 ### Q6
 
 #### Solution
 
-FTBO = $C(p)G(p)$ et FTBF = $\frac{\mathrm{FTBO}}{1+\mathrm{FTBO}}$, donc :
+Les deux listes sont rangées par puissances décroissantes : les termes constants sont **à la fin**. On aligne donc les listes à droite, en ajoutant la plus courte aux derniers éléments de la plus longue.
 
 ```python
-numBO, denBO = multi(numC, denC, numG, denG)
-numBF = numBO
-denBF = somme_listes(denBO, numBO)
-FTBF = lti(numBF, denBF)
+def somme_poly(P, Q):
+    if len(P) >= len(Q):
+        grand, petit = P, Q
+    else:
+        grand, petit = Q, P
+    somme = []
+    for c in grand:
+        somme.append(c)
+    d = len(grand) - len(petit)
+    for i in range(len(petit)):
+        somme[d + i] = somme[d + i] + petit[i]
+    return somme
 ```
 
-Avec les listes de Q1 et Q2 : `denBO = multi_listes([Ti, 0], [0.273, 1]) = [0.273*Ti, Ti, 0]` et
+Exemple : `somme_poly([1, 2], [1, 0, 0, 5])` renvoie `[1, 0, 1, 7]`, c'est-à-dire $(p + 2) + (p^3 + 5) = p^3 + p + 7$. La fonction `FTBF` de l'énoncé s'en sert pour former $D_F = N_O + D_O$. On n'écrit pas `max(len(P), len(Q))` : le `max` importé est celui de `numpy`, qui attend une liste.
 
-$$\text{denBF} = [\,0{,}273\,T_i + K_p T_i T_d K,\ T_i + K_p T_i K,\ K_p K\,]$$
+## Partie III — Détermination des critères d'optimisation
+
+**III.2 — Stabilité**
 
 ### Q7
 
 #### Solution
 
-Réponse indicielle de la boucle fermée à un échelon unitaire, tracée avec `step` et `pyplot` :
+Le système est stable si toutes les racines de $P(p)$ ont une partie réelle strictement négative.
 
 ```python
-t = linspace(0, 10, 1000)
-t, s = step(FTBF, T=t)
-plt.plot(t, s)
-plt.xlabel('t (s)')
-plt.ylabel('s(t)')
-plt.grid()
-plt.show()
+def stabilite(P):
+    parties_reelles = real(roots(P))
+    stable = True
+    for x in parties_reelles:
+        if x >= 0:
+            stable = False
+    return stable
 ```
 
-(`step(FTBF, T=t)` renvoie les instants `t` et la réponse `s` ; on peut aussi utiliser `step(FTBF)` qui choisit le vecteur temps.)
+Variante en une ligne : `return max(real(roots(P))) < 0`.
 
-**II.3 — Temps de réponse à 5 % et dépassement**
+**III.3 — Critères usuels d'optimisation**
 
 ### Q8
 
 #### Solution
 
-La fonction donnée parcourt `s` à l'envers ($j$ de `len(s)-1` à 0) et s'arrête au premier indice où `s[j]` et `s[j-1]` encadrent $0{,}95\,s_{\text{fin}}$ (montée) ou $1{,}05\,s_{\text{fin}}$ (descente), avec $s_{\text{fin}} = s[-1]$. Elle renvoie donc $T_5 = t[j]$, le **temps de réponse à 5 %** : le dernier instant auquel la réponse franchit la bande $[0{,}95\,s_{\text{fin}}; 1{,}05\,s_{\text{fin}}]$ ; pour tout $t' \geq T_5$, la réponse reste dans la bande à ±5 % autour de la valeur finale. Le balayage à l'envers garantit qu'on retient la dernière entrée dans la bande (cas avec dépassement au-delà de 105 %), ce qui est bien la définition du temps de réponse à 5 %. Précaution : $s_{\text{fin}}$ doit être non nul.
+- `s_fin = s[-1]` est la dernière valeur calculée : c'est la valeur finale $s_\infty$ (approchée).
+- La boucle parcourt les indices **en partant de la fin** : `j = len(t) - tt - 1` vaut `len(t) - 1`, puis `len(t) - 2`, etc.
+- Le test est vrai quand, entre les instants `t[j-1]` et `t[j]`, la réponse **entre dans la bande** $[0{,}95\,s_\infty\,;\,1{,}05\,s_\infty]$ : soit par le bas (`s[j-1] < 0.95*s_fin < s[j]`), soit par le haut (`s[j-1] > 1.05*s_fin > s[j]`).
+- Comme on remonte le temps et qu'on s'arrête (`break`) au premier franchissement rencontré, il s'agit du **dernier** franchissement : après `t[j]`, la réponse ne sort plus de la bande. C'est la définition du temps de réponse à 5 %.
+- Le franchissement réel a lieu entre deux points calculés : $t_{j-1} < T_{5\%} \leq t_j$. La fonction renvoie `t[j]`, la borne supérieure de cet intervalle.
+
+**Conclusion : la valeur renvoyée est une valeur approchée de $T_{5\%}$, à un pas de temps près, et elle le majore.** (Si la réponse ne quitte jamais la bande, la fonction renvoie 0.)
 
 ### Q9
 
 #### Solution
 
-Version robuste, qui renvoie le premier instant à partir duquel la réponse reste dans la bande à ±5 % :
+On remonte depuis la fin tant que le point précédent est encore dans la bande :
 
 ```python
 def Temps_reponse(s, t):
     s_fin = s[-1]
-    j = len(s) - 1
-    while j >= 0 and abs(s[j] - s_fin) <= 0.05 * s_fin:
+    j = len(t) - 1
+    while j > 0 and s[j-1] >= 0.95*s_fin and s[j-1] <= 1.05*s_fin:
         j = j - 1
-    return t[j + 1]
+    T5 = t[j]
+    return T5
 ```
 
-On balaie depuis la fin tant que la réponse est dans la bande ; `j` s'arrête sur le dernier indice hors bande, donc $T_5 = t[j+1]$ (et `t[0]` si la réponse n'est jamais sortie de la bande, `j = -1`).
+À la sortie de la boucle, soit `s[j-1]` est hors de la bande alors que tous les points suivants y sont (on renvoie `t[j]`, comme la fonction d'origine), soit `j = 0` : la réponse n'est jamais sortie de la bande et `T5 = t[0] = 0`.
 
 ### Q10
 
 #### Solution
 
-Le dépassement relatif (en %) vaut $D_1 = \frac{s_{\max} - s_{\text{fin}}}{s_{\text{fin}}} \times 100$ :
+$D_1 = \frac{s_{max} - s_\infty}{s_\infty}$, avec $s_\infty$ approchée par la dernière valeur de `s` :
 
 ```python
 def depassement(s, t):
-    s_fin = s[-1]
+    s_inf = s[-1]
     s_max = max(s)
-    D1 = 100 * (s_max - s_fin) / s_fin
+    D1 = (s_max - s_inf) / s_inf
     return D1
 ```
 
-$D_1$ est nul si la réponse est monotone sans dépassement (on peut renvoyer `max(0, D1)` si l'on veut un dépassement positif).
+Le résultat est un rapport (0,05 pour 5 %), comme la référence `D10 = 0.05` de la fonction coût. L'argument `t` n'est pas utilisé.
 
-## Partie III — Règles d'évaluation
-
-Règles générales : le correcteur recherché doit être **stable**, **assez rapide** et **le plus précis possible** ; on évalue chaque correcteur par son temps de réponse à 5 % ($T_5$) et son dépassement relatif ($D_1$), combinés en un coût $k$ à minimiser, avec des seuils imposés sur $T_5$ et $D_1$. Les valeurs numériques des seuils et des poids figurent sur une formule de l'énoncé illisible dans le texte extrait : on les note symboliquement.
+**III.4 — Critère de la valeur absolue de l'intégrale de l'erreur**
 
 ### Q11
 
 #### Solution
 
-La fonction critère prend la réponse indicielle $(t, s)$ et renvoie le couple $(T_5, D_1)$ :
+**Méthode des trapèzes.** Sur chaque intervalle $[t_i, t_{i+1}]$, l'aire sous $|\varepsilon(t)| = |1 - s(t)|$ est approchée par celle d'un trapèze :
+
+$$IAE \approx \sum_{i=0}^{n-2} \frac{|1 - s_i| + |1 - s_{i+1}|}{2}\,(t_{i+1} - t_i)$$
 
 ```python
-def critere(t, s):
-    T5 = Temps_reponse(s, t)
-    D1 = depassement(s, t)
-    return T5, D1
+def critere_IAE(s, t):
+    IAE = 0
+    for i in range(len(t) - 1):
+        IAE = IAE + (abs(1 - s[i]) + abs(1 - s[i+1])) / 2 * (t[i+1] - t[i])
+    return IAE
 ```
+
+L'intégrale jusqu'à $+\infty$ est limitée à la durée de simulation : l'erreur tend vers 0 (action intégrale), la partie négligée est très petite. La méthode des rectangles, `IAE = IAE + abs(1 - s[i]) * (t[i+1] - t[i])`, est aussi acceptée.
+
+**III.5 — Fonction coût**
 
 ### Q12
 
 #### Solution
 
-La fonction coût combine les deux grandeurs, par exemple $k = \alpha\,T_5 + \beta\,D_1$ (poids $\alpha, \beta > 0$ lus sur la figure de l'énoncé), avec une pénalité si les seuils sont dépassés :
+Avec $k_1 = k_2 = k_3 = 1$, la fonction renvoie la moyenne des trois critères rapportés à ceux du réglage de référence :
 
-```python
-def cout(T5, D1):
-    k = alpha * T5 + beta * D1
-    if T5 > T_max or D1 > D_max:
-        k = k + PENALITE
-    return k
-```
+$$\text{cout} = \frac{1}{3}\left(\frac{T_5}{T_{50}} + \frac{D_1}{D_{10}} + \frac{IAE}{IAE_0}\right)$$
 
-Le correcteur est d'autant meilleur que $k$ est petit.
+Pour le réglage de référence, chaque rapport vaut 1, donc le coût vaut 1. Les trois critères sont positifs, donc le coût est positif. **La configuration est meilleure que la référence si la valeur renvoyée est dans l'intervalle $[0\,;\,1[$.**
 
 ### Q13
 
 #### Solution
 
-Évaluation complète d'un correcteur $(K_p, T_i, T_d)$ : on construit le correcteur, on ferme la boucle, on simule la réponse à un échelon, puis on calcule le coût :
-
 ```python
-def calcul_cout_correcteur(Kp, Ti, Td):
-    numC, denC = correcteur(Kp, Ti, Td)
-    numBO, denBO = multi(numC, denC, numG, denG)
-    numBF = numBO
-    denBF = somme_listes(denBO, numBO)
-    BF = lti(numBF, denBF)
-    t = linspace(0, 10, 1000)
-    t, s = step(BF, T=t)
-    T5 = Temps_reponse(s, t)
-    D1 = depassement(s, t)
-    return cout(T5, D1)
+def calcul_coef_correcteur(Ip, Ii, Id):
+    Kpmin, Kpmax = 0.01, 100
+    Timin, Timax = 0.01, 100
+    Tdmin, Tdmax = 0, 50
+    Kp = (Kpmax - Kpmin) * Ip / (2**16 - 1) + Kpmin
+    Ti = (Timax - Timin) * Ii / (2**16 - 1) + Timin
+    Td = (Tdmax - Tdmin) * Id / (2**16 - 1) + Tdmin
+    return Kp, Ti, Td
 ```
+
+Chacun des trois entiers prend $2^{16}$ valeurs (de 0 à $2^{16} - 1$). Le nombre de combinaisons est :
+
+$$\left(2^{16}\right)^3 = 2^{48} = 2^8 \times \left(2^{10}\right)^4 \approx 256 \times 10^{12} \approx 2{,}6 \times 10^{14}$$
+
+La valeur exacte est $2^{48} \approx 2{,}8 \times 10^{14}$ : l'ordre de grandeur est de quelques centaines de milliers de milliards.
 
 ### Q14
 
 #### Solution
 
-Dans la « boîte » du DR, la fonction reprend le code de Q13 en utilisant les variables externes du correcteur PID (`numC, denC` et le procédé `numG, denG` déclarés dans le programme principal) ; elle renvoie le coût $k$ du correcteur, en complexité $O(\mathrm{len}(t))$ à cause de la simulation indicielle.
+Les lignes 2 à 5 sont fournies (la ligne 2 du DR appelle la fonction de Q13). On complète :
+
+```python
+def calcul_cout(Ip, Ii, Id):
+    Kp, Ti, Td = calcul_coef_correcteur(Ip, Ii, Id)
+    numC, denC = correcteur(Kp, Ti, Td)
+    num_BO, den_BO = multi_FT(numG, denG, numC, denC)
+    num_BF, den_BF = FTBF(num_BO, den_BO)
+    stable = stabilite(den_BF)
+    if stable:
+        t, s = rep_Temp(Kp, Ti, Td)
+        T5 = Temps_reponse(s, t)
+        D1 = depassement(s, t)
+        IAE = critere_IAE(s, t)
+        cout = ponderation_cout(T5, D1, IAE)
+    else:
+        cout = 100
+    return cout
+```
+
+`rep_Temp` renvoie le temps puis la sortie, d'où `t, s = rep_Temp(...)` ; les fonctions de critère attendent `(s, t)`.
 
 ### Q15
 
 #### Solution
 
-La tolérance $10^{-3}$ sert à comparer des flottants (éviter les tests d'égalité exacts) et de critère d'arrêt de l'algorithme génétique : on compare deux scores avec `abs(k1 - k2) < 1e-3`, et on arrête les itérations lorsque le meilleur coût n'évolue plus de plus de $10^{-3}$ entre deux générations.
+Durée d'un test exhaustif : $2^{48} \times 10{,}3 \times 10^{-3} \approx 2{,}8 \times 10^{14} \times 10^{-2} \approx 2{,}9 \times 10^{12}$ s. Une année dure environ $3{,}2 \times 10^{7}$ s, soit **environ 90 000 ans de calcul**. **Il n'est pas envisageable de tester toutes les combinaisons** : il faut une méthode qui n'explore qu'une petite partie des cas, d'où l'algorithme génétique.
 
-## Partie IV — Bureau d'étude (algorithme génétique)
+## Partie IV — Résolution par un algorithme génétique
 
-Principe (figure 7) : initialisation d'une population de chromosomes binaires ; à chaque génération, sélection des meilleurs individus, croisement et mutation, puis itération $n = n + 1$ ; arrêt après un nombre fixé de générations ou quand le critère d'arrêt ($10^{-3}$, Q15) est atteint. Chaque paramètre $(K_p, T_i, T_d)$ est codé sur 16 bits (chromosome de 32 bits = deux gènes de 16 bits, séparés par les masques $1111111111111111\,0000000000000000$ et $0000000000000000\,1111111111111111$). Les domaines des paramètres lus sur l'énoncé sont $K_p \in [0{,}01; 2{,}11]$, $T_i \in [0{,}01; 1{,}00]$, $T_d \in [0; 5{,}0]$ ; la valeur réelle est obtenue par proportionnalité : $x = \min + (\max - \min)\frac{g}{65535}$.
+**IV.2 — Initialisation des candidats**
 
 ### Q16
 
 #### Solution
 
-Génération d'un chromosome de 32 bits aléatoires :
-
-```python
-def genere_chromosome():
-    c = ''
-    for i in range(32):
-        if random() < 0.5:
-            c = c + '1'
-        else:
-            c = c + '0'
-    return c
-```
+`genererGene(n)` construit un gène aléatoire : `random()` renvoie un flottant de $[0, 1[$, donc `int(random()*2)` vaut 0 ou 1 avec la même probabilité ; `str` le convertit en caractère, ajouté à la chaîne `b2`, et cela `n` fois. La valeur renvoyée (notée `gen2` dans l'annexe A.3, `b2` dans le listing) est une **chaîne de caractères** (`str`) de `n` caractères `'0'` ou `'1'`. Chaque paramètre prenant $2^{16}$ valeurs, un gène a 16 caractères : **`n = 16`**.
 
 ### Q17
 
 #### Solution
 
-Génération de la population initiale de $N$ individus :
+Un candidat est une liste de trois gènes ; on en crée 100 :
 
 ```python
-def genere_population(N):
-    pop = []
-    for i in range(N):
-        pop.append(genere_chromosome())
-    return pop
+def generer_liste_initiale(n):
+    CandidatS = []
+    for i in range(100):
+        Candidat = [genererGene(n), genererGene(n), genererGene(n)]
+        CandidatS.append(Candidat)
+    return CandidatS
 ```
 
 ### Q18
 
 #### Solution
 
-Conversion d'une liste de bits en chaîne, puis en entier (décodage du chromosome) :
+Le premier caractère est le bit de poids faible : le caractère d'indice $i$ a pour poids $2^i$. Dans `'1001001000000000'`, les `'1'` sont aux indices 0, 3 et 6 :
 
-```python
-def liste_vers_chaine(L):
-    c = ''
-    for b in L:
-        c = c + str(b)
-    return c
-
-v = int(c, 2)          # valeur entière du chromosome sur 32 bits
-```
-
-Extraction des deux gènes de 16 bits avec les masques de la figure :
-
-```python
-m_haut = 0b11111111111111110000000000000000
-m_bas  = 0b00000000000000001111111111111111
-g1 = (v & m_haut) >> 16
-g2 = v & m_bas
-```
+$$2^0 + 2^3 + 2^6 = 1 + 8 + 64 = \boxed{73}$$
 
 ### Q19
 
 #### Solution
 
-Programme principal : population initiale, évaluation de chaque individu, puis boucle des générations (sélection, croisement, mutation, tri) jusqu'au critère d'arrêt :
-
 ```python
-pop = genere_population(N)
-scores = []
-for c in pop:
-    v = int(c, 2)
-    Kp, Ti, Td = decode(v)          # Q18 + proportionnalité dans les domaines
-    scores.append(calcul_cout_correcteur(Kp, Ti, Td))
-
-n = 0
-while n < NB_GEN:
-    pop = nouvelle_generation(pop, scores, p_mut)   # Q24
-    scores = [calcul_cout_correcteur(*decode(int(c, 2))) for c in pop]
-    n = n + 1
+def decodage(b2):
+    b10 = 0
+    for i in range(len(b2)):
+        b10 = b10 + float(b2[i]) * 2**i
+    return b10
 ```
+
+`decodage('1001001000000000')` renvoie `73.0`.
+
+**IV.3 — Tri et sélection des candidats**
 
 ### Q20
 
 #### Solution
 
-Le « bureau d'étude » est l'algorithme génétique lui-même : il explore le domaine des paramètres $(K_p, T_i, T_d)$ (codés en binaire), évalue chaque individu par le coût de Q12-Q14, fait évoluer la population (croisement, mutation) et renvoie le meilleur individu, c'est-à-dire le triplet $(K_p, T_i, T_d)$ de coût minimal — le correcteur optimal proposé au bureau d'études.
+C'est un **tri par insertion** : pour chaque indice `i`, on cherche parmi les éléments déjà triés `L[0:i]` la position `p` de `L[i]` (boucle `while`), puis on le retire (`pop`) et on l'insère à cette position (`insert`). Les candidats sont rangés par coût croissant. En notant $n$ la longueur de `L` :
+
+- **meilleur cas** (liste déjà triée) : le test `if` est toujours faux, une seule comparaison par élément, soit $n - 1$ comparaisons : complexité **linéaire, $O(n)$** ;
+- **pire cas** (liste triée dans l'ordre inverse) : l'élément d'indice `i` est comparé aux `i` précédents, soit de l'ordre de $\frac{n(n-1)}{2}$ comparaisons : complexité **quadratique, $O(n^2)$**.
+
+Chaque comparaison appelle deux fois `perf`, donc `calcul_cout` : c'est elle qui domine le temps de calcul.
+
+**IV.4 — Croisement des candidats**
 
 ### Q21
 
 #### Solution
 
-Croisement à deux points (figure 9 : découpage, croisement, recollage) : on coupe les deux parents aux positions $i$ et $j$, on échange les segments centraux :
+Pour chacun des trois gènes, l'enfant 1 garde les caractères 1 à 4 et 13 à 16 du parent 1 (indices 0 à 3 et 12 à 15) et reçoit les caractères 5 à 12 du parent 2 (indices 4 à 11) ; l'enfant 2 fait l'inverse.
 
 ```python
-def croisement(c1, c2, i=5, j=12):
-    e1 = c1[:i] + c2[i:j] + c1[j:]
-    e2 = c2[:i] + c1[i:j] + c2[j:]
-    return e1, e2
+def croisement(P1, P2):
+    E1 = []
+    E2 = []
+    for k in range(3):
+        E1.append(P1[k][:4] + P2[k][4:12] + P1[k][12:])
+        E2.append(P2[k][:4] + P1[k][4:12] + P2[k][12:])
+    return E1, E2
 ```
 
-Vérification sur la figure 9 : avec `c1 = "10001001000011100"` et `c2 = "00101001001100100"`, on obtient `e1 = "10001001001111100"` (enfant 1) et `e2 = "00101001000000100"` (enfant 2), conformes à la figure.
+Vérification sur l'exemple de l'énoncé, premier gène : `'1111' + '00000000' + '1111' = '1111000000001111'` ; troisième gène : `'1111' + '00001111' + '0000' = '1111000011110000'`. Ce sont bien les gènes de `E1`.
 
 ### Q22
 
 #### Solution
 
-Lecture de la chaîne binaire comme entier, puis extraction des gènes (voir Q18) ; la commande demandée est `v = int(chaine, 2)` (la chaîne étant une suite de 32 caractères '0'/'1'). Les deux gènes de 16 bits sont ensuite convertis en valeurs réelles dans leurs domaines par proportionnalité (Q16-Q18).
+`mutation(E, i, j)` inverse le caractère d'indice `j` du gène d'indice `i`. Ici `i = 1` désigne le deuxième gène, `'0000000000000000'`, et `j = 12` son treizième caractère, qui vaut `'0'` : il devient `'1'`. La commande renvoie :
+
+```python
+['1111111111111111', '0000000000001000', '1111111100000000']
+```
+
+(la liste `Candidat` est elle-même modifiée).
 
 ### Q23
 
 #### Solution
 
-Mutation : on parcourt le chromosome bit à bit et on inverse chaque bit avec une petite probabilité $p$ (tirage `random()`) :
+Deuxième boucle : 30 couples tirés parmi les candidats d'indices 1 à 19 (le meilleur, d'indice 0, est exclu), chaque couple donnant deux enfants mutés.
 
 ```python
-def mutation(c, p):
-    r = ''
-    for b in c:
-        if random() < p:
-            if b == '0':
-                r = r + '1'
-            else:
-                r = r + '0'
-        else:
-            r = r + b
-    return r
+def nouvGeneration(L):  # L la liste actuelle des candidats
+    L_new = L
+    for i in range(10):
+        E1, E2 = croisement(L[0], L[int(random()*19)+1])
+        L_new.append(mutation(E1, int(random()*3), int(random()*16)))
+        L_new.append(mutation(E2, int(random()*3), int(random()*16)))
+    for i in range(30):
+        a = int(random()*19) + 1
+        b = int(random()*19) + 1
+        while b == a:
+            b = int(random()*19) + 1
+        E1, E2 = croisement(L[a], L[b])
+        L_new.append(mutation(E1, int(random()*3), int(random()*16)))
+        L_new.append(mutation(E2, int(random()*3), int(random()*16)))
+    return L_new
 ```
+
+`int(random()*19) + 1` est un entier de 1 à 19. La boucle `while` évite de croiser un candidat avec lui-même. Bilan : $20 + 2 \times 10 + 2 \times 30 = 100$ candidats.
 
 ### Q24
 
 #### Solution
 
-Construction de la nouvelle génération : tri des individus par coût croissant (les meilleurs en tête), puis croisement deux à deux des parents consécutifs et mutation des enfants :
+On compare chaque candidat à ceux qui le précèdent ; tant qu'il est le clone de l'un d'eux, on le remplace par un candidat tiré au hasard.
 
 ```python
-def nouvelle_generation(pop, scores, p_mut):
-    ordre = sorted(range(len(pop)), key=lambda k: scores[k])
-    new = []
-    for k in range(0, len(pop) - 1, 2):
-        e1, e2 = croisement(pop[ordre[k]], pop[ordre[k + 1]])
-        new.append(mutation(e1, p_mut))
-        new.append(mutation(e2, p_mut))
-    if len(pop) % 2 == 1:
-        new.append(pop[ordre[-1]])      # on conserve le meilleur individu (élitisme)
-    return new
+def doublons(L):
+    for i in range(1, len(L)):
+        while L[i] in L[:i]:
+            L[i] = [genererGene(n), genererGene(n), genererGene(n)]
+    return L
 ```
 
-## Partie V — Historique des données, cas concret
+Deux candidats sont égaux si leurs trois gènes sont identiques. La première occurrence est conservée : les 20 meilleurs, placés en tête de liste, ne sont jamais remplacés. `n` est la variable globale du programme (16).
 
-Les résultats du bureau d'étude sont consignés dans une base de données : table `HISTORIQUE(N°, GENE_KP, GENE_TI, GENE_TD, SCORE, APPARITION, DISPARITION)` — pour chaque individu testé, ses trois gènes, son score (coût), le nombre de fois où il est apparu et disparu dans la population au fil des générations.
+## Partie V — Historique des candidats
+
+Les numéros d'itération vont de 0 à 49 (`range(cycle)`). Un candidat est présent de l'itération `apparition` à l'itération `disparition` incluses.
 
 ### Q25
 
 #### Solution
 
-Le score minimal (meilleur coût) de l'historique :
-
-```sql
-SELECT MIN(SCORE) FROM HISTORIQUE;
-```
+**But** : obtenir le plus petit score de la table, c'est-à-dire le coût du meilleur candidat trouvé par l'algorithme. **Résultat** sur l'extrait du tableau 2 : **0,618248479198** (candidat d'`Id` 65).
 
 ### Q26
 
 #### Solution
 
-Pourcentage d'individus dont le score est inférieur à la moyenne (requête avec sous-requête et agrégat) :
-
 ```sql
-SELECT 100.0 * SUM(CASE WHEN SCORE < (SELECT AVG(SCORE) FROM HISTORIQUE)
-                        THEN 1 ELSE 0 END) / COUNT(*) AS pourcentage
-FROM HISTORIQUE;
+SELECT disparition - apparition FROM Historique
+WHERE score = (SELECT MIN(score) FROM Historique);
 ```
+
+**Résultat** : le meilleur candidat (`Id` 65) apparaît à l'itération 21 et est encore présent à l'itération 49, la dernière : **$49 - 21 = 28$**. **Conclusion** : le meilleur candidat est trouvé dès l'itération 21 et les 28 itérations suivantes n'apportent aucune amélioration. On peut arrêter l'algorithme avant la 50e itération, par exemple dès que le meilleur candidat n'a pas changé depuis un nombre fixé d'itérations.
 
 ### Q27
 
 #### Solution
 
-Individus dont l'apparition reste inférieure à 15 et la disparition supérieure à 15 (requête écrite dans l'énoncé sous la forme `15 > APPARITION AND 15 < DISPARITION`) :
-
-```sql
-SELECT * FROM HISTORIQUE
-WHERE APPARITION < 15 AND DISPARITION > 15;
-```
+**But** : obtenir les identifiants des candidats apparus strictement avant l'itération 15 et disparus strictement après, c'est-à-dire les candidats présents à l'itération 15 qui existaient déjà avant elle et lui ont survécu. **Résultat** sur l'extrait du tableau 2 : les `Id` **46** (itérations 12 à 16) et **50** (itérations 13 à 18).
 
 ### Q28
 
 #### Solution
 
-Moyennes des trois gènes sur tout l'historique :
+Un candidat est présent à l'itération 20 s'il est apparu au plus tard à l'itération 20 et a disparu au plus tôt à l'itération 20 :
 
 ```sql
-SELECT AVG(GENE_KP), AVG(GENE_TI), AVG(GENE_TD) FROM HISTORIQUE;
+SELECT AVG(gene_Kp), AVG(gene_Ti), AVG(gene_Td) FROM Historique
+WHERE apparition <= 20 AND disparition >= 20;
 ```
+
+(Si l'on compte les itérations à partir de 0, la 20e porte le numéro 19 : on remplace alors 20 par 19.)
+
+## Partie VI — En conclusion
 
 ### Q29
 
 #### Solution
 
-Tous les systèmes (individus) étudiés par le bureau d'étude :
+Sur la figure 7, la réponse $s_{gene}(t)$ obtenue par l'algorithme génétique monte plus vite que la réponse $s_{prat}(t)$ du réglage pratique : elle entre dans la bande à ±5 % plus tôt (vers 0,1 s au lieu de 0,123 s), dépasse moins la consigne (environ 2 % au lieu de 5 %) et l'aire entre la courbe et la consigne est plus petite. L'erreur finale est nulle dans les deux cas. Le score du meilleur candidat, 0,618, est inférieur à 1 : le coût est réduit d'environ 38 % par rapport à la référence.
 
-```sql
-SELECT * FROM HISTORIQUE;
-```
-
-Le nombre de systèmes étudiés s'obtient par `SELECT COUNT(*) FROM HISTORIQUE;`.
+**L'algorithme génétique est donc pertinent** : il améliore le réglage en évaluant seulement quelques milliers de combinaisons (au plus $50 \times 80$ nouveaux candidats), alors que le test des $2^{48}$ combinaisons est impossible (Q15). Ses limites : le résultat dépend de tirages aléatoires et rien ne garantit que l'optimum trouvé soit le meilleur possible ; une trentaine d'itérations ont été inutiles ici (Q26) ; enfin le réglage obtenu ($K_p \approx 65$, bien plus grand que $K_{p0} = 2{,}33$) reste à valider sur le système réel, qui limite la commande.
 
 ## Bilan
 
-- **Représentation des fonctions de transfert** : listes `num`/`den` de coefficients par puissances décroissantes de $p$, objets `scipy.signal.lti` ; le produit de deux FT se fait par convolution des listes (`multi_listes`), la somme par addition terme à terme après complétion par des zéros (`somme_listes`) ; FTBF = $\frac{\mathrm{FTBO}}{1+\mathrm{FTBO}}$.
-- **Correcteur PID** : $C(p) = K_p\left(1 + \frac{1}{T_i p} + T_d p\right) = \frac{K_p T_i T_d p^2 + K_p T_i p + K_p}{T_i p}$, soit `num = [Kp*Ti*Td, Kp*Ti, Kp]`, `den = [Ti, 0]`.
-- **Réponse indicielle** : `t = linspace(...)`, `t, s = step(FTBF, T=t)` ; temps de réponse à 5 % lu en balayant la réponse depuis la fin tant qu'elle reste dans la bande à ±5 % de $s_{\text{fin}}$ ; dépassement $D_1 = 100\frac{s_{\max}-s_{\text{fin}}}{s_{\text{fin}}}$ (en %).
-- **Algorithme génétique** : chromosome binaire (16 bits par paramètre), `int(c, 2)` et masques pour décoder, croisement à deux points (échanger le segment central), mutation bit à bit avec `random() < p`, tri par score, élitisme ; arrêt sur un nombre de générations ou une amélioration inférieure à $10^{-3}$.
-- **SQL** : agrégats `MIN`, `AVG`, `COUNT(*)`, `SUM(CASE WHEN ...)`, sous-requêtes scalaires ; la table `HISTORIQUE` stocke les gènes, le score et les apparitions/disparitions de chaque individu.
+- **Polynômes et listes** : coefficients par puissances décroissantes pour `lti` ; produit par double boucle (`multi_listes`), somme en alignant les listes à droite (`somme_poly`) ; $BF = \frac{N_O}{N_O + D_O}$.
+- **Correcteur P.I.D.** : $C(p) = \frac{K_p T_i T_d\,p^2 + K_p T_i\,p + K_p}{T_i\,p}$.
+- **Critères** : stabilité par le signe des parties réelles des pôles (`roots`, `real`) ; temps de réponse à 5 % par parcours depuis la fin ; dépassement relatif ; IAE par la méthode des trapèzes ; coût égal à 1 pour la référence, à minimiser.
+- **Taille du problème** : $2^{48} \approx 2{,}8 \times 10^{14}$ combinaisons, environ 90 000 ans à 10,3 ms l'une.
+- **Algorithme génétique** : gènes en chaînes de 16 caractères (poids faible en premier), tri par insertion ($O(n)$ à $O(n^2)$), croisement par tranches, mutation d'un caractère, 100 candidats par génération, suppression des clones.
+- **SQL** : `MIN`, `AVG`, sous-requête pour retrouver la ligne du meilleur score, conditions sur `apparition` et `disparition`.

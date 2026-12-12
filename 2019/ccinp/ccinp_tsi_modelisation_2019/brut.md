@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de modélisation de la filière TSI, durée 3 heures, calculatrices interdites. Le sujet comporte **trois parties indépendantes**, pour **41 questions** au total, autour de l'étude d'une **platine vinyle** :
@@ -51,15 +53,15 @@ Sur le document réponse DR1 (section du plateau dans le demi-plan $(r,z)$, $r \
 ```text
  z
  ↑
- H ├───────────┬──────┬───────╲
-   │           │ vol2 │        ╲ vol 3
-   │   vol 1   │r2–r3 │         ╲
-   │  r1──r2   │z∈[H−e,H]  vol 3 ╲
-   │           ├──────┤            ╲
-   │           │      │             ╲
- 0 └───────────┴──────┴──────────────╲──→ r
-   O          r1     r2     r3        r4  r5
-   vol 1 : hachures 30° droite ; vol 2 : 30° gauche ; vol 3 : 60° droite
+ H ┤   ┌─────┬────────────────────────┬─────┐
+H−e┤   │     ├────────────────────────┤     │╲
+   │   │  1  │                        │  3  │ ╲
+   │   │     │         (vide)         │     │  ╲
+ 0 └───┴─────┴────────────────────────┴─────┴───╲──→ r
+   O   r1    r2                       r3    r4  r5
+   1 : de r1 à r2, sur toute la hauteur H (hachures à 30° à droite)
+   2 : bande de r2 à r3, entre H−e et H (hachures à 30° à gauche)
+   3 : de r3 à r5, bord oblique de B(r4, H) à A(r5, 0) (hachures à 60° à droite)
 ```
 
 Les trois volumes sont disjoints deux à deux (aux frontières près, de mesure nulle) et leur réunion est la section entière du plateau : c'en est une **partition**. Le moment d'inertie étant additif sur une partition du solide,
@@ -160,7 +162,7 @@ $$\boxed{\omega_p(t) = \omega_{fin}\left(1 - e^{-\mu_{ff}t/J}\right) = \frac{C_{
 
 $$\frac{d\omega_p}{dt} = \frac{\omega_{fin}}{\tau}\,e^{-t/\tau} > 0 \quad \text{pour } t \geq 0.$$
 
-La vitesse $\omega_p$ est **strictement croissante** sur $[0, +\infty[$, avec $\omega_p(0) = 0$ et
+Le signe vient de $\omega_{fin} > 0$ : il faut $C_{nom} > C_{fs}$ pour que le plateau démarre. La vitesse $\omega_p$ est donc **strictement croissante** sur $[0, +\infty[$, avec $\omega_p(0) = 0$ et
 
 $$\lim_{t \to +\infty} \omega_p(t) = \omega_{fin}.$$
 
@@ -216,7 +218,7 @@ Avec l'approximation donnée $e^{-2\mu_{ff}/J} = e^{-0{,}4} \simeq 0{,}656$ :
 
 $$\omega_p(2) \simeq 11 \times (1 - 0{,}656) = 11 \times 0{,}344 = 3{,}784 \approx 3{,}8\ \mathrm{rad\cdot s^{-1}}.$$
 
-Fréquence de rotation en $t = 2$ s : $N_p(2) = \dfrac{60\,\omega_p(2)}{2\pi} = \dfrac{30\,\omega_p(2)}{\pi} \simeq \dfrac{30 \times 3{,}784}{3{,}14} \approx 36{,}1$ tours·min$^{-1}$.
+Fréquence de rotation en $t = 2$ s : $N_p(2) = \dfrac{60\,\omega_p(2)}{2\pi} = \dfrac{30\,\omega_p(2)}{\pi} = \dfrac{330\,(1-e^{-0{,}4})}{\pi}$ tours·min$^{-1}$ (valeur exacte), soit $N_p(2) \simeq \dfrac{30 \times 3{,}784}{3{,}14} \approx 36{,}1$ tours·min$^{-1}$.
 
 $$\boxed{\omega_p(2) = 11(1-e^{-0{,}4}) \simeq 3{,}8\ \mathrm{rad\cdot s^{-1}}, \qquad N_p(2) \simeq 36\ \text{tours}\cdot\text{min}^{-1}.}$$
 
@@ -284,7 +286,7 @@ $$\boxed{R(\theta_p(t)) = R_{ext} - \frac{h}{2\pi}\,\theta_p(t).}$$
 
 La composante horizontale de l'action de la tête est la force de frottement diamant/vinyle, de norme
 
-$$\boxed{\|\vec F_{pointe}\| = f_{dv}\,P_{t\ête} = 0{,}3 \times 30\cdot10^{-3} = 9\cdot10^{-3}\ \mathrm{N}.}$$
+$$\boxed{\|\vec F_{pointe}\| = f_{dv}\,P_{tete} = 0{,}3 \times 30\cdot10^{-3} = 9\cdot10^{-3}\ \mathrm{N}.}$$
 
 ### Q20
 
@@ -294,7 +296,7 @@ $$\boxed{\|\vec F_{pointe}\| = f_{dv}\,P_{t\ête} = 0{,}3 \times 30\cdot10^{-3} 
 
 $$J\,\ddot\theta_p = \sum \mathcal{M}_z.$$
 
-Moments selon $\vec z$ : $C_p(t)$ (couple moteur), $-C_{fs}$ (frottement sec), $-\mu_{ff}\dot\theta_p$ (frottement fluide). Le poids, les actions de la liaison pivot et la composante verticale $\vec P_{t\ête}$ de l'action de la tête ont un moment nul selon $\vec z$. La composante horizontale $\vec F_{pointe}$, perpendiculaire à $OM(\theta_p)$, a pour moment $-R(\theta_p)\,\|\vec F_{pointe}\|$, avec (Q18) $R(\theta_p) = R_{ext} - \frac{h\theta_p}{2\pi}$ :
+Moments selon $\vec z$ : $C_p(t)$ (couple moteur), $-C_{fs}$ (frottement sec), $-\mu_{ff}\dot\theta_p$ (frottement fluide). Le poids, les actions de la liaison pivot et la composante verticale $\vec P_{tete}$ de l'action de la tête ont un moment nul selon $\vec z$. La composante horizontale $\vec F_{pointe}$, perpendiculaire à $OM(\theta_p)$, a pour moment $-R(\theta_p)\,\|\vec F_{pointe}\|$, avec (Q18) $R(\theta_p) = R_{ext} - \frac{h\theta_p}{2\pi}$ :
 
 $$-R(\theta_p)\,F = -R_{ext}F + \frac{F h}{2\pi}\,\theta_p.$$
 
@@ -304,7 +306,7 @@ $$J\ddot\theta_p = C_p(t) - C_{fs} - \mu_{ff}\dot\theta_p - R_{ext}F + \frac{Fh}
 
 soit, après réarrangement,
 
-$$\boxed{J\ddot\theta_p(t) + \mu_{ff}\dot\theta_p(t) - \frac{\|\vec F_{pointe}\|\,h}{2\pi}\,\theta_p(t) = C_p(t) - C_{fs} - R_{ext}\,\|\vec F_{pointe}\||. \quad (6)}$$
+$$\boxed{J\ddot\theta_p(t) + \mu_{ff}\dot\theta_p(t) - \frac{\|\vec F_{pointe}\|\,h}{2\pi}\,\theta_p(t) = C_p(t) - C_{fs} - R_{ext}\,\|\vec F_{pointe}\|. \quad (6)}$$
 
 ### Q21
 
@@ -344,17 +346,23 @@ D'où $A = \dfrac{m\,r_-}{r_+ - r_-}$ et $B = -\dfrac{m\,r_+}{r_+ - r_-}$, et fi
 
 $$\boxed{\theta(t) = m\left[1 + \frac{r_-\,e^{r_+ t} - r_+\,e^{r_- t}}{r_+ - r_-}\right].}$$
 
+Avec $r_\pm = \dfrac{-\mu_{ff} \pm \sqrt{\Delta}}{2J}$ (Q21), donc $r_+ - r_- = \dfrac{\sqrt{\Delta}}{J}$, la solution s'écrit en fonction de $m$ et $\Delta$ :
+
+$$\theta(t) = m\left[1 - \frac{\sqrt{\Delta} + \mu_{ff}}{2\sqrt{\Delta}}\,e^{\frac{-\mu_{ff} + \sqrt{\Delta}}{2J}\,t} - \frac{\sqrt{\Delta} - \mu_{ff}}{2\sqrt{\Delta}}\,e^{\frac{-\mu_{ff} - \sqrt{\Delta}}{2J}\,t}\right].$$
+
 ### Q24
 
 #### Solution
 
-Après la phase de démarrage, la fréquence $N_p$ **augmente très légèrement** au cours de la lecture (sur $[1;30]$ min) : lorsque la tête progresse sur la spirale d'Archimède, le rayon $R(\theta_p(t))$ diminue (de 150 mm vers 75 mm), donc le bras de levier de la force de frottement de la pointe diminue et le couple résistant $F\cdot R(\theta_p)$ diminue ; à couple moteur constant, la vitesse de régime augmente légèrement.
+Après la phase de démarrage, la fréquence $N_p$ **augmente très légèrement**, de façon quasi linéaire, au cours de la lecture (troisième tracé de la figure 9 : d'environ $32{,}8$ à $33{,}1$ tours·min$^{-1}$ sur $[1;30]$ min) : lorsque la tête progresse sur la spirale d'Archimède, le rayon $R(\theta_p(t))$ diminue (de 150 mm vers 75 mm), donc le bras de levier de la force de frottement de la pointe diminue et le couple résistant $F\cdot R(\theta_p)$ diminue ; à couple moteur constant, la vitesse de régime augmente légèrement.
 
 ### Q25
 
 #### Solution
 
-En régime quasi établi ($\ddot\theta_p \approx 0$), l'équation (6) se réduit approximativement à
+Lecture de la figure 9 (troisième tracé) : sur $[1;30]$ min, $N_p$ reste comprise entre $32{,}8$ et $33{,}1$ tours·min$^{-1}$ environ. L'écart à 33 tours·min$^{-1}$ ne dépasse pas $0{,}2$ tours·min$^{-1}$, soit $0{,}2/33 \approx 0{,}6\ \%$, inférieur aux $2\ \%$ tolérés.
+
+Le modèle redonne ces valeurs : en régime quasi établi ($\ddot\theta_p \approx 0$), l'équation (6) se réduit approximativement à
 
 $$\mu_{ff}\,\omega_p \approx C_p - C_{fs} - F\,R(\theta_p).$$
 
@@ -376,7 +384,7 @@ $$\boxed{\text{Sur } [1;30]\ \text{min, } \omega_p \text{ respecte le cahier des
 
 #### Solution
 
-Les trois courants forment un système triphasé équilibré : sur la figure 11, $i_b$ est en retard de $2\pi/3$ sur $i_a$, et $i_c$ en avance de $2\pi/3$ (leur somme est nulle à chaque instant). La comparaison avec $i_b = I_m\cos(\theta_c - \Psi)$ donne :
+Lecture de la figure 11 : en $\theta_c = 0$, $i_a = I_m$ et $i_b = i_c = -I_m/2$, d'où $\cos\Psi = -1/2$ ; $i_b$ atteint son maximum $I_m$ en $\theta_c = 2\pi/3$, $i_c$ en $\theta_c = 4\pi/3$. Les trois courants forment un système triphasé équilibré : $i_b$ est en retard de $2\pi/3$ sur $i_a$, et $i_c$ en avance de $2\pi/3$ (leur somme est nulle à chaque instant). La comparaison avec $i_b = I_m\cos(\theta_c - \Psi)$ donne :
 
 $$\boxed{\Psi = \frac{2\pi}{3}\ \mathrm{rad}.}$$
 
@@ -384,15 +392,15 @@ $$\boxed{\Psi = \frac{2\pi}{3}\ \mathrm{rad}.}$$
 
 #### Solution
 
-D'après la figure 13 : $u = +E$ sur $[\delta, \pi-\delta]$, ce qui impose K1 et K4 fermés (K2, K3 ouverts) ; $u = -E$ sur $[\pi+\delta, 2\pi-\delta]$, ce qui impose K2 et K3 fermés (K1, K4 ouverts) ; $u = 0$ ailleurs, avec K1 et K3 fermés (autour de 0) ou K2 et K4 fermés (autour de $\pi$). Tableau des commutations du DR2 :
+D'après la figure 13 : $u = +E$ sur $[\delta, \pi-\delta]$, ce qui impose K1 et K4 fermés (K2, K3 ouverts) ; $u = -E$ sur $[\pi+\delta, 2\pi-\delta]$, ce qui impose K2 et K3 fermés (K1, K4 ouverts) ; $u = 0$ ailleurs, les deux bornes de la bobine étant alors reliées au même pôle de la source (K1 et K3 fermés, ou K2 et K4 fermés). La colonne K1 est imposée par le DR2 (O, F, F, O, O) et K2 est toujours le complément de K1, comme K4 celui de K3 : deux interrupteurs d'un même bras ne sont jamais fermés ensemble (court-circuit de $E$) ni ouverts ensemble (le courant de la bobine doit pouvoir circuler). Autour de $0$ et de $2\pi$, K1 est ouvert : $u = 0$ s'obtient avec K2 et K4 fermés ; autour de $\pi$, K1 est fermé : $u = 0$ s'obtient avec K1 et K3 fermés. Tableau des commutations du DR2 :
 
 | $\theta_u$ | K1 | K2 | K3 | K4 | $u$ |
 |---|---|---|---|---|---|
-| $[0; \delta]$ | F | O | F | O | 0 |
+| $[0; \delta]$ | O | F | O | F | 0 |
 | $[\delta; \pi-\delta]$ | F | O | O | F | $+E$ |
-| $[\pi-\delta; \pi+\delta]$ | O | F | O | F | 0 |
+| $[\pi-\delta; \pi+\delta]$ | F | O | F | O | 0 |
 | $[\pi+\delta; 2\pi-\delta]$ | O | F | F | O | $-E$ |
-| $[2\pi-\delta; 2\pi]$ | F | O | F | O | 0 |
+| $[2\pi-\delta; 2\pi]$ | O | F | O | F | 0 |
 
 ### Q28
 
@@ -433,17 +441,18 @@ Avec $R = 4\ \Omega$ et $L = 25\ \mathrm{mH} = 2{,}5\cdot10^{-2}$ H : $\omega_0 
 
 ```text
 G (dB)
- −12 ───────────────╮
-                     ╲  −20 dB/déc
-                      ╲
-                       └────────┬─────────→ log10 ω
-                              2,2   (ω0 = 160 rad/s)
+ −12 ───────────────┐
+                    ·╲
+                    · ╲   pente −20 dB/décade
+                    ·  ╲  (−32 dB à 1 600 rad/s, −48 dB à 10^4 rad/s)
+     ───────────────┴───────────────→ log10 ω
+                   2,2   (ω0 = 160 rad/s ; courbe réelle : −15 dB)
 
 Φ (°)
-   0 ────────────────╮
-                     │ −45°
-                  −90│
-                     └─────────────────────→ log10 ω
+   0 ───────────────┐
+ −45 · · · · · · · ·┼   (courbe réelle : −45° en ω0)
+ −90                └───────────────→ log10 ω
+                   2,2
 ```
 
 C'est un filtre **passe-bas** : le gain est maximal à fréquence nulle et tend vers 0 quand $\omega \to \infty$ (l'inductance s'oppose aux variations rapides du courant).
@@ -455,14 +464,13 @@ C'est un filtre **passe-bas** : le gain est maximal à fréquence nulle et tend 
 Sur $[-3\pi; 3\pi]$, $u$ est le prolongement périodique (période $2\pi$) du signal de la figure 13 : créneaux $+E$ sur $[\delta, \pi-\delta]$ modulo $2\pi$, $-E$ sur $[\pi+\delta, 2\pi-\delta]$ modulo $2\pi$, nul ailleurs.
 
 ```text
-u
- +E ───╮  ╭────╮   ╭────╮   ╭────╮  ╭──
-       │  │    │   │    │   │    │  │
-  0 ───┘  └───┘   └───┘   └───┘  └──┘───
- −E ───╮  ╭────╮   ╭────╮   ╭────╮  ╭──
-       └──┘    └───┘   └───┘   └───┘
-   ←──┼───┼───┼───┼───┼───┼───┼───┼──→ θu
-     −3π  −2π  −π   0   π   2π  3π
+ u
+ +E             ┌──────┐            ┌──────┐            ┌──────┐
+  0  ─┐      ┌──┘      └──┐      ┌──┘      └──┐      ┌──┘      └─
+ −E   └──────┘            └──────┘            └──────┘
+     ┴─────────┴─────────┴─────────┴─────────┴─────────┴─────────┴──→ θu
+    −3π       −2π       −π         0         π         2π        3π
+     paliers nuls : largeur 2δ, centrés sur les multiples de π
 ```
 
 Pour tout $\theta_u$, $u(-\theta_u) = -u(\theta_u)$ (les créneaux positifs et négatifs sont symétriques par rapport à l'origine) : la fonction $u$ est **impaire**.
@@ -503,17 +511,21 @@ Gain correspondant :
 
 $$G(\omega_1) = \frac{1}{\sqrt{R^2 + (L\omega_1)^2}} = \frac{1}{\sqrt{16 + (0{,}025 \times 158{,}4)^2}} = \frac{1}{\sqrt{16 + 15{,}7}} \approx \frac{1}{5{,}63}.$$
 
+Sans calculatrice : $\omega_1 \approx 160\ \mathrm{rad\cdot s^{-1}} = \omega_0 = R/L$ (Q31), donc $L\omega_1 \approx R$ et $G(\omega_1) \approx \dfrac{1}{R\sqrt{2}} \simeq \dfrac{0{,}7}{4} \approx 0{,}175\ \mathrm{A\cdot V^{-1}}$ avec l'approximation fournie $1/\sqrt{2} \simeq 0{,}7$ : le fondamental est à la pulsation de coupure ($-15$ dB).
+
 $$\boxed{\omega_1 \approx 158\ \mathrm{rad\cdot s^{-1}}, \qquad G(\omega_1) \approx 0{,}18\ \mathrm{A\cdot V^{-1}}.}$$
 
 ### Q36
 
 #### Solution
 
-L'harmonique de rang $k$ ($k \geq 1$) correspond à l'ordre $2k-1$ de la série (9), donc sa pulsation est
+D'après la définition de l'énoncé, l'harmonique de rang $k$ ($k \geq 1$) est le terme $v_k$ de la série de Fourier, c'est-à-dire le terme en $\sin(k\,\omega t)$ : sa pulsation est
 
-$$\boxed{\omega_k = (2k-1)\,\omega = (2k-1)\,p\,r\,\omega_p.}$$
+$$\boxed{\omega_k = k\,\omega = k\,p\,r\,\omega_p.}$$
 
-Le gain $G(\omega) = 1/\sqrt{R^2 + L^2\omega^2}$ est une fonction strictement décroissante de $\omega$ sur $\mathbb{R}_+$. Comme $\omega_{k+1} = (2k+1)\omega > (2k-1)\omega = \omega_k$ :
+Dans la série (9), seuls les rangs impairs $k = 2n+1$ sont présents : les harmoniques de rang pair sont nuls (Q34).
+
+Le gain $G(\omega) = 1/\sqrt{R^2 + L^2\omega^2}$ est une fonction strictement décroissante de $\omega$ sur $\mathbb{R}_+$. Comme $\omega_{k+1} = (k+1)\,\omega > k\,\omega = \omega_k$ :
 
 $$\boxed{G(\omega_{k+1}) < G(\omega_k).}$$
 
@@ -523,13 +535,15 @@ L'influence de l'harmonique de rang $k+1$ sur le signal final est donc inférieu
 
 #### Solution
 
-Après le fondamental (ordre 1), la première harmonique non nulle est l'harmonique 3 (rang 2) :
+Les harmoniques de rang pair étant nuls (Q34), la première harmonique non nulle après le fondamental est celle de rang 3 :
 
 $$\omega_3 = 3\omega = 3 \times 158{,}4 = 475{,}2 \approx 475\ \mathrm{rad\cdot s^{-1}}.$$
 
 Son gain :
 
 $$G(\omega_3) = \frac{1}{\sqrt{16 + (0{,}025 \times 475{,}2)^2}} = \frac{1}{\sqrt{16 + 141{,}1}} \approx \frac{1}{12{,}5}.$$
+
+Sans calculatrice : $\omega_3 \approx 3\,\omega_0$, donc $G(\omega_3) = \dfrac{1}{R\sqrt{1+3^2}} \approx \dfrac{1}{3R} = \dfrac{1}{12}$, avec l'approximation fournie $1/\sqrt{n^2+1} \simeq 1/n$ pour $n > 2$.
 
 $$\boxed{\omega_3 \approx 475\ \mathrm{rad\cdot s^{-1}}, \qquad G(\omega_3) \approx 0{,}08\ \mathrm{A\cdot V^{-1}}.}$$
 
@@ -547,11 +561,13 @@ $$\boxed{\text{Pour } \delta = \pi/6, \text{ tous les termes tels que } 2n+1 \te
 
 #### Solution
 
-Après le fondamental, l'harmonique 3 étant nul, l'harmonique suivant non nul est l'harmonique 5 (rang 3) :
+Après le fondamental, l'harmonique 3 étant nul, l'harmonique suivant non nul est celui de rang 5 :
 
 $$\omega_5 = 5\omega = 5 \times 158{,}4 = 792\ \mathrm{rad\cdot s^{-1}},$$
 
 $$G(\omega_5) = \frac{1}{\sqrt{16 + (0{,}025 \times 792)^2}} = \frac{1}{\sqrt{16 + 392}} \approx \frac{1}{20{,}2} \approx 0{,}05\ \mathrm{A\cdot V^{-1}}.$$
+
+Sans calculatrice : $\omega_5 \approx 5\,\omega_0$, donc $G(\omega_5) \approx \dfrac{1}{5R} = \dfrac{1}{20} = 0{,}05\ \mathrm{A\cdot V^{-1}}$.
 
 Conclusion : avec $\delta = \pi/6$, le premier harmonique parasite restant est le rang 5, dont l'amplitude dans la série de Fourier est divisée par 5 par rapport au fondamental et dont le gain (0,05 A·V⁻¹) est bien inférieur à celui du fondamental (0,18 A·V⁻¹) : les ondulations de couple sont fortement réduites. **C'est la valeur de $\delta$ à retenir pour piloter l'onduleur** de la platine.
 

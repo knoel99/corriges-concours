@@ -4,16 +4,18 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de quatre heures, sans calculatrice ni aucun système électronique ou informatique, commune aux filières MP, PC et PSI. Deux travaux obligatoires, de même notation et indissociables, présentés **dans cet ordre** : le résumé d'abord, la dissertation ensuite.
 
 - **I Résumé de texte** : résumer en **200 mots** (écart de 10 % accepté, soit 180 à 220 mots) un extrait de *L'Homme moderne et son éducation* de Gaston Berger (PUF, 1962, p. 190-195) ; indiquer par une **barre bien nette chaque cinquantaine de mots**, puis le **total exact** à la fin du résumé.
-- **II Dissertation** : **1 800 mots au maximum**, en **deux ou trois parties**, en confrontant **obligatoirement les trois œuvres du programme** et en y renvoyant avec précision. La formule à éprouver est la dernière phrase de l'extrait de Berger : « L'aventure humaine est la série des péripéties à travers lesquelles se dévoile à moi progressivement le sens de la liberté. » Le sujet demande dans quelle mesure cette confrontation donne sens au propos et éclaire ou renouvelle la lecture des trois textes.
+- **II Dissertation** : **1 800 mots au maximum**, en **deux ou trois parties**, en confrontant **obligatoirement les trois œuvres du programme** et en y renvoyant avec précision. La formule à éprouver est l'avant-dernière phrase de l'extrait de Berger : « L'aventure humaine est la série des péripéties à travers lesquelles se dévoile à moi progressivement le *sens* de la liberté. » Le sujet demande dans quelle mesure cette confrontation donne sens au propos et éclaire ou renouvelle la lecture des trois textes.
 
 Le thème du programme 2018 est **« L'aventure »** ; les trois œuvres sont l'*Odyssée* d'Homère, *Au cœur des ténèbres* de Joseph Conrad (1899 en revue, 1902 en volume) et le premier chapitre de *L'Aventure, l'Ennui, le Sérieux* de Vladimir Jankélévitch (1963). La notation tient compte de la présentation, de la correction de la forme (syntaxe, orthographe), de la netteté de l'expression et de la clarté de la composition ; tout dépassement manifeste des 1 800 mots est sanctionné.
 
-**Difficulté** : la formule de Berger contient un paradoxe — des péripéties *subies* dévoileraient une *liberté* — et le sujet ajoute « dans quelle mesure » et « éclaire ou renouvelle votre lecture » : il ne s'agit pas d'illustrer la formule, mais de la discuter avec les œuvres et de dire ce qu'elles changent. Le plan proposé ci-dessous est **un plan possible**, non un corrigé type.
+**Difficulté** — Berger écrit que le *sens* de la liberté se dévoile, puis demande « Quel sens vais-je *donner* à la liberté ? » Comment concilier découverte et initiative personnelle ? Le sujet ajoute « dans quelle mesure » et « éclaire ou renouvelle votre lecture ». Il faut donc discuter la formule et montrer ce qu'elle fait découvrir dans les œuvres. Le plan proposé ci-dessous est **un plan possible**, non un corrigé type.
 
 **Gestion du temps proposée** : 20 minutes pour lire le texte de Berger et repérer la citation dans son mouvement ; 75 minutes pour construire, rédiger et compter le résumé ; 30 minutes pour analyser la formule et choisir les épisodes des trois œuvres ; 100 minutes pour rédiger la dissertation ; 15 minutes pour relire l'ensemble et vérifier le décompte.
 
@@ -34,14 +36,13 @@ Le thème du programme 2018 est **« L'aventure »** ; les trois œuvres sont l'
 
 #### Solution
 
-Berger ne définit pas l'aventure par l'accumulation de péripéties. Il part de la durée : chaque instant détruit ce qui était et renouvelle, l'avenir est à la fois précaire et ouvert, et la surprise naît de l'alternance irrégulière des prévisions remplies et déçues. Il passe ensuite à l'implication du sujet : nous ne savons jamais la portée de nos actes, nous agissons un peu à l'aveuglette, mais nous sommes en interaction avec ce qui nous entoure — subir et faire, attente active, poursuite d'un but. La métaphore du chasseur distingue viser un but et aller au hasard. Le troisième mouvement dépasse la description : la vie animale partage ces caractères (ruche, fourmilière, sentiments violents), donc une vie humaine exige en plus une valeur, et l'aventure doit être spirituelle ; c'est à travers les péripéties que se dévoile à moi le sens de la liberté. La coupure « […] » signalée dans l'extrait appartient au texte proposé ; elle ne doit pas être reconstituée.
+Berger ne définit pas l'aventure par l'accumulation de péripéties. Il part de la durée : chaque instant abolit une part du passé et introduit du nouveau, l'avenir est à la fois précaire et ouvert, et la surprise naît de l'alternance irrégulière des prévisions remplies et déçues. Il passe ensuite à l'implication du sujet : nous ne connaissons jamais toute la portée de nos actes, nous agissons un peu à l'aveuglette, mais nous sommes en interaction avec ce qui nous entoure — subir et faire, attente active, poursuite d'un but. Le chasseur connaît son but tout en restant disponible pour l'imprévu. Le plaisir de poursuivre ce but ne justifie pas de ralentir pour le prolonger. Le troisième mouvement dépasse la description : la vie animale partage ces caractères (ruche, fourmilière, sentiments violents), donc une vie humaine exige en plus une valeur, et l'aventure doit être spirituelle ; le monde prend un autre sens sans changer matériellement. Chercher à me libérer suppose que je sois déjà libre. Les péripéties me permettent de le comprendre peu à peu, et il me reste à décider quel sens donner à cette liberté. Les deux coupures « […] » appartiennent au texte proposé.
 
 | Mouvement du texte | Articulation à conserver | Budget dans le résumé proposé |
 |---|---|---:|
-| Du début aux périodes monotones et de mouvement | La durée détruit et renouvelle ; la surprise naît de l'alternance des prévisions. | 50 mots |
-| De l'implication du sujet à la poursuite du but | Risque subi et action ; subir son destin et le faire ; but poursuivi, révisable. | 50 mots |
-| De « vivre c'est se brûler » à la fin | Combustion, non-ménage du plaisir ; limite animale ; exigence de valeur. | 50 mots |
-| Dernière phrase | Le dévoilement du sens de la liberté à travers les péripéties. | 50 mots |
+| § 1 à 4 | Le temps détruit et renouvelle. L'irrégularité des prévisions confirmées ou déçues et les intervalles monotones rendent la surprise possible. | 66 mots |
+| § 5 à 9 | Le risque personnel et l'action vont de pair. La poursuite du but procure du plaisir et consume celui qui s'y engage. | 72 mots |
+| § 10 à 13 | Des traits communs avec les animaux à la quête spirituelle. Le sujet se reconnaît déjà libre et s'interroge sur le sens à donner à sa liberté. | 62 mots |
 
 ### Construire le résumé et compter
 
@@ -49,11 +50,11 @@ Berger ne définit pas l'aventure par l'accumulation de péripéties. Il part de
 > Quels détails peut-on supprimer sans perdre d'idée (les exemples animaux, la citation de Lachelier, le détail du gibier) ? Quelles articulations sont indispensables (l'imprévu, le risque subi et l'action, la limite animale, l'exigence de valeur) ?
 
 > [!INDICATION]
-> Où le texte passe-t-il du « nous » général au « je » de la dernière phrase ? Faut-il garder cette première personne ?
+> À quel moment le « je » prend-il le relais du « nous » ? Que change le passage de la découverte du sens à la question finale ?
 
 #### Solution
 
-Écrire **à la place de Berger**, sans annoncer ce qu'il « explique » ou « affirme ». Conserver trois articulations : la vie comme durée faite d'imprévu ; l'implication du sujet qui subit et fait, poursuit un but ; l'exigence d'une valeur proprement humaine. On peut condenser les exemples (ruche, fourmilière, loup, chien, Lachelier) en « les bêtes vivent pourtant aussi ». Poser les barres **après la dernière retouche**, tous les cinquante mots.
+Écrire **à la place de Berger**, sans annoncer ce qu'il « explique » ou « affirme ». Conserver trois articulations : la vie comme durée faite d'imprévu ; l'implication du sujet qui subit et fait, poursuit un but ; l'exigence d'une valeur proprement humaine. La ruche et la fourmilière illustrent la cohésion du groupe, le loup et les chiens l'intensité des élans individuels. Garder les deux traits communs à l'homme et à l'animal. Réserver de la place au raisonnement final sur la liberté. Poser les barres **après la dernière retouche**, tous les cinquante mots.
 
 > [!METHODE]
 > Pour gagner des mots, supprimer un exemple après avoir noté sa fonction ; supprimer l'articulation qui le rendait nécessaire ferait perdre une idée, pas seulement une image. Ne jamais transformer une hypothèse en certitude (le texte dit que nous agissons « un peu » à l'aveuglette).
@@ -61,28 +62,26 @@ Berger ne définit pas l'aventure par l'accumulation de péripéties. Il part de
 ### Résumé rédigé
 
 > [!INDICATION]
-> Avant de lire la proposition, relier en trois phrases la définition de l'aventure, l'implication du sujet et l'exigence de valeur ; puis vérifier que la dernière phrase fait bien de la liberté le sens dévoilé par les péripéties.
+> Avant de lire la proposition, relier en trois phrases la définition de l'aventure, l'implication du sujet et l'exigence de valeur ; puis vérifier ce qui se dévoile au fil des péripéties et ce qui demeure en question.
 
 > [!INDICATION]
 > Après lecture, recompter : où tombent les barres ? Quels mots comptent double à cause de l'apostrophe ?
 
 #### Solution
 
-La vie n'est ni un problème ni un drame : c'est une aventure, faite d'événements qui nous arrivent. Chaque instant détruit quelque chose en nous et nous surprend ; l'avenir incertain rend tout possible et tout précaire. Selon notre humeur, le présent se fige ou bien s'épanouit. //
+Trop sérieuse pour le drame, la vie est une aventure irréductible à un problème. Chaque instant détruit quelque chose en nous et apporte du neuf. L'avenir incertain rend tout possible et tout précaire. Selon notre humeur, le présent se fige dans le regret ou s'ouvre à l'espoir. // La surprise naît du rythme irrégulier des attentes comblées ou déçues. La monotonie la renforce encore.
 
-Les prévisions, toujours un peu dépassées, alternent avec les déceptions ; la surprise naît de cette irrégularité. Nous ne savons la portée de nos actes : ceux que nous faisons avec soin peuvent manquer leur but, ceux que nous négligeons peuvent décider de tout. Nous agissons donc un peu à l'aveuglette. //
+Personnellement engagés, nous risquons tout. Notre savoir et notre attention étant limités, nous mesurons mal la portée de nos actes. Un seul geste irréfléchi peut décider de tout, un acte mûrement réfléchi rester insignifiant. // Pourtant, nous façonnons le destin que nous subissons. Nous poursuivons ardemment un but parfois changeant, attentifs aux occasions. Le plaisir tient à la poursuite, mais ralentir trahirait notre lassitude. Vivre, c'est nourrir le feu qui nous consume.
 
-Pourtant nous ne subissons pas passivement : en interaction avec ce qui nous entoure, nous sommes poussés et poussons à notre tour. Participer, c'est subir son destin et le faire. La vie est une attente active, une lutte ardente vers un but que nous poursuivons avec passion. Il peut changer. //
-
-Marcher à l'aventure, ce n'est pas aller au hasard : c'est rester ouvert à tout. Vivre, c'est se brûler, attiser la flamme. Les bêtes vivent pourtant aussi. Seule une vie humaine exige une valeur spirituelle : à travers les péripéties se dévoile à moi le sens de la liberté. //
+Or les animaux partagent notre sociabilité et nos élans. Mon aventure devient // humaine par sa dimension spirituelle. Je cherche qui je suis. Cette quête change la valeur du monde sans le modifier. Puisque je ne peux me libérer que librement, je suis déjà libre. Au fil des péripéties, la réflexion me révèle progressivement ce que signifie ma liberté. Quel sens lui donner ? //
 
 *(200 mots)*
 
 > [!METHODE]
-> **Rappel de décompte** : un mot est une suite de lettres ou de chiffres ; l'apostrophe coupe (« l'aventure » = 2 mots, « s'épanouit » = 2), le trait d'union ne coupe pas (« peut-être » = 1). Ici les 50e, 100e, 150e et 200e mots sont respectivement « épanouit », « aveuglette », « changer » et « liberté ». Hors décompte : le titre, l'avertissement, la signature, la ligne **Problématique**, les barres `//` et l'annonce `*(200 mots)*`.
+> **Rappel de décompte** — On compte séparément les éléments élidés. Ainsi « l'espoir » vaut deux mots. Les barres `//` suivent ici les mots « espoir », « insignifiant », « devient » et « donner », aux rangs 50, 100, 150 et 200. Seul le texte du résumé compte, sans les barres ni l'annonce du total.
 
 > [!PIEGE]
-> Ne pas prêter à Berger une définition religieuse ou morale précise de la « valeur » : l'extrait s'arrête sur l'exigence de valeur et sur la liberté, non sur leur contenu. Ne pas écrire que « l'esprit » désigne l'âme : dans le texte, c'est la nostalgie du moi que sa possession. La fourmilière montre que la cohésion sociale n'est pas le propre de l'homme : ne pas en faire un privilège humain.
+> Ne pas prêter à Berger une définition religieuse ou morale précise de la « valeur » : l'extrait s'arrête sur l'exigence de valeur et sur la liberté, non sur leur contenu. Ne pas écrire que « l'esprit » désigne l'âme : pour Berger, se dire esprit exprime davantage la nostalgie du moi que sa possession. La fourmilière montre que la cohésion sociale n'est pas le propre de l'homme : ne pas en faire un privilège humain.
 
 **II Dissertation**
 
@@ -95,33 +94,35 @@ Marcher à l'aventure, ce n'est pas aller au hasard : c'est rester ouvert à tou
 > « Se dévoile à moi progressivement » : qui est ce « moi » ? Que change « progressivement » contre un dévoilement d'un seul coup ?
 
 > [!INDICATION]
-> « Dans quelle mesure » et « éclaire ou renouvelle votre lecture » : la formule est-elle à illustrer ou à discuter ? Quels sens de « liberté » sont en jeu (pouvoir d'agir, indépendance, sens de la vie) ?
+> « Dans quelle mesure » et « éclaire ou renouvelle votre lecture » : la formule est-elle à illustrer ou à discuter ? Sur quel mot porte l'italique dans la citation ? Et dans la question qui la suit dans l'extrait ?
 
 #### Solution
 
-- **« Aventure »** : succession d'événements imprévus qui atteignent un sujet engagé, par opposition au problème à résoudre ou au drame subi.
-- **« Série des péripéties à travers lesquelles »** : les épreuves forment le milieu où quelque chose se joue ; elles ne s'additionnent pas, elles se traversent.
-- **« Se dévoile à moi progressivement »** : le sujet se découvre lui-même au fil des épreuves ; la liberté n'est pas donnée d'emblée, elle advient dans la durée.
-- **« Le sens de la liberté »** : moins un pouvoir abstrait qu'une signification que la vie prend pour un sujet — d'où l'enjeu : la liberté est-elle découverte dans l'aventure ou construite par elle ?
-- **« Dans quelle mesure »** : double examen — la formule rend-elle compte des œuvres, et les œuvres la nuancent-elles ? **Hors sujet** : un exposé sur l'aventure sans la liberté, ou un traité de morale sans les trois œuvres.
+- **« L'aventure humaine »** désigne ici la vie même, dans laquelle le sujet est personnellement engagé. Une expédition ou un voyage en offre un cas particulier.
+- **« La série des péripéties »** rapproche deux idées en tension. Chaque péripétie infléchit le cours prévu des choses. La série invite à chercher ce qui relie ces ruptures.
+- **« À travers lesquelles se dévoile à moi progressivement »** situe la découverte au fil des épreuves et du point de vue de celui qui les vit. Pour Berger, chercher à se libérer suppose une liberté que l'on exerce déjà, même à son insu. Ce qui progresse, c'est la compréhension qu'on en a.
+- **« Le *sens* de la liberté »** associe une signification et une direction. Que veut dire pour moi être libre ? À quelles fins employer cette liberté ? La question finale de Berger laisse au sujet la responsabilité de cette orientation.
+- **« Dans quelle mesure »** appelle un double examen. Les œuvres permettent-elles d'éprouver la thèse de Berger ? En retour, que voit-on de neuf, grâce à elle, dans un épisode ou une distinction philosophique ? **Hors sujet** — Un exposé sur l'aventure sans le sens de la liberté ou un traité de morale sans les trois œuvres.
 
 ## Problématique
 
 > [!INDICATION]
-> Mettre en regard deux héros qui subissent autant qu'ils choisissent. Le dévoilement de la liberté passe-t-il par ce qu'ils font de ce qui leur arrive, ou par ce qui leur arrive ?
+> Mettre en regard deux héros qui subissent autant qu'ils choisissent. Le dévoilement du sens de la liberté passe-t-il par ce qu'ils font de ce qui leur arrive, ou par ce qui leur arrive ?
 
 > [!INDICATION]
 > Chercher dans les trois œuvres un cas où des péripéties n'aboutissent à aucun sens. La formule de Berger résiste-t-elle à ce cas ?
 
 #### Solution
 
-**Dans quelle mesure la confrontation des trois œuvres du programme donne-t-elle sens à la formule de Berger — l'aventure humaine comme dévoilement progressif du sens de la liberté —, et que change-t-elle dans la lecture des trois textes ?**
+**Le sens de notre liberté se précise-t-il au fil des épreuves, ou prêtons-nous après coup, en les racontant, une cohérence à des événements qui en étaient dépourvus ?**
 
-Variante acceptable : *À quelles conditions les péripéties révèlent-elles une liberté, et quand demeurent-elles sans sens ?*
+Le mot « série » permet de poser ce problème. L'enchaînement qui éclaire le narrateur était-il déjà perceptible au voyageur ?
+
+Autre formulation possible — *La répétition des épreuves aide-t-elle à comprendre à quoi employer sa liberté, ou peut-elle enfermer le voyageur dans ses certitudes ?*
 
 ## Plan détaillé
 
-Le plan éprouve la formule en trois temps : il montre d'abord que les péripéties des héros révèlent bien un sens de la liberté, il teste ensuite les limites de ce dévoilement (des épreuves subies sans liberté), enfin il précise ce que les œuvres renouvellent (la liberté comme sens construit par le choix et le récit). Ce plan suit le « dans quelle mesure » du sujet — thèse, limite, approfondissement — plutôt qu'un catalogue d'exemples par œuvre.
+Le plan éprouve la formule en trois temps. Il montre d'abord ce que les péripéties apprennent aux héros sur les fins qu'ils poursuivent, puis il interroge les limites de cet apprentissage. Enfin, le passage de l'action au récit invite à reconsidérer le moment où le sujet peut comprendre le sens de sa liberté.
 
 ### Partie I — Les péripéties révèlent au sujet ce à quoi il tient
 
@@ -136,30 +137,30 @@ Le plan éprouve la formule en trois temps : il montre d'abord que les péripét
 
 #### Solution
 
-- **I.1 — Chez Homère, chaque épreuve révèle une dimension de la liberté** : au chant IX, le cri du nom revendiqué pour la gloire vaut à Ulysse la haine de Poséidon — la même péripétie manifeste et expose sa liberté ; au chant V, le séjour chez Calypso fait apparaître ce que vaut le retour ; au chant XII, la consigne de désobéissance ordonnée aux compagnons exerce la liberté à l'avance sur soi-même ; aux chants IX à XII, chez les Phéaciens, Ulysse raconte et assume ses fautes.
-- **I.2 — Chez Conrad, l'imprévu révèle le sens de l'entreprise** : le vapeur coulé et l'attente des rivets font de Marlow le vrai capitaine ; la marche, les travailleurs mourant dans le bois et la rencontre avec Kurtz lui dévoilent le « cœur des ténèbres » en lui-même.
-- **I.3 — Chez Jankélévitch, l'aventure est risque assumé** : le chapitre I distingue l'aventure mortelle (la vie peut être perdue) et l'aventure amoureuse (la rencontre réoriente l'existence) ; toutes deux révèlent au sujet une valeur qui donne son sérieux à sa liberté.
-- *Transition* : la liberté apparaît donc dans l'épreuve, au fil des péripéties. Mais ce dévoilement est-il automatique ?
+- **I.1 — De la gloire au retour.** Au chant IX, le cri du nom permet au Cyclope de désigner Ulysse à Poséidon. Au chant XII, la consigne donnée aux compagnons devant les Sirènes engage d'avance la volonté du héros au service du retour. Chez Calypso (chant V), il mesure le prix de ce retour à l'immortalité offerte.
+- **I.2 — Du travail à ses fins.** Marlow découvre ses propres capacités en réparant le vapeur. Une fois parvenu chez Kurtz, il découvre aussi la violence que sert son travail. Comparer le sens désormais incertain de cet engagement à la fidélité d'Ulysse à Ithaque.
+- **I.3 — Du jeu au sérieux.** Jankélévitch montre comment un risque accepté ou une simple rencontre peuvent bouleverser les priorités du sujet. Rapprocher l'aventure mortelle et l'aventure amoureuse de ce qui, dans le voyage de Marlow, déborde le projet initial. La troisième forme, l'aventure esthétique, interviendra en III.3.
+- *Transition* — Le rapprochement des péripéties éclaire les fins poursuivies. Le sujet en prend-il toujours conscience au moment où il agit ?
 
-### Partie II — Le dévoilement n'est pas garanti : des péripéties sont subies sans liberté
+### Partie II — La succession des épreuves ne garantit pas la compréhension
 
 > [!INDICATION]
 > Quelles péripéties Ulysse subit-il sans les avoir choisies (Poséidon, tempêtes, mort des compagnons au chant XII, dix ans d'errance) ? Le poids des dieux affaiblit-il le « se dévoile à moi » ?
 
 > [!INDICATION]
-> Chez Conrad, à qui appartient l'aventure lorsque Marlow voit mourir les travailleurs africains près du premier poste ? Que montre le mensonge final à la fiancée de Kurtz sur le « dévoilement » du sens ?
+> Chez Conrad, à qui appartient l'aventure lorsque Marlow voit agoniser les travailleurs africains près du premier poste ? Que peut-il savoir de leur expérience ?
 
 > [!INDICATION]
-> Chez Jankélévitch, quelle différence entre l'aventureux et l'aventurier ? Que reste-t-il de l'aventure sans « part de jeu » ?
+> Chez Jankélévitch, quelle différence y a-t-il entre l'aventureux et l'aventurier ? À qui fait penser le fabricant de briques de Conrad ?
 
 #### Solution
 
-- **II.1 — Le destin pèse sur le héros** : Ulysse subit autant qu'il choisit ; la liberté se dévoile dans l'écart entre ce qui lui arrive et ce qu'il en fait, non dans un pouvoir absolu.
-- **II.2 — Certaines souffrances ne sont l'aventure de personne** : les travailleurs africains meurent sans liberté ; Marlow le voit sans pouvoir rien. De plus, Marlow construit lui-même le sens de son récit (le mensonge à la fiancée) : le sens n'est pas purement dévoilé, il est aussi raconté.
-- **II.3 — L'aventure exige une part de jeu** : Jankélévitch oppose l'aventureux à l'aventurier intéressé ; les agents de la Compagnie, chez Conrad, traversent l'Afrique pour le rendement sans jamais y entrer. Sans liberté de jouer, il ne reste que l'épreuve subie.
-- *Transition* : la formule de Berger vaut donc à condition que l'aventure soit assumée. Que change cette exigence dans la lecture des textes ?
+- **II.1 — Le destin pèse sur le héros.** Ulysse subit autant qu'il choisit. Mais l'objection décisive tient à la permanence du désir de retour. Pour Jankélévitch, Ulysse voyage malgré lui. Dix ans de retard impliquent-ils dix ans d'apprentissage ?
+- **II.2 — Le « à moi » limite la portée du témoignage.** Marlow offre un biscuit à un travailleur qui agonise. Le récit livre la réaction du témoin et laisse hors de portée le point de vue de celui qui souffre.
+- **II.3 — Une fin fixée d'avance peut empêcher toute découverte.** Jankélévitch oppose l'aventureux à l'aventurier intéressé. Le fabricant de briques de Conrad juge les événements à l'aune de sa carrière. Comparer cette constance à celle d'Ulysse en distinguant leurs motifs.
+- *Transition* — Si les événements restent opaques sur le moment, que peut leur apporter le récit ?
 
-### Partie III — La liberté comme sens construit : choix, responsabilité, récit
+### Partie III — Le récit engage la responsabilité de celui qui donne sens à ses actes
 
 > [!INDICATION]
 > Le récit d'Ulysse chez les Phéaciens est-il une simple confession ? Que gagne-t-on à lire le « à moi » de Berger comme un « je » qui se raconte ?
@@ -168,13 +169,13 @@ Le plan éprouve la formule en trois temps : il montre d'abord que les péripét
 > Marlow choisit ce qu'il raconte sur la Tamise et ce qu'il tait à la fiancée : la liberté est-elle dans le jugement ou dans la parole ?
 
 > [!INDICATION]
-> Que reste-t-il sans explication à la fin de Conrad (le cri de Kurtz) ? La formule de Berger résiste-t-elle à ce silence ?
+> Quelle place l'aventure esthétique de Jankélévitch fait-elle à la distance entre le danger vécu et le plaisir du récit ?
 
 #### Solution
 
-- **III.1 — Dire son aventure, c'est se la réapproprier** : chez Homère, le choix du retour malgré Calypso et le récit assumé aux chants IX à XII font du héros celui qui donne sens à ses péripéties.
-- **III.2 — La liberté réside dans le jugement et la parole** : chez Conrad, Marlow juge l'entreprise coloniale et choisit son récit ; la liberté n'est pas la possession d'un sens, mais la responsabilité d'en donner un ou de le refuser.
-- **III.3 — L'aventure est une morale** : chez Jankélévitch, prendre le risque au sérieux engage la personne tout entière ; la liberté dévoilée n'est pas l'absence de contraintes, mais la manière d'orienter sa conduite et son récit. Certaines péripéties (la mort de Kurtz) demeurent pourtant sans sens.
+- **III.1 — Dire son aventure, c'est se la réapproprier.** Ulysse écoute Démodocos au chant VIII puis raconte ses errances aux chants IX à XII. En rapportant ses propres imprudences et celles des compagnons, il permet de juger la responsabilité de chacun.
+- **III.2 — La liberté réside dans le jugement et la parole.** Marlow entend dans les paroles de Kurtz un jugement. Il ment à la fiancée et raconte ce mensonge à ses auditeurs. Comme Ulysse, il s'expose ainsi à leur jugement.
+- **III.3 — La distance rend possible une relecture.** Dans l'aventure esthétique, Jankélévitch fait place à la contemplation de l'aventure achevée. La cohérence du récit peut masquer les hésitations de l'acteur. Les aveux des deux conteurs permettent au contraire de les examiner à la lumière de la question finale de Berger.
 
 ## Références et exemples
 
@@ -182,13 +183,13 @@ Le plan éprouve la formule en trois temps : il montre d'abord que les péripét
 |---|---|---|---|
 | Homère, *Odyssée*, chant IX | Le nom « Personne », le Cyclope aveuglé, le cri du nom, la prière à Poséidon. | I.1 et II.1 : la même péripétie manifeste et expose la liberté. | Ne pas faire d'Ulysse un maître absolu de son sort. |
 | Homère, *Odyssée*, chants V et XII | Calypso, le choix du retour ; les Sirènes, la consigne de désobéissance. | I.1 : la liberté s'exerce dans le choix et à l'avance sur soi. | Le chant XII contient aussi la perte des compagnons (bœufs du Soleil). |
-| Homère, *Odyssée*, chants IX à XII (récit chez les Phéaciens) | Ulysse raconte ses errances et reconnaît sa part. | III.1 : le récit comme acte de liberté. | Le récit est rétrospectif : la parole du héros n'est pas celle du poète. |
-| Joseph Conrad, *Au cœur des ténèbres* (1899/1902), première partie | Poste central : vapeur coulé, attente des rivets, marche vers le poste intérieur ; travailleurs mourant dans le bois. | I.2 et II.2 : l'imprévu révèle, mais certaines souffrances restent sans liberté. | Ne pas confondre le jugement de Marlow et celui du roman. |
-| Conrad, troisième partie | Kurtz, son « L'horreur ! L'horreur ! », le mensonge à la fiancée ; récit-cadre sur la Tamise. | II.2 et III.2 : le sens est aussi construit par le récit. | Le cri de Kurtz reste sans explication : ne pas en inventer une. |
-| Vladimir Jankélévitch, *L'Aventure, l'Ennui, le Sérieux* (1963), chapitre I | Distinction aventureux/aventurier ; part de jeu ; aventure mortelle ; aventure amoureuse ; risque assumé. | I.3, II.3, III.3 : l'aventure comme morale et comme risque. | Paraphraser les distinctions du chapitre I ; ne pas citer de mémoire entre guillemets. |
+| Homère, *Odyssée*, chants VIII à XII (chez les Phéaciens) | Ulysse écoute Démodocos, puis raconte ses errances à la première personne. | III.1 : le récit comme acte de liberté. | Le récit est rétrospectif : la parole du héros n'est pas celle du poète. |
+| Joseph Conrad, *Au cœur des ténèbres* (1899/1902), première partie | Les travailleurs mourants au premier poste, puis la marche jusqu'au poste central, le vapeur coulé, l'attente des rivets et le fabricant de briques. | I.2, II.2 et II.3 — Le travail, le témoignage et l'ambition. | Distinguer les deux postes et le point de vue de Marlow de celui des travailleurs. |
+| Conrad, deuxième et troisième parties | Remontée du fleuve en vapeur, découverte des têtes sur les pieux chez Kurtz, dernières paroles de Kurtz et mensonge à la fiancée. | I.2 et III.2 — La finalité du voyage et la responsabilité du narrateur. | Distinguer ce que dit Kurtz, ce que Marlow en comprend et ce qu'il rapporte sur la Tamise. |
+| Vladimir Jankélévitch, *L'Aventure, l'Ennui, le Sérieux* (1963), chapitre I | Aventureux et aventurier, jeu et sérieux, aventures mortelle, esthétique et amoureuse. | I.3, II.1, II.3 et III.3 — Le risque, le désir du retour chez Ulysse, l'intérêt et la distance du récit. | Paraphraser les distinctions du chapitre I sans citer de mémoire entre guillemets. |
 
 > [!METHODE]
-> **Rappel de lecture** : distinguer la parole d'un personnage et le jugement de l'œuvre. Marlow ment à la fiancée ; le cri de Kurtz n'est pas une thèse de Conrad ; le récit d'Ulysse n'est pas la voix d'Homère. Préciser qui parle et qui sait permet souvent de tirer un argument d'un détail plutôt que d'ajouter une citation. Chez Jankélévitch, appuyer chaque idée sur une distinction du chapitre I (aventureux/aventurier, part de jeu, aventure mortelle, aventure amoureuse).
+> **Rappel de lecture** : distinguer la parole d'un personnage et le jugement de l'œuvre. Marlow ment à la fiancée ; le cri de Kurtz n'est pas une thèse de Conrad ; le récit d'Ulysse n'est pas la voix d'Homère. Préciser qui parle et qui sait permet souvent de tirer un argument d'un détail plutôt que d'ajouter une citation. Chez Jankélévitch, appuyer chaque idée sur une distinction du chapitre I (aventureux/aventurier, part de jeu, aventure mortelle, aventure esthétique, aventure amoureuse).
 
 ## Dissertation rédigée
 
@@ -197,57 +198,57 @@ Le plan éprouve la formule en trois temps : il montre d'abord que les péripét
 
 #### Solution
 
-Lorsque Marlow rentre du Congo et raconte son voyage à ses compagnons réunis sur la Tamise, il ne leur livre pas une simple chronique : chaque épisode — le vapeur coulé au poste central, l'attente des rivets, la marche à travers la forêt, la découverte de Kurtz — lui a révélé quelque chose sur les hommes et sur lui-même. Gaston Berger affirme que « L'aventure humaine est la série des péripéties à travers lesquelles se dévoile à moi progressivement le sens de la liberté. » Les trois œuvres du programme mettent cette formule à l'épreuve : une aventure est bien une suite d'épreuves imprévues qui atteignent un sujet ; mais parler d'un dévoilement progressif de la liberté suppose que ces épreuves révèlent au sujet quelque chose au lieu de le détruire purement et simplement. Nous verrons d'abord que les péripéties des héros révèlent effectivement en eux un sens de leur liberté, ensuite que ce dévoilement n'est ni garanti ni automatique parce que certaines épreuves sont subies sans liberté, enfin que les trois œuvres renouvellent la formule en faisant de la liberté moins une découverte qu'un sens que le sujet construit par ses choix et par son récit.
+Lorsque Marlow raconte son voyage au Congo à ses compagnons réunis sur la Tamise, il ne leur livre pas une simple chronique. Quand il attendait des rivets pour réparer son vapeur, que pouvait-il comprendre de la portée de son voyage ? Gaston Berger affirme que « L'aventure humaine est la série des péripéties à travers lesquelles se dévoile à moi progressivement le *sens* de la liberté. » Une péripétie bouleverse le cours prévu des choses. En faire un terme d'une « série », c'est supposer que de tels bouleversements peuvent, de proche en proche, nous éclairer. Pour Berger, je suis déjà libre puisque je travaille librement à ma libération. Reste à comprendre ce qu'être libre signifie pour moi et quelle direction donner à ma conduite. Le sens de notre liberté se précise-t-il au fil des épreuves, ou prêtons-nous après coup, en les racontant, une cohérence à des événements qui en étaient dépourvus ? L'*Odyssée* d'Homère, *Au cœur des ténèbres* de Joseph Conrad et le premier chapitre de *L'Aventure, l'Ennui, le Sérieux* de Vladimir Jankélévitch nous feront d'abord voir ce que les épreuves successives apprennent au sujet sur ses propres fins. Nous examinerons ce qui résiste à cette compréhension avant d'interroger la part du récit dans le dévoilement.
 
 * * *
 
-Chez Homère, chaque épreuve traversée par Ulysse lui révèle une dimension de sa liberté. Au chant IX, la ruse du nom de « Personne » sauve d'abord ses compagnons ; mais le cri par lequel Ulysse revendique son nom au Cyclope aveuglé révèle son orgueil et lui vaut la haine de Poséidon : la même péripétie qui manifeste sa liberté l'expose. Au chant V, chez Calypso, les journées passées à pleurer sur le rivage font apparaître ce que vaut pour lui le retour : malgré l'immortalité offerte, il choisit de repartir vers Ithaque. Au chant XII, devant les Sirènes, il ordonne à ses compagnons de lui désobéir s'il demande à être détaché : la liberté s'exerce ici à l'avance, par une décision prise sur soi-même. Chez les Phéaciens enfin, aux chants IX à XII, Ulysse raconte lui-même ses errances et y reconnaît sa part, y compris la perte de ses compagnons au chant XII, punis pour avoir mangé les bœufs du Soleil malgré ses avertissements : ce récit est déjà un acte par lequel il assume ses péripéties.
+Chez Homère, le rapprochement des épreuves traversées par Ulysse révèle plusieurs dimensions de sa liberté. Au chant IX, la ruse du nom de « Personne » empêche les autres Cyclopes de secourir Polyphème. Mais le cri par lequel Ulysse revendique son nom devant le Cyclope aveuglé révèle son orgueil et permet à Polyphème de le désigner à Poséidon dans sa prière. Au chant XII, devant les Sirènes, il ordonne à ses compagnons de lui désobéir s'il demande à être détaché. La liberté s'exerce ici à l'avance, par une décision prise sur soi-même. Après avoir compromis le retour pour faire entendre son nom, Ulysse confie cette fois à ses compagnons le soin de résister à sa propre voix. Le chant V présente une étape chronologiquement postérieure à ces deux épreuves. Chez Calypso, les journées passées à pleurer sur le rivage font apparaître ce que vaut pour lui le retour. Malgré l'immortalité offerte, il choisit de repartir vers Ithaque.
 
-Chez Conrad, Marlow subit au poste central l'aventure du vapeur coulé et l'attente interminable des rivets ; c'est en répondant à cet imprévu qu'il devient le capitaine effectif de l'expédition. La marche vers le poste intérieur, la vision des travailleurs africains mourant dans le bois, la rencontre avec Kurtz et son « L'horreur ! L'horreur ! » lui révèlent progressivement ce que signifie l'entreprise coloniale : le cœur des ténèbres n'est pas seulement un lieu géographique, c'est un sens qu'il découvre en lui-même.
+Chez Conrad aussi, un obstacle révèle au voyageur ce dont il est capable. Après avoir vu les travailleurs africains agoniser dans le bois du premier poste, Marlow gagne à pied le poste central. Le vapeur qu'il vient commander a coulé. Malgré l'attente interminable des rivets, il s'attache à ce bateau qui lui donne, par le travail de réparation, une occasion de se connaître. Mais à quoi emploie-t-il cette capacité d'agir ? Il remonte le fleuve et, au poste de Kurtz, découvre des têtes humaines au sommet de pieux. Celui qui tenait tant à remettre son bateau en marche peut à présent mesurer à quelle entreprise il prête son concours. Là où la succession des périls confirme pour Ulysse la valeur du but, elle conduit le lecteur à interroger les fins que sert Marlow.
 
-Jankélévitch, au chapitre I de son essai, distingue l'aventure du simple déplacement ou de la fuite : l'aventure est un risque assumé qui révèle à l'aventureux le sérieux de l'existence. L'aventure mortelle, d'abord, apprend que la vie peut être perdue ; l'aventure amoureuse, ensuite, apprend que la rencontre peut réorienter toute une existence. Dans les deux cas, l'épreuve dévoile au sujet une valeur qui oriente sa liberté.
+Jankélévitch, au chapitre I de son essai, montre ce qui fait d'une aventure un risque assumé. Il faut à l'aventureux assez de recul pour y prendre plaisir comme à un jeu et assez d'engagement pour en éprouver le sérieux. Dans l'aventure mortelle, celui qui s'est librement engagé peut en venir à ne vouloir que sauver sa vie. Dans l'aventure amoureuse, une rencontre d'abord tenue pour une parenthèse peut réorienter toute une existence. Dans les deux cas, l'épreuve dévoile au sujet une valeur qui oriente sa liberté. On comprend alors à quel point la réparation d'un bateau peut engager Marlow au-delà de la tâche qu'il s'était assignée.
 
-Ainsi la confrontation des trois œuvres donne sens au « se dévoile à moi » de Berger : la liberté n'apparaît pas hors de l'épreuve, elle s'y manifeste au fil des péripéties. Pourtant ce dévoilement n'est pas mécanique, et c'est la limite que les textes font apparaître.
-
-* * *
-
-Chez Homère d'abord, le poids du destin nuance la formule. Si Ulysse choisit de crier son nom au Cyclope, il ne choisit ni la colère de Poséidon, ni les tempêtes, ni la mort de ses compagnons, ni les dix années d'errance. Le dévoilement est bien « progressif » — il occupe tout le poème —, mais il s'accomplit à travers des épreuves que le héros subit autant qu'il les fait. La liberté se dévoile dans l'écart entre ce qui lui arrive et ce qu'il en fait.
-
-Conrad pousse cette limite plus loin. Les travailleurs africains que Marlow trouve mourant près du premier poste subissent des péripéties absolues sans aucune liberté : leur agonie n'est l'aventure de personne, et Marlow, qui la voit, ne peut rien pour eux. Le dévoilement de sens ne s'opère que pour celui qui peut juger et raconter. Or Marlow lui-même ne maîtrise pas le sens de son aventure : à la fin, il ment à la fiancée de Kurtz en lui assurant que le dernier mot de Kurtz a été son nom. Le sens de l'aventure n'est pas purement dévoilé ; il est aussi construit, notamment par le récit que le sujet en fait.
-
-Jankélévitch nomme cette condition : il oppose l'aventureux à l'aventurier, qui court le monde pour le gain, et il montre qu'il y a dans l'aventure une part de jeu sans laquelle il ne reste que l'épreuve subie, comme l'ennui ou le malheur. Les agents de la Compagnie, chez Conrad, incarnent ce détournement : préoccupés de rendement et d'avancement, ils traversent l'Afrique sans jamais y entrer. Pour que les péripéties dévoilent la liberté, il faut donc qu'un sujet s'en saisisse et en fasse son affaire.
-
-La formule de Berger vaut donc à une condition : que l'aventure soit assumée. Reste à comprendre ce que cette exigence change dans la lecture des trois textes.
+Ainsi la confrontation des trois œuvres donne sens au « se dévoile à moi » de Berger. D'une péripétie à l'autre, je peux découvrir ce qui mérite de guider ma liberté. Mais qui garantit que ce rapprochement s'opère pour celui qui vit les épreuves ?
 
 * * *
 
-Ce que les œuvres ajoutent à la formule de Berger, c'est que la liberté révélée par les péripéties est aussi conquise par des actes. Chez Homère, Ulysse choisit son retour malgré l'immortalité offerte par Calypso ; chez les Phéaciens, il choisit de raconter ses errances, y compris ses fautes, et fait ainsi de son aventure un récit assumé. Le dévoilement culmine dans le « à moi » de la formule : c'est le sujet qui se révèle à lui-même en se disant.
+Chez Homère d'abord, le poids du destin nuance la formule. Si Ulysse choisit de crier son nom au Cyclope, il ne choisit ni la colère de Poséidon, ni les tempêtes, ni la mort de ses compagnons, ni les dix années d'errance. Mais subir une épreuve empêche-t-il de se comprendre ? La vraie difficulté tient à ce que dix années d'épreuves ne font pas nécessairement dix années d'apprentissage. Jankélévitch voit même en Ulysse un voyageur malgré lui, tout occupé du retour. Si Ithaque est dès le départ le terme désiré, les péripéties peuvent bien retarder le héros sans rien lui apprendre sur le sens de sa liberté.
 
-Chez Conrad, la liberté réside dans le jugement et dans la parole. Marlow choisit ce qu'il raconte à ses auditeurs sur la Tamise et ce qu'il tait à la fiancée de Kurtz ; il sait que l'entreprise coloniale est criminelle, mais il ne prononce pas de verdict définitif. La liberté n'y est pas la possession d'un sens, c'est la responsabilité d'en donner un ou de le refuser. Même la fin — le cri de Kurtz, « L'horreur ! L'horreur ! » — résiste au dévoilement : certaines péripéties demeurent sans explication.
+Conrad pousse cette limite plus loin. Les travailleurs africains que Marlow voit agoniser près du premier poste n'ont pas la parole dans son récit. Il offre à l'un d'eux un biscuit et voit ses doigts se refermer dessus. Que sait-il pour autant de ce que cet homme comprend de son sort ? Une scène décisive pour le témoin ne l'autorise pas à prêter un sens à l'agonie d'autrui. Le « à moi » de Berger interdit précisément de confondre ces deux points de vue.
 
-Jankélévitch théorise cette liberté comme la morale de l'aventure : au chapitre I, il montre que l'aventure exige de prendre le risque au sérieux, de ne pas traiter sa vie comme un calcul. L'aventure n'est ni l'ennui ni le divertissement ; elle engage la personne tout entière. La liberté qu'elle dévoile n'est pas l'absence de contraintes — le destin, la mer, la maladie pèsent —, mais la manière dont le sujet oriente sa conduite et son récit.
+Encore faut-il que le témoin accepte de se remettre en question. Au début du chapitre I, Jankélévitch oppose l'aventureux à l'aventurier, qui court le monde pour le gain. Certains agents de la Compagnie, chez Conrad, incarnent ce détournement. Au poste central, le fabricant de briques, qui ne fabrique aucune brique, s'inquiète de voir Kurtz compromettre ses chances d'avancement. Tout événement le ramène au même calcul. Comme le désir du retour chez Ulysse, quoique pour de tout autres raisons, l'ambition peut fermer l'avenir à la surprise.
+
+La série des péripéties peut donc laisser intactes nos certitudes ou demeurer opaque. Que change alors, dans les trois œuvres, le passage de l'événement vécu à l'aventure racontée ?
 
 * * *
 
-La confrontation des trois œuvres donne donc sens à la formule de Berger dans une large mesure : chez Homère, la liberté se dévoile à Ulysse dans le choix du retour et dans le récit qu'il fait de ses épreuves ; chez Conrad, elle se dévoile à Marlow dans le jugement qu'il porte sur l'entreprise coloniale et dans la parole qu'il adresse à ses auditeurs ; chez Jankélévitch, elle se dévoile comme une exigence morale qui donne son sérieux à l'existence. Mais les œuvres renouvellent aussi la lecture du propos : la liberté n'est pas seulement révélée par les péripéties, elle y est construite par des choix et des récits, et certaines épreuves — la mort de Kurtz, la souffrance des travailleurs africains — demeurent sans sens. « Se dévoile à moi » signifie ainsi moins une découverte qu'une conquête progressive : c'est en assumant et en racontant son aventure que l'homme en fait le lieu où advient le sens de la liberté.
+Chez les Phéaciens, Ulysse passe de la place de l'auditeur à celle du conteur. Au chant VIII, il pleure en entendant Démodocos chanter la prise de Troie. Au début du chant IX, il dévoile son nom. Ce nom qu'il avait crié au Cyclope pour être reconnu comme vainqueur, il l'attache cette fois au récit de ses errances (chants IX à XII). Il rapporte les protestations de ses compagnons quand il provoque le Cyclope, mais rappelle aussi que, malgré ses avertissements, ils ont tué les bœufs du Soleil pendant son sommeil. Le récit distingue ainsi la part de chacun. Le « à moi » de Berger prend ici tout son relief. En rapprochant ces deux refus d'écouter les avertissements, nous pouvons relire les ruses du héros à la lumière d'une question de responsabilité. Que vaut sa liberté de chef quand il refuse lui-même d'écouter les siens ?
+
+Chez Conrad, la liberté réside dans le jugement et dans la parole. Marlow choisit ce qu'il raconte à ses auditeurs sur la Tamise et ce qu'il tait à la fiancée de Kurtz. Dans le mot « horreur » répété par le mourant, il entend un jugement de Kurtz sur sa propre vie. La portée exacte de ce jugement demeure incertaine. À la fiancée, il assure que le dernier mot de Kurtz a été son nom à elle. Lui qui a dit sa répugnance pour le mensonge raconte ensuite à ses compagnons comment il a menti. Comme Ulysse, il s'expose au jugement de ses auditeurs. La liberté du narrateur engage sa responsabilité jusque dans ce qu'il choisit de taire.
+
+La distinction que fait Jankélévitch entre aventure mortelle et aventure esthétique éclaire le pouvoir de ce retour sur soi. Quand le danger le presse, l'aventureux risque d'être tout entier absorbé par la lutte pour sa survie. Une fois sauvé, il peut contempler dans son ensemble ce qu'il a vécu et goûter le jeu du récit. Mais la belle ordonnance d'une histoire achevée risque aussi de masquer les incertitudes de l'action. Relus avec Berger, les aveux embarrassants des deux conteurs acquièrent dès lors une valeur particulière. Ils rouvrent, pour celui qui raconte comme pour celui qui écoute, la question du sens à donner à la liberté.
+
+* * *
+
+La confrontation des trois œuvres donne donc sens à la formule de Berger dans une large mesure. Le choix du retour chez Ulysse et l'engagement de Marlow au service de la Compagnie montrent comment une suite d'épreuves peut éclairer un homme sur les fins qu'il poursuit. La distinction de Jankélévitch entre le risque vécu et l'aventure contemplée invite pourtant à dissocier le temps de l'action de celui de la compréhension. Le récit donne aux événements une cohérence qui pouvait échapper au voyageur. Elle reste discutable, comme le montre le mensonge de Marlow. Berger demande finalement « Quel sens vais-je *donner* à la liberté ? » Le récit devient à son tour une péripétie quand le vainqueur de Troie expose ses fautes et que l'ennemi du mensonge s'avoue menteur. Tous deux exercent leur liberté en répondant devant autrui de l'usage qu'ils en ont fait.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> **Dans le résumé**, écrire que « Berger dit que la vie est une aventure » : il faut reformuler à la place de l'auteur. Ou perdre la dernière exigence (valeur spirituelle, liberté dévoilée), qui donne sa portée au texte.
+> **Dans le résumé**, éviter le commentaire extérieur (« Berger dit que… »). Reformuler à la place de l'auteur et conserver la dernière étape du raisonnement, qui relie la valeur spirituelle de l'aventure au sens de la liberté à découvrir et à donner.
 
 > [!PIEGE]
-> **Dans la dissertation**, distribuer les œuvres une fois pour toutes (Homère = le destin, Conrad = l'action, Jankélévitch = la théorie) : chaque œuvre contient les trois dimensions, et chaque partie du plan doit les confronter toutes.
+> **Dans la dissertation**, éviter de distribuer les œuvres une fois pour toutes (Homère = le destin, Conrad = l'action, Jankélévitch = la théorie). Au sein de chaque argument, chercher ce qui distingue deux expériences comparables, par exemple le rôle du but poursuivi chez Ulysse et chez Marlow.
 
 > [!PIEGE]
-> Citer Jankélévitch de mémoire entre guillemets, ou prêter à Conrad un verdict explicite sur Kurtz : paraphraser les distinctions du chapitre I et laisser le cri de Kurtz sans explication.
+> Éviter de citer Jankélévitch de mémoire entre guillemets ou de prêter à Conrad un verdict explicite sur Kurtz. Marlow interprète les dernières paroles de Kurtz comme un jugement. Leur objet précis reste ouvert à la discussion.
 
 > [!JURY]
-> D'après les consignes mêmes du sujet (sans rapport de jury disponible pour cette session) : le résumé et la dissertation ont la même notation et forment un ensemble indissociable, présentés dans cet ordre ; la dissertation doit confronter les trois œuvres avec des renvois précis, en deux ou trois parties, et tout dépassement manifeste des 1 800 mots est sanctionné ; la présentation, la correction de la forme, la netteté de l'expression et la clarté de la composition sont prises en compte dans la notation.
+> Le sujet impose l'ordre des deux exercices, de même poids, et la confrontation précise des trois œuvres en deux ou trois parties. Tout dépassement manifeste des 1 800 mots est sanctionné. La présentation, la correction de la forme, la netteté de l'expression et la clarté de la composition entrent dans la notation. Le rapport du jury de 2018 (MP, rédaction, p. E–14 à E–17) insiste sur le mouvement du résumé et sur le mot *sens* dans la dissertation. Demander seulement si les héros sont libres fait perdre la question de ce qu'ils comprennent de leur liberté.
 
 ## Bilan
 
-- **Pour le résumé** : retenir les trois mouvements du texte de Berger (la durée et l'imprévu ; l'implication du sujet qui subit et fait ; l'exigence d'une valeur humaine) et les restituer à la place de l'auteur, puis poser les barres tous les cinquante mots et annoncer le total exact. Rappel de décompte : l'apostrophe coupe, le trait d'union ne coupe pas.
-- **Pour la dissertation** : la formule de Berger se discute en trois temps — les péripéties révèlent la liberté, le dévoilement n'est pas garanti, la liberté est un sens construit par le choix et le récit. Test transposable : retrouver les termes d'un paradoxe dans un même épisode, puis chercher un cas où leur réunion ne suffit pas.
+- **Pour le résumé** : retenir les trois mouvements du texte de Berger (la durée et l'imprévu ; l'implication du sujet qui subit et fait ; l'exigence d'une valeur humaine) et les restituer à la place de l'auteur, puis poser les barres tous les cinquante mots et annoncer le total exact. Les barres ne déterminent pas les alinéas.
+- **Pour la dissertation** : la formule de Berger se discute en trois temps — les péripéties éclairent les fins poursuivies, la compréhension reste incertaine, le récit permet de revenir sur le sens donné à sa liberté. Test transposable : retrouver les termes d'un paradoxe dans un même épisode, puis chercher un cas où leur réunion ne suffit pas.
 - **Méthode de lecture** : dans chaque œuvre, distinguer la parole du personnage et le jugement de l'œuvre, et appuyer chaque exemple sur un repère précis (chant, épisode, distinction du chapitre I).
-- **Sujets voisins** : la même session 2018 proposait en filière TSI une dissertation sur une autre formule du même extrait de Berger ; les sessions voisines (2017 « Servitude et soumission », 2019 « L'amour ») suivent le même format résumé + dissertation sur les œuvres du programme.
+- **Sujets voisins** : la même session 2018 proposait en filière TSI une dissertation sur une autre formule de Berger, tirée d'un extrait plus court du même texte ; les sessions voisines (2017 « Servitude et soumission », 2019 « L'amour ») suivent le même format résumé + dissertation sur les œuvres du programme.

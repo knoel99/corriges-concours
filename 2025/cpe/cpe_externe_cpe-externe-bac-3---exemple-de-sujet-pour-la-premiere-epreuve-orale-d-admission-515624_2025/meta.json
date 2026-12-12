@@ -1,0 +1,26 @@
+{
+  "slug": "cpe_externe_cpe-externe-bac-3---exemple-de-sujet-pour-la-premiere-epreuve-orale-d-admission-515624_2025",
+  "epreuve": {
+    "concours": "CPE",
+    "filiere": "Externe",
+    "matiere": "CPE externe bac + 3 - Exemple de sujet pour la première épreuve orale d'admission-515624",
+    "annee": 2025
+  },
+  "questions": 2,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.3-astra",
+      "provider": "codex",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.3-astra"
+  }
+}

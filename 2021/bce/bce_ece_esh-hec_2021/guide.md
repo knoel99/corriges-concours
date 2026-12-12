@@ -4,156 +4,165 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-**Nature de l'épreuve et consignes.** Dissertation unique d'ESH (économie, sociologie et histoire du monde contemporain), Banque commune d'épreuves (BCE), filière ECE (voie économique), session 2021, épreuve conçue par HEC Paris, code sujet 268. La page de garde du sujet porte « IMPRIMERIE NATIONALE – 21 1217 – D'après documents fournis » ; « D'après documents fournis » est la mention d'imprimerie standard des sujets de la banque, pas l'annonce d'un dossier documentaire (pour les sessions ECE 2017-2019 publiées dans ce dépôt, même code 268, il n'y a pas de dossier documentaire). Durée usuelle : 4 heures, avec la recommandation usuelle de ne pas dépasser huit pages, sauf justification par la qualité du résultat ; aucun document, aucune calculatrice ni aucun autre matériel électronique (consignes usuelles de la banque pour cette épreuve, confirmées pour les sessions ECE 2017-2019 publiées dans ce dépôt ; à confirmer sur le PDF 2021). Programme : ESH du monde contemporain depuis le début du XIXe siècle, en croisant science économique, histoire de la pensée et des faits économiques et sociaux, et sociologie. La version la plus proche du programme conservée localement est celle de la voie générale ECG (arrêté de 2021, `data/sources/programmes/programme_ecg1_esh_2021.md`), structurée en quatre modules : fondements de l'économie et de la sociologie ; croissance et développement ; mondialisation économique et financière ; déséquilibres, régulation et action publique.
+**« Toute destruction est-elle créatrice ? »**
 
-**Rappel de cours — la perspective du programme.** L'enseignement d'ESH associe trois approches complémentaires : la science économique, l'histoire de la pensée et des faits économiques et sociaux, la sociologie. Il vise à « expliquer les faits économiques et sociaux par l'analyse ou [à] éclairer l'analyse par les faits », dans une perspective dynamique : toute dissertation de cette épreuve croise donc les trois disciplines et met les phénomènes en perspective historique depuis le début du XIXe siècle.
+**Nature de l'épreuve et consignes.** Dissertation unique d'ESH (économie, sociologie et histoire du monde contemporain), Banque commune d'épreuves (BCE), filière ECE (voie économique), session 2021, épreuve conçue par HEC Paris, code sujet 268. Le jeudi 29 avril 2021, les candidats disposaient de quatre heures, de 8 h à 12 h, sans dossier documentaire. Le sujet recommande expressément de ne pas dépasser huit pages, sauf si la qualité du résultat le justifie. Il demande d’éviter le verbiage et signale l’importance du plan, de l’exposition et de la correction de la langue. Aucun document, aucune calculatrice ni aucun autre matériel électronique ne sont autorisés.
 
-**Limite de la source.** Le fichier `data/sources/annales/bce_ece_esh-hec_2021/sujet.txt`, lu en entier, ne contient que la page de garde (183 octets, 7 lignes : code sujet 268 ; « I M P R I M E R I E N A T I O N A L E – 21 1217 – D'après documents fournis ») ; le corps du sujet (`sujet.pdf`, 328 586 octets) n'est pas lisible en texte avec les outils de lecture disponibles. **L'intitulé de la dissertation n'est pas lisible : aucun intitulé, problématique, plan ou copie n'est fabriqué ici** (règle « n'invente rien »). Ce guidé donne la méthode complète de l'épreuve et les attentes attestées du jury ; la limite est consignée dans la revue. Le registre du dépôt (`src/bellecopie/corpus/banques_donnees/bce_archives_2021.py`) atteste que la banque publie sous le code 268 le sujet (`2021-05/268.pdf`), un corrigé officiel de l'épreuve (dossier `2021-09`) et une bonne copie (dossier `2021-10`) : une lecture OCR de ces PDF officiels est le préalable à toute copie modèle attribuée au sujet 268.
+**Place dans le programme.** Le sujet croise la croissance, les fluctuations et les mutations sectorielles du programme ECE avec la sociologie des organisations, le chômage, les politiques publiques et la soutenabilité du développement. Il permet de confronter les théories économiques aux transformations des sociétés industrielles depuis le début du XIXe siècle.
 
-**Place dans le programme.** L'ESH de la filière ECE mobilise le programme du monde contemporain depuis le début du XIXe siècle ; sans l'intitulé lisible, aucun rattachement du sujet 268 à un thème ou à un module précis n'est possible.
+**Difficulté.** L’expression de Schumpeter vient immédiatement à l’esprit. Pour savoir si elle répond à la question, il faut examiner dans quel sens joue la causalité. Le plan qui suit est une proposition parmi d’autres.
 
-**Gestion du temps (4 h).** Environ 25 minutes pour lire l'énoncé, définir les termes et rassembler des exemples concrets ; 30 minutes pour la problématique et le plan ; 2 h 50 pour la rédaction ; 15 minutes de relecture. Le rapport ESH de la BCE (rapport 2025, même épreuve) rappelle que le jury ne corrige pas à partir d'un « corrigé type » : il n'y a pas de plan attendu unique, seulement une problématique cohérente et un plan qu'elle justifie.
+**Gestion du temps (4 h).** Environ 25 minutes pour lire l'énoncé, définir les termes et rassembler des exemples concrets, 30 minutes pour la problématique et le plan, 2 h 50 pour la rédaction et 15 minutes de relecture.
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> Dès la lecture de l'intitulé, lister chaque terme avec ses sens possibles (polysémie), la forme de l'énoncé (question, notion unique, couple de notions, paradoxe, jugement à discuter) et les présupposés.
+> Remplacer mentalement « toute destruction » par « certaines destructions ». Quel type d’exemple devient indispensable quand on rétablit le mot « toute » ?
 
 > [!INDICATION]
-> Fixer les bornes : spatiales (quels pays, quelles échelles), temporelles (le programme porte sur le monde contemporain depuis le début du XIXe siècle), disciplinaires (économie, sociologie, histoire).
+> Écrire deux questions à partir d’un même cas. Pourquoi les voyageurs ont-ils abandonné la diligence sur certaines liaisons ? Qu’aurait changé la suppression de ces diligences avant la construction du chemin de fer ?
 
 #### Solution
 
-Méthode d'analyse applicable au sujet 268 dès que son intitulé sera lisible : définir chaque terme en précisant le sens retenu et pourquoi, en écartant explicitement le sens écarté ; repérer la forme de l'énoncé, car elle commande la problématisation (une question appelle une discussion, un couple de notions une relation à interroger dans les deux sens, un jugement cité un débat) ; borner le sujet dans l'espace, le temps et les disciplines ; chasser le hors-sujet (ce qui ne relève ni des trois disciplines ni de la période du programme).
+**« Toute ».** L’énoncé met à l’épreuve une proposition universelle. Un seul cas de perte sans création suffit à la réfuter. La dissertation doit encore expliquer pourquoi le lien paraît convaincant dans d’autres cas et ce qui les distingue.
 
-**Limite** : l'intitulé du sujet 268 n'étant pas lisible dans la source textuelle fournie, aucune analyse terme à terme n'est produite ici — elle serait inventée.
+**« Destruction ».** Un équipement peut être détruit matériellement ou perdre toute valeur économique alors qu’il fonctionne encore. Un poste de travail peut disparaître, une entreprise fermer, un collectif se défaire ou une ressource naturelle s’épuiser. À chaque étape, préciser ce qui a disparu. La fermeture d’une banque peut par exemple dissoudre des relations de confiance sans endommager les bâtiments.
+
+**« Créatrice ».** Il faut identifier ce qui apparaît et expliquer la contribution de la perte à son apparition. Un nouveau service, une possibilité d’emploi et une institution de protection sont trois créations de nature différente. On peut observer une création sans que ses bénéfices compensent les coûts subis. Distinguer cette question de bilan de celle de la causalité.
+
+**Champ retenu.** Les économies industrialisées d’Europe et d’Amérique du Nord, du XIXe siècle à la date de l’épreuve, permettent de suivre les transformations des transports, de l’emploi et des institutions. L’exploitation d’une ressource commune élargit l’étude aux limites du modèle de croissance. L’énoncé n’impose ni pays ni période particulière.
 
 > [!METHODE]
-> Une définition ne vaut que si elle sert ensuite : chaque terme défini doit réapparaître dans la démonstration, pas seulement dans l'introduction. Le rapport ESH BCE 2025 relève parmi les défauts des copies faibles les définitions qui ne servent pas la réflexion.
+> Pour chaque exemple, préciser ce qui aurait vraisemblablement eu lieu si l’ancienne activité avait subsisté. Cette comparaison aide à distinguer une cause, une condition qui facilite le changement et une simple succession dans le temps.
 
 ## Problématique
 
 > [!INDICATION]
-> La problématique n'est pas une reformulation de l'intitulé : c'est une mise en tension entre deux exigences, deux constats ou deux sens d'une même notion que le sujet fait apparaître.
+> En reprenant l’exemple des transports, chercher ce qui vient en premier dans l’analyse de Schumpeter et ce que la formulation du sujet demande de prendre comme point de départ.
 
 > [!INDICATION]
-> Tester la problématique retenue : le développement devra pouvoir y répondre effectivement, partie après partie ; sinon la reformuler.
+> Une transformation peut-elle être créatrice à l’échelle du pays et laisser un bassin d’emploi durablement appauvri ?
 
 #### Solution
 
-Méthode : après les définitions et les bornes, formuler une question qui met le sujet en tension (par exemple entre deux objectifs, deux niveaux d'analyse, ou deux sens d'un même terme), puis annoncer le plan qui y répond. Le rapport ESH de la BCE (rapport 2025, même épreuve) insiste : « Problématiser le sujet est le défi majeur de l'épreuve de dissertation pour les candidats. » et « La problématique n'est pas le sujet » : elle suppose une reformulation, après définition des termes, et doit être effectivement traitée dans le développement.
+**Problématique retenue.** Quand peut-on attribuer une création à la destruction qui l’accompagne, et à quelles conditions cette création constitue-t-elle un progrès ?
 
-**Limite** : sans l'intitulé lisible du sujet 268, aucune problématique n'est proposée — aucune ne serait déductible de la source.
+Une entreprise innovante peut à la fois proposer un nouveau produit et faire perdre son marché à un concurrent. L’énoncé invite à partir de la disparition pour déterminer ce qu’elle provoque à son tour. Il faut ensuite distinguer le gain d’ensemble de l’expérience des personnes qui en supportent le coût.
+
+**Variante possible.** Pourquoi certaines disparitions libèrent-elles des ressources pour d’autres usages quand d’autres privent durablement une société des moyens d’innover ?
 
 ## Plan détaillé
 
-Un plan de dissertation ESH est démonstratif et progressif, en deux ou trois parties, avec des transitions explicites ; il évite le plan chronologique lorsque le sujet porte sur des mécanismes, et toute juxtaposition d'idées sans lien logique.
+Le plan suit le sens du lien entre création et destruction. Il part de l’innovation, isole ensuite les effets d’une perte et recherche enfin les conditions qui permettent aux acteurs de tirer parti du changement. Une chronologie seule laisserait dans l’ombre la différence entre ce qui vient avant et ce qui rend possible.
 
-Rappel de cours — la dissertation d'ESH à la BCE : introduction ordonnée (amorce, définitions des termes, bornes, problématique, annonce du plan) ; développement en deux ou trois parties, chaque partie appuyée sur des références exactes (auteur, titre, date) et des exemples précis, datés, localisés, exploités ; analyse croisant économie, sociologie et histoire en perspective dynamique (expliquer les faits par l'analyse, ou éclairer l'analyse par les faits) ; conclusion qui répond d'abord à la problématique, puis ouvre. Le jury ne corrige pas à partir d'un « corrigé type » : des plans très différents peuvent recevoir de très hautes notes, dès lors qu'une problématique cohérente les justifie (rapport ESH BCE 2025).
-
-**Limite** : aucun plan spécifique au sujet 268 n'est proposé, l'intitulé étant illisible. Les trois parties ci-dessous décrivent l'architecture démonstrative attendue de toute dissertation ESH de cette banque et la manière de l'instancier une fois l'énoncé lu.
-
-### Partie I — Poser la tension : définitions, constats et premiers éléments de réponse
+### Partie I — L’innovation peut à la fois créer une activité et en condamner une autre
 
 > [!INDICATION]
-> Une première partie part d'un constat concret, définit les termes en jeu et montre en quoi la réponse au sujet n'est pas évidente.
+> Une technique doit-elle avoir cessé de fonctionner pour que l’entreprise qui l’exploite perde son marché ?
 
 > [!INDICATION]
-> Pour chaque terme, retenir un sens justifié et écarter explicitement le sens écarté : la définition prépare la tension de la problématique.
+> Suivre le gain de productivité agricole jusque dans le budget d’un ménage. Quelles décisions doivent prendre successivement le producteur, le ménage et un employeur d’une autre branche ?
 
 #### Solution
 
-- **I.1 — Définitions problématisantes** : chaque terme du sujet est défini dans un sens justifié, en écartant le sens écarté ; la définition prépare la tension de la problématique.
-- **I.2 — Constat concret** : un exemple précis, daté et localisé illustre la question posée (par exemple une institution, une crise, une réforme datée).
-- *Transition* : annoncer que la réponse n'est pas évidente et que la partie II établira les mécanismes en jeu.
+- **I.1 — La concurrence par l’innovation.** Pour Schumpeter, un entrepreneur peut bouleverser les conditions de la concurrence en offrant un service inédit. En 1847, sur un itinéraire de Paris à Lyon, la diligence relie deux tronçons ferroviaires en conduisant les voyageurs de Bourges à Roanne. En 1854, on peut effectuer le trajet entièrement en train. Retirer la diligence du premier itinéraire en 1847 aurait supprimé un service utile. C’est l’investissement ferroviaire qui modifie la valeur de ce service.
+- **I.2 — La croissance endogène.** Chez Aghion et Howitt, l’espoir de bénéficier d’une rente tant que dure son avance pousse une entreprise à financer la recherche. Si elle réussit, sa technique améliore la productivité et dévalorise l’innovation précédente. La répétition de ce processus explique comment le progrès technique peut résulter des décisions des agents économiques. Effacer le profit d’une entreprise ne garantit en soi aucun progrès technique.
+- **I.3 — Le déversement.** À production donnée, un gain de productivité économise du travail. Si la concurrence fait baisser les prix, les consommateurs peuvent utiliser le pouvoir d’achat ainsi libéré pour acheter d’autres services. En réponse, des entreprises peuvent embaucher. Sauvy explique ainsi comment l’emploi se déplace d’une branche à une autre. La tertiarisation de la France entre 1975 et 2007 illustre cette transformation. Elle ne permet pas de suivre individuellement les actifs ni d’attribuer toutes les créations de postes au même mécanisme.
+- *Transition.* L’innovation peut expliquer simultanément la création et la destruction. Pour connaître l’effet propre d’une perte, il faut étudier des destructions qui ne procèdent d’aucun gain de productivité.
 
-Le rapport ESH BCE 2025 sanctionne la succession d'auteurs à peine évoqués et les définitions qui ne servent pas la réflexion : chaque référence citée doit donc être présentée, située et utilisée dans l'argument.
+> [!METHODE]
+> Tester le raisonnement à production variable. Si la quantité produite augmente aussi vite que la productivité horaire, le volume d’heures de travail reste inchangé. Pour conclure à une baisse de ce volume, comparer les deux rythmes de croissance.
 
-### Partie II — Démontrer les mécanismes : faire réagir les notions entre elles
+### Partie II — La perte peut appauvrir la collectivité et compromettre ses initiatives futures
 
 > [!INDICATION]
-> Dans la partie II, ce ne sont plus des constats mais des mécanismes qui sont établis : cause, canal de transmission, institution, arbitrage.
+> Dans l’exemple de la vitre cassée, reconstituer les deux achats possibles avec la même somme. Que possède le ménage à la fin dans chaque cas ?
 
 > [!INDICATION]
-> Pour chaque mécanisme, nommer le canal précis avant d'affirmer un effet, et illustrer par un exemple exploité, pas seulement cité.
+> Quand une banque ferme, que perd un emprunteur que son banquier connaissait depuis longtemps ? Poser la même question à l’échelle d’un village privé de son principal employeur.
 
 #### Solution
 
-- **II.1 — Mécanismes économiques** : établir les canaux par lesquels les comportements d'acteurs répondent à des incitations, des prix, des institutions (marché, monnaie, État, organisations). Par exemple, le taux de croissance annuel du produit par habitant réel $y_t$ se définit par $g_t = y_t/y_{t-1} - 1$ : un niveau qui monte et un taux qui augmente sont deux constats distincts, et confondre les deux fait perdre la question du sujet dès qu'elle porte sur la croissance.
-- **II.2 — Mécanismes sociaux et historiques** : montrer comment les structures sociales, les normes et les événements historiques pèsent sur les mêmes phénomènes, en sens inverse si le sujet l'exige.
-- **II.3 — Mise en perspective dynamique** : articuler les trois disciplines (expliquer les faits par l'analyse, ou éclairer l'analyse par les faits) et rapporter chaque mécanisme à la problématique.
-- *Transition* : la démonstration fait apparaître des conditions de validité et des limites, discutées en partie III.
+- **II.1 — Le coût d’opportunité d’une réparation.** Chez Bastiat, les six francs versés au vitrier auraient pu rémunérer le cordonnier. Si la vitre était restée intacte, le propriétaire disposerait à la fois de sa vitre et de ses souliers. La réparation rétablit l’usage de la vitre. À dépense égale, la commande supplémentaire au vitrier a pour contrepartie une commande perdue par le cordonnier.
+- **II.2 — Les pertes cumulatives.** Aux États-Unis en 1930 et 1931, les banques qui disparaissent emportent une connaissance de leurs emprunteurs difficile à reconstituer. Le crédit se raréfie, ce qui peut réduire l’investissement. Le raisonnement de Keynes explique la suite. Si les entreprises anticipent moins de commandes, elles réduisent l’emploi. La consommation des ménages affectés ralentit à son tour. Dans un tel contexte, les débouchés nécessaires au déversement peuvent manquer.
+- **II.3 — L’affaiblissement des liens sociaux.** À Marienthal, les prêts de la bibliothèque ouvrière reculent de près de moitié entre 1929 et 1931. Pourquoi cet indice est-il utile ? Après la fermeture de l’usine textile, le surcroît de temps disponible aurait pu favoriser la lecture. La désorganisation des rythmes de vie et le découragement aident à comprendre le paradoxe.
+- **II.4 — La dégradation du capital naturel.** Sur les lieux de pêche de Terre-Neuve, chacun bénéficie de ses prises alors que tous subissent la réduction du stock. La surpêche a contribué à l’effondrement du stock de morue du Nord. Le moratoire canadien de 1992 sur la pêche commerciale de cette morue illustre le coût d’un prélèvement excessif. Distinguer la destruction de la ressource et la restriction de l’activité décidée pour la préserver.
+- *Transition.* Ces exemples suffisent à répondre négativement à « toute ». Reste à établir dans quels cas une disparition contribue effectivement à faire naître autre chose.
 
-Le rapport ESH BCE 2025 relève comme défauts les erreurs de titres ou de dates, la pensée des auteurs déformée pour servir l'argument, la récitation de fiches, et les graphiques incomplets ou faux : « le graphique ne prouve rien par lui-même ! ».
+> [!METHODE]
+> Pour distinguer reprise et enrichissement, rappeler que le taux de croissance annuel du produit réel par habitant $y_t$ se définit par $g_t = y_t/y_{t-1} - 1$. Si son indice passe de 100 à 80 puis à 100, la baisse de 20 % est suivie d’une hausse de 25 %. Le niveau initial est tout juste retrouvé. Cette mesure d’un flux annuel ne renseigne pas, à elle seule, sur la reconstitution du patrimoine détruit.
 
-### Partie III — Dépasser la tension : conditions, limites et ouverture
+### Partie III — Une disparition ouvre parfois des possibilités que les institutions aident à concrétiser
 
 > [!INDICATION]
-> La dernière partie précise sous quelles conditions la démonstration de la partie II tient, et ce qui resterait à discuter ou à prolonger.
+> Dans l’exemple de la télévision, distinguer l’apparition du numérique, l’arrêt de l’analogique et l’usage ultérieur des fréquences. Quel événement dépendait de quel autre ?
+
+> [!INDICATION]
+> Comparer la réaction d’un déposant avant et après l’introduction d’une garantie de ses dépôts. Puis se demander ce qui donnerait à un salarié menacé de licenciement les moyens de saisir une offre d’emploi.
 
 #### Solution
 
-- **III.1 — Conditions de validité** : échelle (quels pays), période (quelle phase historique), hypothèses retenues ; les limites de la démonstration sont nommées.
-- **III.2 — Prolongement** : une question voisine, ouverte par la démonstration (sans introduire de nouvel élément non traité).
-- *Conclusion* : la conclusion reprend la réponse apportée à la problématique, dresse le bilan des parties et propose l'ouverture.
-
-Selon le rapport ESH BCE 2025, les copies de 15 et plus sont celles d'« une problématisation efficace, un plan cohérent et une démonstration qui s'appuie sur des références riches et variées ». (Session 2025 : 2 943 candidats à l'épreuve ESH, moyenne 10,67, écart type 3,63.)
+- **III.1 — Lever un obstacle à un nouvel usage.** En France, la télévision numérique terrestre existe dès 2005. L’arrêt de l’analogique s’achève en 2011. Une fois la bande des 800 MHz libérée, les pouvoirs publics peuvent la réaffecter aux communications mobiles. L’arrêt lève un obstacle à l’usage de ces fréquences précises. Le déploiement effectif de la 4G requiert encore des autorisations et des investissements, et il existe d’autres bandes disponibles.
+- **III.2 — Susciter une innovation institutionnelle.** Les paniques américaines ont rendu politiquement pressante la protection des déposants. La loi bancaire de 1933 crée un organisme fédéral d’assurance des dépôts. À partir de 1934, pour les dépôts couverts et dans la limite du plafond de garantie, être le premier à retirer son argent perd de son intérêt. Ce cas montre comment des destructions peuvent inciter les acteurs à changer les règles pour éviter leur répétition.
+- **III.3 — Rendre les nouveaux emplois accessibles.** En 1960, la Communauté européenne du charbon et de l’acier élargit les possibilités de soutien aux travailleurs confrontés à une restructuration. L’aide à l’implantation d’activités peut rapprocher les emplois des salariés, tandis que la formation réduit l’écart entre qualifications acquises et qualifications demandées. Avec Sen, apprécier la reconversion à l’aune des possibilités réelles de choix. Un salarié peut rationnellement redouter une fermeture si les postes annoncés lui restent inaccessibles.
+- *Aboutissement.* Pour attribuer une création à une destruction, montrer quel obstacle a été levé ou quelle réaction la perte a provoquée. Pour parler de progrès, examiner qui peut en profiter, à quelle échéance et au prix de quelles pertes.
 
 ## Références et exemples
 
-Références sûres (auteur, titre, date exacts), à mobiliser selon l'intitulé lu ; aucune n'est attribuée au sujet 268, dont l'intitulé est illisible :
-
-| Référence ou exemple | Ce qu'il apporte | Discipline mobilisée |
+| Référence ou exemple | Ce qu’il apporte | Place dans le plan |
 |---|---|---|
-| Adam Smith, *Recherches sur la nature et les causes de la richesse des nations* (1776) | Division du travail, coordination par le marché | Économie |
-| Karl Marx et Friedrich Engels, *Manifeste du parti communiste* (1848) | Rapports de classes, histoire comme lutte des classes | Sociologie, histoire |
-| Émile Durkheim, *Les Règles de la méthode sociologique* (1895) | Le fait social, la méthode sociologique | Sociologie |
-| Émile Durkheim, *De la division du travail social* (1893) | Solidarité mécanique et organique | Sociologie |
-| Alexis de Tocqueville, *De la démocratie en Amérique* (t. 1, 1835) | Individualisme, rôle des associations | Sociologie, histoire |
-| Max Weber, *L'Éthique protestante et l'esprit du capitalisme* (1905) | Rationalisation, désenchantement du monde | Sociologie, économie |
-| Karl Marx, *Le Capital* (t. 1, 1867) | Accumulation du capital, plus-value, rapports de classes | Économie, sociologie |
-| Joseph A. Schumpeter, *Capitalisme, socialisme et démocratie* (1942) | Destruction créatrice, innovation | Économie |
-| Thomas Piketty, *Le Capital au XXIe siècle* (2013) | Inégalités de patrimoine, rendement du capital | Économie |
-| Pierre Bourdieu, Jean-Claude Passeron, *Les Héritiers. Les étudiants et la culture* (1964) | Reproduction sociale, capital culturel | Sociologie |
-| Amartya Sen, *Development as Freedom* (1999) | Capabilités, libertés réelles | Économie, sociologie |
-| Karl Polanyi, *La Grande Transformation* (1944) | Marchandises fictives, démarchandisation, protection sociale | Économie, sociologie |
-| Douglass C. North, *Institutions, Institutional Change and Economic Performance* (1990) | Institutions, coûts de transaction, trajectoires historiques | Économie, histoire |
-| John Maynard Keynes, *Théorie générale de l'emploi, de l'intérêt et de la monnaie* (1936) | Demande effective, multiplicateur, rôle de l'investissement | Économie |
-| Friedrich A. Hayek, *La Route de la servitude* (1944) | Planification et liberté économique, critique de l'interventionnisme | Économie |
-| John Rawls, *A Theory of Justice* (1971) | Justice comme équité, principe de différence | Économie, philosophie sociale |
-| France : ordonnance du 4 octobre 1945 (Sécurité sociale) ; lois Ferry (gratuité du primaire public en 1881, laïcité et obligation en 1882) | Exemples datés et localisés d'institutions sociales et éducatives | Histoire, sociologie |
-| Chine : réformes à partir de 1978 | Transition économique, recul de la pauvreté absolue, maintien d'inégalités de droits | Économie, histoire |
-| Crise de 1929 ; accords de Bretton Woods (1944) ; choc Nixon (1971) ; chocs pétroliers (1973, 1979) ; crise financière (2008) | Repères datés de déséquilibres macroéconomiques et de régulation | Économie, histoire |
-| Trente Glorieuses (environ 1945-1973) | Croissance, salariat, extension de la protection sociale en France | Économie, sociologie, histoire |
+| Joseph A. Schumpeter, *Capitalisme, socialisme et démocratie* (1942), chapitre VII | La concurrence par l’innovation peut rendre obsolète un service encore utilisable. | I.1, trajet Paris-Lyon |
+| Philippe Aghion et Peter Howitt, *A Model of Growth Through Creative Destruction* (1992) | La perspective d’une rente temporaire incite les entreprises à financer la recherche. | I.2 |
+| Alfred Sauvy, *La Machine et le Chômage* (1980) | Le partage des gains de productivité influe sur la demande et l’emploi dans d’autres branches. | I.3 |
+| Insee, *L’emploi en France depuis trente ans* (2008), figure 3 | La part du tertiaire dans l’emploi passe d’un peu plus de la moitié en 1975 à près des trois quarts en 2007. | I.3 |
+| Frédéric Bastiat, *Ce qu’on voit et ce qu’on ne voit pas* (1850) | La vitre cassée oblige à compter ce que la dépense de réparation empêche d’acheter. | II.1 |
+| John Maynard Keynes, *Théorie générale de l'emploi, de l'intérêt et de la monnaie* (1936) | La demande effective détermine le niveau d’emploi et peut être insuffisante pour assurer le plein emploi. | II.2 |
+| Marie Jahoda, Paul Lazarsfeld et Hans Zeisel, *Die Arbeitslosen von Marienthal* (1933) | L’enquête sur le chômage collectif en Autriche éclaire les usages du temps après la fermeture de l’usine. | II.3 |
+| Canada, moratoire sur la pêche commerciale de la morue du Nord (1992) | L’exploitation excessive d’une ressource renouvelable compromet les revenus à venir. | II.4 |
+| France, lancement de la télévision numérique terrestre (2005) et fin de la diffusion hertzienne analogique (2011) | La même disparition est un effet de l’innovation télévisuelle et une condition de réemploi de certaines fréquences. | Introduction et III.1 |
+| États-Unis, paniques bancaires de 1930 et 1931, *Banking Act* de 1933 | Les faillites perturbent le crédit et favorisent une réforme de la protection des déposants. | II.2 et III.2 |
+| Communauté européenne du charbon et de l’acier, révision de l’article 56 du traité de Paris (1960) | La reconversion suppose d’agir sur les emplois disponibles et sur les capacités des travailleurs à les occuper. | III.3 |
+| Amartya Sen, *Development as Freedom* (1999) | Le critère des capabilités conduit à examiner les choix effectivement ouverts à chacun. | III.3 |
 
 ## Introduction et conclusion rédigées
 
 > [!INDICATION]
-> L'introduction suit un ordre fixe : amorce, définitions, bornes, problématique, annonce du plan. La conclusion répond d'abord à la problématique, puis ouvre.
+> Utiliser les deux dates de la télévision française pour poser le problème. En conclusion, revenir à « toute » et formuler un critère qui permette d’examiner un autre cas.
 
 #### Solution
 
-Non rédigées ici : sans l'intitulé lisible du sujet 268, une introduction ou une conclusion rédigées seraient inventées. Structure attendue (rapport ESH BCE 2025 et programme de l'épreuve) : amorce concrète ; définitions des termes servant la réflexion ; bornes spatiales, temporelles et disciplinaires ; problématique ; annonce du plan en deux ou trois parties. Conclusion : rappel de la réponse apportée à la problématique, bilan des parties, ouverture sur une question voisine.
+**Introduction**
+
+En France métropolitaine, la télévision numérique terrestre commence à émettre en mars 2005. La diffusion hertzienne analogique s’éteint définitivement en novembre 2011. Comment sa disparition aurait-elle pu donner naissance à une télévision numérique qui existait depuis plus de six ans ? Elle a pourtant libéré des fréquences utilisables pour un autre service, l’accès à l’internet mobile à très haut débit.
+
+« Toute destruction est-elle créatrice ? » Joseph Schumpeter qualifie de « destruction créatrice » le processus par lequel l’innovation renouvelle de l’intérieur les structures du capitalisme. La question invite à examiner ce qui, dans ce processus, est cause et ce qui est effet. Dans les économies industrielles depuis le XIXe siècle, détruire peut signifier mettre au rebut un équipement, supprimer un emploi ou faire disparaître une organisation. On peut aussi détruire les liens sociaux ou les ressources naturelles dont dépend une activité. Qualifier une telle perte de créatrice suppose qu’elle contribue à faire naître un bien, une activité ou une institution. Le mot « toute » invite à éprouver la portée de cette relation jusque dans les cas où la perte survient sans innovation préalable.
+
+Quand peut-on attribuer une création à la destruction qui l’accompagne, et à quelles conditions cette création constitue-t-elle un progrès ? Nous verrons d’abord comment l’innovation provoque des destructions au cours de la croissance. Nous examinerons ensuite les pertes qui compromettent la capacité de créer, avant de préciser comment une société peut tirer parti de la disparition d’un ancien usage ou réagir à une crise.
+
+**Conclusion**
+
+Non, la destruction n’est pas toujours créatrice. L’innovation peut condamner une activité ancienne, tandis que la perte d’un emploi, d’un réseau de crédit ou d’une ressource naturelle peut rendre toute initiative plus difficile. Une disparition peut cependant libérer une ressource pour un autre usage ou inciter à inventer des règles communes. Pour y voir un progrès, il faut encore apprécier les possibilités ainsi ouvertes aux personnes concernées et aux générations suivantes. Une société peut ainsi avoir intérêt à accélérer la disparition d’une technique tout en protégeant les travailleurs et les ressources dont dépend le changement.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> Ne pas réciter des fiches ni enchaîner des auteurs à peine évoqués : chaque référence doit être exacte (auteur, titre, date) et servir un argument. Défauts relevés par le rapport ESH BCE 2025 : définitions qui ne servent pas la réflexion, succession d'auteurs à peine évoqués, erreurs de titres ou de dates, pensée des auteurs déformée pour servir l'argument, récitation de fiches.
+> Ne pas réciter des fiches ni enchaîner des auteurs à peine évoqués : chaque référence doit être exacte (auteur, titre, date) et servir un argument. Pour Sauvy, par exemple, expliquer comment le gain de productivité atteint le budget des ménages puis la demande adressée à d’autres branches.
 
 > [!PIEGE]
 > Ne pas confondre constat et causalité : deux phénomènes observés ensemble ne s'expliquent pas nécessairement l'un par l'autre. Nommer le canal précis (institution, incitation, transmission) avant d'affirmer un effet.
 
 > [!PIEGE]
-> Ne pas paraphraser un dossier documentaire s'il y en a un, et ne pas annoncer un plan qu'on ne suit pas : le rapport ESH BCE 2025 exige que la problématique annoncée soit effectivement traitée dans le développement.
+> Ne pas prêter à Schumpeter l’idée que toute faillite serait utile. Une fermeture consécutive à une innovation et une fermeture provoquée par l’effondrement des commandes appellent deux explications différentes.
 
 > [!JURY]
-> Rapport ESH BCE 2025 (même épreuve que le sujet 268, session la plus récente dont les critères sont publiés localement) : « Problématiser le sujet est le défi majeur de l'épreuve de dissertation pour les candidats. » ; « La problématique n'est pas le sujet » ; le jury ne corrige pas à partir d'un « corrigé type ». Barème par tranches : sous 5, copie inachevée, hors sujet ou très lacunaire ; 6 à 9, problématisation partielle et plan inadapté ; 10 à 14, plan correct mais argumentation qui s'éloigne du sujet ; 15 et plus, « une problématisation efficace, un plan cohérent et une démonstration qui s'appuie sur des références riches et variées ».
+> Le rapport du jury de 2021 attend plusieurs sens de « destruction », une explication de la destruction créatrice, le lien entre innovation et croissance, la théorie du déversement et un examen critique de l’exploitation de la nature. Il valorise la distinction entre une cause et une condition qui rend le changement possible, ainsi que l’analyse sociologique des résistances et de l’accompagnement des mutations. Il met en garde contre les dissertations réduites à l’emploi, à la mondialisation ou à la seule crise sanitaire.
 
 ## Bilan
 
-- **Méthode à retenir** : définir pour démontrer ; problématiser pour déplacer la question, pas pour la reformuler ; plan démonstratif en deux ou trois parties avec transitions ; références exactes (auteur, titre, date) exploitées ; exemples précis, datés, localisés, exploités ; croisement économie, sociologie et histoire en perspective dynamique ; introduction et conclusion construites.
-- **Prérequis à revoir** : le programme d'ESH de la filière économique (monde contemporain depuis le début du XIXe siècle ; version ECG de l'arrêté de 2021 dans `data/sources/programmes/programme_ecg1_esh_2021.md`) et les références du tableau ci-dessus.
-- **Limite majeure** : l'intitulé du sujet 268 est illisible dans la source textuelle fournie (page de garde seule ; PDF non extractible en texte avec les outils de lecture disponibles). Aucune copie modèle, aucune problématique spécifique n'est produite ; ce guidé fournit la méthode et les attentes du jury seulement. La revue détaille cette limite et recommande une lecture OCR du PDF `2021-05/268.pdf` (publié par la banque) avant toute copie attribuée au sujet 268.
-- **Transposition** : la méthode ci-dessus vaut pour toute dissertation ESH de la BCE, par exemple les épreuves publiées dans ce dépôt sous les slugs `bce_ece_esh-hec_2017`, `bce_ece_esh-hec_2018`, `bce_ece_esh-hec_2019` (sujets lisibles et corrigés avec copie modèle) ou la session 2022 (`bce_ece_esh-essec-hec_2022`).
+- **Méthode à retenir.** Pour chaque exemple, identifier la perte, la nouveauté, le lien causal et les groupes concernés. Vérifier si la nouveauté aurait pu apparaître sans cette perte.
+- **Prérequis à revoir.** La concurrence par l’innovation, les gains de productivité, le déversement, la demande effective et les effets de l’exploitation d’une ressource commune.
+- **Transposition.** Pour traiter la question « Le progrès technique détruit-il l’emploi ? », distinguer l’effet direct dans une entreprise des effets indirects sur les autres branches, puis comparer les qualifications et les territoires des emplois supprimés et créés.

@@ -1,14 +1,16 @@
-# Bac technologique STI2D — 2 - Rénovation du pôle technologique du lycée Victor Hugo de Colomiers - AC 2024 2024 · Corrigé
+# Bac technologique STI2D — 2 - Rénovation du pôle technologique du lycée Victor Hugo de Colomiers - AC 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · Claude Opus 5.5 Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Oral de contrôle de l'épreuve d'ingénierie, innovation et développement durable (2I2D) du baccalauréat STI2D, enseignement spécifique architecture et construction (AC), session 2024, sujet 2024-29-AC : une heure de préparation, puis vingt minutes d'interrogation dont dix minutes d'exposé ; calculatrice autorisée, aucun document.
 
-Le support est la rénovation du bâtiment 16 (pôle technologique et Fablab) du lycée Victor Hugo de Colomiers, visée au label HPE rénovation. Problématique : valider le choix d'une baie vitrée du Fablab. Le sujet compte neuf questions.
+Le support est la rénovation du bâtiment 16 (pôle technologique et Fablab) du lycée Victor Hugo de Colomiers, qui vise le label HPE rénovation. Problématique : valider le choix d'une baie vitrée du Fablab. Le sujet compte neuf questions.
 
 - **Partie commune (Q1 à Q4)** : capteur de température DS18B20 de la climatisation et codage de sa mesure ; poids d'une baie vitrée et contrainte transmise à un sol argileux.
 - **Partie spécifique AC (Q5 à Q9)** : facteur solaire du vitrage Immoblade, résistance thermique de la paroi vitrée, coefficients Ug et Uw, intérêt du vitrage en été.
@@ -27,10 +29,10 @@ Besoin : mesurer la température du Fablab entre 0 °C et 40 °C avec une préci
 |---|---|---|---|
 | Étendue de mesure | 0 °C à 40 °C | −55 °C à 125 °C | la plage utile est contenue dans l'étendue de mesure |
 | Précision | ± 0,5 °C | ± 0,5 °C de −10 °C à 85 °C | la plage 0–40 °C est contenue dans la plage −10–85 °C : la précision exigée est garantie partout |
-| Résolution | nettement plus fine que 0,5 °C | bit de poids faible : 2⁻⁴ °C = 0,0625 °C (tableau 1) | huit fois plus fine que la précision exigée |
+| Résolution | aucun seuil imposé | bit de poids faible : 2⁻⁴ °C = 0,0625 °C (tableau 1) | 0,5 °C correspond à huit pas de codage |
 | Transmission | information exploitable par la régulation | code numérique sur deux octets, lu par une entrée numérique de microcontrôleur | pas de conversion analogique-numérique à ajouter |
 
-L'identifiant unique de 64 bits permet en outre au microcontrôleur de distinguer plusieurs capteurs branchés sur une même liaison (bus 1-Wire), par exemple pour mesurer la température en plusieurs points du Fablab.
+L'identifiant unique de 64 bits permet en outre au microcontrôleur de distinguer plusieurs capteurs branchés sur une même liaison, par exemple pour mesurer la température en plusieurs points du Fablab.
 
 **Le DS18B20 est adapté : il couvre la plage 0–40 °C, y garantit la précision de ± 0,5 °C demandée, avec une résolution de 0,0625 °C, et fournit directement une information numérique au microcontrôleur de la régulation.**
 
@@ -74,13 +76,15 @@ Chaque longueur est comptée une seule fois :
 
 | Élément aluminium | Nombre | Longueur unitaire | Origine |
 |---|---|---|---|
-| Montants de rive | 2 | 380 cm | du dessous de la traverse en douglas au sol : 390 − 10 |
-| Traverses haute, intermédiaire et basse | 3 | 269 cm | entre les montants : 103 + 5 + 78 + 5 + 78 |
-| Meneaux de la partie basse | 2 | 250 cm | hauteur des vitrages bas |
+| Traverse haute | 1 | 279 cm | entre les poteaux en douglas, 299 − 2 × 10 |
+| Montants de rive | 2 | 375 cm | sous la traverse haute en aluminium, 390 − 10 − 5 |
+| Traverse intermédiaire | 1 | 269 cm | entre les montants de rive, 103 + 5 + 78 + 5 + 78 |
+| Meneaux de la partie basse | 2 | 255 cm | jusqu'à la longrine, 250 + 5 |
+| Tronçons de la traverse basse | 3 | 103 cm, 78 cm et 78 cm | entre les montants et les meneaux, soit 259 cm au total |
 
 $$\begin{aligned}
-L &= 2 \times 3{,}80 + 3 \times 2{,}69 + 2 \times 2{,}50 \\
-&= 7{,}60 + 8{,}07 + 5{,}00 \\
+L &= 2 \times 3{,}75 + 2 \times 2{,}55 + 2{,}79 + 2{,}69 + 2{,}59 \\
+&= 7{,}50 + 5{,}10 + 8{,}07 \\
 &= 20{,}67\ \text{m}
 \end{aligned}$$
 
@@ -93,39 +97,46 @@ P_{alu} &= 3{,}285 \times 20{,}67 \\
 
 $$\boxed{P_{alu} \approx 68\ \text{daN}}$$
 
-Si l'on compte deux fois les recouvrements aux assemblages (traverses de 279 cm passant devant les montants), on trouve 20,97 m et 68,9 daN : le résultat reste voisin de 68 daN.
+Compter trois traverses de 279 cm, deux montants de 380 cm et deux meneaux de 250 cm donnerait 20,97 m et 68,9 daN. On compterait alors deux fois six jonctions de 5 cm.
 
-**Charge totale.** La charge transmise au sol est le poids de la baie (cadre, vitrage, profilés) et de la longrine en béton armé qui la porte. Avec les quatre valeurs du DTR3 telles qu'elles sont imprimées :
+**Charge totale.** La charge transmise au sol est le poids de la baie (cadre, vitrage, profilés) et de la longrine en béton armé qui la porte. Le DTR3 donne 1 487 daN pour le béton seul. En ajoutant ce poids à celui de la baie, on obtient
 
 $$\begin{aligned}
-P &= 171{,}6 + 574{,}4 + 67{,}9 + 1\,487 \\
-&\approx 2\,301\ \text{daN}
+P_{\text{baie}} &\approx 171{,}6 + 574{,}4 + 67{,}9 \\
+&= 813{,}9\ \text{daN} \\
+P_{\text{DTR3}} &\approx 813{,}9 + 1\,487 \\
+&= 2\,300{,}9\ \text{daN}
 \end{aligned}$$
 
-ce qui ne redonne pas les 1 480 daN annoncés. Or la ligne « poids du béton : 1 487 daN » ne peut pas être le poids de la seule longrine. D'après la coupe A-A, celle-ci a une section de 30 cm × 30 cm et s'étend sur la largeur de la baie, 2,99 m :
+La charge annoncée de 1 480 daN est donc incompatible avec le DTR3. Pour l'obtenir, il faudrait que la longrine pèse
+
+$$\begin{aligned}
+P_{\text{béton requis}} &\approx 1\,480 - 813{,}9 \\
+&= 666{,}1\ \text{daN}
+\end{aligned}$$
+
+**Vérification de l'ordre de grandeur.** La coupe A-A donne une section de 30 cm × 30 cm. En prenant pour longueur la largeur de la baie, soit 2,99 m, on obtient
 
 $$\begin{aligned}
 V &= 0{,}30 \times 0{,}30 \times 2{,}99 \\
-&\approx 0{,}269\ \text{m}^3
+&= 0{,}2691\ \text{m}^3
 \end{aligned}$$
 
 Un poids de 1 487 daN supposerait environ 5 500 daN par mètre cube, plus du double du poids volumique du béton armé. Avec la valeur usuelle de 25 kN·m⁻³, soit 2 500 daN·m⁻³ (donnée non fournie par le sujet) :
 
 $$\begin{aligned}
-P_{longrine} &= 2\,500 \times 0{,}269 \\
-&\approx 673\ \text{daN}
+P_{\text{béton estimé}} &= 2\,500 \times 0{,}2691 \\
+&= 672{,}75\ \text{daN}
 \end{aligned}$$
 
 $$\begin{aligned}
-P &= 171{,}6 + 574{,}4 + 67{,}9 + 672{,}8 \\
+P_{\text{estimé}} &\approx 813{,}9 + 672{,}75 \\
 &\approx 1\,487\ \text{daN}
 \end{aligned}$$
 
-On retrouve, au daN près, le nombre imprimé dans le DTR3 : cette ligne donne vraisemblablement le poids total de la baie et de sa longrine, que l'énoncé arrondit à 1 480 daN (écart de 0,5 %).
+Les 1 487 daN imprimés pourraient ainsi correspondre au total, mais le dossier ne permet pas de le confirmer. L'écart avec 1 480 daN est d'environ 0,5 %.
 
-$$\boxed{P \approx 1\,480\ \text{daN}}$$
-
-**Le profilé aluminium pèse environ 68 daN ; avec une longrine d'environ 673 daN, la charge totale vaut environ 1 487 daN, cohérente avec la valeur P = 1 480 daN retenue pour la suite.**
+**Le profilé aluminium pèse environ 68 daN. Les données du DTR3 conduisent à environ 2 301 daN pour l'ensemble. Pour la question 4, on retient la charge de 1 480 daN donnée par l'énoncé.**
 
 ### Q4
 
@@ -164,20 +175,23 @@ Lecture de la figure 3 (facteur solaire à 9 h, heure solaire, au fil d'une ann�
 
 | Période | Vitrage standard, Sg | Vitrage à contrôle solaire, Sg | Immoblade, vitrage seul, Sg | Immoblade, fenêtre entière, Sw |
 |---|---|---|---|---|
-| Décembre, janvier | 60 % | 30 % | 64 à 70 % | 50 à 54 % |
-| Mars, avril | 60 % | 30 % | baisse de 55 % à 18 % environ | baisse de 45 % à 21 % environ |
-| Mai à juillet | 60 % | 30 % | 12 à 18 % (12 à 14 % en juin) | 20 à 22 % |
-| Septembre | 60 % | 30 % | hausse de 30 % à 55 % environ | hausse de 30 % à 43 % environ |
-| Octobre | 60 % | 30 % | 56 à 63 % environ | 44 à 49 % environ |
+| Décembre, janvier | 60 % | 30 % | 63 à 70 % | 50 à 54 % |
+| Février | 60 % | 30 % | baisse de 63 % à 55 % | baisse de 51 % à 46 % |
+| Mars, avril | 60 % | 30 % | baisse de 55 % à 20 % | baisse de 46 % à 24 % |
+| Mai à juillet | 60 % | 30 % | 12 à 20 % (12 à 14 % en juin) | 20 à 23 % |
+| Août | 60 % | 30 % | hausse de 15 % à 31 % | hausse de 21 % à 32 % |
+| Septembre | 60 % | 30 % | hausse de 32 % à 51 % | hausse de 32 % à 43 % |
+| Octobre | 60 % | 30 % | hausse de 52 % à 63 % | hausse de 44 % à 49 % |
+| Novembre | 60 % | 30 % | hausse de 63 % à 68 % | hausse de 50 % à 53 % |
 
 Comparaison :
 
 - **Vitrage standard** : facteur solaire élevé et constant (60 %). Il laisse entrer les apports solaires gratuits en hiver, mais aussi beaucoup de chaleur en été : risque de surchauffe.
 - **Vitrage à contrôle solaire** : facteur constant de 30 %. Il protège en été, mais divise par deux les apports gratuits en hiver, ce qui augmente le besoin de chauffage.
-- **Vitrage Immoblade** : facteur variable avec la saison. En hiver, Sg dépasse celui du vitrage standard (64 à 70 % contre 60 %). De mai à juillet, il descend vers 12 à 15 %, deux fois moins que le vitrage à contrôle solaire et quatre à cinq fois moins que le vitrage standard. La courbe est à peu près symétrique par rapport au solstice d'été : elle passe sous 30 % début avril et repasse au-dessus fin août. La protection dépend donc de la hauteur du soleil, sans pièce mobile ni apport d'énergie : c'est une protection solaire passive et saisonnière.
-- **Fenêtre entière Immoblade (Sw)** : même évolution, avec une amplitude réduite (environ 20 % en été, 50 à 54 % en hiver).
+- **Vitrage Immoblade** : facteur variable avec la saison. En décembre et janvier, Sg dépasse celui du vitrage standard (63 à 70 % contre 60 %). De la mi-mai à la fin juillet, il reste entre 12 et 15 %, soit au plus la moitié du facteur du vitrage à contrôle solaire et le quart de celui du vitrage standard. La courbe est à peu près symétrique par rapport au solstice d'été. Elle passe sous 30 % vers le 10 avril et repasse au-dessus fin août. Cette évolution est cohérente avec une protection solaire passive et saisonnière qui dépend de la hauteur du soleil.
+- **Fenêtre entière Immoblade (Sw)** : même évolution, avec une amplitude réduite (environ 21 % en juin, 50 à 54 % en décembre et janvier).
 
-**Le vitrage Immoblade réunit les avantages des deux vitrages traditionnels : il laisse entrer le soleil d'hiver comme un vitrage standard et protège mieux qu'un vitrage à contrôle solaire de mai à juillet. Sa protection diminue en septembre et en octobre (Sg de 30 % à plus de 55 %).**
+**Le vitrage Immoblade favorise les apports solaires en hiver et protège mieux que les deux autres vitrages en juin. À 9 h solaire, il laisse passer plus d'énergie que le vitrage à contrôle solaire en septembre et en octobre. Son facteur solaire atteint même les 60 % du vitrage standard vers le 20 octobre, puis les dépasse.**
 
 ### Q6
 
@@ -223,7 +237,7 @@ Un mètre carré de vitrage laisse passer environ 0,69 W par kelvin d'écart ent
 
 $$\begin{aligned}
 U_w &= U_c + U_g \\
-&= 0{,}07 + 0{,}694 \\
+&= 0{,}07 + \frac{1}{1{,}44} \\
 &\approx 0{,}764\ \text{W}\cdot\text{m}^{-2}\cdot\text{K}^{-1}
 \end{aligned}$$
 
@@ -235,19 +249,19 @@ Le pont thermique du châssis aluminium augmente le coefficient d'environ 10 % p
 
 #### Solution
 
-- **Apports solaires (question 5).** En juin, Sg vaut environ 13 % pour le vitrage Immoblade, contre 60 % pour le vitrage standard et 30 % pour le vitrage à contrôle solaire. Pour un même ensoleillement, il transmet environ 4,5 fois moins d'énergie solaire que le vitrage standard (60/13) et environ 2 fois moins que le vitrage à contrôle solaire (30/13).
-- **Échanges par conduction (question 8).** Avec Uw ≈ 0,76 W·m⁻²·K⁻¹, la baie isole bien. Quand il fait plus chaud dehors que dedans, elle limite aussi la chaleur qui entre à travers elle : moins de 8 W par mètre carré de baie pour 10 °C d'écart.
-- **Conséquences.** Le Fablab surchauffe moins, la climatisation fonctionne moins et consomme moins d'énergie : le choix aide à respecter le plafond de consommation du label HPE rénovation et son exigence de confort d'été. Contrairement au vitrage à contrôle solaire, ce gain d'été ne se paie pas en hiver : le vitrage laisse alors entrer le soleil (Sg supérieur à 60 % en décembre et janvier) et son Uw faible limite les déperditions.
-- **Limites.** La protection est maximale de mai à juillet. En septembre et en octobre, mois chauds pour le Fablab, Sg remonte de 30 % à plus de 55 % : la climatisation installée reste utile à ces périodes. Les courbes ne décrivent en outre que 9 h solaire.
+- **Apports solaires (question 5).** En juin à 9 h solaire, Sg vaut environ 13 % pour le vitrage Immoblade, contre 60 % pour le vitrage standard et 30 % pour le vitrage à contrôle solaire. À surface et ensoleillement identiques, les apports solaires sont donc divisés par environ 4,6 par rapport au vitrage standard (60/13) et par 2,3 par rapport au vitrage à contrôle solaire (30/13).
+- **Échanges dus à l'écart de température (question 8).** Avec Uw ≈ 0,76 W·m⁻²·K⁻¹, la baie isole bien. S'il fait 10 °C de plus dehors que dedans, le flux thermique entrant par unité de surface vaut environ 0,76 × 10 = 7,6 W·m⁻². Le dossier ne donne pas les coefficients Uw des deux autres fenêtres pour comparer leur isolation.
+- **Conséquences.** La réduction des apports solaires en juin peut limiter la surchauffe du Fablab et le recours à la climatisation. En décembre et janvier, le vitrage préserve les apports solaires (Sg supérieur à 60 %) et le faible Uw de la baie limite les déperditions.
+- **Limites.** En septembre, Sg remonte d'environ 32 % à 51 %, puis de 52 % à 63 % en octobre. À 9 h solaire, le vitrage à contrôle solaire (30 %) protège donc mieux pendant ces deux mois. L'avantage d'Immoblade sur le vitrage standard (60 %) disparaît vers le 20 octobre.
 
-**Conclusion : en été, le vitrage Immoblade protège le Fablab de la surchauffe nettement mieux que les vitrages traditionnels, tout en isolant bien (Uw ≈ 0,76 W·m⁻²·K⁻¹). Le choix de la baie vitrée est validé, la climatisation restant un appoint en septembre et en octobre.**
+**Le choix d'Immoblade se justifie par sa protection solaire en juin et la bonne isolation de la baie. La protection diminue à la rentrée. Les courbes à 9 h solaire et le seul coefficient Uw ne suffisent pas à garantir le confort sur toute la journée ni le respect du plafond annuel du label HPE rénovation.**
 
 ## Bilan
 
 - Capteur DS18B20 adapté : étendue de −55 °C à 125 °C, précision de ± 0,5 °C garantie entre −10 °C et 85 °C, résolution de 0,0625 °C, sortie numérique.
 - 28 °C : 0000 0001 1100 0000 en binaire, soit 0x01C0 (code = température × 16).
-- Profilé aluminium : 20,67 m, soit environ 68 daN. Charge totale d'environ 1 487 daN, soit les 1 480 daN annoncés, en lisant le « poids du béton » du DTR3 comme le poids total (longrine seule : environ 673 daN).
+- Profilé aluminium de 20,67 m, soit environ 68 daN. La somme des poids du DTR3 donne 2 301 daN environ. La question 3 annonce 1 480 daN, valeur retenue pour la suite.
 - Contrainte sous la longrine : σ ≈ 0,0165 MPa < 0,07 MPa ; le sol convient, avec une marge d'environ 4.
-- Facteur solaire Immoblade : 64 à 70 % en hiver, 12 à 15 % en été, contre 60 % et 30 % constants pour les vitrages traditionnels.
+- À 9 h solaire, le facteur solaire du vitrage Immoblade vaut 63 à 70 % en décembre et janvier, 12 à 14 % en juin et 32 à 63 % en septembre et octobre. Les autres vitrages restent à 60 % et 30 %.
 - Verre FE : 0,08 m²·K·W⁻¹ ; paroi vitrée : 1,44 m²·K·W⁻¹ ; Ug ≈ 0,69 W·m⁻²·K⁻¹ ; Uw ≈ 0,76 W·m⁻²·K⁻¹.
-- Problématique : la baie vitrée Immoblade est validée (sol suffisant, confort d'été, performance énergétique), avec une protection solaire moindre en septembre et en octobre.
+- Le sol convient et le choix de la baie est justifié pour limiter les apports de juin. En septembre et octobre, le vitrage à contrôle solaire protège mieux à 9 h solaire.

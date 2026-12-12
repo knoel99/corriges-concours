@@ -1,21 +1,27 @@
-# Bac technologique STL — Mathématiques — Métropole — La Réunion Biotechnologies 2021 · Corrigé
+# Bac technologique STL — Biochimie, biologie et biotechnologies — Métropole – La Réunion 2021 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve d'enseignement de spécialité du baccalauréat technologique STL, voie Biochimie, biologie et biotechnologies, session 2021 (Métropole – La Réunion, épreuve 21-TL3BME2, 3 h, calculatrice avec mode examen autorisée). L'évaluation se fait **par compétences**, avec la même pondération pour les deux sujets : C1 analyser un document (3 pts), C2 effectuer les calculs (3 pts), C3 interpréter des données (3 pts), C4 argumenter un choix (5 pts), C5 élaborer une synthèse (5 pts), C6 communiquer à l'écrit (1 pt).
+Épreuve de spécialité « Biochimie, biologie et biotechnologies » du baccalauréat technologique STL, session 2021 (Métropole – La Réunion, épreuve 21-TL3BME2, 3 h, calculatrice en mode examen ou sans mémoire autorisée). L'évaluation se fait **par compétences**, avec la même pondération pour les deux sujets : C1 analyser un document (3 pts), C2 effectuer les calculs (3 pts), C3 interpréter des données (3 pts), C4 argumenter un choix (5 pts), C5 élaborer une synthèse (5 pts), C6 communiquer à l'écrit (1 pt).
 
-Le candidat traite **au choix un seul des deux sujets** ; les deux corrigés sont donc donnés ici, chacun dans la numérotation de son propre sujet, et ne sont pas à traiter ensemble.
+Le candidat traite **en entier un seul des deux sujets au choix** et reporte son numéro sur sa copie ; les deux corrigés sont donc donnés ici, chacun dans la numérotation de son propre sujet, et ne sont pas à traiter ensemble.
 
 - **Sujet 1 — L'hémochromatose héréditaire** (Q1 à Q14) : établir le lien entre les perturbations physiologiques et la mutation par trois analyses complémentaires — dosage spectrophotométrique du fer sérique (oxydoréduction, loi de Beer-Lambert), dosage immunologique de la ferritine par ELFA (ELISA sandwich à détection fluorescente), recherche de la mutation G845A du gène *hfe* (PCR, séquençage, structure des protéines), puis question de synthèse sur les tests génétiques prédictifs.
 - **Sujet 2 — Mise en place d'un système d'aquaculture durable** (Q1 à Q13) : place des bactéries nitrifiantes (nitratation chez *Nitrospira* : oxydoréduction, loi de Nernst, couplage énergétique de la synthèse d'ATP, type trophique), validation de la microalgue *Chlorella* (culture sur milieu Bristol, numération en cellule de Malassez, dilution, valeur alimentaire), contrôle qualité de l'eau (dosage enzymatique en point final des ions nitrate), puis synthèse sur le déséquilibre du cycle de l'azote et les marées vertes.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR. Les schémas du document 3 (cône ELFA) et du document 4 (étapes de la PCR) sont des images sans texte exploitable, mais leurs légendes suffisent à traiter les questions ; l'« équation aux grandeurs » du document 1 est illisible dans l'extraction et a été reconstruite à partir de la procédure et des données (contrôle de cohérence en Q4–Q5, voir la revue). Les schémas demandés (Q9 du sujet 1 et Q12 du sujet 2) sont donnés en blocs texte.
+Les schémas demandés en Q9 du sujet 1 et en Q12 du sujet 2 sont présentés en blocs de texte.
 
 ## Sujet 1 — L'hémochromatose héréditaire
+
+### Partie I — Questionnement scientifique et technologique
+
+### 1. Dosage spectrophotométrique du fer sérique
 
 ### Q1
 #### Solution
@@ -30,26 +36,26 @@ $$\mathrm{Fe^{3+}\!-\!P \;\longrightarrow\; Fe^{3+} + P}$$
 
 $$\mathrm{2\,Fe^{3+} + C_6H_8O_6 \;\longrightarrow\; 2\,Fe^{2+} + C_6H_6O_6 + 2\,H^+}$$
 
-**Étape 3 — formation du composé coloré** avec le Ferène-S (noté F dans le document 1) :
+**Étape 3 — formation du composé coloré** avec le Ferène-S (F). Le document 1 permet d'écrire la réaction sous forme schématique.
 
-$$\mathrm{Fe^{2+} + F \;\longrightarrow\; (Fe\!-\!F)^{2+}}$$
+$$\mathrm{Fe^{2+}} + n\,\mathrm{F} \longrightarrow \text{complexe coloré fer(II)–Ferène-S}$$
 
-le complexe $\mathrm{(Fe\!-\!F)^{2+}}$ étant le produit coloré dosé à 593 nm.
+Le document ne précise pas le nombre $n$ de molécules de chromogène liées à un ion fer(II). Le complexe est dosé à 593 nm.
 
 Le **réducteur** est l'**acide ascorbique** $\mathrm{C_6H_8O_6}$ (réactif 1) : il cède deux électrons aux ions $\mathrm{Fe^{3+}}$ et est oxydé en acide déshydroascorbique $\mathrm{C_6H_6O_6}$. Le **chromogène** est le **Ferène-S** (réactif 2) : c'est le réactif qui, en se complexant au fer ferreux, donne au milieu sa couleur.
 
 ### Q2
 #### Solution
 
-L'absorbance est mesurée à 593 nm **contre le blanc réactif** : elle ne provient donc que du complexe coloré formé à l'étape 3. D'après la **loi de Beer-Lambert**, à longueur d'onde et largeur de cuve fixées, l'absorbance est proportionnelle à la concentration de la seule espèce absorbante :
+À 593 nm, le **blanc réactif** corrige l'absorbance des réactifs. Le sérum peut lui-même absorber, comme le montre la valeur $A_1 = 0{,}068$ avant ajout du chromogène. Le document 1 utilise donc l'accroissement $\Delta A = A_2-A_1$ pour mesurer la contribution du complexe coloré. D'après la **loi de Beer-Lambert**, à longueur d'onde et trajet optique fixés, dans le domaine de linéarité,
 
-$$A_{593} = k \times c(\text{complexe})$$
+$$\Delta A = k \times c(\text{complexe dans la cuve}).$$
 
-Chaque étape du dosage est totale : tout le fer sérique est libéré des protéines (milieu acide et guanidine en excès), puis entièrement réduit en $\mathrm{Fe^{2+}}$ (acide ascorbique en excès) et entièrement complexé (Ferène-S en excès). La concentration du complexe coloré est donc égale à la concentration totale en fer de l'échantillon :
+Si la libération, la réduction puis la complexation sont totales, chaque ion fer du prélèvement donne un complexe. Les $200\ \mu\text{L}$ de sérum sont dilués dans un volume final de $200 + 1\,000 + 20 = 1\,220\ \mu\text{L}$. On obtient donc
 
-$$c(\text{complexe}) = c(\text{fer sérique})$$
+$$c(\text{complexe dans la cuve}) = \frac{200}{1\,220}\,c(\text{fer sérique}).$$
 
-Comme $A_{593}$ lui est proportionnelle, la mesure de l'absorbance du produit coloré permet de déterminer la concentration en fer : un étalon de concentration connue ($35{,}8\ \mu\text{mol·L}^{-1}$), traité dans les mêmes conditions, fournit le coefficient de proportionnalité (exploité en Q4).
+Ainsi, $\Delta A$ est **proportionnel à la concentration en fer du sérum**. L'étalon à $35{,}8\ \mu\text{mol·L}^{-1}$ subit la même dilution. Le rapport des accroissements d'absorbance donne donc le rapport des concentrations initiales (Q4).
 
 ### Q3
 #### Solution
@@ -69,7 +75,7 @@ $$\mathrm{2\,Fe^{3+} + C_6H_8O_6 \longrightarrow 2\,Fe^{2+} + C_6H_6O_6 + 2\,H^+
 ### Q4
 #### Solution
 
-Le chromogène n'étant ajouté qu'avec le réactif 2, la grandeur exploitable est l'accroissement d'absorbance $\Delta A = A_2 - A_1$ de chaque milieu. D'après l'équation aux grandeurs du document 1 (reconstruite, voir Présentation) :
+Le chromogène n'étant ajouté qu'avec le réactif 2, la grandeur exploitable est l'accroissement d'absorbance $\Delta A = A_2 - A_1$ de chaque milieu. D'après l'équation aux grandeurs du document 1 :
 
 $$c(\text{fer} ;\ \text{échantillon}) = \frac{(A_2 - A_1)_{\text{échantillon}}}{(A_2 - A_1)_{\text{étalon}}} \times c(\text{fer} ;\ \text{étalon})$$
 
@@ -99,7 +105,9 @@ On retrouve bien la valeur annoncée par l'énoncé, ce qui valide le calcul de 
 
 Le patient étant un homme, les valeurs de référence du document 1 sont $0{,}31$ à $1{,}67\ \text{mg·L}^{-1}$. Sa concentration en fer sérique vaut $4{,}53\ \text{mg·L}^{-1}$, soit environ **2,7 fois la limite supérieure** chez l'homme : le patient sort très nettement de l'intervalle de référence.
 
-Ce dosage révèle donc une **hyperferrémie franche**, signe d'une **surcharge de l'organisme en fer**, cohérente avec la symptomatologie (perte de poids, arthropathie, douleurs abdominales) et les antécédents familiaux. Ce résultat concorde avec la ferritinémie quatre fois supérieure à la valeur maximale de référence (mise en réserve du fer accrue) et conforte l'hypothèse d'hémochromatose héréditaire. Il ne l'établit pas à lui seul — d'autres causes de surcharge martiale existent — : le diagnostic définitif repose sur le test génétique (partie 3 du sujet).
+Ce dosage révèle donc une **hyperferrémie franche**, compatible avec une **surcharge de l'organisme en fer**, cohérente avec la symptomatologie (perte de poids, arthropathie, douleurs abdominales) et les antécédents familiaux. Ce résultat concorde avec la ferritinémie quatre fois supérieure à la valeur maximale de référence (mise en réserve du fer accrue) et conforte l'hypothèse d'hémochromatose héréditaire. Il ne l'établit pas à lui seul — d'autres causes de surcharge martiale existent — : le diagnostic définitif repose sur le test génétique (partie 3 du sujet).
+
+### 2. Dosage immunologique de la ferritine sérique par technique immunoenzymatique à détection en fluorescence
 
 ### Q7
 #### Solution
@@ -111,7 +119,7 @@ L'**antigène** est la **ferritine** du sérum du patient (contenu du puits 1). 
 
 Après l'étape du puits 5, le cône porte l'édifice « anticorps immobilisé – ferritine – anticorps marqué à la phosphatase alcaline », mais le cône et le milieu contiennent aussi tout ce qui n'a pas été fixé : constituants du sérum et, surtout, **excès d'anticorps anti-ferritine marqués à l'enzyme non complexés**.
 
-Les trois lavages successifs (puits 6, 7 et 8 de tampon de lavage) ont pour rôle d'**éliminer toutes les espèces non fixées à la surface du cône** : chaque cycle d'aspiration/refoulement du tampon rince la paroi interne et entraîne les molécules libres. Sans ces lavages, l'enzyme libre restée dans le cône serait mise en présence du substrat du puits 10 et y catalyserait la formation de produit fluorescent : la fluorescence mesurée serait **parasitée par un signal indépendant de la concentration en ferritine**, ce qui fausserait le dosage. La répétition sur trois puits garantit une élimination complète et rend la mesure spécifique de la ferritine fixée.
+Les trois lavages successifs (puits 6, 7 et 8 de tampon de lavage) ont pour rôle d'**éliminer les espèces non fixées à la surface du cône** : chaque cycle d'aspiration/refoulement du tampon rince la paroi interne et entraîne les molécules libres. Sans ces lavages, l'enzyme des anticorps restés libres dans le cône serait mise en présence du substrat aspiré depuis le puits 10 et catalyserait la formation de produit fluorescent : la fluorescence mesurée serait **parasitée par un signal indépendant de la concentration en ferritine**, ce qui fausserait le dosage. La répétition des lavages réduit ce signal parasite.
 
 ### Q9
 #### Solution
@@ -138,20 +146,18 @@ Après l'étape du puits 8 (dernier lavage), l'édifice moléculaire fixé à la
 ### Q10
 #### Solution
 
-Le **témoin négatif** vérifie que, **en l'absence d'antigène**, le signal mesuré est nul (proche du bruit de fond) : il met ainsi en évidence une éventuelle **liaison non spécifique** des anticorps marqués à la surface du cône, ou une **contamination** des réactifs, qui fausseraient tous les dosages. Il valide donc la spécificité de la technique : toute fluorescence mesurée sur un échantillon ne peut alors provenir que de la ferritine fixée dans l'édifice sandwich.
+Le **témoin négatif** permet de mesurer le bruit de fond **en l'absence de ferritine**. Une fluorescence anormalement élevée peut révéler une **fixation non spécifique** des anticorps marqués, un lavage insuffisant ou une **contamination**. Un faible signal indique que ce bruit de fond est limité dans les conditions du test.
 
-Pour le réaliser, il faut remplacer l'échantillon par un **milieu sans ferritine**, tout le reste de la procédure étant inchangé : le **puits 1 du témoin négatif contient par exemple 200 µL d'eau déminéralisée** (ou de tampon, ou de sérum physiologique) **à la place du sérum**.
+Dans le **puits 1**, on remplace le sérum du patient par **le même volume de sérum dépourvu de ferritine**. Tout le reste de la procédure est inchangé.
 
 ### Q11
 #### Solution
 
-Chaque molécule de ferritine fixée sur le cône permet la fixation d'un anticorps marqué (édifice sandwich de la Q9) : la quantité d'enzyme (phosphatase alcaline) fixée à la surface du cône est donc **proportionnelle à la quantité de ferritine capturée**, elle-même proportionnelle à la concentration en ferritine du sérum.
+Dans le domaine de mesure du dosage, plus le sérum est riche en ferritine, plus le cône en capture et plus il retient d'anticorps marqués à la **phosphatase alcaline** après lavage (Q9).
 
-Au puits 10, l'enzyme fixée catalyse l'hydrolyse du substrat en produit fluorescent ; pour une durée de réaction donnée, la quantité de produit formé — donc la fluorescence émise, mesurée à 450 nm — est proportionnelle à la quantité d'enzyme fixée. En chaînant ces proportionnalités :
+La phosphatase alcaline hydrolyse le substrat aspiré dans le cône depuis le puits 10. À durée égale, plus il y a d'enzyme fixée, plus il se forme de produit fluorescent. Après refoulement dans le puits 10, **la fluorescence mesurée à 450 nm augmente donc avec la concentration en ferritine du sérum**.
 
-$$\text{fluorescence} \propto \text{produit formé} \propto \text{enzyme fixée} \propto \text{ferritine fixée} \propto c(\text{ferritine du sérum})$$
-
-Le signal de fluorescence mesuré est donc d'autant plus élevé que la concentration en ferritine du sérum est élevée.
+### 3. Recherche de la mutation G845A du gène HFE
 
 ### Q12
 #### Solution
@@ -159,30 +165,36 @@ Le signal de fluorescence mesuré est donc d'autant plus élevé que la concentr
 Les trois étapes de chaque cycle de PCR (document 4) ont pour rôle :
 
 1. **Dénaturation** (température élevée, environ 95 °C) : la double hélice d'ADN est dénaturée — les liaisons hydrogène entre bases complémentaires sont rompues — et les deux brins se séparent, fournissant les **matrices simple brin** sur lesquelles l'amplification va se faire.
-2. **Hybridation (appariement) des amorces** (température intermédiaire) : chaque **amorce**, courte séquence d'ADN simple brin complémentaire d'une extrémité du fragment à amplifier, se lie spécifiquement à sa séquence cible sur chaque brin matrice ; elles **délimitent la région à amplifier** — ici le fragment du gène *hfe* contenant le nucléotide 845.
+2. **Hybridation (appariement) des amorces** (température intermédiaire) : chaque **amorce**, courte séquence d'ADN simple brin complémentaire d'une extrémité du fragment à amplifier, se lie spécifiquement à sa séquence cible sur l'un des deux brins. Les deux amorces se fixent sur des brins opposés et **délimitent la région à amplifier** — ici le fragment du gène *hfe* contenant le nucléotide 845.
 3. **Élongation** (environ 72 °C) : l'**ADN polymérase** (thermostable) synthétise le brin complémentaire de chaque matrice à partir de l'extrémité 3′ de chaque amorce, en incorporant les désoxyribonucléotides selon l'appariement des bases.
 
-Chaque cycle double le nombre de copies du fragment situé entre les amorces : $n$ cycles produisent $2^n$ copies, d'où l'**amplification exponentielle** du fragment, en quantité suffisante pour l'étape de séquençage.
+Dans le modèle idéal, le nombre de copies de la séquence cible double à chaque cycle. Il est donc multiplié par $2^n$ en $n$ cycles. Cette **amplification exponentielle** permet d'obtenir assez d'ADN pour le séquençage.
 
 ### Q13
 #### Solution
 
-D'après le document 5, dans la protéine HFE non mutée, la cystéine en position 282 forme un **pont disulfure** avec la cystéine en position 225 (pont C225–C282). La mutation C282Y **remplace cette cystéine par une tyrosine** : le résidu 282 ne porte plus de groupe thiol —SH, et le pont disulfure C225–C282 **ne peut plus se former**. Or les ponts disulfures sont des liaisons covalentes qui **stabilisent la structure tridimensionnelle** des protéines ; leur disparition — renforcée par le changement de nature du résidu (la tyrosine, aromatique et volumineuse, n'a ni la taille ni les propriétés chimiques de la cystéine) — peut modifier le repliement de la protéine : la mutation C282Y pourrait donc bien entraîner un **changement de structure tridimensionnelle de la protéine HFE**.
+D'après le document 5, dans la protéine HFE non mutée, la cystéine en position 282 forme un **pont disulfure** avec la cystéine en position 225 (pont C225–C282). La mutation C282Y **remplace cette cystéine par une tyrosine** : le résidu 282 ne porte plus de groupe thiol —SH, et le pont disulfure C225–C282 **ne peut plus se former**. Or les ponts disulfures sont des liaisons covalentes qui **stabilisent la structure tridimensionnelle** des protéines ; la perte du pont C225–C282 — associée au changement de nature du résidu (la tyrosine, aromatique et volumineuse, n'a ni la taille ni les propriétés chimiques de la cystéine) — peut modifier le repliement de la protéine : la mutation C282Y pourrait donc bien entraîner un **changement de structure tridimensionnelle de la protéine HFE**.
 
-Cette protéine, localisée dans la membrane des entérocytes, **limite normalement l'absorption intestinale du fer**. Si sa structure tridimensionnelle est modifiée, elle devient non fonctionnelle : cette régulation disparaît, l'absorption intestinale du fer devient **excessive**, d'où l'augmentation de la concentration sérique en fer constatée chez les patients atteints d'hémochromatose — chez le patient étudié, $4{,}53\ \text{mg·L}^{-1}$ contre $0{,}31$ à $1{,}67\ \text{mg·L}^{-1}$ chez l'homme sain — et la mise en réserve accrue de fer (ferritinémie multipliée par quatre).
+Cette protéine, localisée dans la membrane des entérocytes, **limite normalement l'absorption intestinale du fer**. Le patient est homozygote pour la mutation G845A. Si le changement de structure de HFE réduit sa fonction régulatrice, l'absorption intestinale du fer peut devenir **excessive**, d'où l'augmentation de la concentration sérique en fer constatée chez les patients atteints d'hémochromatose — chez le patient étudié, $4{,}53\ \text{mg·L}^{-1}$ contre $0{,}31$ à $1{,}67\ \text{mg·L}^{-1}$ chez l'homme sain — et la mise en réserve accrue de fer (ferritinémie égale à quatre fois la limite supérieure de référence).
+
+### Partie II — Question de synthèse
 
 ### Q14
 #### Solution
 
 Un test génétique prédictif est effectué sur un individu **ne présentant aucun symptôme**, pour découvrir une altération génétique indiquant un risque de développer ultérieurement la maladie. Plusieurs raisons peuvent conduire à le demander dans le cas d'une maladie héréditaire comme l'hémochromatose.
 
-**Des raisons liées à l'histoire familiale.** L'hémochromatose est une maladie monogénique qui ne se manifeste, comme la mucoviscidose citée par le document 6, que lorsque les deux allèles du gène *hfe* sont altérés : les apparentés d'une personne atteinte (frères, sœurs, enfants) ont donc un risque élevé d'avoir hérité d'un ou de deux allèles mutés, et l'arbre généalogique peut révéler des membres atteints. La maladie se révèle surtout à l'âge adulte et, comme le rappelle l'énoncé, elle est souvent diagnostiquée trop tardivement pour prévenir efficacement des complications invalidantes.
+**Des raisons liées à l'histoire familiale.** La forme d'hémochromatose liée au gène *hfe* étudiée ici se transmet sur un mode récessif. Lorsqu'un cas est identifié dans une famille, un apparenté sans symptôme peut vouloir savoir s'il a hérité de la mutation. L'arbre généalogique aide à repérer les personnes à risque. La maladie se révèle surtout à l'âge adulte et, comme le rappelle l'énoncé, elle est souvent diagnostiquée trop tardivement pour prévenir efficacement des complications invalidantes.
 
-**Des intérêts potentiels.** Un test prédictif permettrait un **diagnostic avant l'apparition des symptômes** : chez un homozygote identifié tôt, la surveillance de la ferritinémie et un traitement simple et précoce (saignées) préviennent la surcharge en fer et ses complications (cirrhose, diabète, cardiomyopathie, décès prématuré). Le résultat a aussi une valeur pour le **conseil génétique** : connaître son statut de porteur informe sur le risque pour la descendance — un enfant de deux porteurs sains a 25 % de risque d'hériter de deux allèles mutés — et permet d'informier la famille. Il éclaire enfin des décisions personnelles de vie ou de procréation.
+**Des intérêts potentiels.** Repérer précocement une **prédisposition** permet de proposer une surveillance du bilan en fer et, si une surcharge apparaît, un traitement précoce pour limiter les complications (cirrhose, diabète, cardiomyopathie). Connaître son statut permet aussi d'informer sa famille et d'éclairer un projet parental. Si les deux parents sont hétérozygotes pour G845A, chacun transmet l'allèle muté avec une probabilité de $1/2$. À chaque grossesse, la probabilité que l'enfant reçoive les deux allèles mutés est donc de $1/2 \times 1/2 = 1/4$, soit **25 %**. Ce chiffre concerne le génotype. La probabilité de développer des symptômes est plus faible.
 
 **Des précautions à prendre.** La décision de faire le test est **personnelle** : le document 6 insiste sur la liberté de demander ou non le test, et de connaître ou non les résultats, ce qui suppose une information claire et complète et la possibilité de poser toutes ses questions (consentement libre et éclairé). Les résultats constituent des **données personnelles sensibles**, touchant l'« intimité biologique » : ils sont confidentiels et doivent être protégés, notamment contre toute discrimination (assurance, emploi). Un **accompagnement par un conseil génétique** est vivement conseillé pour s'assurer de la bonne compréhension de la portée et des implications des résultats. Enfin, un test prédictif n'est pas un diagnostic certain : dans la plupart des cas, il n'apporte qu'une indication de risque (test de susceptibilité), des facteurs environnementaux jouant aussi un rôle ; pour l'hémochromatose, la pénétrance est d'ailleurs incomplète, puisque certains homozygotes — surtout des femmes — ne développent jamais de symptômes. Un résultat positif peut enfin être source d'anxiété : d'où l'importance du consentement éclairé, de la confidentialité et de l'accompagnement.
 
 ## Sujet 2 — Mise en place d'un système d'aquaculture durable
+
+### Partie I — Questionnement scientifique et technologique
+
+### 1. Nitratation chez *Nitrospira*
 
 ### Q1
 #### Solution
@@ -219,22 +231,30 @@ $$\boxed{\mathrm{NO_2^- + \tfrac{1}{2}\,O_2 \longrightarrow NO_3^-}}$$
 
 La différence de potentiel standard apparent vaut :
 
-$$\Delta E'° = E'°_2 - E'°_1 = 0{,}82 - 0{,}42 = 0{,}40\ \text{V}$$
+$$\begin{aligned}
+\Delta E^{\prime\circ} &= E_2^{\prime\circ} - E_1^{\prime\circ} \\
+&= (0{,}82 - 0{,}42)\ \text{V} \\
+&= 0{,}40\ \text{V}.
+\end{aligned}$$
 
-D'après la loi de Nernst (donnée du document 1, avec $n = 2$) :
+Pour une mole de nitrite oxydée, le document 1 donne $n = 2$. On applique la relation fournie.
 
-$$\Delta_r G'° = -n \times F \times \Delta E'°$$
+$$\begin{aligned}
+\Delta_r G^{\prime\circ} &= -n F \Delta E^{\prime\circ} \\
+&= -2 \times 96\,500 \times 0{,}40\ \text{J·mol}^{-1} \\
+&= -77\,200\ \text{J·mol}^{-1}.
+\end{aligned}$$
 
-$$\Delta_r G'° = -2 \times 96\,500 \times 0{,}40 = -77\,200\ \text{J·mol}^{-1}$$
-
-$$\boxed{\Delta_r G'° \approx -77\ \text{kJ·mol}^{-1}}$$
+$$\boxed{\Delta_r G^{\prime\circ} \approx -77\ \text{kJ·mol}^{-1}}$$
 
 ### Q4
 #### Solution
 
-La réaction de nitratation a une enthalpie libre standard **négative** ($-77\ \text{kJ·mol}^{-1}$) : elle est **exergonique**, elle libère de l'énergie. La synthèse d'ATP est au contraire **endergonique**, avec $\Delta_r G'°_{\text{ATP}} = +30\ \text{kJ·mol}^{-1}$.
+Dans les conditions standard du document 1, la nitratation est **exergonique** ($-77{,}2\ \text{kJ·mol}^{-1}$) et la synthèse d'ATP est **endergonique** ($+30\ \text{kJ·mol}^{-1}$). Pour une mole de nitrite oxydée couplée à la formation d'une mole d'ATP, le bilan vaut
 
-Le couplage énergétique est possible parce que **l'énergie libérée par la réaction d'oxydoréduction est supérieure à l'énergie requise par la synthèse d'ATP** : la réduction de l'accepteur final par les électrons issus du nitrite libère environ 77 kJ par mole de nitrite oxydé, de quoi phosphoryler une mole d'ADP (30 kJ) et même deux (60 kJ, ce qui reste inférieur à 77 kJ). Au niveau de la chaîne respiratoire membranaire de *Nitrospira* (document 1), l'énergie de la réaction exergonique $\mathrm{NO_2^- / NO_3^- / O_2}$ est donc récupérée pour rendre possible la réaction endergonique de synthèse d'ATP : c'est ce **couplage énergétique** qui alimente le métabolisme de la bactérie.
+$$\Delta G^{\prime\circ}_{\text{bilan}} = (-77{,}2 + 30)\ \text{kJ} = -47{,}2\ \text{kJ} < 0.$$
+
+**Le couplage est donc énergétiquement possible.** D'après le schéma du document 1, le transfert des électrons du nitrite au dioxygène permet le passage de protons vers l'espace périplasmique. Leur retour vers le cytoplasme à travers l'ATP synthase fournit l'énergie nécessaire à la formation d'ATP à partir d'ADP et de phosphate. Ce bilan ne détermine pas la quantité d'ATP effectivement produite.
 
 ### Q5
 #### Solution
@@ -244,14 +264,18 @@ D'après le document 2, le type trophique se lit sur trois critères. Pour *Nitr
 - **source d'énergie** : l'énergie vient de l'**oxydation d'un composé minéral**, l'ion nitrite $\mathrm{NO_2^-}$ (document 1) → **chimiotrophe** ;
 - **source d'électrons** : le donneur d'électrons est un **composé minéral**, le nitrite → **lithotrophe**.
 
-*Nitrospira* est donc bien **chimiolithotrophe** (sa source de carbone étant de surcroît minérale — le $\mathrm{CO_2}$ qu'elle fixe —, elle est de plus autotrophe : chimiolithoautotrophe).
+*Nitrospira* est donc bien **chimiolithotrophe**.
+
+### 2. Étude de la microalgue *Chlorella*
+
+### 2.1. Culture de *Chlorella* en eau de pisciculture
 
 ### Q6
 #### Solution
 
-Le milieu de Bristol (document 3) ne contient **que des sels minéraux** : nitrate de sodium (source d'azote), phosphates, sulfate de magnésium, chlorure de calcium, oligo-éléments, fer — **aucun composé organique** (ni glucose, ni acides aminés). Puisque *Chlorella* cultive sur ce milieu (donnée de l'énoncé), c'est qu'elle est capable de se multiplier avec **uniquement des sels minéraux, du $\mathrm{CO_2}$ et de la lumière** (conditions d'incubation : enceinte végétale éclairée mimant l'alternance jour-nuit, 20–25 °C) : cette microalgue est **photoautotrophe**.
+Dans le milieu de Bristol (document 3), le nitrate de sodium $\mathrm{NaNO_3}$ apporte l'essentiel de l'azote minéral sous forme d'ions nitrate. Le milieu contient aussi de l'EDTA, un composé organique. Le sujet précise que les microalgues peuvent assimiler le nitrate issu de la biofiltration. La croissance de *Chlorella* sur ce milieu éclairé illustre cette capacité.
 
-Elle y trouve notamment l'azote sous forme de **nitrate**, qu'elle assimile pour synthétiser ses propres molécules azotées (acides aminés, protéines, acides nucléiques) nécessaire à sa multiplication. Dans l'eau de pisciculture, les ions nitrate issus de la biofiltration bactérienne représentent donc pour *Chlorella* une source d'azote assimilable : les microalgues **éliminent le nitrate de l'eau tout en se multipliant**, ce qui épure l'eau d'élevage.
+Elle assimile le **nitrate** pour synthétiser ses propres molécules azotées (acides aminés, protéines, acides nucléiques) nécessaires à sa multiplication. Dans l'eau de pisciculture, les ions nitrate issus de la biofiltration bactérienne représentent donc pour *Chlorella* une source d'azote assimilable : les microalgues **éliminent le nitrate de l'eau tout en se multipliant**, ce qui épure l'eau d'élevage.
 
 ### Q7
 #### Solution
@@ -275,19 +299,23 @@ L'étiquette annonce $4{,}0\times 10^{7} \pm 0{,}4\times 10^{7}$ microalgues·mL
 ### Q8
 #### Solution
 
-Le volume à prélever suit la conservation de la quantité de microalgues lors de la dilution :
+On note $V_{\text{com}}$ le volume ajouté aux $1\,000\ \text{mL}$ d'eau. En supposant que l'eau ne contient initialement pas de *Chlorella*, la conservation du nombre de cellules donne
 
-$$c_{\text{com}} \times V_{\text{com}} = c_{\text{finale}} \times V_{\text{final}}$$
+$$c_{\text{com}} V_{\text{com}} = c_{\text{finale}} (V_{\text{eau}} + V_{\text{com}}).$$
 
-Avec $c_{\text{com}} = 3{,}8\times 10^{7}$ microalgues·mL⁻¹, $c_{\text{finale}} = 4\times 10^{4}$ microalgues·mL⁻¹ et $V_{\text{final}} = 1\ \text{L} = 1000\ \text{mL}$ :
+Avec la concentration mesurée en Q7, on obtient
 
-$$V_{\text{com}} = \frac{c_{\text{finale}} \times V_{\text{final}}}{c_{\text{com}}}$$
-
-$$V_{\text{com}} = \frac{4\times 10^{4} \times 1000}{3{,}8\times 10^{7}}$$
+$$\begin{aligned}
+V_{\text{com}} &= \frac{c_{\text{finale}} V_{\text{eau}}}{c_{\text{com}} - c_{\text{finale}}} \\
+&= \frac{4\times 10^{4} \times 1\,000}{3{,}8\times 10^{7} - 4\times 10^{4}}\ \text{mL} \\
+&\approx 1{,}054\ \text{mL}.
+\end{aligned}$$
 
 $$\boxed{V_{\text{com}} \approx 1{,}1\ \text{mL}}$$
 
 Il faut introduire environ 1,1 mL de suspension commerciale dans 1 L d'eau de pisciculture.
+
+### 2.2. Les microalgues *Chlorella*, un aliment piscicole
 
 ### Q9
 #### Solution
@@ -297,12 +325,14 @@ Pour un bassin de 3 000 L, le document 5 indique des besoins journaliers de **42
 Apports journaliers de la biomasse produite :
 
 - **masse totale** : $650\ \text{g} \geq 420\ \text{g}$ — besoin couvert ;
-- **lipides** : $650 \times \dfrac{10{,}5}{100} = 68\ \text{g} \geq 63\ \text{g}$ — besoin couvert ;
-- **acides gras** : $650 \times \dfrac{2{,}7}{100} = 17{,}6\ \text{g} \geq 6{,}3\ \text{g}$ — besoin couvert.
+- **lipides** : $650\ \text{g} \times \dfrac{10{,}5}{100} = 68{,}25\ \text{g} \geq 63\ \text{g}$ — besoin couvert ;
+- **acides gras** : $650\ \text{g} \times \dfrac{2{,}7}{100} = 17{,}55\ \text{g} \geq 6{,}3\ \text{g}$ — besoin couvert.
 
-La biomasse de *Chlorella* produite par jour couvre donc tous les besoins alimentaires journaliers d'un bassin de 3 000 L (masse totale, lipides et acides gras).
+Pour fournir les 63 g de lipides, il faut disposer de $63/0{,}105 = 600\ \text{g}$ de *Chlorella*, ce que permettent les 650 g produits. La production journalière de *Chlorella* couvre les trois besoins indiqués pour 3 000 L et donc aussi ceux des bassins plus petits.
 
-La limite est bien 3 000 L : pour un bassin de 4 000 L, le besoin en lipides atteindrait $84\ \text{g} > 68\ \text{g}$, non couvert par la production. **La production journalière est adaptée aux besoins des poissons pour un bassin piscicole de 3 000 L au maximum.**
+À partir de 4 000 L, il faudrait au moins $84\ \text{g}$ de lipides par jour, davantage que les $68{,}25\ \text{g}$ disponibles. **Parmi les bassins du document 5, celui de 3 000 L est donc le plus grand dont les besoins sont couverts.**
+
+### 3. Contrôle qualité de l'eau du système d'aquaculture
 
 ### Q10
 #### Solution
@@ -310,8 +340,7 @@ La limite est bien 3 000 L : pour un bassin de 4 000 L, le besoin en lipides att
 Les informations de la fiche technique (document 6) qui caractérisent un **dosage enzymatique en point final** :
 
 - la **réaction enzymatique** (réduction du nitrate en nitrite par la nitrate réductase NaR, en présence du donneur d'électrons NADH,H⁺) est conduite **jusqu'à son terme** : incubation de 20 min, « durée nécessaire pour que la réaction enzymatique soit **totale** » — la totalité du nitrate de l'échantillon est alors réduite en nitrite ;
-- les réactifs enzymatiques (enzyme, NADH,H⁺) sont ajoutés **en excès** pour que la quantité de nitrite formé dépende uniquement de la quantité de nitrate initialement présente ;
-- la révélation est une **réaction chimique totale indicatrice** : les nitrites formés donnent un produit coloré ;
+- les nitrites formés participent ensuite à une **réaction chimique totale indicatrice** qui donne un produit coloré. Le document prévoit 10 min d'incubation à température ambiante pour cette révélation ;
 - la mesure de l'absorbance à 540 nm contre un blanc réactif est effectuée **une seule fois, après un temps fixé** (fin de réaction), et non au cours de la cinétique.
 
 C'est la définition d'un dosage en point final : on mesure le résultat de la réaction achevée, la grandeur mesurée reflétant la concentration initiale du substrat.
@@ -327,7 +356,7 @@ $$\rho = \frac{0{,}383 + 0{,}001}{0{,}004} = \frac{0{,}384}{0{,}004}$$
 
 $$\boxed{\rho(\mathrm{NO_3^-}) = 96\ \text{mg·L}^{-1}}$$
 
-**Conclusion** : la concentration en ions nitrate de l'eau du système d'aquaculture, 96 mg·L⁻¹, est comprise dans l'intervalle de 40 à 120 mg·L⁻¹ dans lequel la croissance des microalgues et la survie des poissons sont satisfaisantes. **La qualité de l'eau est donc conforme ; aucun ajustement n'est nécessaire ce jour.**
+**Conclusion** : la concentration en ions nitrate de l'eau du système d'aquaculture, 96 mg·L⁻¹, est comprise dans l'intervalle de 40 à 120 mg·L⁻¹ dans lequel la croissance des microalgues et la survie des poissons sont satisfaisantes. **La teneur en nitrate est donc conforme et ne nécessite aucun ajustement ce jour.**
 
 ### Q12
 #### Solution
@@ -337,7 +366,8 @@ Représentation du cycle de l'azote dans le système d'aquaculture (le nom des o
 ```text
    AZOTE ORGANIQUE  (biomasse des poissons, aliments, déjections)
         │
-        │  poissons : excrétion ; dégradation des déchets organiques
+        │  excrétion d'ammonium par les poissons
+        │  et minéralisation des déchets organiques par les décomposeurs
         ▼
    NH4+  (ammonium, forme minérale réduite)
         │
@@ -358,14 +388,18 @@ Représentation du cycle de l'azote dans le système d'aquaculture (le nom des o
    AZOTE ORGANIQUE  (biomasse des poissons)   → le cycle est refermé
 ```
 
-Les organismes impliqués sont : les **poissons** (azote organique → ammonium), les **bactéries nitrifiantes** — nitrosantes du genre *Nitrosomonas* (ammonium → nitrite) et nitratantes *Nitrospira* (nitrite → nitrate) — et les **microalgues *Chlorella*** (assimilation du nitrate, retour à l'azote organique consommé par les poissons).
+Les organismes impliqués sont : les **poissons** (excrétion d'ammonium), les **microorganismes décomposeurs** (minéralisation des déchets), les **bactéries nitrifiantes** — nitrosantes du genre *Nitrosomonas* (ammonium → nitrite) et nitratantes *Nitrospira* (nitrite → nitrate) — et les **microalgues *Chlorella*** (assimilation du nitrate, retour à l'azote organique consommé par les poissons).
+
+### Partie II — Question de synthèse
 
 ### Q13
 #### Solution
 
-**Comment les rejets d'azote contribuent aux marées vertes.** Dans les modèles agricoles et d'élevage à grande échelle, l'azote est rejeté sous différentes formes (document 7) : nitrates des **engrais minéraux** lessivés des sols, ammonium et matière organique des **effluents d'élevage intensif** (lisier, rejets des ateliers hors sol). Ces formes minérales rejoignent les cours d'eau par lessivage — aggravé par les pluies qui lessivent des sols chargés en nitrates — puis le littoral. Or le nitrate est la forme d'azote **minérale assimilable par les algues** : apportées en nutriments, les algues vertes prolifèrent lorsque s'y ajoutent un ensoleillement et des températures favorables, d'où les **marées vertes** (baie de Saint-Brieuc : 70 % des échouages bretons). Le déséquilibre du cycle de l'azote — des entrées d'azote supérieures à ce que la végétation et les microorganismes assimilent — alimente donc directement la croissance algale.
+**Comment les rejets d'azote contribuent aux marées vertes.** Dans les modèles agricoles et d'élevage à grande échelle, l'azote est rejeté sous différentes formes (document 7) : nitrates des **engrais minéraux** lessivés des sols, ammonium et matière organique des **effluents d'élevage intensif** (lisier, rejets des ateliers hors sol). Les microorganismes décomposeurs minéralisent l'azote organique en ammonium. Les bactéries nitrifiantes transforment ensuite l'ammonium en nitrite puis en nitrate, comme dans le système d'aquaculture.
 
-**Préconisation 2 — limiter la culture de légumineuses.** Les légumineuses vivent en symbiose avec des bactéries fixatrices qui réduisent l'azote atmosphérique $\mathrm{N_2}$ en azote assimilable : elles **enrichissent le sol en azote** sans apport d'engrais. Cet azote fixé s'ajoute au stock du sol, où il est minéralisé en nitrate, forme mobile et lessivable. Limiter les légumineuses **réduit les entrées d'azote dans le cycle du sol**, donc la quantité de nitrate disponible pour le lessivage vers les cours d'eau : la préconisation agit à la source du déséquilibre.
+Quand les apports dépassent les besoins des cultures, les pluies peuvent lessiver les nitrates en excès. Ceux-ci gagnent les cours d'eau, puis le littoral. Après une fin d'hiver sèche, de fortes pluies de printemps peuvent entraîner d'un coup les nitrates accumulés dans les sols. Les algues vertes assimilent cet azote pour se multiplier. Avec un fort ensoleillement, elles prolifèrent et s'échouent sur le rivage, formant des **marées vertes**. D'après le document 7, la baie de Saint-Brieuc concentre 70 % des **zones d'échouage** du littoral breton.
+
+**Préconisation 2 — limiter la culture de légumineuses.** Les bactéries symbiotiques des légumineuses fixent le diazote atmosphérique $\mathrm{N_2}$. Une partie de cet azote se retrouve dans les résidus végétaux laissés au sol. Leur décomposition libère de l'ammonium, que la nitrification transforme en nitrate. Dans un sol déjà excédentaire en azote, limiter cet apport supplémentaire peut réduire la quantité de nitrate lessivable, à condition de ne pas le remplacer par des engrais azotés.
 
 **Préconisation 4 — planter des végétaux entre les cultures et les cours d'eau.** Les nitrates drainés par les eaux de ruissellement doivent traverser cette bande végétalisée avant d'atteindre le cours d'eau. Les végétaux qui la composent **assimilent le nitrate** (source d'azote de leur croissance) et interceptent ainsi une partie du flux d'azote ; la bande ralentit de surcroît le ruissellement. Moins d'azote minéral parvient donc au cours d'eau puis au littoral, ce qui limite la prolifération des algues vertes : la préconisation agit comme un **filtre biologique** sur le trajet du nitrate dans le cycle.
 
@@ -373,20 +407,15 @@ Les organismes impliqués sont : les **poissons** (azote organique → ammonium)
 
 **Sujet 1 — Hémochromatose héréditaire** :
 
-- Dosage spectrophotométrique : trois réactions en chaîne (libération du fer, réduction $\mathrm{2\,Fe^{3+} + C_6H_8O_6 \rightarrow 2\,Fe^{2+} + C_6H_6O_6 + 2\,H^+}$, complexation avec le chromogène Ferène-S) ; absorbance proportionnelle à la concentration (Beer-Lambert), étalonnage par comparaison à l'étalon.
-- Résultats : $c(\text{fer}) = 81{,}2\ \mu\text{mol·L}^{-1}$, soit $\rho = 4{,}53\ \text{mg·L}^{-1}$ — environ 2,7 fois la limite supérieure chez l'homme : hyperferrémie, surcharge martiale concordant avec la ferritinémie ×4.
-- ELFA : test immunoenzymatique sandwich sur phase solide (cône) : anticorps immobilisé – ferritine (antigène) – anticorps marqué à la phosphatase alcaline ; lavages indispensables pour éliminer l'enzyme non fixée ; signal de fluorescence proportionnel à la concentration en ferritine ; témoin négatif = puits 1 sans antigène.
-- Génétique : PCR (dénaturation, hybridation des amorces, élongation) avant séquençage ; mutation C282Y supprime le pont disulfure C225–C282 → structure 3D modifiée → protéine HFE non fonctionnelle → absorption intestinale du fer non limitée → fer sérique élevé.
-- Synthèse : le test prédictif se justifie par les antécédents familiaux et la gravité d'un diagnostic tardif ; il exige consentement libre et éclairé, confidentialité et conseil génétique, en gardant à l'esprit la pénétrance incomplète.
+- Dosage spectrophotométrique : trois réactions en chaîne (libération du fer, réduction $\mathrm{2\,Fe^{3+} + C_6H_8O_6 \rightarrow 2\,Fe^{2+} + C_6H_6O_6 + 2\,H^+}$, complexation avec le chromogène Ferène-S) ; accroissement d'absorbance proportionnel à la concentration en fer à dilution identique (Beer-Lambert), étalonnage par comparaison à l'étalon.
+- Résultats : $c(\text{fer}) = 81{,}2\ \mu\text{mol·L}^{-1}$, soit $\rho = 4{,}53\ \text{mg·L}^{-1}$ — environ 2,7 fois la limite supérieure chez l'homme : hyperferrémie, surcharge martiale concordant avec la ferritinémie égale à quatre fois sa limite supérieure de référence.
+- ELFA : test immunoenzymatique sandwich sur phase solide (cône) : anticorps immobilisé – ferritine (antigène) – anticorps marqué à la phosphatase alcaline ; lavages indispensables pour éliminer l'enzyme non fixée ; signal croissant avec la concentration en ferritine dans le domaine de mesure ; témoin négatif = puits 1 sans antigène.
+- Génétique : PCR (dénaturation, hybridation des amorces, élongation) avant séquençage ; la substitution C282Y empêche la formation du pont disulfure C225–C282. Le repliement de HFE peut alors changer et la régulation de l'absorption intestinale du fer s'affaiblir, ce qui expliquerait le fer sérique élevé.
+- Synthèse : le test prédictif se justifie par les antécédents familiaux et la gravité d'un diagnostic tardif ; il exige un consentement libre et éclairé et le respect de la confidentialité. Le conseil génétique est recommandé pour comprendre notamment la pénétrance incomplète.
 
 **Sujet 2 — Aquaculture durable** :
 
-- Nitratation chez *Nitrospira* : $\mathrm{NO_2^- + \tfrac{1}{2}O_2 \rightarrow NO_3^-}$, donneur d'électrons $\mathrm{NO_2^-}$, accepteur final $\mathrm{O_2}$ ; $\Delta_r G'° = -nF\Delta E'° = -77\ \text{kJ·mol}^{-1}$, exergonique, couplée à la synthèse d'ATP (+30 kJ·mol⁻¹) ; bactérie chimiolithotrophe (et autotrophe).
-- *Chlorella* : photoautotrophe, se multiplie sur milieu uniquement minéral en assimilant le nitrate (épuration de l'eau) ; numération Malassez : $3{,}8\times 10^{7}$ microalgues·mL⁻¹, conforme à l'étiquette ; ensemencement : ≈ 1,1 mL de suspension par litre ; production journalière de 650 g couvre les besoins (masse, lipides, acides gras) d'un bassin de 3 000 L au maximum.
-- Contrôle qualité : dosage enzymatique en point final (réaction totale, mesure unique après incubation) ; $\rho(\mathrm{NO_3^-}) = 96\ \text{mg·L}^{-1}$, dans l'intervalle 40–120 mg·L⁻¹ → eau satisfaisante.
-- Cycle de l'azote : poissons → ammonium → nitrite (nitrosantes) → nitrate (*Nitrospira*) → biomasse de *Chlorella* → poissons ; les excès d'azote agricole lessivés vers le littoral nourrissent les marées vertes, d'où les préconisations (limiter les entrées d'azote — légumineuses ; filtrer le nitrate — bandes végétalisées).
-
-**Limites de la source** : équation aux grandeurs du document 1 reconstruite (contrôlée par la cohérence Q4/Q5 : 81,2 µmol·L⁻¹ ↔ 4,53 mg·L⁻¹) ; schémas des documents 3 et 4 en images non exploitables mais légendés ; schémas demandés restitués en blocs texte. Détail dans la revue.
-
-
-
+- Nitratation chez *Nitrospira*. Le nitrite donne les électrons et le dioxygène les accepte selon le bilan $\mathrm{NO_2^- + \tfrac{1}{2}O_2 \rightarrow NO_3^-}$. Cette réaction exergonique ($\Delta_r G^{\prime\circ} \approx -77\ \text{kJ·mol}^{-1}$) permet un couplage à la synthèse d'ATP (+30 kJ·mol⁻¹) chez cette bactérie chimiolithotrophe.
+- *Chlorella* : se multiplie en assimilant le nitrate comme source d'azote (épuration de l'eau) ; numération Malassez : $3{,}8\times 10^{7}$ microalgues·mL⁻¹, conforme à l'étiquette ; ensemencement : ≈ 1,1 mL de suspension par litre ; production journalière de 650 g couvre les besoins (masse, lipides, acides gras) du bassin de 3 000 L, le plus grand compatible parmi ceux du tableau.
+- Contrôle qualité : dosage enzymatique en point final (réaction totale, mesure unique après incubation) ; $\rho(\mathrm{NO_3^-}) = 96\ \text{mg·L}^{-1}$, dans l'intervalle 40–120 mg·L⁻¹ → teneur en nitrate satisfaisante.
+- Cycle de l'azote : poissons → ammonium → nitrite (nitrosantes) → nitrate (*Nitrospira*) → biomasse de *Chlorella* → poissons ; les excès d'azote agricole lessivés vers le littoral nourrissent les marées vertes, d'où les préconisations (limiter les apports supplémentaires d'azote fixé par les bactéries des légumineuses ; filtrer le nitrate — bandes végétalisées).

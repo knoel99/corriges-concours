@@ -4,6 +4,8 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures, vaut 100 points et autorise la calculatrice. Sur le thème du cinéma, les exercices 1, 3 et 5 étudient la projection et le confort visuel. L’exercice 2 porte sur un tirage de bonbon, l’exercice 4 sur des fréquentations et l’exercice 6 sur le programme Scratch d’une borne.
@@ -374,7 +376,7 @@ On double l’angle calculé en Q2. **L’angle de vision à la place D mesure e
 
 #### Solution
 
-L’angle à la place D dépasse $90^\circ$ avec environ $94^\circ$. À la place A, $\widehat{BAC}$ vaut $37^\circ$, en dessous du seuil. **La place A respecte la condition de confort.**
+L’angle à la place D dépasse $90^\circ$ avec environ $94^\circ$. La personne n’a donc pas fait le bon choix. À la place A, $\widehat{BAC}$ vaut $37^\circ$, en dessous du seuil. **La place A respecte la condition de confort.**
 
 ## Exercice 6 (18 points)
 

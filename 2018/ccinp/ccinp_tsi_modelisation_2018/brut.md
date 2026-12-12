@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de modélisation de la filière TSI, durée 3 heures, calculatrice interdite. Le sujet porte sur le **compresseur à spirales** (scroll) et comporte **trois parties indépendantes**, pour **42 questions** au total.
@@ -20,23 +22,23 @@ Notions mobilisées : torseurs cinématiques et fermeture de chaîne cinématiqu
 
 #### Solution
 
-Liaison pivot (1)/(0) d'axe $(O,\vec z_0)$ : le point $O$ est fixe dans (0) et dans (1), donc $\vec V(O,1/0)=\vec 0$ et $\vec\Omega(1/0)=\omega_{z10}\vec z_0$ :
+Liaison pivot (1)/(0) d'axe $(O,\vec z_0)$ : le point $O$ est fixe dans (0) et dans (1), donc $\vec V(O,1/0)=\vec 0$ et $\vec\Omega(1/0)=\omega_{10}^{z}\vec z_0$ :
 
-$$\{\mathcal V_{1/0}\}_O=\{\omega_{z10}\vec z_0\ ;\ \vec 0\}.$$
+$$\{\mathcal V_{1/0}\}_O=\{\omega_{10}^{z}\vec z_0\ ;\ \vec 0\}.$$
 
 Liaison pivot (2)/(1) d'axe $(A,\vec z_0)$ : le point $A$ appartient aux deux solides :
 
-$$\{\mathcal V_{2/1}\}_A=\{\omega_{z21}\vec z_0\ ;\ \vec 0\}.$$
+$$\{\mathcal V_{2/1}\}_A=\{\omega_{21}^{z}\vec z_0\ ;\ \vec 0\}.$$
 
 Liaison glissière (3)/(2) de direction $\vec x_0$ : aucune rotation, une seule translation selon $\vec x_0$ :
 
-$$\{\mathcal V_{3/2}\}_A=\{\vec 0\ ;\ V_{32x}(A)\,\vec x_0\}.$$
+$$\{\mathcal V_{3/2}\}_A=\{\vec 0\ ;\ V_{32}^{x}(A)\,\vec x_0\}.$$
 
-Liaison glissière (3)/(0) de direction $\vec y_0$ : comme $\vec x_3=\vec x_0$, $\vec y_3=\vec y_0$ et $\vec z_3=\vec z_0$, le repère $R_3$ est en translation par rapport à $R_0$, donc $\vec\Omega(3/0)=\vec 0$ ; de plus $\vec V(B,3/0)=V_{30y}(B)\vec y_0$ et $\vec V(A,3/0)=\vec V(B,3/0)$ puisque $\vec\Omega(3/0)=\vec 0$ :
+Liaison glissière (3)/(0) de direction $\vec y_0$ : comme $\vec x_3=\vec x_0$, $\vec y_3=\vec y_0$ et $\vec z_3=\vec z_0$, le repère $R_3$ est en translation par rapport à $R_0$, donc $\vec\Omega(3/0)=\vec 0$ ; de plus $\vec V(B,3/0)=V_{30}^{y}(B)\vec y_0$ et $\vec V(A,3/0)=\vec V(B,3/0)$ puisque $\vec\Omega(3/0)=\vec 0$ :
 
-$$\{\mathcal V_{3/0}\}_A=\{\vec 0\ ;\ V_{30y}(A)\,\vec y_0\}.$$
+$$\{\mathcal V_{3/0}\}_A=\{\vec 0\ ;\ V_{30}^{y}(A)\,\vec y_0\}.$$
 
-Dans la base $(\vec x_0,\vec y_0,\vec z_0)$, les seules composantes non nulles sont donc $\omega_{z10}$, $\omega_{z21}$, $V_{32x}(A)$ et $V_{30y}(A)$.
+Dans la base $(\vec x_0,\vec y_0,\vec z_0)$, les seules composantes non nulles sont donc $\omega_{10}^{z}$, $\omega_{21}^{z}$, $V_{32}^{x}(A)$ et $V_{30}^{y}(A)$.
 
 ### Q2
 
@@ -48,20 +50,20 @@ $$\{\mathcal V_{3/0}\}_A=\{\mathcal V_{3/2}\}_A+\{\mathcal V_{2/1}\}_A+\{\mathca
 
 Calcul de $\vec V(A,1/0)$ par changement de point, sachant que $\vec V(O,1/0)=\vec 0$ et $\overrightarrow{OA}=e\vec x_1$ :
 
-$$\vec V(A,1/0)=\vec\Omega(1/0)\wedge\overrightarrow{OA}=\omega_{z10}\vec z_0\wedge e\vec x_1.$$
+$$\vec V(A,1/0)=\vec\Omega(1/0)\wedge\overrightarrow{OA}=\omega_{10}^{z}\vec z_0\wedge e\vec x_1.$$
 
 Avec $\vec x_1=\cos\theta_{10}\vec x_0+\sin\theta_{10}\vec y_0$, $\vec z_0\wedge\vec x_0=\vec y_0$ et $\vec z_0\wedge\vec y_0=-\vec x_0$ :
 
-$$\vec V(A,1/0)=e\omega_{z10}\bigl(-\sin\theta_{10}\,\vec x_0+\cos\theta_{10}\,\vec y_0\bigr).$$
+$$\vec V(A,1/0)=e\omega_{10}^{z}\bigl(-\sin\theta_{10}\,\vec x_0+\cos\theta_{10}\,\vec y_0\bigr).$$
 
 La projection de la fermeture sur $(\vec x_0,\vec y_0,\vec z_0)$ donne les 6 équations scalaires :
 
 $$\begin{cases}
 0=0\\
 0=0\\
-\omega_{z10}+\omega_{z21}=0\\
-V_{32x}(A)-e\sin\theta_{10}\,\omega_{z10}=0\\
-e\cos\theta_{10}\,\omega_{z10}-V_{30y}(A)=0\\
+\omega_{10}^{z}+\omega_{21}^{z}=0\\
+V_{32}^{x}(A)-e\sin\theta_{10}\,\omega_{10}^{z}=0\\
+e\cos\theta_{10}\,\omega_{10}^{z}-V_{30}^{y}(A)=0\\
 0=0
 \end{cases}$$
 
@@ -71,7 +73,7 @@ On retrouve le système annoncé avec $K_1=-e\sin\theta_{10}$ et $K_2=e\cos\thet
 
 #### Solution
 
-Les inconnues cinématiques sont $\omega_{z10}$, $\omega_{z21}$, $V_{32x}(A)$ et $V_{30y}(A)$ :
+Les inconnues cinématiques sont $\omega_{10}^{z}$, $\omega_{21}^{z}$, $V_{32}^{x}(A)$ et $V_{30}^{y}(A)$ :
 
 $$N_c=4.$$
 
@@ -91,7 +93,7 @@ Le mécanisme a un seul degré de liberté : la rotation de l'arbre moteur (1) i
 
 $$\boxed{\vec\Omega(1/0)=\dot\theta_{10}\,\vec z_0.}$$
 
-En posant $\omega=\dot\theta_{10}$, la résolution du système de Q2 donne $\omega_{z21}=-\omega_{z10}=-\dot\theta_{10}$, $V_{32x}(A)=e\sin\theta_{10}\,\dot\theta_{10}$ et $V_{30y}(A)=e\cos\theta_{10}\,\dot\theta_{10}$. D'où les torseurs :
+La première composante est connue, c'est $\dot\theta_{10}$ ; la résolution du système de Q2 donne $\omega_{21}^{z}=-\omega_{10}^{z}=-\dot\theta_{10}$, $V_{32}^{x}(A)=e\sin\theta_{10}\,\dot\theta_{10}$ et $V_{30}^{y}(A)=e\cos\theta_{10}\,\dot\theta_{10}$. D'où les torseurs :
 
 $$\{\mathcal V_{1/0}\}_O=\{\dot\theta_{10}\vec z_0\ ;\ \vec 0\},$$
 
@@ -107,9 +109,9 @@ $$\{\mathcal V_{3/0}\}_A=\{\vec 0\ ;\ e\dot\theta_{10}\cos\theta_{10}\,\vec y_0\
 
 $$\{\mathcal V_{2/0}\}_A=\{\mathcal V_{2/1}\}_A+\{\mathcal V_{1/0}\}_A.$$
 
-En moment : $\vec\Omega(2/0)=\vec\Omega(2/1)+\vec\Omega(1/0)=(-\dot\theta_{10}+\dot\theta_{10})\vec z_0=\vec 0$.
+En résultante : $\vec\Omega(2/0)=\vec\Omega(2/1)+\vec\Omega(1/0)=(-\dot\theta_{10}+\dot\theta_{10})\vec z_0=\vec 0$.
 
-En résultante au point $A$ : $\vec V(A,2/0)=\vec V(A,2/1)+\vec V(A,1/0)=e\dot\theta_{10}(-\sin\theta_{10}\vec x_0+\cos\theta_{10}\vec y_0)$.
+En moment au point $A$ (c'est $e\dot\theta_{10}\,\vec y_1$) : $\vec V(A,2/0)=\vec V(A,2/1)+\vec V(A,1/0)=e\dot\theta_{10}(-\sin\theta_{10}\vec x_0+\cos\theta_{10}\vec y_0)$.
 
 $$\boxed{\ \{\mathcal V_{2/0}\}_A=\{\vec 0\ ;\ e\dot\theta_{10}(-\sin\theta_{10}\,\vec x_0+\cos\theta_{10}\,\vec y_0)\}\ }$$
 
@@ -161,7 +163,7 @@ Avec $T=\dfrac{2\pi}{\omega}$ :
 
 $$\boxed{\ \Delta t=\frac{3}{4}\,T\ }$$
 
-**Commentaire** : la compression dure les trois quarts de la période du mouvement de la spirale mobile. En valeur relative, cette durée est indépendante de la vitesse de rotation $\omega$ : à $\omega$ plus grande, la compression est plus courte en secondes, mais elle occupe toujours 75 % de la période (le quart restant correspond à l'admission et à la fermeture de la chambre).
+**Commentaire** : la compression dure les trois quarts de la période du mouvement de la spirale mobile. En valeur relative, cette durée est indépendante de la vitesse de rotation $\omega$ : à $\omega$ plus grande, la compression est plus courte en secondes, mais elle occupe toujours 75 % de la période. L'air suivi est aspiré pendant $T/2$ (de $t=0$ à $t=\pi/\omega$), puis comprimé pendant $3T/4$ : l'ensemble dure $5T/4>T$. Le mouvement étant $T$-périodique, une nouvelle quantité d'air est admise à chaque tour alors que la précédente est encore en cours de compression : plusieurs chambres travaillent en même temps, ce qui régularise le débit.
 
 ## Partie II — Rapport volumétrique du compresseur
 
@@ -214,11 +216,11 @@ $$\boxed{\ \frac{d\overrightarrow{OM}}{ds}(s)=-e\,s\,\vec u(s)\ }$$
 Donc $x'(s)=-e\,s\cos s$ et $y'(s)=-e\,s\sin s$. Sur $[\pi,3\pi]$, $s>0$, donc $\operatorname{sgn}(x')=-\operatorname{sgn}(\cos s)$ et $\operatorname{sgn}(y')=-\operatorname{sgn}(\sin s)$ :
 
 ```text
-s          π          3π/2        2π         5π/2        3π
-x'(s)      +    0    −     0    +    0     +
-y'(s)      +          +    0    −          −
-x(s)       e    ↗   3eπ/2  ↘   −e    ↘  −5eπ/2   ↗   e
-y(s)      −eπ   ↗     e     ↗   2eπ   ↘    −e     ↘  −3eπ
+s        π           3π/2         2π           5π/2          3π
+x'(s)    eπ     +    0       −    −2eπ    −    0        +    3eπ
+y'(s)    0      +    3eπ/2   +    0       −    −5eπ/2   −    0
+x(s)     e      ↗    3eπ/2   ↘    −e      ↘    −5eπ/2   ↗    e
+y(s)     −eπ    ↗    e       ↗    2eπ     ↘    −e       ↘    −3eπ
 ```
 
 Valeurs remarquables : $x(\pi)=e$, $x(3\pi/2)=3e\pi/2$ (maximum), $x(2\pi)=-e$, $x(5\pi/2)=-5e\pi/2$ (minimum), $x(3\pi)=e$ ; $y(\pi)=-e\pi$, $y(3\pi/2)=e$, $y(2\pi)=2e\pi$ (maximum), $y(5\pi/2)=-e$, $y(3\pi)=-3e\pi$.
@@ -235,23 +237,23 @@ Comme $\vec u$ est $2\pi$-périodique, $\vec u(s+2p\pi)=\vec u(s)$ : les tangent
 
 #### Solution
 
-$M_k=M\left(\dfrac{\pi}{2}+k\pi\right)$, et la tangente en $M_k$ est dirigée par $\vec u\left(\dfrac{\pi}{2}+k\pi\right)=\begin{pmatrix}\cos(\frac{\pi}{2}+k\pi)\\ \sin(\frac{\pi}{2}+k\pi)\end{pmatrix}=\begin{pmatrix}0\\ (-1)^k\end{pmatrix}$.
+$M_k=M\left(\pi+k\dfrac{\pi}{2}\right)$, soit $M_0=M(\pi)$, $M_1=M(3\pi/2)$, $M_2=M(2\pi)$ et $M_3=M(5\pi/2)$. D'après Q13, la tangente en $M_k$ est dirigée par $\vec u\left(\pi+k\dfrac{\pi}{2}\right)$ : $\vec u(\pi)=-\vec\imath$, $\vec u(3\pi/2)=-\vec\jmath$, $\vec u(2\pi)=\vec\imath$, $\vec u(5\pi/2)=\vec\jmath$.
 
-Les tangentes en $M_0,M_1,M_2,M_3$ sont donc **verticales**, dirigées respectivement par $\vec\jmath$, $-\vec\jmath$, $\vec\jmath$, $-\vec\jmath$ (où $\vec\jmath$ est le vecteur unitaire de l'axe des ordonnées).
+La tangente est donc **horizontale** (dirigée par $\vec\imath$) en $M_0$ et $M_2$, et **verticale** (dirigée par $\vec\jmath$) en $M_1$ et $M_3$.
 
 ### Q15
 
 #### Solution
 
-D'après Q11, avec $s=\dfrac{\pi}{2}+k\pi$ :
+D'après Q11, avec $s=\pi+k\dfrac{\pi}{2}$ :
 
-$$\overrightarrow{M_kM_{\frac{\pi}{2}+k\pi+2p\pi}}=2\pi p e\,\vec u\,'\left(\frac{\pi}{2}+k\pi\right),$$
+$$\overrightarrow{M_kM\left(\pi+k\frac{\pi}{2}+2p\pi\right)}=2\pi p e\,\vec u\,'\left(\pi+k\frac{\pi}{2}\right),$$
 
-et $\vec u\,'(s)=\begin{pmatrix}-\sin s\\ \cos s\end{pmatrix}$, donc $\vec u\,'\left(\frac{\pi}{2}+k\pi\right)=\begin{pmatrix}-(-1)^k\\ 0\end{pmatrix}=(-1)^{k+1}\vec\imath$. Ainsi :
+et $\vec u\,'(s)=\begin{pmatrix}-\sin s\\ \cos s\end{pmatrix}$, donc $\vec u\,'(\pi)=-\vec\jmath$, $\vec u\,'(3\pi/2)=\vec\imath$, $\vec u\,'(2\pi)=\vec\jmath$ et $\vec u\,'(5\pi/2)=-\vec\imath$. Ainsi, pour $k=0,1,2,3$ :
 
-$$\overrightarrow{M_0M_{\frac{\pi}{2}+2p\pi}}=-2\pi p e\,\vec\imath,\quad \overrightarrow{M_1M_{\frac{3\pi}{2}+2p\pi}}=+2\pi p e\,\vec\imath,$$
+$$\overrightarrow{M_0M(\pi+2p\pi)}=-2\pi p e\,\vec\jmath,\qquad \overrightarrow{M_1M\left(\tfrac{3\pi}{2}+2p\pi\right)}=2\pi p e\,\vec\imath,$$
 
-$$\overrightarrow{M_2M_{\frac{5\pi}{2}+2p\pi}}=-2\pi p e\,\vec\imath,\quad \overrightarrow{M_3M_{\frac{7\pi}{2}+2p\pi}}=+2\pi p e\,\vec\imath.$$
+$$\overrightarrow{M_2M(2\pi+2p\pi)}=2\pi p e\,\vec\jmath,\qquad \overrightarrow{M_3M\left(\tfrac{5\pi}{2}+2p\pi\right)}=-2\pi p e\,\vec\imath.$$
 
 ### Q16
 
@@ -259,15 +261,15 @@ $$\overrightarrow{M_2M_{\frac{5\pi}{2}+2p\pi}}=-2\pi p e\,\vec\imath,\quad \over
 
 Méthode de tracé (à faire sur la copie, dans un repère orthonormé $(O,\vec\imath,\vec\jmath)$ où $e\pi$ vaut 1,5 cm, donc $2\pi e=3$ cm) :
 
-- Placer les points de paramètres $s\in[\pi,11\pi/2]$, notamment ceux de paramètres $\pi/2+k\pi+2p\pi$ ($k\in\{0,1,2,3\}$, $p\in\{0,1,2\}$) qui appartiennent à l'intervalle, soit $3\pi/2$, $5\pi/2$, $7\pi/2$, $9\pi/2$, $11\pi/2$, ainsi que les extrémités $\pi$ et $11\pi/2$. Leurs coordonnées (en unités de $e$) sont :
+- Placer les points de paramètres $s\in[\pi,11\pi/2]$, en commençant par les $M_k$ et les points de paramètres $\pi+k\pi/2+2p\pi$ ($k\in\{0,1,2,3\}$, $p\in\{0,1,2\}$) qui appartiennent à l'intervalle : ce sont les dix points de paramètres $\pi$, $3\pi/2$, $2\pi$, …, $11\pi/2$ (pour $p=2$, seuls $k=0$ et $k=1$ conviennent). Avec $e=1{,}5/\pi\approx 0{,}48$ cm, leurs coordonnées (en unités de $e$) sont :
 
 ```text
 s          π        3π/2     2π       5π/2      3π       7π/2      4π       9π/2      5π       11π/2
 (x,y)/e   (1,−π)  (3π/2,1) (−1,2π) (−5π/2,−1) (1,−3π) (7π/2,1) (−1,4π) (−9π/2,−1) (1,−5π) (11π/2,1)
 ```
 
-- Tracer les tangentes en ces points : verticales (direction $\pm\vec\jmath$) aux points de paramètre $\pi/2$ modulo $\pi$, horizontales (direction $\pm\vec\imath$) aux points de paramètre $\pi$ modulo $\pi$ (Q13, Q14).
-- Relier en une courbe lisse : on obtient la **spirale d'Archimède** $F$, déroulée dans le sens trigonométrique autour de $O$, avec un écart de $2\pi e=3$ cm entre deux spires consécutives de même direction de tangente (Q11).
+- Tracer les tangentes en ces points : horizontales (direction $\vec\imath$) aux points de paramètre multiple de $\pi$ ($\pi$, $2\pi$, $3\pi$, $4\pi$, $5\pi$), verticales (direction $\vec\jmath$) aux points de paramètre $3\pi/2$, $5\pi/2$, $7\pi/2$, $9\pi/2$, $11\pi/2$ (Q13, Q14).
+- Relier en une courbe lisse : on obtient la **spirale** $F$ (une développante du cercle de centre $O$ et de rayon $e$), qui s'enroule dans le sens trigonométrique en s'éloignant de $O$, avec un écart de $2\pi e=3$ cm entre deux spires consécutives (Q11, Q15).
 
 ### Q17
 
@@ -277,7 +279,7 @@ La translation de vecteur $\vec v(t)=e\pi\cos(\omega t)\,\vec\imath-e\pi\sin(\om
 
 $$\overrightarrow{ON}(t,s)=-\overrightarrow{OM}(s)-\vec v(t),$$
 
-c'est-à-dire, sous la forme $\overrightarrow{ON}(t,s)=-\overrightarrow{OM}(s)+\vec v\,'(t)$ avec $\vec v\,'(t)=-\vec v(t)$ :
+c'est-à-dire $\overrightarrow{ON}(t,s)=-\bigl(\overrightarrow{OM}(s)+\vec v(t)\bigr)$, ce qu'il fallait montrer. En coordonnées :
 
 $$\boxed{\ X(t,s)=-e\pi\cos(\omega t)-x(s),\qquad Y(t,s)=e\pi\sin(\omega t)-y(s)\ }$$
 
@@ -359,7 +361,7 @@ $$\boxed{\ \det\left(\overrightarrow{ON}(t,s),\frac{\partial\overrightarrow{ON}}
 
 #### Solution
 
-Intégration par parties, avec $u(s)=s$ et $\mathrm{d}v=\sin(s+\omega t)\,\mathrm{d}s$, donc $\mathrm{d}u=\mathrm{d}s$ et $v(s)=-\cos(s+\omega t)$. **Hypothèses** : $u$ et $v$ sont de classe $C^1$ sur $\mathbb{R}$ (elles sont même $C^\infty$), ce qui legitime l'intégration par parties sur tout intervalle de $\mathbb{R}$. Alors :
+Intégration par parties, avec $u(s)=s$ et $\mathrm{d}v=\sin(s+\omega t)\,\mathrm{d}s$, donc $\mathrm{d}u=\mathrm{d}s$ et $v(s)=-\cos(s+\omega t)$. **Hypothèses** : $u$ et $v$ sont de classe $C^1$ sur $\mathbb{R}$ (elles sont même $C^\infty$), ce qui légitime l'intégration par parties sur tout intervalle de $\mathbb{R}$. Alors :
 
 $$\int s\sin(s+\omega t)\,\mathrm{d}s=-s\cos(s+\omega t)+\int\cos(s+\omega t)\,\mathrm{d}s,$$
 
@@ -369,7 +371,7 @@ $$\boxed{\ \int s\sin(s+\omega t)\,\mathrm{d}s=-s\cos(s+\omega t)+\sin(s+\omega 
 
 #### Solution
 
-La formule de Green-Riemann donne, pour $t\in\left]\pi/\omega,5\pi/(2\omega)\right[$ :
+La formule de Green-Riemann donne, pour $t\in\left[\pi/\omega,5\pi/(2\omega)\right]$ :
 
 $$A(t)=\frac12\left[\int_{s_4(t)}^{s_6(t)}\det\left(\overrightarrow{ON},\frac{\partial\overrightarrow{ON}}{\partial s}\right)\mathrm{d}s-\int_{s_3(t)}^{s_5(t)}\det\left(\overrightarrow{OM},\frac{d\overrightarrow{OM}}{ds}\right)\mathrm{d}s\right].$$
 
@@ -397,7 +399,7 @@ Le rapport volumétrique théorique est le rapport de l'aire maximale (début de
 
 $$r=\frac{A(\pi/\omega)}{A(5\pi/(2\omega))}.$$
 
-En $t=\pi/\omega$, les quatre paramètres cubés valent $11\pi/2$, $5\pi/2$, $9\pi/2$, $7\pi/2$, d'où, avec $11^3+5^3-9^3-7^3=384$ :
+En $t=\pi/\omega$, les quatre paramètres $s_6,s_3,s_5,s_4$ valent $11\pi/2$, $5\pi/2$, $9\pi/2$, $7\pi/2$, d'où, avec $11^3+5^3-9^3-7^3=384$ :
 
 $$A(\pi/\omega)=\frac{e^2}{6}\times\frac{\pi^3}{8}\times 384=8\,e^2\pi^3.$$
 
@@ -555,56 +557,56 @@ $$\boxed{\ \vec\delta(O,S/0)=-E_1\dot\theta_{10}^{2}\,\vec y_1-m_2e g_2\dot\thet
 
 #### Solution
 
-Appliquons le PFD et le TMD à $S=\{1\cup2\}$ dans $R_0$ galiléen. Les actions extérieures sont : la liaison pivot (torseur $\{\vec R\ ;\ \vec M(O)\}$ en $O$), le couple moteur $\vec C_m=C_m\vec z_0$ (résultante nulle), les actions des glissières et la pesanteur étant négligées par le modèle.
+Appliquons le PFD et le TMD à $S=\{1\cup2\}$ dans $R_0$ galiléen. Les actions extérieures sont : la liaison pivot (torseur $\{\vec R\ ;\ \vec M(O)\}$ en $O$, avec $\vec M(O)\cdot\vec z_0=0$ car une pivot parfaite d'axe $(O,\vec z_0)$ ne transmet aucun moment autour de son axe) et le couple moteur $\vec C_m=C_m\vec z_0$ (résultante nulle), les actions des glissières et la pesanteur étant négligées par le modèle.
 
 PFD : $\vec R=\vec R_d(S/0)$, donc (Q34) :
 
 $$\vec R=-(m_1g_1+m_2e)\dot\theta_{10}^{2}\,\vec x_1.$$
 
-TMD en $O$ : $\vec M(O)+\vec C_m=\vec\delta(O,S/0)$, donc (Q39) :
+TMD en $O$ : $\vec M(O)+\vec C_m=\vec\delta(O,S/0)$. Avec Q39, la projection sur $\vec z_0$ fixe le couple moteur, $C_m=-m_2e g_2\dot\theta_{10}^{2}\sin\theta_{10}$, et il reste pour la liaison :
 
-$$\vec M(O)=-E_1\dot\theta_{10}^{2}\,\vec y_1-m_2e g_2\dot\theta_{10}^{2}\sin\theta_{10}\,\vec z_0-C_m\vec z_0.$$
+$$\vec M(O)=-E_1\dot\theta_{10}^{2}\,\vec y_1.$$
 
 Dans la base $(\vec x_0,\vec y_0,\vec z_0)$, avec $\vec x_1=\cos\theta_{10}\vec x_0+\sin\theta_{10}\vec y_0$ et $\vec y_1=-\sin\theta_{10}\vec x_0+\cos\theta_{10}\vec y_0$ :
 
 $$\vec R=-(m_1g_1+m_2e)\dot\theta_{10}^{2}\bigl(\cos\theta_{10}\,\vec x_0+\sin\theta_{10}\,\vec y_0\bigr),$$
 
-$$\vec M(O)=E_1\dot\theta_{10}^{2}\sin\theta_{10}\,\vec x_0-E_1\dot\theta_{10}^{2}\cos\theta_{10}\,\vec y_0-\bigl(m_2e g_2\dot\theta_{10}^{2}\sin\theta_{10}+C_m\bigr)\vec z_0.$$
+$$\vec M(O)=E_1\dot\theta_{10}^{2}\sin\theta_{10}\,\vec x_0-E_1\dot\theta_{10}^{2}\cos\theta_{10}\,\vec y_0.$$
 
-Les composantes selon $\vec x_0$ et $\vec y_0$ dépendent du temps via $\theta_{10}=\omega t$ (et celle selon $\vec z_0$ via $\sin\theta_{10}$) : le torseur des actions de la liaison pivot **dépend du temps**, donc **le compresseur n'est pas équilibré** (il y a balourd). Le couple moteur, constant, n'y change rien.
+Les composantes de $\vec R$ et de $\vec M(O)$ selon $\vec x_0$ et $\vec y_0$ dépendent du temps via $\theta_{10}=\omega t$ : le torseur des actions de la liaison pivot **dépend du temps**, donc **le compresseur n'est pas équilibré** (il y a balourd). Le couple moteur, porté par $\vec z_0$, n'y change rien.
 
 ### Q41
 
 #### Solution
 
-Pour que $S^*=\{S\cup\text{masselottes}\}$ soit équilibré en rotation autour de $(O,\vec z_0)$, il faut et il suffit que :
+Pour que $S'=\{S\cup\text{masselottes}\}$ soit équilibré en rotation autour de $(O,\vec z_0)$, il faut et il suffit que :
 
-- le centre d'inertie $G^*$ de $S^*$ appartienne à l'axe de rotation :
+- le centre d'inertie $G'$ de $S'$ appartienne à l'axe de rotation :
 
-$$\boxed{\ \overrightarrow{OG^*}=h\,\vec z_0\ }$$
+$$\boxed{\ \overrightarrow{OG'}=h\,\vec z_0\ }$$
 
 (coordonnées $(0,0,h)$ dans la base $(\vec x_0,\vec y_0,\vec z_0)$) ;
 
-- l'axe $(O,\vec z_0)$ soit **axe principal d'inertie** de $S^*$ en $O$, c'est-à-dire que la matrice d'inertie dans la base $(\vec x_0,\vec y_0,\vec z_0)$ soit diagonale :
+- l'axe $(O,\vec z_0)$ soit **axe principal d'inertie** de $S'$ en $O$, c'est-à-dire que les produits d'inertie $D'$ et $E'$ soient nuls ; avec des masselottes placées dans le plan $(O,\vec x_1,\vec z_0)$, la matrice garde la forme de $I(O,1)$ avec $E'=0$ :
 
-$$\boxed{\ I(O,S^*)=\begin{pmatrix}A^*&0&0\\ 0&B^*&0\\ 0&0&C^*\end{pmatrix}_{(\vec x_0,\vec y_0,\vec z_0)}\ }$$
+$$\boxed{\ I(O,S')=\begin{pmatrix}A'&0&0\\ 0&B'&0\\ 0&0&C'\end{pmatrix}_{(\vec x_1,\vec y_1,\vec z_0)}\ }$$
 
-En effet, on a alors $\vec R_d(S^*/0)=m^*\vec\gamma(G^*,S^*/0)=\vec 0$ (car $G^*$ est fixe sur l'axe) et $\vec\delta(O,S^*/0)=C^*\ddot\theta_{10}\vec z_0=\vec 0$ (car $\ddot\theta_{10}=0$) : le torseur de la liaison pivot est indépendant du temps.
+En effet, on a alors $\vec R_d(S'/0)=m'\vec\gamma(G',S'/0)=\vec 0$ (car $G'$ est fixe sur l'axe) et $\vec\delta(O,S'/0)$ n'a plus de composante selon $\vec y_1$ (car $E'=0$, cf. Q36) : le torseur de la liaison pivot est indépendant du temps.
 
 ### Q42
 
 #### Solution
 
-- **Inertie du joint d'oldham (3) négligée** : le joint possède pourtant une masse et décrit lui aussi une translation circulaire ; négliger son inertie sous-estime le balourd réel de l'ensemble en mouvement. Les masselottes calculées sont alors insuffisantes et il subsiste des vibrations résiduelles. L'effet est faible si le joint est léger devant (1) et (2).
+- **Inertie du joint d'oldham (3) négligée** : le joint possède pourtant une masse et il est animé, par rapport au bâti, d'une translation rectiligne alternative selon $\vec y_0$ (glissière (3)/(0), Q4), d'accélération $-e\dot\theta_{10}^{2}\sin\theta_{10}\,\vec y_0$. Cet effort d'inertie alternatif, de direction fixe, n'est pas pris en compte dans le calcul des masselottes, et des masselottes tournantes ne peuvent pas l'annuler exactement : il subsiste des vibrations résiduelles selon $\vec y_0$. L'effet est faible si le joint est léger devant (1) et (2).
 - **Effets de pesanteur négligés** : la résultante de la pesanteur est constante dans $R_0$ (verticale) ; elle ajoute au torseur de la liaison pivot une composante **indépendante du temps**, qui ne change ni la condition d'équilibrage ni le calcul des masselottes (elle ne joue que sur la charge statique moyenne du palier).
-- **Actions des liaisons glissières négligées** : dans la réalité, les glissières (2)-(3) et (3)-(0) transmettent des efforts qui dépendent du temps (c'est notamment l'action du joint sur la spirale mobile qui lui impose son mouvement orbital) ; les négliger fausse la résultante et le moment dynamiques réels de $S$. Les masselottes déterminées par le modèle sont donc approchées.
+- **Actions des liaisons glissières négligées** : dans la réalité, les glissières (2)-(3) et (3)-(0) transmettent des efforts qui dépendent du temps (c'est l'action du joint sur la spirale mobile qui l'empêche de tourner sur elle-même) ; les négliger fausse le bilan des actions extérieures appliquées à $S$, donc les actions calculées dans la liaison pivot. Les masselottes déterminées par le modèle sont donc approchées.
 
 **Conclusion** : le modèle proposé est une première approximation correcte — il capture le balourd dominant dû aux masses excentrées de l'arbre (1) et de la spirale mobile (2) — mais les termes négligés dépendant du temps (inertie du joint, actions des glissières) font que l'équilibrage obtenu n'est pas exact : il faudra affiner les masselottes (par mesure ou modèle plus fin).
 
 ## Bilan
 
 - **Partie I** : la fermeture cinématique $\{\mathcal V_{3/0}\}=\{\mathcal V_{3/2}\}+\{\mathcal V_{2/1}\}+\{\mathcal V_{1/0}\}$ au point $A$, avec $\vec V(A,1/0)=\vec\Omega(1/0)\wedge\overrightarrow{OA}$, donne 6 équations dont 3 utiles ; $N_c=4$, $r_c=3$, $m_c=1$. La spirale mobile est en **translation circulaire de rayon $e$** ($\vec\Omega(2/0)=\vec 0$, $OA=e$). La compression dure $\Delta t=3T/4$ sur l'intervalle $t\in[\pi/\omega,5\pi/(2\omega)]$.
-- **Partie II** : pour la spirale d'Archimède $F$, $\overrightarrow{OM}(s)=e(-\vec u(s)+s\vec u\,'(s))$ avec $\vec u=(\cos s,\sin s)$, d'où $\dfrac{d\overrightarrow{OM}}{ds}=-es\vec u(s)$ : tangente dirigée par $\vec u(s)$, distance $2\pi e|p|$ entre points de paramètres décalés de $2p\pi$. Les deux spirales ont les mêmes points de contact, tangentes (glissement tangentiel, chambres étanches). Par Green-Riemann, $A(t)=\dfrac{e^2}{6}[s_6^3+s_3^3-s_5^3-s_4^3]$, d'où le **rapport volumétrique** $r=A(\pi/\omega)/A(5\pi/(2\omega))=8/5=1{,}6$ (au lieu de 1,5 attendu, écart ≈ 6,7 % ; une fuite d'étanchéité diminue $r$).
-- **Partie III** : longueur $L=117e\pi^2/8$, masse $m_2=\sigma_2L\approx7{,}6$ kg. Accélérations $\vec\gamma(G_1,1/0)=-g_1\dot\theta_{10}^2\vec x_1$ et $\vec\gamma(G_2,2/0)=-e\dot\theta_{10}^2\vec x_1$ ; $\vec R_d(S/0)=-(m_1g_1+m_2e)\dot\theta_{10}^2\vec x_1$ ; $\vec\sigma(O,1/0)=-E_1\dot\theta_{10}\vec x_1+C_1\dot\theta_{10}\vec z_0$ et $\vec\delta(O,1/0)=-E_1\dot\theta_{10}^2\vec y_1$ ; $\vec\delta(O,2/0)=-m_2eg_2\dot\theta_{10}^2\sin\theta_{10}\vec z_0$. Le torseur de la liaison pivot dépend du temps : le compresseur **n'est pas équilibré**. L'équilibrage s'obtient en plaçant le centre d'inertie de $S^*$ sur l'axe $(O,\vec z_0)$ et en rendant cet axe principal d'inertie ($I(O,S^*)$ diagonale dans $(\vec x_0,\vec y_0,\vec z_0)$).
+- **Partie II** : pour la spirale $F$ (développante de cercle), $\overrightarrow{OM}(s)=e(-\vec u(s)+s\vec u\,'(s))$ avec $\vec u=(\cos s,\sin s)$, d'où $\dfrac{d\overrightarrow{OM}}{ds}=-es\vec u(s)$ : tangente dirigée par $\vec u(s)$, distance $2\pi e|p|$ entre points de paramètres décalés de $2p\pi$. Les deux spirales ont les mêmes points de contact, tangentes (glissement tangentiel, chambres étanches). Par Green-Riemann, $A(t)=\dfrac{e^2}{6}[s_6^3+s_3^3-s_5^3-s_4^3]$, d'où le **rapport volumétrique** $r=A(\pi/\omega)/A(5\pi/(2\omega))=8/5=1{,}6$ (au lieu de 1,5 attendu, écart ≈ 6,7 % ; une fuite d'étanchéité diminue $r$).
+- **Partie III** : longueur $L=117e\pi^2/8$, masse $m_2=\sigma_2L\approx7{,}6$ kg. Accélérations $\vec\gamma(G_1,1/0)=-g_1\dot\theta_{10}^2\vec x_1$ et $\vec\gamma(G_2,2/0)=-e\dot\theta_{10}^2\vec x_1$ ; $\vec R_d(S/0)=-(m_1g_1+m_2e)\dot\theta_{10}^2\vec x_1$ ; $\vec\sigma(O,1/0)=-E_1\dot\theta_{10}\vec x_1+C_1\dot\theta_{10}\vec z_0$ et $\vec\delta(O,1/0)=-E_1\dot\theta_{10}^2\vec y_1$ ; $\vec\delta(O,2/0)=-m_2eg_2\dot\theta_{10}^2\sin\theta_{10}\vec z_0$. Le torseur de la liaison pivot dépend du temps : le compresseur **n'est pas équilibré**. L'équilibrage s'obtient en plaçant le centre d'inertie de $S'$ sur l'axe $(O,\vec z_0)$ et en rendant cet axe principal d'inertie ($I(O,S')$ diagonale dans $(\vec x_1,\vec y_1,\vec z_0)$, produit d'inertie $E'$ nul).
 
 Méthodes à retenir : écrire un torseur de liaison en ne gardant que les termes non nuls, puis fermer la chaîne cinématique en un point bien choisi ; calculer $\vec V(A,i/j)$ par $\vec\Omega(i/j)\wedge\overrightarrow{OA}$ ; reconnaître une translation à $\vec\Omega=\vec 0$ ; pour une courbe paramétrée, chercher une écriture $\overrightarrow{OM}=e(-\vec u+s\vec u\,')$ avec $\vec u\,'=\vec u$ tourné et $\vec u\,''=-\vec u$ ; utiliser Green-Riemann avec les déterminants $\det(\overrightarrow{OM},\overrightarrow{OM}')$ ; en dynamique du solide, $\vec\sigma=I\cdot\vec\Omega$, $\vec\delta=\dfrac{d\vec\sigma}{dt}\big|_{R_0}=\dfrac{d\vec\sigma}{dt}\big|_{R_1}+\vec\Omega\wedge\vec\sigma$, et la formule de transport $\vec\delta(O)=\vec\delta(G)+\overrightarrow{OG}\wedge\vec R_d$ ; un solide en rotation autour d'un axe fixe est équilibré si $G$ est sur l'axe et si l'axe est principal d'inertie.

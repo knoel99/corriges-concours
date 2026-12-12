@@ -4,14 +4,16 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de sciences du diplôme national du brevet, série générale, session 2021 (durée 1 h, 50 points). Le candidat traite les deux disciplines sur la même copie, 30 minutes et 25 points chacune :
 
 - **Physique-chimie** (4 questions) : réchauffement climatique et fonte des glaciers (causes, molécule et combustion du méthane), formes d'énergie d'un lac de retenue et conversion dans un alternateur, lecture d'un graphique d'épaisseur de la Mer de Glace, calcul d'une vitesse d'écoulement ;
-- **Sciences de la vie et de la Terre** (3 questions) : pigments des feuilles vertes et rouges (chromatographie), rôle de la lumière dans la production d'amidon (choix d'une expérience témoin), résultats attendus de tests à l'eau iodée sur feuilles panachées.
+- **Sciences de la vie et de la Terre** (3 questions) : pigments des feuilles vertes et rouges (chromatographie), rôle de la lumière dans la production d'amidon (choix d'une expérience avec témoin), résultats attendus de tests à l'eau iodée sur feuilles panachées.
 
-L'épreuve est guidée par des documents ; les calculs sont simples et la calculatrice est autorisée. Les points se répartissent entre lecture de documents, justification et rédaction : chaque réponse doit citer l'observation ou la donnée, puis énoncer la conclusion.
+L'épreuve est guidée par des documents et la calculatrice est autorisée. Lorsqu'une justification est demandée, il faut citer l'observation ou la donnée qui fonde la conclusion.
 
 ## Physique-chimie — Fonte des glaciers et hydroélectricité
 
@@ -54,23 +56,21 @@ Les deux autres équations sont fausses : la première produit du dihydrogène $
 
 #### Solution
 
-**3a.** On lit sur le graphique l'épaisseur de glace en 2000 et en 2010, puis on calcule leur différence :
+**3a.** On calcule la différence entre les épaisseurs de glace en 2000 et en 2010.
 
 $$\text{diminution} = e(2000) - e(2010)$$
 
-Lecture du graphique : $e(2000) \approx 340\ \text{m}$ et $e(2010) \approx 322\ \text{m}$.
+Sur l'axe vertical, cinq intervalles représentent 10 m, soit 2 m par intervalle. En 2010, la courbe passe deux graduations au-dessus de 320 m. On lit donc $e(2000) \approx 340\ \text{m}$ et $e(2010) \approx 324\ \text{m}$.
 
-$$\boxed{\text{diminution} \approx 18\ \text{m}}$$
+$$340\ \text{m} - 324\ \text{m} = \boxed{16\ \text{m}}$$
 
-La valeur exacte dépend de la précision de lecture ; l'ordre de grandeur attendu est de 15 à 20 m.
-
-**3b.** Pour une même durée de dix ans, la diminution entre 2000 et 2010 (environ 18 m) est **plus de quatre fois supérieure** à celle de 1990–2000 (4 m). La fonte du glacier **s'accélère**. On peut formuler l'hypothèse que le **réchauffement climatique s'intensifie** : la température de l'air augmente de plus en plus vite, ce qui accélère la fonte.
+**3b.** Le glacier a perdu 4 m d'épaisseur entre 1990 et 2000, puis environ 16 m entre 2000 et 2010. Pour une même durée de dix ans, la perte d'épaisseur a donc été **multipliée par quatre**. Le glacier s'amincit plus vite à cet endroit. On peut formuler l'hypothèse que le **réchauffement climatique s'intensifie**, ce qui accélérerait la fonte.
 
 ### Q4
 
 #### Solution
 
-La vitesse d'écoulement est le rapport de la distance parcourue par l'échelle à la durée du déplacement :
+On suppose que l'échelle a été entraînée par la glace sans glisser sur elle. Pour estimer la **vitesse moyenne d'écoulement de la glace**, on divise donc la distance parcourue par l'échelle par la durée de son déplacement.
 
 $$v = \frac{d}{\Delta t}$$
 
@@ -90,9 +90,9 @@ $$\boxed{v \approx 99\ \text{m par an, soit environ } 100\ \text{m par an}}$$
 
 #### Solution
 
-**Les pigments des feuilles rouges.** Le chromatogramme de la feuille verte présente quatre taches : carotènes, xanthophylles, chlorophylles a et chlorophylles b. Le chromatogramme de la feuille rouge présente **les mêmes quatre pigments** : les feuilles rouges disposent donc bien des pigments chlorophylliens qui permettent la photosynthèse. On observe en plus, sur le chromatogramme de la feuille rouge, une tache d'**anthocyanes**, absente du chromatogramme de la feuille verte.
+**Les pigments des feuilles rouges.** Les deux chromatogrammes présentent **cinq taches aux mêmes hauteurs**. Une correspond aux carotènes, deux aux xanthophylles, une aux chlorophylles a et une aux chlorophylles b. La légende du document 1 indique que ces pigments participent à la photosynthèse. Les feuilles rouges disposent donc, comme les feuilles vertes, de **pigments permettant la photosynthèse**.
 
-**Pigments responsables de la couleur rouge.** Les pigments présents uniquement dans la feuille rouge, les **anthocyanes**, sont responsables de la couleur rouge. Les caroténoïdes (carotènes et xanthophylles), présents dans les deux feuilles, peuvent y contribuer par leurs teintes jaune-orangé. Les anthocyanes ne participent pas à la photosynthèse : ils colorent la feuille sans capter l'énergie lumineuse utile.
+**Pigments pouvant expliquer la couleur rouge.** Seul le chromatogramme de la feuille rouge présente une sixième tache, celle des **anthocyanes**. Ces pigments pourraient donc être responsables de la couleur rouge. D'après la légende, ils ne participent pas à la photosynthèse.
 
 ### Q2
 
@@ -100,11 +100,13 @@ $$\boxed{v \approx 99\ \text{m par an, soit environ } 100\ \text{m par an}}$$
 
 L'expérience qui permet de tester l'hypothèse « la lumière est nécessaire pour que les plantes à feuilles rouges produisent de l'amidon grâce à la photosynthèse » est l'**expérience 2**.
 
-Justification : pour tester l'influence d'un seul facteur, il faut faire varier ce facteur et **maintenir tous les autres identiques** (expérience témoin). Dans l'expérience 2, les deux plantes sont des plantes à feuilles rouges, cultivées dans les mêmes conditions (eau, sels minéraux), mises à l'obscurité pendant 3 jours, puis cultivées 6 h ; **seule l'exposition à la lumière diffère** : une plante est éclairée, l'autre reste à l'obscurité. Une différence de résultat ne peut donc être attribuée qu'à la lumière.
+Les deux plantes ont des feuilles rouges et reçoivent de l'eau et des sels minéraux. Le document 2 précise qu'il faut les laisser au moins deux jours à l'obscurité. La photosynthèse s'arrête alors et les réserves d'amidon des feuilles s'épuisent. Après les trois jours à l'obscurité prévus dans le document 3, les feuilles des deux plantes sont donc **sans amidon**.
+
+Pendant les 6 h suivantes, **seule l'exposition à la lumière diffère**. Une plante est éclairée, l'autre reste à l'obscurité et sert de **témoin**. On peut ainsi tester l'effet de la lumière sur la production d'amidon.
 
 Les deux autres expériences ne conviennent pas : l'expérience 1 fait varier deux facteurs à la fois (la couleur de la feuille et l'éclairement), et l'expérience 3 ne comporte qu'une seule condition, sans plante témoin à l'obscurité, donc sans comparaison possible.
 
-Résultats attendus : la feuille de la plante éclairée se colore en **violet/noir** à l'eau iodée (amidon produit par photosynthèse) ; la feuille de la plante laissée à l'obscurité reste **jaune** (pas d'amidon).
+Si l'hypothèse est juste, après décoloration des feuilles, l'eau iodée prendra une coloration **violet/noir** sur la feuille de la plante éclairée (amidon formé pendant les 6 h) et restera **jaune** sur celle de la plante maintenue à l'obscurité (absence d'amidon).
 
 ### Q3
 
@@ -112,21 +114,19 @@ Résultats attendus : la feuille de la plante éclairée se colore en **violet/n
 
 **Résultats attendus des tests à l'eau iodée (document 4).**
 
-| Expérience | Feuille testée | Résultat attendu |
-|---|---|---|
-| 1 | verte | coloration violet/noir sur toute la feuille |
-| 2 | rouge | coloration violet/noir sur toute la feuille |
-| 3 | panachée verte et blanche | parties vertes violet/noir ; parties blanches jaunes |
-| 4 | panachée rouge et blanche | parties rouges violet/noir ; parties blanches jaunes |
+1. **Feuille verte** — Coloration violet/noir sur toute la feuille.
+2. **Feuille rouge** — Coloration violet/noir sur toute la feuille.
+3. **Feuille panachée verte et blanche** — Coloration violet/noir des parties vertes. L'eau iodée reste jaune sur les parties blanches.
+4. **Feuille panachée rouge et blanche** — Coloration violet/noir des parties rouges. L'eau iodée reste jaune sur les parties blanches.
 
-**Explication.** L'amidon est le produit de la photosynthèse : il n'apparaît que dans les parties de feuille qui réalisent la photosynthèse, c'est-à-dire qui possèdent des pigments chlorophylliens et reçoivent de la lumière (toutes les feuilles du document 4 sont placées à la lumière).
+**Explication.** Toutes les feuilles du document 4 sont éclairées et disposent d'eau et de sels minéraux. Dans les parties qui contiennent des chlorophylles, la photosynthèse permet de fabriquer des sucres. Une partie de ces sucres est stockée sous forme d'amidon, que l'eau iodée révèle par une coloration violet/noir.
 
 - Les feuilles **vertes** contiennent des chlorophylles : elles réalisent la photosynthèse et produisent de l'amidon, d'où la coloration violette sur toute la feuille.
-- Les feuilles **rouges** possèdent, comme le montre leur chromatogramme, les pigments chlorophylliens (carotènes, xanthophylles, chlorophylles a et b) ; ces pigments sont fonctionnels : la photosynthèse a lieu et l'amidon est produit sur toute la feuille. La couleur rouge, due aux anthocyanes, ne s'oppose donc pas à la photosynthèse.
+- Les feuilles **rouges** possèdent, comme le montre leur chromatogramme, des chlorophylles a et b. L'énoncé précise que ces pigments sont fonctionnels. La photosynthèse a donc lieu et l'amidon est produit sur toute la feuille malgré sa couleur rouge.
 - Dans les feuilles **panachées**, les parties **blanches** ne contiennent **aucun pigment** : elles ne captent pas l'énergie lumineuse, ne réalisent pas la photosynthèse et ne produisent pas d'amidon ; l'eau iodée y reste jaune. Les parties **vertes** (expérience 3) ou **rouges** (expérience 4) contiennent des pigments chlorophylliens : elles photosynthétisent et produisent de l'amidon, d'où la coloration violette.
 
 ## Bilan
 
 - **Physique-chimie** : deux causes de la fonte (hausse de température, baisse des précipitations) ; composition du méthane ; équation de combustion complète justifiée par la conservation des atomes ; formes d'énergie (potentielle dans un lac de retenue, cinétique puis électrique dans un alternateur, thermique en perte) ; lecture d'un graphique par différence de deux valeurs ; vitesse $v = d/\Delta t$ avec calcul de la durée.
 - **SVT** : lire un chromatogramme en comparant les taches de deux feuilles ; concevoir un test avec témoin (un seul facteur variable) ; interpréter un test à l'eau iodée (violet/noir = amidon) ; relier production d'amidon, pigments chlorophylliens et lumière.
-- **Méthode commune** : citer l'observation ou la donnée, puis énoncer la conclusion. Une réponse juste mais non justifiée ne rapporte qu'une partie des points.
+- **Méthode commune** — Lorsqu'une justification est demandée, relier la conclusion à l'observation ou à la donnée qui la fonde.

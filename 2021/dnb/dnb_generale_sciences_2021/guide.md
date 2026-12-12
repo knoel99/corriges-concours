@@ -4,6 +4,8 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de sciences du diplôme national du brevet, série générale, session 2021. Durée totale 1 h, 50 points ; le candidat traite **les deux disciplines sur la même copie**, 30 minutes et 25 points pour chacune. La calculatrice est autorisée ; le dictionnaire est interdit.
@@ -17,16 +19,16 @@
   - Q4 (5 points) : calcul d'une vitesse d'écoulement.
 - **Sciences de la vie et de la Terre (3 questions, 25 points)** — pigments des feuilles et photosynthèse :
   - Q1 (8 points) : lecture de chromatogrammes, pigments des feuilles rouges ;
-  - Q2 (8 points) : choix d'une expérience témoin pour tester le rôle de la lumière ;
+  - Q2 (8 points) : choix d'une expérience avec témoin pour tester le rôle de la lumière ;
   - Q3 (9 points) : résultats attendus de tests à l'eau iodée sur feuilles panachées et explication.
 
-**Difficulté et gestion du temps.** L'épreuve n'exige aucun calcul difficile : l'essentiel des points porte sur la **lecture rigoureuse des documents** et sur la **justification**. Il faut répondre à toutes les sous-questions (a, b, c), même brièvement, et toujours accompagner une conclusion de l'observation qui la fonde. Répartition conseillée : 30 minutes par discipline, en commençant par les questions les plus guidées (Q1 de chaque partie) ; garder cinq minutes pour relire et vérifier les unités.
+**Difficulté et gestion du temps.** Les calculs sont simples. Les principales difficultés sont la **lecture rigoureuse des documents** et la **justification des réponses**. Il faut répondre à toutes les sous-questions (a, b, c), même brièvement, et toujours accompagner une conclusion de l'observation qui la fonde. Répartition conseillée : 30 minutes par discipline, en commençant par les questions les plus guidées (Q1 de chaque partie) ; garder cinq minutes pour relire et vérifier les unités.
 
-**Questions abordables à ne pas laisser passer** : Q1a et Q1b de physique-chimie (lecture directe du texte), Q2a et Q2b (vocabulaire des formes d'énergie), Q4 (un seul calcul), Q1 et Q3 de SVT (documents explicites).
+**Questions abordables à ne pas laisser passer** : Q1a et Q1b de physique-chimie (lecture directe du texte), Q2a et Q2b (vocabulaire des formes d'énergie), Q4 (durée puis vitesse), Q1 et Q3 de SVT (documents explicites).
 
 ## Physique-chimie — Fonte des glaciers et hydroélectricité
 
-Cette partie suit un fil unique : le climat (Q1), l'énergie d'une retenue d'eau (Q2), la mesure de la fonte (Q3), le mouvement du glacier (Q4). **Rappels de cours** : une transformation chimique conserve les atomes (les nombres de chaque élément sont identiques avant et après) ; l'énergie existe sous plusieurs formes (cinétique, potentielle, chimique, nucléaire, thermique, électrique, lumineuse) et se convertit de l'une à l'autre, une partie se perdant toujours sous forme thermique ; une vitesse moyenne est un rapport distance/durée.
+Cette partie suit un fil unique : le climat (Q1), l'énergie d'une retenue d'eau (Q2), la mesure de la fonte (Q3), le mouvement du glacier (Q4). **Rappels de cours** : une transformation chimique conserve les atomes (les nombres de chaque élément sont identiques avant et après) ; l'énergie existe sous plusieurs formes (cinétique, potentielle, chimique, nucléaire, thermique, électrique, lumineuse) et se conserve lors des conversions. Dans l'alternateur, une partie de l'énergie reçue est dissipée sous forme thermique. Une vitesse moyenne est un rapport distance/durée.
 
 ### Q1
 
@@ -37,7 +39,7 @@ Cette partie suit un fil unique : le climat (Q1), l'énergie d'une retenue d'eau
 > Pour la molécule, lire sa formule $\mathrm{CH_4}$ : chaque lettre désigne un élément, l'indice indique le nombre d'atomes.
 
 > [!INDICATION]
-> Une équation de combustion complète doit produire du dioxyde de carbone et de l'eau, et conserver chaque type d'atome. Compter les atomes de chaque élément dans les trois propositions.
+> L'énoncé précise les produits de la combustion complète du méthane. Repérer les équations qui font apparaître ces produits. Compter les atomes de chaque élément dans les trois propositions.
 
 #### Solution
 
@@ -88,7 +90,7 @@ La première équation produit du dihydrogène $\mathrm{H_2}$ au lieu d'eau et n
 > Sur un diagramme de conversion, l'énergie qui **entre** est la forme initiale, celle qui **sort par la flèche utile** est la forme finale, et les flèches secondaires représentent les pertes, presque toujours thermiques.
 
 > [!PIEGE]
-> « Énergie cinétique » et « énergie potentielle » ne sont pas interchangeables : l'eau du lac est immobile (potentielle) ; c'est l'eau en mouvement dans la conduite et la turbine qui est cinétique.
+> « Énergie cinétique » et « énergie potentielle » ne sont pas interchangeables. L'eau retenue en hauteur possède une énergie potentielle. L'eau en mouvement dans la conduite et la turbine en rotation possèdent une énergie cinétique.
 
 ### Q3
 
@@ -100,17 +102,17 @@ La première équation produit du dihydrogène $\mathrm{H_2}$ au lieu d'eau et n
 
 #### Solution
 
-**3a.** On lit sur le graphique l'épaisseur de glace en 2000 et en 2010, puis on calcule leur différence :
+**3a.** On calcule la différence entre les épaisseurs de glace en 2000 et en 2010.
 
 $$\text{diminution} = e(2000) - e(2010)$$
 
-Lecture du graphique : $e(2000) \approx 340\ \text{m}$ et $e(2010) \approx 322\ \text{m}$.
+Sur l'axe vertical, cinq intervalles représentent 10 m, soit 2 m par intervalle. En 2010, la courbe passe deux graduations au-dessus de 320 m. On lit donc $e(2000) \approx 340\ \text{m}$ et $e(2010) \approx 324\ \text{m}$.
 
-$$\boxed{\text{diminution} \approx 18\ \text{m}}$$
+$$340\ \text{m} - 324\ \text{m} = \boxed{16\ \text{m}}$$
 
-La valeur exacte dépend de la précision de lecture ; l'ordre de grandeur attendu est de 15 à 20 m. Le contrôle proposé par l'énoncé (4 m entre 1990 et 2000) confirme la façon de lire le graphique.
+On lit aussi 344 m en 1990, soit bien 4 m de plus qu'en 2000.
 
-**3b.** Pour une même durée de dix ans, la diminution entre 2000 et 2010 (environ 18 m) est **plus de quatre fois supérieure** à celle de 1990–2000 (4 m). La fonte du glacier **s'accélère**. On peut formuler l'hypothèse que le **réchauffement climatique s'intensifie** : la température de l'air augmente de plus en plus vite, ce qui accélère la fonte.
+**3b.** Le glacier a perdu 4 m d'épaisseur entre 1990 et 2000, puis environ 16 m entre 2000 et 2010. Pour une même durée de dix ans, la perte d'épaisseur a donc été **multipliée par quatre**. Le glacier s'amincit plus vite à cet endroit. On peut formuler l'hypothèse que le **réchauffement climatique s'intensifie**, ce qui accélérerait la fonte.
 
 > [!METHODE]
 > Pour exploiter un graphique : repérer les axes et leurs unités, lire les valeurs aux dates demandées avec l'incertitude de lecture (une demi-graduation), puis calculer la grandeur utile par différence. Toujours indiquer l'unité du résultat.
@@ -128,7 +130,7 @@ La valeur exacte dépend de la précision de lecture ; l'ordre de grandeur atten
 
 #### Solution
 
-La vitesse d'écoulement est le rapport de la distance parcourue par l'échelle à la durée du déplacement :
+On suppose que l'échelle a été entraînée par la glace sans glisser sur elle. Pour estimer la **vitesse moyenne d'écoulement de la glace**, on divise donc la distance parcourue par l'échelle par la durée de son déplacement.
 
 $$v = \frac{d}{\Delta t}$$
 
@@ -150,7 +152,7 @@ $$\boxed{v \approx 99\ \text{m par an, soit environ } 100\ \text{m par an}}$$
 
 ## Sciences de la vie et de la Terre — Pigments et photosynthèse
 
-Cette partie conduit d'une observation (les pigments séparés par chromatographie) à une démarche expérimentale (Q2) puis à une généralisation (Q3). **Rappels de cours** : la photosynthèse est la production de matière organique (dont l'amidon) à partir de dioxyde de carbone, d'eau et d'énergie lumineuse, grâce à des pigments (chlorophylles, caroténoïdes) contenus dans les feuilles ; le test à l'eau iodée révèle l'amidon par une coloration violet/noir ; une expérience témoin ne fait varier qu'un seul facteur.
+Cette partie conduit d'une observation (les pigments séparés par chromatographie) à une démarche expérimentale (Q2) puis à une généralisation (Q3). **Rappels de cours** : la photosynthèse est la production de matière organique à partir de dioxyde de carbone et d'eau grâce à l'énergie lumineuse captée par les pigments des feuilles. Une partie de cette matière peut être stockée sous forme d'amidon. Le test à l'eau iodée révèle l'amidon par une coloration violet/noir. Pour étudier l'effet d'un facteur, on compare deux situations qui ne diffèrent que par ce facteur.
 
 ### Q1
 
@@ -162,36 +164,38 @@ Cette partie conduit d'une observation (les pigments séparés par chromatograph
 
 #### Solution
 
-**Les pigments des feuilles rouges.** Le chromatogramme de la feuille verte présente quatre taches : carotènes, xanthophylles, chlorophylles a et chlorophylles b. Le chromatogramme de la feuille rouge présente **les mêmes quatre pigments** : les feuilles rouges disposent donc bien des pigments chlorophylliens qui permettent la photosynthèse. On observe en plus, sur le chromatogramme de la feuille rouge, une tache d'**anthocyanes**, absente du chromatogramme de la feuille verte.
+**Les pigments des feuilles rouges.** Les deux chromatogrammes présentent **cinq taches aux mêmes hauteurs**. Une correspond aux carotènes, deux aux xanthophylles, une aux chlorophylles a et une aux chlorophylles b. La légende du document 1 indique que ces pigments participent à la photosynthèse. Les feuilles rouges disposent donc, comme les feuilles vertes, de **pigments permettant la photosynthèse**.
 
-**Pigments responsables de la couleur rouge.** Les pigments présents uniquement dans la feuille rouge, les **anthocyanes**, sont responsables de la couleur rouge. Les caroténoïdes (carotènes et xanthophylles), présents dans les deux feuilles, peuvent y contribuer par leurs teintes jaune-orangé. Les anthocyanes ne participent pas à la photosynthèse : ils colorent la feuille sans capter l'énergie lumineuse utile.
+**Pigments pouvant expliquer la couleur rouge.** Seul le chromatogramme de la feuille rouge présente une sixième tache, celle des **anthocyanes**. Ces pigments pourraient donc être responsables de la couleur rouge. D'après la légende, ils ne participent pas à la photosynthèse.
 
 > [!METHODE]
-> Lire un chromatogramme, c'est comparer des **positions** (une tache à la même hauteur sur deux chromatogrammes correspond au même pigment) et des **intensités** (une tache plus grosse signale un pigment plus abondant). La conclusion s'appuie sur les pigments communs et sur les pigments spécifiques.
+> Comparer les positions des taches sur les deux chromatogrammes et utiliser la légende pour identifier les pigments communs et ceux qui sont propres à une feuille. La taille des taches sur ces schémas ne permet pas de comparer les quantités de pigments.
 
 > [!PIEGE]
-> Ne pas conclure que la feuille rouge ne fait pas de photosynthèse parce qu'elle est rouge : les chlorophylles y sont présentes (même en plus faible quantité). La couleur rouge vient d'un pigment supplémentaire, pas du remplacement des chlorophylles.
+> Ne pas conclure que la feuille rouge ne fait pas de photosynthèse parce qu'elle est rouge. On y retrouve les chlorophylles a et b en plus des anthocyanes.
 
 ### Q2
 
 > [!INDICATION]
-> Une hypothèse ne se teste qu'en ne faisant varier **qu'un seul facteur**. Examiner les trois expériences et chercher celle où la seule différence entre les deux plantes est l'éclairement.
+> Pour isoler l'effet de la lumière, chercher l'expérience où la seule différence entre les deux plantes est l'éclairement.
 
 > [!INDICATION]
-> Vérifier aussi que les plantes comparées sont de la même variété (feuilles rouges) et ont subi le même traitement initial : sinon deux facteurs varient à la fois.
+> Vérifier que les deux plantes ont des feuilles rouges. D'après le document 2, à quoi sert le séjour initial à l'obscurité ?
 
 #### Solution
 
 L'expérience qui permet de tester l'hypothèse « la lumière est nécessaire pour que les plantes à feuilles rouges produisent de l'amidon grâce à la photosynthèse » est l'**expérience 2**.
 
-Justification : pour tester l'influence d'un seul facteur, il faut faire varier ce facteur et **maintenir tous les autres identiques** (expérience témoin). Dans l'expérience 2, les deux plantes sont des plantes à feuilles rouges, cultivées dans les mêmes conditions (eau, sels minéraux), mises à l'obscurité pendant 3 jours, puis cultivées 6 h ; **seule l'exposition à la lumière diffère** : une plante est éclairée, l'autre reste à l'obscurité. Une différence de résultat ne peut donc être attribuée qu'à la lumière.
+Les deux plantes ont des feuilles rouges et reçoivent de l'eau et des sels minéraux. Le document 2 précise qu'il faut les laisser au moins deux jours à l'obscurité. La photosynthèse s'arrête alors et les réserves d'amidon des feuilles s'épuisent. Après les trois jours à l'obscurité prévus dans le document 3, les feuilles des deux plantes sont donc **sans amidon**.
+
+Pendant les 6 h suivantes, **seule l'exposition à la lumière diffère**. Une plante est éclairée, l'autre reste à l'obscurité et sert de **témoin**. On peut ainsi tester l'effet de la lumière sur la production d'amidon.
 
 Les deux autres expériences ne conviennent pas : l'expérience 1 fait varier deux facteurs à la fois (la couleur de la feuille et l'éclairement), et l'expérience 3 ne comporte qu'une seule condition, sans plante témoin à l'obscurité, donc sans comparaison possible.
 
-Résultats attendus : la feuille de la plante éclairée se colore en **violet/noir** à l'eau iodée (amidon produit par photosynthèse) ; la feuille de la plante laissée à l'obscurité reste **jaune** (pas d'amidon).
+Si l'hypothèse est juste, après décoloration des feuilles, l'eau iodée prendra une coloration **violet/noir** sur la feuille de la plante éclairée (amidon formé pendant les 6 h) et restera **jaune** sur celle de la plante maintenue à l'obscurité (absence d'amidon).
 
 > [!METHODE]
-> Une expérience témoin se construit en deux lots : un lot « test » où l'on fait varier le facteur étudié, et un lot « témoin » identique en tout point sauf ce facteur. La conclusion n'est valable que si un seul paramètre diffère.
+> Dans une expérience avec témoin, on compare le lot testé au lot témoin. On maintient les mêmes conditions dans les deux lots, sauf pour le facteur étudié.
 
 > [!PIEGE]
 > L'expérience 1 paraît tentante parce qu'elle contient une plante à la lumière : mais elle compare une plante verte à l'obscurité et une plante rouge à la lumière, donc elle mélange deux facteurs et ne prouve rien sur le rôle de la lumière chez les feuilles rouges.
@@ -202,27 +206,25 @@ Résultats attendus : la feuille de la plante éclairée se colore en **violet/n
 > Pour chaque feuille, se demander quelles parties contiennent des pigments chlorophylliens : les parties blanches n'en ont pas. En déduire où la photosynthèse, donc la production d'amidon, est possible.
 
 > [!INDICATION]
-> Le test à l'eau iodée est un révélateur : jaune en l'absence d'amidon, violet/noir en sa présence. Présenter les quatre résultats, puis expliquer chacun par la présence ou l'absence de pigments et de lumière.
+> Le test à l'eau iodée est un révélateur : jaune en l'absence d'amidon, violet/noir en sa présence. Toutes les feuilles reçoivent de la lumière. Pour chacune, relier le résultat attendu à la présence ou à l'absence de pigments dans chaque zone.
 
 #### Solution
 
 **Résultats attendus des tests à l'eau iodée (document 4).**
 
-| Expérience | Feuille testée | Résultat attendu |
-|---|---|---|
-| 1 | verte | coloration violet/noir sur toute la feuille |
-| 2 | rouge | coloration violet/noir sur toute la feuille |
-| 3 | panachée verte et blanche | parties vertes violet/noir ; parties blanches jaunes |
-| 4 | panachée rouge et blanche | parties rouges violet/noir ; parties blanches jaunes |
+1. **Feuille verte** — Coloration violet/noir sur toute la feuille.
+2. **Feuille rouge** — Coloration violet/noir sur toute la feuille.
+3. **Feuille panachée verte et blanche** — Coloration violet/noir des parties vertes. L'eau iodée reste jaune sur les parties blanches.
+4. **Feuille panachée rouge et blanche** — Coloration violet/noir des parties rouges. L'eau iodée reste jaune sur les parties blanches.
 
-**Explication.** L'amidon est le produit de la photosynthèse : il n'apparaît que dans les parties de feuille qui réalisent la photosynthèse, c'est-à-dire qui possèdent des pigments chlorophylliens et reçoivent de la lumière (toutes les feuilles du document 4 sont placées à la lumière).
+**Explication.** Toutes les feuilles du document 4 sont éclairées et disposent d'eau et de sels minéraux. Dans les parties qui contiennent des chlorophylles, la photosynthèse permet de fabriquer des sucres. Une partie de ces sucres est stockée sous forme d'amidon, que l'eau iodée révèle par une coloration violet/noir.
 
 - Les feuilles **vertes** contiennent des chlorophylles : elles réalisent la photosynthèse et produisent de l'amidon, d'où la coloration violette sur toute la feuille.
-- Les feuilles **rouges** possèdent, comme le montre leur chromatogramme, les pigments chlorophylliens (carotènes, xanthophylles, chlorophylles a et b) ; ces pigments sont fonctionnels : la photosynthèse a lieu et l'amidon est produit sur toute la feuille. La couleur rouge, due aux anthocyanes, ne s'oppose donc pas à la photosynthèse.
+- Les feuilles **rouges** possèdent, comme le montre leur chromatogramme, des chlorophylles a et b. L'énoncé précise que ces pigments sont fonctionnels. La photosynthèse a donc lieu et l'amidon est produit sur toute la feuille malgré sa couleur rouge.
 - Dans les feuilles **panachées**, les parties **blanches** ne contiennent **aucun pigment** : elles ne captent pas l'énergie lumineuse, ne réalisent pas la photosynthèse et ne produisent pas d'amidon ; l'eau iodée y reste jaune. Les parties **vertes** (expérience 3) ou **rouges** (expérience 4) contiennent des pigments chlorophylliens : elles photosynthétisent et produisent de l'amidon, d'où la coloration violette.
 
 > [!METHODE]
-> Relier systématiquement trois éléments : pigment présent ou absent (document 1), lumière reçue (document 4), et résultat du test (amidon présent ou absent). Une partie de feuille sans pigment chlorophyllien ne peut pas produire d'amidon, même éclairée.
+> Relier systématiquement trois éléments : présence ou absence de pigments photosynthétiques (documents 1 et 4), éclairement (document 4) et résultat du test à l'eau iodée (document 3). Une partie de feuille sans pigment chlorophyllien ne peut pas fabriquer de sucres par photosynthèse, même éclairée.
 
 > [!PIEGE]
 > Ne pas écrire que « la feuille blanche ne fait pas de photosynthèse parce qu'elle est blanche » sans le justifier : la raison est l'absence de pigments, donc l'impossibilité de capter l'énergie lumineuse. Et ne pas généraliser à la feuille entière : dans une feuille panachée, seules les parties blanches sont privées d'amidon.
@@ -231,12 +233,12 @@ Résultats attendus : la feuille de la plante éclairée se colore en **violet/n
 
 **Méthodes à retenir :**
 
-- **Chimie** : une équation de réaction conserve les atomes de chaque élément ; une combustion complète d'un composé carboné donne du dioxyde de carbone et de l'eau (Q1c).
-- **Énergie** : identifier la forme initiale, la forme utile et les pertes sur un diagramme de conversion ; l'eau d'un lac de retenue possède une énergie potentielle, convertie en énergie cinétique puis électrique dans un alternateur (Q2).
-- **Graphique** : lire deux valeurs avec leur incertitude, calculer une différence, comparer à durée égale et relier l'évolution à sa cause (Q3).
+- **Chimie** : une équation de réaction conserve les atomes de chaque élément ; une combustion complète du méthane donne du dioxyde de carbone et de l'eau (Q1c).
+- **Énergie** : identifier la forme initiale, la forme utile et les pertes sur un diagramme de conversion ; en descendant, l'eau perd de l'énergie potentielle et gagne de l'énergie cinétique. Elle entraîne la turbine qui fait tourner l'alternateur. Celui-ci fournit l'énergie électrique (Q2).
+- **Graphique** : lire deux valeurs avec leur incertitude, calculer une différence, comparer à durée égale et formuler une hypothèse sur la cause de l'évolution observée (Q3).
 - **Calcul de vitesse** : $v = d/\Delta t$, relation littérale d'abord, unités vérifiées ensuite (Q4).
 - **Chromatographie** : comparer les taches de deux chromatogrammes pour identifier pigments communs et pigments spécifiques (Q1 de SVT).
-- **Expérience témoin** : un seul facteur variable ; sans témoin, pas de conclusion (Q2 de SVT).
+- **Expérience avec témoin** — Pour isoler l'effet d'un facteur, ne faire varier que ce facteur (Q2 de SVT).
 - **Test à l'eau iodée** : violet/noir = amidon présent ; relier le résultat à la présence de pigments chlorophylliens et de lumière (Q3 de SVT).
 
 **Prérequis à revoir :** conservation des atomes et écriture des équations ; formes et conversions d'énergie ; proportionnalité et calcul de vitesse ; lecture d'un graphique ; pigments chlorophylliens, photosynthèse et production d'amidon ; démarche expérimentale et notion de témoin.

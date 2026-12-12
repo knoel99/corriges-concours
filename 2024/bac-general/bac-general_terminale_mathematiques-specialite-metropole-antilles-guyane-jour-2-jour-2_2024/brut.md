@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Métropole, Antilles-Guyane jour 2, jour 2 2024 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Métropole, Antilles-Guyane jour 2 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · Claude Opus 5.5 Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -95,7 +97,7 @@ $$
 
 #### Solution
 
-Si la directrice récompense les étudiants ayant obtenu au moins la note $k$, la proportion d'étudiants récompensés est $P(N\geqslant k)$. Cette probabilité diminue quand $k$ augmente. On cherche donc l'entier $k$ pour lequel $P(N\geqslant k)$ vaut $0{,}65$ à l'arrondi près.
+Si la directrice récompense les étudiants ayant obtenu au moins la note $k$, la proportion d'étudiants récompensés est $P(N\geqslant k)$. Cette probabilité diminue quand $k$ augmente. On compare les probabilités obtenues à $0{,}65$.
 
 La variable $N$ prend des valeurs entières, donc :
 
@@ -103,14 +105,18 @@ $$
 P(N\geqslant k)=1-P(N\leqslant k-1)
 $$
 
-À la calculatrice (fonction de répartition de la loi binomiale $\mathcal{B}(20\,;0{,}615)$) :
+Avec la fonction de répartition de la loi binomiale $\mathcal{B}(20\,;0{,}615)$, on obtient à la calculatrice les probabilités suivantes, arrondies à $10^{-3}$.
 
-| $k$ | $11$ | $12$ | $13$ |
-| :---: | :---: | :---: | :---: |
-| $P(N\leqslant k-1)$ | $0{,}203$ | $0{,}351$ | $0{,}529$ |
-| $P(N\geqslant k)$ | $0{,}797$ | $0{,}649$ | $0{,}471$ |
+$$
+\begin{array}{c|ccc}
+k & 11 & 12 & 13\\
+\hline
+P(N\leqslant k-1) & 0{,}203 & 0{,}351 & 0{,}529\\
+P(N\geqslant k) & 0{,}797 & 0{,}649 & 0{,}471
+\end{array}
+$$
 
-Avec le seuil 12, environ 64,9 % des étudiants sont récompensés, soit 65 % en arrondissant à l'unité. Le seuil 11 en récompenserait près de 80 %, le seuil 13 environ 47 %.
+Aucun seuil entier ne donne exactement 65 %. Avec le seuil 12, environ 64,9 % des étudiants sont récompensés, soit 65 % en arrondissant à l'unité. Le seuil 11 en récompenserait près de 80 %, le seuil 13 environ 47 %.
 
 **La directrice doit attribuer les récompenses à partir de la note 12.**
 
@@ -308,9 +314,11 @@ def alerte_chlore(s):
     return n
 ```
 
-La boucle se poursuit tant que $v_n\leqslant s$ : à chaque passage, on augmente le rang de 1 et on calcule le terme suivant. Elle s'arrête au premier rang $n$ tel que $v_n>s$, que la fonction renvoie.
+En calcul exact, la boucle se poursuit tant que $v_n\leqslant s$. À chaque passage, on augmente le rang de 1 et on calcule le terme suivant. Elle s'arrête au premier rang $n$ tel que $v_n>s$, que la fonction renvoie.
 
 Ce rang existe lorsque $s<3{,}75$, limite de la suite. Si $s\geqslant 3{,}75$, la boucle ne s'arrête pas : la suite croissante $(v_n)$ reste inférieure ou égale à sa limite.
+
+En Python, les arrondis peuvent modifier le résultat du test si le seuil est très proche d'un terme.
 
 ### Q5
 
@@ -513,10 +521,15 @@ Comme $\Delta<0$, le trinôme ne s'annule pas et garde le signe de son coefficie
 
 Avec la limite obtenue à la question 1 et la limite admise en $+\infty$, le tableau de variations complet est :
 
-| $x$ | $-2$ | | $+\infty$ |
-| :--- | :---: | :---: | :---: |
-| signe de $f'(x)$ | ‖ | $+$ | |
-| variations de $f$ | $-\infty$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|ccc}
+x & -2 & & +\infty\\
+\hline
+\text{signe de }f'(x) & \Vert & + & \\
+\hline
+\text{variations de }f & -\infty & \nearrow & +\infty
+\end{array}
+$$
 
 ### Q4
 
@@ -532,9 +545,13 @@ Le réel $0$ est compris entre ces deux limites. D'après le corollaire du théo
 
 Valeurs obtenues à la calculatrice :
 
-| $x$ | $0{,}11$ | $0{,}115$ | $0{,}12$ |
-| :---: | :---: | :---: | :---: |
-| $f(x)$ | $\approx -0{,}021$ | $\approx -0{,}008$ | $\approx 0{,}006$ |
+$$
+\begin{array}{c|ccc}
+x & 0{,}11 & 0{,}115 & 0{,}12\\
+\hline
+f(x) & \approx -0{,}021 & \approx -0{,}008 & \approx 0{,}006
+\end{array}
+$$
 
 On a $f(0{,}115)<0<f(0{,}12)$, soit $f(0{,}115)<f(\alpha)<f(0{,}12)$. Comme $f$ est strictement croissante, on en déduit $0{,}115<\alpha<0{,}12$, donc :
 
@@ -551,9 +568,13 @@ La fonction $f$ est strictement croissante sur $]-2\,;+\infty[$ et $f(\alpha)=0$
 - Si $-2<x<\alpha$, alors $f(x)<f(\alpha)$, c'est-à-dire $f(x)<0$.
 - Si $x>\alpha$, alors $f(x)>f(\alpha)$, c'est-à-dire $f(x)>0$.
 
-| $x$ | $-2$ | | $\alpha$ | | $+\infty$ |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| signe de $f(x)$ | ‖ | $-$ | $0$ | $+$ | |
+$$
+\begin{array}{c|ccccc}
+x & -2 & & \alpha & & +\infty\\
+\hline
+\text{signe de }f(x) & \Vert & - & 0 & + &
+\end{array}
+$$
 
 **La fonction $f$ est strictement négative sur $]-2\,;\alpha[$, s'annule en $\alpha$ et est strictement positive sur $]\alpha\,;+\infty[$.**
 
@@ -641,10 +662,15 @@ $$
 
 Pour tout $x>-2$, le dénominateur $x+2$ est strictement positif. Donc $h'(x)$ est du signe de $f(x)$, étudié à la question 5 de la partie B :
 
-| $x$ | $-2$ | | $\alpha$ | | $+\infty$ |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| signe de $h'(x)$ | ‖ | $-$ | $0$ | $+$ | |
-| variations de $h$ | | $\searrow$ | $h(\alpha)$ | $\nearrow$ | |
+$$
+\begin{array}{c|ccccc}
+x & -2 & & \alpha & & +\infty\\
+\hline
+\text{signe de }h'(x) & \Vert & - & 0 & + & \\
+\hline
+\text{variations de }h & & \searrow & h(\alpha) & \nearrow &
+\end{array}
+$$
 
 **La fonction $h$ est strictement décroissante sur $]-2\,;\alpha]$ et strictement croissante sur $[\alpha\,;+\infty[$.**
 
@@ -837,19 +863,17 @@ Le point $H$ appartient au plan $(ABC)$ et la droite $(DH)$ est orthogonale à c
 
 ## Bilan
 
-| Question | Résultat |
-| :--- | :--- |
-| Exercice 1, Q1 | $P(Q)=0{,}917$ et $P_{\overline{R}}(\overline{Q})=0{,}65$ |
-| Exercice 1, Q2 | arbre complété ; $x=0{,}9$ |
-| Exercice 1, Q3 | $P_Q(R)\approx 0{,}962$ |
-| Exercice 1, Q4 | récompenses à partir de la note 12, car $P(N\geqslant 12)\approx 0{,}649$ |
-| Exercice 1, Q5 | $E(S)=123$ et $V(S)=47{,}355$ |
-| Exercice 1, Q6 | $M$ est la moyenne des dix notes ; $P(10{,}3<M<14{,}3)\geqslant 0{,}88$ |
-| Exercice 2, partie A | hausse de $0{,}3\ \text{mg}\cdot\text{L}^{-1}$ ; $(v_n)$ croissante, majorée, de limite $3{,}75$ |
-| Exercice 2, partie A | taux non conforme à long terme ; `alerte_chlore(3)` renvoie 17, soit le samedi 6 juillet |
-| Exercice 2, partie B | limite $\dfrac{q}{4}$ ; $C=-1{,}3$ et $q=8$ |
-| Exercice 3, partie A | $f(-1)=-2$ et $f'(-1)=1$ ; courbe non convexe ; une solution, environ $0{,}1$ |
-| Exercice 3, partie B | asymptote $x=-2$ ; $f$ strictement croissante ; $\alpha\approx 0{,}12$ |
-| Exercice 3, partie B | unique point d'inflexion, d'abscisse $-2+\dfrac{\sqrt{2}}{2}$ |
-| Exercice 3, partie C | $JM$ minimale pour $x=\alpha$ ; tangente et droite $(JM_\alpha)$ perpendiculaires |
-| Exercice 4 | affirmations 1, 3 et 4 vraies ; affirmation 2 fausse |
+- **Exercice 1, Q1** — $P(Q)=0{,}917$ et $P_{\overline{R}}(\overline{Q})=0{,}65$
+- **Exercice 1, Q2** — arbre complété, $x=0{,}9$
+- **Exercice 1, Q3** — $P_Q(R)\approx 0{,}962$
+- **Exercice 1, Q4** — récompenses à partir de la note 12, car $P(N\geqslant 12)\approx 0{,}649$
+- **Exercice 1, Q5** — $E(S)=123$ et $V(S)=47{,}355$
+- **Exercice 1, Q6** — $M$ est la moyenne des dix notes, $P(10{,}3<M<14{,}3)\geqslant 0{,}88$
+- **Exercice 2, partie A** — hausse de $0{,}3\ \text{mg}\cdot\text{L}^{-1}$, $(v_n)$ croissante, majorée, de limite $3{,}75$
+- **Exercice 2, partie A** — taux non conforme à long terme, `alerte_chlore(3)` renvoie 17, soit le samedi 6 juillet
+- **Exercice 2, partie B** — limite $\dfrac{q}{4}$, $C=-1{,}3$ et $q=8$
+- **Exercice 3, partie A** — $f(-1)=-2$ et $f'(-1)=1$, courbe non convexe, une solution, environ $0{,}1$
+- **Exercice 3, partie B** — asymptote $x=-2$, $f$ strictement croissante, $\alpha\approx 0{,}12$
+- **Exercice 3, partie B** — unique point d'inflexion, d'abscisse $-2+\dfrac{\sqrt{2}}{2}$
+- **Exercice 3, partie C** — $JM$ minimale pour $x=\alpha$, tangente et droite $(JM_\alpha)$ perpendiculaires
+- **Exercice 4** — affirmations 1, 3 et 4 vraies, affirmation 2 fausse

@@ -4,6 +4,8 @@
 
 **Rédaction** · Claude Opus 5.5 Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve écrite de spécialité de quatre heures (sujet 23MATJ2NC1, Nouvelle-Calédonie, jour 2). La calculatrice en mode examen et la calculatrice sans mémoire de type collège sont autorisées. Le sujet comporte quatre exercices indépendants de cinq points :
@@ -21,11 +23,15 @@
 
 Dans le repère orthonormé $(A\,;\overrightarrow{AD},\overrightarrow{AB},\overrightarrow{AE})$, les sommets du cube et le milieu K de [HG] ont pour coordonnées :
 
-| Point | A | B | C | D | E | F | G | H | K |
-|---|---|---|---|---|---|---|---|---|---|
-| Abscisse | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 1 |
-| Ordonnée | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | $\frac{1}{2}$ |
-| Cote | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 | 1 |
+$$
+\begin{array}{c|ccccccccc}
+\text{Point} & A & B & C & D & E & F & G & H & K \\
+\hline
+\text{Abscisse} & 0 & 0 & 1 & 1 & 0 & 0 & 1 & 1 & 1 \\
+\text{Ordonnée} & 0 & 1 & 1 & 0 & 0 & 1 & 1 & 0 & \frac{1}{2} \\
+\text{Cote} & 0 & 0 & 0 & 0 & 1 & 1 & 1 & 1 & 1
+\end{array}
+$$
 
 On en déduit les coordonnées de deux vecteurs :
 
@@ -212,7 +218,9 @@ $$
 
 #### Solution
 
-On écrit $f=uv$, avec $u(x)=x$ et $v(x)=\mathrm{e}^{-x}$. Ces fonctions sont dérivables sur $[0\,;+\infty[$, avec $u'(x)=1$ et $v'(x)=-\mathrm{e}^{-x}$. Pour tout $x\geqslant 0$ :
+On écrit $f=uv$, avec $u(x)=x$ et $v(x)=\mathrm{e}^{-x}$.
+
+Ces fonctions sont dérivables sur $[0\,;+\infty[$, avec $u'(x)=1$ et $v'(x)=-\mathrm{e}^{-x}$. Pour tout $x\geqslant 0$ :
 
 $$
 \begin{aligned}
@@ -225,7 +233,9 @@ $$
 
 #### Solution
 
-Une exponentielle étant strictement positive, $f'(x)$ a le signe de $1-x$. Il est strictement positif sur $[0\,;1[$, nul en 1 et strictement négatif sur $]1\,;+\infty[$. De plus $f(0)=0$ et $f(1)=\mathrm{e}^{-1}$, et la limite en $+\infty$ vaut 0 (question 1).
+Une exponentielle étant strictement positive, $f'(x)$ a le signe de $1-x$. Il est strictement positif sur $[0\,;1[$, nul en 1 et strictement négatif sur $]1\,;+\infty[$.
+
+De plus $f(0)=0$ et $f(1)=\mathrm{e}^{-1}$, et la limite en $+\infty$ vaut 0 (question 1).
 
 $$
 \begin{array}{|c|ccccc|}
@@ -249,8 +259,13 @@ $$
 
 À la calculatrice, $\mathrm{e}^{-1}\approx 0{,}3679$. Ainsi $0<\dfrac{367}{1000}<\mathrm{e}^{-1}$.
 
-- **Sur $[0\,;1]$**, la fonction $f$ est continue (car dérivable) et strictement croissante. De plus $f(0)=0$ et $f(1)=\mathrm{e}^{-1}$, et $\frac{367}{1000}$ est strictement compris entre ces deux valeurs. D'après le corollaire du théorème des valeurs intermédiaires, l'équation admet une unique solution $\alpha$ dans $[0\,;1]$.
-- **Sur $[1\,;+\infty[$**, la fonction $f$ est continue et strictement décroissante. De plus $f(1)=\mathrm{e}^{-1}$ et $\lim_{x\to+\infty}f(x)=0$, et $\frac{367}{1000}$ est strictement compris entre ces deux valeurs. Le même corollaire donne une unique solution $\beta$ dans $[1\,;+\infty[$.
+- **Sur $[0\,;1]$**, la fonction $f$ est continue (car dérivable) et strictement croissante. De plus $f(0)=0$ et $f(1)=\mathrm{e}^{-1}$, et $\frac{367}{1000}$ est strictement compris entre ces deux valeurs.
+
+  D'après le corollaire du théorème des valeurs intermédiaires, l'équation admet une unique solution $\alpha$ dans $[0\,;1]$.
+
+- **Sur $[1\,;+\infty[$**, la fonction $f$ est continue et strictement décroissante. De plus $f(1)=\mathrm{e}^{-1}$ et $\lim_{x\to+\infty}f(x)=0$, et $\frac{367}{1000}$ est strictement compris entre ces deux valeurs.
+
+  Le même corollaire donne une unique solution $\beta$ dans $[1\,;+\infty[$.
 
 Le réel 1 n'est pas solution, car $f(1)\neq\frac{367}{1000}$. Les solutions $\alpha$ et $\beta$ sont donc distinctes.
 
@@ -364,7 +379,7 @@ def terme(n):
     return(u)
 ```
 
-La variable `u` est initialisée à $u_0=0$. À chaque passage dans la boucle, elle est remplacée par le terme suivant de la suite. Après les $n$ passages, elle contient $u_n$.
+La variable `u` est initialisée à $u_0=0$. À chaque passage dans la boucle, elle est remplacée par le terme suivant de la suite. Après les $n$ passages, elle contient $u_n$ aux erreurs d'arrondi près, car `/` effectue une division en virgule flottante.
 
 ### Q3
 
@@ -416,7 +431,9 @@ On obtient $-2<u_{n+2}\leqslant u_{n+1}$ : la propriété $P(n+1)$ est vraie.
 
 #### Solution
 
-D'après la question 4, $u_{n+1}\leqslant u_n$ pour tout entier naturel $n$ : la suite $(u_n)$ est décroissante. De plus $u_0=0>-2$. Pour $n\geqslant 1$, la question 4 au rang $n-1$ donne $u_n>-2$. La suite est donc minorée par $-2$.
+D'après la question 4, $u_{n+1}\leqslant u_n$ pour tout entier naturel $n$ : la suite $(u_n)$ est décroissante.
+
+De plus $u_0=0>-2$. Pour $n\geqslant 1$, la question 4 au rang $n-1$ donne $u_n>-2$. La suite est donc minorée par $-2$.
 
 **Décroissante et minorée, la suite $(u_n)$ est convergente** (théorème de convergence monotone).
 
@@ -551,18 +568,16 @@ $$
 
 ## Bilan
 
-| Question | Résultat |
-|---|---|
-| Ex. 1, Q1 | C, F et K ne sont pas alignés : ils définissent un plan |
-| Ex. 1, Q2 | $\mathcal{A}_{FGC}=\frac{1}{2}$ et $V=\frac{1}{12}$ |
-| Ex. 1, Q3–Q4 | plan (CFK) : $x+2y+z-3=0$ ; Δ passe par G et est dirigée par $\vec{n}$ |
-| Ex. 1, Q5 | $L\left(\frac{5}{6}\,;\frac{2}{3}\,;\frac{5}{6}\right)$ et $LG=\frac{\sqrt{6}}{6}$ |
-| Ex. 1, Q6 | $\mathcal{A}_{CFK}=\frac{\sqrt{6}}{4}$ |
-| Ex. 2, Q1–Q3 | asymptote $y=0$ en $+\infty$ ; maximum $\mathrm{e}^{-1}$ atteint en 1 |
-| Ex. 2, Q4 | deux solutions, $\alpha\approx 0{,}93$ et $\beta\approx 1{,}07$ |
-| Ex. 2, Q5 | concave sur $[0\,;2]$, convexe sur $[2\,;+\infty[$, inflexion en 2 |
-| Ex. 2, Q6 | $g(a)=a^2\mathrm{e}^{-a}$, maximum $4\mathrm{e}^{-2}$ pour $a=2$ |
-| Ex. 3, Q1–Q3 | $u_1=-\frac{4}{3}$, $u_2=-\frac{8}{5}$ et $f'(x)=\frac{1}{(x+3)^2}$ |
-| Ex. 3, Q4–Q5 | suite décroissante, minorée par $-2$, donc convergente |
-| Ex. 3, Q6 | $v_n=n+0{,}5$, $u_n=\frac{1}{n+0{,}5}-2$ et limite $-2$ |
-| Ex. 4 | 1 b ; 2 c ; 3 d ; 4 b ; 5 d |
+- **Ex. 1, Q1** · C, F et K ne sont pas alignés : ils définissent un plan
+- **Ex. 1, Q2** · $\mathcal{A}_{FGC}=\frac{1}{2}$ et $V=\frac{1}{12}$
+- **Ex. 1, Q3–Q4** · plan (CFK) : $x+2y+z-3=0$ ; Δ passe par G et est dirigée par $\vec{n}$
+- **Ex. 1, Q5** · $L\left(\frac{5}{6}\,;\frac{2}{3}\,;\frac{5}{6}\right)$ et $LG=\frac{\sqrt{6}}{6}$
+- **Ex. 1, Q6** · $\mathcal{A}_{CFK}=\frac{\sqrt{6}}{4}$
+- **Ex. 2, Q1–Q3** · asymptote $y=0$ en $+\infty$ ; maximum $\mathrm{e}^{-1}$ atteint en 1
+- **Ex. 2, Q4** · deux solutions, $\alpha\approx 0{,}93$ et $\beta\approx 1{,}07$
+- **Ex. 2, Q5** · concave sur $[0\,;2]$, convexe sur $[2\,;+\infty[$, inflexion en 2
+- **Ex. 2, Q6** · $g(a)=a^2\mathrm{e}^{-a}$, maximum $4\mathrm{e}^{-2}$ pour $a=2$
+- **Ex. 3, Q1–Q3** · $u_1=-\frac{4}{3}$, $u_2=-\frac{8}{5}$ et $f'(x)=\frac{1}{(x+3)^2}$
+- **Ex. 3, Q4–Q5** · suite décroissante, minorée par $-2$, donc convergente
+- **Ex. 3, Q6** · $v_n=n+0{,}5$, $u_n=\frac{1}{n+0{,}5}-2$ et limite $-2$
+- **Ex. 4** · 1 b ; 2 c ; 3 d ; 4 b ; 5 d
