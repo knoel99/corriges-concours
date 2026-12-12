@@ -1,0 +1,704 @@
+# X-ENS PC — Physique B 2021 · Corrigé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.2 Sol Ultra standard
+
+## Présentation du sujet
+
+« Mécanique de la cellule » est une épreuve de quatre heures sans calculatrice. Ses 48 questions portent sur les échelles de l'écoulement cytoplasmique (I), la diffusion et le suivi d'une bille (II), les déformations élastiques et l'indentation par microscopie à force atomique (III), puis la réponse visco-élastique (IV). Les parties III et IV sont indépendantes des deux premières.
+
+## Partie I — Questions préliminaires et ordres de grandeur
+
+### Q1
+
+#### Solution
+
+Sur une distance caractéristique $L$, le terme convectif est d'ordre $\rho_c u^2/L$ et le terme visqueux d'ordre $\eta_c u/L^2$, avec $\eta_c=\rho_c\nu_c$ en $\mathrm{Pa\,s}$. Leur rapport vaut
+
+$$\boxed{\mathrm{Re}=\frac{uL}{\nu_c}}$$
+
+Les données en unités SI sont $u=10^{-7}\,\mathrm{m\,s^{-1}}$, $L=10^{-5}\,\mathrm m$ et $\nu_c=10^{-3}\,\mathrm{m^2\,s^{-1}}$. On trouve $\mathrm{Re}\sim 10^{-9}$. **La convection est négligeable devant la viscosité.**
+
+### Q2
+
+#### Solution
+
+L'égalité des ordres de grandeur s'écrit
+
+$$\frac{\rho_c u}{\tau_{\mathrm{inertie}}}\sim\frac{\eta_c u}{L^2}$$
+
+On en tire
+
+$$\boxed{\tau_{\mathrm{inertie}}=\frac{\rho_c L^2}{\eta_c}}$$
+
+L'application numérique donne
+
+$$\boxed{\tau_{\mathrm{inertie}}\sim10^{-7}\,\mathrm s}$$
+
+Pour des variations sur une durée expérimentale $T_{\mathrm{exp}}$ supérieure à la milliseconde, à l'échelle spatiale $L$, le rapport de l'inertie locale à la viscosité est d'ordre $\tau_{\mathrm{inertie}}/T_{\mathrm{exp}}\lesssim 10^{-4}$. **L'inertie locale est donc négligeable à l'échelle de la mesure.** La conservation des deux termes demandée dans le sujet se justifie pour la dynamique du transitoire rapide, sur une durée comparable à $\tau_{\mathrm{inertie}}$.
+
+### Q3
+
+#### Solution
+
+Pour décrire le transitoire, on conserve l'accélération locale et la viscosité. Les forces de volume extérieures et le gradient de pression sont écartés conformément aux hypothèses. L'équation de Navier–Stokes se réduit à
+
+$$\boxed{\frac{\partial\vec v}{\partial t}=\nu_c\Delta\vec v}$$
+
+C'est l'**équation de diffusion de la quantité de mouvement** de densité $\rho_c\vec v$. La viscosité cinématique $\nu_c$ est son coefficient de diffusion. À l'échelle lente de la question précédente, le bilan devient $\Delta\vec v\simeq0$ dans ce modèle, avec les conditions aux limites appropriées.
+
+## Partie II — Suivi de particule unique et viscosité du cytoplasme
+
+**II.A — Approche microscopique de la diffusion dans un gaz**
+
+### Q4
+
+#### Solution
+
+Dans le modèle à vitesse caractéristique constante $v$, la distance moyenne parcourue entre deux chocs vaut
+
+$$\boxed{\ell=v\tau_{\mathrm{col}}}$$
+
+La particule balaie un tube de volume $\sigma_{\mathrm{eff}}\ell$. Il contient en moyenne $n\sigma_{\mathrm{eff}}\ell$ centres de particules, soit un nombre d'ordre un puisqu'un choc termine le parcours. Avec le facteur numérique donné par le sujet,
+
+$$\boxed{\ell=\frac{1}{\sqrt{2}\,n\sigma_{\mathrm{eff}}}}$$
+
+### Q5
+
+#### Solution
+
+Pendant $\mathrm dt$, seules les particules situées dans une lame d'épaisseur $v\,\mathrm dt$ juste en amont de chaque face peuvent la franchir vers $+x$. D'où
+
+$$\mathrm dN_e=Sv\,n(x-\ell)\,\mathrm dt$$
+
+$$\mathrm dN_s=Sv\,n(x+\ell)\,\mathrm dt$$
+
+On divise le bilan $\mathrm dN_e-\mathrm dN_s$ par $S\,\mathrm dt$.
+
+$$\Phi_{N,+x}=v\bigl[n(x-\ell)-n(x+\ell)\bigr]$$
+
+Les deux développements au premier ordre en $\ell$ donnent
+
+$$\boxed{\Phi_{N,+x}\simeq -2v\ell\frac{\mathrm dn}{\mathrm dx}}$$
+
+### Q6
+
+#### Solution
+
+La loi de Fick s'écrit $\Phi_{N,x}=-D\,\mathrm dn/\mathrm dx$. La prise en compte des directions de mouvement multiplie par $1/6$ le flux calculé à la question précédente, selon le modèle donné. Par identification,
+
+$$\boxed{D=\frac{v\ell}{3}}$$
+
+### Q7
+
+#### Solution
+
+On utilise $\ell=v\tau_{\mathrm{col}}$ dans l'approximation à vitesse unique de ce modèle. L'équipartition pour trois composantes de vitesse donne $mv^2=3k_BT$. Ainsi,
+
+$$\boxed{D=\frac{k_BT}{m}\tau_{\mathrm{col}}}$$
+
+**II.B — Mouvement brownien et modèle de marche au hasard**
+
+### Q8
+
+#### Solution
+
+La relation de Chasles donne $\overrightarrow{AP_{i+1}}=\overrightarrow{AP_i}+\vec d_i$. En prenant le carré de la norme,
+
+$$\boxed{AP_{i+1}^{2}=AP_i^{2}+d_i^{2}+2\vec d_i\cdot\overrightarrow{AP_i}}$$
+
+### Q9
+
+#### Solution
+
+À $P_i$ fixé, l'isotropie du nouveau pas rend les orientations opposées équiprobables. On a donc $\langle\cos\theta_i\rangle=0$ lorsque l'angle est défini. Par l'indépendance supposée de l'angle et des normes, la moyenne de $\lVert\vec d_i\rVert\,AP_i\cos\theta_i$ est nulle. Le terme croisé s'annule aussi lorsque $P_i=A$. D'après la convention du sujet, le carré de chaque composante du pas a pour moyenne $\ell^2$. La somme des trois contributions donne
+
+$$\langle d_i^2\rangle=3\ell^2$$
+
+Il vient
+
+$$\boxed{\langle AP_{i+1}^{2}\rangle=\langle AP_i^{2}\rangle+3\ell^2}$$
+
+### Q10
+
+#### Solution
+
+La moyenne porte sur les marches partant de $P_0=A$, avec un point d'arrivée aléatoire. On ajoute $3\ell^2$ à chacun des $N$ pas à partir du carré initial nul. Avec $\vec\delta=\overrightarrow{AP_N}$,
+
+$$\boxed{\langle\lVert\vec\delta\rVert^2\rangle=3N\ell^2}$$
+
+### Q11
+
+#### Solution
+
+La moyenne de la somme des durées des $N$ pas vaut
+
+$$t=N\tau_{\mathrm{col}}$$
+
+La substitution donne
+
+$$\boxed{\langle\lVert\vec\delta\rVert^2\rangle=\frac{3\ell^2}{\tau_{\mathrm{col}}}\,t}$$
+
+### Q12
+
+#### Solution
+
+L'identification à $6Dt$ conduit à
+
+$$\boxed{D=\frac{\ell^2}{2\tau_{\mathrm{col}}}}$$
+
+Dans le gaz, en éliminant $v$ entre Q4 et Q6, on obtient
+
+$$D_{\mathrm{gaz}}=\frac{\ell^2}{3\tau_{\mathrm{col}}}$$
+
+Les deux expressions ont la même dépendance en longueur et en temps de collision, avec des facteurs $1/2$ et $1/3$ dans les conventions de l'énoncé. La longueur de Q9 est une valeur quadratique moyenne pour une **projection** du pas. Celle de Q4 caractérise le parcours **entier** entre deux chocs. En notant $s_{\mathrm{rms}}=\sqrt{\langle d_i^2\rangle}$ la longueur quadratique moyenne du pas entier en II.B, on a
+
+$$D=\frac{s_{\mathrm{rms}}^2}{6\tau_{\mathrm{col}}}$$
+
+Les facteurs numériques mobilisent donc aussi des conventions différentes sur la longueur.
+
+**II.C — Particule brownienne mésoscopique et modèle de Langevin**
+
+### Q13
+
+#### Solution
+
+Le terme cinétique $m\dot x^2/2$ contribue pour $k_BT/2$ en moyenne à l'équilibre thermique. D'où
+
+$$\boxed{\langle\dot x^{2}\rangle=\frac{k_BT}{m}}$$
+
+### Q14
+
+#### Solution
+
+En posant $\gamma=6\pi\eta r_p$, la projection du principe fondamental de la dynamique donne
+
+$$m\ddot x=-\gamma\dot x+f_x$$
+
+On multiplie par $x$ et on moyenne. L'indépendance supposée et le fait que $f_x$ est de moyenne nulle donnent $\langle xf_x\rangle=0$. Pour $Y=\langle x\dot x\rangle$, la dérivée du produit donne $\dot Y=\langle\dot x^2\rangle+\langle x\ddot x\rangle$. En injectant Q13, on obtient
+
+$$\boxed{m\dot Y+\gamma Y=k_BT}$$
+
+### Q15
+
+#### Solution
+
+L'équation du premier ordre a pour temps caractéristique
+
+$$\boxed{\tau=\frac{m}{6\pi\eta r_p}}$$
+
+Sa solution est
+
+$$Y(t)=\frac{k_BT}{\gamma}+\left(Y(0)-\frac{k_BT}{\gamma}\right)e^{-t/\tau}$$
+
+Pour $t\gg\tau$, l'exponentielle est négligeable et
+
+$$\boxed{\langle x\dot x\rangle_{\mathrm{perm}}=\frac{k_BT}{6\pi\eta r_p}}$$
+
+### Q16
+
+#### Solution
+
+Comme $\langle x^2(0)\rangle=0$, la coordonnée initiale est nulle pour presque toutes les réalisations et $Y(0)=0$. En posant $D=k_BT/\gamma$, on intègre $\mathrm d\langle x^2\rangle/\mathrm dt=2Y(t)$ depuis l'instant initial.
+
+$$\langle x^2(t)\rangle=2D\left[t-\tau\left(1-e^{-t/\tau}\right)\right]$$
+
+Pour $t\gg\tau$, le terme linéaire domine, d'où
+
+$$\boxed{\langle x^2(t)\rangle\sim 2Dt}$$
+
+Le coefficient est donné par la relation d'Einstein,
+
+$$\boxed{D=\frac{k_BT}{6\pi\eta r_p}}$$
+
+**II.D — Rhéologie passive du cytoplasme cellulaire par suivi de particule unique**
+
+### Q17
+
+#### Solution
+
+Pour une diffusion isotrope, chacune des deux coordonnées observées, mesurée depuis la position initiale, contribue pour $2Dt$. On a donc
+
+$$\boxed{\delta^2(t)=4Dt}$$
+
+```text
+δ²
+↑          /
+│        /
+│      /
+│    /
+│  /
+O────────────→ t
+```
+
+Le déplacement quadratique moyen est une droite issue de l'origine. Si $p$ est la pente mesurée, $D=p/4$. La relation d'Einstein donne
+
+$$\boxed{\eta_c=\frac{2k_BT}{3\pi R_b p}}$$
+
+### Q18
+
+#### Solution
+
+Le temps entre images est $\Delta t_{\min}=(1/6)\,\mathrm s$. L'unité indiquée, le pixel, correspond à une longueur, la racine du déplacement quadratique moyen $s=\sqrt{\delta^2(\Delta t_{\min})}$. On convertit $s$ avant de l'élever au carré.
+
+$$s=(0{,}2\,\mathrm{pixel})(0{,}05\,\mu\mathrm m\,\mathrm{pixel}^{-1})$$
+
+$$D=\frac{s^2}{4\Delta t_{\min}}$$
+
+$$\boxed{D\simeq 1{,}5\times10^{-16}\,\mathrm{m^2\,s^{-1}}}$$
+
+$$\eta_c=\frac{k_BT}{6\pi R_b D}$$
+
+$$\boxed{\eta_c\simeq 1{,}5\,\mathrm{Pa\,s}}$$
+
+Si la donnée visait le déplacement quadratique moyen $\delta^2$ lui-même, son unité devait être le pixel carré. Dans cette lecture,
+
+$$\delta^2(\Delta t_{\min})=(0{,}2\,\mathrm{pixel}^2)(0{,}05\,\mu\mathrm m\,\mathrm{pixel}^{-1})^2$$
+
+$$\boxed{D\simeq 7{,}5\times10^{-16}\,\mathrm{m^2\,s^{-1}}}$$
+
+$$\boxed{\eta_c\simeq 0{,}31\,\mathrm{Pa\,s}}$$
+
+### Q19
+
+#### Solution
+
+La trajectoire présente des écarts aléatoires autour d'une progression dans le sens de la dérive.
+
+```text
+               •──╮        • arrivée
+        •────╮╱   ╰──•────╯
+départ •╯    ╰──•
+          sens de la dérive →
+```
+
+On écrit le déplacement dans le plan comme la somme d'un déplacement diffusif centré et du déplacement $\overline{\vec v}_{\mathrm{mot}}t$, où la vitesse est projetée dans le plan d'observation. Le produit croisé s'annule en moyenne. Avec $\bar v_{\mathrm{mot}}$ la norme de cette projection,
+
+$$\boxed{\delta^2(t)=4Dt+\bar v_{\mathrm{mot}}^2t^2}$$
+
+La diffusion domine pour $t\ll t_c$, où $t_c=4D/\bar v_{\mathrm{mot}}^2$. Pour $t\gg t_c$, le terme de dérive domine. En coordonnées logarithmiques, la pente passe de **1 à 2**.
+
+```text
+log δ²
+↑                           ╱  pente 2
+│                         ╱
+│                       ╱
+│                    ╱
+│               ╱──╯
+│        ╱─────╯  pente 1
+│ ╱─────╯
+└──────────────────────────────→ log t
+                    log t_c
+```
+
+### Q20
+
+#### Solution
+
+La bille explore une région bornée par la cage. Le schéma montre une trajectoire projetée.
+
+```text
+       ╭────────────╮
+       │    •──╮    │
+       │ •─╯   ╰─•  │
+       │ ╰──•╮  ╱   │
+       │     ╰─•    │
+       ╰────────────╯
+        bord de cage
+```
+
+Le temps caractéristique du modèle est $t_c=R_{\mathrm{cage}}^2/(4D)$. Aux temps courts, le développement de $1-e^{-t/t_c}$ au premier ordre donne
+
+$$\delta^2(t)\sim4\alpha Dt$$
+
+La croissance linéaire est diffusive. Pour retrouver le coefficient $D$ de la diffusion libre avec l'exponentielle proposée, il faut **$\alpha=1$**. Aux temps longs, le modèle sature à l'échelle du rayon de la cage au carré, comme attendu pour une exploration dans une région bornée.
+
+$$\lim_{t\to\infty}\delta^2(t)=\alpha R_{\mathrm{cage}}^2$$
+
+En coordonnées logarithmiques, la pente passe de **1 à 0**.
+
+```text
+log δ²
+↑               ╭──────── plateau
+│             ╱
+│           ╱
+│         ╱  pente 1
+└───────────────────────→ log t
+             log t_c
+```
+
+## Partie III — Expériences d’indentation et d’élasticité de la cellule
+
+**III.A — Déformations d’un solide élastique**
+
+**III.A.a — Étirement longitudinal**
+
+### Q21
+
+#### Solution
+
+On note $V_0=\pi r_0^2L_0$. Le volume après traction est $\pi(r_0+\Delta r)^2(L_0+\Delta L)$. Au premier ordre,
+
+$$\frac{\Delta V}{V_0}\simeq 2\frac{\Delta r}{r_0}+\frac{\Delta L}{L_0}$$
+
+La conservation du volume donne
+
+$$\frac{\Delta r}{r_0}\simeq -\frac12\frac{\Delta L}{L_0}$$
+
+Ainsi **le coefficient de Poisson vaut $\nu=1/2$** à la limite incompressible.
+
+### Q22
+
+#### Solution
+
+Dans $\sigma=E\varepsilon_{\parallel}$, la déformation est sans dimension et la contrainte est une force par unité de surface. Le module de Young a donc la dimension d'une pression.
+
+$$\boxed{[E]=\mathsf M\mathsf L^{-1}\mathsf T^{-2}}$$
+
+Son unité SI est le **pascal**.
+
+### Q23
+
+#### Solution
+
+Au premier ordre, Q21 donne $\Delta V/V_0\simeq 2\varepsilon_\perp+\varepsilon_\parallel$. Comme $\varepsilon_\perp=-\nu\varepsilon_\parallel$ et $\varepsilon_\parallel=\sigma/E$,
+
+$$\boxed{\frac{\Delta V}{V_0}\simeq\frac{1-2\nu}{E}\,\sigma}$$
+
+**III.A.b — Contrainte de cisaillement**
+
+### Q24
+
+#### Solution
+
+La contrainte tangentielle vaut $F/S$ et la déformation vaut $\tan\theta$. La loi de Hooke donne $G=F/(S\tan\theta)$. Pour $|\theta|\ll1$ en radians,
+
+$$\boxed{G\simeq\frac{F}{S\theta}}$$
+
+### Q25
+
+#### Solution
+
+À la distance $r$ de l'axe, la rotation du plan supérieur donne au premier ordre un déplacement orthoradial algébrique $r\varphi$. Le plan inférieur étant fixe, on rapporte ce déplacement à la hauteur $L$.
+
+$$\boxed{\varepsilon(r)=\frac{r}{L}\varphi}$$
+
+### Q26
+
+#### Solution
+
+La contrainte tangentielle signée vaut $G\varepsilon(r)$. La composante de la force appliquée selon le vecteur orthoradial direct $\vec e_\theta$ est cette contrainte multipliée par $\mathrm dS$.
+
+$$\mathrm d\vec F=G\frac{r\varphi}{L}\,\mathrm dS\,\vec e_\theta$$
+
+Sa norme vaut donc
+
+$$\boxed{\mathrm dF=G\frac{r|\varphi|}{L}\,\mathrm dS}$$
+
+### Q27
+
+#### Solution
+
+Au point $O$ du plan supérieur, le bras de levier est $r\vec e_r$. Le produit vectoriel avec la force de Q26 est porté par $\vec e_z$. On somme sur les anneaux de surface $2\pi r\,\mathrm dr$.
+
+$$\vec M=\frac{2\pi G\varphi}{L}\left(\int_0^R r^3\,\mathrm dr\right)\vec e_z$$
+
+Le moment appliqué pour maintenir la torsion et la constante de torsion vérifient
+
+$$\boxed{\vec M=C\varphi\vec e_z}$$
+
+$$\boxed{C=\frac{\pi GR^4}{2L}}$$
+
+Le couple de rappel exercé par le fil sur le dispositif a le signe opposé.
+
+**III.B — Indentation par pointe AFM (Atomic Force Microscope)**
+
+### Q28
+
+#### Solution
+
+L'axe vertical est orienté vers le bas et les positions sont comptées depuis le contact initial. Le piézoélectrique donne $z$. La photodiode détecte le déplacement du spot laser réfléchi, ce qui donne après étalonnage la position de la pointe ou, de façon équivalente, la déflexion $\zeta=z-\delta$. À l'équilibre mécanique de la pointe, la cellule reçoit une force vers le bas de norme
+
+$$\boxed{F=k_{\mathrm{AFM}}(z-\delta)}$$
+
+### Q29
+
+#### Solution
+
+À indentation positive donnée, la courbe 2 demande la force la plus faible. **La cellule 2 est la plus déformable.** D'après la loi d'indentation,
+
+$$E^*=\frac{F(\delta)}{C\delta^2}$$
+
+Sur la figure 10, à la graduation marquée $1\,\mu\mathrm m$, on lit environ $0{,}9\,\mathrm{nN}$ pour la courbe 1 et $0{,}4\,\mathrm{nN}$ pour la courbe 2. Avec $C=0{,}5$,
+
+$$\boxed{E_1^*\simeq1{,}8\,\mathrm{kPa}}$$
+
+$$\boxed{E_2^*\simeq0{,}8\,\mathrm{kPa}}$$
+
+### Q30
+
+#### Solution
+
+Sur la figure 10, la branche de retrait passe sous celle d'approche. Le déplacement lent du levier permet de négliger l'inertie. Une contribution de type $b\dot\delta$, avec $b>0$, peut augmenter la force requise à l'enfoncement et la diminuer au retrait. La force légèrement négative au retrait près du contact est aussi compatible avec une adhésion de la pointe à la cellule avant décollement. **L'aire de la boucle mesure le travail net sur le cycle.** Une série de cycles à différentes vitesses permettrait de tester la part de la dissipation due à la viscosité.
+
+**III.C — Oscillations de la pointe AFM et réponse harmonique**
+
+### Q31
+
+#### Solution
+
+On développe $CE^*\delta^2$ autour de $\delta_0$ et on garde le terme du premier ordre en $\delta-\delta_0$, petit devant $\delta_0$.
+
+$$\boxed{F(\delta)-F_0\simeq 2CE^*\delta_0(\delta-\delta_0)}$$
+
+### Q32
+
+#### Solution
+
+En substituant $E=2(1+\nu)G$ dans la définition du module effectif, on obtient
+
+$$E^*=\frac{2G}{1-\nu}$$
+
+L'identification avec la raideur linéarisée de Q31 donne
+
+$$\boxed{G=\frac{1-\nu}{4C\delta_0}\frac{F-F_0}{\delta-\delta_0}}$$
+
+Le quotient représente la pente autour du point de fonctionnement.
+
+### Q33
+
+#### Solution
+
+À pulsation fixée, la dérivation multiplie l'amplitude complexe par $i\omega$. Le retour aux signaux réels fournit
+
+$$F(t)-F_0=\operatorname{Re}(Z)\bigl(\delta(t)-\delta_0\bigr)+\frac{\operatorname{Im}(Z)}{\omega}\dot\delta(t)$$
+
+Le facteur reliant $Z$ à $G$ est réel positif. **$G'$ décrit la réponse élastique en phase avec l'indentation, et $G''$ la réponse dissipative en quadrature**, en phase avec la vitesse pour un milieu passif. L'avance de phase de la force sur l'indentation est $\varphi=\varphi_F-\varphi_\delta$.
+
+$$\boxed{\varphi=\arg G(\omega)}$$
+
+Pour $G'>0$ et $G''\geq0$,
+
+$$\boxed{\tan\varphi=\frac{G''}{G'}}$$
+
+À $\varphi=0$, la force est proportionnelle à l'indentation et la réponse est purement élastique. À $\varphi=\pi/2$, elle est proportionnelle à la vitesse d'indentation et la réponse est purement dissipative.
+
+### Q34
+
+#### Solution
+
+On pose $x=\delta-\delta_0$ et $y=F-F_0$, puis on choisit l'origine des temps de sorte que $x(t)=\delta_1\cos(\omega t)$. En éliminant le temps de la relation de Q33, on obtient une expression pour les deux branches.
+
+$$\boxed{y=\operatorname{Re}(Z)x\ \pm\ \operatorname{Im}(Z)\sqrt{\delta_1^2-x^2}}$$
+
+Le tracé est une ellipse lorsque $\sin\varphi\ne 0$ et se réduit à un segment lorsque $\sin\varphi=0$. La droite des milieux des deux branches a pour pente $\operatorname{Re}(Z)$. Le demi-écart vertical à $x=0$ vaut $\delta_1|\operatorname{Im}(Z)|$. Il faut donc le diviser par l'amplitude horizontale $\delta_1$ pour comparer les pertes.
+
+Sur la figure 11, de $0{,}1$ à $100\,\mathrm{Hz}$, **le demi-grand axe se redresse et l'écart vertical au centre augmente**, tandis que l'amplitude horizontale diminue. La pente de la corde reliant les extrêmes horizontaux augmente également. Ces lectures indiquent une hausse de $\operatorname{Re}(Z)$ et de $|\operatorname{Im}(Z)|$. La direction du grand axe dépend du déphasage, du rapport des amplitudes et des échelles du tracé. La demi-amplitude horizontale $\delta_1$ se lit directement et varie d'une ellipse à l'autre, avec des valeurs inférieures aux $50\,\mathrm{nm}$ annoncés pour l'oscillation de la pointe.
+
+## Partie IV — Modèles visco-élastiques du cytoplasme cellulaire
+
+**IV.A — Cas élémentaires : solide de Hooke et fluide newtonien**
+
+### Q35
+
+#### Solution
+
+La loi de Hooke donne, pour $t>0$,
+
+$$\boxed{\varepsilon(t)=\frac{\sigma_0}{E}}$$
+
+Pour un matériau initialement au repos sans déformation, la déformation saute à cette valeur dès l'application de l'échelon.
+
+### Q36
+
+#### Solution
+
+La loi newtonienne fixe le taux de déformation à $\dot\varepsilon=\sigma_0/\eta$. L'intégration avec déformation initiale nulle donne, pour $t>0$,
+
+$$\boxed{\varepsilon(t)=\frac{\sigma_0}{\eta}t}$$
+
+**IV.B — Cas harmonique et aspects énergétiques**
+
+### Q37
+
+#### Solution
+
+Le solide de Hooke obéit à $\sigma=E\varepsilon$. Dans le fluide newtonien, la dérivation de la déformation harmonique donne $\sigma=i\eta\omega\varepsilon$. Pour $\omega>0$, on en déduit
+
+| Matériau | $G$ | $G'$ | $G''$ | $G_0$ | $\varphi$ |
+| --- | --- | --- | --- | --- | --- |
+| Solide de Hooke | $E$ | $E$ | $0$ | $E$ | $0$ |
+| Fluide newtonien | $i\eta\omega$ | $0$ | $\eta\omega$ | $\eta\omega$ | $\pi/2$ |
+
+### Q38
+
+#### Solution
+
+Pour un volume $SL$, le travail fourni est la force $\sigma S$ multipliée par le déplacement conjugué $L\,\mathrm d\varepsilon$. En divisant par le volume,
+
+$$\boxed{\delta w=\sigma\,\mathrm d\varepsilon}$$
+
+Il s'exprime en $\mathrm{J\,m^{-3}}$.
+
+### Q39
+
+#### Solution
+
+La déformation vérifie $\mathrm d\varepsilon=-\omega\varepsilon_0\sin(\omega t)\,\mathrm dt$. Le développement du cosinus de la somme dans la contrainte décompose le travail en deux termes.
+
+$$\delta w=\delta w_1+\delta w_2$$
+
+$$\boxed{\delta w_1=-\omega\sigma_0\varepsilon_0\cos\varphi\cos(\omega t)\sin(\omega t)\,\mathrm dt}$$
+
+$$\boxed{\delta w_2=\omega\sigma_0\varepsilon_0\sin\varphi\sin^2(\omega t)\,\mathrm dt}$$
+
+### Q40
+
+#### Solution
+
+Sur une période, la moyenne de $\cos(\omega t)\sin(\omega t)$ est nulle et celle de $\sin^2(\omega t)$ vaut $1/2$. Comme $T=2\pi/\omega$,
+
+$$\boxed{w_T=\pi\sigma_0\varepsilon_0\sin\varphi}$$
+
+Le solide de Hooke donne $w_T=0$. Le fluide newtonien donne
+
+$$\boxed{w_{T,\mathrm{Newton}}=\pi\eta\omega\varepsilon_0^2}$$
+
+En régime périodique, la contribution élastique est intégralement restituée sur le cycle. **Le travail net mesure l'énergie volumique dissipée par cycle.**
+
+$$w_T=\pi G''\varepsilon_0^2$$
+
+### Q41
+
+#### Solution
+
+Sur $[0,T/4]$, l'intégrale de $\cos(\omega t)\sin(\omega t)$ vaut $1/(2\omega)$. Ainsi,
+
+$$\boxed{w_{1,T/4}=-\frac12\sigma_0\varepsilon_0\cos\varphi}$$
+
+Pour le solide de Hooke, $w_{1,T/4}=-E\varepsilon_0^2/2$. Pour le fluide newtonien, $w_{1,T/4}=0$. Sur ce premier quart de période, la déformation décroît de $\varepsilon_0$ à zéro. Le travail de la composante en phase est le travail de décharge élastique. Son opposé vaut l'énergie volumique maximale stockée pendant le cycle, $G'\varepsilon_0^2/2$.
+
+$$\boxed{U_{\max}=-w_{1,T/4}}$$
+
+### Q42
+
+#### Solution
+
+En prenant le rapport des expressions précédentes pour une réponse avec stockage élastique,
+
+$$\boxed{\tan\varphi=-\frac{w_T}{2\pi w_{1,T/4}}}$$
+
+Le facteur de perte compare l'énergie dissipée par cycle à $2\pi$ fois l'énergie élastique maximale stockée.
+
+$$\tan\varphi=\frac{w_T}{2\pi U_{\max}}$$
+
+On retrouve $\tan\varphi=G''/G'$ lorsque $G'>0$. Ce rapport est nul pour le solide de Hooke. Dans la limite du fluide newtonien, le stockage s'annule et $\varphi$ tend vers $\pi/2$.
+
+**IV.C — Modèles de Kelvin-Voigt d’un fluide visco-élastique**
+
+### Q43
+
+#### Solution
+
+Les deux branches sont montées en parallèle entre les mêmes extrémités, d'où une déformation commune. Leurs contributions à la force totale s'additionnent.
+
+$$\varepsilon_{\mathrm{KV}}=\varepsilon_{\mathrm{el}}$$
+
+$$\varepsilon_{\mathrm{KV}}=\varepsilon_{\mathrm{visc}}$$
+
+$$\boxed{\sigma_{\mathrm{KV}}=\sigma_{\mathrm{el}}+\sigma_{\mathrm{visc}}}$$
+
+### Q44
+
+#### Solution
+
+On remplace les contraintes des branches par les lois de Hooke et de Newton dans la relation de Q43.
+
+$$\boxed{\eta\dot\varepsilon_{\mathrm{KV}}+E\varepsilon_{\mathrm{KV}}=\sigma_{\mathrm{KV}}}$$
+
+En divisant par $E$, on obtient
+
+$$\tau\dot\varepsilon_{\mathrm{KV}}+\varepsilon_{\mathrm{KV}}=\frac{\sigma_{\mathrm{KV}}}{E}$$
+
+$$\boxed{\tau=\frac{\eta}{E}}$$
+
+Ce temps gouverne le retard de la déformation dans l'expérience de fluage.
+
+### Q45
+
+#### Solution
+
+Pour $t>0$, la solution particulière est $\sigma_0/E$ et l'écart à cette valeur décroît exponentiellement. Avec $\varepsilon_{\mathrm{KV}}(0)=0$,
+
+$$\boxed{\varepsilon_{\mathrm{KV}}(t)=\frac{\sigma_0}{E}\left(1-e^{-t/\tau}\right)}$$
+
+Pour $\sigma_0>0$, la contrainte saute à $\sigma_0$. La déformation croît continûment avec pente initiale $\sigma_0/\eta$ et tend vers $\sigma_0/E$.
+
+```text
+  σKV ↑          ┌────────── σ₀        εKV ↑  · · · · · · · σ₀/E
+      │          │                         │           ╭──────
+      │          │                         │       ╭───╯
+      │          │                         │    ╭──╯
+      │──────────┼──────────→ t            │────╯─────────────→ t
+                 0                              0
+```
+
+### Q46
+
+#### Solution
+
+On remplace la dérivée par la multiplication par $i\omega$ dans la loi différentielle.
+
+$$\sigma_{\mathrm{KV}}(\omega)=E(1+i\omega\tau)\varepsilon_{\mathrm{KV}}(\omega)$$
+
+Le quotient des grandeurs complexes et ses composantes donnent
+
+$$\boxed{G_{\mathrm{KV}}(\omega)=E(1+i\omega\tau)}$$
+
+$$\boxed{G'_{\mathrm{KV}}(\omega)=E}$$
+
+$$\boxed{G''_{\mathrm{KV}}(\omega)=E\omega\tau}$$
+
+$$\boxed{\varphi_{\mathrm{KV}}(\omega)=\arctan(\omega\tau)}$$
+
+### Q47
+
+#### Solution
+
+En axes linéaires, $G'_{\mathrm{KV}}$ est l'horizontale d'ordonnée $E$, tandis que $G''_{\mathrm{KV}}$ est une droite de pente $\eta$ issue de l'origine. Les deux tracés se coupent à
+
+$$\boxed{\omega_c=\frac{1}{\tau}}$$
+
+```text
+module ↑                       ╱ G″KV
+       │                   ╱
+     E │────────────────●────────── G′KV
+       │             ╱   ┆
+       │       ╱         ┆
+       │ ╱               ┆
+       O─────────────────┴────────→ ω
+                         ωc
+```
+
+À $\omega_c$, les deux composantes ont la même amplitude et $\varphi_{\mathrm{KV}}=\pi/4$. Aux basses fréquences, qui sondent les temps longs, la contrainte est essentiellement élastique et $\varphi_{\mathrm{KV}}\to0$. Aux hautes fréquences, qui sondent les temps courts, la contrainte est dominée par la viscosité et $\varphi_{\mathrm{KV}}\to\pi/2$, comme pour un fluide newtonien.
+
+### Q48
+
+#### Solution
+
+Le modèle à paramètres constants impose une pente en phase indépendante de la fréquence, à géométrie et indentation moyenne fixées. La figure 11 montre une augmentation de la pente de la corde joignant les deux extrêmes d'indentation. C'est cette corde qui donne $\operatorname{Re}(Z)$, indépendamment de la rotation du grand axe. Le demi-écart vertical au centre, rapporté à $\delta_1$, augmente également. Il traduit une réponse dissipative plus forte à géométrie et indentation moyenne comparables.
+
+On peut aussi tester le déphasage sans connaître le facteur géométrique ni supposer $\delta_0$ identique d'un tracé à l'autre. À une intersection avec $y=0$, on a $\omega t+\varphi=\pi/2$ modulo $\pi$, après choix de la phase de $x$. Comme $x=\delta_1\cos(\omega t)$, la valeur absolue $a$ de cette abscisse vérifie
+
+$$|\sin\varphi|=\frac{a}{\delta_1}$$
+
+La valeur absolue de la tangente s'en déduit.
+
+$$|\tan\varphi|=\frac{a}{\sqrt{\delta_1^2-a^2}}$$
+
+Sur la figure 11, $a$ est de l'ordre de $10\,\mathrm{nm}$ aux deux fréquences extrêmes. La demi-amplitude $\delta_1$ passe d'environ $30\,\mathrm{nm}$ à environ $14\,\mathrm{nm}$. La valeur absolue de la tangente est donc d'environ $0{,}35$ à $0{,}1\,\mathrm{Hz}$ et de l'ordre de $1$ à $100\,\mathrm{Hz}$. La loi $\tan\varphi_{\mathrm{KV}}=\omega\tau$ imposerait un facteur mille, alors que la lecture graphique donne un facteur de l'ordre de trois. **Le modèle de Kelvin-Voigt rend compte de la coexistence de l'élasticité et de la dissipation. Sa dépendance en fréquence avec des paramètres constants est incompatible avec ces mesures.**
+
+## Bilan
+
+La diffusion passive donne un déplacement quadratique moyen proportionnel au temps, dont la pente dans le plan donne la viscosité sous les hypothèses de Stokes et d'Einstein. Une dérive ajoute une contribution en $t^2$ et un confinement borne le déplacement quadratique moyen. En indentation, la pente et l'ouverture de la boucle oscillatoire renseignent sur le stockage élastique et la dissipation. Leur évolution avec la fréquence met en défaut le modèle de Kelvin-Voigt à paramètres constants pour les mesures présentées.
