@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de chimie, biologie et physiopathologie humaines dure 4 h. La répartition indicative est de 1 h pour la chimie (coefficient 3) et de 3 h pour la BPH (coefficient 13). Les deux parties se rédigent sur des copies séparées. La page 16 contient les documents 2 et 6 à annoter et à joindre à la copie de BPH.
@@ -47,6 +49,14 @@ H — C ═ C — C — H
 #### Solution
 
 Sur la formule de Q1, on entoure à droite le carbone, l’oxygène doublement lié à ce carbone et l’hydrogène qu’il porte. Ce motif $-\mathrm{C(=O)-H}$ est le **groupe aldéhyde**, caractérisé ici par un carbonyle en bout de chaîne.
+
+```text
+           ╭──────╮
+    H   H  │O     │
+    |   |  │║     │
+H — C ═ C —│C — H │
+           ╰──────╯
+```
 
 ### Q3
 
@@ -235,14 +245,14 @@ On place 0,36 sur l’axe vertical de l’absorbance. On rejoint la droite d’�
 
 ```text
      ↑ A
-0,72 |                        /
-     |                    /
-     |                /
-0,36 |------------●
-     |        /   :
-     |    /       :
-   0 +------------↓-----------+→ Cₘ (mg·L⁻¹)
-     0            9          18
+0,72 |                       /
+     |                   /
+     |               /
+0,36 |-----------●
+     |       /   :
+     |   /       :
+   0 +-----------↓-----------+→ Cₘ (mg·L⁻¹)
+     0           9          18
 ```
 
 $$\boxed{C_{m,\text{diluée}}\simeq9{,}0\ \mathrm{mg\,L^{-1}}}$$
@@ -545,11 +555,11 @@ La **chimiothérapie** repose sur l’administration de médicaments destinés �
 ### Q2.3.1
 
 > [!INDICATION]
-> Pour chaque injection, lis le jour de l’injection, le délai avant la hausse des anticorps et l’ordre de grandeur du maximum. Compare aussi les concentrations en fin de suivi.
+> Pour chaque injection, lis le jour de l’injection, le délai avant la hausse des anticorps et l’ordre de grandeur du maximum. Compare aussi les quantités d’anticorps 28 jours après chaque injection.
 
 #### Solution
 
-La première injection a lieu au jour 0. La quantité d’anticorps augmente après un délai de l’ordre d’une semaine, atteint environ 2 unités arbitraires vers le jour 14 puis décroît. La seconde injection a lieu au jour 28. La quantité augmente avec un délai plus court, atteint environ 9 unités arbitraires vers le jour 54 et reste élevée à la fin du suivi.
+La première injection a lieu au jour 0. La quantité d’anticorps augmente après un délai de l’ordre d’une semaine, atteint environ 2 unités arbitraires vers le jour 14 puis décroît. La seconde injection a lieu au jour 28. La quantité augmente avec un délai plus court, atteint environ 9 unités arbitraires vers le jour 54 et reste élevée à la fin du suivi. À délai égal après chaque injection, on lit moins d’une unité au jour 28 contre près de 9 au jour 56.
 
 **Le rappel déclenche une réponse secondaire plus rapide à démarrer et plus intense.** Des lymphocytes B mémoires formés après la première injection se réactivent et donnent des plasmocytes qui produisent les anticorps anti-HPV.
 
