@@ -4,232 +4,245 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve commune de français-philosophie du concours CCINP, filières MP, PC, PSI, TSI et TPC, session 2016 (lundi 25 avril, 8 h - 12 h, code FRA0001) : **4 heures**, usage de tout document et de toute machine interdit ; la présentation générale et la correction de la langue peuvent coûter jusqu'à 2 points sur 20. Deux exercices évalués indépendamment mais formant un ensemble cohérent :
+Épreuve commune de français-philosophie des Concours communs polytechniques, filières MP, PC, PSI, TSI et TPC, session 2016 (mardi 3 mai, 8 h - 12 h, code FRA0001). L’épreuve dure **4 heures**. L’usage de tout document et de toute machine est interdit. La présentation générale et la correction de la langue peuvent coûter jusqu'à 2 points sur 20. Les deux exercices portent sur le même extrait.
 
-- **Résumé de texte (10 points sur 30)** : résumer en **100 mots (± 10 %)**, soit 90 à 110 mots, l'extrait de Paul Lafargue, *Le Droit à la paresse* (1880) ; indiquer impérativement le nombre total de mots et poser **un trait vertical tous les vingt mots**. Convention de décompte du sujet : un mot est toute unité typographique signifiante séparée d'une autre par un espace ou un tiret (« c'est-à-dire » = 4 mots, « j'espère » = 2 mots, « après-midi » = 2 mots), sauf unités sans sens propre (« aujourd'hui » = 1 mot, « socio-économique » = 1 mot) ; « a-t-il » = 2 mots ; un pourcentage, une date, un sigle = 1 mot. Des points de pénalité sont retirés hors de 90-110 mots.
-- **Dissertation (20 points sur 30)** : à partir de la citation de l'extrait de Lafargue — paraphrase : le travail, tel que la société bourgeoise l'organise, appauvrit et dégrade l'homme ; il faudrait mettre la machine au service de l'homme et réclamer le « droit à la paresse » plutôt que le « droit au travail » — « Dans quelle mesure votre lecture des œuvres du programme vous permet-elle de souscrire à ce jugement de Paul Lafargue ? » Les œuvres du programme mobilisées (thème de l'année : le travail) : Hegel, *Phénoménologie de l'Esprit* (1807) ; Marx, *Manuscrits de 1844* ; Simone Weil, *Réflexions sur les causes de la liberté et de l'oppression sociale* (1934).
+- **Résumé de texte (10 points sur 30)** — Résumer en **100 mots (± 10 %)**, soit 90 à 110 mots, l’extrait de Denis de Rougemont, *La Part du diable*, IV, Paris, Gallimard, coll. « Idées », 1982, p. 166-168. Indiquer impérativement le nombre total de mots et poser **un trait vertical tous les vingt mots**. Tout dépassement de la fourchette est pénalisé.
+- **Dissertation (20 points sur 30)** — « Rien de plus rare qu’une passion véritable, car elle suppose une très grande force d’imagination créatrice » (lignes 18 et 19).
 
-**Enjeu commun des deux exercices** : le pamphlet de Lafargue dénonce le « droit au travail » de 1848 comme une imposture — le travail salarié appauvrit pendant que le capital s'enrichit et que les machines surchargent au lieu de libérer — et réclame le « droit à la paresse » : trois heures de travail par jour, et le loisir rendu au peuple pour vivre, penser, créer. Le résumé doit restituer cette argumentation en la hiérarchisant ; la dissertation doit éprouver par les œuvres du programme le jugement selon lequel le loisir est dû à l'homme et le travail réduit au strict nécessaire.
+Vous évaluerez la pertinence de ce jugement à la lumière des œuvres au programme.
 
-**Difficulté et gestion du temps** : le résumé est très court — 90 à 110 mots obligent à hiérarchiser sévèrement (trois ou quatre mouvements du texte, pas d'exemple développé). La dissertation, notée double, porte sur une forme « dans quelle mesure souscrire », qui exige une discussion nuancée et non un oui/non. Répartition indicative : 30 min de lecture attentive du texte et de repérage de la citation ; 45 à 60 min pour le résumé (construction, rédaction, décompte des mots) ; environ 2 h 15 pour la dissertation (analyse du sujet, plan, rédaction, relecture).
+Le thème est **« Le monde des passions »**. Les trois œuvres à confronter sont *La Cousine Bette* d’Honoré de Balzac, *Andromaque* de Jean Racine et la *Dissertation sur les passions* de David Hume, dans la traduction de Jean-Pierre Cléro.
 
-**Limite de la source** : l'extraction textuelle locale du sujet (`sujet.txt`) est vide (3 octets) et le PDF n'a pas pu être ouvert en lecture seule dans cette session : l'identification de l'épreuve, le texte et les œuvres sont ceux de l'épreuve publique CCINP 2016, non vérifiés localement, et la citation exacte avec ses numéros de lignes n'est pas reproduite. Voir la revue.
+**Enjeu commun des deux exercices** — Le résumé doit suivre le raisonnement qui conduit de la divinisation de l’être aimé aux dangers du don de soi. La dissertation isole une phrase de ce parcours. Il faut y examiner le lien entre la rareté de la passion et le pouvoir de l’imagination.
 
-**Le plan proposé ci-dessous est un plan possible**, non un corrigé type : toute problématique cohérente et effectivement traitée peut réussir.
+**Difficulté et gestion du temps** — Le résumé laisse peu de place aux exemples. Réserver par exemple 30 min à la lecture du texte et au repérage de la citation, 1 h au résumé et à son décompte, 2 h 15 à la dissertation et 15 min à la relecture de l’ensemble.
+
+**Le plan proposé ci-dessous est un plan possible.** D’autres plans conviennent si chaque partie contribue à évaluer le jugement de Rougemont.
 
 ## Résumé de texte
 
-**Rappel de méthode.** Le résumé suit l'ordre et le mouvement du texte, reformulé à la place de l'auteur (pas de « l'auteur dit », pas de citation entre guillemets). On pose les traits verticaux tous les vingt mots après rédaction, en comptant avec la convention du sujet : l'apostrophe coupe (« l'homme » = 2 mots, « s'enrichit » = 2 mots, « d'être » = 2 mots), le tiret coupe (« c'est-à-dire » = 4 mots), mais « aujourd'hui » = 1 mot. Les barres `|` et la mention `*(N mots)*` sont hors décompte.
+**Rappel de méthode.** Le résumé suit l'ordre et le mouvement du texte, reformulé à la place de l'auteur (pas de « l'auteur dit », pas de citation entre guillemets). On pose les traits verticaux tous les vingt mots après rédaction. Les barres `|` et la mention `*(N mots)*` sont hors décompte.
+
+**Décompte du sujet.** On compte les unités qui ont un sens propre. « J’espère » et « après-midi » valent chacun deux mots, « c’est-à-dire » en vaut quatre. « Aujourd’hui » et « socio-économique » comptent chacun pour un mot. Le *t* de « a-t-il » ne compte pas, ce qui donne deux mots. Un pourcentage, une date ou un sigle compte pour un mot.
 
 ## Analyse du dossier
 
-### Document 1 — Paul Lafargue, *Le Droit à la paresse* (1880)
+### Document 1 — Denis de Rougemont, *La Part du diable* (IV, p. 166-168)
 
 > [!INDICATION]
-> Relevez d'abord la thèse du premier mouvement : quel « droit » Lafargue récuse-t-il, et pourquoi le juge-t-il imposture ? Quels effets dénonce-t-il sur le prolétaire et sur le capital ?
+> Aux lignes 1 à 10, repérez ce qui est infini et ce qui est limité. Comment cette opposition éclaire-t-elle les couples de termes des lignes 14 à 17 ?
 
 > [!INDICATION]
-> Dans le deuxième mouvement, quel rôle Lafargue prête-t-il aux machines ? Laquelle de ses deux thèses (libération ou surcharge) le texte retient-il, et quelle revendication en découle (combien d'heures de travail par jour) ?
+> Entre les lignes 18 et 28, que compare Rougemont lorsqu’il rapproche les grands amants des mystiques ? Distinguez le nombre des personnes concernées de l’étendue de leur influence.
 
 > [!INDICATION]
-> Dans le dernier mouvement, quel exemple Lafargue convoque-t-il (les Anciens et le loisir), et quelle conclusion en tire-t-il pour l'homme (vivre, penser, créer ; la paresse comme fondation de l'humanité) ?
+> Suivez le verbe « donner » aux lignes 39 à 41. À quel moment la générosité devient-elle dangereuse ? Qu’est-ce qui a rendu ce retournement possible aux lignes 29 à 38 ?
 
 #### Solution
 
-**Thèse** : le « droit au travail » proclamé par la bourgeoisie en 1848 est une imposture — le travail salarié appauvrit et abrutit le prolétaire pendant que le capital s'enrichit — ; les machines, au lieu de libérer l'homme, servent à le surcharger ; Lafargue réclame donc le « droit à la paresse » : trois heures de travail par jour suffiraient, et le loisir rendu au peuple lui permettrait de vivre, de penser et de créer.
+**Thèse** — Le désir qui cherche l’absolu dans une personne limitée porte en lui une contradiction. L’amour peut ainsi menacer ce qu’il voudrait combler.
 
-**Mouvements du texte** :
+1. **De l’idolâtrie aux contraires (lignes 1 à 17).** L’amant prête à un être humain les qualités divines auxquelles il aspire. Plus il se heurte aux limites de cet être, plus son désir s’exaspère. Seule la mort paraît pouvoir le délivrer de cette contradiction. Voilà pourquoi l’élan vital le plus intense peut se renverser en volonté d’anéantissement.
+2. **Une expérience rare qui façonne une culture (lignes 18 à 28).** Pour diviniser ainsi un être, il faut une imagination puissante, une aspiration spirituelle qui s’est trompée d’objet, une concentration exclusive et une indifférence au bonheur. Les grands amants sont aussi rares parmi les êtres sensibles que les mystiques parmi les croyants. Ces deux expériences exceptionnelles influent pourtant sur la vie intérieure de chacun en Occident.
+3. **De la transgression au don destructeur (lignes 29 à 49).** Les brusques renversements du sentiment et son intensité donnent l’illusion d’échapper à toute distinction du bien et du mal. Les interdits sociaux, moraux et naturels perdent leur sens. Même la générosité devient dangereuse. Celui qui se livre tout entier transmet aussi une part de lui dont il ignore la nocivité et dont l’autre peut souffrir. Or l’excès qui rend le don si dangereux est constitutif de la passion.
 
-1. **Le « droit au travail » dénoncé comme imposture** : le travail salarié appauvrit et abrutit le prolétaire, le capital s'enrichit.
-2. **Les machines détournées et la revendication du « droit à la paresse »** : loin de libérer l'homme, les machines le surchargent ; il réclame trois heures de travail par jour.
-3. **Le loisir comme condition de la vie et de la création** : le loisir rendu au peuple lui permettrait de vivre, de penser, de créer ; les Anciens, vivant de loisir, ont bâti les arts et les sciences ; la paresse, loin d'être un vice, fonde l'humanité et la dignité de l'homme.
-
-**Ton et genre** : pamphlet polémique et ironique, héritier des socialistes utopiques (Fourier), adressé au peuple et à la bourgeoisie ; l'ironie porte sur le « droit au travail » de 1848, qu'il retourne en « droit à la paresse ».
+> [!JURY]
+> Le rapport de 2016 (p. 1-2) invite à expliciter les liens entre les idées. Il relève notamment l’oubli fréquent de l’analogie avec la mystique et de la portée culturelle de ces expériences rares.
 
 ### Construire le résumé et répartir les mots
 
 > [!INDICATION]
-> Avec un budget de 90 à 110 mots, quelles idées garder impérativement (l'imposture du droit au travail et l'appauvrissement du prolétaire ; les machines qui surchargent et la revendication des trois heures ; le loisir créateur et l'exemple des Anciens) et que couper (les anecdotes, les chiffres détaillés, les attaques personnelles) ?
+> Que prouvent les deux exemples d’amants de la première page ? Pouvez-vous restituer l’idée commune sans raconter leur histoire ?
 
 > [!INDICATION]
-> Quels connecteurs du texte faut-il conserver pour garder le mouvement (opposition, conséquence, énumération) ? Faut-il garder la tonalité ironique (imposture, vice) sans la commenter ?
+> Trouvez un mot pour marquer la conséquence à la ligne 13, puis un autre pour faire sentir le paradoxe des lignes 24 à 28.
 
 #### Solution
 
 | Mouvement du texte | Ce que le résumé retient | Mots visés |
 |---|---|---:|
-| Le « droit au travail » comme imposture | le travail salarié appauvrit et abrutit le prolétaire, le capital s'enrichit | 27 |
-| Les machines et le « droit à la paresse » | les machines surchargent au lieu de libérer ; trois heures par jour suffiraient | 25 |
-| Le loisir créateur et les Anciens | le loisir permettrait de vivre, penser, créer ; les Anciens ont bâti arts et sciences | 25 |
-| Conclusion | moins de travail, plus de liberté ; la paresse fonde l'humanité et la dignité | 27 |
+| Lignes 1 à 17 | Le désir d’absolu se fixe sur un être limité. L’ardeur de vivre peut se renverser en son contraire. | 35 |
+| Lignes 18 à 28 | La passion exige des dispositions rares. Comme la mystique, elle modèle pourtant toute une culture. | 32 |
+| Lignes 29 à 49 | La démesure abolit les interdits et rend le don total potentiellement destructeur. | 37 |
 | **Total** | | **104** |
 
 > [!METHODE]
-> Pour tenir le budget : garder la thèse de chaque mouvement, remplacer une série d'exemples par ce qu'elle illustre, conserver le statut des idées. Poser les traits verticaux tous les vingt mots après rédaction et compter avec la convention du sujet, barres et mention du décompte exclues.
+> Pour tenir le budget, garder la thèse de chaque mouvement, remplacer une série d'exemples par ce qu'elle illustre, conserver le statut des idées. Poser les traits verticaux tous les vingt mots après rédaction et compter avec la convention du sujet, barres et mention du décompte exclues.
 
 > [!PIEGE]
-> Ne pas dépasser 110 mots : l'apostrophe coupe (« l'homme » = 2 mots, « s'enrichit » = 2 mots, « d'être » = 2 mots) ; ne pas citer le texte entre guillemets ; ne pas oublier le trait vertical tous les vingt mots ni la mention du nombre total de mots.
+> La résistance évoquée à la ligne 4 tient aux limites de tout être humain. Rien ne permet d’affirmer que la personne aimée refuse l’amour qui lui est offert.
 
 ### Résumé rédigé
 
 > [!INDICATION]
-> Avant de lire la solution, rédigez vous-même le résumé en trois ou quatre paragraphes, posez un trait vertical tous les vingt mots et comptez avec la convention du sujet ; ne lisez la solution qu'en cas de blocage.
+> Avant de lire la solution, rédigez vous-même le résumé en trois ou quatre paragraphes, posez un trait vertical tous les vingt mots et comptez avec la convention du sujet. Ne lisez la solution qu'en cas de blocage.
 
 #### Solution
 
-La bourgeoisie proclame le droit au travail, mais ce droit est une imposture : le travail salarié appauvrit et abrutit le | prolétaire pendant que le capital s'enrichit.
+En divinisant un être limité, l’amant condamne son désir infini à ne trouver d’issue que dans la mort. | Ainsi la passion unit les contraires, changeant la fureur de vivre en soif de néant.
 
-Les machines, loin de libérer l'homme, servent à le surcharger ; Lafargue réclame | le droit à la paresse : trois heures de travail par jour suffiraient.
+Aussi exceptionnelle que la ferveur | mystique, elle exige une imagination puissante, une aspiration spirituelle égarée, une fidélité absolue et le mépris du bonheur. Toutes deux | façonnent pourtant la sensibilité de chaque Occidental.
 
-Le loisir rendu au peuple lui permettrait de | vivre, de penser, de créer ; les Anciens, vivant de loisir, ont bâti les arts et les sciences.
-
-Exigeons donc moins | de travail et plus de liberté : la paresse, loin d'être un vice, fonde au contraire l'humanité et la | dignité de l'homme.
+Or ces revirements extrêmes favorisent le mal. Se croyant affranchi de toute morale, | l’amant brave tout interdit. En se donnant entièrement, il transmet aussi ses vices insoupçonnés et corrompt souvent l’être | aimé, voire l’amour.
 
 *(104 mots)*
 
-> [!PIEGE]
-> « Trois heures de travail par jour suffiraient » condense la revendication centrale du pamphlet : ne pas la perdre, c'est elle qui fait le lien entre le diagnostic (la machine surcharge) et la revendication (le droit à la paresse).
+> [!METHODE]
+> Pour contrôler les repères, compter deux mots dans chacune des expressions « l’amant », « d’issue » et « l’être ». Les cinq traits suivent respectivement « mort », « ferveur », « deux », « morale » et « être ». Il reste quatre mots après le dernier trait.
 
 ## Dissertation
 
-**Rappel de méthode.** La forme « Dans quelle mesure votre lecture des œuvres du programme vous permet-elle de souscrire à ce jugement ? » est une forme de discussion : on admet la portée du jugement, on en discute les limites, on précise ce à quoi on souscrit exactement. La citation porte sur la valeur du travail et du loisir : le travail salarié dégrade, le loisir est dû à l'homme. Chaque œuvre du programme doit être éprouvée sur un point précis, pas récitée.
-
-**Rappel de cours — le travail dans les œuvres du programme.** Hegel, *Phénoménologie de l'Esprit* (1807) : la dialectique du maître et de l'esclave — l'esclave, en travaillant pour le maître, se forme (le travail est *Bildung*, formation de soi) mais reste asservi ; la vraie liberté s conquiert par la pensée et la reconnaissance, non par la seule jouissance. Marx, *Manuscrits de 1844* : le travail aliéné — le produit est étranger à l'ouvrier, l'activité lui est étrangère, il est appauvri et dégradé dans son être d'espèce ; dans une société sans propriété privée des moyens de production, le travail redeviendrait l'expression de soi, et le « royaume de la liberté » commence là où cesse le travail dicté par la nécessité extérieure. Simone Weil, *Réflexions sur les causes de la liberté et de l'oppression sociale* (1934) : la force fait loi, mais l'oppression dégrade le travail ; le travail bien ordonné est une nécessité qui donne prise sur le réel et fonde la dignité — d'où l'exigence d'une organisation du travail qui ne broie pas l'homme.
+**Rappel de méthode.** Évaluer la pertinence du jugement demande d’en examiner la justification. Pour chaque exemple, préciser ce que le personnage sait, ce qu’il imagine et ce que cette différence change à son attachement.
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> Interrogez les deux « droits » mis en balance : que signifie le « droit au travail » de 1848 (une promesse de la société au citoyen) et le « droit à la paresse » de Lafargue (un loisir rendu par la réduction du travail) ? Pourquoi Lafargue les oppose-t-il ?
+> Relisez les lignes 11 à 13 et 22 à 24. À quelle expérience ordinaire Rougemont compare-t-il ce qu’il appelle une passion « véritable » ?
 
 > [!INDICATION]
-> Définissez les termes : travail (activité productive transformant la nature pour vivre), loisir ou paresse (temps libéré du travail nécessaire, consacré à vivre, penser, créer). Quels présupposés le jugement engage-t-il (le travail salarié appauvrit ; la machine peut libérer) ?
+> Quel lien « car » établit-il entre les deux propositions ? Dans quel sens le verbe « suppose » fait-il aller le raisonnement ?
 
 > [!INDICATION]
-> Quelles bornes assigner au sujet : on discute la valeur du travail et du loisir dans la société industrielle du XIXe siècle. Qu'est-ce qui serait hors sujet (une apologie de l'oisiveté, un catalogue de lois sociales, une discussion du chômage contemporain sans lien avec le texte) ?
+> Pour saisir la portée de « créatrice », comparez trois opérations. Que fait-on quand on se rappelle un visage, quand il en évoque un autre, quand on lui prête un avenir ?
 
 #### Solution
 
-- **Travail** : activité productive par laquelle l'homme transforme la nature pour vivre ; le jugement vise le travail salarié industriel, où le produit et l'activité appartiennent à un autre.
-- **Loisir / paresse** : non l'oisiveté vaine, mais le temps libéré du travail nécessaire (trois heures par jour revendiquées), consacré à vivre, penser, créer — comme les Anciens vivant de loisir.
-- **La forme du sujet** (« dans quelle mesure souscrire ») invite à discuter la **portée** du jugement : le travail appauvrit-il et dégrade-t-il toujours, et le loisir lui est-il dû ?
-- **Hors sujet** : l'éloge de l'oisiveté comme fin en soi ; un catalogue de réformes sociales sans fil conducteur ; l'abolition de toute activité productive.
+- **« Une passion véritable ».** La formule « digne du nom de passion » (ligne 13) fournit un critère de valeur. Un sentiment sincère peut demeurer ordinaire. Ici, l’amour tend à l’absolu et engage celui qui aime jusque dans ce qu’il est prêt à sacrifier. On pourra étendre l’analyse à la haine en montrant en quoi elle satisfait elle aussi à cette exigence.
+- **« Rien de plus rare », « car ».** Rougemont insiste sur le caractère exceptionnel d’une telle expérience. L’explication suppose qu’une imagination de la puissance requise soit elle-même rare. C’est ce présupposé que les œuvres permettent de discuter.
+- **« Elle suppose ».** D’après Rougemont, sans cette force d’imagination, il n’y aurait pas de passion véritable. Une imagination puissante pourrait pourtant demeurer sans passion. La suite de l’extrait mentionne notamment la fidélité et le mépris du bonheur.
+- **« Une très grande force d’imagination créatrice ».** L’imagination reproduit des traits absents, associe des idées et peut aller jusqu’à transformer la valeur d’un être. Reste à déterminer si cette force tient à la nouveauté de ce qu’on imagine ou à l’emprise de la représentation sur l’existence.
+
+> [!JURY]
+> Le rapport de 2016 (p. 3-4) signale deux déplacements du sujet. Montrer qu’une passion stimule l’imagination inverse le rapport proposé. Dresser le bilan des effets créateurs et destructeurs des passions laisse de côté la fonction propre de l’imagination.
 
 ## Problématique
 
 > [!INDICATION]
-> Mettez en tension le diagnostic de Lafargue (le travail salarié appauvrit et dégrade) et la valeur que les œuvres du programme reconnaissent au travail (formation de soi, dignité) : le jugement vaut-il pour tout travail, ou seulement pour le travail aliéné ?
-
-> [!INDICATION]
-> La question « dans quelle mesure » appelle une réponse nuancée : quelles raisons d'admettre le jugement (l'aliénation décrite par Marx et Hegel), quelles raisons de le limiter (le travail comme formation chez Hegel, nécessité dignifiante chez Weil) ?
+> Cherchez dans le roman de Balzac un passage où le narrateur attribue à beaucoup de personnes une expérience qu’il vient de décrire à propos d’Hortense. Que devient alors l’explication de la rareté ?
 
 #### Solution
 
-**Dans quelle mesure le travail salarié, tel que la société industrielle l'organise, appauvrit-il et dégrade-t-il l'homme — et que vaut au contraire le loisir que Lafargue réclame pour lui ?** Cette formulation conserve la tension du jugement de Lafargue (travail dégradant contre loisir dû) tout en ouvrant la discussion sur la distinction entre travail aliéné et travail humain.
-Variante acceptable : *Le travail appauvrit-il nécessairement celui qui le fait, ou seulement lorsqu'il appartient à un autre — et dans quelle mesure le loisir est-il la vraie richesse de l'homme ?*
+**Si chacun sait imaginer ce qui lui manque, en quoi la passion véritable exige-t-elle une puissance créatrice assez exceptionnelle pour expliquer sa rareté ?**
+
+Le début du roman convient pour poser le problème. Balzac présente l’attrait d’Hortense pour un inconnu comme une expérience familière aux jeunes filles. L’exemple oblige à distinguer l’élan initial du pouvoir de réorganiser une vie entière autour d’un être.
+
+*Variante possible* — Faut-il une imagination hors du commun pour vouer sa vie à un seul être, ou une faculté ordinaire acquiert-elle cette puissance en s’exerçant toujours sur le même objet ?
 
 ## Plan détaillé
 
-Le plan part de ce que le jugement a de fondé (le travail aliéné appauvrit et dégrade), montre ensuite que le travail fait aussi l'humanité de celui qui travaille (de sorte que le loisir n'a de sens que rendu à un travail humain), et discute enfin les conditions d'une souscription mesurée. Ce n'est ni un plan chronologique ni un catalogue d'auteurs : chaque partie fait progresser la réponse à la problématique.
+On examine d’abord ce que l’imagination ajoute au réel. On demande ensuite si les passions les plus tenaces requièrent un talent singulier. On revient enfin sur les mêmes exemples pour distinguer la naissance d’une passion de son emprise sur une existence.
 
-### Partie I — Le travail salarié appauvrit et dégrade : un diagnostic fondé
-
-> [!INDICATION]
-> Chez Marx (*Manuscrits de 1844*) : en quoi le travail aliéné rend-il le produit et l'activité étrangers à l'ouvrier, et pourquoi l'ouvrier est-il appauvri et dégradé dans son être d'espèce ?
+### Partie I — Comment l’imagination donne un pouvoir à ce qui manque
 
 > [!INDICATION]
-> Chez Hegel (*Phénoménologie de l'Esprit*, 1807) : en quoi la dialectique du maître et de l'esclave montre-t-elle que travailler pour un autre asservit ? Quels faits du XIXe siècle illustrent ce diagnostic (Engels 1845 ; législation française de 1841 et 1848) ?
+> Que sait Hortense de Steinbock lorsqu’elle a son œuvre entre les mains ? Rapprochez ce qu’elle ignore de la remarque de Hume sur un objet partiellement caché.
+
+> [!INDICATION]
+> Dans *Andromaque* (I, 4), relevez les verbes qui portent sur l’avenir de Troie. Que promet le vainqueur à sa captive ?
 
 #### Solution
 
-- **I.1 — Le travail aliéné chez Marx.** Dans les *Manuscrits de 1844*, le travail aliéné rend le produit étranger à l'ouvrier : le travailleur ne s'y reconnaît pas, son activité lui est étrangère, et il est appauvri matériellement et dégradé dans son humanité.
-- **I.2 — Le maître et l'esclave chez Hegel, et les faits du XIXe siècle.** La dialectique du maître et de l'esclave (1807) : celui qui travaille pour un autre reste asservi. Faits : Engels, *La Situation de la classe ouvrière en Angleterre* (1845) ; en France, décret du 2 mars 1848 (10 h à Paris, 11 h en province), loi du 9 septembre 1848 (journée de 12 h), loi de 1841 sur le travail des enfants (interdit avant 8 ans, 8 h/jour de 8 à 12 ans). Chez Lafargue, les machines allongent la journée et enrichissent le capitaliste.
-- *Transition* : ce diagnostic est réel, mais le travail n'est pas que servitude — les œuvres du programme le rappellent.
+- **I.1 — Compléter une représentation.** Hume explique, à la section VI, comment l’effort fourni pour se représenter ce qui reste caché intensifie l’émotion. Le cachet de Steinbock révèle un talent à Hortense. Il lui laisse toute latitude pour imaginer l’homme qu’elle pourrait aimer.
+- **I.2 — Prêter à l’être aimé le pouvoir de refaire le monde.** Pyrrhus s’imagine en train de rebâtir la ville qu’il a contribué à détruire. Un signe de sa captive suffirait à lui faire renverser l’issue de la guerre.
+- *Transition* — Une jeune fille rêve d’un inconnu, un roi rêve de rendre la victoire aux vaincus. L’ampleur du second rêve atteste-t-elle une faculté différente ?
 
-### Partie II — Le travail fait aussi l'humanité de celui qui travaille
-
-> [!INDICATION]
-> Chez Hegel : en quoi le travail de l'esclave est-il aussi formation de soi (*Bildung*) ? Chez Marx : que devient le travail quand les producteurs sont associés, et que signifie le « royaume de la liberté » ?
+### Partie II — Des ressorts ordinaires peuvent soutenir une passion durable
 
 > [!INDICATION]
-> Chez Weil (1934) : en quoi le travail bien ordonné donne-t-il prise sur le réel et fonde-t-il la dignité, contre l'oppression qui le dégrade ? Quels exemples opposés (congés payés de 1936 contre chômage des années 1930) éclairent la valeur du travail et du loisir ?
+> Selon Hume, quels poètes ont le plus de raisons de s’envier ? Comparez leur situation à celle des deux cousines élevées dans la même famille.
+
+> [!INDICATION]
+> Dans la scène 8 de l’acte III, que suffit-il à Céphise d’évoquer pour ébranler la résolution d’Andromaque ?
 
 #### Solution
 
-- **II.1 — Le travail comme formation.** Hegel : c'est par le travail que l'esclave se forme et s'élève au-dessus de sa condition. Marx : sans propriété privée des moyens de production, le travail redeviendrait expression de soi ; le « royaume de la liberté » commence là où cesse le travail dicté par la nécessité extérieure — le temps libéré n'a de valeur que parce qu'un travail humain l'a rendu possible.
-- **II.2 — Travail ordonné et dignité chez Weil ; les exemples.** Weil (1934) distingue l'oppression, qui dégrade le travail, du travail bien ordonné, nécessité qui fonde la dignité ; le chômeur des années 1930, privé de travail, est dégradé autant que surchargé. Les congés payés et la semaine de 40 heures (accords Matignon, 7-8 juin 1936 ; loi du 20 juin 1936) sont des loisirs conquis par un travail organisé, non de la paresse.
-- *Transition* : le jugement de Lafargue ne vaut donc pas sans une distinction ; laquelle ?
+- **II.1 — La comparaison s’impose.** À la section IV, Hume montre que la proximité entretient l’envie. La famille privilégie Adeline aux dépens de Lisbeth. Lorsque la fille d’Adeline s’apprête à épouser le protégé de Lisbeth, l’ancienne rivalité se ravive. La vengeance contre les Hulot finit par absorber toutes les forces de Lisbeth. On peut donc comparer sa haine à l’amour exclusif qu’analyse Rougemont.
+- **II.2 — Le lien précède l’invention.** Hume reconnaît une origine instinctive à l’affection parentale. La seule idée de perdre Astyanax suffit à faire vaciller Andromaque. On comprend la puissance de ce lien sans supposer une aptitude exceptionnelle à inventer.
+- *Transition* — L’instinct peut expliquer qu’Andromaque veuille sauver son fils. Explique-t-il qu’elle se tourne vers le père mort pour décider comment le sauver ?
 
-### Partie III — Souscrire au jugement : distinguer travail aliéné et travail humain
-
-> [!INDICATION]
-> Que réclame exactement Lafargue : l'abolition de toute activité, ou la réduction du travail nécessaire (trois heures par jour) par la machine mise au service de tous ? Que dit Marx de la réduction de la journée de travail et de l'association des producteurs ?
+### Partie III — Ce qui rend exceptionnelle la force de l’imagination
 
 > [!INDICATION]
-> Quels jalons historiques jalonnent cette réduction (12 heures en 1848, 40 heures en 1936, 35 heures en 2000) ? Que répond-on finalement à la question « dans quelle mesure souscrire » — et pourquoi Weil met-elle en garde contre le loisir brut ?
+> Comparez les pronoms par lesquels Andromaque désigne Hector dans le récit de Pyrrhus (II, 5). Quelle place le défunt occupe-t-il encore dans sa décision au début de l’acte IV ?
+
+> [!INDICATION]
+> Quel plaisir Lisbeth prend-elle à se saluer dans la glace ? Puis, chez Hume, demandez-vous ce qui peut renforcer un amour quand l’image de l’absent s’affaiblit.
 
 #### Solution
 
-- **III.1 — La revendication de Lafargue et la perspective marxienne.** Lafargue réclame la réduction du travail nécessaire à trois heures par jour, les machines mises au service de tous ; Marx : réduction de la journée et association des producteurs mènent du « royaume de la nécessité » au « royaume de la liberté ». Jalons : 12 h en 1848, 40 h en 1936, 35 h en 2000.
-- **III.2 — Une souscription mesurée.** On souscrit au jugement dans la mesure où il vise le travail aliéné, qui appauvrit et dégrade, et où l'on réclame le loisir comme temps rendu à l'homme ; on ne souscrit pas à une condamnation du travail en tant que tel, car l'homme se fait en faisant quelque chose, pourvu que ce quelque chose lui appartienne et le forme (Weil : la liberté exige un travail humain et ordonné, non le loisir brut).
-- *Aboutissement* : le droit à la paresse mérite d'être souscrit comme réduction du travail nécessaire au profit du loisir, non comme éloge de l'oisiveté.
+- **III.1 — Quand la passion commande l’avenir.** La ressemblance d’Astyanax avec Hector éveille le souvenir. En prêtant à Hector une réponse à son dilemme, Andromaque fait de sa fidélité le principe d’une décision nouvelle. Lisbeth, de son côté, imagine un renversement des rôles qui mettrait jusqu’au secours apporté aux siens au service de sa revanche.
+- **III.2 — Comprendre pourquoi la même faculté a des effets différents.** Selon Hume, l’absence peut affaiblir l’image et fortifier l’affection si celle-ci peut déjà se soutenir. La capacité de rester attaché à un être contribue donc elle aussi à la puissance de l’imagination. La suite de l’extrait de Rougemont, aux lignes 19 à 22, permet de préciser le rôle de la fidélité.
+- *Aboutissement* — On peut admettre la nécessité d’une imagination capable de transfigurer son objet et contester que la rareté d’un don individuel explique à elle seule celle des passions véritables.
 
 ## Références et exemples
 
-| Référence ou exemple | Ce qu'il apporte | Où il sert dans le plan |
+| Référence ou exemple | Ce qu’il apporte | Où il sert dans le plan |
 |---|---|---|
-| Paul Lafargue, *Le Droit à la paresse* (1880) | l'imposture du « droit au travail » ; les machines détournées ; trois heures par jour ; le loisir des Anciens | amorce, I.2, III.1 |
-| Karl Marx, *Manuscrits de 1844* (1844, pub. 1932) | le travail aliéné ; le produit étranger à l'ouvrier ; le « royaume de la liberté » | I.1, II.1, III.1 |
-| G.W.F. Hegel, *Phénoménologie de l'Esprit* (1807) | la dialectique du maître et de l'esclave : le travail asservit ou forme | I.2, II.1 |
-| Simone Weil, *Réflexions sur les causes de la liberté et de l'oppression sociale* (1934) | oppression contre travail ordonné ; la dignité par la nécessité ; le loisir exige un travail humain | II.2, III.2 |
-| Friedrich Engels, *La Situation de la classe ouvrière en Angleterre* (1845) | la misère ouvrière anglaise, faits à l'appui du diagnostic | I.2 |
-| Décret du 2 mars 1848 (10 h à Paris, 11 h en province) ; loi du 9 septembre 1848 (12 h) ; loi de 1841 (travail des enfants) | la journée de 12 heures et l'exploitation des enfants en France | I.2, III.1 |
-| Accords Matignon (7-8 juin 1936) et loi du 20 juin 1936 (congés payés, 40 h) | le loisir conquis par le travail organisé | II.2, III.1 |
-| Crise de 1929 et chômage de masse des années 1930 | la privation de travail dégrade autant que son excès | II.2 |
-| Loi de 2000 (35 heures) | la réduction de la journée de travail se poursuit | III.1 |
+| Rougemont, *La Part du diable*, lignes 13 et 18 à 24 | Critère de la passion véritable et autres conditions de sa rareté | Introduction, III.2 |
+| Hume, *Dissertation sur les passions*, section VI | Objet partiellement caché et effets opposés de l’absence | I.1, III.2 |
+| Balzac, *La Cousine Bette*, le cachet de Steinbock | Écart entre ce qu’Hortense voit de l’œuvre et ce qu’elle attend de l’artiste | Introduction, I.1 |
+| Racine, *Andromaque*, I, 4 | Troie rebâtie à la faveur d’un regard | I.2 |
+| Hume, sections IV et III (note sur l’affection parentale) | Comparaison entre poètes et origine du lien parental | II.1, II.2 |
+| Balzac, l’enfance de Lisbeth puis la scène du miroir | Passage de l’envie à la mise en scène de la revanche | II.1, III.1 |
+| Racine, *Andromaque*, II, 5, III, 8 et IV, 1 | Du visage d’Astyanax à la consultation d’Hector et au projet révélé à Céphise | II.2, III.1 |
 
 ## Dissertation rédigée
 
 > [!INDICATION]
-> Rédigez d'abord l'introduction (amorce sur le « droit au travail » de 1848, définitions des termes, bornes du sujet, annonce du plan) et vérifiez que chaque partie fait progresser la réponse à la problématique avant de lire la solution complète.
+> Rédigez d’abord l’introduction. Vérifiez que le problème posé rend compte du mot « car » et que chaque étape annoncée servira à lui apporter une réponse.
 
 #### Solution
 
-En février 1848, la proclamation de la IIe République inscrit le « droit au travail » parmi les principes que la société doit au citoyen ; quelques mois plus tard, les ateliers nationaux sont dissous dans le sang. C'est contre cette promesse que Paul Lafargue publie en 1880 *Le Droit à la paresse* : le travail, tel que la société bourgeoise l'organise, appauvrit et dégrade l'homme ; les machines devraient le libérer, et trois heures de travail par jour suffiraient ; il faut réclamer non le droit au travail, mais le droit à la paresse — ce loisir rendu à l'homme qui lui permettrait de vivre, de penser et de créer. Le « travail » désigne ici l'activité productive par laquelle l'homme transforme la nature pour vivre ; la « paresse » ne désigne pas l'oisiveté vaine, mais le temps libéré du travail nécessaire, consacré à vivre, à penser, à créer. Le jugement porte sur le travail salarié industriel du XIXe siècle, non sur toute activité productive : on laissera de côté le travail de l'artisan ou du paysan, qui engage celui qui le fait. Dans quelle mesure la lecture des œuvres du programme permet-elle de souscrire à ce jugement de Lafargue — dans quelle mesure le travail appauvrit-il et dégrade-t-il l'homme, et le loisir lui est-il dû ? Nous verrons d'abord que ce diagnostic trouve un fondement réel dans l'analyse du travail aliéné ; nous montrerons ensuite que le travail fait aussi l'humanité de celui qui travaille, de sorte que le loisir n'a de sens que comme temps rendu à un travail humain ; nous conclurons qu'on souscrit au jugement de Lafargue à condition de viser le travail aliéné, et non le travail en tant que tel.
+Dans *La Cousine Bette*, Hortense Hulot s’éprend d’un homme qu’elle n’a jamais vu. Il lui suffit d’entendre sa cousine parler d’un mystérieux amoureux pour commencer à lui donner figure. Balzac reconnaît dans cet élan une expérience commune aux jeunes filles. « Rien de plus rare qu’une passion véritable, car elle suppose une très grande force d’imagination créatrice », écrit pourtant Denis de Rougemont dans *La Part du diable*. L’adjectif « véritable » introduit une exigence. On peut éprouver très sincèrement un attrait passager sans que cet attrait mérite le nom de passion. Rougemont réserve ce nom à un amour qui engage l’existence entière. Le verbe « suppose » fait de l’imagination une condition nécessaire à cet amour. Or l’imagination peut se borner à reproduire les traits d’un absent. Créer, ce serait prêter à cet être limité des perfections ou des pouvoirs que rien en lui ne garantit. Le « car » invite à chercher dans cette exigence la raison même de la rareté des grandes passions. Si chacun sait imaginer ce qui lui manque, en quoi la passion véritable exige-t-elle une puissance créatrice assez exceptionnelle pour expliquer sa rareté ? En confrontant le roman de Balzac, *Andromaque* de Racine et la *Dissertation sur les passions* de Hume, nous verrons comment l’imagination transforme ce qui nous attire en un objet capable de tout exiger de nous. Nous nous demanderons ensuite si un don exceptionnel est nécessaire, avant de chercher ce qui permet à un seul attachement de gouverner durablement une vie.
 
 * * *
 
-Le diagnostic de Lafargue a d'abord un fondement réel : le travail salarié appauvrit et aliène. Marx, dans les *Manuscrits de 1844*, montre que le travail aliéné rend le produit étranger à l'ouvrier : le travailleur ne s'y reconnaît pas, il est dépossédé de son activité, et le fruit de son travail appartient à un autre — il est appauvri matériellement et dégradé dans son humanité. Hegel, dans la *Phénoménologie de l'Esprit* (1807), avait déjà décrit la dialectique du maître et de l'esclave : celui qui travaille pour un autre reste asservi, et sa liberté n'est pas la sienne. Lafargue décrit le même mécanisme à l'échelle de la société industrielle : les machines, qui devaient abréger le travail, allongent la journée et enrichissent le capitaliste. Les faits du XIXe siècle le confirment. En Angleterre, Engels décrit en 1845 la misère de la classe ouvrière dans *La Situation de la classe ouvrière en Angleterre*. En France, le décret du 2 mars 1848 abaisse la journée à 10 heures à Paris et 11 heures en province, mais la loi du 9 septembre 1848 la laisse à 12 heures, et la loi de 1841 sur le travail des enfants — interdit avant 8 ans, limité à 8 heures par jour de 8 à 12 ans — témoigne de l'exploitation des plus faibles. Le travail salarié appauvrit donc bien l'homme et le dégrade.
+Pour que l’inconnu emporte la préférence sur toutes les personnes que l’on connaît, encore faut-il qu’il ait quelque chose de plus qu’elles. Comment le pourrait-il, puisqu’on ignore presque tout de lui ? Hume montre, dans la sixième section de sa *Dissertation*, ce que gagne un objet à demeurer en partie caché. Il faut en découvrir assez pour être prévenu en sa faveur. Le reste sollicite un effort de l’imagination pour compléter l’idée ébauchée, et l’animation que cet effort suscite se communique à la passion. Le sujet contribue donc lui-même à la force avec laquelle il se sent attiré.
+
+C’est ce que Balzac fait éprouver à Hortense. Pendant des mois, elle se plaît à donner corps à l’amoureux de Lisbeth, tout en tenant pour certain que sa cousine restera fille. Une fois connu le nom de Wenceslas Steinbock, écrit Balzac, « le rêve avait un acte de naissance ». La formule inverse l’ordre attendu. Le personnage existe déjà dans son esprit quand elle découvre son identité. Le cachet que lui montre sa cousine atteste le talent de l’artiste. Que lui apprend-il du caractère de Wenceslas, de sa capacité à la rendre heureuse ? C’est Hortense qui donne à cette petite œuvre la valeur d’une promesse amoureuse.
+
+Chez Racine, la création va jusqu’à bouleverser le sens d’une histoire commune. Pour peu qu’Andromaque lui laisse quelque espoir, Pyrrhus s’imagine apprendre au fils d’Hector à venger les Troyens, puis le couronner dans Troie reconstruite (*Andromaque*, I, 4). Celui qui a contribué à détruire la ville se rêve désormais en fondateur. Il lui suffirait d’un regard de sa captive pour juger bon de défaire sa victoire. À la démesure de l’avenir imaginé se mesure la place qu’a prise Andromaque dans sa vie. Mais entre le rêve familier d’Hortense et cette refonte du destin de deux peuples, faut-il supposer une différence de faculté ?
 
 * * *
 
-Pourtant, le travail fait aussi l'humanité de celui qui travaille, et le loisir ne saurait être une fin en soi. Hegel le voyait déjà : c'est par le travail que l'esclave se forme et s'élève au-dessus de sa condition — le travail est formation de soi, non seulement servitude. Marx le reconnaît à son tour : dans une société où les producteurs seraient associés et où les moyens de production ne seraient plus la propriété privée d'un maître, le travail ne serait plus aliéné ; et le « royaume de la liberté » ne commence-t-il pas là où cesse le travail commandé par la nécessité extérieure ? Le temps libéré n'a donc de valeur que parce qu'un travail humain l'a rendu possible. Simone Weil, dans les *Réflexions sur les causes de la liberté et de l'oppression sociale* (1934), distingue à juste titre l'oppression, qui dégrade le travail, du travail bien ordonné, qui donne prise sur le réel et fonde la dignité de l'homme : la misère du chômeur des années 1930, privé de tout travail, montre que l'absence de travail dégrade autant que son excès. Les loisirs ouvriers conquis — congés payés et semaine de 40 heures issus des accords Matignon des 7-8 juin 1936 et de la loi du 20 juin 1936 — ne sont pas de la paresse : ils sont le fruit d'un travail organisé et revendiqué. Le loisir n'est donc pas l'oisiveté, mais le temps rendu à l'homme par un travail qu'il maîtrise.
+Il se pourrait en effet que l’imagination doive bien peu inventer pour qu’une passion s’enracine. Dans la quatrième section de sa *Dissertation*, Hume remarque qu’un poète enviera plus facilement un autre poète qu’un philosophe. Encore faut-il que les deux poètes ne soient pas trop éloignés par l’époque, le pays ou le genre qu’ils pratiquent. La ressemblance rend le passage d’une idée à l’autre si aisé que chacun se mesure presque malgré lui à son semblable. La gloire du rival le plus proche devient un rappel de sa propre infériorité.
+
+Mettons à l’épreuve cette analyse de l’envie chez Lisbeth, dont la haine finit par être aussi exclusive que l’amour dont parle Rougemont. Dans la famille Fischer, tandis que la petite Bette travaille aux champs, on choie sa cousine Adeline. On admire le nez d’Adeline. Lisbeth tente de le lui arracher. Les deux filles ont grandi sous les mêmes yeux. Chaque marque de faveur accordée à l’une apprend à l’autre ce qui lui manque. Des années plus tard, quand Hortense, la fille d’Adeline, va épouser le sculpteur que Lisbeth a recueilli, la vieille blessure se rouvre. Avec la complicité de Valérie Marneffe, Lisbeth va désormais travailler à la ruine des Hulot. Sa revanche mobilise tout son temps et toute son intelligence. Pourtant, à l’origine de cette passion, la comparaison s’est imposée à elle sans qu’il lui faille rien inventer.
+
+Même dans l’amour, que Rougemont a d’abord en vue, la force du lien peut précéder tout effort d’invention. Hume suggère que l’affection des parents pour leurs enfants repose sur un instinct originel (section III, en note). Quand Céphise invite Andromaque à envisager la mort prochaine d’Astyanax, la mère recule aussitôt devant cette perspective (III, 8). Faudrait-il, pour expliquer qu’elle risque tout pour son fils, la douer d’un talent que les autres mères n’auraient pas ? Reste à comprendre pourquoi sauver cet enfant oblige aussi cette veuve à consulter un mort. C’est là que l’explication par l’instinct atteint sa limite.
 
 * * *
 
-On souscrit donc au jugement de Lafargue dans la mesure où il vise le travail aliéné, à condition de distinguer le travail de l'emploi salarié qui le captive. Lafargue lui-même ne réclame pas l'abolition de toute activité : il réclame que les machines, mises au service de tous, réduisent le travail nécessaire à trois heures par jour. Marx trace la même perspective : la réduction de la journée de travail et l'association des producteurs permettent de passer du « royaume de la nécessité » au « royaume de la liberté ». L'histoire a partiellement suivi cette voie : journée de 12 heures en 1848, 40 heures en 1936, 35 heures en 2000. Mais Weil met en garde contre une illusion : la liberté ne consiste pas dans le loisir brut, elle exige un travail humain et ordonné, qui donne prise sur le monde. Souscrire au jugement de Lafargue, c'est reconnaître avec lui que le travail aliéné appauvrit et dégrade, et réclamer la réduction du travail nécessaire au profit du loisir ; c'est refuser en revanche d'y voir une condamnation du travail en tant que tel : l'homme se fait en faisant quelque chose, pourvu que ce quelque chose lui appartienne et le forme. C'est dans cette mesure, et seulement dans celle-là, que le droit à la paresse mérite d'être souscrit.
+« Allons sur son tombeau consulter mon époux », répond Andromaque à Céphise à la fin de l’acte III. Le verbe « consulter » prête à Hector le pouvoir de répondre à une question qu’il n’a jamais connue. Déjà, d’après le récit de Pyrrhus (II, 5), la veuve avait retrouvé dans le visage de son fils les yeux et la bouche du père. La ressemblance explique le souvenir. Elle explique moins bien qu’Andromaque, passant de « C’est lui-même » à « c’est toi », se soit adressée à l’époux en embrassant l’enfant. Et lorsque, au début de l’acte IV, elle annonce à Céphise qu’elle épousera Pyrrhus pour le lier à Astyanax, puis se donnera la mort pour rester fidèle à Hector, elle présente cette résolution comme un ordre de son époux. Sa fidélité a créé pour le disparu une autorité sur l’avenir. Même le remariage devient un acte d’obéissance au premier époux.
+
+Revenons alors à Lisbeth. La comparaison avec Adeline rend compte de sa souffrance. Comment cette souffrance devient-elle une volonté de revanche capable d’orienter ses actes ? Quand elle se salue dans la glace en se donnant déjà le titre de maréchale Hulot, elle goûte par avance le plaisir de secourir les siens. En épousant le frère du baron, elle pourrait venir en aide à la famille ruinée et ainsi tenir à sa merci ceux dont elle a dépendu. La même scène satisfait son besoin de revanche et son désir de se voir honorée en bienfaitrice. Pour que sa générosité même nourrisse sa rancune, il a fallu que Lisbeth imagine ses anciens protecteurs devenus ses obligés.
+
+Cette emprise suppose à son tour que le cœur soutienne l’imagination. Dans la sixième section de sa *Dissertation*, Hume observe que l’absence prolongée affaiblit l’idée que nous nous faisons de l’être aimé. Si l’affection est déjà assez forte pour subsister, la peine même de l’absence vient pourtant la fortifier. Une image peut donc pâlir et un amour croître. Il suffit de songer à Andromaque. C’est précisément parce qu’Hector lui manque qu’elle doit imaginer ce qu’il lui dirait aujourd’hui. On comprend alors pourquoi Rougemont, sitôt après la phrase proposée, ajoute à l’imagination la capacité de se concentrer sur un seul être et de faire peu de cas de son propre bonheur. Rares sont ceux chez qui le manque, au lieu d’ouvrir la voie à un autre attachement, ramène toutes les pensées au même objet.
+
+* * *
+
+Rougemont a donc raison de faire de l’imagination créatrice une condition de la passion qui engage tout l’être. Il faut en effet ajouter au réel pour qu’un mort commande encore ou qu’une revanche prenne les traits de la générosité. Mais expliquer la rareté des grandes passions par celle des imaginations puissantes laisse en suspens l’origine de cette puissance. Les facultés qui nourrissent une rêverie ordinaire prennent une force singulière quand une fidélité exigeante ramène tout ce qu’elles inventent à un seul amour ou à une seule haine. Ce qui paraît exceptionnel, c’est cette rencontre.
 
 > [!METHODE]
-> Pour une forme « dans quelle mesure souscrire à ce jugement » : trois temps — ce que le jugement explique bien (admettre), ce qu'il ne dit pas ou ses risques (limiter), ce à quoi on souscrit exactement (préciser) — et une conclusion qui répond explicitement à la question posée.
+> Pour reprendre un exemple, changez la question que vous lui posez. La comparaison avec Adeline explique la douleur de Lisbeth. La scène du miroir explique pourquoi la perspective de secourir les siens peut satisfaire sa rancune.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> Ne pas confondre le loisir de Lafargue et l'oisiveté : la « paresse » du pamphlet désigne le temps libéré du travail nécessaire (trois heures par jour revendiquées), consacré à vivre, penser, créer — pas l'inaction comme fin en soi.
+> Montrer que chacun peut éprouver une émotion vive ne suffit pas à réfuter Rougemont. Il faut établir que l’exemple retenu engage assez profondément le sujet pour mériter le nom de passion au sens de la citation.
 
 > [!PIEGE]
-> Ne pas faire du jugement une condamnation de tout travail : Hegel et Marx montrent que le travail peut former l'homme ; c'est le travail aliéné, appartenant à un autre, qui appauvrit et dégrade. Inversement, ne pas nier le diagnostic : Marx (travail aliéné) et les faits du XIXe siècle (Engels 1845, lois de 1841 et 1848) le fondent réellement.
-
-> [!PIEGE]
-> Dans le résumé : ne pas citer le texte entre guillemets, ne pas dépasser 110 mots (l'apostrophe coupe : « l'homme » = 2 mots, « s'enrichit » = 2 mots, « d'être » = 2 mots ; le tiret coupe : « c'est-à-dire » = 4 mots ; « aujourd'hui » = 1 mot), ne pas oublier le trait vertical tous les vingt mots ni la mention du nombre total de mots.
+> Distinguez le récit de Pyrrhus, qui rapporte les paroles d’Andromaque à Phœnix (II, 5), de ce qu’Andromaque confie directement à Céphise (IV, 1). Le projet qu’elle lui révèle ne doit pas être présenté comme un acte accompli.
 
 > [!JURY]
-> Aucun rapport de jury de cette épreuve n'étant déposé, on retient seulement les exigences générales de rédaction de ce type d'épreuve, formulées sans attribution : définitions précises des termes du sujet, références exactes (auteur, titre, date), aucune citation inventée, plan annoncé en introduction et effectivement suivi, aucune numérotation apparente dans le corps de la dissertation, respect de la longueur imposée pour le résumé et du décompte des mots avec la convention du sujet, orthographe et présentation soignées.
+> Le rapport de 2016 (p. 5) attend que l’analyse des œuvres fasse progresser la démonstration. Indiquer qu’Hortense est imaginative ne suffit pas. Le cachet permet de montrer exactement où finit ce qu’elle sait de Steinbock et où commence ce qu’elle lui prête.
 
 ## Bilan
 
-- **Méthode du résumé** : repérer les mouvements du texte (le « droit au travail » comme imposture ; les machines qui surchargent et la revendication des trois heures ; le loisir créateur et les Anciens) ; garder la thèse de chaque mouvement et couper les exemples détaillés ; respecter le budget de 90-110 mots avec la convention de décompte du sujet (l'apostrophe et le tiret coupent, « aujourd'hui » = 1 mot) ; poser un trait vertical tous les vingt mots ; reformuler sans citer.
-- **Méthode de la dissertation** : la forme « dans quelle mesure souscrire » appelle une discussion en trois temps (travail aliéné qui appauvrit et dégrade / travail qui forme et loisir comme temps rendu / souscription mesurée au jugement) ; chaque œuvre du programme est éprouvée sur un point précis — Marx (travail aliéné, *Manuscrits de 1844* ; « royaume de la liberté »), Hegel (*Phénoménologie de l'Esprit*, 1807, maître et esclave), Weil (1934, oppression et travail ordonné) ; exemples datés et localisés (décret du 2 mars 1848, loi du 9 septembre 1848, loi de 1841, Engels 1845, accords Matignon 1936, loi du 20 juin 1936, crise de 1929, 35 heures en 2000) ; conclusion qui répond à la problématique.
-- **Notions et références à revoir** : travail aliéné et être d'espèce (Marx, 1844) ; dialectique du maître et de l'esclave et *Bildung* (Hegel, 1807) ; oppression, nécessité et dignité (Weil, 1934) ; « droit au travail » de 1848 et « droit à la paresse » (Lafargue, 1880) ; réduction de la journée de travail (1848, 1936, 2000).
-- **Sujets voisins** : toute citation invitant à discuter, par les œuvres du programme, la valeur du travail et du loisir ; tout sujet en « dans quelle mesure peut-on souscrire à… ».
+- **Résumé** — Dégager la contradiction initiale, expliquer comment une expérience rare influence toute une culture et aller jusqu’au paradoxe final du don. Vérifier le total et la place des traits verticaux.
+- **Dissertation** — Éprouver séparément deux affirmations. Toute passion véritable a-t-elle besoin d’une imagination puissante ? La rareté de ce pouvoir suffit-elle à expliquer celle de la passion ?
+- **Notions à revoir** — La ressemblance et la comparaison chez Hume, les rapports entre souvenir et invention chez Racine, l’envie et la revanche chez Balzac.
