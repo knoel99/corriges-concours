@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 **Introduction à l’optimisation convexe** — 4 heures, calculatrice autorisée. Les 44 questions portent sur l’existence, la caractérisation et l’approximation d’un minimum. La partie A établit des résultats d’analyse et les applique à la réfraction ; la partie B distingue trois notions de convexité. Les parties C et D, indépendantes entre elles, traitent respectivement des fonctions quadratiques et de la descente de gradient à pas fixe.
@@ -80,13 +82,17 @@ Pour $f(x,y)=(x-y)^3$, on a $\nabla f(x,y)=3(x-y)^2(1,-1)$. Tout point $(a,a)$ e
 ### Q8
 #### Solution
 
-L’origine appartient à $A=\{u:f(u)\le f(0)\}$. Par coercivité au seuil $m=f(0)+1$, il existe $a>0$ tel que $\|u\|\ge a$ entraîne $f(u)\ge m>f(0)$. Ainsi $A\subset B(0,a)$ : **$A$ est non vide et borné.**
+L’origine appartient à $A=\{u:f(u)\le f(0)\}$.
+
+Par coercivité au seuil $m=f(0)+1$, il existe $a>0$ tel que $\|u\|\ge a$ entraîne $f(u)\ge m>f(0)$. Ainsi $A\subset B(0,a)$ : **$A$ est non vide et borné.**
 
 ### Q9
 #### Solution
 
-Pour $u\notin A$, posons $\varepsilon=f(u)-f(0)>0$. La continuité en $u$ fournit $\delta>0$ tel que $\|v-u\|<\delta$ entraîne $|f(v)-f(u)|<\varepsilon/2$. En prenant $r=\delta/2$, cette implication vaut sur la boule fermée de rayon $r$. En particulier,
-$$\boxed{\|v-u\|\le r\ \Longrightarrow\ f(v)-f(u)\ge-\varepsilon/2}$$
+Pour $u\notin A$, posons $\varepsilon=f(u)-f(0)>0$. La continuité en $u$ fournit $\delta>0$ tel que $\|v-u\|<\delta$ entraîne $|f(v)-f(u)|<\varepsilon/2$.
+
+En prenant $r=\delta/2$, cette implication vaut sur la boule fermée de rayon $r$. En particulier, pour $\|v-u\|\le r$,
+$$\boxed{f(v)-f(u)\ge-\varepsilon/2}$$
 
 ### Q10
 #### Solution
@@ -98,7 +104,7 @@ f(v)-f(0)&=f(v)-f(u)+\varepsilon\\
 &\ge \varepsilon/2.
 \end{aligned}
 $$
-La borne est bien $\varepsilon/2$, et non $2\varepsilon$, qui serait impossible pour $v=u$. Comme cette borne est strictement positive, $v\notin A$. Donc
+Comme cette borne est strictement positive, $v\notin A$. Donc
 $$\boxed{B_F(u,r)\subset\mathbb R^2\setminus A}$$
 
 ### Q11
@@ -109,24 +115,32 @@ Tout $u\in\mathbb R^2\setminus A$ est centre d’une boule ouverte de rayon $r>0
 ### Q12
 #### Solution
 
-Dans $\mathbb R^2$, le fermé borné $A$ est compact. Il est non vide et $f$ est continue. Par le théorème des bornes atteintes, **il existe $u_*\in A$ tel que $f(u)\ge f(u_*)$ pour tout $u\in A$.**
+D’après Q8 et Q11, $A$ est une partie non vide, fermée et bornée de $\mathbb R^2$. La fonction $f$ est continue sur $A$.
+
+Par le théorème des bornes atteintes, **il existe $u_*\in A$ tel que $f(u)\ge f(u_*)$ pour tout $u\in A$.**
 
 ### Q13
 #### Solution
 
-Puisque $0\in A$, on a $f(0)\ge f(u_*)$. Pour $u\notin A$, on a $f(u)>f(0)$, donc $f(u)>f(u_*)$. Sur $A$, Q12 donne déjà la minoration cherchée. Ainsi **$f$ atteint en $u_*$ un minimum sur $\mathbb R^2$.**
+Puisque $0\in A$, on a $f(0)\ge f(u_*)$. Pour $u\notin A$, on a $f(u)>f(0)$, donc $f(u)>f(u_*)$.
+
+Sur $A$, Q12 donne déjà la minoration cherchée. Ainsi **$f$ atteint en $u_*$ un minimum sur $\mathbb R^2$.**
 
 ### IV – Application : loi de réfraction de la lumière de Descartes
 
 ### Q14
 #### Solution
 
-Notons $H=M_1=M_2$. Par orthogonalité, $A_iM^2=A_iH^2+HM^2$ pour chaque $i$. Les deux distances sont simultanément minimales en $H$ seulement. Les coefficients $n_i=c/v_i$ étant strictement positifs, **l’unique minimum du chemin optique est atteint en $M=H$.** Le trajet suit alors la normale à $P$ et les deux sinus sont nuls : la loi de Descartes est satisfaite.
+Notons $H=M_1=M_2$. Par orthogonalité, $A_iM^2=A_iH^2+HM^2$ pour chaque $i$. Les deux distances sont simultanément minimales en $H$ seulement.
+
+Les coefficients $n_i=c/v_i$ étant strictement positifs, **l’unique minimum du chemin optique est atteint en $M=H$.** Le trajet suit alors la normale à $P$ et les deux sinus sont nuls : la loi de Descartes est satisfaite.
 
 ### Q15
 #### Solution
 
-Posons $d_i=A_iM=\sqrt{(x-x_i)^2+y^2+z_i^2}$. Comme $A_i\notin P$, on a $d_i\ge |z_i|>0$. La racine carrée est de classe $C^1$ sur $]0,+\infty[$, donc $d_i$, puis $f=n_1d_1+n_2d_2$, sont de classe $C^1$. Par dérivation,
+Posons $d_i=A_iM=\sqrt{(x-x_i)^2+y^2+z_i^2}$. Comme $A_i\notin P$, on a $d_i\ge |z_i|>0$.
+
+La racine carrée est de classe $C^1$ sur $]0,+\infty[$, donc $d_i$, puis $f=n_1d_1+n_2d_2$, sont de classe $C^1$. Par dérivation,
 $$\boxed{\partial_x f(x,y)=\sum_{i=1}^2 n_i\frac{x-x_i}{d_i}}$$
 $$\boxed{\partial_y f(x,y)=y\sum_{i=1}^2\frac{n_i}{d_i}}$$
 
@@ -147,7 +161,7 @@ Le dernier membre tend vers $+\infty$ lorsque $\|(x,y)\|\to+\infty$. Avec la con
 
 En un minimum, les deux dérivées de Q15 sont nulles. Posons $w_i=n_i/d_i>0$. L’équation en $y$ s’écrit $(w_1+w_2)y=0$, donc $y=0$. L’équation en $x$ donne
 $$x=\frac{w_1x_1+w_2x_2}{w_1+w_2}.$$
-Cette moyenne à poids strictement positifs est strictement comprise entre les abscisses distinctes $x_1$ et $x_2$. **$M$ appartient donc au segment $[M_1M_2]$, et même à son intérieur relatif.**
+Cette moyenne à poids strictement positifs est strictement comprise entre les abscisses distinctes $x_1$ et $x_2$. **$M$ appartient donc au segment $[M_1M_2]$ et est distinct de ses extrémités.**
 
 ### Q18
 #### Solution
@@ -160,7 +174,9 @@ $$\boxed{n_1\frac{M_1M}{A_1M}=n_2\frac{M_2M}{A_2M}}$$
 ### Q19
 #### Solution
 
-Le minimum existe par Q13 et Q16. Le point $M$ de Q17 appartient au plan $y=0$, perpendiculaire à $P$ et contenant $A_1,A_2$. Dans le triangle $A_jM_jM$ rectangle en $M_j$, l’angle du rayon avec la normale vérifie $\sin(i_j)=M_jM/A_jM$. Q18 donne donc
+Le minimum existe par Q13 et Q16. Le point $M$ de Q17 appartient au plan $y=0$, perpendiculaire à $P$ et contenant $A_1,A_2$.
+
+Dans le triangle $A_jM_jM$ rectangle en $M_j$, l’angle du rayon avec la normale vérifie $\sin(i_j)=M_jM/A_jM$. Q18 donne donc
 $$\boxed{n_1\sin(i_1)=n_2\sin(i_2)}$$
 Les deux conditions de la loi de Descartes sont vérifiées au minimum du chemin optique, donc aussi au minimum de la durée $f/c$.
 
@@ -257,7 +273,9 @@ $$
 ### Q30
 #### Solution
 
-La fonction $f$ est polynomiale, donc de classe $C^1$. Avec $n$ de composantes $d,e$, les dérivées de $f$ sont respectivement $ax+by-d$ et $bx+cy-e$. Ainsi
+La fonction $f$ est polynomiale, donc de classe $C^1$.
+
+Avec $n$ de composantes $d,e$, les dérivées de $f$ sont respectivement $ax+by-d$ et $bx+cy-e$. Ainsi
 $$\boxed{\nabla f(u)=Mu-n}$$
 
 ### Q31
@@ -293,7 +311,12 @@ Pour $x=0$, cette dernière inégalité est automatique.
 #### Solution
 
 Le théorème spectral appliqué à $M$, réelle symétrique, fournit une base orthonormée de vecteurs propres. La matrice $P$ de leurs colonnes est orthogonale, et $D$ désignant la diagonale des valeurs propres correspondantes, $MP=PD$. Ainsi
-$$\boxed{M=PDP^{-1},\qquad P^{-1}=P^{\mathsf T}}$$
+$$
+\boxed{\begin{aligned}
+M&=PDP^{-1},\\
+P^{-1}&=P^{\mathsf T}.
+\end{aligned}}
+$$
 
 ### Q35
 #### Solution
@@ -312,7 +335,9 @@ Par Q33, $f$ est $(\lambda_{\min}/2)$-fortement convexe. Enfin, la forte convexi
 ### Q37
 #### Solution
 
-Posons $T=\operatorname{tr}(M)$ et $p=\det(M)$. Les valeurs propres réelles ont pour somme $T$ et pour produit $p$. Si $p>0$, elles sont de même signe, déterminé par $T$. Si $p=0$, elles sont $0$ et $T$. Si $p<0$, elles sont de signes opposés. Par Q35 et Q36 :
+Posons $T=\operatorname{tr}(M)$ et $p=\det(M)$. Les valeurs propres réelles ont pour somme $T$ et pour produit $p$.
+
+Si $p>0$, elles sont de même signe, déterminé par $T$. Si $p=0$, elles sont $0$ et $T$. Si $p<0$, elles sont de signes opposés. Par Q35 et Q36 :
 $$\boxed{f\text{ convexe}\ \Longleftrightarrow\ T\ge0\ \text{et}\ p\ge0}$$
 $$\boxed{f\text{ strictement ou fortement convexe}\ \Longleftrightarrow\ T>0\ \text{et}\ p>0}$$
 
