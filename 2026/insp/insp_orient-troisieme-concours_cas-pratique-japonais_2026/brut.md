@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette cinquième épreuve d’admissibilité de la voie Orient, commune au concours interne et au troisième concours, dure trois heures (coefficient 2). Le conseiller politique de l’ambassade de France au Japon prépare en japonais les éléments de langage du représentant français et un mémorandum à remettre à la délégation japonaise. Les quatre pièces portent sur la réforme japonaise du droit de la famille, la coopération au titre de la convention de La Haye et les modalités de visite et de remise de l’enfant en droit français.
@@ -21,7 +23,8 @@ Cette cinquième épreuve d’admissibilité de la voie Orient, commune au conco
 - **冒頭**　本日は協議の機会をいただき、ありがとうございます。父母の別居後も、子どもが安心してそれぞれの親との関係を保てるよう、子どもの利益を第一に、日仏の実務協力を進めたいと考えます。
 - **日本の法改正**　2026年4月1日施行の民法等の改正を歓迎します。改正法は、離婚後の親権を父母の双方又は一方に認める枠組みを設け、婚姻中の別居における親子交流のルールも明確にしています。家庭裁判所の手続中に交流を試行できる仕組みにも注目しています。
 - **子どもの利益と安全**　交流の方法を決める際には、子どもの年齢や発達の程度に応じて意見を聴き、生活状況と心身の状態を考慮することが大切です。家庭内暴力（DV）や虐待のおそれがある場合には、子どもと被害のおそれのある親の保護を優先します。
-- **交流の再開に向けた協力**　面会が実現しない場合には、取決めの有無と実施に至らなかった事情を確認し、適切な支援につなげることを提案します。フランスでは、裁判官が面会場所を指定し、第三者の援助を得て安全に子どもを引き渡す方法を定めることができます。日本側の取組も伺いながら、面会場所の確保や支援員を介した引渡しの方法を協議したいと思います。
+- **交流の再開に向けた協力**　面会が実現しない場合には、取決めの有無と実施に至らなかった事情を確認し、適切な支援につなげることを提案します。
+- **面会と引渡し**　フランスでは、子どもの利益のために必要なとき、裁判官は理由を具体的に示して、指定の施設で面会を行うよう決定できます。直接の引渡しで親の一方に危険が及ぶ場合などには、信頼できる第三者の協力を得ることもできます。日本側の取組も伺いながら、面会場所の確保や支援員を介した引渡しの方法を協議したいと思います。
 - **国境を越える事案**　ハーグ条約には、国境を越えた親子交流のための協力の枠組みがあります。支援の対象となる事案では、両国の中央当局が連携し、当事者の意向と安全を確認した上で、専門の調停や交流支援の利用を促したいと考えます。
 - **結び**　本日は、双方の連絡担当者の指名、日仏両言語での案内の整備、交流支援の試行について、具体化に向けた協議をお願いしたいと思います。お手元の覚書について、日本側のご意見をお聞かせいただければ幸いです。
 
@@ -63,8 +66,4 @@ DVや虐待のおそれがある場合は、事案に応じて配偶者暴力相
 
 **5　試行と検証**
 
-日本側には、連絡担当者の指名と、利用できる支援機関及び面会施設に関する情報の提供をお願いしたい。フランス側も連絡担当者を指名し、フランスの制度と支援実務に関する情報を提供する。作業部会は支援の手順を協議し、個別の交流条件は当事者の合意又は権限を有する機関の判断により定める。双方で対象地域、協力団体及び費用の扱いを確認した上で、上記の支援策を試行することを提案する。試行開始から6か月後をめどに、相談から支援開始までの期間、交流の実施・継続状況及び安全上の理由による中止・見直しの状況を、個人を特定できない形で集計し、作業部会で改善点を協議する。
-
-## Bilan
-
-Les éléments de langage sollicitent un accord sur les suites de la réunion. Le mémorandum donne à cet accord un contenu précis, de l’examen du refus au suivi des rencontres, en mobilisant les autorités et les structures compétentes pour chaque situation.
+日本側には、連絡担当者の指名と、利用できる支援機関及び面会施設に関する情報の提供をお願いしたい。フランス側も連絡担当者を指名し、フランスの制度と支援実務に関する情報を提供する。作業部会は支援の手順を協議する。個別の交流条件は、当事者が合意により定めるか、権限を有する機関が決定する。双方で対象地域、協力団体及び費用の扱いを確認した上で、上記の支援策を試行することを提案する。試行開始から6か月後をめどに、相談から支援開始までの期間、交流の実施・継続状況及び安全上の理由による中止・見直しの状況を、個人を特定できない形で集計し、作業部会で改善点を協議する。
