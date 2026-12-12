@@ -4,9 +4,11 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de mathématiques du diplôme national du brevet, série générale, session 2021, centres Métropole, La Réunion, Antilles et Guyane (code 21GENMATMEAG1). Durée 2 h, 100 points répartis en cinq exercices de 20 points ; calculatrice autorisée ; toutes les réponses doivent être justifiées et les traces de recherche sont prises en compte.
+Épreuve de mathématiques du diplôme national du brevet, série générale, session 2021, centres Métropole, La Réunion, Antilles et Guyane (code 21GENMATMEAG1). Durée 2 h, 100 points répartis en cinq exercices de 20 points. Les calculatrices avec mode examen actif ou sans mémoire de type collège sont autorisées. Les réponses doivent être justifiées, sauf pour le QCM de l'exercice 3. Les traces de recherche sont prises en compte.
 
 Thèmes mobilisés : statistiques et tableur (exercice 1) ; proportionnalité, arithmétique (PGCD) et théorème de Thalès (exercice 2) ; probabilités et transformations du plan, sous forme de QCM (exercice 3) ; calcul littéral, équation produit et programmation Scratch (exercice 4) ; pourcentages, trapèze et volumes (exercice 5).
 
@@ -18,7 +20,7 @@ Les températures moyennes mensuelles, en degrés Celsius, occupent les cellules
 
 | Mois | J | F | M | A | M | J | J | A | S | O | N | D |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Température | 4,4 | 7,8 | 9,8 | 11,2 | 13,4 | 19,4 | 22,6 | 20,5 | 17,9 | 14,4 | 8,2 | 7,8 |
+| Température | 4,4 | 7,8 | 9,6 | 11,2 | 13,4 | 19,4 | 22,6 | 20,5 | 17,9 | 14,4 | 8,2 | 7,8 |
 
 La cellule N2 doit recevoir la moyenne annuelle.
 
@@ -52,13 +54,13 @@ La formule équivalente `=SOMME(B2:M2)/12` convient aussi.
 
 On additionne les douze valeurs du tableau :
 
-$$4{,}4+7{,}8+9{,}8+11{,}2+13{,}4+19{,}4+22{,}6+20{,}5+17{,}9+14{,}4+8{,}2+7{,}8 = 157{,}4$$
+$$4{,}4+7{,}8+9{,}6+11{,}2+13{,}4+19{,}4+22{,}6+20{,}5+17{,}9+14{,}4+8{,}2+7{,}8 = 157{,}2$$
 
 La moyenne annuelle est ce total divisé par 12 :
 
-$$\frac{157{,}4}{12} \approx 13{,}1167$$
+$$\frac{157{,}2}{12} = 13{,}1$$
 
-$$\boxed{13{,}1\ ^\circ\text{C} \text{ (arrondi au dixième)}}$$
+$$\boxed{13{,}1\ ^\circ\text{C}}$$
 
 La valeur annoncée dans l'énoncé est bien retrouvée.
 
@@ -118,7 +120,7 @@ $$\boxed{1\,;\ 2\,;\ 3\,;\ 6\,;\ 9\,;\ 18}$$
 ### Q3.c
 #### Solution
 
-Le plus grand nombre de groupes est le plus grand diviseur commun à 126 et 90, c'est-à-dire leur PGCD. D'après la question précédente :
+Pour répartir tous les élèves avec le même nombre de garçons et le même nombre de filles dans chaque groupe, le nombre de groupes doit diviser à la fois 126 et 90. Le plus grand nombre de groupes possible est donc le plus grand diviseur commun (PGCD) trouvé à la question précédente.
 
 $$\mathrm{PGCD}(126\,;\,90) = 18$$
 
@@ -149,6 +151,8 @@ La Gyrotour mesure 45 m de hauteur.
 
 ## Exercice 3 — QCM : probabilités et transformations
 
+### Partie A
+
 ### Q1
 #### Solution
 
@@ -168,6 +172,8 @@ Il y a 3 jetons bleus sur 16. La probabilité de ne pas tirer un jeton bleu est 
 $$1 - \frac{3}{16} = \frac{13}{16}$$
 
 $$\boxed{\text{Réponse A}}$$
+
+### Partie B
 
 ### Q3
 #### Solution
@@ -225,12 +231,12 @@ Le programme se lit : choisir un nombre, prendre son carré, ajouter son triple,
 
 ```text
 1  quand le drapeau vert est cliqué
-2  demander « Choisir un nombre » et attendre
-3  mettre x à réponse
+2  demander « Choisis un nombre » et attendre
+3  mettre x à Réponse
 4  mettre y à x * x
 5  mettre z à y + (x * 3)
 6  mettre Résultat à (z - 10)
-7  dire « Le nombre final est » et Résultat pendant 2 secondes
+7  dire (regroupe « Le nombre final est » et Résultat) pendant 2 secondes
 ```
 
 En ligne 5, les deux cases vides reçoivent `x` et `3` (dans un ordre quelconque) ; en ligne 6, elles reçoivent `z` et `10`.
@@ -260,17 +266,10 @@ On cherche les nombres $x$ tels que le résultat soit nul :
 
 $$(x + 5)(x - 2) = 0$$
 
-Un produit est nul si et seulement si l'un de ses facteurs est nul :
+Un produit est nul si et seulement si au moins un de ses facteurs est nul. On distingue donc deux cas.
 
-$$x + 5 = 0$$
-
-$$x - 2 = 0$$
-
-C'est-à-dire :
-
-$$x = -5$$
-
-$$x = 2$$
+- Si $x + 5 = 0$, alors $x = -5$.
+- Si $x - 2 = 0$, alors $x = 2$.
 
 $$\boxed{\text{Il faut choisir } -5 \text{ ou } 2}$$
 
@@ -283,14 +282,20 @@ La diminution entre 2007 et 2017 est de 6,5 % de la production de 2007, soit :
 
 $$5{,}2 \times \frac{6{,}5}{100} = 0{,}338$$
 
-$$\boxed{0{,}338\ \text{t} \approx 338\ \text{kg par habitant}}$$
+$$\boxed{0{,}338\ \text{t} = 338\ \text{kg par habitant}}$$
 
 ### Q2.a
 #### Solution
 
-Le trapèze ABCD a pour petit côté AD = 39 cm et pour grand côté CB = 67 cm. Les droites (AB) et (DH) sont perpendiculaires au grand côté (CB), donc le quadrilatère ADHB est un rectangle et HB = AD = 39 cm. Le point H appartient au segment [CB], donc :
+Le trapèze ABCD a pour petit côté AD = 39 cm et pour grand côté CB = 67 cm. Le quadrilatère ADHB a trois angles droits, en A, en B et en H. C'est donc un rectangle et HB = AD = 39 cm. Le point H appartient au segment [CB], donc :
 
-$$CH = CB - HB = 67 - 39 = 28$$
+$$
+\begin{aligned}
+CH &= CB - HB \\
+   &= 67 - 39 \\
+   &= 28
+\end{aligned}
+$$
 
 $$\boxed{CH = 28\ \text{cm}}$$
 
@@ -331,7 +336,7 @@ Le composteur est composé de deux solides.
 
 $$V_{\text{prisme}} = 2\,385 \times 70 = 166\,950\ \text{cm}^3$$
 
-**Le pavé droit** a pour dimensions 70 cm de largeur, 67 cm de profondeur et pour hauteur la hauteur totale diminuée de celle du prisme :
+**Le pavé droit** mesure 70 cm de largeur et 67 cm de profondeur. Pour obtenir sa hauteur, on retranche la hauteur du trapèze (45 cm) de la hauteur totale du composteur (1,1 m, soit 110 cm).
 
 $$110 - 45 = 65\ \text{cm}$$
 
@@ -356,4 +361,4 @@ Cette contenance est proche de 0,5 m³ : l'affirmation « il a une contenance d'
 - **QCM** (exercice 3) : probabilité d'un événement et de son contraire ; lecture d'une figure à vingt motifs pour une symétrie axiale et une rotation ; effet d'une homothétie de rapport $k$ sur les aires (facteur $k^2$).
 - **Calcul littéral et Scratch** (exercice 4) : traduire un programme de calcul en expression littérale, développer un produit de deux binômes, résoudre une équation produit nul.
 - **Volumes et pourcentages** (exercice 5) : calcul d'un pourcentage de diminution ; trapèze rectangle décomposé en un rectangle et un triangle rectangle pour appliquer Pythagore ; volume d'un prisme droit (aire de base × hauteur) et d'un pavé droit, avec conversion des cm³ en m³.
-- **Points de vigilance** : justifier chaque réponse (consigne générale du sujet), arrondir comme demandé, et ne pas oublier les unités.
+- **Points de vigilance** : justifier les réponses sauf au QCM de l'exercice 3, arrondir comme demandé, et ne pas oublier les unités.

@@ -4,9 +4,11 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de mathématiques du diplôme national du brevet, série générale, session 2021, centres Métropole, La Réunion, Antilles et Guyane (code 21GENMATMEAG1). Durée 2 h, 100 points répartis en cinq exercices de 20 points ; calculatrice autorisée ; toutes les réponses doivent être justifiées et les traces de recherche sont prises en compte.
+Épreuve de mathématiques du diplôme national du brevet, série générale, session 2021, centres Métropole, La Réunion, Antilles et Guyane (code 21GENMATMEAG1). Durée 2 h, 100 points répartis en cinq exercices de 20 points. Les calculatrices avec mode examen actif ou sans mémoire de type collège sont autorisées. Les réponses doivent être justifiées, sauf pour le QCM de l'exercice 3. Les traces de recherche sont prises en compte.
 
 **Découpage et notions mobilisées :**
 
@@ -26,7 +28,7 @@ Les températures (en °C) occupent les cellules B2 à M2 :
 
 | Mois | J | F | M | A | M | J | J | A | S | O | N | D |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Température | 4,4 | 7,8 | 9,8 | 11,2 | 13,4 | 19,4 | 22,6 | 20,5 | 17,9 | 14,4 | 8,2 | 7,8 |
+| Température | 4,4 | 7,8 | 9,6 | 11,2 | 13,4 | 19,4 | 22,6 | 20,5 | 17,9 | 14,4 | 8,2 | 7,8 |
 
 ### Q1
 > [!INDICATION]
@@ -76,24 +78,24 @@ La formule équivalente `=SOMME(B2:M2)/12` convient aussi.
 
 ### Q4
 > [!INDICATION]
-> Additionner les douze températures du tableau, puis diviser le total par 12. Arrondir le quotient au dixième pour retrouver la valeur annoncée par l'énoncé.
+> Additionner les douze températures du tableau, puis diviser le total par 12. Comparer le quotient à la valeur annoncée dans l'énoncé.
 
 #### Solution
 
 On additionne les douze valeurs du tableau :
 
-$$4{,}4+7{,}8+9{,}8+11{,}2+13{,}4+19{,}4+22{,}6+20{,}5+17{,}9+14{,}4+8{,}2+7{,}8 = 157{,}4$$
+$$4{,}4+7{,}8+9{,}6+11{,}2+13{,}4+19{,}4+22{,}6+20{,}5+17{,}9+14{,}4+8{,}2+7{,}8 = 157{,}2$$
 
 La moyenne annuelle est ce total divisé par 12 :
 
-$$\frac{157{,}4}{12} \approx 13{,}1167$$
+$$\frac{157{,}2}{12} = 13{,}1$$
 
-$$\boxed{13{,}1\ ^\circ\text{C} \text{ (arrondi au dixième)}}$$
+$$\boxed{13{,}1\ ^\circ\text{C}}$$
 
 La valeur annoncée dans l'énoncé est bien retrouvée.
 
 > [!PIEGE]
-> Diviser par 12 (nombre de mois) et non par le nombre de valeurs lues à la main ; le total se contrôle en le comparant à l'ordre de grandeur $12 \times 13 \approx 156$.
+> Compter les douze mois, même lorsque deux températures sont identiques. Février et décembre comptent chacun pour une valeur. Le total doit être proche de $12 \times 13 = 156$.
 
 ### Q5
 > [!INDICATION]
@@ -121,7 +123,7 @@ $$\boxed{10\ \%}$$
 
 ## Exercice 2 — Le Futuroscope
 
-**Rappel de cours.** Un **diviseur commun** à deux entiers divise leur PGCD (plus grand diviseur commun). Pour le calculer, on décompose chaque nombre en produit de facteurs premiers, puis on multiplie les facteurs premiers communs affectés de leur plus petit exposant. Le **théorème de Thalès** s'applique quand deux droites parallèles coupent deux droites sécantes : les rapports de longueurs correspondants sont égaux.
+**Rappel de cours.** Un **diviseur commun** à deux entiers divise chacun d'eux. Le plus grand de leurs diviseurs communs s'appelle leur **PGCD**. Le **théorème de Thalès** s'applique quand deux droites parallèles coupent deux droites sécantes : les rapports de longueurs correspondants sont égaux.
 
 ### Q1
 > [!INDICATION]
@@ -189,7 +191,7 @@ $$\boxed{1\,;\ 2\,;\ 3\,;\ 6\,;\ 9\,;\ 18}$$
 
 #### Solution
 
-Le plus grand nombre de groupes est le plus grand diviseur commun à 126 et 90, c'est-à-dire leur PGCD. D'après la question précédente :
+Pour répartir tous les élèves avec le même nombre de garçons et le même nombre de filles dans chaque groupe, le nombre de groupes doit diviser à la fois 126 et 90. Le plus grand nombre de groupes possible est donc le plus grand diviseur commun (PGCD) trouvé à la question précédente.
 
 $$\mathrm{PGCD}(126\,;\,90) = 18$$
 
@@ -202,7 +204,7 @@ $$90 \div 18 = 5 \text{ filles}$$
 $$\boxed{18 \text{ groupes, avec } 7 \text{ garçons et } 5 \text{ filles par groupe}}$$
 
 > [!METHODE]
-> Un partage équitable en groupes identiques (même nombre de garçons et même nombre de filles dans chaque groupe) utilise le PGCD des deux effectifs. Le nombre de groupes est le PGCD ; les effectifs par groupe sont les quotients.
+> Chaque diviseur commun des deux effectifs donne un nombre possible de groupes de même composition. Le PGCD donne le nombre maximal de groupes. On divise ensuite chaque effectif par le nombre de groupes choisi.
 
 ### Q4
 > [!INDICATION]
@@ -232,7 +234,9 @@ La Gyrotour mesure 45 m de hauteur.
 
 ## Exercice 3 — QCM : probabilités et transformations
 
-**Rappel de cours.** Dans une situation d'équiprobabilité, la probabilité d'un événement est le quotient du nombre de cas favorables par le nombre de cas possibles. La probabilité de l'événement contraire est $1 - p$. Une symétrie axiale conserve les distances ; une rotation de centre O transforme un motif en un motif situé à la même distance de O ; une homothétie de rapport $k$ multiplie les longueurs par $k$ et les aires par $k^2$.
+**Rappel de cours.** Dans une situation d'équiprobabilité, la probabilité d'un événement est le quotient du nombre de cas favorables par le nombre de cas possibles. La probabilité de l'événement contraire est $1 - p$. Une symétrie axiale conserve les distances ; une rotation de centre O transforme un motif en un motif situé à la même distance de O ; une homothétie de rapport positif $k$ multiplie les longueurs par $k$ et les aires par $k^2$.
+
+### Partie A
 
 ### Q1
 > [!INDICATION]
@@ -266,9 +270,11 @@ $$\boxed{\text{Réponse A}}$$
 > [!METHODE]
 > Pour « au moins un » ou « ne pas », penser à l'événement contraire : $P(\overline{A}) = 1 - P(A)$.
 
+### Partie B
+
 ### Q3
 > [!INDICATION]
-> Repérer l'axe (d) sur la figure : c'est la droite horizontale qui passe par le centre O. La symétrie par rapport à cet axe échange les motifs du haut et du bas ; chercher le motif du bas situé à la même distance de l'axe que le motif 20.
+> Repérer l'axe horizontal (d) qui passe par O. Chercher le motif situé à la verticale du motif 20, de l'autre côté de l'axe et à la même distance de celui-ci.
 
 #### Solution
 
@@ -277,7 +283,7 @@ La droite (d) est l'axe horizontal passant par le centre O de la figure. La sym�
 $$\boxed{\text{Réponse A : le motif 17}}$$
 
 > [!PIEGE]
-> Le motif 15 est en bas à droite : c'est le symétrique du motif 13 par rapport à (d), pas celui du motif 20.
+> Le motif 15, en bas à droite, est le symétrique du motif 12 par rapport à (d). Le motif 13 a pour symétrique le motif 14.
 
 ### Q4
 > [!INDICATION]
@@ -342,7 +348,7 @@ $$9 + (-9) - 10 = -10$$
 $$\boxed{-10}$$
 
 > [!PIEGE]
-> Écrire $(-3)^2 = -9$ : le carré d'un nombre négatif est positif. Les parenthèses autour de −3 sont indispensables.
+> Les parenthèses autour de −3 sont indispensables. On a $(-3)^2 = 9$, tandis que $-3^2 = -9$.
 
 ### Q3
 > [!INDICATION]
@@ -354,12 +360,12 @@ Le programme se lit : choisir un nombre, prendre son carré, ajouter son triple,
 
 ```text
 1  quand le drapeau vert est cliqué
-2  demander « Choisir un nombre » et attendre
-3  mettre x à réponse
+2  demander « Choisis un nombre » et attendre
+3  mettre x à Réponse
 4  mettre y à x * x
 5  mettre z à y + (x * 3)
 6  mettre Résultat à (z - 10)
-7  dire « Le nombre final est » et Résultat pendant 2 secondes
+7  dire (regroupe « Le nombre final est » et Résultat) pendant 2 secondes
 ```
 
 En ligne 5, les deux cases vides reçoivent `x` et `3` (dans un ordre quelconque) ; en ligne 6, elles reçoivent `z` et `10`.
@@ -396,7 +402,7 @@ On retrouve bien l'expression de la question précédente : le résultat peut s'
 
 ### Q4.c
 > [!INDICATION]
-> Écrire que le résultat vaut 0, puis utiliser la forme factorisée de la question précédente. Une équation produit nul se résout en annulant séparément chaque facteur : il y a deux solutions, ne pas en oublier une.
+> Écrire que le résultat vaut 0, puis utiliser la forme factorisée de la question précédente. Chercher pour quelle valeur de $x$ chacun des facteurs s'annule.
 
 #### Solution
 
@@ -404,17 +410,10 @@ On cherche les nombres $x$ tels que le résultat soit nul :
 
 $$(x + 5)(x - 2) = 0$$
 
-Un produit est nul si et seulement si l'un de ses facteurs est nul :
+Un produit est nul si et seulement si au moins un de ses facteurs est nul. On distingue donc deux cas.
 
-$$x + 5 = 0$$
-
-$$x - 2 = 0$$
-
-C'est-à-dire :
-
-$$x = -5$$
-
-$$x = 2$$
+- Si $x + 5 = 0$, alors $x = -5$.
+- Si $x - 2 = 0$, alors $x = 2$.
 
 $$\boxed{\text{Il faut choisir } -5 \text{ ou } 2}$$
 
@@ -435,25 +434,31 @@ La diminution entre 2007 et 2017 est de 6,5 % de la production de 2007, soit :
 
 $$5{,}2 \times \frac{6{,}5}{100} = 0{,}338$$
 
-$$\boxed{0{,}338\ \text{t} \approx 338\ \text{kg par habitant}}$$
+$$\boxed{0{,}338\ \text{t} = 338\ \text{kg par habitant}}$$
 
 > [!METHODE]
 > Pourcentage de diminution : diminution = valeur initiale × taux. La valeur initiale est celle de 2007, pas celle de 2017.
 
 ### Q2.a
 > [!INDICATION]
-> Repérer sur la figure le quadrilatère formé par le petit côté, le segment [DH] et le grand côté. Montrer qu'il s'agit d'un rectangle pour reporter la longueur du petit côté sur le grand côté, puis lire la différence.
+> Repérer le quadrilatère ADHB et utiliser les angles droits codés sur la figure pour établir que c'est un rectangle. Quelle longueur peut-on alors retrancher à CB pour obtenir CH ?
 
 #### Solution
 
-Le trapèze ABCD a pour petit côté AD = 39 cm et pour grand côté CB = 67 cm. Les droites (AB) et (DH) sont perpendiculaires au grand côté (CB), donc le quadrilatère ADHB est un rectangle et HB = AD = 39 cm. Le point H appartient au segment [CB], donc :
+Le trapèze ABCD a pour petit côté AD = 39 cm et pour grand côté CB = 67 cm. Le quadrilatère ADHB a trois angles droits, en A, en B et en H. C'est donc un rectangle et HB = AD = 39 cm. Le point H appartient au segment [CB], donc :
 
-$$CH = CB - HB = 67 - 39 = 28$$
+$$
+\begin{aligned}
+CH &= CB - HB \\
+   &= 67 - 39 \\
+   &= 28
+\end{aligned}
+$$
 
 $$\boxed{CH = 28\ \text{cm}}$$
 
 > [!PIEGE]
-> CH n'est pas la moitié de 67 − 39 : le trapèze n'est pas isocèle, H n'est pas au milieu du grand côté. La figure indique les angles droits en A et en B.
+> Le sommet A est à la verticale de B. Toute la différence de longueur entre les deux bases se retrouve donc du côté de C. Il serait faux de la diviser par deux.
 
 ### Q2.b
 > [!INDICATION]
@@ -494,7 +499,7 @@ $$\boxed{\mathcal{A} = 2\,385\ \text{cm}^2}$$
 
 ### Q2.d
 > [!INDICATION]
-> Décomposer le composteur en deux solides : le prisme droit, dont la base est le trapèze, et le pavé droit placé dessous. Pour le pavé, la hauteur n'est pas la hauteur totale : c'est la hauteur totale diminuée de celle du prisme. Calculer chaque volume, les additionner, puis convertir le total en mètres cubes.
+> Décomposer le composteur en deux solides, le prisme droit de base ABCD et le pavé droit placé dessous. Pour trouver la hauteur du pavé, retrancher de la hauteur totale celle du trapèze. Calculer chaque volume, les additionner, puis convertir le total en mètres cubes.
 
 #### Solution
 
@@ -504,7 +509,7 @@ Le composteur est composé de deux solides.
 
 $$V_{\text{prisme}} = 2\,385 \times 70 = 166\,950\ \text{cm}^3$$
 
-**Le pavé droit** a pour dimensions 70 cm de largeur, 67 cm de profondeur et pour hauteur la hauteur totale diminuée de celle du prisme :
+**Le pavé droit** mesure 70 cm de largeur et 67 cm de profondeur. Pour obtenir sa hauteur, on retranche la hauteur du trapèze (45 cm) de la hauteur totale du composteur (1,1 m, soit 110 cm).
 
 $$110 - 45 = 65\ \text{cm}$$
 
@@ -526,14 +531,14 @@ Cette contenance est proche de 0,5 m³ : l'affirmation « il a une contenance d'
 > Solide composé : le découper en solides usuels, calculer chaque volume séparément, puis additionner. Toujours repérer la hauteur propre à chaque partie avant de multiplier.
 
 > [!PIEGE]
-> Deux erreurs classiques : prendre 110 cm comme hauteur du pavé (oublier de retirer les 45 cm du prisme) et se tromper dans la conversion (1 m³ = 1 000 000 cm³, donc 471 800 cm³ = 0,4718 m³ et non 47,18 m³).
+> Deux erreurs classiques : prendre 110 cm comme hauteur du pavé (oublier de retirer les 45 cm de hauteur du trapèze) et se tromper dans la conversion (1 m³ = 1 000 000 cm³, donc 471 800 cm³ = 0,4718 m³ et non 47,18 m³).
 
 ## Bilan
 
 **Méthodes à retenir :**
 
 - **Statistiques et tableur** (exercice 1) : moyenne = somme divisée par l'effectif ; étendue = maximum − minimum ; fonction `MOYENNE` sur une plage ; pourcentage d'évolution rapporté à la valeur initiale.
-- **Arithmétique** (exercice 2) : décomposition en facteurs premiers, diviseurs communs construits avec les exposants minimaux, PGCD pour un partage équitable.
+- **Arithmétique** (exercice 2) : décomposition en facteurs premiers, diviseurs communs obtenus en combinant les facteurs communs sans dépasser leurs exposants dans chaque nombre, PGCD pour former le plus grand nombre de groupes de même composition.
 - **Thalès** (exercice 2) : identifier deux droites parallèles (deux perpendiculaires à une même troisième), écrire les rapports dans le bon ordre, et prendre la longueur totale de l'ombre depuis le point de départ.
 - **Transformations et probabilités** (exercice 3) : événement contraire, symétrie axiale, angle entre motifs voisins ($360°$/nombre de motifs par couronne), homothétie et effet sur les aires (rapport au carré).
 - **Calcul littéral et algorithmique** (exercice 4) : traduire un programme en expression, double distributivité, équation produit nul avec ses deux solutions.
@@ -543,4 +548,4 @@ Cette contenance est proche de 0,5 m³ : l'affirmation « il a une contenance d'
 
 **Questions classiques transposables** : lecture d'un tableau et moyenne (exercice 1) ; partage équitable par le PGCD et hauteur inaccessible par les ombres (exercice 2) ; QCM de probabilités et de transformations (exercice 3) ; programme de calcul, Scratch et équation produit (exercice 4) ; solide composé d'un prisme et d'un pavé avec vérification d'une contenance annoncée (exercice 5).
 
-**Points de vigilance transversaux** : justifier chaque réponse comme l'exige la consigne générale, arrondir comme demandé, écrire les unités, et vérifier l'ordre de grandeur des résultats (une hauteur de tour de 45 m, un composteur de 0,47 m³, un pourcentage de 10 % sont plausibles).
+**Points de vigilance transversaux** : justifier les réponses sauf au QCM de l'exercice 3, arrondir comme demandé, écrire les unités, et vérifier l'ordre de grandeur des résultats (une hauteur de tour de 45 m, un composteur de 0,47 m³, un pourcentage de 10 % sont plausibles).
