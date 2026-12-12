@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) (septembre) — Asie jour 1 5 septembre juin 2025 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Asie, jour 1, 5 septembre 2025 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -109,13 +111,16 @@ $$
 
 #### Solution
 
-| Point | Coordonnées |
-|---|---|
-| $A$ | $(0\,;0\,;0)$ |
-| $B$ | $(1\,;0\,;0)$ |
-| $G$ | $(1\,;1\,;1)$ |
-| $I$ | $\left(\frac12\,;0\,;0\right)$ |
-| $J$ | $\left(1\,;\frac12\,;\frac12\right)$ |
+$$
+\begin{array}{c|c}
+\text{Point} & \text{Coordonnées}\\ \hline
+A & (0\,;0\,;0)\\
+B & (1\,;0\,;0)\\
+G & (1\,;1\,;1)\\
+I & \left(\frac12\,;0\,;0\right)\\
+J & \left(1\,;\frac12\,;\frac12\right)
+\end{array}
+$$
 
 ### Q2.a
 
@@ -356,14 +361,21 @@ La note moyenne vaut donc **$-1{,}25$ point**.
 
 L’arbre part de $A_1$, événement de probabilité 1. Pour chaque nœud, la branche conduisant à l’événement contraire porte le complément à 1 de l’autre probabilité.
 
-| Départ | Arrivée | Probabilité sur la branche |
-|---|---|---|
-| $A_1$ | $A_2$ | $0{,}3$ |
-| $A_1$ | $\overline{A_2}$ | $0{,}7$ |
-| $A_2$ | $A_3$ | $0{,}3$ |
-| $A_2$ | $\overline{A_3}$ | $0{,}7$ |
-| $\overline{A_2}$ | $A_3$ | $0{,}7$ |
-| $\overline{A_2}$ | $\overline{A_3}$ | $0{,}3$ |
+$$
+A_1
+\begin{cases}
+\xrightarrow{0{,}3} A_2
+  \begin{cases}
+  \xrightarrow{0{,}3} A_3\\
+  \xrightarrow{0{,}7} \overline{A_3}
+  \end{cases}\\[1em]
+\xrightarrow{0{,}7} \overline{A_2}
+  \begin{cases}
+  \xrightarrow{0{,}7} A_3\\
+  \xrightarrow{0{,}3} \overline{A_3}
+  \end{cases}
+\end{cases}
+$$
 
 ### Q2
 
@@ -409,16 +421,25 @@ $$
 
 #### Solution
 
-Les probabilités du premier niveau sont $p_n$ et son complément. On applique ensuite les deux règles de transition de l’énoncé.
+Les probabilités du premier niveau sont $p_n$ et son complément. Pour $n\ge 2$, on applique ensuite les deux règles de transition de l’énoncé.
 
-| Départ | Arrivée | Probabilité sur la branche |
-|---|---|---|
-| Racine | $A_n$ | $p_n$ |
-| Racine | $\overline{A_n}$ | $1-p_n$ |
-| $A_n$ | $A_{n+1}$ | $0{,}3$ |
-| $A_n$ | $\overline{A_{n+1}}$ | $0{,}7$ |
-| $\overline{A_n}$ | $A_{n+1}$ | $0{,}7$ |
-| $\overline{A_n}$ | $\overline{A_{n+1}}$ | $0{,}3$ |
+$$
+\text{Racine}
+\begin{cases}
+\xrightarrow{p_n} A_n
+  \begin{cases}
+  \xrightarrow{0{,}3} A_{n+1}\\
+  \xrightarrow{0{,}7} \overline{A_{n+1}}
+  \end{cases}\\[1em]
+\xrightarrow{1-p_n} \overline{A_n}
+  \begin{cases}
+  \xrightarrow{0{,}7} A_{n+1}\\
+  \xrightarrow{0{,}3} \overline{A_{n+1}}
+  \end{cases}
+\end{cases}
+$$
+
+Pour $n=1$, la branche vers $\overline{A_1}$ a un poids nul. On ne peut donc pas conditionner par $\overline{A_1}$. Seules les branches issues de $A_1$ interviennent, comme en partie A.
 
 ### Q2.a
 
@@ -495,7 +516,9 @@ $$
 
 Depuis $A_n$, la probabilité de passer à $\overline{A_{n+1}}$ vaut $x$. La branche complémentaire porte donc $1-x$.
 
-Depuis $\overline{A_n}$, la branche vers $A_{n+1}$ porte $x$. On additionne les probabilités des deux chemins, celui issu de $\overline{A_1}$ contribuant pour zéro au premier rang.
+Au premier rang, $A_1$ est certain, donc $p_2=1-x$. Le conditionnement par $\overline{A_1}$ n’est pas défini.
+
+Pour $n\ge 2$, la branche de $\overline{A_n}$ vers $A_{n+1}$ porte $x$. La somme des probabilités des deux chemins donne la relation suivante, qui reste valable pour $n=1$.
 
 $$
 p_{n+1}=(1-x)p_n+x(1-p_n).
