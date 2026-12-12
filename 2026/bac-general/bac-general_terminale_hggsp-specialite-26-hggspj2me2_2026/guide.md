@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2026 dure quatre heures, sans calculatrice ni dictionnaire. Vous devez **indiquer le numéro du sujet choisi, rédiger une seule dissertation et traiter l’étude critique de documents**. Chaque exercice vaut 10 points. Ce corrigé propose un plan possible pour chacun des trois travaux.
@@ -88,7 +90,7 @@ Le raisonnement part des moyens dont dispose l’État, examine la contribution 
 ##### Solution
 
 - **III.1 — La coopération internationale relie engagements publics, expertise et transformation de la production.** Le protocole de Montréal de 1987 organise la réduction des substances qui appauvrissent la couche d’ozone. Les pays en développement bénéficient d’un appui financier, et des industriels doivent mettre en œuvre des solutions de substitution. Pour le climat, l’accord de Paris de 2015 règle notamment la communication périodique de contributions que chaque partie détermine. Les choix énergétiques et la diversité des moyens d’action rendent plus difficile l’addition d’efforts suffisants. Le retrait américain devenu effectif en 2020 et le retour en 2021 illustrent la dépendance aux choix politiques nationaux.
-- **III.2 — Le contrôle des engagements fait intervenir les territoires et le juge.** La commune littorale de Grande-Synthe conteste l’insuffisance de la trajectoire climatique française. En 2021, le Conseil d’État enjoint au gouvernement de prendre des mesures supplémentaires. Suivez la chaîne des responsabilités dans le paragraphe. La commune défend un territoire exposé, le juge contrôle les obligations applicables et le gouvernement dispose des instruments pour infléchir les émissions.
+- **III.2 — Le contrôle des engagements fait intervenir les territoires et le juge.** La commune littorale de Grande-Synthe conteste le refus du gouvernement de prendre les mesures nécessaires pour respecter la trajectoire nationale de réduction des émissions. En 2021, le Conseil d’État enjoint au gouvernement de prendre des mesures supplémentaires. Suivez la chaîne des responsabilités dans le paragraphe. La commune défend un territoire exposé, le juge contrôle les obligations applicables et le gouvernement dispose des instruments pour infléchir les émissions.
 
 > [!METHODE]
 > Pour montrer une coordination, rattachez les acteurs au même résultat. Dans le cas de l’ozone, l’accord entre États fixe le cadre, le financement facilite les changements et les industriels réalisent les substitutions. Ce lien entre les actions fait avancer la démonstration.
@@ -112,7 +114,7 @@ Le raisonnement part des moyens dont dispose l’État, examine la contribution 
 
 ##### Solution
 
-**Introduction.** En 2015, l’accord de Paris fixe un objectif commun de limitation du réchauffement tout en laissant chaque partie déterminer sa contribution. Ce dispositif traduit une difficulté générale. La protection de l’environnement suppose de réglementer des activités sur un territoire, mais la pollution de l’air, le changement climatique et l’érosion de la biodiversité ont des causes et des effets qui débordent les frontières. Protéger l’environnement consiste à préserver les milieux et à réduire les atteintes qu’ils subissent, tout en arbitrant entre des usages concurrents. L’État dispose pour cela de la loi, de l’administration et de moyens financiers. Comment exerce-t-il cette responsabilité lorsque la connaissance des problèmes, les décisions économiques et leur mise en œuvre se jouent à d’autres échelles ? Les exemples français et états-unien éclairent d’abord le rôle des pouvoirs nationaux, puis la diversité des initiatives, avant d’examiner les conditions de leur coordination.
+**Introduction.** En 2015, l’accord de Paris fixe un objectif commun de limitation du réchauffement tout en laissant chaque partie déterminer sa contribution. Ce dispositif traduit une difficulté générale. La protection de l’environnement suppose de réglementer des activités sur un territoire, mais la pollution de l’air, le changement climatique et l’érosion de la biodiversité ont des causes et des effets qui débordent les frontières. Protéger l’environnement consiste à préserver les milieux et à réduire les atteintes qu’ils subissent, tout en arbitrant entre des usages concurrents. L’État dispose pour cela de la loi, de l’administration et de moyens financiers. Comment exerce-t-il cette responsabilité lorsque la connaissance des problèmes, les décisions économiques et leur mise en œuvre se jouent à d’autres échelles ? Les exemples français et états-uniens éclairent d’abord le rôle des pouvoirs nationaux, puis la diversité des initiatives et enfin les conditions de leur coordination.
 
 **Conclusion.** La protection de l’environnement relève d’une action collective dans laquelle l’État conserve une responsabilité centrale. Il peut donner force obligatoire à des règles, engager des moyens et négocier avec d’autres États. L’expertise scientifique, les recours associatifs et locaux ainsi que les investissements des entreprises modifient cependant les décisions et leur application. Les résultats dépendent de la capacité à coordonner ces interventions et à faire respecter les engagements malgré les intérêts divergents.
 
@@ -163,7 +165,7 @@ Cette question associe les changements de méthode aux fonctions exercées par l
 
 ### Plan détaillé
 
-Le plan suit l’apparition successive de modes de règlement en montrant leurs combinaisons. La négociation et le rapport de forces restent présents avec la sécurité collective et dans les règlements qui associent des parties non étatiques.
+Le plan montre comment les modes de règlement se combinent au fil du temps. La négociation et le rapport de forces restent présents avec la sécurité collective et dans les règlements qui associent des parties non étatiques.
 
 #### Partie I — Les puissances négocient des traités à l’issue des guerres
 
@@ -172,7 +174,7 @@ Le plan suit l’apparition successive de modes de règlement en montrant leurs 
 
 ##### Solution
 
-- **I.1 — La négociation fixe les droits et la place des parties.** À Münster et à Osnabrück, en 1648, l’empereur, des États du Saint-Empire et plusieurs puissances européennes sont représentés dans des négociations qui traitent à la fois de territoire, d’autorité et de confession. La poursuite de la guerre franco-espagnole jusqu’en 1659 permet de délimiter le résultat du règlement. Le congrès de Vienne de 1814-1815 répond ensuite à la recherche d’un équilibre européen après les guerres napoléoniennes. La participation de Talleyrand atteste que la France vaincue retrouve une place dans la discussion.
+- **I.1 — La négociation fixe les droits et la place des parties.** À Münster et à Osnabrück, en 1648, l’empereur, des États du Saint-Empire et plusieurs puissances européennes sont représentés dans des négociations qui traitent à la fois de territoire, d’autorité et de confession. À Münster, l’ambassadeur de Venise sert de médiateur entre la France et l’empereur. La poursuite de la guerre franco-espagnole jusqu’en 1659 permet de délimiter le résultat du règlement. Réuni après la première abdication de Napoléon, le congrès de Vienne de 1814-1815 cherche à rétablir un équilibre européen. Son acte final est signé le 9 juin 1815, avant Waterloo. La participation de Talleyrand atteste que la France vaincue retrouve une place dans la discussion.
 - **I.2 — La défaite pèse sur le contenu et sur l’acceptation du traité.** En 1918, l’armistice règle la cessation des combats sur le front occidental. Versailles, en juin 1919, fixe les conditions de la paix avec l’Allemagne. Les réparations, les clauses militaires et les dispositions territoriales manifestent le pouvoir des vainqueurs. La contestation allemande indique la fragilité d’un règlement dont les termes sont difficilement acceptés. Le pacte de la Société des Nations signale l’ambition de construire un cadre international plus durable.
 - *Transition.* Les difficultés des paix issues de la guerre encouragent la mise en place d’institutions permanentes de règlement et de prévention.
 
@@ -187,7 +189,7 @@ Le plan suit l’apparition successive de modes de règlement en montrant leurs 
 ##### Solution
 
 - **II.1 — Des organisations internationales sont chargées d’agir face à une menace commune.** La Société des Nations repose sur le pacte de 1919. L’absence des États-Unis et l’échec des sanctions contre l’Italie après l’invasion de l’Éthiopie en 1935 illustrent les limites d’une action qui dépend de ses membres. La Charte des Nations unies de 1945 prévoit au chapitre VI des moyens de règlement pacifique comme la négociation, la médiation et l’arbitrage. Le chapitre VII permet au Conseil de sécurité de prendre des mesures coercitives, des sanctions jusqu’à l’autorisation du recours à la force. Un veto d’un membre permanent peut bloquer une décision de fond.
-- **II.2 — L’action collective, les rapports de forces et la médiation bilatérale peuvent se combiner.** À Suez, en 1956, la pression exercée par les États-Unis et l’URSS contribue à l’arrêt des combats, puis la Force d’urgence des Nations unies aide à surveiller le retrait. L’Assemblée générale l’a mise en place et l’Égypte a accepté son déploiement. À Camp David en 1978, Jimmy Carter rapproche directement l’Égypte et Israël. Leur traité de 1979 règle leur conflit bilatéral et permet la restitution du Sinaï. La persistance du conflit israélo-palestinien montre l’intérêt de préciser à chaque fois la portée de l’accord.
+- **II.2 — L’action collective, les rapports de forces et la médiation d’un État tiers peuvent se combiner.** À Suez, en 1956, la pression exercée par les États-Unis et l’URSS contribue à l’arrêt des combats, puis la Force d’urgence des Nations unies aide à surveiller le retrait. L’Assemblée générale l’a mise en place et l’Égypte a accepté son déploiement. À Camp David en 1978, Jimmy Carter rapproche directement l’Égypte et Israël. Leur traité de 1979 règle leur conflit bilatéral et permet la restitution du Sinaï. La persistance du conflit israélo-palestinien montre l’intérêt de préciser à chaque fois la portée de l’accord.
 - *Transition.* Même avec une médiation internationale, la portée d’un accord dépend de la participation de ceux qui peuvent le mettre en œuvre et de moyens d’action sur le terrain.
 
 #### Partie III — Les sorties de conflit associent davantage d’acteurs à la mise en œuvre de la paix
@@ -228,7 +230,7 @@ Le plan suit l’apparition successive de modes de règlement en montrant leurs 
 
 **Introduction.** En 1648, les traités signés à Münster et à Osnabrück mettent fin à la guerre de Trente Ans. L’ampleur des négociations montre déjà qu’une paix dépend de la capacité à faire accepter un règlement à plusieurs puissances et autorités. Résoudre un conflit armé suppose de mettre fin aux combats, de régler les différends qui les ont provoqués et de créer des conditions qui en limitent la reprise. Un armistice, un traité, une médiation et une opération de maintien de la paix remplissent à cet égard des fonctions distinctes. Depuis le règlement westphalien, les États continuent de négocier entre eux, tandis que des organisations internationales et des acteurs issus de conflits internes prennent part à la recherche de la paix. Comment l’entrée de ces acteurs dans le règlement des conflits modifie-t-elle les conditions d’une paix durable ? Les règlements diplomatiques entre puissances, les mécanismes de sécurité collective puis les formes de règlement qui associent davantage d’acteurs permettent de comprendre cette évolution.
 
-**Conclusion.** Depuis 1648, le traité et la négociation entre États demeurent des instruments de paix auxquels s’ajoutent la sécurité collective, la médiation et la consolidation sur le terrain. Les organisations internationales peuvent encadrer la mise en œuvre du règlement et les acteurs locaux contribuent à son acceptation. La durabilité d’une paix dépend à la fois du rapport de forces, de l’accord des parties concernées et de la capacité à faire appliquer les engagements au-delà de l’arrêt des combats.
+**Conclusion.** La négociation, la médiation et les traités, déjà employés en 1648, se combinent aujourd’hui avec les mécanismes de sécurité collective et de consolidation de la paix. Les organisations internationales peuvent encadrer la mise en œuvre du règlement et les acteurs locaux contribuent à son acceptation. La durabilité d’une paix dépend à la fois du rapport de forces, de l’accord des parties concernées et de la capacité à faire appliquer les engagements au-delà de l’arrêt des combats.
 
 ### Pièges à éviter
 
@@ -295,7 +297,7 @@ Organisez la confrontation par dimensions de la puissance. Chaque partie fait di
 
 | Dimension | Document 1 | Document 2 | Rapprochement |
 | --- | --- | --- | --- |
-| Agir à distance | L’objectif lunaire suppose des capacités spatiales de haut niveau. | Le groupe aéronaval se déploie du Levant à Singapour. | L’accès à des espaces éloignés élargit le champ d’action de l’État. |
+| Agir à distance | L’objectif lunaire suppose des capacités spatiales de haut niveau. | La ministre annonce un déploiement du Levant à Singapour. | L’accès à des espaces éloignés élargit le champ d’action de l’État. |
 | Affirmer son rang | Les deux protagonistes donnent une forme publique à la concurrence des États. | Le discours relie les missions au rayonnement français. | La visibilité publique donne une portée politique à la performance technique. |
 | Interagir avec d’autres puissances | La couverture privilégie le face-à-face des superpuissances. | La ministre annonce une action en coalition et l’intégration de moyens alliés. | La puissance s’exerce par la rivalité et par la capacité à coopérer. |
 
@@ -307,7 +309,7 @@ Organisez la confrontation par dimensions de la puissance. Chaque partie fait di
 ##### Solution
 
 - **I.1 — L’accès à l’espace extra-atmosphérique manifeste une capacité scientifique et industrielle.** Partez de la Lune et des combinaisons pour faire le lien avec la mobilisation des moyens de deux grandes puissances. Spoutnik 1, Gagarine et Apollo 8 permettent de distinguer lancement d’un satellite, vol humain et mise en orbite lunaire. La connaissance du rôle des satellites d’observation et de télécommunication élargit l’analyse aux capacités stratégiques que la maîtrise spatiale procure.
-- **I.2 — La mobilité navale permet de projeter une force et de recueillir du renseignement.** Dans le discours, associez l’opération Chammal au Levant et l’embarquement d’avions à une capacité d’action vers la terre. L’itinéraire et l’insistance de la ministre sur la connaissance mettent aussi en évidence l’anticipation et la circulation à grande distance. Le canal de Suez rappelle qu’un passage stratégique se trouve sous la souveraineté d’un autre État.
+- **I.2 — La mobilité navale permet de projeter une force et de recueillir du renseignement.** Rapprochez les « déploiements navals et aériens » (l. 4) de la mention du porte-avions dans la source. Expliquez comment les avions embarqués peuvent appuyer depuis la mer l’opération Chammal au Levant. L’itinéraire et l’insistance de la ministre sur la connaissance mettent aussi en évidence l’anticipation et la circulation à grande distance. Le canal de Suez rappelle qu’un passage stratégique se trouve sous la souveraineté d’un autre État.
 - *Transition.* La mise en œuvre de ces moyens devient un signe de puissance quand elle est rendue visible à d’autres acteurs.
 
 #### Partie II — La représentation des performances contribue au prestige et à l’influence
@@ -318,7 +320,7 @@ Organisez la confrontation par dimensions de la puissance. Chaque partie fait di
 ##### Solution
 
 - **II.1 — La presse transforme l’exploration lunaire en compétition publique.** Exploitez la position de l’astronaute américain et le mot anglais « RACE ». La couverture appelle ses lecteurs à regarder les programmes spatiaux comme une épreuve de prestige entre États. Les avancées soviétiques antérieures et la date de publication permettent de situer la suggestion d’une avance américaine dans son contexte.
-- **II.2 — Le discours officiel donne une finalité politique au déploiement.** Relevez la triple mission, protéger, coopérer et faire rayonner. La référence à la confiance des Français et l’extension de la protection aux Européens s’adressent à des publics différents. La publicité donnée à ces moyens affirme la volonté française d’agir à l’extérieur. La nature du discours justifie le recours à d’autres sources pour évaluer les résultats.
+- **II.2 — Le discours officiel donne une finalité politique au déploiement.** Relevez la triple mission, protéger, coopérer et faire rayonner. La ministre assure aux équipages qu’ils ont « toute la confiance des Français » (l. 9). Quand elle étend la mission de protection aux Européens (l. 20), elle continue de s’adresser aux équipages. La publicité donnée à ces moyens affirme la volonté française d’agir à l’extérieur. La nature du discours justifie le recours à d’autres sources pour évaluer les résultats.
 - *Transition.* La visibilité compte aussi pour les partenaires et les rivaux avec lesquels un État doit agir dans ces espaces.
 
 #### Partie III — Rivalités, coopérations et règles organisent l’exercice de cette puissance
