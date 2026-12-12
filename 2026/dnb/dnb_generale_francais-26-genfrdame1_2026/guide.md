@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette dictée aménagée dure 20 minutes et est notée sur 10 points, avec un coefficient de 2. À l’écoute du professeur, il faut recopier directement sur le sujet l’une des trois formes proposées pour chaque blanc. Le dictionnaire et la calculatrice sont interdits. Les repères Q1 à Q10 suivent l’ordre des blancs, de la page 2 à la page 3.
