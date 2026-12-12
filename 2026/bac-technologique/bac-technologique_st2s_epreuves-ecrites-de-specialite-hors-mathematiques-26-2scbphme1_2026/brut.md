@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de chimie, biologie et physiopathologie humaines dure quatre heures. Les deux parties sont indépendantes et se composent sur des copies séparées. La chimie (une heure, coefficient 3) porte sur la pollution par la chlordécone, sa réduction et l’exposition alimentaire. La biologie et physiopathologie humaines (trois heures, coefficient 13) étudie son devenir dans l’organisme, les perturbations hormonales de la grossesse et le cancer de la prostate. Les annexes à rendre figurent aux pages 6 et 16 du sujet.
@@ -328,9 +330,9 @@ Les organes pelviens sont vus de profil, avec les structures de la ligne médian
 #### Solution
 
 1. **Initiation.** Un facteur carcinogène provoque une altération de l’ADN d’une cellule de la prostate.
-2. **Prolifération.** La cellule altérée se multiplie et donne un foyer local de cellules anormales.
-3. **Progression tumorale.** Les cellules acquièrent des propriétés malignes et forment une tumeur qui se développe dans la prostate.
-4. **Invasion et dissémination.** Des cellules cancéreuses se propagent aux tissus voisins. Certaines peuvent gagner d’autres sites par le sang ou la lymphe et y former des tumeurs secondaires, les **métastases**.
+2. **Prolifération.** La cellule altérée se multiplie. Cette augmentation locale du nombre de cellules (**hyperplasie**) forme un foyer bien délimité, d’aspect bénin.
+3. **Progression tumorale.** Les cellules acquièrent des propriétés malignes. Les deux foyers tumoraux visibles restent localisés à un seul lobe de la prostate.
+4. **Invasion et dissémination.** Le schéma montre une extension à l’autre lobe de la prostate, à une vésicule séminale et à la paroi de la vessie. Des cellules cancéreuses peuvent gagner d’autres sites par le sang ou la lymphe et y former des tumeurs secondaires, les **métastases**.
 
 ### Q3.4
 
