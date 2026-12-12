@@ -4,15 +4,17 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-L’épreuve de culture et sciences théâtrales du mardi 16 juin 2026 dure quatre heures. Elle demande une analyse dramaturgique comparée de deux mises en scène de *Médée* (8 points, 2 h), un développement argumenté sur le pouvoir de transformation du théâtre (4 points, 30 min) et une note d’intention sur la frontière entre l’humain et l’animal (8 points, 1 h 30). L’analyse de *Médée* s’appuie sur les traductions et les témoignages du sujet. Les captations annoncées à l’examen sont absentes du dossier local. Les deux images de la troisième partie sont lisibles dans le PDF du sujet.
+L’épreuve de culture et sciences théâtrales du mardi 16 juin 2026 dure quatre heures. Elle demande une analyse dramaturgique comparée de deux mises en scène de *Médée* (8 points, 2 h), un développement argumenté sur le pouvoir de transformation du théâtre (4 points, 30 min) et une note d’intention sur la frontière entre l’humain et l’animal (8 points, 1 h 30). L’analyse de *Médée* s’appuie sur les traductions et les témoignages du sujet. Les captations annoncées à l’examen sont absentes du dossier local. Les choix de jeu et de scénographie sont documentés par le dossier pédagogique *Médée* (*Pièce (dé)montée*, n° 89, octobre 2009, p. 15 et 26). Les deux images de la troisième partie sont lisibles dans le PDF du sujet.
 
 **Première partie — Analyse dramaturgique**
 
-**Problématique** : Comment la supplication de Médée retourne-t-elle la décision de Créon, et comment le jeu peut-il rendre perceptible ce retournement ?
+**Problématique** : Comment la supplication de Médée renverse-t-elle le rapport de force avec Créon, et comment le jeu peut-il rendre perceptible ce retournement ?
 
-Dans *Médée* d’Euripide, Jason a abandonné Médée pour la fille de Créon. Le roi ordonne l’exil de Médée et de ses enfants. Elle accepte en apparence la décision et demande un délai d’un jour. La scène figure dans les spectacles de Jacques Lassalle, créé dans la cour d’honneur du palais des Papes à Avignon en 2000, et de Laurent Fréchuret, créé au Centre dramatique national de Sartrouville en 2009. Les deux versions conduisent de la demande de grâce à l’annonce de la vengeance. Les traductions et les témoignages des artistes éclairent deux façons de faire sentir au public le passage d’une parole à l’autre.
+Dans *Médée* d’Euripide, Jason a abandonné Médée pour la fille de Créon. Le roi ordonne l’exil de Médée et de ses enfants. Elle accepte en apparence la décision et demande un délai d’un jour. La scène figure dans le spectacle de Jacques Lassalle, présenté pour la première fois en France dans la cour d’honneur du palais des Papes à Avignon en 2000, et dans celui de Laurent Fréchuret, créé au Centre dramatique national de Sartrouville en 2009. Les deux versions conduisent de la demande de grâce à l’annonce de la vengeance. Les traductions et les témoignages des artistes éclairent deux façons de faire sentir au public le passage d’une parole à l’autre.
 
 * * *
 
@@ -28,7 +30,11 @@ Chez Lassalle, la traduction développée de la demande laisse entendre la const
 
 Dans la version de Fréchuret, les reprises d’« Aujourd’hui » scandent la demande de Médée. Créon traite l’exil comme une évacuation quand il parle de « vider les lieux ». Le chœur ponctue sa plainte par le « Pheu ! Pheu ! » et accumule les questions brèves. Avec « l’embobiner » puis « l’imbécile », Médée bascule ensuite dans une familiarité mordante qui rend audible le changement de destinataire et de stratégie. Les deux traductions font alterner le pluriel et le singulier lors de l’aveu. Le « Ne le pensez pas » de la première et le « croyez-moi » de la seconde ouvrent l’adresse, puis Médée sollicite un « tu » à qui elle explique son calcul. La Médée de Catherine Germain, le Créon de Thierry Bosc et le chœur de Zobeida disposent ainsi d’une partition où la scansion et les ruptures de registre peuvent marquer le passage de la supplique à la confidence.
 
-Fréchuret envisage dans l’entretien des acteurs à vue, dont la présence peut osciller entre celle de l’interprète et celle du personnage, et insiste sur leur adresse au public. Cette conception permet de penser un espace où l’on peut se retirer de l’action tout en restant visible et à l’écoute. La parole de Médée après la décision du roi peut alors faire entendre au public le commentaire du rôle qu’elle vient de jouer. Le témoignage d’Huppert situe un dédoublement comparable dans le travail de l’actrice sur le personnage. Pour éprouver ces lectures, le passage décisif se situe entre l’octroi du délai, la plainte du chœur et l’aveu. La direction des regards, le maintien ou la rupture de la proximité entre les corps, la manière de dégager l’espace de Créon et un éventuel changement de débit diraient comment chaque mise en scène rend la confidence accessible au spectateur.
+Fréchuret envisage dans l’entretien des acteurs à vue, dont la présence peut osciller entre celle de l’interprète et celle du personnage, et insiste sur leur adresse au public. Cette conception permet de penser un espace où l’on peut se retirer de l’action tout en restant visible et à l’écoute. La parole de Médée après la décision du roi peut alors faire entendre au public le commentaire du rôle qu’elle vient de jouer. Le témoignage d’Huppert situe un dédoublement comparable dans le travail de l’actrice sur le personnage.
+
+Chez Lassalle, une étendue d’eau sépare l’îlot de Médée du rivage de Créon. La question du chœur, « Où te tourner ? », prend un sens concret devant cet obstacle. Isabelle Huppert joue souvent au sol, ce qui accentue l’impression de dénuement. Quand Médée révèle sa ruse au chœur, qu’Emmanuelle Riva joue en confidente, le spectateur peut se demander si, comme Créon, il s’est laissé prendre à cette détresse.
+
+Chez Fréchuret, deux fosses occupent le centre du plateau. Thierry Bosc prend la parole près de la fosse côté cour puis, le dialogue achevé, s’immobilise au bord du plateau. Le roi n’est plus le destinataire des paroles de Médée. Le public peut ainsi mesurer l’ironie du sursis en gardant sous les yeux celui qui l’a accordé. Catherine Germain joue souvent debout à l’avant-scène, face aux spectateurs. Dans ce dispositif, le « croyez-moi » peut faire de la salle entière la confidente de Médée.
 
 * * *
 
