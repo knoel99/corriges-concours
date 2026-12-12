@@ -4,26 +4,28 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de français du diplôme national du brevet, série professionnelle, session 2026 : partie « Rédaction » (code 26PROFRRME1), durée 1 h 30, notée sur 40 points (coefficient 2). Le candidat compose sur une copie distincte et utilise en support la partie « Grammaire et compétences linguistiques — compréhension et compétences d’interprétation » (26PROFRQGCME1). Ce support contient un texte littéraire — Monica Sabolo, « La Pieuvre », extrait d’*À nous la terre !* (2021), récit d’une rencontre de plongée au large de Marseille avec une pieuvre — et une image légendée « Gravure parue dans *Le Petit Journal* le 16 Juin 1902 ». L’usage du dictionnaire est autorisé, celui de la calculatrice est interdit. Le candidat **ne traite qu’un seul des deux sujets** et respecte l’anonymat : aucune signature, aucun nom de camarade ou d’établissement.
+Épreuve de français du diplôme national du brevet, série professionnelle, session 2026 : partie « Rédaction » (code 26PROFRRME1), durée 1 h 30, notée sur 40 points (coefficient 2). Le candidat compose sur une copie distincte et utilise en support la partie « Grammaire et compétences linguistiques — compréhension et compétences d’interprétation » (26PROFRQGCME1). Ce support contient un texte littéraire — Monica Sabolo, « La Pieuvre », extrait d’*À nous la terre !* (2021), récit d’une rencontre avec une pieuvre lors d’une plongée au large de Marseille — et une image légendée « Gravure parue dans *Le Petit Journal* le 16 Juin 1902 ». L’usage du dictionnaire est autorisé, celui de la calculatrice est interdit. Le candidat **ne traite qu’un seul des deux sujets** et respecte l’anonymat : aucune signature, aucun nom permettant d’identifier le candidat, un camarade ou son établissement.
 
 - **Sujet 1 — sujet d’imagination (au moins 25 lignes)** : « À partir de la gravure, imaginez que vous êtes témoin de cette scène. Racontez-la en précisant les circonstances de l’évènement, son déroulement et son dénouement. » Soin particulier à la construction des phrases, à l’orthographe et à la grammaire.
 - **Sujet 2 — sujet de réflexion (au moins 20 lignes)** : « De plus en plus de jeunes s’impliquent pour la protection et la préservation de l’environnement. Pourquoi cet engagement est-il important ? » Réponse justifiée à l’aide d’arguments et d’exemples.
 
-**Gestion du temps** : sur 1 h 30, prévoir environ 10 minutes pour lire les deux sujets et choisir, 15 à 20 minutes pour le plan (sujet 2) ou le fil du récit (sujet 1) au brouillon, 50 à 55 minutes de rédaction, et 10 minutes de relecture (longueur minimale, anonymat, orthographe, accords). Le sujet d’imagination se choisit si l’on a envie d’inventer une scène et de faire entendre une voix ; le sujet de réflexion, si l’on a en mémoire des exemples précis et datés.
+**Gestion du temps** — Sur 1 h 30, prévoir par exemple 10 minutes pour lire les deux sujets et choisir, 15 minutes pour préparer le plan (sujet 2) ou le fil du récit (sujet 1) au brouillon, 55 minutes de rédaction et 10 minutes de relecture (longueur minimale, anonymat, orthographe, accords). Le sujet d’imagination se choisit si l’on a envie de raconter la scène de la gravure avec la voix d’un témoin. Le sujet de réflexion convient si l’on a des arguments et des exemples précis en tête.
 
 **Mode d’emploi de ce guidé** : essayez d’abord de répondre seul au sujet choisi, lisez une indication en cas de blocage, reprenez votre recherche, et ne lisez la solution qu’ensuite. Chaque plan proposé est une possibilité, pas le seul plan recevable.
 
-**Limite de la source** : la gravure n’est pas lisible dans l’extraction texte du sujet ; seule sa légende est connue (« Gravure parue dans *Le Petit Journal* le 16 Juin 1902 », document image de la partie A). Pour le sujet 1, la méthode ci-dessous s’appuie sur cette légende et sur la consigne ; aucune description du contenu de l’image n’est inventée, et la copie modèle du brut illustre la structure exigée sur une scène imaginée, ce que la consigne demande précisément.
+Le **document B** du sujet de compréhension (26PROFRQGCME1, p. 3) porte le titre « Un scaphandrier attaqué par une pieuvre ». On distingue le casque du plongeur, la corde, le tuyau d’air, une ancre et une pioche sur le fond marin.
 
 ## Sujet 1 — Sujet d’imagination : le témoin de la scène gravée
 
 ### Présentation du sujet
 
-Le sujet demande un **récit d’imagination** : « À partir de la gravure, imaginez que vous êtes témoin de cette scène. Racontez-la en précisant les circonstances de l’évènement, son déroulement et son dénouement. » Trois exigences structurent la copie : les **circonstances** (où, quand, qui, pourquoi la scène a lieu), le **déroulement** (ce qui se passe, dans quel ordre, avec un moment fort), le **dénouement** (comment cela se termine). La consigne réclame **au moins 25 lignes** et un soin particulier apporté à la construction des phrases, à l’orthographe et à la grammaire — la maîtrise de la langue est évaluée dans tout le sujet. « La gravure » désigne le document image du support (partie A) : une gravure de presse parue dans *Le Petit Journal* le 16 juin 1902, c’est-à-dire au tout début du XXe siècle, dans un grand quotidien illustré parisien.
+Le sujet demande un **récit d’imagination** : « À partir de la gravure, imaginez que vous êtes témoin de cette scène. Racontez-la en précisant les circonstances de l’évènement, son déroulement et son dénouement. » Trois exigences structurent la copie : les **circonstances** (où, quand, qui, pourquoi la scène a lieu), le **déroulement** (ce qui se passe, dans quel ordre, avec un moment fort), le **dénouement** (comment cela se termine). La consigne réclame **au moins 25 lignes** et un soin particulier apporté à la construction des phrases, à l’orthographe et à la grammaire — la maîtrise de la langue est évaluée dans tout le sujet. La gravure figure à la page 3 du sujet de compréhension, sous la rubrique « B- IMAGE ». La mention du 16 juin 1902 sous l’image indique la date de parution donnée par le sujet. Le lieu et le jour de l’attaque restent à imaginer.
 
-**Rappels de cours.** Dans un récit de fiction à la première personne, le narrateur dit « je » et raconte des événements passés avec les temps du récit : le **passé simple** pour les actions successives, l’**imparfait** pour la description et l’arrière-plan. Le **dialogue** se marque au tiret, introduit par des verbes de parole (dire, demander, crier, murmurer). Le **point de vue interne** fait partager au lecteur les pensées et les sensations du personnage : une main qui tremble, un cœur qui bat, un souffle retenu disent ce que le personnage ne dit pas. Une **description** progresse du général au particulier (le décor, puis les personnages, puis le détail qui attire l’attention).
+**Rappels de cours.** Dans un récit à la première personne, le narrateur dit « je ». Pour raconter au passé, on peut employer le **passé simple** pour les actions successives et l’**imparfait** pour la description et l’arrière-plan. Si l’on insère un **dialogue**, on peut utiliser des tirets et des verbes de parole (dire, demander, crier, murmurer). Le **point de vue interne** fait partager au lecteur les pensées et les sensations du personnage : une main qui tremble, un cœur qui bat, un souffle retenu disent ce que le personnage ne dit pas. Une **description** peut progresser du général au particulier (le décor, puis les personnages, puis le détail qui attire l’attention).
 
 ### Analyse du sujet
 
@@ -34,11 +36,11 @@ Le sujet demande un **récit d’imagination** : « À partir de la gravure, ima
 > Interrogez les trois mots imposés — circonstances, déroulement, dénouement. Quelles questions faut-il se poser sur la scène pour les renseigner ?
 
 > [!INDICATION]
-> Que sait-on de la gravure sans son image ? Sa légende : un journal, *Le Petit Journal*, une date, le 16 juin 1902. Quelles pistes de cadre (époque, lieu, type de document) cette légende ouvre-t-elle ?
+> Observez la main levée du scaphandrier, la corde et le tuyau. Où passent les bras de la pieuvre ? Que suggère l’outil tombé sur le sable ?
 
 ##### Solution
 
-Le sujet construit un pacte de lecture : le candidat « devient » témoin de la scène montrée par la gravure et la raconte. Le récit se fait naturellement à la **première personne** (« je »), au **passé**, avec des dialogues possibles. Les « circonstances de l’évènement » demandent de situer la scène : le lieu, la date, l’heure, les personnages présents, ce qui a déclenché la scène. Le « déroulement » exige un enchaînement d’actions avec un moment fort (une peur, un danger, une surprise). Le « dénouement » demande une fin claire, éventuellement une morale ou un retour au calme. La légende de la gravure — parution dans *Le Petit Journal* le 16 juin 1902 — invite à situer la scène au début du XXe siècle, à Paris, dans l’univers de la presse illustrée : une gravure de journal montre une scène « saisie sur le vif », souvent un fait divers ou une scène de rue. Hors sujet : un commentaire de l’image (« sur la gravure on voit que… »), une dissertation sur la presse, ou un récit sans lien avec l’image. La langue est notée : phrases bien construites (sujet, verbe, compléments), accords, orthographe.
+Le sujet construit un pacte de lecture : le candidat « devient » témoin de la scène montrée par la gravure et la raconte. Le récit se fait naturellement à la **première personne** (« je »), au **passé**, avec des dialogues possibles. Les « circonstances de l’évènement » demandent de situer la scène : le lieu, le moment, les personnages présents et ce qui a déclenché la scène. Le « déroulement » exige un enchaînement d’actions avec un moment fort (une peur, un danger, une surprise). Le « dénouement » demande une fin claire, éventuellement une morale ou un retour au calme. La scène se passe sous l’eau. Une pieuvre géante enserre un scaphandrier qui tend la main vers une corde. Un second plongeur, placé à quelques pas, pourrait voir les ventouses et la pioche au sol. Ce témoin est inventé, tout comme le motif de la plongée et l’issue de la rencontre. Hors sujet : un commentaire de l’image (« sur la gravure on voit que… »), une dissertation sur la presse, ou un récit sans lien avec l’image. La langue est notée : phrases bien construites (sujet, verbe, compléments), accords, orthographe.
 
 ### Problématique
 
@@ -53,22 +55,22 @@ La question joint l’observation (le témoin rapporte une scène vue) et l’im
 
 ### Plan détaillé
 
-Le plan suit l’ordre imposé par la consigne : les circonstances d’abord, puis le déroulement, puis le dénouement. C’est l’ordre du récit, pas un ordre thématique : la copie gagne à progresser dans le temps comme la scène elle-même.
+Le plan proposé suit l’ordre chronologique. On imagine ce qui a précédé l’attaque, on raconte l’instant représenté sur la gravure, puis on en invente la suite.
 
 #### Partie I — Les circonstances de la scène
 
 > [!INDICATION]
-> Quels éléments posent le cadre dès les premières lignes : date, heure, lieu, météo, atmosphère ?
+> Où la scène se déroule-t-elle ? Que pouvaient faire les hommes avant l’arrivée de la pieuvre ?
 
 > [!INDICATION]
 > Qui est le narrateur-témoin, où se trouve-t-il dans la scène, et que voit-il d’abord ?
 
 ##### Solution
 
-- **I.1 — La date et le lieu** : le 16 juin 1902, à Paris, dans une rue commerçante ; le narrateur tient le journal ou se trouve sur les lieux.
-- **I.2 — L’heure et le temps qu’il fait** : un midi d’été, le soleil, la poussière des pavés ; ces détails rendent la scène visible.
-- **I.3 — Le point de départ de l’évènement** : ce qui attire la foule (dans la copie modèle : un fiacre dont le cheval s’emballe) ; le narrateur est parmi les témoins.
-- *Transition* — Le cadre est posé ; voici maintenant ce qui s’est passé, minute par minute.
+- **I.1 — Le lieu et le moment** — Un matin de juin, un bateau est amarré à la jetée. Deux scaphandriers se préparent à descendre. L’un plaisante à propos d’un trésor.
+- **I.2 — La raison de la plongée** — L’ancre visible sur la gravure donne une idée de mission. Les filets des pêcheurs s’y accrochent et les deux hommes doivent la dégager.
+- **I.3 — La place du témoin** — Le narrateur rejoint son camarade au fond de l’eau. Il le voit travailler à coups de pioche.
+- *Transition* — Derrière l’ancre, ce que le témoin prenait pour des algues se met à bouger.
 
 #### Partie II — Le déroulement de la scène
 
@@ -76,14 +78,14 @@ Le plan suit l’ordre imposé par la consigne : les circonstances d’abord, pu
 > Quelles actions s’enchaînent ? Où se situe le moment le plus fort de la scène ?
 
 > [!INDICATION]
-> Quels détails concrets (gestes, cris, regards, sensations du narrateur) font vivre la scène au lecteur ?
+> Que peut percevoir le témoin à travers son casque ? Comment ses gestes et ses sensations font-ils comprendre sa peur ?
 
 ##### Solution
 
-- **II.1 — Le déclenchement** : le cheval du fiacre, épouvanté, se cabre ; le cocher crie des ordres inefficaces.
-- **II.2 — La montée du danger** : la foule se presse, recule, crie ; le narrateur avance, le cœur battant, et cherche un moyen d’agir.
-- **II.3 — L’intervention décisive** : un passant calme (le livreur) saisit les rênes et parle au cheval ; la bête se détend peu à peu.
-- *Transition* — Le pire est passé ; il reste à voir comment la scène se termine.
+- **II.1 — Le déclenchement** — Un bras tacheté s’enroule autour de la jambe du scaphandrier. La pioche lui échappe, ce qui explique sa présence sur le sable.
+- **II.2 — La montée du danger** — Le scaphandrier tend la main vers la corde. La pieuvre s’y accroche et menace aussi le tuyau qui lui apporte l’air. Le témoin crie, mais sa voix résonne dans son casque.
+- **II.3 — Le geste du témoin** — Gêné par ses lourdes semelles, le narrateur rejoint son camarade et lui tend la main. Le scaphandrier la serre et cesse de se débattre.
+- *Transition* — Les deux hommes attendent, immobiles. La pieuvre va-t-elle lâcher prise ?
 
 #### Partie III — Le dénouement
 
@@ -91,37 +93,47 @@ Le plan suit l’ordre imposé par la consigne : les circonstances d’abord, pu
 > Comment la scène se termine-t-elle ? Y a-t-il une chute, un retour au calme, une leçon ?
 
 > [!INDICATION]
-> Peut-on faire intervenir le journal lui-même dans la fin (ce qu’il raconte le lendemain) ?
+> Quel geste ou quelle parole du début pourrait revenir à la fin avec un sens nouveau ?
 
 ##### Solution
 
-- **III.1 — Le bilan immédiat** : personne n’a été blessé ; le cocher maîtrise enfin son cheval, la foule se disperse.
-- **III.2 — Le retour au calme** : le fiacre repart au pas ; le narrateur reste un moment sur le trottoir.
-- **III.3 — La chute** : le lendemain, le journal raconte la suite (le cheval soigné, repris son service) ; la scène vécue n’était pas enfermée dans l’image.
-- *Aboutissement* — Le récit referme la boucle : le témoin a raconté les circonstances, le déroulement et le dénouement d’une scène vue, comme la gravure la donnait à voir.
+- **III.1 — La fin du danger** — Les ventouses se détachent du tuyau. La pieuvre libère la corde et la jambe du plongeur, puis disparaît dans un nuage d’encre.
+- **III.2 — Le retour à bord** — Les deux hommes donnent le signal de la remontée. Sur le pont, les matelots les aident à retirer leurs casques.
+- **III.3 — La chute** — Le camarade reprend sa plaisanterie sur le trésor. Cette fois, c’est le témoin qui lui serre la main.
+- *Aboutissement* — Ce geste traduit le soulagement du narrateur sans qu’il ait besoin de le nommer.
 
 ### Références et exemples
 
 | Référence ou exemple | Ce qu’il apporte | Où il sert |
 | --- | --- | --- |
-| Gravure parue dans *Le Petit Journal* le 16 juin 1902 (document image de la partie A, 26PROFRQGCME1) | Le point de départ du sujet : une scène « saisie sur le vif », au début du XXe siècle, dans la presse illustrée | Circonstances de tout le récit |
-| *Le Petit Journal*, grand quotidien illustré parisien fondé en 1890 | Le cadre réel d’une gravure de presse de 1902 (grand format, première page, noir et blanc) | Ambiance et vocabulaire de la scène |
-| Texte de la partie A : Monica Sabolo, « La Pieuvre », *À nous la terre !*, 2021 | Non requis pour ce sujet, mais il peut inspirer le vocabulaire des sensations (peur, émerveillement) | Déroulement (détails vécus) |
-| Tout récit de scène vue lu en classe (récit de vie, fait divers littéraire) | Des modèles de voix de témoin et de scènes urbaines | Ton et rythme du récit |
+| « Un scaphandrier attaqué par une pieuvre » (document B, 26PROFRQGCME1, p. 3) | La taille de la pieuvre, les ventouses, la main levée et le tuyau d’air font comprendre le danger. | Moment fort de l’attaque |
+| L’ancre et la pioche posées sur le fond marin | Ces détails permettent d’imaginer le travail interrompu par l’attaque. | Circonstances et déclenchement |
+| Monica Sabolo, « La Pieuvre », *À nous la terre !*, 2021 (texte A) | La proximité entre la narratrice et une toute petite pieuvre peut inspirer le vocabulaire des sensations. La gravure montre une scène bien différente. | Déroulement du récit |
+| Tout récit de scène vue lu en classe (récit de vie, fait divers littéraire) | Des modèles de voix de témoin | Ton et rythme du récit |
 
 ### Introduction et conclusion rédigées
 
 > [!INDICATION]
-> L’amorce doit poser à la fois le document (la gravure du journal du 16 juin 1902) et le pacte du témoin (« il me sembla que j’y étais »). Quelles questions le lecteur se pose-t-il ensuite ?
+> Comment situer le témoin dès les premières lignes et expliquer sa présence au fond de l’eau ?
 
 > [!INDICATION]
-> Pour la fin, faut-il raconter jusqu’au bout de la scène, ou ménager une chute qui dépasse l’image (le lendemain, le journal) ?
+> Comment montrer que le danger est passé ? Que ressent encore le témoin ?
 
 ##### Solution
 
-**Amorce rédigée** : Ce matin du 16 juin 1902, j’achetai *Le Petit Journal* sur le boulevard, comme chaque jour depuis des années. En première page, une grande gravure occupait toute la largeur du papier. Elle montrait une scène de ma propre rue, saisie sur le vif, avec une foule rassemblée et des gens qui levaient les bras. Je la regardai longtemps, le doigt posé sur le papier, et bientôt il me sembla que j’y étais : j’étais devenu le témoin de cette scène.
+**Amorce rédigée**
 
-**Conclusion rédigée** : En rentrant chez moi, je repris la gravure. Elle avait figé là, dans le noir et le blanc du papier, un de ces instants où la vie aurait pu basculer. Le lendemain, *Le Petit Journal* racontait la suite : le cheval, soigné par un vétérinaire, avait repris son service dès le surlendemain. Je compris alors que la scène que j’avais vécue en témoin n’était pas enfermée dans l’image : elle continuait dans le journal, et dans la rue où le calme était revenu.
+— Si tu trouves un trésor, on partage ! me lança mon camarade avant de mettre son casque.
+
+Ce matin de juin, notre bateau était amarré à la jetée. Depuis des semaines, les filets des pêcheurs s’accrochaient à une vieille ancre à demi enfouie dans le sable. On nous avait chargés de la dégager. Nous étions les deux scaphandriers de l’équipage. Mon camarade descendit le premier. Quelques minutes plus tard, je le rejoignis au fond de l’eau.
+
+**Conclusion rédigée**
+
+En tirant sur nos cordes, nous donnâmes le signal de la remontée. Sur le pont, les matelots nous aidèrent à retirer nos casques. Mon camarade était pâle. Je guettais ses premiers mots.
+
+— Alors, et ma moitié du trésor ? souffla-t-il.
+
+Je lui repris la main. Cette fois, ce fut moi qui la serrai de toutes mes forces.
 
 ### Pièges à éviter
 
@@ -129,35 +141,35 @@ Le plan suit l’ordre imposé par la consigne : les circonstances d’abord, pu
 > Ne pas faire un commentaire d’image (« sur la gravure, on voit que… ») : le sujet demande un récit, pas une description catalogue de l’image. Le témoin raconte ce qui se passe, comme s’il y était.
 
 > [!PIEGE]
-> Ne pas oublier les trois moments imposés (circonstances, déroulement, dénouement) ni le minimum de 25 lignes ; ne pas signer la copie et ne citer aucun nom de camarade ou d’établissement (anonymat).
+> Vérifier que le récit précise les circonstances, le déroulement et le dénouement et qu’il atteint au moins 25 lignes. Ne pas signer la copie ni donner son nom, celui d’un camarade ou celui de son établissement.
 
 > [!PIEGE]
-> Soigner la langue : une phrase bien construite (sujet, verbe, compléments), des accords corrects, des temps du récit cohérents (passé simple pour les actions, imparfait pour le décor). C’est une exigence explicite du sujet.
+> La consigne exige des phrases bien construites et une orthographe soignée. Relire en particulier les accords et vérifier la cohérence des temps choisis.
 
 > [!JURY]
 > Dans un sujet d’imagination, on attend un récit complet — début, milieu, fin — écrit à la première personne si le sujet le demande, avec des phrases construites et une langue correcte ; une copie qui raconte sans structure ou qui néglige la langue est pénalisée. Cette attente est formulée comme une exigence générale de rédaction, sans citation de rapport de jury.
 
 ### Rappels de cours
 
-**Le récit à la première personne.** Le narrateur dit « je » ; en point de vue interne, le lecteur ne sait que ce que le narrateur sait et voit. Les temps du récit au passé sont le **passé simple** (actions, faits successifs) et l’**imparfait** (descriptions, habitudes, arrière-plan). Le présent de narration peut marquer les dialogues ou les vérités générales.
+**Le récit à la première personne.** Le narrateur dit « je » ; en point de vue interne, le lecteur ne sait que ce que le narrateur sait et voit. Le récit proposé associe le **passé simple** (actions, faits successifs) et l’**imparfait** (descriptions, habitudes, arrière-plan). Le **présent de narration** rend plus vif un événement passé, comme dans « Soudain, la pioche tombe. » Il se distingue du présent employé dans les paroles d’un personnage et du présent de vérité générale, comme dans « Les pieuvres ont huit bras. »
 
-**Le dialogue dans le récit.** Chaque réplique commence par un tiret ; les verbes de parole (dire, demander, crier, murmurer) précisent le ton. Le dialogue sert à faire réagir les témoins et à rythmer la scène.
+**Le dialogue dans le récit.** Dans le modèle, chaque réplique commence par un tiret. Les verbes de parole (dire, demander, crier, murmurer) précisent le ton. Le dialogue sert à faire réagir les témoins et à rythmer la scène.
 
-**Décrire une scène.** On progresse du cadre général (rue, heure, météo) vers le détail qui concentre l’attention (le cheval cabré, les bras levés). Les sensations du narrateur (cœur battant, souffle retenu) rendent la scène vivante ; on « montre » plus qu’on n’« explique ».
+**Décrire une scène.** On peut partir du cadre général (le fond marin, les rochers) pour aller vers le détail qui concentre l’attention (les ventouses sur le tuyau). Les sensations du narrateur, comme la pression des doigts à travers le gant, rendent la scène vivante.
 
-**La gravure de presse.** Une gravure de journal est une image fixe, imprimée en noir et blanc, qui accompagne un article : elle « fige » un instant d’une scène réelle. Sa légende (journal, date) situe cette scène dans le temps. S’en inspirer, c’est donner un cadre crédible à son récit.
+**La gravure de presse.** Cette gravure en couleurs représente un instant de l’attaque. Le titre imprimé au bas de l’image indique ce qui arrive au scaphandrier. La notice sous le document précise le journal et la date de parution. Le témoin peut raconter ce qui se passe avant et après cet instant.
 
 ### Bilan
 
-Pour un sujet d’imagination « à partir d’une image » : lire d’abord la légende et le contexte (ici *Le Petit Journal*, 16 juin 1902), puis situer la scène (circonstances), enchaîner les actions jusqu’à un moment fort (déroulement), et ménager une fin claire (dénouement). Écrire à la première personne, au passé, avec des dialogues et des détails sensoriels ; compter au moins 25 lignes ; soigner la langue ; ne rien signer.
+Pour écrire à partir d’une image, observez d’abord la scène et lisez sa légende. Choisissez un témoin bien placé pour voir l’action. Précisez les circonstances, enchaînez les actions jusqu’au moment fort et imaginez une fin claire. Le modèle emploie la première personne, les temps du passé et deux répliques. Le dialogue est facultatif. Comptez au moins 25 lignes, soignez la langue et respectez l’anonymat.
 
 ## Sujet 2 — Sujet de réflexion : l’engagement des jeunes pour l’environnement
 
 ### Présentation du sujet
 
-Le sujet de réflexion est : « De plus en plus de jeunes s’impliquent pour la protection et la préservation de l’environnement. Pourquoi cet engagement est-il important ? » Il faut répondre « en justifiant [son] choix à l’aide d’arguments et d’exemples », avec au moins **20 lignes** et le même soin apporté à la construction des phrases, à l’orthographe et à la grammaire. Le support de la partie A peut être mobilisé : le texte de Monica Sabolo (« La Pieuvre », *À nous la terre !*, 2021) montre une rencontre sensible avec un animal marin et porte un titre qui est un appel écologique.
+Le sujet de réflexion est : « De plus en plus de jeunes s’impliquent pour la protection et la préservation de l’environnement. Pourquoi cet engagement est-il important ? » Il faut justifier sa réponse « à l’aide d’arguments et d’exemples ». Rédigez au moins **20 lignes** en soignant la construction des phrases, l’orthographe et la grammaire. On peut s’appuyer sur le texte A de Monica Sabolo. Dans « La Pieuvre », la narratrice évoque une rencontre émouvante avec un animal marin. Le titre du recueil, *À nous la terre !* (2021), peut se lire comme un appel à protéger la planète.
 
-**Rappels de cours.** Un développement argumenté comporte une **introduction** (amorce qui entre dans le sujet, définitions des termes importants, problématique, annonce du plan), **deux ou trois parties** reliées par des transitions, et une **conclusion** qui répond à la problématique. Chaque partie avance une idée directrice, appuyée sur des **exemples précis et exploités** (qui, quoi, où, quand ; ce que l’exemple prouve). Les connecteurs logiques (d’abord, ensuite, enfin ; parce que, c’est pourquoi ; mais, or) rendent le raisonnement lisible.
+**Rappels de cours.** Un développement argumenté peut comporter une **introduction** (amorce qui entre dans le sujet, définitions des termes importants, problématique, annonce du plan), **deux ou trois parties** reliées par des transitions, et une **conclusion** qui répond à la problématique. Chaque partie avance une idée directrice, appuyée sur des **exemples précis et exploités** (qui, quoi, où, quand ; ce que l’exemple prouve). Les connecteurs logiques (d’abord, ensuite, enfin ; parce que, c’est pourquoi ; mais, or) rendent le raisonnement lisible.
 
 ### Analyse du sujet
 
@@ -168,11 +180,11 @@ Le sujet de réflexion est : « De plus en plus de jeunes s’impliquent pour la
 > Interrogez « Pourquoi cet engagement est-il important ? » : important pour qui — pour la planète, pour les autres, pour soi, pour les générations futures ?
 
 > [!INDICATION]
-> Le constat du sujet (« de plus en plus de jeunes… ») est-il une évidence ? Quels exemples connus peuvent le prouver ?
+> Pour chaque exemple envisagé, demandez-vous ce qui change grâce à l’intervention des jeunes. Qui d’autre peut être amené à agir ?
 
 ##### Solution
 
-« De plus en plus de jeunes s’impliquent » désigne un mouvement de société : grèves scolaires pour le climat, associations de jeunes, actions de nettoyage, choix de consommation. « Protéger l’environnement », c’est empêcher les dégradations (polluer moins, protéger les espèces et les espaces) ; « préserver », c’est garder intact ce qui existe encore (les forêts, les océans, la biodiversité) : les deux mots couvrent à la fois l’action d’urgence et la gestion durable. « Pourquoi cet engagement est-il important ? » demande les raisons de cet engagement : l’importance peut se mesurer à l’urgence écologique (le climat, la biodiversité), à l’efficacité de l’action des jeunes (ils mobilisent, ils font bouger les décideurs) et à l’exemplarité (ils entraînent les autres). Le sujet n’est pas « faut-il s’engager ? » (le constat est posé) mais « pourquoi cela importe-t-il ? » : la copie doit justifier, pas seulement constater. Hors sujet : un catalogue d’actions sans lien avec la question « pourquoi », ou un exposé sur l’écologie sans mobiliser la question de l’engagement des jeunes.
+« De plus en plus de jeunes s’impliquent » désigne un mouvement de société : grèves scolaires pour le climat, associations de jeunes, actions de nettoyage, choix de consommation. « Protéger l’environnement », c’est empêcher les dégradations (polluer moins, protéger les espèces et les espaces) ; « préserver », c’est garder intact ce qui existe encore (les forêts, les océans, la biodiversité) : les deux mots couvrent à la fois l’action d’urgence et la gestion durable. « Pourquoi cet engagement est-il important ? » invite à expliquer en quoi cet engagement compte : l’importance peut se mesurer à l’urgence écologique (le climat, la biodiversité), à l’efficacité de l’action des jeunes (ils mobilisent, ils font bouger les décideurs) et à l’exemplarité (ils entraînent les autres). Le sujet n’est pas « faut-il s’engager ? » (le constat est posé) mais « pourquoi cela importe-t-il ? » : la copie doit justifier, pas seulement constater. Hors sujet : un catalogue d’actions sans lien avec la question « pourquoi », ou un exposé sur l’écologie sans mobiliser la question de l’engagement des jeunes.
 
 ### Problématique
 
@@ -195,16 +207,16 @@ Le plan articule deux mouvements : d’abord l’urgence, qui fonde la nécessit
 > Quels faits scientifiques établissent l’urgence climatique et écologique ? Quels organismes, quelles dates ?
 
 > [!INDICATION]
-> Comment le texte de la partie A (Sabolo, « La Pieuvre », 2021) rend-il sensible la fragilité de la vie marine ?
+> Quel lien la narratrice de « La Pieuvre » noue-t-elle avec l’animal ? Pourquoi cette expérience peut-elle donner envie de protéger son milieu ?
 
 > [!INDICATION]
 > Pourquoi les jeunes sont-ils les premiers concernés par ces enjeux ?
 
 ##### Solution
 
-- **I.1 — Le constat scientifique** : le GIEC, créé en 1988, publie des rapports qui décrivent le réchauffement climatique d’origine humaine ; l’Accord de Paris, adopté le 12 décembre 2015 à la COP21, engage les États à limiter ce réchauffement.
-- **I.2 — Le texte support** : dans « La Pieuvre » (*À nous la terre !*, 2021), Monica Sabolo raconte sa rencontre avec une pieuvre au large de Marseille : « nos quatre cœurs battant à l’unisson » ; le titre du recueil est un appel à prendre soin de la Terre.
-- **I.3 — Pourquoi les jeunes** : ils vivront le plus longtemps avec les conséquences du dérèglement climatique ; s’engager, c’est défendre leur propre avenir et celui des générations futures.
+- **I.1 — Le constat scientifique et la réponse des États** — Le GIEC, créé en 1988, publie des rapports qui décrivent le réchauffement climatique d’origine humaine. L’Accord de Paris, adopté le 12 décembre 2015 à la COP21, engage les États à limiter ce réchauffement.
+- **I.2 — Pourquoi les jeunes** — Ils vivront le plus longtemps avec les conséquences du dérèglement climatique. S’engager, c’est défendre leur propre avenir et celui des générations futures.
+- **I.3 — Le texte support** — Dans « La Pieuvre », la narratrice a dix-huit ans lorsqu’elle rencontre la pieuvre au large de Marseille. Dans « nos quatre cœurs battant à l’unisson », le mot « nos » unit le cœur de la jeune femme aux trois cœurs de la pieuvre. Ce lien sensible peut donner envie de protéger la vie marine.
 - *Transition* — L’urgence explique pourquoi on s’engage ; voyons maintenant ce que cet engagement produit.
 
 #### Partie II — L’engagement des jeunes produit des effets concrets et entraîne les autres
@@ -217,21 +229,21 @@ Le plan articule deux mouvements : d’abord l’urgence, qui fonde la nécessit
 
 ##### Solution
 
-- **II.1 — Les mobilisations de jeunes** : en août 2018, Greta Thunberg commence une grève scolaire pour le climat, à l’origine des « Fridays for Future », qui rassemblent des millions de jeunes dans le monde.
-- **II.2 — Les associations** : le WWF, fondé en 1961, et Greenpeace, fondé en 1971, montrent que l’action collective et patiente fait protéger des espèces et des espaces.
-- **II.3 — Les gestes du quotidien** : trier, réparer plutôt que jeter, économiser l’eau et l’énergie ; ces gestes, multipliés, changent les comportements, et les jeunes entraînent leur famille, leur école, leur commune.
+- **II.1 — Les mobilisations de jeunes** — En août 2018, à quinze ans, Greta Thunberg commence une grève scolaire pour le climat en Suède. Le mouvement « Fridays for Future » mobilise ensuite des millions de personnes. Même avant de pouvoir voter, les jeunes peuvent faire entendre leur voix.
+- **II.2 — Les associations** — Les jeunes peuvent faire connaître autour d’eux les campagnes du WWF et de Greenpeace, deux organisations créées respectivement en 1961 et en 1971.
+- **II.3 — Les gestes du quotidien** — Imaginons des élèves qui mesurent le gaspillage de pain à la cantine. À partir de leurs observations, ils peuvent convaincre les adultes de proposer de plus petits morceaux et de laisser chacun se resservir. Leur initiative peut réduire le gaspillage à l’échelle de l’établissement.
 - *Transition* — Urgence et action se répondent : c’est ce qui rend cet engagement important.
 
 ### Références et exemples
 
 | Référence ou exemple | Ce qu’il apporte | Où il sert |
 | --- | --- | --- |
-| Monica Sabolo, « La Pieuvre », *À nous la terre !*, 2021 (texte de la partie A, 26PROFRQGCME1) | La rencontre sensible avec la pieuvre (« nos quatre cœurs battant à l’unisson ») rend concrète la fragilité de la vie marine ; le titre est un appel écologique | Partie I |
+| Monica Sabolo, « La Pieuvre », *À nous la terre !*, 2021 (texte A, 26PROFRQGCME1) | La proximité entre la jeune narratrice et la pieuvre (« nos quatre cœurs battant à l’unisson ») donne une raison de protéger le milieu marin. | Partie I |
 | GIEC (créé en 1988) | Le diagnostic scientifique du réchauffement climatique d’origine humaine | Partie I |
 | Accord de Paris, adopté le 12 décembre 2015 à la COP21 | L’engagement des États à limiter le réchauffement | Partie I |
-| Greta Thunberg, grève scolaire pour le climat à partir d’août 2018, et les « Fridays for Future » | La preuve que les jeunes mobilisent et font bouger les lignes | Partie II |
-| WWF (fondé en 1961), Greenpeace (fondé en 1971) | L’action associative de longue haleine protège espèces et espaces | Partie II |
-| Gestes du quotidien (trier, réparer, économiser l’eau et l’énergie) | L’exemple concret, à la portée de chacun, qui multiplie l’effet de l’engagement | Partie II |
+| Greta Thunberg, grève scolaire pour le climat à partir d’août 2018, et le mouvement « Fridays for Future » | L’action d’une adolescente a mobilisé des personnes du monde entier. | Partie II |
+| WWF (1961) et Greenpeace (1971) | Les jeunes peuvent relayer des campagnes de protection de l’environnement. | Partie II |
+| La pesée du pain jeté à la cantine (exemple imaginé) | Les élèves peuvent associer des adultes à la recherche d’une solution au gaspillage. | Partie II |
 
 ### Introduction et conclusion rédigées
 
@@ -245,7 +257,7 @@ Le plan articule deux mouvements : d’abord l’urgence, qui fonde la nécessit
 
 **Introduction rédigée** : Dès qu’on ouvre un journal ou que l’on consulte son téléphone, le constat s’impose : le climat se dérègle, les espèces disparaissent, les océans se couvrent de plastique. Face à cela, de plus en plus de jeunes s’impliquent pour la protection et la préservation de l’environnement. Protéger, c’est empêcher de nouvelles dégradations ; préserver, c’est garder intact ce qui existe encore. Pourquoi cet engagement est-il important ? Nous verrons d’abord qu’il répond à une urgence que les scientifiques documentent, puis qu’il produit des effets concrets et entraîne les autres générations.
 
-**Conclusion rédigée** : En définitive, l’engagement des jeunes pour la protection et la préservation de l’environnement est important à un double titre. Il répond d’abord à une urgence documentée, celle d’une planète fragilisée que le texte de Monica Sabolo rend sensible. Il produit ensuite des effets concrets, parce qu’il transforme les consciences et pousse les responsables à agir. Comme le titre du recueil l’affirme, « À nous la terre ! » : la planète nous est confiée, et c’est peut-être aux jeunes d’en prendre soin dès aujourd’hui.
+**Conclusion rédigée** — En définitive, l’engagement des jeunes pour la protection et la préservation de l’environnement est important à un double titre. Il répond d’abord à une urgence qui concerne directement leur avenir. Il produit ensuite des effets concrets, parce qu’il transforme les consciences et pousse les responsables à agir. Le titre du recueil, *À nous la terre !*, peut se lire comme une invitation à prendre soin de la planète dès aujourd’hui, toutes générations confondues.
 
 ### Pièges à éviter
 
@@ -253,19 +265,19 @@ Le plan articule deux mouvements : d’abord l’urgence, qui fonde la nécessit
 > Ne pas confondre le sujet avec « faut-il protéger l’environnement ? » : le constat (« de plus en plus de jeunes s’impliquent ») est posé ; la question est « pourquoi cet engagement est-il important ? ». Il faut justifier, pas discuter le constat.
 
 > [!PIEGE]
-> Ne pas juxtaposer les exemples sans les exploiter : chaque exemple doit servir un argument (l’urgence, l’efficacité, l’exemplarité). Ne pas résumer le texte de la partie A : s’en servir comme appui, en citant peu et exactement.
+> Ne pas juxtaposer les exemples sans les exploiter : chaque exemple doit servir un argument (l’urgence, l’efficacité, l’exemplarité). Ne pas résumer le texte A : s’en servir comme appui, en citant peu et exactement.
 
 > [!PIEGE]
-> Respecter les consignes : au moins 20 lignes, arguments **et** exemples, phrases construites, orthographe et grammaire soignées, anonymat (pas de signature ni de nom).
+> Respecter les consignes de longueur (au moins 20 lignes), de contenu (arguments **et** exemples), de langue et d’anonymat. Éviter les signatures et les noms qui permettraient d’identifier le candidat, un camarade ou l’établissement.
 
-> [!JURY]
-> Dans un sujet de réflexion de ce type, on attend un développement organisé (introduction avec problématique et annonce de plan, deux ou trois parties, conclusion qui répond), des exemples précis et datés, et une langue correcte ; une liste d’exemples sans raisonnement, ou un raisonnement sans exemple, ne répond pas pleinement au sujet. Cette attente est formulée comme une exigence générale de rédaction, sans citation de rapport de jury.
+> [!METHODE]
+> Le plan en deux parties est une possibilité. L’énoncé demande de justifier la réponse par des arguments et des exemples. Une date peut éclairer un fait historique. Pour un exemple de la vie quotidienne, l’essentiel est d’expliquer qui agit et avec quel effet.
 
 ### Rappels de cours
 
-**Le développement argumenté.** Introduction : amorce, définitions des termes du sujet, problématique, annonce du plan. Développement : deux ou trois parties, chacune avec une idée directrice, des exemples précis (qui, quoi, quand) et exploités, reliées par des transitions. Conclusion : bilan qui répond à la problématique, éventuellement une ouverture.
+**Le développement argumenté.** Dans le plan proposé, l’introduction présente le sujet, pose la question et annonce la démarche. Les deux parties du développement défendent chacune une idée à l’aide d’exemples précis. La conclusion répond à la question et peut proposer une ouverture.
 
-**L’exemple dans l’argumentation.** Un bon exemple est précis et daté (un organisme et sa date de création, une personnalité et une date d’action, un texte et son auteur), situé dans le raisonnement (quelle partie, quelle idée) et exploité : il prouve quelque chose, il ne décore pas. Le texte de la partie A peut servir d’exemple d’appui, à condition d’être analysé, pas résumé.
+**L’exemple dans l’argumentation.** Un bon exemple est précis et son lien avec l’argument est expliqué. L’idée que les jeunes peuvent changer les habitudes des adultes est un argument. Les élèves qui pèsent le pain jeté et proposent de modifier les portions à la cantine en donnent un exemple. Le texte A peut aussi servir d’appui si l’on explique ce qu’apporte le passage choisi.
 
 **Les connecteurs logiques.** Pour introduire : d’abord, tout d’abord. Pour ajouter : ensuite, de plus, en outre. Pour opposer : mais, or, pourtant. Pour conclure une partie : en somme, ainsi. Pour la conclusion : en définitive, en conclusion.
 
@@ -273,12 +285,11 @@ Le plan articule deux mouvements : d’abord l’urgence, qui fonde la nécessit
 
 ### Bilan
 
-Pour le sujet de réflexion : définir les termes, poser une problématique qui met le sujet en tension (ici, l’universalité de l’enjeu et le rôle spécifique des jeunes), articuler deux parties (l’urgence documentée ; les effets concrets de l’engagement), illustrer chaque idée d’exemples précis et datés — le texte de Sabolo (*À nous la terre !*, 2021), le GIEC (1988), l’Accord de Paris (2015), Greta Thunberg (2018), le WWF (1961), Greenpeace (1971) — et conclure en répondant à la problématique. Compter au moins 20 lignes, soigner la langue, respecter l’anonymat.
+Le plan proposé relie deux idées. Les jeunes défendent leur avenir et ils peuvent entraîner les autres. L’exemple de la mobilisation pour le climat montre leur influence sur le débat public. Celui de la cantine montre leur capacité à changer une habitude quotidienne. En conclusion, répondez à la question posée. Comptez au moins 20 lignes, soignez la langue et respectez l’anonymat.
 
 ## Bilan
 
-- **Choisir vite un seul sujet** : le sujet d’imagination (25 lignes au moins) si l’on veut inventer une scène et faire entendre une voix de témoin ; le sujet de réflexion (20 lignes au moins) si l’on a des exemples précis en mémoire. Ne jamais traiter les deux.
-- **Sujet d’imagination à partir de la gravure** : la légende du document image (gravure parue dans *Le Petit Journal* le 16 juin 1902) donne le cadre (début du XXe siècle, Paris, presse illustrée) ; le récit doit comporter circonstances, déroulement et dénouement, écrit à la première personne au passé, avec des dialogues et des détails sensoriels, en au moins 25 lignes, langue soignée.
-- **Sujet de réflexion sur l’engagement des jeunes pour l’environnement** : deux mouvements — l’urgence documentée (texte de Sabolo, GIEC, Accord de Paris) et les effets concrets (Greta Thunberg, Fridays for Future, WWF, Greenpeace, gestes du quotidien) — des exemples précis, datés et exploités, une problématique et une conclusion qui répond, en au moins 20 lignes.
-- **Consignes communes** : 1 h 30, notée sur 40 points (coefficient 2), copie distincte de la partie A, dictionnaire autorisé, calculatrice interdite, anonymat (pas de signature ni de nom).
-- **Limites** : le contenu de la gravure n’est pas lisible dans le texte source du sujet ; la méthode est donnée à partir de sa légende et de la consigne, et rien n’est inventé sur l’image. Le texte de Sabolo et la gravure sont cités d’après le sujet de la partie A (26PROFRQGCME1).
+- **Choisir vite un seul sujet** : le sujet d’imagination (25 lignes au moins) si l’on veut raconter la scène de la gravure en témoin ; le sujet de réflexion (20 lignes au moins) si l’on a des exemples précis en mémoire. Ne jamais traiter les deux.
+- **Sujet d’imagination à partir de la gravure** — Le témoin raconte l’attaque d’un scaphandrier par une pieuvre. Il précise les circonstances, le déroulement et le dénouement en au moins 25 lignes. Il s’appuie sur le document B du sujet de compréhension (26PROFRQGCME1, p. 3).
+- **Sujet de réflexion sur l’engagement des jeunes pour l’environnement** — Expliquez pourquoi cet engagement est important en au moins 20 lignes. Appuyez chaque argument sur un exemple précis, comme la mobilisation pour le climat ou la lutte contre le gaspillage à la cantine.
+- **Consignes communes** — La rédaction dure 1 h 30 et vaut 40 points (coefficient 2). Composez sur une copie distincte et anonyme. Le dictionnaire est autorisé et la calculatrice interdite.

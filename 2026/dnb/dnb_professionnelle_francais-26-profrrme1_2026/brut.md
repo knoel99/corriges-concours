@@ -4,16 +4,18 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de français du diplôme national du brevet, série professionnelle, session 2026 : partie « Rédaction » (code 26PROFRRME1), durée 1 h 30, notée sur 40 points (coefficient 2). Le candidat compose sur une copie distincte et utilise en support la partie « Grammaire et compétences linguistiques — compréhension et compétences d’interprétation » (26PROFRQGCME1), qui propose un extrait de Monica Sabolo, « La Pieuvre », in *À nous la terre !* (2021), et une image légendée « Gravure parue dans *Le Petit Journal* le 16 Juin 1902 ». L’usage du dictionnaire est autorisé, celui de la calculatrice est interdit. Le candidat **ne traite qu’un seul des deux sujets** et respecte l’anonymat de sa copie : aucune signature, aucun nom de camarade ou d’établissement.
+Épreuve de français du diplôme national du brevet, série professionnelle, session 2026 : partie « Rédaction » (code 26PROFRRME1), durée 1 h 30, notée sur 40 points (coefficient 2). Le candidat compose sur une copie distincte et utilise en support la partie « Grammaire et compétences linguistiques — compréhension et compétences d’interprétation » (26PROFRQGCME1), qui propose un extrait de Monica Sabolo, « La Pieuvre », dans *À nous la terre !* (2021), et une image légendée « Gravure parue dans *Le Petit Journal* le 16 Juin 1902 ». L’usage du dictionnaire est autorisé, celui de la calculatrice est interdit. Le candidat **ne traite qu’un seul des deux sujets** et respecte l’anonymat de sa copie : aucune signature, aucun nom permettant d’identifier le candidat, un camarade ou son établissement.
 
 - **Sujet 1 — sujet d’imagination (au moins 25 lignes)** : « À partir de la gravure, imaginez que vous êtes témoin de cette scène. Racontez-la en précisant les circonstances de l’évènement, son déroulement et son dénouement. » Soin particulier à la construction des phrases, ainsi qu’aux règles d’orthographe et de grammaire.
 - **Sujet 2 — sujet de réflexion (au moins 20 lignes)** : « De plus en plus de jeunes s’impliquent pour la protection et la préservation de l’environnement. Pourquoi cet engagement est-il important ? » Réponse justifiée à l’aide d’arguments et d’exemples, avec le même soin apporté à la construction des phrases et à la langue.
 
-**Limite de la source** : la gravure n’est pas lisible dans l’extraction texte du sujet (seule sa légende, dans la partie A, est connue : « Gravure parue dans *Le Petit Journal* le 16 Juin 1902 »). Aucune description du contenu de l’image n’est affirmée ici : pour le sujet 1, la méthode est rappelée dans le guidé et la copie modèle ci-dessous illustre la structure exigée (circonstances, déroulement, dénouement) sur une scène imaginée, ce que la consigne demande précisément (« imaginez que vous êtes témoin de cette scène »), sans prétendre dire ce que la gravure représente. Cette limite est signalée dans la revue.
+Le **document B** du sujet de compréhension (26PROFRQGCME1, p. 3) porte le titre « Un scaphandrier attaqué par une pieuvre ». On distingue le casque du plongeur, la corde, le tuyau d’air, une ancre et une pioche sur le fond marin.
 
-Les deux copies ci-dessous sont des modèles complets, un par sujet, comme l’exige le choix d’un seul sujet.
+Les deux copies ci-dessous proposent un modèle par sujet.
 
 ---
 
@@ -21,19 +23,29 @@ Les deux copies ci-dessous sont des modèles complets, un par sujet, comme l’e
 
 **Problématique** : Quelles circonstances, quel déroulement et quel dénouement le témoin peut-il prêter à la scène que montre la gravure du *Petit Journal* du 16 juin 1902 ?
 
-Ce matin du 16 juin 1902, j’achetai *Le Petit Journal* sur le boulevard, comme chaque jour depuis des années. En première page, une grande gravure occupait toute la largeur du papier. Elle montrait une scène de ma propre rue, saisie sur le vif, avec une foule rassemblée et des gens qui levaient les bras. Je la regardai longtemps, le doigt posé sur le papier, et bientôt il me sembla que j’y étais : j’étais devenu le témoin de cette scène.
+— Si tu trouves un trésor, on partage ! me lança mon camarade avant de mettre son casque.
 
-Il était environ midi. Le soleil de juin tombait à plomb sur les pavés, et la poussière blanche montait au passage des chevaux. Au centre de la chaussée, un fiacre était arrêté en travers, son cheval cabré, les deux roues avant levées dans les airs. Le cocher criait des ordres que la bête n’entendait plus : épouvantée par un coup de sifflet, elle hennissait, ruait et faisait tinter les chaînes de son harnais.
+Ce matin de juin, notre bateau était amarré à la jetée. Depuis des semaines, les filets des pêcheurs s’accrochaient à une vieille ancre à demi enfouie dans le sable. On nous avait chargés de la dégager. Nous étions les deux scaphandriers de l’équipage. Mon camarade descendit le premier. Quelques minutes plus tard, je le rejoignis au fond de l’eau.
 
-Autour, la foule se pressait. Les femmes serraient leur panier contre elles, un gamin pleurait, et un monsieur en haut-de-forme agitait son chapeau pour faire reculer tout le monde. Je m’avançai à mon tour, le cœur battant, en me demandant comment arrêter l’animal. C’est alors qu’un livreur, plus calme que les autres, s’approcha sans bruit, saisit les rênes à deux mains et parla au cheval tout près de l’oreille, d’une voix basse et ferme. Peu à peu, la bête se détendit : son souffle se fit plus court, les muscles de ses épaules cessèrent de trembler, et elle baissa enfin la tête.
-
-* * *
-
-Le cocher, livide, sauta à terre et prit le cheval par la bride. Il caressa le cou de la bête en murmurant des excuses. Personne n’avait été blessé : le tramway avait eu le temps de freiner, et le cheval n’avait parcouru que quelques mètres. La foule se dispersa peu à peu, soulagée, chacun racontant l’incident à son voisin. Moi, je restai un moment sur le trottoir à regarder le fiacre repartir au pas, redevenu très doux.
+Il travaillait déjà à grands coups de pioche. Je m’arrêtai un instant pour laisser retomber le sable qu’il soulevait. C’est alors que je vis bouger ce que j’avais pris pour une touffe d’algues, derrière l’ancre rouillée.
 
 * * *
 
-En rentrant chez moi, je repris la gravure. Elle avait figé là, dans le noir et le blanc du papier, un de ces instants où la vie aurait pu basculer. Le lendemain, *Le Petit Journal* racontait la suite : le cheval, soigné par un vétérinaire, avait repris son service dès le surlendemain, et le cocher avait reçu les félicitations de la compagnie. Je compris alors que la scène que j’avais vécue en témoin n’était pas enfermée dans l’image : elle continuait dans le journal, et dans la rue où le calme était revenu, comme si de rien ne s’était passé.
+Un long bras tacheté glissa sur le sable et s’enroula autour de la jambe de mon camarade. Sa pioche lui échappa. Avant même que j’aie pu faire un pas, une pieuvre énorme avait surgi de sa cachette et lui enserrait la taille. Il leva une main vers la corde qui le reliait au bateau. Un autre bras, couvert de ventouses, s’y accrocha, juste au-dessus de ses doigts.
+
+Je criai de toutes mes forces. Ma voix résonna dans mon casque. Mon camarade, lui, continuait de se débattre. Un des bras de la pieuvre s’enroulait déjà autour du tuyau qui lui apportait l’air. Que se passerait-il si l’animal serrait davantage ? Pour la première fois, je fus tenté de remonter seul.
+
+J’aurais voulu courir. Jamais mes semelles de plomb ne m’avaient paru aussi lourdes. Quand j’arrivai enfin près de lui, je lui tendis la main. Il la saisit et cessa de se débattre. Il me serrait les doigts si fort que j’en avais mal malgré l’épaisseur de mon gant.
+
+* * *
+
+Nous restâmes ainsi, immobiles. Puis, une à une, les ventouses se détachèrent du tuyau. La corde se balança de nouveau librement. La pieuvre lâcha enfin la jambe de mon compagnon et disparut derrière les rochers dans un nuage d’encre.
+
+En tirant sur nos cordes, nous donnâmes le signal de la remontée. Sur le pont, les matelots nous aidèrent à retirer nos casques. Mon camarade était pâle. Je guettais ses premiers mots.
+
+— Alors, et ma moitié du trésor ? souffla-t-il.
+
+Je lui repris la main. Cette fois, ce fut moi qui la serrai de toutes mes forces.
 
 ---
 
@@ -45,21 +57,24 @@ Dès qu’on ouvre un journal ou que l’on consulte son téléphone, le constat
 
 * * *
 
-L’engagement des jeunes est d’abord important parce que l’urgence est réelle. Le texte étudié dans la partie A le rappelle : dans « La Pieuvre », extrait d’*À nous la terre !* (2021), Monica Sabolo raconte sa rencontre, au large de Marseille, avec une pieuvre qu’elle baptise du prénom de celui qui lui a transmis sa passion : « nos quatre cœurs battant à l’unisson », écrit-elle. La mer abrite des êtres sensibles et fragiles, et le titre du recueil sonne comme un appel. Les scientifiques confirment ce que ce texte suggère : le GIEC, créé en 1988, décrit dans ses rapports le réchauffement climatique d’origine humaine, et l’Accord de Paris, adopté le 12 décembre 2015 lors de la COP21, engage les États à limiter ce réchauffement. Or les jeunes seront ceux qui vivront le plus longtemps avec ces conséquences : s’engager aujourd’hui, c’est défendre leur propre avenir.
+L’engagement des jeunes est d’abord important parce que l’urgence est réelle. Le GIEC, créé en 1988, décrit dans ses rapports le réchauffement climatique d’origine humaine, et l’Accord de Paris, adopté le 12 décembre 2015 lors de la COP21, engage les États à limiter ce réchauffement. Or les jeunes seront ceux qui vivront le plus longtemps avec les conséquences de ce dérèglement. S’engager aujourd’hui, c’est défendre leur propre avenir.
+
+Le texte étudié nous fait aussi sentir ce que nous avons à protéger. Dans « La Pieuvre », extrait d’*À nous la terre !* (2021), la narratrice raconte qu’à dix-huit ans, au large de Marseille, elle a laissé une pieuvre minuscule se poser sur sa poitrine. Elle évoque « nos quatre cœurs battant à l’unisson ». Quand on a éprouvé une telle proximité avec un animal, on comprend mieux pourquoi il faut préserver son milieu.
 
 * * *
 
-Cet engagement est aussi important parce qu’il agit concrètement et fait bouger les lignes. En août 2018, Greta Thunberg a commencé une grève scolaire pour le climat qui a lancé les « Fridays for Future » et fait descendre des millions de jeunes dans la rue, dans le monde entier. Des associations plus anciennes montrent que l’action collective paie : le WWF, fondé en 1961, et Greenpeace, fondé en 1971, ont contribué à faire protéger des espèces et des espaces naturels. Au quotidien, trier ses déchets, réparer plutôt que jeter, économiser l’eau et l’énergie : chaque geste compte, et les jeunes qui s’engagent entraînent leur famille, leur école, leur commune dans leur sillage.
+Cet engagement est aussi important parce qu’il produit des effets concrets. En août 2018, une Suédoise de quinze ans a commencé une grève scolaire pour le climat devant le Parlement de son pays. Son geste a inspiré le mouvement « Fridays for Future », qui a mobilisé des millions de personnes dans le monde. Même quand ils n’ont pas encore le droit de vote, les jeunes peuvent ainsi faire entendre leur voix. Ils peuvent aussi relayer les campagnes du WWF et de Greenpeace, deux organisations de défense de l’environnement créées respectivement en 1961 et en 1971.
+
+À l’école aussi, les jeunes peuvent entraîner les adultes. Imaginons des élèves qui pèsent pendant une semaine le pain jeté à la cantine. En présentant leurs résultats au personnel, ils peuvent le convaincre de proposer de plus petits morceaux et de laisser chacun se resservir. Une initiative de quelques élèves peut ainsi réduire le gaspillage dans tout un établissement.
 
 * * *
 
-En définitive, l’engagement des jeunes pour la protection et la préservation de l’environnement est important à un double titre. Il répond d’abord à une urgence documentée, celle d’une planète fragilisée — mers, forêts, espèces — que le texte de Monica Sabolo rend sensible. Il produit ensuite des effets concrets, parce qu’il transforme les consciences et pousse les responsables à agir. Comme le titre du recueil l’affirme, « À nous la terre ! » : la planète nous est confiée, et c’est peut-être aux jeunes d’en prendre soin dès aujourd’hui.
+En définitive, l’engagement des jeunes pour la protection et la préservation de l’environnement est important à un double titre. Il répond d’abord à une urgence qui concerne directement leur avenir. Il produit ensuite des effets concrets, parce qu’il transforme les consciences et pousse les responsables à agir. Le titre du recueil, *À nous la terre !*, peut se lire comme une invitation à prendre soin de la planète dès aujourd’hui, toutes générations confondues.
 
 ## Bilan
 
-- **Un seul sujet est traité** : les deux copies proposées sont des modèles complets, un par option, sans sous-titres ni numérotation apparente dans le corps des copies ; les séparateurs `* * *` marquent l’introduction, les parties et la conclusion de chaque copie.
-- **Sujet d’imagination** : la copie modèle fait du narrateur le témoin de la scène montrée par la gravure ; elle précise les circonstances (16 juin 1902, midi, une rue de Paris, une foule rassemblée), le déroulement (le cheval du fiacre emballé, la peur, l’intervention calme du livreur) et le dénouement (personne de blessé, la suite donnée par le journal le lendemain). Longueur supérieure au minimum de 25 lignes ; phrases construites, orthographe et grammaire soignées.
-- **Sujet de réflexion** : deux parties — l’engagement des jeunes répond à une urgence documentée (texte de Sabolo, GIEC créé en 1988, Accord de Paris de 2015) ; il produit des effets concrets et entraîne les autres (Greta Thunberg et les Fridays for Future à partir d’août 2018, WWF fondé en 1961, Greenpeace fondé en 1971, gestes du quotidien). Longueur supérieure au minimum de 20 lignes.
-- **Consignes communes** : durée 1 h 30, épreuve notée sur 40 points (coefficient 2), copie distincte de celle de la partie A, dictionnaire autorisé, calculatrice interdite, anonymat (aucune signature, aucun nom de camarade ou d’établissement).
-- **Appui sur la partie A (26PROFRQGCME1)** : le texte de Monica Sabolo (« La Pieuvre », *À nous la terre !*, 2021) et la gravure parue dans *Le Petit Journal* le 16 juin 1902 servent de support ; les citations entre guillemets sont reproduites telles quelles du sujet de la partie A.
-- **Limite** : le contenu de la gravure n’étant pas lisible dans le texte source, aucune description de l’image n’est affirmée dans ce corrigé ; la copie modèle du sujet 1 illustre la structure exigée sur une scène imaginée, conformément à la consigne.
+- **Un seul sujet à traiter** le jour de l’épreuve. Chaque modèle correspond à une option.
+- **Sujet d’imagination** — Un second scaphandrier raconte comment une plongée près de la jetée tourne au cauchemar. Il voit la pieuvre saisir son camarade et lui tend la main. L’animal lâche prise et les deux hommes regagnent le bateau. Le récit reprend les détails de la gravure et développe les trois moments demandés en au moins 25 lignes.
+- **Sujet de réflexion** — L’engagement des jeunes répond à une urgence qui menace leur avenir. Les mobilisations pour le climat et l’exemple du pain gaspillé à la cantine montrent comment ils peuvent entraîner les autres. Le développement argumenté comporte au moins 20 lignes.
+- **Consignes communes** : durée 1 h 30, épreuve notée sur 40 points (coefficient 2), copie distincte de celle de la première partie, dictionnaire autorisé, calculatrice interdite, anonymat de la copie.
+- **Appui sur le sujet de compréhension (26PROFRQGCME1)** — La gravure du document B fournit la scène du récit. Le texte A de Monica Sabolo (« La Pieuvre », *À nous la terre !*, 2021) illustre le lien que l’on peut ressentir avec un animal.
