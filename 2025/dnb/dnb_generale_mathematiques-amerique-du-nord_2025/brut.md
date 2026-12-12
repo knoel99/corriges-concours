@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2025 — sujet d'Amérique du Nord (code 25GENMATAN1, durée 2 h 00, 100 points, 8 pages). L'usage de la calculatrice avec le mode examen activé est autorisé (calculatrice « type collège » également), l'utilisation du dictionnaire est interdite. Le sujet comporte **cinq exercices indépendants de 20 points**, que le candidat peut traiter dans l'ordre de son choix :
@@ -14,8 +16,6 @@
 - **Exercice 4** — proportionnalité, lecture graphique sur une courbe distance-temps, vitesse moyenne, durées et distances à vitesse constante ;
 - **Exercice 5** — programmation par blocs (type Scratch) : association script/figure, tracé d'un losange, lecture de script, probabilité, fréquence expérimentale.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (figure de l'exercice 2, courbe de l'exercice 4, programme B de l'exercice 3, scripts, dessins, instructions et captures d'écran de l'exercice 5). Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue).
-
 ## Exercice 1 (20 points) — cinq situations indépendantes
 
 ### Q1
@@ -25,7 +25,7 @@ Situation 1. L'urne contient 40 boules, dont 20 vertes ; le tirage est équiprob
 
 $$
 \begin{aligned}
-P(\text{« verte »}) &= \frac{20}{40}\\
+P(\text{boule verte}) &= \frac{20}{40}\\
 &= \boxed{\frac{1}{2}}.
 \end{aligned}
 $$
@@ -114,7 +114,7 @@ $$
 
 ## Exercice 2 (20 points) — géométrie
 
-Données de l'énoncé : les points A, B, E et M sont alignés ; les points A, C et D sont alignés ; le triangle ADE est rectangle en E ; le triangle ABC est rectangle en B ; AD = 70 m ; BC = 30 m ; AC = 50 m ; $\widehat{DME} = 60°$. La figure du sujet est une image non lisible dans l'extraction textuelle, mais toutes les données utiles figurent dans le texte.
+Données de l'énoncé : les points A, B, E et M sont alignés ; les points A, C et D sont alignés ; le triangle ADE est rectangle en E ; le triangle ABC est rectangle en B ; AD = 70 m ; BC = 30 m ; AC = 50 m ; $\widehat{DME} = 60^\circ$. Sur la figure, les points E, M, A, B sont alignés dans cet ordre, de même que les points D, A, C.
 
 ### Q1
 #### Solution
@@ -138,12 +138,12 @@ $$
 ### Q2
 #### Solution
 
-Les points B, A, E sont alignés et les points C, A, D sont alignés : les angles $\widehat{BAC}$ et $\widehat{EAD}$ ont le même sommet A et leurs côtés sont portés par les mêmes droites, donc ils sont égaux. De plus $\widehat{ABC} = \widehat{AED} = 90°$ (triangles rectangles). La somme des angles d'un triangle vaut 180°, donc :
+Sur la figure, A appartient aux segments [BE] et [CD]. Les angles $\widehat{BAC}$ et $\widehat{EAD}$ sont donc opposés par le sommet A et sont égaux. De plus $\widehat{ABC} = \widehat{AED} = 90^\circ$ (triangles rectangles). En utilisant le fait que la somme des angles de chaque triangle vaut 180°, on obtient
 
 $$
 \begin{aligned}
-\widehat{ACB} &= 180° - 90° - \widehat{BAC}\\
-&= 90° - \widehat{EAD}\\
+\widehat{ACB} &= 180^\circ - 90^\circ - \widehat{BAC}\\
+&= 90^\circ - \widehat{EAD}\\
 &= \widehat{ADE}.
 \end{aligned}
 $$
@@ -192,38 +192,38 @@ $$
 AE = \sqrt{3\,136} = 56\ \text{m}.
 $$
 
-Les points A, E, M sont alignés et $\widehat{AED} = 90°$ : le triangle DME est rectangle en E. Dans ce triangle rectangle en E, par rapport à l'angle $\widehat{DME} = 60°$, le côté [DE] est le côté opposé et [EM] le côté adjacent, donc :
+Les points A, E, M sont alignés et $\widehat{AED} = 90^\circ$ : le triangle DME est rectangle en E. Dans ce triangle rectangle en E, par rapport à l'angle $\widehat{DME} = 60^\circ$, le côté [DE] est le côté opposé et [EM] le côté adjacent, donc :
 
 $$
-\tan(60°) = \frac{DE}{EM}.
+\tan(60^\circ) = \frac{DE}{EM}.
 $$
 
 $$
 \begin{aligned}
-EM &= \frac{DE}{\tan(60°)}\\
+EM &= \frac{DE}{\tan(60^\circ)}\\
 &= \frac{42}{\sqrt{3}}\\
 &= 14\sqrt{3}\\
 &\approx \boxed{24{,}2\ \text{m}}.
 \end{aligned}
 $$
 
-($14\sqrt{3} \approx 24{,}25$ m, d'où la valeur approchée 24,2 m.)
+En calculant directement $\frac{42}{\tan(60^\circ)}$ en mode degrés, on obtient $EM \approx 24{,}2487$ m. Le chiffre des centièmes est 4, donc l'arrondi au dixième est bien 24,2 m.
 
 ### Q5
 #### Solution
 
-Les points A, B, E, M sont alignés dans cet ordre, donc $AM = AE + EM = 56 + 14\sqrt{3} \approx 80{,}25$ m. La droite (DE) est perpendiculaire à (AM) (car $\widehat{AED} = 90°$) : le segment [DE] est la hauteur du triangle AMD issue de D, relative à la base [AM]. L'aire vaut :
+D'après la figure, M est entre E et A. On a donc $AM = AE - EM = 56 - 14\sqrt{3}$ m. La droite (DE) est perpendiculaire à (AM) car $\widehat{AED} = 90^\circ$. La hauteur issue de D relative à la base [AM] a pour longueur DE, même si son pied E se trouve sur le prolongement de [AM]. On conserve la valeur exacte de EM pour calculer l'aire.
 
 $$
 \begin{aligned}
 \mathcal{A}_{AMD} &= \frac{1}{2} \times AM \times DE\\
-&= \frac{1}{2} \times (56 + 14\sqrt{3}) \times 42\\
-&= 1\,176 + 294\sqrt{3}\\
-&\approx \boxed{1\,685\ \text{m}^2}.
+&= \frac{1}{2} \times (56 - 14\sqrt{3}) \times 42\\
+&= 1\,176 - 294\sqrt{3}\\
+&\approx \boxed{666{,}8\ \text{m}^2}.
 \end{aligned}
 $$
 
-(En utilisant la valeur arrondie $EM \approx 24{,}2$ m, on trouve $AM \approx 80{,}2$ m et une aire d'environ 1 684 m² : les deux valeurs sont acceptées.)
+Si l'on utilise dès la Q4 l'arrondi $EM \approx 24{,}2$ m, on obtient $AM \approx 31{,}8$ m et une aire approchée de $667{,}8$ m². L'écart vient de l'arrondi intermédiaire.
 
 ## Exercice 3 (20 points) — programmes de calcul
 
@@ -277,7 +277,15 @@ Le résultat ne dépend pas du nombre $x$ : **le programme A donne toujours le m
 ### Q4
 #### Solution
 
-**Limite de la source** : le programme B figure sous forme d'image, non lisible dans l'extraction textuelle. **Méthode** : en notant $x$ le nombre choisi, on applique dans l'ordre les étapes du programme B pour écrire le résultat $B(x)$ en fonction de $x$, puis on évalue $B(10)$. La valeur numérique s'obtient en exécutant le programme B du sujet original avec le nombre 10 ; elle n'est pas déductible du texte seul et n'est pas inventée ici.
+Le programme B soustrait séparément 1 et 6 au nombre choisi, multiplie les deux résultats puis ajoute 5. Il donne donc $B(x) = (x-1)(x-6)+5$. Pour 10, on obtient
+
+$$
+\begin{aligned}
+B(10) &= (10-1)\times(10-6)+5\\
+&= 9\times 4+5\\
+&= \boxed{41}.
+\end{aligned}
+$$
 
 ### Q5
 #### Solution
@@ -288,16 +296,25 @@ $$
 B(x) = 5.
 $$
 
-**Limite de la source** : le programme B étant une image non lisible, on ne peut pas développer $B(x)$ à partir du texte seul. L'énoncé affirme que cette équation admet exactement deux solutions : ce sont les deux nombres demandés, que l'on obtient en résolvant $B(x) = 5$ à partir du programme B du sujet original (le fait qu'il y ait exactement deux solutions indique que $B(x) - 5$ se comporte comme un polynôme du second degré).
+En remplaçant $B(x)$ par son expression puis en soustrayant 5 aux deux membres, on obtient
+
+$$
+\begin{aligned}
+(x-1)(x-6)+5 &= 5\\
+(x-1)(x-6) &= 0.
+\end{aligned}
+$$
+
+Un produit est nul si et seulement si au moins un de ses facteurs est nul. Il faut donc que $x-1=0$ ou $x-6=0$. Les deux nombres cherchés sont **1 et 6**.
 
 ## Exercice 4 (20 points) — la course de Malo
 
-Malo s'entraîne sur un parcours de 13,5 km ; la courbe donnant la distance parcourue (en km) en fonction du temps écoulé (en minutes) est une image non lisible dans l'extraction textuelle. Les questions 2 et 3 sont des lectures graphiques ; la question 4 dépend du point final de la courbe.
+Malo s'entraîne sur un parcours de 13,5 km. La courbe représente la distance parcourue en kilomètres en fonction du temps écoulé en minutes. Les questions 2 et 3 sont des lectures graphiques ; la question 4 dépend du point final de la courbe.
 
 ### Q1
 #### Solution
 
-Deux grandeurs sont proportionnelles si et seulement si la courbe qui représente l'une en fonction de l'autre est une **droite passant par l'origine**. Ici, la courbe n'est pas une droite (lecture graphique : la vitesse de Malo varie au cours de la course), donc le rapport $\frac{\text{distance}}{\text{temps}}$ n'est pas constant :
+Deux grandeurs sont proportionnelles si et seulement si la courbe qui représente l'une en fonction de l'autre est une **droite passant par l'origine**. Ici, la courbe n'est pas une droite (entre 30 et 40 min, la distance reste égale à 6,5 km alors qu’elle augmente avant et après cette pause), donc le rapport $\frac{\text{distance}}{\text{temps}}$ n'est pas constant :
 
 $$
 \boxed{\text{Non, le temps et la distance parcourue par Malo ne sont pas proportionnels.}}
@@ -306,17 +323,17 @@ $$
 ### Q2
 #### Solution
 
-**Méthode de lecture graphique** : on repère 20 min sur l'axe des abscisses, on monte verticalement jusqu'à la courbe, puis on lit horizontalement l'ordonnée correspondante (distance en km) sur l'axe des ordonnées. La valeur numérique se lit directement sur la courbe du sujet (image non lisible dans l'extraction textuelle) ; elle n'est pas inventée ici.
+**Méthode de lecture graphique** : on repère 20 min sur l'axe des abscisses, on monte verticalement jusqu'à la courbe, puis on lit horizontalement l'ordonnée correspondante (distance en km) sur l'axe des ordonnées. Au bout de 20 min, Malo a parcouru **4,5 km**.
 
 ### Q3
 #### Solution
 
-**Méthode de lecture graphique** : on repère 9 km sur l'axe des ordonnées, on avance horizontalement jusqu'à la courbe, puis on lit l'abscisse correspondante (temps en minutes) sur l'axe des abscisses. La valeur numérique se lit directement sur la courbe du sujet (image non lisible) ; elle n'est pas inventée ici.
+**Méthode de lecture graphique** : on repère 9 km sur l'axe des ordonnées, on avance horizontalement jusqu'à la courbe, puis on lit l'abscisse correspondante (temps en minutes) sur l'axe des abscisses. Malo a mis **50 min** pour parcourir les 9 premiers kilomètres.
 
 ### Q4
 #### Solution
 
-La vitesse moyenne est le quotient de la distance totale par la durée totale. Si $t$ désigne la durée totale de la course en minutes, lue au point final de la courbe (là où la distance vaut 13,5 km) :
+La vitesse moyenne est le quotient de la distance totale par la durée totale. Le dernier point de la courbe indique que Malo a parcouru 13,5 km en 80 min. On note $t$ la durée en minutes.
 
 $$
 v = \frac{13{,}5}{t}\ \text{km/min}.
@@ -327,11 +344,11 @@ Pour exprimer le résultat en km/h, on multiplie par 60 :
 $$
 \begin{aligned}
 v &= \frac{13{,}5}{t} \times 60\\
-&= \frac{810}{t}\ \text{km/h}.
+&= \frac{810}{80}\\
+&= 10{,}125\ \text{km/h}\\
+&\approx \boxed{10{,}1\ \text{km/h}}.
 \end{aligned}
 $$
-
-**Limite de la source** : la valeur de $t$ se lit sur la courbe (image non lisible). Le résultat, arrondi au dixième de km/h près, s'obtient en remplaçant $t$ par sa valeur lue sur le sujet original ; aucun temps final n'est inventé ici.
 
 ### Q5a
 #### Solution
@@ -383,37 +400,41 @@ $$
 
 ## Exercice 5 (20 points) — programmation par blocs
 
-Aucune justification n'est attendue. Partie 1 : les motifs (Q1–Q2) ; partie 2 : le script principal (Q3–Q6). Les scripts, dessins, instructions A, B, C et captures d'écran sont des images non lisibles dans l'extraction textuelle ; les rappels de l'énoncé figurent dans le texte : « donne un nombre entier au hasard parmi 1 ; 2 et 3 » et « oriente le lutin horizontalement vers la droite ».
+Aucune justification n'est attendue. Partie 1 : les motifs (Q1–Q2) ; partie 2 : le script principal (Q3–Q6).
 
 ### Q1
 #### Solution
 
-**Méthode** : on exécute chaque script pas à pas (le lutin avance et tourne selon les blocs), on trace la figure obtenue, puis on la compare aux dessins 1 et 2. L'association script ↔ dessin se lit sur les images du sujet ; elle n'est pas déductible du texte seul et n'est pas inventée ici.
+Le **script 1** trace le triangle équilatéral du **dessin 2**. Le **script 2** trace l'hexagone régulier du **dessin 1**.
 
 ### Q2
 #### Solution
 
-**Méthode** : le losange tracé a des côtés de 30 pas et des angles de 60° et 120° (indiqués sur le dessin). Pour le tracer, le script alterne « avancer de 30 pas » et des rotations égales aux **angles extérieurs** du losange, soit 120° aux sommets d'angle 60° et 60° aux sommets d'angle 120°, jusqu'à revenir au point de départ. L'ordre des trois instructions A, B, C (images non lisibles) se déduit du dessin du losange et du script 3 sur le sujet original ; il n'est pas inventé ici.
+Après le bloc « avancer de 30 pas » déjà présent dans la boucle, l'ordre est **B, C, A**.
+
+1. **B** — tourner à gauche de 120°.
+2. **C** — avancer de 30 pas.
+3. **A** — tourner à gauche de 60°.
 
 ### Q3
 #### Solution
 
-**Méthode** : les coordonnées du point de départ du lutin se lisent dans le bloc « aller à x: … ; y: … » du script principal (image non lisible) ; à défaut d'un tel bloc, le lutin démarre à la position initiale (0 ; 0). La réponse exacte se lit sur le script du sujet original.
+Le bloc « aller à » fixe l'abscisse à $-200$ et l'ordonnée à $0$. Le point de départ a pour coordonnées $\boxed{(-200\,;\,0)}$.
 
 ### Q4
 #### Solution
 
-**Méthode** : le script principal tire un entier au hasard parmi 1, 2 et 3, puis exécute la branche correspondante. Une capture d'écran est possible si elle peut être obtenue pour au moins une des trois valeurs tirées ; parmi les cinq captures proposées, exactement deux sont atteignables. On les détermine en exécutant les trois branches du script (images non lisibles dans le texte) ; aucune capture n'est inventée ici.
+Les deux captures possibles sont les **n° 2 et 3**.
 
 ### Q5
 #### Solution
 
-Le nombre tiré est un entier au hasard parmi 1, 2 et 3 : les trois issues sont **équiprobables**. D'après le script principal, un seul des trois cas conduit à l'affichage du message « Voici le dessin ! ». La probabilité cherchée est donc :
+Le nombre tiré est un entier au hasard parmi 1, 2 et 3 : les trois issues sont **équiprobables**. D'après le script principal, seul le tirage du nombre 3 conduit à l'affichage du message « Voici le dessin ! ». La probabilité cherchée est donc :
 
 $$
 \begin{aligned}
-P(\text{« Voici le dessin ! »}) &= \frac{1}{3}\\
-&\approx \boxed{0{,}33}.
+P(\text{Voici le dessin !}) &= \boxed{\frac{1}{3}}\\
+&\approx 0{,}33.
 \end{aligned}
 $$
 
@@ -434,13 +455,12 @@ $$
 ### Q6b
 #### Solution
 
-La fréquence observée (0,4) est une **fréquence expérimentale** : elle est calculée sur un échantillon de 100 essais et fluctue au hasard autour de la probabilité théorique ($\frac{1}{3} \approx 0{,}33$). Elle ne coïncide avec la probabilité que « en moyenne », lorsque le nombre d'essais devient très grand (loi des grands nombres). C'est pourquoi ce résultat est différent de celui de la question 5 : ce n'est pas la même grandeur (fréquence observée sur un échantillon fini, contre probabilité théorique).
+La fréquence observée (0,4) est une **fréquence expérimentale** : elle est calculée sur un échantillon de 100 essais et fluctue au hasard autour de la probabilité théorique ($\frac{1}{3} \approx 0{,}33$). Une autre série de 100 essais peut donner un autre effectif. Ici, la fréquence ne peut même pas valoir exactement $\frac{1}{3}$, car 100 n'est pas divisible par 3.
 
 ## Bilan
 
 - **Exercice 1** : probabilité = effectif favorable / effectif total ($\frac{20}{40} = \frac{1}{2}$) ; décomposition en produit de facteurs premiers ($1050 = 2 \times 3 \times 5^2 \times 7$) ; augmentation de 14 % = multiplication par 1,14 (28,50 €) ; agrandissement de coefficient $k$ : les aires sont multipliées par $k^2$ (46,875 cm²) ; moyenne = somme des valeurs / effectif total (167,2 cm) ; médiane : effectif pair de 30, moyenne des 15e et 16e valeurs triées (167,5 cm).
-- **Exercice 2** : Pythagore ($AB = 40$ m, puis $AE = 56$ m), angles alternes-internes égaux → (BC) ∥ (DE), théorème de Thalès ($DE = BC \times \frac{AD}{AC} = 42$ m), trigonométrie dans le triangle DME rectangle en E ($EM = \frac{DE}{\tan 60°} = 14\sqrt{3} \approx 24{,}2$ m), aire de AMD = $\frac{1}{2} \times AM \times DE \approx 1\,685$ m².
-- **Exercice 3** : le programme A calcule $R(x) = \frac{3x+15}{3} - x = 5$ pour tout nombre $x$ ; les deux nombres de la Q5 sont les solutions de $B(x) = 5$ (programme B en image non lisible : méthode donnée, limite signalée dans la revue).
-- **Exercice 4** : la proportionnalité se reconnaît graphiquement (droite passant par l'origine) ; lectures graphiques aux Q2–Q3 (valeurs sur la courbe) ; vitesse moyenne = distance totale / durée totale ($v = \frac{810}{t}$ km/h avec $t$ en minutes) ; à vitesse constante, durée = distance / vitesse (Louise : 67,5 min, première ; Hillal : 81 min ; écart à l'arrivée : 2,25 km).
-- **Exercice 5** : exécution pas à pas d'un script de type Scratch, tracé d'un losange (côtés de 30 pas, rotations de 60° et 120°), probabilité d'une issue équiprobable ($\frac{1}{3}$), fréquence expérimentale ($\frac{40}{100} = 0{,}4$) et loi des grands nombres.
-- **Limites** : les questions appuyées sur des images non lisibles (figure de l'exercice 2 — les données textuelles suffisent ; courbe de l'exercice 4 ; programme B de l'exercice 3 ; scripts, dessins, instructions et captures de l'exercice 5) ont été traitées par la méthode, avec les réponses déductibles du texte ; aucune valeur non lisible dans le texte n'a été inventée (voir la revue).
+- **Exercice 2** : Pythagore ($AB = 40$ m, puis $AE = 56$ m), angles alternes-internes égaux → (BC) ∥ (DE), théorème de Thalès ($DE = BC \times \frac{AD}{AC} = 42$ m), trigonométrie dans le triangle DME rectangle en E ($EM = \frac{DE}{\tan 60^\circ} = 14\sqrt{3} \approx 24{,}2$ m), aire de AMD = $\frac{1}{2} \times AM \times DE \approx 666{,}8$ m².
+- **Exercice 3** : le programme A calcule $R(x) = \frac{3x+15}{3} - x = 5$ pour tout nombre $x$. Le programme B donne $B(10) = 41$. L’équation $B(x) = 5$ a pour solutions **1 et 6**.
+- **Exercice 4** : la proportionnalité se reconnaît graphiquement (droite passant par l'origine) ; 4,5 km en 20 min et 9 km en 50 min ; vitesse moyenne = distance totale / durée totale (13,5 km en 80 min, soit environ 10,1 km/h) ; à vitesse constante, durée = distance / vitesse (Louise : 67,5 min, première ; Hillal : 81 min ; écart à l'arrivée : 2,25 km).
+- **Exercice 5** : exécution pas à pas d'un script de type Scratch, tracé d'un losange (côtés de 30 pas, rotations de 60° et 120°), probabilité de tirer 3 ($\frac{1}{3}$), fréquence expérimentale ($\frac{40}{100} = 0{,}4$) et fluctuations d'une série d'essais à l'autre.
