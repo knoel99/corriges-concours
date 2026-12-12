@@ -4,20 +4,22 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve anticipée écrite de français du baccalauréat technologique, session 2025 (sujet 25-FRANTEME2, épreuve du vendredi 13 juin 2025) : durée 4 heures, coefficient 5, calculatrice et dictionnaire non autorisés, sujet de 9 pages. Le candidat traite **au choix l’un des deux sujets** :
 
 - **Sujet 1 — Commentaire de texte (20 points)**, objet d’étude « la poésie du XIXe siècle au XXIe siècle » : Marie Mennessier-Nodier, « À M. Fontaney » (1830), pistes de lecture proposées : l’expression de l’inquiétude, l’importance de l’amitié.
-- **Sujet 2 — Contraction de texte (10 points) et essai (10 points)**, objet d’étude « la littérature d’idées du XVIe au XVIIIe siècle », **trois sujets au choix** : A (Rabelais, *Gargantua*, chapitres XI à XXIV, parcours « la bonne éducation » ; texte de Camille Roelens 2024, 729 mots, à contracter en 182 mots ± 10 %) ; B (La Bruyère, *Les Caractères*, livre XI « De l’Homme » ; texte de Manuel Charpy 2007, 735 mots, en 183 mots ± 10 %) ; C (Olympe de Gouges, *Déclaration des droits de la femme et de la citoyenne* ; texte de Patrick Boccard 2015, 801 mots, en 200 mots ± 10 %). Chaque contraction exige un repère tous les 50 mots et un décompte final ; l’essai s’appuie sur l’œuvre et le parcours, sur le texte contracté et sur la littérature d’idées du XVIe au XVIIIe siècle, ainsi que sur la culture personnelle.
+- **Sujet 2 — Contraction de texte (10 points) et essai (10 points)**, objet d’étude « la littérature d’idées du XVIe au XVIIIe siècle », **trois sujets au choix selon l’œuvre et le parcours étudiés** : A (Rabelais, *Gargantua*, chapitres XI à XXIV, parcours « la bonne éducation » ; texte de Camille Roelens 2024, 729 mots, à contracter en 182 mots ± 10 %) ; B (La Bruyère, *Les Caractères*, livre XI « De l’Homme » ; texte de Manuel Charpy 2007, 735 mots, en 183 mots ± 10 %) ; C (Olympe de Gouges, *Déclaration des droits de la femme et de la citoyenne* ; texte de Patrick Boccard 2015, 801 mots, en 200 mots ± 10 %). Chaque contraction exige un repère tous les 50 mots et un décompte final ; l’essai s’appuie sur l’œuvre et le parcours, sur le texte contracté et sur la littérature d’idées du XVIe au XVIIIe siècle. Le candidat peut aussi faire appel à ses lectures et à sa culture personnelle.
 
 Chaque plan ci-dessous est **une proposition possible** : le candidat n’avait à traiter qu’une seule option (le sujet 1, ou l’un des sujets A, B, C du sujet 2). Mode d’emploi recommandé : chercher seul, lire une indication en cas de blocage, réessayer, puis seulement lire la solution.
 
-**Gestion du temps** : 10 minutes pour lire le sujet et choisir son option ; pour le sujet 2, 50 minutes pour la contraction (repérage des idées, rédaction, décompte) et 1 h 30 pour l’essai ; 2 h pour le commentaire ; 10 minutes de relecture. Au brouillon, noter pour chaque partie une idée et un exemple précis avant de rédiger.
+**Gestion du temps** — Sur les quatre heures, réserver par exemple 10 minutes à la lecture du sujet et au choix de l’option, puis 10 minutes à la relecture finale. Pour le commentaire, consacrer 1 h 20 à l’analyse et au plan, puis 2 h 20 à la rédaction. Pour le sujet 2, prévoir 1 h 40 pour la contraction, décompte compris, et 2 h pour l’essai. Au brouillon, noter pour chaque partie une idée et un exemple précis avant de rédiger.
 
-**Rappels de cours — le commentaire composé.** L’introduction présente l’auteur, l’œuvre, la forme du texte, annonce une problématique et un plan. Le développement suit le mouvement du texte en deux ou trois parties ; chaque partie avance une idée, appuyée sur des citations brèves (un vers, un hémistiche) que l’on nomme (procédé), que l’on cite et que l’on explique (effet). La conclusion répond à la problématique et ouvre sur la portée du texte.
+**Rappels de cours — le commentaire composé.** L’introduction présente l’auteur, l’œuvre, la forme du texte, annonce une problématique et un plan. Le développement organise la lecture en deux ou trois parties. Chaque partie défend une idée à l’aide de citations brèves dont on analyse les procédés et les effets. La conclusion répond à la problématique et ouvre sur la portée du texte.
 
-**Rappels de cours — la contraction de texte.** On reformule à la place de l’auteur, sans citer de passage entier, en gardant la progression et les idées essentielles du texte (thèse, arguments, exemples marquants, conclusion). Le texte produit fait environ le quart du texte source, dans la limite de mots exigée (tolérance ± 10 %). On place un repère tous les 50 mots et l’on indique le nombre total de mots en dernière ligne. Décompte : un mot est une suite de lettres ou de chiffres ; l’apostrophe coupe (« l’enfant » = 2 mots), le trait d’union ne coupe pas (« peut-être » = 1 mot) ; un nombre ou une date compte pour un mot ; chaque nom d’auteur compte pour un mot.
+**Rappels de cours — la contraction de texte.** On reformule à la place de l’auteur, avec ses propres mots, en gardant la progression et les idées essentielles du texte (thèse, arguments, exemples marquants, conclusion). Le texte produit fait environ le quart du texte source, dans la limite de mots exigée (tolérance ± 10 %). On place un repère tous les 50 mots et l’on indique le nombre total de mots en dernière ligne. Pour le décompte, repérez les unités qui ont un sens propre. Ainsi, « l’enfant » compte pour deux mots et « aujourd’hui » pour un seul.
 
 **Rappels de cours — l’essai.** On analyse d’abord les termes de la question (définitions, présupposés, sens des mots-clés), on construit une problématique, puis un plan en deux ou trois parties. L’introduction comporte une amorce, la question reformulée, la problématique et l’annonce du plan ; chaque argument s’appuie sur un exemple précis de l’œuvre au programme, du texte de la contraction ou d’une autre œuvre de la littérature d’idées du XVIe au XVIIIe siècle ; la conclusion répond à la problématique.
 
@@ -27,24 +29,24 @@ Chaque plan ci-dessous est **une proposition possible** : le candidat n’avait 
 
 ### Présentation de l’extrait
 
-Poème de Marie Mennessier-Nodier publié en 1830, adressé à un ami, « M. Fontaney », parti vivre en Espagne. Quatre strophes de six alexandrins à rimes embrassées (schéma AABCCB dans chaque strophe). Le sujet propose deux pistes : l’expression de l’inquiétude et l’importance de l’amitié, ainsi que trois notes de vocabulaire (mantille, « empreinte », revers).
+Poème de Marie Mennessier-Nodier daté de 1830, adressé à son ami M. Fontaney à l’occasion de son départ pour l’Espagne. Le poème compte quatre sizains de schéma AABCCB. Le sujet propose deux pistes : l’expression de l’inquiétude et l’importance de l’amitié, ainsi que trois notes de vocabulaire (mantille, « empreinte », revers).
 
-**Rappels de cours — la versification.** L’alexandrin est un vers de douze syllabes, souvent coupé en deux hémistiches de six syllabes par la césure. Les rimes embrassées (ABBA, ou ici AABCCB sur six vers) « enferment » les sons : la forme close peut redoubler un thème d’enfermement ou d’angoisse. L’anaphore est la répétition d’un même mot ou groupe de mots en début de vers ou de phrase ; la question oratoire est une question qui n’attend pas de réponse et traduit un doute ou une émotion.
+**Rappels de cours — la versification.** L’alexandrin est un vers de douze syllabes, souvent coupé en deux hémistiches de six syllabes par la césure. L’hexasyllabe en compte six. Dans chaque sizain, les deux premières rimes sont suivies (AA) et les quatre suivantes embrassées (BCCB). Le chiasme reprend deux éléments en inversant leur ordre (AB puis BA). Une question oratoire n’attend pas de réponse.
 
 ### Analyse du sujet
 
 > [!INDICATION]
-> Qui est le destinataire, où est-il parti, et quel ton adopte le « je » poétique (élégie de l’absence, lettre en vers) ? Quels sont les deux registres opposés dès la première strophe ?
+> À qui la poétesse adresse-t-elle ces vers ? Quels pronoms désignent le voyageur et ceux qui restent ? Quels paysages s’opposent dès la première strophe ?
 
 > [!INDICATION]
-> Suivez le mouvement des quatre strophes : quelles sont les deux premières (questions), la troisième (constat), la quatrième (vœu) ? Quels mots du sujet (inquiétude, amitié) chaque strophe illustre-t-elle ?
+> Suivez le mouvement des quatre strophes. Comment les phrases et les modes verbaux évoluent-ils ? Où l’inquiétude et l’amitié se manifestent-elles ensemble ?
 
 > [!INDICATION]
-> Relevez la forme : nombre de strophes, nombre de vers, mètre, schéma des rimes. La forme close des strophes peut-elle accompagner le sens ?
+> Relevez la forme : nombre de strophes, nombre de vers, mètre, schéma des rimes. Quels mots les deux vers les plus courts de chaque strophe rapprochent-ils ?
 
 #### Solution
 
-Le destinataire, « M. Fontaney », est un ami parti en Espagne ; le « je » poétique écrit de France et adopte le ton de l’élégie de l’absence, entre adieu et crainte de l’oubli. Dès la première strophe, deux registres s’opposent : le « ciel d’Espagne » et son « ardent soleil » contre la « froide neige », le « brouillard » et l’« hiver » de France. Le mouvement du poème suit les pistes du sujet : strophes 1-2, l’inquiétude (questions sur la fidélité de l’ami au milieu des plaisirs de Madrid) ; strophe 3, l’inquiétude devant le temps qui détruit ; strophe 4, l’importance de l’amitié (vœu, « voix fraternelle »). Forme : quatre strophes de six alexandrins, rimes embrassées AABCCB ; la forme close relaie le thème de l’enfermement dans l’angoisse. Hors sujet : une étude de la versification sans lien au sens, ou un exposé sur la vie de l’autrice.
+Le destinataire, M. Fontaney, est un ami qui part pour l’Espagne. Le « nous » de ceux qui restent répond au « vous » du voyageur. La poétesse adopte le ton de l’élégie de l’absence, entre adieu et crainte de l’oubli. Dès la première strophe, le « ciel d’Espagne » et son « ardent soleil » contrastent avec la « froide neige », le « brouillard » et l’« hiver » du pays quitté. Les deux premières strophes interrogent la fidélité de l’ami au milieu des plaisirs de Madrid. La troisième étend l’inquiétude à la fuite du temps. La dernière joint au souhait de protéger l’ami une demande de fidélité. Dans les quatre sizains, les troisième et sixième vers, plus courts, se font écho à la rime. Une étude de la versification sans lien avec le sens ou un exposé sur la vie de l’autrice s’écarteraient du sujet.
 
 ### Problématique
 
@@ -53,43 +55,43 @@ Le destinataire, « M. Fontaney », est un ami parti en Espagne ; le « je » po
 
 #### Solution
 
-**Problématique retenue** — Comment le poème fait-il de l’inquiétude de l’absence l’expression même d’une amitié que le temps menace, et en quoi la poésie parvient-elle à la sauver de l’oubli ?
+**Problématique retenue** — Comment le poème fait-il de l’inquiétude de l’absence l’expression même d’une amitié que le temps menace, et comment la poésie cherche-t-elle à la préserver de l’oubli ?
 
 **Variante acceptable** — En quoi « À M. Fontaney » est-il à la fois un poème de l’inquiétude et un poème de l’amitié ? (à condition de garder les deux pôles).
 
 ### Plan détaillé
 
-Le plan suit le mouvement du poème en trois temps : le contraste des deux mondes et les questions (strophes 1-2), le temps destructeur (strophe 3), le vœu et la voix fraternelle (strophe 4). Ce plan « linéaire » est préférable à un plan thématique (inquiétude / amitié) parce qu’il suit l’argument du poème et ménage la progression vers la fin consolante.
+Le plan suit le mouvement du poème en trois temps : le contraste des deux mondes et les questions (strophes 1-2), le temps destructeur (strophe 3), le vœu et la voix fraternelle (strophe 4). Ce choix permet de suivre le passage des questions à la prière finale. On pourrait aussi construire deux axes à partir des pistes proposées, en montrant comment l’inquiétude et l’amitié se manifestent dans l’ensemble du poème.
 
 #### Partie I — Le contraste des deux mondes et l’inquiétude de l’oubli (strophes 1-2)
 
 > [!INDICATION]
-> Quels vers opposent le chaud et le froid ? Quel procédé la répétition de « Penserez-vous » produit-elle, et que dit le dernier vers de la strophe (« Et puis, à nous, un peu ? »)?
+> Quels vers opposent le chaud et le froid ? Comparez la place de l’apostrophe « ami » aux vers 1 et 4. Quel effet produit la brièveté du vers 6 ?
 
 > [!INDICATION]
-> Dans la strophe 2, quelle accumulation énumère les plaisirs de Madrid, et quelle question sur l’amitié la conclut ? Que signifient « forte et sainte », « empreinte », « promise à toujours » (note 2)?
+> Dans la strophe 2, quelle accumulation énumère les plaisirs de Madrid, et quelle question sur l’amitié la conclut ? Que signifient « forte et sainte », « empreinte », « promise à toujours » (note 2) ?
 
 ##### Solution
 
-- **I.1 — Le diptyque Espagne/France.** « votre ciel d’Espagne », « cet ardent soleil inondant la campagne / De ses rayons de feu » contre « notre froide neige, / Au brouillard, à l’hiver, à son triste cortège » : l’antithèse du feu et de la brume oppose deux mondes que la distance rend inconciliables.
-- **I.2 — L’anaphore de la question.** « Penserez-vous, ami, […] / Ami, penserez-vous à notre froide neige » : la répétition traduit une obsession ; « Et puis, à nous, un peu ? » dit la modestie de la demande et son urgence.
-- **I.3 — Les plaisirs de Madrid et la question sur l’amitié.** L’accumulation « Le bonheur vous attend, le bonheur et la joie, / Les dames de Madrid, en mantilles de soie, / Les beaux soirs, les beaux jours » énumère ce qui risque de faire oublier ; « Garderez-vous alors l’amitié forte et sainte, / Si fortement au cœur, après longtemps empreinte / Et promise à toujours ? » sacralise le lien (« forte et sainte ») et rappelle, avec la note 2, que l’amitié est marquée « de façon à durer éternellement » ; le futur « garderez » dit que rien n’est acquis.
+- **I.1 — Les deux paysages.** « votre ciel d’Espagne », « cet ardent soleil inondant la campagne / De ses rayons de feu » contre « notre froide neige, / Au brouillard, à l’hiver, à son triste cortège » : l’antithèse du feu et de la brume oppose deux mondes que la distance rend inconciliables.
+- **I.2 — La reprise en chiasme.** « Penserez-vous, ami » puis « Ami, penserez-vous » (v. 1 et 4) font passer au premier plan l’ami dont on redoute l’oubli. Le bref « Et puis, à nous, un peu ? » révèle après l’énumération la modestie apparente de la demande.
+- **I.3 — Les plaisirs de Madrid et la question sur l’amitié.** L’accumulation « Le bonheur vous attend, le bonheur et la joie, / Les dames de Madrid, en mantilles de soie, / Les beaux soirs, les beaux jours » énumère ce qui risque de faire oublier les amis restés au pays. La question « Garderez-vous alors l’amitié forte et sainte, / Si fortement au cœur, après longtemps empreinte / Et promise à toujours ? » sacralise le lien (« forte et sainte ») et rappelle, avec la note 2, que l’amitié a marqué le cœur « de façon à durer éternellement ». L’interrogation au futur montre que rien n’est acquis.
 - *Transition* — Cette question trouve un écho désespéré dans la strophe suivante, où le temps lui-même semble tout emporter.
 
 #### Partie II — Le temps, puissance destructrice (strophe 3)
 
 > [!INDICATION]
-> Quels mots marquent le passage de l’interrogation à l’affirmation (« Hélas ! Qui peut savoir ? »)? Le temps est-il un mot abstrait ou un personnage ?
+> Où s’achève la dernière question du poème ? Relevez l’affirmation qui suit et observez le temps du verbe. Comment le temps prend-il des traits humains ?
 
 > [!INDICATION]
-> Relevez le champ lexical de la destruction et l’image des « couronnes fanées » : que devient ce qui semblait glorieux ? La forme des rimes (embrassées) accompagne-t-elle ce sens ?
+> Relevez le champ lexical de la destruction et l’image des « couronnes fanées » : que devient ce qui semblait glorieux ? Quels mots la rime rapproche-t-elle aux vers 15 et 18 ?
 
 ##### Solution
 
-- **II.1 — Le doute avoué.** « Hélas ! Qui peut savoir ? » : l’interjection et la question oratoire traduisent l’impuissance du poète devant l’avenir de l’amitié.
-- **II.2 — Le temps personnifié.** « Le temps enlève tout, et, sans pitié ni grâce, / Il marche son chemin » : personnification d’une force brutale qui « emporte […] nos plus belles années » et « brise sur notre front nos couronnes fanées / D’une puissante main ».
-- **II.3 — La forme close.** Chaque strophe enferme ses rimes (schéma embrassé AABCCB) : la forme close relaie le thème de l’enfermement dans l’angoisse.
-- *Transition* — Pourtant le poème refuse ce constat : la dernière strophe passe au vœu.
+- **II.1 — Le doute avoué.** « Hélas ! Qui peut savoir ? » : l’interjection et la question oratoire traduisent l’impuissance de la poétesse devant l’avenir de l’amitié. Le présent de vérité générale de « Le temps enlève tout » fait ensuite de la perte une loi commune.
+- **II.2 — Le temps personnifié.** Le temps « sans pitié ni grâce » marche comme un homme. Les participes présents « Emportant » et « Brisant » prolongent son action d’un vers à l’autre. Les « couronnes fanées » évoquent l’éclat perdu de la jeunesse.
+- **II.3 — L’écho des vers courts.** Chaque sizain reprend deux fois la séquence de douze, douze et six syllabes. Les hexasyllabes « Il marche son chemin » et « D’une puissante main » riment ensemble. Le rapprochement de « chemin » et de « main » associe la marche du temps à sa force destructrice.
+- *Transition* — Le « Mais » du vers 19 ramène la poétesse au voyage de son ami. À l’inquiétude pour leur amitié s’ajoute le souci de le protéger.
 
 #### Partie III — Le vœu et la « voix fraternelle » (strophe 4)
 
@@ -101,9 +103,9 @@ Le plan suit le mouvement du poème en trois temps : le contraste des deux monde
 
 ##### Solution
 
-- **III.1 — Le vœu.** « Mais il faut tout quitter pour un bien long voyage ; / Puissent nos vœux ardents en écarter l’orage / Et les tristes revers ! » : le subjonctif « puissent » fait du vœu la seule arme contre le temps ; « revers » (note 3) désigne le malheur qui retourne une situation après des succès.
-- **III.2 — L’impératif final.** « N’oubliez pas les sons de la voix fraternelle / Qui murmurait vos vers ! » répond aux questions du début : « voix fraternelle » et « vos vers » désignent le poème lui-même, né de l’amitié.
-- **III.3 — La poésie, mémoire vivante.** La poésie apparaît comme ce que le temps ne peut « enlever » : un lien qui se dit et se transmet.
+- **III.1 — Le vœu.** Dans « Puissent nos vœux ardents en écarter l’orage / Et les tristes revers ! », le subjonctif exprime le désir de protéger l’ami des malheurs du voyage (note 3). L’écho entre « ardents » et « ardent soleil » associe à la chaleur de l’Espagne celle de l’amitié.
+- **III.2 — L’impératif final.** « N’oubliez pas les sons de la voix fraternelle / Qui murmurait vos vers ! » répond aux questions du début. L’imparfait rappelle un moment partagé. Le possessif « vos » attribue les vers murmurés à Fontaney.
+- **III.3 — La poésie, mémoire vivante.** La poétesse qui prêtait sa voix aux vers de son ami lui adresse à son tour un poème. Elle espère qu’en le lisant il se souviendra de cette voix.
 - *Transition* — Ainsi le poème transforme l’inquiétude en preuve d’amitié.
 
 ### Références et exemples
@@ -111,40 +113,40 @@ Le plan suit le mouvement du poème en trois temps : le contraste des deux monde
 | Passage du poème | Ce que l’analyse peut en tirer | Place dans le plan |
 | --- | --- | --- |
 | « votre ciel d’Espagne » / « ardent soleil » / « froide neige » / « brouillard » | Le contraste des deux mondes, chaud contre froid. | I.1 |
-| « Penserez-vous » (anaphore), « Et puis, à nous, un peu ? » | L’obsession de la question et l’urgence de la demande. | I.2 |
+| « Penserez-vous, ami » / « Ami, penserez-vous », « Et puis, à nous, un peu ? » | La reprise en chiasme et la brièveté de la demande. | I.2 |
 | « bonheur », « dames de Madrid », « beaux soirs, les beaux jours » | L’accumulation des plaisirs qui menacent l’amitié. | I.3 |
 | « amitié forte et sainte », « empreinte », « promise à toujours » (note 2) | L’amitié sacralisée et durable. | I.3 |
 | « Hélas ! Qui peut savoir ? » | Le doute avoué, question oratoire. | II.1 |
 | « Le temps enlève tout », « sans pitié ni grâce », « couronnes fanées » | Le temps personnifié et destructeur. | II.2 |
-| rimes embrassées AABCCB | La forme close qui relaie l’angoisse. | II.3 |
-| « Puissent nos vœux ardents… », « tristes revers » (note 3) | Le vœu comme arme contre le temps. | III.1 |
+| « chemin » / « main » (v. 15 et 18) | La rime des hexasyllabes associe le mouvement à la force. | II.3 |
+| « Puissent nos vœux ardents… », « tristes revers » (note 3) | Le souhait de protéger le voyageur. | III.1 |
 | « voix fraternelle », « Qui murmurait vos vers » | Le poème comme acte et mémoire de l’amitié. | III.2 |
 
 ### Introduction et conclusion rédigées
 
 > [!INDICATION]
-> Faites partir l’introduction de la situation (un ami parti en Espagne) et de la forme (quatre strophes d’alexandrins) avant d’annoncer la problématique. Dans la conclusion, reliez l’inquiétude du poème à sa fonction consolante.
+> Faites partir l’introduction de la situation (le départ de l’ami pour l’Espagne) et de la forme (quatre sizains) avant d’annoncer la problématique et le plan. Dans la conclusion, reliez l’inquiétude du poème à sa fonction consolante.
 
 #### Solution
 
-**Introduction** — Marie Mennessier-Nodier, poétesse française du XIXe siècle, adresse en 1830 à un ami, « M. Fontaney », parti s’établir en Espagne, un poème de quatre strophes de six alexandrins à rimes embrassées. Le titre oriente déjà la lecture : ce n’est pas un éloge de l’Espagne, mais une lettre d’amitié inquiète, écrite du pays de la « froide neige » vers celui de l’« ardent soleil ». Le poème dit l’absence et la crainte de l’oubli. Comment le poème fait-il de cette inquiétude l’expression même d’une amitié que le temps menace, et en quoi la poésie parvient-elle à la sauver de l’oubli ?
+**Introduction** — Marie Mennessier-Nodier, poétesse française du XIXe siècle, adresse en 1830 à son ami M. Fontaney, à l’occasion de son départ pour l’Espagne, un poème de quatre sizains. Chaque sizain se compose de deux groupes de trois vers, chacun formé de deux alexandrins suivis d’un hexasyllabe. La dédicace du titre invite à lire ces vers comme une lettre d’amitié inquiète, écrite du pays de la « froide neige » vers celui de l’« ardent soleil ». Le poème dit l’absence et la crainte de l’oubli. Comment le poème fait-il de cette inquiétude l’expression même d’une amitié que le temps menace, et comment la poésie cherche-t-elle à la préserver de l’oubli ? On verra d’abord le contraste des deux mondes et les questions pressantes des deux premières strophes, puis la strophe où le temps apparaît comme une puissance destructrice, enfin le vœu et la « voix fraternelle » qui tentent de préserver le lien.
 
-**Conclusion** — En définitive, « À M. Fontaney » fait de l’inquiétude une preuve d’amitié : craindre d’être oublié, c’est déjà aimer. Le poème oppose au temps destructeur une « amitié forte et sainte », « empreinte » au cœur et « promise à toujours », et fait de la poésie la « voix fraternelle » qui la fait durer. S’inscrivant dans la poésie du XIXe siècle, héritière de l’élégie et de la chanson d’amitié, il montre que dire l’absence, c’est déjà la rendre supportable — et que le vers est le meilleur garant contre l’oubli.
+**Conclusion** — En définitive, « À M. Fontaney » fait de l’inquiétude une preuve d’amitié : craindre d’être oublié, c’est déjà aimer. Le poème oppose au temps destructeur une « amitié forte et sainte », « empreinte » au cœur et « promise à toujours », et donne à entendre la « voix fraternelle » dont l’ami est invité à se souvenir. S’inscrivant dans la poésie du XIXe siècle, héritière de l’élégie et de la chanson d’amitié, il montre que dire l’absence, c’est déjà la rendre supportable. Si rien ne garantit la fidélité de l’ami, les vers gardent une trace de leur complicité.
 
 ### Pièges à éviter
 
 > [!PIEGE]
-> Ne pas réduire le poème à un seul registre : l’inquiétude (strophes 1-3) et l’amitié (strophe 4) sont inséparables, et la fin est un vœu, non une certitude. Ne pas paraphraser les vers sans les citer : chaque analyse de procédé doit s’appuyer sur une citation brève.
+> Ne pas réserver l’amitié à la dernière strophe. Le mot « ami » apparaît dès le premier vers et l’expression « l’amitié forte et sainte » au vers 10. Le souhait et la demande de la fin laissent l’avenir ouvert. Ne pas paraphraser les vers sans les citer : chaque analyse de procédé doit s’appuyer sur une citation brève.
 
 > [!PIEGE]
 > Ne pas confondre les notes du sujet : « empreinte » (note 2) parle de la marque durable de l’amitié, « revers » (note 3) du malheur après le succès ; ne pas faire de la mantille (note 1) un symbole hors de propos.
 
-> [!JURY]
-> Dans un commentaire composé, on attend une lecture linéaire qui articule le sens et la forme, des citations courtes et analysées, et une conclusion qui répond à la problématique ; une lecture purement thématique ou un résumé du poème sont pénalisés.
+> [!METHODE]
+> Un commentaire composé s’organise autour d’idées directrices. Pour chaque idée, citez un passage précis, nommez le procédé et expliquez son effet. Un plan thématique est possible, tout comme un plan qui épouse la progression du poème.
 
 ### Rappels de cours — le commentaire composé
 
-L’introduction présente l’auteur, l’œuvre, la forme du texte, annonce une problématique et un plan. Le développement suit le mouvement du texte en deux ou trois parties ; chaque partie avance une idée, appuyée sur des citations brèves que l’on nomme (procédé), que l’on cite et que l’on explique (effet sur le sens). La conclusion répond à la problématique et ouvre sur la portée du texte. Ici, le plan linéaire (suivre les strophes) est plus sûr qu’un plan thématique.
+L’introduction présente l’auteur, l’œuvre, la forme du texte, annonce une problématique et un plan. Le développement organise l’interprétation en deux ou trois parties. Chaque partie avance une idée, appuyée sur des citations brèves dont on explique les effets. La conclusion répond à la problématique et ouvre sur la portée du texte. Ici, la progression des strophes permet de relier le changement de ton à l’évolution des sentiments.
 
 ---
 
@@ -156,7 +158,7 @@ La contraction porte sur **un seul texte** (Roelens, Charpy ou Boccard selon le 
 
 ### Rappels de cours — la contraction de texte
 
-On reformule à la place de l’auteur, sans avis personnel ni connaissance extérieure au texte, en gardant la thèse, les arguments et les exemples marquants, dans l’ordre du texte. Pas de citation de passage entier. Le décompte des mots suit la convention des jurys : l’apostrophe coupe (« l’enfant » = 2 mots), le trait d’union ne coupe pas (« peut-être » = 1 mot), un nombre compte pour un mot, chaque nom d’auteur compte pour un mot ; les repères `//` et le décompte final `*(N mots)*` ne comptent pas.
+On reformule à la place de l’auteur, sans avis personnel ni connaissance extérieure au texte, en gardant la thèse, les arguments et les exemples marquants, dans l’ordre du texte. Reformulez aussi les citations. L’apostrophe et le trait d’union ne suffisent pas à déterminer le nombre de mots. Ainsi, « c’est-à-dire » en compte quatre, « aujourd’hui » un seul. Un nom propre, une date ou un nombre comptent chacun pour un mot. Les repères `//` et la mention finale du nombre de mots sont exclus du décompte.
 
 ### Rappels de cours — l’essai
 
@@ -174,16 +176,16 @@ L’essai répond à une question en organisant une réflexion personnelle appuy
 > Quelle est la thèse dès le premier paragraphe, et quelles sont les « deux raisons » annoncées d’abandonner punitions et récompenses (l’une « pragmatique », l’autre « morale ») ?
 
 > [!INDICATION]
-> Suivez la progression du texte : constat sur l’efficacité « conforme » des récompenses/punitions, métaphore de l’âne et du cornac, proposition de l’« autorité bienveillante », puis obstacles (dépendance de l’enfant, limites des adultes, parent « parfait »).
+> Où le texte passe-t-il de la critique des pratiques éducatives à la recherche de solutions ? Quel problème nouveau pose la dépendance des enfants à la fin du texte ?
 
 ##### Solution
 
-Thèse : il faut renoncer aux punitions et récompenses dans une éducation démocratique. Mouvements : 1) le succès de ces outils s’explique par leur efficacité à produire des individus conformes (renvoi à Alain Renaut, *La Libération des enfants*, 2022, et aux droits de l’enfant de 1989) ; 2) deux raisons de les abandonner : pragmatique (former des citoyens autonomes, capables d’égalité et d’altérité) et morale (violence, manipulation, corruption inacceptables) ; 3) la métaphore de l’âne et du cornac et Philippe Foray (*Devenir autonome*, 2016) : l’autonomie est un but légitime, à construire par le dialogue et le respect ; 4) l’« autorité bienveillante » : pas de libre arbitre absolu, contrainte légitime contre la violence, mais aussi reconnaissance de la dépendance de l’enfant et des limites des adultes, renoncement au parent « parfait », ouverture à la coéducation. Ton didactique et argumentatif.
+Roelens défend l’abandon des punitions et des récompenses dans une éducation démocratique. Son texte argumentatif, de ton didactique, peut se diviser en trois mouvements. D’abord, le succès de ces outils vient de leur efficacité à produire des individus conformes. Alain Renaut y voit la principale raison de la reconnaissance tardive des droits de l’enfant en 1989. Roelens présente ensuite, dès ce premier paragraphe, une objection pratique et une objection morale. Le deuxième mouvement rapproche l’élève qui imite son maître de l’âne guidé par son cornac. Il rappelle avec Philippe Foray (*Devenir autonome*, 2016) que l’autonomie se construit par le dialogue et le respect. Enfin, l’« autorité bienveillante » concilie la protection d’autrui, les aspirations de l’enfant et les limites des adultes. D’où l’ouverture sur la coéducation.
 
 ### Problématique de la contraction
 
 > [!INDICATION]
-> Quelle question le texte se pose-t-il et à laquelle il répond, dès son titre ?
+> Quelle question le titre pose-t-il ? Comment la suite du texte conduit-elle à préciser cette question ?
 
 #### Solution
 
@@ -193,27 +195,27 @@ Thèse : il faut renoncer aux punitions et récompenses dans une éducation dém
 
 | Mouvement du texte | Contenu à garder | Mots visés |
 | --- | --- | --- |
-| 1er paragraphe (succès des outils, Renaut, droits de l’enfant) | L’efficacité « conforme » des punitions/récompenses et le retard des droits de l’enfant (1989). | ~45 |
-| 2e paragraphe (deux raisons, âne/cornac, Foray) | Les deux raisons (autonomie ; morale), la métaphore de l’âne, l’autonomie comme but (dialogue, respect). | ~70 |
-| 3e-4e paragraphes (autorité bienveillante, limites, parent imparfait) | La contrainte légitime, l’intervention contre la violence, la dépendance, le parent « parfait », la coéducation. | ~70 |
+| Premier paragraphe | Le succès de ces pratiques, le retard des droits de l’enfant selon Renaut et les deux objections démocratiques, pratique et morale. | 78 |
+| Deuxième paragraphe | Les limites de l’imitation, l’image de l’âne et les conditions de l’autonomie selon Foray. | 36 |
+| Troisième et quatrième paragraphes | L’autorité bienveillante, la protection d’autrui, les limites des adultes et les perspectives de coéducation. | 68 |
 
-#### Partie I — Le constat et la première raison (mouvement 1)
+#### Partie I — Le constat et les deux objections (mouvement 1)
 
 > [!INDICATION]
-> Quels mots du texte justifient l’idée de conformité (ordre établi, domination) ? Que retenir de Renaut et des dates (1989, 1789) ?
+> En quoi l’efficacité des punitions et des récompenses pose-t-elle problème ? Distinguez ce qui touche au but de l’éducation et ce qui touche aux moyens employés.
 
 ##### Solution
 
-À retenir : récompenses et punitions « produisent des individus conformes », « peu enclins à contester » l’ordre établi ; Alain Renaut y voit la raison du retard des droits de l’enfant, promulgués en 1989, « deux siècles après » 1789.
+Récompenses et punitions favorisent la docilité. Renaut y voit une cause du décalage entre la reconnaissance des droits de l’homme et celle des droits de l’enfant. Le premier paragraphe formule déjà les deux objections. Ces pratiques entravent l’autonomie et le respect des autres. Elles recourent aussi à des moyens moralement condamnables qui risquent de nuire aux enfants.
 
-#### Partie II — La seconde raison et la métaphore de l’autonomie (mouvement 2)
+#### Partie II — De l’imitation à l’autonomie (mouvement 2)
 
 > [!INDICATION]
-> Que retenez-vous de l’énumération morale (violence, manipulation, corruption) ? De la métaphore de l’âne et du cornac (« tracer sa propre route ») ? De Foray (autonomie, dialogue, respect) ?
+> Quel contraste l’image de l’âne et du cornac illustre-t-elle ? Quel type d’accompagnement Foray propose-t-il ?
 
 ##### Solution
 
-À retenir : la condamnation morale (on n’userait pas de violence avec des adultes, pourquoi avec des enfants ?) ; l’inefficacité pour la créativité (« reproduire le modèle du maître » ou avancer comme un âne « sans son cornac ») ; Philippe Foray : l’autonomie est « un but légitime », construite par « le dialogue et le respect ».
+L’élève peut reproduire un modèle sans devenir créatif. Le cornac peut faire avancer l’âne, mais l’animal ne saura pas pour autant tracer son chemin sans guide. Pour Foray, l’apprentissage de l’autonomie exige un accompagnement adapté, fondé sur « le dialogue et le respect ».
 
 #### Partie III — L’autorité bienveillante et ses limites (mouvement 3)
 
@@ -222,14 +224,14 @@ Thèse : il faut renoncer aux punitions et récompenses dans une éducation dém
 
 ##### Solution
 
-À retenir : la sanction limitée aux « situations les plus graves » ; la contrainte légitime pour « empêcher de nuire à autrui » ; l’obstacle de la « dépendance des enfants vis-à-vis des adultes » ; renoncer au parent « parfait » pour concilier les aspirations de l’enfant et l’épanouissement de chacun, ouvrant à la coéducation.
+La sanction est réservée aux « situations les plus graves ». La contrainte se justifie pour protéger autrui et pour tenir compte des limites des adultes dont l’enfant dépend. Renoncer à être un parent « parfait » permet de préserver aussi son propre épanouissement. La fin du texte envisage une décision de devenir parent plus réfléchie et une éducation partagée entre davantage d’adultes.
 
 ### Pièges à éviter — la contraction
 
 > [!PIEGE]
-> Ne pas recopier de phrases entières du texte source, ne pas donner son avis, ne pas oublier la métaphore de l’âne/cornac ni la fin sur le parent « parfait » ; respecter la limite de mots (164-200 mots pour 182 mots demandés) et placer les repères tous les 50 mots.
+> Ne pas recopier de phrases entières du texte source, ne pas donner son avis, ne pas s’arrêter à l’idéal du parent « parfait » sans évoquer les perspectives de coéducation ; respecter la limite de mots (164-200 mots pour 182 mots demandés) et placer les repères tous les 50 mots.
 
-### Essai — analyse du sujet : « La bonne éducation doit-elle permettre à chacun de « tracer sa propre route » ? »
+### Essai — analyse du sujet A — La bonne éducation doit-elle permettre à chacun de « tracer sa propre route » ?
 
 > [!INDICATION]
 > Définissez « tracer sa propre route » (métaphore du texte de Roelens : l’autonomie, choisir et penser par soi-même) et interrogez le verbe « doit-elle » : s’agit-il d’un devoir de l’éducation, d’une norme, d’un idéal ?
@@ -251,19 +253,19 @@ Le sujet interroge le **but** de la bonne éducation : autonomie (« tracer sa p
 
 ### Essai — plan détaillé
 
-#### Partie I — L’éducation-conformité et ses échecs
+#### Partie I — Les échecs d’une éducation fondée sur la conformité
 
 > [!INDICATION]
-> Quels épisodes des chapitres XI à XXIV de *Gargantua* montrent l’échec de l’éducation scolastique (les sophistes) ? Quel passage du texte de Roelens montre que punitions et récompenses fabriquent des conformes ?
+> Que sait réciter Gargantua au chapitre XIV ? Que se passe-t-il lorsqu’il doit répondre à Eudémon au chapitre XV ? Quel passage de Roelens éclaire ce contraste ?
 
 > [!INDICATION]
-> Quel philosophe du XVIe siècle (Montaigne, *Essais*, 1580) dénonce une école qui encombre la mémoire sans former le jugement ?
+> Comment, dans « De l’institution des enfants », Montaigne propose-t-il de distinguer la compréhension de la simple récitation ?
 
 ##### Solution
 
-- **I.1 — Rabelais, l’éducation des sophistes.** Dans les chapitres XI à XXIV, Gargantua, livré aux sophistes, encombre sa mémoire sans former son jugement et en devient « tout esbahy » : l’école qui ne vise que la conformité échoue.
-- **I.2 — Roelens, la fabrique des conformes.** Récompenses et punitions « produisent des individus conformes aux attentes sociales et peu enclins à contester les rapports de domination » ; elles font « reproduire à la perfection le modèle du maître » mais ne rendent jamais créatif.
-- **I.3 — Montaigne.** Dans les *Essais* (1580), il dénonce une éducation qui encombre la mémoire au lieu de former le jugement : même condamnation d’une école de la conformité.
+- **I.1 — Rabelais, l’éducation des sophistes.** Après cinq ans et trois mois, Gargantua sait réciter son alphabet à l’envers (ch. XIV). Il pleure pourtant sans pouvoir répondre à l’éloge d’Eudémon (ch. XV). Répéter à la perfection ne lui a pas appris à prendre la parole par lui-même.
+- **I.2 — Roelens et la conformité.** Punitions et récompenses peuvent « produire des individus conformes aux attentes sociales et peu enclins à contester les rapports de domination ». Savoir imiter le maître ne suffit pas pour créer.
+- **I.3 — Montaigne.** Dans les *Essais* (I, 26), le maître vérifie la compréhension en invitant l’élève à appliquer sa leçon à d’autres situations. Cette épreuve sollicite son jugement.
 - *Transition* — Si la conformité est un échec, quel est alors le but de la bonne éducation ?
 
 #### Partie II — La bonne éducation vise l’autonomie
@@ -272,29 +274,29 @@ Le sujet interroge le **but** de la bonne éducation : autonomie (« tracer sa p
 > Quel personnage des chapitres XI à XXIV incarne la bonne éducation, et en quoi consiste sa méthode (lettres, sciences, exercice du corps, contact avec les choses) ?
 
 > [!INDICATION]
-> Chez Roelens, quels mots justifient l’autonomie comme « but légitime » (dialogue, respect, « autorité bienveillante ») ? Pourquoi la contrainte reste-t-elle légitime ? Et chez Rousseau (*Émile*, 1762), que signifie éduquer « selon la nature » ?
+> Chez Roelens, quels mots justifient l’autonomie comme « but légitime » (dialogue, respect, « autorité bienveillante ») ? Pourquoi la contrainte reste-t-elle légitime ? Dans *Émile* de Rousseau, que doit trouver l’élève en forêt ?
 
 ##### Solution
 
-- **II.1 — Rabelais, Ponocrates.** Ponocrates met en place une éducation totale (lettres, sciences, langues, exercice du corps, étude des choses) qui forme un jugement capable de choisir par soi-même.
-- **II.2 — Roelens, l’autorité bienveillante.** L’autonomie est « un but légitime de l’éducation dans une société démocratique », construite par « le dialogue et le respect » ; la sanction est réservée aux cas graves et la contrainte reste légitime pour empêcher de nuire à autrui : ce n’est pas un « libre arbitre absolu ».
-- **II.3 — Rousseau.** Dans *Émile ou de l’éducation* (1762), éduquer « selon la nature » de l’enfant, c’est le rendre capable de se gouverner lui-même.
+- **II.1 — Rabelais, Ponocrates.** Au chapitre XXIII, l’éducation associe lectures, sciences et exercices physiques. En comparant l’état du ciel le matin à celui qu’il a observé la veille, l’élève apprend à vérifier par lui-même. Le maître fixe un cadre qui rend cette autonomie possible.
+- **II.2 — Roelens, l’autorité bienveillante.** L’autonomie est « un but légitime de l’éducation dans une société démocratique », construite par « le dialogue et le respect » ; la sanction est réservée aux cas graves et la contrainte reste légitime pour empêcher de nuire à autrui. Un enfant peut discuter du choix d’une activité, mais l’adulte doit intervenir si cet enfant humilie un camarade.
+- **II.3 — Rousseau.** Dans *Émile ou de l’éducation* (1762), respecter le développement naturel de l’enfant, c’est le rendre capable de se gouverner lui-même. Au livre III, le gouverneur guide Émile par des questions pour qu’il retrouve la direction de Montmorency.
 - *Transition* — L’autonomie n’est donc pas l’absence de règles : elle se construit dans un cadre.
 
 ### Références et exemples — essai A
 
 | Référence ou exemple | Ce qu’il apporte | Place dans le plan |
 | --- | --- | --- |
-| Rabelais, *Gargantua*, ch. XI-XXIV : les sophistes, Gargantua « tout esbahy » | L’échec de l’éducation scolastique et conformiste. | I.1 |
-| Rabelais, *Gargantua*, ch. XI-XXIV : Ponocrates | La bonne éducation forme le jugement et l’autonomie. | II.1 |
+| Rabelais, *Gargantua*, ch. XIV et XV, l’alphabet à l’envers puis l’éloge d’Eudémon | L’échec de l’éducation scolastique et conformiste. | I.1 |
+| Rabelais, *Gargantua*, ch. XXIII, l’observation du ciel avec Ponocrates | La bonne éducation forme le jugement et l’autonomie. | II.1 |
 | Roelens 2024 (texte contracté) : « individus conformes », « modèle du maître », « tracer sa propre route », « autorité bienveillante » | La thèse du texte sur l’autonomie et ses moyens. | I.2, II.2 |
-| Montaigne, *Essais* (1580) | La mémoire encombrée contre le jugement formé. | I.3 |
-| Rousseau, *Émile ou de l’éducation* (1762) | L’éducation selon la nature, vers le gouvernement de soi. | II.3 |
+| Montaigne, *Essais* (1580), I, 26 | La mémoire encombrée contre le jugement formé. | I.3 |
+| Rousseau, *Émile ou de l’éducation* (1762), livre III | L’orientation en forêt et l’autonomie du jugement. | II.3 |
 
 ### Pièges à éviter — essai A
 
 > [!PIEGE]
-> Ne pas confondre « tracer sa propre route » et « faire ce que l’on veut » : le sujet 2 de Roelens insiste sur la contrainte légitime et l’autorité bienveillante. Ne pas citer Gargantua de mémoire entre guillemets : paraphraser ou citer court.
+> Ne pas confondre « tracer sa propre route » et « faire ce que l’on veut » : le texte de Roelens insiste sur la contrainte légitime et l’autorité bienveillante. Pour *Gargantua*, préférer une paraphrase précise à une citation incertaine.
 
 ---
 
@@ -308,11 +310,11 @@ Le sujet interroge le **but** de la bonne éducation : autonomie (« tracer sa p
 > Quelle est la thèse du premier paragraphe (pourquoi la bourgeoisie se fait-elle portraiturer) ? Quels chiffres et quelles dates ancrent le propos (Salon de 1844, monarchie de Juillet, daguerréotype, Baudelaire 1859) ?
 
 > [!INDICATION]
-> Suivez la progression : attente sociale et technique (daguerréotype), puis les poses codifiées et la « rectification » du photographe, les citations de Fournel et de Balzac, enfin le rôle des manuels de savoir-vivre et de la presse.
+> Quelles références artistiques expliquent la ressemblance des portraits ? Distinguez la fonction des albums de celle des manuels de savoir-vivre. Que montrent les derniers exemples tirés de la presse et de l’atelier ?
 
 ##### Solution
 
-Thèse : le portrait (peint puis photographique) accompagne l’ascension de la bourgeoisie et sert à fabriquer une image de soi conforme à son statut. Mouvements : 1) le désir de portraits accompagne l’ascension de la classe (Salon de 1844 : 673 portraits sur 2 000 œuvres ; succès du *Bertin* d’Ingres ; daguerréotype, « vive attente sociale », Baudelaire 1859, « comme un seul Narcisse ») ; 2) les poses codifiées, empruntées à la peinture, au théâtre, aux gravures de mode ; Fournel : « pas une posture naturelle », un corps qui se « contourne avec emphase ou afféterie » ; « rectification » du photographe ; les hommes imitent le *Monsieur Bertin* d’Ingres (1832) ; 3) le maintien et le « self-control » lus dans les albums, guidés par les manuels de savoir-vivre, la presse (publicités), l’atelier (miroirs, maquillage) ; Balzac : « rien de plus poignant que d’être ce qu’est tout le monde ». Conclusion : le portrait bourgeois dit moins l’individu que les codes d’une classe.
+Thèse : le portrait (peint puis photographique) accompagne l’ascension de la bourgeoisie et sert à fabriquer une image de soi conforme à son statut. Mouvements : 1) le désir de portraits accompagne l’ascension de la classe (Salon de 1844 : 673 portraits de bourgeois sur 2 000 œuvres ; succès du *Bertin* d’Ingres ; daguerréotype, « vive attente sociale », Baudelaire 1859, « comme un seul Narcisse ») ; 2) les poses codifiées, empruntées à la peinture, au théâtre, aux gravures de mode ; les hommes imitent notamment le portrait de Bertin par Ingres (1832). La « rectification » du photographe met son client en valeur. 3) Fournel se moque de l’artifice des poses. Le parallèle entre albums et manuels de savoir-vivre, puis la remarque de Balzac, soulignent la pression du conformisme. Le texte se termine sur la surveillance de l’apparence, visible dans la publicité et les accessoires de l’atelier.
 
 ### Problématique de la contraction
 
@@ -321,47 +323,47 @@ Thèse : le portrait (peint puis photographique) accompagne l’ascension de la 
 
 #### Solution
 
-**Problématique retenue** — Le portrait photographique de la bourgeoisie révèle-t-il des individus ou seulement les codes d’une classe sociale ?
+**Problématique retenue** — Comment la bourgeoisie construit-elle son identité collective à travers ses portraits ?
 
 ### Plan détaillé de la contraction
 
 | Mouvement du texte | Contenu à garder | Mots visés |
 | --- | --- | --- |
-| 1er paragraphe (ascension, chiffres du Salon, daguerréotype, Baudelaire) | Le désir de portraits, les chiffres (673/2 000), l’attente sociale, le Narcisse de Baudelaire (1859). | ~65 |
-| 2e-3e paragraphes (poses codifiées, Fournel, Bertin d’Ingres, rectification) | Postures répétées, emprunts à la peinture et aux modes, « pas une posture naturelle », la « rectification » du photographe, le modèle Ingres. | ~70 |
-| 4e-5e paragraphes (savoir-vivre, maintien, presse, conclusion sur le statut) | Manuels de savoir-vivre, self-control, contrôle de l’apparence, Balzac ; conclusion : le portrait dit le statut plus que l’individu. | ~60 |
+| Du début au succès international de la photographie | L’ascension bourgeoise, le Salon de 1844, les attraits du daguerréotype et l’ironie de Baudelaire. | 63 |
+| Des poses répétées à la « rectification » | Les modèles artistiques, les gravures de mode, les mains des hommes, le portrait de Bertin et le travail du photographe. | 71 |
+| De la moquerie de Fournel à la fin | Le parallèle entre albums et manuels, la conformité au rang social et le contrôle de l’apparence dans la publicité et en atelier. | 49 |
 
-#### Partie I — L attente sociale du portrait (mouvement 1)
+#### Partie I — L’attente sociale du portrait (mouvement 1)
 
 > [!INDICATION]
 > Quels chiffres et quelles dates retenez-vous (Salon de 1844, monarchie de Juillet) ? Que signifie l’image du Narcisse chez Baudelaire ?
 
 ##### Solution
 
-À retenir : dès le Salon de 1844, 673 portraits de bourgeois sur 2 000 œuvres ; sous la monarchie de Juillet, le daguerréotype répond à une « vive attente sociale » (précision, intimité, prix accessible) ; Baudelaire (1859) : la société se rua « comme un seul Narcisse » contempler son image.
+À retenir : dès le Salon de 1844, 673 portraits de bourgeois sur 2 000 œuvres ; sous la monarchie de Juillet, le daguerréotype répond à une « vive attente sociale » (pose rapide, précision, intimité, prix élevé mais accessible aux plus aisés) ; Baudelaire (1859) : la société se rua « comme un seul Narcisse » pour contempler son image. La diffusion mondiale de la photographie confirme la force de la demande.
 
 #### Partie II — Les poses codifiées et la « rectification » (mouvement 2)
 
 > [!INDICATION]
-> Quelles citations de Fournel retenez-vous, et que signifie la « rectification » du photographe ? Quel modèle les hommes imitent-ils ?
+> Quels modèles inspirent les clientes et les clients selon Fournel ? Quel travail attendent-ils du photographe ?
 
 ##### Solution
 
-À retenir : postures, gestes, décors « se répètent à l’infini » ; on pose « à la façon du jour » comme les gravures de mode ; Fournel : « pas une posture naturelle », un corps qui se « contourne avec emphase » ; les hommes copient le *Monsieur Bertin* d’Ingres ; le photographe « rectifie » le client « à son avantage ».
+Les gestes et les décors se répètent. Les clientes s’inspirent des gravures de mode. Les hommes prêtent attention à leurs mains et imitent notamment le portrait de Bertin par Ingres. La réputation du photographe dépend de sa capacité à embellir le modèle par une « rectification » de la pose.
 
 #### Partie III — Le maintien et le contrôle de soi (mouvement 3)
 
 > [!INDICATION]
-> Quels objets et quelles pratiques (manuels de savoir-vivre, presse, miroirs, maquillage) montrent que se mettre en scène exige de surveiller son apparence ? Quelle remarque de Balzac conclut le texte ?
+> Quels objets et quelles pratiques (manuels de savoir-vivre, presse, miroirs, maquillage) montrent que se mettre en scène exige de surveiller son apparence ? Quelle idée la remarque de Balzac illustre-t-elle avant le dernier paragraphe ?
 
 ##### Solution
 
-À retenir : le « self-control » se lit dans les albums guidés par les manuels de savoir-vivre ; la presse et l’atelier (miroirs, maquillage) aident à contrôler son apparence ; Balzac : « rien de plus poignant que d’être ce qu’est tout le monde » ; le portrait révèle donc moins un individu que les codes d’une classe.
+Fournel se moque du manque de naturel des modèles. Les manuels enseignent comment se tenir en société et les albums comment paraître en image selon son rang. Balzac fait ressortir le conformisme de ces poses. Le dernier paragraphe étend l’analyse à la publicité pour les soins esthétiques et aux miroirs et produits de maquillage dans l’atelier.
 
 ### Pièges à éviter — la contraction B
 
 > [!PIEGE]
-> Ne pas garder tous les chiffres (un ou deux suffisent), ne pas recopier les citations de Fournel ou de Balzac telles quelles (les intégrer en paraphrase), ne pas oublier la conclusion sur le statut social ; limite 165-201 mots pour 183 demandés.
+> Ne garder que les chiffres utiles à l’argumentation, ne pas recopier les citations de Fournel ou de Balzac telles quelles (les intégrer en paraphrase), ne pas oublier le dernier paragraphe sur les soins apportés à l’apparence ; limite 165-201 mots pour 183 demandés.
 
 ### Essai — analyse du sujet : « Les portraits permettent-ils de connaître véritablement les hommes ? »
 
@@ -388,46 +390,47 @@ Le sujet demande si le portrait atteint la **vérité** de la personne ou seulem
 #### Partie I — Le portrait comme masque social
 
 > [!INDICATION]
-> Chez Charpy, quels détails montrent que la pose photographique est codifiée et « rectifiée » ? Quelles citations du texte (Fournel, Balzac) utiliser ?
+> Chez Charpy, quels détails montrent que la pose photographique est codifiée et corrigée par le photographe ? Quelles citations du texte (Fournel, Balzac) utiliser ?
 
 > [!INDICATION]
-> Chez La Bruyère (livre XI, « De l’Homme »), le portrait est-il un individu ou un « caractère », un type ? Que vise le parcours « peindre les Hommes, examiner la nature humaine » ?
+> Chez La Bruyère (livre XI, « De l’Homme »), le portrait de Ménalque représente-t-il un individu ou un type ? Que vise le parcours « peindre les Hommes, examiner la nature humaine » ?
 
 ##### Solution
 
-- **I.1 — Charpy : la pose codifiée.** Le daguerréotype répond à une attente de classe ; les poses se répètent, empruntées à la peinture, au théâtre, aux gravures de mode ; le photographe « rectifie » le client « à son avantage » ; Fournel : « pas une posture naturelle » ; Balzac : « rien de plus poignant que d’être ce qu’est tout le monde ».
-- **I.2 — La Bruyère : le type.** Dans le livre XI des *Caractères*, « De l’Homme » peint des types (l’avare, le vaniteux) plus que des individus singuliers ; le parcours vise la nature humaine universelle.
-- **I.3 — Aujourd’hui : le selfie.** Même mise en scène de soi, mêmes codes ; le portrait dit d’abord le statut social.
+- **I.1 — Charpy et la pose codifiée.** La « rectification » du photographe et les remarques de Fournel et de Balzac éclairent le conformisme des poses. Dans le portrait peint par Ingres en 1832, Bertin, les mains sur les genoux, semble prêt à repartir travailler. Imiter sa pose permet d’afficher le même sérieux.
+- **I.2 — Le selfie.** En choisissant la plus flatteuse de plusieurs photos prises devant un monument, le voyageur peut cacher l’ennui qu’il a ressenti sur place.
+- **I.3 — La Bruyère et le type.** Dans « De l’Homme », l’accumulation des mésaventures réduit d’abord Ménalque à un trait, la distraction. Le choix du moraliste laisse dans l’ombre les autres aspects de sa personnalité.
 - *Transition* — Pourtant, certains portraits atteignent une vérité.
 
 #### Partie II — Le grand portrait atteint une vérité humaine
 
 > [!INDICATION]
-> En quoi la maxime et le trait juste de La Bruyère dépassent-ils le type ? Quel personnage du théâtre du XVIIe siècle (Molière, *Le Misanthrope*, 1666) est un portrait vivant ?
+> Comment réagit Ménalque quand sa perruque s’accroche au lustre ? Dans *Le Misanthrope*, comment Alceste répond-il à Oronte qui lui demande son avis sur son sonnet ?
 
 > [!INDICATION]
-> Qu’est-ce qu’un « détail vrai » ou un geste involontaire dans un portrait ? Le portrait connaît-il l’homme quand il saisit l’écart entre le masque et la personne ?
+> Dans l’avis « Au lecteur » des *Essais*, quelle limite Montaigne reconnaît-il à son projet de se peindre fidèlement ? Que nous apprend cet aveu ?
 
 ##### Solution
 
-- **II.1 — La Bruyère nuance le type.** Sa maxime saisit ce qui, dans chaque homme, dépasse le masque social ; « examiner la nature humaine » donne des portraits vivants, énigmatiques.
-- **II.2 — Molière, *Le Misanthrope* (1666).** Alceste est connu par ses actes et ses mots : le théâtre fait du portrait un caractère vivant.
-- **II.3 — Le détail vrai.** Quand le portrait (littéraire, peint, photographique) saisit un trait individuel, il devient véridique : connaître quelqu’un, c’est lire l’écart entre le masque et la personne.
+- **II.1 — La Bruyère et l’aveuglement sur soi.** Ménalque rit plus fort que les courtisans en cherchant qui a perdu sa perruque. La scène nous invite à reconnaître notre propre facilité à voir chez autrui ce qui nous échappe chez nous.
+- **II.2 — Molière, *Le Misanthrope* (1666).** À l’acte I, scène 2, le partisan de la franchise multiplie les détours pour critiquer le sonnet d’Oronte. L’embarras d’Alceste révèle la distance entre son idéal et sa conduite.
+- **II.3 — L’autoportrait de Montaigne.** Dans l’avis « Au lecteur » des *Essais*, Montaigne veut montrer ses défauts dans les limites des convenances. Cette réserve même révèle l’importance qu’il accorde au regard des autres.
 - *Transition* — Le portrait est donc double : masque et vérité.
 
 ### Références et exemples — essai B
 
 | Référence ou exemple | Ce qu’il apporte | Place dans le plan |
 | --- | --- | --- |
-| Charpy 2007 (texte contracté) : daguerréotype, « rectification », Fournel, Balzac | Le portrait comme mise en scène codifiée du statut. | I.1, I.3 |
-| La Bruyère, *Les Caractères*, livre XI « De l’Homme » | Le portrait-type et l’examen de la nature humaine. | I.2, II.1 |
+| Charpy (2007), la « rectification », Fournel, Balzac et le portrait de Bertin par Ingres (1832) | Le portrait comme mise en scène codifiée du statut. | I.1 |
+| La Bruyère, *Les Caractères*, livre XI « De l’Homme », Ménalque | Le portrait-type et l’examen de la nature humaine. | I.3, II.1 |
 | Molière, *Le Misanthrope* (1666), Alceste | Le portrait théâtral vivant. | II.2 |
-| Le selfie aujourd’hui | La permanence de la mise en scène de soi. | I.3 |
+| Le selfie aujourd’hui | La permanence de la mise en scène de soi. | I.2 |
+| Montaigne, *Essais* (1580), « Au lecteur » | Les limites de la sincérité dans un autoportrait. | II.3 |
 
 ### Pièges à éviter — essai B
 
 > [!PIEGE]
-> Ne pas dire que « le portrait ment toujours » ni « dit toujours la vérité » : la réponse est nuancée (masque social d’abord, vérité par le détail vrai ensuite). Ne pas oublier le texte de Charpy et le livre XI des *Caractères* dans les exemples.
+> Ne pas dire que « le portrait ment toujours » ni « dit toujours la vérité » : le portrait d’un type, même caricatural, peut aussi révéler une vérité sur la nature humaine. Ne pas oublier le texte de Charpy et le livre XI des *Caractères* dans les exemples.
 
 ---
 
@@ -438,19 +441,19 @@ Le sujet demande si le portrait atteint la **vérité** de la personne ou seulem
 #### Document 1 — Patrick Boccard, « Les Femmes ne sont pas faites pour courir » (2015), 801 mots
 
 > [!INDICATION]
-> Quelle citation de Rousseau (*Émile*, 1762) ouvre le texte, et quelle thèse sur le sport (virilité, interdictions) en découle ? Quelles avancées sont ensuite rappelées (sports collectifs, JO, 1896/1900) ?
+> Quel préjugé la citation de Rousseau permet-elle à Boccard de dénoncer ? Quelles avancées le début du texte met-il en regard des inégalités actuelles ?
 
 > [!INDICATION]
-> Suivez la progression : fonctions sociales du sport, reflet de la société (espaces, rôles, « vertus » selon le sexe), théories « naturalistes » (cerveau, morphologie, hormones), corps « dévoilé », puis les résistances (Coubertin, féministes) et la conclusion sur l’histoire des rapports hommes-femmes.
+> Où l’auteur passe-t-il du constat sportif à une explication sociale ? Quelle idée les étapes historiques et l’exploit final permettent-ils de réfuter ?
 
 ##### Solution
 
-Thèse : le sport, « reflet des sociétés dont il est issu », a longtemps exclu les femmes sous des prétextes « naturalistes », et les inégalités y perdurent malgré les avancées. Mouvements : 1) Rousseau (*Émile*, 1762) : « les femmes ne sont pas faites pour courir » ; le sport, « haut lieu de la virilité », interdit aux femmes jusqu’aux pratiques collectives et à la compétition ; avancées dans le sillage de l’émancipation (athlétisme, football, rugby, boxe, JO) ; 2) les inégalités « perdurent » (accès, entraînement, revenus, médiatisation, responsabilités « tributaires du genre ») ; 3) le sport reflète la société : séparation des espaces (public/privé), des rôles, des « vertus » (force virile contre « fragilité » féminine), justifiée par la fonction reproductive et le contrôle de la filiation ; stéréotypes inculqués dès l’enfance ; théories « naturalistes » (cerveau, morphologie, hormones) au service de l’idéologie dominante ; le corps des femmes, « réservé à l’intime », ne doit pas être « dévoilé » ; 4) Coubertin exclut les femmes des JO de 1896 (« le véritable héros olympien est […] l’adulte mâle individuel ») ; entrée en 1900 (22 sur 1 000) ; Ederle 1926 ; les féministes réclament la libre pratique. Conclusion : l’histoire du sport féminin raconte l’évolution des rapports entre les sexes.
+Boccard conteste le préjugé selon lequel les femmes seraient par nature inaptes au sport. Longtemps associé à la virilité, celui-ci leur a été parfois interdit. Leur émancipation leur a donné accès à davantage de disciplines, sans faire disparaître les inégalités. Le deuxième mouvement relie la pratique et la direction du sport à ses bienfaits pour tous, puis explique les résistances par la hiérarchie des sexes. L’exposition publique des corps féminins en plein effort heurte les conventions. Des arguments d’apparence scientifique servent à justifier l’exclusion. Enfin, face à l’idéal masculin de Coubertin, les revendications féministes et les exploits des sportives rendent le prétexte de leur incapacité de moins en moins défendable.
 
 ### Problématique de la contraction
 
 > [!INDICATION]
-> Quelle question le titre du texte pose-t-il, et comment le texte y répond-il (misogynie du sport, puis émancipations et permanences) ?
+> Quelle idée reçue le titre reprend-il ? Comment les derniers exemples conduisent-ils à la remettre en cause ?
 
 #### Solution
 
@@ -460,18 +463,18 @@ Thèse : le sport, « reflet des sociétés dont il est issu », a longtemps exc
 
 | Mouvement du texte | Contenu à garder | Mots visés |
 | --- | --- | --- |
-| 1er paragraphe (Rousseau 1762, virilité du sport, avancées, JO 1896/1900) | La citation de Rousseau, l’exclusion, les pratiques permises, les chiffres des JO. | ~75 |
-| 2e-3e paragraphes (fonctions du sport, reflet de la société, stéréotypes, théories naturalistes) | Le sport universel mais reflet des inégalités ; séparation des rôles et des « vertus » ; prétextes « biologiques ». | ~75 |
-| 4e paragraphe (Coubertin, féministes, conclusion) | L’exclusion de 1896, la résistance paternaliste, la conquête féministe, l’histoire des rapports entre les sexes. | ~60 |
+| De Rousseau aux inégalités persistantes | La misogynie initiale, les progrès de la pratique des femmes et les écarts qui subsistent. | 68 |
+| Des bienfaits du sport aux prétextes scientifiques | La participation aux décisions, le reflet de la hiérarchie sociale, les stéréotypes et les résistances à la visibilité des sportives. | 82 |
+| Des Jeux de 1896 à la fin | L’idéal masculin de Coubertin, les revendications féministes, la participation aux Jeux et les performances qui démentent le préjugé. | 50 |
 
-#### Partie I — L exclusion et les avancées (mouvement 1)
+#### Partie I — L’exclusion et les avancées (mouvement 1)
 
 > [!INDICATION]
-> Quelle citation de Rousseau retenez-vous, et quels sports les femmes peuvent-elles désormais pratiquer ? Quels chiffres sur les JO retenez-vous (1896, 1900) ?
+> Comment reformuler la citation de Rousseau ? Quels changements dans les pratiques sportives et quelles inégalités faut-il mettre en regard ?
 
 ##### Solution
 
-À retenir : Rousseau (*Émile*, 1762) : « les femmes ne sont pas faites pour courir » ; le sport, « haut lieu de la virilité », longtemps interdit aux femmes ; désormais athlétisme, football, rugby, boxe et JO ; exclues en 1896, elles n’y entrent qu’en 1900 (22 sur 1 000) ; les inégalités « perdurent » (accès, revenus, médiatisation, responsabilités).
+Rousseau relaie un préjugé que les progrès du sport féminin démentent. Dans certains lieux et à certaines époques, les femmes ne pouvaient pas pratiquer de sport. Elles accèdent désormais aux sports collectifs, aux sports de combat et aux compétitions internationales. Leurs performances suscitent pourtant des soupçons et les inégalités persistent dans les conditions de pratique, les revenus, la médiatisation et l’accès aux responsabilités.
 
 #### Partie II — Le sport, reflet des inégalités sociales (mouvement 2)
 
@@ -480,93 +483,93 @@ Thèse : le sport, « reflet des sociétés dont il est issu », a longtemps exc
 
 ##### Solution
 
-À retenir : le sport « reflète les sociétés dont il est issu » ; séparation des espaces, des rôles et des « vertus » selon le sexe, justifiée par la fonction reproductive et le contrôle de la filiation ; stéréotypes inculqués dès l’enfance ; théories « naturalistes » (cerveau, morphologie, hormones) au service de l’idéologie dominante ; le corps des femmes ne doit pas être « dévoilé » en public.
+Les bienfaits attribués au sport justifient le libre accès des femmes à sa pratique et à sa direction. Or le sport est le « reflet des sociétés dont il est issu ». La hiérarchie des rôles féminins et masculins s’apprend dès l’enfance et finit par paraître naturelle. Selon les préjugés que dénonce Boccard, les femmes devraient rester dans la sphère privée. Leur présence dans un domaine masculin et la visibilité de leur effort suscitent donc des résistances. Des arguments prétendument scientifiques servent à justifier cette exclusion.
 
 #### Partie III — Résistances et conquêtes (mouvement 3)
 
 > [!INDICATION]
-> Que dit Coubertin (cité par Boccard) sur le « héros olympien », et quelles étapes jalonnent la conquête féministe (1900, féministes, Ederle) ? Quelle conclusion sur l’histoire des rapports entre les sexes ?
+> Que dit Coubertin, cité par Boccard, du « héros olympien » ? Quelle différence y a-t-il entre être admise à concourir et participer en nombre ? Pourquoi terminer par la traversée de la Manche ?
 
 ##### Solution
 
-À retenir : Coubertin exclut les femmes des JO de 1896 (« le véritable héros olympien est […] l’adulte mâle individuel ») ; la culture paternaliste freine mais n’arrête pas l’accès ; les féministes réclament la libre pratique ; conclusion : l’histoire du sport féminin raconte l’évolution des rapports entre les hommes et les femmes.
+Les femmes sont exclues des Jeux de 1896. Les propos de Coubertin illustrent la volonté de réserver la compétition aux hommes. Les féministes revendiquent le droit de pratiquer et de concourir. Aux Jeux de 1900, seules 22 femmes participent sur un millier de concurrents. Le développement du football féminin, puis la traversée de la Manche par Ederle en 1926, rendent l’argument de l’incapacité toujours moins crédible.
 
 ### Pièges à éviter — la contraction C
 
 > [!PIEGE]
-> Ne pas recopier la citation de Coubertin en entier (la résumer), garder au moins les chiffres des JO (1896, 1900, 22 sur 1 000), ne pas oublier la thèse du « reflet » de la société ; limite 180-220 mots pour 200 demandés.
+> La comparaison du sport et de la société intervient au milieu du texte. Gardez pour la fin les exemples qui réfutent le préjugé initial. Les chiffres de participation aux Jeux peuvent illustrer la lenteur des progrès. Pour 200 mots demandés, la limite est de 180 à 220 mots.
 
 ### Essai — analyse du sujet : « Selon vous, l’écriture contribue-t-elle toujours à compenser les inégalités ? »
 
 > [!INDICATION]
-> Interrogez le verbe « contribuer » (aider, pas suffire), l’adverbe « toujours » (y a-t-il des cas où l’écrit échoue ou aggrave ?) et le verbe « compenser » (réduire un écart, pas supprimer).
+> Quelle différence faites-vous entre « contribuer » et « suffire » ? Comment l’adverbe « toujours » oriente-t-il la discussion ? Que peut-on déjà faire pour compenser un désavantage sans le supprimer entièrement ?
 
 #### Solution
 
-Le sujet demande si l’écriture **suffit** à compenser les inégalités ou si elle a des limites — et il invite à nuancer (« toujours »). On mobilisera la *Déclaration des droits de la femme et de la citoyenne* d’Olympe de Gouges (1791), le texte de Boccard, et la littérature d’idées du XVIe au XVIIIe siècle. Hors sujet : un exposé sur les inégalités en général sans exemples précis d’écrits.
+Le verbe « contribuer » invite à chercher ce que l’écriture peut apporter, même partiellement, à la réduction d’une inégalité. L’adverbe « toujours » invite à envisager les cas où l’écrit ne change rien à un désavantage ou l’aggrave. Le fait qu’un texte ne suffise pas à rétablir l’égalité ne prouve pas qu’il soit inutile. On mobilisera la *Déclaration des droits de la femme et de la citoyenne* d’Olympe de Gouges (1791), le texte de Boccard, et la littérature d’idées du XVIe au XVIIIe siècle. Hors sujet : un exposé sur les inégalités en général sans exemples précis d’écrits.
 
 ### Essai — problématique
 
 > [!INDICATION]
-> Formulez une question qui oppose l’écrit comme arme (proclamer, fixer le droit) et ses limites (ne pas suffire, conforter les préjugés).
+> Comment distinguer l’aide qu’apporte un texte à ceux qui subissent une inégalité de l’effet produit par un texte qui la justifie ?
 
 #### Solution
 
-**Problématique retenue** — L’écriture peut-elle, à elle seule, compenser les inégalités, ou se contente-t-elle de les dénoncer ?
+**Problématique retenue** — Dans quelles conditions l’écriture aide-t-elle à réduire les inégalités, et comment peut-elle aussi les entretenir ?
 
-**Variante acceptable** — L’écriture est-elle un instrument suffisant de lutte contre les inégalités ?
+**Variante acceptable** — Tout écrit donne-t-il davantage de moyens d’agir à ceux qui subissent une inégalité ?
 
 ### Essai — plan détaillé
 
-#### Partie I — L’écriture comme arme : proclamer et fixer le droit
+#### Partie I — Écrire pour rendre l’injustice visible et revendiquer des droits
 
 > [!INDICATION]
-> Quels articles ou quelles prises de position de la *Déclaration des droits de la femme et de la citoyenne* (1791) montrent que l’écrit fonde l’égalité en droit ? Quelle autre œuvre d’Olympe de Gouges (*Zamore et Mirza*, 1788) combat l’esclavage ?
+> Quels droits Olympe de Gouges revendique-t-elle aux articles I et VI ? Quels deux lieux rapproche-t-elle à l’article X ? À qui donne-t-elle la parole dans *Zamore et Mirza* ?
 
 > [!INDICATION]
-> Quel philosophe des Lumières, dans *Sur l’admission des femmes au droit de cité* (1790), poursuit la même lutte par l’écrit ?
+> Dans *Sur l’admission des femmes au droit de cité* (1790), quelle contradiction Condorcet reproche-t-il aux défenseurs de l’égalité ?
 
 ##### Solution
 
-- **I.1 — Olympe de Gouges, 1791.** Dès l’article premier de la *Déclaration des droits de la femme et de la citoyenne*, la femme « naît libre et égale en droits » à l’homme ; toute une série d’articles traduit cette égalité en lois : l’écrit proclame, prouve et oblige.
-- **I.2 — Olympe de Gouges contre l’esclavage.** *Zamore et Mirza* (1788) combat l’esclavage par le théâtre : écrire, c’est déjà agir.
-- **I.3 — Condorcet, 1790.** Son essai *Sur l’admission des femmes au droit de cité* poursuit la Révolution par l’écrit.
-- *Transition* — Pourtant, proclamer ne suffit pas toujours.
+- **I.1 — Olympe de Gouges, 1791.** « La femme naît libre et demeure égale à l’homme en droits », proclame l’article premier. L’article VI revendique la participation des citoyennes à l’élaboration des lois. L’article X oppose l’échafaud à la tribune. En publiant sa *Déclaration*, l’autrice prend la parole qu’elle réclame pour les femmes. Ce texte de revendication n’a pas force de loi.
+- **I.2 — Olympe de Gouges contre l’esclavage.** *Zamore et Mirza* (1788) fait entendre au théâtre la voix de deux esclaves. Le public est invité à considérer l’injustice de leur point de vue.
+- **I.3 — Condorcet, 1790.** Son essai met en lumière la contradiction entre le principe d’égalité et l’exclusion des femmes de la vie politique.
+- *Transition* — Si un texte peut rendre une injustice contestable, un autre peut aussi la faire paraître naturelle.
 
-#### Partie II — Les limites de l’écrit
-
-> [!INDICATION]
-> Chez Boccard, quelles inégalités « perdurent » malgré les textes (JO 1896, Coubertin, 22 femmes sur 1 000 en 1900, revenus, médiatisation) ? L’écrit a-t-il changé les pratiques sportives ?
+#### Partie II — L’écriture peut accréditer un préjugé ou le réfuter
 
 > [!INDICATION]
-> Quel auteur du XVIIIe siècle montre que l’écriture peut aussi conforter les préjugés (Rousseau, *Émile*, 1762, cité par Boccard) ?
+> Comment un lecteur de l’*Émile* pourrait-il interpréter la formule de Rousseau sur la course ? Quel effet peut avoir le recours à des arguments d’apparence scientifique ?
+
+> [!INDICATION]
+> Quel sens prend la même formule quand Boccard la confronte à l’histoire du sport féminin ? En quoi le récit d’une performance peut-il déjà réduire une inégalité de visibilité ?
 
 ##### Solution
 
-- **II.1 — Boccard : les inégalités perdurent.** Malgré l’émancipation, accès, entraînement, revenus, médiatisation restent « tributaires du genre » ; Coubertin exclut les femmes des JO de 1896 (« l’adulte mâle individuel ») ; seules 22 femmes participent en 1900 sur un millier : le droit écrit ne suffit pas à changer les pratiques.
-- **II.2 — L’écrit peut conforter les préjugés.** Rousseau, *Émile* (1762), affirme que « les femmes ne sont pas faites pour courir » : l’écriture sert parfois l’idéologie dominante.
-- **II.3 — Conclusion partielle.** L’écriture ne compense donc pas toujours les inégalités : selon ce qu’elle dit, elle les combat ou les renforce.
-- *Transition* — Il faut donc distinguer proclamer et agir.
+- **II.1 — La légitimation des préjugés.** Rousseau, dans *Émile* (1762), affirme que « les femmes ne sont pas faites pour courir ». Une incapacité supposée passe ainsi pour naturelle. Boccard évoque aussi l’usage de la science pour justifier l’exclusion des sportives.
+- **II.2 — La réfutation par les faits.** Boccard retourne la citation de Rousseau contre le préjugé. À l’exclusion des Jeux de 1896 et à la faible participation féminine en 1900 succède notamment l’exploit de Gertrude Ederle, qui traverse la Manche à la nage en 1926.
+- **II.3 — La portée de l’écrit.** Raconter les exploits des sportives accroît leur visibilité sans pour autant égaliser leurs conditions d’entraînement ou leurs revenus.
+- *Transition* — Le rôle de l’écriture dépend donc de la manière dont elle présente les inégalités et de la parole qu’elle fait entendre.
 
 ### Références et exemples — essai C
 
 | Référence ou exemple | Ce qu’il apporte | Place dans le plan |
 | --- | --- | --- |
-| Olympe de Gouges, *Déclaration des droits de la femme et de la citoyenne* (1791), article premier | L’égalité proclamée et rédigée en articles de droit. | I.1 |
+| Olympe de Gouges, *Déclaration des droits de la femme et de la citoyenne* (1791), articles I, VI et X | L’égalité revendiquée et la prise de parole politique. | I.1 |
 | Olympe de Gouges, *Zamore et Mirza* (1788) | L’écrit comme arme contre l’esclavage. | I.2 |
-| Condorcet, *Sur l’admission des femmes au droit de cité* (1790) | La poursuite des Lumières par l’écrit. | I.3 |
-| Boccard 2015 (texte contracté) : Coubertin, JO 1896/1900, 22 sur 1 000, inégalités persistantes | Les limites de l’écrit face aux pratiques. | II.1 |
-| Rousseau, *Émile* (1762), cité par Boccard | L’écrit au service des préjugés. | II.2 |
+| Condorcet, *Sur l’admission des femmes au droit de cité* (1790) | La contradiction entre l’égalité proclamée et l’exclusion politique. | I.3 |
+| Boccard (2015), les Jeux de 1896 et de 1900, puis Ederle en 1926 | La réfutation d’un préjugé et la visibilité des sportives. | II.2, II.3 |
+| Rousseau, *Émile* (1762), cité par Boccard | L’écrit au service des préjugés. | II.1 |
 
 ### Pièges à éviter — essai C
 
 > [!PIEGE]
-> Ne pas répondre seulement « oui » ou « non » : la question « contribue-t-elle toujours » appelle une réponse nuancée (l’écrit aide quand il s’accompagne d’actes, échoue seul, peut conforter les préjugés). Ne pas citer la Déclaration de mémoire entre guillemets : paraphraser l’article premier.
+> Ne pas confondre « contribuer » et « suffire ». Un écrit peut réduire une inégalité sans la supprimer. Pour discuter « toujours », montrer aussi comment un texte peut entretenir une injustice. Si le libellé de l’article premier est incertain, en donner une paraphrase fidèle.
 
 ## Bilan
 
-**Méthodes à retenir.** Commentaire : suivre le mouvement du texte, articuler chaque partie à une idée et à des procédés cités et expliqués (ici : anaphore des questions, personnification du temps, rimes embrassées qui enferment). Contraction : reformuler à la place de l’auteur, garder la progression (thèse, arguments, exemples marquants, conclusion), respecter la limite de mots (± 10 %), repère tous les 50 mots, décompte final ; décompte des mots selon la convention des jurys (apostrophe qui coupe, trait d’union qui ne coupe pas). Essai : analyser les termes de la question, problématiser, deux ou trois parties appuyées sur l’œuvre et le parcours, le texte contracté et la littérature d’idées du XVIe au XVIIIe siècle, conclusion qui répond.
+**Méthodes à retenir.** Dans le commentaire, relier chaque idée à des procédés précis, ici le chiasme, la personnification du temps et les échos entre les hexasyllabes. Dans la contraction, reformuler à la place de l’auteur en conservant sa progression. Vérifier la longueur, les repères tous les 50 mots et le décompte final. Dans l’essai, analyser les termes de la question et organiser sa réponse en s’appuyant sur l’œuvre et le parcours, le texte contracté et les autres textes étudiés. Conclure en répondant à la question posée.
 
-**Notions et références à revoir.** La poésie de l’absence et de l’amitié au XIXe siècle (Mennessier-Nodier, « À M. Fontaney », 1830) ; la littérature d’idées du XVIe au XVIIIe siècle : Rabelais (*Gargantua*, 1534, ch. XI-XXIV), La Bruyère (*Les Caractères*, 1688, livre XI), Olympe de Gouges (*Déclaration des droits de la femme et de la citoyenne*, 1791 ; *Zamore et Mirza*, 1788), Montaigne (*Essais*, 1580), Rousseau (*Émile ou de l’éducation*, 1762), Condorcet (*Sur l’admission des femmes au droit de cité*, 1790), Molière (*Le Misanthrope*, 1666).
+**Notions et références à revoir.** La poésie de l’absence et de l’amitié au XIXe siècle (Mennessier-Nodier, « À M. Fontaney », 1830) ; la littérature d’idées du XVIe au XVIIIe siècle : Rabelais (*Gargantua*, vers 1534-1535, ch. XI-XXIV), La Bruyère (*Les Caractères*, 1688, livre XI), Olympe de Gouges (*Déclaration des droits de la femme et de la citoyenne*, 1791 ; *Zamore et Mirza*, 1788), Montaigne (*Essais*, 1580), Rousseau (*Émile ou de l’éducation*, 1762), Condorcet (*Sur l’admission des femmes au droit de cité*, 1790), Molière (*Le Misanthrope*, 1666).
 
-**Sujets voisins transposables.** Tout poème de l’absence ou de l’amitié (élégie, chanson) se commente en suivant le mouvement des strophes ; toute contraction de texte argumentatif suit le plan thèse-arguments-conclusion du texte source ; tout essai sur une question de société gagne à mobiliser une œuvre de la littérature d’idées et des exemples précis et datés.
+**Sujets voisins transposables.** Dans un autre poème d’adieu, on peut étudier l’évolution des pronoms et des temps verbaux. Pour une contraction, partir des articulations propres au texte. Pour un essai sur une question de société, montrer ce que chaque exemple apporte à la réponse.
