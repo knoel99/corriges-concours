@@ -4,38 +4,40 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Oral de philosophie du concours ENS de Lyon, séries A/L (Sciences humaines), session 2026. Le sujet est une **banque de tirages** de l'oral, en deux épreuves : une **explication d'un texte philosophique** tirée dans une liste de passages du *Cours de philosophie positive* d'Auguste Comte et du *Phédon* de Platon (édition GF), et un **exposé sur une question de philosophie** tiré dans une liste de soixante questions, chaque prestation étant suivie d'un entretien avec le jury.
+Oral de philosophie du concours ENS de Lyon, séries A/L (Sciences humaines), session 2026. La banque réunit deux épreuves. Pour l’**explication d’un texte philosophique**, le candidat choisit entre deux passages d’une même œuvre, le *Cours de philosophie positive* d’Auguste Comte ou le *Phédon* de Platon (édition GF). L’**exposé sur une question de philosophie** porte sur l’histoire ou l’existence. Chaque épreuve comprend une heure de préparation, vingt minutes de présentation et dix minutes d’entretien.
 
-**Découpage de la banque.** Ce corrigé traite les 120 tirages dans l'ordre du sujet : Q1–Q32 (trente-deux passages de Comte), Q33–Q60 (vingt-huit passages du *Phédon*), Q61–Q120 (soixante questions d'exposé). Chaque question reçoit deux indications graduées (de la plus générale à la plus précise, sans jamais livrer le résultat), puis sa solution complète ; des rappels de cours et des encadrés méthode/piège complètent les parties.
+**Découpage de la banque.** Les 120 entrées suivent l’ordre du sujet. Les Q1–Q32 correspondent aux passages de Comte, les Q33–Q60 à ceux du *Phédon* et les Q61–Q120 aux questions d’exposé. Chaque entrée comprend deux indications graduées et une solution synthétique à développer à l’oral.
 
 **Méthode de travail recommandée.** Pour un texte tiré, chercher seul une problématique et un plan, lire la première indication en cas de blocage, réessayer, puis la seconde, et seulement ensuite lire la solution. Pour une question d'exposé, même démarche : esquisser d'abord sa propre problématique avant de lire les indications. L'entretien avec le jury portera sur le texte ou la question travaillés : prévoir des exemples précis, des références sûres, et les objections possibles.
 
-**Notions mobilisées.** Chez Comte : loi des trois états, états théologique/métaphysique/positif de l'esprit, lois de succession et de similitude, classification encyclopédique des sciences, division du travail intellectuel, réforme organique de la société. Chez Platon (*Phédon*) : séparation de l'âme et du corps, réminiscence, théorie des Formes, preuves de l'immortalité de l'âme (contraires, affinité au divin), objection de l'harmonie et sa réfutation, mythe final. Pour les questions d'exposé : deux grandes familles — histoire (sens, acteurs, science, temps, mémoire, vérité, fins) et existence (sentir, choisir, vivre, vulnérabilité, liberté, sens) — qui convoquent la philosophie de l'histoire (Vico, Hegel, Marx, Nietzsche, Arendt, Foucault, Ricœur, Veyne, Nora, Benjamin) et la philosophie de l'existence (Descartes, Spinoza, Kant, Kierkegaard, Heidegger, Sartre, Levinas, Camus, Canguilhem).
+**Notions mobilisées.** Chez Comte : loi des trois états, états théologique/métaphysique/positif de l'esprit, relations de succession et de similitude, classification encyclopédique des sciences, division du travail intellectuel, réforme organique de la société. Chez Platon (*Phédon*) : séparation de l'âme et du corps, réminiscence, théorie des Formes, arguments sur le sort de l’âme (contraires, affinité au divin, exclusion de la mort), objection de l'harmonie et sa réfutation, mythe final. Pour les questions d'exposé : deux grandes familles — histoire (sens, acteurs, science, temps, mémoire, vérité, fins) et existence (sentir, choisir, vivre, vulnérabilité, liberté, sens) — qui convoquent la philosophie de l'histoire (Vico, Hegel, Marx, Nietzsche, Arendt, Foucault, Ricœur, Veyne, Nora, Benjamin) et la philosophie de l'existence (Descartes, Spinoza, Kant, Kierkegaard, Heidegger, Sartre, Levinas, Camus, Canguilhem).
 
-**Limite de la source** : le sujet ne reproduit pas le texte des passages (seulement leurs pages et leurs incipit/excipit) ; les explications s'appuient sur les œuvres elles-mêmes et sur les repères donnés, sans inventer aucune citation. Les seuls mots entre guillemets sont les repères du sujet ; tout le reste est paraphrasé.
+**Limite de la source.** Le sujet indique les pages et les mots qui délimitent les passages, sans en reproduire le texte intégral. Les explications en restituent le raisonnement. Pour l’analyse précise des termes, on se reportera au texte de l’édition du concours, notamment à la traduction de Monique Dixsaut pour le *Phédon*.
 
 ## Partie I — Explication d'un texte philosophique : Comte, *Cours de philosophie positive* (Q1–Q32)
 
-**Rappel de cours — Comte et la loi des trois états.** Toute connaissance humaine passe par trois états : l'état **théologique** (explication par des volontés surnaturelles, du fétichisme au monothéisme), l'état **métaphysique** (explication par des entités abstraites : nature, cause, substance), l'état **positif** (explication par des lois constantes et vérifiables). Cette loi se vérifie dans chaque science (l'astronomie passée de l'astrologie à la mécanique céleste) et dans chaque société. À cette loi dynamique s'ajoutent deux lois de la société : la loi de **similitude** (statique : ordre, coordination) et la loi de **succession** (dynamique : progrès). La philosophie positive fonde la classification des sciences (mathématiques → astronomie → physique → chimie → biologie → sociologie), du plus général au plus composé, et la réforme « organique » de la société.
+**Rappel de cours — Comte et la loi des trois états.** Dans la première leçon, chaque branche du savoir passe par trois états. L’état **théologique** explique les phénomènes par des agents surnaturels, l’état **métaphysique** par des entités abstraites, l’état **positif** par des lois. Les sciences n’accomplissent pas ce parcours simultanément. La deuxième leçon examine leurs dépendances pour déterminer l’ordre de leur étude.
 
 ### Q1 — Comte, *Cours de philosophie positive*, p. 51-53, de « Pour expliquer convenablement la véritable nature » à « destinée à servir de transition. »
 
 > [!INDICATION]
-> Se demander pourquoi Comte ne définit pas d'abord la philosophie positive directement, mais annonce un détour par les philosophies antérieures.
+> Pourquoi Comte fait-il précéder sa définition d’une enquête sur le développement de l’esprit humain ?
 
 > [!INDICATION]
-> Relire l'excipit : à quoi la considération des doctrines antérieures est-elle « destinée à servir de transition » ? Penser à la marche même de l'esprit humain.
+> À laquelle des trois philosophies se rapporte le féminin « destinée » ? Distinguer l’ordre de l’exposé et la succession des méthodes.
 
 #### Solution
 
-Dans cette leçon, Comte annonce la méthode qu'il suivra : pour expliquer convenablement la véritable nature de chaque doctrine antérieure, il faut d'abord la considérer en elle-même, et cette étude des philosophies théologique et métaphysique est « destinée à servir de transition » vers la philosophie positive. Le détour n'est pas un vain préalable : la marche même de l'esprit humain rend chaque état compréhensible à partir du précédent, en sorte que la philosophie positive ne se saisit pleinement que lorsqu'on a vu pourquoi les deux autres régimes de pensée ont échoué.
+Au début de la première leçon, Comte pose qu’on ne connaît bien une conception qu’à travers sa formation. Définir la philosophie positive exige donc de retracer le développement d’ensemble de l’intelligence. Comte annonce deux voies pour établir la nécessité de ce développement, l’étude de notre organisation et la vérification historique.
 
-Comte y lit déjà la loi des trois états : l'humanité passe nécessairement du théologique au métaphysique, puis au positif. La transition a donc une double fonction, critique et génétique : elle montre ce que le positif hérite des âges antérieurs et ce qu'il en dépasse. La portée du passage est méthodologique : il fonde la légitimité d'une histoire philosophique des sciences comme introduction obligée à la philosophie positive.
+La loi des trois états s’énonce d’abord pour chaque branche du savoir. À la diversité des objets répond une même suite de méthodes incompatibles dans leurs principes. La méthode théologique fournit le point de départ nécessaire, la méthode positive constitue l’état définitif. Seule la philosophie métaphysique est « destinée à servir de transition ». Sa fonction est de rendre possible le passage entre ces deux manières de penser.
 
 > [!METHODE]
-> Chez Comte, toute thèse sur le positif passe par la génétique : montrer d'où vient la doctrine nouvelle en faisant l'histoire des doctrines anciennes. C'est la « transition ».
+> Repérer le changement d’échelle entre les recherches particulières et les systèmes qui prétendent rendre compte de l’ensemble des phénomènes.
 
 ### Q2 — Comte, *Cours de philosophie positive*, p. 176-177, de « En résultat de cette discussion » à « en évidence sa solidité. »
 
@@ -43,911 +45,935 @@ Comte y lit déjà la loi des trois états : l'humanité passe nécessairement d
 > Repérer le mouvement du passage : il conclut une « discussion » — de quelle discussion s'agit-il, et quel mot de l'excipit annonce le résultat ?
 
 > [!INDICATION]
-> Se demander en quoi une loi « mise en évidence dans sa solidité » par l'histoire diffère d'une hypothèse de travail.
+> Comparer les phénomènes des deux sciences extrêmes. Dans quel sens va la dépendance ?
 
 #### Solution
 
-Le passage conclut la discussion où Comte a parcouru l'histoire des sociétés humaines pour y vérifier la marche de l'esprit. « En résultat de cette discussion », la loi des trois états — chaque science, chaque société passant par l'état théologique, puis métaphysique, puis positif — apparaît non comme une hypothèse ad hoc, mais comme une loi constatée dans l'ensemble des faits historiques.
+Au terme de la classification de la deuxième leçon, Comte range l’astronomie, la physique, la chimie, la physiologie et la physique sociale dans cet ordre. Il le rapporte aux phénomènes eux-mêmes. Les mouvements célestes, les plus généraux et les plus simples, conditionnent la vie terrestre sans dépendre de l’organisation des sociétés. Les faits sociaux, les plus proches de nous, cumulent au contraire les dépendances.
 
-La « solidité » ainsi mise en évidence est celle d'une induction universelle : aucun peuple, aucune science n'échappe à la succession. Comte en tire la conséquence que la loi des trois états fonde toute la sociologie positive, puisque la dynamique des sociétés s'y ramène. C'est le pivot de l'ouvrage : sans cette loi, point de science de l'humanité ; avec elle, l'histoire devient intelligible.
+Entre ces extrêmes croissent ensemble la complexité, la particularité et la dépendance. La science qui nous intéresse le plus directement vient donc en dernier dans le plan du *Cours*. Cette vue d’ensemble demeure une esquisse. En reprenant le classement depuis chacune des cinq disciplines, Comte entend en préciser les articulations et en éprouver la solidité.
+
+> [!PIEGE]
+> S’en tenir au décompte du passage. L’introduction ultérieure de la mathématique explique pourquoi le tableau complet du *Cours* comporte une discipline de plus.
 
 ### Q3 — Comte, *Cours de philosophie positive*, p. 126-127, de « Sans doute, quand on envisage » à la fin de l'alinéa
 
 > [!INDICATION]
-> Le passage commence par une concession (« Sans doute… ») : à quoi Comte reconnaît-il de la valeur aux doctrines qu'il critique ?
+> Que concède Comte après avoir limité le *Cours* aux connaissances théoriques ?
 
 > [!INDICATION]
-> Mais la concession vaut-elle pour la systématicité ? Distinguer l'histoire des doctrines (où elles ont leur raison) et la vérité des doctrines (où elles échouent).
+> Distinguer la loi d’un phénomène et les circonstances dans lesquelles il se produit.
 
 #### Solution
 
-Comte concède que, quand on envisage les choses de près, les philosophies théologique et métaphysique ont eu leur raison d'être et leurs services historiques : elles ont fixé les premières tentatives d'explication du monde et organisé les sociétés de leur temps. Mais cette concession est rhétorique : elle vaut pour l'histoire, non pour la systématicité. Envisagées en elles-mêmes, ces doctrines restent des explications par des volontés ou des entités abstraites, inférieures à l'explication par des lois.
+La deuxième leçon vient de distinguer spéculation et action. En élargissant le regard à l’ensemble des travaux humains, Comte reconnaît que la théorie fournit une base rationnelle à la pratique. Connaître la loi d’un phénomène permet de prévoir ce qui se passera dans des circonstances données.
 
-Le passage illustre la méthode comtienne : point de condamnation sommaire du passé, mais point d'indulgence non plus. Chaque âge de l'esprit a sa nécessité propre, et c'est précisément parce qu'ils ont été nécessaires qu'ils doivent être dépassés. La philosophie positive hérite ainsi d'un double devoir : comprendre pourquoi les âges antérieurs ont pensé comme ils ont pensé, et montrer en quoi ils sont désormais dépassés.
+Or nos forces directes sont faibles au regard de nos besoins. La prévision change leur portée. En introduisant au moment voulu une faible modification des circonstances, nous pouvons faire agir un phénomène sur un autre et obtenir un effet considérable. L’invariabilité des lois rend ainsi possible une intervention réglée, sans que la science se réduise à ses applications.
 
 ### Q4 — Comte, *Cours de philosophie positive*, p. 197-199, de « Que peut produire de rationnel » à « des prétendus réformateurs positifs. »
 
 > [!INDICATION]
-> Interroger la forme de l'incipit : « Que peut produire de rationnel… ? » — de quelle pratique cette question rhétorique dénonce-t-elle l'irrationalité ?
+> Quels apprentissages élémentaires la première question énumère-t-elle avant de passer au cas des physiologistes ?
 
 > [!INDICATION]
 > Qui sont les « prétendus réformateurs positifs » visés par l'excipit, et pourquoi leur réforme manque-t-elle, selon Comte, de base réelle ?
 
 #### Solution
 
-Comte interroge ce que peut produire de rationnel un retour en arrière ou une table rase : rien, selon lui, car une société ne se reconstruit pas à partir d'idées abstraites, mais à partir de l'état réel des esprits et des institutions. Les « prétendus réformateurs positifs » sont ceux qui, tout en se réclamant du positif, oublient que le positif inclut l'héritage du passé : on ne réforme sainement qu'en continuant l'œuvre des générations antérieures.
+Dans la deuxième leçon, Comte met l’ordre encyclopédique à l’épreuve de la formation des savants. Comment apprendre à observer, à raisonner et à dégager une loi en abordant d’emblée les phénomènes les plus complexes ? Sauf talent exceptionnel, le jeune physiologiste que sa formation a surtout exercé aux langues anciennes est mal préparé. Quelques résultats de physique et de chimie appris sans méthode y changent peu.
 
-La leçon est double : contre les réactionnaires qui veulent revenir à l'état théologique, et contre les révolutionnaires qui voudraient sauter l'étape métaphysique. La vraie réforme est organique, c'est-à-dire conforme à la loi historique de succession. Le passage fonde ainsi la politique positive de Comte : gouverner, c'est continuer et ordonner, non inventer ex nihilo.
+La difficulté s’accroît pour l’étude des sociétés. On peut admettre qu’il faut la rendre positive sans savoir pratiquer cette méthode. Faute d’en avoir suivi les applications dans les sciences antérieures, les réformateurs reconduisent des explications théologiques ou métaphysiques. L’ordre des études devient ainsi une condition intellectuelle de la réforme politique.
 
 > [!PIEGE]
-> Ne pas confondre « positif » chez Comte et « réformateur » au sens politique ordinaire : le positif inclut la continuité historique, pas la rupture révolutionnaire.
+> Expliquer le passage de la physiologie à l’étude sociale. Le second cas aggrave la difficulté que manifeste le premier.
 
 ### Q5 — Comte, *Cours de philosophie positive*, p. 41-42, de « L’expression philosophie positive étant constamment » à la fin de l’alinéa
 
 > [!INDICATION]
-> Pourquoi Comte commence-t-il par le constat que l'expression est « constamment » employée, plutôt que par une définition ?
+> Dans quelles limites l’expression est-elle employée « constamment » ?
 
 > [!INDICATION]
-> Quelle méprise ce constat vise-t-il à éviter, et quels caractères Comte donne-t-il à la philosophie positive (réelle, utile, certaine, précise, organique, relative) ?
+> Quel rôle la première leçon joue-t-elle par rapport à une définition brève ?
 
 #### Solution
 
-Comte constate que l’expression « philosophie positive » est « constamment » employée de nos jours, mais dans des acceptions vagues et contradictoires. Il annonce donc qu’il va en fixer le sens propre : une philosophie qui s’attache au réel, à l’utile, au certain, au précis, à l’organique et au relatif, par opposition aux spéculations vides des âges antérieurs.
+Dans l’avertissement, Comte fait valoir la constance du sens qu’il donne à l’expression dans tout son ouvrage. La fréquence d’un terme dans la langue ordinaire ne suffirait pas à lever une équivoque. Ici, le lecteur peut déterminer le sens retenu en comparant les emplois que l’auteur s’engage à maintenir identiques.
 
-Ce passage d’ouverture a une portée programmatique : le *Cours* ne sera pas une école de plus, mais la systématisation de la seule philosophie conforme à l’état positif de l’esprit humain. En définissant d’entrée le terme, Comte prévient le malentendu qui consisterait à croire qu’il ajoute une doctrine aux doctrines. La philosophie positive se présente d’emblée comme la philosophie de la maturité de l’humanité.
+Une définition séparée ferait donc double emploi. La première leçon tout entière développe ce qu’il faut entendre par philosophie positive. En retraçant la formation de cette méthode et en précisant ce qu’elle cherche à connaître, le *Cours* permet au lecteur de reconnaître ce qui distingue une explication positive.
 
 ### Q6 — Comte, *Cours de philosophie positive*, p. 145-146, de « Toute science peut être exposée » à « un point de vue direct. »
 
 > [!INDICATION]
-> Que dénonce Comte dans la manière dont on exposait alors les sciences ?
+> Comparer l’ordre dans lequel plusieurs chercheurs ont trouvé et celui dans lequel un esprit pourrait reconstruire leurs résultats.
 
 > [!INDICATION]
-> En quoi consiste le « point de vue direct » de l'excipit, et que gagne chaque science à s'en expliquer ainsi ?
+> Quel travail nouveau suppose l’exposition dogmatique ? Que permet-elle d’abréger ?
 
 #### Solution
 
-Comte soutient que toute science peut être exposée « d’un point de vue direct », c’est-à-dire à partir de ses propres faits et de ses propres lois, sans emprunter le langage des doctrines antérieures. L’exemple visé est la manière dont on enseignait encore les sciences : noyées dans des considérations métaphysiques sur la nature, la cause première ou l’âme du monde.
+Comte distingue dans la deuxième leçon deux manières d’exposer une science. La marche historique retrace autant que possible les voies effectives des découvertes. La marche dogmatique recompose les résultats dans l’ordre où un esprit suffisamment instruit pourrait aujourd’hui les établir. Le mot *dogmatique* désigne ici une présentation organisée de la doctrine.
 
-La portée de ce passage est à la fois pédagogique et épistémologique : séparer l’exposé scientifique de la philosophie spéculative, c’est fonder l’autonomie de chaque science dans le cadre de la classification générale. Le point de vue direct, c’est celui où le savant observe et systématise sans hypothèse métaphysique. Comte en fait la condition d’une exposition vraiment positive de toutes les connaissances.
+Une science naissante s’apprend en suivant les travaux originaux, car aucune synthèse n’est encore disponible. À mesure qu’ils s’accumulent, la longueur du chemin parcouru rend cette démarche impraticable. Le progrès même qui multiplie les étapes fournit aussi des conceptions nouvelles pour les abréger. Il rend ainsi l’exposition systématique à la fois possible et nécessaire.
 
 ### Q7 — Comte, *Cours de philosophie positive*, p. 53-55, de « Dans l’état théologique » à « à diminuer le nombre. »
 
 > [!INDICATION]
-> Quelles sont les trois phases de l'état théologique que Comte distingue (fétichisme, polythéisme, monothéisme) ?
+> Suivre, pour chaque état, ce que l’esprit cherche et ce qu’il invoque pour l’obtenir.
 
 > [!INDICATION]
-> Pourquoi « diminuer le nombre » des agents explicatifs est-il un progrès, et vers quoi cette diminution tend-elle ?
+> Repérer l’antécédent de « dont » dans la dernière phrase. Quelle relation unit un cas particulier à un fait général ?
 
 #### Solution
 
-Dans l’état théologique, l’homme explique les phénomènes du monde par des êtres surnaturels doués de volonté, analogues à lui-même : c’est le fétichisme d’abord, puis le polythéisme, enfin le monothéisme. Comte y lit une marche progressive : à mesure que l’esprit humain s’éclaire, il concentre le divin et « diminue le nombre » des dieux invoqués, jusqu’au Dieu unique.
+Après l’énoncé de la loi, Comte compare les trois méthodes. Dans l’état théologique, l’esprit cherche des causes premières et des fins dernières. L’intervention d’agents surnaturels lui permet même de rendre compte des anomalies. En leur substituant des forces abstraites inhérentes aux choses, l’état métaphysique conserve l’ambition de saisir ce qui produit les phénomènes.
 
-Cette diminution est pour Comte le signe que l’explication théologique tend de elle-même vers sa propre suppression : en unifiant les agents, on prépare l’idée d’une loi unique, impersonnelle. L’état théologique est donc à la fois nécessaire historiquement et destiné à être dépassé. Le passage illustre la méthode comtienne : lire dans l’histoire des doctrines la loi de leur succession.
+L’état positif modifie la question. L’observation et le raisonnement découvrent des relations constantes de succession et de similitude. Expliquer consiste alors à rattacher des phénomènes particuliers à quelques faits généraux. C’est le nombre de ces faits généraux que la science tend à réduire, à mesure qu’une même relation permet d’unifier des observations jusque-là dispersées.
+
+> [!METHODE]
+> Mettre en regard les trois réponses à la question de la cause. Le passage de la théologie à la métaphysique change ce qu’on invoque. Le passage au positif change ce qu’on cherche.
 
 ### Q8 — Comte, *Cours de philosophie positive*, p. 178-179, de « Il faut d’abord remarquer » à « préjudice de l’esprit humain. »
 
 > [!INDICATION]
-> Quels services Comte reconnaît-il d'abord à la philosophie théologique (organisation des sociétés, vie morale) ?
+> Que révèle la répartition des recherches qui s’est formée sans projet concerté ?
 
 > [!INDICATION]
-> Pourquoi ce même esprit devient-il ensuite « préjudiciable à l’esprit humain » ? Penser à la concurrence des sciences positives.
+> Comparer ce qu’une habitude permet de vérifier et ce qu’il faut comprendre pour en corriger les écarts.
 
 #### Solution
 
-Comte commence par remarquer que la philosophie théologique a rendu de grands services : elle a inconnument civilisé les sociétés humaines, organisé leur vie morale et maintenu l’ordre social là où la raison positive n’existait pas encore. C’est pourquoi il ne s’agit pas de la nier purement et simplement.
+Comte soumet son échelle encyclopédique à une première vérification. Les savants ont séparé certaines études et appris à s’appuyer sur les résultats d’autres disciplines. L’accord de ces pratiques avec la classification compte d’autant plus qu’aucun plan d’ensemble ne les a dictées. Elles répondent à des besoins éprouvés dans le travail même.
 
-Mais le même esprit qui a besoin de Dieu pour penser finit par ne plus pouvoir penser autrement : maintenu dans l’habitude des explications par la volonté, il devient « préjudiciable à l’esprit humain » dès que les sciences positives offrent des lois véritables. Le passage montre la dialectique comtienne : chaque âge de l’esprit est légitime à son heure et nuisible ensuite. La théologie a fait son temps ; la métaphysique et le positif doivent prendre le relais.
+Une objection se présente alors. Si l’expérience a déjà fait le travail, pourquoi le reprendre ? Les habitudes rendent possible la formulation rationnelle de l’ordre, mais elles restent imprécises et souffrent des infractions dommageables. L’explicitation des dépendances donne aux savants le moyen de juger et de rectifier leurs propres pratiques.
 
 ### Q9 — Comte, *Cours de philosophie positive*, p. 111-112, de « Ce n’est pas aux lecteurs de cet ouvrage » à la fin de l’alinéa
 
 > [!INDICATION]
-> À qui Comte refuse-t-il de demander une adhésion de confiance, et à qui renvoie-t-il le jugement ?
+> Compléter la construction « Ce n’est pas aux lecteurs… » en identifiant ce que Comte estime déjà admis.
 
 > [!INDICATION]
-> En quoi cette précaution distingue-elle le Cours d'un traité dogmatique, et rejoint-elle le « point de vue direct » de la science ?
+> À quelle condition des institutions cesseraient-elles d’être provisoires ? Examiner les deux hypothèses successives.
 
 #### Solution
 
-Comte déclare que ce n’est pas aux lecteurs de cet ouvrage qu’il appartient de se prononcer sur la valeur de ce qu’il avance : le jugement appartient à l’examen des faits et des démonstrations, que chacun peut refaire. Il ne réclame aucune autorité personnelle ; la philosophie positive se fonde sur des lois vérifiables, non sur le témoignage d’un maître.
+En abordant l’utilité sociale de la philosophie positive, Comte suppose ses lecteurs acquis à une thèse forte. Les opinions règlent la conduite des hommes et soutiennent les institutions. Si les principes fondamentaux divisent les esprits, il manque donc à l’ordre politique la condition de sa stabilité. C’est le sens de l’anarchie intellectuelle qui, selon lui, explique la crise morale et politique.
 
-Cette prudence méthodologique distingue le Cours des traités dogmatiques : le lecteur est invité à contrôler, non à croire. La portée est démocratique au sens épistémologique — la science appartient à tous ceux qui peuvent l’établir — et elle fonde la possibilité même d’un enseignement public de la philosophie positive. Comte applique ici à lui-même la règle du point de vue direct : pas d’argument d’autorité.
+Comte oppose alors deux perspectives. Tant que dure le désaccord sur les maximes essentielles, les mesures politiques restent des palliatifs. Inversement, un accord sur quelques idées générales permettrait selon lui aux institutions appropriées de se constituer sans bouleversement. Toute la force de ce diagnostic tient à la priorité qu’il accorde aux convictions communes dans la formation d’un ordre social.
 
 ### Q10 — Comte, *Cours de philosophie positive*, p. 58-60, de « Mais, outre l’observation directe » à « resteraient inaperçus sous nos yeux. »
 
 > [!INDICATION]
-> Quelle autre forme d'observation Comte distingue-t-il de l'observation directe ?
+> Quelle est la loi dont l’observation générale ou individuelle vérifie l’exactitude ?
 
 > [!INDICATION]
 > Quel rôle la théorie joue-t-elle dans le regard que le savant porte sur les faits, et quels faits « resteraient inaperçus » sans elle ?
 
 #### Solution
 
-Comte remarque que, outre l’observation directe des faits, il existe une observation indirecte, guidée par la théorie : bien des phénomènes « resteraient inaperçus sous nos yeux » si nous ne savions pas les chercher. La théorie oriente le regard : elle fait voir ce que le seul empirisme ne saisirait pas.
+Après avoir invoqué l’histoire des sciences et le développement individuel, Comte passe du constat de la succession des états à la recherche de sa nécessité. Il accorde à Bacon que les connaissances positives doivent reposer sur les faits observés. Mais la règle valable pour une intelligence déjà formée ne dit pas comment les premières observations ont été possibles.
 
-C’est l’un des fondements de la méthode positive : observation et théorie se conditionnent mutuellement. Les faits ne parlent que lorsqu’on les interroge par des hypothèses ; réciproquement, les théories ne valent que par les faits qu’elles prévoient. Le passage fonde ainsi la fécondité de la science positive, qui joint la rigueur de l’observation à la puissance de la systématisation.
+Observation et théorie se conditionnent mutuellement. Sans quelques principes, nous ne saurions relier les faits ni même les retenir. Bien des phénomènes « resteraient inaperçus sous nos yeux ». La dissymétrie est décisive. Toute théorie positive exige des observations, tandis qu’une théorie quelconque suffit d’abord à guider le regard. Cette différence ouvre la voie à l’explication du rôle initial de la théologie.
 
 > [!METHODE]
-> Chez Comte, « observer » ne signifie jamais regarder passivement : toute observation scientifique est déjà informée par une théorie. C'est ce qui fonde la prévision propre à la science positive.
+> Distinguer ce qui permet de commencer à observer de ce qui permet ensuite de valider une théorie.
 
 ### Q11 — Comte, *Cours de philosophie positive*, p. 159-161, de « Une première contemplation » à « la séparation de leurs études. »
 
 > [!INDICATION]
-> Que fait apparaître « une première contemplation » de l'ensemble des phénomènes (diversité des ordres de faits) ?
+> Repérer la toute première division opérée, avant la liste détaillée des sciences.
 
 > [!INDICATION]
-> Pourquoi cette vue d'ensemble impose-t-elle la « séparation » des sciences, et en quoi cette séparation prépare-t-elle une classification ?
+> La dépendance entre deux ordres de phénomènes oblige-t-elle à se prononcer sur la nature intime des corps ?
 
 #### Solution
 
-Une première contemplation de l’ensemble des phénomènes naturels fait apparaître à Comte la diversité essentielle des ordres de faits : astronomie, physique, chimie, biologie, sociologie ne portent pas sur les mêmes objets et ne suivent pas les mêmes lois. De cette vue d’ensemble naît la nécessité de « la séparation de leurs études » : chaque science doit être cultivée pour elle-même, avec ses méthodes propres.
+Une première contemplation de l’ensemble des phénomènes naturels conduit Comte à distinguer les corps bruts des corps organisés. On retrouve chez les vivants des processus mécaniques et chimiques, auxquels s’ajoutent des phénomènes vitaux liés à l’organisation. Le vivant dépend ainsi de conditions inorganiques que l’on peut étudier sans présupposer la vie. D’où l’antériorité de cette étude sur la physiologie.
 
-Mais cette séparation n’est pas un isolement : elle prépare la classification hiérarchique des sciences, où chaque science s’appuie sur celle qui la précède. Le passage fonde donc à la fois l’autonomie et l’unité de la science positive. Comte y annonce le principe qui organisera tout le Cours : une encyclopédie rationnelle, du plus simple au plus composé.
+Mais cette séparation n’est pas un isolement. Elle n’oblige même pas à décider si les deux sortes de corps diffèrent par leur essence. Comte récuse cette enquête sur leur nature intime. La différence des phénomènes observables et l’asymétrie de leurs dépendances suffisent à justifier deux études distinctes et à en régler l’ordre.
 
 ### Q12 — Comte, *Cours de philosophie positive*, p. 106-107, de « Non seulement l’étude spéciale » à « jusqu’alors d’une manière isolée ? »
 
 > [!INDICATION]
-> Quelles deux études ont été pratiquées « d'une manière isolée » jusqu'alors (spéciale et générale) ?
+> Pourquoi les divisions scientifiques peuvent-elles être artificielles sans être arbitraires ?
 
 > [!INDICATION]
-> Pourquoi leur isolement réciproque a-t-il rendu les connaissances stériles, et quelle étude à la fois spéciale et générale Comte appelle-t-il ?
+> Que rend possible l’expression d’une relation géométrique par une équation ?
 
 #### Solution
 
-Comte constate que, non seulement l’étude spéciale de chaque science, mais aussi l’étude générale de l’ensemble, ont été pratiquées « jusqu’alors d’une manière isolée » : les savants s’enfermaient dans leur spécialité sans voir les liens entre les sciences, et les philosophes spéculaient sans s’appuyer sur les faits. Cette double isolation a rendu les connaissances stériles.
+Après la réforme de l’éducation, Comte examine un autre bénéfice de l’étude des relations entre sciences. Séparer les difficultés aide à les résoudre, ce qui justifie les divisions du savoir. Pourtant, l’objet de l’enquête demeure un. Si une question requiert plusieurs points de vue, l’organisation des spécialités peut donc en retarder la solution.
 
-Il appelle de ses vœux une étude à la fois spéciale et générale, fondée sur la classification des sciences : connaître chaque science dans sa spécificité et dans sa place dans l’ensemble. Le passage annonce ainsi la double tâche du Cours — exposer chaque science et fonder leur encyclopédie — et justifie la méthode à la fois analytique et synthétique que Comte applique à toutes les connaissances humaines.
+La géométrie analytique de Descartes donne à cet argument sa force. En exprimant les rapports géométriques par des équations, elle permet d’appliquer le calcul algébrique à l’étude des courbes. Les sciences jusqu’alors isolées sont ici la géométrie et l’algèbre. Leur rapprochement transforme les moyens de découverte à l’intérieur même des mathématiques.
 
 ### Q13 — Comte, *Cours de philosophie positive*, p. 170-174, de « Tous les êtres vivants présentent » à « la physiologie proprement dite. »
 
 > [!INDICATION]
-> Quels phénomènes propres aux êtres vivants Comte énumère-t-il (nutrition, croissance, reproduction, sensibilité) ?
+> Quelle distinction Comte introduit-il à l’intérieur de l’étude des corps organisés ?
 
 > [!INDICATION]
-> Pourquoi ces phénomènes ne se réduisent-ils ni à la chimie ni à la sociologie, et où se situe la biologie dans la classification des sciences ?
+> Suivre les deux formes d’action réciproque ou de transmission qui compliquent l’étude de l’espèce humaine.
 
 #### Solution
 
-Comte remarque que tous les êtres vivants présentent des phénomènes propres — nutrition, croissance, reproduction, sensibilité — qui ne se réduisent ni aux phénomènes chimiques ni aux phénomènes sociaux. Ces faits biologiques réclament une science à part : la physiologie proprement dite, qui étudie les lois de la vie.
+Comte distingue ce qui se rapporte à l’individu de ce qui concerne l’espèce, surtout lorsque ses membres vivent en société. De là deux branches de la physique organique, la physiologie proprement dite et la physique sociale. La seconde suppose la première, car les lois de la vie individuelle continuent à agir dans les phénomènes collectifs.
 
-Dans la classification des sciences, la biologie occupe la place intermédiaire entre la chimie et la sociologie : elle suppose les lois physico-chimiques, mais y ajoute des lois nouvelles, irréductibles. Le passage illustre la méthode encyclopédique de Comte : chaque ordre de phénomènes fonde une science, et les sciences s’ordonnent du plus général au plus complexe. La vie est ainsi pensée comme un fait positif, explicable par des lois, non par une âme ou une force vitale métaphysique.
+Mais les individus agissent les uns sur les autres et, chez l’homme, chaque génération sur la suivante. Ces relations modifient les effets des lois physiologiques. Déduire la vie collective de la seule étude de l’individu ferait donc disparaître les conditions précisément décisives pour l’expliquer. La physique sociale a besoin d’observations directes qui lui soient propres.
 
 ### Q14 — Comte, *Cours de philosophie positive*, p. 120, de « On conçoit aisément » à la fin de l’alinéa
 
 > [!INDICATION]
-> De quelle marche générale chaque science donne-t-elle l'exemple quand elle devient positive ?
+> Quel examen rétrospectif Comte écarte-t-il au début de la deuxième leçon ?
 
 > [!INDICATION]
-> Pourquoi cette marche est-elle « irréversible », et que signifie-t-elle pour l'unité de l'esprit humain ?
+> Une distinction réelle entre facultés impliquerait-elle que chacune s’exerce dans une seule science ?
 
 #### Solution
 
-On conçoit aisément, écrit Comte, que chaque science n’est devenue positive qu’en s’affranchissant des explications théologiques puis métaphysiques : l’astronomie a cessé de lire dans le ciel la volonté des dieux, la médecine a cessé d’invoquer des principes abstraits. Cette marche est générale et irréversible.
+Au début de la deuxième leçon, Comte renonce à dresser le catalogue des échecs de ses prédécesseurs. Il retient néanmoins un vice de principe des classifications de Bacon et de d’Alembert. Elles distribuent les connaissances d’après les facultés de l’esprit qui les produisent.
 
-Le passage tire la conséquence que l’unité de la méthode positive s’étend à toutes les sciences : partout, le même esprit s’est progressivement dégagé, partout la loi des trois états se vérifie. Comte y voit la preuve que l’humanité forme un seul organisme intellectuel, soumis à une même loi de progrès. La portée est à la fois descriptive et normative : décrire la marche des sciences, c’est annoncer celle de l’esprit humain tout entier.
+Accordons même que ces facultés se distinguent réellement. Dans chaque domaine, l’entendement en mobilise plusieurs à la fois. La mémoire et le raisonnement, par exemple, interviennent tous deux dans le travail d’un astronome. L’absence d’accord sur les classements proposés invite ainsi à déplacer la comparaison vers les phénomènes étudiés et les rapports qui les unissent.
 
 ### Q15 — Comte, *Cours de philosophie positive*, p. 74-75, de « Après avoir caractérisé, aussi exactement » à « ramenés à des théories positives. »
 
 > [!INDICATION]
-> Quels deux états de l'esprit Comte a-t-il caractérisés juste avant, et avec quelle exigence (« aussi exactement ») ?
+> Qu’est-ce qui vient d’être caractérisé ? Quelle nouvelle question introduit l’état présent des connaissances ?
 
 > [!INDICATION]
-> À quoi ramène-t-il finalement tous les phénomènes, et qu'est-ce que l'état positif selon cette définition ?
+> Comparer les phénomènes astronomiques et physiologiques au regard des trois critères invoqués.
 
 #### Solution
 
-Après avoir caractérisé aussi exactement que possible l’esprit théologique et l’esprit métaphysique, Comte conclut que tous les phénomènes du monde doivent être « ramenés à des théories positives », c’est-à-dire expliqués par des lois constantes et vérifiables, dégagées de toute entité surnaturelle ou abstraite. C’est la définition même de l’état positif : le règne des lois.
+Après avoir caractérisé l’esprit de la philosophie positive, Comte demande où en est sa formation. Même si les diverses recherches passent par les mêmes états théoriques, elles n’avancent pas à la même vitesse. Il faut expliquer l’ordre dans lequel elles atteignent l’état positif pour discerner ce qui reste à accomplir.
 
-Le passage marque le moment où le Cours bascule de la critique à la construction : une fois montrée la vanité des explications par des volontés ou des natures, il reste à fonder la science des lois. Comte affirme ainsi que la connaissance positive est non seulement possible, mais déjà en germe dans les sciences de son temps. La systématisation de ces lois fera l’objet des leçons suivantes.
+Comte annonce les critères de la deuxième leçon. Plus les phénomènes sont généraux, simples et indépendants, plus tôt leur étude peut dégager des lois. Il énumère ainsi les phénomènes astronomiques, puis ceux de la physique terrestre, de la chimie et enfin de la physiologie. Cette série fait ressortir la tâche encore ouverte, constituer une science positive des phénomènes sociaux.
 
 ### Q16 — Comte, *Cours de philosophie positive*, p. 112-113, de « En me rattachant à la loi » à « constamment en décadence. »
 
 > [!INDICATION]
-> À quelle loi Comte se rattache-t-il pour juger la métaphysique, et que constate-t-il dans l'histoire contemporaine ?
+> Comparer ce qui, en principe, suffirait à établir un ordre social et ce qui, dans l’histoire, paraît pouvoir s’imposer.
 
 > [!INDICATION]
-> Pourquoi la métaphysique décline-t-elle « constamment » plutôt que d'un seul coup ? Penser au progrès des sciences positives.
+> À quelles philosophies renvoie le pluriel qui précède « constamment en décadence » ?
 
 #### Solution
 
-En se rattachant à la loi des trois états, Comte lit dans l’histoire contemporaine la décadence continue de la philosophie métaphysique : ses entités abstraites (nature, cause, substance, âme) perdent chaque jour leur crédit au fur et à mesure que les sciences positives trouvent des lois réelles. La métaphysique ne meurt pas d’un décret, mais s’éteint « constamment », par un dépérissement interne.
+En se rattachant à la loi des trois états, Comte diagnostique dans le présent l’emploi simultané de méthodes qui s’excluent. Les sciences et les esprits n’ont pas tous parcouru les mêmes étapes au même rythme. Faute de principes communs, l’accord social devient impossible. La prépondérance complète de l’une quelconque des trois philosophies suffirait, en principe, à produire un ordre déterminé.
 
-Le passage montre la méthode historique de Comte appliquée au présent : le philosophe ne polémique pas contre ses adversaires, il constate leur déclin dans les faits. La métaphysique reste un âge nécessaire de l’esprit humain, mais un âge révolu ; elle subsiste comme littérature ou comme matériaux, non comme science. D’où l’urgence de fonder la philosophie positive avant que le vide ne s’installe.
+Reste à savoir laquelle peut effectivement prévaloir. À ce point seulement Comte invoque le progrès continu de la philosophie positive et le recul conjoint de ses deux rivales, théologique et métaphysique. Il fait de cette tendance historique une raison d’œuvrer à l’unification positive des esprits.
 
 ### Q17 — Comte, *Cours de philosophie positive*, p. 134-135, de « Au degré de développement » à « l’ensemble des opérations humaines. »
 
 > [!INDICATION]
-> Quel degré de développement est ici atteint (l'industrie), et que deviennent les opérations humaines à ce stade ?
+> Entre quels deux groupes Comte situe-t-il une profession nouvelle ?
 
 > [!INDICATION]
-> Pourquoi ce passage fonde-t-il la sociologie positive et la politique « organique » de Comte ?
+> Comparer le développement de la fonction sociale et celui du savoir qui lui correspond.
 
 #### Solution
 
-Au degré de développement où l’industrie est parvenue de son temps, toutes les opérations humaines — production, échange, consommation — entrent dans le règne de la loi : elles deviennent prévisibles, systématisables, enseignables. C’est l’avènement de l’état positif appliqué à l’action elle-même, et non plus seulement à la pensée.
+Dans la deuxième leçon, Comte remarque qu’à un certain degré de développement intellectuel, l’application d’une science à un art peut devenir indirecte. Entre le savant et le responsable des travaux productifs apparaît l’ingénieur. Il prend les sciences dans leur état présent pour en tirer les applications industrielles possibles. Cette tâche demande un travail théorique distinct de la recherche pure comme de l’exécution.
 
-Comte y voit la base de la sociologie positive : la société industrielle est la société où les phénomènes sociaux deviennent enfin des faits scientifiques, parce que l’homme y agit de plus en plus selon des règles constantes. Le passage fonde la politique positive : connaître les lois des opérations humaines, c’est pouvoir enfin les ordonner rationnellement, au lieu de subir les révolutions.
+L’existence de la profession rend perceptible ce domaine intermédiaire avant même qu’il soit systématisé. Seuls les arts les plus avancés en livrent quelques éléments. Ils permettent de concevoir des théories analogues pour l’ensemble des opérations humaines, mais il serait prématuré de les intégrer toutes au *Cours*. L’analyse justifie ainsi une limite du projet encyclopédique.
 
 ### Q18 — Comte, *Cours de philosophie positive*, p. 87-88, de « Afin de résumer les idées » à « revenir dans la prochaine leçon. »
 
 > [!INDICATION]
-> Sur quelle doctrine Comte résume-t-il ici ses idées, et quels traits retient-il de la métaphysique (entités abstraites, préparation inconsciente des lois) ?
+> Identifier les deux objectifs distingués dans la première phrase.
 
 > [!INDICATION]
-> Pourquoi un résumé annonce-t-il un retour « dans la prochaine leçon » : quelle méthode de progression suit le Cours ?
+> Inverser le sens du raisonnement. Que manquerait-il à chaque projet sans l’autre ?
 
 #### Solution
 
-Afin de résumer les idées sur la philosophie métaphysique, Comte ramasse en quelques traits ce qu’il a établi : l’esprit métaphysique remplace les volontés théologiques par des entités abstraites, et prépare ainsi, sans le vouloir, la conception des lois. Ce résumé sert de transition : il sera repris et approfondi « dans la prochaine leçon », où Comte montrera comment la métaphysique conduit au positif.
+Dans la première leçon, Comte résume le double but du *Cours*. Sans la physique sociale, la philosophie positive laisserait hors de son domaine un ordre entier de phénomènes. Elle perdrait la généralité qui la distingue d’une simple série d’études spécialisées.
 
-Cette procéder est caractéristique du Cours : chaque leçon se conclut sur un bilan qui oriente la suivante, en sorte que l’ouvrage forme une progression continue. Le résumé n’est pas une simple redite ; il sélectionne, dans la doctrine critiquée, ce qui annonce déjà la doctrine nouvelle. La méthode est génétique : on comprend le positif en voyant de quoi il hérite.
+Réciproquement, étudier les faits sociaux exige de se former aux méthodes déjà éprouvées sur des phénomènes moins complexes et de connaître les lois dont dépendent ces faits. Même les sciences apparemment les moins utiles à l’homme importent donc par leurs méthodes ou par leur rôle de fondement. La prochaine leçon traduira cette solidarité en un ordre d’étude.
 
 ### Q19 — Comte, *Cours de philosophie positive*, p. 91-92, de « Le véritable moyen d’arrêter » à « visiblement de jour en jour. »
 
 > [!INDICATION]
-> De quelles divagations s'agit-il, et pourquoi la réfutation polémique est-elle inefficace contre elles ?
+> Quel retour en arrière Comte exclut-il d’emblée ?
 
 > [!INDICATION]
-> Quel progrès fait cesser la métaphysique « visiblement de jour en jour » ? Penser à la substitution des lois aux entités.
+> Distinguer la tâche confiée à une nouvelle classe de savants et la formation demandée aux autres.
 
 #### Solution
 
-Le véritable moyen d’arrêter les divagations métaphysiques n’est pas la réfutation polémique, mais le progrès même des sciences positives : c’est lui qui, « visiblement de jour en jour », fait justice des entités abstraites en leur substituant des lois constatées. La métaphysique cesse d’avoir prise là où le positif explique mieux.
+Le développement des spécialités menace de faire perdre de vue les rapports entre les sciences. Revenir à une époque où les mêmes esprits cultivaient toutes les disciplines sacrifierait les progrès rendus possibles par la division du travail. Comte propose donc de faire de l’étude des généralités scientifiques une spécialité supplémentaire.
 
-Comte livre ici sa conception de la réfutation scientifique : une doctrine ne tombe pas sous les arguments d’une école rivale, mais sous le poids des faits que la science nouvelle systématise. La marche est interne à l’histoire de l’esprit : chaque science, en devenant positive, ruine du même coup les spéculations métaphysiques qui portaient sur son objet. D’où l’optimisme méthodologique du passage : le progrès positif est le seul réfutateur décisif.
+Des savants spécialement formés dégageront l’esprit de chaque science, leurs enchaînements et, si possible, leurs principes communs. De leur côté, les spécialistes recevront une formation générale qui leur permettra d’utiliser ces synthèses et d’en corriger les erreurs. La réciprocité de ce contrôle prévient l’isolement des chercheurs comme celui des philosophes.
 
 ### Q20 — Comte, *Cours de philosophie positive*, p. 125-126, de « Tous les travaux humains » à la fin de l’alinéa
 
 > [!INDICATION]
-> Quels domaines de la vie de l'espèce Comte range-t-il dans « tous les travaux humains » (sciences, arts, industries, institutions) ?
+> Quelle division des connaissances correspond à celle des activités humaines ?
 
 > [!INDICATION]
-> Pourquoi cette extension de la loi des trois états fonde-t-elle la sociologie et la réforme de la société ?
+> À quelle condition une application peut-elle trouver place dans une étude des principes ?
 
 #### Solution
 
-Tous les travaux humains — sciences, arts, industries, institutions — ont passé et passent par les trois états : théologique, métaphysique, positif. Il n’y a pas de domaine de la vie de l’espèce où l’esprit n’ait d’abord invoqué des volontés, puis des natures abstraites, avant de trouver des lois. La loi des trois états vaut donc pour la civilisation tout entière, et non seulement pour les seules sciences.
+Au début de la deuxième leçon, Comte répartit les travaux humains selon leur fin, connaître ou agir. À la spéculation et à l’action correspondent les connaissances théoriques et pratiques. Ce partage permet de préciser ce que doit couvrir une philosophie générale des sciences.
 
-Cette extension fonde la sociologie de Comte : l’histoire des sociétés, de leurs croyances, de leurs arts et de leurs techniques, obéit à une même marche. Le passage prépare la thèse comtienne selon laquelle le positif n’est pas une spécialité intellectuelle mais l’état mûr de l’humanité dans tous ses travaux. C’est pourquoi la réforme de la société doit être elle-même positive, c’est-à-dire fondée sur la connaissance des lois sociales.
+Le *Cours* étudie les conceptions fondamentales qui servent de base aux autres connaissances. Les applications y interviennent dans la mesure où elles éclairent les principes dont elles procèdent. Comte rapproche prudemment ce projet de la philosophie première de Bacon, à dégager de l’ensemble des sciences. La priorité accordée à la théorie tient donc à la fonction de fondement recherchée.
 
 ### Q21 — Comte, *Cours de philosophie positive*, p. 152-154, de « La discussion précédente » à « division du travail intellectuel. »
 
 > [!INDICATION]
-> De quelle discussion antérieure s'agit-il, et à quel phénomène social la loi des trois états la conduit-elle appliquée ?
+> Quel écart entre ordre de l’enseignement et histoire des recherches faut-il accepter ?
 
 > [!INDICATION]
-> En quoi la division du travail intellectuel est-elle le propre de l'état positif, et quel risque (l'isolement des savants) la philosophie positive doit-elle conjurer ?
+> Examiner ce que l’astronomie emprunte à l’optique. Cette dépendance concerne-t-elle ses conceptions fondamentales ?
 
 #### Solution
 
-La discussion précédente sur la loi des trois états conduit à considérer la « division du travail intellectuel » : de même que l’industrie a divisé le travail manuel, l’esprit humain divise le travail de pensée entre les sciences, chacune spécialisée selon la nature de ses objets. Cette division est le propre de l’état positif, où chaque savant cultive une science avec ses méthodes propres.
+Après avoir distingué l’exposition d’une science et l’histoire de sa formation, Comte fixe une limite à la classification. Aucun ordre linéaire ne peut reproduire exactement une histoire faite d’emprunts réciproques. La faute décisive serait de placer une science avant celle dont dépendent ses conceptions caractéristiques.
 
-Mais, chez Comte, la division du travail intellectuel n’est pas une fin en soi : elle appelle en retour l’unité de la méthode et de la doctrine, assurée par la philosophie positive qui classe les sciences et maintient leur encyclopédie. Le passage articule ainsi les deux pôles de l’organisation positive du savoir : la spécialisation croissante et la synthèse philosophique qui la coordonne.
+L’astronomie doit ainsi précéder la physique, alors qu’une exposition complète de l’astronomie requiert l’optique, notamment pour comprendre l’observation instrumentale. Cette dépendance particulière n’inverse pas l’ordre des principes. Elle révèle ce que toute division du travail intellectuel introduit d’artificiel dans le partage des recherches.
 
 ### Q22 — Comte, *Cours de philosophie positive*, p. 68-70, de « Après avoir ainsi établi » à « de succession et de similitude. »
 
 > [!INDICATION]
-> Quelle loi vient d'être établie, et quelles deux lois fondamentales Comte pose-t-il ensuite pour rendre compte de la société ?
+> Repérer le passage de l’histoire de l’esprit à la définition de ce que cherche le savant.
 
 > [!INDICATION]
-> Associer « similitude » à la statique sociale (ordre, coexistence) et « succession » à la dynamique sociale (progrès, enchaînement) : pourquoi toute société suppose-t-elle les deux ?
+> Comparer la recherche d’une cause génératrice et l’analyse des circonstances de production d’un phénomène.
 
 #### Solution
 
-Après avoir établi la loi des trois états, qui est la loi dynamique de l’histoire, Comte établit les deux lois fondamentales de toute société : la loi de **similitude**, ou statique sociale, qui règle la coexistence et la coordination des éléments de la société (ordre) ; et la loi de **succession**, ou dynamique sociale, qui règle leur enchaînement dans le temps (progrès). Toute société suppose à la fois un ordre et un mouvement.
+Après avoir présenté la loi des trois états, Comte revient à l’objet de la première leçon. La philosophie positive suppose que tous les phénomènes sont soumis à des lois naturelles invariables. Il s’agit de les découvrir avec précision et d’en réduire autant que possible le nombre. Invoquer une cause ultime ne ferait que reporter la difficulté sur l’origine de cette cause.
 
-Ces deux lois fondent la distinction entre sociologie statique et sociologie dynamique. Elles prolongent la loi des trois états : le progrès (succession) n’a de sens que rapporté à un ordre (similitude) qui se conserve et se transforme. Le passage est capital : il fonde la science de la société sur deux séries de lois, comme la physique fonde la sienne sur les lois de l’équilibre et du mouvement.
+L’explication positive analyse donc les circonstances dans lesquelles les phénomènes se produisent. Elle dégage des enchaînements réguliers dans le temps et des ressemblances constantes entre des cas différents. Succession et similitude désignent ces deux sortes de rapports dans toutes les sciences. La gravitation va montrer ce qu’une telle explication peut unifier.
 
 > [!METHODE]
-> Pour toute société chez Comte, poser deux questions : quel est l'ordre (similitude) ? quel est le mouvement (succession) ? C'est le schéma statique/dynamique de la sociologie positive.
+> Vérifier le domaine des termes. Ici, Comte caractérise la connaissance de tout phénomène, y compris astronomique.
 
 ### Q23 — Comte, *Cours de philosophie positive*, p. 193-194, de « L’importance de notre loi » à « essentielles posées ci-dessus. »
 
 > [!INDICATION]
-> Quelle « loi » Comte rappelle-t-il au milieu de l'ouvrage, et de quelles conséquences dépend-elle ?
+> Quelle loi est qualifiée d’encyclopédique ? Distinguer les résultats transmis et la manière de les obtenir.
 
 > [!INDICATION]
-> Pourquoi ce rappel méthodologique est-il nécessaire : quel malentendu sur la démonstration Comte prévient-il ?
+> Que devient la méthode générale quand on change de classe de phénomènes ?
 
 #### Solution
 
-Comte rappelle l’importance de la loi des trois états parce que toutes les conséquences essentielles qu’il a posées — la classification des sciences, la théorie du progrès, la réforme de la société — en dépendent logiquement. Sans la loi, il n’y a pas de science de l’homme ; avec elle, l’histoire, la politique et la morale deviennent des connaissances positives.
+Dans la deuxième leçon, Comte passe de la valeur de la classification pour l’apprentissage des doctrines à sa valeur pour la formation de l’esprit. Connaître les résultats ne suffit pas pour savoir comment les établir. Or la méthode positive ne se laisse saisir qu’à travers ses usages.
 
-Le passage fonctionne comme un rappel méthodologique au cœur de l’ouvrage : chaque développement ultérieur présuppose la loi. Comte prévient ainsi le lecteur contre l’oubli de la démonstration initiale — la tendance à prendre ses conclusions pour des axiomes. C’est l’exigence de rigueur propre à la philosophie positive : tout repose sur la loi des trois états, constatée dans l’histoire.
+Le classement réunit les phénomènes homogènes et distingue ceux qui exigent des procédés différents. Dans un même domaine, la méthode reçoit une adaptation relativement uniforme. En passant à des phénomènes plus composés, elle se modifie à nouveau. L’ordre encyclopédique permet ainsi d’en parcourir toutes les variantes sans prendre pour règle universelle les procédés familiers à une seule science.
 
 ### Q24 — Comte, *Cours de philosophie positive*, p. 60-62, de « Ainsi, pressé entre la nécessité d’observer » à « Ainsi l’exige notre organisation. »
 
 > [!INDICATION]
-> Quelles deux nécessités « pressent » l'homme selon Comte (observer et prévoir), et pourquoi aucune des deux ne suffit seule ?
+> Quelle différence y a-t-il entre former une théorie réelle et disposer d’une théorie quelconque ?
 
 > [!INDICATION]
-> Que signifie l'excipit : en quoi notre « organisation » (cérébrale) exige-t-elle une philosophie qui joigne les deux ?
+> Comment le choix initial des questions les plus ambitieuses s’explique-t-il par l’absence d’expérience ?
 
 #### Solution
 
-L’homme est pressé entre la nécessité d’observer les faits et celle de les prévoir pour agir : notre organisation cérébrale, faite à la fois pour sentir et pour concevoir, exige que nous passions sans cesse de l’observation à la prévision. Ni le pur empirisme ni la pure spéculation ne satisfont cette double exigence ; il faut une philosophie qui joigne les deux.
+Pour former une théorie fondée, il faut observer. Pour poursuivre des observations et les relier, il faut déjà une théorie. Comte résout ce cercle en distinguant les exigences des deux opérations. Les conceptions théologiques se forment spontanément et procurent les premiers principes de liaison avant toute science positive.
 
-C’est « ainsi que l’exige notre organisation » : le cerveau humain est l’organe qui fait de l’expérience une science. Le passage fonde anthropologiquement la philosophie positive : elle n’est pas un luxe de savants, mais une fonction naturelle de l’esprit humain arrivé à maturité. Comte y prépare la définition de la science comme prévision fondée sur l’observation.
+Cette issue répond en outre aux ambitions de l’intelligence naissante, qui interroge d’abord l’essence des êtres, l’origine et la fin de toutes choses. Seule l’expérience lui enseignera les limites de ses forces. Selon Comte, la confiance excessive du début était elle-même nécessaire pour les exercer et les développer. C’est cette dépendance envers l’expérience que désigne ici notre organisation.
+
+> [!METHODE]
+> Relire la fin de la Q10 avant d’expliquer « Ainsi ». La mention des deux nécessités reprend une difficulté déjà posée. La solution doit expliquer comment des observations suivies ont pu commencer.
 
 ### Q25 — Comte, *Cours de philosophie positive*, p. 97-100, de « On croyait, il y a encore peu de temps » à « pourrait-elle avoir lieu ? »
 
 > [!INDICATION]
-> Quelle croyance révolue sur la société Comte évoque-t-il (la refaire d'un seul coup par une constitution) ?
+> Si la vision consistait à regarder une image intérieure, quel observateur faudrait-il encore supposer ?
 
 > [!INDICATION]
-> Pourquoi la question « pourrait-elle avoir lieu ? » est-elle rhétorique : la société est-elle malléable à volonté, ou un organisme ?
+> Comparer l’observation d’une passion et celle du raisonnement en train de se faire.
 
 #### Solution
 
-On croyait, il y a encore peu de temps, que la société pouvait être refaite d’un seul coup, par une constitution nouvelle ou une révolution totale : la société serait, pensait-on, malléable à volonté. Comte interroge cette croyance : une telle réorganisation d’ensemble « pourrait-elle avoir lieu ? » Autrement dit, peut-on changer d’un bloc les institutions et les esprits ?
+Pour contester la méthode d’observation intérieure, Comte part d’une difficulté de la physiologie de la vision. Si l’image rétinienne agissait comme un tableau à contempler, il faudrait un second œil pour la regarder. L’explication présupposerait la faculté même dont elle doit rendre compte. Qui, de même, observerait en nous la pensée à l’œuvre ?
 
-Sa réponse, esquissée dans le passage, est négative : la société est un organisme qui ne se refait pas par décret, mais qui se transforme selon ses lois propres. Il faut donc renoncer aux grandes refontes abstraites et étudier les lois réelles du changement social. Le passage fonde la prudence politique de Comte : réformer, oui, mais organiquement, en s’appuyant sur la marche historique.
+Comte concède une observation limitée des passions, dont il suppose les organes distincts de ceux de l’observation. Les plus intenses empêchent toutefois le recul requis. Dans le cas du raisonnement, l’obstacle est selon lui de principe. Le même organe devrait simultanément raisonner et regarder raisonner. La critique porte ainsi sur l’observation directe et simultanée de l’activité intellectuelle.
 
 ### Q26 — Comte, *Cours de philosophie positive*, p. 146-147, de « Le problème général de l’éducation » à « le font rejeter en général. »
 
 > [!INDICATION]
-> Quel problème général Comte pose-t-il (former les esprits à la méthode positive plutôt qu'aux spéculations) ?
+> Comparer le temps et les moyens de celui qui apprend à ceux de l’ensemble des inventeurs.
 
 > [!INDICATION]
-> Pourquoi le public « le rejette en général » : quels préjugés théologiques et métaphysiques s'y opposent ?
+> À quel ordre renvoie « le » dans l’excipit ? Quel cas limite justifie d’y revenir ?
 
 #### Solution
 
-Le problème général de l’éducation positive — comment former les esprits à la méthode des lois plutôt qu’aux spéculations — se heurte aux habitudes mentales : les esprits formés à la théologie ou à la métaphysique rejettent « en général » une éducation qui leur paraît froide, abstraite, privée de ces grandes entités auxquelles ils sont habitués.
+Comte oppose la brièveté d’une formation individuelle au travail cumulé de générations de chercheurs. Apprendre est certes plus rapide qu’inventer. Mais si l’élève devait refaire chaque étape franchie par ses prédécesseurs, il ne pourrait rejoindre l’état présent des sciences. L’ordre dogmatique, qui réorganise logiquement les résultats, doit donc prévaloir.
 
-Comte diagnostique ici un obstacle sociologique majeur : la réforme des esprits passe par l’éducation, mais l’éducation nouvelle est impopulaire tant que l’opinion n’a pas changé. Il y a là un cercle qu’il faudra rompre par l’enseignement public de la philosophie positive. Le passage annonce la partie du Cours consacrée à l’éducation et à l’organisation religieuse de l’humanité.
+Cette priorité souffre une restriction essentielle. Une découverte récente n’a pas toujours été intégrée à la synthèse de la discipline. Il faut alors suivre les travaux originaux, encore assez peu nombreux pour que la longueur du parcours cesse de faire obstacle. Toute exposition réelle combine donc les deux ordres dans des proportions qui dépendent de l’avancement de la science.
 
 ### Q27 — Comte, *Cours de philosophie positive*, p. 64-65, de « Nous sommes aujourd’hui tellement » à « pour la chimie. »
 
 > [!INDICATION]
-> Quel constat familier ouvre le passage (nous sommes « tellement » habitués aux théories positives) ?
+> À quoi la raison est-elle aujourd’hui assez mûre pour se consacrer ?
 
 > [!INDICATION]
-> Pourquoi la chimie est-elle l'exemple privilégié : de quelle science ésotérique (l'alchimie) est-elle devenue la science positive ?
+> Comparer ce qu’espéraient les premiers chercheurs et ce que leurs travaux ont rendu possible.
 
 #### Solution
 
-Nous sommes aujourd’hui tellement habitués aux théories positives que nous ne pouvons plus imaginer qu’on ait pensé autrement : ainsi la chimie, qui fut longtemps l’alchimie — c’est-à-dire une explication théologique puis métaphysique de la matière — est devenue une science de lois sans mystère. Personne ne songerait plus à expliquer une réaction par une volonté ou une nature cachée.
+Comte part de la difficulté à retrouver les motivations de l’esprit à ses débuts. Dans la plupart des domaines, la perspective de découvrir une loi ou d’éprouver une théorie suffit désormais à soutenir de longues recherches. Cette maturité est relative à une tâche. La projeter dans le passé rendrait incompréhensibles les efforts antérieurs à la science constituée.
 
-L’exemple de la chimie montre que le passage à l’état positif s’est fait dans les faits avant d’être pensé : la pratique scientifique a précédé la philosophie. Comte en conclut que la loi des trois états se vérifie dans chaque science prise à part, et que la chimie est le cas exemplaire d’une transformation complète, de l’ésotérisme à la loi. C’est pourquoi l’esprit positif nous paraît aujourd’hui naturel.
+Les espoirs de l’astrologie et de l’alchimie ont entretenu l’ardeur nécessaire à l’accumulation d’observations et d’expériences. Ces matériaux ont ensuite servi à des théories dont les buts étaient différents. Comte invoque Kepler pour l’astronomie et Berthollet pour la chimie. L’utilité historique d’une croyance se mesure ici à l’activité qu’elle a suscitée, indépendamment de sa vérité.
 
 ### Q28 — Comte, *Cours de philosophie positive*, p. 149-152, de « Le prétendu ordre historique » à « de notre travail principal. »
 
 > [!INDICATION]
-> Quel « ordre historique » des sciences Comte dénonce-t-il comme « prétendu », et pourquoi ne faut-il pas le confondre avec l'ordre logique ?
+> Que laisserait de côté une chronologie pourtant exacte des découvertes d’une seule science ?
 
 > [!INDICATION]
-> Quel est alors « notre travail principal » : classer les sciences selon quel critère (dépendance logique des objets, du plus simple au plus composé) ?
+> Dans quelle partie du *Cours* Comte replacera-t-il l’histoire effective des sciences ?
 
 #### Solution
 
-Le « prétendu ordre historique » des sciences est l’idée reçue selon laquelle les sciences seraient apparues dans un ordre chronologique fixe que l’on pourrait lire dans l’histoire : on enseignait par exemple que les mathématiques précèdent toujours la physique, etc. Comte dénonce cette vue : l’ordre d’apparition historique des sciences ne coïncide pas avec leur ordre logique.
+Même une chronologie rigoureuse des travaux d’une discipline la traiterait comme si elle s’était développée seule. Elle laisserait échapper les emprunts aux autres sciences et les conditions du développement collectif. Le mot « prétendu » fait ressortir le paradoxe d’une exposition qui s’annonce historique et fausse l’histoire par son découpage.
 
-Notre travail principal est de classer les sciences selon leur ordre rationnel, c’est-à-dire selon la dépendance logique de leurs objets, du plus général et du plus simple au plus composé et au plus concret. C’est le fondement de l’encyclopédie positive : mathématique, astronomie, physique, chimie, biologie, sociologie. Le passage fonde la classification comtienne des sciences contre l’ordre purement historique.
+Comte tient pourtant la connaissance de cette histoire pour indispensable. Elle suppose qu’on maîtrise déjà les doctrines dont il faut comprendre la formation. Il lui réserve donc une place dans l’étude du développement social de l’humanité, à la fin du *Cours*. Les remarques historiques faites chemin faisant resteront distinctes de l’exposition systématique de chaque science.
 
 > [!PIEGE]
-> Ne pas confondre ordre historique (chronologie des découvertes) et ordre logique/encyclopédique (dépendance des objets) : c'est l'erreur classique sur la classification des sciences chez Comte.
+> Ne pas conclure du rejet d’un ordre d’enseignement au rejet de l’histoire. Comte lui assigne un objet et une place propres.
 
 ### Q29 — Comte, *Cours de philosophie positive*, p. 114-115, de « En assignant pour but » à « laps de temps considérable. »
 
 > [!INDICATION]
-> Quel but Comte assigne-t-il à chaque science (systématiser ses lois, prévoir ses phénomènes) ?
+> Comparer les deux sens de l’unité, celle du corps de doctrine et celle du principe explicatif.
 
 > [!INDICATION]
-> Pourquoi ce but est-il « régulateur » : atteindra-t-on jamais la systématisation complète en un « laps de temps considérable » ?
+> Distinguer la conviction personnelle de Comte et le jugement minimal qu’il demande au lecteur d’admettre.
 
 #### Solution
 
-En assignant pour but à chaque science la systématisation complète de ses lois et la prévision de ses phénomènes, Comte assigne à la connaissance une tâche infinie : aucune science n’atteint son terme en un « laps de temps considérable », car les faits nouveaux étendent sans cesse le domaine du savoir. Le but est donc régulateur : il oriente la recherche sans jamais l’achever.
+À la fin de la première leçon, Comte prévient un malentendu. Il veut rendre homogène l’ensemble des connaissances en les soumettant au même esprit de recherche. On peut coordonner des théories positives tout en reconnaissant plusieurs lois irréductibles. Le projet du *Cours* n’exige donc aucune explication universelle par un principe unique.
 
-Cette idée fonde la conception comtienne du progrès scientifique : la science est indéfiniment perfectible, et c’est pourquoi la loi des trois états décrit une marche indéfinie, non un terme. Le savant travaille pour les générations futures autant que pour la sienne. Le passage prépare l’idée que la sociologie positive, science la plus jeune et la plus composée, exigera encore plus de temps pour s’accomplir.
+Comte estime même que la complexité de l’univers excède nos moyens et doute des avantages d’une réduction totale. Il distingue pourtant cette conviction d’un constat plus modeste, suffisant pour régler la recherche présente. Vu la distance qui nous sépare d’un tel résultat, toute tentative en ce sens serait prématurée pour longtemps.
 
 ### Q30 — Comte, *Cours de philosophie positive*, p. 89, de « Dans l’état primitif de nos connaissances » à la fin de l’alinéa
 
 > [!INDICATION]
-> Quels traits de l'état primitif des connaissances Comte décrit-il (explication par des volontés supérieures, absence de lois) ?
+> Combien de domaines un même esprit pouvait-il alors cultiver ?
 
 > [!INDICATION]
-> Pourquoi ce point de départ est-il « obligé » : tous les peuples y ont-ils commencé ?
+> À partir de quel seuil une recherche peut-elle devenir l’occupation durable d’un spécialiste ?
 
 #### Solution
 
-Dans l’état primitif de nos connaissances, l’homme explique tout par des volontés supérieures : c’est l’état théologique au sens plein, où chaque phénomène est rapporté à un dieu ou à un démon. Il n’y a pas encore de loi, parce qu’il n’y a pas encore de science : la volonté des agents surnaturels tient lieu d’explication.
+Dans la première leçon, Comte répond à la crainte qu’un cours d’ensemble n’impose à chacun la maîtrise de toutes les spécialités. Au commencement, la faible étendue des connaissances permettait et même imposait aux mêmes esprits de cultiver ensemble les différentes sciences. L’état primitif désigne ici un mode d’organisation du travail.
 
-Comte décrit cet état comme le point de départ obligé de l’esprit humain : tous les peuples y ont commencé, et aucun n’y est demeuré. L’intérêt du passage est de montrer que l’état primitif n’est pas une absurdité à mépriser, mais une étape que la marche de l’esprit rend intelligible. C’est la thèse génétique qui parcourt tout le Cours : comprendre le commencement pour comprendre la suite.
+La croissance des savoirs transforme cette organisation. Une branche se détache lorsqu’elle suffit à occuper durablement certains esprits. La spécialisation devient à son tour un moyen de progrès. Retrouver une vue d’ensemble devra donc se faire dans les conditions nouvelles créées par cette division.
 
 ### Q31 — Comte, *Cours de philosophie positive*, p. 70-72, de « Ainsi, pour en citer l’exemple » à la fin de l’alinéa
 
 > [!INDICATION]
-> Quelle science Comte prend-il « pour exemple » de la loi des trois états appliquée à une science particulière ?
+> Relever les deux rapprochements opérés par la loi de Newton.
 
 > [!INDICATION]
-> Du fétichisme astral à quelle loi la science des astres est-elle passée, et pourquoi cet exemple fonde-t-il par induction la généralité de la loi ?
+> Pourquoi définir l’attraction et la pesanteur l’une par l’autre change-t-il de valeur selon le sens donné à expliquer ?
 
 #### Solution
 
-Pour en citer l’exemple, Comte prend l’astronomie : d’abord astrologie, c’est-à-dire interprétation théologique des astres (les dieux lisibles dans le ciel), elle est devenue, avec les lois du mouvement des astres, la première des sciences positives. Nulle part la succession des trois états n’est plus nette : du dieu Mars à la loi de gravitation.
+Comte illustre l’explication positive par la gravitation newtonienne. La force d’attraction entre deux masses ponctuelles est proportionnelle à leur produit et inversement proportionnelle au carré de leur distance. Une même relation rassemble ainsi la diversité des phénomènes astronomiques. Elle étend aussi aux corps célestes un fait familier, la pesanteur terrestre.
 
-L’exemple sert de preuve par cas : si l’astronomie, science la plus ancienne, a suivi la loi, tout porte à croire que les autres sciences la suivront. Comte fonde ainsi par induction la généralité de la loi des trois états. Le passage montre aussi que l’ordre logique des sciences (l’astronomie première) ne coïncide pas avec leur ordre historique d’émancipation.
+Reste à savoir ce qu’est cette attraction en elle-même. Répondre qu’elle est une pesanteur universelle, puis définir la pesanteur comme attraction terrestre, serait circulaire si l’on cherchait une cause intime. Mais reconnaître une même loi dans deux ordres de faits longtemps séparés constitue précisément un gain d’intelligibilité pour la science positive.
 
 ### Q32 — Comte, *Cours de philosophie positive*, p. 185-186, de « Je ne dois point passer » à la fin de l’alinéa
 
 > [!INDICATION]
-> Que refuse de passer sous silence Comte, et pourquoi cette précaution est-elle méthodologique ?
+> Distinguer le degré de détail d’un énoncé des raisons de le tenir pour vrai.
 
 > [!INDICATION]
-> En quoi la philosophie positive fonde-t-elle sa solidité sur la totalité de l'enquête (pas d'omission commode) ?
+> Que permettent de tester les exemples du triangle et de la mortalité humaine ?
 
 #### Solution
 
-Comte déclare qu’il ne doit point passer sous silence tel point de la discussion — selon le contexte de la leçon, un fait ou une objection qui pourrait affaiblir sa démonstration. Cette précaution est méthodologique : le philosophe positif ne craint pas les difficultés, il les affronte, parce que la vérité des lois se soutient par l’examen complet des faits.
+Comte met en garde contre une inférence qui découragerait l’étude des phénomènes complexes. Une proposition peut déterminer très exactement une quantité et être fausse. En géométrie euclidienne, attribuer trois angles droits à la somme des angles d’un triangle donne une valeur précise, mais erronée. Inversement, tenir pour certain que tout homme mourra laisse la date de sa mort indéterminée.
 
-Le passage illustre l’honnêteté intellectuelle revendiquée par Comte : pas de réfutation de mauvaise foi, pas d’omission commode. La philosophie positive fonde sa solidité sur la totalité de l’enquête. On y reconnaît la règle du savant : ne rien passer qui puisse être objecté, et soumettre toute thèse au contrôle des faits.
+Les sciences ne peuvent donc prétendre au même degré de détail. Chacune peut néanmoins, selon Comte, atteindre la certitude si elle borne ses affirmations à ce que les faits établis autorisent. Exiger davantage de précision que le phénomène n’en permet risquerait justement de transformer une connaissance assurée en conjecture.
+
+> [!PIEGE]
+> Trois angles droits font 270 degrés. En géométrie euclidienne, les angles d’un triangle totalisent 180 degrés. L’erreur volontaire de Comte permet de tester si la précision suffit à garantir la vérité.
 
 #### Compléments de cours — Comte, *Cours de philosophie positive*
 
-**La loi des trois états.** Toute connaissance passe par l'état théologique (explication par des volontés : fétichisme, polythéisme, monothéisme), l'état métaphysique (explication par des entités abstraites : nature, cause, substance) et l'état positif (explication par des lois constantes). La loi se vérifie science par science (astronomie, physique, chimie, biologie, sociologie) et société par société ; elle est à la fois constatée dans l'histoire et fondement de la sociologie positive.
+**La loi des trois états.** En Q1 et Q7, distinguer le point de départ théologique, la transition métaphysique et la méthode positive. En Q15 et Q16, le décalage entre les disciplines explique pourquoi plusieurs méthodes peuvent coexister à une époque donnée.
 
-**Statique et dynamique sociales.** À la loi des trois états (dynamique) s'ajoutent la loi de similitude (statique : ordre, coexistence des éléments de la société) et la loi de succession (progrès). Toute société suppose un ordre qui se conserve et un mouvement qui le transforme.
+**Succession et similitude.** Ces relations expriment des régularités dans tous les domaines. La distinction entre statique et dynamique sociales concerne spécifiquement les conditions de l’ordre social et les lois de son développement.
 
-**La classification des sciences.** Ordre logique, non historique : mathématiques, astronomie, physique, chimie, biologie (physiologie), sociologie — du plus général, abstrait et simple au plus composé et concret. Chaque science s'appuie sur la précédente et prépare la suivante.
+**La classification des sciences.** La Q2 distingue cinq sciences, de l’astronomie à la physique sociale. À la fin de la deuxième leçon, Comte place la mathématique à leur tête comme science fondamentale et instrument commun. L’ordre des dépendances rejoint à grands traits l’histoire du développement scientifique, malgré les emprunts entre disciplines (Q21).
 
-**Observation et théorie.** Outre l'observation directe existe une observation indirecte, guidée par la théorie : des phénomènes resteraient inaperçus sans elle. Science = observation + prévision par des lois. La réfutation d'une doctrine métaphysique vient du progrès positif, non de la polémique.
+**Observation et théorie.** L’observation vérifie une théorie positive, mais une première théorie doit déjà rendre l’observation possible (Q10 et Q24). Distinguer cette difficulté de celle de l’observation intérieure (Q25).
 
-**Politique positive.** La société est un organisme : on ne la refait pas par décret (contre les « prétendus réformateurs »), on la réforme organiquement, selon la marche historique. L'éducation positive et l'organisation religieuse de l'humanité achèvent le Cours.
+**Politique positive.** La réorganisation sociale suppose pour Comte un accord sur des principes communs (Q9). L’enseignement préalable des sciences doit former ceux qui veulent étudier positivement la société (Q4).
 
 ## Partie II — Explication d’un texte philosophique : Platon, *Phédon* (GF) (Q33–Q60)
 
-**Rappel de cours — le *Phédon* de Platon.** Socrate, condamné à mort, discute au seuil de l'exécution avec ses disciples de l'immortalité de l'âme. Les preuves se succèdent : l'argument des **contraires** (cycle de la vie et de la mort, Q37) ; l'argument de la **réminiscence** (apprendre, c'est se ressouvenir des Formes vues avant l'incarnation, Q35, Q48, Q51) ; l'argument de l'**affinité** de l'âme au divin, au simple, à l'invisible (Q36, Q49, Q56, Q57) ; la réfutation de l'objection de l'**harmonie** (Simmias : l'âme serait un accord du corps, Q34, Q38, Q54). Le dialogue s'ouvre sur la philosophie comme « exercice de mort » (Q40, Q45, Q52) et se conclut sur le **mythe final** des destins de l'âme (Q60). Notions-clés : âme/corps, sensible/intelligible, Forme (Idée), participation, réminiscence, catharsis (purification).
+**Rappel de cours — le *Phédon* de Platon.** Phédon raconte à Échécrate le dernier entretien de Socrate. Pour suivre l’ordre du dialogue, rapprocher la défense de Socrate (Q53, Q45, Q47, Q33, Q41, Q55), le cycle des contraires (Q59, Q39), la réminiscence (Q37, Q35, Q48, Q43, Q49, Q51) et l’argument d’affinité avec ses conséquences (Q40, Q56, Q57). Après la mise en garde contre la misologie (Q52, Q46), Socrate répond à Simmias (Q34, Q44), puis à Cébès (Q38, Q54, Q42, Q50, Q58, Q36). La Q60 ouvre sur le mythe final.
 
 ### Q33 — Platon, *Phédon* (GF), p. 218-219, de « Mais une purification… » à « …et seraient avec lui ? »
 
 > [!INDICATION]
-> Quelle distinction Socrate trace-t-il entre ceux qui pratiquent une vraie purification et ceux qui ne font que le dire ?
+> Comparer le travail de déliaison pendant la vie et l’état que Socrate appelle la mort.
 
 > [!INDICATION]
-> Que signifie la question de l'excipit : quels rapport les dieux entretiendraient-ils avec l'âme purifiée ?
+> Qui espère retrouver un être aimé dans l’Hadès ? Quel désir du philosophe cette analogie éclaire-t-elle ?
 
 #### Solution
 
-Socrate distingue ceux qui pratiquent une véritable purification de l’âme — se détacher des soins du corps, des richesses et des honneurs — de ceux qui ne font que prononcer le mot. La purification (catharsis) est le travail du philosophe : séparer l’âme du corps pour la tourner vers les réalités intelligibles. D’où la question : ceux qui sont ainsi purifiés, les dieux « seraient avec lui », c’est-à-dire cohabiteraient avec eux, car l’âme purifiée participe du divin.
+Socrate reprend avec Simmias la notion religieuse de purification et en précise le sens philosophique. L’âme s’habitue à se recueillir en elle-même, à se dégager autant que possible des sollicitations corporelles. La déliaison est un exercice progressif. La mort accomplirait la séparation que cet exercice anticipe.
 
-Le passage oppose deux vies : celle du corps, qui attache l’âme aux sensibles, et celle de la pensée, qui la libère. Socrate montre que la vraie richesse du philosophe est intérieure. La portée est existentielle : philosopher, c’est dès cette vie habiter le monde des Formes. Le « avec lui » désigne la communion avec le divin, but de l’âme purifiée.
+S’irriter du terme auquel on s’est préparé toute sa vie serait donc incohérent. Socrate rend l’argument sensible par une comparaison. Des hommes espèrent retrouver dans l’Hadès l’être aimé qu’ils ont perdu et être avec lui. Le philosophe aime, lui, la pensée et espère y accéder sans entrave. La comparaison éclaire son espérance sans établir encore la survie de l’âme.
 
 ### Q34 — Platon, *Phédon* (GF), p. 264-265, de « Pourtant, dit Socrate… » à « …l’âme est une harmonie. »
 
 > [!INDICATION]
-> Qui formule l'objection, et quelle analogie fait-il entre l'âme et la lyre ?
+> Que vient d’accorder Simmias quant à l’existence de l’âme avant le corps ?
 
 > [!INDICATION]
-> Pourquoi cette thèse de l'« harmonie » menace-t-elle l'immortalité de l'âme (que se passe-t-il quand la lyre est brisée) ?
+> Dans quel ordre apparaissent la lyre, les cordes, leurs sons et leur accord ?
 
 #### Solution
 
-Simmias objecte que l’âme pourrait être à l’égard du corps ce qu’une harmonie est à l’égard d’une lyre : un accord, une tension des parties du corps. « Pourtant, dit Socrate », si l’âme est une harmonie, elle périt quand le corps se disloque, comme l’accord périt quand la lyre est brisée. L’âme ne serait donc pas immortelle.
+Simmias avait comparé l’âme à l’accord d’une lyre. Socrate retourne maintenant l’analogie contre lui. Une harmonie suppose les éléments dont elle est composée. Les cordes et leurs sons peuvent exister avant l’accord, qui vient en dernier et disparaît le premier. Si l’âme résultait des tensions du corps, elle ne pourrait donc lui préexister.
 
-Cette objection est redoutable parce qu’elle retourne l’analogie même que Socrate utilisait : le composite périt, le simple dure. Simmias retourne l’argument contre l’immortalité en faisant de l’âme un composé (l’harmonie) et non une unité simple. Le passage marque un tournant du dialogue : Socrate devra montrer que l’âme n’est pas un effet du corps, mais ce qui le gouverne.
+Or Simmias maintient que l’apprentissage est réminiscence et que l’âme existait avant son incarnation. Socrate fait entendre l’ironie de la situation. Le discours sur l’harmonie est en désaccord avec un autre discours auquel Simmias adhère. Il lui faut choisir entre deux engagements incompatibles.
 
 ### Q35 — Platon, *Phédon* (GF), p. 231-232, de « Quand c’est à partir d’objets… » à « …nécessairement une réminiscence. »
 
 > [!INDICATION]
-> Que se passe-t-il quand l'âme saisit quelque chose « à partir d'objets sensibles » (deux cailloux égaux, deux beaux corps) ?
+> Que faut-il examiner de plus lorsqu’une chose en rappelle une autre qui lui ressemble ?
 
 > [!INDICATION]
-> Pourquoi cette perception est-elle « nécessairement une réminiscence », et que prouve-t-elle sur l'âme (préexistence, survie) ?
+> Des morceaux de bois peuvent-ils paraître inégaux ? Poser la même question à propos de l’Égal lui-même.
 
 #### Solution
 
-Quand c’est à partir d’objets sensibles que l’âme saisit quelque chose — le beau, le juste, l’égal en soi —, elle est nécessairement ramenée à ce qu’elle a contemplé avant son incarnation : la réminiscence. Voir deux cailloux égaux, c’est se ressouvenir de l’Égal en soi, que nulle perception n’atteint parfaitement.
+Quand le souvenir part d’une ressemblance, on peut comparer ce que l’on voit à ce dont on se souvient. Socrate propose l’exemple de morceaux de bois ou de pierres que nous jugeons égaux. Les mêmes objets peuvent aussi paraître inégaux, tandis que l’Égal en soi ne se montre jamais comme son contraire. La pensée de l’Égal a donc un autre objet que la perception de ces choses.
 
-L’argument de la réminiscence fonde l’immortalité de l’âme : si l’âme apprend en se ressouvenant, c’est qu’elle a connu avant de naître ; elle préexiste donc au corps et lui survivra. Le passage fonde aussi la théorie des Formes : les sensibles ne valent que par leur participation aux intelligibles. Apprendre, c’est se ressouvenir de ce que l’âme sait toujours.
+Ce sont pourtant les égalités sensibles qui nous le font concevoir. Qu’il y ait ressemblance ou dissemblance, reconnaître une chose et, grâce à elle, penser à une autre déjà connue répond au critère de la réminiscence. Il reste à déterminer quand nous avons dû acquérir cette connaissance.
 
 ### Q36 — Platon, *Phédon* (GF), p. 290-291, de « Si c’est au tour de l’immortel… » à « …cela ne périt jamais. »
 
 > [!INDICATION]
-> Quelle conséquence logique Socrate tire-t-il de la définition de l'immortel (ne peut périr sans contradiction) ?
+> Comparer ce qui arrive au feu devant le froid et à l’âme devant la mort.
 
 > [!INDICATION]
-> En quoi l'âme participe-t-elle du divin, du simple, de l'invisible — et pourquoi la mort ne la touche-t-elle pas ?
+> Quel accord supplémentaire Socrate sollicite-t-il en évoquant le dieu et la Forme de la Vie ?
 
 #### Solution
 
-Si c’est au tour de l’immortel de périr, « cela ne périt jamais » : l’immortel, par définition, est ce qui ne peut cesser d’être, car périr supposerait en lui une corruption, et l’immortel est incorruptible. Socrate applique ce principe à l’âme : l’âme participe du divin, du vivant, de l’invisible, de l’immortel ; elle ne peut donc mourir.
+Le dernier raisonnement a posé que l’âme apporte toujours la vie et ne peut recevoir son contraire. Une difficulté subsiste. Le feu ne devient pas froid, mais il peut s’éteindre. De même, exclure la possibilité d’une âme morte ne suffit pas encore à exclure la disparition de l’âme.
 
-C’est l’argument de l’affinité : ce qui est simple, invisible, divin en l’âme ne se dissout pas comme le composé, le visible, le corporel. La mort ne touche que le corps ; l’âme, qui n’a reçu aucun mal du corps, en sort intacte. Le passage est l’un des sommets de la démonstration platonicienne de l’immortalité.
+Il faut donc examiner si l’immortel est aussi indestructible. Cébès estime que, si même ce qui vit toujours pouvait périr, rien n’échapperait à la destruction. Socrate s’appuie sur l’accord que suscitent le dieu et la Vie elle-même pour étendre cette permanence à tout immortel. C’est sous cette condition que l’âme, à l’approche de la mort, se retire intacte.
+
+> [!PIEGE]
+> Distinguer deux possibilités pour ce qui ne peut recevoir son contraire (Q58). Si la disparition reste possible, le seul fait que l’âme ne puisse être morte ne garantit pas sa survie.
 
 ### Q37 — Platon, *Phédon* (GF), p. 229-230, de « Ce dont j’ai instamment besoin… » à « …milliers d’exemples analogues. »
 
 > [!INDICATION]
-> De quels exemples Socrate a-t-il « instamment besoin » pour asseoir sa démonstration, et lesquels cite-t-on d'ordinaire (jour/nuit, vie/mort, chaud/froid) ?
+> Quel effet Simmias demande-t-il à l’entretien même de produire sur lui ?
 
 > [!INDICATION]
-> Comment ces contraires fondent-ils l'argument du cycle, et pourquoi la mort n'y anéantit-elle pas l'âme ?
+> Dans l’exemple de la lyre, distinguer ce que l’amant reconnaît de ce qui lui revient à l’esprit.
 
 #### Solution
 
-Socrate déclare à ses interlocuteurs que ce dont il a instamment besoin, c’est qu’on lui fournisse « des milliers d’exemples analogues » : jour et nuit, sommeil et veille, vie et mort, chaud et froid — autant de contraires qui naissent l’un de l’autre. Ces exemples fondent l’argument du cycle : tout ce qui périt vient de son contraire et y retourne, en sorte que la mort vient de la vie et la vie de la mort.
+Simmias souhaite qu’on lui rappelle comment apprendre peut être se ressouvenir. Sa demande met déjà en scène le phénomène à expliquer. Socrate commence par en dégager une condition nécessaire. On ne peut se ressouvenir que de ce que l’on a su auparavant.
 
-Par là, l’âme qui quitte le corps au moment de la mort ne s’anéantit pas : elle passe dans l’autre monde, d’où elle reviendra. La demande d’exemples montre la méthode socratique : fonder la thèse de l’immortalité non sur une intuition, mais sur l’observation universelle des contraires. La vie et la mort forment un cycle éternel.
+Il distingue ensuite la reconnaissance de ce qu’on perçoit et le retour à l’esprit d’un autre objet de connaissance. L’amant reconnaît la lyre et pense à la personne qui s’en sert. De même, voir Simmias rappelle Cébès. La multiplicité de tels exemples établit un mécanisme familier dont Socrate va examiner la portée pour la connaissance de l’Égal.
+
+> [!METHODE]
+> La lyre n’a pas la même fonction dans tout le dialogue. Ici, elle rappelle une personne absente. En Q34, l’instrument et son accord servent à éprouver une thèse sur la dépendance de l’âme à l’égard du corps.
 
 ### Q38 — Platon, *Phédon* (GF), p. 270-271, de « Baisse le ton… » à « …supprimer quelque chose. »
 
 > [!INDICATION]
-> Pourquoi Socrate dit-il à Simmias de « baisser le ton » : quelle absurdité l'objection de l'harmonie ferait-elle encourir à l'âme ?
+> À qui Socrate répond-il après la discussion de l’harmonie ? Quel excès de confiance veut-il prévenir ?
 
 > [!INDICATION]
-> Que pourrait-on « supprimer » dans une harmonie selon l'état du corps, et pourquoi l'âme ne peut-elle être un tel accident ?
+> Distinguer la durée déjà écoulée de la garantie exigée pour l’avenir. Que peut-on ajouter ou retrancher à une objection ?
 
 #### Solution
 
-Socrate invite Simmias à « baisser le ton » parce que l’objection de l’harmonie, prise au sérieux, aboutirait à des absurdités : si l’âme est une harmonie du corps, elle devrait pouvoir être plus ou moins « supprimée », altérée ou détruite selon l’état du corps — ce qui contredit l’unité et la permanence de l’âme. Une harmonie est un accident du composé ; l’âme est ce qui gouverne le composé.
+Après la réponse à Simmias, Cébès laisse entendre que sa propre objection pourrait être aussi facilement écartée. Socrate tempère cet enthousiasme et reprend lui-même la difficulté dans toute sa force. La confiance du philosophe ne serait raisonnable que si l’âme était à l’abri de toute destruction.
 
-La réfutation vise le statut de l’âme : elle n’est pas un effet passager de l’organisation corporelle, mais une réalité qui commande. Si l’âme disparaissait avec le corps, la vertu et le vice n’auraient aucun sens. Le passage montre que l’harmonie ne peut rendre compte de la direction que l’âme exerce sur le corps.
+Accordons qu’elle soit antérieure au corps, presque divine et très résistante. L’incarnation pourrait néanmoins l’user comme une maladie, jusqu’à une dernière mort. Même une multitude de vies passées laisserait donc incertain le destin de chacun. En demandant à Cébès de compléter ou de corriger cette reformulation, Socrate s’assure que la suite répondra à l’objection véritable.
 
 ### Q39 — Platon, *Phédon* (GF), p. 228-229, de « Si d’une part… » à « …qu’il en est bien ainsi. »
 
 > [!INDICATION]
-> Quelle alternative Socrate pose-t-il sur le sort de l'âme après la mort (immortelle ou périssable) ?
+> Quel serait le terme de tous les changements si tout vivant mourait et qu’aucun vivant ne provenait des morts ?
 
 > [!INDICATION]
-> Pourquoi conclut-il dans les deux cas qu'« il en est bien ainsi » : que vaut la vie philosophique quelle que soit l'issue ?
+> Distinguer le raisonnement de Socrate du rappel proposé par Cébès. Quel rôle joue l’interrogation sur des figures ?
 
 #### Solution
 
-Socrate pose l’alternative : si d’une part l’âme est immortelle, elle subsiste après la mort et reçoit alors son dû ; si d’autre part elle périt avec le corps, du moins le philosophe n’a rien à craindre. Dans les deux cas, « il en est bien ainsi » : la vie droite reste la meilleure, car ou bien l’âme survit et est heureuse, ou bien elle s’éteint sans souffrance.
+Au terme de l’argument des contraires, Socrate pousse à sa limite l’hypothèse d’un passage à sens unique. Si tout vivant meurt sans que les morts reviennent à la vie, tout finira dans la mort. Le mouvement inverse doit compenser le premier. Socrate y voit une raison d’admettre que les âmes des morts existent encore.
 
-C’est le calcul du philosophe, que Socrate énonce sans ironie : philosopher vaut dans tous les cas. Le passage prépare l’idée que la mort n’est pas à craindre pour qui a vécu selon la pensée. Il montre aussi la structure dialectique du dialogue : Socrate examine chaque hypothèse jusqu’au bout, sans exclure d’avance.
+Cébès rapproche ce résultat d’une thèse familière de Socrate. Si apprendre revient à retrouver un savoir acquis avant notre naissance, l’âme a dû exister avant de prendre forme humaine. À Simmias, qui demande qu’on lui rappelle l’argument, il propose le cas d’un homme qui, bien interrogé sur une figure, trouve lui-même les réponses. Cette seconde voie porte directement sur l’existence antérieure de l’âme.
 
 ### Q40 — Platon, *Phédon* (GF), p. 244, de « Réfléchis à ceci, dit Socrate… » à « …s’exercer à la mort. »
 
 > [!INDICATION]
-> Qu'est-ce que la mort selon Socrate (séparation de quoi et de quoi), et que doit faire le philosophe sa vie durant ?
+> Replacer la question dans la comparaison du visible et de l’invisible. Que devient le corps lui-même après la mort ?
 
 > [!INDICATION]
 > Pourquoi « s’exercer à la mort » : quelle activité prépare chaque jour à cette séparation ?
 
 #### Solution
 
-« Réfléchis à ceci, dit Socrate » : la mort est la séparation de l’âme et du corps, et le philosophe est celui qui, durant sa vie, s’exerce à cette séparation en détachant l’âme des préoccupations corporelles. « S’exercer à la mort », c’est méditer, contempler les Formes, ne plus vivre que par la pensée.
+Au terme de l’argument d’affinité, Socrate revient sur une crainte de ses interlocuteurs. Même le corps visible, pourtant voué à la dissolution, peut subsister longtemps. On aurait donc d’autant moins de raisons de supposer que l’âme, invisible et apparentée à ce qui demeure identique, se disperse aussitôt séparée du corps.
 
-Cette thèse célèbre fonde le sens de la philosophie : apprendre à mourir, c’est apprendre à vivre selon l’âme. Le philosophe ne craint pas la mort parce qu’il y est préparé chaque jour ; le non-philosophe la craint parce qu’il y attache toute son existence. Le passage donne son titre à toute la tradition philosophique de la « méditation de la mort ».
+Socrate précise alors le cas d’une âme qui se sépare pure, sans entraîner avec elle ce qui l’attachait au corps. Elle a pris l’habitude de se recueillir en elle-même plutôt que de dépendre des sollicitations sensibles. C’est en ce sens que philosopher revient à « s’exercer à la mort ». L’exercice antérieur explique dans quel état l’âme aborde la séparation.
 
 ### Q41 — Platon, *Phédon* (GF), p. 221-222, de « Mon cher Simmias… » à « …la demeure des dieux. »
 
 > [!INDICATION]
-> À qui Socrate s'adresse-t-il, et quelle destinée promet-il à ceux qui ont vécu dans la philosophie pure ?
+> Par quel calcul peut-on sembler courageux tout en obéissant à la peur ?
 
 > [!INDICATION]
-> Que désigne « la demeure des dieux » : où le philosophe habite-t-il déjà dès cette vie ?
+> Dans l’image de la monnaie, que faut-il pour que l’échange ait une valeur ? Comment passe-t-on de l’échange à la purification ?
 
 #### Solution
 
-« Mon cher Simmias », dit Socrate : ceux qui ont vécu dans la philosophie pure iront après la mort « à la demeure des dieux », c’est-à-dire dans le séjour des réalités intelligibles où réside le divin. La vraie vie du philosophe est déjà une vie avec les dieux ; la mort ne fait que la consacrer.
+On peut affronter un danger par crainte d’un mal plus grand ou renoncer à un plaisir pour en obtenir un autre. Socrate demande à Simmias si de tels échanges suffisent à produire courage et tempérance. Même avantageux, ils laissent l’agent sous la dépendance des passions dont il paraît maître.
 
-Le passage oppose deux demeures : celle des hommes, faite de génération et de corruption, et celle des dieux, faite d’être et de vérité. Le philosophe habite dès ici-bas la seconde par la pensée. La portée est religieuse au sens platonicien : la récompense de la vie philosophique est la communion avec le divin, non un plaisir corporel.
+La pensée est la seule monnaie qui donne leur juste valeur à ces conduites. Avec elle, courage, justice et tempérance peuvent relever d’une purification. Socrate relit alors le langage des initiations. L’image de la vie auprès des dieux pour l’initié purifié donne une portée religieuse à la transformation de soi qu’exige la vertu.
 
 ### Q42 — Platon, *Phédon* (GF), p. 276-277, de « Certes, si l’on venait… » à « …que je te les expose ? »
 
 > [!INDICATION]
-> Quels arguments Socrate propose-t-il d'exposer (ceux qui portent sur les Formes et la participation de l'âme à la Vie) ?
+> Les mêmes os et les mêmes muscles auraient-ils permis à Socrate de quitter Athènes ?
 
 > [!INDICATION]
-> Pourquoi hésite-t-il : qu'est-ce que la « seconde navigation » et pourquoi exige-t-elle du temps ?
+> Comparer l’explication de sa présence en prison et les explications physiques de la stabilité de la Terre.
 
 #### Solution
 
-« Certes, si l’on venait » m’interroger, dit Socrate, « que je te les expose ? » : il propose d’exposer les derniers arguments pour l’immortalité de l’âme, ceux qui portent sur les Formes et leurs contraires — le Beau, le Grand, le Sain, et la participation de l’âme à la Vie. Socrate hésite parce que ces arguments demandent la théorie des Formes, la « seconde navigation », et qu’il craint de manquer de temps.
+Après sa déception à la lecture d’Anaxagore, Socrate concède à Cébès que sans son corps il ne pourrait exécuter sa décision. Mais les mêmes muscles lui auraient permis de fuir. Pour expliquer pourquoi il est resté en prison, il faut faire intervenir son jugement sur ce qu’il était le plus juste de faire. La condition indispensable à l’action laisse donc sa raison indéterminée.
 
-Le passage marque la méthode platonicienne : après les preuves par les contraires et la réminiscence, vient la preuve par les Formes, causes véritables des choses. L’exposé en reste esquissé, mais la direction est claire : l’âme, participant de la Vie même, ne peut mourir. La mort reste l’affaire du corps.
+Socrate retrouve cette confusion dans les théories qui font tenir la Terre en place par l’air ou un tourbillon. Elles ne disent pas en quoi cette disposition serait la meilleure. Faute d’avoir découvert cette causalité du bien, Socrate propose de raconter une seconde navigation, c’est-à-dire le détour qu’il a tenté pour poursuivre la recherche.
 
 ### Q43 — Platon, *Phédon* (GF), p. 233-234, de « Avant d’avoir commencé… » à « …quand nous répondons. »
 
 > [!INDICATION]
-> Quelle règle Socrate énonce-t-il « avant d’avoir commencé » : que faut-il examiner avant de répondre ?
+> À partir de quand usons-nous de nos sens ? Que devons-nous déjà connaître pour juger de l’insuffisance d’une égalité perçue ?
 
 > [!INDICATION]
-> En quoi consiste la méthode des hypothèses (poser un principe, en tirer les conséquences) dans le dialogue ?
+> Pourquoi la conclusion s’étend-elle de l’Égal au Beau, au Bien et au Juste ?
 
 #### Solution
 
-Avant d’avoir commencé à répondre, il faut examiner ce qu’on admet : « quand nous répondons », nous devons savoir quelles hypothèses nous suivons. Socrate pose la règle de la dialectique : ne rien affirmer qu’on n’ait mis à l’épreuve, remonter aux principes, poser des hypothèses et en tirer les conséquences jusqu’au bout.
+Dans la discussion de la réminiscence, Socrate distingue l’occasion de la comparaison et sa condition. Voir deux choses égales éveille la pensée de l’Égal. Mais juger que leur égalité reste en deçà de l’Égal lui-même suppose que l’on possède déjà le terme auquel on les compare.
 
-C’est la « seconde navigation » de Platon : après la physique des prédécesseurs, naviguer avec les seules forces de la raison, en assumant des hypothèses. Le passage fonde la méthode du dialogue : la vérité ne se donne pas dans des réponses toutes faites, mais dans l’examen des prémisses de toute réponse. Socrate applique à lui-même la règle qu’il énonce.
+Cette connaissance doit donc, selon le raisonnement admis, précéder le premier usage des sens. Or nous commençons à sentir dès la naissance. Socrate situe ainsi l’acquisition du savoir avant celle-ci. Il généralise le résultat à tout ce dont les questions et les réponses cherchent à déterminer l’essence, par exemple le Beau, le Bien ou le Juste en soi.
 
 ### Q44 — Platon, *Phédon* (GF), p. 265-266, de « Alors regarde, laquelle de ces deux… » à « …plutôt être leur suivante ? »
 
 > [!INDICATION]
-> Entre quelles deux réalités Socrate demande-t-il de choisir (le corps ou l'âme, les sensibles ou les intelligibles) ?
+> Comparer les raisons qu’invoque Simmias pour avoir accepté chacune des deux thèses.
 
 > [!INDICATION]
-> Que signifie « être leur suivante » : quelle vie consiste à se laisser mener par le corps, et laquelle à suivre l'âme ?
+> Une harmonie peut-elle diriger les éléments dont elle est composée ?
 
 #### Solution
 
-« Alors regarde, laquelle de ces deux… » : Socrate demande à ses interlocuteurs de choisir entre suivre le corps ou suivre l’âme — « plutôt être leur suivante ? », c’est-à-dire de quelle réalité être le serviteur. Le philosophe choisit l’âme et les réalités intelligibles ; le non-philosophe se laisse mener par le corps et ses passions.
+Mis en demeure de choisir entre deux thèses incompatibles, Simmias examine leurs titres respectifs. L’image de l’harmonie l’avait séduit par sa vraisemblance, qui peut tromper jusque dans les raisonnements géométriques. La réminiscence s’appuie en revanche sur une hypothèse qu’il tient pour fondée, celle des réalités en soi auxquelles l’âme se rapporte avant la naissance.
 
-Ce choix n’est pas un moment unique mais une orientation de toute l’existence : être le serviteur de l’âme, c’est cultiver la pensée, la justice, la tempérance. Le passage résume l’éthique du *Phédon* : la vie bonne est celle qui subordonne le vivre au penser. La mort n’est alors que le terme d’une vie déjà orientée vers l’intelligible.
+Après ce choix, Socrate poursuit l’examen de la thèse écartée. Une harmonie dépend entièrement de ce que font ou subissent ses composants. Elle les suit et ne saurait les diriger. La question prépare une nouvelle épreuve de l’analogie, celle de savoir si l’âme peut contrarier les impulsions du corps.
 
 ### Q45 — Platon, *Phédon* (GF), p. 213-214, de « Examine alors, mon cher… » à « …passablement proche de la mort. »
 
 > [!INDICATION]
-> Pourquoi Socrate dit-il que nous sommes « passablement proches de la mort » : la mort est-elle lointaine ou la condition de notre vie ?
+> Après la définition de la mort, quels plaisirs et quels soins du corps Socrate examine-t-il avec Simmias ?
 
 > [!INDICATION]
-> Que change ce constat pour la manière de vivre : pourquoi faut-il examiner la mort de près ?
+> Distinguer ce que constate le philosophe et la valeur que la foule donne à cette conduite.
 
 #### Solution
 
-« Examine alors, mon cher », dit Socrate : nous sommes « passablement proches de la mort » — chaque jour nous en rapproche, et la mort n’est pas un lointain accident mais la condition même de notre vie. Il faut donc examiner de près ce qu’est mourir, au lieu de vivre dans l’oubli.
+Après avoir défini la mort comme séparation de l’âme et du corps, Socrate examine avec Simmias une conduite observable. Le philosophe fait peu de cas des plaisirs de la table, des plaisirs amoureux et du luxe vestimentaire. La réserve concernant les besoins inévitables précise la portée de ce détachement. Le philosophe réduit autant qu’il le peut la dépendance de l’âme.
 
-C’est le point de départ du dialogue : Socrate, condamné, attend la mort et en fait l’occasion d’un examen. Être proche de la mort, c’est voir sa vie dans sa vérité, dépouillée des conventions. Le passage fonde la situation dramatique et philosophique du *Phédon* : philosopher au seuil de la mort, c’est philosopher sans faux-fuyant.
+Pour la foule, qui mesure la valeur de la vie à ces jouissances, s’en passer revient presque à être mort. Cette proximité exprime un jugement sur une manière de vivre. Socrate peut en reprendre la formule tout en en renversant la valeur, puisque la distance ainsi conquise permettra de mieux exercer la pensée.
 
 ### Q46 — Platon, *Phédon* (GF), p. 262-263, de « Notre âme doit se fermer… » à « …au-devant du raisonnement. »
 
 > [!INDICATION]
-> À quoi l'âme doit-elle se « fermer » (les impressions du corps) pour aller vers quoi ?
+> Quelle généralisation abusive les déceptions de l’argumentation risquent-elles de provoquer ?
 
 > [!INDICATION]
-> Pourquoi ce retrait est-il un effort de concentration intérieure plutôt qu'une fuite définitive ?
+> Pourquoi Socrate, à l’approche de la mort, est-il personnellement intéressé à la conclusion ?
 
 #### Solution
 
-Notre âme doit se fermer aux impressions du corps — comme on ferme une porte aux bruits du dehors — pour aller au-devant du raisonnement : c’est dans le retrait, la concentration intérieure, que la pensée saisit les réalités intelligibles. Les sensibles dispersent l’âme ; le raisonnement la rassemble.
+Après les objections de Simmias et de Cébès, Socrate refuse de laisser s’installer la misologie, la haine des raisonnements. Si nos jugements varient, il faut d’abord examiner notre aptitude à juger. Les compagnons de Socrate doivent s’y exercer pour la vie qui les attend, lui pour la mort toute proche.
 
-Le passage décrit la purification comme un mouvement d’intériorisation : fermer l’âme au monde corporel, c’est l’ouvrir au monde des Formes. C’est la méthode du philosophe : se retirer du sensible pour penser l’essence. La métaphore de la fermeture montre que la pensée exige un effort de séparation, non une fuite définitive — le philosophe revient ensuite au monde pour y agir.
+Il reconnaît en effet un intérêt à se persuader lui-même. Si l’âme survit, il aura eu raison d’espérer. Dans le cas contraire, sa conviction lui aura du moins épargné des lamentations et son erreur sera brève. Cet avantage personnel menace son impartialité. Le signaler avant de reprendre l’examen oblige les interlocuteurs à juger l’argument indépendamment du réconfort qu’il apporte.
 
 ### Q47 — Platon, *Phédon* (GF), p. 216-217, de « La conséquence nécessaire de tout cela… » à « …sommes amoureux : la pensée. »
 
 > [!INDICATION]
-> Quelle conséquence Socrate tire-t-il de la supériorité de l'âme sur le corps et de la réalité des Formes ?
+> Relever les obstacles qui prennent le temps de la recherche, puis ceux qui la troublent jusque dans son exercice.
 
 > [!INDICATION]
-> Que signifie « sommes amoureux : la pensée » : quel eros distingue le philosophe de l'homme ordinaire ?
+> Quelle condition Socrate énonce-t-il pour le cas où une connaissance pure serait possible ?
 
 #### Solution
 
-La conséquence nécessaire de tout cela — la supériorité de l’âme sur le corps, la réalité des Formes —, c’est que nous sommes « amoureux : la pensée ». L’âme du philosophe éprouve pour la pensée un amour véritable, un eros, parce qu’elle a aperçu au-delà des sensibles une beauté et une vérité supérieures.
+Socrate fait parler les philosophes que leur recherche conduit à une même conviction. Le corps exige des soins, tombe malade, suscite désirs et craintes. Le besoin de possessions nourrit jusqu’aux conflits collectifs. Ces occupations privent le chercheur du loisir de penser. Même quand il trouve ce loisir, les impressions corporelles peuvent encore troubler son jugement.
 
-C’est la définition platonicienne de la philosophie : l’amour de la sagesse, né du spectacle des Formes. L’amour de la pensée distingue le philosophe de l’homme ordinaire, attaché aux plaisirs du corps. Le passage fonde l’éthique intellectuelle du dialogue : aimer la pensée, c’est choisir la vie éternelle des vérités contre la vie périssable des sensations.
+D’où une conclusion conditionnelle. Si une connaissance sans mélange est possible, il faut que l’âme examine par elle-même les choses en elles-mêmes. La séparation fait ainsi espérer aux philosophes la pleine possession de ce qu’ils aiment, la pensée. L’intensité de cet amour ne garantit pas à elle seule qu’ils atteindront leur but.
 
 ### Q48 — Platon, *Phédon* (GF), p. 232-233, de « Mais en ce qui concerne… » à « …mettre en évidence. »
 
 > [!INDICATION]
-> En ce qui concerne les objets sensibles, que s'agit-il de « mettre en évidence » : non pas les sensibles eux-mêmes, mais quoi ?
+> Quel jugement supplémentaire portons-nous quand une ressemblance nous paraît imparfaite ?
 
 > [!INDICATION]
-> Comment la participation aux Formes fonde-t-elle la hiérarchie entre le sensible (copie) et l'intelligible (modèle) ?
+> Distinguer le rôle de la sensation dans l’apparition du jugement et celui de la norme dans sa justification.
 
 #### Solution
 
-Mais en ce qui concerne les choses sensibles, il s’agit de mettre en évidence ce qu’elles sont réellement : non pas des réalités ultimes, mais des copies, des ombres, qui ne sont que par leur participation aux Formes. Le beau sensible n’est beau que par le Beau en soi ; l’égal sensible n’est égal que par l’Égal en soi.
+Socrate reprend l’exemple des morceaux de bois. Il ne suffit plus de distinguer les choses égales de l’Égal lui-même. Dire qu’il leur manque quelque chose pour lui être parfaitement conformes, c’est les comparer à un modèle dont on doit déjà avoir connaissance. Sans ce terme de comparaison, on ne pourrait reconnaître une insuffisance.
 
-Socrate montre ainsi que la réminiscence ne nous ramène pas aux objets sensibles eux-mêmes, mais aux essences qu’ils imitent imparfaitement. Mettre en évidence la participation, c’est fonder la hiérarchie des réalités : l’intelligible au-dessus du sensible. Le passage est au cœur de la théorie platonicienne des deux mondes.
+Les sens conservent pourtant un rôle décisif. C’est en voyant, en touchant ou en percevant autrement que nous sommes amenés à faire cette comparaison. La perception occasionne ainsi le jugement qui manifeste la nécessité d’un savoir antérieur. Il reste à situer cette antériorité par rapport à la naissance.
 
 ### Q49 — Platon, *Phédon* (GF), p. 235-236, de « Par conséquent –… » à « …douées de pensée. »
 
 > [!INDICATION]
-> De quoi l'âme se ressouvient-elle (les Formes), et pourquoi est-elle « douée de pensée » par là même ?
+> Quelles sont les deux possibilités une fois admise l’acquisition antérieure du savoir ?
 
 > [!INDICATION]
-> En quoi la pensée est-elle l'activité propre de l'âme, du fait de son affinité avec le divin et l'intelligible ?
+> À quel critère reconnaît-on celui qui sait ? Pourquoi Simmias évoque-t-il le lendemain ?
 
 #### Solution
 
-Par conséquent — puisque l’âme se ressouvient des Formes et participe de l’intelligible —, les âmes sont « douées de pensée » : la pensée n’est pas une fonction tardive et accidentelle, mais la propriété essentielle de l’âme. C’est parce qu’elle est apparentée au divin, à l’invisible, à l’éternel, qu’elle pense.
+Ou bien nous naissons en conservant le savoir acquis antérieurement et le gardons toute notre vie, ou bien apprendre revient à le retrouver. Simmias hésite. Socrate l’amène alors à reconnaître que celui qui sait doit pouvoir rendre raison de ce qu’il sait. Or tous n’en sont pas capables. Simmias craint même que le lendemain, après la mort de Socrate, personne ne le puisse dignement.
 
-Le passage fonde la psychologie platonicienne : l’âme est ce qui connaît les essences parce qu’elle leur est apparentée. Penser, c’est pour l’âme son activité propre, celle qui la fait exister vraiment. D’où la conséquence pratique : il faut cultiver cette faculté divine en nous, la pensée, plutôt que les facultés corporelles.
+L’hypothèse d’un savoir universellement conservé se trouve ainsi écartée. Si apprendre consiste à se ressouvenir, il faut qu’un sujet ait connu avant la naissance ce qu’il retrouve ensuite. C’est en ce sens que nos âmes existaient déjà séparées des corps et « douées de pensée ». La conclusion porte sur leur activité antérieure.
 
 ### Q50 — Platon, *Phédon* (GF), p. 278-279, de « Car j’en arrive à ceci… » à « …à moi ou à un autre. »
 
 > [!INDICATION]
-> Que signifie « j'en arrive à ceci » : Socrate conclut une démonstration, laquelle ?
+> Quelle hypothèse Cébès doit-il accorder avant la reprise de la recherche des causes ?
 
 > [!INDICATION]
-> Pourquoi la thèse vaut-elle « à moi ou à un autre » : qu'est-ce que l'universalité du raisonnement chez Platon ?
+> Comparer l’éclat d’une couleur à la participation au Beau. Sur quel point Socrate réserve-t-il son jugement ?
 
 #### Solution
 
-« Car j’en arrive à ceci » : la démonstration vaut « à moi ou à un autre », c’est-à-dire pour n’importe quel homme doué de raison. Socrate souligne l’universalité du raisonnement : la vérité de l’immortalité de l’âme ne dépend pas de qui la démontre, mais de la force des arguments. La pensée est impersonnelle ; elle appartient à tous.
+Dans sa recherche de la cause, Socrate reprend l’hypothèse du Beau, du Bien et du Grand en soi. Cébès l’accorde. Il devient alors possible de distinguer une chose belle de ce en vertu de quoi on la dit belle. Ni une couleur brillante ni une forme particulière ne rendent compte de ce qui vaut pour toutes les belles choses.
 
-C’est la règle de la dialectique platonicienne : une thèse ne vaut que par sa démonstration, valide pour quiconque l’examine. Socrate ne fonde rien sur son autorité de mourant : la preuve vaut pour Simmias, pour Cebes, pour le premier venu. Le passage affirme ainsi l’autonomie de la raison contre l’argument d’autorité.
+Socrate s’en tient à la participation au Beau. Il laisse ouverte la manière dont se réalise ce rapport, présence ou communication. La sécurité de la réponse qu’il peut donner à lui-même comme à autrui tient à cette limitation. Elle désigne le principe commun sans prétendre connaître le mécanisme de la participation. Son application à l’âme reste à construire.
 
 ### Q51 — Platon, *Phédon* (GF), p. 236-237, de « Les choses se présentent… » à « …parfaitement suffisante. »
 
 > [!INDICATION]
-> Comment « se présentent les choses » : pourquoi la réminiscence suffit-elle à prouver la préexistence de l'âme ?
+> Relever les hypothèses qui permettent de rapporter les perceptions à des réalités déjà connues.
 
 > [!INDICATION]
-> Pourquoi Socrate juge-t-il cette preuve « parfaitement suffisante » : que fonde-t-elle à la fois (connaissance et immortalité) ?
+> Qui se dit satisfait ? Distinguer l’existence de l’âme avant la naissance de son sort après la mort.
 
 #### Solution
 
-Les choses se présentent ainsi : puisque l’âme, en voyant des sensibles, se ressouvient nécessairement des Formes, elle a dû les contempler avant de s’incarner ; la réminiscence est donc « parfaitement suffisante » pour établir que l’âme préexiste au corps. Nul besoin d’un autre argument : celui-là suffit.
+Socrate récapitule avec Simmias le raisonnement de la réminiscence. Si le Beau et le Bien en soi existent et si nous rapportons nos perceptions à ces réalités que nous reconnaissons comme déjà connues, notre âme devait exister avant notre naissance. Sans ces réalités de référence, l’argument perdrait son appui.
 
-Socrate pèse ici la force de la preuve : la réminiscence montre que la connaissance n’est pas tirée des sens, donc que l’âme connaît par elle-même, donc qu’elle est une réalité distincte du corps. Le passage montre la confiance de Socrate dans l’argument : il est complet, parce qu’il fonde à la fois la théorie de la connaissance et l’immortalité de l’âme.
+Simmias tient l’existence des réalités en soi pour particulièrement évidente. Il se déclare donc satisfait du lien établi entre cette existence et celle de l’âme avant la naissance. Son assentiment a une limite précise. Il reste à montrer que l’âme continuera d’exister après la mort, difficulté que la suite du dialogue met aussitôt en lumière.
+
+> [!METHODE]
+> Préciser le terme de chaque inférence. Le souvenir suppose un savoir antérieur. La comparaison avec l’Égal permet de le situer avant la naissance. Que l’âme continue à exister ensuite exige un argument distinct.
 
 ### Q52 — Platon, *Phédon* (GF), p. 261-262, de « Pourtant, en cela… » à « …cela avant tout, dit-il. »
 
 > [!INDICATION]
-> Que doit rechercher le philosophe « avant tout », selon la parole que rapporte Socrate ?
+> Pourquoi Socrate limite-t-il la comparaison entre défiance envers les hommes et défiance envers les raisonnements ?
 
 > [!INDICATION]
-> Pourquoi la mort elle-même peut-elle devenir désirable pour qui aime la pensée : que délivre-t-elle ?
+> Un raisonnement change-t-il nécessairement quand notre jugement sur lui change ?
 
 #### Solution
 
-Pourtant, en cela — dans la vie et dans la mort —, le philosophe doit rechercher « cela avant tout », dit-il : non pas la survie du corps, mais la séparation de l’âme et sa vie avec les réalités intelligibles. La mort elle-même devient désirable pour qui aime la pensée, parce qu’elle délivre l’âme du poids du corps.
+Socrate précise devant Phédon l’analogie entre misanthropie et misologie. On a fait confiance à un raisonnement sans savoir en apprécier la valeur, puis on l’a tenu pour faux, à tort ou à raison. À force de soutenir le pour et le contre, on peut finir par croire que rien ne demeure stable, à l’image des courants changeants de l’Euripe.
 
-Socrate rapporte cette parole pour montrer que le vrai philosophe accueille la mort : ce n’est pas la vie corporelle qu’il cherche avant tout, mais la vie de l’âme. Le passage achève de renverser les valeurs communes : la mort n’est plus le mal suprême, l’oubli de la pensée l’est. C’est le cœur du message du *Phédon*.
+Or un même argument peut recevoir des appréciations opposées sans avoir changé. On se soulage de la déception en rejetant sur les raisonnements la faute qui pourrait tenir à sa propre inexpérience. Si un argument vrai et reconnaissable comme tel existe, cette fuite nous prive de l’accès au vrai. Il faut donc commencer par se garder de cette généralisation.
 
 ### Q53 — Platon, *Phédon* (GF), p. 212-213, de « Laisse-le dire, fit Socrate… » à « …de côté tous ces gens-là. »
 
 > [!INDICATION]
-> Que dit Socrate de ce qu'on raconte sur la mort et les philosophes (« laisse-le dire ») ?
+> À qui Criton vient-il de prêter sa voix ? Devant quels nouveaux juges Socrate va-t-il parler ?
 
 > [!INDICATION]
-> Qui faut-il « mettre de côté » : pourquoi le jugement de la foule ne compte-t-il pas pour le philosophe ?
+> Pourquoi Simmias rit-il ? Distinguer deux façons de comprendre qu’un philosophe s’occupe de mourir.
 
 #### Solution
 
-« Laisse-le dire, fit Socrate » : peu importe ce qu’on raconte sur la mort ou sur les philosophes, il faut « mettre de côté tous ces gens-là » — c’est-à-dire l’opinion de la foule, les on-dit, les préjugés du grand nombre. Socrate oppose le jugement de la multitude, toujours changeant, au jugement de la raison, seul fiable.
+Socrate écarte l’avis transmis par Criton de ménager sa parole avant l’exécution. Il tient à présenter à Simmias et à Cébès, ses nouveaux juges, une défense de sa confiance devant la mort. Si philosopher consiste à s’exercer à mourir, il serait incohérent de s’indigner lorsque survient ce à quoi toute une vie a préparé.
 
-Le passage fonde l’attitude du philosophe à l’égard de l’opinion : il ne la méprise pas par snobisme, mais parce qu’elle ne juge pas selon la vérité. La foule craint la mort parce qu’elle ignore ce qu’elle est ; le philosophe la regarde en face. Mettre de côté les gens-là, c’est se soumettre au seul tribunal qui compte, celui du raisonnement.
+Simmias rit de la manière dont la foule recevrait cette défense. Elle croirait volontiers que les philosophes désirent et méritent la mort. Socrate lui accorde la formule, mais lui conteste d’en comprendre le sens. Mettre la foule de côté ouvre donc une enquête commune sur ce que mourir veut dire pour un philosophe.
 
 ### Q54 — Platon, *Phédon* (GF), p. 271-272, de « Je vais donc, si tu veux bien… » à « …pourquoi un homme grandit. »
 
 > [!INDICATION]
-> Par quel exemple Socrate se propose-t-il de réfuter la thèse de l'harmonie ?
+> Pourquoi la difficulté soulevée par Cébès conduit-elle à interroger la génération et la destruction en général ?
 
 > [!INDICATION]
-> Pourquoi un homme qui « grandit » pose-t-il problème à cette thèse : l'âme croît-elle et décline-t-elle avec le corps ?
+> Comparer l’ambition des questions de jeunesse avec la simplicité apparente de l’exemple final.
 
 #### Solution
 
-« Je vais donc, si tu veux bien », dit Socrate : examinons « pourquoi un homme grandit ». Si l’âme était une harmonie du corps, comme l’accord d’une lyre, elle devrait croître et diminuer avec le corps, être plus forte ou plus faible selon l’âge — or l’âme n’est ni plus ni moins pensante selon que le corps grandit ou décline. L’harmonie du corps ne rend pas compte de la pensée.
+Pour répondre à Cébès sur ce qui peut détruire l’âme, Socrate remonte à la question générale de la cause. Il raconte son enthousiasme de jeunesse pour l’enquête sur la nature. Celle-ci promettait de rendre raison de la naissance, de l’existence et de la disparition de chaque chose.
 
-L’exemple du croissance montre que l’âme n’est pas un état du composé corporel : elle le domine à tous les âges. La réfutation achève de détruire l’objection de Simmias : l’âme n’est pas un effet de l’organisation physique, mais une réalité d’un autre ordre. Le passage conclut la réfutation de l’harmonie.
+Les exemples font apparaître l’étendue de cette ambition. D’où viennent les êtres vivants ? Par quel organe pensons-nous et comment la sensation donne-t-elle lieu au savoir ? Or la recherche aboutit chez Socrate à un désarroi tel qu’il ne sait plus même pourquoi un homme grandit. Cet échec oblige à réexaminer ce que l’on accepte comme explication.
 
 ### Q55 — Platon, *Phédon* (GF), p. 222-223, de « Selon mon opinion… » à « …absolument plus rien. »
 
 > [!INDICATION]
-> De quelle opinion Socrate parle-t-il (« selon mon opinion »), dans quelle situation personnelle ?
+> Repérer le changement de locuteur entre l’évocation des initiés et l’image du souffle.
 
 > [!INDICATION]
-> Que lui reste-t-il « absolument plus rien » à craindre : pourquoi la sérénité du philosophe est-elle un jugement fondé ?
+> Une séparation implique-t-elle que les deux termes séparés subsistent ?
 
 #### Solution
 
-« Selon mon opinion », dit Socrate, il ne me reste « absolument plus rien » à craindre de la mort : ayant vécu selon la pensée, je n’ai rien à redouter de la séparation de l’âme et du corps. La formule « absolument plus rien » exprime la sérénité du philosophe, pour qui la mort n’est plus un mal.
+Socrate reconnaît dans les véritables philosophes ceux qui méritent le nom d’initiés. Il s’est efforcé d’être de leur nombre et espère retrouver après la mort de bons maîtres et de bons compagnons. Il achève ainsi la défense qu’il vient de présenter à Simmias et à Cébès, en espérant les avoir mieux convaincus que ses juges athéniens.
 
-Le passage est autobiographique : Socrate parle de sa propre situation, condamné à boire la ciguë. Il montre que la philosophie accomplie délivre de la peur de mourir. Mais cette sérénité n’est pas de l’indifférence : elle est le fruit d’une vie entière consacrée à la pensée. Le « selon mon opinion » souligne que c’est un jugement fondé, non une bravade.
+Cébès approuve le propos, mais isole sa présupposition décisive. L’âme pourrait se dissiper, dès sa séparation du corps, comme un souffle ou une fumée. « Absolument plus rien » exprime cette possibilité d’anéantissement. Pour que l’espoir de Socrate soit fondé, il faut désormais examiner si l’âme séparée subsiste.
 
 ### Q56 — Platon, *Phédon* (GF), p. 246-247, de « Chaque espèce d’âme… » à « …ils prennent leurs distances. »
 
 > [!INDICATION]
-> Quelles « espèces d'âmes » Socrate distingue-t-il selon la vie menée (justice/injustice, purification) ?
+> Comparer la vie des animaux sociaux et les habitudes des hommes qui pratiquent la vertu civique.
 
 > [!INDICATION]
-> Pourquoi les âmes souillées « prennent leurs distances » du divin : quel principe de rétribution le passage fonde-t-il ?
+> Qui prend ses distances à la fin du passage ? En quoi les motifs de cette conduite diffèrent-ils de la peur de la pauvreté ou du déshonneur ?
 
 #### Solution
 
-Chaque espèce d’âme — selon qu’elle a vécu dans la justice ou dans l’injustice, selon le degré de sa purification — reçoit un sort différent après la mort : les âmes des philosophes et des justes montent vers les régions célestes, tandis que les âmes des méchants « prennent leurs distances » du divin et descendent vers les lieux de punition. Le sort de l’âme est proportionné à sa vie.
+Socrate imagine que les âmes rejoignent des formes de vie apparentées à leurs habitudes. Ceux qui ont pratiqué justice et tempérance par habitude, sans réflexion philosophique, ont ainsi un sort favorable. Ils pourraient rejoindre des espèces sociables comme les abeilles ou les fourmis, ou redevenir d’honnêtes citoyens.
 
-Le passage fonde la justice immanente de la rétribution : ce n’est pas un dieu arbitraire qui punit, mais la nature même de l’âme, attirée vers ce qui lui ressemble. L’âme purifiée va vers les dieux ; l’âme souillée s’en éloigne. C’est la conséquence éthique de toute la démonstration : l’immortalité de l’âme rend la vie juste désirable en elle-même.
+Cette réussite civique reste distincte de la purification qui donnerait accès au divin. Ce sont les philosophes qui prennent leurs distances à l’égard des désirs corporels. Ils ne se règlent ni sur la peur de perdre leur fortune ni sur celle de perdre leur rang. Le récit des renaissances conduit ainsi à distinguer les motifs de conduites extérieurement semblables.
 
 ### Q57 — Platon, *Phédon* (GF), p. 249-250, de « S’il y a d’un côté ce… » à « …unique en sa forme. »
 
 > [!INDICATION]
-> Quelles réalités Socrate pose-t-il « d'un côté » (le beau, le grand, le sain) au-dessus de leurs contraires sensibles ?
+> Distinguer les dommages visibles d’un désir et le mal plus grave qui peut passer inaperçu.
 
 > [!INDICATION]
-> Pourquoi la Forme est-elle « unique en sa forme » : en quoi cette unicité fonde-t-elle la possibilité de la science ?
+> Que fixe le clou de la comparaison ? Suivre le passage de l’intensité de l’émotion à la conviction de vérité.
 
 #### Solution
 
-S’il y a d’un côté ce qui est beau, grand, sain — et de l’autre le contraire —, il y a aussi, au-dessus des contraires sensibles, l’essence même du beau, du grand, du sain : « unique en sa forme », indivisible et immuable. C’est la Forme (l’Idée), que l’âme contemple et dont les choses sensibles participent.
+L’âme que la philosophie entreprend de délier doit se garder de contrarier ce travail. Le plus grand danger d’un plaisir ou d’une peine intense tient à la croyance qu’il suscite. L’objet qui nous affecte le plus vivement nous paraît aussi le plus réel et le plus vrai. La force d’une impression corporelle devient ainsi un critère de vérité.
 
-L’unicité de la Forme fonde la possibilité de la science : tant que nous ne restons que dans les sensibles, tout est changeant et relatif ; c’est l’essence une qui fonde le savoir véritable. Le passage est la pierre angulaire de la théorie des Formes dans le *Phédon* : l’âme immortelle est immortelle parce qu’elle connaît ces réalités éternelles.
+L’image du clou explique comment cette erreur se fixe. À force de juger et de se réjouir comme le corps, l’âme acquiert ses habitudes. Elle risque alors d’emporter cet attachement après la séparation et de se lier à un autre corps. Ce dont elle se prive est la communauté avec le divin, pur et « unique en sa forme ».
 
 ### Q58 — Platon, *Phédon* (GF), p. 282-283, de « En conséquence, Simmias… » à « …soumis à une telle action. »
 
 > [!INDICATION]
-> À qui Socrate adresse-t-il cette conséquence, et pourquoi (rappel de l'objection de l'harmonie) ?
+> Placer Simmias entre Socrate et Phédon par ordre de taille. Que signifie chaque comparaison ?
 
 > [!INDICATION]
-> Quelle « action » l'âme subit-elle après la mort selon sa vie : quelle portée éthique a l'immortalité démontrée ?
+> Distinguer le sujet qui reçoit des déterminations opposées, la grandeur en lui et la Grandeur en soi.
 
 #### Solution
 
-« En conséquence, Simmias », dit Socrate : puisque l’âme est immortelle, elle sera soumise après la mort à une « action » conforme à sa vie — récompense ou punition selon qu’elle a vécu dans la pensée ou dans les passions. La conséquence de l’immortalité est éthique : la vie bonne n’est pas vaine, la vie mauvaise n’est pas impunie.
+Simmias dépasse Socrate et se trouve dépassé par Phédon. Le même homme peut donc recevoir deux qualifications opposées sous des rapports différents. En précisant ces rapports avec une minutie qu’il compare plaisamment à celle d’un contrat, Socrate distingue l’individu de ce en vertu de quoi il est dit grand ou petit.
 
-Socrate s’adresse à Simmias parce que c’est lui qui avait proposé l’harmonie ; il lui montre que la vraie conséquence de la thèse de l’âme, c’est la responsabilité. Le passage conclut la démonstration par sa portée morale : craindre la mort ou non, il faut vivre selon l’âme, car l’âme demeure et juge.
+Un individu reste lui-même en devenant petit. En revanche, ni la Grandeur en soi ni la grandeur présente en lui ne peuvent devenir petites. À l’approche de son contraire, une détermination doit se retirer ou périr. Cette alternative sera décisive lorsqu’il faudra examiner ce qui arrive à l’âme devant la mort.
+
+> [!PIEGE]
+> Rapprocher ce passage de la Q59. Les choses peuvent passer d’un état à l’état contraire. La détermination elle-même ne devient pas son contraire en demeurant ce qu’elle est.
 
 ### Q59 — Platon, *Phédon* (GF), p. 227-228, de « Voilà donc aussi une… » à « …vite fait de s’accomplir ! »
 
 > [!INDICATION]
-> Quelle « autre » preuve Socrate ajoute-t-il après l'argument du cycle et celui de la réminiscence ?
+> Quel processus répond à mourir comme s’éveiller répond à s’endormir ?
 
 > [!INDICATION]
-> Pourquoi cette preuve est-elle « vite fait de s'accomplir » : que montre la convergence de plusieurs arguments ?
+> Que deviendraient l’exception d’Endymion et la formule d’Anaxagore si l’on supprimait le mouvement inverse ?
 
 #### Solution
 
-« Voilà donc aussi une autre » preuve, ajoute Socrate, « vite fait de s’accomplir ! » : après l’argument du cycle et celui de la réminiscence, il en reste un, bref, qui conclut que l’âme ne peut périr. La brièveté même de l’argument est rhétorique : la vérité de l’immortalité se soutient par plusieurs voies convergentes, et la dernière est la plus simple.
+Socrate et Cébès conviennent qu’au passage de la vie à la mort doit correspondre un retour à la vie. Si les vivants proviennent des morts, les âmes de ceux-ci doivent subsister quelque part. Socrate éprouve cet accord en supposant que les transformations se fassent en ligne droite, sans compensation.
 
-Socrate accumule les preuves pour montrer que la thèse résiste à tous les assauts : cycle des contraires, réminiscence, affinité au divin. Le passage illustre la méthode platonicienne de la démonstration multiple. La convergence des arguments fonde la certitude : l’âme est immortelle, et la mort n’est que le passage du corps.
+Si l’on s’endormait sans jamais se réveiller, tout dormirait et le sommeil proverbial d’Endymion n’aurait plus rien de remarquable. Si tout se réunissait sans se séparer, le mélange universel évoqué par Anaxagore serait bientôt réalisé. C’est ce résultat qui serait vite atteint. L’absence de retour conduirait à un état uniforme où le devenir lui-même cesserait.
 
 ### Q60 — Platon, *Phédon* (GF), p. 292-293, de « La grandeur du problème… » à « …le conduit là-bas. »
 
 > [!INDICATION]
-> Comment Socrate conclut-il la démonstration (convergence des preuves) et qu'est-ce que « la grandeur du problème » impose ?
+> Qui évoque la grandeur du problème ? Sur quoi Socrate demande-t-il de reprendre l’examen ?
 
 > [!INDICATION]
-> Vers quoi la pensée « conduit-elle là-bas » l'âme après la mort : quel mythe s'ouvre après ce passage ?
+> Que gagnerait le méchant si la mort le délivrait de tout ? Qu’emporte l’âme dans le récit qui s’annonce ?
 
 #### Solution
 
-« La grandeur du problème » impose de résumer : toutes les preuves convergent, l’âme est immortelle, et c’est elle qui est « conduite là-bas », vers le jugement et le séjour qui lui conviennent selon sa vie. Le passage clôt la démonstration avant le mythe final : la pensée, qui a détaché l’âme du corps, la conduit vers les réalités éternelles.
+Simmias n’a plus d’objection précise, mais l’importance de la question et la faiblesse humaine lui laissent un doute. Socrate prend cette réserve au sérieux. Même des hypothèses jugées convaincantes méritent un nouvel examen, afin de suivre le raisonnement aussi loin que le permettent nos forces.
 
-La conclusion est double : théorique — l’âme immortelle fonde la connaissance des Formes — et pratique — il faut vivre selon l’âme. Le mythe qui suit décrit les regions du dessous de la terre et les destins des âmes. Le *Phédon* s’achève ainsi sur la victoire de la pensée sur la mort.
+Il faut pourtant mesurer dès maintenant la conséquence pratique de l’hypothèse. Si l’âme est immortelle, le soin qu’on lui doit s’étend au-delà de la vie présente. Une disparition totale délivrerait le méchant de sa méchanceté. Or, selon la tradition que Socrate introduit, le défunt n’emporte sur le chemin de l’Hadès que ce que son éducation et sa conduite ont fait de son âme. Le passage de l’argument au récit donne ainsi tout son poids à la responsabilité de chacun.
 
 #### Compléments de cours — Platon, *Phédon*
 
-**Situation du dialogue.** Socrate, condamné à mort, passe sa dernière journée avec ses disciples (Criton, Simmias, Cebes) ; il refuse de fuir (dialogue du *Criton*) et démontre l'immortalité de l'âme avant de boire la ciguë. Le *Phédon* est à la fois un procès de la pensée contre la mort et une fondation de la théorie des Formes.
+**Situation du dialogue.** Socrate, condamné à mort, passe sa dernière journée avec ses proches, dont Criton, Simmias et Cébès. Distinguer la confiance qu’il cherche à justifier devant ses amis de l’assentiment que chacun d’eux accorde à ses arguments.
 
-**Les preuves de l'immortalité de l'âme.** (1) L'argument des contraires et du cycle : tout contraire naît de son contraire (jour/nuit, vie/mort), donc les morts reviennent à la vie. (2) La réminiscence : apprendre, c'est se ressouvenir des Formes contemplées avant l'incarnation ; l'âme préexiste donc au corps. (3) L'affinité : l'âme participe du divin, du simple, de l'invisible, de l'immortel, comme le corps du composé et du visible ; l'immortel ne périt jamais. (4) La réfutation de l'harmonie (Simmias) : l'âme n'est pas un accord du corps, mais ce qui le gouverne.
+**Les arguments sur le sort de l’âme.** Le cycle des contraires requiert un retour des morts à la vie. La réminiscence étaye la préexistence de l’âme. Son affinité avec les réalités invisibles rend moins plausible sa dispersion immédiate. Simmias demande si elle pourrait résulter d’un accord corporel, Cébès si sa résistance garantit qu’elle ne périra jamais. Le dernier argument distingue le fait d’exclure la mort de l’impossibilité d’être détruit.
 
-**La théorie des Formes.** Au-dessus des sensibles (copies, ombres) existent les Formes — Beau, Juste, Égal en soi — uniques en leur forme, indivisibles, immuables. Les sensibles participent des Formes. C'est parce que l'âme connaît ces réalités éternelles qu'elle est immortelle.
+**La théorie des Formes.** Les égalités sensibles éveillent la pensée de l’Égal en soi sans s’y identifier (Q35, Q48). L’hypothèse des Formes permet ensuite à Socrate d’expliquer par la participation au Beau ce qui rend belles des choses différentes (Q50).
 
-**La méthode : la seconde navigation.** Après la physique des prédécesseurs, Socrate « navigue » avec les seules forces de la raison : poser des hypothèses, en tirer les conséquences, remonter aux principes. La dialectique examine les prémisses de toute réponse.
+**La seconde navigation.** Déçu par les explications physiques, Socrate se tourne vers l’examen des discours. Il pose l’hypothèse qui lui paraît la plus solide et examine ce qui s’accorde avec elle. Il distingue cette enquête de la justification de l’hypothèse elle-même.
 
-**Le mythe final.** Après la démonstration, Socrate raconte le mythe des régions souterraines et du jugement des âmes : le sort de chaque âme est proportionné à sa vie — récompense pour les philosophes, « demeure des dieux », punition pour les méchants. La pensée a vaincu la mort.
+**Le mythe final.** Le récit du voyage et du jugement des âmes donne une représentation du lien entre leur conduite et leur sort. Distinguer ce statut narratif du raisonnement sur les contraires et de l’examen critique des hypothèses.
 
 ## Partie III — Exposé sur une question de philosophie (Q61–Q120)
 
-**Rappel de cours — méthode de l'exposé oral.** Problématique nette (interroger un présupposé du sujet) ; annonce d'un plan en deux ou trois temps ; chaque temps appuyé sur une référence précise (auteur, œuvre, date) et si possible un exemple concret ; conclusion qui répond à la problématique. Les soixante questions se répartissent en deux familles : **histoire** (Q61–Q64, Q67–Q70, Q73, Q74, Q79, Q80, Q85, Q86, Q89–Q94, Q101–Q107, Q111–Q113, Q119–Q120) et **existence** (Q65–Q66, Q71–Q72, Q75–Q78, Q81–Q84, Q87–Q88, Q95–Q100, Q108–Q110, Q114–Q118). Prévoir à l'oral les objections du jury : une thèse trop unilatérale sera attaquée.
+**Méthode de l’exposé oral.** Définir les termes et mettre en évidence le problème, puis annoncer une progression en deux ou trois temps. Choisir quelques références et montrer ce qu’elles permettent de comprendre sur un exemple. Conclure en répondant à la question. Les sujets d’**histoire** correspondent aux Q61–Q64, Q67–Q70, Q73–Q74, Q79–Q80, Q85–Q86, Q89–Q94, Q101–Q106, Q111–Q112 et Q119–Q120. Les sujets sur l’**existence** correspondent aux Q65–Q66, Q71–Q72, Q75–Q78, Q81–Q84, Q87–Q88, Q95–Q100, Q107–Q110 et Q113–Q118.
 
 ### Q61 — « L’histoire par en bas »
 
 > [!INDICATION]
-> Que signifie l'expression anglaise « history from below », et de quel récit traditionnel se distingue-t-elle ?
+> De quel point de vue raconte-t-on habituellement une révolution ou une transformation industrielle ?
 
 > [!INDICATION]
-> Quels historiens (Thompson, Foucault) et quelles sources (archives ouvrières, mémoire orale) permettent d'écrire autrement l'histoire des sociétés ?
+> Quelles traces d’une mobilisation subsistent quand ses participants n’ont pas laissé de mémoires ?
 
 #### Solution
 
-Écrire l’histoire « par en bas » (history from below), c’est raconter les sociétés du point de vue des groupes dominés — ouvriers, femmes, colonisés, minorités — et non plus seulement du point de vue des États, des guerres et des élites. E. P. Thompson, dans *La Formation de la classe ouvrière anglaise* (1963), en donne le modèle : la classe ouvrière ne subit pas l’histoire industrielle, elle se la fait, avec ses propres institutions et sa culture. Foucault, avec sa généalogie des pouvoirs, et l’histoire sociale de Braudel déplacent pareillement le regard vers les vies concrètes.
+Écrire l’histoire « par en bas », c’est raconter les sociétés du point de vue des groupes dominés — ouvriers, femmes, colonisés, minorités — et non plus seulement du point de vue des États, des guerres et des élites. E. P. Thompson, dans *La Formation de la classe ouvrière anglaise* (1963), en donne le modèle : les ouvriers contribuent à leur constitution en classe par leurs associations, leurs luttes et leur culture commune.
 
-Mais cette histoire « par en bas » pose une question : peut-on faire l’histoire de ceux qui n’ont pas laissé d’archives ? Les historiens doivent inventer des traces (registres paroissiaux, mémoire orale). L’enjeu est démocratique : restituer une agence à ceux que le récit national oublie. L’histoire par en bas renouvelle l’histoire en montrant que les sociétés se meuvent aussi par le bas, souvent contre le haut.
+Mais comment retrouver le point de vue de ceux qui ont laissé peu d’écrits ? Le rapport d’un préfet sur une grève renseigne sur les craintes de l’administration. Confronté aux pétitions et aux récits des grévistes, il peut aussi faire apparaître leurs modes d’organisation. L’histoire par en bas renouvelle ainsi l’enquête en restituant aux groupes dominés leur capacité d’agir.
 
 ### Q62 — « Les hommes font-ils l’histoire ? »
 
 > [!INDICATION]
-> Quelles deux réponses extrêmes faut-il éviter (les hommes libres créateurs de l'histoire vs les hommes jouets de forces qui les dépassent) ?
+> Faire l’histoire implique-t-il d’en maîtriser l’issue ?
 
 > [!INDICATION]
-> Que dit la formule de Marx (1852) : faire son histoire, mais dans des conditions héritées du passé — et qu'en dit Hegel de la « ruse de la raison » ?
+> Comparer les circonstances héritées chez Marx avec les effets que les acteurs n’avaient pas visés chez Hegel.
 
 #### Solution
 
-Marx, dans *Le 18 Brumaire de Louis Bonaparte* (1852), propose la formule célèbre : les hommes font leur propre histoire, mais dans des conditions qu’ils n’ont pas choisies, héritées du passé. L’histoire est donc faite par les hommes, mais jamais dans des circonstances de leur pur choix : la tradition pèse sur les vivants. Hegel disait de même que les « grands hommes » de l’histoire réalisent sans le savoir l’idée universelle.
+Marx, dans *Le 18 Brumaire de Louis Bonaparte* (1852), propose la formule célèbre : les hommes font leur propre histoire, mais dans des conditions qu’ils n’ont pas choisies, héritées du passé. L’histoire est donc faite par les hommes, mais jamais dans des circonstances de leur pur choix : la tradition pèse sur les vivants. Sur un autre plan, Hegel soutient que les « grands hommes » de l’histoire réalisent sans le savoir l’idée universelle.
 
-Cette thèse concilie liberté et nécessité : l’action humaine transforme le monde, mais à partir de matériaux et de tendances déjà là. Vico, avec *La Science nouvelle* (1725), avait déjà soutenu que l’histoire humaine, parce qu’elle est faite par les hommes, est plus connaissable que la nature. Faire l’histoire, c’est agir dans un champ de forces hérité ; c’est pourquoi l’histoire peut se connaître, mais non se prévoir.
+Cette thèse concilie liberté et nécessité : l’action humaine transforme le monde, mais à partir de matériaux et de tendances déjà là. Vico, avec *La Science nouvelle* (1725), avait déjà soutenu que l’histoire humaine, parce qu’elle est faite par les hommes, est plus connaissable que la nature. Faire l’histoire, c’est agir dans un champ de forces hérité. Les acteurs peuvent anticiper certains effets de leurs décisions, sans pour autant maîtriser le résultat de la rencontre de projets concurrents.
 
 ### Q63 — « L’histoire est-elle une science ? »
 
 > [!INDICATION]
-> Quels arguments pour (Comte, Vico) et quels arguments contre (Schopenhauer, Nietzsche, les néo-kantiens) ?
+> Faut-il pouvoir dégager une loi pour produire une connaissance scientifique ?
 
 > [!INDICATION]
-> Quelles distinctions possibles : sciences de la nature vs sciences de l'esprit (Dilthey, Rickert), explication par lois vs compréhension (Collingwood) ?
+> Comparer l’établissement d’une date, l’interprétation d’un acte et la recherche d’une régularité.
 
 #### Solution
 
-La question divise depuis le XIXe siècle. Pour Vico et pour les positivistes, l’histoire peut et doit être une science : Comte fonde la sociologie comme science suprême de l’humanité, et lit dans la loi des trois états une loi scientifique de l’histoire. Mais les néo-kantiens (Rickert) distinguent sciences de la nature (lois générales) et sciences de la culture (valeurs individuelles) : l’histoire, science des valeurs et des singularités, ne se soumet pas aux lois nomologiques.
+La question divise depuis le XIXe siècle. Si toute science doit dégager des lois générales, la singularité des événements semble faire obstacle. Comte cherche pourtant des régularités dans le développement des sociétés. À l’inverse, Rickert montre que l’historien peut sélectionner ce qui importe au regard de valeurs culturelles pour connaître une configuration singulière. Cette sélection ne l’oblige pas à porter un jugement de valeur sur elle.
 
-Collingwood (*The Idea of History*, 1946) et Dilthey (*Critique de la raison historique*, 1883) fondent l’histoire dans la compréhension (Verstehen) des intentions humaines, non dans l’explication par des lois. Schopenhauer et Nietzsche nient que l’histoire soit une science au sens strict : elle ne se répète pas, elle ne produit pas de lois. Une position de synthèse : l’histoire est une connaissance rationnelle, rigoureuse, mais d’un genre propre, entre science et récit.
+Chez Dilthey (*Introduction aux sciences de l’esprit*, 1883), la compréhension de la vie historique a sa rigueur propre. Pour comprendre une décision, l’historien doit par exemple confronter les motifs déclarés aux actes et aux possibilités de l’époque. La discussion publique des sources peut invalider une interprétation. L’histoire peut donc être une science au sens d’une enquête méthodique, même lorsque son résultat est la connaissance d’un événement singulier.
 
 ### Q64 — « Histoire individuelle et histoire collective »
 
@@ -973,25 +999,25 @@ Ricœur, dans *Soi-même comme un autre* (1990), montre que l’identité person
 
 #### Solution
 
-Se sentir exister, c’est éprouver son propre être comme réel et présent, avant toute réflexion : c’est la conscience immédiate de soi, que Michel Henry (*C’est moi la Vérité*, 1996) décrit comme l’auto-affection de la vie, ce sentiment d’être qui précède le cogito. Descartes trouvait dans le cogito la certitude première ; mais le « je pense » suppose déjà un « je » qui se sent exister.
+Se sentir exister, c’est éprouver son propre être comme réel et présent, avant toute réflexion : c’est la conscience immédiate de soi, que Michel Henry (*C’est moi la Vérité*, 1996) décrit comme l’auto-affection de la vie, ce sentiment d’être qui précède le cogito. Descartes trouvait dans le cogito la certitude première. Du point de vue de Henry, l’acte même de penser suppose que je m’éprouve vivant.
 
-Sartre, dans *L’Être et le Néant* (1943), distingue la conscience préréflexive (qui se vit sans se dire) de la conscience réfléchie : se sentir exister, c’est le mode préréflexif de la conscience, le fond sur lequel toute pensée se pose. Maine de Biran faisait déjà de ce sentiment intérieur le principe du moi.
+Sartre, dans *L’Être et le Néant* (1943), distingue la conscience préréflexive (qui se vit sans se dire) de la conscience réfléchie : se sentir exister, c’est le mode préréflexif de la conscience, le fond sur lequel toute pensée se pose. Maine de Biran en donne une autre analyse. Dans l’effort volontaire, la résistance de mon corps me révèle comme celui qui agit.
 
-Pourtant, ce sentiment peut tromper : il s’intensifie dans la joie, s’efface dans le sommeil, se confond avec l’image de soi. Se sentir exister n’est donc pas encore se connaître : l’existence se sent, mais elle se comprend. La question dit l’origine affective de toute existence vécue.
+Pourtant, l’intensité de ce sentiment varie. Une joie peut me rendre ma présence particulièrement sensible sans pour autant m’éclairer sur mes motifs. Se sentir exister n’est donc pas encore se connaître : l’existence se sent, mais elle se comprend. La question dit l’origine affective de toute existence vécue.
 
 ### Q66 — « Choisissons-nous notre existence ? »
 
 > [!INDICATION]
-> Quelles deux thèses s'opposent : l'existence comme donnée (naissance, corps, époque) ou comme choix (Sartre, Beauvoir) ?
+> Que signifie choisir son existence si le fait même d’être né échappe à tout choix ?
 
 > [!INDICATION]
-> Que choisir, au juste : peut-on choisir ce qui nous a été donné, ou seulement ce qu'on en fait (Kierkegaard, Kant) ?
+> Deux personnes qui disposent du même droit de choisir un métier ont-elles les mêmes possibilités de l’exercer ?
 
 #### Solution
 
-Sartre (*L’Existentialisme est un humanisme*, 1946) soutient que nous sommes « condamnés à être libres » : l’existence précède l’essence, et nous avons à inventer ce que nous sommes par nos choix. Pour Beauvoir (*Pour une morale de l’ambiguïté*, 1947), choisir son existence, c’est choisir pour tous les hommes, car chacun de nos actes configure le monde commun.
+Sartre (*L’Existentialisme est un humanisme*, 1946) soutient que l’homme est « condamné à être libre » : l’existence précède l’essence, et nous avons à inventer ce que nous sommes par nos choix. En choisissant, nous engageons aussi une certaine image de l’humanité. Mais nous n’avons choisi ni de naître ni le monde dans lequel nous arrivons.
 
-Mais Kierkegaard (*Crainte et Tremblement*, 1843) montre le poids du choix : choisir, c’est assumer une responsabilité absolue, dans l’angoisse. Et Kant rappelle que la liberté est d’abord pratique : nous nous donnons notre loi morale (*Fondements de la métaphysique des mœurs*, 1785). Pourtant, nous ne choisissons pas tout : notre naissance, notre corps, notre époque nous sont donnés. Choisir son existence, c’est donc choisir ce qu’on fait de ce donné — jamais le donné lui-même.
+Beauvoir (*Pour une morale de l’ambiguïté*, 1947) invite à examiner la situation concrète de chaque liberté et son rapport à celle des autres. Renoncer à des études pour assurer le revenu de sa famille est une décision, mais la nécessité économique en restreint les termes. Nous orientons notre existence à partir de possibilités inégalement ouvertes. Agir ensemble sur ces conditions peut élargir ce que chacun est en mesure de choisir.
 
 ### Q67 — « Les événements historiques »
 
@@ -999,13 +1025,13 @@ Mais Kierkegaard (*Crainte et Tremblement*, 1843) montre le poids du choix : cho
 > Qu'est-ce qui fait d'un fait un « événement » : l'interruption du cours ordinaire, les conséquences durables ?
 
 > [!INDICATION]
-> Pourquoi un événement doit-il aussi être construit par le récit (Veyne, Deleuze) pour exister comme tel ?
+> En quoi la portée d’un même événement peut-elle changer avec la durée et l’échelle du récit ?
 
 #### Solution
 
-Un fait devient événement lorsqu’il interrompt le cours ordinaire des choses et enclenche des conséquences durables : une bataille, une révolution, une découverte. Arendt, dans « Le concept d’histoire » (1953), analyse l’événement comme ce qui rompt la continuité et crée du nouveau dans le monde commun. Deleuze (*Logique du sens*, 1969) dit de même que l’événement n’est pas ce qui arrive, mais ce qui advient dans ce qui arrive.
+Un fait devient événement lorsqu’il interrompt le cours ordinaire des choses et enclenche des conséquences durables : une bataille, une révolution, une découverte. Arendt, dans « Le concept d’histoire » (repris dans *La Crise de la culture*), invite à penser la capacité de l’action à inaugurer une suite imprévisible.
 
-Mais tout événement doit être construit par le récit pour exister comme tel : Veyne (*Comment on écrit l’histoire*, 1971) montre que le fait brut n’est rien sans l’intrigue qui le constitue. L’événement historique est donc à la fois réel (il a des effets) et interprété (il prend sens dans un récit). C’est pourquoi son importance se mesure après coup.
+Comment délimiter pourtant cette suite ? La prise de la Bastille vaut à la fois par ce qu’elle change à Paris le 14 juillet 1789 et par la signification qu’elle acquiert dans le récit de la Révolution. Veyne (*Comment on écrit l’histoire*, 1971) souligne ce travail de sélection et de mise en relation. L’événement historique est donc à la fois réel (il a des effets) et interprété (il prend sens dans un récit). C’est pourquoi son importance se mesure après coup.
 
 ### Q68 — « Histoire sacrée, histoire sociale »
 
@@ -1013,13 +1039,13 @@ Mais tout événement doit être construit par le récit pour exister comme tel 
 > Quelles lectures théologiques du cours du monde trouve-t-on chez Augustin et Bossuet ?
 
 > [!INDICATION]
-> Pourquoi Vico et les Lumières fondent-ils au contraire une histoire profane, faite par les sociétés selon leurs lois propres ?
+> Une même procession peut-elle être étudiée comme acte de foi et comme manifestation de rapports sociaux ?
 
 #### Solution
 
-Augustin, dans *La Cité de Dieu* (413-426), oppose la cité de Dieu, objet d’une histoire sacrée orientée vers le salut, à la cité terrestre, théâtre d’une histoire profane et provisoire. Bossuet, dans le *Discours sur l’histoire universelle* (1681), reprend cette lecture : l’histoire humaine a un sens donné par la Providence, qui gouverne les empires. L’histoire sacrée lit dans le temps le plan de Dieu.
+Chez Augustin (*La Cité de Dieu*), deux amours orientent deux cités qui demeurent mêlées dans le temps historique. Bossuet, dans le *Discours sur l’histoire universelle* (1681), reprend cette lecture : l’histoire humaine a un sens donné par la Providence, qui gouverne les empires. L’histoire sacrée lit dans le temps le plan de Dieu.
 
-Mais Vico, puis les Lumières, fondent une histoire sociale et profane : les sociétés se font et se défont selon leurs lois propres (lois, mœurs, économie), sans dessein transcendant. Marx ira jusqu’à voir dans l’histoire religieuse le reflet de l’histoire sociale réelle. Aujourd’hui, on distingue plutôt deux objets — le religieux et le social — deux méthodes, qu’on rapporte l’une à l’autre sans les confondre.
+Une histoire sociale interroge les pratiques et les rapports entre groupes. Dans une procession, l’ordre de marche des corps de métier peut révéler les hiérarchies et les conflits d’une ville. Cette enquête peut suspendre la question du salut. Elle n’exige pas de récuser toute Providence, comme le montre Vico qui la maintient tout en étudiant les institutions façonnées par les hommes. Les deux lectures se distinguent par la question posée et par ce qui vaut pour elles comme explication.
 
 ### Q69 — « Comment s’écrit l’histoire ? »
 
@@ -1038,14 +1064,14 @@ Pourtant Ricœur (*Temps et Récit*, 1983-1985) montre que le récit historique 
 ### Q70 — « Les monuments de l’histoire »
 
 > [!INDICATION]
-> En quel sens un monument est-il une trace volontaire du passé dans l'espace présent ?
+> Une usine conservée et un monument aux morts ont-ils été construits pour la même raison ?
 
 > [!INDICATION]
 > Pourquoi n'est-il pas un témoignage neutre (Nora, Halbwachs) : que sélectionne et que construit la mémoire officielle ?
 
 #### Solution
 
-Un monument — temple, statue, champ de bataille, bâtiment industriel — est une trace volontaire laissée par le passé dans l’espace présent : il rend visible ce qui serait autrement oublié. Pierre Nora (*Les Lieux de mémoire*, 1984-1992) analyse ces objets comme des « lieux » où une collectivité se reconnaît et se souvient. Le monument commémore, mais aussi embellit, ordonne, parfois impose une mémoire officielle.
+Un monument aux morts est conçu pour rappeler un passé. Un bâtiment industriel peut, lui, devenir un monument lorsque des générations ultérieures décident d’y reconnaître une trace de leur histoire. La valeur commémorative peut donc être voulue dès l’origine ou acquise après coup. Pierre Nora (*Les Lieux de mémoire*, 1984-1992) analyse ces objets comme des « lieux » où une collectivité se reconnaît et se souvient. Le monument commémore, mais aussi embellit, ordonne, parfois impose une mémoire officielle.
 
 Mais le monument n’est pas un document neutre : il sélectionne ce qu’il montre. Halbwachs (*Les Cadres sociaux de la mémoire*, 1925) rappelait que la mémoire collective s’appuie sur des cadres spatiaux. Le monument est ainsi à la fois témoignage et construction : il fait exister le passé dans le présent, pour le meilleur et pour le pire. D’où l’histoire des monuments comme histoire des pouvoirs.
 
@@ -1055,25 +1081,25 @@ Mais le monument n’est pas un document neutre : il sélectionne ce qu’il mon
 > En quoi l'homme est-il le « roseau pensant » de Pascal : fragile et conscient de sa fragilité ?
 
 > [!INDICATION]
-> Comment Heidegger (être-pour-la-mort) et Levinas (vulnérabilité au visage de l'autre) pensent-ils cette fragilité comme condition, non défaut ?
+> Comparer la mortalité, la perte d’un emploi et la rupture d’un lien. Quelles réponses appellent-elles ?
 
 #### Solution
 
-Pascal (*Pensées*, 1670) décrit l’homme comme un « roseau pensant » : le plus fragile des êtres, mais qui pense sa fragilité — et c’est dans cette conscience que réside sa dignité. L’existence est fragile parce qu’elle tient à peu de chose : santé, sécurité, amour des autres, elle peut se perdre à chaque instant. Heidegger (*Être et Temps*, 1927) nomme cette structure l’« être-pour-la-mort » : exister, c’est être toujours déjà exposé à la perte de soi.
+Pascal (*Pensées*, 1670) décrit l’homme comme un « roseau pensant » : le plus fragile des êtres, mais qui pense sa fragilité — et c’est dans cette conscience que réside sa dignité. La perte d’un emploi peut, quant à elle, menacer le maintien dans un logement, les liens sociaux et la possibilité de se projeter. Une existence peut ainsi être ébranlée dans plusieurs de ses dimensions alors que la vie biologique se poursuit.
 
-Levinas (*Totalité et Infini*, 1961) fait de la vulnérabilité le visage même de l’autre, qui me met en question avant que je ne le choisisse. La fragilité n’est donc pas une imperfection à réparer : elle est la condition de la relation, du soin, de la responsabilité. Exister, c’est être exposé — et c’est pourquoi exister engage.
+Chez Levinas (*Totalité et Infini*, 1961), l’exposition d’autrui dans le visage sollicite ma responsabilité. Reconnaître notre dépendance réciproque donne un sens au soin. Il importe alors de distinguer la vulnérabilité de tout être mortel et la précarité qu’une organisation sociale peut aggraver ou réduire. Une protection contre la perte de logement peut empêcher qu’une fragilité n’en entraîne plusieurs autres.
 
 ### Q72 — « Peut-on dire que les animaux existent ? »
 
 > [!INDICATION]
-> Quels degrés d'existence distingue Aristote (âme végétative, sensitive, intellective) ?
+> Chez Aristote, quelle faculté suffit pour distinguer l’animal de la plante ? Tous les animaux se déplacent-ils ?
 
 > [!INDICATION]
 > Que signifie chez Heidegger que l'animal est « pauvre en monde », et que critique Derrida dans la catégorie d'« animal » ?
 
 #### Solution
 
-Aristote (*De l’âme*, 414-415 av. J.-C.) définit l’animal par une âme sensitive : il vit, sent, se meut — l’animal existe donc pleinement, mais à un degré inférieur à l’homme, qui seul pense (âme intellective). Heidegger (*Les Concepts fondamentaux de la métaphysique*, 1929-1930) radicalise la question : l’animal est « pauvre en monde », privé de l’ouverture au étant qui caractérise l’homme ; il existe, mais non dans la clairière de l’être.
+Au sens où exister signifie être réel, la réponse ne fait guère de doute. Aristote (*De l’âme*, II, 2-3) distingue les facultés du vivant. La sensation, au moins le toucher, caractérise l’animal, même lorsqu’il ne se déplace pas. Cette différence entre manières de vivre n’établit aucun degré de réalité. La question change si l’on réserve l’existence au rapport à son propre être. Dans son cours de 1929-1930, Heidegger dit l’animal « pauvre en monde » parce que, selon lui, il n’accède pas à l’étant comme tel.
 
 Derrida (*L’Animal que donc je suis*, 2006) déconstruit cette hiérarchie : le mot « animal » recouvre une multiplicité d’êtres que nous avons enfermés sous un même nom pour nous définir. Dire que les animaux existent, c’est refuser de réduire l’existence à la pensée : exister, c’est aussi sentir, souffrir, être exposé — et sur ce terrain, l’animal existe éminemment.
 
@@ -1083,69 +1109,72 @@ Derrida (*L’Animal que donc je suis*, 2006) déconstruit cette hiérarchie : l
 > Quels objets (techniques, consommations, manières d'habiter) l'histoire matérielle ajoute-t-elle aux batailles et traités ?
 
 > [!INDICATION]
-> Quels auteurs la fondent (Braudel, Febvre, les Annales, Marx) et que lit-on dans les prix du blé ou les navires ?
+> Étudier la diffusion du pain de blé exige-t-il de faire des rapports de production le principe de toute explication ?
 
 #### Solution
 
-L’histoire matérielle étudie les objets, les techniques, les consommations, les manières de manger, de s’habiller, d’habiter : tout ce par quoi les sociétés matérialisent leur existence. Braudel (*Civilisation matérielle, économie et capitalisme, XVe-XVIIIe siècle*, 1967) en a fait une histoire totale du quotidien, où les grandes structures économiques s’enracinent dans la vie matérielle des hommes.
+L’histoire matérielle étudie les objets, les techniques, les consommations, les manières de manger, de s’habiller, d’habiter : tout ce par quoi les sociétés matérialisent leur existence. Braudel (*Civilisation matérielle, économie et capitalisme, XVe-XVIIIe siècle*, 1979) en a fait une histoire totale du quotidien, où les grandes structures économiques s’enracinent dans la vie matérielle des hommes.
 
-Fernand Braudel, Lucien Febvre et les Annales ont renouvelé l’histoire par là : non plus seulement des batailles et des traités, mais des prix du blé, des navires, des moulins. Marx fondait de même l’histoire dans les rapports de production matériels. L’histoire matérielle montre que le progrès et les crises se lisent aussi dans les choses. Elle restitue la densité concrète des vies passées.
+Les historiens des Annales ont ainsi élargi l’enquête aux prix du blé, aux navires ou aux moulins. Confronter le prix du blé aux salaires permet de mesurer ce que son renchérissement change pour des ménages différents. Une telle histoire peut éclairer les rapports de production étudiés par Marx sans présupposer qu’ils expliquent toute transformation historique. Elle restitue la densité concrète des vies passées.
 
 ### Q74 — « Téléologie et histoire »
 
 > [!INDICATION]
-> Qu'est-ce qu'une téléologie (fin visée) appliquée à l'histoire : chez Kant (idée régulatrice), Hegel (progrès de la liberté) ?
+> Distinguer la fin que poursuit un acteur et celle qu’un interprète attribue à l’ensemble de l’histoire.
 
 > [!INDICATION]
-> Pourquoi Marx et Benjamin dénoncent-ils cette téléologie comme idéologie des vainqueurs ?
+> Comment faire de la liberté un principe de lecture sans tenir chaque victoire pour un progrès ?
 
 #### Solution
 
-Kant (*Critique de la faculté de juger*, 1790) fonde la téléologie comme idée régulatrice : penser la nature et l’histoire comme tendant vers une fin (la paix perpétuelle, la moralisation de l’espèce) est nécessaire à la raison, sans être connaissable comme un fait. Hegel (*Leçons sur la philosophie de l’histoire*, 1822-1837) va plus loin : l’histoire du monde est le progrès de la conscience de la liberté, qui a un terme — l’État rationnel.
+Une téléologie rend intelligible un processus à partir de la fin vers laquelle il tendrait. Les acteurs poursuivent des objectifs, mais rien n’établit d’emblée que leur diversité concoure à une fin commune. Dans l’*Idée d’une histoire universelle au point de vue cosmopolitique* (1784), Kant cherche un fil conducteur qui permette de lire jusque dans les antagonismes la formation d’un ordre juridique commun.
 
-Mais Marx renverse la téléologie hégélienne : l’histoire n’a pas de sens donné d’avance, elle se fait dans les rapports de production réels. Et Benjamin (« Sur le concept d’histoire », 1940) dénonce l’idée de progrès comme idéologie des vainqueurs. La téléologie en histoire reste aujourd’hui une hypothèse interprétative, non une loi : on peut raconter l’histoire comme marche vers l’émancipation, ou comme suite d’événements sans direction.
+Hegel (*Leçons sur la philosophie de l’histoire*) va plus loin en comprenant l’histoire du monde comme progrès dans la conscience de la liberté. Mais Benjamin (« Sur le concept d’histoire », 1940) rappelle ce que le récit d’un progrès continu risque d’effacer des défaites et des possibles écartés. Une fin peut orienter l’enquête à condition qu’on examine aussi ce qui résiste à cette orientation.
 
 ### Q75 — « Exister, est-ce exister contre ? »
 
 > [!INDICATION]
-> Quels penseurs font de l'existence un combat (Hegel, lutte pour la reconnaissance ; Nietzsche, volontés de puissance) ?
+> Dans la lutte pour la reconnaissance, que perdrait le vainqueur si l’autre disparaissait ?
 
 > [!INDICATION]
-> Quels penseurs montrent le coût de ce « contre » (Freud, malaise de la civilisation) ou en proposent un autre sens (Aristote, activité vertueuse) ?
+> La valeur que l’on défend se réduit-elle au refus de ce que l’adversaire impose ?
 
 #### Solution
 
-Hegel (*Phénoménologie de l’Esprit*, 1807) fonde la conscience de soi dans la lutte pour la reconnaissance : c’est dans le risque de sa vie contre une autre conscience que le sujet s’affirme. Exister comme sujet, c’est exister contre. Nietzsche (*Généalogie de la morale*, 1887) décrit de même la morale comme un ressentiment, une révolte des faibles contre les forts — l’existence y est combat de volontés de puissance.
+Hegel (*Phénoménologie de l’Esprit*, 1807) fonde la conscience de soi dans la lutte pour la reconnaissance : c’est dans le risque de sa vie contre une autre conscience que le sujet s’affirme. Mais si l’autre disparaît ou n’est plus libre de reconnaître, la victoire compromet le résultat recherché. L’affirmation de soi a besoin de celui-là même auquel elle s’oppose.
 
-Mais Freud (*Malaise dans la culture*, 1930) montre le coût de cette existence contre : la civilisation réprime les pulsions, et le malaise naît de ce conflit. À l’inverse, Aristote fait de la vie bonne une activité conforme à la vertu (*Éthique à Nicomaque*, 330 av. J.-C.), non une opposition. Exister contre, c’est peut-être exister pleinement comme sujet — mais au prix d’un conflit qu’il faut penser, avec Hegel, Marx et Freud.
+Nietzsche (*Généalogie de la morale*, I, § 10) distingue une évaluation qui part de l’affirmation de soi et une morale du ressentiment qui commence par nier l’adversaire. Refuser une injustice peut rendre à quelqu’un la capacité d’orienter sa vie. Mais si son projet se définit tout entier par ce refus, l’adversaire en fixe encore les termes. L’opposition peut donc être une condition d’émancipation sans définir à elle seule l’existence.
 
 ### Q76 — « L’existence est-elle contingente ? »
 
 > [!INDICATION]
-> Chez Leibniz, quelle différence entre vérités nécessaires et vérités de fait : l'existence appartient à quelle catégorie ?
+> Pour établir que l’existence d’une chose est contingente, faut-il montrer qu’elle est possible ou que son absence l’est ?
 
 > [!INDICATION]
-> Comment Hume fonde-t-il la contingence de la causalité, et Sartre celle de l'existence (« de trop ») ?
+> Distinguer chez Leibniz la raison suffisante d’un fait et la nécessité logique. Que fait éprouver la racine du marronnier chez Sartre ?
 
 #### Solution
 
-Leibniz (*Monadologie*, 1714) distingue vérités nécessaires (de raison) et vérités de fait (contingentes) : ce qui arrive aurait pu ne pas arriver, et Dieu a choisi le meilleur des mondes possibles parmi une infinité de possibles. L’existence est donc contingente au sens logique : elle n’implique aucune contradiction, mais rien ne l’imposait.
+Leibniz (*Monadologie*, 1714) distingue vérités nécessaires (de raison) et vérités de fait (contingentes) : ce qui arrive aurait pu ne pas arriver, et Dieu a choisi le meilleur des mondes possibles parmi une infinité de possibles. L’existence d’une chose de ce monde est contingente si sa non-existence n’implique pas de contradiction. Elle peut néanmoins avoir une raison suffisante. Leibniz place la raison ultime de la série des choses contingentes dans un être nécessaire, Dieu.
 
-Hume (*Enquête sur l’entendement humain*, 1748) fonde cette contingence sur l’expérience : entre deux faits, nulle raison ne force la liaison causale, que l’habitude seule affirme. Sartre radicalisera : l’existence précède l’essence, elle est « de trop », jetée dans le monde sans raison (*La Nausée*, 1938). Contingente, l’existence n’en est pas moins lourde : c’est parce que rien ne la fonde que nous en sommes responsables.
+Hume (*Enquête sur l’entendement humain*, 1748) fait observer que l’on peut concevoir sans contradiction le contraire d’un fait, même si l’habitude nous fait attendre sa répétition. Cette analyse de nos inférences laisse ouverte la question d’une raison ultime. Dans *La Nausée* (1938), Sartre donne à éprouver devant une racine de marronnier la gratuité du simple fait d’être. On peut ainsi établir la contingence de telle existence sans avoir prouvé que tout ce qui existe est sans raison.
 
 ### Q77 — « Exister en tant que groupe social »
 
 > [!INDICATION]
-> Pourquoi Aristote dit-il que l'homme est un « animal politique » : que gagne l'individu à la vie en société ?
+> Une même catégorie statistique suffit-elle à constituer un groupe ?
 
 > [!INDICATION]
-> Que ajoutent Hegel (reconnaissance), Durkheim (fait social) et Marx (exister en classe) à cette idée ?
+> Comparer des salariés soumis aux mêmes conditions et des salariés qui formulent une revendication commune.
 
 #### Solution
 
-Aristote (*La Politique*, 335 av. J.-C.) fonde la cité sur la nature : l’homme est un « animal politique », qui ne peut vivre et se réaliser qu’en société. Hegel (*Principes de la philosophie du droit*, 1821) montre que la reconnaissance de soi passe par l’autre : c’est dans la famille, la société civile et l’État que l’individu devient réellement libre.
+Des individus peuvent occuper une même position sans se connaître ni agir ensemble. Dans *Misère de la philosophie* (1847), Marx distingue la situation que la concurrence et le salariat font aux travailleurs et l’unité qu’ils acquièrent dans la lutte. Une condition commune fait déjà exister une classe dans ses rapports au capital. La coalition lui permet de se constituer pour elle-même.
 
-Durkheim (*De la division du travail social*, 1893) fait de la société un fait sui generis, irréductible à ses membres : exister en groupe, c’est participer à une vie collective qui nous dépasse et nous constitue. Marx ajoute que ce groupe n’est pas neutre : on existe en classe, dans des rapports de production déterminés. Exister en tant que groupe social, c’est donc exister dans des médiations — langage, travail, institutions — qui font notre humanité.
+Encore faut-il pouvoir parler et décider au nom du groupe. Une assemblée, des règles de vote ou des délégués rendent possible une action qui se poursuit malgré le remplacement de certains membres. Mais un porte-parole peut aussi imposer sa propre définition du collectif. Il faut donc distinguer l’existence sociale d’un groupe, sa conscience de lui-même et sa capacité à se représenter.
+
+> [!PIEGE]
+> Repartir des mots « en tant que ». Montrer que chacun a besoin des autres répondrait plutôt à la Q83. Ici, il faut expliquer en quel sens un collectif existe, même quand certains de ses membres se retirent.
 
 ### Q78 — « L’existence est-elle un objet pour la raison ? »
 
@@ -1153,13 +1182,13 @@ Durkheim (*De la division du travail social*, 1893) fait de la société un fait
 > Que répond Kant : l'existence est-elle un prédicat réel qu'on pourrait ajouter à un concept ?
 
 > [!INDICATION]
-> Pourquoi Heidegger dit-il que l'existence n'est pas un étant parmi les étants, et Sartre qu'elle précède l'essence ?
+> Chez Heidegger, distinguer celui qui s’interroge sur son être et sa manière d’exister.
 
 #### Solution
 
 Kant (*Critique de la raison pure*, 1781) a montré que l’existence n’est pas un prédicat réel : dire « quelque chose existe », ce n’est pas ajouter une propriété à un concept, c’est poser une réalité hors du seul jeu des concepts. La raison ne « contient » donc pas l’existence ; elle la constate dans l’expérience.
 
-Heidegger (*Être et Temps*, 1927) reproche à la métaphysique d’avoir traité l’être comme un étant parmi les étants : l’existence (l’être-là) n’est pas un objet, elle est le mode d’être de celui qui se rapporte à son être. Pour Sartre, l’existence précède l’essence : la raison ne la déduit de rien, elle la constate comme facticité. L’existence est donc ce que la raison peut penser, mais jamais posséder comme un objet.
+Heidegger (*Être et Temps*, 1927) reproche à la métaphysique d’avoir traité l’être comme un étant parmi les étants : l’existence est le mode d’être de l’être-là, qui se rapporte à son propre être en envisageant ses possibilités. Pour Sartre, l’existence précède l’essence : la raison ne la déduit de rien, elle la constate comme facticité. L’existence peut donc faire l’objet d’une enquête rationnelle si l’on distingue établir qu’une chose existe et comprendre comment un sujet existe.
 
 ### Q79 — « Raconter son histoire »
 
@@ -1167,13 +1196,13 @@ Heidegger (*Être et Temps*, 1927) reproche à la métaphysique d’avoir trait�
 > Pourquoi l'identité personnelle est-elle narrative chez Ricœur : que fait le récit de l'existence ?
 
 > [!INDICATION]
-> Quels modèles de récit de soi trouve-t-on chez Augustin, Rousseau et Benjamin (« Le Narrateur ») ?
+> À qui Augustin adresse-t-il ses *Confessions* ? En quoi le destinataire influe-t-il sur le récit ?
 
 #### Solution
 
-Ricœur (*Soi-même comme un autre*, 1990) répond que l’identité personnelle est narrative : je ne sais qui je suis que par les histoires que je me raconte, où je mets en intrigue mes actes, mes épreuves, mes rencontres. Raconter son histoire, c’est se donner une forme, une continuité, un sens — c’est exister comme « soi-même ».
+Ricœur (*Soi-même comme un autre*, 1990) répond que l’identité personnelle est narrative : je découvre qui je suis dans les histoires que je me raconte, où je mets en intrigue mes actes, mes épreuves, mes rencontres. Raconter son histoire, c’est se donner une forme, une continuité, un sens — c’est exister comme « soi-même ».
 
-Benjamin (« Le Narrateur », 1936) montre que le récit relie l’expérience vécue à la communauté : raconter, c’est partager ce qui sans cela resterait muet. Augustin (*Confessions*, 397-400) invente le genre autobiographique pour dire une vie devant Dieu. Mais le récit peut aussi se fermer sur soi, se mentir : raconter son histoire, c’est déjà l’interpréter — et se choisir.
+Benjamin (« Le Narrateur », 1936) montre que le récit relie l’expérience vécue à la communauté : raconter, c’est partager ce qui sans cela resterait muet. Augustin (*Confessions*, 397-400) raconte sa vie en s’adressant à Dieu. La conversion oriente rétrospectivement la sélection de ses souvenirs. Mais le récit peut aussi se fermer sur soi, se mentir : raconter son histoire, c’est déjà l’interpréter — et se choisir.
 
 ### Q80 — « Les grands hommes et l’histoire »
 
@@ -1181,53 +1210,53 @@ Benjamin (« Le Narrateur », 1936) montre que le récit relie l’expérience v
 > Quelle thèse de Carlyle (1841) fait des grands hommes les moteurs de l'histoire ?
 
 > [!INDICATION]
-> Comment Hegel nuance-t-il (les grands hommes, instruments de l'Esprit), et Marx et Tolstoï renversent-ils la perspective (les masses, les circonstances) ?
+> Comparer la place faite à Napoléon chez Hegel et chez Tolstoï. Une explication par les circonstances exclut-elle l’initiative ?
 
 #### Solution
 
-Carlyle (*On Heroes, Hero-Worship, and the Heroic in History*, 1841) célèbre les grands hommes comme les véritables moteurs de l’histoire : c’est leur génie qui fait avancer les peuples. Hegel (*Leçons sur la philosophie de l’histoire*, 1822-1837) nuance : les grands hommes sont les « instruments » de l’Esprit du monde ; ils réalisent sans le savoir le progrès de la liberté, par la « ruse de la raison ».
+Carlyle (*On Heroes, Hero-Worship, and the Heroic in History*, 1841) célèbre les grands hommes comme les véritables moteurs de l’histoire : c’est leur génie qui fait avancer les peuples. Hegel (*Leçons sur la philosophie de l’histoire*, édition posthume de 1837) nuance : les grands hommes sont les « instruments » de l’Esprit du monde ; ils saisissent les possibilités de leur époque sans nécessairement savoir en quoi leurs actes servent le progrès de la liberté. C’est la « ruse de la raison ».
 
-Marx et Tolstoï (*Guerre et Paix*, 1869) renversent la perspective : ce ne sont pas les grands hommes qui mènent, mais les masses, les tendances profondes, les rapports de forces ; Napoléon n’était que l’instrument des circonstances. Plekhanov (*La Question du rôle de l’individu dans l’histoire*, 1898) tente la synthèse : l’individu agit dans des conditions données, et son rôle dépend de sa place dans les rapports sociaux. Les grands hommes font l’histoire, mais dans des limites qu’ils ne choisissent pas.
+Tolstoï (*Guerre et Paix*, 1869) renverse la perspective. Les ordres de Napoléon n’expliquent pas à eux seuls le cours d’une bataille, qui résulte d’une multitude d’actions et de circonstances. Dans son essai de 1898 sur le rôle de l’individu dans l’histoire, Plekhanov tente la synthèse : l’individu agit dans des conditions données, et son rôle dépend de sa place dans les rapports sociaux. Les grands hommes font l’histoire, mais dans des limites qu’ils ne choisissent pas.
 
 ### Q81 — « Que perçoit-on de l’existence d’autrui ? »
 
 > [!INDICATION]
-> Percevons-nous autrui directement (Merleau-Ponty, Husserl) ou à travers un regard qui nous juge (Sartre) ?
+> Quand je vois un geste de colère, qu’est-ce qui m’est donné du vécu d’autrui ?
 
 > [!INDICATION]
-> Que change Levinas : le visage d'autrui comme appel éthique précédant toute perception ?
+> Comparer l’expression corporelle, l’expérience d’être regardé et la responsabilité envers l’autre.
 
 #### Solution
 
-Merleau-Ponty (*Phénoménologie de la perception*, 1945) décrit l’expérience d’autrui comme une perception directe mais incarnée : je vois dans le corps de l’autre un comportement, un regard, et j’y lis une conscience, parce que son corps est le mien propre en situation. Husserl (*Méditations cartésiennes*, 1929) analyse plus patiemment la constitution de l’autre comme analogon de mon propre corps dans l’expérience originaire.
+Merleau-Ponty (*Phénoménologie de la perception*, 1945) décrit l’expérience d’autrui comme une perception incarnée. Je perçois la colère dans un geste, sans avoir à la déduire d’un déplacement du bras. Mon propre pouvoir de faire des gestes rend celui d’autrui intelligible. Mais son corps demeure distinct du mien. Husserl (*Méditations cartésiennes*, 1931, Ve méditation) explique comment cette analogie rend présente à travers le corps d’autrui une expérience que je ne vis jamais à sa place.
 
-Sartre (*L’Être et le Néant*, 1943) radicalise : autrui m’est donné d’abord comme un regard qui me juge et me fixe comme objet — « l’enfer, c’est les autres » dans *Huis clos* (1944). Entre ces pôles, Levinas (*Totalité et Infini*, 1961) fonde l’éthique sur le visage d’autrui, qui m'ordonne avant toute perception. Percevoir l’existence d’autrui, c’est donc toujours la recevoir — par le corps, le regard ou le visage — jamais la posséder.
+Chez Sartre (*L’Être et le Néant*, 1943), éprouver la honte, c’est aussi découvrir que je peux être objet pour un autre sujet. Les situations sociales modulent cette visibilité. Ne voir dans quelqu’un que sa fonction peut rendre son travail visible et sa fatigue imperceptible. Levinas (*Totalité et Infini*, 1961) souligne que le visage d’autrui sollicite ma responsabilité au-delà des traits observables. La perception ouvre sur une existence sans en épuiser le sens.
 
 ### Q82 — « Peut-on prouver une existence ? »
 
 > [!INDICATION]
-> Quelles « preuves » de l'existence Descartes avance-t-il (cogito, Dieu, monde extérieur) et quelle limite Kant y apporte-t-il ?
+> Dans quel type de preuve suffit-il de produire un exemple qui satisfait une définition ?
 
 > [!INDICATION]
-> Pour l'existence d'autrui, pourquoi parle-t-on plutôt d'une évidence originaire (Husserl) ou d'un conflit (Sartre) que d'une démonstration ?
+> Comparer une preuve mathématique, la certitude du sujet qui doute et les documents par lesquels une institution reconnaît une personne.
 
 #### Solution
 
-Descartes (*Méditations métaphysiques*, 1641) prouve l’existence de Dieu par l’idée que j’en ai, et celle du monde extérieur contre le doute méthodique : la véracité divine garantit que mes perceptions claires ne me trompent pas. Kant (*Critique de la raison pure*, 1781) discute la « preuve » de l’existence de Dieu et montre qu’on ne prouve pas une existence par des concepts, seulement par l’expérience.
+En mathématiques, produire le nombre 2 suffit à prouver qu’il existe un nombre premier pair. Il serait pourtant vain de déduire de la seule définition d’une ville qu’elle a été bâtie. Descartes (*Méditations métaphysiques*, 1641, V) soutient que l’existence appartient nécessairement à l’essence de Dieu. Kant (*Critique de la raison pure*, 1781) conteste ce passage du concept au réel. Poser l’existence d’une chose n’enrichit pas son concept.
 
-Pour l’existence d’autrui, la question se déplace : Husserl et Merleau-Ponty en font une évidence originaire, non une démonstration. Sartre montre que la conscience d’autrui se donne dans le conflit du regard. Prouver une existence, au fond, c’est la rapporter à une expérience qui l’atteste : le cogito prouve ma propre existence ; celle des autres se donne dans la rencontre. L’existence se constate plus qu’elle ne se prouve.
+Ma propre existence a une autre évidence. La tentative même d’en douter l’atteste, comme le montre la deuxième *Méditation*. Pour établir devant autrui l’existence passée d’une personne, on peut en revanche recouper un acte de naissance et des témoignages. L’absence d’un document ne suffit pas à effacer une vie. Une preuve d’existence est donc possible, mais sa force dépend de l’objet et du type d’attestation requis.
 
 ### Q83 — « Exister, est-ce exister avec autrui ? »
 
 > [!INDICATION]
-> Pourquoi Heidegger dit-il que l'être-là est d'emblée « être-avec » (Mitsein) et Buber que la relation est « Je-Tu » ?
+> Que signifie pour Heidegger être avec autrui, même dans la solitude ? Comment Buber distingue-t-il deux modes de relation ?
 
 > [!INDICATION]
 > Pourquoi Levinas fait-il de l'autre une priorité (le visage m'appelle), et Sartre un conflit (le regard) ?
 
 #### Solution
 
-Heidegger (*Être et Temps*, 1927) montre que l’être-là est d’emblée « être-avec » (Mitsein) : je ne suis jamais seul dans le monde, mais toujours déjà avec d’autres, dans l’« on » de la quotidienneté. Buber (*Je et Tu*, 1923) fonde la relation sur le « Tu » : exister vraiment, c’est entrer en relation, non utiliser l’autre comme un « Cela ».
+Heidegger (*Être et Temps*, 1927) montre que l’être-là est d’emblée « être-avec » (Mitsein) : même seul, j’habite un monde où les autres ont déjà leur place. L’absence d’un proche se fait sentir parce que la relation demeure possible. Buber (*Je et Tu*, 1923) fonde la relation sur le « Tu » : exister vraiment, c’est entrer en relation, non utiliser l’autre comme un « Cela ».
 
 Levinas (*Totalité et Infini*, 1961) pousse plus loin : l’autre me précède, son visage m’appelle à responsabilité avant toute liberté. Sartre, inversement, voit dans le regard d’autrui un conflit. Exister avec autrui, c’est donc partager le monde, mais aussi se heurter à l’autre. L’existence humaine est irréductiblement plurielle : je suis dans un monde commun, fait d’autres existences.
 
@@ -1237,27 +1266,30 @@ Levinas (*Totalité et Infini*, 1961) pousse plus loin : l’autre me précède,
 > Que répond Camus au « pourquoi vivre » : y a-t-il un sens donné de l'existence ?
 
 > [!INDICATION]
-> Et Pascal (divertissement), Kant (devoir, dignité morale), les religions : quelles « raisons » propose-t-on traditionnellement ?
+> Distinguer une justification de l’existence entière et une raison de s’engager dans une action ou une relation.
 
 #### Solution
 
 Camus (*Le Mythe de Sisyphe*, 1942) pose la question au plus net : la vie vaut-elle la peine d’être vécue ? Pour lui, il n’y a pas de raison suprême ; il faut imaginer Sisyphe heureux, c’est-à-dire vivant sans attendre de justification extérieure. Pascal (*Pensées*, 1670) voyait dans le divertissement la fuite de cette question : l’homme cherche des raisons d’exister dans le bruit du monde.
 
-Pourtant Kant (*Fondements de la métaphysique des mœurs*, 1785) fait du devoir une raison d’agir qui ne dépend d’aucun bonheur : la dignité morale donne à l’existence sa valeur. Et pour les religions, c’est Dieu qui fonde le sens de la vie. Se donner des raisons d’exister, c’est peut-être le propre de l’homme : exister, c’est toujours déjà chercher pourquoi.
+Pourtant Kant (*Fondements de la métaphysique des mœurs*, 1785) fait du devoir une raison d’agir indépendante du bonheur. Tenir une promesse peut ainsi orienter ma vie sans que j’aie d’abord à justifier mon existence entière. Se donner des raisons d’exister peut signifier reconnaître et choisir de tels engagements. Ils aident à vivre, mais leur présence ne saurait conditionner la valeur d’une personne.
 
 ### Q85 — « Le sujet de l’histoire »
 
 > [!INDICATION]
-> Quels candidats au titre de « sujet de l'histoire » : l'Esprit chez Hegel, l'homme chez Vico, les rapports de production chez Marx ?
+> Distinguer ce dont traite un récit, l’agent auquel est attribuée une action et celui qui la raconte.
 
 > [!INDICATION]
-> Pourquoi Foucault dissout-il le sujet au profit des discours et des pouvoirs : le sujet de l'histoire est-il donné ou construit ?
+> Les sujets d’une histoire des ouvriers doivent-ils former un acteur unique ? Que change l’échelle de l’enquête ?
 
 #### Solution
 
-Hegel (*Phénoménologie de l’Esprit*, 1807) fait de l’Esprit (Geist) le sujet de l’histoire : l’histoire du monde est le progrès de la conscience de la liberté réalisée par les peuples. Pour Vico (*Scienza nuova*, 1725), le sujet de l’histoire, c’est l’homme lui-même : le vrai est le fait, l’histoire humaine est faite par les hommes et donc connaissable par eux.
+Le sujet d’une histoire peut d’abord désigner son thème. Une histoire de l’industrialisation traite d’un processus qui ne décide de rien. Demander qui en est le sujet agissant, c’est chercher à qui imputer des initiatives. Les ouvriers peuvent être à la fois ceux dont on parle et, lorsqu’ils se mobilisent, les auteurs d’une transformation collective.
 
-Marx déplace le sujet : ce sont les rapports de production, les classes, les modes de production qui « font » l’histoire, les individus n’étant que leurs agents. Foucault dissout le sujet au profit des discours et des pouvoirs qui parlent à travers nous. Aujourd’hui, on parle volontiers de sujets pluriels — les peuples, les générations, les groupes — plutôt que d’un Sujet majuscule. Le « sujet de l’histoire » est celui qui la fait et la dit ; il n’est jamais donné d’avance.
+Faut-il pour autant un sujet unique à l’histoire universelle ? Hegel (*Leçons sur la philosophie de l’histoire*) l’unifie par le développement de l’Esprit dans la conscience de sa liberté. Dans *Le 18 Brumaire* (1852), Marx part des hommes qui agissent dans des conditions héritées et à travers des conflits de classes. L’unité que donne l’historien à son récit n’implique donc ni l’unicité des acteurs ni leur maîtrise de l’ensemble du processus.
+
+> [!METHODE]
+> Faire varier le sens de « sujet » sur un exemple unique. Une grève peut être le sujet d’un livre, les grévistes les sujets d’une action collective et un témoin le narrateur de cette action. À quelles conditions ces rôles coïncident-ils ?
 
 ### Q86 — « Toute narration est-elle histoire ? »
 
@@ -1269,37 +1301,37 @@ Marx déplace le sujet : ce sont les rapports de production, les classes, les mo
 
 #### Solution
 
-Aristote (*Poétique*, 335 av. J.-C.) distingue déjà le récit vrai de la fiction : l’historien dit ce qui a eu lieu, le poète ce qui pourrait avoir lieu. Mais Ricœur (*Temps et Récit*, 1983-1985) montre que le récit historique partage avec la fiction la mise en intrigue : même travail de configuration du temps. La différence tient à la référence : l’histoire prétend dire le réel passé, la fiction non.
+Aristote (*Poétique*, chapitre 9) distingue déjà le récit vrai de la fiction : l’historien dit ce qui a eu lieu, le poète ce qui pourrait avoir lieu. Mais Ricœur (*Temps et Récit*, 1983-1985) montre que le récit historique partage avec la fiction la mise en intrigue : même travail de configuration du temps. La différence tient à la référence : l’histoire prétend dire le réel passé, la fiction non.
 
-White (*Metahistory*, 1973) va jusqu’à dire que la forme narrative est commune aux deux, et que la frontière passe par la prétention référentielle et la preuve documentaire. Toute narration n’est donc pas histoire : il faut le contrat de vérité avec les traces du passé. Mais toute histoire est narration : on ne fait pas de l’histoire sans raconter.
+White (*Metahistory*, 1973) étudie les formes littéraires de l’écriture historique. Une même forme tragique peut organiser un roman et un récit de révolution. Pour relever de l’enquête historique, ce dernier doit exposer ses affirmations au contrôle des sources. Ainsi, si toute narration raconte une histoire au sens courant, seule celle qui s’engage à établir le passé à partir de traces vérifiables peut prétendre à la connaissance historique.
 
 ### Q87 — « Être inexistant »
 
 > [!INDICATION]
-> « Être inexistant » au sens commun (ne compter pour personne) : quelles analyses en donne Sartre (le regard qui m'objective) et Hegel (le maître et l'esclave) ?
+> Une personne peut-elle se dire inexistante dans une réunion à laquelle elle a pourtant assisté ?
 
 > [!INDICATION]
-> Au sens ontologique (le non-être), pourquoi Parménide excluait-il l'inexistant du réel, et Heidegger en fait-il un étant ?
+> Comparer la négation de l’existence d’un objet et le refus de reconnaître la parole d’une personne.
 
 #### Solution
 
-« Être inexistant », pour le sens commun, c’est ne compter pour personne, vivre sans trace ni reconnaissance : Sartre (*L’Être et le Néant*, 1943) dirait que c’est subir le regard d’autrui qui me réduit à un objet, m’« anéantit » dans mon être-pour-autrui. Hegel a montré que le maître réduit l’esclave à n’être que pour lui.
+Dans une phrase comme « le pont annoncé est inexistant », on nie qu’un objet réponde à une description. Pouvoir parler de ce pont ne suffit pas à en faire un être doté de la propriété d’inexistence. La difficulté que signale Parménide à propos du non-être invite précisément à ne pas faire du rien une chose.
 
-Mais philosophiquement, l’inexistant, c’est d’abord le néant : Parménide excluait le non-être du réel. Pour Heidegger, l’« inexistant » n’est pas un étant : l’existence ne se mesure pas à la visibilité. Être inexistant, c’est peut-être le sort de ceux que l’histoire et les autres oublient — d’où l’importance de raconter, de commémorer, de donner existence par le récit à ceux qui n’en ont pas.
+À l’inverse, se dire inexistant dans une assemblée suppose qu’on y était présent. On peut y avoir parlé sans que personne ne tienne compte de ce qu’on disait. La réflexion de Hegel sur la reconnaissance permet de saisir cet écart entre présence et pouvoir de compter aux yeux d’autrui. Dans cet usage, le terme exprime une privation de reconnaissance que les autres peuvent corriger.
 
 ### Q88 — « Vivre et exister »
 
 > [!INDICATION]
-> Exister (être en vie) et vivre (bien vivre) sont-ils synonymes chez Aristote (livre X de l'Éthique à Nicomaque) ?
+> Comparer les usages de « ce monument existe », « cette plante vit » et « je voudrais enfin vivre ».
 
 > [!INDICATION]
-> Que signifie exister pour Heidegger (être-pour-soi) et vivre pour Canguilhem (normativité dans un milieu) ?
+> Comment distinguer une activité vitale de la manière dont un sujet comprend et oriente sa vie ?
 
 #### Solution
 
-Aristote (*Éthique à Nicomaque*, 330 av. J.-C., livre X) distingue vivre et bien vivre : la vie n’est pas seulement persister (zoē), elle est activité selon la vertu (energeia), un « vivre bien » qui donne son sens à l’existence. Exister, c’est être en vie ; vivre, c’est déployer ses facultés dans une activité accomplie.
+Une montagne existe sans vivre. En revanche, vivre suppose d’exister et engage une activité propre. Canguilhem (*Le Normal et le Pathologique*, 1966) montre que le vivant institue des normes dans son rapport au milieu. Ce qui le nourrit ou le menace a une valeur pour lui. Cette activité vitale ne suffit pas à définir ce qu’Aristote appelle bien vivre, qui suppose de s’interroger sur la fin de nos actions.
 
-Heidegger (*Être et Temps*, 1927) oppose l’existence (mode d’être de l’homme) à la simple subsistance des choses : exister, c’est être pour soi, se rapporter à son propre être. Canguilhem (*Le Normal et le Pathologique*, 1943) ajoute que vivre, c’est normativité, c’est instituer ses propres valeurs dans son milieu. Vivre n’est donc pas exister : c’est exister bien, c’est-à-dire librement et selon ses normes propres.
+Dans *Être et Temps* (1927), Heidegger donne à l’existence un sens plus déterminé. L’être humain se rapporte à son être en se projetant vers des possibilités. Dire qu’on survit sans vraiment vivre dénonce ainsi la réduction de ces possibilités. La vie corporelle porte nos projets, dont la réalisation modifie en retour notre manière de vivre.
 
 ### Q89 — « Connaissance historique et action politique »
 
@@ -1307,41 +1339,44 @@ Heidegger (*Être et Temps*, 1927) oppose l’existence (mode d’être de l’h
 > De quoi a besoin l'homme politique selon Aristote (connaître les constitutions réelles) et Machiavel (les exemples de l'histoire) ?
 
 > [!INDICATION]
-> Que signifie la formule de Croce (toute histoire est contemporaine) pour le rapport entre passé et présent, et que distingue Weber (conviction vs responsabilité) ?
+> Comment distinguer, avec Croce et Weber, l’intérêt présent qui motive l’enquête et la responsabilité de la décision ?
 
 #### Solution
 
-Aristote (*La Politique*, 335 av. J.-C.) fonde la prudence (phronèsis) sur l’expérience : l’homme politique doit connaître les constitutions réelles et leurs histoires pour choisir la meilleure forme de gouvernement. Machiavel (*Le Prince*, 1513) pousse à l’extrême : connaître les exemples de l’histoire, c’est savoir ce qui réussit et ce qui échoue dans les affaires publiques.
+Aristote (*Éthique à Nicomaque*, VI) rapporte la prudence à l’expérience des cas particuliers. Dans *Les Politiques*, la comparaison des constitutions éclaire le choix d’institutions adaptées aux circonstances. Machiavel (*Le Prince*, rédigé en 1513) pousse à l’extrême : connaître les exemples de l’histoire, c’est savoir ce qui réussit et ce qui échoue dans les affaires publiques.
 
-Mais Croce (*Théorie et histoire de l’historiographie*, 1917) affirme que « toute histoire est contemporaine » : c’est le présent qui interroge le passé, et l’histoire naît d’un intérêt actuel. Weber (« Le Savant et le Politique », 1919) distingue alors deux éthiques : celle de la conviction et celle de la responsabilité, qui utilise la connaissance historique des conséquences possibles. La connaissance du passé éclaire l’action, sans la déterminer : elle élargit le champ du possible.
+Mais Croce (*Théorie et histoire de l’historiographie*, 1917) insiste sur l’actualité de l’enquête historique : c’est le présent qui interroge le passé, et l’histoire naît d’un intérêt actuel. Dans sa conférence de 1919 sur la vocation politique, Weber distingue éthique de conviction et éthique de responsabilité. Celle-ci oblige à considérer les conséquences prévisibles de nos actes. Un précédent aide à les envisager pourvu qu’on repère aussi ce qui distingue les situations. La connaissance du passé éclaire l’action, sans la déterminer : elle élargit le champ du possible.
 
 ### Q90 — « Les hommes savent-ils l’histoire qu’ils font ? »
 
 > [!INDICATION]
-> Que dit Marx (1852) du sens que les acteurs donnent à leur propre action : la font-ils en la sachant ?
+> Que savent les acteurs de leurs intentions, des conditions héritées et des effets collectifs de leurs actes ?
 
 > [!INDICATION]
-> Que signifie la « ruse de la raison » chez Hegel, et la thèse de Tolstoï sur les chefs et les masses dans l'histoire ?
+> Que signifie la « ruse de la raison » chez Hegel ? Comparer avec la critique du rôle attribué aux chefs chez Tolstoï.
 
 #### Solution
 
-Marx (*Le 18 Brumaire de Louis Bonaparte*, 1852) répond que les hommes font leur propre histoire sans en connaître le sens véritable : « ils ne le savent pas, mais ils la font ». Les acteurs croient poursuivre leurs intérêts privés, et c’est ainsi qu’ils réalisent des mouvements historiques qu’ils n’avaient pas visés. Hegel parlait de la « ruse de la raison » : les passions individuelles servent malgré elles le progrès de l’Esprit.
+Marx (*Le 18 Brumaire de Louis Bonaparte*, 1852) souligne que les hommes font leur histoire dans des circonstances héritées. Les révolutionnaires français empruntent à Rome des noms et des images pour donner sens à leur action. En se pensant par le passé, ils peuvent produire des mouvements historiques qu’ils n’avaient pas visés. Hegel parlait de la « ruse de la raison » : les passions individuelles servent malgré elles le progrès de l’Esprit.
 
-Tolstoï (*Guerre et Paix*, 1869) développe la même thèse contre l’héroïsation des chefs : personne, parmi les acteurs, ne maîtrise le cours des événements. L’histoire se sait après coup, par ceux qui la racontent : le sens historique est rétrospectif. Pourtant, cette ignorance n’abolit pas la responsabilité : agir sans savoir le sens de son acte, c’est précisément agir historiquement.
+Tolstoï (*Guerre et Paix*, 1869) critique à son tour l’héroïsation des chefs. Même un général ne maîtrise pas le cours des événements. L’histoire se sait après coup, par ceux qui la racontent : la portée d’une décision se précise avec ses effets. Pourtant, cette ignorance n’abolit pas la responsabilité : il reste possible de juger les motifs et les conséquences que les acteurs pouvaient raisonnablement prévoir.
+
+> [!PIEGE]
+> Distinguer la Q62, qui porte sur la capacité d’agir dans des circonstances héritées, et la Q90, qui demande ce que les acteurs savent de ce qu’ils font. Une limite de leur pouvoir n’implique pas, à elle seule, une ignorance.
 
 ### Q91 — « Les archives de l’histoire »
 
 > [!INDICATION]
-> Que sont les archives (traces écrites des institutions et des individus) et pourquoi faut-il les critiquer (Marc Bloch) ?
+> Que deviennent les documents entre leur production, leur conservation et leur usage comme preuves ?
 
 > [!INDICATION]
-> Que signifie chez Foucault que l'archive constitue le passé comme objet de savoir, et chez Derrida la « fièvre archivistique » ?
+> Comparer un registre et un témoignage sonore. Que faut-il savoir de chacun pour en apprécier la portée ?
 
 #### Solution
 
-Les archives sont les traces écrites laissées par les institutions et les individus : chartes, registres, comptes, correspondances. L’historien y trouve la matière première de son enquête, mais il doit les critiquer : toute archive est produite par un pouvoir, à une fin, et omet autant qu’elle conserve. Marc Bloch (*Apologie pour l’histoire ou Métier d’historien*, 1949) fonde la méthode critique des documents.
+Les archives rassemblent des documents produits ou reçus au cours d’une activité, qu’il s’agisse de chartes, de comptes, de correspondances, de photographies ou d’enregistrements. Leur production, leur tri et leur classement déterminent ce que l’historien pourra examiner. Un registre fiscal documente d’abord le travail d’une administration. Pour y étudier la population, il faut savoir qui échappait au recensement des contribuables.
 
-Foucault (*L’Archéologie du savoir*, 1969) montre que l’archive, c’est le système qui détermine ce qui peut être dit à une époque : l’archive ne reflète pas le passé, elle le constitue comme objet de savoir. Derrida (*Mal d’archives*, 1995) parle d’une « fièvre archivistique » : l’archive vise à tout conserver, mais la conservation elle-même transforme. Les archives font exister le passé, mais sous une forme instituée : d’où la nécessité de les interroger.
+Marc Bloch (*Apologie pour l’histoire ou Métier d’historien*, 1949) montre l’importance de cette critique des documents. Dans *Mal d’archive* (1995), Derrida interroge aussi le pouvoir de ceux qui gardent et organisent les archives. Leur autorité comme preuves dépend donc de la possibilité d’en retracer la provenance, d’identifier leurs lacunes et de confronter des sources indépendantes.
 
 ### Q92 — « L’histoire a-t-elle une fin ? »
 
@@ -1353,9 +1388,9 @@ Foucault (*L’Archéologie du savoir*, 1969) montre que l’archive, c’est le
 
 #### Solution
 
-Hegel (*Leçons sur la philosophie de l’histoire*, 1822-1837) pense l’histoire comme ayant un terme : le progrès de la conscience de la liberté aboutit à l’État rationnel, où l’histoire comme telle s’accomplit. Fukuyama (*La Fin de l’histoire et le Dernier Homme*, 1992) a repris l’idée après 1989 : la victoire des démocraties libérales serait la fin de l’histoire comme processus de rivalités idéologiques.
+Une fin peut être un but ou un terme. Hegel (*Leçons sur la philosophie de l’histoire*) comprend l’histoire du monde comme progrès dans la conscience de la liberté. Même un accomplissement de ce principe dans des institutions n’impliquerait pas la cessation des événements. Fukuyama (*La Fin de l’histoire et le Dernier Homme*, 1992) a repris l’idée après 1989 : la victoire des démocraties libérales serait la fin de l’histoire comme processus de rivalités idéologiques.
 
-Mais Condorcet (*Esquisse d’un tableau historique des progrès de l’esprit humain*, 1795) faisait déjà du progrès indéfini le sens de l’histoire : pas de fin, mais une perfectibilité sans limite. Benjamin (« Sur le concept d’histoire », 1940) dénonce l’idée même de progrès continu comme celle des vainqueurs. Kant (*Idée d’une histoire universelle*, 1784) en faisait une idée régulatrice, non une prophétie. L’histoire n’a de fin que celle que chaque époque lui prête.
+Mais Condorcet (*Esquisse d’un tableau historique des progrès de l’esprit humain*, 1795) faisait déjà du progrès indéfini le sens de l’histoire : la perfectibilité peut orienter le devenir sans fixer de terme à ses progrès. Benjamin (« Sur le concept d’histoire », 1940) dénonce l’idée même de progrès continu comme celle des vainqueurs. Kant (*Idée d’une histoire universelle*, 1784) en faisait une idée régulatrice, non une prophétie. Attribuer une finalité à l’histoire ne suffit donc ni à garantir sa réalisation ni à prédire son achèvement.
 
 ### Q93 — « Mythe et histoire »
 
@@ -1363,63 +1398,63 @@ Mais Condorcet (*Esquisse d’un tableau historique des progrès de l’esprit h
 > À quoi servent les mythes chez Platon (récits de l'au-delà, justice cosmique) et chez Lévi-Strauss (la pensée sauvage pense avec des images) ?
 
 > [!INDICATION]
-> Pourquoi Vico fonde-t-il l'histoire elle-même sur les mythes des peuples, et Eliade voit-il dans le mythe un temps sacré fondateur ?
+> Que peut-on apprendre d’un peuple à partir de ses mythes chez Vico ? Distinguer cet usage du récit et sa fonction fondatrice chez Eliade.
 
 #### Solution
 
-Pour Platon (*La République*, 375 av. J.-C.), le mythe (comme celui d’Er à la fin du *Phédon*) dit sous forme d’images ce que le discours conceptuel ne peut montrer : le destin des âmes, la justice cosmique. Lévi-Strauss (*La Pensée sauvage*, 1962) montre que le mythe pense avec des images, comme la science pense avec des concepts : même exigence d’ordre. Eliade (*Mythes, rêves et mystères*, 1957) voit dans le mythe le récit d’un temps sacré, fondateur du présent.
+Chez Platon, le mythe d’Er, à la fin de *La République* (livre X), dit sous forme d’images ce que le discours conceptuel ne peut montrer : le destin des âmes, la justice cosmique. Lévi-Strauss (*La Pensée sauvage*, 1962) montre que le mythe pense avec des images, comme la science pense avec des concepts : même exigence d’ordre. Eliade (*Mythes, rêves et mystères*, 1957) voit dans le mythe le récit d’un temps sacré, fondateur du présent.
 
-Mais Vico (*Scienza nuova*, 1725) fonde l’histoire elle-même sur les mythes des peuples : les âges fabuleux sont la première forme de la conscience historique. Le mythe n’est donc pas le faux de l’histoire, mais sa matrice. Aujourd’hui, on distingue le mythe comme récit fondateur (qui oriente une collectivité) de l’événement historique (attesté par des traces) — sans nier que l’histoire politique utilise elle-même des mythes (la Révolution, la Nation).
+Vico (*Scienza nuova*, 1725) invite à retrouver dans les fables les premières manières dont les peuples se représentent leur monde. Un récit de fondation peut ainsi renseigner sur la société qui l’a transmis sans prouver que les événements racontés se sont produits. Aujourd’hui, on distingue le mythe comme récit fondateur (qui oriente une collectivité) de l’événement historique (attesté par des traces) — sans nier que l’histoire politique utilise elle-même des mythes (par exemple, l’image d’une nation unie dès ses origines).
 
 ### Q94 — « Les répétitions dans l’histoire »
 
 > [!INDICATION]
-> Quels auteurs constatent des répétitions (Marx : tragédie puis farce ; Vico : corsi e ricorsi ; Nietzsche : éternel retour) ?
+> Comparer les deux Bonaparte. Qu’est-ce qui revient, entre le coup d’État de 1799 et celui de 1851 ?
 
 > [!INDICATION]
-> Pourquoi Deleuze dit-il que ce qui se répète n'est jamais la même chose : quelle différence entre répétition mécanique et répétition productive ?
+> Distinguer l’imitation volontaire du passé et la réapparition de conditions comparables.
 
 #### Solution
 
-Marx (*Le 18 Brumaire*, 1852) note que les événements se répètent : « la première fois comme tragédie, la seconde comme farce ». La répétition n’est pas l’identique : elle varie selon les circonstances, mais les mêmes structures (lutte des classes, crises) ressurgissent. Vico (*Scienza nuova*, 1725) pensait l’histoire comme « corsi e ricorsi », des cycles qui reviennent. Nietzsche (*Ainsi parlait Zarathoustra*, 1883-1885) en fait l’« éternel retour », épreuve et pensée suprême.
+Au début du *18 Brumaire de Louis Bonaparte* (1852), Marx rapproche le coup d’État de Napoléon Bonaparte en 1799 de celui de son neveu Louis-Napoléon en 1851. L’image de la tragédie suivie de la farce fait apparaître à la fois la reprise de gestes et de symboles et le changement de leur portée politique. Le passé se répète ici parce que les acteurs se servent de ses modèles.
 
-Deleuze (*Différence et Répétition*, 1968) déplace la question : ce qui se répète, ce n’est jamais la même chose, car la répétition produit de la différence. L’histoire ne se répète donc pas mécaniquement : elle revient autrement. Dire qu’elle se répète, c’est pourtant reconnaître des structures durables (pouvoirs, révolutions, crises) — à condition de ne pas confondre la répétition avec le destin.
+Une autre répétition tient à la persistance de rapports sociaux ou d’institutions. Des crises peuvent se ressembler sans que personne ait cherché à rejouer la précédente. Il faut alors isoler le mécanisme commun et montrer pourquoi ses effets diffèrent. Dire qu’une forme revient suppose donc de préciser ce qui est comparable et ne permet pas de prédire un destin identique.
 
 #### Compléments de cours — philosopher l'histoire et l'existence (pour la Partie III)
 
-**Penser l'histoire.** Objet propre (le passé humain, attesté par des traces), méthode (critique des documents, mise en intrigue), problèmes : le fait est construit par le récit (Veyne) ; le temps de l'histoire est vécu (Augustin, Bergson) et stratifié (Braudel, Koselleck) ; le sens de l'histoire fait débat (téléologie : Kant, Hegel, Condorcet ; perspectivisme : Nietzsche ; « ruse de la raison » : Hegel ; fait des hommes dans des conditions données : Marx). Vérité en histoire : fidélité documentaire et vérité procédurale (Veyne, Arendt), contre les récits concurrents sans preuve.
+**Penser l'histoire.** Objet propre (le passé humain, attesté par des traces), méthode (critique des documents, mise en intrigue), problèmes : le fait est construit par le récit (Veyne) ; le temps de l'histoire est vécu (Augustin, Bergson) et stratifié (Braudel, Koselleck) ; le sens de l'histoire fait débat (téléologie : Kant, Hegel, Condorcet ; perspectivisme : Nietzsche ; « ruse de la raison » : Hegel ; fait des hommes dans des conditions données : Marx). Vérité en histoire (Q119). Distinguer ce qui est survenu, les sources qui permettent de l’établir et les interprétations que l’on peut en proposer.
 
-**Penser l'existence.** L'existence précède l'essence (Sartre) ; elle se sent avant de se prouver (Henry, Descartes) ; elle est soin de soi (Heidegger), temporalité (Heidegger, Augustin, Bergson), liberté (Kant, Spinoza, Berlin), vulnérabilité et relation (Levinas, Butler, Ricœur), action dans la pluralité (Arendt). La question du sens (Camus) traverse toutes les autres : exister, c'est aussi chercher pourquoi.
+**Penser l’existence.** Distinguer la certitude d’exister dans l’acte de douter (Descartes), le sentiment de soi (Henry), le souci comme structure de l’existence (Heidegger) et les pratiques du souci de soi (Foucault). Comparer les sens de la liberté chez Sartre, Kant, Spinoza et Berlin. La question du sens de la vie (Camus) peut se prolonger par celle de la responsabilité envers autrui (Levinas) et des conditions collectives de la vulnérabilité (Butler).
 
-**Références sûres à mobiliser à l'oral.** Histoire : Vico (*Scienza nuova*, 1725), Hegel (*Phénoménologie de l'Esprit*, 1807 ; *Leçons sur la philosophie de l'histoire*, 1822-1837), Marx (*Le 18 Brumaire*, 1852 ; préface de 1859), Nietzsche (Seconde *Considération intempestive*, 1874), Arendt (« Le concept d'histoire », 1953), Foucault (1969, 1971), Ricœur (*Temps et Récit*, 1983-1985), Veyne (1971), Braudel (1958), Koselleck (1979), Benjamin (1940), Nora (1984-1992), Bloch (1949), Carr (1961). Existence : Descartes (1641), Spinoza (1677), Leibniz (1714), Hume (1748), Kant (1781, 1788, 1790), Kierkegaard (1843), Hegel (1807), Heidegger (1927), Sartre (1943, 1946), Beauvoir (1947), Levinas (1961), Merleau-Ponty (1945), Camus (1942), Arendt (1958), Ricœur (1990), Canguilhem (1943), Butler (2004).
+**Références sûres à mobiliser à l'oral.** Histoire : Vico (*Scienza nuova*, 1725), Hegel (*Phénoménologie de l'Esprit*, 1807 ; *Leçons sur la philosophie de l'histoire*, édition posthume de 1837), Marx (*Le 18 Brumaire*, 1852 ; préface de 1859), Nietzsche (Seconde *Considération intempestive*, 1874), Arendt (« Vérité et politique », 1967), Foucault (1969, 1971), Ricœur (*Temps et Récit*, 1983-1985), Veyne (1971), Braudel (1958), Koselleck (1979), Benjamin (1940), Nora (1984-1992), Bloch (1949), Carr (1961). Existence : Descartes (1641), Spinoza (1677), Leibniz (1714), Hume (1748), Kant (1781, 1788, 1790), Kierkegaard (1843), Hegel (1807), Heidegger (1927), Sartre (1943, 1946), Beauvoir (1947), Levinas (1961), Merleau-Ponty (1945), Camus (1942), Arendt (1958), Ricœur (1990), Canguilhem (*Le Normal et le Pathologique*, 1966), Butler (2004).
 
 ### Q95 — « Prendre soin de son existence »
 
 > [!INDICATION]
-> Que signifie le « souci » (Sorge) chez Heidegger : exister, c'est se soucier de son propre être ?
+> Quelle différence y a-t-il entre la structure du souci chez Heidegger et une attitude réfléchie à l’égard de soi ?
 
 > [!INDICATION]
-> Quels équivalents trouve-t-on chez les stoïciens (soin de l'âme, Épictète) et chez Foucault (histoire du « souci de soi ») ?
+> Comment passe-t-on du fait d’avoir à conduire sa vie aux exercices concrets du souci de soi ?
 
 #### Solution
 
-Heidegger (*Être et Temps*, 1927) nomme « souci » (Sorge) le mode d’être de l’homme : exister, c’est se soucier de son propre être, se projeter, choisir. « Prendre soin de son existence », c’est assumer cette liberté : l’homme est « le berger de l’être », celui qui a à être son être.
+Heidegger (*Être et Temps*, 1927) nomme « souci » (*Sorge*) la structure de l’existence humaine. Déjà engagé dans un monde que je n’ai pas choisi, je me rapporte à des possibilités. Même celui qui néglige sa vie existe sur ce mode. Il faut donc distinguer cette structure de la décision de prendre soin de soi.
 
-Les stoïciens (Épictète, *Manuel*, IIe s. apr. J.-C.) appelaient cela le soin de l’âme : veiller sur ses jugements, ses désirs, sa vie intérieure. Foucault (*Histoire de la sexualité*, 1976-1984) en a fait l’histoire du « souci de soi » dans l’Antiquité. Prendre soin de son existence, ce n’est pas l’egoïsme : c’est se rendre capable d’assumer sa vie, ses choix, ses relations. C’est la définition même de l’existence authentique.
+Dans le *Manuel* d’Épictète, examiner ses jugements permet de discerner ce qui dépend de soi. Foucault étudie dans *Le Souci de soi* (1984) ces pratiques antiques de transformation de soi. Examiner, par exemple, pourquoi une critique nous blesse peut modifier notre façon de répondre à autrui. Prendre soin de son existence engage ainsi nos relations autant que notre vie intérieure.
 
 ### Q96 — « Conscience et existence »
 
 > [!INDICATION]
-> La conscience fonde-t-elle l'existence (Descartes : je pense donc je suis) ou l'existence précède-t-elle la conscience réfléchie (Sartre) ?
+> Le doute fait-il que j’existe ou me permet-il de le savoir ?
 
 > [!INDICATION]
-> Que devient la conscience de soi chez Hegel (reconnaissance de l'autre) et Husserl (intentionnalité) ?
+> Comment la reconnaissance chez Hegel et l’intentionnalité chez Husserl éclairent-elles les relations entre la conscience, les autres et le monde ?
 
 #### Solution
 
-Descartes (*Méditations métaphysiques*, 1641) fonde l’existence sur la conscience : « je pense, donc je suis » — la pensée atteste l’être. Hegel (*Phénoménologie de l’Esprit*, 1807) montre que la conscience de soi naît de la reconnaissance réciproque : c’est l’autre qui me donne conscience de moi. Husserl (*Idées directrices pour une phénoménologie*, 1913) décrit la conscience comme intentionnalité : elle est toujours conscience de quelque chose, et c’est dans ce rapport au monde qu’elle se constitue.
+Dans la deuxième des *Méditations métaphysiques* (1641), Descartes montre que le doute atteste l’existence de celui qui doute. La pensée fonde ici une certitude, ce qui ne signifie pas qu’elle produise l’être du sujet. Hegel (*Phénoménologie de l’Esprit*, 1807) montre que la conscience de soi naît de la reconnaissance réciproque : c’est l’autre qui me donne conscience de moi. Husserl (*Idées directrices pour une phénoménologie*, 1913) décrit la conscience comme intentionnalité : elle est toujours conscience de quelque chose, et c’est dans ce rapport au monde qu’elle se constitue.
 
-Mais Sartre (*L’Être et le Néant*, 1943) soutient que la conscience est d’abord non réfléchie : elle vit les choses sans se saisir elle-même. L’existence précède donc la conscience réfléchie : il y a un « il y a » de l’existence avant tout cogito. La conscience ne fonde pas l’existence ; elle la révèle, et parfois la fuit (mauvaise foi). Conscience et existence sont deux moments de la même réalité : exister, c’est pouvoir se rapporter à soi.
+Chez Sartre (*L’Être et le Néant*, 1943), lire un livre, c’est être conscient du récit sans prendre sa propre lecture pour objet. Une conscience de soi préréflexive accompagne pourtant cette activité. La réflexion peut donc révéler une existence vécue qui la précède. Cette analyse de l’expérience du sujet ne permet pas de conclure que tout ce qui existe doive être conscient.
 
 ### Q97 — « Suffit-il d’agir pour exister ? »
 
@@ -1427,13 +1462,13 @@ Mais Sartre (*L’Être et le Néant*, 1943) soutient que la conscience est d’
 > Que distingue Arendt entre travail, œuvre et action : pourquoi seule l'action révèle le « qui » de l'homme ?
 
 > [!INDICATION]
-> Pourquoi toute action ne suffit-elle pas (Aristote : praxis vs poièsis ; Hegel : l'action doit être reconnue) ?
+> Comparer un réflexe, la fabrication d’un objet et une prise de parole qui engage son auteur.
 
 #### Solution
 
-Arendt (*La Condition de l’homme moderne*, 1958) distingue le travail (labor), l’œuvre (work) et l’action (action) : c’est dans l’action, le parole et le geste publics, que l’homme apparaît comme qui il est, et non seulement comme espèce vivante. Agir, c’est révéler son existence dans l’espace commun. Aristote distinguait déjà la praxis (action bonne en soi) de la poièsis (fabrication) : seule la praxis donne une vie accomplie (*Éthique à Nicomaque*, 330 av. J.-C.).
+Un mouvement réflexe est un comportement observable. Fabriquer un objet est une activité orientée vers un résultat. Prendre publiquement la défense d’un collègue engage celui qui parle devant d’autres personnes. Ces conduites signalent toutes une présence, mais elles ne révèlent pas au même degré l’initiative d’un sujet.
 
-Pourtant, toute action n’est pas existence véritable : on peut agir par habitude, par conformisme, sans se révéler. Hegel (*Phénoménologie de l’Esprit*, 1807) montre que l’action doit être reconnue par autrui pour compter. Agir suffit à exister biologiquement, mais exister comme sujet exige une action libre et reconnue. L’action est la preuve de l’existence, non sa définition.
+Arendt (*Condition de l’homme moderne*, 1958) distingue le travail qui entretient la vie, l’œuvre qui édifie un monde durable et l’action qui, avec la parole, manifeste qui nous sommes parmi les autres. Une activité imposée peut même nous rendre interchangeables. Agir atteste que l’on existe sans suffire à faire reconnaître sa singularité. Celle-ci se manifeste lorsque l’initiative trouve place dans un monde partagé.
 
 ### Q98 — « Les conditions matérielles de l’existence »
 
@@ -1441,13 +1476,13 @@ Pourtant, toute action n’est pas existence véritable : on peut agir par habit
 > Pourquoi Marx (1859) fonde-t-il l'existence sociale sur les conditions matérielles de production ?
 
 > [!INDICATION]
-> Comment Bourdieu (1979) prolonge-t-il en conditions culturelles, et Canguilhem (1943) rappelle-t-il que la vie est norme dans un milieu ?
+> Comment les ressources et le temps disponibles orientent-ils les pratiques chez Bourdieu ? Comment le vivant répond-il à son milieu chez Canguilhem ?
 
 #### Solution
 
 Marx (préface de la *Contribution à la critique de l’économie politique*, 1859) fonde l’existence sociale sur les conditions matérielles de production : ce n’est pas la conscience des hommes qui détermine leur être, mais leur être social (rapports de production, forces productives) qui détermine leur conscience. Manger, habiter, travailler : voilà les conditions premières de toute vie spirituelle.
 
-Bourdieu (*La Distinction*, 1979) a montré comment ces conditions matérielles structurent les goûts, les pratiques, les habitus. Et Canguilhem (*Le Normal et le Pathologique*, 1943) rappelle que la vie elle-même est normativité dans un milieu : exister, c’est toujours exister dans un milieu qui nous porte ou nous épuise. Les conditions matérielles ne déterminent pas tout, mais sans elles il n’y a pas d’existence du tout.
+Bourdieu (*La Distinction*, 1979) a montré comment ces conditions matérielles structurent les goûts, les pratiques, les habitus. Et Canguilhem (*Le Normal et le Pathologique*, 1966) rappelle que la vie elle-même est normativité dans un milieu : exister, c’est toujours exister dans un milieu qui nous porte ou nous épuise. Disposer de temps après le travail, par exemple, ouvre des possibilités d’étude ou de rencontre sans en imposer l’usage. Les conditions matérielles délimitent ainsi les choix sans en fixer seules le contenu.
 
 ### Q99 — « Exister dans son milieu »
 
@@ -1459,7 +1494,7 @@ Bourdieu (*La Distinction*, 1979) a montré comment ces conditions matérielles 
 
 #### Solution
 
-Canguilhem (*Le Normal et le Pathologique*, 1943) montre que le vivant ne subit pas son milieu : il l’instaure, il y crée ses normes, il s’y adapte activement. Exister dans son milieu, c’est être en rapport avec lui, polarisé vers des valeurs vitales. Heidegger (*Être et Temps*, 1927) dit de même que l’être-là est toujours « être-au-monde » : le monde n’est pas un décor, il est le « là » de notre existence.
+Canguilhem (*Le Normal et le Pathologique*, 1966) montre que le vivant ne subit pas son milieu : il l’instaure, il y crée ses normes, il s’y adapte activement. Exister dans son milieu, c’est être en rapport avec lui, polarisé vers des valeurs vitales. Heidegger (*Être et Temps*, 1927) analyse pour sa part la structure de l’existence humaine. Pour lui, l’être-là est toujours « être-au-monde » : le monde n’est pas un décor, il est le « là » de notre existence.
 
 Merleau-Ponty (*Phénoménologie de la perception*, 1945) ajoute que notre corps est notre manière d’être au milieu : percevoir, c’est habiter le monde par le corps. Exister dans son milieu, c’est donc en être le centre vivant, non l’occupant passif. Changer de milieu (exil, maladie, déménagement), c’est changer de monde vécu.
 
@@ -1469,27 +1504,27 @@ Merleau-Ponty (*Phénoménologie de la perception*, 1945) ajoute que notre corps
 > Que signifie le conatus chez Spinoza (Éthique, III) : persévérer dans son être, n'est-ce pas exister ?
 
 > [!INDICATION]
-> Mais persévérer dans quoi : que disent les stoïciens (persévérer dans la vertu) et Spinoza (persévérer dans la raison, béatitude) ?
+> En quel sens persévérer peut-il demander de changer de conduite ? L’effort garantit-il sa réussite ?
 
 #### Solution
 
-Spinoza (*Éthique*, 1677, IIIe partie) définit le conatus : chaque chose « s’efforce de persévérer dans son être » — exister, c’est persévérer, et la puissance d’agir est cette persévérance même. Mais Spinoza ajoute que la vraie persévérance est celle de l’« homme sage », qui persévère dans la connaissance de Dieu, c’est-à-dire dans la raison : la béatitude est cette persévérance dans le vrai.
+Persévérer, c’est continuer malgré ce qui menace d’interrompre une activité. Chez Spinoza (*Éthique*, III, propositions 6 et 7), l’effort par lequel chaque chose tend à persévérer dans son être constitue son essence actuelle. Cette puissance appartient à toute chose singulière, y compris à celui qui agit sans comprendre ce qui le détermine.
 
-Épictète (*Manuel*, IIe s. apr. J.-C.) enseigne de même que ce qui dépend de nous, c’est notre jugement, et qu’il faut persévérer dans la vertu. Persévérer suffit donc à exister — tout vivant persévère — mais exister bien, exister selon la raison, exige de persévérer dans le juste et le vrai. La persévérance est la forme de l’existence ; sa qualité fait sa valeur.
+Or s’efforcer de durer ne suffit pas à garantir la durée. Des causes extérieures peuvent l’emporter. En outre, continuer à exister ne suppose pas de répéter la même conduite. Un artisan dont le métier disparaît peut avoir à apprendre d’autres gestes pour maintenir son activité. Persévérer exprime donc la puissance actuelle d’exister sans assurer à soi seul ses conditions futures.
 
 ### Q101 — « Les acteurs de l’histoire »
 
 > [!INDICATION]
-> Qui sont les acteurs de l'histoire : individus, groupes, institutions, discours (Foucault) ?
+> Comment distinguer un acteur collectif des conditions qui rendent son action possible ?
 
 > [!INDICATION]
-> Quelle marge de manœuvre réelle ont-ils : Plekhanov (conditions sociales) et Sartre (pratico-inerte vs praxis) répondent-ils autrement ?
+> Comparer chez Sartre une série de personnes placées dans la même situation et un groupe qui s’organise.
 
 #### Solution
 
-Les acteurs de l’histoire sont d’abord les individus qui décident et agissent — chefs, révolutionnaires, inventeurs — mais aussi les groupes (classes, peuples, partis), les institutions, et selon Foucault les discours qui structurent ce qui peut être pensé et fait à une époque. L’histoire n’a pas d’acteur unique : elle est le résultat de leurs interactions.
+Les acteurs de l’histoire sont d’abord les individus qui décident et agissent — chefs, révolutionnaires, inventeurs — mais aussi les groupes (classes, peuples, partis), les institutions capables de prendre des décisions. Les discours étudiés par Foucault structurent ce qui peut être pensé et fait à une époque. Il faut les distinguer des acteurs qui les reprennent ou les contestent. L’histoire n’a pas d’acteur unique : elle est le résultat de leurs interactions.
 
-La question est celle de leur liberté : agissent-ils ou sont-ils portés ? Plekhanov (*La Question du rôle de l’individu dans l’histoire*, 1898) répond que l’individu d’exception n’est tel que parce que les conditions sociales le rendent nécessaire et efficace. Sartre (*Critique de la raison dialectique*, 1960) tente de penser la médiation : l’individu agit dans des structures (la pratico-inerte) qui le dépassent, mais qu’il peut transformer par la praxis de groupe. Les acteurs font l’histoire dans des conditions qu’ils n’ont pas choisies.
+La question est celle de leur liberté : agissent-ils ou sont-ils portés ? Dans son essai de 1898 sur le rôle de l’individu dans l’histoire, Plekhanov rapporte l’efficacité d’un individu d’exception aux circonstances qui donnent prise à ses talents. Sartre (*Critique de la raison dialectique*, 1960) tente de penser la médiation : l’individu agit dans un monde façonné par des actions passées dont les résultats s’imposent à lui comme des contraintes. C’est le pratico-inerte. Une action commune peut transformer ces contraintes. Les acteurs font l’histoire dans des conditions qu’ils n’ont pas choisies.
 
 ### Q102 — « Histoire intellectuelle »
 
@@ -1497,13 +1532,13 @@ La question est celle de leur liberté : agissent-ils ou sont-ils portés ? Plek
 > Comment Koyré et Lovejoy étudient-ils les idées dans leur développement propre, sans les réduire au contexte ?
 
 > [!INDICATION]
-> Pourquoi Foucault (épistémè) répond-il au contraire que les savoirs obéissent à des règles inconscientes de leur époque ?
+> À quelle autre échelle Foucault analyse-t-il les conditions qui rendent possibles certains savoirs ?
 
 #### Solution
 
-L’histoire intellectuelle étudie les œuvres de pensée — philosophies, sciences, littératures — dans leur développement propre : leurs problèmes, leurs arguments, leurs réceptions. Koyré (*Du clos à l’infini*, 1966) en a renouvelé la méthode : suivre les concepts dans leurs transformations internes, sans les réduire à des reflets de l’économie ou de la société. Lovejoy (*The Great Chain of Being*, 1936) a de même suivi des « unités d’idée » à travers les siècles.
+L’histoire intellectuelle étudie les œuvres de pensée — philosophies, sciences, littératures — dans leur développement propre : leurs problèmes, leurs arguments, leurs réceptions. Koyré (*Du monde clos à l’univers infini*, traduction française de 1962) étudie le passage d’un cosmos ordonné et fini à la conception d’un univers infini. Il suit les transformations des concepts sans les réduire à des reflets de l’économie ou de la société. Lovejoy (*The Great Chain of Being*, 1936) a de même suivi des « unités d’idée » à travers les siècles.
 
-Mais Foucault (*Les Mots et les Choses*, 1966) montre l’inverse : les savoirs d’une époque obéissent à une « épistémè », un système de règles inconscientes qui les rendent possibles. L’histoire intellectuelle est donc prise entre deux exigences : respecter la rationalité propre des œuvres (elles ont leurs raisons) et les restituer dans leur dispositif historique. Ni pur internaliste ni purement externaliste : elle raconte des pensées en situation.
+Foucault (*Les Mots et les Choses*, 1966) déplace l’échelle de l’analyse. Pour lui, les savoirs d’une époque obéissent à une « épistémè », un système de règles inconscientes qui les rend possibles. L’histoire intellectuelle est donc prise entre deux exigences : respecter la rationalité propre des œuvres (elles ont leurs raisons) et les restituer dans leur dispositif historique. Elle explique ainsi comment un problème est devenu pensable et pourquoi la réponse proposée a pu convaincre.
 
 ### Q103 — « Qu’est-ce qu’un fait en histoire ? »
 
@@ -1511,13 +1546,13 @@ Mais Foucault (*Les Mots et les Choses*, 1966) montre l’inverse : les savoirs 
 > Y a-t-il des faits bruts, ou tout fait est-il construit par le récit (Veyne, Carr) ?
 
 > [!INDICATION]
-> Que signifie chez Foucault que l'énoncé historique obéit à des règles de formation : pourquoi deux historiens ne voient-ils pas les mêmes faits ?
+> Deux historiens qui interrogent différemment un même document peuvent-ils s’accorder sur ce qu’il permet d’établir ?
 
 #### Solution
 
 Veyne (*Comment on écrit l’histoire*, 1971) répond qu’il n’y a pas de fait brut : un fait n’existe pour l’historien que construit par l’intrigue, sélectionné, hiérarchisé. Le « fait » est un énoncé vérifiable par des documents, mais il ne prend sens que dans le récit. Carr (*Qu’est-ce que l’histoire ?*, 1961) insistait de même : les faits n’attendent pas l’historien comme des poissons sur un étal, c’est l’historien qui les choisit.
 
-Foucault (*L’Archéologie du savoir*, 1969) ajoute que l’énoncé historique obéit à des règles de formation qui définissent ce qui, à une époque, peut être énoncé comme fait. Le fait en histoire est donc à la fois réel (il renvoie à des traces) et fabriqué (il dépend du dispositif de savoir). C’est pourquoi deux historiens ne voient pas les mêmes faits dans le même passé.
+Foucault (*L’Archéologie du savoir*, 1969) invite aussi à étudier les règles qui permettent, à une époque donnée, de former certains énoncés. Ainsi, avant d’utiliser un recensement, il faut comprendre comment ses auteurs définissaient les catégories de population. Deux historiens peuvent s’accorder sur le nombre de personnes inscrites dans une catégorie et discuter de ce qu’il permet de connaître. Construire un fait historique exige de justifier à la fois le choix de la question et la lecture des traces.
 
 ### Q104 — « Le temps de l’histoire »
 
@@ -1525,13 +1560,13 @@ Foucault (*L’Archéologie du savoir*, 1969) ajoute que l’énoncé historique
 > Quels trois temps Braudel distingue-t-il (géographique, social, individuel/événementiel) ?
 
 > [!INDICATION]
-> Comment Augustin (distension de l'âme), Bergson (durée) et Koselleck (horizon d'attente) pensent-ils le temps vécu de l'histoire ?
+> Comment une attente collective peut-elle déjà influer sur l’événement ? Distinguer ce que les acteurs vivent et ce que l’historien reconstitue.
 
 #### Solution
 
-Braudel (« La longue durée », 1958) distingue trois temps : le temps géographique, quasi immobile ; le temps social, des conjonctures (décennies) ; le temps individuel, de l’événement. L’histoire se joue dans ces trois temporalités imbriquées. Koselleck (*Futures passées*, 1979) analyse de même l’« expérience du temps » historique : l’espace d’expérience et l’horizon d’attente qui structurent chaque époque.
+Braudel, dans la préface de *La Méditerranée et le Monde méditerranéen à l’époque de Philippe II* (1949), distingue trois temps : le temps géographique, quasi immobile ; le temps social, des conjonctures (décennies) ; le temps individuel, de l’événement. L’histoire se joue dans ces trois temporalités imbriquées. Koselleck (*Le Futur passé*, 1979) analyse de même l’« expérience du temps » historique : l’espace d’expérience et l’horizon d’attente qui structurent chaque époque.
 
-Augustin (*Confessions*, livre XI, 397-400) avait fondé la réflexion : le temps est distension de l’âme, et le passé n’existe que dans le présent de la mémoire. Bergson (*Matière et Mémoire*, 1896) distingue le temps vécu (durée) du temps mesuré. Le temps de l’histoire est un temps humain, vécu et raconté : il n’existe que dans les récits que les sociétés se font d’elles-mêmes.
+Augustin (*Confessions*, livre XI, 397-400) avait fondé la réflexion : le temps est distension de l’âme, et le passé n’existe que dans le présent de la mémoire. Bergson (*Matière et Mémoire*, 1896) distingue le temps vécu (durée) du temps mesuré. Une journée de grève se date sur le calendrier, se vit dans l’attente d’un accord et s’inscrit dans une évolution longue des relations de travail. L’historien articule ces durées que ni une chronologie seule ni le souvenir individuel ne suffiraient à saisir.
 
 ### Q105 — « Les fins de l’histoire »
 
@@ -1539,55 +1574,58 @@ Augustin (*Confessions*, livre XI, 397-400) avait fondé la réflexion : le temp
 > Quelles fins morales, politiques ou religieuses assigne-t-on à l'histoire (Kant, Hegel, Augustin) ?
 
 > [!INDICATION]
-> Pourquoi Marx nie-t-il une fin donnée d'avance, et Nietzsche/Benjamin dénoncent-ils les fins téléologiques comme celles des vainqueurs ?
+> Pourquoi les fins poursuivies par des acteurs différents ne forment-elles pas spontanément un projet commun ?
 
 #### Solution
 
-Kant (*Critique de la faculté de juger*, 1790) pense la fin de l’histoire comme téléologie : la nature poursuit à travers les hommes la fin de la moralisation de l’espèce, la paix perpétuelle. Hegel (*Leçons sur la philosophie de l’histoire*, 1822-1837) voit dans l’histoire la réalisation progressive de la liberté, qui culmine dans l’État. Augustin (*La Cité de Dieu*, 413-426) orientait l’histoire vers le salut : la fin de l’histoire est la cité de Dieu.
+Une réforme peut viser l’égalité pour les uns, la stabilité pour les autres et produire des effets qu’aucun n’avait souhaités. Passer de ces fins multiples à une fin de l’histoire exige un principe supplémentaire. Augustin, dans *La Cité de Dieu*, inscrit les événements dans une perspective de salut. Hegel (*Leçons sur la philosophie de l’histoire*) les interprète à partir du progrès de la conscience de la liberté.
 
-Mais pour Marx, il n’y a pas de fin donnée : les fins de l’histoire sont celles que les hommes se donnent dans la lutte des classes ; le communisme en serait la fin comme dépassement de la préhistoire. Nietzsche et Benjamin dénoncent ces fins téléologiques comme des justifications des vainqueurs. Les fins de l’histoire sont ainsi soit des fins pensées (projets collectifs), soit des fins subies (destins), selon qu’on y croit ou non.
+Dans l’*Idée d’une histoire universelle au point de vue cosmopolitique* (1784), Kant cherche dans les antagonismes un chemin possible vers un ordre juridique commun. Le progrès du droit ne garantit pourtant pas la vertu des individus. Le pluriel du sujet invite donc à distinguer les visées effectives des acteurs et les critères à partir desquels nous jugeons les transformations historiques. Chacun de ces critères réclame une justification.
 
 ### Q106 — « L’histoire est-elle affaire d’interprétation ? »
 
 > [!INDICATION]
-> Pourquoi Nietzsche dit-il qu'il n'y a pas de faits, seulement des interprétations : d'où vient le perspectivisme historique ?
+> Comment un intérêt présent peut-il orienter la sélection des faits chez Nietzsche ?
 
 > [!INDICATION]
 > Quelles limites Ricœur et Gadamer apportent-ils : la preuve documentaire et la « fusion des horizons » ?
 
 #### Solution
 
-Nietzsche (Seconde *Considération intempestive*, 1874) et sa *Généalogie de la morale* (1887) montrent que tout savoir du passé est perspectiviste : il n’y a pas de fait « en soi », seulement des interprétations, liées à des intérêts présents. Gadamer (*Vérité et Méthode*, 1960) fonde l’herméneutique : comprendre le passé, c’est dialoguer avec lui à partir de nos préjugés assumés — la « fusion des horizons ».
+Dans la deuxième *Considération intempestive* (1874), Nietzsche distingue plusieurs usages du passé selon les besoins de la vie présente. Un même épisode peut servir de modèle ou faire l’objet d’une critique. Chez Gadamer (*Vérité et Méthode*, 1960), comprendre suppose de mettre à l’épreuve nos présupposés au contact du passé. Notre horizon de questions peut alors se modifier, ce qu’éclaire la notion de fusion des horizons.
 
 Mais Ricœur (*Temps et Récit*, 1983-1985) maintient la contrainte documentaire : l’interprétation doit rendre des comptes aux archives, elle n’est pas libre fantaisie. L’histoire est affaire d’interprétation, donc — mais d’une interprétation réglée par la preuve. Le débat oppose l’histoire comme science des traces et l’histoire comme compréhension du sens : les deux sont nécessaires.
 
 ### Q107 — « Est-il juste de dire que seul le présent existe ? »
 
 > [!INDICATION]
-> Pourquoi Augustin (Confessions, XI) et Bergson disent-ils que seul le présent existe (mémoire, attente, durée) ?
+> Chez Augustin, distinguer le souvenir présent de l’événement passé. Qu’ajoute la conservation du passé chez Bergson ?
 
 > [!INDICATION]
-> Pourquoi Heidegger répond-il que le présent n'existe que comme avoir-été et pour-avoir : que devient la thèse si l'existence est temporalité ?
+> Une promesse faite hier pour demain peut-elle m’obliger aujourd’hui ?
 
 #### Solution
 
-Augustin (*Confessions*, livre XI, 397-400) soutient que seul le présent existe réellement : le passé n’est plus, le futur n’est pas encore, et ils n’existent que dans le présent de l’âme — mémoire pour le passé, attente pour le futur. Bergson (*Matière et Mémoire*, 1896) reprend : le passé se conserve dans la durée, le présent est le « toujours neuf » qui dure.
+Augustin (*Confessions*, XI) part de la difficulté de dire que le passé, qui n’est plus, et le futur, qui n’est pas encore, existent. Il distingue dans l’âme la mémoire du passé, l’attention au présent et l’attente de l’avenir. Mais un présent réduit à un instant sans durée suffit-il à la vie consciente ? Bergson (*Matière et Mémoire*, 1896) soutient que le passé se conserve virtuellement au-delà du souvenir actuellement évoqué.
 
-Mais Heidegger (*Être et Temps*, 1927) montre que l’existence est temporalité : le présent n’existe que comme avoir-été et pour-avoir, projeté vers l’avenir. Le présent pur est une abstraction. Dire que seul le présent existe, c’est oublier que nous sommes des êtres de mémoire et de projet : exister, c’est être entre un passé qui nous constitue et un avenir qui nous tire. Le présent seul serait une prison ; le temps vécu est élargissement.
+Le mot *juste* engage aussi notre conduite. Une promesse faite hier oblige aujourd’hui envers celui qui en attend l’exécution demain. La réalité présente de cette obligation dépend d’un acte révolu et vise un avenir encore ouvert. Même si l’on réserve l’actualité au présent, il serait donc injustifié d’en conclure que seul l’immédiat doit compter.
+
+> [!METHODE]
+> Éprouver séparément les deux sens de « juste ». Une proposition sur ce qui existe ne comporte pas à elle seule une règle de conduite. Indiquer la prémisse qu’il faudrait ajouter pour passer de l’une à l’autre.
 
 ### Q108 — « La vie sociale entrave-t-elle l’existence individuelle ? »
 
 > [!INDICATION]
-> Quels auteurs dénoncent la société comme corruption de l'individu (Rousseau, Simmel, Elias) ?
+> Que reproche Rousseau à la comparaison sociale ? L’interdépendance réduit-elle toujours les possibilités individuelles ?
 
 > [!INDICATION]
 > Quels auteurs répondent que c'est dans la société que l'individu s'accomplit (Aristote, Hegel, Durkheim) : de quoi dépend alors le jugement ?
 
 #### Solution
 
-Rousseau (*Discours sur l’origine et les fondements de l’inégalité parmi les hommes*, 1755) dénonce la société comme ce qui corrompt l’homme naturel : l’amour-propre, la comparaison, la dépendance nous font exister pour le regard des autres, non pour nous-mêmes. Simmel (*Philosophie de l’argent*, 1900) et Elias (*La Civilisation des mœurs*, 1939) décrivent la civilisation comme un processus de distanciation et de contrôle de soi imposé par la vie sociale.
+Rousseau (*Discours sur l’origine et les fondements de l’inégalité parmi les hommes*, 1755) dénonce la société comme ce qui corrompt l’homme naturel : l’amour-propre, la comparaison, la dépendance nous font exister pour le regard des autres, non pour nous-mêmes. Elias (*La Civilisation des mœurs*, 1939) examine comment les contraintes liées à l’interdépendance se transforment en habitudes de maîtrise de soi. Se contrôler pour ménager autrui peut limiter nos gestes et rendre possibles des relations durables.
 
-Mais Hegel (*Principes de la philosophie du droit*, 1821) et Aristote montrent l’inverse : c’est dans la société que l’individu s’accomplit, se fait reconnaître, accède à la liberté réelle. Durkheim (*De la division du travail social*, 1893) ajoute que la société ne nous écrase pas seulement : elle nous individualise par la division du travail. La vie sociale entrave et rend possible l’existence individuelle ; tout dépend des institutions.
+Aristote fait de la cité le cadre de la vie bonne. Pour Hegel (*Principes de la philosophie du droit*, 1821), c’est dans des institutions comme la famille, la société civile et l’État que la liberté devient effective. Durkheim (*De la division du travail social*, 1893) ajoute que la société ne nous écrase pas seulement : elle nous individualise par la division du travail. La vie sociale entrave et rend possible l’existence individuelle ; tout dépend des institutions.
 
 ### Q109 — « Être vulnérable, est-ce exister ? »
 
@@ -1595,25 +1633,25 @@ Mais Hegel (*Principes de la philosophie du droit*, 1821) et Aristote montrent l
 > Pourquoi Levinas fait-il de la vulnérabilité (le visage exposé de l'autre) le commencement de l'éthique ?
 
 > [!INDICATION]
-> Que montrent Ricœur (l'homme faillible) et Butler (vies précaires) : la vulnérabilité est-elle une diminution d'existence ou sa condition, et comment est-elle répartie ?
+> Qu’est-ce qu’une protection collective peut changer à l’exposition aux risques sans supprimer la vulnérabilité humaine ?
 
 #### Solution
 
-Levinas (*Totalité et Infini*, 1961) fait du visage de l’autre, exposé et vulnérable, le lieu où l’autre m’appelle : ma vulnérabilité à l’autre est le commencement de l’éthique. Être vulnérable, c’est être exposé à l’autre, blessable, donc réellement vivant dans la relation. Ricœur (*L’Homme faillible*, 1960) fait de la faillibilité la structure de l’homme : nous pouvons faillir, être blessés, mourir — et c’est cela qui fait notre humanité finie.
+Levinas (*Totalité et Infini*, 1961) fait du visage de l’autre, exposé et vulnérable, le lieu où l’autre m’appelle : ma vulnérabilité à l’autre est le commencement de l’éthique. Être vulnérable, c’est être exposé à l’autre, blessable, donc réellement vivant dans la relation. Il faut distinguer cette possibilité de subir une atteinte de la faillibilité étudiée par Ricœur (*L’Homme faillible*, 1960), qui concerne la possibilité de commettre le mal.
 
-Butler (*Vie précaire*, 2004) montre que certaines vies sont plus exposées que d’autres à la violence et à la mort — la vulnérabilité est politiquement distribuée. Être vulnérable, c’est donc exister, mais inégalement : exister humainement, c’est être exposé à la perte, au deuil, à l’autre. La vulnérabilité n’est pas l’absence d’existence, c’est son mode propre.
+Butler (*Vie précaire*, 2004) montre que certaines vies sont plus exposées que d’autres à la violence et à la mort — la vulnérabilité est politiquement distribuée. La perte d’un revenu expose davantage celui qui ne dispose d’aucune protection. Une assurance collective peut réduire ce risque sans abolir notre dépendance à l’égard des autres. La vulnérabilité est ainsi une dimension commune de l’existence humaine, dont la répartition inégale appelle une réponse collective.
 
 ### Q110 — « Que reste-t-il d’une existence ? »
 
 > [!INDICATION]
-> Quelles traces matérielles et quels récits survivent à une vie (Ricœur, identité narrative ; Nora, lieux de mémoire) ?
+> Quelles traces matérielles et quels récits survivent à une vie ? Comparer l’identité narrative chez Ricœur et les lieux de mémoire étudiés par Nora.
 
 > [!INDICATION]
-> Pourquoi Épicure et Lucrèce disent-ils que la mort ne nous concerne pas : que reste-t-il alors, et qui en décide (Jankélévitch) ?
+> Comparer la mort envisagée par celui qui mourra et celle d’un proche. Qu’est-ce que la seconde personne change à l’analyse ?
 
 #### Solution
 
-Il reste d’abord des traces : écrits, objets, enfants, œuvres — et des récits. Ricœur (*Soi-même comme un autre*, 1990) montre que l’identité qui survit est narrative : c’est dans les histoires que les autres racontent de nous que nous demeurons. Jankélévitch (*La Mort*, 1966) souligne que la mort ne nous regarde pas (Épicure, *Lettre à Ménécée*, 341 av. J.-C. ; Lucrèce, *De rerum natura*, livre III, 94 av. J.-C.) : ce qui reste, ce n’est pas le mort, c’est ce qu’il a fait, dit, donné.
+Il reste d’abord des traces, des écrits, des objets, des œuvres et des récits. La notion d’identité narrative de Ricœur (*Soi-même comme un autre*, 1990) aide à comprendre comment le récit des survivants rassemble des épisodes dispersés. Pour Épicure (*Lettre à Ménécée*), le mort n’éprouve plus rien. Cela laisse ouverte la question de ceux qui restent. Jankélévitch (*La Mort*, 1966) souligne la singularité de la mort à la deuxième personne, celle d’un proche dont l’absence transforme la vie des survivants.
 
 Mais « ce qui reste » dépend aussi de la mémoire collective : Nora (*Les Lieux de mémoire*, 1984-1992) montre que les sociétés décident ce qui mérite de demeurer. Une existence reste par ce qu’elle a transformé dans le monde et dans les autres. Que reste-t-il ? Des actes, des paroles, une trace — et parfois, pour ceux que l’histoire oublie, presque rien, d’où l’urgence de raconter.
 
@@ -1634,44 +1672,44 @@ Ricœur (*La Mémoire, l’Histoire, l’Oubli*, 2000) articule les deux : la m�
 ### Q112 — « La nécessité dans l’histoire »
 
 > [!INDICATION]
-> Pourquoi Spinoza et Hegel pensent-ils une nécessité historique (tout arrive par nécessité ; le réel est rationnel) ?
+> Distinguer une nécessité qui découle de la nature des choses et le sentiment rétrospectif qu’un événement était inévitable.
 
 > [!INDICATION]
-> Pourquoi Leibniz distingue-t-il nécessité absolue et hypothétique, et Sartre rappelle-t-il la contingence des faits humains : quelle nécessité reste-t-il dans l'histoire ?
+> Quelle différence Leibniz établit-il entre nécessité absolue et nécessité sous condition ?
 
 #### Solution
 
-Spinoza (*Traité politique*, 1670 ; *Éthique*, 1677) fonde la nécessité historique : tout arrive par la seule nécessité de la nature divine, les hommes croient seulement choisir librement. Hegel (*Leçons sur la philosophie de l’histoire*, 1822-1837) pense de même l’histoire comme un procès rationnel où chaque moment est nécessaire au suivant : le réel est rationnel. Pour Marx, les lois historiques (succession des modes de production) sont des nécessités objectives que les hommes subissent avant de les connaître.
+Pour Spinoza (*Éthique*, 1677, I, proposition 29), toute chose est déterminée à exister et à agir par la nécessité de la nature divine. Les décisions humaines appartiennent elles aussi à cet ordre. Ce principe ne suffit pourtant pas à identifier les causes précises d’une révolution ni à établir qu’une étape du développement social doit partout suivre la précédente.
 
-Mais Leibniz (*Essais de théodicée*, 1710) distinguait déjà nécessité absolue et nécessité hypothétique : dans l’histoire, les causes agissent nécessairement, mais le résultat aurait pu être autre si d’autres causes avaient agi. Et Sartre (*L’Être et le Néant*, 1943) rappelle que les faits humains sont contingents dans leur survenue, nécessaires dans leur enchaînement une fois advenus. La nécessité dans l’histoire est celle des conséquences, non toujours des causes.
+Leibniz (*Essais de théodicée*, 1710) distingue nécessité absolue et nécessité hypothétique. Ce qui suit nécessairement de certaines conditions pourrait être différent si elles changeaient. Encore faut-il établir que ces conditions suffisent. Une mauvaise récolte peut rendre une crise plus probable sans rendre une révolution inévitable. Expliquer après coup la séquence réalisée ne dispense donc pas d’examiner les possibilités ouvertes aux acteurs.
 
 ### Q113 — « Prendre son existence en main »
 
 > [!INDICATION]
-> Pourquoi Sartre dit-il que nous sommes responsables de ce que nous faisons de ce qui nous a été donné ?
+> Que signifie pour Sartre assumer ses choix dans une situation que l’on n’a pas entièrement choisie ?
 
 > [!INDICATION]
 > En quoi cette « prise en main » se fait-elle toujours avec les autres (Beauvoir) et selon une loi que la raison se donne (Kant, autonomie) ?
 
 #### Solution
 
-Sartre (*L’Existentialisme est un humanisme*, 1946) radicalise : nous sommes responsables de ce que nous faisons de ce qui nous a été donné — « prendre son existence en main », c’est assumer cette responsabilité totale, sans se cacher derrière son tempérament, son enfance, sa classe. Beauvoir (*Pour une morale de l’ambiguïté*, 1947) montre que cette prise en main se fait toujours avec et contre les autres : on se choisit dans un monde commun.
+Sartre (*L’Existentialisme est un humanisme*, 1946) souligne que nos choix engagent notre responsabilité. Ainsi, « prendre son existence en main », c’est assumer cette responsabilité totale, sans se cacher derrière son tempérament, son enfance, sa classe. Beauvoir (*Pour une morale de l’ambiguïté*, 1947) montre que cette prise en main se fait toujours avec et contre les autres : on se choisit dans un monde commun.
 
-Kant (*Fondements de la métaphysique des mœurs*, 1785) fonde cette autonomie sur la loi morale que la raison se donne à elle-même. Prendre son existence en main, ce n’est pas faire n’importe quoi : c’est se donner des règles et les suivre. C’est une tâche parce qu’on ne la termine jamais : exister, c’est toujours à refaire ses choix.
+Kant (*Fondements de la métaphysique des mœurs*, 1785) fonde cette autonomie sur la loi morale que la raison se donne à elle-même. Prendre son existence en main, ce n’est pas faire n’importe quoi : c’est se donner des règles et les suivre. C’est une tâche parce qu’on ne la termine jamais : de nouvelles circonstances nous obligent à reprendre nos choix et parfois à les réviser.
 
 ### Q114 — « Comment l’existence se constate-t-elle ? »
 
 > [!INDICATION]
-> Par quels signes l'existence se constate-t-elle : cogito (Descartes), auto-affection (Henry), conscience préréflexive (Sartre) ?
+> Que constate celui qui doute, selon Descartes ? Quel rôle joue le fait de s’éprouver soi-même chez Michel Henry ?
 
 > [!INDICATION]
-> Et dans l'affection, l'effort, la résistance du monde, l'action et la relation : pourquoi dit-on que l'existence s'éprouve plus qu'elle ne se prouve ?
+> Peut-on constater l’existence d’une chose absente ? Quelles conditions rendent une trace probante ?
 
 #### Solution
 
-Descartes (*Méditations métaphysiques*, 1641) : par le cogito, la pensée qui se saisit elle-même atteste l’existence. Michel Henry (*C’est moi la Vérité*, 1996) : par l’auto-affection de la vie, ce sentiment d’être qui précède toute représentation. Sartre (*L’Être et le Néant*, 1943) : par la conscience préréflexive, ce « il y a » qui accompagne toute expérience vécue.
+Pour constater ma propre existence, je ne dois pas nécessairement me chercher parmi les objets du monde. Dans les *Méditations métaphysiques* (1641), Descartes découvre que l’acte de douter atteste celui qui doute. Michel Henry (*C’est moi la Vérité*, 1996) insiste sur une épreuve plus immédiate encore, celle de la vie qui se sent elle-même dans la joie ou la souffrance.
 
-L’existence se constate aussi dans l’effort, la résistance du monde, la fatigue, le plaisir, la souffrance : tout ce qui nous affecte nous révèle que nous sommes. Mais elle se constate surtout dans l’action et la relation : c’est en agissant et en aimant que je me sens exister. L’existence ne se prouve pas, elle s’éprouve — et c’est cette épreuve qui fonde toute certitude.
+L’existence d’une chose extérieure appelle d’autres contrôles. Une empreinte dans la neige peut indiquer le passage d’un animal absent, à condition d’écarter une marque artificielle et de vérifier sa date. Elle atteste alors une présence passée, sans garantir la présence actuelle. Constater peut ainsi consister à s’éprouver, à percevoir ou à recouper des indices selon ce dont on affirme l’existence.
 
 ### Q115 — « L’existence a-t-elle un sens ? »
 
@@ -1679,94 +1717,94 @@ L’existence se constate aussi dans l’effort, la résistance du monde, la fat
 > Que répond Camus (1942) à la question du sens de l'existence : faut-il attendre une justification suprême ?
 
 > [!INDICATION]
-> Quels sens donnés propose-t-on ailleurs (Hegel, histoire universelle ; religions ; Kant, idée régulatrice) : le sens est-il découvert ou construit ?
+> Une orientation donnée à sa vie engage-t-elle une réponse sur la destination de l’humanité ?
 
 #### Solution
 
 Camus (*Le Mythe de Sisyphe*, 1942) répond qu’il n’y a pas de sens donné de l’existence : la question du sens naît de la confrontation entre l’appel humain et le silence du monde. Il ne faut pas se suicider ni se réfugier dans l’espoir religieux : il faut imaginer Sisyphe heureux, c’est-à-dire vivant pleinement sans attendre de justification ultime.
 
-Pour Hegel (*Leçons sur la philosophie de l’histoire*, 1822-1837), l’histoire a un sens : le progrès de la liberté. Pour les religions, le sens de l’existence est donné par Dieu. Kant (*Critique de la faculté de juger*, 1790) en fait une idée régulatrice de la raison. L’existence a un sens, soit parce qu’on nous le donne, soit parce que nous le construisons — mais la question elle-même est le signe de notre humanité.
+Même si, avec Hegel, on reconnaît dans l’histoire un progrès de la conscience de la liberté, la place d’un individu dans ce processus ne détermine pas ce qui donne sens à sa vie. Un engagement durable, comme transmettre un métier, relie des efforts présents à un avenir qui importe pour quelqu’un. L’existence peut ainsi recevoir une orientation dans des relations et des projets sans qu’une finalité universelle soit établie.
 
 ### Q116 — « La matière de l’existence »
 
 > [!INDICATION]
-> Comment Aristote pense-t-il la matière (hylē) et la forme dans tout étant, et le corps comme matière de l'âme ?
+> Dans une statue de bronze, qu’est-ce qui tient lieu de matière, de forme et de composé ?
 
 > [!INDICATION]
-> Que disent Lucrèce (atomes dans le vide), Spinoza (les existants comme modes de la seule substance) et Marx (rapports sociaux matériels) ?
+> Comparer la composition physique d’un corps et ce qui donne à une vie son contenu concret.
 
 #### Solution
 
-Aristote (*Métaphysique*, 335 av. J.-C.) répond par l’hylémorphisme : chaque étant est composé de matière (hylē) et de forme (eidos) — le corps est la matière de l’âme, la statue la matière de la forme sculptée. L’existence humaine est faite de cette matière organisée qu’est le corps vivant. Lucrèce (*De rerum natura*, livre I-II, 94 av. J.-C.) décrit la matière comme atomes en mouvement dans le vide : rien ne naît de rien, tout se transforme.
+En un premier sens, demander de quoi est faite une existence revient à chercher le substrat d’un être corporel. Chez Aristote, le bronze est la matière de la statue, sa configuration en est la forme et la statue est le composé. Dans *De l’âme* (II, 1), l’âme est la forme d’un corps naturel ayant la vie en puissance. Ce qui organise le vivant est donc essentiel à l’explication de sa vie.
 
-Spinoza (*Éthique*, 1677) unifie : il n’y a qu’une seule substance, Dieu ou la Nature, et les choses existantes en sont les modes — l’existence humaine est un mode fini de la substance infinie. Marx ajoute que notre existence est faite de rapports sociaux matériels. La matière de l’existence, c’est donc à la fois le corps, les atomes, la substance, et les conditions sociales qui nous portent.
+Lucrèce (*De la nature*, livres I et II) propose une autre explication physique par les atomes et le vide. Mais connaître la composition d’un corps ne dit pas encore de quoi est faite une journée de travail. Les techniques, les ressources et les rapports sociaux analysés par Marx en déterminent le contenu concret. La matière d’une existence désigne ainsi tantôt ce dont un vivant est constitué, tantôt les conditions et les activités à partir desquelles une vie prend forme.
 
 ### Q117 — « Les conditions d’existence »
 
 > [!INDICATION]
-> Quelles conditions matérielles Marx (1859) et Bourdieu (1979) placent-elles au fondement de toute existence ?
+> Quelles conditions de vie Marx et Bourdieu rapportent-ils à la position dans la société ?
 
 > [!INDICATION]
 > Quelles conditions existentielles Heidegger (monde, souci, temporalité) et Arendt (pluralité, mortalité) y ajoutent-ils : peut-on les énumérer, et que mesure cette énumération ?
 
 #### Solution
 
-Marx (préface de la *Contribution à la critique de l’économie politique*, 1859) : les conditions matérielles de production — forces productives, rapports de production — fondent toute existence sociale. Sans elles, pas de vie spirituelle possible. Bourdieu (*La Distinction*, 1979) les prolonge en conditions culturelles : le capital économique, social, culturel détermine les styles de vie.
+Marx (préface de la *Contribution à la critique de l’économie politique*, 1859) : les conditions matérielles de production — forces productives, rapports de production — fondent toute existence sociale. Sans elles, pas de vie spirituelle possible. Bourdieu (*La Distinction*, 1979) les prolonge en conditions culturelles : le volume et la composition des capitaux dont on dispose orientent les styles de vie.
 
-Mais il y a des conditions plus larges : Heidegger (*Être et Temps*, 1927) — le monde, le souci, la temporalité ; Arendt (*La Condition de l’homme moderne*, 1958) — la terre, la vie, la pluralité, la mortalité. Les conditions d’existence sont à la fois matérielles (se nourrir, habiter), sociales (des autres, des institutions) et existentielles (le monde, le temps, la mort). On ne peut exister sans elles ; les enumerate, c’est mesurer la liberté possible.
+Il faut distinguer de ces circonstances variables les structures que présuppose toute existence humaine. Heidegger (*Être et Temps*, 1927) étudie l’être au monde et la temporalité. Arendt (*Condition de l’homme moderne*, 1958) examine notamment la vie, la terre et la pluralité. Avoir besoin de se nourrir est commun à tous. Devoir consacrer toute sa journée à obtenir de quoi manger dépend d’une organisation sociale. Distinguer ces niveaux permet de repérer les conditions que nous pouvons transformer.
 
 ### Q118 — « Liberté et existence »
 
 > [!INDICATION]
-> Pourquoi Sartre dit-il que nous sommes « condamnés à être libres » : la liberté est-elle la structure de l'existence ?
+> Que signifie la formule de Sartre selon laquelle l’homme est « condamné à être libre » ?
 
 > [!INDICATION]
-> Comment Kant (liberté pratique), Berlin (deux conceptions) et Spinoza (liberté = connaissance de la nécessité) nuancent-ils cette thèse ?
+> Distinguer l’absence d’entraves, l’autonomie et la capacité d’agir à partir d’une compréhension adéquate de ses motifs.
 
 #### Solution
 
-Sartre (*L’Être et le Néant*, 1943) : l’homme est « condamné à être libre » — l’existence précède l’essence, et la liberté est la structure même de notre être. Kant (*Critique de la raison pratique*, 1788) fonde la liberté transcendantale : par la raison pratique, je me donne ma loi et m’y soumets librement. Berlin (« Deux conceptions de la liberté », 1958) distingue liberté négative (non-entraves) et liberté positive (autonomie).
+Pour Sartre (*L’Être et le Néant*, 1943), l’existence précède l’essence, et la liberté est la structure même de notre être. Kant (*Critique de la raison pratique*, 1788) rapporte la liberté à l’autonomie de la volonté qui se donne la loi morale. Berlin (« Deux conceptions de la liberté », 1958) distingue liberté négative (absence d’entraves) et liberté positive (autonomie).
 
-Mais Spinoza (*Éthique*, 1677, Ve partie) montre que la liberté n’est pas l’absence de nécessité : elle est la connaissance de la nécessité, la compréhension de ce qui nous détermine — alors l’homme cesse de subir et commence à agir. La liberté n’est donc pas contre l’existence, elle en est la forme achevée : exister librement, c’est exister selon la raison.
+Chez Spinoza (*Éthique*, 1677), agir librement revient à se déterminer par la nécessité de sa propre nature. Mieux comprendre les causes de ses affects permet de devenir plus actif. Ainsi, avoir à choisir dans une situation donnée, être à l’abri d’une contrainte et devenir capable de gouverner sa conduite sont trois questions distinctes. Même si la liberté de choisir appartient à l’existence, les moyens effectifs de se conduire librement restent à conquérir.
 
 ### Q119 — « La vérité en histoire ? »
 
 > [!INDICATION]
-> Quelles vérités distingue Arendt (vérité de fait vs vérité d'opinion) et pourquoi la vérité de fait fonde-t-elle l'histoire ?
+> Que distingue Arendt entre une vérité de fait et une opinion sur la signification d’un événement ?
 
 > [!INDICATION]
-> Que signifient chez Nietzsche le perspectivisme et chez Foucault les « régimes de vérité », et chez Veyne la vérité procédurale (fidélité aux documents) ?
+> Deux récits peuvent-ils diverger sur les causes tout en s’accordant sur un fait vérifié ?
 
 #### Solution
 
-Arendt (« Vérité et politique », 1961) distingue vérité de fait (les faits bruts, que nul pouvoir ne peut changer sans tyrannie) et vérité d’opinion (interprétative) : l’histoire relève des deux, et la vérité de fait la fonde. Nietzsche (*Généalogie de la morale*, 1887) voyait dans la vérité une « mobile armée de mensonges » — mais même son perspectivisme admet des faits. Foucault (*L’Archéologie du savoir*, 1969) parle de « régimes de vérité » : chaque époque dit le vrai selon ses règles.
+Arendt (« Vérité et politique », 1967) distingue les vérités rationnelles des vérités de fait. Celles-ci portent sur des événements qui auraient pu être autres et dont la connaissance dépend de témoins et de documents. On peut discuter les responsabilités dans le déclenchement de la Première Guerre mondiale. Que l’armée allemande ait envahi la Belgique en août 1914 ne relève pas d’une opinion concurrente.
 
-Pour Veyne (*Comment on écrit l’histoire*, 1971), la vérité en histoire, c’est la fidélité aux documents et à la méthode critique : l’historien ne dit pas « le » vrai, il propose un récit vérifiable, réfutable. La vérité en histoire est donc une vérité procédurale : non l’adéquation à un réel disparu, mais la rigueur de la preuve. C’est une vérité qui se démontre, non qui s’impose.
+L’historien choisit toutefois une question et organise les faits dans une intrigue, comme le souligne Veyne (*Comment on écrit l’histoire*, 1971). Le contrôle des sources permet de départager des affirmations incompatibles et de comparer la force de plusieurs explications. La vérité visée concerne le passé lui-même. La critique documentaire donne les moyens de s’en approcher et de rectifier le récit.
 
 ### Q120 — « Le matérialisme historique »
 
 > [!INDICATION]
-> Quelle thèse Marx (1859) fonde-t-il : le mode de production matériel conditionne la vie sociale, politique et spirituelle ?
+> Distinguer les forces productives des rapports de production dans la préface de Marx de 1859. Que se passe-t-il lorsqu’ils entrent en conflit ?
 
 > [!INDICATION]
-> Comment Engels, Lukács et Althusser développent-ils ou critiquent-ils cette « conception du monde » (procès sans sujet ni fin, surdétermination) ?
+> Pourquoi, dans *Pour Marx*, une contradiction économique n’explique-t-elle pas à elle seule le moment et la forme d’une crise politique ?
 
 #### Solution
 
-Marx fonde le matérialisme historique dans la préface de la *Contribution à la critique de l’économie politique* (1859) : le mode de production de la vie matérielle conditionne la vie sociale, politique et spirituelle. Ce n’est pas la conscience qui détermine l’être social, mais l’être social qui détermine la conscience. Les révolutions naissent des contradictions entre forces productives et rapports de production.
+Marx expose une conception matérialiste de l’histoire dans la préface de la *Contribution à la critique de l’économie politique* (1859) : le mode de production de la vie matérielle conditionne la vie sociale, politique et spirituelle. Ce n’est pas la conscience qui détermine l’être social, mais l’être social qui détermine la conscience. Les révolutions naissent des contradictions entre forces productives et rapports de production.
 
-Engels (*L’Origine de la famille, de la propriété privée et de l’État*, 1884) en a fait une « conception du monde » ; Lukács (*Histoire et conscience de classe*, 1923) en a fait une méthode dialectique. Althusser (*Pour Marx*, 1965) a critiqué sa version téléologique : pour lui, l’histoire est un procès sans sujet ni fin, structuré par des contradictions surdéterminées. Le matérialisme historique reste aujourd’hui une hypothèse majeure : l’histoire se comprend « par en bas », à partir des conditions matérielles de vie des sociétés.
+Comment cette contradiction produit-elle une crise déterminée ? Un changement technique, par exemple, modifie la répartition du travail sans imposer à lui seul une nouvelle forme de propriété. Althusser (*Pour Marx*, 1965) parle de surdétermination pour penser la manière dont plusieurs contradictions économiques, politiques et idéologiques se combinent dans une conjoncture. Le matérialisme historique accorde ainsi une priorité explicative aux conditions de production, dont il faut reconstruire les effets dans chaque situation.
 
 ## Bilan
 
-**Méthode de l’explication de texte (Q1–Q60).** Pour chaque passage, chercher d’abord seul une problématique : situer le texte dans l’œuvre et dans sa marche (leçon du *Cours* ; moment du dialogue du *Phédon*), repérer l’incipit et l’excipit donnés par le sujet, définir les notions propres à l’auteur, puis seulement lire la solution. Chez Comte, retenir la loi des trois états, les lois de succession et de similitude, la classification des sciences et la réforme organique. Chez Platon, retenir la séparation âme/corps, la réminiscence, la théorie des Formes, les preuves de l’immortalité et la réfutation de l’harmonie. Ne jamais inventer de citation : paraphraser, et ne mettre entre guillemets que les repères du sujet.
+**Méthode de l’explication de texte (Q1–Q60).** À l’oral, commencer par lire l’extrait. Le situer dans le raisonnement de l’auteur, formuler la difficulté qu’il traite et annoncer ses mouvements. Suivre ensuite l’ordre du texte. Chez Comte, expliquer la fonction des exemples scientifiques. Chez Platon, distinguer l’objection, la réponse et la portée de l’accord obtenu. Conclure en revenant à la difficulté initiale et en montrant, le cas échéant, pourquoi une nouvelle étape est nécessaire.
 
-**Méthode de l’exposé sur question (Q61–Q120).** Lire d’abord le sujet comme une tension (souvent deux présupposés qui s’opposent), esquisser sa propre problématique et son plan avant de lire les indications, puis seulement lire la solution. Un bon exposé annonce un plan lisible en deux ou trois temps, appuie chaque temps sur une référence précise (auteur, œuvre, date) et un exemple, et conclut en répondant à la problématique. Prévoir les objections du jury à l’entretien : toute thèse unilatérale sera attaquée.
+**Méthode de l’exposé sur question (Q61–Q120).** Lire d’abord le sujet comme une tension (souvent deux présupposés qui s’opposent), esquisser sa propre problématique et son plan avant de lire les indications, puis seulement lire la solution. Un bon exposé annonce un plan lisible en deux ou trois temps, appuie chaque temps sur une référence précise (auteur, œuvre, date) et un exemple, et conclut en répondant à la problématique. À l’entretien, reprendre si nécessaire une définition, justifier une transition ou examiner une objection.
 
 **Notions et références à revoir.** Histoire : Vico, Hegel, Marx, Nietzsche, Arendt, Foucault, Ricœur, Veyne, White, Nora, Braudel, Koselleck, Benjamin, Bloch, Carr, Collingwood, Dilthey. Existence : Descartes, Spinoza, Leibniz, Hume, Kant, Kierkegaard, Hegel, Heidegger, Sartre, Beauvoir, Levinas, Merleau-Ponty, Camus, Arendt, Ricœur, Canguilhem, Butler, Jankélévitch. Textes au programme de l’oral : Comte, *Cours de philosophie positive* (loi des trois états, classification des sciences) ; Platon, *Phédon* (immortalité de l’âme, théorie des Formes).
 
-**Sujets voisins transposables.** « Les hommes font-ils l’histoire ? » se transpose à « Le sujet de l’histoire », « Les acteurs de l’histoire », « Les grands hommes et l’histoire » ; « Se sentir exister » à « Conscience et existence », « Comment l’existence se constate-t-elle ? » ; « L’histoire est-elle une science ? » à « La vérité en histoire ? », « Qu’est-ce qu’un fait en histoire ? ». Les méthodes sont les mêmes : problématiser, plans en deux ou trois temps, références sûres, exemples précis.
+**Sujets voisins.** Comparer les Q62, Q80, Q85 et Q101 en repérant ce qui change quand on passe de l’action des hommes au singulier du mot *sujet* ou au pluriel du mot *acteurs*. Distinguer de même le sentiment d’exister (Q65), la conscience (Q96) et le constat d’existence (Q114). En histoire, construire un fait (Q103), vérifier sa vérité (Q119) et discuter la scientificité d’une discipline (Q63) engagent trois enquêtes distinctes.
 
-**Gestion du temps à l'oral.** Sur une explication de texte, réserver environ les deux tiers du temps de préparation à la lecture attentive du passage et à la construction de la problématique, le dernier tiers au plan détaillé et à la rédaction de l'introduction. Sur l'exposé, consacrer un temps bref à la définition des termes et à la problématique, puis construire deux ou trois axes solides plutôt qu'un plan trop vaste. À l'entretien, répondre précisément, avec des exemples, sans jamais inventer de citation : mieux vaut paraphraser exactement qu'approximatif.
+**Gestion du temps à l’oral.** Pendant l’heure de préparation, répartir le travail entre les mouvements de l’extrait ou les étapes de l’exposé. Sur les vingt minutes de présentation, ménager du temps pour la dernière étape et la conclusion. En entretien, justifier son interprétation à partir du texte ou d’un exemple précis. En cas de doute sur les mots d’un auteur, reformuler fidèlement sa pensée sans guillemets.
 
-**Limites de la source.** Le sujet ne reproduit pas le texte des passages de Comte et du *Phédon* : seuls les repères de pages et les incipit/excipit sont donnés. Les explications proposées s’appuient sur les œuvres elles-mêmes et sur ces repères ; elles ne citent aucun texte au-delà des incipit/excipit du sujet. Voir la revue pour le détail des limites et des contrôles de forme.
+**Repères de lecture.** Les numéros Q1 à Q120 servent à retrouver les entrées de la liste officielle. Les pages et les bornes des passages renvoient aux éditions indiquées par le sujet.
