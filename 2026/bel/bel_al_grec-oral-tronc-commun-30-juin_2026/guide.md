@@ -4,25 +4,27 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Oral commun de grec (banque BEL, filière A/L) du 30 juin 2026, au format « Textes antiques ». D'après les exemples de billets publiés par le jury pour la session 2026, l'épreuve comporte 1 h 30 de préparation et 30 min de passage devant le jury (coefficient 3), avec un double tirage à l'aveugle entre trois billets : un billet de traduction et un billet de commentaire.
+Oral commun de grec (banque BEL, filière A/L) du 30 juin 2026, au format « Textes antiques ». D'après le rapport du jury 2026 (p. 1-2), l'épreuve comporte 1 h 30 de préparation et 30 min de passage devant le jury (coefficient 3). Le candidat tire à l'aveugle un billet de traduction parmi trois, puis, indépendamment, un billet de commentaire parmi trois autres.
 
 - **Traduction** (environ 10 min, 6 points sur 20) : texte d'environ 7 à 8 lignes ou vers, lié à la thématique de l'année — « Amour et amitié » en 2026 — mais pris hors du corpus ; présentation très brève, lecture à haute voix, traduction avec l'aide du dictionnaire, puis reprise sur les points signalés par le jury.
 - **Commentaire** (environ 20 min, 14 points sur 20) : texte bilingue grec-français d'environ une page, pris dans le corpus 2026 — Homère, *Odyssée*, chants III à VII ; Euripide, *Hippolyte* ; Platon, *Lysis* ; Achille Tatius, *Le Roman de Leucippé et Clitophon* ; présentation et commentaire du texte en citant le grec, puis entretien.
 
 Sont fournis en salle de préparation le Grand Bailly (2000), le dictionnaire de mythologie de Grimal (1951) et l'atlas Westermanns (1963) ; l'œuvre du corpus d'où est tiré le billet de commentaire est fournie par le jury, avec un marque-page.
 
-L'extraction du sujet du 30 juin ne contient que la liste des auteurs proposés ce jour-là, dans l'ordre : Achille Tatius, Chariton, Platon, Euripide, Sophocle, Homère, Plutarque, Lucien, Héliodore. Chaque item de cette liste est traité comme une question (Q1 à Q9), de la plus vague à la plus précise : on y indique d'abord à quel billet l'auteur correspond le 30 juin, puis la méthode de l'épreuve, puis les contenus attendus. Aucun texte de billet n'étant lisible dans l'extraction, aucune traduction de passage n'est donnée mot à mot ; la limite est signalée dans la revue.
+La feuille du 30 juin énumère neuf auteurs, sans reproduire les billets ni préciser les passages tirés. Les repères Q1 à Q9 suivent l'ordre de cette liste. Pour identifier les exercices possibles, on croise les quatre œuvres du corpus avec la liste des auteurs proposés en traduction sur l'ensemble de la session (rapport, p. 4). Les œuvres hors corpus citées ci-dessous servent de repères. Le jury ne date pas les exemples de Chariton et d'Euripide qu'il publie p. 6.
 
 Rappels généraux de méthode, valables pour les neuf questions :
 
-- **Traduction** : présenter en quelques mots (auteur, œuvre, passage, sens global) ; lire clairement, en respectant les articulations de la phrase et les enclitiques ; traduire en reprenant explicitement les groupes de mots l'un après l'autre, sans omettre de passage ; laisser au jury la reprise, où une faute spontanément corrigée est effacée.
-- **Commentaire** : aucune lecture à haute voix n'est requise ; introduire en contextualisant (historique, générique, intratextuelle), dégager les articulations majeures du texte, annoncer une problématique et un plan (le plan composé est encouragé), citer le grec quand on renvoie au texte, et réserver du temps à l'entretien.
-- **Linguistique** : la morphologie verbale est décisive (participe contre infinitif, voix, personne, mode, temps) ; méfiez-vous des « petits mots » (conjonctions, pronoms, article, particules) et du vocabulaire du thème (ἔρως, φιλία, πόθος, φθόνος, distinct de πότος « la boisson »).
+- **Traduction** : présenter en quelques mots (auteur, œuvre, passage, sens global) ; lire clairement, en respectant les articulations de la phrase et les enclitiques ; traduire en reprenant explicitement les groupes de mots l'un après l'autre, sans omettre de passage ; lors de la reprise, utiliser les indices du jury pour rectifier et justifier sa traduction.
+- **Commentaire** : aucune lecture à haute voix n'est requise ; situer l'extrait dans son contexte historique, son genre et l'œuvre, dégager les articulations majeures du texte, annoncer une problématique et un plan (le plan composé est encouragé), citer le grec quand on renvoie au texte, et réserver du temps à l'entretien.
+- **Linguistique** : la morphologie verbale est décisive (participe contre infinitif, voix, personne, mode, temps) ; méfiez-vous des « petits mots » (conjonctions, pronoms, article, particules) et du vocabulaire du thème (ἔρως « amour », φιλία « amitié », φθόνος « envie, jalousie », πόθος « désir, regret » à distinguer de πότος « boisson »).
 - **Gestion du temps** : sur 1 h 30 de préparation, répartir le temps entre les deux billets sans empiéter ; sur 30 min de passage, environ 10 min pour la traduction et sa reprise, 20 min pour le commentaire et l'entretien.
 
-Difficulté : l'épreuve évalue à la fois la compétence linguistique (traduction) et l'analyse littéraire (commentaire) ; les questions Q1, Q3, Q4 et Q6 concernent des auteurs du corpus, donc le commentaire, exercice le plus lourd (14/20) ; les questions Q2, Q5, Q7, Q8 et Q9 concernent des auteurs hors corpus, donc la traduction (6/20).
+L'épreuve évalue à la fois la compétence linguistique en traduction (6 points) et l'analyse littéraire en commentaire (14 points). Les Q1, Q3, Q4 et Q6 concernent les quatre auteurs du corpus. Parmi eux, Platon et Euripide figurent aussi dans la liste des auteurs proposés en traduction. Les Q2, Q5, Q7, Q8 et Q9 concernent uniquement la traduction.
 
 ### Q1 — Achille Tatius
 
@@ -37,7 +39,7 @@ Difficulté : l'épreuve évalue à la fois la compétence linguistique (traduct
 
 #### Solution
 
-Achille Tatius (IIe siècle apr. J.-C.) est l'auteur du *Roman de Leucippé et Clitophon*, en huit livres, qui raconte l'amour de Clitophon pour Leucippé à Byzance, leurs séparations et leurs retrouvailles. L'œuvre étant au corpus 2026, Achille Tatius relève le 30 juin du **billet de commentaire**, sur un texte bilingue d'environ une page.
+Achille Tatius (IIe siècle apr. J.-C.) est l'auteur du *Roman de Leucippé et Clitophon*, en huit livres, qui raconte la rencontre à Tyr de Clitophon et de Leucippé, venue de Byzance, leurs séparations et leurs retrouvailles. Le roman est au corpus et Achille Tatius ne figure pas parmi les auteurs proposés en traduction en 2026. Il relève donc du **billet de commentaire**, sur un texte bilingue d'environ une page.
 
 Conduite du passage : présentation brève (auteur, œuvre, extrait, situation dans l'intrigue), dégagement des articulations majeures du passage, annonce d'une problématique et d'un plan (composé de préférence), commentaire en citant le grec lorsqu'on renvoie au texte, puis entretien en réservant du temps en fin d'exposé.
 
@@ -58,24 +60,24 @@ Contenus attendus sur « Amour et amitié » : les souffrances amoureuses des de
 > Chariton est-il au corpus 2026 ? À quel billet correspond-il donc le 30 juin ?
 
 > [!INDICATION]
-> Quelles sont les étapes d'une traduction orale avec dictionnaire : présentation, lecture, traduction, reprise ?
+> Une fois le texte présenté, comment permettre au jury de suivre le passage du grec au français ?
 
 > [!INDICATION]
-> Quelles classes de mots faut-il analyser en priorité avant de traduire une phrase grecque (formes verbales, puis « petits mots ») ?
+> Quels indices permettent de rattacher les infinitifs ἀπιστεῖν et πιστεύειν au reste de la dernière phrase de l'exemple du jury ?
 
 #### Solution
 
-Chariton d'Aphrodise (Ier siècle apr. J.-C.) est l'auteur de *Chairéas et Callirhoé*, roman en huit livres qui fonde le genre. Hors corpus 2026, Chariton relève le 30 juin du **billet de traduction** : le jury a publié pour la session 2026 un exemple de billet sur *Chairéas et Callirhoé* III, 3-4 (« Quand l'amant trouve la porte fermée »), texte court accompagné de notes (τὸ πρῶτον à valeur adverbiale ; ἀπιστεῖν et πιστεύειν construits avec le datif ; ἤθελε avec un infinitif sous-entendu).
+Chariton d'Aphrodise (probablement au Ier siècle apr. J.-C.) est l'auteur de *Chairéas et Callirhoé*, roman en huit livres, l'un des plus anciens romans grecs conservés intégralement. Hors corpus 2026, Chariton relève le 30 juin du **billet de traduction**. L'exemple du jury, « Quand l'amant trouve la porte fermée », correspond au livre I, chapitre 3, § 3-4 (référence abrégée « III, 3-4 » sur le billet). Le texte est accompagné de notes (τὸ πρῶτον à valeur adverbiale ; ἀπιστεῖν et πιστεύειν construits avec le datif ; ἤθελε avec un infinitif sous-entendu).
 
 Conduite du passage : présentation très brève (auteur, œuvre, passage, sens global), lecture claire et exacte, traduction en reprenant explicitement les groupes de mots un à un avec l'aide du Bailly, puis reprise des points signalés par le jury. **Ce qui est noté : l'analyse grammaticale des formes (participe ou infinitif, voix, personne, mode, temps), une interprétation claire et unique, et la réactivité pendant la reprise.**
 
-Contenus : le malentendu amoureux — Callirhoé enfermée pour éviter ses prétendants, puis l'orgueil de Chairéas puni par la porte close — illustre la thématique « Amour et amitié ».
+Dans l'exemple du jury, Callirhoé s'est enfermée pour éviter ses prétendants. La porte close nourrit les soupçons de Chairéas. Auprès de Callirhoé, sa colère se change en chagrin (τὴν ὀργὴν μετέβαλεν εἰς λύπην). La construction finale traduit son désarroi. Les deux infinitifs coordonnés par οὔτε… οὔτε dépendent de δυνάμενος, qui se rapporte à Chairéas. Il ne peut ni douter de ce qu'il a vu ni croire ce qu'il ne voulait pas croire.
 
 > [!METHODE]
 > Traduire groupe de mots par groupe de mots, dans l'ordre du grec, en restituant les lettres élidées : c'est ce qui permet au jury de suivre l'analyse syntaxique et de reprendre efficacement.
 
 > [!PIEGE]
-> Ne pas deviner le sens d'un mot à partir du dictionnaire sans analyse grammaticale : confondre un participe avec un infinitif ou avec une forme conjuguée, ou traduire σόν par « son » à cause de l'homophonie avec le français, produit des contresens à grande échelle.
+> Ne pas deviner le sens d'un mot à partir du dictionnaire sans analyse grammaticale : confondre un participe avec un infinitif ou avec une forme conjuguée, ou traduire σόν (possessif de deuxième personne) par « son » à cause de sa ressemblance avec le français, produit des contresens à grande échelle.
 
 > [!JURY]
 > D'après le rapport du jury 2026, la reprise est une étape cruciale qui peut faire regagner beaucoup de points : même une traduction très fautive au départ peut obtenir une note honorable si le candidat montre des connaissances grammaticales solides et se saisit des indices donnés par les examinateurs.
@@ -83,24 +85,24 @@ Contenus : le malentendu amoureux — Callirhoé enfermée pour éviter ses pré
 ### Q3 — Platon
 
 > [!INDICATION]
-> Platon est-il au corpus 2026, et sur quelle œuvre précisément ? Quels billets le 30 juin ?
+> Quelle œuvre de Platon figure au corpus ? Que permet de conclure la comparaison avec la liste des auteurs proposés en traduction ?
 
 > [!INDICATION]
-> Dans un dialogue de Platon, quelles étapes : contextualisation, articulations, problématique, plan, citations en grec ?
+> Comment le passage d'une question de Socrate à une objection permet-il de délimiter un mouvement du dialogue ?
 
 > [!INDICATION]
-> Que cherche le *Lysis* lorsqu'il demande qui est l'ami (φιλία) : quelles paradoxes un bon commentaire doit-il éclairer ?
+> Quel problème pose une amitié qui ne serait pas réciproque ?
 
 #### Solution
 
-Platon (428/427-348/347 av. J.-C.) est l'auteur d'une trentaine de dialogues. Le *Lysis* étant au corpus 2026, Platon peut tomber le 30 juin au **billet de commentaire** sur ce dialogue, et au **billet de traduction** sur tout autre dialogue (hors corpus).
+Platon (428/427-348/347 av. J.-C.) est l'auteur d'une trentaine de dialogues. Le *Lysis* relève du **billet de commentaire**. Platon figure également parmi les auteurs proposés en **traduction** hors *Lysis* en 2026. La feuille du 30 juin ne précise pas l'exercice.
 
-Billet de commentaire : présentation de l'œuvre et de l'extrait (Socrate discute avec Lysis et Ménnexène), mouvements du texte, problématique, plan, citations en grec, entretien. Le *Lysis* interroge la φιλία : qui est vraiment l'ami ? Le dialogue accumule les paradoxes sur l'amitié, entre l'amour de soi et l'amour de l'autre, et convoque la figure du père et des poètes pour dire l'affection. **Ce qui est noté : une explication limpide des paradoxes du dialogue, appuyée sur des citations exactes en grec.**
+Billet de commentaire : présentation de l'œuvre et de l'extrait (Socrate discute avec Lysis et Ménexène), mouvements du texte, problématique, plan, citations en grec, entretien. Le *Lysis* interroge la φιλία (l'amitié). Qui est l'ami (φίλος), celui qui aime ou celui qui est aimé ? Socrate met à l'épreuve les deux réponses en envisageant qu'on puisse aimer sans être aimé en retour (*Lysis*, 212a-213d). Si être aimé suffisait pour être un ami, on pourrait être l'ami de quelqu'un que l'on déteste. **Ce qui est noté : une explication limpide des paradoxes du dialogue, appuyée sur des citations exactes en grec.**
 
-Billet de traduction : présentation brève, lecture, traduction groupe par groupe, reprise — comme pour tout texte hors corpus. Les dialogues de Platon sont en prose attique classique, la plus proche des normes des grammaires scolaires.
+Billet de traduction : présentation brève, lecture, traduction groupe par groupe, reprise — comme pour tout texte hors corpus. Les dialogues de Platon sont en prose attique classique, proche des normes des grammaires scolaires.
 
 > [!METHODE]
-> Pour un dialogue philosophique, dégager d'abord la question que pose le interlocuteur, puis la manière dont Socrate la déplace : la structure question-réponse est souvent le plan le plus sûr du commentaire.
+> Pour un dialogue philosophique, repérer qui pose la question, puis montrer comment chaque réponse conduit à la reformuler.
 
 > [!PIEGE]
 > Ne pas confondre le *Lysis* (au corpus) avec un autre dialogue sur l'amitié : en traduction comme en commentaire, c'est l'extrait précis qui est à lire, pas le thème en général.
@@ -108,30 +110,30 @@ Billet de traduction : présentation brève, lecture, traduction groupe par grou
 ### Q4 — Euripide
 
 > [!INDICATION]
-> Euripide est-il au corpus 2026, et sur quelle œuvre ? Quels billets le 30 juin ?
+> Pour quel exercice l'œuvre au programme est-elle réservée ? Où vérifier si le jury a aussi proposé de traduire Euripide ?
 
 > [!INDICATION]
-> Quelles sont les composantes d'une tragédie grecque utiles pour présenter un extrait (personnages, situation dramatique, place dans la pièce) ?
+> Quels éléments de la situation dramatique faut-il rappeler pour que l'auditeur comprenne l'enjeu de la scène ?
 
 > [!INDICATION]
-> Dans l'*Hippolyte*, quel épisode illustre le mieux « Amour et amitié », et quels personnages y prennent part ?
+> Dans l'exemple du jury, comment la nourrice tente-t-elle de convaincre Phèdre de renoncer à mourir ?
 
 #### Solution
 
-Euripide (vers 480-406 av. J.-C.) est l'auteur de dix-huit tragédies conservées. L'*Hippolyte* étant au corpus 2026, Euripide peut tomber le 30 juin au **billet de commentaire** sur cette tragédie, et au **billet de traduction** sur toute autre pièce (hors corpus).
+Dix-huit tragédies nous sont parvenues sous le nom d'Euripide (vers 480-406 av. J.-C.), dont le *Rhésos*, d'attribution discutée. L'*Hippolyte* relève du **billet de commentaire**. Euripide figure également parmi les auteurs proposés en **traduction** hors *Hippolyte* en 2026. La feuille du 30 juin ne précise pas l'exercice.
 
-Billet de commentaire : le jury a publié pour la session 2026 un exemple de billet sur l'*Hippolyte*, v. 439-481 (« Le mal d'amour » : la nourrice cherche des expédients pour soulager Phèdre). Conduite : contextualisation (personnages, situation dramatique, place dans la pièce), articulations du passage, problématique, plan composé, citations en grec, entretien. La scansion des trimètres iambiques est un atout. **Ce qui est noté : une lecture précise du texte grec, exempte de contresens, et un commentaire qui éclaire le dénouement de la tragédie sans verser dans l'hors-sujet généralisant.**
+Billet de commentaire : le jury a publié pour la session 2026 un exemple de billet sur l'*Hippolyte*, v. 439-481 (« Le mal d'amour » : la nourrice cherche des expédients pour soulager Phèdre). Pour détourner Phèdre de son projet de mourir, la nourrice présente l'amour comme une expérience commune aux mortels et insiste sur la puissance d'Aphrodite (Κύπρις). Conduite : contextualisation (personnages, situation dramatique, place dans la pièce), articulations du passage, problématique, plan composé, citations en grec, entretien. La scansion des trimètres iambiques est un atout. **Ce qui est noté : une lecture précise du texte grec, exempte de contresens, et un commentaire qui éclaire l'extrait par sa place dans la tragédie sans verser dans l'hors-sujet généralisant.**
 
-Billet de traduction : présentation brève, lecture des vers, traduction groupe par groupe, reprise ; les tragédies sont en trimètres iambiques, et les longs discours (rhéseis) demandent une analyse syntaxique soignée.
+Billet de traduction : présentation brève, lecture des vers, traduction groupe par groupe, reprise. Le trimètre iambique domine dans les parties parlées. Les chants du chœur emploient des mètres variés. Les longs discours (rhéseis) demandent une analyse syntaxique soignée.
 
 > [!METHODE]
 > En poésie dramatique, la métrique aide à la lecture : scander quelques vers fait apparaître les coupes et les enjambements que le commentaire peut alors exploiter.
 
 > [!PIEGE]
-> Faire de Phèdre un symbole général de la condition féminine, ou de la nourrice un personnage type, est un hors-sujet : le jury attend une analyse du texte précis, cité en grec.
+> Éviter les généralités sur la condition féminine ou sur le rôle des nourrices dans la tragédie. Montrer, à partir du grec, comment la nourrice s'adresse ici à Phèdre.
 
 > [!JURY]
-> D'après le rapport du jury 2026, les notes maximales vont aux exposés qui allient rigueur de l'analyse, précision des références au texte et sensibilité littéraire ; l'entretien avec le jury fait partie des vingt minutes et ne doit pas être sacrifié.
+> Le rapport du jury 2026 (p. 5) distingue les exposés qui associent précision de l'analyse, sensibilité littéraire et connaissance de l'œuvre entière. L'entretien avec le jury fait partie des vingt minutes et ne doit pas être sacrifié.
 
 ### Q5 — Sophocle
 
@@ -139,7 +141,7 @@ Billet de traduction : présentation brève, lecture des vers, traduction groupe
 > Sophocle est-il au corpus 2026 ? À quel billet correspond-il donc le 30 juin ?
 
 > [!INDICATION]
-> Quelles sont les étapes d'une traduction de vers tragiques (lecture, groupes de mots, reprise) ?
+> Comment découper une longue réplique quand la phrase se poursuit au-delà du vers ?
 
 > [!INDICATION]
 > Quelles tragédies de Sophocle mettent en scène des liens d'amitié ou de famille particulièrement forts ?
@@ -148,20 +150,20 @@ Billet de traduction : présentation brève, lecture des vers, traduction groupe
 
 Sophocle (vers 497/496-406/405 av. J.-C.) est l'auteur des sept tragédies conservées (*Ajax*, *Antigone*, *Électre*, *Œdipe roi*, *Philoctète*, les *Trachiniennes*, *Œdipe à Colone*). Hors corpus 2026, Sophocle relève le 30 juin du **billet de traduction**.
 
-Conduite du passage : présentation brève, lecture des vers, traduction groupe par groupe avec le Bailly, reprise. Les vers tragiques sont des trimètres iambiques ; les longs discours (rhéseis) demandent une analyse syntaxique soignée avant traduction. **Ce qui est noté : la maîtrise de la morphologie verbale et des « petits mots » (conjonctions, pronoms, particules), et une traduction complète du texte.**
+Conduite du passage : présentation brève, lecture des vers, traduction groupe par groupe avec le Bailly, reprise. Le trimètre iambique domine dans les parties parlées. Les chants du chœur emploient des mètres variés. Les longs discours (rhéseis) demandent une analyse syntaxique soignée avant traduction. **Ce qui est noté : la maîtrise de la morphologie verbale et des « petits mots » (conjonctions, pronoms, particules), et une traduction complète du texte.**
 
-Contenus : à l'intérieur de la thématique « Amour et amitié », les tragédies de Sophocle mettent en scène les liens familiaux, notamment l'amour fraternel dans l'*Antigone* ; le jury attend du candidat qu'il connaisse les grandes lignes de l'argument des pièces proposées.
+Contenus : à l'intérieur de la thématique « Amour et amitié », les tragédies de Sophocle mettent en scène les liens familiaux, notamment l'amour fraternel dans l'*Antigone* et dans *Électre*. L'identité du locuteur et de son interlocuteur aide à comprendre les liens évoqués dans l'extrait.
 
 > [!METHODE]
 > Avant de traduire un discours tragique, repérer les subordonnées (relatives, temporelles, causales, finales) et les infinitifs : c'est la structure de la phrase qui fait le sens.
 
 > [!PIEGE]
-> Ne pas traduire un participe comme une forme conjuguée, et ne pas négliger la voix (active/moyenne/passive) : ces erreurs induisent des contresens sur toute la phrase.
+> Ne pas prendre un participe pour le verbe principal de la phrase, et ne pas négliger la voix (active/moyenne/passive) : ces erreurs induisent des contresens sur toute la phrase.
 
 ### Q6 — Homère
 
 > [!INDICATION]
-> Homère est-il au corpus 2026, et sur quels chants précisément ? Quels billets le 30 juin ?
+> Quels chants figurent au corpus ? Que révèle la liste des auteurs proposés en traduction en 2026 ?
 
 > [!INDICATION]
 > Quels épisodes des chants III à VII de l'*Odyssée* mettent en scène l'hospitalité (ξενία) ou des liens personnels forts ?
@@ -171,20 +173,20 @@ Contenus : à l'intérieur de la thématique « Amour et amitié », les tragéd
 
 #### Solution
 
-Homère (VIIIe siècle av. J.-C., date traditionnelle) est l'auteur de l'*Iliade* et de l'*Odyssée*, poèmes en hexamètres dactyliques. L'*Odyssée*, chants III à VII, étant au corpus 2026, Homère peut tomber le 30 juin au **billet de commentaire** sur ces chants, et au **billet de traduction** sur tout passage hors de ces chants (par exemple l'*Iliade*).
+Homère (VIIIe siècle av. J.-C., date traditionnelle) est l'auteur de l'*Iliade* et de l'*Odyssée*, poèmes en hexamètres dactyliques. Les chants III à VII de l'*Odyssée* sont au corpus. Homère ne figure pas parmi les auteurs proposés en traduction en 2026 (rapport, p. 4). Sa présence le 30 juin renvoie donc au seul **billet de commentaire**.
 
-Billet de commentaire : contextualisation (la Télémachie, chants III-IV ; Calypso, Nausicaa et les Phéaciens, chants V-VII), mouvements, problématique, plan, citations en grec, entretien. Les thèmes de l'hospitalité (ξενία) et des liens noués entre personnages (Télémaque et Pisistrate, Télémaque et Nausicaa) se rapportent à « Amour et amitié ». La scansion de l'hexamètre est un atout valorisé. **Ce qui est noté : la familiarité avec la langue et l'univers de l'épopée, et des citations exactes en grec.**
+Billet de commentaire : contextualisation (la fin de la Télémachie, chants III-IV ; Calypso, Nausicaa et les Phéaciens, chants V-VII), mouvements, problématique, plan, citations en grec, entretien. Les thèmes de l'hospitalité (ξενία) et des liens noués entre personnages (Télémaque et Pisistrate aux chants III et IV, Ulysse et Nausicaa au chant VI) se rapportent à « Amour et amitié ». La scansion aide à comparer les coupes de l'hexamètre aux articulations de la phrase. **Ce qui est noté : la familiarité avec la langue et l'univers de l'épopée, et des citations exactes en grec.**
 
-Billet de traduction : présentation brève, lecture, traduction groupe par groupe (attention aux particules et aux formes verbales épiques : optatif, infinitifs, impératifs), reprise.
+Pour citer le grec, repérer les particules qui articulent le récit et reconnaître les formes épiques, par exemple les infinitifs en -μεναι.
 
 > [!METHODE]
 > En épopée, les formules et les épithètes traditionnelles (l'« aurore aux doigts de rose », etc.) sont des marqueurs du genre : les repérer dans le grec oriente la présentation et le commentaire.
 
 > [!PIEGE]
-> L'hexamètre se scande, il ne se traduit pas mot à mot en bloc : une traduction « par phrase entière » empêche le jury de suivre l'analyse syntaxique.
+> La fin du vers ne coïncide pas toujours avec celle d'un groupe syntaxique. En cas d'enjambement, poursuivre la lecture pour comprendre le rôle du mot placé en tête du vers suivant.
 
 > [!JURY]
-> D'après le rapport du jury 2026, les candidats manquent souvent de familiarité avec la langue et l'univers de l'épopée ; la connaissance de la métrique, qui permet de scander les vers, constitue un atout volontiers valorisé.
+> Le rapport du jury 2026 (p. 2) relève que le manque de familiarité avec la langue et l'univers de l'épopée a gêné la compréhension des passages d'Homère.
 
 ### Q7 — Plutarque
 
@@ -195,21 +197,21 @@ Billet de traduction : présentation brève, lecture, traduction groupe par grou
 > Quelles œuvres de Plutarque peuvent accueillir un texte lié à « Amour et amitié » ?
 
 > [!INDICATION]
-> Pourquoi la prose de la koinè impériale (IIe siècle apr. J.-C.) demande-t-elle de s'aider des notes fournies par le jury ?
+> Comment utiliser les éventuelles notes du billet pour éclairer un tour peu familier ?
 
 #### Solution
 
 Plutarque (vers 46-vers 119 apr. J.-C., Chéronée) est l'auteur des *Vies parallèles* et des *Œuvres morales* (Moralia), qui comprennent le *Dialogue sur l'amour* (Erôtikos). Hors corpus 2026, Plutarque relève le 30 juin du **billet de traduction**.
 
-Conduite du passage : présentation brève, lecture, traduction groupe par groupe, reprise. La prose de Plutarque relève de la koinè impériale (IIe siècle apr. J.-C.) : le jury fournit en notes les particularités linguistiques qui s'écartent du dialecte attique classique. **Ce qui est noté : une traduction complète et une analyse grammaticale correcte des formes, sans se reposer entièrement sur le dictionnaire.**
+Conduite du passage : présentation brève, lecture, traduction groupe par groupe, reprise. La prose de Plutarque associe des traits de la koinè à des tours empruntés à l'attique classique. Les éventuelles notes du billet peuvent éclairer une difficulté précise. **Ce qui est noté : une traduction complète et une analyse grammaticale correcte des formes, sans se reposer entièrement sur le dictionnaire.**
 
-Contenus : le *Dialogue sur l'amour* illustre directement la thématique de l'année ; dans les *Vies*, les récits d'amitié et de passions doivent être connus dans leurs grandes lignes.
+Le *Dialogue sur l'amour* illustre directement la thématique de l'année. Les *Vies* offrent des récits d'amitié et de passions.
 
 > [!METHODE]
-> Quand le jury fournit des notes en bas du billet, les lire avant de traduire : elles résolvent précisément les difficultés morphologiques ou syntaxiques du passage.
+> Quand le jury fournit des notes, vérifier à quelle forme ou à quelle construction chacune s'applique, puis reconstruire la phrase entière.
 
 > [!PIEGE]
-> La prose tardive abonde en composés (préverbes) et en formes contractes : ne pas lire προέσθαι comme un verbe simple, par exemple.
+> Bien identifier le préverbe d'un composé avant de chercher le mot dans le Bailly. Ainsi, προέσθαι est l'infinitif aoriste moyen de προΐημι.
 
 ### Q8 — Lucien
 
@@ -226,15 +228,15 @@ Contenus : le *Dialogue sur l'amour* illustre directement la thématique de l'an
 
 Lucien de Samosate (vers 120-vers 180 apr. J.-C.) est un rhéteur auteur de dialogues satiriques (*Dialogues des dieux*, *Dialogues des morts*, *Dialogues des courtisanes*) et des *Histoires vraies*. Hors corpus 2026, Lucien relève le 30 juin du **billet de traduction**.
 
-Conduite du passage : présentation brève, lecture, traduction groupe par groupe, reprise. La langue de Lucien est une langue attique littéraire relevée, avec des tours soutenus : le Bailly et les notes du jury aident, mais la syntaxe doit être analysée. **Ce qui est noté : la précision de l'analyse grammaticale et une traduction complète, claire et unique.**
+Conduite du passage : présentation brève, lecture, traduction groupe par groupe, reprise. Lucien s'inspire de la prose attique classique. Il emploie notamment l'optatif, devenu plus rare dans la koinè courante. Le Bailly et les éventuelles notes du jury aident, mais la syntaxe doit être analysée. **Ce qui est noté : la précision de l'analyse grammaticale et une traduction complète, claire et unique.**
 
-Contenus : le goût de Lucien pour la dérision et la satire des mœurs fournit des textes liés, par contraste ou par écho, à la thématique « Amour et amitié ».
+Contenus : le goût de Lucien pour la dérision et la satire des mœurs fournit des textes liés, par contraste ou par écho, à la thématique « Amour et amitié ». Dans les *Dialogues des dieux*, par exemple, Zeus se plaint à Éros que les mortelles aiment le taureau ou le cygne, mais s'effraient de le voir sous sa vraie forme. La puissance du dieu devient un obstacle au désir d'être aimé pour lui-même.
 
 > [!METHODE]
 > Dans un dialogue satirique, repérer qui parle à qui et sur quel ton (ironique, sérieux) : c'est souvent la clef d'une traduction juste des particules et des modes.
 
 > [!PIEGE]
-> Ne pas confondre Lucien avec le Pseudo-Lucien (auteur distinct, proposé d'autres jours) : le billet indique toujours le nom exact de l'auteur.
+> Le relevé du 30 juin mentionne Lucien. L'appellation « Pseudo-Lucien » désigne des textes transmis sous son nom dont l'attribution est contestée ou rejetée. Elle ne permet pas d'identifier un auteur unique.
 
 ### Q9 — Héliodore
 
@@ -251,7 +253,7 @@ Contenus : le goût de Lucien pour la dérision et la satire des mœurs fournit 
 
 Héliodore (IIIe-IVe siècle apr. J.-C., Émèse de Syrie) est l'auteur des *Éthiopiques*, roman en dix livres qui raconte les aventures et l'amour de Théagène et Chariclée. Hors corpus 2026, Héliodore relève le 30 juin du **billet de traduction**.
 
-Conduite du passage : présentation brève, lecture, traduction groupe par groupe, reprise. Le roman tardif emploie une langue attique classique relevée, parfois recherchée : les notes du jury signalent les difficultés. **Ce qui est noté : une traduction complète, l'analyse des formes verbales et des subordonnées, et la reprise des points signalés.**
+Conduite du passage : présentation brève, lecture, traduction groupe par groupe, reprise. Héliodore imite la prose attique classique. Dans une phrase longue, identifier le verbe principal et délimiter les subordonnées en s'aidant des notes éventuelles du billet. **Ce qui est noté : une traduction complète, l'analyse des formes verbales et des subordonnées, et la reprise des points signalés.**
 
 Contenus : l'amour contrarié de Théagène et Chariclée, les épreuves des héros et les discours sur Éros illustrent la thématique « Amour et amitié ».
 
@@ -265,24 +267,24 @@ Contenus : l'amour contrarié de Théagène et Chariclée, les épreuves des hé
 
 Méthode de l'oral « Textes antiques » à retenir : double tirage (traduction + commentaire) ; environ 10 min pour la traduction (présentation brève, lecture claire, traduction groupe par groupe avec le Bailly, reprise) et 20 min pour le commentaire (contextualisation, articulations du texte, problématique, plan, citations en grec, entretien) — la gestion du temps est un critère d'évaluation, et l'entretien avec le jury fait partie du passage.
 
-Préparation de l'année : lire les quatre œuvres du corpus 2026 (Homère, *Odyssée* III-VII ; Euripide, *Hippolyte* ; Platon, *Lysis* ; Achille Tatius, *Leucippé et Clitophon*) pour pouvoir contextualiser n'importe quel extrait et repérer les échos intratextuels ; s'entraîner régulièrement à la traduction de « petit grec » hors corpus (Chariton, Sophocle, Plutarque, Lucien, Héliodore sont les auteurs usuels du billet de traduction).
+Préparation de l'année : lire les quatre œuvres du corpus 2026 (Homère, *Odyssée* III-VII ; Euripide, *Hippolyte* ; Platon, *Lysis* ; Achille Tatius, *Leucippé et Clitophon*) pour pouvoir contextualiser n'importe quel extrait et repérer les échos intratextuels ; s'entraîner régulièrement à la traduction de « petit grec » hors corpus (Chariton, Sophocle, Plutarque, Lucien, Héliodore figurent parmi les auteurs proposés en 2026).
 
-Points linguistiques à revoir : morphologie verbale (participe/infinitif, voix, personne, mode, temps — éventuel, potentiel, irréel, parfait/aoriste), « petits mots » (conjonctions, pronoms, article, particules), subordonnées et infinitifs, vocabulaire de base du thème « Amour et amitié » (ἔρως, φιλία, πόθος, φθόνος, distinct de πότος), et métrique (hexamètre dactylique, trimètre iambique) pour les vers.
+Points linguistiques à revoir : morphologie verbale (participe/infinitif, voix, personne, mode, temps et aspect du parfait et de l'aoriste), expression de l'éventuel, du potentiel et de l'irréel, « petits mots » (conjonctions, pronoms, article, particules), subordonnées et infinitifs, vocabulaire de base du thème « Amour et amitié » (ἔρως « amour », φιλία « amitié », φθόνος « envie, jalousie », πόθος « désir, regret » à distinguer de πότος « boisson »), et métrique (hexamètre dactylique, trimètre iambique) pour les vers.
 
-Questions classiques transposables : la distinction traduction/commentaire et la gestion du temps reviennent à chaque oral de langue ancienne ; la méthode du commentaire composé (contextualisation, mouvements, problématique, plan, citations en grec, entretien) se transpose à toutes les œuvres au programme.
+Les deux tirages sont propres au format « Textes antiques ». La gestion du temps et la méthode du commentaire composé (contextualisation, mouvements, problématique, plan, citations en grec, entretien) se transposent aux autres œuvres étudiées.
 
 Récapitulatif des auteurs du 30 juin :
 
-| Auteur (ordre du sujet) | Œuvre(s) utiles en 2026 | Billet possible le 30 juin |
+| Auteur (ordre du sujet) | Œuvre(s) utiles en 2026 | Exercice déductible du relevé et du rapport |
 |---|---|---|
 | Achille Tatius | *Leucippé et Clitophon* (corpus) | commentaire |
 | Chariton | *Chairéas et Callirhoé* | traduction |
 | Platon | *Lysis* (corpus) ; autres dialogues | commentaire ; traduction hors *Lysis* |
 | Euripide | *Hippolyte* (corpus) ; autres tragédies | commentaire ; traduction hors *Hippolyte* |
 | Sophocle | tragédies (*Ajax*, *Antigone*, *Œdipe roi*…) | traduction |
-| Homère | *Odyssée* III-VII (corpus) ; *Iliade* | commentaire ; traduction hors Od. III-VII |
+| Homère | *Odyssée* III-VII (corpus) | commentaire |
 | Plutarque | *Vies parallèles* ; *Moralia* (dont le *Dialogue sur l'amour*) | traduction |
 | Lucien | dialogues satiriques ; *Histoires vraies* | traduction |
 | Héliodore | *Éthiopiques* | traduction |
 
-**En résumé : le jour du 30 juin, seuls les quatre auteurs du corpus (Achille Tatius, Platon, Euripide, Homère) pouvaient tomber au commentaire ; les cinq autres (Chariton, Sophocle, Plutarque, Lucien, Héliodore) ne pouvaient tomber qu'à la traduction, hors corpus.**
+**Le 30 juin, Achille Tatius et Homère relèvent du commentaire, Chariton, Sophocle, Plutarque, Lucien et Héliodore de la traduction. Pour Platon et Euripide, les deux exercices sont possibles et la feuille ne permet pas de préciser les tirages.**
