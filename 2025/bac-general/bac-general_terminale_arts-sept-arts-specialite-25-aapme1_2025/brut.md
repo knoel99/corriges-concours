@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-L’épreuve d’arts plastiques dure 3 h 30. La première partie, obligatoire et notée sur 12 points, demande de réfléchir à la représentation de la nature à partir d’au moins deux des quatre œuvres de l’annexe 1 et de références personnelles. Pour la deuxième partie, notée sur 8 points, le candidat indique et traite un seul sujet. Les deux options sont corrigées ici.
+L’épreuve d’arts plastiques dure 3 h 30. La première partie, obligatoire et notée sur 12 points, demande de réfléchir à la représentation de la nature à partir d’au moins deux des quatre œuvres de l’annexe 1 et de références personnelles. Pour la deuxième partie, notée sur 8 points, le candidat indique et traite un seul sujet. Dans les deux cas, la rédaction tient en une à deux pages. Le sujet B exige aussi des schémas et des croquis à l’appui de la note d’intention. Les deux options sont corrigées ici.
 
 **Première partie — Nature à l’œuvre**
 
@@ -16,7 +18,7 @@ Chez Rosa Bonheur, un champ prend forme sous le pas des bœufs. Chez Hélène Ga
 
 * * *
 
-Dans *Labourage nivernais* (1849), Rosa Bonheur peint à l’huile sur une toile de 133 × 260 cm. Les attelages traversent la composition sous un ciel largement dégagé. Les grandes bêtes au centre et à droite se détachent par leurs flancs clairs, dont les ombres rendent sensible le volume. Un autre groupe, plus petit et en retrait à gauche, contribue à creuser la profondeur. Au premier plan, les mottes brunes occupent une bande presque aussi longue que celle des animaux. Le tableau rapproche ainsi, dans un même mouvement, la force des attelages et l’état de la terre ouverte par le labour. Les figures humaines, derrière les bêtes et près de la charrue, participent à cette transformation. L’ampleur du tableau, acquis après commande de l’État, donne au travail agricole une visibilité qui fait de lui un sujet à part entière.
+Dans *Labourage nivernais* (1849), Rosa Bonheur peint à l’huile sur une toile de 133 × 260 cm. Les attelages traversent la composition sous un ciel largement dégagé. Les grandes bêtes au centre et à droite se détachent par leurs flancs clairs, dont les ombres rendent sensible le volume. Un autre groupe, plus petit et en retrait à gauche, contribue à creuser la profondeur. Au premier plan, les mottes brunes forment une bande qui s’élargit vers la droite et s’étend d’un bord à l’autre de la toile. Le tableau rapproche ainsi, dans un même mouvement, la force des attelages et l’état de la terre ouverte par le labour. Les figures humaines, derrière les bêtes et près de la charrue, participent à cette transformation. L’ampleur du tableau, acquis après commande de l’État, donne au travail agricole une visibilité qui fait de lui un sujet à part entière.
 
 Jean-François Millet donne un autre rythme au travail rural dans *Des glaneuses* (1857, musée d’Orsay, Paris). Les trois femmes courbées qui ramassent des épis au premier plan occupent l’espace le plus proche du regard. Au loin, les meules et les gerbes donnent une mesure de l’abondance de la récolte. Chez Bonheur, la marche des attelages fait parcourir le champ dans sa largeur. Chez Millet, la répétition de gestes penchés ramène l’attention vers le sol et vers la petitesse de ce que recueillent les femmes. Le paysage peint peut ainsi rendre visibles des rapports différents entre un milieu, des corps et des formes de travail.
 
@@ -30,7 +32,7 @@ Dans *Impression, soleil levant* (1872, musée Marmottan Monet, Paris), Claude M
 
 Dans *Paysage* (1978), Paul Rebeyrolle dispose sur une toile de 3,21 × 2,01 m de la peinture à l’huile, de la terre, du sable, des petits cailloux, des brindilles et des branchages. Des zones ocre granuleuses avoisinent des traînées blanches et bleutées. Vers le bas, ces traînées convergent et évoquent une chute d’eau. Les grains et les brindilles appartiennent physiquement à l’œuvre et participent à la figure d’un relief. À distance, l’œil peut suivre la descente suggérée par la peinture. À proximité, il rencontre une surface irrégulière qui rappelle la consistance du sol. **Le paysage se construit par le passage entre la forme reconnue et la matière présente.**
 
-Dans *Cascade du val Fex (Engadine)* (1997), Hélène Garache travaille la terre glaise, les émaux et le vernis. Sur la vue de trois quarts donnée par le dossier, des crêtes claires dominent des formes verticales serrées qui suggèrent des arbres. Un filet clair se glisse entre les masses rocheuses vers le bas. Le côté visible de la pièce fait percevoir sa profondeur de 32 cm, pour 36,5 cm de hauteur. Le modelé concentre le relief d’une vallée dans un objet à taille rapprochée. La terre donne un corps aux pentes et le déplacement du regard permet d’en éprouver l’épaisseur. Cette relation entre matière et lieu prend une autre forme avec *Spiral Jetty* (1970), au Grand Lac Salé, dans l’Utah. Robert Smithson inscrit une spirale de roches dans le site même. Les variations de l’eau en modifient la visibilité. Là où Garache rassemble un lieu dans un petit volume, Smithson fait de l’étendue du site et de ses changements des conditions de perception de l’œuvre.
+Dans *Cascade du val Fex (Engadine)* (1997), Hélène Garache travaille la terre glaise, les émaux et le vernis. Sur la vue de trois quarts donnée par le dossier, des crêtes claires dominent des formes verticales serrées qui suggèrent des arbres. Un filet clair se glisse entre les masses rocheuses vers le bas. Le côté visible de la pièce fait percevoir sa profondeur de 32 cm, pour 36,5 cm de hauteur. Le modelé concentre le relief d’une vallée dans un petit volume que l’on peut observer de près. La terre donne un corps aux pentes et le déplacement du regard permet d’en éprouver l’épaisseur. Cette relation entre matière et lieu prend une autre forme avec *Spiral Jetty* (1970), au Grand Lac Salé, dans l’Utah. Robert Smithson inscrit une spirale de roches dans le site même. Les variations de l’eau en modifient la visibilité. Là où Garache rassemble un lieu dans un petit volume, Smithson fait de l’étendue du site et de ses changements des conditions de perception de l’œuvre.
 
 * * *
 
@@ -75,6 +77,45 @@ Dans une salle de plain-pied, une cloison indépendante ménagerait à l’entr�
 Je solliciterais le prêt de l’original et soumettrais au musée les conditions de montage, de conservation et d’éclairage. La pièce resterait dans la position prescrite par le prêteur, sur un support stable et adapté à sa base, dans une vitrine indépendante de la cloison. Un éclairage fixe et diffus, réglé selon les prescriptions du musée, ferait ressortir les creux tout en limitant les reflets sur le vitrage. Je réserverais un passage libre d’au moins 1,50 m autour de la vitrine et vérifierais la lisibilité du cartel et de la vue de trois quarts à hauteur d’enfant et de personne assise.
 
 À la sortie, une table de médiation présenterait un relief distinct, aux formes simples, et deux viseurs en carton, l’un horizontal, l’autre vertical. Chacun pourrait changer de place et comparer les parties du relief que chaque cadre fait entrer dans son champ de vision. Installée après la rencontre avec l’œuvre, cette manipulation aiderait à revenir sur ce que le parcours a fait percevoir. Le paysage de Garache tient dans un volume stable, tandis que la vue qu’en prend le visiteur change avec l’angle, la distance et le cadre.
+
+**Plan du parcours vu de dessus, sans échelle**
+
+```text
+┌──────────────────────────────────────────┐
+│     ┌──────────────←──────────────┐      │
+│     ↓                             ↑      │
+│     │          ┌─────────┐        │      │
+│     │          │ vitrine │        │      │
+│     │          └─────────┘        │      │
+│     ↓               ·       ·     │      │
+│   table             ·          ·  2      │
+│     ↓               ·             ↑      │
+← sortie     ──────═══════──────    │      │
+│                     1 ────────────┘      │
+└──────────────────   ↑   ─────────────────┘
+                    entrée
+```
+
+Les flèches indiquent le parcours et les pointillés, la direction du regard. Le trait double situe l’ouverture horizontale de la cloison. Le visiteur passe à droite pour rejoindre la vitrine.
+
+**Croquis des deux points de vue**
+
+```text
+1  Au seuil                  2  De trois quarts
+
+                                    /\      /|
+                                   /  \_/\_/ |
+┌───────────────────────┐         / ^^    /  |
+│       ┌───────┐       │        / ^^^  ~/   |
+│       │ /\_/\ │       │       / ^^^^ ~/    |
+│       │/ ^^  \│       │      /  ^^^ ~/     |
+│       │|^^^ ~|│       │     /  ^^  ~/      |
+│       │|___~_|│       │    /_____~_/      /
+│       └───────┘       │   /_______/______/
+└───────────────────────┘
+```
+
+Au seuil (1), l’ouverture encadre la vitrine. Les chevrons figurent les arbres et les traits ondulés, la cascade. De trois quarts (2), le flanc droit révèle l’épaisseur du relief.
 
 ## Bilan
 
