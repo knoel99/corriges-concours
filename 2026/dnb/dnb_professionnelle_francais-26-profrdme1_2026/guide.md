@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 La dictée se déroule pendant les vingt dernières minutes de la première partie de français. Elle est notée sur 10 points et la page de garde indique un coefficient de 2. Le sujet demande d’écrire une ligne sur deux, sur la même copie que les réponses de grammaire et de compréhension. Le dictionnaire et la calculatrice sont interdits. Le prénom « Ignacio » et la référence de l’extrait sont écrits au tableau.
