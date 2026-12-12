@@ -4,6 +4,8 @@
 
 **Rédaction** · Claude Opus 5.5 Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve écrite de l'enseignement de spécialité « Ingénierie, innovation et développement durable » (2I2D) du baccalauréat technologique STI2D, enseignement spécifique **Innovation technologique et éco-conception (ITEC)**, session 2023, Métropole (sujet 23-2D2IDITECME1 du mardi 21 mars 2023). Durée 4 h, calculatrice en mode examen autorisée. Le support est le **vélodrome Raymond Poulidor** de Bonnac-la-Côte, près de Limoges : une piste en béton de 250 m, couverte ensuite par un dôme gonflable en double toile, maintenu en surpression par trois générateurs d'air chaud.
@@ -29,7 +31,7 @@ DR1 complété (1 : solution avantageuse pour le critère ; 0 : solution désava
 | Béton sur remblai | 1 | 0 | **0** | **1** | **1** | 1×5 + 0×2 + 0×3 + 1×4 + 1×3 = **12** |
 | Béton sur ossature | 0 | 1 | **1** | **0** | **0** | 0×5 + 1×2 + 1×3 + 0×4 + 0×3 = **5** |
 
-**La piste sur remblai totalise 12/17 contre 5/17 pour la piste sur ossature.** Elle l'emporte sur les trois critères les plus pondérés (prix, insertion paysagère, bilan carbone), ce qui justifie son choix ; son point faible, le compactage, se maîtrise par une exécution soignée du remblai.
+**La piste sur remblai totalise 12/17 contre 5/17 pour la piste sur ossature.** Elle l'emporte sur le prix (coefficient 5), l'insertion paysagère (4) et le bilan carbone (3), ce qui justifie son choix. Son point faible, le compactage, se maîtrise par une exécution soignée du remblai.
 
 ### Q1.2
 
@@ -105,7 +107,7 @@ Les choix sont pertinents :
 - la **longueur** de 250 m donne un nombre entier de demi-tours au kilomètre (8), comme l'exige la FFC ;
 - l'**inclinaison** des virages (40,0°) est dans la plage imposée par le DT2, de 39,39° à 40,39°.
 
-**Le type de piste et ses dimensions sont justifiés : la piste est homologable pour les compétitions de niveau national visées.**
+**Le type de piste et ses dimensions sont justifiés au regard des critères étudiés.**
 
 ## Partie commune — Partie 2 : la pression intérieure est-elle suffisante pour soulever le dôme ?
 
@@ -145,7 +147,7 @@ $$\boxed{F = 2{,}16 \times 10^{6}\ \mathrm{N}}$$
 Comparaison avec le poids du dôme :
 
 $$\begin{aligned}
-\frac{F}{P_{\text{dôme}}} &= \frac{2{,}16 \times 10^{6}}{2{,}38 \times 10^{5}} \\
+\frac{F}{P_{\text{dôme}}} &\approx \frac{2{,}16 \times 10^{6}}{2{,}38 \times 10^{5}} \\
 &\approx 9{,}1
 \end{aligned}$$
 
@@ -155,10 +157,10 @@ $$\begin{aligned}
 
 #### Solution
 
-Le bloc « Météo » du diagramme de contexte (DT4) relie le vélodrome à la pression atmosphérique, au vent, à la température extérieure, au soleil, à la neige et à la pluie. Deux perturbations qui exercent des efforts sur la toile et que la pression intérieure doit compenser :
+Le bloc « Météo » du diagramme de contexte (DT4) regroupe la pression atmosphérique, le vent, la température extérieure, le soleil, la neige et la pluie. Deux perturbations qui exercent des efforts sur la toile et que la pression intérieure doit compenser :
 
 - **le vent**, qui exerce sur l'enveloppe des efforts de pression et de dépression ;
-- **la neige**, dont l'accumulation sur le dôme ajoute une charge verticale (la pluie, par le poids de l'eau, est également recevable).
+- **la neige**, dont l'accumulation sur le dôme ajoute une charge verticale.
 
 ## Partie commune — Partie 3 : comment sélectionner les générateurs d'air chaud ?
 
@@ -182,14 +184,14 @@ soit environ 79 km·h⁻¹.
 
 $$\begin{aligned}
 Q_{\text{fuites}} &= V \times S \\
-&= 21{,}91 \times 0{,}315 \\
+&= \sqrt{480} \times 0{,}315 \\
 &\approx 6{,}90\ \mathrm{m^3\cdot s^{-1}}
 \end{aligned}$$
 
-Une heure valant 3 600 s :
+On conserve la valeur non arrondie pour la conversion en m³·h⁻¹, avec 3 600 s par heure.
 
 $$\begin{aligned}
-Q_{\text{fuites}} &\approx 6{,}901 \times 3\,600 \\
+Q_{\text{fuites}} &= \sqrt{480} \times 0{,}315 \times 3\,600 \\
 &\approx 24\,845\ \mathrm{m^3\cdot h^{-1}}
 \end{aligned}$$
 
@@ -202,14 +204,14 @@ $$\boxed{Q_{\text{fuites}} \approx 2{,}48 \times 10^{4}\ \mathrm{m^3\cdot h^{-1}
 Les générateurs doivent fournir le débit de gonflage et compenser les fuites :
 
 $$\begin{aligned}
-Q_{\text{total}} &= 60\,000 + 24\,845 \\
+Q_{\text{total}} &\approx 60\,000 + 24\,845 \\
 &= 84\,845\ \mathrm{m^3\cdot h^{-1}}
 \end{aligned}$$
 
 Répartition sur les trois générateurs :
 
 $$\begin{aligned}
-Q_{\text{unitaire}} &= \frac{84\,845}{3} \\
+Q_{\text{unitaire}} &\approx \frac{84\,845}{3} \\
 &\approx 28\,282\ \mathrm{m^3\cdot h^{-1}}
 \end{aligned}$$
 
@@ -233,9 +235,9 @@ Les deux portes du sas ne sont jamais ouvertes en même temps (ouverture en diff
 
 #### Solution
 
-Grâce au sas, le dôme ne communique **jamais directement** avec l'extérieur : à chaque passage, seul l'air contenu dans le sas est perdu, et le débit de fuite reste celui de la surface équivalente de 0,315 m² retenue pour le dimensionnement. Sans sas, chaque porte ouverte ajouterait une fuite considérable : pour une porte de 2 m² par exemple (valeur supposée, non donnée par le sujet), le débit perdu serait d'environ $21{,}9 \times 2 \approx 44\ \mathrm{m^3\cdot s^{-1}}$, soit environ 158 000 m³·h⁻¹, bien plus que les 90 000 m³·h⁻¹ des trois PKE420K : la pression chuterait et le dôme s'affaisserait.
+Les deux portes s'ouvrent en différé. L'échange d'air à chaque passage se limite ainsi au volume du sas et s'ajoute aux fuites permanentes modélisées par une ouverture de 0,315 m². Sans sas, une porte ouverte de 2 m² par exemple (valeur supposée, non donnée par le sujet) laisserait échapper à 300 Pa un débit de $21{,}9 \times 2 \approx 44\ \mathrm{m^3\cdot s^{-1}}$, soit environ 158 000 m³·h⁻¹, bien plus que les 90 000 m³·h⁻¹ des trois PKE420K. Si la porte restait ouverte, les générateurs ne pourraient plus maintenir les 300 Pa.
 
-**Les sas sont donc indispensables au choix des générateurs : ils permettent de les dimensionner sur le seul gonflage et les fuites permanentes (trois PKE420K), et d'éviter des générateurs bien plus puissants, plus coûteux et plus énergivores.**
+**Les sas limitent les pertes d'air lors des passages.** On peut ainsi retenir les trois PKE420K dimensionnés en Q3.3 sans avoir à compenser le débit d'une porte ouverte directement sur l'extérieur.
 
 ## Partie commune — Partie 4 : comment évaluer le risque de condensation sur la piste ?
 
@@ -280,7 +282,7 @@ Il y a condensation lorsque la température du sol est inférieure à la tempér
 
 Le risque n'est pas le même partout : la zone 2 reste sèche (sol à 8,05 °C pour une température de condensation de 7,6 °C) alors que les cinq autres zones condensent. La température et l'humidité de l'air, comme la température du sol, varient d'un endroit à l'autre du vélodrome (exposition au soleil ou au nord, proximité des entrées et des soufflages d'air). Une mesure unique, placée par exemple en zone 2, conclurait à tort à l'absence de condensation.
 
-**Plusieurs zones de mesure sont donc nécessaires : il faut surveiller toute la piste et décider d'après la zone la plus défavorable**, ce que fait l'algorigramme du DR6 en exploitant la température minimale du sol des six zones.
+**Plusieurs zones de mesure sont donc nécessaires pour repérer les endroits où l'eau risque de se condenser sur la piste.** C'est en zone 6 que le sol est le plus froid par rapport au point de rosée local (6,75 − 7,2 = −0,45 °C). Le DR6 compare deux minima qui peuvent provenir de zones différentes.
 
 ## Partie commune — Partie 5 : comment éliminer le risque de condensation sur la piste ?
 
@@ -300,7 +302,7 @@ Repassage en deux couleurs :
 | **Air humide** (par exemple en bleu) | Air extérieur → Filtre → Roue (air extérieur avant séchage) ; Air extérieur → Réchauffeur → Roue (air extérieur chauffé, qui contient toujours son eau) ; Roue → Ventilateur1 → Vers extérieur (air chargé de l'humidité retirée à la roue) |
 | **Air sec** (par exemple en rouge) | Roue → Ventilateur2 → Dôme |
 
-Les liaisons électriques (Elec, variateurs), la ligne de gaz (Filtre à gaz → Régulateur de pression → Électrovanne → Électrovanne régulateur de débit → Réchauffeur), la chaîne mécanique (Variateur → Moto-réducteur → Transmission poulie-courroie → Roue) et les sorties de la carte de contrôle ne sont pas des flux d'air : elles ne sont pas repassées.
+Les liaisons électriques (Elec, variateurs), la ligne de gaz (Filtre à gaz → Régulateur de pression → Électrovanne → Électrovanne régulateur de débit → Réchauffeur), l'entraînement de la roue (Variateur → Moto-réducteur → Transmission poulie-courroie → Roue) et les sorties de la carte de contrôle ne sont pas des flux d'air : elles ne sont pas repassées.
 
 ### Q5.2
 
@@ -319,11 +321,11 @@ La roue est **désactivée** si la température minimale du sol est supérieure 
 
 #### Solution
 
-L'air du vélodrome n'est entièrement renouvelé qu'en 4 h environ : lorsque la roue démarre, l'air sec soufflé met plusieurs heures à remplacer l'air humide et à abaisser la température de condensation dans le dôme. Si la roue ne s'activait qu'au moment où la température du sol atteint la température de condensation, l'eau apparaîtrait sur la piste avant que le traitement agisse : la piste deviendrait glissante (sur béton mouillé, le coefficient de frottement passe de 1 à 0,65 d'après le DTS2), donc dangereuse et inutilisable.
+L'air du vélodrome n'est entièrement renouvelé qu'en 4 h environ. L'air sec soufflé abaisse donc progressivement la température de condensation. Attendre que le sol atteigne le point de rosée risquerait de laisser apparaître de l'eau sur la piste et de la rendre glissante. D'après le DTS2, le coefficient de frottement passe de 1 sur béton sec à 0,65 sur béton mouillé.
 
-La marge de 5 °C fait **anticiper** l'activation : dans le cas 3, le sol (10 °C) reste au-dessus de la température de condensation (8 °C) et il n'y a pas encore de condensation, mais l'écart n'est que de 2 °C et la roue démarre déjà. Cette marge couvre aussi les écarts entre zones (l'algorigramme compare des valeurs minimales) et les incertitudes de mesure.
+Dans le cas 3, la température minimale du sol (10 °C) dépasse de 2 °C la température minimale de condensation (8 °C). Sans marge, la roue resterait arrêtée. Avec la marge de 5 °C, elle démarre déjà. Ces deux minima ne suffisent pas à savoir si chaque zone est sèche.
 
-**Le choix du constructeur est justifié : la marge de 5 °C compense le temps de réponse du système (renouvellement de l'air en 4 h) et garantit une piste sèche**, au prix d'un fonctionnement plus fréquent de la roue (brûleur gaz, moteurs), donc d'une consommation d'énergie un peu plus élevée.
+Compte tenu du délai de renouvellement de l'air, **la marge de 5 °C permet d'anticiper le risque de condensation**, au prix d'un fonctionnement plus fréquent de la roue. Sans connaître l'évolution des températures et de l'humidité pendant ces 4 h, on ne peut pas garantir que 5 °C suffisent dans tous les cas.
 
 ## Partie spécifique ITEC — Partie A : pourquoi relever les virages ?
 
@@ -416,16 +418,16 @@ V_e &\approx 13{,}65 \times 3{,}6 \\
 
 $$\boxed{V_e \approx 49\ \mathrm{km\cdot h^{-1}}}$$
 
-**Intérêt de relever les virages.** Sur un virage plat, la normale est verticale : l'action de la piste, alignée avec le cycliste, reste dans le cône de frottement tant que l'inclinaison ne dépasse pas 45°, donc tant que la vitesse ne dépasse pas 49 km·h⁻¹ ; au-delà, le pneu dérape et le cycliste chute. Incliner la piste de 40,39° incline d'autant l'axe du cône : l'inclinaison admissible va alors de −4,6° à 85,4° par rapport à la verticale. À 85 km·h⁻¹ (23,6 m·s⁻¹, vitesse maximale de la partie commune) :
+**Intérêt de relever les virages.** Sur un virage plat, la normale est verticale : l'action de la piste, alignée avec le cycliste, reste dans le cône de frottement tant que l'inclinaison ne dépasse pas 45°, soit une vitesse limite d'environ 49 km·h⁻¹. Incliner la piste de 40,39° incline d'autant l'axe du cône. Ses bords se situent alors à −4,6° et 85,4° par rapport à la verticale, les angles étant comptés positivement vers l'intérieur du virage. À titre d'exemple, pour 85 km·h⁻¹ (23,6 m·s⁻¹) et le rayon de 19 m de cette partie, on obtient
 
 $$\begin{aligned}
-\tan P &= \frac{23{,}6^2}{9{,}81 \times 19} \\
+\tan P &\approx \frac{23{,}6^2}{9{,}81 \times 19} \\
 &\approx 2{,}99
 \end{aligned}$$
 
 soit $P \approx 71{,}5^\circ$, qui ne s'écarte de la normale à la piste que de 71,5° − 40,39° ≈ 31°, moins que 45° : pas de glissement.
 
-**Relever les virages permet de les prendre à grande vitesse sans déraper, tout en autorisant l'arrêt en sur-place dans la pente** ; le cycliste reste à peu près perpendiculaire à la piste et ses pneus travaillent surtout en appui normal.
+**Relever les virages permet de les prendre à grande vitesse sans déraper, tout en autorisant l'arrêt en sur-place dans la pente**. La réaction normale de la piste est inclinée vers l'intérieur du virage. Elle fournit ainsi une partie de l'effort nécessaire pour tourner.
 
 ## Partie spécifique ITEC — Partie B : la solution utilisée pour soutenir la couverture est-elle optimale ?
 
@@ -439,7 +441,7 @@ En cas de défaillance du système de pressurisation (panne des générateurs, c
 - **ne plus pouvoir évacuer** : les issues de secours peuvent être obstruées par l'enveloppe ;
 - **mouvements de panique et bousculades** pendant l'évacuation.
 
-Les zones blanches de 30 m², maintenues dégagées par des supports rigides devant chaque sortie, gardent les issues accessibles et permettent une évacuation sans panique.
+Le DTS3 prévoit une zone blanche de 30 m² par unité de passage. Les supports rigides maintiennent les issues accessibles et limitent ainsi le risque de panique pendant l'évacuation.
 
 ### QB.2
 
@@ -473,7 +475,7 @@ Valeurs « total cycle de vie » pour 1 m³ de matériau (DTS7 et DTS8) :
 
 Pour l'acier, l'étape de production domine (3,05 × 10³ kg CO2 eq. et 6,82 × 10⁴ m³ d'eau douce). Pour le bois, l'étape de production a un bilan carbone **négatif** (−695 kg CO2 eq.) grâce au carbone stocké par l'arbre pendant sa croissance, puis restitué en fin de vie (736 kg CO2 eq.).
 
-**Sur tous les indicateurs, l'impact du bois est très inférieur à celui de l'acier : la structure bois est la plus optimale au regard de cette deuxième étude.** La conclusion tient même à résistance égale : en ordre de grandeur, un volume de bois dix fois plus grand (rapport des limites d'élasticité, 235 MPa contre 24 MPa) émettrait encore nettement moins de CO2 que l'acier.
+**Pour 1 m³ de matériau, la solution bois est préférable sur les quatre indicateurs.** Pour comparer les structures complètes, il faudrait connaître les volumes de bois et d'acier mis en œuvre. Le rapport des limites d'élasticité ne donne pas le rapport de ces volumes.
 
 ### QB.4
 
@@ -505,12 +507,12 @@ Les deux coefficients sont supérieurs à 1 : les deux structures restent dans l
 | Étude | Critère | Solution favorable |
 |---|---|---|
 | 1 (DTS6) | fabrication, coût, délai, réglage | acier mécano-soudé |
-| 2 (DTS7, DTS8) | impact environnemental | bois lamellé-collé |
+| 2 (DTS7, DTS8) | impact environnemental par m³ | bois lamellé-collé |
 | 3 (DTS10) | coefficient de sécurité | bois (l'acier résiste aussi, s ≈ 1,26) |
 
-Le bois l'emporte sur deux études sur trois, mais il ne satisfait pas une exigence fonctionnelle : le **réglage angulaire** de chaque support, nécessaire pour adapter sa position à la zone blanche, est impossible en lamellé-collé ; sa matrice le rendrait en outre coûteux et long à produire pour quelques supports. L'acier mécano-soudé satisfait ce besoin, coûte peu, se réalise vite et résiste aux efforts (coefficient de sécurité supérieur à 1).
+Le bois l'emporte sur deux études sur trois, mais le **réglage angulaire** de chaque support, nécessaire pour adapter sa position à la zone blanche, est impossible avec la solution en lamellé-collé étudiée. La réalisation d'une matrice allonge le délai et le coût peut être élevé si la série est mal adaptée. L'acier mécano-soudé satisfait ce besoin, coûte peu, se réalise vite et résiste aux efforts (coefficient de sécurité supérieur à 1).
 
-**La solution mécano-soudée en acier, retenue, est la plus adaptée au besoin et la plus économique ; elle n'est pas optimale sur le plan environnemental.** Cet inconvénient est limité par le faible volume de matière des supports et par l'emploi d'un acier issu de sources recyclées et renouvelables (XCarb, DTS7).
+**Le choix de l'acier mécano-soudé se justifie par le réglage, le coût et le délai de fabrication.** Son impact environnemental par m³ reste plus élevé que celui du bois, même avec les sources recyclées et renouvelables prises en compte dans le DTS7.
 
 ## Partie spécifique ITEC — Partie C : le monte-personne répond-il aux exigences du cahier des charges ?
 
@@ -523,8 +525,8 @@ Le monte-personne se déplace le long de la rampe, guidé par le guide haut et l
 Le système **pignon-crémaillère** est adapté :
 
 - il **transforme** la rotation du moto-réducteur en translation ;
-- il transmet l'effort **par obstacle** (engrènement des dents) : aucun glissement n'est possible, même en montée et en charge sur la pente, contrairement à une transmission par adhérence ;
-- il permet une **grande course** : la crémaillère suit toute la rampe (environ 11,2 m), longueur pour laquelle une vis serait coûteuse et fléchirait ;
+- il transmet l'effort **par obstacle** (engrènement des dents), ce qui évite le patinage en montée ;
+- il permet une **grande course** le long de la rampe, dont la longueur vaut $\sqrt{11{,}1^2 + 1{,}450^2} \approx 11{,}2\ \mathrm{m}$ ;
 - il assure un positionnement précis aux deux niveaux (sas et vélodrome), avec une solution simple et robuste : le pignon motorisé est embarqué sur le monte-personne et la crémaillère est fixée au guide.
 
 ### QC.2
@@ -536,7 +538,7 @@ DRS3 complété :
 | Bloc | Fonction |
 |---|---|
 | Disjoncteur sectionneur | Protéger (donné) |
-| Contacteur | **Distribuer** : établit ou coupe l'alimentation du moteur sur ordre de la carte électronique |
+| Contacteur | **Distribuer** : établit ou coupe l'alimentation du moteur |
 | Moteur monophasé (230 V, 0,55 kW, 1 370 tr·min⁻¹) | **Convertir** : énergie électrique en énergie mécanique de rotation |
 | Réducteur (rapport 0,019) | **Adapter** : réduit la vitesse de rotation et augmente le couple |
 | Pignon-crémaillère | **Transmettre** : transmet l'énergie mécanique au monte-personne en transformant la rotation en translation |
@@ -592,11 +594,11 @@ $$\boxed{r_{\text{pignon}} \approx 28{,}6\ \mathrm{mm}}$$
 
 #### Solution
 
-Le pignon roule sans glisser sur la crémaillère fixe : la vitesse du monte-personne est la vitesse linéaire d'un point du cercle primitif du pignon.
+Le cercle primitif du pignon roule sans glisser sur la ligne de référence de la crémaillère fixe. En un tour, l'axe du pignon, solidaire du monte-personne, avance de $2\pi r_{\text{pignon}}$. Il avance donc de $r_{\text{pignon}}$ par radian.
 
 $$\begin{aligned}
 V &= \omega_s \times r_{\text{pignon}} \\
-&= 2{,}726 \times 0{,}02865 \\
+&\approx 2{,}726 \times 0{,}02865 \\
 &\approx 0{,}078\ \mathrm{m\cdot s^{-1}}
 \end{aligned}$$
 
@@ -608,7 +610,7 @@ Vérification : à chaque tour, le pignon avance de 15 dents au pas de 12 mm, so
 
 #### Solution
 
-La vitesse obtenue, 0,078 m·s⁻¹, est inférieure à la vitesse maximale de 0,1 m·s⁻¹ imposée par le cahier des charges, avec une marge d'environ 22 %. Le trajet le long de la rampe (environ 11,2 m) dure alors à peu près 143 s, ce qui reste acceptable pour l'usager.
+La vitesse obtenue, 0,078 m·s⁻¹, est inférieure à la vitesse maximale de 0,1 m·s⁻¹ imposée par le cahier des charges, avec une marge d'environ 22 %. À vitesse constante, le trajet le long de la rampe (environ 11,2 m) durerait à peu près 143 s.
 
 **Le choix de la transmission (moteur à 1 370 tr/min, réducteur de rapport 0,019, pignon de 15 dents au pas de 12 mm) est validé : la vitesse de déplacement du monte-personne respecte l'exigence du cahier des charges.**
 
@@ -620,5 +622,5 @@ La vitesse obtenue, 0,078 m·s⁻¹, est inférieure à la vitesse maximale de 0
 - **Partie 4** : sols des zones 1 et 2 à 7,01 °C et 8,05 °C ; condensation à 7,2 °C et 7,6 °C ; condensation partout sauf en zone 2, d'où la nécessité de plusieurs zones de mesure.
 - **Partie 5** : air sec de la roue vers le Ventilateur2 et le dôme, tout le reste du circuit d'air en air humide ; roue activée dans les cas 1 et 3, désactivée dans le cas 2 ; marge de 5 °C justifiée par le renouvellement de l'air en 4 h.
 - **Partie A** : $\mathrm{Lgp}_y = 135$ mm et $\mathrm{Lgp}_z = 175$ mm ; $\beta \approx 52{,}4^\circ$ supérieur à 40,39°, pas de contact ; $\varphi = 45^\circ$ ; action verticale de la piste dans le cône, sur-place possible sur piste sèche ; position 3 la plus rapide, position 2 la plus lente ; $V_e \approx 49$ km·h⁻¹ sur virage plat, d'où l'intérêt du relevage.
-- **Partie B** : risques d'ensevelissement, d'asphyxie et de panique ; mécano-soudure favorable pour la fabrication et le réglage, bois favorable pour l'environnement (CO2 divisé par environ 55) et la sécurité (5,16 contre 1,26) ; l'acier mécano-soudé est retenu pour le réglage, le coût et le délai.
-- **Partie C** : translation rectiligne, pignon-crémaillère sans glissement ; Distribuer, Convertir, Adapter, Transmettre ; rotation puis translation ; $\omega_s \approx 2{,}73$ rad·s⁻¹ ; $r \approx 28{,}6$ mm ; $V \approx 0{,}078$ m·s⁻¹, inférieure à 0,1 m·s⁻¹ : exigence respectée.
+- **Partie B** : risques d'ensevelissement, d'asphyxie et de panique ; mécano-soudure favorable pour la fabrication et le réglage, bois favorable pour l'environnement à volume égal (émissions en équivalent CO2 divisées par environ 55) et la sécurité (5,16 contre 1,26) ; l'acier mécano-soudé est retenu pour le réglage, le coût et le délai.
+- **Partie C** : translation rectiligne, pignon-crémaillère par obstacle ; Distribuer, Convertir, Adapter, Transmettre ; rotation puis translation ; $\omega_s \approx 2{,}73$ rad·s⁻¹ ; $r \approx 28{,}6$ mm ; $V \approx 0{,}078$ m·s⁻¹, inférieure à 0,1 m·s⁻¹ : exigence respectée.
