@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de modélisation de la filière TSI, durée 3 heures, calculatrice interdite. Le sujet comporte **trois parties indépendantes**, pour **34 questions** au total, autour du thème du stockage électromécanique de l'électricité.
@@ -44,7 +46,7 @@ $g'$ est un trinôme de coefficient dominant $-0{,}06 < 0$ et de discriminant
 
 $$\Delta = 1{,}44^{2} - 4 \times (-0{,}06) \times (-5{,}27) = 2{,}0736 - 1{,}2648 = 0{,}8088 > 0.$$
 
-Ses racines sont
+Comme $0{,}9^{2} = 0{,}81$, on a $\sqrt{0{,}8088} \approx 0{,}9$. Les racines de $g'$ sont donc
 
 $$x_{1} = \frac{-1{,}44 + \sqrt{0{,}8088}}{-0{,}12} \approx 4{,}5, \qquad x_{2} = \frac{-1{,}44 - \sqrt{0{,}8088}}{-0{,}12} \approx 19{,}5.$$
 
@@ -60,7 +62,13 @@ x        0         4,5         19,5        24
 g        45  ↘  34,0  ↗  67,7  ↘  56,8
 ```
 
-Comparaison avec la figure 1 : la courbe réelle de consommation présente un creux la nuit, au petit matin (vers 4-5 h), et un pic le soir (vers 19-20 h). Le polynôme $g$ reproduit bien cette allure qualitative — minimum vers 4 h 30 et maximum vers 19 h 30, dans des ordres de grandeur cohérents avec la figure 1 — mais il ne rend pas compte du plateau de la mi-journée de la courbe réelle.
+Comparaison avec la figure 1 ($g$ est exprimée en milliers de MW : $g(0) = 45$ pour une consommation réelle voisine de 45 000 MW à 0 h) :
+
+- le creux nocturne est correctement placé : la courbe réelle passe par un minimum d'environ 37 000 MW vers 4 h, et $g$ par un minimum de 34 (soit 34 000 MW) vers 4 h 30 ;
+- le reste de la journée est mal rendu : le maximum réel, d'environ 53 500 MW, est atteint en milieu de journée (vers 12-13 h), alors que celui de $g$ est atteint vers 19 h 30 et vaut près de 68 (soit 68 000 MW), bien au-dessus de la consommation réelle du soir (de l'ordre de 50 000 MW au plus) ;
+- $g$ ignore les variations de la soirée (creux vers 21 h, puis rebond) et donne $g(24) \approx 56{,}8$, alors que la courbe réelle revient en fin de journée vers 47 000 MW, près de sa valeur de départ.
+
+Le polynôme $g$ ne reproduit donc que l'allure du début de journée : ce modèle n'est pas satisfaisant, comme l'annonce la suite de l'énoncé.
 
 ### Q4
 
@@ -96,7 +104,7 @@ $$L_{i}(a_{k}) = 0.$$
 
 #### Solution
 
-La famille $(L_{i})_{0 \leqslant i \leqslant n}$ comporte $n+1$ polynômes. Montrons qu'elle est libre : si
+La famille $(L_{i})_{0 \leqslant i \leqslant n}$ comporte $n+1$ polynômes de $\mathbb{R}_{n}[X]$ (Q5). Montrons qu'elle est libre : si
 
 $$\sum_{i=0}^{n} \lambda_{i} L_{i} = 0$$
 
@@ -110,7 +118,7 @@ est le polynôme nul, l'évaluation en $a_{k}$ (Q6) donne $\lambda_{k} L_{k}(a_{
 
 $$Q(a_{k}) = \sum_{i=0}^{n} f(a_{i}) L_{i}(a_{k}) = f(a_{k}).$$
 
-**Unicité.** Si $Q_{1}$ et $Q_{2}$ dans $\mathbb{R}_{n}[X]$ vérifient $Q(a_{k}) = f(a_{k})$ pour tout $k$, alors $Q_{1} - Q_{2}$ est un polynôme de degré $\leqslant n$ qui admet les $n+1$ racines deux à deux distinctes $a_{0}, \dots, a_{n}$ ; il est donc nul.
+**Unicité.** Si $Q_{1}$ et $Q_{2}$ dans $\mathbb{R}_{n}[X]$ vérifient $Q_{1}(a_{k}) = Q_{2}(a_{k}) = f(a_{k})$ pour tout $k$, alors $Q_{1} - Q_{2}$ est un polynôme de degré $\leqslant n$ qui admet les $n+1$ racines deux à deux distinctes $a_{0}, \dots, a_{n}$ ; il est donc nul.
 
 $$\boxed{Q = \sum_{i=0}^{n} f(a_{i}) L_{i} \text{ est l'unique polynôme de } \mathbb{R}_{n}[X] \text{ tel que } \forall k,\ Q(a_{k}) = f(a_{k}).}$$
 
@@ -132,7 +140,7 @@ def lagrange(i, A, x):
 
 #### Solution
 
-Soit $E = \mathcal{C}^{0}([0;1], \mathbb{R})$. Vérifions les quatre axiomes d'un produit scalaire.
+Soit $E = \mathcal{C}^{0}([0;1], \mathbb{R})$. Pour $f, g \in E$, le produit $fg$ est continu sur le segment $[0;1]$ : l'intégrale $\langle f, g\rangle$ existe et est réelle. Vérifions les quatre axiomes d'un produit scalaire.
 
 - **Bilinéarité** : par linéarité de l'intégrale, pour tous $f, g, h \in E$ et $\lambda \in \mathbb{R}$, $\langle f + \lambda g, h\rangle = \int_{0}^{1} (f + \lambda g)h = \langle f, h\rangle + \lambda \langle g, h\rangle$ ; de même à droite.
 - **Symétrie** : $\langle f, g\rangle = \int_{0}^{1} f(x)g(x)\,dx = \int_{0}^{1} g(x)f(x)\,dx = \langle g, f\rangle$.
@@ -153,9 +161,11 @@ Avec $Q = P + tR$ :
 
 $$d(f,Q)^{2} = \langle f - P - tR, f - P - tR\rangle.$$
 
-L'inéquation (1), vraie pour tout $Q \in \mathbb{R}_{n}[X]$ donc en particulier pour $Q = P + tR$, s'écrit bien :
+Comme $P + tR \in \mathbb{R}_{n}[X]$, l'inéquation (1) écrite pour $Q = P + tR$ est exactement :
 
 $$\langle f-P, f-P\rangle \leqslant \langle f-P-tR, f-P-tR\rangle. \quad (2)$$
+
+Réciproquement, tout $Q \in \mathbb{R}_{n}[X]$ s'écrit $Q = P + tR$ avec $t = 1$ et $R = Q - P \in \mathbb{R}_{n}[X]$. Dire que (1) est vraie pour tout $Q$ équivaut donc à dire que (2) est vraie pour tout réel $t$ et tout $R \in \mathbb{R}_{n}[X]$.
 
 ### Q12
 
@@ -217,7 +227,7 @@ $$\boxed{\forall R \in \mathbb{R}_{n}[X],\quad \langle f-P, R\rangle = 0.}$$
 
 #### Solution
 
-Supposons que $P_{1}$ et $P_{2}$ dans $\mathbb{R}_{n}[X]$ satisfont tous deux la condition de Q15. Alors pour tout $R \in \mathbb{R}_{n}[X]$ :
+Supposons que $P_{1}$ et $P_{2}$ dans $\mathbb{R}_{n}[X]$ vérifient tous deux (1). D'après Q15, pour tout $R \in \mathbb{R}_{n}[X]$ :
 
 $$\langle f - P_{1}, R\rangle = 0 \quad \text{et} \quad \langle f - P_{2}, R\rangle = 0.$$
 
@@ -225,7 +235,7 @@ Par différence, $\langle P_{2} - P_{1}, R\rangle = 0$ pour tout $R$. En prenant
 
 $$\|P_{2} - P_{1}\|^{2} = \langle P_{2} - P_{1}, P_{2} - P_{1}\rangle = 0.$$
 
-Le produit scalaire étant défini, $P_{2} - P_{1} = 0$ : le polynôme $P$ est **unique**.
+Le produit scalaire étant défini, la fonction $P_{2} - P_{1}$ est nulle sur $[0;1]$ ; ce polynôme a une infinité de racines, il est donc nul. Ainsi $P_{1} = P_{2}$ : le polynôme $P$ est **unique**.
 
 ### Q17
 
@@ -269,7 +279,7 @@ C'est la matrice de Hilbert d'ordre $n+1$.
 
 $H_{n+1}$ est à coefficients réels et symétrique ($M_{kj} = M_{jk} = \frac{1}{k+j+1}$). D'après le théorème spectral, toute matrice réelle symétrique est diagonalisable dans une base orthonormée. Donc $H_{n+1}$ est diagonalisable.
 
-(Remarque : elle est même définie positive, car pour $A \neq 0$, $A^{\mathsf{T}} H_{n+1} A = \int_{0}^{1} \left(\sum_{j=0}^{n} a_{j} x^{j}\right)^{2} dx > 0$.)
+(Remarque, hors attendu : $0$ n'est pas valeur propre de $H_{n+1}$, résultat admis en Q20, car pour toute colonne $A \neq 0$, $A^{\mathsf{T}} H_{n+1} A = \int_{0}^{1} \left(\sum_{j=0}^{n} a_{j} x^{j}\right)^{2} dx > 0$.)
 
 ### Q20
 
@@ -309,7 +319,11 @@ Application numérique avec $E = 1{,}0 \times 10^{7}$ J :
 
 $$\boxed{J_{1} = \frac{180}{7\pi^{2}} \approx 2{,}6\ \mathrm{kg \cdot m^{2}}.}$$
 
-(Avec l'approximation $\pi \approx 3$ suggérée par l'énoncé, on trouverait $J_{1} = \frac{20}{7} \approx 2{,}9\ \mathrm{kg \cdot m^{2}}$.) Avec la marge de sécurité indiquée par l'énoncé, on retiendra $J_{1} = 3{,}0\ \mathrm{kg \cdot m^{2}}$.
+Sans calculatrice, on utilise l'approximation $\frac{\pi}{30} \simeq \frac{1}{10}$ donnée par l'énoncé : $\omega_{\min} \simeq 3000\ \mathrm{rad/s}$ et $\omega_{\max} \simeq 4000\ \mathrm{rad/s}$. C'est la valeur attendue sur la copie :
+
+$$J_{1} \simeq \frac{2 \times 1{,}0 \times 10^{7}}{(16 - 9) \times 10^{6}} = \frac{20}{7} \approx 2{,}9\ \mathrm{kg \cdot m^{2}}.$$
+
+Avec la marge de sécurité indiquée par l'énoncé, on retiendra $J_{1} = 3{,}0\ \mathrm{kg \cdot m^{2}}$.
 
 ### Q23
 
@@ -343,14 +357,14 @@ $$\boxed{R = \sqrt{0{,}02} \approx 0{,}141\ \mathrm{m} \approx 14\ \mathrm{cm}.}
 
 #### Solution
 
-- Le **frottement sec** (couple résistant constant $C_{s}$) provient des contacts solides avec frottement : butées et paliers de secours, joints d'étanchéité de l'enceinte de confinement.
+- Le **frottement sec** (couple résistant constant $C_{s}$) provient des contacts entre solides : contacts entre éléments roulants, cages et bagues des roulements qui réalisent la liaison pivot (résistance au roulement, glissements), joints d'étanchéité frottant sur l'arbre.
 - Le **frottement visqueux** (couple $C_{v} = \mu \omega$, proportionnel à la vitesse) provient des fluides cisaillés au voisinage des parties tournantes : lubrifiant (huile) des roulements et air de l'enceinte (pertes aérodynamiques). On peut aussi y rattacher les pertes par courants de Foucault dans les parties conductrices en mouvement dans un champ magnétique.
 
 ### Q26
 
 #### Solution
 
-On isole le **cylindre 1**. Bilan des actions extérieures qui lui sont appliquées : son poids $m\vec g$ (appliqué en $G$, sur l'axe de rotation), les actions de contact de la liaison pivot avec le bâti 0, et le couple résistant $\vec C_{res} = -(C_{s} + C_{v})\,\vec z_{0} = -(C_{s} + \mu\omega)\,\vec z_{0}$.
+On isole le **cylindre 1**. Bilan des actions extérieures qui lui sont appliquées : son poids $m\vec g$ (appliqué en $G$, sur l'axe de rotation), les actions de la liaison pivot avec le bâti 0 (supposée parfaite : ses frottements sont modélisés à part ; le moteur/générateur n'agit pas pendant le stockage), et le couple résistant $\vec C_{res} = -(C_{s} + C_{v})\,\vec z_{0} = -(C_{s} + \mu\omega)\,\vec z_{0}$.
 
 Démarche : on applique le **théorème du moment cinétique** au solide 1 dans le référentiel galiléen $\mathcal{R}_{0}$, au point fixe $O$, en projetant sur l'axe $(O, \vec z_{0})$ :
 
@@ -450,7 +464,11 @@ soit
 
 $$\left(p^{2} - \frac{k_{a}}{m}\right)\Delta Z(p) = \frac{k_{i}}{m}\,\Delta I(p),$$
 
-et finalement :
+donc
+
+$$\frac{\Delta Z(p)}{\Delta I(p)} = \frac{k_{i}/m}{p^{2} - k_{a}/m} = \frac{k_{i}}{m p^{2} - k_{a}},$$
+
+et finalement, en factorisant $-k_{a}$ au dénominateur :
 
 $$\boxed{\frac{\Delta Z(p)}{\Delta I(p)} = -\frac{k_{i}}{k_{a}} \cdot \frac{1}{1 - \frac{m}{k_{a}}p^{2}}. \quad (5)}$$
 
@@ -471,25 +489,20 @@ Il faut **asservir la position axiale** : mesurer $z(t)$ à l'aide d'un capteur 
 Schéma-bloc de l'asservissement :
 
 ```text
-            écart e = z_eq − z_mes
-                                        ┌──────────────┐   ┌──────────────┐
-   z_eq ──►(+)──────────► [Correcteur]─►│ Amplificateur│──►│     i(t)     │──┐
-             ▲ −                        └──────────────┘   └──────────────┘  │
-             │                                                               ▼
-             │         ┌────────────────────────────────────────┐   ┌─────────────┐
-             │         │  Palier magnétique axial               │   │   Volant    │
-             └─────────┤  ΔZ(p)/ΔI(p) = −(k_i/k_a)/(1−(m/k_a)p²)├──►│  z(t)       │──┼──► z_mes
-                       └────────────────────────────────────────┘   └─────────────┘  │
-                                                                                     ▼
-                                                                        ┌────────────┐
-                                                                        │ [Capteur]  │
-                                                                        └────────────┘
+                    ┌─────────────────┐        ┌───────────────┐           ┌───────────────────────┐
+ z_eq ──►(+)── ε ──►│ Correcteur C(p) ├── u ──►│ Amplificateur ├── i(t) ──►│ Palier + volant : (5) ├──┬──► z(t)
+          ▲ −       └─────────────────┘        └───────────────┘           └───────────────────────┘  │
+          │                                 ┌─────────────────────┐                                   │
+          └─────────── z mesurée ───────────┤ Capteur de position │◄──────────────────────────────────┘
+                                            └─────────────────────┘
 ```
+
+Lecture du schéma : $\varepsilon$ est l'écart entre la consigne $z_{eq}$ et la position mesurée, $u$ la commande élaborée par le correcteur. Le bloc « Palier + volant » est décrit, en variations autour de l'équilibre, par la fonction de transfert (5).
 
 ## Bilan
 
-- **Partie I** : le polynôme $g$ a un minimum vers 4 h 30 ($g \approx 34$) et un maximum vers 19 h 30 ($g \approx 68$), ce qui reproduit qualitativement la courbe de consommation de la figure 1. L'interpolation de Lagrange fournit l'unique polynôme $Q = \sum f(a_i)L_i$ de $\mathbb{R}_n[X]$ passant par les $n+1$ points $(a_i, f(a_i))$ ; les $L_i$ forment une base de $\mathbb{R}_n[X]$. L'approximation au sens des moindres carrés est caractérisée par l'orthogonalité $\langle f-P, R\rangle = 0$ pour tout $R \in \mathbb{R}_n[X]$, qui assure existence (matrice de Hilbert inversible) et unicité ; ses coefficients vérifient le système de Hilbert $H_{n+1}A = B$ avec $(H_{n+1})_{kj} = \frac{1}{k+j+1}$.
+- **Partie I** : le polynôme $g$ a un minimum vers 4 h 30 ($g \approx 34$) et un maximum vers 19 h 30 ($g \approx 68$), alors que la courbe réelle de la figure 1 a son creux vers 4 h (environ 37 000 MW) et son maximum en milieu de journée (environ 53 500 MW) : $g$ ne rend compte que du creux nocturne, ce modèle n'est pas satisfaisant. L'interpolation de Lagrange fournit l'unique polynôme $Q = \sum f(a_i)L_i$ de $\mathbb{R}_n[X]$ passant par les $n+1$ points $(a_i, f(a_i))$ ; les $L_i$ forment une base de $\mathbb{R}_n[X]$. L'approximation au sens des moindres carrés est caractérisée par l'orthogonalité $\langle f-P, R\rangle = 0$ pour tout $R \in \mathbb{R}_n[X]$, qui assure existence (matrice de Hilbert inversible) et unicité ; ses coefficients vérifient le système de Hilbert $H_{n+1}A = B$ avec $(H_{n+1})_{kj} = \frac{1}{k+j+1}$.
 - **Partie II** : $E_c = \frac{1}{2}J_1\omega^2$ ; stocker $1{,}0\times10^7$ J entre $1000\pi$ et $\frac{4000\pi}{3}$ rad/s demande $J_1 = \frac{180}{7\pi^2} \approx 2{,}6\ \mathrm{kg\cdot m^2}$ (on retient 3,0 avec la marge), d'où un volant de 300 kg et de rayon $R = \sqrt{2J_1/m} \approx 14$ cm. Avec des frottements sec et visqueux, $J_1\dot\omega + \mu\omega = -C_s$ donne $\omega(t) = (\omega_{\max} + C_s/\mu)e^{-\mu t/J_1} - C_s/\mu$ et une auto-décharge en $\Delta t \approx 10^4$ s $\approx 2{,}8$ h, insuffisante pour un stockage journalier.
 - **Partie III** : le PFD donne $\ddot z = -g + \frac{k_i}{m}i + \frac{k_a}{m}z$ ; à l'équilibre $i_{eq} = \frac{mg - k_a z_{eq}}{k_i}$ ; la fonction de transfert en boucle ouverte $\frac{\Delta Z}{\Delta I} = -\frac{k_i}{k_a}\cdot\frac{1}{1 - (m/k_a)p^2}$ a un pôle réel positif $p = \sqrt{k_a/m}$ : le palier est intrinsèquement instable, il faut un asservissement de position en boucle fermée.
 
-Méthodes à retenir : étudier le signe d'un trinôme par son discriminant ; interpolation de Lagrange = base évaluatrice (libre + bonne dimension, unicité par les racines) ; moindres carrés = orthogonalité $\langle f-P, R\rangle = 0$ obtenue en faisant tendre $t \to 0^{\pm}$ après développement ; matrice de Hilbert symétrique donc diagonalisable ; théorème du moment cinétique projeté sur l'axe de rotation pour un solide en rotation ; résolution d'une équation différentielle linéaire d'ordre 1 par solution particulière + exponentielle ; transformée de Laplace avec CI nulles pour obtenir une fonction de transfert ; stabilité = signe des pôles réels.
+Méthodes à retenir : étudier le signe d'un trinôme par son discriminant ; interpolation de Lagrange = base évaluatrice (libre + bonne dimension, unicité par les racines) ; moindres carrés = orthogonalité $\langle f-P, R\rangle = 0$ obtenue en faisant tendre $t \to 0^{\pm}$ après développement ; matrice de Hilbert symétrique donc diagonalisable ; théorème du moment cinétique projeté sur l'axe de rotation pour un solide en rotation ; résolution d'une équation différentielle linéaire d'ordre 1 par solution particulière + exponentielle ; transformée de Laplace avec CI nulles pour obtenir une fonction de transfert ; stabilité = signe de la partie réelle des pôles.
