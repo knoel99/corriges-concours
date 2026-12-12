@@ -4,16 +4,18 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve de Physique du concours CCINP, filière TPC, session 2017 (mercredi 3 mai, 8 h – 12 h, durée 4 h, calculatrices autorisées). Le sujet comporte **deux problèmes indépendants** à questions (Q1 à Q38) :
 
 - **Problème 1 — De la guitare à la diode laser** : Partie I (Q1–Q10), corde de guitare vibrante modélisée (équation de d'Alembert, ondes stationnaires, fréquences propres), puis confrontée aux documents (spectre de Fourier, accordage, tensions des cordes) ; Partie II (Q11–Q16), particule quantique dans un puits rectangulaire infini, appliquée à la zone active d'une diode laser.
-- **Problème 2 — Dualité onde-corpuscule et onde de matière** : Partie I (Q17–Q21), interférences d'atomes de néon froids par des fentes de Young (chute libre) ; Partie II (Q27–Q29), expérience de Davisson et Germer (diffraction d'électrons accélérés sous 54 V par un cristal de nickel) ; Partie III (Q30–Q38), interférences de molécules de fullerène C60 sur un réseau de fentes (formule des réseaux, cohérence spectrale).
+- **Problème 2 — Dualité onde-corpuscule et onde de matière** : Partie I (Q17–Q21), interférences d'atomes de néon froids par des fentes de Young (chute libre) ; Partie II (Q22–Q29), expérience de Davisson et Germer (champ électrostatique du canon à électrons, puis diffraction d'électrons accélérés sous 54 V par un cristal de nickel) ; Partie III (Q30–Q38), interférences de molécules de fullerène C60 sur un réseau de fentes (formule des réseaux, cohérence spectrale).
 
-Notions mobilisées : mécanique du point et ondes mécaniques à une dimension, interférences à deux ondes, diffraction par une fente et par un réseau, mécanique quantique (puits infini, longueur d'onde de de Broglie), cohérence d'une source réelle.
+Notions mobilisées : mécanique du point et ondes mécaniques à une dimension, interférences à deux ondes, diffraction par une fente et par un réseau, mécanique quantique (puits infini, longueur d'onde de de Broglie), électrostatique (symétries, théorème de Gauss, condensateur plan), cohérence d'une source réelle.
 
-**Limites de la source** : `sujet.txt` est une extraction texte sans OCR des figures. Les figures sont des images sans texte, et la page 7/11 de l'énoncé est absente du fichier (les questions Q22 à Q26 n'y figurent pas). Pour les questions appuyées sur une figure illisible, la méthode est donnée et la réponse déductible du texte est indiquée, la limite étant signalée (voir la revue) ; aucune valeur provenant d'une figure illisible n'est inventée.
+**Lectures de figures** : plusieurs réponses reposent sur une lecture graphique des documents (spectre de la figure 2, échelle de la figure 3(a), franges de la figure 7, courbes des figures 11 et 12). Ces lectures sont faites à l'œil : les valeurs qui en découlent sont des ordres de grandeur, donnés avec deux chiffres significatifs au plus.
 
 ## Problème 1 — De la guitare à la diode laser
 
@@ -25,41 +27,40 @@ Sur l'instrument, la corde est tendue horizontalement ; au repos, on observe qu'
 
 ### Q2
 #### Solution
-La tension exercée par une portion de corde est dirigée suivant la tangente locale à la corde. Notons $\alpha(x,t) = \frac{\partial z}{\partial x}(x,t)$ l'angle local de la corde avec l'horizontale. De façon exacte :
-$$\vec{T_g} = -T_g\left(\cos\alpha(x,t)\,\vec{x} + \sin\alpha(x,t)\,\vec{y}\right)$$
-$$\vec{T_d} = T_d\left(\cos\alpha(x+dx,t)\,\vec{x} + \sin\alpha(x+dx,t)\,\vec{y}\right)$$
-Avec (H4), $\alpha$ est un infiniment petit du premier ordre, donc $\cos\alpha \simeq 1$ et $\sin\alpha \simeq \alpha = \partial z/\partial x$ :
-$$\vec{T_g} \simeq -T_0\left(\vec{x} + \frac{\partial z}{\partial x}(x,t)\,\vec{y}\right)$$
-$$\vec{T_d} \simeq T_0\left(\vec{x} + \frac{\partial z}{\partial x}(x+dx,t)\,\vec{y}\right)$$
-La corde est inextensible et le mouvement strictement vertical (H3) : la projection horizontale du principe fondamental de la dynamique donne $T_d\cos\alpha(x+dx,t) = T_g\cos\alpha(x,t)$ ; avec (H4), $\cos\alpha \simeq 1$, donc la tension est uniforme le long de la corde :
+La tension exercée par une portion de corde est dirigée suivant la tangente locale à la corde. Notons $\alpha(x,t)$ l'angle local de la corde avec l'horizontale ($\tan\alpha = \partial z/\partial x$), $T_g$ et $T_d$ les normes des deux tensions, $\vec{u}_x$ et $\vec{u}_z$ les vecteurs unitaires horizontal et vertical. De façon exacte :
+$$\vec{T_g} = -T_g\left(\cos\alpha(x,t)\,\vec{u}_x + \sin\alpha(x,t)\,\vec{u}_z\right)$$
+$$\vec{T_d} = T_d\left(\cos\alpha(x+dx,t)\,\vec{u}_x + \sin\alpha(x+dx,t)\,\vec{u}_z\right)$$
+Le mouvement étant strictement vertical (H3), l'accélération horizontale du tronçon est nulle : la projection du principe fondamental de la dynamique sur $\vec{u}_x$ donne $T_d\cos\alpha(x+dx,t) = T_g\cos\alpha(x,t)$. La composante horizontale $T\cos\alpha$ est donc uniforme le long de la corde ; elle vaut $T_0$, sa valeur au repos (où $\alpha = 0$). Avec (H4), $\alpha$ est un infiniment petit du premier ordre : $\cos\alpha \simeq 1$ et $\sin\alpha \simeq \alpha$ à l'ordre 1, d'où
+$$\vec{T_g} \simeq -T_0\left(\vec{u}_x + \alpha(x,t)\,\vec{u}_z\right)$$
+$$\vec{T_d} \simeq T_0\left(\vec{u}_x + \alpha(x+dx,t)\,\vec{u}_z\right)$$
+et, la norme valant $T_0/\cos\alpha \simeq T_0$ à cet ordre :
 $$\boxed{\|\vec{T_g}\| = \|\vec{T_d}\| = T_0}$$
 
 ### Q3
 #### Solution
-Principe fondamental de la dynamique appliqué au tronçon $[x, x+dx]$, de masse $dm = \mu\,dx$, dans le référentiel galiléen. Bilan des forces : $\vec{T_g}$ et $\vec{T_d}$ (le poids est négligé, H1 ; pas de dissipation, H2). Projection sur $\vec{y}$ (le mouvement est vertical, H3) :
-$$\mu\,dx\,\frac{\partial^2 z}{\partial t^2} = T_0\sin\alpha(x+dx,t) - T_0\sin\alpha(x,t)$$
-Avec (H4), $\sin\alpha \simeq \partial z/\partial x$, et à l'ordre 1 en $dx$ :
-$$\mu\,dx\,\frac{\partial^2 z}{\partial t^2} = T_0\left[\frac{\partial z}{\partial x}(x+dx,t) - \frac{\partial z}{\partial x}(x,t)\right] = T_0\,\frac{\partial^2 z}{\partial x^2}\,dx$$
-$$\boxed{\mu\,\frac{\partial^2 z}{\partial t^2} = T_0\,\frac{\partial^2 z}{\partial x^2}}$$
-Hypothèses employées : (H1) pour négliger le poids, (H2) pour n'avoir que les deux tensions dans le bilan, (H3) pour la projection verticale et l'inestensibilité, (H4) pour linéariser $\sin\alpha$ et $\cos\alpha$.
+Principe fondamental de la dynamique appliqué au tronçon $[x, x+dx]$, de masse $dm = \mu\,dx$, dans le référentiel galiléen. Bilan des forces : $\vec{T_g}$ et $\vec{T_d}$ (le poids est négligé, H1 ; pas de dissipation, H2). Projection sur $\vec{u}_z$ (le mouvement est vertical, H3) :
+$$\mu\,dx\,\frac{\partial^2 z}{\partial t^2} = T_0\,\alpha(x+dx,t) - T_0\,\alpha(x,t)$$
+(composantes verticales de Q2, linéarisées avec H4). À l'ordre 1 en $dx$, $\alpha(x+dx,t) - \alpha(x,t) = \frac{\partial\alpha}{\partial x}\,dx$, d'où
+$$\boxed{\mu\,\frac{\partial^2 z}{\partial t^2} = T_0\,\frac{\partial\alpha(x,t)}{\partial x}}$$
+Hypothèses employées : (H1) pour négliger le poids, (H2) pour n'avoir que les deux tensions dans le bilan, (H3) pour une accélération purement verticale (d'où $T\cos\alpha = T_0$ et la projection sur $\vec{u}_z$), (H4) pour linéariser $\sin\alpha$ et $\cos\alpha$.
 
 ### Q4
 #### Solution
-L'équation précédente se met sous la forme canonique :
+Avec (H4), $\alpha \simeq \tan\alpha = \frac{\partial z}{\partial x}$, donc $\frac{\partial\alpha}{\partial x} = \frac{\partial^2 z}{\partial x^2}$ : l'équation de Q3 se met sous la forme
 $$\frac{\partial^2 z}{\partial t^2} = c^2\,\frac{\partial^2 z}{\partial x^2}$$
 avec
 $$\boxed{c = \sqrt{\frac{T_0}{\mu}}}$$
-C'est l'**équation de d'Alembert** (équation des ondes à une dimension). $c$ est la **célérité des ondes transversales** le long de la corde. Unité SI : $\sqrt{\mathrm{N}/(\mathrm{kg\cdot m^{-1}})} = \sqrt{\mathrm{kg\cdot m\cdot s^{-2}\cdot m\cdot kg^{-1}}} = \mathrm{m\cdot s^{-1}}$.
+C'est l'**équation de d'Alembert** (équation des ondes à une dimension). $c$ est la **célérité des ondes transversales** : la vitesse à laquelle une déformation se propage le long de la corde. Unité SI : $\sqrt{\mathrm{N}/(\mathrm{kg\cdot m^{-1}})} = \sqrt{\mathrm{kg\cdot m\cdot s^{-2}\cdot m\cdot kg^{-1}}} = \mathrm{m\cdot s^{-1}}$.
 
 ### Q5
 #### Solution
-$z(x,t) = Z_n\sin\left(\frac{n\pi x}{L}\right)\cos(\omega_n t)$ est une **onde stationnaire** (mode propre de vibration) : tous les points de la corde vibrent en phase, avec une amplitude spatiale $Z_n\sin(n\pi x/L)$.
+La forme $z(x,t) = Z_n\sin\left(\frac{\omega_n x}{c}\right)\cos(\omega_n t)$, où les variables $x$ et $t$ sont séparées, est une **onde stationnaire** (mode propre de vibration) : tous les points de la corde vibrent en phase ou en opposition de phase, avec une amplitude $Z_n\left|\sin(\omega_n x/c)\right|$ qui ne dépend que de $x$ (nœuds et ventres fixes).
 
 ### Q6
 #### Solution
 Conditions aux limites : la corde est fixée en ses deux extrémités, donc
 $$z(0,t) = 0 \quad\text{et}\quad z(L,t) = 0$$
-La forme proposée satisfait $z(0,t) = 0$ quel que soit $n$. En $x = L$, $\sin(n\pi) = 0$ pour tout entier $n$. En injectant la solution dans (E1) : $\partial^2 z/\partial t^2 = -\omega_n^2 z$ et $\partial^2 z/\partial x^2 = -(n\pi/L)^2 z$, d'où $-\omega_n^2 = -c^2(n\pi/L)^2$, soit la quantification :
+La forme proposée satisfait $z(0,t) = 0$ à tout instant. En $x = L$, il faut $Z_n\sin(\omega_n L/c)\cos(\omega_n t) = 0$ à tout instant, avec $Z_n \neq 0$ : donc $\sin(\omega_n L/c) = 0$, soit $\omega_n L/c = n\pi$ avec $n$ entier, strictement positif pour une pulsation positive et non nulle. D'où la quantification :
 $$\boxed{\omega_n = n\,\frac{\pi c}{L}, \qquad n \in \mathbb{N}^*}$$
 
 ### Q7
@@ -73,19 +74,21 @@ Les trois affirmations du document 1 sont justifiées.
 
 ### Q8
 #### Solution
-Méthode : sur le spectre de la figure 2 (document 2), repérer les trois harmoniques **impairs** ($n = 1, 3, 5, \dots$) de plus grande amplitude. Pour un mode impair $n$, à un instant $t_0$ fixé, l'allure de la corde est :
-$$z(x,t_0) \propto \sin\left(\frac{n\pi x}{L}\right)$$
+Lecture du spectre (figure 2) : les pics sont régulièrement espacés d'environ 250 Hz (≈ 250, 500, 750, …, 2 500 Hz) ; ce sont les harmoniques $f_n = n f_1$ d'un fondamental $f_1 \approx 250$ Hz. Les modes impairs sont à ≈ 250 Hz ($n = 1$), 750 Hz ($n = 3$), 1 250 Hz ($n = 5$), 1 750 Hz ($n = 7$) et 2 250 Hz ($n = 9$). Les trois plus grands sont $n = 3$ (presque aussi haut que le pic maximal, à 1 000 Hz), puis $n = 1$ et $n = 7$, de hauteurs voisines (environ un tiers de celle de $n = 3$) ; les pics $n = 5$ et $n = 9$ sont beaucoup plus petits. À un instant où $\cos(\omega_n t) = 1$, l'allure de la corde dans le mode $n$ est :
+$$z_n(x) = Z_n\sin\left(\frac{n\pi x}{L}\right)$$
 
-```
-mode n = 1 :  z ∝ sin(πx/L)    — 1 ventre, nœuds aux extrémités
-mode n = 3 :  z ∝ sin(3πx/L)   — 3 ventres, nœuds en x = L/3 et 2L/3
-mode n = 5 :  z ∝ sin(5πx/L)   — 5 ventres, nœuds en x = kL/5 (k = 1, 2, 3, 4)
-```
-Limite : la figure 2 étant une image non OCRisée, les trois modes retenus se lisent sur le spectre ; pour une corde de guitare pincée, les trois plus grands pics impairs sont en pratique $n = 1, 3, 5$ (à confirmer sur la figure). Limite signalée dans la revue.
+| Mode | Fréquence | Allure entre $x = 0$ et $x = L$ | Amplitude relative lue |
+|---|---|---|---|
+| $n = 1$ | ≈ 250 Hz | 1 fuseau, ventre en $L/2$ | ≈ 0,35 |
+| $n = 3$ | ≈ 750 Hz | 3 fuseaux, nœuds en $L/3$ et $2L/3$ | 1 (référence) |
+| $n = 7$ | ≈ 1 750 Hz | 7 fuseaux, nœuds en $kL/7$ ($k = 1$ à $6$) | ≈ 0,35 |
+
+Sur le dessin, on trace trois sinusoïdes nulles en $x = 0$ et $x = L$, deux fuseaux voisins étant de signes opposés, celle du mode 3 environ trois fois plus haute que les deux autres. (Hauteurs lues à l'œil sur la figure 2 : seul le classement compte.)
 
 ### Q9
 #### Solution
-Démarche : la fréquence fondamentale $f_1$ du son enregistré se lit sur la figure 2 comme le premier pic du spectre (les autres pics sont ses harmoniques $n f_1$). On identifie alors la corde excitée en comparant $f_1$ au tableau d'accordage standard du document 1 (82,40 ; 110,0 ; 146,8 ; 196,0 ; 246,9 ; 329,6 Hz) : chaque corde ayant une fréquence distincte, l'identification est univoque. Recoupement possible avec le diamètre $d$ du document 2 : $\mu = \rho\,\pi d^2/4$ avec $\rho = 1140$ kg/m³, $L = 63$ cm, et $f_1 = \frac{1}{2L}\sqrt{T_0/\mu}$ doit redonner une tension $T_0$ cohérente d'une corde à l'autre. Limite : la figure 2 étant une image non OCRisée, la valeur de $f_1$ ne peut pas être lue dans le texte ; la corde excitée est celle dont la fréquence fondamentale, lue sur la figure 2, figure dans le tableau du document 1. Limite signalée dans la revue.
+Démarche : dans le spectre de la figure 2, le pic de plus basse fréquence est le fondamental $f_1$ de la corde et les autres pics sont ses harmoniques $n f_1$ (Q6). Le premier pic est à environ 250 Hz ; pour gagner en précision, on lit le dixième pic, juste en dessous de 2 500 Hz, ce qui donne $f_1$ légèrement inférieure à 250 Hz. On compare au tableau d'accordage du document 1 (82,40 ; 110,0 ; 146,8 ; 196,0 ; 246,9 ; 329,6 Hz) : seule la corde 5 convient, les fréquences voisines (196,0 Hz et 329,6 Hz) étant exclues sans ambiguïté.
+$$\boxed{\text{corde excitée : corde 5 (Si}_2\text{), } f_1 = 246{,}9\ \mathrm{Hz}}$$
 
 ### Q10
 #### Solution
@@ -109,30 +112,30 @@ Par corde, les données donnent $T_0 \approx 5$ à $11$ N, soit environ **0,6 à
 ### Q11
 #### Solution
 Dans la zone $0 \le x \le L$, le potentiel est nul : l'équation de Schrödinger des états stationnaires s'écrit
-$$\frac{d^2\psi}{dx^2} + \frac{2m}{\hbar^2}\,E\,\psi = 0$$
+$$\frac{d^2\varphi}{dx^2} + \frac{2m}{\hbar^2}\,E\,\varphi = 0$$
 En posant $k = \sqrt{2mE/\hbar^2}$ (avec $E > 0$) :
-$$\frac{d^2\psi}{dx^2} + k^2\psi = 0$$
+$$\frac{d^2\varphi}{dx^2} + k^2\varphi = 0$$
 Forme générale de la fonction d'onde spatiale :
-$$\psi(x) = A\sin(kx) + B\cos(kx)$$
-(ou, de façon équivalente, $\psi(x) = C e^{ikx} + D e^{-ikx}$).
+$$\varphi(x) = A\sin(kx) + B\cos(kx)$$
+(ou, de façon équivalente, $\varphi(x) = C e^{ikx} + D e^{-ikx}$).
 
 ### Q12
 #### Solution
-À l'extérieur du puits, $V = +\infty$ : la particule ne peut pas s'y trouver, donc $\psi = 0$ pour $x < 0$ et $x > L$. La fonction d'onde étant continue, on en déduit
-$$\psi(x=0) = \psi(x=L) = 0$$
-Par ailleurs, $|\psi(x)|^2$ est une densité de probabilité de présence : la probabilité totale de trouver la particule dans le puits vaut 1, d'où la condition de normalisation :
-$$\int_0^L |\psi(x)|^2\,dx = 1$$
+À l'extérieur du puits, $V = +\infty$ : la particule ne peut pas s'y trouver, donc $\varphi = 0$ pour $x < 0$ et $x > L$. La fonction d'onde étant continue, on en déduit
+$$\varphi(x=0) = \varphi(x=L) = 0$$
+Par ailleurs, $|\varphi(x)|^2$ est une densité de probabilité de présence : la probabilité totale de trouver la particule dans le puits vaut 1, d'où la condition de normalisation :
+$$\int_0^L |\varphi(x)|^2\,dx = 1$$
 
 ### Q13
 #### Solution
-La condition $\psi(0) = 0$ impose $B = 0$. La condition $\psi(L) = 0$ impose $A\sin(kL) = 0$ : comme $A \neq 0$ (sinon $\psi \equiv 0$), il vient $kL = n\pi$ avec $n$ entier non nul, soit $k = n\pi/L$. Ainsi :
-$$\psi(x) = A\sin\left(\frac{n\pi x}{L}\right)$$
+La condition $\varphi(0) = 0$ impose $B = 0$. La condition $\varphi(L) = 0$ impose $A\sin(kL) = 0$ : comme $A \neq 0$ (sinon $\varphi \equiv 0$), il vient $kL = n\pi$ avec $n$ entier non nul, soit $k = n\pi/L$. Ainsi :
+$$\varphi(x) = A\sin\left(\frac{n\pi x}{L}\right)$$
 La normalisation donne $A^2\int_0^L \sin^2(n\pi x/L)\,dx = A^2\,L/2 = 1$, soit $A = \sqrt{2/L}$. Avec $k = \sqrt{2mE}/\hbar$, on obtient bien, pour $0 \le x \le L$ :
-$$\boxed{\psi(x) = \sqrt{\frac{2}{L}}\,\sin\left(\sqrt{\frac{2mE}{\hbar^2}}\;x\right)}$$
+$$\boxed{\varphi(x) = \sqrt{\frac{2}{L}}\,\sin\left(\sqrt{\frac{2mE}{\hbar^2}}\;x\right)}$$
 
 ### Q14
 #### Solution
-La condition $kL = n\pi$ ne retient que certaines valeurs de $k$, donc certaines fonctions d'onde : la fonction d'onde est **quantifiée** ($n$ entier strictement positif). Lien avec la corde vibrante : c'est la même structure mathématique — même équation (équation de Helmholtz) dans la zone où $V = 0$, mêmes conditions aux limites (extrémités fixées pour la corde, $\psi$ nulle aux bords pour le puits) — d'où la même quantification $k_n = n\pi/L$. La longueur d'onde de de Broglie de la particule s'ajuste à la largeur du puits : $L = n\lambda/2$ (n demi-longueurs d'onde dans le puits), comme pour la corde.
+La condition $kL = n\pi$ ne retient que certaines valeurs de $k$, donc certaines fonctions d'onde : la fonction d'onde est **quantifiée** ($n$ entier strictement positif). Lien avec la corde vibrante : c'est la même structure mathématique — même équation différentielle pour la partie spatiale ($f'' + k^2 f = 0$) dans la zone où $V = 0$, mêmes conditions aux limites (extrémités fixées pour la corde, $\varphi$ nulle aux bords pour le puits) — d'où la même quantification $k_n = n\pi/L$. La longueur d'onde de de Broglie de la particule s'ajuste à la largeur du puits : $L = n\lambda/2$ (n demi-longueurs d'onde dans le puits), comme pour la corde.
 
 ### Q15
 #### Solution
@@ -142,9 +145,12 @@ $$\boxed{E_n = n^2\,\frac{\pi^2\hbar^2}{2mL^2}, \qquad n \in \mathbb{N}^*}$$
 
 ### Q16
 #### Solution
-Méthode : sur la figure 3(a) (image de la zone active à l'échelle atomique), mesurer l'épaisseur $L$ de la couche active ; le niveau le plus bas du puits infini vaut, pour un électron ($m = m_e$) :
-$$E_1 = \frac{\pi^2\hbar^2}{2m_e L^2} \approx \frac{0{,}41}{L^2}\ \mathrm{eV}$$
-avec $L$ en nm (car $\pi^2\hbar^2/(2m_e) \approx 6{,}6\times10^{-38}$ J·m² $\approx 0{,}41$ eV·nm²). Pour une épaisseur de couche active de quelques nm (lecture de la figure 3(a)), $E_1$ est de l'ordre de $10^{-2}$ à $10^{-1}$ eV. On compare ensuite à l'énergie du premier niveau indiquée sur la figure 3(b). Le modèle est mis en défaut parce que le puits réel n'est **pas de profondeur infinie** : les couches barrières ont une hauteur finie, la fonction d'onde pénètre dans les barrières et les niveaux réels sont plus bas que ceux du puits infini de même largeur ; de plus, dans le semi-conducteur, l'électron a une **masse effective** différente de $m_e$ et le confinement réel n'est pas unidimensionnel. Limite : les valeurs numériques des figures 3(a) et 3(b) ne sont pas lisibles dans le texte — voir la revue.
+Largeur du puits : sur la figure 3(a), la couche active (bande sombre, entre les repères $0$ et $L$) occupe un peu moins de 40 % de la flèche d'échelle de 5,0 nm :
+$$\boxed{L \approx 1{,}9\ \mathrm{nm}}$$
+(lecture à 0,1 nm près). Niveau le plus bas du puits infini pour un électron ($m = m_e$, $n = 1$) :
+$$E_1 = \frac{\pi^2\hbar^2}{2m_e L^2} = \frac{\pi^2\times(1{,}1\times10^{-34})^2}{2\times9{,}1\times10^{-31}\times(1{,}9\times10^{-9})^2}$$
+$$\boxed{E_1 \approx 1{,}8\times10^{-20}\ \mathrm{J} \approx 0{,}11\ \mathrm{eV}}$$
+Comparaison : la figure 3(b) indique $E_1 = 68$ meV, $E_2 = 263$ meV, $E_3 = 585$ meV et $E_4 = 949$ meV. Le modèle donne le bon ordre de grandeur mais surestime $E_1$ (≈ 110 meV, soit un facteur ≈ 1,7), et la loi $E_n = n^2E_1$ n'est qu'approchée : les rapports $E_n/E_1$ de la figure valent 3,9 ; 8,6 ; 14,0 au lieu de 4 ; 9 ; 16, l'écart augmentant avec $n$. Le modèle est mis en défaut parce que le puits réel n'est **pas de profondeur infinie** : les couches barrières ont une hauteur finie, la fonction d'onde ne s'annule pas aux bords et pénètre dans les barrières (onde évanescente). La particule est moins confinée que dans le puits infini de même largeur : ses niveaux sont plus bas, d'autant plus que le niveau est proche du haut de la barrière. S'y ajoute le fait que, dans le semi-conducteur, le porteur de charge n'a pas la masse $m_e$ de l'électron libre.
 
 ## Problème 2 — Dualité onde-corpuscule et onde de matière
 
@@ -198,7 +204,9 @@ c) Interférences constructives quand $\Delta\varphi = 2k\pi$, soit $x_k = k\,\l
 $$i_{th} = x_{k+1} - x_k$$
 $$\boxed{i_{th} = \frac{\lambda D}{a} = \frac{1{,}63\times10^{-8}\times0{,}113}{6{,}0\times10^{-6}} \approx 3{,}1\times10^{-4}\ \mathrm{m} \approx 0{,}31\ \mathrm{mm}}$$
 
-d) $i_{exp}$ se mesure sur la figure d'interférences du document 5 (figure 7) comme l'écart entre deux franges brillantes consécutives. Limite : la figure 7 est une image non OCRisée, sans échelle lisible dans le texte, donc aucune valeur numérique n'en est extraite ici. Ordre de grandeur attendu : $i_{exp} \approx i_{th} \approx 0{,}3$ mm, très supérieur à la résolution du MPC (20 μm), ce qui rend les franges bien visibles — cohérent avec l'aspect de la figure 7. Limite signalée dans la revue.
+d) Sur la figure 7 (document 5), les franges sont les bandes verticales où s'accumulent les impacts. On en compte quatre à cinq sur une largeur voisine de celle de la barre d'échelle (1 mm) :
+$$\boxed{i_{exp} \approx 0{,}2\ \text{à}\ 0{,}25\ \mathrm{mm}}$$
+(lecture grossière, les franges étant peu nettes). Commentaire : l'ordre de grandeur est celui de $i_{th}$, et l'interfrange est très supérieur à la résolution du MPC (20 μm), ce qui rend les franges observables. Mais la valeur mesurée est nettement plus faible que $i_{th} \approx 0{,}31$ mm : le modèle à longueur d'onde constante surestime l'interfrange (Q21).
 
 ### Q21
 #### Solution
@@ -206,38 +214,55 @@ a) $\alpha = \frac{2gD}{v_f^2}$ ; analyse dimensionnelle : $\frac{(\mathrm{m\cdo
 $$\alpha = \frac{mgD}{\frac{1}{2}m v_f^2}$$
 (Numériquement, comme $v_f^2 = 2g\ell$, on a $\alpha = D/\ell = 113/76 \approx 1{,}5$.)
 
-b) Avec $\lambda = h/(m^* v_f)$, l'interfrange corrigée s'écrit :
-$$i_{th}' = \frac{h}{2m^* v_f}\,\frac{D}{a}\left(1 + \frac{1}{\alpha}\right)$$
-Comme $v_f^2 = 2g\ell$, on a $\alpha = D/\ell$ et $1 + 1/\alpha = (D+\ell)/D$, d'où :
-$$i_{th}' = \frac{h\,(D+\ell)}{2m^*\,a\,v_f} = \frac{6{,}63\times10^{-34}\times(0{,}113+0{,}076)}{2\times3{,}32\times10^{-26}\times6{,}0\times10^{-6}\times1{,}22}$$
-$$\boxed{i_{th}' \approx 2{,}6\times10^{-4}\ \mathrm{m} \approx 0{,}26\ \mathrm{mm}}$$
-À comparer à la valeur expérimentale du document 5 (figure 7, image non OCRisée — lecture non restituable, limite signalée dans la revue) et à $i_{th} \approx 0{,}31$ mm : la correction de chute libre abaisse l'interfrange d'environ 16 %.
+b) L'énoncé donne $i_{th}' = \frac{h}{m^* v_f}\,\frac{D}{a}\times\frac{2\left(\sqrt{1+\alpha}-1\right)}{\alpha}$, c'est-à-dire $i_{th}$ multiplié par un facteur correctif. Avec $\alpha = D/\ell \approx 1{,}49$ :
+$$\frac{2\left(\sqrt{1+\alpha}-1\right)}{\alpha} = \frac{2\times(1{,}577-1)}{1{,}487} \approx 0{,}776$$
+$$i_{th}' = 0{,}776\times i_{th} = 0{,}776\times3{,}08\times10^{-4}$$
+$$\boxed{i_{th}' \approx 2{,}4\times10^{-4}\ \mathrm{m} \approx 0{,}24\ \mathrm{mm}}$$
+Cette valeur, inférieure de 22 % à $i_{th} \approx 0{,}31$ mm, est en accord avec la lecture de la figure 7 ($i_{exp} \approx 0{,}2$ à $0{,}25$ mm).
 
-c) Si $\alpha = 1$, le facteur $(1+\alpha^{-1})/2$ vaut 1 et
-$$i_{th}' = \frac{h}{m^* v_f}\,\frac{D}{a} = \frac{\lambda D}{a} = i_{th}$$
-On retrouve bien l'expression de Q20.c. Commentaire : la formule simple de Q20.c suppose une propagation à vitesse constante, donc une longueur d'onde $\lambda$ constante. En réalité, les atomes sont en chute libre entre les fentes et l'écran : leur vitesse augmente, leur longueur d'onde de de Broglie diminue à l'arrivée sur l'écran, ce qui réduit l'interfrange ; le facteur correctif rend compte de cette cinématique de chute libre ($\alpha = 1$ correspond au cas particulier $D = \ell$ où le facteur vaut exactement 1).
+c) Si $\alpha \ll 1$, le formulaire donne $\sqrt{1+\alpha} \simeq 1 + \alpha/2$, donc $2\left(\sqrt{1+\alpha}-1\right)/\alpha \simeq 1$ et
+$$i_{th}' \simeq \frac{h}{m^* v_f}\,\frac{D}{a} = \frac{\lambda D}{a} = i_{th}$$
+On retrouve bien l'expression de Q20.c. Commentaire : $\alpha \ll 1$ signifie $gD \ll v_f^2/2$, c'est-à-dire $D \ll \ell$ : la vitesse des atomes ne varie presque pas entre les fentes et l'écran, et leur longueur d'onde reste constante (hypothèse de Q20.b). Ici $\alpha \approx 1{,}5$ n'est pas petit : l'approximation n'est pas justifiée. Les atomes continuent d'accélérer après les fentes, leur longueur d'onde de de Broglie diminue pendant la chute (ils atteignent l'écran en moins de temps que $D/v_f$) et les franges sont plus serrées : c'est la raison de la correction.
+
+## Partie II — Expérience de Davisson et Germer
 
 ### Q22
 #### Solution
-Cette question ne figure pas dans l'extraction texte du sujet : la page 7/11 de l'énoncé original, située entre la fin de la Q21 et le paragraphe introductif de l'expérience de Davisson et Germer (Q27), est absente du fichier source. L'énoncé de la Q22 étant indisponible, la question n'est pas traitée. Limite signalée dans la revue.
+Le plan chargé est le plan $(xOy)$, de densité surfacique uniforme $\sigma$. Symétries : tout plan contenant $M$ et perpendiculaire au plan chargé est un plan de symétrie de la distribution de charges. Le champ $\vec{E}(M)$ appartient à chacun de ces plans, donc à leur intersection, la droite passant par $M$ et parallèle à $(Oz)$ : il est dirigé selon $\vec{u}_z$, perpendiculairement au plan chargé. Invariances : la distribution est invariante par toute translation parallèle au plan (selon $x$ ou $y$), donc le champ ne dépend ni de $x$ ni de $y$ :
+$$\boxed{\vec{E}(M) = E_z(z)\,\vec{u}_z}$$
 
 ### Q23
 #### Solution
-Cette question ne figure pas dans l'extraction texte du sujet (page 7/11 absente du fichier source, entre la Q21 et la Q27). Énoncé indisponible : question non traitée. Limite signalée dans la revue.
+Le plan chargé $(xOy)$ est lui-même un plan de symétrie de la distribution. Le champ en $M'$, symétrique de $M$ par rapport à ce plan, est le symétrique du champ en $M$ : sa composante normale au plan change de signe. La fonction $E_z$ est donc impaire :
+$$\boxed{E_z(-z) = -E_z(z)}$$
 
 ### Q24
 #### Solution
-Cette question ne figure pas dans l'extraction texte du sujet (page 7/11 absente du fichier source, entre la Q21 et la Q27). Énoncé indisponible : question non traitée. Limite signalée dans la revue.
+Théorème de Gauss appliqué à un cylindre fermé d'axe parallèle à $(Oz)$, de section $S$, dont les bases sont aux cotes $z > 0$ et $-z$. Le champ étant parallèle à $\vec{u}_z$, son flux à travers la surface latérale est nul. Le flux sortant vaut $E_z(z)\,S$ à travers la base supérieure (normale $+\vec{u}_z$) et $-E_z(-z)\,S = E_z(z)\,S$ à travers la base inférieure (normale $-\vec{u}_z$, puis Q23). La charge intérieure est $\sigma S$ :
+$$2E_z(z)\,S = \frac{\sigma S}{\varepsilon_0}$$
+soit $E_z(z) = \frac{\sigma}{2\varepsilon_0}$ pour $z > 0$, et l'opposé pour $z < 0$ par imparité :
+$$\boxed{\vec{E} = \frac{\sigma}{2\varepsilon_0}\,\vec{u}_z\ \text{si}\ z > 0, \qquad \vec{E} = -\frac{\sigma}{2\varepsilon_0}\,\vec{u}_z\ \text{si}\ z < 0}$$
+Le champ est uniforme de chaque côté du plan et s'en éloigne si $\sigma > 0$.
 
 ### Q25
 #### Solution
-Cette question ne figure pas dans l'extraction texte du sujet (page 7/11 absente du fichier source, entre la Q21 et la Q27). Énoncé indisponible : question non traitée. Limite signalée dans la revue.
+Par superposition, le champ total est la somme des champs créés par chaque plan, donnés par Q24 en remplaçant $z$ par la cote comptée à partir du plan considéré, et $\sigma$ par $-\sigma$ pour le plan négatif :
+
+| Zone | Plan $+\sigma$ (cote $d/2$) | Plan $-\sigma$ (cote $-d/2$) | Champ total |
+|---|---|---|---|
+| $z > d/2$ | $+\frac{\sigma}{2\varepsilon_0}\vec{u}_z$ | $-\frac{\sigma}{2\varepsilon_0}\vec{u}_z$ | $\vec{0}$ |
+| $-d/2 < z < d/2$ | $-\frac{\sigma}{2\varepsilon_0}\vec{u}_z$ | $-\frac{\sigma}{2\varepsilon_0}\vec{u}_z$ | $-\frac{\sigma}{\varepsilon_0}\vec{u}_z$ |
+| $z < -d/2$ | $-\frac{\sigma}{2\varepsilon_0}\vec{u}_z$ | $+\frac{\sigma}{2\varepsilon_0}\vec{u}_z$ | $\vec{0}$ |
+
+$$\boxed{\vec{E} = -\frac{\sigma}{\varepsilon_0}\,\vec{u}_z\ \text{entre les armatures}, \qquad \vec{E} = \vec{0}\ \text{à l'extérieur}}$$
+Entre les armatures, le champ est uniforme et dirigé de l'armature positive vers l'armature négative, comme sur le schéma de l'énoncé.
 
 ### Q26
 #### Solution
-Cette question ne figure pas dans l'extraction texte du sujet (page 7/11 absente du fichier source, entre la Q21 et la Q27). Énoncé indisponible : question non traitée. Limite signalée dans la revue.
-
-## Partie II — Expérience de Davisson et Germer
+La particule de charge $q$ subit la force $\vec{F} = q\vec{E}$, et le champ électrostatique dérive du potentiel : $\vec{E} = -\overrightarrow{\mathrm{grad}}\,V$, soit ici $\vec{E} = -\frac{dV}{dz}\,\vec{u}_z$. Le travail élémentaire de cette force pour un déplacement élémentaire, de composante $dz$ selon $\vec{u}_z$, vaut
+$$\delta W = qE_z\,dz = -q\,\frac{dV}{dz}\,dz = -d(qV)$$
+Ce travail est l'opposé de la différentielle d'une fonction de la position : la force est conservative et dérive de l'énergie potentielle $\mathcal{E}_p$ telle que $\delta W = -d\mathcal{E}_p$, définie à une constante additive près :
+$$\boxed{\mathcal{E}_p = qV(z) + K}$$
 
 ### Q27
 #### Solution
@@ -254,24 +279,24 @@ Par analogie avec les conclusions de Max von Laue (document 7) : $\lambda$ est d
 
 ### Q29
 #### Solution
-Méthode : sur la figure 8 (document 6), lire l'angle $\varphi$ de la direction du pic d'intensité (pour $U = 54$ V, le pic classique de l'expérience est à $\varphi \approx 50°$ — lecture de la figure, image non OCRisée). Le rangée d'atomes superficiels, de pas $a$, éclairée en incidence normale, diffracte selon la formule des réseaux (document 7) $a\sin\varphi_k = k\lambda$. Le seul pic d'ordre non nul étant $k = 1$ :
-$$a = \frac{\lambda}{\sin\varphi} = \frac{1{,}67\times10^{-10}}{\sin 50°}$$
+Sur la figure 8 (document 6), le maximum d'intensité diffractée est repéré par $\theta_{max} = 50°$. La rangée d'atomes de la surface, de pas $a$, éclairée en incidence normale, diffracte selon la relation du document 7, $a\sin\theta_k = k\lambda$. Le pic représenté étant le seul d'ordre non nul, c'est l'ordre $k = 1$ :
+$$a = \frac{\lambda}{\sin\theta_{max}} = \frac{1{,}67\times10^{-10}}{\sin 50°}$$
 $$\boxed{a \approx 2{,}2\times10^{-10}\ \mathrm{m} \approx 0{,}22\ \mathrm{nm}}$$
-Commentaire : c'est précisément l'ordre de grandeur des distances interatomiques dans un cristal (quelques $10^{-10}$ m), ce qui confirme que le cristal se comporte comme un réseau de diffraction pour les ondes de matière. (La valeur de $\varphi$ est une lecture de la figure 8 — limite signalée dans la revue ; toute autre lecture se traite par $a = \lambda/\sin\varphi$.)
+Commentaire : c'est l'ordre de grandeur des distances interatomiques dans un cristal (0,1 nm, document 7). La valeur est cohérente avec l'unicité du pic : l'ordre 2 exigerait $\sin\theta_2 = 2\lambda/a \approx 1{,}5 > 1$, il n'existe pas. Le cristal se comporte comme un réseau pour l'onde de matière, et l'expérience valide quantitativement la relation de de Broglie.
 
 ## Partie III — Interférences de molécules de fullerène
 
 ### Q30
 #### Solution
-Sur la figure 13, entre deux fentes consécutives $T_m$ et $T_{m+1}$ (pas $a$) : le rayon incident arrivant sous l'angle $\theta_0$ présente un supplément de chemin $a\sin\theta_0$ avant les fentes, et le rayon émergent sous l'angle $\theta$ un supplément $a\sin\theta$ après les fentes. La différence de marche totale vaut :
-$$d = (ST_{m+1} + T_{m+1}M) - (ST_m + T_mM)$$
-$$\boxed{d = a(\sin\theta - \sin\theta_0)}$$
-Les interférences sont constructives quand $d = k\lambda$, $k$ entier relatif, d'où la formule fondamentale des réseaux :
+Sur la figure 13, $H$ est le projeté de $T_{m+1}$ sur le rayon incident qui arrive en $T_m$, et $K$ le projeté de $T_m$ sur le rayon émergeant de $T_{m+1}$. La source et le point $M$ étant à l'infini, $T_{m+1}H$ et $T_mK$ sont des surfaces d'onde (théorème de Malus) : $(ST_{m+1}) = (SH)$ et $(T_mM) = (KM)$. Dans un milieu d'indice 1, le rayon passant par $T_m$ parcourt donc en plus $HT_m = a\sin\theta_0$ avant le réseau, et celui passant par $T_{m+1}$ parcourt en plus $T_{m+1}K = a\sin\theta$ après le réseau :
+$$\delta = (ST_{m+1}M) - (ST_mM) = T_{m+1}K - HT_m$$
+$$\boxed{\delta = a(\sin\theta - \sin\theta_0)}$$
+Les interférences sont constructives quand les ondes issues de deux fentes consécutives sont en phase, soit $\delta = k\lambda$ avec $k$ entier relatif, d'où la formule fondamentale des réseaux :
 $$\boxed{\sin\theta_k - \sin\theta_0 = k\,\frac{\lambda}{a}}$$
 
 ### Q31
 #### Solution
-Quand le nombre de fentes $N$ augmente, les maxima principaux ($\Delta\varphi = 2k\pi$) deviennent de plus en plus **hauts** (intensité maximale $\propto N^2$) et de plus en plus **étroits** (largeur $\propto 1/N$) ; les maxima secondaires, de plus en plus nombreux ($N-2$ entre deux maxima principaux), gardent une intensité relative très faible. Pour $N$ grand, le réseau ne diffracte plus que dans des directions très précises.
+Quand le nombre de fentes $N$ augmente, les maxima principaux restent aux mêmes positions ($\varphi = 2k\pi$) mais deviennent de plus en plus **étroits** (largeur $\propto 1/N$) et, en valeur absolue, de plus en plus **intenses** ($I_{max} \propto N^2$ ; sur la figure, normalisée, leur hauteur reste égale à 1) ; les maxima secondaires, de plus en plus nombreux ($N-2$ entre deux maxima principaux), gardent une intensité relative très faible. Pour $N$ grand, le réseau ne diffracte plus que dans des directions très précises.
 
 ### Q32
 #### Solution
@@ -286,52 +311,51 @@ $$\boxed{\Delta x = \frac{\lambda D}{a}}$$
 Masse d'une molécule de fullerène C60 ($M(\mathrm{C}_{60}) = 60\,M(\mathrm{C}) = 720$ g/mol) :
 $$m = \frac{720\times10^{-3}}{6{,}02\times10^{23}}$$
 $$\boxed{m \approx 1{,}2\times10^{-24}\ \mathrm{kg}}$$
-Longueur d'onde moyenne de de Broglie : $\lambda_m = h/(m v_m)$, où $v_m$ est la vitesse au pic de la distribution de la figure 11 (document 8). Limite : la figure 11 est une image non OCRisée. Cohérence déductible du texte : le four est à $T \approx 900$–$1000$ K (626,85–726,85 °C), donc $v_m \sim \sqrt{2RT/M} \approx 150$ m/s (avec $R = 8{,}31$ J·mol⁻¹·K⁻¹), d'où :
-$$\lambda_m = \frac{h}{m v_m} \approx \frac{6{,}63\times10^{-34}}{1{,}20\times10^{-24}\times150}$$
-$$\boxed{\lambda_m \approx 3{,}7\times10^{-12}\ \mathrm{m} \approx 4\ \mathrm{pm}}$$
-(la lecture directe de la figure 11 donne du même ordre, quelques pm — limite signalée dans la revue).
+Longueur d'onde moyenne de de Broglie : sur la figure 11 (document 8), la distribution des vitesses est maximale pour $v_m \approx 200$ m/s, d'où
+$$\lambda_m = \frac{h}{m v_m} = \frac{6{,}63\times10^{-34}}{1{,}20\times10^{-24}\times200}$$
+$$\boxed{\lambda_m \approx 2{,}8\times10^{-12}\ \mathrm{m} \approx 2{,}8\ \mathrm{pm}}$$
 
 ### Q34
 #### Solution
 Avec $a = 100$ nm et $D = 1{,}25$ m (document 8) :
-$$\Delta x = \frac{\lambda_m D}{a} = \frac{3{,}7\times10^{-12}\times1{,}25}{1{,}00\times10^{-7}}$$
-$$\boxed{\Delta x \approx 4{,}6\times10^{-5}\ \mathrm{m} \approx 46\ \mu\mathrm{m}}$$
-(avec $\lambda_m \approx 2{,}8$ pm correspondant à $v_m \approx 200$ m/s lu sur la figure 11, on trouve $\approx 35\ \mu$m). Comparaison avec l'expérience : on mesure l'écart entre franges brillantes sur la figure 12 (document 8, image non OCRisée) ; l'ordre de grandeur attendu est quelques dizaines de micromètres. Limite signalée dans la revue.
+$$\Delta x = \frac{\lambda_m D}{a} = \frac{2{,}8\times10^{-12}\times1{,}25}{1{,}00\times10^{-7}}$$
+$$\boxed{\Delta x \approx 3{,}5\times10^{-5}\ \mathrm{m} \approx 35\ \mu\mathrm{m}}$$
+Comparaison avec l'expérience : sur la figure 12, les deux pics latéraux qui encadrent le pic central sont à environ $\pm 30\ \mu$m. L'accord est correct (écart d'environ 15 %), compte tenu de l'incertitude sur $v_m$ : une vitesse de 230 m/s donnerait 30 μm.
 
 ### Q35
 #### Solution
 La largeur à mi-hauteur $\Delta v$ de la distribution de vitesses (figure 11) se traduit sur les longueurs d'onde par $\lambda = h/(mv)$ :
 $$\Delta\lambda \approx \frac{h}{m v_m^2}\,\Delta v = \lambda_m\,\frac{\Delta v}{v_m}$$
-(Lecture de $\Delta v$ sur la figure 11, image non OCRisée — par exemple $\Delta v/v_m$ de l'ordre de quelques dixièmes.) Conséquence d'un élargissement spectral : chaque longueur d'onde $\lambda$ produit son propre système de franges, d'interfrange $\lambda D/a$ ; la figure 14 réellement observée est la **superposition incohérente** de tous ces systèmes. Au centre ($x = 0$) toutes les franges sont en phase, mais quand $|x|$ augmente, les franges de longueurs d'onde différentes se décalent les unes par rapport aux autres : le contraste diminue et les maxima s'élargissent.
+Sur la figure 11, la courbe est à mi-hauteur pour $v_1 \approx 140$ m/s et $v_2 \approx 270$ m/s, soit $\Delta v \approx 130$ m/s :
+$$\boxed{\Delta\lambda \approx 2{,}8\times\frac{130}{200} \approx 2\ \mathrm{pm}}$$
+(le calcul direct $\frac{h}{mv_1} - \frac{h}{mv_2} \approx 4{,}0 - 2{,}1$ pm donne la même valeur). Conséquence d'un élargissement spectral : chaque longueur d'onde $\lambda$ produit son propre système de franges, d'interfrange $\lambda D/a$ ; la figure 14 réellement observée est la **superposition incohérente** de tous ces systèmes. Au centre ($x = 0$) toutes les franges sont en phase, mais quand $|x|$ augmente, les franges de longueurs d'onde différentes se décalent les unes par rapport aux autres : le contraste diminue et les maxima s'élargissent.
 
 ### Q36
 #### Solution
-Au point M, l'ordre d'interférences vaut $p(M) = \delta(M)/\lambda$. La figure garde un bon contraste tant que la dispersion du déphasage due à la dispersion spectrale reste inférieure à environ $2\pi$ :
-$$\Delta\varphi \approx 2\pi\,\delta\,\frac{\Delta\lambda}{\lambda_m^2} \lesssim 2\pi$$
-soit la condition
-$$\delta(M) \le \lambda_C \quad\text{avec}\quad \lambda_C = \frac{\lambda_m^2}{\Delta\lambda}$$
-$$\boxed{\lambda_C = \frac{\lambda_m^2}{\Delta\lambda}}$$
-Cette grandeur s'appelle la **longueur de cohérence** (longueur de cohérence temporelle) de l'onde de matière associée à la source.
+Au point M, l'ordre d'interférences vaut $p(M) = \delta(M)/\lambda$ : il dépend de la longueur d'onde. Critère semi-quantitatif : les franges restent contrastées tant que la variation de l'ordre entre le centre du spectre ($\lambda_m$) et son bord ($\lambda_m \pm \Delta\lambda/2$) reste inférieure à $1/2$ ; au-delà, les franges brillantes d'une composante tombent sur les franges sombres d'une autre. Comme $\left|\frac{dp}{d\lambda}\right| = \frac{\delta}{\lambda^2}$ :
+$$|\Delta p| = \frac{\delta(M)}{\lambda_m^2}\,\frac{\Delta\lambda}{2} \le \frac{1}{2}$$
+soit $\delta(M) \le l_C$ avec
+$$\boxed{l_C = \frac{\lambda_m^2}{\Delta\lambda}}$$
+Cette grandeur s'appelle la **longueur de cohérence** (temporelle) de la source. Numériquement, $l_C \approx 2{,}8^2/2 \approx 4$ pm.
 
 ### Q37
 #### Solution
-En incidence normale, la différence de marche au point d'abscisse $x$ vaut $\delta \simeq a\sin\theta \simeq a\,x/D$. La condition $\delta \le \lambda_C$ donne :
-$$\frac{a\,x}{D} \le \frac{\lambda_m^2}{\Delta\lambda}$$
-$$\boxed{x \le \frac{D\,\lambda_m^2}{a\,\Delta\lambda} = \frac{D\,\lambda_C}{a}}$$
-Application numérique (avec $\Delta\lambda/\lambda_m \approx \Delta v/v_m \approx 0{,}3$ et $\lambda_m \approx 3{,}7$ pm, lectures indicatives de la figure 11) : $\lambda_C \approx 12$ pm, d'où
-$$x \le \frac{1{,}25\times1{,}2\times10^{-11}}{1{,}0\times10^{-7}} \approx 1{,}5\times10^{-4}\ \mathrm{m}$$
-Le contraste ne reste bon que dans une zone centrale d'environ $\pm 0{,}15$ mm autour de l'axe. Comparaison avec la figure 12 (document 8, image non OCRisée) : les franges bien contrastées n'apparaissent effectivement que dans une région centrale de l'écran. Limites signalées dans la revue.
+En incidence normale, la différence de marche entre deux fentes consécutives vaut, au point d'abscisse $x \ll D$, $\delta \simeq a\sin\theta \simeq a\,x/D$ (Q30, Q32). La condition $|\delta| \le l_C$ donne :
+$$\boxed{|x| \le \frac{D\,l_C}{a} = \frac{D\,\lambda_m^2}{a\,\Delta\lambda}}$$
+Application numérique, avec $\lambda_m \approx 2{,}8$ pm et $\Delta\lambda \approx 2$ pm ($l_C \approx 4$ pm) :
+$$|x| \le \frac{1{,}25\times4\times10^{-12}}{1{,}0\times10^{-7}} \approx 5\times10^{-5}\ \mathrm{m} = 50\ \mu\mathrm{m}$$
+Autrement dit $|p| \le \lambda_m/\Delta\lambda \approx 1{,}4$ : seuls l'ordre 0 et les ordres $\pm 1$ (à $\pm 35\ \mu$m) restent contrastés, les ordres $\pm 2$ (à $\pm 70\ \mu$m) sont brouillés. C'est bien ce que montre la figure 12 : un pic central, deux pics latéraux vers $\pm 30\ \mu$m, puis une décroissance sans autre pic au-delà d'environ $\pm 50\ \mu$m.
 
 ### Q38
 #### Solution
-La température du faisceau fixe la dispersion des vitesses, donc des longueurs d'onde de de Broglie : plus $T$ est élevée, plus $\Delta v$ — et $\Delta\lambda$ — est grand, et plus la longueur de cohérence $\lambda_C = \lambda_m^2/\Delta\lambda$ est **courte**. Si la différence de marche entre les deux chemins (ordre $p(M) = \delta/\lambda$) dépasse $\lambda_C$, les franges produites par les différentes composantes spectrales ne coïncident plus : le contraste est détruit. À température trop élevée, la cohérence entre les deux ondes de matière issues des fentes disparaît (les collisions avec le gaz résiduel ou le rayonnement thermique peuvent en outre jouer le rôle d'une « mesure » du chemin suivi, c'est-à-dire d'une décohérence), et il ne subsiste plus de figure d'interférences.
+Plus la température du four est élevée, plus les molécules sont rapides (agitation thermique : vitesses en $\sqrt{T}$) : la distribution de la figure 11 se décale vers les grandes vitesses et s'élargit, sa largeur relative $\Delta v/v_m$ restant du même ordre. La longueur d'onde moyenne $\lambda_m = h/(mv_m)$ diminue, et avec elle la longueur de cohérence $l_C = \lambda_m^2/\Delta\lambda \simeq \lambda_m\,v_m/\Delta v$, de plus en plus **courte**. Les pics se resserrent ($\Delta x = \lambda_m D/a$) et la zone de bon contraste $|x| \le D\,l_C/a$ se réduit : à température trop élevée, les franges ne sont plus séparées par le détecteur et la figure d'interférences disparaît. De plus, une molécule chaude interagit davantage avec son environnement (émission de rayonnement thermique, collisions avec le gaz résiduel) : ces interactions renseignent sur le chemin suivi et détruisent la cohérence entre les ondes issues des différentes fentes (décohérence).
 
 ## Bilan
 
-- **Corde vibrante** : PFD sur un tronçon + petits angles (H4) → équation de d'Alembert, $c = \sqrt{T_0/\mu}$ (unité m/s) ; ondes stationnaires, $\omega_n = n\pi c/L$, $f_1 = \frac{1}{2L}\sqrt{T_0/\mu}$ (Q1–Q7) ; spectre = superposition de modes (Q8–Q9) ; tension des cordes $T_0 = \pi\rho L^2 d^2 f_1^2 \approx 5$–$11$ N par corde, soit $\approx 5{,}8$ kgf au total (Q10).
-- **Puits quantique infini** : Schrödinger stationnaire à $V=0$, $\psi(0)=\psi(L)=0$ et normalisation, $\psi_n(x) = \sqrt{2/L}\sin(n\pi x/L)$, $E_n = n^2\pi^2\hbar^2/(2mL^2)$ (Q11–Q15) ; pour un électron, $E_1 \approx 0{,}41\ \mathrm{eV\cdot nm^2}/L^2$ ; puits réel fini + masse effective (Q16).
-- **Atomes de néon froids** : $m^* = M/N_A \approx 3{,}3\times10^{-26}$ kg, $v_f = \sqrt{2g\ell} \approx 1{,}2$ m/s, $\lambda = h/(m^*v_f) \approx 16$ nm ; tache de diffraction $2\lambda D/b \approx 1{,}8$ mm $\gg 20\ \mu$m (résolution MPC) ; interfrange $i_{th} = \lambda D/a \approx 0{,}31$ mm, corrigée de la chute libre $i_{th}' \approx 0{,}26$ mm (Q17–Q21).
-- **Davisson et Germer** : $v_0 = \sqrt{2eU/m_e} \approx 4{,}4\times10^6$ m/s (non relativiste), $\lambda \approx 0{,}17$ nm, réseau superficiel $a\sin\varphi = k\lambda$, $a \approx 0{,}22$ nm (Q27–Q29).
-- **Réseaux et fullerène** : $d = a(\sin\theta - \sin\theta_0)$, $\sin\theta_k - \sin\theta_0 = k\lambda/a$ ; en incidence normale $\Delta x = \lambda D/a$ (Q30–Q32) ; C60 : $m \approx 1{,}2\times10^{-24}$ kg, $\lambda_m$ de quelques pm, $\Delta x \approx 40$ μm (Q33–Q34).
-- **Cohérence** : un élargissement spectral $\Delta\lambda$ brouille les franges ; le contraste reste bon si $\delta \le \lambda_C = \lambda_m^2/\Delta\lambda$ (longueur de cohérence), soit $x \le D\lambda_C/a$ (Q35–Q38).
-- **Limites** : page 7/11 absente du texte source (Q22–Q26 non traitées) ; figures non OCRisées (2, 3, 7, 8, 10–15) → méthodes données, réponses déductibles du texte, lectures de figures signalées dans la revue.
+- **Corde vibrante** : PFD sur un tronçon + petits angles (H4) → équation de d'Alembert, $c = \sqrt{T_0/\mu}$ (unité m/s) ; ondes stationnaires, $\omega_n = n\pi c/L$, $f_1 = \frac{1}{2L}\sqrt{T_0/\mu}$ (Q1–Q7) ; spectre : harmoniques de $f_1 \approx 247$ Hz, donc corde 5, modes impairs dominants $n = 3$, $1$ et $7$ (Q8–Q9) ; tension des cordes $T_0 = \pi\rho L^2 d^2 f_1^2 \approx 5$–$11$ N par corde, soit $\approx 5{,}8$ kgf au total (Q10).
+- **Puits quantique infini** : Schrödinger stationnaire à $V=0$, $\varphi(0)=\varphi(L)=0$ et normalisation, $\varphi_n(x) = \sqrt{2/L}\sin(n\pi x/L)$, $E_n = n^2\pi^2\hbar^2/(2mL^2)$ (Q11–Q15) ; pour un électron et $L \approx 1{,}9$ nm, $E_1 \approx 0{,}11$ eV contre 68 meV sur la figure 3(b) : le puits réel est de profondeur finie (Q16).
+- **Atomes de néon froids** : $m^* = M/N_A \approx 3{,}3\times10^{-26}$ kg, $v_f = \sqrt{2g\ell} \approx 1{,}2$ m/s, $\lambda = h/(m^*v_f) \approx 16$ nm ; tache de diffraction $2\lambda D/b \approx 1{,}8$ mm $\gg 20\ \mu$m (résolution MPC) ; interfrange $i_{th} = \lambda D/a \approx 0{,}31$ mm, ramené à $i_{th}' \approx 0{,}24$ mm par la correction de chute libre ($\alpha = D/\ell \approx 1{,}5$), en accord avec $i_{exp} \approx 0{,}2$ à $0{,}25$ mm (Q17–Q21).
+- **Davisson et Germer** : plan chargé $\vec{E} = \pm\frac{\sigma}{2\varepsilon_0}\vec{u}_z$ (symétries + Gauss), deux plans opposés $\vec{E} = -\frac{\sigma}{\varepsilon_0}\vec{u}_z$ entre les armatures, $\mathcal{E}_p = qV + K$ (Q22–Q26) ; $v_0 = \sqrt{2eU/m_e} \approx 4{,}4\times10^6$ m/s (non relativiste), $\lambda \approx 0{,}17$ nm, réseau superficiel $a\sin\theta = k\lambda$ avec $\theta_{max} = 50°$, $a \approx 0{,}22$ nm (Q27–Q29).
+- **Réseaux et fullerène** : $\delta = a(\sin\theta - \sin\theta_0)$, $\sin\theta_k - \sin\theta_0 = k\lambda/a$ ; en incidence normale $\Delta x = \lambda D/a$ (Q30–Q32) ; C60 : $m \approx 1{,}2\times10^{-24}$ kg, $\lambda_m \approx 2{,}8$ pm ($v_m \approx 200$ m/s), $\Delta x \approx 35$ μm pour environ 30 μm mesurés (Q33–Q34).
+- **Cohérence** : un élargissement spectral $\Delta\lambda \approx 2$ pm brouille les franges ; le contraste reste bon si $\delta \le l_C = \lambda_m^2/\Delta\lambda \approx 4$ pm (longueur de cohérence), soit $|x| \le D\,l_C/a \approx 50$ μm : seuls les ordres 0 et $\pm 1$ sont visibles (Q35–Q38).
+- **Lectures de figures** : les valeurs tirées des figures 2, 3(a), 7, 11 et 12 sont lues à l'œil ; seul leur ordre de grandeur est significatif.
