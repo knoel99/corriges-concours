@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Il s’agit de la quatrième épreuve d’admissibilité de la voie Orient, commune au concours interne et au troisième concours : trois heures, coefficient 2, note éliminatoire en dessous de 10/20. Le ministre doit **annoncer** un sommet en environ 200 mots, **répondre** à des journalistes en environ 300 mots, puis **obtenir une suite concrète** d’un homologue étranger en environ 300 mots. Une même personne parle au nom de la France, mais elle n’accomplit pas trois fois le même acte.
+Il s’agit de la quatrième épreuve d’admissibilité de la voie Orient, commune au concours interne et au troisième concours : trois heures, coefficient 2, note éliminatoire en dessous de 10/20. Le ministre doit **annoncer** un sommet en environ 200 mots, **répondre** à des journalistes en environ 300 mots, puis **s’adresser** en environ 300 mots à un homologue dont le pays hésite à adopter une diplomatie féministe ou à l’annoncer publiquement. Une même personne parle au nom de la France, mais elle n’accomplit pas trois fois le même acte.
 
-La difficulté tient moins au vocabulaire spécialisé qu’au choix des faits. Un journaliste doit pouvoir reprendre une phrase sans la déformer. En bilatéral, au contraire, une bonne question adressée au partenaire peut être plus utile qu’une affirmation supplémentaire. Le plan et le pays retenus ici constituent une proposition, non un corrigé unique.
+La difficulté tient moins au vocabulaire spécialisé qu’au choix des faits. Un journaliste doit pouvoir reprendre une phrase sans la déformer. En bilatéral, au contraire, une bonne question adressée au partenaire peut être plus utile qu’une affirmation supplémentaire. Le plan et le pays retenus ici constituent une proposition, non un corrigé unique. On suppose que l’Inde hésite à rendre cet engagement public. Obtenir une suite concrète à l’entretien est l’objectif choisi pour ce cas.
 
 **Gestion des trois heures.** Consacrer 35 minutes à la lecture, en commençant par la commande et les documents courts des pages 37 à 41 ; prendre 10 minutes pour répartir les faits entre les trois textes. Réserver ensuite 30 minutes au communiqué, 40 minutes aux réponses publiques, 45 minutes au bilatéral et 20 minutes à la vérification des chiffres, de l’anglais et des longueurs.
 
@@ -21,7 +23,7 @@ La difficulté tient moins au vocabulaire spécialisé qu’au choix des faits. 
 | 3. *Political Declaration on Feminist Approaches to Foreign Policy*, 20 septembre 2023, p. 39 | Le groupe reconnaît des stades de mise en œuvre différents et s’engage à associer la société civile féministe aux décisions. C’est un fondement pour inviter sans imposer. | C’est une déclaration politique de gouvernements réunis en marge de l’Assemblée générale, non une résolution adoptée par l’ensemble de l’ONU. |
 | 4. MEAE, « 8 mars 2024, Journée internationale des droits des femmes – Nouvelles actions pour 2024-2025 », p. 40-41 | À côté des initiatives internationales, le document décrit le travail consulaire auprès des victimes et les actions internes du ministère, dont la formation. | Un service consulaire peut accompagner une personne et la mettre en relation avec une structure d’hébergement ; il ne décide pas de l’issue d’une procédure judiciaire. |
 
-**Rappel de cours.** Intégrer l’égalité à la politique étrangère, ou *mainstreaming*, signifie l’examiner au moment de choisir les partenaires, de répartir les crédits et d’évaluer les effets d’une décision. L’approche *intersectionnelle* demande de repérer des obstacles qui se conjuguent : une consultation ouverte à toutes et tous peut, par exemple, rester inaccessible aux personnes en situation de handicap. Il est possible d’expliquer ces notions en anglais sans employer les termes techniques.
+**Rappel de cours.** Intégrer l’égalité à la politique étrangère, ou *mainstreaming*, signifie l’examiner au moment de choisir les partenaires, de répartir les crédits et d’évaluer les effets d’une décision. L’approche *intersectionnelle* demande de repérer des obstacles qui se conjuguent. Imaginons que seuls les hommes soient consultés sur l’emplacement d’une clinique. Inviter aussi les femmes lèverait un premier obstacle, mais celles qui se déplacent en fauteuil resteraient exclues si la salle n’était accessible que par un escalier. Il est possible d’expliquer ces notions en anglais sans employer les termes techniques.
 
 ## Problématique
 
@@ -85,10 +87,10 @@ France welcomes contributions from partners whether or not they describe their d
 
 - **Must other countries follow a French model?** No. Rights are universal; there is more than one way to uphold them. The 2023 declaration recognises that governments may be at different stages. In Paris, we also want feminist organisations to be able to tell us where government policy falls short.
 
-- **Are you announcing new funding?** I have no new figure to announce today. I have undertaken to keep France’s Support Fund for Feminist Organisations in place. Ask us whether the money reaches the groups it is intended for, and ask those groups what they have been able to do with it.
+- **Are you announcing new funding?** I have no new funding to announce today. I have undertaken to keep France’s Support Fund for Feminist Organisations in place. Ask us whether the money reaches the groups it is intended for, and ask those groups what they have been able to do with it.
 
 > [!METHODE]
-> Dans la dernière réponse, le ministre répond d’abord à la demande de chiffre, rappelle ensuite son engagement réel et propose enfin un critère vérifiable auprès des bénéficiaires. Commencer par vanter le fonds sans répondre à la question sur l’argent nouveau donnerait l’impression d’une esquive.
+> Dans la dernière réponse, *today* limite la portée du propos à l’annonce du jour. Le ministre rappelle ensuite son engagement réel et propose enfin un critère vérifiable auprès des bénéficiaires. Commencer par vanter le fonds sans répondre à la question sur l’argent nouveau donnerait l’impression d’une esquive.
 
 **Complément pour une relance sur le numérique.** Le document 2 permettrait aussi de présenter le Laboratoire pour les droits des femmes en ligne comme un espace d’échange et de développement de projets contre les violences en ligne. En revanche, le ministre y évoque un *projet* de résolution avec les Pays-Bas : ce discours ne suffit pas pour annoncer à la presse qu’une résolution a été adoptée.
 
