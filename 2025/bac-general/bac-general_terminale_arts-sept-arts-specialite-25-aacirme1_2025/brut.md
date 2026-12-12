@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 **Problématique** : Comment le travail de l’équilibre chez Les Colporteurs fait-il du fil une image des parcours de vie ?
 
 **Présentation du sujet**
@@ -24,7 +26,7 @@ Dans *Le Funambule* (document 4), Jean Genet prête au fil la capacité de vivre
 
 Dans l’entretien recueilli par Muriel Pernin en 2008 (document 2), Rigot rappelle que le fil s’exerce le plus souvent en solo dans des spectacles qui réunissent plusieurs disciplines. Dans *Le Fil sous la neige*, les sept artistes doivent accorder des pratiques différentes. Une onde de mouvement peut déséquilibrer un partenaire. Il faut anticiper les réactions, convenir de gestes communs et rester attentif aux autres pour assurer leur sécurité. Cette vigilance entre dans la forme du spectacle. Sur la photographie, à gauche, deux artistes se donnent la main, tandis que d’autres occupent le fil simultanément sur plusieurs plans. Le regard passe donc d’un corps qui cherche son appui aux relations entre les corps.
 
-Camille Sauvage condense cette idée dans l’affiche de *Sur la route…* (2009, document 5). Un fil oblique traverse le gros plan sur les pieds nus. Une main s’élève sous l’un d’eux, tout près du talon. Le cadrage donne autant d’importance à cette main qu’au pied posé sur le fil. Il rend visible la possibilité d’une aide dans un geste que le public pourrait spontanément attribuer au seul talent de l’équilibriste. Le film *Man on Wire* de James Marsh (2008), consacré à la traversée de Philippe Petit entre les tours du World Trade Center à New York en 1974, montre lui aussi combien la préparation d’un équilibre qui paraît solitaire engage des complices. Les Colporteurs placent les relations entre partenaires au cœur même de ce que le public regarde.
+Camille Sauvage condense cette idée dans l’affiche de *Sur la route…* (2009, document 5). Un fil oblique traverse le gros plan sur les pieds nus. Une main s’élève sous l’un d’eux, tout près du talon. Le cadrage donne autant d’importance à cette main qu’au pied posé sur le fil. Il rend visible la possibilité d’une aide dans un geste que le public pourrait spontanément attribuer au seul talent de l’équilibriste. Dans ce duo avec la funambule Sanja Kosonen, Antoine Rigot cherche comment faire danser son corps blessé après son accident. Inventer un équilibre à deux lui permet de poursuivre sa vie d’artiste. Le film *Man on Wire* de James Marsh (2008), consacré à la traversée de Philippe Petit entre les tours du World Trade Center à New York en 1974, montre lui aussi combien la préparation d’un équilibre qui paraît solitaire engage des complices. Les Colporteurs placent les relations entre partenaires au cœur même de ce que le public regarde.
 
 * * *
 
@@ -39,6 +41,8 @@ La douleur, la liberté, la chute ou la tendresse fournissent à leur tour des s
 * * *
 
 Je propose un duo de jonglage intitulé *On reprend*, d’environ quatre minutes. Deux artistes de cirque arrivent sur une nouvelle aire de jeu avec une valise légère et deux balles souples. Chaque fois qu’ils l’ouvrent, ils remettent leur numéro au travail. Je veux que le public voie comment la répétition, l’entraide et l’adresse aux spectateurs prennent place dans un même geste de jonglage.
+
+Pour composer le relais, je transpose au jonglage la démarche que Rigot décrit dans l’entretien (document 2). Je demande aux deux artistes d’improviser à partir des mots *doute* et *appui*. Je retiens le geste arrêté avant le lancer et la paume offerte. En répétition, je fais varier le délai entre les deux gestes. Si la main s’ouvre tout de suite, le public peut croire à une passe ordinaire. Quelques respirations lui laissent le temps de percevoir l’hésitation du jongleur avant que son partenaire lui propose son aide.
 
 Le plateau est frontal. La valise est déposée au fond à jardin, en dehors des trajets de jeu. La diagonale de ce point vers l’avant-scène figure le chemin qui mène du travail à la représentation. Le costume est une tenue de travail ordinaire, avec des manches retroussées à l’arrivée au centre. Le son vient des semelles, du fermoir et de deux coups brefs donnés du doigt sur le couvercle. Ce rythme se retrouve dans le geste de jonglage. Une lumière latérale éclaire d’abord la zone de la valise. Une lumière de face élargit ensuite l’espace visible quand le jeu arrive devant le public.
 
