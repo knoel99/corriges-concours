@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve de Chimie du concours Mines-Ponts (concours Mines-Télécom, cycle international Centrale-Supélec), filière MP, session 2023 : **durée 1 h 30**, calculatrice et tout dispositif électronique interdits, énoncé de 5 pages avec 6 annexes (approximations de calcul, constantes d'acidité, numéros atomiques, longueurs de liaisons, potentiels standard, cercle chromatique). Un seul problème, « Étude du complexe de chrome CrO5 », en **trois parties indépendantes et 22 questions** :
@@ -14,13 +16,11 @@
 
 **Notions du programme mobilisées** : nombres d'oxydation et règles usuelles ; structures de Lewis ; oxydoréduction (E°, ΔrG° = −nFE°, log K = nE°/0,059 V à 298 K) ; acido-basicité (pKa, diagramme de prédominance) ; équilibres en solution aqueuse diluée (activités, K°) ; spectrophotométrie (Beer-Lambert) ; cinétique formelle (loi de vitesse d'ordre 1, t1/2 = ln2/k) ; loi de Van't Hoff.
 
-**Difficulté et gestion du temps** : 1 h 30 pour 22 questions, soit environ 4 minutes par question. Questions rapides à ne pas manquer : Q1–Q3, Q6, Q9, Q11, Q19, Q22. Tous les calculs numériques sont conçus pour être faits sans calculatrice (annexe 1 : log(0,02) = −1,7 et ln 2 = 0,7 ; 2,303 RT/F ≈ 0,059 V à 298 K). Ne pas bloquer sur les questions appuyées sur les figures : la méthode suffit.
-
-**Limite de la source** : les figures (structures de CrO5 et de l'adduit pyridine, cercle chromatique, graphique log–log) sont des images dans l'extraction texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte, la limite étant signalée dans la revue.
+**Difficulté et gestion du temps** : 1 h 30 pour 22 questions, soit environ 4 minutes par question. Questions rapides à ne pas manquer : Q1–Q3, Q6, Q9, Q11, Q19, Q22. Tous les calculs numériques sont conçus pour être faits sans calculatrice (annexe 1 : log(0,02) = −1,7 et ln 2 = 0,7 ; 2,303 RT/F ≈ 0,059 V à 298 K). Lire avec soin les données portées par les figures 2 et 3 et par le cercle chromatique (distances, équations des droites, [H3O+] de chaque série).
 
 ## Partie I — Études structurales
 
-Cette partie enchaîne des questions de cours sur les nombres d'oxydation et les structures de Lewis (Q1–Q3, Q6, Q10), une application de la thermochimie redox à la dismutation de H2O2 (Q4–Q5), puis la structure de CrO5 (Q7–Q9). **Rappels de cours** : dans une liaison, le doublet liant est attribué à l'atome le plus électronégatif (échelle de Pauling) ; le nombre d'oxydation vaut (électrons de valence de l'atome isolé) − (électrons attribués dans la structure de Lewis) ; règles usuelles : H à +I (hors hydrures métalliques), O à −II (sauf peroxides, où O vaut −I, et OF2) ; une liaison est d'autant plus courte que son ordre de liaison est élevé ; la couleur perçue d'une solution est la complémentaire de la couleur absorbée ; pour une réaction redox, ΔrG° = −nFE°cell = −RT ln K, d'où log K = nE°cell/0,059 V à 298 K.
+Cette partie enchaîne des questions de cours sur les nombres d'oxydation et les structures de Lewis (Q1–Q3, Q6, Q10), une application de la thermochimie redox à la dismutation de H2O2 (Q4–Q5), puis la structure de CrO5 (Q7–Q9). **Rappels de cours** : dans une liaison, le doublet liant est attribué à l'atome le plus électronégatif (échelle de Pauling) ; le nombre d'oxydation vaut (électrons de valence de l'atome isolé) − (électrons attribués dans la structure de Lewis) ; règles usuelles : H à +I (hors hydrures métalliques), O à −II (sauf peroxydes, où O vaut −I, et OF2) ; une liaison est d'autant plus courte que son ordre de liaison est élevé ; la couleur perçue d'une solution est la complémentaire de la couleur absorbée ; pour une réaction redox, ΔrG° = −nFE°cell = −RT ln K, d'où log K = nE°cell/0,059 V à 298 K.
 
 ### Q1
 > [!INDICATION]
@@ -43,7 +43,7 @@ $$
 (2×(+I) + (−II) = 0 : la somme des NO est bien nulle.)
 
 > [!METHODE]
-> Règles usuelles à retenir pour toute l'épreuve : H = +I et O = −II dans la plupart des composés ; O = −I dans les peroxides (H2O2 et groupes O2^{2−}) — c'est le cas particulier exploité en Q2 et Q7.
+> Règles usuelles à retenir pour toute l'épreuve : H = +I et O = −II dans la plupart des composés ; O = −I dans les peroxydes (H2O2 et groupes O2²⁻) — c'est le cas particulier exploité en Q2 et Q7.
 
 ### Q2
 > [!INDICATION]
@@ -59,9 +59,9 @@ $$
 Formule de Lewis de H2O2 :
 
 ```text
-        ••      ••
+       ••  ••
    H — O — O — H
-        ••      ••
+       ••  ••
 ```
 
 Chaque O « possède » 4 (deux doublets non liants) + 1 (moitié de la liaison O–O) + 2 (liaison O–H entièrement attribuée à O) = 7 électrons, contre 6 électrons de valence :
@@ -112,7 +112,7 @@ K >> 1 : la dismutation est quasi totale à l'équilibre — H2O2 est **thermody
 > La lumière et la température agissent-elles sur K (thermodynamique) ou sur la vitesse (cinétique) ? Penser à la rupture homolytique de la liaison O–O sous l'effet de la lumière, et à la loi d'Arrhenius pour la température.
 
 #### Solution
-La lumière et la température agissent sur la **cinétique** de la dismutation, pas sur K. La lumière (UV) peut rompre homolytiquement la liaison O–O et amorcer la décomposition par des radicaux HO• ; une température plus élevée accélère la réaction (loi d'Arrhenius). D'où les conseils de conservation : **flacon opaque** (contre la lumière) et **basse température** (pour ralentir la dismutation).
+La lumière et la température agissent sur la **cinétique** de la dismutation (très favorable, mais lente : Q4). La lumière (UV) peut rompre homolytiquement la liaison O–O et amorcer la décomposition par des radicaux HO• ; une température plus élevée accélère la réaction (loi d'Arrhenius). La constante d'équilibre dépend aussi de la température, mais elle reste si grande que la dismutation demeure quasi totale. D'où les conseils de conservation : **flacon opaque** (contre la lumière) et **basse température** (pour ralentir la dismutation).
 
 ### Q6
 > [!INDICATION]
@@ -129,11 +129,11 @@ $$
 \boxed{\mathrm{NO_{max}(Cr) = +VI}}
 $$
 
-(exemples : CrO3, CrO4^{2−}, H2CrO4).
+(exemples : CrO3, CrO4²⁻, H2CrO4).
 
 ### Q7
 > [!INDICATION]
-> Sur la figure 1 (pyramide à base carrée) : un O apical oxo et deux groupes peroxo O–O. Appliquer la neutralité de la molécule avec NO(O oxo) = −II et NO(O peroxo) = −I (règle des peroxides, Q2).
+> Sur la figure 1 (pyramide à base carrée) : un O apical oxo et deux groupes peroxo O–O. Appliquer la neutralité de la molécule avec NO(O oxo) = −II et NO(O peroxo) = −I (règle des peroxydes, Q2).
 
 #### Solution
 $$
@@ -151,23 +151,31 @@ Le chrome est au degré +VI dans CrO5, comme dans l'acide chromique de départ :
 > Comparer l(O–O) de la figure 2 aux longueurs de l'annexe 4 (O2 : 121 pm ; H2O2 : 147 pm) pour reconnaître des groupes peroxo. Comparer l(Cr=O) et l(Cr–O) : une liaison double est plus courte qu'une liaison simple entre les mêmes atomes.
 
 > [!INDICATION]
-> L'attente sur l'écart l(Cr–O) − l(Cr=O) vient du modèle des rayons covalents : l(simple) ≈ r(Cr) + r(O simple) et l(double) ≈ r(Cr) + r(O double), avec r(O double) < r(O simple).
+> L'attente sur l'écart l(Cr–O) − l(Cr=O) vient du modèle des rayons covalents : l(simple) ≈ r(Cr) + r(O simple) et l(double) ≈ r(Cr) + r(O double), avec r(O double) < r(O simple). Les rayons covalents de O se lisent dans l'annexe 4 : moitié de la distance O–O dans H2O2 (liaison simple) et dans O2 (liaison double).
 
 #### Solution
 Distances lues sur la figure 2 : l(O–O) = 144 pm, l(Cr=O) = 164 pm, l(Cr–O) = 180 pm.
 
 - l(O–O) = 144 pm est très proche de la liaison simple O–O de H2O2 (147 pm) et nettement supérieure à la double liaison de O2 (121 pm) : les quatre oxygènes équatoriaux forment **deux groupes peroxo** (liaison O–O simple, O au NO −I) ;
-- l(Cr=O) = 164 pm < l(Cr–O) = 180 pm : la liaison double Cr=O est plus courte que les liaisons simples Cr–O(peroxo). L'écart Δl = 180 − 164 = 16 pm était **attendu** : par le modèle des rayons covalents, une liaison double est plus courte qu'une liaison simple entre les mêmes atomes (le rayon covalent de O diminue quand l'ordre de liaison augmente) ; un écart de l'ordre de la dizaine de pm est donc cohérent.
+- l(Cr=O) = 164 pm < l(Cr–O) = 180 pm : la liaison double Cr=O est plus courte que les liaisons simples Cr–O(peroxo). L'écart Δl = 180 − 164 = 16 pm était **attendu**, comme le montre le modèle des rayons covalents.
+
+Une longueur de liaison est voisine de la somme des rayons covalents des deux atomes liés. L'annexe 4 donne le rayon covalent de l'oxygène, moitié de la distance O–O : 147/2 = 73,5 pm en liaison simple (H2O2) et 121/2 = 60,5 pm en liaison double (O2). Du seul fait de l'oxygène, on attend donc :
+
+$$
+l_{\mathrm{Cr-O}} - l_{\mathrm{Cr=O}} \approx 73{,}5 - 60{,}5 = 13\ \mathrm{pm}
+$$
+
+L'écart mesuré (16 pm) est bien de cet ordre de grandeur. Le petit surplus peut venir du chrome, dont le rayon covalent diminue aussi en liaison double.
 
 > [!PIEGE]
-> L'attribution des trois distances de la figure 2 (144, 164, 180 pm) suit la cohérence chimique : O–O peroxo ≈ 144 pm (cf. 147 pm dans H2O2), Cr=O ≈ 164 pm, Cr–O simple ≈ 180 pm.
+> Bien lire les flèches de la figure 2, dont l'attribution est cohérente avec la chimie : O–O peroxo ≈ 144 pm (cf. 147 pm dans H2O2), Cr=O ≈ 164 pm, Cr–O simple ≈ 180 pm.
 
 ### Q9
 > [!INDICATION]
 > Placer 580 nm sur le cercle chromatique (annexe 6) pour nommer la couleur absorbée, puis prendre la couleur complémentaire pour la couleur perçue.
 
 #### Solution
-580 nm tombe dans la bande **jaune** du cercle chromatique (575 nm = jaune, 610 nm = orange) : la solution absorbe le jaune-orange. La couleur perçue est la complémentaire du jaune absorbé :
+580 nm se situe dans le **jaune** du cercle chromatique (jaune repéré à 575 nm, orange à 610 nm). La couleur perçue est la complémentaire, diamétralement opposée sur le cercle : l'indigo (440 nm) fait face au jaune et le bleu (475 nm) à l'orange, soit un bleu tirant sur l'indigo :
 
 $$
 \boxed{\text{la solution de } \mathrm{CrO_5} \text{ est bleue}}
@@ -180,19 +188,19 @@ $$
 > Chrome au NO +VI, lié à quatre O au total : répartir deux doubles liaisons Cr=O et deux liaisons simples Cr–OH (les H portant les deux autres liaisons de O).
 
 #### Solution
-Formule de Lewis de H2CrO4 (chrome central entouré de 12 électrons) :
+Formule de Lewis de H2CrO4 (deux liaisons Cr=O et deux liaisons Cr–OH ; chaque O porte deux doublets non liants, le chrome n'en porte aucun) :
 
 ```text
           O
           ‖
-  HO — Cr — OH
+     HO — Cr — OH
           ‖
           O
 ```
 
 #### Compléments de cours — Partie I (NO, Lewis, redox, couleur)
 
-**Nombres d'oxydation.** Dans une liaison entre atomes différents, le doublet est attribué à l'atome le plus électronégatif ; entre atomes identiques, il est partagé. NO = électrons de valence − électrons attribués. Règles usuelles : H = +I (sauf hydrures), O = −II (sauf peroxides −I et OF2 +II), somme des NO = charge de l'édifice. C'est ce qui fait qu'un peroxyde (O–O simple) a O à −I, différent de O2 (O=O, NO 0) et de l'eau (O −II).
+**Nombres d'oxydation.** Dans une liaison entre atomes différents, le doublet est attribué à l'atome le plus électronégatif ; entre atomes identiques, il est partagé. NO = électrons de valence − électrons attribués. Règles usuelles : H = +I (sauf hydrures), O = −II (sauf peroxydes −I et OF2 +II), somme des NO = charge de l'édifice. C'est ce qui fait qu'un peroxyde (O–O simple) a O à −I, différent de O2 (O=O, NO 0) et de l'eau (O −II).
 
 **Longueur de liaison et ordre de liaison.** Plus l'ordre de liaison entre deux atomes est élevé, plus la liaison est courte et forte : l(O=O) = 121 pm < l(O–O) = 147 pm. Pour Cr(VI) : l(Cr=O) ≈ 164 pm < l(Cr–O) ≈ 180 pm. Le modèle des rayons covalents prédit l(simple) ≈ r(A) + r(B) et une longueur double inférieure, le rayon covalent diminuant avec l'ordre de liaison.
 
@@ -212,9 +220,9 @@ Cette partie forme une chaîne cohérente : espèce chromée prédominante à pH
 Diagramme de prédominance (à pH = pKa, les deux formes du couple sont en concentrations égales) :
 
 ```text
-     pKa1 = −0,8          pKa2 = 5,9
+      H2CrO4             HCrO4−           CrO4²⁻
   ───────────────┬─────────────────────┬───────────  pH
-               H2CrO4       HCrO4−        CrO4^2−
+            pKa1 = −0,8           pKa2 = 5,9
 ```
 
 À pH = 1,50, on a pKa1 < 1,50 < pKa2 :
@@ -234,10 +242,10 @@ $$
 Équilibrage (Cr, O, H, charge) :
 
 $$
-\boxed{\mathrm{HCrO_4^- + 2\,H_2O_2 + H_3O^+ \rightarrow CrO_5 + 4\,H_2O}}
+\boxed{\mathrm{HCrO_4^- + 2\,H_2O_2 + H_3O^+ \rightleftharpoons CrO_5 + 4\,H_2O}}
 $$
 
-Ce n'est **pas** une réaction d'oxydoréduction : Cr reste au NO +VI, et les O de H2O2 (−I) restent au NO −I dans les groupes peroxo de CrO5 (substitution de ligands : deux O^{2−} remplacés par deux O2^{2−}). Constante d'équilibre standard :
+Ce n'est **pas** une réaction d'oxydoréduction : Cr reste au NO +VI, et les O de H2O2 (−I) restent au NO −I dans les groupes peroxo de CrO5 (substitution de ligands : deux O²⁻ remplacés par deux O2²⁻). Constante d'équilibre standard :
 
 $$
 K^\circ = \frac{a(\mathrm{CrO_5})\,a(\mathrm{H_2O})^4}{a(\mathrm{HCrO_4^-})\,a(\mathrm{H_2O_2})^2\,a(\mathrm{H_3O^+})}
@@ -254,7 +262,7 @@ $$
 
 ### Q13
 > [!INDICATION]
-> A = log10(I0/I) ; relier absorbance, concentration, épaisseur de cuve et coefficient d'absorption molaire à λ fixée. Préciser les unités de chaque terme et le domaine de validité (dilution, monochromaticité, additivity).
+> A = log10(I0/I) ; relier absorbance, concentration, épaisseur de cuve et coefficient d'absorption molaire à λ fixée. Préciser les unités de chaque terme et le domaine de validité (dilution, monochromaticité, additivité).
 
 #### Solution
 Loi de Beer-Lambert, à longueur d'onde fixée :
@@ -278,7 +286,7 @@ Tableau d'avancement (H3O+ en excès à pH fixé, H2O solvant) :
 | en cours | $C_{Cr} - x$ | $C^0_{\mathrm{H_2O_2}} - 2x$ | ≈ constante | $x$ |
 | à l'équilibre | $C_{Cr} - x_{eq}$ | $C^0_{\mathrm{H_2O_2}} - 2x_{eq}$ | ≈ constante | $x_{eq}$ |
 
-Le chrome est le réactif en défaut : x_max = C_Cr. Quand C⁰(H2O2) augmente, x_eq → C_Cr :
+La concentration initiale en peroxyde d'hydrogène, notée ici C⁰(H2O2), est celle que l'énoncé note $C_{\mathrm{H_2O_2}}$. Le chrome est le réactif en défaut : x_max = C_Cr. À l'équilibre, x_eq/(C_Cr − x_eq) = K°[H3O+][H2O2]² (Q12) : ce rapport croît avec la concentration en peroxyde d'hydrogène. Quand C⁰(H2O2) augmente, x_eq → C_Cr :
 
 $$
 \boxed{\text{le taux de conversion } \frac{x_{eq}}{C_{Cr}} \text{ augmente et tend vers } 1}
@@ -295,13 +303,19 @@ $$
 A = ℓ ε(CrO5) [CrO5] et A = ℓ ε* C_Cr, donc ε* = ε(CrO5)·[CrO5]/C_Cr. Quand C⁰(H2O2) croît, [CrO5]eq → C_Cr :
 
 $$
-\boxed{\varepsilon^* \xrightarrow[C^0_{\mathrm{H_2O_2}} \to \infty]{} \varepsilon^\infty = \varepsilon(\mathrm{CrO_5})}
+\boxed{\varepsilon^* \xrightarrow[C^0_{\mathrm{H_2O_2}} \to \infty]{} \varepsilon_\infty = \varepsilon(\mathrm{CrO_5})}
 $$
 
 Bilan de chrome : C_Cr = [CrO5] + [HCrO4−], d'où ε∞ − ε* = ε∞(1 − [CrO5]/C_Cr) :
 
 $$
-\boxed{\varepsilon^\infty - \varepsilon^* = \frac{\varepsilon^\infty}{C_{Cr}}\,[\mathrm{HCrO_4^-}]_{eq}}
+\varepsilon_\infty - \varepsilon^* = \frac{\varepsilon_\infty}{C_{Cr}}\,[\mathrm{HCrO_4^-}]
+$$
+
+En divisant ε* = ε∞[CrO5]/C_Cr par cette relation, on obtient la relation demandée, où [Cr] désigne [HCrO4−] :
+
+$$
+\boxed{\frac{\varepsilon^*}{\varepsilon_\infty - \varepsilon^*} = \frac{[\mathrm{CrO_5}]}{[\mathrm{HCrO_4^-}]}}
 $$
 
 ### Q16
@@ -312,7 +326,7 @@ $$
 [H2O2] = C⁰(H2O2) − 2 x_eq et x_eq = [CrO5]eq = C_Cr ε*/ε∞, donc :
 
 $$
-\boxed{[\mathrm{H_2O_2}] = C^0_{\mathrm{H_2O_2}} - 2\,C_{Cr}\,\frac{\varepsilon^*}{\varepsilon^\infty}}
+\boxed{[\mathrm{H_2O_2}] = C^0_{\mathrm{H_2O_2}} - 2\,C_{Cr}\,\frac{\varepsilon^*}{\varepsilon_\infty}}
 $$
 
 ### Q17
@@ -324,7 +338,7 @@ $$
 
 #### Solution
 $$
-\frac{\varepsilon^*}{\varepsilon^\infty - \varepsilon^*} = \frac{[\mathrm{CrO_5}]}{[\mathrm{HCrO_4^-}]}
+\frac{\varepsilon^*}{\varepsilon_\infty - \varepsilon^*} = \frac{[\mathrm{CrO_5}]}{[\mathrm{HCrO_4^-}]}
 $$
 
 $$
@@ -332,21 +346,23 @@ $$
 $$
 
 $$
-\boxed{\log\frac{\varepsilon^*}{\varepsilon^\infty - \varepsilon^*} = 2\log[\mathrm{H_2O_2}] - \mathrm{pH} + \log K^\circ}
+\boxed{\log\frac{\varepsilon^*}{\varepsilon_\infty - \varepsilon^*} = 2\log[\mathrm{H_2O_2}] - \mathrm{pH} + \log K^\circ}
 $$
 
-Les droites de la figure 3 ont pour pentes 2,06 et 2,09 ≈ **2** : la stœchiométrie de Q12 (deux H2O2) est confirmée. Effet du pH : H3O+ étant réactif, quand le pH augmente, l'ordonnée à l'origine log K° − pH diminue (écart des ordonnées 5,74 − 5,56 = 0,18 = écart des deux pH). Deux estimations de K° : log K° = b + pH pour chaque droite ; avec les pH des deux séries lus sur la figure 3 (≈ 1,5 et ≈ 1,7, cohérents avec l'écart 0,18 et avec log(0,02) = −1,7, annexe 1) :
+Les droites de la figure 3 ont pour pentes 2,06 et 2,09 ≈ **2** : la stœchiométrie de Q12 (deux H2O2) est confirmée. Effet du pH : H3O+ étant réactif, quand le pH augmente, l'ordonnée à l'origine log K° − pH diminue. Quand [H3O+] double (de 0,01 à 0,02 mol·L⁻¹, soit pH 2,0 puis 1,7), la droite doit monter de log 2 ≈ 0,3. C'est le sens observé sur la figure 3 : la droite [H3O+] = 0,02 mol·L⁻¹ est au-dessus de l'autre, de 0,18 à l'origine (5,74 − 5,56) et d'environ 0,26 au milieu du domaine de mesure (log[H2O2] = −2,7). Cet écart est compatible, aux incertitudes près, avec un seul H3O+ dans l'équation.
+
+Deux estimations de K° : log K° = b − log[H3O+] pour chaque droite, d'ordonnée à l'origine b. Pour [H3O+] = 0,02 mol·L⁻¹, avec log(0,02) = −1,7 (annexe 1), puis pour [H3O+] = 0,01 mol·L⁻¹ (pH = 2) :
 
 $$
-\log K^\circ \approx 5{,}74 + 1{,}5 \approx 7{,}2
-$$
-
-$$
-\log K^\circ \approx 5{,}56 + 1{,}7 \approx 7{,}3
+\log K^\circ \approx 5{,}74 + 1{,}7 = 7{,}44
 $$
 
 $$
-\boxed{K^\circ \approx 10^{7{,}25} \approx 2\times 10^{7} \ \text{(deux estimations cohérentes)}}
+\log K^\circ \approx 5{,}56 + 2{,}0 = 7{,}56
+$$
+
+$$
+\boxed{K^\circ \approx 10^{7{,}5} \approx 3\times 10^{7} \ \text{(deux estimations concordantes)}}
 $$
 
 > [!METHODE]
@@ -357,7 +373,7 @@ $$
 > Loi de Van't Hoff intégrée : ln K° = −ΔrH°/(RT) + ΔrS°/R. Sur le tracé de ln K° en fonction de 1/T, identifier la pente à −ΔrH°/R et l'ordonnée à l'origine à ΔrS°/R, puis conclure sur le signe de ΔrH°.
 
 #### Solution
-La droite ln K° = f(1/T) a pour pente a = −ΔrH°/R = 7,6×10³ K et pour ordonnée à l'origine b = ΔrS°/R = −8,7 :
+Le tracé étant une droite, l'enthalpie et l'entropie standard de réaction sont indépendantes de la température sur l'intervalle étudié (approximation d'Ellingham). L'énoncé donne la pente en K⁻¹ ; une pente en fonction de 1/T s'exprime en K. La droite ln K° = f(1/T) a pour pente a = −ΔrH°/R = 7,6×10³ K et pour ordonnée à l'origine b = ΔrS°/R = −8,7 :
 
 $$
 \Delta_r H^\circ = -7{,}6\times10^{3}\times 8{,}314 \approx -63\ \mathrm{kJ\cdot mol^{-1}}
@@ -371,7 +387,7 @@ $$
 \boxed{\Delta_r H^\circ < 0 \ \text{: la réaction de formation de } \mathrm{CrO_5} \text{ est exothermique}}
 $$
 
-(Cohérence : à 298 K, ln K° = 7,6×10³/298 − 8,7 ≈ 16,8, soit K° ≈ 2×10⁷, conforme à Q17.)
+(Cohérence : à 298 K, ln K° = 7,6×10³/298 − 8,7 ≈ 16,8, soit K° ≈ 2×10⁷, du même ordre de grandeur que les deux estimations de Q17.)
 
 #### Compléments de cours — Partie II (acido-basicité, dosage, équilibre, Van't Hoff)
 
@@ -403,40 +419,40 @@ C'est une réaction d'oxydoréduction : Cr passe de +VI (dans CrO5) à +III (Cr�
 
 ### Q20
 > [!INDICATION]
-> Exprimer [CrO5] et [CrO5H+] en fonction de [CrO5]tot, de [H3O+] et de Ka, grâce à Ka = [H3O+][CrO5]/[CrO5H+] et à [CrO5]tot = [CrO5] + [CrO5H+]. Sommer les deux vitesses partielles et identifier k2.
+> Exprimer [CrO5] et [CrO5H+] en fonction de [CrO5]tot, de [H3O+] et de Ka, grâce à Ka = [H3O+][CrO5]/[CrO5H+] et à [CrO5]tot = [CrO5] + [CrO5H+]. Sommer les deux vitesses partielles et identifier k_d.
 
 #### Solution
-[CrO5] = [CrO5]tot·Ka/([H3O+] + Ka) et [CrO5H+] = [CrO5]tot·[H3O+]/([H3O+] + Ka). En injectant dans r = k3[CrO5][H3O+] + k4[CrO5H+][H3O+] = k2[CrO5]tot :
+[CrO5] = [CrO5]tot·Ka/([H3O+] + Ka) et [CrO5H+] = [CrO5]tot·[H3O+]/([H3O+] + Ka). En injectant dans r = k1[CrO5][H3O+] + k2[CrO5H+][H3O+] = k_d[CrO5]tot :
 
 $$
-\boxed{k_2 = \frac{[\mathrm{H_3O^+}]\,\left(k_3 K_a + k_4[\mathrm{H_3O^+}]\right)}{[\mathrm{H_3O^+}] + K_a}}
+\boxed{k_d = \frac{[\mathrm{H_3O^+}]\,\left(k_1 K_a + k_2[\mathrm{H_3O^+}]\right)}{[\mathrm{H_3O^+}] + K_a}}
 $$
 
 ### Q21
 > [!INDICATION]
-> Réarranger l'expression de k2 pour obtenir une relation affine en [H3O+] : poser Y = k2(1 + Ka/[H3O+]) et X = [H3O+]. Quel tracé (Y en fonction de X, pour des pH variés) permet de vérifier la loi, et quelles sont la pente et l'ordonnée à l'origine ?
+> Réarranger l'expression de k_d pour obtenir une relation affine en [H3O+] : poser Y = k_d(1 + Ka/[H3O+]) et X = [H3O+]. Quel tracé (Y en fonction de X, pour des pH variés) permet de vérifier la loi, et quelles sont la pente et l'ordonnée à l'origine ?
 
 #### Solution
 $$
-\frac{k_2\left([\mathrm{H_3O^+}] + K_a\right)}{[\mathrm{H_3O^+}]} = k_3 K_a + k_4 [\mathrm{H_3O^+}]
+\frac{k_d\left([\mathrm{H_3O^+}] + K_a\right)}{[\mathrm{H_3O^+}]} = k_1 K_a + k_2 [\mathrm{H_3O^+}]
 $$
 
-On trace Y = k2(1 + Ka/[H3O+]) en fonction de X = [H3O+] pour les différentes conditions opératoires : si la loi est suivie, les points sont alignés sur une droite de **pente k4** et d'**ordonnée à l'origine k3 Ka** ; Ka étant connue (annexe 2), on en déduit k4 = pente et k3 = (ordonnée à l'origine)/Ka.
+On trace Y = k_d(1 + Ka/[H3O+]) en fonction de X = [H3O+] pour les différentes conditions opératoires : si la loi est suivie, les points sont alignés sur une droite de **pente k2** et d'**ordonnée à l'origine k1 Ka** ; Ka étant connue (annexe 2), on en déduit k2 = pente et k1 = (ordonnée à l'origine)/Ka.
 
 > [!METHODE]
 > Pour vérifier une loi de vitesse faisant intervenir plusieurs constantes et un équilibre rapide : mettre l'expression sous forme affine d'une variable bien choisie, tracer, lire pente et ordonnée à l'origine.
 
 ### Q22
 > [!INDICATION]
-> pH = 2 donne [H3O+] = 10⁻² mol·L⁻¹. Calculer k2 avec Ka = 8, k3 = 0,13 L·mol⁻¹·s⁻¹ et k4 = 1,1 L·mol⁻¹·s⁻¹ (unités SI). La réaction étant d'ordre 1 en [CrO5]tot, appliquer t1/2 = ln2/k2 avec ln2 = 0,7 (annexe 1).
+> pH = 2 donne [H3O+] = 10⁻² mol·L⁻¹. Calculer k_d avec Ka = 8, k1 = 0,13 L·mol⁻¹·s⁻¹ et k2 = 1,1 L·mol⁻¹·s⁻¹ (unités SI). La réaction étant d'ordre 1 en [CrO5]tot, appliquer t1/2 = ln2/k_d avec ln2 = 0,7 (annexe 1).
 
 #### Solution
 $$
-k_2 = \frac{10^{-2}\left(0{,}13\times 8 + 1{,}1\times 10^{-2}\right)}{10^{-2} + 8} \approx 1{,}31\times 10^{-3}\ \mathrm{s^{-1}}
+k_d = \frac{10^{-2}\left(0{,}13\times 8 + 1{,}1\times 10^{-2}\right)}{10^{-2} + 8} \approx 1{,}31\times 10^{-3}\ \mathrm{s^{-1}}
 $$
 
 $$
-\boxed{t_{1/2} = \frac{\ln 2}{k_2}}
+\boxed{t_{1/2} = \frac{\ln 2}{k_d}}
 $$
 
 $$
@@ -446,13 +462,13 @@ $$
 (soit ≈ 8,9 min).
 
 > [!PIEGE]
-> Ka = 8 (annexe 2) est en mol·L⁻¹ : à pH 2 ([H3O+] = 10⁻² mol·L⁻¹), on a Ka >> [H3O+], donc la forme déprotonée CrO5 domine et k2 ≈ k3[H3O+] ; le terme k4[H3O+] au numérateur reste néanmoins présent (il contribue ici pour environ 1 %).
+> Ka = 8 (annexe 2) est en mol·L⁻¹ : à pH 2 ([H3O+] = 10⁻² mol·L⁻¹), on a Ka >> [H3O+], donc la forme déprotonée CrO5 domine et k_d ≈ k1[H3O+] ; le terme k2[H3O+] au numérateur reste néanmoins présent (il contribue ici pour environ 1 %).
 
 #### Compléments de cours — Partie III (bilan redox, cinétique formelle)
 
-**Bilan redox d'une décomposition.** On écrit le bilan à partir des produits observés, on équilibre atomes et charge (H+ et H2O en milieu acide), puis on identifie oxydant (NO qui diminue) et réducteur (NO qui augmente) par les NO de départ et d'arrivée. Ici CrO5 est à la fois le siège de la réduction (Cr +VI → +III) et de l'oxydation (peroxo −I → O2, 0) : dismutation interne.
+**Bilan redox d'une décomposition.** On écrit le bilan à partir des produits observés, on équilibre atomes et charge (H+ et H2O en milieu acide), puis on identifie oxydant (NO qui diminue) et réducteur (NO qui augmente) par les NO de départ et d'arrivée. Ici CrO5 est à la fois le siège de la réduction (Cr +VI → +III) et de l'oxydation (peroxo −I → O2, 0) : c'est une oxydoréduction interne à CrO5 (et non une dismutation, car deux éléments différents changent de nombre d'oxydation).
 
-**Cinétique formelle avec équilibre rapide.** Quand une espèce existe sous deux formes (CrO5 et CrO5H+) en équilibre rapide (Ka), et que chaque forme réagit avec sa propre constante de vitesse, la vitesse globale s'écrit r = k2[C]tot avec un k2 apparent qui dépend de [H3O+] et de Ka. La forme affine k2(1 + Ka/[H3O+]) = k3Ka + k4[H3O+] permet de vérifier la loi et de remonter à k3 et k4.
+**Cinétique formelle avec équilibre rapide.** Quand une espèce existe sous deux formes (CrO5 et CrO5H+) en équilibre rapide (Ka), et que chaque forme réagit avec sa propre constante de vitesse, la vitesse globale s'écrit r = k_d[C]tot avec un k_d apparent qui dépend de [H3O+] et de Ka. La forme affine k_d(1 + Ka/[H3O+]) = k1Ka + k2[H3O+] permet de vérifier la loi et de remonter à k1 et k2.
 
 **Ordre 1 et temps de demi-réaction.** r = −d[C]/dt = k[C] → [C](t) = [C]0 e^{−kt} et t1/2 = ln2/k, indépendant de la concentration initiale.
 
@@ -460,14 +476,12 @@ $$
 
 **Méthodes à retenir** :
 
-- Nombres d'oxydation : règle d'attribution des doublets à l'atome le plus électronégatif ; O = −I dans les peroxides (Q1–Q2, Q7). Lewis et longueur de liaison : ordre de liaison ↑ → longueur ↓ (Q2, Q8). Couleur = complémentaire de la couleur absorbée (Q9).
-- Thermochimie redox : log K = nE°cell/0,059 V à 298 K ; une dismutation a un K énorme quand E°(oxydant) > E°(réducteur) (Q4). La lumière et la température agissent sur la cinétique, pas sur K (Q5).
+- Nombres d'oxydation : règle d'attribution des doublets à l'atome le plus électronégatif ; O = −I dans les peroxydes (Q1–Q2, Q7). Lewis et longueur de liaison : ordre de liaison ↑ → longueur ↓ (Q2, Q8). Couleur = complémentaire de la couleur absorbée (Q9).
+- Thermochimie redox : log K = nE°cell/0,059 V à 298 K ; une dismutation est favorable (K > 1), et ici quasi totale, quand E°(oxydant) > E°(réducteur) (Q4). La lumière et la température jouent sur la cinétique ; K dépend de T mais reste très grand (Q5).
 - Acido-basicité : diagramme de prédominance à partir des pKa (Q11). Équilibres en solution diluée : K° en activités, a ≈ [X]/c° (Q12). Beer-Lambert A = εℓC, une seule espèce absorbante à 580 nm (Q13–Q15).
 - Exploitation log–log : pente = coefficient stœchiométrique, ordonnée à l'origine = log K° − pH (Q17). Van't Hoff : pente de ln K° = f(1/T) = −ΔrH°/R, ordonnée = ΔrS°/R (Q18).
-- Cinétique formelle : équilibre rapide + deux chemins réactionnels → k2 apparent fonction de [H3O+] (Q20–Q21) ; ordre 1 → t1/2 = ln2/k (Q22).
+- Cinétique formelle : équilibre rapide + deux chemins réactionnels → k_d apparent fonction de [H3O+] (Q20–Q21) ; ordre 1 → t1/2 = ln2/k (Q22).
 
-**Pré-requis à revoir** : règles des nombres d'oxydation et peroxides ; structures de Lewis ; potentiels standard et relation E°–K ; diagrammes de prédominance acido-basique ; loi de Beer-Lambert ; tableaux d'avancement et taux de conversion ; loi de Van't Hoff ; lois de vitesse d'ordre 1 et temps de demi-réaction.
+**Pré-requis à revoir** : règles des nombres d'oxydation et peroxydes ; structures de Lewis ; potentiels standard et relation E°–K ; diagrammes de prédominance acido-basique ; loi de Beer-Lambert ; tableaux d'avancement et taux de conversion ; loi de Van't Hoff ; lois de vitesse d'ordre 1 et temps de demi-réaction.
 
 **Questions classiques transposables à d'autres sujets** : Q4 (K d'une dismutation à partir de deux E°), Q11 (lecture d'un diagramme de prédominance), Q15–Q17 (dosage d'un équilibre par spectrophotométrie et tracé log–log), Q18 (exploitation de Van't Hoff), Q20–Q22 (cinétique formelle avec forme protonée et t1/2).
-
-**Limites** : les questions appuyées sur les figures (1, 2, 3) et sur l'annexe « rayons covalents » non rendue par l'extraction texte ont été traitées par la méthode, avec les réponses déductibles du texte ; les points sensibles (attribution des distances de la figure 2, pH de la figure 3, lecture de « Ka = 8 » en annexe 2) sont détaillés dans la revue.
