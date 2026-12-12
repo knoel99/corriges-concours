@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers jour 1, jour 1 2026 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers, jour 1 2026 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -167,7 +169,9 @@ On pose $h(x)=2x-\sin x$ sur $\mathbb R$. Sa dérivée vérifie
 
 $$h'(x)=2-\cos x$$
 
-Comme $\cos x\le1$, on a $h'(x)\ge1$. La fonction $h$ est strictement croissante sur $\mathbb R$ et $h(0)=0$. L’équation $f(x)=g(x)$ admet donc l’unique solution $x=0$.
+Comme $\cos x\le1$, on a $h'(x)\ge1$. La fonction $h$ est strictement croissante sur $\mathbb R$ et $h(0)=0$.
+
+L’équation $f(x)=g(x)$ admet donc l’unique solution $x=0$.
 
 **L’affirmation 2 est vraie.** L’unique intersection est $(0\,;\,0)$.
 
@@ -273,7 +277,9 @@ $$\boxed{x+y-\frac12z=0}$$
 
 #### Solution
 
-La droite $(KC)$ passe par $C$ et est perpendiculaire au plan $(AIJ)$. Le projeté $L$ est donc leur point d’intersection. En partant de $K$ dans la direction de $\overrightarrow{KC}$, un point de la droite a pour coordonnées $\left(t\,;\,t\,;\,\frac{1-t}{2}\right)$ pour $t\in\mathbb R$. La condition d’appartenance au plan s’écrit
+La droite $(KC)$ passe par $C$ et est perpendiculaire au plan $(AIJ)$. Le projeté $L$ est donc leur point d’intersection.
+
+En partant de $K$ dans la direction de $\overrightarrow{KC}$, un point de la droite a pour coordonnées $\left(t\,;\,t\,;\,\frac{1-t}{2}\right)$ pour $t\in\mathbb R$. La condition d’appartenance au plan s’écrit
 
 $$2t-\frac{1-t}{4}=0$$
 
@@ -315,19 +321,23 @@ $$
 
 La troisième coordonnée de $\overrightarrow{IM}$ est nulle et celle de $\overrightarrow{KC}$ vaut $-\frac12$. Les deux vecteurs directeurs sont non colinéaires. Les droites sont donc coplanaires exactement lorsqu’elles sont sécantes.
 
-Un point commun doit avoir $z=1$. Sur $(KC)$, la condition $\frac{1-t}{2}=1$ impose $t=-1$. On obtient le point $(-1\,;\,-1\,;\,1)$. Sur $(IM)$, son abscisse impose $\frac12s+\frac12=-1$, donc $s=-3$. L’ordonnée correspondante vaut $-3m$. Elle est égale à $-1$ exactement pour $m=\frac13$.
+Un point commun doit avoir $z=1$. Sur $(KC)$, la condition $\frac{1-t}{2}=1$ impose $t=-1$. On obtient le point $(-1\,;\,-1\,;\,1)$.
+
+Sur $(IM)$, son abscisse impose $\frac12s+\frac12=-1$, donc $s=-3$. L’ordonnée correspondante vaut $-3m$. Elle est égale à $-1$ exactement pour $m=\frac13$.
 
 **Non, les droites sont coplanaires uniquement pour $m=\frac13$.**
 
 ## Exercice 4 (6 points)
 
-## Partie A
+## Partie A — Étude de la fonction
 
 ### Q1a
 
 #### Solution
 
-La fonction est donnée par $f(x)=x^{-2}\ln x$. Quand $x$ tend vers $0$ par valeurs positives, le facteur $x^{-2}$ tend vers $+\infty$. Le facteur $\ln x$ tend vers $-\infty$. Ainsi,
+La fonction est donnée par $f(x)=x^{-2}\ln x$.
+
+Quand $x$ tend vers $0$ par valeurs positives, le facteur $x^{-2}$ tend vers $+\infty$. Le facteur $\ln x$ tend vers $-\infty$. Ainsi,
 
 $$\boxed{\lim_{x\to0^+}f(x)=-\infty}$$
 
@@ -357,12 +367,19 @@ $$\boxed{f'(x)=\frac{1-2\ln x}{x^3}}$$
 
 Comme $x^3>0$, le signe de $f'(x)$ est celui de $1-2\ln x$. Le logarithme est strictement croissant et prend la valeur $\frac12$ en $\sqrt{\mathrm e}$. On obtient le tableau suivant.
 
-| $x$ | $0^+$ | | $\sqrt{\mathrm e}$ | | $+\infty$ |
-|---|---|---|---|---|---|
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
-| Variations de $f$ | $-\infty$ | $\nearrow$ | $\dfrac{1}{2\mathrm e}$ | $\searrow$ | $0$ |
+$$
+\begin{array}{c|ccccc}
+x & 0^+ & & \sqrt{\mathrm e} & & +\infty \\
+\hline
+f'(x) & & + & 0 & - & \\
+\hline
+f(x) & -\infty & \nearrow & \dfrac{1}{2\mathrm e} & \searrow & 0
+\end{array}
+$$
 
-Le maximum de $f$ vaut **$\frac{1}{2\mathrm e}$**, atteint en $\sqrt{\mathrm e}$. Cette valeur résulte de $\ln(\sqrt{\mathrm e})=\frac12$ et du carré de $\sqrt{\mathrm e}$, qui vaut $\mathrm e$. La limite en $0^+$ exclut un minimum.
+Le maximum de $f$ vaut **$\frac{1}{2\mathrm e}$**, atteint en $\sqrt{\mathrm e}$.
+
+Cette valeur résulte de $\ln(\sqrt{\mathrm e})=\frac12$ et du carré de $\sqrt{\mathrm e}$, qui vaut $\mathrm e$. La limite en $0^+$ exclut un minimum.
 
 ### Q4
 
@@ -412,13 +429,15 @@ La question précédente donne $f(c)\le c-1$. Comme $c-1\le x-1$, on en déduit 
 
 $$\boxed{x-1\ge\frac{\ln x}{x^2}}$$
 
-## Partie B
+## Partie B — Suite d’intégrales
 
 ### Q1
 
 #### Solution
 
-La fonction $f$ est positive ou nulle sur $[1\,;\,+\infty[$. **$I_n$ représente l’aire**, en unités d’aire, du domaine compris entre $\mathcal C_f$ et l’axe des abscisses. Les droites $x=1$ et $x=n$ limitent ce domaine. Cette aire vaut $0$ pour $n=1$.
+La fonction $f$ est positive ou nulle sur $[1\,;\,+\infty[$. **$I_n$ représente l’aire**, en unités d’aire, du domaine compris entre $\mathcal C_f$ et l’axe des abscisses.
+
+Les droites $x=1$ et $x=n$ limitent ce domaine. Cette aire vaut $0$ pour $n=1$.
 
 ### Q2
 
@@ -434,7 +453,9 @@ Cette intégrale est strictement positive, car $f$ est continue et strictement p
 
 #### Solution
 
-Les rectangles ont tous une largeur de $1$. Le premier, sur $[1\,;\,2]$, a pour hauteur le maximum $1/(2\mathrm e)$. Pour chaque entier $i$ de $2$ à $9$, le rectangle de base $[i\,;\,i+1]$ a pour hauteur $f(i)$, l’ordonnée de la courbe à gauche. Son aire vaut $\ln(i)/i^2$.
+Les rectangles ont tous une largeur de $1$. Le premier, sur $[1\,;\,2]$, a pour hauteur le maximum $1/(2\mathrm e)$.
+
+Pour chaque entier $i$ de $2$ à $9$, le rectangle de base $[i\,;\,i+1]$ a pour hauteur $f(i)$, l’ordonnée de la courbe à gauche. Son aire vaut $\ln(i)/i^2$.
 
 ```python
 from math import *
@@ -476,6 +497,6 @@ $$\boxed{\lim_{n\to+\infty}I_n=1}$$
 ## Bilan
 
 - Le taux de conformité est $0{,}892$ et le seuil suffisant établi par l’inégalité de Bienaymé–Tchebychev est de 37 compétitions.
-- Les cinq affirmations sont, dans l’ordre, vraies, vraies, fausse, vraies et vraies.
+- Les affirmations 1, 2, 4 et 5 sont vraies. L’affirmation 3 est fausse.
 - Dans le cube, le point $C$ est à une distance $\frac43$ du plan $(AIJ)$. Les droites $(IM)$ et $(KC)$ sont coplanaires pour la seule valeur $m=\frac13$.
 - La droite d’équation $y=x-1$ majore la courbe de $f$ sur tout son domaine. La suite des aires $I_n$ est croissante et converge vers $1$.
