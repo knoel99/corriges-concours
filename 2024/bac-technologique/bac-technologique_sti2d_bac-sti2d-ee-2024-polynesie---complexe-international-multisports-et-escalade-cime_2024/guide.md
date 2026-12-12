@@ -4,6 +4,8 @@
 
 **Rédaction** · Claude Opus 5.5 Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve écrite d'enseignement de spécialité « Ingénierie, innovation et développement durable » (2I2D) du baccalauréat STI2D, spécialité Énergies et environnement (EE), session 2024, Polynésie (sujet 24-2D2IDEEPO1, 38 pages, 4 heures, calculatrice autorisée). Le support est le Complexe International Multisports et Escalade (CIME) de Troyes, construit par le département de l'Aube pour développer l'escalade et le handisport dans le sillage des Jeux de Paris 2024.
@@ -28,7 +30,7 @@
 
 ## Partie 1 — Comment le projet du complexe sportif « CIME » s'inscrit-il dans une démarche de développement durable ?
 
-Cette partie compare deux modes de transport sur trois critères. **Rappel de cours** : l'énergie finale est celle que consomme l'utilisateur (gazole à la pompe, électricité au compteur) ; l'énergie primaire est celle prélevée dans la nature avant transformation (pétrole brut, uranium, vent…). Comme chaque transformation a un rendement inférieur à 1, l'énergie primaire est toujours supérieure à l'énergie finale : $E_{\text{primaire}} = E_{\text{finale}}/\eta$.
+Cette partie compare deux modes de transport sur trois critères. **Rappel de cours** : l'énergie finale est celle que consomme l'utilisateur (gazole à la pompe, électricité au compteur) ; l'énergie primaire est celle prélevée dans la nature avant transformation (pétrole brut, uranium, vent…). Pour une transformation de rendement $0 < \eta < 1$, les pertes expliquent que l'énergie primaire soit supérieure à l'énergie finale : $E_{\text{primaire}} = E_{\text{finale}}/\eta$.
 
 ### Q1.1
 > [!INDICATION]
@@ -62,7 +64,7 @@ V_{\text{car}} &= \frac{30{,}5}{100}\times 186 \\
 
 $$\begin{aligned}
 E_{\text{van}} &= \frac{20{,}8}{100}\times 186 \\
-&= 38{,}69\ \text{kWh}
+&= 38{,}688\ \text{kWh}
 \end{aligned}$$
 
 **Un car consomme environ 56,7 L de gazole et un van électrique environ 38,7 kWh pour un trajet Troyes – Le Bourget.**
@@ -72,7 +74,7 @@ E_{\text{van}} &= \frac{20{,}8}{100}\times 186 \\
 
 ### Q1.3
 > [!INDICATION]
-> Diviser l'effectif de la délégation par le nombre de places d'un véhicule, puis arrondir à l'entier supérieur : on ne transporte pas 0,49 car.
+> Diviser l'effectif de la délégation par le nombre de places d'un véhicule, puis arrondir à l'entier supérieur si nécessaire.
 
 > [!INDICATION]
 > Le coût d'un mode = nombre de véhicules × consommation d'un véhicule (Q1.2) × prix unitaire de l'énergie.
@@ -81,8 +83,8 @@ E_{\text{van}} &= \frac{20{,}8}{100}\times 186 \\
 Nombre de véhicules pour 91 personnes :
 
 $$\begin{aligned}
-N_{\text{car}} &= \frac{91}{61} \\
-&\approx 1{,}49
+\frac{91}{61} &\approx 1{,}49 \\
+N_{\text{car}} &= 2
 \end{aligned}$$
 
 $$\begin{aligned}
@@ -114,28 +116,28 @@ C_{\text{vans}} &= 13 \times 38{,}688 \times 0{,}2062 \\
 > Deux conversions successives : des litres aux kWh (pouvoir énergétique du gazole), puis de l'énergie finale à l'énergie primaire (rendement de la raffinerie).
 
 > [!INDICATION]
-> Le rendement de 94 % signifie que, pour obtenir 1 kWh de gazole, il a fallu prélever plus de 1 kWh de pétrole : on divise par 0,94. Pour la valeur « par passager », diviser la consommation d'un véhicule par son nombre de places.
+> Le rendement de 94 % signifie que, pour obtenir 1 kWh de gazole, il a fallu prélever plus de 1 kWh de pétrole : on divise par 0,94. Pour la valeur « par passager », diviser la consommation des véhicules mobilisés par le nombre de passagers transportés. Distinguer le cas des véhicules pleins du trajet étudié.
 
 #### Solution
 Énergie finale consommée par un car par kilomètre (30,5 L aux 100 km, soit 0,305 L/km) :
 
 $$\begin{aligned}
 e_{\text{car}} &= 0{,}305 \times 9{,}82 \\
-&= 2{,}995\ \text{kWh}\cdot\text{km}^{-1}
+&= 2{,}9951\ \text{kWh}\cdot\text{km}^{-1}
 \end{aligned}$$
 
 Énergie primaire, avec le rendement de raffinage $\eta = 0{,}94$ :
 
 $$\begin{aligned}
 e_{\text{p,car}} &= \frac{e_{\text{car}}}{\eta} \\
-&= \frac{2{,}995}{0{,}94} \\
-&\approx 3{,}19\ \text{kWh}_{\text{ep}}\cdot\text{km}^{-1}
+&= \frac{2{,}9951}{0{,}94} \\
+&\approx 3{,}186\ \text{kWh}_{\text{ep}}\cdot\text{km}^{-1}
 \end{aligned}$$
 
 Par passager, véhicule plein (61 places pour le car, 7 pour le van) :
 
 $$\begin{aligned}
-e_{\text{p,car/passager}} &= \frac{3{,}186}{61} \\
+e_{\text{p,car/passager}} &= \frac{e_{\text{p,car}}}{61} \\
 &\approx 0{,}052\ \text{kWh}_{\text{ep}}\cdot\text{km}^{-1}
 \end{aligned}$$
 
@@ -144,10 +146,10 @@ e_{\text{p,van/passager}} &= \frac{0{,}71}{7} \\
 &\approx 0{,}101\ \text{kWh}_{\text{ep}}\cdot\text{km}^{-1}
 \end{aligned}$$
 
-**Par passager, le car consomme environ deux fois moins d'énergie primaire que le van électrique.** Avec le remplissage réel (91 personnes dans 2 cars de 61 places), on obtient $2 \times 3{,}186/91 \approx 0{,}070$ kWhep·km⁻¹ par passager en car : la conclusion est inchangée.
+À pleine capacité, le car consomme environ deux fois moins d'énergie primaire par passager que le van électrique. Avec le remplissage réel (91 personnes dans 2 cars de 61 places), on obtient $2 \times 3{,}186/91 \approx 0{,}070$ kWhep·km⁻¹ par passager en car. **Pour la délégation, le car consomme donc environ 31 % de moins par passager que le van** (0,070 contre 0,101 kWhep·km⁻¹).
 
 > [!PIEGE]
-> Multiplier par 0,94 au lieu de diviser donnerait une énergie primaire inférieure à l'énergie finale, ce qui est impossible. Contrôle de vraisemblance : l'énergie primaire est toujours la plus grande.
+> Multiplier par 0,94 au lieu de diviser donnerait une énergie primaire inférieure à l'énergie finale, ce qui est impossible. Contrôle de vraisemblance : le raffinage entraîne des pertes, donc l'énergie en entrée doit dépasser celle en sortie.
 
 ### Q1.5
 > [!INDICATION]
@@ -156,7 +158,7 @@ e_{\text{p,van/passager}} &= \frac{0{,}71}{7} \\
 #### Solution
 
 $$\begin{aligned}
-E_{\text{p,cars}} &= 2 \times 3{,}186 \times 186 \\
+E_{\text{p,cars}} &\approx 2 \times 3{,}186 \times 186 \\
 &\approx 1\,185\ \text{kWh}_{\text{ep}}
 \end{aligned}$$
 
@@ -168,14 +170,14 @@ E_{\text{p,vans}} &= 13 \times 0{,}71 \times 186 \\
 **Le déplacement de la délégation consomme environ 1 185 kWhep en cars et 1 717 kWhep en vans électriques.**
 
 > [!PIEGE]
-> Multiplier la valeur « par passager » de la Q1.4 par 91 personnes ne convient que pour les vans, qui sont pleins. Les deux cars ne le sont pas (91 personnes pour 122 places) : on obtiendrait 884 kWhep au lieu de 1 185 kWhep.
+> Multiplier la consommation par passager **à pleine capacité** par 91 puis par 186 km ne convient que pour les vans. Pour les cars, ce calcul donnerait environ 884 kWhep au lieu de 1 185 kWhep, car seules 91 des 122 places sont occupées.
 
 ### Q1.6
 > [!INDICATION]
 > Calculer d'abord les émissions des deux cars sur le trajet, puis dresser un tableau des trois critères et désigner, critère par critère, le mode avantagé.
 
 > [!INDICATION]
-> Le van perd sur un critère : expliquer pourquoi l'électricité consomme beaucoup d'énergie primaire. Pour les « autres facteurs », penser au mode de transport, au remplissage des véhicules, à la conduite et à l'origine de l'énergie.
+> Comparer la dépense d'énergie primaire des deux flottes à l'aide des consommations par véhicule et du nombre de véhicules. Pour les « autres facteurs », penser au mode de transport, au remplissage des véhicules, à la conduite et à l'origine de l'énergie.
 
 #### Solution
 Émissions de gaz à effet de serre des deux cars en phase d'utilisation :
@@ -192,11 +194,11 @@ m_{\text{GES,cars}} &= 2 \times 1\,409 \times 186 \\
 | Énergie primaire | 1 185 kWhep | 1 717 kWhep | car (environ 31 % de moins) |
 | GES en phase d'utilisation | 524 kg eq CO₂ | 0 | van |
 
-**Le van électrique est le mode de transport le plus économique et le plus respectueux de l'environnement en phase d'utilisation** : il l'emporte sur deux critères sur trois, divise le coût par deux et n'émet aucun gaz à effet de serre en roulant. Il consomme en revanche davantage d'énergie primaire, car la production d'électricité a un rendement de conversion faible : le tableau compte 0,71 kWhep pour 0,208 kWh consommé, soit environ 3,4 kWhep par kWh électrique.
+**On retient les vans électriques en privilégiant le coût de l'énergie et les émissions de GES en phase d'utilisation.** Leur coût énergétique est environ deux fois plus faible et le tableau du sujet leur attribue des émissions directes nulles. Les deux cars consomment toutefois moins d'énergie primaire que les treize vans. Pour chaque van, le tableau compte 0,71 kWhep par kilomètre pour 0,208 kWh consommé, soit environ 3,4 kWhep par kWh électrique.
 
 Autres facteurs de réduction des impacts du transport :
 
-- le train ou des cars à motorisation décarbonée (électrique, hydrogène, biocarburant) à la place du gazole ;
+- le train ou des cars électriques alimentés en électricité peu carbonée à la place des cars au gazole ;
 - un meilleur taux de remplissage des véhicules et la mutualisation des trajets entre délégations ;
 - l'écoconduite et l'entretien des véhicules (vitesse modérée, pression des pneumatiques) ;
 - une électricité de recharge d'origine renouvelable (photovoltaïque sur le site, par exemple) ;
@@ -207,11 +209,11 @@ Autres facteurs de réduction des impacts du transport :
 > Une conclusion multicritère se présente en tableau : une ligne par critère, une colonne par solution, une colonne « solution avantagée ». La décision se justifie ensuite en une ou deux phrases qui citent les valeurs.
 
 > [!JURY]
-> Aucun rapport de jury n'est publié pour cette épreuve. Exigence générale de l'épreuve : une question « conclure » attend une réponse explicite (ici le mode retenu) appuyée sur les résultats chiffrés des questions précédentes, pas une généralité sur la voiture électrique.
+> Pour conclure, nommer le mode de transport retenu et appuyer ce choix sur les résultats chiffrés des questions précédentes.
 
 ## Partie 2 — Comment choisir, dans une démarche d'éco-conception, les matériaux afin de réduire l'impact environnemental de la construction du bâtiment « CIME » ?
 
-On compare trois poteaux de même longueur et de même charge, de matériaux et de sections différents. **Rappel de cours** : un poteau comprimé par un effort normal $N$ subit une contrainte uniforme $\sigma = N/S$ ; il résiste si $\sigma \le R_{pe}$, où la résistance pratique $R_{pe} = R_e/s$ est la limite élastique divisée par le coefficient de sécurité. Unités : avec l'effort en newtons et la section en mm², la contrainte est en MPa, car 1 MPa = 1 N·mm⁻².
+On compare trois poteaux de même longueur et de même charge, de matériaux et de sections différents. **Rappel de cours** : un poteau comprimé par un effort normal $N$ subit dans la section considérée une contrainte uniforme $\sigma = N/S$ ; il résiste si $\sigma \le R_{pe}$, où la résistance pratique $R_{pe} = R_e/s$ est la limite élastique divisée par le coefficient de sécurité. Unités : avec l'effort en newtons et la section en mm², la contrainte est en MPa, car 1 MPa = 1 N·mm⁻².
 
 ### Q2.1
 > [!INDICATION]
@@ -295,13 +297,13 @@ $$\sigma = \frac{F + m\,g}{S}$$
 
 $$\begin{aligned}
 \sigma_{\text{bois}} &= \frac{19\,600 + 619{,}2 \times 9{,}81}{120\,000} \\
-&= \frac{25\,674}{120\,000} \\
+&= \frac{25\,674{,}352}{120\,000} \\
 &\approx 0{,}214\ \text{MPa}
 \end{aligned}$$
 
 $$\begin{aligned}
 \sigma_{\text{acier}} &= \frac{19\,600 + 753{,}6 \times 9{,}81}{8\,000} \\
-&= \frac{26\,993}{8\,000} \\
+&= \frac{26\,992{,}816}{8\,000} \\
 &\approx 3{,}37\ \text{MPa}
 \end{aligned}$$
 
@@ -346,7 +348,7 @@ La résistance mécanique ne suffit donc pas à départager les matériaux. Le c
 - du flambement, non étudié ici, qui peut devenir dimensionnant pour un poteau élancé de 12 m.
 
 > [!METHODE]
-> Le coefficient de sécurité réel d'une pièce est $R_e/\sigma$ ; il doit dépasser le coefficient imposé. Des rapports de 87 à 150 pour un coefficient imposé de 2 montrent que la compression simple n'est pas le cas de charge qui dimensionne ces sections.
+> Le coefficient de sécurité réel d'une pièce est $R_e/\sigma$ ; il doit être supérieur ou égal au coefficient imposé. Des rapports de 87 à 150 pour un coefficient imposé de 2 montrent que la compression simple n'est pas le cas de charge qui dimensionne ces sections.
 
 ### Q2.5
 > [!INDICATION]
@@ -387,7 +389,7 @@ Le bois lamellé collé obtient le meilleur total (7 points sur 9) :
 
 - il est le plus léger (619 kg, près de huit fois moins que le béton armé) ;
 - sa limite élastique est la plus faible, mais sa contrainte (0,214 MPa) reste très inférieure à sa contrainte admissible (16 MPa) ;
-- c'est le seul matériau à bilan carbone négatif : il stocke du carbone au lieu d'en émettre.
+- c'est le seul matériau à bilan carbone négatif dans le DR1. Le stockage de carbone dans le bois dépasse les émissions comptabilisées.
 
 Bilan carbone de chaque poteau (bilan par tonne × masse en tonnes) :
 
@@ -488,11 +490,11 @@ D'après le DT5, $q_v = S \times v$, donc :
 $$v = \frac{q_v}{S}$$
 
 $$\begin{aligned}
-v &= \frac{5{,}556}{2{,}384} \\
+v &\approx \frac{5{,}556}{2{,}384} \\
 &\approx 2{,}33\ \text{m}\cdot\text{s}^{-1}
 \end{aligned}$$
 
-Le DT5 limite la vitesse de l'air à 4 m·s⁻¹ dans une salle de sport (et à 6 m·s⁻¹ dans les conduits horizontaux, 5 m·s⁻¹ dans les conduits verticaux). **Avec 2,33 m·s⁻¹ < 4 m·s⁻¹, l'équipement ne risque pas de perturber les rencontres sportives par son bruit**, y compris pour les sportifs déficients visuels, qui se repèrent au son.
+Le DT5 limite la vitesse de l'air à 4 m·s⁻¹ dans une salle de sport (et à 6 m·s⁻¹ dans les conduits horizontaux, 5 m·s⁻¹ dans les conduits verticaux). **Avec 2,33 m·s⁻¹ < 4 m·s⁻¹, le bruit lié à la vitesse de l'air est peu susceptible de perturber les rencontres sportives**, y compris pour les sportifs déficients visuels, qui se repèrent au son.
 
 > [!PIEGE]
 > Deux conversions à ne pas oublier : les m³·h⁻¹ en m³·s⁻¹ (diviser par 3 600) et les millimètres en mètres. Sans la première, on trouverait une vitesse d'environ 8 400 m·s⁻¹, absurde.
@@ -502,10 +504,10 @@ Le DT5 limite la vitesse de l'air à 4 m·s⁻¹ dans une salle de sport (et à 
 > Trois contraintes à vérifier dans l'ordre : la taille des particules à retenir, la perte de charge maximale (100 Pa), les dimensions et le débit du caisson.
 
 > [!INDICATION]
-> Lire attentivement le DT6 : un filtre PM10 ne retient que les particules de diamètre supérieur à 10 µm. Que deviennent des particules de magnésie plus petites ?
+> Le seuil indiqué pour la classe PM10 dans le DT6 permet-il de garantir la filtration des particules de magnésie décrites dans le sujet ?
 
 #### Solution
-- Les particules de magnésie mesurent moins de 10 µm : un filtre PM10, qui ne retient que les particules de diamètre supérieur à 10 µm, ne convient pas. Il faut un filtre PM2,5 ou PM1.
+- Les particules de magnésie étudiées mesurent moins de 10 µm. Le DT6 ne garantit la filtration par un filtre PM10 qu'au-dessus de 10 µm. On cherche donc un filtre PM2,5 ou PM1 pour retenir des particules plus fines.
 - La perte de charge ne doit pas dépasser 100 Pa : les filtres PM1 (UF7, UG7 : 120 Pa) sont exclus ; les filtres PM2,5 (A7, B7 : 85 Pa) conviennent.
 - Le filtre doit occuper la section du caisson, 2 550 × 935 mm, et laisser passer 20 000 m³·h⁻¹ : le A7 (2 550 × 935 × 600 mm, 22 500 m³·h⁻¹) convient ; le B7 (1 250 mm de large, 11 000 m³·h⁻¹) ne couvre que la moitié de la section.
 
@@ -522,10 +524,10 @@ Le DT5 limite la vitesse de l'air à 4 m·s⁻¹ dans une salle de sport (et à 
 **La centrale de traitement d'air retenue est adaptée au bâtiment « CIME »** :
 
 - 3 caissons SIE20 assurent 60 000 m³·h⁻¹, soit plus que les 54 100 m³·h⁻¹ nécessaires dans le cas le plus défavorable (marge d'environ 11 % pour compenser les pertes de charge), avec le nombre minimal de caissons ;
-- la vitesse de l'air, 2,33 m·s⁻¹, reste sous la limite de 4 m·s⁻¹ des salles de sport : pas de nuisance sonore ;
-- les filtres A7 (PM2,5) retiennent les poussières de magnésie de 2,5 à 10 µm avec une perte de charge initiale de 85 Pa, inférieure aux 100 Pa admis.
+- La vitesse de l'air, 2,33 m·s⁻¹, reste sous la limite de 4 m·s⁻¹ des salles de sport, ce qui réduit le risque de bruit d'écoulement.
+- D'après les seuils simplifiés du DT6, les filtres A7 (PM2,5) retiennent les poussières de magnésie de diamètre supérieur à 2,5 µm et inférieur à 10 µm avec une perte de charge initiale de 85 Pa, inférieure aux 100 Pa admis.
 
-Limites : les particules de moins de 2,5 µm ne sont pas retenues, et la perte de charge des filtres augmente avec leur encrassement, ce qui impose leur remplacement périodique.
+Le DT6 ne garantit pas la rétention des particules de 2,5 µm ou moins. La perte de charge augmente avec l'encrassement des filtres, ce qui impose leur remplacement périodique.
 
 ## Partie 4 — Comment matérialiser sur l'aire multisports du bâtiment « CIME » un marquage au sol adapté au handisport ?
 
@@ -570,11 +572,11 @@ P_{\text{FOOT}} &= 8 \times 156 \\
 \end{aligned}$$
 
 $$\begin{aligned}
-N_{\text{alim}} &= \frac{1\,248}{400} \\
-&= 3{,}12
+\frac{1\,248}{400} &= 3{,}12 \\
+N_{\text{alim}} &= 4
 \end{aligned}$$
 
-soit 4 blocs ; et $156/5 = 31{,}2$, soit 32 rubans.
+Il faut aussi 32 rubans de 5 m puisque $156/5 = 31{,}2$.
 
 DR4 complété :
 
@@ -585,10 +587,10 @@ DR4 complété :
 | Hand fauteuil | 217 | 69 440 | 44 (43,4) | $P_{\text{HAND}}$ = 1 736 W | 5 (4,34) |
 | Tennis fauteuil | 147 | 47 040 | 30 (29,4) | $P_{\text{TENNIS}}$ = 1 176 W | 3 (2,94) |
 
-Le raisonnement en courant donne les mêmes nombres de blocs : par exemple $1\,248/24 = 52$ A pour le foot, soit 4 blocs limités à 16,5 A au secondaire.
+Le raisonnement en courant donne les mêmes nombres de blocs : par exemple $1\,248/24 = 52$ A pour le foot, soit 4 blocs limités à 16,5 A au secondaire. À 24 V, la limite de courant correspond à $24 \times 16{,}5 = 396$ W par bloc. Même pour le tennis, cas le plus proche de cette limite, trois tronçons de 49 m demandent chacun 392 W.
 
 > [!PIEGE]
-> Arrondir 3,12 blocs à 3 : les trois blocs ne fourniraient que 1 200 W pour 1 248 W demandés. Un nombre de composants s'arrondit toujours vers le haut, même pour 3,02.
+> Arrondir 3,12 blocs à 3 : les trois blocs ne fourniraient que 1 188 W à 24 V compte tenu de la limite de courant, pour 1 248 W demandés. Un nombre de composants s'arrondit toujours vers le haut, même pour 3,02.
 
 ### Q4.3
 > [!INDICATION]
@@ -601,7 +603,7 @@ Le raisonnement en courant donne les mêmes nombres de blocs : par exemple $1\,2
 D'après le DT10, la sortie « Stop » est reliée à $V_{cc} = 5$ V par la résistance de tirage $R_1 = 10$ kΩ et à la masse par le bouton poussoir « BP Stop ».
 
 - **BP Stop relâché** : l'interrupteur est ouvert ; l'entrée du microcontrôleur n'absorbe pratiquement aucun courant, donc la tension aux bornes de $R_1$ est nulle et $V_{\text{Stop}} = V_{cc}$, soit 5 V.
-- **BP Stop appuyé** : l'interrupteur relie la sortie à la masse, donc $V_{\text{Stop}} = 0$ V ; $R_1$ limite alors le courant à $5/10\,000 = 0{,}5$ mA.
+- **BP Stop appuyé** : l'interrupteur relie la sortie à la masse, donc $V_{\text{Stop}} = 0$ V ; $R_1$ limite alors le courant à $5/10\,000 = 0{,}0005$ A, soit 0,5 mA.
 
 | État du BP Stop | $V_{\text{Stop}}$ | $NL_{\text{Stop}}$ |
 |---|---|---|
@@ -614,7 +616,7 @@ D'après le DT10, la sortie « Stop » est reliée à $V_{cc} = 5$ V par la rés
 > Croire qu'un bouton appuyé donne toujours « 1 » : tout dépend du câblage. Avec une résistance de tirage vers $V_{cc}$ et le bouton vers la masse, la logique est inversée.
 
 > [!METHODE]
-> Sans la résistance, bouton appuyé, la source serait en court-circuit ; bouton relâché, l'entrée serait « en l'air » (niveau indéterminé). La résistance de tirage règle les deux problèmes.
+> Si on retire la résistance de tirage, l'entrée reste « en l'air » quand le bouton est relâché. Si on la remplace par un fil, l'appui sur le bouton court-circuite la source. La résistance fixe donc le niveau au repos et limite le courant lors de l'appui.
 
 ### Q4.4
 > [!INDICATION]
@@ -662,7 +664,7 @@ Fonctionnement : la boucle « TANT QUE (1) » est infinie, le programme n'attein
 > Pour l'interface, penser aux technologies tactiles, mobiles ou connectées au réseau du bâtiment (partie 5).
 
 #### Solution
-- **Paramètre pour réduire le nombre de blocs d'alimentation** : la puissance linéique du ruban (8 W·m⁻¹). Un ruban moins puissant, ou une luminosité réduite puisque le ruban est gradable, diminue la puissance à fournir. Comme un seul tracé est allumé à la fois, on peut aussi mutualiser les alimentations entre les aires par les relais statiques du DT9 : 6 blocs dimensionnés pour le basket (2 064 W) suffisent alors, au lieu de 18.
+- **Paramètre pour réduire le nombre de blocs d'alimentation** : la puissance linéique du ruban (8 W·m⁻¹). On peut choisir un ruban qui consomme moins par mètre tout en assurant une visibilité suffisante. Une simple baisse de luminosité peut laisser le courant de pointe inchangé. Comme un seul tracé est allumé à la fois, on peut aussi mutualiser les alimentations entre les aires par les relais statiques du DT9 : 6 blocs dimensionnés pour le basket (2 064 W) suffisent alors au lieu de 18 si l'on répartit la charge entre eux.
 - **Interface homme-machine plus innovante** : un écran tactile, ou une application sur tablette ou smartphone reliée au réseau (Wi-Fi, ou la console de supervision des automates), qui affiche les tracés disponibles ; une commande vocale ou une programmation horaire selon le planning des rencontres sont d'autres possibilités.
 
 ## Partie 5 — Comment le réseau informatique contribue-t-il au fonctionnement des différents systèmes pluritechnologiques du bâtiment « CIME » ?
@@ -768,17 +770,17 @@ On vérifie l'autonomie du fauteuil, puis on choisit un motoréducteur plus sobr
 
 ### QA.1
 > [!INDICATION]
-> Associer à chaque fonction (Alimenter, Distribuer, Convertir, Transmettre) un bloc du DTS1 : batteries, modulateur de puissance, moteur, réducteur et roues.
+> Partir des batteries sur le DTS1 et suivre le trajet de l'énergie jusqu'aux roues. Quel organe reçoit l'ordre du joystick et règle la puissance envoyée aux moteurs ?
 
 > [!INDICATION]
-> Entre deux modules, nommer la forme d'énergie puis le couple effort/flux dont le produit donne la puissance : tension et courant, couple et vitesse angulaire, force et vitesse linéaire.
+> À chaque liaison, identifier d'abord la forme d'énergie. Chercher ensuite les deux grandeurs dont le produit donne une puissance et les placer dans les lignes « effort » et « flux » du DRS1.
 
 #### Solution
 DRS1 complété, d'après le diagramme de définition de blocs DTS1 :
 
 | Fonction | Alimenter | Distribuer | Convertir | Transmettre |
 |---|---|---|---|---|
-| Composant | 2 batteries T70 (12 V, 70 A·h) montées en série | Modulateur d'énergie (hacheur, module de puissance) commandé par le boîtier de commande à joystick | Moteur électrique (FD050-240, 24 V) | Réducteur MT050 (rapport 1/29) et roues motrices |
+| Composant | 2 batteries T70 (12 V, 70 A·h) montées en série | Modulateur d'énergie (hacheur, module de puissance) commandé par le boîtier de commande à joystick | Moteurs électriques FD350-240 (24 V), un par roue motrice | Réducteurs MT050 (rapport 1/29) et roues motrices |
 
 Grandeurs entre les modules (l'énergie stockée dans les batteries est chimique) :
 
@@ -824,7 +826,7 @@ E_{\text{bats}} &= Q \times U_{\text{bats}} \\
 > Le rendement du hacheur est affiché dans un bloc du modèle DTS2, près du hacheur.
 
 #### Solution
-Puissance moyenne fournie par les batteries pour un match de 0,833 h :
+Si les batteries cèdent toute l'énergie stockée pendant les 0,833 h du match, la puissance moyenne disponible vaut
 
 $$\begin{aligned}
 P_{\text{bat}} &= \frac{E_{\text{bats}}}{t} \\
@@ -836,7 +838,7 @@ Le modèle multiphysique DTS2 indique un rendement du hacheur $\eta_{\text{hach}
 
 $$\begin{aligned}
 P_{\text{u-hach}} &= \eta_{\text{hach}} \times P_{\text{bat}} \\
-&= 0{,}90 \times 2\,017 \\
+&\approx 0{,}90 \times 2\,017 \\
 &\approx 1\,815\ \text{W}
 \end{aligned}$$
 
@@ -852,7 +854,7 @@ Le DTS2 donne pour le moteur droit, à 10 km·h⁻¹ : tension 23,8 V et courant
 $$\begin{aligned}
 P_{\text{a-mot}} &= U \times I \\
 &= 23{,}8 \times 39{,}1 \\
-&\approx 931\ \text{W}
+&= 930{,}58\ \text{W}
 \end{aligned}$$
 
 **Un moteur absorbe environ 931 W.**
@@ -871,21 +873,21 @@ P_{\text{a-mot}} &= U \times I \\
 Un moteur absorbe 931 W alors que 900 W seulement sont disponibles : il manque environ 31 W par moteur (3,4 %). Sur un match de 50 min, les deux moteurs demandent en sortie du hacheur :
 
 $$\begin{aligned}
-E_{\text{moteurs}} &= 2 \times 930{,}6 \times 0{,}833 \\
-&\approx 1\,550\ \text{W}\cdot\text{h}
+E_{\text{moteurs}} &= 2 \times 930{,}58 \times 0{,}833 \\
+&\approx 1\,550{,}35\ \text{W}\cdot\text{h}
 \end{aligned}$$
 
-soit $1\,550/0{,}9 \approx 1\,723$ W·h prélevés sur les batteries, plus que les 1 680 W·h stockés. L'autonomie réelle serait :
+soit $1\,550{,}35/0{,}9 \approx 1\,723$ W·h prélevés sur les batteries, plus que les 1 680 W·h stockés. À vitesse constante, l'autonomie théorique vaut
 
 $$\begin{aligned}
-t_{\text{max}} &= \frac{0{,}9 \times 1\,680}{2 \times 930{,}6} \\
+t_{\text{max}} &= \frac{0{,}9 \times 1\,680}{2 \times 930{,}58} \\
 &\approx 0{,}81\ \text{h}
 \end{aligned}$$
 
 soit environ 49 min. **L'énergie stockée ne permet pas d'alimenter les deux moteurs pendant la totalité d'un match de 50 minutes** (et décharger complètement une batterie n'est de toute façon pas souhaitable) : il faut améliorer l'efficacité énergétique de la chaîne de puissance.
 
 > [!PIEGE]
-> Conclure « oui, l'écart n'est que de 3 % » : la batterie est déjà supposée entièrement déchargée en fin de match, donc tout écart positif rend la mission impossible.
+> La valeur de 900 W est arrondie. Pour vérifier que le déficit subsiste, comparer la puissance demandée par les deux moteurs (environ 1 861 W) à celle calculée en QA.3 (environ 1 815 W).
 
 ### QA.6
 > [!INDICATION]
@@ -899,7 +901,7 @@ Le diagramme des exigences DTS3 (exigence « Caractéristiques », Id 2.12) impo
 
 $$\boxed{C_{\text{mot}} = 22{,}4\ \text{N}\cdot\text{m}}$$
 
-Motoréducteurs du DTS4 dont le couple de sortie atteint 22,4 N·m :
+On compare les couples de sortie des motoréducteurs du DTS4 au seuil de 22,4 N·m.
 
 | Référence | Couple de sortie (N·m) | Couple ≥ 22,4 N·m | Courant absorbé (A) |
 |---|---|---|---|
@@ -918,10 +920,10 @@ v &= \omega \times \frac{D}{2} \\
 &\approx 2{,}79\ \text{m}\cdot\text{s}^{-1}
 \end{aligned}$$
 
-soit 10 km·h⁻¹.
+soit environ 10 km·h⁻¹.
 
 > [!METHODE]
-> Choisir un actionneur : le plus petit qui satisfait l'exigence. Un moteur surdimensionné coûte plus cher et consomme davantage, ce qui va contre l'objectif de la partie.
+> Comparer d'abord les couples à l'exigence, puis les courants à tension identique dans chaque famille. Les CCM 50 et BL 050 atteignent aussi le couple demandé, mais absorbent chacun 40,6 A contre 38,6 A pour les références retenues.
 
 ### QA.7
 > [!INDICATION]
@@ -974,7 +976,7 @@ E_{\text{dispo}} &= P_{\text{dispo}} \times t \\
 
 ## Partie B — Comment paramétrer le modulateur d'énergie pour obtenir les vitesses de déplacement souhaitées ?
 
-**Rappel de cours** : un hacheur découpe la tension continue $U$ de la batterie. Fermé pendant une durée $t_f$ à chaque période $T$, il délivre une tension moyenne $\langle V \rangle = \alpha U$. Le rapport cyclique $\alpha = t_f/T$ est compris entre 0 et 1. La vitesse d'un moteur à courant continu est à peu près proportionnelle à sa tension d'alimentation. Pour inverser le sens de rotation, on inverse la tension : c'est le rôle d'un hacheur réversible (pont en H).
+**Rappel de cours** : un hacheur découpe la tension continue $U$ de la batterie. Fermé pendant une durée $t_f$ à chaque période $T$, il délivre une tension moyenne $\langle V \rangle = \alpha U$. Le rapport cyclique $\alpha = t_f/T$ est compris entre 0 et 1. Pour l'étude du fauteuil, on suppose la vitesse proportionnelle à la tension moyenne. Le signe de celle-ci indique le sens de marche dans ce modèle.
 
 ### QB.1
 > [!INDICATION]
@@ -986,7 +988,7 @@ Caractéristiques électriques du motoréducteur BL 040 (DTS4) : **tension 22,5 
 Le modulateur doit être alimenté en 24 V DC, fournir au moins 38,6 A à chaque motoréducteur et au moins $2 \times 38{,}6 = 77{,}2$ A au total. Dans le DTS5, les modules D50950 (22 A par actionneur), D50681 (26 A) et D50678 (32 A) sont insuffisants. **Il faut le module D51086** (24 V DC, 42 A par actionneur, 90 A au total).
 
 > [!PIEGE]
-> Vérifier seulement le courant total : le D50678 annonce 70 A au total, mais seulement 32 A par actionneur, moins que les 38,6 A d'un moteur.
+> Le D50678 est insuffisant sur les deux critères. Ses 70 A au total sont inférieurs aux 77,2 A nécessaires et ses 32 A par actionneur sont inférieurs aux 38,6 A d'un moteur.
 
 ### QB.2
 > [!INDICATION]
@@ -1005,18 +1007,18 @@ $$\begin{aligned}
 
 ### QB.3
 > [!INDICATION]
-> Pour qu'un moteur tourne dans l'autre sens, que faut-il changer à sa tension d'alimentation ?
+> Dans le modèle du DTS5, quel signe doit prendre la tension moyenne pour commander le sens de rotation opposé ?
 
 > [!INDICATION]
-> La vitesse est proportionnelle à la tension moyenne : 22,5 V correspondent à 10 km·h⁻¹. Calculer la tension pour 3,2 km·h⁻¹, puis le rapport cyclique, puis la durée de fermeture sur une période de 1 ms.
+> On suppose la vitesse proportionnelle à la tension moyenne : 22,5 V correspondent à 10 km·h⁻¹. Calculer la tension pour 3,2 km·h⁻¹, puis le rapport cyclique, puis la durée de fermeture sur une période de 1 ms.
 
 > [!INDICATION]
 > Pour le tracé, convertir chaque grandeur avec l'échelle : 24 V donnent 2 cm, 1 ms donne environ 3 cm.
 
 #### Solution
-**Pour reculer, le modulateur doit inverser le sens de rotation du moteur en inversant la polarité de la tension appliquée à ses bornes** : le hacheur doit être réversible (structure en pont en H) et appliquer une tension moyenne négative.
+**Pour reculer, le modulateur doit inverser le sens de rotation des deux moteurs.** Dans le modèle simplifié du DTS5, on représente cette inversion par une tension de sortie de polarité opposée, donc de valeur moyenne négative. Pour un moteur sans balais comme le BL 040, c'est l'électronique de commande qui inverse l'ordre d'alimentation des phases. La polarité des batteries reste inchangée.
 
-La vitesse du moteur est proportionnelle à sa tension moyenne d'alimentation (22,5 V pour 10 km·h⁻¹). Pour 3,2 km·h⁻¹ en marche arrière :
+On suppose la vitesse proportionnelle à la tension moyenne (22,5 V pour 10 km·h⁻¹). À 3,2 km·h⁻¹ en marche arrière, on obtient
 
 $$\begin{aligned}
 \lvert\langle V \rangle\rvert &= 22{,}5 \times \frac{3{,}2}{10} \\
@@ -1030,20 +1032,28 @@ $$\begin{aligned}
 
 **Le rapport cyclique vaut 0,3** : avec une période $T = 1$ ms, la tension vaut −24 V pendant $\alpha T = 0{,}3$ ms, puis 0 V pendant 0,7 ms, d'où une valeur moyenne de −7,2 V.
 
-| Grandeur | Valeur | Longueur sur le tracé |
+| Grandeur | Valeur | Longueur à l'échelle (1 cm pour 12 V et 1 cm pour 0,33 ms) |
 |---|---|---|
 | Niveau pendant la fermeture | −24 V | −2 cm |
-| Durée de fermeture $\alpha T$ | 0,3 ms | 0,9 cm |
-| Période $T$ | 1 ms | 3 cm |
+| Durée de fermeture $\alpha T$ | 0,3 ms | ≈ 0,91 cm |
+| Durée à 0 V | 0,7 ms | ≈ 2,12 cm |
+| Période $T$ | 1 ms | ≈ 3,03 cm |
 | Valeur moyenne | −7,2 V | −0,6 cm (en pointillés) |
 
 ```text
  V (V)
-    0 -+        +-----------------+        +-----------------+
-       |        |                 |        |                 |
-       |        |                 |        |                 |
-  -24 -+--------+                 +--------+                 +--------
-       0       0,3               1,0      1,3               2,0   t (ms)
+    0  +        +--------------------+        +--------------------+
+       |        |                    |        |                    |
+       |        |                    |        |                    |
+ -7,2  |........|....................|........|....................|
+       |        |                    |        |                    |
+       |        |                    |        |                    |
+       |        |                    |        |                    |
+       |        |                    |        |                    |
+       |        |                    |        |                    |
+       |        |                    |        |                    |
+  -24  +--------+                    +--------+                    +
+       0       0,3                  1,0      1,3                  2,0  t (ms)
 ```
 
 > [!PIEGE]
@@ -1095,7 +1105,8 @@ I_{\text{charge}} &= \frac{P}{U} \\
 
 $$\begin{aligned}
 t_{\text{charge}} &= \frac{Q_{\text{bat95}}}{I_{\text{charge}}} \\
-&= \frac{66{,}5}{83{,}3} \\
+&= \frac{66{,}5 \times 24}{2\,000} \\
+&= 0{,}798\ \text{h} \\
 &\approx 0{,}80\ \text{h}
 \end{aligned}$$
 
@@ -1112,10 +1123,12 @@ t_{\text{charge}} &= \frac{Q_{\text{bat95}}}{I_{\text{charge}}} \\
 > Nuancer : marge disponible, cas d'un match sans prolongation, hypothèse d'un courant de charge constant.
 
 #### Solution
-Un match dure 2 × 20 min, et jusqu'à 50 min avec les deux prolongations de 5 min (durée retenue dans toute l'étude). **Le temps de charge, environ 48 min, est inférieur aux 50 min d'un match : les chargeurs KC204 permettent de recharger les batteries pendant qu'un autre match se déroule**, mais avec une marge très faible (environ 2 min). Si l'autre match s'achève sans prolongation (40 min de jeu), la recharge reste incomplète (environ 56 A·h restitués sur 66,5 A·h) ; les pauses entre les périodes et entre les matchs, non chiffrées par le sujet, apportent une marge supplémentaire. Ce calcul suppose enfin un courant de charge constant jusqu'à la fin, alors que la fin de charge se fait à courant décroissant : le temps réel est un peu plus long.
+Un match dure 2 × 20 min et peut comporter deux prolongations de 5 min. **Les 40 min de jeu réglementaires ne suffisent pas.** À courant constant, le chargeur restitue alors environ 56 A·h sur les 66,5 A·h nécessaires.
+
+**Avec les deux prolongations, les 50 min suffisent en théorie.** Les 48 min de charge laissent environ 2 min de marge. Si le courant diminue en fin de charge, cette marge peut disparaître. Le sujet ne chiffre pas le temps supplémentaire dont on pourrait disposer pendant les pauses.
 
 > [!JURY]
-> Aucun rapport de jury n'est publié pour cette épreuve. Exigence générale : la conclusion compare explicitement deux valeurs de même unité (48 min et 50 min) et répond par oui ou par non avant de nuancer.
+> Comparer les durées dans la même unité et donner une conclusion pour chaque cas prévu par le règlement, avec et sans prolongations.
 
 ## Bilan
 
@@ -1126,7 +1139,7 @@ Un match dure 2 × 20 min, et jusqu'à 50 min avec les deux prolongations de 5 m
 - Résistance des matériaux : $\sigma = N/S$ en N et mm² pour obtenir des MPa, sans oublier le poids propre ; la condition $\sigma \le R_e/s$ ; le rapport $R_e/\sigma$ mesure la réserve.
 - Choix multicritère : tableau de notation, total, puis justification du « compromis » en montrant que le point faible reste acceptable.
 - Chaîne de puissance : Alimenter, Distribuer, Convertir, Transmettre ; chaque liaison porte un couple effort/flux dont le produit est une puissance.
-- Électricité : $P = UI$, $E = Pt$ et $E = QU$. Temps de charge $t = Q/I$ ; associations série et parallèle de batteries. Hacheur : $\langle V \rangle = \alpha U$, marche arrière par inversion de la tension.
+- Électricité : $P = UI$, $E = Pt$ et $E = QU$. Temps de charge $t = Q/I$ ; associations série et parallèle de batteries. Dans le modèle du hacheur, la tension moyenne vaut $\alpha U$ en marche avant et $-\alpha U$ en marche arrière.
 - Réseaux : partie réseau et partie hôte selon le masque, $2^n - 2$ adresses d'hôtes, adresses de réseau et de diffusion, conversion hexadécimal-décimal, ordre des champs d'une trame Ethernet, rôle du routeur.
 
 **Prérequis à revoir** : conversions d'unités (mm² en m², m³·h⁻¹ en m³·s⁻¹, h en min), lecture de diagrammes SysML (exigences, définition de blocs), symboles d'algorigramme, résistance de tirage.

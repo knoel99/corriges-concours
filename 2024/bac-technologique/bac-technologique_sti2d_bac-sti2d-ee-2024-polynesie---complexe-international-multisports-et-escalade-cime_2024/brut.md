@@ -4,6 +4,8 @@
 
 **Rédaction** · Claude Opus 5.5 Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve écrite d'enseignement de spécialité « Ingénierie, innovation et développement durable » du baccalauréat STI2D, spécialité Énergies et environnement (EE), session 2024, Polynésie (sujet 24-2D2IDEEPO1, 4 heures, calculatrice autorisée). Le support est le Complexe International Multisports et Escalade (CIME), construit par le département de l'Aube sur la Technopole de l'Aube en Champagne, à Troyes, dans le sillage des Jeux olympiques et paralympiques de Paris 2024.
@@ -37,7 +39,7 @@ V_{\text{car}} &= \frac{30{,}5}{100}\times 186 \\
 
 $$\begin{aligned}
 E_{\text{van}} &= \frac{20{,}8}{100}\times 186 \\
-&= 38{,}69\ \text{kWh}
+&= 38{,}688\ \text{kWh}
 \end{aligned}$$
 
 **Un car consomme environ 56,7 L de gazole et un van électrique environ 38,7 kWh pour un trajet Troyes – Le Bourget.**
@@ -47,8 +49,8 @@ E_{\text{van}} &= \frac{20{,}8}{100}\times 186 \\
 Nombre de véhicules pour transporter 91 personnes, arrondi à l'unité supérieure :
 
 $$\begin{aligned}
-N_{\text{car}} &= \frac{91}{61} \\
-&\approx 1{,}49
+\frac{91}{61} &\approx 1{,}49 \\
+N_{\text{car}} &= 2
 \end{aligned}$$
 
 $$\begin{aligned}
@@ -78,21 +80,21 @@ C_{\text{vans}} &= 13 \times 38{,}688 \times 0{,}2062 \\
 
 $$\begin{aligned}
 e_{\text{car}} &= 0{,}305 \times 9{,}82 \\
-&= 2{,}995\ \text{kWh}\cdot\text{km}^{-1}
+&= 2{,}9951\ \text{kWh}\cdot\text{km}^{-1}
 \end{aligned}$$
 
 L'énergie primaire s'obtient en divisant par le rendement de raffinage $\eta = 0{,}94$ :
 
 $$\begin{aligned}
 e_{\text{p,car}} &= \frac{e_{\text{car}}}{\eta} \\
-&= \frac{2{,}995}{0{,}94} \\
-&\approx 3{,}19\ \text{kWh}_{\text{ep}}\cdot\text{km}^{-1}
+&= \frac{2{,}9951}{0{,}94} \\
+&\approx 3{,}186\ \text{kWh}_{\text{ep}}\cdot\text{km}^{-1}
 \end{aligned}$$
 
 Par passager, véhicule plein (61 places pour le car, 7 pour le van) :
 
 $$\begin{aligned}
-e_{\text{p,car/passager}} &= \frac{3{,}186}{61} \\
+e_{\text{p,car/passager}} &= \frac{e_{\text{p,car}}}{61} \\
 &\approx 0{,}052\ \text{kWh}_{\text{ep}}\cdot\text{km}^{-1}
 \end{aligned}$$
 
@@ -101,14 +103,14 @@ e_{\text{p,van/passager}} &= \frac{0{,}71}{7} \\
 &\approx 0{,}101\ \text{kWh}_{\text{ep}}\cdot\text{km}^{-1}
 \end{aligned}$$
 
-**Par passager, le car consomme environ deux fois moins d'énergie primaire que le van électrique.** Avec le remplissage réel (91 personnes dans 2 cars), on obtient $2 \times 3{,}186/91 \approx 0{,}070$ kWhep·km⁻¹ par passager en car : la conclusion est inchangée.
+À pleine capacité, le car consomme environ deux fois moins d'énergie primaire par passager que le van électrique. Avec le remplissage réel (91 personnes dans 2 cars), on obtient $2 \times 3{,}186/91 \approx 0{,}070$ kWhep·km⁻¹ par passager en car. **Pour la délégation, le car consomme donc environ 31 % de moins par passager que le van** (0,070 contre 0,101 kWhep·km⁻¹).
 
 ### Q1.5
 #### Solution
 Énergie primaire = nombre de véhicules × consommation primaire par véhicule et par kilomètre × distance.
 
 $$\begin{aligned}
-E_{\text{p,cars}} &= 2 \times 3{,}186 \times 186 \\
+E_{\text{p,cars}} &\approx 2 \times 3{,}186 \times 186 \\
 &\approx 1\,185\ \text{kWh}_{\text{ep}}
 \end{aligned}$$
 
@@ -135,11 +137,11 @@ m_{\text{GES,cars}} &= 2 \times 1\,409 \times 186 \\
 | Énergie primaire | 1 185 kWhep | 1 717 kWhep | car (environ 31 % de moins) |
 | GES en phase d'utilisation | 524 kg eq CO₂ | 0 | van |
 
-**Le van électrique est le mode de transport le plus économique et le plus respectueux de l'environnement en phase d'utilisation** : il l'emporte sur deux critères sur trois, divise le coût par deux et n'émet aucun gaz à effet de serre en roulant. Il consomme en revanche davantage d'énergie primaire, car la production d'électricité a un rendement de conversion faible : le tableau compte 0,71 kWhep pour 0,208 kWh consommé, soit environ 3,4 kWhep par kWh électrique.
+**On retient les vans électriques en privilégiant le coût de l'énergie et les émissions de GES en phase d'utilisation.** Leur coût énergétique est environ deux fois plus faible et le tableau du sujet leur attribue des émissions directes nulles. Les deux cars consomment toutefois moins d'énergie primaire que les treize vans. Pour chaque van, le tableau compte 0,71 kWhep par kilomètre pour 0,208 kWh consommé, soit environ 3,4 kWhep par kWh électrique.
 
 Autres facteurs de réduction des impacts du transport :
 
-- le train ou des cars à motorisation décarbonée (électrique, hydrogène, biocarburant) à la place du gazole ;
+- le train ou des cars électriques alimentés en électricité peu carbonée à la place des cars au gazole ;
 - un meilleur taux de remplissage des véhicules et la mutualisation des trajets entre délégations ;
 - l'écoconduite et l'entretien des véhicules (vitesse modérée, pression des pneumatiques) ;
 - une électricité de recharge d'origine renouvelable (photovoltaïque sur le site, par exemple) ;
@@ -188,7 +190,7 @@ m_{\text{béton}} &= 2\,500 \times 1{,}92 \\
 &= 4\,800\ \text{kg}
 \end{aligned}$$
 
-DR1 complété (colonnes contrainte calculée à la Q2.3) :
+DR1 complété (colonne « Contrainte » calculée à la Q2.3) :
 
 | Poteau | Masse volumique (kg·m⁻³) | Section (mm²) | Volume (m³) | Masse (kg) | Contrainte de l'étude (MPa) | Limite élastique (MPa) | Bilan carbone (kg eq CO₂ par tonne) |
 |---|---|---|---|---|---|---|---|
@@ -204,13 +206,13 @@ $$\sigma = \frac{F + m\,g}{S}$$
 
 $$\begin{aligned}
 \sigma_{\text{bois}} &= \frac{19\,600 + 619{,}2 \times 9{,}81}{120\,000} \\
-&= \frac{25\,674}{120\,000} \\
+&= \frac{25\,674{,}352}{120\,000} \\
 &\approx 0{,}214\ \text{MPa}
 \end{aligned}$$
 
 $$\begin{aligned}
 \sigma_{\text{acier}} &= \frac{19\,600 + 753{,}6 \times 9{,}81}{8\,000} \\
-&= \frac{26\,993}{8\,000} \\
+&= \frac{26\,992{,}816}{8\,000} \\
 &\approx 3{,}37\ \text{MPa}
 \end{aligned}$$
 
@@ -269,7 +271,7 @@ Le bois lamellé collé obtient le meilleur total (7 points sur 9) :
 
 - il est le plus léger (619 kg, près de huit fois moins que le béton armé) ;
 - sa limite élastique est la plus faible, mais sa contrainte (0,214 MPa) reste très inférieure à sa contrainte admissible (16 MPa) ;
-- c'est le seul matériau à bilan carbone négatif : il stocke du carbone au lieu d'en émettre.
+- c'est le seul matériau à bilan carbone négatif dans le DR1. Le stockage de carbone dans le bois dépasse les émissions comptabilisées.
 
 Rapporté à la masse de chaque poteau, le bilan carbone vaut :
 
@@ -344,15 +346,15 @@ D'après le DT5, $q_v = S \times v$, donc :
 $$v = \frac{q_v}{S}$$
 
 $$\begin{aligned}
-v &= \frac{5{,}556}{2{,}384} \\
+v &\approx \frac{5{,}556}{2{,}384} \\
 &\approx 2{,}33\ \text{m}\cdot\text{s}^{-1}
 \end{aligned}$$
 
-Le DT5 limite la vitesse de l'air à 4 m·s⁻¹ dans une salle de sport (et à 6 m·s⁻¹ dans les conduits horizontaux, 5 m·s⁻¹ dans les conduits verticaux). **Avec 2,33 m·s⁻¹ < 4 m·s⁻¹, l'équipement ne risque pas de perturber les rencontres sportives par son bruit**, y compris pour les sportifs déficients visuels.
+Le DT5 limite la vitesse de l'air à 4 m·s⁻¹ dans une salle de sport (et à 6 m·s⁻¹ dans les conduits horizontaux, 5 m·s⁻¹ dans les conduits verticaux). **Avec 2,33 m·s⁻¹ < 4 m·s⁻¹, le bruit lié à la vitesse de l'air est peu susceptible de perturber les rencontres sportives**, y compris pour les sportifs déficients visuels.
 
 ### Q3.4
 #### Solution
-- Les particules de magnésie mesurent moins de 10 µm : un filtre PM10, qui ne retient que les particules de diamètre supérieur à 10 µm, ne convient pas. Il faut un filtre PM2,5 ou PM1.
+- Les particules de magnésie étudiées mesurent moins de 10 µm. Le DT6 ne garantit la filtration par un filtre PM10 qu'au-dessus de 10 µm. On cherche donc un filtre PM2,5 ou PM1 pour retenir des particules plus fines.
 - La perte de charge ne doit pas dépasser 100 Pa : les filtres PM1 (UF7, UG7 : 120 Pa) sont exclus ; les filtres PM2,5 (A7, B7 : 85 Pa) conviennent.
 - Le filtre doit occuper la section du caisson, 2 550 × 935 mm, et laisser passer 20 000 m³·h⁻¹ : le A7 (2 550 × 935 × 600 mm, 22 500 m³·h⁻¹) convient ; le B7 (1 250 mm de large, 11 000 m³·h⁻¹) ne couvre que la moitié de la section.
 
@@ -363,10 +365,10 @@ Le DT5 limite la vitesse de l'air à 4 m·s⁻¹ dans une salle de sport (et à 
 **La centrale de traitement d'air retenue est adaptée au bâtiment « CIME »** :
 
 - 3 caissons SIE20 assurent 60 000 m³·h⁻¹, soit plus que les 54 100 m³·h⁻¹ nécessaires dans le cas le plus défavorable (marge d'environ 11 % pour compenser les pertes de charge), avec le nombre minimal de caissons ;
-- la vitesse de l'air, 2,33 m·s⁻¹, reste sous la limite de 4 m·s⁻¹ des salles de sport : pas de nuisance sonore ;
-- les filtres A7 (PM2,5) retiennent les poussières de magnésie de 2,5 à 10 µm avec une perte de charge initiale de 85 Pa, inférieure aux 100 Pa admis.
+- La vitesse de l'air, 2,33 m·s⁻¹, reste sous la limite de 4 m·s⁻¹ des salles de sport, ce qui réduit le risque de bruit d'écoulement.
+- D'après les seuils simplifiés du DT6, les filtres A7 (PM2,5) retiennent les poussières de magnésie de diamètre supérieur à 2,5 µm et inférieur à 10 µm avec une perte de charge initiale de 85 Pa, inférieure aux 100 Pa admis.
 
-Limites : les particules de moins de 2,5 µm ne sont pas retenues, et la perte de charge des filtres augmente avec leur encrassement, ce qui impose leur remplacement périodique.
+Le DT6 ne garantit pas la rétention des particules de 2,5 µm ou moins. La perte de charge augmente avec l'encrassement des filtres, ce qui impose leur remplacement périodique.
 
 ## Partie 4 — Comment matérialiser sur l'aire multisports du bâtiment « CIME » un marquage au sol adapté au handisport ?
 
@@ -400,11 +402,11 @@ P_{\text{FOOT}} &= 8 \times 156 \\
 \end{aligned}$$
 
 $$\begin{aligned}
-N_{\text{alim}} &= \frac{1\,248}{400} \\
-&= 3{,}12
+\frac{1\,248}{400} &= 3{,}12 \\
+N_{\text{alim}} &= 4
 \end{aligned}$$
 
-soit 4 blocs ; et $156/5 = 31{,}2$, soit 32 rubans.
+Il faut aussi 32 rubans de 5 m puisque $156/5 = 31{,}2$.
 
 DR4 complété :
 
@@ -415,14 +417,14 @@ DR4 complété :
 | Hand fauteuil | 217 | 69 440 | 44 (43,4) | $P_{\text{HAND}}$ = 1 736 W | 5 (4,34) |
 | Tennis fauteuil | 147 | 47 040 | 30 (29,4) | $P_{\text{TENNIS}}$ = 1 176 W | 3 (2,94) |
 
-Le raisonnement en courant donne les mêmes nombres de blocs : par exemple $1\,248/24 = 52$ A pour le foot, soit 4 blocs limités à 16,5 A au secondaire.
+Le raisonnement en courant donne les mêmes nombres de blocs : par exemple $1\,248/24 = 52$ A pour le foot, soit 4 blocs limités à 16,5 A au secondaire. À 24 V, la limite de courant correspond à $24 \times 16{,}5 = 396$ W par bloc. Même pour le tennis, cas le plus proche de cette limite, trois tronçons de 49 m demandent chacun 392 W.
 
 ### Q4.3
 #### Solution
 D'après le DT10, la sortie « Stop » est reliée à $V_{cc} = 5$ V par la résistance de tirage $R_1 = 10$ kΩ et à la masse par le bouton poussoir « BP Stop ».
 
 - **BP Stop relâché** : l'interrupteur est ouvert ; l'entrée du microcontrôleur n'absorbe pratiquement aucun courant, donc la tension aux bornes de $R_1$ est nulle et $V_{\text{Stop}} = V_{cc}$, soit 5 V.
-- **BP Stop appuyé** : l'interrupteur relie la sortie à la masse, donc $V_{\text{Stop}} = 0$ V ; $R_1$ limite alors le courant à $5/10\,000 = 0{,}5$ mA.
+- **BP Stop appuyé** : l'interrupteur relie la sortie à la masse, donc $V_{\text{Stop}} = 0$ V ; $R_1$ limite alors le courant à $5/10\,000 = 0{,}0005$ A, soit 0,5 mA.
 
 | État du BP Stop | $V_{\text{Stop}}$ | $NL_{\text{Stop}}$ |
 |---|---|---|
@@ -462,7 +464,7 @@ La variable X verrouille le choix : dès qu'un tracé est allumé, X = 1 et les 
 
 ### Q4.5
 #### Solution
-- **Paramètre pour réduire le nombre de blocs d'alimentation** : la puissance linéique du ruban (8 W·m⁻¹). Un ruban moins puissant, ou une luminosité réduite puisque le ruban est gradable, diminue la puissance à fournir. Comme un seul tracé est allumé à la fois, on peut aussi mutualiser les alimentations entre les aires par les relais statiques du DT9 : 6 blocs dimensionnés pour le basket (2 064 W) suffisent alors, au lieu de 18.
+- **Paramètre pour réduire le nombre de blocs d'alimentation** : la puissance linéique du ruban (8 W·m⁻¹). On peut choisir un ruban qui consomme moins par mètre tout en assurant une visibilité suffisante. Une simple baisse de luminosité peut laisser le courant de pointe inchangé. Comme un seul tracé est allumé à la fois, on peut aussi mutualiser les alimentations entre les aires par les relais statiques du DT9 : 6 blocs dimensionnés pour le basket (2 064 W) suffisent alors au lieu de 18 si l'on répartit la charge entre eux.
 - **Interface homme-machine plus innovante** : un écran tactile, ou une application sur tablette ou smartphone reliée au réseau (Wi-Fi, ou la console de supervision des automates), qui affiche les tracés disponibles ; une commande vocale ou une programmation horaire selon le planning des rencontres sont d'autres possibilités.
 
 ## Partie 5 — Comment le réseau informatique contribue-t-il au fonctionnement des différents systèmes pluritechnologiques du bâtiment « CIME » ?
@@ -536,7 +538,7 @@ DRS1 complété, d'après le diagramme de définition de blocs DTS1 :
 
 | Fonction | Alimenter | Distribuer | Convertir | Transmettre |
 |---|---|---|---|---|
-| Composant | 2 batteries T70 (12 V, 70 A·h) montées en série | Modulateur d'énergie (hacheur, module de puissance) commandé par le boîtier de commande à joystick | Moteur électrique (FD050-240, 24 V) | Réducteur MT050 (rapport 1/29) et roues motrices |
+| Composant | 2 batteries T70 (12 V, 70 A·h) montées en série | Modulateur d'énergie (hacheur, module de puissance) commandé par le boîtier de commande à joystick | Moteurs électriques FD350-240 (24 V), un par roue motrice | Réducteurs MT050 (rapport 1/29) et roues motrices |
 
 Grandeurs entre les modules (l'énergie stockée dans les batteries est chimique) :
 
@@ -567,7 +569,7 @@ E_{\text{bats}} &= Q \times U_{\text{bats}} \\
 
 ### QA.3
 #### Solution
-Puissance moyenne fournie par les batteries pour un match de 0,833 h :
+Si les batteries cèdent toute l'énergie stockée pendant les 0,833 h du match, la puissance moyenne disponible vaut
 
 $$\begin{aligned}
 P_{\text{bat}} &= \frac{E_{\text{bats}}}{t} \\
@@ -579,7 +581,7 @@ Le modèle multiphysique DTS2 indique un rendement du hacheur $\eta_{\text{hach}
 
 $$\begin{aligned}
 P_{\text{u-hach}} &= \eta_{\text{hach}} \times P_{\text{bat}} \\
-&= 0{,}90 \times 2\,017 \\
+&\approx 0{,}90 \times 2\,017 \\
 &\approx 1\,815\ \text{W}
 \end{aligned}$$
 
@@ -592,7 +594,7 @@ Le DTS2 donne pour le moteur droit, à 10 km·h⁻¹ : tension 23,8 V et courant
 $$\begin{aligned}
 P_{\text{a-mot}} &= U \times I \\
 &= 23{,}8 \times 39{,}1 \\
-&\approx 931\ \text{W}
+&= 930{,}58\ \text{W}
 \end{aligned}$$
 
 **Un moteur absorbe environ 931 W.**
@@ -602,14 +604,14 @@ P_{\text{a-mot}} &= U \times I \\
 Un moteur absorbe 931 W alors que 900 W seulement sont disponibles : il manque environ 31 W par moteur (3,4 %). Sur un match de 50 min, les deux moteurs demandent en sortie du hacheur :
 
 $$\begin{aligned}
-E_{\text{moteurs}} &= 2 \times 930{,}6 \times 0{,}833 \\
-&\approx 1\,550\ \text{W}\cdot\text{h}
+E_{\text{moteurs}} &= 2 \times 930{,}58 \times 0{,}833 \\
+&\approx 1\,550{,}35\ \text{W}\cdot\text{h}
 \end{aligned}$$
 
-soit $1\,550/0{,}9 \approx 1\,723$ W·h prélevés sur les batteries, plus que les 1 680 W·h stockés. L'autonomie réelle serait :
+soit $1\,550{,}35/0{,}9 \approx 1\,723$ W·h prélevés sur les batteries, plus que les 1 680 W·h stockés. À vitesse constante, l'autonomie théorique vaut
 
 $$\begin{aligned}
-t_{\text{max}} &= \frac{0{,}9 \times 1\,680}{2 \times 930{,}6} \\
+t_{\text{max}} &= \frac{0{,}9 \times 1\,680}{2 \times 930{,}58} \\
 &\approx 0{,}81\ \text{h}
 \end{aligned}$$
 
@@ -621,7 +623,7 @@ Le diagramme des exigences DTS3 (exigence « Caractéristiques », Id 2.12) impo
 
 $$\boxed{C_{\text{mot}} = 22{,}4\ \text{N}\cdot\text{m}}$$
 
-Motoréducteurs du DTS4 dont le couple de sortie atteint 22,4 N·m :
+On compare les couples de sortie des motoréducteurs du DTS4 au seuil de 22,4 N·m.
 
 | Référence | Couple de sortie (N·m) | Couple ≥ 22,4 N·m | Courant absorbé (A) |
 |---|---|---|---|
@@ -640,7 +642,7 @@ v &= \omega \times \frac{D}{2} \\
 &\approx 2{,}79\ \text{m}\cdot\text{s}^{-1}
 \end{aligned}$$
 
-soit 10 km·h⁻¹.
+soit environ 10 km·h⁻¹.
 
 ### QA.7
 #### Solution
@@ -700,9 +702,9 @@ $$\begin{aligned}
 
 ### QB.3
 #### Solution
-**Pour reculer, le modulateur doit inverser le sens de rotation du moteur en inversant la polarité de la tension appliquée à ses bornes** : le hacheur doit être réversible (structure en pont en H) et appliquer une tension moyenne négative.
+**Pour reculer, le modulateur doit inverser le sens de rotation des deux moteurs.** Dans le modèle simplifié du DTS5, on représente cette inversion par une tension de sortie de polarité opposée, donc de valeur moyenne négative. Pour un moteur sans balais comme le BL 040, c'est l'électronique de commande qui inverse l'ordre d'alimentation des phases. La polarité des batteries reste inchangée.
 
-La vitesse du moteur est proportionnelle à sa tension moyenne d'alimentation (22,5 V pour 10 km·h⁻¹). Pour 3,2 km·h⁻¹ en marche arrière :
+On suppose la vitesse proportionnelle à la tension moyenne (22,5 V pour 10 km·h⁻¹). À 3,2 km·h⁻¹ en marche arrière, on obtient
 
 $$\begin{aligned}
 \lvert\langle V \rangle\rvert &= 22{,}5 \times \frac{3{,}2}{10} \\
@@ -716,15 +718,22 @@ $$\begin{aligned}
 
 **Le rapport cyclique vaut 0,3** : avec une période $T = 1$ ms, la tension vaut −24 V pendant $\alpha T = 0{,}3$ ms, puis 0 V pendant 0,7 ms, d'où une valeur moyenne de −7,2 V.
 
-Tracé à l'échelle demandée (1 cm pour 12 V, 1 cm pour 0,33 ms) : niveau −24 V à −2 cm, durée à −24 V de 0,9 cm, période de 3 cm, valeur moyenne −7,2 V à −0,6 cm.
+À l'échelle demandée (1 cm pour 12 V et 1 cm pour 0,33 ms), placer −24 V à 2 cm sous le zéro et la moyenne −7,2 V à 0,6 cm sous le zéro. Pour chaque période de 3,03 cm environ, tracer 0,91 cm à −24 V puis 2,12 cm à 0 V.
 
 ```text
  V (V)
-    0 -+        +-----------------+        +-----------------+
-       |        |                 |        |                 |
-       |        |                 |        |                 |
-  -24 -+--------+                 +--------+                 +--------
-       0       0,3               1,0      1,3               2,0   t (ms)
+    0  +        +--------------------+        +--------------------+
+       |        |                    |        |                    |
+       |        |                    |        |                    |
+ -7,2  |........|....................|........|....................|
+       |        |                    |        |                    |
+       |        |                    |        |                    |
+       |        |                    |        |                    |
+       |        |                    |        |                    |
+       |        |                    |        |                    |
+       |        |                    |        |                    |
+  -24  +--------+                    +--------+                    +
+       0       0,3                  1,0      1,3                  2,0  t (ms)
 ```
 
 ## Partie C — Comment assurer la recharge des fauteuils roulants électriques lors des compétitions de foot fauteuil ?
@@ -759,7 +768,8 @@ I_{\text{charge}} &= \frac{P}{U} \\
 
 $$\begin{aligned}
 t_{\text{charge}} &= \frac{Q_{\text{bat95}}}{I_{\text{charge}}} \\
-&= \frac{66{,}5}{83{,}3} \\
+&= \frac{66{,}5 \times 24}{2\,000} \\
+&= 0{,}798\ \text{h} \\
 &\approx 0{,}80\ \text{h}
 \end{aligned}$$
 
@@ -767,13 +777,15 @@ t_{\text{charge}} &= \frac{Q_{\text{bat95}}}{I_{\text{charge}}} \\
 
 ### QC.4
 #### Solution
-Un match dure 2 × 20 min, et jusqu'à 50 min avec les deux prolongations de 5 min (durée retenue dans toute l'étude). **Le temps de charge, environ 48 min, est inférieur aux 50 min d'un match : les chargeurs KC204 permettent de recharger les batteries pendant qu'un autre match se déroule**, mais avec une marge très faible (environ 2 min). Si l'autre match s'achève sans prolongation (40 min de jeu), la recharge reste incomplète (environ 56 A·h restitués sur 66,5 A·h) ; les pauses entre les périodes et entre les matchs, non chiffrées par le sujet, apportent une marge supplémentaire. Ce calcul suppose enfin un courant de charge constant jusqu'à la fin, alors que la fin de charge se fait à courant décroissant : le temps réel est un peu plus long.
+Un match dure 2 × 20 min et peut comporter deux prolongations de 5 min. **Les 40 min de jeu réglementaires ne suffisent pas.** À courant constant, le chargeur restitue alors environ 56 A·h sur les 66,5 A·h nécessaires.
+
+**Avec les deux prolongations, les 50 min suffisent en théorie.** Les 48 min de charge laissent environ 2 min de marge. Si le courant diminue en fin de charge, cette marge peut disparaître. Le sujet ne chiffre pas le temps supplémentaire dont on pourrait disposer pendant les pauses.
 
 ## Bilan
 
-- **Développement durable** : le van électrique coûte deux fois moins cher (103,7 € contre 215,6 €) et n'émet pas de GES en roulant (contre 524 kg eq CO₂ pour les cars), mais consomme plus d'énergie primaire (1 717 contre 1 185 kWhep).
+- **Développement durable** : le van électrique coûte environ deux fois moins cher en énergie (103,7 € contre 215,6 €) et n'émet pas de GES en roulant (contre 524 kg eq CO₂ pour les cars), mais consomme plus d'énergie primaire (1 717 contre 1 185 kWhep).
 - **Poteau** : les trois matériaux résistent largement ($\sigma$ de 0,214 à 3,37 MPa) ; le bois lamellé collé, le plus léger (619 kg) et le seul à bilan carbone négatif, est le meilleur compromis (7 points).
 - **Air** : 54 100 m³·h⁻¹ nécessaires, 3 caissons SIE20 (60 000 m³·h⁻¹), vitesse 2,33 m·s⁻¹ < 4 m·s⁻¹, filtres A7 PM2,5 (85 Pa).
 - **Plancher lumineux** : 4, 6, 5 et 3 blocs de 400 W pour le foot, le basket, le hand et le tennis fauteuil ; bouton Stop actif à l'état bas ; algorithme verrouillé par la variable X.
 - **Réseau** : 248 adresses libres en 172.16.3.0/24 ; sous-réseau sécurité 172.16.2.0, diffusion 172.16.2.255 ; ordinateur du technicien 54:BF:64:87:72:97 et 172.16.1.10 ; sans routeur, communication seulement au sein d'un même sous-réseau.
-- **Fauteuil** : 1 680 W·h stockés, insuffisants avec les moteurs d'origine (931 W absorbés pour 900 W disponibles) ; le BL 040 (723,5 W·h par match) est compatible, avec le hacheur D51086 ; $\alpha = 0{,}94$ à 10 km·h⁻¹, $\alpha = 0{,}3$ en marche arrière à 3,2 km·h⁻¹ ; recharge de 66,5 A·h en environ 48 min, juste compatible avec la durée d'un match.
+- **Fauteuil** : 1 680 W·h stockés, insuffisants avec les moteurs d'origine (931 W absorbés pour 900 W disponibles) ; le BL 040 (723,5 W·h par match) est compatible, avec le hacheur D51086 ; $\alpha = 0{,}9375$ à 10 km·h⁻¹, $\alpha = 0{,}3$ en marche arrière à 3,2 km·h⁻¹ ; recharge de 66,5 A·h en environ 48 min, soit plus que les 40 min réglementaires, mais moins que les 50 min avec prolongations, à courant constant.
