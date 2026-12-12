@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-L’épreuve dure 3 heures et comporte 34 questions en quatre parties indépendantes : arbre binaire de recherche (Q1–Q11), gestion de la mémoire par marquage et balayage (Q12–Q18), skip list (Q19–Q29) et analyse syntaxique (Q30–Q34). Les clefs sont des chaînes C et les valeurs des `int`. Les programmes ci-dessous utilisent les types et les en-têtes admis par le sujet ; en cas d’échec d’une allocation, ils arrêtent le programme.
+L’épreuve dure 3 heures et comporte 34 questions en quatre parties indépendantes : arbre binaire de recherche (Q1–Q11), gestion de la mémoire par marquage et balayage (Q12–Q18), skip list (Q19–Q29) et analyse syntaxique (Q30–Q34). Les clefs sont des chaînes C et les valeurs des `int`. Les programmes ci-dessous utilisent les types et les en-têtes admis par le sujet. Les assertions sont supposées actives pour arrêter le programme en cas d’échec d’une allocation.
 
 ## Partie I — Implémentation par un arbre binaire de recherche
 
@@ -28,7 +30,7 @@ char* copie_chaine(char* chaine) {
     assert(chaine != NULL);
     size_t taille = strlen(chaine) + 1;
     char* copie = malloc(taille);
-    if (copie == NULL) abort();
+    assert(copie != NULL);
     strcpy(copie, chaine);
     return copie;
 }
@@ -44,7 +46,7 @@ abrNoeud* abr_creer_noeud(char* clef, int valeur,
                           abrNoeud* fils_gauche, abrNoeud* fils_droit) {
     assert(clef != NULL);
     abrNoeud* n = malloc(sizeof *n);
-    if (n == NULL) abort();
+    assert(n != NULL);
     n->clef = copie_chaine(clef);
     n->valeur = valeur;
     n->fils_gauche = fils_gauche;
@@ -59,11 +61,12 @@ Le nouveau nœud possède sa propre clef ; seuls les pointeurs vers les sous-arb
 #### Solution
 
 ```c
-static int hauteur(abrNoeud* n) {
+int hauteur(abrNoeud* n) {
     if (n == NULL) return -1;
     int g = hauteur(n->fils_gauche);
     int d = hauteur(n->fils_droit);
-    return 1 + (g > d ? g : d);
+    if (g > d) return 1 + g;
+    return 1 + d;
 }
 
 int abr_equilibre(abrNoeud* noeud) {
@@ -82,11 +85,15 @@ Les deux calculs de hauteur visitent ensemble tous les descendants de la racine,
 ### Q7
 #### Solution
 
-Soit $m_h$ la taille minimale à hauteur $h$. On a $m_{-1}=0$ et $m_0=1$. Pour $h\geq 1$, un fils a hauteur $h-1$ et l’autre a au moins hauteur $h-2$. Le minimum est atteint en prenant deux sous-arbres minimaux de ces hauteurs. Ainsi :
+Soit $m_h$ la taille minimale à hauteur $h$. On a $m_{-1}=0$ et $m_0=1$. La suite est strictement croissante, car tout arbre équilibré non vide contient, outre sa racine, un sous-arbre équilibré de hauteur immédiatement inférieure.
+
+Pour $h\geq 1$, un fils a hauteur $h-1$ et l’autre a au moins hauteur $h-2$. Le minimum est donc atteint en prenant deux sous-arbres minimaux de hauteurs respectives $h-1$ et $h-2$. On obtient
 
 $$m_h=1+m_{h-1}+m_{h-2}.$$
 
-La suite $m_h+1$ vérifie la récurrence de Fibonacci. Avec $F_0=0$ et $F_1=1$, les conditions initiales donnent **$m_h=F_{h+3}-1$**. En notant $\varphi=(1+\sqrt{5})/2$, on obtient, lorsque $h$ tend vers l’infini :
+La suite $m_h+1$ vérifie la récurrence de Fibonacci. Avec $F_0=0$ et $F_1=1$, les conditions initiales donnent **$m_h=F_{h+3}-1$**.
+
+Posons $\varphi=(1+\sqrt{5})/2$ et $\psi=(1-\sqrt{5})/2$. La suite de terme $(\varphi^j-\psi^j)/\sqrt{5}$ vérifie la récurrence et les conditions initiales de $F_j$. Comme $|\psi|<1<\varphi$, on obtient, lorsque $h$ tend vers l’infini,
 
 $$\boxed{m_h\sim\frac{\varphi^{h+3}}{\sqrt{5}}}$$
 
@@ -117,7 +124,7 @@ Le signe de `c` désigne l’unique sous-arbre susceptible de contenir la clef. 
 ### Q10
 #### Solution
 
-La recherche effectue au plus $h+1$ comparaisons, soit **$O(\log(N+1))$ comparaisons** sur un arbre équilibré. Cet ordre est atteint dans le pire cas. Si l’on compte les caractères et si la clef cherchée est de longueur $L$, le temps est majoré par $O((L+1)\log(N+1))$.
+La recherche effectue au plus $h+1$ comparaisons, soit **$O(\log(N+1))$ comparaisons** sur un arbre équilibré. Cet ordre est atteint en cherchant une feuille de profondeur $h$, car $N\leq 2^{h+1}-1$. Si l’on compte les caractères et si la clef cherchée est de longueur $L$, le temps est majoré par $O((L+1)\log(N+1))$.
 
 ### Q11
 #### Solution
@@ -129,12 +136,10 @@ La recherche effectue au plus $h+1$ comparaisons, soit **$O(\log(N+1))$ comparai
 ### Q12
 #### Solution
 
-On marque $a_0$, $b_1$ et tous leurs descendants par les liens de fils, jamais leurs ancêtres du seul fait de cette parenté. Sous la lecture suggérée par la disposition de la figure 1, où les autres descendants de $a_0$ sont $a_1,a_2,a_3$ et ceux de $b_1$ sont $b_2,b_3$, on obtient :
+On marque $a_0$, $b_1$ et tous leurs descendants en suivant les flèches de la figure 1. On atteint notamment $a_3$ par $a_2$.
 
 - **marqués** : $a_0,a_1,a_2,a_3,b_1,b_2,b_3$ ;
 - **libérés** : $b_0,b_4,c_0,c_2$.
-
-Les noms sont visibles dans l’extraction, mais pas les traits : l’énumération est sous cette réserve. La règle certaine est de libérer le complément de l’ensemble atteint.
 
 Pour $R$ nœuds distincts atteignables et $A$ nœuds alloués, le **marquage coûte $\Theta(1+R)$** avec un nombre borné de racines, et le **balayage coûte $\Theta(1+A)$**. On suppose les opérations de libération élémentaires à coût constant.
 
@@ -145,7 +150,7 @@ Pour $R$ nœuds distincts atteignables et $A$ nœuds alloués, le **marquage co�
 rmListeMemoire* rm_inserer_tete(abrNoeud* element, rmListeMemoire* liste) {
     assert(element != NULL);
     rmListeMemoire* m = malloc(sizeof *m);
-    if (m == NULL) abort();
+    assert(m != NULL);
     m->element = element;
     m->suivant = liste;
     return m;
@@ -160,8 +165,8 @@ L’ancienne liste n’est pas modifiée ; l’insertion prend un **temps consta
 ```c
 RM* rm_creer_rm(void) {
     RM* r = malloc(sizeof *r);
-    if (r == NULL) abort();
-    for (int i = 0; i < MAX_NB_ARBRES; ++i)
+    assert(r != NULL);
+    for (int i = 0; i < MAX_NB_ARBRES; i = i + 1)
         r->arbres[i] = NULL;
     r->nb_elements = 0;
     r->premierElement = NULL;
@@ -229,7 +234,7 @@ L’ordre des maillons survivants est inversé, ce qui est sans incidence sur le
 int sl_rechercher(slListe* liste, char* clef) {
     assert(liste != NULL && liste->sentinelle != NULL && clef != NULL);
     slNoeud* courant = liste->sentinelle;
-    for (int i = liste->niveau_actuel; i >= 0; --i) {
+    for (int i = liste->niveau_actuel; i >= 0; i = i - 1) {
         slNoeud* s = courant->suivant_par_niveau[i];
         while (s != NULL && strcmp(s->clef, clef) < 0) {
             courant = s;
@@ -248,7 +253,9 @@ On ne franchit que des clefs strictement inférieures à la cible. Le successeur
 ### Q20
 #### Solution
 
-La fonction renvoie un niveau $H$ compris entre $0$ et $M$, où $M$ désigne `MAX_NIVEAU`. Avec des parités indépendantes et équiprobables, atteindre le niveau $k$ exige $k$ tirages impairs successifs. Donc $\Pr(H\geq k)=2^{-k}$ pour $0\leq k\leq M$. La loi exacte est :
+La fonction renvoie un niveau $H$ compris entre $0$ et $M$, où $M$ désigne `MAX_NIVEAU`.
+
+Avec des parités indépendantes et équiprobables, atteindre le niveau $k$ exige $k$ tirages impairs successifs. Donc $\Pr(H\geq k)=2^{-k}$ pour $0\leq k\leq M$. On en déduit la loi exacte.
 
 $$\Pr(H=k)=
 \begin{cases}
@@ -262,8 +269,8 @@ C’est une **loi géométrique du nombre de succès avant le premier échec, pl
 #### Solution
 
 ```c
-if (nouveau_noeud == NULL) abort();
-for (int i = liste->niveau_actuel; i >= 0; --i) {
+assert(nouveau_noeud != NULL);
+for (int i = liste->niveau_actuel; i >= 0; i = i - 1) {
     slNoeud* s = courant->suivant_par_niveau[i];
     while (s != NULL && strcmp(s->clef, clef) < 0) {
         courant = s;
@@ -279,7 +286,7 @@ Pour une clef nouvelle, chaque case mémorise son prédécesseur au niveau consi
 #### Solution
 
 ```c
-for (int i = liste->niveau_actuel + 1; i <= niveau; ++i)
+for (int i = liste->niveau_actuel + 1; i <= niveau; i = i + 1)
     noeuds_a_mettre_a_jour[i] = liste->sentinelle;
 liste->niveau_actuel = niveau;
 ```
@@ -290,7 +297,7 @@ Dans les niveaux nouvellement ouverts, le seul prédécesseur possible est la se
 #### Solution
 
 ```c
-for (int i = 0; i <= niveau; ++i) {
+for (int i = 0; i <= niveau; i = i + 1) {
     slNoeud* pred = noeuds_a_mettre_a_jour[i];
     nouveau_noeud->suivant_par_niveau[i] = pred->suivant_par_niveau[i];
     pred->suivant_par_niveau[i] = nouveau_noeud;
@@ -329,23 +336,37 @@ En sommant les probabilités d’atteindre chaque étage, on obtient la formule 
 
 $$\boxed{\mathbb E[H_n]=\sum_{k=1}^{M}\left[1-(1-2^{-k})^n\right]}$$
 
-Sans plafond, la somme va à l’infini. Posons $m=\lfloor\log_2 n\rfloor$. Jusqu’à $m$, le déficit de chaque terme par rapport à 1 est au plus $\exp(-2^{m-k})$, de somme bornée. Au-delà de $m$, la somme des termes est au plus $\sum_{k>m}n2^{-k}<2$. Ainsi, **$\mathbb E[H_n]=\log_2 n+O(1)$** sans plafond ou si $M\geq m$. En revanche, pour $M$ fixé et $n$ tendant vers l’infini, l’espérance tend vers $M$.
+Sans plafond, on somme sur tous les entiers $k\geq1$. Posons $m=\lfloor\log_2 n\rfloor$.
+
+Pour $1\leq k\leq m$, l’inégalité $1-x\leq e^{-x}$ majore le déficit du terme par rapport à 1 par $\exp(-2^{m-k})$. La somme des déficits est bornée par une série géométrique, car $2^j\geq j+1$ pour tout entier $j\geq0$.
+
+Au-delà de $m$, on majore la probabilité d’atteindre l’étage $k$ par la somme des probabilités individuelles, soit $n2^{-k}$. Leur somme sur ces étages vaut $n2^{-m}<2$.
+
+Ainsi, **$\mathbb E[H_n]=\log_2 n+O(1)$** sans plafond ou si $M\geq m$. En revanche, pour $M$ fixé et $n$ tendant vers l’infini, l’espérance tend vers $M$.
 
 ### Q28
 #### Solution
 
-Pour une cible fixée, lisons le chemin à rebours au niveau $k$. Depuis le dernier prédécesseur de la cible, on recule jusqu’à un nœud promu au niveau $k+1$ ou jusqu’à la sentinelle. Hors effet de bord, le nombre moyen d’essais, nœud promu compris, vaut $1/p$, soit **2 nœuds examinés** ; le nombre moyen de liens horizontaux effectivement suivis vaut $(1-p)/p$, soit **1 déplacement**. La sentinelle peut raccourcir ce trajet.
+Fixons une cible indépendante des tirages, précédée de $r$ clefs strictement plus petites au niveau 0. Notons $X_k$ le nombre de déplacements horizontaux de Q19 au niveau $k$, nul si celui-ci est absent. Supposons d’abord les promotions possibles au-delà de cet étage.
 
-Le **coût horizontal moyen est donc $O(1)$ par niveau** dans le modèle non plafonné. Au dernier niveau imposé par un plafond, il n’y a pas de promotion suivante ; on peut devoir y parcourir les $n2^{-M}$ éléments présents en moyenne.
+Fixons la liste des $b$ prédécesseurs présents en $k$. À rebours, on recule jusqu’au premier promu ou jusqu’à la sentinelle. Pour $1\leq j\leq b$, on fait au moins $j$ pas si et seulement si les $j$ derniers prédécesseurs ne sont pas promus. Par indépendance, le nombre moyen de pas pour cette liste vaut $\sum_{j=1}^{b}2^{-j}=1-2^{-b}$.
+
+Or $2^{-b}$ est aussi la probabilité qu’aucun de ces prédécesseurs ne soit promu. En faisant la moyenne sur les listes possibles, on obtient donc 1 moins la probabilité qu’aucune des $r$ clefs n’atteigne le niveau $k+1$, soit
+
+$$\boxed{\mathbb E[X_k]=1-(1-2^{-(k+1)})^r}.$$
+
+Hors effet de bord, cela donne **un déplacement** en moyenne, ou **deux nœuds examinés** en comptant le premier promu dans le parcours à rebours. Le coût horizontal moyen est donc **$O(1)$ par niveau** sans plafond.
+
+Au niveau maximal imposé $M$, on part de la sentinelle et on franchit tous les prédécesseurs présents. D’après Q26, $\mathbb E[X_M]=r2^{-M}$.
 
 ### Q29
 #### Solution
 
-La recherche descend en moyenne $\Theta(\log(n+1))$ niveaux. Le nombre moyen de déplacements horizontaux à un niveau $k$ est majoré à la fois par 1 et par $\mathbb E[N_k]$. La somme des $\min(1,n2^{-k})$ est logarithmique : jusqu’à $\lfloor\log_2 n\rfloor$ chaque terme est au plus 1, puis la queue est géométrique. En comptant aussi les descentes :
+Sans plafond, la recherche descend en moyenne $\Theta(\log(n+1))$ niveaux. Le nombre moyen de déplacements horizontaux à un niveau $k$ est majoré à la fois par 1 et par $\mathbb E[N_k]$. La somme des $\min(1,n2^{-k})$ est logarithmique : jusqu’à $\lfloor\log_2 n\rfloor$ chaque terme est au plus 1, puis la queue est géométrique. En comptant aussi les tests de fin de niveau et les descentes de Q19, on obtient à coût unitaire par comparaison
 
 $$\boxed{\text{Temps moyen de recherche : }\Theta(\log(n+1))}$$
 
-Ce résultat, en comparaisons, vaut dans le modèle théorique de Q27–Q28 ou avec un plafond assez haut, par exemple $M\geq\lceil\log_2 n\rceil$. Avec un plafond fixe trop bas, une recherche au-delà de la dernière clef parcourt tout le niveau $M$ s’il est non vide : le temps moyen peut alors être linéaire en $n$.
+Ce résultat vaut dans le modèle théorique de Q27–Q28 ou avec un plafond assez haut, par exemple $M\geq\lceil\log_2 n\rceil$. Avec un plafond fixe trop bas, une recherche au-delà de la dernière clef parcourt tout le niveau $M$ s’il est non vide : le temps moyen peut alors être linéaire en $n$.
 
 ## Partie IV — Analyse syntaxique
 
@@ -402,16 +423,17 @@ T
 
 L’état initial est `I`, le seul état acceptant est `F`, et `P` est un puits. Voici la table ; tout caractère hors des colonnes indiquées mène également à `P`.
 
-| État | `{` | `a`–`z` | `:` | `0` | `1`–`9` | `,` | `}` |
-|---|---|---|---|---|---|---|---|
-| I | A | P | P | P | P | P | P |
-| A | P | C | P | P | P | P | P |
-| C | P | C | V | P | P | P | P |
-| V | P | P | P | Z | D | P | P |
-| Z | P | P | P | P | P | A | F |
-| D | P | P | P | D | D | A | F |
-| F | P | P | P | P | P | P | P |
-| P | P | P | P | P | P | P | P |
+```text
+État   {   a-z   :   0   1-9   ,   }
+I      A   P     P   P   P     P   P
+A      P   C     P   P   P     P   P
+C      P   C     V   P   P     P   P
+V      P   P     P   Z   D     P   P
+Z      P   P     P   P   P     A   F
+D      P   P     P   D   D     A   F
+F      P   P     P   P   P     P   P
+P      P   P     P   P   P     P   P
+```
 
 `A` exige une première lettre, `C` lit la suite de la clef, `V` exige un premier chiffre. `Z` termine nécessairement la valeur zéro ; `D` autorise la prolongation d’une valeur ayant commencé par un chiffre non nul. Après une virgule, un nouveau couple est obligatoire. L’automate est **déterministe, sans transition vide**, et n’accepte qu’à la fin de l’entrée.
 
@@ -420,15 +442,16 @@ L’état initial est `I`, le seul état acceptant est `F`, et `P` est un puits.
 
 Après `I`, chaque état du tableau correspond à un caractère consommé.
 
-| Mot | États successifs | Décision |
-|---|---|---|
-| `{code:102}` | `I A C C C C V D D D F` | accepté |
-| `{v:0}` | `I A C V Z F` | accepté |
-| `{a:1,b:2}` | `I A C V D A C V D F` | accepté |
-| `{james:007}` | `I A C C C C C V Z P P P` | rejeté |
+```text
+Mot             États successifs          Décision
+{code:102}      I A C C C C V D D D F     accepté
+{v:0}           I A C V Z F               accepté
+{a:1,b:2}       I A C V D A C V D F       accepté
+{james:007}     I A C C C C C V Z P P P   rejeté
+```
 
 Dans le dernier cas, **le deuxième `0` déclenche l’entrée dans `P`** ; l’état final de l’exécution est `P`.
 
 ## Bilan
 
-L’ABR équilibré donne une garantie logarithmique dans le pire cas ; la skip list donne une garantie logarithmique en moyenne sous le modèle de promotions indépendantes. Le ramasse-miettes sépare la découverte des nœuds vivants du parcours de toutes les allocations. Enfin, la distinction entre zéro isolé et entier commençant par un chiffre non nul se traduit aussi bien par deux productions que par deux états distincts.
+L’ABR équilibré donne une garantie logarithmique dans le pire cas ; la skip list donne une garantie logarithmique en moyenne sous le modèle de promotions indépendantes sans plafond. Le ramasse-miettes sépare la découverte des nœuds vivants du parcours de toutes les allocations. Enfin, la distinction entre zéro isolé et entier commençant par un chiffre non nul se traduit aussi bien par les productions de $V$ que par les états `Z` et `D`.
