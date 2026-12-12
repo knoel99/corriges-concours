@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de droit et économie du 17 juin 2026 dure quatre heures et a un coefficient de 16. Il faut traiter les deux parties, chacune sur 10 points, et indiquer clairement laquelle on traite. Leur ordre est libre.
@@ -52,7 +54,9 @@ En vertu de l’article L221-18 du Code de la consommation, un consommateur qui 
 
 Il faut ensuite vérifier l’exception de l’article L221-28, 3°. Elle vise les biens confectionnés selon les spécifications du consommateur ou nettement personnalisés. Dans l’arrêt du 17 janvier 2018, le juge avait relevé que la couleur de la carrosserie et l’option de sécurité n’avaient nécessité aucun travail spécifique du vendeur. La Cour de cassation a rejeté le pourvoi contre cette décision. Romain peut donc soutenir que la couleur rose est, pour les appareils et les ustensiles, une simple option standard. Le texte avec les prénoms et l’anniversaire du couple est, lui, une personnalisation des ballons et des banderoles.
 
-**Romain peut faire valoir la rétractation pour les produits standards, si leur vente est dissociable de celle des articles personnalisés, et demander la restitution de la part de l’acompte afférente aux premiers.** Le prix de chaque groupe de biens est nécessaire pour établir cette part. Pour les biens livrés, la rétractation entraîne en principe leur retour. L’article L221-24 prévoit un remboursement sous quatorze jours à compter de l’information du professionnel. En cas de retour et sauf si le professionnel propose de récupérer les biens lui-même, le remboursement peut être différé jusqu’à leur récupération ou jusqu’à ce que l’acheteur fournisse une preuve d’expédition, selon le premier événement.
+Romain a d’abord choisi le matériel, puis ajouté les décorations. Les appareils et les ustensiles peuvent être utilisés sans les ballons ni les banderoles. Ces deux éléments lui permettent de défendre le caractère dissociable des achats malgré la commande unique. L’article L221-24 impose de restituer toutes les sommes versées pour la vente dont le consommateur se rétracte. L’acompte, qui constitue une avance sur le prix, en fait partie.
+
+**Romain peut faire valoir la rétractation pour les produits standards, si leur vente est dissociable de celle des articles personnalisés, et demander la restitution de la part de l’acompte afférente aux premiers.** Le prix de chaque groupe de biens est nécessaire pour établir cette part. Pour les biens livrés, la rétractation entraîne en principe leur retour. Le vendeur doit rembourser Romain sans retard injustifié, au plus tard quatorze jours après avoir été informé de la rétractation. En cas de retour et sauf si le professionnel propose de récupérer les biens lui-même, le remboursement peut être différé jusqu’à leur récupération ou jusqu’à ce que l’acheteur fournisse une preuve d’expédition, selon le premier événement.
 
 > [!PIEGE]
 > La réception fixe le point de départ du calcul du délai pour une vente de biens. La notification peut être faite avant la livraison. Pour calculer la somme restituée, vérifiez ensuite à quels articles la rétractation s’applique.
@@ -71,7 +75,7 @@ La société peut invoquer la **force obligatoire du contrat** prévue par l’a
 
 La SARL dispose d’un argument décisif pour les ballons et banderoles. Romain a demandé une inscription composée pour son anniversaire de mariage. Ces biens sont nettement personnalisés et entrent dans l’exception de l’article L221-28, 3°. La société peut aussi faire valoir que la commande obéissait à un thème commun. Pour les enceintes, les micros et le matériel de cuisine, elle doit cependant établir que le rose résulte d’une confection sur demande ou d’une personnalisation nette. Le choix d’un modèle déjà disponible en rose reste une sélection dans le catalogue. FIESTAFUN aurait un argument supplémentaire si elle était en mesure de produire un bon de fabrication établissant une finition effectuée spécialement à la demande du client.
 
-**La SARL peut demander le paiement du solde des biens personnalisés à la réception.** En cas de défaut de paiement d’une somme exigible après livraison, l’article 1217 du Code civil lui permet de poursuivre l’exécution de l’obligation de payer. Elle pourrait obtenir l’intégralité des 4 000 € si elle établissait que tous les articles relèvent de l’exception. Si la rétractation est valable pour les articles standards dissociables, le solde doit être calculé à partir du prix des seuls articles maintenus, après prise en compte des sommes versées à valoir sur leur prix.
+**La SARL peut demander le paiement du solde des biens personnalisés à la réception.** Si Romain ne règle pas la somme exigible, la société peut le mettre en demeure de payer, c’est-à-dire lui demander formellement de régler sa dette. Si le défaut de paiement persiste, elle peut demander en justice l’exécution forcée de l’obligation de payer (articles 1217 et 1221 du Code civil). Elle pourrait obtenir l’intégralité des 4 000 € si elle établissait que tous les articles relèvent de l’exception. Si la rétractation est valable pour les articles standards dissociables, le solde doit être calculé à partir du prix des seuls articles maintenus, après prise en compte des sommes versées à valoir sur leur prix.
 
 > [!METHODE]
 > Construisez d’abord l’argument du vendeur à partir du contrat et de ses preuves. Testez ensuite sa portée bien par bien. L’exception à la rétractation peut ainsi être établie pour certains articles et rester incertaine pour d’autres.
@@ -162,11 +166,13 @@ $$
 
 Cela représente **environ 2,23 milliards d’euros d’investissement public** sur le périmètre du schéma. En intégrant les investissements privés complémentaires et le financement des promoteurs pour les villages olympique et des médias, **le total public et privé atteint 4,43 milliards d’euros**.
 
-Pendant les Jeux, la billetterie, le transport, la restauration et l’hébergement des visiteurs peuvent soutenir la production de services. L’impulsion s’atténue lorsque l’événement se termine. De plus, la hausse des tarifs, l’affluence et les transports chargés peuvent conduire les touristes habituels à renoncer à leur séjour ou à le reporter. Cet **effet d’éviction touristique** réduit le surcroît de demande lié aux visiteurs venus pour les Jeux.
+Pendant les Jeux, la billetterie, le transport, la restauration et l’hébergement des visiteurs peuvent soutenir la production de services. Si les travaux et l’accueil des visiteurs entraînent une production supplémentaire en France, la valeur ajoutée qui en résulte contribue à la croissance du PIB français en volume. L’impulsion s’atténue lorsque l’événement se termine. De plus, la hausse des tarifs, l’affluence et les transports chargés peuvent conduire les touristes habituels à renoncer à leur séjour ou à le reporter. Cet **effet d’éviction touristique** réduit le surcroît de demande lié aux visiteurs venus pour les Jeux.
 
 L’annexe 5 donne l’exemple du Royaume-Uni. Son **PIB réel a augmenté de 1,0 %** au troisième trimestre 2012. La **contribution estimée des JOP de Londres est de 0,2 à 0,4 point** sur cette croissance. Le taux mesure la progression du PIB et le nombre de points mesure la part de cette progression attribuée aux Jeux. L’annexe est une note de conjoncture publiée avant les Jeux de Paris. Elle permet d’illustrer une impulsion temporaire comparable par son mécanisme, tandis que son ampleur en France demande des données propres à l’économie française.
 
 À long terme, les effets dépendent de l’**héritage**. Des équipements sportifs fréquentés, des bâtiments reconvertis ou des aménagements utiles aux habitants peuvent rendre des services et soutenir l’activité après la fin des épreuves. La visibilité acquise peut également renforcer l’attractivité pour de futurs visiteurs ou événements. Ces gains sont conditionnés par le taux d’utilisation des équipements, leur entretien et l’augmentation effective de la fréquentation touristique. L’annexe 5 souligne que les retombées touristiques significatives varient selon les pays et les manifestations.
+
+Un site reconverti peut, par exemple, fournir le même volume de services supplémentaires chaque année. Ce gain peut maintenir le PIB français à un niveau plus élevé sans pour autant relever durablement son taux de croissance.
 
 > [!METHODE]
 > Les investissements sont des montants en euros et la croissance est une variation du PIB en volume. Pour passer de l’un à l’autre dans un raisonnement, expliquez quel travail ou quelle production supplémentaire la dépense déclenche, puis sur quelle période.
