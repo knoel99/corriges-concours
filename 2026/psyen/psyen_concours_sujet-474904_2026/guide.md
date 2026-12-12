@@ -1,77 +1,79 @@
-# PsyEN Concours — Sujet 474904 2026 · Corrigé guidé
+# PsyEN Concours — Sujet 474904 · Session 2017 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Concours externe de recrutement de psychologues de l'éducation nationale (PsyEN), session 2026, sujet 474904 — épreuve écrite de dossier (code de copie porté sur le sujet tel qu'extrait en texte : « PSE ENE 2 - PSI ENI 1 »).
+Concours externe et interne de recrutement de psychologues de l'éducation nationale (PsyEN), session 2017. Étude de dossier portant sur l'exercice de la fonction de psychologue de l'éducation nationale dans le système éducatif (PSE ENE 2 – PSI ENI 1). L'épreuve dure quatre heures.
 
-**La mise en situation.** Le dossier s'ouvre sur un **compte-rendu professionnel réel (exemple) de bilan psychologique destiné à la MDPH** : Caroline Delcourt, psychologue de l'éducation nationale au RASED de Belle-Isle en Terre, rend compte au psychologue de la MDPH (document confidentiel, 14.10.2016) des entretiens et du bilan de **Noé Dupond**, né le 19.07.2005, élève de CM2 (cycle III), dans la réflexion sur son orientation à l'issue du premier degré. Sont ensuite joints les **documents administratifs de la demande de compensation** : le formulaire GEVA-Sco « réexamen » (arrêté du 6 février 2015, NOR MENE1502719A) avec la rubrique « aide humaine » (items 2.2, 2.5, 2.6, 2.7 cochés), l'emploi du temps de l'AVS (tableau vide dans l'extraction) et le texte de l'arrêté et de l'introduction du guide GEVA-Sco (articles R. 146-26 et R. 146-29 du code de l'action sociale et des familles, article L. 112-2-1 du code de l'éducation).
+**La mise en situation.** Le tuteur d'un PsyEN stagiaire sollicite son avis. Les parents de Noé souhaitent une scolarité adaptée avec un accompagnement global. Les deux psychologues ont déjà échangé et veulent rencontrer ensemble les équipes de l'école et du collège. Ils ont à préparer une proposition pour la famille au début du CM2, sans arrêter prématurément l'orientation.
 
-**Le dossier documentaire, volet par volet.**
+**Lire les trois pièces ensemble.** Le compte rendu confidentiel du 14 octobre 2016, destiné au psychologue de la MDPH, décrit les conduites de Noé en entretien et au bilan. Les sept pages du GEVA-Sco permettent de les confronter à son autonomie en classe, aux aides réellement apportées et aux souhaits des parents. L'arrêté du 6 février 2015 précise la portée du formulaire.
 
-- **Compte-rendu** : entretiens avec les parents (10.09.16 et 8.10.16), entretiens avec Noé et bilan (14.09.16, 3 et 7.10.16 : dessins, WISC IV, Dame de Fay), synthèse avec l'enseignante Mme Debroize, réunion d'équipe éducative (7.10.2016) ; parcours (difficultés au CP, orthophonie, maintien en CM1, résultats moyens), difficultés persistantes à l'écrit (geste graphique, inhibition, professeur en surnombre), suivi pédopsychiatrique mensuel ; comportement en entretien (calme, disponible, fatigable au WISC IV) ; projet de 6ème et souhait de rester avec ses amis (Lannion public / Guingamp privé) ; WISC IV hétérogène (à 95 % : ICV 94-111, IRP 97-115, IMT 72-89, IVT 87-107), échelle totale non pertinente ; dessins schématiques sans éléments de protection (Dame de Fay) mais consigne respectée, temps long ; subtest « Code » réussi et rapide (pas d'enjeu scolaire) ; mémoire de travail décalée pénalisant la disponibilité en classe ; vulnérabilité émotionnelle en cas de difficulté scolaire.
-- **GEVA-Sco réexamen et arrêté du 6-2-2015** : GEVA-Sco comme document unique d'échange entre l'Éducation nationale et la MDPH (remplace accompagnement, matériel adapté, orientation) ; seules les informations utiles y figurent, « sans objet » sinon ; GEVA-Sco « première demande » (saisine par l'élève majeur ou les responsables légaux, art. 1) et « réexamen » (évaluation au moins annuelle du PPS par l'équipe de suivi de la scolarisation, art. L. 112-2-1 C. éduc., art. 2 de l'arrêté) ; évaluation par l'équipe pluridisciplinaire (R. 146-29 CASF).
+**Organisation de la réponse.** Après une brève présentation des structures, traiter les trois questions de la page 3 dans l'ordre. Réserver du temps à la comparaison des quatre parcours et à l'entretien avec la famille. Dans chaque réponse, distinguer les apports des deux spécialités et montrer ce que Noé pourra apprendre plus durablement au cours du cycle 3.
 
-**Découpage et notions mobilisées** — quatre questions enchaînées : analyse de la situation et de la demande (Q1) ; interprétation du bilan et de ses limites (Q2) ; cadre juridique, déontologie et précautions du compte-rendu à la MDPH (Q3) ; GEVA-Sco réexamen, missions de l'aide humaine et recommandations de scolarisation (Q4). Notions : bilan psychologique (WISC IV, intervalles de confiance, hétérogénéité, QIT non pertinent), test projectif (Dame de Fay), mémoire de travail et fonctions exécutives, déontologie (secret professionnel, code de 1996), MDPH/CDAPH, GEVA-Sco, PPS, loi du 11 février 2005, aide humaine (AVS/AESH), PAP, orientation école-collège.
+**Problématique possible.** En CM2 après un maintien en CM1, Noé analyse correctement un problème qu'on lui lit, mais il a besoin d'aide pour lire l'énoncé et rédiger sa réponse. Comment lui permettre de poursuivre les apprentissages du cycle 3 tout en gagnant en autonomie à l'écrit ?
 
-**Difficulté et gestion du temps** : l'épreuve exige de ne pas réduire Noé à une étiquette (ni « dys », ni « handicap », ni « simple inhibition ») et de tenir ensemble les trois registres — clinique (le bilan), administratif (MDPH/GEVA-Sco) et professionnel (rôle du PsyEN). On conseille de structurer chaque réponse par registres (faits / interprétations / recommandations) et par publics (élève, famille, équipe éducative, MDPH).
-
-**Pièges à éviter** : calculer un QI total malgré l'hétérogénéité annoncée ; confondre le compte-rendu (faits + interprétations) et un diagnostic médical ; oublier le consentement des responsables légaux et le principe « informations strictement utiles » ; inventer un emploi du temps d'AVS que le formulaire ne renseigne pas ; confondre GEVA-Sco première demande et réexamen.
-
-**Limite de la source** : dans l'extraction texte `sujet.txt`, le sujet s'arrête en page 10, au début de l'introduction du guide GEVA-Sco ; la page portant les questions de l'épreuve n'est pas extraite (image). La décomposition en Q1–Q4 retenue ci-dessous est **déduite du dossier lisible**, selon la structure usuelle de cette épreuve de dossier ; elle devra être confrontée au PDF officiel. Aucun énoncé de question, aucune question chiffrée et aucune figure n'a été inventé.
-
-### Q1 — Analyser la situation de Noé et la demande à l'origine du compte-rendu
+### Préalable — Spécificité des structures et dispositifs
 
 > [!INDICATION]
-> Relire l'amorce du compte-rendu : qui rédige, à l'intention de qui, à quelle occasion (orientation à l'issue du 1er degré, entrée dans le 2nd degré) ? Que signifie le fait que le document soit destiné au psychologue de la MDPH ?
+> Relever qui intervient déjà en CM2, qui connaît le collège et ce que demandent les parents. Pour chacun des sigles, préciser s'il désigne une équipe, un document, un lieu d'enseignement ou une aide.
 
 > [!INDICATION]
-> Faire la liste des faits du parcours de Noé (entrée à l'école en MS, CP, orthophonie, maintien en CM1, résultats, professeur en surnombre, pédopsychiatre) et des faits des entretiens (comportement, fatigabilité, projet de 6ème, souhait de rester avec ses amis).
-
-> [!INDICATION]
-> Dégager les enjeux en les classant : scolaire (passage à l'écrit), clinique (vulnérabilité émotionnelle, indisponibilité possible), familial (parents reçus et investis), orientation (choix du collège), institutionnel (rôle de la MDPH).
+> Confronter la chronologie de la page 2 aux deux premiers articles de l'arrêté. Quelle pièce permettrait de lever l'incertitude sur la procédure ?
 
 #### Solution
 
-La demande à l'origine du compte-rendu est une réflexion sur **la meilleure orientation possible pour Noé à l'issue du premier degré et de son entrée dans le second degré** ; le document étant destiné au psychologue de la MDPH, la démarche s'inscrit dans l'évaluation des besoins de compensation de l'élève en vue d'un éventuel projet personnalisé de scolarisation (PPS).
+**À l'école et au collège.** Le réseau d'aides spécialisées aux élèves en difficulté (RASED) associe psychologue et enseignants spécialisés pour analyser et prévenir les difficultés persistantes et y remédier avec le maître de la classe. Le PsyEN de spécialité « éducation, développement et apprentissages » (EDA) y étudie les conditions dans lesquelles Noé apprend. L'enseignante en surnombre qui intervient en lecture et en écriture relève ici du dispositif « Plus de maîtres que de classes ». Au centre d'information et d'orientation (CIO) et au collège, le PsyEN de spécialité « éducation, développement et conseil en orientation scolaire et professionnelle » (EDO) accompagne l'adaptation au second degré et la construction du parcours. Leur travail commun s'inscrit dans le cycle 3, qui réunit CM1, CM2 et sixième.
 
-**Parcours scolaire.** Noé a démarré l'école en MS. Des difficultés sont apparues dès le CP — manque d'assurance, inquiétude sur la validité de ses réponses —, justifiant un accompagnement en orthophonie. La scolarité s'est ensuite déroulée normalement, avec des résultats moyens. Un **maintien en CM1** a été décidé pour aménager ses temps d'apprentissage : cette disposition lui a permis de reprendre confiance dans ses capacités d'apprentissage et de disposer de temps pour construire ses connaissances.
+**Évaluation et décisions.** Les parents saisissent la maison départementale des personnes handicapées (MDPH). Son équipe pluridisciplinaire évalue les besoins et propose, le cas échéant, un projet personnalisé de scolarisation (PPS) qui coordonne scolarité, adaptations et interventions. Après recueil des observations de la famille, la commission des droits et de l'autonomie des personnes handicapées (CDAPH) décide des orientations et compensations relevant de sa compétence. L'accompagnant des élèves en situation de handicap (AESH) facilite l'accès aux activités sous la responsabilité pédagogique de l'enseignant.
 
-**Difficultés actuelles.** Le passage à l'écrit reste difficile : geste graphique délicat et inhibition dans le passage à l'écrit. Un professeur des écoles en surnombre compense en partie. Noé aimerait gagner en indépendance. L'équipe enseignante estime qu'il progresse, ce que Noé ressent. Il bénéficie d'un suivi orthophonique et d'un entretien mensuel avec un pédopsychiatre.
+**Documents et suivi.** Le guide d'évaluation des besoins de compensation en matière de scolarisation (GEVA-Sco) rassemble les observations scolaires utiles. Pour une première demande de PPS, l'équipe éducative le renseigne à la demande de la famille. Si un PPS existe, l'équipe de suivi de la scolarisation (ESS), réunie et animée par l'enseignant référent, évalue au moins une fois par an ce projet et sa mise en œuvre. Le GEVA-Sco « réexamen » en rend compte (arrêté du 6 février 2015, articles 1 et 2).
 
-**Entretiens avec Noé.** Calme, disponible, participant, mais fatigable (notamment pendant le WISC IV). Il est concerné par l'entrée en 6ème, s'y projette bien, en a parlé avec des camarades du collège, et souhaite rester avec ses amis — collège public de Lannion ou privé de Guingamp. Il entretient de bonnes relations avec les enfants de l'école.
+**Enseignement et soins.** La section d'enseignement général et professionnel adapté (SEGPA) du collège dispense des enseignements adaptés aux élèves en grande difficulté scolaire durable et organise des apprentissages communs avec les autres classes. L'unité localisée pour l'inclusion scolaire (ULIS) associe scolarisation dans une classe de référence et regroupements avec un enseignant spécialisé selon le PPS. Le service d'éducation spéciale et de soins à domicile (SESSAD) apporte, sur orientation de la CDAPH, un soutien éducatif et thérapeutique pluridisciplinaire sur les lieux de vie, y compris au collège. Son intervention est compatible avec une scolarité en classe ordinaire.
 
-**Enjeux.** (1) **Scolaire** : difficultés persistantes à l'écrit malgré les aménagements. (2) **Clinique** : Noé peut être « mis à mal émotionnellement » lorsqu'il est en difficulté dans son travail scolaire, ce qui peut le rendre indisponible — à prendre en compte dans la décision d'orientation. (3) **Familial** : parents reçus et investis. (4) **Orientation** : nature de l'accueil en 6ème. (5) **Institutionnel** : le compte-rendu alimente la réflexion de la MDPH (aide humaine, matériel adapté, aménagements).
-
-**Conclusion de la Q1** : élève de CM2 au parcours marqué par un maintien en CM1 et des suivis pluridisciplinaires, au bon potentiel de raisonnement mais avec des difficultés ciblées à l'écrit et une mémoire de travail pénalisante en classe ; l'enjeu immédiat est l'orientation vers le second degré, éclairée par un bilan transmis à la MDPH.
+**Situation à clarifier.** Après la proposition de redoublement en juin 2015, les parents ont suspendu une première démarche auprès de la MDPH restée sans prise en charge particulière. À la rentrée 2016, les difficultés persistantes à l'écrit les ont conduits à renouveler leur démarche. Ils envisagent une scolarité adaptée avec l'appui d'un SESSAD. L'enseignante et l'équipe qui suit Noé s'interrogent sur la pertinence de ce choix. Le formulaire intitulé « réexamen » mentionne une ESS du 9 octobre 2016 pour l'année 2017-2018, mais le dossier ne fournit ni PPS antérieur ni notification. Je vérifierais ce point avec les parents et l'enseignant référent. À défaut de PPS, je retiendrais l'hypothèse d'une première demande de PPS.
 
 > [!METHODE]
-> Pour analyser une mise en situation professionnelle : identifier d'abord la demande et son cadre (qui, à qui, pourquoi), puis lister les faits classés par registres (parcours, comportement, projet, entourage), enfin les enjeux. Ne jamais confondre ce que rapporte un acteur avec ce qui est établi.
+> Distinguer ce que la famille demande, ce que les professionnels observent, ce que l'équipe pluridisciplinaire propose et ce que la CDAPH décide.
 
 > [!PIEGE]
-> Ne pas résumer la situation à « difficultés à l'écrit » : le compte-rendu souligne aussi la progression ressentie, le projet de 6ème et la vulnérabilité émotionnelle — trois éléments qui pèsent sur la décision d'orientation.
+> Une nouvelle saisine de la MDPH ne suffit pas à établir l'existence d'un PPS. L'expression « réexamen » désigne l'évaluation d'un projet déjà en place.
 
-#### Rappel de cours — Le compte-rendu de bilan en psychologie de l'éducation
+#### Rappel de cours — Les écrits professionnels
 
-Le bilan psychologique de l'enfant s'appuie sur plusieurs sources croisées : entretien(s) avec l'enfant, entretiens avec les parents, recueil auprès des enseignants, épreuves psychométriques (WISC pour l'enfant d'âge scolaire), épreuves projectives ou graphique (ici les dessins et la Dame de Fay). Le compte-rendu distingue les **données factuelles** (comportement en entretien, résultats, conditions de passation), les **interprétations** (hypothèses sur le fonctionnement cognitif et affectif) et les **propositions** (aménagements, orientation, suivis). Il est rédigé dans le respect du secret professionnel et transmis, le cas échéant, aux professionnels habilités dans l'intérêt de l'élève.
+**GEVA-Sco.** Les échanges entre les services de l'Éducation nationale et la MDPH se font par l'intermédiaire du GEVA-Sco, qui **remplace tous les documents supports** de demandes (accompagnement, matériel pédagogique adapté, orientation). **Seules les informations utiles** à l'évaluation des besoins y figurent. La mention « sans objet » est portée pour les items non pertinents.
 
-### Q2 — Interpréter les résultats du bilan psychologique et leurs limites
+Le dépôt de la demande s'accompagne des pièces prévues à l'article R. 146-26 du code de l'action sociale et des familles. L'équipe pluridisciplinaire s'appuie notamment sur le GEVA-Sco pour l'évaluation prévue à l'article R. 146-29. Le compte rendu psychologique adressé au psychologue de la MDPH reste confidentiel. Distinguer **faits observés**, **interprétations** et **recommandations**. Avec l'accord des responsables légaux, communiquer aux destinataires habilités les seules conclusions nécessaires à leur mission et préserver les protocoles des tests.
 
-> [!INDICATION]
-> Quelles sont les quatre échelles du WISC IV et leurs intervalles de confiance à 95 % donnés dans le compte-rendu ? Que signifie l'hétérogénéité « intra et inter échelles » pour le calcul de l'échelle totale ?
-
-> [!INDICATION]
-> Quel indice est le plus élevé, quel est le plus faible ? Quelles conséquences concrètes la mémoire de travail décalée a-t-elle sur la disponibilité en classe d'un élève dont les connaissances sont par ailleurs bonnes ?
+### Q1 — Des investigations complémentaires permettraient-elles de proposer une alternative crédible à la famille ? Lesquelles ?
 
 > [!INDICATION]
-> Confronter les productions graphiques (Dame de Fay : personnages schématiques, sans éléments de protection, consigne respectée, temps long) et le subtest « Code » (réussi, rapide, sans enjeu scolaire) : que révèle ce contraste sur le rôle du contexte dans les performances de Noé ? Quelles limites garde l'interprétation (test projectif ponctuel, fatigabilité, pas de diagnostic) ?
+> Faire la liste des faits du parcours de Noé (entrée à l'école en MS, CP, orthophonie, maintien en CM1, résultats, professeur en surnombre, pédopsychiatre) et des faits des entretiens (comportement, fatigabilité, projet de sixième, souhait de rester avec ses amis).
+
+> [!INDICATION]
+> Comparer le bilan, les cotations de l'autonomie et les remarques de l'orthophoniste. Dans quelles situations Noé paraît-il attentif ? Que sait-on de la tâche et de l'aide disponible à chaque fois ?
+
+> [!INDICATION]
+> Pour chaque information qui manque, préciser qui pourrait la recueillir, comment et ce que le résultat changerait dans la proposition pour la sixième.
 
 #### Solution
 
-**WISC IV.** À 95 % de confiance, les notes standards se situent, selon l'OMS, dans les variations de la normale :
+**Oui.** Il faut préciser ce qui empêche Noé de travailler seul, quelle aide lève chaque obstacle et si elle sera utilisable au collège. Je partirais des observations existantes, expliquerais à Noé le but des investigations proposées et recueillerais l'accord de ses parents.
+
+**Parcours scolaire.** Noé a démarré l'école en MS. Des difficultés sont apparues dès le CP — manque d'assurance, inquiétude sur la validité de ses réponses —, puis un accompagnement en orthophonie a débuté. La scolarité s'est ensuite déroulée normalement, avec des résultats moyens. Un **maintien en CM1** a été décidé pour aménager ses temps d'apprentissage. Cette disposition lui a permis de reprendre confiance dans ses capacités d'apprentissage et de disposer de temps pour construire ses connaissances.
+
+**Difficultés actuelles.** Le geste graphique reste délicat et une certaine inhibition marque le passage à l'écrit. Un professeur des écoles en surnombre permet en partie de compenser ces difficultés. Noé aimerait gagner en indépendance. L'équipe enseignante estime qu'il progresse, ce que Noé ressent. Il bénéficie d'un suivi orthophonique et d'un entretien mensuel avec un pédopsychiatre.
+
+**Entretiens avec Noé.** Calme, disponible, participant, mais fatigable (notamment pendant le WISC IV). Il est concerné par l'entrée en sixième, s'y projette bien, en a parlé avec des camarades du collège, et souhaite rester avec ses amis — collège public de Lannion ou privé de Guingamp. Il entretient de bonnes relations avec les enfants de l'école.
+
+**Autonomie en classe.** Malgré les supports agrandis, la différenciation et le tutorat, le GEVA-Sco indique que les acquisitions restent en deçà des attentes pour son âge. Lire, écrire, fixer son attention, mémoriser, exercer sa motricité fine, organiser et contrôler son travail sont cotés C (difficultés régulières ou aide régulière). Calculer est coté B (difficultés ponctuelles ou aide ponctuelle). Le bilan scolaire situe Noé au niveau de CM2 en mathématiques. Il comprend les textes qu'on lui lit et produit des écrits cohérents de quatre ou cinq lignes. L'orthophoniste note des progrès d'automatisation de la lecture, avec le repère « début CE2 », à ne pas étendre à toutes les disciplines.
+
+**WISC IV.** Le compte rendu du 14 octobre 2016 donne les intervalles de confiance suivants, présentés ici dans l'ordre croissant des bornes.
 
 | Indice | Intervalle de confiance à 95 % |
 |---|---|
@@ -80,121 +82,128 @@ Le bilan psychologique de l'enfant s'appuie sur plusieurs sources croisées : en
 | Mémoire de travail (IMT) | 72 – 89 |
 | Vitesse de traitement (IVT) | 87 – 107 |
 
-Vu l'hétérogénéité des résultats, **intra et inter échelles**, le calcul de l'échelle totale (quotient intellectuel total) **n'est pas pertinent** : aucun chiffre global ne doit être retenu.
+Le compte rendu relève une **hétérogénéité au sein des échelles et entre elles**. Il précise que, pour Noé, le calcul du quotient intellectuel total (QIT) **n'est pas pertinent**. Aucun chiffre global ne doit être retenu.
 
-**Lecture du profil.** Bon niveau de connaissances générales et sociales, bonnes capacités de logique et de raisonnement — l'indice de raisonnement perceptif est le plus élevé — réinvesties à l'école (histoire, sciences, mathématiques, compréhension de lecture lorsque le texte est relu). La **mémoire de travail est l'indice le plus faible** : elle pénalise sa disponibilité au sein de la classe (suivi des consignes, gestion simultanée des informations), alors que ses connaissances sont solides. La vitesse de traitement est aussi en retrait. Le profil n'est ni celui d'une déficience intellectuelle ni d'un retard global : c'est un **profil hétérogène**, bon potentiel de raisonnement, fragilités ciblées (mémoire de travail, vitesse de traitement, graphomotricité, inhibition à l'écrit).
+**Lecture du profil.** Noé témoigne d'un bon niveau de connaissances générales et sociales et de bonnes capacités de logique et de raisonnement qu'il réinvestit notamment en histoire, sciences et mathématiques. La **fragilité relative de la mémoire de travail** peut gêner le maintien d'une consigne pendant le déchiffrage ou la rédaction. Cette hypothèse est à vérifier en classe. L'intervalle de vitesse de traitement comprend la moyenne de 100, comme ceux de compréhension verbale et de raisonnement perceptif. On ne peut en déduire ni une lenteur générale ni un niveau exceptionnel de raisonnement.
 
-**Comportement au bilan.** Attentif à ses réponses, démarche d'autocorrection et flexibilité mentale ; appui possible sur l'adulte mais assez autonome. La fatigabilité pendant la passation invite à pondérer les résultats.
+**Comportement au bilan.** Noé est attentif à ses réponses et manifeste une démarche d'autocorrection et de flexibilité mentale. Il s'appuie quand nécessaire sur la présence de l'adulte mais se montre assez autonome. La fatigabilité pendant la passation invite à pondérer les résultats.
 
-**Productions graphiques et test projectif.** Noé a accepté de dessiner mais apprécie peu l'activité et juge ses dessins insuffisamment réussis. Les personnages sont très schématiques, **sans éléments de protection pour la Dame de Fay**, mais la consigne est respectée ; le temps de réalisation est long, en écho avec les difficultés graphiques. Au subtest « Code », il se mobilise et est rapide, réussite dans la normale — la tâche n'ayant pas d'enjeu figuratif ou scolaire.
+**Productions graphiques.** Noé a accepté de dessiner mais apprécie peu cette activité et estime que ses dessins ne sont pas assez réussis. Les personnages sont très schématiques, sans éléments de protection pour la Dame de Fay, et la consigne est respectée. Le dessin prend du temps alors qu'au subtest « Code » du WISC IV, Noé a pu se mobiliser et être rapide, avec une réussite dans la normale. Les tâches diffèrent. L'effet de l'enjeu scolaire ou figuratif reste une hypothèse. Aucun détail isolé du dessin ne suffit pour inférer un vécu de vulnérabilité.
 
-**Interprétation prudente.** L'absence d'éléments de protection dans la Dame de Fay peut traduire une image de soi fragilisée ou un sentiment de vulnérabilité, à articuler avec l'inhibition et l'anxiété liées à l'écrit et à l'évaluation : c'est un signal, pas un diagnostic. Un test projectif ne livre qu'un recueil ponctuel en contexte de bilan. Le contraste « dessins longs et peu assurés / Code rapide et réussi » montre que la performance de Noé dépend fortement du **contexte** (enjeu évaluatif ou figuratif de la tâche).
+**Investigations pédagogiques.** Avec l'enseignante de la classe et sa collègue en surnombre, le PsyEN EDA observerait des tâches comparables en faisant varier une seule aide à la fois. Sur deux problèmes de même difficulté, comparer lecture autonome et lecture par l'adulte à mode de réponse identique. Puis, à consigne lue, comparer réponse orale, manuscrite et saisie au clavier après familiarisation. Relever la justesse du raisonnement, le temps, la fatigue et le nombre de relances. Une réussite lorsque le coût de lecture ou de transcription diminue plaiderait pour compenser cet obstacle tout en poursuivant l'apprentissage de l'écrit. Des difficultés persistantes même à l'oral conduiraient à préciser les acquis de fin de cycle 2 dans plusieurs domaines.
 
-**Limites du bilan.** Photographie à un instant, dans des conditions de fatigabilité ; hétérogénéité interdisant toute conclusion globale. Le bilan ne permet pas de conclure seul à un trouble spécifique des apprentissages ni à un handicap : il oriente vers des aménagements ciblés et des compléments (orthophonie, avis du médecin scolaire, évaluation des apprentissages).
+**Investigations psychologiques.** L'orthophoniste décrit un enfant concentré mais vite fatigué. En classe, son attention fluctue surtout en français. Le PsyEN EDA comparerait travail individuel et collectif, tâches brèves et longues, consignes simultanées et fractionnées. Il demanderait à Noé comment il vit l'erreur, ce qui l'aide à reprendre le travail et ce qu'il souhaite pour sa sixième. Une exploration ciblée de l'attention et de la mémoire de travail serait utile si ces observations laissent un doute. Il n'y a pas lieu de refaire d'emblée le WISC IV.
 
-**Conclusion de la Q2** : profil hétérogène dans la normale, bon potentiel de raisonnement (IRP élevé), mémoire de travail décalée pénalisant la disponibilité en classe, difficultés du passage à l'écrit ; le bilan plaide pour des aménagements ciblés, sans poser de diagnostic.
+**Santé et soins.** Avec la famille et l'orthophoniste qui reçoit Noé chaque semaine, actualiser le bilan du décodage, de la fluence, des correspondances entre sons et lettres et de l'orthographe. Demander au médecin scolaire, en lien avec le médecin traitant, d'explorer la fatigabilité. Vérifier que la vision et l'audition ont été contrôlées. Un bilan d'ergothérapie préciserait le coût du geste saccadé, la lisibilité et le bénéfice des outils numériques. La psychologue suggère un rendez-vous en centre médico-psychologique (CMP), service de soins ambulatoires. En discuter avec les parents et le pédopsychiatre qui reçoit déjà Noé pour préciser l'apport d'une telle consultation. Si les difficultés restent complexes à expliquer, le médecin pourra solliciter un centre de référence des troubles des apprentissages.
+
+**Environnement familial et scolaire.** Explorer avec les parents le temps des devoirs, l'aide nécessaire, les frais et les déplacements, avec l'appui du service social si besoin. Avec les professeurs de sixième, le PsyEN EDO examinerait les difficultés prévisibles au collège lors des changements de salle, de la copie des cours et de la gestion de l'agenda. Les deux psychologues présenteraient aux équipes réunies les conditions de réussite observées et les aides qu'il reste à tester avant de choisir un parcours.
 
 > [!METHODE]
-> Pour lire un WISC : relever chaque indice avec son intervalle de confiance, tester l'homogénéité du profil (si les intervalles se chevauchent mal, le QIT n'est pas pertinent), puis traduire chaque écart en conséquences scolaires concrètes (ici : mémoire de travail → suivi des consignes, disponibilité en classe).
+> Pour chaque hypothèse, choisir une observation qui puisse aussi la contredire. Si le raisonnement reste en difficulté lorsque le texte est lu à Noé, il faudra chercher ce qui, au-delà du déchiffrage, fait obstacle à la résolution.
 
 > [!PIEGE]
-> Ne pas écrire « Noé a un QI de … » (l'échelle totale est déclarée non pertinente) ; ne pas conclure à un trouble « dys » ou à un handicap à partir du seul bilan ; ne pas lire la Dame de Fay comme un diagnostic d'angoisse ou de dépression.
+> Ne pas écrire « Noé a un QI de … ». Le compte rendu écarte ici le calcul du quotient intellectuel total. Le seul bilan ne permet pas de conclure à un trouble spécifique des apprentissages ni à un handicap.
 
-#### Rappel de cours — WISC IV, hétérogénéité et tests projectifs
+#### Rappel de cours — WISC IV et mémoire de travail
 
-**WISC IV** (échelle d'intelligence de Wechsler pour enfants) : quatre indices composites — compréhension verbale (ICV), raisonnement perceptif (IRP), mémoire de travail (IMT), vitesse de traitement (IVT) — exprimés en notes standards (moyenne 100, écart-type 15). On rapporte chaque note avec son **intervalle de confiance** (ici à 95 %) ; lorsque les intervalles des indices sont disjoints, le profil est **hétérogène** et le quotient intellectuel total (échelle totale) n'est pas interprétable.
+Le **WISC IV** (échelle d'intelligence de Wechsler pour enfants) comporte quatre indices composites exprimés en notes standards (moyenne 100, écart-type 15). On rapporte chaque note avec son **intervalle de confiance** (ici à 95 %). Un intervalle décrit l'incertitude de mesure. Celui de la mémoire de travail s'arrête à 89, en dessous de la borne inférieure de l'ICV (94) et de l'IRP (97). Il recoupe celui de l'IVT de 87 à 89. Ces comparaisons restent descriptives. Le chevauchement des intervalles ne constitue pas un test d'homogénéité et ne décide pas à lui seul de la pertinence du QIT. L'étude des écarts suppose les scores et les tables du test.
 
-**Mémoire de travail** (modèle de Baddeley) : boucle phonologique, calepin visuospatial, administrateur central ; elle soutient la compréhension, le raisonnement et le suivi des consignes — un indice d'IMT bas pénalise la disponibilité en classe même avec de bonnes connaissances.
+**Mémoire de travail.** Maintenir brièvement des informations tout en les traitant permet par exemple de garder en tête la question d'un problème pendant qu'on en sélectionne les données. Laisser visibles les étapes de la résolution permet d'examiner l'effet de cette charge sur la performance.
 
-**Test projectif (Dame de Fay)** : à partir d'un dessin ou d'un récit, on repère des indicateurs (ici : personnages schématiques, absence d'éléments de protection) qu'on articule avec l'anamnèse et les autres épreuves ; un seul recueil, en contexte de bilan, ne fonde jamais un diagnostic à lui seul.
+> [!JURY]
+> Le rapport de 2017 (p. 13) relève le risque de confier systématiquement à un intervenant extérieur des investigations que le PsyEN peut mener lui-même, notamment sur la mémoire. Il rappelle aussi la place de l'autorisation parentale.
 
-### Q3 — Le compte-rendu transmis à la MDPH : cadre juridique, déontologie et précautions
-
-> [!INDICATION]
-> Quels textes encadrent la demande à la MDPH et le GEVA-Sco ? Relire l'arrêté du 6-2-2015 (articles 1 et 2) et l'introduction du guide : qui saisit la MDPH, qui évalue, quels articles du CASF et du code de l'éducation sont cités ?
+### Q2 — Quelle orientation assurerait la meilleure continuité pédagogique à Noé ?
 
 > [!INDICATION]
-> Le GEVA-Sco est présenté comme le document unique d'échange entre l'Éducation nationale et la MDPH : quelles conséquences pour le contenu du compte-rendu (informations strictement utiles, « sans objet ») ?
+> Pour chacune des quatre possibilités de la page 3, chercher un bénéfice, un risque et la condition qu'il faudrait vérifier. Que montre le bilan de la période écoulée sur le rôle de l'adulte ?
 
 > [!INDICATION]
-> Côté déontologie : Noé est mineur, le document est « confidentiel » — quels principes du code de déontologie des psychologues (1996) s'appliquent au partage avec le psychologue de la MDPH ? Quelles précautions de rédaction (faits / interprétations / recommandations, protocoles bruts, diagnostic médical, rôle de la CDAPH) ?
+> Rapprocher les pages 2, 5 et 7 du GEVA-Sco. Les cases cochées, le tableau horaire et les remarques des parents ont-ils la même valeur ?
+
+> [!INDICATION]
+> Comparer deux situations d'évaluation où le même élève doit lire un énoncé. Comment l'aide varie-t-elle selon la compétence visée ?
 
 #### Solution
 
-**Cadre légal de la demande.** Le dépôt d'une demande de compensation à la MDPH doit être accompagné des pièces de l'article **R. 146-26 du code de l'action sociale et des familles** ; dans le champ de la scolarisation, le GEVA-Sco regroupe les informations utiles à l'évaluation des besoins de compensation en vue du PPS, et il est joint pour l'évaluation de l'article **R. 146-29** (équipe pluridisciplinaire de la MDPH). L'arrêté du 6 février 2015 distingue le GEVA-Sco « première demande » — saisine par l'élève majeur ou, s'il est mineur, **ses responsables légaux** (art. 1) — et le GEVA-Sco « réexamen », lorsque l'équipe de suivi de la scolarisation définie à l'article **L. 112-2-1 du code de l'éducation** évalue au moins une fois par an le PPS et sa mise en œuvre (art. 2).
+**Je privilégierais, à ce stade, une sixième ordinaire avec des aménagements dès la rentrée et l'appui d'un AESH si la CDAPH l'accorde.** Ce choix est à éprouver avec Noé, ses parents et les équipes de l'école et du collège. Son raisonnement en mathématiques, sa participation en sciences, en histoire et en géographie, sa compréhension à l'oral et ses relations avec ses pairs permettent d'envisager la poursuite du programme commun. La dépendance actuelle envers l'enseignante pour lire, écrire et s'organiser rendrait en revanche risqué un passage sans préparation.
 
-**Document unique d'échange.** Les échanges entre les services de l'Éducation nationale et la MDPH se font par l'intermédiaire du GEVA-Sco, qui **remplace tous les documents supports** de demandes (accompagnement, matériel pédagogique adapté, orientation). **Seules les informations utiles** à l'évaluation des besoins y figurent ; la mention « sans objet » est portée pour les items non pertinents.
+**Maintien en CM2.** Le maintien en CM1 lui a redonné confiance, mais l'obstacle écrit persiste. À la date du dossier, le redoublement à l'école élémentaire est exceptionnel et vise à pallier une rupture importante des apprentissages, après dialogue avec la famille et avis de l'inspecteur (article D. 321-6 du code de l'éducation). Aucune rupture de cet ordre n'est documentée. Un nouveau maintien risquerait de l'éloigner de ses pairs sans modifier les conditions de son travail.
 
-**Déontologie du PsyEN.** Le compte-rendu est un **document confidentiel**, rédigé par un psychologue de l'éducation nationale (numéro ADELI), adressé au psychologue de la MDPH. Le partage s'inscrit dans le **secret professionnel partagé** : le code de déontologie des psychologues (1996) autorise le psychologue à communiquer à d'autres professionnels, dans l'intérêt de la personne, les seules informations strictement utiles à sa prise en charge — ici l'évaluation des besoins de compensation et l'aménagement de la scolarité de Noé. Le psychologue de la MDPH intervient au sein de l'équipe pluridisciplinaire (R. 146-29) : le compte-rendu éclaire l'évaluation, il ne préempte pas de décision.
+**Préorientation en sixième de SEGPA avec inclusions.** La progression lente malgré des aides soutenues et la faiblesse de la lecture autonome justifient d'étudier cette piste. Un petit groupe et un enseignement adapté pourraient soutenir l'engagement. Les temps en sixième ordinaire, notamment en sciences comme le propose le GEVA-Sco, préserveraient ses points forts. Il reste à établir si, malgré les aides, des lacunes graves et persistantes dans les acquis de fin de cycle 2 compromettent la suite des apprentissages. Les réussites lorsque l'accès à l'écrit est facilité conduisent à réserver cette option et à la réexaminer si les essais sont insuffisants.
 
-**Consentement et information.** Noé est mineur : la saisine relève de ses responsables légaux (art. 1 de l'arrêté). Les parents ont été reçus (10.09.16 et 8.10.16) et associés à la démarche ; l'élève est associé dans la mesure de son âge (projet d'entrée en 6ème).
+**ULIS au collège.** Une orientation par la CDAPH se discuterait si, malgré les adaptations et la compensation en classe, Noé avait besoin d'un enseignement adapté lors de regroupements réguliers. Le dossier montre surtout un besoin d'accès aux supports et aux tâches écrites. Il n'établit pas à ce stade ce besoin de regroupement, ni la présence d'une ULIS dans le collège évoqué.
 
-**Précautions de rédaction et de transmission.** Distinguer **faits observés** (comportements, résultats, conditions de passation), **interprétations** (profil hétérogène, mémoire de travail décalée, inhibition à l'écrit) et **recommandations**. Ne transmettre que l'utile au sens de l'arrêté ; ne pas joindre les protocoles bruts des tests (restitution synthétique avec niveaux de confiance) ; ne pas poser de diagnostic médical ni de pronostic — le PsyEN décrit un fonctionnement ; la reconnaissance d'un handicap et l'ouverture de droits (PPS, aide humaine, matériel adapté) relèvent de la **CDAPH**.
+**Conditions de réussite en sixième ordinaire.** L'enseignante lit des énoncés, aide au découpage des mots en sons et écrit sous la dictée de Noé quand l'écriture n'est pas évaluée. Elle l'aide également à trier son matériel. Il faut déterminer ce que les professeurs pourront assurer par leurs adaptations et ce qui exigera encore l'intervention d'un adulte auprès de Noé.
 
-**Conclusion de la Q3** : partage d'informations encadré — GEVA-Sco document unique d'échange, consentement des responsables légaux, secret professionnel partagé (code de 1996), informations strictement utiles, pas de diagnostic médical posé par le PsyEN — au service de l'évaluation des besoins par l'équipe pluridisciplinaire et, le cas échéant, de la CDAPH.
+**Missions cochées.** Le volet 2 sur l'accès aux activités d'apprentissage comporte quatre items cochés. Il s'agit des rubriques **2.2** (supports adaptés conçus par des professionnels pour l'accès aux apprentissages et la structuration dans l'espace et le temps), **2.5** (adaptation de la situation d'apprentissage par l'identification des compétences, ressources, difficultés), **2.6** (soutien dans la compréhension et l'application des consignes), **2.7** (assistance dans l'activité d'écriture et la prise de notes). Le soutien à la compréhension des consignes peut alléger la charge en mémoire de travail. L'assistance à l'écriture peut l'aider à conserver une trace du cours en limitant sa fatigue.
+
+**Portée des cases cochées.** Les cases AVSi et AVSm ne sont pas cochées parmi les accompagnements actuels et l'emploi du temps de l'auxiliaire de vie scolaire (AVS) est vide. Les missions indiquées ne prouvent donc pas qu'un AESH intervient déjà. Les **15 heures par semaine** sont demandées par les parents en l'absence de préorientation vers les enseignements généraux et professionnels adaptés (EGPA). La CDAPH fixe une quotité pour l'aide individuelle lorsqu'un accompagnement soutenu et continu est nécessaire. Pour l'aide mutualisée, elle en arrête le principe sans fixer de quotité individuelle. L'établissement organise ensuite les interventions.
+
+**En classe.** Dès le CM2, puis en sixième, fournir une trace de cours partiellement complétée, fractionner les consignes, laisser du temps et vérifier l'agenda avec une liste de contrôle que Noé pourra utiliser seul. Pour évaluer le raisonnement, lire l'énoncé si nécessaire et permettre une réponse orale. Pour apprendre à lire et à écrire, conserver chaque jour une lecture brève, un travail sur les sons complexes et la rédaction de quelques phrases avec relecture guidée. Tester le clavier, la dictée vocale et la numérisation avant d'en préconiser l'usage. L'adulte attend un premier essai, donne un indice si nécessaire et réduit ses relances à mesure que Noé prend l'initiative.
+
+Le PsyEN EDA ferait connaître les aménagements efficaces. Avec le professeur principal, le PsyEN EDO préparerait leur reprise dans les différentes disciplines et repérerait les possibilités d'accompagnement personnalisé au collège. Les adaptations pédagogiques commencent sans attendre la décision sur la demande d'aide. Leur efficacité et les difficultés restantes seront présentées à la famille.
 
 > [!METHODE]
-> Quand on transmet un bilan à un partenaire (MDPH, médecin scolaire, équipe éducative) : partir de la question posée par le destinataire, ne retenir que les informations qui y répondent, et formuler des recommandations opérationnelles (aménagements, suivis), pas des étiquettes.
+> Pour justifier une préférence, préciser aussi ce qui conduirait à la réviser. La cotation C renseigne sur la fréquence des difficultés ou de l'aide en situation. Elle ne fixe ni niveau de classe ni orientation.
 
 > [!PIEGE]
-> Ne pas joindre les protocoles bruts des tests au dossier MDPH ; ne pas écrire « trouble des apprentissages » comme un diagnostic posé — le PsyEN décrit et oriente, la CDAPH notifie ; ne pas oublier que la saisine de la MDPH, pour un mineur, appartient aux responsables légaux.
+> La présence d'une SEGPA au collège rend des inclusions envisageables. L'organisation doit être vérifiée avec l'établissement. Ni le nombre d'heures souhaité par les parents ni les plages d'intervention d'un AESH ne sont acquis.
 
-#### Rappel de cours — MDPH, CDAPH, GEVA-Sco et secret professionnel
+#### Rappel de cours — Les décisions d'orientation et les aides
 
-**MDPH et CDAPH** (loi du 11 février 2005 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées) : la MDPH instruit les demandes de compensation ; la CDAPH prend les décisions ouvrant droit (PPS, aide humaine — AESH, ex-AVS —, matériel pédagogique adapté, aménagements d'examens). L'équipe pluridisciplinaire évalue les besoins (art. R. 146-29 CASF) ; la demande est accompagnée des pièces de l'article R. 146-26 CASF.
+**SEGPA.** Selon la circulaire du 28 octobre 2015, dans la procédure de droit commun, le conseil des maîtres étudie la situation au deuxième trimestre de CM2 avec le psychologue de l'école. La famille est consultée et le dossier passe par l'inspecteur de l'éducation nationale. La commission départementale d'orientation vers les enseignements adaptés du second degré (CDOEA) propose la préorientation, soumise à l'accord des responsables légaux. L'orientation est réexaminée en fin de sixième. Elle peut aussi être envisagée à ce moment pour un élève non préorienté. Dans le cadre d'un PPS, la décision d'orientation relève de la CDAPH.
 
-**GEVA-Sco** (arrêté du 6-2-2015, NOR MENE1502719A) : guide d'évaluation des besoins de compensation en matière de scolarisation, en deux versions — « première demande » (art. 1) et « réexamen » annuel par l'équipe de suivi de la scolarisation (art. L. 112-2-1 C. éduc., art. 2) ; document unique d'échange entre l'Éducation nationale et la MDPH, ne contenant que les informations utiles (« sans objet » sinon).
+**Aides pédagogiques et compensation.** Un programme personnalisé de réussite éducative (PPRE) peut coordonner des actions ciblées si des acquis de fin de cycle sont menacés. Pour des difficultés durables liées à un trouble des apprentissages, l'équipe pédagogique peut élaborer un plan d'accompagnement personnalisé (PAP) après avis du médecin de l'éducation nationale et avec la famille. Le PAP ne permet pas d'attribuer un AESH. Il ne constitue pas un préalable à la saisine de la MDPH et laisse place au PPS si celui-ci est mis en œuvre.
 
-**Secret professionnel** (code de déontologie des psychologues, 1996) : le psychologue partage avec d'autres professionnels, dans l'intérêt de la personne, les seules informations strictement utiles ; pour un mineur, les responsables légaux sont les interlocuteurs de la demande et doivent être informés.
+**Aide aux évaluations.** L'item 2.8 du GEVA-Sco n'est pas coché. Les adaptations quotidiennes ne valent pas décision d'aménagement d'un examen. Cette dernière appartient à l'autorité organisatrice, après avis médical dans le cadre applicable à la session.
 
-### Q4 — Le GEVA-Sco réexamen, l'aide humaine et les recommandations pour la scolarisation de Noé
-
-> [!INDICATION]
-> Relire la rubrique « aide humaine » du GEVA-Sco réexamen : quels items sont cochés (2.2, 2.5, 2.6, 2.7) et à quel volet appartiennent-ils ? En quoi ces missions répondent-elles aux difficultés du bilan (mémoire de travail, passage à l'écrit) ?
+### Q3 — Quels arguments proposer à la famille pour l'aider à reconsidérer son choix ?
 
 > [!INDICATION]
-> L'emploi du temps de l'AVS figure dans le formulaire : que peut-on en dire dans l'extraction texte, et que doit-on se garder d'inventer ? Qui décide de la quotité horaire dans le dispositif réel ?
+> Comparer la présentation du projet familial en page 2 du sujet aux demandes détaillées en dernière page du GEVA-Sco. Qu'espèrent les parents pour leur fils ? Quelle éventualité ont-ils déjà envisagée ?
 
 > [!INDICATION]
-> Quels rôles le PsyEN peut-il tenir dans le suivi du PPS (art. L. 112-2-1, GEVA-Sco réexamen annuel, réunion d'équipe éducative, lien école-famille-MDPH-suivis extérieurs) ? Quelles recommandations pour la 6ème (aménagements, PAP/PPS, suivis, orientation concertée) ?
+> À partir d'une réussite de Noé que les parents pourront constater, montrer comment deux professeurs de disciplines différentes pourraient l'aider. Prévoir aussi une réponse si les progrès espérés ne se produisent pas.
+
+> [!INDICATION]
+> Choisir des signes observables de persévérance et de progrès dans les apprentissages. Qui en rendra compte à Noé et à ses parents, et à quel moment ?
 
 #### Solution
 
-**Missions cochées.** Les items cochés relèvent tous du volet 2 « Accompagnement du jeune dans l'accès aux activités d'apprentissage » : **2.2** (supports adaptés conçus par des professionnels pour l'accès aux apprentissages et la structuration dans l'espace et le temps), **2.5** (adaptation de la situation d'apprentissage par l'identification des compétences, ressources, difficultés), **2.6** (soutien dans la compréhension et l'application des consignes), **2.7** (assistance dans l'activité d'écriture et la prise de notes). Ces missions répondent directement au bilan : mémoire de travail décalée → structuration et consignes soutenues (2.2, 2.6) ; difficultés du passage à l'écrit → assistance à l'écriture (2.7). Les volets 1 (vie quotidienne) et 3 (vie sociale) ne sont pas cochés : l'aide se concentre sur les apprentissages ; les items non pertinents prennent la mention « sans objet ». L'item 2.8 (aménagements d'examens avec tierce personne) n'est pas coché à ce stade.
+**Partir de la préoccupation des parents.** Je leur proposerais de préciser ce qu'ils redoutent avec le changement de professeurs et ce qu'ils attendent d'un accompagnement global. Leur demande de préorientation en EGPA est compréhensible au vu des efforts quotidiens et du soutien constant de l'enseignante. Ils envisagent aussi un AESH si cette préorientation n'aboutit pas. **La discussion peut donc porter sur les conditions d'une sixième ordinaire, sans leur demander de retirer la saisine de la MDPH.**
 
-**Emploi du temps de l'AVS.** Le tableau (lundi-samedi, matin/midi/après-midi) figure dans le formulaire mais **n'est pas renseigné dans l'extraction texte** : aucune quotité ni répartition n'y est lisible, et il ne faut en inventer aucune. Dans le dispositif, la quotité et la répartition résultent de la **notification de la CDAPH** et se définissent en concertation avec l'équipe éducative ; le PsyEN y contribue par son évaluation des besoins retranscrite dans le GEVA-Sco.
+**Dissocier le choix scolaire des autres demandes.** L'ordinateur, la dictée vocale et le scanner à main visent l'accès à l'écrit. L'allocation d'éducation de l'enfant handicapé (AEEH), demandée en lien avec une éventuelle reprise de l'ergothérapie, peut contribuer sous conditions aux dépenses liées au handicap. Le SESSAD pourrait coordonner des interventions sur les lieux de vie de Noé si ce besoin est confirmé. Examiner avec les parents ce qu'il apporterait en complément des suivis existants. Ces demandes sont compatibles avec une sixième ordinaire. Leur dépôt ne garantit pas l'ouverture des droits sollicités.
 
-**Rôle du PsyEN dans le dispositif.** Au sein de l'équipe de suivi de la scolarisation (art. L. 112-2-1 C. éduc.) : évaluation au moins annuelle du PPS retranscrite dans le GEVA-Sco « réexamen » (art. 2 de l'arrêté) ; participation à la réunion d'équipe éducative (7.10.2016) ; lien entre l'école, la famille, la MDPH/CDAPH et les suivis extérieurs (orthophonie, pédopsychiatre) ; accompagnement de l'équipe éducative (conseil sur les aménagements, structuration des apprentissages).
+**Rendre l'alternative concrète.** Le PsyEN EDA présenterait avec l'enseignante deux productions comparables de Noé, l'une réalisée en autonomie et l'autre avec un appui identifié. Il pourrait montrer aux parents comment la lecture de l'énoncé par un tiers permet à Noé de continuer à progresser en mathématiques pendant qu'il apprend à lire seul. Il leur demanderait de décrire les aides qui permettent à Noé de commencer ses devoirs sans les attendre. Le PsyEN EDO inviterait Noé et sa famille à visiter le collège et à rencontrer les équipes de sixième et de SEGPA. On y vérifierait les supports disponibles, les temps d'aide et les inclusions possibles. Le souhait de Noé de retrouver ses amis invite à veiller à ses repères dans la composition de la classe, sans lui promettre une affectation.
 
-**Recommandations pour la 6ème.** Maintien en **classe ordinaire avec aménagements ciblés** : structuration du temps et des consignes, supports adaptés, aide à l'organisation, aménagements du passage à l'écrit (temps majoré, facilitation de la prise de notes, outil numérique si prescrit) ; poursuite de l'orthophonie et du suivi pédopsychiatrique ; **PAP** par l'équipe pédagogique si un trouble des apprentissages est avéré sur avis médical ; **PPS** si la CDAPH reconnaît une situation de handicap (aide humaine notifiée, éventuellement matériel adapté) ; vigilance sur la fatigabilité et la vulnérabilité émotionnelle (aménager les évaluations pour éviter les mises en échec répétées) ; **projet d'orientation concerté avec la famille**, en tenant compte du souhait de Noé de rester avec ses camarades (collège public de Lannion ou privé de Guingamp), dans le respect de la carte scolaire et des décisions d'affectation.
+**Soutenir la persévérance et l'acquisition du socle commun de connaissances, de compétences et de culture.** Noé peut se décourager devant l'erreur. Lui faire choisir un texte court, le préparer puis le présenter à ses camarades valorise son aisance orale et l'engage dans la lecture. La production quotidienne de quelques phrases et la comparaison avec ses propres essais antérieurs travaillent les langages (domaine 1). La préparation du cartable à partir de l'agenda et l'usage d'une carte mentale développent les méthodes et outils pour apprendre (domaine 2). Expliquer sa stratégie, écouter un pair et oser demander de l'aide contribuent à la formation de la personne et du citoyen (domaine 3). En sciences, Noé peut décrire une expérience à l'aide d'un schéma (domaine 4, les systèmes naturels et les systèmes techniques). En histoire, il peut situer dans le temps un événement évoqué dans un document lu à voix haute (domaine 5, les représentations du monde et l'activité humaine).
 
-**Conclusion de la Q4** : le GEVA-Sco réexamen concentre l'aide humaine sur l'accès aux apprentissages (2.2, 2.5, 2.6, 2.7), en cohérence avec le bilan ; le PsyEN y tient un rôle d'évaluation annuelle, de lien et de conseil, et recommande pour la 6ème un maintien en ordinaire aménagé, la poursuite des suivis et un projet d'orientation concerté.
+**Convenir d'un suivi.** Dès le deuxième trimestre de CM2, réunir les deux équipes avec Noé et ses parents pour comparer les essais en tenant compte du calendrier de préorientation. Avant la rentrée, préparer une fiche de liaison limitée aux besoins et aux aménagements utiles. Dès les premières semaines de sixième, le professeur principal et le PsyEN EDO recueilleraient le point de vue de Noé et de sa famille. Un bilan au premier trimestre porterait sur la compréhension en lecture autonome, la qualité des écrits, les relances nécessaires, la fatigue et la reprise du travail après une erreur. Si les progrès restent insuffisants, ajuster les aides avec l'équipe, solliciter l'ESS si un PPS existe et rouvrir avec la famille la discussion sur les enseignements adaptés.
 
 > [!METHODE]
-> Pour lire un GEVA-Sco : repérer le volet des items cochés (ici : uniquement le volet « accès aux apprentissages »), les relier au bilan, et ne lire dans les cases vides que ce que la source dit (« sans objet » ou non renseigné) — jamais combler par invention.
+> Préparer l'entretien en distinguant une préoccupation à entendre, une réussite à montrer, un engagement que l'équipe peut tenir et une date de bilan. Inviter Noé à décrire une aide utile et une tâche qu'il aimerait faire seul.
 
 > [!PIEGE]
-> Ne pas inventer d'emploi du temps d'AVS ni de quotité horaire ; ne pas confondre PAP (équipe pédagogique, avis médical, classe ordinaire) et PPS (décision CDAPH après saisine MDPH) ; ne pas cocher mentalement l'item 2.8 (aménagements d'examens) qui ne l'est pas dans le formulaire.
+> Ne pas attribuer aux parents un refus du collège. La demande de SESSAD exprime leur souci d'une prise en charge globale et la dernière page du GEVA-Sco fait apparaître plusieurs scénarios.
 
-#### Rappel de cours — Aide humaine, PPS et équipe de suivi de la scolarisation
+> [!JURY]
+> Le rapport de 2017 (p. 11 à 13) invite à articuler cycle, socle et persévérance. Il valorise les propositions qui associent les enseignants et les parents et relève les limites d'une copie centrée sur la seule recherche d'un diagnostic ou d'une orientation.
 
-**Aide humaine à la scolarisation** : l'AVS (devenu AESH) accompagne l'élève en situation de handicap dans les actes de la vie scolaire ; ses missions sont décrites dans le GEVA-Sco (volet 2 : accès aux apprentissages — supports adaptés, adaptation des situations, consignes, écriture/prise de notes ; item 2.8 : aménagements d'examens) ; son emploi du temps est fixé dans le cadre de la notification de la CDAPH, en concertation avec l'équipe.
+#### Rappel de cours — Évaluer une progression
 
-**PPS et équipe de suivi** : le projet personnalisé de scolarisation est élaboré après saisine de la MDPH et décision de la CDAPH (loi du 11-2-2005) ; l'équipe de suivi de la scolarisation (art. L. 112-2-1 C. éduc.) évalue au moins une fois par an le PPS et sa mise en œuvre, évaluation transcrite dans le GEVA-Sco « réexamen » (arrêté du 6-2-2015, art. 2). Le PsyEN en fait partie au titre de la scolarisation.
-
-**PAP / PPS** : le PAP (plan d'accompagnement personnalisé) est élaboré par l'équipe pédagogique, sur avis du médecin scolaire, pour un trouble des apprentissages en classe ordinaire ; le PPS ouvre des droits (aide humaine, matériel adapté) après décision de la CDAPH.
+La sixième termine le cycle de consolidation. Pour juger d'un progrès, comparer des tâches de difficulté voisine en indiquant le soutien reçu. Un texte mieux compris après lecture par un tiers montre l'intérêt d'une compensation. Pour apprécier un progrès du déchiffrage, observer aussi la précision et la fluidité de la lecture réalisée par Noé lui-même.
 
 ## Bilan
 
-**Méthodes à retenir** :
+**La priorité est de poursuivre le cycle 3 sans rupture.** Le passage en sixième ordinaire se défend si les aides permettent à Noé de continuer à apprendre avec ses pairs et de gagner en autonomie. La concertation entre les deux PsyEN, les enseignants, Noé et sa famille doit permettre de vérifier ces deux effets et de réviser la proposition si nécessaire.
 
-- **Analyser une mise en situation** (Q1) : demande et cadre institutionnel d'abord, faits classés par registres ensuite, enjeux enfin — sans confondre le rapport des acteurs et l'établi.
-- **Lire un bilan psychométrique** (Q2) : indices avec intervalles de confiance, test d'homogénéité du profil (QIT non pertinent si hétérogène), traduction scolaire de chaque écart (mémoire de travail → disponibilité en classe), prudence sur les tests projectifs (signal, pas diagnostic) et sur le contexte de passation (fatigabilité, enjeu de la tâche : contraste dessins / subtest « Code »).
-- **Transmettre un bilan à la MDPH** (Q3) : GEVA-Sco document unique d'échange, informations strictement utiles, « sans objet » sinon ; consentement des responsables légaux (mineur) ; secret professionnel partagé (code de déontologie de 1996) ; faits / interprétations / recommandations ; pas de protocoles bruts ; pas de diagnostic médical — la CDAPH notifie les droits.
-- **Lire un GEVA-Sco réexamen et ses missions d'aide humaine** (Q4) : volet des items cochés (2.2, 2.5, 2.6, 2.7), cohérence avec le bilan, emploi du temps fixé par la notification CDAPH (rien d'inventé) ; rôle du PsyEN dans l'équipe de suivi (évaluation annuelle du PPS) ; recommandations de scolarisation (maintien en ordinaire aménagé, PAP/PPS, suivis, orientation concertée avec la famille).
+**Méthodes à retenir**
 
-**Pré-requis à revoir** : WISC IV (indices, intervalles de confiance, hétérogénéité), mémoire de travail et fonctions exécutives, tests projectifs, code de déontologie des psychologues (1996) et secret professionnel, loi du 11 février 2005, MDPH/CDAPH, GEVA-Sco (arrêté du 6-2-2015), articles L. 112-2-1 C. éduc. et R. 146-26 / R. 146-29 CASF, aide humaine (AESH) et emploi du temps, PAP/PPS, liaison CM2-6ème et conseil école-collège.
+- **Q1.** Croiser les observations en entretien, en classe et à la maison. Associer chaque bilan supplémentaire à une hypothèse et à une décision qu'il peut éclairer.
+- **Q2.** Comparer chaque parcours aux besoins observés et expliciter ses conditions de mise en œuvre. Distinguer une demande des parents, une proposition de l'équipe et une décision notifiée.
+- **Q3.** Partir des attentes de la famille et des projets de l'élève. S'accorder sur des objectifs du socle, des moyens et des critères de réexamen.
 
-**Questions classiques transposables** : interprétation d'un profil WISC hétérogène (Q2) ; rédaction d'un compte-rendu de bilan dans le cadre d'une demande MDPH (Q3) ; lecture des missions cochées d'un GEVA-Sco et aménagements associés (Q4) ; dans tout dossier « élève du 1er degré en difficulté », croiser bilan clinique, cadre administratif et projet d'orientation.
+**Prérequis à revoir.** Interprétation prudente d'un bilan psychométrique, missions des PsyEN EDA et EDO, liaison école-collège, procédures d'orientation et compensation du handicap.
 
-**Limites de la source** : la page portant les questions de l'épreuve n'est pas extraite du PDF (le texte s'arrête en page 10) → la décomposition en Q1–Q4 est **déduite du dossier lisible** et devra être confrontée au PDF officiel ; l'emploi du temps de l'AVS est un tableau non renseigné dans l'extraction ; la durée et le coefficient de l'épreuve ne figurent pas dans l'extraction ; le sujet ne comporte aucune figure.
+**Pour transposer la démarche.** Si un élève progresse dans les disciplines mais continue de solliciter l'adulte à chaque étape, comment distinguer ses acquis, l'efficacité des aides et son autonomie ?
