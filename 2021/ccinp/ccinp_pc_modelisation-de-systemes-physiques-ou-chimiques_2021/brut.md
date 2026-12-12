@@ -4,15 +4,15 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve mutualisée CCINP/E3A spécifique filière PC, session 2021 (durée 4 h, calculatrices autorisées, programmes en Python). Le sujet porte sur la **modélisation de la fuite de CO₂ gazeux hors d'un réservoir indéformable et adiabatique** à travers un orifice. Il comporte **trois parties indépendantes et 34 questions** :
 
 - **Partie I (Q1–Q11)** : mise en équation thermodynamique — bilans de matière et d'énergie en système ouvert, modèle gaz parfait, écoulement adiabatique à travers l'orifice, hypothèse isentropique ;
-- **Partie II (Q12–Q16)** : traitement numérique — intégrales analytique et numérique de $f(T)$, résolution de l'équation implicite donnant $T_B$ par la méthode de Newton, schéma d'Euler généralisé pour le système différentiel couplé ;
+- **Partie II (Q12–Q16)** : traitement numérique — intégration analytique de $f(T)$ et numérique de $f(T)/T$, résolution de l'équation implicite donnant $T_B$ par la méthode de Newton, schéma d'Euler généralisé pour le système différentiel couplé ;
 - **Partie III (Q17–Q34)** : corrélations de $C_{P,m}/R$ pour le CO₂ — principe d'une mesure calorimétrique, régression par moindres carrés (gradient, hessienne, itération de Newton) et interpolation polynomiale.
-
-**Limite de la source** : les figures 1 à 3 du sujet sont illisibles dans l'extraction texte. Les questions qui s'y appuient sont traitées par la méthode et la réponse déductible du texte ; aucune valeur non donnée par l'énoncé n'est inventée.
 
 ## Partie I — Modélisation de la fuite d'un réservoir : mise en équation
 
@@ -30,11 +30,13 @@ En régime stationnaire, le débit massique entrant égale le débit massique so
 
 ### Q3
 #### Solution
-En régime stationnaire, l'énergie du système ne varie pas : le débit d'énergie entrant égale le débit d'énergie sortant. En notant $h$ l'enthalpie massique, $\omega$ la vitesse et $z$ l'altitude :
+En régime stationnaire, le premier principe impose l'égalité des puissances entrante et sortante. Le travail des forces de pression est inclus dans l'enthalpie massique $h=u+Pv$, où $v$ est le volume massique. Les sections A et B de la figure 1 étant prises à la même altitude, les termes de pesanteur se compensent par Q2.
 
-$$D_{m,A}\left(h_A + \frac{\omega_A^2}{2} + g z_A\right) + \dot{Q}_e + \dot{W}_e = D_{m,B}\left(h_B + \frac{\omega_B^2}{2} + g z_B\right) + \dot{Q}_s + \dot{W}_s$$
-
-Le débit d'énergie entrant est la somme du débit d'enthalpie (et d'énergie cinétique et potentielle) du courant entrant $A$ et des puissances reçues $\dot{Q}_e$, $\dot{W}_e$ ; le débit d'énergie sortant est l'analogue pour le courant $B$ et les puissances cédées $\dot{Q}_s$, $\dot{W}_s$. Si l'on néglige les énergies cinétique et potentielle de la matière : $D_{m,A} h_A + \dot{Q}_e + \dot{W}_e = D_{m,B} h_B + \dot{Q}_s + \dot{W}_s$.
+$$\begin{aligned}
+\mathcal P_{\text{entrante}} &= D_{m,A}\left(h_A+\frac{\omega_A^2}{2}\right)+\dot Q_e+\dot W_e,\\
+\mathcal P_{\text{sortante}} &= D_{m,B}\left(h_B+\frac{\omega_B^2}{2}\right)+\dot Q_s+\dot W_s,\\
+\mathcal P_{\text{entrante}} &= \mathcal P_{\text{sortante}}.
+\end{aligned}$$
 
 ### Q4
 #### Solution
@@ -46,15 +48,15 @@ Interprétation : si $D_{m,A} > D_{m,B}$, la masse du système augmente (accumul
 
 ### Q5
 #### Solution
-L'équation (2) exprime que la dérivée de l'énergie interne du système égale le débit d'énergie entrant moins le débit d'énergie sortant : l'énergie interne $U$ augmente lorsque les apports (matière entrante, transferts thermiques et mécaniques reçus) excèdent les pertes (matière sortante, transferts cédés à l'extérieur), et diminue sinon.
+L'équation (2) exprime que la dérivée de l'énergie interne du système égale le débit d'énergie entrant moins le débit d'énergie sortant : l'énergie interne $U$ augmente lorsque les apports (matière entrante, transferts thermiques et mécaniques reçus) excèdent les pertes (matière sortante, transferts cédés à l'extérieur), diminue lorsque les pertes l'emportent et reste constante lorsque les deux débits s'équilibrent.
 
 ### Q6
 #### Solution
-**a)** Un gaz réel s'identifie exactement à un gaz parfait dans la limite des **basses pressions** ($P \to 0$) : le volume propre des molécules et leurs interactions à distance deviennent alors négligeables devant le volume occupé par le gaz.
+**a)** À température fixée, un gaz réel tend vers le modèle du gaz parfait dans la limite des **basses pressions** ($P \to 0$). Le volume propre des molécules devient négligeable devant celui du gaz et les molécules sont suffisamment éloignées pour que leurs interactions soient négligeables.
 
 **b)** Gaz parfait monoatomique : $\boxed{C_{P,m}/R = 5/2}$. Gaz parfait diatomique (rotations excitées, vibrations gelées) : $\boxed{C_{P,m}/R = 7/2}$.
 
-**c)** Le CO₂ est une molécule polyatomique qui possède des modes de **vibration internes** ; l'énergie de ces modes est quantifiée (niveaux discrets). Tant que $k_B T$ reste petit devant l'écart d'énergie $\hbar\omega$ des niveaux vibrationnels, ces degrés de liberté ne sont pas excités ; ils s'activent progressivement lorsque $T$ croît. Le nombre de degrés de liberté effectifs dépend donc de la température, d'où $C_{P,m}/R = f(T)$ pour le CO₂, contrairement aux gaz mono- et diatomiques usuels.
+**c)** Le CO₂ possède des modes de **vibration internes** d'énergie quantifiée. Un mode reste pratiquement gelé tant que $k_B T$ est petit devant l'écart entre ses niveaux d'énergie. À mesure que $T$ croît, certains modes contribuent davantage à la capacité thermique, d'où la dépendance de $C_{P,m}/R$ en $T$. Pour le diatomique de la question b), on supposait la vibration gelée.
 
 **d)** Relation de Mayer $C_{P,m} - C_{V,m} = R$ et $dU_m = C_{V,m}\,dT$, donc :
 
@@ -66,11 +68,11 @@ $$\boxed{\frac{du}{dT} = \frac{R}{M}\bigl(f(T) - 1\bigr)}$$
 
 ### Q7
 #### Solution
-Le système {gaz contenu dans le réservoir} n'a qu'une seule sortie (B) ; le réservoir est adiabatique ($\dot{Q} = 0$) et indéformable ($\dot{W} = 0$). Bilan de matière :
+Le système en pointillés de la figure 2 n'a qu'une sortie et aucune entrée. Le réservoir est adiabatique, indéformable et sans agitation mécanique. Les puissances thermique et utile sont donc nulles. D'après Q4,
 
 $$\frac{dm(t)}{dt} = -D_{m,B}$$
 
-Premier principe (2), avec l'énergie cinétique massique de sortie négligée :
+À la limite du réservoir, avant l'accélération dans l'orifice, le gaz sortant a l'enthalpie massique $h(t)$ du gaz de la cuve et son énergie cinétique est négligeable. Le seul débit d'énergie est donc sortant et (2) donne
 
 $$\frac{dU(t)}{dt} = -D_{m,B}\,h(t)$$
 
@@ -102,11 +104,17 @@ $$\boxed{D_{m,B} = \frac{\Omega\,\omega_B\,M\,P_{ext}}{R\,T_B}}$$
 
 ### Q10
 #### Solution
-Premier principe (1) appliqué à l'orifice, en régime stationnaire, adiabatique ($\dot{Q} = 0$), sans pièce mobile ($\dot{W} = 0$), avec une vitesse d'entrée nulle et l'énergie cinétique d'entrée négligée ; un seul courant (B) :
+Dans l'orifice de la figure 3, le débit massique est le même à l'entrée et à la sortie. L'écoulement est stationnaire et adiabatique, sans travail utile ni variation d'altitude. La vitesse d'entrée est négligeable. Le bilan de Q3, divisé par le débit massique, donne
 
 $$h = h_B + \frac{\omega_B^2}{2}$$
 
-$$\frac{\omega_B^2}{2} = h - h_B = \int_{T_B}^{T} c_P(T')\,dT' = \frac{R}{M}\int_{T_B}^{T} f(T')\,dT'$$
+Pour un gaz parfait, $dh=c_P(T)\,dT$ avec $c_P(T)=Rf(T)/M$. Il vient
+
+$$\begin{aligned}
+\frac{\omega_B^2}{2} &= h-h_B \\
+&= \int_{T_B}^{T} c_P(T')\,dT' \\
+&= \frac{R}{M}\int_{T_B}^{T} f(T')\,dT'.
+\end{aligned}$$
 
 $$\boxed{\omega_B = \sqrt{\frac{2R}{M}\int_{T_B}^{T} f(T')\,dT'}}$$
 
@@ -114,7 +122,11 @@ $$\boxed{\omega_B = \sqrt{\frac{2R}{M}\int_{T_B}^{T} f(T')\,dT'}}$$
 #### Solution
 **a)** Un écoulement adiabatique ($\delta q = 0$) et réversible vérifie $ds = \delta q_{\text{rév}}/T = 0$ : l'entropie massique (ou molaire) est conservée, l'écoulement est **isentropique**.
 
-**b)** Pour un gaz parfait, $dh = c_P\,dT = T\,ds + v\,dP$, donc $ds = \dfrac{c_P\,dT}{T} - \dfrac{v\,dP}{P}$, avec $v = RT/(MP)$ et $c_P = (R/M)f(T)$ :
+**b)** L'identité thermodynamique $dh=T\,ds+v\,dP$ et la relation $dh=c_P\,dT$ donnent
+
+$$ds = c_P\frac{dT}{T} - \frac{v}{T}\,dP.$$
+
+En remplaçant $v$ par $RT/(MP)$ et $c_P$ par $(R/M)f(T)$, on obtient
 
 $$ds = \frac{R}{M}\left(f(T)\frac{dT}{T} - \frac{dP}{P}\right)$$
 
@@ -128,13 +140,21 @@ $$\boxed{\int_T^{T_B} \frac{f(T')}{T'}\,dT' + \ln\frac{mRT}{MV P_{ext}} = 0}$$
 
 ## Partie II — Modélisation de la fuite d'un réservoir : traitement numérique
 
-Données : $R = 8{,}3144\ \text{J·mol}^{-1}\text{·K}^{-1}$, $M = 44\cdot 10^{-3}\ \text{kg/mol}$, $P_{ext} = 1{,}01\ \text{bar} = 1{,}01\cdot 10^5\ \text{Pa}$, $V = 1\ \text{m}^3$, $\Omega = 1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$, $f(T) = A_1 + \dfrac{A_2}{T + A_3}$ avec $A_1 = 8{,}303$, $A_2 = -2\,810$, $A_3 = 485{,}6$, $T(0) = 473{,}15\ \text{K}$, $m(0) = 11{,}0\ \text{kg}$.
+On utilise $R = 8{,}3144\ \text{J·mol}^{-1}\text{·K}^{-1}$, $M = 44\cdot 10^{-3}\ \text{kg/mol}$, $P_{ext} = 1{,}01\ \text{bar} = 1{,}01\cdot 10^5\ \text{Pa}$.
+
+Le volume et la section valent $V = 1\ \text{m}^3$ et $\Omega = 1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$.
+
+La loi $f(T) = A_1 + \dfrac{A_2}{T + A_3}$ utilise $A_1 = 8{,}303$, $A_2 = -2\,810\ \text{K}$ et $A_3 = 485{,}6\ \text{K}$ pour $T$ en kelvins.
+
+Les conditions initiales sont $T(0) = 473{,}15\ \text{K}$ et $m(0) = 11{,}0\ \text{kg}$.
 
 ### Q12
 #### Solution
 **a)** $f(T) = A_1 + \dfrac{A_2}{T+A_3}$ admet pour primitive $A_1 T + A_2 \ln(T + A_3)$ :
 
 ```python
+import numpy as np
+
 def integ1(T1, T2):
     # intégrale analytique de f(T) = A1 + A2/(T + A3) entre T1 et T2
     A1 = 8.303; A2 = -2810.; A3 = 485.6
@@ -155,38 +175,47 @@ def integ2(T1, T2):
 
 ### Q13
 #### Solution
-On applique Newton à $F(T_B) = \displaystyle\int_T^{T_B} \frac{f(t)}{t}\,dt + \ln\frac{mRT}{MVP_{ext}} = 0$, dont la dérivée vaut $F'(T_B) = \dfrac{f(T_B)}{T_B}$ :
+Pour $T$ et $m$ fixés, le premier membre de (11) et sa dérivée s'écrivent
 
-- **[instruction1]** : `residu = 1.` — initialisation d'un résidu supérieur au seuil $10^{-10}$ pour entrer dans la boucle ;
-- **[instruction2]** : `eq = integ2(T, TB) + np.log(m*R*T/(Mw*Volume*Pext))` — valeur de $F(T_B)$ (équation (11), intégrale évaluée numériquement par `integ2`) ;
-- **[instruction3]** : `deq = (A1 + A2/(TB + A3))/TB` — dérivée $F'(T_B) = f(T_B)/T_B$ ;
-- **[instruction4]** : `residu = abs(eq)` — résidu $|F(T_B)|$.
+$$\begin{aligned}
+F(x)&=\int_T^x \frac{f(t)}{t}\,dt+\ln\frac{mRT}{MVP_{ext}},\\
+F'(x)&=\frac{f(x)}{x}.
+\end{aligned}$$
 
-Justification : l'itération de Newton $T_B \leftarrow T_B - F(T_B)/F'(T_B)$ fait tendre $T_B$ vers la racine de (11) ; on s'arrête quand $|F(T_B)| < 10^{-10}$, c'est-à-dire quand $T_B$ satisfait (11) à la tolérance près.
+On insère les quatre fragments suivants à la place des crochets, en conservant les affectations déjà écrites dans le sujet.
+
+1. `residu = 1.` pour entrer dans la boucle.
+2. `integ2(T, TB) + np.log(m*R*T/(Mw*Volume*Pext))` pour évaluer $F(T_B)$ par les rectangles.
+3. `(A1 + A2/(TB + A3))/TB` pour évaluer $F'(T_B)$.
+4. `abs(TB - TBold)` pour mesurer le dernier déplacement de Newton.
+
+La mise à jour est $T_B \leftarrow T_B-F(T_B)/F'(T_B)$ avec une intégrale approchée. Le seuil $10^{-10}$ porte sur l'écart en kelvins entre deux itérés successifs. Il ne borne pas l'erreur de quadrature.
 
 ### Q14
 #### Solution
 Logigramme du schéma d'Euler généralisé (pas $\Delta t = 0{,}10$ s, de $t = 0$ à $t = 10$ s) :
 
 ```text
-DEBUT
-  t  <- 0 ;  T <- T0 = 473,15 K ;  m <- m0 = 11,0 kg
-  stocker (t, T, m, P = m*R*T/(M*V))
-  TANT QUE t < 10 s FAIRE
-    TB    <- chercheTB(T, m)                        (racine de (11), Newton)
-    omegaB <- sqrt( (2*R/M) * integ1(TB, T) )       (equation (7))
-    dm/dt <- -(Omega*Pext/(R*TB)) * M * omegaB      (equations (6) et (10))
-    dT/dt <- ( T / (m*(f(T) - 1)) ) * dm/dt         (equation (10))
-    T <- T + (dT/dt)*dt
-    m <- m + (dm/dt)*dt
-    t <- t + dt            avec dt = 0,10 s
-    P <- m*R*T/(M*V)
-    stocker (t, T, m, P)
-  FIN TANT QUE
-FIN
+                      Début
+                        ↓
+      dt ← 0,10 s ; N ← 100 ; k ← 0 ; t ← 0
+      T ← 473,15 K ; m ← 11,0 kg ; P ← m R T/(M V)
+                        ↓
+  ┌──────────→ Stocker (t, T, m, P)
+  │                     ↓
+  │                 k < N ? ─── non ──→ Fin
+  │                     ↓ oui
+  │          TB ← chercheTB(T, m)
+  │          omegaB ← sqrt((2 R/M) integ1(TB, T))
+  │          dm_dt ← -Omega Pext M omegaB/(R TB)
+  │          dT_dt ← T dm_dt/(m (f(T) - 1))
+  │                     ↓
+  │          T ← T + dt dT_dt ; m ← m + dt dm_dt
+  │          k ← k + 1 ; t ← k dt
+  └───────── P ← m R T/(M V)
 ```
 
-Initialisation : $t = 0$, $T = T_0$, $m = m_0$ ; critère d'arrêt : $t \geq 10$ s.
+Les deux dérivées sont calculées avant de modifier $T$ ou $m$. Le compteur entier impose exactement 100 pas, soit 101 états enregistrés de $0$ à $10$ s.
 
 ### Q15
 #### Solution
@@ -199,9 +228,6 @@ R = 8.3144; Mw = 44e-3; Volume = 1.0; Pext = 1.01e5
 Omega = 1e-4                      # 1 cm2 en m2
 T0 = 473.15; m0 = 11.0
 dt = 0.10; tmax = 10.0
-
-def f(T):
-    return A1 + A2/(T + A3)
 
 def integ1(T1, T2):
     return A1*(T2 - T1) + A2*np.log((T2 + A3)/(T1 + A3))
@@ -217,22 +243,25 @@ def chercheTB(T, m):
     residu = 1.
     while residu > 1e-10:
         eq = integ2(T, TB) + np.log(m*R*T/(Mw*Volume*Pext))
-        deq = f(TB)/TB
+        deq = (A1 + A2/(TB + A3))/TB
+        TBold = TB
         TB = TB - eq/deq
-        residu = abs(eq)
+        residu = abs(TB - TBold)
     return TB
 
 # schéma d'Euler généralisé sur le système (10)
 t = 0.; T = T0; m = m0
 temps = [t]; T_liste = [T]; m_liste = [m]; P_liste = [m*R*T/(Mw*Volume)]
-while t < tmax:
+n_pas = round(tmax/dt)
+for k in range(1, n_pas + 1):
     TB = chercheTB(T, m)
     omegaB = np.sqrt((2*R/Mw)*integ1(TB, T))
     dm_sur_dt = -(Omega*Pext/(R*TB))*Mw*omegaB      # dm/dt
-    dT_sur_dt = T/(m*(f(T) - 1.))*dm_sur_dt         # dT/dt
+    fT = A1 + A2/(T + A3)
+    dT_sur_dt = T/(m*(fT - 1.))*dm_sur_dt         # dT/dt
     T = T + dT_sur_dt*dt
     m = m + dm_sur_dt*dt
-    t = t + dt
+    t = k*dt
     temps.append(t); T_liste.append(T); m_liste.append(m)
     P_liste.append(m*R*T/(Mw*Volume))
 ```
@@ -243,28 +272,31 @@ La fuite s'arrête quand la pression dans le réservoir devient égale à la pre
 
 $$\frac{mRT}{MV} = P_{ext}$$
 
-$$\boxed{m\,T = \frac{MVP_{ext}}{R}}$$
+$$\boxed{m\,T=\frac{MVP_{ext}}{R}\approx 5{,}34\cdot 10^2\ \text{kg·K}}$$
 
-$$\boxed{m\,T = \frac{MVP_{ext}}{R} \approx \frac{44\cdot 10^{-3}\times 1\times 1{,}01\cdot 10^{5}}{8{,}3144} \approx 5{,}35\cdot 10^{2}\ \text{kg·K}}$$
-
-## Partie III — Développement de corrélations pour la capacité thermique molaire du CO₂
+## Partie III — Développement de corrélations pour la capacité thermique à pression constante molaire du dioxyde de carbone
 
 ### Q17
 #### Solution
-**Méthode électrique (calorimètre à écoulement pour un gaz).** Un gaz de débit massique $D_m$ s'écoule en régime permanent dans une enceinte adiabatique (vase de Dewar) où une résistance chauffante est alimentée sous tension $U$, courant $I$ :
+**Méthode électrique (calorimètre à écoulement pour un gaz).** Le gaz traverse en régime permanent une enceinte adiabatique où une résistance lui fournit la puissance $UI$.
 
 ```text
-        ┌────────────────────────────┐
-        │   enceinte adiabatique     │
- gaz →  │   ┌────┐    sonde de T    │  → gaz
-  Dm    │   │ R  │ ← alimentation   │   Dm
-        │   └────┘    U, I          │
-        └────────────────────────────┘
+                  Enceinte adiabatique
+            ┌─────────────────────────────────┐
+gaz, Dm ───→│ sonde Te → résistance → sonde Ts│───→ gaz, Dm
+            └────────────────┬────────────────┘
+                      alimentation U, I
 ```
 
-La résistance fournit la puissance thermique $P = UI$. En régime permanent, le premier principe appliqué au gaz entre l'entrée ($T_e$) et la sortie ($T_s$) donne $UI = D_m\,c_P\,(T_s - T_e)$ (à la capacité thermique de l'enceinte près, déterminée par un essai à vide), d'où :
+On mesure le débit massique $D_m$, la tension $U$, l'intensité $I$ et les températures d'entrée $T_e$ et de sortie $T_s$. À pression constante, en négligeant les variations d'énergie cinétique et potentielle, le bilan en régime permanent donne
 
-$$\boxed{c_P = \frac{UI}{D_m\,(T_s - T_e)}}$$
+$$UI=D_m\bigl(h_s-h_e\bigr)=D_m\int_{T_e}^{T_s} c_P(T)\,dT.$$
+
+L'enceinte n'accumule plus d'énergie. Pour un faible écart de température, on assimile $c_P$ à sa valeur à la température moyenne, d'où
+
+$$\boxed{c_P \simeq \frac{UI}{D_m\,(T_s - T_e)}}$$
+
+La capacité thermique molaire vaut $C_{P,m}=M c_P$.
 
 ### Q18
 #### Solution
@@ -277,14 +309,19 @@ Le rapport $C_{P,m}/R$ est **sans dimension**.
 ### Q19
 #### Solution
 ```python
-temp = np.loadtxt('cP.txt', delimiter=' ', usecols=[0])
-CpR_exp = np.loadtxt('cP.txt', delimiter=' ', usecols=[1])
-Nexp = len(temp)            # ou temp.size : nombre de points expérimentaux
+import numpy as np
+
+donnees = np.loadtxt('cP.txt')  # espaces ou tabulations entre les colonnes
+temp = donnees[:, 0]
+CpR_exp = donnees[:, 1]
+Nexp = len(temp)                # 6 pour le tableau 1
 ```
+
+### III.1 — Développement du premier modèle
 
 ### Q20
 #### Solution
-Élever les écarts au carré évite que des écarts de signes opposés ne se compensent dans la somme (un modèle très faux en deux points de signes contraires semblerait parfait) ; cela pénalise davantage les grands écarts ; la fonction objectif est ainsi positive, dérivable, et minimale (nulle) si et seulement si tous les écarts sont nuls.
+Élever les écarts au carré évite que des écarts de signes opposés ne se compensent dans la somme (un modèle très faux en deux points de signes contraires semblerait parfait) ; cela pénalise davantage les grands écarts ; la fonction objectif est ainsi positive ou nulle et dérivable. Elle ne s'annule que si tous les écarts sont nuls. Son minimum peut rester strictement positif.
 
 ### Q21
 #### Solution
@@ -341,6 +378,7 @@ def deriv_fobj(vecA, temp, CpR_exp):
 ```python
 def hessienne_fobj(vecA, temp, CpR_exp):
     eps = 1e-5
+    vecA = np.array(vecA, dtype=float)  # conserver la perturbation même pour des entiers
     n = vecA.size
     H = np.zeros((n, n))
     grad0 = deriv_fobj(vecA, temp, CpR_exp)
@@ -355,19 +393,29 @@ Chaque ligne $i$ de $H$ est l'approximation $\bigl(f'(a + \epsilon e_i) - f'(a)\
 
 ### Q27
 #### Solution
+Pour $a^{(0)}=(5,-1000,500)$, le pas entier de (20) fait passer $f_{obj}$ d'environ $1{,}18$ à $21{,}47$ à la quatrième mise à jour. On conserve la direction de Newton et on amortit le pas par un facteur $0{,}9$, qui permet ici la convergence.
+
 ```python
 a = np.array([5., -1000., 500.])
-ecart = 1.                                # pour entrer dans la boucle
-while ecart > 1e-8:
+pas = 0.9  # avec 1.0, on retrouve exactement (20)
+for k in range(100):
     grad = deriv_fobj(a, temp, CpR_exp)
     H = hessienne_fobj(a, temp, CpR_exp)
-    da = np.linalg.solve(H, grad)         # da = H^{-1} f'
-    a = a - da
-    ecart = np.linalg.norm(da)
+    da = np.linalg.solve(H, grad)  # H da = grad
+    if np.linalg.norm(grad) <= 1e-8 and np.linalg.norm(da) <= 1e-8:
+        break
+    a = a - pas*da
+else:
+    raise RuntimeError("Newton n'a pas convergé")
 a_etoile = a
+vecA = a_etoile
 ```
 
-Critère d'arrêt : norme du déplacement $\|\Delta a\| < 10^{-8}$ (on peut aussi tester $\|f'\| < 10^{-8}$). Justification : quand le déplacement devient négligeable, le point n'évolue pratiquement plus et le gradient est quasi nul — l'équation (18) est satisfaite à la tolérance près, on est sur l'extremum.
+On exige à la fois un gradient presque nul, conformément à (18), et une correction négligeable des paramètres. La limite de 100 itérations évite une boucle sans fin. Après 16 mises à jour, on obtient le point stationnaire approché
+
+$$\boxed{a^*\simeq(8{,}25770\,;\,-2660{,}85737\,;\,458{,}27668)}$$
+
+La somme des carrés vaut alors environ $0{,}03571$. La nature du point reste à examiner en Q28.
 
 ### Q28
 #### Solution
@@ -380,15 +428,19 @@ def test_minimum(H):
         return 1
 ```
 
-La matrice est semi-définie positive si et seulement si sa plus petite valeur propre est positive ou nulle.
+La hessienne est symétrique. Elle est semi-définie positive si et seulement si sa plus petite valeur propre est positive ou nulle. Une valeur propre négative exclut un minimum local. Si la plus petite est nulle, le test seul ne permet pas de conclure. Par exemple, $x\mapsto -x^4$ a une dérivée seconde nulle à l'origine mais y présente un maximum.
+
+En réévaluant la hessienne de Q26 en $a^*$, on trouve une plus petite valeur propre d'environ $1{,}70\cdot10^{-7}$, strictement positive. La fonction renvoie donc `0`, ce qui est ici cohérent avec un minimum local strict.
+
+### III.2 — Développement du second modèle, le modèle polynomial
 
 ### Q29
 #### Solution
-Un polynôme de degré $n$ possède $n+1$ coefficients $B_0,\dots,B_n$. Pour passer exactement par les 6 points expérimentaux, il faut 6 équations indépendantes :
+Les six températures réduites sont distinctes. Un polynôme de degré au plus 5 possède six coefficients et, s'il s'annule en ces six points, il est nul. Le système linéaire à six inconnues admet donc une unique solution pour tout jeu de six mesures.
 
-$$n + 1 = 6$$
+Le degré pourrait être inférieur à 5 si le coefficient dominant s'annulait. Ici, la résolution de Q32 donne $B_5\simeq5{,}59\cdot10^{-5}\ne 0$. Ainsi
 
-$$\boxed{n = 5}$$
+$$\boxed{n=5}$$
 
 ### Q30
 #### Solution
@@ -413,7 +465,11 @@ de coefficient général $M_{ij} = T_{r,i}^{\,j-1}$ (les $T_{r,i}$ sont les seul
 
 ### Q32
 #### Solution
-Il faut **inverser la matrice** $M$ : $\boxed{b = M^{-1}\,y_{exp}}$, soit en Python `np.dot(np.linalg.inv(M), yexp)` — ou, mieux, `np.linalg.solve(M, yexp)`.
+La matrice $M$ est inversible d'après Q29. En multipliant (23) à gauche par $M^{-1}$, on obtient
+
+$$\boxed{b = M^{-1}\,y_{exp}}$$
+
+En Python, avec `M` construite comme en Q31, on peut résoudre directement le système par `vecB = np.linalg.solve(M, CpR_exp)`.
 
 ### Q33
 #### Solution
@@ -425,24 +481,30 @@ f1 = vecA[0] + vecA[1]/(T_trace + vecA[2])       # modèle 1
 f2 = np.zeros_like(T_trace)
 for j in range(6):
     f2 = f2 + vecB[j]*(T_trace/Tc)**j            # modèle 2 (degré 5)
-plt.plot(temp, CpR_exp, 'o', label='Expérience')
-plt.plot(T_trace, f1, '--', label='Modèle 1')    # trait pointillé
-plt.plot(T_trace, f2, '-', label='Modèle 2')      # trait continu
-plt.title('Evolution de C_P,m/R avec T')
+plt.figure(figsize=(10, 6))
+plt.plot(temp, CpR_exp, 'ok', markersize=4, label='Expérience')
+plt.plot(T_trace, f1, '--k', linewidth=1, label='Modèle 1')
+plt.plot(T_trace, f2, '-k', label='Modèle 2')
+plt.title(r'Évolution de la capacité calorifique molaire ($C_{P,m}$) '
+          r'du CO$_2$ gazeux avec la température ($T$)')
 plt.xlabel('T (K)')
-plt.ylabel('C_P,m/R')
+plt.ylabel(r'$C_{P,m}/R$')
 plt.legend()
 plt.show()
 ```
 
 ### Q34
 #### Solution
-Sur la figure 4, le **modèle 1** (3 paramètres, ajusté par moindres carrés) ne passe pas exactement par les points mais suit leur tendance monotone croissante et se comporte raisonnablement à haute température ($f \to A_1$). Le **modèle 2**, polynôme de degré 5, passe exactement par les 6 points mais oscille entre eux (phénomène de Runge) et diverge hors de la plage $[100\,;\,4000]$ K. Comme il interpole exactement les mesures, il est très sensible aux **incertitudes expérimentales** : une petite erreur sur un point fait fortement varier les coefficients, surtout ceux de degré élevé (surapprentissage). On retiendrait le **modèle 1**, plus parcimonieux et plus robuste, qui reste valable au-delà de la plage de mesure.
+Sur la figure 4, les deux courbes sont croissantes et s'aplatissent globalement à haute température. Le **modèle 2** passe par les six points sans oscillation visible entre eux. Le **modèle 1** suit la tendance avec de petits écarts. À $1\,000\ \text{K}$, il donne environ $6{,}43$ pour une mesure de $6{,}532$.
+
+Pour corréler des mesures entachées d'incertitudes, on retiendrait le **modèle 1**. Ses trois paramètres sont ajustés sur six mesures, tandis que le polynôme reproduit toute erreur de mesure aux points d'interpolation. De plus, quand $T$ tend vers $+\infty$, le modèle 1 tend vers $A_1$ et le polynôme de degré 5 croît sans borne. Ces données ne valident toutefois aucune extrapolation hors de $[100\,;\,4\,000]\ \text{K}$.
 
 ## Bilan
 
-- **Partie I** : en système ouvert, écrire d'abord le bilan de matière ($dm/dt = \sum D_{m,\text{entrée}} - \sum D_{m,\text{sortie}}$), puis le premier principe sous forme de débits d'énergie (Q2–Q5) ; pour le réservoir en fuite, $dU/dt = -D_{m,B} h$ et $U = mu$ donnent $[f(T)-1]\,dT/dt = (T/m)\,dm/dt$ (Q7–Q8). À travers l'orifice : $D_{m,B} = \Omega\omega_B M P_{ext}/(R T_B)$ et $\omega_B = \sqrt{(2R/M)\int_{T_B}^{T} f\,dT}$ ; l'hypothèse réversible + adiabatique = isentropique, d'où $\int_T^{T_B} f(T)/T\,dT + \ln(mRT/(MVP_{ext})) = 0$ (Q9–Q11).
-- **Partie II** : intégration analytique ($A_1 T + A_2\ln(T+A_3)$) vs rectangles à 100 pas ; Newton sur l'équation implicite en $T_B$ avec $F'(T_B) = f(T_B)/T_B$ ; Euler généralisé à pas fixe $\Delta t = 0{,}10$ s sur le système couplé (Q12–Q15). La fuite cesse à l'équilibre mécanique $P = P_{ext}$, soit $mT = MVP_{ext}/R \approx 535\ \text{kg·K}$ (Q16).
-- **Partie III** : moindres carrés — fonction objectif $\sum\delta_i^2$, gradient $2\sum\delta_i\,\partial f_i/\partial A_j$, hessienne par différences finies ($\epsilon = 10^{-5}$), itération de Newton $a \leftarrow a - H^{-1}f'$, test du minimum par les valeurs propres ; interpolation polynomiale de degré $n = 5$ (matrice de Vandermonde, $b = M^{-1}y_{exp}$) (Q20–Q32). Le modèle à 3 paramètres est préféré au polynôme interpolateur, trop sensible aux incertitudes (Q34).
-- **Pré-requis à revoir** : premier principe en système ouvert, gaz parfait et relation de Mayer, entropie d'un gaz parfait, écoulement adiabatique, schéma d'Euler et méthode de Newton, régression linéaire/non linéaire (gradient, hessienne), interpolation de Lagrange/Vandermonde.
-- **Limites** : figures 1 à 3 illisibles dans la source texte — méthodes données, réponses déductibles du texte, aucune valeur inventée (voir la revue).
+- **Partie I** : en système ouvert, écrire d'abord le bilan de matière ($dm/dt = \sum D_{m,\text{entrée}} - \sum D_{m,\text{sortie}}$), puis le premier principe sous forme de débits d'énergie (Q2–Q5) ; pour le réservoir en fuite, $dU/dt = -D_{m,B} h$ et $U = mu$ donnent $[f(T)-1]\,dT/dt = (T/m)\,dm/dt$ (Q7–Q8).
+- Pour l'orifice, $D_{m,B} = \Omega\omega_B M P_{ext}/(R T_B)$ et $\omega_B = \sqrt{(2R/M)\int_{T_B}^{T} f\,dT}$ ; l'hypothèse réversible + adiabatique = isentropique, d'où $\int_T^{T_B} f(T)/T\,dT + \ln(mRT/(MVP_{ext})) = 0$ (Q9–Q11).
+- **Partie II** : intégration analytique ($A_1 T + A_2\ln(T+A_3)$) et intégration de $f(T)/T$ par 100 rectangles ; Newton sur l'équation implicite en $T_B$ avec $F'(T_B) = f(T_B)/T_B$ ; Euler généralisé à pas fixe $\Delta t = 0{,}10$ s sur le système couplé (Q12–Q15).
+- La fuite cesse à l'équilibre mécanique $P = P_{ext}$, soit $mT = MVP_{ext}/R \approx 534\ \text{kg·K}$ (Q16).
+- **Partie III**. Les moindres carrés minimisent $\sum_i\delta_i^2$. Les composantes du gradient sont $2\sum_i\delta_i\,\partial f_i/\partial A_j$. La hessienne est approchée par différences finies avec $\epsilon=10^{-5}$, puis utilisée pour Newton amorti et pour le contrôle des valeurs propres (Q20–Q28).
+- L'interpolation de degré 5 donne $b=M^{-1}y_{exp}$ avec la matrice de Vandermonde (Q29–Q32). Le modèle à trois paramètres est préféré pour des mesures incertaines (Q34).
+- **Prérequis à revoir** — premier principe en système ouvert, gaz parfait et relation de Mayer, entropie d'un gaz parfait, écoulement adiabatique, schéma d'Euler et méthode de Newton, régression linéaire/non linéaire (gradient, hessienne), interpolation de Lagrange/Vandermonde.
