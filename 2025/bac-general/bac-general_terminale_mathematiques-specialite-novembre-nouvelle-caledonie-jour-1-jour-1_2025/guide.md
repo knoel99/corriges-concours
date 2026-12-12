@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) (novembre) — Nouvelle Calédonie jour 1, jour 1 2025 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Nouvelle-Calédonie, novembre 2025, jour 1 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -751,7 +753,7 @@ $$
 La propriété est ainsi vraie à chaque rang par récurrence. **La suite est strictement décroissante. Affirmation 3 vraie.**
 
 > [!METHODE]
-> Pour une suite définie par $u_{n+1}=g(u_n)$ avec $g$ croissante sur un intervalle contenant ses termes, comparer $u_0$ et $u_1$. Cette première comparaison se transmet aux termes suivants par récurrence.
+> Pour une suite définie par $u_{n+1}=g(u_n)$ avec $g$ croissante sur un intervalle contenant ses termes, comparer $u_0$ et $u_1$. Une inégalité large se transmet par récurrence. Si $g$ est strictement croissante, une inégalité stricte au départ reste stricte à chaque rang.
 
 ### Q4
 
@@ -797,5 +799,5 @@ $$
 
 - **Probabilités.** Pour une question de conditionnement, nommer l’évènement observé avant de choisir le dénominateur. Pour encadrer un gain cumulé, vérifier l’indépendance des gains et repérer le seuil d’écart à l’espérance.
 - **Géométrie.** Enchaîner équation de plan, vecteur normal, droite de projection et intersection. Dans les exercices de volume, relier chaque face choisie à la hauteur qui lui correspond.
-- **Analyse.** Pour une équation sur un intervalle, distinguer la continuité qui garantit l’existence et la stricte monotonie qui garantit l’unicité. Pour une suite d’intégrales, revoir la comparaison des intégrandes et l’intégration par parties. Dans une boucle, suivre l’indice du terme stocké avant et après chaque affectation.
+- **Analyse.** Une fonction continue sur un segment prend toute valeur comprise entre les images des bornes. Si elle est strictement monotone, elle prend chacune de ces valeurs une seule fois. Pour une suite d’intégrales, revoir la comparaison des intégrandes et l’intégration par parties. Dans une boucle, suivre l’indice du terme stocké avant et après chaque affectation.
 - **Vrai ou faux.** Justifier l’affirmation sur tout le domaine indiqué lorsqu’elle est vraie. Pour un dénombrement avec répétitions, vérifier que chaque résultat est compté une seule fois.
