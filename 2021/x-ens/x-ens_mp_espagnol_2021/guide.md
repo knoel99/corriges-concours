@@ -1,0 +1,138 @@
+# X-ENS MP — Espagnol 2021 · Corrigé guidé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.3 Astra Max standard
+
+## Présentation du sujet
+
+L’épreuve n° 6 du 14 avril 2021, commune aux filières MP, PC et PSI, dure **4 heures**, sans dictionnaire ni outil de traduction. Deux textes en espagnol sont à rendre. Le départ de Juan Carlos I en août 2020 conduit à s’interroger sur les rapports entre la famille royale, la Couronne et la démocratie espagnole.
+
+| Travail demandé | Sources à exploiter | Longueur |
+| --- | --- | --- |
+| A — Synthèse avec titre, sans avis personnel | Les articles 1 à 3 et les deux images du document 4 | 600 à 675 mots |
+| B — Réaction personnelle argumentée | L’éditorial « La única España posible », document 5 | 500 à 600 mots |
+
+La difficulté tient au changement de voix. Dans la synthèse, même une formule aussi tranchée que celle du caricaturiste doit rester attribuée. Dans le texte d’opinion, le lecteur doit pouvoir identifier ce que l’on concède au journal et ce que l’on conteste. Ce corrigé propose un plan possible pour chaque texte.
+
+**Répartition possible des quatre heures.** Consacrer 45 minutes à la lecture et au plan de A, puis 1 h 25 à sa rédaction. Garder 20 minutes pour analyser l’éditorial et préparer la réponse, 1 h 10 pour l’écrire et 20 minutes pour relire et compter les deux textes.
+
+## Première partie (A) — Synthèse de documents
+
+### Q1
+
+> [!INDICATION]
+> **Identifier les voix.** Dans le document 2, souligner le verbe que le père emploie dans sa lettre pour annoncer son départ. Le comparer au titre choisi par les journalistes et à la phrase sous le dessin du même jour. Qui emploie quel terme ?
+
+> [!INDICATION]
+> **Lire les images.** Repérer la balance et les deux côtés de la couronne dans la vignette. Dans la photographie, lire le socle et identifier le personnage qui bascule. À qui les manifestants s’en prennent-ils ? Comparer avec la revendication formulée depuis les balcons en mars.
+
+> [!INDICATION]
+> **Passer du dossier au titre.** Tracer deux colonnes au brouillon, l’une pour les décisions qui concernent une personne, l’autre pour les changements qui engagent la forme de l’État. Chercher où placer le PSOE, puis formuler une question qui permette de relier les deux colonnes.
+
+#### Solution
+
+**¿Basta con apartar a Juan Carlos I para salvar la monarquía española?**
+
+El 3 de agosto de 2020, una misma decisión recibe tres nombres. En su carta a Felipe VI, Juan Carlos I presenta su traslado al extranjero como un servicio a su hijo y a las instituciones. Lluís Bou y Nicolás Tomás, que reproducen parte de la carta en *Nacional.cat*, hablan de exilio. En la viñeta que Fito Vázquez publica ese día en *elobrero.es*, la Justicia, balanza en mano, golpea un flanco de una enorme corona mientras el emérito sale por la puerta trasera con un saco al hombro. Para el dibujante, se trata de una fuga.
+
+Las revelaciones que precipitaron la marcha del padre alcanzaban ya al hijo. En marzo, David Jiménez explicaba en *The New York Times* que, según la justicia suiza, Juan Carlos I había ocultado en paraísos fiscales cien millones de dólares procedentes de Arabia Saudí y entregado parte de ellos a su amante. Bou y Tomás señalan que Felipe VI figuraba como segundo beneficiario de una fundación en cuya cuenta se había ingresado una donación saudí. El 15 de marzo, el rey anunció que renunciaba a la herencia paterna y retiró al emérito su asignación.
+
+Como en la abdicación de 2014, estaba en juego, según ambos periodistas, la supervivencia de la institución. De ahí que en agosto Felipe VI agradeciera la marcha de su padre a la vez que reivindicaba su contribución a la democracia. Pedro Sánchez alentó ese distanciamiento, mientras su vicepresidente, Pablo Iglesias, abría el debate sobre la utilidad de la monarquía. En la Mesa del Congreso, el PSOE se sumó al PP y a Vox para bloquear las comisiones de investigación que solicitaban Unidas Podemos y varios partidos nacionalistas e independentistas. La Fiscalía, en cambio, investigaba si el emérito había cometido algún delito desde que perdió la inviolabilidad al abdicar.
+
+Para Jiménez, la protección legal y la complacencia de políticos y periodistas garantizaron la impunidad de Juan Carlos I. Los grandes diarios dejaron fuera de sus portadas las revelaciones sobre su fortuna y *ABC* ensalzó la conducta de su sucesor. En pleno confinamiento por la pandemia, el propio Felipe VI eludió el asunto al dirigirse al país. A esa misma hora, miles de españoles reclamaban desde sus balcones, a golpe de cacerola, que el dinero saudí se destinara a la sanidad.
+
+La protesta fotografiada por *Euronews* el 12 de octubre, Día de la Hispanidad, apunta al propio trono. Ante la sede del Gobierno de Navarra, entre ikurriñas, unos manifestantes escenifican el derribo de una efigie de Felipe VI. En el pedestal se lee «REINO DE ESPAÑA».
+
+Con todo, según el sondeo publicado por *ABC* que comenta Víctor Ruiz de Almirón, más de la mitad de los encuestados prefiere la monarquía parlamentaria, frente a algo más de un tercio que se decanta por la república. Entre los votantes socialistas, un 53 por ciento prefiere la primera opción y un 34 por ciento, la segunda.
+
+El respaldo del PSOE al pacto constitucional de 1978 choca con la tradición republicana del partido. En 2017, la dirección ya tuvo que negociar con las Juventudes Socialistas para evitar que prosperase una propuesta de referéndum. El desapego de los jóvenes hacia la Corona lleva a una dirigente a dudar incluso de que Leonor llegue a reinar. Quienes respaldan la monarquía en el partido aducen razones de utilidad. Incluso entre los críticos prevalece la urgencia de salvar vidas y reactivar la economía.
+
+A esa cautela se contrapone la iniciativa que Jiménez reclama de Felipe VI. El periodista reconoce el papel estabilizador de la Corona durante la Transición, pero juzga insuficientes medidas como la publicación de las retribuciones de la Casa Real. Propone regular los negocios privados del rey, exigir a la familia real que declare su patrimonio y suprimir la inviolabilidad. La reforma constitucional con la que pretende afianzar la monarquía desembocaría, tras unas elecciones, en un referéndum que permitiría a los españoles decidir la forma de Estado.
+
+*(648 mots)*
+
+#### Lecture croisée du dossier
+
+L’ouverture rapproche deux documents du 3 août. Le lecteur découvre trois façons de qualifier un même acte, *traslado*, *exilio* et *fuga*. Cette divergence conduit à demander si la crise tient à la conduite d’un homme ou au fonctionnement de la Couronne.
+
+| Question à résoudre | Documents à rapprocher | Ce que le rapprochement permet d’écrire |
+| --- | --- | --- |
+| Qui s’en va et qui reste en cause ? | Lluís Bou et Nicolás Tomás, « Juan Carlos I se exilia de España », *Nacional.cat*, et Fito Vázquez, « Por la puerta trasera », *elobrero.es*, le 3 août 2020 | Le père invoque le service rendu à son fils. Dans le dessin, la Justice frappe à la couronne tandis que le roi s’éclipse. La couronne elle-même fait écran entre eux. |
+| Qui peut demander des comptes ? | David Jiménez, « Monarquía española: regeneración o caída », *The New York Times*, 20 mars 2020, et Bou et Tomás | La critique des protections dont bénéficiait le roi prend un sens précis en août. Le bureau du Congrès des députés bloque les commissions d’enquête alors que le parquet examine les faits postérieurs à l’abdication de juin 2014. |
+| Que vise la contestation ? | La *cacerolada* rapportée par Jiménez et la photographie d’*Euronews* devant le gouvernement de Navarre, le 12 octobre 2020 | En mars, des manifestants veulent affecter l’argent à la santé publique. En octobre, l’effigie de Felipe VI bascule avec l’inscription « REINO DE ESPAÑA » sur le socle. La mise en scène associe le souverain au régime. |
+| Pourquoi le PSOE défend-il la Couronne ? | Bou et Tomás sur le rôle du PSOE au Congrès et Víctor Ruiz de Almirón, « República, de entrada, no: el dilema del PSOE con el modelo de Estado », *ABC*, 4 octobre 2020 | Le comportement parlementaire du parti s’éclaire par son attachement au compromis de 1978. L’amendement des Jeunesses socialistes en 2017 et les propos sur la génération de Leonor montrent la fragilité de ce soutien. |
+| Qui pourrait rouvrir le débat ? | Ruiz de Almirón et Jiménez | Des cadres du PSOE invoquent l’urgence sanitaire et économique pour différer la discussion. Jiménez demande au roi de prendre lui-même l’initiative d’une réforme qui donnerait la parole aux électeurs. |
+
+> [!METHODE]
+> **Vérifier les attributions par substitution.** Remplacer mentalement *Para el dibujante, se trata de una fuga* par *Juan Carlos I huyó de la justicia*. La seconde formulation transformerait la lecture satirique de Vázquez en mobile avéré. Une attribution de trois mots suffit ici à préserver la neutralité de la synthèse.
+
+**Rappels de cours — Rapporter une information en espagnol**
+
+- *Figurar como beneficiario* signifie « être désigné comme bénéficiaire ». Le verbe ne dit rien d’un éventuel versement à Felipe VI. *Renunciar a la herencia* conserve la préposition *a*, tandis que *retirar la asignación al emérito* désigne la suppression de sa dotation.
+- Avec un verbe introducteur au passé, le plus-que-parfait situe un fait antérieur au récit. Dans *Jiménez explicaba que Juan Carlos I había ocultado…*, les faits rapportés précèdent l’article de mars. L’imparfait de *figuraba* décrit le statut que rapporte le deuxième article.
+- Dans *reclamaban que el dinero se destinara a la sanidad*, la revendication appelle le subjonctif. L’imparfait *reclamaban* entraîne ici *se destinara*. La phrase *El dinero se destinó a la sanidad* affirmerait que le transfert a eu lieu.
+
+> [!PIEGE]
+> Les **56,3 %** en faveur de la monarchie parlementaire et les **33,5 %** en faveur de la république concernent l’ensemble des sondés. Les **53 %** et **34 %** portent sur les électeurs du PSOE. Les propos sur l’avenir de Leonor viennent d’entretiens avec des responsables du parti. Aucun de ces chiffres ne mesure les intentions de vote des seuls jeunes.
+
+## Seconde partie (B) — Texte d’opinion
+
+### Q2
+
+> [!INDICATION]
+> **Lire la thèse.** Au troisième paragraphe de la page 9, relever les deux adjectifs coordonnés qui qualifient la monarchie. Pour chacun, préciser ce qu’il faudrait établir. Que permet d’établir le chiffre cité par Felipe González ?
+
+> [!INDICATION]
+> **Construire une objection loyale.** Choisir le meilleur argument du journal en faveur de la Couronne. Imaginer la difficulté qu’il soulève pour un partisan de la république. Tester la réponse sur une alternance à la tête du gouvernement ou sur une crise territoriale.
+
+> [!INDICATION]
+> **Préparer la chute.** Rapprocher le titre de l’éditorial de ce qu’il admet au sujet d’une révision constitutionnelle. Se demander comment chaque camp réagirait au lendemain d’un vote qu’il aurait perdu.
+
+#### Solution
+
+**¿Se hereda la neutralidad?**
+
+El 2 de junio de 2018, Pedro Sánchez prometió el cargo de presidente del Gobierno ante Felipe VI. La víspera había desbancado mediante una moción de censura a Mariano Rajoy, que en 2016 había jurado ese mismo cargo ante ese mismo rey. Cuesta encontrar mejor ilustración de la continuidad que tanto aprecia *ABC* en su editorial «La única España posible», del 11 de octubre de 2020.
+
+También yo quiero que, cuando caiga un Gobierno, quede alguien que pueda recibir al siguiente en nombre de todos. Ahora bien, ¿por qué ha de reservarse esa tarea a una sola familia? Votaría por una república parlamentaria. Quiero que cualquier ciudadano pueda aspirar a representar a los demás.
+
+Según el dato que el diario atribuye a Felipe González, doce de las veinte democracias más avanzadas son monarquías. Admito de buen grado que esas doce demuestran lo bien que pueden convivir la Corona y las libertades. Pero si la primera resulta indispensable para las segundas, ¿qué hacemos con las otras ocho?
+
+Me convence más la advertencia de *ABC* sobre la crispación política en España. ¿De veras queremos regalarles a los partidos otro puesto por el que pelearse? El riesgo existe. Por eso confiaría la elección a las Cortes, exigiría una mayoría de dos tercios y propondría un mandato único de siete años. En un Parlamento dividido habría que buscar apoyos más allá de la mayoría gubernamental. Una vez en el cargo, el presidente podría ejercer sus funciones de representación sin preocuparse por la reelección.
+
+También el rey tiene que ganarse la confianza de quienes discrepan de él. Al evocar el discurso de Felipe VI del 3 de octubre de 2017, *ABC* destaca la ira que aún suscita entre los separatistas. Comparto la necesidad de defender la legalidad en Cataluña. Eché de menos, sin embargo, una invitación expresa al diálogo. Me habría gustado que un independentista dispuesto a respetar las reglas pudiera reconocerse en las palabras del rey con la misma facilidad que un partidario de la unidad de España.
+
+Me llama la atención, además, la doble vara de medir con que *ABC* juzga el pasado. Cuando un rey perjudica a España, el periódico admite que la monarquía puede corregirse. A la república, en cambio, le exige que responda a perpetuidad de sus fracasos. Resulta difícil hacer balance de la Segunda República sin mencionar siquiera la sublevación militar de julio de 1936. Y por graves que fueran los errores de la izquierda de entonces, ¿qué demuestran acerca de las ventajas de la sucesión dinástica hoy?
+
+El editorial reconoce la legitimidad de defender la república por vías legales. Acusa luego a la extrema izquierda y a los separatistas de querer imponer un régimen autoritario. Cabe exigir a un ministro que explique cómo piensa garantizar las libertades de sus adversarios. A un periódico que lo acusa de querer suprimirlas, cabe exigirle pruebas. Preferir una república o aspirar a la independencia difícilmente prueba que se quiera silenciar al adversario.
+
+Entre las conquistas de la Transición que tanto valora *ABC* figura la posibilidad de revisar el propio pacto constitucional. Para un cambio de esta envergadura, el artículo 168 de la Constitución exige que se pronuncien las Cortes antes y después de unas elecciones y reserva la última palabra a los ciudadanos. Sé lo que haría si se celebrara ese referéndum y lo perdiera. Al día siguiente seguiría reconociendo a Felipe VI como jefe del Estado. ¿Admitiría también *ABC*, si ganara la república, que España seguiría siendo posible?
+
+*(577 mots)*
+
+#### Construire une réponse à l’éditorial
+
+Le 11 octobre 2020, *ABC* défend une monarchie parlementaire à la fois *útil* et *necesaria*. La première affirmation demande un exemple de service rendu. La seconde oblige à examiner si une autre institution pourrait rendre ce service. Ce changement d’exigence commande le plan de la réponse.
+
+- **Accorder au journal son argument le plus solide.** Rajoy prête serment en 2016 et Sánchez s’engage en 2018 devant le même souverain. La reprise de *ese mismo* dans *ese mismo cargo ante ese mismo rey* souligne cette continuité. Il reste à expliquer ce qu’y ajoute la transmission familiale du poste.
+- **Mettre sa propre préférence à l’épreuve.** Une élection pourrait étendre la compétition partisane à la présidence. La majorité qualifiée proposée vise à élargir le soutien au candidat. Le mandat unique ôte au titulaire le souci de sa réélection. Le discours du 3 octobre 2017 fournit le test inverse. Comment un roi qui ne fait pas campagne peut-il s’adresser à des citoyens divisés ?
+- **Appliquer le même critère aux deux régimes.** Le journal juge la monarchie capable de se réformer. Peut-on reconnaître cette même faculté à une république ? Le rappel du soulèvement de juillet 1936 précise ce que laisse de côté son récit. La conclusion accepte par avance l’éventualité d’une défaite électorale et retourne au journal la question posée par son titre.
+
+> [!METHODE]
+> **Relier chaque chiffre à une déduction.** Le chiffre de douze monarchies parmi vingt démocraties est attribué par *ABC* à Felipe González. Les huit autres permettent d’interroger le caractère indispensable de la royauté en général. Pour traiter le cas particulier de l’Espagne, il reste à discuter la polarisation et la crise catalane. Ces deux points occupent les paragraphes suivants.
+
+**Rappels de cours — Argumenter en espagnol**
+
+- **État et gouvernement.** *El jefe del Estado* désigne ici le roi. *El presidente del Gobierno* dirige l’exécutif. Il peut changer à la suite d’une *moción de censura*. *El presidente de la República* est la fonction envisagée par l’auteur de la réponse.
+- **Exprimer un souhait rétrospectif.** *Me habría gustado que… pudiera* associe le conditionnel passé et l’imparfait du subjonctif. *Echar de menos* permet de nommer ce qui a manqué dans un discours. Le jugement reste explicitement celui du rédacteur.
+- **Faire une hypothèse.** Dans *si se celebrara ese referéndum y lo perdiera*, les deux verbes sont à l’imparfait du subjonctif. La conséquence se formule au conditionnel, *seguiría reconociendo…*. Dans *sé lo que haría*, l’accent distingue le verbe *saber* du pronom *se*.
+
+> [!PIEGE]
+> *ABC* reconnaît expressément la légitimité d’une revendication républicaine par les voies légales. L’accusation d’autoritarisme vise des courants déterminés. Pour la discuter, distinguer les trois questions que sont le mode de désignation du chef de l’État, l’unité territoriale et la garantie des libertés.
+
+## Bilan
+
+Pour relire A, entourer les noms des sources et vérifier que chaque image apporte une idée propre. Pour relire B, souligner les passages où un argument précis d’*ABC* reçoit une réponse personnelle. Une copie favorable à la monarchie pourrait aussi défendre l’intérêt d’une succession indépendante des partis tout en discutant les garanties à exiger du souverain.
+
+Viser environ **640 mots** en A et **550 mots** en B laisse une marge de réécriture. Les deux décomptes indiqués portent sur les paragraphes espagnols, hors titre. En ajoutant les titres, les deux copies restent dans les limites imposées.
