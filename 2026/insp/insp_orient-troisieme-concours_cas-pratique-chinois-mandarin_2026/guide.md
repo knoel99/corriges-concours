@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 La cinquième épreuve d’admissibilité dure trois heures et vaut un coefficient 2. Le dictionnaire papier vierge d’annotations est autorisé et toute note inférieure à 10 sur 20 est éliminatoire. Dans le scénario de décembre 2025, le candidat est premier secrétaire et conseiller politique de l’ambassade de France en Chine. Il prépare deux documents en mandarin pour le suivi de la visite d’État d’Emmanuel Macron. Le premier est adressé au département Europe du ministère chinois des Affaires étrangères. Le second sert à l’ambassadeur pendant son entretien avec le directeur de ce département.
@@ -46,7 +48,7 @@ Les huit pièces associent un compte rendu officiel chinois, des articles et com
 > **Rappel de cours sur la note verbale.** La note est rédigée à la troisième personne. Après l’identification complète des institutions, 本馆 renvoie à l’ambassade expéditrice et 贵司 au service qui reçoit la note. 致意 introduit l’échange, 惠告 permet une demande courtoise et 重申崇高敬意 sert de formule finale. L’objet de la demande doit être intelligible dès le début du corps du texte.
 
 > [!PIEGE]
-> Le document 8 concerne des accréditations de presse avant la visite et s’adresse au département de l’information. Pour le suivi politique, reprenez la formule institutionnelle en actualisant le destinataire, les dates et l’objet. Les remerciements peuvent être précis en rappelant les deux étapes de la visite.
+> Dans le document 8, l’ambassade demande au département de l’information d’accorder à deux journalistes ajoutés à la délégation officielle les mêmes facilités qu’aux autres membres. Pour le suivi politique, reprenez la formule institutionnelle en actualisant le destinataire, les dates et l’objet. La note du 29 novembre prévoyait une visite jusqu’au 6 décembre, mais le document 7 confirme le départ le 5 au soir. Les remerciements peuvent être précis en rappelant les deux étapes de la visite.
 
 ### Q2
 
@@ -79,7 +81,7 @@ Les huit pièces associent un compte rendu officiel chinois, des articles et com
 **双边合作与人员往来**
 
 - 和平利用核能、农业和食品领域的合作有良好基础。建议请主管部门明确有关合作文件的实施步骤。
-- 马克龙总统在四川大学同学生交流时，强调了青年往来和学术自由的重要性。成都与蒙彼利埃于1981年结为中法首对友好城市。我们愿依托现有的校际合作和友城关系，扩大留学、联合科研及文化交流。我们也愿继续推进新一轮大熊猫保护合作。
+- 马克龙总统在四川大学同学生交流时，强调了青年往来和学术自由的重要性。成都与蒙彼利埃于1981年结为中法首对友好城市。我们愿依托现有的校际合作和友城关系，扩大双向留学规模，开展联合研究，深化文化交流。我们也愿继续推进新一轮大熊猫保护合作。
 
 **全球治理与气候环境议题**
 
@@ -101,7 +103,7 @@ Les huit pièces associent un compte rendu officiel chinois, des articles et com
 
 **结束语**
 
-- 建议双方指定工作层联络人，明确优先任务，交换各项工作进展，再商定下一次磋商的时间。请问贵司是否同意先同本馆确定对接方式？
+- 建议双方指定工作层联络人，明确优先任务，相互通报各项工作进展，再商定下一次磋商的时间。请问贵司是否同意先同本馆确定对接方式？
 
 > [!METHODE]
 > **Rappel de cours sur les éléments de langage.** Chaque prise de parole peut suivre trois temps. L’ambassadeur part d’un fait partagé, exprime la position française, puis formule une demande que son interlocuteur peut transmettre ou traiter. 在当前国际形势下 ancre le propos dans le contexte. 能否请… permet de proposer une action précise. Une question brève à la fin aide à passer de la position politique à une suite de travail.
@@ -118,7 +120,7 @@ Les huit pièces associent un compte rendu officiel chinois, des articles et com
 | 8, note verbale du 29 novembre | Formules officielles et destinataire institutionnel | Préparer la Q1 et vérifier l’intitulé du service chargé du suivi politique |
 
 > [!PIEGE]
-> Le dossier juxtapose une déclaration conjointe, une lettre d’intention et des attentes industrielles. Donnez à chaque élément sa portée. La lettre d’intention permet de proposer l’identification de projets. La coopération aéronautique évoquée dans la presse appelle une formulation conditionnelle sur les commandes. Sur Taïwan, gardez la formule française 一个中国政策 et réservez le point à une éventuelle question de l’interlocuteur.
+> Le document 1 énumère les thèmes des déclarations conjointes. Les documents 3 et 7 mentionnent la signature d’une lettre d’intention sur l’investissement. Le dossier ne reproduit ni les déclarations ni la lettre. Donnez à chaque élément sa portée. La lettre d’intention permet de proposer l’identification de projets. La coopération aéronautique évoquée dans la presse appelle une formulation conditionnelle sur les commandes. Sur Taïwan, gardez la formule française 一个中国政策 et réservez le point à une éventuelle question de l’interlocuteur.
 
 **Vocabulaire à réemployer**
 

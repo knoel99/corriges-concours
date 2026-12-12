@@ -4,9 +4,9 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
-## Présentation du sujet
+**Révision** · GPT-6.3 Astra Max standard
 
-La cinquième épreuve d’admissibilité dure trois heures. En décembre 2025, un premier secrétaire de l’ambassade de France en Chine prépare la rencontre de l’ambassadeur avec le directeur du département Europe du ministère chinois des Affaires étrangères. Le dossier de huit documents permet de sélectionner les suites à donner à la visite d’État, achevée le 5 décembre, et les positions que l’ambassadeur pourra défendre pendant l’entretien. Les deux textes sont rédigés en mandarin.
+**Problématique** — Comment solliciter un entretien avec le directeur du département Europe du ministère chinois des Affaires étrangères et y proposer des suites concrètes à la visite d’État du 3 au 5 décembre 2025 ?
 
 ### Q1
 
@@ -56,7 +56,7 @@ La cinquième épreuve d’admissibilité dure trois heures. En décembre 2025, 
 **双边合作与人员往来**
 
 - 和平利用核能、农业和食品领域的合作有良好基础。建议请主管部门明确有关合作文件的实施步骤。
-- 马克龙总统在四川大学同学生交流时，强调了青年往来和学术自由的重要性。成都与蒙彼利埃于1981年结为中法首对友好城市。我们愿依托现有的校际合作和友城关系，扩大留学、联合科研及文化交流。我们也愿继续推进新一轮大熊猫保护合作。
+- 马克龙总统在四川大学同学生交流时，强调了青年往来和学术自由的重要性。成都与蒙彼利埃于1981年结为中法首对友好城市。我们愿依托现有的校际合作和友城关系，扩大双向留学规模，开展联合研究，深化文化交流。我们也愿继续推进新一轮大熊猫保护合作。
 
 **全球治理与气候环境议题**
 
@@ -78,8 +78,4 @@ La cinquième épreuve d’admissibilité dure trois heures. En décembre 2025, 
 
 **结束语**
 
-- 建议双方指定工作层联络人，明确优先任务，交换各项工作进展，再商定下一次磋商的时间。请问贵司是否同意先同本馆确定对接方式？
-
-## Bilan
-
-La note verbale remercie la partie chinoise, sollicite le rendez-vous et expose l’ordre du jour. Les éléments de langage donnent à l’ambassadeur des formulations et des demandes précises sur le suivi des accords, le rééquilibrage économique et la poursuite du dialogue sur les crises internationales.
+- 建议双方指定工作层联络人，明确优先任务，相互通报各项工作进展，再商定下一次磋商的时间。请问贵司是否同意先同本馆确定对接方式？
