@@ -4,17 +4,19 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve orale d'histoire du concours d'entrée de l'ENS de Lyon, série Sciences humaines (filières A/L), session 2026 (livret « Concours d'entrée – Sujets Oraux – Histoire 2026 »). Le livret propose **82 intitulés de leçon**, mis en page en deux colonnes que l'on reprend ici **ligne par ligne (Q1 à Q41)** : chaque ligne met en regard deux sujets, et chaque solution propose une **leçon modèle pour chacun des deux sujets de la ligne**. Aucune leçon n'est omise.
+Épreuve orale d'histoire du concours d'entrée de l'ENS de Lyon, série Sciences humaines (filières A/L), session 2026 (livret « Concours d'entrée – Sujets Oraux – Histoire 2026 »). Le livret réunit **82 intitulés en 41 paires**. Les repères **Q1 à Q41** suivent les paires dans l'ordre du PDF. Pour chaque paire, on propose ici deux plans développés, un par sujet.
 
-**Nature de l'épreuve et consignes.** L'oral d'histoire est une « leçon » : après un tirage au sort et un temps de préparation (environ une heure, avec possibilité de consulter ses propres notes selon les modalités du concours), le candidat présente à l'oral un **exposé d'environ vingt minutes** sur l'intitulé tiré, puis répond à l'**entretien du jury** (environ vingt à trente minutes). Le jury attend : une définition des termes du sujet et un bornage (espace, temps, notions), une **problématique explicite**, un **plan annoncé** (deux ou trois parties), un développement argumenté appuyé sur des **repères précis** (faits, dates, acteurs, institutions, sources, historiographie), et une conclusion qui répond à la problématique. Sont sanctionnées les leçons hors sujet, le plan-chronologie systématique non justifié, les assertions non étayées et les contresens sur les termes.
+**Nature de l'épreuve et consignes.** Le candidat tire deux sujets portant sur deux questions différentes du programme et en choisit **un seul**. Il dispose d'une heure de préparation, avec des usuels et des cartes. L'oral dure trente minutes, dont environ vingt minutes d'exposé et dix minutes de questions. Définir les termes et les limites du sujet dès l'introduction, annoncer la démarche et conclure en répondant à la question posée. Une progression chronologique convient si elle éclaire le problème. Pour l'Antiquité et le Moyen Âge, préciser sur quelles sources repose l'analyse. Situer les lieux sur la carte chaque fois que la démonstration y gagne.
 
 **Difficulté et gestion du temps.** La difficulté tient à l'ampleur du programme (Grèce classique et chrétienté médiévale occidentale d'un côté, Moyen-Orient contemporain de l'autre) et à la variété des sujets (institutions, guerre, religion, société, économie, cultures). En préparation, il faut d'abord **définir** chaque mot du sujet, puis **borner** (qui, quoi, où, quand), puis seulement construire la problématique et le plan ; garder du temps pour les exemples précis et la conclusion. À l'oral, il vaut mieux un plan en deux parties bien tenues qu'un plan en trois parties bâclé.
 
-**Mode d'emploi de ce corrigé guidé.** Pour chaque sujet, lire d'abord les indications (elles orientent sans donner la réponse), essayer de construire sa leçon, puis lire la solution. Les encadrés [!METHODE] et [!PIEGE] donnent les rappels de cours et les erreurs classiques à éviter.
+**Mode d'emploi de ce corrigé guidé.** Pour chaque sujet, lire d'abord les indications (elles orientent sans donner la réponse), essayer de construire sa leçon, puis lire la solution. Les encadrés de méthode et de mise en garde donnent les rappels de cours et les erreurs classiques à éviter.
 
-**Les 41 lignes du livret** (chaque Q ci-dessous reprend une ligne ; colonne de gauche puis colonne de droite) :
+**Les 41 paires du livret**
 
 | Q | Sujet 1 | Sujet 2 |
 |---|---|---|
@@ -52,7 +54,7 @@
 | Q32 | Les échanges dans le monde grec entre 510 et 362 avant notre ère | La noblesse dans le royaume de France et dans le Saint Empire romain entre 1180 et 1270 |
 | Q33 | Les pratiques éducatives des garçons de statut civique à Athènes et à Sparte entre 510 et 362 avant notre ère | La monarchie pontificale de 1180 à 1270 |
 | Q34 | L'Église et l'encadrement de la société dans le royaume de France, dans le Saint Empire romain et en Italie entre 1180 et 1270 | Mustafa Kémal et le kémalisme (1920-1938) |
-| Q35 | Les esclaves dans le monde grec entre 510 et 362 avant notre ère | Y a-t-il eu une « révolution commerciale » dans le royaume de France, dans le Saint Empire romain et en Italie entre 1180 et 1270 ? |
+| Q35 | Les esclaves dans le monde grec entre 510 et 362 avant notre ère | Y-a-t-il eu une « révolution commerciale » dans le royaume de France, dans le Saint Empire romain et en Italie entre 1180 et 1270 ? |
 | Q36 | Les diverses formes de régime politique conçues et mises en œuvre dans le monde grec entre 510 et 362 avant notre ère | La Seconde Guerre mondiale au Moyen-Orient |
 | Q37 | Les foires de Champagne entre les environs de 1180 et de 1270 | Yasser Arafat |
 | Q38 | La construction du regnum Francie de Philippe Auguste à Louis IX | Cinéma et culture nationale au Moyen-Orient (1920-années 1990) |
@@ -60,9 +62,9 @@
 | Q40 | La place des étrangers dans les diverses communautés grecques entre 510 et 362 avant notre ère | Hachémites et construction étatique au Moyen-Orient (1920-1958) |
 | Q41 | Les contacts pacifiques entre communautés dans le monde grec entre 510 et 362 avant notre ère | Les formes de la guerre dans le royaume de France entre 1180 et 1270 |
 
-**Notions transversales mobilisées** : histoire politique, militaire, religieuse, sociale, économique et culturelle de la Grèce classique (Ve-IVe siècles av. J.-C.) et de la chrétienté médiévale occidentale (1180-1270) ; histoire du Moyen-Orient aux XIXe-XXIe siècles (décolonisation, nationalismes, guerre froide, ressources pétrolières, islam politique).
+**Notions transversales mobilisées** : histoire politique, militaire, religieuse, sociale, économique et culturelle de la Grèce classique (Ve-IVe siècles av. J.-C.) et de la chrétienté médiévale occidentale (1180-1270) ; histoire du Moyen-Orient de 1920 à 2011 (décolonisation, nationalismes, guerre froide, ressources pétrolières, islam politique).
 
-**Limite de la source** : le fichier du sujet est une extraction en texte du livret PDF ; il ne contient que les intitulés (les marqueurs de saut de page n'ont pas été repris ici), sans figure ni document d'accompagnement. Aucun fait chiffré ni aucune citation n'est inventé : les repères mobilisés sont ceux de l'historiographie courante, et les incertitudes éventuelles sont signalées dans la revue.
+Le livret donne les intitulés sans dossier documentaire. Les exemples des plans servent à construire l'exposé.
 
 ### Q1 — « Les guerres Médiques » / « Nationalisme et développement au Moyen-Orient (1941-1980) »
 
@@ -70,7 +72,7 @@
 > Pour « Les guerres Médiques », commencer par borner : quelles guerres, quelles dates, quels belligérants — et se demander ce que le pluriel (« guerres ») annonce (deux expéditions, 490 et 480, puis la contre-offensive de 479).
 
 > [!INDICATION]
-> Interroger le sujet sous l'angle des conséquences : pourquoi Athènes en sort-elle hégémon, et pourquoi parle-t-on d'un « choc de civilisations » (liberté grecque contre despotisme perse) ?
+> Interroger le sujet sous l'angle des conséquences : comment Athènes s'impose-t-elle en mer Égée ? Quels choix des cités grecques invitent à nuancer l'opposition entre liberté grecque et despotisme perse ?
 
 > [!INDICATION]
 > Pour le sujet contemporain, distinguer soigneusement « nationalisme » (revendication d'État-nation) et « développement » (croissance, planification, aide) : la période 1941-1980 couvre la décolonisation, la guerre froide et le choc pétrolier de 1973.
@@ -78,20 +80,20 @@
 #### Solution
 
 **Leçon 1 — Les guerres Médiques.**
-*Problématique* : en quoi les guerres contre l'Empire perse (490-479 av. J.-C.) fondent-elles à la fois l'unité du monde grec et la puissance d'Athènes, et que retenir de leurs récits antiques ?
-**Plan** : I. Deux invasions de la Grèce (490, 480) ; II. La victoire grecque et ses acteurs (Marathon, Salamine, Platées, Mycale) ; III. Usages et débats : liberté contre despotisme, mémoire athénienne.
-**I.** La révolte des cités grecques d'Ionie (499-494) et l'aide d'Athènes et d'Érétrie (incendie de Sardes, 498) provoquent la première expédition punitive de Darius Ier, écrasée à Marathon (12 septembre 490) par Miltiade et les hoplites athéniens. En 480, Xerxès traverse l'Hellespont, passe les Thermopyles (août 480, sacrifice de Léonidas) et livre Athènes aux flammes, mais sa flotte est détruite à Salamine (28 septembre 480) par les trières commandées par Thémistocle.
-**II.** En 479, Platées (Pausanias) et Mycale scellent la victoire : la phalange hoplitique écrase l'armée perse et l'Ionie est libérée. Athènes, qui a fourni l'essentiel de la flotte de Salamine, fonde la Ligue de Délos (478/477) et asseoit son hégémonie sur la mer Égée.
-**III.** Hérodote (Histoires, livres VII-IX) fait de ces guerres le récit fondateur d'une opposition entre la liberté des cités et le despotisme oriental ; Thucydide (I, 89-117) y voit l'acte de naissance de la puissance athénienne. Le mythe de Marathon (la course de Philippidès) nourrit la mémoire civique démocratique, discutée par l'historiographie moderne.
+*Problématique* : en quoi les guerres contre l'Empire perse (490-479 av. J.-C.) favorisent-elles à la fois une coalition de cités et la puissance d'Athènes, et que retenir de leurs récits antiques ?
+**Plan** : I. Deux invasions de la Grèce (490, 480) ; II. De Platées et Mycale à la Ligue de Délos ; III. Usages et débats : liberté contre despotisme, mémoire athénienne.
+**I.** La révolte des cités grecques d'Ionie (499-494) et l'aide d'Athènes et d'Érétrie (incendie de Sardes, 498) provoquent l'expédition envoyée par Darius Ier en 490. À Marathon, les Athéniens, conduits notamment par Miltiade, et les Platéens repoussent les Perses. En 480, Xerxès traverse l'Hellespont, passe les Thermopyles (sacrifice de Léonidas) et livre Athènes aux flammes, mais sa flotte est battue à Salamine. Le Spartiate Eurybiade commande la flotte alliée et l'Athénien Thémistocle fait prévaloir le choix du détroit. Cette coalition ne rassemble qu'une partie des Grecs, car des cités comme Thèbes se rangent du côté perse.
+**II.** En 479, Platées (Pausanias) et Mycale scellent la victoire : les alliés battent l'armée de Mardonios en Béotie, puis la victoire de Mycale encourage le soulèvement des Ioniens. Athènes, qui a fourni le plus fort contingent de la flotte de Salamine, prend la tête de la Ligue de Délos à sa fondation (478/477) et assoit son hégémonie sur la mer Égée.
+**III.** Hérodote (Histoires, livres VII-IX) fait de ces guerres le récit fondateur d'une opposition entre la liberté des cités et le despotisme oriental ; Thucydide (I, 89-117) y voit l'acte de naissance de la puissance athénienne. La peinture de Marathon au portique Peint d'Athènes entretient la mémoire civique de la victoire. Hérodote (VI, 105-106) raconte une course vers Sparte avant la bataille. Le récit du messager qui meurt à Athènes en annonçant la victoire est bien plus tardif.
 **Conclusion** : les guerres Médiques apparaissent à la fois comme un moment de défense commune du monde grec et comme l'acte de naissance de l'hégémonie athénienne, entre histoire et construction mémorielle.
 
 **Leçon 2 — Nationalisme et développement au Moyen-Orient (1941-1980).**
 *Problématique* : comment les nationalismes et la décolonisation redessinent-ils la carte politique du Moyen-Orient entre 1941 et 1980, et quelles formes y prend le « développement » ?
 **Plan** : I. La Seconde Guerre mondiale et les indépendances (1941-1952) ; II. Nationalismes en conflit : États, panarabisme, Israël (1948-1973) ; III. Développement, rente pétrolière et guerre froide (1945-1980).
-**I.** Pendant la guerre, la région est un théâtre d'opérations (campagne de Syrie, juin 1941 ; crise iranienne de 1941-1946 ; guerre du désert en Libye-Égypte, El Alamein, novembre 1942). Les indépendances s'enchaînent ensuite : Syrie et Liban en 1943, Transjordanie en 1946, et surtout l'Égypte des officiers libres (révolution du 23 juillet 1952, république proclamée en juin 1953), tandis que les mandats français et britannique s'éteignent.
-**II.** Le nationalisme arabe (Wafd égyptien, parti Baas syrien et irakien) s'affronte aux monarchies hachémites et au panarabisme de Nasser (République arabe unie, 1958-1961). La proclamation de l'État d'Israël (14 mai 1948) et la Nakba de 1948 ouvrent le conflit israélo-arabe ; la crise de Suez (octobre-novembre 1956) marque la fin de la tutelle franco-britannique et l'entrée en scène des États-Unis et de l'URSS.
-**III.** Le « développement » passe par l'État planificateur (réformes agraires en Égypte en 1952 et en Irak en 1958), par la rente pétrolière (OPEP fondée en 1960, embargo et quadruplement des prix après octobre 1973) et par l'aide étrangère ; les choix stratégiques s'inscrivent dans la guerre froide.
-**Conclusion** : entre nationalismes concurrents, décolonisation et recettes pétrolières, le Moyen-Orient de 1941-1980 se construit comme un système d'États souverains inséré dans les rivalités de la guerre froide.
+**I.** Pendant la guerre, la région est un théâtre d'opérations (campagne de Syrie, juin 1941 ; crise iranienne de 1941-1946 ; guerre du désert en Libye-Égypte, El Alamein, novembre 1942). En 1943, le Liban affirme son indépendance et la Syrie retrouve un gouvernement national. Les dernières troupes françaises évacuent les deux pays en 1946, année de l'indépendance de la Transjordanie. En Égypte, indépendante depuis 1922 sous réserves britanniques, les officiers libres s'emparent du pouvoir le 23 juillet 1952 et la république est proclamée en juin 1953.
+**II.** Au nationalisme égyptien du Wafd s'ajoutent des projets concurrents d'unité arabe. Face à l'union de l'Égypte de Nasser et de la Syrie (République arabe unie, 1958-1961), les monarchies hachémites d'Irak et de Jordanie forment en 1958 une fédération éphémère. En Palestine, la guerre engagée en 1947 s'étend aux États voisins après la proclamation d'Israël le 14 mai 1948. L'exode massif des Palestiniens marque la Nakba. Après la défaite arabe de 1967, l'OLP affirme plus nettement l'autonomie du mouvement national palestinien face aux États arabes.
+**III.** Le « développement » passe par l'État planificateur (réformes agraires en Égypte en 1952 et en Irak en 1958), par la rente pétrolière et par l'aide étrangère. En 1956, Nasser entend financer le haut barrage d'Assouan grâce aux recettes du canal nationalisé. L'aide soviétique permet ensuite de réaliser le projet. Après la hausse des prix du pétrole de 1973-1974, le chah d'Iran accélère l'industrialisation, mais les inégalités et la dépendance envers l'Occident nourrissent la contestation révolutionnaire de 1978-1979.
+**Conclusion** : les gouvernements font du développement une preuve de leur indépendance. Le financement des grands projets les expose pourtant aux rivalités de la guerre froide et à la contestation du partage des richesses.
 
 > [!METHODE]
 > Rappel de cours — pour une leçon sur une guerre ou un conflit : toujours distinguer causes lointaines et causes immédiates, mener le récit par phases datées, et finir par les conséquences politiques. Pour un sujet « année » ou « période » au Moyen-Orient, situer les événements dans la guerre froide (URSS/États-Unis) et dans la question pétrolière.
@@ -105,24 +107,24 @@
 > « Gouverner » : le verbe porte sur l'action de règne — chercher les domaines du gouvernement (justice, administration, guerre, religion) plutôt que la seule personne de Louis IX.
 
 > [!INDICATION]
-> Pour le Liban, articuler les deux interventions (1978, 1982) et la guerre civile (1975-1990) : qui intervient, contre qui, avec quels soutiens régionaux ?
+> Pour le Liban, articuler les interventions successives et la guerre civile (1975-1990) : qui intervient, contre qui, avec quels soutiens régionaux ?
 
 #### Solution
 
 **Leçon 1 — Gouverner le royaume de France sous Louis IX (1226-1270).**
 *Problématique* : comment Louis IX gouverne-t-il le royaume de France entre 1226 et 1270, entre idéal de roi chrétien et nécessité de réformer l'État ?
 **Plan** : I. Un roi sacré et justicier ; II. La réforme de l'État (ordonnances, enquêtes, paix de 1259) ; III. Les croisades et leurs conséquences (1248-1270).
-**I.** Sacré à Reims le 29 novembre 1226, Louis IX incarne le roi chrétien : il « touche les écrouelles » (guérison des scrofuleux, thaumaturgie royale étudiée par Marc Bloch, Les Rois thaumaturges, 1924) et rend la justice sous le chêne de Vincennes. Joinville en fait le portrait dans sa Vie de saint Louis (rédigée vers 1305-1309).
-**II.** Il réforme l'administration : ordonnances de 1254 et 1256 (réforme des baillis et sénéchaux, poids et mesures, morale publique), grandes Enquêtes (1247-1259) contre les abus des officiers, Parlement de Paris fixé au Palais de la Cité. Le traité de Paris (4 décembre 1259) règle le contentieux avec Henri III d'Angleterre et consacre la paix.
-**III.** Louis IX mène deux croisades (Égypte 1248-1254 : défaite de Mansourah (6 avril 1250), captivité, rançon, libération en 1251 ; Tunis 1270, où il meurt le 25 août 1270), qui témoignent de la dimension sacrée du pouvoir mais aussi de ses limites. Il est canonisé en 1297.
+**I.** Sacré à Reims le 29 novembre 1226, Louis IX est encore mineur. Blanche de Castille gouverne en son nom et fait face aux révoltes des barons. Le roi incarne ensuite l'idéal du souverain chrétien. On lui attribue le pouvoir de guérir les écrouelles (Marc Bloch, Les Rois thaumaturges, 1924). Il reçoit les plaintes de ses sujets et rend la justice sous le chêne de Vincennes. Joinville en fait le portrait dans sa Vie de saint Louis (rédigée vers 1305-1309).
+**II.** À partir de 1247 et jusqu'en 1270, des enquêteurs recueillent les plaintes et organisent la réparation des torts commis par le roi et ses agents. Les ordonnances de 1254 et 1256 encadrent les baillis et sénéchaux. Des sessions judiciaires de la cour du roi se spécialisent à Paris et donnent naissance au Parlement. Le traité de Paris (4 décembre 1259) règle le contentieux avec Henri III d'Angleterre et consacre la paix.
+**III.** Au départ en croisade en 1248, Louis IX confie de nouveau le gouvernement à sa mère. Après les combats de Mansourah en février 1250, il est capturé lors de la retraite en avril. Libéré en mai 1250 contre rançon et restitution de Damiette, il séjourne en Terre sainte jusqu'en 1254. Sa mort devant Tunis le 25 août 1270, lors de sa seconde croisade, met fin au règne. Il est canonisé en 1297.
 **Conclusion** : le règne de Louis IX apparaît comme l'apogée du « gouvernement chrétien » médiéval, fondé sur la justice, la réforme administrative et la croisade, et préparé par l'affirmation du domaine royal sous Philippe Auguste.
 
 **Leçon 2 — Les interventions d'Israël au Liban (1978-2000).**
 *Problématique* : quelles formes prennent les interventions israéliennes au Liban de 1978 à 2000, et quelles en sont les conséquences régionales ?
 **Plan** : I. La guerre civile libanaise et l'« opération Litani » (1975-1978) ; II. L'invasion de 1982 et l'occupation du Sud-Liban ; III. De Taëf au retrait de 2000.
-**I.** Plongé dans la guerre civile à partir du 13 avril 1975, le Liban sert de base à l'OLP de Yasser Arafat. Israël intervient une première fois en mars 1978 (« opération Litani », 14 mars 1978) contre les positions de l'OLP au Sud-Liban ; l'ONU crée la FINUL (résolution 425, 19 mars 1978).
-**II.** Le 6 juin 1982, Israël lance l'« opération Paix en Galilée » : siège de Beyrouth (juin-août 1982), évacuation de l'OLP (août-septembre 1982), massacres de Sabra et Chatila (16-18 septembre 1982) par des milices chrétiennes alliées. L'armée israélienne occupe le Sud-Liban, où elle affronte la résistance, notamment le Hezbollah fondé en 1982, et soutient l'Armée du Liban sud.
-**III.** L'accord de Taëf (22 octobre 1989) met fin à la guerre civile ; la Syrie domine le Liban. Le 24 mai 2000, le gouvernement israélien d'Ehud Barak achève le retrait unilatéral du Sud-Liban, conformément à la résolution 425, mettant fin à vingt-deux ans d'occupation.
+**I.** Plongé dans la guerre civile à partir du 13 avril 1975, le Liban sert de base à l'OLP de Yasser Arafat. Israël envahit le Sud-Liban en mars 1978 (« opération Litani », 14 mars 1978) contre les positions de l'OLP ; l'ONU crée la FINUL (résolutions 425 et 426, 19 mars 1978). En juin, Israël se retire en laissant des positions à une milice alliée.
+**II.** Le 6 juin 1982, Israël lance l'« opération Paix en Galilée » : siège de Beyrouth (juin-août 1982), évacuation de l'OLP (août-septembre 1982), massacres de Sabra et Chatila (16-18 septembre 1982) par des milices chrétiennes alliées. En 1985, l'armée israélienne se replie sur une « zone de sécurité » au Sud-Liban, où elle affronte la résistance, notamment le Hezbollah fondé en 1982, et soutient l'Armée du Liban sud.
+**III.** L'accord de Taëf (22 octobre 1989) ouvre la voie à la fin de la guerre civile en 1990. La Syrie domine le Liban. Les offensives israéliennes de juillet 1993 et d'avril 1996, censées faire cesser les tirs du Hezbollah, provoquent des déplacements massifs de civils sans mettre fin aux affrontements. Le 24 mai 2000, le gouvernement israélien d'Ehud Barak achève le retrait unilatéral du Sud-Liban, conformément à la résolution 425, mettant fin à la « zone de sécurité ».
 **Conclusion** : les interventions israéliennes au Liban mêlent logique sécuritaire (frontière nord, OLP puis Hezbollah) et guerre civile libanaise ; elles s'achèvent sur un retrait (2000) qui laisse le Hezbollah en position de force.
 
 > [!METHODE]
@@ -139,23 +141,23 @@
 #### Solution
 
 **Leçon 1 — Frédéric II et les cités italiennes.**
-*Problématique* : comment Frédéric II (1194-1250) gouverne-t-il les cités italiennes, entre tolérance de l'autonomie municipale et affirmation d'un État monarchique centralisé ?
-**Plan** : I. L'empereur et les communes du Nord ; II. Le royaume de Sicile, modèle de monarchie administrative (Melfi, 1231) ; III. Victoires et limites de la politique impériale en Italie (1241-1250).
-**I.** Dans le Nord, Frédéric II hérite du conflit entre l'empereur et la Ligue lombarde (victoire communale de Legnano, 1176 ; paix de Constance, 1183). Après 1230, il écrase les communes guelfes alliées au pape : Crémone soumise en 1241, Parme assiégée et prise en 1248 (défaite impériale de la Vittoria, février 1248). Les cités lombardes perdent leurs libertés communales.
-**II.** Dans le royaume de Sicile, les Constitutions de Melfi (1231, Liber Augustalis) organisent un État centralisé : fonctionnaires royaux, monopoles d'État (blé, sel, soie), sarrasins de Lucera au service du roi, fiscalité rigoureuse. E. Kantorowicz (L'Empereur Frédéric II, 1935) y a vu le prototype de l'« État moderne ».
-**III.** Malgré la déposition prononcée au concile de Lyon (1245), Frédéric II reste maître de l'Italie du Sud (victoire de Fossalta, 1249, où son fils Enzo est fait prisonnier) jusqu'à sa mort (13 décembre 1250). Ses cités italiennes passent ensuite sous la domination des signories et des papes.
-**Conclusion** : Frédéric II incarne la tentative la plus achevée de fonder un État monarchique sur les cités italiennes, entre soumission des communes du Nord et administration centralisée du Mezzogiorno.
+*Problématique* : comment Frédéric II (1194-1250) gouverne-t-il les cités italiennes, entre résistance des communes et affirmation d'un État monarchique centralisé ?
+**Plan** : I. L'empereur et les communes du Nord ; II. Le royaume de Sicile, modèle de monarchie administrative (Melfi, 1231) ; III. Les revers de la politique impériale en Italie (1245-1250).
+**I.** Dans le Nord, Frédéric II hérite du conflit entre l'empereur et la Ligue lombarde (victoire communale de Legnano, 1176 ; paix de Constance, 1183). La Ligue se reconstitue en 1226 pour défendre les droits acquis. Avec l'appui de Crémone, rivale de Milan, Frédéric bat les coalisés à Cortenuova en 1237. L'exigence d'une reddition sans condition prolonge cependant la résistance de Milan et de ses alliées.
+**II.** Dans le royaume de Sicile, les Constitutions de Melfi (1231, Liber Augustalis) organisent un État centralisé : le roi interdit aux villes de se donner des consuls ou des podestats sans son accord. Les officiers royaux y contrôlent la justice et la fiscalité. Cette différence de moyens limite la portée du modèle de monarchie centralisée associé à Frédéric II (E. Kantorowicz, Kaiser Friedrich der Zweite, 1927).
+**III.** Après la déposition prononcée au concile de Lyon (1245), l'empereur assiège Parme passée à ses adversaires. En février 1248, les Parmesans détruisent son camp de Vittoria. En 1249, les Bolonais capturent son fils Enzo à Fossalta. À sa mort, le 13 décembre 1250, Frédéric tient encore le royaume de Sicile.
+**Conclusion** : Frédéric II encadre les villes du Mezzogiorno par ses officiers. Au nord, ses alliances urbaines lui procurent des victoires sans lui permettre de soumettre durablement les communes.
 
 **Leçon 2 — Armée et souveraineté au Moyen-Orient (1920-1982).**
 *Problématique* : comment l'armée forge-t-elle les États et menace-t-elle leur souveraineté au Moyen-Orient entre 1920 et 1982 ?
-**Plan** : I. Armées coloniales et mandats (1920-1948) ; II. Les armées nationales et la construction étatique (1948-1970) ; III. Guerres, interventions et perte de souveraineté (1967-1982).
+**Plan** : I. Armées coloniales et mandats (1920-1948) ; II. Les armées nationales et la construction étatique (1921-1970) ; III. Guerres, interventions et perte de souveraineté (1967-1982).
 **I.** Sous les mandats SDN (San Remo, 1920), les puissances française et britannique s'appuient sur des troupes coloniales : grande révolte syrienne de 1925-1927, révolte palestinienne de 1936-1939, insurrection irakienne de 1920. La Turquie kémaliste doit mener sa guerre d'indépendance (1919-1923, traité de Lausanne, 1923) pour fonder un État-nation souverain.
-**II.** Après 1945, chaque État construit son armée nationale : Turquie (OTAN, 1952), Égypte (officiers libres, 1952), Irak, Syrie, Israël (Tsahal, 1948). L'armée devient le principal acteur politique : coups d'État en Égypte (1952), Irak (1958), Syrie (1963), Libye (1969).
-**III.** Les guerres israélo-arabes (1948, 1967 — défaite arabe des Six Jours, perte du Sinaï, du Golan, de Gaza et de la Cisjordanie ; 1973 — guerre du Kippour) et les interventions (Suez 1956, Liban 1978 et 1982) montrent des souverainetés contestées ; la nationalisation du canal de Suez (1956) et l'OPEP (1960) affirment une souveraineté économique sur les ressources.
-**Conclusion** : au Moyen-Orient, l'armée est à la fois l'instrument de la souveraineté étatique et sa principale menace, tandis que la rente pétrolière et les ingérences des superpuissances redéfinissent la souveraineté entre 1920 et 1982.
+**II.** L'armée irakienne est créée dès 1921 sous tutelle britannique. En 1948, la création de Tsahal permet au nouvel État israélien d'unifier les forces armées. Les officiers peuvent aussi s'arroger le pouvoir au nom de la nation, comme en Égypte (1952), en Irak (1958) ou en Syrie (1963).
+**III.** La guerre des Six Jours (1967) place le Sinaï, Gaza, la Cisjordanie, Jérusalem-Est et le Golan sous occupation israélienne. L'offensive égyptienne de 1973 relance la négociation et le traité de paix de 1979 permet la restitution de l'essentiel du Sinaï en 1982. À l'inverse, l'invasion israélienne du Liban en 1982 révèle combien la fragmentation du pouvoir entre armée, milices et forces étrangères limite la souveraineté libanaise.
+**Conclusion** : au Moyen-Orient, l'armée est à la fois l'instrument de la souveraineté étatique et sa principale menace, tandis que les défaites et les interventions étrangères réduisent la souveraineté entre 1920 et 1982.
 
 > [!PIEGE]
-> Ne pas confondre communes (XIIe-XIIIe siècle, autonomies reconnues par Constance en 1183) et signories (XIIIe-XIVe siècle) ; ne pas oublier que la paix de Constance (1183) tombe dans la période du sujet Q29, pas dans celle de Frédéric II (après 1212).
+> Ne pas confondre communes (XIIe-XIIIe siècle, autonomies reconnues par Constance en 1183) et signories (XIIIe-XIVe siècle) ; ne pas oublier que la paix de Constance (1183) tombe dans la période du sujet Q29, pas dans celle de Frédéric II (roi de Sicile dès 1198, empereur à partir de 1220).
 
 ### Q4 — « Paris de Philippe Auguste à Louis IX : développement d'une capitale » / « La Turquie entre parti unique et multipartisme (1923-1950) »
 
@@ -168,20 +170,20 @@
 #### Solution
 
 **Leçon 1 — Paris de Philippe Auguste à Louis IX : développement d'une capitale.**
-*Problématique* : comment Paris devient-elle, entre Philippe Auguste (1179-1223) et Louis IX (1226-1270), la capitale politique et symbolique du royaume de France ?
-**Plan** : I. La ville sous Philippe Auguste : enceinte, Louvre, marchés ; II. Urbanisation et institutions sous Louis IX ; III. Paris, capitale du royaume et de la chrétienté.
-**I.** Philippe Auguste agrandit et fortifie Paris : forteresse du Louvre (1190), enceinte de pierre englobant les deux rives (vers 1180-1210), halles et marché central (Champeaux), pavage des rues. La ville passe de quelques dizaines de milliers d'habitants à environ 60 000 vers 1200.
-**II.** Sous Louis IX, la cathédrale Notre-Dame (chantier lancé en 1163) s'achève (chœur, façade occidentale), l'enceinte est achevée et la Sainte-Chapelle (consacrée le 26 avril 1248) abrite les reliques de la Passion. L'Université de Paris, reconnue par les statuts de Robert de Courçon (1215) puis la bulle Parens scientiarum (1231), attire des maîtres de toute la chrétienté ; Robert de Sorbon fonde le collège qui porte son nom en 1257.
-**III.** Le roi réside au Palais de la Cité, où se fixent le Parlement et la Chambre des comptes ; Paris devient le centre du gouvernement, de la justice royale et de la vie intellectuelle (théologie, droit) du royaume, concurrençant Reims pour le sacre et Saint-Denis pour la sépulture royale.
-**Conclusion** : entre 1180 et 1270, Paris s'affirme comme capitale politique, religieuse et intellectuelle, au cœur du « beau XIIIe siècle » capétien (J. W. Baldwin, Paris, 1200, 1968).
+*Problématique* : comment Paris devient-elle, entre Philippe Auguste (1180-1223) et Louis IX (1226-1270), la capitale politique et symbolique du royaume de France ?
+**Plan** : I. La ville sous Philippe Auguste : enceinte, Louvre, marchés ; II. Urbanisation et institutions sous Louis IX ; III. La fixation des organes du gouvernement royal à Paris.
+**I.** Philippe Auguste agrandit et fortifie Paris : forteresse du Louvre (1190), enceinte de pierre englobant les deux rives (vers 1190-1215), halles et marché central (Champeaux), pavage des rues. La ville passe de quelques dizaines de milliers d'habitants à environ 60 000 vers 1200.
+**II.** À Notre-Dame, dont le chœur était déjà construit en 1182, on élève sous Louis IX la partie haute de la façade et les tours. Sur l'île de la Cité, la Sainte-Chapelle (consacrée le 26 avril 1248) abrite les reliques de la Passion. L'Université de Paris, reconnue par les statuts de Robert de Courçon (1215) puis la bulle Parens scientiarum (1231), attire des maîtres de toute la chrétienté ; Robert de Sorbon fonde le collège qui porte son nom en 1257.
+**III.** La cour reste itinérante, mais le Palais de la Cité accueille les sessions du Parlement et la vérification des comptes royaux. Avec la conservation des archives du roi à Paris, ces activités font de la ville un centre permanent de gouvernement. Reims conserve la fonction du sacre et Saint-Denis celle de nécropole dynastique.
+**Conclusion** : entre 1180 et 1270, Paris s'affirme comme capitale politique, religieuse et intellectuelle, au cœur du « beau XIIIe siècle » capétien (J. W. Baldwin, Paris, 1200, 2006).
 
 **Leçon 2 — La Turquie entre parti unique et multipartisme (1923-1950).**
 *Problématique* : comment la Turquie passe-t-elle du parti unique kémaliste au multipartisme entre 1923 et 1950 ?
 **Plan** : I. La fondation de la République et le régime de parti unique (1923-1946) ; II. Les réformes kémalistes ; III. La transition démocratique de 1946-1950.
-**I.** Proclamée le 29 octobre 1923 après le traité de Lausanne (24 juillet 1923), la République turque est dirigée par Mustafa Kemal (Atatürk) puis, après sa mort le 10 novembre 1938, par Ismet Inönü. Le CHP (Parti républicain du peuple) exerce de fait le pouvoir monopartiste ; les autres partis sont interdits après 1925 (révolte du cheikh Saïd).
-**II.** Le kémalisme transforme le pays : laïcisation (abolition du califat en 1924), code civil suisse (1926), alphabet latin (1er novembre 1928), droit de vote des femmes (municipales 1930, nationales 1934), politique économique étatique des années 1930. La révolte kurde de Dersim (1937-1938) est réprimée durement.
-**III.** En 1946, Inönü autorise la création du Parti démocrate (DP) d'Adnan Menderes et Celâl Bayar ; aux élections législatives du 14 mai 1950, le DP remporte la majorité et met fin à vingt-sept ans de régime de parti unique.
-**Conclusion** : la Turquie illustre le passage d'une modernisation autoritaire et laïque menée par un parti unique à une démocratie parlementaire, consacrée par la victoire du DP en 1950 (E. Zürcher, Turkey: A Modern History).
+**I.** Proclamée le 29 octobre 1923 après le traité de Lausanne (24 juillet 1923), la République turque est dirigée par Mustafa Kemal (Atatürk) puis, après sa mort le 10 novembre 1938, par Ismet Inönü. Le CHP (Parti républicain du peuple) exerce de fait le pouvoir monopartiste ; le Parti républicain progressiste est interdit en 1925 après la révolte du cheikh Saïd. Une nouvelle expérience d'opposition légale, le Parti républicain libéral, ne dure que quelques mois en 1930.
+**II.** Le kémalisme transforme le pays : laïcisation (abolition du califat en 1924 et création de la présidence des Affaires religieuses), code civil suisse (1926), alphabet latin (1er novembre 1928), droit de vote des femmes (municipales 1930, nationales 1934), politique économique étatique des années 1930. La révolte kurde de Dersim (1937-1938) est réprimée durement.
+**III.** En 1946, Inönü autorise la création du Parti démocrate (DP) d'Adnan Menderes et Celâl Bayar ; le CHP gagne les élections pluralistes mais contestées de juillet 1946. Le 14 mai 1950, le DP remporte la majorité et met fin à vingt-sept ans de domination du CHP.
+**Conclusion** : la Turquie illustre le passage d'une modernisation autoritaire et laïque menée par un parti unique à une démocratie parlementaire, consacré par la victoire du DP en 1950 (E. Zürcher, Turkey: A Modern History).
 
 > [!METHODE]
 > Rappel de cours — pour un sujet de type « de X à Y » (personnes, villes, régimes) : le plan peut être thématique (fonctions, institutions, acteurs) plutôt que strictement chronologique ; annoncer ce choix.
@@ -199,24 +201,24 @@
 **Leçon 1 — Les sources sur l'histoire du monde grec de 510 à 362 avant notre ère.**
 *Problématique* : quelles sources permettent d'écrire l'histoire du monde grec entre 510 et 362 av. J.-C., et quelles précautions méthodologiques imposent-elles ?
 **Plan** : I. Les grandes sources littéraires (Hérodote à Diodore) ; II. Les sources épigraphiques, papyrologiques et archéologiques ; III. Critique des sources : biais athénocentrique et anachronismes.
-**I.** Hérodote (Histoires) couvre les guerres Médiques et le début du Ve siècle ; Thucydide (Histoire de la guerre du Péloponnèse) va de 431 à 411 ; Xénophon (Helléniques) poursuit de 411 à 362 et écrit aussi l'Anabase et la Constitution des Lacédémoniens. Au IVe siècle, Diodore de Sicile (Bibliothèque historique, livres XI-XVI) et Plutarque (Vies parallèles : Thémistocle, Cimon, Périclès, Lysandre, Agésilas) complètent le corpus, avec les orateurs attiques et Aristote (Constitution d'Athènes, Politique).
-**II.** L'épigraphie athénienne (décrets, comptes de l'Acropole, listes de tributaires de la Ligue de Délos) et la papyrologie égyptienne (archives de Zénon) éclairent la vie politique, économique et sociale ; l'archéologie (Acropole, Agora, théâtre, céramique, monnaies) complète ces sources écrites.
-**III.** Les sources littéraires sont tardives pour le Ve siècle (Thucydide écrit au début du IVe), souvent athénocentrées, et mêlent récit et reconstruction (discours « recomposés » chez Thucydide). Il faut croiser littérature, inscriptions et archéologie, en datant chaque document.
+**I.** Hérodote (Histoires) couvre les guerres Médiques et le début du Ve siècle ; Thucydide (Histoire de la guerre du Péloponnèse) va de 431 à 411 ; Xénophon (Helléniques) poursuit de 411 à 362 et écrit aussi l'Anabase et la Constitution des Lacédémoniens. Aux orateurs attiques et à l'école d'Aristote (Constitution d'Athènes) s'ajoutent les récits rétrospectifs de Diodore de Sicile (Ier siècle av. J.-C., Bibliothèque historique, livres XI à XV pour 480-362) et de Plutarque (Ier-IIe siècles apr. J.-C., Vies parallèles).
+**II.** L'épigraphie athénienne (décrets, comptes de l'Acropole, listes de tributaires de la Ligue de Délos) éclaire les finances de la cité et de son empire. Un papyrus d'Égypte d'époque romaine conserve la Constitution d'Athènes, composée au IVe siècle av. J.-C. L'archéologie (Acropole, Agora, théâtre, céramique, monnaies) complète ces sources écrites.
+**III.** Le point de vue athénien est surreprésenté. Même un contemporain comme Thucydide, qui entreprend son enquête dès 431, reconstruit les discours (I, 22). Il faut croiser littérature, inscriptions et archéologie, en datant chaque document.
 **Conclusion** : l'histoire du monde grec de 510 à 362 se fait à partir d'un corpus riche mais inégal, dominé par Athènes, qu'il faut soumettre à la critique des sources.
 
 **Leçon 2 — L'expédition de Suez (1956).**
-*Problématique* : pourquoi la crise de Suez (1956) marque-t-elle la fin de l'influence franco-britannique au Moyen-Orient et le triomphe politique de Nasser ?
+*Problématique* : pourquoi la crise de Suez (1956) marque-t-elle le recul de l'influence franco-britannique au Moyen-Orient et le triomphe politique de Nasser ?
 **Plan** : I. La nationalisation du canal (26 juillet 1956) et le complot de Sèvres ; II. L'intervention militaire et le cessez-le-feu (octobre-novembre 1956) ; III. Conséquences : Nasser, les superpuissances et la naissance de l'UNEF.
-**I.** Le 26 juillet 1956, Nasser nationalise la Compagnie universelle du canal de Suez (indemnisation offerte). La France, le Royaume-Uni et Israël signent secrètement le protocole de Sèvres (22-24 octobre 1956) : Israël attaque le Sinaï, puis Paris et Londres « interviennent » pour séparer les belligérants.
-**II.** Le 29 octobre 1956, Israël lance l'opération « Kadesh » et occupe le Sinaï ; le 5-6 novembre, forces franco-britanniques débarquent à Port-Saïd et Port-Fouad. Sous la pression conjointe des États-Unis (Eisenhower) et de l'URSS (Khrouchtchev), un cessez-le-feu est imposé le 6 novembre 1956 (résolution de l'ONU) ; les troupes franco-britanniques se retirent en décembre 1956, les israéliennes en mars 1957.
-**III.** Nasser sort politiquement renforcé de la crise, champion du panarabisme et du non-alignement ; les États-Unis et l'URSS deviennent les arbitres de la région. L'ONU crée la première Force d'urgence (UNEF I) pour observer le retrait israélien. En Grande-Bretagne, la crise précipite la démission du Premier ministre Anthony Eden (janvier 1957).
-**Conclusion** : la crise de Suez marque la fin de la « sphère d'influence » franco-britannique au Moyen-Orient et l'avènement d'une bipolarité américano-soviétique, tout en consacrant Nasser.
+**I.** Le 26 juillet 1956, Nasser nationalise la Compagnie universelle du canal de Suez (indemnisation offerte). Après le retrait de l'offre de financement occidentale, il compte affecter les recettes du canal au haut barrage d'Assouan. La France, le Royaume-Uni et Israël signent secrètement le protocole de Sèvres (22-24 octobre 1956) : Israël attaque le Sinaï, puis Paris et Londres « interviennent » pour séparer les belligérants.
+**II.** Le 29 octobre 1956, Israël lance l'opération « Kadesh » et occupe le Sinaï ; les 5 et 6 novembre, les forces franco-britanniques débarquent à Port-Saïd et Port-Fouad. Dès le 2 novembre, l'Assemblée générale de l'ONU demande un cessez-le-feu (résolution 997). Sous la pression de Washington et face aux menaces soviétiques, Londres et Paris l'acceptent le 6 novembre. Les troupes franco-britanniques se retirent en décembre 1956, les israéliennes en mars 1957.
+**III.** Nasser sort politiquement renforcé de la crise, champion du panarabisme et du non-alignement ; les États-Unis et l'URSS deviennent les arbitres de la région. L'ONU crée la première Force d'urgence (UNEF I) pour surveiller la cessation des hostilités et le retrait des forces étrangères. En Grande-Bretagne, la crise précipite la démission du Premier ministre Anthony Eden (janvier 1957).
+**Conclusion** : la crise de Suez marque le recul de la puissance franco-britannique au Moyen-Orient et l'avènement d'une bipolarité américano-soviétique, tout en consacrant Nasser.
 
 > [!METHODE]
-> Rappel de cours — un sujet « les sources sur… » se traite toujours en trois temps : inventaire classé, apports spécifiques de chaque type, critique (dates, auteurs, biais). Ne jamais présenter une source comme neutre.
+> Rappel de cours — un sujet « les sources sur… » peut se traiter en trois temps : inventaire classé, apports spécifiques de chaque type, critique (dates, auteurs, biais). Ne jamais présenter une source comme neutre.
 
 > [!PIEGE]
-> Pour un sujet « événement de l'année X », ne pas raconter l'événement sans le situer dans la guerre froide : en 1956, ce sont les pressions conjointes de Washington et de Moscou qui imposent le cessez-le-feu.
+> Pour un sujet « événement de l'année X », ne pas raconter l'événement sans le situer dans la guerre froide : en 1956, ce sont les pressions américaines et les menaces soviétiques qui précipitent le cessez-le-feu.
 
 ### Q6 — « Les usages de la guerre à Athènes entre 510 et 362 avant notre ère » / « Urbanisation et construction étatique au Moyen-Orient (1920-2011) »
 
@@ -230,18 +232,18 @@
 
 **Leçon 1 — Les usages de la guerre à Athènes entre 510 et 362 avant notre ère.**
 *Problématique* : quels sont les usages politiques, économiques et sociaux de la guerre à Athènes entre 510 et 362 av. J.-C. ?
-**Plan** : I. La cité en guerre : institutions et financement (510-431) ; II. L'empire et la guerre du Péloponnèse (431-404) ; III. La démocratie guerrière du IVe siècle et ses crises.
-**I.** La cité mobilise ses citoyens : stratèges élus (Périclès réélu de 443 à 429), hoplites (zeugites), flotte de trières financée par les liturgies (trierarchie) et le trésor de la Ligue de Délos transféré à Athènes en 454. Les indemnités (misthos) versées aux citoyens pauvres (jurés, puis magistrats) à partir des années 450 associent démocratie et effort de guerre.
-**II.** Pendant la guerre du Péloponnèse (431-404), la stratégie de Périclès (refus de l'affrontement terrestre, Longs Murs, raids en Péloponnèse) précède le désastre de l'expédition de Sicile (415-413 : siège de Syracuse, perte d'environ 200 navires et de dizaines de milliers d'hommes). En 405, la flotte athénienne est détruite à Egospotamos ; Athènes capitule en 404 (Longs Murs rasés, empire dissous).
-**III.** Au IVe siècle, la démocratie restaurée (403) tente de se réarmer (Conon, Thrasybule ; victoire navale de Naxos, 376) mais la guerre des Alliés (357-355) l'affaiblit ; la cité vit de plus en plus de la guerre (mercenaires, clérouquies) et des procès de démagogie (graphè paranomōn).
-**Conclusion** : à Athènes, la guerre est à la fois ressource financière et impériale, ciment de la démocratie civique et facteur de sa crise au IVe siècle (Thucydide ; Aristote, Constitution d'Athènes).
+**Plan** : I. La cité en guerre : institutions et financement (510-431) ; II. L'empire et la guerre du Péloponnèse (431-404) ; III. Le retour de la démocratie et les alliances du IVe siècle.
+**I.** La cité mobilise ses citoyens : stratèges élus (Périclès fréquemment réélu jusqu'en 429), hoplites recrutés notamment parmi les zeugites, flotte de trières financée par les liturgies (triérarchie) et le trésor de la Ligue de Délos transféré à Athènes en 454. La solde des rameurs offre un revenu aux citoyens modestes, notamment aux thètes. Leur rôle dans la défense de la cité renforce leur poids politique. Le misthos des jurés rémunère, lui, une fonction judiciaire.
+**II.** L'empire procure des ressources par le tribut et des terres par les clérouquies. La guerre sert à conserver ces avantages, comme lors de la répression de la révolte de Mytilène en 427. Pendant la guerre du Péloponnèse (431-404), la stratégie de Périclès (refus de l'affrontement terrestre, Longs Murs, raids en Péloponnèse) précède le désastre de l'expédition de Sicile (415-413), qui coûte à Athènes et à ses alliés l'essentiel de la flotte et des hommes envoyés contre Syracuse. En 405, la flotte athénienne est détruite à Egospotamos ; Athènes capitule en 404 (Longs Murs rasés, empire dissous).
+**III.** Après la restauration démocratique (403), Conon fait reconstruire les Longs Murs avec l'aide perse. Dans la seconde confédération athénienne (378/377), Athènes garantit l'autonomie de ses alliés pour les rallier contre Sparte. La victoire navale de Naxos (376) lui rend de l'influence. À Mantinée (362), elle combat cette fois aux côtés de Sparte contre Thèbes.
+**Conclusion** : à Athènes, la guerre est à la fois ressource financière et impériale, ciment de la démocratie civique et facteur de crise, comme le montrent les renversements du régime en 411 et 404 (Thucydide ; Aristote, Constitution d'Athènes).
 
 **Leçon 2 — Urbanisation et construction étatique au Moyen-Orient (1920-2011).**
 *Problématique* : comment l'urbanisation transforme-t-elle les sociétés et les États du Moyen-Orient entre 1920 et 2011 ?
-**Plan** : I. L'explosion urbaine (1920-1980) ; II. L'État développeur et ses limites (1950-1990) ; III. Crises, guerres civiles et Printemps arabe (1990-2011).
-**I.** Les villes explosent : Le Caire, Téhéran, Bagdad, Damas, Beyrouth passent de quelques centaines de milliers d'habitants à plusieurs millions (Le Caire dépasse 15 millions en 2011). Quartiers coloniaux ordonnés face aux médinas, bidonvilles périphériques, grandes infrastructures (barrage d'Assouan, achevé en 1970) structurent les territoires.
-**II.** L'État développementaliste (Égypte de Nasser, Irak baasiste, Iran du chah puis de la République islamique, Turquie) planifie, nationalise, scolarise et urbanise, financé par la rente pétrolière après 1945-1973 ; mais la croissance démographique et l'exode rural dépassent les capacités d'emploi public.
-**III.** Les guerres civiles (Liban 1975-1990, Irak après 2003, Syrie à partir de 2011), les sanctions contre l'Irak (1991-2003) et la révolution iranienne (1979) fragilisent les capitales ; en 2011, le Printemps arabe naît dans les villes (place Tahrir au Caire, place de la Perle à Tunis), signe que la question urbaine est devenue centrale.
+**Plan** : I. L'explosion urbaine (1920-1980) ; II. L'État développeur et ses limites (1950-1990) ; III. Crises, guerres civiles et Printemps arabe (1975-2011).
+**I.** En 1923, le choix d'Ankara comme capitale de la Turquie déplace le centre du pouvoir vers l'Anatolie. La construction des ministères et des logements de fonctionnaires accélère sa croissance. Au Caire, à Téhéran et à Bagdad, l'exode rural et la concentration des emplois administratifs et industriels étendent les agglomérations bien au-delà de leurs centres anciens.
+**II.** L'État développe les services et les logements publics. En Irak, les revenus pétroliers accrus après 1973 financent ces équipements. En Égypte, l'industrialisation voulue par Nasser attire les travailleurs dans le Grand Caire, où l'habitat informel progresse plus vite que les réseaux d'eau et de transport.
+**III.** La guerre civile libanaise (1975-1990) divise Beyrouth en secteurs tenus par des milices, qui assurent une partie des services urbains. En 2011, les manifestants investissent les lieux emblématiques du pouvoir, de la place Tahrir au Caire au rond-point de la Perle à Manama, au Bahreïn.
 **Conclusion** : de 1920 à 2011, l'urbanisation rapide fait des villes le lieu de la construction étatique et de sa contestation, entre projets développementalistes et crises.
 
 > [!METHODE]
@@ -259,19 +261,19 @@
 
 **Leçon 1 — Les sources matérielles sur l'histoire du monde grec de 510 à 362 avant notre ère.**
 *Problématique* : quelles sources matérielles (archéologie, épigraphie, numismatique, papyrologie) permettent d'écrire l'histoire du monde grec entre 510 et 362 av. J.-C. ?
-**Plan** : I. Les sites et monuments d'Athènes et du monde grec ; II. Inscriptions et papyrus ; III. Céramique, monnaies et objets du quotidien.
-**I.** L'Acropole d'Athènes (Parthénon, 447-438, Propylées, temple d'Athéna Nikè), l'Agora, le Pnyx, le théâtre de Dionysos, les Longs Murs et les nécropoles (Céramique, Dipylon) livrent architecture, topographie et cultes ; les autres cités (Olympie, Delphes, Délos, Épidaure, Syracuse, Cyrène) complètent le tableau.
-**II.** Les inscriptions publiques (décrets, lois, comptes de l'Acropole, listes de tributaires de la Ligue de Délos, stèles funéraires du Céramique) et les papyrus d'Égypte (archives de Zénon, IIIe siècle) donnent des données chiffrées et des noms ; la datation de ces documents pose parfois problème (réemplois, remplois).
-**III.** La céramique attique (figures noires puis rouges : Exékias, Euphronios) révèle la vie quotidienne et le commerce ; les monnaies (chouette d'Athènes, statères) renseignent sur les échanges et les trésors ; les armes (hoplon, casques d'Argos) éclairent la guerre hoplitique.
+**Plan** : I. Les sites et monuments d'Athènes et du monde grec ; II. Inscriptions et papyrus ; III. Céramique, monnaies et circulation des biens.
+**I.** L'Acropole d'Athènes (Parthénon, 447-438, Propylées, temple d'Athéna Nikè), l'Agora, la Pnyx, le théâtre de Dionysos, les Longs Murs et les nécropoles (Céramique, Dipylon) livrent architecture, topographie et cultes ; les sanctuaires d'Olympie, de Delphes et de Délos permettent de comparer les offrandes de nombreuses cités.
+**II.** Les listes gravées à partir de 454/453 enregistrent la part du tribut des alliés consacrée à Athéna. Elles permettent de restituer les contributions, sous réserve des lacunes de la pierre. Les stèles funéraires du Céramique livrent des noms et des liens de parenté. Certaines copies sur papyrus, comme celle de la Constitution d'Athènes, transmettent des textes sur la période mais leur support est postérieur.
+**III.** La présence en Étrurie de vases attiques à figures rouges, notamment de coupes du début du Ve siècle, atteste la circulation des objets. Les scènes de banquet renseignent sur les représentations des usages sociaux. Les trouvailles de monnaies à la chouette permettent de cartographier la diffusion de l'argent athénien.
 **Conclusion** : les sources matérielles, croisées avec les textes, permettent d'écrire une histoire économique, sociale et religieuse du monde grec de 510 à 362, au-delà de l'histoire politique athénienne.
 
 **Leçon 2 — Les Juifs dans le royaume de France, le Saint Empire romain et l'Italie entre 1180 et 1270.**
 *Problématique* : quel statut et quelles conditions de vie connaissent les Juifs dans les espaces chrétiens d'Occident entre 1180 et 1270 ?
-**Plan** : I. Un statut juridique et religieux protégé mais subordonné ; II. Économie, prêteurs et violences (1182-1236) ; III. Persécutions et expulsions à la fin du XIIIe siècle.
-**I.** Les conciles de Latran III (1179) et surtout Latran IV (1215, canons 67-70) interdisent l'intérêt aux chrétiens et imposent aux Juifs un signe distinctif ; les souverains les placent sous leur protection (serfs de la Chambre royale) en échange de lourdes taxes. En 1236, Frédéric II proclame les Juifs du Saint Empire serfs de la Chambre impériale.
-**II.** Les communautés urbaines (Paris, Troyes, Provins, les villes rhénanes de Spire, Worms, Mayence, Rome, Venise) vivent du commerce et du crédit (usure tolérée mais réglementée) ; les pogroms accompagnent les croisades (1190, 1209-1215). En France, Philippe Auguste expulse les Juifs du domaine royal en 1182, confisque leurs biens, puis les rappelle en 1198 contre finance.
-**III.** La fin du XIIIe siècle est marquée par les persécutions (massacres de 1298 en Empire, hors période mais annonciateurs) et par les expulsions : Angleterre (1290, Édouard Ier), France (1306, Philippe le Bel, hors bornes mais à situer), tandis que l'Italie voit se développer des communautés protégées par les papes (Rome) et les princes.
-**Conclusion** : entre protection princière et discrimination légale, les Juifs d'Occident (1180-1270) occupent une place économique essentielle mais vulnérable, de plus en plus menacée à la fin du XIIIe siècle.
+**Plan** : I. Un statut juridique et religieux protégé mais subordonné ; II. Vie communautaire, activités économiques et expulsions ; III. Discriminations et résistances jusqu'en 1270.
+**I.** Latran IV (1215) condamne les intérêts jugés excessifs (canon 67) et prescrit une distinction vestimentaire pour les juifs et les musulmans (canon 68). En 1236, après les massacres de Fulda de 1235, Frédéric II rejette l'accusation de meurtre rituel et étend la protection impériale aux juifs d'Allemagne, dépendants de sa Chambre. Cette protection se double d'une sujétion fiscale.
+**II.** À Troyes, Spire, Worms et Mayence, les communautés s'organisent autour des synagogues et des écoles rabbiniques. Les activités vont de l'artisanat au crédit. Dans le royaume de Sicile, la teinture des étoffes procure aussi des revenus au fisc royal. En France, Philippe Auguste expulse les Juifs du domaine royal en 1182, confisque leurs biens, puis les rappelle en 1198 contre finance.
+**III.** À Rome, les papes réaffirment la protection des juifs contre les conversions forcées. En 1239, Grégoire IX ordonne pourtant la saisie d'exemplaires du Talmud dans plusieurs royaumes. À Paris, des rabbins défendent le texte lors de la dispute de 1240, suivie d'autodafés. En 1269, Louis IX impose le port de la rouelle.
+**Conclusion** : entre protection princière et discrimination légale, les Juifs d'Occident (1180-1270) développent une vie communautaire et savante dont la sécurité dépend de pouvoirs qui peuvent aussi les contraindre.
 
 > [!PIEGE]
 > Dans un sujet « sources matérielles », ne pas oublier les monnaies et les inscriptions : ce sont elles qui datent et chiffrent. Dans un sujet sur une minorité religieuse, distinguer soigneusement protection légale (le roi tire des revenus de « ses » Juifs) et persécution.
@@ -289,17 +291,17 @@
 **Leçon 1 — La guerre terrestre dans le monde grec de 510 à 362 avant notre ère.**
 *Problématique* : quelles formes prend la guerre terrestre dans le monde grec entre 510 et 362 av. J.-C., de la phalange hoplitique à la bataille de Mantinée ?
 **Plan** : I. La bataille hoplitique (Marathon 490, Platées 479) ; II. La guerre du Péloponnèse : sièges et batailles rangées (431-404) ; III. Le IVe siècle : Thèbes, Leuctres (371) et Mantinée (362).
-**I.** La phalange hoplitique (hoplon, linothorax, doru) décide les batailles rangées : Marathon (490), où les hoplites athéniens et platéens écrasent les Perses, et Platées (479), où Pausanias détruit l'armée de Mardone.
-**II.** Pendant la guerre du Péloponnèse, la guerre terrestre alterne sièges (Platées, 429-427 ; Sphactérie, 425, où 120 Spartiates sont capturés ; Délium, 424 ; Amphipolis, 422) et batailles rangées (Tanagra 457, Œnophyta 457, Mantinée 418). En 413, le siège de Syracuse tourne au désastre pour Athènes.
-**III.** Au IVe siècle, Thèbes innove : à Leuctres (371), Épaminondas dispose le Bataillon sacré et la phalange oblique, et écrase Sparte ; à Mantinée (362), il bat les coalisés mais est tué. La guerre terrestre devient plus meurtrière, annonçant la Macédoine de Philippe II (Chéronée, 338).
-**Conclusion** : de la phalange civique à la tactique thébaine, la guerre terrestre grecque évolue entre 510 et 362 vers des batailles plus sanglantes, jusqu'à la défaite de Sparte à Leuctres.
+**I.** La cohésion des hoplites joue un rôle décisif dans plusieurs batailles rangées : Marathon (490), où les hoplites athéniens et platéens écrasent les Perses, et Platées (479), où les coalisés commandés par Pausanias battent Mardonios.
+**II.** La guerre du Péloponnèse fait alterner sièges (Platées, 429-427) et batailles rangées (Délium, 424, et Mantinée, 418). À Sphactérie en 425, le rôle des troupes légères dans la reddition des Lacédémoniens, dont environ 120 Spartiates, montre les limites de la supériorité hoplitique. En 413, le siège de Syracuse tourne au désastre pour Athènes.
+**III.** À Leuctres (371), les Thébains d'Épaminondas battent les Spartiates et leurs alliés. À Mantinée (362), face à une coalition qui réunit notamment Sparte, Athènes et Mantinée, les Thébains prennent l'avantage mais Épaminondas est tué. Xénophon (Helléniques, VII, 5) souligne l'incertitude politique qui subsiste.
+**Conclusion** : les batailles d'hoplites restent décisives, mais les sièges, les troupes légères et la diversité des coalitions interdisent de réduire la guerre terrestre à ce seul modèle.
 
 **Leçon 2 — La Syrie, enjeu et acteur des relations internationales (1946-2000).**
 *Problématique* : pourquoi et comment la Syrie est-elle à la fois enjeu et acteur des relations internationales de 1946 à 2000 ?
-**Plan** : I. Indépendance et instabilité (1946-1963) ; II. Le parti Baas et l'alliance soviétique (1963-1970) ; III. De la guerre civile libanaise à la fin de la guerre froide (1976-2000).
-**I.** Indépendante en 1946 après le mandat français (grande révolte de 1925-1927), la Syrie connaît une succession de coups d'État (1949) jusqu'à l'arrivée au pouvoir du parti Baas (8 mars 1963), nationaliste arabe et laïc, bientôt dominé par les alaouites (Hafez el-Assad, « Mouvement correctif » du 13 novembre 1970).
-**II.** La Syrie combat Israël en 1948, perd le Golan en 1967, le reprend partiellement en octobre 1973, et noue une alliance stratégique avec l'URSS (traité d'amitié et de coopération de 1977, présence militaire soviétique), tout en écrasant la révolte des Frères musulmans à Hama (février 1982, répression massive).
-**III.** En 1976, la Syrie intervient dans la guerre civile libanaise (Force arabe de dissuasion) et y installe une présence militaire qui dure jusqu'en 2005. Après la guerre froide, elle participe à la conférence de Madrid (octobre 1991) et négocie secrètement avec Israël sur le Golan, sans aboutir avant 2000.
+**Plan** : I. Indépendance et instabilité (1946-1963) ; II. Le parti Baas, le Golan et l'alliance soviétique (1963-1980) ; III. De la guerre civile libanaise à la fin de la guerre froide (1976-2000).
+**I.** Après l'évacuation française de 1946, la Syrie combat Israël en 1948 puis connaît plusieurs coups d'État en 1949. Les rivalités régionales et la crainte d'un renforcement communiste poussent une partie des dirigeants à l'union avec l'Égypte de Nasser. La République arabe unie (1958-1961) prend fin avec la sécession syrienne.
+**II.** Le Baas prend le pouvoir le 8 mars 1963. Après la perte du Golan en 1967, Hafez el-Assad s'impose en novembre 1970. L'offensive syro-égyptienne d'octobre 1973 ne rend pas le plateau à la Syrie. L'accord de désengagement de mai 1974 lui restitue une bande de territoire autour de Quneitra. Le traité d'amitié du 8 octobre 1980 consolide l'appui soviétique.
+**III.** En 1976, la Syrie intervient dans la guerre civile libanaise. La Ligue arabe entérine sa présence en créant la Force arabe de dissuasion. Elle consolide sa tutelle après les accords de Taëf de 1989. Partenaire de la coalition contre l'Irak en 1990-1991, elle participe à la conférence de Madrid (octobre 1991) et négocie avec Israël sur le Golan sans aboutir à un accord à la mort d'Assad en juin 2000.
 **Conclusion** : la Syrie s'affirme comme acteur régional (anti-israélien, panarabiste, allié de l'URSS) tout en étant l'enjeu des rivalités israélienne, soviétique puis américaine, du Liban à la question du Golan.
 
 > [!METHODE]
@@ -318,18 +320,18 @@
 **Leçon 1 — Les sources textuelles sur l'histoire du monde grec de 510 à 362 avant notre ère.**
 *Problématique* : quels textes écrits fondent l'histoire du monde grec entre 510 et 362 av. J.-C., et quelle critique en faire ?
 **Plan** : I. Historiens et mémorialistes (Hérodote, Thucydide, Xénophon, Diodore) ; II. Orateurs, philosophes et théâtre (Athènes) ; III. Méthode : datation, biais et traditions manuscrites.
-**I.** Hérodote (Histoires, livres V-IX) rapporte les guerres Médiques et la montée d'Athènes ; Thucydide (Histoire de la guerre du Péloponnèse, 431-411) analyse les causes de la guerre ; Xénophon (Helléniques, 411-362 ; Anabase ; Mémorables sur Socrate) poursuit le récit jusqu'en 362 ; Diodore de Sicile (livres XI-XVI) couvre toute la période au Ier siècle av. J.-C.
-**II.** À Athènes, les orateurs (Lysias, Isocrate, Eschine, Démosthène) offrent des discours judiciaires et politiques contemporains des faits ; Platon et Aristote (Constitution d'Athènes, Politique, Rhétorique) philosophent sur la cité ; le théâtre (Eschyle, Sophocle, Euripide, Aristophane) reflète les débats du Ve siècle.
-**III.** Ces textes sont souvent postérieurs aux faits (Hérodote écrit vers 440-430, Thucydide après 411), athénocentriques, et transmis par une tradition manuscrite médiévale ; Thucydide revendique une méthode critique (I, 22) tout en « recomposant » les discours. Il faut les dater, les confronter entre eux et aux inscriptions.
+**I.** Hérodote (Histoires, livres V-IX) rapporte les guerres Médiques et la montée d'Athènes ; Thucydide (Histoire de la guerre du Péloponnèse, 431-411) analyse les causes de la guerre ; Xénophon (Helléniques, 411-362 ; Anabase ; Mémorables sur Socrate) poursuit le récit jusqu'en 362 ; les livres XI à XV de Diodore de Sicile, rédigés au Ier siècle av. J.-C., fournissent pour les années 480-362 un récit rétrospectif.
+**II.** À Athènes, Lysias (Contre Ératosthène) témoigne des violences des Trente et Isocrate plaide pour la concorde des Grecs dans son Panégyrique (380). Les plaidoyers plus tardifs de Démosthène et d'Eschine peuvent évoquer le passé à des fins polémiques. Platon et Aristote réfléchissent aux régimes politiques. Le théâtre (Eschyle, Sophocle, Euripide, Aristophane) reflète les débats du Ve siècle.
+**III.** Transmis par des manuscrits médiévaux et parfois par des papyrus antiques, ces textes sont souvent centrés sur Athènes. Thucydide revendique une méthode critique (I, 22) tout en recomposant les discours. Le décret d'Aristotélès (378/377), gravé sur pierre, énonce les garanties promises aux alliés d'Athènes. Les confronter au récit de Xénophon permet de distinguer engagements et pratiques.
 **Conclusion** : l'histoire du monde grec de 510 à 362 repose d'abord sur des textes littéraires de qualité inégale, qu'une critique interne et externe permet de mobiliser.
 
 **Leçon 2 — Les Capétiens et les villes.**
-*Problématique* : quels rapports les rois capétiens entretiennent-ils avec les villes entre le XIIe et le XIIIe siècle ?
-**Plan** : I. L'essor urbain et les chartes de franchise (XIIe siècle) ; II. Le roi et les communes : soutien, contrôle, conflits ; III. La ville au cœur du domaine royal (XIIIe siècle).
-**I.** L'essor démographique et commercial du XIIe siècle fait naître les communes (Laon 1112, Noyon, Saint-Quentin) : les seigneurs accordent des chartes de franchise (Lorris, 1155, modèle recopié) contre des redevances. Les bourgeois forment une élite urbaine (échevins, consulats).
-**II.** Les Capétiens, en lutte contre les grands féodaux, s'appuient sur les villes et les protègent : Philippe Auguste obtient Amiens (traité de Boves, 1185) et étend la paix royale ; il accorde des chartes aux villes du domaine. Les rois convoquent parfois les représentants des bonnes villes (premiers États généraux en 1302, hors période, à situer).
-**III.** Au XIIIe siècle, le domaine royal s'organise autour de villes administrées (prévôts, baillis) : Paris, capitale (Q4), mais aussi Orléans, Tours, Bourges. Louis IX, par ses ordonnances (1254, 1256), étend aux villes du domaine la réforme royale.
-**Conclusion** : les Capétiens font des villes des alliées contre la féodalité et des relais de l'administration royale, contribuant à faire du royaume de France un État de villes.
+*Problématique* : quels rapports les rois capétiens entretiennent-ils avec les villes entre 1180 et 1270 ?
+**Plan** : I. L'héritage des franchises au début du règne de Philippe Auguste ; II. Le roi et les communes, de la protection au soutien militaire ; III. La ville au cœur du domaine royal (XIIIe siècle).
+**I.** En 1180, les Capétiens héritent de situations diverses. Les coutumes de Lorris confirmées par Louis VII en 1155 limitent les exigences seigneuriales. Une commune comme Laon possède en outre des organes de gouvernement propres. Accorder des franchises ne donne donc pas toujours l'autonomie politique.
+**II.** Les Capétiens, en lutte contre les grands féodaux, s'appuient sur les villes et les protègent : Philippe Auguste obtient Amiens (traité de Boves, 1185) et étend la paix royale ; il accorde des chartes aux villes du domaine. En retour, les villes apportent des ressources et des contingents, comme à Bouvines en 1214.
+**III.** Au XIIIe siècle, le domaine royal s'organise autour de villes administrées (prévôts, baillis) : Paris, capitale (Q4), mais aussi Orléans, Tours, Bourges. En 1262, Louis IX impose aux villes concernées par ses ordonnances de rendre compte de leur gestion financière devant les gens du roi.
+**Conclusion** : les Capétiens s'appuient sur les libertés urbaines pour renforcer leur autorité et soumettent progressivement les municipalités à leur contrôle.
 
 > [!METHODE]
 > Rappel de cours — un sujet « X et Y » (ici les Capétiens et les villes) se traite en montrant les interactions (protection, chartes, administration, guerre) plutôt qu'en deux parties séparées.
@@ -337,31 +339,31 @@
 ### Q10 — « Le monachisme bénédictin traditionnel, entre renouveau et adaptation » / « Gamal Abdel Nasser »
 
 > [!INDICATION]
-> « Entre renouveau et adaptation » : suivre la règle de saint Benoît (529) de Cluny (910) à Cîteaux (1098), puis l'adaptation aux villes et à l'université au XIIIe siècle (concurrence des mendiants).
+> « Entre renouveau et adaptation » : partir des fonctions des anciennes abbayes vers 1180, puis chercher ce que changent les réformes et l'essor des universités avant 1270.
 
 > [!INDICATION]
-> Pour Nasser, articuler les trois volets de son action : la prise de pouvoir (1952), le projet panarabe et socialiste (1956-1967), la défaite de 1967 et la fin du règne (1970).
+> Pour Nasser, articuler les trois volets de son action : la conquête du pouvoir (1952-1956), le projet panarabe et socialiste (1956-1967), la défaite de 1967 et la fin de la présidence (1970).
 
 #### Solution
 
 **Leçon 1 — Le monachisme bénédictin traditionnel, entre renouveau et adaptation.**
-*Problématique* : comment le monachisme bénédictin évolue-t-il, entre renouveau spirituel et adaptation aux transformations de la société chrétienne, du Xe au XIIIe siècle ?
-**Plan** : I. La règle de saint Benoît et les premiers renouveaux (Cluny, Xe-XIe siècle) ; II. La réforme de Cîteaux et l'expansion du XIIe siècle ; III. Adaptations et tensions du XIIIe siècle (mendicants, université, réforme grégorienne).
-**I.** Fondé à Montecassino en 529 selon la Règle de saint Benoît (prière liturgique, lectio divina, travail manuel), le monachisme bénédictin connaît un renouveau avec la fondation de Cluny (910) : exemption, abbé unique à la tête d'un réseau de prieurés, liturgie solennelle, prestige au XIe siècle (abbaye chef d'ordre, réforme grégorienne).
-**II.** Cîteaux (fondé en 1098 par Robert de Molesme) oppose à Cluny une stricte observance : Carta Caritatis (1119), quatre abbayes filles (La Ferté, Pontigny, Clairvaux, Morimond), convers (frères lais), défrichements. Bernard de Clairvaux (mort 1153) en fait le foyer spirituel de l'Europe ; plus de 300 maisons en 1200.
-**III.** Au XIIIe siècle, le monachisme bénédictin s'adapte : écoles monastiques (Saint-Victor à Paris, chanoines réguliers fondés en 1108), scriptoria, hôpitaux ; mais la « révolution » des ordres mendiants (franciscains, 1209 ; dominicains, 1216) et l'université concurrencent le modèle bénédictin rural. La réforme grégorienne (XIe-XIIe siècle) impose partout la réforme des mœurs et la lutte contre la simonie.
-**Conclusion** : entre Cluny et Cîteaux, le monachisme bénédictin se renouvelle puis s'adapte à la société urbaine du XIIIe siècle, avant d'être concurrencé par les ordres mendiants.
+*Problématique* : comment les abbayes bénédictines traditionnelles renouvellent-elles leurs pratiques et répondent-elles aux transformations de la société chrétienne de 1180 à 1270 ?
+**Plan** : I. L'héritage des anciennes abbayes. II. Les réformes de l'observance et du gouvernement. III. Les moines face à l'essor des villes et des études.
+**I.** Vers 1180, les moines dits « noirs » suivent la règle de saint Benoît et accordent une large place à la liturgie. À Cluny, les prières pour les défunts entretiennent les liens avec les familles donatrices. Le réseau de prieurés et les revenus seigneuriaux des abbayes soutiennent aussi l'accueil et l'aumône.
+**II.** La réforme cistercienne fournit aux abbayes traditionnelles un modèle de surveillance collective. À Cluny, les statuts de 1200 attestent le rôle du chapitre général. En 1215, le canon 12 de Latran IV prescrit des chapitres périodiques et des visites pour contrôler l'observance dans les monastères qui ne connaissent pas encore ces réunions.
+**III.** Les ordres mendiants concurrencent les anciennes abbayes dans les villes et les écoles. Les bénédictins investissent aussi ces milieux. À Paris, l'abbé Yves de Vergy fonde dans les années 1260 le collège de Cluny pour permettre à des moines de son ordre d'étudier à l'université.
+**Conclusion** : le monachisme traditionnel conserve ses fonctions liturgiques et seigneuriales tout en renouvelant le contrôle de ses maisons et la formation de ses membres.
 
 **Leçon 2 — Gamal Abdel Nasser (1918-1970).**
 *Problématique* : comment Nasser construit-il son pouvoir et son projet panarabe en Égypte de 1952 à 1970 ?
-**Plan** : I. La révolution des officiers libres (1952-1954) ; II. Le nassérisme : nationalisme arabe et socialisme (1954-1967) ; III. La défaite de 1967 et la fin du règne (1967-1970).
-**I.** Le 23 juillet 1952, le comité des officiers libres renverse le roi Farouk (abdication le 26 juillet) ; la république est proclamée le 18 juin 1953. Nasser écarte Naguib en novembre 1954 et concentre le pouvoir entre ses mains.
+**Plan** : I. La révolution des officiers libres (1952-1954) ; II. Le nassérisme : nationalisme arabe et socialisme (1954-1967) ; III. La défaite de 1967 et la fin de la présidence (1967-1970).
+**I.** Le 23 juillet 1952, le comité des officiers libres renverse le roi Farouk (abdication le 26 juillet) ; la république est proclamée le 18 juin 1953. Nasser écarte Naguib en novembre 1954 et concentre le pouvoir entre ses mains. Il devient président de la République en 1956.
 **II.** Nasser lance la réforme agraire (1952), nationalise le canal de Suez (26 juillet 1956) — victoire politique contre la France, le Royaume-Uni et Israël —, fonde avec la Syrie la République arabe unie (1958-1961), anime le mouvement des non-alignés (conférences de Bandung 1955 et Belgrade 1961) et lance le « socialisme arabe » (Charte nationale de 1962, nationalisations de juillet 1961), avec le haut barrage d'Assouan (financé par l'URSS après 1958).
-**III.** La défaite de juin 1967 (guerre des Six Jours, perte du Sinaï) provoque sa démission du 5 juin, aussitôt refusée par la foule. Il mène la « guerre d'usure » (1968-1970) et meurt le 28 septembre 1970, laissant le pouvoir à Anouar el-Sadate.
-**Conclusion** : Nasser incarne le nationalisme arabe triomphant des années 1950, fondateur d'un État développementaliste et laïc, que la défaite de 1967 ébranle sans l'abattre.
+**III.** La défaite de juin 1967 (guerre des Six Jours, perte du Sinaï) le conduit à annoncer sa démission le 9 juin. Il revient sur sa décision après de grandes manifestations. Il mène la « guerre d'usure » (1968-1970) et meurt le 28 septembre 1970, laissant le pouvoir à Anouar el-Sadate.
+**Conclusion** : Nasser incarne le nationalisme arabe triomphant des années 1950, et renforce l'intervention de l'État dans l'économie. Il soumet les institutions religieuses à son autorité tout en maintenant l'islam comme religion d'État. La défaite de 1967 ébranle son prestige sans le renverser.
 
 > [!METHODE]
-> Rappel de cours — pour une biographie politique (Nasser, Sadate, Khomeiny, Saddam, Arafat, Atatürk), le plan en trois temps (arrivée au pouvoir, action, fin du règne) fonctionne toujours, à condition d'y mettre des dates et des faits précis.
+> Rappel de cours — pour une biographie politique (Nasser, Sadate, Khomeiny, Saddam, Arafat, Atatürk), le plan en trois temps (arrivée au pouvoir, action, fin du parcours politique) peut convenir, à condition d'y mettre des dates et des faits précis.
 
 ### Q11 — « Les sources utilisables pour l'étude des manifestations de la foi dans le royaume de France, le Saint Empire romain et l'Italie entre 1180 et 1270 » / « La question pétrolière au Moyen-Orient (1920-1973) »
 
@@ -369,33 +371,33 @@
 > Sujet « sources sur les manifestations de la foi » : classer les sources (normatives, littéraires/hagiographiques, matérielles/artistiques) et varier les espaces (France, Empire, Italie).
 
 > [!INDICATION]
-> « Question pétrolière » : suivre le pétrole des découvertes/concessions (1908-1938) aux nationalismes (Mossadegh 1951, Irak 1972) et au choc de 1973.
+> « Question pétrolière » : suivre le pétrole du système des concessions en place en 1920 aux nationalismes (Mossadegh 1951, Irak 1972) et au choc de 1973.
 
 #### Solution
 
 **Leçon 1 — Les sources sur les manifestations de la foi (France, Empire, Italie, 1180-1270).**
 *Problématique* : quelles sources permettent d'étudier les manifestations de la foi chrétienne en Occident entre 1180 et 1270 ?
-**Plan** : I. Sources normatives et administratives (conciles, décrétales, registres) ; II. Sources littéraires et hagiographiques ; III. Sources matérielles et artistiques.
-**I.** Les conciles (Latran IV, 1215) et les décrétales pontificales fixent la norme (canons sur les Juifs, l'usure, la croisade) ; les registres paroissiaux se généralisent au XIIIe siècle, de même que les comptes de fabrique ; les ordres militaires (Temple, fondé vers 1119 ; Hôpital) produisent leurs propres archives.
-**II.** Les chroniques (Villehardouin, Joinville), les sermons, les vies de saints (Thomas de Celano, Vie de saint François, 1229-1230 ; Bonaventure, Légende majeure, 1263 ; Joinville, Vie de saint Louis, vers 1305-1309) et les recueils de miracles (Fioretti) témoignent de la piété vécue ; les pèlerinages (Saint-Jacques, Rome, Jérusalem) structurent l'espace religieux.
-**III.** L'art gothique (cathédrales de Chartres, Reims, Amiens, Bourges ; Sainte-Chapelle, 1248), la sculpture, le vitrail, l'enluminure (Bibles moralisées, psautiers) et la musique liturgique (école de Notre-Dame : Léonin, Pérotin) sont autant de manifestations de la foi.
+**Plan** : I. Sources normatives et administratives (conciles et registres de visite) ; II. Sources littéraires et hagiographiques ; III. Sources matérielles et artistiques.
+**I.** Le canon 21 de Latran IV (1215) impose aux fidèles ayant atteint l'âge de discernement la confession annuelle et la communion pascale. Pour apprécier l'application de ces prescriptions, on dispose de sources locales inégales, tel le registre des visites pastorales d'Eudes Rigaud, archevêque de Rouen. Il enregistre surtout les manquements que recherche le visiteur.
+**II.** En Italie, Thomas de Celano (première Vie de François, 1228-1229) et Bonaventure (Légende majeure, 1263) élaborent un modèle de sainteté franciscaine. Dans l'Empire, le Dialogue des miracles de Césaire de Heisterbach, rédigé vers 1220, montre comment les récits exemplaires enseignent la dévotion eucharistique. Ces textes cherchent à édifier leurs lecteurs.
+**III.** L'art gothique (cathédrales de Chartres, Reims, Amiens, Bourges ; Sainte-Chapelle, 1248), la sculpture, le vitrail, l'enluminure (Bibles moralisées, psautiers) et la musique liturgique (école de Notre-Dame : Léonin, Pérotin) sont autant de manifestations de la foi. Les reliquaires et les verrières éclairent aussi les choix des commanditaires, sans donner directement accès aux convictions des fidèles.
 **Conclusion** : la foi des chrétiens d'Occident (1180-1270) se lit dans un corpus varié, dominé par les sources ecclésiastiques, qu'il faut croiser avec l'archéologie et l'histoire sociale.
 
 **Leçon 2 — La question pétrolière au Moyen-Orient (1920-1973).**
 *Problématique* : comment le pétrole devient-il un enjeu économique, politique et stratégique au Moyen-Orient entre 1920 et 1973 ?
-**Plan** : I. Les découvertes et les concessions (1908-1938) ; II. Les compagnies et les « Sept Sœurs » (1928-1950) ; III. Nationalismes pétroliers et chocs (1951-1973).
-**I.** Les découvertes s'enchaînent : Masjed Soleyman en Iran (1908, concession D'Arcy, APOC puis BP), Kirkouk en Irak (1927), Bahreïn (1932), Arabie saoudite (Dhahran, 1938, ARAMCO), Koweït (Burgan, 1938). Les concessions sont négociées avec les souverains (traité de 1933 avec l'Arabie saoudite).
-**II.** Les « Sept Sœurs » (majors) se partagent la région : accords d'Achnacarry (1928, « as-is »), Red Line Agreement (1928) pour la Turkish Petroleum Company (Irak, 1929). La Seconde Guerre mondiale consacre le pétrole comme enjeu stratégique (accord Roosevelt–Ibn Saoud, 14 février 1945).
-**III.** Les nationalismes pétroliers émergent : nationalisation iranienne de Mohammad Mossadegh (1951), boycott d'Abadan, coup d'État d'août 1953 (« Ajax »), consortium de 1954 ; création de l'OPEP à Bagdad (septembre 1960) ; nationalisation en Irak (1972). Le choc pétrolier d'octobre 1973 (embargo de l'OAPEC après la guerre du Kippour, réduction de la production, prix multipliés par quatre en janvier 1974) fait du pétrole une arme politique.
-**Conclusion** : entre concessions impériales et nationalisations, le pétrole fait du Moyen-Orient un enjeu central de l'économie mondiale et un levier de souveraineté étatique avant 1973.
+**Plan** : I. Les concessions et les découvertes (1920-1938) ; II. Les compagnies et les « Sept Sœurs » (1928-1950) ; III. Des nationalisations au choc pétrolier (1951-1973).
+**I.** En 1920, le précédent iranien (concession D'Arcy, découverte de 1908 à Masjed Soleyman) illustre la place des compagnies étrangères. Les découvertes se succèdent à Kirkouk en Irak (1927), à Bahreïn (1932) et au Koweït (Burgan, 1938). La concession saoudienne de 1933 à la Standard Oil of California aboutit à la découverte de Dammam en 1938.
+**II.** En 1928, l'accord de la Ligne rouge lie les partenaires de la Turkish Petroleum Company pour leurs investissements dans une partie de l'ancien Empire ottoman. À Achnacarry, trois grands groupes cherchent à stabiliser leurs parts du marché mondial. Ces accords favorisent la concentration au profit des grandes compagnies appelées plus tard « Sept Sœurs ». La rencontre Roosevelt-Ibn Saoud du 14 février 1945 sur le Quincy illustre le rapprochement américano-saoudien.
+**III.** Les nationalismes pétroliers émergent : nationalisation iranienne de Mohammad Mossadegh (1951), boycott d'Abadan, coup d'État d'août 1953 (« Ajax »), consortium de 1954 ; création de l'OPEP à Bagdad (septembre 1960) ; nationalisation en Irak (1972). En pleine guerre d'octobre 1973, les producteurs arabes de l'OPAEP décident une réduction de la production et plusieurs décrètent un embargo sélectif, notamment contre les États-Unis. Les producteurs du Golfe relèvent aussi les prix affichés. Celui du brut de référence quadruple d'octobre à janvier 1974.
+**Conclusion** : entre concessions impériales et nationalisations, le pétrole fait du Moyen-Orient un enjeu central de l'économie mondiale et un levier de souveraineté étatique jusqu'en 1973.
 
 > [!PIEGE]
-> Dans un sujet « question X au Moyen-Orient », ne jamais oublier la dimension « arme politique » (embargo de 1973) et la dimension « guerre froide » (pression américaine sur les producteurs). Ne pas confondre OPEP (1960, producteurs) et OAPEC (1968, arabes producteurs, embargo de 1973).
+> Dans un sujet « question X au Moyen-Orient », ne jamais oublier la dimension « arme politique » (embargo de 1973) et la dimension « guerre froide » (pression américaine sur les producteurs). Ne pas confondre OPEP (1960, pays exportateurs) et OPAEP (1968, pays arabes exportateurs, réductions de production en 1973).
 
 ### Q12 — « Les marchands italiens au XIIIe siècle » / « Saddam Hussein »
 
 > [!INDICATION]
-> « Les marchands italiens » : penser républiques maritimes (Venise, Gênes), foires de Champagne, et instruments financiers (lettre de change, banque, comptabilité).
+> « Les marchands italiens » : penser républiques maritimes (Venise, Gênes), foires de Champagne, et instruments financiers (contrats de change, banque, comptabilité).
 
 > [!INDICATION]
 > Pour Saddam Hussein, distinguer la prise de pouvoir (1979) et la terreur baasiste, les guerres (Iran 1980-1988, Koweït 1990) et la chute (2003).
@@ -404,56 +406,56 @@
 
 **Leçon 1 — Les marchands italiens au XIIIe siècle.**
 *Problématique* : en quoi les marchands italiens du XIIIe siècle sont-ils les acteurs d'une « première » mondialisation médiévale ?
-**Plan** : I. Les républiques maritimes (Venise, Gênes, Pise, Amalfi) ; II. Les foires de Champagne et le grand commerce terrestre ; III. Instruments financiers et comptabilités.
-**I.** Venise domine la Méditerranée orientale après la Quatrième Croisade (1204) et obtient des quartiers à Constantinople, Candie, Negroponte, Corfou ; Gênes rivalise avec elle et contrôle la mer Tyrrhénienne ; Pise et Amalfi déclinent. Les flottes marchandes (galères, nefs) transportent épices, soies, draps.
-**II.** Les foires de Champagne (Troyes, Provins, Lagny, Bar-sur-Aube) sont, entre 1180 et 1270, la plaque tournante entre le Nord (draps flamands) et la Méditerranée (épices, soieries) ; les lettres de foire, garanties par le comte de Champagne, y font circuler le crédit ; les changeurs lombards y installent leurs bureaux.
-**III.** Les marchands italiens inventent les instruments de la finance médiévale : lettre de change, change, société commerciale (societas), assurance maritime, et la comptabilité en partie double se développe dans les communes italiennes. Fibonacci diffuse en Occident les chiffres indiens (Liber abbaci, 1202). R. S. Lopez (1971) a qualifié cette effervescence de « révolution commerciale ».
-**Conclusion** : au XIIIe siècle, les marchands italiens relient l'Europe à l'Orient et inventent les outils du capitalisme marchand, faisant des communes italiennes les pôles de l'économie médiévale.
+**Plan** : I. Les républiques maritimes (Venise, Gênes, Pise) ; II. Les foires de Champagne et le grand commerce terrestre ; III. Instruments financiers et comptabilités.
+**I.** Après la quatrième croisade (1204), Venise renforce ses positions à Constantinople et en Crète. Gênes obtient à son tour des privilèges byzantins par le traité de Nymphée (1261). Pise reste une rivale commerciale de Gênes en Méditerranée occidentale. Les flottes marchandes (galères, nefs) transportent épices, soies et draps.
+**II.** Les foires de Champagne (Troyes, Provins, Lagny, Bar-sur-Aube) sont, entre 1180 et 1270, la plaque tournante entre le Nord (draps flamands) et la Méditerranée (épices, soieries) ; les lettres de foire, authentifiées par les gardes des foires, y font circuler le crédit ; les changeurs lombards y installent leurs bureaux.
+**III.** Les actes notariés génois attestent la commenda, par laquelle un bailleur confie un capital à un marchand voyageur contre une part des bénéfices. Le contrat de change permet de recevoir des fonds dans une ville et de les rembourser ailleurs dans une autre monnaie. Les livres de comptes suivent créances et dettes. Fibonacci diffuse en Occident les chiffres indiens (Liber abbaci, 1202). R. S. Lopez (1971) a qualifié cette effervescence de « révolution commerciale ».
+**Conclusion** : au XIIIe siècle, les marchands italiens relient l'Europe à l'Orient et diversifient les formes de crédit et d'association, faisant des communes italiennes les pôles de l'économie médiévale.
 
 **Leçon 2 — Saddam Hussein (1937-2006).**
 *Problématique* : comment Saddam Hussein construit-il et exerce-t-il un pouvoir totalitaire en Irak de 1979 à 2003 ?
-**Plan** : I. La prise de pouvoir et la terreur baasiste (1979-1980) ; II. La guerre Iran-Irak (1980-1988) et l'invasion du Koweït (1990) ; III. La chute : guerre du Golfe (1991), sanctions et chute de 2003.
-**I.** Arrivé au pouvoir en juillet 1979 à la tête du parti Baas, Saddam Hussein instaure un régime de terreur (services de sécurité, culte de la personnalité, purge du parti en juillet 1979). L'Irak devient une puissance régionale militarisée.
+**Plan** : I. L'ascension au sein du Baas et la prise de pouvoir (1968-1979) ; II. La guerre Iran-Irak (1980-1988) et l'invasion du Koweït (1990) ; III. De la guerre du Golfe (1991) à la chute de 2003.
+**I.** Après le retour du Baas au pouvoir en 1968, Saddam Hussein contrôle une part croissante de l'appareil de sécurité sous la présidence d'Ahmed Hassan al-Bakr. En juillet 1979, il lui succède et renforce un régime de terreur (services de sécurité, culte de la personnalité, purge du parti en juillet 1979). L'Irak devient une puissance régionale militarisée.
 **II.** Le 22 septembre 1980, il attaque l'Iran de Khomeiny (guerre Iran-Irak, 1980-1988 : « guerre des villes », missiles Scud, gaz sur les Kurdes — Halabja, 16 mars 1988), puis envahit le Koweït le 2 août 1990 et l'annexe (8 août 1990).
-**III.** La guerre du Golfe (janvier-février 1991 : coalition de l'ONU, résolution 678, opération « Tempête du désert », libération du Koweït le 28 février 1991) est suivie de sanctions drastiques (résolution 687, 1991) et de la répression des révoltes kurde et chiite de mars 1991. Malgré les inspections de désarmement (UNSCOM) et les frappes de décembre 1998 (« Desert Fox »), il reste au pouvoir jusqu'à l'invasion américaine du 19 mars 2003 ; capturé en décembre 2003, il est exécuté le 30 décembre 2006.
+**III.** Le Conseil de sécurité impose des sanctions dès le 6 août 1990 (résolution 661) puis autorise le recours à la force (résolution 678). En janvier-février 1991, une coalition dirigée par les États-Unis libère le Koweït. Saddam réprime les révoltes kurde et chiite de mars 1991. La résolution 687 fixe en avril les conditions du cessez-le-feu. Malgré les inspections de désarmement (UNSCOM) et les frappes de décembre 1998 (« Desert Fox »), il reste au pouvoir jusqu'à l'invasion américaine de la nuit du 19 au 20 mars 2003 ; capturé en décembre 2003, il est exécuté le 30 décembre 2006.
 **Conclusion** : le régime de Saddam Hussein illustre la logique totalitaire du parti Baas, la militarisation de la société irakienne et les limites de la dissuasion onusienne (C. Tripp, A History of Iraq, 2000 ; K. Makiya, Republic of Fear, 1989).
 
 > [!METHODE]
-> Rappel de cours — pour un sujet « les marchands » ou « les échanges », toujours finir par les institutions (foires, monnaies, lettres de change, banques) qui rendent le commerce possible à grande échelle.
+> Rappel de cours — pour un sujet « les marchands » ou « les échanges », toujours finir par les institutions (foires, monnaies, contrats de change, banques) qui rendent le commerce possible à grande échelle.
 
 ### Q13 — « Les relations entre collectivités grecques de 431 à 362 avant notre ère » / « Les formes d'expression artistique dans le royaume de France, le Saint Empire romain et l'Italie entre 1180 et 1270 »
 
 > [!INDICATION]
-> Pour les relations entre cités (431-362), suivre les hégémonies successives (Sparte après 404, Thèbes après 371, Athènes au IVe siècle, Macédoine après 338) et les fédérations (Ligue béotienne, Ligue de Corinthe).
+> Pour les relations entre cités (431-362), comparer les hégémonies et les fédérations, puis observer les changements d'alliance jusqu'à Mantinée.
 
 > [!INDICATION]
-> Sujet artistique sur 1180-1270 : opposer art roman tardif et art gothique, et varier les espaces (France, Empire, Italie) et les formes (architecture, enluminure, musique).
+> Sujet artistique sur 1180-1270 : comparer art roman tardif et art gothique, et varier les espaces (France, Empire, Italie) et les formes (architecture, enluminure, musique).
 
 #### Solution
 
 **Leçon 1 — Les relations entre collectivités grecques de 431 à 362 avant notre ère.**
 *Problématique* : comment les cités grecques interagissent-elles entre 431 et 362 av. J.-C., entre guerre, hégémonies et fédéralismes ?
-**Plan** : I. La guerre du Péloponnèse et l'hégémonie spartiate (431-387) ; II. La paix du Roi et la montée de Thèbes (387-371) ; III. Le IVe siècle : fédéralismes, Second Empire athénien et Macédoine (371-338).
-**I.** Après la victoire de 404, Sparte impose son hégémonie (décarchies, harmostes, flotte de Lysandre), mais la guerre de Corinthe (395-387) et la paix du Roi (387/386, imposée par le Persan Artaxerxès II) consacrent la tutelle perse sur l'Asie grecque. Athènes restaure sa démocratie en 403.
-**II.** Thèbes fonde la Ligue béotienne et écrase Sparte à Leuctres (371) grâce à Épaminondas ; la Messénie est libérée des hilotes.
-**III.** Athènes renaît avec le Second Empire athénien (Ligue de Délos reconstituée en 377, victoire navale de Naxos en 376), mais la guerre des Alliés (357-355) contre ses anciens alliés (Rhodes, Byzance, Chios) l'affaiblit. Mantinée (362) affaiblit Thèbes et Sparte ; Philippe II de Macédoine en profite : Chéronée (338) et Ligue de Corinthe (337) soumettent la Grèce.
-**Conclusion** : entre 431 et 362, les cités grecques passent de la guerre généralisée aux hégémonies successives (Sparte, Thèbes, Athènes), puis à la fédération forcée sous la Macédoine.
+**Plan** : I. La guerre du Péloponnèse et l'hégémonie spartiate (431-386) ; II. La paix du Roi et la montée de Thèbes (387/386-371) ; III. Fédérations et rivalités jusqu'à Mantinée (371-362).
+**I.** En 431, le conflit entre Corcyre et Corinthe et la crise de Potidée ont entraîné les deux grands systèmes d'alliances dans la guerre. Les défections comme celle de Mytilène (428-427) montrent le poids de la contrainte dans l'empire athénien. Après la victoire de 404, Sparte impose son hégémonie (décarchies, harmostes, flotte de Lysandre), mais la guerre de Corinthe (395-386) et la paix du Roi (387/386, imposée par le Persan Artaxerxès II) consacrent la tutelle perse sur l'Asie grecque. Athènes restaure sa démocratie en 403.
+**II.** L'autonomie proclamée par la paix du Roi sert à Sparte pour dissoudre la fédération béotienne. Athènes, de son côté, promet l'autonomie à ses partenaires dans une nouvelle confédération (378/377). Thèbes réorganise la fédération béotienne et bat Sparte à Leuctres (371).
+**III.** L'intervention thébaine en Messénie permet aux Messéniens de s'affranchir de la domination spartiate et de fonder Messène en 369. La fédération arcadienne cherche également à préserver son indépendance. Les divisions entre Arcadiens conduisent à des alliances opposées à Mantinée en 362, où Athènes et Sparte combattent dans le même camp.
+**Conclusion** : de 431 à 362, les communautés grecques cherchent tour à tour dans l'alliance et la fédération les moyens de garantir leur autonomie. Aucune victoire n'impose un ordre durable.
 
 **Leçon 2 — Les formes d'expression artistique (France, Empire, Italie, 1180-1270).**
 *Problématique* : quelles formes d'expression artistique dominent en Occident chrétien entre 1180 et 1270, du roman au gothique ?
-**Plan** : I. L'âge roman et la transition (1180-1200) ; II. L'Âge gothique : architecture, sculpture, vitrail (1200-1270) ; III. Enluminure, orfèvrerie et musique ; l'apport italien.
-**I.** Le roman tardif domine jusqu'aux environs de 1200 (cathédrales de Sens, Laon, Noyon ; abbatiales bourguignonnes), avec ses façades sobres et ses portails sculptés.
-**II.** Le gothique s'impose après 1200 : cathédrales de Chartres (reconstruite à partir de 1194), Reims (1211), Amiens (1220), Bourges (1195) ; arcs ogivaux, voûtes d'ogives, arcs-boutants, grandes verrières (vitraux de Chartres), portails royaux sculptés ; la Sainte-Chapelle (consacrée en 1248) en est le chef-d'œuvre parisien.
-**III.** L'enluminure prospère (Bibles moralisées des années 1220-1230, psautiers des années 1250-1270) ; l'orfèvrerie (reliquaires ; autel de Klosterneuburg de Nicolas de Verdun, 1181, dans l'Empire) ; la musique polyphonique naît à Notre-Dame (Léonin, Pérotin, Magnus Liber vers 1280). En Italie, Cimabue et les fresques de la basilique supérieure d'Assise (à partir de 1228) annoncent Giotto.
-**Conclusion** : entre 1180 et 1270, l'art occidental passe du roman au gothique, exprimant la foi et la puissance des princes, des évêques et des villes, tandis que l'Italie byzantinise et préfigure la Renaissance.
+**Plan** : I. Coexistence du roman et du premier gothique (1180-1200) ; II. L'Âge gothique : architecture, sculpture, vitrail (1200-1270) ; III. Enluminure, orfèvrerie et musique ; l'apport italien.
+**I.** Vers 1180, les cathédrales de Sens, Laon et Noyon témoignent déjà du premier gothique. Dans l'Empire, le chantier de la cathédrale de Bamberg, consacrée en 1237, associe encore des formes romanes et gothiques. La chronologie varie donc selon les régions.
+**II.** Le gothique s'épanouit en France autour de 1200 : cathédrales de Chartres (reconstruite à partir de 1194), Reims (1211), Amiens (1220), Bourges (1195) ; arcs ogivaux, voûtes d'ogives, arcs-boutants, grandes verrières (vitraux de Chartres), portails sculptés. Les verrières de la Sainte-Chapelle, consacrée en 1248, associent histoire biblique et pouvoir royal.
+**III.** L'enluminure prospère (Bibles moralisées des années 1220-1230, psautiers des années 1250-1270) et l'orfèvrerie s'illustre avec les émaux de Nicolas de Verdun à Klosterneuburg (1181). À Paris, Léonin et Pérotin renouvellent la polyphonie autour de 1200. En Italie, Nicola Pisano adapte des modèles antiques aux reliefs de la chaire du baptistère de Pise (1260).
+**Conclusion** : entre 1180 et 1270, les formes artistiques circulent sans se succéder partout au même rythme. Le prestige des commanditaires et les usages religieux expliquent le choix des matériaux et des modèles.
 
 > [!METHODE]
-> Rappel de cours — pour un sujet artistique de période, le plan « formes par ordre chronologique (roman puis gothique) » est justifié ; varier les techniques (architecture, image, musique) et les espaces (France, Empire, Italie) comme le demande l'énoncé.
+> Rappel de cours — pour un sujet artistique de période, comparer les rythmes des chantiers selon les régions ; varier les techniques (architecture, image, musique) et les espaces (France, Empire, Italie) comme le demande l'énoncé.
 
 ### Q14 — « La guerre du Péloponnèse » / « Frédéric II et la papauté »
 
 > [!INDICATION]
-> Pour la guerre du Péloponnèse, ne pas raconter sans expliquer : causes chez Thucydide (I, 23-118), puis les trois phases (431-421, 415-413, 413-404) et la capitulation de 404.
+> Pour la guerre du Péloponnèse, distinguer causes profondes et motifs immédiats chez Thucydide. Quel historien permet de poursuivre le récit jusqu'à la capitulation de 404 ?
 
 > [!INDICATION]
 > « Frédéric II et la papauté » : le sujet est un conflit de pouvoirs — suivre la chronologie des excommunications (1227, 1239), du concile de Lyon (1245) et de la chute des Hohenstaufen (1266-1268).
@@ -461,20 +463,20 @@
 #### Solution
 
 **Leçon 1 — La guerre du Péloponnèse (431-404 av. J.-C.).**
-*Problématique* : quelles sont les causes, les phases et les conséquences de la guerre du Péloponnèse, telle que Thucydide la raconte ?
+*Problématique* : quelles sont les causes, les phases et les conséquences de la guerre du Péloponnèse, d'après Thucydide et Xénophon ?
 **Plan** : I. Les causes et le déclenchement (431) ; II. Les trois phases de la guerre (431-421, 415-413, 413-404) ; III. Conséquences : la fin de l'empire athénien.
-**I.** Thucydide (I, 23-118) analyse les causes lointaines (la « puissance d'Athènes » qui inquiète Sparte, la paix de Trente Ans de 445) et immédiates (décret de Mégare, 432 ; ultimatum spartiate). La guerre éclate en 431.
-**II.** Phase archidamique (431-421) : invasions annuelles de l'Attique par les Spartiates, peste à Athènes (430-426, mort de Périclès en 429), capture des Spartiates de Sphactérie (425), paix de Nicias (421). Expédition de Sicile (415-413) : désastre athénien à Syracuse. Phase de Décélie (413-404) : occupation de Décélie par Agis II, révolte de l'Ionie, financement perse de la flotte spartiate (Lysandre, Cyrus le Jeune).
-**III.** Les batailles navales se succèdent (Syme et Cynosséma 411, Abydos 411, Notion 406, Arginuses 406) jusqu'à la défaite définitive d'Egospotamos (405) ; Athènes capitule en 404 : Longs Murs rasés, flotte livrée (12 navires), empire dissous, tyrannie des Trente installée.
+**I.** Thucydide (I, 23-118) distingue la crainte qu'inspire à Sparte la puissance athénienne des litiges qui mettent à l'épreuve la paix de Trente Ans de 446/445 (Corcyre, Potidée, décret contre Mégare). En 431, les Thébains attaquent Platées et les Spartiates envahissent l'Attique.
+**II.** Phase archidamique (431-421) : invasions répétées de l'Attique par les Spartiates, peste à Athènes (430-426, mort de Périclès en 429), capture des Spartiates de Sphactérie (425), paix de Nicias (421). La paix reste fragile, comme le montre l'affrontement de Mantinée (418). Expédition de Sicile (415-413) : désastre athénien à Syracuse. Phase de Décélie (413-404) : occupation de Décélie par Agis II, révolte de l'Ionie, financement perse de la flotte spartiate (Lysandre, Cyrus le Jeune).
+**III.** Thucydide s'interrompt en 411. Les Helléniques de Xénophon permettent de suivre les batailles navales (Notion en 407/406, Arginuses en 406) jusqu'à la défaite définitive d'Egospotamos (405) ; Athènes capitule en 404 : Longs Murs rasés, flotte livrée à l'exception de douze navires, empire dissous, tyrannie des Trente installée.
 **Conclusion** : la guerre du Péloponnèse (431-404) marque la fin de l'hégémonie athénienne et illustre, chez Thucydide, la logique de puissance et les renversements de la fortune (D. Kagan, The Peloponnesian War, 2003).
 
 **Leçon 2 — Frédéric II et la papauté.**
-*Problématique* : pourquoi le conflit entre Frédéric II et la papauté (1227-1250) est-il le cœur de la lutte entre Empire et papauté au XIIIe siècle ?
-**Plan** : I. L'excommunication et la croisade contre l'empereur (1227-1245) ; II. Le concile de Lyon (1245) et la déposition ; III. La guerre en Italie et la chute des Hohenstaufen (1245-1268).
-**I.** Couronné empereur en 1220, Frédéric II est excommunié par Grégoire IX en 1227 (retard de la croisade) ; la paix de San Germano (1230) réconcilie un temps les deux pouvoirs. Innocent IV (pape de 1243) reprend la lutte : excommunication et prédication d'une croisade contre l'« antéchrist » Frédéric (pamphlets des années 1240).
-**II.** Au concile de Lyon, le 17 mai 1245, Innocent IV déclare Frédéric II déposé de ses dignités ; des rois rivaux sont élus (Henri Raspe, 1246 ; Guillaume de Hollande, 1247). Innocent IV fuit en France (Lyon, 1245-1251).
-**III.** Frédéric II écrase les rébellions (victoire de Fossalta, 1249, où Enzo est capturé) mais meurt le 13 décembre 1250. Son fils Manfred règne en Sicile jusqu'à Bénévent (26 février 1266, victoire de Charles d'Anjou, appelé par le pape) ; le petit-fils Conradin est battu à Tagliacozzo (23 août 1268) et exécuté à Naples (29 octobre 1268), mettant fin à la dynastie.
-**Conclusion** : le conflit entre Frédéric II et les papes (1227-1268) illustre la théorie de la plenitudo potestatis pontificale (déposition des empereurs) et achève la ruine des Hohenstaufen en Italie (E. Kantorowicz, 1935 ; R. W. Southern, The Papal Monarchy, 1968).
+*Problématique* : comment le protégé d'Innocent III devient-il l'adversaire de ses successeurs au point d'être déposé en 1245 ?
+**Plan** : I. De la protection pontificale aux excommunications (1198-1239) ; II. Le concile de Lyon (1245) et la déposition ; III. La guerre en Italie et la chute des Hohenstaufen (1245-1268).
+**I.** Innocent III exerce la tutelle du jeune roi de Sicile puis soutient sa candidature à l'Empire. Le cumul des deux couronnes menace pourtant d'encercler les États pontificaux. Couronné empereur en 1220, Frédéric est excommunié par Grégoire IX en 1227 pour le retard de la croisade. Parti en 1228, il obtient Jérusalem par négociation en 1229. La réconciliation de 1230 à San Germano cède devant le conflit en Italie et une nouvelle excommunication en 1239.
+**II.** Innocent IV gagne Lyon en 1244. Au concile, le 17 juillet 1245, il prononce la déposition de Frédéric II. Des rois rivaux sont élus en Allemagne (Henri Raspe en 1246, Guillaume de Hollande en 1247).
+**III.** Les revers de Parme (1248) et de Fossalta (1249), où son fils Enzo est capturé, affaiblissent Frédéric II, qui conserve néanmoins le pouvoir jusqu'à sa mort le 13 décembre 1250. Après la mort de Conrad IV (1254), Manfred prend le contrôle du royaume et, à partir de 1258, règne en Sicile jusqu'à Bénévent (26 février 1266, victoire de Charles d'Anjou, appelé par le pape) ; le petit-fils Conradin est battu à Tagliacozzo (23 août 1268) et exécuté à Naples (29 octobre 1268), mettant fin à la dynastie.
+**Conclusion** : la déposition manifeste la prétention des papes à juger l'empereur. Son efficacité dépend toutefois des princes allemands et des alliances italiennes (C. Morris, The Papal Monarchy, 1989).
 
 > [!METHODE]
 > Rappel de cours — Thucydide, I, 22 : la méthode historique naît de la critique des témoignages et du refus des bruits. Pour tout récit de guerre, distinguer le temps de la guerre (récit) et le temps de l'historien (écriture).
@@ -495,18 +497,18 @@
 **Leçon 1 — La Ligue de Délos (478/477-404 av. J.-C.).**
 *Problématique* : comment la Ligue de Délos, alliance militaire initialement volontaire, devient-elle l'instrument de l'hégémonie athénienne ?
 **Plan** : I. Fondation et organisation (478/477-454) ; II. L'« empire » athénien : phoros, clérouquies, défections réprimées ; III. Du transfert du trésor (454) à la dissolution (404).
-**I.** Fondée en 478/477 autour du sanctuaire de Délos, la Ligue rassemble les cités de la mer Égée et d'Asie Mineure contre les Perses ; les alliés versent un tribut (phoros, 460 talents) ou fournissent des navires (les thètes). Athènes en est l'hegemon (stratèges athéniens commandent la flotte).
-**II.** Le trésor commun sert à financer la flotte athénienne et les constructions de l'Acropole (Parthénon, 447-438) ; les cités versent des clérouquies (Naxos, Thasos, 465-463, écrasées), et Carystos est « réduite en servitude » (472). Les listes de tributaires (inscriptions, 454-440) montrent un empire structuré.
-**III.** En 454, le trésor est transféré à Athènes (Thucydide, I, 96) ; Sparte parle d'« empire » (tyrannis). Après la défaite de 404, la Ligue est dissoute. W. G. Forrest, The Athenian Empire (1954), en a montré le fonctionnement financier et militaire.
+**I.** Fondée en 478/477 autour du sanctuaire de Délos, la Ligue rassemble les cités de la mer Égée et d'Asie Mineure contre les Perses ; certains alliés, comme Chios et Lesbos, fournissent des navires. Les autres versent le phoros, dont Thucydide (I, 96) évalue le montant initial à 460 talents. Athènes commande la flotte, où servent notamment des citoyens modestes, les thètes.
+**II.** Athènes contraint Carystos à rejoindre l'alliance et réprime les défections de Naxos puis de Thasos (465-463 pour cette dernière). C'est à propos de Naxos que Thucydide (I, 98) évoque l'asservissement d'une cité alliée. Les clérouquies, installations de citoyens athéniens sur des terres extérieures à l'Attique, renforcent le contrôle de certains territoires.
+**III.** On situe en 454/453 le transfert du trésor à Athènes, date de la première liste conservée des parts du tribut consacrées à Athéna. La maîtrise de ces revenus renforce la puissance navale d'Athènes. Dans le récit de Thucydide (II, 63), Périclès compare l'empire à une tyrannie. La défaite de 404 entraîne sa dissolution (R. Meiggs, The Athenian Empire, 1972).
 **Conclusion** : la Ligue de Délos illustre le glissement d'une alliance volontaire à un empire tributaire dominé par Athènes, au cœur du Ve siècle.
 
 **Leçon 2 — Sionisme et mouvement national arabe palestinien (1922-1939).**
 *Problématique* : comment le sionisme et le mouvement national arabe palestinien s'affrontent-ils sous le mandat britannique (1922-1939) ?
 **Plan** : I. Les cadres du mandat et les acteurs (1920-1929) ; II. La grande révolte arabe de 1936-1939 ; III. Le rapport Peel (1937) et le Livre blanc (1939).
-**I.** La Palestine est confiée au Royaume-Uni (San Remo, 1920 ; mandat de 1922) dans le cadre de la déclaration Balfour (1917). L'immigration juive (alyas, ~85 000 Juifs en 1922 sur ~750 000 habitants) et les achats de terres (Fonds national juif, 1901 ; Agence juive, 1929) alimentent le sionisme de Theodor Herzl (L'État des Juifs, 1896 ; congrès de Bâle, 1897). Côté arabe, les notables (familles Husseini et Nashashibi) structurent le mouvement national (Comité suprême arabe présidé par le grand mufti Haj Amin al-Husseini, nommé en 1921). Les violences éclatent en 1920, 1921 et surtout en août 1929 (massacre d'Hébron, 67 morts).
-**II.** La révolte de 1936-1939 (grève générale de 1936, guérilla) est réprimée durement par les Britanniques (commission Peel). Le mouvement sioniste se militarise (Haganah).
-**III.** La commission Peel (rapport de juillet 1937) propose pour la première fois le partage de la Palestine ; le Livre blanc de mai 1939 (Macdonald) limite à 75 000 l'immigration juive des cinq années suivantes et restreint les achats de terres, au grand mécontentement des sionistes. La révolte arabe s'achève en 1939.
-**Conclusion** : entre 1922 et 1939, deux nationalismes se structurent et s'affrontent en Palestine mandataire, tandis que la puissance obligatoire arbitre de plus en plus contre le projet sioniste (R. Khalidi, Palestinian Identity, 1997 ; A. Tessler, 1994).
+**I.** La Palestine est confiée au Royaume-Uni (San Remo, 1920 ; mandat de 1922) dans le cadre de la déclaration Balfour (1917). Le mandat impose aux Britanniques de faciliter l'établissement d'un foyer national juif et de protéger les droits civils et religieux des habitants. En 1922, on recense environ 84 000 juifs sur 757 000 habitants. L'immigration, les achats de terres et le développement de l'Agence juive (1929) renforcent le Yichouv. Du côté arabe, les notables des familles Husseini et Nashashibi rivalisent pour diriger le mouvement qui revendique un gouvernement représentatif et s'oppose à l'immigration sioniste. Les violences éclatent en 1920, 1921 et surtout en août 1929 (massacre d'Hébron, 67 morts).
+**II.** En avril 1936, la grève générale s'accompagne de la formation du Haut Comité arabe présidé par Amin al-Husseini, mufti de Jérusalem depuis 1921. Les autorités britanniques répriment la révolte, notamment l'insurrection de 1937-1939. La Haganah, créée en 1920, renforce l'organisation militaire du Yichouv.
+**III.** La commission Peel (rapport de juillet 1937) propose pour la première fois le partage de la Palestine ; le Livre blanc de mai 1939 (MacDonald) limite à 75 000 l'immigration juive des cinq années suivantes et annonce des restrictions sur les transferts de terres, au grand mécontentement des sionistes. La révolte arabe s'achève en 1939.
+**Conclusion** : entre 1922 et 1939, deux nationalismes se structurent et s'affrontent en Palestine mandataire, tandis que la puissance mandataire, chargée de favoriser le foyer national juif, restreint l'immigration en 1939 (R. Khalidi, Palestinian Identity, 1997 ; M. Tessler, 1994).
 
 > [!METHODE]
 > Rappel de cours — pour un sujet « deux mouvements face à face », donner à chacun son histoire propre (institutions, dirigeants, revendications) avant de les confronter, et terminer par le bilan de la période (ici le Livre blanc de 1939).
@@ -517,33 +519,33 @@
 > Pour Athènes (Clisthène à Périclès), suivre les institutions (tribus, Conseil des 500, Assemblée, magistrats, tribunaux) puis la « radicalisation » (misthos, loi de citoyenneté de 451/450, empire).
 
 > [!INDICATION]
-> Pour Venise, articuler institutions (doge, Grand Conseil, Serrata de 1297), expansion (1204) et déclin ottoman (1453-1669) — le sujet n'a pas de bornes de dates.
+> Pour Venise, relier le gouvernement de la lagune aux intérêts des marchands. Quelles possibilités la quatrième croisade offre-t-elle à la République ?
 
 #### Solution
 
 **Leçon 1 — Le régime politique athénien de Clisthène à Périclès (508/507-429 av. J.-C.).**
 *Problématique* : comment la démocratie athénienne se construit-elle entre les réformes de Clisthène (508/507) et la mort de Périclès (429) ?
 **Plan** : I. Clisthène et la fondation de la démocratie (508/507) ; II. Le fonctionnement des institutions (Assemblée, Conseil des 500, magistrats, justice) ; III. Périclès et la démocratie « radicale » : citoyenneté, misthos, empire.
-**I.** En 508/507, Clisthène remplace les quatre tribus gentilices par dix tribus territoriales (dèmes, trittyes), crée le Conseil des 500 (50 bouleutes par tribu, tirés au sort) et instaure l'ostracisme (premier ostracisme en 487). L'Assemblée (ecclesia) sur la Pnyx devient souveraine.
-**II.** Les magistrats sont élus (stratèges) ou tirés au sort (la plupart) ; ils subissent la dokimasia avant et l'euthyna après leur mandat. Les tribunaux populaires (héliée, 6 000 jurés) jugent les affaires publiques et privées ; la graphè paranomōn permet d'attaquer les décrets illégaux. L'Aréopage, privé de ses pouvoirs politiques par la réforme d'Ephialte (462/461), reste une cour criminelle.
-**III.** Périclès, stratège de 443 à 429, élargit la participation du peuple par les misthos (indemnités pour les jurés, 2 oboles, puis 3 oboles sous Cléon), restreint la citoyenneté aux fils de citoyen et de citoyenne (loi de 451/450) et fonde la puissance de la cité sur l'empire (Ligue de Délos). Aristote (Constitution d'Athènes) et les orateurs (discours funèbre de Périclès, 431, chez Thucydide, II, 35-46) en décrivent le fonctionnement.
-**Conclusion** : entre Clisthène et Périclès, Athènes invente puis consolide une démocratie directe, appuyée sur l'empire et la flotte, que M. H. Hansen (The Athenian Democracy, 1991) décrit comme le régime des citoyens.
+**I.** En 508/507, Clisthène remplace les quatre tribus gentilices par dix tribus territoriales (dèmes, trittyes) et crée le Conseil des 500 (50 bouleutes par tribu, tirés au sort) selon la Constitution d'Athènes, qui lui attribue aussi la loi sur l'ostracisme (première application en 488/487). Le rôle de l'Assemblée se renforce.
+**II.** Les magistrats sont élus (stratèges) ou tirés au sort (la plupart) et sont soumis à des contrôles avant et après leur mandat. Les tribunaux populaires (héliée, 6 000 jurés) jugent les affaires publiques et privées. L'Aréopage, privé de ses pouvoirs politiques par la réforme d'Ephialte (462/461), reste une cour criminelle.
+**III.** Périclès, régulièrement élu stratège jusqu'en 429, favorise la participation des citoyens modestes en faisant indemniser les jurés. La loi de 451/450 réserve en revanche la citoyenneté par filiation aux enfants de deux parents athéniens. L'empire procure à la cité des ressources et des emplois. L'oraison funèbre que Thucydide prête à Périclès (II, 35-46) exprime l'idéal civique de cette démocratie.
+**Conclusion** : entre Clisthène et Périclès, Athènes invente puis consolide une démocratie directe, appuyée sur l'empire et la flotte. La participation s'élargit au sein d'un corps civique dont l'accès se restreint.
 
 **Leçon 2 — Venise, république maritime.**
-*Problématique* : comment Venise construit-elle et conserve-t-elle sa puissance maritime du Moyen Âge à l'époque moderne ?
-**Plan** : I. Origines et institutions de la République (VIIIe-XIIIe siècle) ; II. L'expansion en Méditerranée orientale (1204-1453) ; III. Apogée et déclin face à l'Empire ottoman (XVe-XVIIIe siècle).
-**I.** Née dans la lagune (refuge des populations fuyant les invasions), Venise élit son doge (tradition du VIIIe siècle) ; le Grand Conseil (institué en 1172) et la Serrata del Maggior Consiglio (1297-1323) ferment le patriciat au sommet de l'État. Le doge est élu et contrôlé (Quarantia, Conseil mineur, Conseil des Dix).
-**II.** La Quatrième Croisade (1202-1204) en fait une puissance coloniale : prise de Constantinople (12 avril 1204), partage de l'Empire byzantin (partitio Romaniae), acquisition de Candie (Crète), de Negroponte (Eubée), de Corfou, du duché de Naxos (1204), des ports de Messénie. Elle domine le commerce avec le Levant (muda, galères d'État, Arsenal) et frappe le ducat d'or (1284).
-**III.** Après la chute de Constantinople (29 mai 1453, Mehmed II), Venise étend sa terraferma en Italie du Nord (Vérone, Padoue) et livre la bataille de Lépante (7 octobre 1571) contre les Ottomans ; elle perd Chypre (1571) puis la Crète (guerre de Candie, 1645-1669). F. C. Lane (Venice: A Maritime Republic, 1973) en a décrit les mécanismes.
-**Conclusion** : Venise illustre la république oligarchique devenue empire maritime, fondée sur le commerce, la flotte et l'Arsenal, avant le déclin méditerranéen face aux Ottomans.
+*Problématique* : comment Venise construit-elle et conserve-t-elle sa puissance maritime entre 1180 et 1270 ?
+**Plan** : I. Les institutions d'une cité de marchands. II. L'expansion en Méditerranée orientale autour de 1204. III. Les réseaux commerciaux et les rivalités jusqu'en 1270.
+**I.** À la fin du XIIe siècle, le Grand Conseil et les conseillers ducaux limitent le pouvoir du doge élu. Les grandes familles marchandes participent au gouvernement. En 1268, l'élection du doge combine tirage au sort et vote pour limiter les effets des rivalités familiales.
+**II.** Le contrat de transport des croisés donne à Venise un rôle décisif dans la quatrième croisade. En 1204, la prise de Constantinople et le partage de l'Empire byzantin assurent aux Vénitiens un quartier de la capitale et des points d'appui sur la route du Levant, notamment en Crète.
+**III.** Les contrats de colleganza associent le capital d'un investisseur au travail d'un marchand voyageur. À sa mort en 1268, le doge Ranieri Zeno détient lui-même de nombreux contrats de ce type. En 1261, la reconquête byzantine de Constantinople et les privilèges accordés à Gênes fragilisent les positions vénitiennes.
+**Conclusion** : le gouvernement et le commerce maritime reposent sur les mêmes familles. La puissance de Venise tient autant à ses réseaux de crédit et de comptoirs qu'à sa flotte (F. C. Lane, Venice: A Maritime Republic, 1973).
 
 > [!PIEGE]
-> Ne pas confondre Grand Conseil (1172) et Serrata (1297-1323) : la première ouverture puis la fermeture oligarchique du patriciat. Pour Athènes, ne pas confondre réforme d'Ephialte (462/461) et lois de Périclès (451/450).
+> Pour Venise, respecter les bornes du programme (1180-1270). La fermeture du Grand Conseil amorcée en 1297 est postérieure. Pour Athènes, ne pas confondre réforme d'Ephialte (462/461) et loi de Périclès (451/450).
 
 ### Q17 — « Les activités maritimes dans le monde grec de 510 à 362 avant notre ère » / « Frontières et identités au Moyen-Orient (1920-1991) »
 
 > [!INDICATION]
-> « Activités maritimes » : distinguer guerre navale (trières, Salamine, Egospotamos), commerce (blé, amphores) et aménagement des ports (Pirée, Longs Murs, arsenaux).
+> « Activités maritimes » : distinguer guerre navale (trières, Salamine, Egospotamos), pêche, commerce (blé, amphores) et aménagement des ports (Pirée, Longs Murs, arsenaux).
 
 > [!INDICATION]
 > « Frontières et identités » : partir des tracés (Sykes-Picot 1916, San Remo 1920, Lausanne 1923, mandats) et montrer leurs contestations, puis les identités nationales et minoritaires qui s'y accrochent.
@@ -552,18 +554,18 @@
 
 **Leçon 1 — Les activités maritimes dans le monde grec de 510 à 362 avant notre ère.**
 *Problématique* : quelles activités maritimes (guerre, commerce, pêche) structurent-elles le monde grec entre 510 et 362 av. J.-C. ?
-**Plan** : I. La guerre navale : trières et batailles (Salamine 480, Egospotamos 405) ; II. Le commerce maritime et ses acteurs (blé, amphores, ports) ; III. Ports, chantiers navals et contrôle des détroits.
-**I.** La trière (trois rangs de rameurs), développée par Thémistocle (programme naval de 483), assure la victoire de Salamine (480) et la puissance de la Ligue de Délos (200-300 navires). La guerre du Péloponnèse se joue aussi sur mer jusqu'à Egospotamos (405), qui livre la flotte athénienne à Lysandre.
-**II.** Le commerce maritime transporte surtout le blé (de Sicile, d'Égypte, de la mer Noire via Byzance, dont Athènes dépend), le vin, l'huile, les esclaves et les produits de luxe ; les amphores (figures noires puis rouges) en sont les conteneurs et les marqueurs archéologiques. Les lois athéniennes réglementent le commerce des grains et protègent les emporoi (commerçants).
-**III.** Le Pirée (trois ports : Cantharos, Zea, Munichie) est fortifié (Longs Murs, à partir de 457) et doté de chantiers navals couverts ; les cités contrôlent les détroits (péage de Byzance) et combattent la piraterie.
+**Plan** : I. La guerre navale : trières et batailles (Salamine 480, Egospotamos 405) ; II. La pêche, le commerce maritime et ses acteurs (blé, amphores, ports) ; III. Ports, chantiers navals et contrôle des détroits.
+**I.** À l'initiative de Thémistocle, Athènes consacre les revenus du Laurion à l'accroissement de sa flotte en 483/482. Les trières contribuent à la victoire de Salamine (480) puis à la puissance de la Ligue de Délos. La guerre du Péloponnèse se joue aussi sur mer jusqu'à Egospotamos (405), qui livre la flotte athénienne à Lysandre.
+**II.** Le commerce maritime transporte surtout le blé (de Sicile et d'Égypte, ou encore du Pont-Euxin par Byzance), le vin, l'huile, les esclaves et les produits de luxe ; les formes et les pâtes des amphores de transport du vin et de l'huile aident à identifier leur provenance. La pêche approvisionne les marchés côtiers en poisson frais et la salaison permet de commercialiser les prises du Pont-Euxin au loin. Les lois athéniennes réglementent le commerce des grains et protègent les emporoi (commerçants).
+**III.** Le Pirée (trois ports : Cantharos, Zea, Munichie) possède ses propres fortifications et des hangars à navires. Dans les années 450, les Longs Murs relient Athènes à la mer. En 410, les Athéniens établissent à Chrysopolis, face à Byzance, un prélèvement sur le trafic du détroit (Xénophon, Helléniques, I, 1, 22).
 **Conclusion** : entre 510 et 362, la mer est à la fois voie de commerce (le blé nourrit Athènes), théâtre de guerre et instrument de puissance impériale.
 
 **Leçon 2 — Frontières et identités au Moyen-Orient (1920-1991).**
 *Problématique* : comment les frontières tracées après 1918 et les identités nationales, religieuses et ethniques façonnent-elles le Moyen-Orient de 1920 à 1991 ?
-**Plan** : I. Les frontières héritées des accords de paix et des mandats (1916-1923) ; II. Identités nationales et minorités (Kurdes, Arméniens, Juifs, chrétiens) ; III. Contestation des frontières et guerres jusqu'en 1991.
-**I.** Sykes-Picot (1916), San Remo (1920), Sèvres (1920) puis Lausanne (1923) dessinent les frontières des nouveaux États (Turquie, Irak, Syrie, Liban, Transjordanie, Palestine) sous mandat SDN ; le rattachement de Mossoul à l'Irak (1926) et la cession du Hatay à la Turquie (1939) montrent leurs contestations. D. Fromkin, A Peace to End All Peace (1992), en retrace la genèse.
-**II.** Les identités s'affirment : nationalismes turc, arabe, perse, kurde ; l'abolition du califat (1924) redéfinit l'identité musulmane ; les minorités (Kurdes privés de citoyenneté en Syrie en 1962, Arméniens de la diaspora après 1915, chrétiens du Liban — pacte national de 1943, Juifs de Palestine puis d'Israël) structurent les conflits.
-**III.** Les guerres israélo-arabes (1948, 1967, 1973), la guerre civile libanaise (1975), l'intervention israélienne au Liban (1982) et la guerre Iran-Irak (1980-1988) contestent les frontières ; la guerre du Golfe (1991) et la commission de démarcation ONU (1991-1993) entre Irak et Koweït en fixent une au forceps.
+**Plan** : I. Les frontières héritées des accords de paix et des mandats (1920-1939) ; II. Identités nationales et minorités (Kurdes, chrétiens du Liban, Juifs et Arabes de Palestine) ; III. Contestation des frontières et guerres jusqu'en 1991.
+**I.** Les accords Sykes-Picot (1916) envisagent des zones d'influence. San Remo (1920) confie à la France et au Royaume-Uni des mandats sur d'anciennes provinces arabes ottomanes. La Turquie échappe au partage prévu à Sèvres et fait reconnaître sa souveraineté à Lausanne (1923). Le rattachement de Mossoul à l'Irak, confirmé en 1926, et celui du Hatay à la Turquie en 1939 montrent que les délimitations restent contestées.
+**II.** La répartition des Kurdes entre plusieurs États limite les possibilités de construire un État national. Le recensement syrien de 1962 prive une partie d'entre eux de la citoyenneté. Le pacte national libanais de 1943 organise un compromis entre les élites chrétiennes et musulmanes sur le partage du pouvoir et l'orientation extérieure du Liban. En Palestine, la création d'Israël et l'exode palestinien de 1948 font coexister une majorité juive en Israël, une minorité arabe dans le nouvel État et des communautés de réfugiés dans les États voisins.
+**III.** Les occupations de 1967 dissocient lignes d'armistice et contrôle territorial. L'occupation de la Cisjordanie et de Gaza nourrit la mobilisation nationale palestinienne. En 1990, l'Irak tente d'annexer le Koweït au nom de liens historiques. La guerre de 1991 rétablit la souveraineté koweïtienne et l'ONU engage la démarcation de la frontière reconnue en 1963.
 **Conclusion** : de 1920 à 1991, les frontières moyen-orientales restent des lignes de fracture entre États, tandis que les identités nationales et communautaires redéfinissent la carte politique et humaine de la région.
 
 > [!METHODE]
@@ -572,31 +574,31 @@
 ### Q18 — « Saint François d'Assise » / « L'année 1979 au Moyen-Orient »
 
 > [!INDICATION]
-> Pour saint François, suivre le parcours (conversion 1205-1206, première règle 1209, bulle de 1223, mort 1226, canonisation 1228) et s'interroger sur la nouveauté de la pauvreté volontaire et de la prédication.
+> Pour saint François, suivre le parcours (conversion 1205-1206, approbation orale vers 1209-1210, bulle de 1223, mort 1226, canonisation 1228) et s'interroger sur la nouveauté de la pauvreté volontaire et de la prédication.
 
 > [!INDICATION]
-> Pour « l'année 1979 », identifier les trois événements majeurs (révolution iranienne, traité de paix israélo-égyptien, invasion soviétique de l'Afghanistan) et montrer ce qu'ils changent dans l'ordre régional.
+> Pour « l'année 1979 », sélectionner des événements dans plusieurs pays du programme et montrer ce qu'ils changent dans l'ordre régional.
 
 #### Solution
 
 **Leçon 1 — Saint François d'Assise (1181/1182-1226).**
 *Problématique* : en quoi François d'Assise (1181/1182-1226) incarne-t-il un renouveau spirituel de la chrétienté au début du XIIIe siècle ?
 **Plan** : I. La conversion et la vie apostolique (1206-1209) ; II. La fondation de l'ordre des frères mineurs et son expansion ; III. La stigmatisation, la mort et la canonisation.
-**I.** Fils d'un drapier d'Assise, François connaît une conversion (1205-1206 : « va, répare mon église » à Saint-Damien ; renoncement aux biens devant l'évêque d'Assise en 1206) et mène une vie de pauvreté évangélique itinérante, prêchant la paix.
-**II.** En 1209, il obtient l'approbation orale de sa règle par Innocent III ; l'ordre des frères mineurs (OFM) est reconnu par la bulle Solet annuere (1223, « Règle bullata »). Les frères se répandent en Italie, en France (1217-1219), en Espagne, en Terre sainte (rencontre avec le sultan al-Kamil à Damiette, 1219) et auprès des cours princières ; le tiers-ordre (1221) étend le mouvement aux laïcs.
-**III.** Stigmatisé à La Verna (1224), François rédige son Testament (1226) et meurt à Assise le 3 octobre 1226 ; il est canonisé par Grégoire IX le 16 juillet 1228. Ses sources : Thomas de Celano (Vie, 1229-1230), la Légende des trois compagnons (vers 1260), Bonaventure (Légende majeure, 1263), les Fioretti.
-**Conclusion** : François fonde un ordre mendiant fondé sur la pauvreté volontaire et la prédication, qui renouvelle la vie religieuse occidentale et interroge la richesse de l'Église (J. Le Goff, Saint François d'Assise, 1999).
+**I.** Fils d'un drapier d'Assise, François situe dans son Testament le début de sa conversion au contact des lépreux. Ses biographes racontent l'appel de Saint-Damien et le renoncement aux biens devant l'évêque vers 1206. François mène une vie de pauvreté évangélique itinérante, prêchant la paix.
+**II.** Vers 1209-1210, Innocent III approuve oralement son projet de vie ; l'ordre des frères mineurs (OFM) est reconnu par la bulle Solet annuere (1223, Regula bullata). Les frères se répandent en Italie, en France (1217-1219), en Espagne, en Terre sainte (rencontre avec le sultan al-Kamil à Damiette, 1219) et auprès des cours princières ; des laïcs pénitents s'inspirent également de l'idéal franciscain.
+**III.** Selon Thomas de Celano, François reçoit les stigmates à La Verna en 1224. Il rédige son Testament (1226) et meurt à Assise le 3 octobre 1226 ; il est canonisé par Grégoire IX le 16 juillet 1228. La première Vie de Thomas de Celano (1228-1229) et la Légende majeure de Bonaventure (1263) fixent son image de saint. Les Fioretti témoignent de sa mémoire au XIVe siècle.
+**Conclusion** : par la pauvreté volontaire et la prédication, l'ordre mendiant fondé par François renouvelle la vie religieuse occidentale et interroge la richesse de l'Église (J. Le Goff, Saint François d'Assise, 1999).
 
 **Leçon 2 — L'année 1979 au Moyen-Orient.**
 *Problématique* : pourquoi l'année 1979 apparaît-elle comme un tournant géopolitique majeur au Moyen-Orient ?
-**Plan** : I. La révolution islamique en Iran (janvier-décembre 1979) ; II. La paix égypto-israélienne (mars 1979) et la crise des otages (novembre 1979) ; III. L'invasion soviétique de l'Afghanistan (décembre 1979).
+**Plan** : I. La révolution islamique en Iran (janvier-décembre 1979) ; II. La paix égypto-israélienne (mars 1979) et la crise des otages (novembre 1979) ; III. Les pouvoirs contestés ou renforcés en Irak et en Arabie saoudite.
 **I.** En Iran, le chah Mohammad Reza Pahlavi quitte le pays le 16 janvier 1979 ; l'ayatollah Khomeyni rentre à Téhéran le 1er février et instaure la République islamique (référendum des 30-31 mars, proclamation le 1er avril ; Constitution de décembre fondée sur le velayat-e faqih).
-**II.** Le traité de paix israélo-égyptien est signé à Washington le 26 mars 1979 (retrait du Sinaï, normalisation) après les accords de Camp David (17 septembre 1978) ; Sadate est assassiné le 6 octobre 1981. Le 4 novembre 1979, des étudiants iraniens prennent l'ambassade des États-Unis à Téhéran : 52 otages retenus 444 jours (libérés le 20 janvier 1981).
-**III.** Le 27 décembre 1979, l'URSS envahit l'Afghanistan (prise de Kaboul, exécution de Hafizullah Amin, début d'une guerre qui dure jusqu'en 1989 et alimente les moudjahidines soutenus par les États-Unis et le Pakistan).
-**Conclusion** : en 1979, l'islam politique, la paix égypto-israélienne et la guerre froide soviétique redessinent simultanément la carte du Moyen-Orient élargi (N. Keddie ; E. Abrahamian ; L. Dupree, Afghanistan, 2002).
+**II.** Le traité de paix israélo-égyptien est signé à Washington le 26 mars 1979 (retrait du Sinaï, normalisation) après les accords de Camp David (17 septembre 1978) ; l'Égypte est suspendue de la Ligue arabe, dont le siège quitte Le Caire pour Tunis. Le 4 novembre 1979, des étudiants iraniens prennent l'ambassade des États-Unis à Téhéran : 52 otages retenus 444 jours (libérés le 20 janvier 1981).
+**III.** En Irak, Saddam Hussein succède à al-Bakr le 16 juillet et purge le Baas pour concentrer le pouvoir. En Arabie saoudite, la prise de la Grande Mosquée de La Mecque le 20 novembre par un groupe d'opposants religieux met à l'épreuve la légitimité des Saoud, gardiens des lieux saints.
+**Conclusion** : la paix séparée isole l'Égypte dans le monde arabe et la révolution iranienne prive Washington d'un allié majeur. De Bagdad à La Mecque, les régimes cherchent à consolider leur autorité face aux contestations.
 
 > [!METHODE]
-> Rappel de cours — pour un sujet « l'année X », choisir deux ou trois événements significatifs, les dater précisément, et expliquer en conclusion ce que l'année change dans la longue durée (ici : islam politique, paix séparée, guerre froide en Afghanistan).
+> Rappel de cours — pour un sujet « l'année X », choisir deux ou trois événements significatifs, les dater précisément, et expliquer en conclusion ce que l'année change dans la longue durée (ici : islam politique, paix séparée, crises de légitimité).
 
 ### Q19 — « Les mises en scène du pouvoir royal dans le royaume de France entre 1180 et 1270 » / « Nationalisme kurde et ordre régional au Moyen-Orient (1925-2011) »
 
@@ -613,16 +615,16 @@
 **Plan** : I. Le sacre et la thaumaturgie (Philippe Auguste, Louis IX) ; II. Les signes du pouvoir : sceaux, monnaies, chartes, oriflamme ; III. Architecture et images du pouvoir (Sainte-Chapelle, Saint-Denis).
 **I.** Philippe Auguste est sacré du vivant de son père (1179) ; Louis IX sacré à Reims le 29 novembre 1226 reçoit l'onction de la Sainte Ampoule et exerce le « toucher des écrouelles » (thaumaturgie royale, Marc Bloch, 1924). Le serment du sacre lie le roi à la défense de l'Église et de la justice.
 **II.** Le sceau royal (appendu aux chartes), la monnaie (gros tournois, 1266), la garde de l'oriflamme de Saint-Denis (portée à Bouvines, 27 juillet 1214) et les grandes ordonnances (1254, 1256) matérialisent l'autorité royale ; Ernst Kantorowicz (Les Deux Corps du roi, 1957) a analysé la « dignité » immortelle de la couronne.
-**III.** La Sainte-Chapelle (consacrée en 1248), construite pour abriter la Couronne d'épines (achetée en 1239) et les reliques de la Passion, fait de Paris une nouvelle Jérusalem ; Saint-Denis abrite les tombeaux royaux. Louis IX meurt sous le chêne de Vincennes le 25 août 1270, en croisade.
+**III.** La Sainte-Chapelle (consacrée en 1248), construite pour abriter la Couronne d'épines (achetée en 1239) et les reliques de la Passion, fait de Paris une nouvelle Jérusalem ; Saint-Denis abrite les tombeaux royaux. Le chêne de Vincennes est le cadre choisi par Joinville pour montrer le roi rendant la justice. Louis IX meurt devant Tunis le 25 août 1270, en croisade.
 **Conclusion** : entre 1180 et 1270, le roi de France sacralise son pouvoir par le sacre, la justice, la guerre sainte et des monuments, affirmant le modèle du « rex christianissimus ».
 
 **Leçon 2 — Nationalisme kurde et ordre régional au Moyen-Orient (1925-2011).**
 *Problématique* : comment le nationalisme kurde s'affirme-t-il et quelle place occupe-t-il dans l'ordre régional moyen-oriental de 1925 à 2011 ?
-**Plan** : I. Les révoltes et la répression en Turquie (1925-1999) ; II. Le Kurdistan d'Irak : de Mahabad (1946) à l'autonomie (1991-2011) ; III. Iran, Syrie et le PKK, et les interventions régionales.
-**I.** En Turquie, la révolte du cheikh Saïd (1925) et celle de Dersim (1937-1938) sont écrasées ; la langue kurde est interdite. Le PKK (Parti des travailleurs du Kurdistan), fondé le 27 novembre 1978 par Abdullah Öcalan, lance la lutte armée le 15 août 1984 (30 000 à 40 000 morts en quinze ans) ; Öcalan est capturé le 15 février 1999 et condamné à mort (commuée en prison à vie).
-**II.** En Irak, la république de Mahabad (janvier-décembre 1946, Qazi Muhammad) est écrasée ; la révolte de Mustafa Barzani (1961-1975) échoue (accords d'Alger, 1975) ; après la guerre du Golfe, la révolte de mars 1991 et les zones de protection (36e parallèle) permettent l'autonomie de fait du Kurdistan (gouvernement régional, peshmergas de Massoud Barzani et Jalal Talabani). Le référendum d'indépendance du 25 septembre 2017 (plus de 90 % de oui) est réprimé par Bagdad (reprise de Kirkouk).
-**III.** En Iran (révolte de 1979, PJAK depuis 2004) et en Syrie (kurdes apatrides de 1962, révolte de Qamichli 2004, cantons du Rojava en 2012), le PKK ou ses relais maintiennent une guérilla ; la Turquie intervient militairement (Afrine, janvier 2018 ; « Source de paix », octobre 2019). La Syrie avait accueilli le PKK jusqu'aux accords d'Adana (octobre 1998).
-**Conclusion** : de 1925 à 2011, la « question kurde » traverse tous les États de la région et en fait un acteur régional, entre répressions étatiques, autonomies négociées et ingérences croisées.
+**Plan** : I. Les révoltes et la répression en Turquie (1925-1999) ; II. De Mahabad en Iran à l'autonomie du Kurdistan irakien ; III. Iran, Syrie et le PKK, et les interventions régionales.
+**I.** En Turquie, la révolte du cheikh Saïd (1925) et celle de Dersim (1937-1938) sont écrasées ; l'usage public de la langue kurde fait l'objet de restrictions variables selon les périodes. Le PKK (Parti des travailleurs du Kurdistan), fondé le 27 novembre 1978 par Abdullah Öcalan, lance la lutte armée le 15 août 1984 (30 000 à 40 000 morts en quinze ans) ; Öcalan est capturé le 15 février 1999 et condamné à mort, peine commuée en réclusion à perpétuité.
+**II.** En Iran, la république de Mahabad (1946), présidée par Qazi Muhammad et soutenue par l'URSS, accueille le chef kurde irakien Mustafa Barzani. La reprise de la ville par Téhéran le contraint à l'exil. En Irak, son mouvement perd l'appui iranien après les accords d'Alger (1975). Malgré la répression de la campagne Anfal (1988), le soulèvement de 1991, la protection internationale et le retrait de l'administration de Bagdad ouvrent la voie à une autonomie de fait, reconnue par la Constitution irakienne de 2005.
+**III.** L'Iran réprime les revendications d'autonomie après 1979. La Syrie accueille le PKK comme moyen de pression sur la Turquie avant de renoncer à ce soutien en 1998. Sur son territoire, une partie des Kurdes sont privés de nationalité depuis le recensement de 1962. Après les troubles de Qamichli en 2004, Damas attend avril 2011 pour accorder la nationalité à une partie des apatrides.
+**Conclusion** : de 1925 à 2011, la « question kurde » met en relation des mouvements qui négocient avec des États voisins concurrents, entre répressions étatiques, autonomies négociées et ingérences croisées.
 
 > [!PIEGE]
 > Pour un sujet « mises en scène du pouvoir », ne pas confondre le sacre (rituel religieux à Reims) et la souveraineté pratique ; citer les sources (Joinville, chartes, sceaux) et un historien de la représentation (Bloch, Kantorowicz).
@@ -630,7 +632,7 @@
 ### Q20 — « Naissance et essor des universités » / « L'année 1958 au Moyen-Orient »
 
 > [!INDICATION]
-> Pour les universités, distinguer les foyers (Bologne, Paris, Oxford, Salerne) et les étapes (écoles urbaines XIIe, corporation universitaire XIIIe), puis l'enseignement (facultés, examens, latin).
+> Pour les universités, distinguer les foyers (Bologne, Paris, Naples) et les étapes (écoles urbaines XIIe, corporation universitaire XIIIe), puis l'enseignement (facultés, examens, latin).
 
 > [!INDICATION]
 > Pour 1958, deux événements dominent : la République arabe unie (1er février 1958) et la révolution irakienne (14 juillet 1958) ; ajouter la crise libanaise et ses interventions étrangères.
@@ -639,19 +641,19 @@
 
 **Leçon 1 — Naissance et essor des universités (XIIe-XIIIe siècle).**
 *Problématique* : comment naissent et s'organisent les universités en Occident aux XIIe et XIIIe siècles ?
-**Plan** : I. Les écoles urbaines et les premières universités (Bologne, Paris, Oxford, Salerne) ; II. Organisation, enseignements et vie scolaire ; III. L'université au XIIIe siècle : rayonnement et tensions (1270-1277).
-**I.** Au XIIe siècle, les écoles urbaines attirent les maîtres : à Bologne, Irnerius enseigne le droit romain et Gratien compile le Décret (vers 1140) ; Frédéric Barberousse accorde le privilegio habita (1158) protégeant les étudiants. Paris (école de Notre-Dame) et Oxford (maîtres dès 1167) deviennent des studia generalia ; Salerne enseigne la médecine (Constantin l'Africain, traductions de Montecassino vers 1070-1087).
-**II.** Les maîtres et étudiants s'organisent en universitas (corporation) : à Paris, statuts de Robert de Courçon (1215) et bulle Parens scientiarum de Grégoire IX (1231) ; facultés (arts, droit, médecine, théologie), nations, collèges (Sorbonne, 1257). On y lit (lectio) et dispute (quaestio), en latin ; les examens (baccalauréat, licence, maîtrise, doctorat) sanctionnent les grades.
-**III.** Le XIIIe siècle est l'âge d'or : traduction des œuvres arabes et grecques (Tolède : Gérard de Crémone ; Sicile) ; Aristote pénètre l'Occident (traductions latines des années 1210-1220) ; Thomas d'Aquin enseigne à Paris (Somme théologique, à partir de 1265). Les condamnations de 1270 et 1277 (évêque Étienne Tempier) marquent les tensions entre foi et raison.
-**Conclusion** : nées des écoles urbaines au XIIe siècle, les universités structurent au XIIIe siècle la vie intellectuelle de l'Occident chrétien (J. Le Goff, Les intellectuels au Moyen Âge, 1957 ; R. Southern, 1972).
+**Plan** : I. Les écoles urbaines et les premières universités (Bologne, Paris, Naples) ; II. Organisation, enseignements et vie scolaire ; III. L'université au XIIIe siècle : rayonnement et tensions jusqu'en 1270.
+**I.** Au XIIe siècle, les écoles urbaines attirent les maîtres : à Bologne, Irnerius enseigne le droit romain et Gratien compile le Décret (vers 1140). La constitution Habita de Frédéric Barberousse protège les étudiants itinérants dès les années 1150. À la fin du XIIe siècle, les écoles de Paris, notamment celle de Notre-Dame, attirent élèves et maîtres de plusieurs régions.
+**II.** L'universitas est une corporation qui défend les privilèges de ses membres. Les étudiants s'organisent à Bologne et les maîtres dominent la corporation parisienne. À Paris, les statuts de Robert de Courçon (1215) et la bulle Parens scientiarum de Grégoire IX (1231), après la grève de 1229, consacrent son autonomie. Les facultés organisent les études, les nations regroupent les étudiants selon leur origine et des collèges comme la Sorbonne (1257) accueillent des boursiers. L'enseignement en latin associe lecture commentée (lectio) et débat réglé (disputatio) autour d'une question ; les examens conduisent aux grades de bachelier puis, selon les facultés, de maître ou de docteur.
+**III.** Frédéric II fonde à Naples en 1224 un centre d'études destiné à former des serviteurs du royaume. À Paris, l'enseignement des livres naturels d'Aristote, diffusés par les traductions du grec et de l'arabe, est interdit en 1210. Ces œuvres figurent pourtant au programme de la faculté des arts en 1255. En 1270, l'évêque Étienne Tempier condamne treize propositions philosophiques.
+**Conclusion** : nées des écoles urbaines au XIIe siècle, les universités structurent au XIIIe siècle la vie intellectuelle de l'Occident chrétien (J. Le Goff, Les intellectuels au Moyen Âge, 1957).
 
 **Leçon 2 — L'année 1958 au Moyen-Orient.**
 *Problématique* : pourquoi l'année 1958 marque-t-elle un tournant dans les équilibres du Moyen-Orient ?
 **Plan** : I. La révolution irakienne du 14 juillet 1958 et la fin de la monarchie hachémite ; II. La République arabe unie (1er février 1958) et la crise libanaise ; III. Conséquences régionales et guerre froide.
-**I.** Le 14 juillet 1958, les officiers libres irakiens (Abdel Karim Kassem) renversent la monarchie hachémite : le roi Fayçal II et le régent Abdelilah sont exécutés, la république proclamée, l'Irak quitte le pacte de Bagdad (1959) et se rapproche de l'URSS. C'est la fin de l'Irak britannique de 1921-1958.
-**II.** Dès le 1er février 1958, l'Égypte et la Syrie proclament la République arabe unie autour de Nasser, au grand dam des républicains irakiens ; la crise libanaise de l'été 1958 (insurrection contre le président Chamoun) provoque un débarquement américain à Beyrouth (15 juillet 1958) et une intervention britannique en Jordanie pour sauver la monarchie hachémite de Hussein.
-**III.** En Syrie, la RAU alimente complots et séparatismes ; le 28 septembre 1961, la Syrie se sépare de l'Égypte. La région bascule dans la guerre froide : présence soviétique en Irak et en Syrie, alliance des monarchies (Jordanie, Arabie saoudite) avec l'Occident.
-**Conclusion** : en 1958, la chute de la monarchie irakienne, la RAU et les interventions étrangères consacrent la crise des monarchies arabes et l'hégémonie nassérienne, avant la défaite de 1967 (M. H. Kerr, The Arab Cold War, 1965).
+**I.** Le 14 juillet 1958, les officiers libres irakiens (Abdel Karim Kassem) renversent la monarchie hachémite : le roi Fayçal II et l'ancien régent Abdelilah sont exécutés, la république proclamée, l'Irak quitte le pacte de Bagdad (1959) et se rapproche de l'URSS. L'Irak, indépendant depuis 1932, rompt ainsi avec l'orientation probritannique de la monarchie.
+**II.** Dès le 1er février 1958, l'Égypte et la Syrie proclament la République arabe unie autour de Nasser. Les monarchies irakienne et jordanienne répliquent par une Union arabe le 14 février. Elle s'effondre avec la révolution irakienne. Dans ce contexte, les États-Unis interviennent à Beyrouth le 15 juillet, à la demande du président Chamoun confronté à une insurrection, et les Britanniques en Jordanie le 17 juillet à la demande du roi Hussein.
+**III.** En Irak, Abdel Salam Aref souhaite rejoindre la RAU tandis que Kassem défend l'indépendance de la nouvelle république. Au Liban, l'élection de Fouad Chéhab à la présidence facilite le compromis et le départ des troupes américaines en octobre. Ces rivalités locales limitent la portée d'une lecture fondée sur la seule opposition entre Washington et Moscou.
+**Conclusion** : en 1958, la chute de la monarchie irakienne, la RAU et les interventions étrangères consacrent la crise des monarchies arabes et le prestige, mais aussi les limites, du projet nassérien (M. H. Kerr, The Arab Cold War, 1965).
 
 > [!METHODE]
 > Rappel de cours — pour un sujet « naissance et essor », le plan chronologique (XIIe : écoles ; XIIIe : corporation et rayonnement) est ici légitime ; penser aux traductions arabes et à la naissance de la scolastique.
@@ -659,28 +661,28 @@
 ### Q21 — « Les non-citoyens à Athènes entre 510 et 362 avant notre ère » / « Nationalisme et modernisation en Iran (1921-1979) »
 
 > [!INDICATION]
-> « Non-citoyens à Athènes » : distinguer métèques, esclaves, femmes et enfants de statut mixte ; chiffrer si possible (citoyens vs métèques vs esclaves vers 430).
+> « Non-citoyens à Athènes » : distinguer métèques, esclaves, Athéniennes de naissance et enfants de couples mixtes ; chiffrer si possible (citoyens vs métèques vs esclaves vers 430).
 
 > [!INDICATION]
-> Pour l'Iran (1921-1979), suivre Reza Chah (1921-1941), Mohammad Reza Chah (1941-1979), Mossadegh et le pétrole (1951-1953), la « Révolution blanche » (1963), jusqu'à la révolution de 1979.
+> Pour l'Iran (1921-1979), suivre l'ascension de Reza Khan puis son règne (1925-1941), Mohammad Reza Chah (1941-1979), Mossadegh et le pétrole (1951-1953), la « Révolution blanche » (1963), jusqu'à la révolution de 1979.
 
 #### Solution
 
 **Leçon 1 — Les non-citoyens à Athènes entre 510 et 362 avant notre ère.**
 *Problématique* : qui sont les non-citoyens d'Athènes (métèques, esclaves, femmes) entre 510 et 362 av. J.-C., et quelle place leur fait la cité ?
-**Plan** : I. Les métèques (statut, métiers, service militaire) ; II. Les esclaves (travail, police, affranchissement) ; III. Femmes et enfants de statut mixte : la citoyenneté restreinte (451/450).
-**I.** Les métèques (étrangers domiciliés) paient le métoikion et sont astreints au service militaire et aux liturgies ; ils ne peuvent posséder de terre mais exercent le commerce et l'artisanat, protégés par un citoyen (prostates). Leur nombre est estimé à quelques dizaines de milliers, contre 30 000 à 40 000 citoyens vers 430.
-**II.** Les esclaves (douloi), publics (archers scythes de la police) ou privés (mines du Laurion, ateliers, service domestique), sont des « instruments vivants » (Aristote, Politique, I) ; l'affranchissement (apolyèsis) existe mais ne donne pas la citoyenneté.
-**III.** La loi de Périclès (451/450) réserve la citoyenneté aux fils de citoyen athénien et de citoyenne athénienne ; les femmes, exclues de la vie politique, exercent leur rôle dans la maison (oikos) et les cultes (panégyries, Thesmophories).
-**Conclusion** : la cité athénienne de 510 à 362 repose sur une minorité de citoyens ; métèques et esclaves en sont les bras économique et domestique, dans un régime de plus en plus fermé (M. H. Hansen, 1991 ; Aristote, Constitution d'Athènes, 42).
+**Plan** : I. Les métèques (statut, métiers, service militaire) ; II. Les esclaves (travail, police, affranchissement) ; III. Femmes de statut civique et enfants de couples mixtes : la citoyenneté restreinte (451/450).
+**I.** Les étrangers résidant à Athènes sous le statut de métèque paient en principe le métoikion et ont un garant citoyen (prostatès). Les hommes peuvent être mobilisés et les plus riches assument certaines liturgies. L'accès à la propriété foncière suppose un privilège. La famille de Lysias, propriétaire d'un atelier, illustre la réussite possible et la vulnérabilité des métèques face aux Trente (Contre Ératosthène).
+**II.** Les esclaves (douloi), publics (archers scythes de la police) ou privés (mines du Laurion, ateliers, service domestique), sont des « instruments vivants » (Aristote, Politique, I, analyse postérieure à 362) ; l'affranchissement existe mais ne donne pas la citoyenneté.
+**III.** La loi de Périclès (451/450) exige en principe deux parents athéniens pour transmettre le statut civique. Elle exclut donc les enfants de couples mixtes. Les Athéniennes de naissance appartiennent à la communauté civique et participent aux cultes (Thesmophories), sans siéger à l'Assemblée ni dans les tribunaux.
+**Conclusion** : domicile, liberté et appartenance à la communauté ne donnent pas les mêmes droits. La participation aux décisions politiques reste réservée aux hommes citoyens adultes.
 
 **Leçon 2 — Nationalisme et modernisation en Iran (1921-1979).**
 *Problématique* : comment le nationalisme iranien accompagne-t-il la modernisation de l'Iran de Reza Chah à la révolution islamique ?
 **Plan** : I. Reza Chah Pahlavi et la fondation de l'État moderne (1921-1941) ; II. Mohammad Reza Chah : nationalisme pétrolier et « Révolution blanche » (1941-1979) ; III. La révolution de 1979.
-**I.** Le coup d'État du 21 février 1921 porte au pouvoir Reza Khan, proclamé chah en 1925 (fin des Qajars) : armée moderne, administration centralisée, école, université de Téhéran (1934), laïcisation (interdiction du voile en 1936), chemin de fer transiranien. Occupé en août 1941 par les Alliés, il abdique le 16 septembre 1941 au profit de son fils Mohammad Reza.
-**II.** Le jeune chah affronte la crise de l'Azerbaïdjan (1945-1946) et le nationalisme pétrolier de Mossadegh (nationalisation d'avril 1951, boycott d'Abadan, chute lors du coup d'État du 19 août 1953, « Ajax »). Il modernise le pays : « Révolution blanche » (référendum du 26 janvier 1963 : réforme agraire, alphabétisation, droit de vote des femmes), industrialisation, et affirmation nationale (fête des 2 500 ans de l'Empire perse, 1971).
-**III.** La révolution de 1979 (retour de Khomeyni le 1er février) liquide la monarchie et instaure la République islamique, qui articule islam politique et anti-impérialisme.
-**Conclusion** : de 1921 à 1979, le nationalisme iranien (étatique, puis religieux) structure les modernisations autoritaires du pays et finalement leur renversement (N. Keddie, 1981 ; E. Abrahamian, 1982).
+**I.** Le coup d'État du 21 février 1921 ouvre l'ascension de Reza Khan, ministre de la Guerre puis Premier ministre en 1923. Proclamé chah en 1925 après la déposition des Qajars, il centralise l'administration et développe l'armée, l'école et le chemin de fer transiranien. L'université de Téhéran est fondée en 1934 et le port du voile interdit en 1936. Après l'invasion anglo-soviétique de l'Iran en août 1941, Reza Chah abdique le 16 septembre 1941 au profit de son fils Mohammad Reza.
+**II.** Le jeune chah affronte la crise de l'Azerbaïdjan (1945-1946) et le nationalisme pétrolier de Mossadegh (principe de la nationalisation voté en mars 1951, mise en œuvre à partir d'avril, boycott d'Abadan, chute lors du coup d'État du 19 août 1953, « Ajax »). Il modernise le pays : « Révolution blanche » (référendum du 26 janvier 1963 : réforme agraire, alphabétisation, droit de vote des femmes), industrialisation, et affirmation nationale (fête des 2 500 ans de l'Empire perse, 1971).
+**III.** La concentration du pouvoir, les inégalités de l'industrialisation et les liens du chah avec Washington rapprochent des opposants religieux, nationalistes et de gauche. La révolution de 1979 (retour de Khomeyni le 1er février) liquide la monarchie et instaure la République islamique, qui articule islam politique et anti-impérialisme.
+**Conclusion** : de 1921 à 1979, les Pahlavi mobilisent la nation pour imposer la modernisation par le haut. Leurs opposants s'en réclament aussi pour défendre la maîtrise du pétrole puis contester la dépendance envers les États-Unis (N. Keddie, 1981 ; E. Abrahamian, 1982).
 
 > [!METHODE]
 > Rappel de cours — pour un sujet de société (« les non-citoyens », « les femmes », « les esclaves »), définir chaque catégorie juridique (citoyen, métoikos, doulos) avant de décrire les conditions de vie ; chiffrer avec prudence en indiquant que ce sont des estimations.
@@ -697,19 +699,19 @@
 
 **Leçon 1 — Les pratiques politiques à Athènes entre 510 et 362 avant notre ère.**
 *Problématique* : quelles pratiques politiques caractérisent la vie civique athénienne entre 510 et 362 av. J.-C. ?
-**Plan** : I. Le peuple souverain : Assemblée, vote des lois et ostracisme ; II. Délibération et contrôle : Conseil des 500, magistrats, euthyna ; III. Justice populaire et conflictualité politique (sycophantie, démagogie).
-**I.** L'ecclesia se réunit sur la Pnyx (quorum de 6 000 à partir de 457) : elle vote les lois, déclare la guerre (431), élit les stratèges, décide l'ostracisme (de 487 à 417). Les décrets (psephismata) sont proposés au nom du peuple ou du Conseil (probouleusis au IVe siècle).
-**II.** Le Conseil des 500 prépare les décisions (prytanie, épistate), les magistrats exécutent et rendent des comptes (euthyna) ; la dokimasia contrôle les candidats. Les dix trésoriers gèrent les finances (trésor public distinct du trésor de la Ligue après 454).
-**III.** Les tribunaux populaires (dikastéria, 201 à 2 501 jurés) jugent les magistrats et les particuliers ; la graphè paranomōn et la graphè hybréōs permettent de poursuivre propositions illégales et outrages ; les sycophantes (dénonciateurs professionnels) alimentent une conflictualité que les démagogues (Cléon, Cléophon) exploitent au Ve siècle.
-**Conclusion** : les pratiques politiques athéniennes (510-362) mêlent souveraineté populaire directe, rotation des charges et contrôle des magistrats, dans une cité en proie aux luttes de factions (R. Rhodes, 1993).
+**Plan** : I. Le peuple souverain : Assemblée, délibération et ostracisme ; II. Délibération et contrôle : Conseil des 500, magistrats, euthyna ; III. Justice populaire et conflictualité politique (contestation des décrets et sycophantie).
+**I.** À la Pnyx, les citoyens débattent et votent généralement à main levée, par exemple sur l'expédition de Sicile en 415. Le seuil de 6 000 ne vaut que pour certaines procédures. Pour l'ostracisme, après un premier vote sur son opportunité, les citoyens écrivent un nom sur un tesson. La première application date de 488/487, la dernière des années 410.
+**II.** Le Conseil des 500, renouvelé par tirage au sort, prépare les décisions. Les cinquante conseillers de chaque tribu assurent la permanence à tour de rôle (prytanie), les magistrats exécutent et rendent des comptes (euthyna) ; la dokimasia contrôle les candidats. Les trésoriers d'Athéna rendent compte des biens de la déesse, tandis que les hellénotames reçoivent le tribut des alliés au Ve siècle.
+**III.** Devant les tribunaux populaires, la graphè paranomôn permet à un citoyen de contester la légalité d'une proposition et d'en poursuivre l'auteur. Accuser son adversaire de sycophantie revient à lui reprocher un usage intéressé de ces poursuites. La justice est ainsi un prolongement des affrontements de l'Assemblée.
+**Conclusion** : les pratiques politiques athéniennes (510-362) mêlent souveraineté populaire directe, rotation des charges et contrôle des magistrats, dans une cité en proie aux luttes de factions (P. J. Rhodes, A Commentary on the Aristotelian Athenaion Politeia).
 
 **Leçon 2 — L'Égypte de Sadate (1970-1981).**
 *Problématique* : comment Anouar el-Sadate rompt-il avec l'héritage nassérien entre 1970 et 1981 ?
 **Plan** : I. La succession et la « correction » du régime (1970-1973) ; II. La guerre d'Octobre 1973 et l'« infitah » (ouverture économique) ; III. La paix avec Israël et l'assassinat (1978-1981).
-**I.** Successeur de Nasser (mort le 28 septembre 1970), Sadate élimine les rivaux du régime (arrestations de mai 1971) et expulse les conseillers soviétiques (juillet 1972), rompant l'alliance avec l'URSS pour se rapprocher des États-Unis.
-**II.** Le 6 octobre 1973, l'Égypte et la Syrie attaquent Israël (guerre du Kippour) et franchissent le canal de Suez ; la contre-offensive israélienne encercle la IIIe armée, mais la guerre consacre Sadate. Il lance l'« infitah » (ouverture économique, loi de 1974) qui rompt avec le socialisme d'État nassérien et enrichit une bourgeoisie d'affaires.
-**III.** Les accords de Camp David (17 septembre 1978) et le traité de paix israélo-égyptien (Washington, 26 mars 1979) restituent le Sinaï à l'Égypte mais isolent celle-ci du monde arabe (exclusion de la Ligue arabe, 1979). Sadate est assassiné le 6 octobre 1981 au Caire par un commando islamiste (organisation du Jihad, Khaled Islambouli) ; Hosni Moubarak lui succède.
-**Conclusion** : Sadate incarne le tournant de l'Égypte vers l'alliance américaine et la paix avec Israël, au prix de l'isolement régional et de sa mort (D. Hopwood, 1985 ; A. Marsot, 1984).
+**I.** Successeur de Nasser (mort le 28 septembre 1970), Sadate élimine les rivaux du régime (arrestations de mai 1971) et renvoie une grande partie des conseillers soviétiques en juillet 1972. Le rapprochement avec Washington s'accélère après 1973. L'Égypte dénonce le traité d'amitié avec l'URSS en 1976.
+**II.** Le 6 octobre 1973, l'Égypte et la Syrie attaquent Israël (guerre du Kippour) sur deux fronts. Les Égyptiens franchissent le canal de Suez et les Syriens attaquent sur le Golan. La contre-offensive israélienne encercle la IIIe armée, mais la guerre consacre Sadate. Il lance l'« infitah » (ouverture économique, loi de 1974) qui rompt avec le socialisme d'État nassérien et enrichit une bourgeoisie d'affaires. Les émeutes du pain de janvier 1977 révèlent la fragilité sociale de cette ouverture.
+**III.** Les accords de Camp David (17 septembre 1978) et le traité de paix israélo-égyptien (Washington, 26 mars 1979) prévoient le retrait israélien du Sinaï, réalisé pour l'essentiel en 1982, mais isolent l'Égypte (suspension de la Ligue arabe en 1979). Sadate est assassiné le 6 octobre 1981 au Caire par un commando islamiste (organisation du Jihad, Khaled Islambouli) ; Hosni Moubarak lui succède.
+**Conclusion** : Sadate incarne le tournant de l'Égypte vers l'alliance américaine et la paix avec Israël, au prix de l'isolement régional et de sa mort (D. Hopwood, Egypt: Politics and Society).
 
 > [!METHODE]
 > Rappel de cours — « pratiques » vs « institutions » : les institutions sont les cadres (Assemblée, Conseil), les pratiques sont les actes (voter, tirer au sort, accuser, rendre des comptes). Le sujet Q22 demande les secondes.
@@ -726,27 +728,27 @@
 
 **Leçon 1 — Les institutions politiques athéniennes entre 510 et 362 avant notre ère.**
 *Problématique* : quelles institutions organisent la cité athénienne entre 510 et 362 av. J.-C. ?
-**Plan** : I. Les institutions démocratiques de 508/507 à 411 ; II. La crise de l'empire et la restauration de 403 ; III. Le IVe siècle : réformes et affaiblissement de la cité.
-**I.** Clisthène (508/507) crée dix tribus, le Conseil des 500 et les magistrats élus ou tirés au sort ; l'Assemblée souveraine siège à la Pnyx ; l'Aréopage perd ses pouvoirs politiques en 462/461 (réforme d'Ephialte, assassinée en 461). Les lois de 451/450 ferment la citoyenneté.
-**II.** Après la défaite de 404 (Egospotamos 405), la démocratie est renversée (Trente Tyrans, 404-403) puis restaurée en 403 (amnistie de Thrasybule) ; Socrate est condamné en 399.
-**III.** Au IVe siècle, la cité réorganise ses institutions (Second Empire athénien, 377-357 ; le fonds des spectacles, le theorikon, et les liturgies se maintiennent) ; les magistrats restent nombreux (jusqu'à 700/an), élus ou tirés au sort, et le Conseil prépare toujours les lois, mais la cité s'appauvrit et se divise (guerre des Alliés, 357-355 ; Chéronée, 338).
+**Plan** : I. Les institutions démocratiques de 508/507 à 411 ; II. La crise de l'empire et la restauration de 403 ; III. Le IVe siècle : lois, décrets et contrôles.
+**I.** Clisthène (508/507) réorganise le corps civique en dix tribus et crée le Conseil des 500 ; l'Assemblée souveraine siège à la Pnyx ; l'Aréopage perd ses pouvoirs politiques en 462/461 (réforme d'Éphialte, assassiné en 461). La loi de 451/450 restreint la transmission de la citoyenneté.
+**II.** En 411, les Quatre-Cents renversent la démocratie. Le gouvernement des Cinq-Mille leur succède avant le rétablissement démocratique. Après la défaite de 404, les Trente imposent une oligarchie. La résistance menée par Thrasybule puis la réconciliation et l'amnistie de 403 permettent de restaurer les institutions démocratiques.
+**III.** Au IVe siècle, l'Assemblée vote des décrets après préparation par le Conseil. Les nomothètes, choisis parmi les citoyens assermentés pour juger, votent les lois. Les tribunaux populaires peuvent annuler les décrets illégaux. Le tirage au sort assure la rotation de nombreuses charges et l'élection demeure la règle pour les stratèges.
 **Conclusion** : les institutions athéniennes (Assemblée, Conseil, magistrats, tribunaux) assurent entre 510 et 362 une souveraineté populaire durable, malgré les crises oligarchiques et l'effondrement de l'empire (Aristote, Constitution d'Athènes).
 
 **Leçon 2 — Rouhollah Khomeyni (1902-1989).**
 *Problématique* : comment Khomeyni conçoit-il et exerce-t-il le pouvoir de 1979 à sa mort en 1989 ?
 **Plan** : I. La formation et l'opposition au chah (1902-1978) ; II. La révolution islamique et la fondation de la République islamique (1979) ; III. La guerre Iran-Irak et la succession (1980-1989).
-**I.** Né en 1902 à Khomeyn (province de Markazi), Khomeyni étudie à Qom puis enseigne à Nadjaf (Irak) de 1965 à 1978 ; il publie en 1970 ses cours de Nadjaf sous le titre Velayat-e faqih (Gouvernement islamique), où il fonde la souveraineté du juriste (faqih). Opposant au chah, il est arrêté en juin 1963 après son discours contre les capitulations, exilé en 1964 (Turquie, puis Irak), expulsé d'Irak le 6 octobre 1978, et s'installe à Neauphle-le-Château.
-**II.** De retour à Téhéran le 1er février 1979, il proclame la République islamique (1er avril 1979) dont la Constitution (décembre 1979) institue le Guide suprême (velayat-e faqih) à sa tête. Le 4 novembre 1979 débute la crise des otages américains (444 jours).
-**III.** Face à l'invasion irakienne du 22 septembre 1980, il mène la « guerre sainte » défensive (guerre Iran-Irak jusqu'au cessez-le-feu de 1988). Il meurt le 3 juin 1989 ; l'Assemblée des experts élit Ali Khamenei comme Guide (4 juin 1989), après révision constitutionnelle supprimant l'obligation d'être marja' (référence religieuse suprême).
-**Conclusion** : Khomeyni fonde un régime théocratique fondé sur la souveraineté du juriste, qui survit à la guerre avec l'Irak et à sa mort (E. Abrahamian, Khomeini: A Life, 1993).
+**I.** Né en 1902 à Khomeyn (province de Markazi), Khomeyni étudie à Qom puis enseigne à Nadjaf (Irak) de 1965 à 1978 ; il publie en 1970 ses cours de Nadjaf sous le titre Velayat-e faqih (Gouvernement islamique), où il fonde la souveraineté du juriste (faqih). Arrêté en juin 1963 pour son opposition au chah, il dénonce en octobre 1964 les immunités accordées au personnel américain. Exilé en novembre en Turquie, puis établi en Irak, il rejoint la France en octobre 1978 et s'installe à Neauphle-le-Château.
+**II.** De retour à Téhéran le 1er février 1979, il proclame la République islamique (1er avril 1979) dont la Constitution (décembre 1979) institue le Guide suprême (velayat-e faqih) à sa tête. Le Guide domine les institutions élues. Khomeyni soutient l'occupation de l'ambassade américaine par des étudiants. Le 4 novembre 1979 débute la crise des otages américains (444 jours).
+**III.** Face à l'invasion irakienne du 22 septembre 1980, il mobilise la population au nom de la défense de la révolution. Après avoir repoussé les Irakiens en 1982, il poursuit la guerre en Irak avant d'accepter le cessez-le-feu de 1988. Il meurt le 3 juin 1989 ; l'Assemblée des experts élit Ali Khamenei comme Guide (4 juin 1989), avant la ratification en juillet de la révision constitutionnelle supprimant l'obligation d'être marja' (référence religieuse suprême).
+**Conclusion** : Khomeyni instaure un régime théocratique fondé sur la souveraineté du juriste, qui survit à la guerre avec l'Irak et à sa mort (E. Abrahamian, Khomeinism: Essays on the Islamic Republic, 1993).
 
 > [!PIEGE]
-> Ne pas confondre Khomeyni (Guide suprême de la République islamique d'Iran) et les dirigeants sunnites (Saddam, ben Laden) : le chiisme duodécimain et le velayat-e faqih sont le cœur de sa pensée.
+> Distinguer l'autorité religieuse de l'ayatollah et les pouvoirs que la Constitution confère au Guide. La doctrine du velayat-e faqih est discutée au sein même du chiisme duodécimain.
 
 ### Q24 — « Les institutions politiques de Sparte entre 510 et 362 avant notre ère » / « La place de l'évêque dans les sociétés du royaume de France, du Saint Empire romain et d'Italie entre 1180 et 1270 »
 
 > [!INDICATION]
-> Pour Sparte : les deux rois, la gerousia (28 gérontes), les cinq éphores, l'apella ; ne pas oublier la base sociale (hilotes, périèques) et la paix de la cité (homoiotès).
+> Pour Sparte : les deux rois, la gerousia (28 gérontes), les cinq éphores, l'apella ; ne pas oublier la base sociale (hilotes, périèques) et les conditions d'accès au statut de citoyen.
 
 > [!INDICATION]
 > Pour l'évêque (1180-1270) : croiser les trois espaces — pairs du royaume en France, princes-évêques dans l'Empire, seigneurs citadins en Italie — et les fonctions (culte, justice, école, assistance).
@@ -755,22 +757,22 @@
 
 **Leçon 1 — Les institutions politiques de Sparte entre 510 et 362 avant notre ère.**
 *Problématique* : quelles institutions caractérisent la constitution de Sparte entre 510 et 362 av. J.-C., et pourquoi la cité passe-t-elle pour un régime mixte ?
-**Plan** : I. Les deux rois, la gerousia et les éphores ; II. L'Assemblée (apella) et le citoyen (homoios) : agogè et hilotes ; III. Forces et faiblesses du système jusqu'à Leuctres (371).
-**I.** Sparte est gouvernée par deux rois (dynasties des Agiades et des Eurypontides, l'un part en campagne), un conseil de 28 gérontes (gerousia, élus à vie au-delà de 60 ans, avec les deux rois) et cinq éphores élus annuellement, qui contrôlent les rois et mènent la politique extérieure.
-**II.** L'assemblée des citoyens (apella, hommes de plus de 30 ans) vote les lois par acclamation. L'agogè forme les jeunes citoyens (homoioi, « semblables ») ; la cité repose sur les hilotes (Messéniens soumis), surveillés par la krypteia.
-**III.** Xénophon (Constitution des Lacédémoniens) et Aristote (Politique, II) décrivent et critiquent ce régime « mixte » (monarchie, aristocratie, démocratie). Jusqu'à Leuctres (371), où Épaminondas écrase l'armée spartiate, Sparte domine la Grèce (hégémonie après 404) ; Mantinée (362) achève son déclin.
-**Conclusion** : les institutions de Sparte (510-362) mêlent royauté héréditaire, aristocratie sénile et contrôle éphoral, fondées sur la domination des hilotes, avant la défaite de Leuctres (P. Cartledge, The Spartans).
+**Plan** : I. Les deux rois, la gerousia et les éphores ; II. L'Assemblée (apella) et le citoyen (homoios) ; III. Forces et fragilités du régime jusqu'en 362.
+**I.** Sparte est gouvernée par deux rois (dynasties des Agiades et des Eurypontides, l'un part en campagne), une gérousie de trente membres (les deux rois et vingt-huit gérontes élus à vie à partir de soixante ans) et cinq éphores élus annuellement, qui contrôlent les rois et mènent la politique extérieure.
+**II.** L'assemblée des citoyens se prononce par acclamation sur les propositions qui lui sont soumises. L'éducation collective et la contribution aux repas communs conditionnent l'appartenance aux « Semblables » (homoioi). Périèques libres et hilotes dépendants de Laconie et de Messénie restent à l'écart des décisions.
+**III.** Xénophon (Constitution des Lacédémoniens) valorise la discipline civique. Aristote (Politique, II) critique notamment les pouvoirs des éphores et l'inégale répartition des terres qui fragilise le corps civique. La défaite de Leuctres (371) et la perte de la Messénie ébranlent les bases économiques de la puissance spartiate. En 362, Sparte combat à Mantinée pour tenter de retrouver son rang, tout en conservant ses institutions.
+**Conclusion** : les institutions de Sparte (510-362) mêlent royauté héréditaire, conseil aristocratique et participation des citoyens à l'assemblée et à l'éphorat. Ce régime mixte repose sur un corps civique restreint (P. Cartledge, The Spartans).
 
 **Leçon 2 — La place de l'évêque dans les sociétés de France, d'Empire et d'Italie (1180-1270).**
 *Problématique* : quelle place occupe l'évêque dans les sociétés chrétiennes d'Occident entre 1180 et 1270 ?
-**Plan** : I. La réforme grégorienne et la libertas Ecclesiae (Latran IV, 1215) ; II. L'évêque, prince temporel et spirituel (France, Empire, Italie) ; III. Évêques et sociétés : écoles, hôpitaux, croisade, inquisition naissante.
-**I.** Après la querelle des Investitures (concordat de Worms, 1122), la réforme grégorienne affirme la libertas Ecclesiae ; le concile de Latran IV (1215) réglemente la vie de l'Église (canons 67-70 sur les Juifs, dime pour la croisade, approbation des ordres mendiants, canon 13).
-**II.** En France, six évêques sont pairs du royaume (Reims, Laon, Langres, Beauvais, Châlons, Noyon) et le sacre du roi a lieu à Reims ; dans le Saint Empire, les archevêques de Mayence, Cologne et Trèves sont princes-électeurs et les évêques princes territoriaux (principautés ecclésiastiques) ; en Italie, les évêques sont des seigneurs des communes (Milan, Ravenne) que les villes combattent.
-**III.** L'évêque administre son diocèse (officialité, synodes), fonde des écoles cathédrales (Paris, Chartres) qui préparent l'université, prêche la croisade (1209, albigeoise), et l'Inquisition naît (bulle Excommunicamus de Grégoire IX, 1233, confiée aux dominicains).
-**Conclusion** : entre 1180 et 1270, l'évêque est à la fois pasteur, juge, seigneur et agent de la papauté, au cœur de la « chrétienté » en construction (R. W. Southern, Scholastic Humanism, 1972).
+**Plan** : I. La réforme grégorienne et la libertas Ecclesiae (Latran IV, 1215) ; II. L'évêque, prince temporel et spirituel (France, Empire, Italie) ; III. Gouvernement du diocèse, assistance et lutte contre l'hérésie.
+**I.** L'héritage de la réforme grégorienne se lit dans l'élection de l'évêque par le chapitre cathédral, souvent disputée entre chanoines, prince et pape. Latran IV (1215) lui demande notamment d'organiser la prédication (canon 10) et de tenir des synodes diocésains (canon 6).
+**II.** En France, six évêques sont pairs du royaume (Reims, Laon, Langres, Beauvais, Châlons, Noyon) et le sacre du roi a lieu à Reims ; dans le Saint Empire, les archevêques de Mayence, Cologne et Trèves figurent parmi les principaux acteurs de l'élection royale. En Italie, l'essor communal oblige les évêques à négocier leur autorité temporelle. À Milan, les rivalités entre les Torriani et les Visconti entravent l'entrée du nouvel archevêque Otton Visconti, nommé en 1262.
+**III.** Par ses visites et son tribunal, l'officialité, l'évêque contrôle le clergé et juge notamment des causes matrimoniales. Il veille à l'enseignement et à l'assistance. Chargé de rechercher les hérésies depuis Ad abolendam (1184), il partage cette mission avec les inquisiteurs délégués par Grégoire IX à partir des années 1230.
+**Conclusion** : entre 1180 et 1270, l'évêque est pasteur et juge. Selon le diocèse, il peut aussi agir en seigneur ou en délégué du pape.
 
 > [!METHODE]
-> Rappel de cours — Sparte est un régime « mixte » selon la typologie grecque (monarchie + aristocratie + démocratie) ; mais Aristote critique le pouvoir des éphores tirés au sort. Toujours distinguer institutions politiques et institutions sociales (agogè, hilotie).
+> Rappel de cours — Sparte est un régime « mixte » selon la typologie grecque (monarchie + aristocratie + démocratie) ; mais Aristote critique le pouvoir des éphores élus pour un an. Toujours distinguer institutions politiques et institutions sociales (agogè, hilotie).
 
 ### Q25 — « Les pratiques religieuses des Grecs entre 510 et 362 avant notre ère » / « Être paysan dans le royaume de France entre 1180 et 1270 »
 
@@ -785,18 +787,18 @@
 **Leçon 1 — Les pratiques religieuses des Grecs entre 510 et 362 avant notre ère.**
 *Problématique* : quelles pratiques religieuses structurent la vie des Grecs entre 510 et 362 av. J.-C. ?
 **Plan** : I. Le culte civique et les grandes panégyries (Olympie, Delphes, Eleusis, Athènes) ; II. Sacrifice, oracle et divination ; III. Cultes personnels, héros et religions à mystères.
-**I.** Chaque cité honore ses dieux poliades (Athéna Polias à Athènes : Panathénées, grandes Panathénées tous les quatre ans) ; les sanctuaires panhelléniques (Olympie — Jeux depuis 776, Delphes — oracle de la Pythie, Délos — Apollon, purifiée en 426, Épidaure pour Asclépios) rassemblent les Grecs.
-**II.** Le sacrifice sanglant (hécatombes aux Panathénées) structure le culte : partage des viandes sacrées entre la cité et les participants ; oracles (Delphes, Dodone), auspices et hépatoscopie guident les décisions publiques.
-**III.** Les cultes à mystères (Éleusis : Déméter et Coré, hiérophante, télestérion) promettent une vie après la mort ; les cultes de héros (Thésée à Athènes) et les religions nouvelles (Asclépios, Isis, Sarapis en Égypte ptolémaïque, Bendis en Thrace) coexistent avec la religion civique. J.-P. Vernant et E. R. Dodds (Les Grecs et l'irrationnel, 1951) en ont analysé les formes.
-**Conclusion** : entre 510 et 362, la religion grecque mêle culte civique, sacrifice et quête individuelle du salut, dans un polythéisme ouvert aux innovations.
+**I.** Chaque cité honore ses dieux poliades (Athéna Polias à Athènes : Panathénées, grandes Panathénées tous les quatre ans) ; les sanctuaires panhelléniques (Olympie — première victoire datée par la tradition de 776, Delphes — oracle de la Pythie, Délos — sanctuaire d'Apollon purifié en 426/425, Épidaure pour Asclépios) rassemblent les Grecs.
+**II.** Le sacrifice sanglant (hécatombes aux Panathénées) structure le culte : offrande aux dieux et partage de viande entre les participants ; oracles (Delphes, Dodone), observation des oiseaux et hépatoscopie guident les décisions publiques.
+**III.** Les cultes à mystères (Éleusis : Déméter et Coré, hiérophante, télestérion) offrent aux initiés l'espoir d'un sort meilleur après la mort. Le culte du héros Thésée à Athènes coexiste avec des cultes nouvellement accueillis, comme celui d'Asclépios introduit en 420/419 et celui de la déesse thrace Bendis au Pirée (Platon, République, I).
+**Conclusion** : entre 510 et 362, la religion grecque mêle culte civique, sacrifice et démarches individuelles d'initiation ou de guérison, dans un polythéisme ouvert aux innovations.
 
 **Leçon 2 — Être paysan dans le royaume de France entre 1180 et 1270.**
 *Problématique* : quelles conditions de vie et de travail connaissent les paysans du royaume de France entre 1180 et 1270 ?
-**Plan** : I. La seigneurie et ses banalités (cens, corvées, mainmorte) ; II. Le travail agricole et les défrichements (XIIe-XIIIe siècle) ; III. Communautés villageoises et premières émancipations.
-**I.** Le paysan dépend du seigneur : il paie le cens (en argent ou en nature), les banalités (four, moulin, pressoir), des corvées ; le serf subit la mainmorte (le seigneur hérite d'un bien) et ne peut quitter la terre ni se marier librement sans autorisation.
-**II.** La croissance démographique du XIIe-XIIIe siècle (la population du royaume passe d'environ 12 à 18-20 millions) pousse aux grands défrichements (cisterciens, ordres militaires), à la rotation triennale dans le Nord, à la charrue à versoir et au collier d'épaule pour le cheval.
-**III.** Les communautés villageoises (assemblées de habitants, coutumes rurales) négocient parfois des chartes de franchise qui fixent les redevances et affranchissent (Lorris, 1155, modèle) ; Louis IX, par les ordonnances de 1254-1256 et les Enquêtes, limite les abus seigneuriaux dans le domaine royal.
-**Conclusion** : entre 1180 et 1270, le paysan français travaille une terre de plus en plus défrichée et monétarisée, dans le cadre seigneurial que le roi commence à réglementer (G. Duby, 1962 ; R. Fossier, 1982).
+**Plan** : I. Les dépendances seigneuriales et la diversité des statuts ; II. Le travail agricole et les défrichements (XIIe-XIIIe siècle) ; III. Communautés villageoises et premières émancipations.
+**I.** Le tenancier verse, selon la coutume, un cens ou une part de la récolte et peut devoir des journées de corvée. Les banalités concernent l'usage obligatoire et payant d'équipements seigneuriaux comme le moulin ou le four. Certaines familles serviles subissent en outre la mainmorte, qui limite la transmission des biens, ou le formariage, qui restreint les unions hors de la seigneurie.
+**II.** La croissance démographique des XIIe et XIIIe siècles favorise les grands défrichements (cisterciens, ordres militaires), tandis que l'assolement triennal et la charrue à versoir se diffusent dans certaines plaines du Nord. Les laboureurs équipés d'un attelage disposent d'un avantage sur les petits tenanciers qui doivent louer leurs bras.
+**III.** Les assemblées d'habitants défendent les usages collectifs des bois et pâturages. Les chartes de franchise, comme celles inspirées des coutumes de Lorris, peuvent fixer les prélèvements sans affranchir tous les habitants. Au milieu du XIIIe siècle, les serfs d'Orly affrontent le chapitre de Notre-Dame de Paris à propos de ses exigences fiscales.
+**Conclusion** : entre 1180 et 1270, le paysan français travaille une terre de plus en plus défrichée et monétarisée, sous des contraintes qui varient selon la coutume locale et le statut personnel (G. Duby, 1962 ; R. Fossier, 1982).
 
 > [!METHODE]
 > Rappel de cours — pour un sujet « être paysan / être X » au Moyen Âge, le plan « conditions juridiques, travail et techniques, vie communautaire et émancipations » convient bien ; citer les redevances par leur nom (cens, banalités, corvées, mainmorte).
@@ -804,7 +806,7 @@
 ### Q26 — « Les élites urbaines en Italie entre 1180 et 1270 » / « Islam politique et État au Moyen-Orient (années 1960-2011) »
 
 > [!INDICATION]
-> « Élites urbaines en Italie » : du consulat au podestat, des milites au popolo, puis les factions guelfes/gibelins après 1250 — avec des exemples de villes (Florence, Milan, Sienne, Venise).
+> « Élites urbaines en Italie » : du consulat au podestat, des milites au popolo, et les rivalités entre guelfes et gibelins — avec des exemples de villes (Florence, Milan, Sienne, Venise).
 
 > [!INDICATION]
 > « Islam politique et État » : des Frères musulmans (1928) et Qutb à la révolution iranienne (1979), Al-Qaïda (1988), 2001 et le Printemps arabe (2011) — en distinguant idéologie, prise de pouvoir et violence.
@@ -813,19 +815,19 @@
 
 **Leçon 1 — Les élites urbaines en Italie entre 1180 et 1270.**
 *Problématique* : quelles élites gouvernent les villes d'Italie entre 1180 et 1270, et comment se renouvellent-elles ?
-**Plan** : I. Du consulat au podestat : les institutions communales ; II. Milites et popolo : la conquête du pouvoir par les cavaliers puis les « gens de pied » ; III. Guelfes et Gibelins : la politisation des élites (1250-1270).
+**Plan** : I. Du consulat au podestat : les institutions communales ; II. Milites et popolo, des élites concurrentes ; III. Guelfes et Gibelins : la politisation des élites (1250-1270).
 **I.** Les communes naissent au XIIe siècle (consuls, puis podestat étranger élu pour un an à partir des années 1180-1190) avec conseils (crédence) et assemblées ; le Grand Conseil vénitien date de 1172.
-**II.** Les milites (chevaliers urbains, milices à cheval : della Torre à Milan) dominent d'abord, puis le popolo (marchands, artisans, corporations — les Arte à Florence) revendique le pouvoir : capitaine du peuple et podestat au XIIIe siècle (Florence, « Primo popolo », 1250, après la mort de Frédéric II).
-**III.** Après 1250, les villes se déchirent entre Guelfes (partisans du pape) et Gibelins (partisans de l'empereur) : victoire guelfe à Florence (1250), victoire gibeline à la bataille de Montaperti (4 septembre 1260, Sienne), puis retour des Guelfes (1266-1267) ; Charles d'Anjou, appelé par le pape, vainc Manfred à Bénévent (26 février 1266).
-**Conclusion** : entre 1180 et 1270, les élites urbaines italiennes passent du consulat au podestat, des milites au popolo, avant de se diviser entre factions papale et impériale (C. W. Previté-Orton, 1896 ; R. Davidsohn ; Chris Wickham, 2005).
+**II.** Les milites, capables de servir à cheval, dominent d'abord les charges communales. Le popolo s'organise en associations de métiers et de quartiers. À Florence, marchands et maîtres artisans des arti y jouent un rôle central. En octobre 1250, avant la mort de Frédéric II, le Primo Popolo institue un capitaine du peuple aux côtés du podestat.
+**III.** Dès la première moitié du XIIIe siècle, plusieurs villes se déchirent entre Guelfes (partisans du pape) et Gibelins (partisans de l'empereur) : victoire gibeline à la bataille de Montaperti (4 septembre 1260, Sienne), puis retour des Guelfes (1266-1267) ; Charles d'Anjou, appelé par le pape, vainc Manfred à Bénévent (26 février 1266).
+**Conclusion** : entre 1180 et 1270, l'accès au gouvernement s'élargit sans effacer les anciennes élites. Les fidélités familiales et les rivalités urbaines recoupent les appartenances guelfes et gibelines.
 
 **Leçon 2 — Islam politique et État au Moyen-Orient (années 1960-2011).**
 *Problématique* : comment l'islam politique transforme-t-il les rapports entre religion et État au Moyen-Orient des années 1960 à 2011 ?
-**Plan** : I. Les fondements idéologiques (Frères musulmans, Qutb, Khomeyni, Mawdudi) ; II. De la révolution iranienne (1979) aux mouvements armés (années 1980-2001) ; III. Du Printemps arabe (2011) aux djihadismes (2001-2011).
-**I.** Hassan al-Banna fonde les Frères musulmans en Égypte (1928) ; Sayyid Qutb théorise la jahiliyya et la souveraineté de Dieu (Milestones, 1964) ; Mawdudi fonde le Jamaat-e-Islami (1941) ; Khomeyni proclame le velayat-e faqih (1970).
-**II.** La révolution iranienne (1979) instaure la République islamique ; la prise de la Grande Mosquée de La Mecque (20 novembre-6 décembre 1979, Juhayman al-Otaybi) et l'assassinat de Sadate (1981) marquent l'activisme islamiste ; pendant la guerre d'Afghanistan (1979-1989), Al-Qaïda est fondée (1988) ; le Hamas naît à Gaza (1987), le Hezbollah au Liban (1982, « manifeste des opprimés », 1985) ; en Algérie, le FIS remporte les élections de décembre 1991 annulées (guerre civile 1992-2002).
-**III.** Les attentats du 11 septembre 2001 (Al-Qaïda) déclenchent les guerres d'Afghanistan (2001) et d'Irak (2003) ; l'État islamique en Irak (2006) proclame un « califat » (2014, hors période). Le Printemps arabe (2011) porte en Égypte les Frères musulmans au pouvoir (Mohamed Morsi, élu juin 2012, destitué en juillet 2013).
-**Conclusion** : des années 1960 à 2011, l'islam politique passe de l'idéologie à la conquête du pouvoir (Iran, 1979) et à la violence transnationale, redéfinissant l'ordre étatique régional (G. Kepel, 2000 ; O. Roy, 1992).
+**Plan** : I. Les fondements idéologiques (Frères musulmans, Qutb, Khomeyni, Mawdudi) ; II. De la révolution iranienne (1979) à l'entrée du Hezbollah au Parlement (1992) ; III. Du djihadisme transnational aux élections de 2011.
+**I.** Hassan al-Banna fonde les Frères musulmans en Égypte (1928) ; Sayyid Qutb théorise la jahiliyya et la souveraineté de Dieu (Milestones, 1964) ; ses idées s'inscrivent dans un débat qui fait circuler au Moyen-Orient les écrits de Mawdudi sur l'État islamique ; Khomeyni proclame le velayat-e faqih (1970).
+**II.** En Iran (1979), le Guide et les juristes religieux encadrent les institutions élues. En Égypte, le régime réprime les groupes qui combattent l'État, notamment après l'assassinat de Sadate (1981), tandis que les Frères musulmans investissent les associations et les élections. Au Liban, le Hezbollah émerge en 1982 et participe aux législatives de 1992 tout en conservant une organisation armée.
+**III.** Al-Qaïda porte la violence à l'échelle transnationale avec les attentats du 11 septembre 2001. D'autres mouvements cherchent à gouverner par les urnes. Le Hamas, fondé en 1987, remporte les législatives palestiniennes de 2006 puis prend le contrôle de Gaza en 2007. En Égypte, après la chute de Moubarak, le parti issu des Frères musulmans arrive en tête des premières phases des législatives entamées en novembre 2011.
+**Conclusion** : des années 1960 à 2011, l'islam politique recouvre des stratégies concurrentes de contrôle des institutions, de participation électorale et de contestation violente, redéfinissant l'ordre étatique régional (G. Kepel, 2000 ; O. Roy, 1992).
 
 > [!METHODE]
 > Rappel de cours — pour un sujet sur l'islam politique, distinguer soigneusement islam (religion), islamisme (projet politique) et djihadisme (violence armée) ; dater chaque moment (1979, 1988, 2001, 2011).
@@ -833,28 +835,28 @@
 ### Q27 — « Les Grecs d'Occident entre 510 et 362 avant notre ère » / « Le roi de France comme personnage sacré entre 1180 et 1270 »
 
 > [!INDICATION]
-> « Grecs d'Occident » : Grande Grèce et Sicile — fondations coloniales (VIIIe-VIe siècle), tyrans de Sicile (Gélon, Denys Ier), guerres contre Carthage (Himère 480, paix de 375), expédition athénienne de 415-413.
+> « Grecs d'Occident » : partir de la carte des cités vers 510. Comparer les changements de régime et les rivalités en Sicile et en Grande Grèce jusqu'en 362.
 
 > [!INDICATION]
-> « Personnage sacré » : le sacre de Reims et la Sainte Ampoule, la thaumaturgie (toucher des écrouelles), la théorie des deux corps du roi (Kantorowicz) — de Philippe Auguste à Louis IX.
+> « Personnage sacré » : le sacre de Reims et la Sainte Ampoule, la thaumaturgie (toucher des écrouelles), la mise en valeur des reliques de la Passion — de Philippe Auguste à Louis IX.
 
 #### Solution
 
 **Leçon 1 — Les Grecs d'Occident entre 510 et 362 avant notre ère.**
 *Problématique* : comment les cités grecques d'Occident (Grande Grèce, Sicile, mer Tyrrhénienne) se développent-elles entre 510 et 362 av. J.-C. ?
-**Plan** : I. Les fondations coloniales (VIIIe-VIe siècle) et le commerce ; II. Les tyrans de Sicile et leurs guerres contre Carthage (Ve siècle) ; III. Syracuse au IVe siècle : Denys l'Ancien et l'expédition d'Athènes (415-413).
-**I.** La colonisation de l'Occident commence au VIIIe siècle : Cumes (vers 740), Syracuse (733, fondation corinthienne), Tarente (706), Sybaris (720), Crotone (710), Sélinonte (628), Agrigente (582), Massalia (fondée par les Phocéens vers 600, bataille d'Alalia vers 540 contre Étrusques et Carthaginois). Ces cités commercent avec la métropole (blé, vin, huile, esclaves) et frappent monnaie.
-**II.** Au Ve siècle, les tyrans de Sicile mènent la guerre contre Carthage : Gélon de Syracuse vainc les Carthaginois à Himère (480) ; Denys Ier (405-367) mène les guerres de 398, 393, 383 et conclut la paix de 375 (partage de la Sicile, fleuve Halycos). L'expédition athénienne de 415-413 vise à soumettre Syracuse et se termine par un désastre.
-**III.** Après 413, Syracuse résiste (Denys Ier arme une grande flotte, prend Motya en 397, et conclut la paix de 375 avec Carthage). Les cités d'Occident restent des puissances maritimes et agricoles jusqu'en 362.
-**Conclusion** : entre 510 et 362, la Grande Grèce et la Sicile forment un monde grec prospère, disputé entre tyrans, Carthage et Athènes (Hérodote, IV-V ; Thucydide, VI ; Diodore, XI-XIV).
+**Plan** : I. Les cités d'Occident et leurs échanges vers 510. II. Tyrannies, régimes civiques et guerres au Ve siècle. III. Les ambitions de Denys l'Ancien en Sicile et en Italie.
+**I.** Les fondations archaïques forment des cités indépendantes et rivales. Vers 510, Crotone détruit Sybaris. En Sicile, Agrigente tire une part de sa richesse agricole des échanges avec Carthage. Plus à l'ouest, les amphores de Massalia retrouvées dans la vallée du Rhône témoignent du commerce du vin avec les populations locales.
+**II.** Gélon de Syracuse et Théron d'Agrigente battent les Carthaginois à Himère en 480. La chute des tyrans à Syracuse en 466 ouvre une période de gouvernement civique. C'est une Syracuse démocratique qui résiste à l'expédition athénienne de 415-413 avec l'aide de ses alliés.
+**III.** Les offensives carthaginoises favorisent l'accession de Denys Ier à la tyrannie en 405. Il s'empare de Motyé en 397 mais Carthage conserve l'ouest de la Sicile. La prise de Rhégion en 387/386 étend sa domination en Italie du Sud. Son fils Denys II lui succède en 367.
+**Conclusion** : entre 510 et 362, la Grande Grèce et la Sicile forment un monde grec prospère, disputé entre tyrans, Carthage et Athènes (Hérodote, VII ; Thucydide, VI-VII ; Diodore, XI-XV).
 
 **Leçon 2 — Le roi de France comme personnage sacré entre 1180 et 1270.**
 *Problématique* : en quoi le roi de France est-il un « personnage sacré » entre 1180 et 1270 ?
-**Plan** : I. Le sacre de Reims et la Sainte Ampoule ; II. La thaumaturgie royale (le « toucher des écrouelles ») ; III. La théorie des deux corps du roi et le rex christianissimus.
-**I.** Le sacre à Reims (onction avec l'huile de la Sainte Ampoule, tenue par l'archevêque) fonde la légitimité du roi : Philippe Auguste est sacré du vivant de son père (1179), Louis IX le 29 novembre 1226. Le roi reçoit des pouvoirs thaumaturgiques : Louis IX « touche les écrouelles » (scrofuleux), guérisons rapportées par Joinville (Vie de saint Louis) et étudiées par Marc Bloch (Les Rois thaumaturges, 1924).
-**II.** Le roi est « roi très chrétien » (rex christianissimus) : il prête serment de protéger l'Église et de faire régner la justice ; il porte l'oriflamme de Saint-Denis à la guerre (Bouvines, 1214) ; il fonde la Sainte-Chapelle (consacrée en 1248) pour les reliques de la Passion (Couronne d'épines achetée en 1239).
-**III.** Ernst Kantorowicz (Les Deux Corps du roi, 1957) a théorisé la dualité du roi : corps mortel et corps politique immortel (la couronne ne meurt pas, « le roi est mort, vive le roi »). Louis IX, canonisé en 1297, achève de faire du roi de France un personnage sacré au XIIIe siècle.
-**Conclusion** : entre 1180 et 1270, le sacre, la thaumaturgie et la théorie politique font du roi de France un souverain sacré, modèle de la chrétienté occidentale.
+**Plan** : I. Le sacre de Reims et la Sainte Ampoule ; II. La thaumaturgie royale (le « toucher des écrouelles ») ; III. Les reliques et l'idéal du roi très chrétien.
+**I.** Le sacre à Reims (onction avec l'huile de la Sainte Ampoule, tenue par l'archevêque) fonde la légitimité du roi : Philippe Auguste est sacré du vivant de son père (1179), Louis IX le 29 novembre 1226. L'onction distingue le roi sans lui conférer la prêtrise.
+**II.** On prête au roi la faculté de guérir les écrouelles par le toucher. Marc Bloch (Les Rois thaumaturges, 1924) étudie cette croyance. Le geste rapproche le souverain des malades et manifeste aux yeux des fidèles la faveur divine dont il bénéficierait.
+**III.** Le serment du sacre lie le roi à la défense de l'Église et de la justice. Louis IX donne un éclat particulier à cet idéal en accueillant la Couronne d'épines en 1239 et en faisant édifier la Sainte-Chapelle, consacrée en 1248. Sa canonisation en 1297 reconnaît sa sainteté personnelle, distincte du caractère sacré de la fonction.
+**Conclusion** : entre 1180 et 1270, le sacre, la croyance en la thaumaturgie et la garde des reliques font du roi de France un souverain sacré, modèle de la chrétienté occidentale.
 
 > [!PIEGE]
 > Ne pas confondre sacralité du roi (sacre, thaumaturgie) et pouvoir effectif : Louis IX gouverne aussi par des ordonnances et des institutions. Ne pas oublier que la canonisation de Louis IX (1297) est postérieure à 1270.
@@ -862,28 +864,28 @@
 ### Q28 — « Les relations de la Grèce égéenne et balkanique avec les espaces grecs d'outre-mer entre 510 et 362 avant notre ère » / « Louis IX, roi de justice »
 
 > [!INDICATION]
-> « Grèce égéenne/balkanique et outre-mer » : métropoles et colonies (Corinthe-Syracuse, Mégare-Byzance, Phocée-Massalia, Athènes-Sigée), flux commerciaux (blé de Sicile et du Pont-Euxin), solidarités (sanctuaires, expédition de Sicile).
+> « Grèce égéenne/balkanique et outre-mer » : métropoles et colonies (Corinthe-Syracuse, Mégare-Byzance, Phocée-Massalia, Athènes-Thourioi), flux commerciaux (blé de Sicile et du Pont-Euxin), solidarités (sanctuaires, expédition de Sicile).
 
 > [!INDICATION]
-> « Louis IX, roi de justice » : ordonnances de 1254-1256, Enquêtes (1247-1259), « quarantaine du roi » (1245), Parlement de Paris, traité de Paris (1259) — et la postérité (canonisation 1297).
+> « Louis IX, roi de justice » : ordonnances de 1254-1256, enquêtes de réparation (1247-1270), preuve par témoins, Parlement de Paris, traité de Paris (1259) — et la postérité (canonisation 1297).
 
 #### Solution
 
 **Leçon 1 — Les relations de la Grèce égéenne et balkanique avec les espaces grecs d'outre-mer (510-362 av. J.-C.).**
 *Problématique* : quels liens politiques, économiques et culturels unissent la Grèce continentale et égéenne aux cités grecques d'outre-mer entre 510 et 362 av. J.-C. ?
-**Plan** : I. Les métropoles et leurs colonies (Corinthe, Mégare, Phocée, Athènes) ; II. Les flux commerciaux (blé de Sicile et de la mer Noire) ; III. Les solidarités politiques : sanctuaires panhelléniques, clérouquies et expédition de Sicile (415).
-**I.** Corinthe fonde Corcyre (vers 775) et Syracuse (733) ; Mégare fonde Byzance (658/657), Chalcédoine et Mégara Hyblaea ; les Phocéens fondent Massalia (vers 600) ; Athènes prend Sigée (546, confiée à un dynaste local) et fonde des clérouquies dans les îles (Naxos, Andros) et en mer Égée ; après 480, Pausanias libère les cités d'Ionie et fonde la Ligue de Délos (478/477), dont le trésor est gardé à Délos.
-**II.** Le blé de Sicile (Syracuse, Agrigente) et de la mer Noire (via Byzance et le péage du Bosphore) nourrit Athènes, de plus en plus dépendante ; les métropoles exportent vers l'Occident vin, huile et céramique.
-**III.** Les sanctuaires panhelléniques (Delphes, Délos, Olympie, Éleusis) fédèrent les Grecs de tous les espaces ; politiquement, Athènes intervient en Occident (expédition de Sicile, 415-413, pour soumettre Syracuse et Sélinonte alliées de Sparte) ; au IVe siècle, Denys Ier de Syracuse guerroie en Grande Grèce jusqu'à la paix de 375 qui fixe la limite carthaginoise en Sicile.
+**Plan** : I. Les métropoles et leurs colonies (Corinthe, Mégare, Phocée et les initiatives athéniennes) ; II. Les flux commerciaux (blé de Sicile et de la mer Noire) ; III. Solidarités et rivalités autour des sanctuaires et de l'expédition de Sicile (415-413).
+**I.** Syracuse se réclame de Corinthe, Byzance de Mégare, Massalia de Phocée. Ces liens d'origine entretiennent une parenté religieuse sans entraîner de subordination. Ainsi Corcyre, fondée par Corinthe, se tourne vers Athènes contre sa métropole en 433. En 444/443, la fondation de Thourioi en Italie du Sud, à l'initiative d'Athènes, réunit des colons de plusieurs régions grecques.
+**II.** Le blé de Sicile (Syracuse, Agrigente) et de la mer Noire (via Byzance et le Bosphore) nourrit Athènes, de plus en plus dépendante ; les métropoles exportent vers l'Occident vin, huile et céramique.
+**III.** À Olympie, la victoire de Hiéron de Syracuse à la course de chevaux en 476, célébrée par Pindare, affirme le prestige d'un tyran sicilien. En 415, Athènes intervient en faveur de Ségeste contre Sélinonte, soutenue par Syracuse. Corinthe et Sparte aident les Syracusains à repousser l'expédition. Au IVe siècle, Denys Ier envoie à son tour des renforts à Sparte contre Thèbes.
 **Conclusion** : entre 510 et 362, métropoles et colonies forment un monde grec uni par le commerce du blé, les sanctuaires et les interventions militaires, de la mer Égée à la Sicile.
 
 **Leçon 2 — Louis IX, roi de justice (1226-1270).**
 *Problématique* : en quoi Louis IX peut-il être qualifié de « roi de justice » ?
-**Plan** : I. La justice royale : ordonnances de 1254-1256, Enquêtes, Parlement de Paris ; II. La lutte contre les abus et la protection des faibles ; III. Le traité de Paris (1259) et la postérité du « roi justicier ».
-**I.** Louis IX réorganise la justice royale : ordonnances de 1254 et 1256 (réforme des baillis et sénéchaux, interdiction des guerres privées dans le domaine — « quarantaine du roi » de 1245 —, des duels judiciaires, réforme de la procédure), grandes Enquêtes (1247-1259) punissant les officiers abusifs ; le Parlement de Paris juge en dernier ressort au Palais de la Cité.
-**II.** Le roi protège veuves, orphelins, pauvres et pèlerins ; il abolit la coutume du duel judiciaire, astreint les seigneurs à rendre justice, et reçoit personnellement les plaignants (sous le chêne de Vincennes). Joinville (Vie de saint Louis, vers 1305-1309) en fait le récit.
-**III.** Le traité de Paris (4 décembre 1259) règle le conflit avec Henri III d'Angleterre (renonciation anglaise à la Normandie conquise en 1204, la Guyenne restant anglaise) et consacre la paix ; Louis IX part en croisade (1248-1254, 1270), où il meurt (25 août 1270).
-**Conclusion** : par sa législation, ses enquêtes et sa réputation, Louis IX incarne le « roi de justice » du XIIIe siècle, canonisé en 1297 (J. Favier, Louis IX, 2002).
+**Plan** : I. La justice royale : ordonnances de 1254-1256, Enquêtes, Parlement de Paris ; II. La preuve et l'accès des sujets à la justice ; III. Du traité de Paris (1259) à l'arbitrage d'Amiens (1264).
+**I.** À partir de 1247 et jusqu'en 1270, les enquêteurs recueillent les plaintes contre le roi et ses agents en vue de restitutions. Les ordonnances de 1254 et 1256 encadrent la conduite des baillis et sénéchaux. Au Parlement, les appels renforcent la prééminence de la justice royale.
+**II.** Vers 1260, Louis IX interdit la preuve par combat dans les juridictions royales et lui substitue notamment l'enquête par témoins. Il ne l'abolit pas dans toutes les cours seigneuriales. Joinville, dans sa Vie de saint Louis, décrit le roi recevant lui-même les plaignants sous un chêne à Vincennes, image d'une justice accessible.
+**III.** Au traité de Paris (1259), Henri III renonce notamment à ses prétentions sur la Normandie et tient la Guyenne en fief du roi de France. La réputation d'arbitre de Louis IX lui vaut aussi d'être sollicité par Henri III et les barons anglais. Sa sentence d'Amiens de 1264, favorable au roi, ne suffit pas à les réconcilier.
+**Conclusion** : par sa législation, ses enquêtes et sa réputation, Louis IX incarne le « roi de justice » du XIIIe siècle, canonisé en 1297 (J. Le Goff, Saint Louis, 1996).
 
 > [!METHODE]
 > Rappel de cours — pour un sujet « relations entre X et Y », prévoir des parties par type de lien (économique, politique, culturel) et des exemples précis (Syracuse, Massalia, Byzance) ; le blé est le nerf de ces relations.
@@ -891,36 +893,36 @@
 ### Q29 — « Les villes d'Italie entre régime communal et régime seigneurial, entre 1180 et 1270 » / « Langues et constructions étatiques au Moyen-Orient (1920-2011) »
 
 > [!INDICATION]
-> Pour les villes d'Italie (1180-1270) : du régime communal (podestat, conseils) au régime seigneurial (signories, princes citadins : Visconti, Este) — la paix de Constance (1183) est le point de départ.
+> Pour les villes d'Italie (1180-1270) : du régime communal (podestat, conseils) au régime seigneurial (signories, princes citadins : della Torre, Este) — la paix de Constance (1183) est le point de départ.
 
 > [!INDICATION]
-> Pour « langues et constructions étatiques » : langue officielle et alphabétisation (turc latin 1928, hébreu en Palestine/Israël, arabe littéraire), langues minoritaires réprimées ou reconnues (kurde, berbère), médias (radio, télévision, satellite).
+> Pour « langues et constructions étatiques » : langue officielle et alphabétisation (turc latin 1928, hébreu en Palestine/Israël, arabe littéraire), langues minoritaires réprimées ou reconnues (kurde en Turquie et en Irak), médias (radio, télévision, satellite).
 
 #### Solution
 
 **Leçon 1 — Les villes d'Italie entre régime communal et régime seigneurial (1180-1270).**
 *Problématique* : comment les villes d'Italie oscillent-elles entre régime communal et régime seigneurial entre 1180 et 1270 ?
-**Plan** : I. Les communes et le podestat (1180-1250) ; II. Les seigneuries urbaines et rurales (évêques, milites, grandes familles) ; III. De la paix de Constance (1183) aux guerres de faction (1250-1270).
-**I.** Après la paix de Constance (1183), Frédéric Barberousse reconnaît l'autonomie des communes, mais les villes s'organisent en véritables États : podestat étranger (années 1180-1190), conseils, milices, lois (statuts). Milan, Gênes, Pise, Sienne, Florence en sont les exemples.
-**II.** Face aux communes, des seigneuries émergent : évêques-comtes (Milan, Ravenne, Pavie), grandes familles féodales rurales (Malaspina, Aldobrandeschi, Este) qui s'installent en ville (milites), et capitaines du peuple. Les villes conquièrent leur contado (district rural) au XIIIe siècle.
-**III.** Après 1250, les villes basculent dans les guerres de faction guelfes/gibelins et se donnent des podestats puis des seigneurs (signories) : à Milan, l'archevêque Otton Visconti (élu en 1262) écrase les della Torre (bataille de Desio, 21 janvier 1277). Frédéric II (1231-1250) tente de soumettre les communes (Parme, 1248) ; après 1266, les villes du Nord passent sous la domination des princes (Visconti à Milan, Este à Ferrare).
-**Conclusion** : entre 1180 et 1270, la ville italienne naît comme commune autonome avant de basculer, par les factions et les guerres, vers les régimes seigneuriaux (Chris Wickham, 2005).
+**Plan** : I. Les communes et le podestat (1180-1250) ; II. La concentration des pouvoirs communaux ; III. Des trajectoires urbaines divergentes (1250-1270).
+**I.** Par la paix de Constance (1183), Frédéric Barberousse reconnaît les libertés des communes de la Ligue lombarde. Dans le nord et le centre, les villes s'organisent en véritables États : podestat étranger (années 1180-1190), conseils, milices, lois (statuts). Milan, Gênes, Pise, Sienne, Florence en sont les exemples.
+**II.** Le contrôle du contado par une commune est distinct de la seigneurie urbaine, concentration durable du gouvernement entre les mains d'un homme ou d'une famille. Dans les conflits entre factions, les conseils peuvent prolonger les pouvoirs d'un magistrat. À Ferrare, Obizzo II d'Este est proclamé seigneur en 1264.
+**III.** À Milan, les della Torre s'appuient sur les organisations du popolo pour imposer leur prééminence dans les années 1250 et 1260. À Florence, le Primo Popolo de 1250 et les changements de majorité après Montaperti (1260) puis Bénévent (1266) témoignent d'autres recompositions des institutions communales.
+**Conclusion** : entre 1180 et 1270, la seigneurie peut se construire à partir de charges communales. Elle reste une issue parmi d'autres aux conflits qui divisent les villes.
 
 **Leçon 2 — Langues et constructions étatiques au Moyen-Orient (1920-2011).**
 *Problématique* : en quoi les langues participent-elles des constructions étatiques au Moyen-Orient entre 1920 et 2011 ?
-**Plan** : I. Langues officielles, langues nationales et réformes linguistiques (1920-1970) ; II. Langues minoritaires et revendications (kurde, berbère, hébreu) ; III. Mondialisation, médias et Printemps arabe (1990-2011).
-**I.** Chaque État impose sa langue officielle : turc en alphabet latin (1928, abandon de l'ottoman), persan (farsi) en Iran, arabe littéraire dans les États arabes, hébreu ressuscité en Palestine mandataire puis langue de l'État d'Israël (1948). L'arabe dialectal reste la langue parlée.
-**II.** Les langues minoritaires sont réprimées (kurde interdit en Turquie jusqu'aux années 1990, kurde d'Irak persécuté sous Saddam — Anfal 1988) ou reconnues tardivement (kurde langue régionale en Irak fédéral depuis 2005 ; kurde autorisé à la télévision turque à partir de 2004). Le berbère est reconnu au Maroc (constitution de 2011).
+**Plan** : I. Langues officielles, langues nationales et réformes linguistiques (1920-1970) ; II. Langues minoritaires et revendications (le cas kurde) ; III. Médias transnationaux et Printemps arabe (1953-2011).
+**I.** L'État turc adopte l'alphabet latin en 1928 et organise des campagnes d'alphabétisation. En Iran, l'école diffuse le persan. En Palestine mandataire, anglais, arabe et hébreu ont un statut officiel. L'hébreu, dont le renouveau précède le mandat, devient la principale langue de l'administration israélienne en 1948.
+**II.** En Turquie, les restrictions sur l'usage public du kurde sont progressivement assouplies et la télévision publique commence à diffuser des émissions en kurde en 2004. En Irak, la Constitution de 2005 (article 4) fait du kurde et de l'arabe les deux langues officielles de la fédération. Cette reconnaissance inscrit le compromis territorial dans les institutions.
 **III.** Les médias (radio « Voix des Arabes » du Caire, 1953 ; télévision par satellite Al Jazeera, fondée en 1996 ; Internet) diffusent l'arabe standard et les dialectes, et jouent un rôle dans les mobilisations du Printemps arabe (2011).
 **Conclusion** : de 1920 à 2011, la langue est un instrument de construction nationale (alphabétisation, école, médias) et un enjeu des revendications identitaires minoritaires.
 
 > [!METHODE]
-> Rappel de cours — pour un sujet « villes entre régime A et régime B », la borne de départ (paix de Constance, 1183) et les exemples de villes (Milan, Florence, Venise) font la différence ; ne pas oublier le contado (le territoire rural dominé par la ville).
+> Rappel de cours — pour un sujet « villes entre régime A et régime B », un jalon initial (paix de Constance, 1183) et les exemples de villes (Milan, Florence, Venise) font la différence ; ne pas oublier le contado (le territoire rural dominé par la ville).
 
 ### Q30 — « Les ordres mendiants, une « révolution » ? » / « Les États-Unis au Moyen-Orient : intérêts et action politique (1990-2011) »
 
 > [!INDICATION]
-> Pour les ordres mendiants : franciscains (1209/1223) et dominicains (1216) — se demander en quoi la mendicité volontaire et la prédication urbaine « révolutionnent » la vie religieuse, et quelles tensions en naissent (spirituels, inquisition).
+> Pour les ordres mendiants : franciscains (1209/1223) et dominicains (1216) — se demander en quoi la mendicité volontaire et la prédication urbaine « révolutionnent » la vie religieuse, et quelles tensions en naissent (pauvreté, université, inquisition).
 
 > [!INDICATION]
 > Pour les États-Unis (1990-2011) : distinguer les intérêts (pétrole, Israël, antiterrorisme) et les moments forts (guerre du Golfe 1991, processus d'Oslo 1993, 11 Septembre 2001, guerres de 2001 et 2003, Printemps arabe 2011).
@@ -929,19 +931,19 @@
 
 **Leçon 1 — Les ordres mendiants, une « révolution » ?**
 *Problématique* : en quel sens les ordres mendiants (XIIIe siècle) constituent-ils une « révolution » religieuse et sociale ?
-**Plan** : I. La naissance des ordres mendiants (franciscains 1209/1223, dominicains 1216) ; II. Prédication, pauvreté et université : une nouvelle présence dans les villes ; III. Débats : réforme de l'Église, inquisition et spirituels.
-**I.** François d'Assise obtient en 1209 l'approbation de sa règle de vie évangélique (pauvreté volontaire) ; la bulle Solet annuere (1223) fonde l'ordre des frères mineurs. Dominique fonde l'ordre des frères prêcheurs, approuvé en 1216 (bulle de Honorius III) et confirmé par le concile de Latran IV (1215, canon 13).
-**II.** Mendiants prêcheurs, les frères s'installent dans les villes, prêchent contre les hérésies (cathares, croisade albigeoise de 1209), enseignent à l'université (Albert le Grand ; Thomas d'Aquin, maître régent à Paris de 1259 à 1272), administrent la confession et les testaments ; le tiers-ordre franciscain (1221) touche les laïcs.
-**III.** Le mouvement provoque des tensions : querelle de la pauvreté chez les franciscains (spirituels vs conventuels, bulle Exiit qui seminat de Grégoire IX, 1230), persécutions des spirituels (Joachim de Flore, 1202), et l'Inquisition (bulle Excommunicamus, 1233) confiée aux dominicains. L'ordre mendiant devient un instrument de la papauté.
+**Plan** : I. La naissance des ordres mendiants (franciscains 1209/1223, dominicains 1216) ; II. Prédication, pauvreté et université : une nouvelle présence dans les villes ; III. Débats : pauvreté, contestations et service de la papauté.
+**I.** Vers 1209-1210, Innocent III approuve oralement le projet de François d'Assise. En 1223, Honorius III confirme la règle des frères mineurs par Solet annuere. Le canon 13 de Latran IV (1215) limite la création de nouveaux ordres. Les frères de Dominique adoptent la règle de saint Augustin et obtiennent l'approbation d'Honorius III en 1216.
+**II.** Les frères établissent des couvents dans les villes, vivent d'aumônes, prêchent en langue vernaculaire et entendent les confessions. À Paris, le dominicain Thomas d'Aquin enseigne comme maître en théologie de 1256 à 1259 puis de nouveau à partir de 1269. L'accès des frères aux chaires suscite l'opposition de maîtres séculiers.
+**III.** Le refus de la propriété pose la question des ressources des couvents. En 1230, la bulle Quo elongati de Grégoire IX distingue l'usage des biens de leur possession. Les papes s'appuient aussi sur des frères prêcheurs pour les enquêtes contre l'hérésie dès les années 1230. L'innovation pastorale s'inscrit ainsi dans la hiérarchie de l'Église.
 **Conclusion** : par la prédication urbaine, la pauvreté volontaire et l'université, les ordres mendiants transforment la vie religieuse du XIIIe siècle — une « révolution » spirituelle plus que sociale (J. Le Goff, 1999).
 
 **Leçon 2 — Les États-Unis au Moyen-Orient : intérêts et action politique (1990-2011).**
 *Problématique* : quels intérêts poursuivent les États-Unis au Moyen-Orient et quelle action politique y mènent-ils de 1990 à 2011 ?
-**Plan** : I. La guerre du Golfe (1990-1991) et la containment de l'Irak et de l'Iran ; II. Le processus de paix israélo-arabe (1991-2000) ; III. Le 11 Septembre, les guerres d'Afghanistan et d'Irak, et le Printemps arabe (2001-2011).
-**I.** Après l'invasion du Koweït (2 août 1990), les États-Unis dirigent la coalition de l'ONU (résolution 678) qui libère le Koweït (guerre du Golfe, 17 janvier-28 février 1991), installent des bases en Arabie saoudite, imposent des sanctions à l'Irak (résolution 687, 1991) et des zones d'exclusion aérienne (1991-1992), frappant encore en décembre 1998 (« Desert Fox »).
-**II.** Ils coparrainent la conférence de Madrid (octobre 1991) et les accords d'Oslo (13 septembre 1993, poignée de main Rabin-Arafat) ; le traité de paix jordano-israélien est signé le 26 octobre 1994 ; le sommet de Camp David (juillet 2000) échoue et la seconde Intifada éclate (septembre 2000).
-**III.** Après les attentats du 11 septembre 2001 (Al-Qaïda), ils envahissent l'Afghanistan (octobre 2001) puis l'Irak (19 mars 2003, chute de Saddam Hussein), tandis qu'ils soutiennent Israël contre le Hezbollah (guerre de l'été 2006) et le Hamas (Gaza, 2008-2009) ; en 2011, ils accompagnent le Printemps arabe (chute de Moubarak en Égypte le 11 février 2011) et interviennent en Libye (résolution 1973, mars 2011, chute de Kadhafi le 20 octobre 2011). Retrait des troupes de combat d'Irak fin 2011.
-**Conclusion** : de 1990 à 2011, les États-Unis poursuivent la sécurité de leurs approvisionnements pétroliers, la défense d'Israël et la lutte antiterroriste, alternant multilatéralisme onusien et interventions unilatérales (D. Little, 2008 ; W. Quandt, 2005).
+**Plan** : I. La guerre du Golfe (1990-1991) et le double endiguement de l'Irak et de l'Iran ; II. Le processus de paix israélo-arabe (1991-2000) ; III. Le 11 Septembre, la guerre en Irak, et le Printemps arabe (2001-2011).
+**I.** Après l'invasion du Koweït (2 août 1990), Washington veut protéger les monarchies du Golfe et la circulation du pétrole. Le Conseil de sécurité impose des sanctions à l'Irak (résolution 661) puis autorise le recours à la force (678). Les États-Unis dirigent la coalition qui libère le Koweït en février 1991. À partir de 1993, le double endiguement vise à contenir simultanément l'Irak et l'Iran par la présence militaire et les sanctions.
+**II.** Ils coparrainent avec l'URSS la conférence de Madrid (octobre 1991) et accueillent à Washington la signature de la déclaration négociée sous médiation norvégienne (13 septembre 1993, poignée de main Rabin-Arafat) ; le traité de paix jordano-israélien est signé le 26 octobre 1994 ; le sommet de Camp David (juillet 2000) échoue et la seconde Intifada éclate (septembre 2000).
+**III.** Après le 11 septembre 2001, la lutte antiterroriste domine le discours américain. En mars 2003, Washington et ses alliés envahissent l'Irak sans nouvelle autorisation explicite du Conseil de sécurité. L'occupation puis les violences qui suivent la chute de Saddam Hussein mobilisent les États-Unis jusqu'au retrait de décembre 2011. Lors des révoltes arabes, Washington accepte le départ de Moubarak en Égypte mais préserve son partenariat avec la monarchie de Bahreïn, qui accueille la Ve flotte américaine.
+**Conclusion** : de 1990 à 2011, les États-Unis poursuivent la sécurité de leurs approvisionnements pétroliers, la défense d'Israël et la lutte antiterroriste, alternant multilatéralisme onusien et opérations conduites avec des coalitions restreintes (D. Little, 2008 ; W. Quandt, 2005).
 
 > [!METHODE]
 > Rappel de cours — pour un sujet « ordres mendiants, une révolution ? », le point d'interrogation du sujet invite à discuter le terme : montrer ce qui change (urbain, prédication, pauvreté) et ce qui demeure (Église, papauté, inquisition).
@@ -952,28 +954,28 @@
 > « Relations entre communautés » : distinguer les relations à l'intérieur de la cité (citoyens/métèques/esclaves), entre Grecs, et avec les « barbares » (commerce, mercenariat, guerres Médiques).
 
 > [!INDICATION]
-> Pour « presse et nationalisme » : de la presse arabe et sioniste sous mandat (1920-1939) à la « Voix des Arabes » (1953), à la télévision (années 1960) et aux cassettes de Khomeyni (1978-1979).
+> Pour « presse et nationalisme » : identifier les titres, leurs lecteurs et leurs liens avec les partis ou l'État. Comparer un espace sous mandat et un régime indépendant.
 
 #### Solution
 
 **Leçon 1 — Les relations entre communautés dans le monde grec entre 510 et 362 avant notre ère.**
-*Problématique* : quelles relations entretiennent les diverses communautés du monde grec (citoyens, métèques, esclaves ; Grecs et « barbares ») entre 510 et 362 av. J.-C. ?
-**Plan** : I. Citoyens, métèques et esclaves dans la cité ; II. Grecs et non-Grecs : la barbarie et ses renversements ; III. La montée de la xénophobie et les exclusions du IVe siècle.
-**I.** La cité distingue strictement citoyens (seuls participent à la vie politique), métèques (commerçants, artisans, soldats) et esclaves (travailleurs domestiques, miniers, policiers) ; des tensions naissent autour de la citoyenneté (loi de 451/450).
+*Problématique* : quelles relations entretiennent les diverses communautés du monde grec (cités, peuples, fédérations et groupes de résidents) entre 510 et 362 av. J.-C. ?
+**Plan** : I. Les relations entre cités et fédérations. II. Grecs et non-Grecs. III. Les appartenances au sein de la cité.
+**I.** Les communautés conservent leurs cultes et leurs institutions tout en nouant des alliances. Les alliés de la Ligue de Délos subissent la domination d'Athènes, tandis qu'en Béotie des cités partagent des institutions fédérales. La destruction de Platées en 427 après sa capitulation devant les Spartiates, à la demande des Thébains, montre les conflits que suscite le refus de l'hégémonie régionale.
 **II.** Les Grecs s'opposent aux « barbares » (Perses, Thraces, Scythes), surtout après les guerres Médiques (Hérodote) ; mais les échanges sont constants (commerce, mercenaires : Xénophon et les Dix-Mille, 401) et de nombreux non-Grecs servent dans les cités (archers scythes à Athènes).
-**III.** Au IVe siècle, les crises (guerre du Péloponnèse, démagogie) nourrissent des discours exclusifs contre les métèques et les étrangers ; les cités se ferment (poursuites pour blasphème contre les étrangers).
-**Conclusion** : entre 510 et 362, le monde grec mêle contacts intenses et frontière civique de plus en plus rigide entre citoyens et non-citoyens.
+**III.** Les résidents étrangers font le lien entre plusieurs cités. À Athènes, les métèques participent à l'économie et à la défense sans disposer des droits politiques. Les Trente s'en prennent à certains d'entre eux pour s'emparer de leurs biens en 404. La cité peut aussi accorder collectivement la citoyenneté, comme aux Platéens réfugiés à Athènes.
+**Conclusion** : les échanges et les solidarités rapprochent des communautés qui défendent leur autonomie et peuvent aussi imposer leur domination à leurs voisines.
 
 **Leçon 2 — Presse et nationalisme au Moyen-Orient (1920-1980).**
 *Problématique* : quel rôle joue la presse dans la formation et la diffusion des nationalismes au Moyen-Orient entre 1920 et 1980 ?
-**Plan** : I. L'essor de la presse arabe sous les mandats (1920-1939) ; II. La presse comme arme politique : de 1948 à 1967 ; III. Télévision, cassettes et propagande (1967-1980).
-**I.** La presse arabe se développe : al-Ahram (Le Caire, 1875), al-Muqattam (1888), en Palestine Filastin (Jaffa, 1911) et al-Karmil (Haïfa, 1908) ; les sionistes fondent Haaretz (1919). La révolution égyptienne de 1919 est menée aussi par la presse (Wafd de Saad Zaghloul). En 1936-1939, la révolte palestinienne utilise tracts et journaux.
-**II.** Après 1948, chaque régime contrôle sa presse (censure, nationalisations) mais l'utilise pour mobiliser : Nasser fonde la « Voix des Arabes » (radio du Caire, 1953) diffusée dans tout le monde arabe ; la presse israélienne débat de la guerre et de la paix. La défaite de 1967 suscite autocritique et censure.
-**III.** La télévision (Égypte à partir de 1960, Turquie 1968, Iran 1958) relaie la propagande d'État ; en Iran, les cassettes audio des sermons de Khomeyni (1978-1979) contournent la censure du chah et préparent la révolution ; la guerre Iran-Irak (1980-1988) est une guerre de propagandes.
-**Conclusion** : de 1920 à 1980, la presse puis les médias audiovisuels sont des instruments essentiels des nationalismes et des régimes, du mandat britannique à la révolution iranienne (A. Hourani, 1962 ; M. H. Kerr, 1965).
+**Plan** : I. Presse arabe et presse hébraïque en Palestine mandataire (1920-1939) ; II. La presse comme arme politique : de 1948 à 1967 ; III. Contester le pouvoir par la presse (1967-1980).
+**I.** Sous le mandat britannique, Filastin (Jaffa) et al-Karmil (Haïfa) donnent une audience aux protestations contre les transferts de terres et l'immigration sioniste. La presse hébraïque fait aussi exister des publics politiques. Davar, fondé en 1925, relie l'activité syndicale de la Histadrout au projet sioniste travailliste.
+**II.** En Égypte, la mise sous tutelle des grands journaux en 1960 renforce le contrôle de Nasser. À la tête d'al-Ahram depuis 1957, Mohamed Hassanein Heikal explique les choix du régime à un lectorat arabe qui dépasse les frontières de l'Égypte. La radio du Caire amplifie cette diffusion du panarabisme. La défaite de 1967 ébranle la confiance dans l'information officielle.
+**III.** En Iran, un article du quotidien Ettela'at du 7 janvier 1978 dénonce Khomeyni comme un agent de l'étranger. Il suscite des manifestations à Qom. Les opposants retournent l'accusation de dépendance extérieure contre le chah, allié de Washington. La contestation passe aussi par les grèves de journalistes contre la censure.
+**Conclusion** : de 1920 à 1980, les journaux créent des publics nationaux, légitiment les dirigeants et peuvent aussi retourner contre eux les mots d'ordre du nationalisme.
 
 > [!METHODE]
-> Rappel de cours — pour un sujet « presse et pouvoir », distinguer la presse comme forum (débat, nationalisme naissant) et comme instrument de l'État (censure, propagande) ; les médias audiovisuels changent l'échelle après 1950 (radio, télévision, cassettes, satellite).
+> Rappel de cours — pour un sujet « presse et pouvoir », distinguer la presse comme forum (débat, nationalisme naissant) et comme instrument de l'État (censure, propagande) ; garder l'imprimé au centre du propos.
 
 ### Q32 — « Les échanges dans le monde grec entre 510 et 362 avant notre ère » / « La noblesse dans le royaume de France et dans le Saint Empire romain entre 1180 et 1270 »
 
@@ -988,18 +990,18 @@
 **Leçon 1 — Les échanges dans le monde grec entre 510 et 362 avant notre ère.**
 *Problématique* : quels échanges économiques, culturels et humains structurent le monde grec entre 510 et 362 av. J.-C. ?
 **Plan** : I. Le commerce maritime (blé, vin, huile, esclaves, produits de luxe) ; II. Les échanges culturels et intellectuels (artistes, médecins, sophistes) ; III. La circulation des monnaies et des hommes (mercenaires, colons).
-**I.** Le commerce maritime relie les cités : blé de Sicile, d'Égypte et de la mer Noire (ports du Pont-Euxin), vin et huile d'Athènes et des îles, esclaves, étain, fer, cuivre, ivoire, encens et épices d'Orient via les ports levantins ; les amphores et la céramique en sont les témoins matériels. Athènes importe massivement des céréales et perçoit des taxes portuaires (dont le péage du Bosphore à Byzance).
+**I.** Le commerce maritime relie les cités : blé de Sicile, d'Égypte et de la mer Noire (ports du Pont-Euxin), vin et huile d'Athènes et des îles, esclaves, étain, fer, cuivre, ivoire, encens et épices d'Orient via les ports levantins ; les amphores et la céramique en sont les témoins matériels. Athènes importe massivement des céréales et perçoit des taxes au Pirée. En 410, elle installe aussi un poste de perception à Chrysopolis, face à Byzance.
 **II.** Les échanges culturels sont intenses : circulation des œuvres (théâtre, poésie), des médecins (écoles de Cos et de Cnide), des savants et des sophistes (Gorgias de Léontinoi à Athènes, 427) ; les sanctuaires (Delphes, Délos, Olympie, Eleusis) sont des lieux de rencontre.
-**III.** Les monnaies (chouette d'Athènes, statère d'or perse, monnaies siciliennes) circulent largement ; les mercenaires grecs servent de la Sicile à la Perse (Xénophon, Anabase, 401) ; les colonies diffusent le modèle civique en Occident.
+**III.** Les monnaies (chouette d'Athènes, darique d'or perse, monnaies siciliennes) circulent largement ; les mercenaires grecs servent de la Sicile à la Perse (expédition de Cyrus le Jeune en 401, racontée par Xénophon dans l'Anabase) ; la fondation de Thourioi en Italie du Sud vers 444/443 réunit des colons venus de plusieurs cités.
 **Conclusion** : entre 510 et 362, le monde grec est un espace d'échanges maritimes, culturels et humains, structuré par les cités et leurs ports.
 
 **Leçon 2 — La noblesse dans le royaume de France et dans le Saint Empire romain (1180-1270).**
 *Problématique* : quelles formes prend la noblesse en France et dans le Saint Empire entre 1180 et 1270 ?
 **Plan** : I. La chevalerie et ses valeurs (adoubement, tournoi, courtoisie) ; II. En France : châteaux, guerres privées et service du roi ; III. Dans le Saint Empire : ministeriales, princes territoriaux et chevalerie impériale.
-**I.** La noblesse se définit par la chevalerie : adoubement, tournois (interdits par le concile de Latran II, 1139), héraldique (sceaux armoriés à partir des années 1180), littérature courtoise (Chrétien de Troyes, romans arthuriens, vers 1170-1190).
-**II.** En France, les nobles construisent leurs châteaux (mottes puis donjons de pierre : Coucy, années 1220) et se livrent à des guerres privées ; le roi tente de les réprimer (Trêve de Dieu, « quarantaine du roi » de 1245, ordonnances de Louis IX) et les associe à son armée (ban et arrière-ban, 40 jours de service) : Bouvines (1214) montre la cavalerie féodale rassemblée autour de Philippe Auguste.
-**III.** Dans le Saint Empire, les ministeriales (serviteurs militaires de l'empereur et des princes) accèdent à la chevalerie et aux fiefs ; les princes territoriaux (ducs, comtes, archevêques de Mayence, Cologne, Trèves) forment la haute noblesse ; Frédéric Barberousse impose sa paix (diète de Roncaglia, 1158) contre les villes et les féodaux.
-**Conclusion** : entre 1180 et 1270, la noblesse est une chevalerie de service, de plus en plus encadrée par le roi en France et par l'empereur dans le Saint Empire (G. Duby, Les trois ordres, 1978).
+**I.** La naissance et le prestige du lignage distinguent les nobles, qui adoptent largement les valeurs de la chevalerie : adoubement, tournois (interdits par le concile de Latran II, 1139), héraldique (sceaux armoriés dès le XIIe siècle), littérature courtoise (Chrétien de Troyes, romans arthuriens, vers 1170-1190).
+**II.** En France, des lignages puissants comme les Coucy affichent leur rang par des constructions monumentales, tel le château élevé par Enguerrand III dans les années 1220. Le roi cherche à limiter les guerres privées et mobilise les services que ses vassaux lui doivent selon des coutumes variables. À Bouvines (1214), la noblesse combat aux côtés des contingents communaux.
+**III.** Dans le Saint Empire, des ministériaux d'origine non libre servent l'empereur ou les princes, reçoivent des fiefs et s'intègrent à la petite noblesse. Les princes ecclésiastiques et laïcs obtiennent la confirmation de prérogatives territoriales en 1220 et en 1231-1232. Ils ont leurs propres réseaux de service.
+**Conclusion** : entre 1180 et 1270, la culture chevaleresque rapproche les élites sans abolir leur hiérarchie. Le service des souverains et des princes ouvre des voies d'ascension différentes dans les deux espaces.
 
 > [!PIEGE]
 > Ne pas confondre noblesse (statut, chevalerie) et seigneurie (domination foncière sur les paysans) : le sujet porte sur les personnes et leurs pratiques (tournois, châteaux, service militaire).
@@ -1007,7 +1009,7 @@
 ### Q33 — « Les pratiques éducatives des garçons de statut civique à Athènes et à Sparte entre 510 et 362 avant notre ère » / « La monarchie pontificale de 1180 à 1270 »
 
 > [!INDICATION]
-> « Pratiques éducatives » : comparer l'agogè spartiate (État, militaire, krypteia) et la paideia athénienne (famille, gymnase, musique, rhétorique, éphébie au IVe siècle) — le sujet demande une comparaison.
+> « Pratiques éducatives » : comparer l'agogè spartiate (encadrement civique et discipline) et la paideia athénienne (famille, maîtres, musique et rhétorique) — le sujet demande une comparaison.
 
 > [!INDICATION]
 > « Monarchie pontificale » (1180-1270) : Innocent III et la plenitudo potestatis, Latran IV (1215), Grégoire IX et l'Inquisition (1233), Innocent IV et la déposition de Frédéric II (1245).
@@ -1016,19 +1018,19 @@
 
 **Leçon 1 — Les pratiques éducatives des garçons de statut civique à Athènes et à Sparte (510-362 av. J.-C.).**
 *Problématique* : comment éduque-t-on les garçons citoyens à Athènes et à Sparte entre 510 et 362 av. J.-C. ?
-**Plan** : I. L'agogè spartiate : une éducation civique et militaire ; II. L'éducation athénienne : paideia, gymnase, musique et rhétorique ; III. Comparaisons et évolutions au IVe siècle.
-**I.** À Sparte, l'agogè (instituée selon la tradition par Lycurgue) fait vivre les garçons de 7 à 30 ans en troupeaux : discipline, privations, exercices physiques et militaires, krypteia (chasse aux hilotes). Objectif : former des homoioi, citoyens-soldats égaux.
-**II.** À Athènes, l'éducation (paideia) est privée et familiale jusqu'à l'adolescence : lecture, écriture, musique (lyre, cithare) au gymnase, gymnastique (lutte, course), puis rhétorique et sophistique pour les plus riches (les sophistes, à partir des années 430). L'éphébie (service militaire de deux ans, instituée au IVe siècle — 335/334) parachève la formation civique.
-**III.** Au IVe siècle, l'éphébie athénienne se structure : les éphèbes, encadrés par des magistrats (cosmètes), assurent la garde des frontières et des fêtes, leur service étant financé par des liturgies ; les deux cités forment des citoyens « complets », mais Athènes intègre davantage les métèques au service militaire (archers, rameurs).
-**Conclusion** : Sparte socialise l'éducation dans l'État militaire, Athènes la laisse à la famille et à la cité marchande ; deux modèles de citoyenneté entre 510 et 362 (Xénophon, Constitution des Lacédémoniens ; Aristote, Politique, VII).
+**Plan** : I. L'agogè spartiate : une éducation civique et militaire ; II. L'éducation athénienne : paideia, palestre, musique et rhétorique ; III. Comparaisons et évolutions au IVe siècle.
+**I.** À Sparte, Xénophon (Constitution des Lacédémoniens, II-IV) décrit des garçons répartis en groupes sous l'autorité d'un magistrat, le paidonome. Exercices physiques, privations et obéissance aux aînés doivent former des citoyens solidaires. Les récits tardifs sur la kryptie ne permettent pas d'en faire une étape commune à tous les garçons.
+**II.** À Athènes, la famille choisit et rémunère les maîtres selon ses ressources. Le Protagoras de Platon (325c-326c) distingue apprentissage des lettres, de la musique et des exercices physiques à la palestre. À partir de la seconde moitié du Ve siècle, des jeunes gens aisés recherchent aussi les leçons des sophistes pour prendre la parole en public.
+**III.** Au début du IVe siècle, Isocrate propose à Athènes une formation au jugement et à la parole politique. Xénophon met au contraire en avant la surveillance collective spartiate. Dans les deux cités, la formation passe par le corps et l'exemple des adultes. Le contraste tient surtout à l'autorité qui organise les apprentissages.
+**Conclusion** : à Sparte, la cité organise une éducation collective qui prépare au statut de Semblable. À Athènes, le poids des choix familiaux et des ressources différencie les parcours des futurs citoyens.
 
 **Leçon 2 — La monarchie pontificale de 1180 à 1270.**
 *Problématique* : comment la papauté affirme-t-elle sa « monarchie » sur la chrétienté entre 1180 et 1270 ?
-**Plan** : I. Innocent III (1198-1216) et la plenitudo potestatis ; II. Le concile de Latran IV (1215) et la réforme de l'Église ; III. De Grégoire IX à Innocent IV : croisades, inquisition et lutte contre Frédéric II (1227-1254).
-**I.** Innocent III (1198-1216) proclame la plenitudo potestatis : le pape, « vicaire du Christ », peut juger et déposer les souverains (Jean sans Terre excommunié en 1209 ; l'empereur Otton IV excommunié en 1210 et déposé en 1214), convoque les croisades (quatrième, 1202-1204 ; cinquième, 1217-1221 ; albigeoise, 1209).
-**II.** Le concile de Latran IV (novembre 1215) réforme l'Église : 70 canons (réforme du clergé, lutte contre l'hérésie, dime pour la croisade, ordres mendiants, signes distinctifs des Juifs et des musulmans, canon 68).
-**III.** Grégoire IX (1227-1241) lance la croisade contre Frédéric II (excommunications de 1227 et 1239) et crée l'Inquisition (bulle Excommunicamus, 1233). Innocent IV, au concile de Lyon (1245), dépose Frédéric II (17 mai 1245) et appelle à la croisade contre lui ; la papauté affirme ainsi sa suprématie sur les pouvoirs temporels (R. W. Southern, The Papal Monarchy, 1968).
-**Conclusion** : entre 1180 et 1270, la papauté construit une monarchie spirituelle et temporelle sur la chrétienté, de Latran IV à la déposition de Frédéric II.
+**Plan** : I. Innocent III (1198-1216) et la plenitudo potestatis ; II. Le concile de Latran IV (1215) et la réforme de l'Église ; III. De Grégoire IX à la lutte contre les Hohenstaufen (1227-1270).
+**I.** À la fin du XIIe siècle, les appels à Rome renforcent l'autorité de la curie. Innocent III (1198-1216) revendique la plénitude du pouvoir pontifical. Il excommunie Jean sans Terre en 1209, puis Otton IV en 1210 et soutient Frédéric II contre ce dernier, battu à Bouvines en 1214. Il appelle à la quatrième croisade et à la croisade contre les Albigeois.
+**II.** Latran IV (1215) fixe des règles pour toute l'Église latine. Le canon 21 prescrit confession annuelle et communion pascale, le canon 13 limite les nouveaux ordres et le canon 68 impose une distinction vestimentaire aux juifs et aux musulmans. Le décret de croisade prévoit un prélèvement du vingtième sur les revenus ecclésiastiques.
+**III.** Grégoire IX promulgue en 1234 une collection de décrétales et délègue à des religieux des enquêtes contre l'hérésie. Il excommunie Frédéric II en 1227 puis en 1239. Innocent IV prononce la déposition de l'empereur à Lyon le 17 juillet 1245. Il faut néanmoins l'intervention de Charles d'Anjou, soutenu par les papes, pour vaincre Manfred en 1266 puis Conradin en 1268 (C. Morris, The Papal Monarchy, 1989).
+**Conclusion** : entre 1180 et 1270, la papauté centralise le gouvernement de l'Église latine. Sa prétention à arbitrer les conflits temporels reste tributaire d'alliances avec les princes.
 
 > [!METHODE]
 > Rappel de cours — pour une comparaison (Athènes/Sparte), ne pas juxtaposer : construire chaque partie autour d'un critère (qui éduque ? quels contenus ? quel but ?) et conclure sur ce qui différencie les deux citoyennetés.
@@ -1036,7 +1038,7 @@
 ### Q34 — « L'Église et l'encadrement de la société dans le royaume de France, dans le Saint Empire romain et en Italie entre 1180 et 1270 » / « Mustafa Kémal et le kémalisme (1920-1938) »
 
 > [!INDICATION]
-> « L'Église et l'encadrement de la société » : varier les fonctions (culte, école, assistance, justice ecclésiastique) et les espaces (France, Empire, Italie) ; penser aussi aux dissidences (hérésies, croisade albigeoise, Inquisition de 1233).
+> « L'Église et l'encadrement de la société » : varier les fonctions (culte, école, assistance, justice ecclésiastique) et les espaces (France, Empire, Italie) ; penser aussi aux dissidences (hérésies, croisade albigeoise, Inquisition des années 1230).
 
 > [!INDICATION]
 > Pour le kémalisme (1920-1938) : guerre d'indépendance et fondation de la République (1923), puis les réformes (laïcisation 1924, alphabet 1928, code civil 1926, droits des femmes) et la répression (1925, Dersim 1937-1938).
@@ -1046,50 +1048,50 @@
 **Leçon 1 — L'Église et l'encadrement de la société (France, Empire, Italie, 1180-1270).**
 *Problématique* : comment l'Église encadre-t-elle les sociétés chrétiennes d'Occident entre 1180 et 1270 ?
 **Plan** : I. L'encadrement religieux : paroisses, sacrements, fêtes ; II. L'Église, pouvoir temporel et école ; III. L'Église face aux dissidences : hérésies, croisades, inquisition.
-**I.** La paroisse structure la vie religieuse (baptême, mariage, sépulture ; dimanches et fêtes chômées) ; le curé prêche, perçoit la dîme, tient les registres (de plus en plus au XIIIe siècle). Les ordres monastiques (bénédictins, cisterciens) et mendiants encadrent la société rurale et urbaine.
-**II.** L'Église est aussi un pouvoir temporel : les évêques sont seigneurs (principautés ecclésiastiques dans l'Empire), les papes jugent les princes (Latran IV, 1215) ; les écoles cathédrales (Paris, Chartres, Reims) et l'université forment les clercs et les laïcs instruits ; les hôpitaux (Hôtel-Dieu) et les léproseries accueillent les pauvres.
-**III.** Face aux dissidences (cathares, vaudois), l'Église organise la croisade albigeoise (1209-1229, Simon de Montfort) puis l'Inquisition (1233), tout en intégrant les ordres mendiants (prêcheurs). En France, Louis IX mène la croisade (1248-1254, 1270) mais persécute aussi les Juifs (brûlement du Talmud à Paris, 1240-1244, interdictions de 1254).
-**Conclusion** : entre 1180 et 1270, l'Église structure la vie quotidienne, l'assistance, l'école et la justice des sociétés chrétiennes, tout en réprimant les dissidences (R. W. Southern, 1972 ; J. Le Goff, 1957).
+**I.** La paroisse structure la vie religieuse (baptême, mariage, sépulture ; dimanches et fêtes chômées) ; le curé prêche et reçoit la confession annuelle prescrite par Latran IV (1215). La dîme peut revenir à plusieurs bénéficiaires, dont des abbayes. Les ordres monastiques (bénédictins, cisterciens) et mendiants encadrent la société rurale et urbaine.
+**II.** L'Église est aussi un pouvoir temporel : les évêques sont seigneurs (principautés ecclésiastiques dans l'Empire), dans les États pontificaux, les papes exercent aussi une autorité territoriale ; les écoles cathédrales (Paris, Chartres, Reims) et l'université forment les clercs et les laïcs instruits ; les hôpitaux (Hôtel-Dieu) et les léproseries accueillent les pauvres.
+**III.** Contre les dissidences, la papauté mobilise les évêques puis des juges délégués. La croisade albigeoise (1209-1229) et les enquêtes inquisitoriales en Languedoc et en Italie du Nord à partir des années 1230 illustrent cette répression. Les communautés juives, soumises à un autre statut, subissent des discriminations, comme la rouelle imposée par Louis IX en 1269.
+**Conclusion** : entre 1180 et 1270, l'Église structure la vie quotidienne, l'assistance, l'école et la justice des sociétés chrétiennes, tout en réprimant les dissidences (Latran IV, canons 3, 10, 21 et 68).
 
 **Leçon 2 — Mustafa Kémal et le kémalisme (1920-1938).**
 *Problématique* : en quoi le kémalisme fonde-t-il un nouvel État-nation turc entre 1920 et 1938 ?
-**Plan** : I. La guerre d'indépendance et la fondation de la République (1919-1923) ; II. Les réformes kémalistes (1924-1938) ; III. La construction d'un État-nation laïc et autoritaire.
-**I.** Officier ottoman, Mustafa Kemal mène la guerre d'indépendance (1919-1923) contre les Grecs (débarquement à Smyrne en 1919, victoire de Sakarya en août 1922, traité de Lausanne, 24 juillet 1923) et abolit le sultanat (1er novembre 1922) puis le califat (3 mars 1924). La République est proclamée le 29 octobre 1923 à Ankara.
-**II.** Le kémalisme (les « six flèches » : républicanisme, nationalisme, laïcisme, populisme, étatisation, révolutionnarisme) transforme le pays : code civil suisse (1926), alphabet latin (1er novembre 1928), école laïque et obligatoire, interdiction des confréries (1925), droit de vote des femmes (1930/1934), occidentalisation des mœurs (chapeau, 1925).
-**III.** État autoritaire et parti unique (CHP), le régime réprime les révoltes (cheikh Saïd, 1925 ; Dersim, 1937-1938) et construit une économie étatisée (années 1930). Atatürk meurt le 10 novembre 1938 ; Ismet Inönü lui succède.
+**Plan** : I. La guerre d'indépendance et la fondation de la République (1920-1923) ; II. Les réformes kémalistes (1924-1938) ; III. La construction d'un État-nation laïc et autoritaire.
+**I.** Ancien officier ottoman, Mustafa Kemal préside en avril 1920 la Grande Assemblée nationale réunie à Ankara. Les nationalistes arrêtent l'avancée grecque sur la Sakarya en août-septembre 1921, puis l'emportent à Dumlupınar en août 1922. L'Assemblée abolit le sultanat le 1er novembre 1922. Après le traité de Lausanne (24 juillet 1923), elle proclame la République le 29 octobre 1923 et abolit le califat le 3 mars 1924.
+**II.** Le kémalisme (les « six flèches » : républicanisme, nationalisme, laïcisme, populisme, étatisme, révolutionnarisme) transforme le pays : code civil suisse (1926), alphabet latin (1er novembre 1928), école laïque et obligatoire, interdiction des confréries (1925), droit de vote des femmes (1930/1934), occidentalisation des mœurs (chapeau, 1925).
+**III.** État autoritaire et parti unique (CHP), le régime réprime les révoltes (cheikh Saïd, 1925 ; Dersim, 1937-1938) et soutient l'industrialisation par des entreprises publiques et des plans dans les années 1930. Atatürk meurt le 10 novembre 1938 ; Ismet Inönü lui succède.
 **Conclusion** : entre 1920 et 1938, le kémalisme fonde la Turquie moderne, État-nation laïc et autoritaire, dont les réformes marquent encore le pays (E. Zürcher, 2004).
 
 > [!METHODE]
 > Rappel de cours — pour un sujet « Église et société », ne pas oublier la dimension répressive (Inquisition, croisade) autant que la dimension caritative et scolaire ; l'Église est à la fois encadrement et pouvoir.
 
-### Q35 — « Les esclaves dans le monde grec entre 510 et 362 avant notre ère » / « Y a-t-il eu une « révolution commerciale » dans le royaume de France, dans le Saint Empire romain et en Italie entre 1180 et 1270 ? »
+### Q35 — « Les esclaves dans le monde grec entre 510 et 362 avant notre ère » / « Y-a-t-il eu une « révolution commerciale » dans le royaume de France, dans le Saint Empire romain et en Italie entre 1180 et 1270 ? »
 
 > [!INDICATION]
-> Pour les esclaves dans le monde grec : origines (guerre, traite, dette), statuts (public/privé), travaux (mines du Laurion, ateliers, domesticité, police), définition aristotélicienne et affranchissement.
+> Pour les esclaves dans le monde grec : origines (guerre, traite, naissance), statuts (public/privé), travaux (mines du Laurion, ateliers, domesticité, police), définition aristotélicienne et affranchissement.
 
 > [!INDICATION]
-> Pour la « révolution commerciale » (1180-1270) : discuter le terme (Lopez, 1971, et ses critiques), puis montrer foires, monnaies, lettres de change, banques en Italie, Champagne, Empire rhénan.
+> Pour la « révolution commerciale » (1180-1270) : discuter le terme (Lopez, 1971, et ses critiques), puis montrer foires, monnaies, contrats de change et crédit en Italie, Champagne, Empire rhénan.
 
 #### Solution
 
 **Leçon 1 — Les esclaves dans le monde grec entre 510 et 362 avant notre ère.**
 *Problématique* : quelle place occupent les esclaves dans les sociétés grecques entre 510 et 362 av. J.-C. ?
-**Plan** : I. Origines et statuts de l'esclavage (prise de guerre, traite, dette) ; II. Travail des esclaves (mines, agriculture, ateliers, domesticité, police) ; III. L'esclave comme « instrument vivant » et l'affranchissement.
-**I.** L'esclave (doulos) est un prisonnier de guerre, un enfant exposé, un débiteur insolvable ou un homme acheté (traite en mer Égée et mer Noire : Chypre, Égypte) ; il est dépourvu de droits juridiques, et sa déposition est obtenue sous la torture admise (basanos) dans les procès athéniens.
-**II.** À Athènes, des esclaves publics (archers scythes, police, greffiers, mineurs du Laurion) et privés (ateliers d'artisans, mines, grandes propriétés agricoles) travaillent à côté des citoyens ; on estime leur nombre entre 80 000 et 120 000 vers 430, contre 30 000 à 40 000 citoyens. À Sparte, les hilotes, population soumise distincte de l'esclavage individuel, cultivent les terres des citoyens.
-**III.** Aristote (Politique, I, 4-6) définit l'esclave comme un « instrument vivant » et un « bien animé » ; l'affranchissement (apolyèsis, souvent par testament) donne la liberté mais rarement la citoyenneté. Les esclaves fuient parfois (fuyards de Décélie en 413).
+**Plan** : I. Origines et statuts de l'esclavage (naissance, capture, traite) ; II. Travail des esclaves (mines, agriculture, ateliers, domesticité, police) ; III. L'esclave comme « instrument vivant » et l'affranchissement.
+**I.** La capture, la naissance d'une mère esclave et la traite alimentent l'esclavage. À Athènes, les réformes de Solon ont interdit avant 510 de garantir un prêt sur la personne du débiteur athénien. Les orateurs évoquent la mise à la question d'esclaves (basanos), mais la fréquence de son application effective est discutée.
+**II.** À Athènes, des esclaves publics assurent des tâches de police et de secrétariat. Des particuliers emploient ou louent des esclaves pour les mines du Laurion, les ateliers, les champs et les maisons. Les estimations globales restent incertaines. À Sparte, les hilotes, population soumise distincte de l'esclavage individuel, cultivent les terres des citoyens.
+**III.** Aristote (Politique, I, 4-6), postérieur à la période, théorise l'esclave comme un instrument animé. Les départs massifs d'esclaves après l'occupation de Décélie en 413 (Thucydide, VII, 27) montrent leur capacité d'action. À Athènes, l'affranchissement donne la liberté sans conférer automatiquement la citoyenneté.
 **Conclusion** : entre 510 et 362, l'esclavage est massif et structurel dans le monde grec, du travail forcé des mines à la domesticité urbaine.
 
 **Leçon 2 — Y a-t-il eu une « révolution commerciale » (France, Empire, Italie, 1180-1270) ?**
 *Problématique* : peut-on parler d'une « révolution commerciale » dans ces espaces entre 1180 et 1270 ?
-**Plan** : I. Le débat historiographique (R. S. Lopez, 1971, et ses critiques) ; II. En Italie et en France : foires, monnaies, lettres de change, banques ; III. Bilan : croissance et « mutation » plus que rupture.
-**I.** R. S. Lopez a qualifié de « révolution commerciale » (1971) l'essor des échanges en Méditerranée à partir de 930-1000 ; ses critiques soulignent la continuité et le rôle moteur de l'Italie.
-**II.** En Italie, Gênes, Venise, Pise, Amalfi dominent la Méditerranée ; les foires de Champagne (Troyes, Provins, Lagny, Bar-sur-Aube) sont, de 1180 à 1270, la plaque tournante du commerce nord-sud, protégées par les lettres de foire des comtes de Champagne. Monnaies fortes (gros tournois frappé à partir de 1266, florin de Florence, 1252), lettres de change, assurances maritimes et comptabilité en partie double se développent ; les banques siennoises et florentines (Bardi, Peruzzi) financent princes et papes ; dans l'Empire, les villes rhénanes (Cologne, Mayence) et les mines d'argent (Freiberg, Bohême) alimentent les échanges.
-**III.** Le débat porte sur le rythme et l'ampleur : la croissance est forte au XIIIe siècle (démographie, défrichements, villes), mais sans rupture brutale ; on parlera plutôt d'une « mutation » accélérée par les croisades et la paix mongole (XIIIe siècle).
-**Conclusion** : une « révolution commerciale » a bien lieu en Italie au XIIIe siècle ; en France et dans l'Empire, la croissance des échanges est réelle mais plus diffuse entre 1180 et 1270.
+**Plan** : I. Le débat historiographique (R. S. Lopez, 1971, et ses critiques) ; II. En Italie, en France et dans l'Empire, des circuits complémentaires ; III. Bilan : croissance et « mutation » plus que rupture.
+**I.** R. S. Lopez (The Commercial Revolution of the Middle Ages, 950-1350, 1971) situe l'essor marchand dans une durée bien plus longue que celle de la question. Pour éprouver le terme de « révolution », il faut distinguer la croissance du volume des échanges des transformations de leur organisation.
+**II.** Les contrats génois de commenda répartissent les risques des voyages. Aux foires de Champagne, les marchands italiens échangent des produits méditerranéens contre des draps du Nord et règlent leurs dettes par compensation. Les lettres de foire facilitent le recouvrement des créances. Dans l'Empire, les marchands de Cologne relient l'axe rhénan à l'Angleterre. Le florin d'or florentin (1252) et le gros tournois d'argent (1266) facilitent les paiements de valeur élevée.
+**III.** Ces innovations rapprochent les places de commerce et permettent aux marchands de financer des opérations à distance. Elles prolongent cependant des pratiques antérieures à 1180 et ne touchent pas avec la même intensité les campagnes et les grands centres marchands.
+**Conclusion** : le terme de « révolution » décrit la transformation des réseaux de commerce et de crédit sur la longue durée. Entre 1180 et 1270, on observe une accélération inégale dans les trois espaces.
 
 > [!PIEGE]
-> Dans un sujet à débat (« y a-t-il eu une révolution… ? »), le plan dialectique (définition du terme, thèse, discussion, bilan nuancé) est attendu ; ne pas trancher sans discuter.
+> Dans un sujet à débat (« y a-t-il eu une révolution… ? »), le plan dialectique (définition du terme, thèse, discussion, bilan nuancé) est possible ; ne pas trancher sans discuter.
 
 ### Q36 — « Les diverses formes de régime politique conçues et mises en œuvre dans le monde grec entre 510 et 362 avant notre ère » / « La Seconde Guerre mondiale au Moyen-Orient »
 
@@ -1104,21 +1106,21 @@
 **Leçon 1 — Les formes de régime politique dans le monde grec (510-362 av. J.-C.).**
 *Problématique* : quelles formes de régime politique les Grecs conçoivent-ils et pratiquent-ils entre 510 et 362 av. J.-C. ?
 **Plan** : I. La classification théorique (Hérodote, Thucydide, Platon, Aristote, Xénophon) ; II. Les régimes réels : démocratie, oligarchie, tyrannie ; III. Les débats du IVe siècle et la crise de la cité.
-**I.** Hérodote (III, 80-82) discute des constitutions (démocratie, oligarchie, monarchie) ; Platon (La République, VIII-IX ; Les Lois) et Aristote (Politique, III-VI : monarchie, aristocratie, « république » — politeia, démocratie, oligarchie, tyrannie) théorisent les régimes et leurs dérives ; Xénophon loue la Constitution des Lacédémoniens.
-**II.** Dans les faits : Athènes pratique la démocratie (depuis 508/507) ; Sparte l'oligarchie mixte ; de nombreuses cités connaissent des tyrannies (Peisistratides à Athènes, 560-510 ; Denys Ier à Syracuse, 405-367) et des oligarquies (Thèbes, Corinthe, Rhodes).
-**III.** Au IVe siècle, la crise des cités (guerres, factions) nourrit la réflexion : Isocrate (Panégyrique, 380), la Lettre VII de Platon (IVe siècle) et Lysias critiquent la démocratie radicale ; la Ligue béotienne (Thèbes) propose un fédéralisme ; Philippe II imite les modèles monarchiques.
+**I.** Hérodote (III, 80-82) prête à trois Perses un débat sur le gouvernement du grand nombre, de quelques-uns ou d'un seul. Platon (République, VIII-IX) décrit la dégradation des régimes. La classification d'Aristote (Politique, III), postérieure à 362, fournit un autre regard en distinguant intérêt commun et intérêt des gouvernants.
+**II.** À Athènes, après la chute des Pisistratides en 510, les réformes de Clisthène en 508/507 ouvrent la voie à la démocratie, interrompue en 411 et en 404. Thucydide (VIII, 97) valorise l'équilibre du régime des Cinq-Mille. À Sparte, dont Xénophon loue les institutions, deux rois coexistent avec la gérousie, les éphores et l'assemblée.
+**III.** Au IVe siècle, la concentration du pouvoir autour de Denys Ier à Syracuse (405-367) pose la question de la tyrannie que Platon examine dans la République. À une autre échelle, la réorganisation de la fédération béotienne sous la direction de Thèbes soulève celle de la participation des cités membres aux décisions communes.
 **Conclusion** : entre 510 et 362, les Grecs pensent et pratiquent une grande variété de régimes, de la démocratie athénienne à la tyrannie sicilienne, sans cesser de les théoriser.
 
 **Leçon 2 — La Seconde Guerre mondiale au Moyen-Orient.**
 *Problématique* : en quoi le Moyen-Orient est-il un enjeu et un théâtre de la Seconde Guerre mondiale (1939-1945) ?
 **Plan** : I. La région dans la stratégie des belligérants (pétrole, routes, canal de Suez) ; II. Les campagnes militaires et les occupations (1941-1942) ; III. Les conséquences : mandats affaiblis, question palestinienne, débuts de la guerre froide.
-**I.** Le pétrole du Moyen-Orient (Iran, Irak, Arabie saoudite, Bahreïn) alimente les belligérants ; le canal de Suez et le corridor persan vers l'Inde sont stratégiques. L'Axe convoite le pétrole (accords avec l'Irak de Rashid Ali, avril 1941).
-**II.** Campagnes : invasion anglo-soviétique de l'Iran (25 août 1941, abdication de Reza Chah le 16 septembre 1941) ; guerre anglo-irakienne (mai 1941, chute de Rashid Ali, pogrom de Bagdad — Farhoud, 1er-2 juin 1941, contre les Juifs) ; campagne de Syrie (juin-juillet 1941, victoire des Français libres de de Gaulle sur Vichy, armistice du 14 juillet 1941, indépendances proclamées en 1941-1943) ; guerre du désert en Libye-Égypte (1940-1942) : victoire britannique à El Alamein (23 octobre-4 novembre 1942) qui sauve l'Égypte et le canal ; crise politique égyptienne de février 1942 (le palais encerclé par les Britanniques, le Wafd de Nahas pacha au pouvoir).
-**III.** La région sert de base arrière aux Alliés (conférence du Caire, novembre 1943 : Roosevelt, Churchill, Chiang Kai-shek ; rencontre Roosevelt–Ibn Saoud le 14 février 1945 sur le Quincy, fondant l'alliance américano-saoudienne) ; la crise iranienne de 1945-1946 (Azerbaïdjan, présence soviétique) ouvre la guerre froide ; en Palestine, le Livre blanc de 1939 a gelé l'immigration juive, ce qui alimente les tensions d'après-guerre et le débat sur la partition (résolution 181 de l'ONU, 29 novembre 1947).
-**Conclusion** : la Seconde Guerre mondiale affaiblit les mandats, consacre le pétrole comme enjeu stratégique et fait entrer le Moyen-Orient dans la guerre froide (J. Barr, Line in the Sand, 2002).
+**I.** Les ressources de l'Irak et la raffinerie iranienne d'Abadan sont essentielles aux Alliés. Le canal de Suez commande la route britannique vers l'Inde. À partir de 1941, le corridor persan relie les ports du Golfe à l'URSS pour le ravitaillement soviétique. En Irak, le gouvernement de Rachid Ali recherche l'appui de l'Axe.
+**II.** Campagnes : invasion anglo-soviétique de l'Iran (25 août 1941, abdication de Reza Chah le 16 septembre 1941) ; guerre anglo-irakienne (mai 1941, chute de Rashid Ali, pogrom de Bagdad — Farhoud, 1er-2 juin 1941, contre les Juifs) ; campagne de Syrie (juin-juillet 1941, victoire des forces britanniques, du Commonwealth et de la France libre sur les forces de Vichy, armistice du 14 juillet 1941, indépendances proclamées en 1941-1943) ; guerre du désert en Libye-Égypte (1940-1942) : victoire britannique à El Alamein (23 octobre-4 novembre 1942) qui sauve l'Égypte et le canal ; crise politique égyptienne de février 1942 (le palais encerclé par les Britanniques, le Wafd de Nahas pacha au pouvoir).
+**III.** La région sert de base arrière aux Alliés (conférence du Caire, novembre 1943 : Roosevelt, Churchill, Chiang Kai-shek ; rencontre Roosevelt–Ibn Saoud le 14 février 1945 sur le Quincy, illustrant le rapprochement américano-saoudien) ; la crise iranienne de 1945-1946 (Azerbaïdjan, présence soviétique) ouvre la guerre froide ; en Palestine, le Livre blanc de 1939 limite à 75 000 les entrées de juifs prévues sur cinq ans, alors même que les persécutions en Europe s'intensifient, ce qui alimente les tensions d'après-guerre et le débat sur la partition (résolution 181 de l'ONU, 29 novembre 1947).
+**Conclusion** : la Seconde Guerre mondiale affaiblit les mandats, consacre le pétrole comme enjeu stratégique et fait entrer le Moyen-Orient dans la guerre froide (J. Barr, A Line in the Sand, 2011).
 
 > [!METHODE]
-> Rappel de cours — pour un sujet « formes de régime conçues et mises en œuvre », ne pas séparer la théorie de la pratique : chaque régime théorisé (démocratie, oligarchie, monarchie, tyrannie) a son correspondant réel dans le monde grec de 510 à 362.
+> Rappel de cours — pour un sujet « formes de régime conçues et mises en œuvre », ne pas séparer la théorie de la pratique : comparer les catégories des auteurs anciens à des expériences politiques datées, en signalant les textes postérieurs à 362.
 
 ### Q37 — « Les foires de Champagne entre les environs de 1180 et de 1270 » / « Yasser Arafat »
 
@@ -1126,28 +1128,28 @@
 > Pour les foires de Champagne : organisation (six foires en rotation, chartes comtales, lettres de foire, conduits sûrs), acteurs (Italiens, Flamands, Lombards), marchandises (draps, épices, or), et apogée au XIIIe siècle.
 
 > [!INDICATION]
-> Pour Arafat : fondation du Fatah (1959), lutte armée (1965), « Septembre noir » (1970), OLP reconnue par l'ONU (1974), accords d'Oslo (1993), seconde Intifada (2000), mort (2004).
+> Pour Arafat : fondation du Fatah (1959), lutte armée (1965), « Septembre noir » (1970), sommet de Rabat et statut d'observateur de l'OLP à l'ONU (1974), accords d'Oslo (1993), seconde Intifada (2000), mort (2004).
 
 #### Solution
 
 **Leçon 1 — Les foires de Champagne (environ 1180-1270).**
 *Problématique* : comment les foires de Champagne organisent-elles, entre 1180 et 1270, le grand commerce européen ?
-**Plan** : I. La naissance et l'organisation des foires (chartes comtales, calendrier, lettres de foire) ; II. Les acteurs (Italiens, Flamands, Juifs, changeurs) et les marchandises ; III. L'apogée au XIIIe siècle et les prémices du déclin.
-**I.** Sous les comtes de Champagne (Henri le Libéral), six foires annuelles en rotation (Lagny, Bar-sur-Aube, Provins, Troyes — deux foires) se tiennent de 1180 à 1270 ; les comtes accordent chartes, conduits sûrs et « lettres de foire » (crédit garanti par saisie des biens du débiteur sur toutes les foires), qui attirent les marchands de toute l'Europe.
-**II.** Italiens (Gênois, Asti, Lucques, Sienne, Florence), Flamands (draps), Allemands, Anglais, Juifs (prêteurs, changeurs) y commercent : épices, soies, fourrures, or et argent, draps flamands, chevaux, et aussi esclaves (traite vers l'Italie via Gênes) ; les changeurs lombards installent leurs bureaux à Provins et à Troyes.
-**III.** Le XIIIe siècle est l'âge d'or des foires de Champagne : elles financent la cour comtale et le crédit princier (banquiers siennois) ; à partir des années 1270-1280 (hors période), la concurrence des routes maritimes (Venise, Gênes) et les guerres commencent à les vider.
+**Plan** : I. La naissance et l'organisation des foires (chartes comtales, calendrier, lettres de foire) ; II. Les acteurs (Italiens, Flamands, changeurs) et les marchandises ; III. Le règlement des dettes et le rayonnement des foires.
+**I.** Sous la protection des comtes de Champagne, six foires se succèdent chaque année. Lagny et Bar-sur-Aube en accueillent chacune une, Provins et Troyes chacune deux. Le conduit comtal protège les marchands sur les routes et les gardes des foires jugent les litiges.
+**II.** Les marchands d'Asti, de Gênes, de Lucques, de Sienne et de Florence rencontrent notamment les drapiers flamands. Draps, épices, soieries et fourrures circulent entre les places. Les changeurs évaluent les monnaies et facilitent les règlements entre marchands d'origines diverses.
+**III.** Au XIIIe siècle, les marchands peuvent fixer l'échéance d'une dette à la foire suivante. Les lettres scellées par les gardes attestent les créances. Pour obtenir leur paiement, les gardes sollicitent la juridiction du débiteur et peuvent menacer d'exclusion les marchands de sa ville. Ce système donne au calendrier champenois une portée européenne.
 **Conclusion** : entre 1180 et 1270, les foires de Champagne sont le cœur battant du commerce européen, protégé et régulé par les comtes (F. Braudel, 1979 ; R. S. Lopez, 1971).
 
 **Leçon 2 — Yasser Arafat (1929-2004).**
 *Problématique* : comment Yasser Arafat construit-il le mouvement national palestinien de la lutte armée à l'Autorité palestinienne ?
-**Plan** : I. La fondation du Fatah et la lutte armée (1959-1968) ; II. L'OLP, « seul représentant du peuple palestinien » (1974) et les accords d'Oslo (1993) ; III. La seconde Intifada et la mort d'Arafat (2000-2004).
-**I.** Né au Caire en 1929, Yasser Arafat fonde le Fatah (mouvement de libération de la Palestine) en 1959 à Koweït et lance la lutte armée contre Israël à partir de 1965 (première opération militaire du Fatah, 1er janvier 1965). Réfugié en Jordanie, il en est chassé en septembre 1970 (« Septembre noir »), puis s'installe au Liban (Beyrouth).
-**II.** L'OLP, fondée en 1964 (Conseil national palestinien, charte nationale), regroupe les factions ; après la guerre de 1967 et la bataille de Karameh (21 mars 1968), Arafat en prend la tête. L'ONU reconnaît l'OLP comme « seul représentant légitime du peuple palestinien » (statut d'observateur à l'ONU, résolution 3237, 22 novembre 1974). Les accords d'Oslo (13 septembre 1993) créent l'Autorité palestinienne ; Arafat en devient le président (élu en janvier 1996) et partage le prix Nobel de la paix avec Rabin et Peres (1994).
-**III.** Après l'échec du sommet de Camp David (juillet 2000), la seconde Intifada éclate (septembre 2000) ; assiégé à la Mouqataa de Ramallah par l'armée israélienne (opération « Bouclier défensif », 2002), Arafat meurt le 11 novembre 2004 à Paris (hôpital Percy), remplacé par Mahmoud Abbas.
+**Plan** : I. La fondation du Fatah et la lutte armée (1959-1971) ; II. L'OLP du sommet de Rabat (1974) aux accords d'Oslo (1993) ; III. La seconde Intifada et la mort d'Arafat (2000-2004).
+**I.** Né au Caire en 1929, Yasser Arafat cofonde le Fatah (mouvement de libération de la Palestine) en 1959 à Koweït et lance la lutte armée contre Israël à partir de 1965 (première opération militaire du Fatah, 1er janvier 1965). Après la bataille de Karameh en Jordanie (1968), il prend la présidence du comité exécutif de l'OLP en 1969. Les affrontements de Septembre noir (1970) puis l'expulsion des combattants palestiniens en 1971 déplacent le centre des activités de l'OLP vers le Liban.
+**II.** En octobre 1974, le sommet arabe de Rabat reconnaît l'OLP comme seul représentant légitime du peuple palestinien. Le 22 novembre, l'Assemblée générale de l'ONU lui accorde le statut d'observateur (résolution 3237). Après l'évacuation de Beyrouth en 1982, Arafat dirige l'OLP depuis Tunis. La première Intifada (1987) puis l'acceptation en 1988 des résolutions 242 et 338 du Conseil de sécurité préparent la reconnaissance mutuelle entre Israël et l'OLP en septembre 1993. La déclaration d'Oslo ouvre la voie à l'Autorité palestinienne, mise en place en 1994. Arafat partage le Nobel de la paix avec Rabin et Peres en 1994 et est élu président de l'Autorité en 1996.
+**III.** Après l'échec du sommet de Camp David (juillet 2000), la seconde Intifada éclate (septembre 2000) ; assiégé à la Mouqataa de Ramallah par l'armée israélienne (opération « Bouclier défensif », 2002), Arafat meurt le 11 novembre 2004 à l'hôpital Percy de Clamart. Mahmoud Abbas lui succède à la tête de l'OLP puis est élu à la présidence de l'Autorité palestinienne en janvier 2005.
 **Conclusion** : Arafat incarne la revendication nationale palestinienne, de la guérilla à la négociation, jusqu'à sa mort en 2004 (Avi Shlaim, 1995 ; R. Khalidi, 1997).
 
 > [!METHODE]
-> Rappel de cours — pour une foire ou un marché médiéval, toujours expliquer le crédit (lettres de foire, lettres de change) : c'est ce qui permet le grand commerce malgré l'insécurité des routes.
+> Rappel de cours — pour une foire ou un marché médiéval, toujours expliquer le crédit (lettres de foire, compensation des créances) : c'est ce qui permet le grand commerce malgré l'insécurité des routes.
 
 ### Q38 — « La construction du regnum Francie de Philippe Auguste à Louis IX » / « Cinéma et culture nationale au Moyen-Orient (1920-années 1990) »
 
@@ -1161,18 +1163,18 @@
 
 **Leçon 1 — La construction du regnum Francie de Philippe Auguste à Louis IX.**
 *Problématique* : comment le « regnum Francie » se construit-il comme État territorial et administratif sous Philippe Auguste et Louis IX ?
-**Plan** : I. L'agrandissement du domaine royal (Philippe Auguste, 1180-1223) ; II. L'administration du royaume (baillis, sénéchaux, Parlement, ordonnances) ; III. Le « regnum » comme idée : paix, justice et croisade sous Louis IX.
-**I.** Philippe Auguste agrandit considérablement le domaine royal : traité de Boves (1185, Amiénois), Artois (1190-1191), conquête de la Normandie sur Jean sans Terre (1204 : Château-Gaillard, 6 mars 1204 ; Rouen, 24 juin 1204), de l'Anjou, du Maine, de la Touraine et du Poitou (1204-1205) ; Bouvines (27 juillet 1214) consacre la suprématie capétienne. Le domaine royal est presque doublé.
-**II.** Le roi gouverne par des officiers révocables (baillis et sénéchaux), centralise les finances et les archives (Trésor des chartes, fin du XIIe siècle), et le Parlement de Paris juge au nom du roi. Louis IX poursuit (ordonnances de 1254 et 1256).
-**III.** L'expression « regnum Francie » s'impose dans la chancellerie et la curie pontificale au début du XIIIe siècle pour désigner le royaume comme communauté politique et juridique ; le roi en fait un « royaume de paix et de justice » (traité de Paris, 1259) et un royaume croisé (1248-1254, 1270).
-**Conclusion** : de Philippe Auguste à Louis IX, le regnum Francie devient un État territorial, administré et pensé, au centre de la chrétienté occidentale (J. W. Baldwin, 1968 ; J. Favier, 2002).
+**Plan** : I. L'agrandissement du domaine sous Philippe Auguste et Louis VIII ; II. L'administration du royaume (baillis, sénéchaux, Parlement, ordonnances) ; III. Le « regnum » comme idée : paix, justice et croisade sous Louis IX.
+**I.** Philippe Auguste agrandit considérablement le domaine royal : traité de Boves (1185, Amiénois), conquête de la Normandie sur Jean sans Terre (1204, chute de Château-Gaillard puis de Rouen), de l'Anjou, du Maine et de la Touraine. Les gains en Poitou restent contestés. Les victoires de La Roche-aux-Moines et de Bouvines en 1214 affermissent les conquêtes. Louis VIII reprend le Poitou et s'empare de La Rochelle en 1224. Dans le Midi, sa campagne de 1226 prépare le règlement de 1229 avec le comte de Toulouse.
+**II.** Le roi gouverne par des officiers révocables, baillis et sénéchaux, dont il contrôle les comptes. Après la perte des archives itinérantes à Fréteval (1194), la monarchie conserve davantage d'actes à Paris. Sous Louis IX, le Parlement exerce la justice du roi et les ordonnances de 1254 et 1256 encadrent ses agents.
+**III.** Le regnum Francie dépasse le domaine que le roi administre directement. Ainsi, au traité de Paris de 1259, Henri III conserve la Guyenne mais reconnaît en tenir le fief du roi de France. Le maintien de la paix, la justice d'appel et la mobilisation pour la croisade donnent une dimension commune à des territoires de coutumes différentes.
+**Conclusion** : de Philippe Auguste à Louis IX, le regnum Francie devient un État territorial, administré et pensé, au centre de la chrétienté occidentale (J. W. Baldwin, The Government of Philip Augustus, 1986).
 
 **Leçon 2 — Cinéma et culture nationale au Moyen-Orient (1920-années 1990).**
 *Problématique* : comment le cinéma participe-t-il de la construction des cultures nationales au Moyen-Orient des années 1920 aux années 1990 ?
-**Plan** : I. L'Égypte, Hollywood du monde arabe (années 1930-1960) ; II. Turquie, Iran, Liban : des cinémas nationaux contrastés (1950-1979) ; III. Censure, exil et circulations régionales (1979-années 1990).
-**I.** L'Égypte développe à partir des années 1930 la plus grande industrie cinématographique arabe : studios Misr (fondés en 1935 par Talaat Harb), comédies musicales, stars (Umm Kulthum, Omar Sharif, Faten Hamama) ; après 1952, le cinéma soutient le nationalisme (films de Youssef Chahine). La télévision égyptienne naît en 1960.
-**II.** La Turquie développe le Yeşilçam (cinéma populaire des années 1950-1970, mélodrames) ; Yılmaz Güney remporte la Palme d'or à Cannes (Yol, 1982, interdit en Turquie). En Iran, avant 1979, un « nouveau cinéma » émerge (Dariush Mehrjui, La Vache, 1969) ; la télévision iranienne date de 1958. Le Liban produit un cinéma arabe de qualité dans les années 1960-1970, ruiné par la guerre civile (1975-1990).
-**III.** Après la révolution iranienne (1979), la censure islamique oriente la production (Abbas Kiarostami, Où est la maison de mon ami ?, 1987) ; les réalisateurs exilés (Palestiniens : Elia Suleiman) ou en butte aux régimes (Syrie, Irak) circulent entre Beyrouth, Damas et Paris. Les cassettes vidéo diffusent les films interdits.
+**Plan** : I. L'Égypte, Hollywood du monde arabe (années 1920-1960) ; II. Turquie, Iran, Liban : des cinémas nationaux contrastés (1950-1979) ; III. Censure, exil et circulations régionales (1979-années 1990).
+**I.** Dès 1927, Aziza Amir produit et interprète Leïla. L'Égypte développe à partir des années 1930 la plus grande industrie cinématographique arabe : studios Misr (fondés en 1935 par Talaat Harb), comédies musicales, stars (Umm Kulthum, Omar Sharif, Faten Hamama) ; les chansons et les dialogues popularisent l'arabe égyptien dans toute la région. Dans Saladin (1963), Youssef Chahine fait d'un héros médiéval une figure de l'unité arabe.
+**II.** En Turquie, les mélodrames de Yeşilçam (années 1950-1970) mettent en scène les tensions entre famille et modernité urbaine. En Iran, La Vache de Dariush Mehrjui (1969) rend visible la pauvreté rurale dans un pays où le chah célèbre la modernisation. Beyrouth attire des capitaux et des artistes arabes avant la guerre civile de 1975.
+**III.** La guerre civile libanaise devient elle-même un sujet de cinéma dans Petites Guerres de Maroun Bagdadi (1982). Interdit en Turquie, Yol de Şerif Gören et Yılmaz Güney obtient la Palme d'or ex æquo à Cannes en 1982. En Iran, malgré la censure, Abbas Kiarostami explore la société rurale dans Où est la maison de mon ami ? (1987). En 1996, Elia Suleiman interroge l'identité palestinienne entre Nazareth et Jérusalem dans Chronique d'une disparition.
 **Conclusion** : des années 1920 aux années 1990, le cinéma est à la fois industrie nationale (Égypte), industrie populaire (Turquie) et art contraint par les censures, au service ou en dépit des projets nationaux (V. Shafik, Arab Cinema, 1998).
 
 > [!METHODE]
@@ -1181,36 +1183,36 @@
 ### Q39 — « Activités et place des femmes dans le monde grec entre 510 et 362 avant notre ère » / « La monarchie capétienne et ses finances entre 1180 et 1270 »
 
 > [!INDICATION]
-> Pour les femmes dans le monde grec : la citoyenne dans l'oikos (maison, cultes, funérailles), les esclaves et courtisanes (hétaïres), la loi de 451/450 — et les débats du IVe siècle (comédie, Platon).
+> Pour les femmes dans le monde grec : la citoyenne dans l'oikos (maison, cultes, funérailles), les esclaves et courtisanes (hétaïres), la loi de 451/450 — et les débats des Ve et IVe siècles (comédie, Platon).
 
 > [!INDICATION]
-> Pour les finances de la monarchie capétienne (1180-1270) : revenus du domaine et aides, administration (Trésor des chartes, Chambre aux deniers, monnaie), dépenses (guerre, croisade, Sainte-Chapelle) et crédit (Templiers, Lombards, dîme de 1245).
+> Pour les finances de la monarchie capétienne (1180-1270) : revenus du domaine et aides, administration (Temple, Chambre aux deniers, monnaie), dépenses (guerre, croisade, Sainte-Chapelle) et financement extraordinaire (avances et prélèvements de croisade).
 
 #### Solution
 
 **Leçon 1 — Activités et place des femmes dans le monde grec (510-362 av. J.-C.).**
 *Problématique* : quelle place occupent les femmes dans les cités grecques entre 510 et 362 av. J.-C. ?
-**Plan** : I. La femme citoyenne : l'oikos, la gestion domestique et les cultes ; II. Hors de la citoyenneté : esclaves, courtisanes (hétaïres) et étrangères ; III. Le IVe siècle : débats sur la place des femmes (comédie, philosophie).
-**I.** La femme légitime (gyne) vit recluse dans l'oikos (appartement des femmes) : elle file la laine, supervise les esclaves, élève les enfants, gère le budget domestique. Elle participe aux panégyries féminines (Thesmophories à Athènes, cultes de Déméter) et aux funérailles (prothesis), où son rôle rituel est essentiel.
-**II.** Les esclaves femmes travaillent à la maison ou comme nourrices ; les courtisanes (hétaïres comme Aspasie, compagne de Périclès) tiennent une place intellectuelle et sociale à Athènes ; les étrangères (métèques) suivent le statut de leur mari.
-**III.** La comédie (Aristophane, Lysistrata, 411) et la philosophie (Platon, République, V) débattent de la condition féminine ; la loi de 451/450 fonde la citoyenneté sur la filiation maternelle autant que paternelle, ce qui reconnaît la citoyenne comme mère de citoyens.
-**Conclusion** : entre 510 et 362, la femme grecque, exclue de la vie politique, exerce un rôle domestique, religieux et économique essentiel dans la cité.
+**Plan** : I. Les femmes de statut civique : l'oikos, la gestion domestique et les cultes ; II. Travail des esclaves et statut des étrangères ; III. Pratiques et représentations aux Ve et IVe siècles (comédie, philosophie).
+**I.** À Athènes, l'oikos désigne la maisonnée et son patrimoine. L'idéal de l'épouse qui supervise le travail de la laine, les réserves et les esclaves (Xénophon, Économique) suppose une certaine aisance. Des femmes travaillent aussi sur les marchés. La citoyenne participe aux panégyries féminines (Thesmophories à Athènes, cultes de Déméter) et aux funérailles (prothesis), où son rôle rituel est essentiel.
+**II.** Les femmes esclaves travaillent notamment à la maison, dans les ateliers ou comme nourrices. Des métèques peuvent exercer une activité économique et acquitter le métoikion en leur nom. Aspasie, originaire de Milet et compagne de Périclès, est la cible de railleries qui ne permettent pas d'établir son statut d'hétaïre.
+**III.** La loi athénienne de 451/450 fait de l'ascendance maternelle une condition de la citoyenneté. Lysistrata d'Aristophane (411) imagine une action politique féminine et Platon envisage des femmes gardiennes (République, V). À Sparte, des femmes disposent de biens importants. Au début du IVe siècle, Kyniska remporte deux victoires olympiques comme propriétaire d'attelages.
+**Conclusion** : entre 510 et 362, les femmes, généralement exclues des assemblées politiques, exercent des responsabilités religieuses et économiques variables selon leur statut, leur fortune et leur cité.
 
 **Leçon 2 — La monarchie capétienne et ses finances entre 1180 et 1270.**
 *Problématique* : quelles sont les ressources et les dépenses de la monarchie capétienne entre 1180 et 1270 ?
-**Plan** : I. Les revenus du domaine royal et les « aides » féodales ; II. L'administration financière (Trésor des chartes, Chambre aux deniers, monnaie) ; III. Les grandes dépenses (guerre, croisade, palais) et le recours au crédit.
-**I.** Le roi vit « du sien » : revenus fonciers du domaine royal (cens, tailles, banalités), péages, forêts, et « aides » féodales levées sur les vassaux aux quatre cas (chevalerie du fils aîné, mariage de la fille aînée, croisade, rançon du seigneur). La taille royale reste exceptionnelle avant Philippe le Bel.
-**II.** L'administration se structure : Trésor des chartes (archives royales, fin du XIIe siècle, au Louvre), Chambre aux deniers (comptabilité, attestée dans la seconde moitié du XIIIe siècle), chancellerie (chartes scellées du sceau royal). La monnaie royale s'affermit (gros tournois, frappé à partir de 1266).
-**III.** Les dépenses sont lourdes : guerre (conquête de la Normandie, 1204 ; Bouvines, 1214), croisades de Louis IX (1248-1254 : captivité et rançon payée en 1251), achat de la Couronne d'épines (1239, plus de 100 000 livres tournois) et construction de la Sainte-Chapelle (consacrée en 1248). Le roi emprunte aux Templiers, aux Lombards et aux banquiers italiens ; la dîme pour la croisade est levée (concile de Lyon, 1245).
+**Plan** : I. Les revenus du domaine royal et les « aides » féodales ; II. L'administration financière (Temple, Chambre aux deniers, monnaie) ; III. Les grandes dépenses (guerres, croisades et fondations pieuses) et le recours au crédit.
+**I.** Le roi vit « du sien » : revenus fonciers du domaine royal (cens, tailles, banalités), péages, forêts, et « aides » féodales levées sur les vassaux aux quatre cas (chevalerie du fils aîné, mariage de la fille aînée, croisade, rançon du seigneur). Ces aides occasionnelles, dont les conditions varient selon les coutumes, se distinguent des recettes ordinaires du domaine.
+**II.** Le compte général de 1202-1203 témoigne du contrôle des recettes et dépenses des agents royaux. Le Temple de Paris garde une partie du trésor et effectue des paiements pour le roi. La Chambre aux deniers règle les dépenses de l'Hôtel. Le Trésor des chartes conserve quant à lui les archives. La monnaie royale s'affermit (gros tournois, frappé à partir de 1266).
+**III.** La conquête de la Normandie (1204), la campagne de 1214 et les croisades de Louis IX (1248-1254 et 1270) exigent de fortes liquidités. La libération du roi en mai 1250 entraîne le versement d'une rançon. L'acquisition des reliques de la Passion et la construction de la Sainte-Chapelle (1248) pèsent aussi sur les finances royales. Le souverain recourt à des avances de fonds et à des prélèvements extraordinaires sur les revenus du clergé pour la croisade.
 **Conclusion** : entre 1180 et 1270, la monarchie capétienne affirme ses finances domaniales et administratives, tout en recourant de plus en plus au crédit pour la guerre et la croisade.
 
 > [!METHODE]
-> Rappel de cours — pour un sujet « finances de l'État », distinguer toujours recettes ordinaires (domaine, aides), recettes extraordinaires (taille, dîme, emprunts) et dépenses (guerre, cour, edificios religieux) ; la monnaie est un attribut de souveraineté.
+> Rappel de cours — pour un sujet « finances de l'État », distinguer toujours recettes ordinaires (domaine), ressources extraordinaires (aides, prélèvements de croisade, emprunts) et dépenses (guerre, cour, édifices religieux) ; la monnaie est un attribut de souveraineté.
 
 ### Q40 — « La place des étrangers dans les diverses communautés grecques entre 510 et 362 avant notre ère » / « Hachémites et construction étatique au Moyen-Orient (1920-1958) »
 
 > [!INDICATION]
-> Pour les étrangers dans les communautés grecques : métèques (métoikion, service, prostates), périèques en pays dorien, xenia et proxénie, et la montée de la xénophobie au IVe siècle.
+> Pour les étrangers dans les communautés grecques : métèques (métoikion, service, prostates), différences entre les cités, xenia et proxénie, privilèges et expulsions.
 
 > [!INDICATION]
 > Pour les Hachémites (1920-1958) : de la révolte arabe (1916) aux mandats (Irak 1921, Transjordanie 1921), indépendances (Irak 1932, Jordanie 1946), jusqu'à la révolution irakienne de 1958 et à la crise jordanienne de 1958.
@@ -1219,18 +1221,18 @@
 
 **Leçon 1 — La place des étrangers dans les communautés grecques (510-362 av. J.-C.).**
 *Problématique* : quelle place les cités grecques réservent-elles aux étrangers entre 510 et 362 av. J.-C. ?
-**Plan** : I. Les catégories d'étrangers : métèques, périèques, « barbares » ; II. Droits et devoirs : protection, impôts, service militaire ; III. L'étranger entre hospitalité (xenia) et xénophobie.
-**I.** Dans chaque cité, l'étranger résident est le métèque (métoikos) : ni citoyen ni esclave, il paie le métoikion (taxe de résidence) et, à Athènes, la loi de 451/450 le prive de descendance citoyenne. En pays dorien, le périèque (habitant des villages autour de Sparte) commerce et sert dans l'armée sans être citoyen ; les « barbares » (non-Grecs) sont théoriquement exclus de la communauté civique.
-**II.** L'étranger est protégé (proxenos, magistrat chargé des étrangers à Athènes ; droit de plaider via un prostates) mais astreint au service militaire (hoplite ou rameur) et aux liturgies ; il ne peut posséder de terre.
-**III.** L'hospitalité (xenia) lie les Grecs entre cités (réseaux de proxénies, Delphes) ; mais les guerres Médiques (490-479) et les crises du IVe siècle nourrissent la xénophobie (discours contre les métèques à Athènes).
-**Conclusion** : entre 510 et 362, l'étranger dans le monde grec est toléré, protégé et exploité fiscalement, mais strictement exclu de la citoyenneté et de la propriété foncière.
+**Plan** : I. Les catégories d'étrangers : visiteurs, résidents, Grecs et non-Grecs ; II. Droits et devoirs : protection, impôts, service militaire ; III. L'étranger entre hospitalité (xenia) et xénophobie.
+**I.** Un Grec est un étranger (xenos) dans une cité autre que la sienne. Le terme « barbare » renvoie à une distinction de langue et de culture. Athènes distingue le visiteur du résident libre de statut métèque. À Sparte, les périèques sont des membres libres des communautés lacédémoniennes, distincts des citoyens spartiates et des visiteurs étrangers.
+**II.** À Athènes, le métèque a un garant citoyen (prostatès), relève du polémarque pour certaines affaires judiciaires et paie en principe le métoikion. Les hommes peuvent être mobilisés et les plus riches assurent certaines liturgies. L'enktèsis permet à des bénéficiaires étrangers d'acquérir des biens fonciers.
+**III.** L'hospitalité personnelle (xenia) se distingue de la proxénie. Une cité honore comme proxène un homme qui accueille et défend ses ressortissants dans sa propre cité. Les expulsions d'étrangers attribuées à Sparte contrastent avec l'octroi athénien de la citoyenneté aux Platéens réfugiés. Même à Athènes, les persécutions des Trente en 404 révèlent la précarité de la protection des métèques.
+**Conclusion** : entre 510 et 362, la place de l'étranger dépend de la cité, de la durée du séjour et des services rendus. L'exclusion politique ordinaire connaît des exceptions collectives ou individuelles.
 
 **Leçon 2 — Hachémites et construction étatique au Moyen-Orient (1920-1958).**
-*Problématique* : comment les Hachémites construisent-ils deux États arabes (Irak et Transjordanie/Jordanie) sous le mandat britannique entre 1920 et 1958 ?
-**Plan** : I. La révolte arabe (1916) et les mandats (1920-1921) ; II. L'Irak hachémite de Fayçal Ier (1921-1933) et la révolte de 1920 ; III. La Transjordanie d'Abdallah et la Jordanie de 1946 à 1958.
-**I.** Le chérif Hussein de La Mecque lance la révolte arabe (juin 1916) avec l'appui britannique (Lawrence, accords Hussein-McMahon, 1915) contre l'Empire ottoman ; son fils Fayçal proclame le royaume arabe de Syrie (mars 1920), mais les Français le chassent (bataille de Mayssaloun, 24 juillet 1920). Fayçal devient roi d'Irak (23 août 1921) sous mandat britannique (conférence du Caire, 1921).
-**II.** L'Irak proclame son indépendance en 1932 (traité de 1930) et rejoint la SDN, mais la monarchie de Fayçal Ier (mort 1933), du régent Abdelilah et du jeune Fayçal II reste sous influence britannique (traité de 1930, bases aériennes, pétrole de l'IPC). La grande révolte arabe de 1920 (insurrection chiite et kurde) est réprimée par les Britanniques.
-**III.** Abdallah, autre fils de Hussein, devient émir de Transjordanie (1921) ; le royaume de Jordanie est proclamé indépendant le 17 juin 1946 (traité anglo-jordanien de 1946). Abdallah Ier (roi en 1946) est assassiné à Jérusalem le 29 juillet 1951 ; son fils Talal (1951-1952) puis Hussein (à partir de 1953) règnent. En 1955, la Jordanie adhère au pacte de Bagdad ; la révolution irakienne du 14 juillet 1958 (Kassem) élimine les Hachémites d'Irak (Fayçal II exécuté), tandis que la Jordanie, menacée, est sauvée par une intervention britannique (juillet 1958) et américaine.
+*Problématique* : comment les Hachémites construisent-ils deux États arabes (Irak et Transjordanie/Jordanie) sous tutelle britannique puis après l'indépendance entre 1920 et 1958 ?
+**Plan** : I. La révolte arabe (1916) et les mandats (1920-1921) ; II. L'Irak de l'insurrection de 1920 au pacte de Bagdad (1955) ; III. La Transjordanie d'Abdallah et la Jordanie de 1946 à 1958.
+**I.** Le chérif Hussein de La Mecque lance la révolte arabe (juin 1916) avec l'appui britannique (Lawrence, correspondance Hussein-McMahon, 1915-1916) contre l'Empire ottoman ; son fils Fayçal proclame le royaume arabe de Syrie (mars 1920), mais les Français le chassent (bataille de Mayssaloun, 24 juillet 1920). Fayçal devient roi d'Irak (23 août 1921) sous mandat britannique (conférence du Caire, 1921).
+**II.** En Irak, l'insurrection de 1920, associant notamment des groupes sunnites et chiites, incite les Britanniques à préférer la tutelle indirecte. Fayçal s'appuie sur une armée nationale et la Constitution de 1925. L'entrée à la SDN en 1932 consacre l'indépendance, mais le traité de 1930 maintient l'influence britannique. Ghazi (1933-1939) puis Fayçal II, d'abord sous la régence d'Abdelilah, lui succèdent. L'Irak adhère au pacte de Bagdad en 1955.
+**III.** Émir de Transjordanie dès 1921, Abdallah s'appuie sur les subsides britanniques et la Légion arabe. L'indépendance est proclamée le 25 mai 1946 et Abdallah devient roi. L'annexion de la Cisjordanie en 1950 transforme le royaume. Après son assassinat à Jérusalem le 20 juillet 1951, Talal puis Hussein (roi en 1952, investi en 1953) lui succèdent. La Jordanie reste en dehors du pacte de Bagdad. L'Union arabe irako-jordanienne de février 1958 s'effondre le 14 juillet avec le renversement de Fayçal II. Des troupes britanniques viennent soutenir Hussein.
 **Conclusion** : entre 1920 et 1958, les Hachémites fondent en Irak et en Jordanie des monarchies mandataires qui s'émancipent (1932, 1946) avant d'être renversées (Irak, 1958) ou menacées (Jordanie) par le nationalisme arabe (Avi Shlaim, Collusion across the Jordan, 1988).
 
 > [!METHODE]
@@ -1242,25 +1244,25 @@
 > « Contacts pacifiques » : commerce maritime, sanctuaires panhelléniques et jeux (trêve olympique), amphictyonies, proxénies et xenia, mariages dynastiques — tout ce qui relie sans les armes.
 
 > [!INDICATION]
-> Pour les formes de la guerre (1180-1270) : guerre féodale (sièges, chevauchées, Bouvines 1214), guerre royale (Normandie 1204) et croisade (albigeoise 1209-1229 ; 1248-1254 ; 1270), puis la paix du roi (Trêve de Dieu, quarantaine de 1245, ordonnances de 1254-1256).
+> Pour les formes de la guerre (1180-1270) : guerre féodale (sièges, chevauchées, Bouvines 1214), guerre royale (Normandie 1204) et croisade (albigeoise 1209-1229 ; 1248-1254 ; 1270), puis la paix du roi (Trêve de Dieu, quarantaine du roi, mesures de 1258).
 
 #### Solution
 
 **Leçon 1 — Les contacts pacifiques entre communautés dans le monde grec (510-362 av. J.-C.).**
 *Problématique* : quels contacts pacifiques (commerce, culture, religion, droit) relient les communautés du monde grec entre 510 et 362 av. J.-C. ?
-**Plan** : I. Le commerce et les sanctuaires panhelléniques, lieux d'échange ; II. Les circulations culturelles et religieuses (artistes, cultes, jeux) ; III. Les institutions de paix : amphictyonies, proxénies, trêves olympiques.
-**I.** Le commerce maritime relie cités grecques et peuples étrangers (Égypte, mer Noire, Levant, Occident) : blé, vin, huile, esclaves, métaux, ivoire, épices transitent par les ports (Pirée, Corinthe, Délos, Thasos). Les sanctuaires panhelléniques (Delphes, Délos, Olympie, Eleusis) sont des espaces de rencontre où se nouent des réseaux de proxénie (proxenos) et d'hospitalité (xenia).
-**II.** Les artistes (architectes, sculpteurs, peintres), les médecins (Cos, Cnide), les poètes et les sophistes circulent de cité en cité (Pindare, Hérodote, Gorgias) ; les Jeux (olympiques 776, pythiques, néméens, isthmiques) rassemblent les Grecs dans la paix sacrée (ekecheiria, trêve olympique).
-**III.** Les amphictyonies (Delphes, Delos) gèrent les sanctuaires communs et prononcent des sentences (amendes, exclusions) ; les traités (symbola) règlent le commerce et l'asylie entre cités ; les mariages dynastiques (tyrans de Sicile) scellent des alliances.
+**Plan** : I. Le commerce et les sanctuaires panhelléniques, lieux d'échange ; II. Les circulations culturelles et religieuses (artistes, cultes, jeux) ; III. De la gestion des sanctuaires aux conventions judiciaires et aux alliances matrimoniales.
+**I.** Le commerce maritime relie cités grecques et peuples étrangers (Égypte, mer Noire, Levant, Occident) : blé, vin, huile, esclaves, métaux, ivoire, épices transitent par les ports (Pirée, Corinthe, Délos, Thasos). Les sanctuaires panhelléniques (Delphes, Délos, Olympie, Éleusis) sont des espaces de rencontre où se nouent des réseaux de proxénie (proxenos) et d'hospitalité (xenia).
+**II.** Les artistes (architectes, sculpteurs, peintres), les médecins (Cos, Cnide), les poètes et les sophistes circulent de cité en cité (Pindare, Hérodote, Gorgias) ; les concours olympiques, pythiques, néméens et isthmiques rassemblent des Grecs de multiples cités. La trêve olympique protège la fête et le déplacement des participants sans suspendre toutes les guerres. En 420, les Éléens excluent les Spartiates pour violation de cette trêve (Thucydide, V, 49-50).
+**III.** L'amphictyonie de Delphes associe plusieurs peuples à la gestion du sanctuaire. Les conventions judiciaires (symbola) permettent de régler des litiges entre ressortissants de cités différentes. Les mariages dynastiques scellent aussi des alliances, comme celle des maisons de Gélon de Syracuse et de Théron d'Agrigente.
 **Conclusion** : entre 510 et 362, le monde grec est un espace de paix négociée et d'échanges intenses, où circulent biens, hommes, idées et cultes, malgré les guerres.
 
 **Leçon 2 — Les formes de la guerre dans le royaume de France entre 1180 et 1270.**
 *Problématique* : quelles formes prend la guerre dans le royaume de France entre 1180 et 1270 ?
-**Plan** : I. La guerre féodale : sièges de châteaux et batailles rangées (Bouvines, 1214) ; II. La guerre royale : conquêtes (Normandie, 1204) et croisades (1209-1229 ; 1248-1254 ; 1270) ; III. La paix du roi : Trêve de Dieu, quarantaine, ordonnances de Louis IX.
-**I.** La guerre féodale oppose seigneurs entre eux (chevauchées, sièges de mottes puis de châteaux de pierre — Château-Gaillard, assiégé du 16 septembre 1203 au 6 mars 1204 —, engins de siège : trébuchet, pierrière, mines) et emploie des mercenaires (routiers). La bataille rangée reste décisive : Bouvines (27 juillet 1214), où la cavalerie lourde de Philippe Auguste écrase la coalition (Otton IV, Jean sans Terre, comte de Flandre).
-**II.** Le roi mène la guerre pour agrandir le domaine (conquête de la Normandie, 1204) et la guerre sainte : croisade albigeoise (1209-1229 : siège de Béziers, 22 juillet 1209, massacre ; bataille de Muret, 12 septembre 1213 ; traité de Paris-Meaux, 1229), croisades de Louis IX (Égypte, 1248-1254 : défaite de Mansourah, 6 avril 1250 ; Tunis, 1270, où le roi meurt le 25 août 1270).
-**III.** Face à la guerre privée, l'Église et le roi imposent la paix : Trêve de Dieu (XIe siècle, reprise au XIIIe), « quarantaine du roi » (ordonnance de 1245 : 40 jours de paix avant toute vengeance dans le domaine), interdiction du duel judiciaire et des guerres privées par les ordonnances de Louis IX (1254-1256).
-**Conclusion** : entre 1180 et 1270, la guerre dans le royaume de France passe de la guerre féodale à la guerre royale et sacrée, de plus en plus encadrée par la paix du roi (P. Contamine, La guerre au Moyen Âge, 2003).
+**Plan** : I. La guerre féodale : sièges de châteaux et batailles rangées (Bouvines, 1214) ; II. La guerre royale : conquêtes (Normandie, 1204) et croisade albigeoise (1209-1229) ; III. La paix du roi : Trêve de Dieu, quarantaine, ordonnances de Louis IX.
+**I.** Les guerres entre seigneurs prennent la forme de chevauchées et de sièges, avec le concours de vassaux et de soldats rémunérés. La bataille rangée, plus rare, peut être décisive. Le 27 juillet 1214 à Bouvines, chevaliers et contingents communaux de Philippe Auguste battent Otton IV et ses alliés, dont le comte de Flandre. Jean sans Terre a déjà reculé à La Roche-aux-Moines sur un autre front.
+**II.** La chute de Château-Gaillard le 6 mars 1204 après plusieurs mois de siège ouvre à Philippe Auguste la conquête de la Normandie. Dans le Midi, la croisade albigeoise associe objectifs religieux et rivalités seigneuriales. Après le sac de Béziers (1209) et la victoire de Simon de Montfort à Muret (1213), l'intervention de Louis VIII en 1226 prépare le traité de Paris de 1229. Les croisades outre-mer de Louis IX intéressent aussi le royaume par les levées d'hommes et d'argent qu'elles nécessitent.
+**III.** La Trêve de Dieu limite les jours de combat. La quarantaine du roi protège pendant quarante jours les parents absents de la querelle initiale. En 1258, Louis IX cherche à interdire les guerres privées dans le domaine. L'application de ces mesures dépend de la capacité des agents royaux à imposer la paix.
+**Conclusion** : entre 1180 et 1270, guerres seigneuriales, campagnes royales et croisades coexistent. Le roi affirme son autorité en mobilisant ces différentes formes de guerre et en limitant la violence privée (P. Contamine, La Guerre au Moyen Âge).
 
 > [!METHODE]
 > Rappel de cours — pour un sujet « formes de la guerre », classer par acteurs (seigneurs, roi, croisés) et par techniques (siège, bataille rangée, chevauchée) ; terminer par les tentatives de limitation de la guerre (Trêve de Dieu, quarantaine du roi).
@@ -1269,11 +1271,11 @@
 
 **Méthode de la leçon orale.** Définir chaque terme du sujet ; borner (quoi, où, quand) ; poser une problématique qui met le sujet en tension ; annoncer un plan en deux ou trois parties justifié ; développer avec des repères précis (dates, acteurs, lieux, sources, historiens) ; conclure en répondant à la problématique. À l'oral, prévoir les questions du jury sur les définitions, les contre-exemples et l'historiographie.
 
-**Grèce classique (510-362 av. J.-C.).** Sources : Hérodote (Histoires), Thucydide (431-411), Xénophon (Helléniques, 411-362 ; Anabase), Diodore (livres XI-XVI), Plutarque (Vies), Aristote (Constitution d'Athènes, Politique), orateurs attiques, inscriptions (Athènes), papyrus d'Égypte, archéologie et monnaies. Institutions : Athènes — dix tribus (Clisthène, 508/507), Assemblée (Pnyx, quorum 6 000), Conseil des 500, magistrats élus/tirés au sort, dokimasia/euthyna, tribunaux populaires, ostracisme (487-417), misthos (années 450), loi de 451/450, Ligue de Délos (478/477, trésor transféré en 454, dissous en 404) ; Sparte — deux rois, gerousia (28), cinq éphores, apella, agogè, hilotes, krypteia. Guerres : Marathon (490), Salamine (480), Platées (479), guerre du Péloponnèse (431-404 : paix de Nicias 421, Sicile 415-413, Egospotamos 405, capitulation 404), Leuctres (371), Mantinée (362), Chéronée (338). Repères historiographiques : M. H. Hansen (1991), W. G. Forrest (1954), D. Kagan (2003), P. Cartledge, R. Rhodes (1993).
+**Grèce classique (510-362 av. J.-C.).** Sources : Hérodote (Histoires), Thucydide (431-411), Xénophon (Helléniques, 411-362 ; Anabase), Diodore (livres XI à XV pour 480-362), Plutarque (Vies), Aristote (Constitution d'Athènes, Politique), orateurs attiques, inscriptions (Athènes), papyrus d'Égypte, archéologie et monnaies. Institutions : Athènes — dix tribus (Clisthène, 508/507), Assemblée (Pnyx, seuil de 6 000 pour certains votes), Conseil des 500, magistrats élus/tirés au sort, dokimasia/euthyna, tribunaux populaires, ostracisme (de 488/487 aux années 410), misthos (années 450), loi de 451/450, Ligue de Délos (478/477, trésor transféré en 454/453, ligue dissoute en 404) ; Sparte — deux rois, gérousie (28 gérontes et les 2 rois), cinq éphores, apella, agogè, hilotes, krypteia. Guerres : Marathon (490), Salamine (480), Platées (479), guerre du Péloponnèse (431-404 : paix de Nicias 421, Sicile 415-413, Egospotamos 405, capitulation 404), Leuctres (371), Mantinée (362). Repères historiographiques : M. H. Hansen (1991), R. Meiggs (1972), D. Kagan (2003), P. Cartledge, P. J. Rhodes (1993).
 
-**Chrétienté occidentale (1180-1270).** Monarchie capétienne : domaine royal (1204, Bouvines 1214, traité de Paris 1259), administration (baillis, sénéchaux, Parlement, Trésor des chartes, Chambre aux deniers), sacre de Reims et thaumaturgie (Bloch, 1924 ; Kantorowicz, 1957), ordonnances de Louis IX (1245, 1254, 1256), croisades (albigeoise 1209-1229 ; 1248-1254 ; 1270). Église : Latran IV (1215), ordres mendiants (1209/1216/1223), Inquisition (1233), universités (Bologne 1158, Paris 1215/1231, Oxford, Salerne), art roman puis gothique (Chartres 1194, Reims 1211, Amiens 1220, Sainte-Chapelle 1248). Société : seigneurie (cens, banalités, corvées, mainmorte), défrichements, communes et chartes (Lorris 1155), foires de Champagne, marchands italiens et « révolution commerciale » (Lopez, 1971). Italie : communes, podestat, Guelfes/Gibelins, Frédéric II (Melfi 1231, Lyon 1245). Repères : Duby (1962, 1978), Fossier (1982), Southern (1968, 1972), Le Goff (1957, 1999), Favier (2002), Baldwin (1968).
+**Chrétienté occidentale (1180-1270).** Monarchie capétienne : domaine royal (1204, Bouvines 1214, traité de Paris 1259), administration (baillis, sénéchaux, Parlement, Trésor des chartes, Chambre aux deniers), sacre de Reims et thaumaturgie (Bloch, 1924 ; Kantorowicz, 1957), ordonnances de Louis IX (1254, 1256, 1258), croisades (albigeoise 1209-1229 ; 1248-1254 ; 1270). Église : Latran IV (1215), ordres mendiants (1209/1216/1223), Inquisition pontificale (années 1230), universités (Bologne, Paris 1215/1231, Naples 1224), art roman et gothique (Chartres 1194, Reims 1211, Amiens 1220, Sainte-Chapelle 1248). Société : seigneurie (cens, banalités, corvées, mainmorte), défrichements, communes et chartes (Lorris 1155), foires de Champagne, marchands italiens et « révolution commerciale » (Lopez, 1971). Italie : communes, podestat, Guelfes/Gibelins, Frédéric II (Melfi 1231, Lyon 1245). Repères : Duby (1962, 1978), Fossier (1982), Morris (1989), Le Goff (1957, 1996, 1999), Baldwin (1986, 2006).
 
-**Moyen-Orient (1920-2011).** Frontières et mandats : Sykes-Picot (1916), San Remo (1920), Lausanne (1923), pacte national libanais (1943). États et nationalismes : Turquie kémaliste (1923, réformes, DP 1950), Égypte (1952, Nasser, Sadate, Moubarak), Irak (monarchie hachémite 1921-1958, Baas 1968, Saddam 1979), Syrie (Baas 1963, Hafez el-Assad 1970), Iran (Reza Chah 1925-1941, Mossadegh 1951, « Révolution blanche » 1963, révolution islamique 1979), Jordanie (1946), Arabie saoudite (1932). Conflits : Palestine (Balfour 1917, révolte 1936-1939, Livre blanc 1939, 1948, Oslo 1993), guerres israélo-arabes (1948, 1967, 1973), Suez (1956), Liban (1978, 1982, 2000, 2006), guerres du Golfe (1991, 2003), Afghanistan (1979-1989, 2001). Pétrole : concessions (1901-1938), Sept Sœurs (1928), OPEP (1960), choc de 1973. Islam politique : Frères musulmans (1928), Khomeyni (1979), Al-Qaïda (1988), 11 Septembre 2001, Printemps arabe (2011). Repères : Hourani (1962), Fromkin (1992), Khalidi (1997), Shlaim (1988, 1995), Zürcher (2004), Keddie (1981), Abrahamian (1982, 1993), Tripp (2000), Kepel (2000), Roy (1992), Little (2008), Quandt (2005), Dupree (2002), Shafik (1998), Barr (2002), Kerr (1965).
+**Moyen-Orient (1920-2011).** Frontières et mandats : Sykes-Picot (1916), San Remo (1920), Lausanne (1923), pacte national libanais (1943). États et nationalismes : Turquie kémaliste (1923, réformes, DP 1950), Égypte (1952, Nasser, Sadate, Moubarak), Irak (monarchie hachémite 1921-1958, Baas 1968, Saddam 1979), Syrie (Baas 1963, Hafez el-Assad 1970), Iran (Reza Chah 1925-1941, Mossadegh 1951, « Révolution blanche » 1963, révolution islamique 1979), Jordanie (1946), Arabie saoudite (1932). Conflits : Palestine (Balfour 1917, révolte 1936-1939, Livre blanc 1939, 1948, Oslo 1993), guerres israélo-arabes (1948, 1967, 1973), Suez (1956), Liban (1978, 1982, 2000, 2006), guerres du Golfe (1991, 2003). Pétrole : concessions (1901-1938), accords d'Achnacarry et de la Ligne rouge (1928), OPEP (1960), choc de 1973. Islam politique : Frères musulmans (1928), Khomeyni (1979), Al-Qaïda (1988), 11 Septembre 2001, Printemps arabe (2011). Repères : Hourani (1962), Fromkin (1989), Khalidi (1997), Shlaim (1988, 1995), Zürcher (2004), Keddie (1981), Abrahamian (1982, 1993), Tripp (2000), Kepel (2000), Roy (1992), Little (2008), Quandt (2005), Shafik (1998), Barr (2011), Kerr (1965).
 
 ## Bilan
 
@@ -1281,24 +1283,12 @@
 
 - Pour une leçon orale, la structure « définition des termes → bornage → problématique → plan en 2-3 parties → développement daté et sourcé → conclusion » est la base ; éviter le plan chronologique systématique quand le sujet est notionnel.
 - Sujet « les sources sur… » : classer les sources (littéraires, épigraphiques, matérielles, papyrologiques, numismatiques), puis critique (dates, auteurs, biais, transmission).
-- Sujet « guerre(s) » : causes lointaines/immediates, phases datées, batailles et conséquences ; distinguer guerre hoplitique, siège, guerre navale, guerre féodale, croisade.
+- Sujet « guerre(s) » : causes lointaines et immédiates, phases datées, batailles et conséquences ; distinguer guerre hoplitique, siège, guerre navale, guerre féodale, croisade.
 - Sujet « institutions » vs « pratiques » : les institutions sont les organes, les pratiques sont les actes (voter, tirer au sort, rendre des comptes).
 - Sujet « année X » ou « période » au Moyen-Orient : choisir 2-3 événements datés et montrer ce qu'ils changent dans l'ordre régional et la guerre froide.
 - Sujet « X et Y » : montrer les interactions, ne pas juxtaposer ; sujet « entre A et B » : bornes claires et plan thématique possible ; sujet à débat (« y a-t-il eu… ? ») : discuter le terme avant de conclure.
-- Biographie politique (Nasser, Sadate, Khomeyni, Saddam, Arafat, Atatürk) : arrivée au pouvoir, action, fin du règne, avec dates et faits précis.
+- Biographie politique (Nasser, Sadate, Khomeyni, Saddam, Arafat, Atatürk) : arrivée au pouvoir, action, fin du parcours politique, avec dates et faits précis.
 
 **Pré-requis à revoir** : chronologie de la Grèce classique (510-362 av. J.-C.) et des batailles décisives ; institutions d'Athènes et de Sparte ; réforme grégorienne, Latran IV (1215), monarchie pontificale ; règne de Louis IX (ordonnances, croisades, traité de Paris 1259) ; histoire des mandats, des nationalismes et des guerres israélo-arabes ; OPEP et chocs pétroliers ; islam politique et Printemps arabe.
 
-**Questions classiques transposables** : toutes les leçons « sources » (Q5, Q7, Q9, Q11) ; « régime politique » (Q16, Q23, Q24, Q36) ; « guerre » (Q1, Q8, Q14, Q41) ; « empire/alliance » (Q15, Q16) ; « villes » (Q4, Q9, Q26, Q29) ; « foi et Église » (Q10, Q11, Q18, Q30, Q34) ; « économie et commerce » (Q12, Q32, Q35, Q37) ; « année tournante » (Q18, Q20) ; « biographies » (Q10, Q12, Q18, Q22, Q23, Q37, Q40).
-
-**Limites** : le livret ne donne que les intitulés (extraction texte, sans figures ni documents) ; aucune donnée chiffrée ni citation n'a été inventée — les repères sont ceux de l'historiographie courante, et les incertitudes sont signalées dans la revue.
-
-
-
-
-
-
-
-
-
-
+**Questions classiques transposables** : toutes les leçons « sources » (Q5, Q7, Q9, Q11) ; « régime politique » (Q16, Q23, Q24, Q36) ; « guerre » (Q1, Q8, Q14, Q41) ; « empire/alliance » (Q15, Q16) ; « villes » (Q4, Q9, Q26, Q29) ; « foi et Église » (Q10, Q11, Q18, Q30, Q34) ; « économie et commerce » (Q12, Q32, Q35, Q37) ; « année tournante » (Q18, Q20) ; « biographies » (Q10, Q12, Q18, Q22, Q23, Q34, Q37, Q40).
