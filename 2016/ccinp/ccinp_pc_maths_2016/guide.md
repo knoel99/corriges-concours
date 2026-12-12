@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve de Mathématiques, épreuve spécifique filière PC, concours CCINP, session 2016 (mardi 3 mai 2016, 14 h – 18 h, **calculatrices interdites**). Le problème est consacré aux **polynômes de Bernstein**
@@ -15,16 +17,16 @@ pour $n \in \mathbb{N}$ et $k \in [[0,n]]$, et en explore cinq facettes, dans ci
 - **Partie 1 — Géométrie (Q1–Q3)** : une courbe de Bézier quadratique construite sur les $p_{k,2}$ ; convexité du triangle $T = \{(x,y) \in [0,1]^2 \mid x+y \geq 1\}$ ; tangente en chaque point de la courbe. Notions mobilisées : convexité, courbes paramétrées, tangentes.
 - **Partie 2 — Algèbre linéaire et probabilités (Q4–Q9)** : deux endomorphismes $\phi_n$ et $B_n$ de $\mathbb{R}_n[X]$ ; la famille $F$ des $p_{k,n}$ en est une base (valeurs propres distinctes) ; la loi binomiale $\mathcal{B}(r,t)$ fournit les « trois sommes de Bernstein » ; restriction à $\mathbb{R}_2[X]$ et limites de puissances de matrices $A_n$. Notions mobilisées : endomorphismes, diagonalisation, changement de base, loi binomiale et moments, convergence de suites de matrices.
 - **Partie 3 — Analyse et probabilités (Q10–Q11)** : convergence uniforme des polynômes de Bernstein $B_n(f)$ vers $f$ quand $f$ est de classe $C^1$ sur $[0,1]$, obtenue par un argument probabiliste (Cauchy–Schwarz + accroissements finis). Notions mobilisées : espérance et variance, inégalité de Cauchy–Schwarz, inégalité des accroissements finis, convergence uniforme.
-- **Partie 4 — Intégrales (Q12–Q15)** : convergence de $\int_0^1 B_n(f)$ puis des sommes de Riemann $S_n(f) = \frac{1}{n+1}\sum f(k/n)$ (même pour $f$ seulement continue, via Weierstrass) ; intégrales impropres à paramètre et changement de variable. Notions mobilisées : intégration par parties, intégrale bêta, théorème de Weierstrass, dérivation sous le signe somme.
+- **Partie 4 — Intégrales (Q12–Q15)** : convergence de $\int_0^1 B_n(f)$ puis des sommes de Riemann $S_n(f) = \frac{1}{n+1}\sum f(k/n)$ (même pour $f$ seulement continue, par les sommes de Riemann) ; intégrales impropres à paramètre et changement de variable. Notions mobilisées : intégration par parties, sommes de Riemann, dérivation sous le signe somme, changement de variable.
 - **Partie 5 — Séries de fonctions (Q16–Q19)** : pour $k$ fixé, étude de $f_n = p_{k,n}$ et de $S(t) = \sum_n f_n(t)$ ; la somme vaut $1/t$ sur $]0,1]$, et il n'y a pas convergence normale sur $[0,1]$. Notions mobilisées : équivalents, séries entières, convergence simple/normale.
 
 **Dépendances** : parties 1 et 5 indépendantes ; la partie 3 n'utilise la partie 2 que par la question 5 ; la partie 4 n'utilise la partie 3 que par la 11.d.
 
-**Difficulté et gestion du temps** : 4 h pour 19 questions, soit une vingtaine de minutes par question en moyenne. Les questions rapides et sûres sont les calculs directs : 1.a–1.c, 2, 3.a–3.c, 4.b, 5.b–5.d, 6–8, 10, 12, 13.a–13.b, 16, 18. Les questions qui demandent plus de soin : 4.a (degré), 9.e–9.f (limites de puissances), 11 (inégalités en chaîne), 14 (Weierstrass), 15.b (domination), 19.c–19.d (série entière et convergence normale). Ne pas rester bloqué plus de quelques minutes sur une sous-question : la plupart des questions se suivent peu.
+**Difficulté et gestion du temps** : 4 h pour 19 questions, soit douze à treize minutes par question en moyenne. Les questions rapides et sûres sont les calculs directs : 1.a–1.c, 2, 3.a–3.c, 4.b, 5.b–5.d, 6–8, 10, 12, 13.a–13.b, 16, 18. Les questions qui demandent plus de soin : 4.a (degré), 9.e–9.f (limites de puissances), 11 (inégalités en chaîne), 14 (somme de Riemann à reconnaître), 15.b (domination), 19.c–19.d (série entière et convergence normale). Ne pas rester bloqué plus de quelques minutes sur une sous-question : la plupart des questions se suivent peu.
 
 **Questions abordables à ne pas manquer** : Q1–Q3 (géométrie élémentaire), Q5.c–5.d (moments classiques de la binomiale), Q7–Q8 (matrices 3×3 simples), Q10 (Cauchy–Schwarz), Q13 (intégrale bêta), Q16–Q18 (équivalents et série géométrique).
 
-**Limite de la source** : le sujet a été fourni en texte brut ; le tracé demandé en 3.d est décrit en texte (aucune figure n'est lisible dans la source). Quelques lignes de l'extraction sont partiellement illisibles (formules de 5.c–5.d, énoncé de 9.e, constante de 11.c) ; les énoncés retenus sont signalés dans la revue.
+**Remarque** : le tracé demandé en 3.d est donné sous forme de croquis en mode texte.
 
 ## Partie 1 — Géométrie
 
@@ -141,23 +143,37 @@ Puisque $t \in [0,1]$, le point $C(t)$ appartient au segment $[A(t), B(t)]$. La 
 
 $$[A(t), B(t)] \subset D_t.$$
 
-**3.d)** La source étant un texte brut, on décrit le tracé au lieu de le figurer :
+**3.d)** Description du tracé, dans un repère orthonormé :
 
 - $T$ est le triangle du carré unité de sommets $(0,1)$, $(1,1)$, $(1,0)$, délimité par la diagonale $x + y = 1$ ;
 - $C$ est l'arc de parabole d'équation $(x - y + 1)^2 = 4(1-y)$, joignant $A_0 = (0,1)$ (pour $t = 0$) à $A_2 = (1,0)$ (pour $t = 1$) et passant par $C(1/2) = (3/4,\, 3/4)$ ;
 - les segments demandés sont les tangentes à $C$ : pour $t = 0$, le segment $[(0,1), (1,1)]$ (bord supérieur du carré) ; pour $t = 1/2$, le segment $[(1/2, 1), (1, 1/2)]$, d'équation $x + y = 3/2$, tangent à $C$ en $(3/4, 3/4)$ ; pour $t = 1$, le segment $[(1,1), (1,0)]$ (bord droit du carré). La tangente en $C(t)$ a pour équation $t x + (1-t) y = 1 - t + t^2$.
 
-```
-y
-1 +--------+ A1 = (1,1)
-  |  T     /|
-  |       / |
-  |  C   /  |   C : arc de parabole de (0,1) a (1,0)
-  |    /   |   passant par C(1/2) = (3/4, 3/4)
-  |   / seg t=1/2 : x+y = 3/2
-  |  /     |
-0 +--+-----+-- x
-  A0=(0,1) 1  A2=(1,0)
+```text
+  y A0
+  1 ooooooooooo-----+---------------+ A1
+    | .        oooooo \             |
+    |   .            ooo\           |
+    |     .              o\         |
+    |       .              o*       |
+    |         .              o\     |
+    |           .              o\   |
+    |             .             o \ |
+1/2 |               .            o  +
+    |                 .           o |
+    |                   .          o|
+    |                     .        o|
+    |                       .      o|
+    |                         .     o
+    |                           .   o
+    |                             . o
+  0 +---------------+---------------o--> x
+    0              1/2              1 (A2)
+
+o : courbe C, de A0 = (0,1) à A2 = (1,0)       * : C(1/2) = (3/4, 3/4)
+. : droite x + y = 1 ; T est le triangle A0 A1 A2, au-dessus de cette droite
+\ : segment [A(1/2), B(1/2)], de (1/2, 1) à (1, 1/2)
+bord supérieur : segment [A(0), B(0)] = [A0, A1] ; bord droit : segment [A(1), B(1)] = [A1, A2]
 ```
 
 > [!PIEGE]
@@ -208,14 +224,14 @@ $$\phi_n(p_{k,n}) = k\, p_{k,n}.$$
 
 **4.d)** On a $\phi_n(p_{0,n}) = 0 \cdot p_{0,n} = 0$ avec $p_{0,n} = (1-X)^n \neq 0$ : le noyau de $\phi_n$ n'est pas réduit à $\{0\}$, donc $\phi_n$ n'est pas bijectif.
 
-Soit $P \in \mathbb{R}_n[X]$ tel que $B_n(P) = 0$, c'est-à-dire $\sum_{k=0}^{n} P(k/n) p_{k,n} = 0$. $F$ étant une base, on en déduit $P(k/n) = 0$ pour tout $k \in [[0,n]]$. Le polynôme $P$, de degré $\leq n$, admet les $n+1$ racines distinctes $0, 1/n, \dots, 1$ : il est nul. $B_n$ est donc injectif, et comme c'est un endomorphisme d'un espace de dimension finie, **B_n est bijectif**.
+Soit $P \in \mathbb{R}_n[X]$ tel que $B_n(P) = 0$, c'est-à-dire $\sum_{k=0}^{n} P(k/n) p_{k,n} = 0$. $F$ étant une base, on en déduit $P(k/n) = 0$ pour tout $k \in [[0,n]]$. Le polynôme $P$, de degré $\leq n$, admet les $n+1$ racines distinctes $0, 1/n, \dots, 1$ : il est nul. $B_n$ est donc injectif, et comme c'est un endomorphisme d'un espace de dimension finie, **$B_n$ est bijectif**.
 
 > [!METHODE]
 > Pour montrer qu'une famille de $n+1$ vecteurs de $\mathbb{R}_n[X]$ est une base, le réflexe est de trouver $n+1$ valeurs propres distinctes d'un endomorphisme : la liberté est alors automatique. Pour la bijectivité de $B_n$, le réflexe « évaluation aux $n+1$ points $k/n$ + base $F$ » ramène à « un polynôme de degré $\leq n$ avec $n+1$ racines est nul ».
 
 ### Q5
 > [!INDICATION]
-> 5.a : décrire une expérience à $r$ épreuves de Bernoulli indépendantes de probabilité $t$. 5.b : $T_r$ compte les succès, donc $\bar T_r = T_r/r$ prend ses valeurs dans $\{k/r\}$.
+> 5.a : décrire une expérience à $r$ épreuves de Bernoulli indépendantes de probabilité $t$. 5.b : $T_r$ compte les succès ; revenir à la définition de la loi binomiale.
 
 > [!INDICATION]
 > 5.c : utiliser les formules du cours $E(T_r) = rt$, $V(T_r) = rt(1-t)$, et $E(Y^2) = V(Y) + E(Y)^2$. 5.d : sommer les probabilités et reconnaître des espérances de fonctions de $\bar T_r$. 5.e : deux polynômes égaux sur $[0,1]$ sont égaux sur $\mathbb{R}$.
@@ -224,11 +240,15 @@ Soit $P \in \mathbb{R}_n[X]$ tel que $B_n(P) = 0$, c'est-à-dire $\sum_{k=0}^{n}
 
 **5.a)** Exemple : on effectue $r$ épreuves de Bernoulli indépendantes, chacune réussissant avec la probabilité $t \in [0,1]$ (par exemple $r$ lancers d'une pièce amenant « pile » avec probabilité $t$) ; $T_r$ désigne le nombre de succès, et $T_r \sim \mathcal{B}(r,t)$.
 
-**5.b)** $T_r$ prend ses valeurs dans $[[0,r]]$, donc
+**5.b)** $T_r$ suit la loi binomiale $\mathcal{B}(r,t)$, donc
 
-$$\bar T_r(\Omega) = \left\{\frac{k}{r} \mid k \in [[0,r]]\right\}.$$
+$$T_r(\Omega) = [[0,r]],$$
 
-Pour $k \in [[0,r]]$, on a $P(\bar T_r = k/r) = P(T_r = k) = \binom{r}{k} t^k (1-t)^{r-k} = p_{k,r}(t)$.
+et, par définition de cette loi, pour tout $k \in [[0,r]]$ :
+
+$$\mathbf{P}(T_r = k) = \binom{r}{k} t^k (1-t)^{r-k},$$
+
+c'est-à-dire $\mathbf{P}(T_r = k) = p_{k,r}(t)$. Par suite $\bar T_r$ prend les valeurs $k/r$, $k \in [[0,r]]$, et $\mathbf{P}(\bar T_r = k/r) = p_{k,r}(t)$.
 
 **5.c)** Pour $T_r \sim \mathcal{B}(r,t)$ :
 
@@ -256,7 +276,7 @@ $$E(\bar T_r^2) = \frac{t}{r} + \frac{r-1}{r}\, t^2.$$
 
 $$\sum_{k=0}^{r} p_{k,r}(t) = 1.$$
 
-Par définition de l'espérance et 5.c, pour tout $t \in [0,1]$ :
+Par la formule de transfert rappelée par l'énoncé (appliquée à $Y = T_r$, avec $h(k) = k/r$ puis $h(k) = (k/r)^2$), 5.b et 5.c, pour tout $t \in [0,1]$ :
 
 $$\sum_{k=0}^{r} \frac{k}{r}\, p_{k,r}(t) = E(\bar T_r),$$
 
@@ -264,12 +284,14 @@ $$\sum_{k=0}^{r} \frac{k}{r}\, p_{k,r}(t) = t,$$
 
 $$\sum_{k=0}^{r} \left(\frac{k}{r}\right)^{2} p_{k,r}(t) = E(\bar T_r^2),$$
 
-$$\sum_{k=0}^{r} \left(\frac{k}{r}\right)^{2} p_{k,r}(t) = \frac{t(1-t)}{r} + t^2.$$
+$$\sum_{k=0}^{r} \left(\frac{k}{r}\right)^{2} p_{k,r}(t) = \frac{t(1-t)}{r} + t^2,$$
+
+$$\sum_{k=0}^{r} \left(\frac{k}{r}\right)^{2} p_{k,r}(t) = \left(1 - \frac{1}{r}\right) t^2 + \frac{1}{r}\, t.$$
 
 **5.e)** Dans chaque égalité, les deux membres sont des polynômes en $t$ (sommes finies de polynômes). Ils coïncident sur $[0,1]$, qui est infini ; leur différence est un polynôme nul sur une partie infinie de $\mathbb{R}$, donc nul : les trois égalités restent valables pour tout $t \in \mathbb{R}$.
 
 > [!PIEGE]
-> En 5.d, ne pas oublier que $p_{k,r}(t)$ est la probabilité $P(\bar T_r = k/r)$, pas $P(T_r = k)$ : d'où le facteur $k/r$ (et $(k/r)^2$) dans les sommes, et non $k$.
+> En 5.d, les sommes portent sur $\bar T_r = T_r/r$ : on applique la formule de transfert à $T_r$ avec $h(k) = k/r$ puis $h(k) = (k/r)^2$, d'où le facteur $k/r$ (et $(k/r)^2$) dans les sommes, et non $k$.
 
 ### Q6
 > [!INDICATION]
@@ -277,7 +299,7 @@ $$\sum_{k=0}^{r} \left(\frac{k}{r}\right)^{2} p_{k,r}(t) = \frac{t(1-t)}{r} + t^
 
 #### Solution
 
-Comme $n \geq 2$, $\mathbb{R}_2[X] \subset \mathbb{R}_n[X]$. Montrons la stabilité par $B_n$. Par linéarité de $B_n$, il suffit de traiter la base canonique $(1, X, X^2)$ de $\mathbb{R}_2[X]$. En appliquant les trois égalités de 5.d avec $r = n$, pour tout $t \in [0,1]$ :
+Comme $n \geq 2$, $\mathbb{R}_2[X] = \mathrm{Vect}(1, X, X^2)$ est un sous-espace vectoriel de $\mathbb{R}_n[X]$. Montrons la stabilité par $B_n$. Par linéarité de $B_n$, il suffit de traiter la base canonique $(1, X, X^2)$ de $\mathbb{R}_2[X]$. En appliquant les trois égalités de 5.d avec $r = n$, pour tout $t \in [0,1]$ :
 
 $$B_n(1)(t) = \sum_{k=0}^{n} p_{k,n}(t),$$
 
@@ -327,7 +349,7 @@ et
 
 $$H Q = \begin{pmatrix} 1 & 0 & a \\ 0 & 1 & 1+b \\ 0 & 0 & 0 \end{pmatrix}.$$
 
-L'égalité $H Q = Q D$ impose $a = 0$ et $1 + b = 0$, c'est-à-dire $b = -1$. Ces valeurs conviennent (et $Q$ est inversible d'après 8.b) : **a = 0, b = −1**.
+L'égalité $H Q = Q D$ impose $a = 0$ et $1 + b = 0$, c'est-à-dire $b = -1$. Ces valeurs conviennent (et $Q$ est inversible d'après 8.b) : **$a = 0$, $b = -1$**.
 
 > [!METHODE]
 > Pour diagonaliser sans calculer $Q^{-1}$ : $H = QDQ^{-1}$ équivaut à $HQ = QD$, c'est-à-dire « les colonnes de $Q$ sont des vecteurs propres de $H$ associés aux valeurs propres données par la diagonale de $D$ ». Ici il suffisait d'identifier deux coefficients.
@@ -385,9 +407,9 @@ donc $A_n = Q D_n Q^{-1}$.
 
 $$\lim_{m \to +\infty} A_n^m = Q D Q^{-1},$$
 
-$$\lim_{m \to +\infty} A_n^m = H.$$
+$$\lim_{m \to +\infty} A_n^m = H = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 0 & 0 \end{pmatrix}.$$
 
-(Remarque : si l'on fixe au contraire l'exposant $m$ et que l'on fait tendre $n \to +\infty$, 9.c et 9.a donnent $A_n^m = Q D_n^m Q^{-1} \to Q I_3 Q^{-1} = I_3$.)
+(L'exposant, noté $\ell$ dans l'énoncé, est noté ici $m$.)
 
 **9.f)** On a $A_n^n = Q D_n^n Q^{-1} = Q\, \mathrm{diag}\bigl(1, 1, (1 - 1/n)^n\bigr) Q^{-1}$. Or $(1 - 1/n)^n \to e^{-1}$, donc $D_n^n \to \mathrm{diag}(1, 1, e^{-1})$ coefficient par coefficient. Par 9.c :
 
@@ -420,15 +442,15 @@ Ce sont des égalités de polynômes en $t$, valables sur $\mathbb{R}$ entier. E
 
 ## Partie 3 — Analyse et probabilités
 
-Cette partie donne une preuve probabiliste du théorème de Bernstein : pour $f$ de classe $C^1$ sur $[0,1]$, les polynômes $B_n(f)$ convergent uniformément vers $f$. L'idée est d'écrire $f(t) - B_n(f)(t) = E(f(t) - f(\bar T_n))$ avec $\bar T_n \sim \mathcal{B}(n,t)/n$, puis de contrôler cette espérance par Cauchy–Schwarz et la variance de $\bar T_n$. **Rappel de cours** : inégalité de Cauchy–Schwarz $E(XY)^2 \leq E(X^2)E(Y^2)$ ; pour $f \in C^1$ sur un segment, inégalité des accroissements finis $|f(a)-f(b)| \leq \sup|f'|\,|a-b|$ ; convergence uniforme = la borne supérieure de l'écart tend vers 0.
+Cette partie donne une preuve probabiliste du théorème de Bernstein : pour $f$ de classe $C^1$ sur $[0,1]$, les polynômes $B_n(f)$ convergent uniformément vers $f$. L'idée est d'écrire $f(t) - B_n(f)(t) = E(f(t) - f(\bar T_n))$ avec $\bar T_n = T_n/n$ et $T_n \sim \mathcal{B}(n,t)$, puis de contrôler cette espérance par Cauchy–Schwarz et la variance de $\bar T_n$. **Rappel de cours** : inégalité de Cauchy–Schwarz $E(XY)^2 \leq E(X^2)E(Y^2)$ ; pour $f \in C^1$ sur un segment, inégalité des accroissements finis $|f(a)-f(b)| \leq \sup|f'|\,|a-b|$ ; convergence uniforme = la borne supérieure de l'écart tend vers 0.
 
 ### Q10
 > [!INDICATION]
-> 10.a : appliquer Cauchy–Schwarz à $Y$ et à la variable constante 1. 10.b : appliquer Cauchy–Schwarz à $|t - \bar T_n|$ (ou Jensen), puis utiliser $E(\bar T_n) = t$ et $V(\bar T_n) = t(1-t)/n$ (question 5.c).
+> 10.a : appliquer Cauchy–Schwarz à $Y$ et à la variable constante 1. 10.b : appliquer 10.a à $Y = |t - \bar T_n|$, puis utiliser $E(\bar T_n) = t$ et $V(\bar T_n) = t(1-t)/n$ (question 5.c).
 
 #### Solution
 
-**10.a)** Par l'inégalité de Cauchy–Schwarz dans $L^2(\Omega, \mathcal{A}, P)$, appliquée à $Y$ et à la variable constante égale à 1 :
+**10.a)** $Y$ admet une variance, donc $Y$ et $Y^2$ sont d'espérance finie. Par l'inégalité de Cauchy–Schwarz, appliquée à $Y$ et à la variable constante égale à 1 :
 
 $$E(Y)^2 = E(Y \cdot 1)^2,$$
 
@@ -436,7 +458,11 @@ $$E(Y \cdot 1)^2 \leq E(Y^2)\, E(1^2),$$
 
 $$E(Y^2)\, E(1^2) = E(Y^2).$$
 
-**10.b)** Par Cauchy–Schwarz (ou convexité de $x \mapsto x^2$), pour $Z = t - \bar T_n$ :
+Ainsi $E(Y)^2 \leq E(Y^2)$ (c'est aussi la positivité de la variance $V(Y) = E(Y^2) - E(Y)^2$). Par croissance de la racine carrée :
+
+$$E(Y) \leq |E(Y)| \leq \sqrt{E(Y^2)}.$$
+
+**10.b)** On applique 10.a à $Y = |Z|$, où $Z = t - \bar T_n$ (variable finie, donc admettant une variance) :
 
 $$E(|Z|) \leq \sqrt{E(Z^2)}.$$
 
@@ -492,7 +518,7 @@ Pour $f \in C^1([0,1])$, les accroissements finis donnent $|f(t) - f(\bar T_n)| 
 
 ## Partie 4 — Intégrales
 
-Cette partie exploite la convergence uniforme de la partie 3 pour échanger limite et intégrale (Q12), puis reconnaît $S_n(f)$ comme l'intégrale de $B_n(f)$ grâce à la valeur commune des $\int_0^1 p_{k,n}$ (Q13), et généralise au cas $f$ continue par Weierstrass (Q14). La question 15 est une étude d'intégrales impropres à paramètre. **Rappel de cours** : intégration par parties ; $\int_0^1 x^a(1-x)^b dx = \frac{a!b!}{(a+b+1)!}$ (intégrale bêta) pour $a, b > -1$ entiers ; théorème de Weierstrass ; dérivation sous le signe somme avec domination ; changement de variable dans une intégrale impropre.
+Cette partie exploite la convergence uniforme de la partie 3 pour échanger limite et intégrale (Q12), puis reconnaît $S_n(f)$ comme l'intégrale de $B_n(f)$ grâce à la valeur commune des $\int_0^1 p_{k,n}$ (Q13), et étend le résultat au cas $f$ continue par les sommes de Riemann (Q14). La question 15 est une étude d'intégrales impropres à paramètre. **Rappel de cours** : intégration par parties ; $\int_0^1 x^a(1-x)^b dx = \frac{a!b!}{(a+b+1)!}$ (intégrale bêta) pour $a, b$ entiers naturels ; sommes de Riemann d'une fonction continue sur un segment ; dérivation sous le signe somme avec domination ; changement de variable dans une intégrale impropre.
 
 ### Q12
 > [!INDICATION]
@@ -560,32 +586,22 @@ $$\lim_{n \to +\infty} S_n(f) = \int_0^1 f(x)\,dx.$$
 
 ### Q14
 > [!INDICATION]
-> Encadrer $f$ par un polynôme $P$ à $\varepsilon$ près (théorème de Weierstrass), écrire $S_n(f) - \int f$ comme somme de trois termes faisant intervenir $f - P$ et $P$, utiliser la linéarité de $S_n$ et le fait que $|S_n(g)| \leq \sup|g|$, puis appliquer 13.c à $P$.
+> Sans l'hypothèse $C^1$, la partie 3 n'est plus disponible : reconnaître dans $S_n(f)$ une somme de Riemann de $f$ sur $[0,1]$, à un facteur $\frac{n}{n+1}$ et un terme de bord près.
 
 #### Solution
 
-Soit $\varepsilon > 0$. Par le théorème de Weierstrass (approximation uniforme des fonctions continues sur un segment par des polynômes), il existe un polynôme $P$ tel que
+Soit $f$ continue sur $[0,1]$. Pour $n \geq 1$, on isole le terme $k = n$ de la somme :
 
-$$\sup_{x \in [0,1]} |f(x) - P(x)| \leq \varepsilon.$$
+$$S_n(f) = \frac{n}{n+1} \cdot \frac{1}{n} \sum_{k=0}^{n-1} f\Bigl(\frac{k}{n}\Bigr) + \frac{f(1)}{n+1}.$$
 
-On décompose :
+Comme $f$ est continue sur le segment $[0,1]$, le théorème sur les sommes de Riemann donne
 
-$$S_n(f) - \int_0^1 f(x)\,dx = S_n(f - P) + \Bigl(S_n(P) - \int_0^1 P(x)\,dx\Bigr) + \int_0^1 \bigl(P(x) - f(x)\bigr)\,dx.$$
+$$\lim_{n \to +\infty} \frac{1}{n} \sum_{k=0}^{n-1} f\Bigl(\frac{k}{n}\Bigr) = \int_0^1 f(x)\,dx.$$
 
-Or $S_n(g)$ est une moyenne de valeurs de $g$, donc $|S_n(g)| \leq \sup_{[0,1]} |g|$ pour toute fonction $g$ continue sur $[0,1]$. Ainsi
-
-$$|S_n(f - P)| \leq \varepsilon,$$
-
-$$\left|\int_0^1 (P - f)\right| \leq \varepsilon.$$
-
-Comme $P$ est un polynôme (donc $C^1$), la question 13.c donne $S_n(P) \to \int_0^1 P$, donc $\left|S_n(P) - \int_0^1 P\right| \leq \varepsilon$ pour $n$ assez grand. Au total, pour $n$ assez grand :
-
-$$\Bigl|S_n(f) - \int_0^1 f(x)\,dx\Bigr| \leq 3\varepsilon.$$
-
-Ceci étant vrai pour tout $\varepsilon > 0$, on a bien $\lim_{n \to +\infty} S_n(f) = \int_0^1 f(x)\,dx$ pour $f$ seulement continue sur $[0,1]$.
+De plus $\frac{n}{n+1} \to 1$ et $\frac{f(1)}{n+1} \to 0$. Par opérations sur les limites, on a bien $\lim_{n \to +\infty} S_n(f) = \int_0^1 f(x)\,dx$ pour $f$ seulement continue sur $[0,1]$.
 
 > [!METHODE]
-> Pour passer de $C^1$ à continue : toujours penser à Weierstrass + un argument de $3\varepsilon$ (approcher $f$ par un polynôme, traiter le polynôme par le cas $C^1$, et contrôler l'erreur par la norme infinie, que $S_n$ et l'intégrale ne amplifient pas).
+> Une moyenne de valeurs $f(k/n)$ est, à un terme de bord près, une somme de Riemann : pour $f$ continue sur un segment, sa limite est l'intégrale de $f$, sans autre hypothèse de régularité.
 
 ### Q15
 > [!INDICATION]
@@ -598,7 +614,7 @@ Ceci étant vrai pour tout $\varepsilon > 0$, on a bien $\lim_{n \to +\infty} S_
 
 **15.a)** Soit $x \in [0,1]$. Au voisinage de $u = 0$, l'intégrande est équivalent à $u^a$ avec $a \geq 0$, donc intégrable. Au voisinage de $+\infty$ : si $x > 0$, $(1+xu)^b \sim (xu)^b$ donc l'intégrande est équivalent à $x^b u^{a+b-c}$, avec $a+b-c \leq -2 < -1$, donc intégrable ; si $x = 0$, l'intégrande vaut $\frac{u^a}{(1+u)^c} \sim u^{a-c}$ et $a \leq a+b \leq c-2$, donc $a - c \leq -2 < -1$, intégrable. **L'intégrale est convergente pour tout $x \in [0,1]$.**
 
-**15.b)** Posons $g(x,u) = \frac{u^a (1+xu)^b}{(1+u)^c}$. $g$ est de classe $C^1$ en $x$ sur $[0,1]$ et
+**15.b)** Posons $g(x,u) = \frac{u^a (1+xu)^b}{(1+u)^c}$. Pour tout $x \in [0,1]$, $u \mapsto g(x,u)$ est intégrable sur $[0,+\infty[$ (15.a). Pour tout $u \geq 0$, $x \mapsto g(x,u)$ est de classe $C^1$ sur $[0,1]$, et $u \mapsto \frac{\partial g}{\partial x}(x,u)$ est continue sur $[0,+\infty[$, avec
 
 $$\frac{\partial g}{\partial x}(x,u) = b\, \frac{u^{a+1}(1+xu)^{b-1}}{(1+u)^c}.$$
 
@@ -628,7 +644,7 @@ $$F(1) = \int_0^1 t^a (1-t)^{c-a-b-2}\,dt,$$
 
 $$F(1) = \frac{a!\,(c-a-b-2)!}{(c-b-1)!}.$$
 
-(Les intégrales bêta sont licites : $c-a-2 \geq b \geq 0$ et $c-a-b-2 \geq 0$.)
+(Le changement de variable est licite d'après 15.c : $h$ est une bijection strictement croissante de classe $C^1$ de $[0,1[$ sur $[0,+\infty[$. Les deux valeurs viennent du calcul de 13.b, $\int_0^1 x^k (1-x)^{n-k}\,dx = \frac{k!\,(n-k)!}{(n+1)!}$, appliqué avec $k = a$ et $n = c-2$, puis $n = c-b-2$ ; on a bien $a \leq c-b-2 \leq c-2$.)
 
 > [!PIEGE]
 > En 15.a et 15.b, l'hypothèse $a+b \leq c-2$ (et non $c-1$) donne un exposant $\leq -2$ en $+\infty$, ce qui assure à la fois la convergence de l'intégrale et l'intégrabilité de la dérivée partielle (domination en $u^{-2}$).
@@ -637,13 +653,13 @@ $$F(1) = \frac{a!\,(c-a-b-2)!}{(c-b-1)!}.$$
 
 **Intégrale bêta.** Pour $a, b$ entiers $\geq 0$ : $\int_0^1 x^a (1-x)^b dx = \frac{a!\,b!}{(a+b+1)!}$ ; la relation de récurrence $\int_0^1 x^a(1-x)^b dx = \frac{a}{b+1}\int_0^1 x^{a-1}(1-x)^{b+1} dx$ s'obtient par intégration par parties. Elle entraîne $\int_0^1 p_{k,n}(x)dx = \frac{1}{n+1}$ pour tout $k$, d'où $S_n(f) = \int_0^1 B_n(f)(x)dx$.
 
-**Weierstrass et passage $C^1$ vers continue.** Toute fonction continue sur $[0,1]$ est limite uniforme de polynômes ; comme $S_n$ et l'intégrale sont de norme $\leq 1$ pour la norme infinie, le résultat 13.c s'étend à $f$ continue par un argument de $3\varepsilon$.
+**Sommes de Riemann.** Si $f$ est continue sur $[0,1]$, alors $\frac{1}{n}\sum_{k=0}^{n-1} f(k/n) \to \int_0^1 f$. C'est ce théorème qui étend 13.c au cas $f$ seulement continue (Q14).
 
 **Intégrales à paramètre.** Pour dériver $F(x) = \int_0^{+\infty} g(x,u)du$ sous le signe somme : $g$ de classe $C^1$ en $x$, et $\frac{\partial g}{\partial x}$ majorée par une fonction intégrable indépendante de $x$ (domination). Le changement de variable $u = \frac{t}{1-t}$ transforme $[0,+\infty[$ en $[0,1[$ et fait apparaître des intégrales bêta.
 
 ## Partie 5 — Séries de fonctions
 
-Pour $k \in \mathbb{N}^*$ fixé, on étudie $f_n(t) = p_{k,n}(t)$ si $n \geq k$ (et 0 sinon), puis la série $\sum f_n$. **Rappel de cours** : équivalent $\binom{n}{k} \sim \frac{n^k}{k!}$ ; critère des séries géométriques et série entière $\frac{1}{1-u} = \sum u^m$ (rayon 1, dérivation terme à terme) ; convergence simple (limite des $f_n$ point par point), convergence normale (sup de $|f_n|$ sommable, en particulier $\sup|f_n| \to 0$) ; une série normalement convergente de fonctions continues a une somme continue.
+Pour $k \in \mathbb{N}^*$ fixé, on étudie $f_n(t) = p_{k,n}(t)$ si $n \geq k$ (et 0 sinon), puis la série $\sum f_n$. **Rappel de cours** : équivalent $\binom{n}{k} \sim \frac{n^k}{k!}$ ; critère des séries géométriques et série entière $\frac{1}{1-u} = \sum u^m$ (rayon 1, dérivation terme à terme) ; convergence simple d'une série de fonctions (convergence de la série numérique $\sum f_n(t)$ pour chaque $t$), règle de d'Alembert, convergence normale (sup de $|f_n|$ sommable, en particulier $\sup|f_n| \to 0$) ; une série normalement convergente de fonctions continues a une somme continue.
 
 ### Q16
 > [!INDICATION]
@@ -665,21 +681,25 @@ $$f_n(t) \sim \frac{n^k}{k!}\, t^k (1-t)^{n-k}.$$
 
 ### Q17
 > [!INDICATION]
-> Pour $t \in \,]0,1[\,$ : utiliser l'équivalent de Q16 et montrer que $n^k (1-t)^n \to 0$ (0 < 1-t < 1 ; quotient de deux termes consécutifs). Examiner à part $t = 0$ et $t = 1$ (valeurs de $f_n$ directement).
+> Il s'agit de la série $\sum f_n(t)$, à $t$ fixé. Pour $t \in \,]0,1[\,$ : utiliser l'équivalent de Q16 et étudier la série $\sum n^k (1-t)^n$ (quotient de deux termes consécutifs). Examiner à part $t = 0$ et $t = 1$ (valeurs de $f_n$ directement).
 
 #### Solution
 
-- Si $t \in \,]0,1[\,$ : d'après Q16, $f_n(t) \sim \frac{t^k}{k!(1-t)^k}\, n^k (1-t)^n$. Comme $0 < 1-t < 1$, la suite $n^k(1-t)^n$ tend vers 0 (le quotient de deux termes consécutifs tend vers $1-t < 1$), donc $f_n(t) \to 0$.
-- Si $t = 0$ : $f_n(0) = 0$ pour tout $n$ (car $k \geq 1$), donc $f_n(0) \to 0$.
-- Si $t = 1$ : $f_n(1) = \binom{n}{k} 0^{n-k}$ vaut 1 si $n = k$ et 0 si $n > k$, donc $f_n(1) \to 0$.
+Il s'agit de montrer que, pour tout $t \in [0,1]$, la série numérique $\sum f_n(t)$ converge.
 
-**La suite $(f_n)$ converge simplement vers la fonction nulle sur $[0,1]$.**
+- Si $t \in \,]0,1[\,$ : d'après Q16, $f_n(t) \sim \frac{t^k}{k!(1-t)^k}\, n^k (1-t)^n$. La série à termes strictement positifs $\sum n^k (1-t)^n$ converge par la règle de d'Alembert : le quotient de deux termes consécutifs, $\left(\frac{n+1}{n}\right)^k (1-t)$, tend vers $1-t < 1$. Par comparaison de séries à termes positifs (équivalents), la série $\sum f_n(t)$ converge.
+- Si $t = 0$ : $f_n(0) = 0$ pour tout $n$ (car $k \geq 1$), donc la série $\sum f_n(0)$ converge.
+- Si $t = 1$ : $f_n(1) = \binom{n}{k} 0^{n-k}$ vaut 1 si $n = k$ et 0 si $n > k$ ; la série $\sum f_n(1)$ n'a qu'un terme non nul, donc elle converge.
+
+**La série $\sum f_n$ converge simplement sur $[0,1]$.**
 
 ### Q18
 > [!INDICATION]
 > Évaluer $f_n$ en 0 et en 1 (question 17) et sommer : en $t = 1$, seul le terme $n = k$ est non nul.
 
 #### Solution
+
+D'après les valeurs calculées en Q17, $f_n(0) = 0$ pour tout $n$, et $f_n(1)$ vaut 1 si $n = k$, 0 sinon. Donc
 
 $$S(0) = \sum_{n=0}^{+\infty} f_n(0),$$
 
@@ -691,7 +711,7 @@ $$S(1) = 1.$$
 
 ### Q19
 > [!INDICATION]
-> 19.a : série géométrique. 19.b : dériver $k$ fois terme à terme l'égalité de 19.a (licite sur $]-1,1[$, donc sur $[0,1[\,$.
+> 19.a : série géométrique. 19.b : dériver $k$ fois terme à terme l'égalité de 19.a (licite sur $]-1,1[$, donc sur $[0,1[\,$).
 
 > [!INDICATION]
 > 19.c : poser $u = 1-t$, sommer $\sum_n \binom{n}{k} u^{n-k}$ grâce à 19.b, et reconnaître $S(t) = t^k \sum_m \binom{m+k}{k} u^m$. 19.d : la convergence normale exige $\sup_{[0,1]} |f_n| \to 0$ ; calculer ce supremum (maximum de $f_n$ en $t = k/n$) et trouver sa limite non nulle. On peut aussi invoquer la discontinuité de $S$ en 0.
@@ -747,7 +767,7 @@ $$\frac{k^k e^{-k}}{k!} \neq 0$$
 
 **Équivalents et séries entières.** $\binom{n}{k} = \frac{n(n-1)\cdots(n-k+1)}{k!} \sim \frac{n^k}{k!}$ pour $k$ fixé. La série géométrique $\sum u^m = \frac{1}{1-u}$ a un rayon 1 et se dérive terme à terme sur $]-1,1[$ : $\sum_{n \geq k} n(n-1)\cdots(n-k+1) u^{n-k} = \frac{k!}{(1-u)^{k+1}}$, soit $\sum_{m \geq 0} \binom{m+k}{k} u^m = \frac{1}{(1-u)^{k+1}}$.
 
-**Convergence simple et normale.** Convergence simple : pour chaque $t$, $f_n(t) \to 0$ ici (les bords $t=0,1$ se traitent à la main). Convergence normale sur $I$ : $\sum_n \sup_I |f_n| < +\infty$, ce qui implique $\sup_I |f_n| \to 0$ et la continuité de la somme. Ici $\sup_{[0,1]} f_n = f_n(k/n) \to \frac{k^k e^{-k}}{k!} \neq 0$, et la somme $S$ est discontinue en 0 ($S(t) = 1/t$ sur $]0,1]$, $S(0) = 0$) : pas de convergence normale sur $[0,1]$.
+**Convergence simple et normale.** Convergence simple de $\sum f_n$ : pour chaque $t$, la série numérique $\sum f_n(t)$ converge (ici par équivalent et règle de d'Alembert ; les bords $t=0,1$ se traitent à la main). Convergence normale sur $I$ : $\sum_n \sup_I |f_n| < +\infty$, ce qui implique $\sup_I |f_n| \to 0$ et la continuité de la somme. Ici $\sup_{[0,1]} f_n = f_n(k/n) \to \frac{k^k e^{-k}}{k!} \neq 0$, et la somme $S$ est discontinue en 0 ($S(t) = 1/t$ sur $]0,1]$, $S(0) = 0$) : pas de convergence normale sur $[0,1]$.
 
 ## Bilan
 
@@ -756,11 +776,9 @@ $$\frac{k^k e^{-k}}{k!} \neq 0$$
 - **Partie 1** : courbe de Bézier quadratique $C(t) = \sum p_{k,2}(t) A_k \subset T$ ; le point $C(t)$ est la combinaison convexe de coefficient $t$ de $A(t)$ et $B(t)$, donc le segment $[A(t),B(t)]$ est porté par la tangente en $C(t)$ (Q1–Q3).
 - **Partie 2** : $\phi_n(p_{k,n}) = k p_{k,n}$ ⇒ $F$ base de $\mathbb{R}_n[X]$, $\phi_n$ diagonalisable non bijective ; $B_n$ bijective par l'argument « $n+1$ racines » (Q4). Moments de $\mathcal{B}(r,t)$ ⇒ trois sommes de Bernstein, valables sur $\mathbb{R}$ (Q5–Q6) ; restriction à $\mathbb{R}_2[X]$ : $A_n = (1-\frac1n)I_3 + \frac1n H$, $H$ projecteur, $H = QDQ^{-1}$ (Q7–Q8) ; limites : $A_n \to I_3$, $A_n^m \to H$ ($n$ fixé $\geq 2$), $A_n^n \to e^{-1}I_3 + (1-e^{-1})H$ (Q9).
 - **Partie 3** : preuve probabiliste de Bernstein : $E|t - \bar T_n| \leq \sqrt{V(\bar T_n)} = \sqrt{t(1-t)/n}$ (Cauchy–Schwarz), accroissements finis, d'où $\sup |f - B_n(f)| \leq \frac{M_f}{2\sqrt n} \to 0$ (Q10–Q11).
-- **Partie 4** : $\int_0^1 p_{k,n} = \frac{1}{n+1}$ (IPP itérée / bêta) ⇒ $S_n(f) = \int_0^1 B_n(f) \to \int_0^1 f$ ; cas continu par Weierstrass + $3\varepsilon$ (Q12–Q14) ; intégrales à paramètre : convergence par équivalents en 0 et $+\infty$, dérivation sous domination, changement de variable $u = t/(1-t)$, valeurs bêta de $F(0)$ et $F(1)$ (Q15).
-- **Partie 5** : $\binom{n}{k} \sim n^k/k!$ ; $f_n \to 0$ simplement ; $S(t) = 1/t$ sur $]0,1]$, $S(0) = 0$, $S(1) = 1$ ; pas de convergence normale car $\sup f_n \to k^k e^{-k}/k! \neq 0$ (Q16–Q19).
+- **Partie 4** : $\int_0^1 p_{k,n} = \frac{1}{n+1}$ (IPP itérée / bêta) ⇒ $S_n(f) = \int_0^1 B_n(f) \to \int_0^1 f$ ; cas continu par les sommes de Riemann (Q12–Q14) ; intégrales à paramètre : convergence par équivalents en 0 et $+\infty$, dérivation sous domination, changement de variable $u = t/(1-t)$, valeurs bêta de $F(0)$ et $F(1)$ (Q15).
+- **Partie 5** : $\binom{n}{k} \sim n^k/k!$ ; $\sum f_n$ converge simplement ; $S(t) = 1/t$ sur $]0,1]$, $S(0) = 0$, $S(1) = 1$ ; pas de convergence normale car $\sup f_n \to k^k e^{-k}/k! \neq 0$ (Q16–Q19).
 
-**Pré-requis à revoir** : convexité et tangentes aux courbes paramétrées ; diagonalisation et changement de base ; loi binomiale, espérance, variance, Cauchy–Schwarz ; inégalité des accroissements finis et convergence uniforme ; intégration par parties et intégrale bêta ; théorème de Weierstrass ; séries entières (dérivation terme à terme) et convergence normale ; dérivation sous le signe somme.
+**Pré-requis à revoir** : convexité et tangentes aux courbes paramétrées ; diagonalisation et changement de base ; loi binomiale, espérance, variance, Cauchy–Schwarz ; inégalité des accroissements finis et convergence uniforme ; intégration par parties et intégrale bêta ; sommes de Riemann ; séries entières (dérivation terme à terme) et convergence normale ; dérivation sous le signe somme.
 
-**Questions classiques transposables** : Q3 (convexité de Bézier), Q4 (base de Bernstein via $\phi_n$), Q5.d (sommes de Bernstein), Q9 (limites de puissances d'une matrice diagonalisable), Q11 (preuve probabiliste de Bernstein), Q13 (lien sommes de Riemann / polynômes de Bernstein), Q14 (Weierstrass + $3\varepsilon$), Q15 (intégrale à paramètre et changement de variable $u = t/(1-t)$), Q19 (série binomiale négative $\sum \binom{m+k}{k} u^m = (1-u)^{-k-1}$).
-
-**Limites de la source** : texte brut sans figure (le tracé de 3.d est décrit en texte) ; quelques lignes de l'extraction sont partiellement illisibles (formules de 5.c–5.d, énoncé de 9.e, constante de 11.c) — les énoncés retenus sont les énoncés mathématiques cohérents avec le reste du sujet, détaillés dans la revue.
+**Questions classiques transposables** : Q3 (convexité de Bézier), Q4 (base de Bernstein via $\phi_n$), Q5.d (sommes de Bernstein), Q9 (limites de puissances d'une matrice diagonalisable), Q11 (preuve probabiliste de Bernstein), Q13 (lien sommes de Riemann / polynômes de Bernstein), Q14 (somme de Riemann à reconnaître), Q15 (intégrale à paramètre et changement de variable $u = t/(1-t)$), Q19 (série binomiale négative $\sum \binom{m+k}{k} u^m = (1-u)^{-k-1}$).
