@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 18 juin 2025 dure 3 h 30 et comporte trois exercices indépendants. Le premier compare trois mesures de l’épaisseur d’un film alimentaire (11 points). Le deuxième dose les ions chlorure d’une eau de Quinton par conductimétrie (4 points). Le troisième étudie la synthèse de l’éthanoate de géranyle et la teneur en géraniol d’un parfum (5 points). L’annexe à rendre contient la courbe conductimétrique et les étapes du mécanisme à compléter.
@@ -276,12 +278,10 @@ $$
 
 Dans la simulation, le volume total est supposé constant. Les courbes de la figure 2 s’attribuent ainsi.
 
-| Courbe | Espèce | Justification |
-| --- | --- | --- |
-| A (étoiles) | **$\mathrm{Cl^-}$** | Présents au départ, les ions chlorure sont consommés jusqu’à l’équivalence. |
-| B (disques) | **$\mathrm{Ag^+}$** | Les ions argent sont consommés par précipitation avant l’équivalence et s’accumulent en solution après. |
-| C (carrés) | **$\mathrm{NO_3^-}$** | Les ions nitrate sont apportés dès le premier ajout de titrant et restent en solution. |
-| D (croix) | **$\mathrm{Na^+}$** | Les ions sodium sont présents au départ et leur quantité reste constante. |
+- **A (étoiles) — $\mathrm{Cl^-}$**. Présents au départ, les ions chlorure sont consommés jusqu’à l’équivalence.
+- **B (disques) — $\mathrm{Ag^+}$**. Les ions argent sont consommés par précipitation avant l’équivalence et s’accumulent en solution après.
+- **C (carrés) — $\mathrm{NO_3^-}$**. Les ions nitrate sont apportés dès le premier ajout de titrant et restent en solution.
+- **D (croix) — $\mathrm{Na^+}$**. Les ions sodium sont présents au départ et leur quantité reste constante.
 
 ### Q5
 
@@ -383,12 +383,9 @@ Un catalyseur accélère une transformation chimique et est régénéré au cour
 
 Sur la figure A2, on place les flèches courbes suivantes sur les réactifs de chaque étape.
 
-| Étape | Origine de la flèche | Pointe de la flèche |
-| --- | --- | --- |
-| 1 | Un doublet non liant de l’oxygène du carbonyle de l’acide éthanoïque | Le proton $\mathrm{H^+}$ |
-| 2 | Un doublet non liant de l’oxygène du géraniol | Le carbone du carbonyle protoné |
-| 2 | La liaison $\pi$ du carbonyle protoné | L’oxygène de ce carbonyle |
-| 5 | La liaison $\mathrm{O{-}H}$ du carbonyle de l’ester protoné | L’oxygène qui portait ce proton |
+- **Étape 1** — D’un doublet non liant de l’oxygène du carbonyle de l’acide éthanoïque vers le proton $\mathrm{H^+}$.
+- **Étape 2** — D’un doublet non liant de l’oxygène du géraniol vers le carbone du carbonyle protoné. Une seconde flèche part de l’un des deux traits de la double liaison $\mathrm{C{=}O}$ et pointe vers l’oxygène chargé positivement.
+- **Étape 5** — De la liaison $\mathrm{O{-}H}$ de l’ester protoné vers l’oxygène qui porte ce proton.
 
 ### Q5
 
@@ -410,7 +407,7 @@ $$
 
 #### Solution
 
-Le géraniol et l’éthanoate de géranyle ont des densités de $0{,}89$ et $0{,}92$, inférieures à celle de la phase aqueuse, voisine de $1{,}0$. La **phase organique supérieure** contient l’éthanoate de géranyle formé et le géraniol restant. La **phase aqueuse inférieure** contient l’eau et l’acide éthanoïque restant.
+Le géraniol et l’éthanoate de géranyle ont des densités de $0{,}89$ et $0{,}92$, inférieures à celle de la phase aqueuse, voisine de $1{,}0$. La **phase organique supérieure** contient l’éthanoate de géranyle formé et le géraniol restant. La **phase aqueuse inférieure** contient l’eau, l’acide éthanoïque restant et les ions issus de l’acide sulfurique ajouté.
 
 ### Q8
 
@@ -448,7 +445,7 @@ $$
 \boxed{\mathrm{CH_3COOH_{(aq)}}+\mathrm{HO^-_{(aq)}}\longrightarrow\mathrm{CH_3COO^-_{(aq)}}+\mathrm{H_2O_{(l)}}}
 $$
 
-Sur la figure 2, l’équivalence se situe au point d’inflexion du saut de pH, où la pente est maximale. Son abscisse est $V_{B,E}\simeq33\ \mathrm{mL}$. Les coefficients stœchiométriques de l’acide et des ions hydroxyde étant égaux, il vient
+Sur la figure 2, l’équivalence se situe au point d’inflexion du saut de pH, où la pente est maximale. Son abscisse est $V_{B,E}\simeq33\ \mathrm{mL}$. On néglige la contribution des deux gouttes d’acide sulfurique au titrage, comme le permet l’énoncé. Les coefficients stœchiométriques de l’acide éthanoïque et des ions hydroxyde étant égaux, il vient
 
 $$
 n_{A,\mathrm{restant}}=C_BV_{B,E}
@@ -467,17 +464,17 @@ $$
 La quantité d’ester formé est égale à la quantité d’acide éthanoïque consommée.
 
 $$
-n_{\mathrm{EG,formé}}=n_{A,0}-n_{A,\mathrm{restant}}
+n_{\mathrm{EG},\text{formé}}=n_{A,0}-n_{A,\mathrm{restant}}
 $$
 
 $$
-n_{\mathrm{EG,formé}}\simeq1{,}7\times10^{-2}\ \mathrm{mol}
+n_{\mathrm{EG},\text{formé}}\simeq1{,}7\times10^{-2}\ \mathrm{mol}
 $$
 
 La quantité maximale d’ester est d’environ $5{,}0\times10^{-2}\ \mathrm{mol}$ d’après le mélange stœchiométrique et la réaction écrite à Q5. Le rendement vaut
 
 $$
-\eta=\frac{n_{\mathrm{EG,formé}}}{n_{\mathrm{EG,max}}}
+\eta=\frac{n_{\mathrm{EG},\text{formé}}}{n_{\mathrm{EG,max}}}
 $$
 
 $$
