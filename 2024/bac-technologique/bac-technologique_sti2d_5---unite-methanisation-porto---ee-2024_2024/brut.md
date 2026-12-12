@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 5 - Unité méthanisation Porto - EE 2024 2024 · Corrigé
+# Bac technologique STI2D — 5 - Unité méthanisation Porto - EE 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · Claude Opus 5.5 Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -18,7 +20,7 @@ Les questions Q1 à Q5 (enseignements communs) dimensionnent la cuve du digesteu
 
 #### Solution
 
-Le mois le plus défavorable est celui où la STEP reçoit le plus grand volume journalier d'eaux usées. Sur la courbe « Total » du DTR1 (figure 3), qui cumule les apports des deux communes, le maximum est atteint en **mai**. On y lit environ 3 550 m³·jour⁻¹ venant de St André de Cubzac et 2 650 m³·jour⁻¹ venant de Fronsac.
+Le mois le plus défavorable est celui où la STEP reçoit le plus grand volume journalier moyen d'eaux usées. Sur la courbe « Total » du DTR1 (figure 3), qui cumule les apports des deux communes, le maximum est atteint en **mai**. On y lit environ 3 550 m³·jour⁻¹ venant de St André de Cubzac et 2 650 m³·jour⁻¹ venant de Fronsac.
 
 $$\boxed{Q_{\max} \approx 6\,200\ \text{m}^3\cdot\text{jour}^{-1}}$$
 
@@ -56,7 +58,7 @@ Le DTR2 (figure 4) donne le volume moyen de biogaz produit en fonction du volume
 
 $$\boxed{V_{\text{cuve}} = 1\,600\ \text{m}^3}$$
 
-C'est le volume de la cuve du digesteur indiqué dans le DTR3, associé à un temps de séjour des boues de 19 jours. Avec ce volume, le temps de séjour réel atteint :
+Le DTR3 indique une cuve de 1 600 m³ et un temps de séjour de 19 jours. Si les 1 600 m³ sont entièrement utilisables et le débit constant, on peut estimer le temps de séjour moyen théorique par le calcul suivant.
 
 $$\begin{aligned}
 T_{\text{séjour}} &= \frac{V_{\text{cuve}}}{Q_{\text{boues}}} \\
@@ -104,7 +106,7 @@ Elle dépasse la contrainte maximale simulée de 166 MPa. Les deux autres aciers
 
 #### Solution
 
-Sur le diagramme de flux (DTR5, figure 7), la **chaudière électrique**, annotée « secours PAC », est raccordée comme la PAC à la bouteille de couplage. Quand la PAC est à l'arrêt, c'est elle qui chauffe l'eau du circuit (départ à 60 °C, retour à 45 °C). Cette eau continue de céder sa chaleur aux boues du digesteur par l'échangeur tubulaire. Le DTR3 la range parmi les constituants du méthaniseur, avec une puissance nominale d'environ 200 kW, du même ordre que celle de la PAC.
+Sur le diagramme de flux (DTR5, figure 7), la **chaudière électrique**, annotée « secours PAC », est raccordée comme la PAC à la bouteille de couplage. Quand la PAC est à l'arrêt, c'est elle qui chauffe l'eau du circuit (départ à 60 °C, retour à 45 °C). Cette eau continue de céder sa chaleur aux boues du digesteur par l'échangeur tubulaire. Le DTR3 la range parmi les constituants du méthaniseur, avec une puissance nominale de 208 kW, du même ordre que celle de la PAC.
 
 La PAC est de type **eau-eau** :
 
@@ -136,14 +138,15 @@ Ce résultat correspond à l'indication « PAC 190 kW » du diagramme de flux (D
 
 #### Solution
 
-Le bloc « Pompe à chaleur » du DTR3, qui décrit le modèle installé, indique une puissance absorbée de 46,7 kW, un COP de 4,43 et :
+Le bloc « Pompe à chaleur » du DTR3, qui décrit le modèle CXWF 215 installé, indique une puissance absorbée de 46,7 kW, un COP de 4,43 et :
 
 $$\boxed{P_{\max,\text{restituée}} = 206{,}8\ \text{kW}}$$
 
 Ces valeurs sont cohérentes, puisque $206{,}8 / 46{,}7 \approx 4{,}43$. La PAC doit fournir $P_{\text{besoin}} \approx 190{,}2$ kW à l'entrée de l'échangeur (Q7). Or 206,8 kW est supérieur à 190,2 kW, avec une marge :
 
 $$\begin{aligned}
-\Delta P &= 206{,}8 - 190{,}2 \\
+\Delta P &= P_{\max,\text{restituée}} - P_{\text{besoin}} \\
+&= 206{,}8 - \frac{150}{0{,}7885} \\
 &\approx 16{,}6\ \text{kW}
 \end{aligned}$$
 
@@ -168,32 +171,38 @@ soit environ 18,7 MW·h, ou $6{,}7 \times 10^{10}$ J.
 
 #### Solution
 
-La consommation des consommateurs de la STEP (22 702 kW·h) s'ajoute à celle de la PAC calculée en Q9 :
+Le DTR3 situe la PAC parmi les équipements de la STEP. On prend donc les 22 702 kW·h indiqués pour les « consommateurs de la STEP » comme la consommation totale de mai, PAC comprise. Les 18 680 kW·h calculés en Q9 sont alors déjà comptés.
 
-$$\begin{aligned}
-E_{\text{cons}} &= 22\,702 + 18\,680 \\
-&= 41\,382\ \text{kW}\cdot\text{h}
-\end{aligned}$$
-
-Le bilan du mois de mai est la différence entre l'énergie produite et l'énergie consommée :
+Le bilan du mois de mai est la différence entre l'énergie du biogaz produit et l'énergie consommée par la station.
 
 $$\begin{aligned}
 B &= E_{\text{prod}} - E_{\text{cons}} \\
-&= 55\,484 - 41\,382 \\
-&= \boxed{14\,102\ \text{kW}\cdot\text{h}}
+&= 55\,484 - 22\,702 \\
+&= \boxed{32\,782\ \text{kW}\cdot\text{h}}
 \end{aligned}$$
 
 $$\begin{aligned}
-\frac{E_{\text{prod}}}{E_{\text{cons}}} &= \frac{55\,484}{41\,382} \\
-&\approx 1{,}34
+\frac{E_{\text{prod}}}{E_{\text{cons}}} &= \frac{55\,484}{22\,702} \\
+&\approx 2{,}44
 \end{aligned}$$
 
-Si les 22 702 kW·h comprenaient déjà la PAC, l'excédent serait encore plus grand (32 782 kW·h). **Le bilan énergétique du mois de mai est positif : la STEP Porto produit environ 1,34 fois l'énergie qu'elle consomme, ce qui répond à la problématique.**
+Si les 22 702 kW·h désignaient uniquement les autres consommateurs, il faudrait ajouter la consommation de la PAC. On obtiendrait alors
+
+$$\begin{aligned}
+E_{\text{cons}} &= 22\,702 + 18\,680 \\
+&= 41\,382\ \text{kW}\cdot\text{h}, \\
+B &= 55\,484 - 41\,382 \\
+&= 14\,102\ \text{kW}\cdot\text{h}.
+\end{aligned}$$
+
+Dans cette hypothèse, la production représenterait $55\,484 / 41\,382 \approx 1{,}34$ fois la consommation.
+
+**Dans les deux cas, le bilan énergétique de mai est positif. La STEP Porto produit plus d'énergie qu'elle n'en consomme.**
 
 ## Bilan
 
 - **Dimensionnement du digesteur** : mai est le mois le plus défavorable (≈ 6 200 m³·jour⁻¹ d'eaux usées), d'où 82 m³·jour⁻¹ de boues ; 19 jours de séjour demandent 1 558 m³ et la production de 2 000 m³·jour⁻¹ de biogaz 1 600 m³ : la cuve de 1 600 m³ convient.
 - **Agitateur** : acier S355, Re = 355 MPa, coefficient de sécurité théorique ≈ 2,14, supérieur au coefficient exigé de 2 : choix validé.
 - **Chauffage** : chaudière électrique de secours en cas d'arrêt de la PAC ; PAC eau-eau ; besoin ≈ 190 kW couvert par les 206,8 kW restitués par la PAC.
-- **Énergie** : la PAC consomme 18 680 kW·h en mai ; le bilan du mois est de +14 102 kW·h, la production valant environ 1,34 fois la consommation.
+- **Énergie** — En mai, la PAC consomme 18 680 kW·h. L'excédent de la STEP atteint 32 782 kW·h si les 22 702 kW·h annoncés incluent la PAC, et 14 102 kW·h s'ils l'excluent.
 - **Conclusion** : la valorisation des boues en biogaz et la récupération de chaleur sur les eaux traitées par une PAC de COP 4,43 servent l'objectif de baisse de l'empreinte carbone ; les solutions étudiées sont validées et la station produit plus d'énergie qu'elle n'en consomme sur le mois de mai.

@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 5 - Unité méthanisation Porto - EE 2024 2024 · Corrigé guidé
+# Bac technologique STI2D — 5 - Unité méthanisation Porto - EE 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · Claude Opus 5.5 Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -12,12 +14,12 @@
 
 **Le découpage.**
 
-| Partie | Questions | Objet | Documents |
-|---|---|---|---|
-| Enseignements communs | Q1 à Q3 | du débit d'eaux usées au volume de la cuve du digesteur | DTR1, DTR2, DTR3 |
-| Enseignements communs | Q4 et Q5 | tenue de la pale de l'agitateur, choix de l'acier | DTR3, DTR4 |
-| Enseignement spécifique EE | Q6 | secours de la PAC et type de PAC | DTR3, DTR5 |
-| Enseignement spécifique EE | Q7 à Q10 | puissance de chauffe, couverture par la PAC, énergie consommée, bilan | figure 2, DTR3 |
+- **Enseignements communs**
+  - **Q1 à Q3** — Du débit d'eaux usées au volume de la cuve du digesteur (DTR1, DTR2, DTR3).
+  - **Q4 et Q5** — Tenue de la pale de l'agitateur et choix de l'acier (DTR3, DTR4).
+- **Enseignement spécifique EE**
+  - **Q6** — Secours de la PAC et type de PAC (DTR3, DTR5).
+  - **Q7 à Q10** — Puissance de chauffe, couverture par la PAC, énergie consommée et bilan (figure 2, DTR3).
 
 **Notions mobilisées.** Lecture de graphiques, d'un diagramme de définition de blocs SysML et d'un diagramme de flux ; pourcentages ; débit, volume et temps de séjour ; limite d'élasticité et coefficient de sécurité ; pompe à chaleur et coefficient de performance (COP) ; rendement d'une chaîne de puissance ; énergie, puissance et durée ; bilan énergétique.
 
@@ -49,14 +51,14 @@ Cette partie suit le trajet de la matière : du débit d'eaux usées (Q1) au dé
 
 #### Solution
 
-Le mois le plus défavorable est celui où la STEP reçoit le plus grand volume journalier d'eaux usées : c'est le sommet de la courbe « Total » du DTR1 (figure 3), qui cumule les deux communes. Ce sommet est atteint en **mai**, avec environ 3 550 m³·jour⁻¹ venant de St André de Cubzac et 2 650 m³·jour⁻¹ venant de Fronsac :
+Le mois le plus défavorable est celui où la STEP reçoit le plus grand volume journalier moyen d'eaux usées : c'est le sommet de la courbe « Total » du DTR1 (figure 3), qui cumule les deux communes. Ce sommet est atteint en **mai**, avec environ 3 550 m³·jour⁻¹ venant de St André de Cubzac et 2 650 m³·jour⁻¹ venant de Fronsac :
 
 $$\boxed{Q_{\max} \approx 6\,200\ \text{m}^3\cdot\text{jour}^{-1}}$$
 
 Deux recoupements confirment la lecture. Le bloc « File d'eau » du DTR3 indique un volume d'entrée maximal $V_{\max} = 6\,200\ \text{m}^3\cdot\text{jour}^{-1}$. La question suivante annonce un débit de boues de 82 m³·jour⁻¹, qui correspond bien à 1,32 % de 6 200 m³·jour⁻¹. Il s'agit d'une moyenne journalière sur le mois : certains jours peuvent dépasser cette valeur.
 
 > [!PIEGE]
-> Additionner les maximums des deux communes. Celui de St André de Cubzac est atteint en juin (environ 3 800 m³·jour⁻¹), celui de Fronsac en mai : ces apports ne sont pas simultanés. Seul le sommet de la courbe « Total » donne le débit réellement reçu par la station.
+> Additionner les maximums des deux communes. Celui de St André de Cubzac est atteint en juin (environ 3 800 m³·jour⁻¹), celui de Fronsac en mai : ces apports ne sont pas simultanés. Le sommet de la courbe « Total » donne le débit journalier moyen maximal des deux communes réunies.
 
 > [!METHODE]
 > Relever une valeur, c'est citer le document et la courbe, donner la valeur avec son unité, arrondie à la précision du graphique, puis la recouper quand c'est possible avec un autre document.
@@ -113,7 +115,7 @@ V &= 82 \times 19 \\
 
 $$\boxed{V_{\text{cuve}} = 1\,600\ \text{m}^3}$$
 
-C'est exactement le volume de la cuve du digesteur indiqué dans le DTR3, avec un temps de séjour des boues de 19 jours. Le temps de séjour réel est même un peu supérieur :
+Le DTR3 indique une cuve de 1 600 m³ et un temps de séjour de 19 jours. Si les 1 600 m³ sont entièrement utilisables et le débit constant, on peut estimer le temps de séjour moyen théorique par le calcul suivant.
 
 $$\begin{aligned}
 T_{\text{séjour}} &= \frac{V_{\text{cuve}}}{Q_{\text{boues}}} \\
@@ -177,13 +179,11 @@ $$\begin{aligned}
 
 et la contrainte maximale simulée, 166 MPa, reste en dessous.
 
-Les deux autres aciers du DTR4 ne conviendraient pas :
+On compare les coefficients théoriques des trois aciers du DTR4 au seuil de 2.
 
-| Acier | $R_e$ (MPa) | Coefficient théorique | Comparaison à 2 |
-|---|---|---|---|
-| S235 | 235 | 235/166 ≈ 1,42 | insuffisant |
-| S275 | 275 | 275/166 ≈ 1,66 | insuffisant |
-| S355 | 355 | 355/166 ≈ 2,14 | suffisant |
+- **S235** ($R_e = 235\ \text{MPa}$) — $235/166 \approx 1{,}42$, insuffisant.
+- **S275** ($R_e = 275\ \text{MPa}$) — $275/166 \approx 1{,}66$, insuffisant.
+- **S355** ($R_e = 355\ \text{MPa}$) — $355/166 \approx 2{,}14$, suffisant.
 
 **Le coefficient de sécurité théorique (≈ 2,14) dépasse le coefficient exigé (2) : la pale reste dans le domaine élastique avec la marge requise. Le choix de l'acier S355, seul des trois aciers du DTR4 à convenir, est validé.**
 
@@ -199,7 +199,7 @@ Cette partie traite de l'énergie : comment le digesteur reste chauffé (Q6), qu
 
 **Rappels de cours.**
 
-- **Pourquoi chauffer le digesteur.** Le biogaz, composé surtout de méthane et de dioxyde de carbone, est produit par des bactéries qui dégradent les boues en l'absence d'oxygène. Elles ne travaillent bien que dans une plage de température étroite (vers 35 à 40 °C en digestion dite mésophile, en général) : la chauffe doit être continue.
+- **Pourquoi chauffer le digesteur.** Le biogaz, composé surtout de méthane et de dioxyde de carbone, résulte de la dégradation des boues par des micro-organismes en l'absence d'oxygène. La chauffe maintient une température favorable à leur activité, en général autour de 35 à 40 °C en digestion mésophile.
 - **Pompe à chaleur.** Elle prélève de la chaleur à une source froide et la restitue, à plus haute température, au fluide à chauffer, en consommant de l'énergie électrique pour faire tourner son compresseur. En négligeant les pertes, la puissance restituée est la somme de la puissance prélevée et de la puissance électrique absorbée.
 - **Coefficient de performance.** $\text{COP} = P_{\text{restituée}} / P_{\text{absorbée}}$ ; il est supérieur à 1, alors qu'une chaudière électrique (effet Joule) restitue au mieux l'énergie électrique qu'elle reçoit.
 - **Types de PAC.** Le premier mot désigne la source froide, le second le fluide chauffé. Une PAC air-eau prend la chaleur de l'air extérieur et chauffe de l'eau ; une PAC eau-eau prend la chaleur d'une eau (nappe, rivière, effluent) et chauffe de l'eau ; une PAC air-air chauffe directement l'air d'un local.
@@ -218,14 +218,14 @@ Cette partie traite de l'énergie : comment le digesteur reste chauffé (Q6), qu
 
 #### Solution
 
-**Élément de secours.** Sur le diagramme de flux (DTR5, figure 7), la **chaudière électrique**, annotée « secours PAC », est raccordée comme la PAC à la bouteille de couplage. Quand la PAC s'arrête (panne, maintenance), elle chauffe à sa place l'eau du circuit, avec un départ à 60 °C et un retour à 45 °C. Cette eau chaude continue d'alimenter l'échangeur tubulaire, qui cède sa chaleur aux boues du digesteur : la chauffe n'est pas interrompue. Le DTR3 range cette chaudière parmi les constituants du méthaniseur, avec une puissance nominale d'environ 200 kW, du même ordre que celle de la PAC.
+**Élément de secours.** Sur le diagramme de flux (DTR5, figure 7), la **chaudière électrique**, annotée « secours PAC », est raccordée comme la PAC à la bouteille de couplage. Quand la PAC s'arrête (panne, maintenance), elle chauffe à sa place l'eau du circuit, avec un départ à 60 °C et un retour à 45 °C. Cette eau chaude continue d'alimenter l'échangeur tubulaire, qui cède sa chaleur aux boues du digesteur : la chauffe n'est pas interrompue. Le DTR3 range cette chaudière parmi les constituants du méthaniseur, avec une puissance nominale de 208 kW, du même ordre que celle de la PAC.
 
 **Type de PAC : eau-eau.**
 
 - Côté source froide, la PAC prélève de la chaleur à l'eau traitée issue du clarificateur, par l'intermédiaire d'un échangeur et d'une boucle d'eau qui entre dans la PAC à 9 °C et en ressort à 4 °C : cette eau se refroidit, elle cède de la chaleur.
 - Côté restitution, la PAC chauffe l'eau du circuit de chauffage de 45 °C à 50 °C.
 
-La PAC n'échange de chaleur avec l'air ni en entrée ni en sortie : elle n'est ni air-air, ni air-eau. Elle valorise une chaleur disponible en permanence sur le site, celle des eaux traitées.
+La PAC n'échange de chaleur avec l'air ni en entrée ni en sortie : elle n'est ni air-air, ni air-eau. Elle valorise une chaleur disponible sur le site, celle des eaux traitées.
 
 > [!PIEGE]
 > Répondre « la bouteille de couplage » : elle répartit l'eau chaude entre les circuits mais ne produit aucune chaleur. Autre confusion possible : répondre « air-eau » par habitude, ce type étant courant dans l'habitat ; ici, aucune boucle de la PAC ne passe par l'air.
@@ -261,7 +261,7 @@ $$P_{\text{éch}} = \eta_{\text{éch}} \times P_{\text{besoin}}$$
 
 $$\begin{aligned}
 P_{\text{besoin}} &= \frac{P_{\text{éch}}}{\eta_{\text{éch}}} \\
-&= \frac{180{,}72}{0{,}95} \\
+&= \frac{150/0{,}83}{0{,}95} \\
 &\approx 190{,}2\ \text{kW}
 \end{aligned}$$
 
@@ -292,7 +292,7 @@ et $150 / 0{,}7885 \approx 190{,}2$ kW. Les pertes de la chaîne atteignent donc
 
 #### Solution
 
-Le bloc « Pompe à chaleur » du DTR3, qui décrit le modèle installé, indique une puissance absorbée de 46,7 kW, un COP de 4,43 et :
+Le bloc « Pompe à chaleur » du DTR3, qui décrit le modèle CXWF 215 installé, indique une puissance absorbée de 46,7 kW, un COP de 4,43 et :
 
 $$\boxed{P_{\max,\text{restituée}} = 206{,}8\ \text{kW}}$$
 
@@ -307,15 +307,16 @@ $$\begin{aligned}
 La PAC doit fournir $P_{\text{besoin}} \approx 190{,}2$ kW à l'entrée de l'échangeur (Q7). Comme 206,8 kW est supérieur à 190,2 kW, elle couvre ce besoin avec une marge :
 
 $$\begin{aligned}
-\Delta P &= 206{,}8 - 190{,}2 \\
+\Delta P &= P_{\max,\text{restituée}} - P_{\text{besoin}} \\
+&= 206{,}8 - \frac{150}{0{,}7885} \\
 &\approx 16{,}6\ \text{kW}
 \end{aligned}$$
 
-soit environ 8,7 % du besoin : pour chauffer le digesteur, la PAC fonctionne à environ 92 % de sa puissance maximale.
+soit environ 8,7 % du besoin. La puissance nécessaire représente environ 92 % de la puissance maximale de la PAC.
 
 **La PAC couvre à elle seule les besoins de chauffage du digesteur.**
 
-À pleine puissance, en négligeant les pertes, la chaleur prélevée à l'eau traitée vaut 206,8 − 46,7 ≈ 160 kW : plus des trois quarts de la chaleur fournie sont récupérés sur le site, le reste venant de l'électricité absorbée.
+À pleine puissance, en négligeant les pertes, la puissance thermique prélevée à l'eau traitée vaut 206,8 − 46,7 ≈ 160 kW. Plus des trois quarts de la chaleur fournie sont récupérés sur le site, le reste venant de l'électricité absorbée.
 
 > [!PIEGE]
 > Comparer la puissance absorbée (46,7 kW, électrique) au besoin thermique : c'est la puissance restituée, thermique, qui doit couvrir le besoin.
@@ -337,7 +338,7 @@ E_{\text{PAC}} &= 46{,}7\ \text{kW} \times 400\ \text{h} \\
 &= \boxed{18\,680\ \text{kW}\cdot\text{h}}
 \end{aligned}$$
 
-soit environ 18,7 MW·h, ou $6{,}7 \times 10^{10}$ J. Les 400 heures représentent un peu plus de la moitié des 744 heures du mois de mai. Le calcul suppose que la PAC absorbe sa puissance de 46,7 kW pendant toute cette durée : si elle fonctionne parfois à charge réduite, elle consomme en général moins, et l'estimation va dans le sens de la prudence pour le bilan de Q10.
+soit environ 18,7 MW·h, ou $6{,}7 \times 10^{10}$ J. Les 400 heures représentent un peu plus de la moitié des 744 heures du mois de mai. Le calcul suppose que la PAC absorbe sa puissance de 46,7 kW pendant toute cette durée. Si elle fonctionne parfois à charge réduite, elle consomme en général moins.
 
 > [!PIEGE]
 > Multiplier par la puissance restituée (206,8 kW) : on obtiendrait la chaleur fournie par la PAC, pas l'énergie électrique qu'elle consomme.
@@ -345,38 +346,42 @@ soit environ 18,7 MW·h, ou $6{,}7 \times 10^{10}$ J. Les 400 heures représente
 ### Q10
 
 > [!INDICATION]
-> Faites la liste des consommations du mois de mai : l'une est donnée dans l'énoncé, une autre vient d'être calculée.
+> Repérez la PAC dans le DTR3. À quelle condition faudrait-il ajouter sa consommation aux 22 702 kW·h indiqués pour les « consommateurs de la STEP » ?
 
 > [!INDICATION]
 > Un bilan est positif si la production dépasse la consommation sur la même période : calculez la différence, et éventuellement le rapport des deux.
 
 #### Solution
 
-La consommation des consommateurs de la STEP (22 702 kW·h) s'ajoute à celle de la PAC calculée en Q9 :
+Le DTR3 situe la PAC parmi les équipements de la STEP. On prend donc les 22 702 kW·h indiqués pour les « consommateurs de la STEP » comme la consommation totale de mai, PAC comprise. Les 18 680 kW·h calculés en Q9 sont alors déjà comptés.
 
-$$\begin{aligned}
-E_{\text{cons}} &= 22\,702 + 18\,680 \\
-&= 41\,382\ \text{kW}\cdot\text{h}
-\end{aligned}$$
-
-Le bilan du mois de mai est la différence entre l'énergie produite, sous forme de biogaz, et l'énergie consommée :
+Le bilan du mois de mai est la différence entre l'énergie du biogaz produit et l'énergie consommée par la station.
 
 $$\begin{aligned}
 B &= E_{\text{prod}} - E_{\text{cons}} \\
-&= 55\,484 - 41\,382 \\
-&= \boxed{14\,102\ \text{kW}\cdot\text{h}}
+&= 55\,484 - 22\,702 \\
+&= \boxed{32\,782\ \text{kW}\cdot\text{h}}
 \end{aligned}$$
 
 $$\begin{aligned}
-\frac{E_{\text{prod}}}{E_{\text{cons}}} &= \frac{55\,484}{41\,382} \\
-&\approx 1{,}34
+\frac{E_{\text{prod}}}{E_{\text{cons}}} &= \frac{55\,484}{22\,702} \\
+&\approx 2{,}44
 \end{aligned}$$
 
-Si les 22 702 kW·h comprenaient déjà la consommation de la PAC, l'excédent serait encore plus grand (32 782 kW·h) : la conclusion ne dépend pas de cette interprétation.
+Si les 22 702 kW·h désignaient uniquement les autres consommateurs, il faudrait ajouter la consommation de la PAC. On obtiendrait alors
 
-**Le bilan énergétique du mois de mai est positif : la STEP Porto produit environ 1,34 fois l'énergie qu'elle consomme, ce qui répond à la problématique.**
+$$\begin{aligned}
+E_{\text{cons}} &= 22\,702 + 18\,680 \\
+&= 41\,382\ \text{kW}\cdot\text{h}, \\
+B &= 55\,484 - 41\,382 \\
+&= 14\,102\ \text{kW}\cdot\text{h}.
+\end{aligned}$$
 
-Le choix d'une PAC y contribue directement. Pour fournir la même chaleur que la PAC pendant 400 h à pleine puissance (206,8 kW × 400 h ≈ 82 700 kW·h), une chaudière électrique, dont le rendement est voisin de 1, consommerait environ 82 700 kW·h. La consommation du mois dépasserait alors 105 000 kW·h et le bilan deviendrait négatif. C'est pourquoi la chaudière électrique n'est qu'un secours.
+Dans cette hypothèse, la production représenterait $55\,484 / 41\,382 \approx 1{,}34$ fois la consommation.
+
+**Dans les deux cas, le bilan énergétique de mai est positif. La STEP Porto produit plus d'énergie qu'elle n'en consomme.**
+
+Le choix d'une PAC y contribue directement. Pour fournir la même chaleur que la PAC pendant 400 h à pleine puissance (206,8 kW × 400 h ≈ 82 700 kW·h), une chaudière électrique, dont le rendement est voisin de 1, consommerait environ 82 700 kW·h. À elle seule, elle consommerait donc plus que les 55 484 kW·h produits en mai. À production inchangée, le bilan deviendrait négatif.
 
 > [!METHODE]
 > Pour conclure sur une problématique, reprendre ses termes (« la station produit plus d'énergie qu'elle n'en consomme »), donner l'excédent chiffré et préciser la période sur laquelle il est établi.
@@ -386,7 +391,7 @@ Le choix d'une PAC y contribue directement. Pour fournir la même chaleur que la
 
 ## Bilan
 
-**Résultats.** Q1 : 6 200 m³·jour⁻¹ en mai. Q2 : 81,84 ≈ 82 m³·jour⁻¹. Q3 : 1 558 m³ pour 19 jours de séjour, 1 600 m³ pour 2 000 m³·jour⁻¹ de biogaz, d'où une cuve de 1 600 m³. Q4 : Re = 355 MPa. Q5 : coefficient théorique ≈ 2,14, supérieur à 2, acier S355 validé. Q6 : chaudière électrique de secours, PAC eau-eau. Q7 : 190 kW. Q8 : 206,8 kW, supérieur au besoin de 190 kW. Q9 : 18 680 kW·h. Q10 : excédent de 14 102 kW·h, production égale à environ 1,34 fois la consommation.
+**Résultats.** Q1 : 6 200 m³·jour⁻¹ en mai. Q2 : 81,84 ≈ 82 m³·jour⁻¹. Q3 : 1 558 m³ pour 19 jours de séjour, 1 600 m³ pour 2 000 m³·jour⁻¹ de biogaz, d'où une cuve de 1 600 m³. Q4 : Re = 355 MPa. Q5 : coefficient théorique ≈ 2,14, supérieur à 2, acier S355 validé. Q6 : chaudière électrique de secours, PAC eau-eau. Q7 : 190 kW. Q8 : 206,8 kW, supérieur au besoin de 190 kW. Q9 : 18 680 kW·h. En Q10, l'excédent atteint 32 782 kW·h si la PAC est comprise dans les 22 702 kW·h annoncés, et 14 102 kW·h si elle en est exclue.
 
 **Méthodes à retenir.**
 
@@ -395,7 +400,7 @@ Le choix d'une PAC y contribue directement. Pour fournir la même chaleur que la
 - Dimensionner selon plusieurs critères et retenir le plus contraignant.
 - Vérifier une pièce avec $C_s = R_e / \sigma_{\max}$, comparé au coefficient exigé, en prenant la limite d'élasticité et non la résistance à la traction.
 - Remonter une chaîne de puissance en divisant par les rendements.
-- Distinguer puissance électrique absorbée et puissance thermique restituée par une PAC ; leur rapport est le COP.
+- Calculer le COP de chauffage d'une PAC en divisant la puissance thermique restituée par la puissance électrique absorbée.
 - Calculer une énergie par $E = P \times t$ et établir un bilan sur une période donnée.
 
 **Prérequis à revoir.** Lecture des diagrammes SysML de définition de blocs et des diagrammes de flux ; unités (MPa, kW, kW·h, m³·jour⁻¹) ; principe de la pompe à chaleur ; méthanisation et biogaz comme source d'énergie renouvelable.
@@ -408,11 +413,11 @@ Le choix d'une PAC y contribue directement. Pour fournir la même chaleur que la
 2. Dimensionnement du digesteur : 6 200 m³·jour⁻¹, puis 82 m³·jour⁻¹, puis 1 600 m³ (environ 2 min).
 3. Agitateur : coefficient théorique de 2,14 pour un coefficient exigé de 2 (environ 1 min).
 4. Chauffage : PAC eau-eau avec secours électrique, besoin de 190 kW couvert par 206,8 kW (2 à 3 min).
-5. Bilan de mai : excédent de 14 102 kW·h, production égale à 1,34 fois la consommation (1 à 2 min).
+5. Bilan de mai — Montrer que le bilan reste positif, que les 22 702 kW·h incluent ou non la PAC (1 à 2 min).
 6. Conclusion et limites : bilan établi sur un seul mois ; la PAC est déterminante pour le bilan positif (environ 1 min).
 
 **Questions possibles de l'examinateur.**
 
 - Pourquoi galvaniser l'acier de l'agitateur ? La couche de zinc protège l'acier de la corrosion dans un milieu humide comme les boues.
 - Pourquoi ne pas chauffer en permanence avec la chaudière électrique ? Pour la même chaleur, elle consommerait environ 4,4 fois plus d'électricité que la PAC, et le bilan de mai deviendrait négatif.
-- Le bilan serait-il positif un autre mois ? Il faudrait reprendre, pour ce mois, les débits du DTR1, la production de biogaz et la durée de fonctionnement de la PAC.
+- Le bilan serait-il positif un autre mois ? Il faudrait comparer, sur ce mois, l'énergie du biogaz produit à la consommation de tous les équipements de la STEP, PAC comprise.
