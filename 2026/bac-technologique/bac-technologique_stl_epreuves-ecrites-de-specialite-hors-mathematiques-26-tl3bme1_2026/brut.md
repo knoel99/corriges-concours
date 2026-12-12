@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de biochimie, biologie et biotechnologies dure 3 heures. Elle étudie le cancer du col de l’utérus, du dérèglement du cycle cellulaire après une infection par un papillomavirus humain (HPV) aux traitements antitumoraux. La partie I comporte quinze questions sur la cancérisation, le métabolisme énergétique, l’activité de la lactate déshydrogénase et la réponse immunitaire. La partie II comporte une question de synthèse sur les vaccinations préventive et thérapeutique.
@@ -92,7 +94,7 @@ On confronte la position de chaque zone sombre aux repères du cliché du docume
 
 #### Solution
 
-La LDH active catalyse la réduction du pyruvate en lactate et l’oxydation concomitante du $\mathrm{NADH,H}^{+}$ en $\mathrm{NAD}^{+}$. À 340 nm, l’absorbance mesurée suit la concentration de la forme réduite, qui absorbe à cette longueur d’onde. **À mesure que le $\mathrm{NADH,H}^{+}$ est consommé, l’absorbance diminue.**
+La LDH active catalyse la réduction du pyruvate en lactate et l’oxydation concomitante du $\mathrm{NADH,H}^{+}$ en $\mathrm{NAD}^{+}$. À 340 nm, seule la forme réduite du coenzyme absorbe de façon notable. D’après la loi de Beer-Lambert, l’absorbance mesurée suit donc sa concentration. **À mesure que le $\mathrm{NADH,H}^{+}$ est consommé, l’absorbance diminue.**
 
 ### Q10
 
@@ -148,7 +150,7 @@ Dans les deux groupes du document 6, l’activité catalytique plasmatique est i
 
 #### Solution
 
-Dans le document 3, la culture cancéreuse consomme plus de glucose et produit 42 unités arbitraires de lactate, contre 0 pour la culture non cancéreuse. Elle recourt donc à la fermentation lactique. La LDH régénère le $\mathrm{NAD}^{+}$ lors de la conversion du pyruvate en lactate. La glycolyse a besoin de ce coenzyme pour se poursuivre et approvisionner la cellule en ATP par la voie fermentaire. **Inhiber la LDH pourrait donc limiter l’approvisionnement en ATP par cette voie et freiner la prolifération tumorale.**
+Dans le document 3, la culture cancéreuse consomme plus de glucose et produit 42 unités arbitraires de lactate, contre 0 pour la culture non cancéreuse. Elle recourt donc à la fermentation lactique. Sa consommation de dioxygène, plus faible mais non nulle (Q5), montre que la voie oxydative est moins sollicitée et reste une source d’ATP. La LDH régénère le $\mathrm{NAD}^{+}$ lors de la conversion du pyruvate en lactate. La glycolyse a besoin de ce coenzyme pour se poursuivre et approvisionner la cellule en ATP par la voie fermentaire. **Inhiber la LDH pourrait donc limiter l’approvisionnement en ATP par cette voie et freiner la prolifération tumorale.**
 
 L’activité plasmatique de la LDH est élevée chez la patiente du document 5. Les deux médicaments du document 6 diminuent cette activité et le traitement B la ramène dans la plage physiologique. Ces résultats étayent l’intérêt de la cible LDH. L’effet antitumoral sur les patientes reste à évaluer par des critères cliniques tels que l’évolution de la tumeur.
 
@@ -160,30 +162,30 @@ L’activité plasmatique de la LDH est élevée chez la patiente du document 5.
 
 Dans le document 7, la cellule présentatrice de l’antigène (CPA) recueille des antigènes libérés par les cellules cancéreuses et les présente associés à des molécules du complexe majeur d’histocompatibilité (CMH). Des LT4 et des LT8 dont le récepteur TCR est spécifique reconnaissent les antigènes présentés. Le LT4 activé contribue à l’activation du LT8. Les LT8 activés prolifèrent et se différencient en lymphocytes T cytotoxiques (LTc).
 
-Le TCR des LTc reconnaît l’antigène associé au CMH sur les cellules cancéreuses. Les LTc sécrètent alors des perforines qui entraînent la mort des cellules reconnues. **La CPA assure la présentation de l’antigène, les LT4 aident à activer les LT8 et les LTc issus des LT8 effectuent la destruction.**
+Le TCR des LTc reconnaît l’antigène associé au CMH sur les cellules cancéreuses. Les LTc sécrètent alors des perforines qui entraînent la mort des cellules reconnues. **Dans ce modèle, sans la présentation par la CPA ou sans l’aide des LT4, les LT8 ne reçoivent pas tous les signaux nécessaires à leur activation et à leur différenciation en LTc. La lyse des cellules cancéreuses dépend donc de cette coopération.**
 
 ### Q15
 
 #### Solution
 
-Dans les deux situations, le TCR du LTc reconnaît l’antigène tumoral présenté par le CMH de la cellule tumorale, comme dans le document 7. Les traits représentent les liaisons entre partenaires.
+Dans les deux situations, le TCR du LTc reconnaît l’antigène tumoral présenté par le CMH de la cellule tumorale, comme dans le document 7. Les traits verticaux représentent les membranes des deux cellules et les traits horizontaux les liaisons spécifiques.
 
 **En l’absence d’anticorps thérapeutiques**
 
 ```text
-LTc                                   Cellule tumorale
-TCR ───────────────────────────────── antigène tumoral–CMH
-PD-1 ──────────────────────────────── PD-L1
+LTc │                                              │ Cellule tumorale
+    │ TCR ─────────────────── antigène tumoral–CMH │
+    │ PD-1 ───────────────────────────────── PD-L1 │
 ```
 
-La fixation de PD-1 à PD-L1 inhibe le LTc. **La reconnaissance de la cellule tumorale a lieu, mais sa destruction par le LTc est freinée.**
+Le LTc reconnaît la cellule tumorale par son TCR. **La liaison de PD-1 à PD-L1 inactive ce LTc, qui ne détruit donc pas la cellule reconnue.**
 
 **En présence d’anticorps thérapeutiques**
 
 ```text
-LTc                                   Cellule tumorale
-TCR ───────────────────────────────── antigène tumoral–CMH
-PD-1 libre     anticorps anti-PD-L1 ─ PD-L1
+LTc │                                              │ Cellule tumorale
+    │ TCR ─────────────────── antigène tumoral–CMH │
+    │ PD-1 libre     anticorps anti-PD-L1 ── PD-L1 │
 ```
 
 L’anticorps se lie à PD-L1 sur la cellule tumorale et empêche sa liaison avec PD-1. **Le signal inhibiteur est levé et le LTc peut exercer son action cytotoxique, notamment par la libération de perforines.**
@@ -202,4 +204,4 @@ La personnalisation permet d’adapter le vaccin au profil moléculaire de la tu
 
 ## Bilan
 
-Le sujet relie **la levée de contrôles du cycle cellulaire**, qui favorise la cancérisation après une infection par HPV, à deux propriétés exploitables des tumeurs étudiées. Leur consommation accrue de glucose peut aider à les repérer par TEP et leur recours à la fermentation justifie l’étude de la LDH comme cible thérapeutique. La reconnaissance des antigènes tumoraux par les LTc permet d’expliquer le blocage de l’interaction PD-1/PD-L1 et l’objectif de la vaccination thérapeutique.
+Le sujet relie **la levée de contrôles du cycle cellulaire**, qui favorise la cancérisation après une infection par HPV, à deux propriétés exploitables des tumeurs étudiées. Leur consommation accrue de glucose peut aider à les repérer par TEP et leur recours à la fermentation justifie l’étude de la LDH comme cible thérapeutique. L’anticorps anti-PD-L1 bloque l’interaction PD-1/PD-L1 et lève l’inhibition du LTc. La vaccination thérapeutique vise à stimuler une réponse dirigée contre les cellules qui présentent l’antigène tumoral.
