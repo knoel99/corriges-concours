@@ -4,16 +4,20 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve mutualisée CCINP / E3A-Polytech, filières MP-MPI-PC-PSI-TPC-TSI, session 2025 : **4 heures**, aucun document ni machine autorisé. Deux exercices évalués indépendamment mais formant un ensemble cohérent :
+L'épreuve mutualisée CCINP / E3A-Polytech des filières MP-MPI-PC-PSI-TPC-TSI dure **4 heures**. L'usage de tout document et de toute machine est interdit. Les deux exercices sont évalués indépendamment.
 
-- **Résumé de texte** (20 points, 1/3) : résumer en **100 mots ± 10 %** (soit 90 à 110 mots) un extrait de Frans de Waal, *Le Singe en nous* (traduction de Marie-France Paloméra, Fayard, 2006, p. 266-270), sur le Document Réponse prévu à cet effet : un mot par trait pointillé, une double barre verticale entre les paragraphes. La convention de décompte est celle du sujet : un mot est toute unité typographique signifiante séparée d'une autre par un espace ou un tiret (« c'est-à-dire » = 4 mots, « après-midi » = 2 mots), l'apostrophe coupe (« j'espère » = 2 mots) sauf dans les mots lexicalisés (« aujourd'hui » = 1 mot, « socio-économique » = 1 mot), et une date, un sigle ou un pourcentage compte pour un mot.
-- **Dissertation** (40 points, 2/3) : « Dans quelle mesure votre lecture des œuvres du programme vous permet-elle de souscrire à ce jugement de Frans de Waal ? », à partir de la citation des lignes 12-13 : « L'inimitié envers les individus extérieurs au groupe constitue de toute évidence la force la plus puissante à l'origine du sentiment de communauté. » Le programme est celui du thème de la morale : Rousseau, *Discours sur l'origine et les fondements de l'inégalité parmi les hommes* (1755), Bergson, *Les Deux Sources de la morale et de la religion* (1932), Nietzsche, *Généalogie de la morale* (1887).
+- **Résumé de texte** (20 points, 1/3) — Résumer en **100 mots ± 10 %** (soit 90 à 110 mots) un extrait de Frans de Waal, *Le Singe en nous* (traduction de Marie-France Paloméra, Fayard, 2006, p. 266-270). Écrire un mot par trait pointillé à la page 2 du Document Réponse et placer une double barre verticale entre les paragraphes. Compter chaque unité signifiante, y compris en cas d'élision ou de trait d'union (« j'espère » = 2 mots, « c'est-à-dire » = 4, « après-midi » = 2). Le *t* de « a-t-il » ne compte pas, d'où 2 mots. « Aujourd'hui » et « socio-économique » comptent chacun pour un mot, tout comme une date, un sigle ou un pourcentage.
+- **Dissertation** (40 points, 2/3) — « L'inimitié envers les individus extérieurs au groupe constitue de toute évidence la force la plus puissante à l'origine du sentiment de communauté. » « Dans quelle mesure votre lecture des œuvres du programme vous permet-elle de souscrire à ce jugement de Frans de Waal ? » La citation se lit aux lignes 11-12 du texte, malgré le renvoi aux lignes 12-13 de la page 4. Le thème retenu est **« La communauté et l'individu »**. Les œuvres à confronter sont *Les Suppliantes* et *Les Sept contre Thèbes* d'Eschyle, la préface et les chapitres XVI à XX du *Traité théologico-politique* de Spinoza et *Le Temps de l'innocence* d'Edith Wharton.
 
-**Enjeu commun des deux exercices** : la genèse et les limites de la morale — le texte de de Waal défend une naturalisation évolutionnaire de la morale (instincts sociaux, émotions, pression du groupe) contre l'idée que la culture ou la religion en soient la source. Le résumé doit restituer cette argumentation ; la dissertation doit l'éprouver par les œuvres, sans la tenir pour démontrée par le seul prestige de l'auteur.
+Commencer la dissertation aux pages 3 et 4 du Document Réponse, puis poursuivre sur une copie standard. Écrire **FIN** au terme de la composition. Coller le QR Code en page 1 du Document Réponse et rendre celui-ci avec la copie.
 
-**Difficulté et gestion du temps** : le résumé est très court — 90 à 110 mots obligent à hiérarchiser sévèrement (thèse, un mécanisme, une limite, un exemple). La dissertation, notée double, demande une problématisation fine de la forme « dans quelle mesure souscrire à ce jugement ». Répartition indicative : 30 min de lecture attentive du texte et repérage de la citation ; 60 min pour le résumé (construction, rédaction, décompte des mots) ; 2 h 30 pour la dissertation (analyse du sujet, plan, rédaction, relecture).
+**Enjeu commun des deux exercices** — Frans de Waal étudie la naissance de la morale au sein du groupe et la possibilité de l'étendre. Le résumé doit restituer toute cette argumentation. La dissertation isole un de ses maillons et examine, à la lumière des œuvres, ce qui fait éprouver aux individus leur appartenance à un groupe.
+
+**Difficulté et gestion du temps** — Les 90 à 110 mots du résumé obligent à réserver assez de place au dernier mouvement du texte, quitte à écarter les exemples. La dissertation, notée double, demande de discuter le superlatif « la plus puissante ». On peut consacrer 30 min à la lecture attentive du texte et au repérage de la citation, 60 min au résumé (construction, rédaction, décompte des mots) et 2 h 30 à la dissertation (analyse du sujet, plan, rédaction, relecture).
 
 **Le plan proposé ci-dessous est un plan possible**, non un corrigé type : toute problématique cohérente et effectivement traitée peut réussir.
 
@@ -32,21 +36,21 @@
 > Suivez les moments de l'argumentation : l'amorce sur les grands singes médiateurs, la thèse de l'inimitié, le mécanisme des sanctions intériorisées, puis la limite du cercle moral et le rôle des émotions. Quels connecteurs logiques font passer d'un moment au suivant ?
 
 > [!INDICATION]
-> Notez les exemples datés et nommés (Orwell, 1984 ; conventions de Genève ; Oskar Schindler) et les notions-clés (empathie, réciprocité, culpabilité, honte, pression sociale, Darwin, Westermarck) : lesquels servent la thèse, lesquels servent seulement d'illustration ?
+> Quel rôle jouent les observations sur les grands singes dans le raisonnement ? Comparez-le à celui du cas de Schindler. Dans le dernier paragraphe, quelles réalités l'auteur distingue-t-il par leur ancienneté ?
 
 #### Solution
 
-**Thèse** : la morale humaine ne naît pas de la primauté du bien de la société dans nos esprits, mais de ressorts plus anciens et plus sombres — l'émergence d'intérêts communs par l'intégration sociale, l'inimitié envers l'extérieur, la pression sociale et ses sanctions intériorisées — tandis que son extension au-delà du groupe (droits de l'homme, animaux) reste fragile et repose sur les émotions morales (empathie), qui précèdent l'humanité.
+**Thèse** — Au cours de l'évolution, l'hostilité envers un adversaire commun a resserré les liens au sein du groupe et favorisé la naissance de la morale humaine. Étendre celle-ci à ceux qu'elle excluait reste incertain. Des dispositions plus anciennes que l'humanité, comme l'empathie, peuvent nous y aider en nous soustrayant à la pression du groupe.
 
 **Mouvements du texte** :
 
-1. **Question initiale et amorce primate** (l. 1-10) : le souci premier de chacun est soi et les siens ; la communauté n'entre en ligne de compte que par les intérêts communs que fait naître l'intégration sociale, amorcée déjà chez les grands singes qui apaisent les conflits entre autres membres du groupe, parce que tous gagnent à la coopération.
-2. **La thèse de l'inimitié** (l. 11-24) : l'hostilité envers l'extérieur est la force la plus puissante du sentiment de communauté — elle unit contre l'adversaire (chimpanzés en liberté ; « faire corps » ; l'ennemi extraterrestre comme « meilleure garantie de paix mondiale » ; la logique orwellienne de « La guerre, c'est la paix »). Cette hostilité a renforcé la solidarité interne au point de faire apparaître la morale : non plus seulement apaiser les relations autour de soi, mais enseigner explicitement la primauté de la communauté sur les intérêts individuels.
-3. **Le mécanisme** (l. 25-34) : « sublime ironie » — la morale, notre plus noble conquête, est liée par l'évolution à la guerre, notre comportement le plus abject. Au-delà du point critique entre intérêts individuels et intérêt commun, l'homme a augmenté la pression sociale pour garantir la contribution de tous au bien commun : structure d'approbation et de sanction, notamment des sanctions intériorisées (culpabilité, honte). Conséquence : le bien commun n'a jamais dépassé les limites du groupe, et l'on inflige aux ennemis des traitements inimaginables au sein de la communauté.
-4. **L'extension du cercle moral** (l. 35-44) : appliquer la morale au-delà du groupe (droits de l'homme universels, convention de Genève, statut des animaux) est « le grand défi de notre époque » ; cette extension est « une entreprise fragile », et notre « meilleur espoir » réside dans les émotions morales, qui ne se conforment pas à la discipline — l'empathie peut nous détourner des injonctions reçues, comme chez Schindler.
-5. **Fondement évolutionnaire** (l. 45-53) : cette morale enracinée dans les émotions permet d'adhérer à Darwin et Westermarck (« l'éthique découle des instincts sociaux ») contre ceux qui invoquent la culture et la religion ; les constituants de la morale (empathie du bonobo, réciprocité du chimpanzé) précèdent l'humanité, et les règles morales disent seulement quand et comment les appliquer.
+1. **Question initiale et rôle des grands singes** (l. 1-10). Chacun se soucie d'abord de soi et des siens. L'intégration sociale fait apparaître des intérêts communs. Les grands singes qui apaisent des conflits entre d'autres membres du groupe en donnent un premier aperçu, car tous gagnent à la coopération.
+2. **La thèse de l'inimitié** (l. 11-22). L'hostilité envers l'extérieur unit même ceux qui s'opposent d'ordinaire, chez les chimpanzés en liberté comme chez les humains. D'où l'hypothèse plaisante d'une paix mondiale face à un ennemi extraterrestre. La solidarité interne s'est renforcée au point que les humains enseignent explicitement la primauté de la communauté sur les intérêts individuels.
+3. **Le mécanisme** (l. 23-30). La « sublime ironie » tient au lien que l'évolution a noué entre la morale et la guerre. Pour que tous contribuent au bien commun, les hommes encouragent les conduites utiles et sanctionnent celles qui nuisent au groupe. La culpabilité et la honte sont des sanctions intériorisées.
+4. **L'extension du cercle moral** (l. 31-44). On se permet envers l'ennemi des actes jugés inadmissibles entre membres du groupe. Appliquer la morale au-delà de ces frontières (droits de l'homme universels, convention de Genève, statut des animaux) est « le grand défi de notre époque ». L'empathie peut nous détourner des injonctions reçues, comme chez Schindler. C'est ce qui rend possible cette extension fragile.
+5. **Fondement évolutionnaire** (l. 45-54). L'auteur rejoint Darwin et Westermarck. Sans nier le rôle de la culture et de la religion, il observe que les dispositions dont la morale règle l'exercice leur préexistent et précèdent même l'humanité. L'empathie se manifeste particulièrement chez le bonobo et la réciprocité chez le chimpanzé.
 
-**Ton et genre** : essai de vulgarisation scientifique philosophique, avec exemples historiques (Orwell, Genève, Schindler) et références scientifiques (Darwin, Westermarck).
+**Ton et genre** — Cet essai de vulgarisation scientifique recourt à l'ironie, à une allusion littéraire (Orwell), à des exemples historiques et juridiques (Schindler, Genève) et à des références scientifiques (Darwin, Westermarck).
 
 ### Construire le résumé et répartir les mots
 
@@ -58,11 +62,11 @@
 
 #### Solution
 
-| Mouvement du texte | Ce que le résumé doit retenir | Mots visés |
+| Mouvement du texte | Ce que le résumé doit retenir | Mots du résumé |
 |---|---|---:|
-| Question initiale et amorce primate | Chacun pense d'abord à soi ; l'intégration sociale fait naître des intérêts communs, déjà sensibles chez les singes qui apaisent les conflits du groupe. | 33 |
-| Inimitié, guerre, morale, sanctions | L'inimitié envers l'extérieur fonde la communauté et unit contre l'ennemi ; la guerre engendre la morale ; la pression sociale et ses sanctions intériorisées (culpabilité, honte) assurent le bien commun. | 33 |
-| Limite du groupe et extension | La morale ne dépasse guère le groupe ; l'étendre à l'ennemi, voire à l'animal, est notre défi ; fragile, cette extension repose sur les émotions (l'empathie de Schindler), antérieures à l'humanité. | 36 |
+| Question initiale et vie sociale | Le souci de soi et des proches semble faire obstacle à celui du bien commun. La vie collective crée des intérêts partagés. | 23 |
+| Inimitié, guerre, morale, sanctions | L'aversion pour ceux du dehors est le plus puissant facteur d'union, chez les chimpanzés comme chez nous. La guerre a favorisé la naissance de la morale, qui sanctionne les conduites nuisibles au groupe. | 39 |
+| Limite du groupe, extension et origine des dispositions morales | L'empathie peut déjouer les consignes du groupe et nous aider à étendre notre morale à tous, voire aux animaux. Comme la réciprocité, elle précède l'humanité et les religions. Les règles en organisent l'exercice. | 40 |
 
 **Total : 102 mots**, dans la fourchette 90-110.
 
@@ -70,7 +74,7 @@
 > Pour tenir le budget : remplacer une série d'exemples par ce qu'elle démontre, et garder le statut des idées (une hypothèse n'est pas une affirmation). Poser les doubles barres après rédaction, et compter les mots avec la convention du sujet, barres exclues.
 
 > [!PIEGE]
-> Ne pas dépasser 110 mots : compter « l'empathie » pour 2 mots (l'apostrophe coupe), « Schindler » pour 1 mot, et ne pas oublier que le tiret sépare (« c'est-à-dire » = 4 mots). Ne pas citer le texte entre guillemets : reformuler.
+> « L'empathie » occupe deux traits pointillés, comme « d'abord ». La double barre verticale marque un changement de paragraphe. Dans la proposition qui suit, elle vient après les mots 23 et 62.
 
 ### Résumé rédigé
 
@@ -79,20 +83,20 @@
 
 #### Solution
 
-Pourquoi viser le bien du plus grand nombre quand chacun pense d'abord à soi ? L'intégration sociale fait naître des intérêts communs, déjà sensibles chez les singes qui apaisent les conflits du groupe. //
+Comment expliquer notre souci du bien commun quand chacun pense d'abord à soi et aux siens ? Vivre ensemble crée des intérêts partagés. ||
 
-L'inimitié envers l'extérieur fonde la communauté : elle unit contre l'ennemi, et la guerre engendre la morale. La pression sociale et ses sanctions intériorisées, culpabilité et honte, assurent le bien commun. //
+Mais chez les chimpanzés comme chez nous, rien ne soude davantage le groupe que l'hostilité envers les étrangers. Paradoxalement, la guerre a favorisé la naissance de notre morale. Nuire aux siens expose au blâme et suscite la honte. ||
 
-Pourtant la morale ne dépasse guère le groupe : l'étendre à l'ennemi, voire à l'animal, est notre défi. Fragile, cette extension repose sur les émotions, comme l'empathie de Schindler, antérieures à l'humanité. //
+Pourtant, cette morale protège rarement nos ennemis. Notre espoir de l'étendre à tous, voire aux animaux, tient à l'empathie, parfois rebelle aux ordres. Comme la réciprocité, elle précède l'humanité et les religions. Nos règles guident ces tendances.
 
 *(102 mots)*
 
-> [!PIEGE]
-> « Antérieures à l'humanité » résume à la fois l'exemple de Schindler (l'empathie désobéit aux ordres) et la thèse évolutionniste (les constituants de la morale précèdent l'humanité) : ne pas confondre les deux, le texte les articule.
+> [!JURY]
+> Le rapport CCINP 2025 (p. 4-5) distingue la comparaison avec les primates, indispensable à la perspective évolutionniste, des exemples que l'on peut écarter, dont Schindler. Il faut expliquer comment l'empathie peut contrarier les ordres reçus et préciser que les dispositions sur lesquelles s'appuie la morale humaine existaient avant notre espèce.
 
 ## Dissertation
 
-**Rappel de méthode.** La forme « Dans quelle mesure votre lecture des œuvres du programme vous permet-elle de souscrire à ce jugement ? » est une forme de discussion : on admet la portée du jugement, on en discute les limites, on précise ce à quoi on souscrit exactement. La citation (l. 12-13) porte sur la **genèse** du sentiment de communauté, non sur sa légitimité. Les œuvres du programme (Rousseau 1755, Bergson 1932, Nietzsche 1887) doivent être éprouvées, exploitées dans des analyses précises — pas récitées.
+**Rappel de méthode.** La question « Dans quelle mesure votre lecture des œuvres du programme vous permet-elle de souscrire à ce jugement de Frans de Waal ? » appelle une discussion. On établit la portée du jugement, on en discute les limites, on précise ce à quoi on souscrit exactement. La citation porte sur la **genèse du sentiment de communauté**. Dans chaque partie, confronter des passages précis d'Eschyle, de Spinoza et de Wharton.
 
 ## Analyse du sujet
 
@@ -100,91 +104,88 @@ Pourtant la morale ne dépasse guère le groupe : l'étendre à l'ennemi, voire 
 > Interrogez « de toute évidence » : le jugement se présente comme une évidence. Est-ce une thèse démontrée, ou une hypothèse évolutionniste que de Waal illustre par des exemples (chimpanzés, Orwell, l'ennemi extraterrestre) ?
 
 > [!INDICATION]
-> Définissez chaque terme : « inimitié » (hostilité envers l'extérieur du groupe), « sentiment de communauté » (conscience d'un « nous » soumis à des règles communes), « force la plus puissante à l'origine » (cause déterminante dans la genèse, non cause occasionnelle).
+> Que change le mot « sentiment » ? Un groupe déjà constitué peut-il manquer de ce qui, selon Frans de Waal, naît de l'inimitié ?
 
 > [!INDICATION]
-> Quels présupposés le jugement engage-t-il (naturalisme, évolutionnisme de la morale) ? Quelles bornes assigner au sujet : on discute la genèse de la communauté morale, pas la psychologie individuelle, pas la légitimité de la guerre. Qu'est-ce qui serait hors sujet ?
+> Qui décide qu'un individu est « extérieur » au groupe ? Comparez ce que l'on peut dire d'un assaillant étranger, d'un frère exilé et d'une parente qui revient de l'étranger.
 
 #### Solution
 
-- **L'inimitié** désigne l'hostilité active envers les individus extérieurs au groupe — de l'étranger à l'ennemi déclaré, voire à l'espèce entière (l'« ennemi extraterrestre » d'Orwell).
-- **Le sentiment de communauté** est la conscience d'appartenir à un « nous » uni par des règles morales communes, exigeant la primauté de la communauté sur les intérêts individuels.
-- **« Force la plus puissante à l'origine »** : le jugement avance une thèse de **genèse** — dans l'apparition de la solidarité morale, l'hostilité externe jouerait le rôle déterminant, devant d'autres ressorts (empathie, réciprocité) que le texte mentionne pourtant.
-- **La forme du sujet** (« dans quelle mesure souscrire ») invite à discuter la **portée** du jugement : décrit-il bien l'origine de la cohésion du groupe, et fonde-t-il pour autant la morale ?
-- **Hors sujet** : un exposé sur la guerre ou la paix mondiale sans analyse du jugement ; une psychologie des foules ; une défense de l'hostilité comme valeur.
+- **L'inimitié** désigne une disposition hostile qui peut aller de l'antipathie à la haine. Elle peut rester tacite. Le danger et la peur ne suffisent pas à prouver qu'on éprouve cette hostilité.
+- **Les individus extérieurs au groupe** le sont par rapport à un ensemble déterminé. Une parente des Mingott peut être traitée en étrangère par son propre milieu. Toujours préciser de quel groupe on adopte le point de vue.
+- **Le sentiment de communauté** est la conscience d'appartenir à un « nous », de partager quelque chose qui mérite d'être préservé. Des individus peuvent se plier aux mêmes usages sans éprouver cette solidarité.
+- **« La force la plus puissante à l'origine »** appelle une comparaison. De Waal admet plusieurs causes possibles et donne la première place à l'aversion partagée. Pour discuter cette priorité, distinguer ce qui déclenche une prise de conscience de ce qui la rend possible.
+- **« De toute évidence »** donne à la thèse la force d'une certitude. L'hypothèse d'un ennemi extraterrestre, évoquée par Frans de Waal, en illustre le paradoxe. L'emprunt à Orwell est le slogan « La guerre, c'est la paix. »
+- **Hors sujet** — Un exposé sur la guerre ou la paix mondiale, une défense de l'exclusion ou une dissertation générale sur le fondement de la morale laisseraient de côté le lien entre les deux sentiments.
 
 ## Problématique
 
 > [!INDICATION]
-> Mettez en tension « origine » et « morale » : si la communauté naît de la haine de l'autre, quelle morale peut naître d'une telle origine — et jusqu'où s'étend-elle ?
+> Pour que deux personnes jusque-là en désaccord voient dans un tiers leur ennemi commun, sur quoi faut-il déjà qu'elles s'entendent ?
 
 > [!INDICATION]
 > La question « dans quelle mesure » appelle une réponse nuancée : quelles raisons d'admettre le jugement, quelles raisons de le limiter ?
 
 #### Solution
 
-**La haine de l'étranger fonde-t-elle la communauté morale, et jusqu'où peut aller une morale née d'une telle origine ?** Cette formulation conserve la force du jugement de de Waal (une origine puissante de la cohésion du groupe) tout en ouvrant la discussion sur le fondement et l'extension de la morale. Variante acceptable : *L'inimitié fonde la cohésion du groupe, mais peut-elle fonder une morale ouverte sur l'humanité tout entière ?*
+**L'hostilité envers ceux du dehors est-elle le ressort le plus puissant du sentiment de communauté, ou tire-t-elle sa force de liens déjà noués ?** Cette formulation permet de vérifier dans les œuvres quel sentiment naît en premier et à quoi tient son intensité. Autre formulation possible — *Jusqu'où peut-on attribuer à l'inimitié le pouvoir de nous unir, si la désignation de l'étranger peut aussi nous diviser ?*
 
 ## Plan détaillé
 
-Le plan part de ce que le jugement a de fondé (la genèse de la cohésion close), conteste ensuite ce qu'il a d'insuffisant (le contenu et l'extension de la morale), et aboutit à une souscription mesurée. Ce n'est ni un plan chronologique ni un catalogue d'auteurs : chaque partie fait progresser la réponse à la problématique.
+On examine d'abord ce que l'aversion partagée fait éprouver aux membres du groupe. On vérifie ensuite si tous s'accordent sur la place de l'étranger. Ces désaccords conduisent à chercher ce qui peut faire naître un sentiment de communauté jusque chez celui que l'on écartait.
 
-### Partie I — L'inimitié cimente le « nous » : la genèse de la cohésion de groupe
-
-> [!INDICATION]
-> Chez Rousseau (1755) : d'où naît l'amour-propre, et pourquoi le « nous » se resserre-t-il contre l'extérieur quand chacun cherche à être estimé des siens ?
+### Partie I — L'inimitié fait prendre conscience d'une appartenance commune
 
 > [!INDICATION]
-> Chez Bergson (1932, chapitre I) : en quoi l'obligation de la « société close » est-elle une pression sociale appuyée sur l'approbation et la sanction ? Chez Nietzsche (1887, première dissertation) : que fait le ressentiment à la valeur morale ?
+> Dans *Les Sept contre Thèbes*, comparez les premiers échanges entre Étéocle et le chœur aux répliques qui suivent le défi de Capanée. Qui souhaite quoi à cet instant ?
+
+> [!INDICATION]
+> Au chapitre XVII du *Traité théologico-politique*, quel effet la haine reçue en retour produit-elle ? Chez Wharton, quel détail des billets adressés aux Mingott permet de reconnaître un refus collectif ?
 
 #### Solution
 
-- **I.1 — Le « nous » se définit contre le dehors.** Rousseau : l'amour-propre naît du regard d'autrui et de la comparaison ; le besoin d'estime des siens va de pair avec la méfiance envers les autres. Bergson, chapitre I : la société close assure sa cohésion par une pression continue sur chaque membre.
-- **I.2 — La haine produit des valeurs morales et des sanctions intériorisées.** Nietzsche, première dissertation : la morale des esclaves naît du ressentiment, retourné contre l'extérieur ; deuxième dissertation : l'agressivité que la société empêche d'aller au-dehors se retourne contre soi — mauvaise conscience, culpabilité, que de Waal retrouve comme « sanctions intériorisées » (culpabilité, honte).
-- **Exemples** : les chimpanzés en liberté s'unissent contre les groupes voisins ; chez l'homme, « faire corps contre des adversaires » ; le slogan orwellien « La guerre, c'est la paix » (1984, 1949).
-- *Transition* : la cohésion n'est pas encore la morale ; la genèse n'est pas le fondement.
+- **I.1 — Un accord soudain.** Les femmes du chœur et Étéocle se querellent alors même que Thèbes est assiégée. Quand Capanée défie Zeus, le chœur souhaite à son tour le châtiment qu'Étéocle vient de prédire. Leur commune indignation fait entendre leur attachement à la cité.
+- **I.2 — Des signes de reconnaissance.** Dans l'ancien État des Hébreux, les rites entretiennent une hostilité réciproque entre nations qui nourrit l'amour du concitoyen. Chez Wharton, les invités qui déclinent l'invitation des Mingott omettent tous la même excuse de politesse. Le refus de rencontrer Ellen manifeste leur sentiment d'avoir autorité pour juger de sa place dans la société.
+- *Transition* — Pour qu'une telle omission soit comprise de tous, quelle familiarité faut-il déjà avoir avec les usages du milieu ?
 
-### Partie II — Mais l'inimitié ne fonde ni le contenu ni l'extension de la morale
-
-> [!INDICATION]
-> Chez Rousseau : quelle part joue la pitié, sentiment naturel antérieur à toute société, dans la fondation de la morale ?
+### Partie II — L'inimitié suppose des liens qu'elle peut aussi fragiliser
 
 > [!INDICATION]
-> Chez Bergson (chapitre IV) : qu'est-ce que la « morale ouverte » ajoute à la morale close ? Chez Nietzsche : pourquoi la morale du ressentiment ne dit-elle que ce qui nuit au « nous » ? Et que montre l'exemple de Schindler sur les émotions morales ?
+> Dans quel ordre apparaissent, chez Spinoza, le pacte avec Dieu et la désignation des nations ennemies ? Quel principe les van der Luyden invoquent-ils pour trancher le cas d'Ellen ?
+
+> [!INDICATION]
+> Suivez les interventions du chœur depuis l'annonce du nom du septième assaillant jusqu'au dénouement. Chez Wharton, par les yeux de qui voit-on le dîner d'adieu ? Quel écart ce point de vue permet-il de mesurer ?
 
 #### Solution
 
-- **II.1 — Un autre ressort précède la société : la pitié naturelle.** Rousseau : la pitié incline vers tout être sensible, sans distinction de groupe ; de Waal la retrouve chez les primates (empathie du bonobo, réciprocité du chimpanzé) — la morale plonge dans des instincts qui précèdent l'humanité.
-- **II.2 — La morale ouverte dépasse la pression du groupe.** Bergson, chapitre IV : l'obligation y est élan (amour du genre humain), non contrainte. Nietzsche : les valeurs nées du ressentiment sont réactives — elles ne disent pas ce qui est bon en soi. Schindler : recevant des ordres clairs, il sauve des juifs — ses émotions s'interposent ; l'empathie désobéit à la discipline.
-- **Conséquence** : le bien commun « n'a jamais dépassé les limites du groupe » ; l'extension du cercle moral (conventions de Genève, 1949 ; droits de l'homme ; statut des animaux) est le « grand défi de notre époque », une « entreprise fragile ».
-- *Transition* : le jugement décrit donc une origine puissante, mais partielle.
+- **II.1 — L'accord préalable.** Dans le récit de Spinoza, les Hébreux se sont liés à Dieu avant d'identifier les ennemis de leur Dieu aux leurs. Chez Wharton, les van der Luyden reçoivent Ellen par égard pour sa famille. La fidélité au groupe peut inspirer des conduites opposées.
+- **II.2 — L'étranger est aussi un proche.** Polynice appartient à la fois à l'armée ennemie et à la famille royale thébaine. Le chœur se partage entre deux cortèges quand Antigone conteste le refus de sépulture. Chez Wharton, le clan se rallie à May en traitant sa cousine en étrangère. Le regard d'Archer sur les convives révèle combien cette entente l'isole.
+- *Transition* — Reconnaître la cohésion d'un groupe suffit-il pour s'en sentir membre ?
 
-### Partie III — Une souscription mesurée : distinguer l'origine de la cohésion et le fondement de la morale
-
-> [!INDICATION]
-> De Waal lui-même : quelles forces fondent son « meilleur espoir » (les émotions morales), et pourquoi l'extension du cercle moral reste-t-elle « fragile » ?
+### Partie III — La réciprocité peut faire naître un sentiment de communauté par-delà la frontière du groupe
 
 > [!INDICATION]
-> Dans la conclusion, que répond-on exactement à la question « dans quelle mesure souscrire au jugement » ? Quelles œuvres du programme justifient ce « oui, mais » final (Rousseau, Bergson, Nietzsche) ?
+> Au chapitre XVII du *Traité*, pourquoi Spinoza revient-il sur la force de l'utilité après avoir si longuement décrit celle de la haine ? Songez au jubilé et aux jours de fête.
+
+> [!INDICATION]
+> Que demandent les Danaïdes aux dieux après le vote d'Argos ? Rapprochez leur changement de préoccupation de la façon dont Fanny Beaufort reçoit le cadeau de Janey.
 
 #### Solution
 
-- **III.1 — Oui, pour la genèse de la cohésion de groupe.** L'inimitié est bien la force la plus puissante à l'origine du sentiment de communauté : elle explique la forme prise par la morale (solidarité de groupe, pression sociale, culpabilité) — la « sublime ironie » du lien entre morale et guerre.
-- **III.2 — Non, si l'on prend « fonder » au sens de légitimer.** Une morale née seulement de la guerre resterait close et exclurait l'ennemi des règles proclamées. Fonder la morale exige un autre ressort : la pitié naturelle (Rousseau), l'amour du genre humain (Bergson), le dépassement du ressentiment (Nietzsche) — les émotions morales, comme l'empathie de Schindler, « Juste parmi les nations ».
-- *Aboutissement* : souscrire au jugement dans la mesure où il décrit l'origine de la cohésion ; refuser d'y voir le fondement de la morale, pour viser le bien du plus grand nombre au-delà du groupe.
+- **III.1 — Éprouver la solidarité d'autrui.** Le jubilé rend au citoyen la terre qu'il a dû vendre. Les fêtes associent l'obéissance à la joie. Dans l'analyse de Spinoza, ce que l'individu reçoit des institutions l'attache à sa patrie, même en l'absence d'une menace immédiate.
+- **III.2 — Accueillir et recevoir.** À Argos, l'engagement collectif en faveur des suppliantes précède l'affrontement avec le héraut. En retour, les Danaïdes prient pour la cité. Chez Wharton, le don des bijoux de famille et l'enthousiasme de Fanny font de la transmission d'un héritage une occasion de se reconnaître proches.
+- *Aboutissement* — L'inimitié peut donner très vite le sentiment de ne faire qu'un. La réciprocité va plus loin quand elle permet à ceux que le groupe tenait à distance de partager ce sentiment.
 
 ## Références et exemples
 
 | Référence ou exemple | Ce qu'il apporte | Où il sert dans le plan |
 |---|---|---|
-| Rousseau, *Discours sur l'origine et les fondements de l'inégalité parmi les hommes* (1755) | Pitié naturelle antérieure à la société ; amour-propre né du regard d'autrui et de la comparaison | I.1 (amour-propre), II.1 (pitié) |
-| Bergson, *Les Deux Sources de la morale et de la religion* (1932) | Chapitre I : société close, obligation comme pression sociale et sanction ; chapitre IV : morale ouverte, amour du genre humain | I.1-I.2 (pression), II.2 (morale ouverte) |
-| Nietzsche, *Généalogie de la morale* (1887) | Première dissertation : ressentiment, morale des esclaves ; deuxième dissertation : mauvaise conscience, culpabilité | I.2 (ressentiment, culpabilité), II.2 (valeurs réactives), III.2 (dépassement) |
-| George Orwell, *1984* (1949), slogan « La guerre, c'est la paix » | L'hostilité externe comme ciment de la paix interne | Amorce, I.2 |
-| Conventions de Genève (1949) | Les droits de l'homme valent même pour l'ennemi | II.2, III.2 (extension du cercle moral) |
-| Oskar Schindler (1908-1974), « Juste parmi les nations » | L'empathie désobéit aux ordres reçus de la société | II.2, III.2 |
-| Frans de Waal, *Le Singe en nous* (2006), p. 266-270 | Chimpanzés (réciprocité) et bonobos (empathie) ; pression sociale, culpabilité, honte ; cercle moral | II.1, III.1-III.2 |
-| Charles Darwin (1809-1882), Edward Westermarck (1862-1939) | « L'éthique découle des instincts sociaux » | II.1 (fondement évolutionnaire) |
+| Eschyle, *Les Sept contre Thèbes*, scène des boucliers, puis dénouement | La réponse du chœur à Étéocle devant le défi de Capanée, puis son refus du fratricide et sa division sur le sort des deux dépouilles | I.1, II.2 |
+| Eschyle, *Les Suppliantes*, récit du vote par Danaos et chant des Danaïdes | La décision des Argiens engage chacun à défendre les suppliantes. Celles-ci forment en retour des vœux pour Argos. | III.2 |
+| Spinoza, *Traité théologico-politique*, ch. XVII | Le pacte, la haine des autres nations et l'amour du concitoyen permettent de distinguer naissance et renforcement d'un lien. Le jubilé et les fêtes donnent la mesure de l'utilité et de la joie. | I.2, II.1, III.1 |
+| Edith Wharton, *Le Temps de l'innocence*, ch. VI et VII | Aux billets de refus reçus par les Mingott répond l'invitation des van der Luyden. | I.2, II.1 |
+| Même roman, ch. XXXIII et XXXIV | Au dîner d'adieu, les honneurs rendus à Ellen soulignent son exclusion. Les bijoux de Janey consacrent ensuite l'accueil de Fanny dans la famille. | II.2, III.2 |
+| Frans de Waal, *Le Singe en nous* (2006), l. 11-18 de l'extrait | L'hypothèse d'un adversaire extraterrestre et le rapprochement avec le slogan de *1984* de George Orwell éclairent le paradoxe du sujet. | Amorce |
 
 ## Dissertation rédigée
 
@@ -193,40 +194,62 @@ Le plan part de ce que le jugement a de fondé (la genèse de la cohésion close
 
 #### Solution
 
-« La guerre, c'est la paix. » Par ce slogan de l'État totalitaire qu'il imagine dans *1984* (1949), George Orwell touche à un paradoxe que Frans de Waal reprend à son compte : un ennemi extraterrestre représenterait « la meilleure garantie de paix mondiale », tant il est vrai que, dans notre espèce, on fait corps contre des adversaires. Le jugement soumis à la discussion affirme que « l'inimitié envers les individus extérieurs au groupe constitue de toute évidence la force la plus puissante à l'origine du sentiment de communauté ». L'inimitié désigne ici l'hostilité envers ce qui est hors du groupe, de l'étranger à l'ennemi déclaré ; le sentiment de communauté, la conscience d'appartenir à un « nous » uni par des règles morales communes ; dire de cette inimitié qu'elle est la force « la plus puissante à l'origine », c'est avancer une thèse de genèse : dans l'apparition de la solidarité morale, la haine de l'autre jouerait le rôle déterminant. Le jugement porte sur la genèse de la communauté morale, non sur la psychologie des individus ni sur la légitimité de la guerre, et il engage une naturalisation de la morale que les œuvres du programme permettent d'éprouver. Rousseau montre dans le *Discours sur l'origine et les fondements de l'inégalité parmi les hommes* (1755) que l'amour-propre naît du regard d'autrui et de la comparaison ; Bergson analyse dans *Les Deux Sources de la morale et de la religion* (1932) la pression que la société close exerce sur chacun de ses membres ; Nietzsche remonte, dans la *Généalogie de la morale* (1887), à la source du ressentiment et de la culpabilité. Problématique : dans quelle mesure la haine de l'étranger fonde-t-elle la communauté morale, et quelle morale peut naître d'une telle origine ? Nous admettrons d'abord la portée du jugement pour expliquer la cohésion du groupe ; nous en montrerons ensuite les limites quant au contenu et à l'extension de la morale ; nous conclurons sur une souscription mesurée, qui distingue l'origine de la cohésion et le fondement de la morale.
+« La guerre, c'est la paix. » Par ce slogan de l'État totalitaire qu'il imagine dans *1984* (1949), George Orwell touche à un paradoxe que Frans de Waal reprend à son compte. Un ennemi extraterrestre représenterait, dit-on, « la meilleure garantie de paix mondiale ». Dans *Le Singe en nous*, le primatologue affirme que « l'inimitié envers les individus extérieurs au groupe constitue de toute évidence la force la plus puissante à l'origine du sentiment de communauté ».
+
+L'inimitié peut aller de l'antipathie à la haine. Elle vise ici ceux que les membres d'un groupe tiennent pour étrangers, fussent-ils leurs proches. Comment un sentiment qui éloigne d'autrui peut-il susciter, entre ceux qui l'éprouvent, la conscience d'avoir quelque chose en commun et de tenir les uns aux autres ? L'existence d'un groupe ne suffit pas à donner ce sentiment à ses membres. De Waal tient pour évidente la supériorité d'une force qui saurait le faire naître jusque chez des rivaux. Encore faut-il que ceux-ci s'accordent sur l'identité de leur adversaire. L'hostilité envers ceux du dehors est-elle le ressort le plus puissant du sentiment de communauté, ou tire-t-elle sa force de liens déjà noués ?
+
+À la lumière des *Sept contre Thèbes* et des *Suppliantes* d'Eschyle, du *Traité théologico-politique* de Spinoza et du *Temps de l'innocence* d'Edith Wharton, nous verrons d'abord comment une aversion partagée fait éprouver l'unité du groupe. Nous examinerons ensuite les divisions que peut provoquer la désignation de l'étranger. Nous pourrons alors comparer la force de l'inimitié à celle des engagements qui nous rendent solidaires jusque dans l'accueil d'autrui.
 
 * * *
 
-Commençons par ce que le jugement a de fondé. Dès que des individus vivent en société, remarque Rousseau, chacun rapporte à soi le regard des autres : l'amour-propre naît de la comparaison, et avec lui le besoin d'être estimé des siens, qui va de pair avec la méfiance envers ceux du dehors. Le « nous » se resserre précisément parce que l'estime exigée à l'intérieur se paie d'exclusion à l'extérieur. Bergson décrit le même mécanisme au chapitre I des *Deux Sources* : la société close assure sa cohésion en exerçant sur chaque membre une pression continue, et l'obligation morale y est d'abord contrainte sociale, appuyée sur l'approbation et la sanction. C'est exactement la « structure d'approbation et de sanction » que de Waal voit se mettre en place chez l'homme, avec des sanctions intériorisées comme la culpabilité et la honte. Nietzsche, dans la première dissertation de la *Généalogie*, pousse l'analyse plus loin : la morale dite des esclaves naît du ressentiment, cette haine que les faibles nourrissent contre les forts et que le groupe retourne contre l'extérieur ; et dans la deuxième dissertation, il montre que cette agressivité, que l'homme policé par la société ne peut plus exercer au-dehors, se retourne contre lui-même : la mauvaise conscience et la culpabilité en sont le fruit. De Waal retrouve ces ressorts chez les primates : les chimpanzés vivant en liberté s'unissent contre les groupes voisins, et la réciprocité y cimente la paix du groupe. Ainsi, pour la genèse de la cohésion, le jugement paraît fondé : c'est bien l'hostilité externe qui cimente le « nous », qui transforme des intérêts individuels en intérêt commun et moralise cette solidarité en la présentant comme un bien. Pourtant la cohésion n'est pas encore la morale, et la genèse n'est pas le fondement.
+L'inimitié a le pouvoir de rapprocher en un instant des individus qui s'opposaient sur la conduite à tenir. Dans *Les Sept contre Thèbes*, l'approche de l'armée argienne suscite d'abord une querelle entre le roi et les femmes du chœur. Celles-ci se précipitent vers les statues des dieux et Étéocle leur reproche de semer la panique. Écoutons à présent leurs réactions lorsque l'éclaireur rapporte que Capanée se vante de brûler la ville en dépit de Zeus. Étéocle prédit que la foudre châtiera cette impiété. Le chœur fait aussitôt de cette prédiction son propre vœu. Le roi et les Thébaines parlent d'une même voix parce qu'ils vouent le même homme à la colère du dieu. Chacun peut reconnaître dans l'indignation de l'autre son propre attachement à la cité.
+
+Cette complicité peut survivre à l'urgence lorsque des rites donnent à chacun l'assurance que ses voisins partagent son aversion. Au chapitre XVII du *Traité théologico-politique*, Spinoza montre comment, dans l'ancien État des Hébreux, des pratiques quotidiennes opposées à celles des autres nations entretenaient l'hostilité à leur égard. Tenir les ennemis de la patrie pour ceux de Dieu faisait de la haine qu'on leur portait une preuve de piété. L'hostilité reçue en retour renforçait encore l'amour du concitoyen. Chez Wharton, une simple invitation à dîner révèle une entente comparable. Presque tous les invités des Mingott refusent de rencontrer la comtesse Ellen Olenska, revenue d'Europe après avoir quitté son mari. Leurs billets, uniformes, omettent jusqu'au prétexte ordinaire d'un engagement antérieur. En manquant tous de la même façon à la politesse, les signataires se reconnaissent le pouvoir de décider ensemble qui est fréquentable.
+
+Une menace de destruction et un affront mondain diffèrent assurément par leur gravité. Mais pour qu'une excuse omise prenne la valeur d'un signe de ralliement, quelle longue familiarité avec les mêmes usages a-t-il fallu ?
 
 * * *
 
-Car dire d'où vient la communauté, ce n'est pas dire ce qui la fonde en droit. Rousseau le rappelle : la pitié est un sentiment naturel, antérieur à la raison et à toute société ; elle incline l'homme vers tout être sensible, sans distinction de groupe. C'est elle que de Waal reconnaît chez nos « parents primates », plus visible chez le bonobo (l'empathie) que chez le chimpanzé (la réciprocité) : les éléments constitutifs de la morale précèdent l'humanité. Bergson, au chapitre IV des *Deux Sources*, oppose à la morale close du chapitre I une morale ouverte, fondée sur l'amour du genre humain : l'obligation y est élan vers tous, et non plus pression du groupe sur chacun. Nietzsche, de son côté, en dénonçant la morale du ressentiment, montre que la haine de l'autre ne produit que des valeurs réactives : elle dit ce qui nuit au « nous », non ce qui est bon en soi. L'exemple de Schindler éclaire ce point : recevant de sa société des ordres clairs sur le traitement des juifs, il les met à l'abri des camps de concentration — ses émotions s'interposent, et il devient un « Juste parmi les nations ». Dès lors, l'inimitié explique bien la forme de la communauté morale — sa frontière, sa pression, sa culpabilité — mais ni son contenu ni son extension : le bien commun « n'a jamais dépassé les limites du groupe », puisque la morale y est née de l'exclusion de l'autre. Appliquer au-dehors ce qui a été forgé au-dedans — les droits de l'homme qui valent même pour l'ennemi (conventions de Genève, 1949), ou le débat sur le statut des animaux au regard de l'éthique — voilà le « grand défi de notre époque » que de Waal assigne à l'extension du cercle moral. Le jugement décrit donc une origine puissante, mais partielle.
+Pour désigner un étranger, il faut déjà avoir une idée de ce qui lie les membres du groupe. Dans le récit de Spinoza, les Hébreux ont d'abord transféré leurs droits à Dieu par un pacte. C'est en vertu de cette alliance qu'ils peuvent se croire ses enfants et voir dans les autres nations ses ennemies. L'amour de la patrie et l'inimitié s'entretiennent ensuite mutuellement. Que cette conscience d'appartenir à un groupe précède le rejet, on le voit d'autant mieux qu'elle peut aussi conduire à défendre la personne visée. Chez Wharton, les van der Luyden répondent à l'affront fait aux Mingott en invitant Ellen à dîner avec un duc. À leurs yeux, une famille reconnue qui se porte garante d'une parente engage toute la bonne société. Les uns se montrent solidaires en écartant Ellen, les autres en la recevant. L'idée que chacun se fait de ses obligations envers les siens détermine de quel côté il la place.
+
+Dès que l'adversaire appartient aussi au groupe, l'hostilité peut même déchirer ceux qu'elle semblait unir. C'est Polynice, fils de Thèbes et frère d'Étéocle, qui se présente devant la septième porte de la ville dans le camp des assaillants. Le chœur qui souhaitait la mort de Capanée conjure le roi de renoncer au combat fratricide. Après la mort des deux frères, le héraut annonce que la cité refuse une sépulture à Polynice. Au nom de son devoir de sœur, Antigone s'engage à l'ensevelir. La division du chœur en deux cortèges, l'un pour chaque frère, rend sensible sur scène l'impossibilité de s'accorder sur les limites de la communauté à laquelle chacun se doit.
+
+Une unanimité apparente peut d'ailleurs masquer une déchirure semblable. Au dîner d'adieu d'Ellen, le clan se resserre autour de May. On soupçonne sa cousine Ellen d'être la maîtresse de Newland Archer, l'époux de May. Le plan de table livre le sens de la cérémonie. Ellen occupe la place d'honneur réservée à une visiteuse étrangère. Cet honneur même lui retire son rang de parente. Or le lecteur découvre la solidarité des convives par les yeux d'Archer, qui se sent visé par leur entente jusque chez lui. On peut ainsi mesurer toute la puissance du groupe et s'en sentir profondément isolé. À quelle condition l'individu peut-il éprouver de l'intérieur la solidarité dont il est témoin ?
 
 * * *
 
-Dans quelle mesure peut-on dès lors souscrire au jugement de de Waal ? La lecture des œuvres du programme invite à distinguer soigneusement l'origine de la cohésion et le fondement de la morale. Rousseau, Bergson et Nietzsche s'accordent à reconnaître que la société close — celle que cimente l'hostilité envers l'extérieur — produit une obligation puissante mais étroite, faite de pression et de sanctions ; mais tous trois lui opposent un au-delà : la pitié naturelle, l'amour du genre humain, le dépassement du ressentiment vers des valeurs affirmatives. De Waal le sait, qui fonde son « meilleur espoir » sur les émotions morales, parce qu'en principe l'empathie peut nous détourner de toutes les injonctions reçues sur le traitement à réserver à autrui, comme chez Schindler : c'est par elles que l'extension du cercle moral, « entreprise fragile », reste possible — jusqu'aux droits de l'homme universels et au statut des animaux. Oui, l'inimitié envers l'extérieur est bien, de toute évidence, la force la plus puissante à l'origine du sentiment de communauté : elle explique pourquoi la morale a pris la forme d'une solidarité de groupe, resserrée contre l'ennemi, appuyée sur la pression sociale et sur la culpabilité — la « sublime ironie » que notre plus noble conquête soit liée à notre comportement le plus abject, la guerre. Mais fonder la communauté et fonder la morale ne sont pas la même chose : une morale qui ne naîtrait que de la guerre resterait close et exclurait l'ennemi des règles qu'elle proclame. Pour viser le bien du plus grand nombre au-delà du groupe, il faut un autre ressort que la haine de l'étranger : la pitié, l'empathie, l'amour du genre humain.
+On se sent d'autant plus lié aux autres qu'on a pu compter sur eux. Spinoza offre ici un terme de comparaison précis. Dans le chapitre où il décrit la haine des Hébreux pour les nations étrangères, il reconnaît à l'utilité une puissance supérieure pour retenir les citoyens dans leur patrie. Lors du jubilé, celui que la pauvreté avait contraint de vendre sa terre rentrait en possession de son bien. Chacun gardait ainsi, jusque dans le malheur, la certitude d'avoir une place parmi les siens. Et les fêtes prescrites par la loi donnaient à éprouver dans la joie ce que chacun devait à l'ordre commun. On aurait tort de réduire ces garanties à un calcul intéressé. Elles font aimer une communauté dont on a éprouvé la sollicitude.
+
+Un tel sentiment peut même se former entre ceux qui accueillent et ceux qui arrivent du dehors. Dans *Les Suppliantes*, les filles de Danaos invoquent leur ascendance argienne par Io, mais Pélasgos hésite à risquer une guerre pour elles. Il soumet leur demande au peuple. Danaos rapporte que toutes les mains se sont levées pour accorder l'asile. Chacun a vu ses concitoyens s'engager comme lui à secourir les jeunes femmes si l'on tente de les enlever. L'affrontement avec le héraut égyptien ne vient qu'ensuite. Les Argiens ont accepté le risque de se faire des ennemis par fidélité à une obligation commune, celle de respecter les suppliants placés sous la protection de Zeus. L'ordre des causes s'inverse. La réponse des Danaïdes en révèle toute la portée. Elles prient désormais pour la paix d'Argos et la santé de ses enfants. Le sort de la cité qui les accueille est devenu leur affaire.
+
+Cette réciprocité éclaire aussi le dénouement du *Temps de l'innocence*. Dans le New York de la génération suivante, Dallas, le fils d'Archer, va épouser Fanny Beaufort. La faillite du père de la jeune fille, autrefois scandaleuse, n'empêche pas la tante Janey d'offrir à la fiancée les émeraudes de sa propre mère. L'oubli du scandale aurait pu conduire à la simple indifférence. Or Janey apporte elle-même les bijoux, les mains tremblantes, et Fanny, ravie de leur style ancien, s'imagine déjà en train de les porter. À l'émotion de transmettre répond la joie de recevoir. La famille qui avait si bien su exclure Ellen se reconnaît ici dans le geste qui fait une place à Fanny.
+
+* * *
+
+On peut donc souscrire au jugement de Frans de Waal quand il s'agit de la soudaineté avec laquelle des individus divisés se découvrent solidaires contre un adversaire. Le superlatif « la plus puissante » perd toutefois son évidence dès que l'on cherche ce qui fait naître cet attachement. Pour haïr ensemble, il faut déjà s'accorder sur ce qu'on défend, et l'exclusion d'un proche peut ruiner cet accord. Si l'on mesure la force d'un lien à sa capacité de créer des solidarités nouvelles, la réciprocité l'emporte. Elle peut faire éprouver une appartenance commune à ceux-là mêmes que séparait la frontière du groupe.
+
+FIN
 
 > [!METHODE]
-> Pour une forme « dans quelle mesure souscrire à ce jugement » : trois temps — ce que le jugement explique bien (admettre), ce qu'il ne fonde pas (limiter), ce à quoi on souscrit exactement (préciser) — et une conclusion qui répond explicitement à la question posée.
+> Pour répondre à la question « dans quelle mesure », préciser à quelles conditions le jugement est fondé. Ici, comparer la rapidité d'une mobilisation contre un adversaire et la capacité d'un lien à faire naître des solidarités nouvelles.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> Ne pas confondre « origine » et « fondement » : de Waal avance une thèse de genèse évolutionnaire, pas une légitimation morale de la guerre. Inversement, ne pas récuser tout le jugement : il décrit correctement la cohésion de la société close.
+> Distinguer le constat d'un effet et l'approbation d'une conduite. Expliquer pourquoi l'inimitié peut rapprocher les membres d'un groupe n'oblige aucunement à recommander l'exclusion.
 
 > [!PIEGE]
-> Ne pas faire de Nietzsche un auteur « pro-guerre » : sa généalogie dénonce la morale du ressentiment comme valeur réactive. Ne pas prêter à Bergson l'idée que toute morale serait close : le chapitre IV fonde la morale ouverte.
+> Éviter de classer d'emblée Ellen et Polynice parmi les étrangers. Ellen a quitté son mari et revient dans sa famille. Le clan la soupçonne d'entretenir une liaison avec Archer. Polynice est à la fois le frère du roi et un assaillant. Ces doubles appartenances mettent la thèse à l'épreuve.
 
 > [!PIEGE]
-> Dans le résumé : ne pas citer le texte entre guillemets, ne pas dépasser 110 mots, ne pas oublier que l'apostrophe coupe (« l'empathie » = 2 mots) et que le tiret sépare (« c'est-à-dire » = 4 mots).
+> Dans le résumé, reformuler sans citer et rester entre 90 et 110 mots. Appliquer les règles de décompte de la page 4 du sujet, notamment les exceptions pour « aujourd'hui » et « socio-économique ».
 
 > [!JURY]
-> Aucun rapport de jury de cette épreuve n'étant déposé, on retient seulement les exigences générales de rédaction de ce type d'épreuve, formulées sans attribution : définitions précises des termes du sujet, références exactes (auteur, titre, date), aucune citation inventée, plan annoncé en introduction et effectivement suivi, aucune numérotation apparente dans le corps de la dissertation, orthographe et présentation soignées, respect des consignes de longueur.
+> Le rapport CCINP 2025 (p. 2-3 et 8-11) admet deux ou trois parties. Il valorise la confrontation des œuvres et l'analyse précise du sentiment de communauté. Montrer d'abord comment l'hostilité rapproche les membres du groupe, puis éprouver cette relation. Sur la copie manuscrite, souligner les titres des œuvres et séparer les grandes parties par un saut de ligne (p. 12).
 
 ## Bilan
 
-- **Méthode du résumé** : repérer la question initiale et les mouvements du texte ; garder la thèse, un mécanisme, une limite et un exemple ; respecter le budget de mots (90-110) avec la convention de décompte du sujet ; poser les doubles barres entre paragraphes ; reformuler sans citer.
-- **Méthode de la dissertation** : la forme « dans quelle mesure souscrire » appelle une discussion en trois temps (admettre / limiter / préciser) ; chaque œuvre du programme doit être éprouvée sur un point précis (Rousseau : pitié vs amour-propre ; Bergson : société close ch. I vs morale ouverte ch. IV ; Nietzsche : ressentiment et mauvaise conscience) ; distinguer l'origine de la cohésion et le fondement de la morale.
-- **Notions et références à revoir** : amour-propre et pitié naturelle (Rousseau, 1755) ; obligation-pression de la société close et morale ouverte, amour du genre humain (Bergson, 1932, ch. I et IV) ; ressentiment, morale des esclaves, mauvaise conscience, culpabilité (Nietzsche, 1887, Ire et IIe dissertations) ; cercle moral, empathie, réciprocité, sanctions intériorisées (de Waal, 2006).
+- **Méthode du résumé** — Repérer le passage de la naissance de la morale à la question de son extension. Conserver la comparaison avec les primates et la conclusion sur l'ancienneté des dispositions morales. Vérifier le décompte et les doubles barres verticales.
+- **Méthode de la dissertation** — Pour chaque exemple, identifier celui qui éprouve de l'inimitié, celui qu'elle vise et le lien qui en résulte. Revenir au superlatif en précisant sur quel critère on compare les forces en jeu.
+- **Notions et références à revoir** — Le rôle du chœur dans les deux tragédies d'Eschyle, la piété et l'utilité chez Spinoza (ch. XVII), les codes de l'hospitalité et le point de vue d'Archer chez Wharton.
 - **Sujets voisins** : toute citation du texte invitant à discuter une thèse sur la genèse d'une institution (morale, droit, religion) par les œuvres du programme ; tout sujet en « dans quelle mesure peut-on souscrire à... ».
