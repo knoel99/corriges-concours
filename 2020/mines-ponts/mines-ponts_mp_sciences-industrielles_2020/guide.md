@@ -188,7 +188,7 @@ PFD appliqué à la poulie PR isolée (actions : tensions des tronçons, action 
 
 $$\frac{1}{K_{eq}} = \frac{1}{k_{c2}} + \frac{1}{k_{c3}}$$
 
-$$\boxed{K_{eq} = \frac{k_{c2}\,k_{c3}}{k_{c2} + k_{c3}}$$
+$$\boxed{K_{eq} = \frac{k_{c2}\,k_{c3}}{k_{c2} + k_{c3}}}$$
 
 Hypothèses : PR sans masse ni inertie, pivot parfait, dissipations négligées, autres solides indéformables.
 
