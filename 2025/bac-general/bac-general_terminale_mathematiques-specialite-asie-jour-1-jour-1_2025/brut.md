@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Asie jour 1, jour 1 2025 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Asie, jour 1 2025 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -348,10 +350,15 @@ $$\boxed{\lim_{x\to+\infty} f(x)=+\infty}$$
 
 **b)** Le signe de $f'(x)$ est celui de $\sqrt{x}-1$. La dérivée est négative sur $]0,1[$, nulle en $1$ et positive sur $]1,+\infty[$.
 
-| $x$ | $0^+$ | | $1$ | | $+\infty$ |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Signe de $f'(x)$ | | $-$ | $0$ | $+$ | |
-| Variations de $f$ | $+\infty$ | $\searrow$ | $\dfrac{\mathrm e}{2}$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & 0^+ & & 1 & & +\infty \\
+\hline
+f'(x) & & - & 0 & + & \\
+\hline
+f(x) & +\infty & \searrow & \dfrac{\mathrm e}{2} & \nearrow & +\infty
+\end{array}
+$$
 
 **La fonction est strictement décroissante sur $]0,1]$ et strictement croissante sur $[1,+\infty[$.**
 
@@ -385,7 +392,7 @@ Le carré est positif ou nul et $\frac34$ est strictement positif, donc
 
 $$\boxed{x-3\sqrt{x}+3>0}$$
 
-**b)** Dans l’expression donnée de $f''$, l’exponentielle et le dénominateur sont strictement positifs pour $x>0$. D’après a), le facteur restant l’est aussi. Ainsi, $f''(x)>0$ sur $]0,+\infty[$, donc **$f$ est strictement convexe sur $]0,+\infty[$**.
+**b)** Dans l’expression donnée de $f''$, l’exponentielle et le dénominateur sont strictement positifs pour $x>0$. D’après a), le facteur restant l’est aussi. Ainsi, $f''(x)>0$ sur $]0,+\infty[$, donc **$f$ est convexe sur $]0,+\infty[$**.
 
 ## Bilan
 
