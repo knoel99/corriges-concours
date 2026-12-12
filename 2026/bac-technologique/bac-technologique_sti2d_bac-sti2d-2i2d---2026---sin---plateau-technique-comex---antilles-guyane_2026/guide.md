@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve 26-2D2IDSINAG1 dure **3 h 30** et comporte **42 questions**. La calculatrice est autorisée en mode examen actif ou, pour le type collège, sans mémoire. Les deux parties se traitent sur des copies séparées, dans l’ordre de son choix. Les documents réponses DR1, DR2 et DRS1 sont à rendre, même vierges.
@@ -325,7 +327,7 @@ $$
 \boxed{\tau_{\min} \simeq 34{,}9\,\%}
 $$
 
-La taille compressée peut donc représenter au plus 65,1 % de la taille brute. Une réduction de 35 % donne environ 71,91 Go et respecte la capacité de stockage.
+Pour choisir un réglage, il faut arrondir le taux minimal vers le haut. Une réduction de 34,9 % laisserait 65,1 % de la taille brute, soit environ 72,02 Go. Une réduction de 35 % donne environ 71,91 Go et respecte la capacité de stockage.
 
 ### Q2.5
 
@@ -657,7 +659,7 @@ $$
 
 ## Partie B — Comment acquérir la valeur de la pression dans le caisson ?
 
-La pression est convertie par le capteur en tension, puis la tension par le convertisseur en un code binaire. L’étendue est l’intervalle couvert par la mesure. Le pas de quantification est l’écart de tension associé à un changement d’un code et peut être ramené à un écart de pression.
+La pression est convertie par le capteur en tension, puis la tension par le convertisseur en un code binaire. L’étendue de mesure est la différence entre les bornes supérieure et inférieure de la plage de mesure. Le pas de quantification est l’écart de tension associé à un changement d’un code et peut être ramené à un écart de pression.
 
 ### QB.1
 
@@ -675,7 +677,7 @@ DTS2 indique notamment **la teneur en oxygène** et **la température de l’air
 
 #### Solution
 
-Dans DTS2, la ligne « Pression de service » de la colonne « Accident de décompression (classique) » donne une étendue de **0 à 500 kPa**, soit **0 à 5 bar**.
+Dans DTS2, la ligne « Pression de service » de la colonne « Accident de décompression (classique) » indique la plage à couvrir, de **0 à 500 kPa**, soit **0 à 5 bar**. L’étendue minimale requise est donc de **500 kPa (5 bar)**.
 
 ### QB.3
 

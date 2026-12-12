@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve 26-2D2IDSINAG1 dure 3 h 30 et comporte 42 questions réparties entre deux parties indépendantes, à traiter sur des copies séparées. La partie commune (14 points) étudie la gestion de l’eau des petits bassins, la caméra rapide, le pont roulant et le radier. La partie spécifique SIN (6 points) porte sur l’adressage du réseau invités, l’acquisition de la pression d’un caisson hyperbare et la transmission de ses mesures vers un serveur.
@@ -482,7 +484,7 @@ DTS2 indique notamment **la teneur en oxygène** et **la température de l’air
 
 #### Solution
 
-Dans DTS2, la ligne « Pression de service » de la colonne « Accident de décompression (classique) » donne une étendue de **0 à 500 kPa**, soit **0 à 5 bar**.
+Dans DTS2, la ligne « Pression de service » de la colonne « Accident de décompression (classique) » indique la plage à couvrir, de **0 à 500 kPa**, soit **0 à 5 bar**. L’étendue minimale requise est donc de **500 kPa (5 bar)**.
 
 ### QB.3
 
