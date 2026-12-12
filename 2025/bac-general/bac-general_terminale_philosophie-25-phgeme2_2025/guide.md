@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures, coefficient 8. L’usage de la calculatrice et du dictionnaire est interdit. Le candidat traite **un seul des trois sujets au choix**. Les deux premiers sont des dissertations, sur le temps et sur les rapports entre raison et action morale. Le troisième demande d’expliquer un extrait de *De la liberté* de John Stuart Mill. Les plans détaillés ci-dessous sont des propositions possibles.
@@ -84,7 +86,7 @@ La première partie établit ce qui donne une prise et un but à la lutte. La de
 #### Partie III — Les pouvoirs de l’action dans le temps
 
 > [!INDICATION]
-> Tentez de décrire ce qui reste des premières notes d’une mélodie au moment où vous entendez les dernières. Comparez ce que mesurent une horloge et cette description.
+> Tentez de décrire ce qui reste des premières notes d’une mélodie au moment où vous entendez les dernières. Comparez ce que mesure une horloge avec ce que révèle votre description.
 
 > [!INDICATION]
 > Comparez les effets d’une promesse tenue et ceux d’un pardon. Situez les actes auxquels ils se rapportent et les personnes qui peuvent compter sur eux.
@@ -178,7 +180,7 @@ On établit d’abord ce que la raison permet de justifier, puis on examine ce q
 ##### Solution
 
 - **I.1 — Juger la légitimité d’une règle.** Le refus de Rosa Parks de libérer son siège dans un bus de Montgomery, le 1er décembre 1955, permet d’examiner l’écart entre la règle en vigueur et sa justification. Le manque de places concerne tous les passagers. La règle de ségrégation en fait supporter la conséquence aux mêmes personnes selon leur couleur de peau. Pour argumenter, mettez en regard une contrainte commune et la différence de traitement, puis demandez quelle raison pourrait légitimer cette répartition.
-- **I.2 — Examiner une maxime.** Chez Kant, la maxime est le principe subjectif qui règle une action. L’emprunteur promet de rembourser tout en ayant décidé de manquer à sa parole. Il bénéficie ainsi d’une confiance que son principe, s’il valait comme règle commune en cas de besoin, minerait. Il faut exposer ce qui se contredit. Pour obtenir l’effet recherché, l’agent a besoin que sa parole soit reçue comme un engagement, ce que sa propre maxime tend à rendre impossible lorsqu’elle est universalisée.
+- **I.2 — Examiner une maxime.** Chez Kant, la maxime est le principe subjectif qui règle une action. L’emprunteur promet de rembourser tout en ayant décidé de manquer à sa parole. Il bénéficie ainsi d’une confiance que son principe, s’il valait comme règle commune en cas de besoin, minerait. L’emprunteur peut-il vouloir sans contradiction que sa maxime devienne une loi universelle ? Pour obtenir l’effet recherché, l’agent a besoin que sa parole soit reçue comme un engagement, ce que sa propre maxime rendrait impossible une fois universalisée.
 - **I.3 — Identifier ce qui détermine la conduite.** Le commerçant honnête pour garder sa clientèle agit conformément au devoir. Chez Kant, l’action par devoir exige que le respect de l’exigence de probité soit le motif déterminant. Imaginer une situation où la fraude serait plus profitable aide à éclairer la différence. La fidélité observée à une règle et le motif pour lequel on s’y tient sont deux objets distincts de jugement.
 
 *Transition.* La raison met à l’épreuve la règle de l’action et ses motifs. Il faut encore comprendre comment une personne reconnaît sur le moment qu’une situation appelle son intervention, et ce qui l’amène à agir.
@@ -210,7 +212,7 @@ On établit d’abord ce que la raison permet de justifier, puis on examine ce q
 ##### Solution
 
 - **III.1 — Délibérer sur ce qui convient ici.** Dans le livre VI de l’*Éthique à Nicomaque*, la prudence est une vertu intellectuelle de l’action. Une personne prudente délibère sur ce qu’il est bon et possible de faire dans des circonstances particulières. Bien percevoir la gravité d’un besoin, chercher une solution qui n’abandonne aucune des personnes et décider à temps exigent une disposition exercée. Chez Aristote, la vertu du caractère contribue à rendre les fins justes et la prudence à discerner comment agir en vue de ces fins.
-- **III.2 — Comprendre la rapidité d’un jugement formé.** L’élève qui intervient face à une moquerie peut agir sur la base d’habitudes qu’il a apprises à examiner. Repérez ce qui l’a alerté et les raisons qui ont effectivement orienté son action, comme celle d’interrompre la moquerie en ménageant la dignité de son camarade. Une remarque reçue après coup, par exemple si l’intervention a accru la gêne de celui-ci, peut conduire à une réponse mieux ajustée la fois suivante. La réflexion permet à la fois de formuler ce qui a réglé le geste et d’en examiner les effets.
+- **III.2 — Comprendre la rapidité d’un jugement formé.** L’élève qui intervient face à une moquerie peut agir sur la base d’habitudes qu’il a appris à examiner. Repérez ce qui l’a alerté et les raisons qui ont effectivement orienté son action, comme celle d’interrompre la moquerie en ménageant la dignité de son camarade. Une remarque reçue après coup, par exemple si l’intervention a accru la gêne de celui-ci, peut conduire à une réponse mieux ajustée la fois suivante. La réflexion permet à la fois de formuler ce qui a réglé le geste et d’en examiner les effets.
 - **III.3 — Donner un sens précis à « suivre sa raison ».** Suivre sa raison consiste à orienter son action par des motifs que l’on peut examiner d’un point de vue qui inclut les autres. Pour défendre quelqu’un accusé, il faut pouvoir distinguer les faits connus de ce que l’on soupçonne et choisir une intervention qui permette à chacun de s’expliquer. Le sentiment rend perceptible l’injustice et peut donner la force d’intervenir. La possibilité d’éprouver son action à partir de raisons reste le critère qui répond au « faut-il ».
 
 ### Références et exemples
@@ -268,7 +270,7 @@ John Stuart Mill examine dans *De la liberté* (1859) les effets du silence impo
 - **L’opinion et son expression.** Une opinion est un jugement que quelqu’un tient pour vrai. L’expression lui donne une existence dans la discussion. Le texte examine ce que perd celui qui voudrait parler et ce que les autres auraient pu éprouver ou apprendre en l’entendant. Le mot « juste » signifie ici conforme à la vérité, comme le montre l’échange possible de l’erreur contre le vrai.
 - **Le pouvoir et le droit.** Le pouvoir désigne la capacité effective d’obtenir le silence d’autrui. Le droit, dans l’argument, désigne la légitimité d’une telle intervention. L’hypothèse initiale sépare le nombre, qui renseigne sur la force de l’accord, du droit d’empêcher la contradiction. L’inversion en faveur de la personne seule teste la portée de cette distinction.
 - **Le dommage et ses destinataires.** Les notes donnent à « jouissance » le sens d’usage et à « dommage » celui de nuisance ou de mal. Si l’opinion ne vaut que pour celui qui la possède, la gêne touche uniquement les personnes dont on entrave l’usage de cette possession. Dès que l’expression d’une opinion procure aussi un avantage à ceux qui l’entendent, le dommage s’étend au public présent et à ses successeurs.
-- **La vérité et le rapport au vrai.** Il faut distinguer la vérité d’une proposition, la confiance que nous lui accordons et la compréhension de ses raisons. Mill exploite ces écarts. Une opinion vraie change ce que ses adversaires peuvent croire. Une opinion fausse change ce qu’ils peuvent comprendre de ce qu’ils croient déjà à bon droit.
+- **La vérité et le rapport au vrai.** Il faut distinguer la vérité d’une proposition, la confiance que nous lui accordons et la compréhension de ses raisons. Mill exploite ces écarts. Une opinion vraie change ce que ses adversaires peuvent croire. Face à une opinion fausse, ceux qui sont dans le vrai peuvent mieux comprendre ce qui fonde leur propre jugement.
 
 > [!METHODE]
 > Dans une explication, associez chaque terme à la fonction qu’il remplit dans la phrase. Une première hypothèse peut servir de point de comparaison, et une dernière concession peut tester la portée de l’argument avec une prémisse différente.
@@ -316,7 +318,7 @@ Les trois mouvements suivent les articulations du texte. Mill dissocie d’abord
 
 - **II.1 — Identifier la dépossession.** Le « Mais » oppose à l’hypothèse du bien privé l’expression « voler l’humanité ». Le verbe de la dépossession est appliqué ici à une occasion de juger et de comprendre. Les auditeurs possibles perdent une occasion d’apprendre, d’éprouver leurs raisons ou de découvrir une objection. Les arguments que l’on aurait pu transmettre concernent aussi la postérité. Mill étend donc le dommage par l’analyse de ce que les destinataires auraient pu faire de l’opinion exprimée.
 - **II.2 — Expliquer ce que peut acquérir l’adversaire d’une opinion vraie.** Dans ce premier cas, la personne qui rejette l’opinion peut découvrir qu’elle se trompe. Elle peut alors « échanger l’erreur pour la vérité ». Le mot « occasion » désigne un bénéfice possible, qui suppose qu’elle entende l’opinion, examine ses raisons et les reconnaisse. Ce premier cas rend intelligible la priorité donnée aux adversaires. Ceux qui défendent cette opinion la tiennent déjà pour vraie.
-- **II.3 — Expliquer ce que peut acquérir l’adversaire d’une opinion fausse.** Ici, l’adversaire soutient déjà le vrai sur le point discuté. Il peut gagner une « perception plus claire » en distinguant mieux ce qui fonde sa réponse et une « impression plus vive » en éprouvant lui-même la force de ses raisons. Par exemple, une objection à une règle de calcul peut obliger à préciser ses conditions d’application et à saisir pourquoi elles importent. Ce progrès est « presque aussi considérable » que celui du premier cas, car il concerne l’intelligence de la vérité acquise et la capacité de la défendre.
+- **II.3 — Expliquer ce que peut acquérir l’adversaire d’une opinion fausse.** Mill suppose ici que l’adversaire soutient déjà le vrai sur le point discuté. Il peut gagner une « perception plus claire » en distinguant mieux ce qui fonde sa réponse et une « impression plus vive » en éprouvant lui-même la force de ses raisons. Par exemple, une objection à une règle de calcul peut obliger à préciser ses conditions d’application et à saisir pourquoi elles importent. Ce progrès est « presque aussi considérable » que celui du premier cas, car il concerne l’intelligence de la vérité acquise et la capacité de la défendre.
 
 *Transition.* Les bénéfices sont différents selon les deux hypothèses. Le dernier paragraphe les rattache à deux arguments en précisant ce qui arrive lorsqu’on se prétend sûr d’avoir affaire à une opinion fausse.
 
