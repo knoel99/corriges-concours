@@ -1,8 +1,10 @@
-# Bac technologique STL — Mathématiques — Métropole 2026 · Corrigé
+# Bac technologique STL — Physique-chimie et mathématiques — Métropole 2026 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -26,7 +28,7 @@ $$
 V_{\text{prélevé}}=\frac{100\,\mathrm{mL}}{10}
 $$
 
-Il faut **une pipette jaugée de 10,0 mL et une fiole jaugée de 100 mL**.
+On verse un peu de solution mère dans **un bécher**. Il faut **une pipette jaugée de 10,0 mL et une fiole jaugée de 100 mL**.
 
 ### Q3
 
@@ -82,7 +84,7 @@ $$
 \mathrm{e}^{-0{,}00702t}=0{,}1
 $$
 
-Le logarithme, appliqué aux deux membres positifs, donne
+Le logarithme, appliqué aux deux membres strictement positifs, donne
 
 $$
 -0{,}00702t=\ln(0{,}1)
@@ -148,7 +150,7 @@ $$
 
 #### Solution
 
-En prenant les valeurs des concentrations à l'équilibre en $\mathrm{mol\,L^{-1}}$ et l'activité de l'eau liquide égale à 1, on obtient
+L'eau, qui est le solvant, ne figure pas dans l'expression de la constante d'acidité. En prenant les valeurs des concentrations à l'équilibre en $\mathrm{mol\,L^{-1}}$, on obtient
 
 $$
 \boxed{K_{\mathrm a}=\frac{[\mathrm{HCO_3^-}]\,[\mathrm{H_3O^+}]}{[\mathrm{CO_2(aq)}]}}
@@ -264,7 +266,7 @@ $$
 
 #### Solution
 
-Puisque 9 et 4 sont positifs, on applique la formule du logarithme d'un produit.
+Puisque 9 et 4 sont strictement positifs, on applique la formule du logarithme d'un produit.
 
 $$
 \ln(9)+\ln(4)=\ln(9\times 4)
@@ -282,7 +284,7 @@ On a ainsi **$\ln(9)+\ln(4)=2\ln(6)$**.
 
 #### Solution
 
-Comme les deux membres de l'équation sont positifs, on peut appliquer le logarithme.
+Comme les deux membres de l'équation sont strictement positifs, on peut appliquer le logarithme.
 
 $$
 2x=\ln(3)
