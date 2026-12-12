@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 16 juin 2026 dure 3 h 30, sans calculatrice. Les trois exercices sont indépendants et obligatoires. Pour chacun, la numérotation repart à Q1.
@@ -472,7 +474,7 @@ Seuls `pour` et `contre` sont possibles pour un argument rattaché. Le calcul co
 
 ## Exercice 3 — Partie B · Base de données des utilisateurs et de leurs contributions
 
-**Rappel de cours.** Une clé primaire identifie une ligne de façon unique. Une clé étrangère désigne une ligne d’une table référencée. Les valeurs de ces clés servent à relier les tables dans une clause `JOIN ... ON`, et les conditions de `WHERE` sélectionnent les lignes à retenir ou à modifier.
+**Rappel de cours.** Une clé primaire identifie une ligne de façon unique. Dans ce schéma, toute valeur de clé étrangère différente de `NULL` doit correspondre à une clé primaire de la table référencée. Les valeurs de ces clés servent à relier les tables dans une clause `JOIN ... ON`, et les conditions de `WHERE` sélectionnent les lignes à retenir ou à modifier.
 
 ### Q8
 
@@ -526,7 +528,7 @@ WHERE affirmation.sorte = 'sujet'
   AND utilisateur.nom = 'Durand';
 ```
 
-`auteur` référence le `pseudo`. La jointure associe chaque affirmation au compte de son auteur. Le filtre garde les sujets de tous les comptes dont le prénom est Pierre et le nom Durand. La requête renvoie deux colonnes pour chaque sujet retenu.
+`auteur` référence le `pseudo`. La jointure écarte les affirmations dont l’auteur vaut `NULL` et associe les autres au compte de leur auteur. Le filtre garde les sujets de tous les comptes dont le prénom est Pierre et le nom Durand. La requête renvoie deux colonnes pour chaque sujet retenu.
 
 ### Q12
 
