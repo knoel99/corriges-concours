@@ -4,6 +4,8 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures et vaut 100 points. Les six exercices ont pour thème le cinéma et mobilisent la géométrie, les probabilités, les statistiques et la lecture d’un programme Scratch. La calculatrice est autorisée. Les annexes des pages 7 et 8 sont à rendre avec la copie.
@@ -195,7 +197,7 @@ Les longueurs $DB$ et $DC$ sont égales. **Le triangle $BDC$ est isocèle en $D$
 
 #### Solution
 
-Dans le triangle $BDH$ rectangle en $H$, le côté adjacent à l’angle $\widehat{BDH}$ est $[DH]$ et l’hypoténuse est $[DB]$. On utilise le cosinus.
+Le triangle $BDH$ est rectangle en $H$. Le côté adjacent à l’angle $\widehat{BDH}$ est $[DH]$ et l’hypoténuse est $[DB]$. On utilise le cosinus.
 
 $$
 \cos(\widehat{BDH})=\frac{DH}{DB}.

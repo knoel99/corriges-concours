@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve de Physique du concours CCINP, filière MP, session 2023 (épreuve spécifique MP, durée 4 h, **calculatrices autorisées**). Le sujet, librement inspiré de l'univers du manga *One Piece*, comporte **trois parties totalement indépendantes et 56 questions** :
@@ -16,7 +18,7 @@
 
 **Difficulté et gestion du temps** : 4 h pour 56 questions, soit environ 4 minutes par question en moyenne — les trois parties étant indépendantes, on peut les aborder dans n'importe quel ordre. Les questions de cours pures (Q7, Q10, Q13, Q29, Q32, Q40, Q45, Q54) rapportent vite ; les calculs numériques (Q17, Q22, Q26, Q44, Q48, Q49, Q53, Q56) aussi. **Questions abordables à ne pas laisser passer** : Q1–Q3 (dérivées simples), Q5–Q6 (PFD direct), Q11–Q12 (lecture de la courbe de dispersion), Q24–Q26 (Gauss + condensateur, formules connues), Q33–Q34 (Boltzmann linéarisé), Q42 (bilan de charge), Q46–Q47 (deux principes), Q51–Q53 (flux thermique).
 
-**Limite de la source** : extraction texte sans lecture des figures ; pour les questions appuyées sur une figure illisible (Q3, Q4, Q9, Q15, Q35, Q43, Q45), la méthode et la réponse déductible du texte sont données, la limite est signalée, aucune valeur graphique n'est inventée.
+**Figures et énoncé** : les graphes demandés (Q3, Q4, Q9, Q35, Q43) et le schéma de Q45 sont décrits en texte. Deux coquilles de l'énoncé sont signalées là où elles apparaissent (signe en Q19, facteur $\lambda_D^2$ en Q39).
 
 ## Partie I — Gomu no jet pistol : chaîne d'oscillateurs et onde mécanique
 
@@ -145,7 +147,7 @@ Oui, l'onde est **harmonique** : chaque masse oscille sinusoïdalement à la pul
 > Écrire $u_p(t) = u_n(t)$ avec la forme complexe ; il faut $e^{-iq(p-n)a} = 1$. Quelle est la plus petite valeur positive de $(p-n)a$ ?
 
 #### Solution
-$e^{-iq(p-n)a} = 1 \iff q(p-n)a = 2\pi m$, $m \in \mathbb{Z}$. La plus petite distance entre deux masses au repos de même déplacement ($m=1$) est :
+$e^{-iq(p-n)a} = 1 \iff q(p-n)a = 2\pi j$, $j \in \mathbb{Z}$. La plus petite distance $(p-n)a$ entre deux masses au repos de même déplacement ($j=1$) est :
 
 $$
 \boxed{\lambda = \frac{2\pi}{q}}
@@ -158,7 +160,7 @@ $q$ est le **nombre d'onde** ($q = 2\pi/\lambda$).
 > Injecter la forme complexe de l'onde dans l'équation du mouvement de Q6 ; utiliser $e^{iqa} + e^{-iqa} = 2\cos(qa)$.
 
 > [!INDICATION]
-> Pour le graphe : quel est le signe de $\omega$ sur $[0, \pi/a]$ ? Quelle est la valeur en $\pi/a$ ? La courbe est-elle concave ?
+> Pour le graphe sur $[0, 2\pi/a]$ : quel est le signe de $\sin(qa/2)$ ? Où est le maximum et que vaut-il ? Quelle symétrie ?
 
 #### Solution
 $$-\omega^2 = \omega_0^2\left(e^{iqa} + e^{-iqa} - 2\right) = \omega_0^2(2\cos(qa) - 2)$$
@@ -167,7 +169,7 @@ $$
 \boxed{\omega^2 = 4\omega_0^2\sin^2\left(\frac{qa}{2}\right)}
 $$
 
-Sur $[0, \pi/a]$ : $\omega(q) = 2\omega_0\sin(qa/2)$, courbe croissante et concave de $(0,0)$ à $(\pi/a, 2\omega_0)$.
+Sur $[0, 2\pi/a]$ : $\omega(q) = 2\omega_0\sin(qa/2) \geq 0$, arche de sinusoïde partant de $(0,0)$ avec la pente $\omega_0a$, maximale ($2\omega_0$, tangente horizontale) en $q = \pi/a$, puis décroissant symétriquement jusqu'à $0$ en $q = 2\pi/a$.
 
 > [!METHODE]
 > Relation de dispersion d'une chaîne linéaire : toujours écrire $\omega^2 = \frac{4k}{m}\sin^2(qa/2)$ ; la pulsation maximale (coupure) vaut $2\omega_0$ en bord de zone de Brillouin.
@@ -212,19 +214,15 @@ $$
 \boxed{v_g = 0}
 $$
 
-Onde **stationnaire** en limite de bande : l'énergie ne se propage plus.
+Onde **stationnaire** ($u_n = (-1)^nU_0e^{i\omega t}$ : deux masses voisines vibrent en opposition de phase) : l'énergie ne se propage plus.
 
-Pour $q = \pi/(2a)$ ($\omega = \sqrt{2}\,\omega_0$) :
-
-$$
-\boxed{v_\varphi = \frac{2\sqrt{2}\,\omega_0a}{\pi} \approx 0{,}90\,\omega_0a}
-$$
+Pour $q \ll \pi/a$ : $\sin(qa/2) \simeq qa/2$, donc $\omega \simeq \omega_0a\,q$ et
 
 $$
-\boxed{v_g = \frac{\sqrt{2}}{2}\omega_0a \approx 0{,}71\,\omega_0a}
+\boxed{v_\varphi \simeq v_g \simeq \omega_0a}
 $$
 
-Onde **progressive** ($v_g > 0$, $v_g < v_\varphi$).
+Onde **progressive non dispersive** : vitesses égales et indépendantes de $q$ (limite $\lambda \gg a$, milieu continu de Q23).
 
 **I.3 — Solide cristallin**
 
@@ -258,7 +256,11 @@ $$V(x) = \Theta_0\left[\left(\frac{a}{x}\right)^{12} - 2\left(\frac{a}{x}\right)
 > Où s'annule $\frac{V}{\Theta_0}$ ? Où les deux courbes positives se coupent-elles ? Laquelle domine à gauche, laquelle à droite ?
 
 #### Solution
-En $x/a = 1$ : $\left(\frac{a}{x}\right)^{12} = 1$, $2\left(\frac{a}{x}\right)^6 = 2$, $\frac{V}{\Theta_0} = -1$. La courbe de $\frac{V}{\Theta_0}$ est la seule négative ; elle s'annule en $x/a = 2^{-1/6} \approx 0{,}89$, point où les deux courbes positives se coupent (valeur 4). À gauche de ce point, $\left(\frac{a}{x}\right)^{12}$ domine ; à droite, c'est $2\left(\frac{a}{x}\right)^6$ (décroissance en $x^{-6}$ la plus lente). (Les labels « Courbe 1/2/3 » de la figure du sujet ne sont pas lisibles dans le texte extrait : on identifie par ces critères, sans inventer de correspondance numérique.)
+En $x/a = 1$ : $\left(\frac{a}{x}\right)^{12} = 1$, $2\left(\frac{a}{x}\right)^6 = 2$, $\frac{V}{\Theta_0} = -1$. La courbe de $\frac{V}{\Theta_0}$ est la seule négative ; elle s'annule en $x/a = 2^{-1/6} \approx 0{,}89$, point où les deux courbes positives se coupent (valeur 4). À gauche de ce point, $\left(\frac{a}{x}\right)^{12}$ domine ; à droite, c'est $2\left(\frac{a}{x}\right)^6$ (décroissance en $x^{-6}$ la plus lente). À une ordonnée donnée entre 0 et 1, on rencontre donc de gauche à droite $\frac{V}{\Theta_0}$, puis $\left(\frac{a}{x}\right)^{12}$, puis $2\left(\frac{a}{x}\right)^6$ : c'est l'ordre des trois courbes fléchées sur la figure du sujet.
+
+$$
+\boxed{\text{Courbe 1} : \frac{V(x)}{\Theta_0} \qquad \text{Courbe 2} : \left(\frac{a}{x}\right)^{12} \qquad \text{Courbe 3} : 2\left(\frac{a}{x}\right)^6}
+$$
 
 ### Q16
 > [!INDICATION]
@@ -317,12 +319,16 @@ $$
 \boxed{E_p = \frac{k}{4}\left[(u_{n+1}-u_n)^2 + (u_n-u_{n-1})^2\right]}
 $$
 
+Remarque : l'énoncé écrit un signe « − » entre les deux carrés. C'est une coquille : pour l'onde étudiée, les deux termes ont la même moyenne et leur différence serait nulle. Il faut lire un « + », les déplacements étant pris en notation réelle ; la moyenne temporelle se calcule en Q20.
+
 ### Q20
 > [!INDICATION]
 > Exprimer $u_{n+1} - u_n$ avec la forme de l'onde (formule de transformation cos A − cos B), moyenner le carré, puis utiliser la relation de dispersion et $k = m\omega_0^2$.
 
 #### Solution
-$$u_{n+1}-u_n = -2U_0\sin\left(\frac{qa}{2}\right)\sin\left(\omega t - qna - \frac{qa}{2}\right)$$
+$$u_{n+1}-u_n = 2U_0\sin\left(\frac{qa}{2}\right)\sin\left(\omega t - qna - \frac{qa}{2}\right)$$
+
+donc $\langle(u_{n+1}-u_n)^2\rangle = 2U_0^2\sin^2\left(\frac{qa}{2}\right)$, de même pour $u_n-u_{n-1}$, et :
 
 $$\langle E_p\rangle = kU_0^2\sin^2\left(\frac{qa}{2}\right) = kU_0^2\frac{\omega^2}{4\omega_0^2}$$
 
@@ -394,11 +400,11 @@ $$
 \boxed{c = a\omega_0 \approx 3{,}4\times10^3\ \text{m}\cdot\text{s}^{-1}}
 $$
 
-**Compléments de cours — Partie I (oscillateurs, ondes, solide cristallin).** Le puits de Morse $V = V_0[1-e^{-a(x-x_0)}]^2$ n'est harmonique qu'au fond du puits : $k = V''(x_0) = 2V_0a^2$, et il sature à $V_0$ (énergie de dissociation). Le potentiel de Lennard-Jones $V = \Theta_0[(a/x)^{12} - 2(a/x)^6]$ a son minimum $-\Theta_0$ en $x=a$ avec $k = 72\Theta_0/a^2$. Pour la chaîne d'oscillateurs, l'onde $u_n = U_0e^{i(\omega t - qna)}$ n'existe que si $\omega \le 2\omega_0$ ; la courbe $\omega(q)$ sur $[0,\pi/a]$ (première zone de Brillouin) donne $v_\varphi$ (pente de la sécante depuis l'origine) et $v_g$ (pente de la tangente) ; en $q=\pi/a$, $v_g = 0$ (onde stationnaire). Énergie d'une onde harmonique dans la chaîne : $\langle E_c\rangle = \langle E_p\rangle = \frac{1}{4}m\omega^2U_0^2$ par atome. Au continu, $c = a\omega_0$ et $\lambda = c/f$. À l'équilibre thermique, l'équipartition donne $k_BT$ par atome et par dimension (Dulong-Petit : $U = 3Nk_BT$).
+**Compléments de cours — Partie I (oscillateurs, ondes, solide cristallin).** Le puits de Morse $V = V_0[1-e^{-a(x-x_0)}]^2$ n'est harmonique qu'au fond du puits : $k = V''(x_0) = 2V_0a^2$, et il sature à $V_0$ (énergie de dissociation). Le potentiel de Lennard-Jones $V = \Theta_0[(a/x)^{12} - 2(a/x)^6]$ a son minimum $-\Theta_0$ en $x=a$ avec $k = 72\Theta_0/a^2$. Pour la chaîne d'oscillateurs, l'onde $u_n = U_0e^{i(\omega t - qna)}$ n'existe que si $\omega \le 2\omega_0$ ; la courbe $\omega(q)$ (arche de sinusoïde sur $[0, 2\pi/a]$) donne $v_\varphi$ (pente de la sécante depuis l'origine) et $v_g$ (pente de la tangente) ; pour $q \ll \pi/a$, $v_\varphi \simeq v_g \simeq a\omega_0$ ; en $q=\pi/a$, $v_g = 0$ (onde stationnaire). Énergie d'une onde harmonique dans la chaîne : $\langle E_c\rangle = \langle E_p\rangle = \frac{1}{4}m\omega^2U_0^2$ par atome. Au continu, $c = a\omega_0$ et $\lambda = c/f$. À l'équilibre thermique, l'équipartition donne $k_BT$ par atome et par dimension (Dulong-Petit : $U = 3Nk_BT$).
 
 ## Partie II — Kami no Sabaki : électrodynamique classique
 
-Cette partie traite d'abord un condensateur plan « géant » (champ électrique uniforme, puis régime variable et champ magnétique induit par Maxwell-Ampère), puis la physique d'un plasma (écrantage de Debye par statistique de Boltzmann), enfin la décharge d'un condensateur rempli d'un gaz devenu conducteur ohmique. **Rappels de cours** : théorème de Gauss pour un plan chargé infini ($E = \sigma/\varepsilon_0$) ; condensateur plan ($U = \sigma d/\varepsilon_0$) ; équations de Maxwell ; théorème d'Ampère-Maxwell $\oint\vec{B}\cdot\mathrm{d}\vec{\ell} = \mu_0 i_{\text{enlacé}} + \frac{1}{c^2}\frac{\mathrm{d}\Phi_E}{\mathrm{d}t}$ ; répartition de Boltzmann $n = n_0e^{-E_p/k_BT}$ ; équation de Poisson $\Delta U = -\rho/\varepsilon_0$ ; loi d'Ohm locale $\vec{j} = \gamma\vec{E}$.
+Cette partie traite d'abord un condensateur plan « géant » (champ électrique uniforme, puis régime variable et champ magnétique induit par Maxwell-Ampère), puis la physique d'un plasma (écrantage de Debye par statistique de Boltzmann), enfin la décharge d'un condensateur rempli d'un gaz devenu conducteur ohmique. **Rappels de cours** : champ d'un plan infini uniformément chargé ($E = \sigma/(2\varepsilon_0)$ de chaque côté, théorème de Gauss) ; condensateur plan ($E = \sigma/\varepsilon_0$ entre les armatures, $U = \sigma d/\varepsilon_0$) ; équations de Maxwell ; théorème d'Ampère-Maxwell $\oint\vec{B}\cdot\mathrm{d}\vec{\ell} = \mu_0 i_{\text{enlacé}} + \frac{1}{c^2}\frac{\mathrm{d}\Phi_E}{\mathrm{d}t}$ ; répartition de Boltzmann $n = n_0e^{-E_p/k_BT}$ ; équation de Poisson $\Delta U = -\rho/\varepsilon_0$ ; loi d'Ohm locale $\vec{j} = \gamma\vec{E}$.
 
 **II.1 — Champs électromagnétiques dans un condensateur**
 
@@ -410,7 +416,7 @@ Cette partie traite d'abord un condensateur plan « géant » (champ électrique
 > Appliquer le théorème de Gauss à un cylindre qui traverse la couche chargée : quel champ entre les armatures ?
 
 #### Solution
-Invariances et symétries imposent $\vec{E} = E(z)\vec{u}_z$. Gauss donne, entre les armatures :
+La distribution est invariante par translation parallèlement aux armatures, et tout plan contenant $M$ et parallèle à $(Oz)$ est plan de symétrie des charges : $\vec{E} = E(z)\vec{u}_z$. Chaque plan crée de part et d'autre un champ de norme $\sigma_0/(2\varepsilon_0)$ (Gauss) ; par superposition, le champ est nul à l'extérieur et, entre les armatures :
 
 $$
 \boxed{\vec{E} = -\frac{\sigma_0}{\varepsilon_0}\vec{u}_z \;(0<z<d)}
@@ -469,11 +475,11 @@ $$
 
 #### Solution
 $$
-\vec{\operatorname{div}}\vec{E} = \frac{\rho}{\varepsilon_0}
+\operatorname{div}\vec{E} = \frac{\rho}{\varepsilon_0}
 $$
 
 $$
-\vec{\operatorname{div}}\vec{B} = 0
+\operatorname{div}\vec{B} = 0
 $$
 
 $$
@@ -496,7 +502,7 @@ $$
 $$
 
 > [!METHODE]
-> Argument de symétrie standard : pour un champ axial (vecteur axial comme $\vec{B}$) invariant par rotation autour d'un axe, seules les composantes orthoradiales peuvent subsister après réflexion par les plans contenant l'axe.
+> Argument de symétrie standard : $\vec{B}$ est un pseudo-vecteur, perpendiculaire à tout plan de symétrie des sources. Ici le plan contenant $M$ et l'axe $(Oz)$ est plan de symétrie, donc $\vec{B}(M)$ est orthoradial ; l'invariance par rotation supprime la dépendance en $\theta$.
 
 ### Q31
 > [!INDICATION]
@@ -519,8 +525,10 @@ avec $\Phi_E = E_z\pi r^2$ (disque de rayon $r$). On en tire $B = \frac{\mu_0\va
 
 #### Solution
 $$
-\boxed{E_p = q\,U(r)}
+\boxed{E_p = e\,U(r)}
 $$
+
+(charge $e$ de l'énoncé, celle d'un ion $X^+$ ; en général $E_p = qU$.)
 
 Pour un électron ($q = -e$) : $E_p = -e\,U(r)$.
 
@@ -586,6 +594,8 @@ $$
 > Solution générale de $Z'' = Z/\lambda_D^2$ bornée en $+\infty$. Quelle condition aux limites en $r \to 0$ (potentiel coulombien de l'ion central) fixe la constante ?
 
 #### Solution
+$Z = A\,e^{-r/\lambda_D} + B\,e^{r/\lambda_D}$ ; $U \to 0$ à l'infini impose $B = 0$, et $U \sim \dfrac{e}{4\pi\varepsilon_0r}$ près de l'ion ($r \to 0$) impose $A = \dfrac{e}{4\pi\varepsilon_0}$ :
+
 $$
 \boxed{U(r) = \frac{e}{4\pi\varepsilon_0 r}e^{-r/\lambda_D}}
 $$
@@ -600,13 +610,17 @@ $\lambda_D$ = **longueur de Debye**, distance d'écrantage de la charge par le p
 > Pour $r \neq 0$, utiliser $\rho = -\varepsilon_0\Delta U = -\frac{\varepsilon_0}{\lambda_D^2}U$, puis intégrer $Q(r) = 4\pi\int_0^r \rho r'^2\mathrm{d}r'$ avec l'intégrale donnée. Quelles limites en $r=0$ et $r\to\infty$ ?
 
 #### Solution
+$$\rho(r) = -\frac{\varepsilon_0}{\lambda_D^2}U(r) = -\frac{e}{4\pi\lambda_D^2\,r}e^{-r/\lambda_D}$$
+
+Charge du nuage (hors ion central) dans la sphère de rayon $r$, avec $\int_0^r x\,e^{-x/\lambda_D}\mathrm{d}x = \lambda_D^2\left[1 - e^{-r/\lambda_D}\left(1+\frac{r}{\lambda_D}\right)\right]$ (l'énoncé omet le facteur $\lambda_D^2$, nécessaire à l'homogénéité) :
+
 $$Q(r) = -\frac{e}{\lambda_D^2}\int_0^r r'e^{-r'/\lambda_D}\mathrm{d}r'$$
 
 $$
 \boxed{Q(r) = -e\left[1 - e^{-r/\lambda_D}\left(1+\frac{r}{\lambda_D}\right)\right]}
 $$
 
-$Q(0) = 0$ et $Q(+\infty) = -e$ : écrantage parfait (le nuage écrant vaut exactement $-e$).
+$Q(0) = 0$ et $Q(+\infty) = -e$. En comptant l'ion central, la charge totale intérieure à la sphère vaut $Q_{\text{tot}}(r) = e + Q(r) = e\left(1+\frac{r}{\lambda_D}\right)e^{-r/\lambda_D}$ (confirmée par le théorème de Gauss) : elle vaut $e$ près de l'ion et tend vers $0$ pour $r \gg \lambda_D$, le nuage compense exactement la charge centrale (écrantage).
 
 **II.3 — Décharge du condensateur de plasma**
 
@@ -649,13 +663,14 @@ $$
 
 #### Solution
 $$
-\boxed{\sigma_{\text{air}}(t) = \sigma_0e^{-t/\tau}}$$
+\boxed{\sigma_{\text{air}}(t) = \sigma_0e^{-t/\tau}}
+$$
 
-graphe : exponentielle de $\sigma_0$ vers 0, tangente à l'origine coupant l'axe en $t = \tau$.
+Graphe : exponentielle de $\sigma_0$ vers 0, tangente à l'origine coupant l'axe en $t = \tau$.
 
 ### Q44
 > [!INDICATION]
-> $\tau = \varepsilon_0/\gamma$ et $j(0) = \gamma\sigma_0/\varepsilon_0 = \sigma_0/\tau$ ; application numérique.
+> $\tau = \varepsilon_0/\gamma$ et $j(0) = \gamma\sigma_0/\varepsilon_0 = \sigma_0/\tau$ ; application numérique avec $\gamma = 1{,}0\times10^{20}\ \text{S}\cdot\text{m}^{-1}$ et $\sigma_0 = 1{,}0\times10^{8}\ \text{C}\cdot\text{m}^{-2}$ (valeurs de l'énoncé, sans réalité physique).
 
 #### Solution
 $$
@@ -663,14 +678,14 @@ $$
 $$
 
 $$
-\boxed{j(0) \approx 1{,}1\times10^{23}\ \text{A}\cdot\text{m}^{-2}}
+\boxed{j(0) \approx 1{,}1\times10^{39}\ \text{A}\cdot\text{m}^{-2}}
 $$
 
-**Compléments de cours — Partie II (électromagnétisme et plasma).** Condensateur plan (effets de bord négligés) : $\vec{E} = \frac{\sigma}{\varepsilon_0}$ entre les armatures, $U = \frac{\sigma d}{\varepsilon_0}$, $\vec{E} = -\frac{U}{d}\vec{u}_z$. En régime variable lent (approximation quasi statique), Ampère-Maxwell sur un cercle de rayon $r$ donne $B\,2\pi r = \frac{1}{c^2}\frac{\mathrm{d}}{\mathrm{d}t}(E\pi r^2)$, d'où $B = \frac{r}{2c^2}\frac{\mathrm{d}E}{\mathrm{d}t}$ : c'est le champ magnétique de l'onde électromagnétique plane associée. Dans un plasma à l'équilibre, Boltzmann linéarisé ($e|U| \ll k_BT$) + Poisson donnent le potentiel écranté de Yukawa $U = \frac{e}{4\pi\varepsilon_0r}e^{-r/\lambda_D}$ avec $\lambda_D = \sqrt{\varepsilon_0k_BT/(2n_ee^2)}$ ; la charge du nuage écrant vaut $-e$ au total. Décharge d'un condensateur à travers un conducteur ohmique de conductivité $\gamma$ : $\tau = \varepsilon_0/\gamma$ (temps de relaxation des charges, très bref pour un bon conducteur).
+**Compléments de cours — Partie II (électromagnétisme et plasma).** Condensateur plan (effets de bord négligés) : champ de norme $E = \frac{\sigma}{\varepsilon_0}$ entre les armatures, $U = \frac{\sigma d}{\varepsilon_0}$, $\vec{E} = -\frac{U}{d}\vec{u}_z$. En régime variable lent (approximation quasi statique), Ampère-Maxwell sur un cercle de rayon $r$ donne $B\,2\pi r = \frac{1}{c^2}\frac{\mathrm{d}}{\mathrm{d}t}(E\pi r^2)$, d'où $B = \frac{r}{2c^2}\frac{\mathrm{d}E}{\mathrm{d}t}$ : c'est le champ magnétique créé par le courant de déplacement $\varepsilon_0\,\partial\vec{E}/\partial t$. Dans un plasma à l'équilibre, Boltzmann linéarisé ($e|U| \ll k_BT$) + Poisson donnent le potentiel écranté de Yukawa $U = \frac{e}{4\pi\varepsilon_0r}e^{-r/\lambda_D}$ avec $\lambda_D = \sqrt{\varepsilon_0k_BT/(2n_ee^2)}$ ; la charge du nuage écrant vaut $-e$ au total. Décharge d'un condensateur à travers un conducteur ohmique de conductivité $\gamma$ : $\tau = \varepsilon_0/\gamma$ (temps de relaxation des charges, très bref pour un bon conducteur).
 
 ## Partie III — Hie Hie no Mi : thermodynamique
 
-Cette partie applique les deux principes à une machine frigorifique réversible dont la source froide (une masse d'eau de mer) refroidit de $\theta_c$ à $T_f$ puis gèle, puis modélise la croissance quasi stationnaire d'un pont de glace. **Rappels de cours** : premier principe d'un cycle élémentaire de machine thermique : $\delta W + \delta Q_f + \delta Q_c = 0$ (convention récepteur) ; second principe d'une machine réversible : $\frac{\delta Q_f}{T_f} + \frac{\delta Q_c}{T_c} = 0$ ; efficacité frigorifique $e = Q_f/W$ ; premier principe local en conduction : $\vec{\operatorname{div}}\vec{j}_Q = \sigma$ en stationnaire, loi de Fourier $\vec{j}_Q = -\lambda\vec{\mathrm{grad}}T$, loi de Newton $\delta Q = -h(T-T_{\text{ext}})\mathrm{d}S\,\mathrm{d}t$ ; changements d'état à $T_f$, 1 bar, enthalpie de fusion $L_{\text{fus}}$. Données du document : $M = 18{,}0\ \text{g/mol}$, $T_f = 273{,}15$ K, $L_{\text{fus}} = 333{,}3\ \text{kJ/kg}$, $\rho_{\text{glace}} = 990\ \text{kg/m}^3$, $\rho_{\text{eau}} = 1000\ \text{kg/m}^3$, $c_{\text{glace}} = 2{,}05\ \text{kJ/kg/K}$, $c_{\text{eau}} = 4{,}18\ \text{kJ/kg/K}$.
+Cette partie applique les deux principes à une machine frigorifique réversible dont la source froide (une masse d'eau de mer) refroidit de $\theta_c$ à $T_f$ puis gèle, puis modélise la croissance quasi stationnaire d'un pont de glace. **Rappels de cours** : premier principe d'un cycle élémentaire de machine thermique : $\delta W + \delta Q_f + \delta Q_c = 0$ (convention récepteur) ; second principe d'une machine réversible : $\frac{\delta Q_f}{T_f} + \frac{\delta Q_c}{T_c} = 0$ ; efficacité frigorifique $e = Q_f/W$ ; premier principe local en conduction : $\operatorname{div}\vec{j}_Q = \sigma$ en stationnaire, loi de Fourier $\vec{j}_Q = -\lambda\vec{\mathrm{grad}}T$, loi de Newton $\delta Q = -h(T-T_{\text{ext}})\mathrm{d}S\,\mathrm{d}t$ ; changements d'état à $T_f$, 1 bar, enthalpie de fusion $L_{\text{fus}}$. Données du document : $M = 18{,}0\ \text{g/mol}$, $T_f = 273{,}15$ K, $L_{\text{fus}} = 333{,}3\ \text{kJ/kg}$, $\rho_{\text{glace}} = 990\ \text{kg/m}^3$, $\rho_{\text{eau}} = 1000\ \text{kg/m}^3$, $c_{\text{glace}} = 2{,}05\ \text{kJ/kg/K}$, $c_{\text{eau}} = 4{,}18\ \text{kJ/kg/K}$.
 
 **III.1 — Machine frigorifique avec une source de température variable**
 
@@ -680,13 +695,13 @@ Cette partie applique les deux principes à une machine frigorifique réversible
 
 #### Solution
 ```text
-   source froide (mer, T')            source chaude (atmosphère, θc = 293 K)
-         │                                    │
-         │ δQf > 0  (reçu par S)             │ δQc < 0  (cédé par S)
-         ▼                                    ▼
-         └────────────►  (S)  ◄───────────────┘
-                        ▲
-                        │ δW > 0  (travail reçu par S)
+  source froide                                      source chaude
+  (mer, T')  ──── |δQf| ────►  (S)  ──── |δQc| ────►  (atmosphère, θc)
+                                ▲
+                                │ |δW|
+                        extérieur (travail fourni à S)
+
+  Convention récepteur : δQf > 0, δW > 0, δQc < 0.
 ```
 
 ### Q46
@@ -719,10 +734,10 @@ $$
 > $P_{\min} = W/\Delta t$ avec $\Delta t = 600$ s ; évaluer le crochet $[\theta_c\ln(\theta_c/T_f) - (\theta_c-T_f)]$ en kelvins.
 
 #### Solution
-$$\theta_c\ln\frac{\theta_c}{T_f} - (\theta_c-T_f) \approx 0{,}68\ \text{K}$$
+$$\theta_c\ln\frac{\theta_c}{T_f} - (\theta_c-T_f) = 293\ln\left(\frac{293}{273{,}15}\right) - 19{,}85 \approx 0{,}70\ \text{K}$$
 
 $$
-\boxed{P_{\min} \approx 4{,}7\times10^3\ \text{W} \approx 4{,}7\ \text{kW}}
+\boxed{P_{\min} = \frac{mc_{\text{eau}}\times0{,}704}{600} \approx 4{,}9\times10^3\ \text{W} \approx 4{,}9\ \text{kW}}
 $$
 
 ### Q49
@@ -735,12 +750,12 @@ $$
 $$
 
 $$
-\boxed{\Delta t' \approx 5{,}1\times10^3\ \text{s} \approx 85\ \text{min}}
+\boxed{\Delta t' \approx 4{,}9\times10^3\ \text{s} \approx 82\ \text{min}}
 $$
 
 ### Q50
 > [!INDICATION]
-> Efficacité frigorifique totale : chaleur totale extraite de la mer (refroidissement + fusion) sur travail total reçu $P(\Delta t + \Delta t')$.
+> Efficacité frigorifique totale (notée $\eta$ dans l'énoncé, $e$ ici) : chaleur totale extraite de la mer (refroidissement + fusion) sur travail total reçu $P(\Delta t + \Delta t')$.
 
 #### Solution
 $$
@@ -758,11 +773,13 @@ $$
 > Premier principe sur la tranche $[x, x+\mathrm{d}x]$ en régime stationnaire : écrire le bilan des puissances thermiques (conduction entrante/sortante + source volumique $\sigma$). Forme locale en 1D.
 
 #### Solution
-$$\vec{\operatorname{div}}\vec{j}_Q = \sigma$$
+$$\operatorname{div}\vec{j}_Q = \sigma$$
 
 $$
 \boxed{\frac{\mathrm{d}j_Q}{\mathrm{d}x} = \sigma}
 $$
+
+(bilan sur la tranche en régime stationnaire : $j_Q(x)\,S - j_Q(x+\mathrm{d}x)\,S + \sigma\,S\,\mathrm{d}x = 0$.)
 
 ### Q52
 > [!INDICATION]
@@ -833,7 +850,7 @@ $$
 
 ### Q56
 > [!INDICATION]
-> L'augmentation relative de puissance vaut $Q_a/P' = v_a/v_0$ ; calculer $v_a$ numériquement ($h = 42$ USI, $\theta_c - T_f = 19{,}85$ K) puis diviser par $v_0 = 83\ \text{m/s}$.
+> L'augmentation relative de puissance vaut $P_a/P' = v_a/v_0$, où $P_a = h(\theta_c-T_f)\sqrt{S}D$ est la puissance reçue de l'atmosphère ; calculer $v_a$ numériquement ($h = 42$ USI, $\theta_c - T_f = 19{,}85$ K) puis diviser par $v_0 = 83\ \text{m/s}$.
 
 #### Solution
 $$v_a = \frac{42\times19{,}85\times5{,}0\times10^4}{990\times\sqrt{10^{-3}}\times333{,}3\times10^3} \approx 4{,}0\ \text{m}\cdot\text{s}^{-1}$$
@@ -842,7 +859,7 @@ $$
 \boxed{\frac{\Delta P}{P'} = \frac{v_a}{v_0} \approx 4{,}8\times10^{-2} \approx 5\ \%}
 $$
 
-**Compléments de cours — Partie III (thermodynamique).** Machine thermique réversible en convention récepteur : $\delta W + \delta Q_f + \delta Q_c = 0$ et $\frac{\delta Q_f}{T_f} + \frac{\delta Q_c}{T_c} = 0$, d'où $\delta W = \delta Q_f\frac{T_c - T_f}{T_f}$ et l'efficacité de Carnot frigorifique $e = \frac{T_f}{T_c-T_f}$. Si la source froide varie, intégrer : refroidissement de $\theta_c$ à $T_f$ d'une masse $m$ d'eau à $P$ constant, $\Delta t = \frac{mc}{P}[\theta_c\ln(\theta_c/T_f) - (\theta_c-T_f)]$ ; congélation à $T_f$ : $W' = mL\frac{\theta_c-T_f}{T_f}$. Croissance quasi stationnaire d'une couche de glace : bilan du front $\rho S L v = P_{\text{extraite}}$ ; avec pertes convectives en surface (loi de Newton, $h$ en $\text{W m}^{-2}\text{K}^{-1}$), $v' = v_0 - v_a$ avec $v_a = \frac{h(\theta_c-T_f)D}{\rho\sqrt{S}L}$ dans l'approximation $T \approx T_f$. Premier principe local en conduction stationnaire : $\vec{\operatorname{div}}\vec{j}_Q = \sigma$ (source volumique), et loi de Fourier $\vec{j}_Q = -\lambda\vec{\mathrm{grad}}T$.
+**Compléments de cours — Partie III (thermodynamique).** Machine thermique réversible en convention récepteur : $\delta W + \delta Q_f + \delta Q_c = 0$ et $\frac{\delta Q_f}{T_f} + \frac{\delta Q_c}{T_c} = 0$, d'où $\delta W = \delta Q_f\frac{T_c - T_f}{T_f}$ et l'efficacité de Carnot frigorifique $e = \frac{T_f}{T_c-T_f}$. Si la source froide varie, intégrer : refroidissement de $\theta_c$ à $T_f$ d'une masse $m$ d'eau à $P$ constant, $\Delta t = \frac{mc}{P}[\theta_c\ln(\theta_c/T_f) - (\theta_c-T_f)]$ ; congélation à $T_f$ : $W' = mL\frac{\theta_c-T_f}{T_f}$. Croissance quasi stationnaire d'une couche de glace : bilan du front $\rho S L v = P_{\text{extraite}}$ ; avec pertes convectives en surface (loi de Newton, $h$ en $\text{W m}^{-2}\text{K}^{-1}$), $v' = v_0 - v_a$ avec $v_a = \frac{h(\theta_c-T_f)D}{\rho\sqrt{S}L}$ dans l'approximation $T \approx T_f$. Premier principe local en conduction stationnaire : $\operatorname{div}\vec{j}_Q = \sigma$ (source volumique), et loi de Fourier $\vec{j}_Q = -\lambda\vec{\mathrm{grad}}T$.
 
 ## Bilan
 
@@ -853,12 +870,12 @@ $$
 - Énergie d'une onde dans la chaîne : $\langle E_c\rangle = \langle E_p\rangle = \frac{1}{4}m\omega^2U_0^2$ par atome (ressorts partagés moitié-moitié) ; équipartition → $U = 3Nk_BT$ (Q18–Q21). Passage au continu : $c = a\omega_0$, $\lambda = c/f$ (Q22–Q23).
 - Électrostatique du condensateur plan : Gauss → $\vec{E} = -\frac{\sigma_0}{\varepsilon_0}\vec{u}_z$, $U_0 = \frac{\sigma_0d}{\varepsilon_0}$ ; comparaison au champ disruptif (Q24–Q27). Régime variable lent : Ampère-Maxwell → $\vec{B} = B(r,z,t)\vec{e}_\theta$, $\oint\vec{B}\cdot\mathrm{d}\vec{\ell} = \frac{1}{c^2}\frac{\mathrm{d}\Phi_E}{\mathrm{d}t}$ (Q28–Q31).
 - Plasma : Boltzmann linéarisé ($e|U| \ll k_BT$) + Poisson → $Z = rU$ vérifie $Z'' = Z/\lambda_D^2$ → potentiel de Debye-Yukawa, $\lambda_D = \sqrt{\varepsilon_0k_BT/(2n_ee^2)}$, $Q(\infty) = -e$ (Q32–Q39). Décharge ohmique : $\tau = \varepsilon_0/\gamma$, $\sigma(t) = \sigma_0e^{-t/\tau}$ (Q40–Q44).
-- Thermodynamique : machine réversible, source froide variable → intégrer le second principe ; $P_{\min} \approx 4{,}7$ kW, $e \approx 15$ (Q45–Q50). Croissance de glace : flux conservatif sans pertes, $v_0 = P'/(\rho S L) \approx 83$ m/s ; avec loi de Newton, $v' = v_0 - v_a$, surpuissance $\approx 5\%$ (Q51–Q56).
+- Thermodynamique : machine réversible, source froide variable → intégrer le second principe ; $P_{\min} \approx 4{,}9$ kW, $e \approx 15$ (Q45–Q50). Croissance de glace : flux conservatif sans pertes, $v_0 = P'/(\rho S L) \approx 83$ m/s ; avec loi de Newton, $v' = v_0 - v_a$, surpuissance $\approx 5\%$ (Q51–Q56).
 
 **Pré-requis à revoir** : développements limités et puits de potentiel ; équations différentielles linéaires et ondes progressives harmoniques, dispersion et vitesses ; théorème de Gauss et condensateur plan ; équations de Maxwell et Ampère-Maxwell ; statistique de Boltzmann et Poisson (changement $Z = rU$) ; loi d'Ohm locale et temps de relaxation ; premier/second principes des machines thermiques, entropie ; conduction thermique (Fourier, Newton) et changements d'état.
 
-**Questions classiques transposables à d'autres sujets** : Q2/Q16 (raideur d'un puits par Taylor), Q9–Q12 (dispersion d'une chaîne, lecture graphique), Q20 (équipartition sur une onde), Q24–Q25 (Gauss + condensateur), Q31 (Ampère-Maxwell et onde électromagnétique), Q37–Q38 (écrantage de Debye), Q42 (équation de relaxation), Q47 (machine frigorifique à source variable), Q53/Q55 (bilan de front avec/sans pertes de surface).
+**Questions classiques transposables à d'autres sujets** : Q2/Q16 (raideur d'un puits par Taylor), Q9–Q12 (dispersion d'une chaîne, lecture graphique), Q20 (équipartition sur une onde), Q24–Q25 (Gauss + condensateur), Q31 (forme intégrale de Maxwell-Ampère), Q37–Q38 (écrantage de Debye), Q42 (équation de relaxation), Q47 (machine frigorifique à source variable), Q53/Q55 (bilan de front avec/sans pertes de surface).
 
-**Grandeurs numériques de référence du sujet** (à vérifier dans vos calculs) : $k_{\text{Morse}} = 2V_0a^2$, $k_{\text{LJ}} \approx 28{,}8\ \text{N/m}$, $\omega_0 \approx 1{,}7\times10^{13}\ \text{rad/s}$ ; coupure $2\omega_0$, $v_\varphi(\pi/a) = 2\omega_0a/\pi$, $v_g(\pi/a) = 0$, $v_g(\pi/2a) = \frac{\sqrt2}{2}\omega_0a$ ; $c \approx 3{,}4\ \text{km/s}$, $\lambda(500\ \text{kHz}) \approx 6{,}8\ \text{mm}$ ; $E \approx 2{,}0\times10^4\ \text{V/m}$, $\sigma_0 \approx 1{,}8\times10^{-7}\ \text{C/m}^2$ (claquage exclu, marge $\approx 180$) ; $\lambda_D = \sqrt{\varepsilon_0k_BT/(2n_ee^2)}$, $Q(\infty) = -e$ ; $\tau = \varepsilon_0/\gamma \approx 8{,}9\times10^{-32}\ \text{s}$, $j(0) \approx 1{,}1\times10^{23}\ \text{A/m}^2$ ; $P_{\min} \approx 4{,}7\ \text{kW}$, $\Delta t' \approx 85\ \text{min}$, $e \approx 15$ ; $v_0 \approx 83\ \text{m/s}$, $P' \approx 27\ \text{MW}$, $v_a \approx 4{,}0\ \text{m/s}$, surpuissance $\approx 5\ \%$.
+**Grandeurs numériques de référence du sujet** (à vérifier dans vos calculs) : $k_{\text{Morse}} = 2V_0a^2$, $k_{\text{LJ}} \approx 28{,}8\ \text{N/m}$, $\omega_0 \approx 1{,}7\times10^{13}\ \text{rad/s}$ ; coupure $2\omega_0$, $v_\varphi(\pi/a) = 2\omega_0a/\pi$, $v_g(\pi/a) = 0$, $v_\varphi \simeq v_g \simeq \omega_0a$ pour $q \ll \pi/a$ ; $c \approx 3{,}4\ \text{km/s}$, $\lambda(500\ \text{kHz}) \approx 6{,}8\ \text{mm}$ ; $E \approx 2{,}0\times10^4\ \text{V/m}$, $\sigma_0 \approx 1{,}8\times10^{-7}\ \text{C/m}^2$ (claquage exclu, marge $\approx 180$) ; $\lambda_D = \sqrt{\varepsilon_0k_BT/(2n_ee^2)}$, $Q(\infty) = -e$ ; $\tau = \varepsilon_0/\gamma \approx 8{,}9\times10^{-32}\ \text{s}$, $j(0) \approx 1{,}1\times10^{39}\ \text{A/m}^2$ ; $P_{\min} \approx 4{,}9\ \text{kW}$, $\Delta t' \approx 82\ \text{min}$, $e \approx 15$ ; $v_0 \approx 83\ \text{m/s}$, $P' \approx 27\ \text{MW}$, $v_a \approx 4{,}0\ \text{m/s}$, surpuissance $\approx 5\ \%$.
 
-**Limites** : les questions appuyées sur des figures non lisibles dans l'extraction (Q3, Q4, Q9, Q15, Q35, Q43, Q45) ont été traitées par la méthode et la réponse déductible du texte ; les formules déformées par l'extraction (Q6, Q19, Q22, Q37, Q39, Q44) ont été reconstituées — voir la revue pour le détail.
+**Remarques sur l'énoncé** : signe à corriger dans la formule de Q19, facteur $\lambda_D^2$ manquant dans l'intégrale donnée en Q39 ; les données de Q44 conduisent à des ordres de grandeur sans réalité physique.

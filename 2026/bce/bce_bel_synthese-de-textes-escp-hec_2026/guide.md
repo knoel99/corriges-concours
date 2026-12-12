@@ -4,116 +4,129 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve d’**étude et synthèse de textes** de la banque **BCE BEL**, session 2026 (code sujet 304), conçue par **ESCP BS – HEC Paris**, pour les filières **économique et commerciale** et **littéraire**, en voie générale, voie technologique et pour les programmes ENS ULM A/L et ENS Lyon. Elle a lieu le **mardi 28 avril 2026 de 8 h à 12 h**, soit **4 heures**, sans aucun document autorisé, calculatrice et matériel électronique interdits. Le sujet fait **76 pages** : page 1 de consignes, puis **trois textes** à synthétiser.
+Épreuve d’**étude et synthèse de textes** de la banque **BCE BEL**, session 2026 (code sujet 304), conçue par **ESCP BS – HEC Paris**, pour les filières **économique et commerciale** et **littéraire**, en voie générale, voie technologique et pour les programmes ENS ULM A/L et ENS Lyon. Elle a lieu le **mardi 28 avril 2026 de 8 h à 12 h**, soit **4 heures**, sans aucun document autorisé, calculatrice et matériel électronique interdits. Le sujet comporte **six pages numérotées**. Les consignes figurent en page 1 et les **trois textes** occupent les pages 2 à 6.
 
 **Consignes de l’énoncé** : une synthèse des trois textes **en 300 mots**, avec une **tolérance de 10 % en plus ou en moins** (donc entre **270 et 330 mots**), en **confrontant**, **sans aucune appréciation personnelle** et en **évitant autant que possible les citations**, les divers points de vue des auteurs ; **décompte par 50 mots** mentionné dans la copie et **nombre de mots indiqué en fin de copie**.
 
-**Enjeu commun du dossier** : le thème que les trois textes éclairent ensemble. **Limite de la source** : l’extraction textuelle disponible ne contient que la page 1 de consignes ; les pages 2 à 76, qui portent les trois textes, sont des pages scannées sans couche de texte (le PDF est un binaire illisible à la lecture de fichiers, et aucune OCR n’est déposée). Ce guidé donne donc la **méthode complète** et la **structure du corrigé**, sans inventer le contenu des textes ; la limite est signalée dans la revue.
+Les trois auteurs examinent les rapports entre **traduction et diversité linguistique**. En traduisant, on peut rendre sensibles les différences entre les langues, mais certaines pratiques tendent à les effacer. Le plan proposé est une lecture possible de cette tension.
 
-**Gestion du temps sur 4 heures** : environ 45 minutes de lecture structurée des trois textes, 30 minutes pour la problématique et le plan, 2 heures de rédaction, 15 minutes de relecture et de décompte des mots. Ne pas commencer à rédiger avant d’avoir une question de confrontation claire.
+**Gestion du temps sur 4 heures** : environ 45 minutes de lecture structurée des trois textes, 30 minutes pour comparer les thèses et les exemples, 30 minutes pour la problématique et le plan, 2 heures de rédaction, 15 minutes de relecture et de décompte des mots. Ne pas commencer à rédiger avant d’avoir une question de confrontation claire.
 
-**Rappel de cours — ce qu’est une synthèse de textes.** Ce n’est ni un résumé ni une dissertation : on confronte les **points de vue** de plusieurs auteurs sur une question commune, à partir du dossier seul, sans appréciation personnelle et sans connaissance extérieure. D’après le **rapport 2025 de la même épreuve** (conception ESCP BS / HEC Paris), quatre critères sont « tous également essentiels » : le **respect des consignes**, la **compréhension des textes**, la **qualité de l’expression**, la **composition et l’organisation de la confrontation**. Les pénalités chiffrées publiées sont : pour la longueur, hors de 270–330 mots, « 1 point par tranche de 10 mots manquant ou en excès » ; pour l’orthographe, « 1 point est enlevé toutes les trois fautes, dans la limite de 4 points » ; « tous les mots comptent, question initiale comprise, et chaque nom d’auteur du corpus compte pour un mot ». Les défauts relevés par ce rapport : problématique trop générale ou partielle, questions redondantes, plans préfabriqués, propos d’un auteur prêtés à un autre, confrontation réduite à des différences de degré, anachronismes.
+**Rappel de cours — ce qu’est une synthèse de textes.** Ce n’est ni un résumé ni une dissertation : on confronte les **points de vue** de plusieurs auteurs sur une question commune, à partir du dossier seul, sans appréciation personnelle et sans connaissance extérieure. D’après le **rapport 2025 de la même épreuve** (conception ESCP BS / HEC Paris), quatre critères sont « tous également essentiels » : le **respect des consignes**, la **compréhension des textes**, la **qualité de l’expression**, la **composition et l’organisation de la confrontation**.
 
 ## Analyse du dossier
 
-Trois documents, imprimés à la suite des consignes (pages 2 à 76 du sujet). **Limite** : leurs pages sont scannées et illisibles dans la source textuelle ; on indique ci-dessous ce qu’il faut y repérer à la lecture, sans inventer aucun contenu.
-
-### Document 1 — auteur, titre et date non lisibles dans la source textuelle (page scannée)
+### Document 1 — Walter Benjamin, « La tâche du traducteur », 1923 (p. 2 et 3)
 
 > [!INDICATION]
 > Dès la première lecture, noter en tête de brouillon cinq éléments avant tout résumé : auteur, titre, date ; thèse principale en une phrase ; mouvement de l’argumentation ; notions-clés ; ton et genre du texte.
 
 > [!INDICATION]
-> Repérer le moment où l’auteur marque une nuance, une concession ou un exemple : c’est souvent là que se jouera la confrontation avec les deux autres textes.
+> Comparer le destin de l’œuvre et celui de sa traduction au fil des siècles. Que permet ensuite de distinguer l’exemple du pain ?
 
 #### Solution
 
-Pour le premier texte, la fiche de lecture comporte cinq cases : **l’identification** (auteur, titre, date — à recopier exactement, car chaque nom d’auteur compte pour un mot dans le décompte et doit être nommé dans la copie) ; **la thèse** (une phrase, à la voix de l’auteur, pas la vôtre) ; **le mouvement** (deux à quatre moments logiques, avec les connecteurs qui les relient) ; **les notions-clés** (les concepts que le texte mobilise et définit) ; **le ton et le genre** (essai, discours, article de presse, lettre, extrait d’ouvrage — le ton oriente la manière de le confronter). La nuance ou la concession relevée en cours de lecture servira de charnière avec les autres textes. Limite : le contenu de ce premier texte n’est pas lisible dans la source textuelle ; la méthode est donnée, aucun contenu n’est inventé.
+Cet essai philosophique de 1923 est donné dans la traduction de Martine Broda, publiée en 1991 dans *Po&sie*, n° 55. Benjamin récuse le modèle de la **copie**. Même après le dernier mot de l’écrivain, l’original se transforme. Un terme autrefois courant peut ainsi paraître archaïque. L’œuvre survit à travers ces changements, tandis que la langue du traducteur se renouvelle au point de rendre sa traduction caduque.
 
-### Document 2 — auteur, titre et date non lisibles dans la source textuelle (page scannée)
+Les mots *Brot* et *pain* visent la même chose, mais diffèrent par la **manière de la viser**. La distinction décisive concerne l’échelle de la comparaison. Si les deux mots ne sont pas interchangeables, les langues dont ils relèvent se complètent quand on les considère dans leur ensemble. Leur parenté tient à cette complémentarité, indépendamment de toute origine commune. Dans le registre messianique de la fin du texte, seule l’harmonie de toutes les visées ferait apparaître la « pure langue ». Toute traduction reste provisoire, mais elle fait entrevoir cette réconciliation.
+
+### Document 2 — Aurélien Yannic, « Francophonie, plurilinguisme, traduction : la mondialisation des enjeux identitaires », 2010 (p. 3 et 4)
 
 > [!INDICATION]
 > Lire le deuxième texte avec la fiche du premier à côté : quelles notions réemploie-t-il ? Sur quelle question précise se sépare-t-il du premier auteur ?
 
 > [!INDICATION]
-> Noter les emprunts et les désaccords de vocabulaire : deux auteurs peuvent employer le même mot pour des réalités différentes.
+> Comparer le sens du mot *parenté* chez Benjamin et dans l’exemple des langues romanes. Repérer la réserve qui clôt l’article.
 
 #### Solution
 
-Le deuxième texte se lit en référence au premier : on note ce qu’il **reprend** (mêmes notions, même constat) et ce qu’il **déplace** (autre thèse, autre exemple, autre ton). Un désaccord de vocabulaire est souvent un désaccord de conception : le noter explicitement, car c’est un ressort de la confrontation. Limite : le contenu de ce deuxième texte n’est pas lisible dans la source textuelle ; on indique la méthode, on n’invente rien.
+Dans cet article d’*Hermès*, n° 56, janvier 2010, Yannic défend le **plurilinguisme**. La proximité des langues romanes facilite l’intercompréhension. Jaurès proposait déjà de comparer l’occitan des enfants au français pour exercer leur jugement. L’Europe illustre toutefois l’écart entre la volonté de traiter les langues à égalité et la prépondérance de l’anglais dans ses institutions.
 
-### Document 3 — auteur, titre et date non lisibles dans la source textuelle (page scannée)
+Chaque langue porte une identité et une vision du monde. Reprenant une idée de Jakobson, Yannic souligne que la traduction rend cette diversité particulièrement perceptible. En Afrique subsaharienne francophone, où les langues de la vie quotidienne diffèrent souvent de celle de l’école, des manuels de grammaire comparée associent le français aux langues nationales. Cette expérience pourrait inspirer la France dans ses rapports avec les langues régionales.
+
+La mondialisation accroît la demande de traduction, mais la conquête de nouveaux marchés favorise aussi la **pidginisation**, une simplification de la langue destinée à faciliter les échanges. La traduction contribue à la circulation des savoirs. La présence de plusieurs langues ne suffit pourtant pas à organiser la coexistence des cultures.
+
+### Document 3 — Claire Larsonneur, « Intelligence artificielle et/ou diversité linguistique : les paradoxes du traitement automatique des langues », 2021 (p. 5 et 6)
+
+> [!INDICATION]
+> Dans le dernier paragraphe, relever ce qui augmente et ce qui diminue. Les deux constats portent-ils sur le même aspect de la diversité ?
 
 > [!INDICATION]
 > Après le troisième texte, dresser la liste des convergences et des divergences entre les trois auteurs : c’est la matière brute de la problématique.
 
 #### Solution
 
-Le troisième texte complète le tableau comparatif : pour chaque question repérée, on obtient la position des trois auteurs. On dispose alors de la matière de la synthèse : un constat partagé éventuel, une divergence nette, des nuances. Limite : le contenu de ce troisième texte n’est pas lisible dans la source textuelle ; la méthode est donnée, aucun contenu n’est inventé.
+Dans cet article de la revue *Hybrid*, n° 7, Larsonneur examine les choix techniques et économiques qui orientent le **traitement automatique des langues**. Les sources américaines d’un assistant vocal rendent mal compte de la variété des échanges anglophones. Un correcteur fondé sur l’anglais américain standard peut même traiter comme des fautes des usages propres à des groupes sociaux non dominants.
+
+Les critères de réussite orientent à leur tour la conception des outils. Depuis 2019, les plateformes mettent en avant les clics ou la durée de consultation, au risque de sacrifier la fidélité de la traduction. L’utilisateur aussi s’adapte à la machine, en simplifiant ses requêtes. Enfin, quelques grandes entreprises dominent le marché et fixent elles-mêmes des règles de modération qui peuvent s’apparenter à de la censure.
+
+Larsonneur reconnaît que les services gratuits facilitent la production et la diffusion de contenus dans plusieurs langues. Elle nomme « multilinguisme d’interface » ce gain de visibilité et d’accessibilité qui s’accompagne d’un appauvrissement de la diversité des usages.
 
 ## Problématique
 
 > [!INDICATION]
-> La problématique d’une synthèse est la question à laquelle les trois textes répondent **différemment** — ce n’est ni un titre, ni l’intitulé du sujet, ni une question à réponse oui/non.
+> Chercher une question à laquelle les trois textes répondent **différemment**. Que risque-t-on de laisser de côté si on prend la traduction automatique pour point de départ ?
 
 > [!INDICATION]
 > Test de couverture : la question retenue doit rendre compte des trois textes **en entier**, sans en laisser un de côté ni les paraphraser.
 
 #### Solution
 
-**Méthode de construction.** Première étape : à partir de la liste des convergences et divergences dressée à la lecture, formuler en une phrase neutre la question sur laquelle les auteurs s’opposent. Deuxième étape : vérifier que chaque texte y répond avec sa thèse et ses nuances, et que la question ne se réduit pas à une différence de degré. Troisième étape : écrire la question en tête de copie — pour une synthèse, cette question initiale compte dans le décompte des mots (sans le libellé « Problématique : »). **Aucune problématique n’est proposée ici** : elle ne peut se déduire que des trois textes, illisibles dans la source textuelle (voir la revue) ; aucune n’est inventée.
+**Comment la traduction peut-elle rapprocher les langues sans effacer leurs différences ?**
+
+Le verbe *rapprocher* permet de confronter la parenté des langues chez Benjamin, les échanges entre cultures chez Yannic et la circulation des contenus chez Larsonneur. La seconde moitié de la question oblige à examiner ce que deviennent les différences quand la communication se simplifie. Elle permet aussi de distinguer l’unité que Benjamin envisage à partir de la complémentarité des langues et l’uniformité que redoutent les deux autres auteurs.
 
 ## Plan détaillé
 
-Un plan de synthèse n’est **ni chronologique ni thématique par auteur** : c’est un plan de **confrontation**. La logique la plus sûre en trois parties : d’abord ce que les trois textes établissent **en commun**, puis la **divergence de conceptions** sur la question retenue, enfin **ce qui est en jeu** dans ce débat. Une variante en deux parties est acceptable si le dossier s’y prête (convergences + divergences, ou bien deux moments du débat). Ne jamais faire une partie par texte.
+On précise d’abord ce qui distingue les langues et les usages, puis ce que leur mise en relation rend possible. On peut alors examiner les limites de ce rapprochement. Chaque ligne du tableau donne la matière d’un paragraphe.
 
-Tableau de confrontation à remplir à la lecture du dossier :
-
-| Question de la synthèse | Document 1 (position) | Document 2 (position) | Document 3 (position) | Convergence / divergence |
+| Question | Benjamin | Yannic | Larsonneur | Confrontation |
 |---|---|---|---|---|
-| Question retenue pour la problématique | thèse de l’auteur 1 | thèse de l’auteur 2 | thèse de l’auteur 3 | ce qui rapproche, ce qui oppose |
-| Notions mobilisées | notions de l’auteur 1 | notions de l’auteur 2 | notions de l’auteur 3 | emprunts, déplacements de sens |
-| Exemples et ton | exemples de l’auteur 1 | exemples de l’auteur 2 | exemples de l’auteur 3 | registres comparés |
+| Que recouvre la diversité linguistique ? | Différentes façons de viser une même chose | Identités et visions du monde | Variété des usages dans une même langue | D’une langue à l’autre et au sein de chacune. |
+| Que permet alors la traduction ? | Révéler la parenté des langues | Percevoir les différences et faciliter les apprentissages | Publier et diffuser en plusieurs langues | Ce que la traduction révèle et ce qu’elle permet de faire. |
+| Quelles limites rencontre ce rapprochement ? | Caractère provisoire de toute traduction | Traductions simplifiées sous la pression du marché | Priorité aux clics et standardisation des requêtes | La réconciliation reste un horizon alors que l’uniformisation est déjà à l’œuvre. |
 
-### Partie I — <question de la partie : ce que les trois textes établissent en commun>
+### Partie I — Que recouvre la diversité linguistique ?
 
 > [!INDICATION]
 > Quels objets, quelles notions ou quel constat les trois auteurs partagent-ils, au-delà de leurs divergences ?
 
 > [!INDICATION]
-> Dans chaque texte, souligner la phrase qui fonde ce constat partagé ; ne pas empiler trois résumés.
+> Comparer les deux mots étudiés par Benjamin avec les tournures que rejette le correcteur chez Larsonneur. Combien de langues sont en jeu dans chaque cas ?
 
 #### Solution
 
-- **I.1 — Formuler le constat partagé.** Une phrase, neutre, qui nomme ce que les trois textes admettent ensemble (un fait, une définition, un constat). Ce constat n’est pas la thèse de la copie : c’est le socle à partir duquel les positions divergent.
-- **I.2 — Le faire porter par les trois auteurs.** Montrer, pour chacun, l’endroit où il reprend ce constat, avec ses propres mots et ses propres notions ; c’est ce qui fonde la légitimité de la confrontation.
-- *Transition* : ce constat partagé étant posé, la question est de savoir sur quoi les auteurs se séparent.
+- **I.1 — De la culture aux mots.** Partir de Yannic, pour qui une langue exprime la façon dont une collectivité se représente le monde. Rapprocher cette idée de l’exemple de Benjamin. Un francophone et un germanophone peuvent désigner le pain sans le viser de la même manière.
+- **I.2 — Les différences au sein d’une langue.** Larsonneur déplace la comparaison. Le correcteur d’anglais privilégie les usages d’un groupe social au point de disqualifier ceux d’autres locuteurs anglophones.
+- *Transition.* Une fois ces différences repérées, examiner ce qu’en fait la traduction.
 
-### Partie II — <question de la partie : la divergence de conceptions>
+### Partie II — Que permet alors la traduction ?
 
 > [!INDICATION]
-> Sur quelle question précise les auteurs divergent-ils ? La formuler en une phrase neutre avant de la traiter.
+> Comparer ce que la traduction fait apparaître chez Benjamin et chez Yannic. Chercher ensuite un exemple de ce qu’elle rend possible en pratique.
 
 > [!INDICATION]
 > Ne pas réduire la confrontation à des différences de degré (« l’un insiste plus que l’autre ») : chercher la différence de conception, de principe ou de conséquence.
 
 #### Solution
 
-- **II.1 — Exposer la position de chaque auteur.** Pour chaque texte, une thèse, un argument, un exemple — attribués au bon auteur (le jury sanctionne les propos prêtés au mauvais auteur).
-- **II.2 — Faire dialoguer les positions.** Rapprocher ou opposer les auteurs deux à deux sur la même question, avec des connecteurs de concession et d’opposition justes ; éviter les questions redondantes.
-- *Transition* : une fois les positions confrontées, il reste à dire ce qui est en jeu dans ce débat.
+- **II.1 — Deux découvertes à rapprocher.** Pour Yannic, traduire fait ressortir la diversité des langues. Pour Benjamin, les différentes manières de viser une même chose se complètent à l’échelle des langues. Cette parenté se définit par ce que toutes visent ensemble, la « pure langue ». Elle se distingue ainsi de la proximité qui facilite l’intercompréhension entre langues romanes chez Yannic.
+- **II.2 — De la classe aux échanges en ligne.** Yannic décrit un enseignement bilingue qui mobilise les acquis des élèves dans leur langue maternelle. Larsonneur reconnaît un autre bénéfice de la mise en relation des langues. Grâce aux outils gratuits, davantage de personnes peuvent produire et diffuser des contenus en plusieurs langues.
+- *Transition.* L’augmentation du nombre de langues disponibles suffit-elle à préserver la diversité des usages ?
 
-### Partie III — <question de la partie : ce qui est en jeu dans le débat>
+### Partie III — Quelles limites rencontre ce rapprochement ?
 
 > [!INDICATION]
-> Quelles conséquences chaque position entraîne-t-elle ? Le dossier permet-il de trancher, ou le débat reste-t-il ouvert ?
+> Pourquoi une traduction devient-elle caduque chez Benjamin ? Comparer ce rôle du temps avec celui du marché et des outils numériques chez les deux autres auteurs.
 
 #### Solution
 
-- **III.1 — Les enjeux de chaque position.** Pour chaque auteur, ce que sa thèse implique (conséquence pratique, conception du monde, conséquence théorique).
-- **III.2 — La réponse à la problématique.** La conclusion d’une synthèse répond à la question initiale en disant ce que la confrontation a établi — sans appréciation personnelle, sans ouverture extérieure au dossier.
+- **III.1 — Une réconciliation toujours inachevée.** Pour Benjamin, le temps transforme à la fois l’œuvre et la langue d’accueil. L’original survit à ces transformations, mais toute traduction vieillit. La réconciliation des langues reste un horizon.
+- **III.2 — Des échanges plus nombreux, des usages moins variés.** Yannic rappelle que le plurilinguisme ne suffit pas à faire coexister les cultures. La recherche de débouchés commerciaux favorise même des traductions simplifiées. Larsonneur distingue deux mécanismes. Les plateformes privilégient les clics au risque de négliger la fidélité au texte, tandis que les utilisateurs simplifient leurs requêtes pour être compris des machines. Ce dernier exemple permet de répondre à la question initiale en montrant comment la facilité des échanges peut réduire la variété de l’expression.
 
 ## Pièges à éviter
 
@@ -127,13 +140,16 @@ Tableau de confrontation à remplir à la lecture du dossier :
 > **La citation** : à éviter autant que possible ; si une citation courte est indispensable, elle doit être exacte, entre guillemets, et attribuée au bon auteur.
 
 > [!PIEGE]
-> **La longueur et l’oubli du décompte** : hors de 270–330 mots, la copie perd 1 point par tranche de 10 mots entamée ; l’absence des repères par 50 mots et du total final est un défaut de forme.
+> **La confusion entre unité et uniformité.** La « pure langue » de Benjamin suppose que les langues se complètent. L’assimiler à un idiome unique imposé à tous reviendrait à prêter à Benjamin le modèle que critique Yannic. De même, le gain d’accessibilité relevé par Larsonneur ne prouve pas que les usages se diversifient.
+
+> [!PIEGE]
+> **La longueur et l’oubli du décompte.** Rester entre 270 et 330 mots, marquer chaque tranche de 50 mots et inscrire le total en fin de copie.
 
 > [!JURY]
-> D’après le rapport 2025 de la même épreuve : quatre critères « tous également essentiels » — respect des consignes, compréhension des textes, qualité de l’expression, composition et organisation de la confrontation ; pénalités : « 1 point est enlevé toutes les trois fautes, dans la limite de 4 points », et, pour la longueur, « les copies de moins de 270 ou de plus de 330 mots perdent 1 point par tranche de 10 mots manquant ou en excès », « tous les mots comptent, question initiale comprise, et chaque nom d’auteur du corpus compte pour un mot ». Défauts relevés : problématique trop générale ou partielle, questions redondantes, plans préfabriqués (constat, causes, solutions), propos d’un auteur prêtés à un autre, confrontation réduite à des différences de degré, anachronismes.
+> Le rapport 2025 de la même épreuve compte la question initiale et retient un mot par nom d’auteur du corpus. Il prévoit le retrait d’un point par tranche de dix mots en excès ou manquants hors de la fourchette autorisée et d’un point toutes les trois fautes d’orthographe, dans la limite de quatre points pour l’orthographe. Il signale notamment les questions redondantes, les plans préfabriqués et les propos attribués au mauvais auteur.
 
 ## Bilan
 
 - **Méthode de la synthèse de textes** : lire les trois textes avec une fiche structurée (auteur/titre/date, thèse, mouvement, notions, ton) → dresser convergences et divergences → formuler une problématique de confrontation couvrant tout le dossier → plan en deux ou trois parties dialoguées → rédaction impersonnelle de 270 à 330 mots, repères par 50 mots, total en dernière ligne.
-- **Gestion du nombre de mots** : un mot est une suite de lettres ou de chiffres ; l’apostrophe coupe (« l’homme » = 2), le trait d’union ne coupe pas (« peut-être » = 1) ; un nombre ou une date compte pour un mot ; chaque nom d’auteur du dossier compte pour un mot, prénom compris ; la question initiale de la ligne `**Problématique**` compte sans son libellé ; hors décompte, le titre, la mention non officielle, la signature, les séparateurs `* * *` et les repères `(50)`, `(100)`….
-- **Limites de ce corrigé** : les trois textes du dossier (pages 2 à 76, pages scannées sans couche de texte) ne sont pas lisibles dans la source textuelle ; aucune synthèse de leur contenu, aucune problématique ni aucun auteur n’ont été inventés — la méthode et les consignes déductibles de la page 1 sont fournies à la place, et la limite est détaillée dans la revue. À compléter dès qu’une transcription OCR du PDF sera déposée.
+- **Gestion du nombre de mots** : un mot est une suite de lettres ou de chiffres ; l’apostrophe coupe (« l’homme » = 2), le trait d’union ne coupe pas (« peut-être » = 1) ; un nombre ou une date compte pour un mot ; chaque nom d’auteur du dossier compte pour un mot, prénom compris ; la question initiale de la ligne `**Problématique**` compte sans son libellé ; hors décompte, le titre, la mention non officielle, la signature, les séparateurs `* * *` et les repères de `(50)` à `(300)`.
+- **Vérification de la copie proposée.** La question initiale compte 11 mots. Les trois paragraphes, questions comprises, en comptent respectivement 89, 100 et 100, soit **300 mots** au total. Les repères successifs tombent après *pain*, *sociaux*, *isolément*, *langues*, *uniformité* et *expression*.

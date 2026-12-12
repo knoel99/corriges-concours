@@ -4,6 +4,8 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet, série générale, session 2022, Amérique du Nord (sujet 22GENMATAN1, durée 2 h, 100 points). La calculatrice avec mode examen activé est autorisée, la calculatrice sans mémoire « type collège » également ; le dictionnaire est interdit. Le sujet comporte **cinq exercices indépendants** que le candidat peut traiter dans l'ordre qu'il préfère ; toutes les réponses doivent être justifiées, sauf indication contraire, et une trace de recherche est prise en compte si le travail n'est pas terminé.
@@ -66,7 +68,7 @@ Les droites (SA) et (HT) se coupent en M, avec M entre S et A et M entre H et T 
 
 $$\frac{MA}{MS} = \frac{MT}{MH} = \frac{AT}{HS}$$
 
-On connaît $MS = 13$ cm, $MT = 7$ cm, $MH = 5$ cm et $HS = 12$ cm. La double égalité utile est :
+On connaît $MS = 13$ cm, $MT = 7$ cm, $MH = 5$ cm et $HS = 12$ cm. On utilise l'égalité suivante.
 
 $$\frac{AT}{12} = \frac{7}{5}$$
 
@@ -121,7 +123,7 @@ La réponse attendue est : **une homothétie**.
 ### Q5
 
 > [!INDICATION]
-> Une homothétie de rapport $k$ multiplie les longueurs par $k$ ; par quoi multiplie-t-elle les aires ?
+> Une homothétie de rapport $k$ multiplie les longueurs par $|k|$. Par quoi multiplie-t-elle les aires ?
 
 > [!INDICATION]
 > Pour trancher, calculer les deux aires et comparer leur quotient.
@@ -129,27 +131,41 @@ La réponse attendue est : **une homothétie**.
 #### Solution
 L'affirmation est **fausse**.
 
-Le triangle MAT est l'image du triangle MHS par une homothétie de rapport $k = 1{,}4$ (en valeur absolue). Les longueurs sont multipliées par $k$, mais les aires par $k^2$ :
+Le triangle MAT est l'image du triangle MHS par l'homothétie de centre M et de rapport $k = -1{,}4$. Les longueurs sont multipliées par $|k| = 1{,}4$ et les aires par $k^2$.
 
-$$k^2 = 1{,}4^2 = 1{,}96$$
+$$k^2 = (-1{,}4)^2 = 1{,}96$$
 
 Vérification numérique. Le triangle MHS est rectangle en H, donc :
 
-$$\mathcal{A}_{MHS} = \frac{MH \times HS}{2} = \frac{5 \times 12}{2} = 30\ \text{cm}^2$$
+$$
+\begin{aligned}
+\mathcal{A}_{MHS} &= \frac{MH \times HS}{2} \\
+&= \frac{5 \times 12}{2} \\
+&= 30\ \text{cm}^2
+\end{aligned}
+$$
 
 Le triangle MAT est rectangle en T, donc :
 
-$$\mathcal{A}_{MAT} = \frac{MT \times AT}{2} = \frac{7 \times 16{,}8}{2} = 58{,}8\ \text{cm}^2$$
+$$
+\begin{aligned}
+\mathcal{A}_{MAT} &= \frac{MT \times AT}{2} \\
+&= \frac{7 \times 16{,}8}{2} \\
+&= 58{,}8\ \text{cm}^2
+\end{aligned}
+$$
 
 Or $58{,}8 = 1{,}96 \times 30$ : l'aire du triangle MAT est **1,96 fois** plus grande que celle du triangle MHS, et non 1,4 fois. L'affirmation de l'élève est fausse.
 
 > [!METHODE]
-> Agrandissement-réduction : rapport $k$ sur les longueurs, $k^2$ sur les aires, $k^3$ sur les volumes. C'est le réflexe à avoir dès qu'on compare deux figures semblables.
+> Si un agrandissement ou une réduction multiplie les longueurs par un coefficient positif $c$, les aires sont multipliées par $c^2$ et les volumes par $c^3$.
 
 > [!PIEGE]
 > L'erreur classique est d'appliquer le rapport des longueurs aux aires. Un agrandissement de 1,4 multiplie l'aire par 1,96, presque le double.
 
 ## Exercice 2 — Questionnaire à choix multiple (15 points)
+
+Les questions 1 à 5 du sujet sont numérotées ici Q6 à Q10. Sur la copie, indiquer le numéro de la question dans le sujet et la réponse choisie.
 
 Aucune justification n'est attendue : il faut répondre vite et juste. Chaque réponse est tout de même vérifiée ici, pour l'entraînement.
 
@@ -168,7 +184,7 @@ $$P = \frac{5}{20} = \frac{1}{4}$$
 **Réponse B.**
 
 > [!PIEGE]
-> « Inférieur ou égal à 5 » inclut 5 : compter 4 issues au lieu de 5 est l'erreur la plus fréquente.
+> « Inférieur ou égal à 5 » inclut 5. S'arrêter à 4 ferait oublier une issue favorable.
 
 ### Q7
 
@@ -183,7 +199,7 @@ $$\text{eau} = 560 \times \frac{7}{8} = 490\ \text{mL}$$
 **Réponse D.**
 
 > [!PIEGE]
-> Ne pas prendre 7/8 de 560 en oubliant que le sirop occupe aussi du volume : le total est 8 volumes, pas 7.
+> Diviser 560 par 7 reviendrait à oublier le sirop. Les 560 mL correspondent aux 8 parts du mélange.
 
 ### Q8
 
@@ -217,7 +233,7 @@ Les produits $5 \times 39$ et $3 \times 65$ ne conviennent pas (39 et 65 ne sont
 **Réponse B.**
 
 > [!METHODE]
-> Décomposition en facteurs premiers : diviser successivement par 2, 3, 5, 7, 11… jusqu'à n'obtenir que des facteurs premiers, puis vérifier que chaque facteur est bien premier.
+> Chercher le plus petit nombre premier qui divise le nombre sans reste. Recommencer avec le quotient, éventuellement avec le même diviseur, jusqu'à obtenir 1.
 
 ### Q10
 
@@ -240,9 +256,11 @@ $$V = 7{,}5 \times 8 = 60\ \text{cm}^3$$
 
 ## Exercice 3 — Statistiques (20 points)
 
+Q11 à Q15 correspondent respectivement aux questions 1, 2.a, 2.b, 3.a et 3.b du sujet.
+
 Cet exercice travaille une série de 14 durées quotidiennes : il faut convertir toutes les durées dans la même unité (les minutes), puis mobiliser étendue, médiane et moyenne.
 
-**Rappel de cours.** L'**étendue** est la différence entre la valeur maximale et la valeur minimale. La **médiane** partage la série ordonnée en deux moitiés : effectif impair, c'est la valeur du milieu ; effectif pair, c'est la moyenne des deux valeurs centrales. La **moyenne** est la somme des valeurs divisée par l'effectif. Les durées du calendrier, en minutes : 50 ; 15 ; 60 ; 100 ; 30 ; 90 ; 40 ; 15 ; 60 ; 90 ; 30 ; 60 ; 60 ; 0.
+**Rappel de cours.** L'**étendue** est la différence entre la valeur maximale et la valeur minimale. La **médiane** partage la série ordonnée en deux moitiés : pour un effectif impair, c'est la valeur du milieu. Pour un effectif pair, on choisit généralement la moyenne des deux valeurs centrales. La **moyenne** est la somme des valeurs divisée par l'effectif. Les durées du calendrier, en minutes : 50 ; 15 ; 60 ; 100 ; 30 ; 90 ; 40 ; 15 ; 60 ; 90 ; 30 ; 60 ; 60 ; 0.
 
 ### Q11
 
@@ -284,12 +302,12 @@ On range les 14 durées dans l'ordre croissant :
 
 0 ; 15 ; 15 ; 30 ; 30 ; 40 ; 50 ; 60 ; 60 ; 60 ; 60 ; 90 ; 90 ; 100.
 
-L'effectif 14 est pair : la médiane est la moyenne des 7e et 8e valeurs, qui sont 50 et 60 :
+L'effectif 14 est pair. Les 7e et 8e valeurs sont 50 et 60 min. On choisit leur moyenne comme médiane.
 
 $$\boxed{\text{médiane} = \frac{50 + 60}{2} = 55\ \text{min}}$$
 
 > [!METHODE]
-> Médiane d'une série à effectif pair : ranger les valeurs, puis faire la moyenne des deux valeurs centrales (ici les 7e et 8e).
+> Toute durée comprise entre 50 et 60 min, bornes incluses, convient ici. Au moins 7 des 14 durées lui sont inférieures ou égales et au moins 7 lui sont supérieures ou égales.
 
 > [!PIEGE]
 > Ne pas oublier de ranger les valeurs : une médiane calculée sur la série dans l'ordre du calendrier n'a aucun sens.
@@ -334,25 +352,31 @@ $$\boxed{560\ \text{min} = 9\ \text{h}\ 20\ \text{min sur les 7 derniers jours}}
 
 ## Exercice 4 — Programme Scratch et probabilités (21 points)
 
+Les questions 1 à 6 du sujet sont numérotées ici Q16 à Q21.
+
 Aucune justification n'est attendue, mais il faut lire précisément le programme : le lutin dessine trois motifs côte à côte, chacun tiré au hasard (croix ou rectangle), et avance de 100 pas après chaque motif.
 
-**Rappel de cours.** Dans Scratch, « répéter $n$ fois » exécute $n$ fois le bloc intérieur ; « si … alors … sinon … » choisit un bloc selon une condition ; « nombre aléatoire entre 1 et $n$ » renvoie un entier de 1 à $n$, chacun avec la même probabilité. Le bloc « rectangle » trace un rectangle de 60 pas sur 30 pas (deux déplacements de 60 et 30 pas, répétés deux fois). Une probabilité se calcule en divisant le nombre de cas favorables par le nombre de cas possibles.
+**Rappel de cours.** Dans Scratch, « répéter $n$ fois » exécute $n$ fois le bloc intérieur. « Si … alors … sinon … » choisit un bloc selon une condition. « Nombre aléatoire entre 1 et $n$ » renvoie un entier de 1 à $n$, chacun avec la même probabilité. Le bloc « rectangle » répète deux fois les déplacements de 60 et 80 pas, chacun suivi d'un quart de tour. Lorsque les cas sont équiprobables, la probabilité d'un événement est le nombre de cas favorables divisé par le nombre de cas possibles.
 
 ### Q16
 
 > [!INDICATION]
-> Lire les déplacements du bloc « rectangle » : 60 pas, puis 30 pas, répétés deux fois. Convertir ensuite les pas en centimètres avec l'échelle donnée.
+> Lire les déplacements du bloc « rectangle » (60 pas, puis 80 pas, répétés deux fois). Convertir ensuite les pas en centimètres avec l'échelle donnée.
 
 #### Solution
-Le bloc « rectangle » exécute deux fois : avancer de 60 pas, tourner de 90°, avancer de 30 pas, tourner de 90°. Il trace donc un rectangle de **60 pas sur 30 pas**.
+Le bloc « rectangle » exécute deux fois la même suite d'instructions. Le lutin avance de 60 pas, tourne de 90°, avance de 80 pas et tourne de 90°. Il trace donc un rectangle de **60 pas sur 80 pas**.
 
-À l'échelle 1 cm pour 20 pas : $60 \div 20 = 3$ cm et $30 \div 20 = 1{,}5$ cm. On trace un rectangle de 3 cm de long et 1,5 cm de large :
+À l'échelle de 1 cm pour 20 pas, la largeur vaut $60 \div 20 = 3$ cm et la hauteur vaut $80 \div 20 = 4$ cm. On trace donc un rectangle de **3 cm de large sur 4 cm de haut**.
 
 ```text
-+----------------------+
-|                      | 1,5 cm
-+----------------------+
-          3 cm
+┌────────┐
+│        │
+│        │
+│        │ 4 cm
+│        │
+│        │
+└────────┘
+   3 cm
 ```
 
 > [!METHODE]
@@ -397,7 +421,16 @@ $$\boxed{P(\text{croix}) = \frac{1}{2}}$$
 #### Solution
 Chaque motif a 2 possibilités (croix ou rectangle) et il y a 3 motifs, soit $2^3 = 8$ affichages. En notant C une croix et R un rectangle :
 
-**C-C-C · C-C-R · C-R-C · R-C-C · C-R-R · R-C-R · R-R-C · R-R-R.**
+```text
+C-C-C    ×  ×  ×
+C-C-R    ×  ×  ▯
+C-R-C    ×  ▯  ×
+C-R-R    ×  ▯  ▯
+R-C-C    ▯  ×  ×
+R-C-R    ▯  ×  ▯
+R-R-C    ▯  ▯  ×
+R-R-R    ▯  ▯  ▯
+```
 
 > [!METHODE]
 > Pour énumérer sans oublier de cas, fixer le premier motif, puis le deuxième, puis faire varier le troisième.
@@ -413,7 +446,7 @@ Le joueur gagne lorsque les trois motifs sont identiques : C-C-C ou R-R-R, soit 
 $$\boxed{P(\text{gagner}) = \frac{2}{8} = \frac{1}{4}}$$
 
 > [!PIEGE]
-> Ne compter que les affichages « trois croix » ou « trois rectangles » séparément sans les additionner : les deux cas sont gagnants.
+> Ne pas s'arrêter aux trois croix. L'affichage avec trois rectangles est lui aussi gagnant.
 
 ### Q21
 
@@ -431,9 +464,11 @@ Pour que le rectangle ait deux fois plus de chances que la croix, la croix doit 
 > « Deux fois plus de chances » se traduit par un rapport 2 pour 1, soit deux issues sur trois pour le rectangle et une sur trois pour la croix.
 
 > [!PIEGE]
-> Augmenter seulement la borne (par exemple « entre 1 et 4 ») sans changer la valeur testée donne une mauvaise proportion : c'est l'ensemble {bornes, valeur testée} qu'il faut adapter.
+> Avec un tirage de 1 à 4 et le test « = 1 », trois valeurs donneraient un rectangle pour une seule donnant une croix. Il suffit de porter la borne supérieure à 3 en gardant le test « = 1 ».
 
 ## Exercice 5 — Programme de calcul (22 points)
+
+Q22 à Q24 correspondent aux questions 1 à 3 de la partie A et Q25 à Q27 aux questions 4 à 6 de la partie B.
 
 Ce programme ajoute au carré du nombre de départ ce même nombre. La partie A fait calculer, observer un tableur et écrire l'expression ; la partie B démontre une propriété générale (produit de deux entiers consécutifs) et la parité du résultat.
 
@@ -464,7 +499,7 @@ La colonne A contient le nombre choisi au départ et la colonne B le nombre obte
 
 **=A2^2+A2**
 
-Elle s'écrit aussi =A2*A2+A2 ou =A2*(A2+1) ; recopiée vers le bas, elle calcule A3^2+A3 en B3, etc.
+Elle s'écrit aussi `=A2*A2+A2` ou `=A2*(A2+1)`. La première formule `=A2^2+A2` devient `=A3^2+A3` en B3.
 
 > [!METHODE]
 > Dans un tableur, la formule ne contient pas la valeur mais la **référence** de la cellule : c'est ce qui permet de l'étirer vers le bas.
@@ -533,7 +568,7 @@ Dans tous les cas, **le nombre obtenu à l'arrivée est pair**.
 > Pour une démonstration de parité, écrire $x = 2k$ (pair) ou $x = 2k + 1$ (impair), ou raisonner sur la forme factorisée en produit.
 
 > [!PIEGE]
-> Ne traiter qu'un seul cas : la démonstration doit couvrir $x$ pair **et** $x$ impair (ou s'appuyer sur l'argument « sur deux entiers consécutifs, l'un est forcément pair »).
+> Traiter un seul cas ne suffit pas. La démonstration doit couvrir $x$ pair **et** $x$ impair. On peut aussi utiliser directement le fait que deux entiers consécutifs ont des parités différentes.
 
 ## Bilan
 
@@ -542,8 +577,8 @@ Dans tous les cas, **le nombre obtenu à l'arrivée est pair**.
 - **Pythagore et Thalès** : identifier l'hypoténuse, écrire le carré, isoler ; deux perpendiculaires à une même droite sont parallèles, ce qui ouvre la configuration papillon de Thalès (Q1–Q2).
 - **Trigonométrie** : SOH-CAH-TOA, choisir le rapport des deux longueurs connues, calculatrice en degrés (Q3).
 - **Transformations** : une homothétie de rapport $k$ multiplie les longueurs par $|k|$ et les aires par $k^2$ — un agrandissement de 1,4 multiplie l'aire par 1,96 (Q4–Q5).
-- **QCM** : probabilité = favorables / possibles ; ratio $a : b$ = $a + b$ parts ; fonction linéaire $f(x) = ax$ ; facteurs premiers ; volume du prisme = aire de la base × hauteur (Q6–Q10).
-- **Statistiques** : convertir toutes les durées dans la même unité ; étendue = max − min ; médiane d'un effectif pair = moyenne des deux valeurs centrales ; objectif « une heure par jour en moyenne » = total minimal (Q11–Q15).
+- **QCM** : en cas d’équiprobabilité, probabilité = nombre de cas favorables / nombre de cas possibles ; ratio $a : b$ = $a + b$ parts ; fonction linéaire $f(x) = ax$ ; facteurs premiers ; volume du prisme = aire de la base × hauteur (Q6–Q10).
+- **Statistiques** : convertir toutes les durées dans la même unité ; étendue = max − min ; pour un effectif pair, on peut prendre comme médiane la moyenne des deux valeurs centrales ; objectif « une heure par jour en moyenne » = total minimal (Q11–Q15).
 - **Scratch et probabilités** : lire une boucle et une condition, convertir une échelle, énumérer $2^n$ affichages, compter les cas favorables (Q16–Q21).
 - **Calcul littéral** : expression littérale, formule de tableur avec référence relative, factorisation $x^2 + x = x(x+1)$, parité d'un produit de deux entiers consécutifs (Q22–Q27).
 

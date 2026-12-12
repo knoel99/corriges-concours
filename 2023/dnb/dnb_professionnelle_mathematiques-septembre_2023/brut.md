@@ -4,6 +4,8 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet, série professionnelle, session septembre 2023 (durée 2 h, 100 points, calculatrice autorisée, dictionnaire interdit). Le sujet (8 pages, dont trois annexes à rendre avec la copie) est entièrement bâti sur un contexte de rugby. Il comporte cinq exercices couvrant les grandes entrées du programme de troisième :
@@ -20,7 +22,7 @@ Les questions de calcul direct (QCM, somme et moyenne de l'exercice 2, tarifs de
 
 ### Q1
 #### Solution
-Le sac contient 64 dossards, dont 28 bleus, tous indiscernables au toucher : les 64 tirages sont équiprobables et 28 d'entre eux donnent un dossard bleu.
+Le sac contient 64 dossards, dont 28 bleus. Comme on tire un dossard au hasard, chacun des 64 dossards a la même probabilité d'être choisi.
 
 $$P(\text{bleu}) = \frac{28}{64}$$
 
@@ -64,11 +66,11 @@ $$76 \times \frac{80}{100} = 60{,}80$$
 
 ## Exercice 2 (20 points)
 
-### Q6
+### Q6 (question 1)
 #### Solution
 Le diagramme porte l'étiquette 664 000 sous la barre « Équitation » : la fédération d'équitation compte **664 000 licenciés**.
 
-### Q7
+### Q7 (question 2)
 #### Solution
 On additionne les sept valeurs lues sur le diagramme :
 
@@ -76,15 +78,15 @@ $$1\,900\,000 + 950\,000 + 664\,000 + 515\,000 + 512\,000 + 335\,000 + 286\,000 
 
 Le nombre total de licenciés des sept fédérations est bien **5 162 000**.
 
-### Q8
+### Q8 (question 3)
 #### Solution
 La moyenne s'obtient en divisant le total par le nombre de fédérations :
 
-$$\frac{5\,162\,000}{7} = 737\,428{,}57 \ldots$$
+$$\frac{5\,162\,000}{7} \approx 737\,428{,}57$$
 
-En arrondissant à l'unité, on obtient 737 429 : **l'affirmation est exacte**.
+**L'affirmation n'est pas exacte au sens strict.** La moyenne arrondie à l'unité est bien de **737 429 licenciés**.
 
-### Q9
+### Q9 (question 4)
 #### Solution
 Le pourcentage de licenciés de la fédération de rugby est :
 
@@ -92,13 +94,13 @@ $$\frac{286\,000}{5\,162\,000} \times 100 \approx 5{,}54$$
 
 Les licenciés de rugby représentent **environ 5,5 %** de l'ensemble des licenciés des sept fédérations.
 
-### Q10
+### Q10 (question 5)
 #### Solution
-L'objectif de 8 % du total représente :
+On calcule l'effectif correspondant à 8 % du total.
 
 $$\frac{8}{100} \times 5\,162\,000 = 412\,960$$
 
-licenciés. La fédération en compte aujourd'hui 286 000 ; le nombre de nouveaux licenciés nécessaires est :
+En juin 2021, la fédération de rugby comptait 286 000 licenciés. On soustrait cet effectif de l'objectif.
 
 $$412\,960 - 286\,000 = 126\,960$$
 
@@ -106,7 +108,7 @@ $$412\,960 - 286\,000 = 126\,960$$
 
 ## Exercice 3 (25 points)
 
-### Q11
+### Q11 (question 1)
 #### Solution
 L'entreprise A facture 80 € par maillot, sans frais d'impression :
 
@@ -114,13 +116,13 @@ $$20 \times 80 = 1\,600$$
 
 **Le prix de 20 maillots fournis par l'entreprise A est 1 600 €.**
 
-### Q12
+### Q12 (question 2)
 #### Solution
-Dans le repère de l'annexe 2, on lit l'ordonnée du point de la droite « Tarif de l'entreprise B » d'abscisse 20 : la droite verticale issue de 20 coupe la droite du tarif, puis on lit 1 900 sur l'axe des prix.
+Sur l'annexe 2, on trace la verticale de (20 ; 0) jusqu'au point (20 ; 1 900) de la droite du tarif B, puis l'horizontale jusqu'au point (0 ; 1 900) de l'axe des prix.
 
 **Le prix de 20 maillots fournis par l'entreprise B est 1 900 €** (traits de lecture à laisser apparents).
 
-### Q13
+### Q13 (question 3)
 #### Solution
 Pour 20 maillots : l'entreprise A coûte 1 600 € (Q11) et l'entreprise B coûte 1 900 € (Q12). Comme $1\,600 < 1\,900$, **l'entreprise A propose le tarif le plus avantageux pour 20 maillots**.
 
@@ -134,16 +136,21 @@ Chaque maillot coûte 80 € et il n'y a aucun frais fixe : pour $x$ maillots, l
 #### Solution
 On multiplie chaque valeur de $x$ par 80. Le tableau de valeurs complété est :
 
-| Nombre de maillots $x$ | 0 | 20 | 30 | 60 |
-|---|---|---|---|---|
-| Prix en € | 0 | 1 600 | 2 400 | 4 800 |
-| Coordonnées des points | K(0 ; 0) | L(20 ; 1 600) | M(30 ; 2 400) | N(60 ; 4 800) |
+$$
+\begin{array}{l|c|c|c|c}
+\text{Nombre de maillots } x & 0 & 20 & 30 & 60 \\
+\hline
+\text{Prix en euros} & 0 & 1\,600 & 2\,400 & 4\,800 \\
+\hline
+\text{Coordonnées des points} & K(0\,;0) & L(20\,;1\,600) & M(30\,;2\,400) & N(60\,;4\,800)
+\end{array}
+$$
 
 ### Q16 (question 4.c)
 #### Solution
-On place dans le repère de l'annexe 2 les points K(0 ; 0), L(20 ; 1 600), M(30 ; 2 400) et N(60 ; 4 800), puis on trace la droite qui passe par ces quatre points. C'est la droite d'origine le point K, confondue avec la droite passant par N : elle représente le tarif de l'entreprise A en fonction du nombre de maillots commandés.
+On place dans le repère de l'annexe 2 les points K(0 ; 0), L(20 ; 1 600), M(30 ; 2 400) et N(60 ; 4 800), puis on trace la droite qui passe par ces quatre points. La droite (KN) passe par l'origine du repère et représente le tarif de l'entreprise A en fonction du nombre de maillots commandés.
 
-### Q17
+### Q17 (question 5)
 #### Solution
 Les deux tarifs sont $A(x) = 80x$ et $B(x) = 900 + 50x$. Cherchons le nombre de maillots pour lequel les tarifs sont égaux :
 
@@ -153,13 +160,13 @@ $$30x = 900$$
 
 $$x = 30$$
 
-Les deux tarifs sont égaux pour 30 maillots ; au-delà de 30, le tarif de l'entreprise B devient inférieur à celui de l'entreprise A (par exemple pour 35 maillots : $A = 2\,800$ € et $B = 2\,650$ €).
+Les deux tarifs sont égaux pour 30 maillots. Chaque maillot supplémentaire coûte 50 € chez B et 80 € chez A. Au-delà de 30 maillots, l'avantage de B augmente donc de 30 € par maillot. Pour 35 maillots, par exemple, $A = 2\,800$ € et $B = 2\,650$ €.
 
 **Pour une commande de 35 à 50 maillots, l'entreprise B propose le tarif le plus avantageux.**
 
 ## Exercice 4 (16 points)
 
-### Q18
+### Q18 (question 1)
 #### Solution
 On part de la position de l'avatar à la sortie de la mêlée, le point de coordonnées (20 ; 20). Le programme 3 enchaîne quatre déplacements :
 
@@ -170,7 +177,7 @@ On part de la position de l'avatar à la sortie de la mêlée, le point de coord
 
 Le chemin tracé à main levée sur l'annexe 3 est donc la ligne en escalier joignant (20 ; 20) → (100 ; 20) → (100 ; 100) → (200 ; 100) → (200 ; 120). Il s'arrête sur la croix située au point (200 ; 120).
 
-### Q19
+### Q19 (question 2)
 #### Solution
 **Le programme qui permet à l'avatar de gagner est le programme 2.**
 
@@ -180,7 +187,7 @@ Les programmes 1 et 3 ne permettent pas de gagner : leurs chemins s'arrêtent re
 
 ## Exercice 5 (19 points)
 
-### Q20
+### Q20 (question 1)
 #### Solution
 D'après la figure, le point D est situé sur le côté gauche du rectangle, à 15 m du coin inférieur gauche, et la hauteur totale du terrain est de 35 m :
 
@@ -188,7 +195,7 @@ $$BD = 35 - 15 = 20$$
 
 **La longueur du segment [BD] est 20 m.**
 
-### Q21
+### Q21 (question 2)
 #### Solution
 Les distances horizontales se lisent sur le bord bas du rectangle : le pied de la verticale issue de C est à 22 m du coin inférieur gauche et le pied de la verticale issue de O est à 10 m du coin inférieur droit. La largeur totale du rectangle étant 50 m :
 
@@ -206,24 +213,30 @@ $$\frac{OC}{OD} = \frac{AC}{BD}$$
 
 ### Q23 (question 3.b)
 #### Solution
-Le point D est sur le bord gauche du rectangle et le pied de la verticale issue de O est à 10 m du bord droit, de largeur 50 m : $OD = 50 - 10 = 40$ m.
+Le rectangle mesure 50 m de large. Comme D est sur le bord gauche et O à 10 m du bord droit, $OD = 50 - 10 = 40$ m.
 
 D'après le théorème de Thalès (égalité de la question 3.a) :
 
 $$\frac{OC}{OD} = \frac{AC}{BD}$$
 
-d'où, en utilisant le produit en croix :
+On effectue le produit en croix, puis on divise les deux membres par $OD$.
 
-$$AC = \frac{OC \times BD}{OD}$$
-
-$$AC = \frac{18 \times 20}{40} = \frac{360}{40} = 9$$
+$$
+\begin{aligned}
+OD \times AC &= OC \times BD \\
+AC &= \frac{OC \times BD}{OD} \\
+   &= \frac{18 \times 20}{40} \\
+   &= \frac{360}{40} \\
+   &= 9.
+\end{aligned}
+$$
 
 **La longueur du segment [AC] est 9 m.**
 
 ## Bilan
 
 - **Exercice 1 (QCM)** : $\dfrac{28}{64}$ ; $8 \times 5 \div 17$ ; 8 joueurs ; 5 449 cm³ ; 60,80 €.
-- **Exercice 2** : équitation 664 000 licenciés ; total vérifié 5 162 000 ; moyenne $5\,162\,000 \div 7 \approx 737\,429$ (affirmation exacte) ; rugby $\approx 5{,}5\ \%$ ; 126 960 nouveaux licenciés pour atteindre 8 %.
+- **Exercice 2** : équitation 664 000 licenciés ; total vérifié 5 162 000 ; moyenne $5\,162\,000 \div 7 \approx 737\,429$ (arrondi à l'unité) ; rugby $\approx 5{,}5\ \%$ ; 126 960 nouveaux licenciés pour atteindre 8 %.
 - **Exercice 3** : 20 maillots coûtent 1 600 € chez A et 1 900 € chez B (lecture graphique) ; tarif de A : $80 \times x$ ; tableau K(0 ; 0), L(20 ; 1 600), M(30 ; 2 400), N(60 ; 4 800) ; les tarifs sont égaux à 30 maillots, l'entreprise B est la plus avantageuse de 35 à 50 maillots.
 - **Exercice 4** : chemin du programme 3 : (20 ; 20) → (100 ; 20) → (100 ; 100) → (200 ; 100) → (200 ; 120) ; le programme gagnant est le programme 2, dont le chemin entre dans la zone grisée en évitant toutes les croix.
 - **Exercice 5** : $BD = 20$ m ; $OC = 50 - 22 - 10 = 18$ m ; bonne égalité de Thalès $\dfrac{OC}{OD} = \dfrac{AC}{BD}$ ; $AC = \dfrac{18 \times 20}{40} = 9$ m.

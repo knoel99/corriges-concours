@@ -1,8 +1,10 @@
-# Bac technologique STL — Mathématiques — Métropole — Antilles-Guyane Biotechnologies 2025 · Corrigé guidé
+# Bac technologique STL — Biochimie, Biologie et Biotechnologies — Métropole et Antilles-Guyane 2025 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · Claude Opus 5.5 Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -15,11 +17,11 @@
 
 **Compétences évaluées** et leur poids (page de garde) : C1 analyser un document (2 pts), C2 effectuer des calculs (2 pts), C3 interpréter des données (5 pts), C4 argumenter un choix technique (5 pts), C5 élaborer une synthèse (5 pts), C6 communiquer à l'écrit (1 pt). Beaucoup de points se jouent donc sur **l'argumentation** (Q4, Q5, Q7, Q11, Q12) et la **synthèse** (Q16, Q17), pas seulement sur le calcul.
 
-**Difficulté et gestion du temps** : sujet de difficulté modérée, très guidé par les documents. Les deux seuls calculs (Q3 : temps de génération ; Q14 : vitesse initiale) sont rapides et rapportent des points sûrs — ne pas les manquer. Les questions d'argumentation demandent d'**exploiter explicitement les données** des documents (chiffres, courbes), pas de réciter le cours. Réserver environ 2 h 30 à la partie I et 30 min à la synthèse Q17.
+**Difficulté et gestion du temps** : sujet de difficulté modérée, très guidé par les documents. Les deux calculs demandés en Q3 et Q14 sont rapides une fois les points bien repérés sur les courbes. Les questions d'argumentation demandent d'**exploiter explicitement les données** des documents (chiffres, courbes), pas de réciter le cours. Réserver environ 2 h 30 à la partie I et 30 min à la synthèse Q17.
 
 **Questions à ne pas laisser passer** : Q1 (lecture directe du tableau), Q3 et Q14 (calculs courts), Q7 et Q9 (logique de la sélection), Q11–Q12 (spectre et sens d'évolution), Q15 (comparaison de deux $v_{\max}$).
 
-**Limite de la source** : les données chiffrées proviennent de graphiques et de schémas (documents 2, 4, 5, 6, 7) lus sur le PDF ; elles sont signalées comme **lectures graphiques**. La méthode reste exacte ; la revue détaille les incertitudes de lecture.
+**Limite de la source** : les données chiffrées proviennent de graphiques et de schémas (documents 2, 4, 5, 6, 7) lus sur le PDF ; elles sont signalées comme **lectures graphiques**. La méthode reste exacte.
 
 ## Partie I — Questionnement scientifique et technologique
 
@@ -29,7 +31,7 @@ Cette partie suit toute la chaîne de la bioproduction. **Rappels de cours.** *T
 
 ### Q1
 > [!INDICATION]
-> Un milieu **trouble** après incubation signale une croissance (biomasse formée) ; un milieu **limpide** signale l'absence de croissance. Repérer, pour chaque bactérie, le(s) seul(s) milieu/condition troubles.
+> Un milieu **trouble** après incubation signale une croissance (biomasse formée) ; un milieu **limpide** signale l'absence de croissance. Repérer, pour chaque bactérie, les conditions dans lesquelles le milieu devient trouble.
 
 > [!INDICATION]
 > Lire alors, dans ce milieu, la source d'énergie et la source de carbone, puis les croiser avec le tableau des types trophiques (document 1, bas de page).
@@ -37,25 +39,25 @@ Cette partie suit toute la chaîne de la bioproduction. **Rappels de cours.** *T
 #### Solution
 Pour ***C. metallidurans***, seul le **milieu C en anaérobiose** est trouble : source d'énergie = **nitrates** (composé chimique → chimio-), source de carbone = **$\mathrm{CO_2}$** (minérale → -autotrophe), à **30 °C en anaérobiose**.
 
-$$\boxed{\text{*C. metallidurans* : chimioautotrophe}}$$
+$$\boxed{\textit{C. metallidurans}\text{ : chimioautotrophe}}$$
 
 Pour ***E. coli***, seul le **milieu B** est trouble (aérobiose et anaérobiose) : source d'énergie et de carbone = **glucose** (chimique et organique), à **37 °C**.
 
-$$\boxed{\text{*E. coli* : chimiohétérotrophe}}$$
+$$\boxed{\textit{E. coli}\text{ : chimiohétérotrophe}}$$
 
 > [!METHODE]
 > Pour nommer un type trophique, répondre à deux questions dans l'ordre : « d'où vient l'énergie ? » (lumière/chimie) puis « d'où vient le carbone ? » (minéral/organique). Les deux réponses se combinent en un seul mot.
 
 ### Q2
 > [!INDICATION]
-> La phase exponentielle est la portion où $\ln D$ varie **linéairement** avec le temps (droite). Repérer où la courbe du document 2 cesse d'être plate (fin de latence) et où elle cesse d'être rectiligne (début du ralentissement).
+> La phase exponentielle est la portion où $\ln D$ varie **linéairement** avec le temps (droite). Comparer les hausses de $\ln D$ sur des intervalles successifs de 15 min dans le document 2.
 
 #### Solution
-La partie rectiligne de $\ln D = f(t)$ s'étend d'environ :
+Sur le document 2, on repère la partie rectiligne croissante de la courbe $\ln D = f(t)$.
 
-$$\boxed{t_{\text{début}} \approx 60\ \text{min} \qquad \text{à} \qquad t_{\text{fin}} \approx 135\ \text{min}}$$
+$$\boxed{t_{\text{début}} \approx 75\ \text{min} \qquad \text{à} \qquad t_{\text{fin}} \approx 135\ \text{min}}$$
 
-Avant 60 min, $\ln D$ est quasi constant (latence) ; après 135 min, la pente diminue (ralentissement) puis s'annule (phase stationnaire).
+De 60 à 75 min, $\ln D$ augmente d'environ $0{,}25$. De 75 à 135 min, il augmente régulièrement de $0{,}45$ toutes les 15 min. Après 135 min, la croissance ralentit.
 
 > [!PIEGE]
 > C'est bien $\ln D$ (et non $D$) qui est linéaire en phase exponentielle : la droite sur le graphe **est** le critère de la phase exponentielle. Ne pas chercher une portion « droite » sur une courbe de $D$ brute.
@@ -70,15 +72,29 @@ Avant 60 min, $\ln D$ est quasi constant (latence) ; après 135 min, la pente di
 #### Solution
 Avec deux points de la partie rectiligne, $(t_1 = 75\ \text{min}\,;\ \ln D_1 = -0{,}45)$ et $(t_2 = 135\ \text{min}\,;\ \ln D_2 = 1{,}35)$ :
 
-$$\mu_{\text{expo}} = \frac{\ln D_2 - \ln D_1}{t_2 - t_1} = \frac{1{,}35 - (-0{,}45)}{135 - 75} = 0{,}030\ \text{min}^{-1}$$
+$$
+\begin{aligned}
+\mu_{\text{expo}} &= \frac{\ln D_2 - \ln D_1}{t_2 - t_1} \\
+&\approx \frac{1{,}35 - (-0{,}45)}{135 - 75}\ \text{min}^{-1} \\
+&= 0{,}030\ \text{min}^{-1}
+\end{aligned}
+$$
 
-$$G = \frac{\ln 2}{\mu_{\text{expo}}} = \frac{0{,}693}{0{,}030} \approx 23\ \text{min}$$
+$$
+\begin{aligned}
+G &= \frac{\ln 2}{\mu_{\text{expo}}} \\
+&\approx \frac{\ln 2}{0{,}030}\ \text{min} \\
+&\approx 23{,}1\ \text{min}
+\end{aligned}
+$$
 
-Comparaison avec *C. metallidurans* ($G = 128\ \text{h} = 7680\ \text{min}$) :
+Pour *C. metallidurans*, le temps de génération vaut $(128 \pm 12)\ \text{h}$, soit $(7\,680 \pm 720)\ \text{min}$. En prenant la valeur centrale, on obtient
 
-$$\frac{7680}{23} \approx 3{,}3\times 10^{2}$$
+$$\frac{G_{\textit{C. metallidurans}}}{G_{\textit{E. coli}}} \approx \frac{7\,680}{23{,}1} \approx 3{,}3\times 10^{2}.$$
 
-$$\boxed{G_{\text{*E. coli*}} \approx 23\ \text{min, soit} \approx 330 \text{ fois plus court que celui de *C. metallidurans*}}$$
+$$\boxed{G_{\textit{E. coli}} \approx 23\ \text{min}}$$
+
+Le temps de génération d'*E. coli* est donc environ **330 fois plus court** que celui de *C. metallidurans*.
 
 > [!METHODE]
 > Temps de génération = temps pour que la population double. La relation $G = \ln 2 / \mu$ vient de $D(t) = D_0\,\mathrm{e}^{\mu t}$ : doubler $D$ demande $\mu\,G = \ln 2$.
@@ -93,20 +109,19 @@ $$\boxed{G_{\text{*E. coli*}} \approx 23\ \text{min, soit} \approx 330 \text{ fo
 #### Solution
 Les critères sont : chimiohétérotrophe (culture facile), croissance rapide, biomasse importante, rendement élevé. *E. coli* :
 
-- est **chimiohétérotrophe** (Q1) : culture facilitée (glucose seul comme source de carbone et d'énergie, croissance en aérobiose, pas de $\mathrm{CO_2}$ ni de nitrates) ; *C. metallidurans*, chimioautotrophe et anaérobie, est bien plus contraignante ;
-- a une **croissance très rapide** ($G \approx 23\ \text{min}$ contre 128 h, Q3) ;
-- produit donc une **biomasse importante** en peu de temps.
+- est **chimiohétérotrophe** (Q1) : culture facilitée (glucose seul comme source de carbone et d'énergie, croissance possible avec ou sans dioxygène) ; *C. metallidurans*, chimioautotrophe et anaérobie dans les conditions testées, est bien plus contraignante ;
+- a une **croissance très rapide** ($G \approx 23\ \text{min}$ contre 128 h, Q3).
 
-Trois critères sur quatre sont déjà remplis. *E. coli* ne produisant pas naturellement la mercure-réductase, il reste à lui introduire le gène *merA* pour obtenir un **rendement de production élevé** : d'où l'étape suivante de construction d'une souche recombinante.
+La croissance rapide d'*E. coli* favorise l'accumulation de biomasse. Les documents 1 et 2 ne permettent toutefois de comparer ni la biomasse finale ni le rendement de production de l'enzyme.
 
-$$\boxed{\text{*E. coli* est le meilleur modèle à modifier pour produire industriellement l'enzyme.}}$$
+**La facilité de culture et la rapidité de croissance justifient le choix d'*E. coli*.** L'introduction du gène *merA* vise à lui faire produire la mercure-réductase.
 
-> [!JURY]
+> [!METHODE]
 > Dans une question « argumenter un choix » (C4), chaque argument doit **s'appuyer sur une donnée** du sujet (le $G$ calculé, le type trophique lu) : une affirmation générale non reliée aux documents ne vaut pas argument.
 
 **2. Mise au point d'une souche recombinante d'*E. coli***
 
-**Rappels de cours.** Une **enzyme de restriction** coupe l'ADN à une **séquence palindromique** précise ; EcoRI coupe GAATTC et laisse des **extrémités cohésives** (simple-brin complémentaires, « bouts collants »). Un **vecteur d'expression** (plasmide) porte une origine de réplication, un **gène de sélection** (ici $\mathrm{Kan^{R}}$) et un **site de clonage multiple**. La **ligase** soude des extrémités appariées. La **transformation** fait entrer un plasmide dans une bactérie ; on sélectionne ensuite les transformées sur **antibiotique**.
+**Rappels de cours.** Les **enzymes de restriction** du document 3 reconnaissent chacune une **séquence palindromique** précise. EcoRI coupe GAATTC et laisse des **extrémités cohésives** (« bouts collants »). Un **vecteur d'expression** (plasmide) porte une origine de réplication, un **gène de sélection** (ici $\mathrm{Kan^{R}}$) et un **site de clonage multiple**. La **ligase** soude des extrémités appariées. La **transformation** fait entrer un plasmide dans une bactérie ; on sélectionne ensuite les transformées sur **antibiotique**.
 
 *2.1. Construction du plasmide recombinant*
 
@@ -127,26 +142,29 @@ Ajouter un site EcoRI **de part et d'autre** de *merA* permet, après digestion,
 
 ### Q6
 > [!INDICATION]
-> Après digestion par EcoRI, le plasmide et l'insert ont-ils des extrémités identiques ou différentes à leurs deux bouts ? Qu'est-ce que cela autorise lors de la ligation (le vecteur peut-il se refermer seul ? l'insert peut-il entrer dans les deux sens ?).
+> Après digestion par EcoRI, le plasmide et l'insert ont-ils des extrémités identiques ou différentes à leurs deux bouts ? Qu'est-ce que cela autorise lors de la ligation ?
 
 #### Solution
 Les deux extrémités du plasmide linéarisé et celles de l'amplicon sont **toutes des extrémités cohésives EcoRI identiques** : elles peuvent s'apparier entre elles de plusieurs manières. On obtient au moins trois plasmides :
 
 ```text
 (1) Plasmide refermé SANS insert
-    [pET-28a] --EcoRI~EcoRI-- (les deux extrémités du vecteur se religuent)
+    ┌───────────── EcoRI ──────────────┐
+    └──────────── pET-28a ─────────────┘
 
 (2) Plasmide recombinant, insert merA en sens DIRECT
-    [pET-28a]--EcoRI-->[ merA ]-->EcoRI--[pET-28a]
+    ┌─── EcoRI ──[ merA → ]── EcoRI ───┐
+    └──────────── pET-28a ─────────────┘
 
 (3) Plasmide recombinant, insert merA en sens INVERSE
-    [pET-28a]--EcoRI-->[ Arem ]-->EcoRI--[pET-28a]
+    ┌─── EcoRI ──[ ← merA ]── EcoRI ───┐
+    └──────────── pET-28a ─────────────┘
 ```
 
 Comme les extrémités sont identiques, rien n'oriente l'insert ni n'empêche le vecteur de se refermer sur lui-même : **au moins trois plasmides** (vide, recombinant sens, recombinant antisens).
 
 > [!METHODE]
-> Digérer vecteur et insert par **une seule** enzyme donne des extrémités identiques partout : pratique, mais cela autorise la religation du vecteur et l'insertion dans les deux sens. Utiliser **deux** enzymes différentes aux deux bornes (clonage orienté) éviterait ces produits parasites — ce n'est pas le choix ici.
+> Sur le schéma, chaque boucle représente un seul plasmide. Garder le vecteur dans la même position et comparer le sens des flèches qui indiquent l'orientation de *merA*.
 
 *2.2. Transformation d'E. coli et sélection*
 
@@ -155,7 +173,7 @@ Comme les extrémités sont identiques, rien n'oriente l'insert ni n'empêche le
 > Quel gène porte le plasmide (document 3) ? *E. coli* est-elle naturellement sensible ou résistante à la kanamycine (énoncé) ? Qui survit sur un milieu contenant cet antibiotique ?
 
 #### Solution
-*E. coli* est **naturellement sensible** à la kanamycine, et pET-28a porte le gène **$\mathrm{Kan^{R}}$** de résistance. Sur un milieu supplémenté en kanamycine, seules **les bactéries ayant intégré un plasmide** (donc $\mathrm{Kan^{R}}$) survivent et cultivent ; les non-transformées sont éliminées.
+*E. coli* est **naturellement sensible** à la kanamycine, et pET-28a porte le gène **$\mathrm{Kan^{R}}$** de résistance. Sur le milieu supplémenté en kanamycine, les bactéries ayant **reçu le plasmide** peuvent se multiplier. Les bactéries non transformées, restées sensibles, ne forment pas de colonies.
 
 $$\boxed{\text{La kanamycine sélectionne les bactéries ayant reçu un plasmide.}}$$
 
@@ -167,34 +185,28 @@ $$\boxed{\text{La kanamycine sélectionne les bactéries ayant reçu un plasmide
 > Les amorces ciblent *merA* : une bande à 741 pb n'apparaît que si *merA* est présent (plasmide recombinant). Lire, piste par piste, la présence ou l'absence de bande à ~741 pb sur l'électrophorégramme (document 4).
 
 #### Solution
-Un amplicon de **741 pb** n'est produit que si la colonie contient *merA* (plasmide recombinant). Lecture du gel :
+Un amplicon de **741 pb** est attendu si la colonie contient *merA* (document 4).
 
-| Dépôt | Bande ≈ 741 pb ? | Conclusion |
-|---|---|---|
-| Colonie 1 | oui | recombinant **présent** |
-| Colonie 2 | non | recombinant **absent** |
-| Colonie 3 | oui | recombinant **présent** |
-| Colonie 4 | non | recombinant **absent** |
-| 5 (contrôle) | non | témoin négatif valide |
+- **Piste 5 (témoin sans suspension bactérienne)**. Aucune bande n'est visible. Le témoin ne révèle donc aucune contamination détectable du mélange.
+- **Pistes 1 et 3**. La bande proche du repère de 750 pb est compatible avec les 741 pb attendues. On en déduit la **présence du plasmide recombinant** dans les colonies 1 et 3.
+- **Pistes 2 et 4**. Aucune bande n'est visible. Le plasmide recombinant est **présumé absent** des colonies 2 et 4, sous réserve que l'amplification ait bien fonctionné pour chacune.
 
-$$\boxed{\text{Colonies 1 et 3 : plasmide recombinant présent ; colonies 2 et 4 : absent.}}$$
-
-L'absence de bande dans le contrôle (sans ADN) confirme l'absence de contamination.
+Les deux amorces ciblent une région interne de *merA*. La présence de la bande ne renseigne donc ni sur l'orientation de l'insert ni sur la production de l'enzyme.
 
 > [!METHODE]
-> Un **contrôle négatif** sans matrice doit rester **vierge** : s'il présentait une bande, toute l'expérience serait invalidée (contamination). Toujours vérifier le témoin avant d'interpréter les pistes.
+> Le témoin négatif renseigne sur une éventuelle contamination du mélange. À lui seul, il ne garantit pas que l'amplification a fonctionné dans chaque échantillon.
 
 ### Q9
 > [!INDICATION]
-> Rapprocher la Q7 (la kanamycine sélectionne tout plasmide $\mathrm{Kan^{R}}$) et la Q6 (le vecteur peut se refermer **sans** insert). Que contient une bactérie résistante mais sans *merA* ?
+> Rapprocher les Q6 et Q7. La résistance à la kanamycine et la bande attendue sur le gel dépendent-elles du même gène ?
 
 #### Solution
 La kanamycine sélectionne toute bactérie portant un plasmide $\mathrm{Kan^{R}}$, **recombinant ou non** (Q7). Or le vecteur a pu se **refermer sans l'insert** (plasmide vide de la Q6) : il garde $\mathrm{Kan^{R}}$ mais ne contient pas *merA*.
 
-Les bactéries ayant reçu ce **plasmide vide** sont donc résistantes (elles cultivent sur kanamycine), mais la PCR, qui cible *merA*, **ne donne aucun amplicon de 741 pb** : pas de bande caractéristique (cas des colonies 2 et 4).
+Les bactéries ayant reçu ce **plasmide vide** sont donc résistantes (elles se développent sur kanamycine), mais la PCR, qui cible *merA*, **ne donne aucun amplicon de 741 pb** : pas de bande caractéristique. Cela peut expliquer les résultats observés pour les colonies 2 et 4.
 
 > [!PIEGE]
-> Ne pas répondre « ce sont des contaminants » ou « des mutants » : ce sont des bactéries **bien transformées**, mais par le **vecteur refermé sans insert**. La réponse réutilise directement la Q6.
+> L'absence de bande ne suffit pas à identifier le plasmide. Le vecteur refermé sans insert de la Q6 fournit une explication compatible avec les deux observations.
 
 **3. Purification et caractérisation de l'enzyme**
 
@@ -205,7 +217,7 @@ Les bactéries ayant reçu ce **plasmide vide** sont donc résistantes (elles cu
 > Identifier le ligand immobilisé (un anticorps anti-mercure-réductase). À chaque étape, demander : qui reste fixé sur la colonne, qui part dans la fraction recueillie ?
 
 > [!INDICATION]
-> Suivre les trois étapes du document 5 : passage du surnageant (fixation), lavage, puis élution par un compétiteur. Préciser la composition de chaque fraction.
+> Suivre les symboles de la légende du document 5. Quel symbole apparaît à l'étape 3 dans la colonne et lesquels retrouve-t-on dans les fractions A, B et C ?
 
 #### Solution
 Le ligand immobilisé est un **fragment d'anticorps** dirigé contre la mercure-réductase. Le surnageant de lyse (enzyme + contaminants) est déposé en haut de la colonne.
@@ -215,12 +227,12 @@ Le ligand immobilisé est un **fragment d'anticorps** dirigé contre la mercure-
 - **Étape 2 — lavage** : un tampon entraîne les contaminants restés non spécifiquement retenus, sans décrocher l'enzyme.
   *Fraction B : les contaminants résiduels (sans l'enzyme).*
 - **Étape 3 — élution** : l'ajout d'un **compétiteur** déplace la mercure-réductase de l'anticorps.
-  *Fraction C : la mercure-réductase purifiée (avec le compétiteur).*
+  *La fraction C contient la mercure-réductase purifiée. Le document 5 ne représente que l'enzyme dans cette fraction.*
 
 $$\boxed{\text{L'enzyme purifiée est recueillie à l'étape 3 ; les contaminants sont éliminés aux étapes 1 et 2.}}$$
 
 > [!METHODE]
-> Logique universelle d'une chromatographie d'affinité : **fixer** la cible (les contaminants partent) → **laver** (les derniers contaminants partent) → **éluer** (la cible part, purifiée). Les fractions recueillies aux deux premières étapes contiennent les indésirables, la dernière contient le produit voulu.
+> Dans le document 5, on retrouve trois étapes. Il faut **fixer** la cible (les contaminants partent) → **laver** (les derniers contaminants partent) → **éluer** (la cible part, purifiée). Les fractions recueillies aux deux premières étapes contiennent les indésirables, la dernière contient le produit voulu.
 
 ### Q11
 > [!INDICATION]
@@ -229,9 +241,9 @@ $$\boxed{\text{L'enzyme purifiée est recueillie à l'étape 3 ; les contaminant
 #### Solution
 Sur le spectre, à **340 nm** seul le **NADPH** absorbe (NADP⁺ ≈ 0) ; à **260 nm**, **les deux** formes absorbent fortement.
 
-La réaction consomme le NADPH et produit le NADP⁺. À 340 nm, la variation d'absorbance ne dépend donc **que du NADPH** : le suivi y est **spécifique**. À 260 nm, l'absorbance mélangerait les deux formes (somme peu variable) et ne renseignerait pas sur la consommation du NADPH.
+La réaction consomme le NADPH et produit le NADP⁺. À 340 nm, la variation d'absorbance ne dépend donc **que du NADPH** : le suivi y est **spécifique**. À 260 nm, l'absorbance mélangerait les deux formes (somme peu variable) et le suivi du NADPH serait moins sensible et moins spécifique.
 
-$$\boxed{\text{340 nm : seul le NADPH y absorbe → suivi spécifique de sa disparition.}}$$
+$$\boxed{\text{À 340 nm, seul le NADPH absorbe, ce qui permet de suivre sa disparition.}}$$
 
 ### Q12
 > [!INDICATION]
@@ -253,15 +265,15 @@ $$\boxed{c(\mathrm{NADPH}) \text{ et l'absorbance à 340 nm décroissent toutes 
 
 ### Q13
 > [!INDICATION]
-> La « période initiale » est le début de la courbe, là où $c(\mathrm{NADPH})$ décroît de façon **linéaire** (vitesse constante, maximale). Lire jusqu'où la courbe du document 6 reste rectiligne.
+> La « période initiale » est le début de la courbe, là où $c(\mathrm{NADPH})$ décroît de façon **linéaire** (vitesse pratiquement constante). Lire jusqu'où la courbe du document 6 reste rectiligne.
 
 #### Solution
-La portion rectiligne de début de cinétique s'étend du temps 0 jusqu'à l'infléchissement de la courbe, soit :
+Sur le graphique du document 6, les trois premières demi-minutes donnent des baisses presque égales de la concentration en NADPH, d'environ $0{,}055$, $0{,}055$ et $0{,}060\ \mathrm{mmol}\cdot\mathrm{L}^{-1}$. Entre 1,5 et 2 min, la concentration passe de $0{,}08$ à environ $0{,}05\ \mathrm{mmol}\cdot\mathrm{L}^{-1}$. La pente devient alors moins forte. La période initiale correspond à la première portion, pratiquement rectiligne.
 
-$$\boxed{\Delta t_{\text{initiale}} \approx 2\ \text{min}}$$
+$$\boxed{\Delta t_{\text{initiale}} \approx 1{,}5\ \text{min}}$$
 
 > [!METHODE]
-> On mesure toujours une vitesse **initiale** sur la portion où la courbe est droite : au-delà, la pente diminue (substrat consommé) et la vitesse n'est plus représentative de l'activité maximale.
+> La vitesse initiale $v_i$ se déduit de la pente au début d'un essai. La vitesse initiale **maximale** correspond au palier obtenu quand on fait varier la concentration en substrat (Q15).
 
 ### Q14
 > [!INDICATION]
@@ -274,13 +286,23 @@ $$v_i = \left| \frac{\Delta c}{\Delta t} \right|$$
 
 **Aux unités** :
 
-$$[v_i] = \frac{\mathrm{mmol·L}^{-1}}{\mathrm{min}} = \mathrm{mmol·L}^{-1}\mathrm{·min}^{-1}$$
+$$
+\begin{aligned}
+{[v_i]} &= \frac{\mathrm{mmol}\cdot\mathrm{L}^{-1}}{\mathrm{min}} \\
+&= \mathrm{mmol}\cdot\mathrm{L}^{-1}\cdot\mathrm{min}^{-1}
+\end{aligned}
+$$
 
-**Aux valeurs numériques**, entre $(0\ \text{min}\,;\ 0{,}25\ \mathrm{mmol·L}^{-1})$ et $(2\ \text{min}\,;\ 0{,}08\ \mathrm{mmol·L}^{-1})$ :
+**Aux valeurs numériques**, entre $(0\ \text{min}\,;\ 0{,}25\ \mathrm{mmol}\cdot\mathrm{L}^{-1})$ et $(1{,}5\ \text{min}\,;\ 0{,}08\ \mathrm{mmol}\cdot\mathrm{L}^{-1})$ :
 
-$$v_i = \left| \frac{0{,}08 - 0{,}25}{2 - 0} \right| = \frac{0{,}17}{2}$$
+$$
+\begin{aligned}
+v_i &\approx \left|\frac{0{,}08 - 0{,}25}{1{,}5 - 0}\right|\ \mathrm{mmol}\cdot\mathrm{L}^{-1}\cdot\mathrm{min}^{-1} \\
+&= \frac{0{,}17}{1{,}5}\ \mathrm{mmol}\cdot\mathrm{L}^{-1}\cdot\mathrm{min}^{-1}
+\end{aligned}
+$$
 
-$$\boxed{v_i \approx 0{,}085\ \mathrm{mmol·L}^{-1}\mathrm{·min}^{-1}}$$
+$$\boxed{v_i \approx 0{,}113\ \mathrm{mmol}\cdot\mathrm{L}^{-1}\cdot\mathrm{min}^{-1}}$$
 
 > [!PIEGE]
 > La valeur absolue est indispensable : $\Delta c$ est négatif (la concentration diminue), mais une vitesse s'exprime par un nombre **positif**.
@@ -290,24 +312,24 @@ $$\boxed{v_i \approx 0{,}085\ \mathrm{mmol·L}^{-1}\mathrm{·min}^{-1}}$$
 > Sur le document 7, $v_i$ augmente puis plafonne : que représente ce palier ? Lire son ordonnée, puis comparer à la valeur donnée pour *C. metallidurans*.
 
 #### Solution
-Le palier de la courbe $v_i = f(c(\mathrm{Hg}^{2+}))$ correspond à la **vitesse maximale** $v_{\max}$ (sites actifs saturés) :
+Le palier de la courbe $v_i = f(c(\mathrm{Hg}^{2+}))$ correspond à la **vitesse initiale maximale** $v_{\max}$ (sites actifs saturés) :
 
-$$\boxed{v_{\max} \approx 0{,}165\ \mathrm{mmol·L}^{-1}\mathrm{·min}^{-1}}$$
+$$\boxed{v_{\max} \approx 0{,}165\ \mathrm{mmol}\cdot\mathrm{L}^{-1}\cdot\mathrm{min}^{-1}}$$
 
-Comparaison avec l'enzyme de *C. metallidurans* ($v_{\max} = 0{,}134\ \mathrm{mmol·L}^{-1}\mathrm{·min}^{-1}$) :
+Comparaison avec l'enzyme de *C. metallidurans* ($v_{\max} = 0{,}134\ \mathrm{mmol}\cdot\mathrm{L}^{-1}\cdot\mathrm{min}^{-1}$) :
 
-$$0{,}165\ \mathrm{mmol·L}^{-1}\mathrm{·min}^{-1} > 0{,}134\ \mathrm{mmol·L}^{-1}\mathrm{·min}^{-1}$$
+$$0{,}165\ \mathrm{mmol}\cdot\mathrm{L}^{-1}\cdot\mathrm{min}^{-1} > 0{,}134\ \mathrm{mmol}\cdot\mathrm{L}^{-1}\cdot\mathrm{min}^{-1}$$
 
-La $v_{\max}$ de l'enzyme recombinante d'*E. coli* est **au moins égale, voire légèrement supérieure** : l'enzyme produite par *E. coli* est **pleinement fonctionnelle et aussi efficace** que l'enzyme native. La bioproduction est validée.
+La vitesse initiale maximale de l'extrait d'*E. coli* dépasse celle de l'extrait de *C. metallidurans* d'environ $23\,\%$, car $(0{,}165-0{,}134)/0{,}134 \approx 0{,}23$. **La mercure-réductase recombinante est fonctionnelle et la préparation recombinante est plus active dans les conditions de l'essai.**
 
-> [!JURY]
-> La conclusion attendue (C3) n'est pas seulement « $v_{\max}$ vaut 0,165 » : il faut **comparer** explicitement les deux valeurs et en tirer que l'enzyme recombinante n'a rien perdu de son efficacité — c'est le but de toute la démarche.
+> [!METHODE]
+> La comparaison porte sur les deux préparations testées. Sans connaître la quantité d'enzyme dans chaque essai, on ne peut pas conclure qu'une molécule d'enzyme est intrinsèquement plus efficace que l'autre.
 
 **BILAN**
 
 ### Q16
 > [!INDICATION]
-> Un diagramme opérationnel enchaîne les **étapes** de la démarche par des flèches, dans l'ordre chronologique. Reprendre les grandes étapes des parties 1 à 3 : choix du modèle → construction du plasmide → transformation/sélection → production → purification → caractérisation.
+> Un diagramme opérationnel enchaîne les **étapes** de la démarche par des flèches, dans l'ordre chronologique. Reprendre les grandes étapes des parties 1 à 3. Pour chaque étape, indiquer ce qu'elle permet d'obtenir.
 
 #### Solution
 ```text
@@ -333,7 +355,8 @@ La $v_{\max}$ de l'enzyme recombinante d'*E. coli* est **au moins égale, voire 
         │  Chromatographie d'affinité → enzyme purifiée
         ▼
  ÉTAPE 6 — CARACTÉRISATION
-   Mesurer l'activité : vi ≈ 0,085 ; vmax ≈ 0,165 mmol·L⁻¹·min⁻¹
+   Vitesse initiale ≈ 0,113 mmol·L⁻¹·min⁻¹
+   Vitesse initiale maximale ≈ 0,165 mmol·L⁻¹·min⁻¹
         ▼
    MERCURE-RÉDUCTASE RECOMBINANTE FONCTIONNELLE ET FACILE À PRODUIRE
 ```
@@ -343,27 +366,27 @@ La $v_{\max}$ de l'enzyme recombinante d'*E. coli* est **au moins égale, voire 
 
 ## Partie II — Question de synthèse
 
-Cette partie demande une **synthèse argumentée** (C5) à partir du seul document 8. **Rappel de méthode** : définir d'abord le terme central (bioremédiation), puis construire l'argumentation en confrontant les trois stratégies du document, pour justifier la combinaison (métaremédiation). Mobiliser les données chiffrées et les exemples du texte, sans recopier.
+Cette partie demande une **synthèse argumentée** (C5) fondée sur le document 8. L'exemple du mercure étudié en partie I peut illustrer le rôle des bactéries. **Rappel de méthode** : définir d'abord le terme central (bioremédiation), puis construire l'argumentation en reliant les rôles des organismes décrits dans le document. Mobiliser les données chiffrées et les exemples du texte, sans recopier.
 
 ### Q17
 > [!INDICATION]
-> Commencer par une **définition** de la bioremédiation (des êtres vivants pour dépolluer). Puis montrer, document 8 à l'appui, que chaque approche isolée (phyto-/mycoremédiation, valorisation) a des atouts **et** des limites, et que leur **combinaison** (plantes + champignons + bactéries) les dépasse.
+> Commencer par une **définition** de la bioremédiation. Quels organismes interviennent dans les exemples du document 8 et comment l'action des uns peut-elle favoriser celle des autres ?
 
 > [!INDICATION]
-> Points à faire dialoguer : le rôle respectif des plantes, des champignons et des bactéries ; le risque écologique de la phytoremédiation seule ; l'intérêt de la valorisation (éco-catalyse, économie circulaire) ; l'idée que la remédiation doit s'évaluer « au niveau d'un ensemble d'organismes ».
+> Points à faire dialoguer : le rôle respectif des plantes, des champignons et des bactéries ; le devenir des métaux accumulés dans les feuilles ; l'intérêt de la valorisation (éco-catalyse, économie circulaire) ; l'idée que la remédiation doit s'évaluer « au niveau d'un ensemble d'organismes ».
 
 #### Solution
-**Définition.** La **bioremédiation** est l'emploi d'organismes vivants (bactéries, champignons, plantes) pour **dégrader, extraire, immobiliser ou transformer des polluants** et dépolluer un sol ou une eau contaminés — comme la mercure-réductase qui transforme $\mathrm{Hg}^{2+}$ en $\mathrm{Hg}^{0}$ moins toxique.
+**Définition.** La **bioremédiation** est l'emploi d'organismes vivants (bactéries, champignons, plantes) pour **dégrader, extraire, immobiliser ou transformer des polluants** et dépolluer un sol ou une eau contaminés.
 
 **Argumentation.** Le document 8 présente trois stratégies complémentaires.
 
-La **phytoremédiation et la mycoremédiation assistées** associent des plantes, qui fixent et extraient les métaux lourds puis les accumulent dans leurs feuilles, à des **champignons mycorhiziens** qui apportent aux plantes eau et nutriments pour survivre en terre hostile. Résultat : près de **50 % d'élimination** de certains métaux en six mois. Mais la phytoremédiation seule comporte un **risque écologique** : les métaux stockés dans les feuilles peuvent repasser dans la chaîne alimentaire (faune herbivore, puis l'être humain).
+La **phytoremédiation et la mycoremédiation assistées** associent des plantes, qui fixent et extraient les métaux lourds puis les accumulent dans leurs feuilles, à des **champignons mycorhiziens** qui apportent aux plantes eau et nutriments pour survivre en terre hostile. Résultat : près de **50 % d'élimination** de certains métaux en six mois. L'accumulation foliaire comporte cependant un **risque écologique** : les métaux stockés dans les feuilles peuvent repasser dans la chaîne alimentaire (faune herbivore, puis l'être humain).
 
-La **valorisation** (travaux de C. Grison) répond en partie à cette limite : les feuilles chargées en métaux sont transformées en catalyseurs par **éco-catalyse**, réutilisés pour synthétiser des molécules d'intérêt. Le polluant devient une ressource (**économie circulaire**), ce qui rend la dépollution **durable**, contrairement aux méthodes mécaniques et chimiques, très coûteuses (plusieurs millions d'euros) et non durables.
+La **valorisation** étudiée par C. Grison donne un intérêt à la récolte des feuilles chargées en métaux. Les récolter avant qu'elles ne soient consommées limite le transfert des métaux aux herbivores. Réduites en poudre, ces feuilles servent de catalyseurs pour la synthèse de molécules d'intérêt. Cette **éco-catalyse** transforme un polluant en ressource dans une logique d'économie circulaire. C'est un atout pour la durée du projet, alors que les méthodes conventionnelles coûtent souvent plusieurs millions d'euros.
 
-La **métaremédiation** combine enfin **plantes, champignons et bactéries**. Les plantes adaptées aux milieux contaminés remodèlent le **microbiome de la rhizosphère** ; l'action conjointe des trois types d'organismes assure une **dégradation plus rapide et efficace** des molécules complexes. Chacun joue un rôle : les plantes extraient et concentrent, les champignons soutiennent et étendent le réseau racinaire, les bactéries (telle une souche productrice de mercure-réductase) transforment chimiquement les polluants.
+La **métaremédiation** combine **plantes, champignons et bactéries**. Les plantes adaptées au milieu contaminé influencent le **microbiome de la rhizosphère**, la zone du sol proche des racines. Les champignons facilitent la nutrition des plantes qui extraient les métaux. Certaines bactéries peuvent aussi transformer ces métaux, comme l'illustre la réduction de $\mathrm{Hg}^{2+}$ en $\mathrm{Hg}^{0}$ étudiée en partie I. L'élément mercure est conservé. Pour les polluants constitués de molécules complexes, le document 8 suggère que l'action conjointe des trois partenaires peut accélérer leur dégradation.
 
-**Conclusion.** En faisant coopérer des organismes complémentaires à l'échelle de l'écosystème entier — comme la dépollution se produit réellement dans la nature —, la métaremédiation **cumule les avantages de chaque approche tout en compensant leurs limites** (lenteur, transfert des métaux, coût). Elle offre ainsi une dépollution des métaux lourds à la fois **plus efficace, plus durable et économiquement valorisable** qu'une approche isolée.
+**Conclusion.** La métaremédiation est prometteuse parce que les organismes se complètent et que leurs interactions peuvent renforcer la dépollution. **Il faut donc évaluer l'efficacité de l'association sur le site contaminé.** Dans le cas des métaux, cette approche peut se prolonger par la valorisation des feuilles récoltées.
 
 > [!METHODE]
 > Structure d'une bonne synthèse (C5) : définir le terme clé → confronter les documents (ici les trois approches) en pesant atouts **et** limites → conclure par une prise de position justifiée. Chaque idée doit s'appuyer sur une donnée du texte (chiffre, exemple, auteur).
@@ -376,13 +399,13 @@ La **métaremédiation** combine enfin **plantes, champignons et bactéries**. L
 **Méthodes à retenir** :
 
 - **Types trophiques** : croiser source d'énergie (lumière/chimie) et source de carbone (minérale/organique) ; lire une croissance par le trouble du milieu (Q1).
-- **Croissance bactérienne** : la phase exponentielle est la **droite** de $\ln D = f(t)$ ; $\mu = $ pente ; temps de génération $G = \ln 2/\mu$ ; harmoniser les unités avant comparaison (Q2–Q3).
+- **Croissance bactérienne** : la phase exponentielle est la **droite** de $\ln D = f(t)$ ; $\mu$ est sa pente ; temps de génération $G = \ln 2/\mu$ ; harmoniser les unités avant comparaison (Q2–Q3).
 - **Génie génétique** : extrémités cohésives d'une enzyme de restriction, clonage dans un vecteur, gène de sélection ($\mathrm{Kan^{R}}$), transformation, PCR sur colonie et électrophorèse (amplicon ciblé) ; distinguer « sélectionner un plasmide » et « sélectionner le recombinant » (Q5–Q9).
 - **Purification** : logique fixer → laver → éluer d'une chromatographie d'affinité (Q10).
 - **Spectrophotométrie et cinétique** : choix de $\lambda$ selon l'espèce qui absorbe, Beer-Lambert, vitesse initiale sur la portion linéaire, $v_{\max}$ au palier (Q11–Q15).
 
-**Prérequis à revoir** : nomenclature des types trophiques ; courbe de croissance en milieu non renouvelé et calcul du temps de génération ; enzymes de restriction et clonage ; principe de la PCR et lecture d'un gel ; chromatographie d'affinité ; loi de Beer-Lambert ; cinétique enzymatique de Michaelis-Menten.
+**Prérequis à revoir** : nomenclature des types trophiques ; courbe de croissance en milieu non renouvelé et calcul du temps de génération ; enzymes de restriction et clonage ; principe de la PCR et lecture d'un gel ; chromatographie d'affinité ; loi de Beer-Lambert ; vitesse initiale et saturation de l'enzyme.
 
 **Questions classiques transposables** : lecture d'un type trophique dans un tableau de cultures (Q1) ; temps de génération à partir d'une courbe $\ln D = f(t)$ (Q3) ; rôle d'un gène de résistance dans une sélection (Q7) ; distinction vecteur vide / recombinant (Q9) ; choix d'une longueur d'onde de travail (Q11) ; détermination d'une $v_i$ et d'une $v_{\max}$ (Q14–Q15).
 
-**Limites** : les valeurs tirées des documents 2, 4, 6 et 7 sont des lectures graphiques (bornes de la phase exponentielle, $\mu$, $G$, bandes du gel, période initiale, $v_i$, $v_{\max}$) ; elles sont données à titre indicatif et la revue en précise les incertitudes.
+**Limites** : les valeurs tirées des documents 2, 4, 6 et 7 sont des lectures graphiques (bornes de la phase exponentielle, $\mu$, $G$, bandes du gel, période initiale, $v_i$, $v_{\max}$) ; elles sont données à titre indicatif.

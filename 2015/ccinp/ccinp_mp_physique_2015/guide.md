@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Physique du concours CCINP, filière MP, session 2015 (durée 4 h, **calculatrices interdites**, applications numériques approchées). Le sujet comporte **deux problèmes indépendants**, soit **73 questions** au total :
@@ -13,7 +15,7 @@
 
 **Difficulté et gestion du temps** : 4 h pour deux problèmes ; le problème I est très calculatoire mais guidé (les résultats intermédiaires mènent aux suivants), le problème II enchaîne des questions courtes d'optique géométrique puis deux expériences d'interférences. Questions rapides à ne pas manquer : I.1.b–c, I.2.b–d, I.4.b, I.5.a–b, I.9, II.1, II.2, II.5, II.7–II.8, II.13.e. Les questions de lecture de documents (I.3, I.4.a) se rédigent en 2–5 lignes directement à partir des annexes.
 
-**Limite de la source** : extraction texte sans OCR des figures 1 à 10 ni des documents réponse A1–F. Questions de tracé (II.3, II.4, II.9, II.11.a, II.15.a) : la méthode de tracé est donnée. Figures E et F illisibles : relations établies, aucune valeur graphique inventée. Géométrie de la figure 4 déduite de I.7.c/I.8.a (voir revue).
+**Tracés et lectures graphiques** : pour les questions de tracé (II.3, II.4, II.9, II.11.a, II.15.a), la construction à reporter sur le document réponse est décrite ; les valeurs relevées sur les figures E et F sont des lectures approchées.
 
 ## Problème I — Une autre voie vers la fusion thermonucléaire : les Z machines
 
@@ -25,13 +27,13 @@ Cette partie met en place l'inductance d'un câble coaxial, réutilisée dans to
 
 ### I.1.a
 > [!INDICATION]
-> Quelles sont les invariances de la distribution de courant (rotation autour de l'axe, translation selon l'axe) ? Quels plans sont plans de symétrie ou d'antisymétrie pour les trois composantes de $\vec{B}$ ?
+> Quelles sont les invariances de la distribution de courant (rotation autour de l'axe, translation selon l'axe) ? Quels plans passant par M sont plans de symétrie ou d'antisymétrie de la distribution de courant ?
 
 > [!INDICATION]
-> Un plan méridien (contenant l'axe et M) est un plan d'antisymétrie pour la composante orthoradiale : quel est le seul vecteur possible pour $\vec{B}(M)$ ?
+> Le plan méridien (contenant l'axe et M) est un plan de symétrie des courants : comment $\vec{B}(M)$, pseudo-vecteur, est-il orienté par rapport à un tel plan ?
 
 #### Solution
-Invariance par rotation autour de $z'z$ et par translation selon $z'z$ : $\vec{B}$ ne dépend que de $\rho$. Le plan méridien passant par M est plan de symétrie des composantes radiale et axiale (elles s'y conservent... à l'inverse, les plans perpendiculaires à l'axe imposent $B_z = 0$) et plan d'antisymétrie pour la composante orthoradiale : le champ est orthoradial et ne dépend que de $\rho$ :
+Invariance par rotation autour de $z'z$ et par translation selon $z'z$ : $\vec{B}$ ne dépend que de $\rho$. Le plan méridien $(M, \vec{e_\rho}, \vec{e_z})$ est un plan de symétrie de la distribution de courant : $\vec{B}(M)$, pseudo-vecteur, lui est perpendiculaire. Le champ est donc orthoradial :
 
 $$\vec{B}(M) = B(\rho)\,\vec{e_\varphi}$$
 
@@ -69,7 +71,7 @@ $$\boxed{\vec{B}(M) = \frac{\mu_0 I}{2\pi\rho}\,\vec{e_\varphi} \quad (a < \rho 
 > Le flux à travers le rectangle (PQRS) se calcule par une double intégrale en $\rho$ et $z$ ; poser $B(\rho)$ d'après I.1.c et intégrer.
 
 #### Solution
-La surface, orientée selon $+\vec{e_\varphi}$, s'étaille de $a$ à $b$ en $\rho$ et sur la longueur $l$ en $z$ :
+La surface, orientée selon $+\vec{e_\varphi}$, s'étend de $a$ à $b$ en $\rho$ et sur la longueur $l$ en $z$ :
 
 $$\Phi = \int_0^l\!\!\int_a^b B(\rho)\,d\rho\,dz = l\int_a^b \frac{\mu_0 I}{2\pi\rho}\,d\rho$$
 
@@ -240,7 +242,7 @@ Il faut diminuer $L(t)$ ; comme $L = \frac{\mu_0 l}{2\pi}\ln\frac{b}{a}$, il fau
 
 ## Partie IV — Optimisation du dispositif de compression
 
-Cette partie applique la conservation du flux à la géométrie de la figure 4 : une inductance morte $L_f$ (partie « pinch », hauteur $h$, rayons $r_b$ et $r$) en série avec l'inductance de compression $L$ (hauteur $H-h$, rayons $r_b$ et $R$ variable). **Rappel de cours** : inductances en série s'ajoutent ; énergie d'une bobine $E = \frac{1}{2}LI^2$ ; conservation du flux $L_{\text{eq}}I = \text{cste}$.
+Cette partie applique la conservation du flux à la géométrie de la figure 4 : une inductance morte $L_f$ (partie « pinch », hauteur $h$, rayons $r_b$ et $r$) en série avec l'inductance de compression $L$ (hauteur $H$, rayons $r_b$ et $R$ variable). **Rappel de cours** : inductances en série s'ajoutent ; énergie d'une bobine $E = \frac{1}{2}LI^2$ ; conservation du flux $L_{\text{eq}}I = \text{cste}$.
 
 ### I.7.a
 > [!INDICATION]
@@ -258,6 +260,8 @@ Cette partie applique la conservation du flux à la géométrie de la figure 4 :
 > Deux inductances en série : la loi d'association.
 
 #### Solution
+Les deux tronçons sont parcourus par le même courant $I$ et le flux total est la somme de leurs flux propres : $\Phi = L_f I + L I = L_{\text{eq}} I$, donc
+
 $$\boxed{L_{\text{eq}} = L_f + L}$$
 
 avec $L_{\text{eq}0}$ valeur initiale ($R = R_0$) et $L_{\text{eq}f}$ valeur finale.
@@ -267,19 +271,19 @@ avec $L_{\text{eq}0}$ valeur initiale ($R = R_0$) et $L_{\text{eq}f}$ valeur fin
 > Exprimer $L(R_0)$ et $L_f$ avec la formule coaxiale de I.2.b : quelles hauteurs et quels rayons pour chaque tronçon ?
 
 > [!INDICATION]
-> Tronçon compressible : hauteur $H-h$, rayons $r_b$ (intérieur) et $R_0$ (extérieur, le liner). Tronçon mort : hauteur $h$, rayons $r_b$ et $r$.
+> Tronçon compressible : hauteur $H$ (lue sur la figure 4), rayons $r_b$ (intérieur) et $R_0$ (extérieur, le liner). Tronçon mort : hauteur $h$, rayons $r_b$ et $r$.
 
 #### Solution
-$$L_{\text{eq}0} = \frac{\mu_0 (H-h)}{2\pi}\ln\frac{R_0}{r_b} + \frac{\mu_0 h}{2\pi}\ln\frac{r}{r_b}$$
+$$L_{\text{eq}0} = \frac{\mu_0 H}{2\pi}\ln\frac{R_0}{r_b} + \frac{\mu_0 h}{2\pi}\ln\frac{r}{r_b}$$
 
-$$\boxed{L_{\text{eq}0} = \frac{\mu_0}{2\pi}\left[(H-h)\ln\frac{R_0}{r_b} + h\ln\frac{r}{r_b}\right]}$$
+$$\boxed{L_{\text{eq}0} = \frac{\mu_0}{2\pi}\left[H\ln\frac{R_0}{r_b} + h\ln\frac{r}{r_b}\right]}$$
 
 ### I.7.d
 > [!INDICATION]
 > Le flux piégé vaut $\Phi_0 = L_{\text{eq}0} I_0$ à la fermeture de l'orifice.
 
 #### Solution
-$$\boxed{\Phi_0 = \frac{\mu_0 I_0}{2\pi}\left[(H-h)\ln\frac{R_0}{r_b} + h\ln\frac{r}{r_b}\right]}$$
+$$\boxed{\Phi_0 = \frac{\mu_0 I_0}{2\pi}\left[H\ln\frac{R_0}{r_b} + h\ln\frac{r}{r_b}\right]}$$
 
 ### I.8.a
 > [!INDICATION]
@@ -292,11 +296,11 @@ $$\boxed{L_{\text{eq}f} = L_f = \frac{\mu_0 h}{2\pi}\ln\frac{r}{r_b}}$$
 
 Conservation du flux : $L_{\text{eq}0} I_0 = L_{\text{eq}f} I_{\max}$ :
 
-$$\boxed{\frac{I_{\max}}{I_0} = \frac{L_{\text{eq}0}}{L_{\text{eq}f}} = \frac{(H-h)\ln\dfrac{R_0}{r_b} + h\ln\dfrac{r}{r_b}}{h\ln\dfrac{r}{r_b}}}$$
+$$\boxed{\frac{I_{\max}}{I_0} = \frac{L_{\text{eq}0}}{L_{\text{eq}f}} = \frac{H\ln\dfrac{R_0}{r_b} + h\ln\dfrac{r}{r_b}}{h\ln\dfrac{r}{r_b}}}$$
 
 ### I.8.b
 > [!INDICATION]
-> Le gain s'écrit $1 + \frac{H-h}{h}\times\ldots$ : quelle condition sur $H$ et $h$ le maximise ?
+> Le gain s'écrit $1 + \frac{H}{h}\times\ldots$ : quelle condition sur $H$ et $h$ le maximise ?
 
 #### Solution
 Il faut **$H \gg h$** : rendre la partie compressible la plus longue possible devant la partie morte.
@@ -306,16 +310,16 @@ Il faut **$H \gg h$** : rendre la partie compressible la plus longue possible de
 > Maximiser $\ln(R_0/r_b)$ et minimiser $\ln(r/r_b)$ : quelles valeurs de $R_0$, $r_b$, $r$ ?
 
 #### Solution
-**$R_0$ aussi grand que possible, $r_b$ aussi petit que possible, et $r$ aussi proche que possible de $r_b$** ($r \to r_b$).
+**$R_0 \gg r_b$ (rapport $R_0/r_b$ le plus grand possible) et $r$ aussi proche que possible de $r_b$** (rapport $r/r_b \to 1$ : inductance morte minimale).
 
 ### I.8.d
 > [!INDICATION]
 > Calculer $\ln(R_0/r_b) = \ln 7{,}1 \cong 2{,}0$ et $\ln(r/r_b) = \ln 1{,}14 \cong 0{,}13$, puis le gain et $I_{\max}$ avec $I_0 = 1{,}2$ MA.
 
 #### Solution
-$$\frac{I_{\max}}{I_0} = \frac{0{,}13 \times 2{,}0 + 0{,}020 \times 0{,}13}{0{,}020 \times 0{,}13} \approx 101$$
+$$\frac{I_{\max}}{I_0} = \frac{0{,}15 \times 2{,}0 + 0{,}020 \times 0{,}13}{0{,}020 \times 0{,}13} \approx 116$$
 
-$$\boxed{\frac{I_{\max}}{I_0} \approx 1{,}0\times 10^{2} \quad\text{et}\quad I_{\max} \approx 1{,}2\times 10^{8}\ \text{A} \approx 120\ \text{MA}}$$
+$$\boxed{\frac{I_{\max}}{I_0} \approx 1{,}2\times 10^{2} \quad\text{et}\quad I_{\max} \approx 1{,}4\times 10^{8}\ \text{A} \approx 140\ \text{MA}}$$
 
 ### I.9.a
 > [!INDICATION]
@@ -329,7 +333,9 @@ $$\boxed{E = \frac{1}{2} L I^{2}}$$
 > Appliquer à l'instant initial ($L_{\text{eq}0}$, $I_0$) et à l'instant final ($L_{\text{eq}f}$, $I_{\max}$).
 
 #### Solution
-$$\boxed{E_0 = \frac{1}{2} L_{\text{eq}0}\,I_0^{2}} \qquad E_f = \frac{1}{2} L_{\text{eq}f}\,I_{\max}^{2}$$
+$$\boxed{E_0 = \frac{1}{2} L_{\text{eq}0}\,I_0^{2}}$$
+
+$$\boxed{E_f = \frac{1}{2} L_{\text{eq}f}\,I_{\max}^{2}}$$
 
 ### I.9.c
 > [!INDICATION]
@@ -366,14 +372,14 @@ $$\boxed{I_{0\text{opt}} = \sqrt{\frac{2\,\Delta E_{\text{disp}}\,L_{\text{eq}f}
 > Calculer $L_{\text{eq}0}$ et $L_{\text{eq}f}$ avec les valeurs de I.8.d, puis $I_{0\text{opt}}$ avec $\Delta E_{\text{disp}} = 2$ MJ.
 
 #### Solution
-$L_{\text{eq}0} \approx 5{,}25\times 10^{-8}\ \text{H}$, $L_{\text{eq}f} = 5{,}2\times 10^{-10}\ \text{H}$ :
+$L_{\text{eq}0} = 2\times 10^{-7}\times 0{,}3026 \approx 6{,}05\times 10^{-8}\ \text{H}$, $L_{\text{eq}f} = 5{,}2\times 10^{-10}\ \text{H}$ :
 
-$$I_{0\text{opt}}^{2} = \frac{2\times 2\times 10^{6}\times 5{,}2\times 10^{-10}}{5{,}25\times 10^{-8}\times 5{,}2\times 10^{-8}} \approx 7{,}6\times 10^{11}\ \text{A}^{2}$$
+$$I_{0\text{opt}}^{2} = \frac{2\times 2\times 10^{6}\times 5{,}2\times 10^{-10}}{6{,}05\times 10^{-8}\times 6{,}0\times 10^{-8}} \approx 5{,}7\times 10^{11}\ \text{A}^{2}$$
 
-$$\boxed{I_{0\text{opt}} \approx 8{,}7\times 10^{5}\ \text{A} \approx 0{,}87\ \text{MA}}$$
+$$\boxed{I_{0\text{opt}} \approx 7{,}6\times 10^{5}\ \text{A} \approx 0{,}76\ \text{MA}}$$
 
 > [!PIEGE]
-> Ne pas confondre $I_{0\text{opt}}$ (courant optimal quand l'énergie disponible est limitée, ici 0,87 MA) et le courant injecté de I.8.d (1,2 MA) : avec 2 MJ disponibles, 1,2 MA demanderait un coût supérieur à l'énergie disponible.
+> Ne pas confondre $I_{0\text{opt}}$ (courant optimal quand l'énergie disponible est limitée, ici 0,76 MA) et le courant injecté de I.8.d (1,2 MA) : avec 2 MJ disponibles, 1,2 MA demanderait un coût supérieur à l'énergie disponible.
 
 #### Compléments de cours — Conservation du flux et compression de flux magnétique
 
@@ -455,7 +461,7 @@ $$\boxed{\overline{AA'} = e\left(1-\frac{1}{n}\right)}$$
 > Pour une vision nette avec l'œil au repos (image finale à l'infini), où placer le réticule par rapport à l'oculaire ?
 
 #### Solution
-Réticule en $F_1$, plan focal objet de l'oculaire : $\overline{O_1\text{Roc}} = f_1' = 50\ \text{mm}$.
+Réticule en $F_1$, plan focal objet de l'oculaire : $\overline{\text{Roc}\,O_1} = f_1' = 50\ \text{mm}$.
 
 ### II.7
 > [!INDICATION]
@@ -487,11 +493,11 @@ Les trois rayons issus de B se coupent en $B'$ à $\overline{O_2A'} = 150\ \text
 > Citer un instrument d'optique comportant objectif + réticule + oculaire.
 
 #### Solution
-Lunette de visée de tir, viseur d'appareil photo, théodolite, lunette astronomique à réticule.
+Un viseur à frontale fixe vise un objet à distance finie et fixe de son objectif : repérage de la position d'objets ou d'images (réels ou virtuels) sur un banc d'optique, focométrie, mesure de petits déplacements ou d'épaisseurs (cathétomètre).
 
 #### Compléments de cours — Viseur à frontale fixe
 
-**Principe.** Un viseur comporte un objectif $\mathcal{L}_2$, un réticule Roc et un oculaire $\mathcal{L}_1$. L'oculaire est réglé pour que le réticule soit dans son plan focal objet ($\overline{O_1\text{Roc}} = f_1'$) : l'image finale est à l'infini, l'œil au repos voit net. L'objectif est réglé pour que l'image intermédiaire $A'B'$ de l'objet visé se forme **dans le plan du réticule**.
+**Principe.** Un viseur comporte un objectif $\mathcal{L}_2$, un réticule Roc et un oculaire $\mathcal{L}_1$. L'oculaire est réglé pour que le réticule soit dans son plan focal objet ($\overline{\text{Roc}\,O_1} = f_1'$) : l'image finale est à l'infini, l'œil au repos voit net. L'objectif est réglé pour que l'image intermédiaire $A'B'$ de l'objet visé se forme **dans le plan du réticule**.
 
 **Relations utiles.** Lentille mince : Descartes $\frac{1}{\overline{OA'}} - \frac{1}{\overline{OA}} = \frac{1}{f'}$ ; grandissement $\gamma = \overline{OA'}/\overline{OA}$. De $\gamma = \overline{OA'}/\overline{OA}$ et Descartes : $\overline{OA} = f'\frac{1-\gamma}{\gamma}$ et $\overline{OA'} = f'(1-\gamma)$. La position de l'objet relativement au foyer objet vaut $\overline{FA} = f'/\gamma$. L'encombrement vaut $\overline{O_2O_1} = \overline{O_2A'} + f_1' = f_2'(1-\gamma_{\text{ob}}) + f_1'$ (ici 200 mm). **Tracé de validation** : trois rayons remarquables (par $O_2$ non dévié ; parallèle à l'axe → par $F_2'$ ; par $F_2$ → parallèle à l'axe).
 
@@ -517,21 +523,24 @@ $$\boxed{\overline{M_iO_3} = f_3' + f_2' - O_2L_s - M_iL_s = 50\ \text{mm}}$$
 
 ### II.11.c
 > [!INDICATION]
-> Le système est afocal : $F_3'$ et $F_2$ sont confondus. Appliquer Newton à $\mathcal{L}_3$ (image intermédiaire $R_1$ dans le plan commun), puis à $\mathcal{L}_2$. Exprimer $\overline{F_2R'}$ en fonction de $\overline{F_3'R}$.
+> Le système est afocal : appliquer la relation de Newton à $\mathcal{L}_3$ puis à $\mathcal{L}_2$ en comptant les positions dans le sens réel de la lumière, opposé au sens positif des axes : quels foyers nommés par l'énoncé jouent alors le rôle de foyer objet de $\mathcal{L}_3$ et de foyer image de $\mathcal{L}_2$ ?
 
 #### Solution
-$\overline{F_3R}\,\overline{F_3'R_1} = -f_3'^2$ et $\overline{F_2R_1}\,\overline{F_2'R'} = -f_2'^2$ avec $\overline{F_2R_1} = \overline{F_3'R_1}$, d'où $\overline{F_2'R'} = (f_2'/f_3')^2\,\overline{F_3R}$, puis :
+La lumière se propage dans le sens opposé au sens positif : $F_3'$ (côté R) joue le rôle de foyer objet de $\mathcal{L}_3$, $F_2$ (côté $\mathcal{M}_0$) celui de foyer image de $\mathcal{L}_2$, les deux autres foyers étant confondus. Avec $\sigma$, $\sigma_1$, $\sigma'$ les positions de R, de l'image intermédiaire et de $R'$ comptées dans le sens de la lumière depuis ces foyers, Newton donne $\sigma\sigma_1 = -f_3'^2$ et $\sigma_1\sigma' = -f_2'^2$, d'où $\sigma' = (f_2'/f_3')^2\sigma$. Comme $\sigma = -\overline{F_3'R}$ et $\sigma' = -\overline{F_2R'}$ :
 
-$$\boxed{\overline{F_2R'} = 2f_2' + \left(\frac{f_2'}{f_3'}\right)^{2}\left(2f_3' + \overline{F_3'R}\right)}$$
+$$\boxed{\overline{F_2R'} = \left(\frac{f_2'}{f_3'}\right)^{2}\overline{F_3'R}}$$
 
-soit $\overline{F_2R'} = 100 + \frac{\overline{F_3'R}+300}{9}$ en mm.
+soit $\overline{F_2R'} = \overline{F_3'R}/9$.
+
+> [!PIEGE]
+> Les noms $F_3'$ et $F_2$ sont ceux du sens positif des axes ; la lumière allant en sens inverse, leurs rôles objet/image sont échangés.
 
 ### II.11.d
 > [!INDICATION]
-> $O_3R = 150$ mm : où est R par rapport à $F_3$ ? En déduire $\overline{F_2'R'}$ puis $\overline{O_2R'}$.
+> $O_3R = 150$ mm : où est R par rapport à $F_3'$ ? En déduire $\overline{F_2R'}$ puis $\overline{O_2R'}$.
 
 #### Solution
-R est en $F_3$ ($\overline{F_3R} = 0$) : $\overline{F_2'R'} = 0$, R' est en $F_2'$, à 50 mm de $O_2$ côté $\mathcal{M}_0$ :
+R est en $F_3'$ ($\overline{F_3'R} = 0$) : $\overline{F_2R'} = 0$, R' est en $F_2$ (sur le miroir), à 50 mm de $O_2$ côté $\mathcal{M}_0$ :
 
 $$\boxed{\overline{O_2R'} = -50\ \text{mm}}$$
 
@@ -550,11 +559,9 @@ $$\boxed{\gamma = -\frac{f_2'}{f_3'} = -\frac{1}{3}}$$
 > On trouve $\overline{F_2R'} = -\overline{F_2A}$ ; conclure avec la relation de II.11.c pour $d_0 = \overline{F_3'R}$.
 
 #### Solution
-L'aller-retour image $R'$ (position $p$) en $R''$ (position $p''$) avec $\frac{1}{p''} = \frac{1}{f_2'} + \frac{1}{-100-p}$. Pour $p'' = +150$ mm : $p = -25$ mm, soit $\overline{F_2R'} = +25$ mm $= -\overline{F_2A}$. Alors $\overline{F_2'R'} = -75$ mm et :
+L'aller-retour image $R'$ (position $p$) en $R''$ (position $p''$) avec $\frac{1}{p''} = \frac{1}{f_2'} + \frac{1}{-100-p}$. Pour $p'' = +150$ mm : $p = -25$ mm, soit $\overline{F_2R'} = +25$ mm $= -\overline{F_2A}$. ($R'$ est le symétrique de A par rapport au miroir.) La relation de II.11.c donne :
 
-$$d_0 = \left(\frac{f_3'}{f_2'}\right)^{2}(-75) - 2f_3' = -675 - 300$$
-
-$$\boxed{d_0 = \overline{F_3'R} = -975\ \text{mm} \approx -0{,}98\ \text{m}}$$
+$$\boxed{d_0 = \overline{F_3'R} = -\left(\frac{f_3'}{f_2'}\right)^{2}\overline{F_2A} = 9\times 25 = +225\ \text{mm}}$$
 
 ### II.12.b
 > [!INDICATION]
@@ -570,7 +577,7 @@ $$\boxed{\varepsilon_1 = \left(\frac{f_3'}{f_2'}\right)^{2}(-2e) = -2\left(\frac
 > Quel est le rapport entre le déplacement du réticule R et celui du miroir ? À quoi sert ce montage ?
 
 #### Solution
-Le déplacement $e$ du miroir est amplifié en $\varepsilon_1 = 2(f_3'/f_2')^2 e = 18e$ sur le réticule R : **capteur amplifié de petits déplacements** (et de petites épaisseurs, voir II.13).
+Le déplacement $e$ du miroir est amplifié en $|\varepsilon_1| = 2(f_3'/f_2')^2 e = 18e$ sur le réticule R : **capteur amplifié de petits déplacements** (et de petites épaisseurs, voir II.13).
 
 ### II.12.d
 > [!INDICATION]
@@ -585,7 +592,7 @@ Rapport des échelles des deux réticules : $2/3$ (l'image $R''$ vaut les 2/3 de
 
 #### Compléments de cours — Système afocal et autocollimation
 
-**Système afocal.** Deux lentilles sont afocales si le foyer image de la première coïncide avec le foyer objet de la seconde ; le système a alors ses foyers à l'infini, un grandissement angulaire constant $G$ et un grandissement transversal constant $\gamma = 1/G$. Ici $\gamma = -f_2'/f_3' = -1/3$. Pour les positions, appliquer la relation de Newton à chaque lentille autour du foyer commun : $\overline{F_2'R'} = (f_2'/f_3')^2\,\overline{F_3R}$, ce qui se réécrit en $\overline{F_2R'} = 2f_2' + (f_2'/f_3')^2(2f_3' + \overline{F_3'R})$.
+**Système afocal.** Deux lentilles sont afocales si le foyer image de la première coïncide avec le foyer objet de la seconde ; le système a alors ses foyers à l'infini, un grandissement angulaire constant $G$ et un grandissement transversal constant $\gamma = 1/G$. Ici $\gamma = -f_2'/f_3' = -1/3$. Pour les positions, appliquer la relation de Newton à chaque lentille autour du foyer commun : avec les notations de l'énoncé, $\overline{F_2R'} = (f_2'/f_3')^2\,\overline{F_3'R}$ (grandissement longitudinal $\gamma^2$).
 
 **Autocollimation.** Un miroir plan placé au foyer objet $F_2$ de $\mathcal{L}_2$ renvoie le faisceau sur lui-même. L'aller-retour (miroir en $m$, puis $\mathcal{L}_2$) image un point $R'$ de position $p$ en $R''$ de position $p''$ avec $\frac{1}{p''} = \frac{1}{f_2'} + \frac{1}{2m - p}$. Un déplacement $e$ du miroir décale donc $R'$ de $2e$ (double passage), amplifié ensuite par $(f_3'/f_2')^2$ au niveau de R : d'où l'amplification $2(f_3'/f_2')^2 = 18$ des petits déplacements, utilisée pour mesurer des épaisseurs optiques (II.13).
 
@@ -615,7 +622,7 @@ Non : **la position de la lame n'a aucune influence** (le décalage $e(1-1/n)$ e
 > La lame décale $R''$ : que faire de R pour rétablir la netteté (R'' sur Roc) ?
 
 #### Solution
-Oui : déplacer R de $\varepsilon_2$ ($d_2 = d_0 + \varepsilon_2$) compense le décalage et rétablit l'image nette.
+Traversée deux fois, la lame décale de $2e(1-1/n)$ le plan où doit se former $R'$ ; ce plan a un conjugué par II.11.c : déplacer R de $\varepsilon_2$ ($d_2 = d_0 + \varepsilon_2$) compense le décalage et rétablit l'image nette.
 
 ### II.13.d
 > [!INDICATION]
@@ -635,10 +642,14 @@ $$\boxed{n = 1{,}5}$$
 
 ### II.14
 > [!INDICATION]
-> Proposer une mesure géométrique complémentaire avec le même montage : que se passe-t-il si l'on incline la lame d'un angle connu ?
+> Les faces de la lame réfléchissent une partie de la lumière : que mesure-t-on si la lame remplace le miroir $\mathcal{M}_0$ ?
 
 #### Solution
-En inclinant la lame d'un angle $i$ connu, l'image $R''$ subit un déplacement latéral $\delta = e\frac{\sin(i-r)}{\cos r}$ avec $\sin i = n\sin r$ : nouvelle équation entre $n$ et $e$, qui permet de déterminer $e$ et $n$ séparément avec II.13.d.
+On retire $\mathcal{M}_0$ et on utilise la lame comme miroir : on repère la position de R donnant $R''$ net par réflexion sur la face avant, puis sur la face arrière. Vue à travers le verre, la face arrière apparaît à $e/n$ de la face avant (II.5) : d'après II.12.b, R se déplace de
+
+$$\boxed{|\varepsilon_3| = 2\left(\frac{f_3'}{f_2'}\right)^{2}\frac{e}{n}}$$
+
+seconde équation entre $n$ et $e$, indépendante de II.13.d.
 
 ## Partie V — Approche interférentielle
 
@@ -649,7 +660,7 @@ En inclinant la lame d'un angle $i$ connu, l'image $R''$ subit un déplacement l
 > Sur D1 et D2, suivre les deux rayons issus du même incident : réflexion sur la face supérieure, ou réfraction + réflexion sur la face inférieure + émergence. Exprimer la différence des chemins optiques avec les points A, B, C et la perpendiculaire issue de A.
 
 #### Solution
-Rayon 1 réfléchi en A ; rayon 2 : A → B (réflexion face inférieure) → C (émergence). Les deux émergents sont parallèles ; avec D pied de la perpendiculaire de A sur le rayon 1 :
+Rayon 1 réfléchi en A ; rayon 2 : A → B (réflexion face inférieure) → C (émergence). Les deux émergents sont parallèles ; avec D projeté orthogonal de C sur le rayon 1 réfléchi en A :
 
 $$\delta_{\text{géo}} = n(AB+BC) - AD = 2ne\cos r = 2e\sqrt{n^2-\sin^2 i}$$
 
@@ -680,10 +691,10 @@ Constructif si $\delta = p\lambda$ ($p$ entier) ; destructif si $\delta = (p+\fr
 
 ### II.16.a
 > [!INDICATION]
-> $\lambda$ fixé, observation dans le plan focal d'une lentille : $\delta$ ne dépend que de $i$, et la lentille envoie la direction $i$ en $x = f'\tan i$. Quelle allure de figure ?
+> $\lambda$ fixé, observation dans le plan focal d'une lentille : $\delta$ ne dépend que de $i$, quelle famille de franges obtient-on ? Quelle portion en voit-on autour de 45° ?
 
 #### Solution
-Des **anneaux concentriques centrés sur l'axe** (franges d'égale inclinaison de Haidinger), alternativement brillants ($\delta = p\lambda$) et sombres, de plus en plus serrés vers l'extérieur.
+$\delta$ ne dépend que de $i$ : **franges d'égale inclinaison**, localisées à l'infini, donc dans le plan focal de la lentille. Ce sont des anneaux centrés sur la direction de la normale à la lame ; autour de 45°, loin de ce centre, on n'en voit que des **portions : franges presque rectilignes, parallèles et équidistantes** (aspect de la figure E).
 
 ### II.16.b
 > [!INDICATION]
@@ -703,52 +714,52 @@ L'interfrange $\Delta x$ sépare deux franges brillantes (ou deux sombres) cons�
 
 ### II.16.d
 > [!INDICATION]
-> Relier $dx$ à $d\alpha$ par $x = f'\tan i$ (à 45°, $\cos^2 i = 1/2$) ; combiner avec II.16.b et $|d\delta| = \lambda$.
+> Quel angle le rayon réfléchi d'incidence $\frac{\pi}{4}+\alpha$ fait-il avec l'axe de la lentille ? Relier $dx$ à $d\alpha$, puis combiner avec II.16.b et $|\Delta\delta| = \lambda$.
 
 #### Solution
-$dx = \frac{f'}{\cos^2 i}di = 2f'\,d\alpha$, donc :
+L'axe de la lentille suit le rayon réfléchi d'incidence 45° : le rayon d'incidence $\frac{\pi}{4}+\alpha$ arrive en $x \approx f'\alpha$, donc $d\alpha = dx/f'$. Avec II.16.b et $|\Delta\delta| = \lambda$ :
 
-$$\frac{e}{2f'\sqrt{n^2-\tfrac{1}{2}}}\,\Delta x = \lambda$$
+$$\boxed{\frac{e}{f'}\,\frac{\Delta x}{\sqrt{n^2-\tfrac{1}{2}}} = \lambda \quad\text{(en valeur absolue)}}$$
 
-$$\boxed{\Delta x = \frac{2\lambda f'\sqrt{n^2-\tfrac{1}{2}}}{e}}$$
-
-(forme imprimée partiellement lisible dans l'extraction ; relation reconstruite à partir de (3) — voir revue).
+Le signe $-$ de l'énoncé traduit la décroissance de $\delta$ quand $i$ augmente. L'énoncé écrit $2e$ là où ce calcul donne $e$ : la différentielle de II.16.b ne fournit pas ce facteur 2. On signale l'écart sur la copie (N.B. de l'énoncé) et l'on admet la relation imprimée pour la suite.
 
 ### II.16.e
 > [!INDICATION]
-> Sur la figure E, que peut-on mesurer (interfrange, ordre de la frange centrale) ? Écrire la relation entre $e$, $n$ et l'ordre au centre $p_0$ (à $i=0$, $\delta = 2en + \lambda/2$).
+> Sur la figure E, mesurer l'interfrange sur le plus grand nombre de franges possible, puis reporter $\Delta x$, $\lambda$ et $f'$ dans la relation de II.16.d.
 
 #### Solution
-L'interfrange donne $e\sqrt{n^2-\frac{1}{2}} = \frac{2\lambda f'}{\Delta x}$ ; l'ordre au centre $p_0$ ($2en + \frac{\lambda}{2} = p_0\lambda$) donne la première relation :
+On compte une dizaine d'interfranges sur environ 4,3 cm : $\Delta x \approx 4{,}3\ \text{mm}$ (lecture approchée). Avec $\lambda = 532\ \text{nm}$, $f' = 1\ \text{m}$ et la relation de l'énoncé, la première relation est :
 
-$$\boxed{en = \left(p_0-\frac{1}{2}\right)\frac{\lambda}{2}}$$
+$$\boxed{\frac{e}{\sqrt{n^2-\tfrac{1}{2}}} = \frac{\lambda f'}{2\,\Delta x} \approx 6\times 10^{-5}\ \text{m}}$$
+
+(sans le facteur 2, relation établie en II.16.d : $\lambda f'/\Delta x \approx 1{,}2\times 10^{-4}\ \text{m}$).
 
 ### II.17.a
 > [!INDICATION]
-> À $i_0 = 45°$, les $\lambda_p$ éteintes vérifient $\delta = (p+\frac{1}{2})\lambda_p$ : en déduire $2e\sqrt{n^2-\frac{1}{2}} = p\lambda_p$, puis éliminer l'ordre entre $\lambda_1$ (ordre 1) et $\lambda_p$ (ordre $p$).
+> À $i_0 = 45°$, une longueur d'onde éteinte vérifie $\delta = (k+\frac{1}{2})\lambda$ avec $k$ entier. Comment l'ordre $k$ varie-t-il d'une cannelure à la suivante quand $\lambda$ croît ? Éliminer l'ordre inconnu entre $\lambda_1$ et $\lambda_p$.
 
 #### Solution
-$\delta = 2e\sqrt{n^2-\frac{1}{2}} + \frac{\lambda_p}{2} = (p+\frac{1}{2})\lambda_p$ donne $2e\sqrt{n^2-\frac{1}{2}} = p\lambda_p = C$. Avec $\frac{1}{\lambda_p} = \frac{p}{C}$ :
+L'extinction s'écrit $C = 2e\sqrt{n^2-\frac{1}{2}} = k\lambda$. Pour $\lambda_1 < \dots < \lambda_p$, l'ordre diminue d'une unité à chaque cannelure : $\lambda_1$ est d'ordre $k_1$, $\lambda_p$ d'ordre $k_1-(p-1)$, donc $\frac{C}{\lambda_1} - \frac{C}{\lambda_p} = p-1$ :
 
-$$\boxed{2e\sqrt{n^{2}-\tfrac{1}{2}} = \frac{(p-1)\,\lambda_1\lambda_p}{\lambda_1-\lambda_p}}$$
+$$\boxed{2e\sqrt{n^{2}-\tfrac{1}{2}} = \frac{\lambda_1\lambda_p}{\lambda_p-\lambda_1}\,(p-1)}$$
 
 ### II.17.b
 > [!INDICATION]
-> Sur la figure F, $\frac{1}{\lambda_p} = \frac{p}{C}$ est une droite en $p$ : quelle pente mesure-t-on, et quelle seconde relation en tire-t-on ?
+> Sur la figure F, repérer deux minima aussi éloignés que possible, compter les cannelures qui les séparent et appliquer II.17.a.
 
 #### Solution
-La pente de $\frac{1}{\lambda}$ en fonction de $p$ vaut $\frac{1}{C}$, d'où la seconde relation :
+Premier minimum vers $\lambda_1 \approx 631\ \text{nm}$, quatorzième vers $\lambda_{14} \approx 653\ \text{nm}$ (lecture approchée). Avec $p = 14$ :
 
-$$\boxed{e\sqrt{n^{2}-\tfrac{1}{2}} = \frac{C}{2}}$$
+$$\boxed{2e\sqrt{n^{2}-\tfrac{1}{2}} = \frac{631\times 653}{653-631}\times 13\ \text{nm} \approx 2{,}4\times 10^{-4}\ \text{m}}$$
 
 ### II.18
 > [!INDICATION]
-> Combiner $en$ (expérience 1) et $e\sqrt{n^2-1/2}$ (expérience 2) : remarquer que $(en)^2 - (e\sqrt{n^2-1/2})^2 = e^2/2$. Aucun calcul demandé.
+> Les deux relations portent sur $e/\sqrt{n^2-1/2}$ et $e\sqrt{n^2-1/2}$ : que donnent leur produit et leur rapport ? Aucun calcul demandé.
 
 #### Solution
-$$(en)^2 - \left(e\sqrt{n^2-\tfrac{1}{2}}\right)^2 = \frac{e^2}{2}$$
+Avec $A = e/\sqrt{n^2-\frac{1}{2}}$ (figure E) et $B = e\sqrt{n^2-\frac{1}{2}}$ (figure F) :
 
-$$\boxed{e = \sqrt{2\left[(en)^2 - \left(e\sqrt{n^2-\tfrac{1}{2}}\right)^2\right]} \quad\text{puis}\quad n = \frac{en}{e}}$$
+$$\boxed{e = \sqrt{AB} \quad\text{et}\quad n = \sqrt{\frac{1}{2}+\frac{B}{A}}}$$
 
 #### Compléments de cours — Interférences à deux ondes et lame mince
 
@@ -758,9 +769,9 @@ $$\delta = 2e\sqrt{n^2-\sin^2 i} + \frac{\lambda}{2}$$
 
 **Éclairement (formule de Fresnel).** Deux ondes cohérentes de même amplitude $I_0$, déphasées de $\varphi = 2\pi\delta/\lambda$ : $I = 4I_0\cos^2(\pi\delta/\lambda) = 2I_0(1+\cos\varphi)$. Interférences constructives pour $\delta = p\lambda$, destructives pour $\delta = (p+\frac{1}{2})\lambda$.
 
-**Franges d'égale inclinaison (expérience 1, $\lambda$ fixé).** Dans le plan focal d'une lentille de focale $f'$, la direction $i$ est envoyée en $x = f'\tan i$ : la figure est formée d'anneaux concentriques centrés (Haidinger). Au voisinage de $i = 45°$, $d\delta = -\frac{e}{\sqrt{n^2-1/2}}d\alpha$ et $dx = 2f'\,d\alpha$, d'où l'interfrange $\Delta x = \frac{2\lambda f'\sqrt{n^2-1/2}}{e}$. L'ordre au centre ($i=0$) vaut $p_0 = (2en + \lambda/2)/\lambda$.
+**Franges d'égale inclinaison (expérience 1, $\lambda$ fixé).** Dans le plan focal d'une lentille de focale $f'$, les franges d'égale inclinaison sont des anneaux centrés sur la normale à la lame ; autour de $i = 45°$ on n'en voit que des portions quasi rectilignes. Avec $d\delta = -\frac{e}{\sqrt{n^2-1/2}}d\alpha$ et $dx = f'\,d\alpha$, l'interfrange donne accès à $e/\sqrt{n^2-1/2}$.
 
-**Spectre cannelé (expérience 2, $i_0 = 45°$ fixé, $\lambda$ variable).** Les longueurs d'onde éteintes vérifient $2e\sqrt{n^2-\frac{1}{2}} = p\lambda_p$ : le graphe de $1/\lambda_p$ en fonction de $p$ est une droite de pente $1/C$ avec $C = 2e\sqrt{n^2-\frac{1}{2}}$. En combinant avec l'ordre central (qui donne $en$), on obtient $e$ et $n$ séparément.
+**Spectre cannelé (expérience 2, $i_0 = 45°$ fixé, $\lambda$ variable).** Les longueurs d'onde éteintes vérifient $2e\sqrt{n^2-\frac{1}{2}} = k\lambda$ ($k$ entier, diminuant d'une unité d'une cannelure à la suivante quand $\lambda$ croît) : deux cannelures éloignées donnent $e\sqrt{n^2-\frac{1}{2}}$. Le produit et le rapport des deux résultats donnent $e$ et $n$.
 
 ## Bilan
 
@@ -769,12 +780,12 @@ $$\delta = 2e\sqrt{n^2-\sin^2 i} + \frac{\lambda}{2}$$
 - Magnétostatique à symétrie cylindrique : invariances → $\vec{B} = B(\rho)\vec{e_\varphi}$ ; théorème d'Ampère sur un cercle ; inductance coaxiale $L = \frac{\mu_0 l}{2\pi}\ln\frac{b}{a}$ (I.1–I.2).
 - Hautes puissances pulsées : stocker lentement, restituer brièvement ($P = E/\tau$, 1 MJ en 100 ns = 10 TW) ; striction magnétique (force de Lorentz vers l'axe), Z-pinch (implosion puis stagnation, rayonnement X) (I.3–I.4).
 - Circuit inductif sans perte : c'est le **flux** $Li$ qui est conservé ($e_i = -d\Phi/dt = 0$), d'où l'amplification de courant par diminution de $L$ (compression radiale) (I.5–I.6).
-- Compression de flux : $L_{\text{eq}} = L_f + L$, gain $L_{\text{eq}0}/L_{\text{eq}f} \approx 101$, optimisation $H \gg h$, $R_0 \gg r_b$, $r \approx r_b$ ; coût énergétique $\Delta E = \alpha E_0$, $\alpha = L_{\text{eq}0}/L_{\text{eq}f}-1$, d'où $I_{0\text{opt}} = \sqrt{2\Delta E_{\text{disp}}L_{\text{eq}f}/(L_{\text{eq}0}(L_{\text{eq}0}-L_{\text{eq}f}))} \approx 0{,}87$ MA (I.7–I.10).
+- Compression de flux : $L_{\text{eq}} = L_f + L$, gain $L_{\text{eq}0}/L_{\text{eq}f} \approx 116$, optimisation $H \gg h$, $R_0 \gg r_b$, $r \approx r_b$ ; coût énergétique $\Delta E = \alpha E_0$, $\alpha = L_{\text{eq}0}/L_{\text{eq}f}-1$, d'où $I_{0\text{opt}} = \sqrt{2\Delta E_{\text{disp}}L_{\text{eq}f}/(L_{\text{eq}0}(L_{\text{eq}0}-L_{\text{eq}f}))} \approx 0{,}76$ MA (I.7–I.10).
 - Optique géométrique : lame à faces parallèles ($\overline{AA'} = e(1-1/n)$), lentille mince (Descartes, $\gamma = \overline{OA'}/\overline{OA}$), viseur à frontale fixe, système afocal ($\gamma = -f_2'/f_3'$, Newton), autocollimation avec amplification $2(f_3'/f_2')^2 = 18$ (II.1–II.14).
-- Interférences à deux ondes : $\delta = 2e\sqrt{n^2-\sin^2 i} + \lambda/2$, $I = 4I_0\cos^2(\pi\delta/\lambda)$, anneaux de Haidinger, interfrange $\Delta x = 2\lambda f'\sqrt{n^2-1/2}/e$, cannelures $2e\sqrt{n^2-1/2} = p\lambda_p$, d'où $e$ et $n$ (II.15–II.18).
+- Interférences à deux ondes : $\delta = 2e\sqrt{n^2-\sin^2 i} + \lambda/2$, $I = 4I_0\cos^2(\pi\delta/\lambda)$, franges d'égale inclinaison (portions d'anneaux), interfrange donnant $e/\sqrt{n^2-1/2}$, cannelures donnant $e\sqrt{n^2-1/2}$, d'où $e$ et $n$ (II.15–II.18).
 
 **Pré-requis à revoir** : théorème d'Ampère et symétries, induction et flux magnétique, équations différentielles du 1er ordre, lois de Snell-Descartes et conjugaison des lentilles minces, systèmes afocaux, interférences à deux ondes (différence de marche, formule de Fresnel).
 
 **Questions classiques transposables** : I.1–I.2 (inductance coaxiale), I.5–I.6 (conservation du flux, amplification de courant), I.8–I.10 (optimisation d'un compresseur de flux), II.5 (lame à faces parallèles), II.7–II.8 (viseur), II.11–II.12 (système afocal et autocollimation), II.13 (mesure d'indice par autocollimation), II.15–II.18 (lame en interférences, Haidinger et cannelures).
 
-**Limites** : figures 1–10 et documents réponse A1–F non OCRisés (méthodes de tracé données) ; figures E et F illisibles (relations établies, valeurs non inventées) ; relation II.16.d reconstruite par dérivation de (3) ; géométrie de la figure 4 déduite de I.7.c/I.8.a — voir la revue.
+**Limites** : tracés décrits et non dessinés ; lectures des figures E et F approchées ; en II.16.d, le calcul donne $e$ là où l'énoncé imprime $2e$ (écart signalé).

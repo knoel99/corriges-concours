@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Physique-Chimie du concours CCINP, filière MP, session 2015 (durée 4 h, calculatrices autorisées, deux problèmes indépendants, 51 questions). Le candidat était invité à parcourir l'intégralité du sujet avant de commencer, les parties pouvant être abordées dans un ordre quelconque.
@@ -14,7 +16,7 @@
 
 **Difficulté et gestion du temps** : 4 h pour deux problèmes, les questions de calcul direct (I.5, I.19, I.20, I.21, I.23, II.1.b, II.4.c, II.5.b) rapportent vite ; les questions de lecture graphique (fig. 2, 5, 11, 12) et de raisonnement qualitatif (I.8, I.13, I.25, I.26, II.1.c, II.10) demandent du recul. Questions abordables à ne pas manquer : I.1–I.5, I.7, I.15, I.18–I.21, II.2, II.3.b, II.4, II.6–II.9.
 
-**Limite de la source** : extraction texte sans OCR ; les figures 1, 2, 3, 5, 7 à 12 sont illisibles ou réduites à des artefacts. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte, avec la limite signalée (voir la revue).
+**Lectures graphiques** : les questions Q I.11, I.16, I.17, II.10.b et II.10.d s'appuient sur les figures 2, 5 et 12 ; les valeurs lues ont la précision d'une lecture sur graphe.
 
 ## Problème I — Les aciers inoxydables et la corrosion
 
@@ -124,12 +126,16 @@ $$\boxed{E = -0{,}06\ \mathrm{pH}\ \mathrm{(V)}}$$
 > Comparer, pour chaque milieu, la position du domaine de Cr(s) par rapport aux deux droites de l'eau.
 
 > [!INDICATION]
-> Eau désaérée acide : qui oxyde Cr, H₃O⁺ ou O₂ (absent) ? Eau aérée : quelle espèce du chrome est stable sous la droite (a) ?
+> Le domaine de Cr(s) a-t-il une partie commune avec celui de l'eau ? En eau désaérée, l'oxydant est H⁺ (droite (b)) ; en eau aérée, O₂ (droite (a)) : dans quel domaine du chrome chaque droite se trouve-t-elle selon le pH ?
 
 #### Solution
-- **Eau désaérée acide** : seul $\mathrm{H_3O^+}$ peut oxyder Cr → corrosion avec dégagement de $\mathrm{H_2}$ : $\mathrm{2Cr + 6H_3O^+ \to 2Cr^{3+} + 3H_2 + 6H_2O}$ ;
-- **eau désaérée neutre/basique** : Cr en immunité → pas de corrosion ;
-- **eau aérée** : la droite (a) domine → oxydation en $\mathrm{Cr_2O_3(s)}$ sur une large plage de pH → **passivation** protectrice.
+Le domaine F de Cr(s) est entièrement sous la droite (b) : Cr et l'eau n'ont aucun domaine commun, le chrome est oxydé par l'eau à tout pH (pas d'immunité).
+
+- **Eau désaérée** (oxydant $\mathrm{H^+}$, droite (b)) : pour $\mathrm{pH} \lesssim 2{,}7$, la droite (b) est dans le domaine C → **corrosion** en $\mathrm{Cr^{3+}}$ avec dégagement de $\mathrm{H_2}$ : $\mathrm{2Cr + 6H^+ \to 2Cr^{3+} + 3H_2}$ ; pour $\mathrm{pH} \gtrsim 2{,}7$, elle est dans le domaine D → **passivation** : $\mathrm{2Cr + 3H_2O \to Cr_2O_3 + 3H_2}$ ;
+- **eau aérée** (oxydant $\mathrm{O_2}$, droite (a)) : pour $\mathrm{pH} \lesssim 1{,}3$, la droite (a) est dans le domaine C → **corrosion** en $\mathrm{Cr^{3+}}$ ; au-delà, elle est dans A puis B : l'oxydation peut thermodynamiquement aller jusqu'au chrome(VI), mais pour $\mathrm{pH} \gtrsim 2{,}7$ la couche de $\mathrm{Cr_2O_3}$ se forme d'abord et son oxydation par $\mathrm{O_2}$ est très lente : le métal reste **passivé**.
+
+> [!PIEGE]
+> Un métal dont le domaine est sous la droite (b) n'est pas en immunité : il réduit l'eau. L'immunité exige un domaine commun avec celui de l'eau.
 
 ### Q I.9
 > [!INDICATION]
@@ -140,10 +146,10 @@ $$\boxed{E = -0{,}06\ \mathrm{pH}\ \mathrm{(V)}}$$
 
 ### Q I.10
 > [!INDICATION]
-> Quels trois électrodes pour imposer un potentiel et mesurer un courant ? Quel appareil commande l'ensemble ?
+> Quelles trois électrodes pour imposer un potentiel et mesurer un courant ? Quel appareil commande l'ensemble ?
 
 #### Solution
-Montage à **3 électrodes + potentiostat** : électrode de travail = échantillon d'acier ; électrode de référence = ESH avec capillaire de Luggin (mesure de E sans chute ohmique, aucun courant) ; contre-électrode = platine (ferme le circuit de courant). Le potentiostat impose $E$ et mesure $j_a$.
+Montage à **3 électrodes + potentiostat** : électrode de travail = échantillon d'acier ; électrode de référence = électrode de potentiel fixe (par exemple au calomel saturé, potentiels ensuite rapportés à l'ESH), reliée à l'électrode de travail par un voltmètre (aucun courant ne la traverse) ; contre-électrode = platine (ferme le circuit de courant). Le potentiostat impose $E$ et mesure $j_a$.
 
 ### Q I.11
 > [!INDICATION]
@@ -155,9 +161,9 @@ Montage à **3 électrodes + potentiostat** : électrode de travail = échantill
 #### Solution
 Passivation sur le palier de faible courant :
 
-$$\boxed{-0{,}2\ \mathrm{V} \lesssim E \lesssim +0{,}6\ \mathrm{V/ESH}}$$
+$$\boxed{0\ \mathrm{V} \lesssim E \lesssim 1{,}1\ \mathrm{V/ESH}}$$
 
-(lecture graphique fig. 2, illisible dans la source texte — voir revue)
+(lecture de la fig. 2 : pic d'activité entre −250 et 0 mV environ, courant quasi nul jusqu'à 1 100 mV environ, puis remontée transpassive)
 
 $$\boxed{\mathrm{2Cr(s) + 3H_2O(l) = Cr_2O_3(s) + 6H^+ + 6e^-}}$$
 
@@ -212,7 +218,7 @@ $$\boxed{\delta = \frac{M_{\mathrm{Fe}}\, j_a\, \Delta t}{2 F\, \rho_{\mathrm{ac
 > Application numérique avec F = N_A·e et Δt = 4000 h ; exprimer δ en fonction de jₐ, puis lire jₐ à 750 mV sur la courbe à 16,1 % Cr de la figure 5 (échelle log, méthode du document n° 4).
 
 > [!INDICATION]
-> À 750 mV, la courbe à 16,1 % Cr est en domaine passif : jₐ de l'ordre du μA/cm².
+> À 750 mV, l'acier étudié (courbe en tirets) est en domaine passif : jₐ se lit entre les graduations 0,1 et 1 μA/cm².
 
 #### Solution
 Avec $F = 6{,}02\times 10^{23} \times 1{,}60\times 10^{-19} \approx 9{,}63\times 10^4\ \mathrm{C\cdot mol^{-1}}$ et $\Delta t = 1{,}44\times 10^7$ s :
@@ -221,18 +227,18 @@ $$\delta = 5{,}2\times 10^{-4}\ j_a$$
 
 avec $\delta$ en m et $j_a$ en A/m², soit ≈ 5,2 μm par μA/cm².
 
-Lecture fig. 5 à 750 mV pour 16,1 % Cr (passif) : $j_a \approx 1\ \mu\mathrm{A/cm^2}$ :
+Lecture fig. 5 à 750 mV pour l'acier étudié (courbe en tirets, domaine passif) : $j_a \approx 0{,}4\ \mu\mathrm{A/cm^2}$, à un facteur 2 près :
 
-$$\boxed{\delta \approx 5\ \mu\mathrm{m}\ \text{après 4 000 h}}$$
+$$\boxed{\delta \approx 2\ \mu\mathrm{m}\ \text{après 4 000 h}}$$
 
-(lecture graphique indicative, figure illisible dans la source texte — voir revue)
+L'attaque reste de l'ordre du micromètre, très en dessous du seuil de 100 μm de Q I.17.
 
 ### Q I.17
 > [!INDICATION]
 > Inverser la formule de I.16 : quelle valeur de jₐ donne δ = 100 μm en 4 000 h à 750 mV ?
 
 > [!INDICATION]
-> Sur la figure 5, quelles courbes dépassent ce courant à 750 mV : celles à 16 % Cr (passives) ou celles à < 12 % Cr ?
+> Sur la figure 5, quelle courbe donne ce courant à 750 mV ? Comparer sa teneur en chrome à 12 %.
 
 #### Solution
 $$j_a = \frac{2F\rho_{\mathrm{acier}}\,\delta}{M_{\mathrm{Fe}}\Delta t}$$
@@ -241,7 +247,7 @@ $$\boxed{j_a \approx 0{,}19\ \mathrm{A/m^2}}$$
 
 (soit ≈ 19 μA/cm²).
 
-Seules les courbes à **moins de 12 % de Cr** (actives/transpassives à 750 mV sur la fig. 5) dépassent ce seuil ; la courbe à 16,1 % reste passive. **La pièce inutilisable correspond bien à une zone à < 12 % de chrome.**
+À 750 mV sur la fig. 5, ce courant est celui de la courbe à **11,7 % de Cr** (≈ 20 μA/cm²) ; les courbes à 7,4 % et 3,5 % sont encore plus haut (quelques centaines de μA/cm²), les aciers plus riches en chrome restent sous 1 μA/cm². **Une couche attaquée de l'ordre de 100 μm correspond donc bien à une teneur en chrome inférieure à 12 %.**
 
 ### Q I.18
 > [!INDICATION]
@@ -317,11 +323,13 @@ $$\Delta_r G^\circ_3(T) = 2\,494\times 10^7 - 6\,053{,}3\,T\ \mathrm{(J\cdot mol
 
 $$\Delta_r G^\circ_3(1273) \approx +1{,}72\times 10^7\ \mathrm{J\cdot mol^{-1}}$$
 
-$$K_3 = 10^{-707}$$
+$$K_3 \approx 10^{-707{,}4}$$
 
 $$p_{\mathrm{O_2}3}^{eq} = K_3^{2/69}$$
 
-$$\boxed{p_{\mathrm{O_2}3}^{eq} \approx 3{,}2\times 10^{-21}\ \mathrm{bar}}$$
+$$\boxed{p_{\mathrm{O_2}3}^{eq} \approx 3{,}1\times 10^{-21}\ \mathrm{bar}}$$
+
+(Avec l'écriture rapportée à une mole de carbure, $\frac{23}{2}\,\mathrm{Cr_2O_3} + 6\,\mathrm{C} = \mathrm{Cr_{23}C_6} + \frac{69}{4}\,\mathrm{O_2}$, $\Delta_r G^\circ_3$ est divisée par 2 et $K_3$ remplacée par sa racine carrée : même pression d'équilibre.)
 
 ### Q I.24
 > [!INDICATION]
@@ -341,22 +349,25 @@ $$\boxed{\mathrm{Cr_2O_3(s)}}$$
 
 ### Q I.26
 > [!INDICATION]
-> Superposer les deux seuils (pO₂¹ et pO₂³) sur un axe log pO₂ croissant et attribuer chaque domaine à l'espèce stable, sachant que pO₂¹ < pO₂³.
+> En présence de graphite, la réaction (2), entre solides seuls, est-elle spontanée quelle que soit pO₂ ? En déduire si Cr(s) peut exister, puis placer la frontière carbure/oxyde.
 
 #### Solution
+Avec le graphite (activité 1), $\Delta_r G_2 = \Delta_r G^\circ_2(1273) \approx -4{,}6\times 10^5\ \mathrm{J\cdot mol^{-1}} < 0$ quelle que soit $p_{\mathrm{O_2}}$ : tout chrome métallique est carburé, **Cr(s) n'a pas de domaine d'existence**. Seule subsiste la frontière carbure/oxyde (Q I.25) :
+
 ```
-log pO2   -22        -21
-          |          |
-   Cr(s)  | Cr23C6(s)| Cr2O3(s)
-   <------|--------->|<------
-      2,5e-22    3,2e-21   (bar)
+pO2 (bar)      2,5e-22             3,1e-21
+                  :                   |
+     Cr23C6(s)    :    Cr23C6(s)      |     Cr2O3(s)
+   ---------------:-------------------|------------------>
+     (seuil Cr/Cr2O3,               seuil (3)
+      sans graphite)
 ```
 
-- $p_{\mathrm{O_2}} < 2{,}5\times 10^{-22}$ bar : $\mathrm{Cr(s)}$ ;
-- entre les deux seuils : $\mathrm{Cr_{23}C_6(s)}$ ;
-- $p_{\mathrm{O_2}} > 3{,}2\times 10^{-21}$ bar : $\mathrm{Cr_2O_3(s)}$.
+- $p_{\mathrm{O_2}} < 3{,}1\times 10^{-21}$ bar : $\mathrm{Cr_{23}C_6(s)}$ ;
+- $p_{\mathrm{O_2}} > 3{,}1\times 10^{-21}$ bar : $\mathrm{Cr_2O_3(s)}$ ;
+- $\mathrm{Cr(s)}$ : jamais stable en présence de graphite ; le seuil $p_{\mathrm{O_2}1}^{eq} \approx 2{,}5\times 10^{-22}$ bar tombe dans le domaine du carbure et ne jouerait qu'en l'absence de carbone.
 
-**Commentaire** : en présence de carbone à 1 273 K, l'oxyde est réduit en carbure dès que $p_{\mathrm{O_2}}$ dépasse le seuil du couple Cr/Cr₂O₃ ; le métal n'existe qu'à très basse $p_{\mathrm{O_2}}$.
+**Commentaire** : en présence de carbone à 1 273 K, on ne peut pas obtenir de chrome métallique à partir de $\mathrm{Cr_2O_3}$ : comme $p_{\mathrm{O_2}3}^{eq} > p_{\mathrm{O_2}1}^{eq}$, l'oxyde est réduit en carbure avant que sa réduction en métal ne devienne possible. C'est ce qui explique la précipitation de $\mathrm{Cr_{23}C_6}$ dans les aciers ; les pressions en jeu (≈ $10^{-21}$ bar) sont par ailleurs inaccessibles en pratique.
 
 > [!METHODE]
 > Diagramme d'existence en fonction de log pO₂ : un seul gaz → des seuils verticaux ; l'espèce stable est celle que favorise le sens spontané de chaque équilibre de part et d'autre du seuil.
@@ -384,6 +395,8 @@ $$a = \frac{p_0 - p_T}{T_0 - T_T}$$
 $$\boxed{a \approx -10{,}1\ \mathrm{MPa\cdot K^{-1}}}$$
 
 $$b = p_0 - aT_0$$
+
+$$b = \frac{p_T\,T_0 - p_0\,T_T}{T_0 - T_T}$$
 
 $$\boxed{b \approx 2751\ \mathrm{MPa}}$$
 
@@ -442,7 +455,7 @@ $$\frac{1}{v}\left(\frac{\partial (pv)}{\partial p}\right)_T = 1 - p\,\chi_T$$
 
 $$\boxed{\frac{1}{v}\left(\frac{\partial (pv)}{\partial p}\right)_T = 1 - \frac{\chi_T}{\chi_{T,\mathrm{GP}}}}$$
 
-**[2]** : si $\chi_T < \chi_{T,\mathrm{GP}}$ (moins compressible que le GP), la dérivée est positive → $pv$ croissante avec $p$.
+**[2]** : $pv$ croissante avec $p$ signifie dérivée positive, donc $\chi_T < \chi_{T,\mathrm{GP}}$ : le fluide est moins compressible que le GP.
 
 ## Partie II.B — Échangeur thermique
 
@@ -498,7 +511,7 @@ avec $\dot{\sigma} \geq 0$.
 #### Solution
 $$\dot{\sigma} = d_g c_g \ln\frac{T_2}{T_1} + d_e c_e \ln\frac{T_4}{T_3}$$
 
-$$\dot{\sigma} \approx 575{,}8 - 573{,}9$$
+$$\dot{\sigma} \approx 575{,}9 - 573{,}9$$
 
 $$\boxed{\dot{\sigma} \approx +2\ \mathrm{W\cdot K^{-1}}}$$
 
@@ -594,7 +607,11 @@ $\alpha_1 = \frac{3{,}0 \times 0{,}020}{0{,}025} = 2{,}4 > 1$ → $x_m = 1/\alph
 > Sur la figure 12, la courbe du plâtre passe-t-elle sous 1 ? Entre quelles valeurs de x, et pour quelles épaisseurs r_e cela rend-il l'isolation inefficace ?
 
 #### Solution
-Sur la fig. 12, $f(x) < 1$ entre $x = 1$ et $x_2$ (lecture : $x_2 \approx 8$, soit $r_e \gtrsim 16$ cm) : dans cet intervalle, **isoler au plâtre augmente les pertes**. Le plâtre ne devient efficace que pour $x > x_2$. (Lecture graphique indicative, figure illisible dans la source texte — voir revue.)
+Sur la fig. 12, $f(x) < 1$ entre $x = 1$ et $x_2$ (lecture : $x_2 \approx 60$) : dans cet intervalle, **isoler au plâtre augmente les pertes**. Le plâtre ne devient efficace que pour $x > x_2$, soit :
+
+$$\boxed{r_e \gtrsim 60\, r_i \approx 1{,}2\ \mathrm{m}}$$
+
+**Commentaire** : épaisseur irréaliste pour un tuyau de 2 cm de rayon ; en pratique le plâtre augmente les pertes (jusqu'à environ 70 % de plus près du minimum, où $f \approx 0{,}6$).
 
 ### Q II.10.c
 > [!INDICATION]
@@ -612,15 +629,15 @@ $$\boxed{x_m = \frac{1}{\alpha}}$$
 > α₂ = h r_i/λ₂ = 1/x_m, donc λ₂ = h r_i x_m ; lire x_m sur la figure 12 (minimum de la courbe du plâtre).
 
 #### Solution
-Lecture fig. 12 : $x_m \approx 3{,}5$, d'où :
+Lecture fig. 12 (encart) : $x_m \approx 4$, d'où :
 
 $$\lambda_2 = h\, r_i\, x_m$$
 
-$$\lambda_2 = 3{,}0 \times 0{,}020 \times 3{,}5$$
+$$\lambda_2 = 3{,}0 \times 0{,}020 \times 4$$
 
-$$\boxed{\lambda_2 \approx 0{,}2\ \mathrm{W\cdot m^{-1}\cdot K^{-1}}}$$
+$$\boxed{\lambda_2 \approx 0{,}24\ \mathrm{W\cdot m^{-1}\cdot K^{-1}}}$$
 
-(valeur déduite d'une lecture graphique sur figure illisible dans la source texte — voir revue)
+(contrôle : avec $\alpha_2 = 0{,}25$, $f(x_m) \approx 0{,}60$ et $f(x) = 1$ vers $x \approx 50$, en accord avec la figure à la précision de lecture)
 
 > [!METHODE]
 > Rayon critique d'isolation : pour α ≤ 1, f(x) = 1/x + α ln x admet un minimum en x_m = 1/α ≥ 1 ; si α > 1, le minimum est en dehors du domaine physique et l'isolation est toujours efficace.
@@ -629,7 +646,7 @@ $$\boxed{\lambda_2 \approx 0{,}2\ \mathrm{W\cdot m^{-1}\cdot K^{-1}}}$$
 
 **Configurations électroniques et exceptions.** Règle de Klechkowski ($n+\ell$ croissants), Pauli, Hund. Les configurations $d^5$ et $d^{10}$ (sous-couches demi-remplie ou remplie) bénéficient d'une énergie d'échange maximale qui peut compenser la promotion d'un électron $s$ : c'est le cas du chrome $[\mathrm{Ar}]3d^5 4s^1$ (Q I.3) et du cuivre $[\mathrm{Ar}]3d^{10}4s^1$.
 
-**Diagrammes E-pH et corrosion.** À 298 K avec la convention $\frac{RT}{F}\ln x = 0{,}06\log x$ (V), les droites de l'eau sont $E = 1{,}23 - 0{,}06\,\mathrm{pH}$ (couple $\mathrm{O_2/H_2O}$, pO₂ = 1 bar) et $E = -0{,}06\,\mathrm{pH}$ (couple $\mathrm{H^+/H_2}$, pH₂ = 1 bar) (Q I.7). Un métal est en immunité sous les deux droites (eau désaérée neutre), corrodé par $\mathrm{H_3O^+}$ en milieu acide désaéré, et passivé par un oxyde stable lorsque la droite de l'oxygène domine (eau aérée) (Q I.8). La courbe $j_a = f(E)$ d'un acier inoxydable en milieu acide comporte trois zones : active (corrosion), passive (palier de faible courant, couche de $\mathrm{Cr_2O_3}$), transpassive (dissolution de la couche en Cr(VI) et dégagement de $\mathrm{O_2}$) (Q I.11–I.12). La corrosion intergranulaire naît du couplage entre le grain passif (cathode) et la zone déchromée sous 12 % de Cr au voisinage des joints de grain (anode) (Q I.13).
+**Diagrammes E-pH et corrosion.** À 298 K avec la convention $\frac{RT}{F}\ln x = 0{,}06\log x$ (V), les droites de l'eau sont $E = 1{,}23 - 0{,}06\,\mathrm{pH}$ (couple $\mathrm{O_2/H_2O}$, pO₂ = 1 bar) et $E = -0{,}06\,\mathrm{pH}$ (couple $\mathrm{H^+/H_2}$, pH₂ = 1 bar) (Q I.7). Un métal dont le domaine est tout entier sous la droite de l'hydrogène, comme le chrome, n'est jamais en immunité : il est oxydé par l'eau, en ion (corrosion) en milieu acide, en oxyde (passivation) si celui-ci est stable au pH considéré (Q I.8). La courbe $j_a = f(E)$ d'un acier inoxydable en milieu acide comporte trois zones : active (corrosion), passive (palier de faible courant, couche de $\mathrm{Cr_2O_3}$), transpassive (dissolution de la couche en Cr(VI) et dégagement de $\mathrm{O_2}$) (Q I.11–I.12). La corrosion intergranulaire naît du couplage entre le grain passif (cathode) et la zone déchromée sous 12 % de Cr au voisinage des joints de grain (anode) (Q I.13).
 
 **Thermochimie des équilibres.** $\Delta_r G^\circ = -RT\ln K$ ; les solides ont une activité unité, donc seuls les gaz figurent dans $K$ (Q I.21, I.23). Toute combinaison linéaire d'équations se traduit par la même combinaison des $\Delta_r G^\circ$. Van 't Hoff : $\frac{d\ln K}{dT} = \frac{\Delta_r H^\circ}{RT^2}$ — un équilibre endothermique est déplacé dans le sens direct par une élévation de température (Q I.24). Critère d'évolution spontanée : signe de $\Delta_r G = RT\ln(Q/K)$ (Q I.25).
 
@@ -659,4 +676,4 @@ $$\boxed{\lambda_2 \approx 0{,}2\ \mathrm{W\cdot m^{-1}\cdot K^{-1}}}$$
 
 **Questions classiques transposables** : Q I.5 (masse atomique), Q I.7 (droites de l'eau), Q I.15–I.17 (épaisseur dissoute par corrosion), Q I.21/I.23 (pression d'équilibre d'un gaz sur un solide), Q II.1.b–c (fusion sous pression), Q II.5.b (création d'entropie dans un échangeur), Q II.9–II.10 (rayon critique d'isolant).
 
-**Limites** : les questions appuyées sur les figures illisibles de la source texte (fig. 2 : bornes du palier de passivation ; fig. 5 : lectures de jₐ à 750 mV ; fig. 11/12 : x_m et x₂ du plâtre) ont été traitées par la méthode, les valeurs sûres du texte et des lectures graphiques indicatives explicitement signalées ; le détail est dans la revue.
+**Lectures graphiques** : palier de passivation de 0 à 1,1 V/ESH environ (fig. 2) ; jₐ ≈ 0,4 μA/cm² à 750 mV pour l'acier étudié et seuil de 19 μA/cm² atteint par la courbe à 11,7 % de Cr (fig. 5) ; x_m ≈ 4 et x₂ ≈ 60 pour le plâtre (fig. 12).

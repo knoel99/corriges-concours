@@ -4,34 +4,36 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Dictée aménagée du diplôme national du brevet, **série professionnelle**, session 2021 (code 21-PROFRDAME1). Durée : **20 minutes, 10 points** ; dictionnaire et calculatrice interdits ; le candidat répond directement sur le sujet, remis en fin d'épreuve et agrafé à l'intérieur de la copie. Le texte, lu par le professeur, est extrait de *Pays sans chapeau* de **Dany Laferrière (2018)** : le narrateur, de retour dans une ville après vingt ans d'absence, lève les yeux vers un ciel étoilé qu'il croyait perdu ; la nuit vient, les rues se vident, les silhouettes s'évitent.
+Dictée aménagée du diplôme national du brevet, **série professionnelle**, session 2021 (code 21-PROFRDAME1). Durée : **20 minutes, 10 points** ; dictionnaire et calculatrice interdits ; le candidat répond directement sur le sujet, remis en fin d'épreuve et agrafé à l'intérieur de la copie. Le texte, lu par le professeur, est extrait de *Pays sans chapeau* de **Dany Laferrière (2018)** : le narrateur lève les yeux vers des étoiles qu'il n'a pas vues depuis vingt ans. La nuit vient, les rues se vident, les silhouettes s'évitent.
 
-**Principe de l'épreuve.** La dictée est aménagée : le texte est imprimé à trous et, au-dessus de chaque ligne, **trois orthographes sont proposées** ; à l'écoute, le candidat recopie sur les pointillés la forme correcte. La difficulté est double : **situer** le blanc dans la phrase entendue (les trois propositions sont souvent homophones : c'est/s'est/ces, pareil/pareils, évite/évites/évitent ne se distinguent pas à l'oreille) et **justifier** le choix par la grammaire. Il y a **dix blancs, dix points, traités ici dans l'ordre du sujet (Q1 à Q10)** ; les blocs de propositions couvrent parfois deux blancs voisins (Q2–Q3 : c'est et vingt ; Q5–Q6 : pareils et connais ; Q7–Q9 : silhouettes, évitent et croiser).
+**Principe de l'épreuve.** La dictée est aménagée. Au-dessus de chaque blanc, une colonne propose **trois formes**. À l'écoute, le candidat recopie sur les pointillés la forme correcte. Lorsque plusieurs formes se prononcent de la même façon, la grammaire et le sens aident à choisir. Les **dix blancs** sont numérotés ici de **Q1 à Q10** dans l'ordre du sujet. Certaines lignes comportent deux blancs (Q2 et Q3, Q5 et Q6), une autre en comporte trois (Q7 à Q9).
 
-**Notions mobilisées** : homophones grammaticaux (c'est / s'est / ces / ses), accord de l'adjectif attribut avec le sujet (pareils, invisibles), pluriel des noms (milliers, silhouettes), invariabilité du nombre devant le nom compté (vingt ans), conjugaison du présent à la première personne (je connais) et à la troisième du pluriel (elles évitent), infinitif après préposition (de se croiser).
+**Notions mobilisées** : homophones grammaticaux (c'est / s'est / ces / ses), accord de l'adjectif attribut avec le sujet, pluriel des noms, orthographe des nombres, conjugaison au présent à la première personne du singulier et à la troisième du pluriel, infinitif après préposition.
 
-**Difficulté et gestion du temps.** Vingt minutes pour dix blancs : environ une à deux minutes par point, écoutes comprises. Aucun mot rare : tout se joue sur les marques finales muettes (-s, -ent) et les homophones, que l'oreille ne départage pas — c'est la relecture grammaticale qui rapporte les points. **Blancs à ne pas laisser passer** : Q2, Q3, Q4 et Q9 se résolvent par une règle unique apprise au long de la scolarité ; Q5 et Q10 demandent seulement de compter le sujet ; Q1 et Q7 sont des points d'orthographe lexicale que le choix à trois propositions rend très accessibles.
+**Difficulté et gestion du temps.** Vingt minutes pour dix blancs donnent en moyenne deux minutes par blanc, écoute comprise. Les marques finales muettes (-s, -ent) et les homophones demandent une relecture grammaticale. Pour Q2 et Q4, vérifier aussi le sens de la phrase. Pour Q5 et Q10, repérer le genre et le nombre du sujet. Pour Q1 et Q7, vérifier les lettres muettes et les consonnes doubles.
 
 **Réflexes de cours à avoir en tête avant d'écouter.**
 
-- Homophones en c/s : remplacer mentalement « c'est » par « cela est » ; si ça marche, c'est « c'est » ; sinon chercher le nom qui suit (« ces » devant un nom, « ses » = les siennes).
-- Accord : chercher le **sujet** du verbe (avant « qui » : l'antécédent) et compter l'attribut avec son sujet.
-- Après une **préposition** (de, pour, à), le verbe reste à l'infinitif.
-- Les nombres cardinaux sont **invariables**, sauf « vingts » et « cents » quand ils sont multipliés et terminent le nombre.
+- Pour distinguer les homophones en c/s, tester le remplacement par « cela est ». Si la phrase attend un déterminant, chercher si l'on désigne quelque chose ou si on le rattache à quelqu'un.
+- Pour l'accord du verbe, chercher son **sujet**. Si le sujet est « qui », retrouver son antécédent. Pour accorder un adjectif attribut, repérer le genre et le nombre du sujet.
+- Pour choisir entre un infinitif en -er et un participe passé en -é, essayer un verbe dont les deux formes s'entendent différemment, comme « voir » et « vu ».
+- Pour écrire un nombre, vérifier si « vingt » ou « cent » est multiplié et termine le nombre.
 
 ### Q1
 > [!INDICATION]
 > Regarder le déterminant qui précède le blanc : « des ». Que fait ce déterminant au nom qui suit ?
 
 > [!INDICATION]
-> Le nom est un piège d'orthographe lexicale : combien de l entend-on dans « millier », et comment la famille du mot les écrit-elle ?
+> Penser au nombre dont ce nom est dérivé. Avec combien de l ce nombre s'écrit-il ?
 
 #### Solution
-Le déterminant « des » impose le **pluriel** : « des milliers de gens ». Le nom s'écrit avec deux l et un t : **milliers**.
+Le déterminant « des » impose le **pluriel** dans « des milliers de gens ». Le nom s'écrit avec deux l et un s final : **milliers**.
 
-« Millier » est le singulier de la même famille (« un millier de personnes » = environ mille) ; « miliers », avec un seul l, est une graphie fautive : mille, millier, millième, millimètre écrivent tous deux l. La locution « des milliers de gens » est ici le complément du verbe « font » : c'est la foule quotidienne du geste banal, contre quoi le narrateur oppose son propre regard de retour.
+« Millier » est le singulier (« un millier de personnes »). « Miliers », avec un seul l, est une graphie fautive. On retrouve les deux l de « mille » et de « millième ». Dans « que des milliers de gens font », le groupe « des milliers de gens » est le sujet de « font ». Le pronom « que » reprend « geste banal » et sert de complément d'objet direct.
 
 > [!METHODE]
 > Un déterminant pluriel (des, les, ces, ses, mes) impose le pluriel au nom ; en cas de doute sur les lettres doubles, appeler un mot de la même famille (mille → millier).
@@ -46,58 +48,58 @@ Le déterminant « des » impose le **pluriel** : « des milliers de gens ». Le
 #### Solution
 « Pour moi, **c'est** différent » = « pour moi, cela est différent ». La forme correcte est le démonstratif « ce » + le verbe « être » : **c'est**.
 
-« S'est » n'apparaît qu'aux temps composés des verbes pronominaux (« il s'est levé ») : derrière, un participe passé est obligatoire, ce que « différent » n'est pas. « Ces » est un adjectif démonstratif : il ne peut pas précéder un adjectif ; il faudrait un nom (« ces différences »). Le sens guide aussi : le narrateur compare son geste à celui des milliers de gens — « pour moi, cela est différent ».
+« S'est » n'apparaît qu'aux temps composés des verbes pronominaux (« il s'est levé ») : derrière, un participe passé est obligatoire, ce que « différent » n'est pas. « Ces » peut précéder un adjectif dans un groupe nominal pluriel (« ces grands arbres »). Ici, « différent » est au singulier et aucun nom ne suit. Le sens guide aussi : le narrateur compare son geste à celui des milliers de gens — « pour moi, cela est différent ».
 
 > [!PIEGE]
-> À l'oral, « c'est », « s'est » et « ces » sont strictement homophones : ne jamais trancher à l'oreille, toujours par le remplacement (« cela est ») ou par la classe du mot qui suit.
+> À l'oral, « c'est », « s'est » et « ces » peuvent se prononcer de la même façon. Vérifier la construction de la phrase et essayer le remplacement par « cela est ».
 
 ### Q3
 > [!INDICATION]
-> Le blanc est un nombre suivi du nom « ans ». Les nombres cardinaux s'accordent-ils avec ce qu'ils comptent ?
+> Le blanc est un nombre suivi du nom « ans ». Le pluriel de ce nom suffit-il à imposer un -s au nombre ?
 
 > [!INDICATION]
-> Dans quelle seule expression le mot prend-il un -s ?
+> Comparer le nombre dicté au nombre 80. Combien de vingtaines chacun désigne-t-il ?
 
 #### Solution
-Devant le nom qu'il compte, le cardinal est **invariable** : **vingt** ans. La marque du pluriel de « ans » suffit.
+On écrit **vingt** ans. Il s'agit d'une seule vingtaine. Le pluriel de « ans » ne donne pas de -s à « vingt ».
 
-« Vingts » n'existe que dans « quatre-vingts », nombre employé seul ou suivi d'un nom (« quatre-vingts ans » est correct parce que « vingts » y termine la série quatre fois vingt) ; dès qu'un autre nombre suit, l'accord tombe (« quatre-vingt-trois »). « Vint », enfin, est le passé simple de « venir » : un temps de récit que ce texte au présent n'emploie pas.
+Dans « quatre-vingts ans », « vingt » est multiplié par quatre et termine le nombre. Il prend donc un -s. Dans « quatre-vingt-trois ans », « trois » complète le nombre, et « vingt » reste sans -s. « Vint » est le passé simple de « venir ». Il ne peut pas indiquer une durée devant « ans ».
 
 > [!METHODE]
-> Nombres cardinaux invariables par principe ; exceptions de sens : « quatre-vingts » et « cents » prennent -s quand ils sont multipliés et non suivis d'un autre nombre.
+> Dans un nombre qui exprime une quantité, « vingt » et « cent » prennent un -s lorsqu'ils sont multipliés et terminent le nombre. Comparer « deux cents ans » et « deux cent trois ans ».
 
 ### Q4
 > [!INDICATION]
-> Le blanc colle au nom « étoiles » : quelle classe de mots peut précéder immédiatement un nom ?
+> Le blanc précède « étoiles ». Quel groupe de mots répond à la question « Qu'est-ce que je n'ai pas vu depuis vingt ans ? »
 
 > [!INDICATION]
-> Choisir entre « les étoiles de ce ciel » et « les étoiles du narrateur » : que demande le sens ?
+> Le narrateur désigne-t-il les étoiles qu'il a sous les yeux ou les rattache-t-il à une autre personne ?
 
 #### Solution
-Il faut l'adjectif démonstratif : « je n'ai pas vu **ces** étoiles » — celles de ce ciel qu'il retrouve après vingt ans.
+Dans « je n'ai pas vu **ces** étoiles », le déterminant démonstratif désigne les étoiles de ce ciel que le narrateur retrouve après vingt ans. On peut dire « ces étoiles-là ».
 
-« Ses » est possessif (« les siennes ») : le sens s'y oppose, ces étoiles n'appartiennent à personne, elles sont celles du ciel retrouvé. « C'est » est la forme verbale de Q2, impossible devant un nom. Le couple ces/ses, l'un des plus fréquents du brevet, se tranche par le sens : montrer (ces) ou posséder (ses).
+« Ses » est un déterminant possessif de la troisième personne. Pour parler de ses propres étoiles, le narrateur qui dit « je » emploierait « mes ». Ici, rien ne rattache les étoiles à une autre personne. « C'est » contient le verbe « être » et ne peut pas déterminer « étoiles ».
 
 > [!PIEGE]
-> Ne pas accorder la décision de Q2 : « c'est » venait d'être correct une ligne plus haut ; ici le blanc introduit « étoiles », un nom, donc un adjectif.
+> En Q2, le remplacement par « cela est » fonctionnait. Ici, « je n'ai pas vu cela est étoiles » ne forme pas une phrase correcte. Il faut un déterminant devant « étoiles ».
 
 ### Q5
 > [!INDICATION]
-> « Les cieux ne sont pas partout ……… » : de quel mot « cieux » est-il le pluriel, et quel est son genre et son nombre ?
+> Dans « Les cieux ne sont pas partout ……… », de quel mot « cieux » est-il le pluriel ? Quels sont le genre et le nombre du sujet ?
 
 > [!INDICATION]
-> L'adjectif qui suit « être » s'accorde avec le sujet. Compter le sujet avant d'écrire la finale.
+> L'adjectif qui suit « être » s'accorde avec le sujet. Repérer le genre et le nombre de ce sujet avant d'écrire la finale.
 
 #### Solution
 « Cieux » est le pluriel littéraire de « ciel », masculin **pluriel**. L'adjectif attribut s'accorde en genre et en nombre avec le sujet par l'intermédiaire du verbe « être » : **pareils**.
 
-« Pareille » serait le féminin singulier ; « pareil », le masculin singulier. Toute la difficulté est que la marque du pluriel ne s'entend pas : elle se décide en comptant « les cieux ». Le sens s'éclaire alors : les cieux ne se ressemblent pas d'une ville à l'autre — celui-ci est celui du retour.
+« Pareille » serait le féminin singulier, « pareil », le masculin singulier. La marque du pluriel de l'adjectif ne s'entend pas. Le déterminant « les » indique que le sujet est au pluriel.
 
 > [!METHODE]
 > Accord de l'attribut : identifier le verbe d'état (« être »), remonter à son sujet, accorder l'adjectif avec ce sujet — pas avec le mot qui précède immédiatement le blanc.
 
-> [!JURY]
-> L'accord de l'adjectif attribut avec un sujet pluriel, dont la marque ne s'entend pas à l'oral, est un attendu constant de l'épreuve : le point se gagne à la relecture, en comptant le sujet.
+> [!PIEGE]
+> L'adverbe « partout » sépare « sont » de l'adjectif. On retrouve plus facilement l'accord en relisant la phrase sans cet adverbe.
 
 ### Q6
 > [!INDICATION]
@@ -107,21 +109,21 @@ Il faut l'adjectif démonstratif : « je n'ai pas vu **ces** étoiles » — cel
 > À quelle personne et à quel temps le texte est-il ?
 
 #### Solution
-Le sujet est « je » (« Ce ciel-là, je le connais ») et le texte est au **présent de l'indicatif** : **connais**, première personne du singulier de « connaître », avec deux n et un s final.
+Dans « Ce ciel-là, je le **connais** », le sujet est « je ». Le verbe « connaître » se conjugue ici au **présent de l'indicatif**, à la première personne du singulier, avec deux n et un s final.
 
-« Connait » est la troisième personne (« il connait ») — et même graphie à l'oreille : c'est le sujet « je » qui tranche. « Connai » n'est pas une forme française : la première personne du singulier du présent porte toujours la terminaison -s (je connais, je finis, je prends). Le complément « le » (= ce ciel) ne joue aucun rôle dans l'accord.
+« Connait » est la troisième personne (« il connait », également écrit « il connaît »). Cette forme se prononce comme « connais ». C'est le sujet « je » qui tranche. « Connai » n'existe pas. Le -s de « je connais » dépend du verbe. Au début du texte, « je lève » se termine par -e. Le complément « le » (= ce ciel) ne joue aucun rôle dans l'accord.
 
 > [!PIEGE]
 > Le pronom complément « le » placé juste devant le verbe (je le connais) ne doit pas faire glisser l'accord vers la troisième personne : le sujet reste « je ».
 
 ### Q7
 > [!INDICATION]
-> Après « des », le nom est pluriel. Quelles lettres muettes son nom « silhouette » porte-t-il ?
+> Après « des », le nom est au pluriel. Les trois propositions se terminent par un -s. Quelle lettre suit le l dans chacune d'elles ? Combien y a-t-il de t ?
 
 #### Solution
-Le nom s'écrit avec un h initial et un double t, et prend la marque du pluriel : **silhouettes**.
+Dans « silhouette », le h se place entre les lettres l et o. La terminaison -ette comporte deux t. On ajoute la marque du pluriel au singulier « silhouette » pour obtenir **silhouettes**.
 
-« Silouettes » (sans h) et « silouètes » (sans h, avec accent) sont des graphies fautives. Le h et le double t ne s'entendent pas : seule la mémoire du mot les retient — il faut savoir écrire « silhouette » au singulier pour la retrouver au pluriel ; la relecture finale doit passer par les mots à lettres muettes de la liste (milliers, silhouettes). Le pluriel des noms en -ette est régulier : un -s final.
+« Silouettes » (sans h) et « silouètes » (sans h, avec accent et un seul t) sont des graphies fautives. Le h est muet et les deux t se prononcent comme un seul. La relecture finale doit passer par les mots à lettres muettes de la liste (milliers, silhouettes). Le pluriel des noms en -ette est régulier, avec un -s final.
 
 > [!METHODE]
 > Les lettres muettes d'un mot se vérifient par la famille ou par le mot connu : si l'on sait écrire « millénaire » (deux l), on écrit « milliers » ; si l'on sait écrire « silhouette » au singulier, on n'omet pas le h au pluriel.
@@ -134,55 +136,55 @@ Le nom s'écrit avec un h initial et un double t, et prend la marque du pluriel 
 > Déterminer la personne et le nombre de ce sujet, puis le temps du récit, avant de choisir la terminaison.
 
 #### Solution
-Le pronom relatif « qui » reprend « des silhouettes », son antécédent, troisième personne du **pluriel** ; le texte est au présent de l'indicatif : **évitent**.
+Le sujet du verbe est le pronom relatif « qui ». Il reprend « des silhouettes », son antécédent. Le verbe se met donc à la troisième personne du **pluriel** au présent de l'indicatif : **évitent**.
 
-« Évite » serait le singulier, « évites » la deuxième personne (tu évites) — les trois propositions sont homophones à l'oral : [evit]. L'accord se fait avec l'antécédent de « qui », jamais avec le pronom lui-même. La construction du verbe prépare la question suivante : « éviter de » + infinitif.
+« Évite » serait le singulier, « évites » la deuxième personne du singulier (« tu évites »). Les trois propositions se prononcent de la même façon. On peut vérifier l'accord en remplaçant « des silhouettes qui évitent » par « elles évitent ». La construction du verbe prépare la question suivante : « éviter de » + infinitif.
 
 > [!METHODE]
-> Verbe après « qui » : remonter à l'antécédent et accorder avec lui ; le doute [evit]/[evit]/[evit] ne se lève que par l'analyse du sujet.
+> Quand « qui » est sujet, le verbe prend la personne et le nombre de l'antécédent de « qui ».
 
 > [!PIEGE]
-> La terminaison -ent de la troisième personne du pluriel ne s'entend pas : ne pas croire que « [evit] » entendu impose le singulier « évite » — ici le sujet est « des silhouettes », donc le pluriel.
+> La terminaison -ent de la troisième personne du pluriel ne s'entend pas. Comparer « une silhouette qui évite » et « des silhouettes qui évitent ».
 
 ### Q9
 > [!INDICATION]
-> Que suit la préposition « de » quand elle complète le verbe « éviter » ? Et que fait le pronom « se » devant le blanc ?
+> Quelle forme verbale vient après « éviter de » ? Essayer « voir » et « vu » à la place du verbe proposé, en gardant « se ».
 
 #### Solution
-Après « de se », le verbe reste à l'**infinitif présent** : **croiser** — « des silhouettes qui évitent de se croiser ».
+Dans « des silhouettes qui évitent de se **croiser** », la construction « éviter de » appelle un **infinitif**. On dit « elles évitent de se voir ». Le pronom « se » se place devant l'infinitif.
 
-« Croisée » est un participe passé employé comme adjectif (forme féminine) ; « croisaient » est un imparfait conjugué : aucune forme conjuguée ou participiale ne peut suivre la préposition. L'infinitif est le mode invariable que régit « de ». Le sens arrondit l'image : la nuit tombée, les passants se fuient.
+« Croisée » est le participe passé de « croiser » au féminin singulier. « Croisaient » est la troisième personne du pluriel de l'imparfait de l'indicatif. Aucune de ces deux formes ne convient ici.
 
 > [!METHODE]
-> Après toute préposition (de, pour, à, sans), le verbe est à l'infinitif : « éviter de se croiser », comme « sortir sans se retourner ».
+> Repérer la construction du premier verbe. Dans « éviter de faire quelque chose », l'infinitif reste le même, que l'on dise « elle évite de sortir » ou « elles évitent de sortir ».
 
 ### Q10
 > [!INDICATION]
 > L'adjectif suit « les chats noirs » après une virgule : quelle est sa fonction, et avec quoi s'accorde-t-il ?
 
 > [!INDICATION]
-> Compter le nom auquel il se rapporte ; demander si un adjectif peut prendre la terminaison -ent.
+> Quel verbe de la première partie de la phrase peut-on rétablir à la place de la virgule qui suit « noirs » ?
 
 #### Solution
-L'adjectif est **attribut** du sujet « les chats noirs » (masculin pluriel, la virgule détache l'attribut placé en fin de phrase) : **invisibles**.
+La virgule après « noirs » marque l'omission du verbe « sont ». On peut rétablir « les chats noirs sont **invisibles** ». L'adjectif est **attribut** du sujet « les chats noirs », masculin pluriel.
 
-« Invisible » serait le singulier ; « invisiblent » n'existe pas — la terminaison -ent appartient aux verbes conjugués à la troisième personne du pluriel (elles évitent), jamais à un adjectif. La phrase fait contraster les chats blancs, devenus gris, et les chats noirs, disparus dans la nuit : l'accord du pluriel est la marque exigée.
+« Invisible » serait le singulier. « Invisiblent » n'existe pas. Dans « elles évitent », la terminaison -ent marque la troisième personne du pluriel d'un verbe. Pour mettre l'adjectif « invisible » au pluriel, on ajoute un -s.
 
 > [!METHODE]
-> Finale -ent : verbe conjugué (3e personne du pluriel) ; finale -s : nom ou adjectif pluriel. Poser la question « est-ce un verbe ? » avant d'écrire la dernière syllabe muette.
+> Identifier la classe du mot avant de choisir la marque du pluriel. Les dernières lettres peuvent tromper. Dans « un chat prudent », par exemple, « prudent » se termine par -ent et c'est un adjectif au singulier.
 
 > [!PIEGE]
-> Le parallélisme de la phrase (« les chats blancs sont gris, et les chats noirs, invisibles ») aide : « gris » porte déjà la marque du pluriel, « invisibles » doit la porter aussi.
+> Dans « un chat gris » et « des chats gris », « gris » garde le même -s. Pour vérifier l'accord, s'appuyer sur le sujet et comparer « le chat noir est invisible » et « les chats noirs sont invisibles ».
 
 ## Bilan
 
 **Méthodes à retenir.**
 
-- **Chaque blanc se résout par deux questions** : quelle classe de mots la phrase attend-elle (verbe conjugué, infinitif, nom, adjectif, mot invariable) ? et avec quoi ce mot s'accorde-t-il (sujet du verbe, nom déterminé) ? Les propositions fautives sont toutes des confusions de classe (croisée/croiser), de personne (connait/connais), de nombre (pareil/pareils, évite/évitent, invisible/invisibles) ou de graphie (miliers, silouettes).
-- **Homophones en [s]** (Q2, Q4) : « c'est » = cela est ; « ces » montre, « ses » possède. Le mot qui suit le blanc tranche : un adjectif attend « c'est », un nom attend « ces » ou « ses », et le sens départage ces deux derniers.
-- **Accords** (Q5, Q8, Q10) : l'attribut et le verbe s'accordent avec leur sujet (« les cieux … pareils », « les chats noirs, invisibles ») ; après « qui », le sujet est l'antécédent (« des silhouettes qui évitent »). Les finales muettes -s et -ent ne s'entendent pas : elles se décident à l'analyse, puis se vérifient à la relecture.
-- **Invariables** (Q1, Q3, Q9) : « des milliers de » (pluriel imposé par « des », mais deux l constantes), « vingt ans » (cardinal invariable devant le nom compté), « de se croiser » (infinitif après préposition).
+- **Deux questions pour commencer** : quelle classe de mots la phrase attend-elle (verbe conjugué, infinitif, nom, adjectif, déterminant) ? Avec quoi ce mot s'accorde-t-il, s'il est variable ? Pour départager les formes restantes, vérifier le sens (ces/ses) et l'orthographe du mot (milliers/miliers).
+- **Homophones** (Q2, Q4) : « c'est » peut se remplacer ici par « cela est ». « Ces étoiles » signifie « ces étoiles-là ». « Ses étoiles » renverrait à un possesseur à la troisième personne.
+- **Accords** (Q5, Q8, Q10) : l'attribut et le verbe s'accordent avec leur sujet (« les cieux … pareils », « les chats noirs, invisibles ») ; dans « des silhouettes qui évitent », le sujet « qui » reprend « des silhouettes ». Les finales muettes -s et -ent ne s'entendent pas : elles se décident à l'analyse, puis se vérifient à la relecture.
+- **Nom, nombre et infinitif** (Q1, Q3, Q9) : « des milliers de » (nom au pluriel, avec deux l et un s final), « vingt ans » (une seule vingtaine), « de se croiser » (infinitif après « éviter de »).
 
-**Prérequis à revoir si des points ont été perdus** : la liste ces/ses/c'est/s'est et le remplacement par « cela est » ; l'accord de l'adjectif attribut et du verbe avec l'antécédent de « qui » ; l'invariabilité des cardinaux ; les lettres muettes de milliers et silhouettes.
+**Prérequis à revoir si des points ont été perdus** : la liste ces/ses/c'est/s'est et le remplacement par « cela est » ; l'accord de l'adjectif attribut avec le sujet, celui du verbe quand « qui » est sujet, l'orthographe de « vingt » ; les lettres muettes de milliers et silhouettes.
 
-**Transposition à d'autres sujets** : les dictées aménagées de la série professionnelle reviennent toujours sur les mêmes familles de pièges — homophones grammaticaux, accords à marque muette, infinitif après préposition, orthographe lexicale de noms courants. S'entraîner en posant la grille des deux questions (classe du mot, accord) devant n'importe quel texte à trous prépare directement les sessions suivantes ; garder deux minutes de relecture dédiée aux seules finales (-s, -ent) et aux mots à lettres muettes est le réflexe qui rapporte le plus de points sur dix.
+**Transposition à d'autres sujets** : pour s'entraîner sur un autre texte à trous, repérer la classe du mot, vérifier l'accord et relire la phrase pour en contrôler le sens. Garder deux minutes pour relire les finales (-s, -ent), les lettres muettes et les consonnes doubles.

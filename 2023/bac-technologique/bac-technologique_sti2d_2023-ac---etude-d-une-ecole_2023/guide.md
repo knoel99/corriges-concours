@@ -4,6 +4,8 @@
 
 **Rédaction** · Claude Opus 5.5 Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 **Nature de l'épreuve.** Oral de contrôle du baccalauréat technologique STI2D, session 2023, pour l'enseignement de spécialité « Ingénierie, innovation et développement durable » (2I2D), enseignement spécifique Architecture et construction : sujet 2023-19-AC, coefficient 16. Le candidat reçoit le dossier et le questionnaire, prépare pendant 1 heure, puis il est interrogé pendant 20 minutes : 10 minutes pour exposer les conclusions de sa préparation, puis les questions de l'examinateur sur la résolution du problème posé. Calculatrice autorisée, aucun document. Le règlement rappelé en page 1 annonce une problématique technologique « sans entraîner le développement de calculs mathématiques importants » : l'oral évalue surtout la capacité à exploiter un dossier technique, à employer le vocabulaire juste et à conclure.
@@ -25,8 +27,6 @@ Q1 à Q5 forment la partie relative aux enseignements communs, Q6 à Q10 la part
 **Difficulté.** Sujet accessible : les calculs se limitent à des quotients e/λ, une tangente et des pourcentages. La difficulté est ailleurs : connaître le vocabulaire (Bbio, Cep, Tic, BEPOS, Eges, FDES, unité fonctionnelle), trouver l'information dans le bon document (le diagramme des exigences DTR1 sert à Q1, Q7 et Q9) et conclure explicitement à chaque question.
 
 **Gestion du temps.** Sur l'heure de préparation : environ 25 minutes pour les sept questions de lecture et d'argumentation (Q1 à Q5, Q7, Q9), 20 minutes pour les trois calculs posés (Q6, Q8, Q10), 10 à 15 minutes pour bâtir le support de l'exposé (plan proposé dans le bilan). Les questions Q3, Q6, Q8 et Q10 sont des points sûrs : lecture directe, somme de résistances, formule donnée, deux pourcentages.
-
-**Source.** Le diagramme des exigences (DTR1, imprimé pivoté dans le PDF) et les figures ne figurent pas dans l'extraction texte du sujet : ils ont été lus sur le PDF.
 
 ## Partie relative aux enseignements communs
 
@@ -56,11 +56,11 @@ Le diagramme des exigences (DTR1) fournit des arguments pour chacun des trois pi
 |---|---|---|
 | Social | 1 : école maternelle et élémentaire pour 240 personnes. 1.6 : accessibilité des personnes à mobilité réduite (réglementation en vigueur). 1.7 : projet fédérateur de lien social, entreprises engagées dans une démarche de responsabilité sociétale (RSE). 1.3 et 1.4 : qualité de l'air (VMC double flux, membrane anti-radon, produits de finition intérieure classés A+) et confort hygrothermique (isolation importante, plafonds rayonnants). | Un service public d'éducation de proximité, accessible à tous, sain et confortable pour les enfants et le personnel. |
 | Économique | 1.7 : coût inférieur à 1,6 M€ (estimatif de 1 584 000 € TTC), coût d'entretien et d'exploitation limité, bâtiment performant énergétiquement. | Un investissement maîtrisé pour la commune et des dépenses de fonctionnement (énergie, entretien) réduites sur toute la durée de vie. |
-| Environnemental | 1.5 : conception bioclimatique, équipements hydro-économes, eaux pluviales gérées par noue et rétention pour l'arrosage des espaces verts, matériaux moins carbonés, toiture largement solarisée, chantier à faible impact. 1.1 et 1.2 : ossature bois, RT2012 et label E+C-. | Moins d'énergie et d'eau consommées, production d'énergie renouvelable, empreinte carbone réduite. |
+| Environnemental | 1.5 : conception bioclimatique, équipements hydro-économes, eaux pluviales gérées par noue et rétention pour l'arrosage des espaces verts, matériaux moins carbonés, toiture largement solarisable, chantier à faible impact. 1.1 et 1.2 : ossature bois, RT2012 et label E+C-. | Moins d'énergie et d'eau consommées, possibilité de produire de l'énergie solaire, empreinte carbone réduite. |
 
 Le coût prévisionnel respecte l'exigence 1.7 : 1 584 000 € TTC est inférieur au plafond de 1 600 000 €, avec une marge de 16 000 €, soit 1 %.
 
-**Le projet répond aux trois piliers : social (accueil de 240 personnes, accessibilité, santé et confort des usagers), économique (1 584 000 € TTC, sous le plafond de 1,6 M€, et exploitation sobre) et environnemental (bioclimatisme, gestion de l'eau, énergie renouvelable, matériaux bas carbone).**
+**Le projet répond aux trois piliers : social (accueil de 240 personnes, accessibilité, santé et confort des usagers), économique (1 584 000 € TTC, sous le plafond de 1,6 M€, et exploitation sobre) et environnemental (bioclimatisme, gestion de l'eau, potentiel solaire de la toiture, matériaux bas carbone).**
 
 > [!METHODE]
 > Un argument complet tient en trois temps : l'exigence (avec son identifiant dans le diagramme), la donnée chiffrée quand elle existe (1 584 000 € TTC face au plafond de 1,6 M€) et l'effet obtenu. Un argument par pilier bien rattaché au dossier vaut mieux qu'une liste générale apprise par cœur.
@@ -85,21 +85,21 @@ La RT2012 repose sur trois exigences de résultat : le besoin bioclimatique (Bbi
 | Besoin bioclimatique | Bbio ≤ Bbiomax | conservé (socle) |
 | Énergie primaire des cinq usages réglementaires | Cep ≤ Cepmax | conservé (socle) |
 | Confort d'été | Tic ≤ Ticréf | conservé (socle) |
-| Bilan énergétique sur tous les usages, production renouvelable comprise | non (cinq usages seulement) | **critère Énergie** : bilan BEPOS, niveaux E1 à E4 |
-| Émissions de gaz à effet de serre sur le cycle de vie | non | **critère Carbone** : Eges, niveaux C1 et C2 |
+| Bilan énergétique sur tous les usages, autoconsommation et exportation comprises | non (cinq usages seulement) | **critère Énergie** : bilan BEPOS, niveaux E1 à E4 |
+| Émissions de gaz à effet de serre sur le cycle de vie | non | **critère Carbone** : Eges et EgesPCE, niveaux C1 et C2 |
 
-1. **Le critère Énergie (niveaux E1 à E4), évalué par le bilan BEPOS** : bilan entre l'énergie primaire non renouvelable consommée pour tous les usages du bâtiment, au-delà des cinq usages de la RT2012, et l'énergie renouvelable que le bâtiment produit. Pour un ERP, le niveau E3 correspond à 40 % de réduction des consommations et au recours à 40 kWh·m⁻²·an⁻¹ d'énergies renouvelables (figure 4).
-2. **Le critère Carbone (niveaux C1 et C2), évalué par les émissions de gaz à effet de serre Eges sur tout le cycle de vie du bâtiment** : fabrication et transport des matériaux et équipements, chantier, énergie consommée pendant l'exploitation, fin de vie. Le niveau C2 renforce la réduction de l'empreinte carbone en agissant à la fois sur l'énergie consommée et sur le choix des matériaux (figure 4).
+1. **Le critère Énergie (niveaux E1 à E4) repose sur le bilan BEPOS.** Il couvre tous les usages du bâtiment, au-delà des cinq usages de la RT2012. On part de la consommation d'énergie primaire non renouvelable, hors énergie de récupération. On en déduit l'énergie renouvelable ou de récupération exportée vers le réseau, exprimée elle aussi en énergie primaire. L'autoconsommation réduit déjà l'énergie à fournir au bâtiment. Pour l'école, établissement recevant du public (ERP), la figure 4 associe au niveau E3 une réduction des consommations de 40 % et le recours à 40 kWh·m⁻²·an⁻¹ d'énergies renouvelables.
+2. **Le critère Carbone (niveaux C1 et C2) porte sur les émissions de gaz à effet de serre.** L'indicateur Eges couvre tout le cycle de vie du bâtiment, de la fabrication des matériaux à la fin de vie, en incluant le chantier et les consommations d'énergie et d'eau. L'indicateur EgesPCE porte sur les seuls produits de construction et équipements. Le niveau C2 renforce la réduction de l'empreinte carbone en agissant à la fois sur l'énergie consommée et sur le choix des matériaux (figure 4).
 
 Intérêt pour les enjeux environnementaux actuels :
 
-- **critère Énergie** : réduire la consommation d'énergies non renouvelables, fossiles en particulier, et produire de l'énergie renouvelable sur le bâtiment (toiture solarisée, exigence 1.5) participe à la transition énergétique et à la démarche de territoire à énergie positive dans laquelle s'inscrit l'école ;
+- Pour le **critère Énergie**, réduire la consommation d'énergies non renouvelables, fossiles en particulier, et développer la production renouvelable contribuent à la transition énergétique et à la démarche de territoire à énergie positive. L'exigence 1.5 prévoit à cette fin une toiture largement solarisable.
 - **critère Carbone** : la lutte contre le réchauffement climatique impose de réduire les émissions de gaz à effet de serre. Plus un bâtiment est sobre en exploitation, plus les émissions dues à la fabrication de ses matériaux (le carbone « gris ») pèsent dans son bilan : il faut donc les compter, ce qui oriente vers des matériaux bas carbone comme le bois (Q3 et Q4).
 
 Ces deux critères, expérimentés par le label E+C-, ont préparé la réglementation environnementale RE2020, qui a succédé à la RT2012 pour les bâtiments neufs.
 
 > [!METHODE]
-> Pour justifier l'intérêt d'un critère au regard des enjeux environnementaux, reliez-le à un enjeu précis (transition énergétique et ressources non renouvelables pour l'énergie, réchauffement climatique pour le carbone), puis à un élément concret du projet (toiture solarisée, ossature bois).
+> Pour justifier l'intérêt d'un critère au regard des enjeux environnementaux, reliez-le à un enjeu précis (transition énergétique et ressources non renouvelables pour l'énergie, réchauffement climatique pour le carbone), puis à un élément concret du projet (toiture solarisable, ossature bois).
 
 > [!PIEGE]
 > Citer le Bbio ou le Cep : ce sont des exigences de la RT2012, que le label conserve comme socle. Autre confusion fréquente : le Cep, limité aux cinq usages conventionnels, n'est pas le bilan BEPOS, qui porte sur tous les usages et tient compte de la production renouvelable.
@@ -114,11 +114,11 @@ Ces deux critères, expérimentés par le label E+C-, ont préparé la réglemen
 
 #### Solution
 
-L'unité fonctionnelle quantifie le service rendu par le produit étudié : c'est la référence commune à laquelle tous les impacts d'une analyse de cycle de vie sont rapportés. Les deux FDES du DTR3 ont la même :
+L'unité fonctionnelle quantifie le service rendu par le produit étudié : c'est la référence commune à laquelle tous les impacts d'une analyse de cycle de vie sont rapportés. Pour la comparaison demandée, on retient la base commune aux deux FDES du DTR3.
 
 **Unité fonctionnelle : assurer la fonction de 1 m² de mur (paroi) pendant une durée de vie de référence de 100 ans.**
 
-Elle est formulée « 1 m² de paroi » pour le mur à ossature bois et « 1 m² de mur porteur en béton armé » pour le voile béton : même fonction (mur), même quantité (1 m²), même durée (100 ans). Les deux potentiels de réchauffement climatique sont donc exprimés sur la même base et se comparent directement. Les deux produits sont d'ailleurs décrits sans isolant (mur bois « non isolé », voile béton de 20 cm) : on compare bien les deux structures.
+La fiche du mur à ossature bois non isolé indique « 1 m² de paroi » et celle du voile en béton indique « 1 m² de mur porteur en béton armé ». On peut donc comparer les impacts déclarés pour la même surface et la même durée. Seule la seconde fiche précise le rôle porteur. Les extraits ne suffisent pas à établir que les deux murs ont la même capacité portante.
 
 > [!METHODE]
 > Une unité fonctionnelle précise trois choses : quelle fonction, en quelle quantité, pendant combien de temps. Deux produits ne se comparent que pour la même unité fonctionnelle : comparer 1 m² de mur bois à 1 m³ de béton, ou deux durées de vie différentes, n'aurait aucun sens.
@@ -160,7 +160,7 @@ $$
 \end{aligned}
 $$
 
-**Sur son cycle de vie, le mur à ossature bois émet environ 5,3 fois moins de gaz à effet de serre que le voile béton : 81 % de moins, soit 74,9 kg eq. CO₂ évités par m² de mur.**
+**Pour 1 m² de mur sur 100 ans, le potentiel de réchauffement climatique déclaré pour le voile en béton est environ 5,3 fois celui du mur à ossature bois. L'écart en faveur du bois atteint 74,9 kg éq. CO₂, soit 81 % de moins par rapport au béton.**
 
 Cet écart tient à la nature des matériaux :
 
@@ -201,7 +201,7 @@ Cette partie vérifie l'enveloppe et la conception du bâtiment : résistance th
 
 - **Résistance thermique** d'une couche homogène : R = e/λ, en m²·K·W⁻¹, avec e en m et λ en W·m⁻¹·K⁻¹. Plus λ est faible, plus le matériau est isolant. Les couches d'une paroi sont en série : leurs résistances s'additionnent, ainsi que les résistances superficielles intérieure (Rsi) et extérieure (Rse), qui traduisent les échanges par convection et rayonnement aux surfaces.
 - **Coefficient de transmission** : U = 1/R, en W·m⁻²·K⁻¹. Le flux de chaleur qui traverse une paroi de surface S soumise à un écart de température ΔT vaut Φ = U·S·ΔT.
-- **Bioclimatisme** : concevoir le bâtiment avec son climat (orientation, apports solaires d'hiver, protections d'été, compacité, inertie, éclairage naturel) pour réduire ses besoins avant de les couvrir par des équipements. La RT2012 le mesure par le Bbio, exprimé en points : Bbio = 2 × (Bchauffage + Brefroidissement) + 5 × Béclairage.
+- **Bioclimatisme** : concevoir le bâtiment avec son climat (orientation, apports solaires d'hiver, protections d'été, compacité, inertie, éclairage naturel) pour réduire ses besoins avant de les couvrir par des équipements. La RT2012 le mesure par le Bbio, exprimé en points : Bbio = 2 × (Bchauffage + Brefroidissement) + 5 × Béclairage. Le terme de refroidissement est nul ici, car le DTR6 indique que l'école n'est pas climatisée.
 - **Hauteur angulaire du soleil** h : angle entre la direction du soleil et l'horizontale. Le soleil est haut en été et bas en hiver. Dans un triangle rectangle, la tangente d'un angle aigu est le rapport du côté opposé au côté adjacent.
 - **Gain relatif** par rapport à une valeur maximale autorisée : (valeur max − valeur)/valeur max. Un gain positif signifie que la valeur est sous le maximum, donc que l'exigence est respectée.
 
@@ -231,13 +231,13 @@ Le bardage, le double tasseautage, le pare-pluie et la membrane d'étanchéité 
 | Isolation (60) | 0,060 | 0,037 | 1,622 | 25,0 % |
 | Placo | 0,013 | 0,300 | 0,043 | 0,7 % |
 | Rsi | — | — | 0,130 | 2,0 % |
-| **Total** | | | **6,481** | 100 % |
+| **Total calculé avant arrondi des couches** | | | **6,482** | 100 % |
 
 $$
 \begin{aligned}
 R_{\text{paroi}} &= R_{se} + R_{\text{OSB}} + R_{\text{iso 145}} + R_{\text{iso 60}} + R_{\text{placo}} + R_{si} \\
-&= 0{,}040 + 0{,}115 + 4{,}531 + 1{,}622 + 0{,}043 + 0{,}130 \\
-&\approx 6{,}48\ \mathrm{m^2\cdot K\cdot W^{-1}}
+&= 0{,}040 + \frac{0{,}015}{0{,}13} + \frac{0{,}145}{0{,}032} + \frac{0{,}060}{0{,}037} + \frac{0{,}013}{0{,}300} + 0{,}13 \\
+&\approx 6{,}4816\ \mathrm{m^2\cdot K\cdot W^{-1}}
 \end{aligned}
 $$
 
@@ -252,20 +252,20 @@ Sans les résistances superficielles, les matériaux seuls donnent 6,31 m²·K·
 $$
 \begin{aligned}
 U &= \frac{1}{R_{\text{paroi}}} \\
-&= \frac{1}{6{,}48} \\
+&\approx \frac{1}{6{,}48} \\
 &\approx 0{,}15\ \mathrm{W\cdot m^{-2}\cdot K^{-1}}
 \end{aligned}
 $$
 
 Les déperditions par les murs sont faibles, ce qui contribue à un Bbio bas (Q7).
 
-Remarque : le calcul par couches homogènes suppose l'isolant continu. En réalité, les montants de l'ossature traversent l'isolant de 145 mm et forment des ponts thermiques intégrés : la résistance réelle de cette couche est un peu plus faible. La marge par rapport à la préconisation reste large.
+Remarque : le calcul par couches homogènes suppose l'isolant continu. En réalité, les montants de l'ossature traversent l'isolant de 145 mm et forment des ponts thermiques intégrés : ils réduisent la résistance thermique de cette couche. Le DTR4 ne donne pas la conductivité des montants pour chiffrer cet effet.
 
 > [!METHODE]
 > Paroi multicouche : un tableau « couche, e, λ, R = e/λ » évite les oublis ; on additionne ensuite les R (Rsi et Rse comprises), on compare le total au seuil avec l'unité, puis on conclut.
 
 > [!PIEGE]
-> Laisser les épaisseurs en millimètres (le résultat serait mille fois trop grand) ou calculer λ/e au lieu de e/λ. Autre piège : croire que R > 4 est une exigence réglementaire par paroi. La RT2012 fixe surtout des exigences de résultat (Bbio, Cep, Tic) ; les valeurs de la figure 6 sont des préconisations de conception.
+> Laisser les épaisseurs en millimètres (chaque rapport e/λ serait mille fois trop grand) ou calculer λ/e au lieu de e/λ. Autre piège : croire que R > 4 est une exigence réglementaire par paroi. La RT2012 fixe surtout des exigences de résultat (Bbio, Cep, Tic) ; les valeurs de la figure 6 sont des préconisations de conception.
 
 > [!JURY]
 > Quand la consigne demande de commenter un résultat, on attend une comparaison explicite au seuil, avec l'unité, et une conclusion sur la conformité : un calcul juste sans commentaire ne traite que la moitié de la question.
@@ -273,7 +273,7 @@ Remarque : le calcul par couches homogènes suppose l'isolant continu. En réali
 ### Q7
 
 > [!INDICATION]
-> Parmi les trois exigences de la RT2012, laquelle ne dépend que de la conception du bâti, et pas des équipements ?
+> Parmi les trois exigences de la RT2012, laquelle évalue les besoins liés à la conception du bâti indépendamment du rendement des équipements ?
 
 > [!INDICATION]
 > Cherchez dans le DTR1 le bloc consacré à la RT2012 et relevez la valeur maximale associée ; le DTR6 donne la valeur obtenue par le projet.
@@ -282,12 +282,14 @@ Remarque : le calcul par couches homogènes suppose l'isolant continu. En réali
 
 **L'exigence de la RT2012 qui fait référence au bioclimatisme est le besoin bioclimatique : Bbio ≤ Bbiomax, avec Bbiomax = 75 pour l'école (exigence 1.2.1 du DTR1).**
 
-Le Bbio, exprimé en points, évalue les besoins du bâti en chauffage, en refroidissement et en éclairage artificiel. Il ne dépend que de la conception : implantation et orientation, compacité, isolation, surfaces vitrées et apports solaires, inertie, protections solaires. Il est indépendant des équipements, dont la consommation est mesurée par le Cep. Pour l'école, Bbio = 60,9 ≤ 75 (gain de 18,8 %, DTR6) : l'exigence est respectée, grâce à la conception bioclimatique (exigence 1.5), à l'isolation renforcée (Q6) et au débord de toiture sud (exigence 1.4, Q8 et Q9).
+Le Bbio, exprimé en points, évalue les besoins conventionnels de chauffage, d'éclairage artificiel et, en RT2012, de refroidissement pour les locaux climatisés. L'école est classée « Groupe non refroidi » dans le DTR6. Le calcul de son Bbio ne retient donc pas de besoin de froid. Il caractérise la conception du bâti (orientation, compacité, isolation, vitrages, inertie et protections solaires), indépendamment du rendement des équipements. Le Cep évalue la consommation conventionnelle d'énergie primaire des cinq usages réglementaires.
 
-Les deux autres exigences de la RT2012 sont également respectées : Cep = 69,4 ≤ 100 kWhep·m⁻²·an⁻¹ et Tic = 32,40 ≤ 34,00 (confort d'été).
+Pour l'école, Bbio = 60,9 ≤ 75 (gain de 18,8 %, DTR6). L'exigence est respectée. L'isolation renforcée (Q6) limite les besoins de chauffage. Le débord de toiture sud (exigence 1.4, Q8 et Q9) contribue au confort d'été.
+
+Les deux autres exigences de la RT2012 sont également respectées : Cep = 69,4 ≤ 100 kWhep·m⁻²·an⁻¹ et Tic = 32,40 °C ≤ 34,00 °C (confort d'été).
 
 > [!PIEGE]
-> Répondre « conception bioclimatique » (exigence 1.5) : c'est un objectif du projet, pas l'exigence de la RT2012, qui se trouve dans le bloc 1.2.1. Autre confusion : le Bbio mesure les besoins du bâti (ce que le bâtiment demande), le Cep la consommation d'énergie primaire des équipements qui couvrent ces besoins (ce que l'on dépense).
+> Répondre « conception bioclimatique » (exigence 1.5) : c'est un objectif du projet, pas l'exigence de la RT2012, qui se trouve dans le bloc 1.2.1. Autre confusion : le Bbio mesure les besoins du bâti (ce que le bâtiment demande), le Cep évalue la consommation conventionnelle d'énergie primaire des cinq usages réglementaires.
 
 ### Q8
 
@@ -295,7 +297,7 @@ Les deux autres exigences de la RT2012 sont également respectées : Cep = 69,4 
 > Faites un schéma en coupe : le rayon limite passe par l'extrémité de la casquette et atteint le mur au bas de la hauteur H à protéger.
 
 > [!INDICATION]
-> Dans le triangle rectangle obtenu, h2 est l'angle au pied du mur : identifiez le côté opposé et le côté adjacent, puis isolez L. Vérifiez que la calculatrice est en degrés.
+> Repérez l'angle h2 entre le rayon et l'horizontale. Quel angle du triangle lui est égal par parallélisme ? Identifiez les côtés opposé et adjacent, puis isolez L. Vérifiez que la calculatrice est en degrés.
 
 #### Solution
 
@@ -321,7 +323,7 @@ La casquette doit arrêter totalement le rayonnement solaire direct sur la haute
             +-------------------------------  niveau 0 (bas du vitrage)
 ```
 
-Avec le mur (côté vertical H) et la casquette (côté horizontal L), le rayon forme un triangle rectangle dont l'angle au pied du mur vaut h2. Le côté opposé à h2 est H, le côté adjacent est L, d'où :
+L'angle h2 est mesuré entre le rayon et l'horizontale au pied du mur. La casquette étant parallèle à cette horizontale, le rayon fait le même angle h2 avec la casquette à son extrémité. Dans le triangle rectangle, le côté opposé à cet angle est la hauteur H du mur et le côté adjacent est la longueur L de la casquette. On obtient
 
 $$
 \tan h_2 = \frac{H}{L}
@@ -333,7 +335,7 @@ $$
 \begin{aligned}
 L &= \frac{H}{\tan h_2} \\
 &= \frac{3{,}10}{\tan 52^\circ} \\
-&= \frac{3{,}10}{1{,}280} \\
+&\approx \frac{3{,}10}{1{,}280} \\
 &\approx 2{,}42\ \mathrm{m}
 \end{aligned}
 $$
@@ -363,12 +365,12 @@ La casquette réalisée est légèrement plus longue que la longueur minimale ca
 $$
 \begin{aligned}
 \Delta L &= L_{\text{réalisée}} - L_{\text{calculée}} \\
-&= 2{,}44 - 2{,}42 \\
-&= 0{,}02\ \mathrm{m}
+&= 2{,}44 - \frac{3{,}10}{\tan 52^\circ} \\
+&\approx 0{,}018\ \mathrm{m}
 \end{aligned}
 $$
 
-soit 2 cm, moins de 1 % de la longueur calculée. Avec L = 2,44 m, le rayonnement direct est totalement arrêté dès que la hauteur du soleil dépasse :
+soit environ 1,8 cm, ou 0,74 % de la longueur calculée. Avec L = 2,44 m, le rayonnement direct est totalement arrêté dès que la hauteur du soleil dépasse :
 
 $$
 \begin{aligned}
@@ -378,9 +380,7 @@ h_{\text{lim}} &= \arctan\left(\frac{H}{L_{\text{réalisée}}}\right) \\
 \end{aligned}
 $$
 
-Comme 51,8° < 52°, la protection est assurée pour toute hauteur du soleil supérieure ou égale à h2. **Le dimensionnement est validé : la casquette réalisée (2,44 m) est conforme au calcul (2,42 m), avec une petite marge de 2 cm.** Elle correspond au débord de toiture sud de l'exigence 1.4. En hiver, le soleil plus bas (hauteur h1 inférieure à h2) passe sous la casquette et apporte des gains solaires gratuits.
-
-Remarque (ordre de grandeur) : à midi solaire, la hauteur du soleil vaut h = 90° − φ + δ, où φ est la latitude (environ 47° N en Loire-Atlantique) et δ la déclinaison du soleil, qui varie de −23,4° au solstice d'hiver à +23,4° au solstice d'été. On obtient environ 66° fin juin, 43° aux équinoxes et 20° fin décembre. La hauteur de 52° correspond à une déclinaison d'environ 9°, atteinte vers la mi-avril et vers la fin août : à midi, la casquette ombre entièrement le vitrage sud de la mi-avril à la fin août, et le laisse en grande partie ensoleillé en hiver.
+Comme 51,8° < 52°, la protection est assurée pour toute hauteur du soleil supérieure ou égale à h2. **Le dimensionnement est validé : la casquette réalisée (2,44 m) est conforme au calcul (2,42 m), avec une marge d'environ 1,8 cm.** Elle correspond au débord de toiture sud de l'exigence 1.4. En hiver, le rayon de la figure 7 passe sous la casquette car sa hauteur angulaire h1 est inférieure à l'angle limite. Le bâtiment bénéficie alors d'apports solaires gratuits.
 
 > [!METHODE]
 > Valider un dimensionnement, c'est comparer la valeur réalisée à la valeur calculée dans le bon sens (ici, la casquette doit être au moins aussi longue que le calcul), chiffrer l'écart, puis conclure.
@@ -401,17 +401,17 @@ Remarque (ordre de grandeur) : à midi solaire, la hauteur du soleil vaut h = 90
 Les lignes déjà renseignées du tableau 4 donnent la définition du gain :
 
 $$
-\text{Gain} = \frac{\text{valeur max} - \text{valeur du projet}}{\text{valeur max}} \times 100
+\text{Gain relatif} = \frac{\text{valeur max} - \text{valeur du projet}}{\text{valeur max}}
 $$
 
-En effet, (75 − 60,9)/75 = 18,8 % pour le Bbio et (100 − 69,4)/100 = 30,6 % pour le Cep, valeurs inscrites dans le tableau.
+On multiplie la valeur décimale du rapport par 100 pour l'exprimer en pourcentage. On retrouve ainsi (75 − 60,9)/75 = 18,8 % pour le Bbio et (100 − 69,4)/100 = 30,6 % pour le Cep, valeurs inscrites dans le tableau.
 
 Indicateur énergie, niveau E3 :
 
 $$
 \begin{aligned}
-\text{Gain}_{\text{BEPOS}} &= \frac{67{,}9 - 40{,}0}{67{,}9} \times 100 \\
-&= \frac{27{,}9}{67{,}9} \times 100 \\
+\text{Gain}_{\text{BEPOS}} &= \frac{67{,}9 - 40{,}0}{67{,}9} \\
+&= \frac{27{,}9}{67{,}9} \\
 &\approx 41{,}1\ \%
 \end{aligned}
 $$
@@ -420,8 +420,8 @@ Indicateur carbone, niveau C2 (la ligne carbone du tableau 4 reprend par erreur 
 
 $$
 \begin{aligned}
-\text{Gain}_{\text{Eges}} &= \frac{955{,}5 - 897{,}2}{955{,}5} \times 100 \\
-&= \frac{58{,}3}{955{,}5} \times 100 \\
+\text{Gain}_{\text{Eges}} &= \frac{955{,}5 - 897{,}2}{955{,}5} \\
+&= \frac{58{,}3}{955{,}5} \\
 &\approx 6{,}1\ \%
 \end{aligned}
 $$
@@ -436,11 +436,13 @@ $$
 
 Conclusion :
 
-- énergie : BEPOS = 40,0 ≤ BEPOSmax = 67,9 kWh·m⁻²·an⁻¹, le gain est positif, **le niveau Énergie 3 est atteint** ; le résultat est cohérent avec l'objectif décrit pour un ERP en figure 4 (40 % de réduction des consommations) ;
-- carbone : Eges = 897,2 ≤ Egesmax = 955,5 kg eq. CO₂ par m² de surface de plancher, le gain est positif, **le niveau Carbone 2 est atteint**, et la condition « a minima Énergie 1 » de ce niveau est remplie puisque le bâtiment atteint E3 ;
-- socle RT2012 : Bbio = 60,9 ≤ 75, Cep = 69,4 ≤ 100 et Tic = 32,40 ≤ 34,00 : la RT2012 est respectée.
+- Le bilan BEPOS de 40,0 kWh·m⁻²·an⁻¹ est inférieur au plafond de 67,9 kWh·m⁻²·an⁻¹. **Le niveau Énergie 3 est atteint.** Les 41,1 % mesurent la marge sous ce plafond. Ce calcul ne mesure ni la réduction des consommations ni la quantité d'énergie renouvelable utilisée, toutes deux évoquées en figure 4.
+- Les émissions Eges de 897,2 kg éq. CO₂ par m² de surface de plancher sont inférieures au plafond de 955,5 dans la même unité. **Le critère carbone du DTR6 pour le niveau C2 est satisfait.** Le niveau E3 dépasse le minimum Énergie 1 indiqué en figure 4.
+- Les trois exigences de résultat de la RT2012 présentées dans le DTR6 sont respectées. Le Bbio vaut 60,9 points pour un maximum de 75, le Cep vaut 69,4 kWhep·m⁻²·an⁻¹ pour un maximum de 100 et la Tic atteint 32,40 °C pour une référence de 34,00 °C.
 
-**L'école satisfait aux critères du niveau E3C2 et peut obtenir le label E+C- à ce niveau, délivré à titre provisoire en phase de conception (CERTIVEA).** La marge énergétique (41,1 %) est confortable ; la marge carbone (6,1 %) est faible et repose directement sur le choix de matériaux bas carbone comme l'ossature bois (Q4).
+**L'école satisfait donc aux critères E3C2 étudiés dans le sujet.** La marge énergétique (41,1 %) est confortable. La marge carbone (6,1 %) est plus étroite. L'ossature bois contribue à limiter les émissions (Q4), sans que le DTR6 permette d'isoler sa contribution.
+
+Le dossier évoque une labélisation provisoire en phase de conception. Pour confirmer le niveau C2 complet, il faudrait aussi vérifier le seuil propre aux produits de construction et équipements (EgesPCE). Le DTR6 ne fournit ni cet indicateur ni son plafond.
 
 > [!METHODE]
 > Retrouver une formule sur les lignes déjà calculées d'un tableau est un réflexe sûr : on évite ainsi de choisir le mauvais dénominateur. Pour une labélisation à plusieurs critères, on vérifie chaque critère séparément, puis les conditions croisées (ici, C2 exige au moins E1).
@@ -449,7 +451,7 @@ Conclusion :
 > Diviser par la valeur du projet au lieu de la valeur maximale : (67,9 − 40,0)/40,0 ≈ 69,8 %, résultat faux. Le contrôle sur la ligne Bbio le montre : (75 − 60,9)/60,9 ≈ 23,2 %, alors que le tableau indique 18,80 %.
 
 > [!JURY]
-> Quand la consigne demande de conclure, la conclusion doit être écrite et dite : niveau atteint ou non pour chaque indicateur, avec la marge. Signaler une incohérence du document, comme l'intitulé de la ligne carbone, montre une lecture attentive.
+> À l'oral, donnez pour chaque indicateur le résultat de la comparaison et la marge obtenue, puis précisez la portée de la conclusion. Signaler une incohérence du document, comme l'intitulé de la ligne carbone, montre une lecture attentive.
 
 ## Bilan
 
@@ -457,16 +459,16 @@ Conclusion :
 
 | Question | Résultat |
 |---|---|
-| Q1 | Trois piliers justifiés par le DTR1 : 240 personnes, accessibilité, qualité de l'air ; 1 584 000 € TTC < 1,6 M€ ; bioclimatisme, eau, énergie solaire, matériaux bas carbone |
-| Q2 | Critères ajoutés par E+C- : Énergie (bilan BEPOS) et Carbone (Eges sur le cycle de vie) |
+| Q1 | Trois piliers justifiés par le DTR1 : 240 personnes, accessibilité, qualité de l'air ; 1 584 000 € TTC < 1,6 M€ ; bioclimatisme, eau, potentiel solaire de la toiture, matériaux bas carbone |
+| Q2 | Le label E+C- ajoute le bilan BEPOS pour tous les usages et le bilan carbone sur le cycle de vie (Eges et EgesPCE) |
 | Q3 | Unité fonctionnelle : 1 m² de mur pendant 100 ans |
-| Q4 | 17,3 contre 92,2 kg eq. CO₂ : bois 5,3 fois moins émetteur, 81 % de moins |
+| Q4 | Pour 1 m² de mur sur 100 ans, 17,3 contre 92,2 kg éq. CO₂, soit un impact climatique inférieur de 81 % pour l'ossature bois |
 | Q5 | Filière sèche : chantier rapide et propre (ou légèreté, isolant logé dans l'ossature) |
 | Q6 | R ≈ 6,48 m²·K·W⁻¹ > 4 ; U ≈ 0,15 W·m⁻²·K⁻¹ |
 | Q7 | Bbio ≤ Bbiomax (60,9 ≤ 75) |
 | Q8 | L = 3,10 / tan 52° ≈ 2,42 m |
 | Q9 | 2,44 m ≥ 2,42 m : validé, ombrage total dès 51,8° |
-| Q10 | Gains de 41,1 % (BEPOS) et 6,1 % (Eges) : E3C2 atteint |
+| Q10 | Gains de 41,1 % (BEPOS) et 6,1 % (Eges). Les critères E3C2 étudiés sont satisfaits. |
 
 **Méthodes à retenir.**
 
@@ -496,6 +498,6 @@ Conclusion :
 - *Pourquoi Rsi est-elle plus grande que Rse ?* À l'extérieur, le vent active les échanges par convection à la surface du mur : la résistance superficielle extérieure est plus faible (0,04 contre 0,13 m²·K·W⁻¹ ici).
 - *Quel flux traverse 1 m² de ce mur pour 20 °C d'écart ?* Φ = U·S·ΔT = 0,154 × 1 × 20 ≈ 3,1 W.
 - *Énergie primaire ou énergie finale ?* L'énergie finale est celle livrée au bâtiment (au compteur) ; l'énergie primaire est celle prélevée dans la nature pour la produire et l'acheminer, pertes comprises. Dans la RT2012, 1 kWh d'électricité finale compte pour 2,58 kWh d'énergie primaire.
-- *Que se passerait-il sans casquette ?* Le soleil d'été traverserait le vitrage sud : surchauffe, confort d'été dégradé (Tic plus élevé) et besoin de refroidissement accru (Bbio plus élevé).
+- *Que se passerait-il sans casquette ?* Le vitrage sud laisserait entrer davantage de rayonnement direct en été, avec un risque de surchauffe et de hausse de la Tic. Pour cette école non climatisée, on ne peut pas en déduire une hausse du Bbio de la RT2012 (Q7).
 - *Comment réduire encore l'empreinte carbone ?* Isolants biosourcés (fibre de bois, ouate de cellulose), moins de béton dans les fondations et les dalles, énergie moins carbonée, réemploi de matériaux.
-- *Qu'est-ce que la RE2020 ?* La réglementation environnementale qui a remplacé la RT2012 pour les bâtiments neufs à partir de 2022 : elle reprend les deux axes expérimentés par E+C- (énergie et carbone sur le cycle de vie) et ajoute un indicateur de confort d'été.
+- *Qu'est-ce que la RE2020 ?* La réglementation environnementale qui a remplacé la RT2012 pour les bâtiments neufs à partir de 2022 : elle reprend les deux axes expérimentés par E+C- (énergie et carbone sur le cycle de vie) et remplace la Tic par les degrés-heures d'inconfort (DH) pour évaluer le confort d'été.

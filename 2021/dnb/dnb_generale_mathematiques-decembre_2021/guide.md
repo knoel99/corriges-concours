@@ -4,14 +4,16 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de mathématiques du diplôme national du brevet, série générale, session de décembre 2021 (sujet 21GENMATNC3), durée 2 h, notée sur 100 points, calculatrice avec mode examen autorisée, annexe (pages 9/10 et 10/10 : graphique de l'exercice 6, scripts Scratch de l'exercice 8) à rendre avec la copie. Le contexte est calédonien : météo de Nouméa, préalerte cyclonique sur les vitres d'un immeuble, pâtisserie qui vend en francs, phare Amédée.
+Épreuve de mathématiques du diplôme national du brevet, série générale, session de décembre 2021 (sujet 21GENMATNC3), durée 2 h, notée sur 100 points, calculatrice en mode examen actif ou sans mémoire de type collège autorisée, annexe (pages 9/10 et 10/10 : graphique de l'exercice 6, scripts Scratch de l'exercice 8) à rendre avec la copie. Le contexte est calédonien : météo de Nouméa, protection des vitres d'un immeuble lors d'une préalerte cyclonique, pâtisserie qui vend en francs, phare Amédée.
 
 **Découpage et notions mobilisées** — huit exercices indépendants :
 
 - **Exercice 1 (18 pts)** : six affirmations vrai/faux à justifier — pourcentages, fractions et PGCD, équations du premier degré, volume de la boule, trigonométrie et angles, dénombrement ;
-- **Exercice 2 (10 pts)** : statistiques descriptive — moyenne, étendue, médiane, pourcentage ;
+- **Exercice 2 (10 pts)** : statistiques descriptives — moyenne, étendue, médiane, pourcentage ;
 - **Exercice 3 (10 pts)** : théorème de Pythagore et problème concret (conversions d'unités, comparaison besoin/disponible) ;
 - **Exercice 4 (14 pts)** : arithmétique — nombres premiers, décomposition en facteurs premiers, divisibilité, division euclidienne, partage, pourcentage de réduction ;
 - **Exercice 5 (12 pts)** : probabilités — équiprobabilité, événement contraire ;
@@ -19,13 +21,11 @@
 - **Exercice 7 (9 pts)** : problème de mensuration ouvert — aires du rectangle et du parallélépipède, arrondi par excès, budget ;
 - **Exercice 8 (13 pts)** : théorème de Thalès, angles, programmation Scratch.
 
-**Difficulté et gestion du temps** : 2 h pour 100 points, soit environ 1,2 point par minute. Les exercices 1, 2, 3 et 4 sont très rentables (calculs directs) : les traiter d'abord en environ 45 minutes. L'exercice 7 (9 points) est un problème ouvert dont « toute trace de recherche sera prise en compte » : ne jamais le laisser blanc, même partiel. Les questions 3 à 5 de l'exercice 8 (Scratch) se préparent au brouillon en décomposant le tracé. Les questions de rédaction (justifications de l'exercice 1, rédiger « en faisant apparaître les étapes » des exercices 3 et 8) demandent des phrases courtes : écrire le calcul puis une phrase de conclusion.
-
-**Limites de la source** : le sujet a été extrait en texte ; la figure codée de l'exercice 1 (affirmation 5), le graphique de l'annexe (exercice 6) et la photo, le schéma et les scripts de l'exercice 8 sont des images non restituées. Pour ces questions, le corrigé donne la méthode complète et la réponse déductible du texte, et signale la limite ; rien n'est inventé. Détail dans la revue.
+**Difficulté et gestion du temps** : 2 h pour 100 points, soit 1,2 minute par point. Les exercices 1, 2, 3 et 4 sont très rentables (calculs directs) : les traiter d'abord en environ 45 minutes. À l'exercice 7 (9 points), l'énoncé précise que toute trace de recherche, même inaboutie, sera prise en compte. Les questions 3 à 5 de l'exercice 8 (Scratch) se préparent au brouillon en décomposant le tracé. Justifier chaque réponse de l'exercice 1 et faire apparaître les différentes étapes des calculs aux exercices 3 et 8.
 
 ## Exercice 1 — Vrai ou faux justifié (18 points)
 
-**Rappel de cours.** Un pourcentage est une proportion sur 100 : prendre $p\ \%$ d'une quantité, c'est la multiplier par $\frac{p}{100}$ ; en particulier 50 % = la moitié, 25 % = le quart. Une fraction est **irréductible** quand numérateur et dénominateur sont premiers entre eux ; on l'obtient en divisant les deux termes par leur PGCD. Une **équation** du premier degré se résout en isolant l'inconnue (on regroupe les $x$ d'un côté, les nombres de l'autre) ; vérifier en remplaçant $x$ par la valeur trouvée est un bon réflexe. Le **volume d'une boule** de rayon $R$ est $V = \frac{4}{3}\pi R^{3}$ — attention, la donnée est souvent un diamètre. Dans un triangle rectangle, la **trigonométrie** relie un angle aigu aux rapports de longueurs ; la somme des angles d'un triangle vaut toujours 180°. Enfin, pour compter des **codes** (ou tirages successifs), on multiplie le nombre de possibilités de chaque position.
+**Rappel de cours.** Un pourcentage est une proportion sur 100 : prendre $p\ \%$ d'une quantité, c'est la multiplier par $\frac{p}{100}$ ; en particulier 50 % = la moitié, 25 % = le quart. Une fraction est **irréductible** quand numérateur et dénominateur sont premiers entre eux ; on l'obtient en divisant les deux termes par leur plus grand diviseur commun (PGCD). Une **équation** du premier degré se résout en isolant l'inconnue (on regroupe les $x$ d'un côté, les nombres de l'autre) ; vérifier en remplaçant $x$ par la valeur trouvée est un bon réflexe. Le **volume d'une boule** de rayon $R$ est $V = \frac{4}{3}\pi R^{3}$ — attention, la donnée est souvent un diamètre. Dans un triangle rectangle, la **trigonométrie** relie un angle aigu aux rapports de longueurs ; la somme des angles d'un triangle vaut toujours 180°. Enfin, pour compter des **codes** (ou tirages successifs), on multiplie les nombres de possibilités à chaque étape si ces nombres restent les mêmes quels que soient les choix précédents.
 
 ### Q1
 > [!INDICATION]
@@ -34,12 +34,17 @@
 #### Solution
 **Affirmation 1.** 50 % de 10 350, c'est la moitié de 10 350 :
 
-$$50\ \% \times 10\,350 = \frac{10\,350}{2} = 5\,175$$
+$$
+\begin{aligned}
+50\ \% \times 10\,350 &= \frac{10\,350}{2} \\
+&= 5\,175
+\end{aligned}
+$$
 
 Or $5\,175 \neq 10\,300$ : l'affirmation est **fausse**.
 
 > [!PIEGE]
-> 10 300 est proche de 10 350 : c'est une valeur « plausible » à l'œil. Toujours poser le calcul : 50 % = ÷ 2, sans exception.
+> On obtient 10 300 en retirant 50 unités à 10 350. Prendre 50 % d'un nombre revient à le diviser par deux.
 
 ### Q2
 > [!INDICATION]
@@ -48,12 +53,17 @@ Or $5\,175 \neq 10\,300$ : l'affirmation est **fausse**.
 #### Solution
 **Affirmation 2.** On décompose : $42 = 2 \times 3 \times 7$ et $18 = 2 \times 3^{2}$, donc $\text{PGCD}(42\,;\,18) = 6$ :
 
-$$\frac{42}{18} = \frac{42 \div 6}{18 \div 6} = \frac{7}{3}$$
+$$
+\begin{aligned}
+\frac{42}{18} &= \frac{42 \div 6}{18 \div 6} \\
+&= \frac{7}{3}
+\end{aligned}
+$$
 
 7 et 3 sont premiers entre eux : aucun diviseur commun (autre que 1) ne reste. $\dfrac{7}{3}$ est bien la forme irréductible : l'affirmation est **vraie**.
 
 > [!METHODE]
-> Pour rendre une fraction irréductible : diviser numérateur et dénominateur par leur PGCD (obtenu par les décompositions ou par l'algorithme d'Euclide). Irréductible ⇔ les deux termes sont premiers entre eux.
+> Pour rendre une fraction irréductible, on peut décomposer le numérateur et le dénominateur en facteurs premiers puis simplifier par tous les facteurs communs. Les deux termes restants sont alors premiers entre eux.
 
 ### Q3
 > [!INDICATION]
@@ -73,21 +83,25 @@ $$x = 3$$
 L'équation a bien pour solution 3. Vérification immédiate : $2 \times 3 - 4 = 2$ et $-3 + 5 = 2$. L'affirmation est **vraie**.
 
 > [!METHODE]
-> Deux moyens indépendants de trancher un « la solution est 3 » : résoudre l'équation, ou substituer 3 et comparer les deux membres. Dans les deux cas, écrire le calcul : au brevet, un vrai/faux non justifié ne rapporte rien.
+> Deux moyens indépendants de trancher un « la solution est 3 » : résoudre l'équation, ou substituer 3 et comparer les deux membres. Dans les deux cas, écrire le calcul, car l'énoncé demande de justifier chaque réponse.
 
 ### Q4
 > [!INDICATION]
 > Attention au piège classique : la formule du volume utilise le rayon, or l'énoncé donne le diamètre. Calculer d'abord $R$.
 
 > [!INDICATION]
-> Si le résultat trouvé est très loin de 42 213, chercher quel calcul fausse donnerait 42 213 : la taille du nombre est un indice.
+> Comparer la valeur obtenue à 42 213 cm³. Par quel facteur le volume serait-il multiplié si l'on doublait le rayon ?
 
 #### Solution
 **Affirmation 4.** Diamètre 21,6 cm, donc rayon $R = 21{,}6 \div 2 = 10{,}8$ cm :
 
-$$V = \frac{4}{3}\pi R^{3} = \frac{4}{3}\pi \times 10{,}8^{3}$$
-
-$$V \approx 5\,277\ \text{cm}^3$$
+$$
+\begin{aligned}
+V &= \frac{4}{3}\pi R^{3} \\
+&= \frac{4}{3}\pi \times 10{,}8^{3} \\
+&\approx 5\,277\ \text{cm}^3
+\end{aligned}
+$$
 
 L'arrondi à l'unité est 5 277 cm³, et non 42 213 cm³ : l'affirmation est **fausse**.
 
@@ -95,33 +109,30 @@ On reconnaît l'erreur commise : avec le diamètre à la place du rayon,
 
 $$\frac{4}{3}\pi \times 21{,}6^{3} \approx 42\,213\ \text{cm}^3$$
 
-c'est exactement la valeur annoncée — l'affirmation provient d'un oubli de division du diamètre par 2. Doubler le rayon multiplie le volume par $2^{3} = 8$ : $5\,277 \times 8 \approx 42\,213$.
+on retrouve la valeur annoncée après arrondi à l'unité. Doubler le rayon multiplie le volume par $2^{3} = 8$.
 
 > [!PIEGE]
-> Diamètre ≠ rayon. Le volume varie comme le cube du rayon : une erreur sur R est multipliée par 8 dans le volume. Avant d'appliquer une formule, lister les données et vérifier leur nature (diamètre, rayon, côté, arête…).
+> Utiliser le diamètre comme rayon donne un volume huit fois trop grand. Il faut aussi arrondir à la fin du calcul, car $5\,277 \times 8 = 42\,216$.
 
 ### Q5
 > [!INDICATION]
-> Rechercher sur la figure les codages : un angle droit ? des longueurs égales ? des angles déjà donnés ? En fonction, choisir la trigonométrie ou la somme des angles.
+> Repérer l'angle droit. Par rapport à l'angle de sommet $N$, quels sont le côté opposé et le côté adjacent ?
+
+> [!INDICATION]
+> Quel rapport trigonométrique utilise ces deux côtés sans faire intervenir l'hypoténuse ?
 
 #### Solution
-**Affirmation 5.** La figure codée n'est pas restituée dans la source texte : sans ses codages, la valeur de $\widehat{DNB}$ ne peut pas être confirmée ni infirmée. **Limite signalée.**
+**Affirmation 5.** Le triangle $DNB$ est rectangle en $B$. Par rapport à l'angle $\widehat{DNB}$, le côté opposé est $[DB]$ de longueur 4 cm et le côté adjacent est $[BN]$ de longueur 12 cm. On utilise la tangente.
 
-Méthode complète, à appliquer sur le sujet original :
+$$
+\begin{aligned}
+\tan(\widehat{DNB}) &= \frac{DB}{BN} \\
+&= \frac{4}{12} \\
+&= \frac{1}{3}
+\end{aligned}
+$$
 
-- si le triangle $DNB$ est codé rectangle (par exemple en B), l'angle $\widehat{DNB}$ se calcule par trigonométrie avec les longueurs codées :
-
-$$\tan(\widehat{DNB}) = \frac{\text{côté opposé}}{\text{côté adjacent}}$$
-
-(on utilise le sinus ou le cosinus si l'hypoténuse est donnée) puis on arrondit à l'unité ;
-
-- si aucun angle droit n'est codé, on utilise la somme des angles d'un triangle :
-
-$$\widehat{DNB} = 180° - \widehat{NDB} - \widehat{DBN}$$
-
-avec les angles portés par la figure ;
-
-- dans tous les cas, la conclusion est **vraie** si l'arrondi à l'unité du calcul vaut 18°, **fausse** sinon.
+En mode degrés, la touche $\tan^{-1}$ de la calculatrice donne $\widehat{DNB} \approx 18{,}43^\circ$. L'arrondi à l'unité est donc **18°**. L'affirmation est **vraie**.
 
 > [!PIEGE]
 > Ne jamais mesurer un angle au rapporteur sur une figure non à l'échelle : les codages (traits, angles chiffrés) font foi, pas les proportions du dessin.
@@ -144,7 +155,7 @@ $$3 \times 3 \times 1 = 9$$
 On peut composer 9 codes différents (11-6, 12-6, 13-6, 21-6, 22-6, 23-6, 31-6, 32-6, 33-6), et non 6 : l'affirmation est **fausse**.
 
 > [!METHODE]
-> Décompte de codes ou de tirages successifs : multiplier le nombre de possibilités de chaque position. L'énumération exhaustive (quand elle est courte, comme ici) sert de vérification.
+> Pour chaque premier chiffre, on a ici le même nombre de choix pour le deuxième. On peut donc multiplier ces nombres de choix. L'énumération exhaustive (quand elle est courte, comme ici) sert de vérification.
 
 ## Exercice 2 — Statistiques (10 points)
 
@@ -189,16 +200,16 @@ L'étendue des précipitations est **159 mm**.
 $$\text{Médiane} = 63\ \text{mm}$$
 
 > [!PIEGE]
-> L'erreur classique est de prendre la médiane dans l'ordre du tableau (la 5e valeur y serait 54). Toujours trier avant de lire la médiane.
+> L'erreur classique est de prendre la médiane dans l'ordre du tableau (la 5e valeur du tableau est 47 mm, en août). Toujours trier avant de lire la médiane.
 
 ### Q10
 > [!INDICATION]
-> Compter les mois strictement supérieurs à 100 mm, puis faire le rapport « mois concernés / mois totaux » et convertir en pourcentage.
+> Compter les mois où il est tombé plus de 100 mm de pluie. Diviser cet effectif par le nombre total de mois, puis convertir la proportion en pourcentage.
 
 #### Solution
 **4.** Mois au-dessus de 100 mm : avril (147), mai (199), octobre (104) — soit 3 mois sur 9 (les valeurs 40, 45, 47, 54, 63, 67 sont en dessous de 100) :
 
-$$\frac{3}{9} \times 100 \approx 33{,}3\ \%$$
+$$\frac{3}{9} \times 100 \approx 33{,}3$$
 
 Environ **33 %** des mois ont des précipitations supérieures à 100 mm.
 
@@ -218,16 +229,25 @@ Environ **33 %** des mois ont des précipitations supérieures à 100 mm.
 
 $$BI^{2} = BA^{2} + AI^{2}$$
 
-$$BI^{2} = 210^{2} + 155^{2} = 44\,100 + 24\,025$$
+$$
+\begin{aligned}
+BI^{2} &= 210^{2} + 155^{2} \\
+&= 44\,100 + 24\,025 \\
+&= 68\,125
+\end{aligned}
+$$
 
-$$BI^{2} = 68\,125$$
-
-$$BI = \sqrt{68\,125} \approx 261{,}0\ \text{cm}$$
+$$
+\begin{aligned}
+BI &= \sqrt{68\,125} \\
+&\approx 261{,}0\ \text{cm}
+\end{aligned}
+$$
 
 Conclusion : $BI \approx 261$ cm au cm près.
 
 > [!METHODE]
-> Rédaction type d'un calcul de Pythagore : (1) nommer le triangle rectangle et l'angle droit ; (2) citer le théorème ; (3) écrire l'égalité avec les valeurs ; (4) calculer le carré ; (5) prendre la racine ; (6) conclure avec l'unité. L'énoncé demande de « faire apparaître les différentes étapes » : sauter une étape coûte des points.
+> Rédaction type d'un calcul de Pythagore : (1) nommer le triangle rectangle et l'angle droit ; (2) citer le théorème ; (3) écrire l'égalité avec les valeurs ; (4) calculer le carré ; (5) prendre la racine ; (6) conclure avec l'unité. L'énoncé demande explicitement de faire apparaître les différentes étapes.
 
 ### Q12
 > [!INDICATION]
@@ -247,7 +267,7 @@ Joanne a besoin d'environ **5,22 m d'adhésif pour une vitre**, ce qui justifie 
 > Calculer séparément le besoin total (15 vitres) et l'adhésif disponible (7 rouleaux), dans la même unité, puis comparer.
 
 #### Solution
-**3.** Besoin total :
+**3.** Besoin total estimé pour les 15 vitres :
 
 $$15 \times 5{,}22 = 78{,}3\ \text{m}$$
 
@@ -255,14 +275,18 @@ Disponible :
 
 $$7 \times 10 = 70\ \text{m}$$
 
-Comparaison : $78{,}3 > 70$. **Joanne n'a pas assez d'adhésif** : il lui manque $78{,}3 - 70 = 8{,}3$ m, soit l'équivalent d'un rouleau supplémentaire (à 8,3 m près près, un huitième rouleau de 10 m suffirait).
+Comme $78{,}3 > 70$, **Joanne n'a pas assez d'adhésif**. Il lui manque environ $78{,}3 - 70 = 8{,}3$ m au total.
 
 > [!PIEGE]
-> Comparer en mètres partout : ne pas mélanger « 78,3 m » et « 70 rouleaux-mètres » mal convertis, ni compter 7 × 10 m = 70 cm ! Le résultat est une phrase de conclusion, pas seulement un calcul.
+> Vérifier les unités avant de comparer les longueurs. Les dimensions des vitres sont données en centimètres et la longueur d'un rouleau en mètres.
 
 ## Exercice 4 — Arithmétique et pourcentages (14 points)
 
-**Rappel de cours.** Un **nombre premier** a exactement deux diviseurs : 1 et lui-même. Un nombre est divisible par 2 s'il est pair, par 3 si la somme de ses chiffres l'est, par 5 s'il se termine par 0 ou 5, par 10 s'il se termine par 0. La **décomposition en produit de facteurs premiers** s'obtient par divisions successives par les nombres premiers 2, 3, 5, 7, 11… Un entier $b$ **divise** un entier $a$ quand la division euclidienne de $a$ par $b$ a un reste nul ; cela se lit aussi sur les décompositions : $b$ divise $a$ si tous les facteurs premiers de $b$ (avec leurs exposants) figurent dans ceux de $a$. Après une réduction de $t\ \%$, le prix payé vaut $\text{prix} \times \left(1 - \frac{t}{100}\right)$.
+**Rappel de cours.** Un **nombre premier** a exactement deux diviseurs : 1 et lui-même. Un nombre est divisible par 2 s'il est pair, par 3 si la somme de ses chiffres l'est, par 5 s'il se termine par 0 ou 5, par 10 s'il se termine par 0. La **décomposition en produit de facteurs premiers** s'obtient par divisions successives par les nombres premiers 2, 3, 5, 7, 11…
+
+Pour deux entiers strictement positifs, $b$ **divise** $a$ quand la division euclidienne de $a$ par $b$ a un reste nul. Cela revient à vérifier que chaque facteur premier de $b$ apparaît dans la décomposition de $a$ avec un exposant au moins aussi grand.
+
+Après une réduction de $t\ \%$, le prix payé vaut $\text{prix} \times \left(1 - \frac{t}{100}\right)$.
 
 ### Q14
 > [!INDICATION]
@@ -371,11 +395,11 @@ On paiera **41 610 F** l'achat des 12 boîtes.
 
 **Rappel de cours.** En situation d'**équiprobabilité** (« chaque carte a la même chance d'être choisie »), la probabilité d'un événement est :
 
-$$P = \frac{\text{nombre de cas favorables}}{\text{nombre de cas possibles}}$$
+$$p(A) = \frac{\text{nombre de cas favorables}}{\text{nombre de cas possibles}}$$
 
 La probabilité de l'**événement contraire** $\bar{A}$ (« non $A$ ») vaut :
 
-$$P(\bar{A}) = 1 - P(A)$$
+$$p(\bar{A}) = 1 - p(A)$$
 
 Une probabilité est toujours comprise entre 0 et 1.
 
@@ -401,7 +425,13 @@ Le jeu compte bien **56 cartes**, ce qu'il fallait montrer.
 #### Solution
 **2.** Il y a 56 cartes en tout et une famille, comme chacune des quatre, compte 14 cartes :
 
-$$P(P) = \frac{14}{56} = \frac{1}{4} = 0{,}25$$
+$$
+\begin{aligned}
+p(P) &= \frac{14}{56} \\
+&= \frac{1}{4} \\
+&= 0{,}25
+\end{aligned}
+$$
 
 ### Q24
 > [!INDICATION]
@@ -412,12 +442,18 @@ $$P(P) = \frac{14}{56} = \frac{1}{4} = 0{,}25$$
 
 ### Q25
 > [!INDICATION]
-> Utiliser $P(\bar{P}) = 1 - P(P)$ avec la probabilité trouvée à la question 2.
+> Utiliser $p(\bar{P}) = 1 - p(P)$ avec la probabilité trouvée à la question 2.
 
 #### Solution
 **3. b)**
 
-$$P(\bar{P}) = 1 - \frac{1}{4} = \frac{3}{4} = 0{,}75$$
+$$
+\begin{aligned}
+p(\bar{P}) &= 1 - \frac{1}{4} \\
+&= \frac{3}{4} \\
+&= 0{,}75
+\end{aligned}
+$$
 
 (Vérification : les trois autres familles totalisent $3 \times 14 = 42$ cartes, et $\frac{42}{56} = \frac{3}{4}$.)
 
@@ -432,41 +468,51 @@ $$4 \times 2 = 8$$
 
 Avec 56 cartes au total :
 
-$$P(\text{quatre fruits}) = \frac{8}{56} = \frac{1}{7} \approx 0{,}14$$
+$$
+\begin{aligned}
+p(\text{quatre fruits}) &= \frac{8}{56} \\
+&= \frac{1}{7} \\
+&\approx 0{,}14
+\end{aligned}
+$$
 
 > [!METHODE]
 > Probabilités sur un jeu composé : décrire les cas possibles (total des cartes), compter les favorables (effectif de la catégorie × nombre de catégories identiques), simplifier la fraction. Donner la valeur décimale arrondie en complément.
 
 ## Exercice 6 — Distances de réaction, de freinage, d'arrêt (14 points)
 
-**Rappel de cours.** Une représentation graphique traduit une situation de **proportionnalité** quand c'est une droite passant par l'origine du repère (et seulement dans ce cas). En tableur, une formule commence par `=` ; recopiée vers la droite, elle décale ses références ($B1$ devient $C1$, etc.) — c'est pourquoi on écrit la formule une seule fois dans B2 puis on « étire ». La distance d'arrêt est la somme de la distance de réaction et de la distance de freinage.
+**Rappel de cours.** Une représentation graphique traduit une situation de **proportionnalité** quand c'est une droite passant par l'origine du repère (et seulement dans ce cas). En tableur, une formule commence par `=` ; recopiée vers la droite, elle décale ses références relatives (`B1` devient `C1`, etc.) — c'est pourquoi on écrit la formule une seule fois dans B2 puis on « étire ». La distance d'arrêt est la somme de la distance de réaction et de la distance de freinage.
 
 ### Q27
 > [!INDICATION]
-> Reconnaître la forme du graphique : droite ou courbe ? Passant par l'origine ou pas ? C'est le seul critère de proportionnalité.
+> Les points sont-ils alignés ? Si oui, la droite passe-t-elle par l'origine du repère ?
 
 #### Solution
 **Partie 1, question 1.** Le graphique de l'annexe est une **droite passant par l'origine** du repère (à 0 km/h, le véhicule n'a parcouru aucune distance avant de freiner) : quand la vitesse double, la distance double. **Oui, la représentation traduit une situation de proportionnalité.**
 
 > [!PIEGE]
-> Toute droite ne suffit pas : une droite qui ne passe pas par l'origine traduit une fonction affine, pas une proportionnalité. Et une courbe, même « régulière », n'est pas une situation de proportionnalité.
+> L'alignement des points ne suffit pas. Pour que la distance soit proportionnelle à la vitesse, les points doivent être alignés avec l'origine du repère.
 
 ### Q28
 > [!INDICATION]
 > Lire sur le graphique la distance pour 90 km/h ; pour la case « 15 m », lire la vitesse correspondante ; pour 0 km/h, la réponse est immédiate. Le coefficient de proportionnalité se conserve.
 
 #### Solution
-**Partie 1, question 2.** Lecture graphique sur la droite passant par l'origine (environ 1 m pour 3,6 km/h) :
+**Partie 1, question 2.** Sur le graphique de l'annexe, un petit carreau représente 2 km/h sur l'axe horizontal et 1 m sur l'axe vertical.
 
-| Vitesse (km/h) | 0 | 54 | 90 |
-|---|---|---|---|
-| Distance de réaction (m) | 0 | 15 | 25 |
+$$
+\begin{array}{l|c|c|c}
+\text{Vitesse (km/h)} & 0 & 54 & 90 \\
+\hline
+\text{Distance de réaction (m)} & 0 & 15 & 25
+\end{array}
+$$
 
 - à 0 km/h : **0 m** (origine du repère) ;
 - 15 m de distance de réaction correspondent à **54 km/h** ;
 - à 90 km/h : **25 m**.
 
-Cohérence des lectures : la distance est proportionnelle à la vitesse, et $\frac{15}{54} = \frac{25}{90}$ (même coefficient). Le graphique étant une image non restituée dans la source texte, ces valeurs sont celles que donne la lecture de la droite ; limite signalée dans la revue.
+Cohérence des lectures : la distance est proportionnelle à la vitesse, et $\frac{15}{54} = \frac{25}{90}$ (même coefficient).
 
 ### Q29
 > [!INDICATION]
@@ -479,7 +525,7 @@ Cohérence des lectures : la distance est proportionnelle à la vitesse, et $\fr
 =B1*B1/203.2
 ```
 
-car elle calcule $B1 \times B1 = v^{2}$, puis divise par 203,2. Les deux autres conviennent moins :
+car `B1*B1` calcule $v^{2}$, puis le tableur divise ce résultat par 203,2. Les deux autres formules donnent des expressions différentes.
 
 - `=2*B1/203.2` calcule $\frac{2v}{203{,}2}$ (double la vitesse au lieu de l'élever au carré) ;
 - `=B1+B1/203.2` calcule $v + \frac{v}{203{,}2}$ (ajoute au lieu de multiplier).
@@ -496,9 +542,14 @@ car elle calcule $B1 \times B1 = v^{2}$, puis divise par 203,2. Les deux autres 
 #### Solution
 **Partie 2, question 2.**
 
-$$d = \frac{v^{2}}{203{,}2} = \frac{90^{2}}{203{,}2}$$
-
-$$d = \frac{8\,100}{203{,}2} \approx 39{,}9\ \text{m}$$
+$$
+\begin{aligned}
+d &= \frac{v^{2}}{203{,}2} \\
+&= \frac{90^{2}}{203{,}2} \\
+&= \frac{8\,100}{203{,}2} \\
+&\approx 39{,}9\ \text{m}
+\end{aligned}
+$$
 
 **La distance de freinage à 90 km/h est bien d'environ 40 m.**
 
@@ -509,23 +560,23 @@ $$d = \frac{8\,100}{203{,}2} \approx 39{,}9\ \text{m}$$
 #### Solution
 **Partie 3.** Distance d'arrêt = distance de réaction + distance de freinage. À 90 km/h :
 
-$$25 + 40 = 65$$
+$$25 + \frac{8\,100}{203{,}2} \approx 64{,}86$$
 
-La distance d'arrêt d'un véhicule roulant à 90 km/h est **65 m**.
+La distance d'arrêt d'un véhicule roulant à 90 km/h est d'environ **65 m**.
 
 > [!PIEGE]
-> Ne pas additionner les vitesses ni confondre les distances : les 25 m viennent de la lecture graphique (partie 1), les 40 m de la formule (partie 2) ; les parties étant indépendantes dans les calculs, c'est ici qu'on les réunit.
+> Ne pas additionner les vitesses ni confondre les distances : les 25 m viennent de la lecture graphique (partie 1), les 40 m sont une valeur arrondie obtenue par la formule (partie 2) ; les parties étant indépendantes dans les calculs, c'est ici qu'on les réunit.
 
 ## Exercice 7 — Budget de peinture d'une piscine (9 points)
 
-**Rappel de cours.** Aire d'un rectangle : longueur × largeur. Les parois verticales d'une piscine rectangulaire forment, mises bout à bout, le périmètre du fond : leur aire totale vaut périmètre × profondeur. Le nombre d'objets à acheter (pots, packs…) s'arrondit **par excès** : on achète des pots entiers. Budget = nombre d'objets × prix unitaire.
+**Rappel de cours.** Aire d'un rectangle : longueur × largeur. Les parois verticales d'une piscine rectangulaire forment, mises bout à bout, un rectangle dont la longueur est le périmètre du fond et la hauteur est la profondeur de la piscine. Leur aire totale vaut donc périmètre × profondeur. Le nombre d'objets à acheter (pots, packs…) s'arrondit **par excès** : on achète des pots entiers. Budget = nombre d'objets × prix unitaire.
 
 ### Q32
 > [!INDICATION]
 > Décomposer en quatre étapes : (1) aire du sol ; (2) aire des quatre parois (périmètre × profondeur) ; (3) surface réelle avec les deux couches ; (4) nombre de pots (arrondi par excès) puis budget.
 
 > [!INDICATION]
-> Attention au piège de l'arrondi : 4,16 pots ne veut pas dire 4 pots.
+> Si le quotient n'est pas entier, comment vérifier que le nombre de pots choisi couvre toute la surface à peindre ?
 
 #### Solution
 **Budget à prévoir.**
@@ -552,7 +603,7 @@ $$72{,}8 \times 2 = 145{,}6\ \text{m}^2$$
 
 **5. Nombre de pots** (un pot couvre 35 m²) :
 
-$$\frac{145{,}6}{35} \approx 4{,}16$$
+$$\frac{145{,}6}{35} = 4{,}16$$
 
 Il faut **5 pots** : 4 pots ne couvriraient que $4 \times 35 = 140$ m², insuffisant pour 145,6 m².
 
@@ -563,18 +614,23 @@ $$5 \times 12\,000 = 60\,000\ \text{F}$$
 **Il faut prévoir 60 000 F pour les travaux de peinture.**
 
 > [!METHODE]
-> Problème « budget » : remonter la chaîne surface → nombre d'unités (arrondi par excès) → coût. Justifier l'arrondi en une phrase (« 4 pots ne suffisent pas ») : c'est un point de rédaction.
+> Problème « budget » : remonter la chaîne surface → nombre d'unités (arrondi par excès) → coût. Justifier l'arrondi en comparant la surface que couvrent les pots à la surface à peindre.
 
 > [!PIEGE]
-> Oublier une des deux couches (le sujet en impose deux) double ou divise le résultat par deux. Ne pas non plus peindre la surface de l'eau : le sol et les parois intérieures seulement.
+> Compter une seule couche divise par deux la surface à couvrir. Le budget ne diminue pas dans la même proportion, puisqu'il faut acheter des pots entiers. Seuls le fond et les quatre parois sont à peindre.
 
 ## Exercice 8 — Phare Amédée : Thalès et Scratch (13 points)
 
 **Rappel de cours.** Théorème de Thalès : si deux droites parallèles $(AB)$ et $(HP)$ coupent deux droites sécantes en O, aux points A, H d'une part et B, P d'autre part, alors
 
-$$\frac{OA}{OH} = \frac{OB}{OP} = \frac{AB}{HP}$$
+$$
+\begin{aligned}
+\frac{OA}{OH} &= \frac{OB}{OP} \\
+&= \frac{AB}{HP}
+\end{aligned}
+$$
 
-Pour l'utiliser, on vérifie d'abord les trois conditions : alignement des points, appartenance aux bons segments, parallélisme. En programmation Scratch, le lutin avance tout droit (« avancer de … ») et change de direction (« tourner de … degrés ») ; l'angle de rotation est l'angle **extérieur** du tracé (supplémentaire de l'angle intérieur) ; pour refermer un polygone, la somme des rotations doit valoir 360°.
+Pour l'utiliser, on vérifie d'abord les trois conditions : alignement des points, appartenance aux bons segments, parallélisme. En programmation Scratch, le lutin avance tout droit (« avancer de … ») et change de direction (« tourner de … degrés »). Pour déterminer le virage à un sommet, prolonger le segment que vient de tracer le lutin et repérer dans quel sens il doit tourner pour suivre le segment suivant.
 
 ### Q33
 > [!INDICATION]
@@ -583,7 +639,13 @@ Pour l'utiliser, on vérifie d'abord les trois conditions : alignement des point
 #### Solution
 **1.** La bouée O, le pied de la balise A et le pied du phare H sont alignés à la surface de l'eau, la balise entre la bouée et le phare. La balise est à 151 m de la bouée ($OA = 151$ m) et à 260 m du phare ($AH = 260$ m) :
 
-$$OH = OA + AH = 151 + 260 = 411$$
+$$
+\begin{aligned}
+OH &= OA + AH \\
+&= 151 + 260 \\
+&= 411
+\end{aligned}
+$$
 
 $$OH = 411\ \text{m}$$
 
@@ -592,13 +654,13 @@ $$OH = 411\ \text{m}$$
 > Vérifier la configuration de Thalès : que B est sur [OP], que A est sur [OH], que (AB) et (HP) sont parallèles ; puis écrire les rapports et isoler AB.
 
 > [!INDICATION]
-> Seul le rapport $\frac{AB}{HP}$ fait intervenir la longueur cherchée : l'écrire avec $\frac{OA}{OH}$, dont toutes les valeurs sont connues.
+> Parmi les trois rapports du rappel de cours, repérer celui qui contient $AB$. L'égaler à $\frac{OA}{OH}$, dont les deux longueurs sont connues.
 
 #### Solution
 **2.** Dans les triangles $OAB$ et $OHP$ :
 
-- A appartient à $[OH]$ et B appartient à $[OP]$ (O, B, P alignés, la bouée O étant hors de l'eau) ;
-- les droites $(AB)$ et $(HP)$ sont parallèles (donné).
+- D'après le schéma, $A$ appartient à $[OH]$ et $B$ appartient à $[OP]$.
+- Les droites $(AB)$ et $(HP)$ sont parallèles d'après l'énoncé.
 
 Le théorème de Thalès donne :
 
@@ -608,82 +670,103 @@ On remplace : $HP = 56$ m (hauteur du phare), $OA = 151$ m, $OH = 411$ m :
 
 $$\frac{AB}{56} = \frac{151}{411}$$
 
-$$AB = \frac{56 \times 151}{411} = \frac{8\,456}{411} \approx 20{,}57$$
+$$
+\begin{aligned}
+AB &= \frac{56 \times 151}{411} \\
+&= \frac{8\,456}{411} \\
+&\approx 20{,}57
+\end{aligned}
+$$
 
 $$AB \approx 20{,}6\ \text{m}$$
 
 La balise mesure environ **20,6 m** de haut (arrondi au dixième de mètre).
 
 > [!PIEGE]
-> Avant d'écrire les rapports, vérifier que la figure est bien une configuration de Thalès (ici les triangles sont « emboîtés », sommet commun O) et que le segment inconnu est au numérateur : une erreur de position donne l'inverse de la valeur. Rédiger en citant les hypothèses puis le théorème, la question demande les étapes.
+> Écrire tous les rapports dans le même sens. On peut aussi diviser les longueurs du grand triangle par celles du petit, ce qui donne $\frac{HP}{AB} = \frac{OH}{OA}$. Inverser un seul des deux rapports fausserait le calcul.
 
 ### Q35
 > [!INDICATION]
-> Sur la figure du sujet, relever les angles donnés et la nature de la figure (triangle ? quadrilatère ?) ; utiliser la somme des angles (180° ou 360°) ou des angles supplémentaires.
+> Observer les deux angles adjacents sous la droite en pointillé. Quel angle forment-ils ensemble ?
 
 #### Solution
-**3.** La figure n'est pas restituée dans la source texte : la valeur numérique de $\hat{a}$ ne peut pas être donnée sans invention. **Limite signalée.**
+**3.** Les deux côtés non communs de l'angle $\hat{a}$ et de l'angle de $72^\circ$ sont dans le prolongement l'un de l'autre. Ces deux angles sont donc supplémentaires.
 
-Méthode complète :
+$$
+\begin{aligned}
+\hat{a} + 72^\circ &= 180^\circ \\
+\hat{a} &= 180^\circ - 72^\circ \\
+&= \boxed{108^\circ}
+\end{aligned}
+$$
 
-- dans un triangle : $\hat{a} = 180° - (\text{somme des deux angles connus})$ ;
-- dans un quadrilatère : la somme des angles vaut 360° ;
-- si $\hat{a}$ et un angle codé forment un angle plat (sommet commun, côtés dans le prolongement l'un de l'autre) : $\hat{a} = 180° - \text{angle codé}$ ;
-- si deux droites parallèles sont coupées par une sécante, les angles alternes-internes sont égaux.
-
-Cette valeur sert ensuite aux scripts : l'angle de rotation du lutin est l'angle extérieur du motif, c'est-à-dire $180° - \hat{a}$ si $\hat{a}$ est l'angle intérieur au sommet.
+C'est le virage à gauche déjà inscrit dans le script 1 au sommet marqué $72^\circ$.
 
 ### Q36
 > [!INDICATION]
 > Décrire le motif en pointillé : combien de segments ? quelles longueurs ? quels angles aux sommets ? Le script doit reproduire exactement cette suite « avancer / tourner ».
 
 #### Solution
-**4.** Les scripts de l'annexe sont des images non restituées : les valeurs à recopier ne peuvent pas être lues. **Limite signalée.**
+**4.** En partant de $A$, le lutin avance de 38 pas, puis tourne à droite d'un angle droit, soit **90°**.
 
-Méthode complète : le script 1 part du point A orienté dans la direction du premier segment (« s'orienter à … degrés », ou bloc « avancer » après un réglage initial), puis enchaîne, pour chaque segment du motif en pointillé jusqu'à B :
+Les deux segments qui portent un seul trait ont la même longueur. Après le virage de $108^\circ$ à gauche, le lutin avance donc encore de **28 pas**. Les deux segments marqués d'un double trait sont aussi de même longueur. Le dernier déplacement jusqu'à $B$ est donc de **38 pas**.
 
 ```text
-avancer de (longueur du segment)
-tourner de ↻ (angle extérieur au sommet suivant) degrés
+définir motif
+avancer de 38 pas
+tourner à droite de 90 degrés
+avancer de 28 pas
+tourner à gauche de 108 degrés
+avancer de 28 pas
+tourner à droite de 90 degrés
+avancer de 38 pas
 ```
-
-Les longueurs sont celles du motif (unités du sujet), et chaque angle de rotation vaut $180° - \text{angle intérieur}$ du sommet du motif — en particulier celui qui se déduit de $\hat{a}$ calculé à la question 3.
 
 ### Q37
 > [!INDICATION]
-> Le contour complet est le motif répété plusieurs fois avec une rotation régulière. Quelle doit être la somme de toutes les rotations pour que le lutin revienne à son point et son orientation de départ ?
+> Sur le contour de la page 7, compter les grandes pointes. Le trajet de $A$ à $B$ relie deux grandes pointes successives.
+
+> [!INDICATION]
+> Prolonger le dernier segment du motif au-delà de $B$. Quel angle faut-il ajouter aux $36^\circ$ indiqués pour former un angle plat ?
 
 #### Solution
-**5.** Le script final n'est pas restitué dans la source texte. **Limite signalée.**
+**5.** Le contour compte cinq grandes pointes séparées chacune de la suivante par une petite pointe. Le bloc `motif` trace le chemin d'une grande pointe à la suivante. Il faut donc le répéter **5 fois**.
 
-Méthode complète : le contour de la sculpture s'obtient en répétant le motif, chaque reprise étant suivie d'une rotation du même angle :
+En $B$, les $36^\circ$ sont mesurés entre le segment qui revient vers le motif déjà tracé et le segment à tracer. Le lutin regarde dans le prolongement du segment qu'il vient de parcourir. Il tourne donc **à gauche** de
+
+$$180^\circ - 36^\circ = 144^\circ$$
 
 ```text
-répéter (n) fois
-    [motif du script 1]
-    tourner de ↻ (360 / n) degrés
+quand le drapeau vert est cliqué
+effacer tout
+stylo en position d'écriture
+répéter 5 fois
+    motif
+    tourner à gauche de 144 degrés
 ```
 
-Pour que le tracé se referme, le lutin doit, après $n$ motifs, avoir tourné d'un tour complet : la somme des rotations vaut 360°, donc chaque rotation vaut $\frac{360°}{n}$. Le nombre $n$ de motifs et l'angle se lisent sur le contour de la sculpture du sujet (par exemple, un contour à $n$ pointes symétriques se trace avec $n$ motifs et des rotations de $\frac{360°}{n}$).
+On peut vérifier le changement de direction sur une répétition en comptant les virages à gauche positivement et ceux à droite négativement.
+
+$$-90^\circ + 108^\circ - 90^\circ + 144^\circ = 72^\circ$$
+
+Les cinq répétitions font bien un tour complet puisque $5 \times 72^\circ = 360^\circ$.
 
 > [!METHODE]
-> Pour tout script Scratch qui dessine un contour fermé : total des rotations = 360°. Et pour chaque sommet du tracé : rotation = angle extérieur = 180° − angle intérieur. Ces deux règles suffisent à compléter la plupart des sujets de brevet.
+> Pour trouver le virage entre deux motifs, tenir compte des changements de direction déjà effectués à l'intérieur du bloc.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- Vrai/faux justifié (ex. 1) : toujours poser le calcul (pourcentage, simplification par le PGCD, résolution ou vérification d'équation) ; pour un volume de boule, partir du **rayon** ; pour un dénombrement de codes, multiplier les choix de chaque position.
-- Statistiques (ex. 2) : moyenne = somme ÷ effectif ; étendue = max − min ; médiane = valeur centrale de la série **triée** ; pourcentage = part ÷ total × 100.
+- Vrai/faux justifié (ex. 1) : toujours poser le calcul (pourcentage, simplification par le PGCD, résolution ou vérification d'équation) ; pour un volume de boule, partir du **rayon** ; pour les codes, vérifier que chaque premier chiffre donne le même nombre de choix pour le deuxième avant de multiplier.
+- Statistiques (ex. 2) : moyenne = somme ÷ effectif ; étendue = max − min ; pour un effectif impair, médiane = valeur centrale de la série **triée** ; pourcentage = part ÷ total × 100.
 - Pythagore (ex. 3) : identifier l'angle droit, écrire l'égalité des carrés, prendre la racine ; la diagonale d'un rectangle est l'hypoténuse du triangle associé ; comparer besoin et disponible dans une même unité avant de conclure.
-- Arithmétique (ex. 4) : nombre premier = exactement deux diviseurs ; décomposer par divisions successives ; la divisibilité se lit sur les décompositions (tous les facteurs du diviseur doivent figurer) ; prix après réduction de $t\ \%$ = total × $(1 - \frac{t}{100})$.
-- Probabilités (ex. 5) : équiprobabilité → favorable ÷ possible ; événement contraire → $1 - P(A)$.
+- Arithmétique (ex. 4) : nombre premier = exactement deux diviseurs ; décomposer par divisions successives ; la divisibilité se lit sur les décompositions (chaque facteur premier du diviseur doit figurer au moins autant de fois dans le dividende) ; prix après réduction de $t\ \%$ = total × $(1 - \frac{t}{100})$.
+- Probabilités (ex. 5) : équiprobabilité → favorable ÷ possible ; événement contraire → $1 - p(A)$.
 - Graphique et tableur (ex. 6) : proportionnalité ⇔ droite par l'origine ; une formule tableur se traduit en mathématiques avant d'être choisie ; distance d'arrêt = réaction + freinage.
 - Problème ouvert (ex. 7) : décomposer surface → nombre d'unités (arrondi **par excès**) → budget, et justifier chaque arrondi.
-- Thalès et Scratch (ex. 8) : vérifier alignement, appartenance, parallélisme, puis rapports avec le segment cherché au numérateur ; en Scratch, rotation = angle extérieur et total des rotations d'un contour fermé = 360°.
+- Thalès et Scratch (ex. 8) : vérifier les alignements et le parallélisme, puis écrire les rapports dans le même ordre. Dans une boucle Scratch, tenir compte des virages à l'intérieur du motif et de celui qui relie deux motifs.
 
-**Pré-requis à revoir** : pourcentages et fractions (PGCD), équations du premier degré, formules de volumes (boule, parallélépipède) et aires, trigonométrie et somme des angles, théorèmes de Pythagore et de Thalès (rédaction complète), indicateurs statistiques, probabilités uniformes, tableur (références et recopie), angles de rotation en Scratch.
+**Prérequis à revoir** : pourcentages et fractions (PGCD), équations du premier degré, volume d'une boule et aire d'un rectangle, trigonométrie et somme des angles, théorèmes de Pythagore et de Thalès (rédaction complète), indicateurs statistiques, probabilités uniformes, tableur (références et recopie), angles de rotation en Scratch.
 
-**Questions classiques transposables** : les affirmations 4 (rayon/diamètre) et 6 (dénombrement) de l'exercice 1, la médiane après tri (ex. 2), le problème d'adhésif (ex. 3), la répartition en boîtes avec reste (ex. 4), les probabilités sur un jeu de cartes (ex. 5), la lecture graphique de proportionnalité et la formule tableur (ex. 6), le budget avec arrondi par excès (ex. 7) et la hauteur par Thalès suivie d'un script Scratch (ex. 8) sont des modèles qui reviennent presque chaque session, en métropole comme dans les académies.
-
-**Limites** : la figure codée (ex. 1, affirmation 5), le graphique de l'annexe (ex. 6) et la figure de l'angle ainsi que les scripts Scratch (ex. 8, questions 3 à 5) sont des images absentes de la source texte. Les méthodes complètes sont fournies pour chacune ; les réponses numériques ne sont affirmées que lorsqu'elles découlent du texte. Détail et points de vigilance dans la revue.
+**Questions classiques transposables** : les affirmations 4 (rayon/diamètre) et 6 (dénombrement) de l'exercice 1, la médiane après tri (ex. 2), le problème d'adhésif (ex. 3), la répartition en boîtes avec reste (ex. 4), les probabilités sur un jeu de cartes (ex. 5), la lecture graphique de proportionnalité et la formule tableur (ex. 6), le budget avec arrondi par excès (ex. 7) et la hauteur par Thalès suivie d'un script Scratch (ex. 8) permettent de s'entraîner à réutiliser ces méthodes dans d'autres situations.

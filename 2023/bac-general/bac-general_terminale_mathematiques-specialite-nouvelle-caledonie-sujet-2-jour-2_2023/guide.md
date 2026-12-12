@@ -4,6 +4,8 @@
 
 **Rédaction** · Claude Opus 5.5 Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L'épreuve (sujet 23MATJ2NC1, Nouvelle-Calédonie, jour 2) dure quatre heures. La calculatrice en mode examen et la calculatrice sans mémoire de type collège sont autorisées. Le sujet comporte quatre exercices indépendants notés chacun sur cinq points, que l'on peut traiter dans n'importe quel ordre.
@@ -23,7 +25,7 @@ L'épreuve (sujet 23MATJ2NC1, Nouvelle-Calédonie, jour 2) dure quatre heures. L
 
 **Questions à ne pas laisser passer.** Exercice 1 : questions 1 à 5. Exercice 2 : questions 1, 2, 3, 5, 6.a et 6.b. Exercice 3 : questions 1, 2, 3, 5 et 6.a. Exercice 4 : les cinq questions, qui se règlent chacune en une ou deux lignes de brouillon.
 
-**Gestion du temps.** Prévoir environ 55 minutes pour chacun des trois premiers exercices et 25 minutes pour le QCM. Il reste une vingtaine de minutes pour revenir sur une question délicate et relire. L'énoncé précise que les traces de recherche, même incomplètes ou infructueuses, sont valorisées : une démarche bien engagée en 6.c de l'exercice 2 rapporte des points même inachevée.
+**Gestion du temps.** Prévoir environ 55 minutes pour chacun des trois premiers exercices et 25 minutes pour le QCM. Il reste environ 50 minutes pour revenir sur une question délicate et relire. L'énoncé précise que les traces de recherche, même incomplètes ou infructueuses, sont valorisées : une démarche bien engagée en 6.c de l'exercice 2 rapporte des points même inachevée.
 
 ## Exercice 1 — Géométrie dans l'espace : un tétraèdre dans le cube
 
@@ -63,11 +65,15 @@ Le volume d'un tétraèdre vaut $\frac{1}{3}\mathcal{B}\times h$, où $\mathcal{
 
 Dans le repère $(A\,;\overrightarrow{AD},\overrightarrow{AB},\overrightarrow{AE})$, un point M a pour coordonnées $(x\,;y\,;z)$ lorsque $\overrightarrow{AM}=x\,\overrightarrow{AD}+y\,\overrightarrow{AB}+z\,\overrightarrow{AE}$. Par exemple, $\overrightarrow{AC}=\overrightarrow{AD}+\overrightarrow{AB}$ et $\overrightarrow{AF}=\overrightarrow{AB}+\overrightarrow{AE}$. Le point K, milieu de [HG], a pour coordonnées les moyennes de celles de H et de G. On obtient :
 
-| Point | A | B | C | D | E | F | G | H | K |
-|---|---|---|---|---|---|---|---|---|---|
-| Abscisse | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 1 |
-| Ordonnée | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | $\frac{1}{2}$ |
-| Cote | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 | 1 |
+$$
+\begin{array}{c|ccccccccc}
+\text{Point} & A & B & C & D & E & F & G & H & K \\
+\hline
+\text{Abscisse} & 0 & 0 & 1 & 1 & 0 & 0 & 1 & 1 & 1 \\
+\text{Ordonnée} & 0 & 1 & 1 & 0 & 0 & 1 & 1 & 0 & \frac{1}{2} \\
+\text{Cote} & 0 & 0 & 0 & 0 & 1 & 1 & 1 & 1 & 1
+\end{array}
+$$
 
 On en déduit les coordonnées de deux vecteurs d'origine C :
 
@@ -355,7 +361,9 @@ $$
 
 #### Solution
 
-On écrit $f=uv$, avec $u(x)=x$ et $v(x)=\mathrm{e}^{-x}$. Ces fonctions sont dérivables sur $[0\,;+\infty[$. On a $u'(x)=1$. D'après la formule $(\mathrm{e}^{w})'=w'\mathrm{e}^{w}$ appliquée à $w(x)=-x$, on a $v'(x)=-\mathrm{e}^{-x}$. La dérivée d'un produit donne, pour tout $x\geqslant 0$ :
+On écrit $f=uv$, avec $u(x)=x$ et $v(x)=\mathrm{e}^{-x}$. Ces fonctions sont dérivables sur $[0\,;+\infty[$.
+
+On a $u'(x)=1$. D'après la formule $(\mathrm{e}^{w})'=w'\mathrm{e}^{w}$ appliquée à $w(x)=-x$, on a $v'(x)=-\mathrm{e}^{-x}$. La dérivée d'un produit donne, pour tout $x\geqslant 0$ :
 
 $$
 \begin{aligned}
@@ -412,23 +420,32 @@ $$
 
 À la calculatrice, $\mathrm{e}^{-1}\approx 0{,}3679$. Ainsi $0<\dfrac{367}{1000}<\mathrm{e}^{-1}$. Le nombre visé est strictement compris entre 0 et le maximum de $f$, mais très proche de ce maximum.
 
-- **Sur $[0\,;1]$**, la fonction $f$ est continue (car dérivable) et strictement croissante. De plus $f(0)=0$ et $f(1)=\mathrm{e}^{-1}$, et $\frac{367}{1000}$ est strictement compris entre ces deux valeurs. D'après le corollaire du théorème des valeurs intermédiaires, l'équation admet une unique solution $\alpha$ dans $[0\,;1]$.
-- **Sur $[1\,;+\infty[$**, la fonction $f$ est continue et strictement décroissante. De plus $f(1)=\mathrm{e}^{-1}$ et $\lim_{x\to+\infty}f(x)=0$, et $\frac{367}{1000}$ est strictement compris entre ces deux valeurs. Le même corollaire donne une unique solution $\beta$ dans $[1\,;+\infty[$.
+- **Sur $[0\,;1]$**, la fonction $f$ est continue (car dérivable) et strictement croissante. De plus $f(0)=0$ et $f(1)=\mathrm{e}^{-1}$, et $\frac{367}{1000}$ est strictement compris entre ces deux valeurs.
+
+  D'après le corollaire du théorème des valeurs intermédiaires, l'équation admet une unique solution $\alpha$ dans $[0\,;1]$.
+
+- **Sur $[1\,;+\infty[$**, la fonction $f$ est continue et strictement décroissante. De plus $f(1)=\mathrm{e}^{-1}$ et $\lim_{x\to+\infty}f(x)=0$, et $\frac{367}{1000}$ est strictement compris entre ces deux valeurs.
+
+  Le même corollaire donne une unique solution $\beta$ dans $[1\,;+\infty[$.
 
 Le réel 1 n'est pas solution, car $f(1)\neq\frac{367}{1000}$. Les solutions $\alpha$ et $\beta$ sont donc distinctes.
 
 **L'équation $f(x)=\dfrac{367}{1000}$ admet exactement deux solutions sur $[0\,;+\infty[$.**
 
-Un tableau de valeurs à la calculatrice permet de les situer :
+Un tableau de valeurs à la calculatrice permet de les situer. Les valeurs de $f$ sont arrondies à cinq décimales.
 
-| $x$ | 0,93 | 0,94 | 1,07 | 1,08 |
-|---|---|---|---|---|
-| $f(x)$ (valeur approchée) | 0,36693 | 0,36719 | 0,36702 | 0,36676 |
+$$
+\begin{array}{c|ccc|ccc}
+x & 0{,}93 & 0{,}935 & 0{,}94 & 1{,}07 & 1{,}075 & 1{,}08 \\
+\hline
+f(x) & 0{,}36693 & 0{,}36707 & 0{,}36719 & 0{,}36702 & 0{,}36690 & 0{,}36676
+\end{array}
+$$
 
-D'après ce tableau, $\alpha$ est compris entre 0,93 et 0,94, et $\beta$ entre 1,07 et 1,08. Au centième, $\alpha\approx 0{,}93$ et $\beta\approx 1{,}07$.
+D'après ce tableau et les variations de $f$, on a $0{,}93<\alpha<0{,}935$ et $1{,}07<\beta<1{,}075$. Au centième, $\alpha\approx 0{,}93$ et $\beta\approx 1{,}07$.
 
 > [!PIEGE]
-> Le nombre $\frac{367}{1000}$ est juste en dessous du maximum $\mathrm{e}^{-1}\approx 0{,}3679$. Sur un écran de calculatrice, la droite d'équation $y=0{,}367$ paraît presque tangente à la courbe : un tracé ne permet pas de décider s'il y a zéro, une ou deux solutions. Seuls le tableau de variations et le corollaire permettent de conclure.
+> Le nombre $\frac{367}{1000}$ est juste en dessous du maximum $\mathrm{e}^{-1}\approx 0{,}3679$. Sur un écran de calculatrice, la droite d'équation $y=0{,}367$ paraît presque tangente à la courbe : un tracé ne permet pas de décider s'il y a zéro, une ou deux solutions. Le tableau de variations et le corollaire permettent de conclure.
 
 > [!METHODE]
 > Pour compter les solutions de $f(x)=k$, découper l'intervalle d'étude selon le tableau de variations. Sur chaque intervalle de stricte monotonie, vérifier la continuité et la position de $k$ par rapport aux valeurs ou limites aux bornes, puis appliquer le corollaire. Contrôler enfin que les solutions trouvées sont distinctes.
@@ -530,7 +547,9 @@ La fonction $g$ est strictement croissante sur $[0\,;2]$ et strictement décrois
 D'après la question 5, le point d'inflexion de $\mathcal{C}_f$ est son point d'abscisse 2. **La quantité $g(a)$ est donc maximum lorsque A est le point d'inflexion de $\mathcal{C}_f$.**
 
 > [!METHODE]
-> Le résultat n'est pas une coïncidence. Pour une fonction $f$ deux fois dérivable, l'ordonnée à l'origine de la tangente au point d'abscisse $a$ vaut $g(a)=f(a)-af'(a)$. En dérivant, on obtient $g'(a)=-af''(a)$. Pour $a>0$, la fonction $g$ croît donc là où la courbe est concave et décroît là où elle est convexe : son maximum est atteint au changement de convexité, c'est-à-dire au point d'inflexion.
+> Le résultat n'est pas une coïncidence. Pour une fonction $f$ deux fois dérivable, l'ordonnée à l'origine de la tangente au point d'abscisse $a$ vaut $g(a)=f(a)-af'(a)$. En dérivant, on obtient $g'(a)=-af''(a)$. Pour $a>0$, la fonction $g$ croît donc là où la courbe est concave et décroît là où elle est convexe.
+>
+> Ici, la courbe est concave jusqu'en 2 puis convexe au-delà. L'ordonnée à l'origine atteint donc son maximum en 2. Le passage inverse donnerait un minimum local.
 
 > [!PIEGE]
 > Trouver que $g'$ s'annule en 2 ne suffit pas : $g'$ s'annule aussi en 0, où $g$ est minimale. Il faut le signe de $g'$, ou un tableau de variations, pour affirmer que 2 donne un maximum, puis citer la question 5 pour identifier le point d'inflexion.
@@ -601,16 +620,20 @@ def terme(n):
     return(u)
 ```
 
-La variable `u` contient le terme courant. Elle est initialisée à $u_0=0$. À chaque passage dans la boucle, l'instruction `u=(-u-4)/(u+3)` remplace $u_k$ par $u_{k+1}$. La boucle `for i in range(n)` effectue exactement $n$ passages, pour `i` allant de 0 à `n-1` : à la sortie, `u` contient $u_n$.
+La variable `u` contient le terme courant. Elle est initialisée à $u_0=0$. À chaque passage dans la boucle, l'instruction `u=(-u-4)/(u+3)` remplace $u_k$ par $u_{k+1}$. La boucle `for i in range(n)` effectue exactement $n$ passages, pour `i` allant de 0 à `n-1`. À la sortie, `u` contient $u_n$ aux erreurs d'arrondi près.
 
-Déroulement de l'appel `terme(2)` :
+Le tableau donne les valeurs théoriques de `u` pour l'appel `terme(2)` en arithmétique exacte.
 
-| Passage | Valeur de `i` | `u` avant | `u` après |
-|---|---|---|---|
-| 1 | 0 | $0$ | $-\frac{4}{3}$ |
-| 2 | 1 | $-\frac{4}{3}$ | $-\frac{8}{5}$ |
+$$
+\begin{array}{c|c|c|c}
+\text{Passage} & \text{Valeur de }\texttt{i} & \texttt{u}\ \text{avant} & \texttt{u}\ \text{après} \\
+\hline
+1 & 0 & 0 & -\frac{4}{3} \\
+2 & 1 & -\frac{4}{3} & -\frac{8}{5}
+\end{array}
+$$
 
-L'appel renvoie donc $u_2$ ; Python affiche une valeur décimale proche de $-1{,}6$.
+En Python, `/` effectue une division en virgule flottante. Pour `terme(2)`, l'interpréteur affiche `-1.6`.
 
 > [!PIEGE]
 > L'instruction `u=-u-4/(u+3)` est fausse : la division étant prioritaire, elle calcule $-u-\frac{4}{u+3}$. Il faut des parenthèses autour du numérateur et du dénominateur. De même, initialiser `u` à $u_1$ décalerait tous les termes d'un rang.
@@ -637,7 +660,9 @@ $$
 
 Un carré non nul étant strictement positif, $f'(x)>0$ pour tout $x>-3$. **La fonction $f$ est strictement croissante sur $]-3\,;+\infty[$.**
 
-**Autre méthode.** Pour tout $x>-3$, on a $-x-4=-(x+3)-1$, donc $f(x)=-1-\frac{1}{x+3}$. La fonction $x\mapsto x+3$ est strictement croissante et à valeurs strictement positives sur $]-3\,;+\infty[$. La fonction $x\mapsto\frac{1}{x+3}$ y est donc strictement décroissante, son opposée est strictement croissante, et $f$ aussi.
+**Autre méthode.** Pour tout $x>-3$, on a $-x-4=-(x+3)-1$, donc $f(x)=-1-\frac{1}{x+3}$.
+
+La fonction $x\mapsto x+3$ est strictement croissante et à valeurs strictement positives sur $]-3\,;+\infty[$. La fonction $x\mapsto\frac{1}{x+3}$ y est donc strictement décroissante, son opposée est strictement croissante, et $f$ aussi.
 
 > [!PIEGE]
 > Dans la dérivée d'un quotient, l'ordre compte au numérateur : $u'v-uv'$ et non $uv'-u'v$. Une inversion changerait le signe de la dérivée, donc la conclusion.
@@ -682,7 +707,7 @@ On obtient $-2<u_{n+2}\leqslant u_{n+1}$ : la propriété $P(n+1)$ est vraie.
 > Quand une suite vérifie $u_{n+1}=f(u_n)$ avec $f$ croissante, on démontre sa monotonie par récurrence : on compare deux termes consécutifs, puis on applique $f$ à l'inégalité. Un point fixe de $f$, ici $-2$, fournit souvent le minorant ou le majorant.
 
 > [!PIEGE]
-> Avant d'appliquer $f$, vérifier que tous les réels de l'encadrement sont dans l'intervalle où $f$ est croissante. Une fonction croissante sur un intervalle ne conserve l'ordre qu'entre deux réels de cet intervalle.
+> Avant d'appliquer $f$, vérifier que tous les réels de l'encadrement sont dans l'intervalle où $f$ est croissante. La croissance sur cet intervalle ne garantit rien pour les valeurs extérieures.
 
 ### Q5
 
@@ -694,12 +719,16 @@ On obtient $-2<u_{n+2}\leqslant u_{n+1}$ : la propriété $P(n+1)$ est vraie.
 
 #### Solution
 
-D'après la question 4, $u_{n+1}\leqslant u_n$ pour tout entier naturel $n$ : la suite $(u_n)$ est décroissante. De plus $u_0=0>-2$. Pour $n\geqslant 1$, la question 4 au rang $n-1$ donne $u_n>-2$. La suite est donc minorée par $-2$.
+D'après la question 4, $u_{n+1}\leqslant u_n$ pour tout entier naturel $n$ : la suite $(u_n)$ est décroissante.
+
+De plus $u_0=0>-2$. Pour $n\geqslant 1$, la question 4 au rang $n-1$ donne $u_n>-2$. La suite est donc minorée par $-2$.
 
 **Décroissante et minorée, la suite $(u_n)$ est convergente** (théorème de convergence monotone).
 
 > [!PIEGE]
-> Le théorème de convergence monotone donne l'existence de la limite, pas sa valeur. À ce stade, on sait seulement que la limite est supérieure ou égale à $-2$. Affirmer qu'elle vaut $-2$ parce que $-2$ est un minorant serait une erreur : seule la question 6 permet de conclure.
+> Le théorème de convergence monotone donne l'existence de la limite $\ell$, pas sa valeur. La décroissance à partir de $u_0=0$ et la minoration donnent $-2\leqslant\ell\leqslant 0$. Le seul fait que $-2$ soit un minorant ne suffit pas à prouver que $\ell=-2$.
+>
+> Comme $\ell>-3$, on peut utiliser la continuité de $f$ en $\ell$ et passer à la limite dans la relation de récurrence pour obtenir $f(\ell)=\ell$. La question 6 propose de passer par une suite auxiliaire.
 
 ### Q6
 
@@ -772,7 +801,9 @@ $$
 \boxed{\lim_{n\to+\infty}u_n=-2}
 $$
 
-**Remarque.** Le réel $-2$ est l'unique point fixe de $f$. Pour $\ell>-3$, l'équation $f(\ell)=\ell$ s'écrit $-\ell-4=\ell(\ell+3)$. Elle équivaut à $(\ell+2)^2=0$. La convergence est lente : l'écart à la limite vaut $\frac{1}{n+0{,}5}$, et il faut atteindre le rang 1000 pour qu'il passe sous $10^{-3}$.
+**Remarque.** Le réel $-2$ est l'unique point fixe de $f$. Pour $\ell>-3$, l'équation $f(\ell)=\ell$ s'écrit $-\ell-4=\ell(\ell+3)$. Elle équivaut à $(\ell+2)^2=0$.
+
+La convergence est lente : l'écart à la limite vaut $\frac{1}{n+0{,}5}$, et il faut atteindre le rang 1000 pour qu'il passe sous $10^{-3}$.
 
 > [!METHODE]
 > Pour montrer qu'une suite auxiliaire est arithmétique ou géométrique, calculer $v_{n+1}$ en fonction de $u_n$, puis faire apparaître $v_n$. Ici, l'écriture $\frac{u_n+3}{u_n+2}=1+\frac{1}{u_n+2}$ est l'étape clé.
@@ -855,7 +886,7 @@ $$
 On peut aussi passer par le contraire. Les événements $\overline{B}$ et $\overline{T}$ sont indépendants, donc aucun des deux n'est en panne avec la probabilité $(1-b)(1-t)$. Le développement de $1-(1-b)(1-t)$ redonne $b+t-bt$.
 
 > [!PIEGE]
-> La proposition c, $b+t$, oublie de retirer $P(B\cap T)$ : les deux pannes ne sont pas incompatibles. Elle peut d'ailleurs dépasser 1, par exemple pour $b=t=0{,}6$.
+> La proposition c, $b+t$, oublie de retirer $P(B\cap T)$. Si $b$ et $t$ sont strictement positifs, les deux pannes peuvent survenir ensemble. La somme peut d'ailleurs dépasser 1, par exemple pour $b=t=0{,}6$.
 
 ### Q4
 

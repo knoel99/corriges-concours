@@ -4,165 +4,189 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve écrite de la Banque commune d'épreuves (BCE), filière littéraire BEL, session 2022 : **dissertation philosophique**, conception HEC Paris (code sujet 263 ; sujet officiel `2022-05/263.pdf`, rapport « Diss. philosophique Ulm et Lyon HEC.pdf », sur concours-bce.com). **Consignes** (format attesté par les sessions de la même épreuve dont le corrigé est publié dans ce dépôt, codes 263 de 2018, 2019 et 2020) : un **sujet unique**, présenté sous la forme d'une notion entre guillemets ; durée **4 heures** (session 2022 : semaine des écrits du 25 au 29 avril 2022, de 8 h à 12 h — date déduite du calendrier des écrits BCE 2022, à confirmer sur le PDF) ; **aucun document** autorisé, calculatrice et matériel électronique interdits, erreur d'énoncé éventuelle signalée sur la copie ; il est tenu compte des **qualités de plan et d'exposition** et de la **correction de la langue** ; aucune limite de mots. La réflexion s'appuie sur les œuvres au programme (programmes ENS ULM A/L – ENS Lyon) et sur d'autres œuvres au choix.
+**Les règles de l’art**
 
-**Limite de la source** : le fichier texte du sujet, lu en entier, ne contient que l'en-tête administratif (`Code sujet : 263` ; « IMPRIMERIE NATIONALE – 22 1115 – D'après documents fournis ») ; le corps du sujet (titre, date, consignes, libellé) est en image dans `sujet.pdf`, illisible en lecture de texte dans cette session (aucun OCR exécuté). **Le libellé exact du sujet 2022 n'a pas pu être relu** : à vérifier impérativement contre 263.pdf (concours-bce.com) avant publication. Ce corrigé guidé développe la notion de travail **« La vérité »**, retenue à titre d'exemple de traitement complet : **libellé non confirmé par la source lisible**. Le plan proposé est **un plan possible**, pas un corrigé type : plusieurs problématiques et plusieurs plans mènent à une très bonne note si la démonstration est cohérente et effectivement menée.
+Épreuve écrite de la Banque commune d’épreuves (BCE), filière littéraire BEL, conception HEC Paris, code sujet 263. Le lundi 9 mai 2022, de 8 h à 12 h, les candidats disposaient de **4 heures** pour traiter ce sujet unique. Le sujet interdit les documents, la calculatrice et tout autre matériel électronique. Il signale l’importance du plan, de l’exposition et de la correction de la langue. Aucune limite de mots n’est fixée.
 
-**Difficulté et gestion du temps** : le risque principal est le catalogue d'exemples (Dreyfus, Galilée, les fake news) sans problématisation, ou la paraphrase d'auteurs sans tension. Sur 4 heures : compter 30 à 40 minutes d'analyse au brouillon (définitions, présupposés, deux lectures de l'énoncé, problématique, plan, transitions), 2 h 15 à 2 h 30 de rédaction, 10 à 15 minutes de relecture (orthographe, titres d'œuvres en italique, dates des références, plan annoncé respecté, pas de numérotation apparente). Au brouillon, mieux vaut disposer de deux transitions convaincantes que d'une longue liste d'auteurs.
+Le domaine de philosophie commun aux ENS Ulm A/L et Lyon pour la session 2022 est « L’art, la technique ». L’énoncé resserre la réflexion sur une expression courante, employée aussi bien à propos d’un métier que des beaux-arts. Il ne prescrit aucune œuvre. Le plan proposé est **un plan possible**.
+
+**Difficulté et gestion du temps.** Le risque principal est de se demander trop vite si les règles entravent la liberté de l’artiste. Éprouvez d’abord l’expression sur un geste précis. Prévoyez par exemple 30 minutes pour l’analyse du sujet, 35 minutes pour la problématique, le plan et les exemples, 2 h 40 pour la rédaction et 15 minutes pour la relecture. Au brouillon, mieux vaut disposer de deux transitions convaincantes que d’une longue liste d’auteurs.
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> Le sujet est une notion entre guillemets, au singulier. Quelles distinctions le mot recouvre-t-il (adéquation à la chose, accord des esprits, conformité à une règle, fait établi) ? Lequel de ces sens le libellé présuppose-t-il ?
+> À quelle occasion diriez-vous qu’une réparation a été faite dans les règles de l’art ? Que pourriez-vous en savoir sans avoir vu travailler l’artisan ?
 
 > [!INDICATION]
-> Faire varier la phrase : « il faut dire la vérité », « il est interdit de mentir », « il faut connaître le vrai ». Quel présupposé chacun de ces énoncés contient-il sur la vérité (évidence ? devoir ? conquête ?) ?
+> Un peintre laisse une trace de brosse. Que faudrait-il savoir de sa commande, de son support et du résultat obtenu pour décider si vous lui demandez de la faire disparaître ?
 
 > [!INDICATION]
-> Quelles bornes donner au sujet : toutes les époques, toutes les sociétés, la philosophie seule ou aussi l'histoire, le droit, les sciences ?
+> Comparez les deux tournures « les règles que l’art suit » et « les règles que l’art donne ». Dans quel sens l’artiste suit-il un modèle ? Dans quel sens peut-il en fournir un ?
 
 #### Solution
 
-- **La vérité comme adéquation.** Au sens classique, dire vrai, c'est énoncer ce qui est tel qu'il est : la vérité est adéquation de la pensée à la chose. Cette définition distingue la vérité de la simple croyance.
-- **La vérité distincte de la sincérité.** Être sincère, c'est croire dire le vrai ; on peut être de bonne foi et énoncer une erreur. Le sujet porte sur la vérité, pas seulement sur la bonne foi : d'où l'intérêt de séparer les deux notions dès l'introduction.
-- **Le présupposé du libellé.** Dire « la vérité » suppose souvent que le vrai est accessible et qu'il s'agit d'un devoir de parole. Interroger ce présupposé est déjà une manière de problématiser : la vérité se donne-t-elle, ou faut-il la chercher ?
-- **Bornes.** Le sujet vaut pour toute l'expérience humaine, à toutes les époques et dans toutes les sociétés ; la réflexion mobilise la philosophie, l'histoire, le droit et les sciences humaines. **Hors sujet** : un exposé sur les techniques de vérification des faits (fact-checking) sans réflexion philosophique, un manifeste pour ou contre les fake news sans définitions, un discours sur l'intelligence artificielle sans analyse des termes.
+**Partir de la locution entière.** Quand on assure qu’un travail a été fait dans les règles de l’art, on engage plus que sa préférence personnelle. L’artisan doit pouvoir justifier ses gestes devant quelqu’un qui connaît le métier. Inversement, le client peut avoir de bonnes raisons de refuser l’ouvrage sans savoir refaire le travail. En une seule expression se rencontrent le point de vue de l’artisan et celui du destinataire.
+
+**Prendre au sérieux le pluriel.** La consigne de ne pas surcharger une brosse, la composition d’un sonnet en quatrains et tercets, la bienséance au théâtre et les conditions d’admission à une exposition sont autant de règles. Leurs différences apparaissent si l’on demande ce que chacune règle, d’où elle vient et ce que change un manquement. Il peut en résulter une coulure, une hésitation sur le genre d’un poème, un scandale ou un refus d’exposition. Aucune de ces conséquences ne suffit à elle seule à établir la valeur esthétique d’une œuvre.
+
+**Distinguer les notions voisines.** Reprenez le seul cas de la porte pour éviter une juxtaposition de définitions.
+
+| Notion | Question à poser | Cas de la porte laquée |
+|---|---|---|
+| Loi physique | Comment expliquer ce qui se produit ? | La pesanteur contribue à l’écoulement d’une couche de peinture fluide. |
+| Contrainte matérielle | Avec quoi le peintre doit-il compter ? | Il travaille sur une surface verticale avec une peinture d’une certaine viscosité. |
+| Fin | Quel résultat vise-t-il ? | La commande exige une surface lisse et unie. |
+| Règle de métier | Comment doit-il s’y prendre dans ces conditions ? | Il doit éviter de trop charger sa brosse. |
+| Critère d’appréciation | À quoi reconnaîtra-t-on un défaut ? | Une coulure visible justifie une reprise. |
+
+Une règle indique ce qu’il convient de faire dans des cas comparables. Elle peut être enfreinte et donner lieu à une correction. Une **convention** est un usage adopté en commun. Elle peut faire office de règle quand, par exemple, elle définit une forme poétique que l’auteur entreprend de pratiquer. Toutes les règles ne tiennent pas leur autorité d’un accord entre les hommes. Les propriétés d’une matière continuent de compter, quelle que soit la convention adoptée.
+
+**Interroger « de l’art ».** Le complément peut désigner ce sur quoi les règles s’exercent ou la source dont elles émanent. À la première lecture, on se demande à quelles règles obéissent les pratiques de l’artisan et de l’artiste. À la seconde, on cherche comment un art peut, par ses œuvres, donner aux artistes et aux spectateurs des modèles pour leurs propres essais ou leurs jugements. Il faudra expliquer le passage d’un sens à l’autre.
 
 ## Problématique
 
 > [!INDICATION]
-> Mettre à l'épreuve deux thèses extrêmes : la vérité serait une évidence que chacun peut constater (il suffirait de ne pas mentir) ; la vérité serait une pure convention ou un pur rapport de force (tout serait opinion). Que manque-t-il à chacune pour rendre compte de l'expérience commune (on peut se tromper de bonne foi, et pourtant certaines erreurs sont réfutées) ?
+> Imaginez que vous connaissiez toutes les prescriptions d’un genre. Que pourriez-vous prévoir de la prochaine œuvre qui en relèvera ? Que resterait-il à découvrir en la lisant ou en la regardant ?
 
 > [!INDICATION]
-> La question retenue doit engager à la fois une définition de la vérité (évidence, conquête, convention ?) et une réflexion sur le devoir de la dire (jusqu'où oblige-t-il, et qui en répond ?).
+> Si un tableau déçoit l’attente d’un amateur averti, comment décider lequel des deux est en défaut ? Que risque-t-on de rendre impossible en donnant toujours raison au peintre ?
 
 #### Solution
 
-**Problématique retenue** : « Dire la vérité consiste-t-il seulement à ne pas mentir, ou existe-t-il un devoir positif de vérité — et jusqu'où ce devoir oblige-t-il, lorsque la vérité dérange, accuse ou met en danger ? »
+**Problématique retenue** : Comment les règles de l’art peuvent-elles guider le travail et le jugement si l’œuvre elle-même peut changer les règles d’après lesquelles on l’apprécie ?
 
-Elle met en tension l'idée que la vérité serait donnée (il suffirait de s'y tenir) et l'idée qu'elle serait un enjeu de parole responsable (il faut la chercher, la défendre, en répondre), et elle ouvre sur la question des limites du devoir de vérité. **Variante acceptable** : « La vérité s'impose-t-elle à nous comme une évidence, ou est-elle toujours l'objet d'une conquête et d'une responsabilité ? » — à condition que le développement traite bien la question du devoir de la dire et de ses limites.
+Pour corriger un geste, il faut déjà avoir une idée du travail bien fait. Pourtant, en exigeant d’une œuvre nouvelle qu’elle ressemble en tout aux précédentes, on risque de corriger précisément ce qu’elle réussit. La difficulté est de donner à l’œuvre le pouvoir d’instruire son juge tout en laissant à celui-ci la possibilité de lui donner tort.
+
+On pourrait aussi demander **à quelles conditions une manière singulière de faire peut faire école**. Cette variante oblige à expliquer ce que les successeurs apprennent d’un exemple et comment le public en vient à reconnaître une réussite.
 
 ## Plan détaillé
 
-Le plan retenu est **dialectique** (thèse, antithèse, dépassement) : la vérité se conquiert d'abord par la raison contre les apparences, puis elle apparaît menacée par les opinions, les intérêts et le pouvoir, qui la travestissent, enfin le devoir de la dire se comprend comme une responsabilité mesurée. Un plan purement thématique (vérité scientifique, vérité judiciaire, vérité politique) ou un plan chronologique serait moins efficace ici, parce qu'il ne ferait pas apparaître la tension propre au sujet.
+Suivez une même trace de pinceau du début à la fin. La première partie se demande dans quelles conditions il faut l’éviter. La deuxième cherche qui a autorité pour la déclarer fautive. La troisième examine ce qu’elle permet de voir et ce que l’on perdrait à l’effacer.
 
-### Partie I — La vérité se distingue de l'opinion et des apparences, et se conquiert par la raison
-
-> [!INDICATION]
-> Quels auteurs montrent que le vrai n'est pas ce qui apparaît, et qu'il faut le conquérir contre l'évidence immédiate ?
+### Partie I — Comment apprend-on à travailler dans les règles de l’art ?
 
 > [!INDICATION]
-> Pensez à Platon (livre VII de la *République*, l'allégorie de la caverne) et à Descartes (*Méditations métaphysiques*, 1641, le doute méthodique et la garantie divine des idées claires et distinctes). Illustrez par un exemple scientifique daté où la vérité s'impose contre l'apparence.
+> Deux ouvriers ont obtenu le même résultat. Lequel choisiriez-vous pour former un apprenti ? Que lui demanderiez-vous de savoir expliquer et de savoir montrer ?
+
+> [!INDICATION]
+> Relisez le début de la *Métaphysique* d’Aristote. Pourquoi un homme qui connaît la raison d’un succès pourrait-il échouer devant un cas nouveau ? Essayez ensuite de trouver une règle que le poète choisit lui-même de suivre.
 
 #### Solution
 
-- **I.1 — Platon : la vérité contre les ombres.** Dans la *République* (livre VII, IVe siècle av. J.-C.), les prisonniers de la caverne prennent les ombres pour la réalité ; la vérité est du côté du monde intelligible, atteint par la dialectique, non du côté des apparences sensibles.
-- **I.2 — Descartes : la méthode fonde la véracité.** Dans les *Méditations métaphysiques* (1641), le doute méthodique écarte tout ce qui n'est pas certain ; la troisième méditation fonde la véracité des idées claires et distinctes sur un Dieu non trompeur. La vérité se construit par la méthode, elle n'est pas un donné des sens.
-- **I.3 — Exemple daté : Galilée.** Dans le *Dialogue sur les deux grands systèmes du monde* (1632), Galilée établit que la Terre se meut bien que tout semble prouver le contraire ; condamné par le Saint-Office en 1633, il montre que la vérité scientifique exige preuves, méthode, et parfois un tribunal pour s'imposer à l'opinion.
-- *Transition* : la raison peut donc atteindre le vrai ; mais cette conquête reste fragile, parce que le vrai dérange ceux qui vivent d'apparences.
+- **I.1 — Justifier une manière de faire.** L’écoulement de la peinture s’explique physiquement. Dans le cas de la porte, c’est l’exigence d’un fini uniforme qui fait de la coulure une faute. L’artisan peut alors expliquer à l’apprenti pourquoi il doit limiter la quantité de peinture retenue par sa brosse. Le client, lui, connaît un moyen de contrôler le résultat. Une prescription de travail et un critère d’appréciation répondent ici à la même fin, mais savoir repérer une coulure ne suffit pas pour l’éviter.
+- **I.2 — Passer du général au cas singulier.** Aristote distingue, dans la *Métaphysique* (A, 1), le souvenir de plusieurs succès et la connaissance de ce qui les explique dans un ensemble de cas semblables. La seconde rend l’art enseignable. Or le médecin soigne toujours un individu. Il lui faut de l’expérience pour saisir ce qui, chez ce malade, est pertinent pour appliquer ce qu’il sait. Revenez alors au peintre. La prescription reste la même pour deux peintures de fluidités différentes, tandis que le geste doit varier. L’ajustement montre que l’apprenti commence à maîtriser la règle.
+- **I.3 — Tirer parti d’une convention.** Dans le sonnet « À une passante », opposez le temps que Baudelaire accorde à l’observation de l’inconnue au cours des deux quatrains et la soudaineté du premier hémistiche du vers 9. Le lecteur pouvait prévoir le passage au tercet. L’hémistiche « Un éclair… puis la nuit ! » le surprend pourtant en mettant fin à la rencontre en six syllabes. La division du poème donne au poète un moment privilégié pour produire cet effet, sans le produire à sa place.
+- *Transition.* Une fois vérifié qu’un poème a bien la forme d’un sonnet, il reste à dire s’il est réussi. À quelles règles se fie celui qui en juge ?
 
-### Partie II — Pourtant la vérité ne s'impose jamais d'elle-même : opinions, intérêts et pouvoir la travestissent
+> [!METHODE]
+> Pour éprouver une distinction, faites varier un seul élément de votre exemple. Changez la fluidité de la peinture en gardant la même commande, puis changez la commande en gardant la même matière. Dans le premier cas, demandez quel geste adapter. Dans le second, demandez si la trace constitue encore une faute.
+
+### Partie II — Comment le jugement du public intervient-il dans la production des œuvres ?
 
 > [!INDICATION]
-> Quels auteurs montrent que les « vérités » sont des conventions oubliées, ou des idées dominantes au service d'intérêts ?
+> Le spectateur arrive au théâtre une fois la pièce écrite. À quel moment son jugement a-t-il pu commencer à compter pour le dramaturge ?
 
 > [!INDICATION]
-> Pensez à Nietzsche (« La Vérité et le mensonge au sens extra-moral », 1873), à Marx et Engels (*L'Idéologie allemande*, 1845-1846) et à Arendt (« Du mensonge en politique », 1971, sur les *Pentagon Papers*). Quels exemples datés montrent une vérité conquise publiquement contre une institution ?
+> Comparez la préface de *Phèdre* à la scène où Œnone propose d’accuser Hippolyte. Qu’aurait changé, pour le spectateur, une accusation proférée par Phèdre elle-même ?
+
+> [!INDICATION]
+> Qui sélectionne les œuvres présentées dans les anciens ateliers de Nadar en 1874 ? Le visiteur est-il tenu d’approuver le choix des exposants ?
 
 #### Solution
 
-- **II.1 — Nietzsche : la vérité comme métaphore oubliée.** Dans « La Vérité et le mensonge au sens extra-moral » (1873), les vérités sont des métaphores que le temps a rendues fixes et solides ; l'homme oublie qu'il les a inventées et prend la convention pour la nature des choses.
-- **II.2 — Marx et Engels : l'idéologie.** Dans *L'Idéologie allemande* (écrit en 1845-1846), les idées dominantes sont les idées de la classe dominante : l'opinion travestit les intérêts en évidences. Arendt, dans « Du mensonge en politique » (1971), analyse les *Pentagon Papers* (révélés par Daniel Ellsberg au *New York Times* en 1971) comme une réécriture de la réalité de la guerre du Vietnam pour la rendre conforme à la décision prise.
-- **II.3 — Exemples datés de vérité conquise dans l'espace public.** L'affaire Dreyfus : Zola publie « J'accuse ! » dans *L'Aurore* le 13 janvier 1898 et porte l'affaire devant le tribunal, seule la vérité judiciaire pouvant faire exister un fait nié par l'institution militaire. Les procès de Nuremberg (1945-1946) poursuivent le même geste à l'échelle de l'histoire.
-- *Transition* : dire la vérité suppose donc du courage, une institution, une preuve — mais faut-il toujours la dire ?
+- **II.1 — Faire d’une attente sociale une règle de composition.** Dans sa préface, Racine juge que l’initiative d’une calomnie convient mieux à une nourrice qu’à une princesse. La hiérarchie sociale commande ici une répartition des rôles. Regardez ce qu’elle produit sur scène. À l’acte III, scène 3, Œnone demande à Phèdre de garder le silence (vers 894). Le spectateur voit celle-ci refuser d’abord d’accuser un innocent, puis consentir à laisser agir sa nourrice. Il doit se prononcer sur une responsabilité plus difficile à circonscrire. On peut récuser le préjugé de rang tout en comprenant le parti dramatique que Racine en tire.
+- **II.2 — Distinguer l’admission, la reconnaissance et l’appréciation.** À Paris, en avril 1874, les artistes qui exposent dans les anciens ateliers de Nadar choisissent eux-mêmes leurs envois. Ils modifient une condition d’accès au public. Le visiteur fictif de Louis Leroy reconnaît bien une marine dans la toile de Monet, mais en raille le manque de fini. Séparez donc les questions. Qui décide de montrer cette toile ? Y reconnaît-on une œuvre d’art ? Est-ce une réussite ? La première décision permet de soumettre les deux autres au débat public.
+- **II.3 — Éprouver l’autorité du connaisseur.** Chez Hume, la fréquentation des œuvres et leur comparaison exercent une sensibilité capable de percevoir de fines différences. L’accord des juges compétents fournit une norme du goût. Il faut inclure parmi les conditions de cette compétence le bon sens et la capacité de se défaire des préjugés. Appliquez cette dernière condition au visiteur de Leroy. Son habitude des contours nets pourrait l’empêcher de voir ce qu’un contour indécis permet de rendre. Cette application à la peinture de 1874 prolonge l’argument de Hume.
+- *Transition.* Une exigence de fini a pu rendre un amateur attentif à de véritables défauts. Quel motif aurait-il de la réviser devant cette toile précise ?
 
-### Partie III — Le devoir de dire la vérité se mesure à la responsabilité de la parole
+> [!METHODE]
+> Pour montrer qu’une réception modifie la production, identifiez le choix de l’auteur qui aurait été différent devant d’autres attentes. Chez Racine, cherchez qui prononce l’accusation. Pour établir la relation inverse, il faudra montrer ce qu’un spectateur peut apprendre à remarquer grâce à l’œuvre.
+
+### Partie III — À quelles conditions une œuvre peut-elle à son tour donner une règle ?
 
 > [!INDICATION]
-> Quels auteurs font du devoir de véracité un absolu moral, et quels auteurs objectent que la vérité peut tuer (l'assassin à la porte) ?
+> Supposez qu’un peintre réponde à chaque critique qu’il a voulu exactement l’effet obtenu. Ce seul argument permet-il de distinguer un choix heureux d’une faute ?
 
 > [!INDICATION]
-> Pensez au débat Kant (*Fondements de la métaphysique des mœurs*, 1785, « Du mensonge ») / Benjamin Constant (1797, « Sur un prétendu droit de mentir par humanité »), puis à Arendt (« Vérité et politique », 1967, vérités de fait et vérités d'opinion) et à Foucault (*L'Herméneutique du sujet*, 2001, la *parrêsia*). Quel exemple contemporain relance la question en 2022 ?
+> Chez Kant, pourquoi faut-il ajouter l’exemplarité à l’originalité ? Imaginez deux élèves de Monet. L’un en imite les touches, l’autre s’essaie à peindre une autre lumière. Qu’a pu leur apprendre le même tableau ?
 
 #### Solution
 
-- **III.1 — Kant : un devoir absolu de véracité.** Dans les *Fondements de la métaphysique des mœurs* (1785), « Du mensonge », quiconque ment — même pour sauver un innocent poursuivi par un assassin — traite l'humanité en soi comme un simple moyen ; nul ne peut consentir à être traité ainsi, en autrui comme en soi.
-- **III.2 — Constant : l'objection humanitaire.** En 1797 (« Sur un prétendu droit de mentir par humanité »), Constant objecte que si la vérité livrait un innocent, il faudrait mentir : le devoir de vérité cède alors devant le devoir de ne pas nuire. Arendt, dans « Vérité et politique » (1967), distingue les vérités de fait (un événement a eu lieu, des morts sont morts), qui résistent aux opinions, des vérités d'opinion, discutables ; les vérités de fait ont besoin d'institutions (tribunaux, presse libre, archives) pour exister dans l'espace public.
-- **III.3 — Foucault : la parrêsia, un dire-vrai risqué.** Dans *L'Herméneutique du sujet* (cours au Collège de France de 1983-1984, publié en 2001), la *parrêsia* est ce dire-vrai courageux qui engage celui qui parle et lui fait risquer sa place : la vérité oblige à répondre de ce que l'on affirme.
-- *Transition* : il reste à répondre nettement à la problématique.
+- **III.1 — Expliquer l’originalité exemplaire.** Kant maintient ensemble deux exigences dans la *Critique de la faculté de juger* (§§ 46 et 47). La production d’une œuvre d’art suppose des règles, y compris des techniques que l’on enseigne. Or aucun concept de ce que l’objet doit être ne permet de conclure à sa beauté. Le génie, don par lequel la nature donne sa règle à l’art, produit des œuvres originales qui peuvent servir de modèles. La seule nouveauté peut aussi bien être absurde. L’exemplarité suppose que d’autres trouvent dans ces œuvres de quoi former leur jugement ou exercer leur propre talent.
+- **III.2 — Mettre cette exigence à l’épreuve du tableau.** Dans *Impression, soleil levant*, observez deux directions. Les touches orangées s’étirent horizontalement, mais l’œil les relie en une traînée verticale sous le soleil. Imaginez-les fondues en une seule bande. Qu’advient-il du frémissement de l’eau ? Dispersez-les ensuite. Que reste-t-il du reflet ? Le spectateur peut faire ces essais en pensée et en discuter les résultats. Le fini de chaque touche se juge ici à l’impression d’ensemble. À son tour, un autre peintre pourra se demander quels éléments laisser séparés pour que l’œil les associe.
+- **III.3 — Expliquer comment un regard se forme et se partage.** Chez Proust, des spectateurs qui peinaient à reconnaître des femmes sur les toiles de Renoir en viennent à reconnaître des figures de Renoir dans la rue. Au départ, une ressemblance déjà admise servait à juger le tableau. Par la suite, le tableau guide la perception des ressemblances. La sensibilité ainsi acquise peut elle-même se figer en habitude. Une autre œuvre pourra la remettre en mouvement.
+- *Vers la conclusion.* Revenez à la porte et au tableau. Dans quel cas le fini pouvait-il être spécifié à l’avance ? Dans quel cas a-t-il fallu apprendre à le reconnaître devant l’œuvre ?
+
+> [!METHODE]
+> Hume et Kant ne répondent pas exactement à la même question. Hume aide à dire pourquoi certains juges font autorité. Kant permet de comprendre comment une production singulière peut faire autorité pour le jugement. Ce déplacement évite d’avoir à choisir entre le goût des connaisseurs et le bon plaisir de l’artiste.
 
 ## Références et exemples
 
 | Référence ou exemple | Ce qu'il apporte | Où il sert |
 |---|---|---|
-| Platon, *La République*, livre VII, IVe siècle av. J.-C. | L'allégorie de la caverne : le vrai contre les apparences | I.1 |
-| René Descartes, *Méditations métaphysiques*, 1641 | Doute méthodique ; Dieu non trompeur garantit la véracité | I.2 |
-| Galilée, *Dialogue sur les deux grands systèmes du monde*, 1632 ; procès du Saint-Office, 1633 | La vérité scientifique conquise contre l'apparence, au prix d'un procès | I.3 |
-| Friedrich Nietzsche, « La Vérité et le mensonge au sens extra-moral », 1873 | Les vérités comme métaphores oubliées, conventions fixées | II.1 |
-| Karl Marx et Friedrich Engels, *L'Idéologie allemande*, 1845-1846 | Les idées dominantes comme idées de la classe dominante | II.2 |
-| Hannah Arendt, « Du mensonge en politique », 1971 | Le mensonge organisé d'État ; les *Pentagon Papers* (Ellsberg, *New York Times*, 1971) | II.2 |
-| Émile Zola, « J'accuse ! », *L'Aurore*, 13 janvier 1898 | La vérité conquise publiquement dans l'affaire Dreyfus | II.3 |
-| Procès de Nuremberg, 1945-1946 | Le tribunal comme institution de la vérité de fait | II.3 |
-| Immanuel Kant, *Fondements de la métaphysique des mœurs*, 1785, « Du mensonge » | Devoir absolu de véracité ; dignité de la personne | III.1 |
-| Benjamin Constant, « Sur un prétendu droit de mentir par humanité », 1797 | L'objection : mentir pour sauver un innocent | III.2 |
-| Hannah Arendt, « Vérité et politique », 1967 | Vérités de fait / vérités d'opinion ; institutions de la vérité | III.2 |
-| Michel Foucault, *L'Herméneutique du sujet*, cours 1983-1984, publié en 2001 | La *parrêsia*, dire-vrai qui engage celui qui parle | III.3 |
-| ChatGPT, lancé par OpenAI en novembre 2022 | Le faux vraisemblable produit à grande échelle (ouverture) | Conclusion |
-
-**Note.** La liste officielle des œuvres au programme ENS ULM A/L – ENS Lyon 2022 n'accompagne pas le texte lisible du sujet : rapporter ces références canoniques au programme officiel de la session.
+| La commande d’une porte laquée | Distinguer le geste prescrit, le fini recherché et le contrôle du résultat. | Introduction, I.1 et conclusion |
+| Aristote, *Métaphysique*, A, 1, 981a (IVe siècle av. J.-C.) | Le cas de Callias permet de comprendre pourquoi l’expérience reste nécessaire à qui connaît la cause. | I.2 |
+| Charles Baudelaire, « À une passante », *Les Fleurs du mal*, « Tableaux parisiens », édition de 1861, vers 9 | Situer le basculement du poème à l’entrée du premier tercet. | I.3 |
+| Jean Racine, *Phèdre* (1677), préface et acte III, scène 3, notamment le vers 894 | Suivre le passage d’une bienséance sociale à un choix d’écriture et à un problème de responsabilité. | II.1 |
+| Première exposition impressionniste, Paris, avril 1874, et Louis Leroy, « L’Exposition des impressionnistes », *Le Charivari*, 25 avril 1874 | Distinguer la liberté d’exposer du pouvoir de faire reconnaître la valeur d’une œuvre. | II.2 |
+| David Hume, « De la norme du goût » (1757) | Examiner les conditions auxquelles l’accord des critiques peut faire autorité. | II.3 |
+| Emmanuel Kant, *Critique de la faculté de juger* (1790), §§ 46 et 47 | Expliquer comment on peut prendre une œuvre pour modèle sans en reproduire les traits. | III.1 |
+| Claude Monet, *Impression, soleil levant*, Le Havre, 1872, Paris, musée Marmottan Monet | Faire varier en pensée l’espacement des touches du reflet pour juger de leur justesse. | Introduction, II.2, III.2 et conclusion |
+| Marcel Proust, *Le Côté de Guermantes*, deuxième partie (1921), passage sur Renoir | Montrer comment un tableau peut orienter la perception quotidienne. | III.3 |
 
 ## Introduction et conclusion rédigées
 
 > [!INDICATION]
-> L'amorce part d'un fait contemporain daté (les réponses fausses mais vraisemblables d'une IA générative en novembre 2022) ; les termes sont définis en distinguant vérité et sincérité ; la problématique est posée en une phrase ; le plan est annoncé — sans titre ni numérotation apparente dans le corps de la copie.
+> Donnez d’abord une situation où le reproche de mal travailler a un sens clair. Transportez ce reproche devant un tableau. Quelle difficulté surgit si vous essayez de l’y maintenir ?
 
 > [!INDICATION]
-> Pour la conclusion, rappelez d'abord la réponse à la problématique, puis ouvrez sur le même exemple contemporain en disant ce qui permet de le traiter sans nier la vérité.
+> Dans la conclusion, reprenez les deux surfaces peintes. À quelle condition le même geste de correction serait-il justifié sur l’une et dommageable sur l’autre ?
 
 #### Solution
 
-**Introduction** : « En novembre 2022, un logiciel d'« intelligence artificielle générative » (ChatGPT, lancé par OpenAI) produit en quelques secondes des paragraphes entiers qui ont l'apparence de la vérité sans en avoir la solidité : des dates inventées, des arrêts fictifs, des citations apocryphes. Pourtant chacun convient qu'il faut dire la vérité. Mais que recouvre exactement ce devoir ? Au sens classique, la vérité est l'adéquation de la pensée à la chose : dire vrai, c'est énoncer ce qui est tel qu'il est. Être sincère, en revanche, c'est seulement croire dire le vrai : on peut être de bonne foi et faux. Dire la vérité consiste-t-il donc seulement à ne pas mentir, ou existe-t-il un devoir positif de vérité — et jusqu'où ce devoir oblige-t-il, lorsque la vérité dérange, accuse ou met en danger ? Il faudra d'abord établir en quel sens la vérité se distingue de l'opinion et des apparences, et comment elle se conquiert par la raison. Nous verrons ensuite que cette vérité ne s'impose jamais d'elle-même : les opinions, les intérêts et le pouvoir la travestissent, et qu'il faut la défendre publiquement. Nous nous demanderons enfin jusqu'où va le devoir de la dire, et ce qui fonde la responsabilité de la parole vraie. »
+**Introduction**
 
-**Conclusion** : « La vérité n'est donc ni une évidence des sens ni une simple convention : c'est une conquête de la raison, que les opinions et les pouvoirs travestissent sans cesse, et un devoir qui se mesure à la responsabilité de celui qui parle. Dire la vérité, ce n'est pas seulement ne pas mentir : c'est chercher ce qui est, défendre les faits quand ils sont niés, et répondre de ses paroles. À l'heure où les intelligences artificielles génératives (ChatGPT, novembre 2022) produisent du faux vraisemblable à grande échelle, la question se rejoue avec une acuité nouvelle : la vérité reste possible, à condition que quelqu'un en réponde. »
+Si j’ai demandé qu’on laque ma porte de façon à la rendre parfaitement lisse, je peux reprocher au peintre d’y avoir laissé la marque de sa brosse. Il n’aura pas travaillé dans les règles de l’art. Devant *Impression, soleil levant*, je craindrais au contraire qu’en effaçant les traces du pinceau de Monet, on ne fît disparaître le tremblement de la lumière sur l’eau. Dira-t-on que le premier peintre exerce un métier tandis que le second est libre de faire ce qu’il veut ? Encore faudrait-il expliquer pourquoi, sur la toile aussi, un coup de pinceau peut être de trop.
+
+L’expression « les règles de l’art » désigne à la fois les manières de procéder qu’enseigne la pratique d’un métier et les exigences au nom desquelles on apprécie l’ouvrage. Elle laisse en suspens la question de leur autorité. Celui qui commande une porte peut en préciser le fini avant que le peintre se mette au travail. Qui aurait pu dire à Monet, avant d’avoir vu son tableau, à quel moment il conviendrait de le tenir pour achevé ? Comment les règles de l’art peuvent-elles guider le travail et le jugement si l’œuvre elle-même peut changer les règles d’après lesquelles on l’apprécie ? Nous chercherons d’abord en quoi consiste l’apprentissage des règles d’un art. Il faudra ensuite comprendre comment le jugement du public intervient jusque dans l’atelier. Nous pourrons alors examiner comment, en retour, une œuvre éduque le regard qui la juge.
+
+**Conclusion**
+
+Les règles de l’art tirent donc leur autorité de plusieurs sources. L’expérience du métier justifie des préceptes que chacun doit apprendre à appliquer au cas singulier. Les attentes d’un public orientent ce travail et lui fournissent des critères de réussite. Mais le public aussi fait son apprentissage. Une œuvre peut lui donner de quoi réviser ses critères lorsqu’elle lui rend sensible un rapport qu’il aurait détruit en les appliquant. Sur la porte laquée, la marque de la brosse compromet le fini convenu. Sur l’eau peinte par Monet, c’est en voulant effacer cette marque que l’on ferait disparaître ce qui achève le tableau.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> **Confondre vérité et sincérité.** On peut croire de bonne foi énoncer le vrai et se tromper : la bonne foi ne fait pas la vérité. Toujours distinguer « ce que je crois » et « ce qui est », dès la définition des termes.
+> **Substituer le domaine du programme au sujet.** Une comparaison générale entre art et technique laisse inexpliqué le sens de l’expression « dans les règles de l’art ». Partez d’une opération que l’on peut réussir ou manquer et demandez qui en décide.
 
 > [!PIEGE]
-> **Prendre la vérité pour une évidence immédiate.** Le sensible ne livre que des apparences (Platon) : présenter la vérité comme « ce que tout le monde voit » dissout le sujet dans le sens commun.
+> **Confondre une règle et une contrainte.** Le poids du liquide s’impose au peintre même s’il l’ignore. Une prescription de métier a besoin d’une justification et s’apprend. Elle peut devenir sans objet si la fin change.
 
 > [!PIEGE]
-> **Le catalogue d'exemples sans argument.** Dreyfus, Galilée, les fake news cités les uns après les autres sans question philosophique forment une juxtaposition, pas une démonstration : chaque exemple doit servir un argument précis (conquête de la vérité, travestissement par le pouvoir, responsabilité de la parole).
+> **Le catalogue d’exemples sans argument.** À propos de Racine, dire que la tragédie classique respecte les bienséances laisse le travail à faire. Identifiez la décision prise en leur nom, puis expliquez ce qu’elle change à la faute que le public doit apprécier.
 
 > [!PIEGE]
-> **Conclure sans nuance, dans un sens ou dans l'autre.** « Il faut toujours dire la vérité » ignore le débat Kant/Constant et la responsabilité de la parole ; « tout n'est qu'opinion » ignore les vérités de fait (Arendt) et la conquête rationnelle (Platon, Descartes). Tenir les deux registres est tout le travail du sujet.
+> **Prêter à Kant une défense de l’arbitraire.** L’idée que le génie serait dispensé d’apprendre un métier contredit le § 47. Pour comprendre l’exemplarité, expliquez ce qu’un autre peintre pourrait apprendre de Monet même s’il n’avait jamais à peindre la mer.
 
 > [!PIEGE]
-> **La numérotation apparente du plan** (I., 1), 2)) dans le corps de la copie est proscrite et sanctionnée par les jurys des épreuves de dissertation BCE : le plan se lit dans l'annonce de l'introduction et dans les transitions.
+> **Confondre le Salon et l’exposition de 1874.** Le fait que les artistes aient organisé leur propre exposition ne prouve en rien que le jury du Salon ait refusé cette toile de Monet. La satire de Leroy donne accès à une attitude possible devant l’œuvre. Elle ne représente pas le jugement de tous les visiteurs.
 
 > [!JURY]
-> Aucun rapport de jury de cette épreuve BCE BEL 2022 n'a été consulté ici. De façon générale, les rapports BCE des dissertations (rapports 2025, cf. `docs/BAREME-DISSERTATION.md`) attendent : des définitions qui servent la réflexion, une problématique distincte de l'intitulé et effectivement traitée (« Problématiser le sujet est le défi majeur de l'épreuve de dissertation pour les candidats », rapport ESH 2025 ; « La problématique n'est pas le sujet ») ; un plan cohérent justifié par la problématique — le jury ne corrige pas d'après un « corrigé type » ; des références exactes (auteur, titre, date) et des exemples précis, datés, exploités. Le rapport 2025 de culture générale rapporte à ce titre que « les précédents rapports de jury, qui font loi, stipulent que cette pratique est proscrite et qu'elle entraînera des sanctions » au sujet de la numérotation apparente.
+> Le rapport de la session 2022 (HEC Paris, dissertation philosophique BEL, p. 2 à 4) invite à étudier la formule dans son ensemble, son pluriel et les deux sens de « de l’art ». Il souligne l’intérêt d’expliquer comment fabrication et appréciation agissent l’une sur l’autre. Il recommande de discuter les références à mesure que l’argument avance et relève la faiblesse des copies qui identifient la technique à l’obéissance et la création à une liberté sans règle.
 
 ## Rappels de cours
 
-- **La vérité comme adéquation.** Définition classique : dire vrai, c'est énoncer ce qui est tel qu'il est. Elle distingue la vérité de la croyance et de la bonne foi.
-- **Platon, la caverne.** *La République*, livre VII (IVe siècle av. J.-C.) : les prisonniers prennent les ombres pour le réel ; la vérité est conquise par la dialectique, contre l'évidence sensible.
-- **Descartes, la méthode.** *Méditations métaphysiques* (1641) : le doute méthodique écarte l'incertain ; la troisième méditation fonde la véracité des idées claires et distinctes sur un Dieu non trompeur.
-- **Nietzsche, la vérité comme convention.** « La Vérité et le mensonge au sens extra-moral » (1873) : les vérités sont des métaphores devenues fixes que l'on a oublié être des inventions humaines.
-- **Marx et Engels, l'idéologie.** *L'Idéologie allemande* (1845-1846) : les idées dominantes sont celles de la classe dominante ; l'opinion travestit les intérêts en évidences.
-- **Arendt, vérité et politique.** « Vérité et politique » (1967) : vérités de fait (elles résistent aux opinions) et vérités d'opinion (discutables) ; les vérités de fait ont besoin d'institutions. « Du mensonge en politique » (1971) : le mensonge organisé d'État, à partir des *Pentagon Papers* (1971).
-- **Kant / Constant, le devoir de véracité.** *Fondements de la métaphysique des mœurs* (1785), « Du mensonge » : devoir absolu de véracité, fondé sur la dignité de la personne (on ne traite personne comme un moyen). Benjamin Constant (1797) : objection de l'assassin à la porte — mentir pour sauver un innocent.
-- **Foucault, la parrêsia.** *L'Herméneutique du sujet* (cours 1983-1984, publié en 2001) : le dire-vrai courageux qui engage celui qui parle et lui fait risquer sa place.
-- **Exemples historiques datés.** Galilée, *Dialogue* (1632), procès (1633) ; Dreyfus et « J'accuse ! » (Zola, *L'Aurore*, 13 janvier 1898) ; procès de Nuremberg (1945-1946) ; *Pentagon Papers* (Ellsberg, 1971) ; IA génératives et faux vraisemblables (ChatGPT, novembre 2022).
+- **Suivre une règle.** Une régularité s’observe. On parle d’une règle lorsqu’il y a un sens à demander si l’on s’y est bien pris et à corriger ce que l’on a fait. Le maître peut le montrer par le geste avant que l’apprenti sache le formuler.
+- **Reconnaître et apprécier.** Un lecteur peut reconnaître un sonnet médiocre et préférer un poème dont il ne sait pas identifier la forme. Pour passer de l’identification à l’appréciation, il faut examiner ce que l’auteur fait de ses moyens.
+- **Donner l’exemple.** Une recette prescrit des opérations qu’un autre peut répéter. Une œuvre exemplaire fournit un terme de comparaison et peut susciter d’autres inventions. L’imitation servile risque d’ériger un détail reconnaissable en obligation générale.
 
 ## Bilan
 
-- **Méthode à retenir** : pour une notion entre guillemets, définir chaque sens du terme en exhibant le présupposé du sujet, borner (époques, disciplines), construire une problématique qui met ce présupposé en tension, choisir un plan dialectique quand la notion est conflictuelle, illustrer chaque argument par une référence exacte (auteur, titre, date) et un exemple précis et daté, conclure en répondant à la problématique puis en ouvrant.
-- **Forme** : introduction (amorce, définitions, problématique, annonce du plan), développement sans numérotation apparente, transitions entre les parties, conclusion (réponse puis ouverture) ; titres d'œuvres en italique, dates exactes, correction de la langue soignée.
-- **Notions et références à revoir** : l'adéquation et la caverne (Platon), le doute et la véracité (Descartes), la vérité comme métaphore (Nietzsche), l'idéologie (Marx et Engels), vérités de fait et mensonge politique (Arendt), le devoir de véracité et son objection (Kant, Constant), la *parrêsia* (Foucault).
-- **Sujets voisins pour s'entraîner** : « Règles morales et conduites sociales » (BCE BEL, dissertation philosophique HEC, session 2018, corrigé publié dans ce dépôt) ; « Qu'est-ce qui n'existe pas ? » (même épreuve, session 2019) ; « Peut-on se mentir à soi-même ? » (même épreuve, session 2020) ; « La résistance du réel » (sujet n° 2, BCE BEL, session 2026).
-- **Limite** : le libellé exact du sujet 2022 n'est pas relisable dans l'extraction texte locale (en-tête seul, code 263) — la notion « La vérité » est un libellé de travail non confirmé ; voir la revue avant toute publication.
+- **Méthode à retenir.** Pour chaque exemple, indiquez qui énonce la règle, à quelle pratique elle s’applique, comment elle se justifie et ce qu’une œuvre réussie pourrait y changer. Revenez au même exemple quand la question se déplace.
+- **Forme.** Faites apparaître le plan dans l’annonce et les transitions. À la relecture, vérifiez que la conclusion répond à la question posée, puis contrôlez les titres d’œuvres, les citations et la correction de la langue.
+- **Notions et références à revoir.** Le général et le particulier chez Aristote, l’expérience du critique chez Hume, l’originalité et l’exemplarité chez Kant.
+- **Sujets voisins pour s’entraîner.** Comparez « Règles morales et conduites sociales » (BCE BEL, dissertation philosophique HEC, session 2018) et « Qu’est-ce qui gouverne la science ? » (même épreuve, session 2020). Dans chaque cas, quelle différence y a-t-il entre constater une habitude et justifier une règle ?

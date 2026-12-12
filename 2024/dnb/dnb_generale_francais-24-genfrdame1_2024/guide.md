@@ -4,9 +4,11 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de français du Diplôme national du brevet, série générale, session 2024, sujet 24-GENFRDAME1 : **dictée aménagée** — 20 minutes, 10 points, dictionnaire interdit. Le professeur lit plusieurs fois un extrait de *La chambre des officiers* de Marc Dugain (1999), roman qui raconte la Première Guerre mondiale à travers le regard d'un « gueule cassée » ; Marguerite y est une infirmière atteinte de surdité. Contrairement à une dictée classique, le candidat ne recopie pas tout le texte : dix mots sont remplacés par des pointillés, et **trois graphies sont proposées pour chacun** — dont une seule est correcte. Les deux autres ne sont jamais des pièges de hasard : ce sont des formes voisines par le son (homophones, autres temps, autres personnes, faute de double consonne). Toute la question est donc de **justifier son choix par une règle**, ce qui est exactement ce qui est attendu en orthographe au brevet.
+Épreuve de français du Diplôme national du brevet, série générale, session 2024, sujet 24-GENFRDAME1 : **dictée aménagée** — 20 minutes, 10 points, dictionnaire et calculatrice interdits. Le professeur lit plusieurs fois un extrait de *La chambre des officiers* de Marc Dugain (1999), roman qui raconte la Première Guerre mondiale à travers le regard d'une « gueule cassée ». Marguerite y est une infirmière atteinte de surdité. Dix mots sont remplacés par des pointillés et **trois graphies sont proposées pour chacun**. Le candidat recopie sur les pointillés le mot correctement orthographié. Les justifications du corrigé servent à comprendre chaque choix.
 
 Le corrigé suit les dix lacunes dans l'ordre du texte. Mode d'emploi : chercher seul, lire l'indication en cas de doute, réessayer, puis seulement ouvrir la solution.
 
@@ -20,64 +22,64 @@ Le corrigé suit les dix lacunes dans l'ordre du texte. Mode d'emploi : chercher
 > Décomposer ensuite le mot à écrire en préfixe et radical : que devient le double c d'*occupation* ?
 
 #### Solution
-Le déterminant possessif **« nos »** appelle un **nom** pluriel. « Préoccupassions » est un verbe (imparfait du subjonctif d'*préoccuper*, forme savante qu'aucun contexte ne justifie ici) : impossible après « nos ». Restent deux graphies du nom : « préocupations » omet une consonne ; le mot se décompose en *pré-* + *occupation*, et le radical d'*occuper* garde son **double c**.
+Le déterminant possessif **« nos »** appelle un **nom** pluriel. « Préoccupassions » est une forme du verbe *préoccuper* à l'imparfait du subjonctif. Elle ne convient donc pas ici. Restent deux graphies du nom : « préocupations » omet une consonne ; le mot se décompose en *pré-* + *occupation*, et le radical d'*occuper* garde son **double c**.
 
 **La graphie correcte est « préoccupations ».**
 
 > [!METHODE]
-> Pour les mots à doubles consonnes, toujours recomposer le mot par familles : *occupation* → *préoccupation* ; *syllabe* ; *grammaire*. Une consonne double survit au dérivé.
+> Chercher un mot de la même famille peut aider à retrouver une consonne double. Ici, le préfixe *pré-* s'ajoute à *occupation* sans modifier les deux *c*.
 
 ### Q2
 > [!INDICATION]
-> Chercher l'antécédent du pronom relatif « qui » : à quelle personne, quel nombre renvoie-t-il ? Et à quel temps est la phrase qui l'entoure ?
+> Chercher l'antécédent du pronom relatif « qui ». À quelle personne et à quel nombre faut-il conjuguer le verbe ? À quel temps est « nous nous adressions » ?
 
 #### Solution
-« Nous nous adressions d'abord à Penanster, qui lui … nos propos. » Le relatif « qui » renvoie à **Penanster** : **troisième personne du singulier**. La phrase est un arrière-plan descriptif à l'**imparfait** (« nous nous adressions », « redoutait », plus loin) : le verbe *répéter* doit prendre la terminaison **-ait**, comme les autres verbes du passage.
+« nous nous adressions d'abord à Penanster, qui lui … nos propos ». Le relatif « qui », sujet de *répéter*, renvoie à **Penanster** : **troisième personne du singulier**. Comme « nous nous adressions », le verbe *répéter* décrit une habitude à l'**imparfait**. Avec ce sujet, il prend la terminaison **-ait**.
 
 **La graphie correcte est « répétait ».**
 
 > [!PIEGE]
-> Les trois propositions ne diffèrent que par la terminaison : -é, -ais, -ait. C'est la conjugaison qui tranche, jamais l'oreille : imparfait 3ᵉ pers. sing. = -ait.
+> « Répété » est un participe passé. « Répétais » et « répétait » se prononcent de la même façon. À l'imparfait, on écrit *je répétais*, *tu répétais*, *il répétait*.
 
 ### Q3
 > [!INDICATION]
-> Après le déterminant « des », quelle classe grammaticale est attendue ? Puis penser à la famille de mots du terme à écrire : où est la consonne double ?
+> Après « des », quelle classe grammaticale est attendue ici ? Dans les mots de la même famille, quelle voyelle suit le *s* initial ? Quelle consonne est doublée ?
 
 #### Solution
-« Des » appelle un **nom** pluriel : « syllabes ». Le mot, emprunté au latin *syllaba* (du grec *sullabē*), s'écrit avec un **double l** — comme dans *syllabation*, *dissyllabe*, *trisyllabe*. « Sillabes » double la mauvaise consonne, « sylabes » n'en double aucune.
+Ici, « des » correspond à *de* + *les* et introduit le **nom pluriel** « syllabes ». Le mot, emprunté au latin *syllaba* (du grec *sullabē*), s'écrit avec un **y** et un **double l** — comme dans *syllabation*, *dissyllabe*, *trisyllabe*. « Sillabes » comporte bien deux *l*, mais un *i* remplace le *y*. Dans « sylabes », il manque un *l*.
 
 **La graphie correcte est « syllabes ».**
 
 > [!PIEGE]
-> « Sillabes » joue sur l'attraction du son « si » : la fausse image « si-llabe » est une erreur fréquente. Retenir la série : *mono-, di-, tri-, syl-labe*.
+> Le même son s'écrit *si* dans *silence* et *sy* dans *syllabe*. Pour retenir le début **syll-**, penser à *syllabique*.
 
 ### Q4
 > [!INDICATION]
-> Repérer l'auxiliaire : que sait-on de l'accord d'un participe passé employé avec « être » ? Et quel est le genre et le nombre du sujet ?
+> Comment s'accorde un participe passé employé avec « être » ? Quel mot le pronom sujet « qui » reprend-il ?
 
 #### Solution
-« Chez ceux qui sont … de surdité » : le verbe *être* introduit un **participe passé**, qui s'accorde avec le sujet **« ceux », masculin pluriel** → « atteints ». « Atteint » serait le singulier (il faudrait « celui »). Quant à « atteinds », la forme n'existe pas : c'est une contamination de « atteins », deuxième personne du présent de l'indicatif d'*atteindre* — un verbe conjugué est d'ailleurs impossible après « sont ».
+Dans « chez ceux qui sont … de surdité », le **participe passé** employé avec *être* s'accorde avec le sujet « qui ». Son antécédent est **« ceux », masculin pluriel**. On passe donc de « celui qui est atteint » à « ceux qui sont atteints ». La forme « atteinds » n'existe pas. Au présent de l'indicatif, on écrit « tu atteins ».
 
 **La graphie correcte est « atteints ».**
 
 > [!METHODE]
-> Deux réflexes dans l'ordre : 1) quelle forme suit l'auxiliaire (participe, jamais verbe conjugué) ; 2) accord du participe avec le **sujet** quand l'auxiliaire est *être* (y compris aux temps surcomposés et à la voix passive).
+> Pour accorder le participe employé avec *être* dans cette phrase, remonter du sujet « qui » à son **antécédent**. Avec « celles », on écrirait « celles qui sont atteintes ».
 
 ### Q5
 > [!INDICATION]
-> Quel mot précède immédiatement les pointillés ? Que devient un verbe placé après ce type de mot ?
+> Quel mot précède immédiatement les pointillés ? Quelle forme du verbe *rire* pourrait-on employer au même endroit ?
 
 #### Solution
-Le verbe « redoutait » est suivi de la **préposition « de »** : or, après une **préposition**, le verbe reste à l'**infinitif** (on *redoute de* faire quelque chose). « Parlé » est un participe passé, « parlait » un verbe conjugué à l'imparfait : aucun des deux ne peut suivre « de ».
+Le verbe « redoutait » est suivi de la **préposition « de »**. Dans la construction *redouter de faire quelque chose*, le second verbe est à l'**infinitif**. On peut dire « elle redoutait de rire trop fort », donc on écrit « parler ». « Parlé » est un participe passé et « parlait » un verbe conjugué à l'imparfait.
 
 **La graphie correcte est « parler ».**
 
 > [!PIEGE]
-> Ne pas se laisser guider par le sens (« elle redoutait de parler trop fort » pourrait suggérer un imparfait par contagion avec « redoutait ») : c'est la construction *verbe + préposition + infinitif* qui décide.
+> L'imparfait de « redoutait » peut faire hésiter. Même au présent, le second verbe reste à l'infinitif dans « elle redoute de parler trop fort ».
 
 ### Q6
 > [!INDICATION]
-> Encadrer la lacune par ses deux voisins : « cette … douce ». Que peut-on placer entre un déterminer féminin et un adjectif ? Puis trancher entre les trois homophones par le sens de la phrase.
+> Encadrer la lacune par ses deux voisins : « cette … douce ». Que peut-on placer entre un déterminant féminin et un adjectif ? Puis trancher entre les trois homophones par le sens de la phrase.
 
 #### Solution
 « Cette » (déterminant démonstratif féminin singulier) et « douce » (adjectif épithète) exigent un **nom féminin singulier** : le verbe « voit » est exclu d'emblée. Restent deux homophones nominaux : *voie* (chemin, itinéraire, au sens propre comme figuré) et *voix* (son produit en parlant ou en chantant). Le contexte — « cette … douce qui contrastait singulièrement avec nos grognements » — parle d'un **son** : le mot « grognements » est le contrepoint du mot cherché.
@@ -85,7 +87,7 @@ Le verbe « redoutait » est suivi de la **préposition « de »** : or, après 
 **La graphie correcte est « voix ».**
 
 > [!METHODE]
-> Homophones en *-oi* : *voix* (chanter à pleine voix), *voie* (sur la voie, la voie publique), *voient/voit* (verbe *voir*). Choisir le champ lexical du contexte : ici « douce » et « grognements » appartiennent au son.
+> Pour distinguer les homophones *voix* (chanter à pleine voix), *voie* (la voie publique) et *voit* (verbe *voir*), chercher un indice dans le reste de la phrase. Ici, « grognements » renvoie au domaine des sons.
 
 ### Q7
 > [!INDICATION]
@@ -97,31 +99,31 @@ L'adjectif qualifie **« rencontres », nom féminin pluriel** : il s'accorde en
 **La graphie correcte est « quotidiennes ».**
 
 > [!PIEGE]
-> La terminaison *-ent* n'apparaît que sur des **verbes** (elles mangent) ; un **adjectif** ou un **participe employé comme adjectif** prend *-es* au féminin pluriel. « Ils étaient quotidiennent » est impossible : il n'y a pas de verbe à conjuguer.
+> La marque verbale *-ent* de *mangent* dans « elles mangent » ne sert pas à mettre un adjectif au pluriel. On ajoute un *s* à *quotidienne* pour passer d'une rencontre quotidienne à des rencontres quotidiennes.
 
 ### Q8
 > [!INDICATION]
 > « De courte … » : l'adjectif « courte » est au féminin singulier. Que doit être le mot qui le suit ? Parmi les trois propositions, laquelle appartient à cette classe ?
 
 #### Solution
-Un adjectif épithète antéposé qualifie un **nom** : il faut « durée », et la locution « de courte durée » se retrouve telle quelle. « Duré » est un participe passé de *durer* et « durait » son imparfait : des formes **verbales**, incompatibles avec un adjectif.
+Dans « de courte durée », l'adjectif épithète « courte » qualifie le **nom féminin singulier** « durée ». Les deux autres propositions sont des formes **verbales** de *durer*. « Duré » est le participe passé et « durait » l'imparfait à la troisième personne du singulier.
 
 **La graphie correcte est « durée ».**
 
 > [!PIEGE]
-> *Durée* (nom, avec un e final) s'oppose à *duré* (participe) comme *vue* à *vu*, *tenue* à *tenu* : le e final marque ici le **nom dérivé du verbe**.
+> Comparer « la rencontre a peu duré » et « la rencontre a été de courte durée ». Le participe *duré* et le nom *durée* se prononcent de la même façon. Seul le nom prend ici un *e* final.
 
 ### Q9
 > [!INDICATION]
 > Identifier le sujet du verbe à écrire, puis le temps du récit : l'action est-elle un arrière-plan ou un événement accompli qui fait avancer l'histoire ?
 
 #### Solution
-Le sujet est « ils », **troisième personne du pluriel**. Le passage est un récit au passé, et l'action — parvenir à retrouver la trace de Marguerite — est un **événement accompli** qui fait progresser le récit après le refus de celle-ci (« elle refusa de se montrer. Ils … par retrouver sa trace ») : le **passé simple** convient, avec la terminaison **-irent** de la troisième personne du pluriel.
+Le sujet « ils » reprend « les membres de sa famille », à la **troisième personne du pluriel**. Le texte dit « Ils … par retrouver sa trace, mais elle refusa de se montrer. » Les proches de Marguerite retrouvent sa trace avant qu'elle refuse de se montrer. Cet **événement accompli** fait avancer le récit, comme le refus qui suit. Au **passé simple**, on ajoute **-irent** au radical *fin-* et on obtient « finirent ».
 
 **La graphie correcte est « finirent ».**
 
 > [!PIEGE]
-> « Finires » existe réellement, mais c'est la **deuxième personne du singulier** du passé simple (tu finires) : le sujet « ils » l'exclut. Attention aussi à « finir », infinitif impossible sans auxiliaire.
+> La forme « finires » n'existe pas. Au passé simple, on écrit « tu finis » et « ils finirent ». L'infinitif « finir » ne peut pas être le verbe conjugué de la proposition dont « ils » est le sujet.
 
 ### Q10
 > [!INDICATION]
@@ -137,22 +139,22 @@ Le sujet est « ils », **troisième personne du pluriel**. Le passage est un r�
 
 ## Rappels de cours
 
-- **Classe grammaticale d'abord.** Un déterminant (le, nos, des, cette, courte au féminin…) appelle un nom ou un adjectif ; un auxiliaire conjugué (est, fut) appelle un participe passé ; une préposition (de, à, pour…) appelle un infinitif. Dans la dictée aménagée, deux propositions sur trois changent de classe grammaticale : l'élimination est mécanique.
-- **Homophones.** *voix* (son) / *voie* (chemin) / *voit* (verbe *voir*) ; *durée* (nom) / *duré* (participe) ; *parler* (infinitif) / *parlé* (participe) / *parlait* (imparfait). On tranche par la classe grammaticale, puis par le sens.
-- **Accord du participe passé.** Avec *être* (et à la voix passive), le participe s'accorde avec le **sujet** en genre et en nombre (Q4 « ceux… atteints », Q10 « Penanster fut dépêché »).
-- **Passé simple et imparfait.** L'imparfait peint un arrière-plan, une habitude, une description (Q2 « répétait ») ; le passé simple relate les événements qui font avancer le récit (Q9 « finirent »). Personnes : -ait / -ais pour l'imparfait, -it / -is / -it et -irent pour le passé simple.
-- **Accord de l'adjectif épithète.** L'adjectif prend le genre et le nombre du nom qu'il qualifie (Q7 « rencontres quotidiennes ») ; la terminaison *-ent* reste l'apanage des verbes conjugués.
-- **Doubles consonnes.** Elles se vérifient par les familles de mots : *occupation* → *préoccupation* (double c) ; *syllabe* (double l, du latin *syllaba*).
+- **Classe grammaticale d'abord.** Les déterminants *nos* et *cette* introduisent des groupes nominaux. Dans *de courte durée*, *courte* est un adjectif. Le mot *de* peut aussi introduire un infinitif, comme dans *redouter de parler*. Quand plusieurs propositions ont la même classe, il faut encore vérifier l'accord, le sens ou l'orthographe du mot.
+- **Homophones.** *voix* (son) / *voie* (chemin) / *voit* (verbe *voir*), *durée* (nom) / *duré* (participe), *parler* (infinitif) / *parlé* (participe). On tranche par la classe grammaticale, puis par le sens.
+- **Accord du participe passé.** Dans « ceux qui sont atteints » (Q4) et « Penanster fut dépêché » (Q10), le participe employé avec *être* s'accorde en genre et en nombre avec le **sujet**.
+- **Passé simple et imparfait.** L'imparfait peint un arrière-plan, une habitude, une description (Q2 « répétait ») ; le passé simple relate les événements qui font avancer le récit (Q9 « finirent »). À l'imparfait, on écrit *je répétais*, *tu répétais*, *il répétait*. Au passé simple, on écrit *je finis*, *tu finis*, *il finit*, *nous finîmes*, *vous finîtes*, *ils finirent*.
+- **Accord de l'adjectif épithète.** L'adjectif prend le genre et le nombre du nom qu'il qualifie (Q7 « rencontres quotidiennes »).
+- **Doubles consonnes.** Des mots de la même famille peuvent aider à retenir l'orthographe, comme *occupation* et *préoccupation* (double *c*) ou *syllabe* et *syllabique* (*y* et double *l*).
 
 ## Bilan
 
 **Méthode à retenir** — la dictée aménagée se traite comme une série de mini-questions de grammaire, dans cet ordre :
 
-1. identifier la **classe grammaticale** attendue (déterminant → nom/adjectif ; préposition → infinitif ; auxiliaire → participe) ;
+1. identifier la **classe grammaticale** attendue en examinant la construction de la phrase ;
 2. repérer la **chaîne d'accord** : sujet du verbe, nom porteur de l'adjectif, accord du participe avec *être* ;
 3. trancher les **homophones** restants par le sens, en s'appuyant sur les mots voisins (« douce », « grognements » → *voix*) ;
-4. vérifier les **doubles consonnes** par la famille de mots.
+4. s'aider des mots de la même famille pour vérifier les **doubles consonnes**.
 
 **Réponses** : 1. préoccupations · 2. répétait · 3. syllabes · 4. atteints · 5. parler · 6. voix · 7. quotidiennes · 8. durée · 9. finirent · 10. dépêché.
 
-**Sujets voisins** : toutes les dictées aménagées du DNB jouent sur le même stock de difficultés — homophones verbaux (parler/parlé/parlait, voie/voix/voit), accords de participe avec *être*, passé simple contre imparfait, adjectifs en *-ennes*. Réviser ces quatre points couvre l'essentiel des dix points de l'épreuve.
+**Pour d'autres dictées**, s'entraîner à distinguer les homophones, à accorder les adjectifs et les participes passés et à choisir entre imparfait et passé simple.

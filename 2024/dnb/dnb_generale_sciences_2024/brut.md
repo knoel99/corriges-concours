@@ -4,13 +4,13 @@
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de sciences du diplôme national du brevet, série générale, session 2024 (sujet 24GENSCMEAG1, durée 1 h, 50 points, calculatrice autorisée, dictionnaire interdit ; annexes 1 et 2 de technologie à rendre avec la copie). Le candidat traite les deux disciplines sur la même copie : **physique-chimie** (30 min conseillées, 25 points), mise dans le contexte des Jeux Olympiques de Paris 2024 — équilibre de l'eau de la piscine olympique (pH, indicateur coloré, équation chimique, tests caractéristiques) puis plongeon à 10 m (énergies, lecture graphique) — et **technologie** (30 min conseillées, 25 points), consacrée à la surveillance des forêts contre les incendies depuis une vigie (analyse fonctionnelle, nature d'un mouvement, autonomie d'une batterie, codage binaire d'un pixel, programmation du cycle de prises de vue).
+Épreuve de sciences du diplôme national du brevet, série générale, session 2024 (sujet 24GENSCMEAG1, durée 1 h, 50 points, calculatrice avec mode examen actif ou sans mémoire autorisée, dictionnaire interdit ; annexes 1 et 2 de technologie à rendre avec la copie). Le candidat traite les deux disciplines sur la même copie : **physique-chimie** (30 min conseillées, 25 points), mise dans le contexte des Jeux Olympiques de Paris 2024 — équilibre de l'eau de la piscine olympique (pH, indicateur coloré, équation chimique, tests caractéristiques) puis plongeon à 10 m (énergies, lecture graphique) — et **technologie** (30 min conseillées, 25 points), consacrée à la surveillance des forêts contre les incendies depuis une vigie (analyse fonctionnelle, nature d'un mouvement, autonomie d'une batterie, codage binaire d'un pixel, programmation du cycle de prises de vue).
 
 Dix questions au total, courtes et largement indépendantes, qui mobilisent des connaissances et capacités du cycle 4 : acide/base et pH, formule chimique, atome/molécule/ion, tests d'identification d'espèces, énergie cinétique et énergie de position, conversion m/s ↔ km/h, lecture graphique, analyse fonctionnelle, mouvement de rotation, relation $Q = I \times t$, écriture binaire et algorithmique. Aucune question n'est infaisable ; aucune n'exige de calcul long.
-
-**Limite de la source** : le sujet a été fourni en texte, sans les figures. Les deux graphiques du plongeon, le document 1 (schéma de la vigie et de son système), la formule du document 3, les images A et B du document 4 et le programme à compléter de l'annexe réponse 2 ne sont pas lisibles dans la source : pour ces questions, la méthode est donnée et la réponse déductible est indiquée, avec la limite signalée (détail dans la revue).
 
 ## Physique-chimie — Piscine olympique et plongeon
 
@@ -48,7 +48,7 @@ $$\boxed{\text{Propositions correctes : P1 et P3}}$$
 
 ### Q5a
 #### Solution
-L'énergie cinétique vaut $E_c = \frac{1}{2} m v^2$. Au départ du plongeon, le plongeur est immobile : son énergie cinétique est nulle. Au cours de la chute, sa vitesse augmente sans cesse, donc son énergie cinétique aussi. **L'énergie cinétique du plongeur augmente au cours du temps, depuis zéro au départ jusqu'à sa valeur maximale au moment du contact avec l'eau**, et elle augmente d'autant plus vite que la vitesse grandit (la courbe $E_c(t)$ s'accentue).
+Sur le premier graphique, l'énergie cinétique **diminue d'abord** d'environ 280 J à environ 140 J entre le départ et $t \approx 0{,}2$ s. Elle **augmente ensuite** de plus en plus vite jusqu'à l'impact, où elle atteint environ 6 900 J.
 
 ### Q5b
 #### Solution
@@ -56,70 +56,64 @@ En tombant, le plongeur descend : son altitude par rapport à l'eau diminue. La 
 
 ### Q5c
 #### Solution
-La durée du plongeon se lit sur les graphiques : c'est l'abscisse de l'instant où la vitesse et l'énergie cinétique cessent d'augmenter, c'est-à-dire le moment du contact avec l'eau. La lecture graphique donne $t_i \approx 1{,}4$ s (valeur cohérente avec une chute de 10 m sans vitesse initiale, contrôle d'ordre de grandeur) :
+Le plongeon commence à $t = 0$ s. Sur les deux graphiques, la verticale en pointillés marquée « impact » coupe l'axe du temps une petite graduation après 1,6 s. Chaque petite graduation vaut $0{,}1/5 = 0{,}02$ s.
 
-$$t = \sqrt{\dfrac{2h}{g}} = \sqrt{\dfrac{2 \times 10}{9{,}81}} \approx 1{,}4\ \text{s}$$
-
-$$\boxed{t_i \approx 1{,}4\ \text{s}}$$
-
-(valeur de lecture graphique, les courbes n'étant pas lisibles dans la source texte.)
+$$\boxed{t_i \approx 1{,}62\ \text{s}}$$
 
 ### Q5d
 #### Solution
-On lit sur le graphique $v(t)$ la vitesse au moment de l'impact, à l'instant $t = t_i$. La lecture graphique donne $v_i \approx 14$ m/s, valeur cohérente avec une chute libre de 10 m :
+Sur le second graphique, le point marqué « impact » à $t_i \approx 1{,}62$ s a pour ordonnée $v_i \approx 14\ \text{m/s}$. Pour convertir cette vitesse en km/h, on multiplie sa valeur par 3,6.
 
-$$v = \sqrt{2\,g\,h} = \sqrt{2 \times 9{,}81 \times 10} \approx 14\ \text{m/s}$$
+$$\begin{aligned}
+14\ \text{m/s} &= (14 \times 3{,}6)\ \text{km/h} \\
+              &= 50{,}4\ \text{km/h}
+\end{aligned}$$
 
-Conversion en km/h (1 m/s = 3,6 km/h) :
-
-$$v_i \approx 14 \times 3{,}6 \approx 50\ \text{km/h}$$
-
-Comparaison à la norme : $50\ \text{km/h} < 80\ \text{km/h}$.
-
-$$\boxed{v_i \approx 50\ \text{km/h} < 80\ \text{km/h} : \text{la norme de sécurité est respectée}}$$
+La vitesse à l'impact est inférieure à la limite de 80 km/h. **La norme de sécurité est respectée.**
 
 ## Technologie — Surveillance des départs de feu depuis une vigie
 
 ### Q1
 #### Solution
-**Besoin** : le système automatisé répond au besoin de **surveiller la forêt depuis la vigie afin de détecter et de localiser des départs de feu à distance** (vue dégagée à 360°, détection à plus de 20 km), sans présence humaine permanente.
+La vigie doit **permettre aux pompiers de surveiller la forêt pour détecter et localiser les départs de feu à distance**. Ils disposent d'une vue dégagée à 360° et peuvent repérer des départs de feu à plus de 20 km.
 
-**Associations fonctions techniques ↔ solutions techniques** (six réponses attendues, d'après le document 1 et la liste des solutions de l'annexe réponse 1) :
+D'après le document 1 et l'annexe réponse 1, les six cases vides se remplissent de gauche à droite avec **7, 3, 6, 2, 5, 4**.
 
-| Fonction technique | Solution technique |
-|---|---|
-| Surveiller la forêt / détecter un départ de feu (zone couverte par l'appareil 1) | 2 — appareil photo 1 |
-| Surveiller la forêt / détecter un départ de feu (seconde zone) | 5 — appareil photo 2 |
-| Se protéger des intempéries (vent, pluie) | 1 — volets pliants |
-| Protéger le système de la chaleur / maintenir une température convenable | 6 — ventilation |
-| Se protéger du froid | 3 — isolation laine de bois |
-| Alimenter le système en énergie | 4 — panneau photovoltaïque et batterie |
+- **E1** — La structure métallique en acier (**7**) surélève le bâtiment et lui permet de résister aux vents.
+- **E2** — Les volets pliants (**1**, déjà inscrit) protègent des intrusions.
+- **E3** — L'isolation en laine de bois (**3**) et la ventilation (**6**) protègent les pompiers de la surchauffe.
+- **E4** — Les appareils photo 1 et 2 (**2** et **5**) assurent ensemble la surveillance automatique à 360°.
+- **E5** — Le panneau photovoltaïque et la batterie (**4**) assurent l'autonomie énergétique.
 
-La solution 7 (structure métallique acier) relève de la construction de la vigie et ne répond pas à une fonction technique du système de surveillance : c'est l'intrus probable. Les libellés exacts des fonctions techniques figurent sur le document 1, non lisible dans la source texte ; les associations ci-dessus suivent les solutions listées par l'annexe.
+L'exigence E6 limite la hauteur du bâtiment à 4,50 m. Aucune case n'est à remplir pour cette exigence.
 
 ### Q2
 #### Solution
-**Nature du mouvement** : l'appareil photo 1 ne se déplace pas d'un point à un autre, il tourne autour d'un axe vertical passant par son support, par pas de 10° entre deux prises de vue, jusqu'à 180°. Son mouvement est un **mouvement de rotation**.
+**Nature du mouvement** : l'appareil photo 1 tourne autour d'un axe vertical passant par son support, par pas de 10° entre deux prises de vue, jusqu'à 180°. Son mouvement est un **mouvement de rotation**.
 
-**Temps écoulé entre deux prises de vue à la position 6 (60°)** : le document 2 précise qu'il s'écoule deux secondes entre deux prises de vue consécutives, et cela à chaque étape du cycle, de la prise de vue 1 à la prise de vue 18. Le temps écoulé entre les prises de vue 5 (50°) et 6 (60°) vaut donc :
+**Temps écoulé entre deux prises de vue à la position 6 (60°)** — Sur le graphique du document 2, l'appareil prend une photo à 60° à $t_1 = 12$ s au premier cycle et à $t_2 = 60$ s au deuxième cycle. On lit ces deux instants sur les portions montantes de la courbe, car l'appareil ne prend pas de photo pendant le retour.
 
-$$\boxed{\Delta t = 2\ \text{s}}$$
+$$\Delta t = t_2 - t_1$$
+
+$$\Delta t = (60 - 12)\ \text{s}$$
+
+$$\boxed{\Delta t = 48\ \text{s}}$$
+
+Les 2 s indiquées dans le texte séparent deux prises de vue à des positions successives du même cycle.
 
 ### Q3
 #### Solution
-Le système en fonctionnement normal consomme, d'après le document 3 : deux appareils photo à 0,7 A chacun et deux moteurs à 0,5 A chacun (un moteur par appareil photo, d'après le schéma du document 1). L'intensité totale vaut :
+D'après le document 3, chaque appareil photo consomme 0,7 A et chaque moteur 0,5 A. Le système compte deux appareils et deux moteurs. On additionne les quatre intensités.
 
 $$I = 2 \times 0{,}7 + 2 \times 0{,}5$$
 
 $$I = 2{,}4\ \text{A}$$
 
-L'exigence est une autonomie de 12 heures sans apport solaire, soit $t = 12$ h $= 43\,200$ s. Avec la formule du document 3, $Q = I \times t$ :
+Le document 3 donne $Q = I \times t$ avec $t$ en heures et $Q$ en ampères-heures. Pour assurer 12 h d'autonomie sans apport solaire, on calcule la capacité minimale.
 
-$$Q = 2{,}4 \times 43\,200$$
+$$Q = (2{,}4 \times 12)\ \text{Ah}$$
 
-$$\boxed{Q = 103\,680\ \text{C} \approx 1{,}0 \times 10^{5}\ \text{C}}$$
-
-soit, exprimée en ampères-heure, $Q = 2{,}4 \times 12 = 28{,}8$ Ah. (La formule $Q = I \times t$ et le nombre de moteurs se lisent sur les documents 3 et 1, images non lisibles dans la source texte.)
+$$\boxed{Q = 28{,}8\ \text{Ah}}$$
 
 ### Q4
 #### Solution
@@ -129,43 +123,30 @@ $$d_1 = 128 + 64 + 4 + 2$$
 
 $$\boxed{d_1 = 198}$$
 
-**Pixel P, cycle 2** : son écriture binaire se lit sur l'image B du document 4 (prise de vue 1 du cycle 2), qui n'est pas lisible dans la source texte. La conversion se fait avec les mêmes poids :
+**Pixel P, cycle 2** — Sur le tracé du cycle 2 dans le document 4, on lit de $b_8$ à $b_1$ les niveaux **0 1 1 0 1 1 1 0**. Les bits à 1 ont pour poids 64, 32, 8, 4 et 2.
 
-$$d_2 = 128\,b_8 + 64\,b_7 + 32\,b_6 + 16\,b_5 + 8\,b_4 + 4\,b_3 + 2\,b_2 + b_1$$
+$$d_2 = 64 + 32 + 8 + 4 + 2$$
 
-**Alerte** : d'après le document 4, une anomalie est détectée si la valeur décimale d'un pixel varie de plus de 50 entre deux prises de vue consécutives de la même zone. On compare donc $d_2$ à $d_1 = 198$ :
+$$\boxed{d_2 = 110}$$
 
-- si $|d_2 - 198| > 50$ : une anomalie est détectée et une **alerte est donnée** (oui), transmise au centre de supervision ;
-- si $|d_2 - 198| \leq 50$ : aucune alerte (non).
+Le tableau du document 5 confirme les deux correspondances, **11000110 → 198** et **01101110 → 110**.
 
-Le calcul certain est la valeur du cycle 1 (198) et la règle de décision ; la conclusion oui/non dépend des bits du pixel P lus sur l'image B, absent de la source texte (limite signalée en revue).
+**Alerte — Oui.** La valeur du pixel P diminue de $198 - 110 = 88$. Cet écart dépasse le seuil de 50 fixé par le document 4. Le système transmet donc une **alerte au centre de supervision**.
 
 ### Q5
 #### Solution
-Le programme à compléter traduit le cycle de mouvement décrit par le document 2 : cinq éléments sont attendus, d'après ce cycle :
+Dans l'annexe réponse 2, on code l'absence d'anomalie par 0 et la détection d'une anomalie par 1. Les cinq cases à remplir de haut en bas sont **0, 0, 180, 10, 1**.
 
-1. placer l'appareil photo 1 dans son **état initial**, à l'angle **0°** ;
-2. **répéter 18 fois** les actions d'un pas (18 prises de vue par cycle) ;
-3. **pivoter de 10°** avant chaque prise de vue ;
-4. **attendre 2 secondes** entre deux prises de vue consécutives ;
-5. après la prise de vue 18 (180° parcourus), **retourner à l'état initial** et démarrer un nouveau cycle.
+1. Mettre « angle app. photo » à **0**.
+2. Mettre « détection anomalie » à **0**.
+3. Répéter jusqu'à ce que « angle app. photo » soit égal à **180**.
+4. Ajouter **10** à « angle app. photo » avant chaque prise de vue.
+5. Si « détection anomalie » vaut **1**, transmettre l'alerte au centre de supervision.
 
-Traduction en pseudocode :
-
-```text
-angle ← 0°                     # élément 1 : état initial, angle 0°
-répéter 18 fois                # élément 2 : 18 prises de vue par cycle
-    pivoter de 10°             # élément 3 : pas de 10°
-    prendre une prise de vue
-    attendre 2 secondes        # élément 4 : délai entre deux prises
-fin répéter
-retourner à l'état initial     # élément 5 : nouveau cycle
-```
-
-(Le support exact du programme et la nature des cinq cases à compléter figurent sur l'annexe réponse 2, image non lisible dans la source texte ; les valeurs 0°, 18, 10° et 2 s sont celles du document 2.)
+La première photo est prise à 10° et la dix-huitième à 180°. La boucle « Répéter indéfiniment » ramène ensuite l'angle à 0° pour le cycle suivant.
 
 ## Bilan
 
-- **Physique-chimie** : pH inférieur à 7 → irritations et équipements fragilisés ; indicateur coloré rouge (zone 8,4–14) → eau **basique** ; atomes C, H et O dans le rouge de phénol ; molécule $H_2$, atome $Fe$, ion $H^+$ ; tests caractéristiques des produits ($Fe^{2+}$ : précipité vert ; $H_2$ : détonation) → **P1 et P3** ; au plongeon, $E_c$ croît de 0 à sa valeur maximale, l'énergie de position se convertit en énergie cinétique, $t_i \approx 1{,}4$ s et $v_i \approx 14$ m/s $\approx 50$ km/h $< 80$ km/h : **norme respectée**.
-- **Technologie** : besoin = détecter les départs de feu à distance ; associations fonctions/solutions (appareils photo 1 et 2, volets, ventilation, isolation, panneau photovoltaïque et batterie) ; mouvement de **rotation**, 2 s entre deux prises de vue ; capacité $Q = I \times t = 2{,}4 \times 43\,200 \approx 1{,}0 \times 10^{5}$ C (28,8 Ah) ; binaire 1 1 0 0 0 1 1 0 → 198, alerte si la valeur décimale varie de plus de 50 ; programme : 0°, répéter 18 fois, pivoter de 10°, attendre 2 s, retour à l'état initial.
-- **Limites** : lectures graphiques du plongeon ($t_i$, $v_i$) déduites de la physique de la chute et cohérentes avec l'allure attendue des courbes ; documents images non lus (schéma de la vigie, formule $Q = I \times t$, images A et B, programme) → méthodes et valeurs déductibles données, limites détaillées dans la revue.
+- **Physique-chimie** : pH inférieur à 7 → irritations et équipements fragilisés ; indicateur coloré rouge (zone 8,4–14) → eau **basique** ; atomes C, H et O dans le rouge de phénol ; molécule $H_2$, atome $Fe$, ion $H^+$ ; tests caractéristiques des produits ($Fe^{2+}$ : précipité vert ; $H_2$ : détonation) → **P1 et P3**.
+- **Plongeon** — L'énergie cinétique diminue jusqu'à 0,2 s environ, puis augmente jusqu'à l'impact. Durant la descente, l'énergie de position se convertit en énergie cinétique. À $t_i \approx 1{,}62$ s, la vitesse d'environ 14 m/s (50,4 km/h) **respecte la norme**.
+- **Technologie** — Pour surveiller la forêt et localiser les départs de feu, les six cases de l'annexe 1 reçoivent **7, 3, 6, 2, 5, 4**. L'appareil effectue une **rotation** et photographie la même zone toutes les **48 s**. La batterie doit fournir au moins **28,8 Ah**. Le pixel passe de 198 à 110, soit un écart de 88 qui déclenche l'alerte. Les cinq cases du programme reçoivent **0, 0, 180, 10, 1**.

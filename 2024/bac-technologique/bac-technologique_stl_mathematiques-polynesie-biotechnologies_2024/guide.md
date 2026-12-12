@@ -1,12 +1,14 @@
-# Bac technologique STL — Mathématiques — Polynésie Biotechnologies 2024 · Corrigé guidé
+# Bac technologique STL — Biochimie, Biologie et Biotechnologies — Polynésie 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de spécialité du baccalauréat technologique STL, option **Biochimie, Biologie et Biotechnologies** (BBB), session 2024, Polynésie (3 h, calculatrice avec mode examen autorisée). Le fil conducteur est **l'arsenic**, toxique pour l'homme et polluant des eaux, et l'apport des biotechnologies pour en évaluer la contamination : dosage urinaire, étude de la toxicité, puis construction d'une bactérie biocapteur.
+Épreuve de spécialité **Biochimie, Biologie et Biotechnologies** (BBB) du baccalauréat technologique STL, session 2024, Polynésie (3 h, calculatrice avec mode examen autorisée). Le fil conducteur est **l'arsenic**, toxique pour l'homme et polluant des eaux, et l'apport des biotechnologies pour en évaluer la contamination : dosage urinaire, étude de la toxicité, puis construction d'une bactérie biocapteur.
 
 **Découpage et notions mobilisées** — dix-neuf questions en deux parties :
 
@@ -16,13 +18,13 @@
   3. *Bilan* (Q18) : logigramme de la démarche.
 - **Partie II — Question de synthèse (Q19, 30 min indicatives)** : intérêt de l'autorisation préalable à l'usage d'un OGM, appuyé sur les faits scientifiques environnementaux du document 9.
 
-**Difficulté et gestion du temps** : l'épreuve est **longue et diversifiée** ; les questions de calcul sont peu nombreuses mais faciles à sécuriser (Q1–Q3, Q13), les questions d'interprétation (Q4, Q7–Q10, Q15–Q17) demandent de **comparer des données avec leurs incertitudes** et de **conclure explicitement**. Les questions de biologie moléculaire (Q11–Q15) s'enchaînent : une erreur d'orientation des amorces se répercute peu, mais une lecture fausse de la carte (Q13) contamine Q14–Q15. **Questions abordables à ne pas manquer** : Q1–Q4 (calculs guidés par la droite), Q7–Q8 (lecture de tableaux), Q12 (rôle de l'ampicilline), Q13 (simple soustraction de positions), Q16–Q17 (lecture de courbes et seuil). La synthèse (Q19) se rédige en dernier, en réutilisant les faits du document 9 cités avec leur source.
+**Difficulté et gestion du temps** : l'épreuve est **longue et diversifiée** ; les questions de calcul sont peu nombreuses mais faciles à sécuriser (Q1–Q3, Q13), les questions d'interprétation (Q4, Q7–Q10, Q15–Q17) demandent de **comparer les données en tenant compte de la précision indiquée** et de **conclure explicitement**. Les questions de biologie moléculaire (Q11–Q15) s'enchaînent : une erreur d'orientation des amorces se répercute peu, mais une lecture fausse de la carte (Q13) contamine Q14–Q15. **Questions abordables à ne pas manquer** : Q1–Q4 (calculs guidés par la droite), Q7–Q8 (lecture de tableaux), Q12 (rôle de l'ampicilline), Q13 (simple soustraction de positions), Q16–Q17 (lecture de courbes et seuil). La synthèse (Q19) se rédige en dernier, en réutilisant les faits du document 9 cités avec leur source.
 
-**Méthode de travail conseillée** : chercher seul chaque question, lire une indication en cas de blocage, réessayer, puis seulement consulter la solution. Les valeurs lues sur les documents 7 et 8 sont des lectures graphiques, à donner à l'unité près.
+**Méthode de travail conseillée** : chercher seul chaque question, lire une indication en cas de blocage, réessayer, puis seulement consulter la solution. Les valeurs lues sur les documents 7 et 8 sont des estimations dont la précision dépend des graduations.
 
 ## Partie I — Questionnement scientifique et technologique
 
-Cette partie enchaîne trois échelles : la molécule et l'individu (dosage, métabolisme, immunité), puis la bactérie et l'ADN (PCR, clonage, biocapteur). **Rappel de cours** : une droite d'étalonnage relie une grandeur mesurée (absorbance) à une concentration ; une dilution au 1/n multiplie la concentration lue par n. Une réaction d'oxydoréduction met en jeu un transfert d'électrons entre un réducteur (qui s'oxyde) et un oxydant (qui se réduit). La réponse immunitaire adaptative repose sur les LT4, dont l'interleukine 2 active les LT8 (médiation cellulaire) et les LB (médiation humorale). La PCR amplifie une région d'ADN encadrée par deux amorces de sens opposés. Un plasmide recombinant s'obtient par insertion d'un fragment dans un vecteur, puis transformation et sélection.
+Cette partie enchaîne trois échelles : la molécule et l'individu (dosage, métabolisme, immunité), puis la bactérie et l'ADN (PCR, clonage, biocapteur). **Rappel de cours** : une droite d'étalonnage relie une grandeur mesurée (absorbance) à une concentration ; une dilution au $1/n$ divise la concentration par $n$. Pour retrouver la concentration initiale, on multiplie la concentration mesurée par $n$. Une réaction d'oxydoréduction met en jeu un transfert d'électrons entre un réducteur (qui s'oxyde) et un oxydant (qui se réduit). La réponse immunitaire adaptative repose sur les LT4, dont l'interleukine 2 active les LT8 (médiation cellulaire) et les LB (médiation humorale). La PCR amplifie une région d'ADN encadrée par deux amorces de sens opposés. Le plasmide recombinant contient le fragment inséré dans le vecteur. La sélection des bactéries transformées ne suffit pas à confirmer la présence de cet insert.
 
 ### 1. Intoxication par l'arsenic
 
@@ -43,17 +45,17 @@ La droite d'étalonnage est $y = 11{,}795x + 0{,}2522$, avec $y$ = absorbance à
 
 $$x = \frac{A - 0{,}2522}{11{,}795}$$
 
-$$x = \frac{0{,}898 - 0{,}2522}{11{,}795} = \frac{0{,}6458}{11{,}795}$$
+$$x = \frac{0{,}898 - 0{,}2522}{11{,}795}$$
 
 $$\boxed{\rho(\text{créatinine};\text{urine diluée}) \approx 0{,}0548\ \text{g}\cdot\text{L}^{-1}}$$
 
-Vérification sur le premier prélèvement : $A = 0{,}660$ donne $x \approx 0{,}0346$ g·L⁻¹, soit $0{,}0346 \times 20 = 0{,}691$ g·L⁻¹, en accord avec les $0{,}690$ g·L⁻¹ du tableau. La démarche est donc validée.
+Pour le premier prélèvement, $A = 0{,}660$ donne $x \approx 0{,}034574$. En multipliant la valeur non arrondie par 20, on obtient environ $0{,}691$ g·L⁻¹, proche des $0{,}690$ g·L⁻¹ du tableau.
 
 > [!METHODE]
-> Une courbe d'étalonnage s'utilise toujours dans les deux sens : concentration → absorbance pour vérifier, absorbance → concentration pour doser. Écrire l'équation avant de remplacer évite les erreurs de signe.
+> La droite d'étalonnage du document 1 s'utilise dans les deux sens : concentration → absorbance pour vérifier, absorbance → concentration pour doser. Écrire l'équation avant de remplacer évite les erreurs de signe.
 
 > [!PIEGE]
-> Ne pas confondre l'absorbance (sans unité) et la concentration (g·L⁻¹) : la droite donne $y$ en fonction de $x$, pas l'inverse. Un oubli du terme constant $0{,}2522$ fausse le résultat d'environ 10 %.
+> Ne pas confondre l'absorbance (sans unité) et la concentration (g·L⁻¹) : la droite donne $y$ en fonction de $x$, pas l'inverse. Un oubli du terme constant $0{,}2522$ conduit pour le second prélèvement à $0{,}0761$ g·L⁻¹, soit une surestimation d'environ $39\,\%$.
 
 ### Q2
 > [!INDICATION]
@@ -61,13 +63,13 @@ Vérification sur le premier prélèvement : $A = 0{,}660$ donne $x \approx 0{,}
 
 #### Solution
 
-La dilution au 1/20ᵉ signifie qu'un volume d'urine a été complété vingt fois : la concentration de l'urine non diluée est **vingt fois** celle de l'urine diluée.
+Lors d'une dilution au 1/20ᵉ, le volume final est vingt fois celui de la prise d'essai. La concentration de l'urine non diluée est donc **vingt fois** celle de l'urine diluée.
 
-$$\rho(\text{créatinine};\text{urine}) = 20 \times 0{,}0548$$
+$$\rho(\text{créatinine};\text{urine}) = 20 \times \frac{0{,}898-0{,}2522}{11{,}795}\ \text{g}\cdot\text{L}^{-1}$$
 
 $$\boxed{\rho(\text{créatinine};\text{urine}) \approx 1{,}10\ \text{g}\cdot\text{L}^{-1}}$$
 
-Le résultat est donné avec trois chiffres significatifs ($1{,}10$), conformément à la consigne.
+Le résultat est donné avec trois chiffres significatifs ($1{,}10$), conformément à la consigne. La mention « créatine » dans la notation de la Q2 désigne ici la créatinine dosée dans le document 1.
 
 > [!PIEGE]
 > Diviser au lieu de multiplier est l'erreur classique : une urine **diluée** est **moins** concentrée que l'urine d'origine, donc il faut multiplier par le facteur de dilution pour revenir à l'urine non diluée.
@@ -80,19 +82,23 @@ Le résultat est donné avec trois chiffres significatifs ($1{,}10$), conformém
 > Le taux est un rapport de deux concentrations. Écrire d'abord le rapport avec les unités, simplifier les unités, puis seulement remplacer par les valeurs.
 
 > [!INDICATION]
-> Les deux concentrations sont exprimées avec le même volume de référence (le litre) : les litres se simplifient et il reste des microgrammes par gramme.
+> Les deux concentrations sont exprimées par litre. Quelle unité commune se simplifie dans le rapport ?
 
 #### Solution
 
-**Équation aux unités** :
+**Équation aux grandeurs**
 
 $$T(\text{arsenic};\text{urine}) = \frac{\rho(\text{arsenic};\text{urine})}{\rho(\text{créatinine};\text{urine})}$$
 
-soit $\dfrac{\mu\text{g}\cdot\text{L}^{-1}}{\text{g}\cdot\text{L}^{-1}} = \mu\text{g}\cdot\text{g}^{-1}$ : le taux s'exprime en microgrammes d'arsenic par gramme de créatinine.
+**Équation aux unités**
 
-**Équation aux valeurs numériques** pour le second prélèvement, avec $\rho(\text{arsenic};\text{urine}) = 21{,}0$ µg·L⁻¹ et $\rho(\text{créatinine};\text{urine}) = 1{,}095$ g·L⁻¹ :
+$$\frac{\mu\text{g}\cdot\text{L}^{-1}}{\text{g}\cdot\text{L}^{-1}} = \mu\text{g}\cdot\text{g}^{-1}$$
 
-$$T(\text{arsenic};\text{urine}) = \frac{21{,}0}{1{,}095}$$
+Les litres se simplifient et le taux s'exprime en microgrammes d'arsenic par gramme de créatinine.
+
+Pour l'**équation aux valeurs numériques** du second prélèvement, on conserve la concentration en créatinine de la Q2 avant arrondi, soit $1{,}095040\ldots$ g·L⁻¹. La concentration en arsenic vaut $21{,}0$ µg·L⁻¹.
+
+$$\frac{T(\text{arsenic};\text{urine})}{\mu\text{g}\cdot\text{g}^{-1}} = \frac{21{,}0}{1{,}095040\ldots}$$
 
 $$\boxed{T(\text{arsenic};\text{urine}) \approx 19{,}2\ \mu\text{g}\cdot\text{g}^{-1}}$$
 
@@ -110,7 +116,7 @@ $$\boxed{T(\text{arsenic};\text{urine}) \approx 19{,}2\ \mu\text{g}\cdot\text{g}
 
 Premier prélèvement : $T = 25{,}5$ µg·g⁻¹. Second prélèvement (deux mois plus tard) : $T \approx 19{,}2$ µg·g⁻¹. Seuil physiologique : $10$ µg·g⁻¹.
 
-**Au bout de deux mois**, le taux reste très supérieur au seuil ($19{,}2 > 10$) : l'individu est **toujours intoxiqué**. Entre les deux prélèvements, le taux a diminué de $25{,}5 - 19{,}2 = 6{,}3$ µg·g⁻¹, soit environ $-25\,\%$ : l'exposition a cessé ou diminué et l'arsenic est progressivement éliminé par voie urinaire, mais l'élimination est incomplète et le taux reste près du double du seuil. L'intoxication **régresse sans être résorbée** ; la surveillance doit être poursuivie.
+**Au bout de deux mois**, le taux reste près du double du seuil ($19{,}2 > 10$). Selon le critère du document 1, l'individu est **toujours intoxiqué**. Entre les deux prélèvements, le taux a diminué de $25{,}5 - 19{,}2 = 6{,}3$ µg·g⁻¹, soit environ $25\,\%$. L'intoxication **régresse sans être résorbée**. Ces deux mesures ne permettent pas de déterminer si l'exposition a cessé ou diminué.
 
 > [!METHODE]
 > Une conclusion d'interprétation comporte deux temps : le **constat** (comparaison chiffrée au seuil) et l'**interprétation** (ce que cela signifie pour l'individu). Les deux sont attendus.
@@ -124,10 +130,10 @@ Premier prélèvement : $T = 25{,}5$ µg·g⁻¹. Second prélèvement (deux moi
 
 ### Q5
 > [!INDICATION]
-> Repérer, dans la réaction 1, quelle espèce est oxydée et quelle espèce est réduite : le glutathion passe de la forme réduite GSH à la forme oxydée GSSG.
+> Repérer dans le document 2 la forme oxydée et la forme réduite de chaque couple. Dans quel sens évolue chaque couple lors de la réaction 1 ?
 
 > [!INDICATION]
-> Écrire la demi-équation de l'oxydation du glutathion, en équilibrant les atomes puis les charges avec des électrons. La comparer à la demi-équation de réduction de l'arsenic pour montrer le transfert d'électrons.
+> Équilibrer les atomes puis les charges dans la demi-équation d'oxydation. De quel côté les électrons doivent-ils apparaître ?
 
 #### Solution
 
@@ -149,11 +155,11 @@ Leur somme redonne la réaction 1 : il y a **transfert de deux électrons** du g
 > Pour montrer qu'une réaction est une oxydoréduction, il suffit d'identifier une espèce qui s'oxyde et une qui se réduit, puis d'écrire au moins une demi-équation avec des électrons. La présence d'électrons dans la demi-équation est la signature du transfert.
 
 > [!PIEGE]
-> « Montrer que » ne signifie pas seulement « écrire l'équation » : il faut **expliciter** qui cède et qui capte les électrons, et conclure par les mots « oxydoréduction ». Une demi-équation mal équilibrée en charges ($2\,\text{H}^+$ oubliés) est sanctionnée.
+> Pour justifier le transfert, préciser qui cède les électrons et qui les capte. Vérifier la conservation de la charge dans chaque demi-équation, en tenant compte des ions $\text{H}^+$.
 
 ### Q6
 > [!INDICATION]
-> Additionner les trois réactions du document 2 en laissant de côté les intermédiaires qui apparaissent puis disparaissent (AsH₂ et AsCH₃).
+> Additionner les trois réactions du document 2. Quelles espèces sont produites à une étape puis entièrement consommées à la suivante ?
 
 > [!INDICATION]
 > Pour le tableau, compter chaque espèce avec un signe : négatif si elle est consommée, positif si elle est produite. Vérifier que la colonne « Bilan » redonne l'équation bilan.
@@ -183,7 +189,7 @@ $$\boxed{\text{As} + 4\ \text{GSH} + \text{X-CH}_3 \longrightarrow \text{AsH}_2\
 | XH₂ | 0 | +1 | 0 | +1 |
 | AsH₂-CH₃ | 0 | 0 | +1 | +1 |
 
-Le bilan est équilibré : tout l'arsenic se retrouve sous forme d'arsenic méthylé réduit $\text{AsH}_2\text{-CH}_3$, les intermédiaires n'apparaissent pas, quatre GSH sont consommés et deux GSSG formés, et une molécule de donneur de méthyle est utilisée par molécule d'arsenic transformée.
+Le bilan est équilibré : tout l'arsenic se retrouve sous forme d'arsenic méthylé réduit $\text{AsH}_2\text{-CH}_3$, les intermédiaires n'apparaissent pas, quatre GSH sont consommés et deux GSSG formés, et une molécule de donneur de méthyle est utilisée par atome d'arsenic transformé.
 
 > [!METHODE]
 > Un bilan de matière se construit colonne par colonne : chaque réaction élémentaire, puis la somme. Les intermédiaires doivent avoir un bilan nul — c'est le contrôle qui détecte une erreur d'addition.
@@ -193,64 +199,68 @@ Le bilan est équilibré : tout l'arsenic se retrouve sous forme d'arsenic méth
 
 #### 1.3. Toxicité de l'arsenic vis-à-vis du système immunitaire
 
-**Rappel de cours — prolifération lymphocytaire.** Les lymphocytes ne se multiplient pas spontanément en culture : il faut un activateur spécifique. Le taux de prolifération est le rapport entre le nombre de cellules après et avant culture ; il vaut 1 sans activateur. Deux moyennes ne sont significativement différentes que si leurs intervalles d'incertitude ne se recouvrent pas.
+**Rappel de cours — prolifération lymphocytaire.** Dans les conditions du document 3, les lymphocytes ne se multiplient pas spontanément en culture : il faut un activateur spécifique. Le taux de prolifération est le rapport entre le nombre de cellules après et avant culture ; il vaut 1 sans activateur.
 
 ### Q7
 > [!INDICATION]
-> Comparer les deux valeurs de prolifération des LB (individu sain et individu intoxiqué) **avec leurs incertitudes** : les intervalles se recouvrent-ils ?
+> Comparer, dans chaque groupe, les taux de prolifération des LB avec et sans activateur. Les intervalles indiqués pour les LB activés se recouvrent-ils ?
 
 #### Solution
 
-Pour les lymphocytes B purifiés mis en culture avec leurs activateurs spécifiques :
+Les titres des tableaux 3b et 3c indiquent tous deux « non intoxiqué ». Compte tenu du protocole du document 3a et des Q7 et Q8, on suppose que le tableau 3b correspond au groupe non intoxiqué et le tableau 3c au groupe intoxiqué.
 
-- individu **non intoxiqué** : $2{,}2 \pm 0{,}1$, soit $[2{,}1\,;\,2{,}3]$ ;
-- individu **intoxiqué** : $2{,}0 \pm 0{,}2$, soit $[1{,}8\,;\,2{,}2]$.
+Sans activateur, le taux de prolifération des lymphocytes B purifiés vaut 1 dans les deux groupes. Après 48 h en présence des activateurs spécifiques des LB, on relève les moyennes suivantes.
 
-Les intervalles se recouvrent largement : la différence n'est **pas significative**. L'arsenic ne modifie donc pas la capacité des LB à proliférer en réponse à leurs activateurs spécifiques ; le taux reste voisin de 2 dans les deux cas.
+- groupe **non intoxiqué** : $2{,}2 \pm 0{,}1$, soit $[2{,}1\,;\,2{,}3]$ ;
+- groupe **intoxiqué** : $2{,}0 \pm 0{,}2$, soit $[1{,}8\,;\,2{,}2]$.
+
+Les intervalles indiqués se recouvrent. Dans les deux groupes, les activateurs font donc **environ doubler le nombre de LB**. On n'observe pas de différence nette de réponse à l'activateur.
 
 > [!METHODE]
-> Comparer deux moyennes biologiques, c'est comparer des **intervalles**, pas des valeurs centrales : « 2,2 contre 2,0 » ne suffit pas à conclure à une différence.
+> Le document ne précise pas ce que représente le signe ±. On peut comparer les moyennes et les intervalles indiqués. Leur seul recouvrement ne permet pas de conclure sur la signification statistique d'un écart.
 
 ### Q8
 > [!INDICATION]
-> Reprendre les deux sous-populations de LT et comparer, pour chacune, le taux de l'individu intoxiqué à celui de l'individu sain. Une chute forte et des intervalles disjoints signalent un effet réel.
+> Pour chaque sous-population de LT, comparer le taux avec activateur au taux sans activateur, puis comparer les deux groupes.
 
 #### Solution
 
-- **LT auxiliaires (LT4)** : $4{,}2 \pm 0{,}2$ chez le non-intoxiqué contre $1{,}2 \pm 0{,}2$ chez l'intoxiqué. Les intervalles $[4{,}0\,;\,4{,}4]$ et $[1{,}0\,;\,1{,}4]$ sont **disjoints** : la prolifération est fortement diminuée, d'un facteur d'environ $3{,}5$.
-- **LT cytotoxiques (LT8)** : $4{,}5 \pm 0{,}2$ contre $4{,}4 \pm 0{,}1$. Les intervalles se recouvrent : **aucune différence significative**.
+Sans activateur, le taux de prolifération vaut 1 pour les deux types de LT dans les deux groupes. Avec les activateurs spécifiques des LT, les résultats diffèrent selon la population étudiée.
 
-L'arsenic inhibe donc **spécifiquement la prolifération des LT auxiliaires (LT4)**, sans affecter celle des LT cytotoxiques (LT8) ni celle des LB (Q7). L'effet est sélectif.
+- **LT auxiliaires (issus des LT4)** : $4{,}2 \pm 0{,}2$ dans le groupe non intoxiqué contre $1{,}2 \pm 0{,}2$ dans le groupe intoxiqué. Les intervalles $[4{,}0\,;\,4{,}4]$ et $[1{,}0\,;\,1{,}4]$ sont **disjoints** : le taux moyen est divisé par $3{,}5$ et reste proche de 1 chez les individus intoxiqués.
+- **LT cytotoxiques (issus des LT8)** : $4{,}5 \pm 0{,}2$ contre $4{,}4 \pm 0{,}1$. Les intervalles se recouvrent. La stimulation est forte et comparable dans les deux groupes.
+
+Parmi les trois populations étudiées, seule la prolifération des **LT auxiliaires** est nettement réduite en présence d'activateurs chez les individus intoxiqués. Celle des LT cytotoxiques et celle des LB (Q7) restent comparables à celles du groupe non intoxiqué.
 
 > [!PIEGE]
-> Ne pas conclure « l'arsenic diminue l'immunité » de façon vague : la question demande **quel type de lymphocytes** est affecté. La réponse attendue est « les LT4 (auxiliaires) uniquement ».
+> Préciser quelle population présente une baisse nette de prolifération et dans quelles conditions. Éviter d'étendre cette observation à tous les lymphocytes.
 
 > [!JURY]
 > On attend une réponse qui exploite les **deux** lignes de LT et conclut à un effet sélectif. Une réponse qui ne regarde que les LT4 manque la comparaison avec les LT8.
 
 ### Q9
 > [!INDICATION]
-> Suivre la chaîne du document 4 : LT4 → LT auxiliaires → IL2 → activation des LT8 et des LB. Où l'inhibition des LT4 (Q8) agit-elle ?
+> À partir de la population dont la prolifération diminue en Q8, repérer sur le document 4 le signal commun aux deux branches de la réponse immunitaire.
 
 > [!INDICATION]
-> Distinguer les deux bras de la réponse : les LT8 donnent les LT cytotoxiques (médiation cellulaire), les LB donnent les plasmocytes et les anticorps (médiation humorale). Le défaut est en amont, au niveau du signal IL2.
+> Suivre chacune des deux branches du schéma. Quelles cellules effectrices obtient-on dans chaque cas et quelle est leur fonction ?
 
 #### Solution
 
-Le document 4 montre que la réponse adaptative repose sur un enchaînement : un antigène est présenté par une CPA aux LT4, qui prolifèrent et se différencient en LT auxiliaires ; ceux-ci **sécrètent de l'IL2**, qui active les LT8 et les LB. Les LT8 activés deviennent des LT cytotoxiques (lyse cellulaire, médiation cellulaire) ; les LB activés deviennent des plasmocytes producteurs d'anticorps (médiation humorale).
+Le document 4 montre que la réponse adaptative repose sur un enchaînement : un antigène est présenté par une cellule présentatrice d'antigène (CPA) aux LT4, qui prolifèrent et se différencient en LT auxiliaires ; ceux-ci **sécrètent de l'IL2**, qui active les LT8 et les LB. Les LT8 activés deviennent des LT cytotoxiques (lyse cellulaire, médiation cellulaire) ; les LB activés deviennent des plasmocytes producteurs d'anticorps (médiation humorale).
 
-Chez l'individu intoxiqué, la prolifération des LT4 est fortement réduite (Q8) : moins de LT auxiliaires, donc **moins d'IL2**. Les LT8 et les LB, dont la prolifération intrinsèque est normale (Q7, Q8), manquent du **signal auxiliaire** nécessaire à leur activation *in vivo* :
+Chez les individus intoxiqués, la faible prolifération des LT auxiliaires (Q8) peut réduire la quantité totale d'IL2 sécrétée. D'après le modèle du document 4, les LT8 et les LB reçoivent alors un **signal d'activation plus faible** *in vivo*, même si les LT cytotoxiques et les LB répondent bien aux activateurs en culture (Q7 et Q8).
 
 - **médiation cellulaire** : moins de LT8 activés, donc moins de LT cytotoxiques et une lyse des cellules infectées réduite ;
 - **médiation humorale** : moins de LB activés, donc moins de plasmocytes et une production d'anticorps diminuée.
 
-L'intoxication perturbe ainsi les deux bras de la réponse adaptative par un **défaut en amont**, au niveau des LT4 et de la sécrétion d'IL2.
+L'intoxication peut ainsi perturber les deux bras de la réponse adaptative par un **défaut en amont**, au niveau des LT4 et de la sécrétion d'IL2.
 
 > [!METHODE]
-> Pour expliquer une perturbation immunitaire, remonter la chaîne causale du schéma : le défaut observé (LT4) → le médiateur manquant (IL2) → les conséquences sur chaque population en aval (LT8, LB).
+> Pour expliquer la perturbation, relier l'observation en culture à ses conséquences possibles dans l'organisme. Le document 3 mesure la prolifération des lymphocytes. La diminution de la sécrétion d'IL2 est une hypothèse tirée du document 4.
 
 > [!PIEGE]
-> Ne pas écrire que l'arsenic détruit directement les LT8 ou les LB : le document 3 montre que leur prolifération est normale. L'effet est **indirect**, via le défaut d'IL2.
+> La réponse des LT cytotoxiques et des LB aux activateurs du document 3 est comparable dans les deux groupes. Le document 4 permet d'expliquer un effet **indirect** de l'arsenic dans l'organisme.
 
 ### Q10
 > [!INDICATION]
@@ -265,7 +275,7 @@ La réponse immunitaire adaptative est affaiblie dans ses deux composantes, cell
 
 ### 2. Modification génétique d'une souche bactérienne d'Escherichia coli pour réaliser un dosage de la pollution des eaux
 
-**Rappel de cours — PCR et clonage.** La PCR amplifie une région d'ADN comprise entre deux amorces : chaque amorce est un court oligonucleotide complémentaire d'une extrémité du fragment, et les deux amorces sont orientées en sens opposés, de sorte que la polymérase les prolonge l'une vers l'autre. Un plasmide est un petit ADN circulaire ; il porte une origine de réplication, un gène de résistance (marqueur de sélection) et, ici, les gènes d'intérêt. L'insertion d'un fragment dans un vecteur, puis la transformation d'une bactérie sensible et la sélection sur antibiotique, permettent d'isoler les bactéries recombinantes. Une enzyme de restriction coupe l'ADN à une séquence spécifique ; le nombre de sites détermine le nombre de fragments.
+**Rappel de cours — PCR et clonage.** La PCR amplifie une région d'ADN comprise entre deux amorces : chaque amorce est un court oligonucléotide complémentaire d'une extrémité du fragment, et les deux amorces sont orientées en sens opposés, de sorte que la polymérase les prolonge l'une vers l'autre. Le plasmide du document 6 est un ADN circulaire qui porte une origine de réplication, un gène de résistance (marqueur de sélection) et, ici, les gènes d'intérêt. La sélection des bactéries transformées et la vérification de la présence de l'insert répondent à deux questions distinctes. Une enzyme de restriction coupe l'ADN à une séquence spécifique ; le nombre de sites détermine le nombre de fragments.
 
 #### 2.1. Amplification du promoteur pArs par PCR
 
@@ -274,7 +284,7 @@ La réponse immunitaire adaptative est affaiblie dans ses deux composantes, cell
 > Comparer chaque amorce aux extrémités des deux brins. L'amorce sens est-elle identique à un brin ou complémentaire ? À quelle extrémité (3′ ou 5′) doit-elle s'hybrider pour que la polymérase prolonge vers l'intérieur du fragment ?
 
 > [!INDICATION]
-> Représenter les deux brins antiparallèles, placer chaque amorce sur le brin complémentaire, puis dessiner les flèches d'extension : elles doivent converger et encadrer la région de 302 pb.
+> Représenter les deux brins antiparallèles. Sur quel brin placer chaque amorce ? Dans quel sens pointeront les deux flèches d'extension ?
 
 #### Solution
 
@@ -284,16 +294,17 @@ Le document 5 donne les extrémités du fragment et les deux amorces.
 - L'**amorce anti-sens** (5′ TGTTTTTGGCGTCTTCCATG 3′) est le **complément inverse de l'extrémité 3′ du brin 1** (CATGGAAGACGCCAAAAACA) ; elle s'hybride sur l'extrémité **3′ du brin 1**.
 
 ```text
-Brin 1  5' ─GGTACATGTTGGTAAAGCCA──────── 302 pb ────────CATGGAAGACGCCAAAAACA─ 3'
-Brin 2  3' ─CCATGTACAACCATTTCGGT──────── 302 pb ────────GTACCTTCTGCGGTTTTTGT─ 5'
-               5' GGTACATGTTGGTAAAGCCA 3'                    3' GTACCTTCTGCGGTTTTTGT 5'
-                     ──────────────►                            ◄──────────────
-              amorce sens, extension vers la droite    amorce anti-sens, extension vers la gauche
+                 ┌──────────── 302 pb au total ────────────┐
+Brin 1        5′ ─────────────────────────────────────────── 3′
+                                         ← 3′ ────────────── 5′  Amorce antisens
+
+Amorce sens   5′ ────────────── 3′ →
+Brin 2        3′ ─────────────────────────────────────────── 5′
 ```
 
-La polymérase allonge chaque amorce à partir de son extrémité 3′, dans le sens 5′→3′ : l'amorce sens, fixée sur le brin 2, est prolongée vers la droite ; l'amorce anti-sens, fixée sur le brin 1, est prolongée vers la gauche. Les deux synthèses **convergent** et délimitent exactement la région comprise entre les deux sites d'hybridation, soit les **302 paires de bases** annoncées. À chaque cycle, chaque produit sert de matrice : la région encadrée est amplifiée de façon exponentielle.
+La polymérase allonge chaque amorce à partir de son extrémité 3′, dans le sens 5′→3′ : l'amorce sens, fixée sur le brin 2, est prolongée vers la droite ; l'amorce anti-sens, fixée sur le brin 1, est prolongée vers la gauche. Les deux synthèses **convergent** et délimitent une région de **302 paires de bases**, sites d'hybridation inclus. À chaque cycle, chaque produit sert de matrice : la région encadrée est amplifiée de façon exponentielle.
 
-On note que l'extrémité 5′ du promoteur (GGT**ACATGT**TGGT…) contient le site PciI (ACATGT) : l'insert apportera ce site dans le plasmide recombinant (Q13–Q15).
+On note que l'extrémité 5′ du brin 1 du fragment amplifié (GGT**ACATGT**TGGT…) contient le site PciI (ACATGT) : l'insert apportera ce site dans le plasmide recombinant (Q13–Q15).
 
 > [!METHODE]
 > Deux règles suffisent pour orienter des amorces : (1) une amorce s'hybride sur le brin **complémentaire** ; (2) la polymérase prolonge toujours depuis le **3′** de l'amorce. Les flèches d'extension doivent converger.
@@ -309,13 +320,13 @@ On note que l'extrémité 5′ du promoteur (GGT**ACATGT**TGGT…) contient le s
 
 #### Solution
 
-Le plasmide pBArsLuxAB porte le gène **AmpR** de résistance à l'ampicilline. La souche utilisée est **sensible** : sans plasmide, elle ne pousse pas sur un milieu contenant l'antibiotique. Après transformation, la culture sur milieu ampicilline **sélectionne les seules bactéries transformées**, qui ont acquis le plasmide et expriment AmpR ; les non-transformées sont éliminées. Si la souche était déjà résistante, l'ampicilline ne distinguerait plus transformants et non-transformants : la sélection serait impossible. La sensibilité initiale est donc **indispensable au criblage** et fournit un contrôle simple de la réussite de la transformation.
+Le plasmide pBArsLuxAB porte le gène **AmpR** de résistance à l'ampicilline. La souche utilisée est **sensible** : sans plasmide, elle ne pousse pas sur un milieu contenant l'antibiotique. Après transformation, la culture sur milieu ampicilline **sélectionne les seules bactéries transformées**, qui ont acquis le plasmide et expriment AmpR ; les non-transformées sont éliminées. Si la souche était déjà résistante, l'ampicilline ne distinguerait plus transformants et non-transformants : la sélection serait impossible. La sensibilité initiale est donc **indispensable à cette sélection**. Les deux plasmides, avec ou sans insert, portent AmpR. La résistance seule ne démontre donc pas la présence de pArs.
 
 > [!METHODE]
-> Un gène de résistance est un **marqueur de sélection** : il ne sert pas à la bactérie dans la nature, mais à l'expérimentateur pour ne garder que les clones d'intérêt.
+> Un gène de résistance peut avantager une bactérie en présence de l'antibiotique correspondant. Ici, AmpR sert de **marqueur de sélection** des transformants.
 
 > [!PIEGE]
-> Ne pas confondre « résistance au promoteur » et « résistance à l'antibiotique » : AmpR confère la résistance à l'ampicilline, pas à l'arsenic. Le promoteur pArs, lui, est inductible par l'arsenic.
+> Ne pas confondre induction d'un promoteur et résistance à un antibiotique : AmpR confère la résistance à l'ampicilline, pas à l'arsenic. Le promoteur pArs, lui, est inductible par l'arsenic.
 
 ### Q13
 > [!INDICATION]
@@ -340,25 +351,25 @@ Contrôle : $6\,013 + 1\,342 = 7\,355$ pb, la taille totale du plasmide.
 > Sur une carte circulaire, les positions se lisent dans le sens de numérotation : la taille d'un fragment est la différence des positions, l'autre est la taille totale moins cette différence.
 
 > [!PIEGE]
-> Ne pas oublier que la position 0 coïncide avec 7 355 : le second fragment fait le tour de la carte. Une simple soustraction $6\,138 - 125$ ne donne qu'un des deux fragments.
+> Ne pas oublier que la position 0 coïncide avec 7 355 : le second fragment passe par l'origine de la carte. Une simple soustraction $6\,138 - 125$ ne donne qu'un des deux fragments.
 
 ### Q14
 > [!INDICATION]
-> Combien de sites PciI le vecteur pBLuxAB possède-t-il ? Que fait une enzyme de restriction qui ne coupe qu'une fois un plasmide circulaire ?
+> Comparer les documents 5 et 6. Combien de sites PciI appartiennent au vecteur seul ? Que devient alors la molécule circulaire après digestion ?
 
 #### Solution
 
 Le plasmide pBLuxAB est le vecteur **avant insertion** du promoteur pArs. Il ne possède qu'**un seul site PciI** : le site à la position 6 138 de la carte du recombinant ; le second site (position 125) est apporté par l'extrémité 5′ de l'insert pArs (séquence ACATGT, document 5). Une enzyme qui ne coupe qu'une fois un plasmide circulaire le **linéarise** sans le fragmenter : on obtient un **fragment unique**, de taille égale à celle du plasmide entier, donc **une seule bande** après électrophorèse. C'est ce que montre la piste 2 du document 7, dont la bande unique se situe entre les marqueurs 6 000 et 8 000 pb.
 
 > [!METHODE]
-> Nombre de fragments = nombre de sites de restriction sur un plasmide circulaire (un site → une bande, deux sites → deux bandes, etc.). C'est la base de l'analyse de Q15.
+> Après digestion complète d'un plasmide circulaire possédant au moins un site de coupure, le nombre de fragments est égal au nombre de sites coupés. Le nombre de bandes visibles peut être inférieur si plusieurs fragments ont la même taille.
 
 ### Q15
 > [!INDICATION]
 > Comparer le nombre de bandes des pistes 1 et 2. Que signifierait une seule bande sur la piste 1 ? Que signifient deux bandes, et à quelles tailles correspondent-elles ?
 
 > [!INDICATION]
-> Confronter les tailles lues sur le gel aux fragments calculés en Q13 : la somme des deux bandes de la piste 1 redonne-t-elle la taille du plasmide recombinant ?
+> Comparer les tailles estimées sur le gel aux valeurs calculées en Q13. La somme des tailles estimées est-elle compatible avec la taille du plasmide recombinant ?
 
 #### Solution
 
@@ -367,30 +378,32 @@ L'électrophorégramme du document 7 présente :
 - **piste 1** (plasmide extrait de la colonie étudiée) : **deux bandes**, l'une au voisinage de 6 000 pb, l'autre au voisinage de 1 300 pb ;
 - **piste 2** (témoin pBLuxAB) : **une seule bande**, entre 6 000 et 8 000 pb.
 
-Les deux bandes de la piste 1 correspondent aux **deux fragments attendus** du recombinant pBArsLuxAB (Q13 : 6 013 pb et 1 342 pb) ; leur somme redonne la taille totale du plasmide (7 355 pb). Si le vecteur s'était refermé sans intégrer l'insert, la digestion n'aurait donné qu'une seule bande, comme sur la piste 2. La présence de **deux bandes** prouve donc que le plasmide extrait contient bien **l'insert pArs** : la colonie étudiée porte le plasmide recombinant pBArsLuxAB.
+Les tailles lues sur la piste 1 correspondent, à la précision du gel près, aux **deux fragments attendus** en Q13 (6 013 pb et 1 342 pb). Leur somme estimée, environ 7 300 pb, est cohérente avec les 7 355 pb de la carte. Si le vecteur s'était refermé sans intégrer l'insert, la digestion n'aurait donné qu'une seule bande, comme sur la piste 2. Parmi les deux possibilités envisagées, le nombre **et la taille** des bandes permettent donc de conclure que la colonie étudiée porte le plasmide recombinant pBArsLuxAB contenant **l'insert pArs**.
 
 > [!METHODE]
-> Un contrôle de clonage se lit toujours **par comparaison** : témoin (vecteur non recombinant) contre essai (clone candidat). La différence de nombre de bandes est la preuve de l'insertion.
+> Comparer le profil de la piste étudiée à celui du témoin et vérifier la concordance avec les **tailles attendues**. Le nombre de bandes seul ne suffit pas à identifier un insert.
 
 > [!JURY]
 > On attend une conclusion explicite : « l'insert est présent » ou « la colonie est recombinante ». Décrire les bandes sans conclure ne suffit pas.
 
 #### 2.3. Comparaison de la bioluminescence émise par des souches fraîches et par des souches lyophilisées
 
-**Rappel de cours — courbe d'étalonnage et seuil.** Une courbe d'étalonnage n'est exploitable que sur un domaine où la réponse est **monotone** (une seule intensité par concentration) et **supérieure au seuil de détection**. Sur un domaine décroissant, une même intensité peut correspondre à deux concentrations : le dosage devient ambigu.
+**Rappel de cours — courbe d'étalonnage et seuil.** Pour déterminer une concentration à partir d'une intensité, il faut que cette intensité corresponde à **une seule concentration** dans la gamme étudiée. Une courbe strictement croissante ou strictement décroissante vérifie cette condition. Le document 8 impose en outre une intensité strictement supérieure à 20 U.A.
 
 ### Q16
 > [!INDICATION]
-> Repérer sur la courbe des bactéries fraîches la plage de concentrations 30–80 µmol·L⁻¹. L'intensité y dépasse-t-elle le seuil de 20 U.A. ? La courbe y est-elle croissante (donc non ambiguë) ?
+> Repérer sur la courbe des bactéries fraîches la plage de concentrations 30–80 µmol·L⁻¹. L'intensité y dépasse-t-elle le seuil de 20 U.A. ? La courbe y est-elle strictement croissante ?
 
 #### Solution
 
-Sur la courbe des bactéries fraîches, pour des concentrations comprises entre 30 et 80 µmol·L⁻¹, l'intensité lumineuse est **supérieure au seuil de 20 U.A.** et **croît avec la concentration** : de l'ordre de 20 U.A. à 30 µmol·L⁻¹, environ 52 U.A. à 50 µmol·L⁻¹ et environ 95 U.A. à 80 µmol·L⁻¹. Dans cet intervalle, la courbe est monotone : à chaque concentration correspond **une seule intensité mesurable**, supérieure au seuil. La courbe peut donc servir de **courbe d'étalonnage** et permet de déterminer les concentrations d'arsenic entre 30 et 80 µmol·L⁻¹.
+Sur la courbe des bactéries fraîches, on lit à 30 µmol·L⁻¹ une intensité légèrement supérieure à 20 U.A. (environ 21 U.A. par interpolation graphique). Elle atteint environ 52 U.A. à 50 µmol·L⁻¹ et 94 U.A. à 80 µmol·L⁻¹.
 
-La courbe n'est exploitable que sur sa partie croissante : au-delà d'environ 100 µmol·L⁻¹, l'intensité décroît et une même intensité correspondrait à deux concentrations différentes. La gamme 30–80 se situe heureusement dans la partie croissante.
+La courbe est **strictement croissante** entre 30 et 80 µmol·L⁻¹. L'intensité dépasse donc le seuil sur tout l'intervalle. Chaque intensité de cette plage correspond à **une seule concentration dans cet intervalle**, que l'on peut lire sur la courbe d'étalonnage.
+
+Il faut connaître la gamme de concentration de l'échantillon. Au-delà du maximum, vers 100 µmol·L⁻¹, la courbe décroît. Sur le graphique complet, une même intensité peut donc correspondre à deux concentrations, l'une avant et l'autre après le maximum.
 
 > [!METHODE]
-> Pour justifier qu'un dosage est possible sur un intervalle, deux conditions : réponse **au-dessus du seuil** et **monotone** sur l'intervalle. Les deux doivent être explicitement vérifiées.
+> Pour justifier la possibilité du dosage, vérifier que le signal **dépasse le seuil** sur toute la gamme et que chaque droite horizontale coupe la portion de courbe étudiée **au plus une fois**.
 
 > [!PIEGE]
 > Ne pas se contenter de « la courbe monte » : il faut aussi vérifier le **seuil de 20 U.A.**, critère imposé par le sujet.
@@ -403,10 +416,10 @@ La courbe n'est exploitable que sur sa partie croissante : au-delà d'environ 10
 
 Sur le document 8, la courbe des bactéries **lyophilisées** reste très basse : son maximum, vers 50 µmol·L⁻¹, est d'environ **15 U.A.**, et l'intensité demeure **inférieure au seuil de 20 U.A.** sur toute la gamme étudiée, notamment entre 30 et 80 µmol·L⁻¹.
 
-Aucun résultat n'est donc « satisfaisant » avec les bactéries lyophilisées telles quelles : le signal est trop faible pour une mesure fiable. **Il n'est pas possible**, en l'état, d'utiliser ces bactéries pour mesurer la pollution à l'arsenic sur le terrain. La lyophilisation et la revivification (30 min) altèrent probablement la viabilité ou l'activité des bactéries ; il faudrait améliorer le protocole (densité bactérienne, durée de revivification ou d'incubation) et refaire une courbe d'étalonnage avant tout usage de terrain.
+Aucun résultat n'est donc « satisfaisant » avec les bactéries lyophilisées telles quelles : le signal est trop faible pour une mesure fiable. **Il n'est pas possible**, en l'état, d'utiliser ces bactéries pour mesurer la pollution à l'arsenic sur le terrain. Le document 8 ne permet pas d'identifier la cause de la baisse du signal.
 
 > [!METHODE]
-> Une question « expliquer s'il est possible » attend un **verdict** (oui/non), **justifié par la comparaison au seuil**, puis éventuellement une piste d'amélioration.
+> Une question « expliquer s'il est possible » attend un **verdict** (oui/non), **justifié par la comparaison au seuil**.
 
 > [!JURY]
 > On attend une réponse argumentée à partir du **critère chiffré** du sujet (20 U.A.), pas une impression générale sur la lyophilisation.
@@ -415,10 +428,10 @@ Aucun résultat n'est donc « satisfaisant » avec les bactéries lyophilisées 
 
 ### Q18
 > [!INDICATION]
-> Reprendre dans l'ordre les étapes de la partie 2 : isolement de la souche, PCR, purification, insertion, transformation, sélection, vérification, étalonnage. Chaque étape est une boîte reliée à la suivante par une flèche.
+> Reprendre dans l'ordre les sous-parties de la section 2. Quel est le point de départ de chacune et qu'obtient-on à la fin ?
 
 > [!INDICATION]
-> Le logigramme doit faire apparaître le **résultat final** (souche émettant de la bioluminescence en réponse à l'arsenic) et, si possible, les contrôles (sélection à l'ampicilline, digestion PciI).
+> Relier les étapes par des flèches. Distinguer les contrôles intermédiaires de la vérification de la propriété finale de la souche.
 
 #### Solution
 
@@ -454,30 +467,32 @@ Souche d'E. coli émettant de la bioluminescence en réponse à l'arsenic
 ```
 
 > [!METHODE]
-> Un logigramme se construit en **verbes d'action** (isoler, amplifier, insérer, transformer, sélectionner, vérifier), chaque étape produisant un objet identifiable (fragment, plasmide, clone).
+> Dans un logigramme, chaque case nomme une action ou le résultat obtenu. Les flèches indiquent l'ordre des étapes.
 
 ## Partie II — Question de synthèse
 
-**Rappel de cours — réglementation des OGM.** L'usage d'un OGM est encadré : autorisation ou déclaration préalable, évaluation au cas par cas des risques pour la santé et l'environnement, puis surveillance, traçabilité et étiquetage. Les risques environnementaux documentés sont la dissémination des transgènes par croisement avec des variétés sauvages et les effets non ciblés sur des espèces utiles à l'équilibre écologique.
+**Rappel de cours — réglementation des OGM.** D'après le document 9, la procédure dépend de l'usage prévu. Il faut distinguer la mise sur le marché, la dissémination dans l'environnement et l'utilisation en milieu confiné. Les risques environnementaux documentés sont la dissémination des transgènes par croisement avec des variétés sauvages et les effets non ciblés sur des espèces utiles à l'équilibre écologique.
 
 ### Q19
 > [!INDICATION]
 > Partir des **faits scientifiques** du document 9 : quels risques environnementaux précis sont décrits ? Relier chacun à la nécessité d'une évaluation préalable.
 
 > [!INDICATION]
-> Distinguer trois temps de la régulation : l'évaluation **avant** l'autorisation (au cas par cas), l'autorisation elle-même, puis le **suivi** (surveillance, traçabilité, étiquetage). Terminer par le cas de l'usage confiné du biocapteur.
+> Distinguer trois temps de la régulation : l'évaluation **avant** l'autorisation (au cas par cas), l'autorisation elle-même, puis le **suivi** (surveillance, traçabilité, étiquetage). Terminer par le cas de l'usage confiné possible du biocapteur.
 
 #### Solution
 
-L'utilisation d'un OGM est soumise, en France et dans l'Union européenne, à une **autorisation ou une déclaration préalable** auprès d'une agence nationale ou européenne. Le document 9 (ministère de la Transition écologique, 22 septembre 2022 ; ministère de l'Agriculture, 3 janvier 2023 ; ministère de l'Enseignement supérieur, 27 juillet 2022) en donne les raisons scientifiques.
+Dans l'Union européenne, la mise sur le marché d'un organisme génétiquement modifié (OGM) ou sa dissémination dans l'environnement nécessite une **autorisation préalable**. Le document 9 (ministère de la Transition écologique, 22 septembre 2022 ; ministère de l'Agriculture, 3 janvier 2023 ; ministère de l'Enseignement supérieur, 27 juillet 2022) en donne les raisons scientifiques.
 
 **1. Des risques environnementaux établis.** Le document 9 rappelle que la culture non contrôlée d'OGM comporte des risques significatifs. Les plantes génétiquement modifiées « peuvent se croiser avec des variétés sauvages et disséminer leurs gènes de manière incontrôlée dans la nature » : le transgène peut passer dans des populations sauvages et se propager sans maîtrise. Une plante produisant une protéine insecticide peut aussi affecter non seulement les insectes nuisibles mais « d'autres espèces d'insectes qui joue[nt] un rôle dans l'équilibre écologique global » : l'effet peut être **non ciblé** et déséquilibrer les chaînes alimentaires. Ces deux faits — flux de gènes et effets non ciblés — créent une incertitude sur les conséquences à l'échelle des écosystèmes.
 
-**2. Une évaluation au cas par cas, avant toute dissémination.** C'est le rôle de l'autorisation : elle « ne peut être délivrée qu'après une évaluation au cas par cas des risques pour la santé et l'environnement ». L'expertise est confiée à l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail (Anses), avec l'accord du ministre chargé de l'environnement. Chaque OGM et chaque usage ayant des risques propres, une évaluation individuelle permet d'adapter les mesures de confinement et de protection au risque réel, au lieu d'une autorisation générale qui ignorerait les spécificités.
+**2. Une évaluation au cas par cas, avant toute dissémination.** C'est le rôle de l'autorisation : elle « ne peut être délivrée qu'après une évaluation au cas par cas des risques pour la santé et l'environnement ». Pour les essais au champ de plantes génétiquement modifiées en France, le document 9 précise que l'autorisation requiert une évaluation par l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail (Anses) et l'accord du ministre chargé de l'environnement. Chaque OGM et chaque usage ayant des risques propres, une évaluation individuelle permet d'adapter les mesures de confinement et de protection au risque réel, au lieu d'une autorisation générale qui ignorerait les spécificités.
 
-**3. Un suivi après l'autorisation.** Les OGM autorisés sont soumis à « une surveillance, une traçabilité et un étiquetage ». La traçabilité permet de retrouver l'origine d'une dissémination et d'organiser un retrait en cas d'effet indésirable ; la surveillance permet de détecter des effets non anticipés ; l'étiquetage informe le public. Pour les utilisations confinées, comme la bactérie biocapteur du sujet, une autorisation ou une déclaration selon la classe de risque garantit le confinement et protège les travailleurs et l'environnement.
+**3. Un suivi après l'autorisation.** Les OGM autorisés sur le marché sont soumis à « une surveillance, une traçabilité et un étiquetage ». La traçabilité permet de retrouver l'origine d'une dissémination et d'organiser un retrait en cas d'effet indésirable ; la surveillance permet de détecter des effets non anticipés ; l'étiquetage informe le public.
 
-**Conclusion.** Imposer une autorisation préalable à l'organisme compétent permet de concilier les apports des biotechnologies — recherche, industrie, santé, et ici la détection de la pollution à l'arsenic — avec la protection de l'environnement. En s'appuyant sur les faits scientifiques (dissémination des gènes, effets non ciblés sur les insectes), elle applique le **principe de précaution** : évaluer les risques avant de disséminer, puis surveiller et tracer après l'autorisation.
+**4. Le cas des utilisations confinées.** Si le biocapteur est utilisé en milieu confiné, l'encadrement vise à limiter le risque de dissémination accidentelle. Le document 9 distingue l'agrément de l'installation et la procédure applicable à l'utilisation de l'OGM (autorisation ou déclaration selon le risque). Dans une installation agréée, de nouvelles utilisations confinées de classe 1 peuvent avoir lieu sans nouvelle déclaration.
+
+**Conclusion.** Exiger une demande d'autorisation auprès de l'organisme compétent permet de concilier les apports des biotechnologies — recherche, industrie, santé, et ici la détection de la pollution à l'arsenic — avec la protection de l'environnement. En s'appuyant sur les faits scientifiques (dissémination des gènes, effets non ciblés sur les insectes), l'organisme compétent peut imposer des mesures de protection ou refuser l'autorisation si les risques sont trop importants.
 
 > [!METHODE]
 > Une question de synthèse s'organise en **idées** (risques → évaluation → suivi), chacune appuyée sur un fait du document cité avec sa source. La conclusion répond à la question posée (« l'intérêt ») en une ou deux phrases.
@@ -496,10 +511,10 @@ L'utilisation d'un OGM est soumise, en France et dans l'Union européenne, à un
 - **Oxydoréduction et bilan de matière** (Q5–Q6) : identifier l'espèce oxydée (GSH → GSSG) et l'espèce réduite (As → AsH₂), écrire les demi-équations avec électrons, additionner les réactions en éliminant les intermédiaires, présenter le bilan en tableau signé.
 - **Interprétation de données biologiques** (Q7–Q10) : comparer des moyennes **avec leurs intervalles**, conclure à un effet sélectif, puis remonter la chaîne causale du schéma immunitaire (LT4 → IL2 → LT8 et LB).
 - **PCR** (Q11) : une amorce s'hybride sur le brin complémentaire et est prolongée depuis son extrémité 3′ ; les extensions des deux amorces convergent et délimitent l'amplicon.
-- **Clonage et vérification** (Q12–Q15) : marqueur de sélection (AmpR) et souche sensible ; sur une carte circulaire, deux sites de restriction donnent deux fragments dont la somme égale la taille totale ; une seule bande = vecteur non recombinant, deux bandes = insert présent.
-- **Courbes de bioluminescence** (Q16–Q17) : un dosage n'est possible que si la réponse dépasse le seuil et est monotone ; la courbe des bactéries fraîches convient de 30 à 80 µmol·L⁻¹, celle des lyophilisées reste sous le seuil.
-- **Réglementation des OGM** (Q19) : autorisation préalable, évaluation au cas par cas, puis surveillance, traçabilité et étiquetage, justifiées par les risques environnementaux.
+- **Clonage et vérification** (Q12–Q15) : marqueur de sélection (AmpR) et souche sensible ; sur une carte circulaire, deux sites de restriction donnent deux fragments dont la somme égale la taille totale ; confronter le nombre et les tailles des bandes au profil attendu et au témoin.
+- **Courbes de bioluminescence** (Q16–Q17) : vérifier que la réponse dépasse le seuil et varie de façon strictement monotone sur la gamme étudiée ; la courbe des bactéries fraîches convient de 30 à 80 µmol·L⁻¹, celle des lyophilisées reste sous le seuil.
+- **Réglementation des OGM** (Q19) : évaluation au cas par cas avant l'autorisation de dissémination ou de mise sur le marché, puis surveillance, traçabilité et étiquetage des OGM mis sur le marché.
 
-**Prérequis à revoir** : exploitation d'une courbe d'étalonnage et calcul de dilution ; demi-équations d'oxydoréduction ; réponse immunitaire adaptative et rôle de l'IL2 ; PCR (amorces, orientation, polymérase) ; plasmides, transformation et sélection ; enzymes de restriction et électrophorèse ; lecture de courbes et seuil de détection ; réglementation des OGM.
+**Prérequis à revoir** : exploitation d'une courbe d'étalonnage et calcul de dilution ; demi-équations d'oxydoréduction ; réponse immunitaire adaptative et rôle de l'IL2 ; PCR (amorces, orientation, polymérase) ; plasmides, transformation et sélection ; enzymes de restriction et électrophorèse ; lecture de courbes et seuil d'intensité ; réglementation des OGM.
 
 **Questions classiques transposables** : inversion d'une droite d'étalonnage avec dilution (Q1–Q3) ; identification d'une oxydoréduction par demi-équations (Q5) ; bilan de matière d'une voie métabolique (Q6) ; comparaison de proliférations avec incertitudes (Q7–Q8) ; orientation d'amorces de PCR (Q11) ; calcul de fragments de restriction sur une carte circulaire (Q13) ; lecture d'un électrophorégramme de clonage (Q15) ; justification d'une gamme de dosage par seuil et monotonie (Q16–Q17) ; synthèse argumentée sur la réglementation des OGM (Q19).
