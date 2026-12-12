@@ -1,12 +1,14 @@
-# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers jour 1, jour 1 2024 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers, jour 1 — 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · Claude Opus 5.5 Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve écrite de l'enseignement de spécialité mathématiques du baccalauréat général, session 2024, centres étrangers, jour 1 (sujet 24-MATJ1G11, six pages). Durée : 4 heures ; calculatrice autorisée en mode examen. Le sujet comporte quatre exercices notés chacun sur 5 points. Ils portent sur des thèmes distincts et ne font pas référence les uns aux autres : on peut les traiter dans l'ordre de son choix.
+Épreuve écrite de l'enseignement de spécialité mathématiques du baccalauréat général, session 2024, centres étrangers, jour 1 (sujet 24-MATJ1G11, six pages). L'épreuve dure 4 heures. Les calculatrices avec mode examen actif et les calculatrices sans mémoire de type « collège » sont autorisées. Le sujet comporte quatre exercices notés chacun sur 5 points. Ils portent sur des thèmes distincts et ne font pas référence les uns aux autres : on peut les traiter dans l'ordre de son choix.
 
 **Thèmes et découpage.**
 
@@ -125,6 +127,8 @@ Dans un arbre pondéré, la somme des probabilités des branches issues d'un mê
 
 #### Solution
 
+On suppose d'abord $0<x<1$ pour que les événements $D$ et $\overline{D}$ aient tous deux une probabilité non nulle.
+
 L'énoncé donne $P(D)=x$ et les probabilités conditionnelles $P_D(T)=0{,}96$ et $P_{\overline{D}}(T)=0{,}03$.
 
 Les probabilités des branches issues d'un même nœud ont pour somme $1$. On en déduit $P_D(\overline{T})=0{,}04$ et $P_{\overline{D}}(\overline{T})=0{,}97$.
@@ -185,6 +189,11 @@ $$
 \boxed{P(T)=0{,}93x+0{,}03}
 $$
 
+Les formules des questions 2 et 3 restent valables aux bornes.
+
+- Si $x=0$, aucun sportif n'est dopé, donc $P(D\cap T)=0$ et $P(T)=0{,}03$.
+- Si $x=1$, tous sont dopés, donc $D\cap T$ et $T$ ont la même probabilité $0{,}96$.
+
 > [!METHODE]
 > Pour calculer la probabilité d'un événement du second niveau de l'arbre, on additionne les probabilités de tous les chemins qui y mènent.
 
@@ -242,7 +251,7 @@ Interprétation : le test détecte 96 % des sportifs dopés, mais environ 37 % d
 
 #### Solution
 
-La valeur prédictive positive du test est $P_T(D)$. Le calcul de la question 4 vaut pour toute proportion $x$ de $]0\,;1]$ : la valeur prédictive positive est égale à $f(x)$.
+La valeur prédictive positive du test est $P_T(D)$. Pour tout $x\in[0\,;1]$, on a $P(T)\ge 0{,}03>0$. Le calcul de la question 4 donne donc $P_T(D)=f(x)$.
 
 Comme $0{,}93x+0{,}03>0$, l'inéquation $f(x)\ge 0{,}9$ équivaut successivement à :
 
@@ -257,7 +266,7 @@ $$
 
 Or $\dfrac{27}{123}=\dfrac{9}{41}$ et $\dfrac{9}{41}\approx 0{,}2195$.
 
-**La valeur prédictive positive est supérieure ou égale à $0{,}9$ si et seulement si $x\ge\dfrac{9}{41}$, c'est-à-dire à partir de $x\approx 0{,}22$** : il faut qu'environ 22 % des sportifs testés soient dopés.
+**La valeur prédictive positive est supérieure ou égale à $0{,}9$ si et seulement si $x\ge\dfrac{9}{41}$.** Le seuil arrondi au centième est **$0{,}22$**, soit environ 22 %.
 
 Autre rédaction possible. La fonction $f$ est continue et strictement croissante sur $[0\,;1]$, avec $f(0)=0$ et $f(1)=1$.
 
@@ -273,7 +282,7 @@ Pour 1000 sportifs testés, cela représente au moins 220 sportifs dopés.
 ### Q5.b
 
 > [!INDICATION]
-> Que devient la proportion de sportifs dopés parmi les sportifs testés quand on ne contrôle que les plus suspects ?
+> Si l'hypothèse du responsable est vérifiée, comment la proportion de sportifs dopés parmi les plus performants se compare-t-elle à celle de l'ensemble des concurrents ?
 
 > [!INDICATION]
 > Relier la valeur prédictive positive à $f(x)$, puis utiliser le sens de variation établi en partie A.
@@ -284,7 +293,7 @@ En ne testant que les sportifs les plus performants, supposés plus fréquemment
 
 La valeur prédictive positive vaut $f(x)$. D'après la partie A (question 2), la fonction $f$ est strictement croissante sur $[0\,;1]$.
 
-**Cette décision augmente la valeur prédictive positive du test : un sportif contrôlé positif a une probabilité plus grande d'être réellement dopé.**
+**Sous cette hypothèse, le ciblage augmente la valeur prédictive positive du test. Un sportif contrôlé positif a une probabilité plus grande d'être réellement dopé.**
 
 > [!METHODE]
 > Quand une question demande d'« argumenter en utilisant un résultat », il faut citer précisément ce résultat (ici la stricte croissance de $f$, partie A, question 2) et l'appliquer à la grandeur qui varie.
@@ -366,10 +375,15 @@ Donc $f'(x)>0$ sur $[0\,;1[$ et $f'(1)=0$. La fonction $f$ est strictement crois
 
 On a $f(0)=0$ et $f(1)=\dfrac{2}{\mathrm{e}}\approx 0{,}74$.
 
-| $x$ | $0$ | | $1$ |
-|:---:|:---:|:---:|:---:|
-| signe de $f'(x)$ | | $+$ | $0$ |
-| variations de $f$ | $0$ | $\nearrow$ | $\dfrac{2}{\mathrm{e}}$ |
+$$
+\begin{array}{c|ccc}
+x & 0 & & 1 \\
+\hline
+\text{signe de } f'(x) & & + & 0 \\
+\hline
+\text{variations de } f & 0 & \nearrow & \dfrac{2}{\mathrm{e}}
+\end{array}
+$$
 
 > [!PIEGE]
 > L'annulation de la dérivée en $x=1$ seulement n'empêche pas la stricte croissance sur $[0\,;1]$.
@@ -516,20 +530,24 @@ La condition `ln(2) - u >= 0.0001` conviendrait aussi : la valeur renvoyée vér
 
 À la calculatrice (mode suite) ou en exécutant le script, on obtient les valeurs arrondies suivantes :
 
-| $n$ | $u_n$ (arrondi) | $\ln 2-u_n$ (arrondi) |
-|:---:|:---:|:---:|
-| $0$ | $0{,}1$ | $0{,}59$ |
-| $1$ | $0{,}180967$ | $0{,}51$ |
-| $2$ | $0{,}302021$ | $0{,}39$ |
-| $3$ | $0{,}446582$ | $0{,}25$ |
-| $4$ | $0{,}571456$ | $0{,}12$ |
-| $5$ | $0{,}645406$ | $4{,}8\times 10^{-2}$ |
-| $6$ | $0{,}676966$ | $1{,}6\times 10^{-2}$ |
-| $7$ | $0{,}688009$ | $5{,}1\times 10^{-3}$ |
-| $8$ | $0{,}691553$ | $1{,}6\times 10^{-3}$ |
-| $9$ | $0{,}692656$ | $4{,}9\times 10^{-4}$ |
-| $10$ | $0{,}692996$ | $1{,}5\times 10^{-4}$ |
-| $11$ | $0{,}693101$ | $4{,}6\times 10^{-5}$ |
+$$
+\begin{array}{c|c|c}
+n & u_n & \ln 2-u_n \\
+\hline
+0 & 0{,}1 & 0{,}59 \\
+1 & 0{,}180967 & 0{,}51 \\
+2 & 0{,}302021 & 0{,}39 \\
+3 & 0{,}446582 & 0{,}25 \\
+4 & 0{,}571456 & 0{,}12 \\
+5 & 0{,}645406 & 4{,}8\times 10^{-2} \\
+6 & 0{,}676966 & 1{,}6\times 10^{-2} \\
+7 & 0{,}688009 & 5{,}1\times 10^{-3} \\
+8 & 0{,}691553 & 1{,}6\times 10^{-3} \\
+9 & 0{,}692656 & 4{,}9\times 10^{-4} \\
+10 & 0{,}692996 & 1{,}5\times 10^{-4} \\
+11 & 0{,}693101 & 4{,}6\times 10^{-5}
+\end{array}
+$$
 
 La suite étant croissante, l'erreur $\ln 2-u_n$ diminue quand $n$ augmente. Elle est strictement supérieure à $10^{-4}$ jusqu'au rang $10$ et devient inférieure à $10^{-4}$ au rang $11$.
 
@@ -934,7 +952,13 @@ Contrôle du résultat admis. On a $\overrightarrow{AD}\,(2\,;0\,;1)$, puis $\ve
 
 Le vecteur $\vec{u}_2$ est donc normal au plan $(ABD)$, et $\mathcal{D}_2$ passe par $C$ (pour $s=0$) : c'est bien la hauteur issue de $C$.
 
-Pour aller plus loin : dans un tétraèdre quelconque, deux hauteurs ne se coupent pas en général. Les hauteurs issues de $C$ et de $D$ se coupent exactement lorsque les arêtes $[AB]$ et $[CD]$ sont orthogonales. C'est le cas ici, puisque $\overrightarrow{CD}\,(-1\,;1\,;1)$ vérifie $\overrightarrow{AB}\cdot\overrightarrow{CD}=-1+3-2=0$.
+Pour aller plus loin : dans un tétraèdre quelconque, deux hauteurs ne se coupent pas en général. Les hauteurs issues de $C$ et de $D$ se coupent exactement lorsque les arêtes $[AB]$ et $[CD]$ sont orthogonales.
+
+En effet, les directions de ces hauteurs sont toutes deux orthogonales à $\overrightarrow{AB}$. Elles ne sont pas parallèles, car les plans $(ABD)$ et $(ABC)$ sont sécants.
+
+Chaque hauteur est donc contenue dans le plan passant par son sommet et de vecteur normal $\overrightarrow{AB}$. Ces deux plans sont strictement parallèles si $\overrightarrow{AB}\cdot\overrightarrow{CD}\ne 0$. Si ce produit scalaire est nul, les plans sont confondus et les deux hauteurs, coplanaires et non parallèles, se coupent.
+
+C'est le cas ici, puisque $\overrightarrow{CD}\,(-1\,;1\,;1)$ vérifie $\overrightarrow{AB}\cdot\overrightarrow{CD}=-1+3-2=0$.
 
 > [!PIEGE]
 > Utiliser le même paramètre pour les deux droites revient à chercher un point atteint « au même instant » sur les deux droites : on conclurait à tort qu'elles ne se coupent pas.
@@ -999,7 +1023,7 @@ $$
 Autre calcul : $\overrightarrow{DH}=-\dfrac{1}{5}\,\vec{n}$, donc $DH$ est le cinquième de la norme de $\vec{n}$, qui vaut $\sqrt{35}$.
 
 > [!METHODE]
-> Le paramètre trouvé en 4.a donne directement la distance : $DH=\lvert t\rvert\times\lVert\vec{n}\rVert$ quand la droite est dirigée par $\vec{n}$ et que $t=0$ correspond au point $D$.
+> Dans la représentation paramétrique de la question 4.a, le paramètre $t$ du point $H$ vérifie $\overrightarrow{DH}=t\,\vec{n}$. On en déduit directement $DH=\lvert t\rvert\times\lVert\vec{n}\rVert$.
 
 ## Bilan
 
@@ -1022,15 +1046,13 @@ Autre calcul : $\overrightarrow{DH}=-\dfrac{1}{5}\,\vec{n}$, donc $DH$ est le ci
 
 **Résultats à vérifier.**
 
-| Question | Résultat |
-|:---|:---|
-| Ex. 1, A.2 | $f$ strictement croissante sur $[0\,;1]$ |
-| Ex. 1, B.4 | $P_T(D)=f(0{,}05)$, soit environ $0{,}63$ |
-| Ex. 1, B.5.a | $x\ge\dfrac{9}{41}$, soit $x\approx 0{,}22$ |
-| Ex. 2, 1.a | solutions $0$ et $\ln 2$ |
-| Ex. 2, 3 | limite $\ln 2$ |
-| Ex. 2, 4.c | $n=11$ |
-| Ex. 3, 6 | $g(x)=-2\,\mathrm{e}^{x}+2\cos x+\sin x$ |
-| Ex. 3, 7 | $5-2\,\mathrm{e}^{\frac{\pi}{2}}$, environ $-4{,}62$ |
-| Ex. 4, 3.b | $K\left(\frac{1}{7}\,;\frac{3}{7}\,;\frac{26}{7}\right)$ |
-| Ex. 4, 4 | $H\left(-\frac{1}{5}\,;-\frac{3}{5}\,;2\right)$ ; distance $\dfrac{\sqrt{35}}{5}$, environ $1{,}18$ |
+- **Ex. 1, A.2** — $f$ strictement croissante sur $[0\,;1]$
+- **Ex. 1, B.4** — $P_T(D)=f(0{,}05)$, soit environ $0{,}63$
+- **Ex. 1, B.5.a** — $x\ge\dfrac{9}{41}$ (seuil arrondi à $0{,}22$)
+- **Ex. 2, 1.a** — solutions $0$ et $\ln 2$
+- **Ex. 2, 3** — limite $\ln 2$
+- **Ex. 2, 4.c** — $n=11$
+- **Ex. 3, 6** — $g(x)=-2\,\mathrm{e}^{x}+2\cos x+\sin x$
+- **Ex. 3, 7** — $5-2\,\mathrm{e}^{\frac{\pi}{2}}$, environ $-4{,}62$
+- **Ex. 4, 3.b** — $K\left(\frac{1}{7}\,;\frac{3}{7}\,;\frac{26}{7}\right)$
+- **Ex. 4, 4** — $H\left(-\frac{1}{5}\,;-\frac{3}{5}\,;2\right)$ ; distance $\dfrac{\sqrt{35}}{5}$, environ $1{,}18$
