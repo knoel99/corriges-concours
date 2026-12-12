@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 18 juin 2025 dure quatre heures. Elle étudie un projet de ferme de cinq éoliennes N117 de 2,4 MW. La partie commune, sur 12 points, porte sur l’implantation, la production, la rentabilité, la chaîne de puissance, le mât et la surveillance à distance. La partie spécifique ITEC, sur 8 points, étudie la vitesse du rotor, le vérin de calage et la liaison entre le moyeu et la pale. Les deux parties sont indépendantes et se rendent sur des copies séparées, avec tous les documents réponses.
@@ -16,7 +18,7 @@ L’épreuve du 18 juin 2025 dure quatre heures. Elle étudie un projet de ferme
 
 #### Solution
 
-Sur chacun des plans du DR1, tracer un cercle centré sur chaque éolienne, de rayon **2,5 fois le segment d’échelle de 200 m**. Il faut six cercles pour le projet 1 et cinq pour le projet 2. Les symboles des habitations restent hors des disques de rayon 500 m. **Les deux implantations respectent la distance minimale imposée.**
+Sur chacun des plans du DR1, tracer un cercle centré sur chaque éolienne, de rayon **2,5 fois le segment d’échelle de 200 m**. Il faut six cercles pour le projet 1 et cinq pour le projet 2. Le cercle d’E5 du projet 2 dépasse le bord nord du plan. Aucune habitation représentée ne se trouve à l’intérieur des disques. **Les deux implantations respectent donc la distance de 500 m pour les habitations du DR1.**
 
 ### Q1.2
 
@@ -40,7 +42,7 @@ Les sept critères sont favorables. Le projet réduit notamment l’emprise au s
 
 #### Solution
 
-**Le projet 2 est le plus pertinent.** Les deux projets satisfont la contrainte de distance. Le projet 2 obtient le meilleur bilan d’impact, avec un score de +7 contre −3. Sa largeur est ramenée de 1 600 à 1 100 m, ce qui réduit l’effet barrière pour les oiseaux. Il occupe moins de sol et limite l’impact visuel depuis les habitations du sud-est.
+**Le projet 2 est le plus pertinent.** D’après le DR1, les deux projets satisfont la contrainte de distance. Le projet 2 obtient le meilleur bilan d’impact, avec un score de +7 contre −3. Sa largeur est ramenée de 1 600 à 1 100 m, ce qui réduit l’effet barrière pour les oiseaux. Il occupe moins de sol et limite l’impact visuel depuis les habitations du sud-est.
 
 ## Partie 2 — L’augmentation de cette production « verte » permet-elle d’assurer l’équivalent des besoins en énergie électrique des communes environnantes ?
 
@@ -152,7 +154,7 @@ Dans les trois étiquettes à contour plein du DR5, inscrire les formes suivante
 
 **En rouge**, suivre le chemin du vent (A) vers le réseau (B).
 
-Vent → rotor à pales → arbre principal → multiplicateur (train épicycloïdal puis train classique) → génératrice → convertisseur → transformateur → réseau électrique.
+Vent → rotor à pales → arbre principal → multiplicateur (train épicycloïdal puis train classique) → génératrice (rotor puis stator) → convertisseur → transformateur → réseau électrique.
 
 **En vert**, repasser les liaisons d’information du DR5. Les deux mesures de position angulaire, celle des pales et celle de la nacelle, vont vers l’unité de contrôle-commande. Tracer aussi les quatre échanges à double sens entre cette unité et le groupe hydraulique, le système de lubrification, le convertisseur et le transformateur.
 
@@ -293,7 +295,7 @@ $$\frac{105}{10}=10{,}5$$
 
 Les 100 éoliennes sont réparties sur 20 réseaux locaux. Chaque site dispose de suffisamment d’adresses LAN et son routeur permet de transmettre les mesures par le WAN. La supervision peut identifier les données par site, puis par éolienne.
 
-Un octet non signé code les entiers de 0 à 255. Avec le codage retenu, la valeur maximale représentable est 25,5 tr·min⁻¹ et le pas est 0,1 tr·min⁻¹. La vitesse maximale réelle de 13,2 tr·min⁻¹ correspond au code 132. **L’architecture permet la supervision des vingt sites et le codage couvre la plage demandée au pas requis.**
+Un octet non signé code les entiers de 0 à 255. Avec le codage retenu, la valeur maximale représentable est 25,5 tr·min⁻¹ et le pas est 0,1 tr·min⁻¹. La vitesse maximale réelle de 13,2 tr·min⁻¹ correspond au code 132. **L’architecture permet la supervision des vingt sites et le codage couvre la plage demandée au pas requis.** La précision de la mesure dépend aussi du capteur, dont l’énoncé ne donne pas l’erreur.
 
 ## Partie spécifique — Innovation technologique et éco-conception
 
@@ -438,7 +440,7 @@ $$F_2=pS_2$$
 
 $$\boxed{F_2\approx100\ \mathrm{kN}}$$
 
-À pression égale, $S_2<S_1$ implique $F_2<F_1$. **La rentrée limite donc la capacité du vérin à fournir un effort dans les deux sens.** Si le calage peut demander jusqu’à 110 kN, les 100 kN en rentrée sont insuffisants et le calcul de $F_1$ est inutile pour ce constat. Si les 110 kN sont lus comme le plafond annoncé par le texte, la rentrée respecte ce plafond.
+À pression égale, $S_2<S_1$ implique $F_2<F_1$. **La rentrée limite donc la capacité du vérin à fournir un effort dans les deux sens.** Si le calage peut demander jusqu’à 110 kN, les 100 kN en rentrée sont insuffisants et le calcul de $F_1$ est inutile pour ce constat. Si les 110 kN sont lus comme le plafond annoncé par le texte, la rentrée respecte ce plafond. Dans ce cas, l’énoncé ne précise pas l’effort nécessaire au calage. On ne peut donc pas affirmer que 100 kN suffisent.
 
 ### QB.9
 
@@ -450,7 +452,7 @@ $$S_{\mathrm{lim}}=\frac{F_{\mathrm{lim}}}{p}$$
 
 $$\frac{110\,000}{25}=4\,400$$
 
-La surface $S_1$ dépasse cette limite de 4 400 mm². En sortie, une alimentation directe à 250 bars pourrait donc excéder le plafond. **Le choix ne peut être validé en effort dans les conditions données.**
+La surface $S_1$ vaut environ 7 854 mm², soit plus que les 4 400 mm² admissibles. En sortie, une alimentation directe à 250 bars pourrait donc excéder le plafond. **Le choix ne peut être validé en effort dans les conditions données.**
 
 ## Partie C — La liaison moyeu/pale résiste-t-elle à l’effort axial ?
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 18 juin 2025 dure 4 h. La partie commune (12 points, 2 h 30 indicatives) étudie l’implantation, la production, le financement et la surveillance d’un parc de cinq éoliennes. La partie spécifique Architecture et Construction (8 points, 1 h 30 indicative) porte sur la stabilité des fondations et le bruit. Les deux parties se traitent sur des copies séparées.
@@ -73,11 +75,11 @@ La production annuelle équivaut aux besoins de 7 227 foyers, ce qui couvre la c
 
 L’investissement $I$ est le produit de la puissance installée en kW par le coût unitaire. Les charges annuelles $M$ représentent 3 % de l’investissement. Les recettes annuelles $R$ sont le produit de la production estimée par le tarif d’achat.
 
-$$I=12\,000\times 1\,500\,\mathrm{€}$$
+$$I=12\,000\times 1\,500\,\text{euros}$$
 
 $$M=0{,}03I$$
 
-$$R=25\,000\times 100\,\mathrm{€}$$
+$$R=25\,000\times 100\,\text{euros}$$
 
 | Investissement initial | Maintenance pour un an | Recettes pour un an |
 | ---: | ---: | ---: |
@@ -166,7 +168,7 @@ Reporter dans les cases grises du DR5 les rendements du DT4.
 
 #### Solution
 
-Les cinq conversions en série donnent le rendement global suivant.
+Le rendement global est le produit des rendements des cinq blocs en série.
 
 $$\eta=\eta_p\eta_m\eta_g\eta_c\eta_t$$
 
@@ -293,9 +295,9 @@ Un octet non signé offre 256 codes, de 0 à 255. Le codage au dixième couvre d
 
 Le DTS1 donne une masse de **8,3 t par pale**, **72 t** pour la nacelle et **210 t** pour le mât. En comptant les trois pales,
 
-$$m_{\mathrm{éol}}=3m_{\mathrm{pale}}+m_{\mathrm{nacelle}}+m_{\mathrm{mât}}$$
+$$m_{\text{éol}}=3m_{\mathrm{pale}}+m_{\mathrm{nacelle}}+m_{\text{mât}}$$
 
-$$\boxed{m_{\mathrm{éol}}=306{,}9\,\mathrm{t}}$$
+$$\boxed{m_{\text{éol}}=306{,}9\,\mathrm{t}}$$
 
 ### QA.2
 
@@ -323,7 +325,7 @@ En conservant le volume avant arrondi, on obtient environ **1,175 million de kg*
 
 La charge permanente verticale est le poids de l’éolienne et de sa fondation, dirigé vers le sol.
 
-$$P_V=(m_{\mathrm{éol}}+m_{\mathrm{fond}})g$$
+$$P_V=(m_{\text{éol}}+m_{\mathrm{fond}})g$$
 
 Avec les masses en kilogrammes et après conversion en kilonewtons, on obtient
 
@@ -452,7 +454,7 @@ Ce majorant vaut **environ 44 dB(A)**, inférieur à 45 dB(A) dans le modèle en
 
 L’émergence est la différence entre le niveau ambiant et le niveau résiduel.
 
-$$E=L_{\mathrm{eq,ambiant}}-L_{\mathrm{eq,résiduel}}$$
+$$E=L_{\text{eq, ambiant}}-L_{\text{eq, résiduel}}$$
 
 Les valeurs manquantes du DRS2 sont en gras.
 

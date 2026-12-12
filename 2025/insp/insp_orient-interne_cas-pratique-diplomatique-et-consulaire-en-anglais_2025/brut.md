@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 **Problématique** : comment faire du sommet de Paris une invitation à agir pour les droits des femmes et des filles, y compris pour les États qui ne revendiquent pas une diplomatie féministe ?
 
 ## Présentation du sujet
 
-Cette quatrième épreuve d’admissibilité de la voie Orient, commune au concours interne et au troisième concours, dure trois heures, avec un coefficient 2. Toute note inférieure à 10/20 est éliminatoire. Les quatre documents du dossier servent à rédiger, au nom du ministre, trois textes en anglais : un communiqué d’environ 200 mots, des réponses à la presse d’environ 300 mots et des éléments de langage bilatéraux d’environ 300 mots. Le partenaire retenu pour l’entretien est l’Inde.
+Cette quatrième épreuve d’admissibilité de la voie Orient, commune au concours interne et au troisième concours, dure trois heures, avec un coefficient 2. Toute note inférieure à 10/20 est éliminatoire. Les quatre documents du dossier servent à rédiger, au nom du ministre, trois textes en anglais : un communiqué d’environ 200 mots, des réponses à la presse d’environ 300 mots et des éléments de langage bilatéraux d’environ 300 mots. Le partenaire retenu pour l’entretien est l’Inde. Pour les besoins du cas, on suppose que son gouvernement hésite encore à annoncer publiquement l’adoption d’une diplomatie féministe.
 
 ## Press release
 
@@ -44,7 +46,7 @@ France welcomes contributions from partners whether or not they describe their d
 
 - **Must other countries follow a French model?** No. Rights are universal; there is more than one way to uphold them. The 2023 declaration recognises that governments may be at different stages. In Paris, we also want feminist organisations to be able to tell us where government policy falls short.
 
-- **Are you announcing new funding?** I have no new figure to announce today. I have undertaken to keep France’s Support Fund for Feminist Organisations in place. Ask us whether the money reaches the groups it is intended for, and ask those groups what they have been able to do with it.
+- **Are you announcing new funding?** I have no new funding to announce today. I have undertaken to keep France’s Support Fund for Feminist Organisations in place. Ask us whether the money reaches the groups it is intended for, and ask those groups what they have been able to do with it.
 
 ## Talking points for a bilateral meeting with India’s Minister of External Affairs
 

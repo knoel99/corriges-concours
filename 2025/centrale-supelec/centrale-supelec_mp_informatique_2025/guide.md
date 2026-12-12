@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Comment choisir entre deux trains si l'un est plus rapide et l'autre moins cher ? L'épreuve ne fixe pas de conversion entre argent et temps. Elle demande de conserver **tous les compromis que l'on ne peut améliorer sur un critère sans perdre sur un autre**. La difficulté algorithmique est de repérer le plus tôt possible les solutions qu'il est inutile de prolonger.
@@ -14,8 +16,6 @@ Comment choisir entre deux trains si l'un est plus rapide et l'autre moins cher 
 - **IV, Q35–Q42.** Adapter Dijkstra. L'unité de travail n'est plus le sommet seul, mais un sommet **avec un poids**. La preuve porte sur les préfixes de chemins optimaux.
 
 Sur les 4 heures, une répartition possible est de garder 35 minutes pour I, 50 pour II, 75 pour III, 65 pour IV et 15 pour la relecture. Les premières fonctions, la lecture de la figure 3 et Q35 sont des points d'entrée rapides. Q18, Q25 et Q40 méritent un raisonnement écrit au brouillon. III et IV sont indépendantes : un blocage sur les automates ne doit pas empêcher d'aborder le graphe.
-
-Les solutions ci-dessous utilisent les données du texte extrait. Lorsque les flèches d'un dessin ne sont pas conservées, on sépare les conséquences certaines de celles qui exigeraient une lecture du dessin original.
 
 ## Partie I — Une file de priorité
 
@@ -165,7 +165,7 @@ Le pli gauche insère les éléments dans l'ordre de lecture de `l`. À la vidan
 
 #### Solution
 
-Si l'entrée est strictement décroissante, la nouvelle feuille est chaque fois plus petite que la racine en place. Elle devient racine avec **un seul enfant**, l'ancien tas. À la fin de la construction on a une chaîne. Chaque suppression dévoile le maillon suivant et coûte un temps constant : ce cas coûte $O(n)$. Aucune exécution sur $n$ éléments ne peut coûter moins que la production des $n$ cellules de sortie, d'où **$\Theta(n)$ dans le meilleur cas**.
+Si l'entrée est strictement décroissante, la première insertion crée une feuille. À partir de la deuxième insertion, la nouvelle feuille est chaque fois plus petite que la racine en place. Elle devient racine avec **un seul enfant**, l'ancien tas. À la fin de la construction on a une chaîne. Chaque suppression dévoile le maillon suivant et coûte un temps constant : ce cas coûte $O(n)$. Aucune exécution sur $n$ éléments ne peut coûter moins que la production des $n$ cellules de sortie, d'où **$\Theta(n)$ dans le meilleur cas**.
 
 > [!METHODE]
 > Pour un meilleur cas exact, fournir à la fois une famille d'entrées réalisant la borne supérieure et une borne inférieure indépendante des entrées.
@@ -441,31 +441,39 @@ Prenons $L=L_2\cup\{a\}$. Tous les anciens mots commencent par $a$ et sont plus 
 
 #### Solution
 
-Écrivons $R_{ij}$ pour l'union des lettres des transitions orientées de $i$ vers $j$, avec $R_{ij}=\varnothing$ s'il n'y en a pas. On note $+$ l'union. La nouvelle entrée $e$ mène par $\varepsilon$ à **chacun** des deux initiaux 0 et 1. Le seul arc vers la nouvelle sortie $f$ provient de 2 et porte $\varepsilon$.
+Écrivons $R_{ij}$ pour l'union des lettres des transitions orientées de $i$ vers $j$, avec $R_{ij}=\varnothing$ s'il n'y en a pas. On note $+$ l'union. La figure 4 donne trois transitions, de 0 vers 1 sur $c$, de 1 vers 2 sur $a$ et de 2 vers 1 sur $c$.
+
+La nouvelle entrée $e$ mène par $\varepsilon$ à **chacun** des deux initiaux 0 et 1. Le seul arc vers la nouvelle sortie $f$ provient de 2 et porte $\varepsilon$.
 
 **Supprimer 0.** Pour $i,j\in\{1,2\}$, qui peuvent être égaux, les nouvelles étiquettes sont
 
 $$S_{ij}=R_{ij}+R_{i0}R_{00}^*R_{0j}.$$
 
-Il reste aussi à actualiser les accès depuis $e$. L'accès direct à 1 existe déjà, contrairement à l'accès direct à 2 :
+Les états 1 et 2 n'ont aucun arc vers 0. Les seules transitions entre ces deux états restent celles d'étiquettes $S_{12}=a$ et $S_{21}=c$.
 
-$$\begin{aligned}
-U_1&=\varepsilon+R_{00}^*R_{01},\\
-U_2&=R_{00}^*R_{02}.
-\end{aligned}$$
+Notons $U_j$ l'étiquette de l'arc de $e$ vers $j$ après cette élimination. Depuis $e$, on peut aller directement en 1 ou passer par 0. Il n'y a encore aucun arc de $e$ vers 2. On obtient donc
 
-**Supprimer 1.** Pour atteindre 2 depuis l'entrée, on peut y aller sans 1 ou passer par 1. De même, une boucle en 2 peut être obtenue en faisant un détour par 1 :
+$$
+\begin{aligned}
+U_1&=\varepsilon+c,\\
+U_2&=\varnothing.
+\end{aligned}
+$$
 
-$$\begin{aligned}
-V&=U_2+U_1S_{11}^*S_{12},\\
-B&=S_{22}+S_{21}S_{11}^*S_{12}.
-\end{aligned}$$
+**Supprimer 1.** Il n'y a pas de boucle en 1. Pour atteindre 2 depuis $e$, on prolonge l'accès à 1 par la lettre $a$. Pour revenir de 2 à 2, on lit $c$ puis $a$. Les deux nouvelles étiquettes sont donc
 
-**Supprimer 2.** On arrive par $V$, on boucle zéro ou plusieurs fois selon $B$, puis on sort par $\varepsilon$. L'expression obtenue est donc
+$$
+\begin{aligned}
+V&=U_2+U_1S_{11}^*S_{12}\\
+ &= (\varepsilon+c)a,\\
+B&=S_{22}+S_{21}S_{11}^*S_{12}\\
+ &=ca.
+\end{aligned}
+$$
 
-$$\boxed{VB^*}$$
+**Supprimer 2.** On arrive par $V$, on boucle zéro ou plusieurs fois selon $B$, puis on sort par $\varepsilon$. L'expression $VB^*$ obtenue pour $L(A_1)$ est donc
 
-Les seuls symboles à substituer dans cette réponse sont les $R_{ij}$ du dessin initial. Le texte extrait conserve $a,c,c$ mais non les flèches. La légende fixe les initialisations et la terminaison, pas le sens de ces trois transitions ; donner une expression développée en $a,c$ imposerait cette information supplémentaire.
+$$\boxed{(\varepsilon+c)a(ca)^*}$$
 
 > [!PIEGE]
 > Une transition absente se note $\varnothing$, pas $\varepsilon$. L'absence de boucle autorise tout de même zéro tour, car $\varnothing^*=\{\varepsilon\}$.
@@ -519,27 +527,28 @@ Si $\breve L$ est régulier, on peut en prendre le complémentaire dans $\Sigma^
 
 ### Q31
 > [!INDICATION]
-> Commencer par le cas du terminal, indépendamment du sens des arcs effacés. Pour les autres états, traiter les lettres dans l'ordre $a<b<c$.
+> Repérer d'abord les transitions qui partent du terminal. Pour chaque transition conservée, chercher les lettres plus grandes que son étiquette dans l'ordre $a<b<c$.
 
 > [!INDICATION]
-> Une transition d'une lettre plus grande peut déjà exister avec les mêmes extrémités : décider dans quelle catégorie elle doit alors apparaître.
+> Sur les deux arcs qui relient 1 et 2, vérifier le sens de chaque flèche avant d'ajouter les marques.
 
 #### Solution
 
-Les initiaux de $\breve A_1^M$ sont toujours **0 et 1**, et **2** est terminal. On décrit l'automate par les lettres de ses arcs pour chaque couple d'états. Comme en Q27, $R_{ij}$ est l'ensemble des lettres allant de $i$ vers $j$ avant transformation.
+Les initiaux de $\breve A_1^M$ sont toujours **0 et 1**, et **2** est le seul terminal.
 
-- **Depuis 2**, effacer les anciennes sorties. Mettre exactement trois boucles, sur $a,b,c$, toutes marquées.
-- **Depuis 0 ou 1**, une ancienne transition sur $c$ ne crée aucune transition, car $c$ est maximale. Une ancienne transition sur $a$ crée ou marque, aux mêmes extrémités, les transitions sur $b$ et sur $c$. Elle conserve la transition sur $a$ non marquée.
+- **Depuis 2**, on supprime le retour $2\xrightarrow{c}1$. On met exactement trois boucles, sur $a,b,c$, toutes marquées.
+- **Depuis 0**, on garde $0\xrightarrow{c}1$ sans marque. Aucune lettre n'est strictement supérieure à $c$.
+- **Depuis 1**, on garde $1\xrightarrow{a}2$ sans marque. On ajoute deux transitions marquées de 1 vers 2, sur $b$ et sur $c$.
 
-Plus précisément, pour $i\in\{0,1\}$ et $j\in\{0,1,2\}$, posons $B_{ij}=\{b,c\}$ si $a\in R_{ij}$ et $B_{ij}=\varnothing$ sinon : les seules lettres initialement visibles sont $a$ et $c$.
+Voici l'ensemble des transitions de l'automate obtenu.
 
 | De | Vers | Non marqué | Marqué |
 |---|---|---|---|
-| $i=0,1$ | $j=0,1,2$ | $R_{ij}\setminus B_{ij}$ | $B_{ij}$ |
-| $2$ | $0,1$ | rien | rien |
-| $2$ | $2$ | rien | $a,b,c$ |
+| $0$ | $1$ | $c$ | $\varnothing$ |
+| $1$ | $2$ | $a$ | $b,c$ |
+| $2$ | $2$ | $\varnothing$ | $a,b,c$ |
 
-Cette représentation donne toute la transformation, en laissant le sens des anciennes flèches comme donnée de la figure 4 non lisible. Si un ancien $c$ est parallèle à un $a$ de même sens depuis un non-terminal, il figure dans la colonne **marqué** : sa présence avant la transformation ne l'empêche pas de témoigner d'une augmentation.
+Par exemple, en partant de 1, le mot $a$ atteint le terminal sans franchir de marque. Il est refusé. Le mot $b$ utilise une transition marquée dès la première lettre et $aa$ utilise une boucle marquée pour la seconde. Ces deux mots sont acceptés.
 
 ### Q32
 > [!INDICATION]
@@ -594,32 +603,33 @@ On insère `((temps, correspondances, prix), v)`. Comme l'ordre prédéfini est 
 > Tenir deux colonnes : les entrées en attente dans la file et les poids déjà acceptés dans `d`. Une entrée enfilée n'est pas encore un poids accepté.
 
 > [!INDICATION]
-> Utiliser les trajets à deux ou trois arcs de la figure 3 pour vérifier les sens utiles de la figure 6. Pour départager deux priorités de même durée, regarder la composante centrale avant le prix.
+> À chaque extraction acceptée, suivre toutes les flèches sortantes de la figure 6. Pour départager deux priorités de même durée, regarder la composante centrale avant le prix.
 
 #### Solution
 
-Notons $v:(T,C,P)$ une entrée. À la fin du tour 4, les poids à un arc pour aller en 2 et en 4 sont encore en file. Les arcs utiles aux premières extractions se vérifient malgré la disparition des flèches :
+Notons $v:(T,C,P)$ une entrée. À la fin du tour 4, les poids à un arc pour aller en 2 et en 4 sont encore en file.
 
-- Le trajet (g) de poids $(4,1,120)$ utilise deux arcs. Il ne passe pas par 1 ni par 3, qui ont déjà été développés sans produire ce poids ; par 4, son premier arc consommerait déjà les 4 heures. Il passe donc par 2 puis emprunte $(1,32)$ vers 5.
-- De même (e), de poids $(5,1,90)$, ne peut passer par 2 : le complément à $(3,0,88)$ serait un arc de 2 heures à 2 euros, absent des étiquettes. Il passe donc par 4 puis emprunte $(1,6)$ vers 5.
-- Pour (f), de poids $(5,2,100)$, le premier arc vers 4 laisserait une seule heure pour deux arcs. Les développements des trajets par 1 et par 3 ne fournissent pas non plus ce trajet : notamment, par 1 puis 3, on obtient $(4,2,110)$ à l'arrivée. Par 2, il reste 2 heures et 12 euros pour deux arcs, soit les deux étiquettes $(1,6)$. Le trajet est donc $0\to2\to4\to5$.
+**Tour 5.** On retire $2:(3,0,88)$. La case de 2 est vide, donc `d.(2)` devient `[(3,0,88)]`. Les trois arcs sortant de 2 sur la figure 6 donnent les insertions suivantes.
 
-Une autre étiquette, **3 heures, 5 euros**, n'a pas d'extrémités lisibles. Elle ne peut partir de 0, 1 ou 3 : son prolongement aurait déjà été produit et n'apparaît pas dans l'état donné. On isole sa contribution sans l'inventer.
+| Arc | Durée et prix de l'arc | Entrée ajoutée |
+|---|---|---|
+| $2\to 3$ | 3 h et 5 euros | $3:(6,1,93)$ |
+| $2\to 4$ | 1 h et 6 euros | $4:(4,1,94)$ |
+| $2\to 5$ | 1 h et 32 euros | $5:(4,1,120)$ |
 
-**Tour 5.** On retire $2:(3,0,88)$. La case de 2 est vide : `d.(2)` devient `[(3,0,88)]`. On ajoute $4:(4,1,94)$ et $5:(4,1,120)$. Si l'arc $(3,5)$ part de 2 vers $x$, on ajoute aussi $x:(6,1,93)$.
+Le poids $(6,1,93)$ est déjà dominé par $(3,0,6)$ en 3. Il entre tout de même dans la file, car le test de la ligne 6 se fait **à l'extraction**.
 
-**Tour 6.** Parmi les entrées de durée 4, $4:(4,0,84)$ a zéro correspondance et passe la première. Elle est acceptée : `d.(4)` devient `[(4,0,84)]`. On ajoute $5:(5,1,90)$. Si l'arc $(3,5)$ part de 4 vers $x$, on ajoute aussi $x:(7,1,89)$.
+**Tour 6.** Parmi les entrées de durée 4, $4:(4,0,84)$ a zéro correspondance et passe la première. Elle est acceptée et `d.(4)` devient `[(4,0,84)]`. Le seul arc issu de 4 mène à 5 en 1 h pour 6 euros. On ajoute donc $5:(5,1,90)$.
 
 **Tour 7.** À durée 4, les priorités à une correspondance passent avant $(4,2,110)$ ; entre $(4,1,94)$ et $(4,1,120)$, la première passe d'abord. On retire donc $4:(4,1,94)$. En 4 on dispose déjà de $(4,0,84)$, qui ne coûte ni plus de temps, ni plus de correspondances, ni plus d'argent. **Rejet : aucun ajout et aucune modification de `d`.**
 
-Pour contrôler le calcul, la partie certaine de la file après ces trois tours est :
+Après ces trois tours, seules les cases de 2 et de 4 ont changé. La file contient encore huit entrées.
 
 | Sommet | Priorités encore en file |
 |---|---|
-| 5 | $(4,1,120)$ ; $(4,2,110)$ ; $(5,1,40)$ ; $(5,1,50)$ ; $(5,1,90)$ ; $(6,0,60)$ |
+| 5 | $(4,1,120)$, $(4,2,110)$, $(5,1,40)$, $(5,1,50)$, $(5,1,90)$, $(6,0,60)$ |
+| 3 | $(6,1,93)$ |
 | 4 | $(6,1,120)$ |
-
-Il s'y ajoute uniquement l'éventuelle entrée isolée au tour 5 ou 6. L'ambiguïté sur l'arc $(3,5)$ ne change ni le tableau `d` ni les trois décisions d'acceptation ou de rejet.
 
 ### Q37
 > [!INDICATION]

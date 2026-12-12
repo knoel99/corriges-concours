@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de 2I2D, enseignement spécifique Énergies et environnement, étudie le Manta, un bateau conçu pour collecter et valoriser les déchets plastiques en mer. Elle dure quatre heures. La partie commune vaut 12 points et porte sur la dépollution, la collecte, le bilan énergétique et économique du transit et le choix du matériau de coque. La partie spécifique vaut 8 points et étudie la valorisation des déchets, la propulsion et la régulation du chauffage. Les deux parties sont indépendantes.
@@ -56,6 +58,8 @@ Le DT2 donne trois autres exigences principales.
 - **Limiter l’empreinte carbone** du bateau, en utilisant au maximum la force du vent pour la propulsion et en produisant de l’électricité à bord.
 - **Sensibiliser les populations** à l’état des océans, notamment en recevant du public à quai pour des conférences et des activités pédagogiques.
 
+La mise en situation précise aussi que le Manta doit **accueillir des scientifiques** pour localiser les nappes de déchets, les quantifier et les caractériser. Le DT3 prévoit à cet effet un laboratoire pour 8 à 10 chercheurs.
+
 ### Q1.4
 
 #### Solution
@@ -102,24 +106,28 @@ $$
 
 #### Solution
 
-Le produit de la densité surfacique $\sigma_d$ et de la surface ratissée par heure donne la masse horaire.
+Le produit de la densité surfacique $\sigma_d$ et de la surface ratissée par heure donne le débit massique $q_m$.
 
 $$
-M_h = \sigma_d S_R
-$$
-
-$$
-M_h = 250 \times 0{,}269265\ \mathrm{kg\,h^{-1}}
+q_m = \sigma_d S_R
 $$
 
 $$
-\boxed{M_h \approx 67{,}3\ \mathrm{kg\,h^{-1}}}
+q_m = 250 \times 0{,}269265\ \mathrm{kg\,h^{-1}}
 $$
 
-Le DT4 indique 20 h de collecte de surface par jour. En notant $t_c$ cette durée, le produit $M_h t_c$ donne la masse quotidienne en kilogrammes.
+$$
+M_h = q_m \times 1\ \mathrm{h}
+$$
 
 $$
-M_j = M_h t_c
+\boxed{M_h \approx 67{,}3\ \mathrm{kg}}
+$$
+
+Le DT4 indique 20 h de collecte de surface par jour. En notant $t_c$ cette durée, le produit $q_m t_c$ donne la masse quotidienne en kilogrammes.
+
+$$
+M_j = q_m t_c
 $$
 
 $$
@@ -276,7 +284,7 @@ $$
 $$
 
 $$
-\boxed{\mathrm{Cons}_{\mathrm{fioul}} = 23\,650\ \text{€}}
+\boxed{\mathrm{Cons}_{\mathrm{fioul}} = 23\,650\ \text{euros}}
 $$
 
 ### Q3.7
@@ -316,7 +324,7 @@ G_{\mathrm{transit}} = m_{\text{évitée}}\,C_{\mathrm{fioul}}
 $$
 
 $$
-\boxed{G_{\mathrm{transit}} = 15\,480\ \text{€}}
+\boxed{G_{\mathrm{transit}} = 15\,480\ \text{euros}}
 $$
 
 ### Q3.9
@@ -376,11 +384,11 @@ On donne $+1$ aux caractéristiques favorables à la coque, dont la faible masse
 
 Le DTS1 signale trois exigences majeures.
 
-- **Respecter les normes et réglementations** européennes sur les émissions atmosphériques.
+- **Respecter les normes et réglementations** européennes « terrestres » sur les émissions atmosphériques.
 - **Être certifié pour la navigation** hauturière.
 - **Produire le moins de résidus solides possible**.
 
-Les familles **Risque** (35 points sur 100) et **Environnemental** (30 points) sont les plus pondérées. La première privilégie la sécurité à bord (20) et la présence d’équipements déjà certifiés (15). Dans la seconde, l’absence de résidus a le poids le plus élevé (15), devant l’absence de fumées (10) et l’adaptation aux déchets organiques (5). La technique (25) et l’économie (10) complètent la comparaison.
+Les familles **Risque** (35 points sur 100) et **Environnemental** (30 points) sont les plus pondérées. Le DTS1 fait de la sécurité à bord une priorité, ce qui justifie les 20 points de ce critère. Le recours à des équipements déjà certifiés (15) facilite l’obtention de la certification pour la navigation. La réduction des résidus solides justifie le poids de 15 accordé à leur absence. Les contraintes sur les émissions expliquent les 10 points accordés à l’absence de fumées, contre 5 pour l’adaptation aux déchets organiques. La technique (25) et l’économie (10) complètent la comparaison.
 
 ### QA.2
 
@@ -452,7 +460,7 @@ $$
 \boxed{N_D \approx 1{,}52\ \mathrm{t\,j^{-1}}}
 $$
 
-Le seuil se situe **au voisinage de la borne basse** de la plage annoncée de 1,5 à $3\ \mathrm{t\,j^{-1}}$. Lorsque la collecte est exactement à cette borne, le modèle donne $60\ \mathrm{kg\,h^{-1}}$, soit une puissance électrique d’environ 56 kW d’après la courbe. La puissance cible de 57 kW est atteignable dès que le débit franchit le seuil.
+Avec une lecture graphique arrondie à $60\ \mathrm{kg\,h^{-1}}$, on obtient $3 \times 60/120 = 1{,}5\ \mathrm{t\,j^{-1}}$. À cette précision, le seuil coïncide avec la **borne basse de la plage de collecte** de 1,5 à $3\ \mathrm{t\,j^{-1}}$. L’interpolation donne environ 56 kW à cette borne. Les 57 kW sont donc accessibles dès que la collecte dépasse légèrement le minimum prévu.
 
 ### QA.6
 
@@ -475,17 +483,17 @@ $$
 La puissance utile est répartie entre les deux hélices.
 
 $$
-P_{\mathrm{hélice}} = \frac{V_{\mathrm{bateau}}F_p}{2}
+P_{\text{hélice}} = \frac{V_{\mathrm{bateau}}F_p}{2}
 $$
 
 $$
-P_{\mathrm{hélice}} \approx \frac{4{,}11 \times 55\,000}{2}\ \mathrm{W}
+P_{\text{hélice}} \approx \frac{4{,}11 \times 55\,000}{2}\ \mathrm{W}
 $$
 
 La valeur obtenue justifie les **113 kW par hélice** donnés par le DRS4. On remonte ensuite la chaîne de puissance en divisant par les rendements.
 
 $$
-P_{\mathrm{moteur}} = \frac{P_{\mathrm{hélice}}}{\eta_2\,\eta_{\mathrm{hélice}}}
+P_{\mathrm{moteur}} = \frac{P_{\text{hélice}}}{\eta_2\,\eta_{\text{hélice}}}
 $$
 
 $$
@@ -512,7 +520,7 @@ Les panneaux photovoltaïques délivrent une tension continue de 150 V sur le DR
 
 #### Solution
 
-De gauche à droite, entourer le **symbole 2**, sectionneur porte-fusible avec des fusibles de protection contre les surintensités, et le **symbole 4**, disjoncteur magnétothermique. Le déclenchement thermique protège contre les surcharges et le déclenchement magnétique contre les courts-circuits. Les appareils doivent être adaptés à la tension continue et aux courants du circuit. Le symbole 3 indique un déclenchement différentiel. Un disjoncteur différentiel peut aussi convenir s’il assure la coupure des surcharges et des courts-circuits sur le bus continu.
+De gauche à droite, entourer le **symbole 2**, interrupteur-sectionneur à fusibles, et le **symbole 4**, disjoncteur magnétothermique. Les fusibles choisis doivent protéger à la fois contre les surcharges et les courts-circuits. Sur le disjoncteur, le déclenchement thermique protège contre les surcharges et le déclenchement magnétique contre les courts-circuits. Les appareils doivent être adaptés à la tension continue et aux courants du circuit. La fonction différentielle du symbole 3 ne suffit pas à assurer ces deux protections.
 
 ### QB.4
 
@@ -521,11 +529,11 @@ De gauche à droite, entourer le **symbole 2**, sectionneur porte-fusible avec d
 Le moteur est de classe **IE3, « Rendement Premium »** selon le DTS3. Le rendement de $0{,}96$ utilisé dans le DRS4 traduit de faibles pertes électriques et mécaniques à son niveau. Le rendement de la chaîne aval entre son entrée électrique et la puissance utile à l’avancement est le produit des rendements du moteur, de la transmission et de l’hélice.
 
 $$
-\eta_{\mathrm{chaîne}} = \eta_{\mathrm{moteur}}\,\eta_2\,\eta_{\mathrm{hélice}}
+\eta_{\text{chaîne}} = \eta_{\mathrm{moteur}}\,\eta_2\,\eta_{\text{hélice}}
 $$
 
 $$
-\boxed{\eta_{\mathrm{chaîne}} \approx 65{,}5\ \%}
+\boxed{\eta_{\text{chaîne}} \approx 65{,}5\ \%}
 $$
 
 **Le moteur est efficace.** Sur cette chaîne, l’hélice est le maillon dont le rendement est le plus faible.
@@ -563,7 +571,7 @@ La commande n’admet que deux états dans le DTS4, **0** pour le chauffage à l
 
 #### Solution
 
-La courbe de température intérieure oscille **entre environ 18 et 20 °C** pendant les cycles de chauffage, autour de **19 °C**. Son minimum est supérieur au seuil de **16 °C**. Autour de midi, le chauffage reste à l’arrêt pendant une période où la température extérieure est plus douce. **Les deux exigences sont satisfaites pour la journée d’hiver simulée.**
+La courbe de température intérieure oscille **entre environ 18 et 20 °C** pendant les cycles de chauffage. Sur les cycles du matin et du soir, les écarts de part et d’autre de 19 °C se compensent approximativement au cours du temps. On estime donc la moyenne en période de chauffe à **19 °C**. Le minimum journalier, voisin de 18 °C, est supérieur au seuil de **16 °C**. Autour de midi, le chauffage reste à l’arrêt pendant une période où la température extérieure est plus douce. **Les deux exigences sont satisfaites pour la journée d’hiver simulée**, à la précision du graphique.
 
 ## Partie D — Conclusion
 

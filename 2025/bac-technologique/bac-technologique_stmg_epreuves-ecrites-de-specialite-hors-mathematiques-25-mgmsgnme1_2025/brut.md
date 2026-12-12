@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de management, sciences de gestion et numérique dure quatre heures. Elle étudie Bébé Serein, une SAS qui vend des couches jetables fabriquées en France et lance en 2024 un lait infantile biologique. Les onze questions portent sur son modèle économique (35 points sur 100), sa diversification (30 points) et les liens entre son engagement éthique et sa performance (35 points).
@@ -36,6 +38,8 @@ L’épreuve de management, sciences de gestion et numérique dure quatre heures
 Bébé Serein fait fabriquer ses couches par deux industriels français. L’entreprise les vend directement aux parents sur son seul site, par abonnement sans engagement, et les expédie depuis les régions de fabrication. Ce système limite les coûts liés aux intermédiaires de distribution. Le renouvellement des abonnements apporte des recettes régulières (documents 1 à 3).
 
 Le modèle répond à plusieurs attentes. Pour les parents sensibles au prix, le colis à 55 € correspond à 0,23 € par couche en taille 1 et la livraison est gratuite en France. Les échantillons gratuits proposés dans 6 000 pharmacies partenaires facilitent l’essai. La livraison mensuelle fait gagner du temps et réduit le risque de manquer de couches. L’abonnement permet de changer de taille, de suspendre les livraisons ou de résilier à tout moment. La fabrication française et les contrôles de qualité répondent aux préoccupations de proximité et de sécurité (documents 1 à 3).
+
+Face à la demande croissante des parents pour un lait infantile bio et local, Bébé Serein étend en mars 2024 sa formule d’abonnement au lait produit en Vendée (document 1 et introduction du dossier 1).
 
 **Le modèle est donc adapté à une partie importante de la clientèle.** Plus de 100 000 clients sont abonnés en Europe en 2024 selon l’énoncé. Le prix d’un colis reste un frein possible pour les ménages les plus modestes et le jetable répond moins bien aux attentes des familles qui privilégient le réutilisable (documents 5 et 7).
 
@@ -160,7 +164,7 @@ et distribuées en circuit court inscrit des critères environnementaux dans les
 achats. Les équipes et les parents ont bien accueilli cette décision. Pour Bébé
 Serein, les contrôles indépendants et l’usage de ses couches en maternité
 peuvent renforcer la confiance des familles et la valeur perçue du produit.
-Cette confiance peut favoriser la fidélité et les ventes, créant une valeur économique.
+Leur fidélisation accroît le bénéfice si elle génère plus de chiffre d’affaires que de charges.
 
 ## Bilan
 

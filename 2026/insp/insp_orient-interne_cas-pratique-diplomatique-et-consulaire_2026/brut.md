@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Nairobi, novembre 2026. Après l’ajournement des négociations de Genève sans accord sur un texte, la délégation française prépare un communiqué, des réponses à la presse internationale et un entretien avec l’ambassadeur saoudien.

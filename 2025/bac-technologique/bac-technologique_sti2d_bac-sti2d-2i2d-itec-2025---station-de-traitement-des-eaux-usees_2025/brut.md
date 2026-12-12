@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 10 septembre 2025 (25-2D2IDITECME3) dure 4 h. La partie commune vaut 12 points et porte sur l’implantation et le fonctionnement de la station de traitement des eaux usées de la Feyssine. La partie spécifique ITEC vaut 8 points et porte sur la poche de raclage et les mécanismes d’un dégrilleur pour refus grossiers.
@@ -97,6 +99,8 @@ On additionne les cinq postes signés de chaque colonne du DR2. Les nombres ci-d
 | Type 2, avec digestion | $760\,000+1\,284\,700+9\,767-1\,059\,200-106\,000$ | **889 267** |
 
 **La digestion réduit le bilan annuel de 391 338 kg éq. CO₂, soit environ 30,6 %.** Le biogaz injecté, la valorisation des boues séchées comme combustible et la diminution des trajets de transport compensent les émissions supplémentaires liées aux consommations d’électricité et de gaz.
+
+La digestion réduit aussi les nuisances olfactives pour les riverains et la vente du biogaz filtré peut procurer une recette à la station.
 
 ## Partie 3 — Comment la maîtrise de l’information permet de garantir la sécurité des personnes ?
 
@@ -238,7 +242,7 @@ Pour un poids de 200 000 N, on obtient **$\sigma_{\mathrm{sol}}=20\,000\ \mathrm
 
 #### Solution
 
-**L’installation de la torchère est pertinente et compatible avec la capacité portante du sol étudiée.** La combustion du méthane excédentaire le transforme en dioxyde de carbone et en eau. Elle réduit l’effet de serre du rejet par rapport à l’émission directe de ce méthane.
+**L’installation de la torchère est pertinente et compatible avec la capacité portante du sol étudiée.** La combustion complète du méthane excédentaire le transforme en dioxyde de carbone et en eau. Le méthane ayant un pouvoir de réchauffement bien supérieur à celui du CO₂, cette combustion réduit l’impact climatique du rejet par rapport à l’émission directe de méthane.
 
 ## Partie enseignement spécifique — Innovation technologique et éco-conception
 
@@ -464,7 +468,7 @@ La fonction arccosinus donne **$\alpha\simeq 62{,}8^\circ$**. L’angle de bascu
 
 #### Solution
 
-Le contrepoids de masse $m=65\ \mathrm{kg}$ exerce un poids de norme
+Le poids du contrepoids de masse $m=65\ \mathrm{kg}$ s’applique en $G$ et a pour norme
 
 $$
 P=mg

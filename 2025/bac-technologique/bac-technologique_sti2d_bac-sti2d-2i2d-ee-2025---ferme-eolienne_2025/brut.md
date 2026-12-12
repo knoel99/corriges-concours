@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve 2I2D du 18 juin 2025, enseignement spécifique Énergies et environnement, dure 4 h. Elle porte sur un parc de cinq éoliennes de 2,4 MW chacune. La partie commune (12 points, 2 h 30 indicatives) étudie le choix de l’implantation, la production annuelle, le financement, la chaîne de puissance, la résistance du mât et la télésurveillance. La partie spécifique (8 points, 1 h 30 indicative) étudie le point de fonctionnement, l’orientation de la nacelle et le couplage au réseau. Les deux parties sont indépendantes et se traitent sur des copies séparées.
@@ -336,7 +338,7 @@ Les piliers principalement concernés sont **l’environnemental** (moins de res
 
 #### Solution
 
-Sur le DR8, le masque 255.255.255.0 impose le réseau 210.119.73.0/24. Le serveur occupe l’adresse 210.119.73.5 et le routeur côté LAN occupe 210.119.73.1. Chaque éolienne doit recevoir une adresse d’hôte distincte sur ce même réseau. Une attribution possible est donnée ci-dessous.
+Sur le DR8, le serveur occupe l’adresse 210.119.73.5 et le routeur côté LAN occupe 210.119.73.1. Appliquer le masque 255.255.255.0 à chacune de ces adresses revient à conserver les trois premiers octets et à mettre le dernier à zéro. On obtient ainsi le réseau 210.119.73.0/24. Chaque éolienne doit recevoir une adresse d’hôte distincte sur ce même réseau. Une attribution possible est donnée ci-dessous.
 
 | Éolienne | Adresse IPv4 |
 |---|---|

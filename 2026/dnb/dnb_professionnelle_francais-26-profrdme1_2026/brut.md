@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 La dictée de la série professionnelle dure 20 minutes et est notée sur 10 points. La page de garde indique un coefficient de 2. Le passage de Monica Sabolo part d’une image où Ignacio tient une pieuvre et évoque les récits de navires engloutis et de marins imprudents que cette scène rappelle à la personne qui raconte.

@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 2I2D Nouvelle-Calédonie SIN 2025 - Centre Aquatique Balsan’éo 2025 · Corrigé guidé
+# Bac technologique STI2D — 2I2D Nouvelle-Calédonie SIN 2025 - Centre Aquatique Balsan’éo · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -60,7 +62,7 @@ La longueur finale de chaque barre du DT1 indique le niveau retenu pour la cible
 
 ## Partie 2 — Comment répondre à la performance de l’objectif HQE sur la gestion de l’énergie ?
 
-Cette partie établit la puissance de chauffage à partir des pertes par les parois et par la ventilation, puis estime la part couverte par le soleil. **Rappel de cours.** Pour une paroi, $U$ s’exprime par mètre carré et par kelvin. Le produit par la surface donne une déperdition en W·K⁻¹ et le produit par l’écart de température donne une puissance en watts.
+Cette partie établit la puissance de chauffage à partir des pertes par les parois et par la ventilation, puis estime la part couverte par le soleil. **Rappel de cours.** Pour une paroi, $U$ s’exprime en watts par mètre carré et par kelvin. Le produit de $U$ par la surface donne une déperdition en W·K⁻¹. On multiplie cette déperdition par l’écart de température pour obtenir la puissance perdue en watts.
 
 ### Q2.1
 
@@ -360,7 +362,7 @@ $$
 La case inférieure correspond à l’insufflation d’air neuf après l’échangeur. On additionne $32\,000$ et $48\,000$.
 
 $$
-\boxed{Q_{\mathrm{insufflé}}=80\,000\ \mathrm{m^3\cdot h^{-1}}}
+\boxed{Q_{\text{insufflé}}=80\,000\ \mathrm{m^3\cdot h^{-1}}}
 $$
 
 > [!METHODE]
@@ -519,7 +521,7 @@ Le masque /26 comporte 26 bits à 1 suivis de 6 bits à 0. Les 24 premiers bits 
 Les six bits d’hôte donnent $2^6$ combinaisons. En retirant l’adresse de réseau et l’adresse de diffusion, il reste $2^6-2$ adresses attribuables.
 
 $$
-\boxed{N_{\mathrm{hôtes}}=62}
+\boxed{N_{\text{hôtes}}=62}
 $$
 
 Les six bits disponibles sur le dernier octet fixent la taille du bloc à 64. Une adresse du DTS2 telle que celle de l’automate de traitement d’eau ARM02 a pour dernier octet 7. Elle se trouve donc dans le bloc dont le dernier octet varie de 0 à 63, le premier bloc de `192.20.1.0/24`. **La plage attribuable sur DRS1 va de `192.20.1.1` à `192.20.1.62` incluses.**
@@ -596,7 +598,7 @@ $$
 Le champ longueur compte les octets `01 03 02 19 25`. Pour la mesure, DTS3 fixe une lecture par octet. On convertit `0x19` en 25 pour les degrés entiers et `0x25` en 37 pour la partie décimale. Le nombre transmis est donc $25{,}37\ ^\circ\mathrm{C}$.
 
 > [!METHODE]
-> Vérifiez la longueur déclarée puis le compteur de données. Le premier porte sur les octets encore à lire dans le message, le second sur les seuls octets de valeur.
+> Vérifiez le champ de longueur puis le compteur de données. Le premier porte sur les octets encore à lire dans le message, le second sur les seuls octets de valeur.
 
 ### QA.7
 
@@ -618,7 +620,7 @@ La sonde transforme la température en résistance et le pont diviseur transform
 
 #### Solution
 
-On part de $25\ ^\circ\mathrm{C}$ sur l’axe des températures du DTS4 et on suit la verticale jusqu’à la courbe. L’intersection se trouve à hauteur de la graduation $10\,000\ \Omega$. **La résistance de la CTN vaut environ $10\ \mathrm{k\Omega}$.** La pente décroissante de la courbe correspond au coefficient de température négatif annoncé.
+On part de $25\ ^\circ\mathrm{C}$ sur l’axe des températures du DTS4 et on suit la verticale jusqu’à la courbe. L’intersection se trouve à hauteur de la graduation $10\,000\ \Omega$. **La résistance de la CTN vaut environ $10\ \mathrm{k\Omega}$.** La pente négative de la courbe correspond au coefficient de température négatif annoncé.
 
 ### QB.2
 
@@ -675,11 +677,11 @@ La température initiale est sous le seuil bas, donc le chauffage démarre à 10
 
 ```text
 Y (%)
-100 |────────────────┐       ┌───────┐       ┌──
-    |                │       │       │       │
-  0 |                └───────┘       └───────┘
-    +----------------|-------|-------|-------|----> t
-    0                t1      t2      t3      t4
+100 |───────────────────┐       ┌───────┐       ┌───
+    |                   │       │       │       │
+  0 |                   └───────┘       └───────┘
+    +-------------------|-------|-------|-------|---> t (min)
+    0                   t1      t2      t3      t4
 ```
 
 > [!PIEGE]
@@ -725,6 +727,6 @@ Les seuils sont espacés de $2\ ^\circ\mathrm{C}$, ce qui évite des commutation
 - **Vérifier une exigence.** Associez à la grandeur calculée le seuil, l’unité et les conditions du DT2. Les Q2.6, Q3.3 et Q4.3 illustrent trois comparaisons différentes, une fraction, un couple de critères et un intervalle.
 - **Relier surfaces, débits et puissances.** Revoyez la différence entre résistance thermique, coefficient surfacique, déperdition en W·K⁻¹ et puissance en W. Pour les Q3.2, Q4.4 et Q5.2, écrivez les conversions de litres, mètres cubes, secondes et heures avant de diviser.
 - **Lire une communication numérique.** Les QA.1 à QA.4 s’appuient sur le rôle des bits d’hôte et sur les deux adresses réservées. Les QA.5 et QA.6 mobilisent le découpage d’une trame et la conversion des octets d’hexadécimal en décimal.
-- **Suivre une commande à mémoire.** Pour les QB.4 à QB.6, associez chaque franchissement de seuil à une transition de commande. Séparez le moment de cette transition de celui où la température atteint un extremum.
+- **Suivre une commande à mémoire.** Pour les QB.4 à QB.6, repérez le seuil actif selon l’état du chauffage. En marche, il se coupe dès que la température atteint 26 °C. À l’arrêt, il redémarre quand la température passe sous 24 °C. Distinguez l’instant de commutation de celui où la température atteint un extremum.
 
 Les données graphiques sont à lire dans le PDF du sujet. Le DRS5 fournit des repères de changement d’état, et le DTS5 donne une allure de la réponse en température autour des seuils.

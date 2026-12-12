@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve, **Introduction à l’optimisation convexe**, dure 4 heures, calculatrice autorisée. Son fil conducteur est la distinction entre trois questions : **le minimum est-il atteint ? Comment reconnaître un point qui le réalise ? Comment s’en approcher sans résoudre explicitement une équation ?**
 
-- **A, Q1 à Q19 — Généralités.** À partir du produit scalaire et du calcul différentiel, on obtient une condition nécessaire de minimum. Un argument de compacité donne ensuite un théorème d’existence, employé pour déterminer le trajet lumineux entre deux milieux.
+- **A, Q1 à Q19 — Généralités.** À partir du produit scalaire et du calcul différentiel, on obtient une condition nécessaire de minimum. Le théorème des bornes atteintes sur un fermé borné donne ensuite un résultat d’existence, employé pour déterminer le trajet lumineux entre deux milieux.
 - **B, Q20 à Q28 — Convexités.** On compare le graphe d’une fonction à ses plans tangents. C’est la taille de l’écart entre les deux qui distingue convexité, stricte convexité et forte convexité.
 - **C, Q29 à Q38 — Fonctions quadratiques.** Pour ces fonctions, l’écart au plan tangent est calculable exactement. Le théorème spectral ramène alors le problème au signe de deux nombres.
 - **D, Q39 à Q44 — Descente de gradient.** On étudie l’erreur sur le point cherché, et non seulement la valeur de la fonction. La forte convexité et une majoration des variations du gradient permettent de choisir un pas fixe.
@@ -114,7 +116,9 @@ $$\boxed{\nabla f(u_*)=0}$$
 
 #### Solution
 
-Les dérivées de $(x-y)^3$ sont $3(x-y)^2$ par rapport à $x$ et $-3(x-y)^2$ par rapport à $y$. Le gradient s’annule sur la droite $x=y$. En particulier, $(0,0)$ est critique et $f(0,0)=0$.
+Les dérivées de $(x-y)^3$ sont $3(x-y)^2$ par rapport à $x$ et $-3(x-y)^2$ par rapport à $y$.
+
+Le gradient s’annule sur la droite $x=y$. En particulier, $(0,0)$ est critique et $f(0,0)=0$.
 
 Or, pour tout $t>0$, le point $(-t,0)$ a pour image $-t^3<0$. On trouve ainsi des valeurs plus petites arbitrairement près de l’origine : **ce point critique n’est même pas un point de minimum local.** Q6 ne fournit donc pas, à elle seule, une réciproque.
 
@@ -128,7 +132,9 @@ Or, pour tout $t>0$, le point $(-t,0)$ a pour image $-t^3<0$. On trouve ainsi de
 
 Le sous-ensemble étudié est $A=\{u\in\mathbb R^2:f(u)\le f(0)\}$. L’origine satisfait l’égalité et appartient à $A$.
 
-Prenons le seuil $m=f(0)+1$ dans la définition de la coercivité. Il existe un rayon $a>0$ tel que, dès que $\|u\|\ge a$, on a $f(u)\ge m$. Un tel $u$ ne peut appartenir à $A$, puisque $m>f(0)$. Tous les points de $A$ sont dans la boule $B(0,a)$. Ainsi **$A$ est non vide et borné.**
+Prenons le seuil $m=f(0)+1$ dans la définition de la coercivité. Il existe un rayon $a>0$ tel que, dès que $\|u\|\ge a$, on a $f(u)\ge m$.
+
+Un tel $u$ ne peut appartenir à $A$, puisque $m>f(0)$. Tous les points de $A$ sont dans la boule $B(0,a)$. Ainsi **$A$ est non vide et borné.**
 
 > [!PIEGE]
 > Avec le seul seuil $m=f(0)$, la conclusion $f(u)\ge f(0)$ à l’extérieur de la boule ne suffirait pas à en exclure les points de $A$.
@@ -141,8 +147,8 @@ Prenons le seuil $m=f(0)+1$ dans la définition de la coercivité. Il existe un 
 
 Pour $u\notin A$, l’écart $\varepsilon=f(u)-f(0)$ est strictement positif ; on peut utiliser $\varepsilon/2$ comme tolérance. La continuité de $f$ en $u$ donne un $\delta>0$ tel que
 $$\|v-u\|<\delta\ \Longrightarrow\ |f(v)-f(u)|<\varepsilon/2.$$
-Fixons $r=\delta/2$. Alors $\|v-u\|\le r$ implique $\|v-u\|<\delta$, et donc a fortiori $|f(v)-f(u)|\le\varepsilon/2$. Une borne en valeur absolue fournit deux inégalités ; celle qui nous intéresse ici est la borne inférieure :
-$$\boxed{f(v)-f(u)\ge-\varepsilon/2\quad\text{si }\|v-u\|\le r}$$
+Fixons $r=\delta/2$. Alors $\|v-u\|\le r$ implique $\|v-u\|<\delta$, et donc a fortiori $|f(v)-f(u)|\le\varepsilon/2$. Des deux inégalités ainsi obtenues sur la boule fermée, on retient la minoration
+$$\boxed{f(v)-f(u)\ge-\varepsilon/2}$$
 
 ### Q10
 > [!INDICATION]
@@ -161,8 +167,6 @@ $$
 Cette quantité est strictement positive. Tout $v$ de la boule est donc encore hors de $A$ :
 $$\boxed{B_F(u,r)\subset\mathbb R^2\setminus A}$$
 
-La fraction de la question doit se lire $\varepsilon/2$ : au centre $v=u$, la différence vaut exactement $\varepsilon$, ce qui exclut la lecture $2\varepsilon$.
-
 ### Q11
 > [!INDICATION]
 > Rappeler la définition d’un ouvert en termes de boules centrées en chacun de ses points.
@@ -172,7 +176,9 @@ La fraction de la question doit se lire $\varepsilon/2$ : au centre $v=u$, la di
 D’après Q10, pour chaque $u\notin A$, même la boule **fermée** $B_F(u,r)$ est contenue dans le complémentaire de $A$. En particulier, la boule ouverte $B(u,r)$, de même centre et de même rayon strictement positif, y est contenue. C’est précisément dire que $\mathbb R^2\setminus A$ est ouvert. **Par complémentarité, $A$ est fermé.**
 
 > [!METHODE]
-> On vient de démontrer dans ce cas particulier un fait général de continuité : l’image réciproque d’un fermé est fermée. Ici le fermé de départ, dans l’espace des valeurs, est $]-\infty,f(0)]$.
+> Ici, $A$ est l’image réciproque du fermé $]-\infty,f(0)]$ par $f$. Le raisonnement s’étend à tout fermé $F$ de $\mathbb R$.
+>
+> Si $f(u)\notin F$, un intervalle ouvert centré en $f(u)$ est disjoint de $F$. Par continuité, $f$ envoie une boule ouverte centrée en $u$ dans cet intervalle. Le complémentaire de $f^{-1}(F)$ est donc ouvert.
 
 ### Q12
 > [!INDICATION]
@@ -180,7 +186,9 @@ D’après Q10, pour chaque $u\notin A$, même la boule **fermée** $B_F(u,r)$ e
 
 #### Solution
 
-Un fermé borné de $\mathbb R^2$ est compact. C’est le cas de $A$ d’après Q8 et Q11. De plus, $A$ n’est pas vide. La restriction de $f$ à $A$ est continue, puisque $f$ l’est sur $\mathbb R^2$. Le théorème des bornes atteintes s’applique donc : **il existe un point $u_*\in A$ tel que, pour tout $u\in A$, on ait $f(u)\ge f(u_*)$.**
+D’après Q8 et Q11, $A$ est une partie non vide, fermée et bornée de $\mathbb R^2$. La restriction de $f$ à $A$ est continue, puisque $f$ l’est sur $\mathbb R^2$.
+
+Le théorème des bornes atteintes s’applique donc : **il existe un point $u_*\in A$ tel que, pour tout $u\in A$, on ait $f(u)\ge f(u_*)$.**
 
 ### Q13
 > [!INDICATION]
@@ -188,7 +196,9 @@ Un fermé borné de $\mathbb R^2$ est compact. C’est le cas de $A$ d’après 
 
 #### Solution
 
-Sur $A$, l’inégalité de minimum est acquise. En particulier, puisque $0\in A$, on sait que $f(u_*)\le f(0)$. Pour $u$ extérieur à $A$, la définition de $A$ donne $f(u)>f(0)$ ; un tel point ne peut améliorer la valeur $f(u_*)$. Ainsi
+Sur $A$, l’inégalité de minimum est acquise. En particulier, puisque $0\in A$, on sait que $f(u_*)\le f(0)$.
+
+Pour $u$ extérieur à $A$, la définition de $A$ donne $f(u)>f(0)$ ; un tel point ne peut améliorer la valeur $f(u_*)$. Ainsi
 $$\boxed{\forall u\in\mathbb R^2,\quad f(u)\ge f(u_*)}$$
 
 > [!METHODE]
@@ -256,9 +266,13 @@ Le coefficient de la norme est strictement positif. Ce minorant tend vers $+\inf
 
 #### Solution
 
-Le point $M$ est contraint d’être sur $P$, mais ses **deux coordonnées dans $P$** sont libres. On peut donc appliquer Q6 à $f$ sur $\mathbb R^2$. Dans l’expression de $\partial_y f$, le facteur $n_1/d_1+n_2/d_2$ est strictement positif : l’annulation impose $y=0$.
+Le point $M$ est contraint d’être sur $P$, mais ses **deux coordonnées dans $P$** sont libres. On peut donc appliquer Q6 à $f$ sur $\mathbb R^2$.
 
-Pour étudier $\partial_x f$, supposons par exemple $x_1<x_2$ ; l’autre ordre échange les indices. Si $x\le x_1$, le premier terme de $\partial_x f$ est négatif ou nul et le second est strictement négatif. Si $x\ge x_2$, le second est positif ou nul et le premier strictement positif. Dans les deux cas, la somme ne s’annule pas. Par conséquent $x_1<x<x_2$. Avec $y=0$, cela situe **$M$ entre $M_1$ et $M_2$ sur leur segment**.
+Dans l’expression de $\partial_y f$, le facteur $n_1/d_1+n_2/d_2$ est strictement positif : l’annulation impose $y=0$.
+
+Pour étudier $\partial_x f$, supposons par exemple $x_1<x_2$ ; l’autre ordre échange les indices. Si $x\le x_1$, le premier terme de $\partial_x f$ est négatif ou nul et le second est strictement négatif. Si $x\ge x_2$, le second est positif ou nul et le premier strictement positif.
+
+Dans les deux cas, la somme ne s’annule pas. Par conséquent $x_1<x<x_2$. Avec $y=0$, cela situe **$M$ entre $M_1$ et $M_2$ sur leur segment**.
 
 ### Q18
 > [!INDICATION]
@@ -289,7 +303,7 @@ La dérivée est strictement croissante : le point de passage minimal identifié
 
 ## Partie B – Convexités de fonctions
 
-Le sujet prend pour définition de la convexité une propriété des plans tangents. Dans cette partie, le calcul utile consiste à former la différence entre $f(u)$ et la hauteur du plan tangent en $v$, évaluée à la même abscisse vectorielle $u$.
+Le sujet prend pour définition de la convexité une propriété des plans tangents. Dans cette partie, le calcul utile consiste à former la différence entre $f(u)$ et la hauteur du plan tangent en $v$, évaluée en $u$.
 
 ### I – Fonctions convexes ; strictement convexes
 
@@ -309,7 +323,9 @@ Réciproquement, si $f$ est constante, le gradient est nul et chaque inégalité
 
 #### Solution
 
-Notons $v=(x_0,y_0)$. La différentielle de $f$ en $v$, appliquée à $u-v$, est $\langle\nabla f(v)\mid u-v\rangle$. En ajoutant $f(v)$, on obtient la hauteur du plan tangent :
+Notons $v=(x_0,y_0)$ et $u=(x,y)$.
+
+Dans le développement limité de $f$ à l’ordre 1 en $v$, le terme linéaire en $u-v$ est $\langle\nabla f(v)\mid u-v\rangle$. En ajoutant $f(v)$, on obtient la hauteur du plan tangent
 $$z=f(x_0,y_0)+\partial_x f(x_0,y_0)(x-x_0)+\partial_y f(x_0,y_0)(y-y_0).$$
 À $(x,y)$ fixé, le membre de droite de l’inégalité de convexité est exactement cette hauteur. Ainsi **$f$ est convexe si et seulement si sa surface est partout au-dessus de chacun de ses plans tangents**, le contact étant permis ailleurs qu’au point de tangence. Pour la stricte convexité, l’égalité n’est permise qu’au point de tangence : partout ailleurs la surface est strictement au-dessus.
 
@@ -379,7 +395,7 @@ Si $u\ne v$, le dernier terme est strictement positif. La valeur de $f(u)$ est d
 
 ### Q26
 > [!INDICATION]
-> Calculer exactement l’écart à la tangente pour le carré de la norme, en écrivant $u=v+(u-v)$.
+> Calculer exactement l’écart au plan tangent pour le carré de la norme, en écrivant $u=v+(u-v)$.
 
 #### Solution
 
@@ -595,12 +611,10 @@ L’existence d’un minimiseur impose donc que $M$ soit positive. Si le test de
 
 Si le test réussit, $f$ est convexe. D’après Q22, toute solution de $Mu=n$ réalise le minimum, et Q6 assure qu’on les a ainsi toutes trouvées. Voici la méthode complète, avec $T=\operatorname{tr}(M)$ et $p=\det(M)$ :
 
-| Test sur $T,p$ | Ensemble des minimiseurs |
-|---|---|
-| $T<0$ ou $p<0$ | Ensemble vide. |
-| $T>0$ et $p>0$ | L’unique solution de $Mu=n$. |
-| $T>0$ et $p=0$ | Si le système est compatible, sa droite affine de solutions ; sinon, ensemble vide. |
-| $T=0$ et $p=0$ | Tout $\mathbb R^2$ si $n=0$ ; sinon, ensemble vide. |
+- Si $T<0$ ou $p<0$, l’ensemble des minimiseurs est vide.
+- Si $T>0$ et $p>0$, l’unique minimiseur est l’unique solution de $Mu=n$.
+- Si $T>0$ et $p=0$, les minimiseurs forment une droite lorsque le système est compatible. Sinon, l’ensemble est vide.
+- Si $T=0$ et $p=0$, tout point de $\mathbb R^2$ convient lorsque $n=0$. Sinon, l’ensemble est vide.
 
 Dans l’avant-dernier cas, la matrice a rang un. Dans le dernier, ses deux valeurs propres sont nulles et elle est diagonalisable, donc $M=0$. Le cas $T=0$ avec $p>0$ ne peut pas se présenter pour deux valeurs propres réelles.
 
@@ -663,7 +677,7 @@ Les membres de gauche s’annulent par addition. Les contributions quadratiques,
 $$\boxed{\langle\nabla f(u)-\nabla f(v)\mid u-v\rangle\ge 2\alpha\|u-v\|^2}$$
 
 > [!METHODE]
-> Quand une hypothèse compare une fonction à sa tangente et qu’on vise une propriété de son gradient, échanger le point d’évaluation et le point de tangence. Ici, cette symétrisation explique le facteur $2$.
+> Quand une hypothèse compare le graphe d’une fonction à son plan tangent et qu’on vise une propriété de son gradient, échanger le point d’évaluation et le point de tangence. Ici, cette symétrisation explique le facteur $2$.
 
 ### Q42
 > [!INDICATION]
@@ -714,9 +728,9 @@ Si $0<k<1$, le membre de droite tend vers zéro. Si $k=0$, l’erreur est nulle 
 
 ## Bilan
 
-- **Existence et caractérisation se prouvent séparément.** La coercivité permet de travailler sur un compact. L’annulation du gradient est nécessaire à un minimum sans contrainte ; c’est l’inégalité de convexité qui la rend suffisante.
+- **Existence et caractérisation se prouvent séparément.** La coercivité permet de travailler sur un ensemble fermé et borné. L’annulation du gradient est nécessaire à un minimum sans contrainte ; c’est l’inégalité de convexité qui la rend suffisante.
 - **L’écart au plan tangent est la quantité à calculer.** Positif ou nul, il prouve la convexité ; strictement positif hors du contact, il assure l’unicité d’un minimum éventuel ; minoré par un multiple strictement positif du carré du déplacement, il donne la forte convexité et donc aussi l’existence.
 - **Pour une quadratique, le calcul est exact.** La matrice détermine le signe de l’écart, tandis que le terme linéaire intervient dans l’équation $Mu=n$. Tester la première sans oublier de résoudre la seconde évite les erreurs en cas de matrice singulière.
 - **Pour une itération, travailler sur l’erreur.** Soustraire l’équation du point fixe, développer un carré de norme, puis distinguer les termes à minorer de ceux à majorer. Une fois le facteur de contraction identifié, la récurrence donne le contrôle à tout rang.
 
-Les trois preuves à savoir refaire sans indication sont le passage du sous-niveau compact au minimum global (Q8–Q13), le critère spectral des quadratiques (Q32–Q36) et la majoration de l’erreur d’une itération (Q40–Q44).
+Les trois preuves à savoir refaire sans indication sont le passage du minimum sur $A$ au minimum global (Q8–Q13), le critère spectral des quadratiques (Q32–Q36) et la majoration de l’erreur d’une itération (Q40–Q44).

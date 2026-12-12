@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette cinquième épreuve d’admissibilité de la section Asie méridionale et Extrême-Orient comporte deux réponses courtes à rédiger en mandarin, en 3 heures, coefficient 3. Le document 1 examine les agressions survenues en Chine en novembre 2024 et la réaction des autorités. Le document 2 réunit trois articles qui abordent le féminisme par le cinéma, les choix de mariage et de maternité, et les mobilisations collectives.
@@ -15,7 +17,7 @@ Cette cinquième épreuve d’admissibilité de la section Asie méridionale et 
 
 2024年11月，珠海、宜兴、常德接连发生无差别袭击。官方通报将珠海案与离婚后的财产分割联系起来；宜兴案的初步调查则提到，行凶者未能拿到毕业证，又对实习报酬不满。这些是个案的诱因，仅凭几起案件还不能断定全国此类袭击的发生率持续上升。
 
-受访者指出，解封后，人们盼望的经济复苏不及预期。楼市低迷，工作难找；2024年10月，16至24岁非在校青年的失业率为17.1%。一个人如果既看不到生计好转的希望，又觉得受了委屈无处申诉，就更容易陷入绝望，个别人甚至会迁怒于与纠纷无关的人。钟华还认为，案件在社交媒体上广泛传播，可能产生模仿效应。
+受访者指出，解封后，人们盼望的经济复苏不及预期。楼市低迷，工作难找；2024年10月，全国城镇16至24岁非在校青年的失业率为17.1%。一个人如果既看不到生计好转的希望，又觉得受了委屈无处申诉，就更容易陷入绝望，个别人甚至会迁怒于与纠纷无关的人。钟华还认为，案件在社交媒体上广泛传播，可能产生模仿效应。
 
 珠海案后，习近平要求依法严惩凶手，同时强调从源头防范风险、及时化解纠纷。随后，网上传出部分社区被要求排查“八失”“三低三少”等人群的消息。钟华主张借此帮助平时不主动求助的人；慕容雪村则担心，处境困难的人反而会被当成嫌疑人。
 

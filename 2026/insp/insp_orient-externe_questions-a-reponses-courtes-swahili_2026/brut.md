@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cinquième épreuve d’admissibilité, section Afrique : trois réponses courtes en swahili à partir de six documents, en 3 heures, coefficient 3.
@@ -32,7 +34,7 @@ Kwa upande mwingine, utalii unaweza kuhimiza uhifadhi. Nchini Tanzania, kwa mfan
 
 Urusi inawafikia Waafrika kupitia vyombo vya habari vinavyoungwa mkono na serikali yake. RT imeelekeza matangazo yake ya Kifaransa kwa hadhira ya Afrika, na Sputnik imefungua kituo cha uhariri nchini Ethiopia na sasa inatangaza pia kwa Kiamhari. Urusi inanufaika na hisia za kupinga ukoloni na kumbukumbu za msaada wa Umoja wa Kisovieti kwa harakati za ukombozi. Inalenga kupata uungwaji mkono kwa sera zake, kupunguza ushawishi wa Magharibi na kuimarisha uhusiano wa kiuchumi.
 
-Katika Sahel, Urusi inaunga mkono vikosi vya kijeshi nchini Mali, Burkina Faso na Niger. Utawala wa kijeshi uliochukua madaraka nchini Mali mwaka 2021 uliwafukuza wanajeshi wa Ufaransa na kuomba msaada wa mamluki wa Wagner. Baadaye kikosi cha Africa Corps, kilicho chini ya Wizara ya Ulinzi ya Urusi, kilichukua nafasi ya Wagner. Kwa mujibu wa shirika la Umoja wa Mataifa la kuhudumia wakimbizi, mzozo wa Mali umewalazimu karibu watu 50,000 kukimbilia kambi ya M’berra nchini Mauritania. Mfugaji Youssouf aliiambia BBC kuwa mamluki wa Wagner walimpiga na kumtesa. **Ukatili kama huo unaweza kudhoofisha imani ya raia kwa jeshi na hivyo kufanya iwe vigumu zaidi kupata suluhu ya mzozo uliokuwapo.**
+Katika Sahel, Urusi inaunga mkono vikosi vya kijeshi nchini Mali, Burkina Faso na Niger. Utawala wa kijeshi uliochukua madaraka nchini Mali mwaka 2021 uliwafukuza wanajeshi wa Ufaransa na kuomba msaada wa Wagner, kundi la mamluki ambalo wakati huo lilihusishwa na Kremlin. Baadaye kikosi cha Africa Corps, kilicho chini ya Wizara ya Ulinzi ya Urusi, kilichukua nafasi ya Wagner. Kwa mujibu wa shirika la Umoja wa Mataifa la kuhudumia wakimbizi, mzozo wa Mali umewalazimu karibu watu 50,000 kukimbilia kambi ya M’berra nchini Mauritania. Mfugaji Youssouf aliiambia BBC kuwa mamluki wa Wagner walimpiga na kumtesa. **Ukatili kama huo unaweza kudhoofisha imani ya raia kwa jeshi na hivyo kufanya iwe vigumu zaidi kupata suluhu ya mzozo uliokuwapo.**
 
 ## Bilan
 

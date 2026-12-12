@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve à option de droit pénal est commune aux voies OG UNIV et OG CAT. A du concours d’officier de la gendarmerie nationale, session 2025. Elle dure quatre heures, son coefficient est de 5 et toute note inférieure à 5 sur 20 est éliminatoire. La page d’énoncé donne un intitulé unique, « La récidive en droit pénal », sans dossier, annexe ou longueur imposée.
@@ -83,7 +85,7 @@ La démonstration part du fait générateur de l’aggravation, la réunion de d
 
   Exploiter la gradation. L’article 132-8 donne un effet durable à un antécédent grave lorsque le second terme est un crime. L’article 132-9 module le délai selon l’encouru du délit nouveau. L’article 132-10 permet de retenir des antécédents délictuels moins graves en exigeant que les deux délits soient identiques ou assimilés.
 
-  Les personnes morales disposent de leur propre régime aux articles 132-12 à 132-15. Pour illustrer la logique de ce régime, prendre l’article 132-14. Si, après une condamnation définitive pour un délit, la personne morale engage à nouveau sa responsabilité pour le même délit ou pour un délit assimilé dans le délai de cinq ans, le plafond de l’amende est fixé à dix fois le maximum prévu pour une personne physique par le texte qui réprime le délit nouveau. Le plafond de droit commun applicable à la personne morale est en principe fixé au quintuple de cette référence par l’article 131-38.
+  Les personnes morales disposent de leur propre régime aux articles 132-12 à 132-15. Pour illustrer la logique de ce régime, prendre l’article 132-14. Si, après une condamnation définitive pour un délit, la personne morale engage à nouveau sa responsabilité pour le même délit ou pour un délit assimilé dans le délai de cinq ans, l’article 132-14 double le maximum de l’amende applicable à la personne morale. Lorsque ce maximum est fixé selon l’article 131-38, il passe ainsi du quintuple au décuple de celui prévu pour une personne physique par le texte réprimant le nouveau délit.
 
   Le calcul depuis l’expiration ou la prescription de la peine fixe la date limite. Dès que la condamnation est définitive, une infraction commise pendant l’exécution de la peine peut constituer le second terme. La succession de lois s’apprécie au jour des nouveaux faits. Dans *Achour c. France*, le délai allongé par le code pénal entré en vigueur en 1994 s’appliquait lors des nouveaux faits en 1995. L’ancien délai de cinq ans avait déjà expiré. La Cour a jugé l’aggravation prévisible au regard de l’article 7 de la Convention. L’article 112-1 règle aussi le cas d’une réforme postérieure au second terme. Une disposition plus douce peut bénéficier aux faits qui n’ont pas donné lieu à une condamnation passée en force de chose jugée.
 
@@ -113,7 +115,9 @@ La démonstration part du fait générateur de l’aggravation, la réunion de d
 
   **Rappel de cours.** La peine encourue désigne la peine que la loi rend possible pour une qualification donnée. La peine prononcée est celle que la juridiction décide dans les limites légales. L’article 132-1 commande d’en individualiser la nature, le quantum et le régime au regard des faits, de la personnalité et de la situation du condamné. En matière correctionnelle, selon l’article 132-19, la juridiction prononce un emprisonnement sans sursis en dernier recours, lorsque la gravité de l’infraction et la personnalité de l’auteur rendent cette peine indispensable et que toute autre sanction est manifestement inadéquate. Elle motive spécialement sa décision. L’état de récidive relève du calcul du maximum et la nécessité d’un emprisonnement ferme fait l’objet d’une appréciation propre.
 
-  L’article 132-41 permet d’assortir du sursis probatoire une condamnation allant jusqu’à dix ans d’emprisonnement en récidive légale, contre cinq en principe. En récidive, deux condamnations antérieures avec sursis probatoire pour des délits identiques ou assimilés excluent un sursis probatoire total. Pour un crime ou certains délits désignés par le texte, un seul antécédent de cette nature suffit. L’article 132-42 permet aussi d’allonger la probation, jusqu’à cinq ans en récidive et jusqu’à sept ans en cas de nouvel état de récidive légale. Un suivi assorti d’obligations, comme les soins prévus à l’article 132-45, peut favoriser l’amendement et la réinsertion visés à l’article 130-1. L’article 707 du code de procédure pénale prolonge cette logique en permettant d’adapter le régime d’exécution à l’évolution du condamné.
+  Pour un crime ou un délit de droit commun, l’article 132-41 permet d’assortir du sursis probatoire une condamnation allant jusqu’à dix ans d’emprisonnement en récidive légale, contre cinq hors récidive. En récidive, deux condamnations antérieures avec sursis probatoire pour des délits identiques ou assimilés excluent en principe un sursis probatoire total. Pour un crime ou certains délits, dont les violences volontaires, une seule condamnation antérieure assortie d’un sursis probatoire pour une infraction identique ou assimilée suffit. Ces restrictions ne s’appliquent ni au sursis partiel ni au sursis probatoire avec suivi renforcé. L’article 132-41-1 permet à la juridiction de retenir ce suivi lorsque les faits, la personnalité de l’auteur et sa situation justifient un accompagnement socio-éducatif soutenu.
+
+  En cas de sursis partiel, l’article 132-42 limite à cinq ans la fraction d’emprisonnement dont l’exécution est suspendue. Le même article permet aussi d’allonger la probation, jusqu’à cinq ans en récidive et jusqu’à sept ans en cas de nouvel état de récidive légale. Un suivi assorti d’obligations, comme les soins prévus à l’article 132-45, peut favoriser l’amendement et la réinsertion visés à l’article 130-1. L’article 707 du code de procédure pénale prolonge cette logique en permettant d’adapter le régime d’exécution à l’évolution du condamné.
 
 ## Références et exemples
 
@@ -121,11 +125,11 @@ La démonstration part du fait générateur de l’aggravation, la réunion de d
 | --- | --- | --- |
 | Code pénal, articles 132-2, 132-3 et 132-16-7 | Situer la condamnation définitive dans le temps pour déterminer le régime applicable et le cumul des peines. | I.1 |
 | Code pénal, articles 132-8 à 132-11 et 132-16 | Articuler les critères. Le vol suivi d’une escroquerie illustre l’assimilation légale. | I.2 et II.1 |
-| CEDH, grande chambre, *Achour c. France*, 29 mars 2006, requête n° 67335/01 | Le délai de récidive prévu au moment du second terme peut s’appliquer à une condamnation antérieure à la réforme. L’arrêt illustre le contrôle de prévisibilité de la peine. | I.2 |
+| CEDH, grande chambre, *Achour c. France*, 29 mars 2006, requête n° 67335/01 | Pour les faits de 1995, le délai de dix ans en vigueur à cette date, calculé depuis la fin de la peine en juillet 1986, permettait de retenir la condamnation de 1984. L’arrêt illustre le contrôle de prévisibilité de la peine. | I.2 |
 | Code pénal, article 132-16-5. Code de procédure pénale, article 380-16 | Examiner le débat sur la récidive et son effet sur la compétence de jugement d’un crime. | II.1 |
 | Loi n° 2007-1198 du 10 août 2007 renforçant la lutte contre la récidive des majeurs et des mineurs. Conseil constitutionnel, décision n° 2007-554 DC du 9 août 2007 | Les minima propres à la récidive encadrent le choix du juge. Les possibilités de dérogation éclairent leur rapport avec le principe d’individualisation. | II.2 |
 | Loi n° 2014-896 du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales. Code pénal, articles 130-1, 132-1 et 132-19 | L’abrogation des peines planchers laisse subsister les maxima majorés. L’individualisation gouverne la sanction prononcée. | II.2 |
-| Code pénal, articles 132-41, 132-42 et 132-45 | Les conditions d’octroi et la durée du sursis probatoire donnent un exemple d’incidence de la récidive sur le suivi. | II.2 |
+| Code pénal, articles 132-41, 132-41-1, 132-42 et 132-45 | Les conditions d’octroi et la durée du sursis probatoire donnent un exemple d’incidence de la récidive sur le suivi. | II.2 |
 
 ## Introduction et conclusion rédigées
 
@@ -153,7 +157,7 @@ La récidive légale fait d’une condamnation définitive un motif d’aggravat
 > Appliquer cinq ans à tout délit masque la distinction de l’article 132-9 entre deux seuils d’emprisonnement. Pour l’article 132-10, cherchez d’abord dans les textes l’assimilation des qualifications. La proximité factuelle de deux infractions est insuffisante pour établir cette assimilation.
 
 > [!PIEGE]
-> Mélanger la peine encourue et la peine prononcée conduit à traiter le doublement du plafond comme un doublement de la peine infligée. Identifiez aussi l’usage exact des chiffres. Le plafond de dix ans de l’article 132-41 se rapporte à la condamnation sur laquelle le sursis probatoire peut porter dans son champ, et le délai de cinq ou sept ans de l’article 132-42 se rapporte à la durée de la probation.
+> Mélanger la peine encourue et la peine prononcée conduit à traiter le doublement du plafond comme un doublement de la peine infligée. Identifiez aussi l’usage exact des chiffres. En récidive, les dix ans de l’article 132-41 concernent la peine prononcée. Pour un sursis partiel, la fraction suspendue reste limitée à cinq ans. Le délai de probation a son propre plafond, de cinq ans en récidive et de sept ans en cas de nouvel état de récidive légale (article 132-42).
 
 ## Bilan
 

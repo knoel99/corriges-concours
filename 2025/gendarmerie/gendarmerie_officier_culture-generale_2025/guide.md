@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 **Énoncé** — « Doit-on encore croire au mérite ? »
@@ -42,7 +44,7 @@ Le développement se concentre sur la France contemporaine, avec 1789 comme rep�
 
 **Quelle confiance accorder au mérite pour attribuer les places et reconnaître les contributions, quand les possibilités de faire valoir ses qualités sont inégalement réparties ?**
 
-La tension part d’une même exigence de justice. Écarter le rang hérité oblige à faire une place aux qualités que la personne peut montrer. Or l’acquisition de ces qualités et le cadre où elle pourra les montrer dépendent aussi de ressources héritées. Il faut donc examiner quels jugements demeurent fondés. La meilleure prestation peut être identifiée avec une certaine fiabilité. Attribuer à son auteur la totalité du crédit pour les conditions qui l’ont rendue possible demande un autre argument. Il en faut un troisième pour justifier les avantages attachés au rang obtenu.
+La tension part d’une même exigence de justice. Un tirage au sort ouvert à tous écarterait déjà le privilège de la naissance. Lorsqu’une charge exige des aptitudes précises, les citoyens ont intérêt à ce que le choix tienne compte des qualités que la personne peut montrer. Or l’acquisition de ces qualités et le cadre où elle pourra les montrer dépendent aussi de ressources héritées. Il faut donc examiner quels jugements demeurent fondés. La meilleure prestation peut être identifiée avec une certaine fiabilité. Attribuer à son auteur la totalité du crédit pour les conditions qui l’ont rendue possible demande un autre argument. Il en faut un troisième pour justifier les avantages attachés au rang obtenu.
 
 Une variante resserre l’étude sur la sélection. À quelles conditions le mérite peut-il régler l’attribution d’une fonction tout en préservant l’égalité entre ceux qui y aspirent ?
 
@@ -113,7 +115,7 @@ Le raisonnement part de la justification du mérite, puis examine ce que les ré
 | Pierre Bourdieu et Jean-Claude Passeron, *Les Héritiers. Les étudiants et la culture* (1964) | La transmission familiale de certaines ressources culturelles éclaire des écarts entre prestations scolaires. | II.1 |
 | Premier confinement de 2020 en France | L’approvisionnement alimentaire et l’entretien font apparaître des contributions dont la visibilité habituelle est faible. | II.1 |
 | Michael Young, *The Rise of the Meritocracy* (1958) | Le récit satirique britannique fait apparaître les effets d’une hiérarchie sociale tenue pour intégralement méritée. | II.2 |
-| Sciences Po, Conventions éducation prioritaire (2001) | L’ouverture d’une voie d’admission à des lycées partenaires donne un exemple d’action sur l’accès à la sélection. | III.1 |
+| Sciences Po, Conventions éducation prioritaire (2001) | L’ouverture d’une voie d’admission aux élèves des lycées partenaires donne un exemple d’action sur l’accès à la sélection. | III.1 |
 | Préambule de la Constitution française de 1946, alinéa 11 | La garantie de protection de la santé illustre un droit fondé sur une exigence commune. | III.2 |
 | John Rawls, *A Theory of Justice* (1971) | L’équité de l’accès aux fonctions et les effets de la distribution des avantages donnent deux critères de justice institutionnelle. | III.2 |
 

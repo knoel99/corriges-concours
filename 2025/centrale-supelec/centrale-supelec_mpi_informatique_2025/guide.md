@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 **4 heures, 38 questions, deux problèmes indépendants.** Le premier demande en C une réponse numérique à une question de plus court chemin : combien de mouvements, et non combien de cases parcourues, faut-il à la voiture grise ? Le graphe est trop peu commode pour être donné par une matrice : on construit les voisins au moment de les explorer. Le second problème, en OCaml, change de graphe : un sommet est désormais une case et non plus une configuration entière.
@@ -17,8 +19,6 @@
 
 Une répartition possible est de consacrer environ 1 h 35 à la partie A, 1 h 10 aux voitures, 1 h 05 aux camions et 10 minutes à la relecture. Q1–Q6, Q23 et Q30–Q32 se traitent sans avoir résolu les questions les plus techniques. Pour Q33–Q37, annoter les cases réellement occupées est plus rapide que raisonner de mémoire sur les signaux.
 
-Les trois premiers terrains de la partie B ne sont pas visibles dans le texte transmis. On sépare ci-dessous les preuves générales des observations qui exigeraient ces figures. Les points alignés des gadgets de fin de sujet permettent en revanche de reconstruire un placement précis.
-
 ## Partie A – Rush Hour
 
 ## I – Introduction
@@ -31,18 +31,19 @@ Dans un `etat`, les véhicules sont stockés **par valeur** ; dans la file et la
 
 #### Solution
 
-Il suffit d'un bloc pour `etat`, car `v` n'est pas un pointeur vers un tableau alloué séparément. L'initialisation à zéro donne en particulier `n = 0` et `distance = 0`. Pour la suite, on regroupe le contrôle de `malloc` dans `alloue`, appelé seulement avec un nombre d'octets strictement positif.
+Il suffit d'un bloc pour `etat`, car `v` n'est pas un pointeur vers un tableau alloué séparément. On initialise `n` et `distance` à zéro. Les éléments de `v` ne seront lus qu'après l'ajout des véhicules. Pour la suite, on regroupe le contrôle de `malloc` dans `alloue`, appelé seulement avec un nombre d'octets strictement positif. Le type `size_t` est celui du nombre d'octets renvoyé par `sizeof`.
 
 ```c
-static void *alloue(size_t n) {
+void *alloue(size_t n) {
     void *p = malloc(n);
-    if (p == NULL) abort();
+    assert(p != NULL);
     return p;
 }
 
 etat *e_nouveau(void) {
     etat *e = alloue(sizeof *e);
-    *e = (etat){0};
+    e->n = 0;
+    e->distance = 0;
     return e;
 }
 
@@ -65,7 +66,7 @@ Après comparaison des effectifs, on compare **les mêmes indices**. Échanger d
 ```c
 bool e_egal(etat *e1, etat *e2) {
     if (e1->n != e2->n) return false;
-    for (int k = 0; k < e1->n; ++k) {
+    for (int k = 0; k < e1->n; k = k + 1) {
         vehicule a = e1->v[k], b = e2->v[k];
         if (a.i != b.i || a.j != b.j ||
             a.longueur != b.longueur || a.direction != b.direction)
@@ -89,8 +90,12 @@ Les indices occupés vont de 0 à `e->n - 1`. On doit donc tester la place **ava
 void e_ajoute_vehicule(int i, int j, int longueur, char direction,
                        etat *e) {
     assert(e->n < MAX_V);
-    e->v[e->n] = (vehicule){i, j, longueur, direction};
-    ++e->n;
+    vehicule *v = &e->v[e->n];
+    v->i = i;
+    v->j = j;
+    v->longueur = longueur;
+    v->direction = direction;
+    e->n = e->n + 1;
 }
 ```
 
@@ -102,19 +107,21 @@ La validité géométrique de l'entrée n'est pas à tester ici.
 
 #### Solution
 
-La cellule d'origine compte dans la longueur : le paramètre de parcours commence à 0 et s'arrête **avant** `longueur`. Un véhicule vertical fait varier la ligne ; un véhicule horizontal fait varier la colonne. En C, les comparaisons ci-dessous valent 0 ou 1.
+La cellule d'origine compte dans la longueur : le paramètre de parcours commence à 0 et s'arrête **avant** `longueur`. Un véhicule vertical fait varier la ligne ; un véhicule horizontal fait varier la colonne. La composante du pas correspondant à la coordonnée modifiée vaut 1, l'autre vaut 0.
 
 ```c
 plateau *p_etat(etat *e) {
     plateau *p = alloue(sizeof *p);
-    for (int i = 0; i < M; ++i)
-        for (int j = 0; j < M; ++j)
+    for (int i = 0; i < M; i = i + 1)
+        for (int j = 0; j < M; j = j + 1)
             p->tab[i][j] = vide;
 
-    for (int k = 0; k < e->n; ++k) {
+    for (int k = 0; k < e->n; k = k + 1) {
         vehicule a = e->v[k];
-        int di = (a.direction == 'V'), dj = (a.direction == 'H');
-        for (int s = 0; s < a.longueur; ++s)
+        int di = 0, dj = 0;
+        if (a.direction == 'V') di = 1;
+        else dj = 1;
+        for (int s = 0; s < a.longueur; s = s + 1)
             p->tab[a.i + s * di][a.j + s * dj] = k;
     }
     return p;
@@ -135,7 +142,9 @@ Oui : le nouveau maillon a `lst` pour successeur. Cela convient aussi si `lst` e
 ```c
 deplacement *d_cons(int k, int pas, deplacement *lst) {
     deplacement *d = alloue(sizeof *d);
-    *d = (deplacement){k, pas, lst};
+    d->k = k;
+    d->pas = pas;
+    d->suivant = lst;
     return d;
 }
 ```
@@ -177,7 +186,10 @@ La capacité initiale est nulle : aucune case de tableau n'est nécessaire et `N
 ```c
 file *f_nouveau(void) {
     file *f = alloue(sizeof *f);
-    *f = (file){.tab = NULL, .prochain = 0, .taille = 0, .capacite = 0};
+    f->tab = NULL;
+    f->prochain = 0;
+    f->taille = 0;
+    f->capacite = 0;
     return f;
 }
 
@@ -201,14 +213,16 @@ void f_libere(file *f) {
 À rang logique `k` correspond l'indice physique `(prochain + k) % capacite`. Par exemple, pour les quatre éléments de l'énoncé, les indices à lire sont 5, 6, 7 et 0, dans cet ordre. Dans le nouveau tableau, ils deviendront 0, 1, 2 et 3. On généralise en recalant toujours la sortie à l'indice 0.
 
 ```c
-static int f_indice(file *f, int k) {
-    return (int)(((int64_t)f->prochain + k) % f->capacite);
+int f_indice(file *f, int k) {
+    int64_t debut = f->prochain;
+    return (debut + k) % f->capacite;
 }
 
 void f_change_capacite(file *f, int c) {
     assert(c >= f->taille);
-    etat **a = (c == 0) ? NULL : alloue((size_t)c * sizeof *a);
-    for (int k = 0; k < f->taille; ++k)
+    etat **a = NULL;
+    if (c > 0) a = alloue(c * sizeof *a);
+    for (int k = 0; k < f->taille; k = k + 1)
         a[k] = f->tab[f_indice(f, k)];
     free(f->tab);
     f->tab = a;
@@ -233,18 +247,18 @@ On insère au rang `taille`, après s'être assuré qu'une case existe. Retirer 
 ```c
 void f_enfile(file *f, etat *e) {
     if (f->taille == f->capacite) {
-        int c = f->capacite == 0 ? 1 : 2 * f->capacite;
-        f_change_capacite(f, c);
+        if (f->capacite == 0) f_change_capacite(f, 1);
+        else f_change_capacite(f, 2 * f->capacite);
     }
     f->tab[f_indice(f, f->taille)] = e;
-    ++f->taille;
+    f->taille = f->taille + 1;
 }
 
 etat *f_defile(file *f) {
     assert(f->taille > 0);
     etat *e = f->tab[f->prochain];
     f->prochain = (f->prochain + 1) % f->capacite;
-    --f->taille;
+    f->taille = f->taille - 1;
     return e;
 }
 ```
@@ -300,7 +314,7 @@ Au départ $\Phi(f_0)=0$ ; à la fin $\Phi(f_n)\ge0$. On peut donc majorer la so
 
 ## III – Table de hachage
 
-Il y a deux opérations mathématiques différentes : coder tout le plateau par un entier, puis réduire cet entier modulo la capacité. Seule la première opération peut ici être injective sur les états accessibles.
+Il y a deux opérations mathématiques différentes : coder tout le plateau par un entier, puis réduire cet entier modulo la capacité. L'injectivité du codage sur les états accessibles depuis un même départ ne garantit pas celle de l'indice obtenu après réduction.
 
 ### Q12
 > [!INDICATION]
@@ -314,8 +328,8 @@ Le coefficient de la case $(0,0)$ porte le poids 1. C'est donc le **dernier** ch
 int64_t e_hash(etat *e) {
     plateau *p = p_hash(e);
     int64_t h = 0;
-    for (int i = M - 1; i >= 0; --i)
-        for (int j = M - 1; j >= 0; --j)
+    for (int i = M - 1; i >= 0; i = i - 1)
+        for (int j = M - 1; j >= 0; j = j - 1)
             h = 3 * h + p->tab[i][j];
     free(p);
     return h;
@@ -355,10 +369,11 @@ On applique exactement ce raisonnement aux colonnes pour les chiffres 2. Il ne r
 Une case occupée par un état différent ne permet pas de conclure. En revanche, une case vide prouve l'absence : l'insertion ne l'aurait pas sautée, et aucune suppression n'a pu créer un trou depuis. On factorise le sondage pour le réutiliser en Q15.
 
 ```c
-static int t_case(tableh *t, etat *e) {
-    int h = (int)(e_hash(e) % t->capacite);
+int t_case(tableh *t, etat *e) {
+    int h = e_hash(e) % t->capacite;
     while (t->tab[h] != NULL && !e_egal(t->tab[h], e)) {
-        if (++h == t->capacite) h = 0;
+        h = h + 1;
+        if (h == t->capacite) h = 0;
     }
     return h;
 }
@@ -382,12 +397,13 @@ Si l'état est déjà présent, l'ensemble ne change pas. Sinon, il faut vérifi
 void t_ajoute(tableh *t, etat *e) {
     int h = t_case(t, e);
     if (t->tab[h] != NULL) return;
-    if (3 * ((int64_t)t->taille + 1) > 2 * (int64_t)t->capacite) {
+    int64_t m = t->taille, c = t->capacite;
+    if (3 * (m + 1) > 2 * c) {
         t_augmente_capacite(t);
         h = t_case(t, e);
     }
     t->tab[h] = e;
-    ++t->taille;
+    t->taille = t->taille + 1;
 }
 ```
 
@@ -412,7 +428,7 @@ Le graphe des configurations n'est pas construit. `e_deplacements` en donne loca
 > Quel parcours donne un plus court chemin quand toutes les arêtes coûtent un mouvement, même si un déplacement porte sur trois cases ?
 
 > [!INDICATION]
-> Décider à quel instant une configuration devient « vue ». Deux voisins produits successivement peuvent être des copies d'un même état.
+> Décider à quel instant une configuration devient « vue ». Deux configurations distinctes peuvent conduire à un même voisin.
 
 #### Solution
 
@@ -438,8 +454,8 @@ int resout(etat *e) {
         for (deplacement *d = liste; d != NULL; d = d->suivant) {
             etat *y = e_copie(x);
             vehicule *v = &y->v[d->k];
-            if (v->direction == 'V') v->i += d->pas;
-            else v->j += d->pas;
+            if (v->direction == 'V') v->i = v->i + d->pas;
+            else v->j = v->j + d->pas;
 
             if (t_contient(vus, y)) {
                 e_libere(y);
@@ -494,7 +510,7 @@ Une voiture peut être identifiée à la paire non ordonnée des cases qu'elle o
 
 #### Solution
 
-Les voitures ne se chevauchent pas et chacune couvre deux cases. Si le terrain est entièrement couvert, sa taille est donc le double du nombre de voitures. **La parité paire est nécessaire**, même pour un terrain très irrégulier, et une taille impaire fournit le certificat d'impossibilité recherché. Le nombre de cases du terrain dessiné ne figure pas dans le texte transmis : on ne peut pas en reproduire le décompte.
+Les voitures ne se chevauchent pas et chacune couvre deux cases. Si le terrain est entièrement couvert, sa taille est donc le double du nombre de voitures. **La taille du terrain doit être paire.** Ici, la première ligne compte cinq cases et chacune des cinq suivantes en compte six. On obtient $5+5\times6=35$ cases. Ce nombre impair exclut toute couverture complète.
 
 ### Q20
 > [!INDICATION]
@@ -507,9 +523,22 @@ Les voitures ne se chevauchent pas et chacune couvre deux cases. Si le terrain e
 
 Deux cases adjacentes ont des couleurs opposées. Chaque voiture retire donc exactement une case de chaque couleur des cases restant à couvrir. La différence « nombre de noires moins nombre de blanches » est invariante et doit finir à zéro. **L'égalité des effectifs des deux couleurs est nécessaire.**
 
-Pour le terrain de gauche, le test de parité ne suffit pas : 34 est pair. Il faudrait 17 voitures et, par conséquent, **17 noires et 17 blanches**. Le comptage des couleurs sur la figure est le contrôle à effectuer pour établir l'écart ; ces effectifs observés ne sont pas fournis par l'extraction.
+Pour le terrain de gauche, le test de parité ne suffit pas puisque 34 est pair. Replaçons les deux coins manquants pour former un carré de $6\times6$ cases. Chacune de ses six lignes compte trois noires et trois blanches. Les coins supérieur gauche et inférieur droit sont tous deux noirs. Une fois ces coins retirés, on compte **16 noires et 18 blanches**. Il est donc impossible de couvrir le terrain.
 
-Pour le terrain de droite, on peut commencer par apparier toute case n'ayant qu'une voisine, supprimer la paire et continuer. Plus généralement, Q29 décide la question sans choix hasardeux : si toutes les cases ont un conjoint, le tableau des conjoints fournit le pavage demandé ; sinon le cardinal maximum prouve l'impossibilité. Sans les cases du dessin, on ne peut certifier **ni une disposition ni un verdict particulier à droite**.
+Pour le terrain de droite, colorions en noir la case de gauche de la première ligne. On prolonge le damier sur le rectangle entier avant de retirer les cases extérieures. Sur le dessin, `N` désigne une noire, `B` une blanche et `.` une position hors terrain.
+
+```text
+          N  B
+..NB....  1  1
+.NBNB.BN  3  3
+NBNBN.NB  4  3
+BNBNBNBN  4  4
+.BNBNBNB  3  4
+...NBNBN  3  2
+....NBN.  2  1
+```
+
+Les 38 cases se répartissent en **20 noires et 18 blanches**. Les 18 blanches permettent de placer au plus 18 voitures, alors qu'il en faudrait 19. **La couverture complète est donc impossible à droite aussi.**
 
 ### Q21
 > [!INDICATION]
@@ -519,7 +548,7 @@ Pour le terrain de droite, on peut commencer par apparier toute case n'ayant qu'
 
 Si $X$ est un ensemble de cases noires, une couverture doit leur associer $|X|$ cases blanches **distinctes** parmi leurs voisines. Un déficit de voisinage sur une partie du terrain suffit donc, même quand les totaux coïncident.
 
-À défaut du contour du sujet, voici un terrain témoin distinct, construit pour illustrer la preuve. `N` et `B` désignent des cases noires et blanches ; le point indique l'extérieur.
+Colorions le terrain de la question comme en Q20, avec `N` pour les cases noires, `B` pour les blanches et un point pour l'extérieur.
 
 ```text
 .N..
@@ -527,7 +556,7 @@ NBNB
 ..B.
 ```
 
-On compte trois noires et trois blanches. La noire de la première ligne et celle à l'extrémité gauche de la deuxième ligne ne peuvent utiliser que la deuxième case de la deuxième ligne. Il faudrait recouvrir cette blanche deux fois. Le terrain est connexe et néanmoins non pavable : **l'égalité des deux effectifs n'est pas suffisante**. La vérification propre au dessin de Q21 exigerait de voir ses voisinages.
+On compte trois noires et trois blanches. La noire de la première ligne et celle à l'extrémité gauche de la deuxième ligne ne peuvent utiliser que la deuxième case de la deuxième ligne. Il faudrait recouvrir cette blanche deux fois. Le terrain est connexe et néanmoins non pavable : **l'égalité des deux effectifs n'est pas suffisante**.
 
 > [!METHODE]
 > Pour prouver une impossibilité de couplage, il suffit d'exhiber un groupe avec trop peu de partenaires possibles. Il n'est pas nécessaire d'énumérer tous les essais de pavage.
@@ -537,6 +566,8 @@ On compte trois noires et trois blanches. La noire de la première ligne et cell
 > Examiner le nombre d'arêtes sélectionnées incidentes à un sommet selon qu'il est hors du chemin, intérieur ou à une extrémité.
 
 #### Solution
+
+On considère, comme pour le lemme de Berge, des chemins augmentants de longueur strictement positive. Si l'on admet aussi un chemin réduit à un sommet libre, il ne contient aucune arête et la différence symétrique laisse $C$ inchangé.
 
 La différence symétrique inverse la présence de chacune des arêtes du chemin.
 
@@ -586,7 +617,7 @@ s a b
 t d c
 ```
 
-prendre $s$ noir et coupler $a$ à $b$, $c$ à $d$. On peut aller de $s$ à $a$, parcourir le cycle orienté $a,b,c,d,a$, puis aller de $a$ à $t$ par $b,c,d$. Cette suite orientée n'est pas un chemin augmentant au sens de l'énoncé, car elle répète des sommets. Pour la **recherche d'existence** cela ne change rien : un plus court trajet orienté entre les deux ensembles de sommets libres ne comporte pas de boucle.
+prendre $s$ noir et $C=\{a-b,c-d\}$. On peut aller de $s$ à $a$, parcourir le cycle orienté $a,b,c,d,a$, puis suivre $a,b,c,d,t$. Cette suite orientée n'est pas un chemin augmentant au sens de l'énoncé, car elle répète des sommets. Pour la **recherche d'existence** cela ne change rien : un plus court trajet orienté entre les deux ensembles de sommets libres ne comporte pas de boucle.
 
 ### Q25
 > [!INDICATION]
@@ -596,11 +627,15 @@ prendre $s$ noir et coupler $a$ à $b$, $c$ à $d$. On peut aller de $s$ à $a$,
 
 D'un blanc libre il ne part aucun arc. D'un blanc apparié il part un arc vers son conjoint. D'un noir il part des arcs vers tous ses voisins, à la seule exception de son conjoint éventuel.
 
+`Array.init r f` construit le tableau des `f x` pour les indices de 0 à `r - 1`. `List.filter p l` conserve, dans leur ordre, les éléments de `l` satisfaisant `p`.
+
 ```ocaml
 let oriente (c : couplage) : int list array =
   Array.init (Array.length c.graphe) (fun x ->
     if x < c.p then
-      List.filter (fun y -> c.conjoint.(x) <> Some y) c.graphe.(x)
+      (match c.conjoint.(x) with
+       | None -> c.graphe.(x)
+       | Some z -> List.filter (fun y -> y <> z) c.graphe.(x))
     else
       match c.conjoint.(x) with
       | None -> []
@@ -618,16 +653,21 @@ La construction parcourt les sommets et au plus toutes les listes de voisinage :
 
 #### Solution
 
-On insère **tous les noirs libres** dans la file avec distance 0. Si l'on atteint pour la première fois `y` depuis `x`, son étiquette est celle de `x` plus 1. En effet, le premier accès à un sommet a lieu depuis la couche la plus proche qui puisse le précéder. Les sommets non atteints gardent `max_int`.
+L'argument de Q24 sur l'orientation vaut pour tout chemin alternant issu d'un noir libre, même si son dernier sommet est apparié. Réciproquement, un plus court chemin orienté depuis les noirs libres est élémentaire et alterne donc au sens du sujet.
+
+On insère **tous les noirs libres** dans la file avec distance 0. Si l'on atteint pour la première fois `y` depuis `x`, son étiquette est celle de `x` plus 1. En effet, le premier accès à un sommet a lieu depuis la couche la plus proche qui puisse le précéder. Les sommets non atteints gardent `max_int`. `List.iter f l` applique successivement `f` à chaque élément de `l`.
 
 ```ocaml
+let est_libre (c : couplage) (x : int) : bool =
+  match c.conjoint.(x) with None -> true | Some _ -> false
+
 let distance (c : couplage) : distance =
   let r = Array.length c.graphe in
   let go = oriente c in
   let d = Array.make r max_int in
   let f = Queue.create () in
   for x = 0 to c.p - 1 do
-    if c.conjoint.(x) = None then begin
+    if est_libre c x then begin
       d.(x) <- 0;
       Queue.push x f
     end
@@ -642,7 +682,7 @@ let distance (c : couplage) : distance =
   done;
   let m = ref max_int in
   for y = c.p to r - 1 do
-    if c.conjoint.(y) = None then m := min !m d.(y)
+    if est_libre c y && d.(y) < !m then m := d.(y)
   done;
   { d = d; dmin = !m }
 ```
@@ -661,17 +701,20 @@ D'après Q24, la distance d'un blanc libre atteint mesure la longueur d'un chemi
 
 #### Solution
 
-On convient que `w` contient en ordre inverse les sommets **précédant** `x`. On peut donc étendre le préfixe en temps constant avec `x :: w`. Si le dernier sommet est un blanc libre à la bonne distance, on restitue l'ordre naturel par un seul `List.rev`.
-
-Voici `<code1>` dans la fonction donnée :
+Au premier emplacement de la fonction `ensemble_hc`, on convient que `w` contient en ordre inverse les sommets **précédant** `x`. On peut donc étendre le préfixe en temps constant avec `x :: w`. Si le dernier sommet est un blanc libre à la bonne distance, `renverse` rétablit l'ordre du chemin en déplaçant chaque tête de liste en tête de l'accumulateur.
 
 ```ocaml
 if not visite.(x) then begin
   visite.(x) <- true;
   let wx = x :: w in
-  if x >= c.p && c.conjoint.(x) = None
-               && dist.d.(x) = dist.dmin then
-    raise (Chemin (List.rev wx));
+  if x >= c.p && est_libre c x && dist.d.(x) = dist.dmin then begin
+    let rec renverse l acc =
+      match l with
+      | [] -> acc
+      | y :: suite -> renverse suite (y :: acc)
+    in
+    raise (Chemin (renverse wx []))
+  end;
   if dist.d.(x) < dist.dmin then
     List.iter (fun y ->
       if dist.d.(y) = dist.d.(x) + 1 then chemin y wx) go.(x)
@@ -690,11 +733,12 @@ L'interception se fait dans la boucle sur les noirs libres. On démarre avec un 
 
 ```ocaml
 for x = 0 to c.p - 1 do
-  if dist.dmin <> max_int && c.conjoint.(x) = None
-                           && not visite.(x) then
+  if dist.dmin <> max_int && est_libre c x && not visite.(x) then
     try chemin x [] with Chemin w -> ensemble := w :: !ensemble
 done;
 ```
+
+Si `dmin` est finie, tout préfixe d'un plus court chemin augmentant réalise la distance de son dernier sommet. Sinon on pourrait raccourcir le trajet orienté jusqu'au blanc libre. Un tel chemin figure donc en entier dans $G_{\mathrm{HK}}$ et la recherche en trouve au moins un.
 
 Il est inutile de reprendre au même sommet après un succès : ce sommet appartient au chemin que l'on vient de réserver. Il est aussi inutile d'effacer les marques des recherches infructueuses. Lorsqu'elles ont épuisé tous les successeurs utilisables d'un sommet, aucune suppression ultérieure de sommets ne peut y faire apparaître un nouveau chemin. Chaque liste de successeurs est ainsi explorée au plus une fois par phase.
 
@@ -760,6 +804,8 @@ Une réduction polynomiale de $P$ vers $Q$ calcule une instance de $Q$ à partir
 
 Le vérificateur doit refuser une mauvaise longueur de liste. Pour chaque camion, il examine les trois positions dans la direction annoncée : indices licites, présence sur le terrain, absence de recouvrement. Sur une **copie des lignes** du terrain, mettre une case à `false` la rend indisponible pour la suite.
 
+`Array.map Array.copy t` construit un nouveau tableau en copiant chaque ligne de `t`. `List.for_all place lst` vérifie les placements dans l'ordre et s'arrête au premier échec.
+
 ```ocaml
 let est_valide (t : terrain) (n : int) (lst : camion list) : bool =
   if List.length lst <> n then false
@@ -772,7 +818,8 @@ let est_valide (t : terrain) (n : int) (lst : camion list) : bool =
       let rec marque k =
         if k = 3 then true
         else
-          let i = v.i + k * di and j = v.j + k * dj in
+          let i = v.i + k * di in
+          let j = v.j + k * dj in
           if i < 0 || i >= Array.length libre ||
              j < 0 || j >= Array.length libre.(i) || not libre.(i).(j)
           then false
@@ -797,7 +844,9 @@ Le court-circuit de `||` garantit que les indices sont vérifiés avant l'accès
 
 #### Solution
 
-Si une disposition contient plus de $n$ camions, on peut en retirer pour en conserver exactement $n$. Pour le seuil naturel $n$, une liste acceptée en Q31 certifie donc bien une instance positive et toute instance positive possède une telle liste.
+Si $n<0$, la disposition vide satisfait déjà le seuil et le certificat vide suffit.
+
+Supposons désormais $n\ge 0$. Si une disposition contient plus de $n$ camions, on peut en retirer pour en conserver exactement $n$. Une liste acceptée en Q31 certifie donc bien une instance positive et toute instance positive possède une telle liste.
 
 Si $n$ dépasse le tiers du nombre de cases du terrain, aucune instance positive n'est possible. Dans le cas utile, la liste a donc une longueur bornée par la taille de l'entrée ; chaque enregistrement contient deux coordonnées de taille logarithmique dans les dimensions de la grille et une direction. Le certificat est bien de taille **polynomiale**, même quand on ne mesure pas la taille de l'entier par sa valeur. La vérification demande la copie de la grille et trois contrôles par camion. **3CASSE appartient à NP.**
 
@@ -940,7 +989,9 @@ Ce module de 20 cases a un quota de six camions. Pour le vérifier, on part du t
 - pour rendre $b,c$ disponibles, utiliser les cinq camions de la seconde ligne du tableau, qui couvrent $a$, et ajouter le camion des trois cases neuves ;
 - pour rendre $a'$ disponible, utiliser les cinq camions de la première ligne, qui évitent $a$, et ajouter le camion couvrant $a$ et les deux premières cases neuves.
 
-Il faut surtout exclure un placement qui rendrait disponibles des signes opposés. Si $a'$ et $b$ sont tous deux évités par les six camions du module, les 18 cases restantes sont **toutes** occupées. À l'extrémité de la tige, comme $a'$ est interdite, la dernière case à couvrir force le camion sur $a$ et les deux premières cases neuves. Une fois ce camion retiré, il faudrait placer cinq camions dans le diviseur original en évitant $a$ et $b$ : contradiction par Q36. De même avec $c$. Ainsi, même si un placement gaspille un signal vrai, **tous les ports qu'il laisse disponibles correspondent à des littéraux simultanément vrais pour un choix de la variable**.
+Il faut surtout exclure un placement qui rendrait disponibles des signes opposés. Si $a'$ et $b$ sont tous deux évités par les six camions du module, les 18 cases restantes sont **toutes** occupées. À l'extrémité de la tige, comme $a'$ est interdite, la dernière case à couvrir force le camion sur $a$ et les deux premières cases neuves.
+
+Une fois ce camion retiré, il faudrait placer cinq camions dans le diviseur original en évitant $a$ et $b$ : contradiction par Q36. De même avec $c$. Ainsi, même si un placement gaspille un signal vrai, **tous les ports qu'il laisse disponibles correspondent à des littéraux simultanément vrais pour un choix de la variable**.
 
 **3. Raccorder les clauses.** Une clause ternaire est le gadget de Q33. Pour une clause binaire d'implication, supprimer la branche verticale et conserver la barre de cinq cases : elle admet un camion exactement si au moins l'un des deux ports intérieurs est libre. Une éventuelle clause unitaire demanderait simplement un triple avec un port obligatoire.
 
@@ -949,8 +1000,21 @@ Les fils droits à $3h+1$ cases ont quota $h$ : en bloquant la première case, o
 **4. Contrôler le coût du dessin.** Dans l'utilisation ordinaire de la réduction, on suit un tracé planaire sur grille de taille polynomiale. Il importe que la réduction ne demande pas un terrain de taille exponentielle et qu'elle fonctionne aussi quand le dessin n'est pas joint à la formule. Voici, pour ce dernier point, une construction élémentaire de présentation logique planaire de taille polynomiale. Elle évite de faire appel à un théorème de dessin de graphes.
 
 - Réserver une rangée horizontale et une colonne verticale par occurrence. À gauche, regrouper les rangées par variable ; en bas, regrouper les colonnes par clause. Acheminer chaque occurrence vers la droite sur sa rangée puis vers le bas sur sa colonne. Pour $s$ occurrences il y a $O(s^2)$ emplacements et au plus autant de croisements.
-- On n'autorise **aucun croisement physique de deux fils de camions**. Au niveau de la formule, remplacer chaque croisement du dessin auxiliaire par un petit réseau planaire. Une valeur $u$ entre par l'ouest, $v$ par le nord. Au centre on calcule $h=u\oplus v$. À l'est on calcule $h\oplus v$ en amenant également $v$ par le bord nord-est ; au sud on calcule $h\oplus u$ en amenant $u$ par le bord sud-ouest. Les deux sorties recopient les entrées voulues, sans que les arcs de ce petit réseau se croisent.
-- Pour vérifier que ce ne sont que des contraintes de clauses planaires, réaliser un XOR à l'aide de NAND. Avec entrées $a,b$ en haut, calculer $d=a\mathbin{\mathrm{NAND}}b$ au milieu, $e=a\mathbin{\mathrm{NAND}}d$ et $f=b\mathbin{\mathrm{NAND}}d$ à gauche et à droite, puis $e\mathbin{\mathrm{NAND}}f$ en bas. Ce dernier bit vaut $a\oplus b$ et le dessin en losange laisse les trois terminaux accessibles de l'extérieur. Une NAND de résultat $z$ et d'entrées $a,b$ est définie par les clauses $(\neg a\lor\neg b\lor\neg z)$, $(a\lor z)$ et $(b\lor z)$. Dans le triangle des trois variables, la première clause se place au centre et les deux autres sur les côtés aboutissant à $z$. Si deux extrémités de fil portent des noms distincts, on exprime leur égalité par les deux implications opposées, de part et d'autre du fil.
+- On n'autorise **aucun croisement physique de deux fils de camions**. Au niveau de la formule, remplacer chaque croisement du dessin auxiliaire par un petit réseau planaire. Une valeur $u$ entre par l'ouest, $v$ par le nord. Au centre on calcule le ou exclusif $h=u\oplus v$.
+
+  Les copies des entrées longent les bords nord-est pour $v$ et sud-ouest pour $u$. Comme le ou exclusif est l'addition modulo 2, on retrouve $h\oplus v=u$ à l'est et $h\oplus u=v$ au sud, sans croisement.
+
+- Pour réaliser un ou exclusif avec des clauses planaires, on utilise quatre portes NAND, chacune donnant la négation du « et » de ses entrées. Avec $a,b$ en haut, calculer $d=a\mathbin{\mathrm{NAND}}b$ au milieu. Placer $e=a\mathbin{\mathrm{NAND}}d$ à gauche et $f=b\mathbin{\mathrm{NAND}}d$ à droite. En bas, la sortie $e\mathbin{\mathrm{NAND}}f$ vaut $(a\lor b)\land d$.
+
+  Elle est donc vraie quand au moins une des entrées est vraie et qu'elles ne le sont pas toutes les deux. Le dessin en losange laisse les trois terminaux accessibles de l'extérieur.
+
+  Une NAND de résultat $z$ et d'entrées $a,b$ est définie par les trois clauses suivantes.
+
+  $$
+  (\neg a\lor\neg b\lor\neg z)\land(a\lor z)\land(b\lor z).
+  $$
+
+  Dans le triangle des trois variables, la première clause se place au centre et les deux autres sur les côtés aboutissant à $z$. Si deux extrémités de fil portent des noms distincts, on exprime leur égalité par les deux implications opposées, de part et d'autre du fil.
 
 On a ainsi un tracé **explicitement construit** d'une formule équivalente en satisfiabilité, avec des blocs fixes et un nombre polynomial de liaisons de longueur polynomiale. On applique la séparation en copies du point 1, puis les remplacements des points 2 et 3 dans des voisinages et couloirs réservés. Une zone à $k$ ports demande de la place polynomiale en $k$ ; toutes les autres formes locales sont de taille bornée, hors longueurs des fils. La grille explicite et le seuil sont donc calculables en temps polynomial. Cette construction auxiliaire n'est pas nécessaire si l'on part déjà d'une présentation planaire convenablement tracée.
 

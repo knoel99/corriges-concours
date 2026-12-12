@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 18 juin 2025 étudie l’implantation et le fonctionnement de cinq éoliennes N117 de 2,4 MW. Elle dure quatre heures. La calculatrice en mode examen ou sans mémoire est autorisée. Le sujet comporte deux parties indépendantes, à rendre sur des copies séparées avec tous les documents réponses.
@@ -29,10 +31,10 @@ Le plan permet de vérifier une exigence minimale. La grille de pondération com
 
 #### Solution
 
-Sur chacun des plans du DR1, tracer un cercle centré sur chaque éolienne, de rayon **2,5 fois le segment d’échelle de 200 m**. Il faut six cercles pour le projet 1 et cinq pour le projet 2. Les symboles des habitations restent hors des disques de rayon 500 m. **Les deux implantations respectent la distance minimale imposée.**
+Sur chacun des plans du DR1, tracer un cercle centré sur chaque éolienne, de rayon **2,5 fois le segment d’échelle de 200 m**. Il faut six cercles pour le projet 1 et cinq pour le projet 2. Le cercle d’E5 du projet 2 dépasse le bord nord du plan. Aucune habitation représentée ne se trouve à l’intérieur des disques. **Les deux implantations respectent donc la distance de 500 m pour les habitations du DR1.**
 
 > [!METHODE]
-> Utilisez l’échelle de la carte que vous avez sous les yeux. Le rapport de deux longueurs sur le document reste valable si le plan a été agrandi. Examinez le disque entier autour de chaque éolienne.
+> Utilisez l’échelle de la carte que vous avez sous les yeux. Le rapport de deux longueurs sur le document reste valable si le plan a été agrandi. Vérifiez toute la surface visible de chaque disque, y compris à proximité du bord du plan.
 
 ### Q1.2
 
@@ -64,7 +66,7 @@ Pour le projet 1, les risques de collision (C1.1), l’emprise supplémentaire (
 
 #### Solution
 
-**Le projet 2 est le plus pertinent.** Les deux projets satisfont la contrainte de distance. Le projet 2 obtient le meilleur bilan d’impact, avec un score de +7 contre −3. Sa largeur est ramenée de 1 600 à 1 100 m, ce qui réduit l’effet barrière pour les oiseaux. Il occupe moins de sol et limite l’impact visuel depuis les habitations du sud-est.
+**Le projet 2 est le plus pertinent.** D’après le DR1, les deux projets satisfont la contrainte de distance. Le projet 2 obtient le meilleur bilan d’impact, avec un score de +7 contre −3. Sa largeur est ramenée de 1 600 à 1 100 m, ce qui réduit l’effet barrière pour les oiseaux. Il occupe moins de sol et limite l’impact visuel depuis les habitations du sud-est.
 
 Le DT1 indique que la nouvelle E5 est située à plus de 600 m du ruisseau de la Mâtre. Son décalage au nord intervient à la fois dans le bilan écologique et dans le bilan paysager.
 
@@ -247,7 +249,7 @@ L’arbre principal achemine la puissance par rotation. Le multiplicateur change
 
 **En rouge**, suivre le chemin du vent (A) vers le réseau (B).
 
-Vent → rotor à pales → arbre principal → multiplicateur (train épicycloïdal puis train classique) → génératrice → convertisseur → transformateur → réseau électrique.
+Vent → rotor à pales → arbre principal → multiplicateur (train épicycloïdal puis train classique) → génératrice (rotor puis stator) → convertisseur → transformateur → réseau électrique.
 
 **En vert**, repasser les liaisons d’information du DR5. Les deux mesures de position angulaire, celle des pales et celle de la nacelle, vont vers l’unité de contrôle-commande. Tracer aussi les quatre échanges à double sens entre cette unité et le groupe hydraulique, le système de lubrification, le convertisseur et le transformateur.
 
@@ -352,7 +354,7 @@ Les efforts aérodynamiques agissent à distance du pied et créent un moment fl
 Entourer **la zone 1**, au pied du mât sur le DR7. Le moment fléchissant dû aux efforts horizontaux est maximal au voisinage de l’encastrement.
 
 > [!PIEGE]
-> La flèche de la poutre peut être plus grande au sommet. Ici on recherche la section qui subit les contraintes les plus élevées sous l’action du vent.
+> La flèche de la poutre peut être plus grande au sommet. Le moment fléchissant est maximal au pied. Pour localiser la contrainte maximale, il faut aussi tenir compte de la section du mât, qui varie avec la hauteur sur un mât conique.
 
 ### Q5.3
 
@@ -475,7 +477,7 @@ En notation positionnelle, on multiplie chaque bit par son poids. Au rang 0, le 
 
 Les 100 éoliennes sont réparties sur 20 réseaux locaux. Chaque site dispose de suffisamment d’adresses LAN et son routeur permet de transmettre les mesures par le WAN. La supervision peut identifier les données par site, puis par éolienne.
 
-Un octet non signé code les entiers de 0 à 255. Avec le codage retenu, la valeur maximale représentable est 25,5 tr·min⁻¹ et le pas est 0,1 tr·min⁻¹. La vitesse maximale réelle de 13,2 tr·min⁻¹ correspond au code 132. **L’architecture permet la supervision des vingt sites et le codage couvre la plage demandée au pas requis.**
+Un octet non signé code les entiers de 0 à 255. Avec le codage retenu, la valeur maximale représentable est 25,5 tr·min⁻¹ et le pas est 0,1 tr·min⁻¹. La vitesse maximale réelle de 13,2 tr·min⁻¹ correspond au code 132. **L’architecture permet la supervision des vingt sites et le codage couvre la plage demandée au pas requis.** La précision de la mesure dépend aussi du capteur, dont l’énoncé ne donne pas l’erreur.
 
 Le passage de 13,1 à 13,2 tr·min⁻¹ fait passer le code de 131 à 132. Cela vérifie la résolution demandée au codage. L’architecture du DR8 permet à chaque serveur local de centraliser les mesures de son site avant leur remontée vers l’exploitant.
 
@@ -483,7 +485,7 @@ Le passage de 13,1 à 13,2 tr·min⁻¹ fait passer le code de 131 à 132. Cela 
 
 ## Partie A — La vitesse de rotation du rotor est-elle conforme aux données du bureau d’études ?
 
-En rotation autour d’un axe fixe, chaque point hors de l’axe décrit un cercle. Sa vitesse est tangente au cercle et sa norme vaut $R\omega$. Trois unités se succèdent ici, les tours par minute, les radians par seconde puis les kilomètres par heure.
+En rotation autour d’un axe fixe, chaque point hors de l’axe décrit un cercle. Sa vitesse est tangente au cercle et sa norme vaut $R\omega$. On passe de la fréquence en tr·min⁻¹ à la vitesse angulaire en rad·s⁻¹. Avec le rayon en mètres, on obtient la vitesse tangentielle en m·s⁻¹, à convertir ensuite en km·h⁻¹.
 
 ### QA.1
 
@@ -730,7 +732,7 @@ $$F_2=pS_2$$
 
 $$\boxed{F_2\approx100\ \mathrm{kN}}$$
 
-À pression égale, $S_2<S_1$ implique $F_2<F_1$. **La rentrée limite donc la capacité du vérin à fournir un effort dans les deux sens.** Si le calage peut demander jusqu’à 110 kN, les 100 kN en rentrée sont insuffisants et le calcul de $F_1$ est inutile pour ce constat. Si les 110 kN sont lus comme le plafond annoncé par le texte, la rentrée respecte ce plafond.
+À pression égale, $S_2<S_1$ implique $F_2<F_1$. **La rentrée limite donc la capacité du vérin à fournir un effort dans les deux sens.** Si le calage peut demander jusqu’à 110 kN, les 100 kN en rentrée sont insuffisants et le calcul de $F_1$ est inutile pour ce constat. Si les 110 kN sont lus comme le plafond annoncé par le texte, la rentrée respecte ce plafond. Dans ce cas, l’énoncé ne précise pas l’effort nécessaire au calage. On ne peut donc pas affirmer que 100 kN suffisent.
 
 Numériquement, multiplier 25 N·mm⁻² par environ 4 006 mm² donne environ 100 000 N. La surface la plus petite fixe le cas défavorable lorsque l’on cherche à garantir une capacité de poussée et de traction. Si l’on vérifie un effort maximal admissible dans les deux sens, la surface la plus grande est déterminante à pression égale.
 
@@ -747,7 +749,7 @@ $$S_{\mathrm{lim}}=\frac{F_{\mathrm{lim}}}{p}$$
 
 $$\frac{110\,000}{25}=4\,400$$
 
-La surface $S_1$ dépasse cette limite de 4 400 mm². En sortie, une alimentation directe à 250 bars pourrait donc excéder le plafond. **Le choix ne peut être validé en effort dans les conditions données.**
+La surface $S_1$ vaut environ 7 854 mm², soit plus que les 4 400 mm² admissibles. En sortie, une alimentation directe à 250 bars pourrait donc excéder le plafond. **Le choix ne peut être validé en effort dans les conditions données.**
 
 Le dimensionnement géométrique est établi indépendamment de la pression. Pour l’effort, un maximum admissible est une borne supérieure. Un effort que l’actionneur doit pouvoir fournir se compare à la capacité dans le sens concerné. Si le plafond s’applique aux deux sens, il faudrait limiter la pression côté plein pour le respecter.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de 2I2D dure quatre heures. La partie commune sur 12 points étudie les performances environnementales du centre aquatique Balsan’éo à Châteauroux. La partie spécifique Architecture et construction sur 8 points porte sur l’acoustique d’une salle polyvalente et le dimensionnement d’une semelle sous le bassin extérieur. Les deux parties se traitent sur des copies séparées.
@@ -186,7 +188,7 @@ Chaque débit manquant sur le DR3 est la somme des débits des branches reliées
 
 #### Solution
 
-Le DT2, exigence 1.6.2, demande un débit compris entre 20 000 et 25 000 L·s⁻¹. On multiplie le débit horaire de chaque courant par 1 000 pour le convertir en litres, puis on le divise par 3 600.
+Le DT2, exigence 1.6.2, demande un débit compris entre 20 000 et 25 000 L·s⁻¹. Les 80 000 m³·h⁻¹ de chaque courant correspondent à 80 000 000 L·h⁻¹. On divise ce débit par 3 600 pour l’exprimer en litres par seconde.
 
 $$Q_{\mathrm{CTA}}\simeq22\,222\ \mathrm{L\,s^{-1}}$$
 
@@ -242,7 +244,7 @@ $$Q_c=\frac{m_{\mathrm{chlore}}}{V_{\text{renouvelé}}}$$
 
 $$\boxed{Q_c\simeq0{,}238\ \mathrm{mg\,L^{-1}}}$$
 
-Cette valeur dépasse 0,2 mg·L⁻¹. **L’exigence 1.5.2 du DT2 est respectée.**
+Pour la comparaison demandée, on assimile la teneur en chlore à la dose moyenne apportée par litre d’eau renouvelée. Cette valeur dépasse 0,2 mg·L⁻¹. **L’exigence 1.5.2 du DT2 est respectée dans ce modèle.**
 
 ## Partie spécifique — Architecture et construction (8 points)
 

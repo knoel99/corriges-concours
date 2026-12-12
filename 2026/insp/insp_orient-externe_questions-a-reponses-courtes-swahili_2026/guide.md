@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Les trois réponses sont à rédiger en swahili. Le sujet ne fixe pas de nombre de mots. Pour Q1, le message de Guterres sur la paix (document 1) et le texte sur les communautés de montagne (document 3) éclairent deux échelles différentes : les relations entre sociétés et la vie d’un ménage. Pour Q2, le cas tanzanien (document 2) complète les conseils aux voyageurs (document 4). Q3 rapproche une analyse de l’expansion des médias russes et un reportage auprès de réfugiés maliens (documents 5 et 6) : il faut distinguer un objectif politique, un témoignage et une conséquence du conflit.
@@ -22,7 +24,7 @@ Sur les 3 heures, une répartition possible est de consacrer 30 minutes à la le
 
 #### Solution
 
-Fedha anazotumia mtalii zinaweza kuwanufaisha hata watu ambao hawakutani naye. Hoteli inapoajiri wafanyakazi na kununua mazao kutoka kwa wakulima wa eneo hilo, si mwenye hoteli peke yake anayepata kipato. Katika maeneo ya milimani, utalii wa kilimo au wa ikolojia unaoendeshwa na wenyeji unaweza kuongeza nafasi za kazi, kupanua vyanzo vya mapato ya kaya na hivyo kupunguza umaskini. Hifadhi nazo hukusanya mapato: mwaka 2023, ni Serengeti pekee iliyoizidi Kilimanjaro kwa mapato kati ya hifadhi za taifa za Tanzania.
+Fedha anazotumia mtalii zinaweza kuwanufaisha hata watu ambao hawakutani naye. Hoteli inapoajiri wafanyakazi na kununua mazao kutoka kwa wakulima wa eneo hilo, si mwenye hoteli peke yake anayepata kipato. Katika maeneo ya milimani, utalii wa kilimo au wa ikolojia unaoendeshwa na wenyeji unaweza kuongeza nafasi za kazi, kupanua vyanzo vya mapato ya kaya na hivyo kupunguza umaskini. Hifadhi nazo hukusanya mapato. Kwa mujibu wa makala ya tarehe 16 Machi 2023, ni Serengeti pekee iliyoizidi Kilimanjaro kwa mapato kati ya hifadhi za taifa za Tanzania.
 
 Jamii inayosimamia shughuli za utalii inaweza pia kuendeleza mila zake na kulinda urithi wake wa asili. Wageni wanapoheshimu desturi za wenyeji, maelewano huimarika na migogoro inaweza kupungua. **Guterres anaona faida hata kwa nchi jirani: utalii unapozifanya zitegemeane kiuchumi, zinakuwa na sababu ya kushirikiana kwa amani.**
 
@@ -44,7 +46,7 @@ Jamii inayosimamia shughuli za utalii inaweza pia kuendeleza mila zake na kulind
 
 #### Solution
 
-Mahali penye uhaba wa maji, matumizi ya watalii yanaweza kupunguza kiasi cha maji kinachopatikana kwa wenyeji. Kwa mfano, hoteli inaweza kuokoa maji kwa kutobadili na kufua taulo za wageni kila siku. Taka za plastiki zinaweza kuchafua bahari na kuharibu makazi ya viumbe; kutumia chupa inayoweza kujazwa tena hupunguza taka hizo. Safari za watalii na usafirishaji wa bidhaa kutoka mbali huongeza uzalishaji wa gesi chafu. Kununua mazao yanayopatikana karibu hupunguza haja ya kuyasafirisha kutoka mbali.
+Mahali penye uhaba wa maji, matumizi ya watalii yanaweza kupunguza kiasi cha maji kinachopatikana kwa wenyeji. Kwa mfano, hoteli inaweza kuokoa maji kwa kubadili na kufua taulo za wageni inapobidi tu. Taka za plastiki zinaweza kuchafua bahari na kuharibu makazi ya viumbe; kutumia chupa inayoweza kujazwa tena hupunguza taka hizo. Safari za watalii na usafirishaji wa bidhaa kutoka mbali huongeza uzalishaji wa gesi chafu. Kununua mazao yanayopatikana karibu hupunguza haja ya kuyasafirisha kutoka mbali.
 
 Hata hivyo, utalii unaweza pia kuwahimiza wenyeji kutunza mazingira yao. Nchini Tanzania, ushirikiano na Ujerumani katika utafiti na ulinzi wa bayoanuai unasaidia kutunza hifadhi zinazovutia wageni, kama Serengeti. **Jamii inayonufaika na utalii ina sababu ya kulinda maliasili hizo, kwa kuwa uharibifu wake unahatarisha pia riziki ya wenyeji.**
 

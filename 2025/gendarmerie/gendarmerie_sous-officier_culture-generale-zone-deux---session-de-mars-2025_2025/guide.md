@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 La composition de culture générale du concours externe des sous-officiers de gendarmerie, zone 2, dure trois heures. Son coefficient est de 7 et une note strictement inférieure à 6/20 est éliminatoire. L’énoncé cite l’arrêté du 27 avril 2011 modifié. Il demande un devoir organisé en introduction, parties et conclusion, qui expose un point de vue argumenté dans une langue maîtrisée. Le sujet est proposé seul et l’énoncé ne fixe aucun nombre de mots.
@@ -52,7 +54,7 @@ Le plan suit les effets d’une capacité technique depuis la tâche où elle es
 
 #### Solution
 
-- **I.1 — La prédiction élargit les possibilités du travail scientifique.** AlphaFold2 estime la forme tridimensionnelle d’une protéine à partir de sa séquence. Une équipe de recherche peut utiliser cette estimation pour sélectionner des hypothèses et organiser des expériences. Une prédiction porte sur une propriété déterminée, ici la structure. Pour établir la fonction de la protéine ou l’efficacité d’un traitement, les chercheurs doivent réunir d’autres éléments expérimentaux. Ce cas établit le gain technique à l’étape où il intervient.
+- **I.1 — La prédiction élargit les possibilités du travail scientifique.** AlphaFold2 estime la forme tridimensionnelle d’une protéine à partir de sa séquence. Lors de l’évaluation internationale CASP14, en 2020, les prédictions d’AlphaFold2 étaient dans l’ensemble plus proches des structures déterminées en laboratoire que celles des méthodes concurrentes. Une équipe de recherche peut utiliser cette estimation pour sélectionner des hypothèses et organiser des expériences. Une prédiction porte sur une propriété déterminée, ici la structure. Pour établir la fonction de la protéine ou l’efficacité d’un traitement, les chercheurs doivent réunir d’autres éléments expérimentaux. Ce cas établit le gain technique à l’étape où il intervient.
 - **I.2 — Une assistance peut rendre un savoir-faire plus accessible.** Dans l’étude de Brynjolfsson, Li et Raymond, un outil génératif suggère des réponses à des agents qui assistent des clients. Le nombre de demandes résolues par heure augmente, particulièrement chez les agents les moins expérimentés. Adapter une suggestion à la situation du client reste une tâche de l’agent. La conclusion porte sur un indicateur de productivité dans une entreprise. Les effets sur l’emploi, la qualité perçue par les clients ou les conditions de travail demandent chacun une évaluation spécifique.
 - *Transition vers la partie II.* Le gain dépend de la façon dont les utilisateurs vérifient et interprètent le résultat. Quand une organisation adopte un outil à grande échelle, la pertinence de cette vérification devient une question collective.
 
@@ -66,7 +68,7 @@ Le plan suit les effets d’une capacité technique depuis la tâche où elle es
 
 #### Solution
 
-- **II.1 — Une mesure inadéquate peut prolonger une inégalité.** Dans l’étude américaine d’Obermeyer et de ses collègues, les dépenses de santé servent de variable de substitution, c’est-à-dire de mesure indirecte des besoins. Les dépenses dépendent de l’accès aux soins. À score égal, l’état de santé des patients noirs est en moyenne plus dégradé. Le biais naît du choix de l’indicateur et de son usage pour l’accès à un accompagnement renforcé. Pour expliquer cet effet, posez successivement trois questions. Quel est le besoin réel ? Que calcule l’outil ? Que décide l’organisme sur cette base ?
+- **II.1 — Une mesure inadéquate peut prolonger une inégalité.** Dans l’étude américaine d’Obermeyer et de ses collègues, les dépenses de santé servent de variable de substitution, c’est-à-dire de mesure indirecte des besoins. Les dépenses dépendent de l’accès aux soins. À score égal, l’état de santé des patients noirs est en moyenne plus dégradé que celui des patients blancs. Le biais naît du choix de l’indicateur et de son usage pour l’accès à un accompagnement renforcé. Pour expliquer cet effet, posez successivement trois questions. Quel est le besoin réel ? Que calcule l’outil ? Que décide l’organisme sur cette base ?
 - **II.2 — L’imitation à grande échelle peut dégrader la confiance dans les informations.** L’appel de janvier 2024 qui imitait la voix de Joe Biden illustre la possibilité de faire passer une incitation à s’abstenir pour un message authentique. À plus grande échelle, la difficulté à identifier l’origine d’un message accroît le travail de vérification et peut aussi jeter un doute sur des enregistrements authentiques. Le passage du cas à l’argument repose sur ce mécanisme de défiance. Mesurer un effet sur la participation électorale exigerait des données distinctes.
 - **II.3 — Une dépendance partagée peut transformer un défaut en risque systémique.** Lorsqu’un même outil est utilisé par plusieurs services essentiels, une défaillance peut les affecter simultanément. Si ces services perdent les compétences ou les moyens nécessaires à la vérification, la dépendance peut se prolonger. Cette hypothèse relie un choix de déploiement actuel à l’autonomie de populations entières et aux possibilités d’action des générations futures. Sa portée dépend de l’étendue des usages et de la capacité des institutions à reprendre leurs tâches.
 - *Transition vers la partie III.* Une menace s’aggrave quand les personnes exposées ignorent le rôle de l’outil ou disposent de peu de moyens pour faire corriger ses effets. Les garanties se jugent alors à la capacité d’agir qu’elles leur donnent.
@@ -91,7 +93,7 @@ Le plan suit les effets d’une capacité technique depuis la tâche où elle es
 | --- | --- | --- |
 | Sommet pour l’action sur l’intelligence artificielle, Paris, 10 et 11 février 2025 | Le débat sur les possibilités de l’IA et ses conditions de déploiement est déjà international à la date de l’épreuve. | Amorce |
 | John Jumper et ses collègues, *Highly accurate protein structure prediction with AlphaFold*, *Nature*, 2021, équipe de DeepMind | Une structure prédite aide à orienter des expériences sur les protéines. | I.1 |
-| Erik Brynjolfsson, Danielle Li et Lindsey Raymond, *Generative AI at Work*, document de travail du NBER diffusé en 2023, étude d’un service client d’une entreprise américaine | La diffusion de savoir-faire produit des gains mesurables dans une organisation et pose la question de leur partage. | I.2 et III.2 |
+| Erik Brynjolfsson, Danielle Li et Lindsey Raymond, *Generative AI at Work*, document de travail du NBER diffusé en 2023, étude d’un service client d’une entreprise américaine | La diffusion de savoir-faire pourrait expliquer une partie des gains de productivité mesurés. Leur partage dépend de l’organisation du travail. | I.2 et III.2 |
 | Ziad Obermeyer et ses collègues, *Dissecting racial bias in an algorithm used to manage the health of populations*, *Science*, 2019, États-Unis | Les dépenses de santé reflètent en partie l’accès aux soins. Les utiliser pour estimer les besoins peut reconduire l’inégalité. | II.1 |
 | Appel automatisé imitant Joe Biden, New Hampshire, États-Unis, janvier 2024 | La voix de synthèse peut servir à fabriquer une apparence d’authenticité en période électorale. | II.2 |
 | Règlement (UE) 2024/1689 du 13 juin 2024 établissant des règles harmonisées concernant l’intelligence artificielle | Les garanties peuvent être graduées selon les usages et leurs risques. L’application du règlement suit un calendrier échelonné. | III.1 |
@@ -101,7 +103,7 @@ Le plan suit les effets d’une capacité technique depuis la tâche où elle es
 ## Introduction et conclusion rédigées
 
 > [!INDICATION]
-> Rédigez d’abord les deux paragraphes. Vérifiez que l’introduction conduit à une question précise et que la conclusion y répond par un jugement justifié.
+> Rédigez d’abord l’introduction et la conclusion. Vérifiez que l’introduction conduit à une question précise et que la conclusion y répond par un jugement justifié.
 
 #### Solution
 

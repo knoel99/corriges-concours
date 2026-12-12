@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 heures, avec un coefficient 3 ; toute note strictement inférieure à 10/20 est éliminatoire. Le dictionnaire papier non annoté est autorisé. Les trois réponses sont à rédiger en hindi. Le sujet n’impose pas de nombre de mots.
@@ -26,10 +28,10 @@ Répartition possible : 35 minutes pour lire et classer les faits, 50 pour la Q1
 
 भारत अपने पड़ोसियों को प्राथमिकता दे सकता है, लेकिन उनकी प्राथमिकताएँ तय नहीं कर सकता। मालदीव में मोहम्मद मुइज़्ज़ू ने ‘इंडिया आउट’ का नारा देकर संप्रभुता को चुनावी मुद्दा बनाया। लक्षद्वीप में पर्यटन को बढ़ावा देने की नरेंद्र मोदी की अपील पर कुछ मालदीवी मंत्रियों की टिप्पणियों से राजनयिक विवाद भी हुआ। इसके बावजूद अगस्त 2024 में मालदीव को 28 द्वीपों पर जलापूर्ति और जलनिकासी की परियोजनाएँ सौंपी गईं और यूपीआई से भुगतान की सुविधा शुरू करने पर सहमति बनी। राजनीतिक मतभेदों के बीच भी लोगों की रोज़मर्रा की ज़रूरतों पर साथ काम करना संभव था।
 
-श्रीलंका में राष्ट्रपति अनुरा दिसानायके जिस दल से जुड़े हैं, वह पहले भारत का विरोध करता था। फिर भी उन्होंने अपनी पहली विदेश यात्रा के लिए नई दिल्ली को चुना। ऋण संकट के बाद भारतीय बाज़ार तक पहुँच और निवेश से श्रीलंका को अपने निर्यात में विविधता लाने में मदद मिल सकती है। दूसरी ओर, चीन उसका प्रमुख ऋणदाता है और बीजिंग की यात्रा भी प्रस्तावित थी। **भारत के लिए चुनौती राजनीतिक बदलावों के बावजूद भरोसा बनाए रखने और आर्थिक सहयोग बढ़ाने की है, न कि पड़ोसियों से चीन के साथ अपने संबंध तोड़ने को कहने की।**
+श्रीलंका में राष्ट्रपति अनुरा दिसानायके जिस दल से जुड़े हैं, वह पहले भारत का विरोध करता था। फिर भी उन्होंने अपनी पहली विदेश यात्रा के लिए नई दिल्ली को चुना। ऋण संकट के बाद भारतीय बाज़ार तक पहुँच और निवेश से श्रीलंका को अपने निर्यात में विविधता लाने में मदद मिल सकती है। दूसरी ओर, चीन उसका एक प्रमुख द्विपक्षीय ऋणदाता है और बीजिंग की यात्रा भी प्रस्तावित थी। **भारत के लिए चुनौती राजनीतिक बदलावों के बावजूद भरोसा बनाए रखने और आर्थिक सहयोग बढ़ाने की है, न कि पड़ोसियों से चीन के साथ अपने संबंध तोड़ने को कहने की।**
 
 > [!METHODE]
-> **Rappel de langue.** भारत पर दख़ल देने का आरोप लगाया signifie « a accusé l’Inde d’ingérence ». Écrire भारत ने दख़ल दिया, « l’Inde s’est ingérée », transforme une accusation électorale en fait établi. Conserver le verbe d’attribution permet de parler de la souveraineté sans prendre le slogan à son compte.
+> **Rappel de langue.** Dans मालदीव सरकार पर आरोप लगाया, la postposition पर indique que l’accusation vise le gouvernement maldivien de l’époque. La proposition introduite par कि rapporte ce que le candidat affirme au sujet de l’ingérence indienne. Écrire भारत ने दख़ल दिया, « l’Inde s’est ingérée », transforme une accusation électorale en fait établi. Conserver le verbe d’attribution permet de parler de la souveraineté sans prendre le slogan à son compte.
 
 > [!PIEGE]
 > Distinguer l’existant du projet. Au Sri Lanka, l’accord de libre-échange existe ; c’est son élargissement qui est en discussion. Aux Maldives, les installations d’eau ont été remises, mais l’accord sur l’UPI vise à permettre le paiement : il ne prouve pas que le service fonctionne déjà.
@@ -42,7 +44,7 @@ Répartition possible : 35 minutes pour lire et classer les faits, 50 pour la Q1
 > Interroger चाहता है : cherche-t-on une intention, un titre officiel ou un résultat acquis ? Dans le document 3, distinguer les actions dont l’Inde est le sujet de celles qui reviennent aux pays invités.
 
 > [!INDICATION]
-> Suivre le parcours d’une priorité exprimée lors d’une consultation : dans quelle autre enceinte le ministère indien dit-il qu’elle trouve un écho ? Demander ensuite ce que la liste des participants ne permet pas de savoir.
+> Suivre le parcours d’une priorité exprimée lors d’une consultation : dans quelle autre enceinte le ministère indien dit-il qu’elle trouve un écho ? Se demander ensuite ce que le nombre de pays participants ne permet pas de savoir.
 
 #### Solution
 

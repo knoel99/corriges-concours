@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure 4 h, calculatrice autorisée. Ses 48 questions étudient quatre fonctions d’un flotteur Argo : régler sa flottabilité (Q1 à Q7), mesurer la conductivité de l’eau (Q8 à Q28), disposer d’énergie pendant plusieurs années (Q29 à Q42) et communiquer avec un satellite permettant sa localisation (Q43 à Q48). Les quatre parties sont indépendantes.
@@ -99,12 +101,14 @@ L’alternatif limite la polarisation et l’électrolyse. En immersion prolong�
 ### Q9
 #### Solution
 
-L’ALI idéal a un gain différentiel en boucle ouverte infini, une impédance d’entrée infinie, une impédance de sortie nulle et une réponse instantanée. **Les deux courants d’entrée sont nuls ; en régime linéaire, $v_+=v_-$.** La tension de sortie reste alors entre les limites de saturation. En saturation, la sortie vaut $+V_{\rm sat}$ ou $-V_{\rm sat}$ et l’égalité des potentiels d’entrée n’est plus imposée.
+L’ALI idéal a un gain différentiel en boucle ouverte infini, une impédance d’entrée infinie, une impédance de sortie nulle et une réponse instantanée. **Les deux courants d’entrée sont nuls ; en régime linéaire, $v_+=v_-$.** La tension de sortie reste alors entre les limites de saturation. En saturation, la sortie vaut $+V_{\rm sat}$ si $v_+>v_-$ et $-V_{\rm sat}$ si $v_+<v_-$.
 
 ### Q10
 #### Solution
 
-Soit $i$ le courant arrivant en A par la branche $RC$ série depuis la sortie. En A, la résistance et le condensateur reliés à la masse ont chacun $u_0$ à leurs bornes. La loi des nœuds donne $i=u_0/R+C\dot u_0$. Pour le condensateur série de tension $u_C$, on a $u_1-u_0=Ri+u_C$ et $\dot u_C=i/C$. En dérivant la loi de maille puis en substituant $i$ :
+Soit $i$ le courant arrivant en A par la branche $RC$ série depuis la sortie. En A, la résistance et le condensateur reliés à la masse ont chacun $u_0$ à leurs bornes. La loi des nœuds donne $i=u_0/R+C\dot u_0$.
+
+Pour le condensateur série de tension $u_C$, on a $u_1-u_0=Ri+u_C$ et $\dot u_C=i/C$. En dérivant la loi de maille puis en substituant $i$ :
 
 $$\dot u_1-\dot u_0=R\dot i+i/C.$$
 
@@ -119,7 +123,9 @@ avec $\boxed{\omega_0=1/(RC)}$.
 
 Le pont $R_b,R_a$ n’est pas chargé par l’entrée inverseuse. Son point milieu est à $v_-=u_1R_a/(R_a+R_b)$. Or $v_-=v_+=u_0$. Ainsi,
 
-$$\boxed{u_1=G u_0},\qquad G=1+\frac{R_b}{R_a}.$$
+$$\boxed{u_1=G u_0},$$
+
+avec $\displaystyle G=1+\frac{R_b}{R_a}$.
 
 ### Q12
 #### Solution
@@ -137,7 +143,9 @@ $$\boxed{f_0=\frac{1}{2\pi RC}}.$$
 ### Q13
 #### Solution
 
-À géométrie fixe et en milieu magnétique linéaire, l’inductance propre $L_a$ est le coefficient reliant le flux **total enlacé** par le circuit $a$, dû à son propre courant, à ce courant : $\Phi_{a\leftarrow a}=L_ai_a$. L’inductance mutuelle relie le flux enlacé par un circuit au courant dans l’autre : $\Phi_{b\leftarrow a}=M i_a$ et, par réciprocité, $\Phi_{a\leftarrow b}=M i_b$. **$L$ et $M$ s’expriment en henrys ; le signe de $M$ dépend des orientations.**
+À géométrie fixe et en milieu magnétique linéaire, l’inductance propre $L_a$ est le coefficient reliant le flux **total enlacé** par le circuit $a$, dû à son propre courant, à ce courant : $\Phi_{a\leftarrow a}=L_ai_a$.
+
+L’inductance mutuelle relie le flux enlacé par un circuit au courant dans l’autre : $\Phi_{b\leftarrow a}=M i_a$ et, par réciprocité, $\Phi_{a\leftarrow b}=M i_b$. **$L$ et $M$ s’expriment en henrys ; le signe de $M$ dépend des orientations.**
 
 ### Q14
 #### Solution
@@ -151,7 +159,9 @@ $$\boxed{L_b=\frac{\mu_0 N_b^2\pi r_b^2}{\ell}}.$$
 ### Q15
 #### Solution
 
-Avec $r_a\le r_b$, le champ de $S_a$ ne traverse chaque spire de $S_b$ que sur la section $\pi r_a^2$, car il est nul en dehors de $S_a$. Les orientations sont concordantes. Le flux mutuel total enlacé par $S_b$ est $N_b\pi r_a^2\mu_0 N_a i_a/\ell$, d’où
+Avec $r_a\le r_b$, le champ de $S_a$ ne traverse chaque spire de $S_b$ que sur la section $\pi r_a^2$, car il est nul en dehors de $S_a$.
+
+Les orientations sont concordantes. Le flux mutuel total enlacé par $S_b$ est $N_b\pi r_a^2\mu_0 N_a i_a/\ell$, d’où
 
 $$\boxed{M=\frac{\mu_0N_aN_b\pi r_a^2}{\ell}}.$$
 
@@ -162,7 +172,9 @@ Si l’on échange l’ordre des rayons, c’est toujours la section du plus pet
 
 La moyenne géométrique des inductances propres est $\sqrt{L_aL_b}=\mu_0 N_aN_b\pi r_ar_b/\ell$. D’après Q15,
 
-$$\boxed{M=k\sqrt{L_aL_b}},\qquad k=\frac{r_a}{r_b}\quad(r_a\le r_b).$$
+$$\boxed{M=k\sqrt{L_aL_b}}.$$
+
+Pour $r_a\le r_b$, on a $\boxed{k=r_a/r_b}$.
 
 Plus généralement, pour les orientations choisies, $k=\min(r_a,r_b)/\max(r_a,r_b)$.
 
@@ -250,21 +262,29 @@ L’entrée inverseuse est à la masse virtuelle. Tout courant $i_{\rm ent}$ com
 
 $$\boxed{v_m=-R_M i_{\rm ent}}.$$
 
-Avec $i_{4,\lim}$ repéré du nœud vers la bobine sur le fil supérieur, $i_{\rm ent}=-i_{4,\lim}$ et $v_m=R_M i_{4,\lim}$. Avec un repérage entrant au sommateur, on écrit au contraire $v_m=-R_M i_{4,\lim}$. **Le gain de conversion en amplitude est $R_M$.**
+Sur la figure 8, la flèche de $i_{4,\lim}$ va du nœud vers la bobine. Ainsi $i_{\rm ent}=-i_{4,\lim}$ et
+
+$$\boxed{v_m=R_M i_{4,\lim}}.$$
+
+**Le gain de conversion en amplitude est $R_M$.**
 
 ### Q26
 #### Solution
 
 Les deux bornes d’entrée du convertisseur sont au même potentiel alors qu’un courant peut circuler. Par conséquent,
 
-$$\boxed{R_{\rm entrée}=0}.$$
+$$\boxed{R_{\text{entrée}}=0}.$$
 
 En régime linéaire idéal, le secondaire fonctionne donc comme en court-circuit, mais la sortie délivre **une tension mesurable proportionnelle au courant**, sans insérer de résistance de mesure en série.
 
 ### Q27
 #### Solution
 
-Le secondaire n’a que deux bornes. Le courant qui entre dans la bobine par le fil supérieur en ressort intégralement par le fil inférieur. **$i_m=i_{4,\lim}$ pour des flèches suivant le tour de la maille** ; les courants comptés tous deux entrants dans le convertisseur sont opposés. Ce courant de retour se referme par le commun de l’alimentation de l’ALI, son étage de sortie et $R_M$. Il ne traverse pas l’entrée $+$ de l’ALI.
+Le secondaire n’a que deux bornes. Le courant qui entre dans la bobine par le fil supérieur en ressort intégralement par le fil inférieur, dans le sens de la flèche de $i_m$ sur la figure 8. D’après Q24,
+
+$$\boxed{i_m=i_{4,\lim}=-\frac{u_1}{N_1N_4R_e}}.$$
+
+Ce courant est induit dans la bobine de mesure par le courant ionique. Il se referme par le commun de l’alimentation de l’ALI, son étage de sortie et $R_M$. Il ne traverse pas l’entrée $+$ de l’ALI.
 
 ### VI – Étalonnage du capteur
 
@@ -273,10 +293,12 @@ Le secondaire n’a que deux bornes. Le courant qui entre dans la bobine par le 
 
 Chaque sel libère un cation et un anion par formule dissoute. En assimilant les activités aux concentrations rapportées à $c^\circ=1\ \mathrm{mol\,L^{-1}}$, la solubilité est $s=c^\circ\sqrt{K_s}$. À pH neutre, la contribution de l’eau à $\sigma$ vaut environ $5{,}5\times10^{-6}\ \mathrm{S\,m^{-1}}$, négligeable. On applique la loi de Kohlrausch avec les concentrations en $\mathrm{mol\,m^{-3}}$.
 
-| Sel | $s$ ($\mathrm{mol\,L^{-1}}$) | $\sigma$ ($\mathrm{S\,m^{-1}}$) | $\sigma/V_m$ ($\mathrm{S\,m^{-1}\,V^{-1}}$) |
-|---|---:|---:|---:|
-| $\mathrm{CaSO_4}$ | $4{,}90\times10^{-3}$ | $0{,}137$ | $1{,}52$ |
-| $\mathrm{KMnO_4}$ | $0{,}480$ | $6{,}46$ | $1{,}51$ |
+$$\begin{array}{lccc}
+\text{Sel} & s\ (\mathrm{mol\,L^{-1}}) & \sigma\ (\mathrm{S\,m^{-1}}) & \sigma/V_m\ (\mathrm{S\,m^{-1}\,V^{-1}})\\
+\hline
+\mathrm{CaSO_4} & 4{,}90\times10^{-3} & 0{,}137 & 1{,}52\\
+\mathrm{KMnO_4} & 0{,}480 & 6{,}46 & 1{,}51
+\end{array}$$
 
 Les deux estimations concordent : $\boxed{k_{\rm cell}\simeq 1{,}5\ \mathrm{S\,m^{-1}\,V^{-1}}}$. La borne marine de $75\ \mathrm{mS\,cm^{-1}}$ correspond à $7{,}5\ \mathrm{S\,m^{-1}}$, soit **environ 5 V**. Le second étalon monte à $64{,}6\ \mathrm{mS\,cm^{-1}}$ : il couvre une grande partie de la gamme, mais la borne supérieure demande une légère extrapolation et une sortie non saturée.
 
@@ -437,7 +459,9 @@ Avec $\theta=\theta_h-\omega t$, la distance vérifie $d^2=r^2+R_T^2-2rR_T\cos\t
 
 $$v_r=-\frac{rR_T\omega\sin\theta}{d}.$$
 
-**À l’approche, $v_r<0$ ; à la verticale, $v_r=0$ ; à l’éloignement, $v_r>0$.** La distance minimale est $h_s$ à $t=T/2\simeq404\ \mathrm s$. La courbe est antisymétrique par rapport à ce passage. Aux horizons, $d=r\sin\theta_h$ : les vitesses radiales extrêmes valent environ $-6{,}83$ et $+6{,}83\ \mathrm{km\,s^{-1}}$. C’est la projection de la vitesse qui change, non sa norme orbitale.
+**À l’approche, $v_r<0$ ; à la verticale, $v_r=0$ ; à l’éloignement, $v_r>0$.** La distance minimale est $h_s$ à $t=T/2\simeq404\ \mathrm s$. La courbe est antisymétrique par rapport à ce passage.
+
+Aux horizons, $d=r\sin\theta_h$ : les vitesses radiales extrêmes valent environ $-6{,}83$ et $+6{,}83\ \mathrm{km\,s^{-1}}$. C’est la projection de la vitesse qui change, non sa norme orbitale.
 
 ### III – Communication et localisation du flotteur
 
@@ -457,13 +481,33 @@ C’est **l’effet Doppler** : la fréquence diminue si le récepteur s’éloi
 ### Q48
 #### Solution
 
-Soit $f_c$ la fréquence émise. Dans le modèle de Q47, la mesure fournit la vitesse radiale :
+Soit $f_c$ la fréquence émise et $d(t)$ la distance entre le flotteur et le satellite. En dérivant la phase $2\pi f_c(t-d(t)/c)+\varphi$ de Q47, on obtient $2\pi f(t)$. La vitesse radiale vaut donc
 
 $$\boxed{v_r(t)=c\,\frac{f_c-f(t)}{f_c}}.$$
 
-Une fréquence supérieure à $f_c$ traduit l’approche ; une fréquence inférieure traduit l’éloignement. Le franchissement de $f_c$ entre les deux situe le passage au plus près. **Si $f_c=f_a$**, un écart de $+1\ \mathrm{kHz}$ correspond à $v_r\simeq-0{,}746\ \mathrm{km\,s^{-1}}$. Si $f_a$ n’est qu’une référence d’affichage, il faut d’abord déterminer le niveau de $f_c$.
+Une fréquence supérieure à $f_c$ traduit l’approche. Une fréquence inférieure traduit l’éloignement. Le franchissement de $f_c$ entre les deux situe le passage au plus près.
 
-Connaissant l’orbite, on peut comparer la courbe Doppler mesurée à celle calculée pour différentes positions du flotteur. Si le survol est vertical, le flotteur est au point sous le satellite à l’instant du passage au plus près ; le seul changement de signe de $v_r$ ne prouve pas cette verticalité. **Le tracé expérimental de la figure 15 n’est pas restitué dans l’extrait : aucun instant de passage ni extremum mesuré ne peut être chiffré à partir des seules graduations.**
+La courbe de la figure 15 est presque antisymétrique autour de son passage par zéro. On assimile donc $f_c$ à $f_a$ et l’on lit **un passage au plus près vers $t_*=1\,465\ \mathrm s$**.
+
+Entre 1 190 s et 1 740 s environ, le décalage passe de $+6{,}1$ à $-6{,}1\ \mathrm{kHz}$. La vitesse radiale passe ainsi d’environ **$-4{,}6$ à $+4{,}6\ \mathrm{km\,s^{-1}}$**.
+
+À $50\ \mathrm s$ de part et d’autre de $t_*$, les décalages sont voisins de $+1{,}5$ et $-1{,}5\ \mathrm{kHz}$. La pente centrale vaut donc environ $-30\ \mathrm{Hz\,s^{-1}}$, d’où
+
+$$\dot v_r(t_*)=-\frac{c}{f_a}\dot f(t_*)\simeq22\ \mathrm{m\,s^{-2}}.$$
+
+Gardons F fixe et l’orbite circulaire de Q45. Soit P la projection orthogonale de F sur le plan orbital et $b=\mathrm{OP}$. Le produit scalaire $\overrightarrow{OF}\cdot\overrightarrow{OS}$ est égal à $\overrightarrow{OP}\cdot\overrightarrow{OS}$. Il est maximal au plus près, quand ces deux derniers vecteurs sont de même sens. On a donc
+
+$$d^2=r^2+R_T^2-2rb\cos\big(\omega(t-t_*)\big).$$
+
+En dérivant deux fois puis en évaluant à $t_*$, où $\dot d=0$, on obtient pour $d_*=d(t_*)$
+
+$$d_*\dot v_r(t_*)=rb\omega^2.$$
+
+En éliminant $rb$ à l’aide de la distance à $t_*$, il vient
+
+$$d_*^2+\frac{2\dot v_r(t_*)}{\omega^2}d_*-(r^2+R_T^2)=0.$$
+
+La racine positive donne **$d_*\simeq2\,200\ \mathrm{km}$**, bien au-delà des 650 km d’altitude. **Le satellite ne passe donc pas à la verticale du flotteur.** Si l’orbite est connue, l’instant et la distance du passage au plus près laissent deux positions possibles, symétriques par rapport au plan orbital.
 
 ## Bilan
 

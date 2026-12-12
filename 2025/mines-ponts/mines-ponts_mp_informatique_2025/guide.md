@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve dure **3 heures**, sans calculatrice. Ses 28 questions traitent un problème d’apprentissage exact : on ne connaît pas le langage $L$, mais on peut demander si un mot lui appartient et si un automate le reconnaît. L’intérêt de la seconde requête tient à la réponse négative : l’oracle ne se contente pas de refuser l’automate, il donne un mot sur lequel celui-ci se trompe.
@@ -91,7 +93,7 @@ Une recherche peut ainsi choisir un seul sous-arbre. Pour ajouter une clé ou me
 
 #### Solution
 
-Les trois colonnes du tableau sont trois dictionnaires différents :
+La première colonne donne les clés communes aux trois dictionnaires. Les trois suivantes donnent les valeurs associées.
 
 | Clé | Valeur pour `delta_a` | Valeur pour `delta_b` | Valeur pour `un_a` |
 |---|---|---|---|
@@ -277,12 +279,12 @@ let states_of_disctree (t:disctree) : state list =
   collect t []
 ```
 
-L’invariant de l’auxiliaire est que `collect t acc` donne les étiquettes de `t`, de gauche à droite, suivies de `acc`. Au nœud, les étiquettes de droite sont placées devant `acc`, puis celles de gauche devant le tout. Une feuille ne demande qu’un `::` ; le mot qui lui sert d’étiquette n’est pas recopié.
+L’invariant de l’auxiliaire est que `collect t acc` donne les étiquettes des feuilles de `t`, de gauche à droite, suivies de `acc`. Au nœud, les étiquettes de droite sont placées devant `acc`, puis celles de gauche devant le tout. Une feuille ne demande qu’un `::` ; le mot qui lui sert d’étiquette n’est pas recopié.
 
 S’il y a $k$ sommets internes et $f$ feuilles, le nombre d’arêtes est $2k$ en comptant les fils, et $k+f-1$ en comptant les sommets autres que la racine. Il y a donc $2f-1$ sommets au total. À coût constant par sommet, le parcours est en **$\Theta(f)$**.
 
 > [!PIEGE]
-> Avec `feuilles l @ feuilles r`, la liste de gauche serait recopiée. Dans un arbre en peigne, une même étiquette pourrait ainsi être recopiée à chacun de ses ancêtres.
+> Avec `feuilles l @ feuilles r`, la liste de gauche serait recopiée. Dans un peigne où chaque fils droit est une feuille, le maillon de la feuille la plus à gauche serait ainsi recopié à chaque concaténation. Le mot lui-même reste partagé.
 
 ### Q15
 > [!INDICATION]
@@ -290,11 +292,13 @@ S’il y a $k$ sommets internes et $f$ feuilles, le nombre d’arêtes est $2k$ 
 
 #### Solution
 
-Ici $L$ est le langage dénoté par $ab^*a$. Tous ses mots commencent par $a$. Quel que soit le discriminant $v$, le mot $bav$ commence par $b$ : chaque réponse de l’oracle est négative. Dans $T_0$, on va donc à droite à la racine $\varepsilon$, puis à droite au nœud $bbbba$, puis à droite au nœud $aba$. On obtient
+Ici $L$ est le langage dénoté par $ab^*a$. Tous ses mots commencent par $a$. Quel que soit le discriminant $v$, le mot $bav$ commence par $b$ et chaque réponse de l’oracle est négative.
+
+Dans $T_0$, on va donc toujours à droite. On passe successivement par les nœuds $\varepsilon$, $bbbba$ et $aba$. On obtient
 
 $$\boxed{\lfloor ba\rfloor=b.}$$
 
-La phrase de l’extrait sur le criblage de $abb$ comporte une inversion d’appartenance : $abb$ n’appartient pas à $L$, mais en lui ajoutant $b^4a$ on obtient $ab^6a$, qui appartient à $L$. C’est bien ce qui explique le chemin allant à droite puis à gauche vers la feuille $a$.
+L’exemple du sujet inverse les réponses pour le criblage de $abb$. Ce mot n’appartient pas à $L$. En lui ajoutant $b^4a$, on obtient $ab^6a$, qui appartient à $L$. C’est bien ce qui explique le chemin allant à droite puis à gauche vers la feuille $a$.
 
 ### Q16
 > [!INDICATION]
@@ -369,7 +373,7 @@ La réciproque ne vaut pas pour un arbre quelconque. Avec une seule feuille, par
 
 #### Solution
 
-Soient $p$ et $q$ deux étiquettes différentes. Leurs criblats sont respectivement $p$ et $q$, car l’arbre est accessible. Ils sont donc différents, et Q18 montre que $p$ et $q$ ne peuvent pas appartenir à la même classe.
+Soient $p$ et $q$ les étiquettes de deux feuilles distinctes. Leurs criblats sont respectivement $p$ et $q$, car l’arbre est accessible. Ils sont donc différents, et Q18 montre que $p$ et $q$ ne peuvent pas appartenir à la même classe.
 
 Associer à chaque feuille la classe de son étiquette définit ainsi une injection dans l’ensemble des classes de $\equiv_L$. Cet ensemble est fini par Q13. La borne cherchée est
 
@@ -464,7 +468,11 @@ La racine $\varepsilon$ teste directement l’appartenance. La feuille gauche es
 
 #### Solution
 
-Soit $\rho_i$ le suffixe restant après $\pi_i$. Pour $i<\gamma$, la première lettre de $\rho_i$ est $c_i$ et sa queue est $\sigma_i$. Une fois $c$ entièrement lu, $\rho_\gamma=\varepsilon$. Les définitions prolongées sont $\tau_i=p_i\rho_i$ et $\widehat\tau_i=\widehat p_i\rho_i$, sans faire intervenir de lettre $c_\gamma$.
+L’état initial noté $q_\varepsilon$ est $\varepsilon$. Soit $\rho_i$ le suffixe restant après $\pi_i$.
+
+Pour $i<\gamma$, la première lettre de $\rho_i$ est $c_i$. La factorisation de $c$ impose de lire $\sigma_i=c_{i+1}\cdots c_{\gamma-1}$ pour la queue de ce suffixe. En particulier, $\sigma_{\gamma-1}=\varepsilon$.
+
+Une fois $c$ entièrement lu, $\rho_\gamma=\varepsilon$. Les définitions prolongées sont $\tau_i=p_i\rho_i$ et $\widehat\tau_i=\widehat p_i\rho_i$, sans faire intervenir de lettre $c_\gamma$.
 
 **Du côté du criblage.** On a $p_\gamma=\lfloor c\rfloor$. L’étiquette $p_\gamma$ se crible vers elle-même. Les mots $c$ et $p_\gamma$ ayant le même criblat dans un arbre démêlant, Q21 donne
 
@@ -506,14 +514,20 @@ let split (t:disctree) (c:word) : state * state * disc =
 
 `p'` provient du criblage du **préfixe entier** prolongé d’une lettre. `q'` provient d’une **transition de l’automate**. Le premier succès donne bien le plus petit indice satisfaisant les conditions. Si l’on prend la séparation comme une conséquence admise de la divergence, son test serait redondant sous cette hypothèse.
 
-**Pourquoi distinguer cette réponse d’un programme garanti ?** Q24 donne des états égaux au départ et distincts à la fin, donc forcément une première divergence. Elle n’identifie pas le suffixe restant comme discriminant. On peut le vérifier sur un petit crible : prenons $L=\{aa,aaa\}$, le test $\varepsilon$ à la racine, $aa$ à gauche et $\varepsilon$ à droite. L’état initial de l’automate boucle sur les deux lettres puisque ni $a$ ni $b$ n’est accepté par $L$. Le mot $c=aaa$ est donc un contre-exemple autorisé.
+**Pourquoi distinguer cette réponse d’un programme garanti ?** Q24 donne des états égaux au départ et distincts à la fin, donc forcément une première divergence. Elle n’identifie pas le suffixe restant comme discriminant.
+
+Prenons $L=\{aa,aaa\}$. Le crible porte le test $\varepsilon$ à la racine, $aa$ à gauche et $\varepsilon$ à droite.
+
+L’état initial de l’automate boucle sur les deux lettres puisque $a$ et $b$ sont tous deux hors de $L$. Le mot $c=aaa$ est donc un contre-exemple autorisé.
 
 | Longueur du préfixe | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
 | Criblat du préfixe $p_i$ | $\varepsilon$ | $\varepsilon$ | $aa$ | $aa$ |
 | État atteint $\widehat p_i$ | $\varepsilon$ | $\varepsilon$ | $\varepsilon$ | $\varepsilon$ |
 
-Le seul indice candidat est $i=1$. Il faudrait séparer $a$ et $aa$ par le suffixe $a$. Or les concaténations $aa$ et $aaa$ sont **toutes deux acceptées**. Le cas d’échec du programme est donc exclu par l’admission, mais pas par les définitions. Il n’existe pas de fonction totale réalisant cette spécification littérale sur tous les contre-exemples.
+Le seul indice candidat est $i=1$. Il faudrait séparer $a$ et $aa$ par le suffixe $a$. Or les concaténations $aa$ et $aaa$ **appartiennent toutes deux au langage cible**, alors que l’automate proposé les refuse toutes deux.
+
+Le cas d’échec du programme est donc exclu par l’admission, mais pas par les définitions. Il n’existe pas de fonction totale réalisant cette spécification littérale sur tous les contre-exemples.
 
 ### Q26
 > [!INDICATION]

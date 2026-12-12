@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cette épreuve de chimie, biologie et physiopathologie humaines dure 4 h. Les deux parties se traitent sur des copies distinctes. La chimie (1 h indicative, coefficient 3) étudie la fumée de cigarette, l’oxygénothérapie et le dosage d’un marqueur du tabagisme. La biologie et physiopathologie humaines (BPH, 3 h indicatives, coefficient 13) porte sur l’endométriose et le cancer du col de l’utérus. Les documents 2 et 6 à compléter figurent sur la page 16 à rendre avec la copie de BPH.
@@ -29,6 +31,14 @@ H — C ═ C — C — H
 #### Solution
 
 On entoure le carbone de droite, son oxygène doublement lié et l’hydrogène porté par ce même carbone. L’ensemble forme le **groupe aldéhyde** $-\mathrm{C(=O)-H}$.
+
+```text
+           ╭──────╮
+    H   H  │O     │
+    |   |  │║     │
+H — C ═ C —│C — H │
+           ╰──────╯
+```
 
 ### Q3
 
@@ -145,14 +155,14 @@ Depuis l’ordonnée $A=0{,}36$, on trace une horizontale jusqu’à la droite d
 
 ```text
      ↑ A
-0,72 |                        /
-     |                    /
-     |                /
-0,36 |------------●
-     |        /   :
-     |    /       :
-   0 +------------↓-----------+→ Cₘ (mg·L⁻¹)
-     0            9          18
+0,72 |                       /
+     |                   /
+     |               /
+0,36 |-----------●
+     |       /   :
+     |   /       :
+   0 +-----------↓-----------+→ Cₘ (mg·L⁻¹)
+     0           9          18
 ```
 
 $$\boxed{C_{m,\text{diluée}}\simeq9{,}0\ \mathrm{mg\,L^{-1}}}$$
@@ -262,7 +272,7 @@ Dans les deux situations du document 3B, les lésions stimulent les nocicepteurs
 
 #### Solution
 
-Sans contraception (4A), l’endomètre s’amincit au moment des règles, puis s’épaissit nettement au cours du cycle avant de s’amincir à nouveau. Ce profil se répète au cours de l’année. Sous la pilule œstroprogestative (4B), la muqueuse **reste plus mince et ses variations d’épaisseur sont moins marquées** pendant le cycle et au fil des mois.
+Sans contraception (4A), l’endomètre s’amincit au moment des règles, puis s’épaissit nettement au cours du cycle avant de s’amincir à nouveau. Ce profil se répète au cours de l’année. Sous la pilule œstroprogestative (4B), **l’épaisseur maximale de la muqueuse est plus faible et ses variations sont moins marquées** pendant le cycle et au fil des mois.
 
 ### Q1.2.7
 

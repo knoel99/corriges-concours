@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 **4 heures, calculatrice autorisée, 37 questions.** La résidence ABC fournit un cas où une décision technique peut améliorer un indicateur et en dégrader un autre. Incliner les panneaux augmente la production électrique, mais il faut construire un support ; stocker l’énergie favorise l’autoconsommation, mais il faut fabriquer et renouveler les batteries. Le fil conducteur est la comparaison à service rendu donné, sur cinquante ans.
@@ -45,7 +47,7 @@ Les $2\,200\ \mathrm L$ du transport sont une consommation supplémentaire, non 
 
 $$\begin{aligned}
 PRC_{\mathrm{gazole}}&=(1\,600+2\,200)\times2{,}6=9\,880\ \mathrm{kg\,CO_2e},\\
-PRC_{\mathrm{électricité}}&=405\,000\times0{,}079=31\,995\ \mathrm{kg\,CO_2e},\\
+PRC_{\text{électricité}}&=405\,000\times0{,}079=31\,995\ \mathrm{kg\,CO_2e},\\
 PRC_c&=41\,875\ \mathrm{kg\,CO_2e}.
 \end{aligned}$$
 
@@ -197,17 +199,17 @@ S_{\mathrm{mod}}&=1{,}046\times1{,}559=1{,}630714\ \mathrm{m^2},\\
 P_{\mathrm{in}}&=\mathrm{Irr}\,S_{\mathrm{mod}}\simeq1\,631\ \mathrm W.
 \end{aligned}$$
 
-En posant $k=P_{\mathrm{in}}/100\simeq16{,}307\ \mathrm W$, le nombre à inscrire dans une case « rendement (%) » est la puissance électrique divisée par $k$.
+En posant $k=P_{\mathrm{in}}/100\simeq16{,}307\ \mathrm W$, le nombre à inscrire dans une case « rendement (%) » est la puissance électrique divisée par $k$. Les valeurs lues sur les courbes sont approximatives. À 25 °C, on conserve les valeurs nominales du document réponse.
 
 | Point et grandeur | 0 °C | 25 °C | 50 °C | 75 °C |
 |---|---:|---:|---:|---:|
-| Optimal : tension (V) | $U_0^\star$ | **55** | $U_{50}^\star$ | $U_{75}^\star$ |
-| Optimal : puissance (W) | $P_0^\star$ | **310** | $P_{50}^\star$ | $P_{75}^\star$ |
-| Optimal : rendement (%) | $P_0^\star/k$ | **19,0** | $P_{50}^\star/k$ | $P_{75}^\star/k$ |
-| À 55 V : puissance (W) | $P_0(55)$ | **310** | $P_{50}(55)$ | $P_{75}(55)$ |
-| À 55 V : rendement (%) | $P_0(55)/k$ | **19,0** | $P_{50}(55)/k$ | $P_{75}(55)/k$ |
+| Tension optimale (V) | 59,3 | **55** | 50,1 | 45,5 |
+| Puissance optimale (W) | 332,2 | **310** | 286,4 | 262,2 |
+| Rendement optimal (%) | 20,4 | **19,0** | 17,6 | 16,1 |
+| Puissance à 55 V (W) | 318,2 | **310** | 238,2 | 34,8 |
+| Rendement à 55 V (%) | 19,5 | **19,0** | 14,6 | 2,1 |
 
-Ici l’indice 0 de $U_0^\star$ désigne **0 °C**, et non la tension nominale à 25 °C. Les sommets et les intersections pour 0, 50 et 75 °C ne sont pas chiffrables sur le texte extrait : les légendes sont présentes, pas les courbes. Le sommet se déplace vers des tensions plus faibles quand le panneau chauffe. À tension bloquée, la perte de puissance à une température donnée est $P_T^\star-P_T(55)$. **Le MPPT règle la tension pour éviter cette perte** ; il ne supprime pas la variation de la puissance maximale elle-même avec la température.
+Le sommet se déplace vers des tensions plus faibles quand le panneau chauffe. À tension bloquée, la perte de puissance $P_T^\star-P_T(55)$ passe d’environ $14\ \mathrm W$ à 0 °C à $227\ \mathrm W$ à 75 °C. **Le MPPT règle la tension pour éviter cette perte.** La puissance maximale elle-même varie avec la température.
 
 ### Q11
 > [!INDICATION]
@@ -227,13 +229,21 @@ Les seize tensions s’ajoutent : la branche délivre $16\times55=880\ \mathrm V
 > Pour un modèle petits signaux, faut-il prendre la pente de la tangente ou celle de la droite passant par l’origine ?
 
 > [!INDICATION]
-> Si la tangente est illisible, traduire par une dérivée le fait que le produit $UI(U)$ est maximal au point donné.
+> Pour contrôler la lecture, traduire par une dérivée le fait que le produit $UI(U)$ est maximal au point nominal de l’énoncé.
 
 #### Solution
 
 La pente cherchée est $I'(U_0)$. En convention générateur, une augmentation de tension entraîne localement une diminution de courant. Dans un modèle $I\simeq I_{\mathrm{ord}}-U/r_p$, la résistance positive est donc l’**opposé de l’inverse de la pente**.
 
-Au maximum de puissance :
+Tracer la tangente à $55\ \mathrm V$ et choisir deux points éloignés **sur cette droite**. On y lit environ $6{,}2\ \mathrm A$ à $50\ \mathrm V$ et $5{,}05\ \mathrm A$ à $60\ \mathrm V$. On en déduit
+
+$$\begin{aligned}
+I'(55\ \mathrm V)&\simeq\frac{5{,}05-6{,}2}{60-50}=-0{,}115\ \mathrm{A\,V^{-1}},\\
+r_p&\simeq8{,}7\ \Omega,\\
+R_c&=\frac{16r_p}{2}\simeq70\ \Omega.
+\end{aligned}$$
+
+La pente varie rapidement près du coude. Sur la courbe de puissance à 25 °C, le sommet se situe vers $54{,}7\ \mathrm V$. L’énoncé arrondit cette tension à $55\ \mathrm V$, ce qui explique l’écart avec le calcul suivant où l’on impose que le point nominal soit exactement au maximum.
 
 $$\begin{aligned}
 0&=\left.\frac{\mathrm d(UI)}{\mathrm dU}\right|_{U_0}=I(U_0)+U_0 I'(U_0),\\
@@ -332,7 +342,11 @@ z(t)&=\frac{m\tilde u^2}{2}.
 
 La moyenne $z$ a le signe de $m$ même lorsque l’amplitude de l’ondulation change. Pour restituer la pente avec sa valeur et son unité, il faut :
 
-$$\boxed{K=\frac{2}{\tilde u^2}=\frac2{5^2}=0{,}080\ \mathrm{V^{-2}}}$$
+$$\boxed{\begin{aligned}
+K&=\frac{2}{\tilde u^2}\\
+&=\frac2{5^2}\\
+&=0{,}080\ \mathrm{V^{-2}}.
+\end{aligned}}$$
 
 > [!METHODE]
 > Cette détection synchrone mesure une pente sans dériver numériquement des mesures bruitées : une petite variation connue est injectée, puis on extrait la partie de la réponse corrélée à cette variation.
@@ -393,7 +407,9 @@ La pulsation propre et l’amortissement sont ceux de Q13 ; seul l’amortisseme
 
 #### Solution
 
-À faible pulsation, le module est proportionnel à $1/R_c$. Quand $R_c$ diminue, la boucle coupe donc l’axe 0 dB à plus haute pulsation pour le même $K_i$. De plus, en dessous de $\omega_0$, le terme $(L/R_c)j\omega$ augmente le retard de phase du LC. **Le cas défavorable des deux diagrammes est $10\ \Omega$**, et non $10\ \mathrm{k\Omega}$.
+À faible pulsation, le module est proportionnel à $1/R_c$. Quand $R_c$ diminue, la boucle coupe donc l’axe 0 dB à plus haute pulsation pour le même $K_i$.
+
+De plus, en dessous de $\omega_0$, le terme $(L/R_c)j\omega$ augmente le retard de phase du LC. **Le cas défavorable est $R_c=10\ \Omega$** (trait plein).
 
 Voici la construction sur le diagramme défavorable :
 
@@ -401,14 +417,14 @@ Voici la construction sur le diagramme défavorable :
 2. Abaisser le diagramme de gain pour que ce point vienne à 0 dB. Si la hauteur initiale est $g$ dB, il faut $20\log_{10}K_i=-g$ relativement au gain unitaire.
 3. À la phase $-180^\circ$, lire la distance **du nouveau gain** à 0 dB.
 
-Les courbes ne sont pas visibles dans l’extraction, mais Q20 permet de reconstituer les lectures. Pour cela, à $p=j\omega$, le dénominateur du LC est $1-LC\omega^2+jL\omega/R_c$. On obtient :
+Les deux reports verticaux sur le document réponse donnent environ $2{,}9$ et $22\ \mathrm{rad\,s^{-1}}$. On peut affiner ces lectures avec Q20 en écrivant le dénominateur du LC à $p=j\omega$ sous la forme $1-LC\omega^2+jL\omega/R_c$.
 
 | Repère graphique | $\omega$ ($\mathrm{rad\,s^{-1}}$) | Gain initial | Gain réglé |
 |---|---:|---:|---:|
 | Phase $-135^\circ$ | 2,89 | $+35{,}5$ dB | 0 dB |
 | Phase $-180^\circ$ | 21,7 | $+3{,}6$ dB | $-31{,}9$ dB |
 
-D’où **$K_i\simeq10^{-35{,}5/20}\simeq0{,}0167$** dans la convention de l’énoncé, et **une marge de gain d’environ $32\ \mathrm{dB}$**. Pour contrôler la seconde abscisse, les retards du LC et de l’estimateur doivent totaliser $90^\circ$ en plus des $90^\circ$ de l’intégrateur ; cela donne $\omega_{-180}=1/\sqrt{LC+L/(R_c\omega_f)}$.
+D’où **$K_i\simeq10^{-35{,}5/20}\simeq0{,}0168$** dans la convention de l’énoncé, et **une marge de gain d’environ $32\ \mathrm{dB}$**. Pour contrôler la seconde abscisse, les retards du LC et de l’estimateur doivent totaliser $90^\circ$ en plus des $90^\circ$ de l’intégrateur. On retrouve alors $\omega_{-180}=1/\sqrt{LC+L/(R_c\omega_f)}$.
 
 ### Q22
 > [!INDICATION]
@@ -428,10 +444,10 @@ Au sommet, $m=0$ : **la composante de puissance du premier ordre à $50\ \mathrm
 
 Il y a deux tests distincts.
 
-- **Précision.** Après stabilisation, l’intégrateur impose la pente nulle. Sur la caractéristique à un sommet de la chaîne, cela correspond à $p_{c,\infty}=P^\star_{\mathrm{chaîne},50}$ dans le modèle moyenné. L’erreur permanente est nulle à l’approximation de Q22.
-- **Rapidité.** Identifier l’abscisse $t_T$ du saut de température. Prendre la référence optimale à 50 °C sur la figure 11, ou multiplier la puissance optimale d’un module à 50 °C par 32. Tracer une horizontale à 95 % de cette référence et relever l’instant $t_r$ du retour durable de la puissance au-dessus de la ligne. La vérification est **$t_r-t_T\leq1\ \mathrm s$**.
+- **Précision.** Après stabilisation, l’intégrateur impose la pente nulle. Sur la caractéristique à un sommet de la chaîne, cela correspond à $p_{c,\infty}=P^\star_{\text{chaîne},50}$ dans le modèle moyenné. L’erreur permanente est nulle à l’approximation de Q22. Sur la figure 11, la courbe rejoint la référence en pointillés à la précision du tracé.
+- **Rapidité.** À 50 °C, on lit une puissance optimale d’environ $9{,}165\ \mathrm{kW}$ pour la chaîne, en accord avec les $32\times286{,}4\ \mathrm W$ de Q10. On place donc le seuil à $0{,}95\times9{,}165\simeq8{,}71\ \mathrm{kW}$. À cause des ondulations, il faut repérer le **dernier** franchissement du seuil. Il se situe vers $t_r=0{,}27\ \mathrm s$ pour un échelon à $t_T=0$.
 
-L’extraction ne conserve pas les courbes de la figure 11. La précision est justifiée par le modèle ; **on ne peut pas certifier le délai de la simulation, ni par conséquent les deux exigences ensemble**, avec les seules graduations.
+Le délai de retour est donc d’environ $0{,}27\ \mathrm s$, inférieur à la seconde imposée. **La simulation valide les deux exigences du tableau 2 pour cet échelon.**
 
 > [!PIEGE]
 > Ne mesurer ni 95 % de la puissance à 25 °C, ni 95 % de l’amplitude du saut. Et ne pas remplacer le temps du système bouclé par celui du seul passe-bas de Q18.
@@ -474,7 +490,11 @@ L’approximation est meilleure pour les tubes longs. Elle n’est pas destinée
 
 #### Solution
 
-Le poids total a pour norme $d_{sp}s_p$. Il s’applique en $G_P$, donc son moment y est nul. Le vecteur $\vec x_1$ est incliné de $\beta$ au-dessus de $\vec x$ ; il a pour composante verticale $\sin\beta$. Celle de $\vec y_1$ vaut $\cos\beta$. La verticale ascendante s’écrit donc $\vec y=\sin\beta\,\vec x_1+\cos\beta\,\vec y_1$. Le poids est dirigé en sens opposé :
+Le poids total a pour norme $d_{sp}s_p$. Il s’applique en $G_P$, donc son moment y est nul.
+
+Le vecteur $\vec x_1$ est incliné de $\beta$ au-dessus de $\vec x$ ; il a pour composante verticale $\sin\beta$. Celle de $\vec y_1$ vaut $\cos\beta$.
+
+La verticale ascendante s’écrit donc $\vec y=\sin\beta\,\vec x_1+\cos\beta\,\vec y_1$. Le poids est dirigé en sens opposé :
 
 $$\{\mathcal T_{\mathrm{pes}\to P}\}_{G_P,B_1}
 =\begin{pmatrix}
@@ -513,23 +533,23 @@ $$\{\mathcal T_{\mathrm{neige}\to P}\}_{G_P,B_1}
 
 #### Solution
 
-Sur un graphe lisible, on mène la verticale d’abscisse $\beta=25^\circ$ et on note les trois ordonnées, **avec leurs signes**. Dans $B_0$, la force est $F_D\vec x+F_L\vec y$. Les deux projections sont :
+À l’abscisse $\beta=25^\circ$ de la figure 17, les cercles donnent $F_D\simeq30\ \mathrm{kN}$, les triangles $F_L\simeq-46\ \mathrm{kN}$ et les carrés $C\simeq-15\ \mathrm{kN\,m}$. La légende indique par erreur $\mathrm{kN\,m^{-1}}$ pour le couple. Un moment s’exprime ici en $\mathrm{kN\,m}$.
+
+Dans $B_0$, la force est $F_D\vec x+F_L\vec y$. Ses projections dans $B_1$ valent
 
 $$\begin{aligned}
-X_{\mathrm{vent}}&=F_D\cos\beta+F_L\sin\beta,\\
-Y_{\mathrm{vent}}&=-F_D\sin\beta+F_L\cos\beta.
+X_{\mathrm{vent}}&=F_D\cos\beta+F_L\sin\beta\simeq7{,}75\ \mathrm{kN},\\
+Y_{\mathrm{vent}}&=-F_D\sin\beta+F_L\cos\beta\simeq-54{,}37\ \mathrm{kN}.
 \end{aligned}$$
 
-Il n’y a pas de transport de moment : le point de réduction reste $G_P$. De plus $\vec z_1=\vec z$, si bien que le couple garde sa valeur algébrique. Numériquement pour les coefficients de projection :
+Le point de réduction reste $G_P$ et $\vec z_1=\vec z$, si bien que le couple garde sa valeur algébrique. On obtient, avec la résultante en kN et le moment en $\mathrm{kN\,m}$,
 
 $$\{\mathcal T_{\mathrm{vent}\to P}\}_{G_P,B_1}\simeq
 \begin{pmatrix}
-0{,}9063 F_D+0{,}4226 F_L&0\\
--0{,}4226 F_D+0{,}9063 F_L&0\\
-0&C
+7{,}75&0\\
+-54{,}37&0\\
+0&-15
 \end{pmatrix}.$$
-
-**Limite de lecture :** les axes et les légendes, sans les trois ordonnées des courbes, ne donnent pas les valeurs recherchées. La vitesse de $44\ \mathrm{m\,s^{-1}}$ ne permet pas à elle seule de reconstruire les résultats de la simulation aérodynamique. L’unité du couple résultant est le $\mathrm{kN\,m}$ pour des forces exprimées en kN et des longueurs en m.
 
 ### Q29
 > [!INDICATION]
@@ -648,7 +668,8 @@ Le diamètre intérieur vaut $220-2\times8=204\ \mathrm{mm}$. Pour un effort cen
 
 $$\begin{aligned}
 S_T&=\frac{\pi}{4}(220^2-204^2)=1\,696\pi\ \mathrm{mm^2},\\
-|\sigma_{\max}|&=\frac{56\,000}{1\,696\pi}\ \mathrm{N\,mm^{-2}}\simeq10{,}5\ \mathrm{MPa}.
+|\sigma_{\max}|&=\frac{|N_4|}{S_T}\\
+&=\frac{56\,000}{1\,696\pi}\ \mathrm{N\,mm^{-2}}\simeq10{,}5\ \mathrm{MPa}.
 \end{aligned}$$
 
 **Le tube le plus chargé satisfait largement le critère de rupture axiale**, puisque $R_T/|\sigma_{\max}|\simeq32$. Pour les forces données et des sections identiques, les autres contraintes axiales ont des valeurs absolues plus faibles.
@@ -711,7 +732,7 @@ Avant stockage, le gain de D sur B était de $997-928=69\ \mathrm{kg\,CO_2e\,m^{
 Trois contrôles sont transposables à d’autres sujets :
 
 1. **Comparer au bon périmètre.** Une énergie annuelle n’est pas une puissance instantanée ; un bilan sur cinquante ans doit inclure les renouvellements. De même, la surface des panneaux sert à la production, la surface habitable à l’indicateur réglementaire.
-2. **Distinguer le modèle local de la performance globale.** La pente de $P(U)$ donne à la fois la résistance différentielle au sommet et l’information à asservir. Un retour à pente nulle justifie la précision ; il ne donne pas à lui seul le délai de récupération de la puissance.
+2. **Distinguer le modèle local de la performance globale.** La pente de $I(U)$ donne la résistance différentielle par son inverse changé de signe. La pente de $P(U)$ est la grandeur asservie. Son annulation au sommet justifie la précision, mais le délai de retour à 95 % de la puissance se lit sur la réponse temporelle.
 3. **Vérifier avant de conclure.** En statique, contrôler une projection de résultante peut révéler une incohérence même après une résolution matricielle. En ACV, séparer construction et usage évite de conclure à tort à la conformité parce qu’un total a diminué.
 
 Sur ABC, le gain de l’isolation est important et robuste dans le scénario étudié ; le bénéfice carbone du photovoltaïque par rapport au réseau est beaucoup plus sensible au choix d’inclure le stockage.

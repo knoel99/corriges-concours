@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-L’épreuve de spécialité arts plastiques du 17 juin 2025 dure 3 h 30. La première partie, obligatoire et notée sur 12 points, demande d’analyser au moins deux des quatre œuvres de l’annexe 1 et de convoquer d’autres œuvres pour réfléchir à la représentation de la nature. La deuxième partie vaut 8 points. Le candidat indique et traite un seul sujet, A ou B. A invite à commenter un extrait de presse sur Ernst Haeckel. B demande une note d’intention pour une exposition intitulée « Format paysage », autour d’une œuvre de l’annexe 1 dont l’intégrité doit être préservée.
+L’épreuve de spécialité arts plastiques du 17 juin 2025 dure 3 h 30. La première partie, obligatoire et notée sur 12 points, demande d’analyser au moins deux des quatre œuvres de l’annexe 1 et de convoquer d’autres œuvres pour réfléchir à la représentation de la nature. La deuxième partie vaut 8 points. Le candidat indique et traite un seul sujet, A ou B, en une à deux pages. A invite à commenter un extrait de presse sur Ernst Haeckel. B demande une note d’intention pour une exposition intitulée « Format paysage », autour d’une œuvre de l’annexe 1 dont l’intégrité doit être préservée. Des schémas et des croquis accompagnent obligatoirement cette note.
 
 Le guidé propose des démarches possibles pour le travail commun et chacune des options. La difficulté consiste à convertir une observation précise en argument. Au brouillon, on peut consacrer 15 minutes au repérage des consignes et des documents, puis réserver 1 h 45 à la première partie, 1 h 20 à l’option choisie et 10 minutes à la relecture. Les reproductions se trouvent aux pages 3 à 6 du PDF du sujet. La page 7 donne la capture et la retranscription de l’extrait utilisé pour le sujet A.
 
@@ -18,7 +20,7 @@ Le guidé propose des démarches possibles pour le travail commun et chacune des
 > Dans le corpus, rapprochez une œuvre en deux dimensions et une œuvre en volume. Qu’est-ce qui vous permet d’y reconnaître un milieu naturel ?
 
 > [!INDICATION]
-> Comparez la place de la terre dans les notices de Bonheur, de Rebeyrolle et de Garache, puis cherchez ce que les reproductions ajoutent à ces données.
+> Observez le sol chez Bonheur, Rebeyrolle et Garache. Dans quelles notices la terre figure-t-elle aussi parmi les matériaux ?
 
 #### Solution
 
@@ -52,7 +54,7 @@ Ce plan possible suit le passage de la composition d’un lieu à l’expérienc
 
 #### Solution
 
-- **I.1 — Un champ travaillé à la mesure des attelages.** Dans *Labourage nivernais*, la toile de 133 × 260 cm laisse se déployer les bœufs. Les flancs clairs répondent aux masses sombres des mottes. Le recul du groupe à gauche donne de la profondeur. Les attelages et les figures humaines relient la forme du champ au geste du labour. L’achat après commande de l’État accompagne cette mise en valeur du travail agricole.
+- **I.1 — Un champ travaillé à la mesure des attelages.** Dans *Labourage nivernais*, la toile de 133 × 260 cm laisse se déployer les bœufs. Les flancs clairs répondent à la bande sombre des mottes, qui s’étend d’un bord à l’autre de la toile. Le recul du groupe à gauche donne de la profondeur. Les attelages et les figures humaines relient la forme du champ au geste du labour. L’achat après commande de l’État accompagne cette mise en valeur du travail agricole.
 - **I.2 — Deux manières de donner forme au travail.** Dans *Des glaneuses*, les trois figures courbées rendent perceptibles la répétition du geste et la proximité du sol. Les meules au loin donnent une autre échelle à la récolte. Le rapprochement avec Bonheur conduit à comparer deux figures du travail rural, la force collective qui retourne le champ et le geste des femmes qui ramassent les épis.
 - *Transition.* Le travail agricole motive l’organisation des deux toiles. On peut aussi composer un paysage en partant d’une expérience de la lumière et de l’eau.
 
@@ -154,7 +156,7 @@ Ce plan possible part de l’accès à de nouvelles formes, passe à l’organis
 
 #### Solution
 
-- **I.1 — Changer d’échelle pour observer.** Le microscope donne accès aux radiolaires, organismes unicellulaires. Bindé loue la finesse des représentations publiées en 1862. En travaillant la netteté du trait ou le contraste, le dessin rend consultables et comparables des structures que l’instrument permet d’examiner.
+- **I.1 — Changer d’échelle pour observer.** Le microscope donne accès aux radiolaires, organismes unicellulaires. Bindé loue la finesse des représentations publiées en 1862. En travaillant la netteté du trait ou le contraste, le dessinateur peut rendre comparables sur le papier les structures qu’il observe au microscope.
 - **I.2 — S’intéresser aux formes que l’on étudie.** La « passion hypnotique » pour les méduses valorise l’attention sensible du savant. Le jeu de mots du titre communique cette fascination au lecteur et l’invite à regarder de plus près.
 - *Transition.* Après le dessin des formes individuelles, la disposition de plusieurs organismes sur la page permet de faire apparaître leurs rapports.
 
@@ -280,7 +282,7 @@ Le parcours associe à chaque étape un dispositif matériel et une expérience 
 ### Note d’intention rédigée
 
 > [!INDICATION]
-> Relisez votre projet en suivant le trajet du visiteur. Où regarde-t-il et qu’est-ce qui change à chaque étape ? Vérifiez quelle décision répond à chaque exigence de la consigne.
+> Reportez sur le plan les points de vue retenus pour vos croquis. Relisez votre projet en suivant le trajet du visiteur. Où regarde-t-il et qu’est-ce qui change à chaque étape ? Vérifiez quelle décision répond à chaque exigence de la consigne.
 
 #### Solution
 
@@ -293,6 +295,45 @@ Dans une salle de plain-pied, une cloison indépendante ménagerait à l’entr�
 Je solliciterais le prêt de l’original et soumettrais au musée les conditions de montage, de conservation et d’éclairage. La pièce resterait dans la position prescrite par le prêteur, sur un support stable et adapté à sa base, dans une vitrine indépendante de la cloison. Un éclairage fixe et diffus, réglé selon les prescriptions du musée, ferait ressortir les creux tout en limitant les reflets sur le vitrage. Je réserverais un passage libre d’au moins 1,50 m autour de la vitrine et vérifierais la lisibilité du cartel et de la vue de trois quarts à hauteur d’enfant et de personne assise.
 
 À la sortie, une table de médiation présenterait un relief distinct, aux formes simples, et deux viseurs en carton, l’un horizontal, l’autre vertical. Chacun pourrait changer de place et comparer les parties du relief que chaque cadre fait entrer dans son champ de vision. Installée après la rencontre avec l’œuvre, cette manipulation aiderait à revenir sur ce que le parcours a fait percevoir. Le paysage de Garache tient dans un volume stable, tandis que la vue qu’en prend le visiteur change avec l’angle, la distance et le cadre.
+
+**Plan du parcours vu de dessus, sans échelle**
+
+```text
+┌──────────────────────────────────────────┐
+│     ┌──────────────←──────────────┐      │
+│     ↓                             ↑      │
+│     │          ┌─────────┐        │      │
+│     │          │ vitrine │        │      │
+│     │          └─────────┘        │      │
+│     ↓               ·       ·     │      │
+│   table             ·          ·  2      │
+│     ↓               ·             ↑      │
+← sortie     ──────═══════──────    │      │
+│                     1 ────────────┘      │
+└──────────────────   ↑   ─────────────────┘
+                    entrée
+```
+
+Les flèches indiquent le parcours et les pointillés, la direction du regard. Le trait double situe l’ouverture horizontale de la cloison. Le visiteur passe à droite pour rejoindre la vitrine.
+
+**Croquis des deux points de vue**
+
+```text
+1  Au seuil                  2  De trois quarts
+
+                                    /\      /|
+                                   /  \_/\_/ |
+┌───────────────────────┐         / ^^    /  |
+│       ┌───────┐       │        / ^^^  ~/   |
+│       │ /\_/\ │       │       / ^^^^ ~/    |
+│       │/ ^^  \│       │      /  ^^^ ~/     |
+│       │|^^^ ~|│       │     /  ^^  ~/      |
+│       │|___~_|│       │    /_____~_/      /
+│       └───────┘       │   /_______/______/
+└───────────────────────┘
+```
+
+Au seuil (1), l’ouverture encadre la vitrine. Les chevrons figurent les arbres et les traits ondulés, la cascade. De trois quarts (2), le flanc droit révèle l’épaisseur du relief.
 
 ### Pièges à éviter
 

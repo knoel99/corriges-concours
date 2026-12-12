@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Section Europe orientale et Asie centrale : trois réponses courtes en turc à partir de cinq documents, en trois heures, coefficient 3. La période étudiée va de la chute du régime de Bachar al-Assad, le 8 décembre 2024, à l’appel d’Abdullah Öcalan, le 27 février 2025.
@@ -24,7 +26,7 @@ Yeniden inşada iki tarafın çıkarları örtüşüyor. Türkiye, Katar’la e�
 
 Türkiye ile Rusya, Suriye’nin parçalanmasını ve çatışmanın yeniden yayılmasını önlemekte ortak çıkar görüyor. Ukrayna savaşına öncelik veren Moskova, Esad’ın devrilmesinden sonra askerî üslerini koruyabilmek için artık Şam’daki yeni yönetimle anlaşmak zorunda. Ankara’nın bu yönetime yakınlığı, Türkiye’yle diyaloğu Rusya için değerli kılıyor. Ankara da desteklediği geçiş sürecinin Moskova’yla yeni bir gerilime yol açmasını istemez.
 
-Asıl ayrılık, ülkenin birliğinden çok yetkilerin nasıl paylaşılacağıyla ilgilidir. Ankara, sınırında PKK ile bağlantılı gördüğü silahlı grupların Şam’dan bağımsız bir otorite kurmasına karşıdır; bu nedenle güvenlik yetkisinin merkezde toplanmasını tercih eder. Moskova ise üsleri konusunda güvence alabilirse Kürt temsilcilerle yerel yetkiler üzerine müzakereye daha açık olabilir. Buradan Rusya’nın federal bir anayasa istediği sonucu çıkmaz. Öcalan’ın 27 Şubat’ta PKK’ya yaptığı silah bırakma ve fesih çağrısı, karşılık bulursa gerilimi azaltabilir; ancak bu çağrı Suriyeli Kürtlerin statüsünü belirleyen bir karar değildir. **Üsler konusunda Şam’ın rızası esas alınır ve Kürtlerin siyasi temsili silahlı grupların statüsünden ayrı ele alınırsa, iki ülke ortak bir yönetim modeli benimsemeden de iş birliğini sürdürebilir.**
+Asıl ayrılık, ülkenin birliğinden çok yetkilerin nasıl paylaşılacağıyla ilgilidir. Ankara, sınırında PKK ile bağlantılı gördüğü silahlı grupların Şam’dan bağımsız bir otorite kurmasına karşıdır; bu nedenle güvenlik yetkisinin merkezde toplanmasını tercih eder. Moskova ise üslerinin geleceğine ilişkin güvence alabilirse Şam’ın Kürt temsilcilerle yerel yetkiler konusunda uzlaşmasına itiraz etmeyebilir. Buradan Rusya’nın federal bir anayasa istediği sonucu çıkmaz. Öcalan 27 Şubat’ta tüm grupların silah bırakmasını, PKK’nin de kendini feshetmesini istedi. Bu çağrı karşılık bulursa gerilimi azaltabilir ancak Suriyeli Kürtlerin statüsünü belirleyen bir karar değildir. **Üsler konusunda Şam’ın rızası esas alınır ve Kürtlerin siyasi temsili silahlı grupların statüsünden ayrı ele alınırsa, iki ülke ortak bir yönetim modeli benimsemeden de iş birliğini sürdürebilir.**
 
 ### Q3
 #### Solution

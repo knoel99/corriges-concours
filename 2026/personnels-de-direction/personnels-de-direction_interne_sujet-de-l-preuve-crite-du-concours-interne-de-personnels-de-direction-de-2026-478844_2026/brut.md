@@ -1,8 +1,10 @@
-# Personnels de direction Interne — sujet de l preuve crite du concours interne de personnels de direction de 2026 478844 2026 · Corrigé
+# Concours interne de recrutement des personnels de direction — Épreuve écrite d’admissibilité 2026 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 **Problématique** : Comment faire du Parcours Avenir un apprentissage commun qui élargisse les choix des élèves du collège X, jusque dans les conditions concrètes de leur poursuite d’études ?
 
@@ -24,7 +26,7 @@ Les travaux des auditeurs de l’IH2EF montrent que les conditions de transport,
 
 * * *
 
-Le groupe de travail partira d’un inventaire par classe des séances, visites, stages et entretiens déjà proposés. Chaque professeur principal précisera les élèves concernés, l’objectif pédagogique et la trace exploitable l’année suivante. L’équipe confrontera cet inventaire aux constats de l’évaluation et aux indicateurs d’Archipel, notamment sur les poursuites d’études et la mixité. Cette mise en commun permettra d’identifier les apprentissages à garantir à tous et les besoins d’accompagnement renforcé. La direction associera les autres personnels, les élèves par le conseil de la vie collégienne et les représentants des parents. Le conseil pédagogique appuiera l’élaboration du PPO. La note de service prévoit son adoption en conseil d’administration avant la fin de l’année civile. La concertation sera donc calée sur le calendrier du conseil d’administration afin de formaliser rapidement le PPO et de l’intégrer au futur projet d’établissement.
+Le groupe de travail partira d’un inventaire par classe des séances, visites, stages et entretiens déjà proposés. Chaque professeur principal précisera les élèves concernés, l’objectif pédagogique et la trace exploitable l’année suivante. L’équipe confrontera cet inventaire aux constats de l’évaluation et aux indicateurs d’Archipel, notamment sur les poursuites d’études et la mixité. Cette mise en commun permettra d’identifier les apprentissages à garantir à tous et les besoins d’accompagnement renforcé. La direction associera les autres personnels, les élèves par le conseil de la vie collégienne et les représentants des parents. Le conseil pédagogique appuiera l’élaboration du PPO. La note de service prévoit une journée de concertation de l’équipe éducative à l’automne 2025 et l’adoption du PPO en conseil d’administration avant la fin de l’année civile. La direction s’appuiera sur cette concertation pour répartir les contributions des disciplines et intégrer le PPO au futur projet d’établissement.
 
 Une progression commune précisera ce que chaque élève apprend à faire. En sixième, il identifiera ses intérêts et ses acquis à partir d’expériences vécues. En cinquième, il apprendra à enquêter sur des milieux professionnels variés. En quatrième, il comparera des métiers et les formations qui y conduisent. En troisième, il argumentera des choix et leurs conditions de réalisation. Dès la cinquième, quatre demi-journées annuelles sur le temps scolaire seront inscrites au calendrier pour la découverte des métiers et des formations. Elles s’articuleront avec des séquences disciplinaires et de vie de classe, le travail personnel de l’élève et la séquence d’observation en milieu professionnel en troisième. L’IGÉSR souligne l’intérêt de préparer puis d’exploiter les rencontres et de mobiliser les disciplines. Une trace dans le portfolio de l’élève, sur Avenir(s) ou sur un support accessible au collège, assurera la continuité du travail.
 
@@ -36,11 +38,11 @@ Une première action consistera à organiser une **enquête sur les métiers pou
 
 La seconde action organisera, **avec les familles de troisième, une découverte des lycées et des conditions de mobilité**. Avant les vœux, le collège et les lycées du bassin proposeront des visites de formations générales, technologiques et professionnelles, avec des échanges entre collégiens, parents et lycéens. Selon l’offre du bassin, les élèves et leurs familles pourront aussi découvrir un centre de formation d’apprentis. Dans l’esprit de l’expérience toulousaine présentée par Mostafa Fourar, les parents disposeront ainsi d’expériences concrètes pour accompagner le dialogue à la maison. Une visite d’internat et des mini-stages de deux jours avec une nuitée seront proposés avec les établissements d’accueil, selon leurs possibilités et avec l’accord des familles. Le service de gestion chiffrera un transport mutualisé avant engagement. Un document papier, disponible aussi en ligne, indiquera les trajets, les coûts, les aides mobilisables et les échéances. Les professeurs principaux reprendront contact avec les familles empêchées, par téléphone si nécessaire. Les choix envisagés et leurs conditions de réalisation seront repris en entretien, avec l’appui du PsyEN selon le besoin.
 
-La direction suivra avec la vie scolaire les étapes allant des vœux à l’inscription effective, avec les lycées et le centre d’information et d’orientation. Dès les résultats de l’affectation et à la rentrée suivante, la direction désignera un interlocuteur au collège pour chaque jeune repéré sans solution, y compris après une rupture d’apprentissage signalée. Cet interlocuteur contactera la famille et mobilisera les partenaires compétents jusqu’au relais effectif. Le suivi distinguera la participation des familles, les immersions réalisées et les inscriptions confirmées. Un bilan agrégé au conseil pédagogique et au conseil d’administration éclairera les ajustements du PPO. Les données disponibles serviront à suivre les cohortes jusqu’au passage en première, en tenant compte des petits effectifs.
+En lien avec les lycées et le centre d’information et d’orientation, la direction et la vie scolaire suivront les vœux et les décisions d’orientation. Elles vérifieront les inscriptions dès les résultats de l’affectation, puis l’entrée effective en formation à la rentrée auprès des structures d’accueil. À chaque étape, la direction désignera un interlocuteur au collège pour chaque jeune repéré sans solution, y compris après une rupture d’apprentissage signalée. Cet interlocuteur contactera la famille et mobilisera les partenaires compétents jusqu’au relais effectif. Le suivi distinguera la participation des familles, les immersions réalisées et les inscriptions confirmées. Un bilan agrégé au conseil pédagogique et au conseil d’administration éclairera les ajustements du PPO. Les données disponibles serviront à suivre les cohortes jusqu’au passage en première, en tenant compte des petits effectifs.
 
 * * *
 
-Le groupe de travail est invité à arrêter une progression commune et à désigner les responsables des deux actions, afin que leurs créneaux et leurs moyens puissent être inscrits dans le PPO. Cette programmation donnera aux équipes des repères pour accompagner chaque élève dès la sixième et garantir un relais effectif à la sortie du collège.
+Le groupe de travail est invité à proposer une progression commune et des responsables pour les deux actions, afin que leurs créneaux et leurs moyens puissent être inscrits dans le PPO. Cette programmation donnera aux équipes des repères pour accompagner chaque élève dès la sixième et garantir un relais effectif à la sortie du collège.
 
 * * *
 
@@ -48,4 +50,4 @@ Le groupe de travail est invité à arrêter une progression commune et à dési
 
 La politique d’orientation du collège sera appréciée à partir des apprentissages observés dans toutes les classes, de l’accès des familles à des expériences et informations utilisables et de la continuité des parcours après la troisième.
 
-*(1676 mots)*
+*(1701 mots)*

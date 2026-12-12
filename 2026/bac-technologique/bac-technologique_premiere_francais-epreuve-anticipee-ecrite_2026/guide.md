@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 11 juin 2026 dure quatre heures (coefficient 5). Le sujet compte dix pages. La calculatrice et le dictionnaire sont interdits. Le candidat choisit le **commentaire de texte** sur 20 points ou la **contraction de texte suivie de l’essai**, sur 10 points chacun. Pour la seconde option, l’œuvre et le parcours étudiés déterminent le choix entre A, B et C.
@@ -47,7 +49,7 @@ Comment le désaccord entre Julien et Gabrielle devient-il à la fois un ressort
 
 ### Plan détaillé
 
-Le plan part des attentes des époux, inscrites dans les mots et le rythme du vers, puis explique comment l’écriture scénique fait rire de leur désaccord et en révèle les causes. Il mobilise les trois séquences de l’extrait dans chacun des axes.
+Le plan part des attentes des époux, inscrites dans les mots et le rythme du vers, puis explique comment l’écriture scénique fait rire de leur désaccord et en révèle les causes. Les deux axes couvrent ensemble les trois séquences de l’extrait.
 
 #### Partie I — Deux façons d’imaginer la vie commune
 
@@ -71,9 +73,9 @@ Le plan part des attentes des époux, inscrites dans les mots et le rythme du ve
 
 ##### Solution
 
-- **II.1 — Les réponses automatiques et l’ironie.** Les questions de Julien et les acquiescements de Gabrielle partagent le même alexandrin, notamment au vers 10. Cette économie de parole matérialise une conversation dissymétrique. Julien intercale un propos incongru sur Pantagruel et Panurge, que le sujet présente comme une citation prêtée à Rabelais. La formule « Je vois que tu comprends mes calculs » (v. 17) devient ironique puisque la réponse approbatrice peut suivre aussi bien les calculs que le propos sur la purge. Le mouvement de Julien vers sa table donne son relief scénique à « C’est plaisir de causer avec sa ménagère » (v. 19).
+- **II.1 — Les réponses automatiques et l’ironie.** Les questions de Julien et les acquiescements de Gabrielle partagent le même alexandrin, notamment au vers 10. Cette économie de parole matérialise une conversation dissymétrique. Julien intercale un propos incongru sur Pantagruel et Panurge, que le sujet présente comme une citation prêtée à Rabelais. Il enchaîne sur la remarque ironique « Je vois que tu comprends mes calculs » (v. 17). C’est seulement alors que Gabrielle répète son « Oui, très bien » du vers 10, sans relever le propos sur la purge. Le mouvement de Julien vers sa table donne son relief scénique à « C’est plaisir de causer avec sa ménagère » (v. 19).
 - **II.2 — La chute du rêve dans le quotidien.** Au vers 37, l’appel de Julien interrompt la rêverie qui se terminait sur la rime entre « immense » et « silence ». La succession des répliques courtes fait entendre le retour à l’échange ordinaire. Le superlatif « le plus piteux du monde » (v. 40) rend le reproche disproportionné. La solution immédiate de l’épingle suffit à Gabrielle.
-- **II.3 — Derrière le reproche, une distribution des rôles.** « On vous aime pourtant, pauvre tête légère ! » (v. 20) mêle tendresse et condescendance. Le verbe « gronde » (v. 39) place Julien en position d’autorité. Il invoque à la fin le modèle de sa mère, dont il attendait une réparation de ses propres mains. Gabrielle envisage de faire réparer le linge en recourant à une autre femme. L’échange fait apparaître ce que chacun tient pour une preuve d’attention conjugale.
+- **II.3 — Derrière le reproche, une distribution des rôles.** « On vous aime pourtant, pauvre tête légère ! » (v. 20) mêle tendresse et condescendance. Le verbe « gronde » (v. 39) place Julien en position d’autorité. Avec le conditionnel passé « m’aurait tout rapiécé » (v. 42), Julien imagine ce que sa mère aurait fait « de sa main ». Gabrielle envisage de faire réparer le linge en recourant à une autre femme. L’échange fait apparaître ce que chacun tient pour une preuve d’attention conjugale.
 
 ### Références et exemples
 
@@ -112,7 +114,7 @@ Les deux époux donnent donc des sens différents à leur vie commune. Aux progr
 > [!METHODE]
 > Dans une contraction, relevez la thèse, les articulations et la valeur des exemples. Reformulez à la place de l’auteur en gardant l’ordre de sa réflexion, son point de vue et la force de ses affirmations. Vous pouvez réunir plusieurs exemples qui ont la même fonction. Le lecteur doit pouvoir suivre le raisonnement avec le résumé seul.
 
-Chaque contraction comporte un repère après le 50e, le 100e et le 150e mot. Les repères et le total sont hors décompte. Une apostrophe sépare deux unités comme dans « l’école ». Un composé lexical tel que « peut-être » compte pour un mot selon la convention de décompte employée ici. Dans chaque plan, le nombre de mots par mouvement donne le poids relatif des idées. Le total et les repères se contrôlent sur la version mise au propre.
+Placez un repère tous les 50 mots, y compris après le 200e mot du sujet A. Les repères et le total sont hors décompte. Comptez les unités qui ont un sens propre. Ainsi, « l’école » compte pour deux mots, « aujourd’hui » pour un et « c’est-à-dire » pour quatre. Dans chaque plan, le nombre de mots par mouvement donne le poids relatif des idées. Le total et les repères se contrôlent sur la version mise au propre.
 
 > [!METHODE]
 > Dans l’essai, transformez la question en un problème à résoudre. Un paragraphe peut partir d’un argument, l’éprouver par un passage de l’œuvre ou du texte à contracter, puis préciser ce que cet exemple permet d’affirmer. Variez les fonctions des références. L’une peut poser le problème, une autre en montrer la limite ou proposer une réponse.
@@ -165,7 +167,7 @@ Comment la sociabilité des réseaux peut-elle donner un sentiment de libératio
 ##### Solution
 
 - **II.1 — Deux opérations à conserver.** Les données de navigation servent à la fois à sélectionner l’information de chacun et à réunir les personnes aux intérêts voisins. La première opération concerne ce que l’individu voit, la seconde les personnes avec lesquelles il entre en relation.
-- **II.2 — Du tri aux effets politiques et sociaux.** Wolton remet en cause l’autonomie individuelle et l’égalité des voix. Les pétitions et autres mobilisations signalent ensuite que les regroupements peuvent produire des actions imprévues. L’assimilation à une foule, où les personnes se sentent égales, permet de passer de la technique à l’attrait psychologique du groupe.
+- **II.2 — Du tri aux effets politiques et sociaux.** Selon Wolton, les calculs de l’algorithme ignorent l’égalité des voix et limitent l’autonomie individuelle. En recomposant les identités, ils peuvent susciter des mobilisations inattendues, comme les pétitions. L’assimilation à une foule, où les personnes se sentent égales, permet de passer de la technique à l’attrait psychologique du groupe.
 
 #### Partie III — Les raisons pour lesquelles la foule rassure
 
@@ -180,15 +182,15 @@ Comment la sociabilité des réseaux peut-elle donner un sentiment de libératio
 ### Contraction rédigée
 
 > [!INDICATION]
-> Reprenez votre dernier paragraphe et vérifiez que la conclusion du texte s’y lit encore. Contrôlez ensuite la place des trois repères.
+> Reprenez votre dernier paragraphe et vérifiez que la conclusion du texte s’y lit encore. Contrôlez ensuite la place des quatre repères.
 
 #### Solution
 
 L’usage massif du Web amplifie la tendance à imiter autrui. Sur les plateformes les plus fréquentées, le choix entre deux réactions favorise l’uniformité des opinions. La possibilité de s’exprimer y reste soumise à la pression du conformisme. Au fil de ces échanges appauvris, les internautes se rassemblent // (50) autour de quelques causes communes. Cette sociabilité fournit aux personnes isolées un espace partagé et facilite la normalisation. L’algorithme fausse cette entente en orientant les relations et en confortant les certitudes.
 
-Les traces de navigation lui permettent de filtrer les informations destinées aux utilisateurs et de les regrouper par // (100) affinités. Cette organisation contrarie l’égalité des voix qui fonde la démocratie et réduit le libre arbitre. Même des mobilisations inattendues, comme les pétitions, recomposent les identités et reconduisent ainsi le phénomène ancien de la fusion des individus dans une foule où tous se sentent égaux.
+Les traces de navigation lui permettent de filtrer les informations pour chacun et de regrouper les internautes par // (100) affinités. Cette organisation contrarie l’égalité des voix qui fonde la démocratie et réduit le libre arbitre. En recomposant les identités, l’algorithme suscite des mobilisations inattendues, comme des pétitions en ligne. Les individus se fondent, comme autrefois, dans une foule où tous se sentent égaux.
 
-Par instinct, on recherche // (150) la protection du groupe. L’anonymat en ligne rassure face à des menaces réelles ou supposées. En épousant l’opinion commune, chacun se dispense de former son jugement et évite de s’attirer l’hostilité d’autrui. La liberté individuelle ainsi sacrifiée a pour contrepartie un sentiment de libération collective.
+Par instinct, on recherche // (150) la protection du groupe. L’anonymat en ligne rassure face à des menaces réelles ou supposées. En épousant l’opinion commune, chacun se dispense de former son jugement et évite de s’attirer l’hostilité d’autrui. Cette perte de liberté individuelle a pour contrepartie un sentiment de libération collective. // (200)
 
 *(200 mots)*
 
@@ -328,7 +330,7 @@ Comment l’astronomie renouvelle-t-elle notre compréhension de nos origines et
 ##### Solution
 
 - **III.1 — Le vivant et notre espèce.** Reeves s’appuie sur l’apparition de la vie sur une Terre d’abord stérile. Les premières formes de vie et leur diversification montrent l’ancienneté et la robustesse du phénomène. Le texte distingue la résistance possible de certaines formes vivantes et la fragilité des conditions d’existence de l’espèce humaine.
-- **III.2 — Une connaissance qui rend le danger sensible.** Paradoxalement, l’humanité sait remonter aux origines de son milieu et le met elle-même en péril. Dans la dernière phrase, conserver le rapport entre l’astronomie qui éclaire nos origines et l’écologie qui s’intéresse aux conditions de notre avenir.
+- **III.2 — Une connaissance qui rend le danger sensible.** Paradoxalement, l’espèce capable de reconstituer l’histoire de l’Univers met sa propre survie en péril. Conservez le lien entre l’astronomie qui éclaire nos origines et l’écologie qui s’intéresse aux conditions de notre avenir. La dernière phrase invite à concilier émerveillement et prudence.
 
 ### Contraction rédigée
 
@@ -341,14 +343,14 @@ Le spectacle du ciel nous émeut par son immensité et nous révèle notre appar
 
 Longtemps perçues comme étrangères à notre monde, les étoiles nous éclairent désormais sur notre passé. Des chercheurs font connaître cette histoire au public. L’astronomie associe poésie et savoir rationnel. Elle peut // (100) éveiller chez les jeunes le désir d’étudier les sciences.
 
-Ce regard souligne aussi notre responsabilité. Dans le Système solaire, la Terre est seule à abriter la vie. Son apparition si rapide sur une planète initialement stérile reste mal comprise. Les premiers organismes marins ont engendré la diversité des êtres // (150) vivants. Certaines formes de vie peuvent survivre aux dégâts que nous causons. L’espèce qui a su retracer l’histoire cosmique risque pourtant de compromettre ses propres conditions d’existence. L’astronomie nous éclaire sur notre origine et l’écologie nous apprend à préserver notre avenir.
+Ce regard souligne aussi notre responsabilité. Dans le Système solaire, la Terre est seule à abriter la vie. Son apparition si rapide sur une planète initialement stérile reste mal comprise. Les premiers organismes marins ont engendré la diversité des êtres // (150) vivants. Certaines formes de vie peuvent survivre aux dégâts que nous causons. Notre espèce, capable de reconstituer l’histoire cosmique, compromet pourtant ses conditions de vie, voire sa survie. L’astronomie éclaire nos origines, l’écologie nous apprend à préserver notre avenir. Restons émerveillés et vigilants !
 
 *(196 mots)*
 
 ### Pièges à éviter
 
 > [!PIEGE]
-> Conservez la borne « dans le Système solaire » quand vous restituez l’affirmation de Reeves sur la Terre. Son raisonnement vise la dégradation possible de nos conditions d’existence, alors que certaines formes de vie pourraient subsister. Gardez cette distinction dans le paragraphe final.
+> Conservez la borne « dans le Système solaire » quand vous restituez l’affirmation de Reeves sur la Terre. Reeves envisage une grave détérioration de nos conditions d’existence, voire notre disparition, alors que certaines formes de vie pourraient subsister. Gardez cette distinction dans le paragraphe final.
 
 ## Sujet B — Essai
 
@@ -505,7 +507,7 @@ Les premiers récits de voyage renseignent les pèlerins, les commerçants ou le
 
 Voyager désoriente et fascine, mais le manque de temps pour comprendre les lieux traversés crée de la frustration. Seuls les voyages de plusieurs années me plaisent. // (100) Le tourisme de masse impose les mêmes parcours et les mêmes gestes. Ces circuits étouffent toute possibilité de récit singulier.
 
-Les images et les échanges rendent l’Orient moins lointain. De leur côté, des voyageurs orientaux racontent leur découverte de l’Occident. Cet échange atténue l’ascendant européen tandis que // (150) le commerce et le marketing imposent partout leur logique. L’essentiel tient à la façon de vivre et de raconter le voyage. La rencontre avec la différence peut se produire tout près de chez soi.
+Les images et les échanges rendent l’Orient moins lointain. De leur côté, des voyageurs orientaux racontent leur découverte de l’Occident. Cet échange atténue l’ascendant européen tandis que // (150) le commerce et le marketing imposent partout leur logique. L’essentiel tient à la façon de vivre et de raconter le voyage. Se confronter à la différence suffit pour voyager, même près de chez soi.
 
 *(185 mots)*
 
@@ -546,7 +548,7 @@ On s’appuie sur le pouvoir de dépaysement du voyage, puis on repère les obst
 ##### Solution
 
 - **I.1 — Apprendre des signes et des usages.** Zilia se sert d’abord de quipus pour consigner ses messages destinés à Aza. À mesure qu’elle apprend le français, sa découverte de la société passe par la compréhension de ce qui se dit et de ce qui se fait. La forme des lettres rend sensible ce passage de l’étonnement à l’interprétation.
-- **I.2 — Le regard extérieur fait apparaître les conventions.** Zilia examine notamment l’éducation des femmes et montre la valeur qu’on accorde à l’apparence. Son étonnement donne au lecteur français l’occasion de s’interroger sur une pratique qu’il pourrait considérer comme ordinaire. La découverte est donc aussi celle que le livre permet à son lecteur.
+- **I.2 — Le regard extérieur fait apparaître les conventions.** Dans la lettre XXXIV, ajoutée en 1752, Zilia examine l’éducation des femmes et montre la valeur qu’on accorde à l’apparence. Son étonnement donne au lecteur français l’occasion de s’interroger sur une pratique qu’il pourrait considérer comme ordinaire. La découverte est donc aussi celle que le livre permet à son lecteur.
 - *Transition.* Ce parcours demande du temps. D’autres façons de se déplacer laissent moins de place à l’observation et à la compréhension.
 
 #### Partie II — Certains déplacements reconduisent les habitudes
@@ -574,7 +576,7 @@ On s’appuie sur le pouvoir de dépaysement du voyage, puis on repère les obst
 
 | Référence | Passage ou notion | Emploi dans l’essai |
 |---|---|---|
-| Françoise de Graffigny, *Lettres d’une Péruvienne*, 1747 | Premiers messages grâce aux quipus, apprentissage du français, réflexion sur l’éducation des femmes. | Montrer comment Zilia passe du dépaysement à l’analyse des usages. |
+| Françoise de Graffigny, *Lettres d’une Péruvienne*, 1747, édition augmentée en 1752 | Premiers messages grâce aux quipus, apprentissage du français, réflexion sur l’éducation des femmes dans la lettre XXXIV. | Montrer comment Zilia passe du dépaysement à l’analyse des usages. |
 | Mathias Énard, entretien pour *Le UN des libraires*, 2024 | Itinéraires répétés, manque de temps, possibilité d’une expérience de la différence près de chez soi. | Expliquer ce qui limite une découverte et ce qui la rend possible. |
 | Michel de Montaigne, *Essais*, I, 31, « Des cannibales », 1580 | Des visiteurs disent leur étonnement face à l’inégalité dans la société française. | Faire apparaître la réciprocité du regard lors d’une rencontre. |
 
@@ -601,5 +603,5 @@ Deux personnes peuvent parcourir la même ville et rapporter des expériences tr
 ## Bilan
 
 - **Commentaire.** Appuyez chaque interprétation sur une donnée de langue ou de scène, puis formulez ce que le public peut en comprendre. L’alexandrin partagé, l’aparté et la rupture entre lyrisme et quotidien sont trois points à revoir pour un autre extrait théâtral.
-- **Contraction.** Donnez une fonction à chaque paragraphe du texte, répartissez votre nombre de mots d’après l’importance des mouvements et gardez les articulations qui font progresser la pensée. Pour le contrôle final, comparez les trois repères avec le texte effectivement recopié.
+- **Contraction.** Donnez une fonction à chaque paragraphe du texte, répartissez votre nombre de mots d’après l’importance des mouvements et gardez les articulations qui font progresser la pensée. Pour le contrôle final, vérifiez la position de chaque repère dans le texte effectivement recopié.
 - **Essai.** Reliez les mots de la question au choix des arguments. La liberté de jugement, le rôle du point de vue et l’expérience de l’altérité prennent leur sens à travers des passages précis de La Boétie, de Fontenelle et de Graffigny.

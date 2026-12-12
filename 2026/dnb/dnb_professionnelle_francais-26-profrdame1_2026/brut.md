@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 La dictée aménagée dure 20 minutes. Elle est notée sur 10 points et porte un coefficient de 2. Le candidat écoute le texte lu par le professeur et complète directement sur le sujet les dix blancs d’un extrait adapté de « La pieuvre » de Monica Sabolo. À chaque blanc correspond un choix parmi les formes imprimées. Le dictionnaire et la calculatrice sont interdits. Les repères Q1 à Q10 suivent l’ordre des blancs.

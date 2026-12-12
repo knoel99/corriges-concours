@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 **Problématique** : Quelle confiance accorder au mérite pour attribuer les places et reconnaître les contributions, quand les possibilités de faire valoir ses qualités sont inégalement réparties ?
 
 Dans *Le Rouge et le Noir*, publié en 1830, Julien Sorel possède des qualités dont la France de la Restauration lui offre peu d’occasions de faire la preuve. Fils de charpentier, il devient précepteur, puis secrétaire du marquis de La Mole. Son intelligence et son travail expliquent une part de son ascension, qui dépend aussi des protections qu’il obtient. L’ambition de juger chacun selon ce qu’il est capable de faire prend son sens dans un monde où l’origine décide largement des carrières. Elle pose, à son tour, une question de justice dès lors que l’occasion de montrer ses capacités reste elle-même inégalement distribuée.
@@ -16,7 +18,7 @@ L’exigence de mérite oblige d’abord celui qui attribue une charge à justif
 
 Le concours traduit cette exigence en soumettant les candidats à des épreuves communes. En 2025, les deux voies universitaire et de catégorie A du concours d’officier de gendarmerie partagent une épreuve écrite de culture générale. Des candidats aux parcours différents sont ainsi placés devant une même tâche, qui permet d’apprécier leur capacité à examiner un problème et à défendre un jugement par des raisons. La portée de cette épreuve tient à la qualité qu’elle permet d’observer et à l’intérêt de cette qualité dans l’exercice d’une responsabilité. On comprend ainsi pourquoi le travail fourni, qui appelle parfois une reconnaissance, et le niveau atteint, qui permet de choisir une personne pour une fonction, peuvent conduire à deux appréciations distinctes.
 
-La reconnaissance des efforts a cependant une importance propre. Une personne à qui l’on indique ce qu’elle a acquis et ce qu’elle peut encore améliorer reçoit une raison de reprendre son travail. Un collectif qui rend visibles les contributions de ses membres reconnaît leur initiative et leur persévérance. Dans les deux cas, la reconnaissance porte sur ce que les personnes ont effectivement fait et sur quoi elles peuvent agir. À ce titre, le mérite donne un sens à l’effort et permet d’envisager d’autres parcours que ceux auxquels l’origine sociale paraît destiner. Mais la force de cette promesse dépend de la possibilité, pour chacun, de développer ses qualités et de les faire valoir.
+La reconnaissance des efforts a cependant une importance propre. Une personne à qui l’on indique ce qu’elle a acquis et ce qu’elle peut encore améliorer reçoit une raison de reprendre son travail. Un collectif qui rend visibles les contributions de ses membres reconnaît leur initiative et leur persévérance. Dans les deux cas, la reconnaissance porte sur ce que les personnes ont effectivement fait et sur quoi elles peuvent agir. À ce titre, le mérite donne un sens à l’effort et permet à chacun d’envisager d’autres parcours que ceux auxquels son origine sociale paraît le destiner. Mais la force de cette promesse dépend de la possibilité, pour chacun, de développer ses qualités et de les faire valoir.
 
 * * *
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 **Présentation du sujet**
 
 Le 11 juin 2026, l’épreuve durait quatre heures, avec un coefficient de 5. Le candidat avait le choix entre un commentaire sur 20 points et une contraction suivie d’un essai, sur 10 points chacun. Pour cette seconde option, il traitait le sujet A, B ou C selon l’œuvre et le parcours étudiés.
@@ -26,7 +28,7 @@ Gabrielle imagine dans ce paysage une forme de proximité qui lui manque au salo
 
 * * *
 
-Le décalage produit d’abord un comique de situation. Les questions « Tu comprends ? » et « N’est-ce pas ? » (v. 10 et 14) appellent des réponses brèves, qui s’insèrent dans les vers sans interrompre l’exposé. Au milieu des calculs, le brusque détour par Pantagruel et Panurge (v. 15-16) change de sujet. Gabrielle lui réserve la même approbation. La remarque « Je vois que tu comprends mes calculs » (v. 17) devient alors une pointe ironique. « C’est plaisir de causer avec sa ménagère » (v. 19) prolonge cette ironie au moment où Julien vient de clore l’entretien. L’irruption d’un propos incongru a rendu visible le caractère mécanique des réponses de Gabrielle.
+Le décalage produit d’abord un comique de situation. Les questions « Tu comprends ? » et « N’est-ce pas ? » (v. 10 et 14) appellent des réponses brèves, qui s’insèrent dans les vers sans interrompre l’exposé. Au milieu des calculs, le brusque détour par Pantagruel et Panurge (v. 15-16) change de sujet. Avant que Gabrielle ne réponde, Julien ajoute ironiquement « Je vois que tu comprends mes calculs » (v. 17). C’est alors que Gabrielle répète son « Oui, très bien » du vers 10. « C’est plaisir de causer avec sa ménagère » (v. 19) prolonge cette ironie au moment où Julien vient de clore l’entretien. L’irruption d’un propos incongru a rendu visible le caractère mécanique des réponses de Gabrielle.
 
 Le passage de l’aparté au dialogue renverse le ton une seconde fois. À la fin de la rêverie, la rime entre « immense » et « silence » (v. 35-36) associe l’étendue du paysage au silence que les amants partageraient. Le simple appel « Gabrielle ! » (v. 37) y met brusquement un terme. Julien ramène son épouse à l’absence d’un bouton de chemise. Le superlatif « le plus piteux du monde » (v. 40) traite ce petit désordre domestique comme un grand malheur. La brièveté de « Mettez une épingle » (v. 39) ramène la difficulté à sa juste mesure. La gravité de Julien et le calme de Gabrielle achèvent de faire rire de la scène.
 
@@ -46,9 +48,9 @@ Les deux époux donnent donc des sens différents à leur vie commune. Aux progr
 
 L’usage massif du Web amplifie la tendance à imiter autrui. Sur les plateformes les plus fréquentées, le choix entre deux réactions favorise l’uniformité des opinions. La possibilité de s’exprimer y reste soumise à la pression du conformisme. Au fil de ces échanges appauvris, les internautes se rassemblent // (50) autour de quelques causes communes. Cette sociabilité fournit aux personnes isolées un espace partagé et facilite la normalisation. L’algorithme fausse cette entente en orientant les relations et en confortant les certitudes.
 
-Les traces de navigation lui permettent de filtrer les informations destinées aux utilisateurs et de les regrouper par // (100) affinités. Cette organisation contrarie l’égalité des voix qui fonde la démocratie et réduit le libre arbitre. Même des mobilisations inattendues, comme les pétitions, recomposent les identités et reconduisent ainsi le phénomène ancien de la fusion des individus dans une foule où tous se sentent égaux.
+Les traces de navigation lui permettent de filtrer les informations pour chacun et de regrouper les internautes par // (100) affinités. Cette organisation contrarie l’égalité des voix qui fonde la démocratie et réduit le libre arbitre. En recomposant les identités, l’algorithme suscite des mobilisations inattendues, comme des pétitions en ligne. Les individus se fondent, comme autrefois, dans une foule où tous se sentent égaux.
 
-Par instinct, on recherche // (150) la protection du groupe. L’anonymat en ligne rassure face à des menaces réelles ou supposées. En épousant l’opinion commune, chacun se dispense de former son jugement et évite de s’attirer l’hostilité d’autrui. La liberté individuelle ainsi sacrifiée a pour contrepartie un sentiment de libération collective.
+Par instinct, on recherche // (150) la protection du groupe. L’anonymat en ligne rassure face à des menaces réelles ou supposées. En épousant l’opinion commune, chacun se dispense de former son jugement et évite de s’attirer l’hostilité d’autrui. Cette perte de liberté individuelle a pour contrepartie un sentiment de libération collective. // (200)
 
 *(200 mots)*
 
@@ -86,7 +88,7 @@ Le spectacle du ciel nous émeut par son immensité et nous révèle notre appar
 
 Longtemps perçues comme étrangères à notre monde, les étoiles nous éclairent désormais sur notre passé. Des chercheurs font connaître cette histoire au public. L’astronomie associe poésie et savoir rationnel. Elle peut // (100) éveiller chez les jeunes le désir d’étudier les sciences.
 
-Ce regard souligne aussi notre responsabilité. Dans le Système solaire, la Terre est seule à abriter la vie. Son apparition si rapide sur une planète initialement stérile reste mal comprise. Les premiers organismes marins ont engendré la diversité des êtres // (150) vivants. Certaines formes de vie peuvent survivre aux dégâts que nous causons. L’espèce qui a su retracer l’histoire cosmique risque pourtant de compromettre ses propres conditions d’existence. L’astronomie nous éclaire sur notre origine et l’écologie nous apprend à préserver notre avenir.
+Ce regard souligne aussi notre responsabilité. Dans le Système solaire, la Terre est seule à abriter la vie. Son apparition si rapide sur une planète initialement stérile reste mal comprise. Les premiers organismes marins ont engendré la diversité des êtres // (150) vivants. Certaines formes de vie peuvent survivre aux dégâts que nous causons. Notre espèce, capable de reconstituer l’histoire cosmique, compromet pourtant ses conditions de vie, voire sa survie. L’astronomie éclaire nos origines, l’écologie nous apprend à préserver notre avenir. Restons émerveillés et vigilants !
 
 *(196 mots)*
 
@@ -126,7 +128,7 @@ Les premiers récits de voyage renseignent les pèlerins, les commerçants ou le
 
 Voyager désoriente et fascine, mais le manque de temps pour comprendre les lieux traversés crée de la frustration. Seuls les voyages de plusieurs années me plaisent. // (100) Le tourisme de masse impose les mêmes parcours et les mêmes gestes. Ces circuits étouffent toute possibilité de récit singulier.
 
-Les images et les échanges rendent l’Orient moins lointain. De leur côté, des voyageurs orientaux racontent leur découverte de l’Occident. Cet échange atténue l’ascendant européen tandis que // (150) le commerce et le marketing imposent partout leur logique. L’essentiel tient à la façon de vivre et de raconter le voyage. La rencontre avec la différence peut se produire tout près de chez soi.
+Les images et les échanges rendent l’Orient moins lointain. De leur côté, des voyageurs orientaux racontent leur découverte de l’Occident. Cet échange atténue l’ascendant européen tandis que // (150) le commerce et le marketing imposent partout leur logique. L’essentiel tient à la façon de vivre et de raconter le voyage. Se confronter à la différence suffit pour voyager, même près de chez soi.
 
 *(185 mots)*
 
@@ -138,7 +140,7 @@ Deux personnes peuvent parcourir la même ville et rapporter des expériences tr
 
 * * *
 
-Le dépaysement donne l’occasion de prendre conscience de ce que l’habitude nous cache. Dans les *Lettres d’une Péruvienne* (1747) de Françoise de Graffigny, Zilia est arrachée à son pays et se trouve confrontée à la société française. Elle destine ses premiers messages à Aza et se sert de quipus, des cordelettes à nœuds. L’apprentissage du français lui permet progressivement de comprendre les conversations et d’examiner les règles qui organisent ce monde. Ainsi, l’éducation des femmes en France l’étonne. On accorde grand soin à leur apparence tout en négligeant de former leur jugement. Les Français ont l’habitude de cet ordre social. Sous le regard de Zilia, il devient possible d’en voir l’injustice. Le lecteur est invité à faire à son tour cette découverte.
+Le dépaysement donne l’occasion de prendre conscience de ce que l’habitude nous cache. Dans les *Lettres d’une Péruvienne* (1747) de Françoise de Graffigny, Zilia est arrachée à son pays et se trouve confrontée à la société française. Elle destine ses premiers messages à Aza et se sert de quipus, des cordelettes à nœuds. L’apprentissage du français lui permet progressivement de comprendre les conversations et d’examiner les règles qui organisent ce monde. Dans la lettre XXXIV, ajoutée en 1752, Zilia s’étonne ainsi de l’éducation des femmes en France. On accorde grand soin à leur apparence tout en négligeant de former leur jugement. Les Français ont l’habitude de cet ordre social. Sous le regard de Zilia, il devient possible d’en voir l’injustice. Le lecteur est invité à faire à son tour cette découverte.
 
 * * *
 

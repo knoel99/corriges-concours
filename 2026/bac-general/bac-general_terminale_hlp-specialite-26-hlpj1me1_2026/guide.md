@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Le sujet du 16 juin 2026 tient en trois pages. L’épreuve dure quatre heures, sans calculatrice ni dictionnaire. L’interprétation littéraire et l’essai philosophique sont obligatoires, à traiter sur des copies séparées, et valent chacun 10 points.
 
-L’extrait de *Triomphe de la vie* de Jean Giono (1941) présente le travail des machines dans une prose foisonnante, puis propose une définition de leur pouvoir. Le sujet se rattache à « L’humain et ses limites », dans le thème « L’humanité en question ». Pour la première copie, la difficulté consiste à dégager un regard à partir du rythme et des images. Dans la seconde, l’expression « dans quelle mesure » invite à mettre à l’épreuve plusieurs degrés de maîtrise. Le passage de l’énumération à des phrases générales est un premier repère de lecture accessible. Chaque réponse propose un plan possible.
+L’extrait de *Triomphe de la vie* de Jean Giono (1941) présente le travail des machines dans une prose foisonnante, puis propose une définition de leur pouvoir. Le sujet se rattache à « L’humain et ses limites », dans le thème « L’Humanité en question ». Pour la première copie, la difficulté consiste à dégager un regard à partir du rythme et des images. Dans la seconde, l’expression « dans quelle mesure » invite à mettre à l’épreuve plusieurs degrés de maîtrise. Le passage de l’énumération à des phrases générales est un premier repère de lecture accessible. Chaque réponse propose un plan possible.
 
 Vous pouvez consacrer dix minutes à la lecture d’ensemble, puis environ une heure cinquante-cinq à chaque copie. Pour chacune, gardez vingt-cinq minutes pour le brouillon, une heure vingt pour la rédaction et dix minutes pour la relecture. Vérifiez l’exactitude des citations dans l’interprétation et la réponse donnée à « dans quelle mesure » dans l’essai.
 
@@ -27,7 +29,7 @@ Vous pouvez consacrer dix minutes à la lecture d’ensemble, puis environ une h
 > Suivez le retour d’un même terme dans la série des transformations du paysage. Consultez ensuite la première note pour éclairer le passage aux valeurs. Quel effet la structure de la phrase produit-elle sur votre lecture ?
 
 > [!INDICATION]
-> Repérez ce que reprend le pronom « les » dans l’énumération du « charroi » (l. 13-18). Relisez ensuite les deux phrases qui commencent par « Chaque machine » (l. 23-27) en séparant les compléments qui désignent une fin et ceux qui désignent une matière.
+> Repérez ce que reprend le pronom « les » dans l’énumération du « charroi » (l. 13-18). Relisez ensuite les deux phrases qui commencent par « Chaque machine » (l. 23-28) en séparant les compléments qui désignent une fin et ceux qui désignent une matière.
 
 #### Solution
 

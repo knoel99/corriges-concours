@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 2I2D Nouvelle-Calédonie SIN 2025 - Centre Aquatique Balsan’éo 2025 · Corrigé
+# Bac technologique STI2D — 2I2D Nouvelle-Calédonie SIN 2025 - Centre Aquatique Balsan’éo · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -222,7 +224,7 @@ $$
 La case inférieure correspond à l’insufflation d’air neuf après l’échangeur. On additionne $32\,000$ et $48\,000$.
 
 $$
-\boxed{Q_{\mathrm{insufflé}}=80\,000\ \mathrm{m^3\cdot h^{-1}}}
+\boxed{Q_{\text{insufflé}}=80\,000\ \mathrm{m^3\cdot h^{-1}}}
 $$
 
 ### Q4.3
@@ -338,7 +340,7 @@ Le masque /26 comporte 26 bits à 1 suivis de 6 bits à 0. Les trois premiers oc
 Les six bits d’hôte donnent $2^6$ combinaisons. En retirant l’adresse de réseau et l’adresse de diffusion, il reste $2^6-2$ adresses attribuables.
 
 $$
-\boxed{N_{\mathrm{hôtes}}=62}
+\boxed{N_{\text{hôtes}}=62}
 $$
 
 Les adresses de DTS2 appartiennent au premier bloc de 64 adresses de `192.20.1.0/24`. **La plage attribuable sur DRS1 va de `192.20.1.1` à `192.20.1.62` incluses.**
@@ -434,11 +436,11 @@ La température initiale est sous le seuil bas, donc le chauffage démarre à 10
 
 ```text
 Y (%)
-100 |────────────────┐       ┌───────┐       ┌──
-    |                │       │       │       │
-  0 |                └───────┘       └───────┘
-    +----------------|-------|-------|-------|----> t
-    0                t1      t2      t3      t4
+100 |───────────────────┐       ┌───────┐       ┌───
+    |                   │       │       │       │
+  0 |                   └───────┘       └───────┘
+    +-------------------|-------|-------|-------|---> t (min)
+    0                   t1      t2      t3      t4
 ```
 
 ### QB.5

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve du 16 juin 2026 dure quatre heures, sans calculatrice ni dictionnaire. Les deux parties, notées chacune sur 10, sont à traiter sur des copies séparées. La première demande d’interpréter un extrait de *Triomphe de la vie* de Jean Giono (1941). La seconde invite à réfléchir à la maîtrise que les humains exercent sur les machines.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve étudie la résidence ABC de Grenoble sur cinquante ans. Elle relie le bilan carbone de la construction (A), les déperditions thermiques (B), la recherche du maximum de puissance photovoltaïque (C) et la tenue mécanique des supports (D) à une comparaison de quatre solutions de bâtiment (E). Les émissions sont exprimées en kilogrammes équivalent CO₂, notés kg CO₂e.
@@ -24,7 +26,7 @@ Les consommations des deux gazoles s’ajoutent. Les émissions sont :
 
 $$\begin{aligned}
 PRC_{\mathrm{gazole}}&=(V_{\mathrm{GNR}}+V_{\mathrm{GR}})e_g=9\,880\ \mathrm{kg\,CO_2e},\\
-PRC_{\mathrm{électricité}}&=E_c e_r=31\,995\ \mathrm{kg\,CO_2e},\\
+PRC_{\text{électricité}}&=E_c e_r=31\,995\ \mathrm{kg\,CO_2e},\\
 PRC_c&=9\,880+31\,995=41\,875\ \mathrm{kg\,CO_2e}.
 \end{aligned}$$
 
@@ -113,16 +115,16 @@ $$\boxed{PRC_{\mathrm{elec-sans}}-PRC_{\mathrm{elec-isol}}-PRC_{\mathrm{isol}}\s
 
 La puissance solaire reçue par un module vaut $P_{\mathrm{in}}=1\,000\times1{,}046\times1{,}559\simeq1\,631\ \mathrm W$. Le rendement en pourcentage est donc $100P/P_{\mathrm{in}}$, soit numériquement $P/16{,}307$ pour $P$ en watts.
 
-Notons $U_T^\star$ l’abscisse du sommet de la courbe à la température $T$, $P_T^\star$ son ordonnée et $P_T(55)$ l’ordonnée à $55\ \mathrm V$. Le tableau exploitable est :
+Notons $U_T^\star$ l’abscisse du sommet de la courbe à la température $T$, $P_T^\star$ son ordonnée et $P_T(55)$ l’ordonnée à $55\ \mathrm V$. Les lectures sont approchées, avec les valeurs nominales du document réponse à 25 °C.
 
 | $T$ (°C) | $U_T^\star$ (V) | $P_T^\star$ (W) | Rendement optimal (%) | Puissance à 55 V (W) | Rendement à 55 V (%) |
 |---:|---:|---:|---:|---:|---:|
-| 0 | $U_0^\star$ | $P_0^\star$ | $P_0^\star/16{,}307$ | $P_0(55)$ | $P_0(55)/16{,}307$ |
+| 0 | 59,3 | 332,2 | 20,4 | 318,2 | 19,5 |
 | 25 | 55 | 310 | 19,0 | 310 | 19,0 |
-| 50 | $U_{50}^\star$ | $P_{50}^\star$ | $P_{50}^\star/16{,}307$ | $P_{50}(55)$ | $P_{50}(55)/16{,}307$ |
-| 75 | $U_{75}^\star$ | $P_{75}^\star$ | $P_{75}^\star/16{,}307$ | $P_{75}(55)$ | $P_{75}(55)/16{,}307$ |
+| 50 | 50,1 | 286,4 | 17,6 | 238,2 | 14,6 |
+| 75 | 45,5 | 262,2 | 16,1 | 34,8 | 2,1 |
 
-Les indices de température de ce tableau sont en °C. Les tracés hors conditions standards ne sont pas lisibles dans l’extraction. **À irradiance fixée, maximiser le rendement revient à maximiser la puissance.** La tension optimale se déplace avec la température ; maintenir $55\ \mathrm V$ ne permet pas de suivre le sommet.
+À 75 °C, maintenir $55\ \mathrm V$ fait perdre environ $227\ \mathrm W$ par module. **À irradiance fixée, maximiser le rendement revient à maximiser la puissance.** Il faut donc régler la tension pour suivre le sommet quand la température varie.
 
 ### Q11
 #### Solution
@@ -134,7 +136,9 @@ Au point nominal, la tension d’une branche est $16U_0=880\ \mathrm V$. La mise
 ### Q12
 #### Solution
 
-En convention générateur, la pente de la tangente $I'(U_0)$ est négative. Au maximum de $UI$, on a $I(U_0)+U_0I'(U_0)=0$. La résistance positive du modèle de générateur est donc :
+En convention générateur, la pente de la tangente $I'(U_0)$ est négative. À $55\ \mathrm V$, on lit sur cette tangente une baisse d’environ $1{,}15\ \mathrm A$ pour $10\ \mathrm V$ de plus. On estime ainsi $r_p=-1/I'(U_0)\simeq8{,}7\ \Omega$, soit $R_c=16r_p/2\simeq70\ \Omega$.
+
+La pente varie rapidement près du coude. Le sommet de la courbe de puissance à 25 °C se lit vers $54{,}7\ \mathrm V$. En assimilant le point nominal au maximum de $UI$ comme dans l’énoncé, on a $I(U_0)+U_0I'(U_0)=0$, d’où
 
 $$\begin{aligned}
 r_p&=-\frac{1}{I'(U_0)}=\frac{U_0^2}{P^\star},\\
@@ -231,14 +235,14 @@ $I_0$ est une perturbation additive, non un facteur de la boucle.
 
 **$R_c=10\ \Omega$ est dimensionnant.** Dans la bande de recouvrement, le gain de chaîne est plus élevé et le retard de phase du LC plus important que pour $10\ \mathrm{k\Omega}$.
 
-Pour $K_i=1$, on reporte la phase $-135^\circ$ sur le gain à la même pulsation. Les coordonnées suivantes sont reconstituées avec Q20 et les valeurs de $L,C$ de l’énoncé :
+Sur la courbe en trait plein pour $K_i=1$, on reporte les intersections avec les horizontales $-135^\circ$ et $-180^\circ$ verticalement sur le diagramme de gain. Les lectures, affinées avec Q20, donnent les valeurs suivantes.
 
 | Phase | Pulsation ($\mathrm{rad\,s^{-1}}$) | Gain pour $K_i=1$ | Gain après réglage |
 |---:|---:|---:|---:|
 | $-135^\circ$ | 2,89 | $+35{,}5$ dB | 0 dB |
 | $-180^\circ$ | 21,7 | $+3{,}6$ dB | $-31{,}9$ dB |
 
-La translation de $-35{,}5\ \mathrm{dB}$ impose **$K_i=10^{-35{,}5/20}\simeq1{,}67\times10^{-2}$**, dans la convention du document réponse. La marge de phase est alors $45^\circ$ et la **marge de gain voisine de $32\ \mathrm{dB}$**.
+La translation de $-35{,}5\ \mathrm{dB}$ impose **$K_i=10^{-35{,}5/20}\simeq1{,}68\times10^{-2}$** dans la convention du document réponse. La marge de phase est alors $45^\circ$ et la **marge de gain voisine de $32\ \mathrm{dB}$**.
 
 ### Q22
 #### Solution
@@ -248,9 +252,9 @@ La perturbation volontaire de $u_c$ à $50\ \mathrm{Hz}$ produit une ondulation 
 ### Q23
 #### Solution
 
-En régime établi, l’annulation de la pente au sommet donne **une erreur statique nulle dans le modèle retenu**. Pour la rapidité, il faut prendre le maximum **après** le saut de température, soit $P^\star_{\mathrm{chaîne},50}=32P_{50}^\star$, puis tracer le seuil $0{,}95P^\star_{\mathrm{chaîne},50}$. Le délai entre l’échelon et le retour durable au-dessus du seuil doit être inférieur ou égal à $1\ \mathrm s$.
+En régime établi, l’annulation de la pente au sommet donne **une erreur statique nulle dans le modèle retenu**. Sur la figure 11, la puissance rejoint, à la précision du tracé, la référence à 50 °C donnée par $P^\star_{\text{chaîne},50}=32P_{50}^\star\simeq9{,}165\ \mathrm{kW}$.
 
-Les traces temporelles de la figure 11 ne sont pas restituées : **la conformité en rapidité ne peut pas être tranchée numériquement sur cet extrait**. Le temps de réponse de Q18 est celui de l’estimateur seul.
+Le seuil de 95 % vaut environ $8{,}71\ \mathrm{kW}$. Après l’échelon à $t=0$, le dernier franchissement de ce seuil a lieu vers **$0{,}27\ \mathrm s$**, avant la limite de $1\ \mathrm s$. **Les deux exigences du tableau 2 sont satisfaites pour cet essai.**
 
 ### Q24
 #### Solution
@@ -290,16 +294,23 @@ $$\{\mathcal T_{\mathrm{neige}\to P}\}_{G_P,B_1}
 ### Q28
 #### Solution
 
-Il faut lire les trois ordonnées algébriques $F_D,F_L,C$ à $25^\circ$ sur la figure 17. Le moment est inchangé puisque $\vec z_1=\vec z$. Après projection de la force $F_D\vec x+F_L\vec y$ :
+À $25^\circ$, la figure 17 donne $F_D\simeq30\ \mathrm{kN}$ et $F_L\simeq-46\ \mathrm{kN}$. Le couple vaut $C\simeq-15\ \mathrm{kN\,m}$ et reste porté par $\vec z_1=\vec z$. On retient pour ce moment l’unité $\mathrm{kN\,m}$ malgré la coquille de la légende.
+
+La projection de $F_D\vec x+F_L\vec y$ donne, en kN,
+
+$$\begin{aligned}
+X_{\mathrm{vent}}&=30\cos25^\circ-46\sin25^\circ\simeq7{,}75,\\
+Y_{\mathrm{vent}}&=-30\sin25^\circ-46\cos25^\circ\simeq-54{,}37.
+\end{aligned}$$
+
+Le torseur, en kN et en $\mathrm{kN\,m}$, est donc
 
 $$\{\mathcal T_{\mathrm{vent}\to P}\}_{G_P,B_1}\simeq
 \begin{pmatrix}
-0{,}9063F_D+0{,}4226F_L&0\\
--0{,}4226F_D+0{,}9063F_L&0\\
-0&C
+7{,}75&0\\
+-54{,}37&0\\
+0&-15
 \end{pmatrix}.$$
-
-Les forces sont en kN et le couple en $\mathrm{kN\,m}$. **Les trois courbes manquent dans le texte extrait**, ce qui empêche de chiffrer le torseur par lecture.
 
 ### Q29
 #### Solution
@@ -314,7 +325,14 @@ Après réduction à des efforts axiaux, il reste sept inconnues scalaires pour 
 ### Q31
 #### Solution
 
-Au point $A$, le moment extérieur a pour composantes $(-lY_e,lX_e,C_e+hY_e)$. Le tube 6 ajoute une force $Y_{6P}\vec y_1$ et un moment $-bY_{6P}\vec x_1$. Le second membre est l’**opposé** de ces actions connues :
+On transporte les deux actions connues en $A$ par la relation $\vec M_A=\vec M_Q+\overrightarrow{AQ}\wedge\vec R$. Pour l’action extérieure, on obtient
+
+$$\begin{aligned}
+\vec M_{A,\mathrm{ext}}&=C_e\vec z_1+(h\vec x_1+l\vec z_1)\wedge(X_e\vec x_1+Y_e\vec y_1)\\
+&=-lY_e\vec x_1+lX_e\vec y_1+(C_e+hY_e)\vec z_1.
+\end{aligned}$$
+
+Le tube 6 ajoute une force $Y_{6P}\vec y_1$ et un moment $b\vec z_1\wedge Y_{6P}\vec y_1=-bY_{6P}\vec x_1$. Le second membre est l’**opposé** de ces actions connues.
 
 $$[G]=
 \begin{pmatrix}
@@ -397,7 +415,11 @@ De A à D, la réduction est d’environ **310 kg CO₂e/m², soit 25 %**. Les i
 
 Il faut $T_v/T_b=10$ jeux de batteries, installation initiale comprise. Leur contribution surfacique vaut :
 
-$$\boxed{I_b=\frac{T_v}{T_b}\frac{E_b e_b}{S_h}=\frac{10\times364\times100}{5\,000}=72{,}8\ \mathrm{kg\,CO_2e\,m^{-2}}}$$
+$$\boxed{\begin{aligned}
+I_b&=\frac{T_v}{T_b}\frac{E_b e_b}{S_h}\\
+&=\frac{10\times364\times100}{5\,000}\\
+&=72{,}8\ \mathrm{kg\,CO_2e\,m^{-2}}.
+\end{aligned}}$$
 
 Le cas D atteint ainsi **$928+72{,}8=1\,000{,}8\ \mathrm{kg\,CO_2e\,m^{-2}}$**. Le coût carbone du stockage efface, aux arrondis près, le gain du solaire incliné par rapport au bâtiment isolé sur réseau (997). L’autoconsommation et la réduction du PRC ne sont donc pas des objectifs équivalents.
 

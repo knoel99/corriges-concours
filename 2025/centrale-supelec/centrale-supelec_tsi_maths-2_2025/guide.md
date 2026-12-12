@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Comment ajuster une droite à des points lorsqu’aucune droite ne passe par tous ces points ? Le sujet remplace la recherche d’une solution exacte de $Ax=b$ par celle du vecteur $Ax$ le plus proche de $b$. Il faut alors distinguer **le vecteur ajusté**, qui vit dans l’espace des observations, et **ses coefficients**, qui déterminent la droite.
@@ -428,11 +430,11 @@ Le vecteur $u$ est non nul et $a$ n’est pas colinéaire à $u$. Les deux colon
 
 ### Q34
 > [!INDICATION]
-> Utiliser une condition nécessaire d’extremum pour une fonction différentiable sur un ouvert, puis utiliser Q33.
+> Quelle condition nécessaire d’extremum peut-on appliquer grâce à la régularité établie en Q30 ? Utiliser ensuite Q33.
 
 #### Solution
 
-Le domaine est tout $\mathbb R^2$, donc tout extremum est intérieur. Comme $g$ est différentiable, son gradient doit s’y annuler. Si l’extremum est en $\alpha=(\alpha_1,\alpha_2)^\top$, Q32 impose les **équations normales**
+Le domaine est tout $\mathbb R^2$, donc tout extremum est intérieur. Comme $g$ est de classe $C^1$ d’après Q30, son gradient doit s’y annuler. Si l’extremum est en $\alpha=(\alpha_1,\alpha_2)^\top$, Q32 impose les **équations normales**
 $$A^\top A\alpha=A^\top b.$$
 Par Q33, on en tire l’unique candidat
 $$\boxed{\alpha=(A^\top A)^{-1}A^\top b}.$$
@@ -567,14 +569,15 @@ $$\boxed{\alpha_1=m_b-\alpha_2m_a}.$$
 
 La lecture des cinq carrés fournit le tableau suivant.
 
-| $i$ | $a_i$ | $b_i$ | $a_i^2$ | $a_i b_i$ |
-|---|---:|---:|---:|---:|
-| 1 | 2 | 1 | 4 | 2 |
-| 2 | 1 | 2 | 1 | 2 |
-| 3 | 1 | 1 | 1 | 1 |
-| 4 | $-1$ | 0 | 1 | 0 |
-| 5 | $-3$ | 1 | 9 | $-3$ |
-| Somme | 0 | 5 | 16 | 2 |
+$$\begin{array}{c|rrrr}
+i & a_i & b_i & a_i^2 & a_i b_i\\ \hline
+1 & 2 & 1 & 4 & 2\\
+2 & 1 & 2 & 1 & 2\\
+3 & 1 & 1 & 1 & 1\\
+4 & -1 & 0 & 1 & 0\\
+5 & -3 & 1 & 9 & -3\\ \hline
+\text{Somme} & 0 & 5 & 16 & 2
+\end{array}$$
 
 On a $m_a=0$ et $m_b=1$. Par Q37, le centrage ne modifie ici ni la somme des produits $a_i b_i$, ni la somme des carrés $a_i^2$. La pente est donc $2/16=1/8$ ; l’ordonnée à l’origine est $m_b$, puisque $m_a=0$. Par Q36, le point de minimum est unique :
 $$\boxed{(x_1,x_2)=(1,1/8)}.$$
@@ -589,7 +592,7 @@ Les abscisses $a_i$ et les paramètres $x_1,x_2$ sont fixes. En revanche, répé
 
 #### Solution
 
-Par hypothèse, $B_i=x_1+x_2a_i+E_i$. L’espérance de la partie déterministe est cette partie elle-même ; l’espérance de $E_i$ vaut zéro. Ainsi
+Par hypothèse, $B_i=x_1+x_2a_i+\mathcal{E}_i$. L’espérance de la partie déterministe est cette partie elle-même et celle de $\mathcal{E}_i$ vaut zéro. Ainsi
 $$\boxed{\mathbb E[B_i]=x_1+x_2a_i}.$$
 
 > [!PIEGE]
@@ -601,7 +604,7 @@ $$\boxed{\mathbb E[B_i]=x_1+x_2a_i}.$$
 
 #### Solution
 
-Par Q43, soustraire son espérance à $B_i$ laisse exactement $E_i$. Puisque $E_i$ est centrée, son moment d’ordre deux est sa variance. Son écart type étant $\sigma$, il vient
+Par Q43, soustraire son espérance à $B_i$ laisse exactement $\mathcal{E}_i$. Puisque $\mathcal{E}_i$ est centrée, son moment d’ordre deux est sa variance. Son écart type étant $\sigma$, il vient
 $$\boxed{\operatorname{Var}(B_i)=\sigma^2}.$$
 Aucune hypothèse d’indépendance entre observations n’intervient dans ce calcul pour une seule observation.
 
@@ -670,7 +673,7 @@ $$\begin{aligned}
 &=x_1+x_2m_a-m_ax_2\\
 &=x_1.
 \end{aligned}$$
-**L’ordonnée à l’origine est elle aussi estimée sans biais.** On peut contrôler simultanément les deux résultats : l’espérance du vecteur $B$ est $Ax$ par Q43, et la matrice déterministe $(A^\top A)^{-1}A^\top$ envoie $Ax$ sur $x$.
+**L’ordonnée à l’origine est elle aussi estimée sans biais.** Pour vérifier les deux résultats à la fois, on peut appliquer la linéarité de l’espérance à chaque ligne du produit $(A^\top A)^{-1}A^\top B$. D’après Q43, la colonne des espérances des $B_i$ est $Ax$. On retrouve donc $(A^\top A)^{-1}A^\top Ax=x$.
 
 ## Bilan
 

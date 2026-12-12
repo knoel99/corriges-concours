@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Cinquième épreuve d’admissibilité de la section Asie méridionale et Extrême-Orient : trois réponses courtes en japonais, en 3 heures, coefficient 3. Après l’élection américaine, l’éditorial de l’Asahi Shimbun du 10 novembre 2024 examine la marge de manœuvre de Tokyo face à son allié ; l’entretien de NHK publié le 20 novembre analyse les préparatifs de Pékin.
@@ -29,7 +31,7 @@ Cinquième épreuve d’admissibilité de la section Asie méridionale et Extrê
 
 **経済面では、輸出が落ち込んでも景気を支えられるよう、内需の拡大を図っている。** 習近平指導部は9月に利下げなどの金融緩和策を発表し、その後、地方財政を支えるために地方債の発行枠拡大を打ち出した。財政出動を含む追加の景気刺激策も視野に入れている。中国にも工場を持つテスラのマスク氏はトランプ氏を支持しており、中国側は同氏とのつながりを対米交渉に生かしたいとみられる。
 
-**外交面では、非欧米諸国との結びつきを強めている。** 習主席はアフリカ諸国に500億ドルの支援を表明し、BRICSの枠組み強化を訴え、インドのモディ首相とも5年ぶりに会談して関係改善を図った。中国はペルーでチャンカイ港の建設を主導し、南米との貿易拡大も目指す。米国と同盟国の間に溝が生じれば、グローバルサウスの国々を引きつけ、仲介外交で発言力を高める機会にもなり得る。一方、台湾に対しては大規模な軍事演習などで圧力を強めている。
+**外交面では、非欧米諸国との結びつきを強めている。** 習主席はアフリカ諸国に500億ドルの支援を表明し、BRICS首脳会議で非欧米諸国の連携強化を訴え、インドのモディ首相とも5年ぶりに会談して関係改善を図った。中国はペルーでチャンカイ港の建設を主導し、南米との貿易拡大も目指す。米国と同盟国の間に溝が生じれば、グローバルサウスの国々を引きつけ、仲介外交で発言力を高める機会にもなり得る。一方、台湾に対しては大規模な軍事演習などで圧力を強めている。
 
 ## Bilan
 

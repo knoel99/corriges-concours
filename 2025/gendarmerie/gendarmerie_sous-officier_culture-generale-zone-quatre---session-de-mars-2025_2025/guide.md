@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 La composition du concours externe de sous-officier de gendarmerie, en zone 4, dure trois heures. Son coefficient est 7 et une note strictement inférieure à 6/20 est éliminatoire. La page de sujet réunit les consignes et une question unique. Elle demande un devoir argumenté en français, avec une introduction, des parties et une conclusion, et laisse la longueur à l’appréciation du candidat.
@@ -60,7 +62,7 @@ La démonstration part des possibilités effectivement ouvertes et repère ensui
 
 #### Solution
 
-- **I.1 — Des garanties pour exercer un métier et faire valoir ses droits.** La réforme de 1965 reconnaît aux femmes mariées la liberté de décider d’exercer une profession. En 1972, le principe du travail de valeur égale permet de comparer des emplois aux intitulés distincts selon les compétences, les responsabilités et les contraintes. La loi Roudy de 1983 inscrit l’exigence d’égalité dans l’embauche, la formation et l’avancement. Ces garanties fournissent des critères pour contester une décision.
+- **I.1 — Des garanties pour exercer un métier et faire valoir ses droits.** La réforme de 1965 reconnaît aux femmes mariées la liberté de décider d’exercer une profession. En 1972, la loi impose l’égalité de rémunération pour un même travail ou pour un travail de valeur égale. En 1983, la loi Roudy précise les critères qui permettent de comparer des emplois aux intitulés distincts. On tient compte des connaissances professionnelles, des compétences acquises par l’expérience, des responsabilités et de la charge physique ou nerveuse. Cette loi inscrit aussi l’exigence d’égalité dans l’embauche, la formation et l’avancement. Ces garanties fournissent des critères pour contester une décision.
 - **I.2 — La qualification donne un contenu à la liberté professionnelle.** En 2015, en France métropolitaine, l’Insee relève que 31,3 % des femmes de 25 à 34 ans ont un diplôme du supérieur long, contre 11,1 % des femmes de 55 à 64 ans et 26,4 % des hommes de 25 à 34 ans. La comparaison entre générations éclaire la diffusion de ces qualifications. Pour en apprécier la portée professionnelle, regardez les spécialités et leurs débouchés.
 - *Transition.* Lorsque l’accès aux qualifications est largement ouvert, la comparaison doit se poursuivre à l’entrée dans les métiers et tout au long de la carrière.
 
@@ -75,7 +77,7 @@ La démonstration part des possibilités effectivement ouvertes et repère ensui
 #### Solution
 
 - **II.1 — L’orientation prépare la répartition des métiers.** En France, à la rentrée 2015-2016, les filles représentaient 6,6 % des élèves de terminale en sciences et technologies de l’industrie et du développement durable. Cette part atteignait 89,1 % en sciences et technologies de la santé et du social. Les stages, l’entourage et les représentations des métiers contribuent aux choix de spécialité. Ceux-ci orientent les futurs actifs vers des secteurs aux perspectives salariales et aux carrières différentes.
-- **II.2 — La répartition des emplois et les contraintes familiales se répercutent sur les revenus.** En France hors Mayotte, l’écart de 14 % dans le secteur privé en 2022 porte sur des salaires nets moyens ramenés à un temps de travail égal. La mesure agrège des métiers et des niveaux hiérarchiques différents. Le revenu salarial annuel dépend, lui, du volume de travail réellement accompli. Si les contraintes de garde conduisent à réduire l’activité, l’effet peut se prolonger au-delà de la perte immédiate de revenu par un accès plus rare aux formations et aux missions qui préparent une promotion.
+- **II.2 — La répartition des emplois et les contraintes familiales se répercutent sur les revenus.** En 2022, dans le secteur privé en France hors Mayotte, le salaire mensuel net moyen en équivalent temps plein était de 2 402 euros pour les femmes et de 2 794 euros pour les hommes. À temps de travail égal, les femmes gagnaient donc en moyenne 14 % de moins que les hommes. La mesure agrège des métiers et des niveaux hiérarchiques différents. Le revenu salarial annuel dépend, lui, du volume de travail réellement accompli. Si les contraintes de garde conduisent à réduire l’activité, l’effet peut se prolonger au-delà de la perte immédiate de revenu par un accès plus rare aux formations et aux missions qui préparent une promotion.
 - **II.3 — Les critères d’avancement peuvent prolonger les écarts.** Dans l’ouvrage de Catherine Marry et de ses collègues (2017), le ministère chargé de l’économie et des finances compte 49 % de femmes en catégorie A et 21 % dans les emplois supérieurs et dirigeants. Cet écart de représentation invite à étudier comment les postes sont pourvus. Par exemple, valoriser une présence tardive peut favoriser les personnes qui peuvent déléguer les tâches familiales et contribuer à un plafond de verre.
 - *Transition.* L’orientation, le volume de travail et les promotions engagent des acteurs différents. Une action efficace doit atteindre les décisions où chacun de ces écarts prend forme.
 
@@ -100,10 +102,10 @@ La démonstration part des possibilités effectivement ouvertes et repère ensui
 | Référence ou exemple | Ce que le repère permet d’établir | Place dans le plan |
 | --- | --- | --- |
 | Loi n° 65-570 du 13 juillet 1965 portant réforme des régimes matrimoniaux | Liberté d’exercer une profession pour les femmes mariées. | Introduction et I.1 |
-| Loi n° 72-1143 du 22 décembre 1972 relative à l’égalité de rémunération entre les hommes et les femmes | Principe du travail de valeur égale pour comparer des fonctions différentes. | I.1 |
-| Loi Roudy, n° 83-635 du 13 juillet 1983, portant modification du code du travail et du code pénal en ce qui concerne l’égalité professionnelle entre les femmes et les hommes | Extension des garanties à l’ensemble du parcours. | I.1 |
+| Loi n° 72-1143 du 22 décembre 1972 relative à l’égalité de rémunération entre les hommes et les femmes | Égalité de rémunération pour un même travail ou pour un travail de valeur égale. | I.1 |
+| Loi Roudy, n° 83-635 du 13 juillet 1983, portant modification du code du travail et du code pénal en ce qui concerne l’égalité professionnelle entre les femmes et les hommes | Définition des critères de valeur égale et extension des garanties à l’ensemble du parcours. | I.1 |
 | Insee, *Femmes et hommes, l’égalité en question*, édition 2017 | Diplômes du supérieur long par âge en 2015 et répartition par filière à la rentrée 2015-2016. | I.2 et II.1 |
-| Insee, base Tous salariés, secteur privé en France hors Mayotte, 2022 | Écart de salaire net moyen de 14 % à temps de travail égal. | II.2 |
+| Insee, base Tous salariés, secteur privé en France hors Mayotte, 2022 | À temps de travail égal, le salaire net moyen des femmes est inférieur de 14 % à celui des hommes. | II.2 |
 | Catherine Marry et al., *Le plafond de verre et l’État. La construction des inégalités de genre dans la fonction publique*, 2017 | Part de femmes selon le niveau hiérarchique dans des ministères français. | II.3 |
 | Loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel | Création d’un outil de mesure des écarts en entreprise. | III.1 |
 | Loi n° 2020-1576 du 14 décembre 2020 de financement de la sécurité sociale pour 2021 | Allongement du congé de paternité et d’accueil de l’enfant. | III.2 |

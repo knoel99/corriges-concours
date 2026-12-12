@@ -1,8 +1,10 @@
-# BTS CIM — e51 bts cim — e51 gant bionique 2025 · Corrigé guidé
+# BTS CIM — E51 — Gant bionique 2025 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -89,9 +91,9 @@ L’intersection se situe à **3 882,353 carters**. Comme le coût unitaire d�
 
 La série de 5 000 carters dépasse le seuil. Sur la première année, outillage compris, on obtient
 
-$$C_{t,\mathrm{frittage}}(5\,000)\simeq 3\,333{,}333\ \text{€}.$$
+$$C_{t,\mathrm{frittage}}(5\,000)\simeq 3\,333{,}333\ \mathrm{EUR}.$$
 
-$$C_{t,\mathrm{injection}}(5\,000)=2\,700{,}000\ \text{€}.$$
+$$C_{t,\mathrm{injection}}(5\,000)=2\,700{,}000\ \mathrm{EUR}.$$
 
 L’économie atteint **633,333 € dès la première série annuelle**. La cadence passe de $120/8$, soit 15 carters/h, à $2\times200$, soit 400 carters/h. **Le changement de procédé est économiquement pertinent** pour la production demandée.
 
@@ -153,7 +155,7 @@ Sur le DT10, des fronts se rejoignent vers l’extrémité opposée au seuil et 
 
 #### Solution
 
-- **Extrémité arrondie opposée au seuil.** Prévoir un évent dans la zone de fin de remplissage. Une rainure peu profonde débouche vers l’extérieur au plan de joint. Si le point d’accumulation est en fond d’empreinte, placer l’entrée d’évent à ce point et la raccorder à la sortie par un insert éventé ou un passage équivalent.
+- **Extrémité arrondie opposée au seuil.** Le point rouge du DT10 se situe au raccord du fond et de la paroi, à distance du plan de joint. Placer à cet endroit un insert éventé dans le noyau. Relier sa fine rainure à un dégagement débouchant à l’extérieur du moule.
 - **Bossage central et extrémités de son renfort.** Éventer au voisinage des points rouges par une broche ou un éjecteur éventé, ou par un joint d’insert au droit des points d’accumulation. Un méplat ou une micro-rainure conduit l’air vers un dégagement débouchant. La portée côté empreinte retient la matière et limite la bavure.
 
 ```text
@@ -213,7 +215,21 @@ Dans un moule à deux plaques, l’orientation de la pièce fixe la répartition
 
 #### Solution
 
-Sur les deux vues du DR2, tracer le **plan de joint dans le plan de la face ouverte de la bride**, perpendiculaire à la direction d’ouverture. Le marquer avec le trait interrompu à losanges du DT9. Reporter le **seuil latéral sur le petit bord de la bride, entre les deux trous Ø2**, au point indiqué par la simulation DT9. Le point noir avec sa flèche d’arrivée est au plan de joint, vers le bas des coupes du DR2.
+Sur les deux vues du DR2, tracer le **plan de joint dans le plan de la face ouverte de la bride**, perpendiculaire à la direction d’ouverture. Le marquer par le trait mixte à losanges du DT9. Reporter le **seuil latéral sur le petit bord de la bride, entre les deux trous Ø2**, au point indiqué par la simulation DT9. On reconnaît ce bord au petit décrochement de la bride sur la coupe A-A du DT7. Placer le point noir au joint et orienter la flèche vers la pièce **en haut de la solution 1 (↓) et en bas de la solution 2 (↑)**.
+
+```text
+       DR2, solution 1                  DR2, solution 2
+            ◇                                          ◇
+            ↓                                          ┆
+            ●█████████████                █████████████┆
+                        ██                ██
+   mobile    noyau      ██ fixe    mobile ██    noyau    fixe
+   (bleu)               ██ (rouge) (bleu) ██             (rouge)
+            ┆█████████████                █████████████●
+            ┆                                          ↑
+            ◇                                          ◇
+       ◇ plan de joint     ● seuil     █ carter (bossage omis)
+```
 
 | Disposition | Tracé et couleurs à reporter sur le DR2 | Avantage | Inconvénient |
 |---|---|---|---|
@@ -235,7 +251,7 @@ Sur les deux vues du DR2, tracer le **plan de joint dans le plan de la face ouve
 
 #### Solution
 
-**DR3, éjecteurs cylindriques.** Une implantation possible comporte quatre éjecteurs Ø3 mm. Deux arrivent sur les coins pleins de la bride à l’extrémité opposée aux trous Ø2. Deux poussent sur le fond intérieur vers l’autre extrémité, symétriquement de part et d’autre de l’axe et en retrait des parois. La coupe C-C passe entre les éjecteurs. Pour montrer le montage et sa course vers la pièce, représenter un éjecteur en projection ou par un croquis de coupe locale à son axe. En vue de face côté noyau, reporter les quatre zones d’appui.
+**DR3, éjecteurs cylindriques.** Une implantation possible comporte quatre éjecteurs Ø3 mm. Deux arrivent sur les coins pleins de la bride à l’extrémité opposée aux trous Ø2. Deux poussent sur le fond intérieur vers l’autre extrémité, symétriquement de part et d’autre de l’axe et en retrait des parois. La coupe C-C passe entre les éjecteurs. Les coupes locales ci-dessous passent par l’axe d’un éjecteur de chaque paire. En vue de face côté noyau, reporter les quatre zones d’appui.
 
 ```text
                    extrémité sans perçages de bride
@@ -246,15 +262,29 @@ Sur les deux vues du DR2, tracer le **plan de joint dans le plan de la face ouve
                    │ ○                 ○ │  trous Ø2 existants
                    └─────────────────────┘
                       ● éjecteur Ø3
+
+Coupes locales, batterie à gauche, carter en coupe (█)
+                                  joint
+                                    ↓
+  ┃━━━━━━ éjecteur Ø3 ━━━━━━━━━━━━━→███  bride
+  ┃                                 │
+  ┃━━━━━━ éjecteur Ø3 ━━━━━━━━━━━━━━━━━━━━━━━━━━━→██  fond
+                   guidage dans le noyau
 ```
 
 **DR4, plaque dévêtisseuse.** Dessiner une plaque mobile ajourée au profil du noyau. Hachurer la face plane d’appui de la bride autour de l’ouverture, au droit de la matière et en laissant libres les passages des broches. En coupe C-C, montrer la plaque d’éjection périphérique avançant autour du noyau.
 
 ```text
-Profil simplifié en coupe, côté mobile à gauche
-      plaque haute  ─────────→ appui sur la bride
-      noyau         ────────── intérieur du carter
-      plaque basse  ─────────→ appui sur la bride
+Coupe C-C du DR4, bossage central omis
+                                     carter (█)
+                 ┌────────┐   ↓
+              →  │ plaque │██████████████████
+                 └────────┘                 ██
+                          noyau             ██
+                 ┌────────┐                 ██
+              →  │ plaque │██████████████████
+                 └────────┘
+Les deux appuis appartiennent à la même plaque ajourée.
 ```
 
 | Système | Avantages | Inconvénients |
@@ -284,16 +314,33 @@ Sur le DR5, tracer pour **une seule empreinte** le joint vertical entre les deux
                                        │
  Arrache-carotte en Z (gris) ──────→ [pied] ◀──── carotte (orange)
                                        │ canal au joint
-                                       ● seuil → bride du carter
- Batterie → tubulaire 1 (violet) ─────→│appui annulaire du bossage
- Semelle → broche mobile Ø2,20 (gris) ──┼─▶◀─ broche fixe Ø3,50
+                                       ● seuil en haut de la bride (DR5)
+ Batterie → tubulaire 1 (violet) ─────→│ appui annulaire du bossage
+ Semelle → broche mobile Ø2,20 (gris) ─┼─▶◀─ broche fixe Ø3,50
                                        │
                           noyau mobile │ enveloppe extérieure fixe
+
+Détail axial du trou étagé du DT7, moule fermé (█ carter)
+                             joint   contact des broches
+                               ↓     ↓
+           noyau mobile        ██████████████████████████████
+  ┌──── tubulaire 1 ──────────┐██████┌────────────────────────
+  └───────────────────────────┘██████│
+  ───────────────────────────────────┤
+             broche Ø2,20            │      broche Ø3,50
+  ───────────────────────────────────┤
+  ┌───────────────────────────┐██████│
+  └──── tubulaire 1 ──────────┘██████└────────────────────────
+           noyau mobile        ██████████████████████████████
+                               ├─────┼───────────────────────┤
+                                1 mm          7,50 mm
+  Ø4 H7/g6 entre noyau et tubulaire
+  Ø2,20 H5/g6 entre tubulaire et broche mobile
 ```
 
 - **Noyau et broches.** Centrer le noyau dans la plaque porte-empreinte mobile et l’immobiliser axialement par son talon épaulé et la contre-plaque. La broche Ø2,20, guidée par le tubulaire, est solidaire de la semelle mobile par sa tête retenue. Elle avance de 1 mm dans la pièce à partir de la face d’appui du tubulaire. À droite, centrer et épauler la broche Ø3,50 dans le fixe, avec reprise de l’effort sur son appui arrière. Les deux broches se touchent en fermeture pour mouler le trou étagé débouchant du DT7.
 - **Tubulaire 1.** Capturer sa tête entre plaque et contre-plaque d’éjection. Au repos, son nez affleure l’appui annulaire du bossage. La batterie pousse le tubulaire vers la droite après ouverture. La tige centrale reste en place par rapport au noyau mobile et le tubulaire dégage le bossage autour de cette tige.
-- **Jeux à porter sur le croquis.** À l’avant, prévoir le coulissement du tubulaire dans son guidage, par exemple un logement H7 sur le diamètre extérieur $D_1$ g6, ainsi que le coulissement de la broche dans son alésage $D$ H5 avec une tige g6. Dégager les passages hors des portées de guidage et laisser la course de la batterie libre le long de la broche. Représenter les appuis sans interstice au joint et au contact axial des deux broches en position fermée.
+- **Jeux à porter sur le croquis.** Les ajustements proposés assurent le coulissement du tubulaire dans le noyau et sur la broche. Le DT13 impose le diamètre extérieur $D_1$ g6 et l’alésage $D$ H5. Dégager les passages hors des portées de guidage et laisser la course de la batterie libre le long de la broche. Les 52 mm libres du DR5 permettent une course d’éjection de 10 mm, par exemple, supérieure à la profondeur totale du carter de 8,50 mm. Représenter les appuis sans interstice au joint et au contact axial des deux broches en position fermée.
 - **Arrache-carotte.** En face de la carotte, ajouter un arrache-carotte en Z côté mobile, porté par la batterie. Le décrochement conserve la carotte et le canal côté mobile pendant l’ouverture. Prévoir le dégagement de la moulée hors du Z après la poussée de la batterie.
 
 > [!METHODE]
@@ -319,7 +366,7 @@ La longueur minimale des cylindriques Ø3 et des tubulaires est de **162 mm**. L
 
 $$L_0=(105+50+40)\ \mathrm{mm}.$$
 
-Ajouter les 1 mm du petit diamètre du trou étagé pour la broche centrale et les 1,50 mm d’épaisseur de bride pour les broches Ø2. Les pointes arrivent ainsi à l’obturation côté fixe.
+Ajouter 1 mm pour la partie Ø2,20 du trou étagé central et 1,50 mm d’épaisseur de bride pour les broches Ø2. Les pointes arrivent ainsi à l’obturation côté fixe.
 
 | Nom | Diamètre nominal | Quantité pour le moule à deux empreintes | Longueur minimale | Référence DT12 ou DT13 proposée |
 |---|---|---:|---:|---|
@@ -329,7 +376,7 @@ Ajouter les 1 mm du petit diamètre du trou étagé pour la broche centrale et l
 | Tubulaire 2 | Ø2 intérieur, Ø4 extérieur | 4 | 162 mm | `626-2-175` |
 | Broche du tubulaire 2 | Ø2 mm | 4 | 196,50 mm | `641-2-200` |
 
-**Choisir une longueur disponible au moins égale à la longueur minimale, puis ajuster les nez à l’empreinte et les pointes aux appuis.** À Ø2,20, la longueur de 200 mm est absente de la gamme 641 du DT12. Vérifier en détail la surface d’appui du tubulaire Ø4, au voisinage des bords de la bride.
+**Choisir une longueur disponible au moins égale à la longueur minimale, puis ajuster les nez à l’empreinte et les pointes aux appuis.** À Ø2,20, la longueur de 200 mm est absente de la gamme 641 du DT12. Sur le DT7, l’axe de chaque trou de bride se trouve à $(19-15)/2=2$ mm du bord latéral. Le rayon extérieur du tubulaire 2 vaut aussi 2 mm. Son appui est donc tangent au bord aux cotes nominales, sans marge pour un décentrage.
 
 > [!METHODE]
 > Distinguer la longueur totale à acheter de celle après ajustage. Pour les deux douilles retenues, le catalogue donne une portée intérieure calibrée X de 35 mm. Une mise à longueur de 175 à 162 mm laisse, en principe, 22 mm de cette portée si la coupe se fait au nez. Reprendre le montage retenu pour vérifier l’engagement et la position de repos.
@@ -372,7 +419,7 @@ Le jeu radial correspondant, à tracer sur un seul côté, est compris entre **0
 
 Pour obtenir le trou du poste 2, le **poinçon est de diamètre nominal 2,200 mm**. La matrice est plus grande du jeu diamétral.
 
-$$D_{\mathrm{matrice}}=D_{\mathrm{poinçon}}+J_d.$$
+$$D_{\mathrm{matrice}}=D_{\text{poinçon}}+J_d.$$
 
 Pour un poinçon au diamètre nominal, l’ouverture de matrice est comprise entre **2,280 et 2,300 mm**, soit **Ø2,290 ± 0,010 mm**. En fabrication, vérifier les deux diamètres conjoints pour tenir le jeu. Par exemple, si l’on alloue ±0,005 mm au poinçon et ±0,005 mm à la matrice autour de leurs valeurs nominales, le jeu reste dans l’intervalle demandé.
 
@@ -389,14 +436,21 @@ Pour un poinçon au diamètre nominal, l’ouverture de matrice est comprise ent
 Outil fermé, la tôle est serrée contre la face de matrice. Placer l’extrémité du poinçon à **1 mm sous cette face**, c’est-à-dire après traversée du millimètre de tôle. Coter le jeu radial entre le poinçon et la portée droite de matrice.
 
 ```text
-                    poinçon Ø2,200
-                       │      │
- Bande 1 mm      ━━━━━━│      │━━━━━━
- Face matrice    ━━━━━┓│      │┏━━━━━
- Matrice              ┃│      │┃   pénétration 1 mm
-                      ┃└──────┘┃
-                     ╱          ╲   dégagement pour la chute
-                ouverture Ø2,290 nominal
+                         poinçon Ø2,200
+                      │                │
+                ┬ ┌───┤                ├───┐
+Bande           │ │///│                │///│
+1 mm            │ │///│                │///│
+                │ │///│                │///│
+Face matrice    ┼ ━━━┓│                │┏━━━
+                │    ┃│                │┃
+Pénétration     │    ┃│                │┃  ← jeu radial 0,045
+1 mm            │    ┃│                │┃
+                ┴    ┃└────────────────┘┃
+                     ┃                  ┃
+                    ╱                    ╲  dégagement
+                     ←─ Ø2,290 nominal ─→
+              Jeux latéraux grossis pour la lecture.
 ```
 
 Les deux espaces latéraux en partie droite de matrice représentent chacun **0,045 mm au nominal**, dans la plage 0,040 à 0,050 mm.
@@ -533,13 +587,25 @@ Un **outil à suivre** exécute des opérations différentes à chaque coup de p
 Sur le DR6, prolonger les deux rives dans le sens d’avance. Dessiner les évidements successifs jusqu’aux attaches, les deux bandes de matière qui joignent les extrémités du crochet à ces rives. Les évidements déjà réalisés suivent la bande au poste suivant.
 
 ```text
-Avance →                Poste 4     Poste 5     Poste 6     Poste 7
-Rive haute          ━━━━━━━┯━━━━━━━━━━━┯━━━━━━━━━━━┯━━━━━━━━━━━×━━━
-                           │           │           │
-Contournage               ⟨…          ⟨…⟩         ⟨…⟩         ⟨…⟩
-                           │           │           │
-Rive basse          ━━━━━━━┷━━━━━━━━━━━┷━━━━━━━━━━━┷━━━━━━━━━━━×━━━
-                         │ attache     × sectionnement     ⟨ ⟩ contours ouverts
+Avance →   Pas de 12 mm (DT18)
+   1        2        3        4        5        6        7
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━█━━━━━━
+      ●        P        P        ○        ○        P    █   ○
+                           ██       ┌─ ██    ┌─ ─┐    ┌─ ─┐
+           ●        ◎      █ ○      │ ○ ███  │ ○ └─┐  │ ○ └─┐
+           ●        ○      █ ○      │ ○  ██  │ ○   │  │ ○   │
+                           ██       └┐   ██  └┐    ╲  └┐    ╲
+                           ██        │    █   │     │  │     │
+           ●        ○      █ ○      ┌┘○   █  ┌┘○    │ ┌┘○    │
+                           ██       └┐    █  └┐     ╲ └┐     ╲
+                           ██        │    █   │     │  │     │
+           ●        ○      █ ○      ┌┘○ ███  ┌┘○ ┌──┘ ┌┘○ ┌──┘
+           ●        ◎      █ ○      │ ○ ██   │ ○ ┌┘   │ ○ ┌┘
+                           ██       └─ ██    └─ ─┘    └─ ─┘
+      ●        P        P        ○        ○        P    █   ○
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━█━━━━━━
+À noircir    ● poinçonnage, ◎ rasage, █ détourage ou séparation
+En vert      P pilote Ø3       En blanc   ○ trou déjà percé
 ```
 
 > [!METHODE]
@@ -566,7 +632,7 @@ Rive basse          ━━━━━━━┷━━━━━━━━━━━┷
                     │   │              corps du poinçon
 ```
 
-Sur le DR7, représenter l’épaulement et l’appui arrière dans les coupes. En vue suivant l’axe du poinçon, reporter le contour du logement et, en traits cachés quand elle est masquée, la projection du talon. La solution s’applique au profil dessiné sur le DR7.
+Sur le DR7, représenter l’épaulement et l’appui arrière dans les coupes. En vue suivant l’axe du poinçon, reporter le contour du logement et, en traits cachés quand elle est masquée, la projection du talon. Le libellé indique « côté gauche ». Le croquis suit le **contour droit** représenté sur le DT18 et la perspective du DR7. Sur ce profil, le talon déborde du corps à gauche et à droite en coupe A-A, en haut et en bas en coupe B-B. Le même maintien convient au poinçon gauche en adaptant le logement à son profil.
 
 > [!METHODE]
 > Pour justifier un maintien, suivre le chemin des efforts. À la descente, la plaque de choc transmet la compression par la face arrière du poinçon. À la remontée, la tôle peut freiner le poinçon et les appuis du talon le reprennent. Le logement profilé assure la position transversale.
@@ -578,7 +644,7 @@ Sur le DR7, représenter l’épaulement et l’appui arrière dans les coupes. 
 
 #### Solution
 
-**Découper le profil prismatique du corps par électroérosion à fil** dans un brut conducteur en acier à outils. Préparer deux faces planes et parallèles, puis déplacer le fil suivant la section du DR8, perpendiculairement aux faces. Le fil suit le profil complexe sur la hauteur et les passes de finition permettent de régler la cote. Les portées de tête et le montage du talon relèvent d’une reprise locale.
+**Découper le profil prismatique du corps par électroérosion à fil** dans un brut conducteur en acier à outils. Préparer deux faces planes et parallèles. Orienter le fil perpendiculairement aux faces et déplacer son axe dans un plan parallèle à celles-ci suivant le profil du DR8. Le fil suit le profil complexe sur la hauteur et les passes de finition permettent de régler la cote. Les portées de tête et le montage du talon relèvent d’une reprise locale.
 
 > [!METHODE]
 > L’électroérosion à fil permet de préparer des profils prismatiques complexes et de travailler un acier à outils traité. Pour ce poinçon, la constance de la section permet un tracé plan perpendiculaire au fil.
@@ -596,15 +662,20 @@ Sur le DR7, représenter l’épaulement et l’appui arrière dans les coupes. 
 Placer le **départ dans la chute**, en face du grand dos rectiligne du poinçon, et amorcer le fil depuis un bord accessible du brut ou un trou d’enfilage dans la chute. Faire un raccord d’approche sur le dos, parcourir le contour fermé, puis dégager le fil vers la chute. Le centre du fil suit un tracé décalé vers la chute, de la somme du rayon du fil et du jeu d’électroérosion.
 
 ```text
-                 départ ●
-                        ↘ approche
-       ┌────────────────P───────────────→┐
-       ↑                                 ↓
-       └─┐   ┌─╲                    ┌─────┘
-         └───┘  ╲──── profil actif ─┘
+                   départ ●   ↗ sortie
+                           ↘ ↗
+       ╭────────────────────P────────→─────────────╮
+       ↑          A                                ↓
+       │          │  ·  ·  ·                       │
+       │          │           ·  ·  ·              │
+       │   ╭──╮   │                    ·  ·  B     │
+       │   │  ╰───╯                          │     │
+       │ ╭─╯  creux      ← sens du fil       ╰───╮ │
+       ╰─╯                                       ╰─╯
+                AB est le segment incliné à 8,53°.
 ```
 
-Reportée sur le DR8, cette trajectoire longe ensuite les décrochements et la pente du profil actif. **Le raccord d’entrée et de sortie se fait sur le dos, à distance des arêtes de découpe.** Maintenir le poinçon à la fin du parcours pour éviter que son déplacement coince le fil.
+Depuis P, suivre le dos vers la droite, contourner le pied droit, remonter jusqu’en B puis suivre la pente de B vers A. Redescendre vers l’arrondi et les décrochements de gauche, contourner le pied gauche et revenir à P par le dos. **Le raccord d’entrée et de sortie se fait sur le dos, à distance des arêtes de découpe.** Maintenir le poinçon à la fin du parcours pour éviter que son déplacement coince le fil.
 
 > [!PIEGE]
 > Le profil à obtenir est la frontière de la pièce. C’est le centre du fil qu’il faut décaler vers le déchet. Le raccord d’amorçage et les repères de trajectoire doivent rester hors des arêtes qui découperont la bande.
@@ -639,7 +710,7 @@ $$K=\frac{F_{\text{dév}}}{4\Delta L}.$$
 
 $$\boxed{K\simeq 60{,}294\ \mathrm{N/mm}}$$
 
-Au DT19, retenir le **ressort jaune 358-16-44-60,9** en quatre exemplaires. Sa longueur libre de 44 mm dépasse les 42,500 mm calculés et sa raideur de 60,9 N/mm dépasse la raideur requise. La compression de 8,500 mm reste dans la plage du catalogue pour cette référence, sous la flèche de 11 mm de la colonne B. Les quatre ressorts développent **2 070,600 N** en fin de course.
+Au DT19, retenir le **ressort jaune 358-16-44-60,9** en quatre exemplaires. Les trois séries proposées ont le même **diamètre extérieur de 16 mm**. La longueur libre du ressort jaune de 44 mm dépasse les 42,500 mm calculés et sa raideur de 60,9 N/mm dépasse la raideur requise. Avec le ressort de 44 mm, régler la longueur montée à $44-4{,}5=39{,}500$ mm pour conserver la précompression imposée. La compression de 8,500 mm reste dans la plage du catalogue pour cette référence, sous la flèche de 11 mm de la colonne B. Les quatre ressorts développent **2 070,600 N** en fin de course.
 
 > [!PIEGE]
 > Repartir de l’effort imposé au DR8. La course de travail décrit le déplacement après la mise en précontrainte. Le catalogue se lit avec la compression totale par rapport à la longueur libre. Ici, 8,5 mm représentent environ 19,318 % de 44 mm, entre les flèches des colonnes A et B du ressort choisi.

@@ -4,13 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 **Problématique** : À quels indices le spectateur reconnaît-il le jonglage quand l’objet, le lieu ou le geste s’écartent des formes qu’il connaît déjà ?
 
-**Présentation du sujet**
-
-L’épreuve écrite d’arts du cirque dure 3 h 30. Ses deux parties obligatoires valent chacune 10 points. La première demande une réflexion sur la manière dont on reconnaît le jonglage. La seconde demande d’imaginer un court numéro qui en déplace les codes et d’expliquer sa création.
-
-* * *
+**Première partie (10 points)**
 
 Dans une cascade à trois balles, le spectateur qui ignore le nom de la figure devine assez vite où tombera la prochaine balle. Il reconnaît un motif avant de pouvoir décrire la technique. Pourtant, devant une trajectoire lumineuse qui se forme sous une main, ou devant une pâte lancée en l’air dans une cuisine, cette reconnaissance devient hésitante. C’est le paradoxe indiqué par Nino Wassmer. Reconnaître le jonglage, c’est rapporter ce qu’on voit à une pratique familière dont les formes varient. Sur quels indices le spectateur s’appuie-t-il quand l’objet, le lieu ou le geste sortent de ses habitudes ? On peut partir de ce que le regard apprend à anticiper, éprouver ce repère dans des contextes différents, puis examiner des formes où le rapport même à l’objet change.
 
@@ -24,7 +22,7 @@ La photographie de *One shot # 68* du Collectif Protocole, en 2017, aide à comp
 
 La photographie de pizza acrobatique prolonge ce déplacement. La pâte apparaît au-dessus des mains, près d’un four. Le regard peut anticiper où elle sera reçue, comme devant une balle. Il repère aussi un enjeu propre à la pâte, qui se déforme en cours de manipulation. Le geste évoque la préparation d’une pizza et peut, lorsqu’il est composé pour être regardé, jouer de l’attente et de la surprise. La photographie fixe un lancer. La suite des gestes permettrait de voir si les reprises et le rythme deviennent eux-mêmes un objet d’attention pour le spectateur.
 
-Un déplacement inverse se produit quand des objets quotidiens entrent sur une scène de cirque. Dans *Smashed* de Gandini Juggling, créé en 2010, les pommes servent d’agrès. Les lancers au sein du groupe rendent leurs trajectoires lisibles et donnent à des fruits ordinaires une fonction nouvelle. Le public peut reconnaître simultanément la pomme et le rôle que lui attribue la composition. La comparaison avec la pâte montre que le lieu et l’usage habituel de l’objet orientent le regard. La manière de mettre le geste en série et de jouer sur son rythme permet d’aller au-delà de ces premiers indices. Reste à savoir ce que devient cette lecture quand le spectateur perd jusqu’au repère d’un objet qu’il pourrait suivre de bout en bout.
+Un déplacement inverse se produit quand des objets quotidiens entrent sur une scène de cirque. Dans *Smashed* de Gandini Juggling, créé en 2010, les pommes servent d’agrès. Les premières cascades à l’unisson rendent leurs trajectoires lisibles et donnent à des fruits ordinaires une fonction nouvelle. Le public peut reconnaître simultanément la pomme et le rôle que lui attribue la composition. Quand des pommes s’écrasent ensuite au sol, la chute surprend parce qu’on attendait une reprise. La comparaison avec la pâte montre que le lieu et l’usage habituel de l’objet orientent le regard. La manière de mettre le geste en série et de jouer sur son rythme permet d’aller au-delà de ces premiers indices. Reste à savoir ce que devient cette lecture quand le spectateur perd jusqu’au repère d’un objet qu’il pourrait suivre de bout en bout.
 
 * * *
 
@@ -40,18 +38,14 @@ On reconnaît donc le jonglage à **un jeu perceptible de mise en mouvement, de 
 
 * * *
 
+**Deuxième partie (10 points)**
+
 Je proposerais *Le dernier pli*, un solo d’environ trois minutes avec une feuille blanche au format A3 et une table sombre placée légèrement de biais. Le public est assis de face et peut voir le dessus de la table ainsi que le sol devant elle. Une lumière fixe permet de suivre la feuille sur tout son trajet. Le silence donne à entendre le froissement du papier. Je voudrais que le public s’attende d’abord à voir un rattrapage dans la main, puis se mette à attendre la prochaine surface sur laquelle la feuille va se poser.
 
-Au début, je tiens la feuille froissée en boule. Je la lance à hauteur de poitrine d’une main à l’autre, à intervalles réguliers, puis je suspends un instant le lancer suivant. Vers quarante secondes, j’ouvre la boule et je laisse les plis reprendre du volume. J’étends la feuille sur mon avant-bras gauche. En l’inclinant au-dessus de la table, je laisse la feuille glisser jusqu’au plateau. Du bout des doigts, je la conduis vers le bord et je présente mon avant-bras droit juste en dessous pour la recevoir. Je rejoue ensuite ce passage en sens inverse. Le changement de support fait passer le regard des mains au corps, à la table, puis au corps à nouveau. L’intervalle entre deux reprises reste assez régulier pour qu’on puisse les attendre.
+Au début, je tiens la feuille froissée en boule. Je la lance à hauteur de poitrine d’une main à l’autre, à intervalles réguliers, puis je suspends un instant le lancer suivant. Vers quarante secondes, j’ouvre la boule et je laisse les plis reprendre du volume. J’étends la feuille sur mon avant-bras gauche. En l’inclinant au-dessus de la table, je laisse la feuille glisser jusqu’au plateau. Du bout des doigts, je la conduis vers le bord et je présente mon avant-bras droit juste en dessous pour la recevoir. Pour le retour, je relève le bras droit au-dessus du plateau et l’incline pour faire glisser la feuille en sens inverse jusqu’à mon bras gauche. Le changement de support fait passer le regard des mains au corps, à la table, puis au corps à nouveau. L’intervalle entre deux reprises reste assez régulier pour qu’on puisse les attendre.
 
-Pendant la dernière minute, je resserre le motif. Deux fois, la feuille franchit le bord de la table et retrouve mon avant-bras. Au troisième passage, je prépare l’accueil au même moment, puis je retire le bras. La feuille tombe au sol. Je prolonge un instant le geste suspendu, puis je baisse le regard et je reste immobile. La feuille dépliée au sol conserve les marques de la boule du début. Le numéro fait évoluer un objet unique et déplace successivement le lancer, la réception dans la main et la place accordée à la chute.
+Pendant la dernière minute, je resserre le motif. Deux fois, la feuille franchit le bord de la table et retrouve mon avant-bras. Chaque fois, je relève le bras pour remettre la feuille sur la table. Au troisième passage, je prépare l’accueil au même moment, puis je retire le bras. La feuille tombe au sol. Je prolonge un instant le geste suspendu, puis je baisse le regard et je reste immobile. La feuille dépliée au sol conserve les marques de la boule du début. Le numéro fait évoluer un objet unique et déplace successivement le lancer, la réception dans la main et la place accordée à la chute.
 
-Je partirais d’un geste familier, celui d’interposer le bras pour empêcher une feuille qui glisse de tomber. En répétition, je chercherais à retrouver l’instant où le bord de la feuille échappe à son support et où il faut avancer le bras pour l’accueillir. Je comparerais le mouvement d’une feuille plate, d’une feuille encore pliée et d’une feuille froissée. Les essais serviraient à choisir un papier assez rigide pour glisser du bord de la table, tout en gardant des plis perceptibles à distance. Je réglerais l’inclinaison du bras et l’emplacement de la table pour retrouver le même passage. Les marques au sol visibles dans la photographie de *P.P.P.* m’inspirent l’idée d’un geste qui se prolonge en une trace. La pizza acrobatique m’incite à faire de la déformation de l’objet un élément du numéro.
+Quand une feuille glisse de ma table, j’ai le réflexe d’interposer le bras avant même qu’elle ne tombe. Quand je jongle avec des balles, c’est ma main que je place ainsi sur leur trajectoire. Je partirais de ce réflexe pour le contrarier à la fin du numéro. En répétition, je chercherais à retrouver l’instant où le bord de la feuille échappe à son support et où il faut avancer le bras pour l’accueillir. Je comparerais le mouvement d’une feuille plate, d’une feuille encore pliée et d’une feuille froissée. Les essais serviraient à choisir un papier assez rigide pour glisser du bord de la table, tout en gardant des plis perceptibles à distance. Je réglerais l’inclinaison du bras et l’emplacement de la table pour retrouver le même passage. Les marques au sol visibles dans la photographie de *P.P.P.* m’inspirent l’idée d’un geste qui se prolonge en une trace. La pizza acrobatique m’incite à faire de la déformation de l’objet un élément du numéro.
 
 Je montrerais une première version à deux personnes placées face à la table. Je leur demanderais à quel moment elles ont anticipé la reprise sur le bras et comment elles ont compris la chute finale. Si la reprise reste difficile à voir, je modifierais l’angle de la table et ralentirais le transfert. Si la chute semble accidentelle, je rendrais plus semblables les deux reprises qui la préparent et marquerais davantage le retrait du bras. La règle doit être assez lisible pour que le public reconnaisse l’écart au moment où je choisis de la rompre.
-
-* * *
-
-**Bilan**
-
-Pour analyser une autre forme de jonglage, on peut repérer les appuis, les moments où l’objet poursuit sa course et les gestes qui en reprennent le contrôle. Pour composer un numéro, ces observations permettent de décider quels repères installer avant de les modifier.

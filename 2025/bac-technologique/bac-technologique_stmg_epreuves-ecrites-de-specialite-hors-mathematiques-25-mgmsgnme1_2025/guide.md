@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de management, sciences de gestion et numérique dure quatre heures. À partir de treize documents, elle suit Bébé Serein, une entreprise qui a développé la vente en ligne de couches fabriquées en France et qui lance un lait infantile biologique en 2024. Le cas demande de relier les attentes des parents à l’offre commerciale, puis d’expliquer ce que la situation financière et les engagements éthiques apportent à l’entreprise.
@@ -71,6 +73,7 @@ Les clients visés sont des parents qui achètent régulièrement des couches. B
 | Maîtriser le coût des couches dans un contexte de hausse des prix | Le colis coûte 55 €, soit 0,23 € par couche en taille 1, et la livraison est gratuite en France. Le document 5 indique un prix moyen d’environ 0,30 € sur le marché. La comparaison donne un repère, sachant que le prix annoncé par Bébé Serein concerne une taille précise. |
 | Vérifier la qualité avant l’achat et privilégier la production locale | Les échantillons laissent les familles tester le produit. La fabrication en France, les analyses réalisées par des laboratoires indépendants et le classement Quelle Couche® renforcent l’information dont disposent les parents (documents 1, 2 et 6). |
 | Gagner du temps et adapter l’achat à la croissance de l’enfant | La livraison mensuelle facilite le réapprovisionnement. Les parents peuvent modifier la taille, mettre l’abonnement en pause, le reprendre ou le résilier à tout moment. Cette liberté atténue la crainte d’un engagement durable (document 3). |
+| Demande croissante des parents pour un lait infantile bio et local | En mars 2024, Bébé Serein étend sa formule d’abonnement au lait élaboré en Vendée. Les parents peuvent ainsi commander ce nouveau produit par le canal qu’ils utilisent déjà pour les couches (document 1 et introduction du dossier 1). |
 
 **L’adéquation est forte pour les familles qui recherchent un achat régulier, souple et en ligne.** Les plus de 100 000 abonnés dénombrés en Europe en 2024 indiquent que l’offre rencontre une demande. Pour certaines familles, la somme à payer en une fois reste élevée. D’autres privilégient les couches lavables, encouragées par les aides locales du document 7.
 
@@ -278,8 +281,8 @@ achats en choisissant des couches fabriquées dans les Vosges et distribuées en
 circuit court. Les équipes et les parents ont accueilli favorablement ce choix.
 Pour Bébé Serein, l’adoption des couches en maternité et les analyses menées par
 des laboratoires indépendants contribuent à rassurer les familles. La valeur
-perçue du produit peut donc augmenter. La fidélité et les recommandations qui
-peuvent en découler soutiennent les ventes et créent ainsi de la valeur économique.
+perçue du produit peut donc augmenter. La fidélité et les recommandations des parents
+créent de la valeur financière si le surcroît de chiffre d’affaires dépasse celui des charges.
 
 > [!METHODE]
 > Une quinzaine de lignes suffit si chaque exemple établit un lien entre une action et un effet. Ici, le reboisement bénéficie au territoire. La confiance créée par des pratiques de qualité peut bénéficier à la fois aux familles et à l’entreprise, par la fidélisation.

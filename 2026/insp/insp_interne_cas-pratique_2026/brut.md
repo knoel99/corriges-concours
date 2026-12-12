@@ -4,11 +4,7 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
-**Problématique** : Comment rapprocher les décisions RH du terrain en six mois sans déplacer la surcharge vers les réseaux ni fragiliser la paie et l’égalité de traitement ?
-
-## Présentation du sujet
-
-Quatrième épreuve d’admissibilité du concours interne de l’INSP, voie générale : cas pratique sur dossier, quatre heures, coefficient 2. Le programme RH 2027 du ministère X fait l’objet d’une note au secrétaire général en vue d’une présentation aux directeurs des réseaux déconcentrés.
+**Révision** · GPT-6.3 Astra Max standard
 
 **Ministère X — Secrétariat général**
 
@@ -25,7 +21,7 @@ L’audit de la direction de la modernisation administrative, les entretiens ré
 | Dimension | Éléments qui commandent la décision |
 |---|---|
 | Atouts | Les agents restent attachés aux missions ; les réseaux savent traiter de forts volumes et ont déjà mutualisé certaines activités. Plus de 80 correspondants RH sont identifiés ; la feuille de route est validée. |
-| Faiblesses | Sur 47 processus, 19 sont lourds ; un recrutement contractuel peut comporter 18 validations. Les outils imposent des ressaisies ; la DNUM relève 21 % d’incohérences dans les données. La mobilité prend en moyenne 6,5 mois et 18 % des démarches sont abandonnées. |
+| Faiblesses | Sur 47 processus, 19 sont lourds ; un recrutement contractuel peut comporter 18 validations. Les outils imposent des ressaisies ; la DNUM relève 21 % d’incohérences dans les données. L’audit des mobilités de 2024-2025 relève un délai moyen de mutation de 6,5 mois et un taux d’abandon de 18 %. |
 | Opportunités | Les expériences interministérielles permettent de reprendre des solutions éprouvées : déployer par étapes, former les managers, imposer des règles communes. Le FTAP et le programme 352 ouvrent des possibilités de cofinancement. |
 | Menaces | À cinq ans, 11 200 départs en retraite sont prévus, dont 3 900 dans les filières RH et support. La concurrence du privé sur les métiers numériques et la baisse de 1,1 % du plafond d’emplois en 2027 réduisent les possibilités de remplacement. La fatigue des équipes menace la continuité pendant la transition. |
 
@@ -52,22 +48,20 @@ Les deux réseaux appliqueront un protocole commun sans être classés l’un pa
 | Échéance | Livrable et décision |
 |---|---|
 | Décembre 2026 | Vérifier la désignation et la disponibilité des référents, les acquis du séminaire de novembre, les supports et l’installation des outils d’essai. Arrêter les mesures de départ, les critères de succès et les règles de repli. |
-| Janvier 2027 | Lancement officiel et activation du PMO le 1er ; début des essais le 2. Présenter au ministre le schéma d’organisation cible et le plan triennal. Ouvrir l’assistance juridique, la hotline SIRH et l’espace documentaire. |
-| 15 février et mars | Premier retour d’expérience le 15 février. Pour l’arbitrage ministériel de mars : doctrine de délégation, cartographie et architecture cible, maquettes, plan de migration, calendrier de développement et budget rapproché. |
+| Janvier 2027 | Lancement officiel et activation du PMO le 1er ; début des essais le 2. Proposer au ministre une présentation du schéma d’organisation cible et du plan triennal. Ouvrir l’assistance juridique, la hotline SIRH et l’espace documentaire. |
+| 15 février et mars | Premier retour d’expérience le 15 février. La DAF chiffre dès février les besoins pour le PLF 2028. Pour l’arbitrage ministériel de mars : doctrine de délégation, cartographie et architecture cible, maquettes, plan de migration, calendrier de développement et budget rapproché. |
 | Avril et juin | Bilan intermédiaire en avril et correction des circuits ; bilan final en juin. Installer au niveau ministériel les responsabilités, la doctrine et le tableau de bord communs ; décider pour chaque mesure de poursuivre, modifier ou arrêter. |
-| Second semestre 2027 | Les deux réseaux restent laboratoires : stabiliser les corrections, former les relais, constituer le kit réseau et préparer les crédits du PLF 2028. |
-| 2028 et 2029 | Généraliser le socle par vagues en 2028 selon la préparation de chaque réseau ; en 2029, ouvrir par étapes les modules complémentaires, le portail agents et le pilotage prospectif des données. |
+| Second semestre 2027 | Les deux réseaux restent laboratoires : stabiliser les corrections, former les relais, constituer le kit réseau. Actualiser à l’été les demandes de crédits au vu du bilan de juin. La DRH et la DNUM vérifieront ensemble que le SIRH échange des données avec les systèmes budgétaires et métiers. |
+| 2028 et 2029 | Généraliser le socle par vagues en 2028 après recette technique et selon la préparation de chaque réseau ; en 2029, ouvrir par étapes les modules complémentaires, le portail agents et le pilotage prospectif des données. |
 
-Chaque pilote tiendra un journal de bord et transmettra deux fois par mois au COPROJ les mesures, incidents et propositions. Le bilan comparera avant et après, à volume et complexité comparables, pour chaque réseau ; il rapprochera gain de délai, qualité des actes et avis des utilisateurs. **Pas d’extension si le gain repose sur un transfert de charge aux managers, si une anomalie critique de paie ou de droits reste ouverte, ou si les équipes ne sont ni formées ni assistées.** En cas d’alerte grave, le directeur suspendra l’essai concerné et rétablira le circuit sûr ; le PMO soumettra la correction au SG. Le tableau de bord trimestriel suivra notamment les cibles 2028 de mobilité (trois mois), de vacance des postes critiques (moins de 10 %), de paie sans anomalie (98 % des dossiers) et d’absentéisme (au plus 6 %), sans les confondre avec les résultats des pilotes.
+Chaque pilote tiendra un journal de bord et transmettra deux fois par mois au COPROJ les mesures, incidents et propositions. Le bilan comparera avant et après, à volume et complexité comparables, pour chaque réseau ; il rapprochera gain de délai, qualité des actes et avis des utilisateurs. Le délai moyen de mutation observé en 2024-2025 dépasse les six mois d’essai. À durée de suivi égale depuis le dépôt, chaque pilote comparera donc la répartition des demandes de mobilité entre décisions notifiées, abandons et dossiers encore ouverts. Ces derniers seront suivis au second semestre. Les simulations seront analysées à part.
+
+**L’extension exige un gain démontré sans transfert de charge aux managers, la résolution de toute anomalie critique de paie ou de droits, des équipes formées et une assistance opérationnelle.** En cas d’alerte grave, le directeur suspendra l’essai concerné et rétablira le circuit sûr ; le PMO soumettra la correction au SG. Le tableau de bord trimestriel suivra notamment les cibles 2028 de mobilité (trois mois), de vacance des postes critiques (moins de 10 %), de paie sans anomalie (98 % des dossiers) et d’absentéisme (au plus 6 %), sans les confondre avec les résultats des pilotes.
 
 * * *
+
+Pour votre réunion, je vous propose de demander à chaque directeur quel visa il supprimerait et ce qui l’en empêche aujourd’hui. La réussite à six mois se jugera à la capacité des réseaux à prendre des décisions sûres et plus rapides. La généralisation dépendra ensuite de la continuité du service, de la charge que les équipes pourront absorber et des crédits disponibles.
 
 **Je sollicite votre validation du mandat des deux directeurs pilotes, des redéploiements de temps et du protocole de décision de juin.** Les directeurs sauront ainsi ce qui peut être décidé localement, qui leur vient en appui et sur quelles preuves vous autoriserez l’extension, sans création de poste.
 
 La chargée de mission auprès du secrétariat général
-
-## Bilan
-
-La réussite à six mois se jugera à la capacité des réseaux à prendre des décisions sûres et plus rapides. La généralisation dépendra ensuite de trois preuves : continuité du service, charge soutenable et crédits disponibles.
-
-*(1851 mots)*
