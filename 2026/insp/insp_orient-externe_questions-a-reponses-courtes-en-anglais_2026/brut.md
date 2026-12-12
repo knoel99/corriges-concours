@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Quatrième épreuve d’admissibilité du concours externe de la voie « Orient » : 3 heures, coefficient 2. Sept documents parus en 2025 éclairent trois questions : les bénéfices économiques de l’IA générative (7 points), la portée stratégique des infrastructures sous-marines (7 points) et les réponses au scepticisme vaccinal (6 points). Aucun nombre de mots n’est imposé.
@@ -37,7 +39,7 @@ Strategic competition also takes place without physical damage. France’s 2024 
 
 In the Americas, coverage for the second dose of the measles, mumps and rubella (MMR) vaccine averaged 79% in 2024, well below the 95% needed to prevent outbreaks. That gap establishes the urgency of action, not the reason any particular child missed a dose. A parent worried about safety and a parent unable to leave work need different responses.
 
-Where safety is the concern, parents should be able to question a clinician they trust. Two MMR doses are about 97% effective against measles. The paper suggesting a link with autism was retracted, and large studies, including one covering about 600,000 children, found no association. Health agencies should explain these findings, investigate reports of adverse events and publish the reasons for changes in guidance. The politically directed change to the US Centers for Disease Control and Prevention website reported in November 2025 was not a new scientific finding.
+Where safety is the concern, parents should be able to question a clinician they trust. Two MMR doses are about 97% effective against measles. The paper suggesting a link with autism was retracted, and large studies, including one covering about 600,000 children, found no association. Health agencies should explain these findings, investigate reports of adverse events and publish the reasons for changes in guidance. In November 2025, the US health secretary acknowledged directing the Centers for Disease Control and Prevention to question the scientific basis for its statement that vaccines do not cause autism. Parents could mistake such political interference for a change in the evidence.
 
 Where access is the obstacle, local health services can work with community organisations to offer evening appointments, catch-up clinics and reminders for second doses. The stakes extend beyond any one locality: after at least twelve months of sustained transmission in Canada, the Americas lost their regional measles elimination status. Countries should therefore coordinate surveillance and rapid outbreak response while tracking uptake locally. **Effective policy earns confidence through independent advice and makes it possible to act on that advice. Its success should be assessed both by asking families whether their concerns were answered and by checking whether more children receive both doses.**
 
