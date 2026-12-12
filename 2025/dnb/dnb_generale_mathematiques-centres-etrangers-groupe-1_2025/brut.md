@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2025 — centres étrangers groupe 1 (code 25GENMATG11, durée 2 h 00, 100 points, 7 pages). L'utilisation de la calculatrice avec mode examen actif (ou sans mémoire « type collège ») est autorisée ; le dictionnaire est interdit. Le sujet comporte **cinq exercices indépendants**, que le candidat peut traiter dans l'ordre de son choix :
@@ -11,10 +13,8 @@
 - **Exercice 1 (20 points)** — questionnaire à choix multiple de cinq questions : décomposition en produit de facteurs premiers, tableur, homothétie, identité remarquable, longueur dans un triangle ;
 - **Exercice 2 (19 points)** — statistiques (moyenne, médiane, probabilité) sur les masses de cinq colis, puis volumes et masses volumiques de colis en forme de pavés droits ;
 - **Exercice 3 (21 points)** — programme de calcul : vérification sur des exemples, expression littérale du résultat, résolution d'équation, représentation graphique d'une fonction affine ;
-- **Exercice 4 (21 points)** — géométrie dans le plan (Pythagore, théorème de Thalès et sa réciproque, aires) sur un champ triangulaire, puis étude du prix d'un mélange de graines (ratios, proportionnalité, budget) ;
+- **Exercice 4 (21 points)** — géométrie dans le plan (Pythagore, parallélisme, théorème de Thalès, aires) sur un champ triangulaire, puis étude du prix d'un mélange de graines (ratios, proportionnalité, budget) ;
 - **Exercice 5 (19 points)** — digicode composé d'une lettre et d'un chiffre : exemples de codes, probabilités, dénombrement et temps de test, sécurité du système, lecture d'un programme.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (capture du tableur et figures de l'exercice 1, triangle TER, les trois graphiques de l'exercice 3, la figure du champ de l'exercice 4, le programme de l'exercice 5). Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue).
 
 ## Exercice 1 (20 points) — questionnaire à choix multiple
 
@@ -38,24 +38,26 @@ $$
 ### Q2
 #### Solution
 
-**Méthode** : lorsqu'on étire la formule `=−4∗A1−12` saisie en A2 jusqu'à la cellule B2, la référence relative `A1` est décalée d'une colonne et devient `B1`. La cellule B2 contient donc la formule `=−4∗B1−12` et affiche la valeur :
+Quand on étire la formule `=-4*A1-12` de A2 à B2, la référence relative `A1` devient `B1`. La formule recopiée est `=-4*B1-12`.
+
+On lit 5 dans la cellule `B1`. La valeur affichée en `B2` est donc
 
 $$
--4 \times B_1 - 12.
+-4 \times 5 - 12 = \boxed{-32}.
 $$
 
-La valeur de $B_1$ se lit sur la capture d'écran du tableur du sujet (image non lisible dans l'extraction textuelle) : la bonne réponse est celle qui est égale à $-4 \times B_1 - 12$. Cette valeur n'étant pas déductible du texte seul, elle n'est pas inventée ici (limite signalée dans la revue).
+**Réponse A.**
 
 ### Q3
 #### Solution
 
-**Méthode** : le rapport $k$ de l'homothétie de centre O qui transforme le carré A en le carré B est le quotient d'une longueur du carré B (image) par la longueur correspondante du carré A (antécédent) :
+Le sommet gauche du carré A et son image, le sommet gauche du carré B, sont sur la même demi-droite d'origine O. Le rapport est donc positif. Sur le quadrillage, la diagonale horizontale mesure 2 grands carreaux pour A et 4 pour B.
 
 $$
-k = \frac{\text{côté de B}}{\text{côté de A}},
+k = \frac{4}{2} = \boxed{2}.
 $$
 
-et $k$ est **négatif** si les deux carrés sont situés de part et d'autre de O (l'image est « retournée »), positif sinon. On mesure les côtés des deux carrés sur la figure du sujet (image non lisible dans l'extraction textuelle) : la bonne réponse est $\pm\frac{\text{côté de B}}{\text{côté de A}}$ avec le signe lu sur la figure. Valeur non inventée ici (limite signalée dans la revue).
+**Réponse D.**
 
 ### Q4
 #### Solution
@@ -73,11 +75,31 @@ Vérification des autres réponses : B vaut $(4x-1)(4x+1) = 16x^2 - 1$ ; C vaut 
 ### Q5
 #### Solution
 
-**Méthode** : dans le triangle TER (figure du sujet, image non lisible dans l'extraction textuelle), on repère d'abord si le triangle est rectangle : si oui, le théorème de Pythagore relie les trois côtés (RE est l'hypoténuse si l'angle droit est en T, un côté de l'angle droit sinon) ; sinon, avec un angle et un côté connus, c'est le cosinus, le sinus ou la tangente qui relie RE aux données. On calcule alors RE et on arrondit au centième de cm. Les données numériques du triangle n'étant pas dans le texte, la valeur n'est pas inventée ici (limite signalée dans la revue).
+Le triangle TER est rectangle en R. Pour l'angle $\widehat{TER} = 39^\circ$, le côté adjacent est [RE] et l'hypoténuse est [TE], de longueur 7,4 cm.
+
+$$
+\begin{aligned}
+\cos(39^\circ) &= \frac{RE}{TE}\\
+RE &= 7{,}4 \times \cos(39^\circ)\\
+&\approx \boxed{5{,}75\ \text{cm}}.
+\end{aligned}
+$$
+
+**Réponse B.**
 
 ## Exercice 2 (19 points) — masses et masses volumiques de colis
 
-Données de l'énoncé : masses des colis (en kg) — A : 4 ; B : 9 ; C : 2 ; D : 7 ; E : 11. Dimensions des colis (en m) — A : $L=0{,}4$, $l=0{,}3$, $h=0{,}5$ ; B : $L=0{,}5$, $l=0{,}4$, $h=0{,}8$ ; C : $L=0{,}3$, $l=0{,}1$, $h=0{,}5$ ; D : $L=0{,}4$, $l=0{,}3$, $h=0{,}7$ ; E : $L=0{,}5$, $l=0{,}4$, $h=0{,}6$. Formule rappelée : masse volumique $= \frac{\text{masse (kg)}}{\text{volume (m}^3\text{)}}$.
+Données de l'énoncé : masses des colis (en kg) — A : 4 ; B : 9 ; C : 2 ; D : 7 ; E : 11.
+
+Dimensions des colis (en m)
+
+- A : $L=0{,}4$, $l=0{,}3$, $h=0{,}5$ ;
+- B : $L=0{,}5$, $l=0{,}4$, $h=0{,}8$ ;
+- C : $L=0{,}3$, $l=0{,}1$, $h=0{,}5$ ;
+- D : $L=0{,}4$, $l=0{,}3$, $h=0{,}7$ ;
+- E : $L=0{,}5$, $l=0{,}4$, $h=0{,}6$.
+
+Formule rappelée : masse volumique $= \frac{\text{masse (kg)}}{\text{volume (m}^3\text{)}}$.
 
 ### Q1
 #### Solution
@@ -110,7 +132,7 @@ Les colis de masse strictement inférieure à 8 kg sont A (4 kg), C (2 kg) et D 
 
 $$
 \begin{aligned}
-P(\text{« masse < 8 kg »}) &= \frac{3}{5}\\
+P(\text{masse} < 8\ \text{kg}) &= \frac{3}{5}\\
 &= \boxed{0{,}6}.
 \end{aligned}
 $$
@@ -257,13 +279,13 @@ x &= 2.
 \end{aligned}
 $$
 
-**Parmi les trois représentations graphiques proposées, la bonne est celle qui est une droite décroissante passant par les points $(0 ; 16)$ et $(2 ; 0)$.** (Les trois graphiques étant des images non lisibles dans l'extraction textuelle, le numéro de la représentation n'est pas déduit du texte ; la caractérisation ci-dessus est la réponse déductible — limite signalée dans la revue.)
+**Seule la représentation graphique 3** passe par les deux points $(0\,;16)$ et $(2\,;0)$.
 
 ## Exercice 4 (21 points) — champ triangulaire et mélange de graines
 
 Partie A : étude géométrique du terrain (questions notées QA1 à QA3). Partie B : étude du prix du mélange de graines (questions notées QB1 à QB3). Les parties A et B sont indépendantes.
 
-Données de l'énoncé : le triangle ABC est rectangle en B ; les points C, E et A sont alignés ; les points C, D et B sont alignés ; AB = 600 m ; BC = 450 m ; CD = 270 m. La figure porte de plus la cote CE = 450 m (cote lue sur le schéma du sujet original ; sa cohérence avec les questions QA2b et QA3 est vérifiée dans la revue).
+Données de l'énoncé : le triangle ABC est rectangle en B ; les points C, E et A sont alignés ; les points C, D et B sont alignés ; AB = 600 m ; BC = 450 m ; CD = 270 m. La figure marque un angle droit en D entre [DC] et [DE].
 
 ### QA1
 #### Solution
@@ -286,17 +308,9 @@ $$
 ### QA2a
 #### Solution
 
-Dans le triangle CAB, le point D appartient au segment [CB] et le point E au segment [CA]. On calcule les deux rapports :
+Comme ABC est rectangle en B, $(AB) \perp (BC)$. Le codage en D donne $(ED) \perp (CD)$. Or C, D et B sont alignés, donc (CD) et (BC) désignent la même droite.
 
-$$
-\frac{CD}{CB} = \frac{270}{450} = \frac{3}{5}
-$$
-
-$$
-\frac{CE}{CA} = \frac{450}{750} = \frac{3}{5}.
-$$
-
-On a donc $\frac{CD}{CB} = \frac{CE}{CA}$ : d'après la **réciproque du théorème de Thalès**, les droites (ED) et (AB) sont parallèles :
+Les droites (ED) et (AB) sont perpendiculaires à une même droite. Elles sont donc parallèles.
 
 $$
 \boxed{(ED) \parallel (AB).}
@@ -305,10 +319,14 @@ $$
 ### QA2b
 #### Solution
 
-D'après le théorème de Thalès dans le triangle CAB, avec (ED) parallèle à (AB) :
+Dans le triangle CAB, D appartient à [CB] et E à [CA]. D'après la question A2a, les droites (ED) et (AB) sont parallèles. Le théorème de Thalès donne donc
 
 $$
-\frac{DE}{AB} = \frac{CD}{CB} = \frac{3}{5}.
+\begin{aligned}
+\frac{DE}{AB} &= \frac{CD}{CB}\\
+&= \frac{270}{450}\\
+&= \frac{3}{5}.
+\end{aligned}
 $$
 
 $$
@@ -347,7 +365,9 @@ $$
 \frac{80}{190} = \frac{8}{19}.
 $$
 
-Or $\frac{4}{9} \neq \frac{8}{19}$ (car $4 \times 19 = 76$ et $8 \times 9 = 72$, et $76 \neq 72$). Autre rédaction : $16:12:8$ se simplifie en $4:3:2$, tandis que $80:60:50$ se simplifie en $8:6:5$, et $4:3:2 \neq 8:6:5$.
+Or $\frac{4}{9} \neq \frac{8}{19}$ (car $4 \times 19 = 76$ et $8 \times 9 = 72$).
+
+Autre rédaction : $16:12:8$ se simplifie en $4:3:2$, tandis que $80:60:50$ se simplifie en $8:6:5$, et $4:3:2 \neq 8:6:5$.
 
 $$
 \boxed{\text{La composition du sac (ratio 16:12:8) ne respecte pas l'indication 2.}}
@@ -376,25 +396,25 @@ $$
 ### QB3
 #### Solution
 
-Les quantités à acheter sont proportionnelles à 4,86 : blé $4{,}86 \times 80 = 388{,}80$ kg ; seigle $4{,}86 \times 60 = 291{,}6$ kg ; pois $4{,}86 \times 50 = 243$ kg. Le coût total est :
+Pour obtenir les masses à acheter, on multiplie les quantités indiquées pour 10 000 m² par 4,86 : blé $4{,}86 \times 80 = 388{,}80$ kg ; seigle $4{,}86 \times 60 = 291{,}6$ kg ; pois $4{,}86 \times 50 = 243$ kg. Le coût total est :
 
 $$
 \begin{aligned}
 \text{Coût} &= 388{,}80 \times 1{,}40 + 291{,}6 \times 1{,}30 + 243 \times 2{,}10\\
 &= 544{,}32 + 379{,}08 + 510{,}30\\
-&= \boxed{1\,433{,}70\ \text{€}}.
+&= \boxed{1\,433{,}70\ \text{euros}}.
 \end{aligned}
 $$
 
 $$
-1\,433{,}70\ \text{€} \leq 1\,500\ \text{€}
+1\,433{,}70\ \text{euros} \leq 1\,500\ \text{euros}
 $$
 
 **Oui, le budget de 1 500 € est suffisant** : la dépense prévue est 1 433,70 €, il reste $1\,500 - 1\,433{,}70 = 66{,}30$ €.
 
 ## Exercice 5 (19 points) — digicode
 
-Le code est composé d'une lettre (A, B ou C) suivie d'un chiffre (0 à 9) : il y a $3 \times 10 = 30$ codes possibles, tous équiprobables.
+Le code est composé d'une lettre (A, B ou C) suivie d'un chiffre (0 à 9) : il y a $3 \times 10 = 30$ codes possibles. Pour les questions 2 à 4, on suppose que les 30 codes sont équiprobables.
 
 ### Q1
 #### Solution
@@ -402,7 +422,7 @@ Le code est composé d'une lettre (A, B ou C) suivie d'un chiffre (0 à 9) : il 
 Deux codes différents que Léna peut tester, par exemple :
 
 $$
-\boxed{\text{« A0 » et « B7 »}}
+\boxed{\text{A0 et B7}}
 $$
 
 (tout couple de codes distincts, de la forme lettre parmi A, B, C suivie d'un chiffre de 0 à 9, convient).
@@ -413,7 +433,7 @@ $$
 Il y a 3 lettres possibles, équiprobables, et une seule est la lettre C :
 
 $$
-P(\text{« lettre C »}) = \boxed{\frac{1}{3}}.
+P(\text{lettre C}) = \boxed{\frac{1}{3}}.
 $$
 
 ### Q3
@@ -422,7 +442,7 @@ $$
 Il y a 10 chiffres possibles (de 0 à 9), équiprobables, et un seul est le chiffre 7 :
 
 $$
-P(\text{« chiffre 7 »}) = \boxed{\frac{1}{10}}.
+P(\text{chiffre 7}) = \boxed{\frac{1}{10}}.
 $$
 
 ### Q4
@@ -432,7 +452,7 @@ Parmi les chiffres de 0 à 9, les nombres premiers sont 2, 3, 5 et 7 (0 et 1 ne 
 
 $$
 \begin{aligned}
-P(\text{« le code comporte un nombre premier »}) &= \frac{4}{10}\\
+P(\text{le code comporte un nombre premier}) &= \frac{4}{10}\\
 &= \boxed{\frac{2}{5}}.
 \end{aligned}
 $$
@@ -454,7 +474,7 @@ $$
 150\ \text{s} < 180\ \text{s} = 3\ \text{min}
 $$
 
-**Oui** : en testant tous les codes possibles sans répéter, Léna ouvre la porte en 2 min 30 s, donc en moins de 3 minutes.
+**Oui** : en testant tous les codes possibles sans répéter, Léna ouvre la porte en 2 min 30 s au maximum, donc en moins de 3 minutes.
 
 ### Q5b
 #### Solution
@@ -466,18 +486,19 @@ $$
 ### Q6a
 #### Solution
 
-**Méthode** : on lit le programme bloc par bloc : il compare la lettre saisie et le chiffre saisi aux valeurs enregistrées dans le programme, puis affiche le message de la branche correspondante (« code correct » ou « code faux »). Pour la saisie B5, le programme exécute la branche « faux » si le couple (B ; 5) n'est pas celui attendu, et affiche le message associé. Le programme étant une image non lisible dans l'extraction textuelle, le message exact affiché pour B5 n'est pas déductible du texte seul et n'est pas inventé ici (limite signalée dans la revue).
+Pour B5, la lettre est bien B, mais le chiffre 5 est différent de 7. Les deux conditions reliées par « et » ne sont donc pas toutes les deux vérifiées. Le programme exécute la branche « sinon » et affiche **« Code faux » pendant 2 secondes**.
 
 ### Q6b
 #### Solution
 
-**Méthode** : le code qui permet d'entrer est le couple (lettre ; chiffre) inscrit dans les blocs de comparaison du programme ; on le lit directement dans le programme imprimé sur le sujet. Ce programme étant une image non lisible dans l'extraction textuelle, le code n'est pas déductible du texte seul et n'est pas inventé ici (limite signalée dans la revue).
+Le programme affiche « Code correct » lorsque la lettre saisie est B **et** que le chiffre saisi est 7. Le code est donc **B7**.
 
 ## Bilan
 
-- **Exercice 1 (QCM)** : décomposition en produit de facteurs premiers ($120 = 2^3 \times 3 \times 5$, réponse C) ; identité $a^2 - b^2$ ($4x^2 - 1 = (2x-1)(2x+1)$, réponse A). Pour le tableur (Q2), l'étirement décale la référence relative (B2 contient $=-4*B1-12$) ; pour l'homothétie (Q3) et le triangle TER (Q5), les données sont sur des figures non lisibles dans le texte : méthode donnée, limite signalée dans la revue.
+- **Exercice 1 (QCM)** — Q1 **C** ($120 = 2^3 \times 3 \times 5$), Q2 **A** ($-32$), Q3 **D** (rapport $2$), Q4 **A** ($(2x-1)(2x+1)$), Q5 **B** ($5{,}75$ cm).
 - **Exercice 2** : moyenne $= \frac{33}{5} = 6{,}6$ kg ; médiane 7 kg (série triée 2, 4, 7, 9, 11) ; probabilité $\frac{3}{5} = 0{,}6$ ; volume du pavé droit $V = L \times l \times h$ (colis E : 0,12 m³) ; masse volumique $\rho = \frac{m}{V}$ (E : 91,7 kg/m³ ; C : $\approx 133{,}3$ kg/m³) → « plus lourd » n'implique pas « plus dense ».
-- **Exercice 3** : programme de calcul → expression littérale $-8x + 16$ ; vérifications (8 pour 1 ; 32 pour $-2$) ; équation $-8x + 16 = 4$ → $x = \frac{3}{2}$ ; $f(x) = -8x + 16$ est une droite décroissante passant par $(0 ; 16)$ et $(2 ; 0)$.
-- **Exercice 4** : Pythagore ($AC = 750$ m) ; réciproque de Thalès ($\frac{CD}{CB} = \frac{CE}{CA} = \frac{3}{5}$ → (ED) ∥ (AB)) ; Thalès ($DE = 360$ m) ; aire de CDE $= \frac{1}{2} \times 270 \times 360 = 48\,600$ m² ; le ratio $16:12:8 = 4:3:2$ diffère de $80:60:50 = 8:6:5$ (fractions de blé $\frac{4}{9} \neq \frac{8}{19}$) ; proportionnalité ($48\,600 = 4{,}86 \times 10\,000$ → 388,80 kg de blé) ; coût $1\,433{,}70$ € $\leq 1\,500$ € : budget suffisant.
-- **Exercice 5** : 30 codes équiprobables ; $P(\text{C}) = \frac{1}{3}$ ; $P(7) = \frac{1}{10}$ ; $P(\text{chiffre premier}) = \frac{4}{10} = \frac{2}{5}$ ; $30 \times 5 = 150$ s $< 3$ min : oui ; sécurité insuffisante (30 codes) → allonger le code, limiter les essais ; programme de la Q6 en image non lisible : méthode donnée, limite signalée.
-- **Limites** : les questions appuyées sur des images non lisibles (capture du tableur et figures de l'exercice 1, triangle TER, graphiques de la Q5 de l'exercice 3, cote CE sur la figure de l'exercice 4, programme de la Q6 de l'exercice 5) ont été traitées par la méthode, avec les réponses déductibles du texte ; aucune valeur non lisible dans le texte n'a été inventée (voir la revue).
+- **Exercice 3** : programme de calcul → expression littérale $-8x + 16$ ; vérifications (8 pour 1 ; 32 pour $-2$) ; équation $-8x + 16 = 4$ → $x = \frac{3}{2}$ ; la représentation graphique 3 est la droite décroissante passant par $(0 ; 16)$ et $(2 ; 0)$.
+- **Exercice 4** : Pythagore ($AC = 750$ m) ; (ED) et (AB) perpendiculaires à (BC), donc parallèles ; Thalès ($DE = 360$ m) ; aire de CDE $= \frac{1}{2} \times 270 \times 360 = 48\,600$ m².
+  Le ratio $16:12:8 = 4:3:2$ diffère de $80:60:50 = 8:6:5$ (fractions de blé $\frac{4}{9} \neq \frac{8}{19}$).
+  Proportionnalité ($48\,600 = 4{,}86 \times 10\,000$ → 388,80 kg de blé) ; coût $1\,433{,}70$ € $\leq 1\,500$ € : budget suffisant.
+- **Exercice 5** : 30 codes supposés équiprobables ; $P(\text{C}) = \frac{1}{3}$ ; $P(7) = \frac{1}{10}$ ; $P(\text{chiffre premier}) = \frac{4}{10} = \frac{2}{5}$ ; $30 \times 5 = 150$ s $< 3$ min : oui ; sécurité insuffisante (30 codes) → allonger le code, limiter les essais ; le programme affiche « Code faux » pendant 2 secondes pour B5 et accepte B7.
