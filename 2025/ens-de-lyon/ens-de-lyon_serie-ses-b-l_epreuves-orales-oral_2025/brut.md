@@ -1,0 +1,2070 @@
+# ENS de Lyon Série SES (B/L) — Épreuves orales (oral) 2025 · Corrigé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.3 Astra Max standard
+
+## Présentation du sujet
+
+Le fascicule rassemble des sujets d’oral indépendants. Les repères Q1 à Q142 suivent l’ordre de lecture des pages 2 à 18. Les numéros des sujets d’économie et des dossiers de sociologie figurent aussi dans leurs intitulés. Chaque exposé répond à une seule entrée.
+
+| Discipline | Repères | Support mentionné |
+|---|---|---|
+| Économie | Q1 à Q21 | 21 sujets dont 6 avec référence documentaire |
+| Sociologie | Q22 à Q45 | 24 dossiers bibliographiques |
+| Allemand | Q46 à Q51 | 6 titres |
+| Anglais | Q52 à Q97 | 46 titres |
+| Espagnol | Q98 à Q101 | 4 titres |
+| Italien | Q102 et Q103 | 2 titres |
+| Russe | Q104 | 1 titre |
+| Géographie | Q105 à Q110 | 6 cartes et leurs compléments |
+| Histoire contemporaine | Q111 à Q142 | 16 paires d’intitulés |
+| Mathématiques | Page 19 | Renvoi à une annexe distincte |
+
+Les notices donnent les références des documents, sans les reproduire. Les raisonnements économiques et sociologiques s’appuient sur les intitulés et les connaissances de cours. En langues, les interventions proposées commentent les titres dans la langue de l’épreuve. En géographie, elles distinguent les repères régionaux des observations qui exigeraient la carte. L’annexe de mathématiques manque.
+
+## Économie
+
+Les 21 sujets vont du comportement individuel à la coordination européenne. Les sujets 2, 3, 4, 12, 14 et 16 signalent un document. Les quinze autres sont sans document.
+
+### Q1
+
+**Sujet 1 — Construction européenne et inégalités économiques.**
+
+#### Solution
+
+Le revenu moyen d’un pays peut se rapprocher de la moyenne européenne tandis que ses régions s’éloignent les unes des autres. À quelle échelle l’intégration réduit-elle les écarts de ressources et de chances ?
+
+Le marché commun agrandit les débouchés. La suppression d’un obstacle aux échanges peut rendre rentable l’installation d’un fournisseur dans une économie où le travail coûte moins cher. Les investissements apportent alors des équipements et des savoir-faire. L’insertion de la Tchéquie et de la Slovaquie dans l’industrie automobile européenne, renforcée par l’élargissement de 2004, illustre cette possibilité de rattrapage. Les consommateurs bénéficient aussi de biens importés moins chers.
+
+Or une usine s’établit plus aisément près d’un nœud de transports et d’une main-d’œuvre formée. L’arrivée de sous-traitants y renforce cet avantage. Ailleurs, la fermeture d’un établissement concurrent peut déprécier simultanément les compétences des salariés et leur logement. Le gain moyen masque alors des pertes durables. La libre circulation aide les personnes mobiles et peut priver les territoires de départ de personnel qualifié.
+
+Les fonds de la politique de cohésion financent des infrastructures et la formation. Leur effet dépend de la capacité des entreprises locales à s’en saisir. Une voie rapide peut aussi faciliter la pénétration des produits du centre. **L’intégration ouvre une possibilité de convergence entre économies. Sa diffusion aux ménages dépend des politiques territoriales et des systèmes nationaux de redistribution.**
+
+### Q2
+
+**Sujet 2 — Taxer les ultrariches : pourquoi et comment ?**
+
+#### Solution
+
+Un ménage qui contrôle une société peut s’enrichir sans toucher de dividende. Comment apprécier sa capacité contributive et la taxer sans faire dépendre l’impôt du seul calendrier de distribution ?
+
+Le document du *Monde* du 6 juin 2023 concerne la France en 2016. Il invite à distinguer, au sein du dixième supérieur, revenu fiscal et revenu économique. Celui-ci peut inclure la part des bénéfices non distribués imputable au détenteur des titres. À prélèvements inchangés, élargir ainsi la base mesurée abaisse le taux moyen apparent. Une comparaison cohérente vérifie aussi le traitement de l’impôt sur les sociétés et le classement des foyers dans chaque série. Le titre seul ne donne ni taux ni seuil de retournement.
+
+Une capacité contributive identique justifie un traitement comparable. La concentration des ressources et l’utilité marginale décroissante du revenu peuvent également fonder une progressivité verticale. Le rendement dépend toutefois des changements de résidence, de la valorisation des titres et du report des réalisations.
+
+Taxer les plus-values à la cession ménage la trésorerie mais encourage l’attente. Un minimum d’imposition tenant compte du patrimoine limiterait cette possibilité, au prix d’évaluations délicates pour les entreprises non cotées. Des paiements échelonnés, l’imputation des impôts déjà acquittés et l’échange d’informations réduiraient ces difficultés. **Le choix de l’assiette et la coordination du recouvrement importent autant que le taux affiché.**
+
+### Q3
+
+**Sujet 3 — Politiques industrielles : retour gagnant ?**
+
+#### Solution
+
+Le retour des aides ciblées, illustré par le plan France 2030 lancé en 2021, soulève un problème de preuve. Quels gains collectifs justifient que l’État favorise certaines activités ?
+
+La valeur ajoutée d’une branche mesure sa production diminuée des consommations intermédiaires. Les comptes nationaux de l’Insee pour 2024, en base 2020, permettraient de situer l’industrie dans l’économie française. Une part en valeur dépend aussi des prix relatifs. L’externalisation du nettoyage d’une usine peut la réduire à production physique inchangée. Une année de structure productive ne dit donc rien, à elle seule, de l’effet d’une aide.
+
+Une entreprise qui expérimente un procédé propre supporte le coût des essais tandis que ses concurrents peuvent en tirer des leçons. Elle risque d’investir trop peu. Une subvention à la recherche ou une commande initiale peut susciter l’apprentissage. Pour les batteries, la coordination entre fabricants, producteurs d’électricité et recycleurs peut lever un obstacle que chacun attend des autres de surmonter.
+
+Mais le bénéficiaire connaît mieux ses coûts que l’administration. Il peut faire financer un projet déjà décidé et entretenir sa protection. Des appels ouverts, des étapes vérifiables et une échéance obligent à comparer les résultats à ceux de projets semblables restés sans soutien. **Le retour est gagnant si les innovations, les émissions évitées et la sécurité d’approvisionnement supplémentaires valent leur coût collectif.**
+
+### Q4
+
+**Sujet 4 — Le travail est-il encore payant ?**
+
+#### Solution
+
+Une personne peut gagner à reprendre un emploi et rester pauvre une fois embauchée. Que rémunère alors le travail supplémentaire, une fois pris en compte prélèvements, transferts et dépenses indispensables ?
+
+À la reprise, il faut ajouter au salaire net la variation des prestations du ménage et retrancher le supplément d’impôts, la garde d’enfants et le trajet. La diminution du RSA réduit le gain, la prime d’activité peut le relever. Pour un contrat court, les frais fixes pèsent particulièrement lourd. Un temps partiel subi peut assurer un gain positif sans procurer un revenu suffisant pour le foyer.
+
+Passer ensuite d’un emploi au SMIC à un salaire plus élevé pose une question différente. Une fraction de la hausse peut être absorbée par la diminution des aides. Pour l’employeur, la réduction des allègements de cotisations renchérit parfois la hausse du salaire brut. Le titre de *La Croix* du 30 janvier 2024 rapporte une promesse de Gabriel Attal. Il ne permet de chiffrer aucun de ces effets.
+
+L’emploi ouvre aussi des droits et peut accroître l’expérience. À l’inverse, un poste morcelé peut bloquer une formation. Pour juger du mot « encore », il faudrait comparer dans le temps des ménages semblables en pouvoir d’achat. **Le travail peut améliorer le revenu immédiat sans garantir l’autonomie ni offrir une forte progression. L’accès aux services de garde et la continuité des carrières modifient ce bilan.**
+
+### Q5
+
+**Sujet 5 — La concurrence et le laissez-faire.**
+
+#### Solution
+
+Peut-on compter sur la liberté des transactions pour maintenir la possibilité de concurrencer les entreprises en place ? Le laissez-faire limite les interventions discrétionnaires. La concurrence suppose que des offres alternatives exercent une pression effective.
+
+Lorsqu’une hausse de prix attire de nouveaux producteurs et que les clients peuvent facilement changer de fournisseur, la liberté d’entrée discipline les marges. Une autorisation contingentée peut au contraire garantir une rente aux titulaires. Dans ce cas, lever la restriction renforce la concurrence et favorise la découverte de procédés moins coûteux.
+
+Toutefois, la liberté de contracter inclut la possibilité pour des entreprises de s’entendre pour se partager les clients. Des effets de réseau peuvent aussi concentrer une activité sans entente. Chacun choisit la messagerie où sont déjà ses proches, ce qui décourage l’entrée même si le logiciel concurrent est meilleur.
+
+Le droit européen des ententes et de l’abus de position dominante borne ces stratégies. Exiger l’interopérabilité peut faciliter le changement de fournisseur. En présence d’un réseau très coûteux à dupliquer, réguler l’accès à l’infrastructure peut suffire à mettre les services en concurrence. **Il faut donc juger une règle à ses effets sur l’entrée, l’innovation et le choix des clients. L’abstention publique ne garantit pas la persistance de la rivalité.**
+
+### Q6
+
+**Sujet 6 — Le plein emploi, à quels prix ?**
+
+#### Solution
+
+Le plein emploi désigne une situation où les personnes qui souhaitent travailler aux conditions en vigueur peuvent trouver un emploi dans un délai raisonnable. Il peut subsister un chômage de transition entre deux postes. L’atteindre impose-t-il d’accepter davantage d’inflation et des emplois de moindre qualité ?
+
+Quand le carnet de commandes est vide, une relance peut remettre en activité machines et travailleurs. Les revenus distribués soutiennent la consommation et une partie de la dépense revient en recettes fiscales. Éviter le chômage prolongé préserve aussi les qualifications. L’inaction a donc elle-même un coût.
+
+À l’approche des capacités disponibles, les entreprises se disputent les mêmes compétences. Des salaires progressant plus vite que la productivité élèvent le coût unitaire. Si les marges ne diminuent pas, les prix montent. À mesure que les anticipations s’ajustent, une nouvelle accélération des prix peut devenir nécessaire pour maintenir le chômage sous son niveau d’équilibre. L’arbitrage décrit par une courbe de Phillips de court terme ne se prolonge pas mécaniquement.
+
+La formation, la mobilité et les solutions de garde peuvent réduire les pénuries sans surenchère nominale. À l’inverse, multiplier des contrats de quelques heures réduit parfois le chômage mesuré en laissant subsister le sous-emploi. **Le prix du plein emploi dépend du mécanisme choisi. Soutenir la demande en récession et améliorer l’appariement ensuite permet de contenir le coût inflationniste et social.**
+
+### Q7
+
+**Sujet 7 — La rationalité des individus.**
+
+#### Solution
+
+Un individu qui donne une partie de son revenu contredit-il le modèle du choix rationnel ? La réponse dépend de ce que la rationalité exige des fins poursuivies et des moyens employés.
+
+Dans le modèle usuel, le consommateur peut comparer les paniers et ses préférences sont transitives. Il retient le panier accessible qu’il préfère. Le bien-être d’autrui peut entrer dans ses préférences. Une réaction aux prix, telle la substitution d’un trajet en train à un trajet en voiture devenu plus cher, dépend du budget autant que des goûts.
+
+Si l’on reconstruit après chaque choix une préférence qui le justifie, la théorie devient difficile à tester. À préférences stables, choisir strictement un panier plutôt qu’un autre quand les deux sont accessibles puis inverser strictement ce choix dans les mêmes conditions pose, en revanche, un problème vérifiable.
+
+Chercher de l’information coûte du temps. Herbert Simon décrit une rationalité limitée où l’on peut retenir la première solution satisfaisant un seuil d’exigence. Dans la recherche d’un logement, cette procédure économise des visites, mais rend le choix sensible à leur ordre. **La rationalité fournit une hypothèse précise de cohérence. Expliquer une décision réelle requiert aussi d’étudier les informations disponibles et la manière de les traiter.**
+
+### Q8
+
+**Sujet 8 — Revient-il à l’entreprise de porter la transition environnementale ?**
+
+#### Solution
+
+Une usine décide de son équipement pour plusieurs décennies alors qu’une partie des dommages associés à ses émissions touche des tiers. Qui peut aligner l’intérêt du décideur sur celui de la collectivité ?
+
+L’entreprise connaît ses procédés et ses fournisseurs. Elle peut économiser de l’énergie, concevoir un produit réparable ou imposer des critères d’achat à ses sous-traitants. Anticiper le prix futur de l’énergie ou la demande de clients sensibles à l’environnement rend certains investissements rentables dès aujourd’hui.
+
+Toutefois, quand le dommage climatique n’entre pas dans le calcul privé, les concurrents qui ne dépolluent pas peuvent offrir un prix inférieur. Le client distingue mal une réduction réelle d’un transfert des émissions vers un fournisseur. Même une baisse des émissions par produit peut coïncider avec une hausse du total si les ventes progressent assez.
+
+Un plafond commun assorti de quotas échangeables, comme dans le marché européen lancé en 2005, rend les émissions coûteuses et laisse aux établissements le choix des techniques. Les pouvoirs publics doivent aussi financer des réseaux et accompagner les salariés des sites menacés. **La transformation des procédés relève largement des entreprises. La fixation de l’effort global, son contrôle et la répartition de ses coûts appellent une décision collective.**
+
+### Q9
+
+**Sujet 9 — Pauvreté et emploi.**
+
+#### Solution
+
+L’emploi s’observe d’abord chez un individu, la pauvreté monétaire à partir des ressources de son ménage. Comment le premier protège-t-il de la seconde et pourquoi cette protection reste-t-elle incomplète ?
+
+En France, le seuil usuel de pauvreté relative vaut 60 % du niveau de vie médian. Le niveau de vie s’obtient en divisant le revenu disponible du ménage par son nombre d’unités de consommation. Deux salariés percevant le même salaire annuel peuvent ainsi se situer de part et d’autre du seuil si l’un partage les charges avec une personne en emploi et si l’autre élève seul des enfants.
+
+La rémunération annuelle dépend aussi des heures obtenues et de la continuité de l’emploi. Une hausse du minimum horaire profite peu aux personnes qui enchaînent périodes sans contrat et courts remplacements. Les prestations familiales et la prime d’activité réduisent une partie des écarts. Le coût des déplacements et du logement pèse en outre sur les conditions de vie.
+
+La causalité va dans les deux sens. Une personne trop pauvre pour avancer le prix d’un trajet ou obtenir une garde régulière doit restreindre ses recherches. **La lutte contre la pauvreté associe donc l’accès à un emploi durable, la sécurisation des revenus du ménage et la levée des obstacles matériels au travail.**
+
+### Q10
+
+**Sujet 10 — Pourquoi les économistes ne sont-ils pas toujours d’accord ?**
+
+#### Solution
+
+Un même relèvement du salaire minimum peut paraître destructeur d’emplois à un économiste et favorable à l’embauche à un autre. Cette divergence vient-elle des faits, des hypothèses ou des objectifs ?
+
+Sur un marché concurrentiel, un plancher supérieur au salaire d’équilibre peut réduire la quantité de travail demandée. Si changer d’entreprise est coûteux, un employeur peut au contraire fixer une rémunération basse en limitant ses embauches. Un minimum modéré peut alors l’amener à recruter davantage. Les deux prédictions reposent sur des conditions de concurrence différentes.
+
+Pour trancher, il faut estimer ce qu’aurait été l’emploi sans réforme. Card et Krueger ont comparé les établissements de restauration rapide du New Jersey et de l’est de la Pennsylvanie autour de la hausse de 1992. La pertinence de la comparaison dépend notamment des trajectoires qu’auraient suivies ces zones sans changement. Généraliser l’effet à une hausse beaucoup plus forte ou à un autre secteur demande un argument supplémentaire.
+
+Enfin, même une estimation commune laisse ouverte la valeur accordée aux gains des salariés en poste et aux pertes des éventuels exclus. **Les désaccords peuvent se réduire en confrontant les mécanismes aux données. L’arbitrage distributif exige en outre d’expliciter les jugements de valeur.**
+
+### Q11
+
+**Sujet 11 — Ramener le déficit public français à 3 % du PIB d’ici 2029 : comment faut-il réaliser l’ajustement budgétaire ?**
+
+#### Solution
+
+Comment réduire le besoin de financement de l’ensemble des administrations publiques françaises sans affaiblir le PIB dont dépendent les recettes ? Les 3 % visés en 2029 concernent le déficit annuel, intérêts inclus. Une dette héritée continue à porter intérêt même si le solde primaire s’améliore.
+
+À PIB donné, le besoin de correction est l’écart entre le déficit prévu pour 2029 à politique inchangée et 3 % du PIB de cette année-là. Il faut donc estimer les recettes et dépenses tendancielles, la croissance nominale et la charge d’intérêts. Les seuls 3 % ne donnent pas le montant des économies à trouver. En outre, une économie sur les transferts aux ménages qui consomment la quasi-totalité de leur revenu réduit fortement la demande. La baisse induite de recettes et celle du dénominateur limitent l’amélioration du ratio.
+
+Je privilégierais un engagement pluriannuel de l’État, des collectivités et de la Sécurité sociale. Une première étape supprimerait des avantages fiscaux dont l’effet incitatif est faible. La suivante réexaminerait les aides redondantes et les coûts de fonctionnement. Élargir certaines assiettes et préserver les ménages contraints limiterait la contraction immédiate. Sacrifier la maintenance et la formation ferait en revanche supporter des coûts durables à la croissance.
+
+Un suivi annuel distinguerait les économies pérennes, les cessions exceptionnelles et les effets du cycle. Il permettrait d’accélérer en phase favorable et de laisser jouer les stabilisateurs en récession, en explicitant l’écart restant à combler. **La crédibilité de l’objectif tient à des mesures durables, chiffrées sur plusieurs scénarios de croissance et réparties selon leurs effets sur l’activité et l’équité.**
+
+### Q12
+
+**Sujet 12 — Politique industrielle et politique de la concurrence.**
+
+#### Solution
+
+Une puissance publique peut-elle vouloir à la fois de grandes entreprises et des marchés ouverts ? La politique industrielle oriente la structure productive. La politique de la concurrence préserve la possibilité d’entrer, d’innover et de choisir un fournisseur.
+
+Elles peuvent se renforcer. Quand plusieurs petites entreprises ne peuvent financer séparément un centre d’essais, le partage d’un équipement soutenu par l’État réduit leurs coûts fixes. Ouvrir son accès sur des critères transparents facilite l’entrée de nouveaux producteurs. Des commandes réparties entre plusieurs fournisseurs entretiennent aussi l’expérimentation.
+
+La tension apparaît si une aide reconduite protège une entreprise inefficace ou si une concentration élimine l’un des rares concurrents. L’interdiction par la Commission européenne du rapprochement entre Siemens et Alstom dans le ferroviaire en 2019 illustre la difficulté de concilier l’ambition d’un champion mondial avec le maintien d’alternatives pour les clients européens.
+
+Les deux références du dossier, *Trésor-Éco* en février 2025 et les *Tendances de l’OCDE sur la concurrence 2023*, invitent à comparer bilan des aides et évolution de la rivalité. Il faudrait observer les gains de productivité, les entrées et les prix sur le marché pertinent. **La compatibilité passe par des aides temporaires liées à une difficulté précise, un accès ouvert et un contrôle des pouvoirs de marché qui subsistent.**
+
+### Q13
+
+**Sujet 13 — Le concept d’équilibre en économie.**
+
+#### Solution
+
+L’équilibre explique-t-il le fonctionnement d’une économie qui se transforme continuellement ? Il définit des conditions de compatibilité entre décisions, qui varient selon le modèle.
+
+Sur un marché concurrentiel, un prix d’équilibre égalise les quantités offertes et demandées. En équilibre partiel, les autres marchés restent donnés. En équilibre général, une hausse de prix change aussi les revenus et donc les demandes des autres biens. Les décisions doivent être compatibles simultanément.
+
+La définition ne garantit ni existence, ni unicité, ni convergence. Si des agriculteurs décident de la production à partir du prix passé, une pénurie peut être suivie d’un excédent. Suivant la sensibilité respective de l’offre et de la demande au prix, les oscillations peuvent s’amortir ou croître.
+
+Dans un jeu, l’équilibre de Nash impose que chaque action soit une meilleure réponse aux autres. Deux entreprises peuvent dépenser en publicité pour se disputer les mêmes clients. Supposons que, face à une rivale qui fait campagne, une entreprise perde plus de marge en renonçant à sa propre publicité qu’elle n’économise en frais publicitaires. Quand les deux font campagne, aucune ne gagne à y renoncer seule. Elles gagneraient pourtant à s’en abstenir ensemble si leurs ventes respectives restaient inchangées. De même, dans un modèle keynésien à prix rigides, l’égalité entre production et demande prévue peut laisser du chômage involontaire. **L’équilibre fournit un repère pour penser l’interdépendance. Il faut étudier séparément sa stabilité et son efficacité.**
+
+### Q14
+
+**Sujet 14 — L’intervention de l’État sur le marché du logement est-elle justifiée ?**
+
+#### Solution
+
+Le logement confère un accès à l’école, au travail et à un quartier. La rareté du foncier et la lenteur de la construction limitent les possibilités de substitution. Quelle intervention améliore l’accès sans raréfier l’offre ?
+
+Un propriétaire connaît souvent mieux la qualité du logement que le candidat. Des normes de décence réduisent cette asymétrie. Le coût collectif de l’habitat dégradé et l’exclusion des ménages modestes justifient également une action publique. Mais une aide à la demande peut être en partie captée par les bailleurs lorsque l’offre réagit peu.
+
+À Paris, l’encadrement réintroduit en 2019 peut contenir les loyers des logements concernés. Dans l’étude de 2025 du CESAER, du LéP, de SeLoger et de l’Apur, la comparaison pertinente oppose le loyer moyen observé au loyer estimé sans mesure à la même date. Un loyer en hausse peut rester inférieur au contrefactuel. La période depuis 2018 aide à apprécier la situation antérieure. Sans les courbes, l’écart ne se chiffre pas.
+
+Un plafond contraignant peut également allonger la recherche, accentuer la sélection des dossiers ou détourner des biens de la location longue. Il faut donc suivre les volumes disponibles et la qualité. **Un encadrement évalué, associé à la construction de logements sociaux et à la mobilisation du foncier bien desservi, peut protéger les locataires tout en élargissant les possibilités d’accès.**
+
+### Q15
+
+**Sujet 15 — Existe-t-il des lois en économie ?**
+
+#### Solution
+
+Une loi économique peut désigner une relation nécessaire, une proposition conditionnelle ou une régularité observée. Qu’est-ce qui permet de passer d’un constat à une prévision ?
+
+Dans une économie fermée sans État, l’épargne agrégée réalisée égale l’investissement réalisé, variations de stocks comprises. Cette identité découle des définitions du revenu et de ses emplois. Elle ne décide pas si un désir accru d’épargne provoquera de l’investissement ou une baisse de la production.
+
+Une proposition de comportement suppose davantage. À utilité maintenue, la hausse du prix d’un bien, les autres prix restant fixes, ne peut accroître la quantité de ce bien demandée. C’est l’effet de substitution. À revenu nominal inchangé s’ajoute un effet de revenu. Pour certains biens inférieurs, cet effet peut contrarier la substitution au point d’inverser la réponse totale. Préciser ce qui reste constant donne ainsi sa portée à la loi de demande.
+
+Enfin, la relation d’Okun associe croissance et variation du chômage. À croissance donnée, l’ajustement des heures, de la productivité ou de la participation modifie le coefficient observé. Une politique qui favorise l’activité partielle transforme la régularité elle-même. **L’économie établit des relations explicatives et testables à condition de spécifier leurs hypothèses, les institutions et le domaine de validité empirique.**
+
+### Q16
+
+**Sujet 16 — Faut-il craindre un retour de l’inflation ?**
+
+#### Solution
+
+En mai 2025, selon l’Insee du 13 juin, l’indice français des prix à la consommation baisse de 0,1 % par rapport à avril et augmente de 0,7 % par rapport à mai 2024. Ces deux observations sont compatibles. Quels indices permettraient de distinguer un mouvement ponctuel du retour d’une inflation forte et durable ?
+
+Un choc sur l’énergie importée élève directement certaines factures puis les coûts des transports et de la production. Si le prix de l’énergie se stabilise ensuite, l’effet direct s’efface du glissement annuel au bout d’un an. En revanche, des relèvements répétés de prix et de salaires destinés à préserver marges et pouvoir d’achat peuvent le prolonger.
+
+L’inflation sous-jacente aide à repérer la diffusion au-delà des composantes les plus volatiles. L’indice des prix à la consommation harmonisé (IPCH) facilite les comparaisons européennes. Le titre du graphique ne permet pas de connaître leurs trajectoires. La Banque centrale européenne apprécie sa cible de 2 % à moyen terme à l’échelle de la zone euro.
+
+Une inflation inattendue pénalise les détenteurs de créances nominales et les ménages qui ne peuvent renégocier leur revenu. Un resserrement préventif excessif pèserait sur l’investissement et l’emploi. **Les chiffres français de mai ne suffisent pas à annoncer une reprise inflationniste. La vigilance doit porter sur la diffusion du choc et sur les anticipations.**
+
+### Q17
+
+**Sujet 17 — Ajustement par les prix ou ajustement par les quantités ?**
+
+#### Solution
+
+Lorsqu’une demande se contracte, qui s’ajuste et à quelle vitesse ? Un prix de marché peut rapprocher des projets d’échange divergents. La quantité effectivement vendue dépend aussi des stocks, des contrats et des délais.
+
+Sur un marché aux enchères où la récolte du jour est fixée et périssable, la concurrence entre vendeurs peut entraîner une forte baisse du prix. Les quantités écoulées changent peu. La baisse du revenu se concentre sur les producteurs, qui adapteront les surfaces cultivées plus tard.
+
+Dans une entreprise qui a garanti ses tarifs à ses clients, une baisse des commandes gonfle d’abord les stocks. L’entreprise réduit les horaires et reporte les embauches. La diminution des revenus versés contracte à son tour la demande adressée aux autres entreprises. L’ajustement par les quantités peut ainsi amplifier le choc initial.
+
+À l’inverse, une hausse de la demande de logements, à loyers plafonnés, peut se traduire par des files d’attente et un tri des candidats. La construction ne réagit qu’avec retard. **Le mode d’ajustement dépend des possibilités de stockage, des règles de fixation des prix et de l’horizon. Il détermine qui supporte le choc sous forme de revenu perdu ou de demande insatisfaite.**
+
+### Q18
+
+**Sujet 18 — La fourniture de biens et services gratuits ou quasi gratuits par les administrations publiques est-elle justifiée ?**
+
+#### Solution
+
+L’école publique mobilise bâtiments et personnel même quand les familles ne paient aucun droit d’entrée. Quand vaut-il mieux faire financer un service par la collectivité que le facturer à l’usager ?
+
+L’éclairage d’une rue bénéficie à tous les passants. En exclure les non-payeurs serait difficile et un passant supplémentaire ne prive guère ses voisins de lumière. La contribution volontaire expose à des comportements de passager clandestin. Le financement fiscal permet de couvrir les coûts fixes sans rationner l’usage.
+
+Une place en classe est, elle, limitée. La gratuité trouve ici d’autres fondements. Les apprentissages profitent aussi aux futurs collègues et aux citoyens. Des parents modestes ne peuvent pas toujours emprunter sur les gains futurs de leurs enfants. Lever la barrière du prix favorise alors l’efficacité et l’égalité des chances.
+
+La gratuité peut néanmoins concentrer les avantages sur ceux qui disposent déjà d’un accès géographique ou culturel privilégié. Lorsque le service est saturé, le délai remplace le prix comme critère de sélection. Une tarification sociale ou une extension ciblée de capacité peut être préférable. **Le financement collectif se justifie par les propriétés du bien et les objectifs d’accès. Le choix du tarif dépend aussi de la congestion et de l’identité des bénéficiaires effectifs.**
+
+### Q19
+
+**Sujet 19 — Comment expliquer les inégalités de patrimoine ?**
+
+#### Solution
+
+Le patrimoine net est un stock d’actifs diminué des dettes. Pourquoi les écarts de richesse peuvent-ils devenir considérables même lorsque les revenus courants sont voisins ?
+
+Une première différence vient du cycle de vie. Un jeune propriétaire ayant contracté un emprunt important possède peu de patrimoine net. À prix du logement inchangé, le remboursement du capital accroît sa richesse nette à mesure que sa dette diminue. Une comparaison instantanée mêle ainsi écarts d’âge et inégalités durables.
+
+À âge égal, la capacité d’épargne est inégale. Un revenu élevé permet de mettre de côté une proportion souvent plus importante des ressources. Une donation précoce peut constituer l’apport exigé pour emprunter. Elle permet de bénéficier plus tôt d’une hausse immobilière, tandis qu’un ménage sans apport continue de payer un loyer. Si les prix baissent, l’endettement amplifie également la perte relativement aux fonds propres.
+
+Les détenteurs de gros portefeuilles peuvent diversifier les risques et conserver des actifs peu liquides. Les rendements réinvestis s’ajoutent au capital productif de revenus, puis les héritages transmettent une partie des écarts. **Les inégalités patrimoniales cumulent donc différences de départ, d’épargne et de valorisation. Leur reproduction dépend des conditions de crédit, de la fiscalité et des transmissions.**
+
+### Q20
+
+**Sujet 20 — Le salaire est-il un prix comme les autres ?**
+
+#### Solution
+
+Le salaire est à la fois le coût d’une heure de travail, le revenu d’un salarié et une clause d’une relation durable. Jusqu’où le modèle du prix concurrentiel explique-t-il sa fixation ?
+
+L’entreprise qui prend les prix comme donnés compare ce qu’une heure supplémentaire rapporte à son coût. Le ménage arbitre entre revenu et temps libre. Une qualification rare et demandée peut ainsi être mieux rémunérée. Le salaire oriente alors les choix d’embauche et de formation.
+
+Mais le contrat ne détaille pas chaque geste. Une rémunération élevée peut fidéliser des salariés expérimentés et rendre coûteuse la perte de l’emploi. Si elle améliore ainsi la productivité, l’employeur n’a pas nécessairement intérêt à baisser le salaire en présence de chômage. La difficulté à changer de lieu de travail peut inversement donner à une entreprise le pouvoir de payer moins que la valeur additionnelle produite.
+
+Les minima de branche et le SMIC encadrent la négociation. Les conventions collectives attribuent également une valeur aux qualifications et à l’ancienneté. Enfin, une baisse généralisée des salaires modifie les débouchés des entreprises par la consommation. **Le salaire transmet une information sur la rareté du travail tout en organisant la coopération et le partage de la valeur créée.**
+
+### Q21
+
+**Sujet 21 — Qui dirige l’entreprise ?**
+
+#### Solution
+
+Le fondateur d’une petite entreprise peut engager ses capitaux, choisir la production et organiser le travail. La croissance sépare souvent ces fonctions. Qui dispose alors du dernier mot ?
+
+Dans une société par actions à conseil d’administration, les actionnaires réunis en assemblée désignent notamment des administrateurs. Le conseil détermine les orientations et contrôle la direction générale, qui engage les moyens au quotidien. Un actionnaire de référence peut peser sur ces décisions. Quand l’actionnariat est dispersé, chaque petit porteur a peu intérêt à supporter seul les coûts du contrôle.
+
+Les dirigeants disposent en outre d’informations que les apporteurs de capitaux observent mal. Ils peuvent préférer agrandir le groupe même si l’acquisition rapporte peu. Les rémunérer en actions rapproche certains intérêts, mais peut favoriser un horizon trop court. Un créancier peut aussi conditionner un refinancement à la révision d’un projet.
+
+Enfin, une réorganisation dépend des connaissances des équipes et des négociations sur le travail. Les représentants des salariés ont des droits d’information et de consultation, et parfois des sièges au conseil. Dans une coopérative de travailleurs, les salariés associés participent directement aux choix collectifs. **Diriger combine donc mandat formel, maîtrise de l’information et capacité de mobiliser ceux qui font fonctionner l’entreprise. Leur répartition dépend de la gouvernance.**
+
+## Sociologie
+
+Les dossiers 1 à 24 rapprochent des enquêtes et des textes de sociologie. Les exemples de situations servent à raisonner sur les objets indiqués par les notices. Ils ne constituent ni des observations rapportées par les auteurs ni des extraits d’entretiens.
+
+### Q22
+
+**Dossier 1 — La division du travail éducatif**
+
+#### Solution
+
+À l’école maternelle, apprendre à tenir des ciseaux peut relever à la fois du soin, de l’exercice manuel et de la préparation à l’écriture. Comment une activité commune devient-elle un travail inégalement reconnu ?
+
+L’enseignante a la responsabilité pédagogique de la classe. L’agente territoriale spécialisée des écoles maternelles, ou ATSEM, travaille notamment à l’accueil et à l’accompagnement matériel des enfants. Or préparer des formes à découper ou aider à disposer les pièces sur une feuille engage déjà une conception de ce que l’enfant doit savoir faire seul. La notion de raison graphique, mobilisée par Fabienne Montmasson-Michel, désigne ici les opérations de classement et de mise en ordre que permet l’inscription sur un support. Disposer les formes en lignes sur une feuille prépare ce type d’apprentissage.
+
+L’entrée par les dispositions de classe proposée par Arthur Imbert invite à examiner la valeur attribuée à la propreté du résultat, à l’autonomie ou à la verbalisation de la démarche. Des expériences scolaires et professionnelles différentes peuvent rendre ces critères plus ou moins évidents. Le statut donne aussi une autorité inégale pour imposer sa définition du travail réussi.
+
+**La division éducative distribue les gestes et le droit de dire lesquels instruisent. Une part des apprentissages peut ainsi demeurer invisible dans la reconnaissance professionnelle.**
+
+### Q23
+
+**Dossier 2 — La politisation, une affaire de famille ?**
+
+#### Solution
+
+Une fille peut récuser les préférences partisanes de ses parents et conserver leur goût de la discussion publique. La famille transmet-elle une appartenance politique, la disposition à s’intéresser aux affaires collectives ou le sentiment d’être autorisé à en parler ?
+
+Les conversations, les silences et le partage des tâches donnent un premier sens aux rapports de pouvoir. Le cas du féminisme étudié par Camille Masclet permet de penser ce qui circule entre générations. Une pratique égalitaire peut être acquise sans l’étiquette militante. Inversement, un enfant peut reprendre une cause en critiquant la façon dont la génération précédente l’a défendue.
+
+Avec Anne Muxel, les conversations entre proches font voir une politisation qui se poursuit à l’âge adulte. La confiance facilite la prise de parole, mais le souci de ménager un lien peut conduire à éviter le conflit. Une proximité politique entre conjoints peut aussi préexister à la rencontre du fait de milieux de recrutement communs.
+
+École, études, travail et mobilisations offrent d’autres occasions de requalifier une expérience privée en problème collectif. **La famille transmet des manières de discuter et de percevoir les injustices. La rencontre d’autres groupes peut convertir cet héritage, y compris en engagement opposé.**
+
+### Q24
+
+**Dossier 3 — Se loger quand on est immigré**
+
+#### Solution
+
+Comment des écarts de logement liés à l’origine se forment-ils et que devient cette inégalité quand les ménages changent de statut d’occupation ? En France, une personne immigrée est née étrangère à l’étranger et peut avoir acquis la nationalité française depuis son arrivée.
+
+Le travail de Pascale Dietrich-Ragon, Giulia Ferrari et Sorana Toma suggère de décomposer les écarts. À l’arrivée, des revenus modestes, l’absence de garant local et la méconnaissance des procédures restreignent les choix. Des proches peuvent héberger et transmettre une adresse, mais orienter vers les mêmes quartiers. Comparer les ménages à taille, ressources et marché local proches permet d’affiner l’analyse des écarts de surface ou de confort.
+
+La question posée par Anna Perraudin, Élise Palomares et Shirin Shahrokni déplace l’analyse vers la propriété. Acheter peut éviter des refus répétés dans le parc privé. Il faut toutefois convaincre un prêteur et parfois accepter une localisation éloignée, avec les charges de transport et d’entretien qu’elle entraîne.
+
+**Le parcours résidentiel dépend d’une succession de sélections. Accéder à la propriété peut déplacer les contraintes et ne garantit ni une meilleure localisation ni la disparition des discriminations.**
+
+### Q25
+
+**Dossier 4 — L’expérience du camping**
+
+#### Solution
+
+L’habitat léger peut évoquer la liberté des vacances ou l’incertitude de pouvoir rester. Comment un dispositif spatial semblable produit-il des expériences aussi différentes ?
+
+L’enquête ethnographique de Gilles Raveneau et Olivier Sirost à Noirmoutier, publiée en 2001, permet de poser la question de la communauté de vacances. Dans un espace où l’on cuisine et circule sous le regard des voisins, les services échangés et les habitudes partagées facilitent la rencontre. La proximité donne aussi à chacun prise sur le bruit ou la façon dont autrui occupe son emplacement. La convivialité a ses règles et ses sanctions.
+
+L’enquête de Gaspard Lion publiée en 2024 porte sur le camping résidentiel rural et périurbain. Pouvoir personnaliser son logement et disposer d’un extérieur peut constituer une amélioration par rapport à d’autres solutions accessibles. Mais lorsque l’emplacement devient la résidence principale, le coût du chauffage, la durée du droit d’occupation et la distance aux services prennent un autre poids.
+
+**La possibilité de repartir transforme la signification du dénuement matériel et du voisinage. Le plaisir d’habiter et la contrainte économique peuvent d’ailleurs coexister chez un même résident.**
+
+### Q26
+
+**Dossier 5 — Dégoût de classe**
+
+#### Solution
+
+Un jugement sur une odeur, une coiffure ou l’entretien d’une pièce semble immédiat. Comment devient-il une manière de classer socialement les personnes et de leur assigner une place ?
+
+Dans le relogement lié à la rénovation urbaine étudié par Camille François, les agents disposent du pouvoir de qualifier des conduites domestiques. Les traces d’usure d’un appartement peuvent être rapportées au manque de soin de ses occupants plutôt qu’à l’état du bâti. Une appréciation morale du ménage risque alors de peser sur les logements qu’on le croit capable d’occuper.
+
+La coiffure, abordée par Diane Desprat et Camille Noûs, donne accès à l’apprentissage corporel des normes d’hygiène. Les professionnels apprennent à identifier des états du cheveu et à maîtriser l’expression d’un éventuel dégoût devant la clientèle. Il faut établir à quelles conditions une prescription technique glisse vers un jugement social de respectabilité.
+
+**Le dégoût devient un rapport de classe quand des manières socialement situées de percevoir sont érigées en norme commune et que ceux qui les portent peuvent en faire subir les conséquences aux autres.**
+
+### Q27
+
+**Dossier 6 — Les rapports ordinaires à l’État**
+
+#### Solution
+
+L’État est aussi présent dans un formulaire, une échéance et la possibilité de joindre quelqu’un. Comment ces rencontres ordinaires forment-elles des attitudes envers la puissance publique ?
+
+L’étude de Camille François sur les impayés chez un bailleur social éclaire le travail de recouvrement. Une dette de loyer place un ménage face à une organisation qui tient les comptes et peut exiger des justificatifs. Expliquer un accident de revenu, conserver les pièces et proposer un échéancier supposent des ressources inégales. Ce rapport à un organisme de logement social donne une expérience concrète de l’autorité institutionnelle, même si le bailleur ne se confond pas juridiquement avec l’État.
+
+Alexis Spire rapproche contestation de l’impôt et attachement à l’État. Un contribuable peut apprécier l’école publique et considérer la répartition de la charge injuste. Selon ses ressources et sa familiarité avec les procédures, il exprimera sa défiance par une protestation, une réclamation argumentée ou le recours à un spécialiste.
+
+**L’adhésion à une institution se construit dans les conditions pratiques de son intervention. On peut en défendre le principe et contester la façon dont elle traite son cas.**
+
+### Q28
+
+**Dossier 7 — Vivre de la politique**
+
+#### Solution
+
+Indemniser un mandat doit permettre de l’exercer sans fortune personnelle. Comment cette condition de la démocratisation peut-elle aussi favoriser la constitution d’un milieu de professionnels ?
+
+Didier Demazière et Rémy Le Saout invitent à examiner ce que recouvre l’indemnisation des élus. Un même montant ne compense pas de la même manière le revenu perdu et la disponibilité attendue selon le métier antérieur, la taille de la collectivité et les charges familiales. Un mandat local peu indemnisé peut rester difficile à accepter pour un actif aux horaires contraints.
+
+Lorsque l’activité politique devient la source principale de revenus, le maintien dans les fonctions électives constitue un enjeu professionnel. L’expérience de campagne, la maîtrise des dossiers et les réseaux partisans deviennent des ressources pour obtenir une nouvelle investiture.
+
+Julien Boelaert, Sébastien Michon et Étienne Ollion invitent à distinguer, à propos de l’Assemblée de 2017, renouvellement politique et ouverture sociale. Une assemblée de nouveaux venus peut encore recruter parmi les diplômés et les cadres. **La rémunération lève une barrière financière. L’accès au temps, aux réseaux et aux possibilités de reconversion continue de sélectionner les élus.**
+
+### Q29
+
+**Dossier 8 — Être étudiant·e**
+
+#### Solution
+
+L’inscription donne un statut commun. Donne-t-elle la même disponibilité pour étudier, fréquenter ses pairs et préparer son avenir ?
+
+L’enquête locale de Fanny Bugeja-Bloch et Leïla Frouillou invite à mesurer plusieurs précarités. Un faible revenu personnel a des effets différents selon que les parents paient le loyer ou que l’étudiant assume toutes ses charges. Il faut rapprocher ressources régulières, aides en nature, stabilité du logement et renoncements. Une difficulté passagère peut devenir cumulative si elle oblige à s’éloigner du campus.
+
+Vanessa Pinto met en relation emploi étudiant et inégalités scolaires. Quelques heures de tutorat compatibles avec les cours peuvent valoriser des compétences universitaires. Un emploi alimentaire aux horaires changeants risque de priver de cours, de révisions et de relations avec les enseignants. Celui qui doit travailler pour rester inscrit peut ainsi compromettre les conditions de sa réussite.
+
+**La condition étudiante tient à la possibilité de consacrer du temps aux études. Les solidarités familiales, l’organisation des cursus et la nature de l’emploi répartissent inégalement cette possibilité.**
+
+### Q30
+
+**Dossier 9 — S’orienter vers un métier d’hommes**
+
+#### Solution
+
+Comment un métier devient-il masculin aux yeux de celles qui pourraient l’exercer, et pourquoi l’ouverture des portes d’une école ne suffit-elle pas à transformer le recrutement professionnel ?
+
+Les encouragements familiaux, les loisirs et les jugements scolaires rendent certaines techniques familières à des garçons avant même la candidature. La familiarité avec le code peut ensuite être traitée comme la preuve d’un don. Anticiper l’isolement ou devoir justifier sans cesse sa compétence pèse aussi sur les choix des filles.
+
+L’étude de Camille Dupuy et François Sarfati dans une école de la tech incite à regarder ce qui suit l’admission. Une campagne de recrutement peut attirer des candidates sans modifier les horaires, les plaisanteries jugées acceptables ni la distribution des tâches dans un projet collectif. Si les uns programment et les autres présentent, la division du travail peut recréer l’écart d’expérience.
+
+Le rapprochement avec Dominique Epiphane conduit à suivre l’accès au stage puis aux postes qualifiés. **L’orientation est une série de décisions encadrées par des institutions. La féminisation se mesure aussi à la possibilité d’apprendre, de rester et de faire reconnaître ses compétences.**
+
+### Q31
+
+**Dossier 10 — Responsabiliser les individus**
+
+#### Solution
+
+Responsabiliser suppose à la fois de reconnaître une capacité d’action et d’attribuer les conséquences d’une conduite. Comment les institutions construisent-elles cet individu comptable de ses choix ?
+
+Sophie Dubuisson-Quellier et Étienne Nouguez étudient le ciblage des comportements par l’action publique. Une politique peut définir un problème collectif en termes de conduites à modifier, proposer des repères, puis inviter chacun à se surveiller. Le choix de cette cible laisse davantage dans l’ombre l’organisation des transports ou des horaires de travail.
+
+Les réseaux Sport Santé Bienêtre abordés par Brice Favier-Ambrosini et Matthieu Delalandre permettent d’interroger le rôle du chiffre. Un relevé d’assiduité, par exemple, rend visible un progrès et facilite le suivi. Si l’organisation est évaluée sur ce seul indicateur, elle peut privilégier les personnes déjà en mesure de venir régulièrement. Une contrainte de temps se trouve alors traduite en insuffisance de motivation.
+
+**L’autonomie promue par ces politiques s’appuie sur un travail collectif de définition, d’équipement et de mesure. Ses effets dépendent des ressources réellement offertes pour agir.**
+
+### Q32
+
+**Dossier 11 — Qu’est-ce que vieillir ?**
+
+#### Solution
+
+Un salarié de cinquante ans peut être jugé trop âgé pour une formation et trop jeune pour se retirer de l’emploi. Que mesure alors l’âge ?
+
+Le temps écoulé depuis la naissance donne une mesure commune, mais il ne suffit pas à décrire l’usure. L’enquête statistique de Serge Volkoff et de ses collègues sur les 45-55 ans en santé au travail invite à comparer les anciennetés, les expositions aux contraintes physiques et les possibilités d’adapter les gestes. L’expérience peut permettre d’anticiper une difficulté que l’intensification du travail rendra ensuite plus coûteuse.
+
+L’entrée « Âge » de Juliette Rennes conduit à examiner les normes qui règlent l’accès aux positions. La valeur attribuée à l’ancienneté, à la disponibilité ou à l’apparence varie selon le métier et le genre. Être écarté d’une formation au motif d’une sortie supposée proche peut produire le décalage de compétences ensuite attribué à l’âge.
+
+**Vieillir associe des transformations corporelles, une accumulation d’expériences et le passage de seuils institutionnels. Leur concordance et leurs conséquences varient selon les trajectoires.**
+
+### Q33
+
+**Dossier 12 — Distinction et goûts musicaux des jeunes**
+
+#### Solution
+
+Des adolescents qui déclarent tous écouter du rap ou du R’n’B ont-ils pour autant les mêmes goûts ? Florence Eloy et Tomas Legon proposent de passer des consommations déclarées aux manières de recevoir les œuvres.
+
+Classer les jeunes par genre préféré révèle des appartenances collectives, mais une même catégorie rassemble des artistes, des périodes et des répertoires variés. Connaître les premiers morceaux d’un interprète, suivre seulement ses succès ou le découvrir par la danse constitue déjà trois relations différentes à sa musique.
+
+La distinction se joue aussi dans le commentaire. Un auditeur peut faire valoir la complexité d’un texte, un autre l’antériorité de sa découverte, un troisième sa capacité à choisir le bon titre pour une fête. Chaque ressource a de la valeur devant certains publics. Déprécier les goûts jugés commerciaux permet parfois de tracer une frontière au sein même du groupe des amateurs.
+
+**Le partage d’un répertoire déplace donc l’enquête vers les critères du bon goût, les scènes où ils valent et les ressources nécessaires pour les maîtriser.**
+
+### Q34
+
+**Dossier 13 — Parler anglais**
+
+#### Solution
+
+Une langue commune peut faciliter des échanges et servir de critère de sélection. Comment la capacité de parler anglais se transforme-t-elle en avantage social ?
+
+Le texte de Martine Court annoncé dans le dossier porte sur les enfances cosmopolites des classes supérieures. Voyages, jeux, fréquentation de proches anglophones ou choix d’un mode de garde peuvent rendre une langue familière avant son enseignement formel. Ces expériences supposent du temps, de l’argent et des relations. Elles apprennent aussi à prendre la parole sans craindre chaque faute.
+
+Avec Anne-Catherine Wagner, le regard passe aux écoles de commerce françaises. Enseigner en anglais peut attirer des étudiants étrangers et rendre visibles des ambitions internationales. Lorsque l’admission ou la réussite exige déjà beaucoup d’aisance, l’établissement valorise une ressource acquise de manière très inégale avant l’entrée. Il peut ensuite présenter la compétence de ses diplômés comme un effet de la formation.
+
+**Parler anglais constitue un capital lorsque des institutions convertissent une familiarité linguistique en titre, en réseau ou en possibilité de carrière. Elles peuvent aussi en élargir l’accès en organisant l’apprentissage.**
+
+### Q35
+
+**Dossier 14 — Les pratiques vestimentaires**
+
+#### Solution
+
+Comment une tenue choisie pour exprimer sa personnalité rend-elle lisible une appartenance collective ? S’habiller exige d’anticiper le jugement d’autrui autant que de disposer d’un vêtement.
+
+L’étude d’Aurélia Mardon sur les styles au collège place les pairs au cœur de l’analyse. À la puberté, l’élève doit négocier avec les parents, le règlement et les attentes des camarades. Une même tenue peut être appréciée comme signe de maturité ou sanctionnée comme excessive. Les frontières du féminin et du masculin s’apprennent par ces réactions, avec des sanctions inégalement distribuées.
+
+L’ethnographie de la culture bourgeoise de Béatrix Le Wita déplace la question vers la famille. Choisir une matière, entretenir une pièce et savoir quelle tenue convient à une circonstance sont des apprentissages discrets. Un style apparemment simple peut signaler une maîtrise coûteuse des codes à ceux qui savent le reconnaître.
+
+**Le vêtement est à la fois un moyen de se rendre semblable, de se distinguer et de négocier des attentes de classe, d’âge et de genre parfois discordantes.**
+
+### Q36
+
+**Dossier 15 — Consommation et écologie**
+
+#### Solution
+
+Une pratique sobre signale-t-elle une conviction écologique ? Pour le savoir, il faut séparer ce que les individus disent faire, les contraintes qui les orientent et les ressources effectivement consommées.
+
+Les discussions en ligne étudiées par Jean-Samuel Beuscart, Anne-Sylvie Pharabod et Valérie Peugeot permettent de comprendre comment on apprend à changer. Raconter une difficulté, recevoir un conseil puis rendre compte d’un essai peut stabiliser une habitude. Cette transformation de soi s’appuie sur des collectifs où l’on acquiert aussi le vocabulaire pour la présenter comme écologique.
+
+Rémy Caveng et Sylvain Thine invitent à étudier la maîtrise de l’énergie selon la classe sociale. Une restriction dictée par la facture peut être peu valorisée, alors qu’un investissement visible dans un équipement performant procure une reconnaissance. Un locataire a rarement la même prise sur l’isolation qu’un propriétaire. Un vaste logement performant peut encore consommer davantage qu’un petit appartement.
+
+**La conversion écologique revendiquée et la sobriété mesurée se recouvrent imparfaitement. Les possibilités matérielles et les formes de reconnaissance sociale expliquent une partie de cet écart.**
+
+### Q37
+
+**Dossier 16 — Refuser les vaccins**
+
+#### Solution
+
+Une personne qui diffère une décision, une autre qui conteste une obligation et une troisième qui refuse tout vaccin occupent-elles la même position sociale et politique ?
+
+Jeremy K. Ward étudie les rapports ordinaires aux vaccins et leur politisation pendant l’épidémie de Covid-19. Une décision jusque-là traitée dans la relation avec un professionnel peut devenir un signe d’appartenance quand les autorités fixent des règles d’accès à certaines activités. Il devient alors possible de contester l’institution qui décide tout en portant un jugement différent sur chaque intervention.
+
+La pluralité des réticences étudiée par Raphaël Challier incite à reconstituer les expériences de l’administration, les échanges dans l’entourage et les sources auxquelles les personnes accordent crédit. Une difficulté à obtenir un rendez-vous peut aussi se traduire dans les données par une absence de vaccination sans qu’un refus ait été formulé.
+
+**Expliquer le refus suppose de distinguer un acte, les justifications qui lui sont données et la manière dont il acquiert éventuellement une portée politique. Cette portée varie avec le contexte et les trajectoires.**
+
+### Q38
+
+**Dossier 17 — La grève aujourd’hui**
+
+#### Solution
+
+L’étude de Maxime Lescurieux pour la Dares souligne l’amplification des revendications salariales en 2022. Comment passe-t-on d’une perte de pouvoir d’achat ressentie individuellement à la cessation collective du travail ?
+
+L’augmentation des prix fournit un point de comparaison commun pour juger une hausse salariale insuffisante. Pourtant, la grève impose une perte de revenu immédiate et le résultat d’une négociation peut bénéficier aussi à ceux qui continuent à travailler. Les motifs du conflit ne suffisent donc pas à expliquer le passage à l’acte.
+
+Avec *Réapprendre à faire grève*, de Baptiste Giraud, l’analyse se porte sur les compétences collectives. Prendre contact avec les collègues, formuler une revendication crédible et juger de la solidarité du groupe s’apprennent. Des horaires disjoints ou la présence de plusieurs employeurs sur le même site rendent ce travail plus difficile. L’expérience d’un conflit antérieur peut fournir des relations et une mémoire communes.
+
+**La grève reste un moyen d’agir sur le partage des revenus lorsque des collectifs sont en mesure de transformer un grief en rapport de force. Sa fréquence, son ampleur et sa durée peuvent évoluer différemment.**
+
+### Q39
+
+**Dossier 18 — Les ressorts de l’engagement**
+
+#### Solution
+
+Qu’est-ce qui fait tenir un engagement coûteux quand ses effets paraissent lointains ? Deux dimensions doivent être expliquées, l’entrée dans une mobilisation et l’entretien quotidien de la participation.
+
+Le travail de Colin Robineau sur le militantisme autonome conduit à interroger les socialisations secondaires. Une rencontre ou une expérience d’injustice peut rendre la participation envisageable. Au contact d’un groupe, on apprend ensuite des gestes, des manières de parler et des critères du dévouement. Les amitiés nouées augmentent à la fois les satisfactions de l’activité et le coût d’une sortie.
+
+Giuseppe Cugnata, Maxime Gaborit et Yann Le Lann étudient les pratiques écologiques quotidiennes des manifestants pour le climat. Douter de la portée d’un geste isolé reste compatible avec le désir de se montrer cohérent, de soutenir les autres ou de rendre une alternative visible. La pratique peut même précéder la conviction qu’elle contribue à former.
+
+**Les dispositions initiales, les relations et les pratiques se renforcent au fil de la participation. L’engagement transforme ainsi une partie des motivations qui permettent de le poursuivre.**
+
+### Q40
+
+**Dossier 19 — Consulter un médecin**
+
+#### Solution
+
+Le nombre de consultations mesure-t-il le besoin de soins ou la capacité à le faire reconnaître ? Une même gêne doit être identifiée, formulée et portée devant un professionnel disponible.
+
+Luc Boltanski, dans « Les usages sociaux du corps » en 1971, invite à étudier l’attention portée aux sensations et le langage utilisé pour les décrire. Le rapport au travail physique et l’aisance dans l’échange avec le médecin peuvent faire varier le moment où une gêne devient un motif légitime de consultation. La possibilité de s’absenter du travail compte également.
+
+Le titre de Thomas Deroyon donne, à 65 ans en 2022, une espérance de vie sans incapacité de 11,8 ans pour les femmes et de 10,2 ans pour les hommes. L’écart de 1,6 an décrit une dimension de l’état de santé. Il ne mesure ni la fréquence des consultations ni leur effet.
+
+La question des déserts médicaux posée par Alice Clair, Julien Guillot et Savinien de Rivet introduit la distance, les délais et la disponibilité des praticiens. **Le recours observé est le résultat d’une rencontre entre besoins, dispositions à consulter et offre accessible. Un recours faible peut masquer une demande insatisfaite.**
+
+### Q41
+
+**Dossier 20 — Les sondages d’opinion**
+
+#### Solution
+
+Un sondage donne une réponse chiffrée à une question imposée. À quelles conditions cette réponse renseigne-t-elle sur une opinion collective ?
+
+Le travail d’Hugo Touzet place en amont de l’enquête les relations entre commanditaire et professionnels. Le client choisit un thème et une échéance. Le choix des mots, des modalités proposées et de l’ordre des questions oriente ensuite le travail de réponse. Approuver une mesure en général et accepter de la financer sur ses revenus peuvent conduire à des distributions distinctes.
+
+La sélection des personnes joignables et leur propension à répondre interviennent encore. Une pondération peut rétablir une structure d’âge connue sans corriger toutes les différences d’intérêt politique. En publiant la seule majorité, on perd l’intensité des convictions et l’importance que les enquêtés accordent spontanément au sujet.
+
+La discussion épistémologique de Cyril Jayet conduit à demander ce qui reste connaissable. Des questions stables, des essais de formulations et la publication des non-réponses permettent des comparaisons circonscrites. **Le sondage construit une situation de mesure. Sa valeur dépend de la précision avec laquelle on relie les réponses recueillies à la proposition que l’on prétend établir.**
+
+### Q42
+
+**Dossier 21 — S’en sortir dans les milieux populaires**
+
+#### Solution
+
+Dans la France désindustrialisée, gagner sa vie, être reconnu localement et s’affranchir d’une position sociale dominée ne coïncident pas nécessairement. Qui peut dire qu’un jeune « s’en sort » ?
+
+Le chapitre de Benoît Coquard invite à lier le stigmate scolaire, l’accès à l’emploi et l’entrée en couple de jeunes hommes de milieu populaire. Lorsque les emplois industriels accessibles sans longue formation se raréfient, ne pas avoir de travail peut aussi empêcher de quitter le foyer familial. La réputation et les relations locales peuvent aider à obtenir une embauche, tout en accroissant l’importance accordée au jugement des proches.
+
+Ugo Palheta interroge le décalage entre espoirs scolaires et débouchés des filles de milieu populaire. Prolonger les études ouvre une perspective d’autonomie. La spécialité préparée et la concentration des débouchés dans des emplois peu rémunérés peuvent cependant réduire le rendement d’un diplôme.
+
+**Le genre organise des voies différentes d’accès à l’indépendance et à la reconnaissance. Pour comprendre une trajectoire, il faut rapporter les ressources scolaires et relationnelles à ce qu’un marché du travail local permet d’en faire.**
+
+### Q43
+
+**Dossier 22 — Avoir des enfants**
+
+#### Solution
+
+À quel moment devient-on parent ? La naissance transforme les places familiales, mais elle est précédée de démarches et suivie d’un travail de reconnaissance qui engagent d’autres personnes.
+
+Nathalie Oria et Jérôme Camus proposent d’analyser le premier enfant comme un rite d’institution. Une annonce, les visites de proches et les formalités d’enregistrement peuvent donner publiquement un nouveau statut. Les enfants deviennent parents, leurs parents deviennent grands-parents. Les attentes relatives à la disponibilité et au partage du travail domestique s’en trouvent redéfinies.
+
+L’étude de Mérylis Darius et Jean-Hughes Déchaux de 2017 sur les familles homoparentales féminines éclaire les médiations de la conception. Accès à des services reproductifs, moyens économiques, déplacements et reconnaissance de la mère qui ne porte pas l’enfant sont des dimensions distinctes. Les conditions françaises de l’enquête précèdent l’ouverture de l’assistance médicale à la procréation aux couples de femmes en 2021.
+
+**Avoir un enfant engage donc la parenté entière et des institutions qui répartissent inégalement les possibilités de concevoir, de faire reconnaître et d’exercer un rôle parental.**
+
+### Q44
+
+**Dossier 23 — Réseaux et sociabilités à l’ère numérique**
+
+#### Solution
+
+Un compte suivi par plusieurs centaines de personnes témoigne-t-il d’une sociabilité plus riche ? Une plateforme enregistre des traces de connexion, tandis qu’un réseau personnel inclut des relations de nature et d’intensité variées.
+
+La perspective relationnelle de Jérôme Pacouret, Gilles Bastin et Emmanuel Marty conduit à situer les usages des plateformes en France les uns par rapport aux autres. Les générations, les milieux professionnels et les pratiques culturelles contribuent à orienter les choix. Rejoindre un service où ses proches sont déjà présents peut reproduire une proximité sociale sous une apparence d’ouverture.
+
+Claire Bidart et Cathel Kornig placent au premier plan les relations des quadragénaires sur Facebook. Un ancien collègue peut rester visible grâce à des publications espacées et redevenir une ressource à l’occasion d’une recherche d’emploi. Une personne très proche peut au contraire échanger surtout en face à face ou au téléphone et laisser peu de traces publiques.
+
+**Le numérique modifie le coût d’entretien, la visibilité et la réactivation des liens. Pour apprécier sa portée, il faut suivre les mêmes relations entre espaces en ligne et hors ligne.**
+
+### Q45
+
+**Dossier 24 — Repenser le charisme**
+
+#### Solution
+
+Pourquoi attribuer à une personne un pouvoir extraordinaire si cette qualité cesse de produire des effets dès que ses fidèles se retirent ? Chez Max Weber, le charisme repose sur la reconnaissance de qualités jugées exceptionnelles et fonde une prétention à l’obéissance.
+
+Dans *Le Prophète rouge*, Julie Pagis associe révolution, charisme et domination. L’échelle du groupe permet d’interroger la manière dont des membres relaient une parole, donnent sens aux épreuves et rendent coûteuse la contestation de celui qu’ils reconnaissent. La croyance est soutenue par les relations entre fidèles aussi bien que par la relation au dirigeant.
+
+Baptiste Coulmont propose une analyse structurale des prétentions au charisme. Sur une affiche, la taille des noms et les associations répétées entre intervenants donnent à voir des hiérarchies de présentation. Une place centrale peut procurer une visibilité qui appelle de nouvelles invitations. Elle ne prouve cependant pas à elle seule que le public obéit.
+
+**Repenser le charisme consiste à expliquer la production collective d’une singularité et à distinguer l’affichage d’une prétention, sa reconnaissance et ses effets de domination.**
+
+## Allemand
+
+Die sechs Beiträge werden durch ihre Überschriften vorgestellt. Die folgenden Kommentare untersuchen deren Wortwahl und den jeweiligen Streitpunkt.
+
+### Q46
+
+**„Chemnitz strebt Imagewechsel an.“**
+
+*Deutschlandfunk Kultur* · Michael Köhler · 19/01/2025
+
+#### Solution
+
+Wer soll Chemnitz mit anderen Augen sehen? Das Verb „anstreben“ lässt offen, ob der gewünschte Wandel gelingt. Als Europäische Kulturhauptstadt 2025 kann die sächsische Stadt ihre Industriegeschichte, ihre Kunst und ihre Nachbarschaften einem neuen Publikum zeigen.
+
+Der Ruf einer Stadt entsteht jedoch auch durch politische Konflikte. Die rechtsextremen Ausschreitungen von 2018 prägen die öffentliche Erinnerung. Wer nur für ein Wochenende kommt, nimmt vielleicht eine Ausstellung wahr. Wer dort lebt, beurteilt die Stadt auch danach, wer sich im öffentlichen Raum willkommen fühlt.
+
+**Ein dauerhafter Imagewechsel wird glaubwürdig, wenn die Einwohner selbst über das Kulturjahr hinaus neue Räume nutzen und mitgestalten können.** Die Zahl der Gäste allein würde darüber wenig aussagen.
+
+### Q47
+
+**„Schuldenbremse und Sondervermögeninvestitionen für die langfristige Verteidigung“**
+
+*Die Tageszeitung* · Sebastian Dullien · 16/03/2025
+
+#### Solution
+
+Wie lässt sich eine langfristige Aufgabe finanzieren, wenn der Haushalt jährlich beschlossen wird? Die Schuldenbremse begrenzt die strukturelle Neuverschuldung. Ein Sondervermögen bündelt Mittel für einen bestimmten Zweck. Ob dafür zusätzliche Kredite möglich sind, hängt von den jeweiligen Regeln ab.
+
+Für Investitionen mit langer Nutzungsdauer spricht, dass auch spätere Generationen von ihnen profitieren können. Zugleich binden Zinszahlungen und laufende Ausgaben künftige Haushalte. Ein zeitlich begrenzter Fonds löst dieses Problem nur für einen Teil der Ausgaben.
+
+**Die entscheidende Frage lautet deshalb, welche Verpflichtungen nach Ablauf des Fonds bleiben und wie das Parlament sie kontrolliert.** Das Wort „langfristig“ verlangt eine Rechnung, die über das erste Haushaltsjahr hinausgeht.
+
+### Q48
+
+**„Merz und sein gefährlicher Irrweg in der Migrationspolitik“**
+
+*Die Zeit* · Marcel Fratzscher · 06/06/2025
+
+#### Solution
+
+Mit dem Wort „Irrweg“ legt die Überschrift bereits ein Urteil über Friedrich Merz nahe. Aber welches Ziel soll die Migrationspolitik erreichen? Wer allein die Zahl der Ankünfte betrachtet, bewertet eine Maßnahme anders als eine Gemeinde, die Wohnungen, Schulplätze und Arbeitskräfte braucht.
+
+Ein Betrieb kann offene Stellen haben, während Zugewanderte lange auf die Anerkennung ihrer Abschlüsse warten. Schnellere Verfahren könnten beiden Seiten helfen. Der Zugang zum Arbeitsmarkt und der Anspruch auf Schutz folgen dabei unterschiedlichen Kriterien. Auch eine wirtschaftlich wenig gefragte Person kann Schutz benötigen.
+
+**Eine überzeugende Kritik müsste zeigen, an welchem Ziel eine konkrete Entscheidung scheitert und welche Folgen sie für Betroffene und Gemeinden hat.** Das Adjektiv „gefährlich“ macht diese Begründung besonders wichtig.
+
+### Q49
+
+**„F.A.Z.-Konferenz: Söder: ‚Wir nehmen jeden aus Harvard – und legen noch was drauf‘“**
+
+*Frankfurter Allgemeine Zeitung* · Nicolas Kurzawa, Johannes Pennekamp · 04/06/2025
+
+#### Solution
+
+Kann ein Bundesland mit einer einzigen Einladung im internationalen Wettbewerb um Forschende gewinnen? „Wir nehmen jeden aus Harvard“ klingt zugleich großzügig und ehrgeizig. Markus Söder spricht als bayerischer Politiker. Die Formulierung lässt den Unterschied zwischen einem politischen Versprechen und der Entscheidung einer Hochschule verschwinden.
+
+Ein Wechsel nach Bayern setzt passende Stellen, verlässliche Finanzierung und die Möglichkeit voraus, eine Forschungsgruppe weiterzuführen. Auch Angehörige müssen einen Umzug organisieren können. Der Name Harvard verleiht dem Angebot Aufmerksamkeit. Er wirft zugleich die Frage auf, welche Chancen Forschende ohne berühmte Herkunftsuniversität erhalten.
+
+**Wie attraktiv ein Wissenschaftsstandort ist, zeigt sich an der Freiheit und Verlässlichkeit der Arbeit, die er vielen Forschenden bietet.** Die zugespitzte Einladung allein schafft diese Bedingungen noch nicht.
+
+### Q50
+
+**„Neues Verfassungsschutz-Gutachten. Warum die gesamte AfD als ‚gesichert rechtsextremistisch‘ gilt“**
+
+*Süddeutsche Zeitung* · Markus Balser, Roland Preuß · 02/02/2025
+
+#### Solution
+
+Warum betont die Überschrift „die gesamte AfD“? Die Beurteilung einer Partei als Organisation erfordert einen anderen Nachweis als die Beurteilung einer einzelnen Äußerung. Entscheidend wäre, wie repräsentativ bestimmte Positionen für das Handeln und die Ziele der Partei sind.
+
+Der Ausdruck „gesichert rechtsextremistisch“ verweist auf eine behördliche Bewertung. Ihre Begründung muss öffentlich diskutiert und rechtlich überprüft werden können. Ein Parteiverbot wäre eine eigene Entscheidung des Bundesverfassungsgerichts. Auch über die persönlichen Motive sämtlicher Wähler sagt die Einstufung wenig aus.
+
+**Die demokratische Streitfrage betrifft damit die Belege für ein Urteil über die Organisation und die Grenzen der Schlussfolgerungen, die man daraus ziehen darf.** Der Titel allein liefert diese Belege nicht.
+
+### Q51
+
+**„Debatte um Verteidigungsbudget. Hurra, wir rüsten wieder!“**
+
+*Taz.de* · Ilija Trojanow · 12/03/2025
+
+#### Solution
+
+Ist „Hurra“ hier ein Ausdruck der Freude? Der Ausruf neben dem nüchternen Wort „Verteidigungsbudget“ macht eine ironische Lesart plausibel. „Wieder“ ruft die Geschichte der deutschen Wiederbewaffnung auf. Das „wir“ stellt eine Einigkeit her, über die gerade gestritten wird.
+
+Seit dem russischen Angriff auf die Ukraine 2022 hat die Frage nach staatlichen Prioritäten in Deutschland an Dringlichkeit gewonnen. Wer höhere Ausgaben befürwortet, kann auf gemeinsame europäische Verpflichtungen verweisen. Wer sie kritisiert, kann nach den Folgen für andere öffentliche Aufgaben fragen.
+
+**Die Pointe der Überschrift liegt darin, den Ton der Zustimmung selbst zum Gegenstand der Debatte zu machen.** Wie weit die Kritik reicht, wäre am Wortlaut des Beitrags zu prüfen.
+
+## Anglais
+
+The 46 headlines range from polling and working lives to the politics of memory. Each comment explores what the wording invites the reader to believe and what evidence would test that reading.
+
+### Q52
+
+**“Did the US election polls fail?”**
+
+*BBC News* · Natalie Sherman · 07/11/2024
+
+#### Solution
+
+What would count as failure? A poll estimates support among a particular group at a particular time. Calling an election also requires a model of turnout and, in the United States, an assessment of individual states.
+
+A survey might give a candidate a one-point lead in a closely divided state. A narrow victory for the other candidate would produce a dramatic change on an electoral map even if the estimate was fairly close. A more troubling pattern would be repeated errors in the same direction across states, perhaps because some voters were harder to reach.
+
+**I would judge the polls by the size and direction of their errors, and judge the coverage by how honestly it conveyed uncertainty.**
+
+### Q53
+
+**“Numbers are down – but Starmer will still struggle to win on immigration”**
+
+*BBC News* · Alan Little · 22/05/2025
+
+#### Solution
+
+Why might lower figures bring Keir Starmer little political credit? The headline leaves the precise measure open. Net migration subtracts departures from arrivals. It can fall because more people leave, even as a highly visible type of arrival increases.
+
+People may judge policy through their experience of finding housing or getting a school place. Those pressures also depend on decisions made years earlier. New national figures may take a long time to change local conditions. And voters may credit a previous government for measures whose effects were delayed.
+
+**Winning trust requires explaining which flows changed, why they changed and what residents can reasonably expect to notice.** A falling total answers only the first part of that question.
+
+### Q54
+
+**“Dry January is the least of big booze’s problems”**
+
+*Bloomberg Opinion* · Andrea Felsted · 20/02/2025
+
+#### Solution
+
+Why open a discussion of an industry with a single month of abstinence? Dry January offers a familiar story about personal resolutions. The informal expression “big booze” shifts attention to the power of large companies and the way they are portrayed.
+
+A recurring dip in January would be a seasonal pattern. A lasting change in the social meaning of drinking would be different. For instance, people may feel less obliged to explain why they decline a drink. To distinguish the two stories, we would need evidence across several years and age groups, beyond campaign publicity.
+
+**The headline raises a broader question about how a private choice becomes a publicly accepted social norm.**
+
+### Q55
+
+**“After ‘Severance,’ will we ever see work-life balance the same way?”**
+
+*Christian Science Monitor* · Stephen Humphries · 20/02/2025
+
+#### Solution
+
+If the person who goes home remembers nothing about work, has that person achieved work-life balance? The fictional separation of memories in *Severance* makes a familiar ideal strangely unsettling.
+
+The employee outside the office appears free of work worries. Yet the self who experiences each shift has no memory of leisure and little opportunity to question the arrangement. This matters outside fiction too. A worker can silence a phone in the evening and still have no say over tomorrow’s schedule.
+
+**The series invites us to measure balance by the control people have over their time and by their power to question working conditions.** Simply drawing a sharper boundary leaves that issue unresolved.
+
+### Q56
+
+**“Here’s how much a ‘Made in the USA’ iPhone would cost”**
+
+*CNBC* · Kif Leswing · 11/04/2025
+
+#### Solution
+
+How American would a “Made in the USA” iPhone be? Assembling imported components in the United States and manufacturing every component there are very different assumptions.
+
+Moving final assembly would change labour and transport costs. Rebuilding an entire supplier network would also require specialised equipment, training and time. The initial cost per phone could be high while factories operated below capacity. Even a reliable production estimate would leave the retail price uncertain, since producers and distributors could absorb part of the change in their margins.
+
+**Any persuasive price tag needs a specified production process, a time horizon and an account of who bears the extra cost.** The headline supplies no amount.
+
+### Q57
+
+**“By selfishly pardoning his son Hunter, Joe Biden flat-out destroyed his legacy”**
+
+*Des Moines Register* · Rex Huppke · 03/12/2024
+
+#### Solution
+
+Can one decision undo a president’s entire record? Joe Biden’s December 2024 pardon of his son Hunter raises a conflict between loyalty to a family member and the expectation that public power be exercised impartially.
+
+“Selfishly” makes a claim about motive. “Flat-out destroyed” makes an even larger claim about historical memory. A parent might believe a relative has been unfairly treated. Citizens can still ask whether a stranger in the same position would have received the same consideration. The pardon may damage trust even if other parts of the presidency retain their significance.
+
+**The strongest criticism concerns the precedent set by the use of public discretion for a close relative. A final verdict on a legacy requires a wider comparison.**
+
+### Q58
+
+**“Cabbies fear ‘hundreds’ of taxis will be ‘forced off’ Manchester’s roads at stroke of New Year’s Eve midnight”**
+
+*Manchester Evening News* · Ethan Davies · 31/03/2025
+
+#### Solution
+
+Why does a local transport story read like a countdown? The reference to midnight turns a possible regulatory change into a sudden break in everyday life. Yet “fear” and the quotation marks around “hundreds” tell us whose expectations are being reported.
+
+A common deadline can have unequal effects. A driver who has just bought a vehicle may face very different choices from a large fleet operator. Night workers could also be affected if fewer taxis were available when buses were scarce. An assessment would need the actual rule, the number of vehicles covered and any transition arrangements.
+
+**The immediate news is the drivers’ concern. The effect on Manchester’s transport system remains a question for evidence.**
+
+### Q59
+
+**“America Gets The President We Deserve”**
+
+*Newsweek* · Ryan Bernsten · 30/12/2024
+
+#### Solution
+
+What does it mean for a country to deserve a president? The headline moves from “America” to “we”, drawing the reader into a moral judgment about the election. The verb can express pride as easily as blame.
+
+Elections do tell us something about what voters reward and what parties make possible. But citizens differ in their choices, some cannot vote, and a presidential election aggregates votes through state contests. People who opposed the winner still live with the outcome. Treating them all as equally responsible would erase those distinctions.
+
+**The collective pronoun works best as an invitation to examine shared institutions and individual responsibilities. It is much less convincing as a judgment on every American.**
+
+### Q60
+
+**“The Secret That Colleges Should Stop Keeping”**
+
+*The Atlantic* · Rose Horowitch · 20/02/2025
+
+#### Solution
+
+Who gets to make an informed decision about college? The headline creates curiosity by withholding the very information it says colleges should disclose. It also presumes that the institutions know something their audience has a right to know.
+
+Consider the difference between an advertised tuition fee and the amount a family pays after aid. Access to that information can determine who even thinks of applying. This is an illustration of the stakes of disclosure. The headline gives no way of identifying the particular secret at issue. And publishing individual records could conflict with legitimate privacy concerns.
+
+**A good test for disclosure is whether comparable information would change an applicant’s choices while protecting individuals.**
+
+### Q61
+
+**“Trump Brings Britain’s ‘Moron premium’ to the U.S. Economy”**
+
+*The Atlantic* · Paul Mason · 12/04/2025
+
+#### Solution
+
+Why borrow a British insult to describe the US economy? In Britain, the September 2022 mini-budget under Liz Truss became associated with a sharp loss of confidence in government policy. A risk premium is the extra return investors demand when they see greater uncertainty.
+
+The analogy suggests that unpredictable decisions can make borrowing more expensive. But higher borrowing costs can also reflect inflation expectations and changes in monetary policy. The international role of the dollar further complicates a direct comparison. One would need to compare movements around specific announcements with changes in other markets.
+
+**The phrase turns a claim about credibility into a judgment about competence. The credibility effect can be investigated even if the insult explains very little.**
+
+### Q62
+
+**“I am a Mexican American who voted for Trump. Here’s why.”**
+
+*The Chicago Tribune* · J. Marcos Peterson · 15/11/2024
+
+#### Solution
+
+Why might this voter feel expected to explain a vote for Donald Trump? The headline draws its force from an assumed conflict between Mexican American identity and a particular political choice.
+
+That expectation treats ancestry as a shortcut to voting behaviour. Two people with similar family histories may assign different weights to wages, religion, immigration or local business conditions. The first person matters because it gives a voter the authority to explain an individual decision. The title stops just before that explanation. We cannot select any one of those possible motives on the writer’s behalf.
+
+**One testimony can challenge a stereotype. Estimating how widespread a motive is would require hearing from a much broader range of voters.**
+
+### Q63
+
+**“Should Trump be giving stock tips to his followers?”**
+
+*The Chicago Tribune* · The Editorial Board · 09/04/2025
+
+#### Solution
+
+Can a president address online followers as an ordinary market commentator? Presidential announcements can change expectations about trade, regulation and corporate earnings. A comment about share prices therefore carries special weight when the speaker also helps shape policy.
+
+Even a public message may reach some audiences earlier than others. Calling recipients “followers” also blurs political trust and financial judgment. A supporter might treat an expression of confidence as a personal assurance. These concerns exist independently of any allegation about a particular transaction, for which the title offers no evidence.
+
+**Public officials should explain policy and its uncertainties in terms available to all. Encouraging followers to trade undermines the distance that public trust requires.**
+
+### Q64
+
+**“‘News influencers’ are racking up billions of views – and not checking their facts”**
+
+*The Conversation* · Kelly Fincham · 10/12/2024
+
+#### Solution
+
+Does a billion views add up to a billion informed people? The wording puts a large audience figure beside a claim about professional practice. Those are two separate measurements.
+
+The same user may account for many views, including brief encounters with a clip. Checking whether a creator consulted original sources would require a second inquiry into how the clip was made. Speed and personal familiarity can help a creator explain complex events to a new audience. They can also reward the first striking account before anyone has time to check it.
+
+**I would assess the reliability of a news account by its evidence, visible corrections and willingness to distinguish reporting from interpretation.** Reach alone settles none of these questions.
+
+### Q65
+
+**“Why a ‘rip-off’ degree might be worth the money after all – research study”**
+
+*The Conversation* · Sean Prophy · 22/05/2025
+
+#### Solution
+
+How can a degree described as a “rip-off” still be worthwhile? The quotation marks question a label, while “might” keeps the answer conditional.
+
+Ranking degrees by average graduate salaries can favour courses that already attract students with strong family connections. A course with modest starting salaries might make a substantial difference to students whose alternatives were poorly paid. A fair comparison would include tuition, earnings forgone during study and the time over which benefits accrue. It should also leave room for the value of work that graduates find meaningful.
+
+**The relevant question is what the degree changes for those who take it.** The title mentions research but supplies neither the sample nor an effect size.
+
+### Q66
+
+**“Reform’s threat to the mainstream parties is unique in UK political history”**
+
+*The Conversation* · Martin Farr · 30/05/2025
+
+#### Solution
+
+What would make Reform UK historically unusual? A challenger can win votes, displace an established party in particular constituencies or force rivals to change their policies. Each is a different kind of threat.
+
+Britain has seen striking challenges before. The SDP–Liberal Alliance attracted substantial support in 1983. UKIP later put pressure on the Conservatives over Europe. Under first past the post, support spread thinly across constituencies may yield few seats while changing who wins many local contests.
+
+**A case for uniqueness would need to show how Reform threatens several established parties at once, where its support is concentrated and whether that pattern endures.** A single national poll could hardly establish such a historical claim.
+
+### Q67
+
+**“Small boat arrivals jump 25 per cent amid drop in EU migration”**
+
+*The Daily Telegraph* · Sophia Yan · 07/03/2025
+
+#### Solution
+
+How can small boat arrivals rise by a quarter while migration from the EU falls? The headline places two trends beside each other, but one category concerns a mode of travel and the other concerns a geographical connection.
+
+A rise from four to five would be 25 per cent. Without a starting figure or a period, the percentage tells us little about the scale of the change. Nor do the two trends tell us what happened to departures or to people entering by other routes. Their juxtaposition may nevertheless direct attention to the most visible crossings.
+
+**Both claims can hold at once. Neither their combined effect on net migration nor a causal link follows from the headline.**
+
+### Q68
+
+**“Nigel’s world”**
+
+*The Economist* · 26/04/2025
+
+#### Solution
+
+Who is expected to recognise “Nigel” immediately? In British politics in spring 2025, Nigel Farage is a plausible reading. The short title relies on that recognition, turning a first name into a political reference.
+
+“World” could mean a circle of supporters or a way of seeing public affairs. These possibilities matter. A politician may have limited formal power and still influence the questions other parties feel compelled to answer. Equally, intense media coverage can make a narrow circle appear representative of the entire country.
+
+**The title captures the personalisation of politics. To measure influence, I would look for changes in rivals’ priorities as well as electoral support.**
+
+### Q69
+
+**“The public realm. Britain’s ‘broken windows’”**
+
+*The Economist* · 03/05/2025
+
+#### Solution
+
+What does a broken window tell us about public life? As an image of neglect, it suggests that small signs of damage can change what residents expect of one another and of local authorities.
+
+Consider a park where broken benches remain unrepaired. People may stop spending time there, reducing informal encounters and weakening the constituency for maintenance. Yet low investment might explain both the visible damage and the declining use of the park. The image cannot by itself prove that minor disorder causes serious crime.
+
+**The metaphor is valuable because it asks who cares for shared places. Its causal implications require a comparison of neighbourhoods over time.**
+
+### Q70
+
+**“Free speech in Britain”**
+
+*The Economist* · 17/05/2025
+
+#### Solution
+
+When people say they cannot speak freely, what consequence do they fear? “Free speech in Britain” covers several disputes that deserve separate treatment.
+
+A public authority imposing a penalty, a university declining to host a speaker and an audience criticising a view all affect speech through different forms of power. An invitation decision can matter greatly if one institution controls most opportunities to reach the public. At the same time, vigorous disagreement gives other speakers a voice. One controversy cannot establish a national trend.
+
+**I would ask who sets the rules, how consistently they are applied and whether those excluded can challenge the decision.** The title leaves the writer’s own position open.
+
+### Q71
+
+**“Bring back Boris”**
+
+*The Economist* · Bagehot · 24/05/2025
+
+#### Solution
+
+Why would a political column invoke a former prime minister by his first name? “Bring back Boris” sounds like a campaign slogan. Its rhythm and familiarity make nostalgia easy to share and potentially easy to parody.
+
+Boris Johnson’s 2019 election victory offers one reason for Conservatives to remember his appeal. His departure from office in 2022 raises a different question about trust and authority within his party. Restoring a familiar figure would hardly recreate the political circumstances of Brexit or guarantee a coalition of voters with the same priorities.
+
+**The slogan invites readers to treat a leadership problem as a matter of personality. Its appeal is itself revealing, whether the column ultimately endorses or mocks it.**
+
+### Q72
+
+**“From envy of the world to national embarrassment, Labour and NHS”**
+
+*The Economist* · 31/05/2025
+
+#### Solution
+
+How can the National Health Service inspire both pride and embarrassment? The journey implied by “from” and “to” turns a dispute over performance into a story about national identity.
+
+The NHS was established in 1948 under a Labour government. That history makes access to care particularly important to Labour’s public credibility. A person can defend the principle of care available according to need and be deeply frustrated by the wait for an appointment. To assess change, we would need comparable measures of waiting times, outcomes, staffing and demand across the relevant services.
+
+**Attachment to the founding promise can make disappointment sharper. The contrast in the headline is a political judgment that service data could help explain.**
+
+### Q73
+
+**“Would immigration curbs hit the UK’s grocers?”**
+
+*The Financial Times* · Bearbull · 16/05/2025
+
+#### Solution
+
+Would tighter migration rules reach the supermarket shelf? Grocers employ people directly, yet they also depend on farms, food processors, warehouses and transport companies.
+
+A seasonal labour shortage during a harvest could reduce the amount of produce available. A supplier might offer higher pay, change what it grows or buy machinery where that is feasible. Retailers could switch suppliers, accept lower margins or pass some of the cost on to customers. Each response takes a different amount of time. The outcome also depends on which workers the proposed rules cover.
+
+**Exposure to a policy travels along the supply chain. A credible answer would compare products, seasons and the scope for substitution before predicting a uniform price rise.**
+
+### Q74
+
+**“This post-election Thanksgiving, we all have the power to soften our hardened hearts”**
+
+*The Fresno Bee* · Andrew Fiala · 23/11/2024
+
+#### Solution
+
+Can a family meal ease the strain of a divisive election? In November 2024 the phrase “hardened hearts” gives political estrangement a moral and emotional meaning. “We all” invites each reader to take a first step.
+
+A shared meal can remind relatives of obligations that predate the campaign. Asking someone how a decision affected their life may reveal a concern hidden behind a party label. Yet the cost of reconciliation is seldom evenly shared. A guest personally targeted by hostile remarks has good reason to set a boundary.
+
+**The appeal is most convincing as a call to listen and take responsibility for one’s own conduct. Agreement or forgiveness cannot be demanded at the dinner table.**
+
+### Q75
+
+**“Anglican group launches £7m project in Barbados to atone for slavery atrocities”**
+
+*The Guardian* · Natricia Duncan · 06/09/2024
+
+#### Solution
+
+What would count as atonement for slavery? The headline names an Anglican group, a project in Barbados and a commitment of seven million pounds. The sum is precise, whereas the moral verb “atone” opens a much harder question.
+
+In a Caribbean society shaped by plantation slavery, a religious institution’s acknowledgement can help bring its own history into public discussion. But the meaning of a project also depends on who sets its priorities, controls resources and judges outcomes. A programme designed by an outside institution could reproduce unequal authority even when it aims to address past wrongs.
+
+**Accountability to communities in Barbados is essential to any claim of repair. Announcing a budget establishes neither its distribution nor its effects.**
+
+### Q76
+
+**“Nine in ten honey samples from UK retailers fail authenticity test”**
+
+*The Guardian* · Jon Ungoed-Thomas · 09/11/2024
+
+#### Solution
+
+Does the headline mean that nine out of ten jars sold in Britain contain fake honey? It says that 90 per cent of the samples examined failed an authenticity test. The size and selection of the sample are crucial.
+
+If investigators deliberately chose unusually cheap products, they might uncover a serious problem while overestimating its frequency across shops. Test accuracy matters too. A disputed result might call for confirmation by another method. Even a confirmed irregularity would leave open where in the supply chain it arose and whether anyone acted deliberately.
+
+**The reported failure rate warrants scrutiny of the products tested. Its relevance to the entire market depends on sampling and independent verification.**
+
+### Q77
+
+**“Is Keir Starmer’s plan to help workers the start of a new era – or no big deal?”**
+
+*The Guardian* · Andy Beckett · 13/09/2024
+
+#### Solution
+
+How would a worker recognise the beginning of a new era? In September 2024, a few months after Labour came to power, the choice between historic change and “no big deal” invited a verdict on a plan still to be tested.
+
+Take a worker who receives shifts at very short notice. Greater predictability could make childcare and study possible. Its practical value would depend on coverage, the cost of raising a complaint and the worker’s bargaining position. A reform might transform life in one sector while having little effect on employees with established protections.
+
+**The strongest test is whether people with the least control over their working lives can actually exercise new rights.** The headline offers no final balance sheet.
+
+### Q78
+
+**“Anti-racism campaigner’s London book events cancelled amid threat of far-right violence”**
+
+*The Guardian* · Ben Quinn · 23/11/2024
+
+#### Solution
+
+Who can silence a speaker without issuing a formal ban? The cancellation of an anti-racism campaigner’s London book events shows why freedom of expression also has a practical dimension. The passive headline leaves the actual decision-makers unnamed.
+
+Organisers owe consideration to staff, readers and speakers. Cancelling a particular event can be understandable in the face of a threat. Yet repeated cancellations may give those making threats influence over whose ideas circulate. Smaller organisations may have fewer resources to reschedule or sustain public discussion.
+
+**The central issue is how to protect people while preserving their opportunity to speak and be heard.** The title records cancellations amid a threat, without establishing every step in that decision.
+
+### Q79
+
+**“Trump in the Circle: Wrestling and the battle for American masculinity”**
+
+*The Guardian* · Daniel Kennedy · 16/04/2025
+
+#### Solution
+
+What can professional wrestling tell us about a presidential image? A wrestling audience recognises entrances, rivalries and extravagant claims. Participants can understand that a performance is staged and still invest strong emotions in its outcome.
+
+Seen in that light, Donald Trump’s public persona raises questions about what counts as authority. A display of defiance can be read as strength by some viewers and as a failure of self-control by others. Each response draws on an idea of how a man in public life ought to behave. Neither response belongs to all men.
+
+**The “battle” concerns competing definitions of masculinity. The analogy helps explain a political performance, but audience research would be needed to establish its electoral effect.**
+
+### Q80
+
+**“Kamala, but not Harris: Why people use female politicians’ first names”**
+
+*The Hill* · Addy Bink · 21/09/2024
+
+#### Solution
+
+When does calling a politician by her first name signal affection, and when does it cost her authority? “Kamala” can express familiarity, make a candidate distinctive or echo a campaign’s own branding.
+
+The same choice may sound patronising if a journalist routinely grants men surnames and titles while presenting women as personal acquaintances. Context matters. Supporters at a rally, opponents in a debate and broadcasters introducing candidates have different reasons for choosing a name. In the 2024 campaign, the contrast between “Kamala” and “Trump” provides a question to investigate.
+
+**Gender bias becomes a persuasive explanation when the asymmetry persists across comparable situations after accounting for candidates’ own choices.**
+
+### Q81
+
+**“From the GI Bill to reparations: The next Congress must right a history of injustice”**
+
+*The Hill* · Brian Williams · 11/11/2024
+
+#### Solution
+
+How can benefits offered to veterans leave a lasting racial divide? The GI Bill of 1944 widened access to education and housing finance in the United States. Segregated institutions and discrimination in lending restricted the opportunities available to many Black veterans.
+
+The effects could extend beyond one lifetime. A degree might raise earnings, while homeownership could build wealth passed on to children. A missed opportunity could therefore matter to a generation that never applied for the original benefit. Any proposal for redress would need to specify which loss it addresses and whose claims it recognises.
+
+**The headline turns unequal access in the past into a present responsibility for Congress. That argument rests on the persistence of consequences as well as the original injustice.**
+
+### Q82
+
+**“Sorry, but manufacturing isn’t what it used to be. Bringing it back will never be enough.”**
+
+*The Hill* · Matt Stewart · 14/04/2025
+
+#### Solution
+
+What exactly would a manufacturing comeback restore? Political promises often combine national production, secure jobs and the fortunes of particular towns. These goals can move in different directions.
+
+An automated factory can produce more goods with fewer workers. Even when it hires, the skills required may differ from those of former employees. The local impact also depends on whether the plant buys from neighbouring firms and whether its wages sustain nearby shops and services. A productive industry can therefore coexist with insecurity in the communities expected to benefit.
+
+**Industrial recovery can contribute to regional prosperity, but job quality, training and connections with the local economy determine how widely the gains are shared.**
+
+### Q83
+
+**“UK is not ready for coming climate ‘disaster,’ government advisers warn”**
+
+*The Independent* · Emily Beament · 30/04/2025
+
+#### Solution
+
+What does it mean to be ready for a climate hazard? “Disaster” conveys urgency, while the closing words attribute the warning to government advisers. Neither a date nor a probability appears in the title.
+
+Consider two places exposed to similarly heavy rain. The amount of housing on flood-prone land, the state of drainage and the resources available to residents can lead to very different losses. Counting published plans tells us little about whether improvements actually reached the most exposed areas. Cutting future emissions and adapting to risks already present also involve different measures of success.
+
+**Preparedness should be judged by changes in exposure and vulnerability, with particular attention to people who have the fewest resources to recover.**
+
+### Q84
+
+**“The American dream of bringing the mall home”**
+
+*The Los Angeles Times* · Emily Mester · 23/11/2024
+
+#### Solution
+
+Can the pleasure of a shopping mall be brought home? The headline attaches the American dream, often associated with owning a house, to another staple of suburban life.
+
+A mall promises choice under one roof. A household might try to recreate that abundance through possessions, décor or the ability to shop from a screen. Yet part of the mall’s appeal has always been the chance to meet friends or spend time among strangers. Buying the same goods at home changes the experience. It also makes storage space and the work of maintaining possessions more important.
+
+**The phrase captures a tension between private abundance and the shared experience that gives a place much of its attraction.** Its precise literal meaning would depend on the article.
+
+### Q85
+
+**“California’s cycle of fiery destruction and reconstruction is older than you might think”**
+
+*The Los Angeles Times* · Robin Abcarian · 15/01/2025
+
+#### Solution
+
+If destructive fires have a long history in California, what has changed? The word “cycle” asks us to look beyond the moment of destruction and examine what happens when people rebuild.
+
+A family may have powerful reasons to return, including work, neighbours and attachment to a place. Across a whole region, repeated reconstruction in exposed areas can reproduce vulnerability. Housing scarcity elsewhere may also narrow what seems like a free choice. A historical comparison would need to track where homes were built, how many people were exposed and how weather conditions changed.
+
+**A long history of fires can coexist with changing hazards and growing losses. Reconstruction decisions are part of that history.**
+
+### Q86
+
+**“Why Hollywood is not alarmed enough about Gen Z”**
+
+*The Los Angeles Times* · Ryan Faughnder · 08/04/2025
+
+#### Solution
+
+What would justify alarm about Generation Z? The word “enough” assumes that the film industry underestimates a threat. But younger viewers may be changing where they watch stories, how they discover them or how much they are willing to pay.
+
+Fewer cinema visits could reflect ticket prices and limited student budgets. A lasting preference for short online videos would have different implications. Comparing today’s teenagers with older adults cannot separate those possibilities. We would need to follow the same viewers as they grow older and compare them with earlier generations at similar ages.
+
+**The question is whether Hollywood is losing a temporary audience, a distribution channel or a durable place in cultural life.**
+
+### Q87
+
+**“Big tech CEOs are too busy protecting their interests to protect their users”**
+
+*The Michigan Daily* · Tom Muha · 10/02/2025
+
+#### Solution
+
+When do a technology company’s interests diverge from those of its users? The repeated verb “protect” suggests that executives devote to themselves the care that users should receive.
+
+Take a platform that earns advertising revenue when people spend longer online. A feature that prolongs attention may look successful to the business even if users say they find it hard to disengage. Yet a serious loss of trust can also cost a firm its audience. The tension depends on which outcomes management rewards and how far ahead it looks.
+
+**The strongest way to examine the accusation is to compare decisions made when short-term revenue and users’ expressed preferences clearly diverge.**
+
+### Q88
+
+**“How to Turn Trump’s Economic Chaos Against Him”**
+
+*The New York Times* · James Carville · 14/04/2025
+
+#### Solution
+
+Who gets blamed when economic expectations change suddenly? The headline has already chosen a description, “chaos”, and assigned ownership to Donald Trump. Its practical wording places the piece in the world of partisan commentary.
+
+A family facing higher bills may blame a president, businesses or events abroad. A policy announcement can affect expectations before it has much impact on prices. In the US tariff debate of spring 2025, those different time horizons made attribution particularly contentious. To assess responsibility, one would have to trace a particular measure through business decisions to household costs.
+
+**The headline compresses economic causation and political blame into one phrase. Those are separate claims, each requiring evidence.**
+
+### Q89
+
+**“How your pint of milk found itself at the centre of a new conspiracy war”**
+
+*The Telegraph* · Boudicca Fox-Leonard · 08/12/2024
+
+#### Solution
+
+How does an everyday purchase become a test of political trust? “Your pint of milk” brings the dispute into a British kitchen. The product appears to have stumbled into a “war”, a metaphor that makes disagreement sound like a struggle between camps.
+
+Consumers depend on long chains of expertise and have little direct knowledge of production. A gap in public explanation can leave room for suspicion. Yet describing every request for information as conspiratorial risks deepening distrust. A reasonable demand for evidence differs from a claim that treats every possible response as proof of concealment.
+
+**The wording reveals a dispute over whose account deserves trust. It gives no basis for identifying or validating a particular rumour.**
+
+### Q90
+
+**“Pupils should not be taught ‘greatness’ of British Empire, Bridget Phillipson told”**
+
+*The Telegraph* · Poppy Wood, Rian Kennedy · 08/02/2025
+
+#### Solution
+
+Should a history class teach pupils to admire an empire? The compressed wording indicates that Bridget Phillipson was addressed by someone. It leaves the speaker unnamed and places “greatness” under scrutiny.
+
+Greatness may refer to geographical reach or express moral admiration. Pupils could study the scale of imperial trade through British ports while asking whose labour and resources sustained it. Accounts of the Indian rebellion of 1857 would also allow comparison between imperial officials and people resisting British rule. Judgments would then have to confront conflicting evidence and experiences.
+
+**Teaching the history of empire requires explaining power and its consequences. Prescribing admiration in advance would close a question that historical inquiry should keep open.**
+
+### Q91
+
+**“Tories sink to lowest ever poll rating”**
+
+*The Telegraph* · Dominic Penna · 20/05/2025
+
+#### Solution
+
+How long is “ever” in an opinion poll? The dramatic verb “sink” gives the Conservatives’ rating the force of a historical verdict. Its meaning depends on what was measured and for how long.
+
+Voting intention, approval of a leader and confidence in a party’s competence can move independently. A change in sampling or in the treatment of undecided respondents can also create a break in a series. Even a genuine low in national support would give limited information about seats under Britain’s constituency system.
+
+**A record deserves a named series, comparable methods and a view of neighbouring polls. The headline alone cannot tell us the size or durability of the decline.**
+
+### Q92
+
+**“Children to be taught value of military at school”**
+
+*The Telegraph* · Danielle Sheridan · 29/05/2025
+
+#### Solution
+
+What is the difference between explaining a public institution and teaching children to value it? The headline announces an educational intention. Its passive structure leaves open who designed the lessons and what material pupils would encounter.
+
+A civic education class might examine the place of the armed forces in democratic government, the role of Parliament and the experiences of service families. Pupils could compare accounts from people with different convictions about public service. An instruction to admire one institution would narrow the questions they felt free to ask.
+
+**The educational test is whether pupils gain the knowledge and freedom to reach an informed judgment of their own.** The headline alone cannot establish what schools will do.
+
+### Q93
+
+**“Is Britain heading for a summer of discontent?”**
+
+*The Times* · Aubrey Allegretti, Georgia Lambert, Nicola Woolcock, Poppy Koronka · 17/04/2025
+
+#### Solution
+
+Why does a possible summer of industrial action call up memories of winter? The phrase echoes Britain’s Winter of Discontent in 1978–79, when pay disputes and strikes became a powerful symbol of political difficulty for a Labour government.
+
+The parallel can make separate disputes look like a single crisis. To test it, we would need to compare the grievances, the sectors involved, the extent of coordination and the numbers of working days lost. Several groups might press for higher pay at the same time without sharing either a strategy or a timetable.
+
+**The historical echo tells us how unrest might be framed in April 2025. It cannot establish in advance how widespread summer disruption will be.**
+
+### Q94
+
+**“Half of Trump’s first month in office saw him visiting Trump properties”**
+
+*The Washington Post* · Philip Bump · 20/02/2025
+
+#### Solution
+
+Does “half” mean half the president’s working hours? A day with a short visit and a day spent entirely at one property could each count once in a calendar of visits. The headline leaves the counting rule unspecified.
+
+A president’s presence at properties associated with his own name raises legitimate questions about the boundary between office and private interests. Publicity, spending by accompanying parties and the purpose of visits would all be relevant. Evidence of presence alone cannot establish the amount of money involved or show what work was done there.
+
+**The reported frequency gives readers a reason to ask for transparency. Duration, public cost and private benefit require different evidence.**
+
+### Q95
+
+**“How the Thanksgiving Holiday Can Help Heal America’s Political Rifts”**
+
+*Time Magazine* · Michael Morris · 27/11/2024
+
+#### Solution
+
+Why might a shared holiday change how people relate to political opponents? Thanksgiving brings relatives with different voting histories into familiar roles. Preparing food together gives them a task on which cooperation can precede agreement.
+
+A family story may also remind people that they belong to groups wider than their electoral camp. Yet rituals have boundaries. People excluded from the gathering or uneasy about a national origin story may experience the celebration differently. A pleasant meal need not change attitudes towards strangers once guests go home.
+
+**The holiday can create a temporary setting for cooperation. Any broader healing depends on whether that experience carries over into ordinary civic relationships.**
+
+### Q96
+
+**“Sen. McConnell: Trump tariffs are bad policy. At \$1,200, Kentuckians will pay the price.”**
+
+*USA Today* · Janessa Hilliard · 15/02/2025
+
+#### Solution
+
+Who would actually pay for a tariff? The headline attributes criticism of Donald Trump’s trade policy to Senator McConnell and makes the dispute local by naming Kentuckians. “Pay the price” works both literally and politically.
+
+An importer pays the duty at the border. A foreign supplier can lower its price, the importer can accept a smaller margin, or consumers can face higher prices. Firms using imported inputs may also be affected. To interpret the 1,200-dollar figure, we need a unit, a period, the goods covered and assumptions about these responses.
+
+**The headline presents a projected burden. It does not establish a uniform bill for each Kentucky resident.** The distribution of costs is itself the economic question.
+
+### Q97
+
+**“Sticker shock: Are American consumers learning to live with inflation?”**
+
+*USA Today* · Daniel de Visé · 31/05/2025
+
+#### Solution
+
+Does getting used to new prices mean that households can afford them? “Sticker shock” describes a reaction when the price on a label exceeds what a shopper remembers. That reference point can change faster than income.
+
+If a basket rises from 100 dollars to 110 and then to 112, inflation has slowed, yet buying the basket costs more than before. A shopper may stop expressing surprise while switching brands, buying smaller quantities or cutting other spending. Conversely, wage growth can restore purchasing power without a return to old prices.
+
+**Adapting expectations and recovering living standards are different processes. A convincing answer needs evidence about real incomes and purchases alongside reports of consumer sentiment.**
+
+## Espagnol
+
+Los cuatro titulares permiten discutir el turismo, la inmigración y la circulación de los libros.
+
+### Q98
+
+**“‘Ciudades convertidas en parques temáticos’: Airbnb enfrenta cada vez más problemas en España”**
+
+*CNN en Español* · 30/05/2025
+
+#### Solution
+
+¿En qué momento un barrio deja de funcionar como lugar de residencia aunque sus calles estén llenas de gente? La imagen del parque temático sugiere que la vida cotidiana acaba convertida en espectáculo para visitantes.
+
+En una ciudad como Barcelona, alquilar por noches puede resultar más rentable que mantener un contrato de larga duración. Si muchas viviendas cambian de uso en pocas calles, se reduce la oferta residencial y los comercios pueden orientarse hacia una clientela de paso. También hay vecinos que complementan sus ingresos alquilando una habitación. Conviene distinguir esa práctica de la explotación permanente de edificios enteros.
+
+**El reto consiste en proteger la posibilidad de vivir en el barrio y repartir los beneficios del turismo. Para valorar el papel de una plataforma hay que comparar usos, zonas y alternativas de alojamiento.**
+
+### Q99
+
+**“España será el país con más turistas en 2040 por delante de Francia y Estados Unidos”**
+
+*El País* · Carlos Molina · 13/06/2024
+
+#### Solution
+
+¿Ser el país que más turistas recibe equivale a aprovechar mejor el turismo? En un titular de junio de 2024, el año 2040 sitúa la clasificación en el terreno de las previsiones. El futuro de indicativo le da apariencia de certeza.
+
+Para comparar España, Francia y Estados Unidos habría que emplear la misma definición de llegada y aclarar cómo se cuentan los viajes repetidos. Los precios del transporte, las olas de calor o la diversificación de los destinos podrían modificar la tendencia. Además, dos estancias de duración distinta pueden generar ingresos y presiones sobre el agua muy diferentes.
+
+**El primer puesto anunciado depende de hipótesis que el titular no detalla. Para juzgar el resultado social importan también los ingresos que se quedan en cada territorio y sus costes ambientales.**
+
+### Q100
+
+**“Inmigración, un reto de país”**
+
+*El País* · 18/08/2024
+
+#### Solution
+
+¿A quién compromete la expresión «un reto de país»? La fórmula presenta la inmigración como un asunto compartido y deja abierta la cuestión de cómo se reparten las responsabilidades dentro de España.
+
+La llegada de nuevos habitantes puede sostener la actividad de una localidad que pierde población. Sin embargo, quienes encuentran trabajo en una zona agrícola pueden tener dificultades para conseguir vivienda estable o transporte. Las empresas contratan, los ayuntamientos organizan servicios de proximidad y las comunidades autónomas gestionan ámbitos como la educación. Sus recursos no siempre crecen al mismo ritmo que las necesidades locales.
+
+**Una respuesta de país requiere coordinar esas escalas e incluir a las personas migrantes en las decisiones que afectan a su vida cotidiana.** El sustantivo «reto» admite tanto dificultades como posibilidades.
+
+### Q101
+
+**“Censura en Argentina, indignación en la FIL: la caza de brujas a cuatro libros, a debate en la gran feria”**
+
+*El País* · Georgina Zerega · 03/12/2024
+
+#### Solution
+
+¿Cómo puede una polémica sobre cuatro libros en Argentina convertirse en un debate internacional? El titular desplaza la mirada hacia la Feria Internacional del Libro de Guadalajara, en México. Autores, editores y lectores pueden dar allí una visibilidad nueva a obras cuestionadas en otro país.
+
+«Caza de brujas» denuncia una persecución. Para evaluar esa acusación habría que identificar quién impugna las obras, qué poder tiene sobre su circulación y qué decisiones se han tomado. Una crítica pública, la retirada de una biblioteca y una prohibición de venta tendrían efectos diferentes. Los títulos de los cuatro libros no figuran en la referencia.
+
+**La feria puede transformar una disputa local en una defensa transnacional de la libertad de lectura. El alcance de la censura denunciada depende de los actos concretos.**
+
+## Italien
+
+Due titoli formulano un giudizio esplicito sul modo in cui si esercita un’autorità.
+
+### Q102
+
+**“Il femminicidio di Martina e l’arroganza dei giudici”**
+
+*La Stampa* · Andrea Malaguti · 01/06/2025
+
+#### Solution
+
+Che rapporto stabilisce il titolo tra la morte di Martina e l’accusa rivolta ai giudici? Il nome proprio richiama una vicenda individuale. Il termine «femminicidio» la colloca nel dibattito sulla violenza di genere, mentre «arroganza» esprime un giudizio sul modo in cui un’istituzione esercita la propria autorità.
+
+Per discutere seriamente questa accusa occorrerebbe distinguere le informazioni disponibili al momento delle decisioni, le motivazioni espresse e le spiegazioni fornite in seguito. Il titolo non permette di attribuire a singoli magistrati atti precisi. Permette però di interrogarsi su come un’istituzione ascolti le persone coinvolte e renda conto delle proprie scelte.
+
+**La fiducia nella giustizia dipende anche dalla possibilità di esaminarne le ragioni, rispettando la dignità della vittima e la precisione dei fatti.**
+
+### Q103
+
+**“Meloni meglio di Garibaldi: quelle vanterie da comizio della premier che fanno a botte con la realtà”**
+
+*Repubblica* · Serenella Mattera · 26/10/2024
+
+#### Solution
+
+Che cosa vorrebbe dire governare «meglio di Garibaldi»? L’accostamento tra Giorgia Meloni e una figura del Risorgimento trasporta il giudizio sull’azione di governo sul terreno del racconto nazionale.
+
+Garibaldi è legato alla spedizione dei Mille del 1860 e all’unificazione italiana. Una presidente del Consiglio opera invece entro istituzioni e vincoli contemporanei. Il paragone acquista forza in un comizio proprio perché lascia indefinito il criterio del confronto. Le parole «vanterie» e «fanno a botte» segnalano già la distanza critica della giornalista. Per verificare una singola affermazione servirebbero il discorso e dati riferiti allo stesso periodo.
+
+**Il richiamo al passato può mobilitare il pubblico. Valutare l’azione di governo richiede obiettivi e risultati confrontabili.**
+
+## Russe
+
+Вопрос в заголовке предлагает подвести итоги пяти лет, прошедших с начала пандемии.
+
+### Q104
+
+**« Пять лет с начала пандемии Covid-19: каковы позитивные аспекты „крупнейшего психологического эксперимента в истории“? »**
+
+*Би-би-си на русском* · Изабель Каро · 11/03/2025
+
+#### Solution
+
+Можно ли говорить о положительных последствиях пандемии, не преуменьшая связанных с ней потерь? Через пять лет после начала пандемии важно понять, какие изменения сохранились и кому они помогли.
+
+Например, благодаря дистанционной работе некоторые люди стали тратить меньше времени на дорогу и чаще видеться с близкими. У других дом превратился в рабочее место без чёткой границы между трудом и отдыхом. Многое зависело от профессии, жилищных условий и возможности побыть в тишине. Ещё один вопрос касается взаимопомощи. Сохранились ли связи между соседями, которые поддерживали друг друга в трудный период?
+
+**Метафора эксперимента подчёркивает масштаб перемен, хотя условия у всех были разными. Поэтому полезно изучать отдельные изменения и их долговременные последствия для разных групп.**
+
+## Géographie
+
+Les six feuilles sont annoncées au 1/25 000. Un centimètre correspond à 250 mètres sur le terrain en distance horizontale. Les localisations qui suivent situent les terrains à l’échelle régionale. Les tracés, les effectifs et les limites exactes des feuilles demanderaient les originaux.
+
+### Q105
+
+**Commentaire de la carte IGN 0418 ET de Camaret et Presqu’île de Crozon – au 1/25 000**
+
+ADEUPA, étude sur l’impact économique de la Défense dans le territoire de Brest-Lorient, janvier 2020. Cartes et textes sur les effectifs et la résidence des employés à Crozon.
+
+#### Solution
+
+Entre rade de Brest et baie de Douarnenez, la presqu’île de Crozon s’avance vers la mer d’Iroise. La proximité maritime de Brest contraste avec la longueur des relations terrestres. Comment un espace de bout de terre participe-t-il à un bassin d’emploi qui le dépasse ?
+
+Les pointes occidentales, les anses abritées et l’intérieur de la presqu’île se prêtent à des usages différents. Le port de Camaret-sur-Mer s’appuie sur un site abrité. Crozon occupe une position de carrefour vers les différentes extrémités, tandis que Morgat ouvre le bourg vers la baie de Douarnenez et les activités balnéaires. Les routes entre bourgs et les discontinuités du bâti permettraient de préciser cette hiérarchie.
+
+L’emploi lié à la Défense ajoute à cette organisation une fonction moins saisonnière. Un emploi localisé à Crozon ne correspond pas forcément à un ménage domicilié dans la commune. Les données de l’ADEUPA permettraient de distinguer la concentration des postes de la dispersion des domiciles. Celle-ci détermine où se reportent la demande de logements, les achats et les déplacements quotidiens.
+
+L’attractivité des sites littoraux ajoute une demande touristique à celle des résidents permanents. **L’isolement de la presqu’île varie donc selon l’activité considérée. Les formes du rivage différencient les activités et les liens d’emploi inscrivent Crozon dans l’espace brestois.**
+
+### Q106
+
+**Commentaire de la carte IGN les Arcs – la Plagne n° 3532 ET au 1/25 000**
+
+Deux cartes du Parc National de la Vanoise.
+
+#### Solution
+
+Comment deux ensembles de stations deviennent-ils un même espace de loisirs au sein d’une montagne inégalement accessible et protégée ? Les Arcs et La Plagne se situent en Savoie, en Tarentaise, au nord du massif de la Vanoise.
+
+La vallée de l’Isère organise l’accès régional. Bourg-Saint-Maurice et Aime servent de portes vers les stations. En montant, le coût de franchissement des pentes sépare des lieux proches en plan. Le funiculaire reliant Bourg-Saint-Maurice à Arc 1600 illustre la possibilité d’un lien direct entre vallée ferroviaire et station d’altitude. Une coupe permettrait de distinguer les bourgs, les villages de versant et les ensembles d’hébergement planifiés.
+
+En altitude, les pistes et remontées organisent une autre continuité. Le téléphérique Vanoise Express franchit la vallée du Ponturin et relie les domaines des Arcs et de La Plagne au sein de Paradiski. La proximité touristique se mesure alors aux correspondances entre équipements autant qu’aux kilomètres de route.
+
+Les deux cartes du parc permettraient de confronter cette logique d’équipement aux espaces de protection et aux communes concernées. L’altitude et l’exposition orientent aussi la durée de l’enneigement. **La station fonctionne à plusieurs échelles. La vallée assure l’accès, les liaisons d’altitude unifient le domaine et la protection des milieux limite les usages possibles.**
+
+### Q107
+
+**Commentaire de la carte IGN 2549 OT de Banyuls-sur-Mer-Côte Vermeille-Col du Perthus au 1/25 000**
+
+Photographies des espaces littoraux.
+
+#### Solution
+
+À l’extrémité orientale des Pyrénées, la frontière franco-espagnole atteint la Méditerranée. Comment la rencontre du massif des Albères et du rivage organise-t-elle les circulations et les usages d’un littoral étroit ?
+
+La Côte Vermeille associe des versants raides, des caps et de petites baies. À Banyuls-sur-Mer, la vallée de la Baillaury débouche sur le rivage et offre un dégagement pour le bourg. Les vignes en terrasses du cru de Banyuls témoignent d’un travail ancien sur la pente. Leur maintien dépend de l’entretien des murets et d’un travail agricole exigeant.
+
+Le littoral est également un axe de passage. La voie ferrée vers Cerbère et Portbou doit composer avec les promontoires. Plus à l’ouest, le secteur du Perthus concentre les circulations routières transfrontalières à la faveur d’un seuil. Le contraste entre accès aux stations du rivage et grand transit invite à distinguer proximité de la frontière et intensité des flux.
+
+Les photographies permettraient de rapprocher front bâti, espaces portuaires, plage et terrasses, puis de vérifier les usages visibles à la date de prise de vue. **La rareté des replats concentre habitat et tourisme, tandis que les corridors de passage et l’agriculture de pente relient ce littoral à des espaces plus vastes.**
+
+### Q108
+
+**Calais (carte topo 1/25 000 Calais)**
+
+*La Voix du Nord*, 27 novembre 2021, « Calaisis : comment 70 km de grillages ont poussé passeurs et migrants à prendre la mer ».
+
+#### Solution
+
+Calais fait face à l’Angleterre au passage resserré du pas de Calais. Comment une forte intégration aux circulations européennes peut-elle coexister avec des situations d’immobilité durable ?
+
+Dans la plaine maritime basse, les bassins portuaires occupent une partie du front de mer. La ville associe le quartier de Calais-Nord, Saint-Pierre et des extensions vers les communes voisines. L’organisation des canaux, les emprises ferroviaires et les grands axes permettraient d’apprécier les continuités du tissu urbain et les coupures entre quartiers.
+
+À l’échelle du détroit, le port et le terminal du tunnel sous la Manche à Coquelles font du Calaisis une interface majeure. Les flux de transit mobilisent une grande superficie et peuvent traverser l’agglomération sans irriguer également ses commerces. La rapidité de la traversée pour certains voyageurs contraste avec l’attente de personnes qui cherchent à rejoindre le Royaume-Uni.
+
+Le titre de *La Voix du Nord* du 27 novembre 2021 évoque 70 km de grillages et avance un déplacement des tentatives de passage vers la mer. Cette longueur concerne le Calaisis selon le titre. La causalité alléguée demanderait une chronologie et des données indépendantes sur les passages. **La frontière distribue inégalement la mobilité. Elle se lit aussi dans l’emprise des transports et les difficultés d’accueil à l’échelle urbaine.**
+
+### Q109
+
+**Commentaire de la carte IGN Belfort-Montbéliard n° 3621 OT au 1/25 000**
+
+Communiqué de presse conjoint de la Ville de Belfort et de l’entreprise Alstom, 23 janvier 2025.
+
+#### Solution
+
+Entre Vosges et Jura, la trouée de Belfort relie les espaces rhénans au couloir de la Saône. Belfort et Montbéliard forment-elles une agglomération unifiée ou un ensemble de pôles spécialisés ?
+
+Deux vallées donnent des repères, celle de la Savoureuse à Belfort et celle de l’Allan à Montbéliard. La continuité des voies de communication ne suppose pas celle du bâti. À l’échelle de la feuille, il faudrait repérer entre les centres anciens les lotissements, les grandes parcelles d’activité et les intervalles agricoles ou boisés.
+
+L’histoire industrielle a constitué deux pôles distincts. La construction ferroviaire à Belfort s’incarne dans Alstom. À l’est de Montbéliard, le site automobile de Sochaux a organisé l’emploi et la sous-traitance. Les formes des sites, leurs accès ferroviaires et la proximité des quartiers résidentiels pourraient renseigner sur cet héritage. Le communiqué conjoint de la Ville de Belfort et d’Alstom du 23 janvier 2025 atteste une prise de parole commune. Son objet précis et ses effets sur l’emploi restent à établir.
+
+L’autoroute A36 et la gare Belfort-Montbéliard TGV à Meroux renforcent les liens à d’autres échelles. **La cohérence du territoire tient à la mise en relation de pôles industriels et urbains distincts. Seules les continuités bâties et les mobilités quotidiennes permettraient d’en préciser le degré d’intégration.**
+
+### Q110
+
+**Commentaire de la carte IGN Massif du Sancy PNR des Volcans d’Auvergne n° 2432 ET au 1/25 000**
+
+Photographies et plan de La Bourboule.
+
+#### Solution
+
+Comment une ressource ponctuelle, la source thermale, a-t-elle contribué à organiser une ville de montagne et ses relations avec le massif ? La Bourboule se trouve dans la haute vallée de la Dordogne, en aval du Mont-Dore, dans le massif volcanique du Sancy.
+
+Le cadre montagnard différencie les fonds de vallée, les pentes boisées et les espaces ouverts d’altitude. Les crêtes et les vallées qui entaillent le massif orientent les accès. La proximité du cours d’eau et la largeur variable des replats donnent une première explication à la forme allongée de l’urbanisation. Une coupe perpendiculaire à la vallée permettrait d’en éprouver la portée.
+
+Le développement thermal au XIXe siècle donne une autre logique à la ville. Les Grands Thermes, les hôtels et le parc Fenestre associent soins, séjour et promenade. Le plan permettrait de rapporter les franchissements de la Dordogne à ces lieux de fréquentation. Les photographies aideraient à lire les façades, l’aménagement des espaces publics et les usages contemporains des bâtiments.
+
+À l’échelle du Sancy, les excursions et les loisirs de montagne prolongent l’attractivité de la station. **La Bourboule conjugue les contraintes d’une vallée, l’urbanisme d’une ville d’eaux et la diversification touristique au sein du parc naturel régional des Volcans d’Auvergne.**
+
+## Histoire contemporaine
+
+Chaque paire associe deux sujets autonomes, présentés ici dans leur ordre d’apparition. Quand l’intitulé laisse les bornes ouvertes, les exposés prennent pour cadre la France depuis 1870 ou le monde depuis 1918, jusqu’au début des années 1990. Les dates plus précises de l’énoncé priment. Les sujets qui désignent le XXe siècle sont suivis jusqu’à sa fin.
+
+### Q111
+
+**Les échanges culturels dans le monde depuis 1945**
+
+#### Solution
+
+En 1945, l’Unesco inscrit la coopération intellectuelle dans la construction de la paix. Dans le même temps, la possession des moyens de diffusion devient un enjeu de puissance. La croissance des échanges culturels a-t-elle uniformisé les pratiques ?
+
+Après la guerre, les accords Blum-Byrnes de 1946 ouvrent davantage les écrans français aux films américains. Au-delà du commerce, les États-Unis promeuvent une image de liberté, notamment avec les tournées de jazz lancées en 1956. La ségrégation encore pratiquée dans leur propre pays expose cependant les musiciens noirs aux questions des publics étrangers sur les limites de cette liberté. L’URSS mobilise ses compagnies de ballet et les festivals de jeunesse. La rivalité des blocs multiplie ainsi certaines rencontres.
+
+Les décolonisations diversifient les foyers de circulation. Le Festival mondial des arts nègres de Dakar en 1966 réunit des artistes africains et des diasporas autour d’une redéfinition des héritages culturels. Les migrations donnent également des publics nouveaux au reggae jamaïcain en Grande-Bretagne, où il rencontre le mouvement punk dans les années 1970.
+
+Dans les années 1980, la cassette favorise les copies et les réappropriations locales, tandis que la télévision par satellite et les grands groupes audiovisuels concentrent la diffusion internationale. **Les échanges accroissent la portée des industries les plus puissantes, mais la traduction, les migrations et l’invention de scènes locales pluralisent les usages des mêmes œuvres.**
+
+### Q112
+
+**Les droites en France**
+
+#### Solution
+
+En 1871, les monarchistes dominent l’Assemblée nationale. Un siècle plus tard, les droites gouvernent durablement une République dont elles ont contribué à dessiner les institutions. Comment se sont-elles recomposées sans se fondre en une seule tradition ?
+
+Les divisions dynastiques entravent la restauration monarchique. Après la crise du 16 mai 1877, la victoire électorale républicaine invite les conservateurs à investir le suffrage universel masculin. Le ralliement encouragé par Léon XIII en 1892 accélère cette évolution chez une partie des catholiques. L’affaire Dreyfus fait cependant émerger un nationalisme antiparlementaire et antisémite dont l’Action française devient un foyer.
+
+Dans l’entre-deux-guerres, la défense de la propriété et la peur du communisme rapprochent les droites parlementaires, notamment dans le Bloc national de 1919. Les ligues des années 1930 proposent d’autres formes de mobilisation. En 1940, la Révolution nationale de Vichy puise dans les traditions autoritaires, tandis que des hommes de droite rejoignent la Résistance et la France libre.
+
+Après la Libération, la démocratie chrétienne et le gaullisme renouvellent les attitudes envers l’État social et l’exécutif. Sous la Ve République, la concurrence du RPR fondé en 1976 et de l’UDF créée en 1978 coexiste avec l’alliance électorale. La percée du Front national aux européennes de 1984 réactive la question des frontières de la droite. **Son unité s’est surtout construite dans la compétition pour le pouvoir, sur fond de divergences récurrentes autour de la nation, de l’État et du régime.**
+
+### Q113
+
+**L’Europe et les États-Unis depuis 1945**
+
+#### Solution
+
+L’armée américaine demeure en Europe après 1945 alors qu’une grande partie du continent passe sous influence soviétique. Comment l’engagement des États-Unis a-t-il contribué à la division, à la reconstruction puis à l’affirmation des Européens ?
+
+En 1947, le plan Marshall propose une aide dont l’organisation encourage la coopération des bénéficiaires au sein de l’OECE en 1948. Moscou refuse cette aide et l’écarte pour les pays sous son influence. Le pont aérien de Berlin en 1948-1949, puis l’Alliance atlantique en 1949, lient la sécurité de l’Europe occidentale à Washington. Les États-Unis soutiennent également l’arrimage de l’Allemagne fédérale à ses voisins.
+
+La croissance européenne accroît les capacités d’initiative. La CEE créée en 1957 devient un partenaire commercial capable de défendre ses intérêts agricoles. En 1966, la France quitte le commandement militaire intégré de l’OTAN tout en restant dans l’Alliance. L’Ostpolitik de Willy Brandt à partir de 1969 ouvre un dialogue interallemand qui accompagne la détente entre superpuissances.
+
+Dans les années 1980, les mobilisations pacifistes européennes contestent les choix des blocs. En 1989-1990, l’action des sociétés d’Europe centrale et la diplomatie américaine concourent à la réunification allemande dans l’Alliance. **La relation atlantique est demeurée asymétrique, mais la reconstruction et les initiatives européennes ont transformé une dépendance initiale en partenariat négocié.**
+
+### Q114
+
+**L’antisémitisme en France**
+
+#### Solution
+
+La citoyenneté acquise par les Juifs de France depuis la Révolution n’a pas empêché leur désignation comme étrangers à la nation. Comment l’antisémitisme est-il devenu une force politique, puis une politique d’État, avant d’être durablement disqualifié sans disparaître ?
+
+À la fin du XIXe siècle, l’antijudaïsme religieux se combine avec des représentations raciales, sociales et nationalistes. Édouard Drumont diffuse ces amalgames dans *La France juive* en 1886. La condamnation d’Alfred Dreyfus en 1894 puis la campagne pour sa révision font de l’appartenance des Juifs à la nation un enjeu de mobilisation de masse. La réhabilitation de 1906 réaffirme l’égalité en droit.
+
+Dans les années 1930, l’accueil de réfugiés et l’arrivée de Léon Blum au pouvoir en 1936 donnent de nouvelles cibles aux campagnes antisémites. Sous l’Occupation, Vichy édicte dès octobre 1940 son propre statut des Juifs. Exclusion professionnelle et spoliations préparent une persécution aggravée par la participation de la police française aux arrestations, notamment à la rafle du Vél’ d’Hiv en juillet 1942, dans le cadre du génocide perpétré par les nazis.
+
+Après la Libération, le rétablissement de la légalité républicaine et la connaissance de la Shoah bouleversent les conditions de la parole publique. La profanation du cimetière juif de Carpentras en 1990 suscite une vaste mobilisation. **Le recul de la légitimité publique de l’antisémitisme s’accompagne donc de persistances qui éclairent les limites de l’égalité formelle.**
+
+### Q115
+
+**La guerre d’Espagne**
+
+#### Solution
+
+En juillet 1936, une partie de l’armée se soulève contre la Seconde République espagnole. Le maintien du gouvernement et la division du territoire transforment le coup de force en guerre civile. Comment les conflits internes et l’engagement inégal de puissances étrangères expliquent-ils l’issue du conflit ?
+
+Depuis 1931, les réformes agraires, la laïcisation et les autonomies régionales suscitent des oppositions. La répression du soulèvement des Asturies en 1934 creuse les fractures. Après la victoire du Front populaire en février 1936, la conspiration militaire débouche sur le soulèvement de juillet. Madrid et Barcelone restent républicaines. Dans certaines régions, le conflit s’accompagne de collectivisations et de violences anticléricales.
+
+Les insurgés reçoivent une aide importante de l’Allemagne nazie et de l’Italie fasciste. Franco concentre le pouvoir et la répression vise durablement les opposants. La France et le Royaume-Uni soutiennent la non-intervention. La République reçoit notamment un appui soviétique et celui des Brigades internationales. Le bombardement de Guernica en avril 1937 devient un symbole international des violences faites aux civils.
+
+Les affrontements de mai 1937 à Barcelone révèlent les désaccords sur la conduite simultanée de la guerre et de la révolution. Après la chute de la Catalogne, la Retirada conduit des centaines de milliers de personnes en France. Franco proclame sa victoire le 1er avril 1939. **La défaite républicaine résulte d’une guerre civile internationalisée et ouvre une dictature qui survit à la défaite des fascismes européens en 1945.**
+
+### Q116
+
+**L’État providence en France**
+
+#### Solution
+
+En 1945, les ordonnances sur la Sécurité sociale affirment l’ambition d’une protection étendue contre les risques de l’existence. Comment la solidarité publique a-t-elle pris appui sur le salariat avant de devoir en corriger les lacunes ?
+
+La IIIe République dépasse progressivement la bienfaisance privée. L’assistance médicale gratuite de 1893 vise les malades sans ressources. La loi de 1898 sur les accidents du travail facilite l’indemnisation en faisant peser le risque professionnel sur l’employeur. Les assurances sociales de 1928-1930 organisent la couverture de catégories de salariés à partir de cotisations.
+
+À la Libération, la Sécurité sociale mutualise les risques à plus grande échelle. Les cotisations assises sur les salaires et la participation des représentants des assurés à la gestion lient protection et travail. La croissance et la salarisation étendent les droits. Le maintien de régimes particuliers et la création de l’assurance chômage par accord interprofessionnel en 1958 montrent la pluralité des institutions.
+
+Le chômage durable après les années 1970 pèse sur les recettes et expose les personnes aux carrières discontinues. Le revenu minimum d’insertion instauré en 1988 élargit la solidarité sous condition de ressources. La CSG, mise en place en 1991, diversifie son financement. **L’État providence français superpose ainsi assistance, assurance contributive et solidarité fiscale. L’action publique garantit aussi des droits gérés avec des acteurs sociaux.**
+
+### Q117
+
+**Les conséquences économiques de la Seconde Guerre mondiale**
+
+#### Solution
+
+Comment une guerre qui détruit une partie du potentiel productif mondial aboutit-elle à une phase de reconstruction rapide dans certaines régions et à une nouvelle hiérarchie économique ?
+
+En 1945, l’Europe et l’Asie orientale ont perdu des millions de travailleurs. Les destructions de logements, de transports et d’installations productives désorganisent les échanges. Pénuries, rationnement et difficultés monétaires se prolongent après la fin des combats. L’URSS, victorieuse, a subi des pertes humaines et matérielles immenses. Les États-Unis, dont le territoire industriel a été préservé et la production stimulée par les commandes, disposent d’une puissance financière accrue.
+
+Dès 1944, les accords de Bretton Woods placent le dollar au centre du nouvel ordre monétaire et prévoient le FMI et la Banque internationale pour la reconstruction et le développement. En Europe occidentale, l’aide Marshall finance à partir de 1948 les importations nécessaires au redémarrage. La reconstruction des équipements facilite l’adoption de techniques plus productives. En France, les nationalisations et le plan Monnet orientent la modernisation.
+
+À l’Est, les économies passent sous planification socialiste. Au Japon, les réformes de l’occupation américaine puis les commandes liées à la guerre de Corée favorisent le redressement. Dans les empires, l’affaiblissement des métropoles ouvre des conflits sur le contrôle des ressources. **La guerre redistribue la puissance et les moyens d’intervention publique. Les voies de la croissance d’après-guerre restent tributaires des choix de reconstruction et de la division en blocs.**
+
+### Q118
+
+**Les étrangers en France**
+
+#### Solution
+
+Les étrangers se définissent par la nationalité. Une personne installée de longue date peut rester étrangère quand un nouvel arrivant est français. Comment les recrutements de main-d’œuvre, les guerres et les changements de frontière juridique transforment-ils cette population et sa place dans la société ?
+
+Sous la IIIe République, les Belges puis les Italiens participent à l’industrialisation et aux travaux agricoles. La loi de 1889 renforce l’acquisition de la nationalité par la naissance et la résidence en France. Le massacre d’ouvriers italiens à Aigues-Mortes en 1893 révèle la violence que peuvent prendre les concurrences sur le marché du travail.
+
+Après 1918, les besoins de reconstruction encouragent notamment l’arrivée d’ouvriers polonais. Les réfugiés arméniens puis espagnols donnent aussi à la France un rôle de terre d’asile. La crise des années 1930 favorise les restrictions et les renvois. Vichy aggrave l’exclusion, en particulier celle des Juifs étrangers, exposés à l’internement et à la déportation.
+
+La croissance d’après 1945 attire travailleurs portugais et maghrébins. L’indépendance algérienne modifie le classement national de nombreuses personnes déjà présentes. La suspension de l’immigration de travail décidée en 1974 laisse subsister d’autres migrations, notamment familiales. La marche pour l’égalité de 1983 rend visibles les discriminations qui touchent aussi des Français. **La catégorie d’étranger change avec l’État et ses frontières, tandis que l’altérité assignée peut survivre à l’acquisition de la nationalité.**
+
+### Q119
+
+**Les intellectuels en Europe (de 1918 aux années 1990)**
+
+#### Solution
+
+Après 1918, des écrivains et des savants prétendent intervenir dans les affaires publiques au nom de la vérité, de la culture ou d’une cause. Comment l’expérience des dictatures et des guerres transforme-t-elle les fondements de cette autorité ?
+
+Le souvenir du conflit oppose les partisans d’une réconciliation européenne aux nationalistes. Dans *La Trahison des clercs* en 1927, Julien Benda critique la subordination de l’esprit à des passions politiques. La montée du fascisme pousse cependant à l’engagement. Après 1933, Thomas Mann combat le nazisme depuis l’exil. La guerre d’Espagne internationalise la mobilisation des écrivains, tandis que la censure et la répression réduisent au silence une partie de la vie intellectuelle.
+
+Après 1945, la Résistance et l’antifascisme fondent de nouvelles légitimités. Jean-Paul Sartre et *Les Temps modernes* défendent une littérature engagée. L’intervention soviétique en Hongrie en 1956 puis à Prague en 1968 ébranle les fidélités communistes. À l’Ouest, les guerres coloniales et les mouvements étudiants déplacent les sujets de mobilisation.
+
+À l’Est, les écrits clandestins et les réseaux de solidarité défendent l’autonomie du jugement. Václav Havel, porte-parole de la Charte 77 en Tchécoslovaquie, devient président en 1989. Dans les années 1990, les guerres yougoslaves divisent à nouveau les intellectuels européens. **L’autorité publique du savoir et des lettres s’est recomposée entre engagement partisan, critique du pouvoir et défense des droits.**
+
+### Q120
+
+**La politique extérieure de la France**
+
+#### Solution
+
+La France vaincue en 1870 cherche à sortir de l’isolement. En 1992, elle participe à la fondation de l’Union européenne. Comment a-t-elle réorganisé les moyens de sa sécurité et de son influence à mesure que sa place relative changeait ?
+
+La IIIe République associe expansion coloniale et recherche d’alliés face à l’Allemagne. L’alliance franco-russe des années 1890 et l’Entente cordiale avec Londres en 1904 réduisent l’isolement. L’engagement dans la Grande Guerre débouche sur la victoire et le retour de l’Alsace-Lorraine, au prix d’un profond affaiblissement humain et financier.
+
+Après Versailles, la recherche de garanties conduit à l’occupation de la Ruhr en 1923 puis au rapprochement de Locarno en 1925. La politique de sécurité collective échoue face à l’expansion nazie. La défaite de 1940 oppose la collaboration de Vichy à la poursuite du combat par la France libre. En 1945, la France retrouve un rang institutionnel avec un siège permanent au Conseil de sécurité.
+
+L’alliance atlantique et la construction communautaire accompagnent le recul de l’empire, d’Indochine en Algérie. En 1966, de Gaulle quitte le commandement intégré de l’OTAN pour affirmer son autonomie. De la coopération franco-allemande du traité de l’Élysée en 1963 à Maastricht en 1992, la capacité d’initiative passe davantage par l’Europe. **La politique française combine durablement recherche d’indépendance et mise en commun de moyens dont elle ne dispose plus seule.**
+
+### Q121
+
+**Les origines de la Guerre froide**
+
+#### Solution
+
+En 1945, les États-Unis et l’URSS participent à la création de l’ONU. Quatre ans plus tard, deux États allemands incarnent leur division de l’Europe. Comment une rivalité ancienne a-t-elle pris la forme d’un conflit durable et global ?
+
+Les divergences idéologiques remontent à 1917. L’alliance de 1941 les suspend à la faveur de la lutte commune contre l’Allemagne nazie. Une fois celle-ci vaincue, l’affaiblissement des puissances européennes donne un poids décisif aux deux grands. La volonté soviétique de constituer une zone de sécurité à l’Ouest entre en conflit avec le pluralisme politique promis aux pays libérés. La question polonaise montre dès 1945 les limites des accords de Yalta.
+
+En 1947, la doctrine Truman présente l’aide à la Grèce et à la Turquie comme un soutien aux peuples menacés. Le plan Marshall associe reconstruction et stabilisation politique. L’URSS refuse le plan, organise le Kominform et oppose, avec la doctrine Jdanov, deux camps irréconciliables. Les choix de chaque puissance renforcent les perceptions de menace de l’autre.
+
+Le coup de Prague, puis le blocus de Berlin en 1948-1949, accélèrent la constitution d’alliances et la division allemande. La révolution chinoise de 1949 et la guerre de Corée à partir de 1950 élargissent la confrontation, avec des dynamiques asiatiques propres. **La guerre froide naît de conflits sur l’ordre d’après-guerre que les politiques de sécurité et la polarisation idéologique rendent cumulativement plus difficiles à négocier.**
+
+### Q122
+
+**Paris**
+
+#### Solution
+
+De la Commune de 1871 à l’inauguration de la pyramide du Louvre en 1989, Paris est à la fois un lieu de pouvoir national, un espace habité et une capitale de rayonnement international. Comment sa centralité se renforce-t-elle alors que ses fonctions et ses habitants débordent ses limites ?
+
+En 1871, la Commune et la répression de la Semaine sanglante révèlent la conflictualité politique de la capitale. Les transformations haussmanniennes se prolongent sous la IIIe République. Les expositions universelles de 1889 et 1900 mettent en scène industrie et puissance nationale. Le métro ouvert en 1900 relie les quartiers d’une ville où la richesse de l’Ouest contraste avec la présence ouvrière à l’Est.
+
+Au XXe siècle, les usines et les logements populaires gagnent la banlieue, comme à Boulogne-Billancourt autour de Renault. L’immigration et les avant-gardes font du Paris des années 1920 un carrefour culturel. Les persécutions de l’Occupation puis l’insurrection et la Libération d’août 1944 inscrivent aussi dans les rues une histoire nationale et européenne.
+
+Après 1945, grands ensembles, villes nouvelles et RER réorganisent l’agglomération. Le quartier d’affaires de La Défense prolonge les fonctions de commandement à l’ouest, tandis que le centre se tertiarise et se renchérit. En 1977, Paris retrouve un maire élu. **L’affirmation de la capitale s’accompagne d’une dissociation croissante entre le Paris des institutions, la commune résidentielle et la métropole vécue.**
+
+### Q123
+
+**Le mur de Berlin**
+
+#### Solution
+
+Dans la nuit du 12 au 13 août 1961, les autorités est-allemandes ferment la frontière à Berlin. Pourquoi la partition d’une ville, acquise de fait depuis longtemps, a-t-elle exigé un mur et comment son ouverture est-elle devenue le symbole de la fin de la guerre froide en Europe ?
+
+Depuis 1945, Berlin est divisée en quatre secteurs au milieu de la zone d’occupation soviétique. Le blocus de 1948-1949 puis la création de deux États allemands font de Berlin-Ouest une enclave liée à l’Ouest. Alors que la frontière interallemande se ferme, Berlin demeure une voie de départ pour de nombreux habitants de RDA. Ces départs, notamment de jeunes actifs qualifiés, fragilisent le régime.
+
+La fermeture de 1961, soutenue par Moscou, stabilise la RDA au prix d’une rupture des liens familiaux et professionnels. Les morts lors de tentatives de franchissement deviennent des symboles de la coercition. La détente et l’accord quadripartite de 1971 améliorent certains contacts tout en laissant subsister la division.
+
+En 1989, les départs via l’Europe centrale et les manifestations en RDA, notamment à Leipzig, mettent le pouvoir sous pression. Une annonce confuse sur les voyages précipite l’ouverture des passages le 9 novembre. L’unité allemande intervient le 3 octobre 1990. **Édifié pour retenir une population, le Mur perd sa fonction lorsque le régime ne peut plus imposer l’immobilité à sa propre société.**
+
+### Q124
+
+**La France coloniale (1870-1962)**
+
+#### Solution
+
+En 1870, la France possède déjà l’Algérie et des colonies anciennes. En 1962, l’indépendance algérienne clôt une phase décisive du démantèlement impérial. Comment la domination coloniale s’est-elle inscrite dans la République et comment les colonisés en ont-ils contesté les fondements ?
+
+La conquête s’accélère dans les années 1880. Le protectorat sur la Tunisie en 1881, l’Union indochinoise en 1887 et l’Afrique occidentale française en 1895 illustrent la diversité des statuts. L’argument de la mission civilisatrice coexiste avec les intérêts stratégiques, fonciers et commerciaux. En Algérie, l’indigénat manifeste l’écart entre souveraineté française et égalité civique.
+
+Les deux guerres mondiales intensifient les déplacements de soldats et de travailleurs coloniaux. L’Exposition coloniale de Paris en 1931 met en scène un empire ordonné pour les métropolitains. Dans les colonies, les prélèvements, les inégalités de droits et le travail contraint suscitent résistances et mobilisations. Les engagements de guerre donnent des arguments supplémentaires aux revendications d’égalité et d’indépendance.
+
+Les violences de Sétif et Guelma en 1945 révèlent les limites des réformes. La défaite de Diên Biên Phu en 1954 précède les indépendances du Maroc et de la Tunisie en 1956 puis celles de nombreux États d’Afrique subsaharienne en 1960. En pleine guerre d’Algérie, la crise du 13 mai 1958 provoque le retour de de Gaulle et ouvre la voie à la Ve République. Les accords d’Évian de mars 1962 préparent l’indépendance. **L’empire a structuré les hiérarchies civiques et l’imaginaire national. Sa dissolution, obtenue selon des voies diverses, laisse après 1962 des liens humains et politiques durables.**
+
+### Q125
+
+**Ordre mondial et organisations internationales (1919-1991)**
+
+#### Solution
+
+En 1919, les vainqueurs veulent confier la paix à des règles et à une organisation permanente. En 1991, la guerre du Golfe semble rendre au Conseil de sécurité une capacité d’action longtemps entravée. Dans quelle mesure les institutions ont-elles organisé les relations mondiales au-delà des intérêts des puissances ?
+
+La Société des Nations, dont le pacte est adopté en 1919, fait de la sécurité une responsabilité collective. Elle développe aussi des coopérations techniques, parallèlement à l’Organisation internationale du travail. L’absence des États-Unis et la dépendance envers les gouvernements limitent toutefois sa capacité de sanction, comme le montrent les crises de Mandchourie à partir de 1931 et d’Éthiopie en 1935.
+
+En 1945, la Charte de San Francisco associe égalité souveraine des membres de l’ONU et privilège du veto des cinq permanents. La rivalité soviéto-américaine bride l’action du Conseil. L’ONU développe cependant des opérations de maintien de la paix, notamment à Suez en 1956. Les institutions de Bretton Woods organisent une coopération économique à laquelle le bloc soviétique reste extérieur.
+
+Les indépendances donnent un poids nouveau à l’Assemblée générale. La création de la CNUCED en 1964 puis la revendication d’un nouvel ordre économique international en 1974 rendent visibles les inégalités Nord-Sud. En 1990-1991, après l’invasion du Koweït, le Conseil autorise une action menée sous direction américaine. **Les organisations stabilisent des procédures, donnent une tribune à de nouveaux États et convertissent parfois un accord entre puissances en action collective.**
+
+### Q126
+
+**La France de la Belle Époque**
+
+#### Solution
+
+Les images du métro parisien et de l’Exposition universelle de 1900 nourrissent le souvenir heureux des années qui précèdent 1914. Que révèle et que masque cette « Belle Époque », nommée rétrospectivement après les épreuves de la guerre ?
+
+De la reprise des années 1890 à 1914, l’électricité, l’automobile et la chimie ouvrent de nouveaux marchés. Le développement de Renault à Billancourt à partir de 1898 associe innovations et concentration de la main-d’œuvre. À la ville, grands magasins, cinéma et presse à grand tirage transforment les loisirs et la consommation. La scolarisation primaire élargit le public de l’imprimé.
+
+La France reste pourtant majoritairement rurale. Les chemins de fer rapprochent les campagnes des villes et exposent davantage les producteurs à la concurrence, comme le rappelle la révolte des vignerons du Midi en 1907. La catastrophe minière de Courrières en 1906 révèle les risques du travail industriel. La croissance ne fait disparaître ni l’insécurité sociale ni les conflits.
+
+La République traverse l’affaire Dreyfus et adopte la séparation des Églises et de l’État en 1905. Elle consolide ses institutions tout en maintenant l’exclusion électorale des femmes et une profonde inégalité des statuts dans l’empire. **L’expression saisit une confiance réelle dans le progrès et une créativité culturelle, mais généralise à la société entière une expérience socialement et géographiquement située.**
+
+### Q127
+
+**Sociétés et régimes autoritaires en Europe (1919-1945)**
+
+#### Solution
+
+Comment des pouvoirs qui abolissent ou limitent le pluralisme obtiennent-ils la participation des sociétés européennes ? La période 1919-1945 invite à comparer l’autoritarisme conservateur, les fascismes et la dictature stalinienne en précisant leurs projets respectifs.
+
+Après la Grande Guerre, les crises de démobilisation, la peur de la révolution et les conflits sociaux favorisent la recherche d’un ordre nouveau. En Italie, les violences fascistes et le soutien d’élites établies ouvrent à Mussolini l’accès au gouvernement en 1922. L’instauration de la dictature en 1925-1926 subordonne les organisations du travail et réduit l’espace de l’opposition. L’Estado Novo portugais de 1933 s’appuie davantage sur l’encadrement conservateur, familial et catholique.
+
+L’Allemagne nazie à partir de 1933 associe mobilisation de masse et exclusion raciale. L’encadrement de la jeunesse, les avantages accordés à certains groupes et la persécution des opposants façonnent des expériences très inégales du régime. En URSS, la collectivisation forcée et l’industrialisation accélérée bouleversent la paysannerie, tandis que des promotions ouvrières coexistent avec les purges des années 1930.
+
+La guerre radicalise le pouvoir nazi et étend à l’Europe occupée la persécution qui aboutit au génocide des Juifs. Aux côtés des collaborations apparaissent des résistances, de la désobéissance aux organisations clandestines. **Ces régimes s’enracinent par des combinaisons variables de contrainte, d’intérêts et de croyances. Les conduites visibles sous la dictature ne livrent jamais directement le degré d’adhésion.**
+
+### Q128
+
+**Propagande et communication politique en France**
+
+#### Solution
+
+L’apparition de la télévision a-t-elle fait entrer la France dans un âge entièrement nouveau de la persuasion politique ? Depuis 1870, organisations militantes, gouvernements et professionnels des médias rivalisent pour définir ce qui mérite l’attention et obtenir l’adhésion.
+
+Sous la IIIe République, la loi de 1881 sur la presse favorise les journaux d’opinion et la grande diffusion. Dans l’affaire Dreyfus, la publication de « J’accuse… ! » par Émile Zola dans *L’Aurore* en janvier 1898 transforme un débat judiciaire en affrontement public. Les partis et les syndicats combinent réunions, affiches et presse militante. Pendant la Grande Guerre, censure et propagande d’État restreignent cette pluralité.
+
+La radio introduit la voix des dirigeants dans l’intimité domestique. En juin 1940, Pétain et de Gaulle s’adressent aux Français depuis des positions très inégales. Pendant l’Occupation, la radio de Londres et la presse clandestine disputent le monopole de la parole aux autorités de Vichy et d’occupation.
+
+La Ve République valorise l’adresse télévisée présidentielle. L’élection de 1965 au suffrage universel direct et le débat d’entre-deux-tours de 1974 renforcent la personnalisation de la compétition. Sondages, publicitaires et chaînes privées multiplient ensuite les médiations. **La communication professionnelle renouvelle les techniques de persuasion et de retour sur l’opinion. Les pratiques de propagande persistent, avec des effets qui dépendent du pluralisme et des usages du public.**
+
+### Q129
+
+**Le communisme international**
+
+#### Solution
+
+Comment le projet d’une révolution mondiale en vient-il à produire plusieurs centres de pouvoir rivaux ? Après la révolution russe de 1917, la circulation des militants et l’existence d’un État se réclamant du communisme changent l’internationalisme ouvrier.
+
+La IIIe Internationale fondée à Moscou en 1919 organise des partis qui acceptent une discipline commune, comme l’illustre en France la scission de Tours en 1920. L’échec des révolutions en Europe renforce le poids du parti soviétique. Sous Staline, les changements de ligne, de la confrontation avec les sociaux-démocrates à la stratégie des fronts populaires en 1935, puis au pacte germano-soviétique de 1939, mettent les fidélités militantes à l’épreuve.
+
+La guerre contre le nazisme après 1941 accroît le prestige soviétique et celui de partis engagés dans la Résistance. L’Internationale est dissoute en 1943. Après 1945, la formation du bloc est-européen et le Kominform renforcent cependant le contrôle de Moscou. La rupture avec Tito en 1948 et la victoire communiste chinoise en 1949 annoncent une diversification des voies.
+
+La dénonciation des crimes de Staline et la répression hongroise en 1956 divisent les militants. La rupture sino-soviétique, le rôle de Cuba et l’eurocommunisme des années 1970 accentuent cette pluralité. **En 1989-1991, l’effondrement du bloc européen et la disparition de l’URSS mettent fin à une centralité historique, alors que des partis communistes restent au pouvoir, notamment en Chine et à Cuba.**
+
+### Q130
+
+**Religions et politique en France**
+
+#### Solution
+
+La République a retiré des compétences publiques à l’Église catholique tout en garantissant la liberté de conscience. Comment a-t-elle réorganisé l’action politique des croyants et la place des religions dans l’espace public ?
+
+Après 1870, l’attachement d’une partie du catholicisme à la monarchie nourrit l’anticléricalisme républicain. Les lois scolaires de 1881-1882 puis la laïcisation du personnel enseignant public en 1886 déplacent l’autorité éducative. Le ralliement encouragé en 1892 ouvre d’autres choix politiques aux catholiques. L’affaire Dreyfus montre aussi la persistance de l’antisémitisme au cœur des conflits nationaux.
+
+La loi de 1905 garantit la liberté de conscience et organise la séparation des Églises et de l’État. Les conflits des inventaires révèlent les résistances locales. La guerre de 1914 rapproche des familles de pensée longtemps opposées. Le maintien du droit local en Alsace-Moselle après 1918 illustre une diversité des relations institutionnelles entre pouvoirs et cultes.
+
+Après Vichy et les engagements religieux divers dans la Résistance, le MRP représente une voie démocrate-chrétienne. La loi Debré de 1959 puis les manifestations de 1984 autour de l’école privée montrent la persistance du conflit scolaire. L’affaire des foulards de Creil en 1989 place la visibilité de l’islam au centre d’un débat renouvelé. **La laïcisation transforme les règles de la compétition politique tandis que le pluralisme religieux en renouvelle les enjeux.**
+
+### Q131
+
+**Les contre-cultures aux États-Unis**
+
+#### Solution
+
+À Woodstock en août 1969, un rassemblement associé au refus du conformisme devient un événement majeur de l’industrie culturelle américaine. Comment les contre-cultures ont-elles pu contester les normes dominantes tout en contribuant à leur renouvellement ?
+
+Dans les années 1950, la prospérité, l’idéal pavillonnaire et l’anticommunisme dessinent une image normative de la réussite. Les écrivains de la Beat Generation en contestent les disciplines. Avec *On the Road* en 1957, Jack Kerouac place le voyage et l’expérimentation au centre d’une autre manière de vivre. Les musiques noires américaines circulent au-delà des barrières de la ségrégation, dans des rapports de reconnaissance et de profit inégaux.
+
+Dans les années 1960, l’expansion universitaire et la guerre du Vietnam donnent des lieux et des motifs de mobilisation. À Berkeley en 1964, le Free Speech Movement défend la parole politique sur le campus. À San Francisco en 1967, le mouvement hippie expérimente des formes de vie communautaire. Les expressions du Black Power et les mouvements féministes interrogent aussi les hiérarchies raciales et masculines qui persistent au sein des groupes contestataires.
+
+Les années 1970 voient circuler par le disque, le cinéma et la mode des signes de rébellion désormais commercialisés. Le punk et les débuts du hip-hop new-yorkais ouvrent d’autres scènes. **Le pluriel désigne une concurrence de critiques et de modes de vie dont la diffusion a transformé la culture commune sans abolir les inégalités contestées.**
+
+### Q132
+
+**La guerre d’Algérie**
+
+#### Solution
+
+Entre les actions du FLN le 1er novembre 1954 et l’indépendance de juillet 1962, le conflit algérien bouleverse les deux rives de la Méditerranée. Comment la défense d’un territoire présenté comme français aboutit-elle à l’indépendance et à une crise du régime métropolitain ?
+
+L’Algérie, colonie de peuplement en grande partie organisée en départements, cumule inégalités foncières et politiques. Les répressions de mai 1945 à Sétif et Guelma, puis les obstacles à la réforme nourrissent le nationalisme. En 1954, le Front de libération nationale engage la lutte pour l’indépendance et dispute au Mouvement national algérien la représentation des Algériens, jusque dans l’émigration.
+
+Les pouvoirs spéciaux de 1956 et l’envoi massif du contingent étendent la guerre. La bataille d’Alger en 1957 et les dénonciations de la torture divisent l’opinion. Les populations subissent violences, attentats et déplacements forcés. L’internationalisation de la question, notamment à l’ONU, accroît la pression sur la France.
+
+La crise du 13 mai 1958 à Alger favorise le retour de de Gaulle et la naissance de la Ve République. L’autodétermination annoncée en 1959 rencontre l’opposition des partisans de l’Algérie française. Après le putsch d’avril 1961 et dans un climat de violences de l’OAS, les accords d’Évian du 18 mars 1962 prévoient un cessez-le-feu le lendemain. L’exode des Européens et les massacres de harkis se prolongent au-delà. **L’indépendance tranche la question de la souveraineté, mais le calendrier des violences et des ruptures sociales déborde celui du règlement diplomatique.**
+
+### Q133
+
+**L’anticolonialisme dans le monde**
+
+#### Solution
+
+En 1919, l’affirmation du droit des peuples à disposer d’eux-mêmes laisse intacts de vastes empires. Comment leur contestation, née de situations locales très différentes, a-t-elle acquis une portée mondiale ?
+
+Dans l’entre-deux-guerres, les revendications vont de l’égalité des droits à l’indépendance. En Inde, la marche du sel conduite par Gandhi en 1930 transforme une réglementation coloniale quotidienne en cause nationale. À Bruxelles, le congrès contre l’oppression coloniale de 1927 rapproche des militants d’Asie, d’Afrique et d’Europe. Réseaux communistes, panafricanisme et circulations étudiantes fournissent des lieux de rencontre sans imposer une doctrine unique.
+
+La Seconde Guerre mondiale affaiblit les métropoles et donne une portée nouvelle aux engagements pris au nom de la liberté. Le congrès panafricain de Manchester en 1945 et l’indépendance de l’Inde en 1947 encouragent les revendications africaines. Au Vietnam, la proclamation d’indépendance de 1945 débouche sur une guerre contre la restauration de la domination française. Les oppositions à l’empire gagnent aussi les métropoles.
+
+À Bandung en 1955, des États d’Afrique et d’Asie dénoncent le colonialisme. La résolution 1514 de l’Assemblée générale de l’ONU en 1960 donne une expression internationale à la revendication d’indépendance. Les luttes dans les colonies portugaises se prolongent jusque dans les années 1970. **Devenu principe de légitimité internationale, l’anticolonialisme nourrit ensuite la critique de la dépendance économique et des hiérarchies raciales au-delà des indépendances formelles.**
+
+### Q134
+
+**L’éducation en France (1881-1989)**
+
+#### Solution
+
+De la gratuité de l’enseignement primaire public en 1881 à la loi d’orientation de 1989, l’éducation devient une responsabilité publique exercée sur une part croissante de la jeunesse. La prolongation des études a-t-elle fait disparaître les hiérarchies scolaires ?
+
+Les lois Ferry de 1881 et 1882 établissent la gratuité du primaire public puis l’obligation d’instruction et la laïcité des enseignements publics du primaire. L’école diffuse le français, les savoirs élémentaires et des références civiques. La famille et les institutions religieuses demeurent des acteurs éducatifs. L’ordre primaire et l’ordre secondaire recrutent encore des publics sociaux différents. L’enseignement des filles reste longtemps spécifique.
+
+La gratuité progressive du secondaire dans les années 1930 et la prolongation de l’instruction obligatoire jusqu’à quatorze ans en 1936 élargissent l’accès. Après 1945, croissance des effectifs, besoins de qualification et aspirations familiales pressent à la réforme. L’ordonnance Berthoin de 1959 porte l’obligation à seize ans pour les générations concernées. La loi Debré de la même année organise les contrats avec les établissements privés.
+
+Le collège unique issu de la loi Haby de 1975 rapproche les parcours. La création du baccalauréat professionnel en 1985 puis la loi Jospin de 1989 visent à élever les qualifications. Les choix de filière et l’accès à l’enseignement supérieur restent socialement différenciés. **L’éducation s’est massifiée et unifiée par étapes. Une partie de la sélection s’est déplacée de l’entrée dans les ordres scolaires vers l’orientation au sein d’un système commun.**
+
+### Q135
+
+**Les « années folles » dans le monde**
+
+#### Solution
+
+En 1925, la *Revue nègre* fait de Joséphine Baker une vedette à Paris. Peut-on étendre au monde entier l’image d’une décennie d’émancipation, de fêtes et de consommation entre la Grande Guerre et la crise de 1929 ?
+
+La sortie de guerre est profondément désynchronisée. Les États-Unis diffusent les méthodes de production en série, l’automobile et le crédit à la consommation. L’Allemagne connaît en 1923 une hyperinflation qui ruine de nombreux épargnants avant la stabilisation. La Russie soviétique sort de la guerre civile et adopte en 1921 la nouvelle politique économique. Ces expériences donnent des sens différents à la recherche de normalité.
+
+La radio, le cinéma et les disques relient les grandes villes. Le jazz circule des États-Unis vers l’Europe, tandis que la Renaissance de Harlem affirme une création noire confrontée à la ségrégation. À Shanghai comme à Berlin ou Paris, des publics urbains s’approprient de nouveaux loisirs. Les images de la garçonne et de la femme moderne rendent visibles des aspirations à l’autonomie sans décrire le quotidien de toutes les femmes.
+
+Les restrictions migratoires américaines de 1924, les hiérarchies coloniales et les difficultés de nombreux producteurs agricoles bornent ces ouvertures. Le retournement financier de 1929 révèle la fragilité du crédit. **Les « années folles » désignent une expérience transnationale de certains milieux urbains et une puissante mémoire culturelle, dont la géographie et le rythme restent profondément sélectifs.**
+
+### Q136
+
+**Monde rural et transformations de la société française au XXe siècle**
+
+#### Solution
+
+Au cours du XXe siècle, la France cesse d’être majoritairement rurale et les agriculteurs deviennent très minoritaires. Comment les campagnes ont-elles participé à la transformation de la société tout en changeant de population et de fonctions ?
+
+Vers 1900, les sociétés villageoises réunissent exploitants, ouvriers agricoles, artisans et commerçants. L’école, le service militaire, le chemin de fer et les marchés nationaux multiplient les liens avec les villes. Les mobilisations viticoles de 1907 montrent la capacité des campagnes à peser sur l’État. La guerre de 1914-1918 éprouve profondément les familles rurales et donne aux femmes des responsabilités nouvelles dans les exploitations.
+
+Le recensement de 1931 marque le basculement vers une population majoritairement urbaine. Après 1945, motorisation, remembrement et spécialisation élèvent la productivité. Les lois d’orientation agricole de 1960 et 1962 et la politique agricole commune encouragent l’investissement. La main-d’œuvre libérée alimente l’industrie et les services. L’agriculture familiale elle-même s’insère davantage dans le crédit, les coopératives et les filières agroalimentaires.
+
+À partir des années 1970, la périurbanisation et le tourisme redonnent des habitants ou des activités à certains espaces, tandis que d’autres vieillissent et perdent leurs services. Les conflits d’usage portent aussi sur l’eau, les paysages et les formes d’élevage. **Les campagnes ont contribué à l’urbanisation, à la consommation de masse et à l’essor du salariat. La fin du siècle dissocie plus fortement résidence rurale et profession agricole.**
+
+### Q137
+
+**La crise de 1929**
+
+#### Solution
+
+Les séances de panique d’octobre 1929 à Wall Street donnent leur date à une dépression mondiale. Comment un choc boursier américain a-t-il pu atteindre durablement la production, les échanges et les sociétés bien au-delà des États-Unis ?
+
+Les années 1920 associent diffusion des biens durables, crédit et hausse rapide des cours boursiers. L’endettement et les difficultés déjà sensibles dans l’agriculture rendent les revenus fragiles. Le retournement boursier appauvrit les détenteurs de titres et dégrade les anticipations. Entreprises et ménages ajournent leurs achats. Les faillites bancaires contractent le crédit et la chute des prix alourdit les dettes en termes réels.
+
+Le retrait des capitaux américains atteint l’Europe centrale, comme le montre la crise bancaire de 1931. La défense des parités dans l’étalon de change-or pousse de nombreux gouvernements à restreindre le crédit. Le recul des importations et le protectionnisme contractent les débouchés. La chute des prix des produits primaires frappe le café brésilien et les économies exportatrices déjà dépendantes de quelques marchés.
+
+Le chômage de masse transforme les rapports politiques. Le Royaume-Uni abandonne l’or en 1931. Aux États-Unis, le New Deal de Roosevelt en 1933 engage une réforme bancaire, des secours et des programmes de travaux. Les reprises demeurent inégales et la récession américaine de 1937-1938 en souligne la fragilité. **Le krach ouvre une crise systémique parce que dettes, institutions monétaires et interdépendances commerciales transmettent et prolongent le recul de la demande.**
+
+### Q138
+
+**Les sports en France au XXe siècle**
+
+#### Solution
+
+Du premier Tour de France en 1903 à la Coupe du monde de football organisée et remportée par la France en 1998, les compétitions deviennent des événements nationaux. La formation d’un public commun traduit-elle une démocratisation équivalente des pratiques ?
+
+Au début du siècle, les sociabilités de club distinguent les milieux qui disposent de temps et d’équipements. Patronages, associations ouvrières et sociétés de gymnastique associent pratiques corporelles et projets éducatifs concurrents. Le Tour, lancé par le journal *L’Auto*, fait connaître le territoire et vendre la presse. La popularité du spectacle dépasse déjà le recrutement des clubs.
+
+Dans l’entre-deux-guerres, le football se professionnalise en 1932. Le Front populaire, avec Léo Lagrange, favorise les loisirs de plein air et l’équipement sportif. Vichy entend ensuite discipliner la jeunesse par l’éducation physique. Après 1945, les fédérations, les municipalités et l’école élargissent la pratique. Les politiques d’équipement des années 1960 accompagnent la recherche de performances internationales.
+
+La télévision et les droits de retransmission accroissent la valeur marchande des grandes compétitions. Les pratiques féminines et les loisirs individuels progressent, mais les coûts, la division du temps libre et les réputations sexuées des disciplines entretiennent des écarts. La victoire de 1998 donne lieu à un récit d’intégration nationale. **Le sport est devenu un langage commun et une industrie du spectacle tout en restant un espace de différenciation sociale.**
+
+### Q139
+
+**Réfugiés, déplacés, exilés dans le monde de la fin de la Première Guerre mondiale au début des années 1990**
+
+#### Solution
+
+De l’effondrement des empires après 1918 aux guerres yougoslaves du début des années 1990, les États ont produit des déplacements massifs tout en construisant des catégories de protection. Dans quelle mesure ces protections répondent-elles à la diversité des départs forcés ?
+
+Les révolutions et les frontières nouvelles laissent des populations sans protection nationale. Le passeport Nansen créé en 1922 pour des réfugiés russes, puis étendu à d’autres groupes, permet de voyager sans restaurer une citoyenneté. L’échange obligatoire de populations entre Grèce et Turquie en 1923 lie étroitement nationalisation des territoires et déracinement. En 1939, l’internement de nombreux républicains espagnols en France révèle les limites de l’asile.
+
+Après 1945, rescapés des persécutions, anciens travailleurs forcés et populations allemandes expulsées d’Europe centrale connaissent des parcours différents. Le Haut-Commissariat des Nations unies pour les réfugiés et la convention de Genève de 1951 institutionnalisent la protection. Les déplacements liés à la partition de l’Inde en 1947 et l’exode palestinien de 1948 montrent pourtant que la sortie de guerre européenne n’épuise pas le phénomène.
+
+Le protocole de 1967 lève la borne temporelle initiale de la convention. Les départs du Vietnam après 1975, l’exil des Afghans à partir de 1979 et les guerres dans l’ex-Yougoslavie multiplient les situations d’accueil prolongé et les déplacements intérieurs. **L’internationalisation de la protection laisse subsister des écarts entre l’expérience du déracinement, le franchissement d’une frontière et l’obtention d’un statut.**
+
+### Q140
+
+**Socialismes et socialistes en France**
+
+#### Solution
+
+En 1899, la participation d’Alexandre Millerand à un gouvernement républicain divise les socialistes. En 1981, un socialiste accède à la présidence de la République. Comment la conquête du pouvoir a-t-elle transformé des courants qui voulaient changer l’ordre social ?
+
+La répression de la Commune de 1871 désorganise le mouvement ouvrier. Sa reconstruction voit coexister révolutionnaires, réformistes municipaux et défenseurs de l’autonomie syndicale. Jean Jaurès lie l’émancipation sociale à la défense de la République dans l’affaire Dreyfus. La création de la SFIO en 1905 unifie les forces socialistes sans épuiser la diversité ouvrière, comme le rappelle la charte d’Amiens de la CGT en 1906.
+
+L’Union sacrée de 1914 et la révolution russe mettent cette unité à l’épreuve. À Tours en 1920, la majorité rejoint la IIIe Internationale, tandis que Léon Blum défend le maintien de la SFIO. Avec le Front populaire en 1936, les grèves et l’exercice du gouvernement se combinent pour obtenir des réformes telles que les congés payés.
+
+Après la Libération, la concurrence communiste et le poids des guerres coloniales, notamment sous Guy Mollet en 1956, affaiblissent la SFIO. Le PS refondé autour de François Mitterrand à Épinay en 1971 privilégie l’union de la gauche. Aux nationalisations de 1982 succède le tournant de la rigueur en 1983. **L’accès au gouvernement donne au socialisme des moyens de réforme, tout en ravivant le conflit entre transformation sociale et gestion de l’économie.**
+
+### Q141
+
+**Le pétrole dans le monde depuis 1945**
+
+#### Solution
+
+En 1945, la rencontre entre Roosevelt et le roi Ibn Saoud à bord du *Quincy* symbolise l’importance croissante du Moyen-Orient. Comment le pétrole, moteur de la croissance mondiale, redistribue-t-il les rapports de puissance entre États et compagnies ?
+
+Après la guerre, les États-Unis restent un grand producteur, tandis que l’Europe occidentale et le Japon accroissent leurs importations. L’automobile, la pétrochimie et le chauffage diffusent la consommation de pétrole. De grandes compagnies intégrées maîtrisent concessions, transport, raffinage et distribution. La crise de Suez en 1956 rappelle la dépendance des approvisionnements envers les voies de circulation.
+
+Les pays producteurs veulent capter une part accrue de la rente. La nationalisation iranienne de 1951 se heurte aux intérêts britanniques. La création de l’OPEP à Bagdad en 1960 puis les prises de contrôle nationales modifient la négociation des prix. En 1973, la guerre du Kippour, les restrictions décidées par des producteurs arabes et la hausse des prix provoquent un premier choc. La révolution iranienne en 1979 en déclenche un second. Les pays importateurs connaissent des pressions inflationnistes et des déséquilibres extérieurs.
+
+Les économies d’énergie et l’essor de productions hors OPEP, notamment en mer du Nord, contribuent au contre-choc de 1986. L’invasion du Koweït en 1990 rappelle l’importance du Golfe. **L’interdépendance pétrolière donne un pouvoir aux producteurs, mais la diversification de l’offre et les adaptations des consommateurs rendent son exercice instable.**
+
+### Q142
+
+**Les femmes et le travail en France**
+
+#### Solution
+
+Lorsque les usines recrutent des femmes pendant la Grande Guerre, beaucoup travaillaient déjà ailleurs. Comment l’activité féminine, ancienne et souvent invisible, s’est-elle transformée en une présence durable dans le salariat sans mettre fin à la division sexuée du travail ?
+
+À la fin du XIXe siècle, les femmes travaillent dans les exploitations familiales, le service domestique, les ateliers et le textile. L’activité d’une épouse dans une ferme ou un commerce peut se confondre statistiquement avec l’aide familiale. Le modèle de la femme au foyer masque aussi le temps consacré aux enfants et à l’entretien du ménage. La loi de 1907 sur la libre disposition de son salaire par la femme mariée marque une étape de l’autonomie économique.
+
+La mobilisation de 1914 rend spectaculaire l’emploi des femmes dans des secteurs masculins. Les retours de guerre en limitent la pérennité, tandis que les bureaux et les services offrent de nouveaux débouchés. La crise des années 1930 et la politique familiale de Vichy réactivent les discours hostiles au travail des épouses.
+
+À partir des années 1960, scolarisation prolongée, essor du tertiaire et maîtrise accrue de la fécondité favorisent des carrières plus continues. La réforme de 1965 permet aux épouses d’exercer une profession sans l’autorisation du mari. Les lois de 1972 sur l’égalité de rémunération et de 1983 sur l’égalité professionnelle se heurtent à la ségrégation des métiers, au temps partiel et à l’inégal partage domestique. **L’autonomie par le salaire progresse plus vite que l’égalité dans l’organisation du travail productif et familial.**
+
+## Mathématiques
+
+La page 19 renvoie à l’annexe *Épreuve orale de mathématiques 2025, concours d’entrée à l’ENS de Lyon, Série Sciences économiques et sociales*. Le fascicule s’arrête à ce renvoi. Il ne contient ni planche, ni hypothèse mathématique, ni question à résoudre. **Aucun résultat de cette annexe ne peut être déduit du fascicule.**
+
+## Bilan
+
+Les 21 sujets d’économie et les 24 dossiers de sociologie confrontent des mécanismes à des situations observables, de la formation des prix à la reconnaissance d’une autorité. Les 59 titres de presse permettent un commentaire de leur formulation dans les cinq langues. Les six terrains géographiques articulent formes du relief, usages et circulations. Les 32 questions d’histoire montrent comment les changements d’échelle et de période modifient l’explication d’un même phénomène.
+
+Les valeurs de séries absentes, les propos précis des extraits et les détails cartographiques restent indéterminés. Les commentaires portent sur les informations effectivement disponibles pour chaque sujet.
