@@ -4,13 +4,15 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de la filière PSI (PSISI08), jeudi 5 mai 2016, 14 h – 18 h (**4 h**), calculatrices autorisées. Sujet de 20 pages (16 pages de texte et annexes, 4 pages de document réponse à rendre obligatoirement) consacré à la **bouée houlomotrice de type « Powerbuoy »** : un lest immergé fixe, amarré au fond marin, et un flotteur animé par la houle selon la verticale $\vec{z}$. Le mouvement relatif flotteur/lest actionne un vérin hydraulique ; l'huile débitée (rendue unidirectionnelle par des clapets anti-retour) alimente un moteur hydraulique à cylindrée variable qui entraîne une génératrice MADA distribuant l'énergie au réseau.
 
 **Découpage et notions mobilisées** — 34 questions en deux parties :
 
-- **Partie 3 — « Installer sur zone de production et entretenir » (Q1–Q5)** : statique du solide flottant (poussée d'Archimède, théorème du moment statique, barycentre), rôle des ballasts entre configuration horizontale (remorquage, bouée demie immergée) et verticale (production, lest émergé de 4 m), puis pulsation dominante de la houle à partir du tableau 1 (états de houle 1 à 4 : hauteur $H$, période $T$, puissance maximale).
+- **Partie 3 — « Installer sur zone de production et entretenir » (Q1–Q5)** : statique du solide flottant (poussée d'Archimède, théorème du moment statique, barycentre), rôle des ballasts entre configuration horizontale (remorquage, bouée demie immergée) et verticale (production, lest émergé de 4 m), puis bande passante utile et pulsation dominante de la houle à partir des relevés de la figure 7.
 - **Partie 4 — Production d'énergie** :
   - *4.3 Modélisation hydrodynamique du flotteur (Q6–Q10)* : PFD en translation verticale, masse additionnelle de radiation $A$, amortissements $B$ et $C$, équation du second ordre, fonction de transfert, forme canonique ($K$, $\xi$, $\omega_0$), diagramme de Bode, bande passante.
   - *4.4 Conversion d'énergie (Q11–Q13)* : schéma hydraulique à clapets (DR), théorème de l'énergie cinétique appliqué aux rotors, régime établi du moteur hydraulique, vitesse de rotation selon $\Delta P$.
@@ -20,7 +22,7 @@
 
 **Difficulté et gestion du temps** : 4 h pour 34 questions, soit environ 7 minutes par question. Les questions de calcul direct rapportent vite : Q6–Q8 (équation et paramètres), Q13, Q14–Q15, Q17, Q18, Q20–Q21, Q25–Q28. Les questions sur document réponse (Q9, Q11, Q16, Q19, Q22) demandent de préparer le tracé au brouillon. **Questions abordables à ne pas manquer** : Q6–Q8, Q13, Q14–Q15, Q17–Q18, Q20–Q21, Q25–Q28, Q31.
 
-**Limite de la source** : l'extraction texte ne contient pas les pages 5, 6 et le haut de la page 13 (images non OCRisées), ni les documents réponse, ni les figures 11 à 13, ni les annexes SysML. Les énoncés de **Q1–Q5, Q29 et Q30 sont absents** : ces questions sont traitées par la méthode et les réponses déductibles du texte extrait. Pour les questions appuyées sur des figures illisibles (Q11, Q16, Q19, Q22, Q23, Q32, Q33), la méthode est donnée et la réponse déductible indiquée ; rien n'est inventé (voir la revue).
+**Lectures graphiques** : plusieurs réponses reposent sur une lecture des figures 7, 11, 12 et 13 ou du document réponse (Q5, Q19, Q21 à Q23, Q28, Q29, Q33, Q34) ; les valeurs lues sont approchées.
 
 ## Partie 3 — « Installer sur zone de production et entretenir » : équilibres de la bouée
 
@@ -30,10 +32,27 @@ Données (figure 5) : $\rho = 1\,025$ kg·m⁻³ ; $m_1 = 35$ t, $V_1 = 123{,}15
 
 ### Q1
 > [!INDICATION]
-> L'énoncé de Q1 est absent de l'extraction texte (page 5 en image). Pour l'équilibre vertical en configuration remorquage, comparer la résultante des poussées d'Archimède au poids total : calculer la masse totale et le volume total, puis le volume immergé d'une bouée « demie immergée ».
+> Isoler la bouée entière. Deux familles d'actions extérieures : le poids de chaque partie (en $G_i$) et la poussée d'Archimède sur chaque partie (en $A_i$), avec un volume immergé $V_i/2$. Transporter chaque moment en $G_1$ par $\vec{M}_{G_1} = \overrightarrow{G_1P}\wedge\vec{R}$.
 
 #### Solution
-L'énoncé de Q1 ne figure pas dans l'extraction texte (page 5, image non OCRisée). Éléments déductibles de la section 3.1 (configuration horizontale, bouée demie immergée). Masse totale et volume total :
+Système isolé : la bouée entière (lest inférieur 1, lest supérieur 2, flotteur 3), à demie immergée : par symétrie autour de l'axe $(G_1,\vec{x})$, chaque partie a la moitié de son volume immergée. Actions extérieures : la pesanteur sur chaque partie (en $G_i$) et la poussée d'Archimède sur chaque partie (en $A_i$), seule action de l'eau retenue. Torseurs en $G_1$, avec $\overrightarrow{G_1G_i} = x_i\,\vec{x}$ ($x_1 = 0$, $x_2 = 21{,}52$ m, $x_3 = 31{,}60$ m) et $\vec{x}\wedge\vec{z} = -\vec{y}$ :
+
+$$
+\vec{R}_{\text{pes}\to i} = -m_i\, g\,\vec{z} \qquad \vec{M}_{G_1,\,\text{pes}\to i} = x_i\, m_i\, g\,\vec{y}
+$$
+
+$$
+\vec{R}_{\text{eau}\to i} = \rho\, g\,\frac{V_i}{2}\,\vec{z} \qquad \vec{M}_{G_1,\,\text{eau}\to i} = -x_i\,\rho\, g\,\frac{V_i}{2}\,\vec{y}
+$$
+
+Les moments des poussées ne dépendent pas des $l_i$ : $\overrightarrow{G_iA_i} = l_i\,\vec{z}$ est colinéaire à la poussée.
+
+### Q2
+> [!INDICATION]
+> Vérifier les deux équations de la statique : résultante nulle (poids total contre poussée totale) et moment nul en $G_1$, ou, ce qui revient au même, centre de gravité et centre de poussée à la même abscisse.
+
+#### Solution
+Résultante. Masse totale et volume total :
 
 $$
 m = m_1+m_2+m_3 = 35+120+25 = 180\ \text{t}
@@ -55,17 +74,9 @@ $$
 P = m\, g = 180\,000 \times 9{,}81 = 1{,}766\times 10^{6}\ \text{N}
 $$
 
-**L'équilibre vertical (résultante nulle) est vérifié** : on a exactement $\rho V/2 = 1\,025 \times 175{,}61 \approx 180\,000$ kg $= m$, la bouée est bien demie immergée à l'équilibre en configuration remorquage.
+**La résultante est nulle** : on a $\rho V/2 = 1\,025 \times 175{,}61 \approx 180\,000$ kg $= m$, la bouée est bien demie immergée à l'équilibre en configuration remorquage.
 
-> [!METHODE]
-> Pour tout problème de flotteur : écrire d'abord $\Pi = \rho g V_{imm}$ et $P = mg$, l'égalité des deux donne le volume immergé (et réciproquement).
-
-### Q2
-> [!INDICATION]
-> Énoncé absent (page 5, image). Déductible : la position du centre de gravité global se calcule par barycentre des trois masses $m_1, m_2, m_3$ connaissant $G_1G_2$ et $G_1G_3$.
-
-#### Solution
-Énoncé absent (page 5, image). Déductible : position du centre de gravité global $G$ de la bouée le long de $\vec{x}$ :
+Moment. Le poids total s'applique au centre de gravité global $G$, d'abscisse comptée depuis $G_1$ le long de $\vec{x}$ :
 
 $$
 \overrightarrow{G_1G} = \frac{m_2\,\overrightarrow{G_1G_2} + m_3\,\overrightarrow{G_1G_3}}{m_1+m_2+m_3}
@@ -75,46 +86,73 @@ $$
 x_G = \frac{120 \times 21{,}52 + 25 \times 31{,}60}{180} = \frac{3\,372{,}4}{180} \approx 18{,}73\ \text{m}
 $$
 
-**Le centre de gravité global est à $x_G \approx 18{,}73$ m de $G_1$** (déductible ; l'énoncé exact de Q2, portant vraisemblablement sur les poussées par partie et les $l_i$, est en image non OCRisée).
+La poussée totale s'applique au centre de poussée, d'abscisse :
+
+$$
+x_C = \frac{V_2 \times 21{,}52 + V_3 \times 31{,}60}{V_1+V_2+V_3} = \frac{62{,}20 \times 21{,}52 + 165{,}87 \times 31{,}60}{351{,}22} \approx 18{,}73\ \text{m}
+$$
+
+$x_C = x_G$ : poids et poussée, opposés et de même intensité, ont la même droite d'action. Le moment résultant en $G_1$, $\bigl[x_2(m_2 - \rho V_2/2) + x_3(m_3 - \rho V_3/2)\bigr]\, g\,\vec{y}$, vaut environ $1{,}3\times 10^{3}$ N·m, négligeable devant chacun de ses deux termes ($1{,}86\times 10^{7}$ N·m). **Résultante et moment sont nuls (aux arrondis des données) : la bouée est complètement en équilibre**, à demie immergée et à l'horizontale.
+
+> [!METHODE]
+> Équilibre d'un corps flottant : deux conditions, $\Pi = P$ (résultante) et centres de gravité et de poussée sur une même verticale (moment).
 
 > [!PIEGE]
 > Ne pas oublier la masse $m_1$ au dénominateur du barycentre : on prend $G_1$ comme origine, donc $x_{G_1} = 0$.
 
 ### Q3
 > [!INDICATION]
-> Énoncé absent (page 5, image). Pour l'équilibre en rotation (horizontalité), appliquer le théorème du moment statique : la somme des moments des trois poussées d'Archimède doit être nulle (moment du poids nul en $G$).
+> Le lest se compose de la partie inférieure (entièrement immergée) et du cylindre supérieur, dont 4 m émergent. Retrancher de $V_1 + V_2$ le volume du tronçon émergé, puis appliquer $\Pi = \rho g V_{imm}$.
 
 #### Solution
-Énoncé absent (page 5, image). Méthode pour les questions d'équilibre en rotation de la section 3.1 : théorème du moment statique (par exemple en $G$) — la somme des moments des trois poussées d'Archimède, appliquées en $A_1, A_2, A_3$ avec $\overrightarrow{G_iA_i} = l_i\,\vec{z}$, doit être nulle (le moment du poids en $G$ est nul). Les $l_i$ se déduisent de la géométrie « demie immergée » de chaque partie (volumes immergés $V_i/2$ et centres de poussée des demi-volumes), figure 5 en image non OCRisée. Réponse déductible : à l'équilibre horizontal, le centre de poussée global est sur la verticale de $G$, soit à l'abscisse $x_G \approx 18{,}73$ m.
+Configuration verticale : la partie inférieure du lest est entièrement immergée ; la partie supérieure, cylindre de diamètre $d_2$, émerge de 4 m. Volume immergé du lest :
+
+$$
+V_{imm} = V_1 + V_2 - \frac{\pi d_2^2}{4}\times 4 = 123{,}15 + 62{,}20 - 7{,}07 = 178{,}28\ \text{m}^3
+$$
+
+$$
+\boxed{\Pi_{lest} = \rho\, g\, V_{imm} = 1\,025 \times 9{,}81 \times 178{,}28 \approx 1{,}79\times 10^{6}\ \text{N}}
+$$
+
+La poussée est verticale ascendante (selon $+\vec{z}$).
 
 ### Q4
 > [!INDICATION]
-> Énoncé absent (section 3.2, page 5, image). En configuration verticale, les ballasts se remplissent partiellement d'eau de mer : écrire l'équilibre vertical poussée = poids total + poids de l'eau de ballast, et la condition de moment nul.
+> Isoler le lest seul (avec l'eau des ballasts) : la glissière verticale ne transmet aucun effort selon $\vec{z}$, le flotteur n'intervient donc pas. Écrire la résultante statique sur $\vec{z}$ : poussée de Q3 = poids du lest + poids de l'eau.
 
 #### Solution
-Énoncé absent (section 3.2, page 5, image). Méthode pour la configuration verticale (production) : équilibre du lest émergé de 4 m, ballasts partiellement remplis d'eau de mer. Bilan vertical (poussée d'Archimède sur le volume immergé = poids total + poids de l'eau de ballast) :
+Système isolé : le lest (parties 1 et 2) avec l'eau des ballasts. Le flotteur agit par une liaison glissière de direction $\vec{z}$, supposée parfaite : il ne transmet aucun effort selon $\vec{z}$. Théorème de la résultante statique en projection sur $\vec{z}$, avec $V_e$ le volume d'eau des ballasts (logé dans la partie inférieure, il alourdit le lest sans changer le volume déplacé) :
 
 $$
-\rho\, g\, V_{imm} = \bigl(m + \rho\, V_{rempli}\bigr)\, g
+\rho\, g\, V_{imm} - (m_1+m_2)\, g - \rho\, V_e\, g = 0
 $$
 
-avec $V_b = 30{,}00$ m³ (volume total des ballasts) et la condition de moment nul (alignement du centre de poussée et du centre de gravité global sur la verticale). L'émergence de 4 m du lest supérieur (cylindre de diamètre $d_2 = 1{,}5$ m) correspond à un volume émergé $\pi (d_2/2)^2 \times 4 \approx 7{,}07$ m³ ; l'eau de ballast compense l'excès de poussée correspondant. Les valeurs numériques exactes se lisent sur la figure 6 (image non OCRisée) : la capacité des ballasts ($V_b = 30$ m³) se valide en écrivant l'équation ci-dessus.
+$$
+\boxed{V_e = V_{imm} - \frac{m_1+m_2}{\rho} = 178{,}28 - \frac{155\,000}{1\,025} \approx 27{,}1\ \text{m}^3}
+$$
+
+**$V_e \approx 27{,}1$ m³ $< V_b = 30{,}00$ m³** : les ballasts, remplis à 90 % environ, suffisent ; leur capacité est validée.
 
 > [!METHODE]
 > Ballast = masse d'eau embarquée : au bilan vertical, l'eau de ballast compte dans le poids mais pas dans le volume déplacé (elle est à l'intérieur de la coque).
 
 ### Q5
 > [!INDICATION]
-> Énoncé absent (section 4.1, page 6, image). Q10 cite Q5 : elle détermine la pulsation dominante $\omega_n$ de la houle. Le tableau 1 donne hauteur, période et puissance maximale des 4 états de houle : l'état dominant est celui de puissance maximale ; $\omega = 2\pi/T$.
+> Sur l'histogramme des périodes (figure 7), relever les périodes qui comptent au moins 50 relevés, puis convertir par $\omega = 2\pi/T$ : la plus grande période donne $\omega_{min}$. La pulsation dominante correspond à la période la plus fréquente.
 
 #### Solution
-Énoncé absent (section 4.1, page 6, image). Q5 est citée en Q10 : elle détermine la **pulsation dominante $\omega_n$ de la houle**. Déductible du tableau 1 : l'état de houle dominant est celui de puissance maximale, l'état 4 ($H = 4{,}0$ m, $T = 14{,}0$ s, $P_{max} = 376{,}9$ kW), d'où :
+Lecture de la figure 7 (section 4.1, répartition des 1 480 relevés par période) : les périodes comptant au moins 50 relevés vont de 8 s à 14 s (la barre isolée de 3 s reste juste sous 50). Avec $\omega = 2\pi/T$ :
 
 $$
-\omega_n = \frac{2\pi}{T} = \frac{2\pi}{14{,}0} \approx 0{,}449\ \text{rad}\cdot\text{s}^{-1}
+\omega_{min} = \frac{2\pi}{14} \approx 0{,}45\ \text{rad}\cdot\text{s}^{-1} \qquad \omega_{max} = \frac{2\pi}{8} \approx 0{,}79\ \text{rad}\cdot\text{s}^{-1}
 $$
 
-(valeur déductible, à confirmer sur l'énoncé image de Q5).
+La période la plus fréquente est $T = 12$ s (environ 375 relevés), période nominale du diagramme des exigences :
+
+$$
+\boxed{\omega_n = \frac{2\pi}{12} \approx 0{,}52\ \text{rad}\cdot\text{s}^{-1}}
+$$
 
 #### Compléments de cours — Partie 3 (statique du flottant)
 
@@ -130,7 +168,7 @@ $$
 
 Cette sous-partie met en équation le mouvement vertical du flotteur sous la houle. **Rappel de cours** : PFD sur un solide en translation : $m\,\ddot{z} = \sum F_z$ ; la houle linéaire décompose l'action de l'eau en trois termes (hydrostatique, excitation, radiation) ; la transformée de Laplace (conditions de Heaviside) transforme l'équation différentielle en équation algébrique, d'où la fonction de transfert ; forme canonique du second ordre $H(p) = \dfrac{K}{1 + \frac{2\xi}{\omega_0}p + \frac{p^2}{\omega_0^2}}$ ; diagramme de Bode asymptotique (paliers et pentes de $-20$ dB/décade par pôle).
 
-Données (tableau 2) : $S = 12{,}58$ m² ; $m + A = 53$ t ; $B = 80$ kN/(m·s⁻¹) ; $C_{max} = 100$ kN/(m·s⁻¹). Actions sur le flotteur (translation selon $\vec{z}$, lest fixe) : $\vec{f}_{hs}(t) = -\rho g S\, z(t)\,\vec{z}$ (poids + poussée autour de $z=0$) ; $\vec{f}_e(t) = -\rho g S\, \frac{H}{2}\sin(\omega t)\,\vec{z}$ ; $\vec{f}_r(t) = -A\,\ddot{z}(t)\,\vec{z} - B\,\dot{z}(t)\,\vec{z}$ ; $\vec{f}_v(t) = -C\,\dot{z}(t)\,\vec{z}$.
+Données (tableau 2) : $S = 12{,}58$ m² ; $m + A = 53$ t ; $B = 80$ kN/(m·s⁻¹) ; $C_{min} = 100$ kN/(m·s⁻¹). Actions sur le flotteur (translation selon $\vec{z}$, lest fixe) : $\vec{f}_{hs}(t) = -\rho g S\, z(t)\,\vec{z}$ (poids + poussée autour de $z=0$) ; $\vec{f}_e(t) = -\rho g S\, \frac{H}{2}\sin(\omega t)\,\vec{z}$ ; $\vec{f}_r(t) = -A\,\ddot{z}(t)\,\vec{z} - B\,\dot{z}(t)\,\vec{z}$ ; $\vec{f}_v(t) = -C\,\dot{z}(t)\,\vec{z}$.
 
 ### Q6
 > [!INDICATION]
@@ -178,13 +216,13 @@ $$
 
 ### Q8
 > [!INDICATION]
-> Mettre $H_{BF}(p)$ sous forme canonique en divisant numérateur et dénominateur par $a_0$ : $K = 1/a_0$, $\omega_0^2 = a_0/a_2$, $2\xi/\omega_0 = a_1/a_0$. Prendre $C = C_{max} = 100$ kN/(m·s⁻¹).
+> Mettre $H_{BF}(p)$ sous forme canonique en divisant numérateur et dénominateur par $a_0$ : $K = 1/a_0$, $\omega_0^2 = a_0/a_2$, $2\xi/\omega_0 = a_1/a_0$. Prendre $C = C_{min} = 100$ kN/(m·s⁻¹).
 
 > [!INDICATION]
 > Calculer $K$, $\omega_0$, $\xi$ numériquement et conclure sur le régime (périodique si $\xi<1$, apériodique si $\xi>1$).
 
 #### Solution
-Forme canonique $H_{BF}(p) = \dfrac{K}{1 + \frac{2\xi}{\omega_0}p + \frac{p^2}{\omega_0^2}}$, avec $C = C_{max} = 100$ kN/(m·s⁻¹), donc $a_1 = B + C = 1{,}80\times 10^{5}$ N·s/m :
+Forme canonique $H_{BF}(p) = \dfrac{K}{1 + \frac{2\xi}{\omega_0}p + \frac{p^2}{\omega_0^2}}$, avec $C = C_{min} = 100$ kN/(m·s⁻¹), donc $a_1 = B + C = 1{,}80\times 10^{5}$ N·s/m :
 
 $$
 K = \frac{1}{a_0} = \frac{1}{1{,}26495\times 10^{5}} \approx 7{,}91\times 10^{-6}\ \text{m}\cdot\text{N}^{-1}
@@ -228,16 +266,16 @@ Diagramme asymptotique de gain (à tracer sur le DR, image) : palier à 0 dB jus
 > La bande passante à $-6$ dB est l'intervalle des pulsations où $|H_{BF}(j\omega)| \geq 0{,}5\,K$. Poser $u = (\omega/\omega_0)^2$ et résoudre $(1-u)^2 + 4\xi^2 u = 4$.
 
 > [!INDICATION]
-> Comparer la borne supérieure de la bande à la pulsation dominante $\omega_n$ de Q5 (déductible : état 4 du tableau 1, $T = 14$ s).
+> Comparer la borne supérieure de la bande à la pulsation dominante $\omega_n$ de Q5 ($T = 12$ s).
 
 #### Solution
-Bande passante à $-6$ dB : fréquences où $|H_{BF}(j\omega)| = 0{,}5\,K$, soit $(1-u)^2 + 4\xi^2 u = 4$ avec $u = (\omega/\omega_0)^2$, ce qui donne $u \approx 0{,}817$ :
+Bande passante à $-6$ dB : fréquences où $|H_{BF}(j\omega)| = 0{,}5\,K$, soit $(1-u)^2 + 4\xi^2 u = 4$ avec $u = (\omega/\omega_0)^2$, ce qui donne $u \approx 0{,}82$ :
 
 $$
-\omega_{BP} = \omega_0\sqrt{0{,}817} \approx 1{,}40\ \text{rad}\cdot\text{s}^{-1}
+\omega_{BP} = \omega_0\sqrt{0{,}82} \approx 1{,}40\ \text{rad}\cdot\text{s}^{-1}
 $$
 
-**Bande passante à $-6$ dB : environ $[0\,;\,1{,}40]$ rad/s** (à faire apparaître sur le DR, image). La pulsation dominante $\omega_n \approx 0{,}449$ rad/s (Q5) est bien à l'intérieur de cette bande : **le système capte efficacement l'énergie de la houle à la pulsation dominante**.
+**Bande passante à $-6$ dB : environ $[0\,;\,1{,}40]$ rad/s** (à faire apparaître sur le DR, image). La pulsation dominante $\omega_n \approx 0{,}52$ rad/s et toute la bande $[0{,}45\,;\,0{,}79]$ rad/s de Q5 sont à l'intérieur de cette bande (atténuation d'environ 1,3 dB à $\omega_n$) : **le système capte efficacement l'énergie de la houle à la pulsation dominante**.
 
 #### Compléments de cours — Partie 4.3 (flotteur soumis à la houle)
 
@@ -284,7 +322,7 @@ $$
 E_c = \frac{1}{2} J\,\omega_m^2(t)
 $$
 
-Puissances : puissance hydraulique reçue par le moteur $P_h = Q_m\,\Delta P = x_m D_m \omega_m \Delta P$ ; puissance du couple résistant de la génératrice $P_g = C_g\,\omega_m = -f_{couple}\,\omega_m^2$. Théorème de l'énergie cinétique ($dE_c/dt = P_h + P_g$) :
+Puissances : puissance hydraulique reçue par le moteur $P_h = Q_m\,\Delta P = x_m D_m \omega_m \Delta P$ ; puissance du couple résistant de la génératrice $P_g = C_g\,\omega_m = -f_{couple}\,\omega_m^2$. Puissances intérieures nulles (ensemble rigide) ; liaison pivot avec le bâti supposée parfaite (puissance nulle). Théorème de l'énergie cinétique dans le référentiel lié au lest, supposé galiléen ($dE_c/dt = P_h + P_g$) :
 
 $$
 J\,\omega_m\,\frac{d\omega_m}{dt} = x_m D_m \Delta P\,\omega_m - f_{couple}\,\omega_m^2
@@ -304,7 +342,7 @@ $$
 > En régime établi, $d\omega_m/dt = 0$ : isoler $\omega_m = x_m D_m \Delta P/f_{couple}$. Avec $x_m = 1$ et $f_{couple} = 0{,}19$ (couple maximal), calculer $\omega_m$ pour $\Delta P = 30$ et $120$ bars (convertir en Pa : 1 bar = $10^5$ Pa), puis en tr/min ($N = 60\omega/2\pi$).
 
 > [!INDICATION]
-> Comparer la plage obtenue à la vitesse nominale de la génératrice (diagramme d'exigences, annexe 1b, image : usuellement 1 500 tr/min).
+> Comparer la plage obtenue à la vitesse nominale exigée (1 500 tr/min, exigence 1.1.4.1.2) : est-elle tenue quelle que soit $\Delta P$ ?
 
 #### Solution
 En régime établi ($d\omega_m/dt = 0$), avec $x_m = 1$ et $f_{couple} = 0{,}19$ N·m/(rad·s⁻¹) :
@@ -325,7 +363,7 @@ $$
 \omega_{m,max} = \frac{9{,}55\times 10^{-6} \times 1{,}2\times 10^{7}}{0{,}19} \approx 603{,}2\ \text{rad/s} \approx 5\,760\ \text{tr/min}
 $$
 
-**Plage de vitesse en régime établi : $[1\,440\,;\,5\,760]$ tr/min.** La vitesse nominale usuelle de la génératrice (1 500 tr/min ; valeur sur le diagramme d'exigences, annexe 1b, image non OCRisée) est atteinte pour $\Delta P \approx 31$ bars : **l'exigence de vitesse nominale est respectée** (elle appartient à la plage atteignable).
+**Plage de vitesse en régime établi : $[1\,440\,;\,5\,760]$ tr/min.** L'exigence 1.1.4.1.2 impose une vitesse nominale de 1 500 tr/min : elle n'est obtenue que pour $\Delta P \approx 31$ bars, et la vitesse monte à près de quatre fois cette valeur à 120 bars. **À cylindrée fixe, l'exigence de vitesse nominale n'est pas respectée** : il faut asservir la vitesse en agissant sur $x_m$.
 
 > [!PIEGE]
 > Conversion d'unités : 1 bar = $10^5$ Pa et $N\,[\text{tr/min}] = \dfrac{60}{2\pi}\omega\,[\text{rad/s}] \approx 9{,}55\,\omega$. Ici, $D_m = 60$ cm³/tour $= 60\times 10^{-6}/(2\pi)$ m³/rad $= 9{,}55\times 10^{-6}$ m³/rad.
@@ -403,7 +441,7 @@ Schéma-bloc du DR (image) complété à partir de Q12 : en Laplace (conditions 
              └───────────────────────────────────────────────────────────────────────── fcouple ←┘
 ```
 
-avec $\varepsilon(p) = \Omega_{m,cons}(p) - \Omega_m(p)$ et $\Omega_m(p) = \bigl(X_m(p)\,D_m\,\Delta P - f_{couple}\,\Omega_m(p)\bigr)/(J p)$ : la f.c.e.m. de charge $-f_{couple}\,\Omega_m$ se reboucle sur le sommateur d'entrée du bloc $1/(Jp)$.
+Dans la zone en pointillés : bloc d'entrée $D_m\,\Delta P$, sommateur (signe $+$ sur la chaîne directe, signe $-$ sur le retour), bloc direct $\dfrac{1}{J p}$ et bloc de retour $f_{cg}$, avec $\varepsilon(p) = \omega_{mc}(p) - \omega_m(p)$ et $\Omega_m(p) = \bigl(X_m(p)\,D_m\,\Delta P - f_{couple}\,\Omega_m(p)\bigr)/(J p)$ : le couple résistant de la génératrice $-f_{couple}\,\Omega_m$ se reboucle sur le sommateur d'entrée du bloc $1/(Jp)$.
 
 ### Sous-partie 4.4.2 — Asservissement en vitesse du moteur hydraulique (Q17–Q24)
 
@@ -450,7 +488,7 @@ $$
 > La FTBO de Q17 ne contient pas d'intégrateur : le système est de classe 0. Pour un échelon unitaire, l'écart statique vaut $\varepsilon_s = 1/(1+FTBO(0))$. Calculer avec $K_{BO} \approx 503$.
 
 > [!INDICATION]
-> Conclure : un écart non nul n'est pas conforme à une exigence de précision stricte ; le terme $K_i/p$ du PI ajoute un intégrateur (classe 1) et annule l'écart statique.
+> Conclure : l'exigence 1.1.4.1.1 demande un écart statique nul ; le terme $K_i/p$ du PI ajoute un intégrateur (classe 1) et annule l'écart statique.
 
 #### Solution
 Système de classe 0 (pas d'intégrateur dans la FTBO) : pour un échelon unitaire de consigne de vitesse, l'écart statique vaut :
@@ -459,7 +497,7 @@ $$
 \boxed{\varepsilon_s = \frac{1}{1+FTBO(0)} = \frac{1}{1+K_{BO}} = \frac{1}{503{,}6} \approx 1{,}99\times 10^{-3} \approx 0{,}2\ \%}
 $$
 
-L'écart statique n'est pas nul. Si l'exigence de précision (diagramme d'exigences, annexe 1b, image non OCRisée) impose un écart nul ou très inférieur à 0,2 %, le système non corrigé n'est pas conforme. **Le correcteur PI apporte un intégrateur (terme $K_i/p$) qui passe le système en classe 1 et annule l'écart statique.**
+L'écart statique n'est pas nul, alors que l'exigence 1.1.4.1.1 impose un écart statique nul pour une consigne en échelon : **le système non corrigé n'est pas conforme**. **Le correcteur PI apporte un intégrateur (terme $K_i/p$) qui passe le système en classe 1 et annule l'écart statique.**
 
 > [!METHODE]
 > Classe d'un système = nombre de pôles nuls de la FTBO. Écart statique en échelon : classe 0 → $1/(1+K_{BO})$ ; classe ≥ 1 → 0. C'est la justification systématique d'un correcteur PI.
@@ -472,7 +510,7 @@ L'écart statique n'est pas nul. Si l'exigence de précision (diagramme d'exigen
 > Marge de phase $M_\varphi = 180° + \varphi(\omega_{c0})$ ; marge de gain $MG = -G_{dB}(\omega_{-180°})$. Ici deux pôles réels : la phase tend vers $-180°$ seulement à gain nul → MG infinie ; la marge de phase se calcule en $\omega_{c0}$.
 
 #### Solution
-Tracé de Bode de la FTBO non corrigée donné sur le DR Q19 (image ; $\Delta P = 100$ bars, $K_c = 1$, $K_i = 0$). Par le calcul, la pulsation de coupure à 0 dB $\omega_{c0}$ vérifie $|FTBO(j\omega_{c0})| = 1$ :
+Sur le DR Q19, le gain coupe 0 dB vers $\omega_{c0} \approx 20$ rad/s, où la phase vaut environ $-154°$ (tracés : verticale en $\omega_{c0}$, puis écart de la phase à $-180°$). Le calcul confirme la lecture, avec $|FTBO(j\omega_{c0})| = 1$ :
 
 $$
 \omega_{c0} \approx 20{,}7\ \text{rad/s}
@@ -488,22 +526,22 @@ $$
 \boxed{M_\varphi \approx 180° - 154° = 26°}
 $$
 
-Marge de gain : la phase ne vaut $-180°$ que pour $\omega \to \infty$, où le gain tend vers 0 : **MG $= +\infty$ en théorie** (très grande sur le tracé réel ; à lire sur le DR). Avec une exigence de stabilité usuelle $M_\varphi \geq 45°$ (diagramme d'exigences, image), **la marge de phase est insuffisante : le système non corrigé n'est pas conforme**, d'où la correction PI.
+Marge de gain : la phase ne vaut $-180°$ que pour $\omega \to \infty$, où le gain tend vers 0 : **MG $= +\infty$ en théorie** (très grande sur le tracé réel ; à lire sur le DR). L'exigence 1.1.4.1.3 impose $M_\varphi > 45°$ : **la marge de phase est insuffisante : le système non corrigé n'est pas conforme**, d'où la correction PI.
 
 > [!PIEGE]
 > Ne pas confondre marge de phase (lue à $\omega_{c0}$, gain 0 dB) et marge de gain (lue à $\omega_{-180°}$). Un système à deux pôles réels a une marge de gain théoriquement infinie : la contrainte vient de la marge de phase.
 
 ### Q20
 > [!INDICATION]
-> Mettre $C(p) = K_c + K_i/p$ sous la forme $\dfrac{K(1+\tau_c p)}{p}$ : factoriser par $K_c$.
+> Mettre $C(p) = K_c + K_i/p$ sous la forme $\dfrac{K(1+\tau_c p)}{p}$ : réduire au même dénominateur, puis factoriser par $K_i$.
 
 #### Solution
 $$
-C(p) = K_c + \frac{K_i}{p} = K_c\,\frac{1 + \frac{K_i}{K_c}\,p}{p}
+C(p) = K_c + \frac{K_i}{p} = \frac{K_i + K_c\,p}{p} = K_i\,\frac{1 + \frac{K_c}{K_i}\,p}{p}
 $$
 
 $$
-\boxed{C(p) = K\,\frac{1+\tau_c p}{p} \quad \text{avec} \quad K = K_c \ \text{et} \ \tau_c = \frac{K_i}{K_c}}
+\boxed{C(p) = K\,\frac{1+\tau_c p}{p} \quad \text{avec} \quad K = K_i \ \text{et} \ \tau_c = \frac{K_c}{K_i}}
 $$
 
 ### Q21
@@ -514,11 +552,11 @@ $$
 La pulsation de coupure à 0 dB de la FTBO non corrigée vaut $\omega_{c0} \approx 20{,}7$ rad/s (Q19) ; une décade avant :
 
 $$
-\omega_c = \frac{\omega_{c0}}{10} \approx 2{,}07\ \text{rad/s}
+\omega_c = \frac{\omega_{c0}}{10} \approx 2\ \text{rad/s}
 $$
 
 $$
-\boxed{\tau_c = \frac{1}{\omega_c} \approx 0{,}48\ \text{s}}
+\boxed{\tau_c = \frac{1}{\omega_c} \approx 0{,}5\ \text{s}}
 $$
 
 > [!METHODE]
@@ -526,30 +564,30 @@ $$
 
 ### Q22
 > [!INDICATION]
-> Sur le tracé de Bode obtenu pour $K = 1$ (DR Q22), lire la marge de phase requise $M_{\varphi,req}$ sur le diagramme d'exigences (annexe 1b, image) ; repérer la pulsation $\omega_1$ où la phase du tracé $K=1$ vaut $-180° + M_{\varphi,req}$ ; régler le gain $K$ pour que 0 dB soit atteint en $\omega_1$.
+> La marge de phase exigée est de 45° (exigence 1.1.4.1.3). Sur le tracé obtenu pour $K = 1$ (DR Q22), repérer la pulsation $\omega_1$ où la phase vaut $-135°$, y lire le gain, puis choisir $K$ pour ramener ce gain à 0 dB.
 
 > [!INDICATION]
-> Alors $K = 1/|FTBO_{K=1}(j\omega_1)|$, $K_c = K$ et $K_i = K_c\tau_c$ avec le $\tau_c$ de Q21.
+> Alors $K = 1/|FTBO_{K=1}(j\omega_1)|$, puis $K_i = K$ et $K_c = K\tau_c$ (Q20) avec le $\tau_c$ de Q21.
 
 #### Solution
-Méthode (DR Q22, image ; tracé obtenu pour $K = 1$) : la FTBO corrigée vaut $\dfrac{K(1+\tau_c p)}{p} \times \dfrac{K_{mh} D_m \Delta P}{(1+\tau_{mh} p)(1+\tau_m p)}$. On lit sur le diagramme d'exigences (annexe 1b, image) la marge de phase requise $M_{\varphi,req}$ ; on repère sur le tracé $K = 1$ la pulsation $\omega_1$ telle que $\varphi(j\omega_1) = -180° + M_{\varphi,req}$ ; on règle $K$ pour que le gain vaille 1 (0 dB) en $\omega_1$ :
+Méthode (DR Q22, image ; tracé obtenu pour $K = 1$) : la FTBO corrigée vaut $\dfrac{K(1+\tau_c p)}{p} \times \dfrac{K_{mh} D_m \Delta P}{(1+\tau_{mh} p)(1+\tau_m p)}$. L'exigence 1.1.4.1.3 impose $M_\varphi > 45°$ : on repère sur la courbe de phase la pulsation $\omega_1$ où $\varphi = -180° + 45° = -135°$, sur la branche descendante, soit $\omega_1 \approx 9$ rad/s ; le gain y vaut environ $+18$ dB pour $K = 1$. On translate la courbe de gain de $-18$ dB pour que 0 dB soit atteint en $\omega_1$ :
 
 $$
-K = \frac{1}{|FTBO_{K=1}(j\omega_1)|}
+K = \frac{1}{|FTBO_{K=1}(j\omega_1)|} = 10^{-18/20} \approx 0{,}13
 $$
 
 $$
-\boxed{K_c = K \qquad K_i = K_c\,\tau_c = K\,\tau_c}
+\boxed{K_i = K \approx 0{,}13 \qquad K_c = K\,\tau_c \approx 0{,}06}
 $$
 
-(Valeurs numériques lues sur le DR Q22, image non OCRisée ; à titre de cohérence, la figure 11 est donnée pour $K_c = 0{,}06$ et $K_i = 0{,}12$, soit $K = 0{,}06$ et $\tau_c = 2$ s.)
+Ces valeurs, obtenues par lecture graphique, s'accordent avec celles retenues pour la figure 11 ($K_c = 0{,}06$, $K_i = 0{,}12$, soit $K = 0{,}12$ et $\tau_c = 0{,}5$ s). Remarque : le tracé fourni présente sa remontée de phase dès 0,5 rad/s environ, plus tôt que ne le donnerait $\tau_c = 0{,}5$ s ; la lecture demandée se fait sur le tracé tel qu'il est donné.
 
 ### Q23
 > [!INDICATION]
-> Lire la figure 11 (image) : allure de la réponse indicielle de $x_m(t)$ (montée, dépassement, valeur établie 0,31). Quel composant réel limite la commande de cylindrée ?
+> Lire sur la figure 11 les valeurs extrêmes de $x_m(t)$ pendant le transitoire et les comparer à l'intervalle physique $x_m \in [0{,}1\,;\,1]$ du tableau 3.
 
 #### Solution
-La courbe $x_m(t)$ de la figure 11 (image) est une réponse indicielle : montée rapide avec un léger dépassement, puis régime établi à **$x_m = 0{,}31$**, valeur inférieure à 1 (saturation non atteinte), atteinte en quelques secondes. **Élément à ajouter dans le schéma-bloc pour représenter le comportement réel : un bloc de saturation limitant la commande $x_m$ à l'intervalle $[0\,;\,1]$** (la cylindrée varie de 0 à $D_m$, donc $x_m \in [0\,;\,1]$).
+La courbe $x_m(t)$ de la figure 11 présente un pic à environ 22 vers 0,1 s, puis un passage par des valeurs négatives (environ $-3$ vers 0,5 s), avant de se stabiliser à $x_m = 0{,}31$ en 2 s environ. Or le facteur de commande est physiquement borné : $x_m \in [0{,}1\,;\,1]$ (tableau 3). Le régime transitoire calculé par le modèle linéaire n'est donc pas réaliste ; seule la valeur finale l'est. **Élément à ajouter dans le schéma-bloc : une saturation limitant $x_m$ à l'intervalle $[0{,}1\,;\,1]$** (non-linéarité placée sur la commande de cylindrée, en sortie de $H_{mh}$).
 
 > [!METHODE]
 > Toute commande physique bornée doit apparaître dans le schéma-bloc par un bloc de saturation : ici $x_m \in [0\,;\,1]$. C'est elle qui explique qu'on ne puisse pas atteindre certaines vitesses (voir Q24).
@@ -569,13 +607,13 @@ $$
 - $\Delta P = 100$ bars : $x_m \approx 0{,}31$ (valeur de la figure 11, cohérente) ;
 - $\Delta P = 120$ bars : $x_m \approx 0{,}26$.
 
-**La cylindrée est adaptée pour $\Delta P \gtrsim 31$ bars ; à 30 bars, il faudrait $x_m > 1$ : la consigne de vitesse n'est pas atteignable (saturation).** Sur la plage $[30\,;\,120]$ bars, la valeur $x_m = 0{,}31$ lue en régime établi correspond bien à $\Delta P = 100$ bars.
+**La cylindrée est adaptée pour $\Delta P \gtrsim 31$ bars ; à 30 bars, il faudrait $x_m > 1$ : la consigne de vitesse n'est pas atteignable (saturation), sauf à réduire légèrement $f_{cg}$.** Sur la plage $[30\,;\,120]$ bars, la valeur $x_m = 0{,}31$ lue en régime établi correspond bien à $\Delta P = 100$ bars.
 
 ### Sous-partie 4.4.3 — Optimisation de la production d'énergie (Q25–Q34)
 
 **Rappel de cours** : en régime harmonique, $p = j\omega$, la dérivée devient une multiplication par $j\omega$ ; puissance moyenne d'un signal sinusoïdal : $P = \frac{1}{2}\hat{X}^2$ en amplitude crête, ou $P = \frac{1}{2}C|V|^2$ pour un amortisseur linéaire ; un maximum d'une fonction d'une variable s'obtient par dérivée nulle.
 
-On donne $H_{BF}(p) = \dfrac{Z(p)}{F_e(p)} = \dfrac{c_0}{c_1 p + c_2 p^2 + c_3}$ avec $c_2 = C + B$, et $P_c = \dfrac{1}{2} C\, |V(j\omega)|^2$. Tableaux 5 (stratégie 2) et 6 (stratégie 3) : puissances captée, générée, transmise et rendements pour les 4 configurations de houle.
+On donne $H_{BF}(p) = \dfrac{Z(p)}{F_e(p)} = \dfrac{c_0}{c_1 + c_2 p + c_3 p^2}$ avec $c_2 = C + B$, et $P_c = \dfrac{1}{2} C\, |V(j\omega)|^2$. Tableaux 5 (stratégie 2) et 6 (stratégie 3) : puissances captée, générée, transmise et rendements pour les 4 configurations de houle.
 
 ### Q25
 > [!INDICATION]
@@ -604,10 +642,10 @@ $$
 > Exprimer $|V(j\omega)|^2 = \omega^2 |H_{BF}(j\omega)|^2 |F_e(j\omega)|^2$ avec $|H_{BF}(j\omega)|^2 = 1/[(a_0-a_2\omega^2)^2 + (B+C)^2\omega^2]$ et $|F_e| = a_0 H/2$. Écrire $P_c(C)$, dériver par rapport à $C$ (dérivée d'un quotient $C/D(C)$) et annuler.
 
 > [!INDICATION]
-> Le calcul conduit à $C^2 = B^2 + (a_0 - a_2\omega^2)^2/\omega^2$. Vérifier les ordres de grandeur : pour $T = 8$ à 14 s, comparer $C_{opt}$ à $C_{max} = 100$ kN/(m·s⁻¹).
+> Le calcul conduit à $C^2 = B^2 + (a_0 - a_2\omega^2)^2/\omega^2$. Vérifier les ordres de grandeur sur la courbe $C_{opt}$ de la figure 12.
 
 #### Solution
-Avec $H_{BF}(j\omega) = \dfrac{1}{a_0 - a_2\omega^2 + j(B+C)\omega}$ et $|F_e(j\omega)| = \rho g S\, H/2 = a_0 H/2$ :
+Par identification avec Q7 : $c_0 = 1$, $c_1 = a_0 = \rho g S$, $c_3 = a_2 = m+A$. Avec $H_B(j\omega) = \dfrac{1}{a_0 - a_2\omega^2 + j(B+C)\omega}$ et $|F_e(j\omega)| = \rho g S\, H/2 = a_0 H/2$ :
 
 $$
 P_c(C) = \frac{C\,\omega^2 a_0^2 H^2}{8\left[(a_0 - a_2\omega^2)^2 + (B+C)^2\omega^2\right]}
@@ -619,14 +657,14 @@ $$
 \boxed{C_{opt}(\omega) = \sqrt{B^2 + \left(\frac{a_0 - a_2\omega^2}{\omega}\right)^2} = \sqrt{B^2 + \left(\frac{\rho g S}{\omega} - (m+A)\,\omega\right)^2}}
 $$
 
-Exemples numériques : $T = 8$ s $\Rightarrow C_{opt} \approx 144$ kN/(m·s⁻¹) ; $T = 10$ s $\Rightarrow \approx 186$ ; $T = 14$ s $\Rightarrow \approx 270$ ; minimum $C_{opt} = B = 80$ kN/(m·s⁻¹) atteint pour $\omega = \omega_0 \approx 1{,}545$ rad/s ($T \approx 4{,}1$ s). **Pour les périodes de houle usuelles (8–14 s), $C_{opt} > C_{max} = 100$ kN/(m·s⁻¹) : l'optimum théorique n'est pas atteignable, le système fonctionne saturé à $C_{max}$.**
+Exemples numériques : $T = 8$ s $\Rightarrow C_{opt} \approx 144$ kN/(m·s⁻¹) ; $T = 10$ s $\Rightarrow \approx 186$ ; $T = 14$ s $\Rightarrow \approx 270$ ; minimum $C_{opt} = B = 80$ kN/(m·s⁻¹) atteint pour $\omega = \omega_0 \approx 1{,}545$ rad/s ($T \approx 4{,}1$ s). Ces valeurs recoupent la courbe $C_{opt}$ de la figure 12 (environ 350 kN/(m·s⁻¹) à 18 s) ; sur 8–14 s, $C_{opt}$ dépasse la valeur minimale $C_{min} = 100$ kN/(m·s⁻¹) du tableau 2.
 
 > [!METHODE]
 > C'est un résultat d'**adaptation d'impédance** : la puissance maximale est captée quand l'amortissement du convertisseur $C$ « égale » l'amortissement de radiation $B$ plus la partie réactive du flotteur $(a_0/\omega - a_2\omega)$. Retrouver la formule en posant $dP/dC = 0$.
 
 ### Q28
 > [!INDICATION]
-> L'effort d'un vérin hydraulique est la différence de pression entre ses deux chambres fois la section du piston : ici, grâce aux clapets, $|P_1 - P_2| = \Delta P = P_a - P_b$. Donc $\Phi = S_p\Delta P$. Borner $\Delta P$ par le tableau 3 ($P_{a,max} = 350$ bars, $P_b = 10$ bars) et comparer à la figure 12 (image).
+> L'effort d'un vérin hydraulique est la différence de pression entre ses deux chambres fois la section du piston : ici, grâce aux clapets, $|P_1 - P_2| = \Delta P = P_a - P_b$. Donc $\Phi = S_p\Delta P$. Borner $\Delta P$ par le tableau 3 ($P_{a,max} = 350$ bars, $P_b = 10$ bars) et comparer à la valeur maximale de $\Phi_{opt}$ lue sur la figure 12.
 
 #### Solution
 L'effort exercé par le vérin sur le flotteur vaut la différence de pression entre les deux faces du piston, fois la section utile :
@@ -641,59 +679,63 @@ $$
 \Phi_{max} = 0{,}007 \times 3{,}4\times 10^{7} = 2{,}38\times 10^{5}\ \text{N} = 238\ \text{kN}
 $$
 
-Sur la plage de fonctionnement $\Delta P \in [30\,;\,120]$ bars : $\Phi \in [21\,;\,84]$ kN. **Comparaison avec la figure 12 (image non OCRisée) : le moteur hydraulique peut imposer la valeur maximale de $\Phi_{opt}$ tant que $\Phi_{opt,max} \leq 238$ kN** (et, sur la plage de $\Delta P$ de Q13, $\Phi \leq 84$ kN).
+Sur la plage usuelle $\Delta P \in [30\,;\,120]$ bars : $\Phi \in [21\,;\,84]$ kN. La figure 12 donne $\Phi_{opt}$ croissant de 63 kN ($T = 4$ s) à environ 81 kN ($T = 18$ s), ce qui demande $\Delta P = \Phi_{opt}/S_p \approx 116$ bars. **Le moteur hydraulique peut imposer la valeur maximale de $\Phi_{opt}$** : 116 bars reste sous les 340 bars admissibles, et dans la plage usuelle.
 
 ### Q29
 > [!INDICATION]
-> L'énoncé de Q29 est absent de l'extraction (haut de la page 13, image : stratégie 1 et tableau 4 non OCRisés). Le texte extrait ne conserve que les tableaux 5 (stratégie 2) et 6 (stratégie 3) : raisonner sur les stratégies comparables avec les données lisibles.
+> Utiliser $C = (S_p/(x_m D_m))^2 f_{cg}$ avec $x_m = 0{,}3$ et le facteur de couple maximal du tableau 3, puis comparer à la plus grande valeur de $C_{opt}$ lue sur la figure 12.
 
 #### Solution
-Énoncé absent (haut de la page 13, image non OCRisée : stratégie 1 et tableau 4 non extraits). Déductible du texte extrait : les stratégies de commande sont comparées via les tableaux 5 (stratégie 2) et 6 (stratégie 3) ; la stratégie 1 (tableau 4) n'est pas lisible dans la source texte.
+Avec $C = \left(\dfrac{S_p}{x_m D_m}\right)^2 f_{cg}$, $x_m = 0{,}3$ et le facteur de couple maximal $f_{cg} = 0{,}19$ N·m/(rad·s⁻¹), la plus grande valeur de $C$ que la génératrice peut imposer vaut :
+
+$$
+C = \left(\frac{0{,}007}{0{,}3 \times 9{,}55\times 10^{-6}}\right)^2 \times 0{,}19 \approx 1{,}13\times 10^{6}\ \text{N}\cdot\text{s}\cdot\text{m}^{-1}
+$$
+
+La figure 12 donne une valeur maximale de $C_{opt}$ d'environ 350 kN/(m·s⁻¹) (à $T = 18$ s). **La génératrice permet d'imposer cette valeur** : $1\,130 > 350$ kN/(m·s⁻¹) ; il suffit de régler $f_{cg} \approx 0{,}06$ N·m/(rad·s⁻¹), inférieur au maximum de 0,19.
 
 ### Q30
 > [!INDICATION]
-> Énoncé absent (page 13, image). Dans le tableau 5 (stratégie 2), la configuration 1 a une puissance générée non nulle (0,85 kW) mais une puissance transmise nulle : quel rendement intervient entre les deux ?
+> Non-linéarités : chercher ce qui, dans le modèle, n'est ni proportionnel ni dérivé (bornes, changements de signe, produits de variables). Pertes : parcourir la chaîne vérin, circuit hydraulique, moteur, génératrice.
 
 #### Solution
-Énoncé absent (page 13, image). Déductible : pour la stratégie 2 (tableau 5), en configuration 1 la puissance transmise est nulle alors que la puissance générée vaut 0,85 kW, parce que le rendement de la génératrice est nul (0 %) à faible charge :
+Deux sources de non-linéarité : la saturation du facteur de commande de la cylindrée ($x_m \in [0{,}1\,;\,1]$) ; le redressement par les clapets anti-retour (l'effort $\Phi = \pm S_p\,\Delta P$ change de signe avec la vitesse). On peut aussi citer les produits de variables $x_m\,\omega_m$ et $x_m\,\Delta P$, ou les limites de pression des accumulateurs.
 
-$$
-P_{transmise} = \eta_{\text{génératrice}} \times P_{\text{générée}} = 0 \times 0{,}85 = 0
-$$
+Trois sources de perte énergétique : les pertes de charge dans le circuit hydraulique (conduites, clapets) ; les fuites et frottements du vérin et du moteur hydraulique (rendements volumétrique et mécanique) ; les pertes de la génératrice et de son électronique (effet Joule, pertes fer).
 
 > [!METHODE]
 > Dans une chaîne de conversion, chaque étage a son rendement : $P_{transmise} = \eta_{\text{génératrice}} P_{\text{générée}}$. Un rendement nul (pertes supérieures à la puissance utile, ici à faible charge) annule la puissance transmise.
 
 ### Q31
 > [!INDICATION]
-> Comparer les rendements totaux des stratégies lisibles (tableaux 5 et 6) configuration par configuration. Quelle stratégie maximise le rendement total en configurations 2 et 3 ?
+> Comparer les rendements totaux et les puissances transmises des trois stratégies (tableaux 4 à 6), configuration par configuration. Pour la puissance transmise nulle, regarder le rendement de la génératrice en configuration 1.
 
 #### Solution
-Comparaison des rendements totaux : stratégie 2 (tableau 5) : 0 ; 46,1 ; 21,6 ; 9,8 % ; stratégie 3 (tableau 6) : 1,9 ; 56,9 ; 64,7 ; 46,9 %. **La stratégie 3 est la plus adaptée** : elle garantit un coefficient $C$ optimal (couple de la génératrice asservi) avec le moteur hydraulique asservi en vitesse, et affiche les meilleurs rendements totaux en configurations 2 et 3 (56,9 % et 64,7 %). La puissance transmise peut être nulle (configuration 1, stratégie 2) lorsque le rendement de la génératrice est nul : à faible charge, les pertes de la MADA absorbent toute la puissance générée et rien n'est transmis au réseau.
+Comparaison des rendements totaux (configurations 1 à 4) : stratégie 1 (tableau 4) : 0 ; 43,6 ; 29,8 ; 14,1 % ; stratégie 2 (tableau 5) : 0 ; 46,1 ; 21,6 ; 9,8 % ; stratégie 3 (tableau 6) : 1,9 ; 56,9 ; 64,7 ; 46,9 %. **La stratégie 3 est la plus adaptée** : elle garantit un coefficient $C$ optimal (couple de la génératrice asservi) avec le moteur hydraulique asservi en vitesse, et affiche les meilleurs rendements totaux dans les quatre configurations, au-dessus des 45 % de l'exigence d'efficacité 1.2.1 pour les configurations 2 à 4. La puissance transmise peut être nulle (configuration 1, stratégies 1 et 2 : 0,81 et 0,85 kW générés) lorsque le rendement de la génératrice est nul : à faible charge, les pertes de la MADA absorbent toute la puissance générée et rien n'est transmis au réseau.
 
 ### Q32
 > [!INDICATION]
 > Sur la figure 13 (image), comparer l'allure de la puissance de la houle (très fluctuante) et celle de la puissance générée (régulière). Quels composants du schéma hydraulique stockent l'énergie entre deux vagues ?
 
 #### Solution
-Sur la figure 13 (image) : la puissance de la houle est très fluctuante (pics aigus), tandis que la puissance générée est **lissée** (courbe régulière, pics écrêtés, légèrement retardée). **Composants responsables : les accumulateurs hydrauliques haute pression (a) et basse pression (b)**, qui stockent l'énergie hydraulique et restituent au moteur un débit régulé, ainsi que l'inertie $J$ des rotors ; l'ensemble se comporte comme un **filtre passe-bas** sur la puissance.
+Sur la figure 13 (image) : la puissance de la houle est très fluctuante (impulsions de 0 à 60 kW environ, deux par période de houle), tandis que la puissance générée est **lissée**, presque constante, de l'ordre de quelques kW. **Composants responsables : les accumulateurs hydrauliques haute pression (a) et basse pression (b)**, qui stockent l'énergie hydraulique et restituent au moteur un débit régulé, ainsi que l'inertie $J$ des rotors ; l'ensemble se comporte comme un **filtre passe-bas** sur la puissance.
 
 > [!METHODE]
 > Un accumulateur hydraulique (réservoir à membrane/gaz) est l'analogue hydraulique d'un condensateur : il lisse les débits et les pressions, donc la puissance transmise.
 
 ### Q33
 > [!INDICATION]
-> Lire sur la figure 13 (image) la période dominante de la houle simulée (compter les vagues sur la fenêtre temporelle). Comparer ensuite $\Phi$ imposée à $\Phi_{opt}$ (figure 12, image) : quelles saturations du dispositif réel (Q23–Q24, Q27) expliquent un écart ?
+> Lire sur la figure 13 (image) la période dominante de la houle simulée (compter les vagues sur la fenêtre temporelle). Comparer ensuite $\Phi$ imposée à $\Phi_{opt}$ (figure 12, image) : la figure 12 vaut-elle pour une houle irrégulière et un modèle non linéaire ?
 
 #### Solution
-Période dominante de la simulation (lecture sur la figure 13, image non OCRisée) : environ **$T \approx 10$ s** (à confirmer sur la figure). Comparaison de $\Phi$ imposée à $\Phi_{opt}$ (figure 12, image) : l'écart se justifie par les saturations du dispositif réel — $x_m \leq 1$ et $\Delta P$ borné — qui limitent $C$ en dessous de $C_{opt}$ (Q27 : $C_{opt} > C_{max}$ pour $T \geq 8$ s), donc $\Phi = S_p\,\Delta P < \Phi_{opt}$.
+Sur la figure 13, la houle et l'effort $\Phi$ présentent environ 11 périodes en 100 s : **$T \approx 9$ s**. L'effort imposé est un créneau d'amplitude voisine de 30 kN, alors que la figure 12 donne $\Phi_{opt} \approx 73$ kN pour cette période : l'effort imposé est plus de deux fois plus faible. Justification : la figure 12 est établie pour une houle régulière, en régime harmonique linéaire ; la simulation porte sur une houle irrégulière, de faible hauteur (crêtes d'environ 1 m), avec les non-linéarités et les pertes de Q30. Les paramètres optimaux y sont adaptés à cette houle réelle, et les accumulateurs imposent un $\Delta P$ presque constant : $\Phi = \pm S_p\,\Delta P$, soit $\Delta P \approx 43$ bars, dans la plage usuelle de 30 à 120 bars.
 
 ### Q34
 > [!INDICATION]
-> Les exigences (diagramme annexe 1b, images) portent sur la production d'énergie selon les états du tableau 1. La simulation en stratégie 3 (figure 13) et le tableau 6 permettent de conclure sur le respect des exigences.
+> Relever dans l'annexe 1b les exigences chiffrées que la simulation permet de contrôler : hauteur et période de houle, puissance maximale de 866 kW, efficacité de 45 %. Les confronter à la figure 13 et au tableau 6.
 
 #### Solution
-Les exigences (diagramme d'exigences, annexe 1b, pages 15–16, images non OCRisées) portent notamment sur la production d'énergie selon les états de houle du tableau 1 ($P_{max}$ de 13,5 à 376,9 kW). La simulation en stratégie 3 (figure 13) montre une puissance générée conforme, lissée et transmise au réseau : **les exigences du système simulé sont respectées**, la stratégie 3 assurant le meilleur compromis puissance / rendement (tableau 6). Limite : les valeurs chiffrées des exigences (diagramme en image) ne sont pas lisibles dans la source texte.
+Exigences de l'annexe 1b vérifiables sur la simulation. Houle de hauteur comprise entre 1 et 4 m (1.2.2.1) et de période comprise entre 3 et 18 s (1.2.2.2) : la houle simulée (hauteur de l'ordre de 2 m, $T \approx 9$ s) est dans le domaine de fonctionnement, et le flotteur suit la surface avec un léger retard, comme le prévoit la bande passante de Q10. Puissance électrique d'au plus 866 kW en pic (1.1.3) : la puissance générée, de quelques kW, en est très loin. Électricité adaptée au réseau (1.1) : la puissance générée est lissée, sans les impulsions de la houle, grâce aux accumulateurs et à l'asservissement de vitesse. **Ces exigences sont respectées.** L'exigence d'efficacité (1.2.1, 45 % de la capacité de production) se juge sur le rapport des puissances moyennes générée et de houle : le tableau 6 la valide pour les configurations 2 à 4 (56,9 ; 64,7 ; 46,9 %), pas pour la configuration 1 (1,9 %). La figure ne permet pas une lecture fine de ces moyennes.
 
 #### Compléments de cours — Partie 4.4 (conversion, asservissement, optimisation)
 
@@ -701,23 +743,23 @@ Les exigences (diagramme d'exigences, annexe 1b, pages 15–16, images non OCRis
 
 **TEC appliqué aux rotors.** $E_c = \frac{1}{2}J\omega_m^2$ ; $dE_c/dt = P_{hyd} + P_{génératrice} = x_m D_m\Delta P\,\omega_m - f_{couple}\omega_m^2$, d'où $J\dot{\omega}_m = -f_{couple}\omega_m + x_m D_m\Delta P$. Régime établi : $\omega_m = x_m D_m\Delta P/f_{couple}$.
 
-**Asservissement en vitesse.** Chaîne : comparateur → PI $C(p) = K_c + K_i/p$ → $H_{mh}(p) = 1/(1+\tau_{mh}p)$ → gain $D_m\Delta P$ → $1/(Jp)$ avec retour $-f_{couple}$. FTBO non corrigée : deux pôles ($\tau_{mh} = 0{,}1$ s, $\tau_m = J/f_{couple} \approx 10{,}5$ s), gain $K_{BO} \approx 503$ à 100 bars. Classe 0 → $\varepsilon_s = 1/(1+K_{BO}) \approx 0{,}2$ % ; le PI rend le système de classe 1. Stabilité : $\omega_{c0} \approx 20{,}7$ rad/s, $M_\varphi \approx 26°$ (MG infinie) ; le PI placé une décade avant $\omega_{c0}$ ($\tau_c \approx 0{,}48$ s) puis le réglage de $K$ assurent la marge de phase requise. Saturation : $x_m \in [0\,;\,1]$.
+**Asservissement en vitesse.** Chaîne : comparateur → PI $C(p) = K_c + K_i/p$ → $H_{mh}(p) = 1/(1+\tau_{mh}p)$ → gain $D_m\Delta P$ → $1/(Jp)$ avec retour $-f_{couple}$. FTBO non corrigée : deux pôles ($\tau_{mh} = 0{,}1$ s, $\tau_m = J/f_{couple} \approx 10{,}5$ s), gain $K_{BO} \approx 503$ à 100 bars. Classe 0 → $\varepsilon_s = 1/(1+K_{BO}) \approx 0{,}2$ % ; le PI rend le système de classe 1. Stabilité : $\omega_{c0} \approx 20{,}7$ rad/s, $M_\varphi \approx 26°$ (MG infinie) ; le PI placé une décade avant $\omega_{c0}$ ($\tau_c = K_c/K_i \approx 0{,}5$ s) puis le réglage de $K$ assurent la marge de phase requise. Saturation : $x_m \in [0\,;\,1]$.
 
-**Optimisation de la captation.** En harmonique, $V = j\omega H_{BF} F_e$ et $P_c = \frac{1}{2}C|V|^2$. Le maximum en $C$ (adaptation d'impédance) donne $C_{opt} = \sqrt{B^2 + (\rho g S/\omega - (m+A)\omega)^2}$ ; pour $T \geq 8$ s, $C_{opt} > C_{max}$ : le convertisseur sature. L'effort du vérin $\Phi = S_p\Delta P$ est borné ($\leq 238$ kN à 340 bars). La stratégie 3 (couple génératrice à $C$ optimal + moteur asservi en vitesse) donne les meilleurs rendements totaux ; les accumulateurs lissent la puissance générée.
+**Optimisation de la captation.** En harmonique, $V = j\omega H_{BF} F_e$ et $P_c = \frac{1}{2}C|V|^2$. Le maximum en $C$ (adaptation d'impédance) donne $C_{opt} = \sqrt{B^2 + (\rho g S/\omega - (m+A)\omega)^2}$ ; $C_{opt}$ croît avec la période (350 kN/(m·s⁻¹) à 18 s), valeur que la génératrice sait imposer (Q29). L'effort du vérin $\Phi = S_p\Delta P$ est borné ($\leq 238$ kN à 340 bars). La stratégie 3 (couple génératrice à $C$ optimal + moteur asservi en vitesse) donne les meilleurs rendements totaux ; les accumulateurs lissent la puissance générée.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- Statique du flottant : poussée d'Archimède $\rho g V_{imm}$ = poids, moment nul, barycentre ; ballasts = masse d'eau réglable (Q1–Q4, énoncés en image → valeurs déductibles : $m = 180$ t, $V = 351{,}22$ m³, $x_G \approx 18{,}73$ m ; $\omega_n \approx 0{,}449$ rad/s en Q5).
+- Statique du flottant : poussée d'Archimède $\rho g V_{imm}$ = poids, moment nul, barycentre ; ballasts = masse d'eau réglable (Q1–Q4 : $x_C = x_G \approx 18{,}73$ m au remorquage, $V_e \approx 27{,}1$ m³ d'eau de ballast en production) ; histogramme des périodes → bande $[0{,}45\,;\,0{,}79]$ rad/s et $\omega_n \approx 0{,}52$ rad/s (Q5).
 - PFD avec masse additionnelle : $(m+A)\ddot{z} + (B+C)\dot{z} + \rho g S\, z = f_e$ → $H_{BF}(p) = 1/(a_2p^2+a_1p+a_0)$, $K = 1/a_0$, $\omega_0 = \sqrt{a_0/a_2}$, $\xi = a_1/(2\sqrt{a_0a_2})$ (Q6–Q8) ; Bode d'un second ordre apériodique = deux cassures (Q9) ; bande passante à $-6$ dB $\approx 1{,}40$ rad/s (Q10).
 - Hydraulique : pont de clapets (Q11) ; TEC sur les rotors → $J\dot{\omega}_m = -f_{couple}\omega_m + x_m D_m\Delta P$ (Q12) ; régime établi $\omega_m = x_m D_m\Delta P/f_{couple}$ (Q13 : 1 440 à 5 760 tr/min).
 - Mécanisme de commande : fermeture géométrique → $\lambda = (L-e)\tan\alpha$ → $x_m D_m = K_m\lambda$ linéaire (Q14–Q15) ; schéma-bloc avec $1/(Jp)$ et retour $f_{couple}$ (Q16).
-- Asservissement : FTBO = $K_{BO}/[(1+\tau_{mh}p)(1+\tau_m p)]$ ; classe 0 → $\varepsilon_s \approx 0{,}2$ % → PI (classe 1) (Q17–Q18) ; marges lues en Bode : $\omega_{c0} \approx 20{,}7$ rad/s, $M_\varphi \approx 26°$, MG $= \infty$ (Q19) ; $C(p) = K(1+\tau_c p)/p$, $\tau_c = K_i/K_c \approx 0{,}48$ s (Q20–Q21) ; réglage de $K$ sur le DR (Q22) ; saturation $x_m \in [0\,;\,1]$ (Q23–Q24 : $x_m$ requis $= 3{,}12\times 10^6/\Delta P$(Pa)).
-- Optimisation : $V = j\omega H_{BF}F_e$ (Q25) ; $dP_c/dC = 0$ (Q26) ; $C_{opt} = \sqrt{B^2 + (\rho g S/\omega - (m+A)\omega)^2} > C_{max}$ pour $T \geq 8$ s (Q27) ; $\Phi = S_p\Delta P \leq 238$ kN (Q28) ; stratégies comparées par les rendements totaux → stratégie 3 (Q29–Q31) ; lissage par les accumulateurs (Q32–Q33) ; exigences respectées (Q34).
+- Asservissement : FTBO = $K_{BO}/[(1+\tau_{mh}p)(1+\tau_m p)]$ ; classe 0 → $\varepsilon_s \approx 0{,}2$ % → PI (classe 1) (Q17–Q18) ; marges lues en Bode : $\omega_{c0} \approx 20{,}7$ rad/s, $M_\varphi \approx 26°$, MG $= \infty$ (Q19) ; $C(p) = K(1+\tau_c p)/p$, $K = K_i$, $\tau_c = K_c/K_i \approx 0{,}5$ s (Q20–Q21) ; $K \approx 0{,}13$ lu sur le DR (Q22) ; saturation $x_m \in [0\,;\,1]$ (Q23–Q24 : $x_m$ requis $= 3{,}12\times 10^6/\Delta P$(Pa)).
+- Optimisation : $V = j\omega H_{BF}F_e$ (Q25) ; $dP_c/dC = 0$ (Q26) ; $C_{opt} = \sqrt{B^2 + (\rho g S/\omega - (m+A)\omega)^2} > C_{min}$ pour $T \geq 8$ s (Q27) ; $\Phi = S_p\Delta P \leq 238$ kN (Q28) ; stratégies comparées par les rendements totaux → stratégie 3 (Q29–Q31) ; lissage par les accumulateurs (Q32–Q33) ; exigences respectées (Q34).
 
 **Pré-requis à revoir** : statique du solide et poussée d'Archimède ; PFD et masse additionnelle ; transformée de Laplace et fonctions de transfert du 1er et 2nd ordre ; diagramme de Bode, classe, écart statique, marges de stabilité, correcteur PI ; TEC et puissance d'un couple ; trains et mécanismes (fermeture géométrique) ; hydraulique de puissance (vérin, moteur, clapets, accumulateurs) ; régime harmonique et puissance moyenne.
 
 **Questions classiques transposables à d'autres sujets** : Q6–Q8 (mise en équation d'un oscillateur amorti forcé), Q10 (bande passante), Q12–Q13 (TEC sur un arbre moteur), Q14–Q15 (linéarité d'un mécanisme de commande), Q17–Q22 (asservissement PI complet : FTBO, marges, réglage), Q27 (adaptation d'impédance / maximum de puissance), Q31 (comparaison de stratégies par les rendements).
 
-**Limites** : les énoncés de Q1–Q5, Q29, Q30 et les documents réponse / figures (Q11, Q16, Q19, Q22, Q23, figures 11–13, annexes SysML) sont des images non OCRisées dans la source texte : méthodes données, réponses déductibles, lectures graphiques non reproduites, rien d'inventé — le détail est dans la revue.
+**Lectures graphiques** : les valeurs tirées des figures 7, 11, 12, 13 et du document réponse (Q5, Q19, Q21 à Q23, Q28, Q29, Q33, Q34) sont des lectures approchées.
