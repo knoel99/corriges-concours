@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Chimie du concours CCINP, filière PC, session 2025 (PC3C, **4 heures, calculatrices interdites**). Deux problèmes indépendants, **50 questions** au total, très inégaux en difficulté : beaucoup de questions de cours ou d'application directe (Q1, Q8, Q16–Q19, Q26–Q30, Q32, Q37–Q38, Q42–Q44, Q46, Q49–Q50) rapportent vite des points, tandis que les mécanismes (Q2–Q5, Q7, Q9, Q13, Q15, Q20–Q21, Q23) demandent de la méthode mais suivent tous le même formalisme (protonation/déprotonation, attaque nucléophile, élimination).
@@ -62,9 +64,9 @@ $$\boxed{\mathrm{C_2H_4 + \tfrac{1}{2}\,O_2 \rightarrow CH_3CHO}}$$
 #### Solution
 Équilibre : $\mathrm{CH_3CHO \rightleftharpoons CH_2{=}CHOH}$.
 
-$$\Delta_r H^\circ = D(\mathrm{C=O}) + D(\mathrm{C-H}) - D(\mathrm{C=C}) - D(\mathrm{O-H})$$
+$$\Delta_r H^\circ = D(\mathrm{C=O}) + D(\mathrm{C-C}) + D(\mathrm{C-H}) - D(\mathrm{C=C}) - D(\mathrm{C-O}) - D(\mathrm{O-H})$$
 
-$$\boxed{\Delta_r H^\circ = 735 + 395 - 630 - 355 = +145\ \mathrm{kJ\cdot mol^{-1}}}$$
+$$\boxed{\Delta_r H^\circ = (735 + 360 + 395) - (630 + 460 + 355) = +45\ \mathrm{kJ\cdot mol^{-1}}}$$
 
 Réaction endothermique, cohérente avec $K^\circ = 3{,}9\cdot10^{-8} \ll 1$.
 
@@ -76,7 +78,7 @@ Mécanisme (HCl catalytique) :
 Le proton est régénéré : catalyse acide.
 
 > [!PIEGE]
-> Ne pas oublier que seule la liaison C–H **aldéhydique** (pas les trois C–H du méthyle) est rompue : le nombre de liaisons C–H du carbone méthyle/vinylique est conservé.
+> Ne pas oublier que trois liaisons sont rompues (C=O, C–C, une C–H du méthyle) et trois formées (C=C, C–O, O–H) ; la liaison C–H aldéhydique est conservée.
 
 ### Q3
 > [!INDICATION]
@@ -94,7 +96,7 @@ Mécanisme (pH 5,5, $\mathrm{H_3O^+}$ catalytique) :
 4. $$\mathrm{CH_2{=}CHOH_2^+ + H_2O \rightleftharpoons CH_2{=}CHOH + H_3O^+}$$
 5. $$\boxed{\mathrm{CH_2{=}CHOH \rightarrow CH_3CHO}}$$
 
-L'autre composé formé est l'**acide éthanoïque** $\mathrm{CH_3COOH}$.
+L'autre composé formé est l'**acide téréphtalique** $\mathrm{HOOC-C_6H_4-COOH}$ : l'ester 1 du schéma 2 est $\mathrm{ArCOOCH{=}CH_2}$ avec Ar = 4-carboxyphényle, il faut donc lire Ar à la place de $\mathrm{CH_3}$ dans le mécanisme ci-dessus (étape 3 : départ de l'énol $\mathrm{CH_2{=}CHOH}$, puis déprotonation de $\mathrm{ArC(OH)_2^+}$).
 
 > [!METHODE]
 > Hydrolyse acide d'un ester : protonation du carbonyle → addition nucléophile de l'eau → transferts de protons → protonation de l'oxygène partant → libération de l'alcool. L'alcool vinylique libéré se tautomérise en aldéhyde.
@@ -110,7 +112,7 @@ L'autre composé formé est l'**acide éthanoïque** $\mathrm{CH_3COOH}$.
 Mécanisme :
 
 1. $$\mathrm{CH_3CHO + H_3O^+ \rightleftharpoons CH_3CH{=}OH^+ + H_2O}$$
-2. $$\mathrm{CH_3CH{=}OH^+ + H_2O \rightleftharpoons CH_3CH(OH)-OH_2^+ + H_2O}$$
+2. $$\mathrm{CH_3CH{=}OH^+ + H_2O \rightleftharpoons CH_3CH(OH)-OH_2^+}$$
 3. $$\mathrm{CH_3CH(OH)-OH_2^+ + H_2O \rightleftharpoons CH_3CH(OH)_2 + H_3O^+}$$
 
 $$\boxed{\mathrm{CH_3CHO + H_2O \rightleftharpoons CH_3CH(OH)_2}\ \text{(éthane-1,1-diol)}}$$
@@ -134,9 +136,9 @@ Le paraldéhyde est le **2,4,6-triméthyl-1,3,5-trioxane** : **trois molécules 
 Mécanisme (H₂SO₄ catalytique) :
 
 1. $$\mathrm{CH_3CHO + H^+ \rightleftharpoons CH_3CH{=}OH^+}$$
-2. $$\mathrm{CH_3CH{=}OH^+ + CH_3CHO \rightleftharpoons CH_3CH(OH)-O-CH(OH)CH_3 + H^+}$$
-3. $$\mathrm{CH_3CH(OH)-O-CH(OH)CH_3 + H^+ \rightleftharpoons CH_3CH^+-O-CH(OH)CH_3 + H_2O}$$
-4. Attaque d'un troisième $\mathrm{CH_3CHO}$, puis cyclisation intramoléculaire (l'OH terminal attaque le carbone oxocarbenium) et déprotonation → cycle trioxane.
+2. $$\mathrm{CH_3CH{=}OH^+ + CH_3CHO \rightleftharpoons CH_3CH(OH)-O^+{=}CHCH_3}$$ (intermédiaire **2** du schéma 4)
+3. $$\mathrm{CH_3CH(OH)-O^+{=}CHCH_3 + CH_3CHO \rightleftharpoons CH_3CH(OH)-O-CH(CH_3)-O^+{=}CHCH_3}$$
+4. Cyclisation intramoléculaire (l'OH terminal attaque le carbone oxocarbenium) et déprotonation → cycle trioxane.
 
 ### Q6
 > [!INDICATION]
@@ -146,14 +148,14 @@ Mécanisme (H₂SO₄ catalytique) :
 > Une configuration et son image dans un miroir peuvent être superposables si la molécule a un plan de symétrie : c'est le composé méso.
 
 #### Solution
-**Trois stéréoisomères de configuration** :
-- ($R,R,R$) et ($S,S,S$) : **énantiomères, chiraux** (tout-cis) ;
-- ($R,R,S$) ≡ ($R,S,R$) ≡ ($S,R,R$) : composé **méso, achiral** (un CH₃ d'un côté, deux de l'autre ; plan de symétrie).
+**Deux stéréoisomères de configuration** :
+- **cis,cis** : les trois CH₃ du même côté du cycle ;
+- **cis,trans** : deux CH₃ d'un côté, le troisième de l'autre.
 
-Relations : énantiomérie entre ($R,R,R$) et ($S,S,S$) ; diastéréoisomérie entre le méso et chaque énantiomère.
+Chacun possède un plan de symétrie (passant par un carbone et l'oxygène opposé) : ils sont **achiraux**. Relation : **diastéréoisomérie**.
 
 > [!PIEGE]
-> Ne pas compter 2³ = 8 stéréoisomères : la symétrie d'ordre 3 du cycle identifie les configurations permutées cycliquement.
+> Ne pas compter 2³ = 8 stéréoisomères : les trois carbones sont équivalents, il ne reste que deux dispositions, toutes deux achirales (pas d'énantiomères).
 
 ## Partie III — Le pentaérythritol et ses dérivés
 
@@ -194,14 +196,14 @@ $$\boxed{\mathrm{2\,PhCHO + HO^- \rightarrow PhCH_2OH + PhCOO^-}}$$
 > Deuxième étape du mécanisme : transfert d'hydrure H⁻ de l'adduit tétraédrique PhCH(OH)O⁻ vers le C=O d'un second PhCHO — quelles flèches courbes (liaison C–H du donneur, liaison π du C=O de l'accepteur) ?
 
 > [!INDICATION]
-> Troisième étape : PhCH₂O⁻ + H₂O → PhCH₂OH + HO⁻. Utiliser les pKa donnés (15,4 et 14) pour calculer la constante d'équilibre.
+> Troisième étape : PhCOOH + PhCH₂O⁻ → PhCOO⁻ + PhCH₂OH. Utiliser les pKa donnés (4,2 et 15,4) pour calculer la constante d'équilibre.
 
 #### Solution
 Étape 2 : la liaison $\sigma(\mathrm{C-H})$ de $\mathrm{PhCH(OH)O^-}$ attaque le carbone du carbonyle de $\mathrm{PhCHO}$, les électrons $\pi$ du C=O se déplacent sur O :
 
-$$\mathrm{PhCH(OH)O^- + PhCHO \rightarrow PhCOO^- + PhCH_2O^- + H^+}$$
+$$\mathrm{PhCH(OH)O^- + PhCHO \rightarrow PhCOOH + PhCH_2O^-}$$
 
-Étape 3 : $K = 10^{pK_a(\mathrm{PhCH_2OH}) - pK_a(\mathrm{H_2O})} = 10^{15{,}4-14} = 10^{1{,}4} \approx 25 \gg 1$ : la protonation de l'alkoxide est **quantitative**.
+Étape 3 : $\mathrm{PhCOOH + PhCH_2O^- \rightarrow PhCOO^- + PhCH_2OH}$, avec $K^\circ = 10^{pK_a(\mathrm{PhCH_2OH}) - pK_a(\mathrm{PhCOOH})} = 10^{15{,}4-4{,}2} = 10^{11{,}2} \gg 1$ : étape **quantitative**.
 
 > [!METHODE]
 > Pour la quantitative d'une réaction acido-basique : $K = 10^{pK_a(\text{acide produit}) - pK_a(\text{acide réactif})}$ ; la réaction est quasi totale si $K \gg 1$ (écart de pKa ≥ 2).
@@ -261,7 +263,7 @@ Composé 8 = ester nitrique du pentaérythritol (groupes $\mathrm{-O-NO_2}$ ; t�
 > Pour transformer deux des quatre OH du pentaérythritol en un cycle : quel réactif classique des diols forme un carbonate cyclique (phosgène ou carbonate de diméthyle, en présence de base) ?
 
 #### Solution
-**Réactif 9** : phosgène $\mathrm{COCl_2}$ (ou carbonate de diméthyle), pyridine, solvant anhydre. Le pentaérythritol → **carbonate cyclique 10**. **Groupe fonctionnel créé : carbonate (cyclique)**.
+**Réactif 9** : propanone (acétone), un équivalent, catalyseur acide (APTS), élimination de l'eau (Dean-Stark). **Groupe fonctionnel créé : acétal** (cyclique), qui protège deux OH.
 
 ### Q15
 > [!INDICATION]
@@ -271,7 +273,7 @@ Composé 8 = ester nitrique du pentaérythritol (groupes $\mathrm{-O-NO_2}$ ; t�
 > [11] → 12 : l'oxygène du carbonate attaque un carbone tosylé (fermeture du cycle oxétane), Cl⁻ attaque l'autre carbone tosylé → 12 dichloré. 12 → loprodiol : hydrolyse acide du cycle oxétane.
 
 #### Solution
-[11] = dérivé **bis-tosylé** du carbonate cyclique 10 ; son utilité est de transformer les OH en **bons groupes partants** ($\mathrm{TsO^-}$), enabling la cyclisation intramoléculaire. Mécanisme [11] → 12 : SN2 intramoléculaire (fermeture du cycle oxétane, attaque de $\mathrm{Cl^-}$ sur l'autre carbone tosylé) → **12 = 3,3-bis(chlorométhyl)oxétane**. Conditions 12 → loprodiol : **hydrolyse acide aqueuse** ($\mathrm{H_2O/H_3O^+}$, chauffage) ouvrant l'oxétane → 2,2-bis(chlorométhyl)propane-1,3-diol.
+[11] = dérivé **bis-tosylé** de l'acétal 10 ; son utilité est de transformer les OH en **très bons groupes partants** ($\mathrm{TsO^-}$). Mécanisme [11] → 12 : deux SN2 successives, $\mathrm{Cl^-}$ (du chlorure de pyridinium) attaque chaque carbone portant OTs, départ de $\mathrm{TsO^-}$ → dérivé dichloré **12**. Conditions 12 → loprodiol : **hydrolyse acide de l'acétal** (eau en excès, $\mathrm{H_3O^+}$ catalytique, chauffage modéré), qui libère le diol et la propanone.
 
 > [!METHODE]
 > Rôle classique du chlorure de tosyle : transformer un OH médiocre groupe partant en OTs, excellent groupe partant, pour une SN2 (ici intramoléculaire, donc rapide et favorisée).
@@ -325,9 +327,9 @@ $$\boxed{E}$$
 Notation : $\mathrm{H_a}$ (CHO), $\mathrm{H_b}$ (Cα), $\mathrm{H_c}$ (Cβ).
 
 - 9,40 ppm (d, 7,6 Hz) → $\mathrm{H_a}$ ;
-- 6,85 ppm (qd, 15,4 ; 6,7 Hz) → $\mathrm{H_b}$ ;
-- 5,99 ppm (qdd, 15,4 ; 7,6 ; ⁴J = 1,5 Hz) → $\mathrm{H_c}$ ;
-- 1,93 ppm (dd, 6,7 ; 1,5 Hz) → $\mathrm{CH_3}$.
+- 6,85 ppm (qd, 15,4 ; 6,7 Hz) → $\mathrm{H_c}$ (couplé à $\mathrm{H_b}$ et aux trois H du méthyle) ;
+- 5,99 ppm (qdd, 15,4 ; 7,6 ; ⁴J = 1,5 Hz) → $\mathrm{H_b}$ (couplé à $\mathrm{H_c}$, à $\mathrm{H_a}$ et, en ⁴J, au méthyle) ;
+- 1,93 ppm (dd, 6,7 ; 1,5 Hz) → $\mathrm{H_d}$ ($\mathrm{CH_3}$).
 
 $^3J(\mathrm{H_b,H_c}) = 15{,}4$ Hz ∈ [12 ; 18] Hz = plage **trans** → confirme **E**.
 
@@ -355,7 +357,7 @@ Mécanisme (CH₃COOH catalytique) :
 
 1. $$\mathrm{CH_3-CH(OH)-CH_2-CHO + H^+ \rightleftharpoons CH_3-CH(OH)-CH{=}CH-OH + H^+}$$
 2. $$\mathrm{CH_3-CH(OH)-CH{=}CH-OH + H^+ \rightleftharpoons CH_3-CH^+-CH{=}CH-OH + H_2O}$$
-3. $$\boxed{\mathrm{CH_3-CH^+-CH{=}CH-OH + CH_3COO^- \rightarrow CH_3-CH{=}CH-CHO + CH_3COOH + H_2O}}$$
+3. $$\boxed{\mathrm{CH_3-CH^+-CH{=}CH-OH + CH_3COO^- \rightarrow CH_3-CH{=}CH-CHO + CH_3COOH}}$$
 
 **Force motrice** : conjugaison $\mathrm{C=C-C=O}$ (énal conjugué stabilisé par mésomérie).
 
@@ -463,7 +465,9 @@ $$\boxed{C = \frac{\pi\sqrt{3}}{8} \approx 0{,}68}$$
 > blanc → rouge : appliquer ΔrH° = ΔfH°(rouge) − ΔfH°(blanc) (blanc = état standard, ΔfH° = 0) et ΔrS° = S°(rouge) − S°(blanc).
 
 #### Solution
-$$\boxed{\Delta_r H^\circ = -17\ \mathrm{kJ\cdot mol^{-1}}}\qquad \boxed{\Delta_r S^\circ = 23 - 41 = -18\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}}$$
+Réaction : $\mathrm{P_4(blanc, s) = 4\,P(rouge, s)}$.
+
+$$\boxed{\Delta_r H^\circ = 4\times(-17) = -68\ \mathrm{kJ\cdot mol^{-1}}}\qquad \boxed{\Delta_r S^\circ = 4\times 23 - 41 = +51\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}}$$
 
 ### Q30
 > [!INDICATION]
@@ -473,11 +477,11 @@ $$\boxed{\Delta_r H^\circ = -17\ \mathrm{kJ\cdot mol^{-1}}}\qquad \boxed{\Delta_
 > Pour le commentaire : à quelle température ΔrG° s'annule-t-elle (T = ΔrH°/ΔrS°) ? Que se passe-t-il à la température du four industriel de réduction de l'apatite ?
 
 #### Solution
-$$\Delta_r G^\circ(300\ \mathrm{K}) = -17\,000 + 300\times 18 = -11\,600\ \mathrm{J\cdot mol^{-1}} < 0$$
+$$\Delta_r G^\circ(300\ \mathrm{K}) = -68\,000 - 300\times 51 = -83\,300\ \mathrm{J\cdot mol^{-1}} < 0$$
 
 $$\boxed{\text{le phosphore rouge est la variété stable à 300 K et } p^\circ}$$
 
-Température d'inversion : $T = 17\,000/18 \approx 944$ K. La réduction de l'apatite se fait à très haute température ($T \gg 944$ K) où c'est le **blanc** qui est stable ; la trempe fige cette forme métastable à 300 K (conversion rouge bloquée cinétiquement).
+Comme $\Delta_rH^\circ < 0$ et $\Delta_rS^\circ > 0$, $\Delta_rG^\circ < 0$ à toute température : il n'y a pas de température d'inversion et le blanc n'est jamais la variété stable. Sa formation relève d'un **contrôle cinétique** (forme métastable, conversion en rouge très lente).
 
 > [!METHODE]
 > Pour un changement d'état allotropique : calculer ΔrG°(T) = ΔrH° − TΔrS° ; la variété stable est celle de ΔfG° minimale, et la température d'inversion vaut ΔrH°/ΔrS°.
@@ -487,9 +491,9 @@ Température d'inversion : $T = 17\,000/18 \approx 944$ K. La réduction de l'ap
 > Énergie totale = chauffage du solide de 300 K à T_sub (n c_p ΔT) + sublimation (n Δ_subH°).
 
 #### Solution
-$$E = n\left[c_{p,s}(T_{sub}-300) + \Delta_{sub}H^\circ\right] = 2{,}8\cdot10^{-3}\left[880\times343 + 500\,000\right]$$
+$$E = n\left[c_{p,s}(T_{sub}-300) + \Delta_{sub}H^\circ\right] = 2{,}8\cdot10^{-5}\left[880\times343 + 500\,000\right]$$
 
-$$\boxed{E \approx 2{,}2\cdot10^{3}\ \mathrm{J}}$$
+$$\boxed{E \approx 22\ \mathrm{J}}$$
 
 ## Partie II — Synthèse de l'acide phosphorique
 
@@ -503,9 +507,9 @@ Cette partie (Q32–Q36) étudie la combustion du phosphore blanc en RPAC : équ
 > À T constante, P↑ : regarder le signe de Δν_gaz dans Q_r ∝ P^Δν ; à P constante, T↑ : signe de ΔrH° et loi de van't Hoff.
 
 #### Solution
-$$\boxed{\mathrm{P_4(g) + 5\,O_2(g) \rightleftharpoons P_4O_{10}(g)}}$$
+$$\boxed{\mathrm{P_4(g) + 5\,O_2(g) = 2\,P_2O_5(g)}}$$
 
-$\Delta\nu_{gaz} = -5 < 0$ : P↑ à T cste → $Q_r \propto P^{-5}$ diminue → $Q_r < K^\circ$ → **sens direct** (formation de $\mathrm{P_4O_{10}}$). T↑ à P cste : réaction **exothermique** ($\Delta_rH^\circ < 0$) → $K^\circ$ diminue (van't Hoff) → **sens indirect**.
+$\Delta\nu_{gaz} = -4 < 0$ : P↑ à T cste → $Q_r \propto P^{-4}$ diminue → $Q_r < K^\circ$ → **sens direct** (formation de $\mathrm{P_2O_5}$). T↑ à P cste : réaction **exothermique** ($\Delta_rH^\circ < 0$) → $K^\circ$ diminue (van't Hoff) → **sens indirect**.
 
 ### Q33
 > [!INDICATION]
@@ -529,9 +533,11 @@ $$\boxed{v\,V = F_{in}(\mathrm{P_4}) - F_{out}(\mathrm{P_4}) = F_{in}(\mathrm{P_
 > V = [X/(1−X)]·(Q_v,out/k) ; avec X = 0,999, Q_v = 0,140 m³/s et k ≈ 46 s⁻¹, calculer V.
 
 #### Solution
-$$V = \frac{X}{1-X}\,\frac{Q_{v,out}}{k} = 999\times\frac{0{,}140}{46}$$
+$$V = \frac{X}{1-X}\,\frac{Q_{v,out}}{k} = 999\times\frac{0{,}140}{50}$$
 
-$$\boxed{V \approx 3\ \mathrm{m^3}}$$
+$$\boxed{V \approx 2{,}8\ \mathrm{m^3}}$$
+
+(donnée du sujet : $k = 50\ \mathrm{s^{-1}}$.)
 
 ### Q36
 > [!INDICATION]
@@ -565,7 +571,7 @@ Pipettes jaugées de 2 mL, 1 mL, 2 mL et 1 mL (avec poire d'aspiration), fiole j
 > pH de la solution réalisée : 1 mL de H₂SO₄ 10 mol/L dilué dans 25 mL → [H⁺] ≈ 0,4 mol/L → pH ≈ 0,4. Quelle espèce prédomine ?
 
 #### Solution
-Zones : $pH < 2{,}1$ : $\mathrm{H_3PO_4}$ ; 2,1–7,2 : $\mathrm{H_2PO_4^-}$ ; 7,2–12,3 : $\mathrm{HPO_4^{2-}}$ ; $> 12{,}3$ : $\mathrm{PO_4^{3-}}$. À $pH \approx 0{,}4 < 2{,}1$ : forme majoritaire **$\mathrm{H_3PO_4(aq)}$**.
+Zones : $pH < 2{,}1$ : $\mathrm{H_3PO_4}$ ; 2,1–7,2 : $\mathrm{H_2PO_4^-}$ ; 7,2–12,3 : $\mathrm{HPO_4^{2-}}$ ; $> 12{,}3$ : $\mathrm{PO_4^{3-}}$. L'acide sulfurique étant un diacide fort, $[\mathrm{H_3O^+}] \approx 2\times 0{,}4 = 0{,}8$ mol/L, soit $pH \approx 0{,}1 < 2{,}1$ : forme majoritaire **$\mathrm{H_3PO_4(aq)}$**.
 
 ### Q39
 > [!INDICATION]
@@ -577,7 +583,7 @@ Zones : $pH < 2{,}1$ : $\mathrm{H_3PO_4}$ ; 2,1–7,2 : $\mathrm{H_2PO_4^-}$ ; 7
 #### Solution
 $$\boxed{\mathrm{[(MoO_3)_{12}(PO_4)]^{3-} + 2\,AscH_2 \rightarrow [(MoO_3)_{12}(PO_4)]^{7-} + 2\,Asc + 4\,H^+}}$$
 
-$\log K^\circ = \dfrac{4\times(0{,}50-0{,}40)}{0{,}06} \approx 6{,}7$ → $K^\circ \approx 5\cdot10^6 \gg 10^4$ : réaction **quasi totale**.
+Avec la donnée $E^\circ(\mathrm{Asc/AscH_2}) = 0{,}1$ V : $\log K^\circ = \dfrac{4\times(0{,}5-0{,}1)}{0{,}06} \approx 27$ → $K^\circ \approx 10^{27} \gg 1$ : réaction **quasi totale**.
 
 ### Q40
 > [!INDICATION]
@@ -597,7 +603,7 @@ $$\boxed{A = \varepsilon\,l\,\frac{2}{25}\,c_e \ \propto\ c_e}$$
 > Incertitude : Δc/c = ΔA/A = 0,05/0,25 = 20 % (volumes négligés devant le spectrophotomètre).
 
 #### Solution
-Procédure : $c_e = \dfrac{25}{2}\dfrac{0{,}25}{a}$, $\rho = 95\,c_e$ (g/L) ; l'eau est conforme si $\rho < 0{,}5\ \mathrm{mg\cdot L^{-1}}$, avec une incertitude relative de 20 % due à $\Delta A = 0{,}05$. La pente $a$ se lit sur la figure 7 (image non lisible dans la source texte — la comparaison numérique se fait sur la courbe originale ; limite signalée dans la revue).
+Droite d'étalonnage de la figure 7 : $A = 0{,}7619\,c$ ($c$ en mg/L), d'où $c_e = 0{,}25/0{,}76 \approx 0{,}33\ \mathrm{mg\cdot L^{-1}}$, avec $u(c_e) = c_e\,u(A)/A = 0{,}33/(5\sqrt{3}) \approx 0{,}04\ \mathrm{mg\cdot L^{-1}}$. La teneur est inférieure à 0,5 mg/L, à environ 4 incertitudes-types de la limite : **l'eau respecte la réglementation**.
 
 ## Partie IV — Composés organophosphorés
 
@@ -641,7 +647,7 @@ $$\boxed{v_0 = \frac{v_{max}[\mathrm{ACh}]_0}{K_M + [\mathrm{ACh}]_0}}\qquad \bo
 > Variante : tracer 1/v₀ en fonction de 1/[ACh]₀ (Lineweaver-Burk) : ordonnée à l'origine = 1/v_max, pente = K_M/v_max.
 
 #### Solution
-Méthode : $v_{max}$ = palier de la figure 9 ; $K_M$ = $[\mathrm{ACh}]_0$ tel que $v_0 = v_{max}/2$ ; ou droite de Lineweaver-Burk $\frac{1}{v_0} = \frac{K_M}{v_{max}}\frac{1}{[\mathrm{ACh}]_0} + \frac{1}{v_{max}}$. (Valeurs numériques lues sur la figure 9, image non OCR-lisible dans la source texte — limite signalée dans la revue.)
+Méthode : $v_{max}$ = palier de la figure 9 ; $K_M$ = $[\mathrm{ACh}]_0$ tel que $v_0 = v_{max}/2$ ; ou droite de Lineweaver-Burk $\frac{1}{v_0} = \frac{K_M}{v_{max}}\frac{1}{[\mathrm{ACh}]_0} + \frac{1}{v_{max}}$. Lecture de la figure 9 : $v_{max} \approx 1{,}25\cdot10^{8}\ \mathrm{mol\cdot L^{-1}\cdot s^{-1}}$ (échelle de l'axe) et $K_M \approx 0{,}5\ \mathrm{mmol\cdot L^{-1}}$.
 
 ### Q46
 > [!INDICATION]
@@ -658,7 +664,7 @@ Méthode : $v_{max}$ = palier de la figure 9 ; $K_M$ = $[\mathrm{ACh}]_0$ tel qu
 #### Solution
 $$\boxed{v'_{max} = \frac{1}{\text{ordonnée à l'origine}}}\qquad \boxed{K'_M = \text{pente}\times v'_{max}}$$
 
-(lecture graphique sur la figure 10, image non OCR-lisible dans la source texte — limite signalée dans la revue.)
+Équation portée sur la figure 10 : $v'_{max} = 1{,}41\cdot10^{8}\ \mathrm{mol\cdot L^{-1}\cdot s^{-1}}$ et $K'_M = 14{,}1\ \mathrm{mmol\cdot L^{-1}}$.
 
 ### Q48
 > [!INDICATION]
@@ -668,7 +674,7 @@ $$\boxed{v'_{max} = \frac{1}{\text{ordonnée à l'origine}}}\qquad \boxed{K'_M =
 > Justification chimique : les organophosphorés se fixent sur le site actif de l'enzyme (sérine catalytique), en compétition avec le substrat.
 
 #### Solution
-La droite de la figure 10 a la même ordonnée à l'origine que celle sans inhibiteur ($v'_{max} = v_{max}$) et une pente plus grande ($K'_M > K_M$) :
+$v'_{max} \approx v_{max}$ (à la précision de lecture) et $K'_M = 14{,}1 \gg K_M \approx 0{,}5\ \mathrm{mmol\cdot L^{-1}}$ :
 
 $$\boxed{\text{chlorpyriphos = inhibiteur compétitif}}$$
 
@@ -682,9 +688,11 @@ cohérent avec une fixation sur le site actif, en compétition avec l'acétylcho
 > Courbes i–E : placer les potentiels d'équilibre (−0,4 V ; 0,46 V ; 0,8 V) et appliquer les surtensions (O₂/H₂O réduit dès 0,8−0,4 = 0,4 V ; H₂O₂ oxydé dès ~0,46 V, ηa = 0).
 
 #### Solution
-$$E(\mathrm{O_2/H_2O_2}) = 0{,}70 + 0{,}03\log\frac{10^{-14}}{10^{-6}} = 0{,}70 - 0{,}24$$
+$$E(\mathrm{O_2/H_2O_2}) = 0{,}70 + 0{,}03\log\frac{10^{-14}}{10^{-8}} = 0{,}70 - 0{,}18$$
 
-$$\boxed{E \approx 0{,}46\ \mathrm{V}}$$
+$$\boxed{E \approx 0{,}52\ \mathrm{V}}$$
+
+(limite de détection du sujet : $10^{-8}\ \mathrm{mol\cdot L^{-1}}$ ; lire 0,52 V au lieu de 0,46 V dans la suite.)
 
 Allure (voir schéma textuel du brut) : branche cathodique $\mathrm{H^+/H_2}$ à partir de −0,4 V ; branche cathodique $\mathrm{O_2/H_2O}$ à partir de 0,4 V ; branche anodique $\mathrm{O_2/H_2O_2}$ à partir de ≈0,46 V, de hauteur proportionnelle à $[\mathrm{H_2O_2}]$. À 0,7 V, seule cette dernière est active.
 
