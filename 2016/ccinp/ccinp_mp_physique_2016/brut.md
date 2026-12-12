@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · Claude Fable 5.2 Max standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Physique du concours CCINP, filière MP, session 2016 (vendredi 6 mai, 8 h–12 h, 4 h, calculatrices autorisées). Intitulé : « Physique des ondes et particules associées ».
@@ -14,7 +16,7 @@
 - **Partie II — Interférométrie à fort pouvoir de résolution** : interféromètre de Fabry-Pérot (différence de marche, ordres, intervalle spectral libre, facteur de transmission d'Airy, largeur des pics, pouvoir de résolution), appliqué à la séparation des composantes Brillouin du spectre ;
 - **Partie III — Particule encagée dans un puits de potentiel infini** : équation de Schrödinger, niveaux d'énergie quantifiés, fonctions d'onde, inégalité de Heisenberg, caractéristiques de l'état fondamental.
 
-**Limite de la source** : le fichier texte fourni est une extraction sans les formules en ligne ni l'OCR des figures 1 à 3. Les formules manquantes ont été restituées à partir du contexte et des données chiffrées de l'énoncé ; la longueur d'onde laser $\lambda_{inc} = 532$ nm est déduite de la cohérence avec le tableau 1 (décalage 5,4 GHz à $\theta = 90°$). Les limites sont détaillées dans la revue.
+**Remarques sur l'énoncé** : le tableau 1 donne des décalages de 21,4 et 25,6 GHz là où la périodicité $Z = 15$ GHz donne 20,4 et 24,6 GHz (coquille probable, voir II.8.a) ; en II.10.d, le critère « supérieur à $\Delta\lambda/2$ » se lit « supérieur à $\Delta d/2$ » ; en III.9, la valeur $a/\sqrt{3}$ fournie est celle d'une densité uniforme, la valeur exacte du fondamental est donnée en remarque.
 
 ## Partie I — Dualité onde-corpuscule
 
@@ -48,7 +50,9 @@ $$E_{\text{X}} = \frac{1{,}98\times10^{-25}}{10^{-10}} \approx 2{,}0\times10^{-1
 #### Solution
 Dans un milieu d'indice $n$, la longueur d'onde vaut $\lambda = \lambda_0/n = c/(n\nu)$ et la vitesse de phase est $v_\varphi = \omega/k = c/n$. La relation de de Broglie $\vec{p} = \hbar\vec{k}$ donne alors, en norme :
 
-$$\boxed{p = \hbar k = \frac{\hbar\, n\omega}{c} = \frac{h\nu}{c/n} = \frac{h}{\lambda} = \frac{n\,h\nu}{c}}$$
+$$\boxed{p = \hbar k = \frac{h}{\lambda} = \frac{n\,h}{\lambda_0}}$$
+
+où $\lambda_0 = c/\nu$ est la longueur d'onde dans le vide (de façon équivalente, $p = nh\nu/c$).
 
 ### I.4
 #### Solution
@@ -56,7 +60,7 @@ Onde associée à une particule non relativiste d'énergie $E$ et de quantité d
 
 $$\vec{k} = \frac{\vec{p}}{\hbar}, \qquad \omega = \frac{E}{\hbar}$$
 
-avec $E = p^2/(2m)$, soit $k = \sqrt{2mE}/\hbar$.
+Ici $\vec{p} = m\frac{dx}{dt}\vec{e_x}$, donc $\vec{k} = \frac{m}{\hbar}\frac{dx}{dt}\vec{e_x}$ ; pour une particule libre, $E = p^2/(2m)$, soit $k = \sqrt{2mE}/\hbar$.
 
 ### I.5.a
 #### Solution
@@ -84,7 +88,7 @@ $$v = \sqrt{\frac{3k_B T}{m_e}} = \sqrt{\frac{3 \times 1{,}4\times10^{-23} \time
 
 $$\lambda = \frac{h}{m_e v} = \frac{6{,}6\times10^{-34}}{9{,}1\times10^{-31} \times 1{,}2\times10^{5}} \approx 6\times10^{-9}\ \text{m} = 6\ \text{nm}$$
 
-Avec $a \approx 10^{-10}$ m : $\lambda/a \approx 60 \gg 1$. **La longueur d'onde associée est très grande devant le paramètre de maille : l'électron de conduction n'est pas « quantique » vis-à-vis du réseau cristallin** (pas d'effet de diffraction notable) ; le traitement classique est légitime à cette échelle.
+Avec $a \approx 10^{-10}$ m : $\lambda/a \approx 60 \gg 1$. La longueur d'onde de de Broglie est très supérieure au paramètre de maille (et à la distance entre électrons libres, du même ordre) : les fonctions d'onde des électrons s'étendent sur de nombreuses mailles et se recouvrent. **Oui, l'électron de conduction doit être considéré comme quantique** ; un traitement classique ne serait légitime que pour $\lambda \ll a$.
 
 ### I.7
 #### Solution
@@ -98,67 +102,69 @@ Trois physiciens, par ordre chronologique :
 
 ### I.8.a
 #### Solution
-L'onde sonore de fréquence $\nu$, célérité $V$, a pour vecteur d'onde $\vec{q} = (2\pi\nu/V)\,\vec{u}$. Le phonon associé a pour quantité de mouvement :
+L'onde sonore de fréquence $\nu$, célérité $V$, a pour vecteur d'onde $\vec{k} = (\omega/V)\,\vec{u} = (2\pi\nu/V)\,\vec{u}$. Le phonon associé a pour quantité de mouvement :
 
-$$\boxed{\vec{p}_{\text{phonon}} = \hbar\vec{q} = \frac{h\nu}{V}\,\vec{u}}$$
+$$\boxed{\vec{q} = \hbar\vec{k} = \frac{h\nu}{V}\,\vec{u}}$$
 
 ### I.8.b
 #### Solution
-$$\boxed{E_p = h\nu}$$
+$$\boxed{e_p = h\nu}$$
 
 ### I.8.c
 #### Solution
 Pour $\nu = 1{,}0$ kHz et $V = 1{,}5$ km/s :
 
-$$\boxed{q = \frac{2\pi\nu}{V} = \frac{2\pi \times 10^{3}}{1{,}5\times10^{3}} \approx 4{,}2\ \text{m}^{-1}}$$
+$$\boxed{q = \frac{h\nu}{V} = \frac{6{,}6\times10^{-34} \times 1{,}0\times10^{3}}{1{,}5\times10^{3}} = 4{,}4\times10^{-34}\ \text{kg.m.s}^{-1}}$$
 
-$$E_p = h\nu = 6{,}6\times10^{-34} \times 10^{3} = 6{,}6\times10^{-31}\ \text{J}$$
+$$e_p = h\nu = 6{,}6\times10^{-34} \times 10^{3} = 6{,}6\times10^{-31}\ \text{J}$$
 
-$$\boxed{E_p = \frac{6{,}6\times10^{-31}}{1{,}6\times10^{-19}} \approx 4{,}1\times10^{-12}\ \text{eV}}$$
+$$\boxed{e_p = \frac{6{,}6\times10^{-31}}{1{,}6\times10^{-19}} \approx 4{,}1\times10^{-12}\ \text{eV}}$$
 
 ### I.8.d
 #### Solution
-Photon visible ($\lambda \approx 500$ nm) : $E_{\text{ph}} \approx 2{,}5$ eV et $k_{\text{ph}} = 2\pi/\lambda \approx 1{,}3\times10^{7}$ m$^{-1}$.
+Photon visible ($\lambda \approx 500$ nm) : $E_{\text{ph}} \approx 2{,}5$ eV et $p_{\text{ph}} = h/\lambda \approx 1{,}3\times10^{-27}$ kg.m.s$^{-1}$.
 
-Le phonon de 1 kHz a une énergie $\approx 4\times10^{-12}$ eV, soit environ **$10^{11}$ fois plus faible** que celle d'un photon visible, et une quantité de mouvement $q \approx 4$ m$^{-1}$, soit environ **$10^{6}$ fois plus faible** que celle d'un photon visible.
+Le phonon de 1 kHz a une énergie $\approx 4\times10^{-12}$ eV, soit environ **$6\times10^{11}$ fois plus faible** que celle d'un photon visible, et une quantité de mouvement $q \approx 4{,}4\times10^{-34}$ kg.m.s$^{-1}$, soit environ **$3\times10^{6}$ fois plus faible**. Les deux rapports diffèrent du facteur $c/V = 2\times10^{5}$, car $e_p = qV$ pour le phonon et $E = pc$ pour le photon.
 
 ### I.9
 #### Solution
 Un système isolé n'est soumis à aucune force extérieure : $\vec{F}_{\text{ext}} = \vec{0}$. Le théorème de la quantité de mouvement donne $d\vec{P}/dt = \vec{F}_{\text{ext}} = \vec{0}$ : **la quantité de mouvement totale $\vec{P}$ se conserve**.
 
-**L'énergie totale du système se conserve également** (choc élastique : l'énergie cinétique est conservée).
+**L'énergie totale du système se conserve également** (système isolé : aucun échange d'énergie avec l'extérieur).
 
 ### I.10.a
 #### Solution
-La quantité de mouvement du phonon annihilé vaut (d'après l'énoncé, par conservation de $\vec{p}$ avec $|\vec{k}_{inc}| = |\vec{k}_{diff}| = 2\pi n/\lambda_{inc}$) :
+La quantité de mouvement du phonon annihilé vaut, d'après l'énoncé :
 
-$$q = \frac{4\pi n}{\lambda_{inc}}\sin\frac{\theta}{2}$$
+$$q \simeq \frac{2nh}{\lambda_{inc}}\sin\frac{\theta}{2}$$
 
-La conservation de l'énergie dans le choc (annihilation du phonon : $h\nu_{inc} + h\nu_s = h\nu_{diff}$) donne, avec la relation de dispersion du phonon $\nu_s = Vq/(2\pi)$ :
+La conservation de l'énergie dans le choc (annihilation du phonon : $h\nu_{inc} + e_p = h\nu_{diff}$, où $\nu_{diff}$ est la fréquence $\nu^{+}_{\text{ém}}$ de l'énoncé) donne, avec $e_p = qV$ (I.8) :
 
-$$\Delta\nu = \nu_{diff} - \nu_{inc} = \nu_s = \frac{Vq}{2\pi}$$
+$$\Delta\nu_{+} = \nu_{diff} - \nu_{inc} = \frac{e_p}{h} = \frac{qV}{h}$$
 
-$$\boxed{\Delta\nu = \pm\frac{2nV}{\lambda_{inc}}\sin\frac{\theta}{2}}$$
+$$\boxed{\Delta\nu_{+} = \frac{2nV}{\lambda_{inc}}\sin\frac{\theta}{2}}$$
 
-(signe $+$ pour l'annihilation d'un phonon, $-$ pour la création).
+(Pour la création d'un phonon, figure 1 (b), le décalage est opposé : $-\Delta\nu_{+}$.)
 
 ### I.10.b
 #### Solution
-Avec $n = 1{,}33$, $V = 1\,525$ m/s, $\lambda_{inc} = 532$ nm et $\theta = 90°$ :
+Avec $n = 1{,}33$, $V = 1\,525$ m/s, $\lambda_{inc} = 0{,}53$ µm et $\theta = 90°$ :
 
-$$\boxed{\Delta\nu = \frac{2 \times 1{,}33 \times 1\,525 \times \sin 45°}{532\times10^{-9}} \approx 5{,}4\times10^{9}\ \text{Hz} = 5{,}4\ \text{GHz}}$$
+i) Décalage absolu en fréquence :
 
-ii) Relatif en longueur d'onde, avec $\nu_{inc} = c/\lambda_{inc} \approx 5{,}64\times10^{14}$ Hz :
+$$\boxed{\Delta\nu_{+} = \frac{2 \times 1{,}33 \times 1\,525 \times \sin 45°}{0{,}53\times10^{-6}} \approx 5{,}4\times10^{9}\ \text{Hz} = 5{,}4\ \text{GHz}}$$
 
-$$\boxed{\frac{\Delta\lambda}{\lambda_{inc}} = \frac{\Delta\nu}{\nu_{inc}} \approx \frac{5{,}4\times10^{9}}{5{,}64\times10^{14}} \approx 9{,}6\times10^{-6}}$$
+ii) Relatif en longueur d'onde : $\lambda = c/\nu$ donne $\Delta\lambda/\lambda = -\Delta\nu/\nu$, avec $\nu_{inc} = c/\lambda_{inc} \approx 5{,}66\times10^{14}$ Hz :
 
-(soit $\Delta\lambda \approx 5{,}1$ pm).
+$$\boxed{\frac{\Delta\lambda_{+}}{\lambda_{inc}} = -\frac{\Delta\nu_{+}}{\nu_{inc}} = -\frac{2nV}{c}\sin\frac{\theta}{2} \approx -9{,}6\times10^{-6}}$$
+
+(soit $|\Delta\lambda_{+}| \approx 5{,}1$ pm ; le signe traduit $\lambda_{+} < \lambda_{inc}$).
 
 ### I.10.c
 #### Solution
 Le pouvoir de résolution requis vaut :
 
-$$\mathcal{R} = \frac{\lambda}{\Delta\lambda} = \frac{\nu}{\Delta\nu} \approx \frac{5{,}64\times10^{14}}{5{,}4\times10^{9}} \approx 1{,}0\times10^{5}$$
+$$\mathcal{R} = \frac{\lambda}{\Delta\lambda} = \frac{\nu}{\Delta\nu} \approx \frac{5{,}66\times10^{14}}{5{,}4\times10^{9}} \approx 1{,}0\times10^{5}$$
 
 Un spectromètre à réseau de bonne qualité atteint $\mathcal{R} = mN \sim 10^{5}$ seulement en premier ordre avec un grand réseau (grand nombre de traits éclairés) : c'est **limite, en pratique insuffisant** pour séparer confortablement le doublet Brillouin. L'interféromètre de Fabry-Pérot (partie II) est nécessaire.
 
@@ -174,7 +180,7 @@ $$\boxed{\Delta L = 2d}$$
 #### Solution
 Interférences constructives à $N$ ondes lorsque les $N$ ondes émergentes sont **en phase**, c'est-à-dire lorsque le déphasage entre deux rayons successifs est un multiple de $2\pi$ :
 
-$$\boxed{\delta = \frac{2\pi}{\lambda}\Delta L = 2m\pi \quad (m \in \mathbb{Z})}$$
+$$\boxed{\varphi = \frac{2\pi}{\lambda}\Delta L = 2m\pi \quad (m \in \mathbb{Z})}$$
 
 soit $\Delta L = m\lambda$.
 
@@ -230,17 +236,21 @@ Les pics d'ordre $p$ des deux autres composantes ($\lambda_{\pm}$) sont à $d = 
 
 $$\boxed{d = d_0\,\frac{\lambda_{\pm}}{\lambda_{inc}} = d_0 \pm \varepsilon \quad \text{avec} \quad \varepsilon = d_0\,\frac{|\lambda_{\pm} - \lambda_{inc}|}{\lambda_{inc}}}$$
 
-($d_0 - \varepsilon$ pour $\lambda_{+} < \lambda_{inc}$ ; $d_0 + \varepsilon$ pour $\lambda_{-} > \lambda_{inc}$).
+($d_0 - \varepsilon$ pour $\lambda_{+} < \lambda_{inc}$ ; $d_0 + \varepsilon$ pour $\lambda_{-} > \lambda_{inc}$). Comme $|\lambda_{\pm} - \lambda_{inc}|/\lambda_{inc} = \Delta\nu_{+}/\nu_{inc}$, on a aussi $\varepsilon = d_0\,\Delta\nu_{+}/\nu_{inc}$.
 
 ### II.7.c
 #### Solution
-À $d$ fixé, la fréquence transmise à l'ordre $p$ vaut $\nu = pc/(2d)$. Deux ordres successifs ($p$ et $p+1$) d'une même longueur d'onde sont donc séparés en fréquence de :
+Avec $\delta = \lambda_{inc}/2$ (II.4.b) et $\varepsilon = d_0\,\Delta\nu_{+}/\nu_{inc}$ (II.7.b) :
 
-$$\boxed{Z = \Delta\nu_{\text{FSR}} = \frac{c}{2d}}$$
+$$\boxed{Z = \Delta\nu_{+}\,\frac{\delta}{\varepsilon} = \frac{\lambda_{inc}\,\nu_{inc}}{2d_0} = \frac{c}{2d_0}}$$
 
-C'est l'**intervalle spectral libre**. Pour éviter le recouvrement des ordres (ambiguïté), il faut que $Z$ dépasse la largeur totale du spectre analysé, ici $\nu_{+} - \nu_{-} = 2\Delta\nu_{+}$ : **on ne peut pas travailler si $Z < 2\Delta\nu_{+}$**. Il faut donc choisir $d_0$ tel que $c/(2d_0) > 2\Delta\nu_{+}$, c'est-à-dire $d_0 < c/(4\Delta\nu_{+})$.
+$Z$ est l'écart de fréquence qui correspond au passage d'un ordre au suivant (un déplacement $\varepsilon$ vaut $\Delta\nu_{+}$, un déplacement $\delta$ vaut $Z$) : c'est l'**intervalle spectral libre**.
 
-Avec $\Delta\nu_{+} = 5{,}4$ GHz : $d_0 < 3{,}0\times10^{8}/(4 \times 5{,}4\times10^{9}) \approx 1{,}39$ cm. Pour $d_0 = 1{,}25$ cm : $Z = c/(2d_0) = 12$ GHz $> 2 \times 5{,}4 = 10{,}8$ GHz : **oui, la valeur 1,25 cm convient**.
+Si $\Delta\nu_{+} > Z$, alors $\varepsilon > \delta$ : les pics Brillouin d'ordre $p$ sortent de l'intervalle $[d_0 - \delta, d_0 + \delta]$ et se mêlent aux pics des ordres voisins. **On ne peut pas travailler ainsi** : l'attribution des pics est ambiguë ($\Delta\nu_{+}$ n'est connu que modulo $Z$).
+
+Il faut donc choisir $d_0$ tel que $Z > \Delta\nu_{+}$, soit $d_0 < c/(2\Delta\nu_{+}) \approx 2{,}8$ cm ; mieux, $Z > 2\Delta\nu_{+}$, soit $d_0 < c/(4\Delta\nu_{+}) \approx 1{,}4$ cm, pour que le pic $\nu_{+}$ d'un ordre ne croise pas le pic $\nu_{-}$ de l'ordre voisin (sans prendre $d_0$ trop petit : la résolution croît avec $p$, donc avec $d_0$).
+
+Pour $d_0 = 1{,}25$ cm : $Z = c/(2d_0) = 12$ GHz $> 2 \times 5{,}4 = 10{,}8$ GHz : **oui, la valeur 1,25 cm convient**.
 
 ### II.7.d
 #### Solution
@@ -248,27 +258,33 @@ Allure de $I(d)$ sur $[d_0 - \delta, d_0 + \delta]$ (pics Brillouin légèrement
 
 ```text
 I
-│        ▲          ▲▲▲          ▲
-│        │          │││          │
-└────────┴──────────┴┴┴──────────┴─── d
-      d0-δ       d0-|ε| d0 d0+ε   d0+δ
-      νinc      ν+      │  ν-     νinc
-      p-1       p       p  p       p+1
-                   νinc (p)
+│         2 3               5 6
+│  1      ▲ ▲       4       ▲ ▲      7
+│  ▲      │ │       ▲       │ │      ▲
+│  │      │ │       │       │ │      │
+└──┴──────┴─┴───────┴───────┴─┴──────┴──► d
 ```
 
-Cinq pics : en $d_0 - \delta$ et $d_0 + \delta$ la composante $\nu_{inc}$ aux ordres $p-1$ et $p+1$ ; au voisinage de $d_0$ le triplet d'ordre $p$ : $\nu_{+}$ en $d_0 - \varepsilon$, $\nu_{inc}$ en $d_0$, $\nu_{-}$ en $d_0 + \varepsilon$. ($|\varepsilon| \approx d_0 \times 9{,}6\times10^{-6} \approx 120$ nm $< \delta = \lambda/2 \approx 266$ nm.)
+| Pic | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|
+| Position | $d_0-\delta$ | $d_0-\delta+\varepsilon$ | $d_0-\varepsilon$ | $d_0$ | $d_0+\varepsilon$ | $d_0+\delta-\varepsilon$ | $d_0+\delta$ |
+| Ordre | $p-1$ | $p-1$ | $p$ | $p$ | $p$ | $p+1$ | $p+1$ |
+| Fréquence | $\nu_{inc}$ | $\nu_{-}$ | $\nu_{+}$ | $\nu_{inc}$ | $\nu_{-}$ | $\nu_{+}$ | $\nu_{inc}$ |
+
+Sept pics : chaque composante donne un pic par ordre. Outre le triplet d'ordre $p$ autour de $d_0$ et les pics $\nu_{inc}$ d'ordres $p \pm 1$ aux bords, la fenêtre contient le pic d'ordre $p-1$ de $\nu_{-}$, en $(p-1)\lambda_{-}/2 \approx d_0 - \delta + \varepsilon$, et le pic d'ordre $p+1$ de $\nu_{+}$, en $(p+1)\lambda_{+}/2 \approx d_0 + \delta - \varepsilon$. Pour $d_0 = 1{,}25$ cm : $\varepsilon \approx d_0 \times 9{,}6\times10^{-6} \approx 120$ nm et $\delta = \lambda_{inc}/2 = 265$ nm, soit $\varepsilon \approx 0{,}45\,\delta$.
 
 ### II.8.a
 #### Solution
-Avec $Z = 15$ GHz, les composantes se retrouvent à $\pm 5{,}4$ GHz de $\nu_{inc}$, repliées dans l'intervalle spectral libre ($15 - 5{,}4 = 9{,}6$ GHz) :
+L'axe du tableau est gradué en fréquence : un déplacement $\delta$ du miroir vaut $Z = 15$ GHz, un déplacement $\varepsilon$ vaut $\Delta\nu_{+} = 5{,}4$ GHz (I.10.b). Les pics $\nu_{inc}$ ($G = 0{,}89$) sont en 0, 15 et 30 GHz ; les pics Brillouin ($G = 0{,}99$) sont à 5,4 GHz de part et d'autre de chacun ($15 - 5{,}4 = 9{,}6$ GHz). Un décalage en fréquence croissant correspond à $d$ décroissant ($\nu = pc/(2d)$ à l'ordre $p$), donc à des ordres décroissants ; en notant $p$ l'ordre du premier pic :
 
 | Décalage (GHz) | 0,0 | 5,4 | 9,6 | 15,0 | 21,4 | 25,6 | 30,0 |
 |---|---|---|---|---|---|---|---|
-| Ordre | $p$ | $p$ | $p+1$ | $p+1$ | $p+1$ | $p+2$ | $p+2$ |
+| Ordre | $p$ | $p$ | $p-1$ | $p-1$ | $p-1$ | $p-2$ | $p-2$ |
 | Fréquence | $\nu_{inc}$ | $\nu_{+}$ | $\nu_{-}$ | $\nu_{inc}$ | $\nu_{+}$ | $\nu_{-}$ | $\nu_{inc}$ |
 
-avec $\nu_{\pm} = \nu_{inc} \pm 5{,}4$ GHz.
+avec $\nu_{\pm} = \nu_{inc} \pm 5{,}4$ GHz. Si l'on gradue au contraire l'axe dans le sens des $d$ croissants (miroirs écartés, comme sur le tracé de II.7.d), les ordres croissent ($p$, $p$, $p+1$, $p+1$, $p+1$, $p+2$, $p+2$) et les rôles de $\nu_{+}$ et $\nu_{-}$ s'échangent ($\nu_{inc}$, $\nu_{-}$, $\nu_{+}$, $\nu_{inc}$, $\nu_{-}$, $\nu_{+}$, $\nu_{inc}$).
+
+Remarque : la périodicité $Z = 15$ GHz donne $15 + 5{,}4 = 20{,}4$ GHz et $30 - 5{,}4 = 24{,}6$ GHz ; les valeurs 21,4 et 25,6 du tableau sont vraisemblablement des coquilles de l'énoncé.
 
 ### II.8.b
 #### Solution
@@ -276,31 +292,39 @@ D'après I.10.a à $\theta = 90°$ : $\Delta\nu_{+} = 2nV\sin45°/\lambda_{inc}$
 
 $$V = \frac{\lambda_{inc}\,\Delta\nu_{+}}{2n\sin45°}$$
 
-$$\boxed{V = \frac{532\times10^{-9} \times 4{,}8\times10^{9}}{2 \times 1{,}33 \times \sin 45°} \approx 1{,}36\times10^{3}\ \text{m.s}^{-1} \approx 1\,360\ \text{m/s}}$$
+$$\boxed{V = \frac{0{,}53\times10^{-6} \times 4{,}8\times10^{9}}{2 \times 1{,}33 \times \sin 45°} \approx 1{,}35\times10^{3}\ \text{m.s}^{-1}}$$
+
+(en supposant l'indice $n = 1{,}33$ inchangé dans l'eau métastable).
 
 ### II.9.a
 #### Solution
-En incidence oblique $\alpha$ (cavité d'air, $n = 1$), le trajet supplémentaire entre deux rayons transmis successifs est $2d\cos\alpha$ :
+En incidence oblique $\alpha$ (cavité d'air, $n = 1$), le rayon suivant parcourt en plus un aller-retour oblique dans la cavité, de longueur $2d/\cos\alpha$, et ressort décalé de $2d\tan\alpha$ le long du miroir ; pendant ce temps, le rayon précédent parcourt $2d\tan\alpha\sin\alpha$ jusqu'au plan d'onde commun :
+
+$$\Delta L = \frac{2d}{\cos\alpha} - 2d\tan\alpha\sin\alpha = \frac{2d\,(1-\sin^2\alpha)}{\cos\alpha}$$
 
 $$\boxed{\Delta L = 2d\cos\alpha}$$
 
 ### II.9.b
 #### Solution
-Le déphasage entre deux rayons transmis successifs est $\delta = (2\pi/\lambda_0)\Delta L = (4\pi d\cos\alpha)/\lambda_0$. Chaque aller-retour dans la cavité ajoute deux réflexions d'amplitude $r$, soit un facteur $r^2 = R$ et un déphasage $\delta$. Le $n$-ième rayon transmis ($n = 0,1,2,\dots$) a donc pour amplitude complexe :
+Le déphasage entre deux rayons transmis successifs est $\varphi = (2\pi/\lambda_0)\Delta L = (4\pi d\cos\alpha)/\lambda_0$. Chaque aller-retour dans la cavité ajoute deux réflexions d'amplitude $r$, soit un facteur $r^2 = R$ et un déphasage $\varphi$. Le $n$-ième rayon transmis ($n = 1, 2, 3, \dots$, le premier ayant l'amplitude $a$) a donc pour amplitude complexe :
 
-$$\boxed{a_n = a\,R^{n}\,e^{in\delta}}$$
+$$\boxed{a_n = a\,R^{\,n-1}\,e^{i(n-1)\varphi}}$$
 
 ### II.9.c
 #### Solution
-Amplitude totale (somme géométrique de raison $R e^{i\delta}$) :
+Amplitude totale (somme géométrique de raison $x = R e^{i\varphi}$ ; $|x| = R < 1$, donc $x^{N+1} \to 0$ quand $N \to \infty$) :
 
-$$A = \sum_{n=0}^{\infty} a_n = \frac{a}{1 - R e^{i\delta}}$$
+$$\boxed{A = a\sum_{n=0}^{\infty} R^{n} e^{in\varphi} = \frac{a}{1 - R e^{i\varphi}}}$$
 
-Le facteur de transmission $G = I/I_{ref} = |A/a|^2$ vaut :
+L'intensité est proportionnelle à $|A|^2$ :
 
-$$\boxed{G(\alpha,d) = \frac{1}{|1 - R e^{i\delta}|^2} = \frac{1}{1 + F\sin^2(\delta/2)} \qquad \text{avec} \qquad F = \frac{4R}{(1-R)^2}}$$
+$$|A|^2 = \frac{a^2}{1 + R^2 - 2R\cos\varphi} = \frac{a^2}{(1-R)^2 + 4R\sin^2(\varphi/2)}$$
 
-(fonction d'Airy), avec $\delta = 4\pi d\cos\alpha/\lambda_0$.
+Elle est maximale pour $\sin(\varphi/2) = 0$ : $I_{ref} = I_{max} \propto a^2/(1-R)^2$. On retrouve le facteur de transmission de l'énoncé, avec $\varphi/2 = 2\pi d\cos\alpha/\lambda_0$ :
+
+$$G(\alpha,d) = \frac{I}{I_{max}} = \left[1 + \frac{4R}{(1-R)^2}\sin^2\left(\frac{2\pi}{\lambda_0}d\cos\alpha\right)\right]^{-1}$$
+
+(fonction d'Airy ; on note $F = 4R/(1-R)^2$).
 
 ### II.9.d
 #### Solution
@@ -308,17 +332,19 @@ Dans le plan focal de la lentille, les maxima correspondent aux directions $\alp
 
 ### II.9.e
 #### Solution
-Les pics d'intensité ($G = 1$) correspondent à $\delta = 2m\pi$, soit :
+Les pics d'intensité ($G = 1$) correspondent à $\sin(\varphi/2) = 0$ :
 
-$$\boxed{2d\cos\alpha = m\lambda_0 \qquad (m \in \mathbb{Z})}$$
+$$\boxed{\varphi = 2m\pi \qquad (m \in \mathbb{Z})}$$
+
+soit $2d\cos\alpha = m\lambda_0$.
 
 ### II.9.f
 #### Solution
-Pour $\alpha = 0$ et $R = 1 - \rho$ avec $\rho \ll 1$ : $F = 4R/(1-R)^2 \approx 4/\rho^2$. Au voisinage d'un pic $\delta = 2m\pi + \varepsilon$ (avec $|\varepsilon| \ll 1$, $\sin^2(\delta/2) \approx \varepsilon^2/4$) :
+Pour $\alpha = 0$ et $R = 1 - \rho$ avec $\rho \ll 1$ : $F = 4R/(1-R)^2 = 4(1-\rho)/\rho^2 \approx 4/\rho^2$, donc :
 
-$$\boxed{G \approx \frac{1}{1 + \left(\dfrac{\varepsilon}{\rho}\right)^2} = \frac{\rho^2}{\rho^2 + (\delta - 2m\pi)^2}}$$
+$$\boxed{G(0,d) \approx \left[1 + \frac{4}{\rho^2}\sin^2\left(\frac{2\pi d}{\lambda_0}\right)\right]^{-1}}$$
 
-**Profil lorentzien** en $\delta$, de demi-largeur à mi-hauteur $\rho$.
+Au voisinage d'un pic ($\varphi = 2m\pi + u$ avec $|u| \ll 1$, $\sin^2(\varphi/2) \approx u^2/4$), $G \approx 1/(1 + u^2/\rho^2)$ : **profil lorentzien** en $\varphi$, de demi-largeur à mi-hauteur $\rho$.
 
 ### II.10.a
 #### Solution
@@ -326,21 +352,25 @@ On a déjà rencontré cette notion de **largeur à mi-hauteur** avec la courbe 
 
 ### II.10.b
 #### Solution
-$d_0 = p\lambda_0/2$ avec $\lambda_0 = 532$ nm :
+$d_0 = p\lambda_0/2$ avec $\lambda_0 = \lambda_{inc} = 0{,}53$ µm :
 
-$$\boxed{p = \frac{2d_0}{\lambda_0} = \frac{2 \times 1{,}2615\times10^{-2}}{532\times10^{-9}} \approx 4{,}74\times10^{4} \quad (p = 47\,426)}$$
+$$\boxed{p = \frac{2d_0}{\lambda_0} = \frac{2 \times 1{,}2615\times10^{-2}}{0{,}53\times10^{-6}} \approx 4{,}76\times10^{4}}$$
+
+(l'entier le plus proche est $p = 47\,604$ ; la précision de $\lambda_0$ ne garantit que les premiers chiffres).
 
 ### II.10.c
 #### Solution
-$G_{max} = 1$ ; on cherche l'intervalle autour de $d_0$ où $G > 1/2$. D'après II.9.f, $G > 1/2 \iff |\varepsilon| = |\delta - 2p\pi| < \rho$. La demi-largeur en phase vaut donc :
+$G_{max} = 1$ ; on cherche l'intervalle autour de $d_0$ où $G(0,d) > 1/2$. D'après II.9.f, il faut $(4/\rho^2)\sin^2(2\pi d/\lambda_0) < 1$. Avec $d = d_0 + x$ et $2\pi d_0/\lambda_0 = p\pi$, on a $|\sin(2\pi d/\lambda_0)| = |\sin(2\pi x/\lambda_0)| \approx 2\pi|x|/\lambda_0$, d'où $|x| < \rho\lambda_0/(4\pi)$ :
 
-$$\boxed{\Delta\delta = \rho}$$
+$$d^{\pm} = d_0 \pm \frac{\rho\lambda_0}{4\pi}$$
+
+$$\boxed{\Delta d = d^{+} - d^{-} = \frac{\rho\lambda_0}{2\pi}}$$
 
 ### II.10.d
 #### Solution
-À l'ordre $p$ fixé, deux longueurs d'onde $\lambda$ et $\lambda + \Delta\lambda$ donnent des pics en $d = p\lambda/2$ et $d + p\Delta\lambda/2$, séparés de $p\Delta\lambda/2$. Ils sont distinguables si cette séparation dépasse la demi-largeur $\Delta d = \rho\lambda_0/(4\pi)$ (de II.10.c, avec $\delta = 4\pi d/\lambda_0$) :
+À l'ordre $p$ fixé, deux longueurs d'onde $\lambda$ et $\lambda + \Delta\lambda$ donnent des pics en $d = p\lambda/2$ et $d + p\Delta\lambda/2$, séparés de $p\Delta\lambda/2$. Ils sont distinguables si cette séparation dépasse la demi-largeur $\Delta d/2$ (le « $\Delta\lambda/2$ » de l'énoncé se lit $\Delta d/2$, sinon $\rho$ n'interviendrait pas) :
 
-$$\frac{p\,\Delta\lambda}{2} > \Delta d = \frac{\rho\lambda_0}{4\pi}$$
+$$\frac{p\,\Delta\lambda}{2} > \frac{\Delta d}{2} = \frac{\rho\lambda_0}{4\pi}$$
 
 $$\boxed{\Delta\lambda_{min} = \frac{\rho\,\lambda_0}{2\pi p} \qquad \text{soit} \qquad \frac{\Delta\lambda_{min}}{\lambda_0} = \frac{\rho}{2\pi p}}$$
 
@@ -348,33 +378,33 @@ $$\boxed{\Delta\lambda_{min} = \frac{\rho\,\lambda_0}{2\pi p} \qquad \text{soit}
 
 ### II.10.e
 #### Solution
-Si $R \to 1$ ($\rho \to 0$), alors $F = 4R/(1-R)^2 \to \infty$ : $G \approx 0$ partout sauf dans l'intervalle $|\delta - 2m\pi| < \rho \to 0$. **Les pics deviennent infiniment fins et l'intensité est négligeable entre les pics**, ce qui justifie l'hypothèse de II.4.a (intensité très faible hors des $d_p$).
+Pour $\rho \ll 1$, la largeur d'un pic $\Delta d = \rho\lambda_0/(2\pi)$ est très petite devant l'écart $\delta = \lambda_0/2$ entre deux pics ($\Delta d/\delta = \rho/\pi$), et entre les pics $G$ descend jusqu'à $G_{min} \approx \rho^2/4 \ll 1$. **Les pics sont très fins et l'intensité est négligeable entre eux**, ce qui justifie l'hypothèse de II.4.a (intensité très faible hors des $d_p$).
 
 ### II.11
 #### Solution
-$R = 0{,}95$, donc $\rho = 0{,}05$, et $p = 47\,426$, $\lambda_0 = 532$ nm.
+$R = 0{,}95$, donc $\rho = 0{,}05$, avec $p \approx 4{,}76\times10^{4}$ et $\lambda_0 = 0{,}53$ µm.
 
-Demi-largeur en $d$ :
+Largeur à mi-hauteur en $d$ :
 
-$$\boxed{\Delta d = \frac{\rho\lambda_0}{4\pi} = \frac{0{,}05 \times 532\times10^{-9}}{4\pi} \approx 2{,}1\ \text{nm}}$$
+$$\boxed{\Delta d = \frac{\rho\lambda_0}{2\pi} = \frac{0{,}05 \times 0{,}53\times10^{-6}}{2\pi} \approx 4{,}2\ \text{nm}}$$
 
 Résolution spectrale :
 
-$$\boxed{\frac{\Delta\lambda_{min}}{\lambda_0} = \frac{\rho}{2\pi p} = \frac{0{,}05}{2\pi \times 47\,426} \approx 1{,}7\times10^{-7} \quad (\Delta\lambda_{min} \approx 0{,}09\ \text{pm})}$$
+$$\boxed{\frac{\Delta\lambda_{min}}{\lambda_0} = \frac{\rho}{2\pi p} = \frac{0{,}05}{2\pi \times 4{,}76\times10^{4}} \approx 1{,}7\times10^{-7} \quad (\Delta\lambda_{min} \approx 0{,}09\ \text{pm})}$$
 
 Minimum du facteur de transmission (entre les pics) :
 
 $$\boxed{G_{min} = \frac{1}{1+F} = \frac{(1-R)^2}{(1-R)^2 + 4R} = \frac{0{,}0025}{3{,}8025} \approx 6{,}6\times10^{-4}}$$
 
-**Conclusion** : le décalage Brillouin de l'eau saturante à 50 °C vaut $\Delta\lambda \approx 5{,}1$ pm (5,4 GHz), très supérieur à $\Delta\lambda_{min} \approx 0{,}09$ pm (largeur des pics $\approx 0{,}2$ GHz en fréquence) : **le décalage est parfaitement résolu**, avec un contraste élevé ($G_{min} \approx 7\times10^{-4}$). L'observation est possible.
+**Conclusion** : le décalage Brillouin de l'eau saturante à 50 °C vaut $\Delta\lambda \approx 5{,}1$ pm (5,4 GHz), très supérieur à $\Delta\lambda_{min} \approx 0{,}09$ pm (largeur des pics $\approx 0{,}2$ GHz en fréquence) : **le décalage est parfaitement résolu**, avec un contraste élevé ($G_{min} \approx 7\times10^{-4}$). De plus $Z = c/(2d_0) \approx 11{,}9$ GHz $> 2\Delta\nu_{+}$ pour $d_0 = 1{,}2615$ cm : pas de recouvrement d'ordres. L'observation est possible.
 
 ### II.12
 #### Solution
 Ondes stationnaires dans la cavité ($0 < x < d$, murs parfaitement réfléchissants) : $\phi(x) = A\sin(kx)$ avec $\phi(d) = 0$, soit $kd = p\pi$, c'est-à-dire :
 
-$$\boxed{2d = p\lambda, \qquad k = \frac{p\pi}{d}}$$
+$$\boxed{2d = p\lambda, \qquad k_p = \frac{p\pi}{d}, \qquad \nu_p = \frac{pc}{2d}}$$
 
-On retrouve la condition d'interférences constructives (et de pics de transmission) de II.2–II.3 : **les pics de l'interféromètre sont les modes propres (résonances) de la cavité**, la phase accumulée sur un aller-retour valant $2p\pi$.
+On retrouve la condition d'interférences constructives $d_p = p\lambda/2$ de II.4.a, et l'écart entre deux modes successifs, $\nu_{p+1} - \nu_p = c/(2d)$, est l'intervalle spectral libre $Z$ de II.7.c : **les pics de l'interféromètre sont les modes propres (résonances) de la cavité**, la phase accumulée sur un aller-retour valant $2p\pi$.
 
 ## Partie III — Particule encagée dans un puits de potentiel infini
 
@@ -382,13 +412,13 @@ On retrouve la condition d'interférences constructives (et de pics de transmiss
 #### Solution
 Équation de Schrödinger dépendant du temps :
 
-$$\boxed{i\hbar\frac{\partial\Psi}{\partial t} = \hat{H}\Psi = -\frac{\hbar^2}{2m}\frac{\partial^2\Psi}{\partial x^2} + V(x)\Psi}$$
+$$\boxed{i\hbar\frac{\partial\Psi}{\partial t} = \hat{H}\Psi = -\frac{\hbar^2}{2m}\frac{\partial^2\Psi}{\partial x^2} + U(x)\Psi}$$
 
-Pour une fonction d'onde stationnaire $\Psi(x,t) = \phi(x)e^{-iEt/\hbar}$ : $-\frac{\hbar^2}{2m}\phi'' + V\phi = E\phi$.
+Pour une fonction d'onde stationnaire $\Psi(x,t) = \phi(x)e^{-iEt/\hbar}$ : $-\frac{\hbar^2}{2m}\phi'' + U\phi = E\phi$.
 
 ### III.2
 #### Solution
-Pour $x < -a$ et $x > a$, $V = +\infty$. L'équation $-\frac{\hbar^2}{2m}\phi'' + V\phi = E\phi$ à énergie $E$ finie impose :
+Pour $x < -a$ et $x > a$, $U \to +\infty$. L'équation $-\frac{\hbar^2}{2m}\phi'' + U\phi = E\phi$ à énergie $E$ finie impose :
 
 $$\boxed{\phi(x) = 0 \quad \text{pour} \quad x \leq -a \ \text{et} \ x \geq a}$$
 
@@ -396,7 +426,7 @@ $$\boxed{\phi(x) = 0 \quad \text{pour} \quad x \leq -a \ \text{et} \ x \geq a}$$
 
 ### III.3
 #### Solution
-Dans $-a < x < a$ ($V = 0$) : $\phi'' + k^2\phi = 0$ avec $k = \sqrt{2mE}/\hbar$. Les conditions $\phi(\pm a) = 0$ sélectionnent les solutions paires ($\cos kx$, $ka = (2q+1)\pi/2$) et impaires ($\sin kx$, $ka = q\pi$), soit globalement :
+Dans $-a < x < a$ ($U = 0$) : $\phi'' + k^2\phi = 0$ avec $k = \sqrt{2mE}/\hbar$. La solution générale $\phi(x) = A\cos kx + B\sin kx$ et les conditions $\phi(\pm a) = 0$ donnent $A\cos ka = 0$ et $B\sin ka = 0$ : solutions paires ($B = 0$, $ka = (2j+1)\pi/2$) ou impaires ($A = 0$, $ka = j\pi$, $j \geq 1$), soit globalement :
 
 $$k_n a = \frac{n\pi}{2}, \qquad n = 1, 2, 3, \dots$$
 
@@ -417,11 +447,14 @@ $$\boxed{\phi_n(x) = \frac{1}{\sqrt{a}}\cos\left(\frac{n\pi x}{2a}\right) \ \ (n
 Allure des deux premiers niveaux :
 
 ```text
-φ1 (n=1, paire)          φ2 (n=2, impaire)
-│    ╭─╮                 │   ╭──╮   ╭──╮
-│   ╱   ╲                │  ╱    ╲ ╱    ╲
-┼──┴─────┴── x           ┼─┘      ╳      └─ x
--a  0   +a               -a      0      +a
+φ1 (n = 1, paire)             φ2 (n = 2, impaire)
+
+      ╭───╮                               ╭───╮
+    ╱       ╲                            ╱     ╲
+──┴─────┼─────┴── x           ──┬───────┼───────┴── x
+ -a     0     +a                 ╲     ╱
+                                  ╰───╯
+                               -a       0       +a
 ```
 
 $\phi_1 = a^{-1/2}\cos(\pi x/2a)$ : maximale en $x=0$, nulle en $\pm a$, sans nœud. $\phi_2 = a^{-1/2}\sin(\pi x/a)$ : nulle en $-a$, $0$, $+a$ (un nœud en 0), deux lobes de signes opposés.
@@ -450,25 +483,25 @@ $$\boxed{\langle x \rangle = \int_{-a}^{a} x\,|\phi_1(x)|^2\,dx = 0}$$
 
 ### III.9
 #### Solution
-Le calcul de la valeur moyenne du carré de la distance au centre donne :
+L'énoncé donne $\sqrt{\langle x^2 \rangle} = a/\sqrt{3}$. Comme $\langle x \rangle = 0$ (III.8), l'écart-type de position vaut :
+
+$$\boxed{\Delta x = \sqrt{\langle x^2\rangle - \langle x\rangle^2} = \frac{a}{\sqrt{3}} \approx 0{,}58\,a}$$
+
+Remarque : $a/\sqrt{3}$ est la valeur d'une densité de probabilité uniforme sur $[-a, a]$. Le calcul exact dans l'état fondamental (deux intégrations par parties) donne
 
 $$\langle x^2 \rangle = \frac{1}{a}\int_{-a}^{a} x^2\cos^2\left(\frac{\pi x}{2a}\right)dx = a^2\left(\frac{1}{3} - \frac{2}{\pi^2}\right)$$
 
-Comme $\langle x \rangle = 0$, l'écart-type de position vaut :
-
-$$\boxed{\Delta x = \sqrt{\langle x^2\rangle} = a\sqrt{\frac{1}{3} - \frac{2}{\pi^2}} \approx 0{,}36\,a}$$
-
-(On trouve aussi $\langle |x| \rangle = a\left(\frac{1}{2} - \frac{2}{\pi^2}\right) \approx 0{,}30\,a$.)
+soit $\Delta x \approx 0{,}36\,a$ : l'ordre de grandeur, une fraction de $a$, est le même.
 
 ### III.10
 #### Solution
-Par Heisenberg, $\Delta p \sim \hbar/(2\Delta x) \approx \hbar/(0{,}72a)$, soit **l'ordre de grandeur $\Delta p \sim \hbar/a$**.
+Par Heisenberg, $\Delta p \gtrsim \hbar/(2\Delta x) = \sqrt{3}\,\hbar/(2a) \approx 0{,}9\,\hbar/a$, soit **l'ordre de grandeur $\Delta p \sim \hbar/a$** (valeur exacte, puisque $\langle p \rangle = 0$ : $\Delta p = \sqrt{2mE_1} = \pi\hbar/(2a) \approx 1{,}6\,\hbar/a$).
 
 L'énergie du fondamental vaut $E_1 = \pi^2\hbar^2/(8ma^2) \approx 1{,}2\,\hbar^2/(ma^2)$, du même ordre que $(\Delta p)^2/(2m) \sim \hbar^2/(2ma^2)$ : **oui, c'est cohérent** — l'énergie de confinement est bien l'énergie cinétique minimale imposée par l'incertitude de position.
 
 ## Bilan
 
-- **Dualité onde-corpuscule** : $E = h\nu = \hbar\omega$, $\vec{p} = \hbar\vec{k}$ (photon : $p = h/\lambda = nh\nu/c$ dans un milieu d'indice $n$) ; onde de matière $\lambda = h/\sqrt{2mE}$ (électron accéléré : $U \approx 150$ V pour $\lambda = 0{,}1$ nm) ; à 300 K, $\lambda_{\text{électron}} \approx 6$ nm $\gg a$, traitement classique ; phonon : $p = h\nu/V$, $E = h\nu$ (très inférieurs aux photons visibles) ; choc photon-phonon : conservation de $\vec{p}$ et de $E$, décalage Brillouin $\Delta\nu = (2nV/\lambda_{inc})\sin(\theta/2) \approx 5{,}4$ GHz à 90° ($\Delta\lambda/\lambda \approx 9{,}6\times10^{-6}$).
-- **Fabry-Pérot** : $\Delta L = 2d$ (incidence normale), $p = 2d/\lambda$, FSR $Z = c/(2d)$, facteur d'Airy $G = 1/(1 + F\sin^2(\delta/2))$ avec $F = 4R/(1-R)^2$, pics lorentziens de demi-largeur $\rho = 1-R$ en phase, $\Delta d = \rho\lambda_0/(4\pi)$, $\Delta\lambda_{min}/\lambda_0 = \rho/(2\pi p)$ ; pour $R = 0{,}95$ : $\Delta\lambda_{min} \approx 0{,}09$ pm, $G_{min} \approx 6{,}6\times10^{-4}$ → le doublet Brillouin (5,4 GHz) est résolu. Les pics sont les modes de la cavité ($2d = p\lambda$).
-- **Puits infini** : $E_n = n^2\pi^2\hbar^2/(8ma^2)$, $\phi_n$ paire/impaire alternée, $\langle x\rangle = 0$, $\Delta x \approx 0{,}36a$, $E \geq \hbar^2/(8ma^2) > 0$ (Heisenberg), $\Delta p \sim \hbar/a$ cohérent avec $E_1$.
-- **Limites** : extraction texte sans formules en ligne ni OCR des figures 1–3 ; formules restituées, $\lambda_{inc} = 532$ nm déduit du tableau 1 ; voir la revue.
+- **Dualité onde-corpuscule** : $E = h\nu = \hbar\omega$, $\vec{p} = \hbar\vec{k}$ (photon : $p = h/\lambda = nh/\lambda_0$ dans un milieu d'indice $n$) ; onde de matière $\lambda = h/\sqrt{2mE}$ (électron accéléré : $U \approx 150$ V pour $\lambda = 0{,}1$ nm) ; à 300 K, $\lambda_{\text{électron}} \approx 6$ nm $\gg a$, électron de conduction quantique ; phonon : $q = h\nu/V$, $e_p = h\nu$ (très inférieurs aux photons visibles) ; choc photon-phonon : conservation de $\vec{p}$ et de $E$, décalage Brillouin $\Delta\nu = (2nV/\lambda_{inc})\sin(\theta/2) \approx 5{,}4$ GHz à 90° ($\Delta\lambda/\lambda \approx 9{,}6\times10^{-6}$).
+- **Fabry-Pérot** : $\Delta L = 2d$ (incidence normale), $p = 2d/\lambda$, FSR $Z = c/(2d)$, facteur d'Airy $G = 1/(1 + F\sin^2(\varphi/2))$ avec $F = 4R/(1-R)^2$ et $\varphi = 4\pi d\cos\alpha/\lambda_0$, pics lorentziens de largeur à mi-hauteur $\Delta d = \rho\lambda_0/(2\pi)$ ($\rho = 1-R$), $\Delta\lambda_{min}/\lambda_0 = \rho/(2\pi p)$ ; pour $R = 0{,}95$ : $\Delta\lambda_{min} \approx 0{,}09$ pm, $G_{min} \approx 6{,}6\times10^{-4}$ → le doublet Brillouin (5,4 GHz) est résolu. Les pics sont les modes de la cavité ($2d = p\lambda$).
+- **Puits infini** : $E_n = n^2\pi^2\hbar^2/(8ma^2)$, $\phi_n$ paire/impaire alternée, $\langle x\rangle = 0$, $\Delta x = a/\sqrt{3}$, $E \geq \hbar^2/(8ma^2) > 0$ (Heisenberg), $\Delta p \sim \hbar/a$ cohérent avec $E_1$.
+- **Points d'énoncé à signaler** : valeurs 21,4 et 25,6 GHz du tableau 1 (20,4 et 24,6 attendus), « $\Delta\lambda/2$ » lu $\Delta d/2$ en II.10.d, valeur $a/\sqrt{3}$ approchée en III.9.
