@@ -1,28 +1,30 @@
-# DNB Générale — Mathématiques — Métropole — La Réunion Antilles — Guyane 2022 · Corrigé guidé
+# DNB Générale — Mathématiques — Métropole — La Réunion — Antilles — Guyane 2022 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-Épreuve de mathématiques du **diplôme national du brevet**, série générale, session 2022 (centres Métropole, La Réunion, Antilles, Guyane ; code 22GENMATMEAG1). **Durée 2 h, 100 points** répartis en cinq exercices de 20 points chacun ; calculatrice autorisée (avec mode examen actif ou « type collège »). Consigne transversale importante : **toutes les réponses doivent être justifiées** sauf indication contraire, et toute trace de recherche, même non aboutie, rapporte des points — il ne faut donc jamais laisser une question blanche.
+Épreuve de mathématiques du **diplôme national du brevet**, série générale, session 2022 (centres Métropole, La Réunion, Antilles, Guyane ; code 22GENMATMEAG1). **Durée 2 h, 100 points** répartis en cinq exercices de 20 points chacun ; calculatrice autorisée (avec mode examen actif ou « type collège »). Consigne transversale importante : **toutes les réponses doivent être justifiées** sauf indication contraire, et les traces de recherche sont prises en compte même si le travail n'est pas terminé.
 
 **Découpage et notions mobilisées** — cinq exercices indépendants :
 
 - **Exercice 1 — La largeur de la rivière** : géométrie plane en situation (droites perpendiculaires à une même droite, théorème de Thalès, théorème de Pythagore), changement d'unités (pas → mètres), calcul d'une vitesse moyenne et conversions m/s ↔ km/h ;
-- **Exercice 2 — QCM (5 questions)** : transformations (translation, homothétie, symétrie axiale), lecture graphique d'un antécédent, image par une fonction du second degré, médiane d'une série statistique, aires de triangles semblables ;
-- **Exercice 3 — Cartes Pokémon** : décomposition en produit de facteurs premiers, PGCD et algorithme d'Euclide (partage équitable), probabilité d'un événement sur un équiprobable ;
+- **Exercice 2 — QCM (5 questions)** : transformations (translation, homothétie, symétrie axiale), lecture graphique d'un antécédent, calcul d'une image, médiane d'une série statistique, aires de triangles semblables ;
+- **Exercice 3 — Cartes Pokémon** — décomposition en produit de facteurs premiers, recherche de diviseurs communs pour un partage équitable, calcul d'une probabilité en situation d'équiprobabilité.
 - **Exercice 4 — Rectangle, carré et Scratch** : expressions littérales (double distributivité, réduction), lecture et complétion d'un script Scratch, mise en équation simple ;
 - **Exercice 5 — La fuite d'eau** : proportionnalité et grandeurs (durées, volumes, unités), volume d'un cylindre, comparaison de volumes, pourcentage de diminution.
 
-**Difficulté et gestion du temps** : sujet de difficulté standard, très progressif, sans grande rédaction théorique. À raison de 24 minutes par exercice, il faut cibler d'abord les questions de calcul direct qui rapportent vite : Q3 et Q4 du QCM, Q1 de l'exercice 3, Q1 et Q2 de l'exercice 4, toutes les questions de l'exercice 5. Les questions « à démontrer » (exercice 1 Q1 et Q3, exercice 4 Q2) demandent de citer précisément le théorème utilisé : c'est là que se gagnent les points de rédaction. **Questions abordables à ne pas manquer** : exercice 3 en entier, exercice 5 en entier, exercice 4 Q1, Q2 et Q4, QCM Q3 et Q4.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; le schéma de l'exercice 1, les figures du QCM et le script Scratch de l'exercice 4 sont des images non reproduites. Pour ces questions, la méthode et les critères de choix sont donnés, et la réponse déductible du texte est indiquée, la limite étant signalée dans la revue.
+**Difficulté et gestion du temps** : sujet de difficulté standard, très progressif, sans grande rédaction théorique. À raison de 24 minutes par exercice, il faut cibler d'abord les questions de calcul direct : Q3 et Q4 du QCM, Q1 de l'exercice 3, Q1 et Q2 de l'exercice 4, toutes les questions de l'exercice 5. Pour les démonstrations de l'exercice 1, préciser les propriétés utilisées et vérifier leurs hypothèses. À la Q2 de l'exercice 4, détailler les produits de la double distributivité. **Questions abordables à ne pas manquer** : exercice 3 en entier, exercice 5 en entier, exercice 4 Q1, Q2 et Q4, QCM Q3 et Q4.
 
 ## Exercice 1 — La largeur de la rivière
 
-Cet exercice enchaîne une démonstration de parallélisme (Q1), un calcul de longueur par Thalès (Q2), un calcul de longueur par Pythagore combiné à Thalès (Q3) et un calcul de vitesse avec conversion (Q4). **Rappel de cours** : deux droites perpendiculaires à une même droite sont parallèles ; le théorème de Thalès, dans une configuration où deux droites parallèles coupent deux sécantes de sommet commun E, donne l'égalité des rapports $\dfrac{AE}{BE} = \dfrac{AC}{BD} = \dfrac{CE}{DE}$ ; dans un triangle rectangle, $a^2 + b^2 = c^2$ ; une vitesse moyenne vaut $v = \dfrac{d}{t}$, avec $1\ \text{m/s} = 3{,}6\ \text{km/h}$.
+Cet exercice enchaîne une démonstration de parallélisme (Q1), un calcul de longueur par Thalès (Q2), un calcul de longueur par Pythagore combiné à Thalès (Q3) et un calcul de vitesse avec conversion (Q4). **Rappel de cours** : deux droites perpendiculaires à une même droite sont parallèles ; le théorème de Thalès, dans une configuration où deux droites parallèles coupent deux droites sécantes en E, donne l'égalité des rapports $\dfrac{AE}{BE} = \dfrac{AC}{BD} = \dfrac{CE}{DE}$. Dans un triangle rectangle, le carré de la longueur de l'hypoténuse est la somme des carrés des longueurs des deux autres côtés.
+
+Une vitesse moyenne vaut $v = \dfrac{d}{t}$, avec $1\ \text{m/s} = 3{,}6\ \text{km/h}$.
 
 ### Q1
 > [!INDICATION]
@@ -38,14 +40,14 @@ Le schéma comporte les angles droits entre (AC) et (AB) en A, et entre (BD) et 
 $$\boxed{(AC) \parallel (BD)}$$
 
 > [!PIEGE]
-> La propriété s'appelle « droites perpendiculaires à une même droite » : ne pas l'invoquer avec des angles égaux quelconques (ce serait la configuration des angles alternes-internes, qui exige de lire ces angles sur la figure). Ici ce sont les angles droits marqués en A et en B qui portent la démonstration.
+> Le schéma n'est pas à l'échelle. S'appuyer sur les angles droits marqués en A et en B pour démontrer le parallélisme.
 
 > [!METHODE]
 > Quand une démonstration de parallélisme est demandée dans une situation concrète, la première propriété à tester est « perpendiculaires à une même droite » : elle ne demande aucun calcul, seulement la lecture des angles droits du schéma.
 
 ### Q2
 > [!INDICATION]
-> Les points A, E, B d'une part, C, E, D d'autre part sont alignés, E est le sommet commun, et la Q1 vient de prouver le parallélisme : reconnaître une configuration de Thalès « en fleur ».
+> Les points A, E, B d'une part, C, E, D d'autre part sont alignés, E est le sommet commun, et la Q1 vient de prouver le parallélisme : reconnaître une configuration de Thalès « en papillon ».
 
 > [!INDICATION]
 > Écrire la chaîne d'égalité des rapports, y remplacer les longueurs connues (20, 5, 1) et isoler AC.
@@ -58,7 +60,7 @@ $$\frac{AE}{BE} = \frac{AC}{BD} = \frac{CE}{DE}$$
 
 Avec AE = 20 pas, BE = 5 pas et BD = 1 pas :
 
-$$\frac{20}{5} = \frac{AC}{1} \quad \text{soit} \quad AC = 4$$
+$$\frac{20}{5} = \frac{AC}{1}$$
 
 $$\boxed{AC = 4 \text{ pas}}$$
 
@@ -76,7 +78,13 @@ $$\boxed{AC = 4 \text{ pas}}$$
 
 Dans le triangle EBD, l'angle en B est droit (la droite (BD) est perpendiculaire à (AB) qui porte (EB)), donc, d'après le théorème de Pythagore :
 
-$$DE^2 = EB^2 + BD^2 = 5^2 + 1^2 = 26$$
+$$
+\begin{aligned}
+DE^2 &= EB^2 + BD^2 \\
+&= 5^2 + 1^2 \\
+&= 26
+\end{aligned}
+$$
 
 $$DE = \sqrt{26} \approx 5{,}099 \text{ pas}$$
 
@@ -86,12 +94,12 @@ $$CE = 4 \times \sqrt{26} \approx 20{,}396 \text{ pas}$$
 
 Un pas valant 65 cm = 0,65 m :
 
-$$CE \approx 20{,}396 \times 0{,}65 \approx 13{,}26 \text{ m}$$
+$$CE = 4\sqrt{26} \times 0{,}65 \text{ m} \approx 13{,}26 \text{ m}$$
 
 $$\boxed{CE \approx 13{,}3 \text{ m (arrondi au décimètre)}}$$
 
 > [!PIEGE]
-> Garder la valeur exacte $4\sqrt{26}$ jusqu'au bout et n'arrondir qu'à la dernière ligne : arrondir DE avant de multiplier fausse le résultat final. L'énoncé demande l'arrondi **au décimètre** (un chiffre après la virgule), d'où 13,3 m et non 13,26 m.
+> Garder la valeur exacte $4\sqrt{26}$ jusqu'au bout et n'arrondir qu'à la dernière ligne : un arrondi prématuré de DE peut modifier le résultat final. L'énoncé demande l'arrondi **au décimètre** (un chiffre après la virgule), d'où 13,3 m et non 13,26 m.
 
 ### Q4
 > [!INDICATION]
@@ -102,38 +110,45 @@ $$\boxed{CE \approx 13{,}3 \text{ m (arrondi au décimètre)}}$$
 
 #### Solution
 
-**a.** Le bâton parcourt la distance CE = 13,3 m en 5 s, à vitesse constante ; sa vitesse moyenne vaut :
+**a.** Le bâton parcourt la distance CE en 5 s. Avec la longueur non arrondie de la Q3, sa vitesse moyenne vaut
 
-$$v = \frac{d}{t} = \frac{13{,}3}{5}$$
+$$
+\begin{aligned}
+v &= \frac{CE}{t} \\
+&= \frac{4\sqrt{26} \times 0{,}65}{5}\ \text{m/s}
+\end{aligned}
+$$
 
-$$\boxed{v = 2{,}66 \text{ m/s}}$$
+$$\boxed{v = 0{,}52\sqrt{26}\ \text{m/s} \approx 2{,}65\ \text{m/s}}$$
 
-**b.** On convertit en km/h (1 h = 3 600 s, 1 km = 1 000 m) :
+En reprenant la distance arrondie à 13,3 m, on obtient $\dfrac{13{,}3}{5} = 2{,}66$ m/s.
 
-$$v = 2{,}66 \times \frac{3600}{1000} = 9{,}576 \text{ km/h}$$
+**b.** On convertit en km/h (1 h = 3 600 s, 1 km = 1 000 m) en gardant la valeur non arrondie de la vitesse.
 
-Comme $9{,}576 < 10$, **l'affirmation est vraie** : le bâton se déplace à une vitesse moyenne d'environ 9,6 km/h, inférieure à 10 km/h.
+$$v = 0{,}52\sqrt{26} \times \frac{3\,600}{1\,000}\ \text{km/h} \approx 9{,}55\ \text{km/h}$$
+
+**L'affirmation est vraie.** La vitesse moyenne est inférieure à 10 km/h. Avec la distance arrondie, on arrive à la même conclusion puisque $2{,}66 \times 3{,}6 = 9{,}576 < 10$.
 
 > [!METHODE]
 > Conversion m/s → km/h : multiplier par 3,6 (et diviser dans l'autre sens). Justifier la comparaison par une inégalité écrite, jamais par un simple « c'est plus petit » : le correcteur attend l'unité et la conclusion en phrase.
 
 ## Exercice 2 — QCM
 
-Questionnaire à choix multiples : **aucune justification demandée**, une seule bonne réponse par ligne ; recopier le numéro de la question et la réponse. Les justifications ci-dessous servent à comprendre et à vérifier, elles ne sont pas à rédiger le jour J. **Rappel de cours** : translation, homothétie et symétrie axiale se distinguent par ce qu'elles font de la taille et de l'orientation ; l'antécédent de $a$ par $f$ est la solution de $f(x) = a$ ; la médiane d'une série rangée de $n$ valeurs est la valeur centrale ($n$ impair) ou la moyenne des deux centrales ($n$ pair) ; des triangles semblables de rapport de longueurs $k$ ont des aires dans le rapport $k^2$.
+Questionnaire à choix multiples : **aucune justification demandée**, une seule bonne réponse par ligne ; recopier le numéro de la question et la réponse. Les justifications ci-dessous servent à comprendre et à vérifier, elles ne sont pas à rédiger le jour J.
+
+**Rappel de cours** — Un antécédent de $a$ par $f$ est une solution de $f(x) = a$. La médiane d'une série rangée de $n$ valeurs est la valeur centrale ($n$ impair) ou la moyenne des deux centrales ($n$ pair).
+
+Des triangles semblables de rapport de longueurs $k$ ont des aires dans le rapport $k^2$.
 
 ### Q1
 > [!INDICATION]
-> Comparer taille et orientation des deux figures : chaque proposition agit différemment sur l'une ou l'autre.
+> Sur le quadrillage, comparer les déplacements qui font passer de A à A′, de B à B′ et de E à E′.
 
 #### Solution
 
-Critère de choix entre les trois propositions :
+Pour passer de A à A′, de B à B′ et de E à E′, on se déplace chaque fois de trois carreaux vers la droite et d'un carreau vers le bas. Ce même déplacement superpose la figure 1 à la figure 2.
 
-- une **translation** conserve la forme, la taille et l'orientation : la figure 2 est la figure 1 déplacée sans être retournée ni redimensionnée ;
-- une **homothétie** change la taille (agrandissement ou réduction) ;
-- une **symétrie axiale** donne l'effet miroir (orientation inversée par rapport à l'axe).
-
-Les deux figures du sujet ne sont pas reproduites dans l'extraction texte : on lit la réponse sur la figure imprimée avec ce critère (même taille et même orientation que la figure 1 → translation ; taille modifiée → homothétie ; effet miroir → symétrie axiale).
+$$\boxed{\text{Réponse A : une translation}}$$
 
 > [!PIEGE]
 > La symétrie axiale conserve les tailles comme la translation : c'est l'**orientation** qui les distingue. Retourner la figure sur sa feuille (ou le cahier et regarder par transparence) montre immédiatement s'il y a effet miroir.
@@ -146,7 +161,9 @@ Les deux figures du sujet ne sont pas reproduites dans l'extraction texte : on l
 
 L'**antécédent** de 2 est l'abscisse du point de la courbe dont l'ordonnée vaut 2 : on lit graphiquement l'abscisse $x$ telle que $g(x) = 2$ (ne pas confondre avec l'image de 2, qui est l'ordonnée du point d'abscisse 2).
 
-La représentation graphique n'est pas reproduite dans l'extraction texte : la réponse se lit sur la courbe imprimée avec ce critère (on part de 2 sur l'axe des ordonnées, on rejoint la courbe horizontalement puis on descend vers l'axe des abscisses).
+La droite horizontale d'ordonnée 2 coupe la courbe au point $(1\,; 2)$. On lit donc $g(1) = 2$.
+
+$$\boxed{\text{Réponse B : } 1}$$
 
 > [!METHODE]
 > Au QCM, le piège classique oppose l'image et l'antécédent : image de 2 = pointillés **verticaux** depuis x = 2 jusqu'à la courbe ; antécédent de 2 = pointillés **horizontaux** depuis y = 2 jusqu'à la courbe.
@@ -159,14 +176,23 @@ La représentation graphique n'est pas reproduite dans l'extraction texte : la r
 
 Avec $f(x) = 3x^2 - 7$ :
 
-$$f(3) = 3 \times 3^2 - 7 = 3 \times 9 - 7 = 27 - 7 = 20$$
+$$
+\begin{aligned}
+f(3) &= 3 \times 3^2 - 7 \\
+&= 3 \times 9 - 7 \\
+&= 27 - 7 \\
+&= 20
+\end{aligned}
+$$
 
-donc l'affirmation B est correcte. Vérification des autres : $f(2) = 3 \times 4 - 7 = 5 \neq 29$ (A fausse) ; $f$ est de degré 2, ce n'est pas une fonction affine (C fausse).
+L'affirmation B est donc correcte. L'affirmation A est fausse car $f(2) = 3 \times 4 - 7 = 5 \neq 29$.
+
+Enfin, $f(0) = -7$, $f(1) = -4$ et $f(2) = 5$. Quand $x$ augmente de 1, l'image augmente d'abord de 3, puis de 9. Pour une fonction affine $x \mapsto ax+b$, elle varierait chaque fois de $a$. L'affirmation C est donc fausse.
 
 $$\boxed{\text{Réponse B : } f(3) = 20}$$
 
 > [!PIEGE]
-> La priorité des opérations : $3x^2$ signifie $3 \times x^2$ (carré d'abord, multiplication ensuite). Calculer $(3x)^2$ ou $3x \times 2$ au lieu de $3 \times 2^2$ conduit aux mauvaises réponses A et C.
+> La priorité des opérations : $3x^2$ signifie $3 \times x^2$ (carré d'abord, multiplication ensuite). L'erreur $(3 \times 2)^2 - 7 = 29$ conduit à la réponse A. Remplacer $x^2$ par $2x$ donnerait à tort une fonction affine.
 
 ### Q4
 > [!INDICATION]
@@ -187,20 +213,32 @@ $$\boxed{\text{Réponse B : la médiane vaut } 4{,}91 \text{ m}}$$
 
 ### Q5
 > [!INDICATION]
-> La question porte sur des **aires** de triangles semblables : le rapport des aires est le carré du rapport des longueurs, jamais le rapport des longueurs lui-même.
+> Repérer deux côtés correspondants et calculer le rapport des longueurs du grand triangle à celles du petit. Que devient ce rapport pour les aires ?
 
 #### Solution
 
-Les triangles LAC et BUT sont semblables : leurs côtés correspondants sont proportionnels avec un rapport $k$, et leurs aires sont dans le rapport $k^2$. Un rapport d'aires est donc le **carré** d'un rapport de longueurs ; parmi les propositions, seule 9 est un carré parfait ($9 = 3^2$) : les longueurs du triangle BUT valent 3 fois celles du triangle LAC, et son aire vaut $3^2 = 9$ fois celle de LAC.
+Les triangles LAC et BUT sont semblables. Les côtés correspondants LA et BU mesurent respectivement 2,1 cm et 6,3 cm. Le coefficient d'agrandissement de LAC à BUT vaut
+
+$$
+\begin{aligned}
+k &= \frac{BU}{LA} \\
+&= \frac{6{,}3}{2{,}1} \\
+&= 3
+\end{aligned}
+$$
+
+Les aires sont donc multipliées par $k^2 = 3^2 = 9$.
 
 $$\boxed{\text{Réponse C : l'aire de LAC est multipliée par } 9}$$
 
 > [!METHODE]
-> Aire et longueur ne suivent pas la même proportionnalité : longueurs ×k, aires ×k², volumes ×k³. Ici la lecture des longueurs sur la figure (triplement) donne $k = 3$, d'où $k^2 = 9$ ; on reconnaît aussi le résultat au fait que seul un carré parfait peut être un rapport d'aires de rapport de longueurs entier.
+> Quand les longueurs sont multipliées par $k$, les aires sont multipliées par $k^2$ et les volumes par $k^3$. On peut vérifier le rapport de longueurs sur les bases des triangles avec $\dfrac{BT}{LC} = \dfrac{7{,}5}{2{,}5} = 3$.
 
 ## Exercice 3 — Cartes Pokémon
 
-Trois volets : décomposition en facteurs premiers (Q1), partage équitable par le PGCD (Q2), probabilité sur un équiprobable (Q3). **Rappel de cours** : une décomposition en produit de facteurs premiers n'écrit que des nombres premiers (2, 3, 5, 7, 11, 13, …) ; des paquets identiques utilisant toutes les cartes imposent que le nombre de paquets divise les deux effectifs, et le maximum est leur PGCD (algorithme d'Euclide : on divise jusqu'au reste nul, le PGCD est le dernier reste non nul) ; la probabilité d'un événement sur des cas équiprobables est $\dfrac{\text{cas favorables}}{\text{cas possibles}}$.
+Les trois questions portent sur la décomposition en facteurs premiers (Q1), le partage équitable des cartes (Q2) et la probabilité d'un tirage (Q3).
+
+**Rappel de cours** — Pour former des paquets identiques avec toutes les cartes, le nombre de paquets doit diviser chacun des deux effectifs. Si chaque carte a la même chance d'être tirée, la probabilité d'un événement est $\dfrac{\text{nombre de cas favorables}}{\text{nombre de cas possibles}}$.
 
 ### Q1.a
 > [!INDICATION]
@@ -217,7 +255,7 @@ Vérifions les trois propositions :
 $$\boxed{\text{Proposition 3 : } 252 = 2^2 \times 3^2 \times 7}$$
 
 > [!PIEGE]
-> Les trois propositions valent toutes 252 : ce n'est pas la valeur qui départage, c'est la **premièreté de chaque facteur**. 9 et 21 sont composés, donc hors jeu.
+> Les trois propositions valent toutes 252 : ce n'est pas la valeur qui départage, c'est la **primalité de chaque facteur**. 9 et 21 sont composés, donc hors jeu.
 
 ### Q1.b
 > [!INDICATION]
@@ -225,7 +263,13 @@ $$\boxed{\text{Proposition 3 : } 252 = 2^2 \times 3^2 \times 7}$$
 
 #### Solution
 
-$$156 = 2 \times 78 = 2 \times 2 \times 39 = 2 \times 2 \times 3 \times 13$$
+$$
+\begin{aligned}
+156 &= 2 \times 78 \\
+&= 2 \times 2 \times 39 \\
+&= 2 \times 2 \times 3 \times 13
+\end{aligned}
+$$
 
 $$\boxed{156 = 2^2 \times 3 \times 13}$$
 
@@ -240,34 +284,34 @@ $$\boxed{156 = 2^2 \times 3 \times 13}$$
 
 Des paquets identiques utilisant toutes les cartes exigent que le nombre de paquets divise à la fois 252 et 156. Or :
 
-$$252 = 36 \times 7 \quad \text{mais} \quad 156 = 36 \times 4 + 12$$
+$$
+\begin{aligned}
+252 &= 36 \times 7 \\
+156 &= 36 \times 4 + 12
+\end{aligned}
+$$
 
 36 ne divise pas 156 (la division laisse un reste de 12). **Elle ne peut donc pas faire 36 paquets** : il resterait 12 cartes « terre » sans paquet complet.
 
 > [!PIEGE]
-> 36 divise 252 (7 paquets « feu » possibles) : le piège est de s'arrêter là. Le nombre de paquets doit marcher pour **les deux types de cartes à la fois**.
+> On pourrait répartir les 252 cartes « feu » à raison de 7 cartes par paquet dans 36 paquets. Il faut aussi pouvoir répartir toutes les cartes « terre » dans ces mêmes paquets.
 
 ### Q2.b
 > [!INDICATION]
-> Le maximum de paquets est le plus grand nombre divisant les deux effectifs : c'est la définition du PGCD. L'algorithme d'Euclide l'obtient par divisions successives.
+> Reprendre les deux décompositions de la Q1. Quels facteurs premiers peut-on garder, et combien de fois, pour obtenir le plus grand diviseur commun ?
 
 #### Solution
 
-Le nombre maximum de paquets est le plus grand diviseur commun de 252 et 156. Par l'algorithme d'Euclide :
+Le nombre maximum de paquets est le plus grand diviseur commun de 252 et 156. D'après les décompositions de la Q1, seuls les facteurs premiers 2 et 3 sont communs. On peut prendre au plus deux facteurs 2 et un facteur 3.
 
-$$252 = 1 \times 156 + 96$$
-$$156 = 1 \times 96 + 60$$
-$$96 = 1 \times 60 + 36$$
-$$60 = 1 \times 36 + 24$$
-$$36 = 1 \times 24 + 12$$
-$$24 = 2 \times 12 + 0$$
+$$2^2 \times 3 = 12$$
 
-Le dernier reste non nul est 12, donc $\mathrm{PGCD}(252 ; 156) = 12$.
+Comme 12 divise bien 252 et 156, c'est le plus grand nombre de paquets possible.
 
 $$\boxed{\text{Nombre maximum de paquets : } 12}$$
 
 > [!METHODE]
-> Algorithme d'Euclide : on divise le plus grand par le plus petit, puis chaque diviseur par le reste, jusqu'au reste nul ; le PGCD est le **dernier reste non nul**. Alternative : décomposer 252 et 156 en facteurs premiers (Q1) et prendre les facteurs communs aux plus petits exposants, soit $2^2 \times 3 = 12$.
+> Pour former le plus grand nombre de paquets identiques, retenir chaque facteur premier commun autant de fois qu'il apparaît dans la décomposition où il est le moins fréquent.
 
 ### Q2.c
 > [!INDICATION]
@@ -277,9 +321,14 @@ $$\boxed{\text{Nombre maximum de paquets : } 12}$$
 
 Avec 12 paquets :
 
-$$\frac{252}{12} = 21 \qquad \frac{156}{12} = 13$$
+$$
+\begin{aligned}
+\frac{252}{12} &= 21 \\
+\frac{156}{12} &= 13
+\end{aligned}
+$$
 
-$$\boxed{\text{Chaque paquet contient 21 cartes « feu » et 13 cartes « terre ».}}$$
+**Chaque paquet contient 21 cartes « feu » et 13 cartes « terre ».**
 
 ### Q3
 > [!INDICATION]
@@ -289,18 +338,18 @@ $$\boxed{\text{Chaque paquet contient 21 cartes « feu » et 13 cartes « terre 
 
 Il y a 156 cartes « terre » parmi $252 + 156 = 408$ cartes au total, toutes indiscernables au toucher (équiprobabilité) :
 
-$$P(\text{« terre »}) = \frac{156}{408} = \frac{13}{34}$$
+$$P(\text{terre}) = \frac{156}{408}$$
 
-(en simplifiant par 12, le PGCD calculé en Q2.b).
+En simplifiant par 12, le diviseur commun trouvé en Q2.b, on obtient
 
-$$\boxed{P(\text{« terre »}) = \frac{13}{34} \approx 0{,}38}$$
+$$\boxed{P(\text{terre}) = \frac{13}{34} \approx 0{,}38}$$
 
 > [!PIEGE]
 > Ne pas oublier de **sommer les deux effectifs** au dénominateur : la probabilité porte sur l'ensemble des 408 cartes, pas sur les seules cartes « terre ».
 
 ## Exercice 4 — Rectangle, carré et Scratch
 
-Calcul littéral autour de deux figures paramétrées par $x > 3$ : aire du carré, aire du rectangle développée, traduction en script Scratch, calcul pour une valeur, puis mise en équation. **Rappel de cours** : l'aire d'un carré de côté $x$ est $x^2$ ; le double distributif donne $(a+b)(c+d) = ac + ad + bc + bd$ ; en Scratch, « demander et attendre » range la saisie dans la variable `réponse`, « mettre [variable] à » affecte une expression, et les opérateurs s'imbriquent dans des blocs ronds ; deux expressions d'aires égales se traduisent par une équation que l'on résout.
+Calcul littéral autour de deux figures paramétrées par $x > 3$ : aire du carré, aire du rectangle développée, traduction en script Scratch, calcul pour une valeur, puis mise en équation. **Rappel de cours** : l'aire d'un carré de côté $x$ est $x^2$ ; la double distributivité donne $(a+b)(c+d) = ac + ad + bc + bd$ ; en Scratch, « demander et attendre » range la saisie dans la variable `réponse`, « mettre [variable] à » affecte une expression, et les opérateurs s'imbriquent dans des blocs ronds ; deux expressions d'aires égales se traduisent par une équation que l'on résout.
 
 ### Q1
 > [!INDICATION]
@@ -313,11 +362,11 @@ L'aire d'un carré de côté $x$ est le carré du côté :
 $$\boxed{\text{Aire du carré} = x^2 \quad \text{(troisième proposition)}}$$
 
 > [!PIEGE]
-> Ne pas confondre avec $4x$ (périmètre du carré) : les distracteurs $4x$, $4+x$ et $2x$ jouent tous sur cette confusion.
+> Le périmètre du carré est $4x$. Pour l'aire, on multiplie les longueurs de deux côtés consécutifs.
 
 ### Q2
 > [!INDICATION]
-> « Montrer que » une expression littérale : partir de la formule d'aire du rectangle, développer par double distributivité et réduire.
+> Partir de la formule de l'aire du rectangle, développer par double distributivité et réduire.
 
 #### Solution
 
@@ -328,21 +377,19 @@ $$\mathcal{A}_{\text{rect}} = (x - 3)(x + 7) = x^2 + 7x - 3x - 21$$
 $$\boxed{\mathcal{A}_{\text{rect}} = x^2 + 4x - 21}$$
 
 > [!PIEGE]
-> Quatre termes avant réduction : oublier l'un des produits croisés ($7x$ ou $-3x$) est l'erreur la plus fréquente du double distributif. Attention aussi au signe : $(x-3)$ apporte des termes négatifs.
+> Avant de réduire, vérifier qu'on a bien écrit les quatre produits, en particulier $7x$ et $-3x$. Attention aussi au signe du produit de $-3$ par $7$.
 
 ### Q3
 > [!INDICATION]
-> Que doit calculer le programme ? L'aire du rectangle, c'est-à-dire le produit des deux dimensions exprimées à partir de la valeur saisie : les trois cases contiennent les deux dimensions et leur produit.
+> Repérer ce que contient $R$ après la ligne 4, puis comparer avec la forme développée de la Q2. À la ligne 5, la multiplication par $x$ est déjà prévue.
 
 #### Solution
 
-Le programme doit renvoyer l'aire du rectangle, c'est-à-dire calculer $(x-3)(x+7)$ à partir de la valeur de $x$ saisie par l'utilisateur. Les trois cases vides contiennent donc les éléments de ce calcul :
+La ligne 4 met $x \times x$ dans la variable $R$. Pour obtenir $x^2 + 4x - 21$, il reste à ajouter $4x$, puis à soustraire 21.
 
-- **ligne 5** : l'expression $x - 3$ ;
-- **ligne 6** : l'expression $x + 7$ ;
-- **ligne 7** : le produit des deux, c'est-à-dire $(x-3) \times (x+7)$.
-
-(le script imprimé n'est pas reproduit dans l'extraction texte ; la mise en forme exacte des blocs Scratch — variables intermédiaires, opérateurs — doit être recopiée sur la copie d'après le script du sujet, les contenus mathématiques des cases restant ceux indiqués ci-dessus.)
+- **Ligne 5** — inscrire $4$ dans la case qui précède la multiplication par $x$.
+- **Ligne 6** — inscrire $-21$ dans le bloc « ajouter ».
+- **Ligne 7** — insérer la variable $R$ dans le bloc « regrouper » pour afficher le résultat.
 
 > [!METHODE]
 > Pour compléter un script Scratch, suivre le **flux du programme** dans l'ordre : saisie (demander → réponse), calculs intermédiaires (mettre à…), sortie (dire/renvoyer). Chaque case vide se déduit de ce que la ligne suivante attend, et la dernière ligne doit produire la grandeur demandée par l'énoncé.
@@ -355,11 +402,17 @@ Le programme doit renvoyer l'aire du rectangle, c'est-à-dire calculer $(x-3)(x+
 
 Pour $x = 8$ :
 
-$$\mathcal{A}_{\text{rect}} = (8 - 3)(8 + 7) = 5 \times 15 = 75$$
+$$
+\begin{aligned}
+\mathcal{A}_{\text{rect}} &= (8 - 3)(8 + 7) \\
+&= 5 \times 15 \\
+&= 75
+\end{aligned}
+$$
 
-(le script Scratch évalue de même $(8-3) \times (8+7)$.)
+Dans le script, $R$ vaut successivement 64 à la ligne 4, 96 à la ligne 5 et 75 à la ligne 6.
 
-$$\boxed{\text{Le programme renvoie } 75}$$
+Le programme affiche pendant deux secondes **« L'aire du rectangle est 75 »**.
 
 > [!METHODE]
 > Vérification rapide avec la forme développée : $8^2 + 4 \times 8 - 21 = 64 + 32 - 21 = 75$. Les deux écritures de l'aire donnent le même résultat — c'est précisément ce que la Q2 a démontré.
@@ -376,7 +429,13 @@ $$x^2 + 4x - 21 = x^2$$
 
 Les $x^2$ se simplifient :
 
-$$4x - 21 = 0 \quad \text{d'où} \quad 4x = 21 \quad \text{soit} \quad x = \frac{21}{4}$$
+$$
+\begin{aligned}
+4x - 21 &= 0 \\
+4x &= 21 \\
+x &= \frac{21}{4}
+\end{aligned}
+$$
 
 $$\boxed{x = \frac{21}{4} = 5{,}25}$$
 
@@ -387,7 +446,9 @@ Ce nombre est bien strictement supérieur à 3 : pour $x = 5{,}25$, le rectangle
 
 ## Exercice 5 — La fuite d'eau
 
-Exercice de proportionnalité et de grandeurs : comptage d'un phénomène périodique (Q1), passage gouttes → mL → L (Q2), volume d'un cylindre (Q3), comparaison de volumes (Q4), pourcentage de diminution (Q5). **Rappel de cours** : $1$ jour $= 24 \times 60 \times 60 = 86\,400$ s ; $1\ \text{dm}^3 = 1$ L et $1$ mL $= 1\ \text{cm}^3$ ; volume du cylindre $V = \pi r^2 h$ (rayon = diamètre ÷ 2) ; un pourcentage de variation vaut $\dfrac{\text{valeur finale} - \text{valeur initiale}}{\text{valeur initiale}} \times 100$, signe négatif pour une baisse.
+Exercice de proportionnalité et de grandeurs : comptage d'un phénomène périodique (Q1), passage gouttes → mL → L (Q2), volume d'un cylindre (Q3), comparaison de volumes (Q4), pourcentage de diminution (Q5). **Rappel de cours** : $1$ jour $= 24 \times 60 \times 60 = 86\,400$ s ; $1\ \text{dm}^3 = 1$ L et $1$ mL $= 1\ \text{cm}^3$.
+
+Le volume du cylindre est $V = \pi r^2 h$ (rayon = diamètre ÷ 2). Un pourcentage de variation vaut $\dfrac{\text{valeur finale} - \text{valeur initiale}}{\text{valeur initiale}} \times 100$, signe négatif pour une baisse.
 
 ### Q1
 > [!INDICATION]
@@ -420,7 +481,7 @@ $$4\,320 \times 7 = 30\,240 \text{ mL} = 30{,}24 \text{ L}$$
 $$\boxed{30{,}24 \text{ litres en une semaine}}$$
 
 > [!PIEGE]
-> L'énoncé demande le volume **en litres** : finir la conversion (30 240 mL = 30,24 L) ; rendre 30 240 mL coûte des points de présentation même si le calcul est juste.
+> L'énoncé demande le volume **en litres**. Après le calcul en millilitres, diviser par 1 000 pour obtenir le résultat dans l'unité demandée.
 
 ### Q3
 > [!INDICATION]
@@ -430,7 +491,13 @@ $$\boxed{30{,}24 \text{ litres en une semaine}}$$
 
 Le diamètre intérieur est 40 cm, donc le rayon vaut $r = 20$ cm $= 2$ dm ; la hauteur intérieure vaut $h = 15$ cm $= 1{,}5$ dm. Le volume du cylindre est :
 
-$$V = \pi \times r^2 \times h = \pi \times 2^2 \times 1{,}5 = 6\pi \text{ dm}^3$$
+$$
+\begin{aligned}
+V &= \pi \times r^2 \times h \\
+&= \pi \times 2^2 \times 1{,}5 \\
+&= 6\pi \text{ dm}^3
+\end{aligned}
+$$
 
 Comme $1\ \text{dm}^3 = 1$ litre :
 
@@ -447,11 +514,11 @@ $$\boxed{V \approx 18{,}85 \text{ litres (arrondi au centilitre)}}$$
 
 #### Solution
 
-En une semaine, la fuite déverse 30,24 L dans la vasque (Q2), dont le volume est 18,85 L (Q3). Comme :
+En une semaine, la fuite déverse 30,24 L dans la vasque (Q2), dont la capacité est d'environ 18,85 L (Q3).
 
 $$30{,}24 > 18{,}85$$
 
-**l'eau débordera de la vasque** : la vasque est pleine au bout d'environ $\dfrac{18{,}85}{4{,}32} \approx 4{,}4$ jours, le reste de la semaine se déverse autour.
+L'évacuation étant fermée, **l'eau débordera de la vasque**. Même si la vasque est vide au départ, elle sera pleine au bout de $\dfrac{18{,}85}{4{,}32} \approx 4{,}4$ jours.
 
 > [!METHODE]
 > Une question « va-t-il… ? Justifier » attend : les deux valeurs comparées avec leur source (question d'origine), une inégalité écrite, puis la réponse en phrase. Le calcul du délai de remplissage (≈ 4,4 jours) renforce la justification sans être exigé.
@@ -464,7 +531,7 @@ $$30{,}24 > 18{,}85$$
 
 La consommation passe de 165 L/jour (2004) à 148 L/jour (2018), soit une diminution de $165 - 148 = 17$ L/jour. Le pourcentage de diminution se calcule par rapport à la valeur de départ :
 
-$$\frac{17}{165} \times 100 \approx 10{,}3 \%$$
+$$\frac{17}{165} \times 100 \approx 10{,}3$$
 
 $$\boxed{\text{Diminution d'environ } 10 \% \text{ entre 2004 et 2018}}$$
 
@@ -475,15 +542,13 @@ $$\boxed{\text{Diminution d'environ } 10 \% \text{ entre 2004 et 2018}}$$
 
 **Méthodes à retenir** :
 
-- **Thalès en configuration « en fleur »** (exercice 1) : deux sécantes de sommet commun E, deux parallèles — écrire la chaîne complète $\dfrac{AE}{BE} = \dfrac{AC}{BD} = \dfrac{CE}{DE}$, remplacer, isoler l'inconnue. Quand une longueur n'est pas directe (DE ici), Pythagore dans le triangle rectangle la fournit ; garder les valeurs exactes jusqu'à l'arrondi final demandé.
+- **Thalès en configuration papillon** (exercice 1) : deux droites sécantes en E, deux parallèles — écrire la chaîne complète $\dfrac{AE}{BE} = \dfrac{AC}{BD} = \dfrac{CE}{DE}$, remplacer, isoler l'inconnue. Quand une longueur n'est pas directe (DE ici), Pythagore dans le triangle rectangle la fournit ; garder les valeurs exactes jusqu'à l'arrondi final demandé.
 - **Vitesse et conversions** (exercice 1 Q4) : $v = d/t$, et le facteur 3,6 entre m/s et km/h ; toute comparaison se conclut par une phrase, avec l'unité.
-- **QCM** (exercice 2) : distinguer image et antécédent (pointillés verticaux vs horizontaux), ordonner une série avant d'en chercher la médiane (13 valeurs → 7ᵉ), et retenir que les aires de figures semblables vont comme les **carrés** des rapports de longueurs ($k^2 = 9$ pour $k = 3$).
-- **Arithmétique** (exercice 3) : une décomposition en facteurs premiers n'écrit que des premiers ; « paquets identiques » = PGCD, obtenu par Euclide (dernier reste non nul : 12) ou par les décompositions de la Q1 ; probabilité sur équiprobable = favorables/possibles, avec le **total** au dénominateur.
-- **Calcul littéral et Scratch** (exercice 4) : le double distributif donne $(x-3)(x+7) = x^2 + 4x - 21$ ; compléter un script en suivant son flux (saisir → calculer → afficher) ; une égalité d'aires où $x^2$ se simplifie ramène au premier degré ($4x = 21$, $x = 5{,}25$), à vérifier contre la contrainte $x > 3$.
+- **QCM** (exercice 2) : distinguer image et antécédent (lecture à partir des abscisses pour une image, des ordonnées pour un antécédent), ordonner une série avant d'en chercher la médiane (13 valeurs → 7ᵉ), et retenir que les aires de figures semblables vont comme les **carrés** des rapports de longueurs ($k^2 = 9$ pour $k = 3$).
+- **Arithmétique** (exercice 3) — Le nombre maximal de paquets identiques est le plus grand diviseur commun des deux effectifs. Les facteurs communs donnent $2^2 \times 3 = 12$. Pour le tirage, diviser le nombre de cartes du type demandé par le nombre **total** de cartes.
+- **Calcul littéral et Scratch** (exercice 4) : la double distributivité donne $(x-3)(x+7) = x^2 + 4x - 21$ ; compléter un script en suivant son flux (saisir → calculer → afficher) ; une égalité d'aires où $x^2$ se simplifie ramène au premier degré ($4x = 21$, $x = 5{,}25$), à vérifier contre la contrainte $x > 3$.
 - **Grandeurs et pourcentages** (exercice 5) : conversions de durées (86 400 s/jour) et de volumes (1 dm³ = 1 L, 1 mL = 1 cm³) ; cylindre $V = \pi r^2 h$ avec le **rayon** ; pourcentage de diminution rapporté à la valeur **de départ** ($17/165 \approx 10\ \%$).
 
-**Prérequis à revoir si besoin** : théorème de Thalès et de Pythagore (configurations et rédaction), priorité des opérations et double distributivité, médiane d'une série ordonnée, algorithme d'Euclide, volume du cylindre et conversions d'unités de volume, pourcentages de variation.
+**Prérequis à revoir si besoin** : théorèmes de Thalès et de Pythagore (configurations et rédaction), priorité des opérations et double distributivité, médiane d'une série ordonnée, décomposition en facteurs premiers, volume du cylindre et conversions d'unités de volume, pourcentages de variation.
 
-**Questions classiques transposables** : la rivière de Thalès (exercice 1) est un grand classique du DNB, sous toutes ses variantes (mesure d'une largeur inaccessible) ; le partage en paquets identiques par le PGCD et la probabilité associée (exercice 3) reviennent presque chaque session ; l'aire exprimée en fonction de $x$ avec comparaison à un carré (exercice 4) est un moule récurrent du calcul littéral ; le cylindre qui déborde (exercice 5) combine volume et proportionnalité dans le même esprit que les sujets de fuites ou de remplissage des autres sessions.
-
-**Limites** : les questions appuyées sur des images non reproduites dans l'extraction texte (schéma de l'exercice 1 avec ses angles droits, figures du QCM Q1, Q2 et Q5, script Scratch de l'exercice 4) ont été traitées par la méthode et les critères de lecture ; les réponses correspondantes sont à confronter aux figures imprimées du sujet, et la revue détaille ces limites.
+**Questions classiques transposables** : la rivière de Thalès (exercice 1) est un grand classique du DNB, sous toutes ses variantes (mesure d'une largeur inaccessible) ; la recherche du plus grand diviseur commun (exercice 3) sert aussi à constituer des lots identiques avec plusieurs types d'objets ; l'aire exprimée en fonction de $x$ avec comparaison à un carré (exercice 4) est un moule récurrent du calcul littéral ; le cylindre qui déborde (exercice 5) combine volume et proportionnalité dans le même esprit que les sujets de fuites ou de remplissage des autres sessions.
