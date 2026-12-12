@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité 2I2D du 18 juin 2025 (25-2D2IDSINME1) dure 4 heures. La partie commune, sur 12 points, étudie l’implantation, la production, le financement, la résistance du mât et la surveillance d’un parc de cinq éoliennes. La partie spécifique SIN, sur 8 points, traite de l’orientation de la nacelle et de la supervision. Les parties sont indépendantes et se rendent sur des copies séparées avec les documents réponses.
@@ -159,7 +161,7 @@ L’énergie reste électrique en sortie du convertisseur et du transformateur.
 
 #### Solution
 
-En **rouge**, suivre le trajet **A (vent) → rotor à pales → arbre principal → multiplicateur → génératrice asynchrone → convertisseur → transformateur → B (réseau électrique)**. Dans le multiplicateur, le trajet passe par le train épicycloïdal puis le train classique.
+En **rouge**, suivre le trajet **A (vent) → rotor à pales → arbre principal → multiplicateur → génératrice asynchrone → convertisseur → transformateur → B (réseau électrique)**. Dans le multiplicateur, le trajet passe par le train épicycloïdal puis le train classique. Dans la génératrice, relier en rouge le rotor au stator.
 
 En **vert**, repasser les liaisons fines de l’unité de contrôle-commande. Elle reçoit les positions angulaires des pales et de la nacelle et échange des informations avec le groupe hydraulique, le système de lubrification, le convertisseur et le transformateur.
 
@@ -258,7 +260,7 @@ Avec un coefficient de sécurité de 8,79, supérieur au seuil de 3, **le mât r
 #### Solution
 
 - Adapter la géométrie à la flexion, par exemple en adoptant un mât conique creux plus large au pied, afin de placer davantage de matière dans la zone la plus sollicitée.
-- Choisir une nuance d’acier à limite élastique plus basse et vérifier que le coefficient de sécurité reste au moins égal à 3.
+- À géométrie inchangée, choisir une nuance d’acier moins coûteuse, même si sa limite élastique est plus basse, à condition de conserver un coefficient de sécurité d’au moins 3.
 
 ### Q5.6
 
@@ -526,6 +528,8 @@ $$
 
 L’écart calculé vaut **+5,3°**. Il appartient à la bande de tolérance de ±6°. **La nacelle est considérée comme alignée et le système ne commande aucune rotation dans ce cas.**
 
+La marge avant déclenchement est de 0,7°. Compte tenu de l’exactitude de ±2° de la girouette (DTS4), un vent à 272° peut être mesuré à 270°. Si la nacelle est bien à 264,7°, l’écart réel serait alors de 7,3°. L’alignement physique n’est donc pas garanti par cette seule mesure.
+
 ## Partie D — Comment afficher les paramètres de chaque éolienne en temps réel dans la salle de supervision ?
 
 ### QD.1
@@ -550,11 +554,13 @@ $$
 n_{\max} = \left\lfloor \frac{1\ \mathrm{s}}{0{,}003601\ \mathrm{s}}\right\rfloor
 $$
 
-Le PC peut donc traiter **277 transferts complets par seconde**, à durée de dialogue identique et pour des transferts successifs.
+Le PC peut donc traiter **277 transferts complets par seconde**, à durée de dialogue identique et pour des transferts successifs. À raison d’un fichier par éolienne et par seconde, cela permet de superviser **277 éoliennes**.
 
 ### QD.3
 
 #### Solution
+
+Pour les cinq éoliennes de la ferme étudiée, le transfert prend $5 \times 3{,}601\ \mathrm{ms}$, soit **18,005 ms**.
 
 Les 20 sites de 5 éoliennes représentent 100 fichiers par rafraîchissement. Le temps correspondant est
 
