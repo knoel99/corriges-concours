@@ -1,8 +1,10 @@
-# Bac technologique STL — Mathématiques (septembre) 2025 · Corrigé guidé
+# Bac technologique STL — Biochimie, Biologie et Biotechnologies (septembre 2025) · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
+
+**Révision** · GPT-6.3 Astra Max standard
 
 ## Présentation du sujet
 
@@ -10,25 +12,23 @@
 
 **Découpage et notions mobilisées** — deux parties, **17 questions** :
 
-- **Partie I — Questionnement scientifique et technologique (Q1–Q16)** : cycle de l'azote et ordre d'introduction des acteurs (Q1–Q3, compétence C1/C3 : exploiter un document), oxydoréduction de la nitratation et évolution du pH (Q4–Q5, C2/C3 : couples redox, demi-équations, protons), lecture d'intervalles de pH et choix des souches bactériennes (Q6–Q8, C3/C4 : interpréter des courbes puis argumenter un choix technique), mise au point d'une PCR sur le gène *mcyB* — Tm des amorces par la formule de Wallace, choix du couple d'amorces et du protocole (Q9–Q12, C2/C4 : calculs et argumentation), comparaison immunochromatographie / PCR pour la détection de la microcystine (Q13–Q15, C3/C4 : analyser des résultats), synthèse sous forme d'organigramme (Q16, C5) ;
-- **Partie II — Question de synthèse (Q17)** : discussion de l'apport des biotechnologies à une agriculture répondant aux enjeux du développement durable, à partir du document 7 (C5/C6).
+- **Partie I — Questionnement scientifique et technologique (Q1–Q16)** : cycle de l'azote et ordre d'introduction des acteurs (Q1–Q3, compétence C1/C3 : exploiter un document), oxydoréduction de la nitratation et évolution du pH (Q4–Q5, C3 : couples redox, demi-équations, protons), lecture d'intervalles de pH et choix des souches bactériennes (Q6–Q8, C1/C3/C4 : interpréter des courbes puis argumenter un choix technique), mise au point d'une PCR sur le gène *mcyB* — Tm des amorces par la formule de Wallace, choix du couple d'amorces et du protocole (Q9–Q12, C2/C4 : calculs et argumentation), comparaison immunochromatographie / PCR pour la détection de la microcystine (Q13–Q15, C3/C4 : analyser des résultats), synthèse sous forme d'organigramme (Q16, C5) ;
+- **Partie II — Question de synthèse (Q17)** : discussion de l'apport des biotechnologies à une agriculture répondant aux enjeux du développement durable, à partir du document 7 (C5).
 
-**Difficulté et gestion du temps** : 3 h pour 17 questions, dont une synthèse de 30 minutes indicative — environ 8 à 9 minutes par question en moyenne. Les questions de calcul (Q9, Q11) et de lecture directe des tableaux (Q8, Q12) rapportent vite des points : les traiter sans y traîner. Les questions d'argumentation (Q1, Q3, Q10, Q12, Q15, Q17) exigent des phrases construites, appuyées explicitement sur les documents : recopier l'énoncé ne rapporte rien, mais un argument sans référence au document non plus.
+**Difficulté et gestion du temps** — Le sujet conseille de consacrer 2 h 30 aux 16 questions de la partie I, soit un peu plus de 9 minutes par question en moyenne, et 30 minutes à la synthèse. Les calculs de Q9 et Q11 sont courts. Prévoir davantage de temps pour justifier les choix en Q8 et Q12 et pour construire l'organigramme de Q16. Appuyer les arguments sur des données précises des documents.
 
-**Questions abordables à ne pas manquer** : Q1–Q2 (restitution du document 1), Q4 (demi-équations guidées par les couples donnés), Q9 et Q11 (applications numériques directes), Q10 (une seule condition à vérifier), Q14 (tableau à lire).
-
-**Limite de la source** : le sujet a été extrait en texte ; les documents 1 (schéma du cycle de l'azote), 3 (courbes de biomasse en fonction du pH) et 6 (bandelette et photographie du gel) sont des figures sans texte exploitable. Pour les questions qui s'y appuient, la méthode est donnée, la réponse déductible du texte est indiquée et la limite est signalée en marge.
+**Questions abordables à ne pas manquer** : Q1–Q2 (restitution du document 1), Q4 (demi-équations guidées par les couples donnés), Q9 et Q11 (applications numériques directes), Q10 (une seule condition à vérifier), Q14 (tableau et gel à comparer).
 
 ## Partie I — Questionnement scientifique et technologique
 
-Cette partie enchaîne trois démarches de mise au point du kit : installer le système (Q1–Q5), choisir les organismes (Q6–Q8), contrôler la qualité de l'eau (Q9–Q15), puis la résumer en un organigramme (Q16). **Rappels de cours** : la nitrification est l'oxydation biologique de l'ammonium en nitrates, en deux étapes — la nitritation ($\mathrm{NH_4^+ \rightarrow NO_2^-}$, bactéries du genre *Nitrosomonas*) et la nitratation ($\mathrm{NO_2^- \rightarrow NO_3^-}$, genre *Nitrobacter*) ; une demi-équation redox équilibre les atomes (en milieu acide, avec $\mathrm{H_2O}$ et $\mathrm{H^+}$) puis les charges (avec les électrons) ; le pH mesure la concentration en protons — en produire fait baisser le pH, en consommer le fait monter ; en PCR, l'hybridation des amorces se fait quelques degrés sous leur température de fusion $\mathrm{T_m}$, et l'élongation progresse à une vitesse connue de la polymérase.
+Cette partie enchaîne trois démarches de mise au point du kit : installer le système (Q1–Q5), choisir les organismes (Q6–Q8), contrôler la qualité de l'eau (Q9–Q15), puis résumer ces trois démarches en un organigramme (Q16). **Rappels de cours** : la nitrification est l'oxydation biologique de l'ammonium en nitrates, en deux étapes — la nitritation ($\mathrm{NH_4^+ \rightarrow NO_2^-}$, bactéries du genre *Nitrosomonas*) et la nitratation ($\mathrm{NO_2^- \rightarrow NO_3^-}$, genre *Nitrobacter*) ; une demi-équation redox équilibre les atomes (en milieu acide, avec $\mathrm{H_2O}$ et $\mathrm{H^+}$) puis les charges (avec les électrons) ; le pH diminue quand la concentration en protons augmente ; en PCR, l'hybridation des amorces se fait quelques degrés sous leur température de fusion $\mathrm{T_m}$, et l'élongation progresse à une vitesse connue de la polymérase.
 
 ### Q1
 > [!INDICATION]
 > Relier chaque acteur à ce dont il a besoin pour vivre, et à ce qu'il fournit aux autres, à partir du document 1 et de ses données.
 
 > [!INDICATION]
-> Pourquoi les poissons doivent-ils venir en dernier ? Chercher, dans les données du document, quelle espèce chimique leur est toxique et qui l'élimine.
+> Pourquoi les poissons doivent-ils venir en dernier ? Chercher, dans les données du document, quelles espèces chimiques leur sont toxiques à forte concentration et qui les transforme.
 
 #### Solution
 
@@ -36,14 +36,14 @@ La mise en route doit respecter les dépendances du cycle de l'azote (document 1
 
 **Les bactéries d'abord.** Ce sont elles qui transforment les ions ammonium $\mathrm{NH_4^+}$ en nitrites $\mathrm{NO_2^-}$ (nitritation), puis les nitrites en nitrates $\mathrm{NO_3^-}$ (nitratation). Or une quantité importante de bactéries est nécessaire pour obtenir suffisamment de nitrates et faire fonctionner le dispositif : cette population doit s'installer et se multiplier avant toute chose.
 
-**Les plantes ensuite.** Leur source d'azote est constituée par les nitrates produits par les bactéries. Elles ne peuvent croître qu'une fois la nitrification établie ; en retour, elles absorbent ces nitrates et épurent l'eau.
+**Les plantes ensuite.** Leur source d'azote est constituée par les nitrates produits par les bactéries. Une fois la nitrification établie, elles disposent de suffisamment de nitrates pour croître et leur absorption contribue à épurer l'eau.
 
 **Les poissons enfin.** Leurs déjections produisent en continu des ions ammonium, et les ions ammonium comme les nitrites sont toxiques à des concentrations importantes. Les poissons ne peuvent être introduits que lorsque les bactéries, en nombre suffisant, éliminent ces espèces toxiques, et lorsque les plantes participent à l'épuration de l'eau.
 
-**L'ordre bactéries → plantes → poissons est donc celui des dépendances trophiques du cycle de l'azote** : chaque acteur ne peut être introduit que lorsque la ressource dont il dépend et la protection contre les espèces toxiques sont assurées par le précédent.
+**L'ordre bactéries → plantes → poissons** permet donc de fournir des nitrates aux plantes puis d'accueillir les poissons dans une eau où le biofiltre transforme déjà l'ammonium et les nitrites.
 
 > [!METHODE]
-> Une question « expliquer pourquoi cet ordre » se traite en montrant, pour chaque étape, la dépendance qui la précède : ressource nécessaire, espèce toxique à éliminer. Les données de l'énoncé (en tête du document 1) contiennent les mots-clés de la justification : « quantité importante de bactéries », « nitrates », « ammonium et nitrites toxiques ».
+> Pour justifier un ordre d'introduction, suivre les flèches du document 1. Distinguer ce qui nourrit les plantes de ce qui protège les poissons, dont l'alimentation est apportée séparément.
 
 ### Q2
 > [!INDICATION]
@@ -56,9 +56,9 @@ La mise en route doit respecter les dépendances du cycle de l'azote (document 1
 
 Le sulfate d'ammonium $(\mathrm{NH_4})_2\mathrm{SO_4}$ apporte des ions ammonium, le substrat des bactéries de la nitritation.
 
-Lors de la **mise en route**, les compartiments ne contiennent pas de poissons : il n'existe donc aucune source d'ammonium, alors que les bactéries doivent trouver leur substrat pour se développer en quantité suffisante. L'ajout de sulfate d'ammonium pallie cette absence et lance la nitrification.
+Lors de la **mise en route**, les compartiments ne contiennent pas encore de poissons. L'apport d'ammonium par leurs déjections manque donc aux bactéries qui ont besoin de ce substrat pour se développer. L'ajout de sulfate d'ammonium pallie cette absence et lance la nitrification.
 
-Une fois les **poissons introduits**, leurs déjections produisent en continu des ions ammonium : la source devient permanente et suffit à alimenter les bactéries. Un ajout supplémentaire deviendrait au contraire néfaste — excès d'ammonium, toxique pour les poissons, et acidification accrue de l'eau (voir Q5).
+Une fois les **poissons introduits**, leurs déjections produisent en continu des ions ammonium : la source devient permanente et suffit à alimenter les bactéries. Un ajout supplémentaire risquerait d'entraîner un excès d'ammonium, toxique pour les poissons, et une acidification accrue de l'eau (voir Q5).
 
 **Le sulfate d'ammonium n'est donc nécessaire qu'en phase de démarrage** : il substitue temporairement l'apport de l'éleveur à celui, naturel et continu, des poissons.
 
@@ -67,17 +67,17 @@ Une fois les **poissons introduits**, leurs déjections produisent en continu de
 
 ### Q3
 > [!INDICATION]
-> Rappeler ce que veut dire « symbiotique » (association mutuellement bénéfique), puis vérifier que chacun des trois acteurs rend un service aux deux autres.
+> Rappeler ce que veut dire « symbiotique » (association mutuellement bénéfique), puis vérifier que chacun des trois acteurs contribue au fonctionnement du système et en tire un bénéfice.
 
 #### Solution
 
-Un système est **symbiotique** lorsque les acteurs associés vivent ensemble dans une relation mutuellement bénéfique. Ici, chacun des trois acteurs fournit un service indispensable aux autres :
+Un système est **symbiotique** lorsque les acteurs associés vivent ensemble dans une relation mutuellement bénéfique. Ici, chacun des trois acteurs contribue au fonctionnement du système :
 
-- **les bactéries** transforment l'ammonium, toxique, en nitrates, assimilables par les plantes : elles débarrassent l'eau d'une espèce toxique pour les poissons et nourrissent les plantes ;
-- **les plantes** absorbent les nitrates : elles sont le puits d'azote qui empêche son accumulation et épurent l'eau rendue aux poissons ;
+- **les bactéries** transforment l'ammonium, toxique à forte concentration, en nitrates, assimilables par les plantes : elles débarrassent l'eau d'une espèce toxique pour les poissons et nourrissent les plantes ;
+- **les plantes** absorbent les nitrates : elles limitent ainsi leur accumulation et épurent l'eau rendue aux poissons ;
 - **les poissons** produisent par leurs déjections l'ammonium qui alimente les bactéries en substrat.
 
-Chaque acteur bénéficie de la présence des deux autres et rend un service en retour : **l'association bactéries–plantes–poissons réalise une symbiose**, dont le circuit fermé de l'eau et de l'azote est l'expression matérielle.
+Chaque acteur tire un bénéfice de ces échanges. **L'association bactéries–plantes–poissons est donc symbiotique.** L'eau circule en circuit fermé et l'azote des déjections est valorisé par les plantes.
 
 ### Q4
 > [!INDICATION]
@@ -112,7 +112,7 @@ Les nitrites sont oxydés en nitrates par le dioxygène, qui est réduit en eau.
 > Chercher, dans les deux étapes de la nitrification, où apparaissent ou disparaissent les protons H$^+$.
 
 > [!INDICATION]
-> Additionner les deux équations bilans (nitritation du document 2, nitratation de la Q4) pour obtenir l'équation globale, et regarder le signe net des protons.
+> Avant d'additionner les bilans de nitritation et de nitratation, ajuster leurs coefficients pour que les nitrites disparaissent. Quel est alors le bilan des protons ?
 
 #### Solution
 
@@ -124,7 +124,7 @@ $$\mathrm{NH_4^+ + \tfrac{3}{2}\,O_2 \rightarrow NO_2^- + 2\,H^+ + H_2O}$$
 
 La **nitratation** (Q4) consomme des protons dans la réduction du dioxygène, mais en même quantité que l'oxydation des nitrites en produit : elle est neutre vis-à-vis des protons dans l'équation bilan $\mathrm{2\,NO_2^- + O_2 = 2\,NO_3^-}$.
 
-En additionnant les deux étapes, la nitrification globale s'écrit :
+On divise les coefficients du bilan de la Q4 par deux pour que l'ion nitrite produit à la première étape soit consommé à la seconde. On obtient par addition le bilan de la nitrification.
 
 $$\mathrm{NH_4^+ + 2\,O_2 \rightarrow NO_3^- + 2\,H^+ + H_2O}$$
 
@@ -148,7 +148,12 @@ Le document 3 donne, pour chaque acteur, la biomasse atteinte en fonction du pH.
 2. lire sur l'axe des pH les **deux bornes** où la courbe coupe ce niveau ;
 3. l'intervalle utile est celui, continu, compris entre ces deux bornes.
 
-**Limite signalée** : les courbes du document 3 sont une figure non exploitable dans la source texte ; les valeurs numériques des bornes doivent être lues sur le graphique original. On retient la méthode : *l'intervalle demandé pour les plantes est celui où leur courbe reste au-dessus de 25 % de leur optimum, et celui pour les poissons où leur propre courbe reste au-dessus de 25 % de leur optimum* — les deux intervalles sont distincts, la biomasse des plantes étant maximale pour un pH plus acide que celle des poissons, dont l'optimum se situe plutôt vers un pH neutre à légèrement basique.
+Le document 3 donne les intervalles de pH suivants, avec des bornes lues approximativement sur le graphique.
+
+- **Plantes** (trait plein) — $4{,}6 < \mathrm{pH} < 7{,}2$.
+- **Poissons** (pointillés) — $6{,}5 < \mathrm{pH} < 9{,}1$.
+
+Les bornes sont exclues car la croissance doit être **strictement supérieure à 25 %** de l'optimum.
 
 > [!METHODE]
 > « Croissance supérieure à 25 % de l'optimum » se lit sur l'axe des ordonnées, pas sur l'axe des pH : on cherche d'abord le niveau horizontal, puis les deux intersections avec la courbe, et l'intervalle est entre les abscisses de ces intersections.
@@ -159,18 +164,13 @@ Le document 3 donne, pour chaque acteur, la biomasse atteinte en fonction du pH.
 
 #### Solution
 
-Le kit doit réunir **les deux acteurs simultanément** dans le même bassin : l'intervalle de pH optimal du système est l'**intersection** des deux intervalles déterminés en Q6.
+L'eau circule entre le bac à plantes et le bassin des poissons (document 1). Pour que les deux croissances dépassent simultanément 25 % de leur optimum, on prend l'**intersection** des intervalles de la Q6. La borne inférieure vient des poissons et la borne supérieure des plantes. On lit donc approximativement
 
-$$\text{pH optimal du système} = [\text{plantes} \cap \text{poissons}]$$
-
-Concrètement :
-
-- si les deux intervalles se recouvrent, la zone de recouvrement est l'intervalle retenu, à maintenir par le réglage du dispositif ;
-- s'ils ne se recouvraient pas, le kit serait impossible en l'état : il faudrait changer d'espèces.
+$$\boxed{6{,}5 < \mathrm{pH} < 7{,}2}$$
 
 C'est ce compromis, centré entre l'optimum des plantes (plus acide) et celui des poissons (plus basique), que le protocole de mise en route doit ensuite **contrôler et stabiliser** (voir Q16).
 
-> [!JURY]
+> [!METHODE]
 > Une question « en déduire » attend une phrase qui exploite explicitement le résultat précédent : l'intersection des deux intervalles, justifiée par le fait que les deux organismes vivent dans la même eau. La seule recopie d'une zone du graphique, sans ce lien logique, ne suffit pas.
 
 ### Q8
@@ -182,17 +182,19 @@ C'est ce compromis, centré entre l'optimum des plantes (plus acide) et celui de
 
 #### Solution
 
-Faire fonctionner le cycle de l'azote exige **deux souches complémentaires** : une souche de **nitritation** (substrat $\mathrm{NH_4^+}$, produit $\mathrm{NO_2^-}$) et une souche de **nitratation** (substrat $\mathrm{NO_2^-}$, produit $\mathrm{NO_3^-}$), selon le document 4. Leurs paramètres de croissance doivent être compatibles entre elles et avec l'intervalle de pH optimal du système (Q7) :
+Faire fonctionner le cycle de l'azote exige **deux souches complémentaires** : une souche de **nitritation** (substrat $\mathrm{NH_4^+}$, produit $\mathrm{NO_2^-}$) et une souche de **nitratation** (substrat $\mathrm{NO_2^-}$, produit $\mathrm{NO_3^-}$), selon le document 4.
 
-- les **pH optimaux** des deux souches doivent être voisins et inclus dans l'intervalle de pH retenu en Q7, sinon l'une des deux étapes ne fonctionne pas au pH imposé par les plantes et les poissons ;
-- les **températures optimales** doivent être compatibles avec une même consigne de fonctionnement du kit.
+À **pH 6,9**, dans l'intervalle commun de la Q7, on peut retenir les deux souches suivantes.
 
-**Choix cohérent** (pH voisins de 7,5–8) : ***Nitrosomonas europaea*** (pH optimal 7,4–8, température 26 °C, oxyde $\mathrm{NH_4^+}$ en $\mathrm{NO_2^-}$) et ***Nitrobacter winogradskyi*** (pH optimal 7,6, température 20 °C, oxyde $\mathrm{NO_2^-}$ en $\mathrm{NO_3^-}$). Les deux pH optimaux se recouvrent largement, et la plage de fonctionnement du kit peut être fixée autour de 20–26 °C pour satisfaire les deux souches.
+- ***Nitrosomonas stercoris*** assure la nitritation. Son pH optimal est de 6,9 et sa température optimale de 24 °C.
+- ***Nitrobacter* sp. Nb-311A** assure la nitratation. Sa plage de pH optimale, de 6,6 à 10, inclut 6,9. Sa température optimale est de 20 °C.
 
-*Variante acceptable* : *Nitrosomonas cryotolerans* (pH 7,8, 20 à 30 °C) en remplacement de *N. europaea* — sa plage de température encore plus large la rend tolérante aux variations du kit. En revanche, une association telle que *Nitrosomonas stercoris* (pH 6,9) avec *Nitrobacter agilis* (pH 8) est à écarter : des optima de pH trop éloignés empêchent les deux étapes de fonctionner dans le même bassin.
+Le nitrite produit par la première souche sert de substrat à la seconde. Les deux souches ont donc un **pH optimal commun**, mais leurs températures optimales diffèrent de 4 °C. Le document 4 ne donne pas leurs plages de tolérance thermique.
+
+*Autre compromis possible* — Avec *Nitrosomonas stercoris*, *Nitrobacter hamburgensis* offre une température optimale plus proche (25 °C, soit 1 °C d'écart). Son optimum de pH, 7,2, se situe toutefois à la limite supérieure lue en Q7. Il faudrait alors retenir un pH légèrement inférieur pour rester au-dessus du seuil de croissance des plantes.
 
 > [!METHODE]
-> « Argumenter le choix de deux souches dont l'action combinée... » : d'abord nommer la fonction de chaque souche (chaînon du cycle), puis justifier la compatibilité de leurs conditions de culture avec la contrainte du système (le pH de Q7, la température de consigne). Citer les valeurs du tableau : c'est la référence au document qui fait la note.
+> Distinguer un optimum d'une limite de croissance. Comparer les substrats et les produits des deux souches, puis leurs optima de pH et de température. Indiquer sur quel paramètre porte le compromis.
 
 ### Q9
 > [!INDICATION]
@@ -220,7 +222,7 @@ $$\boxed{\mathrm{T_m(B) = 20 + 44 = 64\ °C}}$$
 *Cohérence* : la formule appliquée à l'amorce sens fournit bien $\mathrm{T_m = 2 \times 12 + 4 \times 8 = 56}$ °C, valeur donnée par le document.
 
 > [!PIEGE]
-> L'amorce B contient l'amorce A plus trois nucléotides (G, C, A) : c'est un moyen rapide de vérifier les comptages. Une erreur de comptage d'une base change le Tm de 2 ou 4 °C et fait basculer la Q10.
+> L'amorce B contient l'amorce A plus trois nucléotides (G, C, A) : c'est un moyen rapide de vérifier les comptages. Une erreur de comptage d'une base change le Tm de 2 ou 4 °C et peut modifier la conclusion de la Q10.
 
 ### Q10
 > [!INDICATION]
@@ -231,14 +233,12 @@ $$\boxed{\mathrm{T_m(B) = 20 + 44 = 64\ °C}}$$
 Le couple d'amorces comprend l'amorce sens ($\mathrm{T_m = 56}$ °C) et **une** des deux amorces antisens. La condition imposée est : l'écart entre les Tm des deux amorces d'un même couple ne doit pas dépasser 2 °C.
 
 - **Avec l'amorce A** : écart $= |56 - 54| = 2$ °C $\leq 2$ °C — **condition respectée**.
-- **Avec l'amorce B** : écart $= |56 - 64| = 8$ °C $> 2$ °C — condition non respectée : lors de l'hybridation, l'amorce B (Tm élevée) ne s'apparierait pas efficacement à sa cible alors que l'amorce sens le ferait, ce qui compromet l'amplification.
+- **Avec l'amorce B** : écart $= |56 - 64| = 8$ °C $> 2$ °C — **condition non respectée**.
 
 $$\boxed{\text{L'amorce antisens à utiliser est l'amorce A}}$$
 
-Sa longueur (18 nucléotides) est par ailleurs tout à fait suffisante pour la spécificité de l'hybridation.
-
-> [!JURY]
-> « Argumenter » suppose d'expliquer les conséquences d'un mauvais choix, pas seulement d'écrire les deux écarts : pourquoi deux Tm trop éloignées empêchent l'amplification (une amorce hybride, l'autre non). C'est le raisonnement physiologique, appuyé sur la condition chiffrée, qui est évalué en C4.
+> [!METHODE]
+> Pour argumenter le choix, comparer chacun des écarts à la limite du document 5. La longueur d'une amorce ne suffit pas à établir sa spécificité.
 
 ### Q11
 > [!INDICATION]
@@ -250,9 +250,9 @@ La vitesse d'élongation de la Taq polymérase est de 1 000 pb par minute, et l'
 
 $$t = \frac{297}{1000}\ \text{min}$$
 
-$$\boxed{t \approx 0{,}297\ \text{min} \approx 17{,}8\ \text{s} \approx 18\ \text{s}}$$
+$$\boxed{t = 0{,}297 \times 60\ \text{s} = 17{,}82\ \text{s} \approx 18\ \text{s}}$$
 
-Une phase d'élongation de 30 s suffit largement ; une phase de 60 s ne rapporte rien pour cet amplicon, elle allonge inutilement chaque cycle.
+Les deux durées proposées dans le document 5, 30 s et 60 s, dépassent ce temps théorique.
 
 ### Q12
 > [!INDICATION]
@@ -270,37 +270,37 @@ Le protocole doit satisfaire aux conditions d'hybridation du document 5, puis ê
 $$52\ °C \leq T_{hyb} < 54\ °C$$
 
 - Protocoles A et B : $T_{hyb} = 52$ °C — **valide** (4 °C sous le Tm de l'amorce sens, 2 °C sous celui de l'amorce A).
-- Protocoles C et D : $T_{hyb} = 55$ °C — **invalide** : elle dépasse le Tm (54 °C) de l'amorce antisens A, dont l'hybridation serait défaillante.
+- Protocoles C et D : $T_{hyb} = 55$ °C — **invalide** : elle dépasse le Tm (54 °C) de l'amorce antisens A.
 
-**Temps d'élongation.** Le temps théorique est d'environ 18 s (Q11) : 30 s suffisent, 60 s est un temps mort de 30 s par cycle, soit 30 cycles $\times$ 30 s $= 15$ min de perdues par PCR.
+**Temps d'élongation.** Les deux durées dépassent les 18 s calculées en Q11. Le protocole B fait gagner 30 s par cycle par rapport au protocole A, soit $30 \times 30 = 900$ s, donc **15 min** pour les 30 cycles.
 
-$$\boxed{\text{Le protocole le plus adapté est le protocole B (30 cycles, hybridation 52 °C, élongation 30 s)}}$$
+**Le protocole le plus adapté est le protocole B** (30 cycles, hybridation 52 °C, élongation 30 s).
 
 Il réunit la validité des conditions d'hybridation et la durée d'amplification la plus courte : c'est le critère d'efficacité industrielle (débit d'analyses et coût).
 
 > [!METHODE]
-> Un choix de protocole se traite en deux temps : **validité** d'abord (écarter ce qui ne fonctionne pas), **optimisation** ensuite (parmi les valides, choisir selon le critère demandé — ici la durée). Cette structure « éliminer puis optimiser » est réutilisable pour tout choix technique.
+> Un choix de protocole se traite en deux temps : **validité** d'abord (écarter les propositions qui ne respectent pas les conditions du sujet), **optimisation** ensuite (parmi les valides, choisir selon le critère demandé — ici la durée). Cette structure « éliminer puis optimiser » est réutilisable pour tout choix technique.
 
 ## Partie I (suite) — Contrôle de la qualité de l'eau : les résultats
 
-Cette dernière séquence est une chaîne de validation : la PCR est-elle fiable (Q13) ? Que voient les deux méthodes et à quelles dates (Q14) ? Que gagne-t-on à les combiner (Q15) ? **Rappels de cours** : sur un gel d'électrophorèse, un fragment d'ADN amplifié apparaît comme une bande dont la position donne la taille ; la PCR détecte une séquence d'ADN (gène), donc la présence des organismes qui le portent, sans rien dire de son expression ; un test immunochromatographique détecte la molécule elle-même (ici la toxine), avec un seuil de sensibilité, et n'est exploitable que si sa bande contrôle est colorée.
+Cette dernière séquence est une chaîne de validation : la PCR est-elle fiable (Q13) ? Que voient les deux méthodes et à quelles dates (Q14) ? Que gagne-t-on à les combiner (Q15) ? **Rappels de cours** : sur un gel d'électrophorèse, un fragment d'ADN amplifié apparaît comme une bande dont la position par rapport au marqueur permet d'estimer la taille ; la PCR détecte une séquence d'ADN sans renseigner sur l'expression du gène ; un test immunochromatographique détecte la molécule elle-même (ici la toxine), avec un seuil de sensibilité, et n'est exploitable que si sa bande contrôle est colorée.
 
 ### Q13
 > [!INDICATION]
-> Relire le plan des dépôts : que contient le puits 1 ? le puits 2 ? Lequel valide l'efficacité de l'amplification, lequel sa spécificité ?
+> D'après le plan des dépôts, quel puits sert de témoin positif et lequel sert de témoin négatif ? Que doit-on observer dans chaque cas ?
 
 > [!INDICATION]
-> Se demander ce que serait une bande à 297 pb dans le puits 2 : validité ou disfonctionnement de la méthode ?
+> À quelle hauteur se situe le fragment attendu par rapport au marqueur M ? Comparer les deux témoins à cette hauteur.
 
 #### Solution
 
-Le plan des dépôts (document 6) précise : puits 1, amplification à partir d'ADN de cyanobactéries **productrices** de toxine (gène *mcyB* présent) ; puits 2, amplification à partir d'ADN de cyanobactéries **non productrices** (gène absent).
+D'après le document 5, le fragment attendu mesure **297 pb**. Sur le gel du document 6, on le recherche au voisinage de la bande de 300 pb du marqueur de taille M.
 
-**Puits 1** : on attend une **bande à 297 pb** — l'amplicon visé. Sa présence confirme que le couple d'amorces amplifie bien le fragment du gène *mcyB* : la réaction fonctionne.
+**Puits 1 — témoin positif.** Avec l'ADN de cyanobactéries productrices de toxine, on observe une bande proche de 300 pb. Sa taille est compatible avec celle du fragment attendu de *mcyB*. L'amplification a fonctionné.
 
-**Puits 2** : on attend **l'absence de bande à 297 pb** — ces souches ne possèdent pas le gène cible. Son absence confirme la **spécificité** des amorces : elles n'amplifient pas d'ADN non porteur du gène.
+**Puits 2 — témoin négatif.** Avec l'ADN de cyanobactéries non productrices, aucune bande n'est visible à cette hauteur. On ne détecte donc pas de faux positif pour ce témoin.
 
-**Limite signalée** : la photographie du gel est une image non exploitable dans la source texte ; l'analyse ci-dessus donne la lecture attendue, qui valide la méthode : amplification efficace (puits 1) **et** spécifique (puits 2). Si une bande de 297 pb apparaissait au puits 2, l'amplification serait non spécifique et la méthode à rejeter.
+**Les deux témoins donnent les résultats attendus et valident la lecture du gel** pour les échantillons étudiés.
 
 ### Q14
 > [!INDICATION]
@@ -311,33 +311,32 @@ Le plan des dépôts (document 6) précise : puits 1, amplification à partir d'
 
 #### Solution
 
-**Détection de la toxine par immunochromatographie** (tableau du document 6). La bande contrôle reste colorée à chaque date : tous les tests sont valides. La bande test reste négative de l'avant-contamination jusqu'à J+14 et devient positive à **J+21** : **la toxine n'est détectable directement qu'à partir de J+21**, c'est-à-dire une fois accumulée au-dessus du seuil de détection de 1 µg·L⁻¹.
+**Détection de la toxine par immunochromatographie** (tableau du document 6). La bande contrôle reste colorée à chaque date. Tous les tests sont donc valides. La bande test reste négative avant la contamination, à J+0, à J+7 et à J+14. Elle est positive pour la première fois à **J+21**. Aux dates précédentes, la toxine pouvait être absente ou présente sous le seuil de détection de 1 µg·L⁻¹.
 
-**Détection du gène par PCR** (puits 3 à 7). Le puits 3 (eau avant contamination) est négatif : absence de signal, conforme à l'absence de cyanobactéries productrices. Les puits 4 à 7 (échantillons prélevés à J+0, J+7, J+14 et J+21) présentent la bande à 297 pb dès les premiers prélèvements après contamination : **le gène *mcyB* est détectable dès J+0/J+7, soit environ deux à trois semaines avant la toxine elle-même**.
+**Détection du gène par PCR** (gel du document 6). À la hauteur de la bande du témoin positif, on ne voit aucune bande dans les puits 3 (avant contamination), 4 (J+0) et 5 (J+7). Une bande apparaît dans le puits 6 (J+14) et elle est plus intense dans le puits 7 (J+21).
 
-**Limite signalée** : le gel est une image non exploitable dans la source texte ; la lecture attendue des puits 4 à 7 est celle de la détection précoce, cohérente avec la logique du dispositif expérimental (contamination volontaire, prélèvements échelonnés) et avec la question suivante.
+**Le premier prélèvement positif pour le gène *mcyB* est donc celui de J+14, une semaine avant le premier prélèvement positif pour la microcystine.**
 
 > [!PIEGE]
-> La bande test négative avant J+21 ne signifie pas « absence de cyanobactéries toxiques » : elles sont présentes dès la contamination, mais leur toxine n'atteint le seuil de détection (1 µg·L⁻¹) qu'à J+21. Distinguer toujours la présence de l'organisme de la concentration de la molécule détectée.
+> Une bandelette négative ne permet pas d'exclure la présence de cyanobactéries productrices. Les prélèvements sont espacés d'une semaine. Ils indiquent la première date où le test est positif, sans dater précisément le franchissement du seuil.
 
 ### Q15
 > [!INDICATION]
-> Traduire le décalage temporel de la Q14 en termes de sécurité : que peut faire l'entreprise entre J+0 et J+21 avec la PCR, qu'elle ne pourrait pas faire avec la seule bandelette ?
+> Comparer les dates des deux premiers résultats positifs en Q14. Quel délai supplémentaire l'entreprise obtient-elle pour réagir ?
 
 > [!INDICATION]
 > Ne pas jeter la bandelette : que mesure-t-elle que la PCR ne mesure pas ?
 
 #### Solution
 
-La comparaison des deux cinétiques (Q14) montre un **décalage de détection d'environ deux à trois semaines** : la PCR révèle le gène dès l'introduction des cyanobactéries productrices, alors que l'immunochromatographie ne révèle la toxine qu'à J+21, lorsque sa concentration dépasse 1 µg·L⁻¹.
+D'après la Q14, la PCR révèle le gène *mcyB* à J+14 et l'immunochromatographie révèle la microcystine à J+21. **Dans cet essai, la PCR donne donc l'alerte sept jours plus tôt.**
 
 **Intérêt de la PCR en complément** :
 
-- elle détecte la **présence des organismes producteurs** (leur gène) avant que la toxine n'ait eu le temps de s'accumuler : l'alerte est **précoce**, au moment où les actions correctrices (traitement de l'eau, limitation de la lumière) sont les plus simples et les moins coûteuses ;
-- elle permet d'**éviter l'arrêt de la consommation** des aliments du kit : sans PCR, la toxine ne serait constatée qu'une fois présente, après trois semaines d'une eau potentiellement consommée ;
-- elle reste **indirecte** (un gène détecté ne prouve pas une toxine sécrétée) : l'immunochromatographie conserve son rôle de **confirmation directe** de la toxine.
+- La détection du gène signale un risque de production de toxine. Cette alerte précoce permet d'engager les actions correctrices prévues par le sujet avant que la bandelette ne devienne positive.
+- La détection reste **indirecte**. La présence du gène ne prouve pas que la toxine est produite. L'immunochromatographie conserve donc son rôle de **détection directe** de la toxine dans l'eau.
 
-$$\boxed{\text{La PCR apporte l'alerte précoce que la détection directe de la toxine ne peut pas donner}}$$
+En cas de contamination, le sujet prévoit **l'arrêt de la consommation des aliments du kit**. L'avance donnée par la PCR ne dispense pas de cette mesure.
 
 > [!METHODE]
 > « Argumenter l'intérêt de X en complément de Y » : montrer ce que X apporte que Y n'a pas (l'anticipation), sans réclamer X à la place de Y — les deux méthodes se répartissent alerte précoce et confirmation.
@@ -347,7 +346,7 @@ $$\boxed{\text{La PCR apporte l'alerte précoce que la détection directe de la 
 > Revenir aux trois démarches annoncées en tête de sujet : mise en place, choix des souches, contrôle de la qualité de l'eau — l'organigramme doit les reprendre dans l'ordre chronologique.
 
 > [!INDICATION]
-> Chaque étape de mise en place doit renvoyer à la question qui la justifie, et le suivi doit couvrir les deux indicateurs de qualité étudiés : le pH et la microcystine.
+> Chaque étape de mise en place peut renvoyer à la question qui la justifie, et le suivi doit couvrir les deux indicateurs de qualité étudiés : le pH et la microcystine.
 
 #### Solution
 
@@ -357,42 +356,50 @@ L'organigramme des étapes de mise en place et de suivi du kit, construit à par
 MISE EN PLACE
   1. Remplissage des trois compartiments
      (eau de pluie + eau du robinet) + sulfate d'ammonium   [Q2]
-                      │
-  2. Introduction des bactéries
-     Nitrosomonas (nitritation) + Nitrobacter (nitratation) [Q8]
-                      │
-  3. Stabilisation : la nitrification produit les nitrates
-     et acidifie l'eau -> contrôle du pH                    [Q5, Q6, Q7]
-                      │
-  4. Introduction des plantes
-     (elles absorbent les nitrates)                         [Q1]
-                      │
-  5. Introduction des poissons
-     (leurs déjections alimentent le cycle en ammonium)     [Q1, Q2]
-                      │
-SUIVI DU FONCTIONNEMENT (en continu)
-  6. Contrôle du pH dans l'intervale optimal
-     plantes ∩ poissons -> correction si besoin             [Q5, Q7]
-                      │
-  7. Détection précoce des cyanobactéries toxiques
-     PCR sur le gène mcyB (alerte à J+0)                    [Q12 à Q15]
-                      │
-  8. Confirmation de la toxine par bandelette
-     immunochromatographique (seuil 1 µg/L)                 [Q14, Q15]
-                      │
-  9. Si alerte : actions correctrices
-     (limiter la lumière, traiter l'eau, arrêter la
-     consommation des aliments) puis nouveau contrôle       [partie 3]
+                      ↓
+  2. Introduction des bactéries dans le biofiltre           [Q8]
+     Nitrosomonas stercoris (nitritation)
+     et Nitrobacter sp. Nb-311A (nitratation)
+                      ↓
+  3. Stabilisation de la nitrification                      [Q1, Q5 à Q8]
+     Contrôler le pH et la production de nitrates.
+                      ↓
+  4. Introduction des plantes quand les nitrates
+     sont disponibles en quantité suffisante               [Q1]
+                      ↓
+  5. Introduction des poissons une fois l'ammonium
+     et les nitrites à des concentrations non toxiques.
+     Nourrir les poissons. Leurs déjections prennent
+     le relais du sulfate d'ammonium.                       [Q1, Q2]
+                      ↓
+SUIVI DU FONCTIONNEMENT
+  6. Vérifier le pH (entre 6,5 et 7,2 environ).
+     Le corriger si nécessaire.                            [Q5 à Q7]
+     Surveiller aussi la lumière et les phosphates.        [partie 3]
+                      ↓
+  7. PCR sur le gène mcyB                                   [Q13 à Q15]
+     Une détection du gène donne l'alerte
+     (à J+14 dans l'essai).
+                      ↓
+  8. Recherche directe de la toxine par bandelette         [Q14, Q15]
+     Le seuil de détection est de 1 µg/L.
+     Sans bande contrôle colorée, refaire le test.
+                      ↓
+  9. Alerte par PCR ou détection de la toxine ?            [partie 3]
+     ├─ Oui → Arrêter la consommation des aliments,
+     │        engager les actions correctrices et
+     │        renouveler les contrôles à partir de 6.
+     └─ Non → Poursuivre la surveillance à partir de 6.
 ```
 
-**L'ordre des étapes 1 à 5 reprend l'ordre d'introduction des acteurs (Q1) ; les étapes 6 à 9 couvrent le contrôle de la qualité de l'eau que le sujet a développé (pH, microcystine).**
+**L'ordre des étapes 1 à 5 reprend l'ordre d'introduction des acteurs (Q1) ; les étapes 6 à 9 couvrent le contrôle de la qualité de l'eau étudié dans le sujet (pH, microcystine).**
 
 > [!METHODE]
-> Un organigramme de synthèse gagne des points par ce qu'il **renvoie** : chaque bloc cite sa source (numéro de question), ce qui montre que la démarche est reconstituée depuis le sujet entier et pas inventée. Les flèches portent la chronologie ; un bloc sans flèche d'entrée ni sortie trahit une étape orpheline.
+> Les flèches donnent l'ordre des étapes. Faire apparaître les décisions et le retour aux contrôles après une action correctrice. Les renvois aux questions permettent de vérifier que le schéma reprend l'ensemble du sujet.
 
 ## Partie II — Question de synthèse
 
-Cette question de 30 minutes s'appuie sur le document 7 (deux textes : une vue d'ensemble de la FAO et le témoignage d'une entreprise, BioTech) et sur l'ensemble du sujet. **Rappel de cours** : l'agenda 2030 des Nations Unies fixe 17 objectifs de développement durable regroupés autour de cinq piliers ; le sujet en rappelle trois — la planète (ressources et biodiversité), la population (alimentation, santé, éducation), la prospérité (richesse, emploi, production durable). « Discuter » impose les deux sens : ce que les biotechnologies apportent à ces piliers, et ce qui en limite l'usage, avant une position argumentée.
+Cette question de 30 minutes s'appuie sur le document 7 (deux textes : une vue d'ensemble de la FAO et le témoignage d'une entreprise, BioTech) et peut être illustrée par l'exemple de l'aquaponie. **Rappel de cours** : l'agenda 2030 des Nations Unies fixe 17 objectifs de développement durable regroupés autour de cinq piliers ; le sujet en rappelle trois — la planète (ressources et biodiversité), la population (alimentation, santé, éducation), la prospérité (richesse, emploi, production durable). « Discuter » impose les deux sens : ce que les biotechnologies apportent à ces piliers, et ce qui en limite l'usage, avant une position argumentée.
 
 ### Q17
 > [!INDICATION]
@@ -402,13 +409,13 @@ Cette question de 30 minutes s'appuie sur le document 7 (deux textes : une vue d
 > Le document 7 contient les deux sens de la discussion : le premier texte liste les apports puis les inquiétudes, le second (BioTech) montre à la fois une solution concrète et la difficulté humaine de son adoption. Exploiter les deux.
 
 > [!INDICATION]
-> Ne pas oublier le sujet lui-même : l'aquaponie étudiée en partie I est un exemple de biotechnologie au service d'une agriculture durable, avec ses propres limites (expertise, surveillance).
+> Pour illustrer la discussion, on peut aussi s'appuyer sur la partie I : l'aquaponie est un exemple de biotechnologie au service d'une agriculture durable, avec ses propres limites (expertise, surveillance).
 
 #### Solution
 
-La question demande de **discuter** : il faut d'une part montrer en quoi les biotechnologies répondent aux enjeux des piliers du développement durable (planète, population, prospérité), d'autre part en examiner les limites et les risques, puis se prononcer.
+La question demande de **discuter** : il faut d'une part montrer en quoi les biotechnologies répondent aux enjeux des trois piliers du développement durable cités dans le sujet (planète, population, prospérité), d'autre part en examiner les limites et les risques, puis se prononcer.
 
-**Un outil au service des trois piliers du développement durable.**
+**Un outil au service des trois piliers présentés dans le sujet.**
 
 - **Planète** : les biotechnologies permettent de réduire l'usage de substances nocives, en particulier les insecticides, grâce à des variétés résistantes aux insectes ; elles produisent des variétés résistantes à la sécheresse, à l'engorgement des sols ou aux températures extrêmes, ce qui stabilise les rendements. L'entreprise BioTech (Costa Rica) illustre cette voie : ses produits à base de micro-organismes renforcent la capacité des végétaux à combattre les pathogènes et visent une réduction de l'utilisation d'engrais jusqu'à 50 %, en préservant la santé du sol.
 - **Population** : elles contribuent à la sécurité alimentaire (rendements stabilisés d'une année sur l'autre) et à la qualité nutritionnelle, avec des aliments plus riches en protéines, vitamines et micronutriments.
@@ -416,19 +423,19 @@ La question demande de **discuter** : il faut d'une part montrer en quoi les bio
 
 **Des limites qui en contrarient l'usage durable.**
 
-- **Économiques et sociales** : les biotechnologies agricoles sont davantage adaptées aux grandes exploitations des pays développés ; les petits exploitants des pays en développement risquent de ne pas en tirer avantage, ce qui creuse les inégalités — à rebours des piliers « population » et « prospérité ». Certaines technologies imposent l'achat de nouvelles semences à chaque saison, ce qui freine leur adoption et dépend les agriculteurs vis-à-vis des fournisseurs.
-- **Sanitaires et environnementaux** : le génie génétique peut favoriser l'apparition d'allergies, et l'introduction de variétés génétiquement modifiées dans les écosystèmes peut conduire à des déséquilibres entre espèces.
-- **Culturelles** : le cas BioTech montre que le frein principal est humain — faire adopter des pratiques durables suppose de faire changer d'état d'esprit des agriculteurs habitués aux pesticides chimiques, un processus qui prend du temps.
+- **Économiques et sociales** : les biotechnologies agricoles sont davantage adaptées aux grandes exploitations des pays développés ; les petits exploitants des pays en développement risquent de ne pas en tirer avantage, ce qui peut creuser les inégalités — à rebours des piliers « population » et « prospérité ». Certaines technologies imposent l'achat de nouvelles semences à chaque saison, ce qui freine leur adoption et peut rendre les agriculteurs dépendants des fournisseurs.
+- **Sanitaires et environnementales** : le génie génétique peut favoriser l'apparition d'allergies, et l'introduction de variétés génétiquement modifiées dans les écosystèmes peut conduire à des déséquilibres entre espèces.
+- **Culturelles** : le cas BioTech montre que l'un des principaux freins est humain — faire adopter des pratiques durables suppose de faire changer d'état d'esprit des agriculteurs habitués aux pesticides chimiques, un processus qui prend du temps.
 
-**Mise en perspective avec le sujet.** L'aquaponie étudiée en partie I est précisément une agriculture durable de ce type : utilisation circulaire de l'eau et de l'azote, recours à des micro-organismes utiles plutôt qu'à des intrants chimiques, autonomie alimentaire possible pour une famille ou une petite restauration. Elle en partage aussi les limites : elle demande une mise en route technique (choix des souches, contrôle du pH, surveillance de la microcystine) et une expertise que tous les publics ne possèdent pas.
+**Mise en perspective avec le sujet.** L'aquaponie étudiée en partie I est précisément une agriculture durable de ce type : utilisation circulaire de l'eau et de l'azote, valorisation des déjections des poissons grâce aux bactéries du biofiltre, autonomie alimentaire possible pour une famille ou une petite restauration. Elle en partage aussi les limites : elle demande une mise en route technique (choix des souches, contrôle du pH, surveillance de la microcystine) et une expertise que tous les publics ne possèdent pas.
 
-**Conclusion.** Les biotechnologies apportent des réponses réelles aux enjeux de la planète, de la population et de la prospérité, mais leur bénéfice n'est durable que si l'accès des petits exploitants, l'indépendance semencière et l'évaluation sanitaire et écologique des variétés sont maîtrisés. L'agenda 2030 ne fait pas des biotechnologies une condition suffisante du développement durable : elles en sont un levier, à encadrer.
+**Conclusion.** Les biotechnologies apportent des réponses réelles aux enjeux de la planète, de la population et de la prospérité, mais leur bénéfice n'est durable que si l'accès des petits exploitants, l'indépendance semencière et l'évaluation sanitaire et écologique des variétés sont maîtrisés.
 
 > [!PIEGE]
-> Une copie qui ne reprendrait que les apports du document 7 traiterait la moitié du sujet : « discuter » implique les limites. À l'inverse, un avis personnel sans appui sur les textes (« je pense que les OGM sont dangereux ») ne rapporte rien : chaque limite citée doit être celle d'un des deux textes du document 7.
+> Une copie qui ne reprendrait que les apports du document 7 laisserait de côté les limites. Pour chacune, appuyer l'argument sur un exemple précis. Ainsi, BioTech vise une réduction de l'utilisation d'engrais pouvant atteindre 50 %, sans affirmer avoir déjà obtenu ce résultat.
 
-> [!JURY]
-> La question de synthèse évalue C5 (élaborer une synthèse) et C6 (communiquer à l'écrit) : une structure visible (apports par pilier, limites par nature, conclusion), des références explicites aux documents (« d'après le texte de la FAO... », « l'entreprise BioTech montre que... ») et une langue soignée pèsent autant que le contenu. Une trentaine de minutes suffit à cette structure si elle est préparée au brouillon en quelques lignes.
+> [!METHODE]
+> La Q17 évalue la capacité à élaborer une synthèse (C5). La communication écrite (C6) compte pour un point sur l'ensemble de l'épreuve. Faire apparaître les apports, les limites et la conclusion, en distinguant les constats de la FAO du témoignage de BioTech.
 
 ## Bilan
 
@@ -439,11 +446,9 @@ La question demande de **discuter** : il faut d'une part montrer en quoi les bio
 - **Lire des courbes de croissance** (Q6–Q7) : un seuil relatif (« 25 % de l'optimum ») se place d'abord sur l'axe des ordonnées ; l'intervalle utile est entre les deux intersections ; combiner deux organismes impose l'**intersection** des intervalles.
 - **Argumenter un choix technique** (Q8, Q10, Q12) : éliminer d'abord ce qui viole une condition chiffrée (écart de Tm, fenêtre d'hybridation), puis optimiser selon le critère demandé (durée, coût) — en citant les valeurs du document.
 - **Calculs de PCR** (Q9, Q11) : formule de Wallace (compter A+T et G+C), proportionnalité longueur/vitesse d'élongation ; toujours vérifier un comptage sur un Tm donné dans le sujet.
-- **Analyser des résultats expérimentaux** (Q13–Q15) : distinguer efficacité (puits 1), spécificité (puits 2), chronologie des deux méthodes (Q14) et complémentarité (Q15 : alerte précoce contre confirmation directe) ; une bande contrôle colorée conditionne la validité de tout test immunochromatographique.
+- **Analyser des résultats expérimentaux** (Q13–Q15) : distinguer le rôle des témoins positif (puits 1) et négatif (puits 2), chronologie des deux méthodes (Q14) et complémentarité (Q15 : alerte précoce contre confirmation directe) ; une bande contrôle colorée conditionne la validité du test immunochromatographique étudié.
 - **Synthétiser** (Q16–Q17) : l'organigramme renvoie chaque bloc à la question source ; la question de synthèse se structure par piliers (apports) puis par natures de limites, avec conclusion nuancée.
 
-**Prérequis à revoir si ces questions ont posé problème** : le cycle de l'azote et la nitrification (programme de SVT/STL), les demi-équations redox en milieu acide et la relation protons/pH, les conditions de culture des micro-organismes (pH, température), le principe de la PCR (dénaturation, hybridation, élongation ; Tm et formule de Wallace), l'électrophorèse et l'immunochromatographie, les objectifs de développement durable de l'agenda 2030.
+**Prérequis à revoir si ces questions ont posé problème** : le cycle de l'azote et la nitrification, les demi-équations redox en milieu acide et la relation protons/pH, les conditions de culture des micro-organismes (pH, température), le principe de la PCR (dénaturation, hybridation, élongation ; Tm et formule de Wallace), l'électrophorèse et l'immunochromatographie, les objectifs de développement durable de l'agenda 2030.
 
 **Questions classiques transposables à d'autres sujets** : « pourquoi cet ordre d'introduction des acteurs » (tout écosystème ou procédé en circuit fermé), demi-équations à partir de couples donnés (toute oxydoréduction biologique), « en déduire l'intervalle compatible avec deux organismes » (milieux de culture, paramètres physico-chimiques), choix d'un protocole expérimental sous contraintes chiffrées (Tm, temps, budget), comparaison de deux méthodes de détection (précocité contre confirmation).
-
-**Limites de la source** : les documents 1, 3 et 6 sont des figures non exploitables dans la source texte — Q6, Q7 (lecture des courbes de pH), Q13 et Q14 (lecture du gel) sont traités par la méthode et la lecture attendue ; les valeurs graphiques exactes sont à confronter au sujet original.
