@@ -4,160 +4,169 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
-L'épreuve d'anglais du concours ENS Rennes, cycle D-E, session 2021, comporte trois parties complémentaires :
+L'épreuve d'anglais du concours Droit-économie de l'ENS Rennes, session 2021, comporte trois parties complémentaires.
 
-- **Partie I — Version** (anglais → français) : un article du *Guardian* de janvier 2021 sur la première année de Boris Johnson à Downing Street. Registre journalistique soutenu ; difficultés principales : les titres de fonctions britanniques (« chancellor », « cabinet secretary »), les métonymies (« Downing Street »), les expressions idiomatiques (« shed aides », « lit the touchpaper », « push recess back ») et les temps du present perfect.
+- **Partie I — Version** (anglais → français) : un article du *Guardian* du 30 décembre 2020 sur l'année qui a suivi la victoire électorale de Boris Johnson. Registre journalistique soutenu ; difficultés principales : les titres de fonctions britanniques (« chancellor », « cabinet secretary »), les métonymies (« Downing Street »), les expressions idiomatiques (« shed aides », « lit the touchpaper », « push recess back ») et les emplois du present perfect.
 - **Partie II — Thème** (français → anglais) : un article du *Monde* du 14 janvier 2021 annonçant le refus d'Emmanuel Macron de transférer Arthur Rimbaud au Panthéon. Difficultés principales : le lexique institutionnel français (« panthéonisation », « panthéonade », « caveau familial », « mémoire républicaine »), les citations directes du président à rendre en anglais naturel, et les tournures à « dé-franciser » (« le chef de l'État a tranché », « rendre hommage à »).
-- **Partie III — Expression écrite** : deux questions en anglais, 250 mots par question (± 10 %, soit 225 à 275 mots), posées à partir d'un article de *The Economist* de la fin 2020 intitulé « America's new president », consacré aux deux défis de la présidence Biden : la crise sanitaire (rebound du PIB, chômage de 14,7 % à 6,9 %, vaccination, aides de mars 2020, rôle de la Fed) et la mutation technologique (numérisation, capital immatériel de 30 % à bientôt 40 % de l'investissement, firmes contraintes de se réinventer).
+- **Partie III — Expression écrite** : deux questions en anglais, 250 mots par question (± 10 %, soit 225 à 275 mots), posées à partir d'un article de *The Economist* de la fin 2020 intitulé « America's new president », consacré aux deux défis de la présidence Biden : la crise sanitaire (rebond du PIB, chômage de 14,7 % à 6,9 %, vaccination, aides de mars 2020, rôle de la Fed) et la mutation technologique (numérisation, part croissante de la propriété intellectuelle dans l'investissement privé non résidentiel, firmes contraintes de se réinventer).
 
-**Difficulté et gestion du temps** : la durée de l'épreuve n'est pas précisée dans l'extrait du sujet. Ordre conseillé : la version d'abord (compréhension + restitution sûres), puis le thème, et garder au moins la moitié du temps pour les deux essais, qui demandent une problématique personnelle et des exemples chiffrés. Compter les mots en rédigeant chaque essai.
+**Gestion du temps** — La durée de l'épreuve n'est pas précisée dans l'extrait du sujet. On peut commencer par la version, poursuivre avec le thème et réserver au moins la moitié du temps aux deux réponses en anglais. Compter les mots en rédigeant chacune d'elles.
 
-**Limite de la source** : l'extraction est textuelle et complète, sans aucune figure. Quelques coquilles d'extraction dans le texte anglais de l'expression écrite (« inwhich », « gig-economywork », « competentcrisis », « theeconomy ») sont lues comme « in which », « gig-economy work », « competent crisis », « the economy ».
+Dans l'article de *The Economist*, quatre groupes de mots apparaissent sans espaces. Lire « in which », « gig-economy work », « competent crisis » et « the economy ».
 
-## Partie I — Version (anglais → français)
+## Partie I — Version
 
 Cette partie évalue la compréhension fine d'un texte de presse politique anglo-saxon et la capacité à le restituer en français correct et naturel. Outils : la traduction par unités de sens, la connaissance des institutions britanniques et la recherche d'équivalents idiomatiques.
 
-### Q1
+### Traduire en français l'extrait du *Guardian*
 > [!INDICATION]
-> Lire d'abord le texte en entier pour repérer le fil conducteur (départs de conseillers → dégradation des relations avec les députés → décisions Covid de plus en plus impopulaires) ; traduire ensuite phrase par phrase, par unités de sens, jamais mot à mot.
+> Lire d'abord le texte en entier pour repérer le fil conducteur (départs de conseillers → dégradation des relations avec les députés → nouvelles décisions à prendre face au Covid) ; traduire ensuite phrase par phrase, par unités de sens, jamais mot à mot.
 
 > [!INDICATION]
-> Repérer les références politiques britanniques et les rendre explicitement en français : « chancellor » (Chancellor of the Exchequer → le ministre des Finances), « cabinet secretary » (le secrétaire du Cabinet), « Downing Street » (par métonymie, le gouvernement / la résidence du Premier ministre), « Tory » (conservateur), « MPs » (les députés), « recess » (les vacances parlementaires).
+> Distinguer les fonctions de « chancellor » et de « cabinet secretary ». Identifier le parti du « senior Tory » et les élus que désigne le sigle « MPs ». Repérer ce que « Downing Street » désigne par métonymie.
 
 > [!INDICATION]
-> Traiter les expressions figées par leur sens, pas par calque : « shed as many key aides as most prime ministers do in a full term », « lit the touchpaper », « push recess back by a week », « staffer », « the issue of the day ». Attention aux temps : le present perfect (« has shed », « has gone from… to… ») se rend par le passé composé.
+> Dans « one-time closest Downing Street advisers » et « from being viewed… to… », opposer la situation passée à la situation actuelle. Pour « push recess back by a week », se demander quel changement de calendrier réduit le contrôle des députés sur les décisions du gouvernement.
 
 #### Solution
 
-Au cours de sa première année après avoir remporté une majorité de 80 sièges, Boris Johnson s'est séparé d'autant de collaborateurs de premier plan que la plupart des Premiers ministres n'en perdent au cours d'un mandat entier. Il en est déjà à son deuxième ministre des Finances et à son deuxième secrétaire du Cabinet, tandis que deux de ses conseillers les plus proches d'hier, à Downing Street, sont désormais résolument écartés. Même pour un homme politique coutumier des revirements, cela risque de paraître négligent. Ses relations avec son groupe parlementaire se sont aussi effondrées : de Brexiteer épris de liberté, crédité d'avoir offert au parti sa plus grande majorité depuis Margaret Thatcher, il est passé au statut de dirigeant « autoritaire » en désaccord avec nombre de ses députés sur la question du moment, le coronavirus. Le problème du Premier ministre est qu'à l'aube de 2021, rien n'annonce que ses difficultés vont bientôt s'atténuer. Bien au contraire, elles sont sur le point de s'aggraver.
+Dans l'année qui a suivi sa victoire électorale avec une majorité de 80 sièges, Boris Johnson s'est séparé d'autant de collaborateurs de premier plan que la plupart des Premiers ministres en perdent au cours d'un mandat entier. Il en est déjà à son deuxième ministre des Finances et à son deuxième secrétaire du Cabinet, tandis que deux de ceux qui furent ses plus proches conseillers à Downing Street sont désormais complètement à l'écart. Même de la part d'un homme politique réputé pour sa capacité à se réinventer, cela risque de passer pour de la négligence. Il a aussi vu ses relations avec son groupe parlementaire se dégrader brutalement. On voyait en lui un partisan du Brexit épris de liberté qui avait offert aux conservateurs leur plus large majorité depuis Margaret Thatcher. On voit désormais en lui un dirigeant « autoritaire » en désaccord avec nombre de ses députés sur la question du moment, le coronavirus. Le problème du Premier ministre est qu'à l'aube de 2021, peu d'éléments laissent penser que ses difficultés vont bientôt s'atténuer. Bien au contraire, elles sont sur le point de s'aggraver.
 
-Tandis que les cas de Covid se multiplient, que les médecins tirent la sonnette d'alarme et que les appels à un confinement total se font plus pressants, Johnson va devoir prendre des décisions de plus en plus impopulaires. « Il est difficile de dire à quel point janvier et février vont être difficiles », déclare un collaborateur de Downing Street.
+Tandis que les cas de Covid se multiplient, que les médecins tirent la sonnette d'alarme et que les appels à un confinement total se font plus pressants, Johnson va devoir prendre de nouvelles décisions impopulaires. « Il est difficile de dire à quel point janvier et février vont être éprouvants », déclare un collaborateur de Downing Street.
 
-Le projet de reporter d'une semaine les vacances parlementaires a irrité les députés, inquiets du manque de contrôle du Parlement sur les décisions. Selon un responsable conservateur de haut rang, cela a « mis le feu aux poudres » d'un débat plus large sur la gestion de la crise du Covid. Les groupes WhatsApp sont inondés de questions sur la réouverture des écoles, les hôpitaux Nightingale et une stratégie de sortie de crise.
+Le projet de reporter d'une semaine la rentrée parlementaire a irrité les députés, inquiets du manque de contrôle du Parlement sur les décisions. Selon un responsable conservateur de haut rang, ce projet a « mis le feu aux poudres » en déclenchant un débat plus large sur la gestion de la crise du Covid. Les groupes WhatsApp sont inondés de questions sur la réouverture des écoles, les hôpitaux Nightingale et une stratégie de sortie de crise.
 
-Choix de traduction notables : « has shed as many key aides as most prime ministers do in a full term » → « s'est séparé d'autant de collaborateurs de premier plan que la plupart des Premiers ministres n'en perdent au cours d'un mandat entier » ; « it risks looking careless » → « cela risque de paraître négligent » ; « plummet » → « se sont aussi effondrées » ; « lit the touchpaper » → « a mis le feu aux poudres » ; « push recess back by a week » → « reporter d'une semaine les vacances parlementaires » ; « a Downing Street staffer » → « un collaborateur de Downing Street » ; « an exit strategy » → « une stratégie de sortie de crise ».
+Dans « as many key aides as… », la comparaison porte sur le nombre de départs. En français, on écrit « autant de collaborateurs de premier plan que la plupart des Premiers ministres en perdent ». La symétrie « On voyait en lui… On voit désormais en lui… » restitue le changement d'image de Johnson auprès de ses députés.
 
 > [!METHODE]
 > Méthode de la version : (1) lecture globale du texte pour le sens d'ensemble ; (2) traduction phrase par phrase, par unités de sens (groupe sujet + verbe + compléments) ; (3) relecture en français seul pour vérifier fluidité, exactitude des noms propres, des titres et des chiffres.
 
 > [!PIEGE]
-> Ne pas traduire « chancellor » par « chancelier » (titre britannique du ministre des Finances) ni « recess » par « récession » : dans ce contexte parlementaire, « recess » désigne les vacances parlementaires.
+> Le « chancellor » est ici le chancelier de l'Échiquier, ministre des Finances britannique. « Recess » désigne les vacances parlementaires. Les prolonger d'une semaine revient à reporter la rentrée, ce qui explique l'inquiétude des députés.
 
 #### Compléments de cours — la version anglais → français
 
 - **Registres de langue** : un article de presse politique appartient au registre soutenu mais courant ; éviter en français le ton familier (« virer des conseillers » pour « shed aides ») comme le ton administratif trop lourd.
 - **Institutions britanniques usuelles** : the Prime Minister, Downing Street (résidence et métonymie du gouvernement), the Chancellor of the Exchequer (ministre des Finances), the Cabinet, the Cabinet Secretary, the Conservative Party (« Tories »), MPs (Members of Parliament), Parliament, recess (interruption des travaux parlementaires), a staffer (un collaborateur), the NHS.
-- **Temps verbaux** : le present perfect anglais (« has shed », « has gone ») correspond le plus souvent au passé composé français ; le past simple correspond au passé simple ou au passé composé selon le contexte.
-- **Expressions figées fréquentes en politique britannique** : to shed aides (se séparer de collaborateurs), to be at odds with (être en désaccord avec), to raise the alarm (tirer la sonnette d'alarme), to lit the touchpaper (mettre le feu aux poudres), to push back (reporter), to go into 2021 (à l'aube de 2021).
-- **Faux amis à éviter** : actually (en fait), eventually (finalement), comprehensive (vaste), careless (négligent, pas « sans soin » ici au sens moral), recess (vacances parlementaires, pas récession).
+- **Temps verbaux** — « Has shed » dresse un bilan et se rend ici au passé composé. Pour « has gone from… to… », le contraste entre imparfait et présent fait ressortir l'évolution. Dans « ceux qui furent ses plus proches conseillers », le passé simple rend la rupture marquée par « one-time ».
+- **Expressions figées fréquentes en politique britannique** : to shed aides (se séparer de collaborateurs), to be at odds with (être en désaccord avec), to raise the alarm (tirer la sonnette d'alarme), to light the touchpaper (mettre le feu aux poudres, participe passé « lit »), to push back (reporter), going into 2021 (à l'aube de 2021).
+- **Faux amis à éviter** — actually (en fait), eventually (finalement), comprehensive (complet, exhaustif), recess (vacances parlementaires dans ce contexte).
 
-## Partie II — Thème (français → anglais)
+## Partie II — Thème
 
 Cette partie évalue la capacité à restituer en anglais un texte de presse français, en supprimant les tournures typiquement françaises. Outils : la transposition (dé-francisation), la connaissance du lexique institutionnel français rendu en anglais, la fidélité aux citations.
 
-### Q2
+### Traduire en anglais l'extrait du *Monde*
 > [!INDICATION]
-> Repérer ce qui est propre au français et qu'il faut transposer : « Le chef de l'État a tranché » ne se traduit pas littéralement ; « les rimbaldiens » désigne les spécialistes de Rimbaud ; « rendre hommage à » se traduit par un verbe comme « to pay tribute to ».
+> Repérer les étapes du récit. Qu'est-ce qui suscitait la polémique, comment les rimbaldiens avaient-ils réagi et quelle décision vient d'être annoncée ?
 
 > [!INDICATION]
-> Pour le lexique du Panthéon : « panthéonisation » → « entry into the Panthéon » (ou « enshrinement in the Panthéon ») ; « panthéonade » (terme péjoratif) reste entre guillemets, éventuellement avec une glose ; « caveau familial » → « family vault ».
+> Pour « panthéonisation », décrire concrètement le projet. Pour « panthéonade », chercher comment restituer la moquerie si l'on conserve le mot français entre guillemets.
 
 > [!INDICATION]
-> Traduire les citations du président en anglais naturel, sans calque : « honorer des personnalités dont les engagements publics sont identifiés à la transmission des valeurs de la République », « compte tenu du rôle particulier que joue le Panthéon dans la construction d'une mémoire républicaine partagée », « la volonté manifestée par la famille du défunt ». « M. Macron » → « Mr Macron » ; « la ministre de la culture » → « the Minister of Culture » ; « jeudi 14 janvier » → « Thursday, January 14th ».
+> Dans la phrase qui commence par « Respectant l'opposition… », distinguer la décision, la pétition et l'annonce dans une lettre. Repérer qui a obtenu quoi le jeudi 14 janvier. Comparer le rôle de « dont » dans « dont l'Agence France-Presse a obtenu copie » et dans « dont les engagements publics… ».
 
 #### Solution
 
-The head of state has ruled. The possible entry into the Panthéon of the two great French poets Arthur Rimbaud (1854-1891) and Paul Verlaine (1844-1896) had sparked controversy and had been dubbed a "panthéonade" by Rimbaud specialists. Respecting the opposition of the poet's family, Emmanuel Macron rejected the idea of transferring Arthur Rimbaud to the Panthéon, despite a public petition in favour of it that had received the support of the Minister of Culture, Roselyne Bachelot, the President of the Republic announced in a letter that the Agence France-Presse (AFP) obtained on Thursday, January 14th.
+The head of state has ruled. The proposal to transfer the remains of the two great French poets Arthur Rimbaud (1854-1891) and Paul Verlaine (1844-1896) to the Panthéon was causing controversy. Rimbaud specialists had mockingly dubbed it a "panthéonade". In deference to the objections raised by the poet's family, Emmanuel Macron has rejected the idea of moving Arthur Rimbaud's remains to the Panthéon, despite a public petition calling for the transfer and backed by the Minister of Culture, Roselyne Bachelot. The President of the Republic announces his decision in a letter, a copy of which Agence France-Presse (AFP) obtained on Thursday 14 January.
 
-[…] Recalling that entry into the Panthéon is meant to "honour figures whose public commitments are identified with the handing down of the values of the Republic", President Macron explains that "given the particular role the Panthéon plays in the construction of a shared republican memory", he does "not wish to go against the wishes expressed by the family of the deceased".
+[…] Recalling that entry into the Panthéon is meant to "honour figures whose public commitments are closely associated with passing on the values of the Republic", President Macron explains that "given the particular role the Panthéon plays in shaping a shared republican memory", he "does not want to go against the wishes expressed by the family of the deceased".
 
-Arthur Rimbaud "will remain buried alongside his own in the family vault of the cemetery of Charleville-Mézières, his native town and last resting place", Mr Macron added, paying tribute in passing to a "major figure of French literature, an essential poet and a rebellious spirit" whose "name lives on in our history".
+Arthur Rimbaud "will remain buried alongside his relatives in the family vault in the cemetery at Charleville-Mézières, his native town and last resting place", Mr Macron adds, paying tribute in passing to a "major figure in French literature, a poet no one can ignore and a rebellious spirit" whose "name lives on in our history".
 
-Choix de traduction notables : « a tranché » → « has ruled » ; « en dépit d'une pétition publique en ce sens » → « despite a public petition in favour of it » ; « annonce le président de la République dans une lettre dont l'AFP a obtenu copie » → « the President of the Republic announced in a letter that the AFP obtained » ; « sa ville natale et dernière demeure » → « his native town and last resting place ».
+« Mockingly » fait entendre l'ironie des spécialistes de Rimbaud dans « panthéonade ». La phrase qui commence par « Respectant l'opposition… » se scinde avant l'annonce présidentielle. Dans « a copy of which », « which » reprend « a letter ». Dans « figures whose public commitments… », « whose » relie les personnalités à leurs engagements.
 
 > [!METHODE]
 > Méthode du thème : (1) lire le texte français en entier ; (2) souligner les tournures à transposer (impersonnel, pronominal, nominal) ; (3) traduire en anglais en veillant à l'ordre des mots (anglais plus analytique : « the family of the deceased » pour « la famille du défunt ») ; (4) relire en anglais seul.
 
 > [!PIEGE]
-> Ne pas traduire « Panthéon » par « Pantheon » dans ce contexte franco-français (on garde « the Panthéon »), et ne pas confondre Verlaine (1844-1896) et Rimbaud (1854-1891) : l'article porte sur Rimbaud, Verlaine n'est cité que comme autre poète pressenti.
+> On écrit « President Macron » quand le titre précède le nom et « the President of the Republic » quand le titre est employé seul. La décision annoncée ne concerne que Rimbaud (1854-1891), même si le projet initial visait aussi Verlaine (1844-1896).
 
 #### Compléments de cours — le thème français → anglais
 
 - **Transpositions classiques** : « le chef de l'État a tranché » → « the President has ruled / has decided » ; « en dépit de » → « despite » ; « rendre hommage à quelqu'un » → « to pay tribute to someone » ; « la volonté manifestée » → « the wishes expressed » ; « le défunt » → « the deceased » ; « en ce sens » → « in favour of it / to that effect ».
-- **Lexique institutionnel français** : le Panthéon → the Panthéon ; une panthéonisation → entry into the Panthéon ; la mémoire républicaine → republican memory ; les valeurs de la République → the values of the Republic ; la ministre de la culture → the Minister of Culture ; l'Agence France-Presse → the Agence France-Presse (AFP).
-- **Formules de la correspondance officielle** : « M. Macron » → « Mr Macron » ; « le président de la République » → « the President of the Republic » ; « annonce (…) dans une lettre » → « announced in a letter ».
-- **Dates et noms propres** : « jeudi 14 janvier » → « Thursday, January 14th » (forme américaine courante en anglais de presse) ; Charleville-Mézières se conserve tel quel.
+- **Lexique institutionnel français** : le Panthéon → the Panthéon ; une panthéonisation → entry into the Panthéon ; la mémoire républicaine → republican memory ; les valeurs de la République → the values of the Republic ; la ministre de la culture → the Minister of Culture ; l'Agence France-Presse → Agence France-Presse (AFP).
+- **Formules de la correspondance officielle** : « M. Macron » → « Mr Macron » ; « le président de la République » → « the President of the Republic » ; « annonce (…) dans une lettre » → « announces his decision in a letter ».
+- **Dates et noms propres** : « jeudi 14 janvier » → « Thursday 14 January » (usage britannique) ; Charleville-Mézières se conserve tel quel.
 
 ## Partie III — Expression écrite
 
-Deux essais en anglais de 250 mots (± 10 %), chacun à partir de l'article de *The Economist* « America's new president » : la pandémie comme choc puis accélérateur de la numérisation, et la question du rôle de l'État en crise. Chaque question exige une problématique personnelle, des arguments et des exemples chiffrés tirés du texte, et le respect de la limite de mots.
+Les deux réponses en anglais doivent compter chacune de 225 à 275 mots. La première analyse les mécanismes décrits dans « America's new president ». La seconde demande une réflexion personnelle sur le rôle de l'État dans différents types de crises.
 
-### Q3 — « How is the COVID-19 pandemic reshaping the US economy? »
+### Question 1 — « How is the COVID-19 pandemic reshaping the US economy? »
 > [!INDICATION]
 > « How is … reshaping » : la question porte sur les mécanismes de transformation en cours, pas sur un résumé du texte. Distinguer le choc conjoncturel (récession, chômage, aides) de l'accélération structurelle (télétravail, e-commerce, numérisation, capital immatériel).
 
 > [!INDICATION]
-> Appuyer chaque idée sur un chiffre du texte : chômage passé de 14,7 % en avril à 6,9 % en octobre 2020 ; PIB américain moins touché que celui de la zone euro ; part de la propriété intellectuelle dans l'investissement privé non résidentiel passée à 30 % après la crise de 2007-09 et bientôt au-delà de 40 % ; exemples de firmes (Walmart, Ford, Tesla, McDonald's).
+> Repérer ce que mesurent les deux séries de pourcentages. Quels chiffres correspondent à des observations et quel seuil relève encore d'une prévision ? Comparer la portée de « so far » et de « may ».
 
 > [!INDICATION]
-> Plan possible : I. un rebound rapide mais des cicatrices (emplois publics locaux, dette) ; II. une accélération de la numérisation et de la recomposition des firmes ; III. des effets sur l'emploi, la consommation et les inégalités. Conclure en disant que la pandémie agit à la fois comme récession et comme catalyseur.
+> Suivre le parcours d'un achat que le client renonce à faire en magasin. Que se passe-t-il s'il le reporte ou s'il le fait en ligne ? En déduire des conséquences pour l'investissement, les emplois et la concurrence entre entreprises.
 
 #### Solution
 
 **Problématique** : Is the pandemic a purely cyclical shock, or does it act as a catalyst for a lasting transformation of the US economy?
 
-When the pandemic struck, most forecasters expected a deep but short recession followed by a slow return to normal. The rebound was faster than expected: GDP bounced back from its spring 2020 collapse, and unemployment fell from 14.7% in April to 6.9% in October. Yet the labour market still carries scars: state and local governments have cut jobs as their budgets were hit by the virus.
+When Americans stay home to avoid infection, they may postpone a purchase or order online instead. The first response depresses current demand. The second changes where Americans spend their money and where firms invest.
 
-More profoundly, the crisis accelerated trends already under way. Remote work, e-commerce and automation were hastened by the lockdowns and overshadowed by the disease. Technology is now more embedded than ever in everyday life and in more industries, from retail to health care. Investment is shifting from bricks and mortar to intangible capital: after the 2007-09 financial crisis, intellectual property already accounted for 30% of private non-residential investment, and may soon breach 40%. Firms are reorganising around this shift: Walmart is becoming an e-commerce giant, Ford is competing with Tesla on electric cars, and even McDonald's is working on its digital strategy.
+GDP bounced back from its spring 2020 collapse, and unemployment fell from 14.7% in April to 6.9% in October, much faster than most forecasters expected. Emergency benefits helped sustain household incomes and spending. So far, there is little evidence of lasting damage. Yet state and local governments have cut jobs as the pandemic has strained their budgets. Even without further lockdowns, a winter surge in infections could prompt households to cut spending again.
 
-The pandemic has also changed consumption habits, widened inequalities between sectors and workers, and boosted household incomes through fiscal support. Blue-collar and white-collar jobs alike are being reshaped by digitisation. Some of these changes, such as remote work, may partly reverse; others, like e-commerce, will not. In short, COVID-19 acted both as a recession and as a catalyst: it destroyed contact-intensive sectors while fast-forwarding the digitisation that will define the post-pandemic economy.
+More profoundly, the crisis accelerated trends already under way. As shoppers move online, retailers such as Walmart have a stronger incentive to invest in software to match orders with available stock. Investment is shifting from bricks and mortar to intangible capital. After the 2007-09 financial crisis, intellectual property already accounted for 30% of private non-residential investment. That share may soon exceed 40%.
 
-*(240 mots)*
+Blue-collar and white-collar jobs alike are being reshaped by digitisation. Warehouse staff now pack individual orders for home delivery, while software increasingly guides managers' investment decisions. Established platforms also gain an advantage as more buyers attract more sellers, who in turn draw in more buyers.
+
+Even if spending returns to its previous level, it may flow to different firms. The recovery in demand could therefore coexist with lasting changes in competition and employment.
+
+*(242 mots)*
 
 > [!METHODE]
-> Structure de l'essai en 250 mots : une introduction d'environ 50 mots (accroche, définition des termes, problématique, annonce du plan), deux ou trois paragraphes argumentés appuyés sur des exemples chiffrés du texte, une conclusion d'environ 40 mots qui répond à la problématique. Compter les mots en rédigeant et viser 240-260 mots pour rester dans la tolérance.
+> Partir d'une situation concrète, puis relier chaque donnée à un mécanisme. Le taux de chômage a baissé de 7,8 points entre avril et octobre 2020, passant de 14,7 % à 6,9 %. Ce rebond de l'emploi ne suffit pas à écarter les risques pour l'hiver. Conclure en distinguant ce qui peut revenir à la normale et ce qui risque de durer.
 
 > [!PIEGE]
-> Ne pas dépasser 275 mots (pénalité au-delà de ± 10 %) et ne pas tomber sous 225 mots ; ne pas paraphraser le texte sans le problématiser ; bien répondre au « how » (par quels mécanismes), pas seulement « whether ».
+> Le texte constate encore peu de séquelles durables malgré les suppressions de postes dans les administrations locales. Pour la propriété intellectuelle, les 30 % concernent l'investissement privé non résidentiel après la crise de 2007-2009. Le franchissement du seuil de 40 % reste une possibilité.
 
-### Q4 — « To what extent should a government get involved in the economy in times of crisis? »
+### Question 2 — « To what extent should a government get involved in the economy in times of crisis? »
 > [!INDICATION]
-> « To what extent » invite à nuancer : ni laisser-faire absolu, ni intervention permanente. La thèse de l'article peut servir de fil conducteur : l'État ne doit pas résister au changement économique, mais aider les gens à s'y adapter (« government must not resist economic change, but should instead help people adapt to it »).
-
-> [!INDICATION]
-> Mobiliser les exemples du texte : les aides massives de mars 2020 (assurance chômage majorée, prêts d'urgence aux petites entreprises), le rôle de la Federal Reserve et le débat sur la prolongation de ses prêts d'urgence en 2021, le soutien aux collectivités locales (bail-out) refusé par les républicains, le constat que le stimulus américain a davantage soutenu les revenus des ménages qu'il n'a préservé d'emplois.
+> Observer le passage de « the US economy » dans la première question à « a government » et « in times of crisis » dans la seconde. Définir ce qui fait d'un choc une crise et chercher un autre exemple que la pandémie.
 
 > [!INDICATION]
-> Plan possible : I. en crise aiguë, une intervention massive et rapide est nécessaire pour éviter la dépression ; II. mais ses limites apparaissent (fatigue budgétaire, risque de préserver des emplois obsolètes) ; III. il faut donc intervenir autrement : accompagner l'adaptation (formation, filets de sécurité, nouveau contrat social) plutôt que figer l'économie dans sa forme antérieure.
+> Comparer une panique bancaire et un arrêt de l'activité pour raisons sanitaires. Comment le comportement prudent d'un épargnant ou d'un ménage peut-il aggraver les difficultés des autres ?
+
+> [!INDICATION]
+> Pour répondre à « to what extent », examiner pour chaque mesure ses bénéficiaires, le risque qu'elle fait courir et les conditions dans lesquelles on pourrait y mettre fin.
 
 #### Solution
 
-**Problématique** : In a crisis, should the state intervene to preserve the existing economy, or to help people adapt to the new one?
+**Problématique** : How far should governments go to prevent a crisis from spreading, and when should they withdraw support?
 
-In March 2020, when the pandemic paralysed activity, the American government had little choice: it voted lavish unemployment insurance and emergency loans for small businesses, and the Federal Reserve opened emergency lending facilities. That life support prevented a depression and propped up household incomes more than it preserved jobs, which is one reason the US economy outperformed Europe's. The pandemic proved that markets alone cannot absorb a shock of this size.
+An economic crisis occurs when a shock threatens livelihoods on a large scale. The case for government intervention is strongest when individually sensible decisions make the crisis worse for everyone.
 
-Yet the crisis also showed the limits of intervention. A second round of stimulus met reluctance in Congress, and the debate over extending the Fed's emergency lending into 2021 revealed a fatigue with endless support. More fundamentally, the virus accelerated a once-in-a-generation shift towards digitisation that no subsidy can reverse. Governments that answer technological change by remaking safety nets and rewriting the social contract do better than those that try to preserve obsolete jobs.
+Consider a bank run. If depositors expect others to withdraw their savings, each has a reason to get there first. Even a solvent bank cannot turn all its loans into cash overnight. After the banking panics of the Great Depression, federal deposit insurance took effect in the United States in 1934. The guarantee gave savers a reason to leave their money in the bank. Yet if banks expect taxpayers to cover every loss, they may take excessive risks. To limit this moral hazard, the state should supervise banks and leave shareholders to bear losses.
 
-This does not mean the state should do everything, or nothing. It should not resist economic change but help people adapt to it: fund training and portable benefits, and protect workers displaced by automation as much as incumbent firms. Biden's challenge is exactly this: keep the purse strings loose until the vaccine allows a full reopening, while preparing the post-vaccine economy. Getting involved in a crisis is justified, but wisely: not to freeze the economy in its pre-crisis shape, but to cushion the transition to its new one.
+In March 2020, when the pandemic paralysed activity, Congress expanded unemployment insurance and authorised emergency loans for small businesses. The Federal Reserve opened emergency lending facilities. Supporting household incomes helped sustain demand. Otherwise, laid-off workers would have cut spending further, putting other jobs at risk.
 
-*(233 mots)*
+The harder question is when to withdraw support. A loan may keep a shop afloat until customers can safely return. If they switch permanently to online shopping, repeated subsidies could tie workers to disappearing jobs. Governments should then help people adapt by funding training and making benefits portable.
+
+The scale and duration of intervention should therefore depend on the risk. Deposit insurance can prevent future panics, whereas emergency loans should end once viable firms can borrow privately again.
+
+*(247 mots)*
 
 > [!PIEGE]
-> Ne pas construire un plan « pour / contre » caricatural : chaque position doit être illustrée par un exemple du texte (aides de mars 2020, Fed, gig-economy californien, nostalgie industrielle). Ne pas oublier la question des limites de l'intervention, qui fait la spécificité du sujet.
+> Le jury de 2021 signale que certaines copies se sont limitées au coronavirus. Pour élargir l'analyse, expliquer pourquoi une garantie des dépôts peut rester utile une fois la panique passée, alors qu'un prêt d'urgence perd sa raison d'être quand une entreprise viable retrouve accès au crédit.
 
 #### Compléments de cours — l'expression écrite en anglais (250 mots)
 
-- **Structure** : introduction (accroche + définition + problématique + annonce de plan), deux ou trois parties développées par des arguments + exemples chiffrés du texte, conclusion qui répond à la problématique sans nouvel argument.
+- **Structure** — Introduire la question, développer deux ou trois arguments illustrés par des exemples précis, puis conclure en répondant à la problématique sans ajouter de nouvel argument.
 - **Connecteurs logiques** : to begin with, first of all, moreover, furthermore, however, nevertheless, on the one hand / on the other hand, as a result, in short, to conclude.
-- **Registre** : anglais soutenu mais fluide, sans faute de grammaire majeure ; éviter les contractions dans la conclusion ; les chiffres du texte se citent tels quels (14.7%, 6.9%, 30%, 40%).
+- **Registre** — Employer un anglais soutenu mais fluide. Distinguer « economic » (relatif à l'économie) et « economical » (économe). Pour une variation de taux, distinguer « percentage points » et « per cent ».
 - **Gestion des mots** : viser 240-260 mots ; compter en rédigeant (un nombre compte pour un mot) ; la fourchette admise est 225-275 (250 ± 10 %).
 
 ## Bilan
 
-- **Méthodes à retenir** : en version, traduire par unités de sens après une lecture globale, rendre les titres et institutions britanniques explicitement et soigner les expressions figées ; en thème, dé-franciser les tournures (transpositions), garder « Panthéon » et mettre les termes péjoratifs entre guillemets ; en expression écrite, poser une problématique personnelle, appuyer chaque argument sur un chiffre du texte et respecter la limite de 250 mots ± 10 %.
-- **Pièges à éviter** : « chancellor » ≠ chancelier, « recess » ≠ récession ; ne pas calquer le français en anglais (« a tranché » → « has ruled ») ; ne pas dépasser 275 mots ni tomber sous 225 mots ; ne pas résumer le texte sans le problématiser.
+- **Méthodes à retenir** : en version, traduire par unités de sens après une lecture globale, rendre les titres et institutions britanniques explicitement et soigner les expressions figées ; en thème, dé-franciser les tournures (transpositions), garder « Panthéon » et rendre l'ironie de « panthéonade » ; en expression écrite, adapter les exemples à la question, expliquer les liens de cause à effet et respecter la limite de 250 mots ± 10 %.
+- **Pièges à éviter** : distinguer le chancelier de l'Échiquier du secrétaire du Cabinet et les vacances parlementaires de la rentrée ; ne pas calquer le français en anglais (« a tranché » → « has ruled ») ; ne pas dépasser 275 mots ni tomber sous 225 mots ; traiter la notion de crise au-delà du seul cas sanitaire.
 - **Questions transposables** : toute version d'article politique britannique (institutions, idiotismes), tout thème sur un fait d'actualité français (lexique institutionnel, citations), tout essai de 250 mots sur un article économique de *The Economist* (chiffres du texte, connecteurs, conclusion).
-- **Limites de la source** : la durée de l'épreuve n'est pas précisée dans l'extrait ; aucune figure dans le sujet ; les coquilles d'extraction (« inwhich », « gig-economywork », « competentcrisis », « theeconomy ») ont été lues comme les formes complètes attendues, sans rien inventer d'autre. Les dates et chiffres du corpus sont ceux des articles sources (janvier 2021, avril et octobre 2020).
