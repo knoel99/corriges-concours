@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 L’épreuve 2I2D du 18 juin 2025, enseignement spécifique Énergies et environnement, dure 4 h. Elle porte sur un parc de cinq éoliennes de 2,4 MW chacune. La partie commune (12 points, 2 h 30 indicatives) étudie le choix de l’implantation, la production annuelle, le financement, la chaîne de puissance, la résistance du mât et la télésurveillance. La partie spécifique (8 points, 1 h 30 indicative) étudie le point de fonctionnement, l’orientation de la nacelle et le couplage au réseau. Les deux parties sont indépendantes et se traitent sur des copies séparées.
@@ -487,7 +489,7 @@ Les piliers principalement concernés sont **l’environnemental** (moins de res
 
 ## Partie 6 — Comment surveiller à distance et de façon fiable le fonctionnement des éoliennes ?
 
-Une adresse IPv4 compte 32 bits. Un masque de 24 bits conserve les trois premiers octets pour le réseau et laisse le dernier octet identifier les hôtes. Dans un réseau de ce type, il faut réserver l’adresse du réseau et celle de diffusion. Pour interpréter un octet de données, on calcule sa valeur entière, puis on applique le facteur d’échelle ou la conversion définis par le protocole.
+Une adresse IPv4 compte 32 bits. Pour un préfixe /24, le masque comporte 24 bits à 1 suivis de 8 bits à 0. Les trois premiers octets de l’adresse identifient le réseau et le dernier identifie l’hôte. Dans un réseau de ce type, il faut réserver l’adresse du réseau et celle de diffusion. Pour interpréter un octet de données, on calcule sa valeur entière, puis on applique le facteur d’échelle ou la conversion définis par le protocole.
 
 ### Q6.1
 
@@ -499,7 +501,7 @@ Une adresse IPv4 compte 32 bits. Un masque de 24 bits conserve les trois premier
 
 #### Solution
 
-Sur le DR8, le masque 255.255.255.0 impose le réseau 210.119.73.0/24. Le serveur occupe l’adresse 210.119.73.5 et le routeur côté LAN occupe 210.119.73.1. Chaque éolienne doit recevoir une adresse d’hôte distincte sur ce même réseau. Une attribution possible est donnée ci-dessous.
+Sur le DR8, le serveur occupe l’adresse 210.119.73.5 et le routeur côté LAN occupe 210.119.73.1. Appliquer le masque 255.255.255.0 à chacune de ces adresses revient à conserver les trois premiers octets et à mettre le dernier à zéro. On obtient ainsi le réseau 210.119.73.0/24. Chaque éolienne doit recevoir une adresse d’hôte distincte sur ce même réseau. Une attribution possible est donnée ci-dessous.
 
 | Éolienne | Adresse IPv4 |
 |---|---|
@@ -816,7 +818,7 @@ Relier ces paliers par des sauts verticaux. Une fois lancée, la rotation se pou
 ### QB.6
 
 > [!INDICATION]
-> Relier l’orientation des pales face au vent à la puissance captée, puis expliquer pourquoi le moteur intervient seulement au-delà d’un certain écart.
+> Relier l’orientation de la nacelle à la puissance captée par le rotor, puis expliquer l’intérêt d’un seuil de démarrage du moteur.
 
 #### Solution
 
@@ -910,4 +912,4 @@ La précision annoncée de 0,1 tr·min⁻¹ sur l’arbre lent est plus fine que
 - **Associer la durée à l’état courant de la commande.** Étiqueter les flèches du diagramme, puis parcourir la courbe de l’écart dans l’ordre des temps. Un dépassement commande le départ et l’alignement commande l’arrêt.
 - **Ramener la tolérance à la grandeur mesurée.** Convertir l’écart de fréquence en écart de vitesse de l’arbre rapide, puis en écart sur l’arbre lent avant d’évaluer le capteur. Pour un octet de mesure, calculer à la fois la portée et le pas du codage.
 
-Les conversions kW–MW et tr·min⁻¹–rad·s⁻¹, les rapports de rendement, le moment d’une force et l’identification des hôtes IPv4 fournissent les principaux prérequis. Les lectures de courbes sont données à la précision des graduations et détaillées dans la revue.
+Les conversions kW–MW et tr·min⁻¹–rad·s⁻¹, les rapports de rendement, le moment d’une force et l’identification des hôtes IPv4 fournissent les principaux prérequis. Les valeurs des tableaux des questions QA.4 à QA.6 sont des estimations graphiques. L’abscisse d’un sommet aplati est particulièrement difficile à lire avec précision.
