@@ -1,0 +1,26 @@
+{
+  "slug": "dnb_professionnelle_mathematiques-metropole-antilles-guyane-voie-professionnelle-1er-juin_2024",
+  "epreuve": {
+    "concours": "DNB",
+    "filiere": "Professionnelle",
+    "matiere": "Mathématiques — Métropole — Antilles-Guyane voie professionnelle 1er juin",
+    "annee": 2024
+  },
+  "questions": 20,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "gpt-6.3-astra",
+      "provider": "codex",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "codex",
+    "model": "gpt-6.3-astra"
+  }
+}

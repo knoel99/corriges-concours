@@ -4,18 +4,20 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 Concours externe spécial réservé aux titulaires d’un doctorat, spécialité Sciences de la matière et de l’ingénieur. L’épreuve dure **cinq heures, coefficient 6**. Les quatorze documents occupent les pages 5 à 29, soit vingt-cinq pages documentaires. C’est la taille du **dossier**, non celle de la copie, qui est plafonnée. Le sujet ne fixe pas de nombre de mots.
 
-Le travail demandé est une note de cabinet. La synthèse des connaissances sert une décision : avec quelle position la ministre entre-t-elle en réunion, que peut-elle obtenir des autres ministères et que pourra-t-elle, deux semaines plus tard, soumettre aux membres du CNTC ? **Le plan proposé n’est qu’un plan possible.** Il distingue le diagnostic par échéance, les choix à faire dans les territoires et le partage des coûts. Cette séparation évite de commencer par chercher une recette avant de savoir ce qu’elle doit payer.
+Le travail demandé est une note de cabinet. La synthèse des connaissances sert une décision : avec quelle position la ministre entre-t-elle en réunion, que peut-elle obtenir des autres ministères et que pourra-t-elle soumettre aux membres du CNTC lors de la séance prévue dans deux semaines ? **Le plan proposé n’est qu’un plan possible.** Il distingue le diagnostic par échéance, les choix à faire dans les territoires et le partage des coûts. Cette séparation évite de commencer par chercher une recette avant de savoir ce qu’elle doit payer.
 
-**Gestion des cinq heures.** Consacrer 15 minutes à la commande et au repérage des pièces ; 75 minutes à une lecture croisée en notant source, date et unité de chaque chiffre ; 40 minutes à choisir les arbitrages et à tester leur faisabilité ; 150 minutes à la rédaction ; 20 minutes à vérifier montants, compétences, délais et destinataire. Les gains de temps se font surtout à la lecture : inutile de recopier les six colonnes de résultats du Cerema pour comprendre pourquoi ses scénarios divergent.
+**Gestion des cinq heures.** Consacrer 15 minutes à la commande et au repérage des pièces ; 75 minutes à une lecture croisée en notant source, date et unité de chaque chiffre ; 40 minutes à choisir les arbitrages et à tester leur faisabilité ; 150 minutes à la rédaction ; 20 minutes à vérifier montants, compétences, délais et destinataire. Les gains de temps se font surtout à la lecture : inutile de recopier les six cases de chaque tableau du Cerema pour comprendre pourquoi ses scénarios divergent.
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> Entourer les deux occurrences du mot « réunion » ou de son équivalent. Qui prépare, qui négocie, qui donne un avis ? Quel document passe d’une instance à l’autre ?
+> Distinguer la réunion interministérielle de la séance du CNTC. À laquelle le délai de deux semaines se rapporte-t-il ? Qui prépare, qui négocie, qui donne un avis ? Quel document passe d’une instance à l’autre ?
 
 > [!INDICATION]
 > Prendre un bien menacé : faudrait-il la même information pour mettre ses occupants à l’abri, décider de son acquisition et trouver un quartier où les reloger ?
@@ -47,7 +49,11 @@ Le lancement du CNTC en mars 2023 donne un lieu de concertation à une politique
 
 #### Solution
 
-Le décret du 29 avril 2022 a d’abord listé 126 communes ; la note du jury, plus récente que l’article, donne 253 communes en 2023 et **317 en 2024**. Consultation des conseils municipaux et avis du CNTC interviennent dans l’établissement de la liste. Une commune peut en demander le complément sans attendre la révision tous les neuf ans. Pour la carte locale obligatoire, il faut vérifier si un PPRL prescrit ou approuvé comporte déjà des dispositions sur le recul. Le règlement graphique distingue l’exposition à trente ans de celle entre trente et cent ans. La bande des cent mètres n’est ni une projection scientifique ni une interdiction nouvelle uniforme : son élargissement hors des espaces urbanisés dépend de la projection à trente ans.
+La liste établie par le décret du 29 avril 2022 est passée de 126 communes à **317 en 2024**. Pour 2023, la note du jury indique 253 communes. L’annexe du décret n° 2023-698 du 31 juillet 2023 en compte 242. Les deux chiffres concordants de 2022 et 2024 suffisent pour la note.
+
+L’État consulte les conseils municipaux et recueille l’avis du Conseil national de la mer et des littoraux et du CNTC. La révision intervient au moins tous les neuf ans. Une commune peut demander son inscription à tout moment, sous réserve des avis favorables requis de l’autorité compétente en urbanisme et de l’intercommunalité à fiscalité propre si elle est distincte.
+
+Pour chaque commune inscrite, vérifier la situation **à la date d’entrée en vigueur de la liste**. Si un plan de prévention des risques littoraux (PPRL) prescrit ou approuvé traitait déjà du recul, la carte locale est facultative. Dans le cas contraire, elle est obligatoire. Le règlement graphique distingue l’exposition à trente ans de celle entre trente et cent ans. La bande des cent mètres n’est ni une projection scientifique ni une interdiction nouvelle uniforme : son élargissement hors des espaces urbanisés dépend de la projection à trente ans.
 
 ### Document 3 — Newsletter Cheuvreux Paris, *Recul du trait de côte : validation de l’ordonnance du 6 avril 2022 par le Conseil d’État*, 25 octobre 2023
 
@@ -56,7 +62,7 @@ Le décret du 29 avril 2022 a d’abord listé 126 communes ; la note du jury, p
 
 #### Solution
 
-Le Conseil d’État rejette le 13 octobre 2023 le recours de l’AMF et de l’ANEL contre l’ordonnance du 6 avril 2022. **Pouvoir préempter n’est pas devoir acheter** : l’exercice de la faculté dépend notamment des ressources de la collectivité. Le bail réel d’adaptation à l’érosion côtière organise la jouissance d’un bien pour le temps où elle demeure possible ; le bailleur renature à l’échéance. L’évaluation des biens doit tenir compte de l’exposition. La relocalisation ne permet pas de s’affranchir librement de la loi Littoral. L’accord de l’État pour les dérogations encadrées répond à un objectif de protection du littoral. À la sécurité juridique ainsi précisée doit répondre une solution financière distincte.
+Le Conseil d’État rejette le 13 octobre 2023 le recours de l’AMF et de l’ANEL contre l’ordonnance du 6 avril 2022. **Pouvoir préempter n’est pas devoir acheter** : l’exercice de la faculté dépend notamment des ressources de la collectivité. Le bail réel d’adaptation à l’érosion côtière organise la jouissance d’un bien pour le temps où elle demeure possible ; la renaturation à l’échéance incombe au bailleur, sauf clause contraire du bail. L’évaluation des biens doit tenir compte de l’exposition. La relocalisation ne permet pas de s’affranchir librement de la loi Littoral. L’accord de l’État pour les dérogations encadrées répond à un objectif de protection du littoral. À la sécurité juridique ainsi précisée doit répondre une solution financière distincte.
 
 ### Document 4 — Cour des comptes, *La gestion du trait de côte en période de changement climatique*, 12 mars 2024
 
@@ -96,7 +102,7 @@ L’application Rivages du Cerema élargit la fréquence et la couverture des ob
 
 Le Cerema superpose des positions projetées du rivage aux emprises bâties de l’IGN et rattache aux bâtiments des données foncières issues de DV3F. Pour les **taux de recul**, S1 prolonge les tendances sur les secteurs historiquement en recul ; S2 applique un recul minimal régionalisé plus largement. Pour les **ouvrages**, A suppose le maintien, B une disparition progressive, C l’effacement. Deux hypothèses croisées avec trois donnent six scénarios, non six dates.
 
-En 2100, S1-A atteint potentiellement **3 800 bâtiments, contenant 5 000 logements**, pour 0,8 Md€ de valeur résidentielle ; S2-C, **31 800 bâtiments, contenant 47 300 logements**, pour 8 Md€. Les données portent sur la métropole et les cinq départements et régions d’outre-mer ; la valorisation exclut Mayotte. Ni l’urbanisation future ni l’état réel futur de chaque ouvrage ne sont simulés. S2 approche indirectement une extension du recul, sans modélisation explicite de la hausse marine. Les ports abrités par des jetées ne sont pas étudiés. On peut ainsi cadrer un risque national, pas dater l’évacuation d’une parcelle.
+Le Cerema dénombre les bâtiments de plus de 10 m² au sol que le recul pourrait atteindre **d’ici à 2100**. Le scénario S1-A en compte **3 800 pour 5 000 logements** (0,8 Md€ de valeur résidentielle) et S2-C **31 800 pour 47 300 logements** (8 Md€). Le graphique de la page 18 cumule la valeur des logements atteints jusqu’à chaque date. Les données portent sur la métropole et les cinq départements et régions d’outre-mer ; la valorisation exclut Mayotte. Ni l’urbanisation future ni l’état réel futur de chaque ouvrage ne sont simulés. S2 approche indirectement une extension du recul, sans modélisation explicite de la hausse marine. Les ports abrités par des jetées ne sont pas étudiés. On peut ainsi cadrer un risque national, pas dater l’évacuation d’une parcelle.
 
 ### Document 8 — Vie publique, *Érosion côtière : quelles conséquences et quels coûts ?*, 30 mars 2024
 
@@ -105,7 +111,7 @@ En 2100, S1-A atteint potentiellement **3 800 bâtiments, contenant 5 000 logeme
 
 #### Solution
 
-L’article rend compte de la mission de l’Inspection générale de l’administration et de l’Inspection générale de l’environnement et du développement durable. Il permet d’étager la décision :
+L’article rend compte de la mission de l’Inspection générale de l’administration et de l’Inspection générale de l’environnement et du développement durable. Le tableau reprend les chiffres publiés par Vie publique.
 
 | Échéance de l’inventaire | Patrimoine potentiellement concerné | Usage pour la note |
 |---|---|---|
@@ -113,7 +119,11 @@ L’article rend compte de la mission de l’Inspection générale de l’admini
 | 2050 | 5 200 logements et 3 000 locaux d’activités ; environ 1,2 Md€ | Programmer l’offre de relogement, les sites d’activité et les réseaux. |
 | 2100 | 450 000 logements et 55 000 locaux d’activités ; 94 Md€ | Tester la robustesse des choix fonciers, sans inscrire ces valeurs au budget. |
 
-La mission propose un dispositif plus étroit que l’inventaire : cession du bien à la commune par un propriétaire occupant de sa résidence principale ; aide modulée avec un double plafond. Il faut retenir le **plus petit** de 70 % de la valeur vénale et de 300 000 euros, avant toute modulation à la baisse. Les 250 M€ sur vingt-cinq ans sont liés au calibrage de l’accompagnement proposé. L’écart avec l’étude Cerema de 2019 ne mesure pas une accélération observée en cinq ans : à tout le moins, les inventaires n’ont pas le même objet et l’article ne détaille pas toutes les hypothèses de 2100.
+**Pour comparer ces chiffres**, distinguer la synthèse du document 8 et le rapport des inspections (*Financement des conséquences du recul du trait de côte*, novembre 2023, p. 19 à 22). Ce complément n’est pas exigé du candidat. À court terme, les 1 046 locaux sont de toute nature et seuls les biens résidentiels et commerciaux évaluables entrent dans les 238 M€. Pour 2050, le rapport retient environ 1 400 locaux d’activité hors équipements publics. Soustraire 5 200 logements des 8 200 locaux donne bien 3 000 autres locaux, mais ne permet pas à soi seul de les classer tous comme locaux d’activité.
+
+Les ouvrages sont supposés entretenus en 2050. En 2100, leur effacement et une hausse du niveau marin d’un mètre exposeraient aussi les zones basses à l’ennoiement. Sur les 94 Md€, 86 Md€ correspondent aux logements et 8 Md€ aux seuls bureaux et commerces. L’étude du Cerema de 2019 exclut la submersion permanente. L’écart entre les deux études ne mesure donc pas une accélération observée en cinq ans.
+
+La mission propose un dispositif plus étroit que l’inventaire : cession du bien à la commune par un propriétaire occupant de sa résidence principale ; aide modulée avec un double plafond. L’aide dépend des ressources et de l’information sur le risque lors de l’achat. Son **maximum** est le plus faible des deux montants, 70 % de la valeur vénale ou 300 000 euros. Pour un bien de 500 000 euros, 70 % représentent 350 000 euros. L’aide est donc plafonnée à 300 000 euros et peut être inférieure. Les 250 M€ sur vingt-cinq ans sont liés au calibrage de l’accompagnement proposé.
 
 ### Document 9 — Gilles Lepesant, *Les Pays-Bas face au risque de submersion*, 6 mars 2023
 
@@ -131,7 +141,7 @@ Le programme Delta associe coordination nationale, programmes territoriaux, cons
 
 #### Solution
 
-Le village d’environ 600 habitants est implanté sur un isthme à environ deux mètres au-dessus de la mer. Les restrictions de construction ont d’abord été mal vécues. La menace des tempêtes et les ateliers avec les habitants ont fait évoluer le débat ; les quinze premières parcelles proposées ne signifient pas que le déménagement est accompli. Un site à deux kilomètres peut préserver une communauté de vie à condition d’y financer l’école, les réseaux, les accès et la transition économique ; il peut aussi consommer des milieux naturels appréciés. La mobilisation du Fonds Barnier intervient dans un contexte de **submersion**. L’exemple ne crée aucun droit général au rachat pour érosion.
+Le village d’environ 600 habitants est implanté sur un isthme à environ deux mètres au-dessus de la mer. Les restrictions de construction ont d’abord été mal vécues. La menace des tempêtes et les ateliers avec les habitants ont fait évoluer le débat ; les quinze premières parcelles proposées ne signifient pas que le déménagement est accompli. Plusieurs habitants subordonnent leur départ à une aide couvrant tout le coût de reconstruction. L’adhésion au principe du déplacement laisse donc ouverte la question du reste à charge. Un site à deux kilomètres peut préserver une communauté de vie à condition d’y financer l’école, les réseaux, les accès et la transition économique ; il peut aussi consommer des milieux naturels appréciés. La mobilisation du Fonds Barnier intervient dans un contexte de **submersion**. L’exemple ne crée aucun droit général au rachat pour érosion.
 
 ### Document 11 — Code général des impôts, articles 235 ter ZE, 991, 1530 bis et 1594 A
 
@@ -142,7 +152,7 @@ Le village d’environ 600 habitants est implanté sur un isthme à environ deux
 
 Le prélèvement de 12 % versé par les assureurs porte sur les primes ou cotisations **additionnelles** relatives à la garantie catastrophes naturelles. L’article 991 concerne la taxe sur les conventions d’assurance ; le renvoi à ses règles de recouvrement n’étend pas l’assiette du prélèvement de 12 %. Mobiliser davantage l’assurance serait un choix fiscal à instruire, non un droit à indemnisation des propriétaires.
 
-La taxe GEMAPI est facultative, affectée à la compétence et plafonnée en produit. Sa répartition fait intervenir les assujettis aux taxes foncières, à la taxe d’habitation sur les résidences secondaires et autres locaux meublés visés et à la cotisation foncière des entreprises. Les droits de mutation à titre onéreux visés à l’article 1594 A reviennent aux départements : ni la commune littorale ni le préfet n’en disposent seuls. Un concours contractuel du département se distingue d’une réaffectation obligatoire par la loi.
+La taxe GEMAPI est facultative, affectée à la compétence et plafonnée en produit. Dans la version de l’article 1530 bis reproduite au dossier, sa répartition fait intervenir les assujettis aux taxes foncières, à la taxe d’habitation sur les résidences secondaires et autres locaux meublés visés et à la cotisation foncière des entreprises. Les droits de mutation à titre onéreux visés à l’article 1594 A reviennent aux départements : ni la commune littorale ni le préfet n’en disposent seuls. Un concours contractuel du département se distingue d’une réaffectation obligatoire par la loi.
 
 ### Document 12 — Données établies pour l’épreuve sur la taxe GEMAPI en 2023
 
@@ -162,7 +172,7 @@ Sur 1 255 groupements, 910 perçoivent la taxe, soit 73 % ; 345 ne la perçoiven
 
 Le volet littoral du Fonds vert national, déconcentré aux préfets, vise les communes listées et les EPCI comptant au moins une telle commune. Le Fonds Barnier prévient les risques naturels majeurs ; il ne prend pas le relais par défaut. L’Ademe peut aider à élaborer des stratégies ; les régions peuvent cofinancer des projets. L’Aqua Prêt de la Banque des territoires finance des investissements éligibles, notamment dans l’eau et l’assainissement : son remboursement reste une charge.
 
-Le FEDER soutient des interventions territoriales et LIFE des projets liés notamment à l’environnement et à l’adaptation. Le secrétariat général des Affaires européennes (SGAE) peut coordonner l’examen des programmes, des appels, des règles de cumul et, pour les entreprises, des règles d’aides d’État ; il ne promet pas lui-même la subvention. Le Fonds vert **pour le climat**, international, est distinct du Fonds vert national ; son éventuelle mobilisation outre-mer doit être vérifiée projet par projet.
+Le FEDER soutient des interventions territoriales et LIFE des projets liés notamment à l’environnement et à l’adaptation. Le secrétariat général des Affaires européennes (SGAE) peut coordonner l’examen des programmes, des appels, des règles de cumul et, pour les entreprises, des règles d’aides d’État ; il ne promet pas lui-même la subvention. Le Fonds vert **pour le climat** s’adresse aux pays en développement. Il faut distinguer ce fonds international, le Fonds vert national et les prêts bonifiés de l’Agence française de développement au bénéfice des outre-mer. Pour une collectivité française, vérifier l’accès aux dispositifs nationaux sans compter sur une subvention directe du fonds international.
 
 ### Document 14 — Fabienne Nedey, Romain Gaspar et Valéry Laramée de Tannenberg, *Budget 2025 : menace sur le Fonds Vert*, 29 août 2024
 
@@ -203,8 +213,8 @@ La note peut avancer en trois mouvements. L’ordre est celui d’une décision 
 
 #### Solution
 
-- **I.1 — Qualifier l’aléa à la bonne échelle.** Un taux de recul est un déplacement dans le temps ; une surface perdue, une emprise ; le risque tient aussi aux personnes, aux biens et à leur vulnérabilité. L’exemple d’Oléron justifie une observation locale. L’effet du recul dunaire sur la submersion justifie une carte conjointe dans certaines zones, pas une assimilation systématique des deux périls.
-- **I.2 — Faire produire une décision à chaque horizon.** À moins de cinq ans, vérifier qui habite les locaux menacés et qui dépend d’une voie d’accès. À dix ou trente ans, préparer sites de repli, logements accessibles et transfert des services. À trente ou cent ans, ne pas implanter de nouveaux équipements à longue durée de vie là où leur usage dépendrait indéfiniment d’un ouvrage. Les montants nationaux éclairent l’ordre de grandeur, pas le prix auquel acheter une maison.
+- **I.1 — Qualifier l’aléa à la bonne échelle.** Un taux moyen de recul rapporte une distance à une durée (mètres par an). La carte de la page 8 indique les surfaces perdues entre 1960 et 2010 (27,7 km² en métropole et 2,4 km² outre-mer hors Guyane, soit 30,1 km² au total). Le risque tient aussi aux personnes, aux biens et à leur vulnérabilité. L’exemple d’Oléron justifie une observation locale. L’effet du recul dunaire sur la submersion justifie une carte conjointe dans certaines zones, pas une assimilation systématique des deux périls.
+- **I.2 — Faire produire une décision à chaque horizon.** À moins de cinq ans, vérifier qui habite les locaux menacés et qui dépend d’une voie d’accès. Pour les sites menacés à l’horizon de dix à trente ans, préparer dès maintenant le repli, le relogement et le transfert des services. Pour l’horizon de trente à cent ans, éviter dès aujourd’hui d’implanter des équipements à longue durée de vie là où leur usage dépendrait indéfiniment d’un ouvrage. Les montants nationaux éclairent l’ordre de grandeur, pas le prix auquel acheter une maison.
 - **I.3 — Repérer l’écart entre le droit et son exécution.** La liste et les horizons de la loi permettent de moduler les choix d’urbanisme. Or les inspections relèvent que certains secteurs très touchés ne sont pas identifiés comme prioritaires et que les stratégies locales sont rares. Remonter les situations non couvertes et apporter une ingénierie mutualisée est plus utile que demander indistinctement une nouvelle carte aux 317 communes.
 
 *Transition :* le zonage peut éviter d’ajouter un immeuble exposé. Il ne fournit ni un accès de secours ni un terrain d’accueil aux habitants de l’immeuble déjà là.
@@ -237,7 +247,7 @@ La note peut avancer en trois mouvements. L’ordre est celui d’une décision 
 
 - **III.1 — Chiffrer plusieurs périmètres.** Les 50 ou 150 M€ par an jusqu’en 2040 désignent des appréciations de la part publique des recompositions ; les 140 à 800 M€ sont un cumul de rachats éventuels. Les 250 M€ sur vingt-cinq ans répondent encore à un autre calibrage. Ne pas additionner ces chiffres. Partir des opérations locales : acquisition, portage et éventuelles recettes temporaires, relogement, réseaux, déconstruction, dépollution et renaturation. Tester le coût net si le recul survient plus tôt ou si un cofinancement manque.
 - **III.2 — Définir la solidarité avant son assiette.** La variante recommandée donne priorité à la résidence principale occupée, sous conditions et contre cession. Elle évite une garantie intégrale de la plus-value foncière mais peut laisser un reste à charge incompatible avec un relogement : l’instruction sociale et l’offre de remplacement sont indispensables. Les locataires ont besoin d’un logement, non d’une indemnité de propriétaire. Un employeur peut avoir besoin d’un local de repli pour ne pas interrompre son activité. Préciser ce qui est exclu de chaque dispositif.
-- **III.3 — Préférer des engagements finançables à un fonds sans recettes.** Mobiliser d’abord crédits votés, concours locaux et européens éligibles ; conditionner les opérations lourdes à une stratégie locale et à une comparaison incluant le repli. Évaluer ensuite une enveloppe pluriannuelle avec péréquation selon l’urgence et les capacités fiscales. Une variante de fonds dédié ne serait défendable qu’avec une assiette, une estimation de rendement, un véhicule législatif si nécessaire et une analyse de qui paie. Les DMTO sont cycliques ; une contribution assise sur l’assurance toucherait d’autres assurés ; la GEMAPI a déjà une destination. L’absence de taxe nouvelle immédiate est donc un arbitrage motivé, non une omission.
+- **III.3 — Préférer des engagements finançables à un fonds sans recettes.** Mobiliser d’abord les crédits votés et les concours locaux et européens obtenus. Conditionner les opérations lourdes à une stratégie locale et à une comparaison incluant le repli. Évaluer ensuite une enveloppe pluriannuelle avec péréquation selon l’urgence et les capacités fiscales. Une variante de fonds dédié ne serait défendable qu’avec une assiette, une estimation de rendement, un véhicule législatif si nécessaire et une analyse de qui paie. Les DMTO sont cycliques ; une contribution assise sur l’assurance toucherait d’autres assurés ; la GEMAPI a déjà une destination. L’absence de taxe nouvelle immédiate est donc un arbitrage motivé, non une omission.
 
 ## Préparer la réunion et l’avis à deux semaines
 
@@ -246,17 +256,17 @@ La note peut avancer en trois mouvements. L’ordre est celui d’une décision 
 
 #### Solution
 
-| Interlocuteur | Point de négociation | Contribution demandée dans la quinzaine |
+| Interlocuteur | Point de négociation | Contribution attendue au plus tard quatre jours avant la séance du CNTC |
 |---|---|---|
 | Économie et Finances | Pas de garantie illimitée ni d’affectation fiscale sans étude | Valider les périmètres de chiffrage, les plafonds à tester et la distinction crédits disponibles / besoins futurs. |
 | Aménagement du territoire et Décentralisation | Éviter une charge imposée aux communes littorales ou d’accueil | Consulter les associations d’élus ; proposer des territoires volontaires et les clauses de partage des charges. |
-| Intérieur | Ne pas attendre la carte définitive pour protéger les personnes | Projet d’instruction aux préfets et premiers signalements vérifiés avec les maires ; identifier les aléas combinés. |
+| Intérieur | Ne pas attendre la carte définitive pour protéger les personnes | Saisine immédiate des préfets et premiers signalements sous une semaine avec les maires ; identifier les aléas combinés. |
 | Logement | Une valeur de rachat ne dit pas où la famille habitera | Grille d’examen de l’occupation, du reste à charge, des locations de remplacement et du foncier mobilisable. |
 | Outre-mer | Ne pas transposer un modèle continental ni présumer l’éligibilité financière | Proposition de pilote avec la collectivité concernée ; besoins locaux d’ingénierie, de desserte et de concertation. |
 | Éducation nationale, Enseignement supérieur et Recherche | Utilité pédagogique et qualité scientifique sont deux objectifs distincts | Projet de protocole Cerema-BRGM-universités ; dispositif scolaire encadré avec retour des résultats aux participants. |
 | SGAE | Ne pas inscrire deux fois une même subvention | Avec les autorités de gestion, repérage des appels FEDER et LIFE, des contreparties, des règles de cumul et des territoires éligibles. |
 
-La DGALN peut réunir ces contributions au dixième jour et réserver les derniers jours à la contradiction entre ministères. **À la séance :** présenter les situations prioritaires connues, les choix de bénéficiaires et de cofinancement restant ouverts et le calendrier des travaux. **Après avis :** à trois mois, inventaire consolidé et variantes chiffrées ; à six mois, stratégies pilotes et comparaison des scénarios ; dans l’année, premiers contrats à financement assuré et propositions d’actualisation de la stratégie nationale.
+En comptant à partir de la commande, la DGALN peut réunir ces contributions au dixième jour et réserver les derniers jours à la contradiction entre ministères. **À la séance :** présenter les situations prioritaires connues, les choix de bénéficiaires et de cofinancement restant ouverts et le calendrier des travaux. **Après avis :** à trois mois, inventaire consolidé et variantes chiffrées ; à six mois, stratégies pilotes et comparaison des scénarios ; dans l’année, premiers contrats à financement assuré et propositions d’actualisation de la stratégie nationale.
 
 > [!METHODE]
 > Associer un indicateur de résultat à l’indicateur de production. « Cartes publiées / cartes obligatoires » mesure l’exécution administrative ; « ménages relogés avant perte d’usage » renseigne sur le service rendu. Suivre aussi les coûts engagés puis payés, le reste à charge territorial et les surfaces effectivement renaturées. Un comité annuel peut alors décider de poursuivre, corriger ou arrêter une opération.
@@ -264,7 +274,7 @@ La DGALN peut réunir ces contributions au dixième jour et réserver les dernie
 ## Pièges à éviter
 
 > [!PIEGE]
-> **Écrire « 94 milliards d’euros à financer ».** Ce sont des valeurs de locaux potentiellement concernés en 2100 dans un inventaire. Il faudrait connaître les décisions de protection ou de repli, les bénéficiaires, les coûts techniques et les concours extérieurs pour établir un besoin budgétaire.
+> **Écrire « 94 milliards d’euros à financer ».** Le chiffre mesure la valeur des logements, bureaux et commerces exposés dans le scénario de 2100. Il faudrait connaître les décisions de protection ou de repli, les bénéficiaires, les coûts techniques et les concours extérieurs pour établir un besoin budgétaire.
 
 > [!PIEGE]
 > **Passer de « risques liés » à « mêmes droits ».** Une dune érodée peut faciliter une submersion. Cela justifie de cartographier les deux risques, pas d’indemniser toute érosion lente au titre des catastrophes naturelles ou du Fonds Barnier.
@@ -273,7 +283,7 @@ La DGALN peut réunir ces contributions au dixième jour et réserver les dernie
 > **Confondre la liste des communes, l’obligation de carte et la présence d’un danger.** Le recensement urgent ne s’arrête pas à la liste. À l’inverse, pour calculer le taux de réalisation des cartes obligatoires, il faut appliquer les conditions relatives au PPRL.
 
 > [!PIEGE]
-> **Promettre un résultat impossible à quinze jours.** L’avis du CNTC peut porter sur des critères, des priorités et des mandats précis. Ni la disponibilité de tout le foncier, ni le rendement d’une réforme fiscale, ni le montant définitif d’un concours européen ne seront acquis par le seul effet de la réunion.
+> **Promettre un résultat impossible en deux semaines.** L’avis du CNTC peut porter sur des critères, des priorités et des mandats précis. Ni la disponibilité de tout le foncier, ni le rendement d’une réforme fiscale, ni le montant définitif d’un concours européen ne seront acquis par le seul effet de la réunion.
 
 ## Bilan
 
