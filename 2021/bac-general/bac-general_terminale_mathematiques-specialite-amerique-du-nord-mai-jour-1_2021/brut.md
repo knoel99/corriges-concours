@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Les exercices 1, 2 et 3 sont obligatoires. Le candidat traite également l’un des exercices A ou B et indique son choix sur sa copie. Chaque exercice traité vaut 5 points. Sont autorisées les calculatrices en mode examen actif et les calculatrices sans mémoire de type collège.
@@ -56,7 +58,7 @@ $$
 
 **Question 3.a**
 
-La probabilité cherchée est celle de $D$ sachant $T$. L’intersection $D\cap T$ correspond à la branche qui passe par $D$ puis par $T$.
+La probabilité cherchée est celle de $D$ sachant $T$. L’intersection $D\cap T$ correspond au chemin qui passe par $D$ puis par $T$.
 
 $$
 P(D\mid T)=\frac{0{,}08\times 0{,}98}{0{,}083}
@@ -184,10 +186,13 @@ $$
 
 Sur cet intervalle, $1-0{,}30x\ge 0{,}70$. La dérivée est donc strictement positive. On obtient le tableau de variations suivant en calculant $f(0)$ et $f(1)$.
 
-| $x$ | $0$ | | $1$ |
-| --- | ---: | :---: | ---: |
-| Signe de $f'(x)$ | | $+$ | |
-| $f(x)$ | $0$ | $\nearrow$ | $0{,}6375$ |
+$$
+\begin{array}{c|ccc}
+x & 0 & & 1 \\ \hline
+\text{Signe de } f'(x) & & + & \\ \hline
+f(x) & 0 & \nearrow & 0{,}6375
+\end{array}
+$$
 
 ### Q11
 
@@ -255,6 +260,8 @@ Le seuil de 20 individus correspond à $0{,}02$ millier. Puisque $(u_n)$ converg
 
 **Question 5.b**
 
+Dans le sujet, il manque les deux-points à la fin de la ligne `while u > 0.02`. Sans eux, Python signale une erreur de syntaxe. On les rétablit ci-dessous.
+
 ```python
 def menace():
     u = 0.6
@@ -279,7 +286,7 @@ Après $n$ itérations, la variable `u` vaut $u_n$. La condition d’arrêt est 
 
 Si $(AI)$ et $(KH)$ étaient parallèles, elles seraient contenues dans un même plan. Ce plan contiendrait $A$ et $K$, donc la droite $(AE)$.
 
-Comme il contiendrait aussi $I$, ce serait le plan de la face $ABEF$. Or $H$ appartient à la face opposée $DCGH$. **Les deux droites ne sont donc pas parallèles.**
+Comme il contiendrait aussi $I$, ce serait le plan de la face $ABFE$. Or $H$ appartient à la face opposée $DCGH$. **Les deux droites ne sont donc pas parallèles.**
 
 ### Q18
 
@@ -505,10 +512,13 @@ $$
 
 Son signe est celui de $-\ln x$. Elle est positive sur $]0\,;1[$, nulle en $1$ et négative sur $]1\,;+\infty[$.
 
-| $x$ | $0^+$ | | $1$ | | $+\infty$ |
-| --- | ---: | :---: | :---: | :---: | ---: |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
-| $f(x)$ | $-\infty$ | $\nearrow$ | $4$ | $\searrow$ | $0$ |
+$$
+\begin{array}{c|ccccc}
+x & 0^+ & & 1 & & +\infty \\ \hline
+\text{Signe de } f'(x) & & + & 0 & - & \\ \hline
+f(x) & -\infty & \nearrow & 4 & \searrow & 0
+\end{array}
+$$
 
 ### Q33
 
