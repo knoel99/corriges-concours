@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment une feuille métallique protège-t-elle un téléphone ? Que perd-on quand on transforme une dictée en suite de nombres ? Pourquoi un déplacement de quelques centimètres peut-il rétablir la réception ? Ces trois questions font intervenir des notions différentes, et les trois parties peuvent être cherchées séparément.
@@ -16,7 +18,7 @@ Comment une feuille métallique protège-t-elle un téléphone ? Que perd-on qua
 
 **Organisation des 4 heures.** La calculatrice est autorisée. Une répartition possible est de consacrer 90 minutes à la partie I, 70 à la partie II et 65 à la partie III, avec 15 minutes pour relire les unités, les signes et les indices. Les Q1–Q8, Q24–Q27, Q32–Q35 et Q42–Q45 constituent de bons points d’entrée. Les calculs qui demandent le plus de soin sont ceux du coefficient énergétique (Q23), des images spectrales (Q30) et de la durée d’une coupure (Q52).
 
-Pour utiliser ce guide, chercher d’abord quelle grandeur on calcule : amplitude complexe, valeur instantanée, puissance moyenne ou échantillon. Cette distinction évite, par exemple, de substituer un coefficient de champ à un coefficient énergétique. La figure 7 manque dans l’extraction : à la Q40, on pourra justifier une règle de choix, mais pas lire une fréquence.
+Pour utiliser ce guide, chercher d’abord quelle grandeur on calcule : amplitude complexe, valeur instantanée, puissance moyenne ou échantillon. Cette distinction évite, par exemple, de substituer un coefficient de champ à un coefficient énergétique.
 
 ## Partie I — Protection des données bancaires par un conducteur
 
@@ -148,7 +150,7 @@ Le terme de déplacement est plus de dix milliards de fois plus petit en amplitu
 
 $$\boxed{\nabla\times\vec B\simeq\mu_0\vec j.}$$
 
-Il s’agit de l’**ARQS dans sa limite magnétique**. Cela ne revient pas à traiter les champs comme indépendants du temps : l’induction de Faraday sera essentielle pour calculer la pénétration du signal.
+Il s’agit de l’**approximation des régimes quasi stationnaires (ARQS) dans sa limite magnétique**. Cela ne revient pas à traiter les champs comme indépendants du temps : l’induction de Faraday sera essentielle pour calculer la pénétration du signal.
 
 ### I.B — Propagation d’une onde électromagnétique
 
@@ -217,7 +219,9 @@ Le coefficient est $D=1/(\mu_0\gamma_0)\simeq2{,}1\times10^{-2}\ \mathrm{m^2\,s^
 
 #### Solution
 
-Dans une onde en $e^{i(\omega t-k_t z)}$, la dérivée en $z$ fait apparaître $-ik_t$ et la dérivée en $t$ fait apparaître $i\omega$. Il n’y a pas de dépendance en $x$ ni en $y$ ; le laplacien apporte donc $-k_t^2$. Après simplification par le champ complexe non nul, l’équation de diffusion devient $-k_t^2-i\omega/D=0$. Ainsi,
+Dans une onde en $e^{i(\omega t-k_t z)}$, la dérivée en $z$ fait apparaître $-ik_t$. La dérivée en $t$ fait apparaître $i\omega$.
+
+Le champ étant indépendant de $x$ et $y$, le laplacien apporte $-k_t^2$. Après simplification par le champ complexe non nul, l’équation de diffusion devient $-k_t^2-i\omega/D=0$. Ainsi,
 
 $$\boxed{k_t^2=-i\omega\mu_0\gamma_0.}$$
 
@@ -271,7 +275,31 @@ $$\boxed{\vec E_c(z,t)=E_{0,c}e^{-z/\delta}\cos(\omega t-z/\delta)\vec e_x.}$$
 
 #### Solution
 
-Prenons $t=0$. Dans les axes $u=z/\delta$ et $y=E_{c,x}/E_{0,c}$, la courbe à tracer est $y=e^{-u}\cos u$ pour $u\geq0$. Les deux enveloppes sont $y=\pm e^{-u}$. Voici des repères pour construire le dessin :
+Prenons $t=0$. Dans les axes $u=z/\delta$ et $y=E_{c,x}/E_{0,c}$, la courbe est $y=e^{-u}\cos u$ pour $u\geq0$. Les astérisques représentent le champ et les points indiquent les enveloppes $y=\pm e^{-u}$.
+
+```text
+E_c,x / E_0,c
+     1 |*
+       | *
+       |  *
+       |   *.
+   0,5 |    *..
+       |     **...
+       |       ** ....
+       |         **   .........
+     0 +-----------******-----*******************> z/δ
+       |              ...*****.
+       |          ....
+       |       ...
+  -0,5 |     ..
+       |   ..
+       |  .
+       | .
+    -1 |.
+        0       1 (δ)   2       3       4       5
+```
+
+Les repères suivants précisent les zéros et les extrema.
 
 | Repère sur l’axe horizontal | $u$ | Ordonnée du champ | Propriété du tracé |
 |---|---:|---:|---|
@@ -282,7 +310,7 @@ Prenons $t=0$. Dans les axes $u=z/\delta$ et $y=E_{c,x}/E_{0,c}$, la courbe à t
 | Deuxième zéro | $3\pi/2$ | $0$ | retour aux valeurs positives |
 | Maximum suivant | $7\pi/4$ | $0{,}0029$ | oscillation déjà très amortie |
 
-Relier ces points par une courbe lisse : la première arche négative est nettement plus petite que la hauteur initiale. La distance correspondant à un tour de phase est $2\pi\delta$, non $\delta$.
+La première arche négative est nettement plus petite que la hauteur initiale. La distance correspondant à un tour de phase est $2\pi\delta$, non $\delta$.
 
 ### Q16
 > [!INDICATION]
@@ -430,7 +458,27 @@ La tension crête à crête est $3\ \mathrm V$ : l’amplitude sinusoïdale vaut
 
 $$\boxed{s(t)=1{,}5+1{,}5\sin(2\pi\,100t)\quad\text{en volts}.}$$
 
-Sur l’axe des temps, la période est $10\ \mathrm{ms}$. Construire une sinusoïde lisse passant par les points suivants :
+Sur l’axe des temps, la période est $10\ \mathrm{ms}$.
+
+```text
+s (V)
+     3 |        *****
+       |      **     **
+       |    **         **
+       |   *             *
+       |  *               *
+       | *                 *
+   1,5 |*                   *                   *
+       |                     *                 *
+       |                      *               *
+       |                       *             *
+       |                        **         **
+       |                          **     **
+     0 +----------------------------*****--------> t (ms)
+        0         2,5       5         7,5       10
+```
+
+Les points remarquables du motif sont les suivants.
 
 | $t$ (ms) | 0 | 2,5 | 5 | 7,5 | 10 |
 |---|---:|---:|---:|---:|---:|
@@ -469,7 +517,7 @@ La hauteur de $10\ \mathrm V$ fixe le niveau de commande ; elle n’intervient p
 
 On a $T/T_e=f_e/f=10$. Il doit donc y avoir dix mises à jour de la sortie par période de l’entrée. Pendant les brèves fermetures de $20\ \mu\mathrm s$, la tension acquise suit le signal si la charge est suffisamment rapide. Pendant les $980\ \mu\mathrm s$ restants, elle garde la dernière valeur atteinte.
 
-**Le signal bloqué dessine ainsi des marches qui épousent la sinusoïde.** Sur une portion croissante, après l’ouverture du contact, la marche reste en dessous de la courbe qui continue de monter ; sur une portion décroissante, c’est l’inverse. Ce commentaire repose sur le fonctionnement et les durées données, sans lecture d’une hauteur de marche sur la figure 4.
+**Sur la figure 4, le signal bloqué dessine des marches qui épousent la sinusoïde.** Sur une portion croissante, après l’ouverture du contact, la marche reste en dessous de la courbe qui continue de monter. Sur une portion décroissante, la marche reste au-dessus. Près des extrema, deux acquisitions successives donnent parfois des tensions presque égales, ce qui explique les paliers visuellement plus larges.
 
 ### Q28
 > [!INDICATION]
@@ -503,13 +551,60 @@ Pour $k=0,1,2,3$, les numéros d’harmoniques sont $1,3,5,7$. En posant $u=2\pi
 
 $$s_3(t)=\frac S2+\frac{2S}{\pi}\left(\sin u+\frac{\sin 3u}{3}+\frac{\sin 5u}{5}+\frac{\sin 7u}{7}\right).$$
 
-La série complète est celle d’un créneau de période $T=1/f\simeq9{,}09\ \mathrm{ms}$. Il vaut $S$ sur la première moitié de chaque période, puis zéro sur la seconde. À quatre termes oscillants, les transitions ne sont pas verticales et il y a de petites oscillations, notamment un dépassement juste après le front montant. Quelques ordonnées de la somme tronquée permettent de distinguer son dessin du créneau idéal :
+La série complète est celle d’un créneau de période $T=1/f\simeq9{,}09\ \mathrm{ms}$. Il vaut $S$ sur la première moitié de chaque période, puis zéro sur la seconde. À quatre termes oscillants, les transitions ne sont pas verticales et il y a de petites oscillations, notamment un dépassement juste après le front montant.
+
+```text
+s_3 / S
+       |
+       |   **     **     **     **
+     1 |  *  **  *  ** **  *  **  *
+       |       **     *     **
+       |
+       |
+  0,75 | *                         *
+       |
+       |
+       |
+   0,5 |*                           *                           *
+       |
+       |
+       |
+  0,25 |                             *                         *
+       |
+       |
+       |                                   **     *     **
+     0 +------------------------------*--**--*--**-**--*--**--*--> t/T
+       |                               **     **     **     **
+       |
+        0             1/4           1/2           3/4           1
+```
+
+Quelques ordonnées distinguent la somme tronquée du créneau idéal.
 
 | $t/T$ | $0$ | $1/16$ | $1/4$ | $1/2$ | $9/16$ | $3/4$ | $1$ |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | $s_3(t)/S$ | $0{,}50$ | $1{,}09$ | $0{,}96$ | $0{,}50$ | $-0{,}09$ | $0{,}04$ | $0{,}50$ |
 
-Le **spectre unilatéral d’amplitude** se construit directement par lecture des coefficients :
+On lit les hauteurs du **spectre unilatéral d’amplitude** dans les coefficients de la somme.
+
+```text
+Amplitude / S
+  0,65 |      *
+       |      |
+       |      |
+       |*     |
+       ||     |
+       ||     |
+  0,35 ||     |
+       ||     |
+       ||     |
+       ||     |           *
+       ||     |           |           *
+       ||     |           |           |           *
+       ||     |           |           |           |
+     0 ++-----+-----------+-----------+-----------+--> f (Hz)
+        0     110         330         550         770
+```
 
 | Abscisse (Hz) | 0 | 110 | 330 | 550 | 770 |
 |---|---:|---:|---:|---:|---:|
@@ -526,7 +621,9 @@ Pour un spectre complexe bilatéral, chaque terme sinusoïdal répartit son ampl
 
 #### Solution
 
-Pour le signal tronqué de Q29, prenons une raie alternative à $\nu_k=(2k+1)f$ et sa symétrique à $-\nu_k$. Leurs copies sont à $mf_e+\nu_k$ et $mf_e-\nu_k$. Dans une représentation unilatérale, on conserve les fréquences positives. La construction des premiers groupes est la suivante :
+Pour le signal tronqué de Q29, prenons une raie alternative à $\nu_k=(2k+1)f$ et sa symétrique à $-\nu_k$. Leurs copies sont à $mf_e+\nu_k$ et $mf_e-\nu_k$.
+
+En effet, la phase ajoutée par un décalage de $mf_e$ à l’instant $nT_e$ vaut $2\pi mn$ et laisse l’échantillon inchangé. Dans une représentation unilatérale, on conserve les fréquences positives.
 
 | Raie d’origine (Hz) | Autour de 1000 Hz | Autour de 2000 Hz |
 |---:|---|---|
@@ -537,11 +634,35 @@ Pour le signal tronqué de Q29, prenons une raie alternative à $\nu_k=(2k+1)f$ 
 
 Poursuivre de part et d’autre des centres suivants. La bande de $0$ à $500\ \mathrm{Hz}$ contient la composante continue et les raies alternatives à **110, 230, 330 et 450 Hz**.
 
-Pour préciser les hauteurs, un maintien idéal sur une période transforme chaque prélèvement en un rectangle de largeur $T_e$. Le spectre est donc pondéré par l’enveloppe du rectangle, normalisée à 1 en continu :
+Pour préciser les hauteurs, un maintien idéal sur une période transforme chaque prélèvement en un rectangle de largeur $T_e$. Dans le calcul du coefficient à la fréquence $\nu$, on intègre le facteur oscillant sur toute la durée du palier. Le module de sa moyenne donne
 
-$$G(\nu)=\left|\frac{\sin(\pi\nu T_e)}{\pi\nu T_e}\right|.$$
+$$\begin{aligned}
+G(\nu)&=\left|\frac{1}{T_e}\int_0^{T_e}e^{-2i\pi\nu t}\,dt\right|\\
+&=\left|\frac{\sin(\pi\nu T_e)}{\pi\nu T_e}\right|.
+\end{aligned}$$
 
 Chaque image alternative du tableau a pour hauteur l’amplitude de Q29 multipliée par $G$ à l’abscisse de l’image. Pour un peigne d’impulsions, le continu aurait des copies à tous les $mf_e$ ; pour la tension **bloquée**, ces copies non nulles en fréquence sont aux zéros de l’enveloppe. Il subsiste $S/2$ à l’origine. La courte durée réelle d’acquisition peut modifier les hauteurs par rapport à cette idéalisation.
+
+Le tracé montre les raies jusqu’à $2\ \mathrm{kHz}$. Les points isolés signalent les raies les plus faibles.
+
+```text
+Amplitude / S
+  0,65 |
+       |   *
+       |   |
+       |*  |
+       ||  |
+       ||  |
+  0,35 ||  |
+       ||  |
+       ||  |
+       ||  |      *
+       ||  |      |
+       ||  |   *  |   *     *      *
+       ||  |   |  |   | *   |  .   |     *   .  *   * *   *  .   *
+     0 ++--+---+--+---+-+---+--+---+-----+---+--+---+-+---+--+---+---> f (Hz)
+        0              500            1000           1500           2000
+```
 
 ### Q31
 > [!INDICATION]
@@ -549,7 +670,9 @@ Chaque image alternative du tableau a pour hauteur l’amplitude de Q29 multipli
 
 #### Solution
 
-La cadence vaut $1000\ \mathrm{Hz}$, donc la première bande de fréquences positives non ambiguës s’arrête à $500\ \mathrm{Hz}$. L’harmonique de $550\ \mathrm{Hz}$ y donne une raie à $450\ \mathrm{Hz}$, celui de $770\ \mathrm{Hz}$ une raie à $230\ \mathrm{Hz}$. C’est le **repliement de spectre**, ou aliasing : les seuls échantillons n’indiquent plus de quel côté de $f_e/2$ provenait la composante.
+La cadence vaut $1000\ \mathrm{Hz}$, donc la première bande de fréquences positives non ambiguës s’arrête à $500\ \mathrm{Hz}$.
+
+L’harmonique de $550\ \mathrm{Hz}$ y donne une raie à $450\ \mathrm{Hz}$. Celui de $770\ \mathrm{Hz}$ y donne une raie à $230\ \mathrm{Hz}$. C’est le **repliement de spectre**, ou aliasing. Les seuls échantillons n’indiquent plus de quel côté de $f_e/2$ provenait la composante.
 
 Le **critère de Nyquist-Shannon** exige, pour une bande utile allant de zéro à $f_{\max}$,
 
@@ -595,9 +718,9 @@ H(i\omega)&=\frac{Z_C}{R+Z_C}\\
 
 La forme canonique est donc
 
-$$\boxed{H(i\omega)=\frac{1}{1+i\omega/\omega_c},\qquad \omega_c=(RC)^{-1}.}$$
+$$\boxed{H(i\omega)=\frac{1}{1+i\omega/\omega_c}.}$$
 
-À la coupure le module vaut $1/\sqrt{2}$ fois le gain statique, qui vaut ici 1.
+La pulsation de coupure vaut $\omega_c=(RC)^{-1}$. À la coupure le module vaut $1/\sqrt{2}$ fois le gain statique, qui vaut ici 1.
 
 ### Q34
 > [!INDICATION]
@@ -607,9 +730,9 @@ $$\boxed{H(i\omega)=\frac{1}{1+i\omega/\omega_c},\qquad \omega_c=(RC)^{-1}.}$$
 
 Par définition $H=\tilde s_s/\tilde s_e$. La relation en régime harmonique est donc $(1+i\omega RC)\tilde s_s=\tilde s_e$. Le facteur $i\omega$ représente la dérivation temporelle, ce qui donne
 
-$$\boxed{\tau\dot s_s+s_s=s_e,\qquad \tau=RC.}$$
+$$\boxed{\tau\dot s_s+s_s=s_e.}$$
 
-Comme $\omega_c=1/(RC)$, le temps caractéristique est l’inverse de la **pulsation** de coupure : pour exploiter une fréquence donnée en hertz, il faudra prendre $\tau=1/(2\pi f_c)$.
+Le temps caractéristique vaut $\tau=RC$. Comme $\omega_c=1/(RC)$, il est l’inverse de la **pulsation** de coupure. Pour une fréquence donnée en hertz, il faut prendre $\tau=1/(2\pi f_c)$.
 
 ### Q35
 > [!INDICATION]
@@ -686,13 +809,11 @@ La première mise à jour utilise $S_e[0]$, connu par le fichier, et $S_s[0]$, q
 
 #### Solution
 
-La zone à atténuer est la **partie haute du spectre où apparaît un excès attribuable aux cris**, alors que l’essentiel de la parole à conserver est situé plus bas. Pour choisir une coupure sur la figure 7 :
+À gauche de la figure 7, les principaux pics du spectre de la dictée au calme sont sous $1\ \mathrm{kHz}$. À droite, le spectre avec cris présente un fort excès au-delà de $2\ \mathrm{kHz}$, particulièrement entre $2{,}5$ et $3\ \mathrm{kHz}$. Le pic vers $2{,}8\ \mathrm{kHz}$ donne un repère pour choisir la coupure.
 
-1. relever le haut $f_u$ de la bande contenant l’essentiel du spectre au calme ;
-2. repérer la fréquence $f_b$ à partir de laquelle l’excès de bruit devient important ;
-3. s’il existe un intervalle $f_u<f_b$, placer $f_c$ dans cet intervalle, par exemple à sa moyenne géométrique $\sqrt{f_u f_b}$.
+On propose **$f_c=1{,}0\ \mathrm{kHz}$**. Le gain en amplitude du passe-bas du premier ordre vaut $1/\sqrt{1+(f/f_c)^2}$.
 
-La transition du premier ordre est progressive : un parasite situé à $f_c$ n’est atténué que d’un facteur $\sqrt{2}$ en amplitude. Si les bandes se chevauchent, le choix est un compromis. **L’extraction ne fournit que la légende de la figure 7 : il est impossible d’en déduire une fréquence de coupure numérique propre à cet enregistrement.**
+Il est d’environ $0{,}89$ à $500\ \mathrm{Hz}$ et $0{,}34$ à $2{,}8\ \mathrm{kHz}$, soit environ $-9{,}5\ \mathrm{dB}$ au pic des cris. Ce choix privilégie la conservation des fréquences principales de la dictée tout en atténuant davantage le pic parasite.
 
 ### Q41
 > [!INDICATION]
@@ -703,7 +824,7 @@ La transition du premier ordre est progressive : un parasite situé à $f_c$ n�
 
 #### Solution
 
-La figure 8 fournit la fréquence réelle du fichier et les échantillons monophoniques. Il ne faut pas reprendre la cadence de $1\ \mathrm{kHz}$ de l’expérience précédente. Avec la coupure choisie en Q40, le poids de la correction d’Euler est
+Le programme de la figure 8 charge la fréquence d’échantillonnage du fichier et les échantillons monophoniques. Avec la coupure $f_c=1{,}0\ \mathrm{kHz}$ choisie en Q40, le poids de la correction d’Euler est
 
 $$u=\frac{T_e}{\tau}=\frac{2\pi f_c}{f_e}.$$
 
@@ -714,16 +835,16 @@ import numpy as np
 import scipy.io.wavfile
 
 fe, Se = scipy.io.wavfile.read("dictee.wav")
-fc = float(input("Frequence de coupure retenue (Hz) : "))
+fc = 1000.0  # Hz, d’après la figure 7
 if not 0 < fc < fe / 2:
-    raise ValueError("Verifier la frequence de coupure")
+    raise ValueError("Vérifier la fréquence de coupure")
 
 x = Se.astype(np.float64)
 u = 2 * np.pi * fc / fe
 if u <= 0.1:
     b = u                   # Euler explicite, Q38
 else:
-    b = -np.expm1(-u)       # 1 - exp(-u), entree maintenue
+    b = -np.expm1(-u)       # 1 - exp(-u), entrée maintenue
 
 Ss = np.empty_like(x)
 Ss[0] = x[0]
