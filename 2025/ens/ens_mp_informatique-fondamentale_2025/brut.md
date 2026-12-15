@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 La composition « Forêts de factorisation », commune aux filières MP et MPI, dure quatre heures, sans calculatrice. Ses 34 questions étudient comment calculer l'image d'un facteur d'un mot sans relire toutes ses lettres.
@@ -168,7 +170,7 @@ Si $w$ avait au moins deux lettres, l'image de sa première lettre appartiendrai
 
 #### Solution
 
-Notons $s_j=\varphi(w[1,\ldots,j])$. Pour $t\in P(w)$, on énumère dans l'ordre croissant les positions $j_1,\ldots,j_\ell$ des préfixes stricts d'image $t$. Le préfixe qui finit en $j_{i+1}$ s'obtient en ajoutant $v_i$ à celui qui finit en $j_i$. On applique Q12 à ces deux préfixes.
+Notons $s_j=\varphi(w[1,\ldots,j])$. Pour $t\in P(w)$, on énumère dans l'ordre croissant les positions $j_1,\ldots,j_\ell$ des préfixes stricts d'image $t$. Le préfixe qui finit en $j_{i+1}$ s'obtient en ajoutant $v_i$ à celui qui finit en $j_i$. On applique Q12 au préfixe qui finit en $j_i$ et au bloc $v_i$.
 
 $$\varphi(v_i)=s_{j_{i+1}}-s_{j_i}$$
 
@@ -256,7 +258,7 @@ Un tel mot alterné est une puissance strictement positive de $ab$. Ainsi **les 
 
 Écrivons $w=(ab)^m$ avec $m\ge 1$. Pour chaque occurrence de $ab$, on construit un arbre binaire de hauteur 1, de feuilles $a$ puis $b$.
 
-Si $m=1$, cet arbre suffit. Si $m=2$, on réunit les deux arbres par une racine binaire. Pour $m\ge 3$, les $m$ arbres ont la même image idempotente $M_{1,1}$, donc on peut les réunir sous une seule racine. **La hauteur vaut 1 dans le premier cas et 2 dans les autres.**
+Si $m=1$, cet arbre suffit. Si $m=2$, on réunit les deux arbres par une racine binaire. Pour $m\ge 3$, les mots étiquetant les racines des $m$ arbres ont la même image idempotente $M_{1,1}$, donc on peut réunir ces arbres sous une seule racine. **La hauteur vaut 1 dans le premier cas et 2 dans les autres.**
 
 ### Q22
 
@@ -451,7 +453,7 @@ Ainsi **le coût d'une requête est en $O(2^h)$**, indépendamment du nombre d'e
 
 #### Solution
 
-Pour le langage fixé $L$, choisissons une fois pour toutes le semi-groupe fini $S$ et le morphisme du lemme 1. Le théorème 1 fournit un arbre de hauteur au plus $3|S|$. Avec la constante locale de Q32, on peut donc prendre
+Pour le langage fixé $L$, choisissons une fois pour toutes le semi-groupe fini $S$ et le morphisme du lemme 1. Pour chaque mot, on utilise l'arbre $T_w$ construit par l'algorithme du théorème 1, dont la hauteur est au plus $3|S|$. La constante $c$ de Q32 peut inclure le coût d'accès à la racine. On obtient alors la majoration
 
 $$\boxed{A=c\bigl(2^{3|S|+1}-1\bigr)}$$
 
