@@ -4,19 +4,24 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème de spécialité de l’ENS de Lyon consiste à traduire un passage du français vers l’arabe. La notice de la session 2024 renvoie à la page 12 du fascicule *Épreuves de spécialité*.
+Le thème de spécialité de l’ENS de Lyon consiste à traduire un passage du français vers l’arabe. L’extrait du *Salon de 1846* de Baudelaire figure à la page 12 du fascicule *Épreuves de spécialité*.
 
 **Problématique** — Comment restituer en arabe le sens, le registre et le rythme du texte français ?
 
 ## Thème
 
-### Q1
-#### Solution
+**مَا الرُّومَانْسِيَّةُ؟**
 
-**Le passage à traduire manque en totalité.** La seule phrase française de la notice, répétée deux fois, indique quelle école figure sur la couverture du fascicule. Elle ne fait pas partie du thème.
+قَلِيلُونَ هُمُ الَّذِينَ سَيَرْغَبُونَ الْيَوْمَ فِي إِعْطَاءِ هَذِهِ الْكَلِمَةِ مَعْنًى حَقِيقِيًّا وَمُحَدَّدًا. أَفَيَجْرُؤُونَ مَعَ ذَلِكَ عَلَى أَنْ يُؤَكِّدُوا أَنَّ جِيلًا يَرْضَى بِأَنْ يَخُوضَ مَعْرَكَةً تَدُومُ سَنَوَاتٍ عِدَّةً مِنْ أَجْلِ رَايَةٍ لَيْسَتْ رَمْزًا؟ […]
 
-## Bilan
+قَصَرَ بَعْضُهُمُ اهْتِمَامَهُمْ عَلَى اخْتِيَارِ الْمَوْضُوعَاتِ، وَلَمْ تَكُنْ طِبَاعُهُمْ تُلَائِمُ مَوْضُوعَاتِهِمْ. — وَسَعَى آخَرُونَ، وَهُمْ لَا يَزَالُونَ يُؤْمِنُونَ بِمُجْتَمَعٍ كَاثُولِيكِيٍّ، إِلَى أَنْ يَعْكِسُوا الْكَاثُولِيكِيَّةَ فِي أَعْمَالِهِمْ. — وَمَنْ سَمَّى نَفْسَهُ رُومَانْسِيًّا وَدَأَبَ عَلَى النَّظَرِ إِلَى الْمَاضِي فَقَدْ نَاقَضَ نَفْسَهُ. — وَمِنْهُمْ مَنْ جَدَّفَ عَلَى الْإِغْرِيقِ وَالرُّومَانِ بِاسْمِ الرُّومَانْسِيَّةِ، مَعَ أَنَّ الْمَرْءَ يَسْتَطِيعُ أَنْ يُصَوِّرَ الرُّومَانَ وَالْإِغْرِيقَ رُومَانْسِيِّينَ مَتَى كَانَ هُوَ نَفْسُهُ رُومَانْسِيًّا.
 
-La traduction reste à établir à partir de la page 12 ou de sa transcription intégrale, consigne comprise.
+— وَقَدْ أَضَلَّ الصِّدْقُ فِي الْفَنِّ وَالطَّابَعُ الْمَحَلِّيُّ كَثِيرِينَ غَيْرَهُمْ. فَالْوَاقِعِيَّةُ كَانَتْ قَائِمَةً قَبْلَ هَذِهِ الْمَعْرَكَةِ الْكُبْرَى بِزَمَنٍ طَوِيلٍ. ثُمَّ إِنَّ مَنْ يُؤَلِّفُ مَأْسَاةً أَوْ يَرْسُمُ لَوْحَةً لِلسَّيِّدِ رَاؤُولْ رُوشِيتْ يُعَرِّضُ نَفْسَهُ لِأَنْ يُخَطِّئَهُ أَوَّلُ مَنْ يَلْقَاهُ، إِنْ كَانَ ذَلِكَ الشَّخْصُ أَعْلَمَ مِنَ السَّيِّدِ رَاؤُولْ رُوشِيتْ.
+
+لَا تَكْمُنُ الرُّومَانْسِيَّةُ، عَلَى وَجْهِ التَّحْدِيدِ، فِي اخْتِيَارِ الْمَوْضُوعَاتِ وَلَا فِي الْمُطَابَقَةِ الدَّقِيقَةِ لِلْوَاقِعِ، بَلْ فِي طَرِيقَةِ الْإِحْسَاسِ.
+
+بُودْلِيرْ، «صَالُونُ سَنَةِ ١٨٤٦»، ضِمْنَ «كِتَابَاتٌ عَنِ الْفَنِّ»، ١٩٩٩.
