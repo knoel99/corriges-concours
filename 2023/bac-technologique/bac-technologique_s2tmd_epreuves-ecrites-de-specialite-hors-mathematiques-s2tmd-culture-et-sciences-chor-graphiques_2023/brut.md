@@ -1,8 +1,10 @@
-# Bac technologique S2TMD — Épreuves écrites de spécialité hors mathématiques — s2tmd culture et sciences chor graphiques 2023 · Corrigé
+# Bac technologique S2TMD — Épreuves écrites de spécialité hors mathématiques — Culture et sciences chorégraphiques 2023 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -104,7 +106,7 @@ Hanya Holm transmet directement l’enseignement de Wigman en prenant en 1931 la
 
 Kurt Jooss, formé auprès de Laban, développe une voie proche par la force dramatique du geste. Dans *La Table verte*, présentée à Paris en 1932, les diplomates qui entourent la table au début et à la fin encadrent des scènes de guerre où intervient la figure de la Mort. Le geste stylisé et le retour de la scène diplomatique donnent sa force à la satire. Jooss transmet ensuite ce travail à Essen, où se forme Pina Bausch.
 
-Dans *Café Müller* (Wuppertal, 1978), Bausch fait reprendre et accélérer une étreinte qu’un tiers a arrangée. La répétition d’une action familière en fait éprouver la fragilité. **Le courant se prolonge ainsi par une transmission directe chez Holm et par la réélaboration du geste dramatique, de Jooss au Tanztheater de Bausch.**
+Dans *Café Müller* (Wuppertal, 1978), un tiers défait l’étreinte d’un couple et lui impose un porté. La danseuse tombe, se relève et enlace de nouveau son partenaire. La répétition de plus en plus rapide de cette séquence fait éprouver la fragilité de l’étreinte. **Le courant se prolonge ainsi par une transmission directe chez Holm et par la réélaboration du geste dramatique, de Jooss au Tanztheater de Bausch.**
 
 ## Bilan
 
