@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Les 46 questions se répartissent en deux problèmes indépendants. Le premier suit la même batterie à trois échelles : équilibre thermodynamique des solutions (Q1–Q10), mesures électriques aux électrodes (Q11–Q16), puis structure électronique et dosage optique (Q17–Q24). Il faut savoir ce que mesure chaque expérience : un potentiel d'équilibre, un courant sous polarisation et une absorbance ne renseignent pas sur la même grandeur.
 
 Le second problème part d'une cétone à six carbones pour construire la (+)-artémisinine. On identifie d'abord les structures par stéréochimie et RMN, puis on suit les atomes de carbone au fil des additions et les atomes d'oxygène au fil des cyclisations. La difficulté principale n'est pas de connaître toute la synthèse : c'est de reconnaître, dans des molécules complexes, un énolate, un aldéhyde conjugué, un chlorure d'acyle ou un alcène coordonné.
 
-**Gestion des 4 h sans calculatrice.** On peut réserver environ deux heures à chaque problème, relecture comprise. Dans le premier, ne pas bloquer le bilan de Faraday ou le dosage de Q23–Q24 sur une difficulté de diagramme orbitalaire. Dans le second, le bloc Q34–Q38 est accessible indépendamment de la réaction de Shapiro. Les indications ci-dessous peuvent se lire une à une ; les réponses qui nécessitent une figure non restituée distinguent le résultat chimique de sa lecture graphique.
+**Gestion des 4 h sans calculatrice.** On peut réserver environ deux heures à chaque problème, relecture comprise. Dans le premier, ne pas bloquer le bilan de Faraday ou le dosage de Q23–Q24 sur une difficulté de diagramme orbitalaire. Dans le second, le bloc Q34–Q38 est accessible indépendamment de la réaction de Shapiro. Les indications ci-dessous peuvent se lire une à une.
 
 ## Partie I — Utilisation du vanadium dans un système de stockage de l’énergie
 
@@ -56,7 +58,11 @@ Sur le bord très acide, les formes cationiques se succèdent par degré décroi
 | Zone | E | F | G | H |
 | Forme | $\mathrm{V_2O_4(s)}$ | $\mathrm{V^{3+}}$ | $\mathrm{V_2O_3(s)}$ | $\mathrm{V^{2+}}$ |
 
-À la limite $\mathrm{V^{2+}/V(s)}$, $E=-1{,}13+0{,}03\log a_{\mathrm{V^{2+}}}$, soit $-1{,}19$ V avec la concentration de tracé. Il faudrait donc étendre le diagramme vers le bas pour chercher le métal. Pour $\mathrm{VO(s)}$, c'est la réaction $\mathrm{VO(s)+2H^+\rightleftharpoons V^{2+}+H_2O}$ qui importe. Dans le domaine visible du degré $+\mathrm{II}$, on est du côté dissous ; aucune frontière de précipitation de cet oxyde n'y apparaît. On ne dispose pas de la constante pour la situer numériquement ailleurs.
+À la limite $\mathrm{V^{2+}/V(s)}$, $E=-1{,}13+0{,}03\log a_{\mathrm{V^{2+}}}$, soit $-1{,}19$ V avec la concentration de tracé. Il faudrait donc étendre le diagramme vers le bas pour chercher le métal. H est le seul domaine visible du vanadium(II). Si H était $\mathrm{VO(s)}$, sa frontière avec $\mathrm{V^{3+}}$ ferait intervenir la demi-équation
+
+$$\mathrm{V^{3+}}+\mathrm{H_2O}+e^-\rightleftharpoons\mathrm{VO(s)}+2\,\mathrm{H^+}.$$
+
+Cette frontière aurait une pente de $+0{,}12\ \mathrm{V}$ par unité de pH. La frontière F/H est horizontale à $-0{,}35$ V, ce qui identifie $\mathrm{V^{2+}}$ en H et exclut un domaine de $\mathrm{VO(s)}$ dans la fenêtre tracée.
 
 ### Q3
 > [!INDICATION]
@@ -134,7 +140,7 @@ La différence standard est $1{,}00-(-0{,}35)=1{,}35$ V. En logarithmes décimau
 
 $$\boxed{\Delta E/\mathrm V=1{,}35-0{,}12\,\mathrm{pH}+0{,}06\log\frac{c_5c_2}{c_4c_3}}.$$
 
-La f.é.m. est élevée au début d'une décharge parce que les réactifs V(V) et V(II) sont alors abondants par rapport aux produits. Renforcer l'acidité du côté positif augmente aussi cette f.é.m. Pour augmenter l'énergie utilisable, on peut accroître le volume ou la concentration totale en vanadium soluble : cela augmente le nombre de moles susceptibles d'échanger un électron. Enfin, une bonne conduction ionique, des électrodes efficaces et un faible passage d'ions vanadium à travers la membrane limitent les pertes.
+La f.é.m. est élevée au début d'une décharge parce que les réactifs V(V) et V(II) sont alors abondants par rapport aux produits. Renforcer l'acidité du côté positif augmente aussi cette f.é.m. Pour augmenter l'énergie utilisable, on peut accroître le volume ou la concentration totale en vanadium soluble : cela augmente le nombre de moles susceptibles d'échanger un électron. À composition fixée, la température intervient dans le terme de Nernst et dans les potentiels standard. Le coefficient positif indiqué dans l'énoncé montre qu'au voisinage de 298 K, la f.é.m. standard augmente avec la température. Enfin, une bonne conduction ionique, des électrodes efficaces et un faible passage d'ions vanadium à travers la membrane limitent les pertes.
 
 > [!PIEGE]
 > Multiplier **toutes** les concentrations de vanadium par deux à état de charge fixé ne multiplie pas la tension par deux : les facteurs disparaissent du quotient. C'est la capacité qui double.
@@ -177,9 +183,9 @@ Les fractions libres sont donc **environ 67 % pour V(IV) et 93 % pour V(V)**. Ce
 
 À gauche, augmenter la température est favorable à la dissolution du sulfate de vanadyle. À température donnée, augmenter la concentration en acide sulfurique réduit au contraire la teneur admissible en V(IV). Il y a donc un risque pour cette forme en solution froide et très chargée en sulfate.
 
-À droite, la grandeur utile est la quantité de V(V) **qui reste** en solution pendant le stockage. Pour les concentrations initiales étudiées, le domaine 20–30 °C est plus favorable que les températures de 40 à 50 °C : une perte de V(V) dissous se manifeste à chaud. La solubilisation initiale ne garantit pas la stabilité dans la durée. Par ailleurs, l'équation de Q4 montre qu'une acidité suffisante s'oppose à la précipitation de $\mathrm{V_2O_5}$.
+À droite, la grandeur utile est la quantité de V(V) **qui reste** en solution pendant le stockage. Pour les concentrations initiales étudiées, le domaine 20–30 °C est plus favorable que les températures de 40 à 50 °C : une perte de V(V) dissous se manifeste à chaud. Au bout d'environ 1 000 h, la solution initialement à 3 mol·L⁻¹ reste près de cette concentration à 20–30 °C. À 50 °C, elle est descendue à environ 1,8 mol·L⁻¹. Par ailleurs, l'équation de Q4 montre qu'une acidité suffisante s'oppose à la précipitation de $\mathrm{V_2O_5}$.
 
-**Choix de fonctionnement :** plutôt 20–30 °C, une solution nettement acide mais pas la plus concentrée possible en acide sulfurique, et une teneur en V compatible avec le stockage prolongé aux deux états extrêmes de charge. On peut tester une teneur de l'ordre de 2 mol·L⁻¹, en vérifiant la marge par rapport à la solubilité de V(IV) au point froid. Sans cette vérification, proposer simplement « 3 mol·L⁻¹, puisque la capacité augmente » ne suffit pas.
+**Choix de fonctionnement :** plutôt 20–30 °C, une solution nettement acide mais pas la plus concentrée possible en acide sulfurique, et une teneur en V compatible avec le stockage prolongé aux deux états extrêmes de charge. On peut choisir environ 2 mol·L⁻¹ de vanadium et environ 2 mol·L⁻¹ de $\mathrm{H_2SO_4}$ initial. À cette acidité, le graphe de gauche donne une solubilité de V(IV) supérieure à 2 mol·L⁻¹ dès 20 °C. Celui de droite montre que V(V) à 2 mol·L⁻¹ reste dissous à 20–30 °C sur la durée de l'expérience. Sans cette vérification, proposer simplement « 3 mol·L⁻¹, puisque la capacité augmente » ne suffit pas.
 
 **Fonctionnement d’une batterie à flux rédox à base de vanadium**
 
@@ -208,14 +214,34 @@ Le potentiostat ajuste le courant pour imposer la différence de potentiel trava
 
 #### Solution
 
-Sur un graphe à potentiel croissant vers la droite, la vague de V(III)/V(II) est la plus à gauche ; celle de V(V)/V(IV) est à droite. Les annotations à porter sur les branches, avec la convention anodique positive, sont :
+Tracé qualitatif de la figure 4, avec les branches (1) à (6) et deux points de fonctionnement en charge.
 
-| Compartiment | Partie sous l'axe $i=0$ | Partie au-dessus de l'axe |
-|---|---|---|
-| Négatif | $\mathrm{V^{3+}+e^-\to V^{2+}}$ | $\mathrm{V^{2+}\to V^{3+}+e^-}$ |
-| Positif | $\mathrm{VO_2^++2H^++e^-\to VO^{2+}+H_2O}$ | $\mathrm{VO^{2+}+H_2O\to VO_2^++2H^++e^-}$ |
+```text
+  i
+  ↑                    ╭────── (3)                                 ╱ (6)
+  │                   ╱                                   (5)     │
+  │                   │                                   ╭──────╯
+ +I┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄╱┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄● P₊
+  │                  │                                ╱ :
+  0─────────────╭───╯─────────────────────╭─────────╯───┼────────────→ E
+  │            ╱                         ╱              :
+ −I┄┄┄┄┄┄┄┄┄┄┄● P₋                      │               :
+  │    ╭─────╯:                         │               :
+  │   ╱ (2)   :                        ╱                :
+  │   │       :               (4) ─────╯                :
+  │  ╱ (1)    :                                         :
+              :                                         :
+             E₋ ←──────────── U en charge ────────────→ E₊
+```
 
-Sur le bord très négatif, on peut ajouter la réduction des protons en $\mathrm{H_2}$ ; sur le bord très positif, l'oxydation de l'eau en $\mathrm{O_2}$. Pour une espèce diluée du vanadium, si la réaction de surface est assez rapide, sa concentration à la surface tend vers zéro. L'apport par transport depuis la solution impose alors un flux maximal et donc un **palier de courant**. Le dégagement gazeux à partir du solvant ou de protons en grand excès ne présente pas cette même limitation sur l'échelle des courbes et peut dissimuler la fin d'une vague.
+La vague de V(III)/V(II) est à gauche. Celle de V(V)/V(IV) est à droite. Les branches du vanadium s'annotent comme suit.
+
+- **(2), réduction au pôle négatif** : $\mathrm{V^{3+}}+e^-\to\mathrm{V^{2+}}$.
+- **(3), oxydation au pôle négatif** : $\mathrm{V^{2+}}\to\mathrm{V^{3+}}+e^-$.
+- **(4), réduction au pôle positif** : $\mathrm{VO_2^+}+2\,\mathrm{H^+}+e^-\to\mathrm{VO^{2+}}+\mathrm{H_2O}$.
+- **(5), oxydation au pôle positif** : $\mathrm{VO^{2+}}+\mathrm{H_2O}\to\mathrm{VO_2^+}+2\,\mathrm{H^+}+e^-$.
+
+Sur (1), au bord très négatif, on observe la réduction des protons en $\mathrm{H_2}$ ; sur (6), au bord très positif, l'oxydation de l'eau en $\mathrm{O_2}$. Pour une espèce diluée du vanadium, si la réaction de surface est assez rapide, sa concentration à la surface tend vers zéro. L'apport par transport depuis la solution impose alors un flux maximal et donc un **palier de courant**. Le dégagement gazeux à partir du solvant ou de protons en grand excès ne présente pas cette même limitation sur l'échelle des courbes et peut dissimuler la fin d'une vague.
 
 En décharge on utilise la branche d'oxydation du côté négatif : c'est **l'anode**. On utilise la branche de réduction du côté positif : c'est **la cathode**.
 
@@ -228,9 +254,9 @@ En décharge on utilise la branche d'oxydation du côté négatif : c'est **l'an
 
 #### Solution
 
-Si, près du potentiel d'équilibre, une très faible polarisation suffit pour obtenir un courant appréciable de l'un ou l'autre signe, le couple est **rapide** à l'échelle de l'expérience. Si les branches ne se développent qu'à distance notable de ce potentiel, avec une plage de courant à peine décelable entre les deux, le transfert est **lent** sur l'électrode considérée. On compare donc la pente et les surtensions au voisinage de $i=0$, en tenant compte de l'échelle du graphe.
+Si, près du potentiel d'équilibre, une très faible polarisation suffit pour obtenir un courant appréciable de l'un ou l'autre signe, le couple est **rapide** à l'échelle de l'expérience. Si les branches ne se développent qu'à distance notable de ce potentiel, avec une plage de courant à peine décelable entre les deux, le transfert est **lent** sur l'électrode considérée. On compare donc la pente et les surpotentiels au voisinage de $i=0$, en tenant compte de l'échelle du graphe.
 
-Dans le document extrait, les axes de la figure 4 sont présents mais pas les courbes. Il manque précisément l'information nécessaire pour trancher couple par couple. L'existence d'un palier, ou l'indication donnée ailleurs que le dégagement de dihydrogène est lent, ne tranche pas la cinétique des couples du vanadium.
+Sur la figure 4, les deux couples présentent une zone de courant quasi nul entre les branches anodique et cathodique. Les deux transferts sont donc lents à l'échelle du tracé sur le carbone. La zone est nettement plus étendue pour V(V)/V(IV), ce qui traduit des surpotentiels plus élevés que pour V(III)/V(II) dans les conditions de l'expérience.
 
 ### Q14
 > [!INDICATION]
@@ -238,7 +264,7 @@ Dans le document extrait, les axes de la figure 4 sont présents mais pas les co
 
 #### Solution
 
-En charge on doit produire V(V) au pôle positif par oxydation, et V(II) au négatif par réduction. Par exemple, choisir $I$ égal à la moitié du plus petit des deux courants limites de charge en valeur absolue, en restant avant les branches parasites. Lire :
+En charge on doit produire V(V) au pôle positif par oxydation, et V(II) au négatif par réduction. Par exemple, choisir $I$ égal à la moitié du plus petit des deux courants limites de charge en valeur absolue, en restant avant les branches parasites. Les deux intersections sont les points $P_+$ et $P_-$ sur le tracé de Q12. On y lit les abscisses suivantes.
 
 - $E_+(+I)$ à l'intersection de l'horizontale $+I$ avec la branche anodique de V(IV) ;
 - $E_-(-I)$ à l'intersection de l'horizontale $-I$ avec la branche cathodique de V(III).
@@ -279,13 +305,21 @@ Vérification : le total de chaque réservoir reste $C_0$. Le temps maximal idé
 
 #### Solution
 
-Dans le modèle des transferts simples, on travaille avec les potentiels formels à acidité fixée. Leur différence est $U_f^\circ=\Delta E^\circ+(2RT/F)\ln a_{\mathrm{H^+}}$ ; elle coïncide avec $\Delta E^\circ$ pour une activité protonique unité. En charge les deux facteurs « réactif de décharge sur produit de décharge » valent tous deux $x/(C_0-x)$. En décharge ils s'inversent. Pour deux volumes égaux :
+À acidité fixée, la différence des potentiels standard formels est
 
-$$U_{\rm ch}=U_f^\circ+\frac{2RT}{F}\ln\frac{x}{C_0-x},$$
+$$U_f^\circ=\Delta E^\circ+\frac{2RT}{F}\ln a_{\mathrm{H^+}}.$$
 
-$$U_{\rm déch}=U_f^\circ-\frac{2RT}{F}\ln\frac{x}{C_0-x}.$$
+Dans chacun des réservoirs de volume $\mathcal V_\pm$, le rapport entre espèce chargée et espèce déchargée vaut $It/(F\mathcal V_\pm C_0-It)$ en charge et son inverse en décharge. La tension réversible de Q7 s'écrit donc
 
-Le rapport demandé s'exprime directement en fonction du courant par $x/(C_0-x)=It/(F\mathcal V C_0-It)$. Il augmente tout au long de l'opération. On retrouve **la montée de la tension en charge, sa descente en décharge**, et la valeur commune $U_f^\circ$ au milieu de chaque opération. En l'absence de pertes, le système repasse par le même potentiel au même SOC, mais à des temps comptés en sens inverse.
+$$
+\begin{aligned}
+P(t)&=\frac{(It)^2}{(F\mathcal V_+ C_0-It)(F\mathcal V_- C_0-It)},\\
+U_{\text{ch}}(t)&=U_f^\circ+\frac{RT}{F}\ln P(t),\\
+U_{\text{déch}}(t)&=U_f^\circ-\frac{RT}{F}\ln P(t).
+\end{aligned}
+$$
+
+On se place pour $0<t<F C_0\min(\mathcal V_+,\mathcal V_-)/I$. Le quotient $P(t)$ augmente au cours du temps. La tension **croît en charge et décroît en décharge**, comme sur la figure 5. Pour deux volumes égaux, $P(t)$ est le carré du rapport commun. Les deux tensions réversibles coïncident alors à un même état de charge et valent $U_f^\circ$ à mi-parcours. Les divergences aux extrémités viennent du modèle, qui suppose les deux formes présentes à chaque pôle.
 
 > [!PIEGE]
 > Ne pas remplacer $t$ par zéro dans un logarithme puis interpréter l'infini obtenu comme une tension physique. Le modèle de Nernst employé demande la présence des deux formes. Si l'acidité varie, son terme doit lui aussi être suivi en fonction du temps.
@@ -306,20 +340,26 @@ V a 23 électrons. Le cœur argon en contient 18, puis on a $3d^3 4s^2$. L'ion d
 
 #### Solution
 
-L'orbitale $s$ a même signe dans les six directions : elle se couple à la somme en phase. $d_{z^2}$ oppose les deux directions axiales aux quatre équatoriales. $d_{x^2-y^2}$ présente des lobes de signes opposés sur les axes $x$ et $y$ et un nœud sur $z$. Enfin $d_{xy}$, $d_{xz}$ et $d_{yz}$ pointent entre les axes ; il n'y a pas de recouvrement net avec des donneurs purement $\sigma$ situés sur ces axes.
-
-Le tableau indique les lignes par leurs **amplitudes relatives**, dans l'ordre des paires de ligands opposés $x$, $y$, $z$. Une inversion de tous les signes d'une ligne ne change pas sa réponse.
-
-| Combinaison de ligands | $d_{xy}$ | $d_{xz}$ | $d_{yz}$ | $d_{x^2-y^2}$ | $d_{z^2}$ | $s$ |
+| Fragment | $d_{xy}$ | $d_{xz}$ | $d_{yz}$ | $d_{x^2-y^2}$ | $d_{z^2}$ | $s$ |
 |---|---|---|---|---|---|---|
-| $(1,1;\ 1,1;\ 1,1)$ | | | | | | oui |
-| $(-1,-1;\ -1,-1;\ 2,2)$ | | | | | oui | |
-| $(1,1;\ -1,-1;\ 0,0)$ | | | | oui | | |
-| $(1,-1;\ 0,0;\ 0,0)$ | | | | | | |
-| $(0,0;\ 1,-1;\ 0,0)$ | | | | | | |
-| $(0,0;\ 0,0;\ 1,-1)$ | | | | | | |
+| $\Phi_1$ | | | | | | oui |
+| $\Phi_2$ | | | | | oui | |
+| $\Phi_3$ | | | | oui | | |
+| $\Phi_4$ | | | | | | |
+| $\Phi_5$ | | | | | | |
+| $\Phi_6$ | | | | | | |
 
-Dans les trois dernières lignes, une inversion de position par rapport au métal change le signe de la combinaison de ligands, mais pas celui d'une orbitale métallique $s$ ou $d$. Les contributions s'annulent. Il faudrait les lobes de la figure 7 pour remettre sans ambiguïté les étiquettes imprimées $\Phi_1,\ldots,\Phi_6$ sur ces lignes.
+La combinaison $\Phi_1$ met les six sites en phase et recouvre $s$.
+
+Dans $\Phi_2$, les sites axiaux sont de phase opposée aux quatre sites équatoriaux, comme dans $d_{z^2}$. Leurs poids opposés assurent l'orthogonalité avec la somme en phase.
+
+Les phases de $\Phi_3$ sur $x$ et $y$ correspondent à $d_{x^2-y^2}$.
+
+Les orbitales $d_{xy}$, $d_{xz}$ et $d_{yz}$ ont des nœuds sur les axes des ligands.
+
+Les combinaisons $\Phi_4$ à $\Phi_6$ sont impaires par rapport au métal. Leurs recouvrements avec les orbitales métalliques $s$ et $d$, paires, s'annulent.
+
+Le dessin montre deux fois une combinaison impaire suivant $z$ ($\Phi_5$ et $\Phi_6$). Une base complète utilise une combinaison impaire suivant chacun des trois axes. Cette coquille de la figure ne change aucune case du tableau.
 
 > [!METHODE]
 > En cas de doute sur un dessin d'orbitales, remplacer chaque lobe par son signe au site du ligand. C'est la somme des contributions signées au recouvrement, non le nombre de lobes coloriés, qui compte.
@@ -333,11 +373,13 @@ Dans les trois dernières lignes, une inversion de position par rapport au méta
 On part de six orbitales de ligands et de six orbitales métalliques (cinq $3d$, une $4s$). Les trois « oui » de Q18 engendrent trois paires liante/antiliante. Les trois combinaisons impaires des ligands et les trois $d$ dirigées entre les axes restent non liantes dans cette base. On a bien douze OM.
 
 ```text
-Énergie croissante
-  σ* à dominante s et σ* à dominante d (paire eg*)      inoccupées
-  dxy, dxz, dyz : triplet t2g non liant, −13 eV         ↑   ↑   ↑
-  trois combinaisons de ligands non liantes, −15 eV     ↑↓  ↑↓  ↑↓
-  trois combinaisons σ liantes, sous −15 eV             ↑↓  ↑↓  ↑↓
+ Énergie croissante                        Électrons
+ ↑   ──             σ* à dominante 4s      vide
+ │   ──  ──         σ* à dominante 3d      vides
+ │   ──  ──  ──     t2g, −13 eV            ↑   ↑   ↑
+ │   ──  ──  ──     ligands, −15 eV        ↑↓  ↑↓  ↑↓
+ │   ──  ──         σ liantes              ↑↓  ↑↓
+ │   ──             σ liante               ↑↓
 ```
 
 Les six molécules d'eau apportent chacune deux électrons, l'ion en apporte trois : il faut placer quinze électrons. Le dernier étage occupé est donc $t_{2g}^3$, avec trois spins parallèles selon la règle de Hund. Les ligands sont **donneurs** parce que les doublets étaient occupés du côté de l'eau avant interaction, et donneurs **$\sigma$** parce que le recouvrement retenu s'effectue dans l'axe M–O. On n'a pas introduit d'orbitales $4p$ du métal, conformément à la base de la figure 7.
@@ -356,23 +398,35 @@ Le dessin H–O–H avec deux doublets sur O est correct pour le nombre d'élect
 
 #### Solution
 
-Choisissons l'axe M–O comme axe $z$ et plaçons les trois atomes de l'eau dans $xz$, la bissectrice suivant $z$. Le doublet axial peut recouvrir $4s$ et $3d_{z^2}$ en regard du ligand. Le second doublet est alors porté surtout par $p_y(\mathrm O)$. Vu du métal, ses deux lobes sont de part et d'autre de $z$, suivant $+y$ et $-y$. Les deux lobes de $d_{yz}$ dans le demi-espace du ligand ont précisément cette alternance de signes. Le recouvrement est **latéral, de type $\pi$**.
+Plaçons l'eau dans le plan $xz$, avec sa bissectrice suivant M–O. Le doublet dans ce plan ($-16$ eV) est dirigé vers le métal. Il recouvre axialement $4s$ et $3d_{z^2}$, ce qui donne le couplage $\sigma$. Les phases des lobes qui se font face peuvent être choisies de même signe.
+
+Le doublet perpendiculaire au plan de l'eau ($-15$ eV) est de type $p_y$ et se recouvre latéralement avec $3d_{yz}$.
 
 ```text
-Bloc axial :     nσ(eau)  +  orbitales axiales du métal  →  bloc σ, σ*
-Bloc latéral :   p_y(O)   +  d_yz(V)                     →  π et π*
-Spectatrices pour ce couplage latéral axial unique : d_xy et d_xz
+  Couplage σ, dans xz
+          4s ou 3d_z² (V)          doublet axial de l'eau
+  ───────── V ── (+)  · · · · · ·  (+) ── O ────→ +z
+
+  Couplage π, projection dans yz
+           d_yz (V)                p_y (O)
+       (−)     (+)  · · · · · ·      (+)
+  ───────── V ────────────────────── O ────→ +z
+       (+)     (−)  · · · · · ·      (−)
 ```
 
-La correction à apporter au diagramme précédent est la suivante :
+Le bloc $\sigma$ se construit comme en Q19 avec l'orbitale axiale réelle de l'eau. Dans le bloc latéral, le diagramme d'interaction pour cette seule eau est le suivant. Les trois colonnes donnent les orbitales initiales et les deux nouvelles OM.
 
-| Avant interaction $\pi$ | Après interaction |
-|---|---|
-| Doublet de l'eau vers $-15$ eV | OM $\pi$ liante stabilisée, surtout ligand |
-| $d_{yz}$ précédemment non liante à $-13$ eV | OM $\pi^*$ déstabilisée, surtout métal |
-| Bloc $\sigma$ de Q19 | Construit avec le donneur axial réel de l'eau au lieu d'une orbitale sphérique |
+```text
+ Énergie ↑     V                  OM résultantes             H₂O
+ > −13 eV                         ──  π* (dominante V)
+   −13 eV      ──  d_yz
+   −15 eV                                                     ──  p_y
+ < −15 eV                         ──  π  (dominante eau)
+```
 
-Les électrons métalliques ne se retrouvent donc pas tous nécessairement dans des OM purement non liantes. Pour les six liaisons, il faut considérer les combinaisons des donneurs latéraux ; dans la description octaédrique, la donation $\pi$ relève les niveaux à dominante $t_{2g}$ qui interagissent et tend à réduire l'écart avec $e_g^*$, à bloc $\sigma$ fixé. L'étude d'une seule eau ne fixe pas à elle seule tout le dédoublement du complexe. Si l'eau choisie est dans $yz$, on lit $d_{xz}$ à la place de $d_{yz}$.
+Le doublet de l'eau occupe l'OM $\pi$ liante. Dans le bloc métallique, $d_{yz}$ est relevée en $\pi^*$, tandis que $d_{xy}$ et $d_{xz}$ restent inchangées par ce seul couplage latéral.
+
+Si l'on place l'eau dans $yz$, les rôles de $d_{xz}$ et $d_{yz}$ s'échangent.
 
 ### Q22
 > [!INDICATION]
@@ -380,13 +434,13 @@ Les électrons métalliques ne se retrouvent donc pas tous nécessairement dans 
 
 #### Solution
 
-La décharge consomme V(II) et forme V(III). Les deux repères V(II) de la figure 9 situent une bande dans le visible vers **550–560 nm**, l'autre dans le proche infrarouge vers **850 nm**. Ce sont des lectures approximatives et non des positions de maxima au nanomètre près. La conversion donne, par exemple,
+La figure 9 montre deux maxima de V(II), vers **570 nm** et **850 nm**. Avec $E_{\text{photon}}=hc/\lambda$, ils correspondent respectivement à environ $3{,}5\times10^{-19}$ J et $2{,}3\times10^{-19}$ J.
 
-$$E_{\rm photon}(560\ \mathrm{nm})=\frac{hc}{560\times10^{-9}\ \mathrm m}\simeq3{,}5\times10^{-19}\ \mathrm J.$$
+Dans le modèle de Q21, on peut proposer deux transitions $d$–$d$ vers le groupe supérieur $e_g^*$, supposé au-dessus de $\pi^*$.
 
-À 850 nm, le même calcul donne environ $2{,}3\times10^{-19}$ J. Ces absorptions sont attribuées aux excitations **d'une OM occupée à caractère $3d$ du groupe inférieur vers une OM à caractère $3d$ du groupe supérieur $e_g^*$**. La bande à 850 nm demande le moins d'énergie. Dans un schéma où une OM initiale a été relevée par donation $\pi$, une flèche issue de ce niveau vers une même OM finale est effectivement plus courte.
+La bande à **570 nm**, plus énergétique, correspond à une transition depuis $d_{xy}$ ou $d_{xz}$, restées non liantes. Celle à **850 nm** part du niveau $\pi^*$, à dominante $d_{yz}$, relevé par le couplage avec l'eau. L'écart à franchir est alors plus petit.
 
-Il y a une limite à cette lecture : le schéma $\sigma$ octaédrique idéal ne dessine qu'un écart entre groupes $t_{2g}$ et $e_g^*$. Il ne permet pas d'identifier deux valeurs distinctes de cet écart. Les énergies observées sont celles d'**états du complexe entier** ; elles dépendent notamment des interactions entre électrons et de l'état d'oxydation. Passer de $d^3$ à $d^2$ change le peuplement, mais retirer un électron du même dessin d'OM ne calcule pas le spectre de V(III).
+V(III) est $d^2$ et V(II) est $d^3$. Le diagramme permet de comparer leurs peuplements et de proposer des transitions. Les seules occupations d'un diagramme à niveaux fixés ne permettent pas de prévoir les déplacements des bandes de V(III), vers 400 et 610 nm. Les deux ions peuvent avoir des écarts énergétiques différents, et le schéma d'une seule liaison V–eau reste qualitatif.
 
 ### Q23
 > [!INDICATION]
@@ -420,7 +474,7 @@ Cette expression reste valable si l'absorbance **diminue** en charge. Si $\varep
 
 ## Partie II — Synthèse de la (+)-artémisinine
 
-Deux numérotations coexistent dans cette partie : celle des structures chimiques et celle des atomes dans les calculs d'orbitales. Pour suivre un mécanisme, on précisera laquelle on emploie. Les intermédiaires trop grands pour être redessinés dans l'extrait sont décrits par leurs groupes fonctionnels et par les nouvelles liaisons.
+Deux numérotations coexistent dans cette partie : celle des structures chimiques et celle des atomes dans les calculs d'orbitales. Pour suivre un mécanisme, on précisera laquelle on emploie.
 
 ### Q25
 > [!INDICATION]
@@ -438,9 +492,9 @@ Sur le squelette de la (+)-artémisinine naturelle, on retient **C3, C5a, C6, C8
 
 #### Solution
 
-**C6.** H est dernier. Le carbone C5a présente, en excluant la liaison de retour à C6, deux C et un H ; C7 présente un C et deux H ; le méthyle présente trois H. Les priorités sont donc $1=\mathrm{C5a}$, $2=\mathrm{C7}$, $3=\mathrm{Me}$, $4=\mathrm H$. Dans la géométrie de la molécule naturelle, H placé à l'arrière, le parcours $1\to2\to3$ est horaire : **$6R$**.
+**C6.** H est dernier. Le carbone C5a présente, en excluant la liaison de retour à C6, deux C et un H ; C7 présente un C et deux H ; le méthyle présente trois H. Les priorités sont donc $1=\mathrm{C5a}$, $2=\mathrm{C7}$, $3=\mathrm{Me}$, $4=\mathrm H$. Sur la figure 10, le méthyle est en liaison hachurée et l'hydrogène implicite pointe vers l'observateur. Le parcours $1\to2\to3$ est antihoraire sur la feuille. On inverse cette lecture car H est devant, d'où **$6R$**.
 
-**C12.** Les voisins directs sont deux O, C12a et H. Chacun des deux O mène à un carbone. Par l'oxygène de lactone, on atteint un carbone portant une double liaison à O : la liste à comparer est $(\mathrm O,\mathrm O,\mathrm C)$. Par l'oxygène du pont éther, C3 présente $(\mathrm O,\mathrm C,\mathrm C)$. L'ordre final est O de lactone, O de pont, C12a, H. Avec H à l'arrière, le parcours est antihoraire : **$12S$**.
+**C12.** Les voisins directs sont deux O, C12a et H. Chacun des deux O mène à un carbone. Par l'oxygène de lactone, on atteint un carbone portant une double liaison à O : la liste à comparer est $(\mathrm O,\mathrm O,\mathrm C)$. Par l'oxygène du pont éther, C3 présente $(\mathrm O,\mathrm C,\mathrm C)$. L'ordre final est O de lactone, O de pont, C12a, H. Sur la figure 10, H est en coin plein et le parcours $1\to2\to3$ est horaire sur la feuille. Comme H pointe vers l'observateur, on inverse la lecture et on obtient **$12S$**.
 
 > [!PIEGE]
 > Ce n'est pas le mot « lactone » qui donne la priorité. C'est la duplication conventionnelle de l'oxygène d'une double liaison dans la comparaison CIP. Le signe (+) ne sert pas dans cette question.
@@ -451,7 +505,7 @@ Sur le squelette de la (+)-artémisinine naturelle, on retient **C3, C5a, C6, C8
 
 #### Solution
 
-Une substance **dextrogyre** fait tourner dans le sens positif le plan de polarisation d'une lumière initialement polarisée rectilignement ; on note cette propriété (+). On utilise un polarimètre : source monochromatique, polariseur, cuve puis analyseur tournant. Un réglage avec le solvant sert de zéro. Après introduction de la solution, on tourne l'analyseur pour retrouver le même critère optique ; la différence d'angle signée est $\alpha$.
+Une substance **dextrogyre** fait tourner le plan de polarisation dans le sens horaire pour un observateur qui regarde vers la source. Cette rotation positive est notée (+). La polarimétrie utilise une source monochromatique, un polariseur, une cuve puis un analyseur tournant. Un réglage avec le solvant sert de zéro. Après introduction de la solution, on tourne l'analyseur pour retrouver le même critère optique ; la différence d'angle signée est $\alpha$.
 
 Pour une solution de concentration massique $c_m$, la loi de Biot s'écrit $\alpha=[\alpha]^T_\lambda\ell c_m$. La longueur de cuve, les unités de concentration, le solvant, la température et la longueur d'onde doivent être précisés pour comparer des pouvoirs rotatoires spécifiques. Deux énantiomères purs ont des rotations opposées dans les mêmes conditions ; **il n'existe pas de règle « $R$ donc (+) »**.
 
@@ -491,7 +545,7 @@ Pour les méthylènes :
 Le méthyle transféré a un caractère nucléophile. C'est donc la **BV** de 2 qui reçoit de la densité électronique. Dans le tableau 1, O est l'atome 1, le carbone carbonylé l'atome 2, le carbone $\alpha$ l'atome 3 et le carbone $\beta$ l'atome 4. Le site carboné de plus grand coefficient en module est le site 4 ($0{,}66$), devant le site 2 ($0{,}56$). En accord avec la présence de cuivre, on retient l'attaque **1,4**, non l'attaque 1,2 sur le carbonyle.
 
 1. Former la liaison entre Me et le carbone $\beta$. Déplacer les électrons de $\mathrm{C_\alpha=C_\beta}$ vers la liaison entre le carbone carbonylé et $\mathrm{C_\alpha}$, et les électrons de $\mathrm{C=O}$ vers O. L'intermédiaire est **l'énolate métallique de la 3-méthylcyclohexanone**.
-2. Utiliser l'autre écriture mésomère de l'énolate, carbonyle reformé et doublet sur $\mathrm{C_\alpha}$. Ce carbone attaque le carbone portant Br dans le bromure insaturé du schéma 1 ; la liaison C–Br se rompt vers Br. **3 porte ainsi Me en $\beta$ et la chaîne du bromure en $\alpha$ de la cétone.**
+2. Utiliser l'autre écriture mésomère de l'énolate, carbonyle reformé et doublet sur $\mathrm{C_\alpha}$. Ce carbone attaque le $\mathrm{CH_2Br}$ du $(E)$-1-bromobut-2-ène. La liaison C–Br se rompt vers Br. **3** est une 3-méthylcyclohexanone substituée en C2 par la chaîne $(E)$-$\mathrm{CH_2-CH=CH-CH_3}$.
 
 L'énolate n'est pas un alcoolate qui attendrait nécessairement un proton : son piégeage crée ici la seconde liaison C–C.
 
@@ -545,7 +599,7 @@ Un chlore est donc incorporé à 8 et l'autre se retrouve dans HCl. Ce numéro 8
 
 Le doublet de O du méthanol attaque le carbonyle électrophile de $\mathrm{CH_3CH_2COCl}$ ; le doublet $\pi$ arrive sur l'oxygène carbonylé. L'intermédiaire $\mathrm{CH_3CH_2C(Cl)(O^-)(O^+HMe)}$ présente donc un centre tétraédrique. Le doublet de $\mathrm{O^-}$ redescend, reforme le carbonyle et expulse $\mathrm{Cl^-}$. La déprotonation du groupe méthoxy protoné fournit **le propanoate de méthyle 9, $\mathrm{CH_3CH_2C(=O)OMe}$**.
 
-La triéthylamine accepte le proton : au bilan on forme $\mathrm{Et_3NH^+Cl^-}$. L'ordre détaillé de la déprotonation et du départ de chlorure peut être représenté autrement sans changer cette substitution nucléophile d'acyle. Le méthanol anhydre évite l'hydrolyse concurrente du chlorure d'acyle.
+La triéthylamine $\mathrm{N(CH_2CH_3)_3}$ déprotone l'ester oxonium et donne le cation triéthylammonium, en présence du chlorure déjà libéré. L'ordre détaillé de la déprotonation et du départ de chlorure peut être représenté autrement sans changer cette substitution nucléophile d'acyle. Le méthanol anhydre évite l'hydrolyse concurrente du chlorure d'acyle.
 
 ### Q36
 > [!INDICATION]
@@ -553,17 +607,38 @@ La triéthylamine accepte le proton : au bilan on forme $\mathrm{Et_3NH^+Cl^-}$.
 
 #### Solution
 
-Le proton en $\alpha$ du carbonyle de l'ester est celui que peut enlever la base forte encombrée LDA. On forme de la diisopropylamine et un énolate de lithium représentable par
+Le proton en $\alpha$ du carbonyle de l'ester est celui que peut enlever la base forte encombrée $\mathrm{[N(iPr)_2]^-}$ du LDA. On forme de la diisopropylamine et un énolate de lithium représentable par
 
 $$\mathrm{CH_3CH^--C(=O)OMe\ \longleftrightarrow\ CH_3CH=C(O^-)OMe}.$$
 
-Il s'agit d'une seule espèce délocalisée. Dans la voie donnant 5, c'est l'oxygène qui attaque le silicium électrophile de $\mathrm{ClSi(iPr)_3}$. La rupture de Si–Cl fournit le chlorure, et on obtient **$\mathrm{CH_3CH=C(OMe)(O-Si(iPr)_3)}$**. Le groupe OMe de l'ester n'est pas parti : il est essentiel à la future formation de l'orthoester.
+Il s'agit d'une seule espèce délocalisée. Dans la voie donnant 5, c'est l'oxygène qui attaque le silicium électrophile de $\mathrm{ClSi(iPr)_3}$. La rupture de Si–Cl fournit le chlorure, et on obtient **$\mathrm{CH_3CH=C(OMe)(O-Si(iPr)_3)}$**. On obtient également du chlorure de lithium. Les deux substituants de chaque carbone de C=C sont différents. Les deux configurations possibles de 5 sont représentées en Q37. Le groupe OMe est conservé et participera à la structure de l'orthoester.
 
 ### Q37
 > [!INDICATION]
 > Traiter séparément l'encombrement et la nomenclature. Pour comparer deux substituants commençant par O, passer aux voisins de ces oxygènes.
 
 #### Solution
+
+On place le méthyle au-dessus de C=C. Les deux dispositions de 5 sont représentées côte à côte.
+
+$$
+\begin{array}{ccccc}
+\mathrm{CH_3} &&&& \mathrm{OMe}\\
+&\backslash&&/&\\
+&&\mathrm{C=C}&&\\
+&/&&\backslash&\\
+\mathrm{H}&&&&\mathrm{O-Si(iPr)_3}\\
+&&E&&
+\end{array}\qquad
+\begin{array}{ccccc}
+\mathrm{CH_3} &&&& \mathrm{O-Si(iPr)_3}\\
+&\backslash&&/&\\
+&&\mathrm{C=C}&&\\
+&/&&\backslash&\\
+\mathrm{H}&&&&\mathrm{OMe}\\
+&&Z&&
+\end{array}
+$$
 
 Sur le carbone portant H, le substituant prioritaire est le méthyle. Sur l'autre carbone, il y a égalité entre les deux O directement liés. Au rang suivant, le silicium du groupe silyloxy est prioritaire sur le carbone du méthoxy. Les groupes de référence sont donc bien méthyle et OTIPS.
 
@@ -585,8 +660,12 @@ Dans l'écriture carbanionique, le carbone en $\alpha$ porte le doublet disponib
 
 Dans l'énal 4, les deux liaisons conjuguées sont $\mathrm{O1=C2-C3=C4}$ : ce motif peut jouer le rôle d'hétérodiène à quatre électrons $\pi$. Le motif de 5 est l'alcène $1'=2'$, avec les deux substituants oxygénés en $2'$. Une cycloaddition thermique $[4+2]$ peut être analysée selon deux interactions frontalières.
 
-- **Diène donneur : HO(4) avec BV(5).** Aux extrémités de 4, on lit $+0{,}46$ sur O1 et $-0{,}56$ sur C4. Sur 5, on lit $-0{,}61$ en $1'$ et $+0{,}75$ en $2'$. Les extrémités de plus fortes amplitudes sont C4 et C$2'$.
-- **Alcène donneur : HO(5) avec BV(4).** La HO de 5 a des coefficients $+0{,}77$ et $+0{,}49$ en $1'$ et $2'$. La BV de 4 a des coefficients $-0{,}41$ et $-0{,}63$ en O1 et C4. Les plus fortes amplitudes sont en C$1'$ et C4.
+- **Diène donneur, HO(4) avec BV(5).** Aux extrémités de 4, on lit $+0{,}46$ sur O1 et $-0{,}56$ sur C4.
+  Sur 5, on lit $-0{,}61$ sur C$1'$ et $+0{,}75$ sur C$2'$.
+  Les plus fortes amplitudes sont en C4 et C$2'$.
+- **Alcène donneur, HO(5) avec BV(4).** La HO de 5 a des coefficients $+0{,}77$ sur C$1'$ et $+0{,}49$ sur C$2'$.
+  La BV de 4 a des coefficients $-0{,}41$ sur O1 et $-0{,}63$ sur C4.
+  Les plus fortes amplitudes sont en C$1'$ et C4.
 
 Pour chacun de ces appariements, les deux produits de coefficients aux contacts terminaux ont même signe : par le choix de la phase globale, les deux recouvrements peuvent être liants simultanément. Ce sont deux analyses possibles de la même famille de cycloadditions, pas la preuve que deux réactions sont effectivement observées.
 
@@ -642,7 +721,7 @@ Le schéma porte justement $\tfrac12 C+2B$ à l'entrée et $A$ à la sortie de V
 | I | L'alcène libre devient ligand de Pd(II) | Coordination $\pi$ de l'alcène |
 | III | Un H du carbone en $\beta$ du métal passe sur Pd et C=C se reforme | $\beta$-élimination d'hydrure |
 | IV | La liaison Pd–H est consommée sur la double liaison de l'énol | Insertion migratoire, ou hydropalladation de l'énol, dans l'autre orientation |
-| V | Le fragment organique est libéré comme carbonyle, un proton est libéré, Pd(II) devient Pd(0) | Libération réductrice du produit |
+| V | Le fragment organique est libéré comme carbonyle, un proton est libéré, Pd(II) devient Pd(0) | Élimination réductrice |
 | VI | Le catalyseur repasse de Pd(0) à Pd(II) | Réoxydation par le dioxygène en milieu acide |
 
 L'addition d'eau de l'étape II, bien que son nom ne soit pas demandé, explique d'où vient le motif hydroxyalkyle indispensable à l'étape III. La formation du carbonyle et l'oxydation **ultérieure** de Pd(0) sont deux événements distincts.
@@ -657,7 +736,13 @@ Pour convertir un alcène en composé carbonylé à même nombre d'hydrogènes, 
 
 $$\boxed{\mathbf{6}+\tfrac12\,\mathrm{O_2}\longrightarrow\mathbf{7}}.$$
 
-Par exemple, un motif écrit $\mathrm{X-CH=CH-Y}$ donne pour l'une des régiochimies $\mathrm{X-C(=O)-CH_2-Y}$. C'est l'alcène de la chaîne qui est transformé dans 7, non le carbone déjà lié aux trois oxygènes de l'orthoester. Le bilan global ne signifie pas que le dioxygène attaque directement le carbone : l'étape de formation de C–O fait intervenir l'eau.
+Pour l'alcène terminal du cycle modèle (schéma 2), le bilan est
+
+$$\mathrm{R^3-CH=CH_2}+\tfrac12\,\mathrm{O_2}\longrightarrow\mathrm{R^3-C(=O)-CH_3}.$$
+
+Dans **6**, l'alcène est interne. Si $R$ désigne le reste du squelette de 6, l'oxydation du schéma 1 transforme la chaîne $\mathrm{R-CH_2-CH=CH-CH_3}$ en $\mathrm{R-CH_2-CH_2-C(=O)-CH_3}$ dans **7**.
+
+L'eau apporte l'oxygène de la cétone à l'étape II. Le dioxygène régénère Pd(II) à l'étape VI.
 
 ### Q45
 > [!INDICATION]
@@ -665,11 +750,11 @@ Par exemple, un motif écrit $\mathrm{X-CH=CH-Y}$ donne pour l'une des régiochi
 
 #### Solution
 
-La réaction sur un alcène dissymétrique n'impose pas nécessairement une régiosélectivité totale. Si 7 contient $\mathrm{X-C(=O)-CH_2-Y}$ à la place de $\mathrm{X-CH=CH-Y}$ dans 6, l'autre orientation place le OH initial sur le carbone du côté Y. Après les étapes au palladium, on obtient
+Dans l'autre orientation de l'addition de l'eau, le groupe OH se fixe sur le carbone vinylique le plus proche du squelette cyclique. C'est ce carbone qui devient carbonylé. Avec $R$ défini à la Q44, le produit minoritaire est donc la **cétone de position** qui porte la chaîne
 
-$$\boxed{\mathrm{X-CH_2-C(=O)-Y}}.$$
+$$\boxed{\mathrm{R-CH_2-C(=O)-CH_2-CH_3}}.$$
 
-C'est une description structurale par modification locale : conserver tout l'orthoester et **placer le carbonyle sur l'autre carbone de la double liaison oxydée**, en saturant son voisin. Pour un alcène terminal écrit avec $\mathrm{Y=H}$, le concurrent de la méthylcétone est $\mathrm{X-CH_2-CHO}$ ; pour deux substituants carbonés, le concurrent est une cétone de position. Il faut les traits de la chaîne de 6 pour choisir visuellement entre ces deux écritures développées, mais c'est la même inversion de régiochimie.
+Le reste du squelette orthoester est conservé.
 
 ### Q46
 > [!INDICATION]
