@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité cinéma-audiovisuel du 20 mars 2023 dure **3 h 30**. Le sujet compte cinq pages. La calculatrice et le dictionnaire sont interdits. La **première partie, obligatoire et notée sur 10 points**, porte sur un extrait de *Secret Beyond the Door* (*Le Secret derrière la porte*, Fritz Lang, 1947), de 01:12:29 à 01:15:53. Dans la **seconde partie, également notée sur 10 points**, vous choisissez le sujet A, qui demande une réécriture parodique avec note d’intention et éléments visuels et sonores, ou le sujet B, qui demande un essai sur les références culturelles européennes à partir du film et de quatre documents. Le guide propose un plan possible pour chaque travail.
 
-L’extrait de 3 min 24 s appelle une analyse de ce que le cadre, la lumière, le son et le montage font éprouver. Le texte du sujet fournit le minutage et le dossier de l’essai. Le PDF local donne aussi accès aux quatre photogrammes de la page 5. L’enchaînement des plans, les bornes de l’action et la bande-son de la première partie demandent la projection de l’extrait.
+L’extrait de 3 min 24 s appelle une analyse de ce que le cadre, la lumière, le son et le montage font éprouver. Les quatre photogrammes de la page 5 sont destinés à l’essai. Pour la première partie et le sujet A, distinguez la découverte de la chambre VII, qui précède le passage, de la fuite de Celia, qui en est le sujet.
 
 Sur les 210 minutes, vous pouvez consacrer 90 minutes à la première partie, visionnages compris, 15 minutes au choix et au brouillon de la seconde, 90 minutes à sa rédaction et 15 minutes à la relecture. Pour effectuer votre choix, esquissez soit un renversement que vous pouvez montrer et faire entendre, soit deux rapports précis entre une référence européenne et une scène du film. Cherchez d’abord vos exemples, puis ouvrez les indications.
 
@@ -24,11 +26,11 @@ Sur les 210 minutes, vous pouvez consacrer 90 minutes à la première partie, vi
 
 #### Solution
 
-L’énoncé demande une **analyse précise et argumentée**. Situez brièvement le passage dans la situation de Celia, qui découvre chez Mark des pièces reconstituant des lieux associés à des meurtres et un accès qu’il garde fermé. Le contexte fourni par les documents 2 et 3 permet d’en tirer une hypothèse de lecture autour de l’accès au secret. La projection permettrait de déterminer qui occupe le cadre et qui conduit l’action aux deux bornes, puis de retenir les moments qui étayent cette hypothèse. Les images de la page 5 servent de points de comparaison pour les procédés décrits dans le dossier de l’essai.
+L’énoncé demande une **analyse précise et argumentée**. Celia a déjà reconnu dans la chambre VII la copie de sa propre chambre parmi les décors de crimes collectionnés par Mark. Elle craint désormais pour sa vie. Délimitez l’action étudiée en suivant son trajet depuis la porte ouverte de la chambre de Don Ignacio jusqu’à la rencontre dans la brume. À chacune de ces bornes, qu’est-ce que l’image permet réellement d’identifier ?
 
 **Rappel de cours.** Le *champ* est ce que l’image montre. Le *hors-champ* est l’espace qui le prolonge et que le film nous fait supposer, par exemple par un regard ou un bruit. Un *surcadrage* est un cadre visible à l’intérieur du cadre de l’image, tel un chambranle, une arcade ou un miroir. On peut observer comment ce second cadre sélectionne une partie du lieu et règle la circulation du regard.
 
-Au premier visionnage, relevez au brouillon la situation initiale, l’événement qui modifie le savoir ou l’attente, puis l’état final. Identifiez le personnage dont la perception oriente le passage. Si le point de vue change, relevez à quel moment et par quel moyen, par exemple une modification du cadre, un changement de voix ou un passage vers un souvenir. Au visionnage suivant, retenez deux ou trois moments assez distincts pour soutenir une démonstration. Une notation brève peut associer un repère dans l’action, le fait d’image ou de son et son effet. Ainsi, dans l’image du couloir du document 4, la figure éclairée au fond et les ouvertures successives rendent immédiatement perceptible une distance à parcourir. La durée de la prise de vue et un éventuel déplacement de la figure permettraient de préciser la manière dont le film fait éprouver cette distance.
+Au premier visionnage, relevez au brouillon la situation initiale, l’événement qui modifie le savoir ou l’attente, puis l’état final. Identifiez le personnage dont la perception oriente le passage. Si le point de vue change, relevez à quel moment et par quel moyen, par exemple une modification du cadre, un changement de voix ou un passage vers un souvenir. Au visionnage suivant, retenez deux ou trois moments assez distincts pour soutenir une démonstration. Une notation brève peut associer un repère dans l’action, le fait d’image ou de son et son effet. Par exemple, quand Celia est dans le jardin, la plongée à travers la fenêtre la montre d’en haut, à distance, entre les rideaux. La position de la caméra peut nous donner le sentiment de l’épier. Il reste à distinguer cette impression de ce que le film établit sur l’identité d’un éventuel observateur.
 
 ### Problématique
 
@@ -37,69 +39,69 @@ Au premier visionnage, relevez au brouillon la situation initiale, l’événeme
 
 #### Solution
 
-**Comment Lang fait-il du passage d’un seuil une épreuve du regard qui met en jeu la sécurité de Celia ?**
+**Comment Lang fait-il de la fuite de Celia une épreuve du regard pour l’héroïne et pour le spectateur ?**
 
-L’ouverture d’une porte peut procurer un renseignement et rendre celui qui entre plus vulnérable. Ce double effet articule un enjeu de récit et des choix de mise en scène. Si la projection fait ressortir un changement de point de vue, on peut aussi demander comment le passage distribue le savoir entre le personnage qui cherche, celui qui cache et le spectateur. Dans les deux cas, la réponse dépend de faits repérés entre 01:12:29 et 01:15:53.
+Celia cherche d’abord à voir sans être vue. Lorsqu’elle s’enfuit, la caméra nous place tour à tour près d’elle et à distance, comme si nous la guettions. Cette variation permet de poser une seconde question. Comment Lang nous amène-t-il à prêter une identité à une silhouette dont nous ne distinguons pas le visage ?
 
 ### Plan détaillé
 
-Le plan articule les obstacles matériels, l’accès sensible à l’espace et la signification de la découverte. Il suit les effets de mise en scène que les documents permettent de dégager. Au visionnage, vérifiez l’ordre des événements et choisissez, pour chaque idée, un moment de l’extrait qui permet de l’établir.
+Le plan suit les changements de direction de Celia. Elle s’écarte de la chambre éclairée, monte puis redescend l’escalier et enfin s’égare dans le jardin. À chaque étape, rapprochez un déplacement du personnage d’un choix de cadrage ou de son qui modifie notre perception du danger.
 
-#### Partie I — Le lieu règle l’accès à l’information
+#### Partie I — De la curiosité à la peur d’être vue
 
 > [!INDICATION]
-> Repérez un objet ou un obstacle qui donne au personnage la possibilité d’aller plus loin. Examinez le temps qui sépare son apparition de son effet.
+> Comparez ce que la lumière permet de voir et ce qu’elle risque de révéler. Quelle part de la présence du poursuivant le son suffit-il à faire exister ?
 
 ##### Solution
 
-- **I.1 — Un espace donné à voir par morceaux.** La collection de Mark installe un régime de visite. Montrer des pièces choisies et tenir une porte fermée, c’est décider à la fois de ce que les autres peuvent connaître et de ce qui les intrigue. Au visionnage, relevez la place du seuil ou de toute autre limite qui retarde l’accès à une information. Situez-la dans le cadre par rapport au personnage. Un battant dominant le cadre et une porte reculée au fond d’un couloir donneraient deux formes différentes au même obstacle.
-- **I.2 — L’objet permet le geste et crée l’attente.** La petite clé isolée sur une paume dans le document 4 suffit à rendre imminente la possibilité d’une ouverture. L’échelle de plan donne du poids à un détail que l’œil pourrait autrement négliger. Dans l’extrait, cherchez le geste ou l’objet qui fait attendre une conséquence. Déterminez si le montage donne aussitôt cette conséquence ou maintient l’attente le temps d’une hésitation, d’une écoute ou d’un déplacement.
-- *Transition.* À mesure que l’accès devient possible, il faut encore distinguer ce que donnent à voir le cadre et la lumière.
+- **I.1 — La porte ouverte.** Un rectangle de lumière se détache sur le couloir sombre. Celia reconnaît la chambre de Don Ignacio et se plaque contre le mur. L’ouverture attire son regard, puis l’expose au regard de l’autre. L’ombre, qui gênait l’enquête de Celia, lui sert maintenant à se dissimuler.
+- **I.2 — Un poursuivant vu par fragments.** Le bruit des pas prolonge la présence de Mark hors champ. Pendant que Celia se débat avec la grille, nous avons le temps de craindre qu’il ne la rattrape. Le plan qui isole ensuite ses chaussures et le pan d’écharpe traînant à côté indique sa progression et laisse son visage hors du cadre.
+- *Transition.* À la menace d’un homme dont on ne voit que les pieds succède la surprise d’une silhouette immobile en haut de l’escalier.
 
-#### Partie II — Le cadre fait éprouver la visibilité partielle
+#### Partie II — Dans l’escalier, un secours et une nouvelle alerte
 
 > [!INDICATION]
-> Distinguez ce que le personnage semble chercher dans l’espace et ce qui attire votre propre regard. Appuyez-vous sur une position, une ouverture ou une zone éclairée.
+> Comparez la montée et la descente. Dans chaque sens, relevez ce qui interrompt le mouvement et ce que fait alors entendre la voix des personnages.
 
 ##### Solution
 
-- **II.1 — La profondeur devient une épreuve.** Dans l’image du couloir du document 4, l’emboîtement des ouvertures maintient la figure au loin. La succession de zones claires et sombres rend le trajet perceptible par fragments. C’est un exemple de surcadrage à rapprocher des observations de Moussaoui sur les couloirs de l’hacienda et de la demeure des Lamphere. Le cadre peut ainsi faire de la traversée d’un espace connu une exploration incertaine.
-- **II.2 — La distribution des regards règle le suspense.** Moussaoui relève que les cercles de la lampe de Celia isolent des portions de l’espace. L’éclairage devient mobile avec celle qui le dirige. Au visionnage, relevez qui est le premier à percevoir le détail décisif, puis comment le film fait connaître cette perception. Un plan de l’objet suivi d’une réaction laisse au public le temps d’identifier l’indice. Un visage vu d’abord peut faire attendre ce que le personnage vient d’apercevoir. Un raccord de regard relie un personnage regardant à l’objet ou à l’espace visé. La présence de la lampe et l’ordre exact des plans entre les bornes se vérifient sur la séquence.
-- *Transition.* Reste à comprendre pourquoi ce qui devient visible peut continuer d’inquiéter.
+- **II.1 — L’arrêt au palier.** La caméra suit Celia de dos dans l’escalier. À l’apparition d’une silhouette, Celia recule et la caméra marque une pause. La lumière permet de reconnaître Miss Robey. Sa voix et ses gestes démentent la première impression de danger. Après une longue course presque sans paroles, le dialogue prépare le départ de Celia pour la gare. La clé de la voiture que lui donne Miss Robey inverse la fonction de celle de la chambre VII. Cette fois, il s’agit de sortir.
+- **II.2 — L’écharpe au bas des marches.** Avant la descente, un bref panoramique orienté vers le bas s’arrête. Cette vue subjective épouse l’hésitation de Celia. Lorsqu’elle trouve l’écharpe, elle énonce les prénoms de Constancia, Maria et Isabella. Rappelez en une phrase la visite au cours de laquelle Mark a évoqué ces trois victimes de Don Ignacio. La répétition des prénoms associe un détail présent à un récit passé. Le spectateur peut imaginer que Celia va allonger la liste.
+- *Transition.* La sortie de la maison semble offrir une issue. Voyons de quel point de vue le film nous la montre.
 
-#### Partie III — La découverte engage la place de Celia dans le récit
+#### Partie III — Dans le jardin, le spectateur complète ce qu’il ne voit plus
 
 > [!INDICATION]
 > Cherchez le moment où un détail acquiert un autre sens. Écoutez aussi ce qui, à cet instant, peut orienter l’interprétation du spectateur.
 
 ##### Solution
 
-- **III.1 — Le familier peut prendre valeur de menace.** Dans le récit, le double de la chambre de Celia rapproche sa vie des scènes reconstituées par Mark. Connaître la forme du lieu aide à envisager le danger qu’il recèle. Cet enjeu fournit un axe pour observer, à la projection, les indices rendus reconnaissables et la manière dont le film fait place à une réaction, à une attente ou à une nouvelle question.
-- **III.2 — Le son et la durée modulent l’interprétation.** Vérifiez quand commencent et finissent les sons que vous retenez, et si leur source est reconnaissable. Une source entendue avant d’être vue peut annoncer une présence ou prolonger l’incertitude. L’arrêt d’un bruit peut ramener l’attention sur un geste. Le rapport entre le premier indice, son éventuelle confirmation et la dernière image de la séquence permet de formuler une conclusion portant sur ce que le spectateur a appris ou redoute encore.
+- **III.1 — Un regard depuis la maison.** La plongée à travers la fenêtre fait des rideaux un surcadrage autour de Celia en fuite. Nous occupons un instant la place d’un guetteur. La caméra revient ensuite à hauteur de Celia. Les arbres se détachent sur la brume mais la voiture reste introuvable. Aux lignes nettes qui découpaient l’intérieur succède un espace ouvert dont il est impossible de mesurer la profondeur.
+- **III.2 — Une seconde apparition.** Une silhouette masculine se précise dans la brume et la musique de Miklós Rózsa s’interrompt. Sur le palier, l’éclairage et le dialogue avaient permis d’identifier Miss Robey. Ici, le cri de Celia et le fondu au noir laissent la rencontre en suspens. L’ellipse consiste à soustraire au spectateur une partie de l’action. La peur nous porte à reconnaître Mark et à imaginer une agression, sans que l’extrait confirme l’une ou l’autre hypothèse.
 
 ### Références et exemples
 
-| Appui | Ce qu’il permet d’établir | Point à observer dans l’extrait |
+| Moment de l’extrait | Indice à relever | Interprétation |
 | --- | --- | --- |
-| Bernard Eisenschitz, *Fritz Lang au travail* (2012), document 2 | La chambre interdite donne à l’épouse une place de spectatrice impliquée par la mise en scène du mari. | Qui organise l’accès à l’information et qui le modifie ? |
-| Nedjma Moussaoui, *Fritz Lang, Le Secret derrière la porte* (2022), document 3 | Dans les couloirs du film, les surcadrages et le faisceau de la lampe font sentir l’errance. | Quels éléments du décor et de l’éclairage règlent la visibilité dans le passage ? |
-| La clé et le couloir dans le document 4 | Un détail isolé appelle un geste. Une figure lointaine donne la mesure d’une profondeur. | Quel passage d’une échelle à l’autre ou quel rapport de profondeur produit un effet comparable ? |
+| Couloir et grille | Des pas audibles hors champ, puis un cadrage limité au bas du corps | La présence de Mark reste sensible même lorsque la caméra suit Celia. |
+| Escalier | Une clé pour partir, puis le retour de l’écharpe | Le geste secourable de Miss Robey et le souvenir des victimes de Don Ignacio font alterner répit et alarme. |
+| Jardin | Plongée depuis la maison, puis silhouette indistincte et cri | Celia paraît surveillée. Le spectateur est tenté de confondre ce qu’il redoute avec ce qu’il a vu. |
 
 ### Introduction et conclusion rédigées
 
 > [!INDICATION]
-> Reliez l’interdit à la situation de Celia dès l’ouverture de votre copie. À la fin, reprenez les effets de mise en scène qui permettent de répondre à votre question.
+> Situez la découverte de la chambre VII par rapport à la fuite. Revenez, pour conclure, sur la différence entre les indices donnés au spectateur et ce qu’il en déduit.
 
 #### Solution
 
-**Introduction.** Dans *Le Secret derrière la porte*, Celia découvre que la demeure de son mari, Mark Lamphere, abrite une collection de pièces liées à des meurtres. La chambre qu’il tient fermée concentre les questions que pose cette collection. Pourquoi recueillir de pareils décors ? Quel rapport cette pièce entretient-elle avec la vie du couple ? Cet enjeu donne un axe de lecture au passage proposé. Il invite à examiner comment le décor organise l’attente, comment la lumière règle l’accès à ce que voit Celia et comment l’espace peut devenir l’expression d’une peur.
+**Introduction.** Dans *Le Secret derrière la porte*, Celia découvre que la demeure de son mari, Mark Lamphere, abrite une collection de pièces liées à des meurtres. Dans la chambre VII, elle vient de reconnaître la copie de sa propre chambre. Elle se croit la prochaine victime. Or la porte qui retient maintenant son attention est ouverte. De la lumière qui s’en échappe au noir qui accompagne le cri final, Lang nous fait partager la peur de Celia en jouant sur ce que nous croyons voir.
 
-**Conclusion.** La puissance du lieu tient à la relation que Lang établit entre le droit d’entrer, la possibilité de voir et le risque de se reconnaître concernée par ce que l’on découvre. La maison fournit les obstacles matériels de l’enquête et donne une forme à l’inquiétude de Celia. Le franchissement du seuil engage ainsi la place de l’héroïne dans la mise en scène préparée par Mark.
+**Conclusion.** À mesure que Celia s’éloigne de la chambre interdite, le spectateur est de plus en plus tenté de voir le crime qu’elle y a imaginé. Les pas, l’écharpe et la silhouette semblent former une suite de preuves. En nous laissant sur un cri, Lang révèle combien notre attente suffit à donner à une forme indistincte le visage du mari.
 
 ### Pièges à éviter
 
 > [!PIEGE]
-> Une formule telle que *la scène est angoissante* laisse l’essentiel à démontrer. Associez un effet à une configuration précise du cadre, à une durée ou à un son repérable. Les photogrammes du dossier servent à exercer cette lecture. La succession des plans se vérifie sur l’extrait.
+> Une formule telle que *la scène est angoissante* laisse l’essentiel à démontrer. Associez un effet à une configuration précise du cadre, à une durée ou à un son repérable. Évitez aussi d’affirmer que Mark surgit dans la brume. Le spectateur peut le croire à cet instant. C’est plus tard seulement que Celia raconte avoir rencontré Bob.
 
 ### Bilan
 
@@ -114,61 +116,61 @@ Pour commenter un seuil, relevez ce qui le signale, ce que l’attente rend perc
 
 #### Solution
 
-Il s’agit de proposer un **traitement parodique de l’extrait**, sous la forme d’une note d’intention accompagnée d’éléments visuels et sonores. Les repères documentés ici sont le secret domestique, l’approche d’un espace interdit, les ouvertures emboîtées et la visibilité fragmentaire. La proposition retient ces motifs et construit une variation sur la reconnaissance de la chambre. Avec l’extrait projeté, relevez en priorité la situation de départ, le moment où l’attente change de nature et l’état final. Ces trois repères permettent d’ajuster la version parodique à la progression précise de la séquence.
+Il s’agit de proposer un **traitement parodique de l’extrait**, sous la forme d’une note d’intention accompagnée d’éléments visuels et sonores. Reprenez le trajet de Celia depuis la chambre de Don Ignacio, l’arrêt auprès de Miss Robey et la rencontre dans le jardin. La proposition conserve aussi deux sons qui rythment la fuite, les pas et le cri. Elle en change la source pour faire rire.
 
 **Rappel de cours.** Une parodie imite des traits reconnaissables d’une œuvre ou d’un genre et modifie leur effet. Le comique de décalage exploite l’écart entre l’attente créée et le résultat offert. Ici, l’échelle des plans, l’éclairage et le rythme peuvent préparer un retournement au même titre qu’une réplique. La note d’intention expose ce que le spectateur doit éprouver au fil de la scène. Le découpage indique comment la prise de vue, le jeu, le montage et le son produisent cet effet.
 
 ### Problématique
 
 > [!INDICATION]
-> À quoi le public doit-il croire avant l’ouverture ? Décidez du premier détail qui lui permettra de relire cette attente sur un mode comique.
+> Quel son de la poursuite pourrait faire rire à la seconde écoute ? Cherchez comment préparer le spectateur à ce changement de sens sans lui livrer la chute.
 
 #### Solution
 
-**Comment garder la tension de la chambre interdite jusqu’au moment où elle prend la forme d’une absurde visite guidée ?**
+**Comment transformer la fuite de Celia en une absurde visite guidée et faire renaître la peur au moment où une silhouette surgit de la brume ?**
 
-La pièce reste un double de la chambre de Celia. Le cordon, l’éclairage uniforme et le commentaire de Mark en font une chambre témoin. Tout a été réglé, y compris l’inclinaison d’un abat-jour. Le comique dépend du soin disproportionné que Mark apporte à ce détail et du jeu de Celia, qui réagit comme l’occupante d’une chambre ordinaire. La découverte conserve ainsi l’enjeu de savoir qui dispose du lieu.
+Mark commente sa collection de chambres comme un guide. Prolongeons ce trait du film en imaginant qu’il a aussi enregistré une visite sonore. La fuite de Celia fait partie du parcours. L’audioguide permet de faire entendre deux fois le même bruit, une fois comme un signe de danger, une autre fois comme une curiosité de musée.
 
 ### Note d’intention
 
 > [!INDICATION]
-> Choisissez un détail de la première chambre que le public pourra reconnaître dans la seconde. Prévoyez pour chacun des deux lieux un geste de Celia qui donne à ce détail une fonction différente.
+> Repérez les gestes de Miss Robey sur le palier. Quel accessoire pourrait-elle remettre à Celia aussi naturellement que la clé de la voiture ?
 
 > [!INDICATION]
-> Fixez le moment où change le régime sonore. Quelle durée laissez-vous entre le bruit de l’ouverture et la première parole ?
+> Fixez le moment où l’image cesse de renseigner le spectateur sur l’origine d’un son. Quand lui rendrez-vous cette information ?
 
 #### Solution
 
-**La Chambre témoin.** Je voudrais que l’ouverture engage d’abord le public à partager la prudence de Celia. Dans sa chambre, elle redresse un abat-jour machinalement et s’en va. Le déplacement qui suit donne un autre poids à chacun de ses gestes. Vue depuis le fond du couloir, Celia apparaît derrière deux ouvertures successives. Sa lampe glisse sur les murs jusqu’à rendre lisible le chiffre VII. Le bruit des pas s’arrête et la note grave persiste jusqu’à la rotation de la clé. Au déclic, je tiens un court silence. Sur le visage de Celia, l’effet de la lumière indique que le battant commence à céder.
+**La Fin de la visite.** Je voudrais que le spectateur se laisse prendre deux fois au même piège. Je garde le noir et blanc contrasté, la lumière qui vient de la chambre de Don Ignacio et la fuite de Celia vers la grille. Du poursuivant je ne montre que les chaussures et un bout d’écharpe. Je fais entendre trois pas selon un rythme facile à reconnaître, deux coups rapprochés et un troisième qui se fait attendre.
 
-L’intérieur prend la netteté d’une salle d’exposition. Un éclairage diffus aplatit les ombres. Le lit, le chevet et le fauteuil sont accessibles au regard depuis le seuil. Le cordon donne tout de suite la mesure du règlement imposé à un lieu pourtant intime. Un claquement bref annonce la voix enregistrée de Mark, qui accueille le visiteur avec un sérieux égal devant le lit et devant la lampe. Quand la voix lui demande d’apprécier l’abat-jour penché, le retour au cadrage du premier plan donne à Celia comme au spectateur le temps de reconnaître le détail. Le décor que la voix célèbre est celui dans lequel elle vient de faire un geste banal.
+Quand Celia arrive en haut de l’escalier, Miss Robey lui passe son manteau et lui tend la clé de la voiture avec un audioguide. Je veux que la comédienne accomplisse ces gestes avec le même sérieux. En gros plan, Celia presse le bouton de lecture. La voix enregistrée de Mark présente les pas du maître de maison. Le petit haut-parleur reproduit leur rythme avec un son grêle. Dans l’escalier, l’écharpe est devenue un cordon de musée que Celia enjambe en dépit du règlement énoncé par la voix.
 
-Celia joue d’abord la surprise, puis une décision tranquille. Elle enjambe le cordon, redresse la lampe et s’assied. La voix continue sur son rythme régulier et demande finalement de laisser la pièce en l’état. Je tiens le dernier plan jusqu’au froissement de la page qu’elle tourne. Le premier temps de silence portait l’attente d’un danger. Le dernier laisse entendre le très petit geste par lequel elle dispose de la chambre. Le film passe ainsi d’une exploration haletante à une reprise d’usage, accomplie avec le plus grand calme.
+Dans le jardin, je redonne toute sa force à la musique de poursuite. La brume masque l’homme qui s’avance, puis le noir masque la réaction de Celia. Le cri semble venir d’elle. Pour détromper le public, je reprends le cadrage de l’audioguide. Celia fait rejouer le cri, rend l’appareil à la main tendue et juge la qualité de l’imitation. Son calme achève de retourner le rapport de force. Mark avait prévu jusqu’au cri de sa victime. C’est elle qui commente la visite pour finir.
 
 ### Fragment de découpage
 
 > [!INDICATION]
-> Réservez un plan à la reconnaissance de l’objet et un autre à la décision qui s’ensuit. Dans la colonne son, précisez quand le public peut comprendre d’où vient la voix.
+> Préparez le retour d’un même cadrage. Dans la colonne son, notez ce qui reste identique d’une écoute à l’autre et ce qui permet de situer la source du bruit.
 
 #### Solution
 
 | Plan | Cadre et action dans la réécriture | Bande-son proposée |
 | --- | --- | --- |
-| 1 · 6 s | Plan rapproché, légèrement de biais. Dans sa chambre, Celia redresse de la main un abat-jour penché vers la droite. Elle sort. | Tissu, premiers pas. |
-| 2 · 9 s | Plan d’ensemble bas et fixe. Deux chambranles s’emboîtent. Le faisceau de Celia descend sur les boiseries et s’arrête sur le chiffre VII. | Pas espacés avec résonance du couloir, entrée progressive d’une note grave. |
-| 3 · 7 s | Gros plan. La clé entre, tourne, s’immobilise. | Un déclic met fin à la note. Maintenir un temps de silence. |
-| 4 · 6 s | Plan rapproché. Celia écoute, puis pousse le battant. La lumière intérieure gagne son visage. | Grincement bref de la porte. |
-| 5 · 8 s | Plan d’ensemble depuis le seuil. Un cordon bas longe le lit et le chevet. Celia observe la pièce éclairée uniformément. | Claquement sec, puis voix très posée de Mark. « Bienvenue dans la chambre de Madame. » |
-| 6 · 8 s | Même orientation et même échelle qu’au chevet du premier plan. L’abat-jour penche vers la droite. Un bref déplacement découvre le haut-parleur. | « Remarquez l’inclinaison de l’abat-jour. » La voix est localisée au chevet. |
-| 7 · 9 s | Plan moyen latéral. Celia franchit le cordon, corrige l’inclinaison, s’installe dans le fauteuil et prend le livre posé à côté. | Pas, léger grincement du fauteuil. |
-| 8 · 7 s | Plan rapproché fixe. Celia ouvre le livre et tourne une page après avoir entendu la fin du message. | « Prière de laisser la pièce en l’état. » Extinction de la voix, puis froissement de la page. |
+| 1 · 6 s | Plan d’ensemble fixe. La lumière de la chambre de Don Ignacio découpe une bande claire dans le couloir. Celia se plaque au mur, puis fuit vers la grille. | Le souffle de Celia, puis le grincement de la grille. |
+| 2 · 9 s | Au ras du sol, des chaussures vernies avancent, une écharpe traîne à côté. Les chaussures s’arrêtent devant la grille qui vient de se refermer. | Au claquement de la grille répondent trois pas très nets, deux rapprochés, le dernier après un temps. La course de Celia se poursuit hors champ. |
+| 3 · 7 s | Travelling arrière devant Celia qui monte l’escalier. Arrêt sur le palier. Miss Robey surgit, lui passe un manteau et lui tend une clé et un audioguide. | Souffle court de Celia. Miss Robey, très calme, lui dit « La voiture est dans le jardin. » |
+| 4 · 6 s | Gros plan en plongée sur l’audioguide dans la paume de Celia. Elle presse le bouton de lecture. | Déclic, puis voix enregistrée de Mark. « Les pas du maître de maison. » Les trois pas du début reviennent, plus grêles. |
+| 5 · 8 s | Plan moyen latéral. Au bas de l’escalier, l’écharpe est tendue entre deux potelets. Celia l’enjambe sans ralentir et ouvre la porte. | « Prière de ne pas franchir le cordon. » La musique de poursuite démarre. |
+| 6 · 8 s | Plongée à travers la fenêtre. Celia court entre les arbres. Le brouillard l’engloutit. | Les cordes accélèrent. Les pas s’éloignent. |
+| 7 · 9 s | À hauteur de Celia. Elle se retourne. Une silhouette surgit de la brume, la main tendue. Fondu au noir avant que l’on puisse voir la réaction de Celia. | Coupure de la musique. Un cri aigu éclate sur le noir, suivi d’un déclic. |
+| 8 · 7 s | Même gros plan en plongée qu’au plan 4. Celia appuie sur la touche « Réécouter », puis dépose l’audioguide dans la main tendue. | Reprise à l’identique du cri et du déclic. Celia, hors champ, d’une voix égale, dit « Je ne crie pas du tout comme ça. » |
 
-Les huit plans donnent environ une minute à la découverte et à sa chute. Le chevet revient à la même échelle pour que le rapprochement soit lisible immédiatement. L’enregistrement est audible par Celia. Le plan 6 en confirme la provenance à l’intérieur de la pièce. La note grave appartient à la musique ajoutée. La coupure qui l’interrompt et le changement d’éclairage marquent ensemble l’arrivée dans un autre registre.
+Les huit plans durent une minute. Au plan 4, le gros plan et le déclic identifient l’appareil qui reproduit les trois pas. Aux plans 7 et 8, le noir retarde cette identification pour le cri. Le même déclic et le retour au cadrage du plan 4 permettent au spectateur de comprendre la plaisanterie avant que Celia parle. La musique ajoutée, elle, s’est interrompue dès l’apparition de la silhouette.
 
 ### Pièges à éviter
 
 > [!PIEGE]
-> Une succession de répliques drôles laisse en suspens le travail de réécriture de l’image. Donnez à la chute une préparation visible et audible. Vérifiez sur votre découpage que le public a reconnu l’abat-jour avant que Celia refasse le geste qui lui est associé.
+> Une succession de répliques drôles laisse en suspens le travail de réécriture de l’image. Donnez à la chute une préparation visible et audible. Un plan où Celia crierait visiblement contredirait l’effet recherché. Le fondu doit préserver le doute sur l’origine du cri.
 
 ### Bilan
 
@@ -279,4 +281,4 @@ Pour traiter un transfert culturel, partez d’un motif ou d’un procédé rep�
 
 ## Bilan
 
-Le seuil relie les trois travaux. Pour l’analyse, observez comment un cadre, un son ou un changement de durée équilibre l’attente et la révélation. Pour la réécriture, déterminez à quel moment ce même équilibre peut devenir comique et donnez-lui une réalisation précise. Pour l’essai, comparez les fonctions de la porte, de la clé ou du décor dans les œuvres et les genres qui les font circuler. À revoir en priorité pour un sujet voisin, le surcadrage, le raccord de regard, le rapport entre un son et sa source, et le rôle du point de vue dans le mélodrame gothique.
+Le seuil relie les trois travaux. Pour l’analyse, observez comment le cadrage et le son amènent à imaginer ce qui échappe au regard. Pour la réécriture, déterminez à quel moment cette incertitude peut devenir comique et donnez-lui une réalisation précise. Pour l’essai, comparez les fonctions de la porte, de la clé ou du décor dans les œuvres et les genres qui les font circuler. À revoir en priorité pour un sujet voisin, le surcadrage, la vue subjective, le rapport entre un son et sa source, et le rôle du point de vue dans le mélodrame gothique.
