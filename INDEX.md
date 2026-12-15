@@ -5367,6 +5367,18 @@
 | 2008 | X-ENS | PC | Espagnol | [md](2008/x/x_pc_espagnol_2008/brut.md) | [md](2008/x/x_pc_espagnol_2008/guide.md) |
 | 2009 | X-ENS | PC | Espagnol | [md](2009/x/x_pc_espagnol_2009/brut.md) | [md](2009/x/x_pc_espagnol_2009/guide.md) |
 | 2010 | X-ENS | PC | Espagnol | [md](2010/x/x_pc_espagnol_2010/brut.md) | [md](2010/x/x_pc_espagnol_2010/guide.md) |
+| 2005 | X-ENS | PC | Français | [md](2005/x/x_pc_francais_2005/brut.md) | [md](2005/x/x_pc_francais_2005/guide.md) |
+| 2006 | X-ENS | PC | Français | [md](2006/x/x_pc_francais_2006/brut.md) | [md](2006/x/x_pc_francais_2006/guide.md) |
+| 2007 | X-ENS | PC | Français | [md](2007/x/x_pc_francais_2007/brut.md) | [md](2007/x/x_pc_francais_2007/guide.md) |
+| 2008 | X-ENS | PC | Français | [md](2008/x/x_pc_francais_2008/brut.md) | [md](2008/x/x_pc_francais_2008/guide.md) |
+| 2009 | X-ENS | PC | Français | [md](2009/x/x_pc_francais_2009/brut.md) | [md](2009/x/x_pc_francais_2009/guide.md) |
+| 2010 | X-ENS | PC | Français | [md](2010/x/x_pc_francais_2010/brut.md) | [md](2010/x/x_pc_francais_2010/guide.md) |
+| 2005 | X-ENS | PC | Italien | [md](2005/x/x_pc_italien_2005/brut.md) | [md](2005/x/x_pc_italien_2005/guide.md) |
+| 2006 | X-ENS | PC | Italien | [md](2006/x/x_pc_italien_2006/brut.md) | [md](2006/x/x_pc_italien_2006/guide.md) |
+| 2007 | X-ENS | PC | Italien | [md](2007/x/x_pc_italien_2007/brut.md) | [md](2007/x/x_pc_italien_2007/guide.md) |
+| 2008 | X-ENS | PC | Italien | [md](2008/x/x_pc_italien_2008/brut.md) | [md](2008/x/x_pc_italien_2008/guide.md) |
+| 2009 | X-ENS | PC | Italien | [md](2009/x/x_pc_italien_2009/brut.md) | [md](2009/x/x_pc_italien_2009/guide.md) |
+| 2010 | X-ENS | PC | Italien | [md](2010/x/x_pc_italien_2010/brut.md) | [md](2010/x/x_pc_italien_2010/guide.md) |
 | 2011 | X | PC | Physique A | [md](2011/x/x_pc_physique-a_2011/brut.md) | [md](2011/x/x_pc_physique-a_2011/guide.md) |
 | 2013 | X | PC | Physique A | [md](2013/x/x_pc_physique-a_2013/brut.md) | [md](2013/x/x_pc_physique-a_2013/guide.md) |
 | 2014 | X | PC | Physique A | [md](2014/x/x_pc_physique-a_2014/brut.md) | [md](2014/x/x_pc_physique-a_2014/guide.md) |
@@ -5382,9 +5394,21 @@
 | 2024 | X | PC | Physique A | [md](2024/x/x_pc_physique-a_2024/brut.md) | [md](2024/x/x_pc_physique-a_2024/guide.md) |
 | 2025 | X | PC | Physique A | [md](2025/x/x_pc_physique-a_2025/brut.md) | [md](2025/x/x_pc_physique-a_2025/guide.md) |
 | 2026 | X | PC | Physique A | [md](2026/x/x_pc_physique-a_2026/brut.md) | [md](2026/x/x_pc_physique-a_2026/guide.md) |
+| 2005 | X-ENS | PC | Portugais | [md](2005/x/x_pc_portugais_2005/brut.md) | [md](2005/x/x_pc_portugais_2005/guide.md) |
+| 2006 | X-ENS | PC | Portugais | [md](2006/x/x_pc_portugais_2006/brut.md) | [md](2006/x/x_pc_portugais_2006/guide.md) |
+| 2007 | X-ENS | PC | Portugais | [md](2007/x/x_pc_portugais_2007/brut.md) | [md](2007/x/x_pc_portugais_2007/guide.md) |
+| 2008 | X-ENS | PC | Portugais | [md](2008/x/x_pc_portugais_2008/brut.md) | [md](2008/x/x_pc_portugais_2008/guide.md) |
+| 2009 | X-ENS | PC | Portugais | [md](2009/x/x_pc_portugais_2009/brut.md) | [md](2009/x/x_pc_portugais_2009/guide.md) |
+| 2010 | X-ENS | PC | Portugais | [md](2010/x/x_pc_portugais_2010/brut.md) | [md](2010/x/x_pc_portugais_2010/guide.md) |
 | 1997 | X | PC | Première composition de mathématiques | [md](1997/x/x_pc_premiere-composition-de-mathematiques_1997/brut.md) | [md](1997/x/x_pc_premiere-composition-de-mathematiques_1997/guide.md) |
 | 1998 | X | PC | Première composition de mathématiques | [md](1998/x/x_pc_premiere-composition-de-mathematiques_1998/brut.md) | [md](1998/x/x_pc_premiere-composition-de-mathematiques_1998/guide.md) |
 | 1999 | X | PC | Première composition de mathématiques | [md](1999/x/x_pc_premiere-composition-de-mathematiques_1999/brut.md) | [md](1999/x/x_pc_premiere-composition-de-mathematiques_1999/guide.md) |
+| 2005 | X-ENS | PC | Russe | [md](2005/x/x_pc_russe_2005/brut.md) | [md](2005/x/x_pc_russe_2005/guide.md) |
+| 2006 | X-ENS | PC | Russe | [md](2006/x/x_pc_russe_2006/brut.md) | [md](2006/x/x_pc_russe_2006/guide.md) |
+| 2007 | X-ENS | PC | Russe | [md](2007/x/x_pc_russe_2007/brut.md) | [md](2007/x/x_pc_russe_2007/guide.md) |
+| 2008 | X-ENS | PC | Russe | [md](2008/x/x_pc_russe_2008/brut.md) | [md](2008/x/x_pc_russe_2008/guide.md) |
+| 2009 | X-ENS | PC | Russe | [md](2009/x/x_pc_russe_2009/brut.md) | [md](2009/x/x_pc_russe_2009/guide.md) |
+| 2010 | X-ENS | PC | Russe | [md](2010/x/x_pc_russe_2010/brut.md) | [md](2010/x/x_pc_russe_2010/guide.md) |
 | 2002 | X | PSI-PT | Informatique facultative | [md](2002/x/x_psi-pt_informatique-facultative_2002/brut.md) | [md](2002/x/x_psi-pt_informatique-facultative_2002/guide.md) |
 | 2003 | X | PSI-PT | Informatique facultative | [md](2003/x/x_psi-pt_informatique-facultative_2003/brut.md) | [md](2003/x/x_psi-pt_informatique-facultative_2003/guide.md) |
 | 2004 | X | PSI-PT | Informatique | [md](2004/x/x_psi-pt_informatique_2004/brut.md) | [md](2004/x/x_psi-pt_informatique_2004/guide.md) |
