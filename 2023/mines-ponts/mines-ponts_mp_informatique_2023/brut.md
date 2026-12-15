@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le problème porte sur la résolution du hanjie. Les 27 questions passent de la logique propositionnelle (Q1 à Q6) à une recherche par retour sur trace en OCaml (Q7 à Q15), puis au calcul des couleurs forcées dans une rangée par parcours d'automate (Q16 à Q27). On note $N$ le noir, $B$ le blanc et $I$ une couleur inconnue.
@@ -27,16 +29,20 @@ $$
 ### Q2
 #### Solution
 
-| $x_0$ | $x_1$ | $x_2$ | $L_0$ |
-|---|---|---|---|
-| F | F | F | F |
-| F | F | V | F |
-| F | V | F | F |
-| F | V | V | V |
-| V | F | F | F |
-| V | F | V | F |
-| V | V | F | V |
-| V | V | V | F |
+$$
+\begin{array}{ccc|c}
+x_0 & x_1 & x_2 & L_0 \\
+\hline
+\mathrm F & \mathrm F & \mathrm F & \mathrm F \\
+\mathrm F & \mathrm F & \mathrm V & \mathrm F \\
+\mathrm F & \mathrm V & \mathrm F & \mathrm F \\
+\mathrm F & \mathrm V & \mathrm V & \mathrm V \\
+\mathrm V & \mathrm F & \mathrm F & \mathrm F \\
+\mathrm V & \mathrm F & \mathrm V & \mathrm F \\
+\mathrm V & \mathrm V & \mathrm F & \mathrm V \\
+\mathrm V & \mathrm V & \mathrm V & \mathrm F
+\end{array}
+$$
 
 Dans les deux cas vrais, $x_1$ est vrai et exactement une des extrémités est vraie. Une forme normale conjonctive est donc :
 
@@ -45,12 +51,16 @@ $$\boxed{\varphi=x_1\land\bigl((x_0\lor x_2)\land(\neg x_0\lor\neg x_2)\bigr).}$
 ### Q3
 #### Solution
 
-| $x_1$ | $x_4$ | $C_1$ |
-|---|---|---|
-| F | F | F |
-| F | V | V |
-| V | F | V |
-| V | V | F |
+$$
+\begin{array}{cc|c}
+x_1 & x_4 & C_1 \\
+\hline
+\mathrm F & \mathrm F & \mathrm F \\
+\mathrm F & \mathrm V & \mathrm V \\
+\mathrm V & \mathrm F & \mathrm V \\
+\mathrm V & \mathrm V & \mathrm F
+\end{array}
+$$
 
 L'indication $[1]$ impose au moins une case noire et interdit qu'elles soient toutes deux noires :
 
@@ -69,7 +79,7 @@ $$
 ### Q5
 #### Solution
 
-Notons $\Gamma=\{\psi,x_1\}$, $u=\neg x_1$ et $v=\neg x_4$. Les feuilles surlignées sont des axiomes. L'élimination de la disjonction donne l'arbre :
+Notons $\Gamma=\{\psi,x_1\}$, $u=\neg x_1$ et $v=\neg x_4$. Les traits au-dessus des feuilles signalent les axiomes. L'élimination de la disjonction donne l'arbre :
 
 $$
 \frac{
@@ -87,7 +97,9 @@ Dans la branche d'hypothèse $u$, la contradiction porte sur $x_1$ ; la règle $
 ### Q6
 #### Solution
 
-Prenons $x_0=\mathrm F$, $x_1=\mathrm V$, $x_2=\mathrm V$ et $x_5=\mathrm F$. La première ligne vérifie $\varphi$, et le couple $(x_2,x_5)$ vérifie $\psi'$. En revanche, $\neg x_2$ est faux. Les autres variables sont indifférentes.
+Prenons $x_0=\mathrm F$, $x_1=\mathrm V$, $x_2=\mathrm V$ et $x_5=\mathrm F$. La première ligne vérifie $\varphi$.
+
+Le couple $(x_2,x_5)$ vérifie $\psi'$, tandis que $\neg x_2$ est faux. Les autres variables sont indifférentes.
 
 Ainsi $(\varphi\land\psi')\to\neg x_2$ n'est pas valide. Par correction de la déduction naturelle, **il n'existe pas d'arbre de preuve de cette formule sans hypothèse**.
 
@@ -100,7 +112,10 @@ Ainsi $(\varphi\land\psi')\to\neg x_2$ n'est pas valide. Par correction de la d�
 
 ```ocaml
 let est_connu (c:couleur) : bool =
-  c <> I
+  match c with
+  | N -> true
+  | B -> true
+  | I -> false
 ```
 
 ### Q8
@@ -146,13 +161,18 @@ let est_complete_lig (p:presolution) (x:int) : bool =
 ```ocaml
 let trace_lig (p:presolution) (x:int) : int list =
   let ferme k acc = if k = 0 then acc else k :: acc in
+  let rec renverse reste acc =
+    match reste with
+    | [] -> acc
+    | longueur :: suite -> renverse suite (longueur :: acc)
+  in
   let rec parcours y k acc =
-    if y = n then List.rev (ferme k acc)
+    if y = n then renverse (ferme k acc) []
     else
       match get p (x * n + y) with
       | N -> parcours (y + 1) (k + 1) acc
       | B -> parcours (y + 1) 0 (ferme k acc)
-      | I -> invalid_arg "trace_lig : ligne incomplete"
+      | I -> failwith "trace_lig : ligne incomplete"
   in
   parcours 0 0 []
 ```
@@ -164,14 +184,20 @@ let trace_lig (p:presolution) (x:int) : int list =
 
 ```ocaml
 let est_admissible (h:hanjie) (p:presolution) : bool =
+  let rec memes_longueurs (a:int list) (b:int list) : bool =
+    match a, b with
+    | [], [] -> true
+    | k :: suite_a, l :: suite_b -> k = l && memes_longueurs suite_a suite_b
+    | _ -> false
+  in
   let rec tous k borne test =
     k = borne || (test k && tous (k + 1) borne test)
   in
   tous 0 m (fun x ->
-    not (est_complete_lig p x) || trace_lig p x = h.ind_lig.(x))
+    not (est_complete_lig p x) || memes_longueurs (trace_lig p x) h.ind_lig.(x))
   &&
   tous 0 n (fun y ->
-    not (est_complete_col p y) || trace_col p y = h.ind_col.(y))
+    not (est_complete_col p y) || memes_longueurs (trace_col p y) h.ind_col.(y))
 ```
 
 Le court-circuit de `||` réserve le calcul de la trace aux rangées complètes.
@@ -182,10 +208,17 @@ Le court-circuit de `||` réserve le calcul de la trace aux rangées complètes.
 #### Solution
 
 ```ocaml
+let meme_couleur (a:couleur) (b:couleur) : bool =
+  match a, b with
+  | N, N -> true
+  | B, B -> true
+  | I, I -> true
+  | _ -> false
+
 let etend_trivial (h:hanjie) (p:presolution) (z:int) (c:couleur)
     : presolution option =
   let ancien = get p z in
-  if est_connu ancien && ancien <> c then None
+  if est_connu ancien && not (meme_couleur ancien c) then None
   else
     let p' = set p z c in
     if est_admissible h p' then Some p' else None
@@ -193,6 +226,8 @@ let etend_trivial (h:hanjie) (p:presolution) (z:int) (c:couleur)
 
 ### Q15
 #### Solution
+
+Comme `z` est le prochain numéro traité et que les numéros commencent à 0, on lit « les $z$ premières cases » dans la précondition. Avec seulement $z-1$ cases déjà connues, la case `z - 1` pourrait rester inconnue jusqu'à la fin du parcours.
 
 ```ocaml
 let resout (h:hanjie) (ext:extenseur) : presolution option =
@@ -209,7 +244,7 @@ let resout (h:hanjie) (ext:extenseur) : presolution option =
       match get p z with
       | I ->
           (match essayer N with
-           | Some _ as sol -> sol
+           | Some sol -> Some sol
            | None -> essayer B)
       | c -> essayer c
   in
@@ -223,7 +258,9 @@ L'invariant des appels depuis `explore p0 0` est que **toutes les cases de numé
 ### Q16
 #### Solution
 
-Les $s$ cases noires isolées et les $s-1$ séparateurs blancs obligatoires occupent $2s-1$ places. Sur les $3s-1$ places disponibles, il reste donc $s$ blancs à répartir dans les $s+1$ intervalles : avant le premier noir, entre les noirs, après le dernier noir. Le nombre de répartitions d'une somme $s$ en $s+1$ entiers positifs ou nuls est :
+Retirons le premier blanc après chacun des $s-1$ premiers noirs. Il reste $2s$ cases, dont $s$ noires.
+
+Réciproquement, tout choix de $s$ places noires parmi ces $2s$ cases redonne un mot de $[w]_\tau$ en réinsérant un blanc après chaque noir sauf le dernier. Les deux opérations étant inverses, on obtient :
 
 $$\boxed{\lvert[w]_\tau\rvert=\binom{2s}{s}.}$$
 
@@ -261,24 +298,32 @@ $$\boxed{r_{\mathrm{Glushkov}}=1+\sum_{j=1}^s t_j+2s.}$$
 
 Les cinq couches sont les intervalles d'états de $3i$ à $3i+2$, pour $i$ de 0 à 4. L'état initial est 0, le final 14. Les filtres successifs sont : les deux couleurs, $N$ seul, $B$ seul, les deux couleurs.
 
-**Lecture du dessin :** les pointes de flèche ne sont pas restituées par l'extraction. Sous la lecture gauche-droite $0\xrightarrow{N}1\xrightarrow{B}2$, avec boucle $B$ en 0 et boucle $N$ en 2, le dessin complet du déploiement est donné par cette table d'arcs :
+L'automate de départ est $0\xrightarrow{N}1\xrightarrow{B}2$, avec boucle $B$ en 0 et boucle $N$ en 2. Son déploiement est le graphe suivant.
 
-| Couche de départ | Arcs étiquetés $B$ | Arcs étiquetés $N$ |
-|---|---|---|
-| 0 | $0\to3$, $1\to5$ | $0\to4$, $2\to5$ |
-| 1 | — | $3\to7$, $5\to8$ |
-| 2 | $6\to9$, $7\to11$ | — |
-| 3 | $9\to12$, $10\to14$ | $9\to13$, $11\to14$ |
+```text
+    couche 0        couche 1        couche 2        couche 3        couche 4
+--> 0  -+--B------->3  -+           6  ----B------->9  -+--B------->12
+         \----N-----\    \----N-----\                    \----N-----\
+                    v               v                               v
+    1  -+           4               7  -+           10 -+           13
+         \----B-----\                    \----B-----\    \----B-----\
+                    v                               v               v
+    2  ----N------->5  ----N------->8               11 ----N------->14 -->
+```
 
 Le marquage direct depuis 0 et le marquage inverse depuis 14 donnent :
 
-| Couche | États | Accessibles | Co-accessibles |
-|---|---|---|---|
-| 0 | 0, 1, 2 | 0 | 0 |
-| 1 | 3, 4, 5 | 3, 4 | 3 |
-| 2 | 6, 7, 8 | 7 | 7 |
-| 3 | 9, 10, 11 | 11 | 10, 11 |
-| 4 | 12, 13, 14 | 14 | 14 |
+$$
+\begin{array}{c|c|c}
+\text{Couche} & \text{Accessibles} & \text{Co-accessibles} \\
+\hline
+0 & 0 & 0 \\
+1 & 3,4 & 3 \\
+2 & 7 & 7 \\
+3 & 11 & 10,11 \\
+4 & 14 & 14
+\end{array}
+$$
 
 ### Q21
 #### Solution
@@ -288,7 +333,7 @@ On emploie aussi en Q23 et Q25 l'itérateur `iter_succ`, qui appelle `f c dest` 
 ```ocaml
 let iter_succ (a:automate) (lettre:couleur) (q:int) f =
   let tester c =
-    if lettre = I || lettre = c then
+    if not (est_connu lettre) || meme_couleur lettre c then
       match Hashtbl.find_opt a.transitions.(q) c with
       | None -> ()
       | Some dest -> f c dest
@@ -297,7 +342,8 @@ let iter_succ (a:automate) (lettre:couleur) (q:int) f =
   tester N
 
 let accessible (a:automate) (w:couleur array) : bool array =
-  let l = Array.length w and r = a.r in
+  let l = Array.length w in
+  let r = a.r in
   let b = Array.make ((l + 1) * r) false in
   b.(0) <- true;
   for i = 0 to l - 1 do
@@ -324,10 +370,12 @@ Pour $n\geq 1$, c'est $\Theta(nr)$.
 
 ```ocaml
 let coaccessible (a:automate) (w:couleur array) : bool array =
-  let l = Array.length w and r = a.r in
+  let l = Array.length w in
+  let r = a.r in
   let b = Array.make ((l + 1) * r) false in
   b.((l + 1) * r - 1) <- true;
-  for i = l - 1 downto 0 do
+  for k = 0 to l - 1 do
+    let i = l - 1 - k in
     for q = 0 to r - 1 do
       iter_succ a w.(i) q (fun _ dest ->
         if b.((i + 1) * r + dest) then
@@ -351,23 +399,26 @@ Ainsi, pour chaque position $i$, les couleurs $H_i$ des arêtes conservées sont
 
 ```ocaml
 let projete (a:automate) (w:couleur array) : couleur array =
-  let r = a.r and l = Array.length w in
-  let ac = accessible a w and co = coaccessible a w in
-  if not co.(0) then invalid_arg "projete : aucun chemin acceptant"
+  let r = a.r in
+  let l = Array.length w in
+  let ac = accessible a w in
+  let co = coaccessible a w in
+  if not co.(0) then failwith "projete : aucun chemin acceptant"
   else
     Array.init l (fun i ->
-      let noir = ref false and blanc = ref false in
+      let noir = ref false in
+      let blanc = ref false in
       for q = 0 to r - 1 do
         if ac.(i * r + q) then
           iter_succ a w.(i) q (fun c dest ->
             if co.((i + 1) * r + dest) then
-              if c = N then noir := true else blanc := true)
+              if meme_couleur c N then noir := true else blanc := true)
       done;
       match !noir, !blanc with
       | true, false -> N
       | false, true -> B
       | true, true -> I
-      | false, false -> assert false)
+      | false, false -> failwith "projete : aucune couleur possible")
 ```
 
 Sous l'hypothèse d'existence d'un chemin acceptant, celui-ci traverse toutes les couches ; le dernier cas du filtrage est donc impossible.
@@ -392,7 +443,7 @@ L'énumération est donc **exponentielle** sur cette famille ; lire intégraleme
 let etend_nontrivial (h:hanjie) (p:presolution) (z:int) (c:couleur)
     : presolution option =
   let ancien = get p z in
-  if est_connu ancien && ancien <> c then None
+  if est_connu ancien && not (meme_couleur ancien c) then None
   else
     let rec passe f borne k g =
       if k = borne then Some g
@@ -403,7 +454,7 @@ let etend_nontrivial (h:hanjie) (p:presolution) (z:int) (c:couleur)
     in
     let identiques g u =
       let rec verifie k =
-        k = m * n || (get g k = get u k && verifie (k + 1))
+        k = m * n || (meme_couleur (get g k) (get u k) && verifie (k + 1))
       in
       verifie 0
     in
