@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Les cinq exercices indépendants valent **20 points chacun**. Sur les **2 h** de l’épreuve, on peut réserver 10 minutes à la relecture et répartir le reste ainsi.

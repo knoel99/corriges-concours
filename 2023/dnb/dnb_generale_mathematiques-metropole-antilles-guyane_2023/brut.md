@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de 2 h comporte cinq exercices indépendants de 20 points. Elle associe statistiques et tableur, géométrie plane, QCM, trigonométrie et programmation avec Scratch, puis comparaison de deux fonctions affines. Seul le QCM dispense de justifier les réponses.
@@ -199,12 +201,9 @@ $$\begin{aligned}
 &=\frac{272}{432}.
 \end{aligned}$$
 
-En mode degrés, on obtient
+On saisit $272/432$ avec la touche $\tan^{-1}$ de la calculatrice en mode degrés.
 
-$$\begin{aligned}
-\widehat{BAC}&=\arctan\left(\frac{272}{432}\right)\\
-&\approx 32{,}2^\circ.
-\end{aligned}$$
+$$\widehat{BAC}\approx 32{,}2^\circ.$$
 
 Au degré près, l’angle mesure **32°**.
 
