@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — boiseo 2022 sti2d sin 2022 · Corrigé
+# Bac technologique STI2D — Systèmes d’information et numérique 2022 — Boiséo · Corrigé brut
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -65,7 +67,7 @@ La chaleur et les jours de loisirs favorisent les baignades. Cette exposition ac
 
 #### Solution
 
-Le pictogramme peint au sol sur chaque place représente une personne en fauteuil roulant. Il constitue la **signalisation horizontale**. La **signalisation verticale** associe un panneau d’interdiction de stationner à un panonceau précisant que la place est réservée aux véhicules autorisés.
+Le pictogramme peint au sol sur chaque place représente une personne en fauteuil roulant. Il constitue la **signalisation horizontale**. La **signalisation verticale** associe un panneau d’interdiction de stationner à un panonceau au pictogramme de fauteuil roulant qui signale l’exception pour les véhicules autorisés à utiliser ces places adaptées.
 
 ### Q2.2
 
@@ -107,7 +109,7 @@ $$p=100\,\frac{325{,}62-325{,}18}{9{,}16}$$
 
 $$\boxed{p\simeq4{,}8\,\%}$$
 
-La pente reste sous la limite de 5 % et dépasse le seuil de 4 % qui impose un palier tous les 10 m. Les deux tronçons inclinés de 9,16 m et 9,48 m dépasseraient ensemble cette distance. **La zone 4 est un palier de repos** commun aux deux tronçons. Ses deux extrémités sont à 325,62 m. Son emprise d’environ 2 m sur 2 m permet d’inscrire le rectangle minimal de 1,20 m sur 1,40 m.
+La pente de la zone 3 reste sous la limite de 5 %. Le DT3 impose un palier de repos en haut et en bas de chaque plan incliné. **La zone 4 sert de palier en haut de la zone 3 et en bas de la zone 5.** Comme la pente de la zone 3 atteint au moins 4 %, les paliers doivent être espacés de 10 m au plus. Les 9,16 m entre les zones 2 et 4 respectent cet espacement. Les deux extrémités de la zone 4 sont à 325,62 m. Son emprise d’environ 2 m sur 2 m permet d’inscrire le rectangle minimal de 1,20 m sur 1,40 m.
 
 ### Q2.6
 
@@ -232,17 +234,20 @@ $$\mathrm{ALARME}=(\mathrm{SD}\cdot\mathrm{SED}+\mathrm{ED}\cdot\mathrm{SSD})\cd
 Les deux portes ET de gauche détectent les passages à contresens. Le OU réunit les deux défauts. **Le dernier ET reçoit le défaut et l’inverse de l’acquittement.**
 
 ```text
-SD  ──┐
-      [&]───┐
-SED ──┘     │
-            [≥1]────┐
-ED  ──┐     │       │
-      [&]───┘       [&]── ALARME
-SSD ──┘             │
-AA  ────────[1]○────┘
+      ┌───┐
+SD ───┤   │       ┌────┐
+      │ & ├───────┤    │
+SED ──┤   │       │ ≥1 ├────────┐
+      └───┘       │    │        │    ┌───┐
+      ┌───┐   ┌───┤    │        └────┤   │
+ED ───┤   │   │   └────┘             │ & ├── ALARME
+      │ & ├───┘                ┌─────┤   │
+SSD ──┤   │                    │     └───┘
+      └───┘                    │
+AA ───[ 1 ]▷───────────────────┘
 ```
 
-Le cercle en sortie du bloc `[1]` indique la négation.
+Le triangle en sortie du bloc `[1]` indique la négation, selon le symbole fourni.
 
 ## Partie 5 — Comment estimer les possibilités de récupération d’énergie solaire sur le toit de la piscine Boiséo et gérer le chauffage des bassins ?
 
@@ -526,6 +531,8 @@ Sur le DRS2, il faut entourer **`2B`** à la ligne `0180`, colonne `F`, puis **`
 | Caractère ASCII | `+` | `2` | `6` | `.` | `0` |
 
 La chaîne `+26.0` correspond, sur la plage demandée, à **+26,0 °C**.
+
+La cellule HTML capturée contient toutefois `+26.06 &deg;C`. Le dernier chiffre est codé par l’octet `36` à la position `0194`, au-delà de la plage indiquée dans l’énoncé.
 
 ## Partie C — Comment contrôler l’accès à la piscine à l’aide de cartes RFID ?
 
