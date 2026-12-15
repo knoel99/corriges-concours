@@ -4,17 +4,27 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-## Présentation du sujet
-
-**Corrigé incomplet.** La notice de l’épreuve commune de la BEL A/L 2024 renvoie à la page 10 du fascicule de langues. Elle ne reproduit ni le texte espagnol ni les consignes. Q1 et Q2 désignent ici les deux exercices dans l’ordre de l’intitulé.
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Commentaire en espagnol
 
 ### Q1
 
+**Problématique** — ¿Cómo pone el relato de la huida de los Cabrera de manifiesto la desigualdad ante el exilio y qué añade la fotografía final a esa historia?
+
 #### Solution
 
-La seule phrase de la notice indique quels établissements figurent sur la couverture du fascicule. Elle ne renseigne ni sur l’œuvre ni sur le contenu du passage. Sans l’extrait, aucune problématique de lecture ne peut être étayée par des citations.
+En este fragmento de *Volver la vista atrás*, Juan Gabriel Vásquez sigue a la familia Cabrera durante la Retirada republicana de 1939. El anuncio de la apertura de la frontera francesa parece poner fin a la espera, pero da paso a una serie de obstáculos. El relato sigue primero los intentos de los hermanos por superar el control fronterizo (ll. 1–32), muestra después qué les permite tomar el tren y reunirse con los suyos (ll. 33–55) y, por último, sitúa la historia familiar entre las de otros exiliados en una fotografía del embarque (ll. 56–74).
+
+La noticia de la apertura circula en tres réplicas breves antes de que el narrador explique la situación. El lector recibe el anuncio con los personajes y comprende enseguida su alcance limitado. La adversativa «pero» (ll. 1–6) reúne las dos caras de la actuación de los gendarmes, que abren el paso al mismo tiempo que separan a los hombres de las mujeres y los niños. Las preguntas de Fausto traducen su desconcierto. Josefina le dice adónde llevan a los hombres y, al entregarle disimuladamente la cartera, le proporciona un medio de actuar. El narrador sigue la interpretación del muchacho, que debe prestar atención a las manos de Josefina para entender lo que ella le comunica en secreto. Además, ella cuenta con que Fausto sabe hablar francés. La iniciativa del adolescente se apoya así en la ayuda de Josefina y en un saber del que no todos disponen.
+
+La primera puerta de las oficinas muestra que también importa la autoridad que se aparenta tener. Los gendarmes echan a los hermanos, pero dejan de interponerse cuando estos siguen de cerca a un desconocido elegante. Fausto juega con la distancia, tan corta que incluso podrían hacerlo tropezar, para que los tres parezcan ir juntos. Al presentar al hombre como su tío en un francés impecable, convierte esa proximidad física en un parentesco verosímil para los gendarmes. El tratamiento «Monsieur» deja oír la deferencia que ha sabido aprovechar. En cuanto supera el control, deja de importarle perder de vista al desconocido.
+
+Ante el oficial, Fausto ensaya otro modo de convencer. La repetición de «Le habló» (ll. 33–35) construye una súplica que pasa del prestigio del verdadero tío a la urgencia de la huida y a los valores republicanos que el muchacho dice compartir con su interlocutor. La brevedad de la negativa contrasta con la acumulación de argumentos. El relato demora entonces el desenlace en dos gestos. Fausto tiende la mano con el fajo de billetes y el oficial mira al oficinista. El paso de «excepciones» a «excepción» (ll. 33–40) muestra cómo una regla enunciada como categórica cede ante el dinero. En la estación, Fausto vuelve a preguntar por el destino de un traslado, esta vez el suyo. A Josefina le urge salir, y la alusión a Siberia le permite expresarlo con humor. La rápida salida en tren da paso a unos días de encierro angustioso en un hotel de Perpiñán. Mediante una carta se revela que Felipe y Domingo han sido internados en el campo de Argelès-sur-Mer y que el primero ha conseguido la liberación de los dos gracias a sus contactos. El dinero y las relaciones han permitido a los Cabrera sortear obstáculos que el texto presenta como comunes a muchos otros refugiados.
+
+El último párrafo explicita esa desigualdad con «podían permitírselo» (l. 56). La doble vacilación de «acaso» (ll. 58–59), frente a la convicción de Felipe de que Hitler perdería la guerra, deja abiertos los motivos de quienes se imponen en la discusión. Así, incluso para una familia con recursos, la huida exige decidir sin saber qué sucederá en Europa. El recorrido por los consulados prolonga la exclusión. El calificativo «apestados», que Mauro había usado para describir el trato de los gendarmes, reaparece asociado a la identidad política de la familia (l. 62). Después de los rechazos, la repetición de la conjunción *y* enlaza la búsqueda con la llegada al puerto y la pose ante la cámara. El relato pasa en pocas líneas de la espera a la inminencia de la travesía.
+
+El presente de «están» y «aparece» (ll. 67–69) detiene esa sucesión y guía la mirada desde el primer plano hasta Fausto. Al comienzo, los gendarmes separaban a los hombres de las mujeres y los niños. La fotografía los reúne en el mismo encuadre, y Fausto, cuya voz de adolescente tenía que sonar convincente ante el oficial, aparece satisfecho de estar entre los hombres. A continuación, la serie de relativas anima la imagen. La cámara puede fijar las poses, pero son las palabras del narrador las que permiten oír a los pasajeros comentar las noticias e imaginar sus brindis y sus preguntas durante la travesía. El futuro de la interrogación indirecta final devuelve al lector a la incertidumbre con que los pasajeros afrontan el viaje. Así, los recursos que hicieron posible la huida explican la presencia de los Cabrera en la foto, mientras que la descripción les devuelve un lugar entre otros exiliados que comparten el alivio de haber sobrevivido y la inquietud por la vida que les espera.
 
 ## Version française
 
@@ -22,8 +32,4 @@ La seule phrase de la notice indique quels établissements figurent sur la couve
 
 #### Solution
 
-Le renvoi à la page 10 situe le début de la rubrique d’espagnol. Il ne précise pas quelle portion du texte est à traduire. En l’absence de l’original espagnol et de la consigne de version, aucune traduction française ne peut être établie.
-
-## Bilan
-
-Les deux exercices restent à corriger. Les pièces nécessaires sont la couverture et les pages 10 et 11 du fascicule commun de 2024, ou leur transcription fidèle avec les éventuelles marques de début et de fin de version.
+Et, comme tous ceux qui en avaient les moyens, ils s’enfuirent d’Europe. Pour une fois, la décision ne vint pas de l’oncle Felipe, qui était profondément convaincu qu’Hitler perdrait la guerre et espérait que Franco tomberait sans tarder. Les autres n’étaient pas de son avis. Peut-être étaient-ils plus pessimistes, peut-être plus réalistes, ou avaient-ils simplement plus peur. Quelle qu’en fût la raison, cette fois leur avis finit par l’emporter. C’est ainsi que Fausto retrouva son père après des mois qui semblèrent durer des siècles, et que la famille de rouges pestiférés se mit à arpenter les rues de Bordeaux en quête d’un pays qui voudrait bien l’accueillir. Ils se présentèrent à tous les consulats d’Amérique latine et essuyèrent un refus après l’autre, jusqu’au moment où un pays dont ils savaient peu de chose leur ouvrit ses portes, et quelques jours plus tard ils arrivaient au port, sur l’estuaire, et posaient aux côtés d’une petite foule de passagers inconnus devant un photographe de bord, un petit homme moustachu qui leur vendrait le cliché avant la fin de la traversée. Tout devant, au plus près de l’objectif, on voit les femmes et les enfants, mais aussi un curé souriant et un homme en uniforme. Derrière, dans les derniers rangs, apparaît Fausto Cabrera, vêtu d’une veste de drap boutonnée, la main posée sur le bateau, heureux d’être parmi les hommes, espagnols comme lui pour bon nombre d’entre eux, qui prennent congé de l’Espagne persuadés d’y revenir bientôt, qui commentent les nouvelles d’une Europe en flammes, qui trinquent pour fêter la chance d’avoir échappé à la mort et se demandent jour et nuit, dans les cabines et sur le pont, quelle sera leur vie, leur nouvelle vie, en République dominicaine.
