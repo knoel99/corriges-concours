@@ -4,24 +4,34 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**Corrigé incomplet.** La notice de l’épreuve commune renvoie à la page 6 du fascicule de langues. Elle ne reproduit ni l’extrait arabe ni les consignes. Les repères Q1 et Q2 distinguent les deux exercices annoncés dans l’intitulé.
+Adonis, *الشعرية العربية* (*Poétique arabe*), Beyrouth, Dār al-ādāb, 1985, p. 89–92. La proposition de commentaire s’appuie sur les passages documentés dans le rapport officiel. Les pages arabes du fascicule numérisé restent à vérifier. [Rapport du jury, p. 2–3](https://www.ens-lyon.fr/sites/default/files/2024-11/Arabe%202024%20OK.pdf#page=2).
 
 ## Commentaire en arabe
 
 ### Q1
+
 #### Solution
 
-Le seul renseignement sur le contenu du fascicule concerne les établissements nommés sur la couverture. Sans le texte à commenter, on ne peut établir sa progression, formuler une problématique de lecture ni justifier une interprétation par des citations.
+**الإشكالية** — كيف يكشف أدونيس أثر سلطة النصّ المرجعي في إمكان التجديد الشعري؟
+
+يطرح أدونيس في كتابه *الشعرية العربية* مسألة الحداثة من داخل الثقافة العربية، فيربطها بالعلاقة بين الدين والسياسة وبالمكانة التي يحتلّها النصّ في إنتاج المعرفة. فالسؤال عن قدرة الشعر على التجديد يقتضي النظر في ما يُسمح للفكر بأن يسأل عنه وفي الجهة التي تُقرّر ما يُعَدّ حقيقة. ويكشف المقطع هذه الصلة بتتبّع أثر سلطة النصّ في السياسة ثمّ في الثقافة وفي تصوّر الزمن.
+
+يضع أدونيس النظام القائم ومعارضيه في طرفي مقابلة، ثمّ يكشف افتراضًا يجمعهما. فالحقيقة، في نظرهما، مقرَّرة سلفًا ومودعة في نصّ يُعَدّ مكتملًا وحاسمًا. وقد يتبدّل مضمون العقيدة، فيكون دينيًّا أو أيديولوجيًّا، كما قد تتبدّل الجهة التي تتولّى حراسة المرجع. ومع ذلك تظلّ للمعارضة، حين تسعى إلى الحلول محلّ النظام، علاقة بالحقيقة شبيهة بعلاقته بها. وتكمن قوّة هذه المقابلة في أنّها تنقل السؤال من هويّة أصحاب السلطة إلى القاعدة التي تمنحهم حقّ الكلام باسم الحقيقة.
+
+ويتّضح أثر هذه القاعدة حين ينتقل الكاتب إلى الثقافة والشعر. فالثقافة تُكلَّف بنقل معنى سابق عليها وبتفسيره، ويُسند إلى الشعر التبليغ والتعليم أو الإخبار والإمتاع. وتكشف صورة المرآة منطق هذا التصوّر. فالمعرفة، مثل الصورة المنعكسة، تستمدّ مضمونها ممّا سبق تقريره. وحين تتعارض قراءة الإنسان مع المعنى المقرَّر، يُحمَّل القارئ مسؤوليّة الخطأ ويبقى النصّ محصّنًا من المراجعة. وفي استحضار الماوردي ينتقل أدونيس من أثر هذا المنطق في القراءة إلى نتائجه السياسيّة. فاقتران الحقيقة بالسلطة يجعل انقسام السلطة أو تبدّلها تهديدًا للحقيقة نفسها، ثمّ لوحدة الجماعة. وهذا التدرّج يبيّن كيف يتحوّل اختلاف في التأويل إلى خطر عامّ في نظر من يتبنّى هذا التصوّر.
+
+وتكتمل الحُجّة حين يصير النصّ مقياسًا للأزمنة كلّها ويُستثنى من القياس بها. ففي الصورة قلبٌ للعلاقة بين التاريخ والنصّ. للنصّ زمن ظهر فيه، لكنّ منزلته المطلقة تُخرجه، في نظر أتباعه، من شروط التغيّر التي يخضع لها كلّ ما يقيسه. ومن هنا تستمدّ المقابلة بين الانحطاط والنهضة قوّتها. فالابتعاد عن النصّ يصبح سببًا للانحطاط، ويصبح التمسّك به علامة على النهضة. ويبرز الاستفهام عن العودة إلى نصّ النبيّ أو القائد أو المعلّم المفارقة في إطلاق اسم النهضة على حركة يُفرَض عليها الرجوع الدائم إلى مرجع سابق.
+
+هكذا يربط أدونيس الحداثة الشعريّة بإمكان مساءلة ما يُعَدّ مرجعًا مطلقًا. فإذا أمكن النظر في النصّ بوصفه جزءًا من التاريخ، أمكن للقراءة أن تفتح معاني جديدة وللقصيدة أن تستكشف ما لم يُقَرَّر سلفًا. وبهذا يتّصل التجديد بتاريخ الثقافة العربية وبما يتيحه تراثها من أسئلة وإمكانات للإبداع.
 
 ## Traduction en français
 
 ### Q2
+
 #### Solution
 
-Le renvoi à la page 6 situe le début du sujet d’arabe. Il ne précise ni les premiers ni les derniers mots à traduire. La notice ne contient aucune phrase arabe dont on puisse donner une version française.
-
-## Bilan
-
-**Les deux exercices restent à traiter.** Il manque le texte arabe intégral et la consigne délimitant la version.
+[Version proposée par le jury, p. 2–3](https://www.ens-lyon.fr/sites/default/files/2024-11/Arabe%202024%20OK.pdf#page=2). Les bornes imprimées et la traduction phrase par phrase restent à vérifier sur le texte arabe.
