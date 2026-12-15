@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de six heures porte sur un extrait de *امرأتنا في الشريعة والمجتمع* de Tahar Haddad. Le commentaire en arabe embrasse les 34 lignes du texte. La version française va de « الناس أمام المرأة » à « تيّار قوي » (lignes 11 à 17).
@@ -27,7 +29,7 @@ L’épreuve de six heures porte sur un extrait de *امرأتنا في الشر
 
 على أن المرأة تجني من هذا الاتفاق ثمرة تخصّها أيضا. فبعد منفعة المنزل والثقافة العامة يذكر الحداد نصيبها من «مباهج الحياة». ويعكس ترتيب الأخذ والعطاء في قوله «وقد نالت من ذلك ونال منها المجتمع الأوربي أوفر نصيب». كانت المرأة في المطلع تبذل من صحتها وراحة قلبها، وها هي هنا تأخذ، ثم تغدو بما أخذت أقدر على البذل. ويؤخّر الكاتب إعلان الخلاف بتوالي «ثم» و«بعد ذلك». فحتى استثمار مواهبها في أعمال مادية يدخل في باب الاتفاق، وإنما يقع النزاع حين تشارك الرجل في الإنتاج وسيادة الدولة وتحمّل أعبائها على قدم المساواة. وما إن يذكر المساواة حتى يصوّر المرأة سائرة إليها في «تيّار قوي»، فكأنّ على المعترض، قبل أن نسمع حجّته، أن يقاوم اندفاع التيّار.
 
-وفي وصف المعارضين للأعمال العمومية بأنها «تذيب جهدها» ما يدعو إلى تذكّر المرأة التي «تبذل من صحتها» في المطلع. فالجهد الذي تُحمد على بذله في البيت يُخشى، في رأيهم، أن يضيع خارجه. وهم يضيفون إلى الخوف على الأبناء الخوف على أرزاق الرجال، فيرونها تنافسهم في طلب العمل ويشكّون في قدرتها على إتقانه مثلهم. وحيث يرى هؤلاء في عملها سببا من أسباب البطالة يرى الأنصار فيه «قوة جديدة» تزيد إنتاج الشعب. ويحتكمون في تقدير طاقتها إلى التجربة، فيتخذون مما أنجزته «أيام الحرب الكبرى وبعدها» دليلا على ما ستبلغه بالمثابرة في المستقبل. واللافت أنهم يستعيدون لفظ خصومهم نفسه، فيردّون على خشية تضييع وظيفة المرأة بقولهم «في حد لا يضيع مهمة النسل». فالحرص على الأطفال يجمع الفريقين، ومن هنا وجاهة اقتراح الإكثار من معاهد الأطفال لتخفيف عبء تربيتهم عنها. وبذلك يصير تنظيم العمل بين البيت والمجتمع قابلا للتغيير.
+وفي وصف المعارضين للأعمال العمومية بأنها «تذيب جهدها» ما يدعو إلى تذكّر المرأة التي «تبذل من صحتها» في المطلع. فالجهد الذي تُحمد على بذله في البيت يُخشى، في رأيهم، أن يضيع خارجه. وهم يضيفون إلى الخوف على الأبناء الخوف على أرزاق الرجال، فيرونها تنافسهم في طلب العمل ويشكّون في قدرتها على إتقانه مثلهم. وحيث يرى هؤلاء في عملها سببا من أسباب البطالة يرى الأنصار فيه «قوة جديدة» تزيد إنتاج الشعب. ويحتكمون في تقدير طاقتها إلى التجربة، فيتخذون مما أنجزته «أيام الحرب الكبرى وبعدها» دليلا على ما ستبلغه بالمثابرة في المستقبل. واللافت أنهم يستعيدون مادّة «ض ي ع» ولفظ «النسل» من كلام خصومهم، فيردّون على خشية تضييع وظيفة المرأة بقولهم «في حد لا يضيع مهمة النسل». فالحرص على النسل يجمع الفريقين. وعند تعارض نشاط المرأة العام مع تربية الأطفال، يقترح الأنصار الإكثار من معاهد الأطفال لتخفيف عبء التربية عنها حتى يزول بالتدريج. وبذلك يصير تنظيم العمل بين البيت والمجتمع قابلا للتغيير.
 
 ويخرج الحداد من عرض الرأيين إلى وصف ما أخذت به الدول، فيرينا نتيجة الأخذ برأي الأنصار في «مقاعد النيابة وكراسي الحكم». ولهاتين الصورتين المكانيتين ما يقابلهما عند الانتقال إلى الشرق، حيث «امرأتنا إلى الآن مازالت تعيش وراء الحجب». هناك يُفسَح للمرأة مكانٌ في المجالس وهنا تُحجَب عن الأنظار. وإذا كان الحداد يؤكد استمرار الحال في الشرق بالجمع بين «إلى الآن» و«مازالت»، فإنه يلحّ في وصف التحوّل الأوربي على التدرّج، فيختم جملة بلفظ «بالتدريج» ويستأنف في التالية بقوله «مع التدريج». فالتيار على قوّته لم يبلغ غايته دفعة واحدة.
 
@@ -44,9 +46,9 @@ L’épreuve de six heures porte sur un extrait de *امرأتنا في الشر
 
 Sur la question de la femme, l’opinion se partage aujourd’hui en deux camps, ceux qui défendent sa cause et ceux qui la combattent. Mais, dans un camp comme dans l’autre, on ne pense pas de même en Occident et en Orient. L’écart est immense, aussi grand qu’entre la femme de chez eux et celle de chez nous.
 
-En Europe, en effet, tous s’accordent à vouloir instruire et éduquer la femme, et tous y travaillent pour qu’elle s’acquitte pleinement de sa tâche au foyer et dans l’éducation des enfants. En même temps, ils lui assurent la liberté civile pour qu’elle fasse fructifier ses talents dans des activités d’ordre intellectuel et matériel qui profitent à son foyer ou à la culture de tous, et pour qu’elle ait, elle aussi, sa part des joies de la vie. De fait, elle en a tiré le plus grand profit et la société européenne, à son tour, a tiré d’elle un profit tout aussi grand.
+En Europe, en effet, tous s’accordent à vouloir instruire et éduquer la femme, et tous y travaillent pour qu’elle s’acquitte pleinement de sa tâche au foyer et dans l’éducation des enfants. En même temps, ils lui assurent la liberté civile pour qu’elle fasse fructifier ses talents dans des activités d’ordre intellectuel et matériel qui profitent à son foyer ou à la culture de tous, et pour qu’elle ait, elle aussi, sa part des joies de la vie. De fait, elle en a largement profité, et la société européenne a tiré d’elle le plus grand profit.
 
-Les avis divergent ensuite lorsqu’il s’agit pour la femme de prendre part, aux côtés de l’homme, à la production matérielle et à l’exercice du pouvoir souverain dans l’État, et d’en assumer les charges à égalité avec lui, de sorte que l’homme ne soit en rien avantagé par rapport à elle. Voilà vers quoi elle se dirige aujourd’hui, portée par un puissant courant.
+Les avis divergent ensuite sur une nouvelle avancée de la femme, qui prendrait part, à égalité avec l’homme, à la production matérielle et à l’exercice du pouvoir souverain dans l’État, et en assumerait les charges au même titre que lui, de sorte que l’homme ne soit en rien avantagé par rapport à elle. Voilà vers quoi elle se dirige aujourd’hui, portée par un puissant courant.
 
 ## Bilan
 
