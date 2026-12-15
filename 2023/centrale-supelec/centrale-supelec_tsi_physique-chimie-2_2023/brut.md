@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L'épreuve dure 4 heures, calculatrice autorisée. Elle étudie le tatouage à trois échelles : le mouvement du dermographe (Q1 à Q14), la composition et la production de pigments (Q15 à Q19), puis le dépôt d'énergie lumineuse et l'échauffement d'un grain de pigment (Q20 à Q38). Les tracés des figures 3, 5 et 6 ne sont pas visibles dans l'extrait ; les critères permettant de les exploiter sont donnés aux questions correspondantes.
+L'épreuve dure 4 heures, calculatrice autorisée. Elle étudie le tatouage à trois échelles : le mouvement du dermographe (Q1 à Q14), la composition et la production de pigments (Q15 à Q19), puis le dépôt d'énergie lumineuse et l'échauffement d'un grain de pigment (Q20 à Q38).
 
 ## Partie I — Le dermographe, machine à tatouer électrique
 
@@ -23,6 +25,7 @@ Schéma en coupe pour un sens de courant choisi ; $\odot$ désigne un courant ve
 
 ```text
        …  ⊙  ⊙  ⊙  ⊙  ⊙  …
+                  M       base en M : ↑ u_r, ⊙ u_φ, → u_z
  axe   ──────────→─────────  z
            B intérieur
        …  ⊗  ⊗  ⊗  ⊗  ⊗  …
@@ -51,20 +54,29 @@ Bobine infinie                    Bobine finie
                                   ╰────────←────────╯
 ```
 
-**Bobine infinie :** les lignes intérieures sont droites, parallèles et équidistantes ; le champ y est uniforme, et il est nul à l'extérieur. **Bobine finie :** les lignes s'évasent aux extrémités et reviennent par l'extérieur. Dans une bobine assez longue, le champ est quasi uniforme dans la région centrale ; sur l'axe, son intensité diminue vers les extrémités. Le champ extérieur n'est pas identiquement nul et s'affaiblit à grande distance.
+**Bobine infinie :** les lignes intérieures sont droites, parallèles et équidistantes ; le champ y est uniforme, et il est nul à l'extérieur. **Bobine finie :** les lignes s'évasent aux extrémités et reviennent par l'extérieur. Le flux magnétique se conserve le long d'un tube de lignes, car $\nabla\cdot\vec B=0$ et aucun flux ne traverse sa paroi latérale. Quand le tube s'élargit, le champ moyen normal à sa section diminue. Dans une bobine assez longue, le champ est quasi uniforme dans la région centrale ; sur l'axe, son intensité diminue vers les extrémités. Le champ extérieur n'est pas identiquement nul et s'affaiblit à grande distance.
 
 ### I.B – Fonctionnement du dermographe simplifié
 
 ### Q4
 #### Solution
 
-Soit $P$ le palet et $G$ le milieu de la tige $OP$ de longueur $\ell$. Le courant conventionnel va du pôle positif vers le pôle négatif dans le circuit extérieur, donc **de $O$ vers $P$** dans la tige. Schéma local vu depuis $+\vec u_z$, la tige étant dessinée horizontalement :
+Soit $P$ le palet et $G$ le milieu de la tige $OP$ de longueur $\ell$.
+
+Le courant conventionnel va du pôle positif vers le pôle négatif dans le circuit extérieur, donc **de $O$ vers $P$** dans la tige. Dans le repère de la figure 2, on note $P_0$ la position du palet pour $\theta=0$.
 
 ```text
-                 F de Laplace
-                      ↑               B : ⊗
- borne + ─── O ────── G ──────→ P ─── arc, retour vers la borne −
-                            I
+        ╭──────── −│+ ─────────────╮
+        │                          │      ← u_x   ⊙ u_z
+        ╰──╮                       │               ↓ u_y
+          P₀ · · · · · · · · · · · O
+           │                 θ  ╱
+           │               ╱
+           │        G ● ╱
+           │      ╱    ↘ F_L
+ palet P   ●  ↙ I
+            ╲
+             S               ⊗ B
 ```
 
 La force élémentaire de Laplace est $\mathrm d\vec F=I\,\mathrm d\vec\ell\times\vec B$. Avec $\vec u_r$ dirigé de $O$ vers $P$ et $\vec u_\theta=\vec u_z\times\vec u_r$, la résultante est
@@ -116,9 +128,9 @@ Ici $\mathrm T$ désigne la dimension d'un temps. C'est bien celle de $\ddot\the
 ### Q9
 #### Solution
 
-Posons $\theta_e=M_{\mathrm L}/K$, angle d'équilibre sous tension. La solution est de la forme $\theta_e+C\cos(\omega_0t)+D\sin(\omega_0t)$. L'angle et la vitesse sont continus à la mise sous tension : $\theta(0)=\dot\theta(0)=0$. On obtient $C=-\theta_e$ et $D=0$, d'où
+Posons $\theta_e=M_{\mathrm L}/K=IB\ell^2/(2K)$, angle d'équilibre sous tension. La solution est de la forme $\theta_e+C\cos(\omega_0t)+D\sin(\omega_0t)$. L'angle et la vitesse sont continus à la mise sous tension : $\theta(0)=\dot\theta(0)=0$. On obtient $C=-\theta_e$ et $D=0$, d'où
 
-$$\boxed{\theta(t)=\theta_e[1-\cos(\omega_0t)]},\qquad \theta_e=\frac{IB\ell^2}{2K}.$$
+$$\boxed{\theta(t)=\theta_e[1-\cos(\omega_0t)]}.$$
 
 ### Q10
 #### Solution
@@ -158,7 +170,7 @@ $$\boxed{\theta(t')=\theta_S\cos(\omega_0t')+\frac{v_1}{\omega_0}\sin(\omega_0t'
 ### Q13
 #### Solution
 
-Entre la position initiale et l'angle maximal, l'extrémité parcourt l'arc $\ell\theta_{\max}$. Son déplacement projeté sur la tangente initiale vaut $\ell\sin\theta_{\max}$, pratiquement égal à cet arc. Avec l'angle admis $0{,}096\,\mathrm{rad}$ :
+Hors contact, l'énergie mécanique se conserve. La tige revient donc en $S$ à la vitesse $-v_1$, puis retrace la phase alimentée jusqu'au repos à $\theta=0$. Entre les deux positions extrêmes, l'extrémité parcourt l'arc $\ell\theta_{\max}$. Son déplacement projeté sur la tangente initiale vaut $\ell\sin\theta_{\max}$, pratiquement égal à cet arc. Avec l'angle admis $0{,}096\,\mathrm{rad}$ :
 
 $$\boxed{\text{Course de l'aiguille}\simeq 0{,}030\times0{,}096\ \mathrm m\simeq2{,}9\ \mathrm{mm}}.$$
 
@@ -169,18 +181,16 @@ $$\boxed{\text{Course de l'aiguille}\simeq 0{,}030\times0{,}096\ \mathrm m\simeq
 
 La courbe part de $\theta=0$ avec une tangente horizontale. Tant que le contact est assuré, elle est convexe sur la montée car $\theta\leq\theta_S<\theta_e$. À l'ouverture, la pente reste positive et continue, mais l'accélération devient $-\omega_0^2\theta<0$. La courbe passe par un maximum arrondi, redescend jusqu'à $\theta_S$, puis revient, contact rétabli, à $0$ avec une vitesse nulle. Le cycle se reproduit sans amortissement dans ce modèle.
 
-**Il faut retenir le profil périodique non négatif, sans cassure de pente, avec changement de courbure aux deux passages par $\theta_S$.** Les quatre tracés étant absents de l'extrait, leur numéro ne peut pas être départagé par lecture.
+**La courbe 1 de la figure 3 est la bonne.** Elle présente des bosses identiques, arrondies au sommet et au retour à zéro, avec changement de courbure aux passages par $\theta_S$. Les courbes 2 et 4 présentent des pointes, et la courbe 3 donne des excursions successives de durées différentes.
 
 ## Partie II — Les pigments du tatouage
 
 ### Q15
 #### Solution
 
-Le comptage d'une maille cubique de type NaCl, structure usuelle de l'oxyde ferreux, donne pour un sous-réseau $8/8+6/2=4$ ions (sommets et centres de faces), et pour l'autre $12/4+1=4$ ions (milieux d'arêtes et centre). Le rapport fer/oxygène est donc $1:1$.
+D'après la figure 4, les sites noirs du fer occupent les sommets et les centres de faces, soit $8/8+6/2=4$ ions par maille. Les sites clairs des ions oxyde occupent les milieux d'arêtes et le centre du cube, soit $12/4+1=4$ ions par maille. Le rapport fer/oxygène est donc $1:1$.
 
 $$\boxed{\mathrm{FeO}}$$
-
-L'affectation graphique des sites n'est pas lisible sur la figure 4 extraite ; la formule est aussi confirmée directement par le texte, qui décompose $\mathrm{FeTiO_3}$ en $\mathrm{TiO_2}$ et $\mathrm{FeO}$.
 
 ### Q16
 #### Solution
@@ -203,8 +213,10 @@ La réaction directe est **endothermique**.
 
 À enthalpie standard de réaction constante, l'intégration de la loi de Van't Hoff entre $T_0$ et $T$ donne
 
-$$\ln\frac{K^\circ(T)}{K^\circ(T_0)}
-=\frac{\Delta_r H^\circ}{R}\left(\frac{1}{T_0}-\frac{1}{T}\right).$$
+$$
+\ln\frac{K^\circ(T)}{K^\circ(T_0)}
+=\frac{\Delta_r H^\circ}{R}\left(\frac{1}{T_0}-\frac{1}{T}\right).
+$$
 
 D'où
 
@@ -215,8 +227,10 @@ $$\boxed{K^\circ(T)=K^\circ(T_0)\exp\!\left[\frac{\Delta_r H^\circ}{R}\left(\fra
 
 À $1300\,\mathrm K$,
 
-$$\ln K^\circ=\ln(7\times10^{-19})
-+\frac{156000}{8{,}314}\left(\frac{1}{298}-\frac{1}{1300}\right)\simeq6{,}73.$$
+$$
+\ln K^\circ=\ln(7\times10^{-19})
++\frac{156000}{8{,}314}\left(\frac{1}{298}-\frac{1}{1300}\right)\simeq6{,}73.
+$$
 
 Ainsi **$K^\circ(1300\,\mathrm K)\simeq8{,}4\times10^2\gg1$** : la formation des produits est thermodynamiquement favorisée dans les conditions standard. Plus précisément, pour les solides purs et CO gaz parfait, le sens direct est favorisé tant que $p_{\mathrm{CO}}/p^\circ<K^\circ$.
 
@@ -286,14 +300,20 @@ L'onde se propage **sans absorption** à cette fréquence, avec $k'=\sqrt{\varep
 ### Q26
 #### Solution
 
-Il faut minimiser l'absorption conjointe de l'eau, de la mélanine et de l'hémoglobine sur le trajet jusqu'au pigment, alors que le $k''$ du pigment noir reste élevé. Pour une épaisseur $d$ de peau, on recherche une faible épaisseur optique $2k''_{\mathrm{peau}}d$.
+Il faut minimiser l'absorption conjointe de l'eau, de la mélanine et de l'oxyhémoglobine sur le trajet jusqu'au pigment, alors que le $k''$ du pigment noir reste élevé. Pour une épaisseur $d$ de peau, on recherche une faible épaisseur optique $2k''_{\mathrm{peau}}d$.
 
-**La fenêtre à rechercher est du côté du rouge et surtout du proche infrarouge, près du micromètre ; le laser à $1064\,\mathrm{nm}$ étudié ensuite en est un candidat.** On évite les fortes absorptions de l'hémoglobine et de la mélanine aux courtes longueurs d'onde, ainsi que les bandes d'absorption de l'eau dans l'infrarouge. Sans les tracés de la figure 5, les bornes de la fenêtre ne peuvent pas être lues.
+Sur la figure 5, l'absorption de l'oxyhémoglobine chute vers $700\,\mathrm{nm}$, celle de la mélanine décroît quand la longueur d'onde augmente, et celle de l'eau remonte fortement vers $1300\,\mathrm{nm}$. **La fenêtre s'étend approximativement de $700$ à $1300\,\mathrm{nm}$, avec un compromis favorable entre $1000$ et $1250\,\mathrm{nm}$.**
+
+À $1064\,\mathrm{nm}$, les coefficients des constituants sont de l'ordre de $1$ à $10\,\mathrm{cm^{-1}}$, contre $500\,\mathrm{cm^{-1}}$ pour le pigment noir.
 
 ### Q27
 #### Solution
 
-**La couleur perçue correspond aux radiations visibles que le pigment renvoie, donc à celles qu'il absorbe peu.** Pour chacun des jeux de courbes, on repère les bandes de faible absorption : si c'est le rouge qui est préservé, l'encre paraît rouge ; si c'est le bleu, elle paraît bleue ; si c'est le vert, elle paraît verte. Une absorption forte sur tout le visible est compatible avec une encre noire. La figure 6 extraite ne contient pas les spectres : l'association aux lettres **a, b, c** n'est pas déterminable.
+Sous lumière blanche, la couleur perçue résulte des radiations visibles peu absorbées. On retrouve ainsi, dans la figure 6, des teintes complémentaires des bandes les plus absorbées.
+
+- **a. Jaune et orange.** L'absorption est maximale dans le bleu, vers $450\,\mathrm{nm}$.
+- **b. Rouge, jusqu'au magenta.** L'absorption est forte dans le bleu-vert ou le vert, et faible dans le rouge.
+- **c. Violet, vert et bleu.** Le violet P.V.23 absorbe surtout le vert, vers $520\,\mathrm{nm}$. Le vert P.G.7 et les bleus P.B.15a et P.B.15b absorbent fortement dans l'orange et le rouge, en épargnant davantage le bleu ou le vert.
 
 ### Q28
 #### Solution
@@ -327,7 +347,7 @@ $$\boxed{\langle\vec\Pi(x)\rangle=\frac{k'E_0^2}{2\mu_0\omega}\,e^{-2k''x}\,\vec
 ### Q31
 #### Solution
 
-Notons $\mathcal I(x)=\langle\vec\Pi(x)\rangle\cdot\vec u_x$. Pour un cylindre de section $S$, le flux latéral est nul. En moyenne sur une période, la puissance absorbée est la puissance entrante moins la puissance sortante :
+Notons $\mathcal I(x)=\langle\vec\Pi(x)\rangle\cdot\vec u_x$. Pour un cylindre de section $S$, le flux latéral est nul. Sur une période, l'énergie électromagnétique stockée retrouve sa valeur initiale. La puissance moyenne absorbée est donc la puissance moyenne entrante moins la puissance moyenne sortante :
 
 $$p_v(x)S\,\mathrm dx=S[\mathcal I(x)-\mathcal I(x+\mathrm dx)].$$
 
@@ -353,15 +373,19 @@ La loi de Fourier en géométrie unidimensionnelle est
 
 $$\boxed{\vec j_{\mathrm{th}}=-\lambda_p\,\frac{\partial T}{\partial x}\,\vec u_x}.$$
 
-$\vec j_{\mathrm{th}}$ est la densité de flux thermique en $\mathrm{W\,m^{-2}}$, $\lambda_p$ la conductivité thermique en $\mathrm{W\,m^{-1}\,K^{-1}}$, $T$ la température en $\mathrm K$, $x$ la position en $\mathrm m$, et $\vec u_x$ un vecteur unitaire sans dimension. Le gradient est en $\mathrm{K\,m^{-1}}$. Le flux va du chaud vers le froid.
+$\vec j_{\mathrm{th}}$ est la densité de flux thermique en $\mathrm{W\,m^{-2}}$ et $\lambda_p$ la conductivité thermique en $\mathrm{W\,m^{-1}\,K^{-1}}$.
+
+La température $T$ est en $\mathrm K$ et la position $x$ en $\mathrm m$. Le gradient est en $\mathrm{K\,m^{-1}}$ et le vecteur unitaire $\vec u_x$ est sans dimension. Le flux va du chaud vers le froid.
 
 ### Q34
 #### Solution
 
 Pour la tranche de volume $S\,\mathrm dx$, la variation d'énergie interne par unité de temps est la somme des puissances conductives entrante moins sortante et de la puissance laser déposée :
 
-$$\rho_p c_p S\,\mathrm dx\,\partial_tT
-=S[j_{\mathrm{th},x}(x)-j_{\mathrm{th},x}(x+\mathrm dx)]+p_vS\,\mathrm dx.$$
+$$
+\rho_p c_p S\,\mathrm dx\,\partial_tT
+=S[j_{\mathrm{th},x}(x)-j_{\mathrm{th},x}(x+\mathrm dx)]+p_vS\,\mathrm dx.
+$$
 
 En divisant par le volume et en utilisant la loi de Fourier à $\lambda_p$ constante,
 
