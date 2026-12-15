@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2024 — sujet d'Amérique du Nord (code 24GENMATAN1, durée 2 h 00, 100 points, 8 pages). L'usage de la calculatrice avec le mode examen activé est autorisé (calculatrice « type collège » également) ; l'utilisation du dictionnaire est interdite. Le sujet comporte **cinq exercices indépendants**, que le candidat peut traiter dans l'ordre de son choix :
@@ -13,8 +15,6 @@
 - **Exercice 3 (20 points)** — trois tarifs de cinéma : association fonctions/tarifs, proportionnalité, lecture graphique et calculs de budgets ;
 - **Exercice 4 (21 points)** — construction d'une terrasse en béton de hauteur 15 cm : théorème de Pythagore, périmètre, volume de prisme, ratio de masses, achat de pots de peinture au coût minimum ;
 - **Exercice 5 (19 points)** — une figure codée (triangle équilatéral, parallélisme) puis un programme de tracé par blocs (type Scratch) : lecture de script et de grille.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (figure de l'homothétie de l'exercice 1, graphique de l'exercice 3, vues de la terrasse de l'exercice 4, figure codée, programme et grille de l'exercice 5). Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue).
 
 ## Exercice 1 (20 points) — cinq affirmations
 
@@ -71,11 +71,11 @@ $$
 Les nombres premiers compris entre 1 et 15 sont : $2\,; 3\,; 5\,; 7\,; 11\,; 13$, soit 6 issues favorables. Le tirage d'une boule parmi 15 est équiprobable, donc :
 
 $$
-P(\text{« nombre premier »}) = \frac{6}{15} = \frac{2}{5}
+P(\text{nombre premier}) = \frac{6}{15} = \frac{2}{5}
 $$
 
 $$
-\boxed{P(\text{« nombre premier »}) = \frac{2}{5} = 0{,}4}
+\boxed{P(\text{nombre premier}) = \frac{2}{5} = 0{,}4}
 $$
 
 **L'affirmation D est fausse** : la probabilité est $\frac{2}{5}$, pas $\frac{7}{15}$.
@@ -134,7 +134,9 @@ $$
 ### Q3
 #### Solution
 
-Le résultat s'exprime par $4(x+2)(5x-3)$. L'expression C, $(4x+8)(5x-3)$, convient car $4x + 8 = 4(x+2)$. L'expression D, $(x+2) \times 4 \times (5x-3)$, est exactement le produit des deux branches, elle convient aussi. L'expression A, $(x + 2\times 4)(x \times 5 - 3) = (x+8)(5x-3)$, et l'expression B, $(4x+2)(5x-3)$, inversent l'ordre des opérations d'une branche.
+Le résultat s'exprime par $4(x+2)(5x-3)$. L'expression C, $(4x+8)(5x-3)$, convient car $4x + 8 = 4(x+2)$. L'expression D, $(x+2) \times 4 \times (5x-3)$, est exactement le produit des deux branches, elle convient aussi.
+
+Dans A, la priorité de la multiplication donne $x + 2 \times 4 = x + 8$ car seul 2 est multiplié par 4. Dans B, $4x+2$ inverse les deux opérations de la branche de gauche.
 
 $$
 \boxed{\text{Les expressions C et D conviennent.}}
@@ -196,7 +198,7 @@ $$
 $$
 
 $$
-\boxed{33\ \text{€}}
+\boxed{33\ \text{euros}}
 $$
 
 ### Q2
@@ -209,7 +211,7 @@ $$
 $$
 
 $$
-\boxed{90\ \text{€}}
+\boxed{90\ \text{euros}}
 $$
 
 ### Q3
@@ -225,21 +227,13 @@ $$
 Un prix proportionnel au nombre d'entrées s'écrit $p = a \times x$ : c'est une fonction linéaire, dont la représentation graphique est une droite passant par l'origine. C'est la fonction $h : x \mapsto 11x$, droite (d1).
 
 $$
-\boxed{\text{Le tarif « Classique » propose un prix proportionnel au nombre d'entrées.}}
+\boxed{\text{Le tarif Classique propose un prix proportionnel au nombre d'entrées.}}
 $$
 
 ### Q5a
 #### Solution
 
-Avec 150 € et le tarif « Essentiel », le nombre d'entrées $x$ vérifie $50 + 5x \le 150$ :
-
-$$
-5x \le 100
-$$
-
-$$
-x \le 20
-$$
+Une fois l'abonnement « Essentiel » payé, il reste $150 - 50 = 100$ € pour les entrées à 5 € chacune. On peut donc acheter $100 \div 5 = 20$ entrées.
 
 $$
 \boxed{20\ \text{entrées au maximum}}
@@ -248,24 +242,10 @@ $$
 ### Q5b
 #### Solution
 
-Le tarif « Liberté » (240 € à l'année) devient le plus intéressant lorsque 240 € coûte moins cher que les deux autres tarifs. Il coûte déjà moins cher que le tarif « Classique » dès que $11x > 240$, c'est-à-dire $x \ge 22$. Il devient moins cher que le tarif « Essentiel » lorsque :
+Pour 38 entrées, « Essentiel » et « Liberté » coûtent tous deux 240 €. C'est le point d'intersection des droites (d2) et (d3). Pour 39 entrées, « Essentiel » coûte $50 + 5 \times 39 = 245$ € et « Classique » coûte $11 \times 39 = 429$ €. Ces deux prix continuent d'augmenter alors que « Liberté » reste à 240 €.
 
 $$
-50 + 5x > 240
-$$
-
-$$
-5x > 190
-$$
-
-$$
-x > 38
-$$
-
-Les droites (d2) et (d3) se coupent pour $x = 38$ (où les deux tarifs coûtent 240 €) ; à partir de l'entrée suivante, (d3) passe strictement en dessous de (d2) :
-
-$$
-\boxed{\text{À partir de 39 entrées, le tarif « Liberté » est le plus intéressant.}}
+\boxed{\text{Dès 39 entrées, le tarif Liberté est strictement le moins cher.}}
 $$
 
 ### Q5c
@@ -273,62 +253,76 @@ $$
 
 Avec un budget de 200 € :
 
-- tarif « Classique » : $11x \le 200$ donne $x \le 18{,}18$, soit **18 entrées** ;
-- tarif « Essentiel » : $50 + 5x \le 200$ donne $x \le 30$, soit **30 entrées** ;
-- tarif « Liberté » : l'abonnement seul (240 €) dépasse 200 €, donc **0 entrée**.
+- « Classique » permet d'acheter **18 entrées** car $18 \times 11 = 198$ € et $19 \times 11 = 209$ €.
+- « Essentiel » permet d'acheter **30 entrées** car $(200 - 50) \div 5 = 30$.
+- « Liberté » dépasse le budget avec son abonnement à 240 €.
 
 $$
-\boxed{\text{C'est le tarif « Essentiel » qui permet le plus grand nombre d'entrées : 30 entrées.}}
+\boxed{\text{C'est le tarif Essentiel qui permet le plus grand nombre d'entrées : 30 entrées.}}
 $$
 
 ## Exercice 4 (21 points) — la terrasse en béton
 
-**Limite de la source** : les deux vues de la terrasse (perspective et dessus) sont des images non lisibles dans l'extraction texte ; les longueurs utiles (côtés de la vue de dessus, cathètes du triangle dont FJ est l'hypoténuse) se lisent sur le sujet original. La méthode est donnée ci-dessous ; les questions 3b et 3c sont entièrement déductibles du texte, et pour la question 4 la méthode de choix des pots est complète (le décompte final dépend de la surface lue sur la vue de dessus).
-
 ### Q1
 #### Solution
 
-Sur la vue de dessus, le segment [FJ] est l'hypoténuse d'un triangle rectangle (codé sur la figure). D'après le **théorème de Pythagore**, dans un triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés :
+Les côtés opposés du rectangle EFGH ont la même longueur, donc $EF = HG = 6$ m. Comme F appartient au segment [EJ] et que $EJ = 10$ m, on obtient
 
 $$
-FJ^2 = a^2 + b^2
-$$
-
-où $a$ et $b$ sont les deux cathètes lues sur la vue de dessus. Avec les valeurs de la figure :
-
-$$
-FJ^2 = 16
-$$
-
-$$
-\boxed{FJ = \sqrt{16} = 4\ \text{m}}
+\begin{aligned}
+FJ &= EJ - EF \\
+   &= 10 - 6 \\
+   &= \boxed{4\ \text{m}}.
+\end{aligned}
 $$
 
 ### Q2
 #### Solution
 
-Les planches sont installées **tout autour** de la terrasse : la longueur minimale de planches est le **périmètre** de la terrasse, c'est-à-dire la somme des longueurs de tous les côtés de la vue de dessus (dont le segment [FJ] = 4 m de la Q1) :
+Le rectangle EFGH donne $GF = EH = 3$ m. Dans le triangle GFJ rectangle en F, le théorème de Pythagore donne
 
 $$
-L_{\text{planches}} = \text{somme des côtés de la vue de dessus}
+\begin{aligned}
+GJ^2 &= GF^2 + FJ^2 \\
+     &= 3^2 + 4^2 \\
+     &= 25.
+\end{aligned}
 $$
 
-(les valeurs numériques des côtés se lisent sur la vue de dessus, image non lisible dans l'extraction texte ; aucune valeur n'est inventée ici).
+Ainsi, $GJ = 5$ m. La longueur minimale de planches est le **périmètre** de la terrasse. Le segment [GF] est à l'intérieur de la terrasse.
+
+$$
+\begin{aligned}
+P &= EH + HG + GJ + JE \\
+  &= 3 + 6 + 5 + 10 \\
+  &= \boxed{24\ \text{m}}.
+\end{aligned}
+$$
 
 ### Q3a
 #### Solution
 
-La terrasse est un prisme droit de hauteur $h = 15$ cm $= 0{,}15$ m, dont la base est la vue de dessus, d'aire $\mathcal{A}$. D'après le rappel de l'énoncé :
+La base se compose du rectangle EFGH et du triangle GFJ rectangle en F. Son aire vaut
 
 $$
-V = \mathcal{A}_{\text{base}} \times \text{hauteur} = \mathcal{A} \times 0{,}15
+\begin{aligned}
+\mathcal{A} &= EF \times EH + \frac{GF \times FJ}{2} \\
+            &= 6 \times 3 + \frac{3 \times 4}{2} \\
+            &= 24\ \text{m}^2.
+\end{aligned}
 $$
 
-L'aire $\mathcal{A}$ se calcule sur la vue de dessus en découpant la figure (rectangle et triangle rectangle dont [FJ] = 4 m est l'hypoténuse). Le volume est inférieur à 4 m³ dès que $\mathcal{A} < \frac{4}{0{,}15} \approx 26{,}7$ m², ce qui est bien le cas :
+La hauteur du prisme est $h = 15$ cm, soit 0,15 m. On obtient donc
 
 $$
-\boxed{V = \mathcal{A} \times 0{,}15\ \text{m}^3 < 4\ \text{m}^3}
+\begin{aligned}
+V &= \mathcal{A} \times h \\
+  &= 24 \times 0{,}15\ \text{m}^3 \\
+  &= \boxed{3{,}6\ \text{m}^3}.
+\end{aligned}
 $$
+
+Le volume de la terrasse est bien inférieur à 4 m³.
 
 ### Q3b
 #### Solution
@@ -378,19 +372,37 @@ $$
 **Surface à peindre** : la surface supérieure de la terrasse, d'aire $\mathcal{A}$ (vue de dessus, voir Q3a). **Peinture nécessaire** : deux couches, et 1 L de peinture réalise une couche de 5 m², donc 1 L couvre 2,5 m² en deux couches. Le volume de peinture nécessaire est :
 
 $$
-V_{\text{peinture}} = \frac{2 \times \mathcal{A}}{5}\ \text{L}
+\begin{aligned}
+V_{\text{peinture}} &= \frac{2 \times 24}{5}\ \text{L} \\
+                    &= 9{,}6\ \text{L}.
+\end{aligned}
 $$
 
-**Choix des pots au coût minimum** : le pot B (10 L à 129,90 €) revient à 12,99 €/L, moins cher que le pot A (5 L à 79,90 €, soit 15,98 €/L). Avec l'offre « −50 % sur le deuxième article identique », acheter deux pots B identiques coûte $129{,}90 + 64{,}95 = 194{,}85$ € pour 20 L, soit 9,74 €/L : c'est le meilleur prix au litre. Le nombre exact de pots (A et/ou B, en achetant de préférence les pots par deux identiques pour bénéficier de l'offre) se déduit de $V_{\text{peinture}}$ ; la surface $\mathcal{A}$ se lisant sur la vue de dessus (image non lisible dans l'extraction texte), le décompte final des pots n'est pas inventé ici.
+Un seul pot A de 5 L est insuffisant. Deux pots A fournissent 10 L et le second est à moitié prix. Leur coût total est de
+
+$$
+79{,}90 + \frac{79{,}90}{2} = 119{,}85\ \text{euros}.
+$$
+
+Un seul pot B de 10 L coûte déjà 129,90 €. Tout achat comprenant un pot B revient donc plus cher. **Le coût minimal est de 119,85 € pour deux pots A.**
 
 ## Exercice 5 (19 points) — figure codée et programme de tracé
 
-**Partie A — géométrie.** Données du texte : les points A, C et E sont alignés ; les points B, C et D sont alignés ; $AB = 240$ mm ; $CE = 80$ mm. Le codage de la figure est une image non lisible dans l'extraction texte.
+**Partie A — géométrie.** Données du texte : les points A, C et E sont alignés ; les points B, C et D sont alignés ; $AB = 240$ mm ; $CE = 80$ mm.
 
 ### Q1
 #### Solution
 
-D'après le codage de la figure, le triangle ABC possède deux côtés égaux et un angle de 60°. Or un triangle isocèle qui possède un angle de 60° est **équilatéral**. Comme $AB = 240$ mm :
+Les angles $\widehat{CAB}$ et $\widehat{ABC}$ portent le même codage. Comme le premier mesure $60^\circ$, le second mesure aussi $60^\circ$. La somme des angles d'un triangle vaut $180^\circ$, donc
+
+$$
+\begin{aligned}
+\widehat{ACB} &= 180^\circ - 60^\circ - 60^\circ \\
+             &= 60^\circ.
+\end{aligned}
+$$
+
+Les trois angles du triangle ABC sont égaux. Sachant que $AB = 240$ mm, on en déduit
 
 $$
 \boxed{\text{Le triangle ABC est équilatéral, de côté } 240\ \text{mm}.}
@@ -399,7 +411,7 @@ $$
 ### Q2
 #### Solution
 
-ABC étant équilatéral, chaque angle mesure 60°, donc $\widehat{ACB} = 60°$. Les points A, C, E alignés et B, C, D alignés rendent les angles $\widehat{ACB}$ et $\widehat{DCE}$ **opposés par le sommet** :
+Le point C est situé entre A et E et entre B et D. Les angles $\widehat{ACB}$ et $\widehat{DCE}$ sont donc **opposés par le sommet**. D'après la question 1, on obtient
 
 $$
 \widehat{DCE} = \widehat{ACB} = 60°
@@ -411,12 +423,16 @@ $$
 \boxed{\text{Les droites (DE) et (AB) sont parallèles.}}
 $$
 
-**Partie B — programme de tracé.** Le programme (image non lisible dans l'extraction texte) trace la figure précédente ; il comporte une variable nommée « côté » ; les longueurs sont données en pas (1 pas = 1 mm) ; l'instruction « avancer de … pas » dirige le lutin horizontalement vers la droite.
+**Partie B — programme de tracé.** Le programme utilise la variable « côté ». Un pas représente 1 mm. À la ligne 3, l'instruction « s'orienter à 90 » dirige le lutin horizontalement vers la droite.
 
 ### Q1
 #### Solution
 
-**Méthode** : les coordonnées du point de départ du lutin se lisent sur la figure « Départ du lutin » du sujet (grille graduée avec ses axes). Cette figure étant une image non lisible dans l'extraction texte, les coordonnées ne sont pas déductibles du texte seul et ne sont pas inventées ici.
+La ligne 2 du programme donne les coordonnées du point de départ du lutin.
+
+$$
+\boxed{(-180\,;\,-150)}
+$$
 
 ### Q2
 #### Solution
@@ -434,7 +450,7 @@ $$
 ### Q3
 #### Solution
 
-**Méthode** : on exécute le programme ligne par ligne à partir de la case D8 (chaque bloc « avancer de … pas » déplace le lutin horizontalement, les rotations modifiant son orientation) et on lit la case dans laquelle se trouve le lutin juste après l'exécution de la ligne 7. Le contenu des lignes 1 à 9 étant une image non lisible dans l'extraction texte, la case finale n'est pas inventée ici.
+Après le tracé du triangle ABC à la ligne 5, le lutin est revenu au point A, en D8, orienté vers la droite. À la ligne 6, il tourne de $60^\circ$ vers la gauche et s'oriente alors vers C. Comme $AC = 240$ mm, les 240 pas de la ligne 7 l'amènent au point C, dans la **case G3**.
 
 ### Q4
 #### Solution
@@ -448,14 +464,13 @@ $$
 L'instruction « côté / 3 » de la ligne 8 calcule donc, en pas, le côté du petit triangle équilatéral CDE : c'est le tiers du côté du grand triangle ABC ($80 = 240/3$), ce qui permet de tracer CDE après ABC avec le même bloc « triangle ».
 
 $$
-\boxed{\text{« côté / 3 »} = 80\ \text{pas} = CE\ \text{: c'est le côté du triangle CDE.}}
+\boxed{\frac{\text{côté}}{3} = 80\ \text{pas} = CE\ \text{: c'est le côté du triangle CDE.}}
 $$
 
 ## Bilan
 
 - **Exercice 1** : moyenne = somme des valeurs / effectif (57/5 = 11,40 €) ; médiane d'une série de 5 valeurs triées (3e valeur : 12 €, pas 10 €) ; vitesse moyenne $v = d/t$, conversion m/s → km/h par × 3,6 (20 m en 6 s = 12 km/h, pas 14 km/h) ; probabilité = cas favorables / cas possibles (6 premiers sur 15 = 2/5, pas 7/15) ; homothétie de rapport $k$ : longueurs × $\lvert k \rvert$, aires × $k^2$ (rapport −3 → aires × 9, pas 3).
 - **Exercice 2** : programme de calcul = deux branches $4(x+2)$ et $5x-3$, résultat = produit ; vérification (x = 2 → 112), évaluation (x = −3 → 72), expressions équivalentes (C et D), zéros par la règle du produit nul ($x = -2$ ou $x = 3/5$), développement $(4x+2)(5x-3) = 20x^2 - 2x - 6$.
-- **Exercice 3** : tarifs associés aux fonctions ($h(x) = 11x$ Classique, $f(x) = 50+5x$ Essentiel, $g(x) = 240$ Liberté) ; proportionnalité ⇔ droite passant par l'origine (Classique) ; budgets par inéquations : 20 entrées max à 150 € en Essentiel, Liberté le plus intéressant à partir de 39 entrées (intersection de (d2) et (d3) en x = 38), 30 entrées à 200 € en Essentiel.
-- **Exercice 4** : Pythagore dans la vue de dessus (FJ = 4 m) ; planches = périmètre de la vue de dessus ; volume du prisme $V = \mathcal{A} \times 0{,}15\ \text{m} < 4\ \text{m}^3$ ; ciment : 250 kg/m³ × 4 m³ = 1 000 kg ; ratio 2:7:5 → 1 part = 500 kg → gravier 3 500 kg, sable 2 500 kg ; peinture : 2 couches, 1 L pour 5 m² par couche, pot B (10 L) plus avantageux surtout par deux avec l'offre −50 % sur le deuxième identique.
+- **Exercice 3** : tarifs associés aux fonctions ($h(x) = 11x$ Classique, $f(x) = 50+5x$ Essentiel, $g(x) = 240$ Liberté) ; proportionnalité ⇔ droite passant par l'origine (Classique) ; budgets : 20 entrées max à 150 € en Essentiel, Liberté strictement le moins cher à partir de 39 entrées (intersection de (d2) et (d3) en x = 38), 30 entrées à 200 € en Essentiel.
+- **Exercice 4** — Par différence, FJ vaut 4 m. Par le théorème de Pythagore, GJ vaut 5 m. Il faut 24 m de planches. La terrasse de 24 m² a un volume de 3,6 m³. Pour 4 m³ de béton, le ratio 2:7:5 donne 1 000 kg de ciment, 3 500 kg de gravier et 2 500 kg de sable. Les deux couches nécessitent 9,6 L de peinture. Deux pots A coûtent 119,85 € après réduction.
 - **Exercice 5** : un triangle isocèle avec un angle de 60° est équilatéral ; angles opposés par le sommet en C, puis angles alternes-internes égaux → (DE) ∥ (AB) ; programme Scratch : variable « côté » = 240 pas (côté de ABC, 1 pas = 1 mm), « côté/3 » = 80 pas = CE (côté de CDE) ; lecture de la grille et exécution pas à pas du script.
-- **Limites** : les questions appuyées sur des images non lisibles (figures des exercices 1, 3, 4 et 5) ont été traitées par la méthode, avec les réponses déductibles du texte ; aucune valeur non lisible dans le texte n'a été inventée (voir la revue).

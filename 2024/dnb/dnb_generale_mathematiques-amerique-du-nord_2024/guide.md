@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2024 — sujet d'Amérique du Nord (code 24GENMATAN1, durée 2 h 00, 100 points, 8 pages). L'usage de la calculatrice avec le mode examen activé est autorisé (calculatrice « type collège » également) ; l'utilisation du dictionnaire est interdite. Le sujet comporte **cinq exercices indépendants**, à traiter dans l'ordre de son choix : 20 + 20 + 20 + 21 + 19 points.
@@ -12,17 +14,19 @@
 
 - **Exercice 1 (20 points)** — cinq affirmations vrai/faux : statistiques (moyenne, médiane d'une série), vitesse moyenne et conversion d'unités, probabilité dans un tirage équiprobable, homothétie (effet du rapport sur les longueurs et les aires) ;
 - **Exercice 2 (20 points)** — un programme de calcul à deux branches : vérification sur un exemple, évaluation avec un nombre négatif, expression littérale du résultat, zéros (règle du produit nul), développement et réduction (double distributivité) ;
-- **Exercice 3 (20 points)** — trois tarifs de cinéma modélisés par trois fonctions (linéaire, affine, constante) : proportionnalité, lecture graphique, comparaison de tarifs et budgets (inéquations) ;
+- **Exercice 3 (20 points)** — trois tarifs de cinéma modélisés par trois fonctions (linéaire, affine, constante) : proportionnalité, lecture graphique, comparaison de tarifs et budgets ;
 - **Exercice 4 (21 points)** — une terrasse en béton de hauteur 15 cm : théorème de Pythagore, périmètre, volume d'un prisme, partage proportionnel (ratio), achat optimal de pots de peinture (coût minimum, offre promotionnelle) ;
 - **Exercice 5 (19 points)** — partie A : géométrie sur une figure codée (caractérisation du triangle équilatéral, angles opposés par le sommet, angles alternes-internes) ; partie B : lecture d'un programme de tracé par blocs (type Scratch), variable, pas, grille.
 
 **Difficulté et gestion du temps** : 2 h pour cinq exercices indépendants, soit environ 20 à 25 minutes par exercice (un peu plus pour les exercices 4 et 5). Toutes les questions rapportent des points et beaucoup sont très rapides : ne pas rester bloqué. **Questions abordables à ne pas laisser passer** : les cinq affirmations de l'exercice 1 (justifications courtes), les questions 1 à 3 de l'exercice 2, les questions 1 à 4 de l'exercice 3, les questions 3b et 3c de l'exercice 4, la question 4 de la partie B de l'exercice 5.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (figure de l'homothétie de l'exercice 1, graphique de l'exercice 3, vues de la terrasse de l'exercice 4, figure codée, programme et grille de l'exercice 5). Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue).
-
 ## Exercice 1 (20 points) — cinq affirmations
 
-**Rappel de cours** : la moyenne d'une série est la somme des valeurs divisée par l'effectif total ; la médiane d'une série de $n$ valeurs est, après tri par ordre croissant, la valeur du milieu (moyenne des deux valeurs centrales si $n$ est pair). La vitesse moyenne est $v = \frac{d}{t}$, et $1\ \text{m/s} = 3{,}6\ \text{km/h}$. Dans une expérience aléatoire équiprobable, la probabilité d'un événement est $\frac{\text{effectif favorable}}{\text{effectif total}}$. Une homothétie de rapport $k$ multiplie les longueurs par $\lvert k \rvert$ et les aires par $k^2$.
+**Rappel de cours** : la moyenne d'une série est la somme des valeurs divisée par l'effectif total ; la médiane d'une série de $n$ valeurs est, après tri par ordre croissant, la valeur du milieu (moyenne des deux valeurs centrales si $n$ est pair).
+
+La vitesse moyenne est $v = \frac{d}{t}$, et $1\ \text{m/s} = 3{,}6\ \text{km/h}$. Dans une expérience aléatoire équiprobable, la probabilité d'un événement est $\frac{\text{effectif favorable}}{\text{effectif total}}$.
+
+Une homothétie de rapport $k$ multiplie les longueurs par $\lvert k \rvert$ (le rapport pris sans son signe) et les aires par $k^2$.
 
 ### Q1a — Affirmation A
 > [!INDICATION]
@@ -104,17 +108,17 @@ $$
 Les nombres premiers entre 1 et 15 sont $2\,; 3\,; 5\,; 7\,; 11\,; 13$ : il y en a 6. Le tirage étant équiprobable :
 
 $$
-P(\text{« nombre premier »}) = \frac{6}{15} = \frac{2}{5}
+P(\text{nombre premier}) = \frac{6}{15} = \frac{2}{5}
 $$
 
 $$
-\boxed{P(\text{« nombre premier »}) = \frac{2}{5} = 0{,}4}
+\boxed{P(\text{nombre premier}) = \frac{2}{5} = 0{,}4}
 $$
 
 **L'affirmation D est fausse** : la probabilité est $\frac{2}{5}$, pas $\frac{7}{15}$.
 
 > [!PIEGE]
-> Compter 7 « nombres premiers » reviendrait à inclure 1, qui n'est pas premier, ou à confondre avec les nombres impairs.
+> Inclure 1 donnerait à tort sept nombres premiers. Un nombre premier a exactement deux diviseurs positifs distincts, alors que 1 en a un seul.
 
 ### Q4 — Affirmation E
 > [!INDICATION]
@@ -193,7 +197,9 @@ $$
 
 #### Solution
 
-Le résultat est $4(x+2)(5x-3)$. L'expression C, $(4x+8)(5x-3)$, convient car $4x+8 = 4(x+2)$. L'expression D, $(x+2) \times 4 \times (5x-3)$, est exactement le produit des deux branches : elle convient aussi. L'expression A, $(x+8)(5x-3)$, et l'expression B, $(4x+2)(5x-3)$, inversent l'ordre des opérations d'une branche.
+Le résultat est $4(x+2)(5x-3)$. L'expression C, $(4x+8)(5x-3)$, convient car $4x+8 = 4(x+2)$. L'expression D, $(x+2) \times 4 \times (5x-3)$, est exactement le produit des deux branches : elle convient aussi.
+
+Dans A, la priorité de la multiplication donne $x + 2 \times 4 = x + 8$ car seul 2 est multiplié par 4. Dans B, $4x+2$ inverse les deux opérations de la branche de gauche.
 
 $$
 \boxed{\text{Les expressions C et D conviennent.}}
@@ -252,7 +258,9 @@ $$
 
 ## Exercice 3 (20 points) — les tarifs du cinéma
 
-**Rappel de cours** : une fonction linéaire $x \mapsto ax$ est représentée par une droite passant par l'origine (prix proportionnel à $x$) ; une fonction affine $x \mapsto ax + b$ est représentée par une droite qui coupe l'axe des ordonnées en $b$ ; une fonction constante est représentée par une droite horizontale. Pour un budget $B$ et un tarif $p(x)$, le nombre maximal d'entrées s'obtient en résolvant l'inéquation $p(x) \le B$.
+**Rappel de cours** : une fonction linéaire $x \mapsto ax$ est représentée par une droite passant par l'origine (prix proportionnel à $x$) ; une fonction affine $x \mapsto ax + b$ est représentée par une droite qui coupe l'axe des ordonnées en $b$ ; une fonction constante est représentée par une droite horizontale.
+
+Pour trouver le nombre maximal d'entrées, on peut lire sur le graphique le nombre d'entrées correspondant au budget et vérifier si le prix total dépasserait le budget avec une entrée de plus.
 
 ### Q1
 > [!INDICATION]
@@ -265,7 +273,7 @@ $$
 $$
 
 $$
-\boxed{33\ \text{€}}
+\boxed{33\ \text{euros}}
 $$
 
 ### Q2
@@ -279,7 +287,7 @@ $$
 $$
 
 $$
-\boxed{90\ \text{€}}
+\boxed{90\ \text{euros}}
 $$
 
 ### Q3
@@ -304,7 +312,7 @@ $$
 C'est la fonction linéaire $h : x \mapsto 11x$, représentée par la droite (d1), qui passe par l'origine.
 
 $$
-\boxed{\text{Le tarif « Classique » propose un prix proportionnel au nombre d'entrées.}}
+\boxed{\text{Le tarif Classique propose un prix proportionnel au nombre d'entrées.}}
 $$
 
 > [!METHODE]
@@ -312,105 +320,79 @@ $$
 
 ### Q5a
 > [!INDICATION]
-> Avec 150 € et le tarif « Essentiel », écrire l'inéquation que doit vérifier le nombre d'entrées $x$.
+> Dans le budget de 150 €, quelle somme reste-t-il après paiement de l'abonnement « Essentiel » ?
 
 > [!INDICATION]
-> Résoudre $50 + 5x \le 150$ ; le nombre d'entrées est un entier.
+> Diviser la somme restante par le prix d'une entrée.
 
 #### Solution
 
-$$
-50 + 5x \le 150
-$$
+Une fois l'abonnement « Essentiel » payé, il reste $150 - 50 = 100$ € pour les entrées à 5 € chacune.
 
 $$
-5x \le 100
-$$
-
-$$
-\boxed{x \le 20}
+\boxed{100 \div 5 = 20}
 $$
 
 **20 entrées au maximum.**
 
 ### Q5b
 > [!INDICATION]
-> « Le plus intéressant » signifie « le moins cher » : à partir de quand 240 € (Liberté) coûte-t-il moins cher que le tarif « Essentiel » ?
+> À quel nombre d'entrées les tarifs « Liberté » et « Essentiel » sont-ils à égalité ?
 
 > [!INDICATION]
 > Chercher l'intersection des droites (d2) et (d3) (résoudre $50 + 5x = 240$), puis regarder de quel côté (d3) est en dessous. Ne pas oublier de vérifier aussi le tarif « Classique ».
 
 #### Solution
 
-Le tarif « Liberté » devient moins cher que le tarif « Classique » dès que $11x > 240$, soit $x \ge 22$. Il devient moins cher que le tarif « Essentiel » lorsque :
+Pour 38 entrées, « Essentiel » et « Liberté » coûtent tous deux 240 €. C'est le point d'intersection des droites (d2) et (d3). Pour 39 entrées, « Essentiel » coûte $50 + 5 \times 39 = 245$ € et « Classique » coûte $11 \times 39 = 429$ €. Ces deux prix continuent d'augmenter alors que « Liberté » reste à 240 €.
 
 $$
-50 + 5x > 240
-$$
-
-$$
-5x > 190
-$$
-
-$$
-x > 38
-$$
-
-Les droites (d2) et (d3) se coupent en $x = 38$ (les deux tarifs y coûtent 240 €) ; à partir de l'entrée suivante, (d3) est strictement en dessous :
-
-$$
-\boxed{\text{À partir de 39 entrées, le tarif « Liberté » est le plus intéressant.}}
+\boxed{\text{Dès 39 entrées, le tarif Liberté est strictement le moins cher.}}
 $$
 
 > [!PIEGE]
-> Ne pas répondre 38 : à 38 entrées, « Liberté » et « Essentiel » coûtent la même chose (240 €) ; c'est à partir de 39 entrées que « Liberté » est strictement le moins cher.
+> Distinguer l'égalité de prix à 38 entrées de l'avantage strict de « Liberté » à partir de 39 entrées.
 
 ### Q5c
 > [!INDICATION]
-> Pour chaque tarif, écrire le nombre maximal d'entrées achetables avec 200 € (inéquation $p(x) \le 200$).
+> Pour chaque tarif accessible avec 200 €, calculer le nombre d'entrées en pensant à déduire le coût éventuel de l'abonnement.
 
 > [!INDICATION]
-> Comparer les trois nombres obtenus ; le tarif « Liberté » a un abonnement de 240 €, que vaut-il par rapport au budget ?
+> Une entrée s'achète en entier. Vérifier que l'entrée supplémentaire ferait dépasser le budget.
 
 #### Solution
 
-- « Classique » : $11x \le 200$ donne $x \le 18{,}18$, soit **18 entrées** ;
-- « Essentiel » : $50 + 5x \le 200$ donne $x \le 30$, soit **30 entrées** ;
-- « Liberté » : 240 € > 200 €, donc **0 entrée**.
+- « Classique » permet d'acheter **18 entrées** car $18 \times 11 = 198$ € et $19 \times 11 = 209$ €.
+- « Essentiel » permet d'acheter **30 entrées** car $(200 - 50) \div 5 = 30$.
+- « Liberté » dépasse le budget avec son abonnement à 240 €.
 
 $$
-\boxed{\text{Tarif « Essentiel » : 30 entrées, le plus grand nombre possible.}}
+\boxed{\text{Tarif Essentiel : 30 entrées, le plus grand nombre possible.}}
 $$
 
 ## Exercice 4 (21 points) — la terrasse en béton
 
-**Rappel de cours** : dans un triangle rectangle, le théorème de Pythagore relie l'hypoténuse $c$ aux cathètes $a$ et $b$ par $c^2 = a^2 + b^2$. Le périmètre d'un polygone est la somme de ses côtés. Le volume d'un prisme est $V = \mathcal{A}_{\text{base}} \times h$. Un ratio $2:7:5$ signifie que les grandeurs se partagent en $2+7+5 = 14$ parts égales. Pour un achat au coût minimum, comparer les prix au litre (ou à l'unité) et utiliser les offres promotionnelles.
+**Rappel de cours** : dans un triangle rectangle, le théorème de Pythagore relie l'hypoténuse $c$ aux cathètes $a$ et $b$ par $c^2 = a^2 + b^2$. Le périmètre d'un polygone est la somme de ses côtés. Le volume d'un prisme est $V = \mathcal{A}_{\text{base}} \times h$.
 
-**Limite de la source** : les vues de la terrasse (perspective et dessus) sont des images non lisibles dans l'extraction texte ; les longueurs utiles s'y lisent sur le sujet original.
+Le ratio $2:7:5$ répartit les $2+7+5 = 14$ parts égales entre les trois ingrédients à raison de 2, 7 et 5 parts respectivement. Pour minimiser le coût, comparer les prix totaux des achats qui fournissent assez de peinture, réduction comprise.
 
 ### Q1
 > [!INDICATION]
-> Sur la vue de dessus, repérer le triangle rectangle dont [FJ] est l'hypoténuse.
+> Dans le rectangle EFGH, quel côté a la même longueur que [EF] ?
 
 > [!INDICATION]
-> Appliquer le théorème de Pythagore avec les deux cathètes lues sur la vue de dessus ; conclure que FJ = 4 m.
+> Repérer F sur [EJ]. Quelle longueur faut-il soustraire de EJ pour obtenir FJ ?
 
 #### Solution
 
-D'après la vue de dessus, [FJ] est l'hypoténuse d'un triangle rectangle. D'après le théorème de Pythagore :
+Les côtés opposés du rectangle EFGH ont la même longueur, donc $EF = HG = 6$ m. Comme F appartient au segment [EJ] et que $EJ = 10$ m, on obtient
 
 $$
-FJ^2 = a^2 + b^2
-$$
-
-où $a$ et $b$ sont les deux cathètes lues sur la figure. Avec les valeurs de la vue de dessus :
-
-$$
-FJ^2 = 16
-$$
-
-$$
-\boxed{FJ = \sqrt{16} = 4\ \text{m}}
+\begin{aligned}
+FJ &= EJ - EF \\
+   &= 10 - 6 \\
+   &= \boxed{4\ \text{m}}.
+\end{aligned}
 $$
 
 ### Q2
@@ -418,17 +400,29 @@ $$
 > Les planches délimitent la terrasse « tout autour » : à quelle grandeur géométrique correspond la longueur totale de planches ?
 
 > [!INDICATION]
-> Additionner tous les côtés de la vue de dessus (y compris [FJ] = 4 m, calculé à la Q1).
+> Calculer la longueur du côté oblique [GJ] avec le théorème de Pythagore. Suivre ensuite le contour extérieur de la terrasse.
 
 #### Solution
 
-La longueur minimale de planches est le **périmètre** de la terrasse :
+Le rectangle EFGH donne $GF = EH = 3$ m. Dans le triangle GFJ rectangle en F, le théorème de Pythagore donne
 
 $$
-L_{\text{planches}} = \text{somme des côtés de la vue de dessus}
+\begin{aligned}
+GJ^2 &= GF^2 + FJ^2 \\
+     &= 3^2 + 4^2 \\
+     &= 25.
+\end{aligned}
 $$
 
-(les valeurs numériques des côtés se lisent sur la vue de dessus, image non lisible dans l'extraction texte ; aucune valeur n'est inventée ici).
+Ainsi, $GJ = 5$ m. La longueur minimale de planches est le **périmètre** de la terrasse. Le segment [GF] est à l'intérieur de la terrasse.
+
+$$
+\begin{aligned}
+P &= EH + HG + GJ + JE \\
+  &= 3 + 6 + 5 + 10 \\
+  &= \boxed{24\ \text{m}}.
+\end{aligned}
+$$
 
 ### Q3a
 > [!INDICATION]
@@ -439,17 +433,27 @@ $$
 
 #### Solution
 
-La terrasse est un prisme de hauteur $h = 15$ cm $= 0{,}15$ m et de base la vue de dessus, d'aire $\mathcal{A}$ :
+La base se compose du rectangle EFGH et du triangle GFJ rectangle en F. Son aire vaut
 
 $$
-V = \mathcal{A} \times 0{,}15
+\begin{aligned}
+\mathcal{A} &= EF \times EH + \frac{GF \times FJ}{2} \\
+            &= 6 \times 3 + \frac{3 \times 4}{2} \\
+            &= 24\ \text{m}^2.
+\end{aligned}
 $$
 
-L'aire $\mathcal{A}$ se calcule sur la vue de dessus (rectangle + triangle rectangle dont [FJ] = 4 m est l'hypoténuse). Le volume est inférieur à 4 m³ dès que $\mathcal{A} < \frac{4}{0{,}15} \approx 26{,}7$ m², ce qui est le cas :
+La hauteur du prisme est $h = 15$ cm, soit 0,15 m. On obtient donc
 
 $$
-\boxed{V = \mathcal{A} \times 0{,}15\ \text{m}^3 < 4\ \text{m}^3}
+\begin{aligned}
+V &= \mathcal{A} \times h \\
+  &= 24 \times 0{,}15\ \text{m}^3 \\
+  &= \boxed{3{,}6\ \text{m}^3}.
+\end{aligned}
 $$
+
+Le volume de la terrasse est bien inférieur à 4 m³.
 
 > [!PIEGE]
 > Convertir la hauteur en mètres avant le calcul (15 cm = 0,15 m), sinon le volume est faux d'un facteur 100.
@@ -508,23 +512,32 @@ $$
 > Surface à peindre = surface supérieure de la terrasse (aire de la vue de dessus). Deux couches sont nécessaires et 1 L réalise une couche de 5 m² : quel volume de peinture faut-il au total ?
 
 > [!INDICATION]
-> Comparer le prix au litre du pot A (5 L, 79,90 €) et du pot B (10 L, 129,90 €).
+> Pour chaque type de pot, déterminer le nombre minimal de pots qui suffit pour les deux couches.
 
 > [!INDICATION]
-> L'offre « −50 % sur le deuxième article identique » rend l'achat de deux pots identiques particulièrement intéressant : calculer le prix au litre de deux pots B, et de deux pots A. Le nombre de pots se déduit du volume nécessaire.
+> Comparer les montants à payer en appliquant la remise de 50 % sur le deuxième pot identique.
 
 #### Solution
 
-**Volume de peinture** : deux couches, 1 L pour 5 m² par couche, donc 1 L couvre 2,5 m² en deux couches. Pour une surface $\mathcal{A}$ :
+**Volume de peinture** : deux couches, 1 L pour 5 m² par couche, donc 1 L couvre 2,5 m² en deux couches. La surface de 24 m² trouvée à la Q3a nécessite donc le volume suivant.
 
 $$
-V_{\text{peinture}} = \frac{2 \times \mathcal{A}}{5}\ \text{L}
+\begin{aligned}
+V_{\text{peinture}} &= \frac{2 \times 24}{5}\ \text{L} \\
+                    &= 9{,}6\ \text{L}.
+\end{aligned}
 $$
 
-**Choix des pots** : pot A : $\frac{79{,}90}{5} = 15{,}98$ €/L ; pot B : $\frac{129{,}90}{10} = 12{,}99$ €/L. Avec l'offre, deux pots B identiques coûtent $129{,}90 + 64{,}95 = 194{,}85$ € pour 20 L, soit 9,74 €/L (deux pots A : $79{,}90 + 39{,}95 = 119{,}85$ € pour 10 L, soit 11,99 €/L). **Le pot B, acheté de préférence par deux identiques pour bénéficier de la réduction, est le choix le plus économique** ; le nombre exact de pots (A et/ou B) se déduit de $V_{\text{peinture}}$. La surface $\mathcal{A}$ se lisant sur la vue de dessus (image non lisible dans l'extraction texte), le décompte final n'est pas inventé ici.
+Un seul pot A de 5 L est insuffisant. Deux pots A fournissent 10 L et le second est à moitié prix. Leur coût total est de
+
+$$
+79{,}90 + \frac{79{,}90}{2} = 119{,}85\ \text{euros}.
+$$
+
+Un seul pot B de 10 L coûte déjà 129,90 €. Tout achat comprenant un pot B revient donc plus cher. **Le coût minimal est de 119,85 € pour deux pots A.**
 
 > [!METHODE]
-> Achat au coût minimum : calculer le volume nécessaire, puis comparer les combinaisons de pots possibles en ramenant tout au prix au litre (ou à l'unité de volume), sans oublier l'offre promotionnelle sur le deuxième article identique.
+> Le prix au litre ne suffit pas pour choisir des pots vendus entiers. Ici, deux pots B coûteraient 194,85 € pour 20 L. Même avec un prix au litre avantageux, on paierait davantage pour une quantité de peinture inutile.
 
 ## Exercice 5 (19 points) — figure codée et programme de tracé
 
@@ -532,18 +545,27 @@ $$
 
 **Rappel de cours (partie B)** : dans un programme par blocs (type Scratch), on exécute les instructions dans l'ordre ; « avancer de $n$ pas » déplace le lutin de $n$ pas dans sa direction ; une variable mémorise une valeur réutilisable ; un bloc personnalisé regroupe plusieurs instructions.
 
-**Partie A — géométrie.** Données du texte : A, C, E alignés ; B, C, D alignés ; $AB = 240$ mm ; $CE = 80$ mm. Le codage de la figure est une image non lisible dans l'extraction texte.
+**Partie A — géométrie.** Données du texte : A, C, E alignés ; B, C, D alignés ; $AB = 240$ mm ; $CE = 80$ mm.
 
 ### Q1
 > [!INDICATION]
-> Quelles conditions le codage de la figure donne-t-il au triangle ABC (côtés égaux, angle) ?
+> Quels angles portent le même codage dans le triangle ABC ?
 
 > [!INDICATION]
-> Quelle caractérisation du triangle équilatéral s'applique alors ?
+> Calculer le troisième angle à l'aide de la somme des angles d'un triangle. Quelle propriété permet alors de conclure ?
 
 #### Solution
 
-D'après le codage de la figure, le triangle ABC possède deux côtés égaux et un angle de 60°. Or un triangle isocèle qui possède un angle de 60° est **équilatéral**. Comme $AB = 240$ mm :
+Les angles $\widehat{CAB}$ et $\widehat{ABC}$ portent le même codage. Comme le premier mesure $60^\circ$, le second mesure aussi $60^\circ$. La somme des angles d'un triangle vaut $180^\circ$, donc
+
+$$
+\begin{aligned}
+\widehat{ACB} &= 180^\circ - 60^\circ - 60^\circ \\
+             &= 60^\circ.
+\end{aligned}
+$$
+
+Les trois angles du triangle ABC sont égaux. Sachant que $AB = 240$ mm, on en déduit
 
 $$
 \boxed{\text{Le triangle ABC est équilatéral, de côté } 240\ \text{mm}.}
@@ -558,7 +580,7 @@ $$
 
 #### Solution
 
-ABC étant équilatéral, $\widehat{ACB} = 60°$. Les points A, C, E alignés et B, C, D alignés rendent $\widehat{ACB}$ et $\widehat{DCE}$ opposés par le sommet :
+Le point C est situé entre A et E et entre B et D. Les angles $\widehat{ACB}$ et $\widehat{DCE}$ sont donc **opposés par le sommet**. D'après la question 1, on obtient
 
 $$
 \widehat{DCE} = \widehat{ACB} = 60°
@@ -573,15 +595,19 @@ $$
 > [!METHODE]
 > Pour montrer que deux droites sont parallèles : chercher des angles alternes-internes (ou correspondants) égaux, souvent obtenus via des angles opposés par le sommet et des triangles équilatéraux.
 
-**Partie B — programme de tracé.** Le programme (image non lisible) trace la figure ; il comporte une variable « côté » ; 1 pas = 1 mm ; « avancer de … pas » dirige le lutin horizontalement vers la droite.
+**Partie B — programme de tracé.** Le programme utilise la variable « côté ». Un pas représente 1 mm. À la ligne 3, l'instruction « s'orienter à 90 » dirige le lutin horizontalement vers la droite.
 
 ### Q1
 > [!INDICATION]
-> La figure « Départ du lutin » du sujet montre une grille graduée avec ses axes : où se trouve le lutin au départ ?
+> Repérer l'instruction « aller à » du programme et relever l'abscisse puis l'ordonnée.
 
 #### Solution
 
-**Méthode** : les coordonnées du point de départ se lisent sur la figure « Départ du lutin » (grille avec axes). Cette figure étant une image non lisible dans l'extraction texte, les coordonnées ne sont pas déductibles du texte seul et ne sont pas inventées ici.
+La ligne 2 du programme donne les coordonnées du point de départ du lutin.
+
+$$
+\boxed{(-180\,;\,-150)}
+$$
 
 ### Q2
 > [!INDICATION]
@@ -605,10 +631,12 @@ $$
 
 #### Solution
 
-**Méthode** : on exécute les lignes 1 à 7 du programme en partant de D8 (chaque « avancer de … pas » déplace le lutin horizontalement, les rotations changeant son orientation) et on lit la case atteinte. Le contenu des lignes étant une image non lisible dans l'extraction texte, la case finale n'est pas inventée ici.
+Après le tracé du triangle ABC à la ligne 5, le lutin est revenu au point A, en D8, orienté vers la droite. Les trois rotations de $120^\circ$ du bloc « triangle » lui ont fait faire un tour complet.
+
+À la ligne 6, il tourne de $60^\circ$ vers la gauche et s'oriente alors vers C. Comme $AC = 240$ mm, les 240 pas de la ligne 7 l'amènent au point C, dans la **case G3**.
 
 > [!PIEGE]
-> Dans une grille, « avancer » déplace le lutin d'autant de cases que de pas indiqués, dans la direction de son orientation (ici horizontale vers la droite) : compter les cases, pas les lignes.
+> Un pas représente 1 mm. Pour trouver la case, repérer sur la grille le sommet atteint après la rotation et le déplacement.
 
 ### Q4
 > [!INDICATION]
@@ -628,7 +656,7 @@ $$
 L'instruction « côté / 3 » de la ligne 8 calcule donc le côté du petit triangle équilatéral CDE, égal au tiers du côté de ABC, ce qui permet de tracer CDE avec le même bloc « triangle » après ABC.
 
 $$
-\boxed{\text{« côté / 3 »} = 80\ \text{pas} = CE\ \text{: c'est le côté du triangle CDE.}}
+\boxed{\frac{\text{côté}}{3} = 80\ \text{pas} = CE\ \text{: c'est le côté du triangle CDE.}}
 $$
 
 ## Bilan
@@ -638,13 +666,11 @@ $$
 - **Statistiques et vitesse** : moyenne = somme / effectif ; médiane après tri (valeur centrale) ; vitesse moyenne $v = d/t$ avec conversion $1\ \text{m/s} = 3{,}6\ \text{km/h}$ ; probabilité = cas favorables / cas possibles (exercice 1).
 - **Homothétie** : rapport $k$ → longueurs × $\lvert k \rvert$, aires × $k^2$ (le signe ne compte pas pour les aires).
 - **Programme de calcul** : traduire chaque branche en expression de $x$, multiplier ; zéros par la règle du produit nul ; développement par double distributivité (exercice 2).
-- **Fonctions et tarifs** : linéaire = droite passant par l'origine (proportionnalité), affine = droite avec ordonnée à l'origine, constante = droite horizontale ; budgets par inéquations $p(x) \le B$ ; comparer les tarifs via les intersections des droites (exercice 3).
-- **Géométrie et solides** : Pythagore dans un triangle rectangle ; périmètre = somme des côtés ; volume du prisme $V = \mathcal{A}_{\text{base}} \times h$ (attention aux unités) ; ratio = partage en parts égales ; achat optimal = prix à l'unité + offres (exercice 4).
+- **Fonctions et tarifs** : linéaire = droite passant par l'origine (proportionnalité), affine = droite avec ordonnée à l'origine, constante = droite horizontale ; déduire l'abonnement du budget avant de calculer le nombre d'entrées ; comparer les tarifs via les intersections des droites (exercice 3).
+- **Géométrie et solides** : Pythagore dans un triangle rectangle ; périmètre = somme des côtés ; volume du prisme $V = \mathcal{A}_{\text{base}} \times h$ (attention aux unités) ; ratio = partage proportionnel ; comparer les coûts totaux après réduction (exercice 4).
 - **Démonstration en géométrie** : triangle isocèle + angle de 60° → équilatéral ; angles opposés par le sommet ; angles alternes-internes égaux → droites parallèles (exercice 5, partie A).
 - **Programmation par blocs** : exécution pas à pas, rôle d'une variable, conversion d'unités (1 pas = 1 mm), lecture de grille (exercice 5, partie B).
 
 **Pré-requis à revoir** : moyenne et médiane, conversion m/s ↔ km/h, probabilité simple, effet d'une homothétie sur longueurs et aires, double distributivité et règle du produit nul, lecture graphique de fonctions affine/linéaire/constante, théorème de Pythagore, volume du prisme, partage proportionnel, caractérisation du triangle équilatéral, angles alternes-internes, bases de Scratch.
 
-**Questions classiques transposables à d'autres sujets** : les cinq affirmations de l'exercice 1 (moyenne/médiane, vitesse, probabilité, aires et homothétie) ; le programme de calcul de l'exercice 2 (vérification, expression, zéros, développement) ; la comparaison de tarifs de l'exercice 3 (inéquations et intersections de droites) ; le volume de prisme et le ratio de l'exercice 4 ; la démonstration de parallélisme de l'exercice 5.
-
-**Limites** : les questions appuyées sur des images non lisibles (figures des exercices 1, 3, 4 et 5) ont été traitées par la méthode, avec les réponses déductibles du texte ; aucune valeur non lisible dans le texte n'a été inventée (voir la revue).
+**Questions classiques transposables à d'autres sujets** : les cinq affirmations de l'exercice 1 (moyenne/médiane, vitesse, probabilité, aires et homothétie) ; le programme de calcul de l'exercice 2 (vérification, expression, zéros, développement) ; la comparaison de tarifs de l'exercice 3 (budgets et intersections de droites) ; le volume de prisme et le ratio de l'exercice 4 ; la démonstration de parallélisme de l'exercice 5.
