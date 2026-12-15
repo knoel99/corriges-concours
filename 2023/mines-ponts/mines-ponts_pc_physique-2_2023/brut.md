@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Planche à voile et vagues** — Épreuve de 4 heures, sans calculatrice. Les deux parties sont indépendantes. La première détermine la vitesse d’une planche à partir des actions de l’air et de l’eau (Q1 à Q14). La seconde construit une onde de gravité à la surface d’un fluide, puis étudie sa propagation vers le rivage (Q15 à Q30).
@@ -42,15 +44,17 @@ Notons $T$ la tête de mât, sommet d’angle $\alpha$, et $B$ le troisième som
 
 $$\boxed{S=\frac{a^2}{2}\sin\alpha}$$
 
-Soit $I$ l’intersection de la verticale de $O$ avec $TB$. Dans le triangle $OTI$, les angles en $O$ et en $T$ valent respectivement $\theta$ et $\alpha$. La loi des sinus donne $TI/a=\sin\theta/\sin(\alpha+\theta)$. Les triangles $OTI$ et $OTB$ ont la même hauteur issue de $O$ relativement à la droite $TB$. L’aire du côté du mât est donc
+Soit $I$ l’intersection de la verticale de $O$ avec $TB$. Sur la figure 1, le triangle grisé est $OTI$, du côté du mât.
 
-$$\boxed{S_{\rm mât}=\frac{a^2\sin\alpha}{2}\frac{\sin\theta}{\sin(\alpha+\theta)}}$$
+Dans ce triangle, les angles en $O$ et en $T$ valent respectivement $\theta$ et $\alpha$. La loi des sinus donne
 
-Pour une vue de face avec $T$ à droite, $S'=S_{\rm mât}$. Pour la vue miroir, la partie droite est le triangle $OIB$ et son aire vaut
+$$\frac{TI}{a}=\frac{\sin\theta}{\sin(\alpha+\theta)}.$$
 
-$$S'=\frac{a^2\sin\alpha}{2}\left(1-\frac{\sin\theta}{\sin(\alpha+\theta)}\right).$$
+Les triangles $OTI$ et $OTB$ ont la même hauteur issue de $O$ relativement à la droite $TB$. Le rapport de leurs aires vaut $TI/TB$, d’où
 
-L’orientation du grisé n’est pas visible dans l’extrait. Dans les deux cas, la poussée surfacique étant uniforme, le partage demandé équivaut à $S_{\rm mât}=S/2$. Il vient $2\sin\theta_d=\sin(\alpha+\theta_d)$, d’où
+$$\boxed{S'=\frac{a^2\sin\alpha}{2}\frac{\sin\theta}{\sin(\alpha+\theta)}}$$
+
+La poussée surfacique étant uniforme, le partage demandé équivaut à $S'=S/2$. Il vient $2\sin\theta_d=\sin(\alpha+\theta_d)$, d’où
 
 $$\boxed{\tan\theta_d=\frac{\sin\alpha}{2-\cos\alpha}}$$
 
@@ -70,9 +74,9 @@ Pour $v_p\geq v_v$, le vent apparent est nul ou dirigé vers l’arrière : il n
 
 $$\rho_a C_v S(v_v-v_p)^2=\rho_e C_p S_p v_p^2.$$
 
-Notons $\gamma=\sqrt{\rho_e C_pS_p/(\rho_a C_vS)}$. La racine positive donne $v_v-v_p=\gamma v_p$, soit
+Avec $\sigma=\sqrt{\rho_e C_pS_p/(\rho_a C_vS)}$, la racine positive donne $v_v-v_p=\sigma v_p$, soit
 
-$$\boxed{v_p=\frac{v_v}{1+\gamma}}$$
+$$\boxed{v_p=\frac{v_v}{1+\sigma}}$$
 
 **La planche ne dépasse pas le vent en régime uniforme par vent arrière dans ce modèle.**
 
@@ -94,7 +98,25 @@ L’accélération est nulle. Le bilan des forces horizontales impose
 
 $$\boxed{\vec F_{\rm res}=-\vec F_{\rm pro}}$$
 
-Les intensités sont égales. **Construction en vue de dessus :** tracer $\overrightarrow{AB}=\vec v_p$ vers l’avant dans la direction du déplacement, qui fait l’angle de dérive avec l’axe de la planche. De $B$, reporter $\overrightarrow{BC}=\vec v_{\rm va}$ dans le sens de la traînée. Alors $\overrightarrow{AC}=\vec v_v$. Au centre des efforts de la voile, $\vec F_{\rm pro}$ est la diagonale construite sur la portance et la traînée. Dans le plan d’action de l’eau, tracer un vecteur de même longueur et de sens opposé à cette diagonale. Il n’est pas en général opposé à $\vec v_p$.
+Les intensités sont égales. Sur la vue de dessus, placer $\overrightarrow{AB}=\vec v_p$ sur la direction du mouvement de la figure 3, vers l’avant et de longueur arbitraire.
+
+Le vent réel est dirigé selon $+\hat e_x$, vers le bas sur la figure 2. Placer $C$ à l’intersection de la demi-droite issue de $A$ dans ce sens et de celle issue de $B$ dans le sens du vent apparent de la figure 3. On obtient ainsi $\overrightarrow{BC}=\vec v_{\rm va}$ et $\overrightarrow{AC}=\vec v_v$.
+
+Au centre des efforts de la voile, $\vec F_{\rm pro}$ est la diagonale construite sur la portance et la traînée. Reporter dans le plan de la planche et de sa dérive la force $\vec F_{\rm res}$ de même longueur et de sens opposé.
+
+```text
+                                  ● B
+                              ↗  ╱
+                        v_p ╱   ╱
+                           ╱   ╱
+                        A ●   ↙ v_va
+                          │  ╱
+                      v_v ↓ ╱
+                          │╱
+                        C ●
+
+   ↖ F_res (planche et dérive)     ↘ F_pro (voile, en C_E)
+```
 
 ### Q9
 #### Solution
@@ -114,39 +136,41 @@ $$\rho_a S K_v v_{\rm va}^2=\rho_e S_p K_p v_p^2.$$
 
 En utilisant Q7, on obtient
 
-$$\boxed{v_p^2+v_v^2+2v_pv_v\cos\beta_0=\gamma_1 v_p^2}$$
+$$\boxed{v_p^2+v_v^2+2v_pv_v\cos\beta_0=\sigma_1 v_p^2}$$
 
 avec
 
-$$\boxed{\gamma_1=\frac{\rho_e S_p}{\rho_a S}\sqrt{\frac{C_{p,\parallel}^2+C_{p,\perp}^2}{C_{v,\parallel}^2+C_{v,\perp}^2}}}$$
+$$\boxed{\sigma_1=\frac{\rho_e S_p}{\rho_a S}\sqrt{\frac{C_{p,\parallel}^2+C_{p,\perp}^2}{C_{v,\parallel}^2+C_{v,\perp}^2}}}$$
 
 ### Q11
 #### Solution
 
 En posant $r=v_v/v_p>0$ et $c=\cos\beta_0>0$, la division de (5) par $v_p^2$ donne
 
-$$\boxed{\gamma_1=1+r^2+2rc>1}$$
+$$\boxed{\sigma_1=1+r^2+2rc>1}$$
 
 ### Q12
 #### Solution
 
-À $c$ fixé, $1+r^2+2rc$ est strictement croissant pour $r>0$. La condition $v_p>v_v$ équivaut à $r<1$, donc à $\gamma_1<2+2c$. Finalement,
+À $c$ fixé, $1+r^2+2rc$ est strictement croissant pour $r>0$. La condition $v_p>v_v$ équivaut à $r<1$, donc à $\sigma_1<2+2c$. Finalement,
 
-$$\boxed{v_p>v_v\quad\Longleftrightarrow\quad \cos\beta_0>\frac{\gamma_1-2}{2}}$$
+$$\boxed{v_p>v_v\quad\Longleftrightarrow\quad \cos\beta_0>\frac{\sigma_1-2}{2}}$$
 
 ### Q13
 #### Solution
 
-À $\gamma_1$ fixé, la racine positive de l’équation de Q11 est $r=\sqrt{c^2+\gamma_1-1}-c$. Sa dérivée par rapport à $c$ est strictement négative puisque $\gamma_1>1$. Pour un vent donné, $v_p=v_v/r$ est donc maximal pour **le plus petit angle de navigation accessible**. Sur l’intervalle ouvert du sujet, la borne supérieure correspond à $\beta_0\to0^+$ :
+À $\sigma_1$ fixé, la racine positive de l’équation de Q11 est $r=\sqrt{c^2+\sigma_1-1}-c$. Sa dérivée par rapport à $c$ est strictement négative puisque $\sigma_1>1$. Pour un vent donné, $v_p=v_v/r$ est donc maximal pour **le plus petit angle de navigation accessible**. Sur l’intervalle ouvert du sujet, la borne supérieure correspond à $\beta_0\to0^+$ :
 
-$$\boxed{\sup v_p=\frac{v_v}{\sqrt{\gamma_1}-1}}$$
+$$\boxed{\sup v_p=\frac{v_v}{\sqrt{\sigma_1}-1}}$$
 
 Cette limite du modèle scalaire ne garantit pas la possibilité de naviguer face au vent.
 
 ### Q14
 #### Solution
 
-À $c$ fixé, $r=\sqrt{c^2+\gamma_1-1}-c$ augmente avec $\gamma_1$. Il faut donc **choisir la plus petite valeur réalisable de $\gamma_1$, nécessairement supérieure à $1$**. Si la seule contrainte était $\gamma_1>1$, la limite $\gamma_1\to1^+$ donnerait $r\to0$ : il n’y aurait pas de maximum fini prédit par (5) seule.
+À $c$ fixé, $r=\sqrt{c^2+\sigma_1-1}-c$ augmente avec $\sigma_1$. Il faut donc **choisir la plus petite valeur réalisable de $\sigma_1$, nécessairement supérieure à $1$**.
+
+Si la seule contrainte était $\sigma_1>1$, la limite $\sigma_1\to1^+$ donnerait $r\to0$ : il n’y aurait pas de maximum fini prédit par (5) seule.
 
 ## Partie II — Physique des vagues
 
@@ -155,7 +179,9 @@ Cette limite du modèle scalaire ne garantit pas la possibilité de naviguer fac
 ### Q15
 #### Solution
 
-Dans un volume fixe $\mathrm d\tau$, la masse accumulée pendant $\mathrm dt$ vaut $\partial_t\rho\,\mathrm d\tau\,\mathrm dt$. Sur les faces normales à $x$, la masse entrante moins la masse sortante vaut $-\partial_x(\rho u_x)\,\mathrm d\tau\,\mathrm dt$ au premier ordre. Les faces normales à $z$ apportent le terme analogue et le flux selon $y$ est nul. D’où
+Dans un volume fixe $\mathrm d\tau$, la masse accumulée pendant $\mathrm dt$ vaut $\partial_t\rho\,\mathrm d\tau\,\mathrm dt$.
+
+Sur les faces normales à $x$, la masse entrante moins la masse sortante vaut $-\partial_x(\rho u_x)\,\mathrm d\tau\,\mathrm dt$ au premier ordre. Les faces normales à $z$ apportent le terme analogue et le flux selon $y$ est nul. D’où
 
 $$\boxed{\partial_t\rho+\partial_x(\rho u_x)+\partial_z(\rho u_z)=0}$$
 
@@ -211,7 +237,11 @@ $$\boxed{\eta=-\frac1g\left.\partial_t\Phi\right|_{z=\eta}-\frac{1}{2g}\left.|\v
 ### Q21
 #### Solution
 
-En substituant $\Phi=X(x,t)Z(z)$ dans l’équation de Laplace, il vient $ZX_{xx}+XZ''=0$. Là où le produit ne s’annule pas, $-X_{xx}/X=Z''/Z$. Le premier membre est indépendant de $z$, le second de $x$ et de $t$ : leur valeur commune est une constante $\mu$. Les équations, prolongées aux zéros par continuité, sont
+En substituant $\Phi=X(x,t)Z(z)$ dans l’équation de Laplace, il vient $ZX_{xx}+XZ''=0$. Là où le produit ne s’annule pas,
+
+$$-\frac{X_{xx}}{X}=\frac{Z''}{Z}.$$
+
+Le premier membre est indépendant de $z$, le second de $x$ et de $t$ : leur valeur commune est une constante $\mu$. Les équations, prolongées aux zéros par continuité, sont
 
 $$\begin{aligned}
 \partial_{xx}X&=-\mu X,\\
@@ -225,7 +255,7 @@ Pour $\eta=A\cos(kx-\omega t)$, on a $\partial_t\eta=A\omega\sin(kx-\omega t)$. 
 
 $$\boxed{X(x,t)=\sin(kx-\omega t)}$$
 
-$$\boxed{Z'(0)=A\omega}$$
+$$\boxed{\gamma=Z'(0)=A\omega}$$
 
 L’équation horizontale donne alors $\mu=k^2$.
 
@@ -266,7 +296,9 @@ En utilisant Q24 et $\sinh(2x)=2\sinh x\cosh x$, il vient
 
 $$\boxed{v_g=\frac{v_\varphi}{2}\left(1+\frac{2kH}{\sinh(2kH)}\right)}$$
 
-Ainsi **$n=2$**. Pour $x>0$, $0<x/\sinh x<1$ ; ce quotient tend vers $1$ en zéro et vers $0$ à l’infini. Les valeurs limites de **$v_g/v_\varphi$ sont $1$ en eau peu profonde et $1/2$ en eau profonde**.
+Ainsi **$n=2$**. Pour $x>0$, $0<x/\sinh x<1$ ; ce quotient tend vers $1$ en zéro et vers $0$ à l’infini.
+
+Les valeurs limites de **$v_g/v_\varphi$ sont $1$ en eau peu profonde et $1/2$ en eau profonde**.
 
 ### Q27
 #### Solution
@@ -284,9 +316,12 @@ k'&=(k_2+k_1)/2,\\
 \omega'&=(\omega_2+\omega_1)/2.
 \end{aligned}$$
 
+On a ainsi $k<k'$ et $\omega<\omega'$.
+
 À $t=0$, la porteuse de période spatiale $\lambda'=2\pi/k'$ est modulée par $2A\cos(kx)$ de période $\lambda=2\pi/k$. Voici un tracé par points du profil, avec $\lambda=8\lambda'$ uniquement pour l’illustration :
 
 ```text
+η(x,0)
  2A |*                           *       *                           *
     | *      *                    *     *                    *      *
     |       * *          *      *         *      *          * *
@@ -324,7 +359,9 @@ La fonction demandée est $f(s)=\sqrt{s}$. La relation sans quotient reste valab
 ### Q29
 #### Solution
 
-Pour des lignes d’égale profondeur parallèles, l’application locale de Q28 conserve $\sin i/\sqrt H$. Lorsque $H$ diminue, $\sin i$ diminue. **La direction de propagation se rapproche de la normale aux lignes d’égale profondeur ; les fronts d’onde tendent à s’aligner sur le rivage si ces lignes suivent la côte.**
+Si la profondeur varie peu sur une longueur d’onde, on peut assimiler le fond à une succession de zones de profondeur presque constante. Pour des raccords parallèles, Q28 conserve la composante tangentielle du vecteur d’onde à chaque raccord, donc $\sin i/\sqrt H$ en eau peu profonde.
+
+Lorsque $H$ diminue, $\sin i$ diminue. **La direction de propagation se rapproche de la normale aux lignes d’égale profondeur ; les fronts d’onde tendent à s’aligner sur le rivage si ces lignes suivent la côte.**
 
 ### Q30
 #### Solution
