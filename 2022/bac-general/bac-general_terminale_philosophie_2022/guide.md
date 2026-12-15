@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet 22-PHGEME1 du 15 juin 2022 propose deux dissertations et une explication de texte. Le candidat dispose de quatre heures et traite une seule des trois options. La calculatrice et le dictionnaire sont interdits. L’énoncé ne fixe aucun nombre de mots. Les plans proposés ici sont des démarches possibles pour s’entraîner sur chaque option.
@@ -100,7 +102,7 @@ Le raisonnement part des transformations que l’on peut constater, met à l’�
 - **III.3 — Une portée publique plus large.** La circulation de *Guernica* permet de penser la constitution d’une mémoire partagée par des expositions et des commentaires. Une image donne à des personnes éloignées d’un événement un objet commun pour en parler. Les conséquences politiques demeurent tributaires de décisions ultérieures. La transformation propre à l’art est ici de donner forme à ce qui devient perceptible et discutable publiquement.
 
 > [!METHODE]
-> Pour vérifier une affirmation sur les effets de l’art, reconstruisez trois moments au brouillon. Identifiez le geste, la manière dont d’autres personnes y ont eu accès, puis la pratique dont elles ont changé. Vous saurez à quel moment une preuve ou une qualification devient nécessaire.
+> Pour vérifier une affirmation sur les effets de l’art, reconstruisez trois moments au brouillon. Identifiez le geste, la manière dont d’autres personnes y ont eu accès, puis la pratique qu’elles ont modifiée. Vous saurez à quel moment une preuve ou une qualification devient nécessaire.
 
 ### Références et exemples
 
@@ -313,7 +315,7 @@ Les trois mouvements suivent les opérations de Cournot. Il construit d’abord 
 ##### Solution
 
 - **I.1 — Des circonstances définies.** De « Pour qu’une observation » à « déterminations empiriques », Cournot précise le cadre d’une première comparaison. Il faut pouvoir retrouver les circonstances pertinentes pour savoir si le second résultat porte sur un phénomène observé dans les mêmes conditions. Le terme « susceptible » indique la possibilité d’un contrôle. Le résultat initial doit pouvoir être soumis à l’épreuve d’une nouvelle observation.
-- **I.2 — Un accord dans les limites de l’erreur.** Si l’observation procède de l’expérience, un instrument et les conditions de son usage introduisent une incertitude. L’« identité des résultats » porte sur l’accord à l’intérieur de ces limites. Deux observations peuvent donc attester une même longueur avec des valeurs légèrement différentes. Pour expliquer ce point, reliez la marge d’erreur à la précision du constat et à la possibilité de le comparer à un autre.
+- **I.2 — Un accord dans les limites de l’erreur.** Toute détermination empirique comporte une part d’incertitude. Dans le cas d’une mesure, celle-ci tient par exemple à la précision de l’instrument et aux conditions de son usage. L’« identité des résultats » s’apprécie dans les limites de cette incertitude. Deux observations peuvent donc attester une même longueur avec des valeurs légèrement différentes. Pour expliquer ce point, reliez la marge d’erreur à la précision du constat et à la possibilité de le comparer à un autre.
 - **I.3 — L’indépendance envers la constitution de l’observateur.** « Il faut en outre » introduit l’épreuve du changement de personne. Cournot admet des exceptions lorsque l’inaptitude est manifeste pour le type d’observation considéré. L’exception doit être expliquée par un défaut d’accès au fait. L’insuffisance d’un organe sensoriel est un exemple de condition que l’on peut examiner, avant de vérifier si d’autres personnes réussissent l’observation. L’enjeu est de maintenir la distinction entre constance du fait et accès au fait.
 
 *Transition.* Les deux critères fournissent un test pour une méthode qui prend pour objet les états mêmes de la personne chargée d’observer.
@@ -330,7 +332,7 @@ Les trois mouvements suivent les opérations de Cournot. Il construit d’abord 
 
 - **II.1 — Des phénomènes qui se modifient au cours du temps.** Les termes « fugaces » et « modifications continues » concernent le devenir de l’état observé. Un état peut se dissiper pendant le temps requis pour le considérer. Le répéter pose la question de savoir si les circonstances pertinentes sont les mêmes et si l’on retrouve un état comparable. L’exemple d’une inquiétude dont on examine bientôt le souvenir aide à distinguer des objets successifs. L’argument du texte porte sur la mobilité du phénomène.
 - **II.2 — Un changement d’objet en changeant de personne.** Si « se confondent le rôle d’observateur et celui de sujet d’observation », c’est qu’une personne porte son regard sur ses propres états. Quand deux individus examinent chacun leur conscience, les deux sources de variation se superposent. Une divergence peut porter sur des vécus effectivement différents. Elle est donc d’une autre nature que la difficulté d’accès d’un observateur inapte devant un phénomène que les autres peuvent constater en commun.
-- **II.3 — Une difficulté de généralisation.** L’argument sur les « variétés de constitution » fait valoir leur mobilité et la faible portée caractéristique de ce qu’elles expliquent dans ce passage. Des états très changeants et variables constituent une base incertaine si l’on veut caractériser de manière générale les phénomènes étudiés. Le point porte sur la portée scientifique de la méthode. Une personne peut accorder une grande importance à ces états dans sa propre vie.
+- **II.3 — Une difficulté de généralisation.** Cournot souligne la mobilité des « variétés de constitution » en cause et le peu de valeur caractéristique qu’il leur attribue dans l’ordre de la nature. Des états très changeants et variables constituent une base incertaine si l’on veut caractériser de manière générale les phénomènes étudiés. Le point porte sur la portée scientifique de la méthode. Une personne peut accorder une grande importance à ces états dans sa propre vie.
 
 *Transition.* Le lecteur peut maintenant comparer ce qui se passe lorsqu’un interlocuteur demande à vérifier la découverte du philosophe et celle du savant.
 
@@ -344,9 +346,9 @@ Les trois mouvements suivent les opérations de Cournot. Il construit d’abord 
 
 ##### Solution
 
-- **III.1 — La première question met en scène un désaccord.** L’interlocuteur peut chercher dans sa conscience ce que l’autre rapporte de la sienne. Si leurs expériences divergent, ce détour a porté sur un autre objet d’expérience. Chaque philosophe a son propre témoignage et chercherait en vain, par ce seul procédé, à soumettre le constat de l’autre à un contrôle commun. La formule sur ce que le philosophe a fait ou cru faire met l’accent sur la possibilité de vérifier une prétendue découverte.
+- **III.1 — La première question met en scène un désaccord.** L’interlocuteur peut chercher dans sa conscience ce que l’autre rapporte de la sienne. Si leurs expériences divergent, ce détour a porté sur un autre objet d’expérience. Chacun témoigne de sa propre expérience et chercherait en vain, par ce seul procédé, à soumettre le constat de l’autre à un contrôle commun. La formule sur ce que le philosophe a fait ou cru faire met l’accent sur la possibilité de vérifier une prétendue découverte.
 - **III.2 — La seconde question décrit une vérification possible.** L’astronome, le physicien ou le naturaliste invite son interlocuteur à constater par lui-même ce qu’il rapporte. Les verbes de perception rendent concret le principe posé au début. Si l’interlocuteur ne peut pas faire l’observation, on peut examiner son aptitude à ce repérage et solliciter d’autres observateurs. Le « tact » se comprend ici par le toucher, comme l’indique « palper ».
-- **III.3 — La qualité des témoins et la convergence des constats.** Les témoins dont parle Cournot observent eux-mêmes et disposent des aptitudes requises. La convergence de leurs observations donne à l’interlocuteur une raison de reconnaître la vérité du fait, y compris lorsque celui-ci le constate difficilement lui-même. Cette fin reprend le critère d’indépendance du résultat envers l’observateur et en montre l’usage dans une discussion.
+- **III.3 — La qualité des témoins et la convergence des constats.** Les témoins dont parle Cournot observent eux-mêmes et disposent des aptitudes requises. La convergence de leurs observations donne à l’interlocuteur une raison de reconnaître la vérité du fait, même quand il ne peut pas le constater lui-même. Cette fin reprend le critère d’indépendance du résultat envers l’observateur et en montre l’usage dans une discussion.
 
 > [!METHODE]
 > Pour expliquer chacun des mouvements, soulignez une expression, reformulez l’opération qu’elle désigne, puis dites de quel argument elle fait partie. Dans l’exception liée à l’inaptitude, par exemple, repérez ce qui rend l’accès difficile avant de revenir à la constance du résultat observé par d’autres.
