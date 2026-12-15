@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 20 juin 2024 (24-SESJ2ME1) dure quatre heures. La calculatrice et le dictionnaire sont interdits. Le candidat choisit soit la dissertation sur la structure de la société française, soit l’épreuve composée, dont les trois parties portent sur les crises financières, l’engagement politique et le commerce international.
@@ -66,9 +68,9 @@ En 2023, la proportion de bénévoles en association augmente avec le niveau de 
 
 #### Solution
 
-L’engagement politique désigne des pratiques par lesquelles les individus cherchent à agir sur la vie collective. Il peut prendre la forme du vote, du militantisme, de la consommation engagée ou d’une activité associative au service d’une cause. Le tableau mesure le bénévolat associatif, qui relève de l’engagement politique lorsqu’il sert, par exemple, à défendre les droits de personnes mal logées. En 2023, 29 % des personnes de la catégorie « Diplôme supérieur » sont bénévoles en association, contre 16 % de celles de la catégorie « Pas de diplôme, CEP, BEPC ». Le diplôme peut faciliter l’engagement en donnant des ressources pour s’informer, prendre la parole ou organiser une action collective. La catégorie socioprofessionnelle joue aussi par les conditions de travail et les réseaux. La présence de collègues syndiqués, par exemple, peut faciliter l’adhésion à un syndicat.
+L’engagement politique désigne des pratiques par lesquelles les individus cherchent à agir sur la vie collective. Il peut prendre la forme du vote, du militantisme, de la consommation engagée ou d’une activité associative au service d’une cause. Le tableau mesure le bénévolat associatif, qui relève de l’engagement politique lorsqu’il sert, par exemple, à défendre les droits de personnes mal logées. En 2023, 29 % des personnes de la catégorie « Diplôme supérieur » sont bénévoles en association, contre 16 % de celles de la catégorie « Pas de diplôme, CEP, BEPC ». Le diplôme peut faciliter l’engagement en donnant des ressources pour s’informer, prendre la parole ou organiser une action collective. La catégorie socioprofessionnelle joue aussi par les conditions de travail et les réseaux. Un ouvrier d’usine, par exemple, peut être incité à adhérer à un syndicat par ses collègues. Un artisan qui travaille seul a moins d’occasions d’être sollicité de cette façon.
 
-L’âge et la génération influent sur les formes de participation. L’entrée dans la vie active peut mettre un jeune adulte en contact avec une organisation syndicale. Des générations socialisées dans des contextes différents peuvent se familiariser avec des pratiques différentes, comme les pétitions en ligne. Le sexe intervient également par la socialisation et par la répartition du travail domestique. Une charge parentale plus lourde peut réduire le temps disponible pour des réunions militantes régulières. **Les ressources, les réseaux et le temps disponible contribuent ainsi à différencier les formes et la fréquence de l’engagement selon les groupes sociaux.**
+L’âge et la génération influent sur les formes de participation. L’entrée dans la vie active peut mettre un jeune adulte en contact avec une organisation syndicale. Des générations socialisées dans des contextes différents peuvent se familiariser avec des pratiques différentes, comme les pétitions en ligne. Le sexe intervient également par la socialisation et par la répartition du travail domestique. Les femmes consacrent en moyenne plus de temps que les hommes aux tâches domestiques et parentales, ce qui peut limiter leur disponibilité pour des réunions militantes régulières. **Les ressources, les réseaux et le temps disponible contribuent ainsi à différencier les formes et la fréquence de l’engagement selon les groupes sociaux.**
 
 ### Troisième partie — Raisonnement s’appuyant sur un dossier documentaire (10 points)
 
