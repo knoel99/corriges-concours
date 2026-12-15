@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Diplôme national du brevet (DNB), série professionnelle, épreuve de mathématiques, session de septembre 2024, Polynésie (code 24PROMATPO3). Durée 2 h 00, barème sur 100 points, sujet de 8 pages composé de **cinq exercices indépendants** : le candidat peut les traiter dans l'ordre de son choix. L'usage de la calculatrice avec mode examen actif est autorisé (calculatrice sans mémoire « type collège » également). Dans tout le sujet, le symbole F désigne le franc CFP. Le thème général est le **surf à Teahupo’o** (compétition Tahiti Pro, surfboard de Mathis), avec un exercice de géométrie sur un circuit de course à pied.
@@ -14,17 +16,19 @@ Diplôme national du brevet (DNB), série professionnelle, épreuve de mathémat
 - **Exercice 2 (20 points)** — géométrie : théorème de Pythagore dans un triangle rectangle (Q1), théorème de Thalès et choix de méthode (Q2), longueur d'un parcours (Q3).
 - **Exercice 3 (18 points)** — statistiques : moyenne après élimination des notes extrêmes (Q1), somme des deux meilleurs scores (Q2.1) et comparaison (Q2.2).
 - **Exercice 4 (26 points)** — conversions pieds/pouces/cm (Q1–Q4), calcul d'un volume et conversion en litres (Q5–Q6), lecture d'un tableau à double entrée masse/niveau (Q7).
-- **Exercice 5 (18 points)** — Scratch : angle de rotation pour un triangle équilatéral (Q1), association programmes/motifs (Q2), motif à cinq triangles (Q3).
+- **Exercice 5 (18 points)** — Scratch : nombre de répétitions pour tracer un triangle équilatéral (Q1), association programmes/motifs (Q2), motif à cinq triangles (Q3).
 
-**Difficulté et gestion du temps** : 2 h pour 100 points, soit environ 20 minutes par exercice en moyenne. Commencer par l'exercice 1 (QCM rapide, ~15 min, aucune justification demandée), puis enchaîner par les exercices 3 et 4 (calculs directs et rapides) avant les exercices 2 (géométrie, qui demande une figure au brouillon) et 5 (Scratch). **Questions abordables à ne pas laisser passer** : tout le QCM, Q1 de l'exercice 2 (Pythagore direct), Q3 de l'exercice 2, tout l'exercice 3, Q3–Q7 de l'exercice 4. **Questions plus délicates** : Q2 de l'exercice 2 (justifier pourquoi une méthode est fausse), Q1 de l'exercice 5 (angle extérieur, pas intérieur).
+**Difficulté et gestion du temps** : 2 h pour 100 points, soit 24 minutes par exercice en moyenne. Commencer par l'exercice 1 (QCM rapide, ~15 min, aucune justification demandée), puis enchaîner par les exercices 3 et 4 (calculs directs et rapides) avant les exercices 2 (géométrie, avec une figure fournie) et 5 (Scratch). **Questions abordables à ne pas laisser passer** : tout le QCM, Q1 de l'exercice 2 (Pythagore direct), Q3 de l'exercice 2, tout l'exercice 3, Q3–Q7 de l'exercice 4. **Questions plus délicates** : Q2 de l'exercice 2 (justifier le choix de la méthode), Q1 de l'exercice 5 (repérer ce que la boucle répète).
 
 **Mode d'emploi de ce corrigé** : chercher chaque question seul, lire l'indication en cas de blocage, réessayer, puis seulement ouvrir la solution.
 
-**Limite de la source** : le sujet a été extrait en texte brut, sans OCR des figures (graphiques du QCM de l'exercice 1, schéma du surfboard de l'exercice 4, programmes Scratch et motifs de l'exercice 5). Pour les questions appuyées sur une image, la méthode est donnée et la réponse déductible du texte est indiquée ; la limite est signalée dans la revue.
-
 ## Exercice 1 — Questionnaire à choix multiples (18 points)
 
-**Rappel de cours.** Une fonction affine est de la forme $f(x) = ax + b$ : son image de $x_0$ est $f(x_0)$ (remplacer $x$ par $x_0$) ; sa représentation graphique est une **droite** de coefficient directeur $a$ (croissante si $a > 0$, décroissante si $a < 0$), qui coupe l'axe des ordonnées en $(0\,;\,b)$ et l'axe des abscisses en $(-b/a\,;\,0)$. Probabilité : $P = \frac{\text{effectif favorable}}{\text{effectif total}}$. Pourcentage : $t\,\%$ de $N$ vaut $N \times \frac{t}{100}$. Équation du premier degré : isoler l'inconnue. Vitesse moyenne : $v = \frac{d}{t}$.
+**Rappel de cours.** Une fonction affine est de la forme $f(x) = ax + b$. Pour calculer $f(x_0)$, on remplace $x$ par $x_0$.
+
+Sa représentation graphique est une **droite** de coefficient directeur $a$ (croissante si $a > 0$, décroissante si $a < 0$), qui coupe l'axe des ordonnées en $(0\,;\,b)$. Si $a \ne 0$, elle coupe l'axe des abscisses en $(-b/a\,;\,0)$.
+
+Si toutes les issues sont équiprobables, $P = \frac{\text{effectif favorable}}{\text{effectif total}}$. Pourcentage : $t\,\%$ de $N$ vaut $N \times \frac{t}{100}$. Équation du premier degré : isoler l'inconnue. Vitesse moyenne : $v = \frac{d}{t}$.
 
 ### Q1
 > [!INDICATION]
@@ -39,12 +43,10 @@ Diplôme national du brevet (DNB), série professionnelle, épreuve de mathémat
 #### Solution
 $f$ est affine, de coefficient directeur $a = -3 < 0$ : la droite est **décroissante**. Elle coupe l'axe des ordonnées en $(0\,;\,-4)$ et l'axe des abscisses en $(-(-4)/(-3)\,;\,0)$, soit $x = -\frac{4}{3}$, environ $-1{,}33$.
 
-$$\boxed{\text{La bonne réponse est la droite décroissante passant par } (0\,;\,-4)}$$
-
-(La lettre A, B ou C correspondante se lit sur la figure du sujet ; les trois graphiques sont des images non OCRisées dans la transcription textuelle.)
+$$\boxed{\text{Réponse C}}$$
 
 > [!METHODE]
-> $f(x) = ax + b$ → droite passant par $(0\,;\,b)$ et $(-b/a\,;\,0)$, de pente $a$. Deux points suffisent pour identifier une droite parmi plusieurs.
+> Deux points distincts suffisent pour identifier une droite. Pour $f(x) = ax + b$, on peut prendre $(0\,;\,b)$ et $(1\,;\,a+b)$.
 
 ### Q2
 > [!INDICATION]
@@ -62,7 +64,7 @@ $$\boxed{\text{Réponse C}}$$
 
 ### Q3
 > [!INDICATION]
-> Probabilité d'un événement = effectif favorable / effectif total. Ici : 13 trèfles dans 52 cartes.
+> Chacune des 52 cartes a la même chance d'être tirée. Combien de cartes sont des trèfles ?
 
 > [!INDICATION]
 > Simplifier la fraction obtenue.
@@ -82,7 +84,7 @@ $$\boxed{\text{Réponse A}}$$
 > Le montant de la réduction de 20 % vaut 20 % de 3 000 F : calculer $\frac{20}{100} \times 3\,000$.
 
 > [!INDICATION]
-> Attention : la question demande le montant de la réduction, pas le prix après réduction (qui serait $3\,000 - 600 = 2\,400$ F).
+> Attention : la question demande le montant de la réduction, pas le prix après réduction.
 
 #### Solution
 $$\text{Réduction} = \frac{20}{100} \times 3\,000$$
@@ -107,7 +109,7 @@ $$x = -3$$
 $$\boxed{\text{Réponse A}}$$
 
 > [!METHODE]
-> Pour résoudre $ax + b = 0$ : $x = -b/a$. On peut aussi vérifier en remplaçant : $2 \times (-3) + 6 = 0$.
+> Si $a \ne 0$, l'équation $ax + b = 0$ a pour solution $x = -b/a$. On peut aussi vérifier en remplaçant : $2 \times (-3) + 6 = 0$.
 
 ### Q6
 > [!INDICATION]
@@ -124,11 +126,11 @@ $$v = 35{,}5 \text{ km/h}$$
 $$\boxed{\text{Réponse C}}$$
 
 > [!PIEGE]
-> $142$ km/h serait $71 \times 2$ (on a inversé distance et durée) ; $71$ km/h oublierait la division par 2 h.
+> On obtient $142$ en multipliant $71$ par $2$ au lieu de diviser. Répondre $71$ km/h reviendrait à compter une seule heure de trajet.
 
 ## Exercice 2 — Circuit de course à pied (20 points)
 
-**Rappel de cours.** Théorème de Pythagore : dans un triangle rectangle, le carré de l'hypoténuse (côté opposé à l'angle droit, le plus grand côté) égale la somme des carrés des deux autres côtés : $c^2 = a^2 + b^2$. Théorème de Thalès : si deux droites sécantes en A sont coupées par deux parallèles (BC) et (DE), alors $\frac{AE}{AB} = \frac{AD}{AC} = \frac{DE}{BC}$. Longueur d'un parcours polygonal = somme des longueurs de ses côtés.
+**Rappel de cours.** Théorème de Pythagore : dans un triangle rectangle, le carré de l'hypoténuse (côté opposé à l'angle droit, le plus grand côté) égale la somme des carrés des deux autres côtés : $c^2 = a^2 + b^2$. Théorème de Thalès : si les droites (BE) et (CD) se coupent en A et si (BC) et (DE) sont parallèles, alors $\frac{AE}{AB} = \frac{AD}{AC} = \frac{DE}{BC}$. Longueur d'un parcours polygonal = somme des longueurs de ses côtés.
 
 Données de l'exercice : AE = 6 m, AB = 10 m, BC = 24 m, AD = 15,6 m ; (DC) et (BE) sécantes en A ; (BC) // (DE) ; ABC rectangle en B.
 
@@ -152,7 +154,7 @@ $$AC = 26$$
 $$\boxed{AC = 26 \text{ m}}$$
 
 > [!METHODE]
-> Pythagore s'écrit toujours « carré de l'hypoténuse = somme des carrés des deux autres côtés » ; ne jamais écrire $AC^2 = AB^2 - BC^2$.
+> Pythagore s'écrit toujours « carré de l'hypoténuse = somme des carrés des deux autres côtés ». Ici, [AC] est l'hypoténuse. Il serait donc faux d'écrire $AC^2 = AB^2 - BC^2$.
 
 ### Q2
 > [!INDICATION]
@@ -194,9 +196,21 @@ Cohérence : $AD^2 = 15{,}6^2 = 243{,}36$ et $AE^2 + DE^2 = 6^2 + 14{,}4^2 = 36 
 > A appartient à [EB] et à [CD] : exprimer EB et CD avec EA, AB, CA, AD. Utiliser Q1 (AC) et Q2 (DE).
 
 #### Solution
-$$EB = EA + AB = 6 + 10 = 16 \text{ m}$$
+$$
+\begin{aligned}
+EB &= EA + AB \\
+   &= 6 + 10 \\
+   &= 16 \text{ m}
+\end{aligned}
+$$
 
-$$CD = CA + AD = 26 + 15{,}6 = 41{,}6 \text{ m}$$
+$$
+\begin{aligned}
+CD &= CA + AD \\
+   &= 26 + 15{,}6 \\
+   &= 41{,}6 \text{ m}
+\end{aligned}
+$$
 
 $$DE = 14{,}4 \text{ m} \quad \text{(Q2)}$$
 
@@ -211,7 +225,7 @@ $$\boxed{\text{La longueur du parcours EBCDE est } 96 \text{ m}}$$
 
 ## Exercice 3 — Scores de surf (18 points)
 
-**Rappel de cours.** Moyenne d'une série = somme des valeurs / effectif total. Arrondi au dixième = on garde un seul chiffre après la virgule. « Les deux meilleurs scores » d'une liste = les deux plus grandes valeurs de la liste.
+**Rappel de cours.** Moyenne d'une série = somme des valeurs / effectif total. Pour arrondir une note au dixième, on regarde le chiffre des centièmes. S'il vaut au moins 5, on passe au dixième supérieur. Sinon, on conserve le chiffre des dixièmes. « Les deux meilleurs scores » d'une liste = les deux plus grandes valeurs de la liste.
 
 ### Q1
 > [!INDICATION]
@@ -326,10 +340,10 @@ $$V = 29{,}3995 \text{ L}$$
 
 Valeur arrondie au dixième :
 
-$$\boxed{V = 29{,}4 \text{ L}}$$
+$$\boxed{V \approx 29{,}4 \text{ L}}$$
 
 > [!PIEGE]
-> Arrondi au dixième = un chiffre après la virgule (29,4), pas au centième (29,40) ni à l'unité (29).
+> Dans 29,3995, le chiffre des centièmes est 9. Le chiffre des dixièmes passe donc de 3 à 4. On écrit 29,4 L au dixième.
 
 ### Q7
 > [!INDICATION]
@@ -339,7 +353,7 @@ $$\boxed{V = 29{,}4 \text{ L}}$$
 > Comparer ce volume conseillé au volume du surfboard de Mathis, calculé en Q6.
 
 #### Solution
-Dans le tableau, pour 70 kg et le niveau Intermédiaire, le volume conseillé est 29,40 L. Or le surfboard de Mathis a un volume de 29,40 L (Q6) :
+Dans le tableau, pour 70 kg et le niveau Intermédiaire, le volume conseillé est 29,40 L. L'énoncé donne 29,40 L pour le surfboard de Mathis. C'est la même valeur que 29,4 L, l'arrondi au dixième obtenu en Q6.
 
 $$\boxed{\text{Oui, le surfboard est adapté à Mathis (70 kg, intermédiaire : } 29{,}40 \text{ L)}}$$
 
@@ -348,76 +362,66 @@ $$\boxed{\text{Oui, le surfboard est adapté à Mathis (70 kg, intermédiaire : 
 
 ## Exercice 5 — Motifs géométriques en Scratch (18 points)
 
-**Rappel de cours.** Dans Scratch, « avancer de x » fait tracer un segment de x pas par le lutin ; « tourner de a° » fait tourner le lutin de a degrés. Pour tracer un polygone fermé à n côtés, la somme des angles **extérieurs** (les angles dont tourne le lutin) vaut 360°, donc chaque rotation vaut $\frac{360°}{n}$. Un triangle équilatéral a trois angles intérieurs de 60°, donc un angle extérieur de $180° - 60° = 120°$. « répéter n fois » exécute n fois le bloc placé à l'intérieur.
+**Rappel de cours.** Dans Scratch, « avancer de x pas » déplace le lutin de $x$ pas et trace un segment si le stylo est en position d'écriture. « Tourner de $a$ degrés » change sa direction. Pour tracer un polygone régulier à $n$ côtés, le lutin tourne du même angle à chaque sommet, soit $\frac{360^\circ}{n}$ pour un tour complet. « Répéter $n$ fois » exécute $n$ fois les instructions placées à l'intérieur de la boucle.
 
 ### Q1
 > [!INDICATION]
-> Un triangle équilatéral a trois angles intérieurs égaux : quelle valeur (en degrés) ?
+> Repérer dans quel bloc se trouvent les pointillés. Quelle action le lutin effectue-t-il à chaque passage dans la boucle ?
 
 > [!INDICATION]
-> Le lutin tourne de l'angle **extérieur** du triangle à chaque sommet : calculer $180° - \text{(angle intérieur)}$.
-
-> [!INDICATION]
-> Vérifier que trois fois cet angle redonne bien 360°.
+> Combien de côtés le lutin trace-t-il en avançant de 100 pas ? Combien en faut-il pour fermer le triangle ?
 
 #### Solution
-Angles intérieurs d'un triangle équilatéral : 60°. Angle de rotation du lutin (angle extérieur) :
+Les pointillés se trouvent dans le bloc « répéter … fois ». À chaque passage, le lutin trace un côté de 100 pas et tourne de $120^\circ$. Il faut donc **trois passages** pour tracer les trois côtés du triangle.
 
-$$180° - 60° = 120°$$
+Les trois côtés sont de même longueur et chaque angle intérieur mesure $180^\circ - 120^\circ = 60^\circ$. Le triangle est donc équilatéral. Le lutin retrouve sa direction initiale car $3 \times 120^\circ = 360^\circ$.
 
-Vérification : $3 \times 120° = 360°$. La longueur d'avance peut être quelconque : c'est l'angle de rotation qui fait le triangle équilatéral.
-
-$$\boxed{\text{Il faut mettre } 120 \text{ (degrés) sur les pointillés}}$$
-
-(Le programme est une image non OCRisée dans la transcription textuelle ; la valeur 120° est la seule déductible de l'énoncé « triangle équilatéral ».)
+$$\boxed{\text{Répéter } 3 \text{ fois}}$$
 
 > [!PIEGE]
-> Ne pas mettre 60° : 60° est l'angle **intérieur** du triangle ; le lutin, lui, tourne de l'angle extérieur 120°.
+> Le nombre 120 est déjà inscrit dans le bloc « tourner ». La case à compléter indique combien de fois le lutin doit exécuter les deux instructions.
 
 ### Q2
 > [!INDICATION]
-> Dans chaque programme Scratch, lire l'angle de rotation et le nombre de répétitions du bloc de tracé : l'angle caractérise la forme du triangle, le nombre de répétitions le nombre de triangles du motif.
+> Les trois programmes tracent chacun deux triangles identiques. Comparer les instructions placées entre les deux boucles.
 
 > [!INDICATION]
-> Le motif 2 comporte deux triangles (c'est dit dans l'énoncé de la Q3) : le programme associé au motif 2 est celui qui trace deux triangles.
-
-> [!INDICATION]
-> Associer ensuite chaque programme restant au motif de même nombre de triangles et de même forme.
+> Comparer le déplacement entre les deux tracés à la longueur d'une base. Regarder aussi si le stylo est levé pendant ce déplacement.
 
 #### Solution
-Méthode : un motif de triangles se trace par une séquence « avancer de … ; tourner de …° » répétée ; l'angle de rotation donne la forme du triangle (120° → équilatéral) et le nombre de répétitions donne le nombre de triangles.
+Après le premier triangle, le lutin retrouve son point de départ et sa direction initiale. La base mesure 100 pas.
 
-L'association exacte des programmes 1, 2 et 3 aux motifs 1, 2 et 3 nécessite de lire les trois programmes et les trois motifs, qui sont des **images non OCRisées** dans la transcription textuelle : la réponse (les numéros) n'est pas déductible du texte. Limite signalée dans la revue ; aucune association n'est inventée ici.
+- **Motif 1 → programme 3**. Le lutin relève le stylo et avance de 140 pas. Les deux triangles sont séparés par un espace de 40 pas.
+- **Motif 2 → programme 1**. Le lutin avance de 100 pas sur la base déjà tracée. Les deux triangles ont un sommet commun.
+- **Motif 3 → programme 2**. Le lutin avance de 40 pas sur la base. Les deux bases se superposent sur 60 pas.
 
 ### Q3
 > [!INDICATION]
 > Le motif de Mathis comporte cinq triangles : chercher le programme qui répète **cinq fois** le tracé d'un triangle (boucle « répéter 5 fois » ou cinq blocs identiques).
 
 > [!INDICATION]
-> Ce programme doit conserver le même angle de rotation que celui du motif 2 (même forme de triangle).
+> Repérer l'instruction qui décale le lutin vers le triangle suivant. Doit-elle s'exécuter après chaque côté ou après chaque triangle ?
 
 #### Solution
-C'est le programme qui répète cinq fois le tracé du triangle du motif 2 (même angle de rotation, cinq répétitions).
+Le **programme 2** convient. La boucle intérieure trace un triangle en trois répétitions. Le lutin avance ensuite de 100 pas sur la base qu'il vient de tracer. La boucle extérieure répète ces deux actions cinq fois, ce qui donne cinq triangles qui se touchent par leurs sommets.
 
-Le numéro exact du programme parmi les trois proposés est une lecture de figure (programmes en images non OCRisées dans la transcription textuelle) : il n'est pas déductible du texte. Limite signalée dans la revue ; aucun numéro n'est inventé ici.
+Dans le programme 1, l'avance supplémentaire se trouve à l'intérieur de la boucle qui se répète trois fois. Le programme 3 trace un seul triangle, puis fait avancer le lutin cinq fois en ligne droite.
 
 > [!METHODE]
-> Pour reconnaître un programme Scratch de motif géométrique : compter les répétitions (nombre de triangles) et lire l'angle de rotation (forme du triangle).
+> Dans des boucles imbriquées, suivre d'abord une exécution de la boucle intérieure, puis repérer les instructions qui restent dans la boucle extérieure.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- **Fonctions** : l'image de $x_0$ est $f(x_0)$ ; la courbe d'une fonction affine $f(x) = ax + b$ est une droite de pente $a$ passant par $(0\,;\,b)$ et $(-b/a\,;\,0)$ (Q1–Q2).
-- **Probabilité et pourcentage** : $P = \frac{\text{favorables}}{\text{total}}$ ; $t\,\%$ de $N = N \times \frac{t}{100}$, et on distingue montant de la réduction et prix après réduction (Q3–Q4).
+- **Fonctions** : l'image de $x_0$ est $f(x_0)$ ; la courbe d'une fonction affine $f(x) = ax + b$ est une droite de pente $a$ passant par $(0\,;\,b)$ et $(1\,;\,a+b)$ (Q1–Q2).
+- **Probabilité et pourcentage** — En cas d'équiprobabilité, $P = \frac{\text{nombre d'issues favorables}}{\text{nombre total d'issues}}$. Pour calculer $t\,\%$ de $N$, on effectue $N \times \frac{t}{100}$. On distingue montant de la réduction et prix après réduction (Q3–Q4).
 - **Équation et vitesse** : isoler l'inconnue ($2x + 6 = 0 \Rightarrow x = -3$) ; $v = \frac{d}{t}$ avec des unités cohérentes (Q5–Q6).
 - **Géométrie** : Pythagore — carré de l'hypoténuse = somme des carrés des deux autres côtés (AC = 26 m) ; Thalès — avec (BC) // (DE) et les sécantes en A, $\frac{AE}{AB} = \frac{AD}{AC} = \frac{DE}{BC}$, donc DE = 14,4 m ; parcours = somme des côtés (96 m). Toujours vérifier quel côté est l'hypoténuse (Q1–Q3 de l'exercice 2).
 - **Statistiques** : moyenne = somme / effectif, ici après élimination du min et du max, arrondie au dixième (7,3) ; résultat = somme des deux plus grandes valeurs (17,3 > 14,6) (exercice 3).
 - **Conversions** : 1 pied = 30,5 cm, 1 pouce = 2,5 cm → « n pieds et p pouces » = $n \times 30{,}5 + p \times 2{,}5$ cm ; 1 L = 1 000 cm³ ; lecture d'un tableau à double entrée (exercice 4).
-- **Scratch** : polygone à n côtés → rotation de $\frac{360°}{n}$ à chaque sommet ; triangle équilatéral → 120° ; motif de n triangles → n répétitions (exercice 5).
+- **Scratch** — Pour tracer un polygone régulier à $n$ côtés, le lutin tourne de $\frac{360^\circ}{n}$ à chaque sommet. Ici, trois répétitions avec une rotation de $120^\circ$ tracent un triangle équilatéral. Pour en aligner plusieurs, il faut aussi décaler le lutin entre les tracés (exercice 5).
 
 **Pré-requis à revoir** : fonctions affines (image, représentation graphique), probabilité et pourcentages, équations du premier degré, vitesse moyenne, Pythagore, Thalès, moyenne et arrondis, conversions d'unités, lecture de tableaux, bases de Scratch (avancer, tourner, répéter).
 
 **Questions classiques transposables à d'autres sujets** : image d'une fonction affine et identification de sa droite (exercice 1, Q1–Q2) ; probabilité dans un jeu de cartes (Q3) ; montant d'une réduction en pourcentage (Q4) ; vitesse moyenne (Q6) ; Pythagore + Thalès dans une configuration de parallèles (exercice 2) ; moyenne élaguée et somme des deux meilleurs scores (exercice 3) ; conversion pieds/pouces et volume en litres (exercice 4) ; angle de rotation Scratch d'un polygone régulier (exercice 5).
-
-**Limites** : les questions appuyées sur des images non OCRisées (graphiques du QCM Q1 de l'exercice 1, programmes Scratch et motifs de l'exercice 5 Q2–Q3) ont été traitées par la méthode, avec les réponses déductibles du texte ; les associations de numéros non déductibles sont signalées comme telles, dans ce corrigé et dans la revue.
