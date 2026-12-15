@@ -4,11 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve, d'une durée de 4 h avec calculatrice autorisée, porte sur l'exosquelette lombaire Japet. Il s'agit de soulager les disques intervertébraux sans entraver les mouvements de l'utilisateur. Les 32 questions relient quatre études : choix de l'effort par actionneur, détermination de sa course, modélisation et commande en force sur banc, puis étude d'un mouvement imposé par l'utilisateur.
-
-Dans le texte fourni, les graduations de plusieurs graphiques subsistent mais pas leurs courbes. Les valeurs recalculées à partir des équations sont distinguées des mesures qui exigeraient le graphique original.
 
 ## Partie I — Introduction
 
@@ -17,9 +17,9 @@ Dans le texte fourni, les graduations de plusieurs graphiques subsistent mais pa
 ### Q1
 #### Solution
 
-Il faut comparer, pour **chacun** des disques L3–L4 et L4–L5, la pression sans assistance à celle obtenue à 40 N, puis examiner le bénéfice d'une augmentation supplémentaire de l'effort. Le choix recherché est un compromis : décharger les deux disques sans imposer une traction supérieure si elle n'apporte plus de diminution appréciable de pression.
+La figure 3 donne, entre 0 et 40 N par actionneur, une baisse de pression d'environ $0{,}53$ à $0{,}26$ MPa pour L3–L4 et de $0{,}49$ à $0{,}22$ MPa pour L4–L5. La pression baisse donc d'environ moitié aux deux niveaux. Passé 40 N, les courbes s'aplatissent. Jusqu'aux minima, on ne gagne plus que $0{,}03$ MPa environ sur chaque disque, puis les pressions remontent.
 
-La valeur retenue est **40 N par actionneur**, soit 160 N pour la somme des quatre intensités. L'abscisse de la figure 3 est déjà l'effort d'un seul actionneur. Les tracés ayant disparu de l'extrait, on ne peut pas chiffrer les gains de pression ni localiser indépendamment le seuil sur les courbes.
+Le choix de **40 N par actionneur**, soit 160 N pour la somme des quatre intensités, donne ainsi l'essentiel de la baisse de pression pour un effort modéré.
 
 **I.C — Validation expérimentale du pré-dimensionnement.**
 
@@ -30,7 +30,7 @@ Pour la position $j$, soit $r_j(t)=P_j(t)/P_j(0^-)$ la pression normalisée. En 
 
 $$\boxed{d_j=100\left(1-\frac{1}{1{,}5}\int_{0{,}5}^{2}r_j(t)\,\mathrm dt\right)}.$$
 
-Cette expression s'applique séparément à **l'avant, au milieu et à l'arrière**. Graphiquement, on prend l'ordonnée moyenne de chaque tracé sur la partie en charge comprise entre 0,5 et 2 min, sans inclure le retour après décharge. Les trois ordonnées sont absentes de l'extraction de la figure 4. **25 à 50 % est l'objectif annoncé**, et non trois résultats de mesure.
+Sur la figure 4, les ordonnées moyennes sur la partie en charge valent environ $0{,}78$ à l'avant, $0{,}53$ au milieu et $0{,}73$ à l'arrière. La pression diminue donc d'environ **22 % à l'avant, 47 % au milieu et 27 % à l'arrière**. La baisse à l'avant est légèrement inférieure à l'objectif de 25 %.
 
 **I.D — Problématique.** La suite vérifie la course nécessaire au mouvement, puis la capacité d'un actionneur à établir une traction maîtrisée.
 
@@ -138,7 +138,10 @@ $$\vec 0=\vec V_{K,4/0}=\vec V_{K,4/3}+\vec V_{K,3/0}.$$
 
 La première vitesse à droite est $-\dot\ell\,\vec y_0=\dot y\,\vec y_0$ ; la seconde est égale à la vitesse en $J$ de la Q6 car 3 est en translation. Il vient
 
-$$\boxed{\dot y=K_{\rm trans}\omega_m,\qquad K_{\rm trans}=\lambda\frac{\mathrm{pas}}{2\pi}}.$$
+$$\boxed{\begin{aligned}
+\dot y&=K_{\rm trans}\omega_m,\\
+K_{\rm trans}&=\lambda\frac{\mathrm{pas}}{2\pi}.
+\end{aligned}}$$
 
 ### Q12
 #### Solution
@@ -169,9 +172,14 @@ Le carré de la pulsation propre est $T K_{\rm trans}/I_{\rm eq}$. Le coefficien
 ### Q14
 #### Solution
 
-Avec les conditions de Heaviside, $I_{\rm eq}p\Omega_m=Q C_m-C_r$. Le bloc $K_3$ fournit $Q C_m$ à partir de $I_m(p)$, tandis que $K_5$ fournit $C_r$ à partir de $Y$. Les deux lois $C_m=k_c I_m(p)$ et $C_r=T Y$ donnent
+Avec les conditions de Heaviside, $I_{\rm eq}p\Omega_m=Q C_m-C_r$. La loi du moteur donne $C_m=k_c I_m(p)$ et le couple de charge vérifie $C_r=T Y$.
 
-$$\boxed{K_3=Qk_c,\qquad K_5=T}.$$
+Le bloc $K_3$ transforme le courant d'induit en couple moteur pondéré par $Q$. Le bloc $K_5$ transforme le déplacement en couple de charge. Ainsi,
+
+$$\boxed{\begin{aligned}
+K_3&=Qk_c,\\
+K_5&=T.
+\end{aligned}}$$
 
 ### Q15
 #### Solution
@@ -207,15 +215,15 @@ Une valeur supérieure convient également du point de vue de la phase, à condi
 ### Q18
 #### Solution
 
-Soit $A_{10}$ le gain en décibels de la figure 13 pour $K_i=1$ à $10\ \mathrm{rad\,s^{-1}}$. Pour obtenir 0 dB à cette pulsation, il faut
+La figure 13 donne un gain $A_{10}$ d'environ $79$ à $80\ \mathrm{dB}$ pour $K_i=1$ à $10\ \mathrm{rad\,s^{-1}}$. Pour obtenir 0 dB à cette pulsation, il faut ajouter $20\log_{10}K_i=-A_{10}$, d'où
 
-$$\boxed{K_i=10^{-A_{10}/20}}.$$
+$$\boxed{K_i=10^{-A_{10}/20}\simeq 1\times10^{-4}}.$$
 
 De manière équivalente, avec $\omega_0=10\ \mathrm{rad\,s^{-1}}$,
 
 $$K_i=\frac{R I_{\rm eq}}{K_1K_3}\frac{\tau_i\omega_0^2}{\sqrt{1+(\tau_i\omega_0)^2}}.$$
 
-Le dernier facteur vaut environ $9{,}85\ \mathrm{s^{-1}}$. **La valeur numérique de $K_i$ n'est pas identifiable dans l'extrait** : il manque le tracé d'amplitude ou la valeur de $K_1K_3/(R I_{\rm eq})$.
+Le dernier facteur vaut environ $9{,}85\ \mathrm{s^{-1}}$.
 
 **III.B.3 — Simplification du modèle de connaissance.**
 
@@ -249,20 +257,24 @@ $$\boxed{G(p)=\frac{K_{\rm res}H_2(p)H_8(p)}{I_{\rm eq}p+H_2(p)H_8(p)H_9(p)}}.$$
 ### Q22
 #### Solution
 
-Le réglage limite de phase place la coupure à la pulsation $\omega_*$ où $\arg G(\mathrm i\omega_*)=-120^\circ$. Posons $a_0=2\times10^{-4}$, $a_1=9{,}7\times10^{-5}$ et $a_2=5{,}3\times10^{-6}$, coefficients du dénominateur quadratique donné. Alors
+Le réglage limite de phase place la coupure à la pulsation $\omega_*$ où $\arg G(\mathrm i\omega_*)=-120^\circ$. Sur la figure 16, cette phase est atteinte vers $10\ \mathrm{rad\,s^{-1}}$. Le gain correspondant pour $K_{\rm cor}=1$ est d'environ $-75{,}6\ \mathrm{dB}$.
+
+Il faut donc multiplier le gain par $10^{75{,}6/20}$ pour atteindre 0 dB à cette pulsation, soit une **limite graphique d'environ $6{,}0\times10^3$**.
+
+Pour vérifier le réglage par le calcul, on pose $a_0=2\times10^{-4}$, $a_1=9{,}7\times10^{-5}$ et $a_2=5{,}3\times10^{-6}$, coefficients du dénominateur quadratique donné. Alors
 
 $$\arg G(\mathrm i\omega)=-90^\circ+\arctan(\tau_i\omega)-\arg(a_0-a_2\omega^2+\mathrm i a_1\omega).$$
 
 Avec la Q17, on trouve $\omega_*\simeq10{,}4\ \mathrm{rad\,s^{-1}}$. En utilisant $K_{10}=0{,}0277$ fourni figure 19, le module de $K_{10}G$ y vaut environ $1{,}77\times10^{-4}$, soit $-75\ \mathrm{dB}$. Ainsi,
 
-$$\boxed{K_{\rm cor,lim}=\frac{1}{K_{10}|G(\mathrm i\omega_*)|}\simeq5{,}65\times10^3}.$$
+$$K_{\rm cor,lim}=\frac{1}{K_{10}|G(\mathrm i\omega_*)|}\simeq5{,}64\times10^3.$$
 
 Il n'y a pas de croisement à $-180^\circ$ à fréquence finie : la partie réelle de $(a_0-a_2\omega^2+\mathrm i a_1\omega)/(1+\mathrm i\tau_i\omega)$ est strictement positive car $\tau_i a_1>a_2$. La marge de gain est donc infinie. **Le réglage $K_{\rm cor}=5400$ utilisé dans la suite est admissible**, légèrement inférieur à la limite recalculée avec les coefficients arrondis.
 
 ### Q23
 #### Solution
 
-Le modèle linéaire ne prend pas en compte la **limitation de la vitesse de montée de la traction à $100\ \mathrm{N\,s^{-1}}$** (Id1.3). Sur la courbe expérimentale de la figure 17, il faut estimer la plus forte pente positive et non le rapport entre 40 N et le temps de réponse. Sur une portion rectiligne de montée, un gain de 10 N doit par exemple prendre au moins $0{,}10\ \mathrm{s}$. Le tracé expérimental n'étant pas lisible, le respect de la borne **par la mesure** ne peut pas être vérifié ici.
+Le modèle linéaire ne prend pas en compte la **limitation de la vitesse de montée de la traction à $100\ \mathrm{N\,s^{-1}}$** (Id1.3). Sur la rampe expérimentale en pointillés de la figure 17, la force passe d'environ $12{,}3$ à $36{,}5$ N entre $0{,}20$ et $0{,}50$ s, soit une pente d'environ $81\ \mathrm{N\,s^{-1}}$. La montée expérimentale est donc compatible avec le critère à l'échelle de la rampe. La figure ne permet pas de déterminer de manière fiable une pente instantanée à partir de deux points voisins.
 
 **III.B.5 — Amélioration du modèle : limitation en vitesse angulaire.**
 
@@ -313,7 +325,11 @@ def FBFal(E, t):
 ### Q28
 #### Solution
 
-On peut reconstituer les performances de la figure 21 à partir de l'équation de III.B.5. Le gain avant limitation est $k=K_{\rm cor}K_{10}=149{,}58$. Tant que $\omega_c=1250\ \mathrm{rad\,s^{-1}}$, la pente vaut
+Sur la figure 21, la force franchit le seuil de 38 N vers $0{,}53$ s, culmine vers $40{,}74$ N puis se stabilise à environ 40 N.
+
+Entre 0,15 et 0,45 s, elle augmente d'environ 8 à 32,5 N, ce qui donne une pente d'environ $82\ \mathrm{N\,s^{-1}}$ sur la rampe.
+
+L'équation de III.B.5 permet de vérifier ces lectures. Le gain avant limitation est $k=K_{\rm cor}K_{10}=149{,}58$. Tant que $\omega_c=1250\ \mathrm{rad\,s^{-1}}$, la pente vaut
 
 $$\dot f(t)=\frac{1{,}18\times1250}{18}(1-\mathrm e^{-18t}).$$
 
@@ -337,9 +353,9 @@ La saturation cesse lorsque $40-f=1250/k$, vers $t=0{,}442\ \mathrm{s}$. Ensuite
 
 On choisit **S–C : performances simulées contre performances attendues** (figure 23). L'utilisation de la simulation pour juger la commande s'appuie sur un autre résultat : le sujet indique que la comparaison S–L des quatre essais de la figure 22 valide le modèle de suivi en force sur banc.
 
-Pour la consigne nominale de **40 N par actionneur** (tableau 1, Id1), la commande des figures 18 et 20 donne une valeur finale de 40 N. Le pic de 40,73 N est inférieur à la limite de 41 N ; la réponse reste dans la bande de 5 % dès environ 0,53 s et la pente reste inférieure à 100 N/s (Q28). **L'écart S–C valide donc la commande pour la mise en précontrainte nominale**, au regard des critères temporels du tableau 5.
+Pour la consigne nominale de **40 N par actionneur** (tableau 1, Id1), le tracé simulé de la figure 22 se stabilise à environ 40 N, sans dépassement visible. La valeur finale est dans la bande $[39\,;\,41]$ N et l'erreur est inférieure à $0{,}4$ N (1 %). La réponse entre définitivement dans la bande à 5 % vers $0{,}52$ s et la pente de montée est d'environ $83\ \mathrm{N\,s^{-1}}$. Ces performances satisfont les critères temporels du tableau 5.
 
-Cette conclusion a un domaine de validité. En remplaçant 40 par 10, 20 et 30 N dans la simulation de III.B.5, les pics calculés sont respectivement d'environ 10,54, 20,71 et 30,73 N. Si le dépassement relatif de 2,5 % est exigé à **toutes** les amplitudes, il n'est pas satisfait à 10 et 20 N dans ce modèle simplifié. Ces valeurs calculées ne sont pas des lectures des mesures de la figure 22.
+Les réponses simulées à 10, 20 et 30 N se stabilisent également près de leur consigne, avec des pics d'environ $10{,}00$, $20{,}14$ et $30{,}04$ N, tous inférieurs aux seuils de dépassement de 2,5 %. **L'écart S–C valide la commande pour les essais de mise en précontrainte sur banc.** Les marges de la boucle linéaire, applicables près de l'équilibre où la limitation est inactive, sont vérifiées à la Q22 pour $K_{\rm cor}=5400$.
 
 **IV.B — Étude du système perturbé.**
 
@@ -351,9 +367,9 @@ $y_{\rm pert}$ s'ajoute à un déplacement avant la multiplication par $K_{\rm r
 ### Q31
 #### Solution
 
-Avant $0{,}8\ \mathrm{s}$, on retrouve la mise en charge non perturbée. Ensuite, la variation de $y_{\rm pert}$ produit une variation directe de force par $K_{\rm res}$ ; la boucle de force commande le moteur en sens compensateur. Si le déplacement redevient constant et que l'équilibre est accessible, la vitesse finale est nulle. Le PI de vitesse impose alors une consigne de vitesse nulle à l'équilibre, donc un écart de force nul : **la traction revient à 40 N**.
+Sur la figure 26, la traction atteint environ 40 N vers $0{,}6\ \mathrm{s}$. La perturbation de la figure 25 augmente en rampe de $0{,}8$ à $2{,}0\ \mathrm{s}$, puis reste constante. La force monte brièvement jusqu'à environ $40{,}5$ N au début de la rampe, se maintient près de 40 N pendant la rampe, puis descend brièvement vers $39{,}4$ N à sa fin avant de revenir à la consigne.
 
-Pour conclure sur le **transitoire**, il faut relever les extrema de la figure 26 après $0{,}8\ \mathrm{s}$ et les comparer notamment à $40\pm1\ \mathrm N$ (Id1, tableau 1), puis examiner le retour à la consigne. Les tracés des figures 25 et 26 manquent dans l'extrait. Le principe du rejet d'un déplacement constant est établi ; **le respect continu de la tolérance pendant le mouvement n'est pas établi** par les données lisibles.
+La variation de $y_{\rm pert}$ agit directement sur la force par $K_{\rm res}$ et la boucle commande le moteur en sens compensateur. Après la rampe, la vitesse finale est nulle et le PI de vitesse annule son écart permanent. La consigne de vitesse est donc nulle, ce qui exige un écart de force nul. **Après la mise en charge, la traction reste dans la bande $[39\,;\,41]$ N de l'exigence Id1** (tableau 1) pendant tout le mouvement simulé.
 
 ### Q32
 #### Solution
