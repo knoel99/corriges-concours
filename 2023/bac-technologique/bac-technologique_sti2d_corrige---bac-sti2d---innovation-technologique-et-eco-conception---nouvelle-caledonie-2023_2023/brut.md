@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé - Bac STI2D - Innovation Technologique et Eco-Conception - Nouvelle Calédonie 2023 2023 · Corrigé
+# Bac technologique STI2D — Innovation technologique et éco-conception, Nouvelle-Calédonie 2023 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -54,7 +56,7 @@ La valeur négative de la production correspond à l’énergie non renouvelable
 ### Q1.4
 #### Solution
 
-Le ramassage simultané limite les tournées. La consommation non renouvelable imputée au transport baisse d’environ $1-400\,000/1\,950\,000$, soit **79 %**. Le crédit lié au biométhane dépasse la consommation du transport. Sur le périmètre du DT3, la collecte multiflux est donc **à énergie positive**. L’écart avec la collecte classique représente **2 800 000 équivalents-jours économisés**.
+Le ramassage simultané limite les tournées. La consommation non renouvelable imputée au transport baisse d’environ $1-400\,000/1\,950\,000$, soit **79 %**. Dans le bilan du DT3, le crédit d’énergie non renouvelable lié au biométhane dépasse la consommation du transport. Pour cet indicateur, la collecte multiflux économise environ **2 800 000 équivalents-jours** sur 50 ans par rapport à la collecte classique.
 
 ## Partie 2 — L’exigence de cadence du centre de tri multiflux est-elle vérifiée ?
 
@@ -235,7 +237,7 @@ La ligne annuelle du DT8 donne **48 575 kWh** d’énergie électrique alternati
 
 $$G=E_{\mathrm{an}}t$$
 
-$$G=48\,575\times0{,}19\ \text{euros}$$
+$$G=48\,575\times0{,}19\ \text{euros par an}$$
 
 $$\boxed{G=9\,229{,}25\ \text{euros par an}}$$
 
@@ -312,17 +314,17 @@ Le DTS3 indique la limite d’élasticité de l’acier.
 
 $$R_e=1{,}724\times10^8\ \mathrm{N\cdot m^{-2}}$$
 
-Pour la contrainte maximale et le déplacement maximal, les zones fléchées des DTS3 et DTS4 donnent les estimations suivantes.
+Les maxima affichés par la simulation se lisent en haut des échelles des DTS3 et DTS4.
 
-$$\sigma_{\mathrm{rep}}\simeq 1{,}563\times10^7\ \mathrm{N\cdot m^{-2}}$$
+$$\sigma_{\max}\simeq 2{,}083\times10^7\ \mathrm{N\cdot m^{-2}}$$
 
-$$u_{\mathrm{rep}}\simeq 0{,}4926\ \mathrm{mm}$$
+$$u_{\max}\simeq 0{,}6568\ \mathrm{mm}$$
 
-Même en prenant les bornes supérieures des deux échelles, on obtient les comparaisons suivantes.
+Les plages signalées par les flèches concernent les zones entourées. Elles comportent les repères de 15,63 MPa et 0,4926 mm repris dans le corrigé officiel.
 
-$$2{,}083\times10^7\ \mathrm{N\cdot m^{-2}} < R_e$$
+$$\sigma_{\max}<R_e$$
 
-$$0{,}657\ \mathrm{mm}<2\ \mathrm{mm}$$
+$$u_{\max}<2\ \mathrm{mm}$$
 
 **L’auge reste dans le domaine élastique et son déplacement maximal respecte la limite imposée.** Aucune modification de sa forme n’est nécessaire pour ce chargement.
 
@@ -369,7 +371,7 @@ $$\omega=\frac{2\pi N}{60}$$
 
 $$\boxed{\omega\simeq 3{,}87\ \mathrm{rad\cdot s^{-1}}}$$
 
-Sur le DRS2, la verticale issue de 3,87 coupe la droite à une ordonnée voisine de **0,30 m/s**. Le DTS6 permet de préciser cette lecture.
+Sur le DRS2, la verticale issue de 3,87 coupe la droite à une ordonnée d’environ **0,29 m/s**. Le DTS6 et le pas donné par le DTS9 permettent de calculer séparément l’avance théorique.
 
 $$\lvert\lambda\rvert=\frac{p}{2\pi}$$
 
@@ -381,7 +383,7 @@ $$v=\frac{0{,}510\times37}{60}\ \mathrm{m\cdot s^{-1}}$$
 
 $$\boxed{v=0{,}3145\ \mathrm{m\cdot s^{-1}}}$$
 
-On reporte **environ 0,31 m/s** sur le DRS3.
+La droite du DRS2 donne une avance inférieure d’environ 0,02 m/s. On reporte la valeur calculée, **environ 0,31 m/s**, sur le DRS3.
 
 ### QB.4
 #### Solution
@@ -406,7 +408,7 @@ Vitesse d’avance    0,31 m/s  ≈       0,3145 m/s  Oui
 Couple sur la vis  1 800 N·m  <        2 407 N·m  Oui
 ```
 
-**Le modèle 1 convient en vitesse et en couple.** Il est dimensionné au plus juste en vitesse, avec seulement 4,8 % de plus que le minimum de 0,30 m/s. Son couple disponible dépasse le besoin théorique d’environ 600 N·m.
+**D’après le calcul et le DTS9, le modèle 1 convient en vitesse et en couple.** Il est dimensionné au plus juste en vitesse, avec seulement 4,8 % de plus que le minimum de 0,30 m/s. Son couple disponible dépasse le besoin théorique d’environ 600 N·m.
 
 ### QB.6
 #### Solution
