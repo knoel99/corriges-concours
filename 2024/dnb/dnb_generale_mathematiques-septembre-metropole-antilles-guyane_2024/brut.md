@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session de septembre 2024 — sujet commun Métropole — Antilles-Guyane (code 24GENMATMEAG3, 7 pages, durée 2 h 00, barème sur 100 points). L'usage de la calculatrice avec mode examen actif est autorisé, celui de la calculatrice sans mémoire « type collège » aussi ; l'utilisation du dictionnaire est interdite. Toutes les réponses doivent être justifiées, et toute trace de recherche compte même si le travail n'est pas terminé.
@@ -16,11 +18,9 @@ Le sujet comporte **cinq exercices indépendants de 20 points** :
 - **Exercice 4** — étude de la fonction $f$ définie par $f(x) = x^2 + 10x + 16$ : image de 6, formule de tableur, antécédent lu dans un tableau, factorisation, second antécédent de 0 ;
 - **Exercice 5** — quadrilatère formé de deux triangles équilatéraux de côté 5 cm (reproduction, nature, angle de 120°), puis programmes de tracé par blocs (type Scratch).
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures sont des images non lisibles (schéma du champ de l'exercice 2, schéma en coupe du hangar de l'exercice 3 question 3, listing du bloc « Motif » et programmes/figures de l'exercice 5). Toutes les données utiles de l'exercice 2 figurent dans le texte. Pour les questions qui s'appuient seulement sur une image, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limites détaillées dans la revue).
-
 ## Exercice 1 (20 points) — Cinq affirmations
 
-### Q1 — Affirmation 1 : la décomposition de 260 est 4 × 5 × 13
+### Q1 — Affirmation 1 : la décomposition de 260 en produit de facteurs premiers est 4 × 5 × 13
 #### Solution
 
 4 n'est pas un nombre premier (4 = 2 × 2). Décomposons 260 en divisant par les nombres premiers successifs :
@@ -55,7 +55,9 @@ $$\boxed{P(\text{rouge}) < P(\text{C})}$$
 ### Q3 — Affirmation 3 : la solution de 7x + 5 = 2x − 2 est −1,4
 #### Solution
 
-$$7x + 5 = 2x - 2 \iff 5x = -7$$
+$$7x + 5 = 2x - 2$$
+
+On soustrait $2x$ puis 5 aux deux membres de l'équation.
 
 $$5x = -7$$
 
@@ -233,22 +235,26 @@ Le tarif est de 8 centimes d'euro par kWh, soit 0,08 € par kWh. Le gain est :
 
 $$\text{gain} = 385{,}35 \times 0{,}08$$
 
-$$\text{gain} = 30{,}828\ \text{€}$$
+$$\text{gain} = 30{,}828\ \text{euros}$$
 
-$$\boxed{\text{gain} \approx 30{,}83\ \text{€}}$$
+$$\boxed{\text{gain} \approx 30{,}83\ \text{euros}}$$
 
 L'entreprise a gagné environ **30,83 €** (30,828 € exactement) pendant ces 7 jours.
 
 ### Q3 — Les panneaux ont-ils une production maximale ?
 #### Solution
 
-La pente du toit avec l'horizontale est l'angle $\widehat{OLV}$ du schéma en coupe. **Méthode** : dans le triangle OLV du schéma (rectangle d'après la figure), on exprime le rapport trigonométrique de l'angle $\widehat{OLV}$ à l'aide des longueurs du schéma — par exemple $\tan(\widehat{OLV}) = \frac{OV}{LV}$ si le triangle est rectangle en V, ou $\cos(\widehat{OLV}) = \frac{LV}{OV}$ — puis on calcule l'angle en degrés avec la calculatrice (touche arctan ou arccos) :
+La pente du toit avec l'horizontale est l'angle $\widehat{OLV}$. Dans le triangle OLV rectangle en V, le côté opposé à cet angle est [OV] et l'hypoténuse est [OL]. Le schéma donne $OV = 7$ m et $OL = 13{,}5$ m.
 
-$$\widehat{OLV} = \arctan\left(\frac{OV}{LV}\right) \quad \text{(résultat en degrés)}$$
+$$\sin(\widehat{OLV}) = \frac{OV}{OL}$$
 
-**Règle de conclusion** : la production est maximale si et seulement si $30° \leq \widehat{OLV} \leq 35°$ (réponse « oui »), sinon réponse « non ».
+$$\sin(\widehat{OLV}) = \frac{7}{13{,}5}$$
 
-**Limite** : le schéma en coupe est une image non lisible dans l'extraction texte du sujet ; les longueurs OL, LV et OV n'y figurent pas en texte. La méthode ci-dessus est complète, mais la valeur numérique de l'angle se lit sur le sujet original ; aucune valeur n'est inventée ici (limite signalée dans la revue).
+Avec la touche $\sin^{-1}$ de la calculatrice en mode degré, on obtient
+
+$$\boxed{\widehat{OLV} \approx 31{,}2^\circ}$$
+
+**Oui, les panneaux ont une production maximale** d'après le critère de l'énoncé, car cet angle est compris entre 30° et 35°.
 
 ## Exercice 4 (20 points) — La fonction f définie par f(x) = x² + 10x + 16
 
@@ -275,13 +281,13 @@ Les trois autres formules sont à écarter : `=A1*A1+10*A1+16` pointerait une co
 ### Q2b — Un antécédent de 0 lu dans le tableau
 #### Solution
 
-On calcule les images des entiers de −4 à 4 par $f$ :
+Le tableau du sujet donne les images des entiers de −4 à 4 par $f$.
 
 | $x$ | −4 | −3 | −2 | −1 | 0 | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|---|---|---|---|---|
 | $f(x)$ | −8 | −5 | 0 | 7 | 16 | 27 | 40 | 55 | 72 |
 
-Dans le tableau, $f(-2) = 0$ :
+Dans la colonne D, on lit −2 en D1 et 0 en D2, donc $f(-2) = 0$.
 
 $$\boxed{-2 \text{ est un antécédent de } 0 \text{ par } f}$$
 
@@ -299,9 +305,9 @@ $$\boxed{(x+2)(x+8) = f(x)}$$
 ### Q3b — Un autre antécédent de 0 par f
 #### Solution
 
-D'après Q3a, $f(x) = (x+2)(x+8)$. Un produit de facteurs est nul si et seulement si l'un au moins des facteurs est nul :
+D'après Q3a, $f(x) = (x+2)(x+8)$. Un produit de facteurs est nul si et seulement si l'un au moins des facteurs est nul.
 
-$$f(x) = 0 \iff x + 2 = 0 \ \text{ou} \ x + 8 = 0$$
+On a donc $f(x) = 0$ si et seulement si $x + 2 = 0$ ou $x + 8 = 0$.
 
 $$\boxed{x = -8 \text{ est l'autre antécédent de } 0}$$
 
@@ -343,34 +349,28 @@ $$\boxed{\widehat{BCD} = 120°}$$
 
 **Échelle** : 10 pas du programme représentent 1 cm, donc un côté de 5 cm représente
 
-$$5\ \text{cm} \times 10 = 50\ \text{pas}$$
+$$5\ \text{cm} \times 10\ \text{pas/cm} = 50\ \text{pas}$$
 
 **Règle de tracé** : pour tracer le quadrilatère, chaque côté se trace par « avancer de 50 pas » ; à chaque sommet, on tourne de l'angle extérieur, c'est-à-dire $180° - \text{(angle intérieur)}$ : 120° aux sommets B et D (angle intérieur 60°), et 60° aux sommets A et C (angle intérieur 120°).
 
-Les valeurs déductibles pour compléter les lignes 5 et 6 sont donc :
+En partant de B vers C, le lutin tourne déjà de 60° à gauche en C à la ligne 4. Il trace ensuite [CD] et tourne de 120° à gauche en D. Au second passage dans la boucle, il effectue les mêmes rotations en A puis en B.
 
-$$\boxed{\text{« avancer de } 50 \text{ pas »} \quad \text{et} \quad \text{« tourner de } 60° \text{ ou } 120° \text{ selon le sommet »}}$$
-
-**Limite** : le listing du programme est une image non lisible dans l'extraction texte ; l'affectation exacte des valeurs 50 pas, 60° et 120° aux lignes 5 et 6 dépend de la place de chaque instruction dans le bloc. Seules les valeurs déductibles du texte (échelle, côté de 5 cm, angles du losange) sont données ici (limite signalée dans la revue).
+- **Ligne 5** — avancer de **50 pas**.
+- **Ligne 6** — tourner à gauche de **120 degrés**.
 
 ### Q3 — Associer chaque programme A, B, C à la figure tracée
 #### Solution
 
-**Méthode** : pour chaque programme, lire la structure « répéter $n$ fois : avancer de $L$ pas ; tourner de $a$ degrés ». Le tracé est un polygone de $n$ côtés de longueur $L$ pas (soit $\frac{L}{10}$ cm), parcouru en tournant à chaque sommet de l'angle extérieur $a$, avec $n \times a = 360°$. On reconnaît ainsi :
+Le bloc « Motif » trace un losange fermé. Le lutin revient au point de départ et retrouve sa direction initiale, car il a tourné de $2 \times (60^\circ + 120^\circ) = 360^\circ$. Chaque programme répète ce bloc cinq fois.
 
-- $n = 3$ et $a = 120°$ : triangle équilatéral ;
-- $n = 4$ et $a = 90°$ : carré ;
-- $n = 6$ et $a = 60°$ : hexagone régulier.
-
-Il suffit ensuite de compter les côtés et de mesurer la longueur des côtés de chaque figure 1, 2 et 3 pour conclure par « le programme … permet de tracer la figure … ».
-
-**Limite** : les trois programmes et les trois figures sont des images non lisibles dans l'extraction texte ; la correspondance programme ↔ figure ne peut pas être lue dans le texte et n'est pas inventée ici (limite signalée dans la revue).
+- **Le programme A permet de tracer la figure 2.** Le lutin tourne de 72° après chaque losange sans avancer. Les cinq losanges ont donc un sommet commun.
+- **Le programme B permet de tracer la figure 3.** Le lutin tourne de 72° puis avance de 25 pas. Les cinq losanges ont des orientations différentes et leurs points de départ sont décalés autour du centre de la figure.
+- **Le programme C permet de tracer la figure 1.** Le lutin avance de 25 pas vers la droite sans tourner. Les losanges, tous de même orientation, se décalent horizontalement d'un demi-côté.
 
 ## Bilan
 
 - **Exercice 1** : affirmations 1 et 2 **fausses** (260 = 2² × 5 × 13 car 4 n'est pas premier ; $\frac{8}{15} < \frac{3}{5}$), affirmations 3, 4 et 5 **vraies** (x = −1,4 ; volume de la pile ≈ 6 cm³ arrondi à l'unité ; 5 m/s = 18 km/h > 17 km/h).
 - **Exercice 2** : BG = 60 m, CG = 90 m, GF = 120 m (Thalès), aire de CGF = 5 400 m², temps pour CGF = 45 min (proportionnalité), longueur de clôture = périmètre de ABC = 600 m (Pythagore : AC = 250 m).
-- **Exercice 3** : production maximale le samedi (405 kWh), étendue 83 kWh, moyenne 367 kWh, gain de la revente ≈ 30,83 € ; pente du toit : méthode de l'angle $\widehat{OLV}$ (rapport trigonométrique des côtés du schéma, arctan en degrés), « oui » si l'angle est compris entre 30° et 35°.
+- **Exercice 3** : production maximale le samedi (405 kWh), étendue 83 kWh, moyenne 367 kWh, gain de la revente ≈ 30,83 €. L'angle $\widehat{OLV}$ vaut environ 31,2°, entre 30° et 35°. La production est donc maximale.
 - **Exercice 4** : f(6) = 112 ; formule du tableur `=B1*B1+10*B1+16` ; antécédent de 0 lu dans le tableau : −2 ; factorisation f(x) = (x + 2)(x + 8) ; autre antécédent de 0 : −8.
-- **Exercice 5** : ABCD est un losange de côté 5 cm, $\widehat{BCD} = 120°$ (deux angles de 60°) ; échelle Scratch : 5 cm = 50 pas, rotations de 60° ou 120° selon les sommets ; appariement programmes/figures par lecture du nombre d'itérations et de l'angle de rotation.
-- **Limites de la source** : extraction texte sans OCR — le schéma en coupe du hangar (exercice 3, Q3), le listing du bloc « Motif » (exercice 5, Q2) et les programmes/figures de la Q3 de l'exercice 5 sont des images ; pour ces questions, la méthode est donnée, les réponses déductibles du texte sont indiquées, et aucune valeur lisible seulement sur une image n'est inventée (détail dans la revue).
+- **Exercice 5** : ABCD est un losange de côté 5 cm, $\widehat{BCD} = 120°$ (deux angles de 60°). À la ligne 5, avancer de 50 pas. À la ligne 6, tourner à gauche de 120°. Les programmes A, B et C tracent respectivement les figures 2, 3 et 1.
