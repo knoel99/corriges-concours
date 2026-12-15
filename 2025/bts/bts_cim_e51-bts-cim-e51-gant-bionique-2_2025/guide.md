@@ -1,8 +1,10 @@
-# BTS CIM — e51 bts cim — e51 gant bionique 2 2025 · Corrigé guidé
+# BTS CIM — E51 — Gant bionique — 2025 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -279,20 +281,30 @@ DT9 indique un remplissage complet en 0,7228 s, soit **0,723 s** au millième, e
 
 Le carter possède une bride rectangulaire de 19 par 38 mm. Sa face plane du côté ouvert permet d’établir un joint plan au contour maximal. Dans les deux orientations, le seuil se trouve sur le chant du petit côté portant les deux trous Ø2, à mi-distance entre eux. C’est le départ du remplissage sur DT9.
 
-Sur DR2, colorier la matière du demi-moule de gauche en $\textcolor{green}{\text{vert}}$ (PM) et celle de droite en $\textcolor{blue}{\text{bleu}}$ (PF). Laisser la section hachurée du carter distincte. Le symbole du joint est un trait d’axe entre deux losanges et celui du seuil un point plein avec flèche d’arrivée. Les coupes ci-dessous placent le côté alimenté en haut.
+Sur DR2, colorier la matière du demi-moule de gauche en $\textcolor{green}{\text{vert}}$ (PM) et celle de droite en $\textcolor{blue}{\text{bleu}}$ (PF). Laisser la section hachurée du carter distincte. Le symbole du joint est un trait d’axe entre deux losanges et celui du seuil un point plein avec flèche d’arrivée. Les coupes ci-dessous placent le côté alimenté en haut. M désigne le demi-moule mobile et F le demi-moule fixe.
 
-```text
-     Solution 1                     Solution 2
-          ◇                                  ◇
-          ↓ seuil                            ↓ seuil
-          ●━━━━━━┓                    ┏━━━━━━●
- PM       ┆      ┃ PF          PM     ┃      ┆       PF
-          ┆ noyau┃                    ┃noyau ┆
-          ┆      ┃                    ┃      ┆
-          └━━━━━━┛                    ┗━━━━━━┘
-          ◇                                  ◇
-       joint à gauche                    joint à droite
-```
+$$
+\begin{array}{cc}
+\text{Solution 1} & \text{Solution 2} \\
+\textcolor{green}{\mathtt{MMMMM}}\diamond\textcolor{blue}{\mathtt{FFFFFFFFFFF}} &
+\textcolor{green}{\mathtt{MMMMMMMMMMM}}\diamond\textcolor{blue}{\mathtt{FFFFF}} \\
+\textcolor{green}{\mathtt{MMMMM}}\mathop{\bullet}\limits^{\downarrow}\texttt{=====}\textcolor{blue}{\mathtt{FFFFFF}} &
+\textcolor{green}{\mathtt{MMMMMM}}\texttt{=====}\mathop{\bullet}\limits^{\downarrow}\textcolor{blue}{\mathtt{FFFFF}} \\
+\textcolor{green}{\mathtt{MMMMMMMMMM}}\texttt{|}\textcolor{blue}{\mathtt{FFFFFF}} &
+\textcolor{green}{\mathtt{MMMMMM}}\texttt{|}\textcolor{blue}{\mathtt{FFFFFFFFFF}} \\
+\textcolor{green}{\mathtt{MMMMM}}\texttt{======}\textcolor{blue}{\mathtt{FFFFFF}} &
+\textcolor{green}{\mathtt{MMMMMM}}\texttt{======}\textcolor{blue}{\mathtt{FFFFF}} \\
+\textcolor{green}{\mathtt{MMMMMMMMMM}}\texttt{|}\textcolor{blue}{\mathtt{FFFFFF}} &
+\textcolor{green}{\mathtt{MMMMMM}}\texttt{|}\textcolor{blue}{\mathtt{FFFFFFFFFF}} \\
+\textcolor{green}{\mathtt{MMMMM}}\texttt{======}\textcolor{blue}{\mathtt{FFFFFF}} &
+\textcolor{green}{\mathtt{MMMMMM}}\texttt{======}\textcolor{blue}{\mathtt{FFFFF}} \\
+\textcolor{green}{\mathtt{MMMMM}}\diamond\textcolor{blue}{\mathtt{FFFFFFFFFFF}} &
+\textcolor{green}{\mathtt{MMMMMMMMMMM}}\diamond\textcolor{blue}{\mathtt{FFFFF}} \\
+\text{Joint à gauche} & \text{Joint à droite}
+\end{array}
+$$
+
+Les traits noirs représentent la section du carter. Le point noir marque le seuil, sur le chant de la bride.
 
 Dans la première vue, le vert remplit le creux du carter et le bleu entoure son fond. Dans la seconde, le bleu remplit le creux et le vert entoure le fond. La position du joint change avec l’ouverture de la pièce.
 
@@ -381,13 +393,24 @@ On ne dessine qu’une empreinte. Le plan de joint passe à l’interface des po
                                              ◇
 ```
 
-Le $\textcolor{green}{\text{noyau mobile}}$ fait face à l’$\textcolor{blue}{\text{empreinte fixe}}$. Les autres couleurs repèrent l’$\textcolor{violet}{\text{alimentation}}$, la $\textcolor{red}{\text{broche de semelle}}$ et le $\textcolor{orange}{\text{tube}}$.
+Dans ce repérage par axe, la barre verticale indique le plan de joint et le point plein désigne le seuil.
 
-**Alimentation et arrachement.** Prolonger la carotte conique, petite section côté buse, jusqu’au canal taillé au joint. Réduire la section au droit du seuil latéral indiqué en Q4.1. Sur l’axe de la buse, en regard de la grosse extrémité de la carotte, un puits loge le nez en Z d’une tige solidaire de la batterie. Ce crochet retient la grappe côté mobile à l’ouverture. La tige avance ensuite avec l’éjection et permet de dégager la grappe.
+$$
+\begin{array}{rcl}
+\text{Arrache-carotte en Z} & \vert & \textcolor{violet}{\text{Carotte venant de la buse}} \\
+\textcolor{green}{\text{Noyau mobile}} & \bullet & \textcolor{violet}{\text{Canal d’alimentation au joint}} \\
+\textcolor{orange}{\text{Paroi du tubulaire 1}} & \vert & \text{Couronne du bossage} \\
+\textcolor{red}{\text{Broche mobile Ø2,20}} & \vert & \text{Contact avec la broche Ø3,50 à 1 mm du joint} \\
+\textcolor{orange}{\text{Paroi du même tube}} & \vert & \text{Couronne du bossage} \\
+\textcolor{green}{\text{Noyau mobile}} & \vert & \textcolor{blue}{\text{Empreinte fixe}}
+\end{array}
+$$
+
+**Alimentation et arrachement.** Prolonger la carotte conique, petite section côté buse, jusqu’au canal taillé au joint. Réduire la section au droit du seuil latéral indiqué en Q4.1. Sur l’axe de la buse, en regard de la grosse extrémité de la carotte, un puits loge le nez en Z d’une tige solidaire de la batterie. Ce crochet retient la grappe côté mobile à l’ouverture. La tige avance avec la batterie et sort la grappe du puits. Celle-ci se dégage alors latéralement du nez en Z.
 
 **Empreintes.** Le noyau de la partie mobile pénètre dans le carter. Son épaulement est pris entre porte-empreinte et contre-plaque. L’empreinte fixe donne la forme extérieure. Une broche Ø3,50, centrée dans cette plaque et bloquée par sa tête contre la semelle fixe, forme le lamage.
 
-**Éjection.** Une broche Ø2,20 est ancrée dans la semelle mobile, tête affleurante à l’arrière. Elle traverse la batterie et dépasse le joint de 1 mm pour rejoindre la broche Ø3,50. Le tubulaire 1 entoure cette broche. Ses deux parois visibles en coupe appartiennent à **un seul tube**. Sa tête est retenue entre les plaques d’éjection de 20 et 30 mm. Son extrémité affleure au joint et porte sur la couronne du bossage. À l’éjection, la broche reste solidaire de la semelle et le tube avance seul par rapport à elle.
+**Éjection.** Une portée ajustée dans la semelle mobile centre la broche Ø2,20. Le dessous de sa tête s’appuie dans un lamage arrière. Le dos de tête affleure et le plateau mobile de la presse le retient axialement. La broche traverse librement la batterie et dépasse le joint de 1 mm pour rejoindre la broche Ø3,50. Le tubulaire 1 entoure cette broche. Ses deux parois visibles en coupe appartiennent à **un seul tube**. Sa tête est retenue entre les plaques d’éjection de 20 et 30 mm. Son extrémité affleure au joint et porte sur la couronne du bossage. À l’éjection, la broche reste solidaire de la semelle et le tube avance seul par rapport à elle.
 
 | Zone à repérer sur DR5 | Ajustement ou jeu et fonction |
 |---|---|
@@ -395,7 +418,7 @@ Le $\textcolor{green}{\text{noyau mobile}}$ fait face à l’$\textcolor{blue}{\
 | Extérieur du tube et noyau | Ø4 H7/g6 proposé, guidage sans serrage près de l’empreinte |
 | Cylindre de l’arrache-carotte et plaque mobile | Guidage glissant près du puits, dégagement à la traversée de la contre-plaque |
 | Noyau et broche de lamage dans leurs logements | Centrage ajusté, épaulement en appui et retenue axiale par la plaque arrière |
-| Têtes et passages sans fonction de guidage | Jeu radial dans les lamages et traversées, libre course de la batterie autour de la broche |
+| Têtes d’éjecteurs et passages sans fonction de guidage | Jeu radial dans les lamages et traversées, libre course de la batterie autour de la broche |
 | Joint et rencontre des deux broches | Contact axial à la fermeture pour éviter une bavure ou une membrane dans le trou |
 
 **Vérification cinématique.** À l’ouverture, la broche Ø3,50 se retire du lamage. La pièce et la carotte suivent la partie mobile. Le tube et l’arrache-carotte peuvent alors avancer sans entraîner la broche Ø2,20.
@@ -443,7 +466,7 @@ $$L_{\mathrm{b2}}=L_0+1{,}5\ \mathrm{mm}$$
 | Tubulaire 1 | Int. 2,2 et ext. 4 | 2 | 162 | 626-2.2-175 |
 | Tubulaire 2 | Int. 2 et ext. 4 | 4 | 162 | 626-2-175 |
 
-Ainsi, le cylindrique de 160 mm est trop court de 2 mm. Le tube de 175 mm est à raccourcir de 13 mm. La portée intérieure ajustée de 35 mm de DT13 conserve 22 mm après reprise du côté actif. **Les six tubes ont chacun une broche de même diamètre nominal que leur alésage.** L’arrache-carotte commun, réalisé à la forme, est distinct de cette commande.
+Ainsi, le cylindrique de 160 mm est trop court de 2 mm. Chaque tube est ajusté à 162 mm. Sur une ébauche à sa longueur nominale de 175 mm, on retire 13 mm du côté actif et il reste 22 mm des 35 mm de portée intérieure ajustée. **Les six tubes ont chacun une broche de même diamètre nominal que leur alésage.** L’arrache-carotte commun, réalisé à la forme, est distinct de cette commande.
 
 > [!METHODE]
 > Une chaîne de cotes s’établit entre deux faces définies. La hauteur de 105 mm des tasseaux englobe les plaques d’éjection et l’espace de recul. Additionner à la fois ces éléments et la hauteur des tasseaux compterait deux fois la même zone.
@@ -693,28 +716,28 @@ $$\boxed{a=0{,}050\ \mathrm{mm}}$$
 La reprise enlève une mince couronne pendant que le crochet est encore tenu de tous côtés. On peut alors décaler les opérations de contour de DT18 d’un poste.
 
 ```text
-Avance →       P1      P2      P3      P4      P5      P6      P7
-Rive haute ═══════●═══════V═══════○═══════V═══════○═══════V═══════
-Attache                                │       │       │       █
-Trou haut              •       ●      █○      │○█     │○╲     │○╲
-                       ●       ○     █ ○     │ ○█    │ ○╲    │ ○╲
-Trou central           ●       ○      █○      │○ █    │○ ╲    │○ ╲
-                       ●       ○     █ ○     │ ○ █   │ ○  ╲  │ ○  ╲
-Trou bas               •       ●      █○      │○█     │○┘     │○┘
-Attache                                │       │       │       █
-Rive basse ═══════●═══════V═══════○═══════V═══════○═══════V═══════
-● • █ poinçons noirs     V pilote vert     ○ ouverture acquise
+Avance →      P1       P2      P3      P4      P5      P6      P7
+Rive haute ══●════════V═══════○═══════V═══════○═══════V═══════○════
+Attache                                ┆       ┆       ┆       █
+                      •       ●    █│ ○     │ ○┐██  │ ○┐    │ ○┐
+                      ●       ○    █└┐○     └┐○╲██  └┐○╲    └┐○╲
+                      ●       ○    █┌┘○     ┌┘○ ╲█  ┌┘○ ╲   ┌┘○ ╲
+                      ●       ○    █└┐○     └┐○ ┌█  └┐○ ┌   └┐○ ┌
+                      •       ●    █┌┘○     ┌┘○┌┘█  ┌┘○┌┘   ┌┘○┌┘
+Attache                                ┆       ┆       ┆       █
+Rive basse ══●════════V═══════○═══════V═══════○═══════V═══════○════
+● • █ poinçons   V pilote   ○ trou acquis   ┆ attache intacte
 ```
 
 | Poste | Travail sur le pas considéré |
 |---|---|
 | 1 | Poinçonner deux trous de pilotage Ø3 $\textcolor{black}{\bullet}$ dans les rives entre les silhouettes. |
-| 2 | Piloter par deux Ø3 $\textcolor{green}{\bullet}$. Poinçonner un Ø2,2 et deux Ø1,5. Ébaucher les deux trous extrêmes à Ø0,9 mm. |
-| 3 | Reprendre les deux ébauches par rasage pour obtenir les deux alésages Ø1 H8. |
-| 4 | Piloter par deux Ø3 $\textcolor{green}{\bullet}$ et découper le contour gauche à redans. |
-| 5 | Découper le contour droit incliné et son encoche. |
+| 2 | Piloter par deux Ø3 $\textcolor{green}{\bullet}$. Poinçonner un Ø2,2 et deux Ø1,5. Ébaucher les deux trous extrêmes à Ø0,9 mm. Les cinq poinçons sont en $\textcolor{black}{\text{noir}}$. |
+| 3 | Reprendre les deux ébauches par rasage pour obtenir les deux alésages Ø1 H8. Les deux poinçons de rasage sont en $\textcolor{black}{\text{noir}}$. |
+| 4 | Piloter par deux Ø3 $\textcolor{green}{\bullet}$ et découper le contour gauche à redans avec le poinçon en $\textcolor{black}{\text{noir}}$. |
+| 5 | Découper le contour droit incliné et son encoche avec le poinçon en $\textcolor{black}{\text{noir}}$. |
 | 6 | Poste à vide avec deux pilotes Ø3 $\textcolor{green}{\bullet}$. |
-| 7 | Couper les deux attaches d’extrémité et libérer le crochet. |
+| 7 | Couper les deux attaches d’extrémité avec le poinçon en $\textcolor{black}{\text{noir}}$ et libérer le crochet. |
 | 8 à 10 | Inutilisés. |
 
 Sur les silhouettes de DR6, relier les bords supérieur et inférieur d’un pas au suivant. Dessiner les évidements déjà réalisés en contour fin. Reporter en **noir** les surfaces de coupe actives, dont les deux minces bandes de séparation au poste 7. Mettre en $\textcolor{green}{\text{vert}}$ les deux pilotes Ø3 aux postes 2, 4 et 6. Ces paires assurent le positionnement de la bande entière à chaque coup.
@@ -776,18 +799,19 @@ Le fil découpe par décharges électriques sans exercer d’effort de fraisage 
 
 #### Solution
 
-Je conserve la matière intérieure à la silhouette de DR8. Je place le point de départ dans la chute au-dessus de la grande face rectiligne du haut, puis raccorde la trajectoire tangentiellement au point A, loin des coins.
+Je conserve la matière intérieure à la silhouette de DR8. Je place le départ S dans la chute au-dessus de la grande face rectiligne du haut. Si S est à l’intérieur du brut, un trou d’enfilage permet d’y engager le fil. La trajectoire se raccorde tangentiellement au dos au point A, loin des coins.
 
 ```text
-                  départ et sortie dans la chute
-                      ╭╮   ╭╮
-                       ╰╮ ╭╯
-       ┌──────→──────────A───→─────────────┐
-       ↑         ╭──╲                      ↓
-       │         │   ╲──────←─────────╮    │
-       │   ╭──╮  ↓                    │    │
-       │ ╭─╯  ╰──╯                    ╰──╮ │
-       ╰─╯                               ╰─╯
+         Départ S ──→──╮   ╭──→── T Sortie
+                        ╲ ╱
+     ╭──────────→────────A─────────────→─────╮
+     ↑                                       ↓
+     │          ╭╲                           │
+     │          │ ╲──────↖─────────────╮     │
+     │    ╭──╮  ↓                      │     │
+     │  ╭─╯  ╰──╯                      ╰─╮   │
+     ╰──╯                                ╰───╯
+               A : raccord au dos rectiligne
 ```
 
 En suivant les flèches, parcourir le dos vers la droite, descendre l’extrémité droite, revenir de droite à gauche par les décrochements, la pente et l’encoche arrondie, remonter le flanc gauche, rejoindre A puis sortir dans la chute. Le décalage de l’axe du fil vers l’extérieur vaut
