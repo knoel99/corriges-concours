@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le 12 mai 2022, les candidats disposaient de **4 heures** pour traiter **trois exercices au choix parmi quatre**. Chaque exercice valait 7 points, le total étant ramené sur 20. La calculatrice avec mode examen actif ou sans mémoire était autorisée.
@@ -19,7 +21,7 @@ On note $M$ l’événement « le coyote est malade » et $T$ l’événement «
 ### Q1
 #### Solution
 
-**1.** À chaque nœud, les deux probabilités se complètent à 1. L’arbre pondéré est le suivant.
+**1.** À chaque embranchement, les probabilités des deux branches se complètent à 1. L’arbre pondéré est le suivant.
 
 ```text
 Départ
@@ -174,7 +176,7 @@ $$\boxed{f''\left(-\frac32\right)=0}$$
 ### Q15
 #### Solution
 
-**5. Réponse b.** À partir du rang 1, la suite est croissante. Elle est majorée par 1 puisque $u_{n+1}\le 1/n$ pour tout $n\ge 1$ et que $u_1\le u_2$. Elle converge d’après le théorème de convergence monotone.
+**5. Réponse b.** À partir du rang 1, la suite est croissante et majorée par 1. En effet, $u_{n+1}\le 1/n$ pour tout $n\ge 1$ et $u_1\le u_2$. La suite converge d’après le théorème de convergence monotone appliqué à partir du rang 1.
 
 ### Q16
 #### Solution
@@ -398,7 +400,9 @@ $$
 
 **2. d.** Comme $g(0)=0$ et que $g$ est strictement croissante jusqu’à son maximum, elle est strictement positive sur $]0\,;\frac{29}{3}]$.
 
-Sur $[\frac{29}{3}\,;+\infty[$, elle est continue, strictement décroissante et tend vers $-\infty$. Le théorème des valeurs intermédiaires et la stricte décroissance assurent donc l’existence d’une unique racine non nulle $\alpha$.
+Sur $[\frac{29}{3}\,;+\infty[$, elle est continue, strictement décroissante et tend vers $-\infty$. Il existe donc un réel $b>\frac{29}{3}$ tel que $g(b)<0$.
+
+Comme $g(\frac{29}{3})>0$, le théorème des valeurs intermédiaires appliqué sur $[\frac{29}{3}\,;b]$ assure l’existence d’une racine $\alpha$. La stricte décroissance sur $[\frac{29}{3}\,;+\infty[$ assure son unicité.
 
 À la calculatrice,
 
@@ -445,14 +449,7 @@ $$
 ### Q35
 #### Solution
 
-**1. c.** La tangente de l’angle de décollage vaut $f'(0)$. En degrés,
-
-$$
-\begin{aligned}
-d_f&=\arctan(0{,}822)\\
-&\approx\boxed{39{,}4^\circ}.
-\end{aligned}
-$$
+**1. c.** La tangente de l’angle de décollage vaut $f'(0)$, soit $0{,}822$. Le tableau du sujet donne $39{,}42^\circ$, soit **$39{,}4^\circ$ au dixième**.
 
 ### Q36
 #### Solution
@@ -477,14 +474,7 @@ $$
 ### Q38
 #### Solution
 
-**2. b.** Puisque $g'(0)=0{,}29$, l’angle de décollage vérifie
-
-$$
-\begin{aligned}
-d_g&=\arctan(0{,}29)\\
-&\approx\boxed{16{,}2^\circ}.
-\end{aligned}
-$$
+**2. b.** La tangente de l’angle de décollage vaut $g'(0)$, soit $0{,}29$. Le tableau du sujet donne $16{,}17^\circ$, soit **$16{,}2^\circ$ au dixième**.
 
 ### Q39
 #### Solution
@@ -493,13 +483,12 @@ $$
 
 $$
 \begin{aligned}
-a_g&=\arctan\bigl(-g'(13{,}7)\bigr)\\
-&=\arctan\bigl(0{,}121\mathrm e^{2{,}74}\bigr)\\
-&\approx 61{,}91^\circ.
+\tan(a_g)&=-g'(13{,}7)\\
+&=0{,}121\mathrm e^{2{,}74}.
 \end{aligned}
 $$
 
-L’angle d’atterrissage vaut donc **environ 62° à l’unité près**.
+Avec la touche de tangente inverse de la calculatrice en mode degrés, on trouve $a_g\approx 61{,}91^\circ$, soit **$62^\circ$ à l’unité près**.
 
 ## Partie C — Interrogation des modèles
 
