@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures et comporte quatre exercices de cinq points. Ils portent sur les probabilités, les suites, la géométrie dans l’espace et l’analyse. Le dernier exercice est un QCM à réponse unique. La calculatrice en mode examen ou sans mémoire de type collège est autorisée.
