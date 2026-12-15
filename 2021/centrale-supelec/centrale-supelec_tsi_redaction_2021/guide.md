@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Les quatre heures sont consacrées à deux exercices obligatoires, de même poids, à présenter dans l’ordre : **résumé de 150 mots** (de 135 à 165 mots inclus), puis **dissertation en deux ou trois parties**, sans dépasser 1 800 mots. La copie est écrite une ligne sur deux, sans calculatrice ni système électronique. Une répartition possible est de réserver 1 h 35 à la lecture, à la contraction et à son décompte, 2 h 10 à la construction et à la rédaction du devoir, puis 15 minutes à la relecture.
@@ -29,7 +31,7 @@ Jullien n’entend contester ni que la vie soit unique ni que le temps soit irr�
 | Mouvement du texte | Enchaînement à conserver | Budget retenu |
 |---|---|---:|
 | Du constat initial à la question ouverte au deuxième paragraphe | Une seule vie, d’où l’exigence de vivre au présent ; ou bien une autre vie, objet de croyance. Comment sortir de cette alternative ? | 50 mots |
-| De l’hypothèse d’un commencement dans cette vie à la fin du troisième paragraphe | Ni table rase ni révélation : le recul se forme peu à peu. Une décision devient possible, peut-être la première qui engage vraiment le sujet. | 50 mots |
+| De l’hypothèse d’un commencement dans cette vie à la fin du troisième paragraphe | Ni table rase ni révélation. La réflexion fait mûrir une décision et permet de prendre assez de recul pour choisir une nouvelle orientation. Ce départ pourrait être le premier que le sujet choisit. | 50 mots |
 | Dernier paragraphe | L’expérience laisse discerner ses rapports internes. Les rendre sensibles, comme le fait le roman, donne prise dans une situation vécue, non sur elle depuis un poste d’observation extérieur. | 50 mots |
 
 > [!METHODE]
@@ -44,14 +46,14 @@ Jullien n’entend contester ni que la vie soit unique ni que le temps soit irr�
 
 Notre vie est unique : impossible de la suspendre ou de la recommencer. Le moraliste nous engage donc à vivre pleinement le présent, tandis que la foi promet la vraie vie après la mort. Je voudrais pourtant savoir comment commencer de vivre sans attendre un autre monde ni effacer notre passé. //
 
-Sans conversion ni accident révélateur, notre existence peut se renouveler. Une décision mûrit au fil des jours : nos habitudes perdent de leur emprise, certains engagements deviennent superflus, des possibilités se dessinent. Ce départ serait même le premier : notre expérience nous permettrait enfin de choisir quelle orientation donner à notre vie. //
+Sans conversion ni accident révélateur, notre existence peut se renouveler. La réflexion fait mûrir une décision. Nos habitudes perdent leur emprise, des possibilités se dessinent et nous prenons du recul. Ce départ serait même le premier, car nous choisirions enfin notre orientation à partir de ce que nous avons vécu. //
 
 Cette lucidité lentement acquise rend visibles, au sein du vécu, des rapports auparavant inaperçus. Le roman les éclaire plus souvent que la philosophie, car ils demeurent inséparables des situations concrètes. Loin de surplomber la vie, nous puisons en elle des ressources longtemps ignorées. Une seconde chance, mais en quel sens ? //
 
 *(150 mots)*
 
 > [!METHODE]
-> Poser les barres après la dernière retouche et non avant. Les trois mots de contrôle sont ici *passé* (50), *vie* (100) et *sens* (150). Les barres ne comptent pas. Il n’est pas nécessaire qu’elles coïncident, comme ici, avec des fins de paragraphes.
+> Poser les barres après la dernière retouche et non avant. Les trois mots de contrôle sont ici *passé* (50), *vécu* (100) et *sens* (150). Les barres ne comptent pas. Il n’est pas nécessaire qu’elles coïncident, comme ici, avec des fins de paragraphes.
 
 **II Dissertation**
 
@@ -66,7 +68,7 @@ Cette lucidité lentement acquise rend visibles, au sein du vécu, des rapports 
 #### Solution
 
 - **« Recommencer de vivre »** porte sur une activité. Obtenir une autre biographie, retrouver sa jeunesse ou retrouver à l’identique son état antérieur ne sont pas les seules significations possibles d’un commencement.
-- **« Mais dans la continuité même de ma vie »** formule plus qu’une contrainte. Cette continuité peut être ce qui m’enferme, si elle signifie répétition des habitudes, ou ce qui me soutient, si elle signifie fidélité à une personne ou connaissance acquise de mon caractère. L’adverbe *même* invite à chercher la ressource à l’endroit où l’on voyait l’obstacle.
+- **« Mais dans la continuité même de ma vie »** formule plus qu’une contrainte. Cette continuité peut être ce qui m’enferme, si elle signifie répétition des habitudes, ou ce qui me soutient, si elle signifie fidélité à une personne ou connaissance acquise de mon caractère. L’adjectif *même* invite à chercher la ressource à l’endroit où l’on voyait l’obstacle.
 - **« Dans quelle mesure pourrais-je »** interroge un pouvoir, non un devoir. Le conditionnel laisse à examiner les circonstances d’un recommencement et les cas où il serait abusif de l’exiger. Le *je* pose aussi la question de la part des autres dans une reprise qui serait pourtant la mienne.
 
 **Rappel de notion.** Est *immanent* à la vie ce qui procède de son propre déroulement. Deux idées doivent rester distinctes : l’intervention d’un événement extérieur, par exemple une catastrophe, et l’attente d’une vérité transcendante, d’un autre ordre que l’expérience. Un accident peut bouleverser l’existence sans rien révéler ni rien inaugurer par lui-même.
@@ -103,7 +105,7 @@ Le raisonnement part de ce qu’un recommencement ne peut signifier, dégage ens
 #### Solution
 
 - **II.1 — Composer et se donner un rendez-vous.** Chez Nietzsche, un trait de caractère peut changer de valeur à l’intérieur d’un ensemble. Chez Hugo, le lien à la morte ne disparaît pas : il donne au père une raison de se mettre en route. Ni la composition ni la marche ne supposent la suppression de la difficulté.
-- **II.2 — Rapporter et transmettre.** L’évacué qui sauve sa porte ne se réinstalle pas à Pripiat. Il rend transportable, puis racontable, l’histoire familiale inscrite sur le bois. Le bouquet du père et la porte du témoin matérialisent deux fidélités : l’une va vers l’absente, l’autre vers ceux qui entendront son histoire.
+- **II.2 — Rapporter et transmettre.** Nikolaï Fomitch Kalouguine récupère sa porte deux ans après l’évacuation de Pripiat. La famille y dépose ensuite le corps de sa fille, selon le même rite qu’à la mort de son père. Comme le bouquet de Hugo, le battant permet d’accomplir un geste envers l’absente. Le témoignage de Kalouguine prolonge cette fidélité en confiant son histoire aux vivants.
 - *Transition* : si la reprise prend la forme d’une adresse, dépend-elle encore du sujet seul ?
 
 ### Partie III — Une possibilité située, non une obligation de renaître
@@ -116,7 +118,7 @@ Le raisonnement part de ce qu’un recommencement ne peut signifier, dégage ens
 
 #### Solution
 
-- **III.1 — L’initiative a des conditions qu’on ne choisit pas.** L’*amor fati* est chez Nietzsche un apprentissage qu’il souhaite entreprendre ; la convalescence, dans l’avant-propos, a quelque chose d’inespéré. De même, le témoignage ne devient un acte de transmission que si quelqu’un l’écoute. Une possibilité découverte après l’épreuve ne justifie pas l’épreuve.
+- **III.1 — L’initiative a des conditions qu’on ne choisit pas.** L’*amor fati* est chez Nietzsche un apprentissage qu’il souhaite entreprendre ; la convalescence, dans l’avant-propos, a quelque chose d’inespéré. De même, le témoignage ne devient un acte de transmission que si quelqu’un l’écoute. La noyade et l’évacuation imposent des circonstances nouvelles. Les gestes de reprise prennent forme avec le temps et s’appuient sur des liens anciens. Une possibilité découverte après l’épreuve ne justifie pas l’épreuve.
 - **III.2 — Un secours religieux peut soutenir un acte présent.** Le père qui prie à Villequier veut encore pouvoir pleurer. Au livre V, le manteau du mendiant reste un haillon, mais la lumière qui le traverse y dessine des constellations. Le regard croyant n’abolit pas la matière sensible : il y découvre une valeur. Hugo déplace ainsi l’opposition initiale entre croyance et vie présente.
 
 ## Références et exemples
@@ -127,7 +129,7 @@ Le raisonnement part de ce qu’un recommencement ne peut signifier, dégage ens
 | Livre IV, XV, « À Villequier » ; livre V, IX, « Le Mendiant » | La demande adressée à Dieu ; le manteau étendu devant le feu | La foi agit aussi sur la manière de vivre et de percevoir ici. L’ordre du recueil n’est pas le calendrier d’une guérison. |
 | Friedrich Nietzsche, *Le Gai Savoir*, livre IV (1882), § 276, 290 et 341 | Le vœu d’aimer la nécessité ; le travail sur le caractère ; la parole du démon | Distinguer un souhait, une pratique et une expérience de pensée, plutôt que de les réduire à un appel à la volonté. |
 | *Le Gai Savoir*, avant-propos ajouté à la deuxième édition (1887) | La joie inattendue du convalescent | L’initiative nouvelle ne signifie pas que le malade a commandé son rétablissement. |
-| Svetlana Alexievitch, *La Supplication* (1997), récit de Lioudmila Ignatenko et monologue de l’évacué qui rapporte sa porte | Le contact défendu à l’hôpital ; les marques de croissance conservées sur le bois | Une même fidélité peut être un soin apporté au présent ou une mémoire transmise pour l’avenir. |
+| Svetlana Alexievitch, *La Supplication* (1997), récit de Lioudmila Ignatenko et « Monologue sur une vie entière écrite sur une porte » de Nikolaï Fomitch Kalouguine | Le contact défendu à l’hôpital ; le rite familial accompli grâce au battant récupéré | Une même fidélité peut être un soin apporté au présent ou une mémoire transmise pour l’avenir. |
 
 ## Dissertation rédigée
 
@@ -148,13 +150,13 @@ Supposons cependant que tout revienne. Au paragraphe 341 du *Gai Savoir*, un dé
 
 Il existe en effet un art de reprendre qui ne demande pas que le matériau soit neuf. Nietzsche le décrit, au paragraphe 290, à propos du caractère. Un trait disgracieux qu’on ne peut retrancher peut encore, par un long travail de composition, trouver une place qui change l’effet d’ensemble. Il n’a été ni effacé ni soudain déclaré bon ; il est entré dans un style. Cette différence éclaire le passage, chez Hugo, de l’attente hallucinée au voyage du quatorzième poème de « Pauca meæ ». Cette fois, le père prend rendez-vous. Les futurs dessinent les étapes de sa marche ; c’est seulement en le suivant jusqu’au bouquet de houx et de bruyère à déposer sur la tombe que le lecteur découvre le sens du voyage. Le père ne décide pas de cesser d’être endeuillé ; il décide où il ira demain. Ce peu de liberté suffit pour qu’il y ait désormais, au sein de la douleur, place pour un projet.
 
-Un évacué de Pripiat accomplit chez Alexievitch un voyage apparemment inverse : il retourne chercher la porte de son appartement. Sur cette porte on avait étendu son père mort ; des marques y conservent la taille des enfants à mesure qu’ils grandissaient. L’homme qui a perdu sa fille ne s’imagine pas qu’en retrouvant la porte il retrouvera le foyer intact. Ce qu’il sauve, c’est de quoi raconter une histoire. Comme le bouquet de Hugo, le battant de bois vaut par le geste de fidélité qu’il rend possible. Mais, là où le poète adresse la parole à l’absente, le témoin s’adresse aux vivants. Nous qui n’avons pas connu son enfant sommes désormais dépositaires de sa mémoire.
+Deux ans après l’évacuation de Pripiat, Nikolaï Fomitch Kalouguine y retourne chercher la porte de son appartement. Le battant porte les marques de sa croissance et de celle de ses enfants. On y avait étendu son père mort et c’est sur cette même porte que la famille dépose ensuite le corps de sa fille. Comme le bouquet de Hugo, le battant de bois vaut par le geste de fidélité qu’il rend possible. Cette fidélité se prolonge dans le témoignage recueilli par Alexievitch. Là où le poète adresse la parole à l’absente, Kalouguine s’adresse aux vivants pour que la mort de sa fille et son lien avec Tchernobyl ne soient pas oubliés.
 
 * * *
 
-Cette adresse oblige à préciser le sens du *je* de Jullien. Qu’une ressource se découvre dans la vie ne signifie pas que chacun la détiendrait à lui seul. Il faut quelqu’un qui recueille et transmette la parole de cet homme ; et il serait cruel de présenter la mort de l’enfant comme le prix nécessaire de cette parole. La polyphonie d’Alexievitch restitue une place aux endeuillés, non une seconde chance aux morts. Nietzsche lui-même ne prescrit pas de guérir. Dans l’avant-propos du *Gai Savoir*, l’espoir de guérir surprend celui qui avait appris à endurer le mal sans plus rien espérer. Lorsque, au paragraphe 276, il se donne pour tâche d’apprendre à aimer la nécessité, c’est un vœu qu’il forme pour lui-même, non un devoir qu’il serait en droit d’imposer aux autres. Pouvoir faire quelque chose de sa souffrance n’est pas avoir à en justifier l’existence.
+Cette adresse oblige à préciser le sens du *je* de Jullien. Qu’une ressource se découvre dans la vie ne signifie pas que chacun la détiendrait à lui seul. Il faut quelqu’un qui recueille et transmette la parole de cet homme ; et il serait cruel de présenter la mort de l’enfant comme le prix nécessaire de cette parole. La polyphonie d’Alexievitch restitue une place aux endeuillés, non une seconde chance aux morts. La noyade de Léopoldine et l’évacuation de Pripiat invitent aussi à préciser le rôle que Jullien refuse d’accorder au grand événement extérieur. Ces catastrophes imposent de vivre dans des circonstances nouvelles. Il faut encore du temps pour faire d’une fidélité ancienne un projet ou un témoignage. Nietzsche lui-même ne prescrit pas de guérir. Dans l’avant-propos du *Gai Savoir*, l’espoir de guérir surprend celui qui avait appris à endurer le mal sans plus rien espérer. Lorsque, au paragraphe 276, il se donne pour tâche d’apprendre à aimer la nécessité, c’est un vœu qu’il forme pour lui-même, non un devoir qu’il serait en droit d’imposer aux autres. Pouvoir faire quelque chose de sa souffrance n’est pas avoir à en justifier l’existence.
 
-Hugo, enfin, n’oppose pas aussi nettement que Jullien le recours à la foi et la découverte d’une ressource au sein de l’expérience. Dans « À Villequier », le père convient que les desseins de Dieu lui échappent, mais demande à Dieu de le laisser pleurer. La prière ne le dispense pas de vivre : c’est pour pouvoir encore se pencher sur une tombe et parler à son enfant qu’il prie. Le livre V, « En marche », offre une image singulière de cette alliance entre le plus concret et le religieux. Dans « Le Mendiant », des constellations apparaissent au poète dans les trous d’un manteau. Il a fallu pour cela qu’il ouvre sa porte au pauvre, que la lumière du foyer traverse l’étoffe ; il a fallu aussi que dans son hôte il devine un homme de prière. La foi ne se réduit donc pas à l’attente que cette vie finisse. Elle peut participer au changement du regard où Jullien situe la possibilité de réengager sa vie.
+Hugo, enfin, invite à nuancer l’alternative exposée au début du texte de Jullien entre la vie présente et la vraie vie attendue après la mort. Dans « À Villequier », le père convient que les desseins de Dieu lui échappent, mais demande à Dieu de le laisser pleurer. La prière ne le dispense pas de vivre : c’est pour pouvoir encore se pencher sur une tombe et parler à son enfant qu’il prie. Le livre V, « En marche », offre une image singulière de cette alliance entre le plus concret et le religieux. Dans « Le Mendiant », des constellations apparaissent au poète dans les trous d’un manteau. Il a fallu pour cela qu’il ouvre sa porte au pauvre, que la lumière du foyer traverse l’étoffe ; il a fallu aussi que dans son hôte il devine un homme de prière. La foi ne se réduit donc pas à l’attente que cette vie finisse. Elle peut participer au changement du regard où Jullien situe la possibilité de réengager sa vie.
 
 * * *
 
