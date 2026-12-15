@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat choisit et traite trois des quatre exercices, chacun noté sur 7 points. Le total est ramené sur 20. La calculatrice est autorisée avec le mode examen actif ou, pour un modèle « type collège », sans mémoire. Les traces de recherche sont prises en compte. Le corrigé couvre les quatre exercices.
@@ -109,7 +111,7 @@ $$
 \boxed{P_{\overline D}(A)=0{,}005}
 $$
 
-Dans l’arbre, la branche vers $A$ a pour poids **$0{,}005$**. La branche complémentaire a pour poids **$0{,}995$**.
+Dans l’arbre, la branche de $\overline D$ vers $A$ a pour poids **$0{,}005$**. La branche complémentaire a pour poids **$0{,}995$**.
 
 ### Q4
 
@@ -251,7 +253,7 @@ $$
 ### Q1
 
 > [!INDICATION]
-> Pour a, appliquer la relation de récurrence deux fois. Pour b, préciser le rang contenu dans la variable avant la première entrée dans la boucle et compter les mises à jour.
+> Pour a, appliquer la relation de récurrence deux fois. Pour b, préciser le rang du terme contenu dans la variable `u` avant la première entrée dans la boucle et compter les mises à jour.
 
 #### Solution
 
@@ -439,7 +441,7 @@ $$
 
 ## Exercice 3 — Fonctions, fonction logarithme · Partie A
 
-**Rappel de cours.** Le logarithme est strictement croissant sur $]0\,;+\infty[$ et s’annule en $1$. Une fonction continue qui prend deux valeurs de signes opposés s’annule entre les deux abscisses d’après le théorème des valeurs intermédiaires. La stricte monotonie sur l’intervalle assure l’unicité.
+**Rappel de cours.** Le logarithme est strictement croissant sur $]0\,;+\infty[$ et s’annule en $1$. Si une fonction est continue sur un intervalle et y prend deux valeurs de signes opposés, le théorème des valeurs intermédiaires assure qu’elle s’annule entre les deux abscisses. La stricte monotonie sur l’intervalle assure l’unicité.
 
 ### Q1
 
@@ -509,10 +511,14 @@ $$
 
 **b.** Le facteur $-4x$ est toujours strictement négatif sur le domaine. Le signe de $g'$ est donc opposé à celui de $\ln(x)$.
 
-| Position de $x$ | $]0\,;1[$ | $1$ | $]1\,;+\infty[$ |
-| --- | --- | --- | --- |
-| Signe de $\ln(x)$ | $-$ | $0$ | $+$ |
-| Signe de $g'(x)$ | $+$ | $0$ | $-$ |
+$$
+\begin{array}{c|ccc}
+x & ]0\,;1[ & 1 & ]1\,;+\infty[ \\
+\hline
+\text{Signe de }\ln(x) & - & 0 & + \\
+\text{Signe de }g'(x) & + & 0 & -
+\end{array}
+$$
 
 Ainsi, **$g$ est strictement croissante sur $]0\,;1]$ et strictement décroissante sur $[1\,;+\infty[$**.
 
@@ -546,9 +552,13 @@ $$
 
 La stricte décroissance permet de comparer chaque valeur à $g(\alpha)=0$. Si $x\in[1\,;\alpha[$, alors $g(x)>g(\alpha)$. Si $x\in]\alpha\,;+\infty[$, alors $g(x)<g(\alpha)$.
 
-| Intervalle ou point | $[1\,;\alpha[$ | $\alpha$ | $]\alpha\,;+\infty[$ |
-| --- | --- | --- | --- |
-| **Signe de $g(x)$** | **Positif** | **Nul** | **Négatif** |
+$$
+\begin{array}{c|ccc}
+x & [1\,;\alpha[ & \alpha & ]\alpha\,;+\infty[ \\
+\hline
+\text{Signe de }g(x) & + & 0 & -
+\end{array}
+$$
 
 ## Exercice 3 — Fonctions, fonction logarithme · Partie B
 
