@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve d’une heure, référencée 21PROSCMEAG1, comporte deux disciplines de 30 minutes et 25 points chacune. Le sujet autorise l’usage d’une calculatrice avec le mode examen actif ou d’une calculatrice sans mémoire de type collège.
