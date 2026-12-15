@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 « La maison écologique » est un sujet de sciences physiques et chimiques en laboratoire (21-TLSPCLME2, session 2021) d’une durée de 3 h. La partie 1 est obligatoire et vaut 8 points. Parmi A, B et C, le candidat choisit deux parties indépendantes de 6 points chacune et indique son choix sur sa copie. Les quatre parties sont corrigées ici. Le tracé demandé en C.1.4 se reporte sur le document-réponse de la page 13.
@@ -523,6 +525,15 @@ Le carbone positif est relié par trois liaisons simples à $\mathrm{H}$, $\math
 #### Solution
 
 L’oxygène de l’ion hydroxyde $\mathrm{HO^-}$ fournit un doublet non liant. Le brome est plus électronégatif que le carbone, ce qui rend le carbone de la liaison $\mathrm{C{-}Br}$ partiellement positif. On trace les deux flèches courbes du côté des réactifs.
+
+Le schéma reprend le réactif de l’annexe avec la liaison $\mathrm{C{-}Br}$ à l’horizontale. Seul le doublet libre qui participe à la réaction est représenté.
+
+$$
+\begin{array}{l}
+\mathrm{H{-}}\overset{-}{\mathrm{O}}\overset{\displaystyle\curvearrowright}{\mathord{:}\;\underset{\displaystyle\vert}{\mathrm{C}}}\mathrm{H_2}\overset{\displaystyle\curvearrowright}{\mathrm{{-}Br}}\\
+\phantom{\mathrm{H{-}O}\mathord{:}\;}\mathrm{CH(OH)CH_3}
+\end{array}
+$$
 
 1. **Formation de la liaison $\mathrm{C{-}O}$.** Partir d’un doublet libre de l’oxygène de $\mathrm{HO^-}$ et pointer vers le carbone lié à Br, à droite de la chaîne dans le document-réponse.
 2. **Rupture de la liaison $\mathrm{C{-}Br}$.** Partir du trait représentant la liaison $\mathrm{C{-}Br}$ et pointer vers l’atome de brome. Il récupère le doublet et devient $\mathrm{Br^-}$.
