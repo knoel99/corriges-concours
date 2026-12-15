@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve 21PROSCMEAG1 dure une heure et vaut 50 points. La physique-chimie et la technologie disposent chacune de 30 minutes et valent chacune 25 points. Les deux disciplines se traitent sur une même copie. Les documents réponses n°1 et n°2 de technologie sont à joindre à la copie.

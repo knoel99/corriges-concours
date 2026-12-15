@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2021 dure quatre heures, a pour coefficient 8 et se déroule sans calculatrice ni dictionnaire. Le candidat choisit **un seul sujet** parmi trois dissertations et une explication de texte. L’énoncé fixe la durée et ne prescrit aucun nombre de mots. Chaque option ci-dessous présente un plan possible.
@@ -136,7 +138,7 @@ La dissertation relie l’inconscient et la conscience à la science, à la rais
 
 ##### Solution
 
-**L’inconscient** désigne ici des contenus ou des processus psychiques qui ont des effets alors que le sujet n’y a pas d’accès conscient direct. Dans le vocabulaire freudien, le **préconscient** renvoie à des contenus susceptibles de revenir à la conscience sans l’obstacle qui caractérise le refoulement. Un souvenir momentanément délaissé n’a donc pas le même statut qu’un motif en conflit avec d’autres tendances du sujet. La psychologie expérimentale examine par ailleurs des opérations dont le résultat est mesurable alors que la personne perçoit mal ce qui les déclenche. Ce second sens mobilise un protocole et des critères d’accès conscient qui lui sont propres.
+**L’inconscient** désigne ici des contenus ou des processus psychiques qui ont des effets alors que le sujet n’y a pas d’accès conscient direct. Dans le vocabulaire freudien, le **préconscient** renvoie à des contenus susceptibles de revenir à la conscience sans l’obstacle qui caractérise le refoulement. Un souvenir que l’on peut rappeler à volonté n’a donc pas le même statut qu’un motif refoulé. Un conflit entre deux tendances peut, lui, être tout à fait conscient. La psychologie expérimentale examine par ailleurs des opérations dont le résultat est mesurable alors que la personne perçoit mal ce qui les déclenche. Ce second sens mobilise un protocole et des critères d’accès conscient qui lui sont propres.
 
 **Échapper** peut qualifier ce qui se dérobe à la conscience immédiate, comme la cause d’une intention, ou ce dont il est impossible d’établir quoi que ce soit. Passer du premier sens au second demande un argument. **Toute forme de connaissance** invite à distinguer l’expérience vécue, l’inférence à partir d’indices cliniques et l’établissement de résultats expérimentaux. La question porte sur l’inconscient en tant qu’objet de connaissance. Elle demande à la fois quel accès est possible et ce qui autorise à parler de connaissance dans chaque cas.
 
@@ -180,7 +182,7 @@ Le premier moment établit la limite de l’introspection. Le deuxième examine 
 ##### Solution
 
 - **II.1 — L’hypothèse freudienne donne sens à des discontinuités.** Dans *L’Inconscient*, Freud invoque les lacunes des données de la conscience. Une intention déclarée et une suite d’actes qui semble la démentir peuvent se comprendre ensemble si l’on fait l’hypothèse d’un conflit psychique. Le cas imaginé des rendez-vous oubliés ne prend sa force qu’à partir d’un faisceau d’indices, comme la récurrence, les circonstances des oublis et les associations du sujet. La comparaison avec la fatigue ou des contraintes d’emploi du temps évite d’attribuer d’emblée une cause psychique déterminée à chaque oubli.
-- **II.2 — L’expérience définit la tâche et les effets observables.** Les participants de l’étude de Dehaene et de ses collègues comparent un nombre visible à cinq. Un nombre masqué le précède. La rapidité de réponse dépend notamment du fait que les deux nombres appellent la même réponse ou des réponses opposées. Le signal expérimental est cette différence mesurable. L’évaluation séparée de la visibilité de l’amorce renseigne sur les conditions d’accès conscient au stimulus. Un tel dispositif met en évidence un traitement dans cette tâche. L’objet étudié diffère du désir refoulé auquel se rapporte l’interprétation psychanalytique.
+- **II.2 — L’expérience définit la tâche et les effets observables.** Les participants de l’étude de Dehaene et de ses collègues comparent un nombre visible à cinq. Un nombre masqué le précède. Les participants répondent en moyenne plus vite lorsque les deux nombres appellent la même réponse. Or, dans un test de contrôle où le nombre masqué, appelé amorce, est présenté tout aussi brièvement, les participants ne le distinguent pas de façon fiable d’une suite de lettres. L’effet sur la rapidité des réponses indique donc que l’amorce a été traitée malgré un accès conscient très limité. L’objet étudié diffère du désir refoulé auquel se rapporte l’interprétation psychanalytique.
 - *Transition.* Les deux démarches sont indirectes. Leurs résultats ont des portées différentes, selon ce qui peut être observé à nouveau, comparé et contrôlé.
 
 #### Partie III — Une connaissance indirecte vaut par la qualité de ses contrôles
@@ -272,7 +274,7 @@ Le plan passe des conditions de l’imputation au devoir d’anticiper, puis à 
 
 ##### Solution
 
-- **I.1 — Imputer exige d’examiner la marge d’action de l’agent.** Dans le livre III de l’*Éthique à Nicomaque*, Aristote distingue les actes volontaires et les cas où une action peut être involontaire du fait de la force ou de l’ignorance de circonstances particulières. La maîtrise de l’acte présente des degrés, ce qui compte pour l’apprécier. Une collectivité qui connaît un risque peut être appelée à répondre des précautions qu’elle a choisies. L’ignorance imprévisible et le défaut de recherche d’une information accessible ont des effets différents sur ce jugement.
+- **I.1 — Imputer exige d’examiner la marge d’action de l’agent.** Dans le livre III de l’*Éthique à Nicomaque*, Aristote distingue les actes volontaires et les cas où une action peut être involontaire du fait de la force ou de l’ignorance de circonstances particulières. La maîtrise de l’acte présente des degrés, ce qui compte pour l’apprécier. Une collectivité qui connaît un risque peut être appelée à répondre des précautions qu’elle a choisies. Le jugement diffère selon que le risque était imprévisible ou que la collectivité a négligé de s’informer.
 - **I.2 — Des événements et des décisions futurs auront leurs causes propres.** Une politique de construction peut être évaluée à partir des connaissances disponibles au moment où elle est décidée. Si un événement surprend par son ampleur, il reste possible de juger la qualité des précautions initiales sans attribuer à leurs auteurs toute la situation qui suit. Le même raisonnement laisse aux personnes futures la responsabilité des décisions qu’elles pourront prendre dans les conditions qu’elles recevront.
 - *Transition.* L’imputation a des bornes. Il reste à déterminer quand la marge d’action présente suffit pour faire naître un devoir avant même qu’un dommage se produise.
 
@@ -349,7 +351,7 @@ L’énoncé donne un extrait de *De la Division du travail social* (1893) et de
 
 ##### Solution
 
-Au début, **la morale d’un peuple** est un ensemble d’exigences réglant une vie collective. Le texte met en rapport cette morale et les conditions dans lesquelles le peuple vit. Le verbe « inculquer » désigne alors une manière de faire adopter une règle qui suppose que son excellence suffit à son application. Le passage de « peuple » à « particuliers » permet de mesurer une même désorganisation à deux échelles.
+Au début, **la morale d’un peuple** est un ensemble d’exigences réglant une vie collective. Le texte met en rapport cette morale et les conditions dans lesquelles le peuple vit. Le verbe « inculquer » évoque ici la volonté de faire adopter à un peuple une autre morale. La concession « si élevée qu'elle soit » indique que même l’excellence supposée de cette morale n’empêche pas la désorganisation. Le passage de « peuple » à « particuliers » permet de mesurer une même désorganisation à deux échelles.
 
 Au milieu, **la vertu** est une disposition dont on peut imaginer un développement, tandis que **le devoir** désigne l’obligation dans l’action. Le passage de l’une à l’autre permet de demander jusqu’où on peut exercer une disposition à l’intérieur d’une vie gouvernée par plusieurs devoirs. L’adjectif « fini » se rapporte à l’étendue d’un devoir. Le sens du mot se précise avec les deux risques opposés que sont l’abandon de soi et l’égoïsme.
 
@@ -397,7 +399,7 @@ Le découpage suit les changements que marquent « Mais » et « D'autre part »
 
 ##### Solution
 
-- **II.1 — L’action morale se règle sur plusieurs devoirs.** « Nullement » rejette l’idée d’un perfectionnement indéfini d’une vertu. La phrase qui suit donne le critère du jugement. L’action morale consiste à faire son devoir, lequel trouve sa borne dans d’autres exigences également obligatoires. Il faut expliquer « tout devoir est fini » à partir de cette relation. Un devoir peut se renouveler au fil du temps tout en étant limité dans ce qu’il demande à chaque situation.
+- **II.1 — L’action morale se règle sur plusieurs devoirs.** « Nullement » rejette l’idée d’un perfectionnement indéfini d’une vertu. La phrase qui suit donne le critère du jugement. L’action morale consiste à faire son devoir, lequel trouve sa borne dans d’autres exigences également obligatoires. Il faut expliquer « tout devoir est fini » à partir de cette relation. Un devoir peut se renouveler au fil du temps tout en restant limité dans ce qu’il exige de nous.
 - **II.2 — Autrui et soi font valoir des exigences réciproques.** Dans le premier exemple, se donner excessivement à autrui compromet ce que chacun doit aussi à sa propre personne. Dans le second, le développement personnel peut devenir égoïsme lorsqu’il éclipse les exigences d’autrui. La symétrie donne sa force à l’argument. Une conduite peut exceller sous un rapport et manquer une autre obligation. La mesure se détermine à partir des deux exigences en jeu.
 - *Transition.* Après les limites entre devoirs moraux vient une limite qui porte sur leur domaine commun. Il faut alors tenir compte de ce qui, dans la vie, a une fonction propre.
 
@@ -428,7 +430,7 @@ Le découpage suit les changements que marquent « Mais » et « D'autre part »
 ### Introduction et conclusion rédigées
 
 > [!INDICATION]
-> Partez de l’idée interrogée par Durkheim sur le développement des vertus. Pour la conclusion, cherchez quel sens le dernier paragraphe donne aux limites examinées auparavant.
+> Partez de l’idée interrogée par Durkheim sur le développement des vertus. Pour la conclusion, cherchez quel sens la dernière phrase donne aux limites examinées auparavant.
 
 ##### Solution
 

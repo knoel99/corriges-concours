@@ -4,24 +4,23 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-Présentation du sujet
----------------------
+**Révision** · GPT-6.2 Sol Ultra standard
 
-L’épreuve du 14 avril 2021 dure quatre heures. En anglais, la synthèse des documents 1 à 4 (A, 600 à 675 mots) examine le bilan environnemental de l’intelligence artificielle. Le texte d’opinion (B, 500 à 600 mots) répond à l’éditorial du *Guardian* sur les pouvoirs que confère l’apprentissage automatique.
+## Première partie (A) — Synthèse de documents
 
 **Problématique** : When can artificial intelligence help cut emissions despite its own demand for electricity?
 
 **The Carbon Cost of Saving Energy with AI**
 
-Every ten seconds or so, a smart meter reports how much electricity a household is using. To pick out the electrical signature of a single fridge, Verv, a British firm, can take a million readings a second. The example, reported by Angeli Mehta in *Reuters Events*, illustrates a paradox explored in the British and American press in 2019 and 2020. Artificial intelligence can help people save energy, yet processing the data it needs consumes considerable power.
+Every ten seconds or so, a smart meter reports how much electricity a household is using. To pick out the electrical signature of a single fridge, Verv, a British firm, can take a million readings a second. Angeli Mehta reports on Verv in *Reuters Events* to show how AI could save energy. In *New Scientist*, Donna Lu examines the cost of training a model, illustrated by a *Forbes* emissions chart. Thomas Griffin’s *Forbes* article brings out a further cost: processing and storing the data.
 
 * * *
 
-Some of that power is consumed before a machine translates its first sentence. In *New Scientist*, Donna Lu describes how researchers at the University of Massachusetts Amherst monitored four language models for a day each. They combined power readings with training times supplied by the developers to estimate electricity use, then applied the average carbon intensity of US electricity generation. Training one model, Transformer, with an automated search for the best network design took about three thousand times as much energy as training it without one.
+Even before a machine translates its first sentence, training the model consumes electricity. Lu describes how researchers at the University of Massachusetts Amherst monitored four language models for a day each. They combined power readings with training times supplied by the developers to estimate electricity use, then applied the average carbon intensity of US electricity generation. Training one model, Transformer, with an automated search for the best network design took about three thousand times as much energy as training it without one.
 
-A *Forbes* chart based on figures from the same university puts the emissions in perspective. The bar for training a model reaches 626,200 pounds of carbon dioxide, nearly five times the 126,000 pounds attributed to manufacturing and fuelling an average American car over its lifetime. Lu gives the corresponding figure for training, 284 tonnes of carbon dioxide equivalent, as an upper estimate.
+Drawing on the same study, the chart puts that footprint in perspective. The bar for training reaches 626,200 pounds of carbon dioxide equivalent, nearly five times the 126,000 pounds attributed to manufacturing and fuelling an average American car over its lifetime. Lu reports about 284 tonnes as an upper estimate.
 
-While the chart captures a single operation, Thomas Griffin, also writing in *Forbes*, highlights the continuous demands of storing, moving and analysing data. As more processing power is packed into data centres, the resulting heat threatens to cancel out earlier efficiency gains. Mehta illustrates the wider trend with Netflix, whose indirect energy consumption almost doubled between 2016 and 2018.
+While the chart focuses on training, Griffin highlights the continuous demands of storing, moving and analysing data. As more processing power is packed into data centres, the resulting heat threatens to cancel out earlier efficiency gains. Mehta illustrates the wider trend with Netflix, whose indirect energy consumption almost doubled between 2016 and 2018.
 
 * * *
 
@@ -31,7 +30,7 @@ There is also scope to cut consumption itself. Chris Preist of the University of
 
 * * *
 
-Both Lu and Griffin report that Amazon is investing in wind and solar farms. Such variable sources of electricity pose a challenge for grid operators. How much power will be available when consumers need it? Mehta links this question to the British goal of net zero emissions by 2050. By combining weather forecasts with past turbine readings, DeepMind has enabled Google to predict wind output 36 hours ahead. The ability to commit to deliveries in advance has reportedly raised the value of that wind power by a fifth.
+Lu notes Amazon’s wind and solar investments. Griffin reports a pledge by its cloud division to use more renewable power. Such variable sources of electricity pose a challenge for grid operators. How much power will be available when consumers need it? Mehta links this question to the British goal of net zero emissions by 2050. By combining weather forecasts with past turbine readings, DeepMind has enabled Google to predict wind output 36 hours ahead. Giving the grid advance notice of expected output has reportedly raised the value of that wind power by a fifth.
 
 Demand could also become more flexible. Verv estimates that identifying individual appliances could help households cut consumption by about a tenth. Given incentives to share data, consumers might let grid operators use smart plugs to switch off fridges briefly across a neighbourhood at peak times. This could ease pressure on the grid without resorting to costly fossil fuel generation.
 
@@ -39,11 +38,11 @@ A PwC and Microsoft study cited by Mehta suggests that using AI in agriculture, 
 
 * * *
 
-The carbon cost of training a model thus varies with its design and the source of its electricity. The savings, in turn, depend on whether households and grid operators can act on its predictions.
+The carbon cost of training thus depends on the model’s design and the source of its electricity. AI can help cut waste in data centres and homes and make renewable supply easier to manage. These examples illustrate the potential gains while leaving their overall effect on emissions open.
 
-*(657 mots)*
+*(666 mots)*
 
-* * *
+## Seconde partie (B) — Texte d’opinion
 
 **Problématique** : Who can challenge an algorithmic decision, and with what authority?
 
@@ -59,6 +58,8 @@ Take AlphaZero. As the paper points out, a chess player sees the whole board, a 
 
 Suppose our hospital promises to shorten waiting times. A perfectly transparent program could move the quickest cases to the front of the queue. The average wait might fall spectacularly. Patients with complex conditions might have to wait even longer. Somebody chose to reward a fall in the average. I want that person at the next public meeting of the hospital board, especially if the software has done exactly what was asked of it.
 
+A 2019 study led by Ziad Obermeyer found that a US algorithm used predicted spending as a proxy for medical need. At equal risk scores, Black patients were sicker than white patients.
+
 * * *
 
 Of course, the workings of the machine matter too. I would welcome a list of features worth examining on a scan. But the editorial itself gives us reason to doubt that such a list faithfully records what swayed the computer. A system that mistakes a subtly altered picture of a fish for a cat may be responding to clues we cannot even see.
@@ -69,17 +70,10 @@ The editorial raises the possibility of a right to an explanation under European
 
 The strongest objection comes at the end of the editorial. A network that costs a fortune to train may run on equipment almost anyone can afford. No appeals board will restrain a criminal. Nor will a government bent on suppressing dissent give its critics a hearing. In the Chinese example, the more accurately the authorities can predict public anger online, the easier it may be to silence it.
 
-Where citizens can make and enforce collective decisions, however, cheap computing gives them a means of checking that those decisions are honoured. I would make access for independent researchers a condition of selling software to public hospitals. A university team could run the same program on carefully protected records of past cases and ask a question the supplier might have overlooked. Whose wait got longer? The contract should guarantee the researchers the freedom to publish the answer.
+Where citizens can make and enforce collective decisions, however, cheap computing gives them a means of checking that those decisions are honoured. I would make access for independent researchers a condition of selling software to public hospitals. A university team could test the scheduling software on protected records of past cases. Whose wait would have been longer under its recommendations? The contract should guarantee the researchers the freedom to publish the answer.
 
 * * *
 
 When a hospital advertises the accuracy of its software, I want to hear one story. Tell me about the last junior doctor who dared to overrule it. What happened to the patient? And what happened to the doctor?
 
-*(564 mots)*
-
-Bilan
------
-
-**A.** L’empreinte de l’entraînement dépend des choix de conception et de l’électricité utilisée. Les économies possibles dépendent aussi des moyens d’agir sur la consommation à partir des prévisions.
-
-**B.** Un patient doit pouvoir obtenir un nouvel examen de son cas. Une équipe indépendante doit aussi pouvoir vérifier les effets du système sur l’ensemble des patients.
+*(591 mots)*

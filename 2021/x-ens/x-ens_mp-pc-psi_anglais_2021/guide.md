@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve écrite dure quatre heures, sans dictionnaire ni outil de traduction. La partie A est une synthèse en anglais de **600 à 675 mots**, précédée d’un titre. Les trois articles et le graphique doivent être confrontés dans le contexte anglophone, sans paraphrase suivie ni jugement personnel. La partie B demande un **texte d’opinion en anglais de 500 à 600 mots** qui réagit aux arguments d’un éditorial distinct.
@@ -117,7 +119,7 @@ On part de ce que les documents permettent de mesurer, puis on examine les moyen
 #### Solution
 
 - **III.1 — Transformer les données en décisions.** Grâce aux prévisions de DeepMind, Google peut annoncer au réseau ses livraisons d’électricité éolienne. Les mesures désagrégées de Verv renseignent les ménages sur l’usage de leurs appareils.
-- **III.2 — Préciser les conditions du gain.** La gestion des pointes suppose de disposer de stockage et d’appareils capables de moduler la demande. Le partage de données repose aussi sur des incitations. Ces conditions éclairent la portée du scénario mondial rapporté par Mehta.
+- **III.2 — Préciser les conditions du gain.** Dans le scénario envisagé par Verv, le stockage local et le pilotage des appareils aideraient à gérer les pointes de demande. Le partage de données repose aussi sur des incitations. À l’échelle mondiale, les gains projetés par PwC et Microsoft dépendent notamment du stockage et de la production décentralisée d’électricité.
 
 > [!METHODE]
 > Pour annoncer une estimation, *the researchers estimate that* nomme sa source. Pour un résultat hypothétique, *could help reduce emissions* garde le degré d’incertitude. Pour un changement mesuré, *rose by* introduit l’ampleur de la hausse et *rose to* sa valeur finale.
@@ -147,7 +149,7 @@ The emissions associated with this activity depend on how the power is generated
 
 * * *
 
-Mehta also shows what the same ability to detect patterns can do for electricity grids and consumers. DeepMind used weather and turbine data to forecast wind output 36 hours ahead, giving Google a firmer basis for telling the grid what it could supply. The team reported a 20 per cent increase in the value of its wind power. In Britain, Verv uses machine learning to distinguish the electricity drawn by individual appliances, giving households information they can act on. With local storage and flexible demand, similar tools might help grid operators handle surges while relying less on fossil fuel backup. Such applications are relevant to Britain's aim of reaching net zero emissions by 2050. A PwC and Microsoft study cited by Mehta suggests that applying AI in energy, transport, agriculture and water management could cut global greenhouse gas emissions by 1.5 to 4 per cent by 2030. Gains on this scale depend on complementary technologies, including storage. Verv's proposals also depend on giving consumers a reason to share their data.
+Mehta also shows what the same ability to detect patterns can do for electricity grids and consumers. DeepMind used weather and turbine data to forecast wind output 36 hours ahead, giving Google a firmer basis for telling the grid what it could supply. The team reported that Google's wind power rose in value by 20 per cent. In Britain, Verv uses machine learning to distinguish the electricity drawn by individual appliances, giving households information they can act on. With local storage and flexible demand, similar tools might help grid operators handle surges while relying less on fossil fuel backup. Such applications are relevant to Britain's aim of reaching net zero emissions by 2050. A PwC and Microsoft study cited by Mehta suggests that applying AI in energy, transport, agriculture and water management could cut global greenhouse gas emissions by 1.5 to 4 per cent by 2030. Gains on this scale depend on complementary technologies, including storage. Verv's proposals also depend on giving consumers a reason to share their data.
 
 * * *
 
@@ -164,9 +166,9 @@ A training estimate and a projection of avoided emissions answer different quest
 
 #### Solution
 
-L’éditorial passe de la capacité d’AlphaZero à développer ses stratégies dans des jeux à information parfaite à la difficulté de rendre intelligibles certaines décisions des réseaux de neurones. L’exemple médical donne un intérêt pratique aux explications fournies par un modèle, mais soulève la question de leur fidélité à son fonctionnement. Le journal relie aussi la fragilité de la reconnaissance automatique à la sécurité et la surveillance à des usages de répression.
+L’éditorial passe de la capacité d’AlphaZero à développer ses stratégies dans des jeux à information parfaite à la difficulté de rendre intelligibles certaines décisions des réseaux de neurones. L’exemple médical donne un intérêt pratique aux explications fournies par un modèle, mais soulève la question de leur fidélité à son fonctionnement. Le journal relie aussi la fragilité de la reconnaissance automatique à la sécurité. Il évoque la répression politique en Chine et cite un rapport qui vante la possibilité d’orienter l’opinion en ligne par des interventions préventives.
 
-La seconde évolution est la diffusion des outils. L’entraînement mobilise beaucoup de ressources tandis que certains modèles entraînés fonctionnent sur du matériel courant. L’éditorial craint que des acteurs criminels ou autoritaires exploitent cette diffusion et souligne la difficulté des démocraties à faire respecter leurs décisions.
+La seconde évolution est la diffusion des outils. L’entraînement mobilise beaucoup de ressources tandis que certains modèles entraînés fonctionnent sur du matériel courant. L’éditorial craint que des acteurs criminels ou autoritaires exploitent cette diffusion. Il parle d’« anarchisation » car les démocraties disposent de moyens de faire appliquer leurs décisions, tandis que l’anarchie prive la collectivité des moyens mêmes d’en prendre.
 
 ### Position et plan
 
@@ -199,11 +201,11 @@ When a computer wins a chess match, the score settles the matter. When it recomm
 
 * * *
 
-AlphaZero's success is impressive because it can develop strategies through practice in a world whose rules are fixed and whose results are unambiguous. The analogy with a living intelligence stretches that achievement too far. A hospital has to decide which kinds of error it can afford and who bears the cost when a diagnosis is missed. The editorial's example of a program that spots signs of cancer shows how valuable pattern recognition can be. Its warning that a plausible list of clues may give a false impression of how the program reached its decision also deserves attention. I would judge a diagnostic system by how well it performs with the patients the hospital actually serves, including groups for whom the original evidence was sparse. The clinician who reviews a doubtful result needs both the information and the authority to challenge it.
+AlphaZero's success is impressive because it can develop strategies through practice in a world whose rules are fixed and whose results are unambiguous. The analogy with a living intelligence stretches that achievement too far. Even a move its designers could never have predicted serves a goal they set. A hospital has to decide which kinds of error it can afford and who bears the cost when a diagnosis is missed. The editorial's example of a program that spots signs of cancer shows how valuable pattern recognition can be. Its warning that a plausible list of clues may give a false impression of how the program reached its decision also deserves attention. I would judge a diagnostic system by how well it performs with the patients the hospital actually serves, including groups for whom the original evidence was sparse. The clinician who reviews a doubtful result needs both the information and the authority to challenge it.
 
 * * *
 
-Oversight becomes harder to secure once systems are cheap to run. The editorial calls the spread of these tools a form of anarchy, pointing to criminal abuse and to uses of surveillance in China. I share its concern that such surveillance can deter people from voicing criticism in the first place. Yet cheaper access also allows a small hospital or research group to benefit from a system it could never afford to train. Some dangers stem from who can run the technology, and others stem from the purposes for which even a well-funded public authority chooses to use it. For instance, a perfectly accurate recognition system could still make it easier to punish peaceful protesters. An accuracy test would tell us little about whether the system should be used for that purpose.
+Oversight becomes harder to secure once systems are cheap to run. The editorial calls the spread of these tools a form of anarchy, pointing to the risks of criminal and authoritarian abuse. The Chinese report it quotes praises the use of software to steer public opinion online. I worry that such intervention could deter people from voicing criticism in the first place. Yet cheaper access also allows a small hospital or research group to benefit from a system it could never afford to train. Some dangers stem from who can run the technology, and others stem from the purposes for which even a well-funded public authority chooses to use it. For instance, a perfectly accurate recognition system could still make it easier to punish peaceful protesters. An accuracy test would tell us little about whether the system should be used for that purpose.
 
 * * *
 
@@ -213,7 +215,7 @@ For these reasons I would require the organisation deploying a consequential sys
 
 Machine learning will distribute power unevenly through systems that are at once useful and fallible. In a democracy, any institution that delegates part of a consequential decision to a machine should be able to tell the people affected who can put that decision right.
 
-*(542 mots)*
+*(567 mots)*
 
 > [!METHODE]
 > Un paragraphe d’opinion peut partir d’une thèse du journal, lui accorder une portée précise et formuler une conséquence propre. En anglais, *I share the editorial’s concern about …* explicite l’accord, puis *I would require …* introduit une proposition défendue par le candidat.

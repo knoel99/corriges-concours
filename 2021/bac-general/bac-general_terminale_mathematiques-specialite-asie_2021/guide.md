@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet compte six pages. L'épreuve dure quatre heures et demande de traiter les exercices 1, 2 et 3, puis de choisir **un seul** exercice parmi A et B. Chaque exercice vaut cinq points. L'énoncé autorise la calculatrice en mode examen actif ainsi que la calculatrice sans mémoire de type collège.
@@ -138,7 +140,7 @@ $$
 Cela donne $v_{n+1}=0{,}9v_n$. **La suite $(v_n)$ est géométrique de raison $0{,}9$ et de terme initial $-1\,500$.**
 
 > [!METHODE]
-> Pour une suite de la forme $u_{n+1}=au_n+b$, chercher une valeur $\ell$ satisfaisant $\ell=a\ell+b$. En soustrayant cette égalité à la récurrence, on obtient la relation géométrique vérifiée par les écarts à $\ell$.
+> Pour une suite de la forme $u_{n+1}=au_n+b$ avec $a\ne 1$, chercher une valeur $\ell$ satisfaisant $\ell=a\ell+b$. En soustrayant cette égalité à la récurrence, on obtient la relation géométrique vérifiée par les écarts à $\ell$.
 
 ### Q5 (b)
 
@@ -719,7 +721,7 @@ La courbe passe ainsi d'une portion concave à une portion convexe en $x=-2$, pu
 
 ## Exercice B — Partie I
 
-Les solutions de $z'=az$ sont les fonctions $z(t)=Ce^{at}$ pour $C$ réel. Dans une équation $y'=ay+b$, soustraire une solution particulière constante permet de se ramener à cette forme.
+Les solutions de $z'=az$ sont les fonctions $z(t)=Ce^{at}$ pour $C$ réel. Dans une équation $y'=ay+b$ avec $a\ne 0$, soustraire une solution particulière constante permet de se ramener à cette forme.
 
 ### Q1 (a)
 
@@ -902,8 +904,8 @@ Enfin, $p(0)=\frac{1}{10}$, donc **au début du suivi, en 2020, 10 % des écoles
 
 ## Bilan
 
-- Pour une récurrence affine, calculer la valeur qui reste stable, puis étudier l'écart à cette valeur. Dans un programme de seuil, relier la condition de boucle à la formulation « dépasse » ou « atteint ».
+- Pour une récurrence affine $u_{n+1}=au_n+b$ avec $a\ne 1$, calculer la valeur qui reste stable, puis étudier l'écart à cette valeur. Dans un programme de seuil, relier la condition de boucle à la formulation « dépasse » ou « atteint ».
 - Pour une distance d'un point à un plan, déterminer un vecteur normal et écrire la droite perpendiculaire. Remplacer les coordonnées dans l'équation du plan pour obtenir le paramètre d'intersection, puis calculer la norme du vecteur qui joint le point à son projeté.
 - Pour une loi binomiale, expliciter la répétition et l'indépendance. Un seuil cumulé se justifie en comparant les probabilités pour deux entiers consécutifs et en utilisant leur croissance.
 - Pour une étude de fonction, distinguer les deux lectures de la courbe de $f'$. Son signe renseigne sur les variations de $f$ et son sens de variation sur la convexité. Pour prouver qu'un niveau est atteint une seule fois, utiliser la continuité et la stricte monotonie.
-- Pour une équation différentielle affine, utiliser une solution constante pour obtenir une équation homogène, puis déterminer la constante libre avec la condition initiale. Pour interpréter un seuil, convertir la valeur de la fonction en pourcentage et l'abscisse en durée.
+- Pour une équation différentielle $y'=ay+b$ avec $a\ne 0$, utiliser une solution constante pour obtenir une équation homogène, puis déterminer la constante libre avec la condition initiale. Pour interpréter un seuil, convertir la valeur de la fonction en pourcentage et l'abscisse en durée.

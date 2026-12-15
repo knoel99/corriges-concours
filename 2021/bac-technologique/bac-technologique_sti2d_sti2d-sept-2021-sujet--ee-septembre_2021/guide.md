@@ -1,8 +1,10 @@
-# Bac technologique STI2D — STI2D sept-2021-sujet -EE (septembre) 2021 · Corrigé guidé
+# Bac technologique STI2D — Ingénierie, innovation et développement durable, Énergies et environnement · Septembre 2021 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -478,7 +480,7 @@ $$\boxed{\frac{6{,}102}{30{,}51} = 20\,\%}$$
 > [!METHODE]
 > Les vitesses étant dans la même unité, on peut les diviser directement. L’afficheur de 41,16 W mesure une puissance électrique en amont du moteur. Pour obtenir le rendement du seul réducteur, la puissance d’entrée se lit sur l’arbre moteur. Le contrôle par les couples est possible puisque la puissance mécanique vaut $C\omega$.
 
-$$\eta_{\text{réducteur}} = r\,\frac{C_{\mathrm{sortie}}}{C_{\mathrm{entrée}}}$$
+$$\eta_{\text{réducteur}} = r\,\frac{C_{\mathrm{sortie}}}{C_{\text{entrée}}}$$
 
 $$10^{-3} \times \frac{20}{0{,}10} = 0{,}20$$
 
@@ -762,7 +764,7 @@ Le calcul donne un courant moyen de la recharge idéalisée. L’ampère-heure m
 ### QC.6
 
 > [!INDICATION]
-> Contrôler les plages d’entrée et de sortie, puis comparer le courant calculé et la puissance demandée aux limites permanentes.
+> Contrôler les plages d’entrée et de sortie, puis comparer le courant calculé et la puissance demandée aux valeurs indiquées dans le DTS8. Distinguer le courant maximal du courant admissible en régime permanent lorsque les deux sont précisés.
 
 #### Solution
 
@@ -772,7 +774,7 @@ $$P_{\mathrm{sortie}} = U_{\mathrm{sortie}} I_{\mathrm{bat}}$$
 
 $$13{,}8 \times 11\,\mathrm{W} = 151{,}8\,\mathrm{W}$$
 
-**Le modulateur n° 1 (Yosoo 200 W) convient selon le DTS8.** Il accepte 17 V en entrée, permet de régler la sortie à 13,8 V et admet jusqu’à 15 A et 200 W. Le modulateur n° 2 admet les tensions demandées, avec un courant continu limité à 1,5 A et un maximum de 3 A, tous deux inférieurs aux 11 A nécessaires.
+**Le modulateur n° 1 (Yosoo 200 W) convient selon le DTS8.** Il accepte 17 V en entrée, permet de régler la sortie à 13,8 V et admet jusqu’à 15 A et 200 W. Le modulateur n° 2 admet les tensions demandées, mais ne fournit que 1,5 A en régime permanent et 3 A au maximum. Ces deux valeurs sont inférieures aux 11 A nécessaires.
 
 La tension de 12 V est la valeur nominale de la batterie. Le schéma donne 13,8 V au départ du convertisseur pour la recharge. Utiliser cette dernière valeur dans le calcul de la puissance nécessaire au modulateur.
 

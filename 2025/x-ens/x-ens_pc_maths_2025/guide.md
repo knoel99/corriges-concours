@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Une matrice de rang un envoie tous les vecteurs sur une même droite. Comment son addition à une matrice symétrique peut-elle déplacer toutes les valeurs propres ? Peut-elle rendre inversible une matrice singulière ? L’épreuve du 14 avril 2025 étudie ces deux phénomènes en **27 questions**, à traiter en **quatre heures sans calculatrice**.
@@ -338,7 +340,7 @@ d’où
 $$\boxed{\det(C+\mathbf{u}\mathbf{v}^{\mathsf T})=1}.$$
 
 > [!PIEGE]
-> La formule de Q9 exige une matrice de départ inversible. Ici on peut en revanche raisonner sur l’image. Elle ne peut gagner que la direction de $\mathbf{u}$. Si le rang initial est au plus $n-2$, aucune perturbation de cette forme ne peut rendre la matrice inversible.
+> La formule de Q9 exige une matrice de départ inversible. L’image de la matrice perturbée est incluse dans $\operatorname{Im}(C)+\operatorname{Vect}(\mathbf{u})$. Le rang peut donc augmenter d’au plus une unité. Si le rang initial est au plus $n-2$, aucune perturbation de cette forme ne peut rendre la matrice inversible.
 
 ## Troisième partie
 
@@ -438,7 +440,7 @@ $$B\mathbf{z}=\lambda \mathbf{z}.$$
 Ainsi $\ker(B-\lambda I_n)$ contient l’intersection de (a). Comme $m\ge 2$, cette intersection contient au moins un vecteur non nul. La matrice $B$ étant symétrique, la dimension de son sous-espace propre est la multiplicité cherchée. Ainsi **$\lambda$ reste valeur propre de $B$ avec multiplicité au moins $m-1$**.
 
 > [!PIEGE]
-> La forme linéaire peut être nulle sur $E$, même si $\mathbf{u}$ est unitaire. Cela arrive lorsque $\mathbf{u}$ est orthogonal à tout $E$. On a alors conservé les $m$ directions propres et la minoration de (a) est stricte.
+> La forme linéaire peut être nulle sur $E$, même si $\mathbf{u}$ est unitaire. Cela arrive lorsque $\mathbf{u}$ est orthogonal à tout $E$. Dans ce cas, tout le sous-espace propre est conservé et l’intersection de (a) est de dimension $m$.
 
 ### Q17
 
@@ -567,7 +569,7 @@ Ces deux inégalités donnent **l’entrelacement strict**. Si $n=1$, seul le de
 
 On tire $\mathbf{U}$ uniformément dans une base orthonormée $(\mathbf{u}_1,\ldots,\mathbf{u}_n)$, puis on forme $B=A+\mathbf{U}\mathbf{U}^{\mathsf T}$. La matrice $A$ est symétrique et fixée. À chaque tirage correspond un polynôme caractéristique. Pour un réel $x$ fixé, c’est sa valeur $\chi_B(x)$ dont on calcule l’espérance.
 
-**Rappel de cours.** Si une variable prend uniformément ses valeurs dans un ensemble fini, l’espérance d’une fonction de cette variable est la moyenne des valeurs de la fonction. La linéarité permet de prendre l’espérance d’une somme finie terme à terme, sans hypothèse d’indépendance.
+**Rappel de cours.** Si une variable suit la loi uniforme sur un ensemble fini, on calcule l’espérance d’une fonction de cette variable en évaluant la fonction en chaque élément de l’ensemble, puis en faisant la moyenne des valeurs obtenues. La linéarité permet de prendre l’espérance d’une somme finie terme à terme, sans hypothèse d’indépendance.
 
 ### Q20
 
@@ -773,7 +775,7 @@ $$\boxed{\mu_m>\varepsilon}.$$
 **Trois méthodes à retenir.**
 
 - **Passer d’une matrice à son action sur un vecteur.** En Q1, cette lecture donne l’image. En Q11, elle transforme un système en une seule équation scalaire supplémentaire. En Q14 et Q15, il suffit de tester l’action sur une base bien choisie.
-- **Garder la trace des points exclus d’une formule.** En Q19, compter les racines trouvées hors du spectre suffit à les identifier toutes. En Q22, la moyenne finie des polynômes permet de prolonger l’identité aux points exclus.
+- **Garder la trace des points exclus d’une formule.** En Q19, les racines de $\chi_B$ trouvées hors du spectre de $A$ sont déjà aussi nombreuses que le degré de $\chi_B$. En Q22, la moyenne finie des polynômes permet de prolonger l’identité aux points exclus.
 - **Exploiter le signe d’une somme.** En Q27, la positivité de la somme impose l’existence d’un terme positif. L’entrelacement permet ensuite d’en retrouver l’indice. Le même raisonnement reste valable si $m=1$ ou si $m=n-1$.
 
 **Pour s’entraîner**, reprendre Q5 en expliquant précisément pourquoi le cas de trace nulle exige un argument à part. Refaire ensuite Q21 en distinguant les indices du tirage et ceux de la base propre. Enfin, essayer de retrouver Q27 par l’absurde en supposant que $\mu_m$ reste strictement sous le seuil.

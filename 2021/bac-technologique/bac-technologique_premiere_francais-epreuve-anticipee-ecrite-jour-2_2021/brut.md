@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures et a un coefficient de 5. Le candidat choisit le commentaire de texte sur un extrait du *Roi s’amuse* de Victor Hugo (20 points), ou la contraction de texte (10 points) suivie de l’essai (10 points) qui correspond à l’œuvre étudiée. Les trois sujets de contraction et d’essai portent sur la rencontre d’autres cultures (A), l’animal dans la fiction (B) et l’héritage des Lumières (C).
@@ -28,7 +30,7 @@ La scène de comédie se construit autour d’un échange visible pour le specta
 
 Les apartés du roi donnent au public le commentaire de cette transaction. L’énumération « Ses yeux ! — son front ! — son nez ! — » morcelle le portrait du cavalier à mesure que dame Bérarde y ajoute des détails. Le roi s’écrie alors « Qui m’admire en détail ! je suis dévalisé ! ». L’expression « en détail » désigne à la fois chaque partie du visage et la façon dont les compliments se paient un à un. Le mot « dévalisé » rabaisse le souverain au rang d’une dupe qui voit ses poches se vider. Il a pourtant encouragé le jeu, comme le montre son aparté « De l’huile sur le feu ! ». Le rire tient aussi à cette situation réversible. François Ier peut faire nourrir la passion de Blanche par personne interposée, mais il subit la surenchère de la domestique qu’il paie.
 
-Enfin, lorsque le roi fait signe qu’il n’a plus rien, le jeu touche à sa fin. Le jugement de dame Bérarde sur le « Drôle de goût ! » de Blanche est prononcé à part. Il dévoile ce qu’elle pense du désir qu’elle vient d’approuver. En tendant encore la main, elle essaie de transformer un dernier compliment en paiement. « Plus un sou, plus un mot. » La symétrie de la formule associe brutalement la fin de son discours à celle de sa rémunération. La scène fait rire de la servante et du roi aux prises avec cet échange. Elle donne en même temps au public une raison de s’inquiéter pour Blanche, dont le père a confié la protection à une domestique que le roi peut acheter.
+Enfin, lorsque le roi fait signe qu’il n’a plus rien, le jeu semble toucher à sa fin. En s’exclamant à part « Drôle de goût ! », dame Bérarde dévoile ce qu’elle pense du souhait de Blanche, qu’elle vient de faire mine d’approuver. En tendant encore la main, elle essaie de transformer un nouveau compliment en paiement. « Plus un sou, plus un mot. » Par cette formule symétrique, dame Bérarde annonce qu’elle se taira dès qu’on cessera de la payer. La scène fait rire de la servante et du roi aux prises avec cet échange. Elle donne en même temps au public une raison de s’inquiéter pour Blanche, dont le père a confié la protection à une domestique que le roi peut acheter.
 
 * * *
 
@@ -46,9 +48,9 @@ L’aveu amoureux tire ainsi sa force de la même ignorance qui rend la scène c
 
 **Problématique** : Comment le tourisme uniformise-t-il les lieux et les sociétés jusque dans la recherche de dépaysement ?
 
-Les premiers explorateurs ont souvent ouvert sans le prévoir des voies inédites pour la vie et la pensée. Peu à peu, le tourisme a changé ces chemins en circuits ordinaires. Malgré les efforts de diversification, les territoires sont aménagés et sécurisés sur le même modèle. Les sociétés locales abandonnent progressivement // (50) leurs activités polyvalentes pour des emplois spécialisés, parfois saisonniers, et deviennent dépendantes du tourisme. Les visiteurs réclament partout des équipements, divers niveaux de confort et des services professionnels.
+Les premiers explorateurs ont parfois ouvert des voies inédites pour la vie et la pensée. Sans toujours le prévoir, ils ont ainsi tracé les futurs circuits du tourisme de masse. Malgré les efforts de diversification, les territoires sont aménagés et sécurisés sur le même modèle. Les sociétés locales abandonnent progressivement // (50) leurs activités polyvalentes pour des emplois spécialisés, parfois saisonniers, et deviennent dépendantes du tourisme. Les visiteurs réclament partout des équipements, divers niveaux de confort et des services professionnels.
 
-Pour fuir cette uniformité, nous cherchons des lieux prétendument intacts, en oubliant que ces paysages font partie du monde de ceux qui // (100) y vivent. Notre nombre les altère, perturbe la faune et la flore et bouscule les cultures locales. Plus nous cherchons à échapper à notre monde, plus nous reproduisons ses marques. La publicité entretient cette impasse en promettant sans cesse des terres inédites et des peuples encore authentiques.
+Pour fuir cette uniformité, nous cherchons des lieux prétendument intacts. Nous oublions que la vie et la culture des habitants dépendent de // (100) ces milieux. Notre nombre les altère, perturbe la faune et la flore et bouscule les cultures locales. Plus nous cherchons à échapper à notre monde, plus nous reproduisons ses marques. La publicité entretient cette impasse en promettant sans cesse des terres inédites et des peuples encore authentiques.
 
 Même le voyageur // (150) indépendant peine désormais à éviter les itinéraires balisés et les services prévus pour lui. Derrière les promesses de progrès et de lutte contre la pauvreté, cette organisation affaiblit les identités locales. Le tourisme répand ainsi le modèle occidental en soumettant les sociétés au marché au nom de la croissance.
 
@@ -94,9 +96,9 @@ Le voyage offre donc l’occasion de rencontrer d’autres cultures. Cette occas
 
 La fiction prête à l’être humain des traits animaux ou donne à l’animal des conduites humaines. Cette seconde opération est familière depuis l’Antiquité. La première dérange en Occident, où religion et philosophie nous ont appris à refuser notre animalité.
 
-Dans les mythes, les dieux punissent souvent les // (50) humains en les métamorphosant. Ce détour révèle leurs penchants sans éclairer davantage la nature animale. Dans certains contes, le héros retrouve sa forme humaine après avoir gagné l’amour malgré son apparence. Même quand les poètes se reconnaissent dans des bêtes, le rapprochement demeure ambigu. Suivre ses seules passions reste // (100) le signe le plus sûr de cette déchéance.
+Dans les mythes, les dieux punissent souvent les // (50) humains en les métamorphosant. Ce détour révèle leurs penchants sans éclairer davantage la nature animale. Dans certains contes, le héros retrouve sa forme humaine après avoir gagné l’amour malgré son apparence. Devenir animal marque généralement une déchéance. Même quand les poètes se reconnaissent dans des bêtes, le rapprochement demeure // (100) ambigu. Se soumettre entièrement aux passions nous animalise.
 
-Les bêtes qui parlent, en revanche, rendent les idées morales plus concrètes. Le récit médiéval comme la fable de La Fontaine visent d’abord les adultes et font rire en critiquant la société. Leur qualité de bêtes permet aux personnages de dépasser // (150) les limites que respecteraient des humains. Le décalage allège la satire. Les artistes disposent librement des animaux pour jouer, instruire ou créer de la beauté. Cette liberté semble toutefois avoir laissé intacte notre manière de concevoir les rapports entre humains et animaux.
+Les bêtes qui parlent, en revanche, rendent les idées morales plus concrètes. Les récits animaliers médiévaux et les fables du XVIIe siècle, initialement destinés aux adultes, font rire tout en critiquant la société. Leur qualité de bêtes permet aux personnages de dépasser // (150) les limites que respecteraient des humains. Le décalage allège la satire. Les artistes disposent librement des animaux pour jouer, instruire ou créer de la beauté. Cette liberté semble toutefois avoir laissé intacte notre manière de concevoir les rapports entre humains et animaux.
 
 *(192 mots)*
 
@@ -122,7 +124,7 @@ La distinction a une conséquence pour la lecture des fables. Auberger remarque 
 
 Un même récit peut pourtant conduire à ces deux formes d’attention. Dans « Les Deux Pigeons » (*Fables*, livre IX), l’un des oiseaux quitte celui qui lui est cher pour courir le monde. Le récit invite à réfléchir à l’impatience de celui qui délaisse une affection présente pour les promesses du voyage. Il rend aussi sensible la fragilité d’un oiseau surpris par l’orage, pris dans un piège puis visé par la fronde d’un enfant. Le dernier épisode nous fait voir un jeu humain du côté de l’être qui en reçoit le coup. La sympathie née de la fable peut ainsi se porter sur l’animal dont le récit évoque la vulnérabilité.
 
-Montaigne va dans ce sens lorsqu’il se demande, dans l’« Apologie de Raymond Sebond » (*Essais*, II, 12, 1580), lequel des deux se divertit avec l’autre quand il joue avec sa chatte. Un geste familier change de sens dès que l’on imagine l’initiative de l’animal. Cette scène fait réfléchir l’être humain sur ses présomptions et ouvre une question sur la façon dont la chatte elle-même vit l’interaction. Nous nous interrogeons alors sur une relation entre deux êtres, dont l’un seul peut écrire le récit.
+Montaigne va dans ce sens lorsqu’il se demande, dans l’« Apologie de Raymond Sebond » (*Essais*, II, 12, édition de 1595), lequel des deux se divertit avec l’autre quand il joue avec sa chatte. Un geste familier change de sens dès que l’on imagine l’initiative de l’animal. Cette scène fait réfléchir l’être humain sur ses présomptions et ouvre une question sur la façon dont la chatte elle-même vit l’interaction. Nous nous interrogeons alors sur une relation entre deux êtres, dont l’un seul peut écrire le récit.
 
 * * *
 
@@ -138,7 +140,7 @@ Parler de l’animal permet souvent de reconnaître des comportements humains. L
 
 **Problématique** : Comment comprendre l’héritage des Lumières à partir des débats qui l’ont constitué ?
 
-Réunir les philosophes du dix-huitième siècle sous le nom de Lumières, c’est se réclamer de fondateurs. La Révolution a réuni au Panthéon Voltaire et Rousseau malgré leurs différends. Les crises présentes, du retour du religieux aux inquiétudes écologiques, nous conduisent à invoquer cet héritage, dont le sens reste disputé. // (50)
+Réunir les philosophes du XVIIIe siècle sous le nom de Lumières, c’est se réclamer de fondateurs. La Révolution a réuni au Panthéon Voltaire et Rousseau malgré leurs différends. Les crises présentes, du retour du religieux aux inquiétudes écologiques, nous conduisent à invoquer cet héritage, dont le sens reste disputé. // (50)
 
 On le réduit souvent à une doctrine de la raison, du progrès, des libertés et du rejet de la religion. Ses adversaires lui opposent les usages oppressifs de la raison, l’impérialisme nourri par le commerce et les dégâts écologiques de l’industrialisation. Nous devons dépasser ce choix entre adhésion // (100) et rejet.
 
@@ -154,7 +156,7 @@ On continue à lire les récits de Voltaire parce que les personnages y posent d
 
 * * *
 
-La dénonciation de l’arbitraire nous concerne toujours. Dans *L’Ingénu* (1767), le jeune homme part pour Versailles après avoir aidé à repousser les Anglais. Il espère faire reconnaître ses services et obtenir l’autorisation d’épouser Mlle de Saint-Yves. Il a parlé en faveur des protestants rencontrés à Saumur, et des dénonciations le précèdent. Au lieu d’être entendu, il se retrouve enfermé à la Bastille. Le contraste entre ses démarches et la décision secrète qui les interrompt amène le lecteur à s’interroger sur le pouvoir d’emprisonner quelqu’un sans lui permettre de se défendre. Aujourd’hui encore, la question se pose chaque fois qu’une autorité doit répondre des raisons pour lesquelles elle prive une personne de sa liberté.
+La dénonciation de l’arbitraire nous concerne toujours. Dans *L’Ingénu* (1767), le jeune homme part pour Versailles après avoir aidé à repousser les Anglais. Il espère faire reconnaître ses services et obtenir l’autorisation d’épouser Mlle de Saint-Yves. Il expose ses demandes à un commis et veut plaider devant le roi la cause des protestants rencontrés à Saumur. Deux lettres le dénoncent, et il se retrouve enfermé à la Bastille sans avoir pu répondre aux accusations. Le contraste entre ses démarches et la décision secrète qui les interrompt amène le lecteur à s’interroger sur le pouvoir d’emprisonner quelqu’un sans lui permettre de se défendre. Aujourd’hui encore, la question se pose chaque fois qu’une autorité doit répondre des raisons pour lesquelles elle prive une personne de sa liberté.
 
 Le lien entre préjugé et injustice reste lui aussi vérifiable. Dans le *Traité sur la tolérance* (1763), Voltaire revient sur l’affaire de Jean Calas, protestant condamné à Toulouse et exécuté. L’écrivain met en doute le récit d’un père qui aurait tué son fils pour empêcher sa conversion. En examinant la vraisemblance de l’accusation, il montre comment l’appartenance religieuse a pu tenir lieu d’indice. La question se retrouve chaque fois que l’on juge une personne d’après le groupe auquel on l’associe. Peut-on faire dépendre son jugement des faits quand l’opinion a déjà choisi le coupable ?
 
@@ -176,4 +178,4 @@ Nous reprenons donc des questions que les écrivains des Lumières ont posées s
 
 ## Bilan
 
-Le dialogue de Hugo fait coexister un aveu sincère et le marchandage qui le favorise. Chez Christin, le voyage ouvre à la rencontre autant qu’il risque d’uniformiser les lieux visités. La Fontaine et Auberger font apparaître la portée de la fiction animale, tandis que la description et l’observation peuvent donner une place à l’animal lui-même. Voltaire et Lilti permettent de suivre des questions encore vives dans des situations qui ont changé.
+Le dialogue de Hugo fait coexister un aveu sincère et le marchandage qui le favorise. Montaigne montre comment le voyage peut déplacer le regard. Christin souligne que le tourisme tend à uniformiser les lieux et les sociétés. La Fontaine et Auberger font apparaître la portée de la fiction animale, tandis que la description et l’observation peuvent donner une place à l’animal lui-même. Voltaire et Lilti permettent de suivre des questions encore vives dans des situations qui ont changé.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 « Mécanique de la cellule » est une épreuve de quatre heures sans calculatrice. Ses 48 questions portent sur les échelles de l'écoulement cytoplasmique (I), la diffusion et le suivi d'une bille (II), les déformations élastiques et l'indentation par microscopie à force atomique (III), puis la réponse visco-élastique (IV). Les parties III et IV sont indépendantes des deux premières.
@@ -56,7 +58,7 @@ C'est l'**équation de diffusion de la quantité de mouvement** de densité $\rh
 
 #### Solution
 
-Dans le modèle à vitesse caractéristique constante $v$, la distance moyenne parcourue entre deux chocs vaut
+Dans le modèle à vitesse unique, on note $v$ la vitesse quadratique moyenne $\bar v$ de l'énoncé. La distance moyenne parcourue entre deux chocs vaut
 
 $$\boxed{\ell=v\tau_{\mathrm{col}}}$$
 
@@ -86,7 +88,7 @@ $$\boxed{\Phi_{N,+x}\simeq -2v\ell\frac{\mathrm dn}{\mathrm dx}}$$
 
 #### Solution
 
-La loi de Fick s'écrit $\Phi_{N,x}=-D\,\mathrm dn/\mathrm dx$. La prise en compte des directions de mouvement multiplie par $1/6$ le flux calculé à la question précédente, selon le modèle donné. Par identification,
+La loi de Fick s'écrit $\Phi_N=-D\,\mathrm dn/\mathrm dx$. D'après l'énoncé, le flux tenant compte de toutes les directions vaut $\Phi_N=\Phi_{N,+x}/6$, où $\Phi_{N,+x}$ est le flux dirigé calculé en Q5. Par identification,
 
 $$\boxed{D=\frac{v\ell}{3}}$$
 
@@ -106,7 +108,11 @@ $$\boxed{D=\frac{k_BT}{m}\tau_{\mathrm{col}}}$$
 
 La relation de Chasles donne $\overrightarrow{AP_{i+1}}=\overrightarrow{AP_i}+\vec d_i$. En prenant le carré de la norme,
 
-$$\boxed{AP_{i+1}^{2}=AP_i^{2}+d_i^{2}+2\vec d_i\cdot\overrightarrow{AP_i}}$$
+$$AP_{i+1}^{2}=AP_i^{2}+d_i^{2}+2\vec d_i\cdot\overrightarrow{AP_i}$$
+
+Par linéarité de la moyenne sur les marches à $N$ pas, on obtient
+
+$$\boxed{\langle AP_{i+1}^{2}\rangle=\langle AP_i^{2}\rangle+\langle d_i^{2}\rangle+2\langle\vec d_i\cdot\overrightarrow{AP_i}\rangle}$$
 
 ### Q9
 
@@ -144,7 +150,7 @@ $$\boxed{\langle\lVert\vec\delta\rVert^2\rangle=\frac{3\ell^2}{\tau_{\mathrm{col
 
 #### Solution
 
-L'identification à $6Dt$ conduit à
+L'hypothèse d'ergodicité de l'énoncé permet d'identifier la moyenne d'ensemble de Q11 à la moyenne temporelle $\overline{\lVert\vec\delta\rVert^2}=6Dt$. En comparant les coefficients de $t$, on obtient
 
 $$\boxed{D=\frac{\ell^2}{2\tau_{\mathrm{col}}}}$$
 
@@ -440,7 +446,9 @@ $$\boxed{E_2^*\simeq0{,}8\,\mathrm{kPa}}$$
 
 #### Solution
 
-Sur la figure 10, la branche de retrait passe sous celle d'approche. Le déplacement lent du levier permet de négliger l'inertie. Une contribution de type $b\dot\delta$, avec $b>0$, peut augmenter la force requise à l'enfoncement et la diminuer au retrait. La force légèrement négative au retrait près du contact est aussi compatible avec une adhésion de la pointe à la cellule avant décollement. **L'aire de la boucle mesure le travail net sur le cycle.** Une série de cycles à différentes vitesses permettrait de tester la part de la dissipation due à la viscosité.
+Sur la figure 10, la branche de retrait passe sous celle d'approche. Le déplacement lent du levier permet de négliger l'inertie. Une contribution de type $b\dot\delta$, avec $b>0$, peut augmenter la force requise à l'enfoncement et la diminuer au retrait. La force légèrement négative au retrait près du contact est aussi compatible avec une adhésion de la pointe à la cellule avant décollement.
+
+**L'aire de la boucle mesure le travail net sur le cycle.** Pour un cycle d'indentation donné, la contribution visqueuse $\int_{\text{cycle}} b\dot\delta^2\,\mathrm dt$ est positive et tend vers zéro quand on parcourt ce cycle de plus en plus lentement. Une série de cycles à différentes vitesses permettrait de tester la part de la dissipation due à la viscosité.
 
 **III.C — Oscillations de la pointe AFM et réponse harmonique**
 
@@ -482,7 +490,7 @@ Pour $G'>0$ et $G''\geq0$,
 
 $$\boxed{\tan\varphi=\frac{G''}{G'}}$$
 
-À $\varphi=0$, la force est proportionnelle à l'indentation et la réponse est purement élastique. À $\varphi=\pi/2$, elle est proportionnelle à la vitesse d'indentation et la réponse est purement dissipative.
+À $\varphi=0$, $F-F_0$ est proportionnel à $\delta-\delta_0$ et la réponse est purement élastique. À $\varphi=\pi/2$, $F-F_0$ est proportionnel à la vitesse d'indentation et la réponse est purement dissipative.
 
 ### Q34
 
@@ -492,9 +500,11 @@ On pose $x=\delta-\delta_0$ et $y=F-F_0$, puis on choisit l'origine des temps de
 
 $$\boxed{y=\operatorname{Re}(Z)x\ \pm\ \operatorname{Im}(Z)\sqrt{\delta_1^2-x^2}}$$
 
-Le tracé est une ellipse lorsque $\sin\varphi\ne 0$ et se réduit à un segment lorsque $\sin\varphi=0$. La droite des milieux des deux branches a pour pente $\operatorname{Re}(Z)$. Le demi-écart vertical à $x=0$ vaut $\delta_1|\operatorname{Im}(Z)|$. Il faut donc le diviser par l'amplitude horizontale $\delta_1$ pour comparer les pertes.
+Le tracé est une ellipse lorsque $\sin\varphi\ne 0$ et se réduit à un segment lorsque $\sin\varphi=0$. La droite des milieux des deux branches a pour pente $\operatorname{Re}(Z)$. Le demi-écart vertical à $x=0$ vaut $\delta_1|\operatorname{Im}(Z)|$. En le divisant par l'amplitude horizontale $\delta_1$, on compare les composantes dissipatives de l'impédance.
 
-Sur la figure 11, de $0{,}1$ à $100\,\mathrm{Hz}$, **le demi-grand axe se redresse et l'écart vertical au centre augmente**, tandis que l'amplitude horizontale diminue. La pente de la corde reliant les extrêmes horizontaux augmente également. Ces lectures indiquent une hausse de $\operatorname{Re}(Z)$ et de $|\operatorname{Im}(Z)|$. La direction du grand axe dépend du déphasage, du rapport des amplitudes et des échelles du tracé. La demi-amplitude horizontale $\delta_1$ se lit directement et varie d'une ellipse à l'autre, avec des valeurs inférieures aux $50\,\mathrm{nm}$ annoncés pour l'oscillation de la pointe.
+Sur la figure 11, de $0{,}1$ à $100\,\mathrm{Hz}$, **le demi-grand axe se redresse et l'écart vertical au centre augmente**, tandis que l'amplitude horizontale diminue. À $y=0$, l'écart horizontal reste voisin de $20\,\mathrm{nm}$.
+
+La pente de la corde reliant les extrêmes horizontaux augmente également. Ces lectures indiquent une hausse de $\operatorname{Re}(Z)$ et de $|\operatorname{Im}(Z)|$. La direction du grand axe dépend du déphasage, du rapport des amplitudes et des échelles du tracé. L'amplitude horizontale $\delta_1$ se lit directement et varie d'une ellipse à l'autre, avec des valeurs inférieures aux $50\,\mathrm{nm}$ annoncés pour l'oscillation de la pointe.
 
 ## Partie IV — Modèles visco-élastiques du cytoplasme cellulaire
 
@@ -577,7 +587,7 @@ Sur $[0,T/4]$, l'intégrale de $\cos(\omega t)\sin(\omega t)$ vaut $1/(2\omega)$
 
 $$\boxed{w_{1,T/4}=-\frac12\sigma_0\varepsilon_0\cos\varphi}$$
 
-Pour le solide de Hooke, $w_{1,T/4}=-E\varepsilon_0^2/2$. Pour le fluide newtonien, $w_{1,T/4}=0$. Sur ce premier quart de période, la déformation décroît de $\varepsilon_0$ à zéro. Le travail de la composante en phase est le travail de décharge élastique. Son opposé vaut l'énergie volumique maximale stockée pendant le cycle, $G'\varepsilon_0^2/2$.
+Pour le solide de Hooke, $w_{1,T/4}=-E\varepsilon_0^2/2$. Pour le fluide newtonien, $w_{1,T/4}=0$. Sur ce premier quart de période, la déformation décroît de $\varepsilon_0$ à zéro. La composante en phase de la contrainte, $G'\varepsilon$, se comporte à cette fréquence comme un ressort. L'opposé de son travail de décharge vaut l'énergie volumique maximale stockée par ce ressort équivalent, $G'\varepsilon_0^2/2$.
 
 $$\boxed{U_{\max}=-w_{1,T/4}}$$
 
@@ -589,7 +599,7 @@ En prenant le rapport des expressions précédentes pour une réponse avec stock
 
 $$\boxed{\tan\varphi=-\frac{w_T}{2\pi w_{1,T/4}}}$$
 
-Le facteur de perte compare l'énergie dissipée par cycle à $2\pi$ fois l'énergie élastique maximale stockée.
+Le facteur de perte compare l'énergie dissipée par cycle à $2\pi$ fois l'énergie maximale stockée par le ressort équivalent à cette fréquence.
 
 $$\tan\varphi=\frac{w_T}{2\pi U_{\max}}$$
 
@@ -671,12 +681,12 @@ En axes linéaires, $G'_{\mathrm{KV}}$ est l'horizontale d'ordonnée $E$, tandis
 $$\boxed{\omega_c=\frac{1}{\tau}}$$
 
 ```text
-module ↑                       ╱ G″KV
-       │                   ╱
-     E │────────────────●────────── G′KV
-       │             ╱   ┆
-       │       ╱         ┆
-       │ ╱               ┆
+module ↑                          ╱ G″KV
+       │                      ╱
+     E │─────────────────●────────── G′KV
+       │            ╱    ┆
+       │        ╱        ┆
+       │    ╱            ┆
        O─────────────────┴────────→ ω
                          ωc
 ```
@@ -689,7 +699,9 @@ module ↑                       ╱ G″KV
 
 Le modèle à paramètres constants impose une pente en phase indépendante de la fréquence, à géométrie et indentation moyenne fixées. La figure 11 montre une augmentation de la pente de la corde joignant les deux extrêmes d'indentation. C'est cette corde qui donne $\operatorname{Re}(Z)$, indépendamment de la rotation du grand axe. Le demi-écart vertical au centre, rapporté à $\delta_1$, augmente également. Il traduit une réponse dissipative plus forte à géométrie et indentation moyenne comparables.
 
-On peut aussi tester le déphasage sans connaître le facteur géométrique ni supposer $\delta_0$ identique d'un tracé à l'autre. À une intersection avec $y=0$, on a $\omega t+\varphi=\pi/2$ modulo $\pi$, après choix de la phase de $x$. Comme $x=\delta_1\cos(\omega t)$, la valeur absolue $a$ de cette abscisse vérifie
+On peut aussi tester le déphasage sans connaître le facteur géométrique ni supposer $\delta_0$ identique d'un tracé à l'autre.
+
+À une intersection avec $y=0$, on a $\omega t+\varphi=\pi/2$ modulo $\pi$, après choix de la phase de $x$. Comme $x=\delta_1\cos(\omega t)$, la valeur absolue $a$ de cette abscisse vérifie
 
 $$|\sin\varphi|=\frac{a}{\delta_1}$$
 
@@ -697,7 +709,11 @@ La valeur absolue de la tangente s'en déduit.
 
 $$|\tan\varphi|=\frac{a}{\sqrt{\delta_1^2-a^2}}$$
 
-Sur la figure 11, $a$ est de l'ordre de $10\,\mathrm{nm}$ aux deux fréquences extrêmes. La demi-amplitude $\delta_1$ passe d'environ $30\,\mathrm{nm}$ à environ $14\,\mathrm{nm}$. La valeur absolue de la tangente est donc d'environ $0{,}35$ à $0{,}1\,\mathrm{Hz}$ et de l'ordre de $1$ à $100\,\mathrm{Hz}$. La loi $\tan\varphi_{\mathrm{KV}}=\omega\tau$ imposerait un facteur mille, alors que la lecture graphique donne un facteur de l'ordre de trois. **Le modèle de Kelvin-Voigt rend compte de la coexistence de l'élasticité et de la dissipation. Sa dépendance en fréquence avec des paramètres constants est incompatible avec ces mesures.**
+Sur la figure 11, $a$ est de l'ordre de $10\,\mathrm{nm}$ aux deux fréquences extrêmes. L'amplitude $\delta_1$ passe d'environ $30\,\mathrm{nm}$ à environ $14\,\mathrm{nm}$.
+
+La valeur absolue de la tangente est donc d'environ $0{,}35$ à $0{,}1\,\mathrm{Hz}$ et de l'ordre de $1$ à $100\,\mathrm{Hz}$. La loi $\tan\varphi_{\mathrm{KV}}=\omega\tau$ imposerait un facteur mille, alors que la lecture graphique donne un facteur de l'ordre de trois.
+
+**Le modèle de Kelvin-Voigt rend compte de la coexistence de l'élasticité et de la dissipation. Sa dépendance en fréquence avec des paramètres constants est incompatible avec ces mesures.**
 
 ## Bilan
 

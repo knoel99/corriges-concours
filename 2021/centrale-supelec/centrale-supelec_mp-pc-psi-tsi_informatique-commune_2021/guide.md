@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Pour dessiner une sphère, il ne suffit pas de savoir qu’un rayon la coupe. Il faut déterminer si une autre sphère est devant elle, quelles sources éclairent le point vu et, si la surface est réfléchissante, ce qu’on y voit par réflexion. Les 30 questions construisent ces décisions dans cet ordre.
@@ -149,7 +151,7 @@ Deux racines distinctes repèrent un point d’entrée et un point de sortie ; u
 On écrit le trinôme sous la forme $t^2+2bt+c$. Son discriminant réduit est $d=b^2-c$. Si $d$ est négatif, il n’y a rien à renvoyer. Sinon, les racines sont $-b-\sqrt d$ et $-b+\sqrt d$, déjà rangées dans l’ordre croissant. On retient la première qui appartient à la demi-droite.
 
 ```python
-def intersection(r, s):
+def premiere_intersection(r, s, inclure_origine):
     A, u = r
     C, rayon = s
     v = vec(C, A)
@@ -160,12 +162,15 @@ def intersection(r, s):
         return None
     h = math.sqrt(d)
     for t in (-b - h, -b + h):
-        if t >= 0:
+        if t > 0 or (inclure_origine and t == 0):
             return pt(r, t), t
     return None
+
+def intersection(r, s):
+    return premiere_intersection(r, s, True)
 ```
 
-**Vérifications.** Deux racines négatives signifient que toute l’intersection est derrière le rayon. Une racine double positive est un impact valable. Enfin, la valeur zéro est autorisée par la définition du rayon : si l’origine est déjà sur la surface, elle en est le premier point frappé. Il faudra tenir compte de ce dernier cas au départ d’un rayon réfléchi.
+**Vérifications.** Deux racines négatives signifient que toute l’intersection est derrière le rayon. Une racine double positive est un impact valable. Enfin, la demi-droite contient son origine. On compte donc le contact à distance nulle en Q8. L’auxiliaire permet aussi de chercher le premier contact strictement après l’origine. Il examine les deux racines, ce qui lui permet de retenir la seconde si la première est nulle.
 
 ## Partie II — Optique
 
@@ -210,7 +215,7 @@ Le rayon numérique de la sphère ne sert pas : c’est la direction centre-poin
 
 #### Solution
 
-Si la source n’est pas au-dessus de l’horizon, la réponse est immédiatement fausse. Sinon, on se place en `src` et on vise `P`. Pour une autre sphère, `intersection` peut renvoyer `None`, un point avant $P$, ou un point qui n’est pas avant $P$. Seul le deuxième cas établit une occultation.
+Si la source n’est pas au-dessus de l’horizon, la réponse est immédiatement fausse. Sinon, on se place en `src` et on vise `P`. Une autre sphère masque la source si sa surface coupe le segment ouvert entre `src` et `P`. On demande donc à l’auxiliaire de Q8 le premier contact à distance strictement positive et on vérifie qu’il précède $P$. Si la source est à l’intérieur d’une autre sphère, le trinôme a encore une racine positive, celle du point de sortie.
 
 ```python
 def visible(obj, j, P, src):
@@ -220,7 +225,7 @@ def visible(obj, j, P, src):
     distance = norme(vec(src, P))
     for k, sphere in enumerate(obj):
         if k != j:
-            hit = intersection(r, sphere)
+            hit = premiere_intersection(r, sphere, False)
             if hit is not None and hit[1] < distance:
                 return False
     return True
@@ -303,21 +308,22 @@ La date de dernière modification ne permettrait pas de répondre : une scène c
 > Tester mentalement la requête sur une scène sans aucune ligne correspondante dans `Source`. Doit-elle apparaître dans le résultat ?
 
 > [!INDICATION]
-> Dans un groupe issu d’une jointure externe, distinguer compter les lignes et compter les valeurs renseignées d’une colonne.
+> Compter les sources par scène dans `Source`. Quelle opération ensembliste permet de retrouver les scènes qui manquent à ce résultat ?
 
 #### Solution
 
-Il faut partir de **toutes les scènes**. La jointure externe gauche conserve une ligne même en l’absence de correspondance dans `Source`. Dans ce cas, la colonne `lum.so_id` est nulle au sens SQL et n’est pas comptée.
+Les deux premières sélections associent zéro à chaque identifiant de scène. Leur différence conserve les scènes absentes de `Source`. On ajoute ensuite par union les comptes positifs obtenus en regroupant les lignes de `Source` par scène.
 
 ```sql
-SELECT sc.sc_id, COUNT(lum.so_id) AS nb_sources
-FROM Scene AS sc
-LEFT JOIN Source AS lum ON lum.sc_id = sc.sc_id
-GROUP BY sc.sc_id;
+SELECT sc_id, 0 AS nb_sources FROM Scene
+EXCEPT
+SELECT sc_id, 0 FROM Source
+UNION
+SELECT sc_id, COUNT(*) FROM Source GROUP BY sc_id;
 ```
 
 > [!PIEGE]
-> Avec `COUNT(*)` après cette jointure, une scène sans source donnerait un au lieu de zéro. Avec une simple jointure interne, elle n’apparaîtrait pas du tout.
+> Un regroupement de la seule table `Source` omet les scènes sans source. Il faut les réintégrer avec un compte de zéro.
 
 ### Q16
 > [!INDICATION]
@@ -414,7 +420,7 @@ En intervertissant les arguments, le rayon partirait de l’écran et se diriger
 
 #### Solution
 
-On minimise la distance renvoyée par `intersection`. Après chaque tour, `meilleur` vaut `None` si aucune sphère examinée n’a été touchée ; sinon c’est le point et l’indice de l’impact le plus proche, de distance `tmin`. On prévoit un indice facultatif à ignorer pour réutiliser exactement la même recherche après réflexion.
+On minimise la distance renvoyée par l’auxiliaire de Q8. Après chaque tour, `meilleur` vaut `None` si aucune sphère examinée n’a été touchée ; sinon c’est le point et l’indice de l’impact le plus proche, de distance `tmin`. Lorsqu’un indice à ignorer est fourni en Q25, le rayon provient d’un rebond. Le prochain impact doit alors se trouver strictement après son origine.
 
 ```python
 def premiere_interception(r, exclu=None):
@@ -423,7 +429,7 @@ def premiere_interception(r, exclu=None):
     for k, sphere in enumerate(Objet):
         if k == exclu:
             continue
-        hit = intersection(r, sphere)
+        hit = premiere_intersection(r, sphere, inclure_origine=(exclu is None))
         if hit is not None and hit[1] < tmin:
             P, tmin = hit
             meilleur = (P, k)
@@ -450,18 +456,18 @@ La normale et les coefficients `KdObj[j]` sont ceux de la sphère réceptrice. P
 ```python
 def couleur_diffusion(P, j):
     normale = dir(Objet[j][0], P)
-    total = np.zeros(3)
+    total = noir
     for k, src in enumerate(Source):
         if visible(Objet, j, P, src):
             r = ra(src, P)
-            total += couleur_diffusée(r, ColSrc[k], normale, KdObj[j])
+            total = total + couleur_diffusée(r, ColSrc[k], normale, KdObj[j])
     return total
 ```
 
-Si le point est dans l’ombre de toutes les sources, aucune addition n’a lieu et on renvoie un tableau noir. L’hypothèse d’absence de saturation dispense de modifier les composantes de la somme.
+Si aucune source n’éclaire le point, aucune addition n’a lieu et on renvoie `noir`. L’hypothèse d’absence de saturation dispense de modifier les composantes de la somme.
 
 > [!PIEGE]
-> Ne pas écrire `total = noir` suivi de `total += ...` : l’addition en place modifierait aussi le tableau global `noir`. Le tableau de zéros créé pour la somme est indépendant.
+> Avec `total = noir` au départ, l’addition en place `total += ...` modifierait le tableau global. L’expression `total + ...` crée un nouveau tableau à chaque addition.
 
 ### IV.C — Constitution de l’image
 
@@ -540,7 +546,7 @@ Il faut maintenant conserver l’ordre des impacts. Cette liste sert deux fois :
 
 À chaque tour, on cherche la première interception, on enregistre le couple `(P, k)`, puis on réfléchit la direction en $P$. Le principe du retour inverse permet d’utiliser la même symétrie miroir pour le rayon suivi depuis l’œil.
 
-Le point $P$ est lui-même d’abscisse zéro sur le nouveau rayon. On ignore donc l’indice `k` dans la prochaine recherche. Cette exclusion ne retire pas d’impact ultérieur sur ce segment : pour une direction sortante unitaire $\vec w$ et pour $t>0$,
+Le point $P$ est lui-même d’abscisse zéro sur le nouveau rayon. On cherche donc le prochain impact à distance strictement positive, y compris si plusieurs sphères se touchent en $P$. On peut également ignorer l’indice `k` dans cette recherche. Cette exclusion ne retire aucun impact ultérieur sur ce segment. En effet, pour une direction sortante unitaire $\vec w$ et pour $t>0$,
 
 $$\|\overrightarrow{CP}+t\vec w\|^2=r^2+2t\,\overrightarrow{CP}\cdot\vec w+t^2.$$
 
@@ -577,7 +583,7 @@ Pour un trajet non vide, la contribution au-delà du dernier impact est **noire*
 
 ```python
 def couleur_perçue(r, rmax, fond):
-    impacts = réflexions(r, rmax)
+    impacts = réflexions(r, max(1, rmax))
     if not impacts:
         return fond
     couleur = noir
@@ -588,7 +594,7 @@ def couleur_perçue(r, rmax, fond):
 
 Par exemple, pour deux impacts de couleurs diffuses $D_0$ et $D_1$, le dernier fournit $D_1$, puis le premier fournit $D_0+k_{r,0}D_1$, où $k_{r,0}$ est le coefficient de l’objet au **premier** impact. La diffusion locale n’est pas multipliée par ce coefficient.
 
-Pour `rmax >= 1`, une liste vide correspond à l’absence de tout impact et donne `fond`. Pour `rmax == 0`, Q25 ne peut conserver aucun point ; la convention choisie est de renvoyer également `fond`, sans sonder la scène.
+À profondeur nulle, on cherche tout de même le premier impact pour en calculer la diffusion directe. Une liste vide signifie donc toujours que le rayon initial manque la scène et donne `fond`.
 
 > [!PIEGE]
 > Initialiser la remontée par `fond` au lieu de `noir` ajouterait un reflet du fond au dernier point. Ce n’est pas la condition terminale de la relation (4).
@@ -611,7 +617,7 @@ def lancer_complet(omega, fond, rmax):
     return im
 ```
 
-**Test de cohérence :** pour `rmax == 1`, un objet vu ne fournit que sa diffusion locale. L’image doit donc être celle de `lancer`.
+**Test de cohérence.** Pour `rmax == 0` ou `rmax == 1`, un objet vu ne fournit que sa diffusion locale. L’image doit donc être celle de `lancer`.
 
 ### Q28
 > [!INDICATION]
@@ -619,13 +625,13 @@ def lancer_complet(omega, fond, rmax):
 
 #### Solution
 
-Posons $R=\texttt{rmax}$. La construction du trajet effectue au plus $R$ recherches de première interception. La remontée effectue au plus $R$ calculs de diffusion, chacun pouvant coûter un parcours des objets pour chaque source. Il y a **un unique rayon réfléchi** par impact : le coût ne croît pas exponentiellement avec $R$.
+Posons $R=\max(1,\texttt{rmax})$. La construction du trajet effectue au plus $R$ recherches de première interception, chacune en $O(1+n_o)$. La remontée effectue au plus $R$ calculs de diffusion, chacun en $O(1+n_s(1+n_o))$. Il y a **un seul rayon réfléchi** par impact, donc le nombre de recherches par pixel est au plus linéaire en $R$.
 
 Pour l’image entière, on obtient la borne
 
 $$\boxed{T_{\max}=O\!\left(N^2\bigl[1+R(1+n_o)(1+n_s)\bigr]\right).}$$
 
-Dans le pire scénario de boucles pleines, chaque trajet atteint $R$ impacts et chaque vérification de visibilité va au bout de la liste : l’ordre est alors $\Theta(N^2 R n_o n_s)$ pour des paramètres non nuls. Un trajet qui quitte la scène plus tôt ne paie pas les diffusions des impacts manquants.
+Avec au moins deux objets, chaque trajet peut atteindre la limite de $R$ impacts si les rayons rebondissent entre deux sphères. Si, à chaque impact, chaque source est au-dessus de l’horizon et le test de visibilité parcourt toute la liste, le coût atteint $\Theta(N^2 R n_o(1+n_s))$. Avec un seul objet, le rayon réfléchi s’éloigne de la sphère après le premier impact. Le pire cas coûte alors $\Theta(N^2(1+n_s))$. Sans objet, chaque pixel reçoit immédiatement le fond et le coût est $\Theta(N^2)$.
 
 ### V.B — Une optimisation
 
@@ -675,7 +681,7 @@ def visible_opt(j, k, P):
     r = ra(src, P)
     distance = norme(vec(src, P))
     for i in TableRisque[k][j]:
-        hit = intersection(r, Objet[i])
+        hit = premiere_intersection(r, Objet[i], False)
         if hit is not None and hit[1] < distance:
             return False
     return True

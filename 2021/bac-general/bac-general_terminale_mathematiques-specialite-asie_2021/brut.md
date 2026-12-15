@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve dure quatre heures et comporte quatre exercices de cinq points à traiter. Les trois exercices communs portent sur les suites, la géométrie dans l'espace et les probabilités. Le dernier exercice est à choisir entre A, sur le logarithme et la convexité, et B, sur les équations différentielles et l'étude d'une fonction. Les deux options sont corrigées ci-dessous.
@@ -34,7 +36,7 @@ $$
 
 #### Solution
 
-La boucle part de $u_0$ et applique dix fois la relation de récurrence. Elle renvoie $u_{10}$, soit **le nombre d'abonnés prévu par le modèle en 2030**.
+La boucle part de $u_0$ et applique dix fois la relation de récurrence. Après la boucle, la fonction renvoie $u_{10}$, soit **le nombre d'abonnés prévu par le modèle en 2030**.
 
 ### Q4 (a)
 

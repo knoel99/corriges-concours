@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 17 juin 2021 dure quatre heures et a pour coefficient 8. L’usage de la calculatrice et du dictionnaire est interdit. Le candidat traite un seul des quatre sujets. Les trois dissertations portent sur la discussion et la violence, la connaissance de l’inconscient et la responsabilité envers l’avenir. La quatrième option demande d’expliquer un extrait de Durkheim sur les limites de la morale.
@@ -56,7 +58,7 @@ Le mot « inconscient » vise ici davantage qu’un défaut momentané d’atten
 
 Dans *L’Inconscient* (1915), Freud justifie l’hypothèse de processus inconscients par les lacunes que présente l’enchaînement de nos actes conscients. Des oublis, des actes manqués et des symptômes deviennent intelligibles si l’on admet que des processus psychiques agissent en dehors de ce que le sujet peut en dire d’emblée. Supposons qu’une personne oublie à plusieurs reprises des rendez-vous qu’elle dit souhaiter. La fatigue ou la distraction sont des explications possibles. Si les oublis surviennent surtout à propos de rencontres qui éveillent chez elle un conflit et si ses associations récurrentes éclairent ce conflit, l’hypothèse d’une motivation dont elle n’a pas conscience gagne en plausibilité. Le passage de l’effet à sa cause réclame plusieurs indices, puisque le même oubli peut avoir des causes différentes.
 
-Une inférence indirecte peut également s’appuyer sur des résultats expérimentaux. En 1998, dans une étude menée par une équipe du CEA à Orsay, Stanislas Dehaene et ses collègues demandent à des participants de classer des nombres visibles selon qu’ils sont inférieurs ou supérieurs à cinq. Un autre nombre, présenté très brièvement et masqué, précède la cible. Les participants répondent plus vite lorsque les deux nombres appellent la même réponse. Des épreuves de visibilité permettent d’évaluer l’accès conscient à l’amorce. Les différences mesurées donnent ainsi un indice du traitement d’une information à laquelle le sujet n’a qu’un accès conscient très limité dans ces conditions. Ce traitement expérimental et le conflit psychique étudié par Freud constituent deux objets distincts. Dans les deux cas, l’enquête porte sur des effets accessibles à l’observation.
+Une inférence indirecte peut également s’appuyer sur des résultats expérimentaux. En 1998, dans une étude menée par une équipe du CEA à Orsay, Stanislas Dehaene et ses collègues demandent à des participants de classer des nombres visibles selon qu’ils sont inférieurs ou supérieurs à cinq. Un autre nombre, présenté très brièvement et masqué, précède la cible. Les participants répondent plus vite lorsque les deux nombres appellent la même réponse. Dans un test de contrôle, pour la même durée de présentation, les participants ne distinguent pas de façon fiable ce nombre masqué, appelé amorce, d’une suite de lettres. Les différences mesurées donnent ainsi un indice du traitement d’une information à laquelle le sujet n’a qu’un accès conscient très limité dans ces conditions. Ce traitement expérimental et le conflit psychique étudié par Freud constituent deux objets distincts. Dans les deux cas, l’enquête porte sur des effets accessibles à l’observation.
 
 * * *
 
@@ -92,7 +94,7 @@ Le protocole adopté à Montréal en 1987 sur les substances qui appauvrissent l
 
 Un devoir d’anticipation laisse entière la question de ce qu’on doit transmettre. Vouloir fixer les choix des générations futures au nom de leurs intérêts présumés méconnaîtrait leur autonomie. Il est possible en revanche de préserver les conditions qui leur permettront de choisir. Si, par exemple, une ressource vitale peut être préservée à plusieurs coûts différents, l’arbitrage suppose de comparer les moyens disponibles, les besoins actuels et les possibilités qu’il laissera ouvertes. Une politique prudente s’appuie sur des raisons vérifiables, tient compte de la gravité et de la réversibilité du dommage et prévoit de réexaminer ses mesures à mesure que les connaissances progressent.
 
-Cette tâche est collective et sa répartition engage la justice. Dans l’exemple de la nappe, le devoir d’un consommateur dépend de ses moyens et des informations à sa disposition. L’autorité qui autorise les prélèvements et l’entreprise qui en contrôle une grande part ont un pouvoir d’action différent. Il leur incombe notamment de prévenir les usages qui compromettraient l’accès à l’eau et d’organiser le partage des efforts. Une responsabilité tournée vers les générations futures tient ainsi compte des inégalités présentes. L’efficacité de la mesure compte avec la manière dont ceux qui décident répartissent ses coûts et peuvent rendre compte de leurs choix.
+Cette tâche est collective et sa répartition engage la justice. Dans l’exemple de la nappe, le devoir d’un consommateur dépend de ses moyens et des informations à sa disposition. L’autorité qui autorise les prélèvements et l’entreprise qui en contrôle une grande part ont un pouvoir d’action différent. Il leur incombe notamment de prévenir les usages qui compromettraient l’accès à l’eau et d’organiser le partage des efforts. Une responsabilité tournée vers les générations futures tient ainsi compte des inégalités présentes. L’efficacité de la mesure compte, tout comme la manière dont les décideurs répartissent ses coûts et justifient leurs choix.
 
 * * *
 
@@ -106,7 +108,7 @@ Dans cet extrait de *De la Division du travail social* (1893), Émile Durkheim i
 
 * * *
 
-La première phrase, « Chaque peuple a sa morale », désigne une pluralité de morales collectives. Durkheim l’explique par les « conditions dans lesquelles il vit ». Les règles morales sont solidaires d’une certaine manière de vivre ensemble. Elles correspondent à des relations, à des activités et à des attentes qui peuvent différer d’un peuple à un autre. Il y a dès lors un risque à transférer un ensemble de règles en faisant abstraction de ce qui lui permettait de fonctionner dans son milieu d’origine.
+Les premiers mots du texte, « Chaque peuple a sa morale », indiquent la pluralité des morales collectives. Durkheim l’explique par les « conditions dans lesquelles il vit ». Les règles morales sont solidaires d’une certaine manière de vivre ensemble. Elles correspondent à des relations, à des activités et à des attentes qui peuvent différer d’un peuple à un autre. Il y a dès lors un risque à transférer un ensemble de règles en faisant abstraction de ce qui lui permettait de fonctionner dans son milieu d’origine.
 
 Le « donc » tire cette conséquence de la première phrase. Le verbe « inculquer » suggère qu’on prétend faire adopter une morale depuis l’extérieur, alors que les conditions de vie continuent de soutenir d’autres pratiques et obligations. C’est ce décalage qui rend la désorganisation inévitable aux yeux de Durkheim. La concession « si élevée qu'elle soit » admet qu’on puisse juger cette autre morale excellente. Le jugement porté sur sa valeur laisse entière la difficulté de son application. La désorganisation collective atteint aussi « les particuliers ». Chacun éprouve les effets de la perturbation des rapports et des activités dont sa vie dépend.
 
@@ -135,4 +137,4 @@ Durkheim ramène l’autorité de la morale aux conditions qui lui permettent d�
 - **Sujet 1** — L’échange de raisons engage à suspendre la violence pour trancher le différend. La possibilité effective de contester permet de juger si cet engagement est tenu.
 - **Sujet 2** — Les effets observables de processus inconscients permettent une connaissance indirecte dont la portée dépend des indices et des contrôles disponibles.
 - **Sujet 3** — Nous répondons des conditions futures sur lesquelles nous pouvons agir, à proportion de notre information et de notre pouvoir.
-- **Sujet 4** — La morale risque de compromettre sa fonction lorsqu’elle méconnaît les conditions sociales, la pluralité des devoirs et les activités vitales qu’elle doit régler.
+- **Sujet 4** — La morale risque de compromettre sa fonction lorsqu’elle méconnaît les conditions sociales, la pluralité des devoirs et les activités vitales qu’elle doit ménager.

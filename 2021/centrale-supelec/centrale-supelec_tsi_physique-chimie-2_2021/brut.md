@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve dure 4 heures, calculatrice autorisée. Ses 47 questions portent sur l’oléoduc Bakou-Tbilissi-Ceyhan : transport du pétrole et dimensionnement des pompes (Q1 à Q15), corrosion et propagation d’une onde dans la conduite (Q16 à Q31), puis détection gravimétrique d’une nappe de pétrole (Q32 à Q47). Pour les lectures graphiques de Q30 et Q45, l’extraction conserve les graduations mais pas les courbes ; les prédictions du modèle sont distinguées des mesures demandées.
+L’épreuve dure 4 heures, calculatrice autorisée. Ses 47 questions portent sur l’oléoduc Bakou-Tbilissi-Ceyhan : transport du pétrole et dimensionnement des pompes (Q1 à Q15), corrosion et propagation d’une onde dans la conduite (Q16 à Q31), puis détection gravimétrique d’une nappe de pétrole (Q32 à Q47).
 
 ## Partie I — Étude de l’écoulement du pétrole dans l’oléoduc
 
@@ -40,7 +42,7 @@ Elle ne représente qu’environ **56 % de la vitesse nominale** de Q2, ce qui e
 ### Q4
 #### Solution
 
-Un fluide visqueux adhère à la paroi solide : la vitesse du fluide au contact est celle de la paroi. Celle-ci étant fixe, **$v(R)=0$**.
+Dans le modèle visqueux, le fluide adhère à la paroi solide et sa vitesse au contact est celle de la paroi. Celle-ci étant fixe, **$v(R)=0$**. Pour un fluide parfait, la paroi impose seulement une vitesse normale nulle et le glissement tangentiel reste possible.
 
 ### Q5
 #### Solution
@@ -115,7 +117,7 @@ $$\boxed{\frac{\mathrm dP}{\mathrm dz}=-\frac{8\times 0{,}2\times 2}{0{,}5^2}\ \
 ### Q13
 #### Solution
 
-Le gradient étant constant dans le modèle, la diminution sur la longueur $L$ est $P_{\mathrm{départ}}-P_{\mathrm{arrivée}}=|\mathrm dP/\mathrm dz|L$. Avec $L=1{,}776\times 10^6\ \mathrm m$, cela donne $2{,}27\times 10^7\ \mathrm{Pa}$, soit **environ 227 bar**.
+Le gradient étant constant dans le modèle, la diminution sur la longueur $L$ est $P(0)-P(L)=|\mathrm dP/\mathrm dz|L$. Avec $L=1{,}776\times 10^6\ \mathrm m$, cela donne $2{,}27\times 10^7\ \mathrm{Pa}$, soit **environ 227 bar**.
 
 ### Q14
 #### Solution
@@ -124,7 +126,7 @@ La chute admissible sur un tronçon vaut $60-20=40\ \mathrm{bar}$. La première 
 
 $$\boxed{L_{\max}=\frac{4{,}0\times10^6}{12{,}8}\ \mathrm m=312{,}5\ \mathrm{km}.}$$
 
-Comme $1\,776/312{,}5\simeq 5{,}68$, il faut **six tronçons, donc cinq stations de relevage intermédiaires**, soit **six stations de mise en pression si l’on compte celle de départ**. Le modèle ignore notamment les singularités, le relief et la réduction de diamètre. De plus, le profil laminaire utilisé n’est pas garanti : le nombre de Reynolds $\rho_p v_m(2R)/\eta$ vaut ici environ $8\,000$.
+Comme $1\,776/312{,}5\simeq 5{,}68$, il faut **six tronçons, donc cinq stations de relevage intermédiaires**. La pression de départ est donnée. Le modèle ignore notamment les singularités, les montées en altitude et la réduction de diamètre, qui peuvent faire atteindre plus tôt la pression minimale.
 
 ### Q15
 #### Solution
@@ -133,7 +135,7 @@ Comme $1\,776/312{,}5\simeq 5{,}68$, il faut **six tronçons, donc cinq stations
 
 $$\boxed{\mathcal P_{\min}=(P_s-P_e)D_v\simeq 7{,}4\ \mathrm{MW}.}$$
 
-Si l’on conserve plutôt le débit arrondi $\pi R^2v_m$ de Q12, on trouve $6{,}3\ \mathrm{MW}$. Il s’agit dans les deux cas d’une puissance hydraulique de plusieurs mégawatts par station ; la puissance absorbée est supérieure en présence de pertes.
+Si l’on conserve plutôt le débit arrondi $\pi R^2v_m$ de Q12, on trouve $6{,}3\ \mathrm{MW}$. Dans les deux cas, les $40\ \mathrm{bar}$ correspondent à une hauteur de pétrole $\Delta P/(\rho_pg)\simeq 510\ \mathrm m$. La puissance hydraulique d’une station équivaut à celle qu’il faudrait fournir pour élever tout le débit de cette hauteur. La puissance absorbée est supérieure en présence de pertes.
 
 ## Partie II — Problèmes liés à l’enfouissement de la conduite
 
@@ -155,7 +157,7 @@ Chaque ion hydroxyde porte la charge $-1$. Par bilan des charges :
 ### Q17
 #### Solution
 
-À pH fixé, les formes les plus oxydées occupent les potentiels les plus élevés. À nombre d’oxydation fixé, les hydroxydes précipitent du côté des pH élevés. On en déduit :
+À pH fixé, les formes les plus oxydées occupent les potentiels les plus élevés. À nombre d’oxydation fixé, une hausse du pH augmente la concentration en ions hydroxyde et favorise la précipitation de $\mathrm{Fe(OH)_2(s)}$ ou de $\mathrm{Fe(OH)_3(s)}$. On en déduit :
 
 | Domaine | Espèce |
 |---|---|
@@ -200,17 +202,17 @@ Le générateur fournit des électrons à la conduite par sa borne négative. À
 
 À l’anode inerte, l’eau est oxydée :
 
-$$2\mathrm{H_2O}\longrightarrow\mathrm{O_2}+4\mathrm{H^+}+4\mathrm e^-.$$
+$$2\mathrm{H_2O(l)}\longrightarrow\mathrm{O_2(g)}+4\mathrm{H^+}+4\mathrm e^-.$$
 
 À la cathode aérée, le dioxygène peut être réduit :
 
-$$\mathrm{O_2}+2\mathrm{H_2O}+4\mathrm e^-\longrightarrow 4\mathrm{OH^-}.$$
+$$\mathrm{O_2(aq)}+2\mathrm{H_2O(l)}+4\mathrm e^-\longrightarrow 4\mathrm{OH^-}.$$
 
 En notant $a$ et $c$ les deux sites, le bilan est
 
-$$\mathrm{O}_{2,c}+4\mathrm{H_2O}\longrightarrow\mathrm{O}_{2,a}+4\mathrm{H^+}_{a}+4\mathrm{OH^-}_{c}.$$
+$$\boxed{\mathrm{O_2(aq)}_{c}+4\mathrm{H_2O(l)}\longrightarrow\mathrm{O_2(g)}_{a}+4\mathrm{H^+}_{a}+4\mathrm{OH^-}_{c}.}$$
 
-**Du dioxygène est produit à l’anode et consommé à la cathode, sans consommation de fer** ; les effets acide et basique locaux se compensent après neutralisation.
+**Du dioxygène se dégage à l’anode et du dioxygène dissous est consommé à la cathode. Le fer reste intact.** Si les solutions se mélangent, les ions $\mathrm{H^+}$ et $\mathrm{OH^-}$ reforment de l’eau.
 
 À ce potentiel, la réduction de l’eau est également possible à la cathode, notamment si l’apport en dioxygène est limitant :
 
@@ -244,7 +246,9 @@ Ainsi **$\Gamma=K/m$**, en $\mathrm{s^{-2}}$.
 ### Q26
 #### Solution
 
-Pour $\underline x_n=X_0\exp[i(\omega t-kna)]$, un décalage de $n$ à $n+1$ multiplie le déplacement complexe par $e^{-ika}$, et un décalage à $n-1$ par $e^{ika}$. Après division de l’équation du mouvement par $\underline x_n$,
+On utilise $\underline x_n=X_0\exp[i(\omega t-kna)]$, dont la partie réelle est le déplacement. Un décalage à l’indice suivant multiplie le déplacement complexe par $e^{-ika}$ et un décalage à l’indice précédent par $e^{ika}$.
+
+Après division de l’équation du mouvement par $\underline x_n$,
 
 $$-\omega^2=\Gamma(e^{-ika}+e^{ika}-2).$$
 
@@ -255,7 +259,7 @@ $$\boxed{\omega^2=4\Gamma\sin^2(ka/2).}$$
 ### Q27
 #### Solution
 
-Pour $ka\ll 1$, on a $\sin(ka/2)\simeq ka/2$, donc $\omega\simeq a\sqrt{\Gamma}\,k$. La célérité dans cette limite non dispersive est
+Pour $ka\ll 1$, on a $\sin(ka/2)\simeq ka/2$, donc $\omega\simeq a\sqrt{\Gamma}\,k$. La célérité de phase $\omega/k$ est indépendante de $k$ dans cette approximation et vaut
 
 $$\boxed{c=a\sqrt{\Gamma}=a\sqrt{K/m}.}$$
 
@@ -276,18 +280,18 @@ $$\boxed{c=12\sqrt{\frac{7\times10^8}{4{,}0\times10^3}}\ \mathrm{m\,s^{-1}}\sime
 ### Q30
 #### Solution
 
-Si le front se trouve aux indices $n_1,n_2$ aux dates $t_1,t_2$ de la figure 8, on estime sa vitesse par
+Sur la figure 8, la partie raide du front franchit le niveau $2{,}5\ \mathrm{cm}$ vers les indices 16, 33 et 49 à 40, 80 et 120 ms. Avec un pas $a=12\ \mathrm m$, entre les premier et dernier profils,
 
-$$c_{\mathrm{front}}\simeq a\,\frac{n_2-n_1}{t_2-t_1}.$$
+$$\boxed{c_{\mathrm{front}}\simeq\frac{(49-16)a}{(120-40)\times10^{-3}\ \mathrm s}\simeq 5{,}0\ \mathrm{km\,s^{-1}}.}$$
 
-Sur **un même profil** de la figure 8, un écart de $\Delta n$ entre deux crêtes consécutives donne $\lambda_{\mathrm{loc}}\simeq a\Delta n$. Sur la figure 9, **pour un même tronçon**, l’écart de temps entre deux maxima consécutifs donne $T_{\mathrm{loc}}$.
+Sur le profil à 120 ms, les deux crêtes les plus proches du front sont vers les indices 40 et 46. On lit donc **$\lambda_{\mathrm{loc}}\simeq (46-40)a\simeq 72\ \mathrm m$**.
 
-**Les tracés manquent dans l’extraction** : ni les trois mesures ni leur précision ne peuvent être lues sur les seules graduations. À titre de repère théorique, la célérité de Q29 correspond à une arrivée au tronçon 20 vers $20a/c\simeq 48\ \mathrm{ms}$.
+Sur la figure 9, les deux premiers maxima du déplacement du tronçon 20 se situent vers 56 et 68 ms. Cela donne **$T_{\mathrm{loc}}\simeq 12\ \mathrm{ms}$**. Plus tard, l’écart entre maxima se rapproche de 8 ms.
 
 ### Q31
 #### Solution
 
-La vitesse d’avancement du front est à comparer à **$5{,}0\ \mathrm{km\,s^{-1}}$**. Pour une oscillation localement sinusoïdale, $\lambda_{\mathrm{loc}}/T_{\mathrm{loc}}$ estime sa vitesse de phase ; l’assimilation à la célérité de Q27 demande $2\pi a/\lambda_{\mathrm{loc}}\ll1$. Un échelon de déplacement n’est pas monochromatique : la dispersion de la chaîne peut donner des oscillations de espacements variables derrière le front. **Un accord numérique ne peut pas être vérifié sans les courbes.**
+La vitesse du front concorde avec celle de Q29, **$5{,}0\ \mathrm{km\,s^{-1}}$**. Le rapport $\lambda_{\mathrm{loc}}/T_{\mathrm{loc}}\simeq 6\ \mathrm{km\,s^{-1}}$ est du même ordre de grandeur. Le rapport $2\pi a/\lambda_{\mathrm{loc}}\simeq 1$ montre cependant que l’approximation $ka\ll1$ est peu précise pour les crêtes mesurées. L’échelon de déplacement excite plusieurs longueurs d’onde et les espacements entre crêtes varient derrière le front. Le quotient des deux lectures donne donc un ordre de grandeur, car elles ne repèrent pas une même composante monochromatique.
 
 ## Partie III — Prospection pétrolière par gravimétrie
 
@@ -379,7 +383,11 @@ Un petit angle $\alpha$ allonge la période et augmente sa variation absolue pou
 
 À $\ell$ et $\alpha$ constants, $T$ est proportionnelle à $g^{-1/2}$. La sensibilité aux petites variations vaut ainsi
 
-$$\boxed{S=\left|\frac{\partial T}{\partial g}\right|=\frac{T}{2g}=2\pi\sqrt{\frac{\ell}{3g^3\sin\alpha}}.}$$
+$$\begin{aligned}
+S&\simeq\left|\frac{\partial T}{\partial g}\right|\\
+&=\frac{T}{2g}\\
+&=2\pi\sqrt{\frac{\ell}{3g^3\sin\alpha}}.
+\end{aligned}$$
 
 Elle s’exprime en $\mathrm{s^3\,m^{-1}}$.
 
@@ -397,7 +405,7 @@ D’où **$\alpha\simeq 4{,}0\times10^{-3}\ {}^\circ$**. L’axe doit être pres
 ### Q42
 #### Solution
 
-Il faut **superposer sur le détecteur deux faisceaux mutuellement cohérents**, en pratique issus du même laser, avec une différence de marche inférieure à la longueur de cohérence. Les polarisations ne doivent pas être orthogonales. La surface sensible et le temps de réponse ne doivent pas moyenner les franges au point de les effacer. Des intensités comparables améliorent le contraste.
+Il faut **superposer sur le détecteur deux faisceaux mutuellement cohérents**. À chemins optiques fixes, les ondes doivent avoir la même fréquence et garder un déphasage stable pendant la mesure. On partage en pratique la lumière d’un même laser et on garde une différence de marche inférieure à sa longueur de cohérence. Les polarisations ne doivent pas être orthogonales. La surface sensible et le temps de réponse ne doivent pas moyenner les franges au point de les effacer. Des intensités comparables améliorent le contraste.
 
 ### Q43
 #### Solution
@@ -422,7 +430,9 @@ L’ordre est $p=\Delta\varphi/(2\pi)$. Entre $0$ et $t_f$, sa variation vaut $\
 
 $$\boxed{g=\frac{\lambda_0\Delta p}{t_f^2}.}$$
 
-Pour une fenêtre de $0$ à $1{,}0\ \mathrm{ms}$, le facteur $\lambda_0/t_f^2$ vaut $0{,}638\ \mathrm{m\,s^{-2}}$. **La figure 14 extraite ne permet pas le comptage**, donc pas de valeur mesurée de $g$. À titre de contrôle seulement, la valeur de référence $9{,}8\ \mathrm{m\,s^{-2}}$ ferait varier l’ordre d’environ $15{,}4$ sur cette durée.
+Sur la figure 14, on compte **15 intervalles entre maxima** depuis le maximum initial. À $t_f\simeq1{,}00\ \mathrm{ms}$, la tension descend après le dernier maximum et vaut environ $2\ \mathrm V$, sur une plage de $0$ à $8\ \mathrm V$. Le cosinus de la phase vaut alors environ $(2-4)/4=-1/2$. Sur cette branche descendante, la phase a avancé d’environ $2\pi/3$ depuis le dernier maximum, soit un tiers de frange.
+
+On lit donc **$\Delta p\simeq 15{,}3$**. Avec $\lambda_0=638\ \mathrm{nm}$, on obtient **$g\simeq 9{,}8\ \mathrm{m\,s^{-2}}$**.
 
 ### Q46
 #### Solution

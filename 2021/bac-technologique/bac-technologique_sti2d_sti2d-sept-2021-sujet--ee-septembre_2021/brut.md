@@ -1,8 +1,10 @@
-# Bac technologique STI2D — STI2D sept-2021-sujet -EE (septembre) 2021 · Corrigé
+# Bac technologique STI2D — Ingénierie, innovation et développement durable, Énergies et environnement · Septembre 2021 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -495,7 +497,7 @@ $$P_{\mathrm{sortie}} = U_{\mathrm{sortie}} I_{\mathrm{bat}}$$
 
 $$13{,}8 \times 11\,\mathrm{W} = 151{,}8\,\mathrm{W}$$
 
-**Le modulateur n° 1 (Yosoo 200 W) convient selon le DTS8.** Il accepte 17 V en entrée, permet de régler la sortie à 13,8 V et admet jusqu’à 15 A et 200 W. Le modulateur n° 2 admet les tensions demandées, avec un courant continu limité à 1,5 A et un maximum de 3 A, tous deux inférieurs aux 11 A nécessaires.
+**Le modulateur n° 1 (Yosoo 200 W) convient selon le DTS8.** Il accepte 17 V en entrée, permet de régler la sortie à 13,8 V et admet jusqu’à 15 A et 200 W. Le modulateur n° 2 admet les tensions demandées, mais ne fournit que 1,5 A en régime permanent et 3 A au maximum. Ces deux valeurs sont inférieures aux 11 A nécessaires.
 
 ## Partie D — Comment assurer une autonomie d’utilisation de la chaudière sur deux jours en cas de coupure de courant ? (choix 2)
 
