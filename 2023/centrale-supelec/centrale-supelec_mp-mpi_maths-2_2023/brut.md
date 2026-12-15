@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve, d’une durée de 4 heures avec calculatrice autorisée, comporte 33 questions. La partie I calcule l’intégrale de Gauss, estime la queue gaussienne et établit une inégalité maximale pour des sommes de variables indépendantes. La partie II démontre la convergence uniforme d’un histogramme binomial vers la densité gaussienne. La partie III en déduit un théorème central limite et un contrôle du maximum d’une marche aléatoire symétrique.
@@ -271,18 +273,25 @@ $$\boxed{\mathbb P(T_n=j)=\int_{x_{n,j}-1/\sqrt n}^{x_{n,j}+1/\sqrt n}B_n(x)\,dx
 ### Q30
 #### Solution
 
-L’identité $S_n=2T_n-n$ montre que $u\le S_n/\sqrt n\le v$ équivaut à $T_n\in J_n$, puisque $T_n$ est entier et compris entre $0$ et $n$. Par disjonction des événements $\{T_n=j\}$,
+D’après Q29, $T_n$ est presque sûrement à valeurs dans $\{0,\ldots,n\}$. L’identité $S_n=2T_n-n$ montre alors que les événements $\{u\le S_n/\sqrt n\le v\}$ et $\{T_n\in J_n\}$ coïncident à un événement de probabilité nulle près. Par disjonction des événements $\{T_n=j\}$,
 $$\boxed{\mathbb P\!\left(u\le\frac{S_n}{\sqrt n}\le v\right)=\sum_{j\in J_n}\mathbb P(T_n=j).}$$
 
 ### Q31
 #### Solution
 
 Notons $W_n=S_n/\sqrt n$. Les indices de $J_n$ sont ceux des centres appartenant à $[u,v]$. Pour $n$ assez grand, les centres extrêmes encadrent $[u,v]$ et leur pas $2h_n$ est inférieur à $v-u$. Alors $J_n$ est non vide et formé d’indices consécutifs. Posons
-$$a_n=x_{n,\min J_n}-h_n,\qquad b_n=x_{n,\max J_n}+h_n.$$
+$$\begin{aligned}
+a_n&=x_{n,\min J_n}-h_n,\\
+b_n&=x_{n,\max J_n}+h_n.
+\end{aligned}$$
 Le premier centre est dans $[u,u+2h_n[$ et le dernier dans $]v-2h_n,v]$. Ainsi $|a_n-u|\le h_n$ et $|b_n-v|\le h_n$. Les cellules étant jointives, Q29 et Q30 donnent $\mathbb P(u\le W_n\le v)=\int_{a_n}^{b_n}B_n$. Par Q27 et Q28,
 $$\boxed{\lim_{n\to\infty}\mathbb P(u\le W_n\le v)=\int_u^v\varphi(t)\,dt.}$$
 
-Par indépendance des pas, $W_n$ est centrée et de variance $1$. Pour $v>\max(u,0)$, l’inégalité de Bienaymé-Tchebychev donne $\mathbb P(W_n>v)\le v^{-2}$. Ainsi la différence entre $\mathbb P(W_n\ge u)$ et $\mathbb P(u\le W_n\le v)$ est comprise entre $0$ et $v^{-2}$. En faisant tendre d’abord $n$, puis $v$ vers $+\infty$, on obtient
+Les pas sont indépendants, centrés et de variance $1$, donc $W_n$ est centrée et de variance $1$. Pour $v>\max(u,0)$, l’inégalité de Bienaymé-Tchebychev donne $\mathbb P(W_n>v)\le v^{-2}$. En décomposant la probabilité et l’intégrale en $v$, on obtient
+$$\left|\mathbb P(W_n\ge u)-(1-\Phi(u))\right|
+\le \left|\mathbb P(u\le W_n\le v)-\int_u^v\varphi(t)\,dt\right|
++\frac{1}{v^2}+\int_v^\infty\varphi(t)\,dt.$$
+Pour tout $\eta>0$, on choisit $v$ assez grand pour que la somme des deux derniers termes soit inférieure à $\eta/2$. À $v$ fixé, la première limite de Q31 rend le premier terme inférieur à $\eta/2$ pour $n$ assez grand. Ainsi
 $$\boxed{\lim_{n\to\infty}\mathbb P(W_n\ge u)=1-\Phi(u).}$$
 
 **III.B — Critère de tension**
