@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 12 septembre 2024 dure quatre heures. La partie commune compte pour 12 points, avec 2 h 30 indicatives, et la spécialité Énergies et environnement pour 8 points, avec 1 h 30 indicatives. Les deux parties sont indépendantes, se traitent sur des copies séparées et comportent des documents réponses à rendre. La calculatrice autorisée par l’énoncé facilite les conversions et les calculs de rapports.
@@ -249,7 +251,7 @@ Avec la convention PVGIS de l’est négatif à partir du sud, cet azimut se sai
 ### Q2.6
 
 > [!INDICATION]
-> Choisir la colonne dont l’unité est le kWh et repérer la ligne qui donne directement le résultat pour une année.
+> Dans la colonne de la production électrique moyenne mensuelle, chercher la ligne qui donne le total annuel.
 
 #### Solution
 
@@ -269,7 +271,7 @@ Les douze valeurs mensuelles d’énergie affichées s’additionnent à 11 967,
 
 #### Solution
 
-La figure 4 cote $D_p$ en centimètres. On convertit donc les espacements du DR6 en mètres avant la division.
+Le DR6 indique « m » pour les valeurs 158, 205 et 251, alors que la figure 4 cote $D_p$ en centimètres. On retient les centimètres, cohérents avec la largeur de 1,046 m d’un panneau, puis on convertit les espacements en mètres avant la division.
 
 $$R_A=\frac{E_{\mathrm{an}}}{D_p}$$
 
@@ -284,6 +286,8 @@ Pour la première configuration, la division s’écrit
 $$\frac{10\,002{,}5\,\mathrm{kWh}}{1{,}58\,\mathrm{m}}\simeq6\,331\,\mathrm{kWh/m}$$
 
 La même division s’applique aux deux autres colonnes.
+
+Avec les distances prises littéralement en mètres comme l’indique le DR6, les ratios seraient de 63,31, 61,82 et 52,00 kWh/m respectivement. Le classement resterait le même.
 
 ### Q2.8
 
@@ -708,7 +712,7 @@ $$n_{\text{série}}=\frac{U_{\mathrm{ligne}}}{U_{\mathrm{mpp,module}}}$$
 $$\boxed{\frac{560}{70{,}0}=8\ \text{panneaux}}$$
 
 > [!PIEGE]
-> La référence ici est la tension d’une chaîne en production. Dans le DTS2, elle se déduit de la tension $V_{mathrm{mpp}}$ du module.
+> La référence ici est la tension d’une chaîne en production. Dans le DTS2, elle se déduit de la tension $V_{\mathrm{mpp}}$ du module.
 
 ### QB.3
 
@@ -766,6 +770,8 @@ On répartit la puissance crête des panneaux d’un poste sur ses 20 onduleurs.
 $$P_{c,\mathrm{par\ onduleur}}=\frac{P_{c,\mathrm{poste}}}{20}$$
 
 La charge moyenne est d’environ 92,9 kWc par onduleur. Le DTS4 donne une puissance PV maximale d’entrée de 120 kW pour le **SUNSYS P100TL**, contre 80 kW pour le P66TL. Les **560 V** d’une ligne sont au-dessus du seuil de démarrage de 520 V et dans la plage de suivi du point de puissance maximale (MPPT) de **450 à 850 V**. Le P100TL délivre en sortie un courant alternatif triphasé à 50 Hz, avec une puissance nominale de 100 kW et une puissance maximale de 110 kW. Vingt appareils offrent ainsi une puissance AC maximale cumulée de 2,20 MW.
+
+Une répartition équilibrée des 546 ou 547 lignes d’un poste entre ses 20 onduleurs donne 27 ou 28 lignes par appareil. L’onduleur le plus chargé reçoit donc une puissance crête de $28\times8\times425\,\mathrm{Wc}=95{,}2\,\mathrm{kWc}$, inférieure aux 120 kW admissibles en entrée du P100TL.
 
 > [!METHODE]
 > Pour vérifier le fonctionnement au point de puissance maximale, utiliser la fenêtre MPPT. La plage générale de fonctionnement et la tension de démarrage sont deux caractéristiques distinctes à lire sur la même fiche.
@@ -889,6 +895,8 @@ L’onduleur reçoit environ 545 V, une valeur dans sa plage MPPT. La puissance 
 
 À courant fixé, la fraction de puissance dissipée est la même que la fraction de tension perdue. En exploitation, le courant varie, et la dissipation de la liaison varie comme son carré.
 
+Cette vérification de tension ne suffit pas à valider le raccordement direct. D’après le DTS4, les 97,12 A des 16 lignes dépassent les 80 A admis par un seul suiveur MPPT. De plus, les bornes côté continu acceptent des câbles de 25 à 120 mm². Le câble de 16 mm² retenu sur le critère thermique ne peut donc pas y être raccordé directement.
+
 ## Partie D — Comment identifier un défaut de production ?
 
 La production observée varie avec les conditions météorologiques et avec l’état de l’installation. La comparaison avec la prévision permet de repérer le moment et la durée d’une baisse pour orienter le diagnostic.
@@ -932,7 +940,7 @@ Un écart bref associé à une baisse d’irradiance peut s’expliquer par la m
 La comparaison énergétique commence par le choix d’une grandeur de référence. Il peut s’agir d’un MWh produit, d’un hectare cultivable, d’un mètre d’espacement ou d’un kWc installé. Pour chaque rapport, vérifier l’unité du résultat et préciser ce qu’on conserve identique entre les deux configurations.
 
 - **Flottaison et ancrage.** Relier la poussée d’Archimède au volume immergé. Pour un ancrage incliné, projeter la force dans la direction demandée et vérifier la capacité totale après l’arrondi du nombre de pieux.
-- **Raccordement.** Additionner les tensions en série et les courants en parallèle. Confronter ensuite la tension de la chaîne à la plage MPPT et la puissance du poste au calibre de l’onduleur.
+- **Raccordement.** Additionner les tensions en série et les courants en parallèle. Vérifier que la tension de la chaîne se situe dans la plage MPPT et que la puissance reçue par chaque onduleur respecte sa limite d’entrée.
 - **Pertes et suivi de production.** Compter les deux conducteurs d’une liaison en continu, relier la chute de tension à la résistance et au courant, puis exprimer les pertes Joule. Face à un écart de production, comparer les profils mesuré et prévu et rechercher une cause compatible avec la météo et l’état de la centrale.
 
 Les méthodes de Q1.4, Q3.5 et QC.3–QC.5 se réutilisent pour comparer deux aménagements, dimensionner une flottaison et vérifier une liaison électrique.
