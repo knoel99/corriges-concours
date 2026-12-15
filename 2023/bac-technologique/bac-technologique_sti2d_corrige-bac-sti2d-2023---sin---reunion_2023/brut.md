@@ -1,14 +1,16 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D 2023 - SIN - Réunion 2023 · Corrigé
+# Bac technologique STI2D — SIN — Le Trambus du Pays Basque · Corrigé brut
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le Trambus relie Bayonne, Anglet et Biarritz par deux lignes de bus électriques. La partie commune (2 h 30, 12 points) étudie les déplacements, l’empreinte carbone, le coût du service, la recharge aux terminus, la stabilité de la borne et le réseau embarqué. La partie spécifique SIN (1 h 30, 8 points) suit les informations des trois blocs de batteries, de la mesure du courant à la décision de recharge.
 
-**Repères de lecture.** Le document de correction fourni porte la mention « SESSION 2022 » et le code `22-2D2IDSINME2C`. On conserve ses 41 repères, y compris le passage de Q5.1 à Q5.3. Pour travailler avec l’énoncé Réunion 2023 (`23-2D2IDSINLR1`), seules les correspondances suivantes changent.
+**Repères de lecture.** Le PDF fourni est un document de correction de la session 2022, de code `22-2D2IDSINME2C`. Les 41 repères de ce document sont conservés. L’énoncé Réunion 2023 (`23-2D2IDSINLR1`) complète les consignes et les figures. Le tableau donne la correspondance des repères qui diffèrent.
 
 | Travail demandé | Repère dans ce corrigé | Repère dans l’énoncé 2023 |
 |---|---|---|
@@ -44,9 +46,9 @@ $$365\,274-160\,000=\boxed{205\,274\ \text{personnes}}$$
 
 Le taux d’augmentation se calcule par rapport à la population hors saison.
 
-$$t=\frac{\Delta N}{N_{\text{hors saison}}}\times 100$$
+$$t=\frac{\Delta N}{N_{\text{hors saison}}}$$
 
-$$\frac{205\,274}{160\,000}\times 100\approx\boxed{128{,}3\,\%}$$
+$$\frac{205\,274}{160\,000}\approx\boxed{128{,}3\,\%}$$
 
 D’après le diagramme du DT1, **81 % des touristes viennent en voiture**. C’est le mode d’accès majoritaire.
 
@@ -118,9 +120,9 @@ Le bus électrique ne rejette pas de CO₂ à l’échappement et sa motorisatio
 
 **Le choix du VEB est pertinent dans les conditions du DT2.** La réduction relative des émissions sur le cycle de vie est
 
-$$r=\frac{f_{\mathrm{diesel}}-f_{\mathrm{VEB}}}{f_{\mathrm{diesel}}}\times100$$
+$$r=\frac{f_{\mathrm{diesel}}-f_{\mathrm{VEB}}}{f_{\mathrm{diesel}}}$$
 
-$$\frac{1\,544-244}{1\,544}\times100\approx\boxed{84{,}2\,\%}$$
+$$\frac{1\,544-244}{1\,544}\approx\boxed{84{,}2\,\%}$$
 
 Ce bilan tient aussi compte des émissions liées à la production d’électricité et à la fabrication du véhicule.
 
@@ -273,7 +275,7 @@ La recharge compense moins que la dépense d’un trajet. Les réserves à l’a
 
 #### Solution
 
-L’abscisse du centre de gravité représente $1\,830/2\,500$ de la distance horizontale de $O$ à $A$, soit 73,2 %. Sur le DR3, la verticale correspondante passe par **$G_1$, centre de gravité de la borne**. Le DR3 corrigé indique une hauteur de 2 050 mm pour ce point, à gauche de la verticale du pied $A$.
+L’abscisse du centre de gravité représente $1\,830/2\,500$ de la distance horizontale de $O$ à $A$, soit 73,2 %. Sur le DR3, la verticale correspondante passe par **$G_1$, centre de gravité de la borne**. Le DR3 corrigé situe ce point à 2 050 mm de hauteur. L’énoncé 2023 donne 2 090 mm, avec la même abscisse.
 
 ### Q5.3
 
@@ -317,7 +319,7 @@ $$2\,589{,}84\ \mathrm{N}\times0{,}670\ \mathrm{m}\approx\boxed{1{,}74\ \mathrm{
 
 Le sol doit exercer une force verticale de 2 590 N vers le haut et un couple de 1,74 kN·m en sens horaire, opposé au moment du poids. Une force appliquée en $A$ seule aurait un moment nul en ce point. **Une liaison encastrement en $A$, réalisée par ancrage dans une fondation**, assure ces deux actions.
 
-## Partie 6 — Le réseau informatique du Trambus
+## Partie 6 — Le réseau informatique du Trambus (document de correction 2022)
 
 ### Q6.1
 
@@ -484,9 +486,9 @@ Pour le SoH, les poids actifs donnent $64+8+2+1=75$. Pour le SoC, on obtient $32
 
 #### Solution
 
-Le bloc a un **état de santé de 75 %**. Sa capacité maximale actuelle vaut donc les trois quarts de sa capacité à neuf. Son **état de charge de 50 %** signifie qu’il contient la moitié de cette capacité actuelle.
+Le bloc a un **état de santé de 75 %**. Sa capacité énergétique maximale actuelle vaut donc les trois quarts de sa capacité à neuf. Son **état de charge de 50 %** signifie qu’il contient la moitié de cette capacité actuelle.
 
-$$\frac{C_{\mathrm{disponible}}}{C_{\mathrm{neuve}}}=\frac{\mathrm{SoH}}{100}\times\frac{\mathrm{SoC}}{100}$$
+$$\frac{E_{\mathrm{disponible}}}{E_{\mathrm{max,\,neuve}}}=\frac{75}{100}\times\frac{50}{100}$$
 
 $$0{,}75\times0{,}50=\boxed{0{,}375}$$
 
@@ -520,17 +522,19 @@ On complète le DRS2 par **deux niveaux bas, `00`**. Les valeurs concordent avec
 
 #### Solution
 
-Pour un véhicule fonctionnel à l’heure, la charge est demandée tant que la moyenne des trois états de charge reste inférieure à 90 %, soit une somme inférieure à $3\times90$. Si l’énergie est insuffisante pour rejoindre le terminus suivant, la charge s’impose quel que soit le retard.
+Pour un véhicule fonctionnel à l’heure, l’énoncé 2023 demande la charge si la moyenne des trois états de charge ne dépasse pas 90 %, soit une somme au plus égale à $3\times90$. Si l’énergie est insuffisante pour rejoindre le terminus suivant, la charge s’impose quel que soit le retard.
 
 ```text
-(NON Retard ET (SOC1 + SOC2 + SOC3 < 270)) OU (EBatt < Emin)
+(NON Retard ET (SOC1 + SOC2 + SOC3 ≤ 270)) OU (EBatt < Emin)
 ```
+
+Le document de correction de 2022 utilise le test strict `SOC1 + SOC2 + SOC3 < 270`, qui écarte l’égalité dans le premier terme.
 
 ### QC.2
 
 #### Solution
 
-Un appel à `donnerEtatTram` vérifie les trois états de santé. Pour un véhicule fonctionnel, l’estimation d’énergie est renouvelée après chaque lecture des batteries. Le DRS3 complété s’écrit ainsi.
+Un appel à `donnerEtatTram` vérifie les trois états de santé. Pour un véhicule fonctionnel, l’estimation d’énergie est renouvelée après chaque lecture des batteries. La ligne 7 du DRS3 reprend le seuil de l’énoncé 2023.
 
 ```text
  1 Fonction gererBiberonnage(idTram)
@@ -539,7 +543,7 @@ Un appel à `donnerEtatTram` vérifie les trois états de santé. Pour un véhic
  4   SI tramFonctionnel ALORS
  5     Retard ← horaireDepasse(idTram)
  6     EBatt ← estimerEnergie(SOH1, SOC1, SOH2, SOC2, SOH3, SOC3)
- 7     TANT QUE (NON Retard ET (SOC1 + SOC2 + SOC3 < 270))
+ 7     TANT QUE (NON Retard ET (SOC1 + SOC2 + SOC3 ≤ 270))
                 OU (EBatt < Emin) FAIRE
  8       demanderCharge(idTram)
  9       Retard ← horaireDepasse(idTram)
@@ -552,7 +556,7 @@ Un appel à `donnerEtatTram` vérifie les trois états de santé. Pour un véhic
 16   FIN SI
 ```
 
-Les lignes 9 à 11 actualisent le retard, les états des batteries et l’énergie avant le test suivant. Si aucun motif de charge ne subsiste, la ligne 13 **ordonne l’arrêt de la charge et le départ**. Si l’état de santé est insuffisant à la ligne 4, la ligne 15 **ordonne l’immobilisation du véhicule**.
+Les lignes 9 à 11 actualisent le retard, les états des batteries et l’énergie avant le test suivant. Si aucun motif de charge ne subsiste, la ligne 13 **ordonne l’arrêt de la charge et le départ**. Si l’état de santé est insuffisant à la ligne 4, la ligne 15 **ordonne l’arrêt définitif du véhicule**.
 
 ### QC.3
 
