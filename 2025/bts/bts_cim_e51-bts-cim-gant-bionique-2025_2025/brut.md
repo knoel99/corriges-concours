@@ -1,8 +1,10 @@
-# BTS CIM — e51 bts cim — gant bionique 2025 2025 · Corrigé
+# BTS CIM 2025 — Épreuve E51 — Gant bionique · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -18,7 +20,9 @@ La première partie étudie le passage du frittage à l’injection pour **5 000
 
 #### Solution
 
-On note $h$ le coût horaire, $t$ la durée d’un lot et $N$ son effectif. En frittage, le tarif comprend la matière. En injection, une moulée de coût matière $m$ fournit $z$ pièces à la cadence $c$ en cycles par heure. Le moule comprend une carcasse et $z$ empreintes usinées (DT11).
+On note $h$ le coût horaire, $t$ la durée d’un lot et $N$ son effectif. En frittage, le tarif comprend la matière.
+
+En injection, une moulée de coût matière $m$ fournit $z$ pièces à la cadence $c$ en cycles par heure. Le moule comprend une carcasse et $z$ empreintes usinées (DT11).
 
 $$
 \begin{aligned}
@@ -184,16 +188,22 @@ On rapproche ainsi les épaisseurs de celle de la paroi courante. La carte des r
 
 #### Solution
 
-Sur DR2, la partie mobile $\textcolor{green}{\mathrm{PM}}$ est à gauche et la partie fixe $\textcolor{blue}{\mathrm{PF}}$ à droite. Les losanges repèrent le **plan de joint** au droit de la face plane de la bride, du côté ouvert du carter. Le point fléché figure le **seuil**, au milieu du petit côté de la bride entre les deux trous de Ø2 mm, conformément au DT9.
+Sur DR2, colorier en vert la partie mobile repérée $\textcolor{green}{\mathrm{M}}$ et en bleu la partie fixe repérée $\textcolor{blue}{\mathrm{F}}$. Les losanges et le trait discontinu repèrent le **plan de joint**, au droit de la face plane de la bride, du côté ouvert du carter. Le point fléché figure le **seuil**, au milieu du petit côté de la bride entre les deux trous de Ø2 mm, conformément au DT9.
 
 ```text
-       Disposition 1                   Disposition 2
-            ◇                                ◇
-            ↓                                ↓
-            ●────────┐              ┌────────●
-  PM → noyau         │ PF        PM │         noyau ← PF
-            ─────────┘              └─────────
-            ◇                                ◇
+   Disposition 1                  Disposition 2
+     M   ◇   F                            M   ◇   F
+     M   ┆   F                            M   ┆   F
+     M   ↓   F                            M   ↓   F
+     M   ●──────┐   F              M   ┌──────●   F
+     M     M    │   F              M   │    F     F
+     M   ┌──────┘   F              M   └──────┐   F
+     M   ┆   F      F              M      M   ┆   F
+     M   └──────┐   F              M   ┌──────┘   F
+     M     M    │   F              M   │    F     F
+     M   ───────┘   F              M   └───────   F
+     M   ┆   F                            M   ┆   F
+     M   ◇   F                            M   ◇   F
 ```
 
 | Disposition | Forme intérieure | Conséquence du retrait à l’ouverture |
@@ -245,29 +255,30 @@ La coupe de principe montre les deux profondeurs d’appui des tiges et la pouss
 Pour la solution mixte imposée, la coupe DR5 ne traverse qu’**une empreinte et le tubulaire 1**. La partie mobile porte le noyau intérieur. La partie fixe porte la cavité extérieure et la contre-broche du lamage Ø3,5 mm.
 
 ```text
-  Partie mobile                          Joint     Partie fixe
-                                            ◇
-  Batterie ─── arrache-carotte à crochet ───┬───── carotte ← buse
-                                            │ canal
-                                            ↓ seuil sur bride
-                              noyau mobile  │┌──────┐
-  Batterie ═══ tube 1 coulissant ══════════►││      │ empreinte
-  Semelle ──── broche centrale Ø2,2 ──────────┤Ø3,5 ├── tête
-  Batterie ═══ tube 1 coulissant ══════════►││      │ fixe
-                              noyau mobile  │└──────┘
-                                            ◇
+  Partie mobile                                        Joint    Partie fixe
+                                                          ◇
+  Batterie ── tête ── J ── A ── crochet arrache-carotte───┬════ carotte ← buse
+                                                          ║ canal
+                                                          ●→ seuil sur la bride
+                                             noyau mobile ┆    carter
+                                      ┌───────────────────┆───────┐
+  Batterie ── tête ═══ J ══════ A ext. du tube ═══════════► appui │
+  Semelle ─── tête ─── J ────── A int. du tube ── broche ─┆─×── A ── tête fixe
+                     ═══ J ════ A ext. du tube ═══════════► appui │
+                                      └───────────────────┆───────┘
+                                                          ◇
 ```
 
-Les deux parois du tube en coupe représentent une seule douille. Le repérage de la coupe et les liaisons sont les suivants.
+Les deux parois du tube en coupe représentent une seule douille. A désigne une portée ajustée, J un passage dégagé et × le contact entre la broche Ø2,2 mm et la contre-broche Ø3,5 mm. Les deux flèches du tube repèrent la couronne sur laquelle il pousse.
 
 | Repère de couleur | Mise en position et fonctionnement |
 |---|---|
-| $\textcolor{magenta}{\mathrm{Alimentation}}$ | La carotte conique s’élargit vers le joint. Un canal usiné au plan de joint alimente la bride par un seuil réduit. Face à la buse, la contre-dépouille de l’arrache-carotte retient la carotte à l’ouverture. La batterie commande ensuite son dégagement. |
+| $\textcolor{magenta}{\mathrm{Alimentation}}$ | La carotte conique s’élargit vers le joint. Un canal usiné au plan de joint alimente la bride par un seuil réduit. Face à la buse, le crochet de l’arrache-carotte retient la carotte à l’ouverture. La batterie la dégage ensuite du moule avec le canal. |
 | $\textcolor{orange}{\mathrm{Noyau}}$ et $\textcolor{blue}{\mathrm{contre\!-\!broche}}$ | Centrer le noyau par sa portée dans la plaque porte-empreinte mobile et bloquer son épaulement par la contre-plaque. Centrer la contre-broche dans la plaque fixe et retenir sa tête par la semelle fixe. |
 | $\textcolor{red}{\mathrm{Broche}}$ | Immobiliser la tête de la broche Ø2,2 dans la semelle mobile. La broche traverse librement la batterie et vient au contact de la contre-broche, moule fermé, pour obtenir le trou débouchant. |
 | $\textcolor{green}{\mathrm{Tubulaire\ 1}}$ | Emprisonner sa tête entre plaque et contre-plaque d’éjection. Le tube affleure le bossage au repos. À l’éjection, il coulisse sur la broche qui reste liée à la semelle et pousse la couronne autour du trou. |
 
-**Ajustements et jeux.** Le DT13 donne un alésage Ø2,2 H5 et un diamètre extérieur Ø4 g6 pour le tube. On peut choisir une broche Ø2,2 g6 pour le guidage intérieur du tube. Pour le guidage extérieur, on propose un alésage Ø4 H7 dans le noyau. Guider aussi l’arrache-carotte dans la plaque mobile. Dégager les traversées hors guidage et le pourtour des têtes. Les épaulements portent axialement et les portées de fermeture restent jointives.
+**Ajustements et jeux.** Au nez du tube, l’alésage Ø2,2 H5 du DT13 coulisse sur la broche Ø2,2 g6 proposée. En arrière de cette portée, le diamètre intérieur passe à Ø2,5 mm et laisse la broche libre. Le diamètre extérieur Ø4 g6 du tube coulisse dans une portée Ø4 H7 du noyau. Dégager la traversée de la contre-plaque derrière le noyau. Guider l’arrache-carotte dans la plaque porte-empreinte mobile et ménager du jeu dans les plaques qu’il traverse en arrière. Les portées du noyau et de la contre-broche peuvent être centrées par un ajustement démontable H7/h6. Dégager radialement les têtes et les épaulements tout en les retenant axialement. Au contact ×, les deux extrémités restent jointives en fermeture.
 
 ### Q4.4
 
@@ -380,20 +391,18 @@ p &= e\\
 $$
 
 ```text
-                     Ø2,200
-                   ┌────────┐
-                   │poinçon │
- bande de 1 mm ────┤        ├───────
-               ////│        │///////
- matrice ────────┐ │        │ ┌───── plan d’appui
-                 │j│        │j│      pénétration 1 mm
-                 │ └────────┘ │
-                 │ ┌────────┐ │
-                 │ │ chute  │ │      une épaisseur
-                /  └────────┘  \
-               /   évacuation   \
-                 ←  Ø2,290   →
-                    ±0,010
+                      ←─ Ø2,200 ───→
+                      ┌────────────┐
+                      │   poinçon  │
+      ┌───────────────┤            ├───────────────┐ bande, e = 1 mm
+      │///////////////│            │///////////////│
+      ├─────────────┐ │            │ ┌─────────────┤ plan d’appui
+      │/////////////│j│            │j│/////////////│
+      │/////////////│ ├────────────┤ │/////////////│ face du poinçon, p = 1 mm
+      │/////////////│ │    chute   │ │/////////////│
+      │/////////////│ └────────────┘ │/////////////│ début de la dépouille
+      └───────────╱                    ╲───────────┘ matrice
+                    ← Ø2,290 ± 0,010 →
 ```
 
 **Le jeu radial $j$ de 0,040 à 0,050 mm** est agrandi sur le croquis. La partie cylindrique de la matrice constitue la réserve d’affûtage. Elle reçoit une seule chute sous le poinçon en position basse. La dépouille facilite ensuite l’évacuation.
@@ -511,20 +520,22 @@ a &= \frac{d_{\mathrm{fini}}-d_{\text{ébauche}}}{2}\\
 \end{aligned}
 $$
 
-La bande avance vers la droite sur DR6. Le schéma de principe du DT18 indique un pas de 12 mm. Pour la consommation de matière, on conserve le pas de 12,14 mm coté sur DT17. Les poinçons sont repérés en noir et les pilotes par un $\textcolor{green}{\mathrm{V}}$ vert. Les symboles `o` représentent les trous déjà faits.
+Le schéma du DT18 indique une avance vers la droite et un pas de 12 mm. Pour la consommation de matière, on conserve le pas de 12,14 mm coté sur DT17. Sur DR6, placer les trous de pilotage à l’intérieur des deux rives, de part et d’autre des silhouettes du crochet. Les poinçons sont repérés en noir et les pilotes par un $\textcolor{green}{\mathrm{V}}$ vert. Les symboles `o` représentent les trous déjà faits.
 
 ```text
 Poste       1       2       3       4       5       6       7    →
-rive  ──────●───────V───────o───────V───────o───────V───────┃────
-                    •       ●      ┏ o     ┌ o ┓   ┌ o ┐    o
+bord  ─────────────────────────────────────────────┬───────╋───
+            ●       V       o       V       o      │V      ┃
+                    •       ●      ┏ o     ┌ o ┓   ├ o ┐    o
                     ●       o      ┃ o     │ o ┃   │ o │    o
                     ●       o      ┃ o     │ o ┃   │ o │    o
                     ●       o      ┃ o     │ o ┃   │ o │    o
-                    •       ●      ┗ o     └ o ┛   └ o ┘    o
-rive  ──────●───────V───────o───────V───────o───────V───────┃────
+                    •       ●      ┗ o     └ o ┛   ├ o ┘    o
+            ●       V       o       V       o      │V      ┃
+bord  ─────────────────────────────────────────────┴───────╋───
 ```
 
-Les traits épais représentent les coupes du poste en cours. Les traits fins figurent les rives du squelette et les contours déjà découpés. Deux ponts, en haut et en bas, maintiennent le crochet jusqu’à la séparation.
+Les traits épais représentent les coupes du poste en cours. Sur la silhouette du DR6, reporter le profil gauche avec ses décrochements au poste 4, puis le profil droit avec sa pente au poste 5. Les chutes de ces postes se trouvent à l’extérieur de la silhouette. Les traits fins figurent les rives du squelette et les contours déjà découpés. Conserver un pont de matière à chaque extrémité du crochet, vers la rive correspondante, jusqu’à leur sectionnement au poste 7.
 
 | Poste | Poinçons noirs en action | Pilotage en vert |
 |---|---|---|
@@ -542,7 +553,7 @@ Les postes 8 à 10 restent disponibles. Le pilotage de la bande assure le recala
 
 #### Solution
 
-On retient une **goupille transversale prisonnière sous la tôle de choc**. Le corps du poinçon s’engage dans un logement ajusté à son profil. Un logement cylindrique transversal en tête du poinçon retient la goupille. Ses deux extrémités dépassent dans une rainure du porte-poinçons.
+On retient une **goupille transversale prisonnière sous la tôle de choc**. On utilise le profil représenté sur DR7 et DT18, que ces dessins légendent « contour droit ». Le corps du poinçon s’engage dans un logement ajusté à son profil. Un logement cylindrique transversal en tête du poinçon retient la goupille. Ses deux extrémités dépassent dans une rainure du porte-poinçons.
 
 ```text
 Coupe suivant la goupille                Vue de dessus, tôle retirée
@@ -555,7 +566,7 @@ Coupe suivant la goupille                Vue de dessus, tôle retirée
          poinçon                              poinçon
 ```
 
-En vue de bout, la goupille se projette par un cercle dans le haut du poinçon. À la coupe, la tête s’appuie sur la tôle de choc. Au retour, les deux parties saillantes de la goupille prennent appui dans la rainure et empêchent l’arrachement. **Le maintien ne nécessite aucune vis sur le poinçon.**
+Sur la vue en plan de DR7, tracer la goupille suivant l’axe A–A au travers du profil donné, avec un bout en saillie de chaque côté. Dans la coupe A–A, montrer les deux extrémités au fond de la rainure, sous la tôle de choc. Dans la coupe B–B, la goupille se projette par un cercle au milieu de la largeur du poinçon, près de la tôle de choc. Pendant la découpe, la tête s’appuie sur la tôle de choc. Au retour, les deux parties saillantes de la goupille prennent appui dans la rainure et empêchent l’arrachement. **Le maintien ne nécessite aucune vis sur le poinçon.**
 
 ### Q7.3
 
@@ -571,25 +582,29 @@ Sur la vue du DR8, on place le départ A au milieu du grand dos rectiligne, en d
 
 ```text
                 entrée et sortie dans la chute
-                          ↘  ↗
-          ┌───────→────────A──────→───────────┐
-          ↑                                   ↓
-          │       ┌──── profil incliné ──┐    │
-          │   ┌───┘          ←           └──┐ │
-          └───┘                             └─┘
+                              ↘ ↗
+        ┌──────────→───────────A──────→───────────────┐
+        ↑                                             ↓
+        │          ┌─╲                                │
+        │          │   ╲─────←────╲                   │
+        │    ┌──┐  │                ╲─┐               │
+        │    │  └──┘                  │               │
+        │  ┌─┘                        └─────────┐     │
+        └──┘                                    └─────┘
 ```
 
-Le fil rejoint A tangentiellement, suit le dos vers la droite, descend le flanc, parcourt les décrochements, les congés et la pente de droite à gauche, puis remonte au dos et ressort en A. On décale le centre du fil vers la chute d’une distance égale au rayon du fil augmenté de l’entrefer d’usinage. **Une éventuelle marque de raccordement reste sur la face non coupante.**
+Depuis la chute, le fil arrive en A par un raccord arrondi, tangent au dos et dirigé vers la droite. Il descend le flanc droit, parcourt les décrochements, les congés et la pente de droite à gauche, puis remonte le flanc gauche. De retour en A par la gauche, il quitte le dos par un raccord arrondi vers la chute. On décale le centre du fil vers la chute d’une distance égale au rayon du fil augmenté de l’entrefer d’usinage. **Une éventuelle marque de raccordement reste sur la face non coupante.**
 
 ### Q7.5
 
 #### Solution
 
-Le DR8 impose ici un effort total de **2 050 N** réparti entre quatre ressorts. La précompression vaut 4,5 mm. Avec $e$ en millimètres, la course de travail, la compression totale $x$ et la longueur à vide théorique sont
+Le DR8 impose ici un effort total de **2 050 N** réparti entre quatre ressorts. La précompression vaut 4,5 mm et l’épaisseur $e$ de la bande vaut 1 mm (DT16). On calcule la course de travail, la compression totale $x$ et la longueur à vide théorique.
 
 $$
 \begin{aligned}
 C_t &= 2e+2\ \mathrm{mm}\\
+&=2\times1\ \mathrm{mm}+2\ \mathrm{mm}\\
 &=4{,}000\ \mathrm{mm}\\
 x &= L_{pc}+C_t\\
 &=8{,}500\ \mathrm{mm}\\
@@ -608,7 +623,7 @@ K_{\min} &= \frac{F_{\text{dév}}}{4x}\\
 \end{aligned}
 $$
 
-Dans le DT19, la première longueur supérieure est 44 mm. À cette longueur, les séries 356 et 357 donnent respectivement 30 et 42,8 N/mm. Seule la série 358 atteint la raideur requise.
+Les trois séries du DT19 ont un diamètre extérieur de 16 mm. La première longueur à vide supérieure à 42,5 mm est 44 mm. À cette longueur, les séries 356 et 357 donnent respectivement 30 et 42,8 N/mm. Seule la série 358 atteint la raideur requise.
 
 | Série | Diamètre extérieur | Longueur à vide | Raideur | Couleur |
 |---|---|---|---|---|
@@ -626,6 +641,6 @@ La compression de 8,5 mm reste inférieure aux 11 mm de la colonne B. **Commande
 
 ## Bilan
 
-Pour **5 000 carters**, l’injection du **PP** avec deux empreintes ramène le coût de la première série à **2 700 €**. L’empreinte mobile porte le noyau. Le moule finalement étudié combine éjecteurs cylindriques et tubulaires.
+Pour **5 000 carters**, l’injection du **PP** avec deux empreintes ramène le coût de la première série à **2 700 €**. La partie mobile porte le noyau. Le moule finalement étudié combine éjecteurs cylindriques et tubulaires.
 
 Le crochet en **S235 de 1 mm** est découpé en disposition verticale avec **42,894 % de perte**. La presse de **60 kN** couvre les **44,533 kN** requis. Un poste distinct assure la reprise des deux alésages Ø1 H8 avant la découpe des contours.
