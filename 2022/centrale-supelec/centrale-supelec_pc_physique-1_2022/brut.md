@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve « Capteurs photovoltaïques » dure 4 heures, calculatrice autorisée. Ses 45 questions étudient successivement la puissance d'une cellule, la séparation des charges dans une jonction PN, la transmission de la lumière à travers une couche antireflet et l'apparition de bandes d'énergie dans un potentiel périodique. Les applications numériques utilisent les constantes de l'annexe, notamment $e=1{,}62\times10^{-19}\ \mathrm C$.
@@ -13,21 +15,29 @@ L'épreuve « Capteurs photovoltaïques » dure 4 heures, calculatrice autorisé
 ### Q1
 #### Solution
 
-Pour la caractéristique à $1000\ \mathrm{W\,m^{-2}}$, on porte $P(U)=U I(U)$ en ordonnée. La puissance est nulle aux deux extrémités : le courant de court-circuit est obtenu à tension nulle, la tension à vide à courant nul. Le maximum se situe au coude de la caractéristique $I(U)$.
+Pour la caractéristique à $1000\ \mathrm{W\,m^{-2}}$, on relève $I$ sur la courbe de la figure 1 et on porte $P(U)=U I(U)$ en ordonnée. La puissance est nulle aux deux extrémités : le courant de court-circuit est obtenu à tension nulle, la tension à vide à courant nul. Elle augmente d'abord avec $U$, puis chute après le coude de la caractéristique. Voici les points tracés au voisinage du sommet.
 
 ```text
-P (W)                    point nominal
-  ↑                            ●
-1,32                          ╱ ╲
-  │                        ╱      ╲
-  │                    ╱            ╲
-  │                ╱                  ╲
-0 ●────────────────────────────┬────────●──→ U (V)
-  0                          0,47     0,60
-             Allure de P(U), non à l'échelle
+ P (W)
+ 1,35 │                    ●    ●
+ 1,34 │               ●
+ 1,33 │          ●                   ●
+ 1,32 │     ●
+ 1,31 │
+ 1,30 │●
+ 1,29 │                                   ●
+ 1,28 │
+ 1,27 │
+ 1,26 │
+ 1,25 │
+ 1,24 │                                        ●
+      └┬────┬────┬────┬────┬────┬────┬────┬────┬─→ U (V)
+     0,45 0,46 0,47 0,48 0,49 0,50 0,51 0,52 0,53
 ```
 
-Le maximum attendu est voisin de **$U_m=0{,}47\ \mathrm V$, $I_m=2{,}8\ \mathrm A$**, soit $P_m\simeq1{,}32\ \mathrm W$. Le tableau est cohérent avec un point nominal choisi au maximum de puissance : $0{,}47\times2{,}8=1{,}316$. Dans l'extraction, le tableau est lisible mais pas le tracé point par point : le schéma situe le point nominal, sans constituer une mesure indépendante de ses coordonnées.
+Le sommet du graphe est vers **$0{,}49$ à $0{,}50\ \mathrm V$**, pour **$P_m\simeq1{,}35\ \mathrm W$**. Le courant correspondant se lit sur la caractéristique, entre **$2{,}7$ et $2{,}8\ \mathrm A$**.
+
+Le point nominal donné ($0{,}47\ \mathrm V$, $2{,}8\ \mathrm A$ et $1{,}32\ \mathrm W$) se trouve près de l'optimum. Sa tension est inférieure d'environ $0{,}02\ \mathrm V$ et sa puissance d'environ $0{,}03\ \mathrm W$, soit 2 à 3 %.
 
 ### Q2
 #### Solution
@@ -38,6 +48,8 @@ $$\boxed{\eta=\frac{P_n}{\mathcal E_i S}=13{,}2\,\%}$$
 
 Environ un huitième de la puissance incidente est fourni au circuit électrique ; le reste n'est pas converti en puissance électrique utile.
 
+À titre de comparaison, un moteur de Carnot fonctionnant entre $300\ \mathrm K$ et $600\ \mathrm K$ aurait un rendement de $50\,\%$, environ quatre fois celui de cette cellule.
+
 ### Q3
 #### Solution
 
@@ -46,10 +58,10 @@ Sur le diagramme $I(U)$, le numérateur est l'aire du rectangle de sommets oppos
 ```text
  I
  Ic ●━━━━━━━━━╮············┐
-    │         ╰━━╮         ⋮
- In ├────────────● Mn      ⋮
-    │            │  ╲      ⋮
-    │            │     ╲   ⋮
+    │         ╰━━╮         ┆
+ In ├────────────● Mn      ┆
+    │            │  ╲      ┆
+    │            │     ╲   ┆
   0 └────────────┴─────────●──→ U
     0            Un        Uv
 ```
@@ -122,7 +134,7 @@ Le **pourcentage de substitution est $2{,}0\times10^{-5}\,\%$**.
 
 On suppose les accepteurs ionisés, sans compensation par des donneurs, et la mobilité des trous voisine de celle de l'annexe. Chaque bore fournit un trou ; $n_B$ étant très supérieur à la densité intrinsèque, on néglige le courant des électrons devant celui des trous. Alors
 
-$$\boxed{\gamma_{\mathrm{dopé}}\simeq e\,n_B\mu_p\simeq73\ \mathrm{S\,m^{-1}}}$$
+$$\boxed{\gamma_{\text{dopé}}\simeq e\,n_B\mu_p\simeq73\ \mathrm{S\,m^{-1}}}$$
 
 Cette conductivité est environ $1{,}7\times10^5$ fois la conductivité intrinsèque, malgré la très faible proportion de sites substitués.
 
@@ -143,12 +155,14 @@ Il s'agit de **diffusion sous l'effet des gradients de concentration** : les él
 
 Du côté N, un donneur ayant perdu un électron porte la charge fixe $+e$ ; du côté P, un accepteur ayant capté un électron porte la charge fixe $-e$. Dans l'approximation de déplétion,
 
-$$\rho(z)=
+$$
+\rho(z)=
 \begin{cases}
 -e n_P=\rho_2 & z_2<z<0,\\
 +e n_N=\rho_1 & 0<z<z_1,\\
 0 & \text{hors de la zone de déplétion}.
-\end{cases}$$
+\end{cases}
+$$
 
 ### Q15
 #### Solution
@@ -162,13 +176,15 @@ $$\boxed{n_N z_1=n_P(-z_2)}$$
 
 Les translations parallèles à la jonction laissent la distribution invariante. Les plans contenant la normale en un point sont des plans de symétrie : le champ est donc de la forme $\vec E=E(z)\vec e_z$. L'équation de Gauss donne $\mathrm dE/\mathrm dz=\rho/\varepsilon$. Sans champ appliqué, le champ est nul loin de la jonction. Il est continu en l'absence de charge surfacique :
 
-$$E(z)=
+$$
+E(z)=
 \begin{cases}
 0 & z\le z_2,\\
 -\dfrac{e n_P}{\varepsilon}(z-z_2) & z_2\le z\le0,\\
 \dfrac{e n_N}{\varepsilon}(z-z_1) & 0\le z\le z_1,\\
 0 & z\ge z_1.
-\end{cases}$$
+\end{cases}
+$$
 
 Les deux expressions en $0$ coïncident d'après Q15. **Le profil est triangulaire, négatif entre $z_2$ et $z_1$, avec son minimum en $0$.**
 
@@ -198,7 +214,7 @@ $$\boxed{w=\sqrt{\frac{2\varepsilon V_0}{e}\left(\frac{1}{n_P}+\frac{1}{n_N}\rig
 
 On prend $n_P=n_N/100=10^{22}\ \mathrm{m^{-3}}$ et $\varepsilon=11{,}8\,\varepsilon_0$. La formule précédente donne
 
-$$\boxed{w\simeq3{,}3\times10^{-7}\ \mathrm m=0{,}33\ \mathrm{\mu m}}$$
+$$\boxed{w\simeq3{,}3\times10^{-7}\ \mathrm m=0{,}33\ \mu\mathrm{m}}$$
 
 La zone de déplétion s'étend principalement du côté P, le moins dopé.
 
@@ -209,7 +225,7 @@ La zone de déplétion s'étend principalement du côté P, le moins dopé.
 
 Dans le modèle proposé, l'énergie du photon $hc/\lambda$ doit atteindre environ $eV_0$. Pour la longueur d'onde dans le vide,
 
-$$\boxed{\lambda\lesssim\lambda_{\mathrm{seuil}}=\frac{hc}{eV_0}\simeq1{,}46\ \mathrm{\mu m}}$$
+$$\boxed{\lambda\lesssim\lambda_{\mathrm{seuil}}=\frac{hc}{eV_0}\simeq1{,}46\ \mu\mathrm{m}}$$
 
 **Oui** : le visible, l'ultraviolet et une partie du proche infrarouge solaires satisfont ce critère. Les photons de plus grande longueur d'onde sont trop peu énergétiques.
 
@@ -237,32 +253,38 @@ Le champ interne va des donneurs positifs N vers les accepteurs négatifs P. L'�
 
 Les normes des vecteurs d'onde sont $n\omega/c$ dans les milieux respectifs. Les vecteurs orientés sont
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \vec k_i&=+\frac{n_v\omega}{c}\vec e_z,\\
 \vec k_r&=-\frac{n_v\omega}{c}\vec e_z,\\
 \vec k_t&=+\frac{n_s\omega}{c}\vec e_z.
-\end{aligned}$$
+\end{aligned}
+$$
 
 ### Q24
 #### Solution
 
 L'équation de Maxwell-Faraday donne $\vec B_j=\vec k_j\times\vec E_j/\omega$. Le champ complexe est $\vec B_j(z,t)=\vec B_{0j}\exp[\mathrm i(\omega t-\vec k_j\cdot z\vec e_z)]$, avec
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \vec B_{0i}&=\frac{n_v}{c}\vec e_z\times\vec E_{0i},\\
 \vec B_{0r}&=-\frac{n_v}{c}\vec e_z\times\vec E_{0r},\\
 \vec B_{0t}&=\frac{n_s}{c}\vec e_z\times\vec E_{0t}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 ### Q25
 #### Solution
 
-On projette les amplitudes électriques sur un même axe de polarisation. Les continuités à $z=0$ imposent
+À incidence normale, les champs sont transverses à l'axe $(Oz)$ et donc tangents à l'interface. On projette les amplitudes électriques sur un même axe de polarisation. Les continuités à $z=0$ imposent
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 E_{0i}+E_{0r}&=E_{0t},\\
 n_v(E_{0i}-E_{0r})&=n_s E_{0t}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 L'élimination de $E_{0t}$ donne **le coefficient en amplitude**
 
@@ -297,9 +319,16 @@ Sans onde réfléchie dans le verre, les continuités en $0$ donnent $E_{0i}=E_{
 
 $$r_{ds}\mathrm e^{-\mathrm i\varphi}=-r_{vd}.$$
 
-Les indices sont réels et $n_s\ne n_v$ : les deux coefficients ne peuvent s'annuler simultanément. Le facteur de phase vaut donc $+1$ ou $-1$. La valeur $+1$ imposerait $r_{ds}=r_{dv}$, donc $n_s=n_v$, exclu. Il reste $\mathrm e^{-\mathrm i\varphi}=-1$ et $r_{ds}=r_{vd}$. Le produit en croix donne $n_d^2=n_v n_s$. Ainsi,
+Les indices sont réels et $n_s\ne n_v$, si bien que les deux coefficients ne peuvent s'annuler simultanément. Le facteur de phase vaut donc $+1$ ou $-1$. La valeur $+1$ imposerait $r_{ds}=r_{dv}$, donc $n_s=n_v$, exclu.
 
-$$\boxed{\varphi=(2p+1)\pi,\qquad n_d=\sqrt{n_v n_s}}$$
+Il reste $\mathrm e^{-\mathrm i\varphi}=-1$ et $r_{ds}=r_{vd}$. Le produit en croix donne $n_d^2=n_v n_s$. Ainsi,
+
+$$
+\boxed{\begin{aligned}
+\varphi&=(2p+1)\pi,\\
+n_d&=\sqrt{n_v n_s}.
+\end{aligned}}
+$$
 
 Pour une épaisseur positive, $p=0,1,\ldots$ ; l'épaisseur minimale est $\lambda_0/(4n_d)$, où $\lambda_0$ est la longueur d'onde dans le vide.
 
@@ -353,17 +382,26 @@ Le membre de droite est positif ou nul. Sa nullité imposerait une fonction cons
 ### Q34
 #### Solution
 
-Dans la boîte, $\varphi''+k^2\varphi=0$, avec $k=\sqrt{2mE}/\hbar$. Le bord $x=0$ élimine le cosinus ; le bord $x=L$ impose $\sin(kL)=0$. La solution non nulle correspond à $k_n=n\pi/L$, $n\ge1$. Ainsi,
+Dans la boîte, $\varphi''+k^2\varphi=0$, avec $k=\sqrt{2mE}/\hbar$. Le bord $x=0$ élimine le cosinus. Le bord $x=L$ impose $\sin(kL)=0$.
 
-$$\boxed{k_1=\frac{\pi}{L},\qquad E_n=\frac{\hbar^2\pi^2 n^2}{2mL^2}}$$
+La solution non nulle correspond à $k_n=n\pi/L$, $n\ge1$. Ainsi,
+
+$$
+\boxed{\begin{aligned}
+k_1&=\frac{\pi}{L},\\
+E_n&=\frac{\hbar^2\pi^2 n^2}{2mL^2}.
+\end{aligned}}
+$$
 
 Comme l'intégrale de $\sin^2(k_n x)$ sur la boîte vaut $L/2$, la fonction d'onde normalisée, à une phase constante près, est
 
-$$\psi_n(x,t)=
+$$
+\psi_n(x,t)=
 \begin{cases}
 \sqrt{2/L}\,\sin(n\pi x/L)\,\mathrm e^{-\mathrm i E_n t/\hbar} & 0<x<L,\\
 0 & \text{ailleurs}.
-\end{cases}$$
+\end{cases}
+$$
 
 ### Q35
 #### Solution
@@ -373,27 +411,31 @@ Dans les unités $k_1$ et $E_1$, la parabole support est $E/E_1=(k/k_1)^2$. **Se
 ```text
 E/E1
  9 │              ●
- 8 │
- 7 │
- 6 │
- 5 │
+ 8 │             ·
+ 7 │            ·
+ 6 │           ·
+ 5 │          ·
  4 │         ●
- 3 │
- 2 │
- 1 │    ●
+ 3 │       ··
+ 2 │      ·
+ 1 │   ·●·
  0 └────┬────┬────┬──→ k/k1
    0    1    2    3
 ```
 
+Les pointillés représentent la parabole de dispersion. Les points pleins marquent les trois niveaux quantifiés.
+
 ### Q36
 #### Solution
 
-Pour $L=1\ \mathrm{\mu m}$, le niveau fondamental et l'échelle d'énergie thermique valent respectivement
+Pour $L=1\ \mu\mathrm{m}$, le niveau fondamental et l'échelle d'énergie thermique valent respectivement
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 E_1&=\frac{h^2}{8mL^2}\simeq3{,}7\times10^{-7}\ \mathrm{eV},\\
 k_B T&\simeq2{,}6\times10^{-2}\ \mathrm{eV}\qquad(T=300\ \mathrm K).
-\end{aligned}$$
+\end{aligned}
+$$
 
 Les premiers niveaux sont très serrés à l'échelle thermique. Plus généralement $E_{n+1}-E_n=(2n+1)E_1$ ; à énergie fixée, cet écart tend vers zéro lorsque $L$ augmente. C'est un **quasi-continuum**, et non un spectre rigoureusement continu à $L$ fini.
 
@@ -418,23 +460,32 @@ Les cuvettes représentent **l'attraction des électrons au voisinage des cœurs
 
 Sur un palier de potentiel $V$, l'équation stationnaire donne $\varphi''+[2m(E-V)/\hbar^2]\varphi=0$. Pour $E>V_0$, les deux nombres d'onde sont réels positifs :
 
-$$\boxed{k=\frac{\sqrt{2mE}}{\hbar},\qquad K=\frac{\sqrt{2m(E-V_0)}}{\hbar}}$$
+$$
+\boxed{\begin{aligned}
+k&=\frac{\sqrt{2mE}}{\hbar},\\
+K&=\frac{\sqrt{2m(E-V_0)}}{\hbar}.
+\end{aligned}}
+$$
 
 Les solutions sur les paliers bas et haut de la maille $n$ sont respectivement $A_n\mathrm e^{-\mathrm ikx}+B_n\mathrm e^{\mathrm ikx}$ et $C_n\mathrm e^{-\mathrm iKx}+D_n\mathrm e^{\mathrm iKx}$, sommes des deux solutions indépendantes de chaque équation.
 
 ### Q40
 #### Solution
 
-À un saut fini de potentiel, **$\varphi$ et $\varphi'$ sont continues**. On écrit les raccordements en $0$ et $a$ pour la maille d'origine ; pour une maille $n$ quelconque, on prend $2na$ comme origine de phase commune aux ondes intervenant dans ces deux raccordements. En divisant les équations de dérivées par $-\mathrm i$, on obtient
+À un saut fini de potentiel, **$\varphi$ et $\varphi'$ sont continues**. On écrit les raccordements en $0$ et $a$ pour la maille d'origine.
 
-$$\begin{aligned}
+Pour une maille $n$ quelconque, on prend $2na$ comme origine de phase commune aux ondes intervenant dans ces deux raccordements. En divisant les équations de dérivées par $-\mathrm i$, on obtient
+
+$$
+\begin{aligned}
 A_n+B_n&=C_n+D_n,\\
 A_{n+1}\mathrm e^{-\mathrm ika}+B_{n+1}\mathrm e^{\mathrm ika}
  &= C_n\mathrm e^{-\mathrm iKa}+D_n\mathrm e^{\mathrm iKa},\\
 k(A_n-B_n)&=K(C_n-D_n),\\
 k(A_{n+1}\mathrm e^{-\mathrm ika}-B_{n+1}\mathrm e^{\mathrm ika})
  &=K(C_n\mathrm e^{-\mathrm iKa}-D_n\mathrm e^{\mathrm iKa}).
-\end{aligned}$$
+\end{aligned}
+$$
 
 C'est le système demandé, une fois les seconds membres ramenés à gauche. Avec les amplitudes de Q39 en coordonnées absolues, il faut conserver les facteurs de phase en $2na$ avant ce changement d'origine.
 
@@ -448,7 +499,42 @@ $$\boxed{F_\alpha(u)=\cos u\cos(\alpha u)-\tfrac12(\alpha+\alpha^{-1})\sin u\sin
 ### Q42
 #### Solution
 
-On trace les horizontales $F=\pm1$, puis on reporte verticalement les intersections sur la parabole $E=E_*u^2$, avec $E_*=\hbar^2/(2ma^2)$. **Sont permises les portions pour lesquelles $|F|\le1$**, bornes incluses. Pour $\alpha=0{,}2$, on peut reconstruire le tracé avec $F(u)=1{,}8\cos(1{,}2u)-0{,}8\cos(0{,}8u)$. Les intervalles à conserver sur la partie représentée sont, à l'arrondi près :
+On trace les horizontales $F=\pm1$, puis on reporte verticalement les intersections sur la parabole $E=E_*u^2$, avec $E_*=\hbar^2/(2ma^2)$. **Sont permises les portions pour lesquelles $|F|\le1$**, bornes incluses. Pour $\alpha=0{,}2$, on peut reconstruire le tracé avec $F(u)=1{,}8\cos(1{,}2u)-0{,}8\cos(0{,}8u)$. Les traits verticaux reportent les frontières sur le graphe des énergies. Les points pleins indiquent les portions permises et les cercles les portions interdites.
+
+```text
+Fα(u)
+   3 │        ┆     ┆   ┆        ┆  ┆         ┆   ┆
+ 2,5 │        ┆     ┆   ┆        ┆  ┆         ┆   ┆
+   2 │        ┆     ┆   ┆ ○○○○○○ ┆  ┆         ┆   ┆
+ 1,5 │        ┆     ┆   ┆○      ○┆  ┆         ┆   ┆○
+   1 │●●●─────┼─────┼───●────────●──┼─────────┼───●─
+ 0,5 │   ●●   ┆     ┆  ●┆        ┆● ┆         ┆  ●┆
+   0 │     ●  ┆     ┆ ● ┆        ┆ ●┆         ┆ ● ┆
+−0,5 │      ● ┆     ┆●  ┆        ┆  ┆         ┆●  ┆
+  −1 │───────●●─────●───┼────────┼──●─────────●───┼─
+−1,5 │        ┆○○○○○┆   ┆        ┆  ┆○       ○┆   ┆
+  −2 │        ┆     ┆   ┆        ┆  ┆ ○○    ○ ┆   ┆
+−2,5 │        ┆     ┆   ┆        ┆  ┆   ○○○○  ┆   ┆
+  −3 │        ┆     ┆   ┆        ┆  ┆         ┆   ┆
+     │        ┆     ┆   ┆        ┆  ┆         ┆   ┆
+E/E*
+ 100 │        ┆     ┆   ┆        ┆  ┆         ┆   ┆○
+  90 │        ┆     ┆   ┆        ┆  ┆         ┆ ●●●
+  80 │        ┆     ┆   ┆        ┆  ┆        ○●●  ┆
+  70 │        ┆     ┆   ┆        ┆  ┆      ○○ ┆   ┆
+  60 │        ┆     ┆   ┆        ┆  ┆   ○○○   ┆   ┆
+  50 │        ┆     ┆   ┆        ┆  ●○○○      ┆   ┆
+  40 │        ┆     ┆   ┆        ●●●┆         ┆   ┆
+  30 │        ┆     ┆   ┆    ○○○○┆  ┆         ┆   ┆
+  20 │        ┆     ┆   ●○○○○    ┆  ┆         ┆   ┆
+  10 │        ┆  ○○○●●●●┆        ┆  ┆         ┆   ┆
+   0 │●●●●●●●●●○○   ┆   ┆        ┆  ┆         ┆   ┆
+     └┬────────┬────────┬────────┬────────┬────────┬→ u
+      0        2        4        6        8        10
+      ●●●●●●●●●○○○○○●●●●●○○○○○○○○●●●●○○○○○○○○○●●●●●○
+```
+
+Les intervalles permis de la figure sont donnés ci-dessous, à l'arrondi près. L'origine est le point limite du tracé. L'étude de Q39 suppose une énergie $E>V_0$.
 
 | $u=ka$ permis entre 0 et 10 | $E/E_*$ permis |
 |---|---|
@@ -471,7 +557,9 @@ La condition $|F_1|\le1$ est vérifiée partout. **Toutes les bandes interdites 
 ### Q44
 #### Solution
 
-Pour la première bande interdite du diagramme à $\alpha=0{,}2$, les abscisses des bords sont les deux premières racines positives de $F(u)=-1$ : $u_-\simeq1{,}7145$ et $u_+\simeq3{,}0173$. Avec $a=0{,}27\ \mathrm{nm}$, l'échelle $E_*$ vaut environ $0{,}52\ \mathrm{eV}$. La largeur est
+Pour la première bande interdite du diagramme à $\alpha=0{,}2$, les abscisses des bords sont les deux premières racines positives de $F(u)=-1$. On trouve $u_-\simeq1{,}7145$ et $u_+\simeq3{,}0173$.
+
+Avec $a=0{,}27\ \mathrm{nm}$, l'échelle $E_*$ vaut environ $0{,}52\ \mathrm{eV}$. La largeur est
 
 $$\boxed{\Delta E=\frac{\hbar^2}{2ma^2}(u_+^2-u_-^2)\simeq3{,}2\ \mathrm{eV}}$$
 

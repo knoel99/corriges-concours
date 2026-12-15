@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment passer des watts de lumière reçus aux watts électriques mesurés aux bornes d'une cellule ? L'épreuve aborde la question à quatre échelles :
@@ -32,21 +34,33 @@ Une cellule n'impose à elle seule ni son courant ni sa tension : elle impose un
 
 #### Solution
 
-À chaque abscisse $U$ de la caractéristique à $1000\ \mathrm{W\,m^{-2}}$, on associe l'ordonnée $P=UI(U)$. Au début, le courant change peu et la puissance augmente avec la tension. En fin de courbe, le courant s'effondre : la puissance revient à zéro à $U_v$. C'est donc le sommet de $P(U)$ qu'il faut chercher, non le maximum de $I(U)$.
+À chaque abscisse $U$ de la caractéristique à $1000\ \mathrm{W\,m^{-2}}$, on associe l'ordonnée $P=UI(U)$. Au début, le courant change peu et la puissance augmente avec la tension. En fin de courbe, le courant s'effondre et la puissance revient à zéro à $U_v$.
+
+En resserrant le relevé autour du coude de la caractéristique, on lit par exemple $2{,}76\ \mathrm A$ à $0{,}49\ \mathrm V$ et $2{,}70\ \mathrm A$ à $0{,}50\ \mathrm V$. On obtient des puissances voisines de $1{,}35\ \mathrm W$ et le tracé suivant.
 
 ```text
-P
-↑                            M : voisinage du sommet
-│                            ●
-│                         ╱     ╲
-│                      ╱           ╲
-│                   ╱                 ╲
-O────────────────────────────┬─────────●──→ U
-0                         U nominal    Uv
-                 Schéma de construction
+ P (W)
+ 1,35 │                    ●    ●
+ 1,34 │               ●
+ 1,33 │          ●                   ●
+ 1,32 │     ●
+ 1,31 │
+ 1,30 │●
+ 1,29 │                                   ●
+ 1,28 │
+ 1,27 │
+ 1,26 │
+ 1,25 │
+ 1,24 │                                        ●
+      └┬────┬────┬────┬────┬────┬────┬────┬────┬─→ U (V)
+     0,45 0,46 0,47 0,48 0,49 0,50 0,51 0,52 0,53
 ```
 
-Le tableau situe le point nominal à **$0{,}47\ \mathrm V$ et $2{,}8\ \mathrm A$**. Son produit $U_n I_n=1{,}316\ \mathrm W$ reproduit la puissance nominale annoncée. Ce sont les valeurs attendues au voisinage du sommet, soit **$P_m\simeq1{,}32\ \mathrm W$**. Le choix du régime nominal correspond donc au fonctionnement recherché pour extraire le plus de puissance. Le tracé expérimental n'étant pas exploitable point par point dans l'extraction, on ne peut pas chiffrer un écart indépendant entre lecture graphique et tableau.
+Le sommet de $P(U)$ est vers **$0{,}49$ à $0{,}50\ \mathrm V$**. En reportant cette tension sur la caractéristique, on trouve **$2{,}7$ à $2{,}8\ \mathrm A$**, pour une puissance maximale d'environ **$1{,}35\ \mathrm W$**.
+
+Le tableau situe le point nominal à $0{,}47\ \mathrm V$ et $2{,}8\ \mathrm A$. Le produit $U_n I_n=1{,}316\ \mathrm W$ reproduit la puissance nominale annoncée.
+
+Le point nominal est proche du sommet. La tension lue au sommet est supérieure d'environ $0{,}02\ \mathrm V$ et la puissance d'environ $0{,}03\ \mathrm W$, soit 2 à 3 %.
 
 > [!METHODE]
 > Autre construction sur le graphe d'origine : les points de puissance constante sont sur une hyperbole $I=P/U$. Augmenter $P$ jusqu'à la dernière hyperbole qui touche la caractéristique. Au contact régulier, la pente vaut $-I/U$.
@@ -59,13 +73,21 @@ Le tableau situe le point nominal à **$0{,}47\ \mathrm V$ et $2{,}8\ \mathrm A$
 
 La puissance d'entrée n'est pas $1000\ \mathrm W$ : ce nombre se rapporte à un mètre carré. Or il y a $10^4\ \mathrm{cm^2}$ dans $1\ \mathrm{m^2}$. La cellule reçoit donc
 
-$$P_{\mathrm{reçue}}=\mathcal E_i S=1000\times10^{-2}\ \mathrm W=10\ \mathrm W.$$
+$$
+\begin{aligned}
+P_{\text{reçue}}&=\mathcal E_i S\\
+&=1000\times10^{-2}\ \mathrm W\\
+&=10\ \mathrm W.
+\end{aligned}
+$$
 
 La puissance utile est la puissance électrique au point nominal :
 
-$$\boxed{\eta=\frac{P_n}{P_{\mathrm{reçue}}}=0{,}132=13{,}2\,\%}$$
+$$\boxed{\eta=\frac{P_n}{P_{\text{reçue}}}\simeq13{,}2\,\%}$$
 
 Sur les $10\ \mathrm W$ incidents, $1{,}32\ \mathrm W$ sont disponibles au récepteur. Le reste inclut notamment la lumière réfléchie et l'énergie qui ne peut pas être extraite des porteurs sous forme de travail électrique. Le bilan seul ne permet pas de répartir ces pertes.
+
+À titre de comparaison, le rendement d'un moteur de Carnot entre une source froide à $300\ \mathrm K$ et une source chaude à $600\ \mathrm K$ vaut $1-300/600=50\,\%$, environ quatre fois celui de cette cellule.
 
 ### Q3
 > [!INDICATION]
@@ -78,10 +100,10 @@ Pour le point nominal $M_n$, on abaisse deux projections sur les axes. Le rectan
 ```text
  I
  Ic ●━━━━━━━━━╮············┐ (Uv,Ic)
-    │         ╰━━╮         ⋮
- In ├────────────● Mn      ⋮
-    │            │  ╲      ⋮
-    │            │     ╲   ⋮
+    │         ╰━━╮         ┆
+ In ├────────────● Mn      ┆
+    │            │  ╲      ┆
+    │            │     ╲   ┆
   0 └────────────┴─────────●──→ U
     0            Un        Uv
 ```
@@ -134,7 +156,12 @@ $$0=-e\vec E-\frac{m}{\tau}\vec v.$$
 
 En isolant la vitesse, puis en utilisant la **définition donnée dans le sujet**, on obtient
 
-$$\boxed{\vec v=-\frac{e\tau}{m}\vec E,\qquad \mu_e=-\frac{e\tau}{m}}$$
+$$
+\boxed{\begin{aligned}
+\vec v&=-\frac{e\tau}{m}\vec E,\\
+\mu_e&=-\frac{e\tau}{m}.
+\end{aligned}}
+$$
 
 > [!PIEGE]
 > Une autre convention courante écrit $\vec v=-|\mu_e|\vec E$ avec une mobilité tabulée positive. Ici la définition ne comporte pas ce signe moins : c'est donc $\mu_e$ qui est négative. L'annexe fournit bien $|\mu_e|$.
@@ -218,7 +245,7 @@ C'est environ un site sur cinq millions, soit **$2{,}0\times10^{-5}\,\%$**. Le f
 
 On estime la conductivité à température ambiante en supposant les accepteurs ionisés et le dopage non compensé. On compte alors environ **un trou par bore**. La densité $10^{22}\ \mathrm{m^{-3}}$ dépasse de près de six ordres de grandeur la densité intrinsèque : on néglige la contribution des électrons, minoritaires. Enfin, faute de mobilité spécifique au matériau dopé, on utilise celle des trous de l'annexe.
 
-$$\boxed{\gamma_{\mathrm{dopé}}\simeq e n_B\mu_p\simeq73\ \mathrm{S\,m^{-1}}}$$
+$$\boxed{\gamma_{\text{dopé}}\simeq e n_B\mu_p\simeq73\ \mathrm{S\,m^{-1}}}$$
 
 Le rapport à $4{,}3\times10^{-4}\ \mathrm{S\,m^{-1}}$ est proche de $1{,}7\times10^5$. On comprend ainsi pourquoi le dopage est efficace : le bore est rare **par rapport aux atomes du réseau**, mais abondant **par rapport aux porteurs intrinsèques**. Le résultat est une estimation, notamment parce que la mobilité peut changer avec le dopage.
 
@@ -252,10 +279,12 @@ Les dopants ionisés, eux, ne suivent pas ces mouvements. Ils forment la charge 
 
 Un donneur qui a cédé un électron est un ion positif fixe. Il y en a $n_N$ par unité de volume dans la partie désertée du côté N. Un accepteur qui a reçu un électron est un ion négatif fixe, à la densité $n_P$ dans la partie désertée du côté P. Donc :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \rho_1&=+e n_N &&(0<z<z_1),\\
 \rho_2&=-e n_P &&(z_2<z<0).
-\end{aligned}$$
+\end{aligned}
+$$
 
 En dehors de ces deux tranches, on prend **$\rho=0$** : cela signifie que les charges s'y compensent, non qu'il n'y existe aucun porteur.
 
@@ -291,13 +320,15 @@ $$\frac{\mathrm dE}{\mathrm dz}=\frac{\rho(z)}{\varepsilon}.$$
 
 Le champ est constant hors de la zone chargée et on le prend nul loin de la jonction, sans champ extérieur imposé. Il est continu aux bords et à la jonction, car il n'y a pas de nappe de charge singulière. L'intégration donne
 
-$$E(z)=
+$$
+E(z)=
 \begin{cases}
 0 & z<z_2,\\
 -e n_P(z-z_2)/\varepsilon & z_2\le z\le0,\\
 e n_N(z-z_1)/\varepsilon & 0\le z\le z_1,\\
 0 & z>z_1.
-\end{cases}$$
+\end{cases}
+$$
 
 En allant de P vers N, le graphe **descend linéairement** de zéro à une valeur négative, puis **remonte linéairement** à zéro. Q15 garantit le raccord en $0$. Le sens négatif était prévisible : le champ va des ions positifs du côté N vers les ions négatifs du côté P.
 
@@ -355,9 +386,9 @@ $$\boxed{w=\sqrt{\frac{2\varepsilon V_0}{e}\left(\frac1{n_N}+\frac1{n_P}\right)}
 
 On a $n_P=10^{22}\ \mathrm{m^{-3}}$. C'est donc $1/n_P$ qui domine dans la somme des inverses. La permittivité à employer n'est pas $\varepsilon_0$ mais $11{,}8\,\varepsilon_0\simeq1{,}04\times10^{-10}\ \mathrm{F\,m^{-1}}$. La substitution dans Q19 donne $w^2\simeq1{,}09\times10^{-13}\ \mathrm{m^2}$, d'où
 
-$$\boxed{w\simeq0{,}33\ \mathrm{\mu m}}$$
+$$\boxed{w\simeq0{,}33\ \mu\mathrm{m}}$$
 
-Contrôle géométrique : Q15 impose $-z_2=100 z_1$, si bien que $z_1=w/101\simeq3{,}3\ \mathrm{nm}$. Seule cette petite partie de $w$ se trouve dans la couche N de surface, dont l'épaisseur annoncée est de l'ordre de $0{,}5\ \mathrm{\mu m}$.
+Contrôle géométrique : Q15 impose $-z_2=100 z_1$, si bien que $z_1=w/101\simeq3{,}3\ \mathrm{nm}$. Seule cette petite partie de $w$ se trouve dans la couche N de surface, dont l'épaisseur annoncée est de l'ordre de $0{,}5\ \mu\mathrm{m}$.
 
 ## II.D – Effet photovoltaïque
 
@@ -371,7 +402,7 @@ Une charge de valeur absolue $e$ qui franchit une différence de potentiel de va
 
 $$\lambda\lesssim\frac{hc}{eV_0}.$$
 
-Pour $V_0=0{,}84\ \mathrm V$, on trouve **$\lambda_{\mathrm{seuil}}\simeq1{,}46\ \mathrm{\mu m}$**. Les photons de longueur d'onde *inférieure* au seuil sont assez énergétiques. La jonction convient donc à une part importante du rayonnement solaire : tout le visible est du bon côté du seuil, ainsi qu'une partie du rayonnement infrarouge.
+Pour $V_0=0{,}84\ \mathrm V$, on trouve **$\lambda_{\mathrm{seuil}}\simeq1{,}46\ \mu\mathrm{m}$**. Les photons de longueur d'onde *inférieure* au seuil sont assez énergétiques. La jonction convient donc à une part importante du rayonnement solaire : tout le visible est du bon côté du seuil, ainsi qu'une partie du rayonnement infrarouge.
 
 > [!PIEGE]
 > Le seuil est ici une estimation fondée sur l'hypothèse explicite de l'énoncé. La tension interne d'une jonction et la largeur de bande interdite d'un semi-conducteur ne sont pas, en général, une seule et même grandeur.
@@ -416,11 +447,13 @@ On ne modifie plus la collecte électrique : on cherche maintenant à faire entr
 
 Dans un milieu d'indice $n$, la vitesse de phase est $c/n$ et le nombre d'onde est $n\omega/c$. Les ondes incidente et réfléchie sont toutes deux dans le verre. L'onde transmise se trouve dans le silicium. Avec l'axe orienté du verre vers le silicium :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \vec k_i&=(n_v\omega/c)\vec e_z,\\
 \vec k_r&=-(n_v\omega/c)\vec e_z,\\
 \vec k_t&=(n_s\omega/c)\vec e_z.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Ainsi, dans l'exponentielle $\mathrm e^{\mathrm i(\omega t+k_r z)}$ de l'énoncé, $k_r$ est bien **la norme positive**. Le signe de propagation vers les $z$ décroissants est déjà indiqué par le signe $+$ devant $k_rz$.
 
@@ -432,19 +465,23 @@ Ainsi, dans l'exponentielle $\mathrm e^{\mathrm i(\omega t+k_r z)}$ de l'énonc�
 
 Avec la phase $\omega t-\vec k\cdot\vec r$, le rotationnel fait intervenir $-\mathrm i\vec k\times$ et la dérivation temporelle $\mathrm i\omega$. L'équation $\operatorname{rot}\vec E=-\partial\vec B/\partial t$ donne donc $\vec B=(\vec k/\omega)\times\vec E$. Le champ magnétique porte la même phase que le champ électrique de l'onde correspondante :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \vec B_i(z,t)&=\vec B_{0i}\mathrm e^{\mathrm i(\omega t-k_i z)},\\
 \vec B_r(z,t)&=\vec B_{0r}\mathrm e^{\mathrm i(\omega t+k_r z)},\\
 \vec B_t(z,t)&=\vec B_{0t}\mathrm e^{\mathrm i(\omega t-k_t z)}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Les amplitudes sont
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \vec B_{0i}&=(n_v/c)\vec e_z\times\vec E_{0i},\\
 \vec B_{0r}&=-(n_v/c)\vec e_z\times\vec E_{0r},\\
 \vec B_{0t}&=(n_s/c)\vec e_z\times\vec E_{0t}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 > [!METHODE]
 > Pour vérifier le signe, le vecteur de Poynting d'une onde progressive doit pointer dans sa direction de propagation. Garder la même relation entre les directions de $\vec E$ et $\vec B$ après avoir retourné $\vec k$ donnerait le mauvais sens du flux.
@@ -461,7 +498,13 @@ $$n_v(E_{0i}-E_{0r})=n_s E_{0t}.$$
 
 En substituant la première équation dans la seconde, le coefficient de $E_{0r}$ est $n_v+n_s$. On trouve
 
-$$\boxed{r=\frac{E_{0r}}{E_{0i}}=\frac{n_v-n_s}{n_v+n_s}=r_{vs}}$$
+$$
+\boxed{\begin{aligned}
+r&=\frac{E_{0r}}{E_{0i}}\\
+&=\frac{n_v-n_s}{n_v+n_s}\\
+&=r_{vs}.
+\end{aligned}}
+$$
 
 Ici $r<0$ : le champ électrique réfléchi au plan de l'interface est en opposition de phase avec le champ incident. Cela ne signifie pas que l'énergie réfléchie soit négative.
 
@@ -509,10 +552,12 @@ Le signe moins est lié à la convention temporelle $\mathrm e^{+\mathrm i\omega
 
 Au plan $z=0$, le verre ne contient que l'onde incidente, mais **deux ondes** existent dans le dépôt. En projection sur l'axe de polarisation, les deux conditions sont
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 E_{0i}&=E_{01}+E_{02},\\
 n_v E_{0i}&=n_d(E_{01}-E_{02}).
-\end{aligned}$$
+\end{aligned}
+$$
 
 Il en résulte $E_{02}=(n_d-n_v)E_{01}/(n_d+n_v)$. L'égalité avec l'amplitude imposée par la seconde interface donne
 
@@ -525,7 +570,12 @@ Comme $n_v\ne n_s$, on ne peut annuler simultanément les deux coefficients. L'e
 
 Les deux conditions, d'amplitude et de phase, sont donc
 
-$$\boxed{n_d=\sqrt{n_v n_s},\qquad \varphi=(2p+1)\pi}$$
+$$
+\boxed{\begin{aligned}
+n_d&=\sqrt{n_v n_s},\\
+\varphi&=(2p+1)\pi.
+\end{aligned}}
+$$
 
 Avec $\omega=2\pi c/\lambda_0$, cela correspond à $n_d e=(2p+1)\lambda_0/4$. Le choix le plus mince est $p=0$ : à $600\ \mathrm{nm}$, il faudrait un indice voisin de $2{,}45$ et une épaisseur d'environ $61\ \mathrm{nm}$.
 
@@ -584,8 +634,10 @@ La dispersion de l'onde de matière est donc la traduction de la relation classi
 
 Après division sur les régions où le produit est non nul, les deux membres deviennent
 
-$$\mathrm i\hbar\,\frac{\chi'(t)}{\chi(t)}
-=-\frac{\hbar^2}{2m}\frac{\varphi''(x)}{\varphi(x)}+V(x).$$
+$$
+\mathrm i\hbar\,\frac{\chi'(t)}{\chi(t)}
+=-\frac{\hbar^2}{2m}\frac{\varphi''(x)}{\varphi(x)}+V(x).
+$$
 
 Pour un potentiel indépendant du temps, on peut changer $t$ sans modifier le membre de droite, et changer $x$ sans modifier celui de gauche. Les deux membres valent donc une même constante $E$. L'équation temporelle a pour solution $\chi(t)=\chi(0)\mathrm e^{-\mathrm iEt/\hbar}$ : la pulsation $E/\hbar$ identifie la constante à l'énergie. L'amplitude spatiale vérifie
 
@@ -617,20 +669,26 @@ Le dénominateur est strictement positif pour un état physique. Le numérateur 
 
 #### Solution
 
-Pour $E>0$, la solution de l'équation spatiale dans la boîte est une combinaison de $\cos(kx)$ et de $\sin(kx)$, où $k=\sqrt{2mE}/\hbar$. L'annulation à gauche élimine le cosinus. L'annulation à droite donne $kL=n\pi$. La valeur $n=0$ donnerait la fonction nulle ; un $n$ négatif ne ferait que changer le signe du sinus. Il suffit donc de prendre $n=1,2,\ldots$.
+Pour $E>0$, la solution de l'équation spatiale dans la boîte est une combinaison de $\cos(kx)$ et de $\sin(kx)$, où $k=\sqrt{2mE}/\hbar$. L'annulation à gauche élimine le cosinus. L'annulation à droite donne $kL=n\pi$.
 
-$$\begin{aligned}
+La valeur $n=0$ donnerait la fonction nulle. Un $n$ négatif ne ferait que changer le signe du sinus. Il suffit donc de prendre $n=1,2,\ldots$.
+
+$$
+\begin{aligned}
 k_n&=\frac{n\pi}{L}=n k_1,\\
 E_n&=\frac{\hbar^2 k_n^2}{2m}=\frac{n^2 h^2}{8mL^2}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Pour normaliser, on impose une probabilité de présence totale égale à 1. Comme $\int_0^L\sin^2(n\pi x/L)\,\mathrm dx=L/2$, le module du préfacteur vaut $\sqrt{2/L}$. On peut le choisir réel positif :
 
-$$\psi_n(x,t)=
+$$
+\psi_n(x,t)=
 \begin{cases}
 \sqrt{2/L}\,\sin(n\pi x/L)\mathrm e^{-\mathrm i E_n t/\hbar} & 0<x<L,\\
 0 & \text{ailleurs}.
-\end{cases}$$
+\end{cases}
+$$
 
 > [!PIEGE]
 > La longueur $L$ contient un nombre entier de **demi**-longueurs d'onde. Imposer un nombre entier de longueurs d'onde reviendrait à utiliser d'autres conditions aux limites et éliminerait à tort le fondamental.
@@ -646,19 +704,19 @@ On prend pour unité d'abscisse $k_1=\pi/L$ et pour unité d'ordonnée $E_1=h^2/
 ```text
 E/E1
  9 │              ●  n = 3
- 8 │
- 7 │
- 6 │
- 5 │
+ 8 │             ·
+ 7 │            ·
+ 6 │           ·
+ 5 │          ·
  4 │         ●  n = 2
- 3 │
- 2 │
- 1 │    ●  n = 1
+ 3 │       ··
+ 2 │      ·
+ 1 │   ·●·       n = 1
  0 └────┬────┬────┬──→ k/k1
    0    1    2    3
 ```
 
-On peut esquisser la parabole comme guide visuel, mais **les états sont les points**. En particulier, son sommet $(0,0)$ n'est pas un état de la boîte.
+Les pointillés représentent la parabole de dispersion. **Les états sont les points pleins.** En particulier, le sommet $(0,0)$ de la parabole n'est pas un état de la boîte.
 
 ### Q36
 > [!INDICATION]
@@ -674,7 +732,9 @@ L'échelle thermique, à un facteur numérique d'ordre un près, est
 
 $$k_B T\simeq2{,}6\times10^{-2}\ \mathrm{eV}.$$
 
-Elle est près de $7\times10^4$ fois supérieure au fondamental. Pour préciser la comparaison, le pas entre deux niveaux vaut $(2n+1)E_1$, **et non $E_1$ pour tout $n$**. Près d'une énergie $E_n$ de l'ordre de $k_B T$, on a ici $n$ de l'ordre de $260$ : le pas n'est encore que de l'ordre de $2\times10^{-4}\ \mathrm{eV}$.
+Elle est près de $7\times10^4$ fois supérieure au fondamental. Le pas entre deux niveaux successifs dépend de $n$ et vaut $(2n+1)E_1$.
+
+Près d'une énergie $E_n$ de l'ordre de $k_B T$, le rang $n$ est de l'ordre de $260$ et le pas vaut environ $2\times10^{-4}\ \mathrm{eV}$.
 
 À énergie donnée, augmenter $L$ fait croître $n$ proportionnellement à $L$ alors que $E_1$ décroît comme $L^{-2}$. Le pas décroît donc comme $L^{-1}$. C'est en ce sens que les niveaux très denses peuvent être traités comme un **quasi-continuum**.
 
@@ -684,7 +744,9 @@ Elle est près de $7\times10^4$ fois supérieure au fondamental. Pour préciser 
 
 #### Solution
 
-L'énoncé prescrit la densité **linéique** $N_0^{1/3}$. La boîte contient donc environ $N=L N_0^{1/3}$ électrons. Au zéro absolu, on remplit d'abord $n=1$ avec deux électrons de spins opposés, puis $n=2$, etc. Pour $N$ entier, le plus haut niveau occupé porte le numéro $\lceil N/2\rceil$ ; si $N$ est impair, ce dernier niveau ne contient qu'un électron.
+L'énoncé prescrit la densité **linéique** $N_0^{1/3}$. La boîte contient donc environ $N=L N_0^{1/3}$ électrons. Au zéro absolu, on remplit d'abord $n=1$ avec deux électrons de spins opposés, puis $n=2$, etc.
+
+Pour $N$ entier, le plus haut niveau occupé porte le numéro $\lceil N/2\rceil$. Si $N$ est impair, ce dernier niveau ne contient qu'un électron.
 
 À la précision de l'estimation de $N$,
 
@@ -714,20 +776,24 @@ Les minima modélisent les régions où l'électron est attiré par les cœurs i
 
 L'équation spatiale s'écrit $\varphi''+[2m(E-V)/\hbar^2]\varphi=0$. Sous l'hypothèse $E>V_0$, la quantité entre crochets est positive sur **les deux** paliers. Les solutions sont donc oscillantes, y compris sur le palier haut. Les nombres d'onde sont
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 k&=\sqrt{2mE}/\hbar &&(V=0),\\
 K&=\sqrt{2m(E-V_0)}/\hbar &&(V=V_0).
-\end{aligned}$$
+\end{aligned}
+$$
 
 La solution générale est une superposition de deux ondes de sens opposés. Avec les intervalles de la maille $n$ :
 
-$$\varphi(x)=
+$$
+\varphi(x)=
 \begin{cases}
 A_n\mathrm e^{-\mathrm ikx}+B_n\mathrm e^{\mathrm ikx}
  & (2n-1)a<x<2na,\\
 C_n\mathrm e^{-\mathrm iKx}+D_n\mathrm e^{\mathrm iKx}
  & 2na<x<(2n+1)a.
-\end{cases}$$
+\end{cases}
+$$
 
 Ici $V_0$ est une **énergie potentielle**. Malgré l'identité de notation, il ne s'agit plus de la tension de jonction de la partie II.
 
@@ -744,19 +810,23 @@ Un saut **fini** de potentiel n'impose pas l'annulation de l'onde. La fonction $
 
 Prenons comme coordonnée locale $\xi=x-2na$. Les deux raccordements ont lieu à $\xi=0$ et $\xi=a$. En notant les amplitudes par rapport à cette origine, la continuité des valeurs donne
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 A_n+B_n&=C_n+D_n,\\
 A_{n+1}\mathrm e^{-\mathrm ika}+B_{n+1}\mathrm e^{\mathrm ika}
  &=C_n\mathrm e^{-\mathrm iKa}+D_n\mathrm e^{\mathrm iKa}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Pour les dérivées, chaque exponentielle fournit son propre facteur $-\mathrm ik$, $+\mathrm ik$, $-\mathrm iK$ ou $+\mathrm iK$. On simplifie les équations par $-\mathrm i$ :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 k(A_n-B_n)&=K(C_n-D_n),\\
 k(A_{n+1}\mathrm e^{-\mathrm ika}-B_{n+1}\mathrm e^{\mathrm ika})
  &=K(C_n\mathrm e^{-\mathrm iKa}-D_n\mathrm e^{\mathrm iKa}).
-\end{aligned}$$
+\end{aligned}
+$$
 
 En ramenant tout à gauche, on retrouve les quatre lignes du sujet. **Précision de notation :** avec les coefficients absolus de Q39, ceci est littéral pour $n=0$. Pour une maille choisie $n\ne0$, écrire par exemple $A_j\mathrm e^{-\mathrm ikx}=(A_j\mathrm e^{-2\mathrm i nka})\mathrm e^{-\mathrm ik\xi}$ pour $j=n,n+1$ montre quelle phase a été absorbée dans chacun des coefficients. Il faut utiliser la même origine aux deux interfaces considérées.
 
@@ -789,11 +859,46 @@ Posons $u=ka$ et utilisons $E_*=\hbar^2/(2ma^2)$ comme unité d'énergie. La pro
 2. À chaque changement entre portion permise et portion interdite, descendre une verticale jusqu'au graphe inférieur.
 3. Conserver sur la parabole $E/E_*=u^2$ les arcs ayant une abscisse permise. Projeter leurs extrémités horizontalement sur l'axe de $E$ pour y distinguer les bandes. **Les points d'égalité sont permis.**
 
-Le tracé extrait peut être reconstruit sans lecture incertaine : pour $\alpha=0{,}2$, les formules de produit trigonométrique donnent
+On peut vérifier numériquement la lecture de la figure A. Pour $\alpha=0{,}2$, les formules de produit trigonométrique donnent
 
 $$F(u)=1{,}8\cos(1{,}2u)-0{,}8\cos(0{,}8u).$$
 
-En cherchant numériquement les intersections avec les deux horizontales, on obtient la complétion suivante pour $0\le u\le10$. Les bornes du tableau sont arrondies.
+Les traits verticaux du tracé reportent les intersections avec les deux horizontales. Les points pleins signalent les portions permises et les cercles les portions interdites. La rangée du bas reporte ces portions sur l'axe de $u$.
+
+```text
+Fα(u)
+   3 │        ┆     ┆   ┆        ┆  ┆         ┆   ┆
+ 2,5 │        ┆     ┆   ┆        ┆  ┆         ┆   ┆
+   2 │        ┆     ┆   ┆ ○○○○○○ ┆  ┆         ┆   ┆
+ 1,5 │        ┆     ┆   ┆○      ○┆  ┆         ┆   ┆○
+   1 │●●●─────┼─────┼───●────────●──┼─────────┼───●─
+ 0,5 │   ●●   ┆     ┆  ●┆        ┆● ┆         ┆  ●┆
+   0 │     ●  ┆     ┆ ● ┆        ┆ ●┆         ┆ ● ┆
+−0,5 │      ● ┆     ┆●  ┆        ┆  ┆         ┆●  ┆
+  −1 │───────●●─────●───┼────────┼──●─────────●───┼─
+−1,5 │        ┆○○○○○┆   ┆        ┆  ┆○       ○┆   ┆
+  −2 │        ┆     ┆   ┆        ┆  ┆ ○○    ○ ┆   ┆
+−2,5 │        ┆     ┆   ┆        ┆  ┆   ○○○○  ┆   ┆
+  −3 │        ┆     ┆   ┆        ┆  ┆         ┆   ┆
+     │        ┆     ┆   ┆        ┆  ┆         ┆   ┆
+E/E*
+ 100 │        ┆     ┆   ┆        ┆  ┆         ┆   ┆○
+  90 │        ┆     ┆   ┆        ┆  ┆         ┆ ●●●
+  80 │        ┆     ┆   ┆        ┆  ┆        ○●●  ┆
+  70 │        ┆     ┆   ┆        ┆  ┆      ○○ ┆   ┆
+  60 │        ┆     ┆   ┆        ┆  ┆   ○○○   ┆   ┆
+  50 │        ┆     ┆   ┆        ┆  ●○○○      ┆   ┆
+  40 │        ┆     ┆   ┆        ●●●┆         ┆   ┆
+  30 │        ┆     ┆   ┆    ○○○○┆  ┆         ┆   ┆
+  20 │        ┆     ┆   ●○○○○    ┆  ┆         ┆   ┆
+  10 │        ┆  ○○○●●●●┆        ┆  ┆         ┆   ┆
+   0 │●●●●●●●●●○○   ┆   ┆        ┆  ┆         ┆   ┆
+     └┬────────┬────────┬────────┬────────┬────────┬→ u
+      0        2        4        6        8        10
+      ●●●●●●●●●○○○○○●●●●●○○○○○○○○●●●●○○○○○○○○○●●●●●○
+```
+
+La résolution numérique donne les bornes arrondies ci-dessous pour $0\le u\le10$. L'origine appartient au tracé par prolongement. Q39 suppose une énergie $E>V_0$.
 
 | Bande permise sur le diagramme | Abscisses $u$ | Ordonnées $E/E_*$ |
 |---|---|---|
@@ -854,7 +959,7 @@ Pour un cristal modélisé avec une hauteur $V_0$ fixée, $\alpha$ changerait do
 
 ## Bilan
 
-- **Lire les aires avec leurs unités.** Dans le plan $(U,I)$, un rectangle représente une puissance ; dans le plan $(z,E_{\mathrm{électrique}})$, une aire représente une tension, avec un signe déterminé par $E=-\mathrm dV/\mathrm dz$.
+- **Lire les aires avec leurs unités.** Dans le plan $(U,I)$, un rectangle représente une puissance. Dans le plan $(z,E_{\text{électrique}})$, une aire représente une tension, avec un signe déterminé par $E=-\mathrm dV/\mathrm dz$.
 - **Identifier les charges qui interviennent.** Les ions fixes créent le champ de jonction ; les électrons et les trous mobiles répondent à ce champ. Le sens d'une vitesse électronique n'est pas celui du courant qu'elle produit.
 - **Préciser le plan de raccordement.** En optique comme pour l'onde de matière, une amplitude évaluée à une interface ne se transporte pas à une autre sans phase de propagation.
 - **Distinguer quantification, occupation et bandes interdites.** Les parois de la boîte fixent les niveaux, le principe de Pauli détermine leur remplissage, et le critère du potentiel périodique détermine quelles plages d'énergie possèdent des états. Ces trois opérations répondent à des questions physiques différentes.
