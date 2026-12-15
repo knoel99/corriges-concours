@@ -4,14 +4,16 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat choisit trois exercices parmi les quatre proposés. Chacun vaut sept points et le total des trois est ramené sur vingt. Une calculatrice en mode examen actif ou une calculatrice sans mémoire de type collège est autorisée. Les traces de recherche sont prises en compte.
 
 - **Exercice 1, Q1 à Q10.** L’arbre de probabilités permet de retrouver la répartition des types de vélos, puis de calculer le prix moyen d’une location. La dernière question passe à un échantillon de trente clients et à une loi binomiale.
-- **Exercice 2, Q11 à Q16.** Six choix uniques portent sur la nature d’une suite, l’exécution d’un programme Python, la convexité et la vérification d’une primitive. Le QCM demande uniquement les lettres, et le corrigé explicite les calculs.
+- **Exercice 2, Q11 à Q16.** Six choix uniques portent sur la nature d’une suite, l’exécution d’un programme Python, la convexité et la vérification d’une primitive. Le QCM demande le numéro de chaque question et la lettre choisie, sans justification. Le corrigé explicite les calculs.
 - **Exercice 3, Q17 à Q26.** L’étude d’une fonction logarithmique sert à prouver qu’une suite converge et à déterminer sa limite. La partie C étudie le maximum d’une fonction dépendant d’un paramètre.
-- **Exercice 4, Q27 à Q39.** Des produits scalaires et des équations de droites et de plan donnent les extrémités de la perpendiculaire commune. Le volume du tétraèdre se ramène ensuite à l’aire d’un triangle rectangle et à une distance à un plan.
+- **Exercice 4, Q27 à Q39.** Des produits scalaires et des équations de droites et de plan donnent les points $M$ et $M'$ où la perpendiculaire commune coupe les deux droites. Le volume du tétraèdre se ramène ensuite à l’aire d’un triangle rectangle et à une distance à un plan.
 
 L’arbre, les premiers termes du QCM et les représentations paramétriques offrent des points d’entrée directs. La récurrence de l’exercice 3 et la construction de la perpendiculaire commune demandent des justifications plus longues. Dix minutes pour parcourir le sujet, puis environ une heure et dix minutes par exercice choisi, laissent vingt minutes pour relire les réponses et contrôler les arrondis. Les titres Q1 à Q39 suivent l’ordre du sujet, avec le repère d’origine indiqué sous chaque titre.
 
@@ -403,9 +405,9 @@ La boucle parcourt les entiers de 1 à 10. Après exactement dix tours, `return`
 
 Sur le graphique de la page 4, $f'$ est croissante de l’abscisse $-4$ jusqu’à l’abscisse 0. Le critère de convexité donne donc **$f$ convexe sur $[-4\,;0]$**. **Réponse b.**
 
-On peut contrôler les autres choix en regardant les deux portions de part et d’autre de 0. Sur $[-2\,;0]$, $f'$ est croissante, ce qui exclut la concavité sur $[-2\,;1]$.
+On peut contrôler les autres choix en regardant les deux portions de part et d’autre de 0. Sur $[-2\,;0]$, $f'$ est strictement croissante, ce qui exclut la concavité sur $[-2\,;1]$.
 
-Sur $[0\,;1]$, $f'$ est décroissante. Cela exclut la convexité sur $[-2\,;1]$ et sur $[0\,;2]$.
+Sur $[0\,;1]$, $f'$ est strictement décroissante. Cela exclut la convexité sur $[-2\,;1]$ et sur $[0\,;2]$.
 
 > [!METHODE]
 > Le signe de $f'$ donne le sens de variation de $f$. Le sens de variation de $f'$ renseigne sur la convexité de $f$.
