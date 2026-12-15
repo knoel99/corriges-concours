@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de deux heures est notée sur 100 points. Le QCM balaie cinq notions du collège. Les paniers mobilisent la divisibilité, l’isolation combine géométrie et conversions, et la randonnée associe le théorème de Thalès à des calculs de vitesse. Le cinquième exercice passe du graphique au tableur et au calcul littéral. Le dernier relie les angles d’un polygone aux instructions d’un script Scratch.
@@ -12,7 +14,7 @@ Le QCM et les premiers calculs des exercices 2 et 5 sont de bons points de dépa
 
 ## Exercice 1 — QCM (15 points)
 
-Sur la copie, il suffit d’inscrire une lettre par question. Les explications qui suivent permettent de vérifier tes choix. Une réponse fausse ne retire aucun point.
+Sur la copie, il suffit d’inscrire le numéro de chaque question et la lettre choisie (A, B ou C). Les explications qui suivent permettent de vérifier tes choix. Une réponse fausse ne retire aucun point.
 
 ### Q1
 
@@ -196,7 +198,7 @@ Le plan est une vue de profil. Les angles droits et les longueurs égales se lis
 ### Q1
 
 > [!INDICATION]
-> Sur le plan, repère le segment qui porte la même marque que $[AC]$. Observe ensuite où se trouve $E$ sur $[BD]$.
+> Sur le plan, repère le segment issu de $B$ qui porte la même marque que $[AC]$. Observe ensuite où se trouve $E$ sur $[BD]$.
 
 #### Solution
 
@@ -465,10 +467,14 @@ Une fonction affine s’écrit sous la forme $x\mapsto ax+b$ et son graphe est u
 
 En partant par exemple de l’abscisse $-1$, on atteint le point le plus bas de la courbe, à l’ordonnée $-4$. On procède de même pour les autres colonnes.
 
-| Cellule de la ligne des images | B2 | C2 | D2 | E2 | F2 | G2 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| $x$ | −3 | −2 | −1 | 0 | 1 | 2 |
-| $f(x)$ | 0 | −3 | **−4** | **−3** | **0** | **5** |
+$$
+\begin{array}{c|c|cccccc}
+  & \mathrm{A} & \mathrm{B} & \mathrm{C} & \mathrm{D} & \mathrm{E} & \mathrm{F} & \mathrm{G} \\
+\hline
+1 & x & -3 & -2 & -1 & 0 & 1 & 2 \\
+2 & f(x) & 0 & -3 & \mathbf{-4} & \mathbf{-3} & \mathbf{0} & \mathbf{5}
+\end{array}
+$$
 
 Les cases D2 à G2 reçoivent donc, dans l’ordre, **−4, −3, 0 et 5**.
 
