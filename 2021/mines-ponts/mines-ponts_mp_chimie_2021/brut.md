@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve « Autour du strontium » comporte 23 questions en cinq parties indépendantes, à traiter en 1 h 30 sans calculatrice. Les trois premières parties portent sur l'atome de strontium, la structure du fluorure de strontium et la décroissance radioactive du strontium 90. Les deux dernières étudient l'effet du dioxyde de carbone sur la solubilité de la strontianite, puis les potentiels et la consommation de dioxygène d'une pile alcaline.
@@ -31,7 +33,13 @@ La perte des deux électrons $5s$ donne **$\mathrm{Sr^{2+}}$, de configuration �
 
 L'ion carbonate possède $4+3\times6+2=24$ électrons de valence. Une forme de Lewis est :
 
-$$\left[{}^{-}\mathrm O{-}\mathrm C(=\mathrm O){-}\mathrm O^{-}\right]^{2-}$$
+$$
+\left[
+\mathord{:}\overset{\cdot\!\cdot}{\underset{\cdot\!\cdot}{\mathrm O^{-}}}
+{-}\mathrm C\left(=\overset{\cdot\!\cdot}{\underset{\cdot\!\cdot}{\mathrm O}}\right){-}
+\overset{\cdot\!\cdot}{\underset{\cdot\!\cdot}{\mathrm O^{-}}}\mathord{:}
+\right]^{2-}
+$$
 
 Chaque oxygène simplement lié porte **trois doublets non liants et une charge formelle $-1$**. L'oxygène doublement lié porte deux doublets non liants et aucune charge ; le carbone n'a pas de doublet libre. La double liaison peut être placée sur chacun des trois oxygènes : il y a **trois formes mésomères équivalentes**.
 
@@ -135,7 +143,9 @@ $$\boxed{K_s=a_{\mathrm{Sr^{2+}}}a_{\mathrm{CO_3^{2-}}}\simeq7{,}6\times10^{-10}
 
 $$\boxed{s_{\text{sans hydrolyse}}=c^\circ\sqrt{K_s}\simeq2{,}8\times10^{-5}\,\mathrm{mol\,L^{-1}}}$$
 
-**Si l'on tient compte de la basicité du carbonate dans l'eau pure**, sans apport extérieur de $\mathrm{CO_2}$, une partie du carbonate dissous est sous forme d'hydrogénocarbonate. Posons $x=[\mathrm{CO_3^{2-}}]/c^\circ$ et $y=[\mathrm{HCO_3^-}]/c^\circ$. En négligeant $\mathrm{CO_2^*}$ et $\mathrm{H_3O^+}$, le bilan de carbone donne $s/c^\circ\simeq x+y$ et l'électroneutralité donne $[\mathrm{OH^-}]/c^\circ\simeq y$. Il vient :
+**Si l'on tient compte de la basicité du carbonate dans l'eau pure**, sans apport extérieur de $\mathrm{CO_2}$, une partie du carbonate dissous est sous forme d'hydrogénocarbonate. Posons $x=[\mathrm{CO_3^{2-}}]/c^\circ$ et $y=[\mathrm{HCO_3^-}]/c^\circ$.
+
+En négligeant $\mathrm{CO_2^*}$ et $\mathrm{H_3O^+}$, le bilan de carbone donne $s/c^\circ\simeq x+y$. L'électroneutralité donne alors $[\mathrm{OH^-}]/c^\circ\simeq y$.
 
 $$
 \begin{aligned}
@@ -215,15 +225,13 @@ $$\boxed{2\,\mathrm{H_2(g)}+\mathrm{O_2(g)}\longrightarrow2\,\mathrm{H_2O(l)}}$$
 ### Q19
 #### Solution
 
-Le compartiment qui reçoit $\mathrm{H_2}$ et produit l'eau est **l'anode** ; celui qui reçoit $\mathrm{O_2}$ est **la cathode**. Les électrons vont de l'anode à la cathode par le circuit extérieur ; les ions $\mathrm{OH^-}$ se déplacent en sens inverse dans l'électrolyte.
+Dans le document 2, les électrons circulent de a vers b dans le fil. L'électrode a est donc **l'anode**, où le dihydrogène est oxydé, et b est **la cathode**, où le dioxygène est réduit.
 
-**Si 1 et 2 repèrent les arrivées de gaz, 3 la sortie d'eau du côté de a et 4 le transfert dans l'électrolyte**, le légendage est :
+Les flèches 1 et 2 indiquent les arrivées de gaz, respectivement du côté de b et du côté de a. La flèche 3 indique la sortie d'eau du côté de a. Dans l'électrolyte, la flèche 4 suit le transfert des ions hydroxyde de b vers a.
 
 | Repère | 1 | 2 | 3 | 4 | a | b |
 |---|---|---|---|---|---|---|
 | Attribution | $\mathrm{O_2}$ | $\mathrm{H_2}$ | $\mathrm{H_2O}$ | $\mathrm{OH^-}$ | anode $(-)$ | cathode $(+)$ |
-
-Les positions des repères subsistent dans l'extraction, mais pas les pointes de flèches permettant de certifier cette lecture.
 
 ### Q20
 #### Solution
@@ -254,10 +262,12 @@ Avec $i>0$ pour une oxydation, les deux branches utiles sur platine se tracent a
 ```text
  i
  ^                    /  oxydation de H₂
- |                  _/
+ |                   /
+ |                  /
  0------h----------A-------------------------C---------o----> E
- |                                       ___/
- |                                    __/  réduction de O₂
+ |                                          /
+ |                                         /
+ |                                        /  réduction de O₂
 ```
 
 Les points h et o sont les potentiels d'équilibre ; A et C sont les seuils pratiques, tous rapportés à l'ESH. Pour un courant débité $I$, les points de fonctionnement sont lus aux ordonnées **$+I$ à l'anode et $-I$ à la cathode**.

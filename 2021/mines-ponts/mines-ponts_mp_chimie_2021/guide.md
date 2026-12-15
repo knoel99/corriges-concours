@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le strontium relie cinq exercices dont les outils sont différents. On peut reprendre au début de chaque partie sans avoir terminé la précédente.
@@ -61,7 +63,13 @@ Les deux premiers électrons enlevés sont les électrons externes $5s$. L'ion *
 
 Le carbone fournit quatre électrons de valence, les trois oxygènes en fournissent dix-huit et la charge en ajoute deux : il faut placer **douze doublets**. Avec trois liaisons simples et les doublets libres complétant les oxygènes, le carbone n'est entouré que de six électrons. On transforme donc un doublet libre d'un oxygène en doublet liant supplémentaire :
 
-$$\left[{}^{-}\mathrm O{-}\mathrm C(=\mathrm O){-}\mathrm O^{-}\right]^{2-}$$
+$$
+\left[
+\mathord{:}\overset{\cdot\!\cdot}{\underset{\cdot\!\cdot}{\mathrm O^{-}}}
+{-}\mathrm C\left(=\overset{\cdot\!\cdot}{\underset{\cdot\!\cdot}{\mathrm O}}\right){-}
+\overset{\cdot\!\cdot}{\underset{\cdot\!\cdot}{\mathrm O^{-}}}\mathord{:}
+\right]^{2-}
+$$
 
 - Chaque O simplement lié porte trois doublets libres et une charge formelle $-1$.
 - L'O doublement lié porte deux doublets libres et une charge formelle nulle.
@@ -435,7 +443,7 @@ L'hydroxyde n'est pas consommé globalement, mais il est **produit à la cathode
 
 Dans le circuit extérieur, les électrons quittent le compartiment alimenté en dihydrogène, l'anode négative, pour parvenir au compartiment alimenté en dioxygène, la cathode positive. À l'intérieur, le transfert de $\mathrm{OH^-}$ se fait de la cathode vers l'anode. La production nette d'eau à l'électrode a lieu du côté du dihydrogène.
 
-Dans le texte extrait, 2 et 3 sont du côté de a, 1 du côté de b et 4 est à l'intérieur. **Sous la lecture où 2 est l'admission de gaz à gauche et 3 l'évacuation d'eau**, on obtient :
+Dans le document 2, la flèche du circuit extérieur montre que les électrons vont de a vers b. Elle identifie donc a comme l'anode et b comme la cathode. Les flèches 1 et 2 indiquent les arrivées de gaz, respectivement du côté de b et du côté de a. La flèche 3 indique une sortie du côté de a et la flèche 4 pointe de b vers a dans l'électrolyte.
 
 | Repère | Identification | Rôle |
 |---|---|---|
@@ -445,8 +453,6 @@ Dans le texte extrait, 2 et 3 sont du côté de a, 1 du côté de b et 4 est à 
 | 2 | $\mathrm{H_2}$ | Gaz admis à l'anode. |
 | 3 | $\mathrm{H_2O}$ | Eau produite à l'anode. |
 | 4 | $\mathrm{OH^-}$ | Ion transféré de b vers a. |
-
-**Limite de lecture :** les pointes de flèches ne sont pas restituées. Sur un schéma lisible, c'est leur sens, et non la convention « anode à gauche », qui valide le légendage.
 
 ### Q20
 > [!INDICATION]
@@ -498,10 +504,12 @@ Allure des branches utilisées en pile, sans échelle de courant :
 ```text
  i
  ^                    /  H₂ : i positif
- |                  _/
+ |                   /
+ |                  /
  0------h----------A-------------------------C---------o----> E
- |                                       ___/
- |                                    __/  O₂ : i négatif
+ |                                          /
+ |                                         /
+ |                                        /  O₂ : i négatif
 ```
 
 De gauche à droite, les points sont **h : $-0{,}84\,\mathrm V$ ; A : $-0{,}74\,\mathrm V$ ; C : $-0{,}11\,\mathrm V$ ; o : $+0{,}39\,\mathrm V$**. L'oxydation devient appréciable à droite de A, la réduction à gauche de C. Les données ne fixent ni les pentes ni la valeur d'un éventuel courant limite de transport.
